@@ -5,181 +5,75 @@ lang: en
 seo_title: How IBEX 35 companies use artificial intelligence
 date: 2026-11-08
 date_modified: 2026-11-08
-template: company-catalogue.html
-hide:
-  - navigation
-  - toc
 ---
 
-<div class="s5-landing company-catalogue" markdown="1">
+# Company Analysis
 
-<header class="company-intro">
-  <div>
-    <h1 id="company-analysis">Company Analysis</h1>
-    <p>How companies use AI, which decisions it changes and what results the evidence supports.</p>
-  </div>
-  <nav class="company-markets" aria-labelledby="company-markets">
-    <h2 id="company-markets">Markets</h2>
-    <a href="#ibex-35-company-analyses">
-      <strong>IBEX 35</strong>
-      <small>Spain</small>
-      <span class="company-arrow" aria-hidden="true">↓</span>
-    </a>
-  </nav>
-</header>
+We want to understand what each company aims to achieve with artificial
+intelligence, the decisions it makes to pursue those goals, and how it adapts
+as technology, competition and its own results change.
 
-<section class="company-directory" aria-labelledby="company-directory" markdown="1">
+Each analysis starts with the business: how it creates value, the pressures it
+faces and what AI could change. We examine resources, processes, organization,
+suppliers, customers, risks and results. We test our thesis against its
+limitations and alternative explanations.
 
-<h2 id="company-directory">Explore companies</h2>
+The IBEX 35 is our first collection. Each company analysis is available in Spanish
+and English, with charts, a research cut-off and openly accessible sources.
 
-<div class="company-filters" hidden>
-  <div class="company-filter-controls">
-    <label>
-      Search the catalogue
-      <input type="search" placeholder="Company or topic" autocomplete="off">
-    </label>
-    <label>
-      Market
-      <select name="market"><option value="">All markets</option></select>
-    </label>
-    <label>
-      Sector
-      <select name="sector"><option value="">All sectors</option></select>
-    </label>
-  </div>
-  <div class="company-filter-status">
-    <span role="status" data-empty="No analyses match your filters." data-one="1 analysis" data-many="{count} analyses"></span>
-    <button type="button" hidden>Clear filters</button>
-  </div>
-</div>
+## How to read our analyses
 
-<section class="company-market" id="ibex-35-company-analyses" aria-labelledby="ibex35-heading" markdown="1">
+Facts will link to openly accessible supporting passages. Corporate statements
+will be attributed to the company, and announced targets will remain targets.
+Where a source does not allow a claim to be checked, we will say so and avoid
+presenting it as an achieved result.
 
-<h3 id="ibex35-heading">Spain · IBEX 35</h3>
+We will label our contributions **Our interpretation**, **Scenario** or **Our
+forecast**. We will explain their premises, assumptions and limitations.
+Forecasts will include a time horizon and signals that could invalidate them.
+Sources support the premises. The conclusion remains ours and may be revised.
 
-<div class="company-sectors" markdown="1">
+Each dossier will show its evidence cutoff, open questions and changes since
+the previous review. Limited public information constrains our analysis. It
+does not establish that the company is inactive.
 
-<section class="company-sector" data-sector="finance" aria-labelledby="ibex35-finance" markdown="1">
 
-<h4 id="ibex35-finance">Banking and insurance</h4>
+## IBEX 35 company analyses
 
-- [**Santander** <small>AI in banking operations</small>](03_santander.md)
-- [**BBVA** <small>How work changes inside the bank</small>](04_bbva.md)
-- [**CaixaBank** <small>Assisted sales in bank branches</small>](05_caixabank.md)
-- [**Banco Sabadell** <small>Which transfers to review</small>](17_sabadell.md)
-- [**Bankinter** <small>Prioritising transactions</small>](18_bankinter.md)
-- [**Mapfre** <small>Voice AI for roadside assistance</small>](19_mapfre.md)
-- [**Unicaja** <small>From enquiry to resolution in NICA</small>](24_unicaja.md)
+The series follows market capitalisation at the 30 October 2026 close. [BME](https://www.bolsasymercados.es/descargas/boletines/madrid/2026/10/30/1_7_0_20261030.pdf)
 
-</section>
-
-<section class="company-sector" data-sector="energy" aria-labelledby="ibex35-energy" markdown="1">
-
-<h4 id="ibex35-energy">Energy and grids</h4>
-
-- [**Iberdrola** <small>Decisions on the electricity grid</small>](02_iberdrola.md)
-- [**Endesa** <small>Diagnosing anomalies</small>](06_endesa.md)
-- [**Repsol** <small>Demand forecasting and ordering</small>](10_repsol.md)
-- [**Naturgy** <small>Inspecting network assets</small>](11_naturgy.md)
-- [**Redeia** <small>Forecasting wind generation</small>](23_redeia.md)
-- [**ACCIONA Energía** <small>Capacity on an existing power line</small>](26_acciona-energia.md)
-- [**Enagás** <small>Alerts for asset maintenance</small>](29_enagas.md)
-- [**Solaria** <small>Returns on battery storage</small>](35_solaria.md)
-
-</section>
-
-<section class="company-sector" data-sector="infrastructure" aria-labelledby="ibex35-infrastructure" markdown="1">
-
-<h4 id="ibex35-infrastructure">Construction and infrastructure</h4>
-
-- [**Ferrovial** <small>Dynamic toll pricing</small>](09_ferrovial.md)
-- [**ACS** <small>Data centres and AI on site</small>](12_acs.md)
-- [**ACCIONA** <small>Flexibility in a desalination plant</small>](21_acciona.md)
-- [**Sacyr** <small>Video inspections of sewers</small>](32_sacyr.md)
-
-</section>
-
-<section class="company-sector" data-sector="transport" aria-labelledby="ibex35-transport" markdown="1">
-
-<h4 id="ibex35-transport">Transport, travel and logistics</h4>
-
-- [**Aena** <small>Airport operations decisions</small>](08_aena.md)
-- [**Amadeus** <small>Booking travel from a chat</small>](13_amadeus.md)
-- [**IAG** <small>Allocating aircraft stands</small>](14_iag.md)
-- [**Logista** <small>Traceability and delivery routes</small>](28_logista.md)
-
-</section>
-
-<section class="company-sector" data-sector="technology" aria-labelledby="ibex35-technology" markdown="1">
-
-<h4 id="ibex35-technology">Technology and telecoms</h4>
-
-- [**Telefónica** <small>Network design and activation</small>](15_telefonica.md)
-- [**Cellnex** <small>Capacity on telecom towers</small>](16_cellnex.md)
-- [**Indra** <small>Vehicle detection and toll billing</small>](20_indra.md)
-
-</section>
-
-<section class="company-sector" data-sector="industry" aria-labelledby="ibex35-industry" markdown="1">
-
-<h4 id="ibex35-industry">Industry and materials</h4>
-
-- [**ArcelorMittal** <small>Measuring steel on the production line</small>](07_arcelormittal.md)
-- [**Acerinox** <small>Detecting defects in steel coils</small>](30_acerinox.md)
-- [**Fluidra** <small>Swimming pool safety alerts</small>](31_fluidra.md)
-
-</section>
-
-<section class="company-sector" data-sector="consumer" aria-labelledby="ibex35-consumer" markdown="1">
-
-<h4 id="ibex35-consumer">Consumer and retail</h4>
-
-- [**Inditex** <small>Retail coordination and virtual try-on</small>](01_inditex.md)
-- [**Puig** <small>Product recommendations and purchases</small>](22_puig.md)
-
-</section>
-
-<section class="company-sector" data-sector="health" aria-labelledby="ibex35-health" markdown="1">
-
-<h4 id="ibex35-health">Healthcare and pharmaceuticals</h4>
-
-- [**Grifols** <small>Savings from industrial climate control</small>](27_grifols.md)
-- [**ROVI** <small>Contracts and approval for AI use</small>](33_rovi.md)
-
-</section>
-
-<section class="company-sector" data-sector="property" aria-labelledby="ibex35-property" markdown="1">
-
-<h4 id="ibex35-property">Real estate</h4>
-
-- [**MERLIN Properties** <small>From reserved power to rental income</small>](25_merlin.md)
-- [**Colonial SFL** <small>Measuring savings from climate control</small>](34_colonial.md)
-
-</section>
-
-</div>
-
-<p class="company-market-source">Collection constituents as of 30 October 2026. <a href="https://www.bolsasymercados.es/descargas/boletines/madrid/2026/10/30/1_7_0_20261030.pdf">BME</a></p>
-
-</section>
-
-</section>
-
-<section class="company-method" markdown="1">
-
-## How to read our analyses { #how-to-read-our-analyses }
-
-Each analysis starts with the business and considers which decisions AI could
-change. We link documented facts to accessible sources, attribute statements to
-the company and identify targets as announced.
-
-We label **our interpretations**, **scenarios** and **forecasts**, along with
-their assumptions and limits. Forecasts include a time horizon and signals
-that could invalidate them.
-
-Each analysis is available in Spanish and English and includes its research
-cut-off, open questions and changes since the previous revision.
-
-</section>
-
-</div>
+1. [Inditex](01_inditex.md)
+2. [Iberdrola](02_iberdrola.md)
+3. [Santander](03_santander.md)
+4. [BBVA](04_bbva.md)
+5. [CaixaBank](05_caixabank.md)
+6. [Endesa](06_endesa.md)
+7. [ArcelorMittal](07_arcelormittal.md)
+8. [Aena](08_aena.md)
+9. [Ferrovial](09_ferrovial.md)
+10. [Repsol](10_repsol.md)
+11. [Naturgy](11_naturgy.md)
+12. [ACS](12_acs.md)
+13. [Amadeus](13_amadeus.md)
+14. [IAG](14_iag.md)
+15. [Telefónica](15_telefonica.md)
+16. [Cellnex](16_cellnex.md)
+17. [Banco Sabadell](17_sabadell.md)
+18. [Bankinter](18_bankinter.md)
+19. [Mapfre](19_mapfre.md)
+20. [Indra](20_indra.md)
+21. [ACCIONA](21_acciona.md)
+22. [Puig](22_puig.md)
+23. [Redeia](23_redeia.md)
+24. [Unicaja](24_unicaja.md)
+25. [MERLIN Properties](25_merlin.md)
+26. [ACCIONA Energía](26_acciona-energia.md)
+27. [Grifols](27_grifols.md)
+28. [Logista](28_logista.md)
+29. [Enagás](29_enagas.md)
+30. [Acerinox](30_acerinox.md)
+31. [Fluidra](31_fluidra.md)
+32. [Sacyr](32_sacyr.md)
+33. [ROVI](33_rovi.md)
+34. [Colonial SFL](34_colonial.md)
+35. [Solaria](35_solaria.md)
