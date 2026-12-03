@@ -547,9 +547,26 @@
             "url": "https://tokenfactory.kt.com/notices/090976a3-e5b4-44a1-a577-218f92e7c3e3"
           }
         ]
+      },
+      {
+        "model": "MiniCPM5-15B-A2.5B",
+        "status": "reviewed_not_charted",
+        "reviewed_on": "2026-12-03",
+        "reason": "OpenBMB documents hosted API access for this exact open-weight model. Artificial Analysis reports $0.00 per million input and output tokens for both OpenBMB endpoints. ModelBest's public price table does not list this model, and the reviewed sources do not establish standard ongoing API pricing or the terms of the zero-cost access. Reassess when those terms can be verified.",
+        "sources": [
+          {
+            "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+          },
+          {
+            "url": "https://platform.modelbest.cn/console/docs/models"
+          },
+          {
+            "url": "https://artificialanalysis.ai/models/minicpm5-15b-a2-5b/providers"
+          }
+        ]
       }
     ],
-    "latest_release_slug": "amazon-ergo",
+    "latest_release_slug": "minicpm5-15b-a2-5b",
     "supersession_events": [
       {
         "model": "GPT-6 Sol",
