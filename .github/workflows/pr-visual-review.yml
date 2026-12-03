@@ -684,6 +684,7 @@ jobs:
           name: series-ui-real-browser-evidence
           path: artifacts/series-ui-review/
           retention-days: 1
+          overwrite: true
           if-no-files-found: warn
           compression-level: 6
 
@@ -694,6 +695,7 @@ jobs:
           name: series-owner-interactive-review
           path: artifacts/owner-review/
           retention-days: 1
+          overwrite: true
           if-no-files-found: warn
           compression-level: 6
 
@@ -705,6 +707,7 @@ jobs:
           path: artifacts/voice-article-review/
           if-no-files-found: ignore
           retention-days: 1
+          overwrite: true
 
       - name: Upload exact approved batch verification evidence
         if: failure()
@@ -714,6 +717,7 @@ jobs:
           path: /tmp/approved-video-batch-20260928-*.json
           if-no-files-found: warn
           retention-days: 1
+          overwrite: true
 
       - name: Upload visual review on failure
         if: failure()
@@ -723,6 +727,7 @@ jobs:
           path: artifacts/visual-review/*
           if-no-files-found: warn
           retention-days: 1
+          overwrite: true
 
       - name: Restore package DNS
         if: always()
