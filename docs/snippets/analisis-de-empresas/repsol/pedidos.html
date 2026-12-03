@@ -1,0 +1,44 @@
+<div class="company-figure rep-orders" data-demo="rep-orders" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.company-figure, .company-figure * { box-sizing: border-box; }
+.company-figure {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --blue: #324AB2;
+  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
+  padding: clamp(16px, 3vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .company-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
+.company-figure h3 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
+.company-figure h4 { margin: 0 0 6px; font-size: 19px; line-height: 1.2; }
+.company-figure p { margin: 6px 0; font-size: 15px; line-height: 1.45; }
+.company-figure .data { margin-top: 12px; font-size: 14px; }
+.company-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
+.rep-orders .distribution {
+  display: grid;
+  grid-template-columns: 85fr 14fr 1fr;
+  height: 28px;
+  margin: 18px 0 12px;
+  outline: 1px solid var(--rule);
+}
+.rep-orders .unchanged { background: #26A69A; }
+.rep-orders .adjusted { background: repeating-linear-gradient(45deg, var(--blue) 0 4px, var(--canvas) 4px 6px); }
+.rep-orders .measurements { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-bottom: 14px; }
+.rep-orders .measure { display: grid; grid-template-columns: 14px minmax(0,1fr); align-content: start; gap: 8px; }
+.rep-orders .key { margin-top: 9px; height: 14px; }
+.rep-orders .share { color: var(--blue); font-size: clamp(25px, 5vw, 46px); line-height: 1.12; font-weight: 800; }
+.rep-orders .note { border-left: 3px solid #FFB343; padding-left: 12px; }
+</style>
+  <h3>Cuándo se ajusta un pedido sugerido</h3>
+  <p>Más de 800 estaciones adheridas y más de 100.000 sugerencias de producto al mes, según el cuerpo del caso de Repsol en septiembre de 2026.</p>
+  <div class="distribution" aria-hidden="true"><span class="unchanged"></span><span class="adjusted"></span><span></span></div>
+  <div class="measurements">
+    <div class="measure"><span class="key unchanged" aria-hidden="true"></span><div><strong class="share">85 %</strong><p>Sin cambios</p></div></div>
+    <div class="measure"><span class="key adjusted" aria-hidden="true"></span><div><strong class="share">14 %</strong><p>Solo cambia la cantidad</p></div></div>
+  </div>
+  <p class="note">La aceptación describe qué hizo la persona con la propuesta. Quedan por medir roturas de stock, desperdicio y tiempo frente al pedido anterior. Repsol no desglosa el resto de propuestas.</p>
+  <p class="data"><a href="https://www.repsol.com/es/energia-avanzar/innovacion/inteligencia-artificial-estaciones-servicio/index.cshtml">Repsol · pedido sugerido en tiendas (16/09/2026)</a></p>
+</div>

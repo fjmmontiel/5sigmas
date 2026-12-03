@@ -1,0 +1,71 @@
+<figure class="sabadell-fraud" data-demo="sabadell-fraude" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+
+.sabadell-fraud, .sabadell-fraud * { box-sizing: border-box; }
+.sabadell-fraud {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --blue: #324ab2;
+  --teal: #15756a;
+  --muted: #43566d;
+  --divider: #9aa8bb;
+  --track: #dce5ef;
+  margin: 0;
+  padding: clamp(16px, 3.2vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .sabadell-fraud {
+  --ink: #e2e8f0;
+  --canvas: #101927;
+  --blue: #91b5ff;
+  --teal: #6de0d0;
+  --muted: #bdcbe0;
+  --divider: #879ab4;
+  --track: #36445b;
+}
+.sabadell-fraud h3 { margin: 0; font-size: clamp(23px, 3vw, 33px); line-height: 1.14; }
+.sabadell-fraud h4 { margin: 0 0 4px; font-size: 15px; line-height: 1.18; }
+.sabadell-fraud strong { display: block; font-size: clamp(24px, 3.4vw, 37px); line-height: 1.05; }
+.sabadell-fraud p { color: var(--muted); font-size: 14px; line-height: 1.4; margin: 6px 0 0; }
+.sabadell-fraud .groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 16px; }
+.sabadell-fraud .group { display: flex; flex-direction: column; min-width: 0; padding: 12px 0; border-top: 3px dashed var(--blue); }
+.sabadell-fraud .group.detections { border-top: 3px solid var(--teal); }
+.sabadell-fraud .plot { height: 12px; background: var(--track); margin: auto 0 0; border-left: 1px solid var(--divider); }
+.sabadell-fraud .group > p:first-of-type { padding-bottom: 12px; }
+.sabadell-fraud .plot i { display: block; height: 100%; width: var(--fraction); background: var(--blue); }
+.sabadell-fraud .detections .plot i { background: var(--teal); }
+.sabadell-fraud .measure { min-height: 42px; }
+.sabadell-fraud .measure b { font-size: 1.18em; color: var(--ink); }
+.sabadell-fraud .scope { border-top: 1px solid var(--divider); margin-top: 10px; padding-top: 8px; }
+.sabadell-fraud a { color: var(--blue); text-underline-offset: 3px; }
+@media (max-width: 590px) {
+  .sabadell-fraud .groups { grid-template-columns: 1fr; gap: 14px; }
+  .sabadell-fraud .measure { min-height: 0; }
+}
+
+</style>
+  <h3>Dos recuentos de fraude en el mismo trimestre</h3>
+  <p>Sabadell · transferencias internacionales de particulares · 4T 2022</p>
+  <div class="groups">
+    <section class="group">
+      <h4>Selección revisada</h4>
+      <strong>160 transferencias</strong>
+      <p>El equipo de fraude revisó esta selección.</p>
+      <div class="plot" aria-hidden="true"><i style="--fraction: 34%"></i></div>
+      <p class="measure"><b>34 %</b> resultó fraudulento (cifra redondeada).</p>
+    </section>
+    <section class="group detections">
+      <h4>Detecciones del trimestre</h4>
+      <strong>365 transferencias</strong>
+      <p>Total comunicado de transferencias fraudulentas detectadas.</p>
+      <div class="plot" aria-hidden="true"><i style="--fraction: 15.068493%"></i></div>
+      <p class="measure"><b>55</b> atribuidas al modelo por Sabadell.</p>
+    </section>
+  </div>
+  <figcaption class="scope">
+    <p>La fuente no enlaza ambos conjuntos ni dice cuántas de las 55 habrían detectado también las reglas.</p>
+    <p><a href="https://hubempresa.bancsabadell.com/app/uploads/2024/06/HubEmpresa_IA_Empresa_Regulacion_y_Etica_Julio2024.pdf#page=12">Banco Sabadell Hub Empresa · p. 12</a></p>
+  </figcaption>
+</figure>

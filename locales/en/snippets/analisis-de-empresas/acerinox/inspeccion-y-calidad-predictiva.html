@@ -1,0 +1,33 @@
+<figure class="aci-quality" data-demo="acerinox-inspeccion" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.aci-quality, .aci-quality * { box-sizing: border-box; }
+.aci-quality {
+  --ink: #0f172a; --muted: #43566d; --canvas: #f7f9fc; --reported: #edf2fb; --line: #324ab2; --launched: #e6f4f2; --teal: #15776e; --pilot: #e9eef5; --divider: #9aa8bb;
+  margin: 0; padding: clamp(16px, 3.2vw, 36px);
+  color: var(--ink); background: var(--canvas); border-top: 4px solid var(--line);
+}
+[data-md-color-scheme="slate"] .aci-quality {
+  --ink: #e2e8f0; --muted: #bdcbe0; --canvas: #101927; --reported: #222f46; --line: #91b5ff; --launched: #19383b; --teal: #6de0d0; --pilot: #253148; --divider: #879ab4;
+}
+.aci-quality h3 { margin: 0; font-size: clamp(23px, 3.5vw, 34px); line-height: 1.12; color: var(--ink); }
+.aci-quality h4 { margin: 0; color: var(--ink); font-size: 16px; line-height: 1.24; }
+.aci-quality p { margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.aci-quality .order { padding: 12px; margin-top: 16px; border: 2px solid var(--line); background: var(--reported); }
+.aci-quality .projects { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 12px 0 0; }
+.aci-quality .projects section { padding: 12px; border-left: 3px solid var(--teal); background: var(--launched); }
+.aci-quality .projects section + section { border-left: 3px dashed var(--divider); background: var(--pilot); }
+.aci-quality figcaption { margin-top: 15px; padding-top: 7px; border-top: 1px solid var(--divider); text-align: left; }
+.aci-quality a { color: var(--line); text-underline-offset: 3px; }
+@media (max-width: 550px) {
+  .aci-quality .projects { grid-template-columns: 1fr; gap: 8px; }
+}
+</style>
+  <h3>Optical inspection and predictive quality</h3>
+  <p>What each source establishes about Acerinox</p>
+  <section class="order"><h4>Station at Acerinox Europa</h4><p>ISR reports about 6,000 Bernabéu sheets inspected. Acerinox documents its checks for gloss and reflectance.</p></section>
+  <div class="projects">
+    <section><h4>2023 project · cold rolling</h4><p>Predictive quality launched at all stainless steel division plants.</p></section>
+    <section><h4>2023 project · hot rolling</h4><p>Pilot of real-time statistical monitoring.</p></section>
+  </div>
+  <figcaption><p>The inspected volume is for the Bernabéu order. The sources do not tie the ISR station to the 2023 projects or give a count of defects avoided.</p><p><a href="https://isr.es/es/oit-steel-linear-inspection-for-steel/">ISR · Bernabéu case, July 2024</a> · <a href="https://www.acerinox.com/export/sites/acerinox/es/comunicacion/.galleries/DOCUMENTOS-Memorias/informe-anual-integrado_2021.pdf#page=99">Acerinox · 2021 report, p. 99</a> · <a href="https://www.acerinox.com/export/sites/acerinox/es/accionistas-e-inversores/informacion-economica-financiera/informe-anual-integrado/.galleries/Informacion-Anual/Informe-Anual-Integrado-Grupo-Consolidado-2023.pdf#page=65">Acerinox · 2023 report, p. 65</a></p></figcaption>
+</figure>

@@ -1,0 +1,41 @@
+<div class="portfolio-figure fer-rtpf" data-demo="fer-rtpf" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.portfolio-figure, .portfolio-figure * { box-sizing: border-box; }
+.portfolio-figure {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --blue: #324AB2;
+  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
+  padding: clamp(16px, 3vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .portfolio-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
+.portfolio-figure h3 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
+.portfolio-figure h4 { margin: 0 0 8px; font-size: 19px; line-height: 1.25; }
+.portfolio-figure p { margin: 6px 0; font-size: 15px; line-height: 1.45; }
+.portfolio-figure .data { margin-top: 12px; font-size: 14px; }
+.portfolio-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
+.fer-rtpf .steps { display: grid; grid-template-columns: minmax(0,1fr) 21px minmax(0,1.3fr) 21px minmax(0,1fr); align-items: stretch; gap: 10px; margin: 16px 0; }
+.fer-rtpf .step { border-top: 3px solid var(--blue); padding: 10px 0; }
+.fer-rtpf .window { border-top: 3px dashed #FFB343; }
+.fer-rtpf .arrow { color: var(--blue); align-self: center; text-align: center; }
+.fer-rtpf .place { padding-top: 12px; border-top: 1px solid var(--rule); }
+@media (max-width: 750px) {
+  .fer-rtpf .steps { grid-template-columns: minmax(0,1fr); }
+  .fer-rtpf .arrow { transform: rotate(90deg); }
+}
+</style>
+  <h3>How the temporary toll adjustment works</h3>
+  <p>Sequence described by Cintra in January 2022. The diagram does not encode duration.</p>
+  <div class="steps">
+    <section class="step"><h4>Base dynamic toll</h4><p>The parametric algorithm calculates the price using traffic signals.</p></section>
+    <span class="arrow" aria-hidden="true">→</span>
+    <section class="step window"><h4>RTPF adjustment</h4><p>The model estimates atypical shifts in propensity at each entrance. Using toll, time saved and time of day as context, the price can rise or fall for a short interval.</p></section>
+    <span class="arrow" aria-hidden="true">→</span>
+    <section class="step"><h4>Base algorithm resumes</h4><p>The parametric calculation retakes control after the adjustment.</p></section>
+  </div>
+  <p class="place">Cintra named LBJ, NTE and 35W TEXpress. The source does not report how many transactions went through the adjustment.</p>
+  <p class="data"><a href="https://www.ferrovial.com/blog/en/2022/01/how-machine-learning-is-leveling-up-cintras-real-time-dynamic-pricing/">Cintra, January 2022</a> · <a href="https://www.ferrovial.com/en-ca/business/projects/real-time-propensity-factor/">RTPF project page</a></p>
+</div>

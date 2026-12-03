@@ -1,0 +1,60 @@
+<figure class="redeia-forecast" data-demo="redeia-forecast" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.redeia-forecast, .redeia-forecast * { box-sizing: border-box; }
+.redeia-forecast {
+  --paper: #f7f5ff; --ink: #1b2045; --muted: #435474; --purple: #3c42a3;
+  --teal: #12675e; --rule: #a9adcc; --wash: #e7f2ef;
+  background: var(--paper); color: var(--ink); margin: 0;
+  padding: clamp(18px, 4vw, 36px); border-top: 4px solid var(--purple);
+  font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+[data-md-color-scheme="slate"] .redeia-forecast {
+  --paper: #11152b; --ink: #edf0ff; --muted: #bec8e3; --purple: #b7bcff;
+  --teal: #92dbce; --rule: #69749c; --wash: #1a343a;
+}
+.redeia-forecast h3 { margin: 0 0 20px; font-size: clamp(22px, 3.7vw, 33px); line-height: 1.15; color: inherit; letter-spacing: -.025em; }
+.redeia-forecast p { margin: 0; font-size: 15px; line-height: 1.4; }
+.redeia-forecast .shared { display: grid; justify-items: center; padding-bottom: 15px; position: relative; text-align: center; }
+.redeia-forecast .shared strong { display: inline-block; border-bottom: 2px solid var(--purple); font-size: 16px; }
+.redeia-forecast .shared::after { content: ""; height: 15px; border-left: 2px solid var(--rule); position: absolute; left: 50%; bottom: 0; }
+.redeia-forecast .routes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; position: relative; }
+.redeia-forecast .routes::before { content: ""; position: absolute; inset: 0 calc(25% - 5px) auto; border-top: 2px solid var(--rule); }
+.redeia-forecast .route { padding: 18px 12px 12px; position: relative; }
+.redeia-forecast .route::before { content: ""; position: absolute; top: 0; left: 50%; height: 12px; border-left: 2px solid var(--rule); }
+.redeia-forecast .route h4 { margin: 8px 0 3px; border-top: 3px solid var(--purple); padding-top: 8px; color: var(--purple); font-size: clamp(17px, 2.4vw, 21px); line-height: 1.18; }
+.redeia-forecast .route .input { min-height: 42px; color: var(--muted); }
+.redeia-forecast .route.delivered { background: linear-gradient(transparent 17px, var(--wash) 17px); }
+.redeia-forecast .route.delivered h4 { color: var(--teal); border-top-color: var(--teal); }
+.redeia-forecast .authority { border-top: 2px dashed var(--rule); padding-top: 11px; margin-top: 16px; }
+.redeia-forecast figcaption { margin-top: 11px; font-size: 14px; line-height: 1.4; color: var(--muted); }
+.redeia-forecast a { color: var(--purple); text-decoration: underline; text-underline-offset: .15em; }
+.redeia-forecast a:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
+@media (max-width: 580px) {
+  .redeia-forecast h3 { margin-bottom: 14px; }
+  .redeia-forecast .shared { justify-items: start; text-align: left; padding-bottom: 10px; }
+  .redeia-forecast .shared::after, .redeia-forecast .routes::before { display: none; }
+  .redeia-forecast .routes { grid-template-columns: 1fr; gap: 6px; border-left: 2px solid var(--rule); padding-left: 10px; margin-left: 4px; }
+  .redeia-forecast .route { padding: 6px 9px 9px; }
+  .redeia-forecast .route::before { left: -11px; top: 17px; height: 0; width: 14px; border-left: 0; border-top: 2px solid var(--rule); }
+  .redeia-forecast .route h4 { margin-top: 4px; padding-top: 6px; }
+  .redeia-forecast .route .input { min-height: 0; }
+  .redeia-forecast .route.delivered { background: var(--wash); }
+}
+</style>
+  <h3>Dos previsiones a partir del mismo viento</h3>
+  <p class="shared"><strong>Recurso eólico disponible</strong></p>
+  <div class="routes">
+    <section class="route">
+      <p class="input">Solo meteorología</p>
+      <h4>Potencial eólico</h4>
+      <p>Generación posible con el viento previsto.</p>
+    </section>
+    <section class="route delivered">
+      <p class="input">Potencial, precio diario, programa y sensibilidad al precio</p>
+      <h4>Producción esperada</h4>
+      <p>RedEOL estima cuánto entregarán los parques sensibles al precio.</p>
+    </section>
+  </div>
+  <p class="authority"><strong>Red Eléctrica conserva la autoridad para emitir instrucciones de operación.</strong></p>
+  <figcaption><a href="https://www.ree.es/en/operation/renewable-forecasting">Red Eléctrica · RedEOL en producción desde agosto de 2026</a> · <a href="https://www.boe.es/eli/es/l/2013/12/26/24/con/20261121#art30">BOE · Ley del Sector Eléctrico, art. 30</a></figcaption>
+</figure>

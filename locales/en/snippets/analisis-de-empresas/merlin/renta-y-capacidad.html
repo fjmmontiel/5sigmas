@@ -1,0 +1,43 @@
+<div class="merlin-rent" data-demo="merlin-rent" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.merlin-rent {
+  --ink: #17233a;
+  --canvas: #f7f9fc;
+  --blue: #324ab2;
+  --accent: #05766b;
+  --muted: #64748b;
+  --fill: #e7eef9;
+  background: var(--canvas);
+  color: var(--ink);
+  border-top: 4px solid var(--blue);
+  padding: clamp(16px, 3vw, 36px);
+}
+[data-md-color-scheme="slate"] .merlin-rent {
+  --ink: #e8eef8;
+  --canvas: #0c1525;
+  --blue: #89b1ff;
+  --accent: #68ded0;
+  --muted: #abb9cb;
+  --fill: #17253f;
+}
+.merlin-rent h3 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 780; }
+.merlin-rent p { margin: 6px 0; font-size: 15px; line-height: 1.4; }
+.merlin-rent .rows { display: grid; gap: 12px; margin: 18px 0 10px; }
+.merlin-rent .rows p { display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin:0 0 5px; font-variant-numeric:tabular-nums; }
+.merlin-rent .bar { background:var(--fill); height:18px; border-inline-start:1px solid var(--ink); }
+.merlin-rent .bar::before { content:''; display:block; width:var(--share); height:100%; background:var(--blue); }
+.merlin-rent .rows > div:nth-child(2) .bar::before { background:var(--accent); }
+.merlin-rent .axis { display:flex; justify-content:space-between; font-size:13px; }
+.merlin-rent .estimate { border:2px dashed var(--muted); padding:9px 12px; margin-top:15px; }
+.merlin-rent .source { margin-top:15px; font-size:14px; }
+</style>
+<h3>What the data centres earn in rent</h3>
+<p>Gross rents for the division in the nine months to September.</p>
+<div class="rows">
+  <div><p><strong>9M 2025</strong><span>€19.094m</span></p><div class="bar" style="--share:38.188%" aria-hidden="true"></div></div>
+  <div><p><strong>9M 2026</strong><span>€46.461m</span></p><div class="bar" style="--share:92.922%" aria-hidden="true"></div></div>
+</div>
+<div class="axis" aria-hidden="true"><span>0</span><span>€ million</span><span>50</span></div>
+<p class="estimate"><strong>The €97m estimate has a different scope.</strong> MERLIN expects that amount for Phase I in full-year 2027 on stabilisation.</p>
+<p class="source"><a href="https://ir.merlinproperties.com/wp-content/uploads/2026/11/Executive-Summary-9M26.pdf#page=11">MERLIN · 9M26 income statement</a> · <a href="https://ir.merlinproperties.com/wp-content/uploads/2026/11/Executive-Summary-9M26.pdf#page=6">MERLIN · Phase I estimate</a></p>
+</div>

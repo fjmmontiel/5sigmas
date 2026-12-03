@@ -1,0 +1,54 @@
+<figure class="rovi-access" data-demo="rovi-access" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.rovi-access, .rovi-access * { box-sizing: border-box; }
+.rovi-access {
+  --paper: #f7f5ff; --ink: #1b2045; --muted: #435474; --purple: #393494;
+  --teal: #12675e; --rule: #a9adcc; --future: #824612; --tint: #e7f2ef;
+  background: var(--paper); color: var(--ink); margin: 0;
+  padding: clamp(17px, 3.8vw, 32px); border-top: 4px solid var(--purple);
+  font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+[data-md-color-scheme="slate"] .rovi-access {
+  --paper: #11152b; --ink: #edf0ff; --muted: #bac6e2; --purple: #b7bcff;
+  --teal: #92dbce; --rule: #69749c; --future: #ffd18b; --tint: #1a343a;
+}
+.rovi-access h3 { margin: 0 0 6px; color: inherit; font-size: clamp(22px, 3.4vw, 32px); line-height: 1.15; letter-spacing: -.025em; }
+.rovi-access p { margin: 0; font-size: 15px; line-height: 1.4; }
+.rovi-access .lanes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 20px 0 0; }
+.rovi-access .lane { --lane-color: var(--teal); --mark: solid; border-top: 4px var(--mark) var(--lane-color); padding-top: 10px; }
+.rovi-access .lane.planned { --lane-color: var(--future); --mark: dashed; }
+.rovi-access .lane h4 { margin: 0 0 3px; font-size: 20px; line-height: 1.18; color: inherit; }
+.rovi-access .status { font-size: 14px; color: var(--lane-color); font-weight: 720; }
+.rovi-access .scope { margin-top: 6px; color: var(--muted); }
+.rovi-access .lane ol { list-style: none; padding: 0; margin: 10px 0 0; }
+.rovi-access .lane li { position: relative; margin: 0 0 0 5px; padding: 0 0 8px 14px; border-left: 2px var(--mark) var(--lane-color); font-size: 15px; line-height: 1.31; }
+.rovi-access .lane li:last-child { padding-bottom: 0; border-left-color: transparent; }
+.rovi-access .lane li::before { content: ""; position: absolute; width: 9px; height: 9px; border: 2px solid var(--lane-color); border-radius: 50%; left: -5.5px; top: 5px; background: var(--lane-color); }
+.rovi-access .lane.planned li::before { background: var(--paper); }
+.rovi-access .clm { margin-top: 15px; padding: 9px 10px; background: var(--tint); border-left: 3px solid var(--teal); }
+.rovi-access figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.rovi-access a { color: var(--purple); text-decoration: underline; text-underline-offset: .15em; }
+.rovi-access a:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
+@media (max-width: 580px) {
+  .rovi-access .lanes { grid-template-columns: 1fr; gap: 13px; margin-top: 13px; }
+  .rovi-access .lane { padding-top: 7px; }
+}
+</style>
+  <h3>Two paths to AI use at ROVI</h3>
+  <p>Status described in the 2025 report.</p>
+  <div class="lanes">
+    <section class="lane">
+      <h4>Generalist AI</h4>
+      <p class="status">Access granted</p>
+      <p class="scope">Employees with corporate email</p>
+      <ol><li>Complete training</li><li>Sign the rules of use</li><li>Access on a corporate device</li></ol>
+    </section>
+    <section class="lane planned">
+      <h4>AI for a specific use</h4>
+      <p class="status">Procedure in development</p>
+      <ol><li>Submit a business case</li><li>Assessment by a multidisciplinary committee</li></ol>
+    </section>
+  </div>
+  <p class="clm">Contracts · ROVI planned an AI version of its contract platform in 2024. Its 2025 report does not confirm deployment.</p>
+  <figcaption><a href="https://www.rovi.es/sites/default/files/audit_report_annual_accounts_and_management_report_rovi_group_2024.pdf#page=246">ROVI · 2024 report, p. 139</a> · <a href="https://rovi.es/sites/default/files/non-financial_information_statement_and_sustainability_reporting.pdf#page=156">ROVI · 2025 report, p. 143</a></figcaption>
+</figure>

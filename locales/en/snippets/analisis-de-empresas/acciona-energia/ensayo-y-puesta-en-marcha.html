@@ -1,0 +1,35 @@
+<figure class="ane-evidence" data-demo="ane-ensayo" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.ane-evidence, .ane-evidence * { box-sizing: border-box; }
+.ane-evidence {
+  --ink: #0f172a; --muted: #43566d; --canvas: #f7f9fc; --reported: #edf2fb; --line: #324ab2; --verified: #e6f4f2; --teal: #15776e; --divider: #9aa8bb;
+  margin: 0; padding: clamp(16px, 3.2vw, 36px);
+  color: var(--ink); background: var(--canvas); border-top: 4px solid var(--line);
+}
+[data-md-color-scheme="slate"] .ane-evidence {
+  --ink: #e2e8f0; --muted: #bdcbe0; --canvas: #101927; --reported: #222f46; --line: #91b5ff; --verified: #19383b; --teal: #6de0d0; --divider: #879ab4;
+}
+.ane-evidence h3 { margin: 0; font-size: clamp(23px, 3.5vw, 34px); line-height: 1.12; color: var(--ink); }
+.ane-evidence h4 { margin: 3px 0 0; color: var(--ink); font-size: 16px; line-height: 1.24; }
+.ane-evidence p { margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.ane-evidence .milestones { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 18px 0 0; }
+.ane-evidence .milestones section { padding: 12px; border-top: 3px solid var(--teal); background: var(--verified); }
+.ane-evidence .milestones section + section { border-color: var(--line); background: var(--reported); }
+.ane-evidence time { color: var(--muted); font-size: 14px; font-weight: 700; }
+.ane-evidence .projection { margin-top: 12px; padding: 11px 12px; border: 2px dashed var(--divider); }
+.ane-evidence figcaption { margin-top: 15px; padding-top: 7px; border-top: 1px solid var(--divider); text-align: left; }
+.ane-evidence a { color: var(--line); text-underline-offset: 3px; }
+@media (max-width: 550px) {
+  .ane-evidence .milestones { grid-template-columns: 1fr; gap: 8px; }
+  .ane-evidence .milestones section { border-top: 0; border-left: 3px solid var(--teal); }
+}
+</style>
+  <h3>From trial to commissioning in Chile</h3>
+  <p>Automated transfer control scheme · 2026</p>
+  <div class="milestones">
+    <section><time datetime="2026-03-19">19 Mar</time><h4>Trial recorded by the grid operator</h4><p>Tolpan Sur and San Gabriel. Calculation and monitoring with regulation and disconnection disabled.</p></section>
+    <section><time datetime="2026-08-06">6 Aug</time><h4>Company announces commissioning</h4><p>The company credited the University of Santiago de Chile and the grid operator with validating the scheme through simulation.</p></section>
+  </div>
+  <div class="projection"><h4>239 GWh of additional generation projected</h4><p>ACCIONA Energía projected this increase in wind generation. Its release gives no time period or post-launch measurement.</p></div>
+  <figcaption><p><a href="https://www.coordinador.cl/wp-content/uploads/2026/04/EAF-137-2026.pdf#page=121">Grid operator · EAF 137/2026, p. 121</a> · <a href="https://www.acciona-energia.com/es/actualidad/noticias/proyecto-inteligencia-artificial-amplia-capacidad-transmision-electrica-sur-chile">ACCIONA Energía · August announcement</a></p></figcaption>
+</figure>

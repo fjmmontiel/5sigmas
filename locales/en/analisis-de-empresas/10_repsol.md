@@ -1,0 +1,51 @@
+---
+title: 'Repsol and AI: from demand forecasting to deciding what to order'
+description: How Repsol uses forecasting and optimisation for shop orders, and what
+  the evidence says about human intervention and economic effects.
+lang: en
+seo_title: "Repsol and AI: from demand forecasting to deciding what to order"
+---
+
+# Repsol and AI: from demand forecasting to deciding what to order
+
+**Research cut-off. 3 December 2026**
+
+## Who changes the quantity?
+
+**Company statement.** In September 2026, Repsol reported that 85% of replenishment proposals in its shops were accepted unchanged and another 14% with adjustments to quantities only. The first figure measures acceptance of a proposal. To assess whether it improved the decision, we would need to know what happened to stock availability, waste and the work of running a station. [Repsol, 16 September 2026](https://www.repsol.com/es/energia-avanzar/innovacion/inteligencia-artificial-estaciones-servicio/index.cshtml)
+
+**Our interpretation.** This is a useful division of labour for understanding Repsol’s strategy. The company brings together data and models that can recommend a repeated decision. Station managers still assess exceptions. Refining also offers decisions that data can inform, but the objective, controls and cost of errors are different. A common platform can support both uses. Each needs its own evidence. [Suggested orders](https://www.repsol.com/es/energia-avanzar/innovacion/inteligencia-artificial-estaciones-servicio/index.cshtml) · [Tarragona refining project](https://www.repsol.com/es/sala-prensa/notas-prensa/2018/repsol-y-google-cloud-optimizaran-la-gestion-de-una-refineria-con-big-data-e-inteligencia-artificial/index.cshtml)
+
+## Before the digital programme
+
+**Documented fact.** Repsol dates the start of its collaboration with the Barcelona Supercomputing Center to 2007. Kaleidoscope applied computing to seismic imaging for exploration. The 2009 results also identify IBM, 3DGeo and Stanford as partners. Years later, the 2017 report documents the launch of Waylet for mobile payments at service stations. Early computing capabilities emerged in different processes: interpreting the subsurface and operating a direct customer relationship. The sources leave the connection between those systems and today’s models open. [Repsol’s BSC collaboration](https://www.repsol.com/content/dam/repsol-corporate/en_gb/sala-de-prensa/documentos-sala-de-prensa/NP01042015_Repsol_reafirma_apoyo_desarrollo_barcelona_supercomputing_center_ENG_tcm14-51526.pdf#page=1) · [2009 results, Kaleidoscope](https://www.repsol.com/content/dam/repsol-corporate/en_gb/sala-de-prensa/documentos-sala-de-prensa/resultados%202009_ing_tcm14-32712.pdf#page=16) · [2017 report, Waylet](https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/pdf/informe_interactivo_2017_tcm13-134159.pdf#page=17)
+
+**Company statement.** Repsol dates the start differently in two accounts. Its 2025 management report counts initiatives since the programme began in 2017. The ARiA page dates the first wave to 2018–2022 and the second to 2023–2027. Its June 2023 release for the generative AI centre used a 2023–2025 horizon for that second wave. The sources establish a group-wide programme and its extension, with differences in how those periods are described. [2025 management report, §5.5](https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/informes-anuales/2025/informe-gestion-consolidado-2025.pdf#page=47) · [ARiA](https://www.repsol.com/es/innovacion/digitalizacion/nuestro-modelo/aria/index.cshtml) · [Generative AI centre, June 2023](https://www.repsol.com/es/sala-prensa/notas-prensa/2023/repsol-crea-primer-centro-competencias-inteligencia-artificial-generativa-sector-energetico-europeo/index.cshtml)
+
+## Ordering and delivery notes involve different decisions
+
+**Company statement.** The shop system separates forecasting demand from optimisation. It estimates replenishment needs and then recommends products and quantities for the manager to accept or adjust. The body of the article reports more than 800 participating stations, over 100,000 product suggestions a month and, as a separate unit, around 900 forecasting models and another 900 optimisation models running daily. The adjusted 14% is a direct indication of human intervention on recommendations. The same page’s FAQ cites over 900 stations in July 2026. The source does not reconcile the rollout figures, state the observation window for proposals or provide a comparison group linking acceptance to availability. [Repsol, suggested orders](https://www.repsol.com/es/energia-avanzar/innovacion/inteligencia-artificial-estaciones-servicio/index.cshtml)
+
+**Company statement.** The same source describes delivery-note processing as a trial at some stations. A person photographs the document. The tool extracts date, supplier, items and quantities, and a member of staff validates the output. The immediate change is who transcribes the data. A useful follow-up would measure full time per correct note, including rejection, correction and subsequent reconciliation with stock records. [Repsol, delivery-note trial](https://www.repsol.com/es/energia-avanzar/innovacion/inteligencia-artificial-estaciones-servicio/index.cshtml)
+
+**Our interpretation.** Ordering suggestions can see high acceptance if they usually match rules the manager already followed. They can free time even if demand is just as hard to forecast. To distinguish these explanations, compare review time, stockouts and expiry waste by shop and product category. A revealing test would track the same category during changes in weather or supplier lead times, when human adjustments are easier to observe.
+
+{{ include_html("snippets/analisis-de-empresas/repsol/pedidos.html", anim_shell="on") }}
+
+## A refinery margin needs a different benchmark
+
+**Announced target.** In June 2018 Repsol announced a Tarragona optimisation project with Google Cloud. The company estimated a potential increase of $0.30 per barrel refined, which could amount to about $20 million a year for that refinery. The wording was conditional, and the release does not establish a realised result. In 2024 Repsol described a separate capability, C43 Twin, a simulation tool for monitoring processes at Cartagena’s renewable-fuels plant. [Tarragona, June 2018](https://www.repsol.com/es/sala-prensa/notas-prensa/2018/repsol-y-google-cloud-optimizaran-la-gestion-de-una-refineria-con-big-data-e-inteligencia-artificial/index.cshtml) · [2024 management report, §2.6](https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/informes-jga/2025/informe-gestion-consolidado-2024-version-accesible.pdf#page=19)
+
+**Documented fact.** The Spanish refining-margin indicator rose from $8.8 to $36.2 per barrel between the third quarters of 2025 and 2026. Repsol explained that the rise in refining operating income came mainly from higher margins, including higher middle distillate and gasoline spreads and a wider spread between heavy and light crude. That gives a documented economic explanation for the quarter. The Spanish refining indicator and the incremental Tarragona ambition have different scopes and dates. The ECB observed a similar market move across Europe. Diesel margins were around three times pre-Middle East conflict levels and petrol margins rose through September. [Repsol Q3 2026 results, Industrial, printed pp. 7–8](https://www.repsol.com/content/dam/repsol-corporate/en_gb/accionistas-e-inversores/rif/2026/rif29102026-repsol-sa-3q-results.pdf#page=10) · [ECB box on refining margins, Chart B](https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202607_05~d82730508f.cs.html)
+
+## What the programme figure covers
+
+**Documented fact.** The 2025 remuneration report records a €557 million achieved value against a €500 million target for the Digital Programme in its variable compensation table. The line covers the full programme. The 2025 management report records more than 1,300 digital initiatives since the start and more than 75 generative initiatives. Those aggregates establish institutional scale. They leave the full costs, the contribution of AI alone and the split between industrial and commercial projects undisclosed. [2025 remuneration report, printed p. 32](https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/informes-jga/2026/informe-anual-remuneraciones-consejeros-2025-version-accesible.pdf#page=33) · [2025 management report, §5.5](https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/informes-anuales/2025/informe-gestion-consolidado-2025.pdf#page=47)
+
+**Our interpretation.** Combining ARiA, a competence centre and external partners could make it cheaper to move from one use case to another. The test is how much can be reused while retaining control: model weights and data, stock rules, document review or access to a plant decision. The 2025 Accenture partnership announces agent adoption. The release gives neither unit costs and component portability nor the authority retained by an industrial operator. [ARiA](https://www.repsol.com/es/innovacion/digitalizacion/nuestro-modelo/aria/index.cshtml) · [Accenture collaboration, February 2025](https://www.repsol.com/en/press-room/press-releases/2025/repsol-boosts-strategy-collaboration-accenture/index.cshtml)
+
+## Two outcomes to measure
+
+**Our scenario, 2027–2028.** In shops, fewer stockouts and write-offs for the same inventory, with less ordering time including corrections, would show a change beyond how an order is entered. High acceptance alongside repeated contacts or stagnant stock would weaken the case. In refining, a useful comparison needs equivalent operating states, input and product prices, process controls and model maintenance costs. A rise in the group margin in a favourable market gives little basis for that test.
+
+**Provisional conclusion.** The 14% that managers accept with quantity changes is the clearest point of entry. It locates the boundary between recommendation and decision. The question for the business remains how much that boundary contributes to cost and service when measured against the previous process.

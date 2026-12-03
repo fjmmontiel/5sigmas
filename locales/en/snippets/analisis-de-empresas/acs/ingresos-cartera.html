@@ -1,0 +1,110 @@
+<div class="acs-capital" data-demo="acs-capital" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+
+@scope (.acs-capital) {
+  :scope {
+    --ink: #0f172a;
+    --canvas: #f7f9fc;
+    --blue: #324ab2;
+    --teal: #16786f;
+    --amber: #ffb343;
+    --amber-text: #8a5000;
+    --rule: color-mix(in srgb, var(--ink) 23%, transparent);
+    background: var(--canvas);
+    color: var(--ink);
+    box-sizing: border-box;
+    padding: clamp(17px, 3vw, 32px);
+    border-top: 4px solid var(--blue);
+    margin-block: 1.65rem;
+    font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  h3 { margin: 0 0 7px; color: inherit; font-size: clamp(22px, 3vw, 32px); line-height: 1.12; font-weight: 780; letter-spacing: -.025em; }
+  h4 { margin: 0 0 8px; color: inherit; font-size: 19px; line-height: 1.25; }
+  p { margin: 0 0 8px; font-size: 16px; line-height: 1.45; }
+  .source { color: inherit; margin: 16px 0 0; font-size: 14px; }
+  .source a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: .17em; }
+  .source a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+}
+[data-md-color-scheme="slate"] .acs-capital {
+  --ink: #e2e8f0;
+  --canvas: #0b1220;
+  --blue: #97a8ff;
+  --teal: #61c5b9;
+  --amber-text: #ffd18b;
+}
+
+@scope (.acs-capital) {
+  .sales, .orders { margin-top: 18px; }
+  .orders { padding-top: 17px; border-top: 2px solid var(--rule); }
+  .unit { font-size: 14px; margin-bottom: 12px; }
+  .plot { margin: 0; padding: 0; list-style: none; }
+  .plot > li {
+    display: grid;
+    grid-template-columns: minmax(110px, 1fr) minmax(0, 3fr);
+    gap: 5px 16px;
+    align-items: center;
+    margin: 0 0 9px;
+  }
+  .row-label { display: flex; justify-content: space-between; gap: .45em; font-weight: 640; font-size: 15px; }
+  .row-label b { font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .bar {
+    display: block;
+    overflow: hidden;
+    height: 15px;
+    background: color-mix(in srgb, var(--ink) 8%, transparent);
+    border-left: 1px solid var(--ink);
+  }
+  .bar i {
+    display: block;
+    height: 100%;
+    width: var(--amount);
+    background: var(--blue);
+  }
+  .forecast .bar i {
+    border: 1px dashed var(--amber-text);
+    background: repeating-linear-gradient(130deg, transparent 0 6px, color-mix(in srgb, var(--amber) 38%, transparent) 6px 9px);
+  }
+  .forecast .bar { position: relative; }
+  .forecast .range {
+    position: absolute;
+    inset: 0 0 0 94.444%;
+    border-left: 1px dashed var(--amber-text);
+    background: color-mix(in srgb, var(--amber) 42%, transparent);
+  }
+  .signed .bar i { background: var(--teal); }
+  .progress .bar i {
+    background: repeating-linear-gradient(130deg, transparent 0 6px, color-mix(in srgb, var(--amber) 38%, transparent) 6px 9px);
+    border: 1px dashed var(--amber-text);
+  }
+  .axis { display: flex; justify-content: space-between; margin-left: calc(25% + 13px); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .fact { border-left: 4px solid var(--teal); padding-left: 10px; margin-top: 10px; }
+  @media (max-width: 640px) {
+    .plot > li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    .axis { margin-left: 0; }
+  }
+}
+</style>
+  <h3>ACS sales, backlog and prospective work</h3>
+  <section class="sales">
+    <h4>Data centre sales</h4>
+    <p class="unit">ACS Group · € billion</p>
+    <ul class="plot">
+      <li class=""><span class="row-label">2024<b>4</b></span><span class="bar" aria-hidden="true"><i style="--amount:22.222%"></i></span></li>
+<li class=""><span class="row-label">2025<b>9</b></span><span class="bar" aria-hidden="true"><i style="--amount:50%"></i></span></li>
+<li class="forecast"><span class="row-label">2026 · forecast<b>17–18</b></span><span class="bar" aria-hidden="true"><i style="--amount:100%"></i><span class="range"></span></span></li>
+    </ul>
+    <div class="axis" aria-hidden="true"><span>0</span><span>18</span></div>
+  </section>
+  <section class="orders">
+    <h4>Future work as of September 2026</h4>
+    <p class="unit">€ billion</p>
+    <ul class="plot">
+      <li class="signed"><span class="row-label">Backlog<b>26</b></span><span class="bar" aria-hidden="true"><i style="--amount:72.222%"></i></span></li>
+<li class="progress"><span class="row-label">Prospective work<b>36</b></span><span class="bar" aria-hidden="true"><i style="--amount:100%"></i></span></li>
+    </ul>
+    <div class="axis" aria-hidden="true"><span>0</span><span>36</span></div>
+    <p class="fact">67% of the backlog comes directly from hyperscalers. ACS classes the prospective projects as likely. They sit outside the backlog.</p>
+  </section>
+  <p class="source"><a href="https://edge.sitecorecloud.io/cimicgroupleb2c-acs8077-prod0c04-cac2/media/project/acs/corp/acs_corp/shareholders-and-investors/capital-markets-day-2026/acs-cmd-2026--ai-digital--tech.pdf#page=3">ACS · Capital Markets Day, slide 31</a> · <a href="https://edge.sitecorecloud.io/cimicgroupleb2c-acs8077-prod0c04-cac2/media/project/acs/corp/acs_corp/shareholders-and-investors/capital-markets-day-2026/acs-cmd-2026--ai-digital--tech.pdf#page=6">ACS · Capital Markets Day, slide 34</a></p>
+</div>

@@ -248,6 +248,38 @@ nav:
       - Inditex: analisis-de-empresas/01_inditex.md
       - Iberdrola: analisis-de-empresas/02_iberdrola.md
       - Santander: analisis-de-empresas/03_santander.md
+      - BBVA: analisis-de-empresas/04_bbva.md
+      - CaixaBank: analisis-de-empresas/05_caixabank.md
+      - Endesa: analisis-de-empresas/06_endesa.md
+      - ArcelorMittal: analisis-de-empresas/07_arcelormittal.md
+      - Aena: analisis-de-empresas/08_aena.md
+      - Ferrovial: analisis-de-empresas/09_ferrovial.md
+      - Repsol: analisis-de-empresas/10_repsol.md
+      - Naturgy: analisis-de-empresas/11_naturgy.md
+      - ACS: analisis-de-empresas/12_acs.md
+      - Amadeus: analisis-de-empresas/13_amadeus.md
+      - IAG: analisis-de-empresas/14_iag.md
+      - Telefónica: analisis-de-empresas/15_telefonica.md
+      - Cellnex: analisis-de-empresas/16_cellnex.md
+      - Banco Sabadell: analisis-de-empresas/17_sabadell.md
+      - Bankinter: analisis-de-empresas/18_bankinter.md
+      - Mapfre: analisis-de-empresas/19_mapfre.md
+      - Indra: analisis-de-empresas/20_indra.md
+      - ACCIONA: analisis-de-empresas/21_acciona.md
+      - Puig: analisis-de-empresas/22_puig.md
+      - Redeia: analisis-de-empresas/23_redeia.md
+      - Unicaja: analisis-de-empresas/24_unicaja.md
+      - MERLIN Properties: analisis-de-empresas/25_merlin.md
+      - ACCIONA Energía: analisis-de-empresas/26_acciona-energia.md
+      - Grifols: analisis-de-empresas/27_grifols.md
+      - Logista: analisis-de-empresas/28_logista.md
+      - Enagás: analisis-de-empresas/29_enagas.md
+      - Acerinox: analisis-de-empresas/30_acerinox.md
+      - Fluidra: analisis-de-empresas/31_fluidra.md
+      - Sacyr: analisis-de-empresas/32_sacyr.md
+      - ROVI: analisis-de-empresas/33_rovi.md
+      - Colonial SFL: analisis-de-empresas/34_colonial.md
+      - Solaria: analisis-de-empresas/35_solaria.md
   - Build:
       - articulos-tecnicos/index.md
       - Proactive and reactive agents and tool calls: articulos-tecnicos/proactive-reactive-agent-and-tool-calls.md

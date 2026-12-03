@@ -26,6 +26,38 @@ published_routes:
   - analisis-de-empresas/01_inditex.md
   - analisis-de-empresas/02_iberdrola.md
   - analisis-de-empresas/03_santander.md
+  - analisis-de-empresas/04_bbva.md
+  - analisis-de-empresas/05_caixabank.md
+  - analisis-de-empresas/06_endesa.md
+  - analisis-de-empresas/07_arcelormittal.md
+  - analisis-de-empresas/08_aena.md
+  - analisis-de-empresas/09_ferrovial.md
+  - analisis-de-empresas/10_repsol.md
+  - analisis-de-empresas/11_naturgy.md
+  - analisis-de-empresas/12_acs.md
+  - analisis-de-empresas/13_amadeus.md
+  - analisis-de-empresas/14_iag.md
+  - analisis-de-empresas/15_telefonica.md
+  - analisis-de-empresas/16_cellnex.md
+  - analisis-de-empresas/17_sabadell.md
+  - analisis-de-empresas/18_bankinter.md
+  - analisis-de-empresas/19_mapfre.md
+  - analisis-de-empresas/20_indra.md
+  - analisis-de-empresas/21_acciona.md
+  - analisis-de-empresas/22_puig.md
+  - analisis-de-empresas/23_redeia.md
+  - analisis-de-empresas/24_unicaja.md
+  - analisis-de-empresas/25_merlin.md
+  - analisis-de-empresas/26_acciona-energia.md
+  - analisis-de-empresas/27_grifols.md
+  - analisis-de-empresas/28_logista.md
+  - analisis-de-empresas/29_enagas.md
+  - analisis-de-empresas/30_acerinox.md
+  - analisis-de-empresas/31_fluidra.md
+  - analisis-de-empresas/32_sacyr.md
+  - analisis-de-empresas/33_rovi.md
+  - analisis-de-empresas/34_colonial.md
+  - analisis-de-empresas/35_solaria.md
   - index.md
   - buscar.md
   - proximamente.md
@@ -132,6 +164,40 @@ required_snippets:
   - snippets/analisis-de-empresas/iberdrola/inspecciones-brasil.html
   - snippets/analisis-de-empresas/santander/gravity.html
   - snippets/analisis-de-empresas/santander/eficiencia.html
+  - snippets/analisis-de-empresas/arcelormittal/palanquillas.html
+  - snippets/analisis-de-empresas/ferrovial/peaje.html
+  - snippets/analisis-de-empresas/aena/escala.html
+  - snippets/analisis-de-empresas/repsol/pedidos.html
+  - snippets/analisis-de-empresas/endesa/diagnostico-turbina.html
+  - snippets/analisis-de-empresas/caixabank/canales.html
+  - snippets/analisis-de-empresas/caixabank/agentes.html
+  - snippets/analisis-de-empresas/bbva/navegacion-auc.html
+  - snippets/analisis-de-empresas/naturgy/inspeccion-dirigida.html
+  - snippets/analisis-de-empresas/amadeus/reserva-chat.html
+  - snippets/analisis-de-empresas/iag/puesto-conexion.html
+  - snippets/analisis-de-empresas/acs/ingresos-cartera.html
+  - snippets/analisis-de-empresas/acs/safet-coach.html
+  - snippets/analisis-de-empresas/telefonica/diseno-red.html
+  - snippets/analisis-de-empresas/cellnex/emplazamiento.html
+  - snippets/analisis-de-empresas/sabadell/dos-recuentos-fraude.html
+  - snippets/analisis-de-empresas/bankinter/firma-pendiente.html
+  - snippets/analisis-de-empresas/mapfre/solicitud-asistencia.html
+  - snippets/analisis-de-empresas/indra/registro-peaje.html
+  - snippets/analisis-de-empresas/acciona/aviso-desaladora.html
+  - snippets/analisis-de-empresas/puig/tono-y-compra.html
+  - snippets/analisis-de-empresas/redeia/prevision-eolica-redeol.html
+  - snippets/analisis-de-empresas/unicaja/consulta-gestion.html
+  - snippets/analisis-de-empresas/merlin/renta-y-capacidad.html
+  - snippets/analisis-de-empresas/acciona-energia/ensayo-y-puesta-en-marcha.html
+  - snippets/analisis-de-empresas/grifols/climatizacion-medida.html
+  - snippets/analisis-de-empresas/logista/primera-entrega-nacex.html
+  - snippets/analisis-de-empresas/enagas/alerta-y-revision.html
+  - snippets/analisis-de-empresas/acerinox/inspeccion-y-calidad-predictiva.html
+  - snippets/analisis-de-empresas/fluidra/alerta-y-ocupacion.html
+  - snippets/analisis-de-empresas/sacyr/video-parte.html
+  - snippets/analisis-de-empresas/rovi/acceso-y-contratos.html
+  - snippets/analisis-de-empresas/colonial-sfl/motores-y-control.html
+  - snippets/analisis-de-empresas/solaria/almacenar-y-vender.html
   - snippets/series_meta.html
   - snippets/articulos-tecnicos/voice-turn-taking-signals.html
   - snippets/articulos-tecnicos/voice-latency-critical-path.html

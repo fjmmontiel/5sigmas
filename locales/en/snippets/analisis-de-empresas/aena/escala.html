@@ -1,0 +1,42 @@
+<div class="company-figure aena-turn" data-demo="aena-turn" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.company-figure, .company-figure * { box-sizing: border-box; }
+.company-figure {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --blue: #324AB2;
+  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
+  padding: clamp(16px, 3vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .company-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
+.company-figure h3 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
+.company-figure h4 { margin: 0 0 6px; font-size: 19px; line-height: 1.2; }
+.company-figure p { margin: 6px 0; font-size: 15px; line-height: 1.45; }
+.company-figure .data { margin-top: 12px; font-size: 14px; }
+.company-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
+.aena-turn .phases { display: flex; justify-content: space-between; gap: 12px; border-bottom: 2px solid var(--blue); padding: 8px 0; font-weight: 750; }
+.aena-turn .lane { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 2fr); gap: 16px; padding: 14px 0; border-top: 1px solid var(--rule); align-items: start; }
+.aena-turn .lane:first-of-type { border-top: 0; }
+.aena-turn .events { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px; }
+.aena-turn .events span { border-left: 3px solid #26A69A; padding-inline: 8px; font-size: 15px; line-height: 1.2; }
+.aena-turn .scope { border-left: 3px dashed #FFB343; padding-left: 12px; }
+.aena-turn .award { padding-top: 12px; border-top: 1px solid var(--rule); }
+.aena-turn .award strong { display: block; color: var(--blue); font-size: clamp(24px, 4vw, 38px); line-height: 1.18; }
+@media (max-width: 760px) {
+  .aena-turn .lane { grid-template-columns: minmax(0,1fr); gap: 4px; }
+  .aena-turn .events { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+</style>
+  <h3>Watching a turnaround and coordinating departure are different tasks</h3>
+  <p>Aena reported a first video phase at Madrid, Barcelona and Palma in March 2026.</p>
+  <div class="phases"><span>Arrival at stand</span><span>Next departure</span></div>
+  <section class="lane"><h4>Video observation</h4><div class="events"><span>Chocks</span><span>Baggage</span><span>Refuelling</span><span>Catering</span></div></section>
+  <p class="scope">The connection between the video system and A-CDM remains unverified.</p>
+  <section class="lane"><h4>Turnaround coordination</h4><p>A-CDM lets partners share milestones and estimates. In Barcelona, the airline or handler updates the target off-block time (TOBT).</p></section>
+  <section class="lane"><h4>Departure clearance</h4><p>In Barcelona, air traffic control grants start-up clearance.</p></section>
+  <p class="award"><strong>€3,225,668.18 excl. VAT</strong>Contract award to Indra for the turnaround video system.</p>
+  <p class="data"><a href="https://www.aena.es/doc/detalleprensa/260316-aena-proyecto-analitica-video.pdf#page=1">Aena, March 2026</a> · <a href="https://www.indragroup.com/cms-content/2026/03/260316-NP-Indra-Plataforma-IA-aeropuertos-Aena-1.pdf#page=1">Indra, March 2026</a> · <a href="https://www.eurocontrol.int/concept/airport-collaborative-decision-making">EUROCONTROL · A-CDM</a> · <a href="https://aip.enaire.es/AIP/contenido_AIP/AD/AD2/LEBL/LE_AD_2_LEBL_es.html">Barcelona AIP</a> · <a href="https://contratacion.aena.es/contratacion/principal?idexp=9610161658&portal=infocontrato&tipoexp=417">Contract DIE-536/2023-2</a></p>
+</div>

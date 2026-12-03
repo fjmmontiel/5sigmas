@@ -1,0 +1,48 @@
+<figure class="indra-toll" data-demo="indra-toll" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.indra-toll, .indra-toll * { box-sizing: border-box; }
+.indra-toll {
+  --ink: #13223d; --sub: #425572; --link: #324ab2; --line: #bbc9de; --role: #adbde8;
+  --canvas: #f7f9fc; --panel: #fff; --tag: #e8eefb; --charge: #08786d; --help: #e2f2ef;
+  background: var(--canvas); color: var(--ink); margin: 0;
+  padding: clamp(17px, 4vw, 36px); border-top: 4px solid var(--link);
+}
+[data-md-color-scheme="slate"] .indra-toll {
+  --ink: #e9f1fb; --sub: #c3d0e4; --link: #a9bbff; --line: #7588a5; --role: #687ba4;
+  --canvas: #111b31; --panel: #192742; --tag: #243659; --charge: #76ddcb; --help: #1d3940;
+}
+.indra-toll h3 { margin: 0 0 .45rem; color: var(--ink); font-size: clamp(23px, 4vw, 33px); line-height: 1.12; }
+.indra-toll p { margin: 0; font-size: 15px; line-height: 1.43; }
+.indra-toll .toll-intro, .indra-toll .toll-source { color: var(--sub); }
+.indra-toll .toll-flow {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 22px; align-items: stretch; margin: 16px 0 13px;
+}
+.indra-toll .toll-role { position: relative; display: flex; flex-direction: column; border: 1px solid var(--line); background: var(--panel); min-width: 0; }
+.indra-toll .toll-role:first-child::after {
+  content: ''; position: absolute; top: 55%; left: 100%; width: 23px; border-top: 2px solid var(--line);
+}
+.indra-toll .toll-role h4 { border-bottom: 2px solid var(--role); background: var(--tag); margin: 0; padding: 9px 11px; font-size: 17px; color: var(--ink); line-height: 1.2; }
+.indra-toll .toll-role .body { padding: 9px 11px 11px; flex: 1; }
+.indra-toll .toll-role b { color: var(--link); display: block; }
+.indra-toll .toll-role .toll-record { padding: 8px 11px; border-top: 2px solid var(--role); font-weight: 750; margin-top: auto; line-height: 1.25; }
+.indra-toll .toll-dispute { background: var(--help); border-top: 2px dashed var(--charge); }
+.indra-toll .toll-dispute b { color: var(--charge); display: inline; }
+.indra-toll .toll-source { margin-top: 9px; font-size: 14px; }
+.indra-toll a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 620px) {
+  .indra-toll .toll-flow { grid-template-columns: minmax(0,1fr); gap: 15px; }
+  .indra-toll .toll-role:first-child::after { top: 100%; left: 20px; width: 0; height: 15px; border-left: 2px solid var(--line); border-top: 0; }
+}
+</style>
+  <h3>Quién interviene entre el paso y el cobro</h3>
+  <p class="toll-intro">El peaje sin barreras entró en operación en la I-485 de Carolina del Norte en febrero de 2026.</p>
+  <div class="toll-flow">
+    <section class="toll-role"><h4>Sistema de Indra</h4><p class="body"><b>Clasifica y asocia evidencias</b>El diseño combina la clase del vehículo con la imagen o la lectura del dispositivo de pago.</p><p class="toll-record">Registro del paso</p></section>
+    <section class="toll-role"><h4>Autoridad de peajes (NCTA)</h4><p class="body"><b>Gestiona el cargo</b>Aplica su tarifa y gestiona el cobro en cuenta o mediante una factura por correo.</p><p class="toll-record toll-dispute"><b>Si hay un error,</b> NC Quick Pass tramita la reclamación.</p></section>
+  </div>
+  <figcaption>
+    <p>La ficha del operador describe una tarifa programada según longitud, hora y día. La tarifa según el tráfico figura como futura al corte del 3 de diciembre de 2026.</p>
+    <p class="toll-source"><a href="https://www.ncdot.gov/about-us/board-offices/boards/turnpike-authority/Documents/2024-04-18-operations-committee-meeting-presentation.pdf#page=20">NCTA · diseño 2024</a> · <a href="https://www.ncquickpass.com/i-485-faq/">NC Quick Pass · tarifa</a> · <a href="https://www.ncdot.gov/divisions/turnpike/investor/Documents/2026-ncta-acfr.pdf#page=14">NCTA · FY26</a> · <a href="https://www.ncdot.gov/divisions/turnpike/Pages/toll-collection.aspx">NCDOT · cobro</a> · <a href="https://www.ncquickpass.com/dispute-a-toll/">NC Quick Pass · reclamar</a></p>
+  </figcaption>
+</figure>

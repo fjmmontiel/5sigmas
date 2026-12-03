@@ -1,0 +1,41 @@
+<div class="portfolio-figure fer-rtpf" data-demo="fer-rtpf" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.portfolio-figure, .portfolio-figure * { box-sizing: border-box; }
+.portfolio-figure {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --blue: #324AB2;
+  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
+  padding: clamp(16px, 3vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .portfolio-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
+.portfolio-figure h3 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
+.portfolio-figure h4 { margin: 0 0 8px; font-size: 19px; line-height: 1.25; }
+.portfolio-figure p { margin: 6px 0; font-size: 15px; line-height: 1.45; }
+.portfolio-figure .data { margin-top: 12px; font-size: 14px; }
+.portfolio-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
+.fer-rtpf .steps { display: grid; grid-template-columns: minmax(0,1fr) 21px minmax(0,1.3fr) 21px minmax(0,1fr); align-items: stretch; gap: 10px; margin: 16px 0; }
+.fer-rtpf .step { border-top: 3px solid var(--blue); padding: 10px 0; }
+.fer-rtpf .window { border-top: 3px dashed #FFB343; }
+.fer-rtpf .arrow { color: var(--blue); align-self: center; text-align: center; }
+.fer-rtpf .place { padding-top: 12px; border-top: 1px solid var(--rule); }
+@media (max-width: 750px) {
+  .fer-rtpf .steps { grid-template-columns: minmax(0,1fr); }
+  .fer-rtpf .arrow { transform: rotate(90deg); }
+}
+</style>
+  <h3>Cómo se aplica el ajuste temporal del peaje</h3>
+  <p>Secuencia descrita por Cintra en enero de 2022, sin duración a escala.</p>
+  <div class="steps">
+    <section class="step"><h4>Peaje dinámico de base</h4><p>El algoritmo paramétrico calcula el precio con señales de tráfico.</p></section>
+    <span class="arrow" aria-hidden="true">→</span>
+    <section class="step window"><h4>Ajuste RTPF</h4><p>El modelo estima cambios atípicos de propensión por acceso. Con peaje, tiempo ahorrado y franja como contexto, el precio puede subir o bajar durante un intervalo.</p></section>
+    <span class="arrow" aria-hidden="true">→</span>
+    <section class="step"><h4>Vuelve el algoritmo base</h4><p>Tras el ajuste puntual, el cálculo paramétrico retoma el control.</p></section>
+  </div>
+  <p class="place">LBJ, NTE y 35W TEXpress eran los tres corredores citados. La fuente no publica cuántas transacciones pasaron por el ajuste.</p>
+  <p class="data"><a href="https://www.ferrovial.com/blog/en/2022/01/how-machine-learning-is-leveling-up-cintras-real-time-dynamic-pricing/">Cintra, enero de 2022</a> · <a href="https://www.ferrovial.com/en-ca/business/projects/real-time-propensity-factor/">Ficha RTPF</a></p>
+</div>
