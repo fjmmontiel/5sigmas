@@ -1,7 +1,8 @@
 ---
-title: Análisis de empresas — la estrategia de IA bajo examen
+title: Análisis de empresas
 description: "Análisis profundos de estrategias empresariales de IA, con gráficas, fuentes públicas, interpretaciones identificadas y seguimiento de su evolución."
 lang: es
+seo_title: Inteligencia artificial en el IBEX 35
 date: 2026-11-08
 date_modified: 2026-11-08
 ---
@@ -17,10 +18,8 @@ puede alterar la IA. Examinamos recursos, procesos, organización, proveedores,
 clientes, riesgos y resultados. Contrastamos la tesis con sus limitaciones y
 con explicaciones alternativas.
 
-El IBEX 35 será nuestra primera colección. Cada entrega contará con un dossier
-completo acompañado de gráficas y diagramas explicativos, un carrusel de síntesis y fuentes comentadas, en español e inglés.
-La posición por capitalización aparecerá fechada y podrá actualizarse. El
-análisis conservará su identidad y su historial de revisiones.
+El IBEX 35 es nuestra primera colección. Cada empresa tiene un análisis en
+español e inglés, con gráficos, fecha de corte y fuentes abiertas.
 
 ## Cómo leer nuestros análisis
 
@@ -40,6 +39,42 @@ cambiado desde la revisión anterior. La falta de información pública limita
 nuestro análisis y no demuestra ausencia de actividad empresarial.
 
 
-## Primer análisis
+## Análisis del IBEX 35
 
-[Inditex y la IA: coordinar el negocio, transformar la experiencia](01_inditex.md). Aplicaciones, decisiones, capacidades, inversión y límites de la evidencia pública. Corte del análisis: 6 de noviembre de 2026.
+El orden sigue la capitalización al cierre del 30 de octubre de 2026. [BME](https://www.bolsasymercados.es/descargas/boletines/madrid/2026/10/30/1_7_0_20261030.pdf)
+
+1. [Inditex](01_inditex.md)
+2. [Iberdrola](02_iberdrola.md)
+3. [Santander](03_santander.md)
+4. [BBVA](04_bbva.md)
+5. [CaixaBank](05_caixabank.md)
+6. [Endesa](06_endesa.md)
+7. [ArcelorMittal](07_arcelormittal.md)
+8. [Aena](08_aena.md)
+9. [Ferrovial](09_ferrovial.md)
+10. [Repsol](10_repsol.md)
+11. [Naturgy](11_naturgy.md)
+12. [ACS](12_acs.md)
+13. [Amadeus](13_amadeus.md)
+14. [IAG](14_iag.md)
+15. [Telefónica](15_telefonica.md)
+16. [Cellnex](16_cellnex.md)
+17. [Banco Sabadell](17_sabadell.md)
+18. [Bankinter](18_bankinter.md)
+19. [Mapfre](19_mapfre.md)
+20. [Indra](20_indra.md)
+21. [ACCIONA](21_acciona.md)
+22. [Puig](22_puig.md)
+23. [Redeia](23_redeia.md)
+24. [Unicaja](24_unicaja.md)
+25. [MERLIN Properties](25_merlin.md)
+26. [ACCIONA Energía](26_acciona-energia.md)
+27. [Grifols](27_grifols.md)
+28. [Logista](28_logista.md)
+29. [Enagás](29_enagas.md)
+30. [Acerinox](30_acerinox.md)
+31. [Fluidra](31_fluidra.md)
+32. [Sacyr](32_sacyr.md)
+33. [ROVI](33_rovi.md)
+34. [Colonial SFL](34_colonial.md)
+35. [Solaria](35_solaria.md)

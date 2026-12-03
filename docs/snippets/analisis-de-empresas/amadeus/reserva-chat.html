@@ -1,0 +1,77 @@
+<figure class="amadeus-route" data-demo="amadeus-route" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.amadeus-route, .amadeus-route * { box-sizing: border-box; }
+.amadeus-route {
+  --ink: #13223d; --sub: #415470; --link: #324ab2; --line: #c4cfdf;
+  --canvas: #f7f9fc; --panel: #fff; --chat: #e8eefc; --service: #087b72;
+  margin: 0; padding: clamp(17px, 4vw, 36px);
+  background: var(--canvas); color: var(--ink); border-top: 4px solid var(--link);
+}
+[data-md-color-scheme="slate"] .amadeus-route {
+  --ink: #e9f1fb; --sub: #c0cde0; --link: #a7b9ff; --line: #586986;
+  --canvas: #111b31; --panel: #192742; --chat: #26375a; --service: #72dfcb;
+}
+.amadeus-route h3 { margin: 0 0 .45rem; color: var(--ink); font-size: clamp(23px, 4vw, 34px); line-height: 1.12; }
+.amadeus-route p { margin: 0; font-size: 15px; line-height: 1.45; }
+.amadeus-route .route-intro, .amadeus-route .route-source { color: var(--sub); }
+.amadeus-route .route-chat {
+  border-radius: 14px 14px 14px 3px; background: var(--chat);
+  margin: 22px 0 0; padding: 12px 16px; width: fit-content; max-width: 100%;
+}
+.amadeus-route .route-chat b { display: block; color: var(--link); font-size: 13px; letter-spacing: .04em; }
+.amadeus-route .route-chat span { font-size: 17px; }
+.amadeus-route .route-lanes {
+  display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  column-gap: 22px; padding-top: 28px; position: relative; margin-bottom: 14px;
+}
+.amadeus-route .route-lanes::before {
+  content: ''; position: absolute; inset: 0 auto auto 24px;
+  height: 14px; border-left: 2px solid var(--line);
+}
+.amadeus-route .route-lanes::after {
+  content: ''; position: absolute; inset: 14px 20% auto 24px;
+  height: 14px; border-top: 2px solid var(--line); border-right: 2px solid var(--line);
+}
+.amadeus-route .route-lane:first-child::before {
+  content: ''; position: absolute; inset: 14px auto auto 24px;
+  height: 14px; border-left: 2px solid var(--line);
+}
+.amadeus-route .route-lane {
+  background: var(--panel); border: 1px solid var(--line); padding: 12px;
+}
+.amadeus-route .route-lane h4 { margin: 0 0 9px; color: var(--ink); font-size: 17px; line-height: 1.2; }
+.amadeus-route .route-entry {
+  display: grid; grid-template-columns: 31px minmax(0, 1fr);
+  align-items: start; gap: 8px; padding: 7px 0;
+}
+.amadeus-route .route-entry b { display: block; line-height: 1.22; font-size: 15px; }
+.amadeus-route .route-entry span:last-child { color: var(--sub); display: block; font-size: 14px; line-height: 1.28; }
+.amadeus-route .route-swatch { margin-top: 8px; border-top: 2px solid var(--link); }
+.amadeus-route .route-swatch.adding { border-top-style: dashed; }
+.amadeus-route .route-swatch.fallback { border-color: var(--service); border-top-style: dotted; }
+.amadeus-route .route-source { margin-top: 8px; font-size: 14px; }
+.amadeus-route a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 575px) {
+  .amadeus-route .route-lanes { grid-template-columns: minmax(0, 1fr); row-gap: 9px; padding: 14px 0 0 15px; }
+  .amadeus-route .route-lanes::before { inset: 0 auto 0 5px; height: auto; }
+  .amadeus-route .route-lanes::after { display: none; }
+  .amadeus-route .route-lane { position: relative; }
+  .amadeus-route .route-lane:first-child::before,
+  .amadeus-route .route-lane:last-child::before {
+    content: ''; position: absolute; inset: 15px auto auto -11px;
+    width: 10px; height: 0; border-top: 2px solid var(--line); border-left: 0;
+  }
+  .amadeus-route .route-lane:last-child::after {
+    content: ''; position: absolute; inset: 17px auto -1px -11px;
+    width: 2px; background: var(--canvas);
+  }
+}
+</style>
+  <h3>Qué había detrás del chat de reservas de McKinsey</h3>
+  <p class="route-intro">El caso de SkyLink documenta dos funciones que el viajero no ve al iniciar la reserva.</p>
+  <p class="route-chat"><b>Chat de trabajo</b><span>SkyLink</span></p><div class="route-lanes"><section class="route-lane"><h4>Contenido para reservar</h4><div class="route-entry"><span class="route-swatch " aria-hidden="true"></span><div><b>Sabre</b><span>Contenido de agencia en uso</span></div></div><div class="route-entry"><span class="route-swatch adding" aria-hidden="true"></span><div><b>Amadeus</b><span>En incorporación para Europa</span></div></div></section><section class="route-lane"><h4>Asistencia cuando no hay autoservicio</h4><div class="route-entry"><span class="route-swatch fallback" aria-hidden="true"></span><div><b>Amex GBT</b><span>Atiende la reserva</span></div></div></section></div>
+  <figcaption>
+    <p>El caso no cuantifica el reparto por proveedor tras la compra de SkyLink por Amadeus.</p>
+    <p class="route-source"><a href="https://www.tryskylink.com/case-studies/mcKinsey">SkyLink · caso McKinsey</a> · <a href="https://amadeus.com/en/newsroom/press-releases/skylink-ai-acquisition">Adquisición, febrero de 2026</a></p>
+  </figcaption>
+</figure>

@@ -1,0 +1,28 @@
+<figure class="fluidra-pool" data-demo="fluidra-pool" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.fluidra-pool { margin: 0; padding: 17px; border-top: 4px solid var(--fp-blue); background: var(--fp-bg); color: var(--fp-ink); line-height: 1.42; --fp-bg: #f5f8fc; --fp-ink: #17243b; --fp-soft: #3a4d6c; --fp-blue: #233992; --fp-blue-bg: #e6ecfa; --fp-teal: #07695e; --fp-teal-bg: #e1efec; --fp-stroke: #5f77a4; }
+[data-md-color-scheme="slate"] .fluidra-pool { --fp-bg: #131e31; --fp-ink: #ecf2ff; --fp-soft: #c3d1e8; --fp-blue: #b6c8ff; --fp-blue-bg: #233555; --fp-teal: #8fe6d5; --fp-teal-bg: #183937; --fp-stroke: #9eb2d8; }
+.fluidra-pool h3 { margin: 0 0 6px; font-size: clamp(20px,3vw,27px); line-height: 1.15; }
+.fluidra-pool p { margin: 0; }
+.fluidra-pool .lead-in,.fluidra-pool .figure-note { color: var(--fp-soft); font-size: 15px; }
+.fluidra-pool .pool-root { display: inline-block; margin: 16px 0 0; padding: 8px 11px; border: 1px solid var(--fp-stroke); color: var(--fp-blue); font-size: 16px; }
+.fluidra-pool .pool-fork { position: relative; padding: 10px 0 0 26px; }
+.fluidra-pool .pool-fork::before { position: absolute; content: ''; top: 0; left: 11px; bottom: 0; border-left: 2px solid var(--fp-stroke); }
+.fluidra-pool .pool-output { position: relative; margin-bottom: 10px; padding: 9px 10px 10px; background: var(--fp-blue-bg); font-size: 15px; }
+.fluidra-pool .pool-output::before { position: absolute; content: ''; top: 0; left: -15px; width: 15px; border-top: 2px solid var(--fp-stroke); }
+.fluidra-pool .pool-output:last-child { background: var(--fp-teal-bg); }
+.fluidra-pool .pool-output:last-child::after { position: absolute; content: ''; top: 2px; left: -15px; bottom: -1px; border-left: 2px solid var(--fp-bg); }
+.fluidra-pool .pool-output b { display: block; color: var(--fp-blue); font-weight: 780; }
+.fluidra-pool .pool-output:last-child b { color: var(--fp-teal); }
+.fluidra-pool .pool-source { margin-top: 8px; font-size: 14px; }
+.fluidra-pool .pool-source a { color: var(--fp-blue); text-decoration: underline; text-underline-offset: 2px; }
+</style>
+  <h3>Two uses of pool observations</h3>
+  <p class="lead-in">Documented at the main pool at Mildenhall Hub, operated by Abbeycroft.</p>
+  <b class="pool-root">Pool cameras</b>
+  <div class="pool-fork"><div class="pool-output"><b>Alert to lifeguard</b><p>The lifeguard can check what is happening and decide how to respond.</p></div><div class="pool-output"><b>Occupancy by area and at peak times</b><p>The operator uses this information to plan lane-swimming sessions.</p></div></div>
+  <figcaption>
+    <p class="figure-note">The case describes a system in service and gives no comparable series of alerts, response times or incidents.</p>
+    <p class="pool-source"><a href="https://www.westsuffolk.gov.uk/news/pr20241203ws02.cfm">RLSS UK / West Suffolk · Mildenhall</a></p>
+  </figcaption>
+</figure>

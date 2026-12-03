@@ -1,0 +1,87 @@
+<div class="acs-safet" data-demo="acs-safet" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+
+@scope (.acs-safet) {
+  :scope {
+    --ink: #0f172a;
+    --canvas: #f7f9fc;
+    --blue: #324ab2;
+    --teal: #16786f;
+    --amber: #ffb343;
+    --amber-text: #8a5000;
+    --rule: color-mix(in srgb, var(--ink) 23%, transparent);
+    background: var(--canvas);
+    color: var(--ink);
+    box-sizing: border-box;
+    padding: clamp(17px, 3vw, 32px);
+    border-top: 4px solid var(--blue);
+    margin-block: 1.65rem;
+    font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  h3 { margin: 0 0 7px; color: inherit; font-size: clamp(22px, 3vw, 32px); line-height: 1.12; font-weight: 780; letter-spacing: -.025em; }
+  h4 { margin: 0 0 8px; color: inherit; font-size: 19px; line-height: 1.25; }
+  p { margin: 0 0 8px; font-size: 16px; line-height: 1.45; }
+  .source { color: inherit; margin: 16px 0 0; font-size: 14px; }
+  .source a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: .17em; }
+  .source a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+}
+[data-md-color-scheme="slate"] .acs-safet {
+  --ink: #e2e8f0;
+  --canvas: #0b1220;
+  --blue: #97a8ff;
+  --teal: #61c5b9;
+  --amber-text: #ffd18b;
+}
+
+@scope (.acs-safet) {
+  .steps { display: grid; grid-template-columns: minmax(0, 2fr) minmax(150px, 1fr); gap: clamp(16px, 2.8vw, 28px); margin-block: 17px 0; }
+  .steps h4 { margin: 0 0 10px; }
+  .trail { list-style: none; padding: 0; margin: 0; }
+  .trail li {
+    margin: 0 0 0 9px;
+    border-left: 2px solid var(--teal);
+    padding: 0 0 15px 20px;
+    position: relative;
+    font-size: 16px;
+    line-height: 1.35;
+  }
+  .trail li::before {
+    content: "";
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    border-radius: 100%;
+    background: var(--teal);
+    left: -5.5px;
+    top: .36em;
+  }
+  .trail li:last-child { padding-bottom: 1px; border-color: transparent; }
+  .trail b { display: block; margin-bottom: 3px; }
+  .boundary { padding-left: 16px; border-left: 3px dashed var(--amber-text); }
+  .boundary ul { margin: 0; padding-left: 18px; font-size: 16px; line-height: 1.4; }
+  .boundary li { margin: 0 0 7px; }
+  @media (max-width: 640px) {
+    .steps { grid-template-columns: minmax(0, 1fr); }
+    .boundary { padding: 10px 0 0; border-left: 0; border-top: 3px dashed var(--amber-text); }
+  }
+}
+</style>
+  <h3>SafeT Coach prepara la consulta de seguridad</h3>
+  <p>Turner · laboratorio universitario sin identificar · caso publicado en mayo de 2026</p>
+  <div class="steps">
+    <section>
+      <h4>Secuencia que describe Turner</h4>
+      <ol class="trail">
+        <li><b>Darren Dreas, jefe de obra</b>Consulta si un hueco vertical requiere permiso como espacio confinado.</li>
+        <li><b>SafeT Coach</b>Devuelve un flujo de decisión, una lista de comprobación y referencias a las normas.</li>
+        <li><b>Consulta con la subcontrata</b>Dreas comenta la consulta con el responsable de seguridad de la subcontrata.</li>
+      </ol>
+    </section>
+    <section class="boundary">
+      <h4>La fuente deja abiertas tres preguntas</h4>
+      <ul><li>Clasificación final del hueco</li><li>Autorización del trabajo</li><li>Efecto sobre incidentes</li></ul>
+    </section>
+  </div>
+  <p class="source"><a href="https://www.turnerconstruction.com/insights/turner-provides-ai-powered-safety-tool-to-the-construction-industry">Turner · SafeT Coach, 4 de mayo de 2026</a></p>
+</div>

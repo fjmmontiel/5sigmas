@@ -1,0 +1,66 @@
+<figure class="naturgy-inspection" data-demo="naturgy-inspeccion" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+
+.naturgy-inspection, .naturgy-inspection * { box-sizing: border-box; }
+.naturgy-inspection {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --blue: #324ab2;
+  --teal: #15756a;
+  --muted: #43566d;
+  --tint: #e7eefb;
+  --divider: #9aa8bb;
+  margin: 0;
+  padding: clamp(16px, 3.2vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .naturgy-inspection {
+  --ink: #e2e8f0;
+  --canvas: #101927;
+  --blue: #91b5ff;
+  --teal: #6de0d0;
+  --muted: #bdcbe0;
+  --tint: #21314b;
+  --divider: #879ab4;
+}
+.naturgy-inspection h3 { margin: 0 0 20px; font-size: clamp(23px, 3vw, 33px); line-height: 1.14; }
+.naturgy-inspection strong { display: block; font-size: 15px; line-height: 1.2; }
+.naturgy-inspection p { color: var(--muted); font-size: 14px; line-height: 1.4; margin: 5px 0 0; }
+.naturgy-inspection .inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.naturgy-inspection .input { display: flex; flex-direction: column; min-width: 0; padding: 10px 0; border-top: 3px solid var(--teal); }
+.naturgy-inspection .input:first-child .reading { background: var(--teal); }
+.naturgy-inspection .reading { display: flex; gap: 4px; min-height: 7px; margin: auto 0 0; }
+.naturgy-inspection .input p { padding-bottom: 8px; }
+.naturgy-inspection .reading span { flex: 1; background: var(--blue); }
+.naturgy-inspection .input + .input { border-top: 3px dashed var(--blue); }
+.naturgy-inspection .join { position: relative; margin-inline: 25%; height: 15px; border: 2px solid var(--blue); border-top: 0; }
+.naturgy-inspection .join::after { content: ""; position: absolute; top: 100%; left: 50%; height: 10px; border-left: 2px solid var(--blue); }
+.naturgy-inspection .model { margin-top: 10px; background: var(--tint); padding: 10px 12px; border-left: 4px solid var(--blue); }
+.naturgy-inspection .verify { display: grid; grid-template-columns: 1fr 24px 1fr; gap: 6px; align-items: center; margin-top: 14px; }
+.naturgy-inspection .alert { padding: 8px; border: 2px dashed var(--divider); }
+.naturgy-inspection .visit { padding: 8px; border-left: 4px solid var(--teal); }
+.naturgy-inspection .direction { color: var(--blue); font-size: 23px; font-weight: 780; text-align: center; }
+.naturgy-inspection .scope { border-top: 1px solid var(--divider); margin-top: 16px; padding-top: 8px; }
+.naturgy-inspection .source { margin-top: 8px; }
+.naturgy-inspection a { color: var(--blue); text-underline-offset: 3px; }
+
+</style>
+  <h3>How meter readings guide inspections</h3>
+  <div class="inputs">
+    <div class="input"><strong>Feeder sensor</strong><p>Aggregate energy across several meters</p><div class="reading" aria-hidden="true"></div></div>
+    <div class="input"><strong>Smart meter</strong><p>Energy recorded for each supply point</p><div class="reading" aria-hidden="true"><span></span><span></span><span></span></div></div>
+  </div>
+  <div class="join" aria-hidden="true"></div>
+  <div class="model"><strong>UFD and Ariadna Grid model</strong><p>Compares estimated consumption for each meter with its recorded energy.</p></div>
+  <div class="verify">
+    <div class="alert"><strong>Possible tampering alert</strong></div>
+    <span class="direction" aria-hidden="true">→</span>
+    <div class="visit"><strong>Targeted inspection</strong><p>Check the finding in the field</p></div>
+  </div>
+  <figcaption class="scope">
+    <p>UFD reported more than 3 million meters monitored and tens of targeted inspections per week in June 2025.</p>
+    <p class="source"><a href="https://www.edsoforsmartgrids.eu/content/uploads/2025/06/17.-e.dso-success-cases_ufd_fraud_detection-v1.0.pdf">UFD and E.DSO · technical case, pp. 1–3</a></p>
+  </figcaption>
+</figure>

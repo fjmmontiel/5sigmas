@@ -1,0 +1,36 @@
+<div class="puig-choice" data-demo="puig-choice" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.puig-choice {
+  --ink: #17233a;
+  --canvas: #f7f9fc;
+  --blue: #324ab2;
+  --accent: #05766b;
+  --muted: #64748b;
+  --fill: #e7eef9;
+  background: var(--canvas);
+  color: var(--ink);
+  border-top: 4px solid var(--blue);
+  padding: clamp(16px, 3vw, 36px);
+}
+[data-md-color-scheme="slate"] .puig-choice {
+  --ink: #e8eef8;
+  --canvas: #0c1525;
+  --blue: #89b1ff;
+  --accent: #68ded0;
+  --muted: #abb9cb;
+  --fill: #17253f;
+}
+.puig-choice h3 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 780; }
+.puig-choice p { margin: 6px 0; font-size: 15px; line-height: 1.4; }
+.puig-choice .steps { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin: 18px 0 12px; }
+.puig-choice .steps > div { background: var(--fill); padding: 8px 10px; border-top: 2px solid var(--blue); }
+.puig-choice .tag { border: 2px dashed var(--muted); padding: 10px 12px; }
+.puig-choice .tag strong { color: var(--accent); display: block; font-size: clamp(27px, 5vw, 44px); line-height: 1.1; }
+.puig-choice .source { margin-top: 15px; font-size: 14px; }
+</style>
+<h3>What the shade finder’s 98% measures</h3>
+<p>Charlotte Tilbury publishes it for customers who buy.</p>
+<div class="steps"><div><strong>Choosing a shade</strong><p>The finder uses questions and a photo to suggest a product.</p></div><div><strong>Deciding whether to buy</strong><p>A person can buy, choose another product or leave.</p></div></div>
+<div class="tag"><strong>98%</strong><p>The footnote refers to 66,896 complexion matches in May and June 2025 and purchases without a return. The page gives no independent assessment of how well each shade matched.</p></div>
+<p class="source"><a href="https://www.charlottetilbury.com/us/content/beauty-tools/concealer-shade-finder">Charlotte Tilbury · concealer finder, claim footnote</a></p>
+</div>

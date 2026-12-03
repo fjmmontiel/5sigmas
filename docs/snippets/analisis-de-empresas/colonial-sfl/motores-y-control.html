@@ -1,0 +1,39 @@
+<figure class="colonial-motors" data-demo="colonial-motors" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.colonial-motors, .colonial-motors * { box-sizing: border-box; }
+.colonial-motors {
+  --ink: #0f172a; --muted: #43566d; --canvas: #f7f9fc; --reported: #edf2fb; --line: #324ab2; --second: #e6f4f2; --teal: #15776e; --divider: #9aa8bb; --track: #cdd8e9;
+  margin: 0; padding: clamp(16px, 3.2vw, 36px);
+  color: var(--ink); background: var(--canvas); border-top: 4px solid var(--line);
+}
+[data-md-color-scheme="slate"] .colonial-motors {
+  --ink: #e2e8f0; --muted: #bdcbe0; --canvas: #101927; --reported: #222f46; --line: #91b5ff; --second: #19383b; --teal: #6de0d0; --divider: #879ab4; --track: #40506a;
+}
+.colonial-motors h3 { margin: 0; font-size: clamp(23px, 3.5vw, 34px); line-height: 1.12; color: var(--ink); }
+.colonial-motors h4 { margin: 0 0 10px; color: var(--ink); font-size: 16px; line-height: 1.24; }
+.colonial-motors p { margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.colonial-motors .motor-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-top: 16px; }
+.colonial-motors .motor-site { min-width: 0; padding: 12px; border-top: 3px solid var(--line); background: var(--reported); }
+.colonial-motors .motor-site + .motor-site { border-color: var(--teal); background: var(--second); }
+.colonial-motors .motor-row { display: grid; grid-template-columns: 70px minmax(0,1fr) 55px; gap: 6px; align-items: center; font-size: 13px; line-height: 1.2; }
+.colonial-motors .motor-row + .motor-row { margin-top: 8px; }
+.colonial-motors .motor-row b { text-align: right; white-space: nowrap; }
+.colonial-motors .track { height: 8px; background: var(--track); border-left: 1px solid var(--ink); }
+.colonial-motors .track i { display: block; height: 100%; width: var(--fill); background: var(--line); }
+.colonial-motors .motor-site + .motor-site .track i { background: var(--teal); }
+.colonial-motors .scale { color: var(--muted); }
+.colonial-motors figcaption { margin-top: 15px; padding-top: 7px; border-top: 1px solid var(--divider); text-align: left; }
+.colonial-motors a { color: var(--line); text-underline-offset: 3px; }
+@media (max-width: 550px) {
+  .colonial-motors .motor-grid { grid-template-columns: 1fr; gap: 8px; }
+}
+</style>
+  <h3>Cuatro motores en dos oficinas</h3>
+  <p>Piloto de 2022 · reducción de consumo eléctrico tras cambiar el motor y su control</p>
+  <div class="motor-grid">
+<section class="motor-site"><h4>Diagonal 682 · Barcelona</h4><div class="motor-row"><span>Impulsión</span><div class="track" aria-hidden="true"><i style="--fill: 98.25%"></i></div><b>39,3 %</b></div><div class="motor-row"><span>Extracción</span><div class="track" aria-hidden="true"><i style="--fill: 84.75%"></i></div><b>33,9 %</b></div></section>
+<section class="motor-site"><h4>Miguel Ángel 11 · Madrid</h4><div class="motor-row"><span>Impulsión</span><div class="track" aria-hidden="true"><i style="--fill: 95.75%"></i></div><b>38,3 %</b></div><div class="motor-row"><span>Extracción</span><div class="track" aria-hidden="true"><i style="--fill: 84.50%"></i></div><b>33,8 %</b></div></section>
+  </div>
+  <p class="scale">Reducción del consumo eléctrico de cada motor. Escala común 0–40 %.</p>
+  <figcaption><p>Colonial comunicó un 36 % de ahorro medio en el piloto. Las cifras corresponden a los motores ensayados. La documentación no identifica un efecto propio de la IA.</p><p><a href="https://www.colonial-sfl.com/blog/colonial-alcanza-un-nuevo-nivel-de-eficiencia-energetica-de-la-mano-de-future-motors">Colonial · caso Future Motors</a> · <a href="https://media.timtul.com/media/web_asociacion3e/2022%20Folleto%20Finalistas%20premios_vfinal_20240927110748.pdf#page=29">A3E · ficha del piloto, p. 29</a></p></figcaption>
+</figure>

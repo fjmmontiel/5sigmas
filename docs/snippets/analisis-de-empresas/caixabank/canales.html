@@ -1,0 +1,39 @@
+<div class="cb-figure" data-demo="caixabank-canales" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.cb-figure, .cb-figure * { box-sizing: border-box; }
+.cb-figure {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --blue: #324AB2;
+  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
+  padding: clamp(16px, 3vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .cb-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
+.cb-figure h3 { margin: 0 0 12px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
+.cb-figure h4 { margin: 0 0 6px; font-size: 18px; line-height: 1.2; }
+.cb-figure p { margin: 5px 0; font-size: 15px; line-height: 1.45; }
+.cb-figure .data { margin-top: 18px; padding-top: 11px; border-top: 1px solid var(--rule); font-size: 14px; }
+.cb-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
+.cb-figure .lane { margin-top: 16px; border-top: 1px solid var(--rule); padding-top: 12px; }
+.cb-figure .flow { display: grid; grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr); align-items: center; gap: 8px; padding: 10px 0; }
+.cb-figure .flow > div { min-width: 0; padding: 9px 10px; border-left: 3px solid var(--blue); }
+.cb-figure .arrow { text-align: center; color: var(--blue); }
+.cb-figure .forecast { padding: 10px 12px; border-left: 3px dashed #FFB343; }
+.cb-figure .milestone { display: grid; grid-template-columns: minmax(68px, .7fr) minmax(0, 4fr); gap: 16px; padding-block: 10px; border-top: 1px solid var(--rule); }
+.cb-figure .year { color: var(--blue); font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.cb-figure .amount { color: var(--blue); font-weight: 800; }
+@media (max-width: 690px) {
+  .cb-figure .flow { grid-template-columns: minmax(0, 1fr); }
+  .cb-figure .arrow { transform: rotate(90deg); }
+}
+</style>
+<h3>De informatizar la oficina a compartir plataforma</h3>
+<section class="milestone"><b class="year">1962</b><div><h4>Contabilidad electrónica</h4><p>La entidad informatiza una función interna.</p></div></section>
+<section class="milestone"><b class="year">1969</b><div><h4>Oficinas conectadas en tiempo real</h4><p>El terminal de oficina opera con el ordenador central.</p></div></section>
+<section class="milestone"><b class="year">1998</b><div><h4>Línea Abierta llega a internet</h4><p>El cliente puede operar por banca en línea.</p></div></section>
+<section class="milestone"><b class="year">2021</b><div><h4>Una plataforma y un catálogo con Bankia</h4><p>CaixaBank declaró <strong class="amount">10,4 PB</strong> de información migrada.</p></div></section>
+<p class="data"><a href="https://www.caixabank.com/deployedfiles/comunicacion/Estaticos/pdf/Historia_ES_2018_01.pdf#page=4">Historia del grupo</a> · <a href="https://www.caixabank.com/deployedfiles/caixabank/Estaticos/PDFs/Informacion_accionistas_inversores/Informacion_Economica_Financiera/CaixaBank2012_es.pdf#page=72">Informe 2012</a> · <a href="https://www.caixabank.com/docs/comunicacion/71613.pdf#page=1">Integración con Bankia, 2021</a></p>
+</div>

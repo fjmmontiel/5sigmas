@@ -1,0 +1,36 @@
+<figure class="acciona-alert" data-demo="acciona-aviso" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.acciona-alert, .acciona-alert * { box-sizing: border-box; }
+.acciona-alert {
+  --ink: #0f172a; --muted: #43566d; --canvas: #f7f9fc; --lane: #edf2fb; --line: #324ab2; --muted-lane: #e9eef5; --divider: #9aa8bb;
+  margin: 0; padding: clamp(16px, 3.2vw, 36px);
+  color: var(--ink); background: var(--canvas); border-top: 4px solid var(--line);
+}
+[data-md-color-scheme="slate"] .acciona-alert {
+  --ink: #e2e8f0; --muted: #bdcbe0; --canvas: #101927; --lane: #222f46; --line: #91b5ff; --muted-lane: #1c2839; --divider: #879ab4;
+}
+.acciona-alert h3 { margin: 0; font-size: clamp(23px, 3.5vw, 34px); line-height: 1.12; color: var(--ink); }
+.acciona-alert p { margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.acciona-alert .compare { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 18px 0 0; padding: 0; list-style: none; }
+.acciona-alert .compare li { margin: 0; padding: 12px; border-top: 3px solid var(--line); background: var(--lane); line-height: 1.2; }
+.acciona-alert .compare li:first-child { border-top-color: var(--divider); background: var(--muted-lane); }
+.acciona-alert .sample { padding: 12px; border: 2px solid var(--line); margin-top: 12px; }
+.acciona-alert .sample b { display: block; }
+.acciona-alert figcaption { margin-top: 16px; padding-top: 8px; border-top: 1px solid var(--divider); text-align: left; }
+.acciona-alert a { color: var(--line); text-underline-offset: 3px; }
+@media (max-width: 550px) {
+  .acciona-alert .compare { grid-template-columns: 1fr; gap: 8px; }
+  .acciona-alert .compare li { border-top: 0; border-left: 3px solid var(--line); }
+  .acciona-alert .compare li:first-child { border-left-color: var(--divider); }
+}
+</style>
+  <h3>¿Qué aporta el modelo al aviso?</h3>
+  <p>Comparación propuesta para el piloto de Tampa Bay</p>
+  <ol class="compare">
+    <li><b>Instrumentos</b><p>Monitorización habitual en la planta.</p></li>
+    <li><b>Regla</b><p>Una regla sencilla con datos de la bahía.</p></li>
+    <li><b>Modelo</b><p>Aprendizaje automático con los mismos datos de la bahía.</p></li>
+  </ol>
+  <div class="sample"><b>Mismos episodios confirmados</b><p>Adelanto de un aviso válido · omisiones · avisos falsos por día</p></div>
+  <figcaption><p>El piloto comunicó ≥2 h frente a los instrumentos de planta. La prueba propuesta añade una regla con los mismos datos externos que recibe el modelo.</p><p><a href="https://www.acciona.com/es/actualidad/noticias/acciona-desarrolla-sistema-predictivo-garantizar-calidad-agua-plantas-tratamiento">ACCIONA · piloto de Tampa Bay, enero de 2026</a></p></figcaption>
+</figure>

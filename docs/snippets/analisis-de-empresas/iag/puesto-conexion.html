@@ -1,0 +1,43 @@
+<div class="iag-stands" data-demo="iag-stands" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.iag-stands {
+  --ink: #17233a;
+  --canvas: #f7f9fc;
+  --blue: #324ab2;
+  --mark: #00796b;
+  --panel: #e9eef8;
+  --rule: color-mix(in srgb, var(--ink) 27%, transparent);
+  background: var(--canvas);
+  color: var(--ink);
+  padding: clamp(16px, 3vw, 36px);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .iag-stands {
+  --ink: #e8eef8;
+  --canvas: #0c1525;
+  --blue: #89b1ff;
+  --mark: #68ded0;
+  --panel: #17253f;
+}
+.iag-stands h3 { margin: 0 0 6px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 780; }
+.iag-stands h4 { margin: 0 0 .25em; font-size: 16px; }
+.iag-stands p { margin: 6px 0; font-size: 15px; line-height: 1.38; }
+.iag-stands .experiment { margin: 18px 0 0; border-top: 2px solid var(--blue); padding-top: 10px; }
+.iag-stands .conditions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin: 10px 0 16px; }
+.iag-stands .conditions p { margin: 0; background: var(--panel); padding: 10px; font-weight: 700; }
+.iag-stands .conditions p + p { border-inline-start: 2px solid var(--blue); }
+.iag-stands .target { border-block: 1px solid var(--rule); border-inline-start: 3px solid var(--mark); padding: 8px 0 8px 12px; }
+.iag-stands .target strong { color: var(--mark); }
+.iag-stands .other { margin: 12px 0; }
+.iag-stands .source { border-top: 1px solid var(--rule); padding-top: 10px; font-size: 14px; }
+</style>
+<h3>¿Cambiar de puesto salva la conexión?</h3>
+<p>Prueba propuesta para vuelos entrantes con pasajeros en conexión y al menos dos puestos factibles.</p>
+<div class="experiment">
+  <h4>Bancos de conexiones comparables</h4>
+  <div class="conditions"><p>Asignación habitual</p><p>Asignación con recomendación</p></div>
+  <div class="target"><p><strong>Conexiones perdidas por pasajero elegible</strong><br>Registrar también la asignación efectiva y las razones para cambiar la propuesta.</p></div>
+  <p class="other">Comprobar el equipaje, la espera por el puesto y los retrasos trasladados al siguiente vuelo.</p>
+</div>
+<p class="source"><a href="https://mediacentre.britishairways.com/pressrelease/details/22785">British Airways · aplicación de puestos, mayo de 2025</a></p>
+</div>

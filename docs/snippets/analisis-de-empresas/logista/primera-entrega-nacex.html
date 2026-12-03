@@ -1,0 +1,53 @@
+<figure class="logista-delivery" data-demo="logista-delivery" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.logista-delivery, .logista-delivery * { box-sizing: border-box; }
+.logista-delivery {
+  --paper: #f7f5ff; --ink: #1b2045; --muted: #435474; --purple: #3c42a3; --teal: #12675e;
+  --rule: #a9adcc; --orange: #844513;
+  --lane-h: 50px; --value-pad: 12px; --dot-size: 10px;
+  --axis-gap: 6px; --axis-size: 14px; --key-gap: 12px; --key-size: 15px; --dash-size: 24px;
+  background: var(--paper); color: var(--ink); border-top: 4px solid var(--purple); margin: 0;
+  padding: clamp(17px, 3.8vw, 33px); font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+[data-md-color-scheme="slate"] .logista-delivery {
+  --paper: #11152b; --ink: #edf0ff; --muted: #bac6e2; --purple: #b7bcff; --teal: #92dbce;
+  --rule: #69749c; --orange: #ffd18b;
+}
+.logista-delivery .delivery-chart { max-width: 39em; margin-top: 13px; font-size: 17px; }
+.logista-delivery h3 { margin: 0 0 5px; font-size: clamp(22px, 3.4vw, 33px); color: inherit; line-height: 1.14; letter-spacing: -.025em; }
+.logista-delivery p { margin: 0; font-size: 15px; line-height: 1.4; }
+.logista-delivery .context { margin-top: 16px; padding-top: 10px; border-top: 2px dashed var(--rule); }
+.logista-delivery figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
+.logista-delivery a { color: var(--purple); text-decoration: underline; text-underline-offset: .15em; }
+.logista-delivery a:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
+
+.logista-delivery .delivery-chart { --target: 65%; --earlier: 45%; --latest: 70%; }
+.logista-delivery .delivery-chart .plot { position: relative; }
+.logista-delivery .delivery-chart .target-line { position: absolute; inset: 0 auto 0 calc(var(--target) - 1px); border-left: 2px dashed var(--orange); z-index: 1; pointer-events: none; }
+.logista-delivery .delivery-chart .lane { position: relative; height: var(--lane-h); display: flex; align-items: center; border-bottom: 1px solid var(--rule); }
+.logista-delivery .delivery-chart .lane strong { color: var(--muted); line-height: 1; }
+.logista-delivery .delivery-chart .value { position: absolute; left: var(--dot); color: var(--ink); font-weight: 780; white-space: nowrap; padding-left: var(--value-pad); line-height: 1; }
+.logista-delivery .delivery-chart .value::before { content: ""; position: absolute; top: 50%; left: 0; width: var(--dot-size); height: var(--dot-size); border-radius: 50%; background: var(--dot-color); transform: translate(-50%, -50%); }
+.logista-delivery .delivery-chart .previous { --dot: var(--earlier); --dot-color: var(--purple); }
+.logista-delivery .delivery-chart .latest { --dot: var(--latest); --dot-color: var(--teal); }
+.logista-delivery .delivery-chart .axis { display: grid; grid-template-columns: repeat(4, 1fr) 0; color: var(--muted); padding-top: var(--axis-gap); font-size: var(--axis-size); font-variant-numeric: tabular-nums; }
+.logista-delivery .delivery-chart .axis span { width: max-content; transform: translateX(-50%); }
+.logista-delivery .delivery-chart .axis span:first-child { transform: none; }
+.logista-delivery .delivery-chart .axis span:last-child { transform: translateX(-100%); }
+.logista-delivery .delivery-chart .target-key { margin: var(--key-gap) 0 0; color: var(--orange); font-size: var(--key-size); font-weight: 720; line-height: 1.15; }
+.logista-delivery .delivery-chart .target-key::before { content: ""; display: inline-block; vertical-align: middle; width: var(--dash-size); margin-right: .4em; border-top: 2px dashed currentColor; }
+</style>
+  <h3>Entregas premium al primer intento</h3>
+  <p>NACEX · proporción de entregas completadas en el primer intento.</p>
+  <div class="delivery-chart" role="group" aria-label="Efectividad en el primer intento, servicios premium NACEX">
+          <div class="plot">
+            <div class="target-line" aria-hidden="true"></div>
+            <div class="lane previous"><strong>FY2025</strong><span class="value">89 %</span></div>
+            <div class="lane latest"><strong>FY2026</strong><span class="value">94 %</span></div>
+          </div>
+          <div class="axis" aria-hidden="true"><span>80 %</span><span>85 %</span><span>90 %</span><span>95 %</span><span>100 %</span></div>
+          <p class="target-key">93 % · objetivo</p>
+        </div>
+  <p class="context">El informe no separa el efecto del planificador del resto de la operación.</p>
+  <figcaption><a href="https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/Informe%20de%20Sostenibilidad%20Logista%202026%20VF%202026-05-11.pdf#page=119">Logista · sostenibilidad FY2026, p. 119</a></figcaption>
+</figure>

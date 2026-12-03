@@ -1,0 +1,32 @@
+<figure class="solaria-storage" data-demo="solaria-storage" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.solaria-storage { margin: 0; padding: 17px; border-top: 4px solid var(--ss-blue); background: var(--ss-bg); color: var(--ss-ink); line-height: 1.42; --ss-bg: #f5f8fc; --ss-ink: #17243b; --ss-soft: #3a4d6c; --ss-blue: #233992; --ss-blue-bg: #e6ecfa; --ss-teal: #07695e; --ss-teal-bg: #e1efec; --ss-line: #5f77a4; }
+[data-md-color-scheme="slate"] .solaria-storage { --ss-bg: #131e31; --ss-ink: #ecf2ff; --ss-soft: #c3d1e8; --ss-blue: #b6c8ff; --ss-blue-bg: #233555; --ss-teal: #8fe6d5; --ss-teal-bg: #183937; --ss-line: #9eb2d8; }
+.solaria-storage h3 { margin: 0 0 6px; font-size: clamp(20px,3vw,27px); line-height: 1.15; }
+.solaria-storage p { margin: 0; }
+.solaria-storage .storage-intro,.solaria-storage .storage-note { color: var(--ss-soft); font-size: 15px; }
+.solaria-storage .time-paths { margin: 13px 0; }
+.solaria-storage .time-path { display: grid; grid-template-columns: 1fr 1fr 1.15fr; align-items: center; margin-bottom: 8px; justify-items: stretch; gap: 4px; font-size: 14px; font-weight: 700; }
+.solaria-storage .time-path span { padding: 8px 7px; background: var(--ss-blue-bg); color: var(--ss-blue); line-height: 1.18; }
+.solaria-storage .time-path .stored { background: var(--ss-teal-bg); color: var(--ss-teal); }
+.solaria-storage .time-path .sale-marker { display: grid; align-items: center; grid-template-columns: 10px 1fr; gap: 5px; background: transparent; padding-left: 0; color: var(--ss-ink); }
+.solaria-storage .time-path .sale-marker::before { content: ''; border-radius: 50%; width: 7px; height: 7px; background: var(--ss-blue); }
+.solaria-storage .time-key { border-top: 1px solid var(--ss-line); color: var(--ss-soft); font-size: 13px; padding-top: 4px; }
+.solaria-storage .case-ledger { padding: 8px 11px 10px; border-left: 4px solid var(--ss-blue); background: var(--ss-blue-bg); color: var(--ss-ink); font-size: 15px; margin-bottom: 9px; }
+.solaria-storage .case-ledger strong { display: block; color: var(--ss-blue); font-size: 24px; line-height: 1.16; }
+.solaria-storage .storage-source { margin-top: 8px; font-size: 14px; }
+.solaria-storage .storage-source a { color: var(--ss-blue); text-decoration: underline; text-underline-offset: 2px; }
+</style>
+  <h3>Vender al generar o almacenar para más tarde</h3>
+  <p class="storage-intro">Dos opciones conceptuales para una planta solar con batería.</p>
+  <div class="time-paths">
+    <div class="time-path"><span>Generación solar</span><span class="sale-marker">Venta en esa franja</span></div>
+    <div class="time-path"><span>Generación solar</span><span class="stored">Almacenamiento</span><span class="sale-marker">Venta en otra franja</span></div>
+    <p class="time-key"><span aria-hidden="true">Paso del tiempo →</span></p>
+  </div>
+  <div class="case-ledger">Castilla y León · enero–octubre de 2026<strong>115,6 €/MWh</strong>Diferencial de arbitraje realizado</div>
+  <figcaption>
+    <p class="storage-note">Solaria declaró 1,98 M€ de ingresos brutos de explotación de una planta de baterías de Castilla y León entre enero y octubre de 2026. La empresa no identifica el controlador en ese caso.</p>
+    <p class="storage-source"><a href="https://solariaenergia.com/assets/4255f6373c23dab1d9990c7a9a7d4c52b9098af185893806a6b787e531cc89b4/Solaria-Capital-Markets-Day-Noviembre-2026.pdf#page=20">Solaria · caso, nov. 2026</a> · <a href="https://solariaenergia.com/solaria-eleva-a-150-millones-su-inversion-en-baterias-con-una-nueva-compra-de-516-mwh-en-espana/">Solaria · compra de 2026</a></p>
+  </figcaption>
+</figure>

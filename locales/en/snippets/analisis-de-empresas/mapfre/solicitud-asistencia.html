@@ -1,0 +1,41 @@
+<div class="mapfre-road" data-demo="mapfre-road" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.mapfre-road {
+  --ink: #17233a;
+  --canvas: #f7f9fc;
+  --blue: #324ab2;
+  --accent: #05766b;
+  --muted: #64748b;
+  --fill: #e7eef9;
+  background: var(--canvas);
+  color: var(--ink);
+  border-top: 4px solid var(--blue);
+  padding: clamp(16px, 3vw, 36px);
+}
+[data-md-color-scheme="slate"] .mapfre-road {
+  --ink: #e8eef8;
+  --canvas: #0c1525;
+  --blue: #89b1ff;
+  --accent: #68ded0;
+  --muted: #abb9cb;
+  --fill: #17253f;
+}
+.mapfre-road h3 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 780; }
+.mapfre-road p { margin: 6px 0; font-size: 15px; line-height: 1.4; }
+.mapfre-road .handoff { display: grid; gap: 7px; margin: 18px 0; }
+.mapfre-road .step { position: relative; border-inline-start: 3px solid var(--blue); background: var(--fill); padding: 8px 12px 9px 16px; }
+.mapfre-road .step:last-child { border-inline-start: 3px dashed var(--muted); background: transparent; padding-top: 12px; }
+.mapfre-road .step b { font-size: 16px; }
+.mapfre-road .boundary { padding: 6px 12px; border-block: 1px solid var(--accent); color: var(--accent); font-weight: 730; }
+.mapfre-road .source { margin-top: 15px; font-size: 14px; }
+</style>
+<h3>From locating the car to receiving help</h3>
+<p>Mapfre’s voice assistant can submit requests for breakdowns, battery trouble and punctures.</p>
+<div class="handoff">
+  <div class="step"><b>Locate the car</b><p>Give a landmark in the conversation or use a text-message geolocation link.</p></div>
+  <div class="step"><b>Complete the request</b><p>The caller can ask for a human agent during intake.</p></div>
+  <div class="boundary">The reported completion without transfer stops here.</div>
+  <div class="step"><b>Measure actual assistance</b><p>Record dispatch, arrival and location corrections.</p></div>
+</div>
+<p class="source"><a href="https://www.mapfre.com/comunicacion/negocio-espana-comunicacion/mapfre-gestiona-mas-del-60-por-ciento-de-las-solicitudes-atendidas-por-su-asistente-de-voz-en-carretera/">Mapfre · voice assistant, November 2026</a></p>
+</div>

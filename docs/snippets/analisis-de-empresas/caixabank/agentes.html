@@ -1,0 +1,37 @@
+<div class="cb-figure" data-demo="caixabank-agentes" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.cb-figure, .cb-figure * { box-sizing: border-box; }
+.cb-figure {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --blue: #324AB2;
+  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
+  padding: clamp(16px, 3vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .cb-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
+.cb-figure h3 { margin: 0 0 12px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
+.cb-figure h4 { margin: 0 0 6px; font-size: 18px; line-height: 1.2; }
+.cb-figure p { margin: 5px 0; font-size: 15px; line-height: 1.45; }
+.cb-figure .data { margin-top: 18px; padding-top: 11px; border-top: 1px solid var(--rule); font-size: 14px; }
+.cb-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
+.cb-figure .lane { margin-top: 16px; border-top: 1px solid var(--rule); padding-top: 12px; }
+.cb-figure .flow { display: grid; grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr); align-items: center; gap: 8px; padding: 10px 0; }
+.cb-figure .flow > div { min-width: 0; padding: 9px 10px; border-left: 3px solid var(--blue); }
+.cb-figure .arrow { text-align: center; color: var(--blue); }
+.cb-figure .forecast { padding: 10px 12px; border-left: 3px dashed #FFB343; }
+.cb-figure .milestone { display: grid; grid-template-columns: minmax(68px, .7fr) minmax(0, 4fr); gap: 16px; padding-block: 10px; border-top: 1px solid var(--rule); }
+.cb-figure .year { color: var(--blue); font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.cb-figure .amount { color: var(--blue); font-weight: 800; }
+@media (max-width: 690px) {
+  .cb-figure .flow { grid-template-columns: minmax(0, 1fr); }
+  .cb-figure .arrow { transform: rotate(90deg); }
+}
+</style>
+<h3>Qué ocurre después de hablar con cada agente</h3>
+<section class="lane"><h4>Tarjetas en la app · julio de 2025</h4><div class="flow"><div>El agente responde y compara opciones</div><span class="arrow" aria-hidden="true">→</span><div>El cliente puede solicitar la tarjeta en la app</div></div><p class="scope"><b>200.000 clientes habilitados.</b> El comunicado no mide uso activo.</p></section>
+<section class="lane"><h4>Asistencia en préstamos preconcedidos · desde febrero de 2026</h4><div class="flow"><div>El agente responde, simula cuota y plazo y recoge contexto</div><span class="arrow" aria-hidden="true">→</span><div>El especialista recibe la conversación para continuar la contratación</div></div><p class="forecast"><b>Ampliación anunciada en abril.</b> Contempla que el cliente pueda continuar por su cuenta cuando esté disponible. La previsión al completar el despliegue era de cerca de 40 productos y unas 6.000 conversaciones al mes.</p></section>
+<p class="data"><a href="https://www.caixabank.com/docs/comunicacion/86985.pdf#page=1">Tarjetas, julio de 2025</a> · <a href="https://www.caixabank.com/es/actualidad/noticias/caixabank-lanza-el-primer-agente-ia-que-acompana-a-los-clientes-en-la-contratacion-de-productos-desde-su-app">Lanzamiento, febrero de 2026</a> · <a href="https://www.caixabank.com/es/actualidad/noticias/caixabank-extiende-su-agente-ia-como-asistente-en-la-contratacion-de-toda-la-gama-de-productos-a-traves-de-web-y-app">Extensión, abril de 2026</a></p>
+</div>
