@@ -1,0 +1,7 @@
+{% extends "main.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <link rel="stylesheet" href="{{ 'stylesheets/company-catalogue.css' | url }}">
+  <script defer src="{{ 'assets/javascripts/company-catalogue.js' | url }}"></script>
+{% endblock %}
