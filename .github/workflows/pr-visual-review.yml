@@ -2,7 +2,45 @@ name: PR visual review
 
 on:
   workflow_call:
+    inputs:
+      core:
+        type: boolean
+        default: true
+      native_video_batch:
+        type: boolean
+        default: true
+      english:
+        type: boolean
+        default: false
+      locale:
+        type: boolean
+        default: false
+      series:
+        type: boolean
+        default: false
+      owner:
+        type: boolean
+        default: false
+      tools:
+        type: boolean
+        default: false
+      focused:
+        type: string
+        default: '[]'
   workflow_dispatch:
+    inputs:
+      core:
+        description: Run the complete Core E2E suite
+        type: boolean
+        default: true
+      native_video_batch:
+        description: Run the 240 native playback cases in Core E2E
+        type: boolean
+        default: true
+      focused:
+        description: JSON list of canonical focused browser validators
+        type: string
+        default: '[]'
 
 permissions:
   actions: read
@@ -15,7 +53,7 @@ concurrency:
 jobs:
   build-and-capture:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -30,6 +68,7 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; else pip install mkdocs mkdocs-material; fi
 
       - name: Test CI package DNS recovery
+        if: inputs.core
         run: python3 tests/test_ci_package_dns.py
 
       - name: Prepare package DNS
@@ -58,36 +97,47 @@ jobs:
           done
 
       - name: Validate video media declarations
+        if: inputs.core
         run: python scripts/prepare_video_media.py --check
 
       - name: Verify exact owner-approved Coding C1 MP4 bytes
+        if: inputs.core
         run: sha256sum -c .github/receipts/coding-c1.sha256
 
       - name: Verify 60 exact owner-approved batch MP4 hashes
+        if: inputs.core
         run: sha256sum -c .github/receipts/approved-video-batch-20260928.sha256
 
       - name: Verify exact owner-approved Fundamentos F1 MP4 bytes
+        if: inputs.core
         run: sha256sum -c .github/receipts/fundamentos-f1-20261002.sha256
 
       - name: Verify complete Fundamentos F1 exact release assets
+        if: inputs.core
         run: python3 scripts/verify_fundamentos_f1_release.py
 
       - name: Verify exact owner-authorized IA PIB bienestar W1 MP4 bytes
+        if: inputs.core
         run: sha256sum -c .github/receipts/ia-pib-bienestar-w1-20261002.sha256
 
       - name: Verify complete IA PIB bienestar W1 exact release assets
+        if: inputs.core
         run: python3 scripts/verify_ia_pib_bienestar_w1_release.py
 
       - name: Test fractional video timing parity
+        if: inputs.core
         run: python3 scripts/test_video_fractional_timing.py
 
       - name: Validate media binary signatures
+        if: inputs.core
         run: python scripts/audit_media_magic.py
 
       - name: Validate video structured-data contract
+        if: inputs.core
         run: python scripts/test_video_schema_contract.py
 
       - name: Validate video AI discovery contract
+        if: inputs.core
         run: |
           python -m py_compile hooks/video_sitemap.py hooks/video_sitemap_en.py scripts/test_video_ai_discovery_contract.py scripts/audit_site_perfection_live.py
           python scripts/test_video_ai_discovery_contract.py
@@ -96,22 +146,29 @@ jobs:
         run: mkdocs build --clean --strict
 
       - name: Audit video indexing metadata
+        if: inputs.core
         run: python scripts/audit_video_indexing.py
 
       - name: Audit search foundation
+        if: inputs.core || inputs.tools
         run: python scripts/audit_multilingual_search_foundation.py
 
       - name: Enforce priority topic hub contract
+        if: inputs.core
         run: python scripts/audit_priority_topic_hubs.py
 
       - name: Enforce public-series publication contract
+        if: inputs.core
         run: python scripts/audit_publication_contract.py
 
       - name: Capture representative frames from changed public videos
+        if: inputs.core
         shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
         run: |
-          git fetch --no-tags --depth=1 origin "${{ github.event.pull_request.base.sha }}"
-          git diff --name-only "${{ github.event.pull_request.base.sha }}" HEAD > /tmp/pr-changed-files.txt
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          git diff --name-only "$BASE_SHA" HEAD > /tmp/pr-changed-files.txt
           mapfile -t changed_videos < <(
             grep -E '^docs/(series|articulos-tecnicos)/.*\.mp4$' /tmp/pr-changed-files.txt || true
           )
@@ -124,20 +181,32 @@ jobs:
       - name: Prepare English locale for combined browser QA
         run: python scripts/prepare_locale.py --locale en
 
+      - name: Audit English locale sources
+        env:
+          S5_LOCALE: en
+        run: python scripts/audit_locale.py --locale en
+
       - name: Build English locale for combined browser QA
         env:
           S5_LOCALE: en
         run: mkdocs build -f mkdocs.en.yml --clean --strict
 
+      - name: Audit rendered English locale
+        env:
+          S5_LOCALE: en
+        run: python scripts/audit_locale.py --locale en --site site/en
+
       - name: Validate exact series 07+ video unpublish scope
+        if: inputs.core
         run: python scripts/validate_series_07_video_unpublish.py
 
       - name: Prove series content and protected video baselines are byte-untouched
+        if: inputs.core
         shell: bash
         run: |
           set -euo pipefail
           protected="$(
-            git diff --name-only "${{ github.event.pull_request.base.sha }}" HEAD -- \
+            git diff --name-only "${{ github.event.pull_request.base.sha || github.sha }}" HEAD -- \
               docs/series/modelos-razonadores locales/en/series/modelos-razonadores \
               docs/series/seguridad-ia locales/en/series/seguridad-ia \
               docs/series/evaluating-ai-systems-production locales/en/series/evaluating-ai-systems-production \
@@ -154,24 +223,31 @@ jobs:
 
 
       - name: Verify exact approved C3 bytes and discovery
+        if: inputs.core
         run: python scripts/verify_evaluation_c3_release.py
 
       - name: Verify exact approved D2 bytes and unchanged article bodies
+        if: inputs.core
         run: python scripts/verify_datacenters_d2_release.py
 
       - name: Verify exact approved A2 bytes and discovery
+        if: inputs.core
         run: python scripts/verify_agents_a2_release.py
 
       - name: Verify exact approved Coding C1 media, discovery and release scope
+        if: inputs.core
         run: python3 scripts/verify_coding_c1_release.py --site-dir site
 
       - name: Verify approved batch exact media, text preservation and discovery
-        run: python3 scripts/verify_approved_video_batch_release.py --site-dir site --base-ref "${{ github.event.pull_request.base.sha }}"
+        if: inputs.core
+        run: python3 scripts/verify_approved_video_batch_release.py --site-dir site --base-ref "${{ github.event.pull_request.base.sha || github.sha }}"
 
       - name: Audit generated SEO crawl
+        if: inputs.core || inputs.tools
         run: python scripts/audit_seo_site.py --site-dir site --output-dir seo-audit --label pr
 
       - name: Test SEO audit crawler
+        if: inputs.core
         run: python -m unittest scripts.tests.test_audit_seo_site
 
       # Modelos R2 English media is now manifest-declared and comes directly
@@ -187,18 +263,15 @@ jobs:
           npm install --no-save playwright@1.55.0
           npx playwright install --with-deps chromium
 
-      - name: Localize generated video URLs for preview QA
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          root = Path("site/videos")
-          targets = [root / "catalog.json", *root.rglob("*.html")]
-          for target in targets:
-              if not target.is_file():
-                  continue
-              text = target.read_text(encoding="utf-8")
-              target.write_text(text.replace("https://5sigmas.com/", "/"), encoding="utf-8")
-          PY
+      - name: Validate series UI against the exact PR base
+        if: inputs.series
+        uses: ./.github/actions/pr-series-ui
+        with:
+          base-ref: ${{ github.event.pull_request.base.sha || github.event.repository.default_branch }}
+
+      - name: Compare candidate with the owner-rejected series reference
+        if: inputs.owner
+        uses: ./.github/actions/pr-series-owner
 
       - name: Serve built site
         run: |
@@ -211,178 +284,430 @@ jobs:
           cat /tmp/5sigmas-preview.log
           exit 1
 
+      - name: Validate English locale in browser
+        if: inputs.core
+        run: node scripts/validate_english_locale.mjs
+
+      - name: Validate English SEO and schema parity
+        if: inputs.core
+        run: node scripts/validate_english_seo.mjs
+
+      - name: Validate route-equivalent language switching
+        if: inputs.locale || inputs.tools
+        run: node scripts/validate_locale_switching.mjs
+
+      - name: Validate English series mirror under series 07+ video rollback
+        if: inputs.english
+        run: node scripts/validate_english_series_video_rollback.mjs
+
+      - name: Validate translated Test-Time Compute chapter
+        if: inputs.english
+        env:
+          S5_REQUIRE_EN_TTC_MEDIA: '0'
+        run: node scripts/validate_english_reasoning_ttc.mjs
+
+      - name: Validate English Energy chapter 1
+        if: inputs.english
+        run: node scripts/validate_english_energy_ch1.mjs
+
+      - name: Validate English Energy chapter 2
+        if: inputs.english
+        run: node scripts/validate_english_energy_ch2.mjs
+
+      - name: Validate English Energy chapter 3
+        if: inputs.english
+        run: node scripts/validate_english_energy_ch3.mjs
+
+      - name: Validate complete English Energy series
+        if: inputs.english
+        run: node scripts/validate_english_energy_complete.mjs
+
+      - name: Validate native English Energy media
+        if: inputs.english
+        run: node scripts/validate_english_energy_media.mjs
+
+      - name: Validate English history chapter 1
+        if: inputs.english
+        run: node scripts/validate_english_cave_ch1.mjs
+
+      - name: Validate English history chapter 2
+        if: inputs.english
+        run: node scripts/validate_english_history_ch2.mjs
+
+      - name: Validate English history chapter 3
+        if: inputs.english
+        run: node scripts/validate_english_history_ch3.mjs
+
+      - name: Validate canonical English Chapter 3 pre-Transformer NLP visual
+        if: inputs.english
+        run: node scripts/validate_english_caves_ch3_nlp.mjs
+
+      - name: Validate canonical English Chapter 4 AlexNet visual
+        if: inputs.english
+        run: node scripts/validate_english_caves_ch4_alexnet.mjs
+
+      - name: Validate canonical English Chapter 4 Transformer reuse visual
+        if: inputs.english
+        run: node scripts/validate_english_caves_ch4_transformer.mjs
+
+      - name: Validate remaining canonical English Chapter 4 visuals
+        if: inputs.english
+        run: node scripts/validate_english_caves_ch4_remaining.mjs
+
+      - name: Validate canonical English Chapter 5 agent-loop visual
+        if: inputs.english
+        run: node scripts/validate_english_caves_ch5_agents.mjs
+
+      - name: Validate canonical English Chapter 5 solution-search visual
+        if: inputs.english
+        run: node scripts/validate_english_caves_ch5_search.mjs
+
+      - name: Validate canonical English Chapter 5 memory visual
+        if: inputs.english
+        run: node scripts/validate_english_caves_ch5_memory.mjs
+
+      - name: Validate complete English Caves to AGI series
+        if: inputs.english
+        run: node scripts/validate_english_caves_complete.mjs
+
+      - name: Validate native English Caves media
+        if: inputs.english
+        run: node scripts/validate_english_caves_media.mjs
+
+      - name: Validate complete English Foundations series
+        if: inputs.english
+        run: node scripts/validate_english_foundations_complete.mjs
+
+      - name: Validate complete English Multimodality series
+        if: inputs.english
+        run: node scripts/validate_english_multimodality_complete.mjs
+
+      - name: Validate canonical English Multimodality Chapter 4 evaluation metrics
+        if: inputs.english
+        run: node scripts/validate_english_multimodality_ch4_metrics.mjs
+
+      - name: Validate complete English Data Centers in Space series
+        if: inputs.english
+        run: node scripts/validate_english_datacenters_complete.mjs
+
+      - name: Validate native English Data Centers media
+        if: inputs.english
+        run: node scripts/validate_english_datacenters_media.mjs
+
+      - name: Validate complete English AI Security series
+        if: inputs.english
+        run: node scripts/validate_english_security_complete.mjs
+
+      - name: Validate native English AI Security media
+        if: inputs.english
+        run: node scripts/validate_english_security_media.mjs
+
+      - name: Validate native English AI Agents media
+        if: inputs.english
+        run: node scripts/validate_english_agents_media.mjs
+
+      - name: Validate complete English Technical Articles
+        if: inputs.english
+        run: node scripts/validate_english_technical_articles.mjs
+
+      - name: Validate canonical English Concepts
+        if: inputs.english
+        run: node scripts/validate_english_concepts.mjs
+
+      - name: Validate English visual hub
+        if: inputs.english
+        run: node scripts/validate_english_visual_hub.mjs
+
+      - name: Validate English video hub
+        if: inputs.english
+        run: node scripts/validate_english_video_hub.mjs
+
+      - name: Validate tools against the same built site
+        if: inputs.tools
+        uses: ./.github/actions/pr-tools
+
+      - name: Validate focused routes against the same built site
+        if: inputs.focused != '' && inputs.focused != '[]'
+        env:
+          S5_FOCUSED_CHECKS: ${{ inputs.focused }}
+          S5_REVIEW_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: python scripts/ci_focused_checks.py
+
+      - name: Localize generated video URLs for preview QA
+        if: inputs.core
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          root = Path("site/videos")
+          targets = [root / "catalog.json", *root.rglob("*.html")]
+          for target in targets:
+              if not target.is_file():
+                  continue
+              text = target.read_text(encoding="utf-8")
+              target.write_text(text.replace("https://5sigmas.com/", "/"), encoding="utf-8")
+          PY
+
       # Fail early on playback/interaction regressions before the long visual sweep.
       - name: Validate series covers and follow-player UX
+        if: inputs.core
         run: node scripts/validate_series_covers_follow_player.mjs
 
       - name: Validate direct series and article navigation
+        if: inputs.core
         run: node scripts/validate_direct_reader_navigation.mjs
 
       - name: Validate desktop reader header isolation
+        if: inputs.core
         run: node scripts/validate_reader_header_overlap.mjs
       - name: Verify C3 native desktop and mobile video consumers
+        if: inputs.core
         run: node scripts/verify_evaluation_c3_browser.mjs
 
       - name: Verify D2 native desktop and mobile video consumers
+        if: inputs.core
         run: node scripts/verify_datacenters_d2_browser.mjs
 
       - name: Verify A2 native desktop and mobile video consumers
+        if: inputs.core
         run: node scripts/verify_agents_a2_browser.mjs
 
       - name: Verify native Coding C1 desktop and mobile playback
+        if: inputs.core
         run: node scripts/verify_coding_c1_browser.mjs
 
       - name: Verify 240 native batch playback cases
+        if: inputs.core && inputs.native_video_batch
         run: node scripts/verify_approved_video_batch_browser.mjs
 
       - name: Audit browser resource loading
+        if: inputs.core
         run: node scripts/audit_browser_resources.mjs
 
       - name: Validate English-Spanish homepage parity
+        if: inputs.core
         run: node scripts/validate_english_home_parity.mjs
 
       - name: Validate canonical ES/EN Concepts
+        if: inputs.core
         run: node scripts/validate_english_concepts.mjs
 
       - name: Validate evaluation cycle visual end-to-end
+        if: inputs.core
         run: node scripts/validate_evaluation_cycle_visual.mjs
 
       - name: Validate reasoning chain-of-thought visual end-to-end
+        if: inputs.core
         run: node scripts/validate_reasoning_cot_visual.mjs
 
       - name: Validate LLM topic visuals end-to-end
+        if: inputs.core
         run: node scripts/validate_llm_topic_visuals.mjs
 
       - name: Capture responsive screenshots
+        if: inputs.core
         run: node scripts/capture_site_screenshots.mjs
 
       - name: Capture animation density review
+        if: inputs.core
         env:
           S5_CHANGED_FILES_FILE: /tmp/pr-changed-files.txt
         run: node scripts/capture_animation_density_review.mjs
 
       - name: Validate Seguridad en IA visuals end-to-end
+        if: inputs.core
         run: node scripts/capture_security_visuals.mjs
 
       - name: Validate reader continuation outside animations
+        if: inputs.core
         run: node scripts/validate_reader_end_placement.mjs
 
       - name: Capture and validate every progressive voice microlab
+        if: inputs.core
         run: node scripts/capture_voice_report_animations.mjs
 
       - name: Validate Realtime Voice Agents chapter 1 end-to-end
+        if: inputs.core
         run: node scripts/validate_voice_architecture_ch1.mjs
 
       - name: Validate Realtime Voice Agents chapter 1 accessibility and intermediate states
+        if: inputs.core
         run: node scripts/validate_voice_architecture_ch1_accessibility.mjs
 
       - name: Validate Realtime Voice Agents chapter 2 source contract
+        if: inputs.core
         run: node scripts/validate_voice_turn_taking_ch2_source.mjs
 
       - name: Validate Realtime Voice Agents chapter 2 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_voice_turn_taking_ch2_accessibility.mjs
 
       - name: Validate Realtime Voice Agents chapter 3 source contract
+        if: inputs.core
         run: node scripts/validate_voice_latency_ch3_source.mjs
 
       - name: Validate Realtime Voice Agents chapter 3 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_voice_latency_ch3_accessibility.mjs
 
       - name: Validate Realtime Voice Agents chapter 4 source contract
+        if: inputs.core
         run: node scripts/validate_voice_tools_state_ch4_source.mjs
 
       - name: Validate Realtime Voice Agents chapter 4 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_voice_tools_state_ch4_accessibility.mjs
 
       - name: Validate Realtime Voice Agents chapter 5 source contract
+        if: inputs.core
         run: node scripts/validate_voice_network_telephony_ch5_source.mjs
 
       - name: Validate Realtime Voice Agents chapter 5 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_voice_network_telephony_ch5_accessibility.mjs
 
       - name: Validate Realtime Voice Agents chapter 6 source contract
+        if: inputs.core
         run: node scripts/validate_voice_evaluation_observability_ch6_source.mjs
 
       - name: Validate Realtime Voice Agents chapter 6 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_voice_evaluation_observability_ch6_accessibility.mjs
 
       - name: Validate Coding Agents chapter 1 source contract
+        if: inputs.core
         run: node scripts/validate_coding_agent_harness_ch1_source.mjs
 
       - name: Validate Coding Agents chapter 1 locale and reader navigation
+        if: inputs.core
         run: node scripts/validate_coding_agent_harness_ch1_locale_navigation.mjs
 
       - name: Validate Coding Agents chapter 1 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_coding_agent_harness_ch1_accessibility.mjs
 
       - name: Validate Coding Agents chapter 2 source contract
+        if: inputs.core
         run: node scripts/validate_coding_agent_harness_ch2_source.mjs
 
       - name: Validate Coding Agents chapter 2 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_coding_agent_harness_ch2_accessibility.mjs
 
       - name: Validate Coding Agents chapter 3 source contract
+        if: inputs.core
         run: node scripts/validate_coding_agent_harness_ch3_source.mjs
 
       - name: Validate Coding Agents chapter 3 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_coding_agent_harness_ch3_accessibility.mjs
 
       - name: Validate Coding Agents chapter 4 source contract
+        if: inputs.core
         run: node scripts/validate_coding_agent_harness_ch4_source.mjs
 
       - name: Validate Context Engineering chapter 1 source contract
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch1_source.mjs
 
       - name: Validate Context Engineering chapter 1 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch1_accessibility.mjs
 
       - name: Validate Context Engineering chapter 2 source contract
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch2_source.mjs
 
       - name: Validate Context Engineering chapter 2 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch2_accessibility.mjs
 
       - name: Validate Context Engineering chapter 3 source contract
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch3_source.mjs
 
       - name: Validate Context Engineering chapter 3 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch3_accessibility.mjs
 
       - name: Validate Context Engineering chapter 4 source contract
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch4_source.mjs
 
       - name: Validate Context Engineering chapter 4 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch4_accessibility.mjs
 
       - name: Validate Context Engineering chapter 5 source contract
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch5_source.mjs
 
       - name: Validate Context Engineering chapter 5 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch5_accessibility.mjs
 
       - name: Validate Context Engineering chapter 6 source contract
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch6_source.mjs
 
       - name: Validate Context Engineering chapter 6 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_context_engineering_ch6_accessibility.mjs
 
       - name: Validate LLM Inference Engineering chapter 1 source contract
+        if: inputs.core
         run: node scripts/validate_inference_engineering_ch1_source.mjs
 
       - name: Validate LLM Inference Engineering chapter 1 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_inference_engineering_ch1_accessibility.mjs
 
       - name: Validate LLM Inference Engineering chapter 2 source contract
+        if: inputs.core
         run: node scripts/validate_inference_engineering_ch2_source.mjs
 
       - name: Validate LLM Inference Engineering chapter 2 accessibility and responsive states
+        if: inputs.core
         run: node scripts/validate_inference_engineering_ch2_accessibility.mjs
 
       - name: Validate complete video experience lifecycle
+        if: inputs.core
         run: node scripts/validate_video_experience_v2.mjs
 
       - name: Validate responsive interaction polish
+        if: inputs.core
         run: node scripts/validate_responsive_polish.mjs
+
+      - name: Upload short-lived series review evidence
+        if: always() && inputs.series
+        uses: actions/upload-artifact@v4
+        with:
+          name: series-ui-real-browser-evidence
+          path: artifacts/series-ui-review/
+          retention-days: 1
+          overwrite: true
+          if-no-files-found: warn
+          compression-level: 6
+
+      - name: Retain short-lived interactive owner review
+        if: always() && inputs.owner
+        uses: actions/upload-artifact@v4
+        with:
+          name: series-owner-interactive-review
+          path: artifacts/owner-review/
+          retention-days: 1
+          overwrite: true
+          if-no-files-found: warn
+          compression-level: 6
+
+      - name: Upload voice article evidence on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voice-article-review
+          path: artifacts/voice-article-review/
+          if-no-files-found: ignore
+          retention-days: 1
+          overwrite: true
 
       - name: Upload exact approved batch verification evidence
         if: failure()
@@ -392,6 +717,7 @@ jobs:
           path: /tmp/approved-video-batch-20260928-*.json
           if-no-files-found: warn
           retention-days: 1
+          overwrite: true
 
       - name: Upload visual review on failure
         if: failure()
@@ -401,88 +727,7 @@ jobs:
           path: artifacts/visual-review/*
           if-no-files-found: warn
           retention-days: 1
-
-      - name: Restore package DNS
-        if: always()
-        run: python3 scripts/ci_package_dns.py restore
-
-  english-locale:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    env:
-      S5_LOCALE: en
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-          cache: pip
-
-      - name: Install Python dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-
-      - name: Prepare package DNS
-        run: python3 scripts/ci_package_dns.py prepare
-
-      - name: Prepare exact Modelos R2 media for discovery checks
-        timeout-minutes: 5
-        run: |
-          if ! command -v ffprobe >/dev/null 2>&1 || ! command -v ffmpeg >/dev/null 2>&1; then
-            sudo apt-get update --error-on=any -qq -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 -o Acquire::Retries=0
-            sudo apt-get install -y -qq -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 -o Acquire::Retries=0 ffmpeg
-          fi
-          bash scripts/prepare_modelos_r2_ci_media.sh
-
-      - name: Prepare English locale
-        run: python scripts/prepare_locale.py --locale en
-
-      - name: Audit English locale sources
-        run: python scripts/audit_locale.py --locale en
-
-      - name: Build English locale strictly
-        run: mkdocs build -f mkdocs.en.yml --clean --strict
-
-      - name: Audit rendered English locale
-        run: python scripts/audit_locale.py --locale en --site site/en
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-
-      - name: Install Playwright
-        timeout-minutes: 5
-        run: |
-          npm install --no-save playwright@1.55.0
-          npx playwright install --with-deps chromium
-
-      - name: Serve English preview
-        run: |
-          python -m http.server 8000 --directory site > /tmp/5sigmas-en-preview.log 2>&1 &
-          echo $! > /tmp/5sigmas-en-preview.pid
-          for attempt in {1..30}; do
-            curl --fail --silent http://127.0.0.1:8000/en/ > /dev/null && exit 0
-            sleep 1
-          done
-          cat /tmp/5sigmas-en-preview.log
-          exit 1
-
-      - name: Validate English locale in browser
-        run: node scripts/validate_english_locale.mjs
-
-      - name: Validate English SEO and schema parity
-        run: node scripts/validate_english_seo.mjs
-
-      - name: Upload English visual review on failure
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: 5sigmas-en-visual-review
-          path: artifacts/visual-review/english-*.png
-          if-no-files-found: warn
-          retention-days: 1
+          overwrite: true
 
       - name: Restore package DNS
         if: always()

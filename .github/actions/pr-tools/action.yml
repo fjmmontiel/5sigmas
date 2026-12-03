@@ -1,0 +1,210 @@
+name: Validate interactive tools
+description: Verify tool data and run browser checks against the prepared bilingual preview.
+runs:
+  using: composite
+  steps:
+    - name: Verify calculator math and pricing provenance
+      shell: bash
+      run: node scripts/test_llm_cost_latency_tool.mjs
+
+    - name: Enforce cross-tool data freshness windows
+      shell: bash
+      run: node scripts/audit_volatile_tool_freshness.mjs
+
+    - name: Verify model explorer math, frontier and provenance
+      shell: bash
+      run: node scripts/test_model_price_performance_tool.mjs
+
+    - name: Verify model explorer release-ledger freshness
+      shell: bash
+      run: node scripts/audit_model_price_performance_freshness.mjs --max-age-days=8
+
+    - name: Verify model explorer against current upstream
+      shell: bash
+      run: node scripts/refresh_model_price_performance_upstream.mjs
+
+    - name: Verify inference VRAM math and architecture provenance
+      shell: bash
+      run: node scripts/test_inference_vram_tool.mjs
+
+    - name: Verify KV cache/context math and provenance
+      shell: bash
+      run: node scripts/test_kv_context_tool.mjs
+
+    - name: Verify Transformer attention math and provenance
+      shell: bash
+      run: node scripts/test_transformer_attention_tool.mjs
+
+    - name: Verify context budget math and provenance
+      shell: bash
+      run: node scripts/test_context_budget_tool.mjs
+
+    - name: Verify RAG retrieval math and provenance
+      shell: bash
+      run: node scripts/test_rag_retrieval_tool.mjs
+
+    - name: Verify RAG evaluation math, uncertainty and provenance
+      shell: bash
+      run: node scripts/test_rag_evaluation_tool.mjs
+
+    - name: Verify voice latency critical-path math
+      shell: bash
+      run: node scripts/test_voice_latency_tool.mjs
+
+    - name: Verify voice cost/capacity math and provenance
+      shell: bash
+      run: node scripts/test_voice_cost_capacity_tool.mjs
+
+    - name: Verify agent reliability metrics and gates
+      shell: bash
+      run: node scripts/test_agent_reliability_tool.mjs
+
+    - name: Verify prompt-injection threat reachability
+      shell: bash
+      run: node scripts/test_prompt_injection_tool.mjs
+
+    - name: Verify benchmark reliability math and provenance
+      shell: bash
+      run: node scripts/test_benchmark_reliability_tool.mjs
+
+    - name: Verify model capability timeline data, chronology and provenance
+      shell: bash
+      run: node scripts/test_model_capability_timeline_tool.mjs
+
+    - name: Verify scaling-laws compute allocation and provenance
+      shell: bash
+      run: node scripts/test_scaling_laws_tool.mjs
+
+    - name: Verify training compute/energy math and provenance
+      shell: bash
+      run: node scripts/test_training_compute_energy_tool.mjs
+
+    - name: Verify datacenter capacity constraints and provenance
+      shell: bash
+      run: node scripts/test_datacenter_ai_capacity_tool.mjs
+
+    - name: Verify global AI ecosystem coverage, normalization and provenance
+      shell: bash
+      run: node scripts/test_global_ai_ecosystem_tool.mjs
+
+    - name: Wait for bilingual tool routes
+      shell: bash
+      run: |
+        preview_base="${S5_PREVIEW_BASE:-http://127.0.0.1:8000}"
+        for attempt in {1..30}; do
+          curl --fail --silent "${preview_base}/herramientas/coste-latencia-llm/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/llm-cost-latency/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/precio-rendimiento-modelos/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/model-price-performance/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/vram-inferencia/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/inference-vram/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/kv-cache-contexto/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/kv-cache-context/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/atencion-transformer/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/transformer-attention/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/presupuesto-contexto/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/context-budget/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/laboratorio-recuperacion-rag/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/rag-retrieval-lab/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/evaluacion-rag/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/rag-evaluation/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/latencia-agente-voz/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/voice-latency-budget/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/coste-capacidad-agente-voz/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/voice-cost-capacity/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/fiabilidad-evaluacion-agentes/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/agent-reliability-eval/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/amenazas-prompt-injection/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/prompt-injection-threat/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/fiabilidad-benchmarks/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/benchmark-reliability/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/linea-temporal-capacidades-modelos/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/model-capability-timeline/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/leyes-escalado/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/scaling-laws/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/computo-energia-entrenamiento/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/training-compute-energy/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/capacidad-datacenter-ia/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/datacenter-ai-capacity/" > /dev/null && \
+          curl --fail --silent "${preview_base}/herramientas/ecosistema-global-ia/" > /dev/null && \
+          curl --fail --silent "${preview_base}/en/tools/global-ai-ecosystem/" > /dev/null && exit 0
+          sleep 1
+        done
+        echo "Tools preview routes did not become ready at $preview_base" >&2
+        exit 1
+
+    - name: Validate tools hub discovery on desktop and mobile
+      shell: bash
+      run: node scripts/validate_tools_hub_discovery.mjs
+
+    - name: Validate calculator in browser and capture visual evidence
+      shell: bash
+      run: node scripts/validate_llm_cost_latency_tool.mjs
+
+    - name: Validate model explorer in browser and capture visual evidence
+      shell: bash
+      run: node scripts/validate_model_price_performance_tool.mjs
+
+    - name: Validate inference VRAM calculator and capture visual evidence
+      shell: bash
+      run: node scripts/validate_inference_vram_tool.mjs
+
+    - name: Validate KV cache/context explorer and capture visual evidence
+      shell: bash
+      run: node scripts/validate_kv_context_tool.mjs
+
+    - name: Validate Transformer attention visualizer and capture visual evidence
+      shell: bash
+      run: node scripts/validate_transformer_attention_tool.mjs
+
+    - name: Validate context budget planner and capture visual evidence
+      shell: bash
+      run: node scripts/validate_context_budget_tool.mjs
+
+    - name: Validate RAG retrieval lab and capture visual evidence
+      shell: bash
+      run: node scripts/validate_rag_retrieval_tool.mjs
+
+    - name: Validate RAG evaluation playground and capture visual evidence
+      shell: bash
+      run: node scripts/validate_rag_evaluation_tool.mjs
+
+    - name: Validate voice latency explorer and capture visual evidence
+      shell: bash
+      run: node scripts/validate_voice_latency_tool.mjs
+
+    - name: Validate voice cost/capacity planner and capture visual evidence
+      shell: bash
+      run: node scripts/validate_voice_cost_capacity_tool.mjs
+
+    - name: Validate agent reliability playground and capture visual evidence
+      shell: bash
+      run: node scripts/validate_agent_reliability_tool.mjs
+
+    - name: Validate prompt-injection threat explorer and capture visual evidence
+      shell: bash
+      run: node scripts/validate_prompt_injection_tool.mjs
+
+    - name: Validate benchmark reliability explorer and capture visual evidence
+      shell: bash
+      run: node scripts/validate_benchmark_reliability_tool.mjs
+
+    - name: Validate model capability timeline and capture visual evidence
+      shell: bash
+      run: node scripts/validate_model_capability_timeline_tool.mjs
+
+    - name: Validate scaling-laws explorer and capture visual evidence
+      shell: bash
+      run: node scripts/validate_scaling_laws_tool.mjs
+
+    - name: Validate training compute/energy estimator and capture visual evidence
+      shell: bash
+      run: node scripts/validate_training_compute_energy_tool.mjs
+
+    - name: Validate datacenter AI capacity explorer and capture visual evidence
+      shell: bash
+      run: node scripts/validate_datacenter_ai_capacity_tool.mjs
+
+    - name: Validate global AI ecosystem explorer and capture visual evidence
+      shell: bash
+      run: node scripts/validate_global_ai_ecosystem_tool.mjs

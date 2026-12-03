@@ -1,0 +1,48 @@
+name: Build and verify the Series owner workbench
+description: Package the prepared candidate with the exact owner-rejected reference and test the standalone review.
+inputs:
+  install-browser:
+    description: Install Chromium and its OS dependencies when no shared browser is available.
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - name: Install Python browser and HTML libraries
+      shell: bash
+      run: python -m pip install beautifulsoup4==4.13.5 lxml==6.0.2 playwright==1.55.0
+
+    - name: Install browser for the standalone review
+      if: inputs.install-browser == 'true'
+      shell: bash
+      run: python -m playwright install --with-deps chromium
+
+    - name: Build the exact owner-rejected reference for A/B inspection
+      shell: bash
+      run: |
+        reference_sha=b8a0ec5a4b9461b5b68f5d65ea504b549de4d7dc
+        reference="$RUNNER_TEMP/series-owner-reference"
+        git fetch --no-tags --depth=1 origin "$reference_sha"
+        git worktree add --detach "$reference" "$reference_sha"
+        cd "$reference"
+        mkdocs build --clean --strict
+        python scripts/prepare_locale.py --locale en
+        S5_LOCALE=en mkdocs build -f mkdocs.en.yml --clean --strict
+
+    - name: Build and exercise the standalone owner review
+      shell: bash
+      run: |
+        reference="$RUNNER_TEMP/series-owner-reference"
+        python scripts/build_series_owner_review.py --site site --before-site "$reference/site" \
+          --output artifacts/owner-review/5sigmas-revision-interactiva.html \
+          --candidate-sha "$(git rev-parse HEAD)" --baseline-sha "$(git -C "$reference" rev-parse HEAD)"
+        python scripts/test_series_owner_review.py --html artifacts/owner-review/5sigmas-revision-interactiva.html \
+          --output artifacts/owner-review/tests
+
+    - name: Release reference worktree
+      if: always()
+      shell: bash
+      run: |
+        reference="$RUNNER_TEMP/series-owner-reference"
+        if [[ -d "$reference" ]]; then
+          git worktree remove --force "$reference"
+        fi

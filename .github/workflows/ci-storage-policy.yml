@@ -79,7 +79,17 @@ jobs:
 
           def is_short_lived_golden_review_evidence(path, block, expression):
               """Allow only named one-day artifacts used for real GOLDEN pixel review."""
-              if unwrap_condition(expression) != 'always()':
+              condition = unwrap_condition(expression)
+              if path.name == 'pr-visual-review.yml':
+                  moved_review_names = {
+                      'always() && inputs.series': 'series-ui-real-browser-evidence',
+                      'always() && inputs.owner': 'series-owner-interactive-review',
+                  }
+                  name = moved_review_names.get(condition)
+                  return bool(name and re.search(
+                      rf'(?m)^\s*name:\s*{re.escape(name)}\s*$', block
+                  ))
+              if condition != 'always()':
                   return False
               allowed = {
                   'series-ui-review.yml': 'series-ui-real-browser-evidence',
