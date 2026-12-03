@@ -1,0 +1,45 @@
+<div class="ibe-inspection" data-demo="iberdrola-inspecciones" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.ibe-inspection, .ibe-inspection * { box-sizing: border-box; }
+.ibe-inspection {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --accent: #324AB2;
+  --rule: color-mix(in srgb, var(--ink) 24%, transparent);
+  padding: clamp(16px, 3vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--accent);
+}
+[data-md-color-scheme="slate"] .ibe-inspection { --ink: #e2e8f0; --canvas: #0b1220; --accent: #7cc7ff; }
+.ibe-inspection h3 { margin: 0 0 6px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
+.ibe-inspection p { margin: 4px 0; font-size: 15px; line-height: 1.45; }
+.ibe-inspection .common {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  margin-top: 16px;
+  padding: 14px 0;
+  border-block: 1px solid var(--rule);
+}
+.ibe-inspection .rate { font-size: clamp(42px, 7vw, 78px); font-weight: 850; color: var(--accent); line-height: 1; }
+.ibe-inspection .cost { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 10px 0 14px; gap: 16px; }
+.ibe-inspection .cost > section { border-left: 3px solid #FFB343; padding-left: 12px; }
+.ibe-inspection h4 { margin: 16px 0 5px; font-size: 18px; }
+.ibe-inspection .note { border-top: 1px solid var(--rule); padding-top: 12px; }
+.ibe-inspection a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+@media (max-width: 650px) {
+  .ibe-inspection .cost { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+}
+</style>
+  <h3>The same figure covers different outcomes</h3>
+  <p>Drone and AI inspections on Brazil’s transmission grid · 2025</p>
+  <div class="common"><strong class="rate">75&nbsp;%</strong><p>shorter response times according to both reports</p></div>
+  <h4>Operating costs</h4>
+  <div class="cost">
+    <section><a href="https://www.neoenergia.com/documents/d/guest/annual_sustainability_report_2025_neoenergia#page=98">Neoenergia · p. 98</a><p>Reports a reduction without quantifying it.</p></section>
+    <section><a href="https://www.iberdrola.com/documents/20125/5613162/gsm26-annual-accounts-consolidated-2025.pdf#page=361">Iberdrola · p. 351</a><p>Applies 75% to both time and cost.</p></section>
+  </div>
+  <p class="note">The sources omit the starting response time, the number of inspections and the separate contribution of drones and AI.</p>
+</div>

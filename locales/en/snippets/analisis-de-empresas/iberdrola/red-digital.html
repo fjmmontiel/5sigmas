@@ -1,0 +1,76 @@
+<div class="ibe-star" data-demo="iberdrola-star" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.ibe-star, .ibe-star * { box-sizing: border-box; }
+.ibe-star {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --accent: #324AB2;
+  --rule: color-mix(in srgb, var(--ink) 24%, transparent);
+  padding: clamp(16px, 3vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--accent);
+}
+[data-md-color-scheme="slate"] .ibe-star {
+  --ink: #e2e8f0;
+  --canvas: #0b1220;
+  --accent: #7cc7ff;
+}
+.ibe-star h3 { margin: 0 0 18px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
+.ibe-star h4 { margin: 0 0 8px; font-size: 19px; line-height: 1.25; }
+.ibe-star p { margin: 0; font-size: 15px; line-height: 1.45; }
+.ibe-star .stages {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(18px, 3vw, 34px);
+}
+.ibe-star .stage { min-width: 0; border-top: 1px solid var(--rule); padding-top: 12px; }
+.ibe-star .stage-ai { border-top-style: dashed; }
+.ibe-star .year {
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent);
+  margin: 0 0 8px;
+  font-variant-numeric: tabular-nums;
+}
+.ibe-star dl { margin: 12px 0; }
+.ibe-star .measure {
+  display: grid;
+  grid-template-columns: minmax(112px, 0.8fr) minmax(0, 1.2fr);
+  align-items: baseline;
+  padding: 8px 0;
+  gap: 12px;
+  border-bottom: 1px solid var(--rule);
+}
+.ibe-star dt { font-weight: 800; font-size: clamp(18px, 2.4vw, 24px); line-height: 1.25; }
+.ibe-star dd { margin: 0; font-size: 15px; line-height: 1.25; }
+.ibe-star .reading { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.ibe-star .sources { margin-top: 12px; font-size: 14px; }
+.ibe-star a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+@media (max-width: 720px) {
+  .ibe-star .stages { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+  <h3>Two milestones in Iberdrola’s digitisation</h3>
+  <div class="stages">
+    <section class="stage">
+      <p class="year">2018</p>
+      <h4>STAR in Spain</h4>
+      <dl>
+        <div class="measure"><dt>10.7m</dt><dd>digital meters installed</dd></div>
+        <div class="measure"><dt>≈90,000</dt><dd>transformer substations adapted</dd></div>
+        <div class="measure"><dt>€2bn</dt><dd>invested according to Iberdrola</dd></div>
+      </dl>
+      <p>The company added remote management, monitoring and automation to the adapted substations.</p>
+    </section>
+    <section class="stage stage-ai">
+      <p class="year">2022</p>
+      <h4>AI Centre of Excellence</h4>
+      <p>Iberdrola dates the start of operations to September 2022 under the IA4TES project. The centre describes studies and proofs of concept.</p>
+    </section>
+  </div>
+  <p class="reading"><strong>Our interpretation.</strong> Digitisation expanded the data available for grid operations. Which AI outcomes stem from that investment remains an open question.</p>
+  <p class="sources"><a href="https://www.iberdrola.com/press-room/news/detail/iberdrola-completes-digitisation-distribution-networks-intelligent-electricity">Iberdrola · completion of STAR (27 Dec 2018)</a> · <a href="https://www.iberdrola.com/about-us/our-innovation-model/our-innovation-centres/centre-excellence-ai">Iberdrola · AI Centre of Excellence</a></p>
+</div>

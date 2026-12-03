@@ -1,7 +1,8 @@
 ---
-title: Análisis de empresas — la estrategia de IA bajo examen
+title: Análisis de empresas
 description: "Análisis profundos de estrategias empresariales de IA, con gráficas, fuentes públicas, interpretaciones identificadas y seguimiento de su evolución."
 lang: es
+seo_title: Inteligencia artificial en el IBEX 35
 date: 2026-11-08
 date_modified: 2026-11-08
 ---
@@ -17,10 +18,8 @@ puede alterar la IA. Examinamos recursos, procesos, organización, proveedores,
 clientes, riesgos y resultados. Contrastamos la tesis con sus limitaciones y
 con explicaciones alternativas.
 
-El IBEX 35 será nuestra primera colección. Cada entrega contará con un dossier
-completo acompañado de gráficas y diagramas explicativos, un carrusel de síntesis y fuentes comentadas, en español e inglés.
-La posición por capitalización aparecerá fechada y podrá actualizarse. El
-análisis conservará su identidad y su historial de revisiones.
+El IBEX 35 es nuestra primera colección. Cada empresa tiene un análisis en
+español e inglés, con gráficos, fecha de corte y fuentes abiertas.
 
 ## Cómo leer nuestros análisis
 
@@ -40,6 +39,11 @@ cambiado desde la revisión anterior. La falta de información pública limita
 nuestro análisis y no demuestra ausencia de actividad empresarial.
 
 
-## Primer análisis
+## Análisis del IBEX 35
+
+El orden sigue la capitalización al cierre del 30 de octubre de 2026. [BME](https://www.bolsasymercados.es/descargas/boletines/madrid/2026/10/30/1_7_0_20261030.pdf)
 
 [Inditex y la IA: coordinar el negocio, transformar la experiencia](01_inditex.md). Aplicaciones, decisiones, capacidades, inversión y límites de la evidencia pública. Corte del análisis: 6 de noviembre de 2026.
+
+- [Iberdrola: inspecciones de red y previsión renovable](02_iberdrola.md)
+- [Santander: sistemas comunes y valor declarado de Data & AI](03_santander.md)

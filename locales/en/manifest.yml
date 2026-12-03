@@ -24,6 +24,8 @@ published_routes:
   - series/ai-accelerator-supply-chain/atlas.md
   - analisis-de-empresas/index.md
   - analisis-de-empresas/01_inditex.md
+  - analisis-de-empresas/02_iberdrola.md
+  - analisis-de-empresas/03_santander.md
   - index.md
   - buscar.md
   - proximamente.md
@@ -126,6 +128,10 @@ required_snippets:
   - snippets/analisis-de-empresas/inditex/evidencia.html
   - snippets/analisis-de-empresas/inditex/cronologia.html
   - snippets/analisis-de-empresas/inditex/privacidad.html
+  - snippets/analisis-de-empresas/iberdrola/red-digital.html
+  - snippets/analisis-de-empresas/iberdrola/inspecciones-brasil.html
+  - snippets/analisis-de-empresas/santander/gravity.html
+  - snippets/analisis-de-empresas/santander/eficiencia.html
   - snippets/series_meta.html
   - snippets/articulos-tecnicos/voice-turn-taking-signals.html
   - snippets/articulos-tecnicos/voice-latency-critical-path.html

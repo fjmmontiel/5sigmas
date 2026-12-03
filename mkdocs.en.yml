@@ -246,6 +246,8 @@ nav:
   - Company Analysis:
       - analisis-de-empresas/index.md
       - Inditex: analisis-de-empresas/01_inditex.md
+      - Iberdrola: analisis-de-empresas/02_iberdrola.md
+      - Santander: analisis-de-empresas/03_santander.md
   - Build:
       - articulos-tecnicos/index.md
       - Proactive and reactive agents and tool calls: articulos-tecnicos/proactive-reactive-agent-and-tool-calls.md

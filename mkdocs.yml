@@ -194,6 +194,8 @@ nav:
   - Análisis de empresas:
       - analisis-de-empresas/index.md
       - Inditex: analisis-de-empresas/01_inditex.md
+      - Iberdrola: analisis-de-empresas/02_iberdrola.md
+      - Santander: analisis-de-empresas/03_santander.md
   - Construir:
       - articulos-tecnicos/index.md
       - Agente Reactivo, Proactivo y Tool calls: articulos-tecnicos/proactive-reactive-agent-and-tool-calls.md

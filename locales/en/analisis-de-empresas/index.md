@@ -2,6 +2,7 @@
 title: Company Analysis — examining AI strategy
 description: "In-depth analysis of corporate AI strategies, with charts, public sources, clearly identified interpretations and evidence of how they evolve."
 lang: en
+seo_title: How IBEX 35 companies use artificial intelligence
 date: 2026-11-08
 date_modified: 2026-11-08
 ---
@@ -17,10 +18,8 @@ faces and what AI could change. We examine resources, processes, organization,
 suppliers, customers, risks and results. We test our thesis against its
 limitations and alternative explanations.
 
-The IBEX 35 will be our first collection. Each installment will include a full
-dossier accompanied by explanatory charts and diagrams, a summary carousel and annotated sources in Spanish and English.
-Market-cap positions will carry a reference date and may change. Each analysis
-will retain its identity and revision history.
+The IBEX 35 is our first collection. Each company analysis is available in Spanish
+and English, with charts, a research cut-off and openly accessible sources.
 
 ## How to read our analyses
 
@@ -39,6 +38,11 @@ the previous review. Limited public information constrains our analysis. It
 does not establish that the company is inactive.
 
 
-## First analysis
+## IBEX 35 company analyses
+
+The series follows market capitalisation at the 30 October 2026 close. [BME](https://www.bolsasymercados.es/descargas/boletines/madrid/2026/10/30/1_7_0_20261030.pdf)
 
 [Inditex and AI: coordinating the business, reshaping the experience](01_inditex.md). Applications, decisions, capabilities, investment and the limits of public evidence. Evidence cutoff: 6 November 2026.
+
+- [Iberdrola: grid inspections and renewable forecasting](02_iberdrola.md)
+- [Santander: common systems and reported Data & AI value](03_santander.md)

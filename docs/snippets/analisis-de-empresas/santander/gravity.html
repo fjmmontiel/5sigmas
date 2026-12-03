@@ -1,0 +1,47 @@
+<div class="san-chart san-gravity" data-demo="santander-gravity" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+.san-chart, .san-chart * { box-sizing: border-box; }
+.san-chart {
+  --ink: #0f172a;
+  --canvas: #f7f9fc;
+  --blue: #324AB2;
+  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
+  padding: clamp(16px, 3vw, 36px);
+  color: var(--ink);
+  background: var(--canvas);
+  border-top: 4px solid var(--blue);
+}
+[data-md-color-scheme="slate"] .san-chart { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
+.san-chart h3 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
+.san-chart h4 { margin: 0 0 9px; font-size: 17px; }
+.san-chart p { margin: 6px 0; font-size: 15px; line-height: 1.45; }
+.san-chart .sources { margin: 12px 0 0; font-size: 14px; }
+.san-chart a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
+.san-gravity .stages { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 22px; margin: 16px 0; }
+.san-gravity section { border-top: 1px solid var(--rule); padding-top: 14px; }
+.san-gravity .lanes { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 12px; margin: 12px 0 0; }
+.san-gravity .lanes span { text-align: center; border: 1px solid var(--rule); padding: 12px 8px; font-weight: 750; }
+.san-gravity .junction { height: 14px; width: 52%; margin: 0 auto; border: 1px solid var(--blue); border-top: 0; position: relative; }
+.san-gravity .junction::after { content: ""; position: absolute; left: 50%; top: 100%; height: 9px; border-left: 1px solid var(--blue); }
+.san-gravity .check { margin-top: 9px; padding: 8px; text-align: center; border-block: 1px solid var(--blue); font-weight: 750; }
+.san-gravity .places { font-size: 19px; margin: 10px 0; color: var(--ink); font-weight: 750; }
+@media (max-width: 720px) {
+  .san-gravity .stages { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+  <h3>Gravity permite probar cargas en paralelo antes del cambio</h3>
+  <div class="stages">
+    <section>
+      <h4>Método descrito en 2022</h4>
+      <div class="lanes"><span>Core en el mainframe</span><span>Core en la nube</span></div>
+      <div class="junction" aria-hidden="true"></div>
+      <p class="check">Probar cargas antes del cambio</p>
+    </section>
+    <section>
+      <h4>Implantación reportada en Retail · 9M26</h4>
+      <p class="places">España, México y Chile</p>
+      <p>El informe identifica estos mercados para el back-end de Retail. En Brasil menciona la aplicación global.</p>
+    </section>
+  </div>
+  <p class="sources"><a href="https://www.santander.com/en/press-room/press-releases/2022/10/google-and-santander-to-help-other-companies-simplify-their-transition-from-legacy-tech-to-the-cloud">Santander · acuerdo con Google Cloud, 2022</a> · <a href="https://www.santander.com/content/dam/santander-com/en/documentos/informacion-privilegiada/2026/10/hr-2026-10-28-third-quarter-2026-results-financial-report-en.pdf#page=33">Santander · informe financiero 9M26, p. 33</a></p>
+</div>
