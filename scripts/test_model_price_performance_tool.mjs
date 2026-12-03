@@ -36,14 +36,14 @@ const close = (actual, expected, epsilon = 1e-10, label = '') => {
 assert.equal(data.schema_version, 2);
 assert.ok(data.freshness_policy?.review_interval_days <= 7);
 assert.equal(data.freshness_policy?.performance_review_interval_days, 1);
-assert.ok(data.methodology?.benchmark?.includes('Artificial Analysis Intelligence Index v5.0.1'));
+assert.ok(data.methodology?.benchmark?.includes('Artificial Analysis Intelligence Index v5.0.2'));
 assert.equal(data.release_coverage?.reviewed_through, SNAPSHOT);
 assert.match(data.release_coverage?.source?.url || '', /^https:\/\/artificialanalysis\.ai\/models\/releases/);
 assert.ok(data.models.length >= 15, 'expected the refreshed current comparison set');
 
 for (const requiredRelease of [
   'Claude Opus 5.5', 'Claude Sonnet 5.5', 'GPT-6.2 Sol', 'GPT-6 Luna', 'GPT-6.2 Astra', 'Grok 4.7',
-  'Gemini 4 Neon', 'Gemini 4 Hydrogen', 'Qwen4 Max', 'MiMo-V2.6-Pro', 'Step 5 Preview',
+  'Gemini 4 Neon', 'Gemini 4 Hydrogen', 'Qwen4 Max', 'MiMo-V2.6-Pro', 'Step 5', 'Amazon Ergo',
   'GLM 5.3 Flash', 'Claude Fable 5.2', 'Mistral Large 4', 'Claude Haiku 5.5', 'GPT-6.1 Terra'
 ]) {
   assert.ok(data.release_coverage.included_release_names.includes(requiredRelease), `${requiredRelease}: release coverage missing`);
@@ -85,7 +85,7 @@ for (const model of data.models) {
   }
   const performanceAgeDays = (Date.parse(`${SNAPSHOT}T00:00:00Z`) - Date.parse(`${model.sources.benchmark.performance_snapshot_on}T00:00:00Z`)) / 86_400_000;
   assert.ok(performanceAgeDays >= 0 && performanceAgeDays <= data.freshness_policy.performance_review_interval_days, `${model.id}: performance snapshot is stale`);
-  assert.equal(model.sources.benchmark.index_family, 'Artificial Analysis Intelligence Index v5.0.1');
+  assert.equal(model.sources.benchmark.index_family, 'Artificial Analysis Intelligence Index v5.0.2');
 }
 
 for (const retiredId of [
@@ -198,7 +198,7 @@ assert.equal(supersession.get('Gemini 3.6 Flash')?.replacement, 'Gemini 3.8 Flas
 assert.match(supersession.get('Gemini 3.7 Flash')?.reason || '', /deprecated|supersession/i);
 assert.equal(supersession.get('GPT-6 Sol')?.replacement, 'GPT-6.1 Sol');
 
-console.log(`Model price/performance tests passed: ${data.models.length} current configurations; v5.0.1 provenance, release coverage, pricing rules, filters, sorting and Pareto frontier verified.`);
+console.log(`Model price/performance tests passed: ${data.models.length} current configurations; v5.0.2 provenance, release coverage, pricing rules, filters, sorting and Pareto frontier verified.`);
 
 
 const unavailableRow = {...rows[0], id: 'unavailable', output_tokens_per_second: null, ttft_seconds: null};

@@ -104,10 +104,11 @@ const luna6 = presets.get('openai-gpt-6-luna');
 const sol56 = presets.get('openai-gpt-5-6-sol');
 const gemini38 = presets.get('google-gemini-3-8-flash');
 const argon = presets.get('google-gemini-4-argon');
+const carbon = presets.get('google-gemini-4-carbon');
 
 for (const [label, preset] of [
   ['Claude Sonnet 5.5', sonnet55], ['Claude Haiku 5.5', haiku55], ['GPT-6 Astra', astra], ['GPT-6.1 Sol', sol61],
-  ['GPT-6 Luna', luna6], ['GPT-5.6 Sol', sol56], ['Gemini 3.8 Flash', gemini38], ['Gemini 4 Argon', argon]
+  ['GPT-6 Luna', luna6], ['GPT-5.6 Sol', sol56], ['Gemini 3.8 Flash', gemini38], ['Gemini 4 Argon', argon], ['Gemini 4 Carbon', carbon]
 ]) assert.ok(preset, `${label} preset required`);
 
 assert.deepEqual([sonnet55.input_usd_per_million, sonnet55.cached_input_usd_per_million, sonnet55.output_usd_per_million], [2, 0.1, 10]);
@@ -115,7 +116,7 @@ assert.equal(sonnet55.future_price, undefined, 'Sonnet 5.5 must use its current 
 assert.deepEqual([astra.input_usd_per_million, astra.cached_input_usd_per_million, astra.output_usd_per_million], [10, 1, 50]);
 assert.deepEqual([sol61.input_usd_per_million, sol61.cached_input_usd_per_million, sol61.output_usd_per_million], [2, 0.1, 10]);
 assert.deepEqual([luna6.input_usd_per_million, luna6.cached_input_usd_per_million, luna6.output_usd_per_million], [0.1, 0.01, 0.5]);
-assert.deepEqual([sol56.input_usd_per_million, sol56.cached_input_usd_per_million, sol56.output_usd_per_million], [4, 0.4, 20]);
+assert.deepEqual([sol56.input_usd_per_million, sol56.cached_input_usd_per_million, sol56.output_usd_per_million], [5, 0.5, 30]);
 assert.deepEqual([haiku55.input_usd_per_million, haiku55.cached_input_usd_per_million, haiku55.output_usd_per_million], [0.1, 0.01, 0.5]);
 assert.deepEqual(haiku55.long_context, {threshold_input_tokens:100000,input_multiplier:5,output_multiplier:5});
 {
@@ -148,7 +149,7 @@ assert.deepEqual(haiku55.long_context, {threshold_input_tokens:100000,input_mult
 
 {
   // Argon uses one published Standard tier, including prompts above the
-  // OpenAI/Haiku thresholds, and only its stated calendar transition.
+  // OpenAI/Haiku thresholds. Routing to Carbon keeps the same token rates.
   const lastIntroductorySecond = '2026-11-30T23:59:59Z';
   const firstStandardSecond = '2026-12-01T00:00:00Z';
   const introductory = resolvePricing(argon, lastIntroductorySecond);
@@ -165,6 +166,15 @@ assert.deepEqual(haiku55.long_context, {threshold_input_tokens:100000,input_mult
   ], [4, 0.2, 20]);
   assert.equal(argon.valid_through, '2026-11-30');
   assert.equal(standard.active_price_effective_from, '2026-12-01');
+  const firstCarbonSecond = '2026-12-15T00:00:00Z';
+  for (const preset of [argon, carbon]) {
+    const active = resolvePricing(preset, firstCarbonSecond);
+    assert.deepEqual([
+      active.input_usd_per_million,
+      active.cached_input_usd_per_million,
+      active.output_usd_per_million
+    ], [4, 0.2, 20], `${preset.model} rates at the Argon redirect`);
+  }
   for (const [cacheHitRate, introductoryCost, standardCost] of [
     [0, 0.61, 1.22], [50, 0.325, 0.65], [100, 0.04, 0.08]
   ]) {
