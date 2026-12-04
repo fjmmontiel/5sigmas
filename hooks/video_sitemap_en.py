@@ -29,6 +29,7 @@ import yaml
 HOOKS_DIR = Path(__file__).resolve().parent
 if str(HOOKS_DIR) not in sys.path:
     sys.path.insert(0, str(HOOKS_DIR))
+from company_video_urls import company_video_url
 from video_publication_policy import is_video_source_published
 
 
@@ -54,6 +55,7 @@ TOPICS = {
     "llm-inference-engineering-economics": ("inference", "LLM inference"),
     "evaluating-ai-systems-production": ("evaluation", "AI systems evaluation"),
     "articulos-tecnicos": ("engineering", "Systems engineering"),
+    "analisis-de-empresas": ("company-analysis", "Company analysis"),
 }
 NOISY_HEADINGS = {
     "sources",
@@ -284,6 +286,7 @@ def _build_entry(
     duration_iso = str(meta.get("video_duration") or "").strip()
     duration_seconds = _duration_to_seconds(duration_iso)
     captions_file = str(meta.get("video_captions") or "").strip()
+    release_url = company_video_url(source_parent, video_file, LOCALE_PREFIX)
 
     return {
         "id": re.sub(r"[^a-z0-9]+", "-", watch_src_uri.lower()).strip("-"),
@@ -291,8 +294,8 @@ def _build_entry(
         "source_url": source_url,
         "watch_src_uri": watch_src_uri,
         "watch_url": watch_url,
-        "video_url": _asset_url(site_url, media_origin, source_parent, video_file),
-        "video_playback_url": _playback_asset_url(media_origin, source_parent, video_file),
+        "video_url": release_url or _asset_url(site_url, media_origin, source_parent, video_file),
+        "video_playback_url": release_url or _playback_asset_url(media_origin, source_parent, video_file),
         "thumb_url": _asset_url(site_url, media_origin, source_parent, poster_file),
         "thumb_playback_url": _playback_asset_url(media_origin, source_parent, poster_file),
         "captions_url": _asset_url(site_url, media_origin, source_parent, captions_file) if captions_file else "",
@@ -326,8 +329,8 @@ def _collection_label(src_uri: str) -> str:
     parts = Path(src_uri).parts
     if len(parts) >= 2 and parts[0] == "series":
         return TOPICS.get(parts[1], ("", parts[1].replace("-", " ").title()))[1]
-    if parts and parts[0] == "articulos-tecnicos":
-        return "Systems engineering"
+    if parts and parts[0] in ("articulos-tecnicos", "analisis-de-empresas"):
+        return TOPICS[parts[0]][1]
     return "5sigmas"
 
 

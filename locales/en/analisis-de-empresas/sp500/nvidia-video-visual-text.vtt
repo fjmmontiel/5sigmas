@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.650 --> 00:00:05.900
+A workload needs accelerators and networking.
+
+00:00:05.900 --> 00:00:11.100
+The team builds and operates the system.
+
+00:00:11.100 --> 00:00:17.000
+The user cares what work can be completed.
+
+00:00:17.650 --> 00:00:22.900
+GB200 NVL72 is Cognition’s baseline.
+
+00:00:22.900 --> 00:00:28.100
+Cognition reported up to 4.8 times the aggregate token throughput.
+
+00:00:28.100 --> 00:00:34.000
+This measurement does not give cost per task.
+
+00:00:34.650 --> 00:00:39.900
+Measure the same workload and latency target.
+
+00:00:39.900 --> 00:00:45.100
+Include queues, failures and integration.
+
+00:00:45.100 --> 00:00:51.000
+Compare cost per accepted job.

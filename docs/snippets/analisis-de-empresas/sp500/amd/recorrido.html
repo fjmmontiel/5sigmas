@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Procesos documentados</figcaption>
+<details><summary>Consultar fechas de pedidos</summary><p>La consulta requería que un especialista contrastara información de asignación y disponibilidad. AMD IT conectó un asistente generativo con su ERP y extendió el acceso a operaciones de clientes y ventas. TI planteó pasar de 20–30 minutos a menos de dos y estimó un ahorro anual de 3.000 horas tras el despliegue. El caso describe estimaciones de tiempo, sin publicar volumen comparable de consultas, tasas de corrección ni ahorro contable.</p><p><a href="https://www.amd.com/en/blogs/2025/transforming-order-scheduling-with-generative-ai.html">AMD IT, pedidos, 11 jun 2025</a></p></details>
+<details><summary>Ampliar memoria para ingeniería</summary><p>Ante la opción de comprar más DRAM, AMD IT implantó su software MEXT en servidores EPYC para ampliar la capacidad utilizable con almacenamiento flash. El software usa IA predictiva para anticipar qué páginas necesitará una aplicación. AMD informa de un 20 % más de memoria utilizable, un coste de ampliación un 82 % inferior al de DRAM equivalente y 2,78 millones de USD estimados sobre unos 90 servidores. Son cifras del caso interno frente a una compra alternativa.</p><p><a href="https://www.amd.com/content/dam/amd/en/documents/resources/case-studies/amd-it-avoids-82-of-dram-expansion-costs.pdf#page=2">AMD IT, MEXT, pp. 1–2</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

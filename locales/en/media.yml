@@ -2142,3 +2142,1627 @@ series/ai-accelerator-supply-chain/14-segunda-vida.md:
   - name: Recover the material
     start: 16
     end: 32
+
+analisis-de-empresas/europa/asml.md:
+  video: asml-video.mp4
+  video_poster: asml-video.jpg
+  video_title: ASML and lithography
+  video_summary: How computational lithography and YieldStar work together, what machine learning measures and what ASML has disclosed about its Mistral investment.
+  video_duration: PT1M0S
+  video_captions: asml-video-visual-text.vtt
+  video_transcript: asml-video-transcript.html
+  video_chapters:
+  - name: Wafers don’t print perfect lines.
+    start: 0
+    end: 15
+  - name: Measure to correct the mask.
+    start: 15
+    end: 30
+  - name: Light and software do different jobs.
+    start: 30
+    end: 45
+  - name: The investment opens another route.
+    start: 45
+    end: 60
+
+analisis-de-empresas/sp500/apple.md:
+  video: apple-video.mp4
+  video_poster: apple-video.jpg
+  video_title: How Apple applies AI
+  video_summary: How apps choose where Foundation Models tasks run, what Private Cloud Compute protects and how to measure the impact.
+  video_duration: PT1M35S
+  video_captions: apple-video-visual-text.vtt
+  video_transcript: apple-video-transcript.html
+  video_chapters:
+  - name: Where does an app’s AI run?
+    start: 0
+    end: 19
+  - name: Context can change the choice
+    start: 19
+    end: 38
+  - name: What Private Cloud Compute covers
+    start: 38
+    end: 57
+  - name: Where the business sits
+    start: 57
+    end: 76
+  - name: Measure the completed task
+    start: 76
+    end: 95
+
+analisis-de-empresas/europa/roche.md:
+  video: roche-video.mp4
+  video_poster: roche-video.jpg
+  video_title: Roche and digital pathology
+  video_summary: How Roche uses data and AI in pharmaceutical research and digital pathology, with evidence and limits for each process.
+  video_duration: PT51S
+  video_captions: roche-video-visual-text.vtt
+  video_transcript: roche-video-transcript.html
+  video_chapters:
+  - name: First, digitize the slide
+    start: 0
+    end: 17
+  - name: Measure agreement
+    start: 17
+    end: 34
+  - name: More capacity raises another question
+    start: 34
+    end: 51
+
+analisis-de-empresas/sp500/nvidia.md:
+  video: nvidia-video.mp4
+  video_poster: nvidia-video.jpg
+  video_title: NVIDIA and compute deployments
+  video_summary: What changes when NVIDIA systems are deployed, how they are measured and what remains to establish workload return.
+  video_duration: PT51S
+  video_captions: nvidia-video-visual-text.vtt
+  video_transcript: nvidia-video-transcript.html
+  video_chapters:
+  - name: A system becomes usable
+    start: 0
+    end: 17
+  - name: Compare generations with SWE-2
+    start: 17
+    end: 34
+  - name: The accepted task matters
+    start: 34
+    end: 51
+
+analisis-de-empresas/europa/astrazeneca.md:
+  video: astrazeneca-video.mp4
+  video_poster: astrazeneca-video.jpg
+  video_title: AstraZeneca and trial design
+  video_summary: How AstraZeneca uses Evinova to design and run trials and what its visit and cost comparisons establish.
+  video_duration: PT51S
+  video_captions: astrazeneca-video-visual-text.vtt
+  video_transcript: astrazeneca-video-transcript.html
+  video_chapters:
+  - name: The protocol shapes the work
+    start: 0
+    end: 17
+  - name: Two designs, two schedules
+    start: 17
+    end: 34
+  - name: The test includes rework
+    start: 34
+    end: 51
+
+analisis-de-empresas/sp500/alphabet.md:
+  video: alphabet-video.mp4
+  video_poster: alphabet-video.jpg
+  video_title: Alphabet and search clicks
+  video_summary: How search, referrals and Alphabet’s costs change as generative features are introduced.
+  video_duration: PT51S
+  video_captions: alphabet-video-visual-text.vtt
+  video_transcript: alphabet-video-transcript.html
+  video_chapters:
+  - name: Search adds more paths
+    start: 0
+    end: 17
+  - name: Observe the next click
+    start: 17
+    end: 34
+  - name: Measure for user and publisher
+    start: 34
+    end: 51
+
+analisis-de-empresas/europa/hsbc.md:
+  video: hsbc-video.mp4
+  video_poster: hsbc-video.jpg
+  video_title: How HSBC changes alert reviews
+  video_summary: Alerts and bank investigations
+  video_duration: PT54S
+  video_captions: hsbc-video-visual-text.vtt
+  video_transcript: hsbc-video-transcript.html
+  video_chapters:
+  - name: Which case the analyst reviews
+    start: 0
+    end: 18
+  - name: A measurement from 2023
+    start: 18
+    end: 36
+  - name: The bank retains the decision
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/microsoft.md:
+  video: microsoft-video.mp4
+  video_poster: microsoft-video.jpg
+  video_title: From Copilot seats to accepted work
+  video_summary: Copilot, Foundry and measurable use
+  video_duration: PT54S
+  video_captions: microsoft-video-visual-text.vtt
+  video_transcript: microsoft-video-transcript.html
+  video_chapters:
+  - name: A license opens a door
+    start: 0
+    end: 18
+  - name: A team can choose a model
+    start: 18
+    end: 36
+  - name: Contracts and use are different stages
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/novartis.md:
+  video: novartis-video.mp4
+  video_poster: novartis-video.jpg
+  video_title: Novartis and trial planning
+  video_summary: Trial planning and alerts
+  video_duration: PT54S
+  video_captions: novartis-video-visual-text.vtt
+  video_transcript: novartis-video-transcript.html
+  video_chapters:
+  - name: Before opening the trial
+    start: 0
+    end: 18
+  - name: While the study is running
+    start: 18
+    end: 36
+  - name: From a warning to value
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/amazon.md:
+  video: amazon-video.mp4
+  video_poster: amazon-video.jpg
+  video_title: Amazon and two units of value
+  video_summary: Shopping with Alexa and AWS infrastructure
+  video_duration: PT54S
+  video_captions: amazon-video-visual-text.vtt
+  video_transcript: amazon-video-transcript.html
+  video_chapters:
+  - name: A purchase through a conversation
+    start: 0
+    end: 18
+  - name: A workload on AWS
+    start: 18
+    end: 36
+  - name: Two units of value
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/shell.md:
+  video: shell-video.mp4
+  video_poster: shell-video.jpg
+  video_title: Shell and the decision to inspect
+  video_summary: Predictive maintenance and seismic interpretation
+  video_duration: PT54S
+  video_captions: shell-video-visual-text.vtt
+  video_transcript: shell-video-transcript.html
+  video_chapters:
+  - name: First, a signal
+    start: 0
+    end: 18
+  - name: Then, the scope
+    start: 18
+    end: 36
+  - name: Sharing information
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/sap.md:
+  video: sap-video.mp4
+  video_poster: sap-video.jpg
+  video_title: SAP and payment matching
+  video_summary: Payment reconciliation and ERP modernization
+  video_duration: PT54S
+  video_captions: sap-video-visual-text.vtt
+  video_transcript: sap-video-transcript.html
+  video_chapters:
+  - name: An incoming payment
+    start: 0
+    end: 18
+  - name: Read code before changing it
+    start: 18
+    end: 36
+  - name: Orders and usage
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/tesla.md:
+  video: tesla-video.mp4
+  video_poster: tesla-video.jpg
+  video_title: Tesla and two decisions per trip
+  video_summary: Supervised driving and fleet operations
+  video_duration: PT54S
+  video_captions: tesla-video-visual-text.vtt
+  video_transcript: tesla-video-transcript.html
+  video_chapters:
+  - name: The driver supervises
+    start: 0
+    end: 18
+  - name: The operator manages a trip
+    start: 18
+    end: 36
+  - name: A comparison needs conditions
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/meta.md:
+  video: meta-video.mp4
+  video_poster: meta-video.jpg
+  video_title: Meta and measuring ads and service
+  video_summary: Ad retrieval and customer service
+  video_duration: PT54S
+  video_captions: meta-video-visual-text.vtt
+  video_transcript: meta-video-transcript.html
+  video_chapters:
+  - name: Select candidates
+    start: 0
+    end: 18
+  - name: Resolve a question
+    start: 18
+    end: 36
+  - name: Separate financial figures
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/nestle.md:
+  video: nestle-video.mp4
+  video_poster: nestle-video.jpg
+  video_title: Nestlé and reusing work
+  video_summary: Finance and product digital twins
+  video_duration: PT54S
+  video_captions: nestle-video-visual-text.vtt
+  video_transcript: nestle-video-transcript.html
+  video_chapters:
+  - name: Finance · Data before the report
+    start: 0
+    end: 18
+  - name: Marketing · A reusable representation
+    start: 18
+    end: 36
+  - name: Work checked in each market
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/lvmh.md:
+  video: lvmh-video.mp4
+  video_poster: lvmh-video.jpg
+  video_title: How LVMH uses AI in retail service
+  video_summary: Tiffany, Sephora and assisted service
+  video_duration: PT54S
+  video_captions: lvmh-video-visual-text.vtt
+  video_transcript: lvmh-video-transcript.html
+  video_chapters:
+  - name: Tiffany · Preparing a conversation
+    start: 0
+    end: 18
+  - name: Sephora · Finding options
+    start: 18
+    end: 36
+  - name: Measure progress by channel
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/eli-lilly.md:
+  video: eli-lilly-video.mp4
+  video_poster: eli-lilly-video.jpg
+  video_title: Eli Lilly and operational review
+  video_summary: Simulation, inspection and internal tools
+  video_duration: PT54S
+  video_captions: eli-lilly-video-visual-text.vtt
+  video_transcript: eli-lilly-video-transcript.html
+  video_chapters:
+  - name: From simulation to the plant
+    start: 0
+    end: 18
+  - name: Distribute an internal tool
+    start: 18
+    end: 36
+  - name: From a proposal to actual use
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/broadcom.md:
+  video: broadcom-video.mp4
+  video_poster: broadcom-video.jpg
+  video_title: Broadcom and performance per workload
+  video_summary: Accelerators and private inference
+  video_duration: PT54S
+  video_captions: broadcom-video-visual-text.vtt
+  video_transcript: broadcom-video-transcript.html
+  video_chapters:
+  - name: The chip starts with the workload
+    start: 0
+    end: 18
+  - name: One benchmark configuration
+    start: 18
+    end: 36
+  - name: Teams manage where it runs
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/loreal.md:
+  video: loreal-video.mp4
+  video_poster: loreal-video.jpg
+  video_title: L’Oréal on content and virtual try-on
+  video_summary: Business scale and the cost of reaching a customer · Content · From the brand workshop to an approved asset
+  video_duration: PT54S
+  video_captions: loreal-video-visual-text.vtt
+  video_transcript: loreal-video-transcript.html
+  video_chapters:
+  - name: CreAItech · From variant to approved asset
+    start: 0
+    end: 18
+  - name: Maybelline · Try makeup through chat
+    start: 18
+    end: 36
+  - name: What to measure · Approval and purchase
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/siemens.md:
+  video: siemens-video.mp4
+  video_poster: siemens-video.jpg
+  video_title: Siemens and engineering and inspection review
+  video_summary: Engineering · From draft to validated change · Inspection · Distinguishing defects from normal variation
+  video_duration: PT54S
+  video_captions: siemens-video-visual-text.vtt
+  video_transcript: siemens-video-transcript.html
+  video_chapters:
+  - name: Engineering · Review the draft
+    start: 0
+    end: 18
+  - name: Inspection · Distinguish variations
+    start: 18
+    end: 36
+  - name: What to measure · Changes and scrap
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/visa.md:
+  video: visa-video.mp4
+  video_poster: visa-video.jpg
+  video_title: Visa and decisions inside a payment
+  video_summary: Assess risk before authorization · Execute previously approved B2B invoice payments
+  video_duration: PT54S
+  video_captions: visa-video-visual-text.vtt
+  video_transcript: visa-video-transcript.html
+  video_chapters:
+  - name: A signal during authorization
+    start: 0
+    end: 18
+  - name: Paying an approved invoice
+    start: 18
+    end: 36
+  - name: What remains to measure
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/walmart.md:
+  video: walmart-video.mp4
+  video_poster: walmart-video.jpg
+  video_title: Walmart and shopping and store operations
+  video_summary: From finding a product to building a basket · Planning overnight replenishment
+  video_duration: PT54S
+  video_captions: walmart-video-visual-text.vtt
+  video_transcript: walmart-video-transcript.html
+  video_chapters:
+  - name: From a list to a cart
+    start: 0
+    end: 18
+  - name: Planning overnight restocking
+    start: 18
+    end: 36
+  - name: The order and the shelf
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/amd.md:
+  video: amd-video.mp4
+  video_poster: amd-video.jpg
+  video_title: AMD and the cost of orders and capacity
+  video_summary: Answer order scheduling inquiries · Expand memory for engineering
+  video_duration: PT54S
+  video_captions: amd-video-visual-text.vtt
+  video_transcript: amd-video-transcript.html
+  video_chapters:
+  - name: Looking up an order date
+    start: 0
+    end: 18
+  - name: Expanding memory for engineering
+    start: 18
+    end: 36
+  - name: Different budgets and units
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/totalenergies.md:
+  video: totalenergies-video.mp4
+  video_poster: totalenergies-video.jpg
+  video_title: TotalEnergies and monitoring equipment
+  video_summary: The cost of keeping an asset available · Predictive maintenance · From a signal to a work order
+  video_duration: PT54S
+  video_captions: totalenergies-video-visual-text.vtt
+  video_transcript: totalenergies-video-transcript.html
+  video_chapters:
+  - name: Which signals the team reviews
+    start: 0
+    end: 18
+  - name: From sensor to decision
+    start: 18
+    end: 36
+  - name: What to measure · Uptime and repair
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/allianz.md:
+  video: allianz-video.mp4
+  video_poster: allianz-video.jpg
+  video_title: Allianz and cases that require review
+  video_summary: Claims · Reading, checking and escalating · Office work · From a one-off query to a shared tool
+  video_duration: PT54S
+  video_captions: allianz-video-visual-text.vtt
+  video_transcript: allianz-video-transcript.html
+  video_chapters:
+  - name: Claims · Read and route
+    start: 0
+    end: 18
+  - name: AllianzGPT · Office work
+    start: 18
+    end: 36
+  - name: What to measure · Resolution and review
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/jpmorgan.md:
+  video: jpmorgan-video.mp4
+  video_poster: jpmorgan-video.jpg
+  video_title: JPMorgan and operational review
+  video_summary: Reviewing transactions with fewer manual checks · Getting help and acting from an internal workplace tool
+  video_duration: PT54S
+  video_captions: jpmorgan-video-visual-text.vtt
+  video_transcript: jpmorgan-video-transcript.html
+  video_chapters:
+  - name: Reviewing transactions
+    start: 0
+    end: 18
+  - name: One place to ask for help
+    start: 18
+    end: 36
+  - name: What each workflow measures
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/ab-inbev.md:
+  video: ab-inbev-video.mp4
+  video_poster: ab-inbev-video.jpg
+  video_title: AB InBev · How it uses AI
+  video_summary: What the group sells and what goes through BEES · BEES Force · From taking orders to preparing the visit
+  video_duration: PT54S
+  video_captions: ab-inbev-video-visual-text.vtt
+  video_transcript: ab-inbev-video-transcript.html
+  video_chapters:
+  - name: BEES Force · Prepare the visit
+    start: 0
+    end: 18
+  - name: Factory · Measure each system
+    start: 18
+    end: 36
+  - name: What to measure · Margin and consumption
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/abb.md:
+  video: abb-video.mp4
+  video_poster: abb-video.jpg
+  video_title: ABB · How it uses AI
+  video_summary: ABB’s revenue and the value to the customer · Inspection · Diverting a circuit breaker with a potential defect
+  video_duration: PT54S
+  video_captions: abb-video-visual-text.vtt
+  video_transcript: abb-video-transcript.html
+  video_chapters:
+  - name: Frosinone · Breaker inspection
+    start: 0
+    end: 18
+  - name: Pumps · Plan a check in advance
+    start: 18
+    end: 36
+  - name: What to measure · Quality and uptime
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/air-liquide.md:
+  video: air-liquide-video.mp4
+  video_poster: air-liquide-video.jpg
+  video_title: Air Liquide · How it uses AI
+  video_summary: Production · Allocating the load across connected plants · Distribution · Prioritizing liquid gas deliveries
+  video_duration: PT54S
+  video_captions: air-liquide-video-visual-text.vtt
+  video_transcript: air-liquide-video-transcript.html
+  video_chapters:
+  - name: Jurong Island · Allocate production
+    start: 0
+    end: 18
+  - name: Canada · Prioritize deliveries
+    start: 18
+    end: 36
+  - name: What to measure · Tonnes made and delivered
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/airbus.md:
+  video: airbus-video.mp4
+  video_poster: airbus-video.jpg
+  video_title: Airbus · How it uses AI
+  video_summary: Maintenance · From alert to workshop · Inspection · Recording damage on the final assembly line
+  video_duration: PT54S
+  video_captions: airbus-video-visual-text.vtt
+  video_transcript: airbus-video-transcript.html
+  video_chapters:
+  - name: Skywise · From alert to maintenance
+    start: 0
+    end: 18
+  - name: IKSANA · Inspection in final assembly
+    start: 18
+    end: 36
+  - name: What to measure · Flights and reinspection
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/bank-of-america.md:
+  video: bank-of-america-video.mp4
+  video_poster: bank-of-america-video.jpg
+  video_title: Bank of America · How it uses AI
+  video_summary: Assist during a service call · Prepare answers about corporate treasury
+  video_duration: PT54S
+  video_captions: bank-of-america-video-visual-text.vtt
+  video_transcript: bank-of-america-video-transcript.html
+  video_chapters:
+  - name: A prompt during the call
+    start: 0
+    end: 18
+  - name: Preparing a treasury response
+    start: 18
+    end: 36
+  - name: What it costs to resolve each case
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/berkshire-hathaway.md:
+  video: berkshire-hathaway-video.mp4
+  video_poster: berkshire-hathaway-video.jpg
+  video_title: Berkshire Hathaway · How it uses AI
+  video_summary: Handling policy questions and handing off to staff · Analyzing rail inspections with sensor data
+  video_duration: PT54S
+  video_captions: berkshire-hathaway-video-visual-text.vtt
+  video_transcript: berkshire-hathaway-video-transcript.html
+  video_chapters:
+  - name: From a policy question to an agent
+    start: 0
+    end: 18
+  - name: A wheel under observation
+    start: 18
+    end: 36
+  - name: Two subsidiaries, two measures
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/british-american-tobacco.md:
+  video: british-american-tobacco-video.mp4
+  video_poster: british-american-tobacco-video.jpg
+  video_title: British American Tobacco · How it uses AI
+  video_summary: What affects business results · SAP testing · Preparing the first script
+  video_duration: PT54S
+  video_captions: british-american-tobacco-video-visual-text.vtt
+  video_transcript: british-american-tobacco-video-transcript.html
+  video_chapters:
+  - name: SAP testing · From manual step to draft
+    start: 0
+    end: 18
+  - name: Factory · A signal for maintenance
+    start: 18
+    end: 36
+  - name: What to measure · Testing and production
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/costco.md:
+  video: costco-video.mp4
+  video_poster: costco-video.jpg
+  video_title: Costco · How it uses AI
+  video_summary: Plan daily bakery production · Rank catalog search results
+  video_duration: PT54S
+  video_captions: costco-video-visual-text.vtt
+  video_transcript: costco-video-transcript.html
+  video_chapters:
+  - name: What to bake today
+    start: 0
+    end: 18
+  - name: Ranking catalog results
+    start: 18
+    end: 36
+  - name: Measuring waste and relevance
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/deutsche-telekom.md:
+  video: deutsche-telekom-video.mp4
+  video_poster: deutsche-telekom-video.jpg
+  video_title: Deutsche Telekom · How it uses AI
+  video_summary: An operator with service revenue and ongoing investment · Customer service · From hearing the question to resolving it
+  video_duration: PT54S
+  video_captions: deutsche-telekom-video-visual-text.vtt
+  video_transcript: deutsche-telekom-video-transcript.html
+  video_chapters:
+  - name: Frag Magenta · Resolve or route
+    start: 0
+    end: 18
+  - name: Mobile network · Respond to congestion
+    start: 18
+    end: 36
+  - name: What to measure · Customer service
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/goldman-sachs.md:
+  video: goldman-sachs-video.mp4
+  video_poster: goldman-sachs-video.jpg
+  video_title: Goldman Sachs · How it uses AI
+  video_summary: Implement software changes · Prepare an internal market synthesis
+  video_duration: PT54S
+  video_captions: goldman-sachs-video-visual-text.vtt
+  video_transcript: goldman-sachs-video-transcript.html
+  video_chapters:
+  - name: Engineering · Implement a change
+    start: 0
+    end: 18
+  - name: Marquee AI · Prepare a market summary
+    start: 18
+    end: 36
+  - name: What to measure · Changes and reviewed analysis
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/hermes.md:
+  video: hermes-video.mp4
+  video_poster: hermes-video.jpg
+  video_title: Hermès · How it uses AI
+  video_summary: The business behind those workflows · Internal control · Flagging transactions that deviate from procedures
+  video_duration: PT54S
+  video_captions: hermes-video-visual-text.vtt
+  video_transcript: hermes-video-transcript.html
+  video_chapters:
+  - name: Internal control · A transaction to review
+    start: 0
+    end: 18
+  - name: Logistics · Prepare a decision
+    start: 18
+    end: 36
+  - name: What to measure · Controls and replenishment
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/home-depot.md:
+  video: home-depot-video.mp4
+  video_poster: home-depot-video.jpg
+  video_title: The Home Depot · How it uses AI
+  video_summary: Prioritize replenishment · Guide shoppers in the store
+  video_duration: PT54S
+  video_captions: home-depot-video-visual-text.vtt
+  video_transcript: home-depot-video-transcript.html
+  video_chapters:
+  - name: Which shelf to restock first
+    start: 0
+    end: 18
+  - name: Finding an item in store
+    start: 18
+    end: 36
+  - name: The shelf and the visit
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/ibm.md:
+  video: ibm-video.mp4
+  video_poster: ibm-video.jpg
+  video_title: IBM · How it uses AI
+  video_summary: Handle employee questions and requests · Prepare and approve journal entries
+  video_duration: PT54S
+  video_captions: ibm-video-visual-text.vtt
+  video_transcript: ibm-video-transcript.html
+  video_chapters:
+  - name: AskHR · Handle employee inquiries
+    start: 0
+    end: 18
+  - name: Jobotx · Prepare a journal entry
+    start: 18
+    end: 36
+  - name: What to measure · Inquiries and entries
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/investor-ab.md:
+  video: investor-ab-video.mp4
+  video_poster: investor-ab-video.jpg
+  video_title: Investor AB · How it uses AI
+  video_summary: Portfolio value and the size of the parent company · Parent · Setting priorities and monitoring progress
+  video_duration: PT54S
+  video_captions: investor-ab-video-visual-text.vtt
+  video_transcript: investor-ab-video-transcript.html
+  video_chapters:
+  - name: Piab · Prioritize sales leads
+    start: 0
+    end: 18
+  - name: Sarnova · Handle inquiries
+    start: 18
+    end: 36
+  - name: Parent company · Oversight and portfolio value
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/johnson-johnson.md:
+  video: johnson-johnson-video.mp4
+  video_poster: johnson-johnson-video.jpg
+  video_title: Johnson & Johnson · How it uses AI
+  video_summary: Prioritize clinical trial sites · Inform inventory and distribution decisions
+  video_duration: PT54S
+  video_captions: johnson-johnson-video-visual-text.vtt
+  video_transcript: johnson-johnson-video-transcript.html
+  video_chapters:
+  - name: Identifying sites for evaluation
+    start: 0
+    end: 18
+  - name: Preparing an inventory decision
+    start: 18
+    end: 36
+  - name: Site activation time and service levels
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/mastercard.md:
+  video: mastercard-video.mp4
+  video_poster: mastercard-video.jpg
+  video_title: Mastercard · How it uses AI
+  video_summary: Resolve product implementation questions · Find internal opportunities
+  video_duration: PT54S
+  video_captions: mastercard-video-visual-text.vtt
+  video_transcript: mastercard-video-transcript.html
+  video_chapters:
+  - name: Answering an onboarding question
+    start: 0
+    end: 18
+  - name: Finding an internal project
+    start: 18
+    end: 36
+  - name: The cost of two decisions
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/merck.md:
+  video: merck-video.mp4
+  video_poster: merck-video.jpg
+  video_title: Merck (MRK) · How it uses AI
+  video_summary: What Merck sells and where efficiency matters · CAKE · Preparing a regulatory assessment
+  video_duration: PT54S
+  video_captions: merck-video-visual-text.vtt
+  video_transcript: merck-video-transcript.html
+  video_chapters:
+  - name: Preparing a change assessment
+    start: 0
+    end: 18
+  - name: Viewing metrics without gathering spreadsheets
+    start: 18
+    end: 36
+  - name: Comparing an assessment and a metric
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/netflix.md:
+  video: netflix-video.mp4
+  video_poster: netflix-video.jpg
+  video_title: Netflix · How it uses AI
+  video_summary: Discover what to watch on TV · Find clips suitable for promoting a title
+  video_duration: PT54S
+  video_captions: netflix-video-visual-text.vtt
+  video_transcript: netflix-video-transcript.html
+  video_chapters:
+  - name: Choosing a theme to watch
+    start: 0
+    end: 18
+  - name: Finding clips to promote a title
+    start: 18
+    end: 36
+  - name: From suggestion to outcome
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/oracle.md:
+  video: oracle-video.mp4
+  video_poster: oracle-video.jpg
+  video_title: Oracle · How it uses AI
+  video_summary: Record and substantiate expenses · Classify and route support requests
+  video_duration: PT54S
+  video_captions: oracle-video-visual-text.vtt
+  video_transcript: oracle-video-transcript.html
+  video_chapters:
+  - name: From receipt to expense line
+    start: 0
+    end: 18
+  - name: Getting a request to the right team
+    start: 18
+    end: 36
+  - name: Finance, support and cloud
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/palo-alto-networks.md:
+  video: palo-alto-networks-video.mp4
+  video_poster: palo-alto-networks-video.jpg
+  video_title: Palo Alto Networks · How it uses AI
+  video_summary: Assisting a customer support agent · Giving the internal help desk a useful signal
+  video_duration: PT54S
+  video_captions: palo-alto-networks-video-visual-text.vtt
+  video_transcript: palo-alto-networks-video-transcript.html
+  video_chapters:
+  - name: A signal for the help desk
+    start: 0
+    end: 18
+  - name: Assistance for support staff
+    start: 18
+    end: 36
+  - name: Support quality and cost
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/procter-gamble.md:
+  video: procter-gamble-video.mp4
+  video_poster: procter-gamble-video.jpg
+  video_title: Procter & Gamble · How it uses AI
+  video_summary: Detect quality anomalies during production · Prepare campaign concepts and prototypes
+  video_duration: PT54S
+  video_captions: procter-gamble-video-visual-text.vtt
+  video_transcript: procter-gamble-video-transcript.html
+  video_chapters:
+  - name: A deviation near the line
+    start: 0
+    end: 18
+  - name: From concept to prototype
+    start: 18
+    end: 36
+  - name: Updates, waste and prototypes
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/rio-tinto.md:
+  video: rio-tinto-video.mp4
+  video_poster: rio-tinto-video.jpg
+  video_title: Rio Tinto · How it uses AI
+  video_summary: Rail · Shortening the transport cycle · Maintenance · Giving warning before a crusher fails
+  video_duration: PT54S
+  video_captions: rio-tinto-video-visual-text.vtt
+  video_transcript: rio-tinto-video-transcript.html
+  video_chapters:
+  - name: AutoHaul · Moving ore
+    start: 0
+    end: 18
+  - name: Predicta · A crusher alert
+    start: 18
+    end: 36
+  - name: What to measure · Deliveries and downtime
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/rolls-royce.md:
+  video: rolls-royce-video.mp4
+  video_poster: rolls-royce-video.jpg
+  video_title: Rolls-Royce · How it uses AI
+  video_summary: Detecting signals while an engine is in service · Scheduling a visit a workshop can carry out
+  video_duration: PT54S
+  video_captions: rolls-royce-video-visual-text.vtt
+  video_transcript: rolls-royce-video-transcript.html
+  video_chapters:
+  - name: Civil aviation · Assess an alert
+    start: 0
+    end: 18
+  - name: Optimiser · Find a shop slot
+    start: 18
+    end: 36
+  - name: What to measure · Time in the shop
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/rtx.md:
+  video: rtx-video.mp4
+  video_poster: rtx-video.jpg
+  video_title: RTX · How it uses AI
+  video_summary: Borescope inspection of a civil engine · Checking engine change kits
+  video_duration: PT54S
+  video_captions: rtx-video-visual-text.vtt
+  video_transcript: rtx-video-transcript.html
+  video_chapters:
+  - name: Reviewing images from a civil engine
+    start: 0
+    end: 18
+  - name: Checking an engine change kit
+    start: 18
+    end: 36
+  - name: Per report and per kit
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/safran.md:
+  video: safran-video.mp4
+  video_poster: safran-video.jpg
+  video_title: Safran · How it uses AI
+  video_summary: CFM · From an engine signal to a recommendation · Landing Systems · Plan an equipment intervention
+  video_duration: PT54S
+  video_captions: safran-video-visual-text.vtt
+  video_transcript: safran-video-transcript.html
+  video_chapters:
+  - name: LEAP · Assess a civil engine alert
+    start: 0
+    end: 18
+  - name: FleetLife · Plan landing system maintenance
+    start: 18
+    end: 36
+  - name: What to measure · Plans and events
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/sanofi.md:
+  video: sanofi-video.mp4
+  video_poster: sanofi-video.jpg
+  video_title: Sanofi · How it uses AI
+  video_summary: Manufacturing · Comparing batch performance · Internal work · Finding information and preparing a task
+  video_duration: PT54S
+  video_captions: sanofi-video-visual-text.vtt
+  video_transcript: sanofi-video-transcript.html
+  video_chapters:
+  - name: Manufacturing · Compare batch results
+    start: 0
+    end: 18
+  - name: Concierge · From query to draft
+    start: 18
+    end: 36
+  - name: What to measure · Conforming batches and reviewed work
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/ubs.md:
+  video: ubs-video.mp4
+  video_poster: ubs-video.jpg
+  video_title: UBS · How it uses AI
+  video_summary: Red · From searching documents to verifying a response · Payments · Clearing lower-risk alerts
+  video_duration: PT54S
+  video_captions: ubs-video-visual-text.vtt
+  video_transcript: ubs-video-transcript.html
+  video_chapters:
+  - name: Red · Find the reference
+    start: 0
+    end: 18
+  - name: Payments · Review the case
+    start: 18
+    end: 36
+  - name: What to measure · Verified work
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/unilever.md:
+  video: unilever-video.mp4
+  video_poster: unilever-video.jpg
+  video_title: Unilever · How it uses AI
+  video_summary: Measuring the business after the Ice Cream demerger · TRESemmé Thailand · Reusing the product image
+  video_duration: PT54S
+  video_captions: unilever-video-visual-text.vtt
+  video_transcript: unilever-video-transcript.html
+  video_chapters:
+  - name: TRESemmé · A reusable image
+    start: 0
+    end: 18
+  - name: Raeford · Anticipate a bottleneck
+    start: 18
+    end: 36
+  - name: What to measure · Assets and conforming units
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/unitedhealth-group.md:
+  video: unitedhealth-group-video.mp4
+  video_poster: unitedhealth-group-video.jpg
+  video_title: UnitedHealth Group · How it uses AI
+  video_summary: Handle benefits and administrative inquiries · Prepare the history ahead of a HouseCalls visit
+  video_duration: PT54S
+  video_captions: unitedhealth-group-video-visual-text.vtt
+  video_transcript: unitedhealth-group-video-transcript.html
+  video_chapters:
+  - name: A benefits question
+    start: 0
+    end: 18
+  - name: Preparing for a HouseCalls visit
+    start: 18
+    end: 36
+  - name: What to measure per question and record
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/exxonmobil.md:
+  video: exxonmobil-video.mp4
+  video_poster: exxonmobil-video.jpg
+  video_title: ExxonMobil · How it uses AI
+  video_summary: Adjust deepwater drilling · Diagnose refinery conditions
+  video_duration: PT54S
+  video_captions: exxonmobil-video-visual-text.vtt
+  video_transcript: exxonmobil-video-transcript.html
+  video_chapters:
+  - name: Assisting the drilling crew
+    start: 0
+    end: 18
+  - name: An anomaly reaches the control room
+    start: 18
+    end: 36
+  - name: What to measure at the well and refinery
+    start: 36
+    end: 54
+
+analisis-de-empresas/01_inditex.md:
+  video: 01_inditex-video.mp4
+  video_poster: 01_inditex-video.jpg
+  video_title: 'Inditex and AI: coordinating the business, reshaping the experience'
+  video_summary: 'A dossier on Inditex''s AI strategy: decisions, capabilities, applications, risks and scenarios, with public sources and clearly identified independent analysis.'
+  video_duration: PT54S
+  video_captions: 01_inditex-video-visual-text.vtt
+  video_transcript: 01_inditex-video-transcript.html
+  video_chapters:
+  - name: Zara Try-on · See the garment
+    start: 0
+    end: 18
+  - name: Distribution · Rotate tasks
+    start: 18
+    end: 36
+  - name: What to measure · Purchases and ergonomics
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/micron.md:
+  video: micron-video.mp4
+  video_poster: micron-video.jpg
+  video_title: Micron · How it uses AI
+  video_summary: From classifying images to investigating the process · Preparing memory for a customer platform
+  video_duration: PT54S
+  video_captions: micron-video-visual-text.vtt
+  video_transcript: micron-video-transcript.html
+  video_chapters:
+  - name: A wafer and its defects
+    start: 0
+    end: 18
+  - name: Memory ships from the factory
+    start: 18
+    end: 36
+  - name: Two different outcomes
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/novo-nordisk.md:
+  video: novo-nordisk-video.mp4
+  video_poster: novo-nordisk-video.jpg
+  video_title: Novo Nordisk · How it uses AI
+  video_summary: A drugmaker that also has to manufacture at scale · Research · From requesting analysis to reviewing an answer
+  video_duration: PT54S
+  video_captions: novo-nordisk-video-visual-text.vtt
+  video_transcript: novo-nordisk-video-transcript.html
+  video_chapters:
+  - name: Research · Query historical data
+    start: 0
+    end: 18
+  - name: Manufacturing · Check the count
+    start: 18
+    end: 36
+  - name: What to measure · Time through review
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/richemont.md:
+  video: richemont-video.mp4
+  video_poster: richemont-video.jpg
+  video_title: Richemont · How it uses AI
+  video_summary: The boutique in the group accounts · Cartier · Finding a model from a photo
+  video_duration: PT54S
+  video_captions: richemont-video-visual-text.vtt
+  video_transcript: richemont-video-transcript.html
+  video_chapters:
+  - name: Cartier · Find a watch from a photo
+    start: 0
+    end: 18
+  - name: Appointments · Prepare an invitation
+    start: 18
+    end: 36
+  - name: What to measure · Identification and appointments
+    start: 36
+    end: 54
+
+analisis-de-empresas/03_santander.md:
+  video: 03_santander-video.mp4
+  video_poster: 03_santander-video.jpg
+  video_title: How Santander uses AI in banking
+  video_summary: How Santander uses AI in banking, where Gravity fits in, and what the bank includes in the value reported for Data & AI.
+  video_duration: PT54S
+  video_captions: 03_santander-video-visual-text.vtt
+  video_transcript: 03_santander-video-transcript.html
+  video_chapters:
+  - name: Customer service · Record a call
+    start: 0
+    end: 18
+  - name: Brazil · Handle card claims
+    start: 18
+    end: 36
+  - name: What to measure · Logging and resolution
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/schneider-electric.md:
+  video: schneider-electric-video.mp4
+  video_poster: schneider-electric-video.jpg
+  video_title: Schneider Electric · How it uses AI
+  video_summary: Equipment, software and services · Compass · Dispatching a technician when the equipment calls for it
+  video_duration: PT54S
+  video_captions: schneider-electric-video-visual-text.vtt
+  video_transcript: schneider-electric-video-transcript.html
+  video_chapters:
+  - name: Compass · Service based on condition
+    start: 0
+    end: 18
+  - name: Engineering · Simulate the change
+    start: 18
+    end: 36
+  - name: What to measure · Assets and approved changes
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/unicredit.md:
+  video: unicredit-video.mp4
+  video_poster: unicredit-video.jpg
+  video_title: UniCredit · How it uses AI
+  video_summary: DealSync · Finding counterparties for mid-sized businesses · Cheques · Reducing the work in a repetitive process
+  video_duration: PT54S
+  video_captions: unicredit-video-visual-text.vtt
+  video_transcript: unicredit-video-transcript.html
+  video_chapters:
+  - name: DealSync · Suggest counterparties
+    start: 0
+    end: 18
+  - name: Cheques · Automate part of processing
+    start: 18
+    end: 36
+  - name: What to measure · Mandates and cheques
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/amgen.md:
+  video: amgen-video.mp4
+  video_poster: amgen-video.jpg
+  video_title: Amgen · How it uses AI
+  video_summary: Meeting preparation with Copilot · Packaging checks in Breda
+  video_duration: PT54S
+  video_captions: amgen-video-visual-text.vtt
+  video_transcript: amgen-video-transcript.html
+  video_chapters:
+  - name: Copilot · Prepare for a meeting
+    start: 0
+    end: 18
+  - name: Breda · Review packaging
+    start: 18
+    end: 36
+  - name: What to measure · Preparation and checks
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/arista-networks.md:
+  video: arista-networks-video.mp4
+  video_poster: arista-networks-video.jpg
+  video_title: Arista Networks · How it uses AI
+  video_summary: Engineering · Reviewing before release · Network operations · From a symptom to a decision
+  video_duration: PT54S
+  video_captions: arista-networks-video-visual-text.vtt
+  video_transcript: arista-networks-video-transcript.html
+  video_chapters:
+  - name: Engineering · Review before release
+    start: 0
+    end: 18
+  - name: CloudVision · Organize anomalies
+    start: 18
+    end: 36
+  - name: What to measure · Releases and incidents
+    start: 36
+    end: 54
+
+analisis-de-empresas/04_bbva.md:
+  video: 04_bbva-video.mp4
+  video_poster: 04_bbva-video.jpg
+  video_title: 'BBVA: from digitising channels to organising work around AI'
+  video_summary: BBVA’s AI strategy, from digital channels and a shared data platform to changes in processes and the rollout of agents.
+  video_duration: PT54S
+  video_captions: 04_bbva-video-visual-text.vtt
+  video_transcript: 04_bbva-video-transcript.html
+  video_chapters:
+  - name: A sequence of screens
+    start: 0
+    end: 18
+  - name: Four ways to predict
+    start: 18
+    end: 36
+  - name: From AUC to real impact
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/caterpillar.md:
+  video: caterpillar-video.mp4
+  video_poster: caterpillar-video.jpg
+  video_title: Caterpillar · How it uses AI
+  video_summary: Validate operating data for reuse · Prepare factory forecasts and schedules
+  video_duration: PT54S
+  video_captions: caterpillar-video-visual-text.vtt
+  video_transcript: caterpillar-video-transcript.html
+  video_chapters:
+  - name: Checking data before reusing it
+    start: 0
+    end: 18
+  - name: From forecast to plant schedule
+    start: 18
+    end: 36
+  - name: Validating the data and checking the schedule
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/chevron.md:
+  video: chevron-video.mp4
+  video_poster: chevron-video.jpg
+  video_title: Chevron · How it uses AI
+  video_summary: Forecast production for well planning · Gather evidence to evaluate a prospect
+  video_duration: PT54S
+  video_captions: chevron-video-visual-text.vtt
+  video_transcript: chevron-video-transcript.html
+  video_chapters:
+  - name: Forecasting a well's production
+    start: 0
+    end: 18
+  - name: Assembling exploration evidence
+    start: 18
+    end: 36
+  - name: Quality after speed
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/cisco.md:
+  video: cisco-video.mp4
+  video_poster: cisco-video.jpg
+  video_title: Cisco · How it uses AI
+  video_summary: Review the sales pipeline · Resolve and escalate support issues
+  video_duration: PT54S
+  video_captions: cisco-video-visual-text.vtt
+  video_transcript: cisco-video-transcript.html
+  video_chapters:
+  - name: Updating a sales opportunity
+    start: 0
+    end: 18
+  - name: Escalating with context
+    start: 18
+    end: 36
+  - name: From activity to cost
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/coca-cola.md:
+  video: coca-cola-video.mp4
+  video_poster: coca-cola-video.jpg
+  video_title: The Coca-Cola Company · How it uses AI
+  video_summary: Suggest what a retailer should order · Prepare evidence for beverage design
+  video_duration: PT54S
+  video_captions: coca-cola-video-visual-text.vtt
+  video_transcript: coca-cola-video-transcript.html
+  video_chapters:
+  - name: An order suggestion for the store
+    start: 0
+    end: 18
+  - name: What to observe in a product test
+    start: 18
+    end: 36
+  - name: The trial and the company accounts
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/disney.md:
+  video: disney-video.mp4
+  video_poster: disney-video.jpg
+  video_title: The Walt Disney Company · How it uses AI
+  video_summary: Prepare an advertising proposal · Search and discover content
+  video_duration: PT54S
+  video_captions: disney-video-visual-text.vtt
+  video_transcript: disney-video-transcript.html
+  video_chapters:
+  - name: Advertising · Prepare a proposal
+    start: 0
+    end: 18
+  - name: Discovery · Search in natural language
+    start: 18
+    end: 36
+  - name: What to measure · Proposals and playback
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/ge-aerospace.md:
+  video: ge-aerospace-video.mp4
+  video_poster: ge-aerospace-video.jpg
+  video_title: GE Aerospace · How it uses AI
+  video_summary: Review blade images on-wing · Anticipate parts for shop visits
+  video_duration: PT54S
+  video_captions: ge-aerospace-video-visual-text.vtt
+  video_transcript: ge-aerospace-video-transcript.html
+  video_chapters:
+  - name: An inspection on a civil engine
+    start: 0
+    end: 18
+  - name: Parts ahead of a shop visit
+    start: 18
+    end: 36
+  - name: Technician time and shop time
+    start: 36
+    end: 54
+
+analisis-de-empresas/02_iberdrola.md:
+  video: 02_iberdrola-video.mp4
+  video_poster: 02_iberdrola-video.jpg
+  video_title: How Iberdrola uses AI on the electricity grid
+  video_summary: How Iberdrola uses AI for grid inspections, maintenance and renewable generation forecasts, and what the evidence says about the results.
+  video_duration: PT54S
+  video_captions: 02_iberdrola-video-visual-text.vtt
+  video_transcript: 02_iberdrola-video-transcript.html
+  video_chapters:
+  - name: The grid became visible remotely
+    start: 0
+    end: 18
+  - name: Forecasting renewable generation
+    start: 18
+    end: 36
+  - name: How long inspection takes
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/intel.md:
+  video: intel-video.mp4
+  video_poster: intel-video.jpg
+  video_title: Intel · How it uses AI
+  video_summary: Detect defects during wafer thinning · Prepare failure mode analysis
+  video_duration: PT54S
+  video_captions: intel-video-visual-text.vtt
+  video_transcript: intel-video-transcript.html
+  video_chapters:
+  - name: An inspection during manufacturing
+    start: 0
+    end: 18
+  - name: Grouping signs of failure
+    start: 18
+    end: 36
+  - name: The alert and the confirmation
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/lam-research.md:
+  video: lam-research-video.mp4
+  video_poster: lam-research-video.jpg
+  video_title: Lam Research · How it uses AI
+  video_summary: Predictive troubleshooting with EI-DA easy · Physical maintenance with Dextro
+  video_duration: PT54S
+  video_captions: lam-research-video-visual-text.vtt
+  video_transcript: lam-research-video-transcript.html
+  video_chapters:
+  - name: EI-DA easy · Investigate a signal
+    start: 0
+    end: 18
+  - name: Dextro · Assist maintenance
+    start: 18
+    end: 36
+  - name: What to measure · Diagnostics and maintenance
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/abbvie.md:
+  video: abbvie-video.mp4
+  video_poster: abbvie-video.jpg
+  video_title: AbbVie · How it uses AI
+  video_summary: Maintenance · Giving teams information before a failure · Manual assembly · Checking a step as the work happens
+  video_duration: PT54S
+  video_captions: abbvie-video-visual-text.vtt
+  video_transcript: abbvie-video-transcript.html
+  video_chapters:
+  - name: A maintenance alert
+    start: 0
+    end: 18
+  - name: A second look during assembly
+    start: 18
+    end: 36
+  - name: How to test both controls
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/morgan-stanley.md:
+  video: morgan-stanley-video.mp4
+  video_poster: morgan-stanley-video.jpg
+  video_title: Morgan Stanley · How it uses AI
+  video_summary: Document a client meeting · Find and synthesize internal research
+  video_duration: PT54S
+  video_captions: morgan-stanley-video-visual-text.vtt
+  video_transcript: morgan-stanley-video-transcript.html
+  video_chapters:
+  - name: Preparing a meeting follow-up
+    start: 0
+    end: 18
+  - name: From several reports to a synthesis
+    start: 18
+    end: 36
+  - name: What remains to measure
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/philip-morris.md:
+  video: philip-morris-video.mp4
+  video_poster: philip-morris-video.jpg
+  video_title: Philip Morris International · How it uses AI
+  video_summary: Coordinating machines on a production line · Training employees to use AI
+  video_duration: PT54S
+  video_captions: philip-morris-video-visual-text.vtt
+  video_transcript: philip-morris-video-transcript.html
+  video_chapters:
+  - name: Coordinating a production line
+    start: 0
+    end: 18
+  - name: Training employees in AI
+    start: 18
+    end: 36
+  - name: Availability and applied skills
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/thermo-fisher.md:
+  video: thermo-fisher-video.mp4
+  video_poster: thermo-fisher-video.jpg
+  video_title: Thermo Fisher Scientific · How it uses AI
+  video_summary: The business behind the two workflows · Invoices · Extracting data and routing exceptions to reviewers
+  video_duration: PT54S
+  video_captions: thermo-fisher-video-visual-text.vtt
+  video_transcript: thermo-fisher-video-transcript.html
+  video_chapters:
+  - name: Recording a supplier invoice
+    start: 0
+    end: 18
+  - name: Routing a support request
+    start: 18
+    end: 36
+  - name: Assessing resolution end to end
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/wells-fargo.md:
+  video: wells-fargo-video.mp4
+  video_poster: wells-fargo-video.jpg
+  video_title: Wells Fargo · How it uses AI
+  video_summary: Handle account inquiries in the app · Assist software development
+  video_duration: PT54S
+  video_captions: wells-fargo-video-visual-text.vtt
+  video_transcript: wells-fargo-video-transcript.html
+  video_chapters:
+  - name: Fargo · Resolve issues in the app
+    start: 0
+    end: 18
+  - name: Engineering · Help write software
+    start: 18
+    end: 36
+  - name: What to measure · Resolved issues and accepted changes
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/applied-materials.md:
+  video: applied-materials-video.mp4
+  video_poster: applied-materials-video.jpg
+  video_title: Applied Materials · How it uses AI
+  video_summary: Inspection at the Tampines factory · Installed-base diagnostics with AIx
+  video_duration: PT54S
+  video_captions: applied-materials-video-visual-text.vtt
+  video_transcript: applied-materials-video-transcript.html
+  video_chapters:
+  - name: Inspecting equipment in Tampines
+    start: 0
+    end: 18
+  - name: Monitoring installed equipment with AIx
+    start: 18
+    end: 36
+  - name: What to measure in manufacturing and service
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/crowdstrike.md:
+  video: crowdstrike-video.mp4
+  video_poster: crowdstrike-video.jpg
+  video_title: CrowdStrike · How it uses AI
+  video_summary: Reviewing cases that need attention · Reviewing changes to its own applications
+  video_duration: PT54S
+  video_captions: crowdstrike-video-visual-text.vtt
+  video_transcript: crowdstrike-video-transcript.html
+  video_chapters:
+  - name: Falcon Complete · Prioritize alerts
+    start: 0
+    end: 18
+  - name: Product security · Review changes
+    start: 18
+    end: 36
+  - name: What to measure · Cases and changes
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/linde.md:
+  video: linde-video.mp4
+  video_poster: linde-video.jpg
+  video_title: Linde · How it uses AI
+  video_summary: Schedule air separation unit production · Anticipate customer tank replenishment
+  video_duration: PT54S
+  video_captions: linde-video-visual-text.vtt
+  video_transcript: linde-video-transcript.html
+  video_chapters:
+  - name: PowerOptimizer · Schedule production
+    start: 0
+    end: 18
+  - name: ForeSight · Anticipate refills
+    start: 18
+    end: 36
+  - name: What to measure · Energy and delivery
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/palantir.md:
+  video: palantir-video.mp4
+  video_poster: palantir-video.jpg
+  video_title: Palantir · How it uses AI
+  video_summary: Review logistics decisions at General Mills · Classify food service records at Aramark
+  video_duration: PT54S
+  video_captions: palantir-video-visual-text.vtt
+  video_transcript: palantir-video-transcript.html
+  video_chapters:
+  - name: Reviewing orders at General Mills
+    start: 0
+    end: 18
+  - name: Classifying food-service records
+    start: 18
+    end: 36
+  - name: Where the benefit accrues
+    start: 36
+    end: 54
+
+analisis-de-empresas/sp500/texas-instruments.md:
+  video: texas-instruments-video.mp4
+  video_poster: texas-instruments-video.jpg
+  video_title: Texas Instruments · How it uses AI
+  video_summary: Identify possible test escapes · Forecast yield during manufacturing transfer
+  video_duration: PT54S
+  video_captions: texas-instruments-video-visual-text.vtt
+  video_transcript: texas-instruments-video-transcript.html
+  video_chapters:
+  - name: Finding failure patterns in test data
+    start: 0
+    end: 18
+  - name: Forecasting yield in another fab
+    start: 18
+    end: 36
+  - name: Testing on later lots
+    start: 36
+    end: 54

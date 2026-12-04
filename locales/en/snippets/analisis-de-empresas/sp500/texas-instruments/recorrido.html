@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Documented workflows</figcaption>
+<details><summary>Identify possible test escapes</summary><p>Conventional test limits can pass devices that later fail. Work by TI and UT Dallas compared measurements under two test conditions and used unsupervised learning to find unusual patterns. The industrial dataset contained more than 24,000 devices, 19 wafers and 19 customer returns. The analysis focused on three fault categories and used synthetic examples to offset their scarcity. The retrospective evaluation does not establish a production decline in returns.</p><p><a href="https://personal.utdallas.edu/~gxm112130/papers/techcon22.pdf#page=1">TI and UT Dallas, analog/RF testing experiment</a> · <a href="https://www.ti.com/en-us/quality-reliability/faqs/failure-analysis">TI, failure analysis, 17 Mar 2026</a></p></details>
+<details><summary>Forecast yield during manufacturing transfer</summary><p>As an alternative to simulation-based estimation, a study with TI coauthors combined production measurements from two fabs and two generations of a 65 nm transceiver. In Table I, feature selection reduced wafer yield prediction error by 12% and 17% relative in the respective fabs versus the model with all measurements. These are validation results from the study. They do not measure increased production yield.</p><p><a href="https://personal.utdallas.edu/~yiorgos.makris/papers/tcad17.pdf#page=1">Ahmadi and TI coauthors, IEEE, Dec 2017</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

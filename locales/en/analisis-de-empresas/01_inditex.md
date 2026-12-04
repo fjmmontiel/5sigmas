@@ -3,6 +3,7 @@ title: "Inditex and AI: coordinating the business, reshaping the experience"
 description: "A dossier on Inditex's AI strategy: decisions, capabilities, applications, risks and scenarios, with public sources and clearly identified independent analysis."
 lang: en
 date: 2026-11-08
+video_date: 2026-12-04
 date_modified: 2026-11-08
 ---
 

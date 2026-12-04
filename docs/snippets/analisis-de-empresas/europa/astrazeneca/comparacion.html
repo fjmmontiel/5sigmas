@@ -1,0 +1,46 @@
+<figure class="s5-evidence-plot" data-anim-fullscreen="on" data-anim-contrast="force">
+<h3>Las visitas previstas dependen del diseño</h3>
+<p>Primeros 24 meses. Dos estudios distintos descritos por los autores. Escala 0–10 visitas.</p>
+<dl><div><dt>DAPA-MI</dt><dd>4 visitas</dd><span class="s5-plot-track" aria-hidden="true"><span class="s5-plot-fill" style="--ratio:40.000%"></span></span></div>
+<div><dt>DAPA-HF</dt><dd>10 visitas</dd><span class="s5-plot-track" aria-hidden="true"><span class="s5-plot-fill" style="--ratio:100.000%"></span></span></div></dl>
+<button type="button" hidden>Repetir comparación</button>
+<figcaption><a href="https://cdn.prod.website-files.com/66119f789d96ffefe019d31a/6aeb529303f131575d4d5953_Nature-Medicine-Evinova-Article.pdf#page=3">Durán et al. · comparación de diseños</a></figcaption>
+
+<style>
+.s5-evidence-plot {
+  --p-bg:#f5f8ff; --p-ink:#15274d; --p-label:#344567; --p-line:#b6c7ea; --p-bar:#284cb3;
+  color:var(--p-ink); background:var(--p-bg); padding:clamp(1rem,3vw,2rem);
+  margin:1.75rem 0; border-top:4px solid var(--p-bar);
+}
+[data-md-color-scheme="slate"] .s5-evidence-plot {
+  --p-bg:#111d33; --p-ink:#eef3ff; --p-label:#c6d5f1; --p-line:#657ba9; --p-bar:#a5c3ff;
+}
+.s5-evidence-plot h3 { margin:0 0 .45rem; color:var(--p-ink); }
+.s5-evidence-plot p { color:var(--p-label); margin:.4rem 0 1rem; }
+.s5-evidence-plot dl { display:grid; gap:.9rem; margin:1rem 0; }
+.s5-evidence-plot dl div { display:grid; grid-template-columns:1fr auto; gap:.3rem .5rem; }
+.s5-evidence-plot dt,.s5-evidence-plot dd { margin:0; }
+.s5-evidence-plot dd { font-weight:700; font-variant-numeric:tabular-nums; }
+.s5-evidence-plot .s5-plot-track { grid-column:1/-1; height:.5rem; background:var(--p-line); }
+.s5-evidence-plot .s5-plot-fill { display:block; height:100%; width:var(--ratio); background:var(--p-bar); transform-origin:left; }
+.s5-evidence-plot[data-running] .s5-plot-fill { animation:s5-evidence-reveal .6s ease-out both; }
+.s5-evidence-plot[data-running] dl div+div .s5-plot-fill { animation-delay:.18s; }
+@keyframes s5-evidence-reveal { from { transform:scaleX(0) } to { transform:scaleX(1) } }
+.s5-evidence-plot button { border:1px solid var(--p-line); color:var(--p-ink); padding:.35rem .7rem; border-radius:.25rem; font:inherit; }
+.s5-evidence-plot button:focus-visible { outline:2px solid var(--p-bar); outline-offset:3px; }
+.s5-evidence-plot figcaption { margin-top:.75rem; }
+@media(prefers-reduced-motion:reduce) { .s5-evidence-plot[data-running] .s5-plot-fill { animation:none; } }
+</style>
+<script>
+(() => {
+  const visual = document.currentScript.closest(".s5-evidence-plot");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const button = visual.querySelector("button");
+  button.hidden = false;
+  button.addEventListener("click", () => {
+    visual.removeAttribute("data-running");
+    requestAnimationFrame(() => requestAnimationFrame(() => visual.setAttribute("data-running", "")));
+  });
+})();
+</script>
+</figure>

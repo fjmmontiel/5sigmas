@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.650 --> 00:00:06.250
+OpenAI and Broadcom introduced Jalapeño for inference.
+
+00:00:06.250 --> 00:00:12.050
+The work combines model requirements, silicon and integration.
+
+00:00:12.050 --> 00:00:18.000
+The final economic unit is a task with measurable quality and cost.
+
+00:00:18.650 --> 00:00:24.250
+OpenAI reported a peak of about 1.9× versus GB200.
+
+00:00:24.250 --> 00:00:30.050
+The test measures mixed tokens per second per kW of nominal chip power.
+
+00:00:30.050 --> 00:00:36.000
+Utilization and rack costs need separate measurements.
+
+00:00:36.650 --> 00:00:42.250
+VMware AI Factory automates provisioning private infrastructure.
+
+00:00:42.250 --> 00:00:48.050
+Teams retain operational and review tasks.
+
+00:00:48.050 --> 00:00:54.000
+Track accepted outputs and the cost of operating the environment.

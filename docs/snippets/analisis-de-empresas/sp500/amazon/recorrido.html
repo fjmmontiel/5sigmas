@@ -1,0 +1,17 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Dos recorridos con resultados distintos</figcaption>
+<details><summary>Una compra en conversación</summary><p>El comprador pregunta por una opción. Alexa for Shopping reúne información de productos y contexto. La decisión del cliente sigue siendo un resultado que medir.</p><p><a href="https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant">Fuente</a></p></details>
+<details><summary>Una carga en AWS</summary><p>Un cliente necesita ejecutar trabajo en infraestructura. Amazon ofrece capacidad y chips propios en AWS. El coste depende de integración, utilización y trabajo completado.</p><p><a href="https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings">Fuente</a></p></details>
+<details><summary>Dos unidades de valor</summary><p>En Q3 de 2026 AWS publicó 46.000 millones de dólares de ventas. El comercio tiene otros tiempos y métricas. Compara compras resueltas y coste por carga por separado.</p><p><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Fuente</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

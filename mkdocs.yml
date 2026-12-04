@@ -228,6 +228,87 @@ nav:
       - ROVI: analisis-de-empresas/33_rovi.md
       - Colonial SFL: analisis-de-empresas/34_colonial.md
       - Solaria: analisis-de-empresas/35_solaria.md
+      - ASML: analisis-de-empresas/europa/asml.md
+      - Apple: analisis-de-empresas/sp500/apple.md
+      - Roche: analisis-de-empresas/europa/roche.md
+      - AstraZeneca: analisis-de-empresas/europa/astrazeneca.md
+      - NVIDIA: analisis-de-empresas/sp500/nvidia.md
+      - Alphabet: analisis-de-empresas/sp500/alphabet.md
+      - HSBC: analisis-de-empresas/europa/hsbc.md
+      - Novartis: analisis-de-empresas/europa/novartis.md
+      - Microsoft: analisis-de-empresas/sp500/microsoft.md
+      - Amazon: analisis-de-empresas/sp500/amazon.md
+      - Shell: analisis-de-empresas/europa/shell.md
+      - SAP: analisis-de-empresas/europa/sap.md
+      - Tesla: analisis-de-empresas/sp500/tesla.md
+      - Meta: analisis-de-empresas/sp500/meta.md
+      - Nestlé: analisis-de-empresas/europa/nestle.md
+      - LVMH: analisis-de-empresas/europa/lvmh.md
+      - Broadcom: analisis-de-empresas/sp500/broadcom.md
+      - Eli Lilly: analisis-de-empresas/sp500/eli-lilly.md
+      - Siemens: analisis-de-empresas/europa/siemens.md
+      - Schneider Electric: analisis-de-empresas/europa/schneider-electric.md
+      - ABB: analisis-de-empresas/europa/abb.md
+      - Air Liquide: analisis-de-empresas/europa/air-liquide.md
+      - Rio Tinto: analisis-de-empresas/europa/rio-tinto.md
+      - Novo Nordisk: analisis-de-empresas/europa/novo-nordisk.md
+      - Sanofi: analisis-de-empresas/europa/sanofi.md
+      - Allianz: analisis-de-empresas/europa/allianz.md
+      - UBS: analisis-de-empresas/europa/ubs.md
+      - UniCredit: analisis-de-empresas/europa/unicredit.md
+      - Investor AB: analisis-de-empresas/europa/investor-ab.md
+      - TotalEnergies: analisis-de-empresas/europa/totalenergies.md
+      - L’Oréal: analisis-de-empresas/europa/loreal.md
+      - AB InBev: analisis-de-empresas/europa/ab-inbev.md
+      - Hermès: analisis-de-empresas/europa/hermes.md
+      - Unilever: analisis-de-empresas/europa/unilever.md
+      - British American Tobacco: analisis-de-empresas/europa/british-american-tobacco.md
+      - Richemont: analisis-de-empresas/europa/richemont.md
+      - Airbus: analisis-de-empresas/europa/airbus.md
+      - Rolls-Royce: analisis-de-empresas/europa/rolls-royce.md
+      - Safran: analisis-de-empresas/europa/safran.md
+      - Deutsche Telekom: analisis-de-empresas/europa/deutsche-telekom.md
+      - Micron: analisis-de-empresas/sp500/micron.md
+      - AMD: analisis-de-empresas/sp500/amd.md
+      - Cisco: analisis-de-empresas/sp500/cisco.md
+      - Oracle: analisis-de-empresas/sp500/oracle.md
+      - Palantir: analisis-de-empresas/sp500/palantir.md
+      - Palo Alto Networks: analisis-de-empresas/sp500/palo-alto-networks.md
+      - Intel: analisis-de-empresas/sp500/intel.md
+      - Applied Materials: analisis-de-empresas/sp500/applied-materials.md
+      - Texas Instruments: analisis-de-empresas/sp500/texas-instruments.md
+      - Lam Research: analisis-de-empresas/sp500/lam-research.md
+      - CrowdStrike: analisis-de-empresas/sp500/crowdstrike.md
+      - IBM: analisis-de-empresas/sp500/ibm.md
+      - Arista Networks: analisis-de-empresas/sp500/arista-networks.md
+      - GE Aerospace: analisis-de-empresas/sp500/ge-aerospace.md
+      - RTX: analisis-de-empresas/sp500/rtx.md
+      - Johnson & Johnson: analisis-de-empresas/sp500/johnson-johnson.md
+      - AbbVie: analisis-de-empresas/sp500/abbvie.md
+      - Merck (MRK): analisis-de-empresas/sp500/merck.md
+      - UnitedHealth Group: analisis-de-empresas/sp500/unitedhealth-group.md
+      - Thermo Fisher Scientific: analisis-de-empresas/sp500/thermo-fisher.md
+      - Amgen: analisis-de-empresas/sp500/amgen.md
+      - Berkshire Hathaway: analisis-de-empresas/sp500/berkshire-hathaway.md
+      - JPMorgan Chase: analisis-de-empresas/sp500/jpmorgan.md
+      - Visa: analisis-de-empresas/sp500/visa.md
+      - Mastercard: analisis-de-empresas/sp500/mastercard.md
+      - Bank of America: analisis-de-empresas/sp500/bank-of-america.md
+      - Morgan Stanley: analisis-de-empresas/sp500/morgan-stanley.md
+      - Wells Fargo: analisis-de-empresas/sp500/wells-fargo.md
+      - Goldman Sachs: analisis-de-empresas/sp500/goldman-sachs.md
+      - Caterpillar: analisis-de-empresas/sp500/caterpillar.md
+      - Linde: analisis-de-empresas/sp500/linde.md
+      - ExxonMobil: analisis-de-empresas/sp500/exxonmobil.md
+      - Chevron: analisis-de-empresas/sp500/chevron.md
+      - Walmart: analisis-de-empresas/sp500/walmart.md
+      - Costco: analisis-de-empresas/sp500/costco.md
+      - The Coca-Cola Company: analisis-de-empresas/sp500/coca-cola.md
+      - Procter & Gamble: analisis-de-empresas/sp500/procter-gamble.md
+      - The Home Depot: analisis-de-empresas/sp500/home-depot.md
+      - Philip Morris International: analisis-de-empresas/sp500/philip-morris.md
+      - Netflix: analisis-de-empresas/sp500/netflix.md
+      - The Walt Disney Company: analisis-de-empresas/sp500/disney.md
   - Construir:
       - articulos-tecnicos/index.md
       - Agente Reactivo, Proactivo y Tool calls: articulos-tecnicos/proactive-reactive-agent-and-tool-calls.md

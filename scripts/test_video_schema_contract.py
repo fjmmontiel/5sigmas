@@ -3,9 +3,13 @@
 
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from types import SimpleNamespace
+from unittest.mock import patch
 import json
+import os
 import sys
 
+from mkdocs.config.defaults import MkDocsConfig
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,16 +17,20 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from hooks.video_sitemap import (
+    _build_entry as build_entry_es,
     _render_watch_page as render_watch_page_es,
     _topic_for,
     _video_schema as video_schema_es,
 )
 from hooks.video_sitemap_en import (
+    _build_entry as build_entry_en,
     _render_watch_page as render_watch_page_en,
     _topic_for as topic_for_en,
     _video_schema as video_schema_en,
 )
 from hooks.video_publication_policy import is_video_source_published
+from hooks.video_embed import on_post_page as render_article_video
+import company_video_urls
 from audit_video_indexing import DOCS, exclude_patterns, is_excluded, read_frontmatter
 
 
@@ -31,7 +39,7 @@ EN_LOCALE_ROOT = ROOT / "locales" / "en"
 # Exact currently-published bilingual video/watch inventory with AI Security R5 live
 # plus the 12 approved C3 surfaces; other unapproved series stay blocked. Checkpoints are
 # retained as history; unpublished VNext targets are not counted as current public surfaces.
-EXPECTED_VIDEO_LOCALE_SURFACES = 182
+EXPECTED_VIDEO_LOCALE_SURFACES = 352
 EXPECTED_REALTIME_VOICE_LOCALE_SURFACES = 12
 EXPECTED_CODING_AGENTS_LOCALE_SURFACES = 12
 EXPECTED_CONTEXT_ENGINEERING_LOCALE_SURFACES = 12
@@ -332,13 +340,13 @@ def audit_published_accessibility_inventory(*, enforce_debt: bool = True) -> dic
 def assert_owner_voice_deferral_contract() -> None:
     """Regression: preserve historical debt facts while auditing only public video surfaces."""
     summary = audit_published_accessibility_inventory(enforce_debt=True)
-    assert summary["locale_surfaces"] == 182
+    assert summary["locale_surfaces"] == EXPECTED_VIDEO_LOCALE_SURFACES
     assert summary["realtime_voice_locale_surfaces"] == 12
     assert summary["coding_agents_locale_surfaces"] == 12
     assert summary["context_engineering_locale_surfaces"] == 12
     assert summary["llm_inference_locale_surfaces"] == 12
     assert summary["evaluating_ai_systems_locale_surfaces"] == 12
-    assert summary["captions_transcript_complete"] == 156
+    assert summary["captions_transcript_complete"] == 326
     assert summary["captions_transcript_review"] == 26
     assert summary["historical_missing_checkpoint"] == 92
     assert summary["historical_budget_exceeded_by"] == 1
@@ -346,6 +354,66 @@ def assert_owner_voice_deferral_contract() -> None:
     assert summary["legacy_budget_exceeded_by"] == 0
     assert summary["voice_enhancement"] == "DEFERRED_OWNER_LOCAL"
     assert summary["golden_blocking"] is False
+
+def test_company_video_release_urls() -> None:
+    source = "analisis-de-empresas/europa/example.md"
+    parent = Path(source).parent
+    meta = {
+        "video": "example-video.mp4",
+        "video_poster": "example-video.jpg",
+        "video_captions": "example-video.vtt",
+    }
+    relative = f"{parent}/{meta['video']}"
+    page = SimpleNamespace(meta=meta, file=SimpleNamespace(src_path=source), title="Example")
+    site_origin = "https://5sigmas.com"
+
+    with TemporaryDirectory() as directory, patch.dict(os.environ):
+        os.environ.pop("S5_VIDEO_MEDIA_ORIGIN", None)
+        root = Path(directory)
+        receipt = root / company_video_urls.RECEIPT
+        receipt.parent.mkdir(parents=True)
+        receipt.write_text(f"{'a' * 64}  {relative}\n{'b' * 64}  en/{relative}\n", encoding="utf-8")
+
+        with patch.object(company_video_urls, "ROOT", root):
+            for locale, prefix, digest in (("es", "", "a" * 64), ("en", "/en", "b" * 64)):
+                site_url = f"{site_origin}{prefix}"
+                config = MkDocsConfig()
+                config.load_dict({"site_url": site_url, "extra": {"content_language": locale}})
+                expected_url = f"https://media.5sigmas.com/company-video/{digest}{prefix}/{relative}"
+                source_tag = f'<source src="{expected_url}" type="video/mp4">'
+                args = dict(
+                    src_uri=source,
+                    source_dir=root,
+                    body="",
+                    meta=meta,
+                    site_url=site_url,
+                    media_origin="",
+                    video_file=meta["video"],
+                    poster_file=meta["video_poster"],
+                )
+                if locale == "es":
+                    entry = build_entry_es(source_text="", **args)
+                    watch = render_watch_page_es(entry, [])
+                    schema = video_schema_es(entry, site_url)
+                    topic, label = "empresas", "Análisis de empresas"
+                else:
+                    entry = build_entry_en(**args)
+                    watch = render_watch_page_en(entry, [], site_url)
+                    schema = video_schema_en(entry, site_url, site_origin)
+                    topic, label = "company-analysis", "Company analysis"
+
+                article = render_article_video("<h1>Example</h1>", page, config)
+                assert source_tag in article and source_tag in watch, locale
+                assert schema["contentUrl"] == expected_url, locale
+                assert (entry["topic"], entry["topic_label"], entry["collection"]) == (topic, label, label)
+                assert entry["thumb_url"] == f"{site_url}/{parent}/{meta['video_poster']}"
+                assert f'src="../{meta["video_captions"]}"' in article
+
+            os.environ["S5_VIDEO_MEDIA_ORIGIN"] = "https://existing.example"
+            page.meta = {**meta, "video": "other-video.mp4"}
+            article = render_article_video("<h1>Example</h1>", page, config)
+            assert f'src="https://existing.example/en/{parent}/other-video.mp4"' in article
+
 
 def main() -> None:
     assert is_video_source_published("series/seguridad-ia/01-prompt-injection.md")
@@ -448,6 +516,7 @@ def main() -> None:
         "article video embeds must opt into anonymous CORS for the production media origin"
     )
 
+    test_company_video_release_urls()
     assert_accessibility_fail_closed_contract()
     assert_owner_voice_deferral_contract()
 

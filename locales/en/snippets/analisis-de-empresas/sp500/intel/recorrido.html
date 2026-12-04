@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Documented workflows</figcaption>
+<details><summary>Detect defects during wafer thinning</summary><p>As an alternative to waiting for offline review, Intelligent Wafer Vision Inspection analyzes images on manufacturing equipment and flags deviations while the issue can still be corrected. In its proof of concept, Intel reported detecting up to 50% of wafer-thinning issues earlier than with offline inspection. The percentage applies to issues at that step. The source does not disclose a comparable count or an overall yield change.</p><p><a href="https://www.intel.com/content/www/us/en/it-management/intel-it-best-practices/smart-mfg-computer-vision-ai-inspection.html">Intel IT, inline inspection and IWVI proof of concept</a></p></details>
+<details><summary>Prepare failure mode analysis</summary><p>The previous workflow extracted logs and required manual review. Integrated with Data on the Spot, the system uses language techniques to identify and group signs of failure. Intel reports a run on six months of data in under one minute and deployment across its factories, focused on front-end manufacturing. The timing applies to processing in that test. The source does not quantify subsequent engineering review.</p><p><a href="https://www.intel.com/content/www/us/en/it-management/intel-it-best-practices/using-nlp-to-streamline-manufacturing-fmea.html">Intel IT, failure mode analysis with NLP</a> · <a href="https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2024-07/intel-it-nlp-streamline-manufacturing-analysis-paper.pdf#page=2">Intel IT, FMEA technical paper, 2024</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

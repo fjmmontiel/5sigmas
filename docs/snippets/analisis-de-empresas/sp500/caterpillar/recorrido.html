@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Procesos documentados</figcaption>
+<details><summary>Validar datos operativos para reutilizarlos</summary><p>La empresa describe el paso de aplicaciones aisladas a una plataforma compartida. En ese flujo, Caterpillar emplea modelos de aprendizaje automático y servicios de validación para mejorar la exactitud antes de que los datos alimenten servicios. El caso público no identifica todos los campos revisados, la tasa de correcciones ni las horas ahorradas. El motor de recomendaciones comerciales que utiliza Helios pertenece a otro flujo.</p><p><a href="https://www.caterpillar.com/en/news/caterpillarNews/2025/digital-data-journey.html">Caterpillar, Helios y gestión de datos, 24 nov 2025</a></p></details>
+<details><summary>Preparar previsiones y programación de planta</summary><p>Caterpillar declara que integra su plataforma de datos de fabricación con infraestructura y bibliotecas de NVIDIA para automatizar pasos de previsión y programación. Los gemelos digitales se describen como otra capacidad en desarrollo para simular diseños y procesos. Las fuentes no identifican qué decisiones de planificación ejecuta el modelo, cuántas plantas lo usan o si mejoró el cumplimiento del plan. Las inspecciones autónomas con FieldAI son aplicaciones iniciales anunciadas por separado.</p><p><a href="https://www.caterpillar.com/en/news/corporate-press-releases/h/cat-nvidia-collab.html">Caterpillar y NVIDIA, CES 2026</a> · <a href="https://www.caterpillar.com/en/news/corporate-press-releases/h/caterpillar-and-fieldai-advance-ai-powered-industrial-innovation.html">Caterpillar y FieldAI, 2 sep 2026</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

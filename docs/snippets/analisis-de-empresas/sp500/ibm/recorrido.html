@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Procesos documentados</figcaption>
+<details><summary>Atender consultas y gestiones de personal</summary><p>Antes los empleados podían pasar por distintos canales y traspasos. AskHR responde a consultas habituales y tramita solicitudes como cartas o vacaciones, con derivación de casos complejos a especialistas. IBM publica más de 2,1 millones de conversaciones anuales y un 94 % de contención en preguntas habituales. El porcentaje se refiere a ese conjunto de preguntas. No mide la exactitud de todas las respuestas ni la resolución en todos los flujos.</p><p><a href="https://www.ibm.com/case-studies/ibm-askhr">IBM, caso AskHR</a></p></details>
+<details><summary>Preparar y aprobar asientos contables</summary><p>Finanzas recopilaba y comprobaba datos de varios sistemas. Jobotx combina IA y automatización robótica para comprobarlos frente al libro mayor, preparar los datos del asiento y derivar excepciones. El envío se programa tras la aprobación del responsable. IBM divulgó una reducción potencial de alrededor del 90 % en el tiempo del ciclo y unos 600.000 USD de ahorro anual proyectado a partir de los primeros meses. Son estimaciones del flujo, sin medida pública de ahorro contable realizado.</p><p><a href="https://www.ibm.com/case-studies/ibm-finance">IBM, caso Jobotx de Finanzas</a> · <a href="https://www.ibm.com/case-studies/ibm-client-zero?trk=article-ssr-frontend-pulse_little-text-block">IBM, Client Zero</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Documented workflows</figcaption>
+<details><summary>Manufacturing · Comparing batch performance</summary><p>SimpLY, a tool developed within manufacturing and supply, learns from past and current batch performance to help improve yields. Sanofi reported that it had analyzed more than 13,000 batch runs of the anticoagulant Lovenox/Clexane at sites in France and Singapore. It estimated around €10 million in annual cost savings based on its internal analysis of yield improvements. The source leaves the split of batches and savings between sites, implementation costs, and the comparison used to isolate the tool’s effect open.</p><p><a href="https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28">Sanofi, 2025 Form 20-F, p. 20</a></p></details>
+<details><summary>Internal work · Finding information and preparing a task</summary><p>Concierge, launched in October 2024, provides access to internal information through generative AI. In its 2025 report, Sanofi said the tool supported more than 30,000 users and saved two hours a week per user on average. It did not publish how many users were observed for the average, what was measured, or how much time went into checking answers. The reach figure provides no basis for multiplying the time saved and converting it into a cost reduction.</p><p><a href="https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28">Sanofi, 2025 Form 20-F, p. 20</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>
