@@ -87,7 +87,7 @@ def validate_delivery_urls(objects: dict[str, tuple[Path, str]]) -> None:
 
 
 def open_video(url: str, *, byte_range: bool = False):
-    headers = {"Origin": PAGE_ORIGIN}
+    headers = {"Origin": PAGE_ORIGIN, "User-Agent": "5sigmas-release-verifier/1.0"}
     if byte_range:
         headers["Range"] = "bytes=0-0"
     return urlopen(Request(url, headers=headers), timeout=30)

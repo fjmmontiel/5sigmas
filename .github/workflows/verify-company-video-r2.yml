@@ -1,0 +1,53 @@
+name: Verify company video R2 delivery
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    environment: company-video-production
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Publish and verify the synthetic MP4
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.COMPANY_VIDEO_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.COMPANY_VIDEO_R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
+        run: |
+          python - <<'PY'
+          from hashlib import sha256
+          import os
+          from pathlib import Path
+          import re
+
+          from scripts.publish_company_videos import MEDIA_ORIGIN, ensure_uploaded, open_video, verify_video
+
+          account = os.environ.get("R2_ACCOUNT_ID", "")
+          if not re.fullmatch(r"[a-f0-9]{32}", account):
+              raise SystemExit("R2 account configuration is unavailable")
+
+          expected = "a7afc404d869b4cdf14d062ee9309733ed848ba61c8a8ada96752e30cd53d12f"
+          with open_video(f"{MEDIA_ORIGIN}/5sigmas-r2-delivery-probe.mp4") as response:
+              data = response.read(2302)
+          if len(data) != 2301 or sha256(data).hexdigest() != expected:
+              raise SystemExit("Synthetic probe does not match the known MP4")
+
+          path = Path(os.environ["RUNNER_TEMP"]) / "synthetic.mp4"
+          path.write_bytes(data)
+          endpoint = f"https://{account}.r2.cloudflarestorage.com"
+          key = f"ops/company-video-r2/{os.environ['GITHUB_RUN_ID']}/{expected}.mp4"
+          ensure_uploaded(endpoint, key, path)
+          ensure_uploaded(endpoint, key, path)
+          verify_video(f"{MEDIA_ORIGIN}/{key}", len(data), expected)
+          print("R2 upload, read-back SHA-256, CORS and HTTP Range verified")
+          PY
