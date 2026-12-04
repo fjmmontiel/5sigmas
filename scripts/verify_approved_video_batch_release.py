@@ -106,13 +106,19 @@ def main():
     if yaml.safe_load(path.read_text().split('---', 2)[1]).get('video')
    }
    assert len(expected) == 15
-   from scripts.publish_company_videos import release_objects
+   from publish_company_videos import release_objects
    company = {
     path.relative_to('site').as_posix().removeprefix('en/').removesuffix('-video.mp4') + '.md'
     for path, _ in release_objects().values()
     if path.relative_to('site').as_posix().startswith('en/')
    }
-   assert len(company) == 85 and added == expected | company, ('unexpected_english_media', sorted(added - expected - company))
+   assert len(company) == 85, ('company_english_media_count', len(company))
+   expected_additions = (expected | company) - old.keys()
+   assert added == expected_additions, (
+    'english_media_additions',
+    sorted(expected_additions - added),
+    sorted(added - expected_additions),
+   )
    routes = set(yaml.safe_load((ROOT / 'locales/en/manifest.yml').read_text())['published_routes'])
    assert added <= routes, ('unpublished_english_media', sorted(added - routes))
  report=dict(scope='Exact approved APPROVED_BATCH integration, not a new visual approval',revision=a.revision,origin=a.origin,media_count=60,surface_count=120,clips=360,status='PASS',results=results)
