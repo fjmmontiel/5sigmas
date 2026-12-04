@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from hooks.video_publication_policy import is_video_source_published
+from scripts.publish_company_videos import MEDIA_ORIGIN, release_objects
 
 DOCS = ROOT / "docs"
 SITE = ROOT / "site"
@@ -229,6 +230,10 @@ def main() -> int:
     failures: list[str] = []
     patterns = exclude_patterns()
     videos: list[tuple[Path, dict[str, Any]]] = []
+    approved_r2_videos = {
+        f"{MEDIA_ORIGIN}/{key}"
+        for key in release_objects()
+    }
 
     for md in sorted(DOCS.rglob("*.md")):
         if not is_video_source_published(md.relative_to(DOCS).as_posix()):
@@ -243,6 +248,8 @@ def main() -> int:
             continue
 
         video_path = md.parent / video_file
+        if video_file in approved_r2_videos:
+            video_path = md.parent / Path(video_file).name
         poster_name = str(
             meta.get("video_poster")
             or Path(video_file).with_suffix(".jpg").name

@@ -7,6 +7,29 @@ The public site can serve video in two modes without changing article URLs:
 
 The build selects the second mode only when `S5_VIDEO_MEDIA_ORIGIN` is set. Spanish objects preserve paths relative to `docs/`; published English locale media uses the `en/` prefix and its declarations in `locales/en/media.yml`. Removing the variable and redeploying returns the site to the same-origin fallback.
 
+## Company catalogue releases
+
+For the international company catalogue, put only the owner-approved horizontal
+MP4s on R2 Standard. Leave the global `S5_VIDEO_MEDIA_ORIGIN` unset for this
+release and keep the posters, captions and legacy series on Pages. The receipt
+also accepts the four Europe companies that reuse their existing IBEX article
+routes (Inditex, Iberdrola, Santander and BBVA).
+
+- Record each approved MP4 in `.github/receipts/international-company-videos.sha256`
+  using its SHA-256, two spaces, and its built path relative to `site/` (with the
+  `en/` prefix for English). The approved binaries must be available to both
+  locale builds.
+- Set ES frontmatter and EN `locales/en/media.yml` to
+  `https://media.5sigmas.com/company-video/<sha256>/<built path>`. The original
+  filename preserves the watch URL. A different digest gets a different object key.
+- Restrict the `company-video-production` GitHub environment to `main`. Store the
+  bucket-scoped credentials as `COMPANY_VIDEO_R2_ACCESS_KEY_ID` and
+  `COMPANY_VIDEO_R2_SECRET_ACCESS_KEY` there. The deploy job uses the existing
+  Cloudflare account ID.
+- The Pages workflow verifies both locale sitemaps, article and watch players,
+  video catalogue, built hashes, and the public CDN responses before removing
+  the matching MP4 copies from the artifact. R2 uploads never replace a key.
+
 ## Resulting architecture
 
 ```text

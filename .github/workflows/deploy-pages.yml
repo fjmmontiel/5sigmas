@@ -22,6 +22,8 @@ jobs:
 
   build:
     needs: runtime
+    if: github.ref == 'refs/heads/main'
+    environment: company-video-production
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -227,6 +229,15 @@ jobs:
         run: |
           set -euo pipefail
           printf '{"revision":"%s"}\n' "$GITHUB_SHA" > site/build.json
+
+      - name: Publish and verify exact company videos before packaging Pages
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.COMPANY_VIDEO_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.COMPANY_VIDEO_R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
+        run: python3 scripts/publish_company_videos.py
 
       - uses: actions/configure-pages@v5
 
