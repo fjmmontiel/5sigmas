@@ -3,6 +3,25 @@ title: "Cómo usa Iberdrola la IA en la red eléctrica"
 seo_title: "Cómo usa Iberdrola la IA en la red eléctrica"
 description: "Cómo usa Iberdrola la IA en inspecciones de red, mantenimiento y previsión renovable, y qué resultados se pueden atribuir a esos usos."
 lang: es
+date: 2026-12-03
+video: 02_iberdrola-video.mp4
+video_date: 2026-12-04
+video_poster: 02_iberdrola-video.jpg
+video_title: Cómo usa Iberdrola la IA en la red eléctrica
+video_summary: Cómo usa Iberdrola la IA en inspecciones de red, mantenimiento y previsión renovable, y qué resultados se pueden atribuir a esos usos.
+video_duration: PT54S
+video_captions: 02_iberdrola-video-visual-text.vtt
+video_transcript: 02_iberdrola-video-transcript.html
+video_chapters:
+- name: La red empezó a verse a distancia
+  start: 0
+  end: 18
+- name: Prever la producción renovable
+  start: 18
+  end: 36
+- name: Cuánto tarda una inspección
+  start: 36
+  end: 54
 ---
 
 # Cómo usa Iberdrola la IA en la red eléctrica

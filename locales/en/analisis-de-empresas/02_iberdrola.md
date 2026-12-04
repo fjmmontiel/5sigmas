@@ -3,6 +3,8 @@ title: "How Iberdrola uses AI on the electricity grid"
 seo_title: "How Iberdrola uses AI on the electricity grid"
 description: "How Iberdrola uses AI for grid inspections, maintenance and renewable generation forecasts, and what the evidence says about the results."
 lang: en
+date: 2026-12-03
+video_date: 2026-12-04
 ---
 
 # How Iberdrola uses AI on the electricity grid

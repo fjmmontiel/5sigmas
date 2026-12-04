@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Procesos documentados</figcaption>
+<details><summary>Priorizar centros para ensayos</summary><p>La evaluación habitual requiere estimar qué centros pueden reclutar suficientes participantes elegibles. Los investigadores de J&amp;J analizan grandes conjuntos de datos desidentificados para identificar centros candidatos. Después el equipo de operaciones clínicas evalúa su viabilidad. J&amp;J afirma que este enfoque ayuda a reclutar con mayor rapidez y representatividad. Su publicación no ofrece comparaciones por protocolo, población o centro ni datos de resultados clínicos.</p><p><a href="https://www.jnj.com/innovation/artificial-intelligence-in-healthcare">IA en J&amp;J, sección 4</a> · <a href="https://www.jnj.com/policies-reports/our-position-on-conducting-clinical-trials#page=2">Política de ensayos clínicos</a></p></details>
+<details><summary>Preparar decisiones de inventario y distribución</summary><p>Agent Alpha combina minería de procesos para localizar ineficiencias con optimización de inventario en varios niveles. J&amp;J describe una capa generativa para reunir información entre planificación y distribución. El caso publicado en el programa Lighthouse describe el flujo y sus objetivos. No publica la proporción de decisiones ejecutadas automáticamente, una reducción comparable de roturas de existencias ni el coste de operación.</p><p><a href="https://reports.weforum.org/docs/WEF_The_Lighthouse_Operating_System_2025.pdf#page=17">Agent Alpha, caso de J&amp;J de 2024, p. 17</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

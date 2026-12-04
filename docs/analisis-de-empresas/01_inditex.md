@@ -4,6 +4,24 @@ description: "Dossier de estrategia de IA de Inditex: decisiones, capacidades, a
 lang: es
 date: 2026-11-08
 date_modified: 2026-11-08
+video: 01_inditex-video.mp4
+video_date: 2026-12-04
+video_poster: 01_inditex-video.jpg
+video_title: 'Inditex y la IA: coordinar el negocio, transformar la experiencia'
+video_summary: 'Dossier de estrategia de IA de Inditex: decisiones, capacidades, aplicaciones, riesgos y escenarios, con fuentes públicas y análisis propio identificado.'
+video_duration: PT54S
+video_captions: 01_inditex-video-visual-text.vtt
+video_transcript: 01_inditex-video-transcript.html
+video_chapters:
+- name: Zara Try-on · Ver la prenda
+  start: 0
+  end: 18
+- name: Distribución · Rotar tareas
+  start: 18
+  end: 36
+- name: Qué medir · Compra y ergonomía
+  start: 36
+  end: 54
 ---
 
 # Inditex y la IA: coordinar el negocio, transformar la experiencia

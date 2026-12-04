@@ -1,0 +1,17 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Two workflows with their own measures</figcaption>
+<details><summary>Select candidates</summary><p>Andromeda selects candidates before ad ranking. Meta reported scoring more than a billion candidates per second. The figure measures candidate retrieval inside the system.</p><p><a href="https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/">Source</a></p></details>
+<details><summary>Resolve a question</summary><p>An agent can answer questions and book appointments. Meta reported more than one million participating businesses in June 2026. The business can decide when to hand a conversation to a person.</p><p><a href="https://about.fb.com/news/2026/06/meta-business-agent/">Source</a></p></details>
+<details><summary>Separate financial figures</summary><p>Meta reported $63.061 billion in advertising revenue in Q3 2026. Price and ad volume can contribute. Measure conversions and resolved conversations against comparable groups.</p><p><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">Source</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

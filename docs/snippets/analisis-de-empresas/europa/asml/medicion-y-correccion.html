@@ -1,0 +1,54 @@
+<figure class="s5-overlay" data-anim-fullscreen="on" data-anim-contrast="force" data-step="offset">
+<h3>Cómo se corrige un patrón desplazado</h3>
+<p class="s5-overlay-lead">Modelo conceptual del ciclo de medición y corrección de la litografía.</p>
+<div class="s5-overlay-canvas" aria-hidden="true"><div class="s5-pattern" data-reference></div><div class="s5-pattern" data-print></div></div>
+<p class="s5-overlay-detail">Contorno discontinuo: objetivo. Contorno continuo: patrón observado.</p>
+<p role="status" data-offset="Patrón desplazado respecto al objetivo." data-aligned="El patrón corregido se alinea con el objetivo.">Patrón desplazado respecto al objetivo.</p>
+<button type="button" hidden data-apply="Aplicar una corrección" data-reset="Restablecer">Aplicar una corrección</button>
+<ol><li>Medir el patrón después de imprimirlo.</li><li>Calibrar el modelo con datos de máquina y de obleas de prueba.</li><li>Corregir la máscara y volver a medir.</li></ol>
+<figcaption><a href="https://www.asml.com/products/computational-lithography">Fuente e interpretación</a></figcaption>
+
+<style>
+.s5-overlay {
+  --canvas:#f5f8ff; --text:#15274d; --secondary:#344567; --line:#b6c7ea; --active:#284cb3; --focus:#15274d;
+  background:var(--canvas); color:var(--text); padding:clamp(1rem,3vw,2rem); margin:1.75rem 0;
+  border-top:4px solid var(--active); border-radius:0 0 .45rem .45rem;
+ }
+[data-md-color-scheme="slate"] .s5-overlay {
+  --canvas:#111d33; --text:#eef3ff; --secondary:#c6d5f1; --line:#657ba9; --active:#a5c3ff; --focus:#eef3ff;
+}
+.s5-overlay h3 { margin:0 0 .6rem; color:var(--text); font-size:clamp(1.25rem,3vw,1.8rem); }
+.s5-overlay .s5-overlay-lead { margin:0 0 1rem; color:var(--secondary); }
+.s5-overlay .s5-overlay-canvas {
+  position:relative; height:7rem; display:grid; place-items:center; overflow:hidden;
+  border:1px solid var(--line); background:repeating-linear-gradient(90deg, transparent 0 23px, var(--line) 24px, transparent 25px 48px);
+}
+.s5-overlay .s5-pattern { position:absolute; width:clamp(7.5rem,42%,17rem); height:2.4rem; border:3px solid var(--active); }
+.s5-overlay .s5-pattern[data-reference] { border-style:dashed; border-color:var(--text); }
+.s5-overlay .s5-pattern[data-print] { transform:translateX(1.35rem) translateY(.6rem); transition:transform .65s ease; z-index:1; }
+.s5-overlay[data-step="aligned"] .s5-pattern[data-print] { transform:none; }
+.s5-overlay .s5-overlay-detail { font-size:.8rem; color:var(--secondary); margin:.35rem 0 .9rem; }
+.s5-overlay button {
+  color:var(--text); background:transparent; border:1px solid var(--line); border-radius:.25rem; padding:.45rem .8rem;
+  font:inherit; font-weight:650; cursor:pointer;
+}
+.s5-overlay button:focus-visible { outline:2px solid var(--focus); outline-offset:3px; }
+.s5-overlay ol { padding-left:1.2rem; }
+.s5-overlay ol li { margin:.25rem 0; }
+@media(prefers-reduced-motion:reduce) { .s5-overlay .s5-pattern[data-print] { transition:none; } }
+</style>
+<script>
+(() => {
+  const visual = document.currentScript.closest(".s5-overlay");
+  const button = visual.querySelector("button");
+  const status = visual.querySelector("[role=status]");
+  button.hidden = false;
+  button.addEventListener("click", () => {
+    const aligned = visual.dataset.step !== "aligned";
+    visual.dataset.step = aligned ? "aligned" : "offset";
+    button.textContent = aligned ? button.dataset.reset : button.dataset.apply;
+    status.textContent = aligned ? status.dataset.aligned : status.dataset.offset;
+  });
+})();
+</script>
+</figure>

@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.650 --> 00:00:06.250
+BBVA’s study starts with journeys through its mobile app.
+
+00:00:06.250 --> 00:00:12.050
+The model turns screen order into a representation.
+
+00:00:12.050 --> 00:00:18.000
+A daily pipeline generates those representations.
+
+00:00:18.650 --> 00:00:24.250
+The authors compared four sets of inputs on a time-based holdout.
+
+00:00:24.250 --> 00:00:30.050
+Demographic and financial inputs and the estimator type stayed the same.
+
+00:00:30.050 --> 00:00:36.000
+Decoder-MEAN had the highest AUC in this test.
+
+00:00:36.650 --> 00:00:42.250
+AUC measures how well the model ranks cases by propensity.
+
+00:00:42.250 --> 00:00:48.050
+The study does not estimate how many additional sign-ups an offer would cause.
+
+00:00:48.050 --> 00:00:54.000
+A randomised comparison could measure that effect.

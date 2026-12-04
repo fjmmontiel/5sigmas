@@ -25,13 +25,13 @@ VIDEO_PATH = re.compile(
 )
 
 
-def release_objects() -> dict[str, tuple[Path, str]]:
-    if not RECEIPT.exists():
+def release_objects(receipt: Path = RECEIPT) -> dict[str, tuple[Path, str]]:
+    if not receipt.exists():
         return {}
 
     objects = {}
     seen_paths = set()
-    for line in RECEIPT.read_text(encoding="utf-8").splitlines():
+    for line in receipt.read_text(encoding="utf-8").splitlines():
         digest, separator, path = line.partition("  ")
         if not separator or not re.fullmatch(r"[a-f0-9]{64}", digest) or not VIDEO_PATH.fullmatch(path):
             raise ValueError(f"Invalid company video receipt entry: {line!r}")

@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Documented workflows</figcaption>
+<details><summary>Handling policy questions and handing off to staff</summary><p>The insurer&#x27;s AI assistant answers insurance questions and helps people find coverages in their policy. GEICO says it tells users when they are chatting with AI and lets them switch to an agent. The assistant can also suggest doing so. The published workflow leaves open channel coverage, resolution rates and cases requiring an insurer decision. A comparison with existing self-service or chat would measure repeat contacts, answer accuracy, agent corrections and cost per resolved case.</p><p><a href="https://www.geico.com/ai-assistant/">GEICO, “How Our Virtual Assistant Works” and “When You Need a Human”</a></p></details>
+<details><summary>Analyzing rail inspections with sensor data</summary><p>Its condition-based maintenance team combines thermal sensors and machine vision to monitor more than 1.5 million wheels in motion across the network. In its 2025 impact report, BNSF describes trained inspectors and says it uses AI to analyze data from its systems and sensors. The published scale refers to monitored wheels. Safety or uptime improvements require evidence of inspection-validated alerts, missed defects, precautionary removals and downtime at comparable exposure.</p><p><a href="https://www.bnsf.com/news-media/railtalk/innovation/artificial-intelligence.html">BNSF, “Revolutionizing wheel inspections”</a> · <a href="https://bnsf.com/about/corporate-responsibility/impact-report/people">BNSF 2025 impact report, “People and Safety”</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

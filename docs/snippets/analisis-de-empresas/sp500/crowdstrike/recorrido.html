@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Procesos documentados</figcaption>
+<details><summary>Revisar los casos que requieren atención</summary><p>Los analistas de Falcon Complete usan Charlotte AI para priorizar avisos y revisan sus salidas en su trabajo diario. CrowdStrike publica más del 98 % de coincidencia con las decisiones expertas del equipo en una evaluación de clasificación. La referencia son decisiones del propio equipo en la evaluación, con la mezcla de casos y los errores por gravedad sin desglose suficiente para extrapolar a todos los clientes. El valor operativo se comprobaría contando minutos hasta la revisión y casos que requirieron corrección tras el juicio inicial.</p><p><a href="https://www.crowdstrike.com/en-us/blog/inside-crowdstrikes-science-backed-approach-to-building-soc-agents/">CrowdStrike, diseño y evaluación</a> · <a href="https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/data-sheets/Data-Sheet-Falcon-Complete-for-Service-Providers.pdf#page=2">CrowdStrike, ficha del servicio, p. 2</a></p></details>
+<details><summary>Revisar cambios en aplicaciones propias</summary><p>Su equipo de seguridad de producto usa Falcon ASPM en su propia infraestructura, incluida Charlotte AI. La herramienta permite observar cambios y dependencias del servicio. El equipo puede decidir cuáles requieren una comprobación antes de cerrar un cambio. Es un caso de control de una aplicación de IA. La fuente no mide tiempo de revisión ni atribuye a un modelo el efecto de este control interno.</p><p><a href="https://www.crowdstrike.com/en-us/blog/how-falcon-aspm-secures-charlotte-ai-genai-applications/">CrowdStrike, protección interna de Charlotte AI</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

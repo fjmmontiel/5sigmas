@@ -91,6 +91,7 @@
 
 .company-catalogue .company-markets .company-arrow {
   grid-area: 1 / 2 / span 2;
+  color: var(--catalogue-panel-text);
 }
 
 .company-catalogue .company-markets a:hover strong { text-decoration: underline; }

@@ -3,7 +3,26 @@ title: 'BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA'
 description: La estrategia de IA de BBVA, desde los canales digitales y la plataforma
   de datos hasta la reorganización de procesos y el despliegue de agentes.
 lang: es
+date: 2026-12-03
 seo_title: "BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA"
+video: 04_bbva-video.mp4
+video_date: 2026-12-04
+video_poster: 04_bbva-video.jpg
+video_title: 'BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA'
+video_summary: La estrategia de IA de BBVA, desde los canales digitales y la plataforma de datos hasta la reorganización de procesos y el despliegue de agentes.
+video_duration: PT54S
+video_captions: 04_bbva-video-visual-text.vtt
+video_transcript: 04_bbva-video-transcript.html
+video_chapters:
+- name: Una secuencia de pantallas
+  start: 0
+  end: 18
+- name: Cuatro maneras de predecir
+  start: 18
+  end: 36
+- name: Del AUC al efecto real
+  start: 36
+  end: 54
 ---
 
 # BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA

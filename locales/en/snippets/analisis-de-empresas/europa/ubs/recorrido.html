@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Documented workflows</figcaption>
+<details><summary>Red · From searching documents to verifying a response</summary><p>In February 2025, UBS announced it had rolled out Red to around 20,000 client advisors. The assistant uses internal product, process and research materials. In the update available at the 2026 cut-off, UBS reported reach of around 100,000 employees and more than 25 million cumulative queries since launch. It reported average weekly time savings of 80 minutes based on user feedback. The bank does not publish the sample behind that estimate or the time spent checking and correcting answers. The reach figure describes who received access.</p><p><a href="https://www.ubs.com/content/dam/assets/cc/investor-relations/quarterlies/2024/4q24/4q24-media-release-en.pdf#page=6">UBS, FY24 release</a> · <a href="https://www.ubs.com/global/en/our-firm/what-we-do/technology/innovation-and-ai.html">UBS, Red case</a></p></details>
+<details><summary>Payments · Clearing lower-risk alerts</summary><p>CORISC XAI supports transaction alert review. UBS attributes the volume of more than 10 million alerts per year to its broader compliance screening systems. For the CORISC XAI case, it reports around 20% of alerts handled automatically and approximately 30% higher productivity. The publication leaves the markets, period and exact denominators of those percentages open. It gives no detection sensitivity, leaving the comparison between faster resolution and control quality open.</p><p><a href="https://www.ubs.com/global/en/our-firm/what-we-do/technology/innovation-and-ai.html">UBS, CORISC XAI case</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

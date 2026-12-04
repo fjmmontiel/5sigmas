@@ -1,0 +1,16 @@
+<figure class="s5-case-steps" data-anim-fullscreen="on" data-anim-contrast="force">
+<figcaption>Procesos documentados</figcaption>
+<details><summary>Inspección · Separar un interruptor con un posible defecto</summary><p>En octubre de 2025, ABB describió un sistema de visión artificial en su fábrica de Frosinone, Italia. Las cámaras toman imágenes de los interruptores automáticos y el modelo, que funciona en ordenadores industriales de la planta, indica si una unidad necesita separarse de la línea. ABB comunicó una reducción del 20–40 % del tiempo de inspección manual en el caso y describió la validación de una prueba de concepto funcional en un trimestre. No publicó unidades observadas, periodo de medición ni defectos que pasaron la inspección.</p><p><a href="https://www.abb.com/global/en/company/innovation/news/solving-real-world-problems-fast">ABB, caso Frosinone, 12 de octubre de 2025</a></p></details>
+<details><summary>Mantenimiento · Decidir cuándo revisar una bomba</summary><p>En 2019, investigadores de ABB publicaron un estudio piloto de 30 meses en una planta cliente con datos de vibración de 30 bombas. El modelo pronosticaba indicadores de estado y avisaba al responsable cuando una señal justificaba inspección. ABB informó de que en el caso podían anticiparse indicadores hasta dos semanas. Ese horizonte corresponde al indicador, con la reducción de fallos o de paradas aún abierta. En marzo de 2026, ABB describió otro despliegue en una fábrica de cartón de Tamil Nadu, donde una alerta, el análisis remoto y una comprobación local permitieron encontrar y sustituir un ventilador desgastado. La nota describe un incidente sin publicar los resultados de toda la flota de motores.</p><p><a href="https://new.abb.com/news/detail/25556/transforming-condition-monitoring-of-rotating-machines">ABB Review, piloto de 2019</a> · <a href="https://new.abb.com/news/detail/133365/driving-reliability-through-predictive-maintenance-with-abb-ability-predictive-intelligence">ABB, caso Tamil Nadu, 12 de marzo de 2026</a></p></details>
+<style>
+.s5-case-steps { --case-bg:#f5f8ff; --case-fg:#15274d; --case-accent:#284cb3; background:var(--case-bg); color:var(--case-fg); padding:clamp(1rem, 3vw, 2rem); margin:1.75rem 0; border-top:4px solid var(--case-accent); }
+[data-md-color-scheme="slate"] .s5-case-steps { --case-bg:#111d33; --case-fg:#eef3ff; --case-accent:#a5c3ff; }
+.s5-case-steps details { border:1px solid var(--case-accent); padding:.55rem .75rem; margin:.6rem 0; }
+.s5-case-steps summary { color:var(--case-fg); font-weight:700; cursor:pointer; }
+.s5-case-steps summary:focus-visible { outline:2px solid var(--case-accent); outline-offset:3px; }
+.s5-case-steps p { margin:.6rem 0 .25rem; }
+.s5-case-steps details[open] p { animation:s5-case-appear .35s ease both; }
+@keyframes s5-case-appear { from { opacity:.15; transform:translateY(.25rem); } to { opacity:1; transform:none; } }
+@media(prefers-reduced-motion:reduce) { .s5-case-steps details[open] p { animation:none; } }
+</style>
+</figure>

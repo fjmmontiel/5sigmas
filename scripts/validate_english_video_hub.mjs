@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
@@ -14,6 +15,15 @@ const absolutePath = (value) => {
   const parsed = new URL(value, 'https://5sigmas.com');
   return parsed.pathname;
 };
+
+const englishCompanyVideoUrls = new Set(JSON.parse(execFileSync('python3', ['-c', `
+import json
+from scripts.publish_company_videos import MEDIA_ORIGIN, release_objects
+print(json.dumps([f"{MEDIA_ORIGIN}/{key}" for key in release_objects() if "/en/" in key]))
+`], { cwd: new URL('../', import.meta.url), encoding: 'utf8', timeout: 10000 })));
+
+const isNativeEnglishVideo = (value) =>
+  absolutePath(value || '/').startsWith('/en/') || englishCompanyVideoUrls.has(value);
 
 const requestText = async (request, route) => {
   const response = await request.get(`${base}${route}`);
@@ -106,10 +116,9 @@ if (catalogue) {
   for (const video of catalogue.videos || []) {
     topics.add(video.topic);
     const watchPath = absolutePath(video.watch_url || '/');
-    const videoPath = absolutePath(video.video_url || '/');
     const thumbPath = absolutePath(video.thumb_url || '/');
     if (!watchPath.startsWith('/en/videos/')) failures.push(`${video.id}: watch URL escapes English namespace: ${video.watch_url}`);
-    if (!videoPath.startsWith('/en/')) failures.push(`${video.id}: video URL is not native-English: ${video.video_url}`);
+    if (!isNativeEnglishVideo(video.video_url)) failures.push(`${video.id}: video URL is not native-English: ${video.video_url}`);
     if (!thumbPath.startsWith('/en/')) failures.push(`${video.id}: poster URL is not native-English: ${video.thumb_url}`);
     if (!String(video.source_url || '').startsWith('https://5sigmas.com/en/')) failures.push(`${video.id}: source URL is not English: ${video.source_url}`);
     if (!String(video.publication_date || '').trim()) failures.push(`${video.id}: catalogue publication_date is missing`);
@@ -149,7 +158,7 @@ if (catalogue) {
     const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
     if (canonical !== video.watch_url) failures.push(`${watchPath}: canonical ${JSON.stringify(canonical)} != ${video.watch_url}`);
     const source = await page.locator('[data-s5-watch-player] source').getAttribute('src');
-    if (!absolutePath(source || '/').startsWith('/en/')) failures.push(`${watchPath}: player source is not native-English: ${source}`);
+    if (!isNativeEnglishVideo(source)) failures.push(`${watchPath}: player source is not native-English: ${source}`);
     const schemas = await schemasFromPage(page);
     const videoSchema = schemas.find((schema) => schema['@type'] === 'VideoObject');
     if (!videoSchema) failures.push(`${watchPath}: missing VideoObject JSON-LD`);

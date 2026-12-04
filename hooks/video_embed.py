@@ -18,6 +18,7 @@ import yaml
 HOOKS_DIR = Path(__file__).resolve().parent
 if str(HOOKS_DIR) not in sys.path:
     sys.path.insert(0, str(HOOKS_DIR))
+from company_video_urls import company_video_url
 from video_publication_policy import is_video_source_published
 
 
@@ -172,7 +173,8 @@ def on_post_page(output: str, page, config, **kwargs) -> str:
         return output
     poster_file = str(meta.get("video_poster") or Path(video_file).with_suffix(".jpg").name).strip()
     captions_file = str(meta.get("video_captions") or "").strip()
-    video_url = _media_url(page, video_file, config)
+    release_url = company_video_url(Path(page.file.src_path).parent, video_file, _locale(config))
+    video_url = release_url or _media_url(page, video_file, config)
     poster_url = _media_url(page, poster_file, config)
     captions_url = _media_url(page, captions_file, config) if captions_file else ""
     title = _esc(meta.get("video_title") or page.title or "")

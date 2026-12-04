@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.650 --> 00:00:06.600
+An app receives a task.
+
+00:00:06.600 --> 00:00:12.550
+It can use a local model.
+
+00:00:12.550 --> 00:00:19.000
+It can also request more capacity from a server.
+
+00:00:19.650 --> 00:00:25.600
+A short summary can run offline.
+
+00:00:25.600 --> 00:00:31.550
+A long synthesis may need more context.
+
+00:00:31.550 --> 00:00:38.000
+The app decides whether to split the work or use a server.
+
+00:00:38.650 --> 00:00:44.600
+Apple documents software attestation.
+
+00:00:44.600 --> 00:00:50.550
+It publishes system software for inspection.
+
+00:00:50.550 --> 00:00:57.000
+Another provider has its own controls.
+
+00:00:57.650 --> 00:01:03.600
+Apple recorded $478.834 billion in FY2026 sales.
+
+00:01:03.600 --> 00:01:09.550
+iPhone accounted for 53.1%. Services accounted for 25.8%.
+
+00:01:09.550 --> 00:01:16.000
+AI-related upgrade rates require cohort data.
+
+00:01:16.650 --> 00:01:22.600
+Use the same input, language and quality criterion.
+
+00:01:22.600 --> 00:01:28.550
+Measure completion and how long each task takes.
+
+00:01:28.550 --> 00:01:35.000
+Include corrections and cost per completed task.

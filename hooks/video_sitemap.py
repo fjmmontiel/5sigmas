@@ -23,9 +23,9 @@ Optional frontmatter fields:
         start: 0
         end: 28
 
-Set ``S5_VIDEO_MEDIA_ORIGIN=https://media.5sigmas.com`` at build time after
-mirroring media paths to object storage. Without it, the site serves the
-existing same-origin files.
+Company MP4s in the release receipt use versioned object storage URLs. For
+other media, set ``S5_VIDEO_MEDIA_ORIGIN`` after mirroring the paths to object
+storage. Without it, that media uses the existing same-origin files.
 """
 
 from __future__ import annotations
@@ -49,6 +49,7 @@ import yaml
 HOOKS_DIR = Path(__file__).resolve().parent
 if str(HOOKS_DIR) not in sys.path:
     sys.path.insert(0, str(HOOKS_DIR))
+from company_video_urls import company_video_url
 from video_publication_policy import is_video_source_published
 
 
@@ -71,6 +72,7 @@ TOPICS = {
     "llm-inference-engineering-economics": ("inferencia", "Inferencia de LLMs"),
     "evaluating-ai-systems-production": ("evaluacion", "Evaluación de sistemas de IA"),
     "articulos-tecnicos": ("ingenieria", "Ingeniería de sistemas"),
+    "analisis-de-empresas": ("empresas", "Análisis de empresas"),
 }
 NOISY_HEADINGS = {
     "fuentes",
@@ -325,6 +327,7 @@ def _build_entry(
         else ""
     )
     transcript = _load_optional_text(source_dir, str(meta.get("video_transcript") or ""))
+    release_url = company_video_url(source_parent, video_file, "es")
 
     return {
         "id": re.sub(r"[^a-z0-9]+", "-", watch_src_uri.lower()).strip("-"),
@@ -333,8 +336,8 @@ def _build_entry(
         "source_url": source_url,
         "watch_src_uri": watch_src_uri,
         "watch_url": watch_url,
-        "video_url": _asset_url(site_url, media_origin, source_parent, video_file),
-        "video_playback_url": _playback_asset_url(media_origin, source_parent, video_file),
+        "video_url": release_url or _asset_url(site_url, media_origin, source_parent, video_file),
+        "video_playback_url": release_url or _playback_asset_url(media_origin, source_parent, video_file),
         "thumb_url": _asset_url(site_url, media_origin, source_parent, poster_file),
         "thumb_playback_url": _playback_asset_url(media_origin, source_parent, poster_file),
         "captions_url": captions_url,
@@ -368,8 +371,8 @@ def _collection_label(src_uri: str) -> str:
     parts = Path(src_uri).parts
     if len(parts) >= 2 and parts[0] == "series":
         return TOPICS.get(parts[1], ("", parts[1].replace("-", " ").title()))[1]
-    if parts and parts[0] == "articulos-tecnicos":
-        return "Ingeniería de sistemas"
+    if parts and parts[0] in ("articulos-tecnicos", "analisis-de-empresas"):
+        return TOPICS[parts[0]][1]
     return "5sigmas"
 
 

@@ -1,0 +1,51 @@
+<figure class="s5-placement" data-anim-fullscreen="on" data-anim-contrast="force" data-route="local">
+<h3>The app chooses where the task runs</h3>
+<fieldset class="s5-choice" hidden>
+<legend>Example task</legend>
+<label><input name="apple-example-task" type="radio" value="local" checked> Short offline summary</label>
+<label><input name="apple-example-task" type="radio" value="cloud"> Longer-context synthesis</label>
+</fieldset>
+<div class="s5-paths">
+<section class="s5-path" data-path="local"><h4>On the device</h4><p>Can run supported tasks offline. The context budget depends on the available model.</p></section>
+<section class="s5-path" data-path="cloud"><h4>On the server</h4><p>Can use a model with more context or reasoning. Private Cloud Compute protections apply to that Apple route.</p></section>
+</div>
+<p role="status" data-local="For a short summary, test the local route first." data-cloud="For a longer context, compare the server route with splitting the work.">For a short summary, test the local route first.</p>
+<figcaption><a href="https://developer.apple.com/foundation-models-framework">Design examples based on Apple’s documentation</a></figcaption>
+
+<style>
+.s5-placement {
+  --canvas:#f5f8ff; --text:#15274d; --secondary:#344567; --line:#b6c7ea; --active:#284cb3; --focus:#15274d;
+  background:var(--canvas); color:var(--text); padding:clamp(1rem,3vw,2rem); margin:1.75rem 0;
+  border-top:4px solid var(--active); border-radius:0 0 .45rem .45rem;
+ }
+[data-md-color-scheme="slate"] .s5-placement {
+  --canvas:#111d33; --text:#eef3ff; --secondary:#c6d5f1; --line:#657ba9; --active:#a5c3ff; --focus:#eef3ff;
+}
+.s5-placement h3 { margin:0 0 .6rem; color:var(--text); font-size:clamp(1.25rem,3vw,1.8rem); }
+.s5-placement .s5-choice { margin:0 0 .9rem; padding:.5rem 0; border:0; }
+.s5-placement .s5-choice legend { margin-bottom:.4rem; font-weight:700; }
+.s5-placement .s5-choice label { display:inline-flex; margin:.2rem .8rem .2rem 0; align-items:center; gap:.3rem; cursor:pointer; }
+.s5-placement input[type="radio"] { accent-color:var(--active); }
+.s5-placement input:focus-visible { outline:2px solid var(--focus); outline-offset:3px; }
+.s5-placement .s5-paths { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(.65rem,2vw,1.2rem); }
+.s5-placement .s5-path { border-top:3px solid var(--line); padding-block-start:.6rem; transition:border-color .3s ease; }
+.s5-placement[data-route="local"] [data-path="local"], .s5-placement[data-route="cloud"] [data-path="cloud"] { border-color:var(--active); }
+.s5-placement h4 { color:var(--text); margin:0 0 .45rem; }
+.s5-placement p { color:var(--secondary); margin:.35rem 0 .75rem; }
+.s5-placement [role=status] { font-weight:650; min-height:2rem; margin:.8rem 0; }
+@media(max-width:600px) { .s5-placement .s5-paths { grid-template-columns:1fr; } }
+@media(prefers-reduced-motion:reduce) { .s5-placement .s5-path { transition:none; } }
+</style>
+<script>
+(() => {
+  const visual = document.currentScript.closest(".s5-placement");
+  const choices = visual.querySelector("fieldset");
+  const status = visual.querySelector("[role=status]");
+  choices.hidden = false;
+  choices.addEventListener("change", (event) => {
+    visual.dataset.route = event.target.value;
+    status.textContent = status.dataset[event.target.value];
+  });
+})();
+</script>
+</figure>

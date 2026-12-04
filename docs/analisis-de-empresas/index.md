@@ -2,9 +2,9 @@
 title: Análisis de empresas
 description: "Análisis profundos de estrategias empresariales de IA, con gráficas, fuentes públicas, interpretaciones identificadas y seguimiento de su evolución."
 lang: es
-seo_title: Inteligencia artificial en el IBEX 35
+seo_title: Cómo usan la IA las empresas del IBEX 35, Europa y Estados Unidos
 date: 2026-11-08
-date_modified: 2026-11-08
+date_modified: 2026-12-03
 template: company-catalogue.html
 hide:
   - navigation
@@ -25,6 +25,8 @@ hide:
       <small>España</small>
       <span class="company-arrow" aria-hidden="true">↓</span>
     </a>
+    <a href="#mercado-europa"><strong>Europa</strong><small>STOXX Europe 600</small><span class="company-arrow" aria-hidden="true">↓</span></a>
+    <a href="#mercado-sp500"><strong>S&amp;P 500</strong><small>Estados Unidos</small><span class="company-arrow" aria-hidden="true">↓</span></a>
   </nav>
 </header>
 
@@ -160,6 +162,232 @@ hide:
 </div>
 
 <p class="company-market-source">Composición de la colección al 30 de octubre de 2026. <a href="https://www.bolsasymercados.es/descargas/boletines/madrid/2026/10/30/1_7_0_20261030.pdf">BME</a></p>
+
+</section>
+
+<section class="company-market" id="mercado-europa" aria-labelledby="market-europa-title" markdown="1">
+
+<h3 id="market-europa-title">Europa</h3>
+
+<div class="company-sectors" markdown="1">
+
+<section class="company-sector" data-sector="industry" aria-labelledby="sector-europa" markdown="1">
+
+<h4 id="sector-europa">Industria y materiales</h4>
+
+- [**ASML** <small>Medición de obleas y litografía</small>](europa/asml.md)
+
+- [**Siemens** <small>Ingeniería · Del borrador a un cambio validado</small>](europa/siemens.md)
+- [**Schneider Electric** <small>Equipos, software y servicio</small>](europa/schneider-electric.md)
+- [**ABB** <small>Inspección · Separar un interruptor con un posible defecto</small>](europa/abb.md)
+- [**Air Liquide** <small>Producción · Repartir la carga entre plantas conectadas</small>](europa/air-liquide.md)
+- [**Rio Tinto** <small>Ferrocarril · Acortar el ciclo de transporte</small>](europa/rio-tinto.md)
+
+</section>
+
+<section class="company-sector" data-sector="health" aria-labelledby="sector-europa-health" markdown="1">
+
+<h4 id="sector-europa-health">Salud y farmacia</h4>
+
+- [**Roche** <small>Concordancia comparada en patología</small>](europa/roche.md)
+- [**AstraZeneca** <small>Diseño y operación de ensayos</small>](europa/astrazeneca.md)
+- [**Novartis** <small>Planificación y alertas en ensayos</small>](europa/novartis.md)
+
+- [**Novo Nordisk** <small>Una farmacéutica que también tiene que fabricar a escala</small>](europa/novo-nordisk.md)
+- [**Sanofi** <small>Fabricación · Comparar el rendimiento de los lotes</small>](europa/sanofi.md)
+
+</section>
+
+<section class="company-sector" data-sector="finance" aria-labelledby="sector-europa-finance" markdown="1">
+
+<h4 id="sector-europa-finance">Banca y seguros</h4>
+
+- [**HSBC** <small>Alertas e investigación bancaria</small>](europa/hsbc.md)
+
+- [**Allianz** <small>Siniestros · Leer, comprobar y derivar</small>](europa/allianz.md)
+- [**UBS** <small>Qué cuesta dar servicio y controlar el riesgo</small>](europa/ubs.md)
+- [**UniCredit** <small>DealSync · Encontrar contrapartes para empresas medianas</small>](europa/unicredit.md)
+- [**Investor AB** <small>Matriz · Priorizar y supervisar</small>](europa/investor-ab.md)
+- [**Santander** <small>Operativa bancaria</small>](03_santander.md)
+- [**BBVA** <small>Flujos bancarios</small>](04_bbva.md)
+
+</section>
+
+<section class="company-sector" data-sector="enterprise" aria-labelledby="sector-europa-enterprise" markdown="1">
+
+<h4 id="sector-europa-enterprise">Software empresarial</h4>
+
+- [**SAP** <small>Conciliación y modernización del ERP</small>](europa/sap.md)
+
+</section>
+
+<section class="company-sector" data-sector="energy" aria-labelledby="sector-europa-energy" markdown="1">
+
+<h4 id="sector-europa-energy">Energía y redes</h4>
+
+- [**Shell** <small>Mantenimiento predictivo e interpretación sísmica</small>](europa/shell.md)
+
+- [**TotalEnergies** <small>El coste de mantener un activo disponible</small>](europa/totalenergies.md)
+- [**Iberdrola** <small>Operación de la red</small>](02_iberdrola.md)
+
+</section>
+
+<section class="company-sector" data-sector="consumer" aria-labelledby="sector-europa-consumer" markdown="1">
+
+<h4 id="sector-europa-consumer">Consumo y distribución</h4>
+
+- [**Nestlé** <small>Finanzas y gemelos digitales de productos</small>](europa/nestle.md)
+
+- [**LVMH** <small>Tiffany, Sephora y atención asistida</small>](europa/lvmh.md)
+
+- [**L’Oréal** <small>El tamaño del negocio y el coste de llegar al cliente</small>](europa/loreal.md)
+- [**AB InBev** <small>Lo que vende el grupo y lo que pasa por BEES</small>](europa/ab-inbev.md)
+- [**Hermès** <small>El negocio que organiza esos flujos</small>](europa/hermes.md)
+- [**Unilever** <small>Cómo se mide el negocio tras separar Helados</small>](europa/unilever.md)
+- [**British American Tobacco** <small>Qué pesa en los resultados del negocio</small>](europa/british-american-tobacco.md)
+- [**Richemont** <small>La tienda en las cuentas del grupo</small>](europa/richemont.md)
+- [**Inditex** <small>Operación comercial</small>](01_inditex.md)
+
+</section>
+
+<section class="company-sector" data-sector="transport" aria-labelledby="sector-europa-transport" markdown="1">
+
+<h4 id="sector-europa-transport">Transporte</h4>
+
+- [**Airbus** <small>Mantenimiento · Del aviso al taller</small>](europa/airbus.md)
+- [**Rolls-Royce** <small>Detectar señales de un motor en servicio</small>](europa/rolls-royce.md)
+- [**Safran** <small>CFM · De una señal del motor a una recomendación</small>](europa/safran.md)
+
+</section>
+
+<section class="company-sector" data-sector="technology" aria-labelledby="sector-europa-technology" markdown="1">
+
+<h4 id="sector-europa-technology">Tecnología y telecomunicaciones</h4>
+
+- [**Deutsche Telekom** <small>Una operadora con ingresos de servicio e inversión continua</small>](europa/deutsche-telekom.md)
+
+</section>
+
+</div>
+
+</section>
+
+<section class="company-market" id="mercado-sp500" aria-labelledby="market-sp500-title" markdown="1">
+
+<h3 id="market-sp500-title">S&amp;P 500</h3>
+
+<div class="company-sectors" markdown="1">
+
+<section class="company-sector" data-sector="technology" aria-labelledby="sector-sp500" markdown="1">
+
+<h4 id="sector-sp500">Tecnología y telecomunicaciones</h4>
+
+- [**Apple** <small>IA en el dispositivo y en la nube</small>](sp500/apple.md)
+- [**NVIDIA** <small>Coste y rendimiento del cómputo</small>](sp500/nvidia.md)
+- [**Alphabet** <small>Búsqueda, fuentes y personalización</small>](sp500/alphabet.md)
+- [**Amazon** <small>Compras con Alexa e infraestructura AWS</small>](sp500/amazon.md)
+- [**Microsoft** <small>Copilot, Foundry y uso medible</small>](sp500/microsoft.md)
+- [**Meta** <small>Recuperación de anuncios y atención comercial</small>](sp500/meta.md)
+- [**Broadcom** <small>Aceleradores e inferencia privada</small>](sp500/broadcom.md)
+
+- [**Micron** <small>De clasificar imágenes a investigar el proceso</small>](sp500/micron.md)
+- [**AMD** <small>Consultar fechas de pedidos</small>](sp500/amd.md)
+- [**Cisco** <small>Revisar la cartera comercial</small>](sp500/cisco.md)
+- [**Oracle** <small>Registrar y justificar gastos</small>](sp500/oracle.md)
+- [**Palantir** <small>Revisar decisiones logísticas en General Mills</small>](sp500/palantir.md)
+- [**Palo Alto Networks** <small>Asistir al agente de soporte de clientes</small>](sp500/palo-alto-networks.md)
+- [**Intel** <small>Detectar defectos durante el adelgazamiento de obleas</small>](sp500/intel.md)
+- [**Applied Materials** <small>Inspección en la fábrica de Tampines</small>](sp500/applied-materials.md)
+- [**Texas Instruments** <small>Detectar posibles fallos que escapan a las pruebas</small>](sp500/texas-instruments.md)
+- [**Lam Research** <small>Diagnóstico predictivo con EI-DA easy</small>](sp500/lam-research.md)
+- [**CrowdStrike** <small>Revisar los casos que requieren atención</small>](sp500/crowdstrike.md)
+- [**IBM** <small>Atender consultas y gestiones de personal</small>](sp500/ibm.md)
+- [**Arista Networks** <small>Ingeniería · Revisar antes de publicar</small>](sp500/arista-networks.md)
+
+</section>
+
+<section class="company-sector" data-sector="transport" aria-labelledby="sector-sp500-transport" markdown="1">
+
+<h4 id="sector-sp500-transport">Transporte, viajes y logística</h4>
+
+- [**Tesla** <small>Conducción supervisada y operación de flotas</small>](sp500/tesla.md)
+
+- [**GE Aerospace** <small>Revisar imágenes de álabes con el motor instalado</small>](sp500/ge-aerospace.md)
+- [**RTX** <small>Revisar un motor civil con boroscopio</small>](sp500/rtx.md)
+
+</section>
+
+<section class="company-sector" data-sector="health" aria-labelledby="sector-sp500-health" markdown="1">
+
+<h4 id="sector-sp500-health">Salud y farmacia</h4>
+
+- [**Eli Lilly** <small>Simulación, inspección y herramientas internas</small>](sp500/eli-lilly.md)
+
+- [**Johnson & Johnson** <small>Priorizar centros para ensayos</small>](sp500/johnson-johnson.md)
+- [**AbbVie** <small>Mantenimiento · Dar al equipo información antes de un fallo</small>](sp500/abbvie.md)
+- [**Merck (MRK)** <small>Quién vende y dónde incide la eficiencia</small>](sp500/merck.md)
+- [**UnitedHealth Group** <small>Atender consultas sobre prestaciones y trámites</small>](sp500/unitedhealth-group.md)
+- [**Thermo Fisher Scientific** <small>El negocio que sostiene los dos flujos</small>](sp500/thermo-fisher.md)
+- [**Amgen** <small>Preparación de reuniones con Copilot</small>](sp500/amgen.md)
+
+</section>
+
+<section class="company-sector" data-sector="finance" aria-labelledby="sector-sp500-finance" markdown="1">
+
+<h4 id="sector-sp500-finance">Banca y seguros</h4>
+
+- [**Berkshire Hathaway** <small>Gestionar preguntas de póliza y pasar a una persona</small>](sp500/berkshire-hathaway.md)
+- [**JPMorgan Chase** <small>Revisar transacciones con menos comprobaciones manuales</small>](sp500/jpmorgan.md)
+- [**Visa** <small>Evaluar riesgo antes de autorizar</small>](sp500/visa.md)
+- [**Mastercard** <small>Resolver dudas en la implantación de productos</small>](sp500/mastercard.md)
+- [**Bank of America** <small>Asistir durante una llamada de servicio</small>](sp500/bank-of-america.md)
+- [**Morgan Stanley** <small>Documentar una reunión con el cliente</small>](sp500/morgan-stanley.md)
+- [**Wells Fargo** <small>Atender consultas de cuenta en la aplicación</small>](sp500/wells-fargo.md)
+- [**Goldman Sachs** <small>Implementar cambios de software</small>](sp500/goldman-sachs.md)
+
+</section>
+
+<section class="company-sector" data-sector="industry" aria-labelledby="sector-sp500-industry" markdown="1">
+
+<h4 id="sector-sp500-industry">Industria y materiales</h4>
+
+- [**Caterpillar** <small>Validar datos operativos para reutilizarlos</small>](sp500/caterpillar.md)
+- [**Linde** <small>Programar la producción de una unidad de separación de aire</small>](sp500/linde.md)
+
+</section>
+
+<section class="company-sector" data-sector="energy" aria-labelledby="sector-sp500-energy" markdown="1">
+
+<h4 id="sector-sp500-energy">Energía y redes</h4>
+
+- [**ExxonMobil** <small>Ajustar la perforación en aguas profundas</small>](sp500/exxonmobil.md)
+- [**Chevron** <small>Prever la producción para planificar pozos</small>](sp500/chevron.md)
+
+</section>
+
+<section class="company-sector" data-sector="consumer" aria-labelledby="sector-sp500-consumer" markdown="1">
+
+<h4 id="sector-sp500-consumer">Consumo y distribución</h4>
+
+- [**Walmart** <small>Pasar de buscar un producto a preparar una cesta</small>](sp500/walmart.md)
+- [**Costco** <small>Planificar la producción diaria de panadería</small>](sp500/costco.md)
+- [**The Coca-Cola Company** <small>Sugerir qué productos pedir para un comercio</small>](sp500/coca-cola.md)
+- [**Procter & Gamble** <small>Detectar anomalías de calidad durante la producción</small>](sp500/procter-gamble.md)
+- [**The Home Depot** <small>Priorizar reposición</small>](sp500/home-depot.md)
+- [**Philip Morris International** <small>Coordinar máquinas en una línea de producción</small>](sp500/philip-morris.md)
+
+</section>
+
+<section class="company-sector" data-sector="media" aria-labelledby="sector-sp500-media" markdown="1">
+
+<h4 id="sector-sp500-media">Medios y entretenimiento</h4>
+
+- [**Netflix** <small>Descubrir qué ver en televisión</small>](sp500/netflix.md)
+- [**The Walt Disney Company** <small>Preparar una propuesta publicitaria</small>](sp500/disney.md)
+
+</section>
+
+</div>
 
 </section>
 
