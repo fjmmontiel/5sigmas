@@ -6,22 +6,21 @@
   h4 { color:inherit; margin:.2rem 0 .45rem; font-size:clamp(1.1rem,3vw,1.55rem); }
   p { margin:.45rem 0; }
   .acs-track { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr)); gap:.65rem; margin-block:1rem; align-items:start; }
-  details { display:contents; }
-  summary { display:flex; align-items:center; gap:.45rem; padding:.65rem; font-weight:750; cursor:pointer; border:1px solid var(--acs-rule); border-radius:8px; background:var(--acs-card); color:inherit; margin:0; }
-  summary::before { display:none !important; }
-  summary::-webkit-details-marker { display:none; }
-  summary::after { content:"+"; margin-inline-start:auto; }
-  details[open] summary::after { content:"−"; }
-  summary:focus-visible { outline:2px solid var(--acs-accent); outline-offset:-3px; }
+  fieldset { border:0; padding:0; min-width:0; }
+  legend { font-size:.8rem; font-weight:700; margin-block-end:.35rem; }
+  label { position:relative; min-width:0; }
+  input { position:absolute; inline-size:1px; block-size:1px; opacity:0; }
+  .acs-step-label { display:flex; align-items:center; gap:.45rem; padding:.65rem; font-weight:750; cursor:pointer; border:1px solid var(--acs-rule); border-radius:8px; background:var(--acs-card); color:inherit; }
+  input:focus-visible + span { outline:2px solid var(--acs-accent); outline-offset:2px; }
+  input:checked + span { border-color:var(--acs-accent); box-shadow:inset 0 -3px var(--acs-accent); }
   .acs-step-number { color:var(--acs-accent); font-variant-numeric:tabular-nums; }
-  details[open] summary { border-color:var(--acs-accent); box-shadow:inset 0 -3px var(--acs-accent); }
-  .acs-stage { grid-column:1 / -1; order:1; border-inline-start:4px solid var(--acs-accent); border-radius:8px; padding:clamp(12px,3vw,24px); background:var(--acs-card); }
-  details:not([open]) .acs-stage { display:none; }
+  .acs-stage { display:none; grid-column:1 / -1; border-inline-start:4px solid var(--acs-accent); border-radius:8px; padding:clamp(12px,3vw,24px); background:var(--acs-card); }
+  .acs-track:has(input[value="1"]:checked) [data-step="1"], .acs-track:has(input[value="2"]:checked) [data-step="2"], .acs-track:has(input[value="3"]:checked) [data-step="3"], .acs-track:has(input[value="4"]:checked) [data-step="4"] { display:block; }
   .acs-status { color:var(--acs-accent); font-size:.8rem; font-weight:700; }
   .acs-note { border-inline-start:3px solid var(--acs-accent); padding-inline-start:.65rem; }
   a { color:var(--acs-accent); text-decoration:underline; }
   @media (prefers-reduced-motion:no-preference) {
-    details[open] .acs-stage { animation:acs-capacity-reveal 220ms ease-out both; }
+    .acs-stage { animation:acs-capacity-reveal 220ms ease-out both; }
   }
 }
 @keyframes acs-capacity-reveal {
@@ -34,24 +33,16 @@
 </style>
 <h3>From 140 MW under contract to usable capacity</h3>
 <p>Dallas–Fort Worth · Select a milestone to see who is involved and what the evidence supports.</p>
-<div class="acs-track">
-<details open name="acs-capacity">
-  <summary><span class="acs-step-number">01</span>Agreement</summary>
-  <div class="acs-stage"><p class="acs-status">Reported · Coravel</p><h4>≈140 MW initially</h4><p>The agreement covers three facilities. Rights to another 100 MW belong to an optional expansion.</p></div>
-</details>
-<details name="acs-capacity">
-  <summary><span class="acs-step-number">02</span>Build</summary>
-  <div class="acs-stage"><p class="acs-status">Planned · Turner</p><h4>Phased delivery</h4><p>Turner will deliver construction. The release gives no cost or payment breakdown by phase.</p></div>
-</details>
-<details name="acs-capacity">
-  <summary><span class="acs-step-number">03</span>Power</summary>
-  <div class="acs-stage"><p class="acs-status">Unconfirmed · Project</p><h4>Power and testing</h4><p>Counting usable critical load requires evidence of the power supply, testing and acceptance in Texas.</p></div>
-</details>
-<details name="acs-capacity">
-  <summary><span class="acs-step-number">04</span>Service</summary>
-  <div class="acs-stage"><p class="acs-status">Scheduled · Customer</p><h4>Dates through 2028</h4><p>The announced dates are a service schedule. Phase acceptance and first rent would confirm delivery.</p></div>
-</details>
-</div>
+<fieldset class="acs-track"><legend>Choose a step</legend>
+<label><input type="radio" name="acs-capacity-locales-en" value="1" checked><span class="acs-step-label"><span class="acs-step-number">01</span>Agreement</span></label>
+<label><input type="radio" name="acs-capacity-locales-en" value="2"><span class="acs-step-label"><span class="acs-step-number">02</span>Build</span></label>
+<label><input type="radio" name="acs-capacity-locales-en" value="3"><span class="acs-step-label"><span class="acs-step-number">03</span>Power</span></label>
+<label><input type="radio" name="acs-capacity-locales-en" value="4"><span class="acs-step-label"><span class="acs-step-number">04</span>Service</span></label>
+<div class="acs-stage" data-step="1"><p class="acs-status">Reported · Coravel</p><h4>≈140 MW initially</h4><p>The agreement covers three facilities. Rights to another 100 MW belong to an optional expansion.</p></div>
+<div class="acs-stage" data-step="2"><p class="acs-status">Planned · Turner</p><h4>Phased delivery</h4><p>Turner will deliver construction. The release gives no cost or payment breakdown by phase.</p></div>
+<div class="acs-stage" data-step="3"><p class="acs-status">Unconfirmed · Project</p><h4>Power and testing</h4><p>Counting usable critical load requires evidence of the power supply, testing and acceptance in Texas.</p></div>
+<div class="acs-stage" data-step="4"><p class="acs-status">Scheduled · Customer</p><h4>Dates through 2028</h4><p>The announced dates are a service schedule. Phase acceptance and first rent would confirm delivery.</p></div>
+</fieldset>
 <p class="acs-note">Louisiana is a separate project. Its generation approval does not establish a Texas grid connection.</p>
 <p><a href="https://coravel.com/news/acs-group-global-infrastructure-partners-launch-coravel-secure-first-major-hyperscaler-customer-agreement">Coravel · 15 July 2026 announcement</a></p>
 </div>

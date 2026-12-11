@@ -6,22 +6,21 @@
   h4 { color:inherit; margin:.2rem 0 .45rem; font-size:clamp(1.1rem,3vw,1.55rem); }
   p { margin:.45rem 0; }
   .acs-track { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr)); gap:.65rem; margin-block:1rem; align-items:start; }
-  details { display:contents; }
-  summary { display:flex; align-items:center; gap:.45rem; padding:.65rem; font-weight:750; cursor:pointer; border:1px solid var(--acs-rule); border-radius:8px; background:var(--acs-card); color:inherit; margin:0; }
-  summary::before { display:none !important; }
-  summary::-webkit-details-marker { display:none; }
-  summary::after { content:"+"; margin-inline-start:auto; }
-  details[open] summary::after { content:"−"; }
-  summary:focus-visible { outline:2px solid var(--acs-accent); outline-offset:-3px; }
+  fieldset { border:0; padding:0; min-width:0; }
+  legend { font-size:.8rem; font-weight:700; margin-block-end:.35rem; }
+  label { position:relative; min-width:0; }
+  input { position:absolute; inline-size:1px; block-size:1px; opacity:0; }
+  .acs-step-label { display:flex; align-items:center; gap:.45rem; padding:.65rem; font-weight:750; cursor:pointer; border:1px solid var(--acs-rule); border-radius:8px; background:var(--acs-card); color:inherit; }
+  input:focus-visible + span { outline:2px solid var(--acs-accent); outline-offset:2px; }
+  input:checked + span { border-color:var(--acs-accent); box-shadow:inset 0 -3px var(--acs-accent); }
   .acs-step-number { color:var(--acs-accent); font-variant-numeric:tabular-nums; }
-  details[open] summary { border-color:var(--acs-accent); box-shadow:inset 0 -3px var(--acs-accent); }
-  .acs-stage { grid-column:1 / -1; order:1; border-inline-start:4px solid var(--acs-accent); border-radius:8px; padding:clamp(12px,3vw,24px); background:var(--acs-card); }
-  details:not([open]) .acs-stage { display:none; }
+  .acs-stage { display:none; grid-column:1 / -1; border-inline-start:4px solid var(--acs-accent); border-radius:8px; padding:clamp(12px,3vw,24px); background:var(--acs-card); }
+  .acs-track:has(input[value="1"]:checked) [data-step="1"], .acs-track:has(input[value="2"]:checked) [data-step="2"], .acs-track:has(input[value="3"]:checked) [data-step="3"] { display:block; }
   .acs-status { color:var(--acs-accent); font-size:.8rem; font-weight:700; }
   .acs-note { border-inline-start:3px solid var(--acs-accent); padding-inline-start:.65rem; }
   a { color:var(--acs-accent); text-decoration:underline; }
   @media (prefers-reduced-motion:no-preference) {
-    details[open] .acs-stage { animation:acs-evidence-reveal 220ms ease-out both; }
+    .acs-stage { animation:acs-evidence-reveal 220ms ease-out both; }
   }
 }
 @keyframes acs-evidence-reveal {
@@ -34,20 +33,14 @@
 </style>
 <h3>De una consulta a una decisión segura</h3>
 <p>SafeT Coach · Recorre los niveles de evidencia. Cada uno responde a una pregunta distinta.</p>
-<div class="acs-track">
-<details open name="acs-evidence">
-  <summary><span class="acs-step-number">01</span>Uso</summary>
-  <div class="acs-stage"><p class="acs-status">Actividad · Turner</p><h4>Más de 25.000 interacciones</h4><p>El total acumula interacciones desde el piloto. La fuente no desglosa usuarios únicos ni consultas que acabaron en una decisión.</p></div>
-</details>
-<details name="acs-evidence">
-  <summary><span class="acs-step-number">02</span>Revisión</summary>
-  <div class="acs-stage"><p class="acs-status">Un caso · Jefe de obra y responsable de seguridad</p><h4>Esquema y referencias</h4><p>El jefe de obra llevó la salida del asistente a la persona de seguridad de la subcontrata. Turner no publica la clasificación formal.</p></div>
-</details>
-<details name="acs-evidence">
-  <summary><span class="acs-step-number">03</span>Resultado</summary>
-  <div class="acs-stage"><p class="acs-status">Por medir · Decisión validada</p><h4>Calidad, tiempo y coste</h4><p>Comparar citas aplicables, correcciones y minutos hasta la autorización con un manual indexado y la misma revisión experta.</p></div>
-</details>
-</div>
+<fieldset class="acs-track"><legend>Elige un paso</legend>
+<label><input type="radio" name="acs-evidence-docs" value="1" checked><span class="acs-step-label"><span class="acs-step-number">01</span>Uso</span></label>
+<label><input type="radio" name="acs-evidence-docs" value="2"><span class="acs-step-label"><span class="acs-step-number">02</span>Revisión</span></label>
+<label><input type="radio" name="acs-evidence-docs" value="3"><span class="acs-step-label"><span class="acs-step-number">03</span>Resultado</span></label>
+<div class="acs-stage" data-step="1"><p class="acs-status">Actividad · Turner</p><h4>Más de 25.000 interacciones</h4><p>El total acumula interacciones desde el piloto. La fuente no desglosa usuarios únicos ni consultas que acabaron en una decisión.</p></div>
+<div class="acs-stage" data-step="2"><p class="acs-status">Un caso · Jefe de obra y responsable de seguridad</p><h4>Esquema y referencias</h4><p>El jefe de obra llevó la salida del asistente a la persona de seguridad de la subcontrata. Turner no publica la clasificación formal.</p></div>
+<div class="acs-stage" data-step="3"><p class="acs-status">Por medir · Decisión validada</p><h4>Calidad, tiempo y coste</h4><p>Comparar citas aplicables, correcciones y minutos hasta la autorización con un manual indexado y la misma revisión experta.</p></div>
+</fieldset>
 <p class="acs-note">Las interacciones documentan actividad. La conversación documenta revisión. Para medir seguridad hacen falta resultados con exposición comparable.</p>
 <p><a href="https://www.turnerconstruction.com/insights/turner-provides-ai-powered-safety-tool-to-the-construction-industry">Turner · caso de SafeT Coach</a></p>
 </div>
