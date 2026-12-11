@@ -7,13 +7,15 @@ seo_title: "ACS: construir para la IA y usarla en obra"
 
 # ACS: construir para la IA y usarla en obra
 
-**Corte de investigación · 3 de diciembre de 2026**
+**Corte de investigación · 11 de diciembre de 2026**
 
-## Dos decisiones, dos formas de medir
+## El contrato de Texas abre dos negocios
 
-**Interpretación propia.** En Luisiana, la ampliación del centro de datos de Meta depende de que una obra compartida entre contratistas llegue a disponer de energía y capacidad operativa. En un laboratorio universitario, un jefe de obra de Turner consultó a un asistente de IA para preparar una conversación sobre la seguridad de un hueco vertical. El primer caso muestra qué compra un cliente de IA. El segundo muestra cómo una constructora incorpora IA a una decisión de ejecución. Para evaluar a ACS conviene seguir el dinero y la responsabilidad de cada caso hasta su resultado. [A1] · [A5] · [A7] · [A8]
+**Declaración de las empresas.** En julio de 2026, Coravel anunció que un hiperescalador había contratado unos 140 MW de carga informática crítica en tres instalaciones del área de Dallas–Fort Worth. Turner construirá por fases. El cliente tiene derechos sobre unos 100 MW adicionales en otras dos instalaciones. El anuncio fija entradas en servicio escalonadas hasta 2028 y deja sin publicar el nombre del cliente y el valor del contrato. [A6]
 
-**Tesis propia.** ACS puede capturar valor en dos momentos: al entregar instalaciones complejas y al mantener capacidad arrendada a través de una sociedad propietaria. La coordinación de energía, compras y obra sería una ventaja si produce entregas más fiables a un coste comparable. Otra explicación es que la cartera crece sobre todo porque se han multiplicado los pedidos de grandes clientes. SafeT Coach plantea una hipótesis independiente: el acceso más rápido a normas puede mejorar el trabajo del supervisor si la respuesta mantiene la calidad y reduce el tiempo hasta una decisión revisada.
+**Tesis propia.** La misma operación permite a ACS participar en el margen de construcción a través de Turner y, como socio de Coravel, en la economía del activo arrendado. La prueba de una ventaja es entregar capacidad utilizable a tiempo, con margen y caja en la obra y rentas que justifiquen el capital del propietario. El auge del gasto de los hiperescaladores también puede explicar el crecimiento de cartera. Los dos efectos se distinguen siguiendo proyectos comparables desde el contrato hasta el servicio.
+
+**El hilo del informe.** En Texas seguimos una reserva de capacidad hasta el punto en que el cliente podría usarla. En un laboratorio universitario seguimos una consulta de seguridad hasta el punto en que una persona tendría que validar la decisión. En ambos casos el dato disponible acredita un paso intermedio. El valor depende de lo que sucede después. [A5] · [A6]
 
 ## Lo que ACS ya vende y lo que espera vender
 
@@ -50,7 +52,25 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 
 **Interpretación propia.** El peso de los hiperescaladores en cartera expone a ACS a las decisiones de inversión y calendario de esos compradores. El contratista obtiene margen de entregar obra. La sociedad propietaria busca cobrar rentas y asume riesgo de capital, calendario y ocupación. Una misma operación puede alimentar los dos negocios, como muestra Dallas-Fort Worth, donde Coravel contrata con el cliente y Turner construye. La defensa más tangible ante un retraso estaría en poder coordinar energía, suministro y ejecución. Para probar una ventaja comercial harían falta datos comparables sobre entregas y retornos de los activos. Las adjudicaciones y las previsiones de demanda permiten observar escala, mientras que los hitos de servicio permiten observar lo que recibe el cliente. [A3] · [A6] · [A8] · [A9] · [A10]
 
+## Dallas–Fort Worth, del contrato a la primera renta
+
+**1. Compromiso comercial.** Coravel tiene un contrato a largo plazo para una primera carga crítica y derechos de ampliación por separado. Sus socios, ACS y Global Infrastructure Partners, comparten la propiedad de la plataforma. Los 1,2 GW de carga informática de la cartera inicial de desarrollo describen otro perímetro. Meterlos en el mismo recuento que los MW contratados haría parecer comprometida una capacidad que todavía debe pasar por decisiones de cliente y proyecto. [A6]
+
+**2. Compras y construcción.** Turner ejecuta las fases. El precedente de SourceBlue explica cómo una constructora intenta acortar la espera de equipos de largo plazo: reunir demanda, acordar especificaciones y tratar con fabricantes. Tener ese canal puede reducir incertidumbre, pero también obliga a coordinar pedidos con calendario, diseño y aceptación. El comunicado de Coravel no desglosa qué equipos se han comprado, cómo se reparten sobrecostes o qué cobros corresponden a cada fase. [A4] · [A6]
+
+**3. Conexión y puesta en servicio.** El cliente necesita carga crítica disponible en el edificio. Entre una obra en marcha y la entrega al cliente están la alimentación eléctrica, las pruebas de la instalación y la aceptación. Son condiciones analíticas del recorrido, no hitos confirmados del proyecto. El expediente de Luisiana muestra qué evidencia puede aportar una empresa eléctrica o un regulador en un proyecto distinto. La autorización de generación allí no rellena el vacío de conexión en Texas. [A6] · [A8] · [A12]
+
+**4. Margen, caja y renta.** Una fase puede generar ingresos de construcción antes de que el cliente use la instalación. El cobro de obra depende de los hitos pactados y la renta depende del contrato del propietario. Un retraso puede prolongar el capital comprometido en el activo y aumentar costes de obra. Quién paga ese coste depende de cláusulas que no conocemos. Por eso habría que seguir por separado certificaciones y cobros de Turner, inversión y rentas de Coravel, y fechas de servicio aceptadas por el cliente. [A2] · [A6]
+
 {{ include_html("snippets/analisis-de-empresas/acs/hitos-capacidad.html", anim_shell="on") }}
+
+## Quién asume el retraso y qué puede comprobar un tercero
+
+**Hecho documentado.** El informe municipal de Fort Worth clasifica Hicks Field como en construcción y sitúa su capacidad en 70 MW escalables a 350 MW. La ficha estatal de DFW15, registrada el 3 de diciembre, describe cuatro salas de datos, con fechas previstas de enero de 2027 a mayo de 2029. Esas fichas aportan evidencia externa de proyectos en la zona. Ninguna permite asignar sus MW o fechas a las tres instalaciones del contrato de 140 MW. El registro tampoco acredita una puesta en servicio. [A14] · [A15]
+
+**Contraste documental.** En Luisiana hay más detalle sobre cómo se repartiría el riesgo eléctrico. El acuerdo propuesto en el expediente U-37882 prevé contribuciones del cliente para determinados costes de interconexión y transmisión, garantías y ajustes de cargos si cambia el plan de suministro. En caso de salida, la eléctrica tendría que plantear un uso alternativo de la capacidad y explicar el tratamiento de los activos residuales. El orden del día revisado del 16 de diciembre contempla votar el acuerdo. A la fecha de corte seguía siendo una propuesta con secciones y anexos reservados. [A16] · [A17]
+
+**Interpretación propia.** Dallas revela un compromiso comercial y deja sus cláusulas fuera del alcance público. Luisiana permite seguir quién adelanta parte del coste de una ampliación eléctrica y qué exposición podría quedar en el sistema regulado. Son dos maneras de observar el riesgo de calendario, con evidencias distintas. Si la historia de ACS se juzga solo a partir de pedidos o MW, desaparece la diferencia entre tener demanda, poder servirla y cobrar por ella.
 
 ## Qué cambió en obra
 
@@ -69,6 +89,8 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 **Declaración de Turner.** La apertura pública se anunció el 4 de mayo de 2026. Turner describe más de 80 participantes en el diseño y los pilotos de campo. Las más de 25.000 interacciones proceden del periodo desde el piloto inicial e incluyen a personal de Turner, colaboradores y equipos de campo. La fuente no precisa la fecha de arranque del piloto, la definición de interacción ni el número de usuarios únicos. La revisión externa se atribuye a un colaborador especializado en riesgos sin identificar y sin protocolo o resultados publicados. [A5]
 
 **Interpretación propia.** La prueba observable se limita a este recorrido: un jefe de obra formula una pregunta, recibe un flujo y referencias, y lleva la respuesta al responsable de seguridad de la subcontrata. La publicación no identifica quién tomó la decisión formal sobre el hueco ni su resultado. Para juzgar la herramienta, importa conservar la pregunta, la versión y sección de la norma citada, las correcciones y la autorización final. Esta trazabilidad permitiría comprobar si una cita era vigente y aplicable a ese emplazamiento.
+
+**El contrafactual del hueco.** Antes de atribuir valor al asistente, reconstruiría la alternativa: localizar la regla vigente en el manual, contrastar las condiciones del hueco con la persona de seguridad y documentar la autorización. SafeT Coach puede ahorrar búsqueda y preparar esa conversación. Si falta un dato material del lugar, una respuesta fluida puede aumentar el trabajo de revisión o inducir una clasificación errónea. El comparador debe contar los minutos de ambos profesionales, los casos devueltos por datos insuficientes y los errores que llegan a una autorización. El relato publicado termina en la conversación con el responsable de la subcontrata. [A5]
 
 **Riesgo y control propuestos.** Una respuesta convincente puede recuperar una norma válida para otro contexto o partir de una descripción incompleta del lugar. El coste del error cambia según el peligro. Una evaluación debería revisar concordancia con procedimientos vigentes y medir por separado errores materiales, casos derivados y correcciones. Turner describe qué normas alimentan la herramienta. El comunicado no permite establecer proveedor de modelo, política de conservación de consultas, frecuencia de actualización o procedimiento de retirada de una respuesta defectuosa. [A5]
 
@@ -94,6 +116,8 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 - [Coravel, contrato y derechos de ampliación][A6] y [Entergy, infraestructura eléctrica de Luisiana][A8]. Compromisos de cliente y energía.
 - [Turner, lanzamiento y caso SafeT Coach][A5]. Alcance de la herramienta y relato del jefe de obra.
 
+- [Fort Worth, pp. 9–10][A14], [registro DFW15][A15] y [expediente de Luisiana][A16]. Contraste de estado y asignación propuesta de riesgos.
+
 [A1]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7B24d85ce1-a789-455e-b047-84156a5c5dd6%7D#page=1 "ACS, resultados 9M2026, pp. 1–3 y 6–7"
 [A2]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bb6123e07-bfa5-4500-afd8-8a929196b347%7D#page=6 "ACS, presentación de resultados 9M2026, pp. 6 y 22"
 [A3]: https://www.hochtief.de/mmdbdownload?id=263288#page=15 "HOCHTIEF, Interim Report January to September 2026, pp. 15–17"
@@ -107,3 +131,8 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 [A11]: https://www.turnerconstruction.com/uploads/Case-Study-in-Innovation-Rockefeller-University-River-Campus.pdf#page=4 "Turner, caso Rockefeller University, pp. 4–7"
 [A12]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=6PaAyqAncwA%3D#page=1 "Louisiana Public Service Commission, U-37882-A"
 [A13]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=vuPR4bwXjsw%3D#page=3 "Louisiana Public Service Commission, U-37882"
+
+[A14]: https://www.fortworthtexas.gov/files/assets/public/v/1/city-manager/documents/data-centers/11-10-2026-data-center-infrastructure-commission-final-report.pdf#page=9
+[A15]: https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027007180
+[A16]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=ahDqtCYffek%3D#page=10
+[A17]: https://www.lpsc.louisiana.gov/docs/agenda/Dec_16_2026_Agenda_Revised.pdf#page=2

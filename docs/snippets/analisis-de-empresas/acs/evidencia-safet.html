@@ -1,22 +1,46 @@
-<div class="acs-reader-visual" data-anim-fullscreen="on" data-anim-contrast="force">
+<div class="acs-journey" data-demo="acs-evidence" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.acs-reader-visual) {
-  :scope { margin-block: 1.65rem; padding: clamp(16px, 3vw, 30px); background: var(--md-default-bg-color); color: var(--md-default-fg-color); border: 1px solid var(--md-default-fg-color--lightest); border-top: 4px solid var(--md-primary-fg-color); }
-  h3 { margin: 0 0 .45rem; color: inherit; }
-  p { margin: .45rem 0; }
-  .acs-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: .65rem; align-items: start; margin-block: .8rem; }
-  details { margin: 0; min-width: 0; padding: .6rem; border: 1px solid var(--md-default-fg-color--lightest); }
-  summary { font-weight: 700; cursor: pointer; overflow-wrap: anywhere; }
-  summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-  a { text-decoration: underline; }
+@scope (.acs-journey[data-demo="acs-evidence"]) {
+  :scope { --acs-ink:#111c33; --acs-canvas:#f6f8fd; --acs-card:#fff; --acs-accent:#324ab2; --acs-rule:#c6cfe3; background:var(--acs-canvas); color:var(--acs-ink); padding:clamp(16px,4vw,36px); border-block-start:4px solid var(--acs-accent); margin-block:1.75rem; }
+  h3 { color:inherit; margin:0; font-size:clamp(1.35rem,4vw,2rem); }
+  h4 { color:inherit; margin:.2rem 0 .45rem; font-size:clamp(1.1rem,3vw,1.55rem); }
+  p { margin:.45rem 0; }
+  .acs-track { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr)); gap:.65rem; margin-block:1rem; align-items:start; }
+  fieldset { border:0; padding:0; min-width:0; }
+  legend { font-size:.8rem; font-weight:700; margin-block-end:.35rem; }
+  label { position:relative; min-width:0; }
+  input { position:absolute; inline-size:1px; block-size:1px; opacity:0; }
+  .acs-step-label { display:flex; align-items:center; gap:.45rem; padding:.65rem; font-weight:750; cursor:pointer; border:1px solid var(--acs-rule); border-radius:8px; background:var(--acs-card); color:inherit; }
+  input:focus-visible + span { outline:2px solid var(--acs-accent); outline-offset:2px; }
+  input:checked + span { border-color:var(--acs-accent); box-shadow:inset 0 -3px var(--acs-accent); }
+  .acs-step-number { color:var(--acs-accent); font-variant-numeric:tabular-nums; }
+  .acs-stage { display:none; grid-column:1 / -1; border-inline-start:4px solid var(--acs-accent); border-radius:8px; padding:clamp(12px,3vw,24px); background:var(--acs-card); }
+  .acs-track:has(input[value="1"]:checked) [data-step="1"], .acs-track:has(input[value="2"]:checked) [data-step="2"], .acs-track:has(input[value="3"]:checked) [data-step="3"] { display:block; }
+  .acs-status { color:var(--acs-accent); font-size:.8rem; font-weight:700; }
+  .acs-note { border-inline-start:3px solid var(--acs-accent); padding-inline-start:.65rem; }
+  a { color:var(--acs-accent); text-decoration:underline; }
+  @media (prefers-reduced-motion:no-preference) {
+    .acs-stage { animation:acs-evidence-reveal 220ms ease-out both; }
+  }
+}
+@keyframes acs-evidence-reveal {
+  from { opacity:0; transform:translateY(-5px); }
+  to { opacity:1; transform:translateY(0); }
+}
+[data-md-color-scheme="slate"] .acs-journey {
+  --acs-ink:#edf1ff; --acs-canvas:#101827; --acs-card:#192437; --acs-accent:#aebdff; --acs-rule:#4e5e79;
 }
 </style>
-<h3>Qué respalda la evidencia de SafeT Coach</h3>
-<p>Abre cada nivel para distinguir uso, revisión y resultado.</p>
-<div class="acs-steps">
-<details><summary>Uso comunicado · Más de 25.000 interacciones</summary><p>El total acumula interacciones desde el piloto inicial. Turner no informa de usuarios únicos ni de cuántas consultas afectaron a una decisión de seguridad.</p></details>
-<details><summary>Revisión descrita · Un caso de obra</summary><p>Un jefe de obra llevó el flujo y las referencias al responsable de seguridad de la subcontrata. Turner no publicó la resolución formal del caso.</p></details>
-<details><summary>Resultado pendiente · Calidad y seguridad</summary><p>Para medir contribución harían falta citas aplicables, correcciones relevantes y tiempo a decisión revisada frente a un manual indexado, con exposición comparable para incidentes.</p></details>
-</div>
-<p><a href="https://www.turnerconstruction.com/insights/turner-provides-ai-powered-safety-tool-to-the-construction-industry">Turner · SafeT Coach</a></p>
+<h3>De una consulta a una decisión segura</h3>
+<p>SafeT Coach · Recorre los niveles de evidencia. Cada uno responde a una pregunta distinta.</p>
+<fieldset class="acs-track"><legend>Elige un paso</legend>
+<label><input type="radio" name="acs-evidence-docs" value="1" checked><span class="acs-step-label"><span class="acs-step-number">01</span>Uso</span></label>
+<label><input type="radio" name="acs-evidence-docs" value="2"><span class="acs-step-label"><span class="acs-step-number">02</span>Revisión</span></label>
+<label><input type="radio" name="acs-evidence-docs" value="3"><span class="acs-step-label"><span class="acs-step-number">03</span>Resultado</span></label>
+<div class="acs-stage" data-step="1"><p class="acs-status">Actividad · Turner</p><h4>Más de 25.000 interacciones</h4><p>El total acumula interacciones desde el piloto. La fuente no desglosa usuarios únicos ni consultas que acabaron en una decisión.</p></div>
+<div class="acs-stage" data-step="2"><p class="acs-status">Un caso · Jefe de obra y responsable de seguridad</p><h4>Esquema y referencias</h4><p>El jefe de obra llevó la salida del asistente a la persona de seguridad de la subcontrata. Turner no publica la clasificación formal.</p></div>
+<div class="acs-stage" data-step="3"><p class="acs-status">Por medir · Decisión validada</p><h4>Calidad, tiempo y coste</h4><p>Comparar citas aplicables, correcciones y minutos hasta la autorización con un manual indexado y la misma revisión experta.</p></div>
+</fieldset>
+<p class="acs-note">Las interacciones documentan actividad. La conversación documenta revisión. Para medir seguridad hacen falta resultados con exposición comparable.</p>
+<p><a href="https://www.turnerconstruction.com/insights/turner-provides-ai-powered-safety-tool-to-the-construction-industry">Turner · caso de SafeT Coach</a></p>
 </div>
