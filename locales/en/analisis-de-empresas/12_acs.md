@@ -7,13 +7,15 @@ seo_title: "ACS: building for AI and using it on the jobsite"
 
 # ACS: building for AI and using it on the jobsite
 
-**Evidence cut-off · 3 December 2026**
+**Evidence cut-off · 11 December 2026**
 
-## Two decisions and two ways to measure them
+## The Texas agreement opens up two businesses
 
-**Our interpretation.** In Louisiana, Meta’s data centre expansion depends on contractors delivering the site and on power becoming available to run it. At a university lab, a Turner superintendent consulted an AI assistant to prepare for a conversation about the safety of a vertical shaft. The first case shows what an AI customer buys. The second shows how a builder brings AI into a construction decision. To assess ACS, follow the money and responsibility in each case through to what it delivers. [A1] · [A5] · [A7] · [A8]
+**Company account.** In July 2026, Coravel announced that a hyperscaler had contracted for about 140 MW of critical IT load across three facilities in Dallas–Fort Worth. Turner will build in phases. The customer has rights to about 100 MW more across two other facilities. The announcement sets phased service dates through 2028 and leaves the customer and contract value undisclosed. [A6]
 
-**Our thesis.** ACS can capture value by delivering complex facilities and by leasing capacity through an ownership vehicle. Coordinating power, procurement and construction would be an advantage if it delivered more reliable handovers at comparable cost. An alternative explanation is that backlog is growing mainly because large customers are ordering more capacity. SafeT Coach poses a separate hypothesis: easier access to policy can help supervisors if it preserves decision quality and shortens the time to a reviewed decision.
+**Our thesis.** The same deal lets ACS participate in construction margin through Turner and in the economics of a leased asset as a Coravel partner. The test of an advantage is whether ACS delivers usable capacity on time, with margin and cash in construction and rental income that justifies the owner's capital. A surge in hyperscaler spending could also account for rising backlog. Comparing similar projects from agreement through service would help distinguish these effects.
+
+**The two decisions.** In Texas, we follow a capacity commitment to the point where a customer could use it. In a university laboratory, we follow a safety query to the point where a person would have to validate a decision. Each record confirms an intermediate step. The value depends on what happens next. [A5] · [A6]
 
 ## What ACS has sold and what it expects to sell
 
@@ -50,7 +52,25 @@ The table draws on September results and the Capital Markets Day presentation. E
 
 **Our interpretation.** The share of backlog from hyperscalers exposes ACS to those buyers’ spending and scheduling decisions. The contractor earns a margin by delivering the work. The asset owner seeks rental income and bears capital, timing and occupancy risk. The same project can serve both businesses, as Dallas-Fort Worth shows: Coravel contracts with the customer and Turner builds. The ability to coordinate power, supply and execution offers the most tangible protection against delay. Proving a commercial advantage would require comparable delivery and asset return data. Awards and demand forecasts show scale, while service milestones show what the customer actually receives. [A3] · [A6] · [A8] · [A9] · [A10]
 
+## Dallas–Fort Worth, from agreement to first rent
+
+**1. Customer commitment.** Coravel has a long-term agreement for an initial critical load and separate expansion rights. ACS and Global Infrastructure Partners share ownership of the platform. The initial development portfolio's 1.2 GW of IT load covers a different set of projects. Adding it to contracted megawatts would make capacity still subject to customer and project decisions appear committed. [A6]
+
+**2. Procurement and construction.** Turner will deliver in phases. SourceBlue illustrates how a contractor tries to reduce the wait for long-lead equipment: aggregate orders, agree specifications and deal directly with manufacturers. That channel can reduce uncertainty, while requiring purchase orders to line up with schedules, design and acceptance. Coravel's announcement does not break down equipment orders, allocation of overruns or payments by phase. [A4] · [A6]
+
+**3. Connection and commissioning.** The customer needs critical load available inside the facility. Between construction and handover lie power supply, commissioning tests and acceptance. These are analytical steps, with no confirmation of those project milestones in the release. Louisiana illustrates the evidence a utility or regulator can provide on a separate project. The generation approval there tells us nothing about the Texas connection. [A6] · [A8] · [A12]
+
+**4. Margin, cash and rent.** A phase can generate construction revenue before the customer uses the facility. Construction payments depend on agreed milestones and rent depends on the owner's agreement. A delay can tie up capital for longer and increase construction costs. Who absorbs that bill depends on undisclosed contract terms. Track Turner certifications and payments, Coravel investment and rent, and dates of service accepted by the customer as separate records. [A2] · [A6]
+
 {{ include_html("snippets/analisis-de-empresas/acs/hitos-capacidad.html", anim_shell="on") }}
+
+## Who bears delay risk and what outsiders can verify
+
+**Documented fact.** Fort Worth's municipal report lists Hicks Field as under construction, with 70 MW scalable to 350 MW. The DFW15 state filing, registered on 3 December, describes four data halls and projected dates from January 2027 to May 2029. Those records provide outside evidence of projects in the area. Neither maps the capacity or dates to the three facilities in the 140 MW lease. The registration also leaves commissioning unverified. [A14] · [A15]
+
+**Documentary comparison.** Louisiana discloses more about how grid risk would be allocated. The proposed settlement in docket U-37882 provides for customer contributions to specified interconnection and transmission costs, guarantees and charge adjustments if the supply plan changes. If the customer exits, the utility would have to seek an alternative use for capacity and explain the treatment of residual assets. The revised 16 December agenda lists a possible vote. At the research cut-off, the settlement remained a proposal with redacted sections and attachments. [A16] · [A17]
+
+**Our interpretation.** Dallas discloses a commercial commitment while keeping its terms private. Louisiana lets readers trace who would fund parts of a grid expansion and what exposure could remain in the regulated system. These are different views of schedule risk. Judging ACS by orders or megawatts alone erases the difference between having demand, being able to serve it and getting paid for it.
 
 ## What changed on the jobsite
 
@@ -69,6 +89,8 @@ The table draws on September results and the Capital Markets Day presentation. E
 **Turner’s account.** Turner announced public availability on 4 May 2026. It describes more than 80 participants in design and field pilots. The more than 25,000 interactions accumulated from the initial pilot include Turner staff, trade partners and field teams. Turner gives neither the pilot start date, an interaction definition nor a unique-user count. It attributes the external review to an unnamed risk partner and publishes neither its protocol nor its results. [A5]
 
 **Our interpretation.** The documented sequence is that a superintendent asked a question, received a decision flow and references, and took the answer to the trade partner’s safety manager. Turner’s account leaves the formal decision-maker and the outcome of the shaft classification unidentified. Evaluators would need the original question, the version and section of the policy, any corrections, and the final authorisation. That record would allow them to check whether the citation was current and applied at that site.
+
+**The shaft without the assistant.** To assess value, reconstruct the alternative: find the current policy in the manual, check the shaft conditions with the safety lead and record the authorisation. SafeT Coach can shorten the search and prepare that conversation. If a material site detail is missing, a fluent answer may increase review work or encourage a wrong classification. The comparison should count both professionals' time, cases returned for missing information, and errors that reach an authorisation. The published account ends at the conversation with the trade partner's safety manager. [A5]
 
 **Proposed controls.** A persuasive answer might cite a valid rule for a different setting or depend on an incomplete description of the site. The cost of the error varies with the hazard. An evaluation should check agreement with current procedures and measure material errors, escalation and corrections separately. Turner describes the underlying policies. The release gives no basis for identifying the model provider, query retention policy, update frequency or process for withdrawing a faulty answer. [A5]
 
@@ -94,6 +116,8 @@ The table draws on September results and the Capital Markets Day presentation. E
 - [Coravel, agreement and expansion rights][A6] and [Entergy, Louisiana power infrastructure][A8]. Customer commitments and power.
 - [Turner, SafeT Coach launch and case study][A5]. Tool scope and the superintendent’s account.
 
+- [Fort Worth, pp. 9–10][A14], [DFW15 registration][A15] and [Louisiana filing][A16]. Project status and proposed risk allocation.
+
 [A1]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7B24d85ce1-a789-455e-b047-84156a5c5dd6%7D#page=1 "ACS, 9M2026 results, pp. 1–3 and 6–7"
 [A2]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bb6123e07-bfa5-4500-afd8-8a929196b347%7D#page=6 "ACS, 9M2026 results presentation, pp. 6 and 22"
 [A3]: https://www.hochtief.de/mmdbdownload?id=263288#page=15 "HOCHTIEF, Interim Report January to September 2026, pp. 15–17"
@@ -107,3 +131,8 @@ The table draws on September results and the Capital Markets Day presentation. E
 [A11]: https://www.turnerconstruction.com/uploads/Case-Study-in-Innovation-Rockefeller-University-River-Campus.pdf#page=4 "Turner, Rockefeller University case study, pp. 4–7"
 [A12]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=6PaAyqAncwA%3D#page=1 "Louisiana Public Service Commission, U-37882-A"
 [A13]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=vuPR4bwXjsw%3D#page=3 "Louisiana Public Service Commission, U-37882"
+
+[A14]: https://www.fortworthtexas.gov/files/assets/public/v/1/city-manager/documents/data-centers/11-10-2026-data-center-infrastructure-commission-final-report.pdf#page=9
+[A15]: https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027007180
+[A16]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=ahDqtCYffek%3D#page=10
+[A17]: https://www.lpsc.louisiana.gov/docs/agenda/Dec_16_2026_Agenda_Revised.pdf#page=2

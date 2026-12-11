@@ -1,22 +1,57 @@
-<div class="acs-reader-visual" data-anim-fullscreen="on" data-anim-contrast="force">
+<div class="acs-journey" data-demo="acs-capacity" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.acs-reader-visual) {
-  :scope { margin-block: 1.65rem; padding: clamp(16px, 3vw, 30px); background: var(--md-default-bg-color); color: var(--md-default-fg-color); border: 1px solid var(--md-default-fg-color--lightest); border-top: 4px solid var(--md-primary-fg-color); }
-  h3 { margin: 0 0 .45rem; color: inherit; }
-  p { margin: .45rem 0; }
-  .acs-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: .65rem; align-items: start; margin-block: .8rem; }
-  details { margin: 0; min-width: 0; padding: .6rem; border: 1px solid var(--md-default-fg-color--lightest); }
-  summary { font-weight: 700; cursor: pointer; overflow-wrap: anywhere; }
-  summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-  a { text-decoration: underline; }
+@scope (.acs-journey[data-demo="acs-capacity"]) {
+  :scope { --acs-ink:#111c33; --acs-canvas:#f6f8fd; --acs-card:#fff; --acs-accent:#324ab2; --acs-rule:#c6cfe3; background:var(--acs-canvas); color:var(--acs-ink); padding:clamp(16px,4vw,36px); border-block-start:4px solid var(--acs-accent); margin-block:1.75rem; }
+  h3 { color:inherit; margin:0; font-size:clamp(1.35rem,4vw,2rem); }
+  h4 { color:inherit; margin:.2rem 0 .45rem; font-size:clamp(1.1rem,3vw,1.55rem); }
+  p { margin:.45rem 0; }
+  .acs-track { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr)); gap:.65rem; margin-block:1rem; align-items:start; }
+  details { display:contents; }
+  summary { display:flex; align-items:center; gap:.45rem; padding:.65rem; font-weight:750; cursor:pointer; border:1px solid var(--acs-rule); border-radius:8px; background:var(--acs-card); color:inherit; margin:0; }
+  summary::before { display:none !important; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:"+"; margin-inline-start:auto; }
+  details[open] summary::after { content:"−"; }
+  summary:focus-visible { outline:2px solid var(--acs-accent); outline-offset:-3px; }
+  .acs-step-number { color:var(--acs-accent); font-variant-numeric:tabular-nums; }
+  details[open] summary { border-color:var(--acs-accent); box-shadow:inset 0 -3px var(--acs-accent); }
+  .acs-stage { grid-column:1 / -1; order:1; border-inline-start:4px solid var(--acs-accent); border-radius:8px; padding:clamp(12px,3vw,24px); background:var(--acs-card); }
+  details:not([open]) .acs-stage { display:none; }
+  .acs-status { color:var(--acs-accent); font-size:.8rem; font-weight:700; }
+  .acs-note { border-inline-start:3px solid var(--acs-accent); padding-inline-start:.65rem; }
+  a { color:var(--acs-accent); text-decoration:underline; }
+  @media (prefers-reduced-motion:no-preference) {
+    details[open] .acs-stage { animation:acs-capacity-reveal 220ms ease-out both; }
+  }
+}
+@keyframes acs-capacity-reveal {
+  from { opacity:0; transform:translateY(-5px); }
+  to { opacity:1; transform:translateY(0); }
+}
+[data-md-color-scheme="slate"] .acs-journey {
+  --acs-ink:#edf1ff; --acs-canvas:#101827; --acs-card:#192437; --acs-accent:#aebdff; --acs-rule:#4e5e79;
 }
 </style>
-<h3>From a contract to available capacity</h3>
-<p>Two projects illustrate different milestones. Open each step to see what the source supports.</p>
-<div class="acs-steps">
-<details><summary>July 2026 · Texas agreement</summary><p>Coravel announced an agreement for about 140 MW of critical IT load. Rights to a further 100 MW are optional.</p></details>
-<details><summary>Grid connection · Separate milestone</summary><p>The Louisiana power approval documents a different project. Authorised generation capacity does not establish available IT load in Texas or Louisiana.</p></details>
-<details><summary>Through 2028 · Planned service</summary><p>Coravel announced phased service dates through 2028 in Dallas–Fort Worth. Each phase needs confirmation before its capacity can be counted as available.</p></details>
+<h3>From 140 MW under contract to usable capacity</h3>
+<p>Dallas–Fort Worth · Select a milestone to see who is involved and what the evidence supports.</p>
+<div class="acs-track">
+<details open name="acs-capacity">
+  <summary><span class="acs-step-number">01</span>Agreement</summary>
+  <div class="acs-stage"><p class="acs-status">Reported · Coravel</p><h4>≈140 MW initially</h4><p>The agreement covers three facilities. Rights to another 100 MW belong to an optional expansion.</p></div>
+</details>
+<details name="acs-capacity">
+  <summary><span class="acs-step-number">02</span>Build</summary>
+  <div class="acs-stage"><p class="acs-status">Planned · Turner</p><h4>Phased delivery</h4><p>Turner will deliver construction. The release gives no cost or payment breakdown by phase.</p></div>
+</details>
+<details name="acs-capacity">
+  <summary><span class="acs-step-number">03</span>Power</summary>
+  <div class="acs-stage"><p class="acs-status">Unconfirmed · Project</p><h4>Power and testing</h4><p>Counting usable critical load requires evidence of the power supply, testing and acceptance in Texas.</p></div>
+</details>
+<details name="acs-capacity">
+  <summary><span class="acs-step-number">04</span>Service</summary>
+  <div class="acs-stage"><p class="acs-status">Scheduled · Customer</p><h4>Dates through 2028</h4><p>The announced dates are a service schedule. Phase acceptance and first rent would confirm delivery.</p></div>
+</details>
 </div>
-<p><a href="https://coravel.com/news/acs-group-global-infrastructure-partners-launch-coravel-secure-first-major-hyperscaler-customer-agreement">Coravel · Texas</a> · <a href="https://www.entergy.com/news/entergy-louisiana-receives-lpsc-approval-for-major-infrastructure-investments-to-support-metas-data-center-and-improve-reliability">Entergy · Louisiana</a></p>
+<p class="acs-note">Louisiana is a separate project. Its generation approval does not establish a Texas grid connection.</p>
+<p><a href="https://coravel.com/news/acs-group-global-infrastructure-partners-launch-coravel-secure-first-major-hyperscaler-customer-agreement">Coravel · 15 July 2026 announcement</a></p>
 </div>
