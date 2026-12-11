@@ -50,6 +50,8 @@ The table draws on September results and the Capital Markets Day presentation. E
 
 **Our interpretation.** The share of backlog from hyperscalers exposes ACS to those buyers’ spending and scheduling decisions. The contractor earns a margin by delivering the work. The asset owner seeks rental income and bears capital, timing and occupancy risk. The same project can serve both businesses, as Dallas-Fort Worth shows: Coravel contracts with the customer and Turner builds. The ability to coordinate power, supply and execution offers the most tangible protection against delay. Proving a commercial advantage would require comparable delivery and asset return data. Awards and demand forecasts show scale, while service milestones show what the customer actually receives. [A3] · [A6] · [A8] · [A9] · [A10]
 
+{{ include_html("snippets/analisis-de-empresas/acs/hitos-capacidad.html", anim_shell="on") }}
+
 ## What changed on the jobsite
 
 **Company statement.** Turner traces its data centre work to the internet expansion of 2000. Lead times for generators and cooling equipment were lengthening. Turner Logistics, later renamed SourceBlue, was incorporated in 2001 to buy directly from manufacturers and aggregate orders, aiming for more control over specifications and lead times. That procurement and delivery capability predates today’s demand for AI infrastructure. [A4]
@@ -69,6 +71,8 @@ The table draws on September results and the Capital Markets Day presentation. E
 **Our interpretation.** The documented sequence is that a superintendent asked a question, received a decision flow and references, and took the answer to the trade partner’s safety manager. Turner’s account leaves the formal decision-maker and the outcome of the shaft classification unidentified. Evaluators would need the original question, the version and section of the policy, any corrections, and the final authorisation. That record would allow them to check whether the citation was current and applied at that site.
 
 **Proposed controls.** A persuasive answer might cite a valid rule for a different setting or depend on an incomplete description of the site. The cost of the error varies with the hazard. An evaluation should check agreement with current procedures and measure material errors, escalation and corrections separately. Turner describes the underlying policies. The release gives no basis for identifying the model provider, query retention policy, update frequency or process for withdrawing a faulty answer. [A5]
+
+{{ include_html("snippets/analisis-de-empresas/acs/evidencia-safet.html", anim_shell="on") }}
 
 ## What would change the conclusion
 

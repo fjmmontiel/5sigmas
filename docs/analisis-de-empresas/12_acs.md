@@ -50,6 +50,8 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 
 **Interpretación propia.** El peso de los hiperescaladores en cartera expone a ACS a las decisiones de inversión y calendario de esos compradores. El contratista obtiene margen de entregar obra. La sociedad propietaria busca cobrar rentas y asume riesgo de capital, calendario y ocupación. Una misma operación puede alimentar los dos negocios, como muestra Dallas-Fort Worth, donde Coravel contrata con el cliente y Turner construye. La defensa más tangible ante un retraso estaría en poder coordinar energía, suministro y ejecución. Para probar una ventaja comercial harían falta datos comparables sobre entregas y retornos de los activos. Las adjudicaciones y las previsiones de demanda permiten observar escala, mientras que los hitos de servicio permiten observar lo que recibe el cliente. [A3] · [A6] · [A8] · [A9] · [A10]
 
+{{ include_html("snippets/analisis-de-empresas/acs/hitos-capacidad.html", anim_shell="on") }}
+
 ## Qué cambió en obra
 
 **Declaración de la empresa.** Turner sitúa su trabajo en centros de datos en la expansión de internet del año 2000. Los plazos de compra de generadores y equipos de refrigeración se estaban alargando. Turner Logistics, que después se llamó SourceBlue, se constituyó en 2001 para tratar directamente con fabricantes y agregar compras, con la intención de ganar control sobre especificaciones y plazos. Esta capacidad comercial y operativa ya existía antes de la actual demanda de infraestructura para IA. [A4]
@@ -69,6 +71,8 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 **Interpretación propia.** La prueba observable se limita a este recorrido: un jefe de obra formula una pregunta, recibe un flujo y referencias, y lleva la respuesta al responsable de seguridad de la subcontrata. La publicación no identifica quién tomó la decisión formal sobre el hueco ni su resultado. Para juzgar la herramienta, importa conservar la pregunta, la versión y sección de la norma citada, las correcciones y la autorización final. Esta trazabilidad permitiría comprobar si una cita era vigente y aplicable a ese emplazamiento.
 
 **Riesgo y control propuestos.** Una respuesta convincente puede recuperar una norma válida para otro contexto o partir de una descripción incompleta del lugar. El coste del error cambia según el peligro. Una evaluación debería revisar concordancia con procedimientos vigentes y medir por separado errores materiales, casos derivados y correcciones. Turner describe qué normas alimentan la herramienta. El comunicado no permite establecer proveedor de modelo, política de conservación de consultas, frecuencia de actualización o procedimiento de retirada de una respuesta defectuosa. [A5]
+
+{{ include_html("snippets/analisis-de-empresas/acs/evidencia-safet.html", anim_shell="on") }}
 
 ## La prueba que cambiaría la conclusión
 
