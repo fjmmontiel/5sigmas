@@ -92,6 +92,8 @@ El coste del banco incluiría inferencia, integración, supervisión, soporte y 
 
 Un ejemplo puramente ilustrativo ayuda a fijar el umbral. Si una función evita 2.000 contactos anuales al gestor y cada contacto cuesta cinco euros de trabajo incremental, el ahorro bruto sería de 10.000 euros. Si mantener el servicio cuesta 14.000 euros al año, quedarían 4.000 euros por justificar mediante otros beneficios medidos. Las cifras no son estimaciones de Bankinter. El cálculo muestra por qué hacen falta costes marginales y una comparación real antes de traducir actividad digital a rentabilidad.
 
+El segundo contacto puede invertir la conclusión. Si la herramienta evita inicialmente 3.200 consultas y un 10 % de los clientes vuelve a preguntar por el mismo asunto, quedan 2.880 contactos netos evitados. A cinco euros por contacto, el saldo anual baja de 2.000 a 400 euros. Si vuelven 400 consultas, se alcanza el equilibrio. El cálculo supone el mismo coste por contacto y una sola consulta inicial por cliente. Una revisión de casos reales tendría que seguir cada gestión hasta su cierre.
+
 La prueba puede refutar la hipótesis. Si el modelo produce más aperturas pero la proporción de firmas resueltas no mejora, la mayor interacción carece de valor demostrado para ese objetivo. Si las reglas consiguen resultados similares a menor coste, la expansión del modelo requeriría otra ventaja verificable. Si hay mejora de resolución y se mantiene la seguridad, todavía quedaría comprobar que el resultado persiste en empresas de distinto tamaño y durante semanas de alta actividad.
 
 ## Las cuentas del banco tienen otro perímetro
