@@ -1,0 +1,72 @@
+<div class="iag-punctuality" data-demo="iag-punctuality" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.iag-punctuality) {
+  :scope {
+    --ink: #0f172a;
+    --canvas: #f7f9fc;
+    --blue: #324ab2;
+    --muted: #64748b;
+    --rule: color-mix(in srgb, var(--ink) 23%, transparent);
+    background: var(--canvas);
+    color: var(--ink);
+    box-sizing: border-box;
+    padding: clamp(16px, 3vw, 32px);
+    border-top: 4px solid var(--blue);
+    margin-block: 1.65rem;
+    font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  h3 { margin: 0 0 8px; color: inherit; font-size: clamp(22px, 3vw, 32px); line-height: 1.15; font-weight: 780; letter-spacing: -.025em; }
+  h4 { margin: 0; color: inherit; font-size: 19px; line-height: 1.3; }
+  p { margin: 0; color: inherit; font-size: 16px; line-height: 1.45; }
+  .scope-row { padding-block: 16px; border-bottom: 1px solid var(--rule); }
+  .years { list-style: none; padding: 0; margin: 8px 0 0; }
+  .years li { display: grid; grid-template-columns: 48px minmax(0, 1fr) 53px; gap: 8px; align-items: center; margin: 5px 0; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .track { height: 13px; background: color-mix(in srgb, var(--ink) 9%, transparent); border-left: 1px solid var(--ink); }
+  .fill { display: block; height: 100%; width: var(--value); background: var(--blue); }
+  .previous .fill { background: var(--muted); }
+  .axis { display: flex; justify-content: space-between; margin: 0 61px 0 56px; font-size: 13px; }
+  .quarter { border-left: 4px solid var(--blue); margin-top: 16px; padding-left: 12px; }
+  .quarter strong { font-size: 24px; font-variant-numeric: tabular-nums; }
+  .note { margin-top: 14px; }
+  .source { margin-top: 12px; font-size: 14px; }
+  .source a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: .17em; }
+  .source a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+}
+[data-md-color-scheme="slate"] .iag-punctuality {
+  --ink: #e2e8f0;
+  --canvas: #0b1220;
+  --blue: #97a8ff;
+  --muted: #8293ac;
+}
+</style>
+  <h3>On-time departures improved across three different scopes</h3>
+  <p>On-time departures · 2024 and 2025 · 0–100% scale</p>
+  <section class="scope-row">
+    <h4>British Airways · network in group accounts</h4>
+    <ul class="years">
+      <li class="previous"><span>2024</span><span class="track" aria-hidden="true"><span class="fill" style="--value:73%"></span></span><b>73 %</b></li>
+      <li><span>2025</span><span class="track" aria-hidden="true"><span class="fill" style="--value:80%"></span></span><b>80 %</b></li>
+    </ul>
+    <div class="axis" aria-hidden="true"><span>0</span><span>100 %</span></div>
+  </section>
+  <section class="scope-row">
+    <h4>British Airways · mainline network</h4>
+    <ul class="years">
+      <li class="previous"><span>2024</span><span class="track" aria-hidden="true"><span class="fill" style="--value:73%"></span></span><b>73 %</b></li>
+      <li><span>2025</span><span class="track" aria-hidden="true"><span class="fill" style="--value:82%"></span></span><b>82 %</b></li>
+    </ul>
+    <div class="axis" aria-hidden="true"><span>0</span><span>100 %</span></div>
+  </section>
+  <section class="scope-row">
+    <h4>Heathrow · entire airport</h4>
+    <ul class="years">
+      <li class="previous"><span>2024</span><span class="track" aria-hidden="true"><span class="fill" style="--value:70%"></span></span><b>70 %</b></li>
+      <li><span>2025</span><span class="track" aria-hidden="true"><span class="fill" style="--value:79%"></span></span><b>79 %</b></li>
+    </ul>
+    <div class="axis" aria-hidden="true"><span>0</span><span>100 %</span></div>
+  </section>
+  <section class="quarter"><h4>Heathrow · BA, Q1 2025</h4><strong>86 %</strong></section>
+  <p class="note">The 86% figure covers a different period. Heathrow includes BA flights and is not an independent control. These figures do not measure connection outcomes or the app’s isolated effect.</p>
+  <p class="source"><a href="https://www.iairgroup.com/media/vdghgv15/iag-annual-report-and-accounts-2025.pdf#page=48">IAG · 2025 accounts</a> · <a href="https://mediacentre.britishairways.com/factsheet/details/86/25/43">BA · mainline</a> · <a href="https://mediacentre.britishairways.com/pressrelease/details/22785">BA · Q1</a> · <a href="https://www.eurocontrol.int/sites/default/files/2026-05/eurocontrol-annual-network-operations-report-2025.pdf#page=16">EUROCONTROL · figure 8</a></p>
+</div>
