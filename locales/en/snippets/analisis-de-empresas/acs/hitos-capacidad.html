@@ -5,6 +5,12 @@
   h3 { color:inherit; margin:0; font-size:clamp(1.35rem,4vw,2rem); }
   h4 { color:inherit; margin:.2rem 0 .45rem; font-size:clamp(1.1rem,3vw,1.55rem); }
   p { margin:.45rem 0; }
+  .acs-load { display:grid; grid-template-columns:7fr 5fr; gap:0; margin:1rem 0; font-size:.8rem; line-height:1.35; }
+  .acs-load > div { display:grid; align-content:start; gap:.3rem; min-width:0; overflow-wrap:anywhere; }
+  .acs-load > div::before { content:""; height:1.3rem; box-sizing:border-box; background:var(--acs-accent); }
+  .acs-load > div + div::before { background:repeating-linear-gradient(120deg,transparent 0 6px,var(--acs-accent) 6px 8px); border:1px dashed var(--acs-accent); }
+  .acs-load b { font-size:clamp(.85rem,3vw,1.3rem); }
+  .acs-load small { grid-column:1/-1; margin-top:.5rem; font-size:inherit; }
   .acs-track { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr)); gap:.65rem; margin-block:1rem; align-items:start; }
   fieldset { border:0; padding:0; min-width:0; }
   legend { font-size:.8rem; font-weight:700; margin-block-end:.35rem; }
@@ -33,6 +39,11 @@
 </style>
 <h3>From 140 MW under contract to usable capacity</h3>
 <p>Dallas–Fort Worth · Select a milestone to see who is involved and what the evidence supports.</p>
+<div class="acs-load">
+  <div><b>≈140 MW</b>Contracted</div>
+  <div><b>≈100 MW</b>Expansion rights</div>
+  <small>The hatched portion is optional. Neither figure tells us how much IT load is live today.</small>
+</div>
 <fieldset class="acs-track"><legend>Choose a step</legend>
 <label><input type="radio" name="acs-capacity-locales-en" value="1" checked><span class="acs-step-label"><span class="acs-step-number">01</span>Agreement</span></label>
 <label><input type="radio" name="acs-capacity-locales-en" value="2"><span class="acs-step-label"><span class="acs-step-number">02</span>Build</span></label>

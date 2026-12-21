@@ -7,7 +7,7 @@ seo_title: "ACS: construir para la IA y usarla en obra"
 
 # ACS: construir para la IA y usarla en obra
 
-**Corte de investigación · 11 de diciembre de 2026**
+**Corte de investigación · 11 de diciembre de 2026 · actualización de Luisiana, 21 de diciembre de 2026**
 
 ## El contrato de Texas abre dos negocios
 
@@ -51,7 +51,7 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 
 ## De adjudicar una obra a entregar capacidad
 
-**Declaración de las empresas.** ACS incluyó en sus adjudicaciones la ampliación del campus de Meta en Richland Parish de 2 a 5 GW de capacidad informática prevista. Turner identifica a DPR Construction y Mortenson como colaboradores. La capacidad corresponde al campus del cliente, sin desglose público de qué valor contractual corresponde a cada empresa. Entergy informó de una autorización para invertir en generación y transmisión vinculadas al proyecto. En su anuncio de agosto de 2025, preveía dos nuevas unidades locales a finales de 2028 y una tercera en otro emplazamiento para finales de 2029. Para otro centro contiguo de una filial de Meta, Entergy solicitó certificar 5.278 MW de generación adicional en 2026. La comisión de Luisiana fijó el 16 de diciembre de 2026 para considerar esa solicitud, después del corte de este dossier. Los MW solicitados son potencia de generación. La puesta en servicio de los 5 GW de capacidad informática requiere su propia evidencia. [A1] · [A7] · [A8] · [A12] · [A13]
+**Declaración de las empresas.** ACS incluyó en sus adjudicaciones la ampliación del campus de Meta en Richland Parish de 2 a 5 GW de capacidad informática prevista. Turner identifica a DPR Construction y Mortenson como colaboradores. La capacidad corresponde al campus del cliente, sin desglose público de qué valor contractual corresponde a cada empresa. Entergy informó de una autorización para invertir en generación y transmisión vinculadas al proyecto. En su anuncio de agosto de 2025, preveía dos nuevas unidades locales a finales de 2028 y una tercera en otro emplazamiento para finales de 2029. Para otro centro contiguo de una filial de Meta, Entergy solicitó certificar 5.278 MW de generación adicional en 2026. Según Entergy, la comisión de Luisiana aprobó el acuerdo el 16 de diciembre de 2026. Los MW solicitados son potencia de generación. La puesta en servicio de los 5 GW de capacidad informática requiere su propia evidencia. [A1] · [A7] · [A8] · [A12] · [A13]
 
 **Declaración de las empresas.** Coravel es una sociedad conjunta al 50 % entre ACS y Global Infrastructure Partners, de BlackRock. En julio de 2026 anunció un contrato a largo plazo con un cliente sin identificar por unos 140 MW de carga informática crítica en Dallas-Fort Worth, más derechos sobre unos 100 MW de ampliación futura. Turner ejecutaría la obra por fases, con fechas de entrada en servicio escalonadas hasta 2028. La plataforma describió 1,2 GW de carga informática en su cartera inicial de desarrollo. Un alquiler firmado, sus derechos de ampliación y los proyectos de la cartera tienen grados distintos de compromiso. [A6]
 
@@ -73,7 +73,7 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 
 **Hecho documentado.** El informe municipal de Fort Worth clasifica Hicks Field como en construcción y sitúa su capacidad en 70 MW escalables a 350 MW. La ficha estatal de DFW15, registrada el 3 de diciembre, describe cuatro salas de datos, con fechas previstas de enero de 2027 a mayo de 2029. Esas fichas aportan evidencia externa de proyectos en la zona. Ninguna permite asignar sus MW o fechas a las tres instalaciones del contrato de 140 MW. El registro tampoco acredita una puesta en servicio. [A14] · [A15]
 
-**Contraste documental.** En Luisiana hay más detalle sobre cómo se repartiría el riesgo eléctrico. El acuerdo propuesto en el expediente U-37882 prevé contribuciones del cliente para determinados costes de interconexión y transmisión, garantías y ajustes de cargos si cambia el plan de suministro. En caso de salida, la eléctrica tendría que plantear un uso alternativo de la capacidad y explicar el tratamiento de los activos residuales. El orden del día revisado del 16 de diciembre contempla votar el acuerdo. A la fecha de corte seguía siendo una propuesta con secciones y anexos reservados. [A16] · [A17]
+**Contraste documental.** En Luisiana hay más detalle sobre cómo se repartiría el riesgo eléctrico. El acuerdo propuesto en el expediente U-37882 prevé contribuciones del cliente para determinados costes de interconexión y transmisión, garantías y ajustes de cargos si cambia el plan de suministro. En caso de salida, la eléctrica tendría que plantear un uso alternativo de la capacidad y explicar el tratamiento de los activos residuales. La propuesta pública tiene apartados reservados. El orden del día documenta la convocatoria y el registro de Entergy recoge el resultado. [A16] · [A17] · [A12]
 
 **Interpretación propia.** Dallas revela un compromiso comercial y deja sus cláusulas fuera del alcance público. Luisiana permite seguir quién adelanta parte del coste de una ampliación eléctrica y qué exposición podría quedar en el sistema regulado. Son dos maneras de observar el riesgo de calendario, con evidencias distintas. Si la historia de ACS se juzga solo a partir de pedidos o MW, desaparece la diferencia entre tener demanda, poder servirla y cobrar por ella.
 
@@ -103,6 +103,12 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 **El contrafactual del hueco.** Antes de atribuir valor al asistente, reconstruiría la alternativa: localizar la regla vigente en el manual, contrastar las condiciones del hueco con la persona de seguridad y documentar la autorización. SafeT Coach puede ahorrar búsqueda y preparar esa conversación. Si falta un dato material del lugar, una respuesta fluida puede aumentar el trabajo de revisión o inducir una clasificación errónea. El comparador debe contar los minutos de ambos profesionales, los casos devueltos por datos insuficientes y los errores que llegan a una autorización. El relato publicado termina en la conversación con el responsable de la subcontrata. [A5]
 
 **Riesgo y control propuestos.** Una respuesta convincente puede recuperar una norma válida para otro contexto o partir de una descripción incompleta del lugar. El coste del error cambia según el peligro. Una evaluación debería revisar concordancia con procedimientos vigentes y medir por separado errores materiales, casos derivados y correcciones. Turner describe qué normas alimentan la herramienta. El comunicado no permite establecer proveedor de modelo, política de conservación de consultas, frecuencia de actualización o procedimiento de retirada de una respuesta defectuosa. [A5]
+
+### Cuando responder antes cuesta más tiempo
+
+Imaginemos que dos jefes de obra revisan el mismo expediente antiguo. Uno abre un manual indexado y el otro consulta SafeT Coach. El asistente encuentra enseguida el párrafo correcto, pero pasa por alto una condición del lugar. El responsable de la subcontrata detecta la omisión y devuelve la consulta. Si paramos el reloj en la primera respuesta, gana el asistente. Si lo paramos cuando se puede justificar la decisión, el resultado podría invertirse.
+
+**Auditoría propuesta.** Daríamos a equipos independientes casos históricos comparables, algunos sin un dato decisivo. Un revisor que desconozca qué herramienta usó cada equipo evaluaría el expediente final. En los casos incompletos mediríamos cuántas veces se pidió el dato que faltaba. En los completos compararíamos errores materiales por decisión. Sumaríamos el tiempo de ambos profesionales en todos los casos asignados, incluidas las correcciones y las consultas sin resolver. Publicaríamos estas últimas por separado para que descartar preguntas difíciles no mejore la puntuación. Turner no ha publicado esta comparación. [A5]
 
 {{ include_html("snippets/analisis-de-empresas/acs/evidencia-safet.html", anim_shell="on") }}
 
@@ -139,7 +145,7 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 [A9]: https://pressroom.grupoacs.com/en/news/acs-sets-2030-growth-strategy-to-capture-global-infrastructure-investment-supercycle "ACS, Capital Markets Day, 12 de noviembre de 2026"
 [A10]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bb3df39b2-7602-4042-86d2-e8be7dabd425%7D "ACS, Capital Markets Day, pp. impresas 30 y 33"
 [A11]: https://www.turnerconstruction.com/uploads/Case-Study-in-Innovation-Rockefeller-University-River-Campus.pdf#page=4 "Turner, caso Rockefeller University, pp. 4–7"
-[A12]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=6PaAyqAncwA%3D#page=1 "Louisiana Public Service Commission, U-37882-A"
+[A12]: https://investors.entergy.com/investors/regulatory-and-other-information-1/regulatory-and-other-information/ "Entergy, 2026-12-16, U-37882"
 [A13]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=vuPR4bwXjsw%3D#page=3 "Louisiana Public Service Commission, U-37882"
 
 [A14]: https://www.fortworthtexas.gov/files/assets/public/v/1/city-manager/documents/data-centers/11-10-2026-data-center-infrastructure-commission-final-report.pdf#page=9
