@@ -3986,3 +3986,179 @@ analisis-de-empresas/27_grifols.md:
   - name: "What would change the conclusion?"
     start: 54
     end: 72
+
+analisis-de-empresas/28_logista.md:
+  video: 28_logista-video.mp4
+  video_poster: 28_logista-video.jpg
+  video_title: "Logista: from barcode to delivery route"
+  video_summary: "How NACEX moves from parcel registration to delivery and what first-attempt delivery measures."
+  video_duration: PT1M12S
+  video_captions: 28_logista-video-visual-text.vtt
+  video_transcript: 28_logista-video-transcript.html
+  video_chapters:
+  - name: "Logista · Which stop comes first?"
+    start: 0
+    end: 18
+  - name: "Journey · NACEX"
+    start: 18
+    end: 36
+  - name: "First delivery attempt"
+    start: 36
+    end: 54
+  - name: "What difference did the route make?"
+    start: 54
+    end: 72
+
+analisis-de-empresas/29_enagas.md:
+  video: 29_enagas-video.mp4
+  video_poster: 29_enagas-video.jpg
+  video_title: "Enagás: what does an alert add to an established maintenance programme?"
+  video_summary: "How to assess Enagás’s maintenance alerts, distinguish their results from historical studies and measure their economic value."
+  video_duration: PT1M12S
+  video_captions: 29_enagas-video-visual-text.vtt
+  video_transcript: 29_enagas-video-transcript.html
+  video_chapters:
+  - name: "Enagás · An unusual reading"
+    start: 0
+    end: 18
+  - name: "What Keepler describes"
+    start: 18
+    end: 36
+  - name: "What changes after the alert?"
+    start: 36
+    end: 54
+  - name: "Methane · a separate initiative"
+    start: 54
+    end: 72
+
+analisis-de-empresas/30_acerinox.md:
+  video: 30_acerinox-video.mp4
+  video_poster: 30_acerinox-video.jpg
+  video_title: "Acerinox · Spotting a defect before the coil is finished"
+  video_summary: "How to distinguish inspection volume from predictive quality and rework in the plant."
+  video_duration: PT1M12S
+  video_captions: 30_acerinox-video-visual-text.vtt
+  video_transcript: 30_acerinox-video-transcript.html
+  video_chapters:
+  - name: "Acerinox · The Bernabéu"
+    start: 0
+    end: 18
+  - name: "From image to decision"
+    start: 18
+    end: 36
+  - name: "A different lab question"
+    start: 36
+    end: 54
+  - name: "The cost of quality"
+    start: 54
+    end: 72
+
+analisis-de-empresas/31_fluidra.md:
+  video: 31_fluidra-video.mp4
+  video_poster: 31_fluidra-video.jpg
+  video_title: "Fluidra: when the pool alerts the lifeguard"
+  video_summary: "What the use of Lynxight at a swimming pool demonstrates and what remains to be measured about its contribution to Fluidra’s business."
+  video_duration: PT1M12S
+  video_captions: 31_fluidra-video-visual-text.vtt
+  video_transcript: 31_fluidra-video-transcript.html
+  video_chapters:
+  - name: "Fluidra · Timing matters"
+    start: 0
+    end: 18
+  - name: "An alert at the pool"
+    start: 18
+    end: 36
+  - name: "The missing test"
+    start: 36
+    end: 54
+  - name: "Newport’s supplier"
+    start: 54
+    end: 72
+
+analisis-de-empresas/32_sacyr.md:
+  video: 32_sacyr-video.mp4
+  video_poster: 32_sacyr-video.jpg
+  video_title: "Sacyr: from sewer footage to an intervention decision"
+  video_summary: "What separates camera coverage, damage coding and a usable work report."
+  video_duration: PT1M12S
+  video_captions: 32_sacyr-video-visual-text.vtt
+  video_transcript: 32_sacyr-video-transcript.html
+  video_chapters:
+  - name: "Sacyr · Inside the sewer"
+    start: 0
+    end: 18
+  - name: "From footage to report"
+    start: 18
+    end: 36
+  - name: "A separate survey in Vitoria"
+    start: 36
+    end: 54
+  - name: "The Water margin"
+    start: 54
+    end: 72
+
+analisis-de-empresas/33_rovi.md:
+  video: 33_rovi-video.mp4
+  video_poster: 33_rovi-video.jpg
+  video_title: "ROVI: from digitising contracts to authorising AI use"
+  video_summary: "What ROVI’s disclosures establish about contract management and access to AI, and how to measure the economic value of assisted review."
+  video_duration: PT1M12S
+  video_captions: 33_rovi-video-visual-text.vtt
+  video_transcript: 33_rovi-video-transcript.html
+  video_chapters:
+  - name: "ROVI · Before signing"
+    start: 0
+    end: 18
+  - name: "What the spending covers"
+    start: 18
+    end: 36
+  - name: "Access and use"
+    start: 36
+    end: 54
+  - name: "The cost of checking"
+    start: 54
+    end: 72
+
+analisis-de-empresas/34_colonial.md:
+  video: 34_colonial-video.mp4
+  video_poster: 34_colonial-video.jpg
+  video_title: "Colonial SFL: measuring ventilation savings"
+  video_summary: "Motor replacement, controls and evidence of savings in two office buildings."
+  video_duration: PT1M12S
+  video_captions: 34_colonial-video-visual-text.vtt
+  video_transcript: 34_colonial-video-transcript.html
+  video_chapters:
+  - name: "Colonial · Two buildings"
+    start: 0
+    end: 18
+  - name: "The reference motor"
+    start: 18
+    end: 36
+  - name: "Isolating prediction"
+    start: 36
+    end: 54
+  - name: "What the difference is worth"
+    start: 54
+    end: 72
+
+analisis-de-empresas/35_solaria.md:
+  video: 35_solaria-video.mp4
+  video_poster: 35_solaria-video.jpg
+  video_title: "Solaria: what do we know about a battery’s return?"
+  video_summary: "What the arbitrage figures for a Solaria plant show and how to measure the economic contribution of its optimiser."
+  video_duration: PT1M12S
+  video_captions: 35_solaria-video-visual-text.vtt
+  video_transcript: 35_solaria-video-transcript.html
+  video_chapters:
+  - name: "Solaria · One battery"
+    start: 0
+    end: 18
+  - name: "Which software ran"
+    start: 18
+    end: 36
+  - name: "Two sale prices"
+    start: 36
+    end: 54
+  - name: "The net difference"
+    start: 54
+    end: 72

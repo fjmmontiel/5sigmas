@@ -1,0 +1,25 @@
+<div class="logista-unidades" data-demo="logista-unidades" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.logista-unidades) {
+ :scope { --paper:#fff9f2; --ink:#17263d; --navy:#863d12; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+
+}
+[data-md-color-scheme="slate"] .logista-unidades { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+
+ @scope (.logista-unidades) {
+ }
+
+ @scope (.logista-unidades) {
+ .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
+ .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
+ .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
+ @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ }
+</style>
+<h3>Un paquete, cuatro medidas</h3>
+<p>Cada etapa admite una mejora diferente.</p>
+<div class="ledger"><div>01 · Lectura<strong>Segundos</strong>Identificar el paquete correcto.</div><div>02 · Clasificación<strong>Envíos por hora</strong>Encaminarlo a la salida prevista.</div><div>03 · Planificación<strong>Paradas</strong>Asignar una secuencia y registrar cambios.</div><div>04 · Reparto<strong>Primer intento</strong>Comprobar la entrega efectiva.</div></div>
+</div>

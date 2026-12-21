@@ -1,51 +1,133 @@
 ---
-title: "Fluidra: when the pool alerts its lifeguard"
-description: "What Mildenhall’s alerts and occupancy data show, and where the evidence for outcomes ends."
+title: "Fluidra: when the pool alerts the lifeguard"
+description: "What the use of Lynxight at a swimming pool demonstrates and what remains to be measured about its contribution to Fluidra’s business."
+date: 2026-12-03
 lang: en
-seo_title: "Fluidra: when the pool alerts its lifeguard"
+seo_title: "Fluidra: when the pool alerts the lifeguard"
+video_date: 2026-12-21
 ---
 
-# Fluidra: when the pool alerts its lifeguard
+# Fluidra: when the pool alerts the lifeguard
 
-Evidence cutoff of 3 December 2026.
+_Documentary cut-off · 21 December 2026._
 
-**Our interpretation.** Fluidra can extend its offering to operators of existing pools with tools they use in day-to-day service. Lynxight makes it possible to examine that idea in a working pool. A camera provides observations, the system sends an alert and the lifeguard checks what is happening and decides how to respond. Establishing commercial value takes two kinds of evidence. Does that sequence improve in real operating conditions, and does Fluidra earn revenue or margin from offering it? [RLSS UK and West Suffolk Council, Mildenhall case][mildenhall] · [Fluidra Ventures, Lynxight investment][investment]
+## The decision happens poolside
 
-## From connected equipment to daily service
+Imagine a municipal swimming pool on a busy afternoon. A watch alerts a lifeguard to a situation that warrants attention. The professional observes what is happening and decides how to respond. At the end of the shift, management wants to know whether the alert supplied information the team did not already have. It also wants to know whether the busiest periods match what the entrance counts had suggested. The scene is illustrative. The public account of Mildenhall explains the general operation, but it does not allow us to reconstruct a particular intervention.
 
-**Documented fact and company statement.** Fluidra closed its merger with Zodiac in July 2018. In its 2021 annual report it described growth in its North American connected customer base and in sales of AquaLink automation systems, alongside the iAquaLink app. Connected control predates the March 2025 investment in Lynxight, which Fluidra Ventures presented as an expansion of digital services for commercial pools. The announcement gives no investment amount, ownership percentage or distribution economics. [Fluidra, merger closing][merger] · [2021 integrated report, p. 51][fy21] · [Fluidra Ventures, 19 March 2025][investment]
+<figure>
+  <img src="/assets/images/fluidra/ais.jpg" width="1440" height="1080" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Lanes and starting blocks in an Australian indoor pool">
+  <figcaption><strong>AIS training centre, Australia.</strong> The photograph illustrates a pool layout. It does not show Mildenhall or document a Lynxight installation.<br><small><a href="https://keepactive.com.au">KeepActive Australia</a> · <a href="https://commons.wikimedia.org/wiki/File:Swimming_Pool_lanes_and_starting_blocks.jpg">Wikimedia Commons</a> · 2023-12-29 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized and recompressed</small></figcaption>
+</figure>
 
-## An alert and a decision at poolside
+The gap between an alert and a decision is where the business question arises. A tool can expand the information available to staff. To establish how much it adds, we need to observe what happens when a real team uses it, with its own procedures and responsibilities. Assessing Fluidra requires following a separate set of figures, those of its investment in the supplier. A pool’s use of the system alone does not demonstrate that Fluidra sold a product there or earned a commission.
 
-**Documented fact.** Abbeycroft put Lynxight into service in the main pool at Mildenhall Hub in September 2024, before Fluidra announced its investment. The RLSS UK release published by West Suffolk Council describes overhead cameras that feed activity analysis and alerts sent to the watches of on-duty lifeguards. The alerts point to situations that need attention. Abbeycroft kept lifeguards as the primary response team. The case documents real use in one pool and does not attribute the installation to Fluidra. [RLSS UK and West Suffolk Council, 3 December 2024, “Real-time AI alerts”][mildenhall]
-
-**Operator statement.** Abbeycroft also used the information to observe peak times and occupancy by area. Its lead distinguishes the earlier gate counts from what the system revealed about how long people stayed and which parts of the pool they used. She said this helped plan lane-swimming sessions. The account gives no comparable series of alerts, interventions, response times or incidents. In November 2025 the City of Newcastle, Australia, separately announced a Lynxight trial at Wallsend to evaluate a wider rollout. The statement was issued during camera installation and provided an expected activation date. [Mildenhall, “Data-driven pool management”][mildenhall] · [City of Newcastle, 2 November 2025][newcastle]
-
-**Documented fact.** UK guidance HSG179 treats camera-based detection as an aid to observation. It identifies limitations and links any reduction in human monitoring to a risk assessment demonstrating at least equivalent protection. An operator’s responsibilities cannot be inferred from vendor claims. In Mildenhall, the case explicitly names lifeguards as the primary responders. [Health and Safety Executive, HSG179, §§ 117–120][hse] · [Mildenhall, “Real-time AI alerts”][mildenhall]
+The example comes from Mildenhall Hub in eastern England. Abbeycroft put Lynxight into service in the main pool in September 2024. A Royal Life Saving Society UK statement, published by West Suffolk Council that December, describes overhead cameras, activity analysis and alerts on staff watches. Lifeguards remained the primary response team. Fluidra Ventures announced its investment in March 2025, six months after the system went live at Mildenhall. [West Suffolk Council and RLSS UK, Mildenhall][mildenhall] · [Fluidra Ventures, investment in Lynxight][investment]
 
 {{ include_html("snippets/analisis-de-empresas/fluidra/alerta-y-ocupacion.html", anim_shell="on") }}
 
-## What the public contract and the income statement measure
+## A supplier, an operator and an investor
 
-**Documented fact.** Newport’s public record lists Lynxight as the supplier awarded a leisure-centre detection-system contract on 30 July 2026. The notice gives a value of £68,400 excluding VAT and £82,080 including VAT, with a scheduled term of January 2027 to January 2030. This is the value of one public contract with that supplier. The record gives no invoiced amounts as of the cutoff, system performance or share, if any, attributable to Fluidra. [Sell2Wales, Newport notice and scope][newport] · [Contract record][contract]
+Lynxight develops and markets the analysis platform. Abbeycroft managed the installation at Mildenhall with the involvement of RLSS UK. The account identifies the person who oversaw its introduction for Abbeycroft and describes staff training. It does not identify which contractor carried out each part of the physical installation. The operator continued to organise supervision and the human response. This division of responsibilities makes it possible to understand the case without attributing work to Fluidra that the sources place before its investment.
 
-**Company statement.** In the first nine months of 2026 Fluidra reported €1,780m of sales, up 4% at constant exchange rates, and €23m of savings from its group efficiency plan. It attributed growth to aftermarket demand and also cited contributions from volume and pricing. Management put the aftermarket at roughly 65% of sales, referring to maintenance and repair of installed pools. Those drivers account for part of the performance independently of Lynxight or AI attribution. Separately, Fluidra introduced Infinity for North America with launches scheduled from late 2026 into 2027. The timetable describes the planned offering, with no usage or revenue measure for the platform. [Fluidra 9M26 results][q326] · [Results call, pp. 4–5][call]
+Fluidra’s stake belongs to a broader history of connected products. The merger with Zodiac closed in July 2018. In its 2021 integrated report, Fluidra was already describing the expansion of its connected customer base in North America, AquaLink systems and the iAquaLink app. The offering linked equipment and digital tools for pool management. The 2025 venture investment added a stake in a company specialising in commercial pool safety. The sources do not establish that AquaLink incorporated Lynxight or that all connected customers had access to the new solution. [Fluidra, merger completion][merger] · [2021 integrated report, p. 51][fy21]
 
-**Our interpretation.** To assess Lynxight’s contribution, I would compare similar sessions with standard lifeguard coverage and record pool-hours covered, alerts per hour, missed detections and response times reviewed by the operator. Alerts are software events. Assessing a safety outcome requires verified observations of what happened and how the team responded. Assessing Fluidra’s commercial return requires attributable revenue and the cost of integration and support. The open sources establish a live workflow and a public purchase, leaving both measurements unresolved. [Mildenhall][mildenhall] · [HSG179, §§ 117–120][hse] · [Sell2Wales][newport] · [Fluidra 9M26 results][q326]
+{{ include_html("snippets/analisis-de-empresas/fluidra/fechas.html", anim_shell="on") }}
+
+The distinction matters when estimating the market. A large installed base can help build contacts with operators and professionals. Each commercial facility has its own management, budget and procurement conditions. An equipment company’s connected portfolio does not measure how many pools buy an analytics service. Turning a commercial relationship into sales requires customer decisions, agreements and a service that can be billed.
+
+Fluidra Ventures lists Lynxight as an investment dating from 2025. The March announcement gives neither the amount invested nor the percentage acquired. It also publishes no distribution fee, exclusivity terms or revenue-sharing arrangement. The 2025 integrated report lists the investment among its milestones. Subsequent documentation distinguishes it from a separate transaction, the acquisition of Datapool in May 2026. The €20 million allocated to the venture capital vehicle refers to the fund created in 2024. It does not establish the price of the Lynxight stake. [Fluidra Ventures portfolio][portfolio] · [2025 integrated report][fy25] · [Fluidra, Ventures activity in 2026][ventures]
+
+There was a further development in December 2026. Egis Capital Partners announced a $15 million funding round for Lynxight and lists its initial investment in October. A Lynxight statement reproduced by Recreation Management identifies Fluidra Ventures among the existing investors who participated. The $15 million covers the entire round. Fluidra’s individual contribution and resulting stake remain undisclosed in the sources reviewed. The capital raised may finance the supplier’s expansion. Its economic significance needs to be distinguished from sales of services to pools and from any income earned by Fluidra. [Egis, portfolio][egisportfolio] · [Egis, December announcements][egispress] · [Lynxight statement, 8 December 2026][round]
+
+## What Mildenhall saw and what remains to be measured
+
+At Mildenhall, the system provided two kinds of information. During a session, alerts helped staff pay attention to situations that might require a response. For management, usage data made it possible to observe busy periods and differences between areas of the pool. Previously, entrance records provided a count of arrivals. The operator explained that it could now better understand how long users stayed and which areas they used most. That knowledge helped it plan lane swimming sessions. [West Suffolk Council and RLSS UK, ‘Data-driven pool management’][mildenhall] · [Abbeycroft, the operator’s account][abbeycroft]
+
+The difference between counting arrivals and observing occupancy has implications for planning. Two afternoons with a hundred entries can look very different. On one, visits cluster within an hour. On the other, they are spread throughout the session. The daily count would be the same, although the needs for organising the space would differ. The value of the extra information depends on whether it changes a decision and whether that change improves a verifiable outcome. Abbeycroft describes opportunities for adjustment, but publishes no quantified before-and-after comparison of utilisation.
+
+It also publishes no series of useful and false alerts, missed events or response times. Management expressed a positive view of the introduction. That assessment tells us about the operator’s experience and willingness to consider other sites. Measuring safety outcomes requires verified observations of events and responses. The number of alerts issued alone cannot establish how many relevant situations the system identified or how many would have been attended to anyway.
+
+The scope of human intervention also appears in the British HSG179 guidance. The Health and Safety Executive describes limitations of detection systems and says that reducing lifeguard observation requires a sufficient risk assessment demonstrating at least the same level of risk control. The guidance sets out the need for procedures and training to respond to alarms. It does not certify the performance of a Lynxight installation. A commercial assessment must preserve the operator’s responsibility and avoid assigning to software outcomes that depend on the team’s response. [HSE, HSG179, §§ 116–120, pp. 24–25][hse]
+
+## The denominator changes the interpretation
+
+Consider a hundred alerts reviewed during a hypothetical period. Twenty correspond to situations that, under a definition set in advance, required attention. The proportion of useful alerts would be 20%. That figure describes the alerts reviewed. To establish what proportion of relevant situations the system detected, we would also need to identify those that generated no alert. If an independent review found twenty-five relevant situations in total, the proportion detected would be 80%. The example assumes that the twenty useful alerts correspond to twenty distinct events.
+
+{{ include_html("snippets/analisis-de-empresas/fluidra/avisos.html", anim_shell="on") }}
+
+If several alerts refer to the same event, the calculation changes. Events need to be separated from notifications, with a rule for deciding when two records belong to the same episode. It is also useful to distinguish alerts that remain open from those closed without a finding. A false-positive rate calculated over reviewed alerts does not describe the frequency of alerts per pool hour. Both measures help explain the team’s workload, provided their denominators are published.
+
+Lead time requires comparable timestamps. One measure covers the interval between the start of a defined event and receipt of the alert. Another measures time to human response. To estimate an improvement over usual observation, we would need to establish when that observation identified the event under comparable conditions. An isolated demonstration can show that a notification reaches a watch. It cannot alone establish the time gained in daily operations.
+
+Lynxight acknowledges in its privacy policy that some clips relate to false alarms, real alarms and events without an alert. It says it selects approximately 30% of certain clips for manual review and tracking false alerts. Of that selected set, 0.1% is used for training and testing. Some clips may be retained for up to five years. These proportions describe the processing of recordings. They are not accuracy rates and cannot establish performance at Mildenhall. The policy provides neither the total number of verified events nor the pool hours needed for that comparison. [Lynxight, pool privacy policy][privacy]
+
+Imperial College London likewise describes Lynxight as support for its lifeguards and explains the retention of certain clips to improve the system. Its documentation provides another example of institutional use. It does not publish a comparable series of Mildenhall times and findings. The conditions at each centre, the observation period and the way events are reviewed all affect the interpretation of any rate. [Imperial College London, Lynxight system][imperial]
+
+## From pilot to public procurement
+
+In November 2025, the City of Newcastle announced a pilot at Wallsend Swimming Centre in Australia with its operator BlueFit. The statement said cameras were being installed and anticipated activation in December. The council wanted to assess effectiveness and viability before deciding whether to extend the system to other centres. It cited more than 75 Australian public pools using the technology and the possibility of responding up to six times faster. It published neither a comparable sample of response times nor a measured result at Wallsend. The rescue mentioned in the announcement occurred in Perth. [City of Newcastle, 2 November 2025][newcastle]
+
+The statement about speed needs a baseline before it can enter an economic calculation. A reduction in response time may refer to a test scenario, a particular case or an average of observations. Those possibilities have different meanings. The council announcement does not provide the distribution of times or the method needed to apply the multiplier to another pool. The number of Australian centres does not measure how many alerts proved useful at each one.
+
+{{ include_html("snippets/analisis-de-empresas/fluidra/contrato.html", anim_shell="on") }}
+
+Newport provides a different kind of commercial evidence. The procurement record identifies Lynxight as the supplier awarded a contract on 30 July 2026 for a detection system at a leisure centre. The planned period runs from 31 January 2027 to 30 January 2030. The supplier record shows £82,080 and the official Find a Tender record specifies £68,400 excluding VAT and £82,080 including VAT. The contractual start falls after the cut-off for this analysis. The award establishes a planned purchase by a public body. It does not yet establish the system’s operational outcome or a payment to Fluidra. [Sell2Wales, contract record][contract] · [Find a Tender, official OCDS record][ocds]
+
+The amount excluding VAT can be divided by three to obtain an arithmetic average of £22,800 a year. This division helps compare orders of magnitude. It does not establish a billing schedule, the annual cost of a licence or the split between installation, service and other items. Establishing Lynxight’s margin would require the cost of delivering the contract. Establishing any Fluidra commission would also require a commercial agreement documenting it. The record identifies the successful supplier and gives no such allocation.
+
+## The operator’s figures
+
+A pool could assess separately the cost of introducing the system and the value of the information for organising the service. Suppose a hypothetical one-year example unrelated to Mildenhall or Newport prices. Installation and initial training cost £6,000. The licence and support cost £12,000. Staff spend an additional 120 hours reviewing records and adjusting organisation, at £25 an hour. The total comes to £21,000 in the first year.
+
+Suppose occupancy data allow work to be reassigned and 500 hours of additional cost to be avoided during that year. At £25 an hour, the estimated benefit would be £12,500. The first-year balance would be −£8,500. With 900 hours actually avoided, the benefit would be £22,500 and the balance £1,500. The break-even point would be 840 hours to cover the assumed cost. The comparison is valid only if the hours are removed from actual expenditure or have a measurable alternative use. Moving a task from one shift to another does not automatically generate that saving.
+
+{{ include_html("snippets/analisis-de-empresas/fluidra/coste.html", anim_shell="on") }}
+
+The example excludes any monetary valuation of incidents prevented because we have no estimate attributable to the system. It also assumes that review hours are incremental and that licence costs cover the full period. If the installation serves for several years, an investment assessment should consider useful life, maintenance and future costs. If the operator already had occupancy tools, its existing programme would be the baseline and the incremental benefit could be smaller.
+
+The safety assessment requires different evidence. A period without serious incidents can be consistent with several explanations and is insufficient to calculate a reduction attributable to the system. The low frequency of significant events makes it difficult to distinguish real changes from chance at a single pool. An assessment can report alerts, verified omissions and human response alongside covered hours and observation conditions. It should retain the uncertainty about serious outcomes when the sample is too small.
+
+## What Fluidra could gain
+
+Group results show why it is worth looking beyond a single connected product. In the first nine months of 2026, Fluidra reported sales of €1,780 million, up 4% at constant exchange rates. Adjusted EBITDA reached €428 million and the company reported €23 million of savings from its efficiency plan. Aftermarket demand and contributions from volume and price supported sales. Management put the aftermarket at around 65% of sales, referring to maintenance and repair of the installed base. [Fluidra, 9M26 results][q326] · [Results transcript, p. 4][call]
+
+A company with a substantial aftermarket business has reasons to explore services that accompany the use of pools. An ongoing relationship with professionals may open opportunities in distribution, integration and support. In Lynxight’s case, the investment could also generate a return on capital if the stake increases in value. Each route requires its own evidence. The revenues from an installation belong to whoever has the contractual right to collect them. The value of a stake depends on its size and exit terms. The investment announcement allows us to calculate none of these returns for Fluidra.
+
+The company also announced Infinity, a platform connecting products, data and services, with launches planned for 2026 and 2027. The timetable describes the future offering as envisaged at the time of the announcement. It establishes neither how many users have adopted Lynxight nor how much revenue the solution generates for the group. The €23 million in efficiency-plan savings are likewise not attributed to Lynxight. Adding them to an estimate of the investment’s value would mix different financial concepts. [Fluidra, 9M26 results and Infinity presentation][q326]
+
+## A test that can produce a negative result
+
+To assess the operational contribution, I would compare similar sessions with usual supervision and with the system’s additional support, preserving staff responsibilities. The period and criteria would be defined before observing the results. The operator would record covered pool hours, reviewed alerts, verified events and response times. Reviewing events would also allow those that produced no alert to be counted. The comparison should consider attendance, session length and simultaneous changes in organisation.
+
+Occupancy-based planning would have its own test. Hours of use by area, scheduled sessions and organisational costs would be compared before and after the information became available, using periods of similar demand. If schedules change because of a new commercial offering or school holidays, those changes should be identified. Better utilisation without lower costs may have value for users, although its financial translation depends on additional revenue or other measurable consequences.
+
+The economic hypothesis would weaken if the system added review work without additional useful decisions or if planning changes failed to outweigh their costs. It could be supported if observed improvements against a comparable baseline justified installation, licensing, training and support. A favourable result at one centre does not guarantee the same balance at another. Intensity of use, existing tools and integration costs can change the calculation.
+
+For Fluidra, the test ends in its own records. It would require distribution or service revenue actually recognised, commercial and support costs, or enough information about the stake to assess its return. Mildenhall provides a case of use before the investment. Newport documents a future contract awarded to the supplier. The December round establishes funding for Lynxight. Together they show activity around a technology connected to the pool business. Its specific contribution to Fluidra’s results still awaits measurement that distinguishes these three stories.
 
 ## Also in the collection
 
-- [Digital alerts and the response on the ground](19_mapfre.md)
+- [A digital alert and a response in the field](19_mapfre.md)
 - [A record that leaves the decision to another team](20_indra.md)
-- [What a measured HVAC figure covers](27_grifols.md)
+- [What a measured on-site HVAC figure covers](27_grifols.md)
 
 [merger]: https://www.fluidra.com/press-room/press-release/fluidra-and-zodiac-close-merger-creating-a-global-leader-in-the-pool-industry/
 [fy21]: https://www.fluidra.com/wp-content/uploads/2024/11/integrated-report-2021-english.pdf#page=51
 [investment]: https://www.fluidra.com/press-room/press-release/fluidra-ventures-invests-in-lynxight-to-enhance-pool-safety-with-ai-powered-technology/
+[portfolio]: https://ventures.fluidra.com/en/portfolio
+[fy25]: https://www.fluidra.com/wp-content/uploads/2026/03/3.-English_2025-Integrated-Anual-Report-ENG.pdf#page=15
+[ventures]: https://www.fluidra.com/press-room/press-release/fluidra-ventures-recognized-as-a-2026-corporate-rising-star-for-its-commitment-to-open-innovation/
+[egisportfolio]: https://egiscapitalpartners.com/portfolio/
+[egispress]: https://egiscapitalpartners.com/press/
+[round]: https://recmanagement.com/articles/156321/lynxight-raises-15-million-accelerate-global-expansion-ai-powered-pool-safety-and
 [mildenhall]: https://www.westsuffolk.gov.uk/news/pr20241203ws02.cfm
-[newcastle]: https://newcastle.nsw.gov.au/your-council/news-and-updates/latest-news/ai-technology-to-help-lifeguards-keep-swimmers-safer-this-summer
+[abbeycroft]: https://www.abbeycroft.org.uk/abbeycroft-ushers-in-a-new-era-of-ai-driven-pool-technology-and-efficiency/
 [hse]: https://www.hse.gov.uk/pUbns/priced/hsg179.pdf#page=25
-[newport]: https://www.sell2wales.gov.wales/Search/Show/Search_View.aspx?ID=JUL642814&version=1
+[privacy]: https://www.lynxight.com/legal/privacy-policy-pools
+[imperial]: https://www.imperial.ac.uk/ethos/what-we-offer/swimming-pool/lynxight-safety-system/
+[newcastle]: https://newcastle.nsw.gov.au/your-council/news-and-updates/latest-news/ai-technology-to-help-lifeguards-keep-swimmers-safer-this-summer
 [contract]: https://www.sell2wales.gov.wales/Contracts/Contracts_View.aspx?ID=168557-1
+[ocds]: https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/072202-2026
 [q326]: https://www.fluidra.com/press-room/press-release/fluidra-delivers-a-strong-nine-month-performance/
 [call]: https://www.fluidra.com/wp-content/uploads/2026/10/FDR-MAD_Transcript_2026-10-29.pdf#page=4

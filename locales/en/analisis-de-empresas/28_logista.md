@@ -1,60 +1,147 @@
 ---
-title: "Logista: from the barcode to the delivery route"
-description: "How NACEX moves from scanning a parcel to delivery and what first-attempt service measures."
+title: "Logista: from barcode to delivery route"
+description: "How NACEX moves from parcel registration to delivery and what first-attempt delivery measures."
+date: 2026-12-03
 lang: en
-seo_title: "Logista: from the barcode to the delivery route"
+seo_title: "Logista: from barcode to delivery route"
+video_date: 2026-12-21
 ---
 
-# Logista: from the barcode to the delivery route
+# Logista: from barcode to delivery route
 
-**Research draft · cut-off 3 December 2026**
+*Evidence cut-off · 21 December 2026*
 
-## The problem is completing the delivery
+A courier has two shops on the delivery list. Shop A closes at 10. Shop B opens at 11. Both are expecting a parcel and are close to one another. If the vehicle reaches A before closing time, the courier may have to wait for B to open. Starting at B risks finding A closed. The distance between the two doors is short. The hour between A closing and B opening can determine how the delivery fits into the rest of the day.
 
-**Our interpretation.** When a customer asks for a package at a different location or time, the delivery network has to fit that change around the rest of the load. At NACEX, Logista's express courier business, digital records made it possible to see what happened to each parcel. Planning adds another question. How should pickups and deliveries be assigned to vehicles and sequenced within their time windows? Spain's courier and parcel market handled **1,335 million shipments in 2025**, up **10%** from 2024, according to the CNMC. This is market context covering different operators and services. [L1] · [L3] · [L4] · [L8]
+This is a hypothetical scene. At NACEX, Logista's express courier business, Journey can guide couriers, group collections and deliveries, and allow them to call recipients to arrange another time or location. The company has also described a planning project that considers time windows. To establish its value, one needs to follow the proposed route through to delivery and count the work involved in resolving exceptions. [Logista, Journey launch][L3] · [NACEX in EAE Business School][L4]
 
-## Recording parcels and grouping stops
+{{ include_html("snippets/analisis-de-empresas/logista/ruta.html", anim_shell="on") }}
 
-**Company statement.** In 2012, NACEX already described mobile terminals that transmitted data online and delivery confirmations by email and SMS. It introduced Smart Delivery in December 2014. Couriers could read the shipment barcode with a phone camera and make proof of delivery available in real time. NACEX also described recipient profiles with delivery history and a delivery-probability estimate, without specifying the method. Event capture and estimation already appeared as distinct features. [L1]
+## An address has opening hours too
 
-**Supplier statement.** Scandit describes franchisees verifying parcels on receipt and couriers scanning them again as they loaded the vehicle. The Android integration let couriers read multiple codes at once and highlighted parcels scheduled for a stop. The supplier reported scanning **about twice as fast** as with the previous dedicated handsets. The comparison measures scanning. Its case study gives no measurement window or protocol and does not isolate a change in on-time delivery or distance travelled. [L2]
+A loading and unloading access point in Meliana illustrates another dimension of the problem. The photographed sign specifies hours of 8 to 20 on working days. Anyone stopping there needs to consider that condition as well as the recipient's opening hours. A geocoded address places a point on the map. Access may change with the time of day, road conditions and the shop's activity.
 
-**Company statement.** In May 2022, Logista introduced Journey as an app for NACEX couriers. It geocodes addresses and automatically groups pickups and deliveries. The courier can call the recipient to arrange another time or location. The announcement mentions machine learning and augmented reality, without specifying the algorithm behind each task or what was based on business rules. The workflow retains a clear point for the courier to agree changes with the customer. [L3]
+<figure>
+  <img src="/assets/images/logista/meliana.jpg" width="1080" height="1789" style="width:min(100%, 340px);height:auto" loading="lazy" decoding="async" alt="Loading sign in Plaça Major in Meliana showing working hours from 08:00 to 20:00 on working days">
+  <figcaption><strong>Plaça Major in Meliana, Valencia.</strong> The sign photographed in 2018 illustrates an access restriction. The image does not establish that NACEX stopped here or that these hours still apply.<br><small><a href="https://commons.wikimedia.org/wiki/File:Senyal_de_c%C3%A0rrega_i_desc%C3%A0rrega_a_la_pla%C3%A7a_Major,_Meliana.jpg">Joanbanjo · Wikimedia Commons</a> · 2018-10-05 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized and recompressed</small></figcaption>
+</figure>
 
-**Company statement.** In August 2023, NACEX described a route-planning project with two components. Clustering groups customers by location, demand and preferences. Vehicle routing with time windows searches for routes that account for time, distance, traffic, capacity and cost. Paco Ontiveros of NACEX Digital Transformation says density and dispersion mean the approach needs adapting by agency and area. His account describes a project that was carried out. It leaves open how many routes used the system, whether this engine is part of Journey, who accepts or modifies the route and how outcomes compare with earlier planning. In 2026, Logista's sustainability report again describes AI use in routing, inventory and demand forecasting at group level. The same report dates approval of its AI governance policy to 30 September 2025. [L3] · [L4] · [L5]
+The sign is a historical reference from the public realm. It documents no NACEX stop and does not establish that Journey incorporates this restriction. It helps explain why a route plotted between coordinates needs additional information to become a feasible sequence. The conditions in force at each location must be checked before being used for planning.
+
+Return to shops A and B. Suppose A can receive the parcel at 9.40 and B has staff available from 11. A route taking in A and then other customers might reach B when it opens. If the other destinations are in another area, that solution adds distance or time. The best sequence depends on the other deliveries, outstanding collections and the cost of waiting.
+
+There is another possibility. The courier can call B and ask whether an authorised person can receive the parcel earlier. If the recipient agrees, the courier has a new option. If nobody can receive it, the time window remains unchanged. The call takes time and its outcome needs to be reflected in the handling of the shipment. A proposed route loses its validity if it relies on an agreement that has yet to be made.
+
+## The parcel enters the system
+
+In 2012 NACEX was already describing mobile terminals with online transmission and delivery confirmations by email and SMS. It introduced Smart Delivery in December 2014. The courier could read the barcode using the phone's camera and make proof of delivery available in real time. The company also mentioned recipient profiles with a history and an estimate of delivery probability. It did not explain how that probability was calculated. [NACEX, Smart Delivery, December 2014][L1]
+
+Recording an event answers a precise question. Was the parcel received at the depot, loaded onto the vehicle or delivered to the recipient? The information is useful when someone checks a shipment's status and when the next worker needs to know what happened. Predicting a future delivery requires other data and a subsequent check of the prediction's accuracy.
+
+Scandit describes a later stage of data capture. Franchisees checked the parcels received and drivers scanned them again as they loaded them. The Android app integrated with its technology can read several codes at once and highlight the parcels scheduled for a stop on screen. In the provider's case study, scanning is more than twice as fast as with the previous dedicated devices. [Scandit, NACEX case study][L2]
+
+The provider reports more than five million barcodes scanned a month. Its results section puts app use above 70% of franchisee drivers, around a thousand people. The opening summary refers to franchisees. The difference in denominator makes it important to retain the specific description from each section. One parcel can generate several scans along the way. The codes scanned indicate the scale of data capture and give no count of unique deliveries.
+
+The speed comparison concerns scanning. If identifying the parcels for a stop takes less time, the driver can devote that time to other tasks. Calculating how much shorter the day becomes would require measuring the number of scans, how long each takes and what other activities continue to constrain deliveries. Scandit publishes no sample or protocol in the case study that would make the result reproducible. It also gives no reduction in kilometres attributable to scanning.
+
+## Journey accompanies the courier
+
+Logista announced Journey on 10 May 2022. NACEX had published its presentation a few days earlier. The app guides collection and delivery processes, geocodes addresses and automatically groups visits. The company mentions machine learning and augmented reality among the technologies used. The announcement does not assign each function to a particular model or publish the number of routes using the tool. [Logista, Journey, May 2022][L3] · [NACEX, Journey launch][L10]
+
+The calling function illustrates how a digital proposal combines with the judgement of the person on the street. If B agrees to delivery before 11, the courier can communicate the agreed change. Evaluating the outcome would require checking whether the new time was available to those handling the shipment and whether it was ultimately met. The ability to call is documented. The announcement does not establish that all systems update automatically following the call.
+
+An incorrectly located address can alter a proposed route. So can a delivery that is still unavailable at the depot when the vehicle leaves. In the first case, correcting the location helps the courier find the destination. In the second, the parcel may need another journey. Counting both as planner failures would obscure which part of the process needs attention.
+
+Journey's coverage is a different question from the size of the network. In 2022 NACEX reported more than 2,000 vehicles and 33 platforms. In February 2026 Logista spoke of more than 2,600 vehicles, 35 platforms and more than 300 franchisees. It also cited more than 4,000 NACEX.shop points in Spain and Portugal. These are network figures at different dates. The announcement does not say how many vehicles receive Journey proposals or how many shipments pass through its planning process. [Logista, NACEX network, February 2026][L11]
+
+## How a route is prepared
+
+In August 2023 Paco Ontiveros of NACEX's Digital Transformation team described a route preparation project in an EAE Business School report. The text explains the use of clustering and the vehicle routing problem with time windows, known as VRPTW. Clustering groups customers by location, demand and preferences. Planning takes account of time, distance, traffic, capacity and cost. [EAE Business School, NACEX case, p. 26][L4]
+
+The name VRPTW identifies an optimisation problem. Visits need to be assigned to vehicles and the route ordered around each destination's time window. Conventional methods can seek solutions to this problem. A learned forecast of traffic or demand could feed into the calculation, but its contribution would need to be measured separately. The name of the routing algorithm alone does not establish the existence of a trained model.
+
+The NACEX representative points out that customer dispersion and stop density vary between areas. A rural branch may cover many kilometres between deliveries. In an urban area, streets, access and the availability of stopping space can constrain nearby visits. Adapting the method to each context requires knowing which restrictions matter in practice to drivers.
+
+The EAE text describes a project that was carried out. It gives no figures for coverage or acceptance of proposed routes. Nor does it establish whether the engine described is the one Journey uses. In its 2026 blog, Logista again mentions machine learning and predictive analysis for calculating routes in the NACEX context. Its sustainability report for the year cites route optimisation among the group's AI applications. None of these descriptions publishes a comparable result by route. [Logista, last-mile logistics, 2026][L12] · [Logista, FY26 sustainability report, pp. 140–141][L5]
+
+Separating the contributions would require comparing at least the usual planning method and the optimised proposal on the same set of shipments. If the system uses learned forecasts, a further comparison would keep the optimiser and change only the forecast. This would help establish whether the result improves because visits are assigned better, duration is estimated more accurately or the input information has changed.
 
 {{ include_html("snippets/analisis-de-empresas/logista/primera-entrega-nacex.html", anim_shell="on") }}
 
-## Sorting capacity has a different unit
+## The depot also determines when the parcel leaves
 
-**Company statement.** In October 2025, Logista said Körber had completed the sorter installation at the NACEX hub in Santo Tirso in the Porto area. The machine reads barcodes from five sides and has **32 exits**, with automatic recirculation to resolve sorting issues. Reported capacity was **6,000 items per hour**. The installation establishes physical automation at a specific hub. Rated capacity does not show how many parcels are actually handled per hour and does not measure route-planning performance. [L6]
+In October 2025 Logista reported that Körber had completed the installation of a sorter at NACEX's Santo Tirso platform near Porto. The installation has 32 outlets, automatic recirculation and barcode reading from five sides. The stated capacity is 6,000 shipments per hour. The platform was expanded to 2,150 square metres. [Logista, Santo Tirso, October 2025][L6]
 
-**Our interpretation.** Better scanning, faster sorting and better routing can solve different problems. A scan identifies a parcel for a stop. A sorter sends it to the relevant exit. Clustering and optimisation seek an allocation and an order of visits. To attribute an improvement to that last step, hub capacity, stop density and delivery options such as home delivery or collection points would need to be comparable. The disclosures cover all three interventions, while their technical integration remains unverified. [L2] · [L3] · [L4] · [L6] · [L9]
+{{ include_html("snippets/analisis-de-empresas/logista/unidades.html", anim_shell="on") }}
 
-## What explains the financial results
+A capacity figure expresses how much the installation can process under the conditions considered. Establishing actual utilisation requires records of hourly throughput, downtime and shipments requiring additional handling. A depot able to sort more parcels may help vehicles leave. The effect on first delivery will also depend on when parcels become available and on destination hours.
 
-**Documented fact.** For the year from October 2025 to September 2026, Logista reported **€13,837 million** in revenue and **€1,840 million** in economic sales. Management defines economic sales as ordinary revenue minus procurement, its measure of gross profit. Adjusted EBIT rose **3.3%** to **€391 million**, while operating profit fell **0.4%** to **€317 million**. The report reconciles the measures, with adjustments including restructuring and amortisation of assets from acquisitions. [L7]
+The sorter acts before the driver completes the route. If waiting time at the depot falls, the vehicle may leave with more time to reach shop A before 10. That outcome does not establish that the planner found a better sequence. Equally, a well-ordered route may arrive late if the goods leave the depot later than planned.
 
-**Company statement.** Iberian transport reported **€762 million** in economic sales, up **4.2%**. That figure covers activities beyond express courier services. Logista reported high-single-digit growth in courier economic sales, primarily attributed to higher shipment volumes in Spain. The group also reported that in fiscal 2026 **8%** of NACEX ecommerce shipments went to NACEX.shop points, another change in delivery mode that may affect routes and missed deliveries. These disclosures do not identify the route planner's recurring or integration costs, or any commercial improvement attributable to its routes. [L5] · [L7] · [L9]
+Technical integration between the sorter, mobile capture and the routing engine requires its own evidence. The sources identify the three interventions, but do not describe a common architecture that would attribute their results to one system. For operations management, the distinction helps locate where waiting accumulates and which investment might reduce it.
 
-**Company statement.** First-attempt delivery effectiveness for NACEX’s **premium** services was **94% in FY2026**, compared with **89% in FY2025** and a **93%** target. The report describes daily monitoring of the cutoff for freight availability at depots. Upstream punctuality and the mix of delivery points can affect the service metric. The report gives no cohort of routes using the planning engine or comparison group. [L4] · [L9]
+## What the 94% says
 
-## What comparison could establish the value
+Logista reported first-delivery effectiveness of 94% for NACEX premium services in FY2026, against 89% in FY2025. The target was 93%. For non-premium services, the report sets a target of 87%. The published 94% figure applies to the premium category. The company describes daily monitoring of the deadline for goods to be available at the depot, linked to route arrival times. [Logista, FY26 sustainability report, p. 119][L9]
 
-**Our scenario · next twelve months.** An evaluation could compare similar franchise routes on the same shipment lists and constraints, using the existing planning approach and the version that adds clustering and optimisation. It would record which plans are accepted or changed, minutes and distance per completed delivery, punctuality, failed attempts and courier workload. Comparisons would hold timing, stop density, dispatch location and the mix of home deliveries and collection points constant. A net estimate would include licence, support and planner time. If scanning gets quicker or hub capacity rises while route outcomes barely change, those gains would belong to capture or sorting. [L2] · [L3] · [L4] · [L6] · [L9]
+{{ include_html("snippets/analisis-de-empresas/logista/premium.html", anim_shell="on") }}
 
-## Elsewhere in the series
+The rise from 89 to 94 represents five percentage points. In a hypothetical set of a thousand premium shipments with the same definition, moving from one rate to the other would mean going from 110 to 60 shipments not delivered at the first attempt. The difference would be 50 shipments. The calculation illustrates the scale of the indicator and does not establish that the planner avoided those visits. That would require knowing which shipments used the system and the other conditions affecting each one.
 
-- [Using recorded milestones to coordinate operations](08_aena.md)
-- [How better records change a field decision](16_cellnex.md)
-- [Who provides the service after a request is recorded](13_amadeus.md)
+What happens after a failed first attempt also matters. Some parcels may be delivered to an agreed collection point. Others require a later visit or return to the depot. A first-delivery rate summarises the initial outcome. The cost of the remaining cases depends on how many additional actions are needed and who performs them.
 
-[L1]: https://blog.nacex.es/2014/nacex-agiliza-las-entregas-con-la-app-smart-delivery/ "NACEX, Smart Delivery, 30 December 2014"
+According to Logista, in FY2026 8% of NACEX's e-commerce shipments were delivered to NACEX.shop points. The figure concerns e-commerce. A greater proportion of collection points can bring several parcels together at one stop and change the likelihood of finding the recipient. Comparisons across years need to keep that mix of services and destinations visible. [Logista, FY26 sustainability report, p. 119][L9]
+
+## The economics of a return visit
+
+Consider a hypothetical route with a hundred deliveries to shops. Ten cannot be completed on the first visit. Suppose each case requires a second visit at an average incremental cost of €3, including time and travel. The additional cost would be €30. If better information on opening hours allowed six of those ten deliveries to be completed on the first round, four second visits would remain, costing €12.
+
+The gross difference would be €18 per hundred deliveries under these assumptions. To achieve it, the courier may have spent time making calls or travelled further to meet time windows. If those actions cost an additional €10 in total, the balance would be €8 before the cost of the system. If they cost €22, the balance would be negative by €4. The decision depends on the full route and how often the situation recurs.
+
+The €3 per visit is a simplification. A second visit on the same street may add little time if it coincides with another delivery. An isolated visit in another area may take a significant part of the day. Calculating the actual cost would require observing minutes, kilometres and resources used. If the vehicle had spare capacity, the immediate cost may differ from that of opening an additional route.
+
+Costs are also distributed among participants. A franchise may bear the cost of the driver's time, while the depot and app incur costs elsewhere in the organisation. Assessing Logista's economic result would require knowing which party bears each cost and how it is passed on through contracts or rates. A time saving across the network does not automatically translate into the same amount of group margin.
+
+In the case of A and B, calling B early may save a second visit if there is an agreed alternative. The call may achieve little if the shop keeps its opening time and the rest of the route does not allow waiting. Recording the reasons for changes would help distinguish resolved exceptions from those simply moved to another time.
+
+## From route costs to Logista's accounts
+
+In the financial year from October 2025 to September 2026, Logista reported revenue of €13,837 million and economic sales of €1,840 million. The company defines economic sales as ordinary revenue less procurement costs. Adjusted operating profit was €391 million, up 3.3%, while operating profit was €317 million, down 0.4%. The reconciliation includes restructuring costs and amortisation of assets arising from acquisitions. [Logista, FY26 results, pp. 3 and 6][L7]
+
+Economic sales in Iberian transport reached €762 million, 4.2% more than in the previous year. The segment includes activities beyond express courier services. Logista reported high single-digit growth in economic sales for the courier business and attributed it mainly to more shipments in Spain. Higher volume can spread fixed costs over more shipments while also requiring additional capacity in some areas. The published accounts do not separate the planner's effect. [Logista, FY26 results, pp. 5–8][L7]
+
+The Spanish market provides context for this volume pressure. The CNMC counted 1,335 million parcels in 2025, 10% more than in 2024. Parcel revenues were €7,325 million. These figures cover the whole sector. An operator may grow at a different rate depending on its customers, services and locations. [CNMC, 2025 postal sector report][L8]
+
+The scale of NACEX itself also needs a date. Logista's 2019 annual report recorded 24.94 million NACEX shipments. The figure puts the historical size of the business in context. It measures neither FY2026 shipments nor how many routes use the planner. The scanning provider's five million monthly codes cannot update it either, because one shipment can generate several scans. [Logista, 2019 annual report, p. 21][L13] · [Scandit, NACEX case study][L2]
+
+## A test using comparable routes
+
+To assess coverage, Logista would need to identify the total number of eligible routes, how many receive planner proposals and how many are executed as proposed. An acceptance rate can be calculated over proposals received. Modified and rejected routes should be recorded separately, along with the reasons. If a driver changes the order because a street is closed, that correction forms part of the operational result.
+
+{{ include_html("snippets/analisis-de-empresas/logista/prueba.html", anim_shell="on") }}
+
+A test would compare equivalent days using usual and optimised planning. It would keep the departure depot, availability of goods, schedules, load, destination density and proportion of deliveries to collection points comparable. It would also account for traffic and differences between branches. The central measure could be cost per completed delivery, accompanied by kilometres and minutes, on-time performance, failed attempts and courier workload.
+
+The evaluation would include licences, support and time spent reviewing proposals. If the system reduces kilometres but increases delays, both consequences need to be valued. If the 94% first-delivery rate improves because vehicles leave the depot more punctually, the contribution belongs to the change observed upstream. If routes using optimised planning reduce repeat attempts under equivalent conditions, there would be a firmer basis for attributing part of the benefit to the planner.
+
+The Meliana sign and the hours of A and B remind us that each stop has its own conditions. An app can bring together data and suggest a sequence. The courier needs to resolve changes that arise during the day. The outcome that matters to Logista becomes visible when the parcel arrives, the attempt is recorded and the additional work needed to complete delivery is clear.
+
+## Also in the collection
+
+- [Coordinating operations through their milestones](08_aena.md)
+- [What changes when field work begins with better data](16_cellnex.md)
+- [Who provides the service after a request is registered](13_amadeus.md)
+
+[L1]: https://blog.nacex.es/2014/nacex-agiliza-las-entregas-con-la-app-smart-delivery/ "NACEX, Smart Delivery, December 2014"
 [L2]: https://www.scandit.com/resources/case-studies/nacex/ "Scandit, NACEX case study"
 [L3]: https://www.logista.com/es/home/media/press-releases/20220510.html "Logista, NACEX Journey, 10 May 2022"
 [L4]: https://marketing.eae.es/prensa/EAE%20AI_potencialidades_desafios.pdf#page=26 "Paco Ontiveros of NACEX in EAE Business School, 2023, p. 26"
-[L5]: https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/Informe%20de%20Sostenibilidad%20Logista%202026%20VF%202026-05-11.pdf#page=140 "Logista, FY2026 Sustainability Report, innovation"
+[L5]: https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/Informe%20de%20Sostenibilidad%20Logista%202026%20VF%202026-05-11.pdf#page=140 "Logista, FY2026 sustainability report"
 [L6]: https://www.logista.com/es/home/media/press-releases/20251021.html "Logista, Santo Tirso sorter, 21 October 2025"
-[L7]: https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/results-presentations/es/2026/1.%20Informe%20de%20Resultados%20FY26%20VF.pdf#page=3 "Logista, FY2026 results, 6 November 2026"
-[L8]: https://www.cnmc.es/prensa/informe-anual-postal-20260805 "CNMC, 2025 postal and parcel sector, 5 August 2026"
-[L9]: https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/Informe%20de%20Sostenibilidad%20Logista%202026%20VF%202026-05-11.pdf#page=119 "Logista, FY2026 Sustainability Report, first delivery and NACEX.shop"
+[L7]: https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/results-presentations/es/2026/1.%20Informe%20de%20Resultados%20FY26%20VF.pdf#page=3 "Logista, FY2026 results"
+[L8]: https://www.cnmc.es/prensa/informe-anual-postal-20260805 "CNMC, postal sector 2025"
+[L9]: https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/Informe%20de%20Sostenibilidad%20Logista%202026%20VF%202026-05-11.pdf#page=119 "Logista, first delivery and NACEX.shop"
+[L10]: https://blog.nacex.es/2022/nacex-optimiza-sus-entregas-con-la-aplicacion-journey/ "NACEX, Journey, 5 May 2022"
+[L11]: https://www.logista.com/es/home/media/press-releases/20260206.html "Logista, NACEX network, February 2026"
+[L12]: https://www.logista.com/es/home/blog/20260427-Logistica-de-ultima-milla-para-ecommerce.html "Logista, last-mile logistics, 2026"
+[L13]: https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/annual-reports/es/INFORME_ANUAL_2019.pdf#page=21 "Logista, 2019 annual report"
