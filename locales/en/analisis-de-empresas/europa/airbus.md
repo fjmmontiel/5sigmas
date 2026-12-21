@@ -1,6 +1,6 @@
 ---
 title: Airbus · How it uses AI
-seo_title: Airbus · How it uses AI
+seo_title: "Airbus AI use cases in aircraft maintenance and assembly inspection"
 description: Maintenance · From alert to workshop · Inspection · Recording damage on the final assembly line
 lang: en
 date: '2026-12-03'

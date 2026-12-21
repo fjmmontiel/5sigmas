@@ -4,7 +4,7 @@ seo_title: "Qué es un LLM: cómo funciona un modelo de lenguaje grande"
 description: "Qué es un LLM, cómo tokeniza, aprende y genera texto, qué cambia con el ajuste por instrucciones y cuáles son sus límites técnicos."
 keywords: "LLM, large language model, modelo de lenguaje grande, tokens, preentrenamiento, Transformer, instruction tuning, RLHF"
 date: 2026-04-07
-date_modified: 2026-08-23
+date_modified: 2026-12-21
 ---
 
 # Qué es un LLM y cómo funciona
@@ -104,6 +104,26 @@ El rendimiento no depende solo del número de parámetros. También importan la 
 Los trabajos sobre *scaling laws* mostraron relaciones predecibles entre pérdida, tamaño del modelo, datos y cómputo. Chinchilla añadió un matiz decisivo: para un presupuesto de entrenamiento dado, aumentar parámetros sin aumentar suficientes tokens puede dejar el modelo infraentrenado.[^gpt3][^chinchilla]
 
 Por eso “más grande” no es una explicación suficiente. La comparación útil exige conocer el régimen de entrenamiento y la tarea de evaluación.
+
+Ejecutar el modelo requiere electricidad y refrigeración. La [huella ambiental del centro de datos](/series/datacenters-espacio/04-huella-real-datacenter/) depende de dónde y cuándo se ejecuta la carga. Un [centro de datos en el espacio](/series/datacenters-espacio/03-que-es-datacenter-espacio/) necesita [disipar el calor y transmitir el resultado](/series/datacenters-espacio/02-energia-calor-conectividad/) incluso si obtiene su electricidad del sol.
+
+## TTFT y TPOT en una petición
+
+Para medir latencia, separa [prefill y decode](/series/llm-inference-engineering-economics/01-prefill-vs-decode-ttft-tpot-throughput-latency-budget/). La [caché KV](/series/llm-inference-engineering-economics/02-kv-cache-memory-hierarchy-continuous-batching-pagedattention/) guarda claves y valores de atención anteriores. La [cuantización](/series/llm-inference-engineering-economics/03-quantization-parallelism-memory-quality-tradeoffs/) puede reducir el consumo de memoria y la [decodificación especulativa](/series/llm-inference-engineering-economics/04-speculative-decoding-prefix-caching-latency-optimisations/) puede acortar el tiempo entre tokens.
+
+**TTFT** mide la espera hasta el primer token. **TPOT** mide el tiempo medio entre los tokens siguientes. Si el primer token tarda 400 ms y los 100 siguientes tardan 20 ms cada uno, la respuesta de 101 tokens tarda **2,4 segundos**. Mide ambos intervalos desde el mismo cliente.
+
+| Cambio en la misma petición | Primer token | Último token |
+|---|---:|---:|
+| Referencia | 400 ms | 2,4 s |
+| Bajar TTFT a 200 ms | 200 ms | 2,2 s |
+| Bajar TPOT a 10 ms | 400 ms | 1,4 s |
+
+Prueba otra longitud de salida en la [calculadora de coste y latencia de LLM](/herramientas/coste-latencia-llm/). Para comparar dos despliegues, [mide la misma carga de trabajo](/series/llm-inference-engineering-economics/06-benchmarking-inference-cost-task-throughput-latency-energy-hardware-constraints/) y registra qué proporción de peticiones cumple ambos objetivos.
+
+## Una comprobación antes de comparar proveedores
+
+Supón que 1.000 peticiones cuestan 20 dólares. De ellas, 800 superan el control de calidad y 600 de esas 800 llegan a tiempo. Cada petición cuesta 0,02 dólares, cada respuesta correcta cuesta 0,025 y cada respuesta correcta que llega a tiempo cuesta unos 0,033. Incluye el gasto de los intentos fallidos en los tres cálculos. Compara los precios en la [herramienta de precio y rendimiento](/herramientas/precio-rendimiento-modelos/) antes de ejecutar la prueba.
 
 ## Qué puede hacer bien un LLM
 

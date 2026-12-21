@@ -1,7 +1,7 @@
 ---
 title: "SAP · From suggesting a match to clearing a payment"
 seo_title: "SAP · From suggesting a match to clearing a payment"
-description: "Payment reconciliation and ERP modernization"
+description: "How SAP moves from suggesting an invoice match to clearing a payment, and where ERP modernization fits into that workflow."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
@@ -29,6 +29,8 @@ The October 2026 model describes base capabilities included in the subscription 
 **Vendor and customer statement.** In 2025 SAP presented how Accenture redesigned its treasury and cash application processes. The work combined Signavio process analysis and several automation capabilities. SAP Cash Application suggests matches between an incoming payment and an open item, and a specialist can accept or reject a suggestion. The case reports a 300% increase in the automatic clearing rate. That is a relative change. The source gives neither end of the range, payment volume nor the isolated effect of the model. [SAP, Accenture case with testimony from its process lead](https://www.sap.com/uk/asset/dynamic/2025/11/541ac8fd-2d7f-0010-bca6-c68f7e60039b.html).
 
 **Our interpretation.** The useful comparison starts after standardising invoice data and clearing rules. Across equivalent payments, we would measure the share cleared correctly, errors that need reversal, review hours and cost per payment resolved. If administrative work falls because fewer process variants are in use, attributing the whole outcome to AI would overstate its contribution.
+
+Compare this with [how Oracle records expenses](../sp500/oracle.md). The input there is a receipt, while SAP has to match an incoming payment to an open invoice.
 
 ## Implementation · Understanding the system before changing it
 

@@ -6,6 +6,9 @@ on:
       core:
         type: boolean
         default: true
+      chapter_checks:
+        type: boolean
+        default: true
       native_video_batch:
         type: boolean
         default: true
@@ -96,45 +99,20 @@ jobs:
             done
           done
 
-      - name: Validate video media declarations
+      - name: Verify approved media, signatures, timing and schema
         if: inputs.core
-        run: python scripts/prepare_video_media.py --check
-
-      - name: Verify exact owner-approved Coding C1 MP4 bytes
-        if: inputs.core
-        run: sha256sum -c .github/receipts/coding-c1.sha256
-
-      - name: Verify 60 exact owner-approved batch MP4 hashes
-        if: inputs.core
-        run: sha256sum -c .github/receipts/approved-video-batch-20260928.sha256
-
-      - name: Verify exact owner-approved Fundamentos F1 MP4 bytes
-        if: inputs.core
-        run: sha256sum -c .github/receipts/fundamentos-f1-20261002.sha256
-
-      - name: Verify complete Fundamentos F1 exact release assets
-        if: inputs.core
-        run: python3 scripts/verify_fundamentos_f1_release.py
-
-      - name: Verify exact owner-authorized IA PIB bienestar W1 MP4 bytes
-        if: inputs.core
-        run: sha256sum -c .github/receipts/ia-pib-bienestar-w1-20261002.sha256
-
-      - name: Verify complete IA PIB bienestar W1 exact release assets
-        if: inputs.core
-        run: python3 scripts/verify_ia_pib_bienestar_w1_release.py
-
-      - name: Test fractional video timing parity
-        if: inputs.core
-        run: python3 scripts/test_video_fractional_timing.py
-
-      - name: Validate media binary signatures
-        if: inputs.core
-        run: python scripts/audit_media_magic.py
-
-      - name: Validate video structured-data contract
-        if: inputs.core
-        run: python scripts/test_video_schema_contract.py
+        run: |
+          set -ex
+          python scripts/prepare_video_media.py --check
+          sha256sum -c .github/receipts/coding-c1.sha256
+          sha256sum -c .github/receipts/approved-video-batch-20260928.sha256
+          sha256sum -c .github/receipts/fundamentos-f1-20261002.sha256
+          python3 scripts/verify_fundamentos_f1_release.py
+          sha256sum -c .github/receipts/ia-pib-bienestar-w1-20261002.sha256
+          python3 scripts/verify_ia_pib_bienestar_w1_release.py
+          python3 scripts/test_video_fractional_timing.py
+          python scripts/audit_media_magic.py
+          python scripts/test_video_schema_contract.py
 
       - name: Validate video AI discovery contract
         if: inputs.core
@@ -222,25 +200,15 @@ jobs:
           echo "PASS: protected approved baselines outside F1/W1 are byte-untouched."
 
 
-      - name: Verify exact approved C3 bytes and discovery
+      - name: Verify immutable releases and discovery
         if: inputs.core
-        run: python scripts/verify_evaluation_c3_release.py
-
-      - name: Verify exact approved D2 bytes and unchanged article bodies
-        if: inputs.core
-        run: python scripts/verify_datacenters_d2_release.py
-
-      - name: Verify exact approved A2 bytes and discovery
-        if: inputs.core
-        run: python scripts/verify_agents_a2_release.py
-
-      - name: Verify exact approved Coding C1 media, discovery and release scope
-        if: inputs.core
-        run: python3 scripts/verify_coding_c1_release.py --site-dir site
-
-      - name: Verify approved batch exact media, text preservation and discovery
-        if: inputs.core
-        run: python3 scripts/verify_approved_video_batch_release.py --site-dir site --base-ref "${{ github.event.pull_request.base.sha || github.sha }}"
+        run: |
+          set -ex
+          python scripts/verify_evaluation_c3_release.py
+          python scripts/verify_datacenters_d2_release.py
+          python scripts/verify_agents_a2_release.py
+          python3 scripts/verify_coding_c1_release.py --site-dir site
+          python3 scripts/verify_approved_video_batch_release.py --site-dir site --base-ref "${{ github.event.pull_request.base.sha || github.sha }}"
 
       - name: Audit generated SEO crawl
         if: inputs.core || inputs.tools
@@ -301,126 +269,48 @@ jobs:
         run: node scripts/validate_english_series_video_rollback.mjs
 
       - name: Validate translated Test-Time Compute chapter
-        if: inputs.english
+        if: inputs.english && inputs.chapter_checks
         env:
           S5_REQUIRE_EN_TTC_MEDIA: '0'
         run: node scripts/validate_english_reasoning_ttc.mjs
 
-      - name: Validate English Energy chapter 1
-        if: inputs.english
-        run: node scripts/validate_english_energy_ch1.mjs
+      - name: Check translated series, accessibility and media
+        if: inputs.english && inputs.chapter_checks
+        run: |
+          set -ex
+          node scripts/validate_english_energy_ch1.mjs
+          node scripts/validate_english_energy_ch2.mjs
+          node scripts/validate_english_energy_ch3.mjs
+          node scripts/validate_english_energy_complete.mjs
+          node scripts/validate_english_energy_media.mjs
+          node scripts/validate_english_cave_ch1.mjs
+          node scripts/validate_english_history_ch2.mjs
+          node scripts/validate_english_history_ch3.mjs
+          node scripts/validate_english_caves_ch3_nlp.mjs
+          node scripts/validate_english_caves_ch4_alexnet.mjs
+          node scripts/validate_english_caves_ch4_transformer.mjs
+          node scripts/validate_english_caves_ch4_remaining.mjs
+          node scripts/validate_english_caves_ch5_agents.mjs
+          node scripts/validate_english_caves_ch5_search.mjs
+          node scripts/validate_english_caves_ch5_memory.mjs
+          node scripts/validate_english_caves_complete.mjs
+          node scripts/validate_english_caves_media.mjs
+          node scripts/validate_english_foundations_complete.mjs
+          node scripts/validate_english_multimodality_complete.mjs
+          node scripts/validate_english_multimodality_ch4_metrics.mjs
+          node scripts/validate_english_datacenters_complete.mjs
+          node scripts/validate_english_datacenters_media.mjs
+          node scripts/validate_english_security_complete.mjs
+          node scripts/validate_english_security_media.mjs
+          node scripts/validate_english_agents_media.mjs
 
-      - name: Validate English Energy chapter 2
+      - name: Check English articles and visual hubs
         if: inputs.english
-        run: node scripts/validate_english_energy_ch2.mjs
-
-      - name: Validate English Energy chapter 3
-        if: inputs.english
-        run: node scripts/validate_english_energy_ch3.mjs
-
-      - name: Validate complete English Energy series
-        if: inputs.english
-        run: node scripts/validate_english_energy_complete.mjs
-
-      - name: Validate native English Energy media
-        if: inputs.english
-        run: node scripts/validate_english_energy_media.mjs
-
-      - name: Validate English history chapter 1
-        if: inputs.english
-        run: node scripts/validate_english_cave_ch1.mjs
-
-      - name: Validate English history chapter 2
-        if: inputs.english
-        run: node scripts/validate_english_history_ch2.mjs
-
-      - name: Validate English history chapter 3
-        if: inputs.english
-        run: node scripts/validate_english_history_ch3.mjs
-
-      - name: Validate canonical English Chapter 3 pre-Transformer NLP visual
-        if: inputs.english
-        run: node scripts/validate_english_caves_ch3_nlp.mjs
-
-      - name: Validate canonical English Chapter 4 AlexNet visual
-        if: inputs.english
-        run: node scripts/validate_english_caves_ch4_alexnet.mjs
-
-      - name: Validate canonical English Chapter 4 Transformer reuse visual
-        if: inputs.english
-        run: node scripts/validate_english_caves_ch4_transformer.mjs
-
-      - name: Validate remaining canonical English Chapter 4 visuals
-        if: inputs.english
-        run: node scripts/validate_english_caves_ch4_remaining.mjs
-
-      - name: Validate canonical English Chapter 5 agent-loop visual
-        if: inputs.english
-        run: node scripts/validate_english_caves_ch5_agents.mjs
-
-      - name: Validate canonical English Chapter 5 solution-search visual
-        if: inputs.english
-        run: node scripts/validate_english_caves_ch5_search.mjs
-
-      - name: Validate canonical English Chapter 5 memory visual
-        if: inputs.english
-        run: node scripts/validate_english_caves_ch5_memory.mjs
-
-      - name: Validate complete English Caves to AGI series
-        if: inputs.english
-        run: node scripts/validate_english_caves_complete.mjs
-
-      - name: Validate native English Caves media
-        if: inputs.english
-        run: node scripts/validate_english_caves_media.mjs
-
-      - name: Validate complete English Foundations series
-        if: inputs.english
-        run: node scripts/validate_english_foundations_complete.mjs
-
-      - name: Validate complete English Multimodality series
-        if: inputs.english
-        run: node scripts/validate_english_multimodality_complete.mjs
-
-      - name: Validate canonical English Multimodality Chapter 4 evaluation metrics
-        if: inputs.english
-        run: node scripts/validate_english_multimodality_ch4_metrics.mjs
-
-      - name: Validate complete English Data Centers in Space series
-        if: inputs.english
-        run: node scripts/validate_english_datacenters_complete.mjs
-
-      - name: Validate native English Data Centers media
-        if: inputs.english
-        run: node scripts/validate_english_datacenters_media.mjs
-
-      - name: Validate complete English AI Security series
-        if: inputs.english
-        run: node scripts/validate_english_security_complete.mjs
-
-      - name: Validate native English AI Security media
-        if: inputs.english
-        run: node scripts/validate_english_security_media.mjs
-
-      - name: Validate native English AI Agents media
-        if: inputs.english
-        run: node scripts/validate_english_agents_media.mjs
-
-      - name: Validate complete English Technical Articles
-        if: inputs.english
-        run: node scripts/validate_english_technical_articles.mjs
-
-      - name: Validate canonical English Concepts
-        if: inputs.english
-        run: node scripts/validate_english_concepts.mjs
-
-      - name: Validate English visual hub
-        if: inputs.english
-        run: node scripts/validate_english_visual_hub.mjs
-
-      - name: Validate English video hub
-        if: inputs.english
-        run: node scripts/validate_english_video_hub.mjs
+        run: |
+          set -ex
+          node scripts/validate_english_technical_articles.mjs
+          node scripts/validate_english_visual_hub.mjs
+          node scripts/validate_english_video_hub.mjs
 
       - name: Validate tools against the same built site
         if: inputs.tools
@@ -448,32 +338,17 @@ jobs:
           PY
 
       # Fail early on playback/interaction regressions before the long visual sweep.
-      - name: Validate series covers and follow-player UX
+      - name: Check reader navigation and approved video playback
         if: inputs.core
-        run: node scripts/validate_series_covers_follow_player.mjs
-
-      - name: Validate direct series and article navigation
-        if: inputs.core
-        run: node scripts/validate_direct_reader_navigation.mjs
-
-      - name: Validate desktop reader header isolation
-        if: inputs.core
-        run: node scripts/validate_reader_header_overlap.mjs
-      - name: Verify C3 native desktop and mobile video consumers
-        if: inputs.core
-        run: node scripts/verify_evaluation_c3_browser.mjs
-
-      - name: Verify D2 native desktop and mobile video consumers
-        if: inputs.core
-        run: node scripts/verify_datacenters_d2_browser.mjs
-
-      - name: Verify A2 native desktop and mobile video consumers
-        if: inputs.core
-        run: node scripts/verify_agents_a2_browser.mjs
-
-      - name: Verify native Coding C1 desktop and mobile playback
-        if: inputs.core
-        run: node scripts/verify_coding_c1_browser.mjs
+        run: |
+          set -ex
+          node scripts/validate_series_covers_follow_player.mjs
+          node scripts/validate_direct_reader_navigation.mjs
+          node scripts/validate_reader_header_overlap.mjs
+          node scripts/verify_evaluation_c3_browser.mjs
+          node scripts/verify_datacenters_d2_browser.mjs
+          node scripts/verify_agents_a2_browser.mjs
+          node scripts/verify_coding_c1_browser.mjs
 
       - name: Verify 240 native batch playback cases
         if: inputs.core && inputs.native_video_batch
@@ -488,24 +363,17 @@ jobs:
         run: node scripts/validate_english_home_parity.mjs
 
       - name: Validate canonical ES/EN Concepts
-        if: inputs.core
+        if: inputs.core || inputs.english
         run: node scripts/validate_english_concepts.mjs
 
-      - name: Validate evaluation cycle visual end-to-end
+      - name: Check topic visuals and capture responsive layouts
         if: inputs.core
-        run: node scripts/validate_evaluation_cycle_visual.mjs
-
-      - name: Validate reasoning chain-of-thought visual end-to-end
-        if: inputs.core
-        run: node scripts/validate_reasoning_cot_visual.mjs
-
-      - name: Validate LLM topic visuals end-to-end
-        if: inputs.core
-        run: node scripts/validate_llm_topic_visuals.mjs
-
-      - name: Capture responsive screenshots
-        if: inputs.core
-        run: node scripts/capture_site_screenshots.mjs
+        run: |
+          set -ex
+          node scripts/validate_evaluation_cycle_visual.mjs
+          node scripts/validate_reasoning_cot_visual.mjs
+          node scripts/validate_llm_topic_visuals.mjs
+          node scripts/capture_site_screenshots.mjs
 
       - name: Capture animation density review
         if: inputs.core
@@ -521,153 +389,47 @@ jobs:
         if: inputs.core
         run: node scripts/validate_reader_end_placement.mjs
 
-      - name: Capture and validate every progressive voice microlab
-        if: inputs.core
-        run: node scripts/capture_voice_report_animations.mjs
-
-      - name: Validate Realtime Voice Agents chapter 1 end-to-end
-        if: inputs.core
-        run: node scripts/validate_voice_architecture_ch1.mjs
-
-      - name: Validate Realtime Voice Agents chapter 1 accessibility and intermediate states
-        if: inputs.core
-        run: node scripts/validate_voice_architecture_ch1_accessibility.mjs
-
-      - name: Validate Realtime Voice Agents chapter 2 source contract
-        if: inputs.core
-        run: node scripts/validate_voice_turn_taking_ch2_source.mjs
-
-      - name: Validate Realtime Voice Agents chapter 2 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_voice_turn_taking_ch2_accessibility.mjs
-
-      - name: Validate Realtime Voice Agents chapter 3 source contract
-        if: inputs.core
-        run: node scripts/validate_voice_latency_ch3_source.mjs
-
-      - name: Validate Realtime Voice Agents chapter 3 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_voice_latency_ch3_accessibility.mjs
-
-      - name: Validate Realtime Voice Agents chapter 4 source contract
-        if: inputs.core
-        run: node scripts/validate_voice_tools_state_ch4_source.mjs
-
-      - name: Validate Realtime Voice Agents chapter 4 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_voice_tools_state_ch4_accessibility.mjs
-
-      - name: Validate Realtime Voice Agents chapter 5 source contract
-        if: inputs.core
-        run: node scripts/validate_voice_network_telephony_ch5_source.mjs
-
-      - name: Validate Realtime Voice Agents chapter 5 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_voice_network_telephony_ch5_accessibility.mjs
-
-      - name: Validate Realtime Voice Agents chapter 6 source contract
-        if: inputs.core
-        run: node scripts/validate_voice_evaluation_observability_ch6_source.mjs
-
-      - name: Validate Realtime Voice Agents chapter 6 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_voice_evaluation_observability_ch6_accessibility.mjs
-
-      - name: Validate Coding Agents chapter 1 source contract
-        if: inputs.core
-        run: node scripts/validate_coding_agent_harness_ch1_source.mjs
-
-      - name: Validate Coding Agents chapter 1 locale and reader navigation
-        if: inputs.core
-        run: node scripts/validate_coding_agent_harness_ch1_locale_navigation.mjs
-
-      - name: Validate Coding Agents chapter 1 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_coding_agent_harness_ch1_accessibility.mjs
-
-      - name: Validate Coding Agents chapter 2 source contract
-        if: inputs.core
-        run: node scripts/validate_coding_agent_harness_ch2_source.mjs
-
-      - name: Validate Coding Agents chapter 2 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_coding_agent_harness_ch2_accessibility.mjs
-
-      - name: Validate Coding Agents chapter 3 source contract
-        if: inputs.core
-        run: node scripts/validate_coding_agent_harness_ch3_source.mjs
-
-      - name: Validate Coding Agents chapter 3 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_coding_agent_harness_ch3_accessibility.mjs
-
-      - name: Validate Coding Agents chapter 4 source contract
-        if: inputs.core
-        run: node scripts/validate_coding_agent_harness_ch4_source.mjs
-
-      - name: Validate Context Engineering chapter 1 source contract
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch1_source.mjs
-
-      - name: Validate Context Engineering chapter 1 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch1_accessibility.mjs
-
-      - name: Validate Context Engineering chapter 2 source contract
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch2_source.mjs
-
-      - name: Validate Context Engineering chapter 2 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch2_accessibility.mjs
-
-      - name: Validate Context Engineering chapter 3 source contract
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch3_source.mjs
-
-      - name: Validate Context Engineering chapter 3 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch3_accessibility.mjs
-
-      - name: Validate Context Engineering chapter 4 source contract
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch4_source.mjs
-
-      - name: Validate Context Engineering chapter 4 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch4_accessibility.mjs
-
-      - name: Validate Context Engineering chapter 5 source contract
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch5_source.mjs
-
-      - name: Validate Context Engineering chapter 5 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch5_accessibility.mjs
-
-      - name: Validate Context Engineering chapter 6 source contract
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch6_source.mjs
-
-      - name: Validate Context Engineering chapter 6 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_context_engineering_ch6_accessibility.mjs
-
-      - name: Validate LLM Inference Engineering chapter 1 source contract
-        if: inputs.core
-        run: node scripts/validate_inference_engineering_ch1_source.mjs
-
-      - name: Validate LLM Inference Engineering chapter 1 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_inference_engineering_ch1_accessibility.mjs
-
-      - name: Validate LLM Inference Engineering chapter 2 source contract
-        if: inputs.core
-        run: node scripts/validate_inference_engineering_ch2_source.mjs
-
-      - name: Validate LLM Inference Engineering chapter 2 accessibility and responsive states
-        if: inputs.core
-        run: node scripts/validate_inference_engineering_ch2_accessibility.mjs
+      - name: Check voice, coding, context and inference chapters
+        if: inputs.core && (inputs.chapter_checks || github.event_name == 'workflow_dispatch')
+        run: |
+          set -ex
+          node scripts/capture_voice_report_animations.mjs
+          node scripts/validate_voice_architecture_ch1.mjs
+          node scripts/validate_voice_architecture_ch1_accessibility.mjs
+          node scripts/validate_voice_turn_taking_ch2_source.mjs
+          node scripts/validate_voice_turn_taking_ch2_accessibility.mjs
+          node scripts/validate_voice_latency_ch3_source.mjs
+          node scripts/validate_voice_latency_ch3_accessibility.mjs
+          node scripts/validate_voice_tools_state_ch4_source.mjs
+          node scripts/validate_voice_tools_state_ch4_accessibility.mjs
+          node scripts/validate_voice_network_telephony_ch5_source.mjs
+          node scripts/validate_voice_network_telephony_ch5_accessibility.mjs
+          node scripts/validate_voice_evaluation_observability_ch6_source.mjs
+          node scripts/validate_voice_evaluation_observability_ch6_accessibility.mjs
+          node scripts/validate_coding_agent_harness_ch1_source.mjs
+          node scripts/validate_coding_agent_harness_ch1_locale_navigation.mjs
+          node scripts/validate_coding_agent_harness_ch1_accessibility.mjs
+          node scripts/validate_coding_agent_harness_ch2_source.mjs
+          node scripts/validate_coding_agent_harness_ch2_accessibility.mjs
+          node scripts/validate_coding_agent_harness_ch3_source.mjs
+          node scripts/validate_coding_agent_harness_ch3_accessibility.mjs
+          node scripts/validate_coding_agent_harness_ch4_source.mjs
+          node scripts/validate_context_engineering_ch1_source.mjs
+          node scripts/validate_context_engineering_ch1_accessibility.mjs
+          node scripts/validate_context_engineering_ch2_source.mjs
+          node scripts/validate_context_engineering_ch2_accessibility.mjs
+          node scripts/validate_context_engineering_ch3_source.mjs
+          node scripts/validate_context_engineering_ch3_accessibility.mjs
+          node scripts/validate_context_engineering_ch4_source.mjs
+          node scripts/validate_context_engineering_ch4_accessibility.mjs
+          node scripts/validate_context_engineering_ch5_source.mjs
+          node scripts/validate_context_engineering_ch5_accessibility.mjs
+          node scripts/validate_context_engineering_ch6_source.mjs
+          node scripts/validate_context_engineering_ch6_accessibility.mjs
+          node scripts/validate_inference_engineering_ch1_source.mjs
+          node scripts/validate_inference_engineering_ch1_accessibility.mjs
+          node scripts/validate_inference_engineering_ch2_source.mjs
+          node scripts/validate_inference_engineering_ch2_accessibility.mjs
 
       - name: Validate complete video experience lifecycle
         if: inputs.core

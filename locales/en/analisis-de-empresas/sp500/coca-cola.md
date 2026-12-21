@@ -1,6 +1,6 @@
 ---
 title: The Coca-Cola Company · How it uses AI
-seo_title: The Coca-Cola Company · How it uses AI
+seo_title: "The Coca-Cola Company AI use cases in retail orders and beverage design"
 description: Suggest what a retailer should order · Prepare evidence for beverage design
 lang: en
 date: '2026-12-03'

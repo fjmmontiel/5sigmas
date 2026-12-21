@@ -1,7 +1,7 @@
 ---
 title: Amgen · How it uses AI
-seo_title: Amgen · How it uses AI
-description: Meeting preparation with Copilot · Packaging checks in Breda
+seo_title: "Amgen AI use cases in meeting preparation and packaging checks"
+description: "How Amgen prepares meetings with Copilot and checks packaging in Breda, with separate measures for office work and factory quality."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

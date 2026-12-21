@@ -1,7 +1,7 @@
 ---
 title: "Tesla · De asistir al conductor a operar un viaje"
 seo_title: "Tesla · De asistir al conductor a operar un viaje"
-description: "Conducción supervisada y operación de flotas"
+description: "Qué decisiones toma el conductor con asistencia supervisada y qué requisitos añade operar una flota de vehículos de Tesla."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

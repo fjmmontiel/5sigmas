@@ -1,7 +1,7 @@
 ---
 title: "Novartis · Anticipating what can delay a trial"
 seo_title: "Novartis · Anticipating what can delay a trial"
-description: "Trial planning and alerts"
+description: "How Novartis uses clinical trial data to plan studies, anticipate delays and decide which alerts need investigation."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

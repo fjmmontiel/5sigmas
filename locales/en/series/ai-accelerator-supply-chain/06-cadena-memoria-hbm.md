@@ -1,6 +1,6 @@
 ---
 title: How a GPU’s memory is stacked
-seo_title: How a GPU’s memory is stacked
+seo_title: "How HBM works: stacked GPU memory and bandwidth"
 description: "Learn the difference between capacity and bandwidth and see how HBM stacks next to the compute chip."
 date: '2026-11-24'
 ---

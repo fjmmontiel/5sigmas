@@ -10,6 +10,7 @@ English build also delegates the shared article Open Graph metadata hook here; S
 already runs that hook directly from mkdocs.yml.
 """
 
+from datetime import date
 import importlib.util
 import os
 from pathlib import Path
@@ -45,6 +46,13 @@ def on_config(config, **kwargs):
     _noindex_urls.clear()
     _agent_knowledge.on_config(config, **kwargs)
     return config
+
+
+def on_page_markdown(markdown, page, **kwargs):
+    # MkDocs defaults to the build day, even for unchanged articles.
+    modified = (page.meta or {}).get("date_modified")
+    page.update_date = date.fromisoformat(str(modified)[:10]).isoformat() if modified else ""
+    return markdown
 
 
 def on_page_context(context, page, config, nav, **kwargs):

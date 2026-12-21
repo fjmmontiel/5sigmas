@@ -1,7 +1,7 @@
 ---
 title: The Home Depot · Cómo aplica la IA
 seo_title: The Home Depot · Cómo aplica la IA
-description: Priorizar reposición · Orientar al comprador dentro de la tienda
+description: "Cómo usa The Home Depot la IA para priorizar la reposición de productos y ayudar a los clientes a encontrar lo que buscan en tienda."
 lang: es
 date: '2026-12-03'
 date_modified: '2026-12-03'

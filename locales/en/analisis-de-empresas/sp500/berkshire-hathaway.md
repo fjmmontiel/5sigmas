@@ -1,6 +1,6 @@
 ---
 title: Berkshire Hathaway · How it uses AI
-seo_title: Berkshire Hathaway · How it uses AI
+seo_title: "Berkshire Hathaway AI use cases in insurance support and rail inspections"
 description: Handling policy questions and handing off to staff · Analyzing rail inspections with sensor data
 lang: en
 date: '2026-12-03'

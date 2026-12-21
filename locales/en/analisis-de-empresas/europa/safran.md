@@ -1,6 +1,6 @@
 ---
 title: Safran · How it uses AI
-seo_title: Safran · How it uses AI
+seo_title: "Safran AI use cases in engine and landing gear maintenance"
 description: CFM · From an engine signal to a recommendation · Landing Systems · Plan an equipment intervention
 lang: en
 date: '2026-12-03'

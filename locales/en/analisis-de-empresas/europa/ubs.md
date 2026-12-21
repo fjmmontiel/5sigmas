@@ -1,6 +1,6 @@
 ---
 title: UBS · How it uses AI
-seo_title: UBS · How it uses AI
+seo_title: "UBS AI use cases in research and payment alerts"
 description: Red · From searching documents to verifying a response · Payments · Clearing lower-risk alerts
 lang: en
 date: '2026-12-03'

@@ -1,10 +1,10 @@
 ---
 title: "Cómo funciona el Transformer"
-seo_title: "Cómo funciona el Transformer: atención y arquitectura paso a paso"
+seo_title: "Cómo funciona un Transformer con un ejemplo de atención Q, K y V"
 description: "Explicación técnica del Transformer: embeddings, autoatención, bloques residuales, encoder, decoder, coste y límites de la arquitectura."
 keywords: "Transformer, self-attention, autoatención, arquitectura Transformer, Query Key Value, encoder decoder, LLM"
 date: 2026-04-07
-date_modified: 2026-08-23
+date_modified: 2026-12-21
 ---
 
 # Cómo funciona el Transformer
@@ -18,6 +18,8 @@ La atención es la operación distintiva, pero un Transformer completo también 
 {{ include_html("snippets/temas/transformer-block.html") }}
 
 En un modelo autoregresivo, la última representación se proyecta sobre el vocabulario para producir las probabilidades del siguiente token.
+
+Al generar el siguiente token, el modelo puede reutilizar las claves y los valores de los anteriores. La [caché KV](/series/llm-inference-engineering-economics/02-kv-cache-memory-hierarchy-continuous-batching-pagedattention/) ahorra cálculos y ocupa más memoria a medida que crece el contexto. Compara [cuantizar la caché y los pesos](/series/llm-inference-engineering-economics/03-quantization-parallelism-memory-quality-tradeoffs/) con [reutilizar un prefijo común](/series/llm-inference-engineering-economics/04-speculative-decoding-prefix-caching-latency-optimisations/).
 
 ## 1. Embeddings e información posicional
 

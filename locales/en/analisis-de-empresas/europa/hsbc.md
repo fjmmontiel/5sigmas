@@ -1,7 +1,7 @@
 ---
 title: "HSBC · Which alerts should an analyst review"
 seo_title: "HSBC · Which alerts should an analyst review"
-description: "Alerts and bank investigations"
+description: "How HSBC prioritizes banking alerts and what evidence analysts need when deciding whether to investigate a transaction."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

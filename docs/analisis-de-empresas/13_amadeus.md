@@ -1,6 +1,6 @@
 ---
 title: "Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?"
-description: "Quién suministra y ejecuta la reserva que comienza en un chat."
+description: "Cuando el viaje empieza en un chat, ¿quién confirma la reserva? Sigue el papel de Amadeus desde la búsqueda hasta la emisión."
 lang: es
 seo_title: "Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?"
 ---

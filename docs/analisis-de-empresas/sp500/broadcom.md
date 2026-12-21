@@ -1,7 +1,7 @@
 ---
 title: "Broadcom · Del silicio al coste por tarea"
 seo_title: "Broadcom · Del silicio al coste por tarea"
-description: "Aceleradores e inferencia privada"
+description: "Cómo influyen los aceleradores de Broadcom y la infraestructura de inferencia privada en el coste por tarea completada."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

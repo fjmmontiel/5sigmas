@@ -1,6 +1,6 @@
 ---
 title: AB InBev · How it uses AI
-seo_title: AB InBev · How it uses AI
+seo_title: "AB InBev AI use cases in BEES sales visits and order planning"
 description: What the group sells and what goes through BEES · BEES Force · From taking orders to preparing the visit
 lang: en
 date: '2026-12-03'

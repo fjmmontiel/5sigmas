@@ -1,6 +1,6 @@
 ---
 title: Applied Materials · How it uses AI
-seo_title: Applied Materials · How it uses AI
+seo_title: "Applied Materials AI use cases in factory inspection and AIx diagnostics"
 description: Inspection at the Tampines factory · Installed-base diagnostics with AIx
 lang: en
 date: '2026-12-03'

@@ -1,6 +1,6 @@
 ---
 title: "Amadeus. Who fulfils the booking when travel starts in a chat?"
-description: "Who supplies and fulfils the booking when travel starts in a chat."
+description: "Who confirms a booking that begins in a chat? Follow Amadeus from the search for available travel options to fulfillment."
 lang: en
 seo_title: "Amadeus. Who fulfils the booking when travel starts in a chat?"
 ---

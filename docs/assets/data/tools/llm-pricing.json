@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-21",
   "currency": "USD",
   "unit": "per_1m_tokens",
   "freshness_policy": {
@@ -23,7 +23,7 @@
       "source": {
         "title": "GPT-6.2 Astra · API model pricing",
         "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifa de texto estándar. Por encima de 272.000 tokens de entrada, entrada y caché se cobran al doble y salida a 1,5 veces.",
@@ -45,7 +45,7 @@
       "source": {
         "title": "GPT-6.2 Sol · API model pricing",
         "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifa de texto estándar. Por encima de 272.000 tokens de entrada, entrada y caché se cobran al doble y salida a 1,5 veces.",
@@ -67,7 +67,7 @@
       "source": {
         "title": "Claude Fable 5.2 · API model pricing",
         "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifas estándar de Claude API. Las lecturas de caché cuestan el 2,5 % de la tarifa base de entrada.",
@@ -84,7 +84,7 @@
       "source": {
         "title": "Gemini 4 Neon · API model pricing",
         "url": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifa estándar del nivel de pago de Gemini API. Solo admite caché implícita.",
@@ -101,7 +101,7 @@
       "source": {
         "title": "Gemini 4 Hydrogen · API model pricing",
         "url": "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifa estándar del nivel de pago de Gemini API. Solo admite caché implícita.",
@@ -123,7 +123,7 @@
       "source": {
         "title": "GPT-6.1 Sol Model | OpenAI API",
         "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Modelo actual para trabajo complejo con rendimiento cercano a Astra. Contexto de 1,05M; por encima de 272k tokens de entrada, OpenAI aplica 2× a entrada/caché y 1,5× a salida para toda la solicitud.",
@@ -145,7 +145,7 @@
       "source": {
         "title": "GPT-6.1 Terra Model | OpenAI API",
         "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Modelo para razonamiento visual y uso de ordenador; contexto de 1,05M. Por encima de 272k tokens de entrada se aplican 2× a entrada/caché y 1,5× a salida.",
@@ -167,7 +167,7 @@
       "source": {
         "title": "GPT-6 Astra Model | OpenAI API",
         "url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifa estándar de la generación GPT-6. Por encima de 272k tokens de entrada, OpenAI aplica 2× a entrada y caché y 1,5× a salida para toda la solicitud.",
@@ -184,7 +184,7 @@
       "source": {
         "title": "Claude Sonnet 5.5 | Claude Platform Docs",
         "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Claude Sonnet 5.5: 1M de contexto y hasta 128K de salida. Tarifas estándar 2 USD/MTok de entrada, 0,10 de lectura de caché (reducida el 07-10-2026) y 10 de salida.",
@@ -206,7 +206,7 @@
       "source": {
         "title": "Claude Haiku 5.5 | Claude Platform Docs",
         "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Claude Haiku 5.5: 1M de contexto, hasta 128K de salida. Con prompts de hasta 100k tokens: 0,10/0,01/0,50 USD por MTok de entrada/lectura de caché/salida. Por encima de 100k tokens de entrada: 0,50/0,05/2,50 para toda la solicitud; el ajuste se aplica automáticamente.",
@@ -228,7 +228,7 @@
       "source": {
         "title": "GPT-6 Luna Model | OpenAI API",
         "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Modelo actual de alta eficiencia. La regla de contexto largo >272k se aplica automáticamente.",
@@ -250,7 +250,7 @@
       "source": {
         "title": "GPT-5.6 Sol Model | OpenAI API",
         "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifa estándar tras finalizar la promoción el 30-11-2026. Por encima de 272k tokens de entrada se aplican 2× a entrada y caché y 1,5× a salida.",
@@ -272,7 +272,7 @@
       "source": {
         "title": "GPT-5.6 Terra Model | OpenAI API",
         "url": "https://developers.openai.com/api/docs/models/gpt-5.6-terra",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Baseline GPT-5.6 todavía publicado; contexto largo >272k se aplica automáticamente.",
@@ -294,7 +294,7 @@
       "source": {
         "title": "GPT-5.6 Luna Model | OpenAI API",
         "url": "https://developers.openai.com/api/docs/models/gpt-5.6-luna",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Baseline GPT-5.6 de bajo coste todavía publicado; contexto largo >272k se aplica automáticamente.",
@@ -311,7 +311,7 @@
       "source": {
         "title": "Gemini 4 Carbon pricing | Google AI for Developers",
         "url": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifa estándar del nivel de pago de Gemini API desde el 01-12-2026. Solo admite caché implícita. Los tokens de razonamiento se facturan como salida.",
@@ -333,13 +333,13 @@
         "output_usd_per_million": 20
       },
       "source": {
-        "title": "Gemini 4 Argon pricing | Google AI for Developers",
-        "url": "https://aistudio.google.com/docs/pricing#gemini-4-argon",
-        "verified_on": "2026-12-03"
+        "title": "Gemini 4 Argon migration to Carbon",
+        "url": "https://aistudio.google.com/docs/deprecations#gemini-4-models",
+        "verified_on": "2026-12-21"
       },
       "notes": {
-        "es": "Modelo obsoleto. Tarifa estándar de 4/0,20/20 USD por MTok de entrada/lectura de caché/salida desde el 01-12-2026. A partir del 15-12-2026, Google retira Argon de AI Studio y redirige su API a Gemini 4 Carbon, con la misma tarifa por token. Carbon puede generar más tokens de razonamiento y aumentar el coste y la latencia por solicitud. Solo caché implícita.",
-        "en": "Deprecated model. Standard input/cache-read/output rates are $4/$0.20/$20 per MTok since 2026-12-01. From 2026-12-15, Google removes Argon from AI Studio and routes its API requests to Gemini 4 Carbon at the same per-token rates. Carbon can use more thinking tokens and raise cost and latency per request. Implicit caching only."
+        "es": "Solo para proyectos existentes. Desde el 15-12-2026 Google redirige Argon a Carbon y cobra sus tarifas. Los proyectos nuevos deben seleccionar otro modelo.",
+        "en": "Existing projects only. Google has routed Argon to Carbon at Carbon rates since 2026-12-15. New projects must select another model."
       }
     },
     {
@@ -359,7 +359,7 @@
       "source": {
         "title": "Gemini 3.8 Flash pricing | Google AI for Developers",
         "url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifa introductoria hasta el 31-12-2026; desde el 01-01-2027 Google publica 1,50/0,15/7,50 USD por MTok. El almacenamiento de caché y grounding se facturan aparte.",
@@ -376,16 +376,55 @@
       "source": {
         "title": "Gemini Developer API pricing | Google AI for Developers",
         "url": "https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite",
-        "verified_on": "2026-12-03"
+        "verified_on": "2026-12-21"
       },
       "notes": {
         "es": "Tarifa estándar de Gemini 3.5 Flash-Lite para entrada de texto, imagen, vídeo y audio. El almacenamiento de caché por hora y grounding se facturan aparte.",
         "en": "Gemini 3.5 Flash-Lite standard pricing for text, image, video and audio input. Hourly cache storage and grounding are billed separately."
       }
+    },
+    {
+      "id": "openai-gpt-6-3-astra",
+      "provider": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "input_usd_per_million": 8,
+      "cached_input_usd_per_million": 0.4,
+      "output_usd_per_million": 40,
+      "source": {
+        "title": "GPT-6.3 Astra · API model pricing",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "verified_on": "2026-12-21"
+      },
+      "notes": {
+        "es": "Tarifa de texto estándar. Por encima de 272.000 tokens de entrada, entrada y caché se cobran al doble y salida a 1,5 veces.",
+        "en": "Standard text API rates. Above 272,000 input tokens, input and cache rates double and output is multiplied by 1.5."
+      },
+      "long_context": {
+        "threshold_input_tokens": 272000,
+        "input_multiplier": 2,
+        "output_multiplier": 1.5
+      }
+    },
+    {
+      "id": "google-gemini-helium",
+      "provider": "Google",
+      "model": "Gemini Helium",
+      "input_usd_per_million": 1.5,
+      "cached_input_usd_per_million": 0.075,
+      "output_usd_per_million": 7.5,
+      "source": {
+        "title": "Gemini Helium · API model pricing",
+        "url": "https://aistudio.google.com/docs/pricing#gemini-helium",
+        "verified_on": "2026-12-21"
+      },
+      "notes": {
+        "es": "Tarifa estándar por millón de tokens. No incluye almacenamiento de caché ni herramientas.",
+        "en": "Standard rates per million tokens. Cache storage and tools are excluded."
+      }
     }
   ],
   "release_coverage": {
-    "reviewed_through": "2026-12-03",
+    "reviewed_through": "2026-12-21",
     "included": [
       "GPT-6.2 Astra",
       "GPT-6.2 Sol",
@@ -404,7 +443,9 @@
       "Gemini 4 Carbon",
       "Gemini 4 Argon",
       "Gemini 3.8 Flash",
-      "Gemini 3.5 Flash-Lite"
+      "Gemini 3.5 Flash-Lite",
+      "GPT-6.3 Astra",
+      "Gemini Helium"
     ],
     "removed": [
       {

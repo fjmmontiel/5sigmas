@@ -1,7 +1,7 @@
 ---
 title: Intel · How it uses AI
-seo_title: Intel · How it uses AI
-description: Detect defects during wafer thinning · Prepare failure mode analysis
+seo_title: "Intel AI use cases in wafer defects and failure analysis"
+description: "How Intel detects defects during wafer thinning and prepares a failure mode analysis for chip manufacturing."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

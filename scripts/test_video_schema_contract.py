@@ -359,6 +359,9 @@ def test_company_video_release_urls() -> None:
     source = "analisis-de-empresas/europa/example.md"
     parent = Path(source).parent
     meta = {
+        "description": "Full report",
+        "video_duration": "PT54S",
+        "video_chapters": [{"start": 0, "name": "Invoice matching"}],
         "video": "example-video.mp4",
         "video_poster": "example-video.jpg",
         "video_captions": "example-video.vtt",
@@ -403,6 +406,9 @@ def test_company_video_release_urls() -> None:
                     topic, label = "company-analysis", "Company analysis"
 
                 article = render_article_video("<h1>Example</h1>", page, config)
+                assert "Invoice matching" in entry["description"], locale
+                assert entry["description"] == schema["description"], locale
+                assert watch.index("data-s5-watch-player") < watch.index("s5-video-watch__description"), locale
                 assert source_tag in article and source_tag in watch, locale
                 assert schema["contentUrl"] == expected_url, locale
                 assert (entry["topic"], entry["topic_label"], entry["collection"]) == (topic, label, label)

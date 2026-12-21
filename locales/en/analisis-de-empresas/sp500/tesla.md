@@ -1,7 +1,7 @@
 ---
 title: "Tesla · From assisting a driver to running a trip"
 seo_title: "Tesla · From assisting a driver to running a trip"
-description: "Supervised driving and fleet operations"
+description: "How supervised driving at Tesla divides responsibility with the driver and what changes when the operator manages a fleet."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

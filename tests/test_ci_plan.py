@@ -56,6 +56,12 @@ class NativeVideoBatchTests(unittest.TestCase):
         self.assertEqual(selected_checks(["docs/analisis-de-empresas/index.md"]), [])
 
 
+    def test_manual_and_shared_changes_keep_chapter_coverage(self):
+        for suite in ("full", "reader", "core", "series", "owner", "english", "locale", "tools"):
+            self.assertTrue(needs_video_batch([], suite), suite)
+        self.assertFalse(needs_video_batch(["locales/en/tools/model-price-performance.md"], "auto"))
+        self.assertTrue(needs_video_batch(["locales/en/series/llms/intro.md"], "auto"))
+
     def test_planner_exports_routing_to_actions(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "actions-output"

@@ -4,7 +4,7 @@ seo_title: "How to evaluate AI models: benchmarks, quality and production"
 description: "How to evaluate an AI model and system with benchmarks, reference sets, judges, human review and product metrics without confusing a score with real value."
 keywords: "AI model evaluation, LLM benchmark, evals, human evaluation, LLM as a judge, benchmark contamination, AI quality"
 date: 2026-04-07
-date_modified: 2026-08-24
+date_modified: 2026-12-21
 ---
 
 # Evaluating AI models
@@ -163,6 +163,8 @@ Risks include:
 A judge needs calibration. Compare it against a human-annotated set, measure agreement by segment and review important disagreements. For high-impact decisions, it should not be the sole authority.
 
 {{ include_html("snippets/temas/evaluation-judge-calibration.html") }}
+
+If two evaluators agree on 90 of 100 outputs, inspect the ten disagreements by type of error. A [calibration exercise with human raters](/en/series/evaluating-ai-systems-production/03-llm-as-judge-evaluacion-humana-calibracion-sesgo-varianza-acuerdo/) helps reveal which mistakes an automated judge consistently overlooks.
 
 ## 8. Evaluate the system, not only the answer
 

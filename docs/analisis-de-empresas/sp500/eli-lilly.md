@@ -1,7 +1,7 @@
 ---
 title: "Eli Lilly · De probar un cambio a incorporarlo a la planta"
 seo_title: "Eli Lilly · De probar un cambio a incorporarlo a la planta"
-description: "Simulación, inspección y herramientas internas"
+description: "Cómo prueba Eli Lilly cambios de fabricación mediante simulación y qué controles aplica antes de incorporar una herramienta a la planta."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

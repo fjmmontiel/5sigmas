@@ -1,7 +1,7 @@
 ---
 title: The Walt Disney Company · Cómo aplica la IA
 seo_title: The Walt Disney Company · Cómo aplica la IA
-description: Preparar una propuesta publicitaria · Buscar y descubrir contenido
+description: "Cómo usa Disney la IA para preparar propuestas publicitarias y ayudar al espectador a descubrir contenidos en su catálogo."
 lang: es
 date: '2026-12-03'
 date_modified: '2026-12-03'

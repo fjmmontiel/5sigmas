@@ -1,7 +1,7 @@
 ---
 title: "Shell · Qué decisión puede adelantar una alerta"
 seo_title: "Shell · Qué decisión puede adelantar una alerta"
-description: "Mantenimiento predictivo e interpretación sísmica"
+description: "Cómo usa Shell los datos de equipos para anticipar intervenciones de mantenimiento y los datos sísmicos para interpretar el subsuelo."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

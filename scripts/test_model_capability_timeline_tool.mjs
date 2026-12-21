@@ -7,7 +7,7 @@ const dataset = JSON.parse(fs.readFileSync(new URL('../docs/assets/data/tools/mo
 
 Core.assertDataset(dataset);
 assert.equal(dataset.series.length, 6, 'Expected six distinct benchmark series in v1');
-assert.equal(dataset.updated, '2026-11-08');
+assert.equal(dataset.updated, '2026-12-21');
 
 const gpqa = Core.seriesById(dataset, 'gpqa-diamond');
 const gpqaStats = Core.stats(gpqa);

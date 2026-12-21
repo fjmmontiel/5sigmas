@@ -285,7 +285,15 @@ def _build_entry(
     publication_date = _normalize_date(meta.get("video_date") or meta.get("date"))
     duration_iso = str(meta.get("video_duration") or "").strip()
     duration_seconds = _duration_to_seconds(duration_iso)
+    chapters = _normalize_chapters(meta.get("video_chapters"), duration_seconds)
     captions_file = str(meta.get("video_captions") or "").strip()
+    if src_uri.startswith("analisis-de-empresas/") and chapters:
+        moments = " · ".join(chapter["name"].rstrip(".") for chapter in chapters[:2])
+        description = f"{moments}. Video length {_duration_label(duration_seconds)}."
+        if title.endswith(" · How it uses AI") and meta.get("seo_title"):
+            title = _plain_text(meta["seo_title"])
+    elif duration_seconds and description == _plain_text(meta.get("description") or ""):
+        description = f"Video length {_duration_label(duration_seconds)}. {description}"
     release_url = company_video_url(source_parent, video_file, LOCALE_PREFIX)
 
     return {
@@ -310,7 +318,7 @@ def _build_entry(
         "topic_label": topic_label,
         "collection": _collection_label(src_uri),
         "snippets": _extract_snippets(body, meta),
-        "chapters": _normalize_chapters(meta.get("video_chapters"), duration_seconds),
+        "chapters": chapters,
         "transcript": _load_optional_text(source_dir, str(meta.get("video_transcript") or "")),
         "keywords": _keywords(meta),
     }
@@ -618,23 +626,28 @@ def _render_watch_page(entry: dict[str, Any], related: list[dict[str, Any]], sit
             f'<p>{html_escape(entry["description"])}</p><ul>{context_points}</ul></section>'
         )
     related_cards = "\n".join(_render_related_card(item) for item in related)
+    company = "/analisis-de-empresas/" in entry["source_url"]
+    source_heading = "Read the company analysis" if company else "Continue with the full article"
+    source_detail = ("Explore the business decisions, the evidence behind each example and the limits of the available data."
+                     if company else "The chapter develops the mechanism, primary sources, limitations and connections to the rest of the series.")
     return _yaml_frontmatter(meta) + f"""
 <div class="s5-video-watch" data-s5-video-watch data-video-id="{html_escape(entry['id'], quote=True)}">
   <header class="s5-video-watch__header">
     <div class="s5-video-watch__crumbs"><a href="{site_url}/videos/">All videos</a><span>{html_escape(entry['topic_label'])}</span><span>{html_escape(entry['duration_label'])}</span></div>
-    <h1>{html_escape(entry['title'])}</h1><p>{html_escape(entry['description'])}</p>
+    <h1>{html_escape(entry['title'])}</h1>
   </header>
   <div class="s5-video-watch__player">
     <video controls crossorigin="anonymous" preload="metadata" poster="{entry['thumb_playback_url']}" playsinline data-s5-watch-player><source src="{entry['video_playback_url']}" type="video/mp4">{track}Your browser does not support the video element.</video>
     <p>Links containing <code>?t=</code> open the video at a specific second.</p>
   </div>
+  <p class="s5-video-watch__description">{html_escape(entry['description'])}</p>
   <section class="s5-video-watch__summary" aria-labelledby="video-summary-title">
     <div class="s5-video-watch__section-head"><span class="s5-eyebrow">Video summary</span><h2 id="video-summary-title">The ideas to retain</h2></div>
     <div class="s5-video-watch__snippet-grid">{snippet_cards}</div>
   </section>
   {chapters}
   {transcript}
-  <aside class="s5-video-watch__source"><div><span class="s5-eyebrow">Context and evidence</span><h2>Continue with the full article</h2><p>The chapter develops the mechanism, primary sources, limitations and connections to the rest of the series.</p></div><a class="s5-video-watch__source-link" href="{entry['source_url']}">Read the article →</a></aside>
+  <aside class="s5-video-watch__source"><div><span class="s5-eyebrow">Context and evidence</span><h2>{source_heading}</h2><p>{source_detail}</p></div><a class="s5-video-watch__source-link" href="{entry['source_url']}">Read the article →</a></aside>
   <section class="s5-video-watch__related" aria-labelledby="related-videos-title"><div class="s5-video-watch__section-head"><span class="s5-eyebrow">Next step</span><h2 id="related-videos-title">Related videos</h2></div><div class="s5-video-watch__related-grid">{related_cards}</div></section>
 </div>
 """

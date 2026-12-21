@@ -1,6 +1,6 @@
 ---
 title: IBM · How it uses AI
-seo_title: IBM · How it uses AI
+seo_title: "IBM AI use cases in employee requests and accounting entries"
 description: Handle employee questions and requests · Prepare and approve journal entries
 lang: en
 date: '2026-12-03'

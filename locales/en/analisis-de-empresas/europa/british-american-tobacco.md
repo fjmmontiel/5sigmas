@@ -1,6 +1,6 @@
 ---
 title: British American Tobacco · How it uses AI
-seo_title: British American Tobacco · How it uses AI
+seo_title: "British American Tobacco AI use cases in SAP test scripts"
 description: What affects business results · SAP testing · Preparing the first script
 lang: en
 date: '2026-12-03'

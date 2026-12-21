@@ -1,6 +1,6 @@
 ---
 title: Merck (MRK) · How it uses AI
-seo_title: Merck (MRK) · How it uses AI
+seo_title: "Merck (MRK) AI use cases in regulatory assessments with CAKE"
 description: What Merck sells and where efficiency matters · CAKE · Preparing a regulatory assessment
 lang: en
 date: '2026-12-03'

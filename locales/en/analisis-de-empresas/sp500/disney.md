@@ -1,7 +1,7 @@
 ---
 title: The Walt Disney Company · How it uses AI
-seo_title: The Walt Disney Company · How it uses AI
-description: Prepare an advertising proposal · Search and discover content
+seo_title: "The Walt Disney Company AI use cases in ad proposals and content discovery"
+description: "How Disney uses AI to prepare advertising proposals and help viewers search its catalog and discover new content."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

@@ -1,6 +1,6 @@
 ---
 title: Micron · How it uses AI
-seo_title: Micron · How it uses AI
+seo_title: "Micron AI use cases in image classification and memory engineering"
 description: From classifying images to investigating the process · Preparing memory for a customer platform
 lang: en
 date: '2026-12-03'

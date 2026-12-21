@@ -1,6 +1,6 @@
 ---
 title: Unilever · How it uses AI
-seo_title: Unilever · How it uses AI
+seo_title: "Unilever AI use cases in reusing creative assets for TRESemmé"
 description: Measuring the business after the Ice Cream demerger · TRESemmé Thailand · Reusing the product image
 lang: en
 date: '2026-12-03'

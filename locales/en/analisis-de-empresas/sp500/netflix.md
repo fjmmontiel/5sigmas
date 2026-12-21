@@ -1,6 +1,6 @@
 ---
 title: Netflix · How it uses AI
-seo_title: Netflix · How it uses AI
+seo_title: "Netflix AI use cases in TV recommendations and promotional clips"
 description: Discover what to watch on TV · Find clips suitable for promoting a title
 lang: en
 date: '2026-12-03'

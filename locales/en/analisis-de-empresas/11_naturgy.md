@@ -1,6 +1,6 @@
 ---
 title: "Naturgy and the AI that helps decide where to inspect"
-description: "How UFD uses grid and meter readings to target field inspections."
+description: "How Naturgy’s UFD combines meter readings with network data to prioritize field inspections and assess the results."
 lang: en
 seo_title: "Naturgy and the AI that helps decide where to inspect"
 ---

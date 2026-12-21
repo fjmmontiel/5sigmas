@@ -1,6 +1,6 @@
 ---
 title: Richemont · How it uses AI
-seo_title: Richemont · How it uses AI
+seo_title: "Richemont AI use cases in Cartier visual product search"
 description: The boutique in the group accounts · Cartier · Finding a model from a photo
 lang: en
 date: '2026-12-03'

@@ -1,7 +1,7 @@
 ---
 title: "Amazon · Resolving a purchase and running a workload"
 seo_title: "Amazon · Resolving a purchase and running a workload"
-description: "Shopping with Alexa and AWS infrastructure"
+description: "How Alexa supports shopping decisions and how the infrastructure behind AWS affects the cost of running an AI workload."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

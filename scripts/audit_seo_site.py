@@ -302,6 +302,7 @@ def crawl(reader: SiteReader) -> dict[str, object]:
                         pending.append(target)
 
     incoming: Counter[str] = Counter()
+    linked_from_index: set[str] = set()
     broken_links: list[dict[str, object]] = []
     redirect_links: list[dict[str, object]] = []
     for page in pages.values():
@@ -310,6 +311,8 @@ def crawl(reader: SiteReader) -> dict[str, object]:
             if not target:
                 continue
             incoming[target] += 1
+            if page.classification == "INDEX":
+                linked_from_index.add(target)
             target_page = pages.get(target)
             if target_page is None:
                 broken_links.append({"source": page.url, "target": target, "status": "not_crawled", "classification": "GONE/404"})
@@ -392,12 +395,9 @@ def crawl(reader: SiteReader) -> dict[str, object]:
                 hreflang_errors.append({"url": page.url, "lang": alternate["lang"], "target": target, "reason": "not_reciprocal"})
 
     orphan_pages = [
-        {"url": url, "classification": page.classification, "incoming_indexable": sum(1 for source in pages.values() if source.classification == "INDEX" and any(internal_target(source.url, link["href"]) == url for link in source.links))}
+        {"url": url, "classification": page.classification, "incoming_indexable": 0}
         for url, page in sorted(pages.items())
-        if page.classification == "INDEX" and url != reader.url_for_path("/") and not any(
-            source.classification == "INDEX" and any(internal_target(source.url, link["href"]) == url for link in source.links)
-            for source in pages.values()
-        )
+        if page.classification == "INDEX" and url != reader.url_for_path("/") and url not in linked_from_index
     ]
     stats = {
         "pages_examined": len(pages),

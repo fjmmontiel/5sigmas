@@ -1,6 +1,6 @@
 ---
 title: Walmart · How it uses AI
-seo_title: Walmart · How it uses AI
+seo_title: "Walmart AI use cases in shopping baskets and overnight restocking"
 description: From finding a product to building a basket · Planning overnight replenishment
 lang: en
 date: '2026-12-03'
