@@ -24,6 +24,7 @@ flags plus ``locales/en/media.yml``.
 from __future__ import annotations
 
 import ast
+import gzip
 from functools import lru_cache
 from html import escape
 from pathlib import Path
@@ -409,3 +410,5 @@ def on_post_build(config, **kwargs) -> None:
 
     if changed:
         tree.write(sitemap_path, encoding="utf-8", xml_declaration=True)
+        # Keep the compressed alternate identical after filtering and hreflang.
+        sitemap_path.with_suffix(".xml.gz").write_bytes(gzip.compress(sitemap_path.read_bytes(), mtime=0))
