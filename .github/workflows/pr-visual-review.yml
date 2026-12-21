@@ -131,21 +131,23 @@ jobs:
         if: inputs.core || inputs.tools
         run: python scripts/audit_multilingual_search_foundation.py
 
-      - name: Enforce priority topic hub contract
+      - name: Check priority hubs and series publication
         if: inputs.core
-        run: python scripts/audit_priority_topic_hubs.py
+        run: |
+          set -ex
+          python scripts/audit_priority_topic_hubs.py
+          python scripts/audit_publication_contract.py
 
-      - name: Enforce public-series publication contract
-        if: inputs.core
-        run: python scripts/audit_publication_contract.py
-
-      - name: Capture representative frames from changed public videos
+      - name: Identify company batches and capture changed video frames
+        id: scope
         if: inputs.core
         shell: bash
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
         run: |
           git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          python -m unittest discover -s tests -p test_ci_company.py
+          python scripts/ci_company.py
           git diff --name-only "$BASE_SHA" HEAD > /tmp/pr-changed-files.txt
           mapfile -t changed_videos < <(
             grep -E '^docs/(series|articulos-tecnicos)/.*\.mp4$' /tmp/pr-changed-files.txt || true
@@ -159,20 +161,14 @@ jobs:
       - name: Prepare English locale for combined browser QA
         run: python scripts/prepare_locale.py --locale en
 
-      - name: Audit English locale sources
+      - name: Validate English sources, strict build and rendered pages
         env:
           S5_LOCALE: en
-        run: python scripts/audit_locale.py --locale en
-
-      - name: Build English locale for combined browser QA
-        env:
-          S5_LOCALE: en
-        run: mkdocs build -f mkdocs.en.yml --clean --strict
-
-      - name: Audit rendered English locale
-        env:
-          S5_LOCALE: en
-        run: python scripts/audit_locale.py --locale en --site site/en
+        run: |
+          set -ex
+          python scripts/audit_locale.py --locale en
+          mkdocs build -f mkdocs.en.yml --clean --strict
+          python scripts/audit_locale.py --locale en --site site/en
 
       - name: Validate exact series 07+ video unpublish scope
         if: inputs.core
@@ -252,30 +248,35 @@ jobs:
           cat /tmp/5sigmas-preview.log
           exit 1
 
-      - name: Validate English locale in browser
-        if: inputs.core
-        run: node scripts/validate_english_locale.mjs
+      - name: Check every changed company on mobile and desktop in ES and EN
+        if: steps.scope.outputs.companies != ''
+        env:
+          COMPANIES: ${{ steps.scope.outputs.companies }}
+        run: node scripts/verify_company_batch.mjs
 
-      - name: Validate English SEO and schema parity
+      - name: Check English locale, SEO and schema parity
         if: inputs.core
-        run: node scripts/validate_english_seo.mjs
+        run: |
+          set -ex
+          node scripts/validate_english_locale.mjs
+          node scripts/validate_english_seo.mjs
 
       - name: Validate route-equivalent language switching
-        if: inputs.locale || inputs.tools
+        if: steps.scope.outputs.companies == '' && (inputs.locale || inputs.tools)
         run: node scripts/validate_locale_switching.mjs
 
       - name: Validate English series mirror under series 07+ video rollback
-        if: inputs.english
+        if: inputs.english && steps.scope.outputs.companies == ''
         run: node scripts/validate_english_series_video_rollback.mjs
 
       - name: Validate translated Test-Time Compute chapter
-        if: inputs.english && inputs.chapter_checks
+        if: steps.scope.outputs.companies == '' && (inputs.english && inputs.chapter_checks)
         env:
           S5_REQUIRE_EN_TTC_MEDIA: '0'
         run: node scripts/validate_english_reasoning_ttc.mjs
 
       - name: Check translated series, accessibility and media
-        if: inputs.english && inputs.chapter_checks
+        if: steps.scope.outputs.companies == '' && (inputs.english && inputs.chapter_checks)
         run: |
           set -ex
           node scripts/validate_english_energy_ch1.mjs
@@ -305,7 +306,7 @@ jobs:
           node scripts/validate_english_agents_media.mjs
 
       - name: Check English articles and visual hubs
-        if: inputs.english
+        if: inputs.english && steps.scope.outputs.companies == ''
         run: |
           set -ex
           node scripts/validate_english_technical_articles.mjs
@@ -339,7 +340,7 @@ jobs:
 
       # Fail early on playback/interaction regressions before the long visual sweep.
       - name: Check reader navigation and approved video playback
-        if: inputs.core
+        if: inputs.core && steps.scope.outputs.companies == ''
         run: |
           set -ex
           node scripts/validate_series_covers_follow_player.mjs
@@ -351,23 +352,22 @@ jobs:
           node scripts/verify_coding_c1_browser.mjs
 
       - name: Verify 240 native batch playback cases
-        if: inputs.core && inputs.native_video_batch
+        if: steps.scope.outputs.companies == '' && (inputs.core && inputs.native_video_batch)
         run: node scripts/verify_approved_video_batch_browser.mjs
 
-      - name: Audit browser resource loading
+      - name: Check browser resources and homepage parity
         if: inputs.core
-        run: node scripts/audit_browser_resources.mjs
-
-      - name: Validate English-Spanish homepage parity
-        if: inputs.core
-        run: node scripts/validate_english_home_parity.mjs
+        run: |
+          set -ex
+          node scripts/audit_browser_resources.mjs
+          node scripts/validate_english_home_parity.mjs
 
       - name: Validate canonical ES/EN Concepts
-        if: inputs.core || inputs.english
+        if: steps.scope.outputs.companies == '' && (inputs.core || inputs.english)
         run: node scripts/validate_english_concepts.mjs
 
       - name: Check topic visuals and capture responsive layouts
-        if: inputs.core
+        if: inputs.core && steps.scope.outputs.companies == ''
         run: |
           set -ex
           node scripts/validate_evaluation_cycle_visual.mjs
@@ -382,7 +382,7 @@ jobs:
         run: node scripts/capture_animation_density_review.mjs
 
       - name: Validate Seguridad en IA visuals end-to-end
-        if: inputs.core
+        if: inputs.core && steps.scope.outputs.companies == ''
         run: node scripts/capture_security_visuals.mjs
 
       - name: Validate reader continuation outside animations
@@ -390,7 +390,7 @@ jobs:
         run: node scripts/validate_reader_end_placement.mjs
 
       - name: Check voice, coding, context and inference chapters
-        if: inputs.core && (inputs.chapter_checks || github.event_name == 'workflow_dispatch')
+        if: steps.scope.outputs.companies == '' && (inputs.core && (inputs.chapter_checks || github.event_name == 'workflow_dispatch'))
         run: |
           set -ex
           node scripts/capture_voice_report_animations.mjs
@@ -431,13 +431,12 @@ jobs:
           node scripts/validate_inference_engineering_ch2_source.mjs
           node scripts/validate_inference_engineering_ch2_accessibility.mjs
 
-      - name: Validate complete video experience lifecycle
+      - name: Check video lifecycle and responsive interactions
         if: inputs.core
-        run: node scripts/validate_video_experience_v2.mjs
-
-      - name: Validate responsive interaction polish
-        if: inputs.core
-        run: node scripts/validate_responsive_polish.mjs
+        run: |
+          set -ex
+          node scripts/validate_video_experience_v2.mjs
+          node scripts/validate_responsive_polish.mjs
 
       - name: Upload short-lived series review evidence
         if: always() && inputs.series
