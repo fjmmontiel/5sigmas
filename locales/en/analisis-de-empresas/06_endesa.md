@@ -1,59 +1,134 @@
 ---
 title: 'Endesa and AI: from anomaly to maintenance diagnosis'
-description: How Endesa uses turbine data, plant experience and instrumented networks
-  to support maintenance diagnosis.
+description: "What the Endesa and Comillas studies contribute to maintenance and how to measure their value separately from grid investment."
+date: 2026-12-03
 lang: en
 seo_title: "Endesa and AI: from anomaly to maintenance diagnosis"
+video_date: 2026-12-21
 ---
 
 # Endesa and AI: from anomaly to maintenance diagnosis
 
-**Research cut-off.** 3 December 2026
+_Documentary cut-off · 21 December 2026._
 
-## Thesis
+## A decision between two explanations
 
-**Our interpretation.** Endesa’s most revealing case starts with a temperature discrepancy. A reading outside the expected range can come from a combustion chamber or the thermocouple that measures it. Each diagnosis calls for a different inspection. A model can help locate the anomaly. Its economic value depends on the action it prompts and on how many alerts can be acted upon. Endesa and Comillas document part of that workflow. [Chair activity report, pp. 35–38](https://files.griddo.comillas.edu/memoria-catedra-aplicaciones-de-la-ia-al-mantenimiento-basado-en-datos-2023-2025.pdf#page=37)
+Imagine a maintenance team receiving an alert about a piece of generating equipment. The available information admits two explanations. There may be a problem with the equipment or a reading may no longer represent its condition accurately. The distinction matters to the decision of the person responsible and to the cost of the subsequent work. The scene is illustrative. It does not reconstruct a specific Endesa work order or describe how to intervene at a facility.
 
-**Our interpretation.** Endesa faces two different operational problems. In generation it needs to keep equipment available as its condition changes with use. In distribution it needs to connect demand, manage changing flows and keep electricity available. Grid automation and physical investment can improve the latter through mechanisms the accounts do not attribute to AI. [CNMC Circular 8/2025, arts. 5, 11, 14 and 15](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27018) · [Endesa 9M2026 results](https://www.endesa.com/es/prensa/sala-de-prensa/noticias/informacion-economica/resultado-primeros-nueve-meses-2026)
+For an electricity company, the value of an alert depends on what changes after it arrives. If the team already knew about the problem, the alert may confirm an observation without bringing the decision forward. If it supplies new information, we still need to establish whether the review leads to a different action and whether that action improves availability or reduces costs. A signal that looks convincing on a chart may require time to analyse and yield no relevant finding.
 
-## The technology history predates the model
+Endesa and the Pontifical University of Comillas have documented studies that help examine this gap. A report from the Chair for Applications of AI to Data-Driven Maintenance presents diagnostic cases. A subsequent paper compares the analysis of a pump with its maintenance history. Both sources allow us to study past signals and decisions. The public evidence provides no measure of savings attributable to AI across Endesa’s entire fleet. [Comillas and Endesa, Chair report][chair] · [Bellido-López and others, 2025 paper][paper]
 
-**Company statement.** Endesa dates the installation of more than three million remotely managed meters to 2013 and announced eleven million installed in 2017. Order ITC/3860/2007 set the replacement requirement for supplies with up to 15 kW of contracted power. The company expected to spend €600 million modernising its Spanish meter fleet from 2015 to 2018. Its 2022 digitisation update said that 99.7% of the type 5 fleet with active contracts in that scope had been replaced and that 12.02 million active customers had smart meters. The 2022 denominator is specific and the €600 million figure was an estimate. [Endesa history](https://www.endesa.com/es/sobre-endesa/quienes-somos/nuestra-historia) · [2017 milestone](https://www.endesa.com/es/prensa/sala-de-prensa/noticias/transicion-energetica/redes-inteligentes/endesa-alcanza-once-millones-contadores-inteligentes-instalados) · [Order ITC/3860/2007, first additional provision](https://www.boe.es/buscar/doc.php?id=BOE-A-2007-22458) · [Distribution digitisation, 2022 update](https://www.endesa.com/es/nuestro-compromiso/transicion-energetica/digitalizacion/digitalizacion-distribucion)
+{{ include_html("snippets/analisis-de-empresas/endesa/diagnostico-turbina.html") }}
 
-**Documented fact.** In 2022, e-distribución and its partners presented results of PASTORA, a trial in Málaga building on MONICA. They tested low-voltage boards providing more measurements and combined electrical variables with thermal images to identify potential faults. The consortium documented hardware, remote control and deep learning in the same project. Its release locates the equipment in a real test environment and gives no change in outage duration attributable to the models. [Endesa, PASTORA close-out](https://www.endesa.com/es/prensa/sala-de-prensa/noticias/transicion-energetica/digitalizacion/endesa-avanza-control-red-distribucion-con-inteligencia-artificial) · [University of Seville, 2022 report, pp. 31–32](https://departamento.us.es/ielectrica/wp-content/uploads/2023/05/MEMORIA-CATEDRA-ENDESA-US-2022.pdf#page=31)
+## The platform and the model do different jobs
 
-**Our interpretation.** Remote management left the operator with measurements and equipment it could control at a distance. PASTORA illustrates a further step, combining signals to identify where an inspection might be warranted. Deployment and authority to act on the grid require separate evidence. The pilot material establishes testing and leaves the subsequent operational footprint open.
+The history predates the recent studies. According to the report, Endesa and Comillas began a research programme on AI and data-driven maintenance in 2018. The Chair was formalised in late 2022 and began its activities in January 2023. Its remit includes applied research, training and dissemination around the management of generation assets. Comillas records a second phase of the collaboration between 2026 and 2028, funded by Endesa Generación. The continuing agreement establishes a commitment to research. Results from the future phase require their own evidence. [Chair report, printed pp. 7–11][chair] · [Comillas, CE_AIAM_II register entry][renewal]
 
-## Telling a sensor fault from a chamber fault
+<figure>
+  <img src="/assets/images/endesa/besos.jpg" width="1440" height="810" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Exterior of the Besós V combined-cycle power station">
+  <figcaption><strong>Besós V combined-cycle power station.</strong> The exterior view illustrates the type of facility. The available sources do not locate the equipment studied at this plant.<br><small><a href="https://commons.wikimedia.org/wiki/File:Central_T%C3%A9rmica_de_Ciclo_Combinado_Bes%C3%B3s_V_-_01.jpg">Electro07 · Wikimedia Commons</a> · 2016-05-05 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized and recompressed</small></figcaption>
+</figure>
 
-**Documented fact.** The chair’s activity report covers four gas turbines with 21 thermocouples per machine. The method combines neural networks, principal component analysis and measured temperature comparisons. It uses periods of normal operation in similar conditions to estimate expected behaviour. The location of the discrepancy matters. Several sensors in a chamber moving together point to a different problem from an isolated reading. [Comillas, 2023–2025 activity report, §5.1.1](https://files.griddo.comillas.edu/memoria-catedra-aplicaciones-de-la-ia-al-mantenimiento-basado-en-datos-2023-2025.pdf#page=15)
+The report describes GMDigital as a platform for centralising maintenance data and processes. Endesa says the Chair’s developments are integrated into it and that the platform has been adapted to other regions and technologies within the Enel group. The company lists projects involving report analysis, diagnosis and assessment of equipment condition. The reported integration opens up the possibility of reuse. Measuring its operational reach would require data on active modules, covered assets and frequency of use. [Endesa, Chair projects and results][endesa]
 
-**Authors’ account.** Figure 29 highlights T16 and T17 beside chamber 3 and, separately, T6. The authors attribute the low temperatures to a problem with that chamber’s injector and describe T6 as reading abnormally high. They note that the relationship between thermocouples and chambers depends on the power regime, and the reference is sensitive to the turbine’s latest overhaul. The report describes the system moving from minor indications to a more pronounced signal over two or three weeks as the temperature difference grew. The case makes an observed signal and the associated diagnosis traceable. It leaves the fleet-wide false-alarm rate, lead time against the previous process and hours of generation recovered unquantified. [Comillas, Figure 29 and conclusions, pp. 37–38](https://files.griddo.comillas.edu/memoria-catedra-aplicaciones-de-la-ia-al-mantenimiento-basado-en-datos-2023-2025.pdf#page=37)
+A platform can improve management without incorporating a new model. Bringing previously scattered information together can help two teams share an asset’s history or ensure that a review is recorded. The benefit would be measured in search time, record quality or administrative work. A model’s contribution requires a separate comparison. The question is what additional information it produces and what decisions it allows people to review relative to the existing platform and maintenance programme.
 
-**Our interpretation.** The next test is prospective. Logging the time of each alert, the reviewer’s diagnosis, the work order and the equipment condition would let operators compare unnecessary sensor checks, failures caught in time and inspection cost. A value estimate would account for alerts the previous process would have detected and the work of maintaining a reference when operating conditions change.
+The distinction affects cost attribution. The platform requires maintenance, access and support. Models also require data preparation, validation and performance monitoring. Some of the infrastructure can serve other tasks. Assigning the whole cost of digitalisation to a single model would make its return look lower than the return on the incremental change warrants. Ignoring integration and human review would have the opposite effect.
 
-{{ include_html("snippets/analisis-de-empresas/endesa/diagnostico-turbina.html", anim_shell="on") }}
+## What retrospective research can tell us
 
-## From a signal to maintenance work
+The Chair’s report studies four gas turbines with 21 thermocouples per machine. In figure 29, the authors distinguish indications related to a machine component from an anomalous reading they attribute to a sensor. They describe how the signals evolved over several weeks. The business interest lies in the distinction between the two explanations. An anomalous reading does not automatically mean an asset has failed. [Chair report, §5.1, printed pp. 15 and 35–38][chair]
 
-**Company statement.** Endesa describes GMDigital as a platform for managing maintenance data and workflows centrally. The chair brings together applied research, tools and training. Its corporate project list includes language processing for fault reports, models that inform compressor cleaning and GMTwin for equipment failure analysis. Endesa says the developments are integrated into GMDigital and that the platform has been adapted to Enel technologies and regions. The page leaves open which modules are used routinely at each facility, how often alerts become work orders and who can approve the work. [Endesa, AI and maintenance chair, project list](https://www.endesa.com/es/proyectos/todos-los-proyectos/social/talento/catedra-aplicaciones-ia-mantenimiento-basado-en-datos)
+{{ include_html("snippets/analisis-de-empresas/endesa/estudios.html", anim_shell="on") }}
 
-**Documented fact.** In another study, Comillas and Endesa researchers plot the risk curves for one feedwater pump against historical preventive and corrective work orders. The overlay shows which changes in the curve coincide with maintenance work. A retrospective comparison on one pump leaves prospective warning time and avoided downtime open. [Bellido López et al., 2025, §3.6 and Figures 18–19](https://repositorio.comillas.edu/bitstreams/9a7ff745-5b6c-40e9-914c-fbfa88a7526a/download#page=11)
+The sample identifies the group studied. It does not establish that the results represent all Endesa facilities. Nor does it provide an overall false-alarm rate or a number of generation hours recovered. The timeline describes how indications emerged in the case examined. To establish that the method brought a decision forward, it would have to be compared with the point when the usual process detected the problem and with the information available at the time.
 
-**Documented fact.** A related-party filing sets out the Grid Blue Sky licence between e-distribución and Enel Grids and a meter supply agreement with Gridspertise. The 2026–2030 supply agreement includes three base years and two extensions. Treating software, equipment and applied research separately keeps the effects of communications infrastructure and manufacturers out of the model attribution. [Endesa filing with CNMV, pp. 1 and 31](https://www.cnmv.es/webservices/verdocumento/ver?t=%7B47a68403-e7f3-41ba-b390-9f59e88d9b8e%7D#page=1) · [Meter supply agreement, p. 31](https://www.cnmv.es/webservices/verdocumento/ver?t=%7B47a68403-e7f3-41ba-b390-9f59e88d9b8e%7D#page=31)
+The paper by Bellido-López and others, published in 2025, offers a different comparison. The authors examine a feedwater pump at a combined-cycle plant and overlay risk indicators on its maintenance history. They report two failures identified four to five months earlier than by the conventional method. That lead time comes from reconstructing the case. The paper does not demonstrate that a prospective deployment across the fleet would have prevented two outages. [Bellido-López and others, §3.6, figures 18–19, and conclusions][paper]
 
-**Our interpretation.** Shared software and expertise can help a development travel between Enel plants. That still requires comparable signals, models that hold up across operating regimes and a person with authority to act. The public material leaves the cost of shifting a component to another provider and the degree of model-level dependence unquantified.
+{{ include_html("snippets/analisis-de-empresas/endesa/avisos.html", anim_shell="on") }}
 
-## What else drives the grid economics
+The difference between reconstruction and live use is crucial. When reviewing a complete history, we know the subsequent events. A prospective assessment must preserve what information existed at the time of the alert, when it was reviewed and what decision was recorded. It must also count cases where the method would have generated an alert without a finding and those where a problem occurred without prior warning. Without that record, the lead time of favourable cases can give an incomplete picture.
 
-**Announced target.** The February 2026 plan raised planned 2026–2028 investment to €10.6 billion, including €5.5 billion for distribution. The company stated that investment above the previous cap depended on regulatory authorisation and recognition. The July decree set out the framework and approval process for grid investment plans. Project approval and remuneration are separate from the amount in Endesa’s plan. [Endesa, 2026–2028 plan, 24 February](https://www.endesa.com/es/prensa/sala-de-prensa/noticias/informacion-economica/resultados-2025-plan-estrategico-2026-2028) · [Royal Decree 640/2026](https://www.boe.es/eli/es/rd/2026/07/29/640)
+The authors acknowledge that extending the methodology to other assets requires expertise and adaptation. A reusable analytical structure may reduce some implementation work. Data comparability and review of conclusions still carry a cost. To assess a fleet-wide extension, it would be useful to know the effort required for each addition and what performance is retained after changes in operating conditions.
 
-**Company statement.** In 9M2026 Endesa reported €1.622 billion of gross investment, up 19.4% year on year, and a 42% increase in distribution investment. Regulated businesses, mainly distribution and non-mainland generation, accounted for almost half of EBITDA, up from around 40% a year earlier. Distribution EBITDA was €1.747 billion, up 24.8%. Endesa attributes the rise in distribution gross margin to the remuneration framework effective from January 2026 and settlements for prior years. Those are specific drivers to account for when assessing AI’s contribution. [Endesa 9M2026 results](https://www.endesa.com/es/prensa/sala-de-prensa/noticias/informacion-economica/resultado-primeros-nueve-meses-2026)
+## From signal to work order
 
-## What would strengthen or overturn the thesis
+One signal may open a review without changing the maintenance programme. Another may supply information that changes a decision. To distinguish them, the record should link the alert, the responsible person’s review, the finding and any resulting work order. The documents reviewed describe the involvement of plant staff and specialists in the projects. They publish no single rule identifying who authorises every action arising from a model across the organisation.
 
-**Our scenario, 2027–2028.** Assisted maintenance creates value if a method fitted to one machine can be extended at a proportionate cost, preserves accuracy after an operating change and brings forward action that avoids downtime. Rebuilding the model for every asset or a false-alarm burden larger than the time and failures avoided would undermine that case. The test needs the previous process, hours of exposure, operating cost and follow-up after the intervention.
+Authority matters because an analytical recommendation and an approved order are different things. The responsible person may have information that does not appear in the signal. If a review concludes that the alert adds nothing to the planned work, that outcome should be retained. If the programme changes, the record should distinguish the reason for the change and its subsequent effect.
 
-**Our scenario, 2027–2028.** Instrumentation and network capacity can expand independently of a measurable contribution from models. More connections, remote operations and asset replacements would be compatible with published AI cases that still lack coverage figures or comparable results. A reason to revisit this interpretation would be an evaluation isolating the model’s contribution from remote control, asset mix and weather.
+Imagine forty alerts reviewed over a period. Ten produce a confirmed finding and six of those findings were already covered by the ordinary programme. The proportion of alerts with a finding would be 25%. The four additional findings would represent 10% of reviewed alerts. Neither percentage directly measures failures prevented. That would require establishing what would have happened without the changed decision.
 
-**Provisional conclusion.** The injector case shows where to look for value: the time between detecting an anomaly and choosing the right action. How much of that value holds across repeated operation of a whole fleet remains open.
+The same logic applies to omissions. If only issued alerts are reviewed, we do not know what share of relevant events was detected. An assessment also needs to identify confirmed events that generated no alert. If several alerts refer to the same case, notifications and events must be counted separately. Otherwise, a tool that repeats signals may appear to cover more than it does.
+
+Lead time also requires a reference. The interval between an alert and an order does not equal the time gained over the usual process. Estimating that gain requires comparable records of when the team would have learnt of the problem through the ordinary route. If that reference cannot be reconstructed reliably, it is preferable to report the observed interval and leave the question of improvement open.
+
+## What an additional decision could be worth
+
+The 2025 paper includes an economic estimate. It uses €180 for a typical preventive action. For corrective actions it presents scenarios of €2,400 and €10,200, with no production loss in those two cases because of available redundancy. The annual projection of corrective costs is between €57,600 and €244,800 under the frequency assumptions used. The text also considers scenarios with production losses and potential savings above €500,000. These are conditional estimates. They do not represent savings recorded by Endesa. [Bellido-López and others, §3.8, table 5 and §4][paper]
+
+The range shows how much the calculation changes when intervention costs change. It also reminds us that preventing an incident does not always prevent a production loss. The availability of other assets and commercial conditions influence the economic consequence. Applying the calculation to another facility would require knowing event frequency, costs actually incurred and the share of the loss that an additional decision could prevent.
+
+An illustrative calculation identifies the decisive variables. Suppose a group of assets is observed for a year. The system generates forty alerts, each requiring half an hour of review at €50 an hour. Initial review costs €1,000. Six additional checks cost €300 each, totalling €1,800. The platform, integration and support add €5,000 allocated to the period. Incremental cost comes to €7,800.
+
+If two additional decisions each prevent a defensible cost of €5,000, the assumed benefit totals €10,000 and the balance is €2,200. If only one changes the outcome, the balance falls to −€2,800. The example uses hypothetical figures and does not estimate Endesa’s return. The threshold depends on the cost of each event being genuinely avoidable and on the additional reviews not replacing work already planned.
+
+{{ include_html("snippets/analisis-de-empresas/endesa/coste.html", anim_shell="on") }}
+
+The balance can also change if some alerts require more review time. An extra hour for every ten alerts would add €200 to costs at the assumed hourly rate. Better available information could reduce that workload, but this would need to be observed. If the programme requires updated baselines and training for new users, those costs should appear in the assessment. The economic comparison is most useful when it explains which assumption turns a positive balance negative.
+
+## The grid has a separate investment history
+
+Electricity distribution provides a second context for digitalisation. Endesa dates the installation of more than three million remotely managed meters to 2013 and reported eleven million installed in 2017. Spanish rules had established a replacement programme for supplies with contracted power of up to 15 kW. In its 2022 review, the company put replacement of the type 5 fleet with active contracts in the stated scope at 99.7%, with 12.02 million active customers using smart meters. The percentage refers to that specific group. It does not measure AI model coverage. [Endesa, history][history] · [2017 milestone][meters] · [Digitalisation review][digital] · [Order ITC/3860/2007][order]
+
+In 2022, e-distribución presented the results of PASTORA in Málaga. The consortium tested solutions combining new measurement equipment, communications and AI analysis. The initiative built on the MONICA project. Endesa’s announcement describes tests and reliability objectives. It publishes no reduction in interruptions attributable to the model relative to the same infrastructure without that analysis. Grid modernisation has effects that can arise from instrumentation and remote management capability.
+
+A comparison of service quality must therefore separate physical and digital changes. A reduction in losses or interruptions may coincide with renewals, changes in demand or different weather conditions. Studying an AI contribution would require comparing similar areas or periods, with the same level of instrumentation and measurement criteria. Interruption duration and frequency have their own denominators, distinct from the accuracy of a classifier. [Endesa, PASTORA, 5 April 2022][pastora]
+
+The related-party disclosures provide another piece of economic context. In May 2025 Endesa reported a modification to the Grid Blue Sky licence between e-distribución and Enel Grids, and a meter supply agreement with Gridspertise. The latter has a base amount of €37.96 million and a maximum of €70.4 million including options and tolerance. The base period is three years from January 2026, with two possible annual extensions. These are equipment procurement terms. They do not quantify expenditure on the Chair’s models. [Endesa, related-party transactions filed with the CNMV, sections I and IV][related]
+
+## What the accounts explain
+
+In February 2026 Endesa presented an investment plan of €10.6 billion for 2026–2028. Of that, €5.5 billion was earmarked for distribution. The company made spending above the previous cap conditional on regulatory authorisation and recognition of the investment. Royal Decree 640/2026 regulates grid investment plans and their approval process. CNMC Circular 8/2025 establishes the methodology for distribution remuneration. The planned amount, actual investment and recognised remuneration are different measures. [Endesa, 2026–2028 plan][plan] · [Royal Decree 640/2026][rd] · [Circular 8/2025][circular]
+
+{{ include_html("snippets/analisis-de-empresas/endesa/red.html", anim_shell="on") }}
+
+In the first nine months of 2026, Endesa reported gross investment of €1,622 million, up 19.4% year on year. Networks received around €900 million, up 42%. The distribution business recorded EBITDA of €1,747 million, up 24.8%, and gross margin of €2,196 million, up 20.2%. The company attributed margin growth to the new regulatory framework in force since January and adjustments relating to previous years. [Endesa, 9M26 results][results]
+
+Energy distributed rose from 109 to 114 TWh and network losses fell from 9.5% to 9%. These are distribution business indicators. The announcement does not assign those changes to an AI model. Group EBITDA reached €4,577 million, up 8.4%. Regulated businesses contributed around half, against approximately 40% a year earlier. The movement reflects different activities and regulatory effects. It provides no estimate of the return on maintenance research.
+
+For the financial reader, the distinction prevents the returns on physical investment or changes in remuneration being attributed to software. A maintenance improvement could reduce a cost or an outage. Its effect on results depends on the activity, commercial conditions and, where applicable, the regulatory framework. The analysis needs to identify the economic flow that changes and avoid counting the same improvement twice.
+
+## A test that could disprove the hypothesis
+
+A useful assessment would begin by defining a fleet and a period. It would compare the current programme with that same programme accompanied by the model’s signals. Assets and observation conditions should be comparable. The review would retain human responsibilities and existing safety criteria. The aim would be to observe useful additional decisions and their consequences, while preserving the operator’s obligations.
+
+The record would include exposure hours, reviewed alerts, confirmed findings, omissions, review time and changed orders. Lead time would be measured against usual detection where a reliable reference exists. Hours of unplanned unavailability and costs actually incurred would also be observed. An assessment should state the number of assets and events so readers can judge the uncertainty of the rates.
+
+The comparison would need to separate the effects of new measurements, staffing changes and management improvements. If these changes arrive alongside the model, a before-and-after comparison cannot identify how much each contributed. Where feasible, the improved programme without the model would provide an additional reference. Results should be checked in periods subsequent to those used to tune the analysis.
+
+The economic hypothesis would weaken if additional reviews consumed more resources than they saved or if the relevant decisions were already being made in time by the usual method. It would gain support if the model produced additional timely, verifiable findings sufficient to cover integration, support and human work. A small sample could leave the conclusion open even with favourable results.
+
+Endesa’s documentation establishes a history of research, a management platform and retrospective cases with specific findings. It also makes investment and remuneration in the network business visible. The link between alerts, decisions and costs for a defined fleet remains to be measured. That is the evidence needed to move from the promise of better-informed maintenance to an attributable economic estimate.
+
+## Also in the collection
+
+- [When an alert warrants an inspection](11_naturgy.md)
+- [How to compare a model’s warning with a simple rule](21_acciona.md)
+- [What an alert adds to an established maintenance programme](29_enagas.md)
+
+[chair]: https://files.griddo.comillas.edu/memoria-catedra-aplicaciones-de-la-ia-al-mantenimiento-basado-en-datos-2023-2025.pdf#page=37
+[paper]: https://repositorio.comillas.edu/bitstreams/9a7ff745-5b6c-40e9-914c-fbfa88a7526a/download#page=11
+[renewal]: https://intranet.iit.comillas.edu/apps/memoria_visualizacion/visualiza_memoria.php.en?id=0&lan=es&mp=1
+[endesa]: https://www.endesa.com/es/proyectos/todos-los-proyectos/social/talento/catedra-aplicaciones-ia-mantenimiento-basado-en-datos
+[history]: https://www.endesa.com/es/sobre-endesa/quienes-somos/nuestra-historia
+[meters]: https://www.endesa.com/es/prensa/sala-de-prensa/noticias/transicion-energetica/redes-inteligentes/endesa-alcanza-once-millones-contadores-inteligentes-instalados
+[digital]: https://www.endesa.com/es/nuestro-compromiso/transicion-energetica/digitalizacion/digitalizacion-distribucion
+[order]: https://www.boe.es/buscar/doc.php?id=BOE-A-2007-22458
+[pastora]: https://www.endesa.com/es/prensa/sala-de-prensa/noticias/transicion-energetica/digitalizacion/endesa-avanza-control-red-distribucion-con-inteligencia-artificial
+[related]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7B47a68403-e7f3-41ba-b390-9f59e88d9b8e%7D#page=1
+[plan]: https://www.endesa.com/es/prensa/sala-de-prensa/noticias/informacion-economica/resultados-2025-plan-estrategico-2026-2028
+[rd]: https://www.boe.es/eli/es/rd/2026/07/29/640
+[circular]: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27018
+[results]: https://www.endesa.com/es/prensa/sala-de-prensa/noticias/informacion-economica/resultado-primeros-nueve-meses-2026

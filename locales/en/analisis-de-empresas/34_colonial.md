@@ -1,13 +1,13 @@
 ---
-title: "Colonial SFL: measuring ventilation savings"
+title: "Colonial SFL · Measuring savings from fan motor upgrades"
 description: "Motor replacement, controls and evidence of savings in two office buildings."
 date: 2026-12-03
 lang: en
-seo_title: "Colonial SFL: measuring ventilation savings"
+seo_title: "Colonial SFL · Measuring savings from fan motor upgrades"
 video_date: 2026-12-21
 ---
 
-# Colonial SFL: measuring ventilation savings
+# Colonial SFL · Measuring savings from fan motor upgrades
 
 **34 · IBEX 35 and artificial intelligence · Evidence cut-off 21 December 2026**
 

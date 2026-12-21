@@ -4162,3 +4162,289 @@ analisis-de-empresas/35_solaria.md:
   - name: "The net difference"
     start: 54
     end: 72
+
+analisis-de-empresas/05_caixabank.md:
+  video: 05_caixabank-video.mp4
+  video_poster: 05_caixabank-video.jpg
+  video_title: 'CaixaBank: from connected branches to assisted contracting'
+  video_summary: How CaixaBank brings AI into product selection and contracting, and what its workflows and data can establish.
+  video_duration: PT1M12S
+  video_captions: 05_caixabank-video-visual-text.vtt
+  video_transcript: 05_caixabank-video-transcript.html
+  video_chapters:
+  - name: "CaixaBank · Choosing a card"
+    start: 0
+    end: 18
+  - name: "A question in the app"
+    start: 18
+    end: 36
+  - name: "Who completes the process"
+    start: 36
+    end: 54
+  - name: "The missing evidence"
+    start: 54
+    end: 72
+
+analisis-de-empresas/06_endesa.md:
+  video: 06_endesa-video.mp4
+  video_poster: 06_endesa-video.jpg
+  video_title: 'Endesa and AI: from anomaly to maintenance diagnosis'
+  video_summary: "What the Endesa and Comillas studies contribute to maintenance and how to measure their value separately from grid investment."
+  video_duration: PT1M12S
+  video_captions: 06_endesa-video-visual-text.vtt
+  video_transcript: 06_endesa-video-transcript.html
+  video_chapters:
+  - name: "Endesa · An unusual reading"
+    start: 0
+    end: 18
+  - name: "Another study, one pump"
+    start: 18
+    end: 36
+  - name: "A cost estimate"
+    start: 36
+    end: 54
+  - name: "What remains to be tested"
+    start: 54
+    end: 72
+
+analisis-de-empresas/07_arcelormittal.md:
+  video: 07_arcelormittal-video.mp4
+  video_poster: 07_arcelormittal-video.jpg
+  video_title: 'ArcelorMittal: measuring steel in time for plant decisions'
+  video_summary: Billet traceability and geometry in Gijón, and the economics of extending industrial optimisation.
+  video_duration: PT1M12S
+  video_captions: 07_arcelormittal-video-visual-text.vtt
+  video_transcript: 07_arcelormittal-video-transcript.html
+  video_chapters:
+  - name: "ArcelorMittal · The shape"
+    start: 0
+    end: 18
+  - name: "Which billet is it?"
+    start: 18
+    end: 36
+  - name: "Two different errors"
+    start: 36
+    end: 54
+  - name: "What to compare"
+    start: 54
+    end: 72
+
+analisis-de-empresas/08_aena.md:
+  video: 08_aena-video.mp4
+  video_poster: 08_aena-video.jpg
+  video_title: 'Aena: observing the turnaround to make earlier decisions'
+  video_summary: "What video analytics can contribute to turnaround coordination and how to measure its economic value for Aena."
+  video_duration: PT1M12S
+  video_captions: 08_aena-video-visual-text.vtt
+  video_transcript: 08_aena-video-transcript.html
+  video_chapters:
+  - name: "Aena · During turnaround"
+    start: 0
+    end: 18
+  - name: "Three airports"
+    start: 18
+    end: 36
+  - name: "The Indra contract"
+    start: 36
+    end: 54
+  - name: "Which minutes count"
+    start: 54
+    end: 72
+
+analisis-de-empresas/09_ferrovial.md:
+  video: 09_ferrovial-video.mp4
+  video_poster: 09_ferrovial-video.jpg
+  video_title: "Ferrovial N.V. and the AI that adjusts a toll"
+  video_summary: "How Cintra adds a temporary toll adjustment to dynamic pricing and what can be attributed to the models."
+  video_duration: PT1M12S
+  video_captions: 09_ferrovial-video-visual-text.vtt
+  video_transcript: 09_ferrovial-video-transcript.html
+  video_chapters:
+  - name: "Ferrovial · Choosing a lane"
+    start: 0
+    end: 18
+  - name: "A temporary adjustment"
+    start: 18
+    end: 36
+  - name: "What LBJ measures"
+    start: 36
+    end: 54
+  - name: "Isolating the effect"
+    start: 54
+    end: 72
+
+analisis-de-empresas/10_repsol.md:
+  video: 10_repsol-video.mp4
+  video_poster: 10_repsol-video.jpg
+  video_title: 'Repsol and AI: from demand forecasting to an order decision'
+  video_summary: How Repsol applies forecasting and optimisation to shop orders, and what the evidence says about human intervention and economic impact.
+  video_duration: PT1M12S
+  video_captions: 10_repsol-video-visual-text.vtt
+  video_transcript: 10_repsol-video-transcript.html
+  video_chapters:
+  - name: "Repsol · The shop order"
+    start: 0
+    end: 18
+  - name: "What 85% means"
+    start: 18
+    end: 36
+  - name: "After the order"
+    start: 36
+    end: 54
+  - name: "The value of half an hour"
+    start: 54
+    end: 72
+
+analisis-de-empresas/11_naturgy.md:
+  video: 11_naturgy-video.mp4
+  video_poster: 11_naturgy-video.jpg
+  video_title: "Naturgy and the AI that guides inspections"
+  video_summary: "How UFD uses network measurements to guide inspections and what evidence can establish their economic impact."
+  video_duration: PT1M12S
+  video_captions: 11_naturgy-video-visual-text.vtt
+  video_transcript: 11_naturgy-video-transcript.html
+  video_chapters:
+  - name: "Naturgy · A site visit"
+    start: 0
+    end: 18
+  - name: "What UFD counts"
+    start: 18
+    end: 36
+  - name: "Another network task"
+    start: 36
+    end: 54
+  - name: "The value of prioritising"
+    start: 54
+    end: 72
+
+analisis-de-empresas/13_amadeus.md:
+  video: 13_amadeus-video.mp4
+  video_poster: 13_amadeus-video.jpg
+  video_title: "Amadeus. Who executes the booking when the trip starts in a chat?"
+  video_summary: "A booking and a flight change reveal which Amadeus systems participate and which revenues can be attributed to each layer."
+  video_duration: PT1M12S
+  video_captions: 13_amadeus-video-visual-text.vtt
+  video_transcript: 13_amadeus-video-transcript.html
+  video_chapters:
+  - name: "Amadeus · Changing a trip"
+    start: 0
+    end: 18
+  - name: "The SkyLink case"
+    start: 18
+    end: 36
+  - name: "Two business units"
+    start: 36
+    end: 54
+  - name: "Who captures the value"
+    start: 54
+    end: 72
+
+analisis-de-empresas/15_telefonica.md:
+  video: 15_telefonica-video.mp4
+  video_poster: 15_telefonica-video.jpg
+  video_title: "Telefónica: faster network design leaves the activation date open"
+  video_summary: "Fractal speeds up network project preparation at Vivo. What its figures measure and how to test the effect on cost and activation."
+  video_duration: PT1M12S
+  video_captions: 15_telefonica-video-visual-text.vtt
+  video_transcript: 15_telefonica-video-transcript.html
+  video_chapters:
+  - name: "Telefónica · A new connection"
+    start: 0
+    end: 18
+  - name: "The design clock"
+    start: 18
+    end: 36
+  - name: "Autonomy by task"
+    start: 36
+    end: 54
+  - name: "The customer test"
+    start: 54
+    end: 72
+
+analisis-de-empresas/16_cellnex.md:
+  video: 16_cellnex-video.mp4
+  video_poster: 16_cellnex-video.jpg
+  video_title: "Cellnex. When can another antenna fit on the same tower?"
+  video_summary: "How digital twins inform an engineering decision and what would need to be measured to attribute a saving to AI."
+  video_duration: PT1M12S
+  video_captions: 16_cellnex-video-visual-text.vtt
+  video_transcript: 16_cellnex-video-transcript.html
+  video_chapters:
+  - name: "Cellnex · One more antenna"
+    start: 0
+    end: 18
+  - name: "Coverage in Spain"
+    start: 18
+    end: 36
+  - name: "Before approval"
+    start: 36
+    end: 54
+  - name: "The cost of checking"
+    start: 54
+    end: 72
+
+analisis-de-empresas/18_bankinter.md:
+  video: 18_bankinter-video.mp4
+  video_poster: 18_bankinter-video.jpg
+  video_title: "Bankinter and the AI that prioritises business banking tasks"
+  video_summary: "What Bankinter's business banking agents demonstrate and how to measure their value for a pending signature."
+  video_duration: PT1M12S
+  video_captions: 18_bankinter-video-visual-text.vtt
+  video_transcript: 18_bankinter-video-transcript.html
+  video_chapters:
+  - name: "Bankinter · A pending signature"
+    start: 0
+    end: 18
+  - name: "Who uses the feature"
+    start: 18
+    end: 36
+  - name: "What the bank counts"
+    start: 36
+    end: 54
+  - name: "The cost test"
+    start: 54
+    end: 72
+
+analisis-de-empresas/20_indra.md:
+  video: 20_indra-video.mp4
+  video_poster: 20_indra-video.jpg
+  video_title: "Indra. How does a vehicle get from the road to the bill?"
+  video_summary: "Tolling on I-485 follows a passage from detection to charge and shows which part of the outcome can be attributed to Indra."
+  video_duration: PT1M12S
+  video_captions: 20_indra-video-visual-text.vtt
+  video_transcript: 20_indra-video-transcript.html
+  video_chapters:
+  - name: "Indra · A toll crossing"
+    start: 0
+    end: 18
+  - name: "North Carolina · Opening"
+    start: 18
+    end: 36
+  - name: "What trips measure"
+    start: 36
+    end: 54
+  - name: "An accuracy test"
+    start: 54
+    end: 72
+
+analisis-de-empresas/21_acciona.md:
+  video: 21_acciona-video.mp4
+  video_poster: 21_acciona-video.jpg
+  video_title: "ACCIONA · What can a desalination plant do with two hours’ warning?"
+  video_summary: "What the lead time ACCIONA reports for algal bloom warnings means and how to assess the pilot’s economic outcome."
+  video_duration: PT1M12S
+  video_captions: 21_acciona-video-visual-text.vtt
+  video_transcript: 21_acciona-video-transcript.html
+  video_chapters:
+  - name: "ACCIONA · Water in Tampa Bay"
+    start: 0
+    end: 18
+  - name: "Two hours of lead time"
+    start: 18
+    end: 36
+  - name: "What to record"
+    start: 36
+    end: 54
+  - name: "The value of acting sooner"
+    start: 54
+    end: 72

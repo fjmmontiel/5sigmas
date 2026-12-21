@@ -1,49 +1,150 @@
 ---
-title: "Bankinter: de buscar una operación a saber cuál atender"
-description: "Cómo Bankinter prioriza avisos para empresas y qué se sabe del uso actual y de los resultados."
+title: "Bankinter y la IA que prioriza las gestiones de empresa"
+description: "Qué demuestra la función de agentes para empresas de Bankinter y cómo medir su valor en una firma pendiente."
+date: 2026-12-03
 lang: es
-seo_title: "Bankinter: de buscar una operación a saber cuál atender"
+seo_title: "Bankinter y la IA que prioriza las gestiones de empresa"
+video_date: 2026-12-21
+video: 18_bankinter-video.mp4
+video_poster: 18_bankinter-video.jpg
+video_title: "Bankinter y la IA que prioriza las gestiones de empresa"
+video_summary: "Qué demuestra la función de agentes para empresas de Bankinter y cómo medir su valor en una firma pendiente."
+video_duration: PT1M12S
+video_captions: 18_bankinter-video-visual-text.vtt
+video_transcript: 18_bankinter-video-transcript.html
+video_chapters:
+- name: "Bankinter · Una firma pendiente"
+  start: 0
+  end: 18
+- name: "Quién usa la función"
+  start: 18
+  end: 36
+- name: "Qué cuenta el banco"
+  start: 36
+  end: 54
+- name: "La prueba del coste"
+  start: 54
+  end: 72
 ---
 
-# Bankinter: de buscar una operación a saber cuál atender
+# Bankinter y la IA que prioriza las gestiones de empresa
 
-**Corte de investigación · 3 de diciembre de 2026**
+Una responsable de tesorería abre la web de su banco antes de que salga una remesa. Hay una firma pendiente, un adeudo devuelto y una alerta de seguridad. Las tres cosas pueden aparecer en el mismo día y exigir personas distintas. Bankinter dice que sus agentes de inteligencia artificial reúnen acontecimientos de la actividad de cada empresa, los ordenan y proponen acciones. La empresa decide qué transacciones realiza. El resultado que interesa medir empieza cuando alguien recibe esa lista y termina cuando la gestión queda resuelta o se deriva a quien tiene autoridad para hacerlo. [B3]
 
-## Quién prioriza y quién decide
+La escena es un ejemplo construido para examinar el servicio anunciado. No describe una empresa identificada ni una operación observada. Permite distinguir tres cuestiones que suelen mezclarse al hablar de banca digital. ¿Puede el cliente encontrar el asunto? ¿Puede resolverlo con los permisos disponibles? ¿Ha reducido el banco el coste de atenderlo sin trasladar más trabajo al cliente? La respuesta pública es más clara sobre la disponibilidad de la función que sobre sus resultados económicos.
 
-**Interpretación propia.** Cuando una empresa entra en su banco para revisar una firma pendiente, tiene que encontrar la operación y decidir qué hacer. Bankinter ya resolvía la primera parte con módulos de consulta y firma. Su nueva función para empresas intenta anticipar qué merece atención, reunir avisos y proponer la siguiente acción. La evidencia disponible permite seguir ese cambio hasta la decisión del cliente. El valor comercial exigiría comprobar si la empresa resolvió la gestión antes y con menos errores. [B2] · [B3]
+## El pago ya tenía un camino
 
-## Una web transaccional anterior a los agentes
+**Hecho documentado.** En 1985, Nexo conectaba a clientes, principalmente empresas, con el ordenador central de Bankinter para realizar pagos y cobros en tiempo real. Bankinternet empezó en 1996 como servidor de información y al año siguiente incorporó consultas de cuentas y operativa. La historia importa porque la orden de pago precede a la capa de IA. La capacidad de actuar se fue incorporando al canal durante décadas. [B1]
 
-**Declaración de la empresa.** En 1985, Nexo conectaba a clientes, sobre todo empresas, al ordenador central de Bankinter para realizar pagos y cobros en tiempo real. Bankinternet empezó en 1996 como servidor de información. En 1997 los clientes ya podían consultar cuentas y operar. En 2022, la web de Empresas documentaba posición global y firmas pendientes para varias sociedades, accesos a operaciones frecuentes y consultas de remesas y facturas. El usuario ya tenía datos, permisos y herramientas para actuar dentro del canal. [B1] · [B2]
+En diciembre de 2022 el banco describía posición global y firmas pendientes para varias sociedades. También ofrecía accesos directos a la operativa frecuente y consultas sobre remesas, facturas y liquidaciones. Un usuario podía navegar hacia una tarea que ya conocía. La página ofrecía incluso alternativas de validación de firma y opciones para procesar remesas como pagos inmediatos. Eran decisiones sobre la interfaz y la operativa disponibles mucho antes de la comunicación de noviembre de 2026. [B2]
 
-**Declaración de la empresa.** El 17 de noviembre de 2026, Bankinter describió una función ya disponible en la web de Empresas. Los agentes analizan eventos como adeudos devueltos, firmas pendientes y alertas de seguridad. Elaboran un resumen priorizado con posibles acciones. La empresa puede pedir contexto adicional, y el cliente decide qué transacciones realiza. La nota sitúa en fases futuras la recomendación de productos, el análisis avanzado y la preconfiguración de operativa. La función descrita cambia el orden en que llegan los asuntos a quien puede resolverlos. La nota deja abierta la cobertura por tipo de evento y la arquitectura específica del servicio. [B3]
+<figure>
+  <img src="/assets/images/bankinter/castellana.jpg" width="1280" height="918" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Edificio de Bankinter en el paseo de la Castellana">
+  <figcaption>Sede de Bankinter en Madrid. El servicio analizado se ofrece a través de la web de empresas.<br><small><a href="https://commons.wikimedia.org/wiki/File:Edificio_Bankinter_%28Madrid%29_01.jpg">Luis García (Zaqarbal) · Wikimedia Commons</a> · 2014-03-28 · <a href="https://creativecommons.org/licenses/by-sa/3.0/es/">CC BY-SA 3.0 ES</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
 
-**Interpretación propia.** Una firma pendiente ayuda a distinguir capacidad de decisión. El software puede llamar la atención sobre una operación que ya existe. Para la empresa, la pregunta es si la gestión se resolvió antes y si el orden propuesto funcionó incluso cuando había varios asuntos urgentes. Un listado consolidado con reglas simples también podría mejorar ese recorrido. El caso público no compara su efecto con el de la IA ni documenta cambios en las reglas de firma. [B2] · [B3]
+Una empresa con varias sociedades puede tener un único equipo administrativo y firmantes diferentes. En ese contexto, ver todas las operaciones y poder autorizarlas son capacidades distintas. Una firma pendiente en la sociedad A puede corresponder a otra persona, mientras que quien consulta la posición global solo necesita conocer su estado. Si el resumen prioriza la firma y dirige a alguien sin facultades, la navegación puede acortarse y la gestión seguir bloqueada.
+
+La prueba del nuevo recorrido empieza por identificar el estado de cada operación y la persona que puede intervenir. El banco podría mejorar mucho la experiencia agrupando avisos que antes estaban dispersos. Una lista ordenada por vencimiento y permiso conseguiría parte de esa mejora. Para aislar la aportación del modelo habría que comparar dos interfaces con los mismos datos, enlaces y facultades, una con reglas sencillas y otra con priorización mediante IA.
+
+## Qué hace la función anunciada
+
+**Declaración de Bankinter.** El 17 de noviembre de 2026 el banco anunció una funcionalidad integrada en la web de Banca de Empresas. Según su nota, el sistema analiza continuamente aspectos de la operativa como adeudos devueltos, firmas pendientes y alertas de seguridad. Genera un resumen priorizado y presenta posibles acciones. La empresa puede realizar consultas adicionales para obtener contexto. La decisión sobre las transacciones queda en manos del cliente. [B3]
+
+En el ejemplo de tesorería, la devolución de un adeudo podría requerir investigar el motivo y contactar con el pagador. Una firma pendiente podría tener un plazo más corto y depender de un apoderado. Una alerta de seguridad podría justificar detener la revisión normal y consultar el canal correspondiente. El orden útil depende de esas circunstancias. El comunicado no explica cómo calcula la importancia, qué señales usa para resolver empates ni qué proporción de eventos incluye.
+
+La fuente tampoco identifica el modelo concreto ni permite afirmar que el sistema ejecute pagos de manera autónoma. La descripción pública sitúa la recomendación y las consultas en la web, con la elección final del cliente. En futuras fases, el banco plantea recomendaciones de productos y servicios, búsqueda y gestión de información, análisis avanzado y preconfiguración de operativa. Esas capacidades anunciadas no deben sumarse al alcance ya descrito. [B3]
+
+**Interpretación propia.** Hay dos tiempos relevantes. Uno es el que tarda el usuario en localizar una operación. Otro es el que transcurre hasta que una persona autorizada toma una decisión. El primero puede bajar porque hay menos pantallas. El segundo depende también de la disponibilidad del firmante, de la información que falta y del horario de corte. El banco necesita observar ambos para entender dónde se produce el cambio.
+
+Imaginemos que un resumen sitúa primero una firma cuyo plazo vence mañana. El usuario la abre de inmediato, descubre que corresponde a otra sociedad y debe buscar al apoderado. La visita ha sido rápida, pero la operación sigue pendiente. Si el sistema hubiera mostrado el plazo y la ruta correcta para derivarla, quizá habría ahorrado un contacto. Esa diferencia se puede medir sin suponer que toda consulta termina en una transferencia.
 
 {{ include_html("snippets/analisis-de-empresas/bankinter/firma-pendiente.html", anim_shell="on") }}
 
-## Adopción, frecuencia y escala prevista
+## Una adopción con denominador propio
 
-**Declaración de la empresa.** El **40 %** de las sociedades clientes que usan la web de Banca de Empresas utilizaba la función con frecuencia el 17 de noviembre. La base declarada son las sociedades usuarias de esa web. El banco no publica cuántas eran, qué entiende por uso frecuente ni durante qué ventana lo midió. La frase del resumen automático de la noticia abrevia el alcance. El subtítulo y el cuerpo fijan el denominador completo. La sección de preguntas frecuentes informa de **más de 10.000 peticiones diarias** y las expresa como aproximadamente **4 millones de interacciones al año**. Es una equivalencia anualizada publicada por el banco. Las peticiones pueden repetirse por empresa y pueden quedarse en consulta. [B3]
+**Declaración de Bankinter.** El 40 % de las sociedades clientes que usan la web de Banca de Empresas utilizaba la función con frecuencia en la fecha del anuncio. La nota no publica el número de sociedades de esa base, la definición de frecuencia ni la ventana de observación. El resumen automático que acompaña a la noticia acorta la descripción. Para interpretar el porcentaje conviene conservar la formulación del subtítulo y del cuerpo. [B3]
 
-**Objetivo anunciado.** Bankinter prevé llevar la función a la página principal de posición global y calcula que ahí podría alcanzar **hasta 60 millones de comunicaciones basadas en IA al año**. La previsión usa otra unidad, comunicaciones, y otro grado de implantación. Los datos públicos impiden calcular una tasa de conversión de peticiones a operaciones o un multiplicador de adopción a partir de ambas cifras. [B3]
+Una sociedad puede tener varios usuarios y cada uno puede abrir la web más de una vez. Por eso el porcentaje de sociedades no equivale al porcentaje de empleados activos ni al de operaciones realizadas con ayuda del sistema. Tampoco informa de cuántos clientes del banco usan esa web. Para conocer la penetración sobre toda la cartera haría falta el número de sociedades usuarias y el total de sociedades elegibles.
 
-## La posición comercial y el coste
+La sección de preguntas frecuentes informa de más de 10.000 peticiones diarias y las presenta como aproximadamente cuatro millones de interacciones anuales. Es una equivalencia anualizada del banco. No es un cierre de doce meses ni una cifra de transacciones. El texto no detalla cómo cuenta una petición repetida o una conversación con varias consultas. Una misma firma puede motivar varios accesos y terminar con una decisión tomada fuera de la sesión inicial. [B3]
 
-**Declaración de la empresa.** En septiembre de 2026, la cartera de crédito de Banca de Empresas ascendía a €37.000 millones, un 7 % más interanual. Bankinter comparó el crecimiento de su cartera española, 7,6 % a septiembre, con el 4,1 % sectorial del Banco de España a agosto. Los meses y perímetros requieren conservarse al citarlo. En agosto, antes del anuncio de la función, el banco ya había reorganizado Empresas por tamaños de cliente para reforzar especialización y asesoramiento. La Encuesta de Préstamos Bancarios de octubre recoge demanda empresarial más débil en el tercer trimestre, concentrada en pymes, y ningún impacto significativo de la expansión de la IA sobre la demanda o política crediticia según las entidades encuestadas. Mide un fenómeno sectorial diferente del uso del portal. [B4] · [B5] · [B6] · [B7]
+{{ include_html("snippets/analisis-de-empresas/bankinter/avisos.html", anim_shell="on") }}
 
-**Hecho documentado.** En los primeros nueve meses de 2026, el margen bruto del grupo creció un 6,5 %, a €2.397 millones. Los costes operativos subieron un 2,3 %, a €833,9 millones. La ratio de eficiencia fue del 34,8 %. Bankinter menciona entre los factores la integración de Consumo y las medidas digitales, incluida la IA generativa. Las comisiones netas también recibieron una aportación extraordinaria de inversión alternativa en el segundo trimestre. Los resultados cierran en septiembre, antes de la comunicación del caso en noviembre. Las cuentas prueban que los ingresos crecieron más que los costes, sin separar el efecto de la nueva función. [B4] · [B5]
+La ampliación prevista a la página principal de posición global podría alcanzar hasta 60 millones de comunicaciones basadas en IA al año, según el banco. Cambian la unidad y el lugar de exposición. Una comunicación mostrada en la portada puede llegar a un usuario que nunca abra el detalle. Dividir 60 millones entre cuatro millones no daría una medida válida de crecimiento de uso, porque las cifras describen actividades distintas y una de ellas corresponde a un objetivo futuro. [B3]
 
-## La capa de datos y el control del despliegue
+Para evaluar el despliegue convendría seguir una secuencia por sociedad y por tipo de evento. Primero, cuántas sociedades elegibles recibieron el resumen. Después, cuántas abrieron un asunto y cuántas llegaron a una decisión válida. Por último, cuántas gestiones quedaron resueltas dentro del plazo. Cada paso necesita un denominador explícito. Si la misma incidencia aparece varios días, el registro debe permitir contarla una sola vez cuando se mida resolución.
 
-**Declaración de la empresa.** En mayo de 2025, el acuerdo con Google Cloud anunció una plataforma de datos basada en BigQuery. En junio de 2026, Bankinter describió FactorIA como su entorno de referencia para desarrollar y seguir modelos, y explicó los retos de migrar modelos ya en producción. En enero de 2026 anunció que Gloria Ortiz dirigiría IA First, con una línea para priorizar proyectos y otra para impulsar el uso por los empleados. En abril comunicó la extensión de Microsoft 365 Copilot a servicios centrales de España y de Copilot en Dynamics 365 Sales a la red comercial. Su presentación de octubre reportó 57.000 ejecuciones mensuales de agentes Copilot. Son ejecuciones de herramientas internas, con su propio perímetro. Las fuentes públicas no identifican los modelos, proveedores, coste recurrente o protocolo de calidad específicos de los agentes de la web de Empresas. [B4] · [B8] · [B9] · [B10] · [B11]
+La cobertura también importa. Una empresa con pagos frecuentes puede generar muchos avisos y dominar el volumen total. Otra con pocas operaciones puede obtener mucho valor de una alerta rara. Una media ponderada por peticiones favorecería a la primera. Un análisis por sociedad, acompañado de resultados por tipo de evento y tamaño de cliente, mostraría dónde merece la pena ampliar la función.
 
-**Interpretación propia.** Para el negocio, la posible ventaja está en combinar contexto de la empresa con los permisos y acciones ya disponibles en el banco. Un competidor puede ofrecer un asistente parecido. La diferencia se vería en la calidad de la priorización, en el tiempo de resolución y en los costes de mantenerlo. Al preparar avisos para varios usuarios de una misma empresa importan también la vigencia de los datos y que cada persona reciba solo lo que puede revisar o autorizar. La fuente describe la decisión del cliente. La revisión de falsos avisos, permisos y resolución de incidencias queda por documentar. [B2] · [B3] · [B8]
+## La cuenta de una firma pendiente
 
-## Qué evidencia cambiaría la conclusión
+**Prueba económica propuesta.** Supongamos que el banco quiere decidir si incorpora el resumen a la portada. Puede asignar sociedades comparables a dos versiones del recorrido durante un periodo definido. Ambas tendrían la misma información de partida, la misma capacidad de firma y los mismos controles. Una ordenaría avisos mediante reglas de plazo y gravedad. La otra añadiría la priorización del modelo. La asignación por sociedad reduciría la contaminación entre usuarios que trabajan para la misma empresa.
 
-**Escenario propio · próximos doce meses.** Una ampliación por fases permitiría comparar empresas equivalentes con el resumen priorizado y con el listado convencional. En una firma pendiente, mediría tiempo hasta la decisión del firmante, avisos omitidos o engañosos, operaciones resueltas y contactos al gestor. Haría falta segmentar por tamaño de empresa, usuarios autorizados y actividad previa. Para atribuir valor comercial, el banco tendría que relacionar el cambio con retención o margen por cliente y descontar operación, revisión y soporte. Si suben las peticiones sin bajar el tiempo o los errores, el uso habrá crecido sin acreditar una mejora de la gestión. [B2] · [B3] · [B4] · [B6]
+Antes de comenzar habría que definir qué constituye una firma elegible y cuándo empieza el reloj. Un inicio posible es el momento en que la operación queda disponible para el firmante autorizado. El final sería una autorización, un rechazo válido o una cancelación documentada. Una firma que siga pendiente al cierre del periodo debe permanecer en el análisis. Eliminarla haría parecer más rápido al grupo con más casos sin resolver.
+
+El indicador principal podría ser la proporción de firmas resueltas dentro del plazo operativo. Como medidas secundarias usaría el tiempo hasta la decisión, las consultas al gestor y las correcciones posteriores. También contaría avisos importantes omitidos, avisos incorrectos y accesos que no corresponden a los permisos del usuario. Estos últimos necesitan revisión especializada. Una reducción de minutos no compensaría una exposición indebida de información.
+
+El coste del banco incluiría inferencia, integración, supervisión, soporte y revisión de incidencias. La empresa puede ahorrar tiempo, pero ese ahorro no se convierte automáticamente en ingreso del banco. Para estimar valor comercial habría que observar si mejora la retención o el margen por cliente frente al grupo comparable. La decisión de ampliar debería separar el beneficio para el usuario del beneficio capturado por la entidad.
+
+{{ include_html("snippets/analisis-de-empresas/bankinter/coste.html", anim_shell="on") }}
+
+Un ejemplo puramente ilustrativo ayuda a fijar el umbral. Si una función evita 2.000 contactos anuales al gestor y cada contacto cuesta cinco euros de trabajo incremental, el ahorro bruto sería de 10.000 euros. Si mantener el servicio cuesta 14.000 euros al año, quedarían 4.000 euros por justificar mediante otros beneficios medidos. Las cifras no son estimaciones de Bankinter. El cálculo muestra por qué hacen falta costes marginales y una comparación real antes de traducir actividad digital a rentabilidad.
+
+El segundo contacto puede invertir la conclusión. Si la herramienta evita inicialmente 3.200 consultas y un 10 % de los clientes vuelve a preguntar por el mismo asunto, quedan 2.880 contactos netos evitados. A cinco euros por contacto, el saldo anual baja de 2.000 a 400 euros. Si vuelven 400 consultas, se alcanza el equilibrio. El cálculo supone el mismo coste por contacto y una sola consulta inicial por cliente. Una revisión de casos reales tendría que seguir cada gestión hasta su cierre.
+
+La prueba puede refutar la hipótesis. Si el modelo produce más aperturas pero la proporción de firmas resueltas no mejora, la mayor interacción carece de valor demostrado para ese objetivo. Si las reglas consiguen resultados similares a menor coste, la expansión del modelo requeriría otra ventaja verificable. Si hay mejora de resolución y se mantiene la seguridad, todavía quedaría comprobar que el resultado persiste en empresas de distinto tamaño y durante semanas de alta actividad.
+
+## Las cuentas del banco tienen otro perímetro
+
+**Hecho documentado.** Al cierre de septiembre de 2026, Banca de Empresas comunicó una cartera de crédito de 37.000 millones de euros, un 7 % más interanual. La presentación del grupo comparó el crecimiento de su cartera española, 7,6 % a septiembre, con el 4,1 % sectorial del Banco de España a agosto. Los meses y universos difieren. La comparación ofrece contexto comercial y exige mantener esas diferencias al citarla. [B5]
+
+En agosto, antes del anuncio de los agentes, Bankinter presentó una reorganización de Empresas por tamaño de cliente para reforzar especialización y asesoramiento. Una mayor atención comercial podría afectar a captación, vinculación y crédito. También pueden influir los tipos, la demanda y la composición de la cartera. La función digital podría complementar al gestor en tareas rutinarias. Las cifras disponibles no permiten separar cuánto aporta cada iniciativa. [B6]
+
+{{ include_html("snippets/analisis-de-empresas/bankinter/grupo.html", anim_shell="on") }}
+
+La Encuesta de Préstamos Bancarios del Banco de España, publicada el 27 de octubre, recogió una reducción de la demanda en el tercer trimestre. En empresas, la caída se concentró en las pymes. Las entidades encuestadas tampoco apreciaron hasta ese momento un impacto significativo de la expansión de la IA sobre la demanda de crédito o su política crediticia. La encuesta trata del mercado y de las decisiones de crédito. No mide la utilidad de la web de Bankinter para resolver una firma. [B7]
+
+En los primeros nueve meses de 2026, el margen bruto del grupo alcanzó 2.397 millones de euros, un 6,5 % más. Los costes operativos fueron 833,9 millones, un 2,3 % más, y la ratio de eficiencia quedó en 34,8 %. El banco señaló entre los factores la integración de Consumo y las medidas de transformación digital, incluida la IA generativa. Las comisiones también recibieron una aportación extraordinaria de inversión alternativa en el segundo trimestre. [B5]
+
+Las cifras cierran antes de la comunicación del caso en noviembre. La fecha del anuncio no demuestra cuándo empezó cada implantación, pero impide usar el cierre de septiembre como medición posterior del despliegue anunciado. La ratio resume ingresos y costes del conjunto del grupo. Puede mejorar aunque una aplicación concreta no ahorre dinero, si crecen los ingresos de otras actividades. También podría empeorar pese a un caso digital eficaz si otros gastos aumentan.
+
+Para conectar la función con las cuentas haría falta identificar el coste incremental y el beneficio observado para una población concreta. Una conciliación útil partiría de contactos evitados y tiempo de atención, restaría el coste de operación y revisión y añadiría solo el margen comercial atribuible con un diseño defendible. Los ingresos por crédito requieren además considerar riesgo y coste de financiación. Un aumento del saldo prestado por sí solo no mide el retorno de la IA.
+
+## La infraestructura que sostiene el servicio
+
+En mayo de 2025 Bankinter anunció una colaboración con Google Cloud para una plataforma de datos basada en BigQuery. En junio de 2026 describió FactorIA como entorno de referencia para desarrollar y seguir modelos. La entidad señaló dificultades de integración de herramientas, coordinación de equipos y migración de modelos que ya estaban en producción. La continuidad del servicio durante una migración forma parte del coste de mantener una plataforma de este tipo. [B11] [B8]
+
+El programa IA First, anunciado en enero de 2026, quedó bajo la dirección de la consejera delegada Gloria Ortiz. Sus líneas incluían seleccionar proyectos de impacto y extender el uso de IA en la organización. En abril, el banco comunicó el despliegue de Microsoft 365 Copilot en servicios centrales de España y de Copilot en Dynamics 365 Sales para equipos comerciales. También anunció un despliegue de GitHub Copilot en más de 800 puestos de desarrollo. [B9] [B10]
+
+Esas herramientas tienen usuarios y tareas diferentes. Un desarrollador que recibe ayuda para escribir código, un gestor que consulta información comercial y una tesorera que revisa una firma generan eventos distintos. Las ejecuciones internas de agentes que el banco pueda comunicar no sirven para calcular la adopción de la web de Empresas. Tampoco basta una alianza de infraestructura para identificar qué proveedor ejecuta cada componente del servicio al cliente.
+
+La plataforma común puede facilitar seguimiento y reutilización. Su contribución concreta depende de cómo se integren los datos del canal y de quién supervise los resultados. El comunicado de noviembre no publica costes unitarios, tasas de error ni detalles del modelo utilizado en esta función. Tampoco especifica cuánto tarda en actualizarse un aviso cuando una operación cambia de estado. Estas preguntas siguen abiertas para el caso concreto. [B3] [B8] [B11]
+
+Una comprobación práctica sería observar qué ocurre cuando una firma se autoriza desde otra sesión mientras el resumen permanece abierto. El enlace debería llevar al estado vigente y evitar que el usuario intente repetir una acción ya cerrada. Es una condición propuesta para evaluar el producto. Las fuentes consultadas no permiten afirmar cómo la implementa Bankinter. Registrar el tiempo entre cambio y actualización ayudaría a medir la fiabilidad de la experiencia.
+
+## Cuando la recomendación llega a la persona equivocada
+
+Una empresa puede separar preparación, revisión y autorización de pagos. La persona que prepara una remesa conoce su contenido y la que firma responde por su autorización. Un resumen útil para la primera puede resultar insuficiente para la segunda. La calidad del servicio depende de que la información disponible para cada una refleje su papel en ese momento. También importa que una modificación posterior de la remesa invalide cualquier conclusión anterior sobre su estado.
+
+Pensemos en una devolución que llega después de preparar la siguiente remesa. La responsable de tesorería necesita saber si el movimiento afecta a la previsión de caja y quién puede corregirlo. Un aviso que solo repite el importe puede provocar una consulta al gestor. Un enlace al detalle vigente puede ayudar a resolverla. Para saber si la priorización aporta valor habría que comparar ambos recorridos con el mismo detalle disponible. De otro modo, el beneficio de disponer de mejor información se atribuiría al orden de los avisos.
+
+{{ include_html("snippets/analisis-de-empresas/bankinter/permisos.html", anim_shell="on") }}
+
+La comprobación requiere seguir el incidente sin almacenar en el análisis más datos personales de los necesarios. Un identificador de operación permitiría relacionar la aparición del aviso con su apertura y su cierre. Los permisos y la sociedad asociada deberían quedar registrados con acceso restringido para revisar discrepancias. Los casos con información incompleta merecen una categoría propia. Si se excluyen sistemáticamente, la medición favorecería al sistema precisamente en las situaciones más difíciles.
+
+También hay que definir quién responde cuando un aviso no coincide con el estado del banco. Una vía de corrección y un responsable identificable reducen el riesgo de que el cliente tenga que reconstruir lo ocurrido en varias conversaciones. El coste de atender esas excepciones pertenece a la evaluación económica. Un servicio que ahorra diez segundos en muchas visitas y añade revisiones largas en unas pocas puede acabar aumentando el trabajo total.
+
+## La decisión que falta
+
+La siguiente ampliación debería evaluarse en empresas comparables y en periodos de actividad semejante. Conviene distinguir las firmas simples de las que requieren varios autorizadores, las alertas de seguridad de las incidencias administrativas y las sociedades con pocos usuarios de las que operan mediante equipos grandes. Una mejora media podría ocultar retrasos en los casos más sensibles. Los resultados deberían incluir las operaciones que nunca llegaron a resolverse.
+
+El banco podría publicar una tabla breve con población elegible, asignación, cobertura de eventos, resolución en plazo y contactos al gestor. Añadiría errores revisados y coste por gestión resuelta. Para interpretar el resultado harían falta el periodo, la incertidumbre de la estimación y los cambios simultáneos de producto. Si la comparación se hace antes y después, una campaña comercial o un cambio en el calendario de pagos puede alterar el resultado. Una asignación comparable ofrece una base más sólida.
+
+La evidencia disponible confirma que Bankinter ha incorporado una función de priorización a su canal de Empresas y comunica uso frecuente en una parte de sus sociedades usuarias. Las cifras públicas describen alcance y actividad, con una ampliación prevista. La pregunta económica sigue siendo cuánto cuesta resolver una gestión adicional y qué mejora obtiene el cliente. Una firma completada a tiempo, con la autorización correcta y menos contactos innecesarios, ofrecería una respuesta que las peticiones por sí solas no pueden dar.
+
+## Fuentes
 
 [B1]: https://www.bankinter.com/www/webcorp/swf/memoria2015/50aniversario/la-era-digital.html "Bankinter, memoria 2015, La era digital"
 [B2]: https://www.bankinter.com/blog/noticias-bankinter/novedades-web-empresas-bankinter-2022 "Bankinter, novedades de la web de Empresas, diciembre de 2022"

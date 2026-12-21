@@ -1,44 +1,140 @@
 ---
 title: "ACCIONA · What can a desalination plant do with two hours’ warning?"
-description: "What the warning time reported by ACCIONA means for the desalination plant."
+description: "What the lead time ACCIONA reports for algal bloom warnings means and how to assess the pilot’s economic outcome."
+date: 2026-12-03
 lang: en
 seo_title: "ACCIONA · What can a desalination plant do with two hours’ warning?"
+video_date: 2026-12-21
 ---
 
 # ACCIONA · What can a desalination plant do with two hours’ warning?
 
-**21 · IBEX 35 and artificial intelligence · Evidence cut-off: 3 December 2026**
+_Documentary cut-off · 21 December 2026._
 
-Instruments at the Tampa Bay desalination plant monitor the water as it arrives. In January 2026, ACCIONA described a pilot already in place that extends monitoring to the bay and open water. The company says it can raise alerts at least two hours before the plant’s instruments. To know what that lead time is worth, we need to see how often the alerts were right, what the shift team could do about them and how the plant would have responded using its existing systems. [ACCIONA, Tampa Bay pilot](https://www.acciona.com/es/actualidad/noticias/acciona-desarrolla-sistema-predictivo-garantizar-calidad-agua-plantas-tratamiento)
+## A decision during the shift
 
-## The business putting the model to work
+Imagine that the manager of a shift at Tampa Bay receives a forecast of deteriorating intake water quality. The plant’s instruments still show usual conditions. The person responsible must assess whether the signal warrants checking and whether it changes any decision planned for the next few hours. The plant is part of a supply system with other sources available. The value of the warning also depends on what that system can do when the event arrives. This scene is illustrative. It does not reconstruct a shift recorded by ACCIONA.
 
-ACCIONA was formed as a diversified group in 1997 through the combination of Cubiertas y MZOV and Entrecanales y Távora. The Tampa Bay plant came online in 2007 and uses pretreatment, reverse osmosis and salinity monitoring, the physical operation on which the pilot builds. ACCIONA Energía began trading separately in 2021 under the ticker ANE. ACCIONA, S.A. remained its majority shareholder as of 30 June 2026. The group’s consolidated accounts report Energy, Infrastructure and Nordex as separate segments. Tampa Bay and Site C sit in Water and Construction respectively, both within Infrastructure. [ACCIONA’s history](https://www.acciona.com/es/nuestro-proposito/historia) · [Tampa Bay Water, desalination plant](https://www.tampabaywater.org/tampa-bay-regional-water-supply/water-sources/seawater-desalination/) · [ANE listing announcement](https://www.acciona.com/updates/news/acciona-energia-admitted-trading-spanish-stock-exchanges) · [ACCIONA Energía interim financial statements filed with the CNMV, p. 13](https://www.cnmv.es/webservices/verdocumento/ver?e=AHB2OYVr%2BbGAzPaTwEXCtruKYjeWlFXD4OJE7g86xFH1xVx9TYwe6nqlQTLZolJy#page=13) · [ACCIONA FY25 consolidated accounts, segment reporting, p. 148](https://www.acciona.com/content/dam/acciona-global/documentos/juntas-generales/2026/5-ana-cuentas-anuales-consolidadas-2025.pdf#page=148)
+In January 2026 ACCIONA reported that a platform developed with SkyTL was being tested at the Tampa Bay desalination plant. The company attributed warnings at least two hours earlier than the instruments installed at the plant to the pilot. In May it presented the project again after receiving a Global Water Awards prize. The publications identify the technology and its stated comparator. How many decisions changed because of the extra warning time, and what they were worth, remain open questions. [ACCIONA, pilot announcement][tampa] · [ACCIONA, May award][award]
 
-As of 30 September 2026, Infrastructure reported a €22.614 billion backlog of design and construction and of operation and maintenance. It separately estimated €141.282 billion in future revenue attributable to its interests in 79 concession assets over 49 years. The second figure covers the life of the concession contracts, while the first measures contracted work. The group links part of the expansion in its concession portfolio to new awards in Brazil, including Pernambuco and Paraíba. These figures describe contracted activity and the scale of concessions. They contain no breakdown of either pilot’s spending or return. [ACCIONA, September 2026 trading statement, p. 18](https://www.acciona.com/content/dam/acciona-global/documentos/informes/9m-206-ana-informe-tendencias-negocio.pdf#page=18)
-
-## Tampa Bay · from conditions in the bay to an alert for the shift team
-
-ACCIONA and SkyTL combined weather, runoff, rainfall and river flow data with observations including satellite imagery, fixed cameras and drones. According to ACCIONA, machine learning processes these signals and can alert operators to turbidity events, salinity spikes and red tide. Collecting external data already changes what operators can observe. The model adds value if it can produce better alerts than a simple operating rule using those same inputs. ACCIONA describes a one-plant pilot and the time it could give operators to act. The announcement gives no thresholds, division of responsibility with SkyTL or record of actual interventions. [ACCIONA, Tampa Bay pilot](https://www.acciona.com/es/actualidad/noticias/acciona-desarrolla-sistema-predictivo-garantizar-calidad-agua-plantas-tratamiento)
-
-**At least two hours** has a specific comparator, the plant’s installed instruments. ACCIONA did not disclose the observation window, event count, false alerts or how many operating hours were preserved. Tampa Bay Water, the public utility, says the plant can supply up to 25 million US gallons per day, that reverse osmosis removes red tide and that the region can switch to other sources, such as groundwater, if monitoring points to a potential bloom. Treatment and a flexible supply network can maintain service even when intake water deteriorates. An evaluation of the pilot needs to record when those mechanisms were used. [ACCIONA, Tampa Bay pilot](https://www.acciona.com/es/actualidad/noticias/acciona-desarrolla-sistema-predictivo-garantizar-calidad-agua-plantas-tratamiento) · [Tampa Bay Water, capacity and treatment](https://www.tampabaywater.org/tampa-bay-regional-water-supply/water-sources/seawater-desalination/) · [Tampa Bay Water, algal blooms and red tide](https://www.tampabaywater.org/quality/water-quality-concerns/blue-green-algae-and-red-tide-algal-and-cyanotoxins/)
+For a water infrastructure operator, time available before an event can be valuable. The operator needs to distinguish a reliable signal from a false alarm. There must also be a decision that can be taken when the information arrives. If usual treatment and supply flexibility maintain service without a change, anticipation may provide knowledge without reducing an interruption. Measuring that difference is central to valuing the investment.
 
 {{ include_html("snippets/analisis-de-empresas/acciona/aviso-desaladora.html", anim_shell="on") }}
 
-## Site C · classifying construction documents
+## Which business bears the outcome?
 
-When BC Hydro awarded the Site C main civil works contract in December 2015, the winning consortium included ACCIONA Infrastructure Canada. The dam, diversion tunnels and generating station foundation were part of the contract. In its 2024 impact report, ACCIONA says an AI system classified more than 80,000 Site C documents in six hours with reported precision of 85%. The report does not define the metric, validation sample, classes or subsequent review time. BC Hydro reported that the entire plant was in service in August 2025, a milestone reached by the owner on a project whose scope extends beyond the civil works package and the document exercise. [BC Hydro, civil works fact sheet, p. 1](https://www.sitecproject.com/sites/default/files/main-civil-works-Fact-Sheet-April-2017.pdf#page=1) · [ACCIONA, 2024 impact report, p. 21](https://www.acciona.com/content/dam/acciona-global/sostenibilidad-e-innovacion/informe-de-impactos-2024-acciona.pdf#page=21) · [BC Hydro, project lessons learned, p. 13](https://sitecproject.com/sites/default/files/2025_10_30_BCH_SC_LL_RPT.pdf#page=13)
+ACCIONA emerged in 1997 from the combination of Cubiertas y MZOV and Entrecanales y Távora. The group now includes energy, infrastructure and other activities. ACCIONA Energía began trading separately in 2021 and the parent retained a majority interest in June 2026. The consolidated accounts distinguish Energy, Infrastructure and Nordex. Tampa Bay belongs to the Water business within Infrastructure. The Site C document case belongs to Construction. The distinction matters when looking for revenue and costs attributable to the projects. [ACCIONA history][history] · [Energy listing][listing] · [Energy interim accounts, p. 13][energy] · [Consolidated accounts 2025, segments][accounts]
 
-The defensible saving would be time across the entire process, including corrections. A test could use a sample stratified by document type, with blind assessment of work completed with and without assisted classification. Tracking review minutes and errors that force staff to reopen a file would show whether the faster first pass makes up for subsequent work. The current disclosure gives us the volume processed in one run and the company’s reported precision figure.
+In 2025 Infrastructure recorded €8,690 million in revenue and €801 million in EBITDA, a margin of 9.2%. Water contributed €1,390 million in revenue and €140 million in EBITDA. Construction recorded €6,950 million and €478 million respectively. Concessions and other activities complete the aggregate. The figures establish the scale of the businesses containing the cases. They cannot establish the contribution of a warning at Tampa or the saving from document classification in Canada. [ACCIONA, FY25 results][fy25]
 
-## What would justify using an alert at a second plant?
+At September 2026 Infrastructure’s design and construction and operation and maintenance order book stood at €22,614 million. The report divides it into €20,029 million of design and construction and €2,585 million of operation and maintenance. The concessions portfolio was estimated at €141,282 million in future revenue attributable to ACCIONA’s interests in 79 assets, with a weighted remaining life of 49 years. It includes projects at different stages and, where applicable, preferred bidder awards awaiting formalisation. These are different horizons and measures. [ACCIONA, 9M26 business trends, pp. 6 and 18][trends]
 
-First, log three signals in parallel under normal safety procedures: existing plant instrumentation, a simple rule using bay data, and the model using those same external inputs. For episodes confirmed against criteria set in advance, measure the earliest valid alert, missed events and false alarms per operating day. Log the shift, its decision and the intake operating regime to distinguish the role of the alert from routine treatment or a switch to an alternative source.
+The concessions portfolio rose 45.8% from December 2025. Additions include the water and sanitation contracts in Pernambuco and Paraíba in Brazil. The company puts their initial contributions to the portfolio at around €36,000 million and €3,800 million. The growth reflects new long-term contracts. Comparing it directly with warning hours at one plant would conflate the commercial size of the portfolio with the productivity of a particular tool. [9M26 business trends report, p. 6][trends]
 
-If the model improves that record, test its operational impact. For comparable shifts or periods, document whether alerts changed decisions and how downtime and the volume of compliant water varied. The cost calculation would include sensors and data, vendor support, model maintenance, integration and staff time. Two hours of lead time can justify running that test in Tampa Bay. The decision to replicate the system would depend on improvements that hold up with the data, treatment equipment and staff available at each plant.
+Net group investment over the nine months was around €1,000 million, including approximately €400 million in Infrastructure and €460 million in Energy. The report also gives €101 million for Nordex and around €40 million for other activities. These are rounded investment figures for different businesses. Establishing the pilot’s cost would require a specific account of integration, data, support and shift time. Infrastructure investment covers much more than digitalisation at one desalination plant. [9M26 business trends report, p. 8][trends]
 
-## Elsewhere in the series
+## What the two hours are measured against
 
-- [Checking a warning against pump history at Endesa](06_endesa.md)
-- [What physical infrastructure contributes to continuity at Naturgy](11_naturgy.md)
-- [Distinguishing a field validation from plant operation](07_arcelormittal.md)
+The Tampa Bay platform combines information on weather, runoff, precipitation and river flows with observations from satellite imagery, cameras and drones. According to ACCIONA, machine learning uses these sources to anticipate turbidity levels, salinity spikes and red tide events. The company presents the system as a pilot deployed at the plant. It publishes no event series or detailed assessment of the alerts. [ACCIONA, Tampa Bay pilot][tampa]
+
+The two hours refer to the difference against instruments installed at the plant. The platform observes the bay and open waters, widening the area from which changes can be anticipated. That geographical difference may explain some of the lead time. To establish the model’s contribution, it would need to be compared with a simple rule receiving the same external data. If both options warned at the same time, the benefit of additional data would remain, while the incremental value of machine learning might be small.
+
+{{ include_html("snippets/analisis-de-empresas/acciona/avisos.html", anim_shell="on") }}
+
+The comparison needs a common clock. The time of the first valid warning can be measured against an event confirmed using criteria set in advance. The difference between the warnings from two systems estimates additional lead time. Events missed by both and warnings that correspond to no event must also be counted. An average based only on correct alerts could look favourable while false alarms accumulate and consume shift time.
+
+The company does not say whether the two hours represent a median, a minimum observed in a particular sample or an expectation for certain event types. Nor does it publish the distribution of warning times. For a business decision, it matters how often enough time remains to act. A very early warning requiring many checks may be less useful than a later, reliable one.
+
+The May 2026 communication highlighted recognition at the Global Water Awards. ACCIONA again cited at least two hours’ warning against conventional systems. The award establishes recognition of the project. The communication supplies no new event sample or calculation of realised savings. Repetition of the figure on two dates does not constitute two independent measurements. [ACCIONA, Global Water Awards 2026][award]
+
+## The water system changes the value of the warning
+
+Tampa Bay Water describes the desalination plant as an alternative source capable of supplying up to 25 million US gallons a day, up to 10% of regional needs. Maximum capacity establishes the scale of the asset. Actual production depends on operations and system needs. Multiplying that capacity by two hours would not give the volume of water preserved by the pilot. Estimating it requires observing an actual difference in continuity or compliant output. [Tampa Bay Water, plant profile][water]
+
+The public body also explains that reverse osmosis removes red tide and that the system can switch to other sources, such as groundwater, when monitoring indicates a risk of blooms. These capabilities already existed within the supply system. An additional warning may help coordinate decisions. The outcome depends on usual treatment, the availability of other sources and demand conditions. [Tampa Bay Water, algae and red tide][algae]
+
+Suppose two events produce equally early warnings. In one, the shift already had enough information to maintain planned operations. In the other, the warning allows a decision to be prepared that avoids an interruption. Only the second generates the saving associated with that avoided interruption. Both may leave a useful record for learning about changes in water quality. The value of that record needs to be measured through its own use.
+
+In November 2025 ACCIONA reported the modernisation of Tampa Bay and extension of the operation and maintenance contract to 2029. Tampa Bay Water confirms contractual continuity to November that year. Physical and management improvements precede the AI pilot announcement. If output rises or reliability improves, those interventions and water conditions must be considered before attributing the change to the model. [ACCIONA, modernisation and contract][modern] · [Tampa Bay Water, operating partnership][partner]
+
+The distribution of benefits depends on the contract. An avoided interruption may benefit the operator, public owner or network users. The operator may bear staffing and support costs while part of the value of continuity accrues to the supply system. Without knowing the remuneration terms and applicable obligations, the value of an hour of service cannot be converted directly into ACCIONA profit.
+
+## A calculation for deciding whether to expand
+
+Consider a hypothetical example with ten confirmed events over a period. A simple rule gives a timely warning for six and the model for eight. The difference is two additional events warned of in time. Suppose a different decision in each avoids two hours of interruption and each hour avoided is worth €500 to the parties considered together. The additional gross benefit would be €2,000. None of these figures comes from Tampa Bay.
+
+{{ include_html("snippets/analisis-de-empresas/acciona/episodios.html", anim_shell="on") }}
+
+If operating the tool and reviewing alerts cost an additional €1,500 over that period, €500 would remain before recovering initial investment. If only one of the two warnings changes a decision, gross benefit falls to €1,000 and the balance becomes negative by €500. The example holds cost constant to show the importance of the link between warning and decision. A real project would also need to count false warnings and their costs.
+
+The calculation needs to separate interruption hours from compliant water volume. Fewer stoppages may coincide with lower production for other reasons. Demand and the availability of alternative sources change the value of each hour. If the network supplies users from another source, the benefit may be a difference in supply costs. The evaluation would need to compare total cost under the two available options and record who bears it.
+
+{{ include_html("snippets/analisis-de-empresas/acciona/coste.html", anim_shell="on") }}
+
+Some costs are independent of the number of events. Integration with existing systems, data contracts, supplier support and model maintenance may require initial outlays and recurring expenditure. Human review may increase with the number of alerts. Assessing expansion calls for separating these components and allocating a justified share of shared costs to each plant. A successful pilot with data already available may cost more at another location requiring new information sources.
+
+The favourable hypothesis would lose strength if additional alerts arrived after the relevant decision or required so many checks that costs absorbed the saving. It would gain support if useful warnings recurred in later periods and led to verifiable decisions, with lower total cost and no deterioration in water quality. The duration of follow-up matters because blooms and weather conditions vary between seasons.
+
+## Site C measures a different kind of work
+
+ACCIONA has also used AI in construction document management. In December 2015 BC Hydro awarded Site C’s main civil works to Peace River Hydro Partners, which included ACCIONA Infrastructure Canada, Petrowest and Samsung C&T. The owner’s profile defines the civil contract within a broader project. In August 2025 BC Hydro reported that all six generating units were in service. That milestone belongs to the whole generating station. [BC Hydro, civil works profile][site] · [BC Hydro, full operation][hydro]
+
+<figure>
+  <img src="/assets/images/acciona/site-c.jpg" width="1280" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Site C dam and power station in Canada">
+  <figcaption>Site C, Canada. ACCIONA Infrastructure Canada was part of the civil works consortium. The AI case here concerns project handover documents.<br><small><a href="https://commons.wikimedia.org/wiki/File:Site_C_Dam.jpg">BCcampus_Comms · Wikimedia Commons</a> · 2025-05-06 · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · Resized and recompressed</small></figcaption>
+</figure>
+
+ACCIONA’s 2024 impacts report states that an AI system classified more than 80,000 Site C documents in six hours with 85% accuracy. The sustainability report for the same year describes a pilot using language models to classify final construction documentation and obtain metadata. In that publication the success rate is stated as above 85%. The documents do not explain the definition of the metric or the validation method. [ACCIONA, 2024 impacts report, p. 21][impact] · [2024 sustainability report, p. 72][sustain]
+
+{{ include_html("snippets/analisis-de-empresas/acciona/documentos.html", anim_shell="on") }}
+
+The six hours describe the reported classification. They do not necessarily include all preparation, review and acceptance time. An incorrect category may require a minor correction or prevent someone finding a document when needed. The value of classification depends on how those errors are distributed and how much work is required to resolve them. An aggregate rate gives an incomplete picture when categories have different consequences.
+
+Consider comparing two processes on equivalent documents. The first uses usual review. The second incorporates an automatic classification proposal and retains the required validation. For each, the evaluation would measure working minutes, errors detected during review and documents that must be reopened after acceptance. Licences and data preparation would also be recorded. The economic result would be full cost per correctly accepted document.
+
+An illustrative calculation shows the weight of review. If 80,000 documents and hypothetical accuracy of 85% defined over all of them were assumed, 12,000 classifications would be incorrect. The report does not establish that this is the definition of its published percentage or that all documents were reviewed against an independent reference. The calculation shows why the denominator is needed before translating a rate into correction hours. Errors concentrated in low-cost categories would produce a different outcome from errors that are difficult to resolve.
+
+Site C therefore provides a useful comparison with Tampa Bay. At the desalination plant, the question is how much useful time is gained before a decision. In documentation, it is how much work is reduced by final acceptance. Both cases require measuring the complete process. Site C’s commissioning and the Tampa Bay award are relevant to their respective projects. Neither alone quantifies savings generated by the model.
+
+## The difference between new data and a better model
+
+The Tampa Bay platform brings together sources that may previously have been separate. Integration can provide a broader view of intake conditions. A conventional rule using those data can also benefit from integration. To assess machine learning, it is useful to hold sources constant and compare its forecasts with a simple, well-calibrated reference. Comparing the model with instruments that observe only the plant combines the effect of external data and that of the analytical method.
+
+An initial evaluation could record three outputs in parallel. The first would come from usual instrumentation. The second from a simple rule using external data. The third from the model with those same data. The comparison would distinguish the lead time arising from broader observation from that arising from a change in analysis. Monitoring would retain current procedures and staff responsibilities.
+
+The test would need to define a confirmed event and what lead time counts as useful. It would then record correct, missed and false warnings over comparable periods. Results should be broken down by event type and demand conditions. A system may anticipate one kind of change well and contribute less to another. An overall average can conceal that difference. For an expansion decision, the cost of obtaining an additional valid warning in each situation would be useful.
+
+The next stage would link warnings to decisions. The shift record would establish whether an alert changed a decision, whether the decision would have been made through another route and what outcome followed. Economic assessment would measure differences in interruption hours, compliant volume and supply cost under similar conditions. Where direct comparison of two decisions is impossible, the uncertainty of the estimate would need to be stated.
+
+## What would change the investment decision?
+
+A favourable scenario would be to observe that the model provides additional useful warnings across seasons and that these allow continuity costs to fall. The company should be able to show how many events explain the improvement, what false alerts cost and what resources are needed to maintain the platform. Expansion to another plant would make sense if its data, operating and contractual conditions allowed the result to be reproduced.
+
+A less favourable scenario would arise if most of the lead time came from new sources and a simple rule offered equivalent results. Data integration could still be valuable. The additional cost of the model would need to be justified by specific improvements that the rule cannot achieve. If decisions do not change or review costs absorb the difference, the hypothesis of additional return loses strength.
+
+The same criterion applies to document classification. If human review and reopenings consume as much time as the usual process, six hours of classification describe a fast execution without establishing an overall saving. If documents are accepted sooner with equivalent quality and lower full cost, there would be evidence for extending the method to other projects. The decision would require knowledge of document categories, errors and review time in each case.
+
+ACCIONA has an infrastructure business in which small repeated improvements may have value over long contracts. That possibility makes accurate measurement of each unit of work more important. Accounts and portfolios describe the group’s financial scale. The Tampa Bay and Site C announcements describe specific applications with reported technical outcomes. Establishing their return still requires connecting observations to decisions, costs and verifiable results.
+
+## Also in the collection
+
+- [How an alert is checked against a pump’s history at Endesa](06_endesa.md)
+- [What physical interventions contribute to continuity at Naturgy](11_naturgy.md)
+- [How to separate validation from plant operation](07_arcelormittal.md)
+
+[tampa]: https://www.acciona.com/es/actualidad/noticias/acciona-desarrolla-sistema-predictivo-garantizar-calidad-agua-plantas-tratamiento
+[award]: https://www.acciona.com/es/actualidad/articulos/acciona-distinguida-como-mejor-proyecto-ia-del-ano-global-water-awards
+[history]: https://www.acciona.com/es/nuestro-proposito/historia
+[listing]: https://www.acciona.com/updates/news/acciona-energia-admitted-trading-spanish-stock-exchanges
+[energy]: https://www.cnmv.es/webservices/verdocumento/ver?e=AHB2OYVr%2BbGAzPaTwEXCtruKYjeWlFXD4OJE7g86xFH1xVx9TYwe6nqlQTLZolJy#page=13
+[accounts]: https://www.acciona.com/content/dam/acciona-global/documentos/juntas-generales/2026/5-ana-cuentas-anuales-consolidadas-2025.pdf#page=148
+[fy25]: https://www.acciona.com/updates/news/acciona-rises-net-profit-803-millones
+[trends]: https://www.acciona.com/content/dam/acciona-global/documentos/informes/9m-206-ana-informe-tendencias-negocio.pdf
+[water]: https://www.tampabaywater.org/tampa-bay-regional-water-supply/water-sources/seawater-desalination/
+[algae]: https://www.tampabaywater.org/quality/water-quality-concerns/blue-green-algae-and-red-tide-algal-and-cyanotoxins/
+[modern]: https://www.acciona.com/updates/articles/tampa-bay-desalination-plant-reaches-record-output-acciona-modernization
+[partner]: https://www.tampabaywater.org/blog/u-s-water-joins-acciona-agua-in-desalination-facility-partnership/
+[site]: https://www.sitecproject.com/sites/default/files/main-civil-works-Fact-Sheet-April-2017.pdf#page=1
+[hydro]: https://www.bchydro.com/news/press_centre/news_releases/2025/site-c-full-operation.html
+[impact]: https://www.acciona.com/content/dam/acciona-global/sostenibilidad-e-innovacion/informe-de-impactos-2024-acciona.pdf#page=21
+[sustain]: https://www.acciona.com/content/dam/acciona-global/documentos/cnmv/2025/informe-sostenibilidad-2024.pdf#page=72

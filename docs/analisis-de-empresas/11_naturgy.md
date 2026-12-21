@@ -1,44 +1,162 @@
 ---
 title: "Naturgy y la IA que orienta las inspecciones"
-description: "Cómo UFD usa mediciones de red y contadores para orientar inspecciones de campo."
+description: "Cómo UFD usa mediciones de red para orientar inspecciones y qué evidencia permite valorar su efecto económico."
+date: 2026-12-03
 lang: es
 seo_title: "Naturgy y la IA que orienta las inspecciones"
+video_date: 2026-12-21
+video: 11_naturgy-video.mp4
+video_poster: 11_naturgy-video.jpg
+video_title: "Naturgy y la IA que orienta las inspecciones"
+video_summary: "Cómo UFD usa mediciones de red para orientar inspecciones y qué evidencia permite valorar su efecto económico."
+video_duration: PT1M12S
+video_captions: 11_naturgy-video-visual-text.vtt
+video_transcript: 11_naturgy-video-transcript.html
+video_chapters:
+- name: "Naturgy · Una visita"
+  start: 0
+  end: 18
+- name: "Qué cuenta UFD"
+  start: 18
+  end: 36
+- name: "Otra tarea en la red"
+  start: 36
+  end: 54
+- name: "El valor de priorizar"
+  start: 54
+  end: 72
 ---
 
 # Naturgy y la IA que orienta las inspecciones
 
-Corte documental · 3 de diciembre de 2026.
+_Corte documental · 21 de diciembre de 2026._
 
-**Interpretación propia.** Cuando UFD cruza el consumo registrado en los contadores con la energía medida aguas arriba, una diferencia puede justificar una visita. El trabajo de la IA es acotar dónde mirar. La inspección permite comprobar qué ocurre en campo. La pregunta económica es cuántas visitas y reparaciones mejoran gracias a esa priorización, frente a la misma red con el método anterior. [UFD y E.DSO, caso de detección de fraude, pp. 1–3](https://www.edsoforsmartgrids.eu/content/uploads/2025/06/17.-e.dso-success-cases_ufd_fraud_detection-v1.0.pdf)
+## La visita que merece hacerse
 
-## De la lectura remota a la supervisión de la red
+Imaginemos que un responsable de distribución dispone de tiempo para organizar un número limitado de visitas durante la semana. Algunas señales de la red apuntan a posibles diferencias entre la energía consumida y la registrada. Una visita puede aclarar una discrepancia o terminar sin un hallazgo relevante. El responsable debe decidir qué casos revisar primero y cuánto trabajo dedicar a comprobar la información disponible. La escena es ilustrativa. No reproduce una inspección concreta de UFD.
 
-**Hecho documentado y objetivo anunciado.** El plan 2018–2022 de Naturgy partía de un 56 % de sensorización y control remoto de activos a finales de 2017 y fijaba el 80 % como objetivo para 2022. El informe no acredita su consecución. En distribución española, una comunicación técnica de UFD de 2019 sitúa en 2018 la culminación práctica de la sustitución de contadores, con más de 3,6 millones de equipos reemplazados por dispositivos con medida horaria y gestión remota. La misma comunicación describe el piloto SEDA de supervisión de baja tensión en Segovia y el inicio de su despliegue progresivo en 2019. El indicador de activos y la cobertura de contadores tienen perímetros distintos. [Naturgy ante la CNMV, informe 2018, p. 495 del PDF, «Transformación a través de la digitalización»](https://www.cnmv.es/AUDITA/2018/17807.pdf#page=495) · [UFD, VI Congreso Smart Grids, pp. 37–38 del PDF](https://static.smartgridsinfo.es/media/2020/01/6-congreso-smart-grids-libro-comunicaciones.pdf#page=37)
+Una buena selección puede ahorrar desplazamientos y ayudar a resolver antes una irregularidad. También puede dejar casos sin revisar si el sistema concentra la atención en los patrones más fáciles de reconocer. Para valorar una herramienta de inteligencia artificial interesa conocer ambos resultados. El número de avisos que produce dice poco sobre las visitas que conviene hacer o sobre el coste de los casos que quedan fuera.
 
-**Objetivo anunciado por el proveedor.** En noviembre de 2019 Microsoft describió la *Smart Energy Platform* de UFD como un piloto. El diseño reunía sensores de campo, procesamiento local y Azure IoT para supervisar la red. Distinguir patrones para localizar incidencias y generar órdenes de intervención con Dynamics 365 figuraba en fases posteriores. El anuncio no establece cuántas líneas se incorporaron ni cuándo se automatizó una orden. [Microsoft, 11 de noviembre de 2019, «Una apuesta por el futuro» e «Inteligencia Artificial para tomar el pulso a la red»](https://news.microsoft.com/es-es/2019/11/11/naturgy-optimiza-las-operaciones-de-su-red-de-distribucion-gracias-a-la-inteligencia-artificial-de-microsoft/)
-
-## Una señal selecciona una visita
-
-**Declaración de la empresa.** En junio de 2025 UFD describió un sistema desarrollado con Ariadna Grid para detectar indicios de manipulación. Combina sensores de alimentadores de baja tensión y lecturas de contadores inteligentes. Estima por contador la relación entre energía consumida y registrada, incluso cuando un sensor de cabecera mide el agregado de muchos contadores. El sistema genera alertas ante discrepancias y orienta las inspecciones. El caso declara más de tres millones de contadores monitorizados y decenas de inspecciones dirigidas por semana. Presenta un 95 % como medida de acierto, sin definir el conjunto evaluado, el tamaño de la muestra o el periodo. La cifra no permite saber qué proporción del fraude real detecta ni qué ocurre con los contadores sin alerta. [UFD y E.DSO, pp. 1–3](https://www.edsoforsmartgrids.eu/content/uploads/2025/06/17.-e.dso-success-cases_ufd_fraud_detection-v1.0.pdf)
+UFD, distribuidora eléctrica de Naturgy, ha publicado junto con E.DSO un caso de detección de indicios de fraude desarrollado con Ariadna Grid. El documento describe una escala de uso considerable y comunica un 95 % de acierto. La cifra carece de una definición que permita reconstruirla. Esa limitación cambia la pregunta para el gestor. ¿Qué mejora puede observarse en las inspecciones confirmadas y cuánto cuesta obtenerla? [UFD y E.DSO, caso de 2025][edso]
 
 {{ include_html("snippets/analisis-de-empresas/naturgy/inspeccion-dirigida.html", anim_shell="on") }}
 
-**Declaración de la empresa.** En el conjunto de su actividad antifraude de 2025, UFD comunicó más de 46.800 actuaciones y cerca de 13.300 expedientes abiertos. Es un balance de distintas actuaciones en las regiones en las que opera. No identifica qué expedientes procedieron de Ariadna Grid. Contar expedientes por actuación tampoco resuelve cuántos avisos eran correctos: una actuación puede tener un objeto diferente y un expediente abierto aún exige resolución. [Naturgy, balance antifraude de 2025](https://www.naturgy.com/la-energia-que-no-se-ve-por-que-el-fraude-electrico-importa/)
+## La información llega antes que la visita
 
-## Un dron amplía la cobertura; otra herramienta interpreta imágenes
+El caso de UFD describe la combinación de mediciones agregadas de red y lecturas de contadores inteligentes. El sistema estima diferencias entre energía consumida y registrada y genera alertas que permiten orientar inspecciones. La estimación ayuda a ordenar la atención del equipo. La comprobación de campo sigue siendo una etapa distinta del cálculo. El documento no publica el recorrido completo de cada alerta hasta la resolución de un expediente. [UFD y E.DSO, pp. 1–2][edso]
 
-**Declaración de la empresa y objetivo anunciado.** En 2021 UFD contrató a eSmart Systems para tratar imágenes de líneas aéreas con Grid Vision, dentro de DALI. La cifra de 2,5 millones de imágenes era el alcance anunciado. La compañía preveía entrenar gradualmente los modelos para defectos propios de UFD. En otro frente, el informe de 2025 recoge más de 20.000 km inspeccionados con UFD desde 2022 y describe una productividad de 30–40 km al día. Para la nueva aeronave MARVIN-24 anunciaba hasta 200 km al día y hasta un 50 % menos de coste operativo frente a helicópteros tripulados. Los pilotos previstos cubrían 800 km de líneas eléctricas y 200 km de gasoductos. La distancia inspeccionada documenta captura en campo. Las fuentes no concilian esa distancia con las imágenes evaluadas por Grid Vision, los defectos confirmados ni las reparaciones ejecutadas. [Naturgy y eSmart Systems, acuerdo DALI, 27 de septiembre de 2021](https://www.naturgy.com/notas-de-prensa/naturgy-se-alia-con-esmart-systems-para-digitalizar-la-inspeccion-de-sus-lineas-electricas-con-inteligencia-artificial/) · [Naturgy, consolidado 2025, p. 299 del PDF, «Redes Electricidad España»](https://www.naturgy.com/files/Naturgy_CCAA_Conso_2025_ES.pdf#page=299)
+<figure>
+  <img src="/assets/images/naturgy/verin.jpg" width="1440" height="1080" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Centro de transformación con la inscripción Fenosa en Verín">
+  <figcaption><strong>Verín, Ourense.</strong> La foto ilustra la red de distribución. No acredita la instalación de sensores del proyecto estudiado en este edificio.<br><small><a href="https://commons.wikimedia.org/wiki/File:Transformador_de_Fenosa_en_Ver%C3%ADn.jpg">Estevoaei · Wikimedia Commons</a> · 2021-04-08 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
 
-## Sagunto separa el control remoto de la asistencia al operador
+La distinción tiene una consecuencia económica inmediata. Un aviso puede resultar correcto y llegar demasiado tarde para cambiar una visita ya prevista. Puede confirmar una sospecha que el equipo conocía por otro canal. También puede aportar una indicación útil que cambie el orden de trabajo. Para estimar el efecto adicional del sistema hay que distinguir esas posibilidades y registrar qué decisión se modificó.
 
-**Declaración de la empresa.** En diciembre de 2025 Naturgy comunicó que su centro de Sagunto supervisaba y operaba en tiempo real sus 17 centrales de ciclo combinado en España, coordinando arranques y paradas. El informe anual distingue ese centro operativo de dos trabajos de IA: la implantación en 2025 de Azure Machine Learning para que el equipo de analítica térmica desarrolle modelos predictivos de activos críticos, y un proyecto de asistencia al operador, con listas de comprobación y consultas en lenguaje natural. La presentación de resultados cifra en unos 3.500 los arranques de 2025, frente a 700 en 2019. Es actividad de la flota, sin una cifra de arranques asistidos o delegados al modelo. El mismo negocio tuvo más demanda de servicios de ajuste y contabilizó en 2025 un efecto positivo extraordinario de €146 millones en EBITDA por la recuperación del impuesto de hidrocarburos. [Naturgy, CCR de Sagunto, 15 de diciembre de 2025](https://www.naturgy.com/notas-de-prensa/naturgy-centraliza-la-operacion-de-todos-sus-ciclos-combinados-en-espana-en-un-centro-de-control-remoto-ccr-pionero-a-nivel-mundial/) · [Naturgy, consolidado 2025, p. 299 del PDF, «Generación Térmica España»](https://www.naturgy.com/files/Naturgy_CCAA_Conso_2025_ES.pdf#page=299) · [Naturgy ante la CNMV, presentación FY25, p. 29](https://www.cnmv.es/webservices/verdocumento/ver?t=%7B3c56a5f7-c5cd-49ae-8354-e33e652e375c%7D#page=29) · [Naturgy ante la CNMV, informe FY25, p. 15](https://www.cnmv.es/webservices/verdocumento/ver?t=%7Be8855c9d-c773-49d9-b0a9-cbefd9a1d74d%7D#page=15)
+{{ include_html("snippets/analisis-de-empresas/naturgy/red.html", anim_shell="on") }}
 
-**Declaración de la empresa.** El estado de sostenibilidad de 2025 describe FactorIA como centro de referencia para extender la adopción y Digital Academy como vía para formar al personal en competencias de datos y tecnología. La decisión crítica en Sagunto sigue mereciendo un registro separado: la compañía describe asistencia al operador, sin ofrecer el número de recomendaciones aceptadas o rechazadas, el protocolo de intervención ni evidencia de que el modelo pueda autorizar un arranque. [Naturgy, consolidado 2025, p. 658 del PDF, «FactorIA & Digital Academy»](https://www.naturgy.com/files/Naturgy_CCAA_Conso_2025_ES.pdf#page=658) · [Naturgy, consolidado 2025, p. 299 del PDF](https://www.naturgy.com/files/Naturgy_CCAA_Conso_2025_ES.pdf#page=299)
+UFD informa de más de tres millones de contadores monitorizados y decenas de inspecciones dirigidas cada semana. En la primera página del caso, el alcance de los sensores de red se expresa de otra manera. Cubren el 50 % de la red y permiten supervisar la electricidad del 75 % de los clientes de UFD. Son medidas de cobertura diferentes. No indican cuántos contadores generaron una alerta ni cuántas visitas terminaron con un hallazgo confirmado. [UFD y E.DSO, pp. 1 y 3][edso]
 
-## Los minutos de interrupción también dependen de la obra física
+La cobertura condiciona la comparación. Los clientes observados pueden concentrarse en zonas donde resulta más fácil conectar datos o donde la distribuidora tiene más experiencia de intervención. Si el rendimiento cambia entre áreas, la media de los casos seleccionados puede ofrecer una imagen poco representativa del conjunto. Para extender la solución hace falta conocer el número de puntos elegibles, los efectivamente observados y los casos para los que la información fue utilizable.
 
-**Hecho documentado y declaración de la empresa.** El TIEPI suma la duración de las interrupciones de más de tres minutos ponderada por la potencia afectada y la normaliza por la potencia del perímetro de media tensión que define la norma. UFD comunicó para Galicia 43,8 minutos en 2025 y una mejora del 13 % respecto a cinco años antes. En noviembre del mismo año entró en servicio un tramo subterráneo de 3,9 km en la línea Mourente–Pontesampaio, que sustituyó el doble circuito aéreo. UFD documentó una inversión total en la obra de más de €5 millones y terminó el desmontaje y la reposición en junio de 2026. Soterrar la línea cambia su exposición a temporales. El indicador regional no desglosa el impacto de esa actuación. [BOE, Real Decreto 1955/2000, art. 100](https://www.boe.es/buscar/pdf/2000/BOE-A-2000-24019-consolidado.pdf#page=35) · [UFD, obra y TIEPI de Galicia, 17 de junio de 2026](https://www.naturgy.com/notas-de-prensa/ufd-culmina-el-soterramiento-de-la-linea-de-alta-tension-mourente-pontesampaio-en-pontevedra-tras-una-inversion-superior-a-5-millones-de-euros/)
+## El significado pendiente del 95 %
 
-**Objetivo anunciado y declaración de la empresa.** El plan 2025–2027 contemplaba €6.400 millones de inversión, con €3.300 millones para redes de distribución en marcos regulatorios con remuneración visible. Hasta septiembre de 2026 el grupo invirtió €1.281 millones, principalmente en redes y renovables. Son importes con periodos y perímetros distintos. Ninguno desglosa licencias, capturas, revisión humana u otros costes específicos de IA. [Naturgy, informe anual 2024, plan de inversiones, p. 131 del PDF](https://www.naturgy.com/app/uploads/2025/02/CCAA-Individuales-y-Consolidadas-NATURGY-2024.pdf#page=131) · [Naturgy, resultados 9M26, 29 de octubre](https://www.naturgy.com/notas-de-prensa/naturgy-mejora-su-beneficio-neto-un-5-en-los-nueve-primeros-meses-de-2026/)
+La última página del caso atribuye al sistema un 95 % de exactitud y menciona la generación de decenas de inspecciones dirigidas semanales. La publicación no identifica la muestra, el periodo ni la fórmula utilizada. Tampoco ofrece una tabla que separe alertas confirmadas, alertas descartadas y casos que el sistema no señaló. Sin esos datos, el lector no puede saber qué proporción del fraude existente se detectó ni qué probabilidad tiene una alerta de terminar en un hallazgo. [UFD y E.DSO, p. 3][edso]
 
-**Escenario propio, 2027–2028.** En inspección de redes, compararíamos circuitos equivalentes por terreno, clima y antigüedad, con el proceso anterior y con revisión asistida. Registraríamos alertas, defectos confirmados en visitas, una muestra de activos sin alerta, órdenes cerradas y costes por hallazgo confirmado. En generación mediríamos arranques elegibles y asistidos por separado, con tiempo, incidencias y confirmación del operador. Si solo aumentan las fotografías o alertas, mientras el coste por hallazgo y la resolución se mantienen, la evidencia favorecería una mejora de cobertura antes que una mejora operativa atribuible al modelo. [UFD y E.DSO, sistema de inspecciones dirigidas](https://www.edsoforsmartgrids.eu/content/uploads/2025/06/17.-e.dso-success-cases_ufd_fraud_detection-v1.0.pdf) · [Naturgy, consolidado 2025, p. 299 del PDF](https://www.naturgy.com/files/Naturgy_CCAA_Conso_2025_ES.pdf#page=299)
+Son dos preguntas con denominadores distintos. Para medir la precisión de las alertas se necesita conocer cuántas resultaron correctas entre las revisadas. Para medir la sensibilidad se necesita estimar cuántos casos reales había, incluidos los que no produjeron alerta. Si solo se visitan los puntos señalados por el modelo, la primera medida puede llegar a observarse. La segunda queda abierta sin una muestra representativa de puntos no señalados.
+
+Pensemos en dos sistemas que comunican el mismo porcentaje de acierto entre las visitas que seleccionan. Uno podría identificar una fracción pequeña de los casos existentes y el otro una mucho mayor. La diferencia afectaría al valor económico recuperado y al trabajo que queda pendiente. También importa el coste de cada visita. Una selección que concentra casos complejos puede tener un porcentaje alto de confirmaciones y exigir más tiempo por expediente.
+
+{{ include_html("snippets/analisis-de-empresas/naturgy/avisos.html", anim_shell="on") }}
+
+El balance corporativo de 2025 permite ver la escala del trabajo antifraude de UFD. La empresa comunicó más de 46.800 actuaciones, cerca de 13.300 expedientes abiertos y 149 GWh de energía recuperada, un 12 % más que el año anterior. Son resultados del conjunto del plan antifraude. El comunicado no atribuye cada actuación, expediente o GWh a Ariadna Grid. Un expediente abierto requiere seguimiento y no equivale por sí mismo a una detección confirmada del modelo. [Naturgy, balance antifraude de 2025][fraud]
+
+Dividir los expedientes por las actuaciones daría una relación entre dos recuentos generales. No reconstruiría el 95 % ni mediría la sensibilidad. Tampoco bastaría para valorar la energía recuperada en euros de caja para UFD. Habría que conocer los criterios de regularización, los importes efectivamente cobrados y el tratamiento económico de las pérdidas dentro del marco aplicable.
+
+## Cuánto cuesta un hallazgo adicional
+
+Una cuenta ilustrativa muestra por qué la decisión puede cambiar cuando se incluyen los costes de revisión. Supongamos que el método habitual confirma 20 hallazgos después de 100 visitas a 100 euros cada una. El coste total de campo sería de 10.000 euros y el coste por hallazgo, de 500 euros. El ejemplo utiliza supuestos de cálculo. No representa una medición de UFD.
+
+Con selección asistida podrían hacerse 80 visitas por 8.000 euros. Si se confirmaran 24 hallazgos y revisar las alertas y mantener el modelo costara otros 3.000 euros, el coste por hallazgo sería de unos 458 euros. El ahorro unitario sería modesto, aunque el número de hallazgos aumentaría. Si la revisión solo confirmara 18, el mismo gasto de 11.000 euros elevaría el coste por hallazgo a unos 611 euros. El cambio de resultado nace de las confirmaciones, no de la cantidad de alertas emitidas.
+
+La comparación necesita un horizonte común. Una visita puede producir un hallazgo que tarde meses en resolverse. Si se compara un periodo con expedientes maduros con otro de casos recién abiertos, el coste unitario puede resultar engañoso. Conviene seguir cohortes de visitas hasta su resolución y declarar los casos pendientes. Los costes de personal, desplazamiento, revisión, datos y soporte deben registrarse con el mismo criterio en ambos métodos.
+
+Hay otra posibilidad. El sistema puede reducir el coste por hallazgo y dejar sin identificar más casos de valor elevado. Una dirección que evalúe únicamente el coste unitario podría elegir una opción que disminuyera el valor total recuperado. Por eso interesa medir también la energía asociada a hallazgos confirmados, la resolución efectiva y las omisiones estimadas. El resultado debe expresarse sobre el conjunto de casos elegibles y durante un periodo definido.
+
+{{ include_html("snippets/analisis-de-empresas/naturgy/coste.html", anim_shell="on") }}
+
+El beneficio para el sistema eléctrico y el resultado para la empresa pueden diferir. Reducir pérdidas o regularizar consumos tiene consecuencias para clientes, distribuidora y sistema. La valoración empresarial requiere identificar quién soporta cada coste y cómo se reconoce el resultado. Una cantidad de energía recuperada no constituye automáticamente un margen equivalente para el accionista. Para calcularlo se necesitan precios, reglas de liquidación y flujos efectivamente atribuibles.
+
+## Fotografiar la red y cerrar una orden
+
+Naturgy ha descrito otra línea de trabajo en la inspección de redes. En 2021 anunció un acuerdo con eSmart Systems para utilizar Grid Vision en el proyecto DALI. La compañía preveía tratar unos 2,5 millones de imágenes de líneas aéreas y adaptar progresivamente los modelos a las características de UFD. La cifra anunciada mide el alcance previsto de imágenes. El comunicado no informa de cuántas acabaron revisadas, de cuántos defectos se confirmaron ni de cuántas órdenes cambiaron. [Naturgy, acuerdo con eSmart Systems, septiembre de 2021][grid]
+
+El informe anual de 2025 presenta MARVIN-24, un proyecto de Fuvex para ampliar la productividad de la inspección aérea. Naturgy sitúa en más de 20.000 km la distancia inspeccionada desde 2022 junto con UFD y describe una productividad de 30 a 40 km diarios. Para la nueva aeronave plantea hasta 200 km al día y una reducción de costes operativos de hasta el 50 %. Los pilotos de validación previstos cubren 800 km de líneas eléctricas y 200 km de gasoductos. Las cifras de productividad y reducción de costes son objetivos del proyecto. [Naturgy, informe 2025, pp. 299 y 656][annual]
+
+{{ include_html("snippets/analisis-de-empresas/naturgy/imagenes.html", anim_shell="on") }}
+
+La distancia recorrida permite valorar la cobertura de captura. El análisis de imágenes tiene otro denominador. Una misma zona puede producir muchas imágenes y un hallazgo puede requerir revisar varias. Para conectar las dos actividades habría que conocer qué kilómetros generaron material utilizable, qué imágenes se analizaron y qué hallazgos llegaron a confirmarse. Las fuentes revisadas no vinculan los 20.000 km a un volumen concreto procesado por Grid Vision.
+
+Una mejora de productividad aérea puede resultar valiosa aunque la interpretación posterior siga siendo costosa. Si aumenta el material disponible más deprisa que la capacidad de revisión, se acumulará trabajo pendiente. Si los hallazgos confirmados no se convierten en decisiones de mantenimiento, el efecto sobre los costes y la continuidad del servicio puede tardar en aparecer. Una evaluación completa seguiría los hallazgos desde su identificación hasta el cierre de la orden, con la persona responsable de validar cada decisión.
+
+## Sagunto y el límite de la asistencia
+
+La generación térmica ofrece un caso distinto. En diciembre de 2025 Naturgy comunicó que su centro de control de Sagunto supervisaba y operaba en tiempo real sus 17 centrales de ciclo combinado en España. El centro coordina una flota que ha aumentado su actividad de arranque. La presentación de resultados de 2025 cifra los arranques en unos 3.500, frente a 700 en 2019. Es una medida de actividad de la flota completa. [Naturgy, centro de Sagunto][sagunto] · [Resultados FY25, p. 29][fy25]
+
+El informe anual distingue la implantación de Azure Machine Learning para desarrollar modelos predictivos de activos críticos y los proyectos piloto de asistencia al operador del centro. Estos últimos se orientan a listas de seguimiento y consultas en lenguaje natural. La empresa expresa el objetivo de anticipar fallos y mejorar el mantenimiento. El documento no publica el número de arranques asistidos, recomendaciones aceptadas o incidencias evitadas. Tampoco acredita que un modelo tenga autoridad para autorizar un arranque. [Naturgy, informe 2025, pp. 299 y 659][annual]
+
+El volumen de arranques puede justificar que la dirección examine cómo se distribuye el tiempo del operador. Para medir la aportación de la asistencia habría que distinguir los arranques elegibles, aquellos en que se utilizó la herramienta y las decisiones que una persona confirmó o modificó. Una lista consultada puede ahorrar tiempo, pero también requerir una revisión adicional. El efecto debe contrastarse con el trabajo habitual y con los resultados de la operación, manteniendo las responsabilidades existentes.
+
+El negocio térmico tuvo además cambios económicos ajenos a la IA. La información de 2025 señala mayor demanda de servicios de ajuste y un efecto extraordinario positivo de 146 millones de euros en EBITDA por la recuperación del impuesto de hidrocarburos. Esos factores afectan a la interpretación de la rentabilidad del negocio. La cifra de arranques no permite asignar al proyecto de asistencia una parte del EBITDA. [Naturgy, informe FY25, p. 15][fyreport]
+
+## La calidad de red tiene varias causas
+
+El TIEPI mide el tiempo de interrupción equivalente de la potencia instalada en media tensión. La norma pondera las interrupciones de más de tres minutos por la potencia afectada y normaliza el resultado por la potencia de referencia. El índice resume la exposición de un conjunto de instalaciones. Un valor de 32 minutos no significa que cada cliente haya sufrido exactamente 32 minutos de corte. [Real Decreto 1955/2000, art. 100][tiepi]
+
+El informe anual de Naturgy recoge un TIEPI de 32,0 minutos en 2025 frente a 32,6 en 2024 para Electricidad España. Una nota corporativa sobre inversiones comunica 31,9 minutos para 2025. La diferencia de una décima entre publicaciones queda sin conciliar. Para estudiar una serie conviene conservar la definición y la fuente de cada dato. Ninguna de las dos cifras identifica el efecto de un modelo concreto. [Naturgy, informe 2025, p. 256][annual] · [Naturgy, inversión en redes de 2025][investment]
+
+En Galicia, UFD comunicó 43,8 minutos en 2025, un 13 % menos que cinco años antes. La empresa documentó también una obra de soterramiento de 3,9 km en la línea Mourente–Pontesampaio, con una inversión superior a cinco millones de euros. El tramo entró en servicio en noviembre de 2025 y los trabajos posteriores finalizaron en junio de 2026. La actuación cambia la exposición física de la línea a temporales. El indicador regional no separa su efecto del de otras obras o de los cambios en la gestión. [UFD, Mourente–Pontesampaio, junio de 2026][galicia]
+
+La lectura empresarial exige distinguir una red mejor observada de una red físicamente reforzada. Ambas pueden mejorar la continuidad y las dos consumen recursos. Si se evalúa un algoritmo durante un periodo con nuevas inversiones físicas, una comparación simple antes y después puede atribuirle mejoras debidas a la infraestructura. El registro de obras, clima y antigüedad de activos permite construir una referencia más comparable.
+
+## El perímetro de las cuentas
+
+En los nueve primeros meses de 2026 Naturgy comunicó 4.380 millones de euros de EBITDA y 1.758 millones de beneficio neto. La inversión fue de unos 1.300 millones, principalmente en redes y renovables. El informe financiero cifra el CAPEX en 1.280 millones y distingue crecimiento y mantenimiento. Son importes del grupo. No constituyen un presupuesto de inteligencia artificial ni permiten calcular el coste de una inspección dirigida. [Naturgy, resultados 9M26][results] · [Informe financiero ante la CNMV, definición de CAPEX][cnmv]
+
+Electricidad España registró 733 millones de euros de EBITDA en ese periodo frente a 565 millones un año antes. Naturgy atribuye la evolución a una mayor base de activos remunerados, al nuevo marco regulatorio de 2026–2031 y a ajustes retroactivos no recurrentes de 126 millones. La tasa de remuneración financiera aumentó cien puntos básicos hasta el 6,58 %. La expansión del resultado tiene así explicaciones financieras y regulatorias explícitas. Las cuentas no aíslan el ahorro de las inspecciones asistidas. [Naturgy, informe 9M26, p. 11][cnmv]
+
+La tabla de inversiones de crecimiento asigna a Electricidad España 85 millones de euros frente a 92 millones en el periodo comparable. Esta cifra excluye otras categorías de inversión. En abril de 2026 UFD anunció un mínimo de 1.218 millones hasta 2029 para reforzar y digitalizar la red española. El plan abarca actuaciones diversas y depende del marco regulatorio. Mezclarlo con el CAPEX de nueve meses produciría una comparación entre un compromiso plurianual y un desembolso de distinto perímetro. [Informe 9M26, inversiones][cnmv] · [Naturgy, plan UFD 2026–2029][plan]
+
+El plan 2025–2027 había contemplado 6.400 millones de inversión de grupo, de los que 3.300 millones correspondían a redes de distribución. Es una previsión anterior y de alcance diferente al plan español de UFD. Ninguna publicación desglosa licencias, capturas, revisión humana y mantenimiento de modelos. Para valorar cada proyecto hace falta una cuenta propia que distinga inversión inicial de gasto recurrente. [Naturgy, informe 2024, plan de inversión, p. 131][plan24]
+
+## La prueba que decidiría una ampliación
+
+Una evaluación de las inspecciones empezaría por fijar zonas y periodos comparables. Cuando sea viable, la selección habitual podría compararse con una selección asistida asignada a grupos semejantes. Habría que conservar las obligaciones y los criterios de revisión vigentes. La comparación registraría visitas previstas y realizadas, hallazgos confirmados, expedientes resueltos, energía asociada y costes completos. También debería revisar una muestra de casos sin alerta para estimar omisiones.
+
+El análisis tendría que ajustar por tipo de activo, zona y cambios en la intensidad de inspección. Si se asignan más recursos a una zona después de activar el sistema, una mejora en el número de hallazgos puede proceder del aumento de trabajo. Si cambia la composición de los casos, el coste por visita puede variar aunque el modelo mantenga su rendimiento. Publicar los denominadores y la incertidumbre permitiría distinguir esas explicaciones.
+
+La hipótesis favorable perdería fuerza si las visitas asistidas no produjeran más hallazgos útiles o si el coste de revisión consumiera el ahorro de campo. También se debilitaría si aparecieran omisiones relevantes en los casos no señalados. Ganaría respaldo si la mejora persistiera en periodos posteriores, cubriera los costes completos y mantuviera una cobertura aceptable. Una muestra pequeña o un seguimiento incompleto podrían dejar la conclusión abierta.
+
+Para la inspección aérea, la prueba seguiría kilómetros captados, imágenes utilizables, hallazgos confirmados y órdenes cerradas. Para Sagunto, seguiría arranques elegibles y asistidos, tiempo de revisión y decisiones confirmadas por el operador. Los tres casos responden a decisiones distintas. Un resultado favorable en uno de ellos ayuda a orientar nuevas preguntas, aunque sus costes y beneficios necesitan medirse por separado.
+
+Naturgy cuenta con FactorIA y Digital Academy como estructuras de adopción y formación descritas en el informe de 2025. Su existencia puede facilitar que los equipos compartan capacidades y criterios de evaluación. La evidencia pública no ofrece una cuenta de retorno por modelo. La siguiente decisión de inversión debería apoyarse en resultados que conecten información, decisión y coste, con una referencia que permita comprobar qué habría ocurrido con el método habitual. [Naturgy, FactorIA y Digital Academy, p. 658][annual]
+
+## También en la colección
+
+- [Cómo valorar una alerta frente a la gestión habitual](06_endesa.md)
+- [La previsión y el coste de una decisión energética](21_acciona.md)
+- [Qué añade una alerta al mantenimiento que ya existía](29_enagas.md)
+
+[edso]: https://www.edsoforsmartgrids.eu/content/uploads/2025/06/17.-e.dso-success-cases_ufd_fraud_detection-v1.0.pdf
+[fraud]: https://www.naturgy.com/notas-de-prensa/naturgy-incrementa-en-un-12-la-energia-recuperada-gracias-a-su-plan-contra-el-fraude-electrico/
+[grid]: https://www.naturgy.com/notas-de-prensa/naturgy-se-alia-con-esmart-systems-para-digitalizar-la-inspeccion-de-sus-lineas-electricas-con-inteligencia-artificial/
+[annual]: https://www.naturgy.com/files/Naturgy_CCAA_Conso_2025_ES.pdf
+[sagunto]: https://www.naturgy.com/notas-de-prensa/naturgy-centraliza-la-operacion-de-todos-sus-ciclos-combinados-en-espana-en-un-centro-de-control-remoto-ccr-pionero-a-nivel-mundial/
+[fy25]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7B3c56a5f7-c5cd-49ae-8354-e33e652e375c%7D#page=29
+[fyreport]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7Be8855c9d-c773-49d9-b0a9-cbefd9a1d74d%7D#page=15
+[tiepi]: https://www.boe.es/buscar/act.php?id=BOE-A-2000-24019#a100
+[investment]: https://www.naturgy.com/notas-de-prensa/naturgy-invirtio-mas-de-400-millones-de-euros-en-2025-en-el-refuerzo-y-digitalizacion-de-sus-redes-electricas-en-espana/
+[galicia]: https://www.naturgy.com/notas-de-prensa/ufd-culmina-el-soterramiento-de-la-linea-de-alta-tension-mourente-pontesampaio-en-pontevedra-tras-una-inversion-superior-a-5-millones-de-euros/
+[results]: https://www.naturgy.com/notas-de-prensa/naturgy-mejora-su-beneficio-neto-un-5-en-los-nueve-primeros-meses-de-2026/
+[cnmv]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7B48d229f3-9f92-4568-abda-511aa583a645%7D
+[plan]: https://www.naturgy.com/notas-de-prensa/naturgy-invertira-un-minimo-de-1-200-millones-de-euros-en-su-red-electrica-en-espana-hasta-2029/
+[plan24]: https://www.naturgy.com/app/uploads/2025/02/CCAA-Individuales-y-Consolidadas-NATURGY-2024.pdf#page=131

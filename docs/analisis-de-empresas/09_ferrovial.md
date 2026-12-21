@@ -1,45 +1,170 @@
 ---
-title: Ferrovial N.V. y la IA que ajusta un peaje
-description: Cómo Cintra añade una corrección temporal de peaje a la tarificación
-  dinámica y qué se puede atribuir a los modelos.
+title: "Ferrovial N.V. y la IA que ajusta un peaje"
+description: "Cómo Cintra añade una corrección temporal de peaje a la tarificación dinámica y qué se puede atribuir a los modelos."
+date: 2026-12-03
 lang: es
 seo_title: "Ferrovial N.V. y la IA que ajusta un peaje"
+video_date: 2026-12-21
+video: 09_ferrovial-video.mp4
+video_poster: 09_ferrovial-video.jpg
+video_title: "Ferrovial N.V. y la IA que ajusta un peaje"
+video_summary: "Cómo Cintra añade una corrección temporal de peaje a la tarificación dinámica y qué se puede atribuir a los modelos."
+video_duration: PT1M12S
+video_captions: 09_ferrovial-video-visual-text.vtt
+video_transcript: 09_ferrovial-video-transcript.html
+video_chapters:
+- name: "Ferrovial · Elegir carril"
+  start: 0
+  end: 18
+- name: "Un ajuste temporal"
+  start: 18
+  end: 36
+- name: "Qué mide LBJ"
+  start: 36
+  end: 54
+- name: "Cómo aislar el efecto"
+  start: 54
+  end: 72
 ---
 
 # Ferrovial N.V. y la IA que ajusta un peaje
 
-Corte documental · 3 de diciembre de 2026.
+_Corte documental · 21 de diciembre de 2026._
 
-**Interpretación propia.** Cuando el tráfico cambia de forma inesperada, Cintra puede dejar que un modelo ajuste temporalmente el precio de acceso a un carril rápido. El sistema toma una decisión que afecta al conductor y al operador en ese momento. La pregunta económica es si la corrección añade valor al peaje dinámico que ya existía, dentro de las condiciones de la concesión. [Cintra, explicación del sistema, 19 de enero de 2022](https://www.ferrovial.com/blog/en/2022/01/how-machine-learning-is-leveling-up-cintras-real-time-dynamic-pricing/) · [TxDOT, carriles de Dallas–Fort Worth](https://www.txdot.gov/discover/toll-roads-managed-lanes/txdot-toll-roads/dallas-fort-worth-area-toll-roads.html)
+## Una decisión antes de entrar al carril
 
-## Del cobro electrónico a la gestión de demanda
+Imaginemos una mañana en Dallas. Una conductora se acerca a un acceso donde puede continuar por los carriles generales o pagar por un trayecto que promete mayor fiabilidad. El precio anunciado cambia con las condiciones del tráfico. Para quien gestiona el carril de pago surge una pregunta difícil. Si los conductores lo eligen menos de lo previsto, ¿conviene bajar el precio, mantenerlo o esperar a que cambie la circulación? Una respuesta equivocada puede dejar capacidad sin utilizar o atraer más vehículos de los que el carril puede absorber. La escena es ilustrativa. No reconstruye una transacción concreta de Cintra.
 
-**Hecho documentado.** En 1999, la provincia de Ontario otorgó a 407 ETR una concesión de 99 años para operar, mantener y cobrar peajes en la autopista. El cobro electrónico permite circular sin barreras: el operador registra los viajes mediante un transpondedor o mediante cámaras cuando no lo detecta. En Texas, el acuerdo de TxDOT con LBJ Infrastructure Group de septiembre de 2009 abarcó diseño, financiación, construcción, operación y mantenimiento. La FHWA fecha la apertura completa del corredor LBJ en septiembre de 2015. Su diseño combina carriles generales gratuitos con carriles de pago cuyo precio varía para gestionar el tráfico. [Infrastructure Ontario, contrato, p. 157](https://www.infrastructureontario.ca/contentassets/cb2cf048813141cda82fbb32e1cc091b/amended_restated_services_agreement_hwy407.pdf#page=157) · [407 ETR, condiciones de facturación](https://407etr.com/en/billing-and-payment-terms) · [TxDOT, acuerdo de LBJ](https://www.txdot.gov/business/road-bridge-maintenance/alternative-delivery/i635/executed-agreements.html) · [FHWA, apertura y alcance de LBJ](https://www.fhwa.dot.gov/ipd/project_profiles/tx_lbj_express.aspx)
+La decisión tiene una historia tecnológica. Antes de incorporar aprendizaje automático, Cintra ya ajustaba los peajes mediante un algoritmo paramétrico. En 2022 explicó que un segundo sistema, Real-Time Propensity Factor, o RTPF, podía modificar temporalmente el precio ante cambios en la propensión de los conductores a utilizar el carril. El control volvía después al algoritmo base. La pregunta empresarial es cuánto añade esa corrección a una tarificación que ya respondía al tráfico. [Cintra, explicación de RTPF, enero de 2022][cintra] · [Ferrovial, ficha de proyecto][rtpf]
 
-**Interpretación propia.** El paso de cobrar por un trayecto a ajustar su precio obliga a saber qué alternativas tiene el conductor en cada acceso. Una concesión de décadas hace valioso aprender del mismo corredor con el tiempo. También impone un límite a la réplica: dos autopistas pueden disponer de transpondedores y pórticos similares y tener reglas de fijación de precios, objetivos de servicio y decisiones de los conductores diferentes. [Ferrovial, proyecto RTPF, «Finding More Efficient Solutions»](https://www.ferrovial.com/en-ca/business/projects/real-time-propensity-factor/) · [Ferrovial ante la CNMV, Fact Book 2025, p. 36, condiciones por proyecto](https://www.cnmv.es/webservices/verdocumento/ver?t=%7B8672430e-9947-42ce-89b9-11b1f9666575%7D#page=36)
-
-## Cuando el algoritmo base cede el control
-
-**Declaración de la empresa.** El algoritmo paramétrico ya ajustaba automáticamente el peaje según velocidad, densidad y flujo. La ficha de Ferrovial describe un cálculo cada cinco minutos y sitúa en 2019 la identificación de anomalías en la proporción de tráfico que elegía los carriles de pago. RTPF (*Real-Time Propensity Factor*) añade un segundo cálculo: para niveles comparables de precio, ahorro de tiempo y hora, busca cambios en la propensión a elegir el carril. Entre las variables adicionales cita el porcentaje de camiones y la congestión en el punto de decisión. Las entradas se modelan por separado. Ferrovial identifica a BigML como colaborador de Cintra US desde 2018 y describe el uso de datos de sensores y vehículos. [Ferrovial, ficha de RTPF](https://www.ferrovial.com/en-ca/business/projects/real-time-propensity-factor/) · [Ferrovial y BigML, «Business Problem» y «Key Features»](https://www.ferrovial.com/en/south-summit/bigml/)
-
-**Declaración de la empresa.** En enero de 2022 Cintra dijo que utilizaba RTPF en LBJ, NTE y 35W TEXpress, en Dallas–Fort Worth. Describió un factor que podía subir o bajar el precio temporalmente y devolver el control al algoritmo paramétrico. Extenderlo a las cuatro concesiones estadounidenses con precio dinámico de aquel momento era una intención. La ficha de proyecto describe propuestas de ajuste durante la introducción en producción. La página de BigML dice que el personal puede revisar los datos del pórtico y volver a ejecutar el flujo. Es una facultad de supervisión de datos. Sigue sin acreditarse públicamente quién autoriza la intervención del modelo, qué umbrales la activan y qué procedimiento se aplica si falla una entrada. [Cintra, «Introducing RTPF» y «Rolling it out», 19 de enero de 2022](https://www.ferrovial.com/blog/en/2022/01/how-machine-learning-is-leveling-up-cintras-real-time-dynamic-pricing/) · [Ferrovial y BigML, «Key Features»](https://www.ferrovial.com/en/south-summit/bigml/)
-
-**Hecho documentado.** TxDOT describe 50 mph como objetivo de diseño para los carriles gestionados de pago. El marco contempla un tope flexible en el precio: en condiciones de tráfico definidas, el *Mandatory Mode* puede forzar un precio por encima del tope para mantener el nivel de servicio. Son dos restricciones relevantes al juzgar un sistema cuyo operador cobra por cada transacción. [TxDOT, «TEXpress Lanes System»](https://www.txdot.gov/discover/toll-roads-managed-lanes/txdot-toll-roads/dallas-fort-worth-area-toll-roads.html) · [Ferrovial ante la CNMV, resultados 9M26, p. 5, nota 1](https://www.cnmv.es/webservices/verdocumento/ver?t=%7B35f71f61-c56a-45ce-938c-be308b18e018%7D#page=5)
+El negocio ofrece cifras recientes para situar la pregunta. En los primeros nueve meses de 2026, LBJ registró 36,1 millones de transacciones y un ingreso medio de 5,8 dólares por transacción. Son datos de la concesión completa. Para conocer el retorno del modelo habría que identificar qué decisiones cambió, qué ingresos o costes produjo esa diferencia y qué habría ocurrido con el algoritmo anterior. [Ferrovial, resultados 9M 2026, diap. 5][results]
 
 {{ include_html("snippets/analisis-de-empresas/ferrovial/peaje.html") }}
 
-## Qué indican 36,1 millones de transacciones
+## La infraestructura decide qué se puede vender
 
-**Declaración de la empresa.** En los primeros nueve meses de 2026, LBJ registró 36,1 millones de transacciones frente a 34,8 millones un año antes. El ingreso medio por transacción fue de USD 5,8 frente a USD 5,2, un aumento del 12,0 % según Ferrovial. La compañía identifica como factores la mayor presencia de vehículos pesados y las mejoras tecnológicas de 2025 en la clasificación de vehículos. También señala que en el tercer trimestre la conclusión de una vía de acceso impulsó el uso del corredor y que los mayores gastos de seguros y TI afectaron al margen. Los otros dos corredores muestran por qué conviene separar volumen e ingreso unitario: en el periodo NTE tuvo un 2,2 % menos de transacciones y un 17,1 % más de ingreso por transacción, mientras NTE 35W registró −0,2 % y +15,6 %, respectivamente. El informe menciona más episodios de *Mandatory Mode* en ambos. [Ferrovial ante la CNMV, resultados 9M26, p. 5, «DFW Managed Lanes»](https://www.cnmv.es/webservices/verdocumento/ver?t=%7B35f71f61-c56a-45ce-938c-be308b18e018%7D#page=5) · [Ferrovial ante la SEC, presentación 9M26, diapositiva 5](https://www.sec.gov/Archives/edgar/data/1468522/000162828026067625/a9m2026-ferrovialoperati.htm)
+Un peaje electrónico puede registrar un trayecto sin obligar al conductor a detenerse ante una barrera. La autopista 407 ETR de Ontario ofrece un ejemplo de infraestructura con cobro electrónico y una concesión de larga duración. El acuerdo de 1999 estableció un periodo de 99 años. El operador identifica viajes mediante transpondedores o imágenes de matrícula según las condiciones de facturación. Ese sistema de cobro permite registrar el uso. La decisión sobre cuánto cobrar depende además de las reglas y tarifas aplicables. [Infrastructure Ontario, acuerdo de la 407, p. 157][ontario] · [407 ETR, condiciones de facturación][billing]
 
-**Declaración de la empresa.** Ferrovial presenta $1,5 millones de inversión en innovación para RTPF y un periodo de recuperación de dos a cuatro años. La ficha carece de fechas de los flujos, base de cálculo y desglose de licencias, sensores, validación y mantenimiento. La serie de LBJ mide todas las transacciones que reporta la concesión, incluidas las que pudieron ocurrir con el algoritmo base. No se publica cuántas estuvieron expuestas a RTPF, un grupo de comparación ni el beneficio neto realizado del proyecto. [Ferrovial, ficha RTPF, «Innovation Investment» y «Payback»](https://www.ferrovial.com/en-ca/business/projects/real-time-propensity-factor/) · [Ferrovial ante la CNMV, resultados 9M26, p. 5](https://www.cnmv.es/webservices/verdocumento/ver?t=%7B35f71f61-c56a-45ce-938c-be308b18e018%7D#page=5)
+<figure>
+  <img src="/assets/images/ferrovial/ontario.jpg" width="1440" height="1080" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Autopista 407 ETR en el enlace con la 401 en Ontario">
+  <figcaption><strong>407 ETR, Ontario.</strong> La autopista canadiense ilustra la historia del cobro electrónico. Los carriles con RTPF descritos por Cintra están en Texas.<br><small><a href="https://commons.wikimedia.org/wiki/File:Highway_407ETR_at_Highway_401.jpg">Haljackey · Wikimedia Commons</a> · 2013-06-17 · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
 
-## De un proyecto a la cartera
+En Texas, los carriles gestionados de la red TEXpress ofrecen una elección diferente. Los usuarios pueden permanecer en los carriles generales gratuitos o acceder a carriles de pago. TxDOT describe un objetivo de velocidad de 50 millas por hora para los carriles gestionados. La tarifa variable ayuda a regular cuántos vehículos eligen esa opción. El valor para el conductor depende de las condiciones de ambas alternativas y del precio que ve antes de entrar. [TxDOT, TEXpress y carreteras de peaje de Dallas–Fort Worth][txdot]
 
-**Hecho documentado.** El 30 de abril de 2026 Ferrovial SE se convirtió en Ferrovial N.V. A septiembre, Ferrovial declaraba una participación del 54,60 % en LBJ, consolidada globalmente, y del 48,29 % en 407 ETR, contabilizada por puesta en equivalencia. La participación en 407 ETR aumentó en junio de 2025 del 43,23 % al 48,29 % mediante una compra de CAD 1.990 millones. El activo reportó CAD 1.790 millones de ingresos, con un aumento del 18,4 % interanual pese a que los kilómetros recorridos por vehículos cayeron un 1,7 %. Ferrovial explica que la subida de las tarifas de enero de 2026 fue el principal motor de los ingresos por peaje del activo. El 30 de septiembre comunicó el cierre comercial de la I-24 en Tennessee. El 15 de octubre el consorcio liderado por Ferrovial fue seleccionado para la I-285 East en Georgia, donde GDOT situaba el cierre comercial en diciembre como hito previsto. Se trata de fases contractuales distintas. En la I-24, Ferrovial cifra en USD 21.000 millones el valor presente de los pagos a TDOT. El reparto de los ingresos que excedan el caso base se añade a esos pagos. La cifra mide compromisos de la concesión y excluye ese reparto. [Ferrovial, informe integrado 2025, p. 33](https://static.ferrovial.com/wp-content/uploads/2026/02/25231840/iai-2025-ferrovial.pdf#page=33) · [Ferrovial ante la SEC, I-24, diapositiva 3](https://www.sec.gov/Archives/edgar/data/1468522/000146852226000077/prslideeng.htm) · [Ferrovial, identidad societaria](https://www.ferrovial.com/en/ir-shareholders/financial-information/integrated-annual-report/) · [Ferrovial ante la SEC, resultados 9M26, «Highways»](https://www.sec.gov/Archives/edgar/data/1468522/000162828026067625/ferrovial-9m2026operatin.htm) · [I-24, Form 6-K](https://www.sec.gov/Archives/edgar/data/1468522/000146852226000069/a6kclosei-24choicelanesten.htm) · [GDOT, I-285 East](https://www.dot.ga.gov/systems/ProjectDocuments/Projects/0013914/0013914_FactSheet.pdf#page=3)
+El acuerdo de LBJ se firmó en 2009 y la apertura completa del corredor se produjo en septiembre de 2015. La concesión cubre actividades de diseño, financiación, construcción, operación y mantenimiento. Cuando Cintra sitúa en 2019 el trabajo sobre anomalías de elección, ya existía una infraestructura con años de operación. El proyecto de aprendizaje automático se apoyó en esa base de datos y de experiencia. La historia importa para valorar el coste de reproducirlo en otra carretera. [TxDOT, acuerdos LBJ][lbj] · [FHWA, ficha LBJ][fhwa] · [Ferrovial, RTPF][rtpf]
 
-**Declaración de la empresa.** Sentinel muestra otra fase de adopción. El consorcio de Ferrovial Construcción, Adif, Alstom e Insitu arrancó en julio de 2016 con un presupuesto de €1,44 millones, incluidos €646.000 de cofinanciación FEDER. Probó en dos líneas en 2018 la captura móvil de datos con LiDAR, cámaras y GPS a 80 km/h para identificar elementos de vía y alimentar un inventario georreferenciado. La ficha describe un prototipo precomercial y un inventario que puede consultar el personal de mantenimiento. Falta evidencia sobre la frecuencia con que el sistema provocó o cambió una orden de trabajo. [Ferrovial, Sentinel, «pruebas de validación»](https://www.ferrovial.com/es-es/negocio/proyectos/sentinel-sistema-inteligente-lineas-ferrocarril/)
+Una concesión de décadas puede acumular información sobre horas punta, composición del tráfico y respuesta a distintos precios. También tiene obligaciones que limitan la decisión comercial. Un precio que maximice ingresos en un intervalo puede atraer demasiados vehículos o incumplir objetivos de servicio. Un precio muy alto puede preservar la velocidad y reducir el número de usuarios. El resultado depende del equilibrio entre capacidad, demanda y condiciones del contrato.
 
-## Qué tendría que demostrar la próxima concesión
+La diferencia entre carreteras limita la comparación. La 407 ETR y los carriles de Texas pueden registrar viajes electrónicamente, pero las alternativas gratuitas, las reglas tarifarias y la estructura de propiedad son distintas. Tampoco hay evidencia en las fuentes revisadas de que la 407 utilice RTPF. Su utilidad aquí consiste en mostrar cuánto puede cambiar el ingreso de una concesión por decisiones tarifarias ajenas al modelo analizado.
 
-**Escenario propio, 2027–2028.** Antes de replicar RTPF, compararíamos el algoritmo base y su versión con RTPF en los corredores de Texas donde se declaró su uso. Emparejaríamos ventanas por acceso, franja, vehículo, incidentes, obras y estado del tope. Mediríamos fiabilidad de viaje, proporción de tráfico que elige el carril de pago sobre el tráfico con acceso a ambas opciones y costes de operación del modelo. La concesionaria podría recaudar más mientras el conductor paga más por la misma fiabilidad. Si el incremento desaparece al ajustar por mezcla, cambios tarifarios y capacidad, o si aumenta el precio sin mejorar la fiabilidad ni reducir costes, la tesis de una mejora operativa atribuible al modelo perdería fuerza. [TxDOT, objetivo de velocidad y opciones de circulación](https://www.txdot.gov/discover/toll-roads-managed-lanes/txdot-toll-roads/dallas-fort-worth-area-toll-roads.html) · [Ferrovial ante la CNMV, resultados 9M26, p. 5](https://www.cnmv.es/webservices/verdocumento/ver?t=%7B35f71f61-c56a-45ce-938c-be308b18e018%7D#page=5)
+## Dos algoritmos y una intervención temporal
+
+El algoritmo base de Cintra ya respondía automáticamente a la velocidad, densidad y flujo. La ficha de Ferrovial describe un cálculo del precio cada cinco minutos. Esa frecuencia permite ajustar la tarifa conforme cambia la circulación. El algoritmo utiliza variables observables y reglas que el operador puede explicar. Para evaluar cualquier mejora posterior, esa capacidad constituye la referencia económica inicial. [Ferrovial, ficha de RTPF][rtpf] · [Cintra, «Introducing RTPF»][cintra]
+
+La dificultad aparece cuando conductores que encuentran precios, ahorros de tiempo y horas parecidos toman decisiones diferentes. Una explicación posible es que las condiciones alrededor del acceso cambien la percepción del viaje. El porcentaje de camiones o la congestión en el punto de decisión pueden aportar información que la velocidad media del corredor recoge de forma imperfecta. Ferrovial describe modelos separados por entrada, capaces de buscar anomalías en la proporción de tráfico que elige el carril. [Ferrovial, «Finding More Efficient Solutions»][rtpf]
+
+{{ include_html("snippets/analisis-de-empresas/ferrovial/avisos.html", anim_shell="on") }}
+
+RTPF añade una corrección basada en esas señales. Según Cintra, cuando detecta una variación inusual de la propensión, el sistema puede subir o bajar temporalmente el precio y devolver después el control al algoritmo paramétrico. La ficha del proyecto habla de propuestas de ajuste durante la incorporación del flujo a producción. La explicación de 2022 describe una intervención automática. Las dos publicaciones corresponden a momentos y grados de detalle diferentes. [Cintra, «Introducing RTPF» y «Rolling it out»][cintra] · [Ferrovial, RTPF][rtpf]
+
+La compañía declaró en enero de 2022 que utilizaba el sistema en LBJ, NTE y 35W TEXpress. La extensión prevista a otra concesión estadounidense era una intención de aquel momento. La evidencia examinada no permite dar por hecho que todos los activos actuales utilicen el modelo. Tampoco publica una relación de fechas de activación por acceso, versión de software o proporción de transacciones sujetas a una corrección.
+
+Ferrovial identifica a BigML como colaborador de Cintra US desde 2018. La página conjunta describe datos de sensores y vehículos, modelos por pórtico y la posibilidad de que el personal revise los datos y vuelva a ejecutar el flujo. Esa capacidad de revisión es relevante para el coste de mantener el sistema. Quedan sin documentar los umbrales de intervención, las autorizaciones concretas y el procedimiento cuando falla una entrada. La devolución al algoritmo base descrita por Cintra tampoco acredita un retorno manual para cada situación. [Ferrovial y BigML, «Business Problem» y «Key Features»][bigml]
+
+## El precio tiene límites de servicio
+
+TxDOT fija como objetivo de diseño una velocidad de 50 mph en los carriles gestionados. Ferrovial explica que el marco contempla un tope flexible para las tarifas. En determinadas condiciones, el Mandatory Mode obliga a superar ese tope para mantener el nivel mínimo de servicio. La regla importa porque un ingreso medio mayor puede proceder de situaciones en las que las condiciones contractuales fuerzan el precio. [TxDOT, «TEXpress Lanes System»][txdot] · [Ferrovial, resultados 9M 2026, nota 1 de la diap. 5][results]
+
+El modo obligatorio y RTPF responden a preguntas distintas. El primero se relaciona con el cumplimiento de un nivel de servicio bajo restricciones de tráfico. El segundo pretende ajustar la tarifa cuando la elección de los usuarios se desvía de lo esperado. Ambos pueden afectar al precio observado. Una evaluación que atribuya al modelo todos los aumentos de tarifa mezclaría mecanismos diferentes.
+
+También importa el efecto sobre los carriles gratuitos. Si una bajada de precio atrae vehículos que antes viajaban por la vía general, puede mejorar la utilización del carril de pago. El impacto total dependerá de la congestión en ambos y de las entradas disponibles. La mejora de ingresos del operador puede coincidir con una ganancia de tiempo para usuarios o con un precio mayor por un servicio similar. Medir solo el ingreso deja abierta esa diferencia.
+
+Una comparación útil tendría que conservar las restricciones de servicio y de precio en ambos escenarios. Si el algoritmo base se evalúa con un tope que en la práctica se supera por Mandatory Mode, el resultado no representa una alternativa viable. Si se compara una hora de congestión intensa con otra de circulación fluida, la diferencia puede reflejar la demanda. El marco contractual forma parte del cálculo económico.
+
+## Qué dicen las cuentas de LBJ
+
+En enero–septiembre de 2026, LBJ registró 36,1 millones de transacciones frente a 34,8 millones un año antes. El crecimiento publicado fue del 3,9 %. El ingreso medio por transacción pasó de 5,2 a 5,8 dólares. Ferrovial calcula un aumento del 12,0 % con las cifras sin redondear. Los ingresos del activo alcanzaron 211 millones de dólares frente a 181 millones y el EBITDA ajustado 176 millones frente a 152 millones. Son cifras del 100 % del activo. [Ferrovial, resultados 9M 2026, diap. 5][results]
+
+La compañía atribuye parte del aumento del ingreso unitario a una mezcla favorable con más vehículos pesados y a mejoras tecnológicas de 2025 que perfeccionaron su clasificación. La conclusión de una vía de acceso de I-635 favoreció el uso de LBJ durante el tercer trimestre. Los mayores costes de seguros y tecnología afectaron al margen trimestral. El informe ofrece así varias explicaciones para cambios que, a primera vista, podrían parecer una sola historia de precios.
+
+Los otros corredores de Dallas–Fort Worth muestran la importancia de separar volumen y valor unitario. En NTE las transacciones disminuyeron un 2,2 % mientras el ingreso por transacción aumentó un 17,1 %. En NTE 35W las variaciones fueron −0,2 % y +15,6 %. Ferrovial menciona más episodios de Mandatory Mode en ambos y restricciones de capacidad en algunos tramos de 35W. Una tarifa media mayor puede coexistir con menos viajes. [Ferrovial, resultados 9M 2026, diap. 4–6][results]
+
+{{ include_html("snippets/analisis-de-empresas/ferrovial/corredores.html", anim_shell="on") }}
+
+El informe financiero sirve para valorar el negocio de las concesiones. Su denominador incluye todas las transacciones reportadas, con independencia de que RTPF haya intervenido. No identifica los intervalos en que el modelo cambió el precio, la tarifa que habría aplicado el algoritmo base ni el ingreso resultante en ese escenario. Multiplicar la diferencia de ingreso medio por las transacciones actuales atribuiría al modelo efectos de mezcla, clasificación, reglas y tráfico.
+
+La clasificación de vehículos ilustra el problema. Si un vehículo se identifica mejor y paga la tarifa que le corresponde, aumenta el ingreso registrado sin que haya cambiado la predicción de demanda. Esa mejora puede tener valor económico propio. Para estimar RTPF habría que comparar periodos con criterios de clasificación equivalentes o corregir explícitamente el cambio.
+
+## Cuánto tendría que producir el modelo
+
+La ficha de Ferrovial identifica 1,5 millones de dólares de inversión en innovación y un plazo de recuperación de dos a cuatro años. La cabecera sitúa el proyecto en 2019. La empresa no publica en esa ficha el calendario de desembolsos, los flujos netos utilizados para calcular el plazo ni el reparto entre licencias, integración, datos y mantenimiento. El plazo expresa una expectativa de recuperación cuya base no puede reconstruirse con la información disponible. [Ferrovial, cabecera de métricas RTPF][rtpf]
+
+{{ include_html("snippets/analisis-de-empresas/ferrovial/limites.html", anim_shell="on") }}
+
+Una cuenta sencilla permite entender el orden de magnitud. Si una inversión de 1,5 millones se recuperase en cuatro años mediante flujos anuales constantes, necesitaría 375.000 dólares netos al año. En dos años necesitaría 750.000. El cálculo divide el desembolso inicial por el plazo y omite descuento, impuestos y variaciones de flujo. Es una condición ilustrativa de recuperación simple. No demuestra que Ferrovial haya generado esos importes ni que la cifra publicada incluya todos los costes.
+
+Supongamos ahora un corredor hipotético con un millón de transacciones anuales expuestas a decisiones en las que RTPF podría intervenir. Tras comparar con el algoritmo base bajo condiciones equivalentes, imaginemos que el sistema añade 0,60 dólares de ingreso por transacción expuesta. El ingreso incremental sería de 600.000 dólares. Si el coste adicional anual de operación, revisión y soporte fuera de 150.000, quedarían 450.000 antes de recuperar la inversión inicial. Con un desembolso de 1,5 millones, la recuperación simple sería de unos 3,3 años.
+
+La hipótesis cambia si solo 0,20 dólares por transacción son atribuibles al modelo. El ingreso adicional sería de 200.000 dólares y quedarían 50.000 tras los mismos costes anuales. La recuperación simple se alargaría a treinta años. Si los ingresos adicionales quedaran por debajo de los costes de operación, no habría recuperación con esos supuestos. Todos los valores de este ejemplo son ilustrativos y carecen de correspondencia con los flujos reales de LBJ.
+
+El volumen expuesto merece tanta atención como el ingreso unitario. Una intervención puede afectar a pocos intervalos y producir un cambio relevante en cada uno. También puede alcanzar muchas transacciones con una diferencia mínima. Para aplicar el ejemplo al proyecto real habría que definir cuándo una transacción está expuesta a una corrección y evitar contar varias veces el mismo viaje. Los 36,1 millones de LBJ no proporcionan ese denominador.
+
+{{ include_html("snippets/analisis-de-empresas/ferrovial/coste.html", anim_shell="on") }}
+
+El coste también cambia al ampliar el sistema. Una plataforma compartida puede repartir parte del desarrollo entre corredores. Cada acceso puede requerir calibración, seguimiento de datos y validación propios. Si el patrón de elección cambia con las obras o con nuevas rutas alternativas, mantener el modelo puede exigir trabajo adicional. La decisión de extenderlo requiere estimar esos costes incrementales por activo y comparar el resultado con una mejora del algoritmo base.
+
+## De la concesión a la cartera
+
+Ferrovial declaró a septiembre de 2026 una participación del 54,60 % en LBJ, con consolidación global. En 407 ETR mantenía el 48,29 %, contabilizado por puesta en equivalencia. La participación en la 407 aumentó desde el 43,23 % en junio de 2025 mediante una compra de 1.990 millones de dólares canadienses. Los datos del activo y los ingresos consolidados del grupo tienen perímetros diferentes. La participación determina también cómo llegan los resultados económicos al accionista de Ferrovial. [Ferrovial, informe integrado 2025, p. 33][annual] · [Ferrovial, resultados 9M 2026][results]
+
+La 407 registró ingresos de 1.790 millones de dólares canadienses en los nueve primeros meses de 2026, un 18,4 % más, mientras los kilómetros recorridos por vehículos cayeron un 1,7 %. Ferrovial señala la subida de tarifas de enero como principal motor del ingreso por peajes. El caso recuerda que precio y volumen pueden moverse en direcciones distintas. No aporta evidencia de una intervención RTPF en Ontario. [Ferrovial, resultados 9M 2026, apartado 407 ETR][results]
+
+En el conjunto del grupo, los ingresos alcanzaron 7.402 millones de euros y el EBITDA ajustado 1.210 millones en el periodo. La segunda magnitud es una medida alternativa de rendimiento, con su definición y conciliación en el informe. Construcción y otras actividades forman parte del total. Los resultados de la cartera permiten apreciar la escala empresarial de Ferrovial. Para medir el retorno de RTPF se necesitan flujos propios del proyecto y su reparto entre socios.
+
+La cartera sigue cambiando. Ferrovial comunicó el cierre comercial de I-24 en Tennessee en septiembre de 2026. Para I-285 East en Georgia, el consorcio liderado por Ferrovial fue seleccionado en octubre. GDOT situaba el cierre comercial en diciembre dentro del calendario previsto. La selección y el cierre comercial representan etapas diferentes. La ficha pública consultada no demuestra cierre financiero ni operación de los nuevos carriles. [Ferrovial, cierre comercial I-24][i24] · [Presentación I-24, diap. 3][i24slides] · [GDOT, I-285 East][i285]
+
+En I-24, Ferrovial cifra en 21.000 millones de dólares el valor presente de los pagos a TDOT. El reparto de ingresos por encima del caso base se añade según las condiciones del acuerdo. Es una cifra de compromisos de la concesión, con un horizonte y una base distintos de la inversión anunciada para RTPF. Compararlas directamente daría una idea equivocada del gasto tecnológico. [Ferrovial, presentación I-24][i24slides]
+
+## Otra aplicación, otra medida de éxito
+
+Sentinel ofrece un contraste dentro de la cartera de innovación. El proyecto de Ferrovial Construcción, Adif, Alstom e Insitu arrancó en julio de 2016 con un presupuesto de 1,44 millones de euros, incluidos 646.000 euros de cofinanciación FEDER. La empresa describe pruebas en dos líneas en 2018 y un prototipo precomercial para crear un inventario georreferenciado de elementos ferroviarios. El personal de mantenimiento podía consultar ese inventario. [Ferrovial, Sentinel, «pruebas de validación»][sentinel]
+
+El resultado documentado pertenece a una fase distinta de la tarificación de carriles. Una prueba de captura e inventario acredita que se pudo obtener información en las condiciones ensayadas. Para valorar el resultado económico haría falta saber cuántas decisiones u órdenes de mantenimiento cambiaron y cuánto costó mantener los datos al día. La ficha no publica esa frecuencia ni un ahorro realizado. Sumar su presupuesto al de RTPF ocultaría las diferencias de objetivo y de madurez.
+
+Los dos casos comparten una pregunta de dirección. ¿Cuándo una información adicional modifica una decisión que ya tenía un procedimiento establecido? En Sentinel habría que seguir el uso del inventario. En RTPF se puede observar el precio aplicado y la elección posterior, siempre que se identifique la intervención. Cada proyecto requiere su propio denominador, sus costes y un resultado verificable.
+
+## Una prueba que pueda cambiar la decisión
+
+Para evaluar una ampliación de RTPF, el primer paso sería definir accesos y ventanas de comparación. En los corredores donde se declaró su uso, podría compararse el algoritmo base con el mismo algoritmo acompañado de RTPF. Si fuera viable, alternar periodos comparables de uso ayudaría a separar el efecto de cambios de tráfico. La comparación tendría que respetar los límites contractuales y mantener los objetivos de servicio.
+
+El registro debería incluir precio ofrecido, tráfico con acceso a ambas opciones, proporción que elige cada una, tipo de vehículo, tiempo de viaje y dispersión de esos tiempos. También obras, incidentes, restricciones de capacidad y episodios Mandatory Mode. Para cada intervención harían falta su duración, el ajuste aplicado y la tarifa que habría propuesto la base. Una simulación puede reconstruir esa tarifa, aunque el comportamiento del conductor ante un precio alternativo requiere evidencia adicional.
+
+La evaluación financiera mediría ingreso incremental y costes adicionales de operación, validación e integración. Después incorporaría inversión, vida útil y condiciones de reparto con socios o administraciones. El resultado del activo al 100 % y el que corresponde a Ferrovial deberían presentarse por separado. Una mejora agregada de la concesión puede tener una incidencia diferente sobre el efectivo distribuible.
+
+La prueba también debe observar al conductor. Un aumento de ingresos con tiempos de viaje y fiabilidad sin cambios podría proceder de una tarifa mayor para quienes habrían usado el carril de todos modos. Si la corrección mejora la fiabilidad o reduce costes sin deteriorar el servicio, existiría una base más sólida para hablar de mejora operativa. Si el efecto desaparece al ajustar por mezcla, capacidad y precio obligatorio, la hipótesis de valor adicional de RTPF perdería fuerza.
+
+Quedan dos escenarios posibles para una expansión. En el primero, el sistema identifica patrones útiles en accesos distintos y el coste por intervención cae al compartir infraestructura. Los resultados se mantienen en periodos posteriores a los usados para ajustar el modelo. En el segundo, cada corredor exige calibración costosa y los cambios de demanda se explican suficientemente con reglas más simples. El operador podría conservar el algoritmo base y concentrar la inversión en los accesos donde la diferencia estuviera demostrada.
+
+La evidencia pública confirma una aplicación declarada de aprendizaje automático sobre una tarificación dinámica preexistente. También identifica el tamaño de la inversión anunciada y ofrece resultados recientes de las concesiones. Sigue pendiente medir qué parte del ingreso o del servicio cambió por RTPF y cuánto costó conseguirla. Esa comparación determinaría dónde merece la pena repetir la intervención y dónde conviene mantener la regla conocida.
+
+## También en la colección
+
+- [La coordinación de una operación aérea](14_iag.md)
+- [Cómo observar antes una escala aeroportuaria](08_aena.md)
+- [La economía de una decisión con información incompleta](35_solaria.md)
+
+[cintra]: https://www.ferrovial.com/blog/en/2022/01/how-machine-learning-is-leveling-up-cintras-real-time-dynamic-pricing/
+[rtpf]: https://www.ferrovial.com/en-ca/business/projects/real-time-propensity-factor/
+[bigml]: https://www.ferrovial.com/en/south-summit/bigml/
+[results]: https://www.sec.gov/Archives/edgar/data/1468522/000162828026067625/ferrovial-9m2026operatin.htm
+[ontario]: https://www.infrastructureontario.ca/contentassets/cb2cf048813141cda82fbb32e1cc091b/amended_restated_services_agreement_hwy407.pdf#page=157
+[billing]: https://407etr.com/en/billing-and-payment-terms
+[txdot]: https://www.txdot.gov/discover/toll-roads-managed-lanes/txdot-toll-roads/dallas-fort-worth-area-toll-roads.html
+[lbj]: https://www.txdot.gov/business/road-bridge-maintenance/alternative-delivery/i635/executed-agreements.html
+[fhwa]: https://www.fhwa.dot.gov/ipd/project_profiles/tx_lbj_express.aspx
+[annual]: https://static.ferrovial.com/wp-content/uploads/2026/02/25231840/iai-2025-ferrovial.pdf#page=33
+[i24]: https://www.sec.gov/Archives/edgar/data/1468522/000146852226000069/a6kclosei-24choicelanesten.htm
+[i24slides]: https://www.sec.gov/Archives/edgar/data/1468522/000146852226000077/prslideeng.htm
+[i285]: https://www.dot.ga.gov/systems/ProjectDocuments/Projects/0013914/0013914_FactSheet.pdf#page=3
+[sentinel]: https://www.ferrovial.com/es-es/negocio/proyectos/sentinel-sistema-inteligente-lineas-ferrocarril/
