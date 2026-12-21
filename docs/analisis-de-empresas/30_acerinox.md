@@ -1,9 +1,9 @@
 ---
-title: "Acerinox · Ver un defecto antes de acabar la bobina"
+title: "Acerinox · Inspección de superficie y calidad predictiva"
 description: "Cómo distinguir volumen de inspección de la calidad predictiva y el retrabajo en la planta."
 date: 2026-12-03
 lang: es
-seo_title: "Acerinox · Ver un defecto antes de acabar la bobina"
+seo_title: "Acerinox · Inspección de superficie y calidad predictiva"
 video_date: 2026-12-21
 video: 30_acerinox-video.mp4
 video_poster: 30_acerinox-video.jpg
@@ -27,7 +27,7 @@ video_chapters:
   end: 72
 ---
 
-# Acerinox · Ver un defecto antes de acabar la bobina
+# Acerinox · Inspección de superficie y calidad predictiva
 
 **30 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026.**
 

@@ -1,9 +1,9 @@
 ---
-title: "Colonial SFL: cómo medir el ahorro de climatización"
+title: "Colonial SFL · El ahorro al cambiar motores de ventilación"
 description: "La sustitución de motores, el control y la evidencia del ahorro en dos edificios de oficinas."
 date: 2026-12-03
 lang: es
-seo_title: "Colonial SFL: cómo medir el ahorro de climatización"
+seo_title: "Colonial SFL · El ahorro al cambiar motores de ventilación"
 video_date: 2026-12-21
 video: 34_colonial-video.mp4
 video_poster: 34_colonial-video.jpg
@@ -27,7 +27,7 @@ video_chapters:
   end: 72
 ---
 
-# Colonial SFL: cómo medir el ahorro de climatización
+# Colonial SFL · El ahorro al cambiar motores de ventilación
 
 **34 · IBEX 35 e inteligencia artificial · Corte de evidencia: 21 de diciembre de 2026**
 

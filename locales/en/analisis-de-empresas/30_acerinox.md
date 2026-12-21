@@ -1,13 +1,13 @@
 ---
-title: "Acerinox · Spotting a defect before the coil is finished"
+title: "Acerinox · Surface inspection and predictive quality"
 description: "How to distinguish inspection volume from predictive quality and rework in the plant."
 date: 2026-12-03
 lang: en
-seo_title: "Acerinox · Spotting a defect before the coil is finished"
+seo_title: "Acerinox · Surface inspection and predictive quality"
 video_date: 2026-12-21
 ---
 
-# Acerinox · Spotting a defect before the coil is finished
+# Acerinox · Surface inspection and predictive quality
 
 **30 · IBEX 35 and artificial intelligence · Evidence cut-off 21 December 2026.**
 
