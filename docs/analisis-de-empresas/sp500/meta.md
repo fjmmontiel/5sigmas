@@ -1,7 +1,7 @@
 ---
 title: "Meta · Qué mide un anuncio y una consulta resuelta"
 seo_title: "Meta · Qué mide un anuncio y una consulta resuelta"
-description: "Recuperación de anuncios y atención comercial"
+description: "Cómo selecciona Meta los anuncios candidatos y qué distingue una respuesta del asistente de una consulta comercial resuelta."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

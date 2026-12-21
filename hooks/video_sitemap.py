@@ -327,6 +327,11 @@ def _build_entry(
         else ""
     )
     transcript = _load_optional_text(source_dir, str(meta.get("video_transcript") or ""))
+    if src_uri.startswith("analisis-de-empresas/") and chapters:
+        moments = " · ".join(chapter["name"].rstrip(".") for chapter in chapters[:2])
+        description = f"{moments}. Vídeo de {_duration_label(duration_seconds)}."
+    elif duration_seconds and description == _plain_text(meta.get("description") or ""):
+        description = f"Vídeo de {_duration_label(duration_seconds)}. {description}"
     release_url = company_video_url(source_parent, video_file, "es")
 
     return {
@@ -766,6 +771,10 @@ def _render_watch_page(
 """
 
     related_cards = "\n".join(_render_related_card(item) for item in related)
+    company = "/analisis-de-empresas/" in entry["source_url"]
+    source_heading = "Lee el análisis de la empresa" if company else "Continúa con el artículo completo"
+    source_detail = ("Consulta qué decisiones toma la empresa, qué fuentes respaldan cada ejemplo y qué límites tienen los datos."
+                     if company else "El capítulo desarrolla el mecanismo, las fuentes primarias, los límites y las conexiones con el resto de la serie.")
 
     return _yaml_frontmatter(meta) + f"""
 <div class="s5-video-watch" data-s5-video-watch data-video-id="{html_escape(entry['id'], quote=True)}">
@@ -776,7 +785,6 @@ def _render_watch_page(
       <span>{html_escape(entry['duration_label'])}</span>
     </div>
     <h1>{html_escape(entry['title'])}</h1>
-    <p>{html_escape(entry['description'])}</p>
   </header>
 
   <div class="s5-video-watch__player">
@@ -788,6 +796,7 @@ def _render_watch_page(
     <p>Los enlaces con <code>?t=</code> abren el vídeo en un segundo concreto.</p>
   </div>
 
+  <p class="s5-video-watch__description">{html_escape(entry['description'])}</p>
   <section class="s5-video-watch__summary" aria-labelledby="video-summary-title">
     <div class="s5-video-watch__section-head">
       <span class="s5-eyebrow">Resumen del vídeo</span>
@@ -804,8 +813,8 @@ def _render_watch_page(
   <aside class="s5-video-watch__source">
     <div>
       <span class="s5-eyebrow">Contexto y evidencia</span>
-      <h2>Continúa con el artículo completo</h2>
-      <p>El capítulo desarrolla el mecanismo, las fuentes primarias, los límites y las conexiones con el resto de la serie.</p>
+      <h2>{source_heading}</h2>
+      <p>{source_detail}</p>
     </div>
     <a class="s5-video-watch__source-link" href="{entry['source_url']}">Leer el artículo →</a>
   </aside>

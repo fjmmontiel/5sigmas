@@ -1,6 +1,6 @@
 ---
 title: Deutsche Telekom · How it uses AI
-seo_title: Deutsche Telekom · How it uses AI
+seo_title: "Deutsche Telekom AI use cases in customer service"
 description: An operator with service revenue and ongoing investment · Customer service · From hearing the question to resolving it
 lang: en
 date: '2026-12-03'

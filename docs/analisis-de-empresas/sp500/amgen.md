@@ -1,7 +1,7 @@
 ---
 title: Amgen · Preparación de reuniones y control de envasado
 seo_title: Amgen · Preparación de reuniones y control de envasado
-description: Preparación de reuniones con Copilot · Controles de envasado en Breda
+description: "Dos aplicaciones de IA en Amgen. Cómo prepara el equipo sus reuniones con Copilot y qué comprueba la planta de Breda durante el envasado."
 lang: es
 date: '2026-12-03'
 date_modified: '2026-12-03'

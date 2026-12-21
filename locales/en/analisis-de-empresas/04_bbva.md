@@ -5,7 +5,7 @@ description: BBVA’s AI strategy, from digital channels and a shared data platf
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-seo_title: "BBVA: from digitising channels to organising work around AI"
+seo_title: "How BBVA uses AI agents and a shared data platform"
 ---
 
 # BBVA: from digitising channels to organising work around AI

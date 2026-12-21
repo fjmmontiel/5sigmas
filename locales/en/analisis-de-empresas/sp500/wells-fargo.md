@@ -1,7 +1,7 @@
 ---
 title: Wells Fargo · How it uses AI
-seo_title: Wells Fargo · How it uses AI
-description: Handle account inquiries in the app · Assist software development
+seo_title: "Wells Fargo AI use cases in account queries and software development"
+description: "How Wells Fargo handles account inquiries in its mobile app and supports software developers with AI."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

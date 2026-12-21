@@ -1,6 +1,6 @@
 ---
 title: Linde · How it uses AI
-seo_title: Linde · How it uses AI
+seo_title: "Linde AI use cases in gas production and tank replenishment"
 description: Schedule air separation unit production · Anticipate customer tank replenishment
 lang: en
 date: '2026-12-03'

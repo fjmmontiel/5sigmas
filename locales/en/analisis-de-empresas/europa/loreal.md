@@ -1,6 +1,6 @@
 ---
 title: L’Oréal · How it uses AI
-seo_title: L’Oréal · How it uses AI
+seo_title: "L’Oréal AI use cases in brand content production"
 description: Business scale and the cost of reaching a customer · Content · From the brand workshop to an approved asset
 lang: en
 date: '2026-12-03'

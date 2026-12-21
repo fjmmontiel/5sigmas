@@ -4,7 +4,7 @@ seo_title: "Razonamiento en LLMs: chain of thought y test-time compute"
 description: "Qué significa razonar en un LLM, cómo funcionan chain of thought, búsqueda y verificadores, y qué se paga en latencia, coste y fiabilidad."
 keywords: "razonamiento LLM, chain of thought, test-time compute, inference-time compute, self-consistency, verificadores, modelos razonadores"
 date: 2026-04-14
-date_modified: 2026-08-23
+date_modified: 2026-12-21
 ---
 
 # Razonamiento en LLMs
@@ -74,6 +74,8 @@ Un verificador puntúa una respuesta, un paso o una trayectoria. La distinción 
 Un verificador de resultado u **Outcome Reward Model (ORM)** puntúa el outcome final. Es útil cuando la respuesta puede juzgarse de forma fiable, pero no identifica dónde apareció el primer error de una trayectoria. Un **Process Reward Model (PRM)** puntúa estados o pasos intermedios y ofrece una señal más fina para localizar errores o guiar búsqueda, a cambio de necesitar un criterio fiable a nivel de paso.[^process]
 
 La verificación por proceso tampoco demuestra que una explicación visible sea la traza causal interna del modelo. Evalúa el artefacto intermedio que puede observarse. Para código, ejecutar tests sigue siendo preferible a juzgar la naturalidad de una explicación; para una tool call, conviene validar el esquema y comprobar el efecto real.
+
+Imagina que un modelo resuelve un problema al quinto intento. Quedan tres preguntas. ¿[Qué entendemos por razonar](/series/modelos-razonadores/01-que-es-razonar/)? ¿Cuánto [cómputo de inferencia](/series/modelos-razonadores/03-test-time-compute/) consumieron los cinco intentos? ¿Sabría un verificador [detectar una solución convincente pero falsa](/series/modelos-razonadores/02-fallos/)?
 
 ## Test-time compute
 

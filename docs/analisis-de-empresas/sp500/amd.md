@@ -1,7 +1,7 @@
 ---
 title: AMD · Cómo aplica la IA
 seo_title: AMD · Cómo aplica la IA
-description: Consultar fechas de pedidos · Ampliar memoria para ingeniería
+description: "Cómo gestiona AMD las consultas sobre fechas de pedidos y qué cambia al ampliar la memoria disponible para ingeniería."
 lang: es
 date: '2026-12-03'
 date_modified: '2026-12-03'

@@ -1,6 +1,6 @@
 ---
 title: Rio Tinto · How it uses AI
-seo_title: Rio Tinto · How it uses AI
+seo_title: "Rio Tinto AI use cases in rail logistics and crusher maintenance"
 description: Rail · Shortening the transport cycle · Maintenance · Giving warning before a crusher fails
 lang: en
 date: '2026-12-03'

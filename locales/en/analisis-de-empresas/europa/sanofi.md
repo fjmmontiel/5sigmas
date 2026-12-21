@@ -1,6 +1,6 @@
 ---
 title: Sanofi · How it uses AI
-seo_title: Sanofi · How it uses AI
+seo_title: "Sanofi AI use cases in batch performance and internal search"
 description: Manufacturing · Comparing batch performance · Internal work · Finding information and preparing a task
 lang: en
 date: '2026-12-03'

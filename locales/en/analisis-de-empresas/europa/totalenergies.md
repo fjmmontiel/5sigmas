@@ -1,6 +1,6 @@
 ---
 title: TotalEnergies · How it uses AI
-seo_title: TotalEnergies · How it uses AI
+seo_title: "TotalEnergies AI use cases in predictive maintenance and work orders"
 description: The cost of keeping an asset available · Predictive maintenance · From a signal to a work order
 lang: en
 date: '2026-12-03'

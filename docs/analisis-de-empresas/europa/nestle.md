@@ -1,7 +1,7 @@
 ---
 title: "Nestlé · Preparar informes y reutilizar el envase"
 seo_title: "Nestlé · Preparar informes y reutilizar el envase"
-description: "Finanzas y gemelos digitales de productos"
+description: "Cómo usa Nestlé la IA en la preparación de informes financieros y cómo reutiliza imágenes de envases mediante gemelos digitales."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

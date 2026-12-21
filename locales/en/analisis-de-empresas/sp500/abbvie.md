@@ -1,6 +1,6 @@
 ---
 title: AbbVie · How it uses AI
-seo_title: AbbVie · How it uses AI
+seo_title: "AbbVie AI use cases in maintenance and assembly checks"
 description: Maintenance · Giving teams information before a failure · Manual assembly · Checking a step as the work happens
 lang: en
 date: '2026-12-03'

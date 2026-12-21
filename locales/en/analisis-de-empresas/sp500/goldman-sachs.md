@@ -1,7 +1,7 @@
 ---
 title: Goldman Sachs · How it uses AI
-seo_title: Goldman Sachs · How it uses AI
-description: Implement software changes · Prepare an internal market synthesis
+seo_title: "Goldman Sachs AI use cases in software development and market research"
+description: "How Goldman Sachs uses AI to implement software changes and prepare market summaries for internal teams."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

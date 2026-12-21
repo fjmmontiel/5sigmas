@@ -1,6 +1,6 @@
 ---
 title: Palantir · How it uses AI
-seo_title: Palantir · How it uses AI
+seo_title: "Palantir AI use cases in logistics and food service records"
 description: Review logistics decisions at General Mills · Classify food service records at Aramark
 lang: en
 date: '2026-12-03'

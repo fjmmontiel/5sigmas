@@ -1,6 +1,6 @@
 ---
 title: Johnson & Johnson · How it uses AI
-seo_title: Johnson & Johnson · How it uses AI
+seo_title: "Johnson & Johnson AI use cases in clinical trial sites and inventory"
 description: Prioritize clinical trial sites · Inform inventory and distribution decisions
 lang: en
 date: '2026-12-03'

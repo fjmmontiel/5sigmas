@@ -1,7 +1,7 @@
 ---
 title: "HSBC · Qué alertas debe revisar un analista"
 seo_title: "HSBC · Qué alertas debe revisar un analista"
-description: "Alertas e investigación bancaria"
+description: "Cómo prioriza HSBC las alertas bancarias y qué evidencia necesita un analista para decidir si abre una investigación."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

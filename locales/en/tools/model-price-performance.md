@@ -1,4 +1,5 @@
 ---
+seo_title: "Compare AI models by cost, speed, TTFT and quality"
 title: Model Price/Performance Explorer
 description: Compare cost per request, Artificial Analysis Intelligence Index, output speed, TTFT and context for current AI models with explicit sources and assumptions.
 keywords: compare AI models, LLM price performance, LLM benchmark, Artificial Analysis Intelligence Index, tokens per second, AI model TTFT

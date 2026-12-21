@@ -1,6 +1,6 @@
 ---
 title: Palo Alto Networks · How it uses AI
-seo_title: Palo Alto Networks · How it uses AI
+seo_title: "Palo Alto Networks AI use cases in customer support and help desk triage"
 description: Assisting a customer support agent · Giving the internal help desk a useful signal
 lang: en
 date: '2026-12-03'

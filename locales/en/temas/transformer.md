@@ -1,10 +1,10 @@
 ---
 title: "How the Transformer works"
-seo_title: "How the Transformer works: attention and architecture step by step"
+seo_title: "Transformer architecture explained: self-attention, Q, K and V"
 description: "Technical explanation of the Transformer: embeddings, self-attention, residual blocks, encoder, decoder, cost and architectural limits."
 keywords: "Transformer, self-attention, Transformer architecture, Query Key Value, encoder decoder, LLM"
 date: 2026-04-07
-date_modified: 2026-08-23
+date_modified: 2026-12-21
 ---
 
 # How the Transformer works
@@ -18,6 +18,8 @@ Attention is the distinctive operation, but a complete Transformer also needs em
 {{ include_html("snippets/temas/transformer-block.html") }}
 
 In an autoregressive model, the final representation is projected onto the vocabulary to produce next-token probabilities.
+
+When a model generates the next token, it can reuse the keys and values of the earlier tokens. The [KV cache](/en/series/llm-inference-engineering-economics/02-kv-cache-memory-hierarchy-continuous-batching-pagedattention/) saves repeated work but consumes memory as the context grows. Compare [quantizing the cache and the weights](/en/series/llm-inference-engineering-economics/03-quantization-parallelism-memory-quality-tradeoffs/) with [reusing a shared prompt prefix](/en/series/llm-inference-engineering-economics/04-speculative-decoding-prefix-caching-latency-optimisations/).
 
 ## 1. Embeddings and positional information
 

@@ -1,6 +1,6 @@
 ---
 title: Caterpillar · How it uses AI
-seo_title: Caterpillar · How it uses AI
+seo_title: "Caterpillar AI use cases in factory planning and operating data"
 description: Validate operating data for reuse · Prepare factory forecasts and schedules
 lang: en
 date: '2026-12-03'

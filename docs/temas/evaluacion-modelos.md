@@ -4,7 +4,7 @@ seo_title: "Cómo evaluar modelos de IA: benchmarks, calidad y producción"
 description: "Cómo evaluar un modelo y un sistema de IA con benchmarks, conjuntos propios, jueces, pruebas humanas y métricas de producto sin confundir una puntuación con valor real."
 keywords: "evaluación modelos IA, benchmark LLM, evals, evaluación humana, LLM as a judge, contaminación benchmarks, calidad IA"
 date: 2026-04-07
-date_modified: 2026-08-24
+date_modified: 2026-12-21
 ---
 
 # Evaluación de modelos de IA
@@ -163,6 +163,8 @@ Sus riesgos incluyen:
 Un juez necesita calibración. Se compara con un conjunto anotado por humanos, se mide acuerdo por segmento y se revisan los desacuerdos importantes. Para decisiones de alto impacto, no debería operar como autoridad única.
 
 {{ include_html("snippets/temas/evaluation-judge-calibration.html") }}
+
+Si dos evaluadores coinciden en 90 de 100 respuestas, agrupa las diez discrepancias por tipo de error. Una [calibración con evaluadores humanos](/series/evaluating-ai-systems-production/03-llm-as-judge-evaluacion-humana-calibracion-sesgo-varianza-acuerdo/) permite detectar qué fallos pasa por alto el juez automático de forma sistemática.
 
 ## 8. Evalúa el sistema, no solo la respuesta
 

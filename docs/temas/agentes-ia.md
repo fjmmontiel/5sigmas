@@ -4,7 +4,7 @@ seo_title: "Qué es un agente de IA: cómo funciona y en qué se diferencia de u
 description: "Qué es un agente de IA, cómo usa herramientas, memoria y estado, en qué se diferencia de un chatbot o workflow y qué necesita para funcionar de forma fiable."
 keywords: "agente de IA, agentes IA, AI agents, agentic AI, chatbot vs agente, tool calling, memoria agentes, agentes en producción"
 date: 2026-08-09
-date_modified: 2026-08-23
+date_modified: 2026-12-21
 ---
 
 # Qué es un agente de IA
@@ -76,6 +76,8 @@ Un chatbot que interpreta mal un documento puede producir una respuesta incorrec
 Por eso la seguridad debe vivir también fuera del prompt: mínimo privilegio, autorización por operación, aislamiento, aprobación humana para acciones sensibles, observabilidad y una ruta externa para detener ejecuciones.
 
 La serie [Seguridad en IA](/series/seguridad-ia/00_presentacion_serie/) cubre prompt injection, jailbreaks, memoria contaminada, red-teaming y controles de producción.
+
+Un agente de programación puede necesitar leer un repositorio, editar un archivo y ejecutar las pruebas. Asigna permisos a cada paso. El [aislamiento del entorno](/series/coding-agents-agent-harnesses/02-contexto-workspace-sandboxing-aislamiento/) delimita qué recursos alcanza el proceso. La [autorización de herramientas](/series/agentes-ia/04-seguridad-agentes/) determina qué acciones puede solicitar el agente.
 
 ## Cuándo tiene sentido usar un agente
 

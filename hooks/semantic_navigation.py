@@ -426,6 +426,29 @@ def _build_path(current: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def _company_peers(files):
+    """Reuse the localized catalogue order and sectors for two adjacent comparisons."""
+    catalogue = files.get_file_from_path("analisis-de-empresas/index.md")
+    if catalogue is None:
+        return {}
+    sectors = {}
+    for sector, body in re.findall(r'data-sector="([^"]+)"(.*?)</section>', catalogue.content_string, re.S):
+        for target in re.findall(r"\]\(([^)]+\.md)\)", body):
+            src = "analisis-de-empresas/" + target
+            if src in _RECORDS:
+                sectors.setdefault(sector, {})[src] = _RECORDS[src]
+    peers = {}
+    for group in sectors.values():
+        members = list(group.values())
+        if len(members) < 2:
+            continue
+        for i, src in enumerate(group):
+            peers[src] = [members[(i + 1) % len(members)]]
+            if len(members) > 2:
+                peers[src].append(members[i - 1])
+    return peers
+
+
 def on_files(files, config, **kwargs):
     _RECORDS.clear()
     _PATHS.clear()
@@ -435,6 +458,10 @@ def on_files(files, config, **kwargs):
             _RECORDS[record["src_uri"]] = record
     for src_uri, record in _RECORDS.items():
         _PATHS[src_uri] = _build_path(record)
+    for src, peers in _company_peers(files).items():
+        links = _PATHS[src]["links"]
+        for role, peer in zip(("read_next", "go_deeper"), peers):
+            links[role] = _link(role, peer)
     return files
 
 
@@ -470,7 +497,10 @@ def _role_label(role: str, copy: dict[str, dict[str, str]]) -> str:
 def _render(path: dict[str, Any], locale: str) -> str:
     copy = _copy(locale)
     cards: list[str] = []
-    for role in ("understand", "read_next", "watch_next", "try_tool", "go_deeper", "related", "related_more"):
+    roles = ("understand", "read_next", "watch_next", "try_tool", "go_deeper", "related", "related_more")
+    if "/analisis-de-empresas/" in path["links"].get("read_next", {}).get("url", ""):
+        roles = ("read_next", "go_deeper", "watch_next", "try_tool")
+    for role in roles:
         item = path["links"].get(role)
         if not item:
             continue

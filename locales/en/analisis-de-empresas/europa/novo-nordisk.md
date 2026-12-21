@@ -1,6 +1,6 @@
 ---
 title: Novo Nordisk · How it uses AI
-seo_title: Novo Nordisk · How it uses AI
+seo_title: "Novo Nordisk AI use cases in research and data analysis"
 description: A drugmaker that also has to manufacture at scale · Research · From requesting analysis to reviewing an answer
 lang: en
 date: '2026-12-03'

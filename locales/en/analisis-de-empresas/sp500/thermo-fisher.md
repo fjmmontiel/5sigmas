@@ -1,6 +1,6 @@
 ---
 title: Thermo Fisher Scientific · How it uses AI
-seo_title: Thermo Fisher Scientific · How it uses AI
+seo_title: "Thermo Fisher Scientific AI use cases in invoice processing and exceptions"
 description: The business behind the two workflows · Invoices · Extracting data and routing exceptions to reviewers
 lang: en
 date: '2026-12-03'

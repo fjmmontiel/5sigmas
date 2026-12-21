@@ -1,6 +1,6 @@
 ---
 title: Chevron · How it uses AI
-seo_title: Chevron · How it uses AI
+seo_title: "Chevron AI use cases in well planning and exploration"
 description: Forecast production for well planning · Gather evidence to evaluate a prospect
 lang: en
 date: '2026-12-03'

@@ -1,6 +1,6 @@
 ---
 title: Procter & Gamble · How it uses AI
-seo_title: Procter & Gamble · How it uses AI
+seo_title: "Procter & Gamble AI use cases in quality control and campaign design"
 description: Detect quality anomalies during production · Prepare campaign concepts and prototypes
 lang: en
 date: '2026-12-03'

@@ -1,7 +1,7 @@
 ---
 title: "Meta · What an ad and a resolved conversation measure"
 seo_title: "Meta · What an ad and a resolved conversation measure"
-description: "Ad retrieval and customer service"
+description: "How Meta retrieves ad candidates and what it takes to resolve a customer inquiry through a business conversation."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

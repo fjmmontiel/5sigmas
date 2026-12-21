@@ -1,7 +1,7 @@
 ---
 title: "Microsoft · De las plazas de Copilot al trabajo aceptado"
 seo_title: "Microsoft · De las plazas de Copilot al trabajo aceptado"
-description: "Copilot, Foundry y uso medible"
+description: "Cómo medir el uso de Copilot más allá de las licencias y qué papel tiene Foundry en la ejecución de aplicaciones de IA."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

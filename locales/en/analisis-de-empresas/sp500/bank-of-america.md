@@ -1,6 +1,6 @@
 ---
 title: Bank of America · How it uses AI
-seo_title: Bank of America · How it uses AI
+seo_title: "Bank of America AI use cases in service calls and treasury queries"
 description: Assist during a service call · Prepare answers about corporate treasury
 lang: en
 date: '2026-12-03'

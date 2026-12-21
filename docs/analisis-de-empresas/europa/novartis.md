@@ -1,7 +1,7 @@
 ---
 title: "Novartis · Anticipar qué puede retrasar un ensayo"
 seo_title: "Novartis · Anticipar qué puede retrasar un ensayo"
-description: "Planificación y alertas en ensayos"
+description: "Cómo usa Novartis los datos de ensayos clínicos para preparar un estudio, anticipar retrasos y decidir qué alertas investigar."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

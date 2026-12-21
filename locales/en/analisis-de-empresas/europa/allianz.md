@@ -1,6 +1,6 @@
 ---
 title: Allianz · How it uses AI
-seo_title: Allianz · How it uses AI
+seo_title: "Allianz AI use cases in claims review and escalation"
 description: Claims · Reading, checking and escalating · Office work · From a one-off query to a shared tool
 lang: en
 date: '2026-12-03'

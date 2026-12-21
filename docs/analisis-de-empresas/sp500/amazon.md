@@ -1,7 +1,7 @@
 ---
 title: "Amazon · Resolver una compra y ejecutar una carga"
 seo_title: "Amazon · Resolver una compra y ejecutar una carga"
-description: "Compras con Alexa e infraestructura AWS"
+description: "Qué ocurre cuando Alexa ayuda a comprar un producto y cómo cambia el coste de ejecutar una carga de IA en la infraestructura de AWS."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

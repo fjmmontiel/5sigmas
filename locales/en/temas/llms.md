@@ -4,7 +4,7 @@ seo_title: "What is an LLM: how a large language model works"
 description: "What an LLM is, how it tokenizes, learns and generates text, what instruction tuning changes, and the main technical limits."
 keywords: "LLM, large language model, tokens, pretraining, Transformer, instruction tuning, RLHF"
 date: 2026-04-07
-date_modified: 2026-08-23
+date_modified: 2026-12-21
 ---
 
 # What is an LLM and how does it work?
@@ -104,6 +104,26 @@ Performance does not depend only on parameter count. The amount and quality of d
 Work on *scaling laws* showed predictable relationships between loss, model size, data and compute. Chinchilla added an important qualification: for a fixed training budget, increasing parameters without enough additional tokens can leave a model undertrained.[^gpt3][^chinchilla]
 
 That is why “larger” is not a sufficient explanation. A useful comparison requires knowing the training regime and evaluation task.
+
+Running a model also requires power and cooling. The [data center footprint](/en/series/datacenters-espacio/04-huella-real-datacenter/) depends on where and when the work runs. A [data center in orbit](/en/series/datacenters-espacio/03-que-es-datacenter-espacio/) must [reject heat and transmit the result](/en/series/datacenters-espacio/02-energia-calor-conectividad/) even when sunlight supplies its electricity.
+
+## TTFT vs TPOT in one request
+
+Separate [prefill from decode](/en/series/llm-inference-engineering-economics/01-prefill-vs-decode-ttft-tpot-throughput-latency-budget/) when measuring latency. A [KV cache](/en/series/llm-inference-engineering-economics/02-kv-cache-memory-hierarchy-continuous-batching-pagedattention/) stores previous attention keys and values. [Quantization](/en/series/llm-inference-engineering-economics/03-quantization-parallelism-memory-quality-tradeoffs/) can reduce memory requirements, while [speculative decoding](/en/series/llm-inference-engineering-economics/04-speculative-decoding-prefix-caching-latency-optimisations/) can reduce the time between tokens.
+
+**TTFT** measures the wait for the first token. **TPOT** measures the average time between subsequent tokens. If the first token arrives after 400 ms and the next 100 tokens take 20 ms each, the 101-token response takes **2.4 seconds**. Measure both intervals at the same client.
+
+| Change to the same request | First token | Last token |
+|---|---:|---:|
+| Baseline | 400 ms | 2.4 s |
+| Cut TTFT to 200 ms | 200 ms | 2.2 s |
+| Cut TPOT to 10 ms | 400 ms | 1.4 s |
+
+Try a different output length in the [LLM cost and latency calculator](/en/tools/llm-cost-latency/). To compare two deployments, [benchmark the same workload](/en/series/llm-inference-engineering-economics/06-benchmarking-inference-cost-task-throughput-latency-energy-hardware-constraints/) and report the fraction of requests that meet both targets.
+
+## A check before comparing providers
+
+Suppose 1,000 requests cost $20. Of those, 800 pass the quality check and 600 of those also finish on time. Cost per request is $0.02, cost per correct answer is $0.025 and cost per correct, on-time answer is about $0.033. Count spending on failed attempts in all three numerators. Use the [model price and performance explorer](/en/tools/model-price-performance/) to compare price assumptions before running the workload.
 
 ## What an LLM can do well
 

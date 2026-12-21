@@ -1,7 +1,7 @@
 ---
 title: "Broadcom · From silicon to cost per task"
 seo_title: "Broadcom · From silicon to cost per task"
-description: "Accelerators and private inference"
+description: "How Broadcom accelerators and private inference infrastructure affect the cost of completing a task."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

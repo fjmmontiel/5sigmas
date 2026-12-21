@@ -1,7 +1,7 @@
 ---
 title: "Eli Lilly · From testing a change to bringing it to the plant"
 seo_title: "Eli Lilly · From testing a change to bringing it to the plant"
-description: "Simulation, inspection and internal tools"
+description: "How Eli Lilly uses simulation to test manufacturing changes and what teams check before putting a tool into production."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

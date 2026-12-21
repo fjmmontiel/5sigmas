@@ -1,7 +1,7 @@
 ---
 title: ExxonMobil · How it uses AI
-seo_title: ExxonMobil · How it uses AI
-description: Adjust deepwater drilling · Diagnose refinery conditions
+seo_title: "ExxonMobil AI use cases in deepwater drilling and refinery diagnostics"
+description: "How ExxonMobil uses operational data to adjust deepwater drilling and diagnose changing refinery conditions."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

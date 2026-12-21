@@ -1,6 +1,6 @@
 ---
 title: Mastercard · How it uses AI
-seo_title: Mastercard · How it uses AI
+seo_title: "Mastercard AI use cases in product support and internal mobility"
 description: Resolve product implementation questions · Find internal opportunities
 lang: en
 date: '2026-12-03'

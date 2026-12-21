@@ -1,6 +1,6 @@
 ---
 title: Air Liquide · How it uses AI
-seo_title: Air Liquide · How it uses AI
+seo_title: "Air Liquide AI use cases in gas production and liquid gas deliveries"
 description: Production · Allocating the load across connected plants · Distribution · Prioritizing liquid gas deliveries
 lang: en
 date: '2026-12-03'

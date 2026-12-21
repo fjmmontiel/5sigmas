@@ -1,6 +1,6 @@
 ---
 title: Oracle · How it uses AI
-seo_title: Oracle · How it uses AI
+seo_title: "Oracle AI use cases in expense reports and support routing"
 description: Record and substantiate expenses · Classify and route support requests
 lang: en
 date: '2026-12-03'
@@ -28,6 +28,8 @@ Before adding more recent AI features, Oracle reduced expense categories, remove
 **Process 1 · Record and substantiate expenses.** Where employees gathered and uploaded receipts, Oracle uses Fusion Cloud ERP features that extract receipt data and match them to corporate card charges. Oracle reports a 70% reduction in time to complete an expense line and more than 200,000 employee hours saved annually. These figures cover a combination of automation and AI features. The source does not detail the number of lines measured, their baseline times or the share contributed by each feature. [Oracle, operational excellence playbook, p. 8](https://www.oracle.com/a/ocom/docs/gated/oracle-playbook-ebook.pdf#page=8) · [Oracle, expense automation, p. 19](https://www.oracle.com/a/ocom/docs/gated/oracle-playbook-ebook.pdf?source=%3Aow%3Alp%3Acpo%3A%3A#page=19) · [Oracle, operational excellence framework](https://www.oracle.com/playbook/operational-excellence/)
 
 **Process 2 · Classify and route support requests.** A request needs sufficient information and assignment to a team. In My Oracle Support, the assistant guides people in describing an issue and a manual path remains available. Oracle says its downstream teams use Cloud CX to classify, prioritize and automatically route requests. Its teams handle millions of requests annually overall. The source gives neither the fraction routed by AI nor the effect on resolution times. [Oracle, AI excellence playbook, p. 13](https://www.oracle.com/a/ocom/docs/gated/oracle-ai-excellence-playbook-ebook.pdf#page=13) · [Oracle, My Oracle Support portal](https://www.oracle.com/customer-hub/utilities/my-oracle-support/)
+
+A related control appears in [SAP’s reconciliation process](../europa/sap.md). Which evidence lets the system link a payment to the right invoice?
 
 ## Who captures value and what can be measured
 
