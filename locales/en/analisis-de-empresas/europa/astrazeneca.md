@@ -20,14 +20,14 @@ Public evidence identifies products, agreements and a case with projected costs.
 
 ## The economics of making decisions earlier
 
-In 2025 AstraZeneca reported $58.739 billion in revenue. Product sales were $55.573 billion. Reported R&D expense was $14.232 billion, or 24.2% of revenue by our calculation. Core R&D was $13.822 billion. The difference between the measures reflects adjustments defined in the annual report. The amounts cover group research and development. Their scale explains why decisions about development capacity deserve attention, but the accounts do not provide a separate income statement for Evinova. [AstraZeneca, 2025 annual report](https://www.astrazeneca.com/content/dam/az/Investor_Relations/annual-report-2025/pdf/AstraZeneca_AR_2025.pdf)
+In 2025 AstraZeneca reported &#36;58.739 billion in revenue. Product sales were &#36;55.573 billion. Reported R&D expense was &#36;14.232 billion, or 24.2% of revenue by our calculation. Core R&D was &#36;13.822 billion. The difference between the measures reflects adjustments defined in the annual report. The amounts cover group research and development. Their scale explains why decisions about development capacity deserve attention, but the accounts do not provide a separate income statement for Evinova. [AstraZeneca, 2025 annual report](https://www.astrazeneca.com/content/dam/az/Investor_Relations/annual-report-2025/pdf/AstraZeneca_AR_2025.pdf)
 
 <figure>
   <img src="/assets/images/astrazeneca/cambridge.jpg" width="1280" height="853" style="width:100%;height:auto" loading="lazy" decoding="async" alt="AstraZeneca headquarters in Cambridge">
   <figcaption>Cambridge, England. AstraZeneca headquarters illustrate the group that owns Evinova.<br><small><a href="https://commons.wikimedia.org/wiki/File:Astra-Zeneca-Central-Cambridge.jpg">FDV · Wikimedia Commons</a> · 2025-08-10 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized and recompressed</small></figcaption>
 </figure>
 
-Results published on October 30, 2026 recorded $46.881 billion in nine-month revenue, up 8% as reported and 7% at constant exchange rates. Product sales were $43.962 billion. Alliance revenue was $2.806 billion and collaboration revenue $113 million. The company identified loss of exclusivity for Farxiga and Brilinta among the factors putting pressure on growth. The report describes the consolidated business and identifies no Evinova revenue or margin. Commercial pressure provides context for the search for productivity in development. [AstraZeneca, 9M and Q3 2026 results](https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html)
+Results published on October 30, 2026 recorded &#36;46.881 billion in nine-month revenue, up 8% as reported and 7% at constant exchange rates. Product sales were &#36;43.962 billion. Alliance revenue was &#36;2.806 billion and collaboration revenue &#36;113 million. The company identified loss of exclusivity for Farxiga and Brilinta among the factors putting pressure on growth. The report describes the consolidated business and identifies no Evinova revenue or margin. Commercial pressure provides context for the search for productivity in development. [AstraZeneca, 9M and Q3 2026 results](https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html)
 
 One indicator of the problem is how often protocols change. A Tufts study published in 2024 collected data from 16 pharmaceutical companies and contract research organizations. It included 950 protocols and 2,188 amendments. The share of phase I–IV protocols with an amendment rose from 57% in the 2015 benchmark to 76% in the update. The study deemed 77% of amendments unavoidable. The samples cover different periods and portfolios. The figure does not mean that 76% of AstraZeneca's protocols contained an avoidable error. [Getz et al., 2024 study](https://pubmed.ncbi.nlm.nih.gov/38438658/)
 
@@ -55,7 +55,7 @@ DAPA-MI was a registry-based randomized trial. The results publication documents
 
 A 2023 Nature Medicine commentary by authors affiliated with AstraZeneca describes UNIFY as a digital platform connecting participants and sites. The authors compared DAPA-MI with DAPA-HF. The schedule for the first 24 months included four in-person visits against ten. The difference is 60% fewer scheduled visits. These are schedules for two different trials, and the number describes the design regardless of how many visits were ultimately completed. [Ortega Durán et al., Nature Medicine commentary](https://evinova.com/PDFs/Nature-Medicine-Evinova-Article.pdf)
 
-The same commentary projected $12,826 per participant in DAPA-MI against $22,698 in DAPA-HF. The approximately 43% reduction used known costs and the estimated remaining DAPA-MI budget. The paper described a combination of registries, visit organization and digital tools. The calculation does not separate the cost of each element or identify a causal effect of software. The comparison offers a hypothesis about leaner operations, with final costs attributable to each component still undetermined.
+The same commentary projected &#36;12,826 per participant in DAPA-MI against &#36;22,698 in DAPA-HF. The approximately 43% reduction used known costs and the estimated remaining DAPA-MI budget. The paper described a combination of registries, visit organization and digital tools. The calculation does not separate the cost of each element or identify a causal effect of software. The comparison offers a hypothesis about leaner operations, with final costs attributable to each component still undetermined.
 
 {{ include_html("snippets/analisis-de-empresas/europa/astrazeneca/avisos.html", anim_shell="on") }}
 
@@ -80,11 +80,11 @@ Consider a hypothetical portfolio of 20 protocols reviewed per year. The initial
 | Additional review | Included in baseline | 25% × 16 h |
 | Mean per protocol | 60 h | 42 h |
 | Annual hours | 1,200 h | 840 h |
-| Value at $120/h | $144,000 | $100,800 |
-| Incremental annual cost | $0 | $50,000 |
-| **Total valued cost** | **$144,000** | **$150,800** |
+| Value at &#36;120/h | &#36;144,000 | &#36;100,800 |
+| Incremental annual cost | &#36;0 | &#36;50,000 |
+| **Total valued cost** | **&#36;144,000** | **&#36;150,800** |
 
-The difference is 18 hours per protocol and 360 hours annually. At $120 per hour, released capacity is valued at $43,200. The assumed incremental annual cost of licensing, integration and support is $50,000. The balance is −$6,800. Under these assumptions released time does not cover the additional cost. Break-even is 24 protocols a year, because each releases capacity valued at $2,160 and $50,000 divided by $2,160 is 23.15.
+The difference is 18 hours per protocol and 360 hours annually. At &#36;120 per hour, released capacity is valued at &#36;43,200. The assumed incremental annual cost of licensing, integration and support is &#36;50,000. The balance is −&#36;6,800. Under these assumptions released time does not cover the additional cost. Break-even is 24 protocols a year, because each releases capacity valued at &#36;2,160 and &#36;50,000 divided by &#36;2,160 is 23.15.
 
 {{ include_html("snippets/analisis-de-empresas/europa/astrazeneca/coste.html", anim_shell="on") }}
 
@@ -94,9 +94,9 @@ Valuing hours represents available capacity. Cash savings require an actual spen
 
 The example includes additional review but holds work after site opening constant. If assistance reduces avoidable amendments, it could generate additional value. Including it would require observing change frequency in comparable cohorts, estimating each change's incremental cost and avoiding double counting hours already included. An amendment justified by new evidence does not automatically represent a design failure. Results should separate categories before assigning economic value.
 
-Sensitivity identifies where the decision changes. If additional review affects 50% of protocols, assisted time rises to 46 hours. The 280 hours released are valued at $33,600 and the balance becomes −$16,400. If the percentage stays at 25% and annual cost falls to $40,000, the valued balance becomes +$3,200. These hypothetical scenarios hold other assumptions constant. Cost per reviewed protocol and frequency of review are useful data for testing them.
+Sensitivity identifies where the decision changes. If additional review affects 50% of protocols, assisted time rises to 46 hours. The 280 hours released are valued at &#36;33,600 and the balance becomes −&#36;16,400. If the percentage stays at 25% and annual cost falls to &#36;40,000, the valued balance becomes +&#36;3,200. These hypothetical scenarios hold other assumptions constant. Cost per reviewed protocol and frequency of review are useful data for testing them.
 
-The calculation can also be expressed per protocol. At 20 protocols, baseline valued cost is $7,200 each. Assisted work costs $5,040 each before the fixed system charge, which adds $2,500 per protocol at this volume. Total assisted cost is therefore $7,540 per protocol, $340 above the baseline. This presentation makes the importance of utilization visible. It also shows why the annual contract price should be allocated across actual assisted decisions rather than every project in the portfolio.
+The calculation can also be expressed per protocol. At 20 protocols, baseline valued cost is &#36;7,200 each. Assisted work costs &#36;5,040 each before the fixed system charge, which adds &#36;2,500 per protocol at this volume. Total assisted cost is therefore &#36;7,540 per protocol, &#36;340 above the baseline. This presentation makes the importance of utilization visible. It also shows why the annual contract price should be allocated across actual assisted decisions rather than every project in the portfolio.
 
 An evaluator should keep the time estimate and price estimate independently testable. Time can be measured from records of work completed and from a sample of review effort. Price should include the contract, integration and support costs assigned to the same period. If the time estimate includes only the first draft, the cost of checking it will be missing. If integration is charged to another budget, the purchase can appear cheaper while the organization still bears the expense.
 
