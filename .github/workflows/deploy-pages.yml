@@ -81,41 +81,21 @@ jobs:
           EOF
           sha256sum -c /tmp/modelos-r2.sha256
 
-      - name: Verify exact owner-approved AI Security R5 MP4 bytes
-        run: sha256sum -c .github/receipts/seguridad-ia-r5.sha256
-
-      - name: Verify exact owner-approved Evaluating AI C3 MP4 bytes
-        run: sha256sum -c .github/receipts/evaluation-c3.sha256
-
-      - name: Verify exact owner-approved Datacenters D2 MP4 bytes
-        run: sha256sum -c .github/receipts/datacenters-d2.sha256
-
-      - name: Verify exact owner-approved Agents A2 MP4 bytes
-        run: sha256sum -c .github/receipts/agents-a2.sha256
-
-      - name: Verify exact owner-approved Coding C1 MP4 bytes
-        run: sha256sum -c .github/receipts/coding-c1.sha256
-
-      - name: Verify 60 exact owner-approved batch MP4 hashes
-        run: sha256sum -c .github/receipts/approved-video-batch-20260928.sha256
-
-      - name: Verify exact owner-approved Fundamentos F1 MP4 bytes
-        run: sha256sum -c .github/receipts/fundamentos-f1-20261002.sha256
-
-      - name: Verify complete Fundamentos F1 exact release assets
-        run: python3 scripts/verify_fundamentos_f1_release.py
-
-      - name: Verify exact owner-authorized IA PIB bienestar W1 MP4 bytes
-        run: sha256sum -c .github/receipts/ia-pib-bienestar-w1-20261002.sha256
-
-      - name: Verify complete IA PIB bienestar W1 exact release assets
-        run: python3 scripts/verify_ia_pib_bienestar_w1_release.py
-
-      - name: Test fractional video timing parity
-        run: python3 scripts/test_video_fractional_timing.py
-
-      - name: Validate video media declarations
-        run: python scripts/prepare_video_media.py --check
+      - name: Check all approved release hashes, timing and assets
+        run: |
+          set -ex
+          sha256sum -c .github/receipts/seguridad-ia-r5.sha256
+          sha256sum -c .github/receipts/evaluation-c3.sha256
+          sha256sum -c .github/receipts/datacenters-d2.sha256
+          sha256sum -c .github/receipts/agents-a2.sha256
+          sha256sum -c .github/receipts/coding-c1.sha256
+          sha256sum -c .github/receipts/approved-video-batch-20260928.sha256
+          sha256sum -c .github/receipts/fundamentos-f1-20261002.sha256
+          python3 scripts/verify_fundamentos_f1_release.py
+          sha256sum -c .github/receipts/ia-pib-bienestar-w1-20261002.sha256
+          python3 scripts/verify_ia_pib_bienestar_w1_release.py
+          python3 scripts/test_video_fractional_timing.py
+          python scripts/prepare_video_media.py --check
 
       - name: Configure measurement after verified Worker deployment
         run: |
