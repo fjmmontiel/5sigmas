@@ -433,6 +433,10 @@ def _company_peers(files):
         return {}
     sectors = {}
     for sector, body in re.findall(r'data-sector="([^"]+)"(.*?)</section>', catalogue.content_string, re.S):
+        # Enterprise software has a single report in the catalogue. Give it
+        # reciprocal comparisons in the wider technology group.
+        if sector == "enterprise":
+            sector = "technology"
         for target in re.findall(r"\]\(([^)]+\.md)\)", body):
             src = "analisis-de-empresas/" + target
             if src in _RECORDS:
@@ -458,8 +462,13 @@ def on_files(files, config, **kwargs):
             _RECORDS[record["src_uri"]] = record
     for src_uri, record in _RECORDS.items():
         _PATHS[src_uri] = _build_path(record)
-    for src, peers in _company_peers(files).items():
-        links = _PATHS[src]["links"]
+    comparisons = _company_peers(files)
+    for src, path in _PATHS.items():
+        # Both video generators set edit_uri to the original article. The
+        # watch page already links to that report directly above the cards.
+        source = files.get_file_from_path(src).edit_uri if src.startswith("videos/analisis-de-empresas/") else src
+        peers = comparisons.get(source, ())
+        links = path["links"]
         for role, peer in zip(("read_next", "go_deeper"), peers):
             links[role] = _link(role, peer)
     return files
