@@ -5,32 +5,159 @@ description: The boutique in the group accounts · Cartier · Finding a model fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 ---
 
 # Richemont · How it uses AI
 
-**Research cutoff:** December 3, 2026.
+**Research cutoff:** December 21, 2026.
 
-**Editorial interpretation.** Richemont has disclosed two AI applications at different points in retail. Cartier used computer vision to find a watch in its catalog. The group used recommender models to help teams decide whom to invite and what to suggest. Finding a product sooner can reduce waiting time. Preparing appointments with better information can improve use of an advisor’s time. The two hypotheses require different measures.
+**Editorial interpretation.** An advisor receives a photo of a Cartier watch. The client wants to know the model and explore alternatives. Visual search can show catalog candidates for the advisor to check. Time gained depends on how long correct identification takes, including searches requiring more work. The economic decision is how to value that time and the system cost within the full service.
 
+Elsewhere in the commercial relationship, Richemont describes recommendations to help prepare client contacts. An invitation can generate an additional visit or coincide with one that would have happened anyway. Valuing the result requires following purchases and margin for comparable groups. The applications have different units. Boutique sales provide context for their scale, while group accounts leave their economic contribution open.
 
 {{ include_html("snippets/analisis-de-empresas/europa/richemont/recorrido.html", anim_shell="on") }}
 
 ## The boutique in the group accounts
 
-**Documented fact.** For the year ended March 31, 2026, Richemont reported €22.420 billion in sales and €4.492 billion in operating profit. Store retail accounted for €15.847 billion, or 71% of sales, with online retail reported separately. The group also publishes an AI framework with a council led by its data office that reviews security, legal and privacy implications of systems. The accounts leave the contribution of the two retail cases open. [Richemont, FY26 annual report, results](https://www.richemont.com/media/ud3bety3/richemont-fy26-annual-report.pdf#page=36) · [Richemont, sales by channel](https://www.richemont.com/media/ud3bety3/richemont-fy26-annual-report.pdf#page=41) · [Richemont, FY26 non-financial report](https://www.richemont.com/media/cskglbj3/richemont-non-financial-report-2026.pdf#page=54).
+Richemont closed fiscal 2026 on March 31. It reported sales of €22,420 million and operating profit of €4,492 million, compared with €21,399 million and €4,467 million in the previous year. Sales grew 5 percent at actual exchange rates and 11 percent at constant rates. Operating profit grew 1 percent at actual rates. Different currency bases matter when comparing markets using different currencies. [Richemont, FY26 annual report](https://www.richemont.com/media/ud3bety3/richemont-fy26-annual-report.pdf) · [FY26 results](https://www.richemont.com/news-media/press-releases-news/richemont-delivers-strong-sales-growth-and-solid-results-for-the-year-ended-31-march-2026/).
+
+Retail sales in directly operated boutiques were €15,847 million, or 71 percent of group sales, compared with €15,040 million and 70 percent in the previous year. Online retail is reported separately. Wholesale has a different relationship with the customer and service cost. The boutique percentage describes revenue distribution, with rounding. It gives no share of sales exposed to visual search or recommendations.
+
+{{ include_html("snippets/analisis-de-empresas/europa/richemont/escala.html", anim_shell="on") }}
+
+The November 2026 update covers the six months ended September 30, the first half of FY27. Sales were €12,282 million versus €10,619 million. They grew 16 percent at actual rates and 17 percent at constant rates. Operating profit reached €3,129 million versus €2,358 million, with a 25.5 percent margin. The result included €229 million of positive tariff-related one-time items. Excluding them, the reported margin was 23.6 percent. These group figures cover activities much broader than the two boutique cases. [Richemont, FY27 interim results](https://www.richemont.com/news-media/press-releases-news/richemont-posts-strong-results-for-the-six-month-period-ended-30-september-2026-driven-by-sustained-double-digit-sales-growth/).
+
+The non-financial report describes a Trustworthy AI Framework, with policy, training and a council led by the Group Data Office. The council includes representatives of legal, technology and security functions. Its review covers ethical, security and legal implications, as well as the use of personal information and intellectual property. The framework provides governance context. The publication gives no return for each boutique tool and cannot establish that all historical uses remain active at the same scale. [Richemont, FY26 non-financial report](https://www.richemont.com/media/cskglbj3/richemont-non-financial-report-2026.pdf#page=54).
+
+In a boutique, advisor time is a shared resource. It can be spent identifying a reference, speaking with the client or preparing an appointment. Faster search can release capacity. Valuing the result requires knowing whether that capacity serves additional demand, reduces overtime or is reassigned to other tasks. An hourly rate can value capacity without representing a cash saving.
 
 ## Cartier · Finding a model from a photo
 
-**Technology partner disclosure.** In April 2021, Google Cloud explained how it worked with Cartier so an advisor could use an image to retrieve up to three visually similar watch models linked to the catalog. The partner reported accuracy of up to 96.5% within three seconds for the system and rollout across more than 200 Cartier stores. The accuracy figure accompanies a list of candidates. The case leaves test sample size, accuracy of the first suggestion and real-world errors open. [Google Cloud, Cartier case, April 6, 2021](https://cloud.google.com/blog/products/ai-machine-learning/ai-retail-google-cloud-transforms-cartiers-product-search-technology).
+Google Cloud published a case developed with Cartier in April 2021. Boutique staff could take a photo or use an existing watch image to retrieve catalog information and explore visually similar models. The application returned up to three candidates linked to product information. The catalog included more than a thousand watches and some visual differences were slight. The source describes the difficulty of obtaining enough comparable images to develop the system. [Google Cloud, Cartier case, April 7, 2021](https://cloud.google.com/blog/products/ai-machine-learning/ai-retail-google-cloud-transforms-cartiers-product-search-technology).
+
+<figure>
+  <img src="/assets/images/richemont/cartier.jpg" width="1280" height="853" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Detail of a Les Must de Cartier Tank watch">
+  <figcaption>Cartier Tank, photographed in 2013. Recognising a collection is only the first step towards confirming the precise watch reference.<br><small><a href="https://commons.wikimedia.org/wiki/File:Cartier_Tank.jpg">Guy Sie · Wikimedia Commons</a> · 2013-05-05 · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · Commons JPEG version</small></figcaption>
+</figure>
+
+The provider reported up to 96.5 percent accuracy within three seconds for the system and described a list of three possible identities. The article gives no sample size, image composition or separate accuracy rate for the first suggestion. It also gives no distribution of time to confirmation of the correct reference by an advisor. The three seconds refer to reported system performance. Total service time includes selecting the image, reviewing candidates and checking details.
+
+Google Cloud said the application had been deployed in more than 200 Cartier stores and described a reduction from minutes to seconds for certain searches. The account gives no published comparison of average time per query and operating costs. Coverage dates to 2021. A store included in deployment does not equal a query performed, and the number of stores gives no current usage frequency.
+
+{{ include_html("snippets/analisis-de-empresas/europa/richemont/avisos.html", anim_shell="on") }}
+
+Visual search can be useful when a client brings a photograph without a reference. If the client knows the model name, a catalog with filters may resolve the query quickly. The mix of queries determines average benefit. Measurement should distinguish clear images, partial photographs and queries with additional information available. Categories should be defined before comparing outcomes to avoid selecting only favorable cases.
+
+A candidate list requires human verification. Two similar-looking watches may differ in characteristics important to the client. The advisor must confirm the reference and consult valid product information. If the first candidate is incorrect, checking the others adds time. A search that finds no model should remain in the evaluation, with the cost of the alternative method used to resolve it.
+
+List accuracy and first-result accuracy answer different questions. A list can contain the right model in second place and be useful after review. The customer experience also depends on how long that review takes. An evaluation can record the position of the correct model, time to confirmation and frequency of unresolved searches. System response time is one part of the journey.
+
+The catalog also raises a question of historical coverage. The team’s stated goal was to search watches from different periods of Cartier’s history. A broad collection can include references no longer available for sale. Identifying an older piece can help answer the client’s question, while suggesting an available alternative requires checking the current commercial catalog. Service evaluation should distinguish historical identification, availability and recommendations of current products.
+
+Input quality affects outcomes. A photo with reflections or a partly obscured dial can provide limited information. A written reference can resolve a query without visual search. The team can record what information the client provided initially and which method eventually resolved the query. Failed queries and those transferred to another service channel should remain in the comparison.
+
+Advisor experience also changes time. Someone familiar with a collection can identify a known reference quickly. Another advisor may need to consult product sheets or ask for help. Comparing a store with experienced advisors against one with new staff can reflect training and experience. A test with comparable groups or balanced assignment can help separate these factors.
+
+Across several boutiques, shared cost can be allocated by usage or installed capacity. A store with few queries may have high average cost and low incremental cost if the platform already exists. Extending to other stores requires the additional cost of onboarding them. Evaluating the full program also includes development, integration and catalog maintenance. The allocation rule should remain visible.
+
+The comparison should retain a record of the reference confirmed by an authorized source. If two methods agree on an incorrect suggestion, agreement establishes no accuracy. Independent review of a sample can check outcomes against the catalog and product records. Queries that cannot be resolved with available information need their own category.
+
+System response speed can have little effect when a client spends several minutes comparing options. A search that saves advisor time can improve capacity to serve other queries during periods of high demand. System time, human work time and customer waiting time should be distinguished. Each needs a different measure of economic value.
+
+Expansion may require updated images and records when a collection changes. Catalog maintenance cost depends on the pace of new releases and the quality of available materials. A program evaluation can record the additional work generated by updates and the share of queries covered by the current catalog. Queries about older references also consume maintenance resources.
+
+Average time can hide long waits. The median and a high percentile should also be shown, with the number of queries of each type. A method can resolve many simple queries quickly while taking longer on a few complex ones. If those cases affect clients waiting in the store, the team needs their frequency to plan capacity. Timing figures should retain the same definition of start and finish under both methods.
+
+## An economic test per watch identification
+
+Suppose there are 1,000 comparable hypothetical queries during a period. A catalog with filters takes four minutes per correct identification, including verification. Visual search takes 2.5 minutes on average, including candidate review and exception resolution. Attributable incremental system cost is €1,800 during the period. Advisor capacity is valued at €60 per hour. These are editorial assumptions and do not represent costs or results published by Cartier.
+
+| Item | Filtered catalog | Visual search |
+|---|---:|---:|
+| Correctly resolved queries | 1,000 | 1,000 |
+| Minutes per query | 4 | 2.5 |
+| Total hours | 66.67 | 41.67 |
+| Capacity valued at €60/h | 4,000 | 2,500 |
+| Incremental system cost, EUR | 0 | 1,800 |
+| **Total valued cost, EUR** | **4,000** | **4,300** |
+
+The 1.5-minute difference per query totals 1,500 minutes, or 25 hours. At €60 per hour, capacity is worth €1,500. System cost exceeds that value by €300. Break-even is 30 hours, equivalent to 1.8 minutes per query at this volume. If average savings reached two minutes, 33.33 hours would be released, valued at €2,000, and the balance would be positive €200.
+
+{{ include_html("snippets/analisis-de-empresas/europa/richemont/coste.html", anim_shell="on") }}
+
+The test assumes equivalent quality and resolution of every query. Excluding unresolved cases can favor the method that fails more often. A real comparison should follow each query to identification of the correct model or record closure without identification. Error and review costs belong to the method used. The share of queries with a correct outcome should be presented alongside average time.
+
+Capacity value can become additional service when demand exists and advisors can use the released intervals. Twenty-five hours distributed across short waits can be hard to reuse. Lower overtime or reduced need for temporary support offers a more direct route to avoided spending. A cash calculation must identify expenditure that actually changes and the costs of integration, catalog maintenance and support.
+
+To test the hypothesis, comparable queries can be assigned to different procedures under team supervision. The comparison should retain the same available catalog and verification rules. Advisor experience, image type and query complexity should be recorded. If an advisor learns to find models during the test, experience can change performance under both methods. Assignment by advisor or period can help examine that effect.
+
+The test duration should cover different service loads. A tool can save time on an isolated query while adding work when the catalog is updated. New references, product changes and data reviews require maintenance. The investment is best evaluated over a horizon including these tasks and the integration’s useful life. Shared costs across stores need a consistent allocation rule.
 
 ## Richemont · Prioritizing outreach and suggestions
 
-**Joint disclosure.** In March 2022, Richemont and Google Cloud described a platform estimating the likelihood of purchase or repurchase and suggesting products. Staff can use the information to prepare a boutique invitation. The case identifies rollout across 11 brands in more than 25 countries at the time. The figures capture historical reach. The number of customers exposed, incremental visits, conversion against a comparable group and incremental margin remain open. [Richemont and Google Cloud, client platform case, March 16, 2022](https://cloud.google.com/blog/products/ai-machine-learning/ai-suggestions-serve-a-better-client-experience-at-richemont).
+In March 2022, Richemont and Google Cloud described a client platform estimating purchase or repurchase likelihood and suggesting relevant products. The company used in-store applications to invite people with high purchase propensity and offer other options to clients at different stages. The case reported deployment across 11 brands in more than 25 countries. This is reach at that date. The source gives no breakdown of clients exposed, additional visits or incremental margin. [Richemont and Google Cloud, client platform, March 16, 2022](https://cloud.google.com/blog/products/ai-machine-learning/ai-suggestions-serve-a-better-client-experience-at-richemont).
 
-**Alternative and 2028 scenario.** A catalog with filters and a calendar with follow-up rules provide benchmarks. By 2028, the case would be stronger with measures of time to identify the right watch and margin per incremental appointment, including recommendation errors, staff review and system maintenance costs.
+Purchase propensity helps order contacts, although someone highly likely to buy may visit without an invitation. The economic question is how much behavior changes because of the intervention. A product suggestion can improve a conversation or require review time if it misses recent preferences. The advisor retains relationship information that can change the proposal. Outcome records should include discarded recommendations and contacts that do not result in appointments.
+
+Brands have different collections and calendars. The 2022 case distinguished fashion and watchmaking needs when preparing suggestions. A recommendation needs to consider availability and commercial context. If a product is unavailable in a store, an invitation can generate a visit without the ability to meet the request. Evaluation needs to separate suggestion usefulness from the boutique’s ability to provide service.
+
+A conventional calendar with follow-up rules can provide the baseline. Assisted and usual groups should have comparable access to data and advisor capacity. If the number of contacts also expands, part of the result can come from that additional effort. Recording preparation, invitation and service time helps identify which costs change with the contact policy.
+
+The appointment measure has several stages. A suggestion can be reviewed, dismissed or turned into an invitation. The invited person may accept, attend or buy later through another channel. Each transition has a different denominator. Attendance among invitees describes one part of the journey. Evaluating the whole policy requires the outcome for all eligible clients assigned to each method.
+
+Privacy is part of service design. Teams must respect contact preferences and authorized purposes for data. A comparison can use aggregate results and retain applicable controls. A score does not oblige an advisor to contact someone. Evaluation should consider contacts dismissed as irrelevant and the time spent reviewing suggestions.
+
+Economic contribution can vary by brand and product type. A higher-priced purchase may carry different variable and after-sales service costs. An appointment can require preparing several pieces and reserving advisor time. Recording the actual cost of these activities and capacity diverted from other clients helps assess expansion. A group average can hide differences that change the decision for an individual Maison.
+
+Purchase likelihood and the effect of an invitation are different measures. A client very ready to buy may offer little incremental margin from an invitation. Someone with lower initial likelihood may respond differently to contact. Evaluation needs to observe how outcomes change under alternative policies, with contact rules consistent with client preferences.
+
+A comparison by brand may show different results because of product availability, purchase frequency and the length of the sales cycle. A pooled test needs to retain those differences and avoid letting one high-volume brand dominate the interpretation. If segments are selected after outcomes are observed, differences should be verified in a later cohort before expansion.
+
+The team can record proposed, accepted and dismissed invitations. Reasons for dismissal help explain when a suggestion arrives too late or lacks relevant information. This tracking also allows the time advisors spend reviewing proposals that are never sent to be counted. Full appointment preparation cost includes that work.
+
+## An economic test per incremental appointment
+
+Consider a hypothetical campaign with two comparable groups of 200 eligible clients each. A usual calendar produces 40 appointments and 16 purchases in the first group. The assisted policy produces 50 appointments and 20 purchases in the second. Average contribution per purchase is €800 after relevant variable costs. Each appointment costs €50 in service. The tool adds €2,200 in incremental cost for the assisted group. These are editorial assumptions unrelated to results published by Richemont.
+
+| Item | Usual calendar | Assistance |
+|---|---:|---:|
+| Eligible clients | 200 | 200 |
+| Appointments | 40 | 50 |
+| Purchases | 16 | 20 |
+| Purchase contribution, EUR | 12,800 | 16,000 |
+| Service cost, EUR | 2,000 | 2,500 |
+| Incremental system cost, EUR | 0 | 2,200 |
+| **Valued balance, EUR** | **10,800** | **11,300** |
+
+{{ include_html("snippets/analisis-de-empresas/europa/richemont/resultado.html", anim_shell="on") }}
+
+The difference in the example is ten appointments and four purchases. Additional contribution of €3,200 covers €500 in extra service and €2,200 in system cost. The balance is positive €500. With three additional purchases, contribution would be €2,400 and the balance negative €300. Break-even requires 3.375 additional purchases at the assumed margin, or four whole purchases. The calculation assumes the differences are attributable to the policy and purchases are not displaced from other channels.
+
+The primary outcome should follow all assigned clients, including those who decline an invitation. Comparing attendees alone can hide selection differences. Random assignment of policies among eligible groups can estimate incremental effect if other relevant conditions remain equal. Follow-up should include later purchases, returns and activity in other channels within a common period.
+
+Contribution per incremental appointment requires dividing the economic difference by the estimated additional appointments. In the example, the €500 incremental net balance divided by ten appointments is €50 per additional appointment. This ratio depends on two estimates and can be unstable when the appointment difference is small. The result per eligible client should also be shown, with full costs and a measure of uncertainty.
+
+Product mix can change margin. A higher-priced purchase can require different variable costs. An appointment can result in a purchase weeks later. Analysis should retain the attribution window and avoid assigning all subsequent sales to the tool. If the campaign diverts advisor time from walk-in clients, the opportunity cost belongs in the expansion decision.
+
+A favorable test needs a stability check. If four additional purchases determine the balance, a single return can change the conclusion. Analysis can present margin after returns and show scenarios for different product mixes. The decision can wait until a sufficient window has elapsed when purchases take time to materialize.
+
+Cross-channel attribution deserves attention. An appointment may precede an online purchase that would have happened without the invitation. It may also replace a spontaneous visit to another group boutique. Following only sales at the inviting store can count an internal transfer as a gain. Aggregate tracking across relevant channels helps estimate the net effect for the Maison and the group.
+
+## What to watch through 2028
+
+For Cartier, relevant measures include queries by image type, time to correct identification, unresolved searches and first-suggestion errors. A list accuracy rate needs a definition and sample. Historical reach of more than 200 stores provides context, while a current evaluation needs usage and cost per query. A conventional catalog on the same data offers a useful benchmark.
+
+For client recommendations, the deployment reported in 2022 describes brands and countries. Future economic evidence needs eligible clients, invitations, incremental appointments and purchases, alongside margin and advisor time. Contact policies should respect preferences and applicable privacy controls. More appointments without additional contribution can consume capacity without improving results.
+
+An alternative explanation could be improved catalog data or appointment organization. Those changes can create value themselves. Comparing methods on a common foundation helps identify the additional effect of AI. If the advantage persists after review and maintenance, there is a basis for assessing expansion. Connecting it to group results requires scale, recurrence and net impact for each brand.
+
+## Sources and scope
+
+- [Richemont FY26 annual report](https://www.richemont.com/media/ud3bety3/richemont-fy26-annual-report.pdf) provides sales, profit and channel distribution. [FY27 interim results](https://www.richemont.com/news-media/press-releases-news/richemont-posts-strong-results-for-the-six-month-period-ended-30-september-2026-driven-by-sustained-double-digit-sales-growth/) update the period through September 2026.
+- [FY26 non-financial report](https://www.richemont.com/media/cskglbj3/richemont-non-financial-report-2026.pdf#page=54) describes the framework and Trustworthy AI Council.
+- [Google Cloud, Cartier, April 2021](https://cloud.google.com/blog/products/ai-machine-learning/ai-retail-google-cloud-transforms-cartiers-product-search-technology) and [Richemont and Google Cloud, March 2022](https://cloud.google.com/blog/products/ai-machine-learning/ai-suggestions-serve-a-better-client-experience-at-richemont) document the historical cases. The economic tests are editorial hypotheses using invented figures.
 
 [Explore all company analyses](../index.md)
