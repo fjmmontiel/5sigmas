@@ -1,7 +1,7 @@
 ---
 title: "Shell · Which decision can an alert bring forward"
 seo_title: "Shell · Which decision can an alert bring forward"
-description: "Predictive maintenance and seismic interpretation"
+description: "How Shell uses equipment data to plan maintenance and seismic interpretation to guide subsurface decisions."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

@@ -1,7 +1,7 @@
 ---
 title: RTX · How it uses AI
-seo_title: RTX · How it uses AI
-description: Borescope inspection of a civil engine · Checking engine change kits
+seo_title: "RTX AI use cases in engine inspection and change kits"
+description: "How RTX inspects civil aircraft engines with borescopes and checks the kits needed for engine changes."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

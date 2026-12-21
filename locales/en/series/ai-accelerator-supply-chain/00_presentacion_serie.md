@@ -1,6 +1,6 @@
 ---
 title: From Mine to Cluster — How a GPU is made and used
-seo_title: From Mine to Cluster — How a GPU is made and used
+seo_title: "How GPUs are made, from raw materials to AI clusters"
 description: Follow a GPU from rock to a working server, through the mines, factories and freight that build it, and see what
   can be recovered at the end.
 tags:

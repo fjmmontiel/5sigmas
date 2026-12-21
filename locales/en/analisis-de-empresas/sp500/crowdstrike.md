@@ -1,6 +1,6 @@
 ---
 title: CrowdStrike · How it uses AI
-seo_title: CrowdStrike · How it uses AI
+seo_title: "CrowdStrike AI use cases in case triage and software review"
 description: Reviewing cases that need attention · Reviewing changes to its own applications
 lang: en
 date: '2026-12-03'

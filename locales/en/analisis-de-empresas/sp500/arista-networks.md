@@ -1,6 +1,6 @@
 ---
 title: Arista Networks · How it uses AI
-seo_title: Arista Networks · How it uses AI
+seo_title: "Arista Networks AI use cases in engineering reviews and network operations"
 description: Engineering · Reviewing before release · Network operations · From a symptom to a decision
 lang: en
 date: '2026-12-03'

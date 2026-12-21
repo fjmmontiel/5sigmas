@@ -1,8 +1,9 @@
 ---
+seo_title: "Voice AI architectures: cascade, speech-to-speech and duplex"
 title: "Voice-agent architectures: cascades, speech-to-speech and full-duplex"
 description: "How full cascade, half cascade, speech-to-speech and full-duplex work. Models, papers, latency, interruptions, tools and GPT-Live evidence."
 date: 2026-08-04
-date_modified: 2026-09-12
+date_modified: 2026-12-21
 keywords: "voice agents, full cascade, half cascade, speech-to-speech, full duplex, half duplex, Moshi, GPT-Live, audio LLM, latency, tool calling"
 article_state: published
 tags:
@@ -23,6 +24,8 @@ GPT-Live-1, available for application integration since September 10, 2026, can 
 > **Evidence cutoff:** September 12, 2026. A review of 30 selected primary sources, not an exhaustive literature survey or a benchmark run by 5sigmas. Proposed equations, contracts and tests are distinguished from published results. Numbers retain their provider, configuration and metric definition.
 
 OpenAI reports a **30-percentage-point** improvement over GPT-Realtime-2.1 on Full Duplex Bench and a first-place Tau3 result **with GPT-6 Astra medium as the backend**, the model handling delegated work. These are provider results for a particular configuration, not independent evidence of universal superiority.[^live-api]
+
+To diagnose a delayed reply, first locate the [speech and text boundaries](/en/series/agentes-voz-tiempo-real/01-arquitecturas-de-voz/). Then measure the interval from the last speech frame to the [turn decision](/en/series/agentes-voz-tiempo-real/02-turn-taking/) separately from [network and playback delays](/en/series/agentes-voz-tiempo-real/05-webrtc-sip-telefonia-red/).
 
 ## 0. Four decisions that should not be mixed
 

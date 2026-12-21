@@ -1,7 +1,7 @@
 ---
 title: GE Aerospace · How it uses AI
-seo_title: GE Aerospace · How it uses AI
-description: Review blade images on-wing · Anticipate parts for shop visits
+seo_title: "GE Aerospace AI use cases in blade inspection and spare parts"
+description: "How GE Aerospace reviews images of engine blades on the wing and anticipates which parts a shop visit will need."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

@@ -1,7 +1,7 @@
 ---
 title: Cisco · Cómo aplica la IA
 seo_title: Cisco · Cómo aplica la IA
-description: Revisar la cartera comercial · Resolver y escalar incidencias
+description: "Cómo usa Cisco la IA para revisar oportunidades de venta y decidir qué incidencias puede resolver el equipo y cuáles debe escalar."
 lang: es
 date: '2026-12-03'
 date_modified: '2026-12-03'

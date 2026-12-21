@@ -1,7 +1,7 @@
 ---
 title: The Home Depot · How it uses AI
-seo_title: The Home Depot · How it uses AI
-description: Prioritize replenishment · Guide shoppers in the store
+seo_title: "The Home Depot AI use cases in stock replenishment and in-store guidance"
+description: "How The Home Depot uses AI to prioritize stock replenishment and help shoppers find products inside its stores."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

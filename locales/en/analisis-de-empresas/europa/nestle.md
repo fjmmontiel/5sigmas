@@ -1,7 +1,7 @@
 ---
 title: "Nestlé · Preparing reports and reusing package imagery"
 seo_title: "Nestlé · Preparing reports and reusing package imagery"
-description: "Finance and product digital twins"
+description: "How Nestlé uses AI to prepare financial reports and digital twins to reuse packaging imagery across product materials."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

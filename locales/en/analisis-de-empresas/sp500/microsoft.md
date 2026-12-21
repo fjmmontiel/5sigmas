@@ -1,7 +1,7 @@
 ---
 title: "Microsoft · From Copilot seats to accepted work"
 seo_title: "Microsoft · From Copilot seats to accepted work"
-description: "Copilot, Foundry and measurable use"
+description: "How to measure Copilot adoption beyond paid seats and where Foundry fits in the deployment of AI applications at Microsoft."
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04

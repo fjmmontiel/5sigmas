@@ -1,7 +1,7 @@
 ---
 title: Morgan Stanley · How it uses AI
-seo_title: Morgan Stanley · How it uses AI
-description: Document a client meeting · Find and synthesize internal research
+seo_title: "Morgan Stanley AI use cases in meeting notes and research"
+description: "How Morgan Stanley uses AI to document client meetings and help advisers find and synthesize internal research."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

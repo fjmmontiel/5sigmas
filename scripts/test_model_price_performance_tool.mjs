@@ -36,14 +36,14 @@ const close = (actual, expected, epsilon = 1e-10, label = '') => {
 assert.equal(data.schema_version, 2);
 assert.ok(data.freshness_policy?.review_interval_days <= 7);
 assert.equal(data.freshness_policy?.performance_review_interval_days, 1);
-assert.ok(data.methodology?.benchmark?.includes('Artificial Analysis Intelligence Index v5.0.2'));
+assert.ok(data.methodology?.benchmark?.includes('Artificial Analysis Intelligence Index v5.1'));
 assert.equal(data.release_coverage?.reviewed_through, SNAPSHOT);
 assert.match(data.release_coverage?.source?.url || '', /^https:\/\/artificialanalysis\.ai\/models\/releases/);
 assert.ok(data.models.length >= 15, 'expected the refreshed current comparison set');
 
 for (const requiredRelease of [
-  'Claude Opus 5.5', 'Claude Sonnet 5.5', 'GPT-6.2 Sol', 'GPT-6 Luna', 'GPT-6.2 Astra', 'Grok 4.7',
-  'Gemini 4 Neon', 'Gemini 4 Hydrogen', 'Qwen4 Max', 'MiMo-V2.6-Pro', 'Step 5', 'Amazon Ergo',
+  'Claude Opus 5.5', 'Claude Sonnet 5.5', 'GPT-6.2 Sol', 'GPT-6 Luna', 'GPT-6.3 Astra', 'Grok 4.7',
+  'Gemini Helium', 'Gemini 4 Neon', 'Gemini 4 Hydrogen', 'Qwen4 Max', 'MiMo-V2.6-Pro', 'Step 5', 'Amazon Ergo',
   'GLM 5.3 Flash', 'Claude Fable 5.2', 'Mistral Large 4', 'Claude Haiku 5.5', 'GPT-6.1 Terra'
 ]) {
   assert.ok(data.release_coverage.included_release_names.includes(requiredRelease), `${requiredRelease}: release coverage missing`);
@@ -85,12 +85,13 @@ for (const model of data.models) {
   }
   const performanceAgeDays = (Date.parse(`${SNAPSHOT}T00:00:00Z`) - Date.parse(`${model.sources.benchmark.performance_snapshot_on}T00:00:00Z`)) / 86_400_000;
   assert.ok(performanceAgeDays >= 0 && performanceAgeDays <= data.freshness_policy.performance_review_interval_days, `${model.id}: performance snapshot is stale`);
-  assert.equal(model.sources.benchmark.index_family, 'Artificial Analysis Intelligence Index v5.0.2');
+  assert.equal(model.sources.benchmark.index_family, 'Artificial Analysis Intelligence Index v5.1');
 }
 
 for (const retiredId of [
   'anthropic-claude-opus-5-max',
   'anthropic-claude-fable-5-1-max',
+  'openai-gpt-6-2-astra-max',
   'openai-gpt-6-astra-max',
   'openai-gpt-6-1-sol-max',
   'google-gemini-3-8-flash-high',
@@ -107,7 +108,7 @@ const byId = new Map(data.models.map((model) => [model.id, model]));
 const opus = byId.get('anthropic-claude-opus-5-5-xhigh');
 const sonnet = byId.get('anthropic-claude-sonnet-5-5-max');
 const haiku = byId.get('anthropic-claude-haiku-5-5-max');
-const astra = byId.get('openai-gpt-6-2-astra-max');
+const astra = byId.get('openai-gpt-6-3-astra-max');
 const sol = byId.get('openai-gpt-6-2-sol-max');
 const luna = byId.get('openai-gpt-6-luna-max');
 const gemini = byId.get('google-gemini-4-hydrogen-high');
@@ -126,7 +127,7 @@ assert.deepEqual([gemini.input_usd_per_million, gemini.output_usd_per_million], 
 assert.deepEqual([grok.input_usd_per_million, grok.output_usd_per_million], [2, 6]);
 assert.deepEqual([mistralLarge4.input_usd_per_million, mistralLarge4.output_usd_per_million], [0.7, 2.1]);
 assert.equal(mistralLarge4.context_tokens, 1000000);
-assert.equal(mistralLarge4.intelligence_index, 26);
+assert.equal(mistralLarge4.intelligence_index, 24);
 // Availability is validated above from dated evidence, not pinned forever to null.
 // A later source-confirmed recovery must be allowed to restore numeric values.
 
@@ -198,7 +199,7 @@ assert.equal(supersession.get('Gemini 3.6 Flash')?.replacement, 'Gemini 3.8 Flas
 assert.match(supersession.get('Gemini 3.7 Flash')?.reason || '', /deprecated|supersession/i);
 assert.equal(supersession.get('GPT-6 Sol')?.replacement, 'GPT-6.1 Sol');
 
-console.log(`Model price/performance tests passed: ${data.models.length} current configurations; v5.0.2 provenance, release coverage, pricing rules, filters, sorting and Pareto frontier verified.`);
+console.log(`Model price/performance tests passed: ${data.models.length} current configurations; v5.1 provenance, release coverage, pricing rules, filters, sorting and Pareto frontier verified.`);
 
 
 const unavailableRow = {...rows[0], id: 'unavailable', output_tokens_per_second: null, ttft_seconds: null};

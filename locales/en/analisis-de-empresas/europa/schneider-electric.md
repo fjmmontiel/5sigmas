@@ -1,6 +1,6 @@
 ---
 title: Schneider Electric · How it uses AI
-seo_title: Schneider Electric · How it uses AI
+seo_title: "Schneider Electric AI use cases in field service dispatch"
 description: Equipment, software and services · Compass · Dispatching a technician when the equipment calls for it
 lang: en
 date: '2026-12-03'

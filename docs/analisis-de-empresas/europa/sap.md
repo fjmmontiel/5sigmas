@@ -1,7 +1,7 @@
 ---
 title: "SAP · De proponer una coincidencia a conciliar un cobro"
 seo_title: "SAP · De proponer una coincidencia a conciliar un cobro"
-description: "Conciliación y modernización del ERP"
+description: "Cómo pasa SAP de sugerir una factura para un cobro a conciliarlo y qué implica modernizar el ERP que registra la operación."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03
@@ -46,6 +46,8 @@ El modelo de octubre de 2026 describe capacidades básicas incluidas en la suscr
 **Declaración del proveedor y del cliente.** SAP presentó en 2025 cómo Accenture rediseñó funciones de tesorería y aplicación de cobros. El trabajo combinó análisis de procesos con Signavio y varias capacidades de automatización. SAP Cash Application propone correspondencias entre un cobro y una partida pendiente, y el especialista puede aceptar o rechazar la propuesta. El caso publicado reporta un aumento del 300 % de la tasa de conciliación automática. Es una variación relativa. La fuente no da las tasas inicial y final, el volumen de pagos ni el efecto aislado del modelo. [SAP, caso Accenture con testimonio de su responsable de proceso](https://www.sap.com/uk/asset/dynamic/2025/11/541ac8fd-2d7f-0010-bca6-c68f7e60039b.html).
 
 **Interpretación propia.** La comparación útil empieza tras normalizar los datos de facturación y las reglas de conciliación. Sobre pagos equivalentes, mediríamos el porcentaje correctamente conciliado, los errores que hay que revertir, las horas de revisión y el coste por cobro resuelto. Si el trabajo administrativo baja porque se han eliminado variantes del proceso, atribuir todo el resultado a la IA sobrestimaría su contribución.
+
+Compáralo con [el registro de gastos en Oracle](../sp500/oracle.md). Allí el dato de entrada es un justificante de gasto. En SAP hay que vincular el cobro a una factura pendiente.
 
 ## Implantación · Entender el sistema antes de cambiarlo
 

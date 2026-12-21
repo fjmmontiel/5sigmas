@@ -1,7 +1,7 @@
 ---
 title: "LVMH · Preparar una conversación y descubrir un producto"
 seo_title: "LVMH · Preparar una conversación y descubrir un producto"
-description: "Tiffany, Sephora y atención asistida"
+description: "Cómo usan Tiffany y Sephora los datos de clientes y productos para preparar una conversación y orientar una compra en LVMH."
 lang: es
 date: 2026-12-03
 date_modified: 2026-12-03

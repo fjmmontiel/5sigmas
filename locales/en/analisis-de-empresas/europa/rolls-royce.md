@@ -1,6 +1,6 @@
 ---
 title: Rolls-Royce · How it uses AI
-seo_title: Rolls-Royce · How it uses AI
+seo_title: "Rolls-Royce AI use cases in engine monitoring and maintenance"
 description: Detecting signals while an engine is in service · Scheduling a visit a workshop can carry out
 lang: en
 date: '2026-12-03'

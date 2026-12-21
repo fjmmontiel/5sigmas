@@ -1,6 +1,6 @@
 ---
 title: Texas Instruments · How it uses AI
-seo_title: Texas Instruments · How it uses AI
+seo_title: "Texas Instruments AI use cases in chip testing and yield forecasts"
 description: Identify possible test escapes · Forecast yield during manufacturing transfer
 lang: en
 date: '2026-12-03'

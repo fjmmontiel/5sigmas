@@ -4,7 +4,7 @@ seo_title: "What is an AI agent: how it works and how it differs from a chatbot"
 description: "What an AI agent is, how it uses tools, memory and state, how it differs from a chatbot or workflow, and what it needs to operate reliably."
 keywords: "AI agent, AI agents, agentic AI, chatbot vs agent, tool calling, agent memory, production AI agents"
 date: 2026-08-09
-date_modified: 2026-08-23
+date_modified: 2026-12-21
 ---
 
 # What is an AI agent?
@@ -76,6 +76,8 @@ A chatbot that misinterprets a document may produce a wrong answer. An agent wit
 Security therefore has to live outside the prompt as well: least privilege, per-operation authorization, isolation, human approval for sensitive actions, observability and an external path to stop execution.
 
 The [AI Security](/en/series/seguridad-ia/00_presentacion_serie/) series covers prompt injection, jailbreaks, poisoned memory, red teaming and production controls.
+
+A coding agent may need to read a repository, edit one file and run the test suite. Give each step its own permissions. [Workspace isolation](/en/series/coding-agents-agent-harnesses/02-contexto-workspace-sandboxing-aislamiento/) determines what a process can reach. [Tool authorization](/en/series/agentes-ia/04-seguridad-agentes/) determines which actions the agent may request.
 
 ## When using an agent makes sense
 

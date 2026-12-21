@@ -1,7 +1,7 @@
 ---
 title: Cisco · How it uses AI
-seo_title: Cisco · How it uses AI
-description: Review the sales pipeline · Resolve and escalate support issues
+seo_title: "Cisco AI use cases in sales forecasting and support escalation"
+description: "How Cisco uses AI to review its sales pipeline and decide which support cases to resolve or escalate."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

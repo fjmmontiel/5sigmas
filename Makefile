@@ -30,7 +30,11 @@ $(MKDOCS):
 build: install check-animation-branding check-video-media
 	$(MKDOCS_ENV) MKDOCS_REDIRECTS=true $(MKDOCS) build --strict
 	$(PYTHON) scripts/audit_video_indexing.py
-	$(PYTHON) scripts/audit_search_foundation.py
+	$(PYTHON) scripts/audit_multilingual_search_foundation.py
+	$(PYTHON) scripts/prepare_locale.py --locale en
+	$(PYTHON) scripts/audit_locale.py --locale en
+	$(MKDOCS_ENV) S5_LOCALE=en $(MKDOCS) build -f mkdocs.en.yml --clean --strict
+	$(PYTHON) scripts/audit_locale.py --locale en --site site/en
 	$(PYTHON) scripts/audit_seo_site.py --site-dir site --output-dir seo-audit --label build
 
 # Servir en local (http://127.0.0.1:8000)

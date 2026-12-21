@@ -1,4 +1,5 @@
 ---
+seo_title: "Cómo usa Inditex la IA en Zara y en distribución"
 title: "Inditex y la IA: coordinar el negocio, transformar la experiencia"
 description: "Dossier de estrategia de IA de Inditex: decisiones, capacidades, aplicaciones, riesgos y escenarios, con fuentes públicas y análisis propio identificado."
 lang: es

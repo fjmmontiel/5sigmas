@@ -1,6 +1,6 @@
 ---
 title: JPMorgan Chase · How it uses AI
-seo_title: JPMorgan Chase · How it uses AI
+seo_title: "JPMorgan Chase AI use cases in transaction review and employee support"
 description: Reviewing transactions with fewer manual checks · Getting help and acting from an internal workplace tool
 lang: en
 date: '2026-12-03'

@@ -1,6 +1,6 @@
 ---
 title: Lam Research · How it uses AI
-seo_title: Lam Research · How it uses AI
+seo_title: "Lam Research AI use cases in equipment diagnostics and maintenance"
 description: Predictive troubleshooting with EI-DA easy · Physical maintenance with Dextro
 lang: en
 date: '2026-12-03'

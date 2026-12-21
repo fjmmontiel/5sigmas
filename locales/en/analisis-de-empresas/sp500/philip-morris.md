@@ -1,6 +1,6 @@
 ---
 title: Philip Morris International · How it uses AI
-seo_title: Philip Morris International · How it uses AI
+seo_title: "Philip Morris International AI use cases in production lines and employee training"
 description: Coordinating machines on a production line · Training employees to use AI
 lang: en
 date: '2026-12-03'

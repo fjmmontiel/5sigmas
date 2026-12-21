@@ -4,7 +4,7 @@ seo_title: "Reasoning in LLMs: chain of thought and test-time compute"
 description: "What reasoning means in an LLM, how chain of thought, search and verifiers work, and what they cost in latency, compute and reliability."
 keywords: "LLM reasoning, chain of thought, test-time compute, inference-time compute, self-consistency, verifiers, reasoning models"
 date: 2026-04-14
-date_modified: 2026-08-23
+date_modified: 2026-12-21
 ---
 
 # Reasoning in LLMs
@@ -74,6 +74,8 @@ A verifier scores an answer, a step or a trajectory. The important distinction i
 An outcome verifier or **Outcome Reward Model (ORM)** scores the final outcome. It is useful when the answer can be judged reliably, but it does not identify where the first error in a trajectory appeared. A **Process Reward Model (PRM)** scores intermediate states or steps and provides a finer signal for locating errors or guiding search, at the cost of requiring a reliable step-level criterion.[^process]
 
 Process verification also does not prove that a visible explanation is the model's internal causal trace. It scores the intermediate artifact that can be observed. For code, executing tests is still preferable to judging the naturalness of an explanation; for a tool call, validating the schema and checking the real effect is better.
+
+Suppose a model solves a problem on its fifth attempt. That observation leaves three questions open. [What counts as reasoning?](/en/series/modelos-razonadores/01-que-es-razonar/) How much [test-time compute](/en/series/modelos-razonadores/03-test-time-compute/) did the five attempts consume? Could a verifier reliably [spot a plausible but incorrect solution](/en/series/modelos-razonadores/02-fallos/)?
 
 ## Test-time compute
 

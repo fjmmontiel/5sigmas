@@ -1,6 +1,6 @@
 ---
 title: Visa · How it uses AI
-seo_title: Visa · How it uses AI
+seo_title: "Visa AI use cases in risk scoring and B2B payments"
 description: Assess risk before authorization · Execute previously approved B2B invoice payments
 lang: en
 date: '2026-12-03'

@@ -14,7 +14,7 @@ function close(actual, expected, tolerance = 1e-9) {
   if (Math.abs(actual - expected) > tolerance) throw new Error(`Expected ${actual} ≈ ${expected}`);
 }
 
-assert(data.snapshot_date === '2026-11-06', 'Dataset snapshot date drifted');
+assert(data.snapshot_date === '2026-12-21', 'Dataset snapshot date drifted');
 assert(data.methodology_version === '2026-09-25-v3', 'Methodology version drifted');
 assert(data.metrics.length === 6, 'Expected six independently selectable signals');
 assert(data.freshness_policy?.review_interval_days === 30, 'Global ecosystem freshness interval must remain explicit');
@@ -57,7 +57,7 @@ assert(data.countries.every((country) => country.reference_vibrancy_2024 === nul
 close(Object.values(policyScenario.weights).reduce((a, b) => a + b, 0), 1);
 close(policyScenario.weights.policy_capacity_2025, 1 / 3);
 const oxfordSource = data.sources.find((source) => source.id === 'oxford_gair_2025');
-assert(/personal-data form/i.test(oxfordSource?.notes || '') && /could not be reverified/i.test(oxfordSource?.notes || ''), 'Oxford provenance must distinguish page access from unavailable values');
+assert(/2026 edition/i.test(oxfordSource?.notes || '') && /2025 Policy Capacity values remain unavailable/i.test(oxfordSource?.notes || ''), 'Oxford provenance must distinguish page access from unavailable values');
 
 const zeroWeights = Core.computeScenario(data, {
   activeMetrics: defaultScenario.activeIds,

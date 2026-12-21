@@ -1,7 +1,7 @@
 ---
 title: AMD · How it uses AI
-seo_title: AMD · How it uses AI
-description: Answer order scheduling inquiries · Expand memory for engineering
+seo_title: "AMD AI use cases in order scheduling and engineering"
+description: "How AMD handles questions about order schedules and expands memory capacity for engineering workloads."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04

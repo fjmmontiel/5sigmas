@@ -1,6 +1,6 @@
 ---
 title: Siemens · How it uses AI
-seo_title: Siemens · How it uses AI
+seo_title: "Siemens AI use cases in engineering and defect inspection"
 description: Engineering · From draft to validated change · Inspection · Distinguishing defects from normal variation
 lang: en
 date: '2026-12-03'

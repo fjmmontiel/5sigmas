@@ -1,6 +1,6 @@
 ---
 title: Hermès · How it uses AI
-seo_title: Hermès · How it uses AI
+seo_title: "Hermès AI use cases in internal controls and unusual transactions"
 description: The business behind those workflows · Internal control · Flagging transactions that deviate from procedures
 lang: en
 date: '2026-12-03'

@@ -1,6 +1,6 @@
 ---
 title: "How Santander uses AI in banking"
-seo_title: "How Santander uses AI in banking"
+seo_title: "Santander AI strategy: Gravity and banking operations"
 description: "How Santander uses AI in banking, where Gravity fits in, and what the bank includes in the value reported for Data & AI."
 lang: en
 date: 2026-12-03

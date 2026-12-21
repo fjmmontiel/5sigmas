@@ -1,6 +1,6 @@
 ---
 title: UnitedHealth Group · How it uses AI
-seo_title: UnitedHealth Group · How it uses AI
+seo_title: "UnitedHealth Group AI use cases in benefits queries and visit preparation"
 description: Handle benefits and administrative inquiries · Prepare the history ahead of a HouseCalls visit
 lang: en
 date: '2026-12-03'

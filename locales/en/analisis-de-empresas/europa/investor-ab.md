@@ -1,6 +1,6 @@
 ---
 title: Investor AB · How it uses AI
-seo_title: Investor AB · How it uses AI
+seo_title: "Investor AB AI use cases in portfolio monitoring"
 description: Portfolio value and the size of the parent company · Parent · Setting priorities and monitoring progress
 lang: en
 date: '2026-12-03'

@@ -67,6 +67,8 @@ jobs:
     uses: ./.github/workflows/pr-visual-review.yml
     with:
       core: ${{ needs.plan.outputs.core == 'true' }}
+      # Only isolated catalogue, profile and tool edits are independent of chapter fixtures.
+      chapter_checks: ${{ needs.plan.outputs.native_video_batch == 'true' }}
       native_video_batch: ${{ needs.plan.outputs.native_video_batch == 'true' }}
       series: ${{ needs.plan.outputs.series == 'true' }}
       owner: ${{ needs.plan.outputs.owner == 'true' }}

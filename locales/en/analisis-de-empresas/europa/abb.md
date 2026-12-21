@@ -1,6 +1,6 @@
 ---
 title: ABB · How it uses AI
-seo_title: ABB · How it uses AI
+seo_title: "ABB AI use cases in circuit breaker inspection and pump maintenance"
 description: ABB’s revenue and the value to the customer · Inspection · Diverting a circuit breaker with a potential defect
 lang: en
 date: '2026-12-03'

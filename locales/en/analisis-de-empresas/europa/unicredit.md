@@ -1,6 +1,6 @@
 ---
 title: UniCredit · How it uses AI
-seo_title: UniCredit · How it uses AI
+seo_title: "UniCredit AI use cases in deal matching and cheque processing"
 description: DealSync · Finding counterparties for mid-sized businesses · Cheques · Reducing the work in a repetitive process
 lang: en
 date: '2026-12-03'

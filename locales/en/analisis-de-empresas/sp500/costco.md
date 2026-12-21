@@ -1,7 +1,7 @@
 ---
 title: Costco · How it uses AI
-seo_title: Costco · How it uses AI
-description: Plan daily bakery production · Rank catalog search results
+seo_title: "Costco AI use cases in bakery planning and product search"
+description: "How Costco uses demand signals to plan daily bakery production and rank products in catalog search."
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
