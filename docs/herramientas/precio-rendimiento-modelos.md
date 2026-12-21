@@ -1,6 +1,6 @@
 ---
 title: Explorador de precio y rendimiento de modelos de IA
-description: Compara coste por solicitud, Artificial Analysis Intelligence Index, velocidad, TTFT y contexto de modelos actuales con fuentes y supuestos visibles.
+description: Compara el coste por petición, la ventana de contexto y el Intelligence Index v5.1 de 19 configuraciones de modelos. Ajusta los tokens de entrada y salida.
 keywords: comparar modelos IA, precio rendimiento LLM, benchmark LLM, Artificial Analysis Intelligence Index, velocidad tokens por segundo, TTFT modelos IA
 hide:
   - toc
@@ -192,7 +192,7 @@ hide:
     <p><strong>Intelligence Index.</strong> Es el índice compuesto de Artificial Analysis para la configuración indicada. Resume varias evaluaciones de razonamiento, conocimiento, código y trabajo con herramientas. Es una señal útil para comparar, no una medida universal de «inteligencia» ni un sustituto de tus evals.</p>
     <p><strong>Velocidad y TTFT.</strong> En esta herramienta, <em>tokens/s</em> describe la velocidad una vez iniciada la salida; TTFT mide el tiempo hasta el primer token. En modelos razonadores, la latencia puede estar dominada por el tiempo de deliberación y cambiar mucho con el esfuerzo elegido.</p>
     <p><strong>Frontera.</strong> No se calcula una puntuación secreta ni se asignan pesos arbitrarios. La frontera de Pareto solo identifica configuraciones que no están dominadas simultáneamente en coste e Intelligence Index.</p>
-    <p class="s5-tool-method__notes">Benchmarks y disponibilidad revisados el 4 de diciembre de 2026 contra Artificial Analysis Intelligence Index v5.0.2. El gráfico contiene 18 configuraciones actuales con fuentes de precio, contexto e índice. Los precios y el contexto conservan sus fechas de verificación en la procedencia de cada configuración. Performance v3 publica velocidad de extremo a extremo, incluido el tiempo hasta el primer token, y tiempo hasta el primer token de respuesta: son cantidades distintas de la velocidad tras comenzar la generación y el TTFT que define esta herramienta. Por ello ambas métricas figuran «sin dato» hasta verificar mediciones equivalentes; los ejes y filtros que las requieren quedan vacíos. El registro de releases conserva las exclusiones y sus motivos.</p>
+    <p class="s5-tool-method__notes">Benchmarks y disponibilidad revisados el 21 de diciembre de 2026 contra Artificial Analysis Intelligence Index v5.1. El gráfico contiene 19 configuraciones actuales con fuentes de precio, contexto e índice. Los precios y el contexto conservan sus fechas de verificación en la procedencia de cada configuración. Performance v3 publica velocidad de extremo a extremo, incluido el tiempo hasta el primer token, y tiempo hasta el primer token de respuesta: son cantidades distintas de la velocidad tras comenzar la generación y el TTFT que define esta herramienta. Por ello ambas métricas figuran «sin dato» hasta verificar mediciones equivalentes; los ejes y filtros que las requieren quedan vacíos. El registro de releases conserva las exclusiones y sus motivos.</p>
   </div>
 </section>
 

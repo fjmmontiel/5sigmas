@@ -103,6 +103,13 @@ const sol61 = presets.get('openai-gpt-6-1-sol');
 const luna6 = presets.get('openai-gpt-6-luna');
 const sol56 = presets.get('openai-gpt-5-6-sol');
 const gemini38 = presets.get('google-gemini-3-8-flash');
+for (const [id, input, cached, output] of [
+  ['openai-gpt-6-3-astra', 8, 0.4, 40],
+  ['google-gemini-helium', 1.5, 0.075, 7.5]
+]) {
+  const preset = presets.get(id);
+  assert.deepEqual([preset.input_usd_per_million, preset.cached_input_usd_per_million, preset.output_usd_per_million], [input, cached, output]);
+}
 const argon = presets.get('google-gemini-4-argon');
 const carbon = presets.get('google-gemini-4-carbon');
 

@@ -1,7 +1,7 @@
 ---
-seo_title: "Compare AI models by cost, speed, TTFT and quality"
+seo_title: "AI model comparison: API prices and Intelligence Index"
 title: Model Price/Performance Explorer
-description: Compare cost per request, Artificial Analysis Intelligence Index, output speed, TTFT and context for current AI models with explicit sources and assumptions.
+description: Compare API cost per request, context windows and Artificial Analysis Intelligence Index v5.1 for 19 model configurations. Adjust input and output tokens.
 keywords: compare AI models, LLM price performance, LLM benchmark, Artificial Analysis Intelligence Index, tokens per second, AI model TTFT
 hide:
   - toc
@@ -193,7 +193,7 @@ hide:
     <p><strong>Intelligence Index.</strong> This is Artificial Analysis's composite index for the named configuration. It aggregates multiple evaluations covering reasoning, knowledge, coding and tool use. It is a useful comparison signal, not a universal measure of "intelligence" and not a substitute for your own evals.</p>
     <p><strong>Output speed and TTFT.</strong> This tool defines <em>tokens/s</em> as generation speed after output starts and TTFT as time to the first token. For reasoning models, latency can be dominated by deliberation and vary substantially with the selected reasoning effort.</p>
     <p><strong>Frontier.</strong> There is no hidden composite score and no arbitrary weighting. The Pareto frontier only identifies configurations that are not simultaneously dominated on both cost and Intelligence Index.</p>
-    <p class="s5-tool-method__notes">Benchmarks and availability reviewed December 4, 2026 against Artificial Analysis Intelligence Index v5.0.2. The chart contains 18 current configurations with sourced price, context and index. Prices and context retain their own verification dates in each configuration’s provenance. Performance v3 reports end-to-end speed including time to first token and time to first answer token: these differ from this tool’s post-start output speed and TTFT. Both metrics therefore show “no data” until equivalent measurements are verified; axes and filters that require them will be empty. The release ledger records exclusions and their reasons.</p>
+    <p class="s5-tool-method__notes">Benchmarks and availability reviewed December 21, 2026 against Artificial Analysis Intelligence Index v5.1. The chart contains 19 current configurations with sourced price, context and index. Prices and context retain their own verification dates in each configuration’s provenance. Performance v3 reports end-to-end speed including time to first token and time to first answer token: these differ from this tool’s post-start output speed and TTFT. Both metrics therefore show “no data” until equivalent measurements are verified; axes and filters that require them will be empty. The release ledger records exclusions and their reasons.</p>
   </div>
 </section>
 
