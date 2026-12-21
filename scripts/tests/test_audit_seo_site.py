@@ -38,6 +38,19 @@ class SeoAuditTest(unittest.TestCase):
             self.assertEqual(report["stats"]["sitemap_invalid"], 1)
 
 
+    def test_noindex_referrer_does_not_rescue_orphan(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "index.html").write_text('<a href="/hidden/">Hidden</a>')
+            (root / "hidden").mkdir()
+            (root / "hidden/index.html").write_text('<meta name="robots" content="noindex"><a href="/end/">End</a>')
+            (root / "end").mkdir()
+            (root / "end/index.html").write_text('<title>End</title>')
+            reader = SiteReader(root=root, base_url="https://5sigmas.com", timeout=2, workers=2)
+            self.assertEqual(crawl(reader)["stats"]["indexable_orphans"], 1)
+            (root / "index.html").write_text('<a href="/hidden/">Hidden</a><a href="/end/">End</a>')
+            self.assertEqual(crawl(reader)["stats"]["indexable_orphans"], 0)
+
     def test_linked_media_is_checked_but_has_no_html_canonical(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
