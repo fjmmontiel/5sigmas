@@ -24,21 +24,6 @@ theme:
         name: Switch to light mode
 
 extra:
-  # Browser titles for chapters with immutable release receipts.
-  chapter_titles_en:
-    series/modelos-razonadores/02-fallos.md: "Why reasoning models fail: shortcuts and cascading errors"
-    series/modelos-razonadores/03-test-time-compute.md: "Test-time compute: balancing accuracy, cost and latency"
-    series/datacenters-espacio/04-huella-real-datacenter.md: "How to measure data center energy, water and material use"
-    series/evaluating-ai-systems-production/03-llm-as-judge-evaluacion-humana-calibracion-sesgo-varianza-acuerdo.md: "LLM as a judge: calibration, bias and human agreement"
-    series/coding-agents-agent-harnesses/02-contexto-workspace-sandboxing-aislamiento.md: "Coding agent isolation: worktrees, sandboxes and containers"
-    series/agentes-voz-tiempo-real/01-arquitecturas-de-voz.md: "Voice agent design: where speech becomes text"
-    series/agentes-voz-tiempo-real/02-turn-taking.md: "Voice agent turn-taking: VAD, endpointing and barge-in"
-    series/agentes-voz-tiempo-real/05-webrtc-sip-telefonia-red.md: "WebRTC, SIP and RTP: tracing latency in voice agents"
-    series/llm-inference-engineering-economics/01-prefill-vs-decode-ttft-tpot-throughput-latency-budget.md: "TTFT vs TPOT in LLM inference: prefill and decode"
-    series/llm-inference-engineering-economics/02-kv-cache-memory-hierarchy-continuous-batching-pagedattention.md: "KV cache and PagedAttention: GPU memory per request"
-    series/llm-inference-engineering-economics/03-quantization-parallelism-memory-quality-tradeoffs.md: "LLM quantization and parallelism: weights, KV cache and quality"
-    series/llm-inference-engineering-economics/04-speculative-decoding-prefix-caching-latency-optimisations.md: "Prefix caching vs speculative decoding: TTFT and token speed"
-    series/llm-inference-engineering-economics/06-benchmarking-inference-cost-task-throughput-latency-energy-hardware-constraints.md: "LLM inference benchmarks: cost per task, latency and goodput"
   content_language: en
   locale_code: en
   locale_name: English
@@ -413,12 +398,6 @@ plugins:
       module_name: locale_main
       on_error_fail: true
       on_undefined: strict
-  - redirects:
-      enabled: !ENV [MKDOCS_REDIRECTS, true]
-      redirect_maps:
-        'series/evaluating-ai-systems-production/00_presentacion_serie.md': 'series/evaluating-ai-systems-production/01-que-evaluar-modelo-componente-sistema-workflow-trayectoria.md'
-        'series/context-engineering-memory-mcp/00_presentacion_serie.md': 'series/context-engineering-memory-mcp/01-context-engineering-vs-prompt-engineering.md'
-        'series/agentes-voz-tiempo-real/00_presentacion_serie.md': 'series/agentes-voz-tiempo-real/01-arquitecturas-de-voz.md'
   - social:
       cards_layout: clean
       cards_layout_options:

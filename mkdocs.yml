@@ -39,16 +39,6 @@ theme:
     - navigation.footer
 
 extra:
-  # Browser titles for chapters with immutable release receipts.
-  chapter_titles:
-    series/agentes-ia/04-seguridad-agentes.md: "Seguridad de agentes de IA: permisos e inyección de prompts"
-    series/datacenters-espacio/02-energia-calor-conectividad.md: "Cómo se refrigera y alimenta un centro de datos en órbita"
-    series/datacenters-espacio/03-que-es-datacenter-espacio.md: "Qué es un datacenter espacial y para qué sirve"
-    series/llm-inference-engineering-economics/01-prefill-vs-decode-ttft-tpot-throughput-latency-budget.md: "TTFT y TPOT en un LLM: cómo medir prefill y decode"
-    series/llm-inference-engineering-economics/02-kv-cache-memory-hierarchy-continuous-batching-pagedattention.md: "KV cache y PagedAttention: memoria de GPU por petición"
-    series/llm-inference-engineering-economics/03-quantization-parallelism-memory-quality-tradeoffs.md: "Cuantización de LLM y paralelismo: pesos, caché KV y calidad"
-    series/llm-inference-engineering-economics/04-speculative-decoding-prefix-caching-latency-optimisations.md: "Prefix caching y speculative decoding: latencia y velocidad"
-    series/llm-inference-engineering-economics/06-benchmarking-inference-cost-task-throughput-latency-energy-hardware-constraints.md: "Cómo medir inferencia de LLM por tarea, latencia y goodput"
   generator: false
   alternate:
     - name: Español
@@ -439,7 +429,6 @@ plugins:
   - redirects:
       enabled: !ENV [MKDOCS_REDIRECTS, true]
       redirect_maps:
-        'series/evaluating-ai-systems-production/00_presentacion_serie.md': 'series/evaluating-ai-systems-production/01-que-evaluar-modelo-componente-sistema-workflow-trayectoria.md'
         'meta/advisor-ia.md': 'meta/about.md'
         'roadmaps.md': 'series/index.md'
         'series/fundamentos-ia-iag/index.md': 'series/fundamentos-ia-iag/00_presentacion_serie.md'
