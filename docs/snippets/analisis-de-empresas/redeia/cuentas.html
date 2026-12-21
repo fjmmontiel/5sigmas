@@ -1,0 +1,27 @@
+<div class="redeia-cuentas" data-demo="redeia-cuentas" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.redeia-cuentas) {
+ :scope { --paper:#f7f5ff; --ink:#17263d; --navy:#3c42a3; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+
+}
+[data-md-color-scheme="slate"] .redeia-cuentas { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+
+ @scope (.redeia-cuentas) {
+ .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
+ .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
+ }
+
+ @scope (.redeia-cuentas) {
+ .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
+ .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
+ .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
+ @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ }
+</style>
+<h3>Dos importes, dos destinatarios</h3>
+<p>Enero a noviembre de 2026 · estimaciones de Red Eléctrica.</p>
+<div class="ledger"><div>Restricciones técnicas<strong>4.358 M€</strong>Remunera energía ofertada, principalmente por generadores.</div><div>Operación del sistema<strong>98,77 M€</strong>Retribución regulada del operador del sistema.</div></div><p>El ahorro atribuible a RedEOL sigue sin cuantificarse. <a href="https://www.ree.es/sites/default/files/2026-12/NP_Mensual%20SSAA_Noviembre.pdf#page=2">Fuente · REE</a></p>
+</div>

@@ -1,43 +1,130 @@
 ---
 title: "ROVI: de digitalizar contratos a autorizar el uso de IA"
-description: "Qué cambió en el uso corporativo de IA y qué falta para acreditar un gestor de contratos asistido."
+description: "Qué acredita ROVI sobre su gestión contractual y el acceso a IA, y cómo medir el valor económico de una revisión asistida."
+date: 2026-12-03
 lang: es
 seo_title: "ROVI: de digitalizar contratos a autorizar el uso de IA"
+video_date: 2026-12-21
+video: 33_rovi-video.mp4
+video_poster: 33_rovi-video.jpg
+video_title: "ROVI: de digitalizar contratos a autorizar el uso de IA"
+video_summary: "Qué acredita ROVI sobre su gestión contractual y el acceso a IA, y cómo medir el valor económico de una revisión asistida."
+video_duration: PT1M12S
+video_captions: 33_rovi-video-visual-text.vtt
+video_transcript: 33_rovi-video-transcript.html
+video_chapters:
+- name: "ROVI · Antes de firmar"
+  start: 0
+  end: 18
+- name: "Qué cubre el gasto"
+  start: 18
+  end: 36
+- name: "Acceso y uso"
+  start: 36
+  end: 54
+- name: "El coste de comprobar"
+  start: 54
+  end: 72
 ---
 
 # ROVI: de digitalizar contratos a autorizar el uso de IA
 
-_Corte documental · 3 de diciembre de 2026._
+_Corte documental · 21 de diciembre de 2026._
 
-## Quién puede usar la herramienta y para qué
+## Una decisión antes de firmar
 
-**Interpretación propia.** ROVI ya tenía una plataforma para revisar contratos y un modelo para gobernar la firma digital cuando anunció una versión del gestor de contratos con IA. En el siguiente ejercicio acreditó otra decisión. Dio acceso a una herramienta generalista en dispositivos corporativos tras impartir formación y exigir la firma de normas de uso. La primera iniciativa propone incorporar IA a un proceso concreto. La segunda cambia quién puede utilizar una herramienta disponible. Son hitos que requieren evidencias distintas para medir su valor. [R2] · [R3]
+Imaginemos que un equipo administrativo prepara la renovación de un contrato de servicios. El proveedor ha enviado una versión con cambios y la persona responsable necesita saber qué puntos requieren una nueva revisión jurídica. El expediente ya tiene un circuito de aprobación. La pregunta es si una herramienta de inteligencia artificial podría ayudar a preparar la revisión y cuánto trabajo adicional exigiría comprobar sus propuestas. La decisión de aceptar el texto sigue correspondiendo a las personas autorizadas. El ejemplo es ilustrativo y no describe un expediente real de ROVI.
+
+El caso permite separar tres preguntas que suelen aparecer juntas cuando una empresa anuncia una iniciativa digital. ¿Existe un proceso organizado para revisar y firmar contratos? ¿Se ha incorporado un modelo a ese proceso y se utiliza en expedientes reales? ¿Qué cambia en tiempo, calidad y coste respecto al trabajo anterior? Los documentos de ROVI ofrecen respuestas de distinto alcance. La compañía describe una plataforma contractual en su segunda versión, una tercera versión prevista con IA y un despliegue de acceso a una herramienta generalista. La evidencia pública no permite tratar los tres hitos como un único proyecto terminado. [ROVI, informe no financiero 2024][R2] · [ROVI, sostenibilidad 2025][R3]
+
+La distinción tiene una consecuencia económica inmediata. Si una revisión tarda menos después de reorganizar las tareas, parte de la mejora puede proceder de esa reorganización. Si el personal recibe acceso a una herramienta generalista, todavía hay que observar para qué la utiliza y qué resultados obtiene. Y si las cuentas del grupo mejoran, hace falta una relación verificable entre esos resultados y la iniciativa concreta antes de asignarle una parte del crecimiento.
 
 {{ include_html("snippets/analisis-de-empresas/rovi/acceso-y-contratos.html", anim_shell="on") }}
 
-## Cómo se revisaban los contratos
+## El proceso contractual ya estaba cambiando
 
-**Declaración de la empresa.** En junio de 2021, ROVI implantó Campus ROVI para gestionar y registrar la formación. El informe de ese año recogió **31 nuevas formaciones** a través de la plataforma, con cursos generales y otros dirigidos a grupos específicos. El registro de formación ya era una capacidad organizativa cuando el grupo introdujo su condición de acceso a la IA. La documentación no identifica en qué plataforma se impartió ese curso posterior. [R1] · [R3]
+En 2024, el área de Transformación, Eficiencia y Mejora describió tres actuaciones administrativas. La primera fue un modelo de gobierno de la firma digital que organizaba responsabilidades, comunicaciones y custodia de documentos. La segunda aplicó minería de procesos a trámites administrativos digitalizados para identificar patrones y cuellos de botella. La tercera fue la implantación de la segunda versión de CLM, la plataforma de gestión del ciclo de vida de los contratos del grupo. ROVI explicó que había aprovechado la información de la minería de procesos para mejorar la gestión contractual. [ROVI, informe no financiero 2024, p. impresa 149][R2]
 
-**Declaración de la empresa.** En 2024, el área de Transformación, Eficiencia y Mejora describió tres iniciativas administrativas. Implantó la segunda versión de su gestor del ciclo de vida de los contratos, **CLM**, para revisar contratos del grupo. Aplicó minería de procesos a trámites administrativos digitalizados para localizar patrones y cuellos de botella. Desarrolló también un modelo de gobierno de la firma digital que documentaba roles, responsabilidades y custodia. ROVI declaró **309.120 euros** de gasto conjunto para las tres actuaciones en 2024. El importe no se desglosa por herramienta. [R2]
+Cada actuación resuelve una parte diferente del trabajo. El gobierno de firma ayuda a establecer quién tiene una responsabilidad y dónde queda el documento firmado. La minería de procesos permite estudiar cómo avanzan los expedientes y dónde se acumulan esperas. CLM ofrece una plataforma para revisar contratos. La existencia de esos componentes facilita formular preguntas concretas sobre una mejora posterior. También obliga a reconocer que el tiempo de tramitación puede cambiar aunque el contenido de la revisión siga siendo el mismo.
 
-**Objetivo anunciado.** En su informe de 2024, ROVI previó implantar una tercera versión del CLM con IA. La declaración sitúa un posible cambio en un proceso conocido, con revisión y firma ya organizadas. El informe de sostenibilidad de 2025 describe la IA generalista y el procedimiento previsto para usos específicos. No identifica el CLM ni confirma la entrada en servicio de la tercera versión. Los documentos dejan abiertas las tareas que asumiría el modelo, su proveedor y los resultados de la revisión. [R2] · [R3] · [R4]
+{{ include_html("snippets/analisis-de-empresas/rovi/versiones.html", anim_shell="on") }}
 
-## El acceso comenzó con formación y reglas de uso
+ROVI declaró 309.120 euros de gasto asociado al conjunto de las tres actuaciones en 2024. El importe proporciona una referencia de escala para esa etapa de transformación administrativa. El informe no distribuye la cifra entre las iniciativas. Tampoco la presenta como gasto de IA contractual. Utilizarla como precio de una licencia de IA produciría una estimación sin base, igual que asignarla íntegramente a CLM. Para comparar inversiones futuras habría que conocer qué parte fue implantación, qué parte gasto recurrente y qué costes permanecen en el proceso vigente.
 
-**Declaración de la empresa.** ROVI informa de que en 2025 todos los empleados con correo corporativo recibieron formación sobre riesgos, obligaciones y buenas prácticas. Tras completar la formación y firmar unas normas de obligado cumplimiento, recibieron acceso a una herramienta generalista instalada en dispositivos corporativos. El perímetro comunicado es la plantilla con correo corporativo. El grupo no indica cuántas personas componen ese colectivo, cuántas usaron la herramienta ni con qué frecuencia. ROVI sí enumera indicadores diseñados para el seguimiento, como la demanda de formación y la calidad de las interacciones. [R3]
+La memoria de 2024 situaba entre los objetivos de 2025 la implantación de una tercera versión de CLM que incorporaría IA. Esa formulación identifica una intención y un horizonte. La documentación consultada no identifica proveedor, fecha de puesta en servicio ni funciones concretas de la nueva versión. Tampoco ofrece un número de contratos revisados con ella. La segunda versión descrita como implantada y la tercera prevista deben conservar estados distintos hasta que exista una confirmación posterior. [ROVI, informe no financiero 2024, p. impresa 150][R2]
 
-**Objetivo anunciado.** Para usos específicos, el área de Transformación, Eficiencia y Mejora plantea que cada equipo presente un caso de negocio para evaluación por un comité multidisciplinar. La memoria describe criterios de negocio, seguridad, propiedad intelectual y cumplimiento, junto a un procedimiento de solicitud aún en desarrollo. La política corporativa de IA responsable estaba en elaboración y completar los sistemas de control era un objetivo para 2026. La documentación consultada deja sin acreditar la aprobación de casos concretos o el cierre de ese objetivo. [R3] · [R4]
+## El acceso siguió otro calendario
 
-**Hecho documentado.** El artículo 4 del Reglamento europeo de IA establece que proveedores y responsables del despliegue deben adoptar medidas para promover la alfabetización de quienes operan y utilizan sus sistemas, atendiendo al contexto. La secuencia de formación, firma y acceso es el mecanismo que describe ROVI. En el primer trimestre de 2026, el INE situó en **33,6 %** la proporción de empresas españolas de diez o más empleados que utilizaban IA. Es una medida de empresas usuarias. Las cifras de ROVI describen otra unidad, empleados dentro del perímetro de acceso. [R3] · [R5] · [R6]
+En 2025, ROVI informó de un hito de organización del uso de IA. Todos los empleados con correo corporativo recibieron formación específica sobre riesgos, obligaciones y buenas prácticas. La formación estuvo acompañada de la firma de normas básicas de obligado cumplimiento. Después de completar esos pasos, los empleados recibieron acceso a una solución generalista instalada en sus dispositivos corporativos. La compañía delimita así el colectivo al que se refiere su declaración. No publica cuántas personas lo integraban ni cuántas utilizaron la herramienta de forma habitual. [ROVI, sostenibilidad 2025, pp. impresas 149–150][R3]
 
-## Qué dicen las cuentas sobre el retorno
+La secuencia tiene valor como evidencia de gestión. Establece que la compañía vincula el acceso con una condición de formación y aceptación de reglas. Permite preguntar quién es responsable de definir los usos permitidos y cómo se comunica la política a los empleados. No mide por sí sola el trabajo completado con la herramienta. Una persona puede tener acceso y no utilizarlo durante un periodo. Otra puede utilizarlo con frecuencia para tareas distintas de la revisión contractual. Una cifra de accesos sería un punto de partida para medir adopción, con un denominador definido, pero el valor dependería de los resultados de cada uso.
 
-**Declaración de la empresa.** En los primeros nueve meses de 2026, ROVI registró **610,2 millones de euros** de ingresos operativos, un **16 %** más interanual. Comunicó **226,6 millones** de EBITDA y **164,3 millones** excluyendo un ingreso contable no recurrente asociado a una adquisición. El comunicado atribuyó el crecimiento de ingresos principalmente a la actividad de servicios para terceros. El informe de sostenibilidad de 2025 explica que las cifras de las actuaciones de digitalización e IA no se publicaron por quedar bajo su umbral de materialidad financiera. El gasto agregado de 2024 en contratos, minería de procesos y firma digital ofrece un antecedente de inversión administrativa. Las cuentas disponibles no permiten calcular el coste ni el retorno de la IA generalista o del CLM con IA. [R2] · [R4] · [R7]
+ROVI describe indicadores diseñados para seguir el despliegue, entre ellos las solicitudes de casos de uso generalista, la demanda de formación y la calidad de las interacciones. El apartado consultado no publica los valores de esos indicadores. Tampoco especifica una medida de tiempo ahorrado por contrato. Una solicitud expresa interés en un uso. La demanda de formación informa sobre necesidades de aprendizaje. La calidad de una interacción necesita una definición y una forma de revisión antes de convertirse en una medida comparable entre equipos.
 
-## Qué prueba cambiaría la conclusión
+La empresa explica además que estaba trabajando en el procedimiento para solicitar soluciones específicas de IA. Los equipos presentarían casos de negocio que evaluaría un comité multidisciplinar. La memoria describe criterios relacionados con negocio, ciberseguridad, propiedad intelectual y cumplimiento. También señala que la política corporativa de IA responsable y transformación digital ética estaba en elaboración. Completar los sistemas de control figuraba como objetivo para 2026. La documentación consultada no acredita la aprobación de un caso concreto de CLM ni el cierre de ese objetivo. [ROVI, sostenibilidad 2025, pp. impresas 149–150][R3]
 
-**Escenario propio · próximos doce meses.** Una prueba acotada a contratos administrativos podría comparar la revisión habitual con una revisión asistida, manteniendo iguales las plantillas y la autoridad del firmante. Mediría el tiempo hasta una versión revisada, el porcentaje de alertas útiles, las cláusulas omitidas y el retrabajo de la persona responsable. El coste incluiría licencias, formación y revisión. Una mejora podría venir también de formularios más claros o de corregir los cuellos de botella identificados antes. Comparar ambos cambios en expedientes equivalentes permitiría medir qué añade la asistencia. [R2] · [R3] · [R4]
+## Quién decide sobre un caso específico
+
+Volvamos al contrato hipotético. Un equipo podría proponer una herramienta que ayude a localizar diferencias entre versiones y prepare un resumen para la persona revisora. Antes de medir su productividad tendría que delimitar el uso solicitado. ¿Qué documentos entran en la herramienta? ¿Quién puede consultar las respuestas? ¿Qué resultado debe comprobar la persona responsable? ¿Qué información se conserva para revisar después una decisión? Son preguntas de diseño del ejemplo. La memoria de ROVI describe un marco de evaluación y un procedimiento en desarrollo, sin publicar las respuestas de un proyecto contractual específico.
+
+La separación entre propuesta, aprobación y uso permite asignar costes y responsabilidades. El equipo que solicita una solución puede estimar el volumen de expedientes y el tiempo empleado hoy. Las funciones de control pueden evaluar las condiciones de uso y los riesgos que correspondan. La autoridad jurídica conserva la decisión sobre el texto contractual. En una evaluación posterior se podría registrar qué propuestas se aceptaron, cuáles se corrigieron y cuánto tiempo exigió verificar cada una. Si el proceso termina con una revisión humana, ese tiempo forma parte del coste de la asistencia.
+
+La existencia de una plataforma puede facilitar el seguimiento de las versiones y los estados de revisión. Para afirmar que un modelo está integrado en ella haría falta identificar la versión del sistema, el alcance aprobado y la fecha de entrada en servicio. Para afirmar que ha mejorado el trabajo sería necesario observar expedientes comparables. Los documentos disponibles no proporcionan esa cadena completa para CLM v3. La formación generalista de 2025 tampoco establece una integración con la plataforma contractual.
+
+Hay un antecedente útil para entender cómo se organiza la formación. En su informe integrado de 2021, ROVI describió Campus ROVI como plataforma para gestionar y registrar actividades formativas y comunicó 31 nuevas formaciones. La cifra corresponde a formaciones, no a empleados formados en IA. La documentación consultada no identifica Campus como el medio utilizado para el curso de 2025. El antecedente muestra una capacidad organizativa previa, sin resolver la pregunta sobre la adopción de la herramienta generalista. [ROVI, informe integrado 2021, p. 119 del PDF][R1]
+
+El artículo 4 del Reglamento europeo de IA aborda la alfabetización de las personas que operan o utilizan sistemas por cuenta de proveedores y responsables del despliegue, teniendo en cuenta el contexto. La formación descrita por ROVI puede leerse como una actuación relacionada con ese objetivo. La asistencia a un curso y la firma de normas no constituyen por sí solas una certificación de cumplimiento integral. Para evaluar el gobierno de una aplicación concreta seguirían siendo relevantes su alcance, responsables, controles y evidencias de funcionamiento. [Reglamento europeo de IA, artículo 4][R5]
+
+En el primer trimestre de 2026, el INE situó en el 33,6 % la proporción de empresas españolas de diez o más empleados que utilizaban IA. Es una referencia de adopción empresarial. Su denominador son empresas, mientras que la declaración de ROVI delimita empleados con correo corporativo. Ninguna de las dos cifras mide contratos revisados con asistencia. [INE, nuevos usos TIC en las empresas 2026][R6]
+
+## El coste de revisar una propuesta
+
+Un ejemplo permite ver por qué una herramienta que prepara trabajo puede aumentar el coste total. Supongamos un equipo que completa 400 revisiones contractuales comparables al año. El proceso habitual exige cuatro horas de trabajo por expediente. Una versión asistida reduce la preparación a dos horas y media, pero añade media hora de comprobación. El tiempo total pasa a tres horas. La diferencia es de 400 horas anuales, siempre que los expedientes tengan calidad equivalente y que el trabajo no reaparezca en otro equipo.
+
+{{ include_html("snippets/analisis-de-empresas/rovi/avisos.html", anim_shell="on") }}
+
+Si cada hora liberada tiene un valor realizable de 40 euros, el beneficio de capacidad sería de 16.000 euros. Supongamos una licencia anual de 8.000 euros, integración y mantenimiento por 4.000 y formación por 2.000. El coste incremental del primer año sumaría 14.000 euros y el saldo estimado sería de 2.000. Son cifras hipotéticas. No representan precios, volúmenes o ahorros publicados por ROVI. El ejemplo muestra qué datos se necesitan para pasar de una mejora de tiempo a una cuenta económica.
+
+El saldo es sensible a la revisión humana. Si la comprobación añadida requiere una hora por expediente en vez de media, el tiempo asistido sube a tres horas y media. Se liberarían 200 horas, valoradas en 8.000 euros con el mismo supuesto. El saldo del primer año sería de −6.000 euros. Si las propuestas contienen errores que obligan a reabrir expedientes, habría que incluir el coste de esas correcciones. Una reducción del tiempo de preparación puede desaparecer al medir el recorrido hasta la revisión final.
+
+El volumen también importa. Con una hora liberada por expediente y un valor de 40 euros por hora, el coste supuesto de 14.000 euros se cubriría a partir de 350 expedientes. Ese umbral depende de que el coste permanezca constante dentro del rango considerado. Si crecen las necesidades de soporte o cambia la mezcla de contratos, la cuenta debe recalcularse. El cálculo tampoco convierte automáticamente horas disponibles en una reducción de gasto. Si el personal mantiene el mismo coste y utiliza el tiempo en otras tareas, conviene identificar el trabajo adicional que realiza y valorar su utilidad por separado.
+
+{{ include_html("snippets/analisis-de-empresas/rovi/coste.html", anim_shell="on") }}
+
+Las correcciones merecen una cuenta propia. Imaginemos que el proceso habitual devuelve veinte de los 400 expedientes para una segunda revisión y el asistido devuelve cuarenta. Si cada devolución exige media hora, las veinte adicionales consumen diez horas. El coste de esa carga reduce el saldo del ejemplo. Una omisión importante puede tener consecuencias que no se reflejen en el promedio de horas. Por eso la comparación necesita una medida de calidad revisada por responsables, además de un tiempo medio.
+
+## Qué muestran los resultados del grupo
+
+En los primeros nueve meses de 2026, ROVI comunicó ingresos operativos de 610,2 millones de euros frente a 525,1 millones en el mismo periodo de 2025, un aumento del 16 %. La compañía atribuyó principalmente el crecimiento al negocio de servicios a terceros, con ventas de 263,9 millones y un incremento del 45 %. Esas magnitudes describen la actividad del grupo. El comunicado no presenta la asistencia contractual como explicación cuantificada del crecimiento. [ROVI, resultados 9M26, 5 de noviembre de 2026][R7]
+
+<figure>
+  <img src="/assets/images/rovi/envase.jpg" width="1440" height="456" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Frontal del envase de Enoxaparin Becat con el logotipo de ROVI">
+  <figcaption><strong>Envase comercial de ROVI.</strong> La fotografía identifica un producto del grupo. La evaluación del gestor de contratos se basa en los informes corporativos.<br><small><a href="https://commons.wikimedia.org/wiki/File:Syringe_Enoxaparin_Becat,_6000_I.E.,_Rovi-5476.jpg">Raimond Spekking · Wikimedia Commons</a> · 2025-11-06 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Recortada y redimensionada</small></figcaption>
+</figure>
+
+El EBITDA comunicado fue de 226,6 millones de euros, frente a 149,5 millones un año antes. La cifra de 2026 incluye 62,4 millones de diferencia negativa de combinación de negocios, un ingreso contable no recurrente asociado a una adquisición. Excluyendo ese efecto, ROVI comunicó EBITDA de 164,3 millones, un 10 % más, con un margen del 26,9 %. La diferencia entre restar las cifras redondeadas y el importe publicado procede del redondeo. La información permite separar un efecto contable importante antes de interpretar el desempeño operativo. No identifica un efecto económico de IA. [ROVI, nota financiera 9M26, pp. 1–3 y cuenta de resultados][R7]
+
+{{ include_html("snippets/analisis-de-empresas/rovi/cuentas.html", anim_shell="on") }}
+
+En su informe de sostenibilidad de 2025, ROVI explicó que no divulgaba las cuantías de las actuaciones citadas porque no superaban su umbral de materialidad financiera. Remitió a las notas 6 y 7 de las cuentas consolidadas para el CapEx y a la nota 25 para el OpEx. Esas notas ofrecen cifras agregadas de un perímetro mucho mayor. No permiten aislar el coste de la herramienta generalista, las licencias contractuales o el trabajo de revisión. La falta de desglose limita la estimación pública del retorno y no demuestra que la compañía carezca de registros internos. [ROVI, sostenibilidad 2025, p. impresa 150][R4]
+
+El gasto conjunto de 309.120 euros de 2024 tampoco resuelve esa ausencia. Corresponde a tres actuaciones de gestión administrativa de otro ejercicio. Una evaluación del retorno de IA necesitaría separar la inversión previa que seguiría siendo útil sin el modelo, los costes adicionales de incorporar la asistencia y los beneficios que aparezcan después. Incluir toda la inversión histórica en el coste incremental podría penalizar una mejora nueva por gastos que ya se habrían realizado. Excluir integración y revisión humana produciría el sesgo contrario.
+
+## Una comparación que pueda refutar la hipótesis
+
+Para evaluar una propuesta contractual autorizada, el equipo podría definir una muestra de expedientes semejantes antes de observar resultados. La comparación mantendría las plantillas, los criterios de revisión y la autoridad de firma. Un grupo seguiría el proceso vigente y otro incorporaría la asistencia en el alcance aprobado. El registro distinguiría tiempo de preparación, comprobación y revisión final. También incluiría contratos completados, devoluciones, correcciones y omisiones verificadas por los responsables.
+
+La unidad de análisis debe quedar clara. El porcentaje de alertas útiles se calcularía sobre alertas revisadas, mientras que la proporción de contratos con alguna corrección se calcularía sobre contratos revisados. Una misma diferencia puede generar varias notificaciones. Contarlas como hallazgos independientes inflaría el resultado. Para estudiar omisiones haría falta revisar una muestra con un criterio común, incluyendo expedientes en los que la herramienta no señaló nada. Los resultados deberían acompañarse del número de casos y de su complejidad.
+
+La alternativa sin IA también merece una comparación. Si una plantilla más clara elimina preguntas repetidas, puede reducir tiempos en ambos grupos. Si la minería de procesos identifica una espera entre equipos y se corrige la asignación, el plazo total puede mejorar aunque la revisión jurídica no cambie. Una evaluación que introduzca simultáneamente estas modificaciones y el modelo tendrá dificultades para separar sus aportaciones. Cuando sea viable, comparar primero el proceso mejorado y después la asistencia permitiría estimar el valor adicional de esta última.
+
+El criterio económico puede fijarse antes de comenzar. El ahorro realizable o la capacidad útil adicional deberían superar los costes incrementales de licencia, integración, formación y comprobación, con una calidad aceptable definida por los responsables. Si el tiempo se reduce a costa de más omisiones o de trabajo trasladado a otra unidad, la hipótesis de valor quedaría debilitada. Si la mejora persiste en expedientes comparables y los costes permanecen dentro del umbral previsto, existiría una razón para estudiar la ampliación. El resultado podría variar por tipo de contrato.
+
+## Lo que queda por demostrar
+
+La documentación de ROVI permite reconstruir una secuencia de gestión. En 2024, la empresa implantó CLM v2 y trabajó en firma digital y minería de procesos. La versión con IA figuró en la planificación posterior. En 2025, la compañía declaró formación, firma de normas y acceso generalista para empleados con correo corporativo. El procedimiento específico y la política responsable seguían en desarrollo según esa memoria. Los objetivos de control para 2026 requieren evidencia posterior para darse por cumplidos.
+
+La próxima cifra útil sería el número de contratos efectivamente revisados con una versión identificada, acompañado de tiempo hasta la aprobación, correcciones y coste incremental frente a un proceso comparable. Para la herramienta generalista, el primer paso sería conocer usuarios activos y usos definidos dentro del colectivo con acceso. Ninguna de esas medidas puede deducirse del EBITDA del grupo. La valoración económica de la IA administrativa depende de conectar decisiones concretas con resultados observados y de conservar la autoridad humana sobre el contrato.
 
 ## También en la colección
 
@@ -45,10 +132,10 @@ _Corte documental · 3 de diciembre de 2026._
 - [Cómo medir un cambio antes de la ejecución](15_telefonica.md)
 - [La diferencia entre acceso y una operación completada](24_unicaja.md)
 
-[R1]: https://rovi.es/sites/default/files/pdf-sostenibilidad/Informe_Integrado2021.pdf#page=119 "ROVI, informe integrado 2021, formación"
-[R2]: https://www.rovi.es/sites/default/files/audit_report_annual_accounts_and_management_report_rovi_group_2024.pdf#page=246 "ROVI, informe no financiero 2024, p. impresa 139"
-[R3]: https://rovi.es/sites/default/files/non-financial_information_statement_and_sustainability_reporting.pdf#page=156 "ROVI, sostenibilidad 2025, transformación, p. impresa 143"
-[R4]: https://rovi.es/sites/default/files/non-financial_information_statement_and_sustainability_reporting.pdf#page=157 "ROVI, sostenibilidad 2025, costes y objetivos, p. impresa 144"
-[R5]: https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng/pdf#page=11 "EUR-Lex, Reglamento de IA, versión consolidada de 27 de julio de 2026, art. 4"
-[R6]: https://www.ine.es/infografias/infografia_usos_tic_empresas.pdf#page=1 "INE, Nuevos usos TIC en las empresas 2026"
-[R7]: https://www.rovi.es/es/node/4352 "ROVI, resultados de enero a septiembre de 2026, 5 de noviembre de 2026"
+[R1]: https://rovi.es/sites/default/files/pdf-sostenibilidad/Informe_Integrado2021.pdf#page=119 "ROVI, informe integrado 2021"
+[R2]: https://rovi.es/sites/default/files/estado_de_informacion_no_financiera_consolidado_e_informacion_sobre_sostenibilidad_2024.pdf#page=163 "ROVI, informe no financiero 2024"
+[R3]: https://www.rovi.es/sites/default/files/estado_de_informacion_no_financiera_consolidado_e_informacion_sobre_sostenibilidad_2025_0.pdf#page=156 "ROVI, sostenibilidad 2025"
+[R4]: https://www.rovi.es/sites/default/files/estado_de_informacion_no_financiera_consolidado_e_informacion_sobre_sostenibilidad_2025_0.pdf#page=163 "ROVI, sostenibilidad 2025, p. impresa 150"
+[R5]: https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng/pdf#page=11 "Reglamento europeo de IA, artículo 4"
+[R6]: https://www.ine.es/infografias/infografia_usos_tic_empresas.pdf#page=1 "INE, nuevos usos TIC en las empresas 2026"
+[R7]: https://www.rovi.es/sites/default/files/9m_2026_cnmv_resultados_nota_de_prensa.pdf#page=3 "ROVI, resultados 9M26"

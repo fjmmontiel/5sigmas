@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.650 --> 00:00:06.250
+Two wind farms may produce different amounts in the same wind.
+
+00:00:06.250 --> 00:00:12.050
+If prices fall, one may cut output.
+
+00:00:12.050 --> 00:00:18.000
+How much power will reach the grid?
+
+00:00:18.650 --> 00:00:24.250
+Red Eléctrica examines how each site behaves.
+
+00:00:24.250 --> 00:00:30.050
+It identifies sites that respond to prices.
+
+00:00:30.050 --> 00:00:36.000
+It estimates a threshold for each of those sites.
+
+00:00:36.650 --> 00:00:42.250
+The model combines wind potential with day-ahead prices.
+
+00:00:42.250 --> 00:00:48.050
+It adds market schedules and price thresholds.
+
+00:00:48.050 --> 00:00:54.000
+A neural network estimates expected generation.
+
+00:00:54.650 --> 00:01:00.250
+Save two forecasts for the same hour.
+
+00:01:00.250 --> 00:01:06.050
+Compare both with metered generation.
+
+00:01:06.050 --> 00:01:12.000
+If a decision changes, calculate its cost.

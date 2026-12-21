@@ -1,47 +1,150 @@
 ---
 title: "Logista: del código de barras a la ruta de reparto"
 description: "Cómo NACEX pasa del registro del paquete al reparto y qué mide la entrega al primer intento."
+date: 2026-12-03
 lang: es
 seo_title: "Logista: del código de barras a la ruta de reparto"
+video_date: 2026-12-21
+video: 28_logista-video.mp4
+video_poster: 28_logista-video.jpg
+video_title: "Logista: del código de barras a la ruta de reparto"
+video_summary: "Cómo NACEX pasa del registro del paquete al reparto y qué mide la entrega al primer intento."
+video_duration: PT1M12S
+video_captions: 28_logista-video-visual-text.vtt
+video_transcript: 28_logista-video-transcript.html
+video_chapters:
+- name: "Logista · ¿Qué parada va primero?"
+  start: 0
+  end: 18
+- name: "Journey · NACEX"
+  start: 18
+  end: 36
+- name: "La primera entrega"
+  start: 36
+  end: 54
+- name: "¿Qué aportó la ruta?"
+  start: 54
+  end: 72
 ---
 
 # Logista: del código de barras a la ruta de reparto
 
-**Borrador de investigación · corte del 3 de diciembre de 2026**
+*Corte de evidencia · 21 de diciembre de 2026*
 
-## El problema es cumplir la entrega
+Un repartidor tiene dos comercios en su lista. El comercio A cierra a las 10. El B abre a las 11. Ambos esperan un paquete y están cerca uno del otro. Si el vehículo llega a A antes del cierre, puede que tenga que esperar para encontrar abierto B. Si empieza por B, corre el riesgo de encontrar cerrado A. La distancia entre las dos puertas es pequeña. El tiempo que separa sus horarios puede decidir cómo encaja el reparto con el resto de la jornada.
 
-**Interpretación propia.** Cuando un cliente pide recibir un paquete en otro lugar o momento, la red de reparto tiene que encajar ese cambio con el resto de la carga. En NACEX, la mensajería urgente de Logista, el historial digital hizo posible saber qué había ocurrido con cada envío. La planificación añade otra pregunta. ¿Cómo repartir recogidas y entregas entre vehículos y ordenarlas dentro de sus franjas? El mercado español de mensajería y paquetería movió **1.335 millones de envíos en 2025**, un **10 %** más que en 2024, según la CNMC. Es contexto sectorial, con operadores y servicios distintos. [L1] · [L3] · [L4] · [L8]
+La escena es hipotética. En NACEX, la empresa de mensajería urgente de Logista, Journey permite guiar al mensajero, agrupar recogidas y entregas y llamar al destinatario para concertar otra hora o ubicación. La empresa también ha descrito un proyecto de planificación que considera ventanas temporales. Para conocer su valor hay que seguir la propuesta de ruta hasta la entrega y contar el trabajo que requiere resolver las excepciones. [Logista, lanzamiento de Journey][L3] · [NACEX en EAE Business School][L4]
 
-## Registrar el paquete, agrupar las paradas
+{{ include_html("snippets/analisis-de-empresas/logista/ruta.html", anim_shell="on") }}
 
-**Declaración de la empresa.** En 2012, NACEX ya describía terminales móviles con transmisión en línea y confirmaciones de entrega por correo electrónico y SMS. En diciembre de 2014 presentó Smart Delivery. El mensajero podía leer el código de barras del envío con la cámara del teléfono y dejar disponible en tiempo real la prueba de entrega. NACEX también describió perfiles de destinatario con historial y estimación de probabilidad de entrega, sin explicar el método. La captura del evento y la estimación ya figuraban como funciones distintas. [L1]
+## Una dirección también tiene horarios
 
-**Declaración del proveedor.** Scandit describe cómo los franquiciados verificaban el paquete al recibirlo y los repartidores volvían a escanearlo al cargarlo. La integración con Android permitió leer varios códigos juntos y señalar en pantalla los paquetes previstos para la parada. El proveedor comunicó una lectura **aproximadamente dos veces más rápida** que con los dispositivos dedicados anteriores. Es una comparación de escaneo. Su caso comercial no publica la ventana o el protocolo de medición, ni aísla un cambio en entregas puntuales o kilómetros. [L2]
+Un acceso de carga y descarga de Meliana muestra otra dimensión del problema. La señal fotografiada establece un horario de laborables de 8 a 20. Quien tenga que detenerse allí necesita considerar esa condición además de la apertura del destinatario. Una dirección geocodificada sitúa un punto en el mapa. El acceso disponible puede cambiar con la hora, las condiciones de la vía y la actividad del comercio.
 
-**Declaración de la empresa.** En mayo de 2022, Logista presentó Journey como una aplicación para los mensajeros de NACEX. La herramienta geocodifica direcciones y agrupa recogidas y entregas de forma automática. El repartidor puede llamar al destinatario para concertar otra hora o ubicación. El anuncio menciona aprendizaje automático y realidad aumentada, sin especificar qué algoritmo ejecuta cada tarea ni qué partía de reglas de negocio. La app conserva un punto claro de intervención del mensajero en el cambio acordado con el cliente. [L3]
+<figure>
+  <img src="/assets/images/logista/meliana.jpg" width="1080" height="1789" style="width:min(100%, 340px);height:auto" loading="lazy" decoding="async" alt="Señal de carga y descarga en la plaza Major de Meliana con horario de 8 a 20 en días laborables">
+  <figcaption><strong>Plaça Major de Meliana, Valencia.</strong> La señal fotografiada en 2018 ilustra una restricción de acceso. La imagen no acredita una parada de NACEX ni la vigencia actual del horario.<br><small><a href="https://commons.wikimedia.org/wiki/File:Senyal_de_c%C3%A0rrega_i_desc%C3%A0rrega_a_la_pla%C3%A7a_Major,_Meliana.jpg">Joanbanjo · Wikimedia Commons</a> · 2018-10-05 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
 
-**Declaración de la empresa.** En agosto de 2023, NACEX describió un proyecto de preparación de rutas con dos componentes. El agrupamiento reúne clientes por ubicación, demanda y preferencias. La optimización de rutas de vehículos con ventanas horarias busca recorridos que tengan en cuenta el tiempo, la distancia, el tráfico, la capacidad y el coste. Paco Ontiveros, de Transformación Digital de NACEX, señala que densidad y dispersión hacen necesario ajustar el método a las agencias y zonas. Su relato describe un proyecto ejecutado. Quedan sin documentar la proporción de rutas cubiertas, si ese motor forma parte de Journey, quién acepta o modifica la ruta y los resultados frente a la forma anterior de planificar. En 2026, Logista vuelve a declarar el uso de IA en rutas, inventario y demanda en su informe de sostenibilidad, con alcance de grupo. Ese mismo informe fecha la aprobación de su política de gobernanza de IA el 30 de septiembre de 2025. [L3] · [L4] · [L5]
+La señal es una referencia histórica del espacio público. No documenta una parada de NACEX ni demuestra que Journey incorpore esa restricción. Sirve para entender por qué una ruta trazada entre coordenadas necesita información adicional para convertirse en una secuencia realizable. Las condiciones vigentes en cada lugar deben comprobarse antes de utilizarlas para planificar.
+
+Volvamos a los comercios A y B. Supongamos que A puede recibir a las 9:40 y B tiene personal disponible desde las 11. Una ruta que pase por A y después por otros clientes puede llegar a B cuando abra. Si los demás destinos están en otra zona, esa solución añade distancia o tiempo. La mejor secuencia depende de las demás entregas, de las recogidas pendientes y del coste de esperar.
+
+Hay otra posibilidad. El mensajero puede llamar a B y preguntar si alguien autorizado puede recibir el paquete antes. Si el destinatario acepta, el repartidor dispone de una opción nueva. Si nadie puede atenderlo, la ventana sigue siendo la misma. La llamada consume tiempo y su resultado necesita quedar reflejado en la gestión del envío. Una propuesta de recorrido pierde validez si se basa en un acuerdo que todavía no existe.
+
+## El paquete entra en el sistema
+
+En 2012 NACEX ya describía terminales móviles con transmisión en línea y confirmaciones de entrega por correo electrónico y SMS. En diciembre de 2014 presentó Smart Delivery. El mensajero podía leer el código de barras con la cámara del teléfono y dejar disponible en tiempo real la prueba de entrega. La empresa también mencionaba perfiles de destinatario con historial y estimación de probabilidad de entrega. No explicaba cómo calculaba esa probabilidad. [NACEX, Smart Delivery, diciembre de 2014][L1]
+
+El registro de un evento da una respuesta a una pregunta precisa. ¿Se recibió el paquete en la plataforma, se cargó en el vehículo o se entregó al destinatario? La información resulta útil cuando una persona consulta el estado de un envío y cuando el siguiente trabajador necesita conocer qué ha ocurrido. La predicción de una entrega futura requiere otros datos y una comprobación posterior de su acierto.
+
+Scandit describe una etapa posterior del registro. Los franquiciados verificaban los paquetes recibidos y los conductores volvían a escanearlos al cargarlos. La aplicación Android integrada con su tecnología permite leer varios códigos a la vez y destacar en pantalla los paquetes previstos para una parada. En el caso comercial del proveedor, la lectura resulta más de dos veces más rápida que con los dispositivos dedicados anteriores. [Scandit, caso NACEX][L2]
+
+El proveedor comunica más de cinco millones de códigos escaneados al mes. En la sección de resultados sitúa el uso de la aplicación por encima del 70 % de los conductores de franquicias, alrededor de mil personas. Su resumen inicial habla de franquiciados. La diferencia de denominador aconseja conservar la descripción específica de cada apartado. Un mismo paquete puede generar varias lecturas durante el recorrido. Los códigos escaneados permiten dimensionar la captura de datos y no ofrecen un recuento de entregas únicas.
+
+La comparación de velocidad se refiere a escanear. Si identificar los paquetes de la parada requiere menos tiempo, el conductor puede dedicar ese tiempo a otras tareas. Para calcular cuánto se acorta una jornada habría que medir cuántas lecturas se hacen, cuánto tarda cada una y qué otras actividades siguen limitando el reparto. Scandit no publica en el caso una muestra ni un protocolo que permita reproducir el resultado. Tampoco ofrece una reducción de kilómetros atribuible al escaneo.
+
+## Journey acompaña al mensajero
+
+Logista anunció Journey el 10 de mayo de 2022. NACEX había publicado su presentación unos días antes. La aplicación guía los procesos de recogida y entrega, geocodifica direcciones y agrupa automáticamente las visitas. La compañía menciona aprendizaje automático y realidad aumentada entre las tecnologías empleadas. El anuncio no asigna cada función a un modelo concreto ni publica el número de rutas que utilizan la herramienta. [Logista, Journey, mayo de 2022][L3] · [NACEX, presentación de Journey][L10]
+
+La función de llamada ilustra cómo se combina la propuesta digital con el criterio de quien está en la calle. Si B acepta una entrega antes de las 11, el mensajero puede comunicar el cambio acordado. Para evaluar el resultado habría que comprobar si la nueva hora quedó disponible para quienes intervienen en el envío y si finalmente se cumplió. La posibilidad de llamar está documentada. La actualización automática de todos los sistemas a partir de esa llamada carece de confirmación en el anuncio.
+
+Una dirección mal localizada puede alterar una propuesta de ruta. También puede hacerlo una entrega que aún no está disponible en la plataforma cuando sale el vehículo. En el primer caso, corregir la ubicación ayuda a encontrar el destino. En el segundo, el paquete puede necesitar otro recorrido. Contar ambos como fallos del planificador impediría entender qué parte del proceso requiere atención.
+
+La cobertura de Journey es una pregunta distinta de la dimensión de la red. En 2022 NACEX comunicaba más de 2.000 vehículos y 33 plataformas. En febrero de 2026 Logista hablaba de más de 2.600 vehículos, 35 plataformas y más de 300 franquicias. También citaba más de 4.000 puntos NACEX.shop en España y Portugal. Son magnitudes de la red en fechas diferentes. El comunicado no indica cuántos de esos vehículos reciben propuestas de Journey o cuántos envíos pasan por su planificación. [Logista, red NACEX, febrero de 2026][L11]
+
+## Cómo se prepara una ruta
+
+En agosto de 2023 Paco Ontiveros, de Transformación Digital de NACEX, describió un proyecto de preparación de rutas en un informe de EAE Business School. El texto explica el uso de agrupamiento y del problema de rutas de vehículos con ventanas temporales, conocido por las siglas inglesas VRPTW. El agrupamiento reúne clientes por ubicación, demanda y preferencias. La planificación considera tiempo, distancia, tráfico, capacidad y coste. [EAE Business School, caso NACEX, p. 26][L4]
+
+El nombre VRPTW identifica un problema de optimización. Hay que asignar visitas a vehículos y ordenar el recorrido atendiendo a las ventanas de cada destino. Existen métodos convencionales que buscan soluciones a ese problema. Una predicción aprendida del tráfico o de la demanda podría alimentar el cálculo, pero su aportación tendría que medirse por separado. La denominación del algoritmo de rutas no demuestra por sí sola que exista un modelo entrenado.
+
+El responsable de NACEX señala que la dispersión de los clientes y la densidad de paradas cambian entre zonas. Una agencia rural puede recorrer muchos kilómetros entre dos entregas. En una zona urbana, las calles, los accesos y la disponibilidad de espacio para detenerse pueden condicionar visitas próximas. Ajustar el método a cada contexto requiere conocer qué restricciones tienen importancia real para los conductores.
+
+El texto de EAE describe un proyecto ejecutado. Carece de cifras de cobertura y aceptación de las rutas propuestas. Tampoco establece si el motor descrito es el mismo que utiliza Journey. En su blog de 2026, Logista vuelve a mencionar el uso de aprendizaje automático y análisis predictivo para calcular rutas en el contexto de NACEX. Su informe de sostenibilidad del ejercicio cita la optimización de rutas entre las aplicaciones de IA del grupo. Ninguna de esas descripciones publica un resultado comparable por ruta. [Logista, última milla, 2026][L12] · [Logista, sostenibilidad FY26, pp. 140–141][L5]
+
+Para separar las aportaciones habría que comparar al menos la planificación habitual y la propuesta optimizada sobre el mismo conjunto de envíos. Si el sistema utiliza previsiones aprendidas, una comparación adicional mantendría el optimizador y cambiaría solo la previsión. Así se podría observar si el resultado mejora porque se asignan mejor las visitas, porque se estima mejor la duración o porque cambió la información de entrada.
 
 {{ include_html("snippets/analisis-de-empresas/logista/primera-entrega-nacex.html", anim_shell="on") }}
 
-## La capacidad de clasificar tiene otra unidad
+## La plataforma también decide cuándo sale el paquete
 
-**Declaración de la empresa.** En octubre de 2025, Logista comunicó que Körber había acabado la implantación del clasificador en el centro de NACEX en Santo Tirso, área de Oporto. El equipo lee códigos de barras por cinco caras y tiene **32 salidas**, con recirculación automática para resolver incidencias de clasificación. La capacidad comunicada era de **6.000 envíos por hora**. La instalación prueba que hay automatización física en un centro concreto. La capacidad nominal no indica cuántos paquetes pasan efectivamente en una hora ni mide el desempeño del método de planificación. [L6]
+En octubre de 2025 Logista comunicó que Körber había terminado la implantación de un clasificador en la plataforma de NACEX en Santo Tirso, cerca de Oporto. La instalación dispone de 32 salidas, recirculación automática y lectura de códigos por cinco caras. La capacidad comunicada es de 6.000 envíos por hora. La plataforma se amplió a 2.150 metros cuadrados. [Logista, Santo Tirso, octubre de 2025][L6]
 
-**Interpretación propia.** Escanear mejor, clasificar más rápido y preparar mejor la ruta pueden reducir problemas distintos. Un escaneo identifica el paquete para una parada. Un clasificador lo dirige a la salida correspondiente. El agrupamiento y la optimización buscan una asignación y un orden de visitas. Para atribuir una mejora al último paso habría que mantener comparables la capacidad del centro, la densidad de paradas y las alternativas de entrega a domicilio o en punto de recogida. Las publicaciones permiten ver las tres intervenciones, sin verificar una integración técnica entre ellas. [L2] · [L3] · [L4] · [L6] · [L9]
+{{ include_html("snippets/analisis-de-empresas/logista/unidades.html", anim_shell="on") }}
 
-## Qué explica las cifras de negocio
+Una cifra de capacidad expresa cuánto puede procesar la instalación bajo las condiciones consideradas. Para conocer su utilización real hacen falta registros del volumen que pasa por hora, los tiempos de parada y los envíos que requieren tratamiento adicional. Una plataforma capaz de clasificar más paquetes puede facilitar la salida de los vehículos. El efecto sobre la primera entrega dependerá también de cuándo estén disponibles los paquetes y de los horarios de destino.
 
-**Hecho documentado.** En el ejercicio de octubre de 2025 a septiembre de 2026, Logista declaró **13.837 millones de euros** de ingresos y **1.840 millones** de ventas económicas. La dirección define ventas económicas como ingresos ordinarios menos aprovisionamientos, su medida de beneficio bruto. El EBIT ajustado subió un **3,3 %**, a **391 millones de euros**, mientras el beneficio de explotación bajó un **0,4 %**, a **317 millones**. El informe reconcilia ambas medidas e incluye, entre otros ajustes, reestructuración y amortización de activos de adquisiciones. [L7]
+El clasificador actúa antes de que el conductor complete la ruta. Si se reduce la espera en la plataforma, el vehículo puede salir con más margen para llegar al comercio A antes de las 10. Ese resultado no demuestra que el planificador haya encontrado una secuencia mejor. De forma similar, una ruta bien ordenada puede llegar tarde si la mercancía sale de la plataforma después de lo previsto.
 
-**Declaración de la empresa.** El área de transporte de Iberia registró **762 millones de euros** de ventas económicas, un **4,2 %** más. Esa cifra incluye más actividades que la mensajería urgente. Logista comunicó crecimiento de dígito sencillo alto de las ventas económicas del negocio *courier*, que atribuyó principalmente al mayor número de expediciones en España. El grupo también informó que en el ejercicio 2026 un **8 %** de los envíos de comercio electrónico de NACEX se realizó a puntos NACEX.shop, otro cambio en el modo de entregar que puede alterar los recorridos y los fallos de entrega. Estas publicaciones no desglosan el gasto recurrente del planificador, su coste de integración o la mejora comercial atribuible a sus rutas. [L5] · [L7] · [L9]
+La integración técnica entre el clasificador, la captura móvil y el motor de rutas requiere su propia evidencia. Las fuentes permiten identificar las tres intervenciones, pero no describen una arquitectura común que atribuya sus resultados a un único sistema. Para la dirección de operaciones, la distinción ayuda a localizar dónde se acumula la espera y qué inversión podría reducirla.
 
-**Declaración de la empresa.** La efectividad en el primer intento de los servicios **premium** de NACEX fue del **94 % en FY2026**, frente al **89 % en FY2025** y a un objetivo del **93 %**. El informe describe un control diario de la hora límite de disponibilidad de la mercancía en plataforma. Esa puntualidad aguas arriba y la mezcla de puntos de entrega pueden influir en el dato de servicio. No se informa de una cohorte de rutas con el planificador ni de un grupo de comparación. [L4] · [L9]
+## Qué dice el 94 %
 
-## Qué comparación podría demostrar el valor
+Logista comunicó una efectividad de primera entrega del 94 % para los servicios premium de NACEX en FY2026, frente al 89 % de FY2025. El objetivo era el 93 %. Para los servicios no premium, el informe fija un objetivo del 87 %. El dato publicado del 94 % corresponde a la categoría premium. La empresa describe un control diario de la hora límite de disponibilidad de mercancía en la plataforma, relacionado con la llegada de las rutas. [Logista, sostenibilidad FY26, p. 119][L9]
 
-**Escenario propio · próximos doce meses.** Una prueba compararía rutas de franquicias equivalentes con el mismo conjunto de envíos y restricciones, usando la planificación habitual y la variante con agrupamiento y optimización. Registraría qué propuestas se aceptan o corrigen, minutos y kilómetros por entrega completada, puntualidad, intentos fallidos y carga de trabajo del repartidor. Mantendría comparables los horarios, la densidad de paradas, el centro de salida y la mezcla de entregas en domicilio y puntos de recogida. Para estimar el efecto neto, incluiría licencias, soporte y tiempo de planificador. Si mejora el tiempo de escaneo o aumenta la capacidad del centro y los indicadores de ruta apenas cambian, esas mejoras pertenecerían a los procesos de captura o clasificación. [L2] · [L3] · [L4] · [L6] · [L9]
+{{ include_html("snippets/analisis-de-empresas/logista/premium.html", anim_shell="on") }}
+
+El aumento de 89 a 94 representa cinco puntos porcentuales. En un conjunto hipotético de mil envíos premium con la misma definición, pasar de una tasa a la otra equivaldría a pasar de 110 a 60 envíos sin entrega en el primer intento. La diferencia sería de 50 envíos. El cálculo ilustra la escala del indicador y no establece que el planificador evitara esas visitas. Para eso haría falta conocer la exposición al sistema y las demás condiciones de cada envío.
+
+También importa qué sucede después de un primer intento fallido. Algunos paquetes pueden entregarse en un punto de recogida acordado. Otros requieren una visita posterior o vuelven a la plataforma. Una tasa de primera entrega resume el resultado inicial. El coste de los casos restantes depende de cuántas acciones adicionales se necesitan y de quién las realiza.
+
+En FY2026, según Logista, el 8 % de los envíos de comercio electrónico de NACEX se entregó en puntos NACEX.shop. La cifra se refiere a e-commerce. Una mayor proporción de puntos puede concentrar varios paquetes en una parada y cambiar la probabilidad de encontrar al destinatario. La comparación entre ejercicios necesita mantener visible esa mezcla de servicios y destinos. [Logista, sostenibilidad FY26, p. 119][L9]
+
+## La economía de volver a visitar
+
+Consideremos una ruta hipotética con cien entregas a comercios. Diez no pueden completarse en la primera visita. Supongamos que cada caso requiere una segunda visita con un coste incremental medio de 3 euros, incluidos tiempo y desplazamiento. El coste adicional sería de 30 euros. Si una mejor información sobre horarios permitiera completar seis de esas diez entregas durante la primera vuelta, quedarían cuatro segundas visitas y un coste de 12 euros.
+
+La diferencia bruta sería de 18 euros por cada cien entregas bajo esos supuestos. Para conseguirla, el mensajero puede haber dedicado tiempo a llamadas o haber recorrido más kilómetros para respetar ventanas horarias. Si esas acciones cuestan 10 euros adicionales en conjunto, el saldo sería de 8 euros antes del coste del sistema. Si cuestan 22 euros, el saldo sería negativo en 4 euros. La decisión depende del recorrido completo y de la frecuencia con que se repita la situación.
+
+Los 3 euros por visita son una simplificación. Una segunda visita en la misma calle puede añadir poco tiempo si coincide con otra entrega. Una visita aislada en otra zona puede consumir una parte significativa de la jornada. Para calcular el coste real convendría observar minutos, kilómetros y recursos utilizados. Si el vehículo tenía capacidad libre, el coste inmediato puede diferir del que tendría abrir una ruta adicional.
+
+El coste también se reparte entre participantes. Una franquicia puede asumir el tiempo del conductor, mientras que la plataforma y la aplicación tienen costes en otra parte de la organización. Para valorar el resultado económico de Logista habría que conocer qué partidas soporta cada parte y cómo se trasladan mediante contratos o tarifas. Un ahorro de tiempo del conjunto no se convierte automáticamente en el mismo importe de margen para el grupo.
+
+En el caso de A y B, llamar antes a B puede ahorrar una segunda visita si existe una alternativa aceptada. La llamada puede resultar inútil si el comercio mantiene su horario y el resto de la ruta tampoco permite esperar. Un registro de las razones de cambio ayudaría a separar las excepciones resueltas de las que simplemente se trasladan a otro momento.
+
+## Del coste de ruta a las cuentas de Logista
+
+En el ejercicio comprendido entre octubre de 2025 y septiembre de 2026, Logista declaró ingresos de 13.837 millones de euros y ventas económicas de 1.840 millones. La compañía define las ventas económicas como ingresos ordinarios menos aprovisionamientos. El beneficio de explotación ajustado fue de 391 millones, un 3,3 % más, mientras que el beneficio de explotación fue de 317 millones, un 0,4 % menos. La conciliación incluye costes de reestructuración y amortización de activos derivados de adquisiciones. [Logista, resultados FY26, pp. 3 y 6][L7]
+
+Las ventas económicas del transporte en Iberia alcanzaron 762 millones de euros, un 4,2 % más que en el ejercicio anterior. El segmento incluye actividades distintas de la mensajería urgente. Logista comunicó un crecimiento de un dígito alto para las ventas económicas del negocio courier y lo atribuyó principalmente al aumento de expediciones en España. Un mayor volumen puede repartir costes fijos entre más envíos y al mismo tiempo exigir capacidad adicional en ciertas zonas. Las cuentas publicadas no separan el efecto del planificador. [Logista, resultados FY26, pp. 5–8][L7]
+
+El mercado español ofrece contexto sobre esa presión de volumen. La CNMC contabilizó 1.335 millones de paquetes en 2025, un 10 % más que en 2024. Los ingresos de paquetería fueron de 7.325 millones de euros. Son cifras del conjunto del sector. Un operador puede crecer a un ritmo distinto según sus clientes, servicios y zonas. [CNMC, informe del sector postal 2025][L8]
+
+La escala específica de NACEX también requiere fecha. El informe anual de Logista de 2019 comunicó 24,94 millones de envíos de NACEX. La cifra permite situar el tamaño histórico de la actividad. No mide los envíos de FY2026 ni identifica cuántos recorridos utilizan el planificador. Los cinco millones de códigos mensuales del proveedor de escaneo tampoco sirven para actualizarla, porque una expedición puede generar varias lecturas. [Logista, informe anual 2019, p. 21][L13] · [Scandit, caso NACEX][L2]
+
+## Una prueba por rutas comparables
+
+Para evaluar la cobertura, Logista tendría que identificar el total de rutas elegibles, cuántas reciben propuestas del planificador y cuántas se ejecutan según lo propuesto. Una tasa de aceptación puede calcularse sobre las propuestas recibidas. Conviene registrar por separado las rutas modificadas y las rechazadas, así como las razones. Si un conductor cambia el orden por una calle cerrada, esa corrección forma parte del resultado operativo.
+
+{{ include_html("snippets/analisis-de-empresas/logista/prueba.html", anim_shell="on") }}
+
+Una prueba compararía jornadas equivalentes con planificación habitual y optimizada. Mantendría comparables el centro de salida, la disponibilidad de mercancía, los horarios, la carga, la densidad de destinos y la proporción de entregas en puntos de recogida. También tendría en cuenta el tráfico y las diferencias entre agencias. La medida central podría ser el coste por entrega completada, acompañado de kilómetros y minutos, puntualidad, intentos fallidos y carga de trabajo del mensajero.
+
+La evaluación incluiría licencias, soporte y tiempo dedicado a revisar propuestas. Si el sistema reduce kilómetros pero aumenta los retrasos, habrá que valorar ambas consecuencias. Si el 94 % de primera entrega mejora por una salida más puntual de la plataforma, la contribución corresponde al cambio observado aguas arriba. Si las rutas con planificación optimizada reducen reintentos bajo condiciones equivalentes, habría una base más sólida para atribuir parte del beneficio al planificador.
+
+La señal de Meliana y los horarios de A y B recuerdan que cada parada tiene condiciones propias. Una aplicación puede reunir datos y sugerir una secuencia. El mensajero necesita resolver los cambios que aparecen durante la jornada. El resultado que importa a Logista se observa cuando el paquete llega, se registra el intento y queda claro cuánto trabajo adicional hizo falta para completar la entrega.
 
 ## También en la colección
 
@@ -49,12 +152,16 @@ seo_title: "Logista: del código de barras a la ruta de reparto"
 - [Qué cambia cuando el trabajo de campo empieza con mejores datos](16_cellnex.md)
 - [Quién presta el servicio después de registrar una petición](13_amadeus.md)
 
-[L1]: https://blog.nacex.es/2014/nacex-agiliza-las-entregas-con-la-app-smart-delivery/ "NACEX, Smart Delivery, 30 December 2014"
-[L2]: https://www.scandit.com/resources/case-studies/nacex/ "Scandit, NACEX case study"
-[L3]: https://www.logista.com/es/home/media/press-releases/20220510.html "Logista, NACEX Journey, 10 May 2022"
-[L4]: https://marketing.eae.es/prensa/EAE%20AI_potencialidades_desafios.pdf#page=26 "Paco Ontiveros of NACEX in EAE Business School, 2023, p. 26"
-[L5]: https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/Informe%20de%20Sostenibilidad%20Logista%202026%20VF%202026-05-11.pdf#page=140 "Logista, FY2026 Sustainability Report, innovation"
-[L6]: https://www.logista.com/es/home/media/press-releases/20251021.html "Logista, Santo Tirso sorter, 21 October 2025"
-[L7]: https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/results-presentations/es/2026/1.%20Informe%20de%20Resultados%20FY26%20VF.pdf#page=3 "Logista, FY2026 results, 6 November 2026"
-[L8]: https://www.cnmc.es/prensa/informe-anual-postal-20260805 "CNMC, 2025 postal and parcel sector, 5 August 2026"
-[L9]: https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/Informe%20de%20Sostenibilidad%20Logista%202026%20VF%202026-05-11.pdf#page=119 "Logista, FY2026 Sustainability Report, first delivery and NACEX.shop"
+[L1]: https://blog.nacex.es/2014/nacex-agiliza-las-entregas-con-la-app-smart-delivery/ "NACEX, Smart Delivery, diciembre de 2014"
+[L2]: https://www.scandit.com/resources/case-studies/nacex/ "Scandit, caso NACEX"
+[L3]: https://www.logista.com/es/home/media/press-releases/20220510.html "Logista, NACEX Journey, 10 de mayo de 2022"
+[L4]: https://marketing.eae.es/prensa/EAE%20AI_potencialidades_desafios.pdf#page=26 "Paco Ontiveros de NACEX en EAE Business School, 2023, p. 26"
+[L5]: https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/Informe%20de%20Sostenibilidad%20Logista%202026%20VF%202026-05-11.pdf#page=140 "Logista, sostenibilidad FY2026"
+[L6]: https://www.logista.com/es/home/media/press-releases/20251021.html "Logista, clasificador de Santo Tirso, 21 de octubre de 2025"
+[L7]: https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/results-presentations/es/2026/1.%20Informe%20de%20Resultados%20FY26%20VF.pdf#page=3 "Logista, resultados FY2026"
+[L8]: https://www.cnmc.es/prensa/informe-anual-postal-20260805 "CNMC, sector postal 2025"
+[L9]: https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/Informe%20de%20Sostenibilidad%20Logista%202026%20VF%202026-05-11.pdf#page=119 "Logista, primera entrega y NACEX.shop"
+[L10]: https://blog.nacex.es/2022/nacex-optimiza-sus-entregas-con-la-aplicacion-journey/ "NACEX, Journey, 5 de mayo de 2022"
+[L11]: https://www.logista.com/es/home/media/press-releases/20260206.html "Logista, red NACEX, febrero de 2026"
+[L12]: https://www.logista.com/es/home/blog/20260427-Logistica-de-ultima-milla-para-ecommerce.html "Logista, logística de última milla, 2026"
+[L13]: https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/annual-reports/es/INFORME_ANUAL_2019.pdf#page=21 "Logista, informe anual 2019"

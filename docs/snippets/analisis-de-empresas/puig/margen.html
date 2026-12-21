@@ -1,0 +1,43 @@
+<div class="puig-margen" data-demo="puig-margen" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.puig-margen) {
+ :scope { --paper:#fff8f4; --ink:#17263d; --navy:#773155; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+ fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
+ legend { font-weight:700; margin-bottom:.55rem; }
+ label { position:relative; cursor:pointer; display:flex; }
+ input { position:absolute; opacity:0; width:1px; height:1px; }
+ label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
+ input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
+ input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
+ .case { display:none; flex-basis:100%; min-width:0; }
+ fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
+ .scale { display:flex; justify-content:space-between; font-size:.75rem; }
+ .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
+ .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
+ .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
+ .bar .redo { background:var(--rust); }
+ .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
+ @media(prefers-reduced-motion:no-preference) { .bar { animation:puig-margen-reveal .38s ease-out both; } }
+
+}
+[data-md-color-scheme="slate"] .puig-margen { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+@keyframes puig-margen-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
+
+ @scope (.puig-margen) {
+ .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
+ .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
+ }
+</style>
+<h3>¿Qué gana el grupo?</h3>
+<p>Ejemplo por mil visitas. Doce pedidos extra en la web a 20 € de margen por pedido.</p>
+<fieldset><legend>¿Cuántas ventas se trasladan desde tienda?</legend><label><input type="radio" name="puig-profit" value="0" checked><span>0</span></label>
+<label><input type="radio" name="puig-profit" value="1"><span>3</span></label>
+<label><input type="radio" name="puig-profit" value="2"><span>6</span></label>
+<div class="case case0"><strong>Contribución adicional · +60 €</strong><div class="unit"><span>Pedidos que suma la web</span><span>240 €</span></div><div class="bar" aria-hidden="true"><i class="call" style="--w:100%"></i></div><div class="unit"><span>Servicio y devoluciones</span><span>180 €</span></div><div class="bar" aria-hidden="true"><i class="trip" style="--w:75%"></i></div><div class="unit"><span>Margen desplazado de tienda</span><span>0 €</span></div><div class="bar" aria-hidden="true"><i class="redo" style="--w:0.0%"></i></div><p>240 € − 180 € − 0 € = 60 €</p></div>
+<div class="case case1"><strong>Contribución adicional · 0 €</strong><div class="unit"><span>Pedidos que suma la web</span><span>240 €</span></div><div class="bar" aria-hidden="true"><i class="call" style="--w:100%"></i></div><div class="unit"><span>Servicio y devoluciones</span><span>180 €</span></div><div class="bar" aria-hidden="true"><i class="trip" style="--w:75%"></i></div><div class="unit"><span>Margen desplazado de tienda</span><span>60 €</span></div><div class="bar" aria-hidden="true"><i class="redo" style="--w:25.0%"></i></div><p>240 € − 180 € − 60 € = 0 €</p></div>
+<div class="case case2"><strong>Contribución adicional · −60 €</strong><div class="unit"><span>Pedidos que suma la web</span><span>240 €</span></div><div class="bar" aria-hidden="true"><i class="call" style="--w:100%"></i></div><div class="unit"><span>Servicio y devoluciones</span><span>180 €</span></div><div class="bar" aria-hidden="true"><i class="trip" style="--w:75%"></i></div><div class="unit"><span>Margen desplazado de tienda</span><span>120 €</span></div><div class="bar" aria-hidden="true"><i class="redo" style="--w:50.0%"></i></div><p>240 € − 180 € − 120 € = −60 €</p></div>
+</fieldset>
+</div>

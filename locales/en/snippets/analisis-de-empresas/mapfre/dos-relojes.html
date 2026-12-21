@@ -1,0 +1,38 @@
+<div class="mf-dos-relojes" data-demo="mf-dos-relojes" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.mf-dos-relojes) {
+ :scope { --paper:#f6f8fc; --ink:#17263d; --navy:#2847a3; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+ fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
+ legend { font-weight:700; margin-bottom:.55rem; }
+ label { position:relative; cursor:pointer; display:flex; }
+ input { position:absolute; opacity:0; width:1px; height:1px; }
+ label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
+ input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
+ input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
+ .case { display:none; flex-basis:100%; min-width:0; }
+ fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
+ .scale { display:flex; justify-content:space-between; font-size:.75rem; }
+ .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
+ .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
+ .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
+ .bar .redo { background:var(--rust); }
+ .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
+ @media(prefers-reduced-motion:no-preference) { .bar { animation:mf-reveal .38s ease-out both; } }
+
+}
+[data-md-color-scheme="slate"] .mf-dos-relojes { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+@keyframes mf-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
+</style>
+<h3>A shorter call. A shorter wait?</h3>
+<p>Three versions of one breakdown. Times are illustrative assumptions, independent of Mapfre’s results.</p>
+<fieldset><legend>Choose a journey</legend><label><input type="radio" name="mapfre-time" value="0" checked><span>With an agent</span></label>
+<label><input type="radio" name="mapfre-time" value="1"><span>Voice</span></label>
+<label><input type="radio" name="mapfre-time" value="2"><span>Voice and correction</span></label>
+<div class="case case0"><strong>Help arrives in 30 min</strong><div class="bar" aria-hidden="true"><i class="call" style="--w:15.0%"></i><i class="trip" style="--w:60.0%"></i><span></span></div><div class="scale"><span>0</span><span>20</span><span>40 min</span></div><p>Request 6 · Correction 0 · Travel 24 min</p><p>The request takes six minutes. Help arrives 24 minutes later.</p></div>
+<div class="case case1"><strong>Help arrives in 27 min</strong><div class="bar" aria-hidden="true"><i class="call" style="--w:7.5%"></i><i class="trip" style="--w:60.0%"></i><span></span></div><div class="scale"><span>0</span><span>20</span><span>40 min</span></div><p>Request 3 · Correction 0 · Travel 24 min</p><p>With everything else unchanged, saving three minutes on the call brings help three minutes sooner.</p></div>
+<div class="case case2"><strong>Help arrives in 36 min</strong><div class="bar" aria-hidden="true"><i class="call" style="--w:7.5%"></i><i class="redo" style="--w:22.5%"></i><i class="trip" style="--w:60.0%"></i><span></span></div><div class="scale"><span>0</span><span>20</span><span>40 min</span></div><p>Request 3 · Correction 9 · Travel 24 min</p><p>Correcting the location adds nine minutes. The customer waits six minutes longer than with the agent.</p></div>
+</fieldset>
+</div>

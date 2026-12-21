@@ -1,0 +1,17 @@
+<div class="sab-review-clock" data-demo="sab-review-clock" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.sab-review-clock) {
+ :scope { --blue:#3765ba; --paper:#f5f8fc; --ink:#14213a; --track:#dce4ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--blue); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { line-height:1.4; margin:.6rem 0; }
+ .bar { background:var(--track); height:1rem; position:relative; }
+ .bar i { display:block; height:100%; background:var(--blue); }
+ .bar::after { content:""; position:absolute; left:33.333%; top:-4px; bottom:-4px; width:3px; background:var(--ink); outline:1px solid var(--paper); }
+}
+[data-md-color-scheme="slate"] .sab-review-clock { --blue:#9abaff; --paper:#101827; --ink:#edf1ff; --track:#354258; }
+</style>
+<h3>One review, two deadlines</h3>
+<p>Illustration using hypothetical figures, not Sabadell data. Assume a ten-minute review starting now. Scale from 0 to 30 minutes. The vertical line marks completion.</p>
+<p><b>Payment A · 30 min available</b></p><div class="bar" aria-hidden="true"><i style="width:100.0000%"></i></div><p>20 min left to act</p>
+<p><b>Payment B · 5 min available</b></p><div class="bar" aria-hidden="true"><i style="width:16.6667%"></i></div><p>Review ends 5 min late</p>
+</div>

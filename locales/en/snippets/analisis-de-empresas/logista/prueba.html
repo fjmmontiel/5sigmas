@@ -1,0 +1,25 @@
+<div class="logista-prueba" data-demo="logista-prueba" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.logista-prueba) {
+ :scope { --paper:#fff9f2; --ink:#17263d; --navy:#863d12; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+
+}
+[data-md-color-scheme="slate"] .logista-prueba { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+
+ @scope (.logista-prueba) {
+ }
+
+ @scope (.logista-prueba) {
+ .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
+ .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
+ .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
+ @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ }
+</style>
+<h3>A record for each route</h3>
+<p>Proposed comparison across similar areas.</p>
+<div class="ledger"><div>Coverage<strong>Suggestion</strong>Eligible routes receiving a plan.</div><div>Adoption<strong>Changes</strong>Which stops the courier changes and why.</div><div>Service<strong>Outcome</strong>On-time deliveries and second attempts.</div><div>Economics<strong>Cost</strong>Time, distance and cost per completed delivery.</div></div>
+</div>

@@ -1,0 +1,17 @@
+<div class="sab-shift" data-demo="sab-shift" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.sab-shift) {
+ :scope { --blue:#3765ba; --paper:#f5f8fc; --ink:#14213a; --track:#dce4ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--blue); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { line-height:1.4; margin:.6rem 0; }
+ .bar { background:var(--track); height:1rem; position:relative; }
+ .bar i { display:block; height:100%; background:var(--blue); }
+
+}
+[data-md-color-scheme="slate"] .sab-shift { --blue:#9abaff; --paper:#101827; --ink:#edf1ff; --track:#354258; }
+</style>
+<h3>Cien revisiones en cada turno</h3>
+<p>Ejemplo hipotético, sin datos de Sabadell. Cada barra representa cien revisiones. El tramo de color indica fraudes confirmados.</p>
+<p><b>Reglas</b></p><div class="bar" aria-hidden="true"><i style="width:12.0000%"></i></div><p>12 confirmados de 100</p>
+<p><b>Prioridad del modelo</b></p><div class="bar" aria-hidden="true"><i style="width:15.0000%"></i></div><p>15 confirmados de 100</p>
+</div>

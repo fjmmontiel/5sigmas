@@ -1,0 +1,25 @@
+<div class="logista-prueba" data-demo="logista-prueba" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.logista-prueba) {
+ :scope { --paper:#fff9f2; --ink:#17263d; --navy:#863d12; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+
+}
+[data-md-color-scheme="slate"] .logista-prueba { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+
+ @scope (.logista-prueba) {
+ }
+
+ @scope (.logista-prueba) {
+ .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
+ .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
+ .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
+ @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ }
+</style>
+<h3>Qué registrar por ruta</h3>
+<p>Propuesta de comparación entre zonas semejantes.</p>
+<div class="ledger"><div>Cobertura<strong>Propuesta</strong>Rutas elegibles que reciben un plan.</div><div>Adopción<strong>Cambios</strong>Qué paradas modifica la persona y por qué.</div><div>Servicio<strong>Resultado</strong>Entregas en plazo y segundos intentos.</div><div>Economía<strong>Coste</strong>Tiempo, distancia y coste por entrega completada.</div></div>
+</div>

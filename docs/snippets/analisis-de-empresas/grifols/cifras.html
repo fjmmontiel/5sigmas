@@ -1,0 +1,25 @@
+<div class="grifols-cifras" data-demo="grifols-cifras" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.grifols-cifras) {
+ :scope { --paper:#f9f5fc; --ink:#17263d; --navy:#70467f; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+
+}
+[data-md-color-scheme="slate"] .grifols-cifras { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+
+ @scope (.grifols-cifras) {
+ }
+
+ @scope (.grifols-cifras) {
+ .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
+ .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
+ .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
+ @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ }
+</style>
+<h3>¿Dos resultados del mismo ensayo?</h3>
+<p>La información publicada deja abierta esa pregunta.</p>
+<div class="ledger"><div>Folleto de Diagnostic<strong>18 %</strong>Reducción de energía en cuatro meses. Faltan las fechas de la referencia.</div><div>Informe de 2025<strong>Más del 15 %</strong>Electricidad de climatización en Diagnostic, Parets. Sin periodo comparable publicado.</div></div>
+</div>
