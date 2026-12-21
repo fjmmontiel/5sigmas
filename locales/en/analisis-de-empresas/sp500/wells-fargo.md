@@ -5,36 +5,154 @@ description: "How Wells Fargo handles account inquiries in its mobile app and su
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 ---
 
-# Wells Fargo · How it uses AI
+# Wells Fargo · An account question starts in the app
 
-**Research cutoff:** December 3, 2026.
+## An account question starts in the app
 
-**Which workflows does Wells Fargo use AI for?** Fargo automates part of the bank’s in-app service. In Engineering, generative AI assists staff as they write software. Interaction and code volumes describe use of each workflow, with quality outcomes still open. [Wells Fargo, 2025 annual report, earlier AI and Fargo](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=8) · [Wells Fargo, 2025 annual report, internal rollout](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=9) · [Wells Fargo, support and self-service](https://www.wellsfargo.com/help/)
+A customer wants to know whether a transfer is still pending. She opens the app and asks about her activity. If Fargo can find the available information, it can help her check the status. If the question needs further intervention, a route to support must exist. This hypothetical scene distinguishes a displayed answer from a resolved inquiry. The latter requires knowing whether the customer understood the outcome and contacted the bank again.
 
+<figure>
+  <img src="/assets/images/wells-fargo/wells-fargo.jpg" width="979" height="1306" style="width:100%;max-width:540px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Entrance to a Wells Fargo building in San Francisco">
+  <figcaption>Entrance to a Wells Fargo building in San Francisco in 2007.<br><small><a href="https://commons.wikimedia.org/wiki/File:Wellsfargohq.jpg">Laimerpramer · Wikimedia Commons</a> · 2007-01-01 · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · Resized and recompressed</small></figcaption>
+</figure>
+
+Wells Fargo describes Fargo as its virtual assistant and reports a separate use of generative AI with software engineers. The customer flow concerns account activity and service. The engineering flow concerns software changes. Both can save initial work while creating review or correction work later. The business decision depends on completed service and accepted changes, with quality measured for each population.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/recorrido.html", anim_shell="on") }}
 
-## What the company had before generative AI
+The bank reported nearly 600 million autonomous customer interactions with Fargo in 2025. It also reported 35% more code written where generative AI was deployed with engineers, alongside shorter cycle times. These statements describe different measures. Neither identifies the bankwide reduction in spending or the rate of defects. A decision to expand requires a more complete account of outcomes. [Informe anual](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf)
 
-Wells Fargo deployed AI in risk and marketing analytics before expanding generative assistants. In 2022 it announced Fargo on Google Cloud, and in 2025 it described a controlled internal platform for experimenting with multiple models. Its 2025 report cited access to Copilot Chat for about 190,000 employees, a measure of availability rather than Engineering work specifically. [Wells Fargo, 2025 annual report, earlier AI and Fargo](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=8) · [Wells Fargo, Fargo and Google Cloud, 24 Oct 2022](https://newsroom.wf.com/English/news-releases/news-release-details/2022/Wells-Fargos-New-Virtual-Assistant-Fargo-to-Be-Powered-by-Google-Cloud-AI/?trk=public_post_comment-text) · [Wells Fargo, 2025 annual report, internal rollout](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=9)
+## Fargo handles questions within its scope
 
-## What changed in two processes
+The 2022 announcement linked Fargo to Google Cloud AI. The 2025 report places it among the bank’s AI applications. Its interaction figure measures autonomous activity. That passage does not publish a correct-resolution rate by intent or the number of unique customers. One person may make several inquiries during a session. [Fargo announcement](https://newsroom.wf.com/English/news-releases/news-release-details/2022/Wells-Fargos-New-Virtual-Assistant-Fargo-to-Be-Powered-by-Google-Cloud-AI/) · [Annual report](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf)
 
-**Process 1 · Handle account inquiries in the app.** A customer who previously navigated menus or contacted support can ask Fargo to find pending activity or a transaction. Wells Fargo describes escalation to an agent when an inquiry is beyond its scope. The 2025 report records nearly 600 million autonomous interactions during that year. This counts interactions, with unique users, correct resolutions and calls avoided undisclosed. [Wells Fargo, 2025 annual report, earlier AI and Fargo](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=8) · [Wells Fargo, Fargo and Google Cloud, 24 Oct 2022](https://newsroom.wf.com/English/news-releases/news-release-details/2022/Wells-Fargos-New-Virtual-Assistant-Fargo-to-Be-Powered-by-Google-Cloud-AI/?trk=public_post_comment-text) · [Wells Fargo, support and self-service](https://www.wellsfargo.com/help/)
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/avisos.html", anim_shell="on") }}
 
-**Process 2 · Assist software development.** Wells Fargo describes engineers using generative AI to produce code. Where it deployed the tool, it reported 35% more code written and shorter cycles overall. It does not disclose how code was counted, which teams were measured, the observation period or defect rates. It also says the result did not translate into resource reductions in that workflow. [Wells Fargo, 2025 annual report, internal rollout](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=9)
+An activity search may end when the customer finds a transaction. It can also open another question about an unfamiliar payment. Evaluation needs to identify the initial intent and subsequent outcome. If an inquiry changes category, the record should retain that transition. Counting every answer as a resolution can inflate the benefit of a long session. A session-level measure can show whether the original need was met.
 
-## Who captures value and what can be measured
+Escalation is an operational outcome worth tracking. A transfer to an agent can be appropriate when the inquiry exceeds the assistant’s scope. Cost includes agent time and possible repetition of information. A failed transfer can generate a new contact through another channel. Teams should compare time to resolution and repeat contacts by inquiry type. A safe handoff can be valuable even when autonomous completion is impossible.
 
-In the third quarter of 2026, Wells Fargo reported $21.870 billion of total revenue and $13.743 billion of noninterest expense. Relevant economic units would be cost per resolved inquiry and effort per reviewed change. The report does not break out monetary savings from Fargo or coding assistance. [Wells Fargo, Q3 2026 earnings](https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm) · [Wells Fargo, 2025 annual report, earlier AI and Fargo](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=8) · [Wells Fargo, 2025 annual report, internal rollout](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=9)
+## Engineering reviews software changes
 
-## What could change through 2028
+The annual report describes broad access to Microsoft tools and an internal platform offering multiple models and controlled data. About 190,000 employees had access to Copilot Chat and about 25,000 users to the internal platform, according to the report. These populations differ from the engineers where more code was observed. Tool availability does not establish daily use. [Annual report, p. 9](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf)
 
-Through 2028, Fargo could be compared with app navigation and self-service guides, tracking correct resolution, escalations and repeat contacts per inquiry. In Engineering, measuring time and rework per accepted change against teams using standard tools would distinguish text output from maintainable software. [Wells Fargo, 2025 annual report, earlier AI and Fargo](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=8) · [Wells Fargo, 2025 annual report, internal rollout](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf#page=9) · [Wells Fargo, support and self-service](https://www.wellsfargo.com/help/)
+Where generative AI was deployed with engineers, Wells Fargo observed 35% more code written and shorter cycles. Management said it had not reduced resources and could do more work. The report does not give the cohort size, observation period or defects per change. Code written can increase through changes in style and task size. A change accepted after review is a more useful unit for an economic test.
+
+A software change passes through design, writing, testing and review. If writing speeds up, the review queue can grow. Total time depends on the bottleneck and the quality of proposed code. Recording time to acceptance and subsequent work shows whether capacity shifts between functions. Comparisons should group changes of similar size and risk. A change affecting a critical service can need more review than a routine update.
+
+## What the accounts show
+
+In 2025 Wells Fargo reported about &#36;83.7 billion in revenue, &#36;54.8 billion in noninterest expense and &#36;21.3 billion in net income. These are consolidated annual figures. Spending includes many activities unrelated to Fargo or Engineering. The bank reported a 66% efficiency ratio. Revenue changes can alter that ratio without reducing cost per inquiry. [2026 proxy](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2026-proxy-statement.pdf)
+
+The Q3 2026 release places revenue at &#36;21,870 million in the quarter’s financial presentation. The bank operates consumer, commercial, corporate and investment banking, and wealth management businesses. The aggregate includes businesses with different costs and revenue sources. Connecting a service improvement to the total account requires eligible volumes, costs and capacity changes. [Q3 results](https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm)
+
+An engineering improvement can increase delivery with the same team. Valuing that benefit calls for measuring accepted changes and delivery outcomes. If the extra work was unnecessary, more output may not justify the cost. The account should separate released hours, avoided spending and the value of approved additional work. The statement about stable resources supports that distinction.
+
+## An economic test per resolved inquiry
+
+Suppose there are 1,000 comparable inquiries per month. On the usual route each takes eight staff minutes at &#36;36 per hour. The proposal requires &#36;3,000 in operation, two minutes of oversight per inquiry and &#36;12 per additional follow-up contact. The baseline includes 100 subsequent contacts at &#36;12. These are hypothetical assumptions unrelated to the bank’s actual costs. Both routes must reach a correct outcome.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/coste.html", anim_shell="on") }}
+
+Baseline cost is 1,000 × 8/60 × 36 + 100 × 12 = &#36;6,000. Proposal cost is 3,000 + 1,000 × 2/60 × 36 + 12n = 4,200 + 12n. With 100, 150 or 200 follow-up contacts it costs &#36;5,400, &#36;6,000 or &#36;6,600. Savings are &#36;600, zero or −&#36;600. Break-even occurs at 150 contacts. The count covers events after the initial inquiry within the same follow-up window.
+
+The test can assign eligible inquiries to both routes and check a sample of answers against authorised records. It should count subsequent contacts across channels and distinguish correct resolutions from abandonment. A decline in contacts can indicate difficulty finding help. If cost falls while significant errors rise, the result needs review. The quality limit should be defined before the test. The denominator is all assigned inquiries, including those that need an agent.
+
+## From code written to accepted changes
+
+For engineering, a comparison can measure work hours until a change is accepted. The sample needs categories of complexity, criticality and team experience. Automated tests provide partial evidence of function. Reviewers can identify defects that appear after integration. Recording rework and review time avoids rewarding code that needs more corrections. A consistent observation window is necessary for later defects.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/escala.html", anim_shell="on") }}
+
+A team can compare a sample of assisted and unassisted changes under the same review criteria. If the team receives more complex tasks after deployment, a simple time comparison can mislead. Recording change type allows adjustment for mix. The account should include licences, support, training and human checking. Less writing time has value when it translates into accepted work. Review effort may be the limiting factor even as output grows.
+
+The governance decision for Fargo starts by defining which types of inquiry can be resolved automatically. A change in available capabilities changes the mix of inquiries handled. Adding harder questions can raise escalation rates even if the system works better. Results should be retained by intent and enablement date. Comparisons need to identify when service scope changed.
+
+An account response uses sensitive information. Evaluation design should check that the user accesses only authorised data and that answers follow channel rules. A sample of correct answers alone does not demonstrate access control. Incidents need an owner and an escalation route. The cost of maintaining those controls belongs to service operation.
+
+A repeat contact may occur because the transaction changed after the first answer. Service assessment needs to distinguish a new situation from an incorrect or incomplete response. An intent identifier and timestamps help reconstruct the sequence under applicable privacy rules. A reviewed sample can estimate the share of repeat contacts that was avoidable.
+
+Abandoned inquiries deserve their own category. A person may close the app after receiving a useful answer or because help was unavailable. Both situations produce a session without an immediate follow-up contact. Evaluation can combine completion signals with an authorised follow-up sample. Where evidence is insufficient, the unknown state should remain in the denominator.
+
+In engineering, more code written can reflect changes in language, libraries or task scope. Counting lines requires a stable definition of generated, edited and accepted code. Integrated changes provide another view. Neither measure alone captures delivered value. A team can check work against service objectives and test outcomes.
+
+Reviewing a change can uncover faults that automated tests miss. If assisted code increases review load, the author’s improvement may transfer work to others. Recording hours by role and time spent in the queue helps expose that transfer. The cost of a later defect depends on severity and recovery effort. A sample limited to integration can miss that burden.
+
+An inquiry test needs a defined follow-up period. Observing subsequent contacts for one day can miss issues that recur a week later. A longer window may include unrelated contacts. The owner can compare several windows and review a sample of links. The decision should document how much the balance changes with the chosen definition.
+
+In the economic example, the baseline eight minutes represent staff work. If some inquiries were already autonomous, the comparison should use only the volume that would change route. Assigning manual cost to all historical activity would exaggerate savings. The sample should identify eligible cases before assignment. It also needs to record oversight costs for inquiries that end with an agent.
+
+The &#36;12 per follow-up contact is a uniform assumption. In practice, some contacts may be resolved quickly while others require a long investigation. An account by category can assess that difference. If the proposal generates fewer but more complex contacts, average cost may rise. Sensitivity should test both contact volume and cost, avoiding double counting of staff time already included.
+
+A quality evaluation can compare a sample of inquiries resolved on each route with the expected answer from records. Discrepancies need human review and severity classification. An average may hide an inquiry type with significant failures. Before expansion, the owner should define category limits and a way to suspend use when data or the application changes.
+
+Technology cost can include licences, infrastructure, testing and incident support. Some costs remain when volume falls. Others rise with each inquiry or change. Separating them helps calculate a volume threshold for expansion. The overall budget may also include other modernisation programmes. A documented allocation avoids attributing all the cost or benefit of those programmes to the assistant.
+
+The annual report says management kept resources in the engineering areas described. This frames the improvement as reported additional capacity. Turning it into a financial measure would require observing necessary deliveries, available hours and spending actually avoided. If demand exceeds capacity, an improvement may reduce the queue. With low demand, additional capacity may have limited value.
+
+An inquiry can start in Fargo and end in a call. Channel reporting would show an autonomous interaction and a human contact. To value the process, the team needs to link them where privacy rules and available identifiers permit. Total cost includes both steps. If linkage is unavailable, an interval can be estimated and the untracked share reported. This makes the uncertainty visible in the decision.
+
+The annual source uses the term autonomous interactions. Interpreting that category requires knowing the rules for the start and end of an interaction. A session with several questions may generate more than one event. Instrumentation changes can move the figure without changing the experience. A metric dictionary and sample checks can preserve comparability across periods. The published total is a starting point for that analysis.
+
+The owner can classify inquiries as information requests, attempted actions or exceptions. Each category has a different expected outcome. Displaying a correct status may be sufficient for an information request. An action requires checking completion. An exception may need an appropriate transfer. A single success rate needs explicit weights so easy questions do not dominate the reading. Reporting each category also reveals where improvements are needed.
+
+In a handoff, the agent may receive enough context or ask the customer to repeat the inquiry. Handling time can vary because of that difference. A test can compare transfers with context against those requiring reconstruction, controlling for case type. The cost of securely transferring information should also be included. Evaluation needs to verify that context is correct and relevant before attributing savings to it.
+
+Engineering can record the start, first review, acceptance and subsequent incident dates for each change. Differences between dates measure elapsed duration. Hours recorded by authors and reviewers measure work. If duration falls with stable hours, the improvement may come from less waiting. If review hours rise, the team should check whether final quality justifies that extra work. These clocks answer different management questions.
+
+Defect comparison needs a common observation window. Recent changes have had less opportunity to produce detected incidents. Analysis can be limited to changes with sufficient follow-up and show how many remain outside the sample. It can also separate defects by severity. One significant incident may outweigh the value of many hours released. The service owner should agree expansion limits before seeing the result.
+
+The monthly service calculation compares an eligible population moving between routes. Follow-up contacts are additional events within a common window. If someone returns twice, both events incur cost in the example. A team may count affected people to study experience and events to calculate expense. Each indicator’s definition should accompany the chart. Changing units can shift break-even without any change in service. The test should retain both measures where possible.
+
+The financial hypothesis also depends on staff cost. An avoided hour can release capacity without reducing payroll. If demand allows time to be reassigned to other cases, the benefit appears in additional resolved work. If the bank avoids overtime, spending may change directly. The possibilities should be presented separately. The illustrative model values work at a uniform rate and needs real data before it can become a cash forecast.
+
+A controlled test can assign eligible inquiries comparably by type and period. If random assignment is unavailable, the comparison should describe differences in customers, hours and channels. An app change during the test may affect outcomes. Keeping a version record helps separate those stages. Cases with missing data should appear in the report alongside an explanation of their possible effect. A favourable average should be tested against plausible outcomes for unknown cases.
+
+The report mentions access to internal and Microsoft tools. Those figures show availability across populations with denominators different from Fargo interactions. An owner can measure active users per period and accepted tasks per user. Enabled access is a prerequisite for use, while some people may not need the tool in a given period. A licence renewal decision needs effective use and alternatives. It should also account for support and training.
+
+A budget can show the cost of maintaining an existing capability separately from expanding it to another group. Expansion may require additional testing, training and support. If infrastructure has spare capacity, part of the initial spending may be small. Once a technical limit is reached, the next tranche can cost more. Scenario accounts help identify which volume and quality justify the next investment. The owner should revisit assumptions at that point.
+
+Inquiry comparison can include a sample of users who do not complete the digital journey. Restricting measurement to finished sessions makes difficult cases disappear from the result. Authorised follow-up can identify whether resolution occurred later through another channel. Where information is insufficient, the number of unknown cases should be shown and their effect calculated under different assumptions. A decision sensitive to those assumptions needs more evidence.
+
+For engineering, an accepted change can be defined as a reviewed modification meeting agreed criteria and integrated into the codebase. A release may contain several changes, so their relationship should be retained. Splitting work into smaller changes can raise the number of acceptances without delivering more value. The test should also observe service outcomes and the work required to maintain them. This guards against interpreting an administrative counting change as productivity.
+
+The owner can close the test with a sensitivity account. First, volume and cost per contact are held fixed to identify the effect of repeat contacts. Then channel costs and the share of inquiries requiring staff can vary. The comparison needs the same definition of correct resolution. If the balance changes sign under plausible assumptions, further observation is useful before committing additional spending. The decision record can state which assumption drives the uncertainty.
+
+An incident review can link a failure to the change that introduced it where evidence permits. Some failures have several causes and others lack a confirmed link. The team should retain those categories to avoid automatic attribution. Comparing assisted and manual changes requires the same investigation method and observation period. This identifies recovery work accompanying deliveries. The result can then be checked alongside time to acceptance and the number of accepted changes.
+
+## Governance and signals through 2028
+
+Expansion through 2028 can be evaluated by inquiry type and engineering team. For Fargo the relevant outcomes are correct resolution, escalation and repeat contact. For engineering they are time to acceptance and subsequent defects per change. Sustained improvement requires comparable series and identifiable versions. If the definition of interaction or accepted change changes, the owner should mark the break in the series.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/resultado.html", anim_shell="on") }}
+
+An alternative for frequent inquiries is better navigation to information already available. In engineering it may be better libraries, tests or documentation. Comparing those routes identifies where assistance adds value. A clearer interface can reduce inquiries without adding a model. Economic analysis should include the cost of maintaining each alternative and the population of tasks where it is useful.
+
+The service owner can schedule sample reviews and a mechanism to withdraw failing capabilities. In engineering, repository owners retain review and testing. Suggestions require the same acceptance criteria as other changes. Recording exceptions helps identify recurring errors and decide whether tools, documentation or training should change.
+
+Released capacity can be used for more complex inquiries. Valuing that effect needs handling time, quality and unmet demand. If agents receive a harder mix, their average time may rise while overall service improves. Comparing only minutes per call would miss the mix change. The denominator should cover initial needs and follow outcomes across channels.
+
+Financial review can distinguish transition, operation and retirement costs. Initial investment can include integration and training. Recurring costs include support and controls. As volume expands, some costs change in steps. Evaluation should use the horizon over which the capability is expected to remain. A monthly estimate tests steady operation and needs an additional account for recovering initial investment.
+
+The numerical test assumes each subsequent contact costs the same. An expansion can separate contacts by channel and difficulty, with measured costs. Contacts arising from a new transaction should be classified separately. If follow-up cannot link some sessions, that share needs to be shown. An apparent reduction may depend on incomplete linkage. The decision should check whether the result changes under prudent assumptions for unknown cases.
+
+Published indicators identify substantial activity and a reported improvement in certain teams. Accounts establish the bank’s scale. Demonstrating return requires correct outcomes, staff time and full costs per comparable unit. If a test finds more subsequent work, the initial saving can disappear. The next decision depends on observations for each workflow and agreed quality limits.
+
+## Sources and scope
+
+[Wells Fargo, 2025 annual report](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf)
+
+[Wells Fargo, Fargo announcement, 2022](https://newsroom.wf.com/English/news-releases/news-release-details/2022/Wells-Fargos-New-Virtual-Assistant-Fargo-to-Be-Powered-by-Google-Cloud-AI/)
+
+[Wells Fargo, Q3 2026 results](https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm)
+
+[Wells Fargo, 2026 proxy](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2026-proxy-statement.pdf)
+
+**Research cutoff** 21 December 2026. Scenes and simulations are hypothetical.
 
 [Explore all company analyses](../index.md)

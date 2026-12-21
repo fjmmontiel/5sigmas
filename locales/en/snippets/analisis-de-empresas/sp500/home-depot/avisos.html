@@ -1,0 +1,52 @@
+<div class="home-depot-avisos" data-demo="home-depot-avisos" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.home-depot-avisos) {
+ :scope { --paper:#fff3e8; --ink:#17263d; --navy:#a44812; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+ fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
+ legend { font-weight:700; margin-bottom:.55rem; }
+ label { position:relative; cursor:pointer; display:flex; }
+ input { position:absolute; opacity:0; width:1px; height:1px; }
+ label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
+ input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
+ input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
+ .case { display:none; flex-basis:100%; min-width:0; }
+ fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
+ .scale { display:flex; justify-content:space-between; font-size:.75rem; }
+ .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
+ .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
+ .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
+ .bar .redo { background:var(--rust); }
+ .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
+ @media(prefers-reduced-motion:no-preference) { .bar { animation:home-depot-avisos-reveal .38s ease-out both; } }
+
+}
+[data-md-color-scheme="slate"] .home-depot-avisos { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+@keyframes home-depot-avisos-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
+
+ @scope (.home-depot-avisos) {
+ .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
+ .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
+ }
+
+ @scope (.home-depot-avisos) {
+ .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2em; }
+ .ledger div { padding-top:.7em; border-top:3px solid var(--teal); min-width:0; }
+ .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
+ .unit { margin:.6em 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
+ .bar { margin:.2em 0 .4em; border-radius:4px; overflow:hidden; }
+ @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ }
+</style>
+<h3>Three reach and activity measures</h3>
+<p>Different products, dates and units.</p>
+<fieldset><legend>Indicator</legend><label><input type="radio" name="home-depot-avisos" value="0" checked><span>Sidekick</span></label>
+<label><input type="radio" name="home-depot-avisos" value="1"><span>Local Magic Apron</span></label>
+<label><input type="radio" name="home-depot-avisos" value="2"><span>Questions</span></label>
+<div class="case case0"><strong>Sidekick · Over 600</strong><p>Stores with the app at the January 2023 announcement.</p></div>
+<div class="case case1"><strong>Local Magic Apron · Over 2,000</strong><p>US stores with local features live in August 2026.</p></div>
+<div class="case case2"><strong>Questions · Millions monthly</strong><p>Questions to Magic Apron overall. They are not limited to local stores.</p></div>
+</fieldset>
+</div>

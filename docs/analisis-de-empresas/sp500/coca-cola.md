@@ -4,7 +4,7 @@ seo_title: The Coca-Cola Company · Cómo aplica la IA
 description: Sugerir qué productos pedir para un comercio · Preparar evidencia para el diseño de bebidas
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 video: coca-cola-video.mp4
@@ -29,29 +29,165 @@ video_chapters:
 
 # The Coca-Cola Company · Cómo aplica la IA
 
-**Corte de investigación:** 3 de diciembre de 2026.
+## Un pedido para una tienda
 
-**¿Qué procesos de Coca-Cola ya usan IA?** The Coca-Cola Company desarrolló un algoritmo que recomienda productos a comercios en colaboración con embotelladores. Su equipo de I+D también ha usado IA en pruebas con consumidores para interpretar señales que pueden ayudar a orientar el desarrollo. El primero es una prueba comercial del sistema de distribución y el segundo un flujo de investigación del emisor. [Coca-Cola CIO, pedidos sugeridos, p. 7](https://investors.coca-colacompany.com/_assets/_113922efea4553381957ab7c133a08d5/cocacolacompany/db/857/11068/file/Neeraj%2BTolmare%2BFireside%2BChat%2Bwith%2BEvercore%2BISI%2BTranscript%2B-%2BFinal.pdf#page=7) · [Coca-Cola CIO, I+D y embotelladores, p. 9](https://investors.coca-colacompany.com/_assets/_113922efea4553381957ab7c133a08d5/cocacolacompany/db/857/11068/file/Neeraj%2BTolmare%2BFireside%2BChat%2Bwith%2BEvercore%2BISI%2BTranscript%2B-%2BFinal.pdf#page=9)
+Un comerciante recibe una propuesta para completar su nevera. En otra mesa, un equipo de investigación revisa qué evidencia tiene para decidir entre dos ideas de producto. Las escenas son hipotéticas. En la primera, el valor depende de lo que acaba vendiéndose en la tienda. En la segunda, depende de si la información ayuda a tomar una mejor decisión.
 
+<figure>
+  <img src="/assets/images/coca-cola/coca-cola.jpg" width="810" height="1440" style="width:100%;max-width:540px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Torre de la sede de Coca-Cola en Atlanta">
+  <figcaption>Sede de The Coca-Cola Company en Atlanta, en enero de 2020.<br><small><a href="https://commons.wikimedia.org/wiki/File:Coca-Cola_World_Headquarters.jpg">JJonahJackalope · Wikimedia Commons</a> · 2020-01-12 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
+
+The Coca-Cola Company ha descrito un algoritmo propio de pedido sugerido y usos de IA en investigación con consumidores. Las cifras publicadas pertenecen a poblaciones distintas. Una describe ventas en establecimientos; otra cuenta grabaciones de vídeo. Para juzgar la inversión hay que identificar quién decide, quién paga y en qué cuenta se observa cada resultado. [CIO Evercore 2025](https://investors.coca-colacompany.com/_assets/_85bbdbf1067df9f1407c9aac1debe4ef/cocacolacompany/db/857/11068/file/Neeraj+Tolmare+Fireside+Chat+with+Evercore+ISI+Transcript+-+Final.pdf) · [Presentación 3T 2026](https://investors.coca-colacompany.com/_assets/_95db39ba8a4973a8d1cbabe47cd47ec4/cocacolacompany/db/861/11143/pdf/Q3%2726_IR_Overview_Presentation.pdf#page=17)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/escala.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/recorrido.html", anim_shell="on") }}
 
-## Qué tenía antes de la IA generativa
+## La red comercial
 
-El responsable de Tecnología describe una etapa previa de estandarización de ERP y herramientas de datos con los embotelladores, con avances distintos por socio. El acuerdo de nube con Microsoft de 2024 formalizó la colaboración tecnológica. En producto, la ciencia del gusto y el aroma ya formaban parte del trabajo de I+D. [Coca-Cola CIO, I+D y embotelladores, p. 9](https://investors.coca-colacompany.com/_assets/_113922efea4553381957ab7c133a08d5/cocacolacompany/db/857/11068/file/Neeraj%2BTolmare%2BFireside%2BChat%2Bwith%2BEvercore%2BISI%2BTranscript%2B-%2BFinal.pdf#page=9) · [Coca-Cola y Microsoft, acuerdo del 23 abr 2024](https://www.coca-colacompany.com/media-center/the-coca-cola-company-and-microsoft-announce-five-year-strategic-partnership-to-accelerate-cloud-and-generative-ai-initiatives) · [Coca-Cola, innovación y ciencia sensorial](https://www.coca-colacompany.com/media-center/the-coca-cola-company-is-always-innovating-and-exploring-the-future-of-best-in-class-brands-and-experiences)
+El sistema reúne a la compañía y a embotelladores con responsabilidades propias. La sugerencia de pedido puede influir en una decisión del comerciante y en la distribución del socio. El ingreso adicional de una tienda no se convierte íntegramente en ingreso del emisor. El efecto depende del producto, del contrato y de si la demanda se desplaza desde otro artículo.
 
-## Qué cambió en dos procesos
+El responsable de Tecnología recordó visitas comerciales en las que los representantes anotaban a mano las necesidades del establecimiento. El criterio local podía incorporar información que la compañía central no veía. Una herramienta nueva necesita preservar un modo de corregir las propuestas cuando la situación del comercio difiere de lo que sugieren los datos. [Resultados 1T 2024](https://investors.coca-colacompany.com/news-events/press-releases/detail/1107/coca-cola-reports-first-quarter-2024-results-and-provides-updated-guidance)
 
-**Proceso 1 · Sugerir qué productos pedir para un comercio.** El flujo de visita comercial que describe Coca-Cola se apoyaba en anotaciones y observaciones de representantes. El algoritmo desarrollado por la empresa cruza venta histórica, clima y localización para sugerir una referencia al comercio. El responsable de Tecnología destacó una prueba en tres países, con cuatro socios embotelladores y unos 1.000 puntos de venta, en la que las ventas mensuales de establecimientos crecieron en la parte alta de un dígito. Sin grupo de control ni periodo detallado, el aumento queda acotado a la prueba y a ventas de esos comercios. [Coca-Cola CIO, pedidos sugeridos, p. 7](https://investors.coca-colacompany.com/_assets/_113922efea4553381957ab7c133a08d5/cocacolacompany/db/857/11068/file/Neeraj%2BTolmare%2BFireside%2BChat%2Bwith%2BEvercore%2BISI%2BTranscript%2B-%2BFinal.pdf#page=7)
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/avisos.html", anim_shell="on") }}
 
-**Proceso 2 · Preparar evidencia para el diseño de bebidas.** Además de lo que las personas pueden explicar en una sesión moderada, I+D utilizó análisis asistido por IA de grabaciones faciales de grupos con consentimiento para estudiar reacciones a los productos. Coca-Cola informó de más de 26.000 grabaciones, una cifra de archivos, no de participantes únicos. No ofrece validación de la inferencia de reacciones, ahorro de tiempo ni lanzamientos específicamente atribuibles a ese método. [Coca-Cola CIO, I+D y embotelladores, p. 9](https://investors.coca-colacompany.com/_assets/_113922efea4553381957ab7c133a08d5/cocacolacompany/db/857/11068/file/Neeraj%2BTolmare%2BFireside%2BChat%2Bwith%2BEvercore%2BISI%2BTranscript%2B-%2BFinal.pdf#page=9) · [Coca-Cola, innovación y ciencia sensorial](https://www.coca-colacompany.com/media-center/the-coca-cola-company-is-always-innovating-and-exploring-the-future-of-best-in-class-brands-and-experiences)
+En 2024 Coca-Cola comunicó que las capacidades de pedido sugerido habían beneficiado a más de tres millones de puntos de venta en Latinoamérica. También describió recomendaciones de IA en Coke Buddy en India. Esa cobertura no equivale al número de comercios que participaron en la prueba de 2025 ni informa por sí sola del resultado medio.
 
-## Quién captura valor y qué se puede medir
+La relación entre la compañía y sus socios determina dónde se pueden recuperar los costes. Una aplicación compartida puede resultar rentable para el conjunto y tener un saldo negativo para el socio que financia la última entrega. El contrato de reparto necesita considerar esas diferencias. Una propuesta puede especificar cómo se distribuyen los costes de integración y cómo se verifican los beneficios en cada participante.
 
-En el trimestre cerrado el 2 de octubre de 2026, Coca-Cola registró 13.380 millones de USD de ingresos operativos netos y un margen operativo del 33,4 %. La prueba comercial mide el negocio de establecimientos participantes. El efecto para la empresa y sus socios dependería también de pedidos, margen y disponibilidad, y no está desglosado. En I+D, las cuentas publicadas tampoco aíslan el coste o rendimiento del método. [Coca-Cola, 8-K y resultados del 3T 2026](https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-067403/a2026q3earningsreleaseex-9.htm) · [Coca-Cola CIO, pedidos sugeridos, p. 7](https://investors.coca-colacompany.com/_assets/_113922efea4553381957ab7c133a08d5/cocacolacompany/db/857/11068/file/Neeraj%2BTolmare%2BFireside%2BChat%2Bwith%2BEvercore%2BISI%2BTranscript%2B-%2BFinal.pdf#page=7) · [Coca-Cola CIO, I+D y embotelladores, p. 9](https://investors.coca-colacompany.com/_assets/_113922efea4553381957ab7c133a08d5/cocacolacompany/db/857/11068/file/Neeraj%2BTolmare%2BFireside%2BChat%2Bwith%2BEvercore%2BISI%2BTranscript%2B-%2BFinal.pdf#page=9)
+Los establecimientos de la red presentan capacidades distintas. Una tienda con registros digitales puede aportar datos frecuentes sobre ventas e inventario. Otra puede comunicar información durante la visita comercial. La ausencia de datos en esta segunda tienda condiciona la precisión de una sugerencia. La decisión de ampliar debe incluir el coste de incorporar comercios menos digitalizados y el apoyo que necesitan.
 
-## Qué puede cambiar hasta 2028
+## La sugerencia de pedido
 
-Hasta 2028 se podría contrastar el pedido sugerido con una regla estacional y el criterio del representante, comparando falta de existencias, margen e ingresos netos por tienda y semana. Para I+D, una referencia son los paneles sensoriales dirigidos por especialistas sin análisis automatizado de vídeo. Una prueba ciega con los mismos productos podría verificar si el método aporta información adicional que prediga preferencia observada o repetición de compra. [Coca-Cola CIO, pedidos sugeridos, p. 7](https://investors.coca-colacompany.com/_assets/_113922efea4553381957ab7c133a08d5/cocacolacompany/db/857/11068/file/Neeraj%2BTolmare%2BFireside%2BChat%2Bwith%2BEvercore%2BISI%2BTranscript%2B-%2BFinal.pdf#page=7) · [Coca-Cola CIO, I+D y embotelladores, p. 9](https://investors.coca-colacompany.com/_assets/_113922efea4553381957ab7c133a08d5/cocacolacompany/db/857/11068/file/Neeraj%2BTolmare%2BFireside%2BChat%2Bwith%2BEvercore%2BISI%2BTranscript%2B-%2BFinal.pdf#page=9) · [Coca-Cola, innovación y ciencia sensorial](https://www.coca-colacompany.com/media-center/the-coca-cola-company-is-always-innovating-and-exploring-the-future-of-best-in-class-brands-and-experiences)
+El algoritmo combina ventas históricas con información meteorológica y de localización para proponer el siguiente producto adecuado para un establecimiento. En el ejemplo del directivo, el comerciante recibe un mensaje con la sugerencia. La decisión final y la disponibilidad física condicionan que la propuesta se convierta en una venta.
+
+En mayo de 2025 el directivo describió una prueba en tres países, con cuatro embotelladores y unos mil establecimientos. Señaló que las ventas mensuales de los puntos de venta crecieron en la parte alta de un dígito. La transcripción carece de una descripción del grupo de control y del periodo completo de observación. [CIO Evercore 2025](https://investors.coca-colacompany.com/_assets/_85bbdbf1067df9f1407c9aac1debe4ef/cocacolacompany/db/857/11068/file/Neeraj+Tolmare+Fireside+Chat+with+Evercore+ISI+Transcript+-+Final.pdf) · [Presentación 3T 2026](https://investors.coca-colacompany.com/_assets/_95db39ba8a4973a8d1cbabe47cd47ec4/cocacolacompany/db/861/11143/pdf/Q3%2726_IR_Overview_Presentation.pdf#page=17)
+
+En la presentación de inversores del tercer trimestre de 2026, Coca-Cola situó el aumento de ventas con Suggested Order entre el 4 y el 6 %. La nota identifica establecimientos de clientes directos y estimaciones internas a 2025. El dato tiene otro perímetro que la prueba anterior. La presentación no detalla asignación, distribución ni costes.
+
+El mensaje descrito por el directivo identifica un producto que podría venderse después. Para convertirlo en un pedido útil hacen falta cantidades y una fecha compatibles con la capacidad del comercio. Una propuesta puede ser pertinente y llegar cuando la tienda ya dispone de suficiente producto. Registrar el momento de envío y la aceptación permite estudiar esa diferencia.
+
+La previsión depende de condiciones que cambian entre zonas y estaciones. La información meteorológica puede aportar señal adicional en unos comercios y poca en otros. Una regla estacional ofrece una referencia económica sencilla. El equipo puede comprobar si el modelo mejora las decisiones cuando cambian las condiciones y cuánto trabajo exige mantener los datos al día.
+
+La prueba comunicada de mil establecimientos permite situar una experiencia concreta. Su evolución de ventas puede recoger efectos de precio, promociones y cambios de disponibilidad. Sin información sobre un grupo comparable resulta difícil separar esas contribuciones. La estimación posterior del 4 al 6 % se refiere a clientes directos y tampoco publica el método completo de comparación.
+
+El indicador de ventas puede calcularse en valor o en unidades. Cada medida responde de forma diferente cuando cambia el precio o la mezcla de envases. Para una decisión sobre margen conviene conservar ambas y definir el periodo. La cuenta de los socios requiere además costes variables y posibles devoluciones, que pueden aparecer semanas después del pedido.
+
+El periodo de prueba de 2025 y la estimación interna referida a 2025 en la presentación posterior requieren una lectura separada. Una cifra de crecimiento mensual puede partir de una base diferente de otra medida de aumento. Sin detalles metodológicos no hay una serie homogénea que permita inferir aceleración o deterioro. El lector puede conservar ambas referencias con sus poblaciones y fechas.
+
+La aceptación de una propuesta puede medirse como proporción de mensajes enviados o de comercios que los reciben. Un comercio con muchos mensajes pesa más en la primera medida. Para estudiar adopción, conviene presentar ambos denominadores y distinguir aceptación parcial de pedido completo. El resultado comercial necesita además verificar entrega y venta posterior.
+
+## Del comercio al embotellador
+
+Una venta adicional en la tienda puede proceder de mayor disponibilidad o de un cambio de mezcla. También puede sustituir una compra que habría ocurrido la semana siguiente. Para saber si hay crecimiento sostenido, un equipo puede observar pedidos, entregas y ventas durante varias semanas y conservar el inventario al inicio y al cierre.
+
+El embotellador incurre en costes de servicio y puede tener restricciones de distribución. El comerciante soporta el coste de ocupar espacio con producto que tarda en venderse. La compañía propietaria de las marcas obtiene un resultado que depende de su relación económica con el socio. Una evaluación del sistema necesita mantener visibles esas tres cuentas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/coste.html", anim_shell="on") }}
+
+Una recomendación que mejora el margen de un comercio puede resultar cara de servir si obliga a una entrega adicional pequeña. Por eso el coste por caja y la frecuencia de entrega pertenecen a la evaluación. Una prueba puede comparar establecimientos de tamaño similar y registrar los cambios de ruta como una condición del resultado.
+
+Un incremento del pedido al embotellador puede anticipar ventas futuras o elevar existencias sin aumentar el consumo. Para distinguir ambos casos, el análisis puede seguir inventario inicial, entregas, ventas y saldo final. Si faltan datos de venta al consumidor, la estimación necesita reconocer esa limitación y utilizar un horizonte que permita observar la rotación.
+
+Los costes de distribución pueden cambiar de forma irregular. Una entrega adicional puede aprovechar una ruta existente o exigir una visita nueva. El coste marginal de esos escenarios difiere. El presupuesto puede mostrar ambos y utilizar el volumen observado de entregas para decidir cuál representa mejor el funcionamiento habitual de cada zona.
+
+## Una cuenta para el pedido
+
+Supongamos cien tiendas durante un mes. Cada una genera cuarenta dólares de margen adicional antes de distribución frente a una referencia comparable. Son 4.000 dólares. El servicio de recomendaciones cuesta 2.000 y las entregas adicionales 1.000. Quedan 1.000 dólares antes de otros costes. Es una simulación independiente de las cifras de Coca-Cola.
+
+Si las devoluciones o el inventario invendido añaden diez dólares por tienda, el saldo llega a cero. Con quince dólares por tienda, cae a menos 500. La cuenta supone que todos los importes corresponden al mismo mes. Un pedido anticipado puede desplazar la pérdida a un periodo posterior y dar una impresión favorable demasiado pronto.
+
+El margen del ejemplo debe definirse desde la perspectiva elegida. Para la tienda se descuentan compras y costes variables. Para el embotellador se consideran ingresos y costes propios de servirla. Sumar ambos resultados exige eliminar transferencias entre las partes. La decisión de financiar una ampliación necesita identificar qué participante paga el servicio y cuál recibe el beneficio.
+
+La simulación trata los cuarenta dólares por tienda como margen antes de distribución. El responsable debe comprobar que esa cifra descuenta las compras y otros costes variables de la parte evaluada. Si el margen incluye ya el coste de una entrega, restarlo otra vez reduciría artificialmente el saldo. La definición de cada partida necesita acompañar la cuenta.
+
+Los diez dólares por tienda del umbral pueden representar una combinación de devoluciones y producto que pierde valor. Su efecto dependerá de quién asume la pérdida según el acuerdo comercial. Si el riesgo recae sobre el comerciante y el servicio lo financia el embotellador, una cuenta agregada positiva puede requerir un acuerdo distinto para sostener la adopción.
+
+En el escenario, la cifra de cuarenta dólares por comercio puede variar con su tamaño. Una media positiva puede ocultar pérdidas en tiendas de bajo volumen. El propietario puede presentar una distribución por tipo de establecimiento y estimar el coste mínimo de servicio. Una extensión dirigida a determinados comercios puede conservar valor cuando una ampliación universal no alcanza el umbral.
+
+Un presupuesto de expansión puede incorporar la frecuencia de recomendaciones y el coste por mensaje. Si la aceptación cae al aumentar la frecuencia, el coste por pedido aceptado puede crecer. El equipo puede probar un calendario más limitado y comparar el margen por comercio elegible. El resultado depende del uso real y de las condiciones de entrega de cada zona.
+
+## La investigación con consumidores
+
+El directivo describió en 2025 más de 26.000 grabaciones faciales obtenidas en grupos con consentimiento. Presentó el análisis asistido por IA como una vía para explorar reacciones que algunas personas pueden tener dificultad para expresar. La cifra cuenta grabaciones. La publicación no establece cuántas personas únicas participaron ni valida la inferencia frente a una medida independiente.
+
+Una reacción observada durante una prueba puede tener varias explicaciones. La respuesta verbal, las preferencias expresadas después y la conducta de compra aportan información diferente. Un equipo puede contrastar la utilidad de la señal frente a un panel dirigido por especialistas. La decisión de producto requiere reconocer la incertidumbre de cada fuente. [CIO Evercore 2025](https://investors.coca-colacompany.com/_assets/_85bbdbf1067df9f1407c9aac1debe4ef/cocacolacompany/db/857/11068/file/Neeraj+Tolmare+Fireside+Chat+with+Evercore+ISI+Transcript+-+Final.pdf)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/resultado.html", anim_shell="on") }}
+
+El directivo mencionó también un mapa sensorial de unos 1.200 productos a fecha de 2023. Es una cifra de productos mapeados, distinta de las grabaciones. La empresa describió esta área como una exploración temprana del potencial de IA. La información pública no identifica un lanzamiento ni un ahorro atribuible exclusivamente al análisis de vídeo.
+
+La investigación de consumidores puede orientar decisiones sobre qué propuestas seguir estudiando. Una señal adicional tiene valor cuando mejora la decisión o permite alcanzarla con menor coste. Para comprobarlo, el equipo necesita registrar qué información conocía antes de recibir el análisis y qué cambió después. Una decisión idéntica puede ahorrar tiempo, aunque ese ahorro requiere medición independiente.
+
+El número de grabaciones comunicado por el directivo muestra volumen de material. Una misma persona puede aparecer en varias grabaciones. Para interpretar la cobertura hacen falta el número de participantes, las condiciones de selección y los productos evaluados. La representatividad de los grupos importa cuando se pretende trasladar un resultado a consumidores de otros mercados.
+
+Una valoración de la señal puede compararla con preferencias expresadas de manera independiente. El equipo puede reservar grupos que no participaron en el desarrollo del método. Si el resultado cambia mucho entre grupos, la decisión debe conservar esa incertidumbre. La utilidad para generar preguntas nuevas puede diferir de la fiabilidad necesaria para descartar una propuesta de producto.
+
+La validez de una medida requiere una comparación independiente con aquello que pretende representar. La interpretación de expresiones puede variar entre contextos y grupos. Una evaluación empresarial puede pedir resultados desglosados y documentar las ocasiones en que la señal contradice la respuesta declarada. La discrepancia puede motivar una revisión humana antes de tomar una decisión de alto coste.
+
+## Una cuenta de investigación
+
+Imaginemos doce decisiones de investigación al año. La nueva herramienta evita cinco horas de preparación por decisión, a cincuenta dólares por hora. La capacidad recuperada vale 3.000 dólares. Si el servicio y la revisión adicional cuestan 2.400, quedan 600 antes de evaluar la calidad. Es una hipótesis presupuestaria, sin relación con las cuentas de la empresa.
+
+Dos horas adicionales de revisión en cada una de seis decisiones cuestan 600 dólares. El saldo se agota. Si esas revisiones evitan una decisión de producto equivocada, su valor puede ser mayor, aunque haría falta evidencia independiente. El presupuesto puede mostrar ambas posibilidades y mantener separado el coste observado del beneficio aún incierto.
+
+Los seiscientos de dólares restantes en el escenario representan capacidad valorada a una tarifa. Para convertirlos en ahorro de caja sería necesario reducir pagos evitables. Si la capacidad permite estudiar más propuestas, su valor depende del resultado de ese trabajo. El equipo puede seguir ambos indicadores sin sumarlos como beneficios independientes.
+
+## Las cuentas de Coca-Cola
+
+En el trimestre cerrado el 2 de octubre de 2026, la empresa registró 13.380 millones de dólares de ingresos operativos netos y un margen operativo del 33,4 %. Los resultados incluyen efectos de volumen, precio, mezcla y otros factores. El comunicado no atribuye una parte del margen a Suggested Order ni al análisis de consumidores.
+
+En 2024 Coca-Cola y Microsoft anunciaron una alianza de cinco años con un compromiso de 1.100 millones de dólares para nube y capacidades de IA generativa. Ese compromiso cubre una plataforma amplia. El coste incremental de un caso concreto requiere identificar servicios, integración y soporte propios del proyecto. [Resultados 3T 2026](https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-067403/a2026q3earningsreleaseex-9.htm) · [Acuerdo Microsoft](https://www.coca-colacompany.com/media-center/the-coca-cola-company-and-microsoft-announce-five-year-strategic-partnership-to-accelerate-cloud-and-generative-ai-initiatives)
+
+El compromiso tecnológico anunciado en 2024 se extiende durante cinco años. La cifra incluye nube y capacidades de IA generativa. No identifica pagos anuales ni el coste de Suggested Order. Dividir el compromiso entre años produciría una media aritmética que puede diferir del calendario de desembolsos. Para una decisión sobre un caso, el equipo necesita sus costes incrementales y las dependencias comunes.
+
+La compañía presenta ingresos y margen operativo consolidados. El volumen de cajas y la mezcla de precios pueden influir en esas medidas. Una mejora en establecimientos participantes representa una población mucho más estrecha. Para conectarla con ingresos de la compañía hacen falta cantidades adicionales, condiciones comerciales y una estimación del desplazamiento de otras ventas.
+
+En el comunicado del trimestre, la empresa atribuye el crecimiento de ingresos a componentes como volumen y precio y mezcla. Un cambio en estos componentes puede coincidir con una expansión del pedido sugerido. La cuenta consolidada no identifica cuánto habría vendido la compañía sin la herramienta. El presupuesto de proyecto necesita conservar una referencia propia.
+
+## Responsabilidad y control
+
+El equipo comercial necesita saber qué versión de la recomendación recibió cada socio y cuándo. Un rechazo puede responder a espacio limitado, falta de liquidez o inventario existente. Registrar el motivo ayuda a distinguir una propuesta poco útil de una decisión razonable del comerciante. La revisión debe respetar los acuerdos de uso de datos entre participantes.
+
+En investigación, el consentimiento tiene un alcance que debe poder comprobarse. El propietario del estudio necesita definir acceso, conservación y uso permitido de las grabaciones. Una cifra agregada de archivos ofrece poca información sobre esos controles. La evaluación empresarial puede incluir costes de revisión y eliminación sin suponer que la señal de IA tiene validez demostrada.
+
+Los socios comerciales pueden disponer de información de distinta calidad y con permisos diferentes. La evaluación necesita identificar qué datos se comparten y durante cuánto tiempo se conservan. Un comerciante puede rechazar una propuesta por motivos que el sistema no observa. El registro de esos motivos ayuda a detectar fallos y evita interpretar toda negativa como una oportunidad perdida.
+
+El responsable de investigación puede definir quién revisa los resultados y cómo se resuelven discrepancias con las respuestas declaradas. La descripción pública de las grabaciones señala consentimiento. Las políticas concretas de conservación y validación requieren documentación adicional. Una propuesta de ampliación debe incluir el coste de gestionar esas obligaciones y revisar la utilidad de la señal.
+
+Una recomendación comercial puede afectar a productos con rotaciones distintas. Una decisión de desplazar el surtido necesita considerar el espacio disponible y el margen de la alternativa retirada. Registrar solo el producto añadido omite ese coste de oportunidad. La comparación puede observar la cesta completa del comercio durante un periodo suficiente.
+
+Una decisión sobre investigación puede involucrar datos de participantes cuyo consentimiento cubre usos concretos. El presupuesto debe prever la revisión del alcance permitido cuando cambia la finalidad del análisis. La documentación de acceso y conservación ayuda a mantener la responsabilidad clara entre el equipo de investigación y los proveedores. Los controles tienen costes que continúan después del ensayo inicial.
+
+## Una prueba que pueda fallar
+
+Para el pedido sugerido, grupos comparables de tiendas pueden recibir recomendaciones o seguir una regla estacional y el criterio del representante. La asignación debe hacerse antes de observar la aceptación. El resultado principal puede ser margen incremental por tienda y semana, incluyendo establecimientos que no aceptan la propuesta y costes de entrega.
+
+Para investigación, una comparación ciega puede estudiar si añadir la señal mejora la predicción de preferencias posteriores frente a una revisión convencional. El equipo debe fijar antes la medida de calidad y registrar el coste por decisión. Si la mejora desaparece en una muestra nueva, la hipótesis de utilidad adicional queda debilitada.
+
+La asignación por grupos de tiendas puede reducir la contaminación cuando un representante atiende varios comercios. El análisis debe registrar promociones, cambios de precio y entregas extraordinarias. Si la recomendación llega también a tiendas de referencia, el contraste puede diluirse. Conservar la asignación original permite medir el resultado de ofrecer la herramienta a toda la población prevista.
+
+El umbral de éxito comercial puede fijarse en margen neto por tienda y semana después de costes de servicio. Una segunda medida puede registrar disponibilidad y devoluciones. El ensayo debe durar lo suficiente para observar si el pedido inicial genera ventas sostenidas. Cuando los datos de venta final no existen, la interpretación queda limitada a pedidos y rotación estimada.
+
+Para la investigación, revisores que desconozcan el origen de cada resultado pueden comparar decisiones con y sin la señal adicional. El criterio puede ser la concordancia con preferencias posteriores observadas en una muestra independiente. Si el coste por decisión sube sin una mejora verificable de calidad, el argumento económico para ampliar se debilita.
+
+Un ensayo pequeño puede estimar el tiempo de revisión y la frecuencia de excepciones. El propietario puede fijar un límite de gasto y una fecha para decidir si reúne suficientes observaciones. Una ampliación posterior debe incorporar mercados y tipos de tienda diferentes. Los resultados iniciales sirven para delimitar esa siguiente prueba.
+
+La revisión posterior puede separar tiendas con disponibilidad de datos alta y baja. Si la recomendación solo mejora resultados en el primer grupo, el presupuesto para el segundo debe contemplar el coste de mejorar registros. La evaluación puede mantener la decisión limitada hasta comprobar si esa inversión adicional resulta viable.
+
+El comité puede fijar una fecha de cierre que permita observar devoluciones y rotación. Un resultado temprano puede orientar el seguimiento, con incertidumbre explícita. Si los datos finales muestran que el margen adicional desaparece después de costes, el criterio pactado debe permitir detener o rediseñar el proyecto.
+
+## La decisión siguiente
+
+Las cifras de una prueba de ventas, una estimación interna de aumento y un recuento de grabaciones responden a preguntas diferentes. El comité puede pedir una cuenta independiente para cada uso y una fecha para revisar sus supuestos. La expansión comercial necesita demostrar margen después de costes. La investigación necesita demostrar información adicional que cambie decisiones de forma fiable.
+
+La propuesta puede limitarse a mercados con datos suficientes mientras se estudian otros. Una revisión posterior debe conservar el coste total y el de continuar desde ese momento. Así se puede decidir si ampliar, ajustar o detener cada proyecto sin atribuir a una herramienta toda la evolución de las ventas del sistema.
+
+La tienda del comienzo necesita una propuesta compatible con su demanda y su capacidad. El equipo de investigación necesita saber si la información adicional cambia una decisión de manera fiable. Ambas tareas pueden apoyarse en IA con costes y resultados distintos. La dirección puede conservar dos presupuestos y dos criterios de continuidad.
+
+Una decisión condicionada puede autorizar una ampliación en mercados con registros suficientes y mantener una vía manual en otros. La revisión debe incorporar el coste de esa coexistencia. Al observar resultados posteriores, el comité puede comprobar qué parte del valor se mantiene y qué ajustes requieren los nuevos participantes.
+
+La revisión del proyecto puede conservar una fecha en que se volverán a contrastar las hipótesis de coste. Los acuerdos con socios pueden cambiar y alterar quién obtiene el margen. Una decisión periódica permite ajustar el alcance sin perder el registro de los motivos originales de la inversión.
 
 [Ver todos los análisis](../index.md)

@@ -4,7 +4,7 @@ seo_title: Linde · Cómo aplica la IA
 description: Programar la producción de una unidad de separación de aire · Anticipar cuándo reponer depósitos de clientes
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 video: linde-video.mp4
@@ -27,31 +27,147 @@ video_chapters:
   end: 54
 ---
 
-# Linde · Cómo aplica la IA
+# Linde · Un coste energético depende del momento
 
-**Corte de investigación:** 3 de diciembre de 2026.
+## Un coste energético depende del momento
 
-**¿Qué decisiones operativas cambia la IA en Linde?** PowerOptimizer ajusta la producción de gases a las condiciones de la planta, la demanda y el coste eléctrico. En distribución, los modelos anticipan cuándo reponer depósitos de clientes a partir de telemetría y consumo. Son dos decisiones propias que afectan a producción y logística respectivamente. [Linde, PowerOptimizer y piloto de Roethenbach](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai) · [Linde, ForeSight y planificación logística](https://www.linde-gas.com/en/whats-happening/how-linde-uses-ai-powered-forecasting-to-improve-planning-and-operations) · [Linde, transcripción 1T 2025, p. 12](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/quarterly-earnings/investor-call-transcript-1q25.pdf#page=12)
+Un responsable compara dos planes de producción para un periodo. Ambos deben satisfacer la demanda y las restricciones operativas acordadas. La diferencia económica depende del precio efectivo de la energía y del coste de cambiar el plan. Esta escena hipotética permite preguntar cuánto valor aporta una previsión antes de atribuirle un ahorro. La decisión incluye continuidad del suministro y revisión de excepciones.
 
+<figure>
+  <img src="/assets/images/linde/linde.jpg" width="1280" height="850" style="width:100%;max-width:1050px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Depósitos de gas de Linde en Schiedam">
+  <figcaption>Depósitos de Linde Gas en Schiedam, Países Bajos, en 2012.<br><small><a href="https://commons.wikimedia.org/wiki/File:%27Linde_Gas%27_Havenstraat_Schiedam_%287741199240%29.jpg">FaceMePLS from The Hague, The Netherlands · Wikimedia Commons</a> · 2012-07-25 · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
+
+Linde describe PowerOptimizer para planificación energética y ForeSight para previsión de demanda en distintos procesos. La empresa vincula la primera herramienta con programación horaria y la segunda con decisiones como reposición y logística. Sus unidades económicas difieren. La primera puede evaluarse por coste energético a producción comparable. La segunda necesita observar entregas, kilómetros y urgencias por depósito y periodo.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/linde/recorrido.html", anim_shell="on") }}
 
-## Qué tenía antes de la IA generativa
+## PowerOptimizer y la flexibilidad de producción
 
-Linde ya operaba plantas a distancia y recogía señales de miles de sensores antes de estos sistemas. Su equipo Global AI and Digital desarrolla modelos que conectan datos de equipos y demanda con decisiones operativas. La telemetría aporta el dato físico. Los modelos lo utilizan para anticipar cambios. [Linde Engineering, centros remotos y sensores, 2019](https://assets.linde.com/-/media/global/engineering/engineering/home/products-and-services/process-plants/natural-gas-processing-plants_2019.pdf#page=21) · [Linde, PowerOptimizer y piloto de Roethenbach](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai) · [Linde, ForeSight y planificación logística](https://www.linde-gas.com/en/whats-happening/how-linde-uses-ai-powered-forecasting-to-improve-planning-and-operations)
+Linde explica que la energía puede representar hasta el 80–90 % de los costes de producción de ciertas unidades de separación de aire. El porcentaje se refiere a esas unidades y al alcance descrito, con variación según condiciones. La empresa describe un algoritmo que considera previsiones de precios, temperatura, demanda y restricciones de planta. El objetivo es elaborar planes horarios compatibles con objetivos de producción. [PowerOptimizer](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai)
 
-## Qué cambió en dos procesos
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/avisos.html", anim_shell="on") }}
 
-**Proceso 1 · Programar la producción de una unidad de separación de aire.** Frente a mantener ajustes constantes o modificarlos manualmente, PowerOptimizer calcula un plan horario sujeto a demanda y restricciones. En instalaciones adecuadas, transmite cantidades al control de planta en tiempo casi real. Linde identifica un piloto en Roethenbach y extensión a otras plantas de Alemania, Suiza y Reino Unido. La flexibilidad depende del almacenamiento intermedio. No publica kWh por unidad ni ahorro comparable de costes. [Linde, PowerOptimizer y piloto de Roethenbach](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai) · [Linde, transcripción 1T 2025, p. 12](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/quarterly-earnings/investor-call-transcript-1q25.pdf#page=12)
+La publicación identifica un piloto en Roethenbach, Alemania, y extensión a otras plantas de Alemania, Suiza y Reino Unido. También menciona ampliación en otras regiones en curso al publicarse. Ese alcance no establece cuánta producción total utiliza el sistema. La flexibilidad depende de condiciones de cada instalación y del suministro comprometido. El caso no publica consumo por unidad ni ahorro comparable para todas las plantas. [Caso de Linde](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai)
 
-**Proceso 2 · Anticipar cuándo reponer depósitos de clientes.** La programación pasa a apoyarse en telemetría del nivel y pautas de consumo para prever qué depósito necesita reposición. El equipo de distribución utiliza esas previsiones para programar entregas, y la plataforma ForeSight también apoya inventario y logística. Linde no publica número de depósitos cubiertos, kilómetros por entrega ni frecuencia de roturas evitadas. [Linde, ForeSight y planificación logística](https://www.linde-gas.com/en/whats-happening/how-linde-uses-ai-powered-forecasting-to-improve-planning-and-operations) · [Linde, transcripción 1T 2025, p. 12](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/quarterly-earnings/investor-call-transcript-1q25.pdf#page=12)
+El texto distingue instalaciones con almacenamiento a granel de aquellas que suministran directamente por tubería a clientes. La posibilidad de desplazar producción depende de esa configuración y del consumo. Para valorar el sistema hace falta comparar planes que cumplan las mismas obligaciones. Un precio medio menor puede proceder del mercado o de contratos distintos. La comparación debe identificar el precio efectivamente evitable y los costes de operación adicionales.
 
-## Quién captura valor y qué se puede medir
+## ForeSight y la reposición
 
-Linde registró 9.404 millones de USD de ventas y 2.150 millones de beneficio operativo en el tercer trimestre de 2026. El valor potencial corresponde al coste energético por unidad y al coste de entrega manteniendo disponibilidad. Las cifras consolidadas no identifican un ahorro monetario de estos procesos. [Linde, 10-Q 3T 2026](https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm) · [Linde, PowerOptimizer y piloto de Roethenbach](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai) · [Linde, transcripción 1T 2025, p. 12](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/quarterly-earnings/investor-call-transcript-1q25.pdf#page=12)
+Linde describe ForeSight como plataforma de previsión apoyada por IA. Su Global Forecasting Model procesa series temporales para aplicaciones de distintos horizontes. La empresa menciona inventario, logística y planificación de producción. En la llamada de Q1 2025, la dirección describió telemetría de niveles de depósitos y modelos que anticipan programación de reparto según consumo. La llamada no identifica ese ejemplo por el nombre ForeSight. [ForeSight](https://www.linde-gas.com/en/whats-happening/how-linde-uses-ai-powered-forecasting-to-improve-planning-and-operations) · [Llamada Q1 2025](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/quarterly-earnings/investor-call-transcript-1q25.pdf#page=12)
 
-## Qué puede cambiar hasta 2028
+Una previsión de consumo ayuda a identificar cuándo puede necesitar reposición un depósito. La programación de entregas incorpora restricciones de disponibilidad y servicio. Un error puede producir una visita anticipada o una urgencia posterior. Para evaluar el resultado hay que contar ambos efectos por depósito y semana. La fuente de ForeSight describe aplicaciones, con cobertura de depósitos y resultados unitarios sin publicar.
 
-Hasta 2028 se podría evaluar PowerOptimizer frente a horarios determinados por reglas, comparando coste eléctrico y energía por unidad con demanda, almacenamiento y fiabilidad equivalentes. En distribución, un calendario por ruta y umbral de depósito serviría de referencia. Kilómetros, entregas urgentes y falta de producto por depósito y semana permitirían medir el efecto incremental de anticipar consumo. [Linde, PowerOptimizer y piloto de Roethenbach](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai) · [Linde, ForeSight y planificación logística](https://www.linde-gas.com/en/whats-happening/how-linde-uses-ai-powered-forecasting-to-improve-planning-and-operations) · [Linde, transcripción 1T 2025, p. 12](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/quarterly-earnings/investor-call-transcript-1q25.pdf#page=12)
+Una prueba puede comparar previsiones emitidas antes de cada decisión con consumo observado después. Es importante conservar el horizonte y el momento de emisión. La precisión media puede mejorar mientras aumenta el error en clientes de demanda irregular. El propietario puede mostrar resultados por tipo de cliente y separar depósitos sin datos suficientes. La decisión final necesita considerar kilómetros y servicio junto con el error de previsión.
+
+## Qué muestran las cuentas
+
+Linde registró ventas de 33.986 millones de dólares en 2025 frente a 33.005 millones en 2024. El proxy redondea 2025 a 34.000 millones. La cuenta incluye gases industriales e ingeniería. La variación de ventas refleja precios, volúmenes y otros efectos. No permite aislar el ahorro energético de PowerOptimizer ni el retorno de ForeSight. [Proxy 2026](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/full-year-financial-reports/2026-proxy-statement.pdf#page=8) · [Resultados Q3](https://assets.linde.com/-/media/global/corporate/corporate/documents/press-releases/2026/linde-3q26-earnings-release-tables.pdf)
+
+En Q3 2026 las ventas fueron 9.404 millones de dólares frente a 8.615 millones un año antes. El crecimiento publicado fue del 9 %, incluido un efecto favorable de divisa del 1 %. Las ventas subyacentes crecieron un 5 %, con precios y volúmenes como componentes. El beneficio operativo declarado y el ajustado tienen conciliaciones distintas. Ninguna de esas medidas identifica el coste energético por unidad de una planta. [Tablas Q3](https://assets.linde.com/-/media/global/corporate/corporate/documents/press-releases/2026/linde-3q26-earnings-release-tables.pdf)
+
+La dirección mencionó en Q1 2025 unos 105 casos de uso de modelos de IA en despliegue y una participación aproximada del 30–32 % de digital e IA en esfuerzos de productividad. Son referencias agregadas de la conversación. No representan retorno de PowerOptimizer o ForeSight. Tampoco indican la proporción de ventas atribuible a IA. Para asignar beneficios hacen falta costes y volúmenes de cada flujo. [Transcripción](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/quarterly-earnings/investor-call-transcript-1q25.pdf#page=12)
+
+## Una prueba económica del coste energético
+
+Supongamos un bloque comparable de 1.000 MWh cuyo coste de referencia es 100 dólares por MWh. Una propuesta desplaza ese bloque a otro precio efectivo y añade 28.000 dólares de operación del sistema y 5.000 de supervisión adicional. El ejemplo supone igual producción útil y servicio, y que el desplazamiento es viable. Son cifras hipotéticas, ajenas a costes de Linde. No describen parámetros reales de una instalación.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/coste.html", anim_shell="on") }}
+
+La referencia cuesta 1.000 × 100 = 100.000 dólares. Con precio de 70, 60 o 50 dólares por MWh, la propuesta cuesta 103.000, 93.000 o 83.000 dólares, incluidos 33.000 adicionales. El ahorro es −3.000, 7.000 o 17.000 dólares. El equilibrio se alcanza a 67 dólares por MWh, una diferencia de 33 respecto a la referencia. La cuenta supone igual cantidad de energía en el bloque.
+
+La prueba debe comparar periodos con demanda, producción útil y condiciones de suministro equivalentes. El precio relevante depende de contratos y costes marginales. Si la energía ya estaba comprometida a un precio fijo, el ahorro realizable puede diferir del precio del mercado. Hay que registrar costes de supervisión y ajustes. Si no puede mantenerse servicio equivalente, la comparación incumple el criterio aunque el saldo sea positivo.
+
+## Medir reparto por depósito y semana
+
+La evaluación de ForeSight puede comparar grupos de depósitos semejantes en distancia, volumen y variabilidad de consumo. Los kilómetros totales necesitan contexto del volumen entregado. Un indicador por depósito y semana puede acompañarse de kilómetros por unidad entregada. Conviene registrar urgencias y faltas de producto. Una reducción de kilómetros con más incidencias de servicio requiere revisión. La fuente pública no proporciona esos resultados.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/escala.html", anim_shell="on") }}
+
+Las rutas compartidas dificultan asignar coste a un depósito. Una visita puede formar parte de un recorrido que sirve a varios clientes. El equipo puede comparar rutas completas y luego distribuir el coste con una regla documentada. Si se atribuye toda la distancia a cada entrega, el coste se multiplica. La decisión necesita observar tanto servicio por cliente como coste de la red.
+
+La comparación energética puede separar consumo físico y precio. Una reducción de coste puede proceder de consumir menos energía para el mismo producto o de comprarla a otro precio. Las dos vías requieren indicadores distintos. Registrar MWh y producción útil permite calcular intensidad. Registrar precio efectivo ponderado permite analizar el componente de compra. La suma de efectos necesita una base común para evitar atribuciones duplicadas.
+
+El ejemplo utiliza un bloque de energía completamente desplazable para aislar el efecto de precio. Una planta real puede disponer de una fracción menor. El responsable necesita identificar el volumen elegible y el periodo durante el que puede modificarse. Si el bloque disponible disminuye, los costes fijos pesan más por MWh. Una cuenta por escenarios puede mostrar cómo cambia el umbral con el volumen.
+
+La previsión de precio puede diferir del precio liquidado. Una decisión se toma con la información disponible en ese momento. Para evaluar el sistema conviene conservar la previsión emitida, el plan aprobado y el coste observado. Una comparación retrospectiva que utiliza precios conocidos después puede sobrestimar el beneficio disponible. Los contratos y coberturas pueden modificar la exposición efectiva de la empresa.
+
+Un periodo con precios muy variables puede ofrecer más oportunidades que uno estable. Una prueba realizada solo durante semanas de alta volatilidad no representa necesariamente el año. El responsable puede agrupar periodos por condiciones de mercado y demanda. La estimación anual necesita ponderarlos por frecuencia y volumen esperados. Si cambia la mezcla, conviene actualizar el caso económico.
+
+La medida de coste por unidad requiere definir producción útil y alcance de energía. Si cambia la mezcla de productos, una unidad agregada puede ocultar diferencias. La comparación puede limitarse a productos equivalentes o presentar resultados separados. El coste fijo del sistema se asigna al volumen que realmente cubre. Las plantas fuera del alcance no deben incorporarse al cálculo de ahorro.
+
+Para comparar planes, el equipo puede registrar intervenciones humanas y sus motivos. Una excepción puede responder a condiciones de servicio que no estaban reflejadas en la previsión. El coste de revisar y adaptar un plan forma parte de la operación. Una tasa alta de intervención puede indicar límites de cobertura. También puede representar un control necesario. La evaluación necesita clasificar sus causas antes de decidir una ampliación.
+
+En reparto, una consulta de nivel puede estar retrasada o faltar. La previsión debe distinguir observaciones disponibles de valores estimados. Para evaluar resultados, el equipo puede separar depósitos con buena cobertura de aquellos que requieren comprobación adicional. Excluir estos últimos sin informar de su volumen mejoraría artificialmente la precisión. La continuidad del servicio exige una ruta definida para casos inciertos.
+
+Los kilómetros por unidad entregada dependen de la densidad de la red. Una región con clientes cercanos puede mostrar una cifra menor sin que la previsión sea mejor. La comparación necesita grupos de rutas con distancias y volúmenes semejantes. Un cambio en la composición de clientes puede modificar el promedio. La cuenta debe incluir visitas urgentes y trabajo adicional para recuperar el servicio.
+
+La precisión de previsión puede medirse por horizonte. Un error en la semana siguiente tiene consecuencias distintas de un error en una proyección anual. Para decisiones de reparto interesa el periodo en que todavía puede cambiarse la planificación. El equipo puede conservar predicciones sucesivas y comparar cada una con la demanda observada. Los resultados deben identificar depósitos nuevos con poca historia.
+
+Una cuenta de distribución puede sumar coste de recorrido, tiempo de personal y urgencias. Los costes compartidos se asignan con una regla explícita. Si una visita evitada no reduce distancia ni horas, su valor marginal puede ser pequeño. Si permite eliminar un recorrido completo, el efecto puede ser mayor. La evaluación de red debe comprobar qué gasto cambia efectivamente cuando se modifica la planificación.
+
+El despliegue puede analizarse por región y tipo de instalación. Una prueba en una planta con condiciones favorables aporta evidencia local. Para trasladar el resultado hacen falta características comparables y una cuenta de integración. El propietario puede identificar sitios elegibles y registrar el porcentaje de producción cubierto. Una lista de instalaciones no sustituye ese denominador.
+
+Una revisión financiera distingue inversión inicial, mantenimiento y gasto variable. Si la plataforma ya presta otros servicios, la asignación del coste compartido puede diferir del gasto incremental. El responsable puede mostrar ambos para una decisión de ampliación. Los costes de probar cambios y responder a incidencias también pertenecen a la cuenta. El horizonte determina cuánto tiempo hay para recuperar la inversión.
+
+La responsabilidad operativa necesita definir cuándo se acepta una recomendación y cuándo se requiere revisión. Las restricciones de servicio deben mantenerse visibles al cambiar una versión del modelo. Una muestra estable puede detectar regresiones y otra reciente mostrar cambios de demanda. Si los resultados dejan de cumplir los límites acordados, debe existir una ruta de retorno al proceso anterior. Mantener esa ruta tiene un coste que conviene registrar.
+
+Una evaluación puede empezar en modo de observación con planes comparables. Los resultados simulados ayudan a estimar sensibilidad y detectar limitaciones de datos. Una etapa posterior autorizada puede medir costes reales y continuidad de servicio. Conviene mantener separadas las dos clases de evidencia. Un resultado retrospectivo favorable no demuestra por sí solo el ahorro realizado en operación.
+
+Una prueba puede comparar dos periodos de operación bajo precios similares. La comparación necesita controlar el volumen útil y la demanda que debía atenderse. Si un periodo tiene más capacidad disponible, parte del ahorro puede proceder de esa diferencia. Una asignación por grupos de condiciones permite observar dónde funciona mejor el método. La estimación debe conservar los periodos en que no se pudo modificar el plan.
+
+La cuenta hipotética considera un solo bloque y una diferencia de precio. Para aplicarla a un periodo completo habría que sumar bloques elegibles y costes adicionales sin duplicar recursos compartidos. Una misma licencia puede servir varios sitios. El gasto marginal de incorporar uno puede ser menor que una asignación media. La decisión debe documentar la regla utilizada y comprobar el coste al superar límites de capacidad.
+
+El precio de referencia merece una definición explícita. Un precio de mercado publicado puede diferir del importe contractual pagado. Para comparar planes, el propietario financiero necesita identificar qué componente cambia al variar el momento de consumo. Las coberturas pueden limitar el efecto sobre caja. La evaluación puede mostrar por separado el valor de mercado de la flexibilidad y el gasto efectivamente evitado.
+
+Una variación en intensidad energética requiere investigar sus causas. El volumen, la mezcla de productos y las condiciones externas pueden alterar la relación entre energía y producción. Una comparación puede presentar intensidad por categoría comparable. Si una planta produce menos, los costes fijos pueden pesar más por unidad. Un cambio de precio y uno de intensidad necesitan una descomposición que mantenga visibles ambos efectos.
+
+El plan de referencia también puede mejorar. Un equipo con nuevas herramientas de visualización puede revisar oportunidades antes ignoradas. Si se introduce esa mejora al mismo tiempo que el modelo, la comparación necesita registrar ambos cambios. Un diseño por etapas puede separar sus contribuciones cuando sea viable. La alternativa convencional tiene costes de personal y mantenimiento que pertenecen a la comparación.
+
+En distribución, el coste de una urgencia puede incluir distancia adicional, horas extraordinarias y coordinación. Una entrega adelantada puede ocupar capacidad que otra ruta necesita. Para comparar alternativas conviene registrar los eventos y su coste incremental. Una tasa de urgencias requiere un denominador estable de depósitos-semana elegibles. El número de entregas puede cambiar como consecuencia de la propia planificación.
+
+Una previsión por depósito puede ser incierta cuando hay poca historia o un cambio reciente de consumo. El responsable puede distinguir estos casos de depósitos con series estables. Una muestra de evaluación necesita incluir ambas poblaciones. Si la herramienta produce intervalos o escenarios, su utilidad puede comprobarse frente a resultados observados. La fuente pública describe escenarios de demanda, sin publicar calibración por depósito.
+
+El servicio tiene resultados que pueden ser poco frecuentes y costosos. Una semana sin faltas de producto aporta poca evidencia sobre riesgo en periodos de alta demanda. El ensayo puede identificar eventos y exposición por categoría de cliente. Las incidencias importantes requieren revisión independiente del ahorro promedio. Una muestra limitada debe conservar su incertidumbre al presentar la decisión de ampliar.
+
+Para comprobar la previsión, puede utilizarse una referencia sencilla basada en demanda histórica comparable. La comparación debe respetar la información disponible al emitir cada predicción. Si un cambio contractual altera consumo, conviene identificar cuándo se conoció. Un error medio puede ocultar un sesgo persistente hacia exceso o defecto. El equipo puede revisar ambos por horizonte y tipo de cliente.
+
+Las decisiones de energía y reparto comparten una necesidad de trazabilidad. Una recomendación debe vincularse a datos, versión y decisión posterior. Los responsables pueden revisar excepciones sin atribuir automáticamente al modelo todos los resultados. Si una persona cambia un plan, conviene conservar el motivo. El análisis del trabajo humano ayuda a identificar qué parte del resultado procede de la herramienta y qué parte de la adaptación operativa.
+
+Una revisión por sitio puede presentar el coste observado, el coste contrafactual estimado y la incertidumbre de esa estimación. El contrafactual requiere explicar cómo se habría operado sin el cambio. Si se utilizan datos posteriores para construirlo, debe señalarse ese límite. La comparación gana fuerza cuando existe un grupo equivalente o una prueba autorizada bajo condiciones comparables. Los resultados locales deben conservar su contexto antes de agregarse.
+
+Una prueba de reparto puede asignar grupos comparables de depósitos a la planificación habitual y a la asistida. La selección necesita considerar densidad de rutas y variación de demanda. Si un grupo tiene más clientes nuevos, el resultado puede reflejar falta de historia. Registrar la asignación y los casos sin datos permite revisar el efecto sobre toda la población elegible.
+
+El ejemplo de energía utiliza 1.000 MWh y costes adicionales de 33.000 dólares. La diferencia mínima de precio es 33 dólares por MWh. Si el bloque elegible fuera la mitad y los costes adicionales permanecieran fijos, la diferencia necesaria se duplicaría. Esa sensibilidad muestra por qué la cobertura real importa. La hipótesis de costes fijos debe verificarse antes de utilizar el resultado para otra instalación.
+
+Un plan alternativo puede cambiar el perfil de consumo sin cambiar el consumo total. La cuenta debe comparar el coste de cada perfil a precios efectivos equivalentes. Si también cambia el consumo, conviene calcular por separado el efecto de volumen y de precio. Un resultado agregado puede ocultar que una parte del ahorro procede de una reducción de producción. La producción útil debe permanecer visible.
+
+La precisión de previsión puede mejorar en promedio y empeorar para clientes con mayor coste de urgencia. Una evaluación puede ponderar errores por consecuencias observadas, manteniendo también una medida física sin ponderar. Las ponderaciones deben definirse antes de revisar resultados. Cuando una incidencia grave es poco frecuente, un promedio económico favorable requiere una evaluación adicional de servicio.
+
+Para escalar, el propietario puede presentar una cuenta por instalación con volumen elegible, diferencia de coste y coste de incorporación. Una suma global necesita excluir beneficios duplicados y considerar fechas de entrada. Las instalaciones sin datos suficientes pueden quedar fuera de la estimación central y figurar en un escenario separado. Esto permite distinguir lo medido de lo proyectado al tomar la siguiente decisión.
+
+## Gobierno y señales hasta 2028
+
+Hasta 2028, una serie útil mostraría energía por unidad y precio efectivo por planta elegible, con servicio comparable. En reparto interesan kilómetros por unidad, urgencias y faltas por depósito y semana. La evolución debe identificar cambios de cobertura y versiones. Un promedio puede ocultar un deterioro en instalaciones o clientes de mayor riesgo.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/resultado.html", anim_shell="on") }}
+
+Una alternativa a PowerOptimizer es una planificación convencional que utilice previsiones de precio y revisión humana. Para ForeSight, una referencia puede ser la previsión existente con revisión de excepciones. El valor incremental depende de lo que ya resuelven esos procesos. Comparar opciones bajo las mismas restricciones permite decidir dónde ampliar.
+
+La decisión siguiente necesita evidencia de costes evitables y servicio mantenido. El piloto documentado y las fuentes de planificación establecen aplicaciones concretas. El ejemplo hipotético muestra que una diferencia de precio insuficiente puede consumir el ahorro. Para confirmar un retorno hacen falta resultados de operación, volúmenes elegibles y costes completos por instalación.
+
+## Fuentes y alcance
+
+[Linde, PowerOptimizer y piloto de Roethenbach](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai)
+
+[Linde, ForeSight y planificación](https://www.linde-gas.com/en/whats-happening/how-linde-uses-ai-powered-forecasting-to-improve-planning-and-operations)
+
+[Linde, transcripción Q1 2025, p. 12](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/quarterly-earnings/investor-call-transcript-1q25.pdf#page=12)
+
+[Linde, resultados Q3 2026](https://assets.linde.com/-/media/global/corporate/corporate/documents/press-releases/2026/linde-3q26-earnings-release-tables.pdf)
+
+[Linde, proxy 2026, ejercicio 2025](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/full-year-financial-reports/2026-proxy-statement.pdf#page=8)
+
+**Corte de investigación** 21 de diciembre de 2026. Las escenas y simulaciones son hipotéticas.
 
 [Ver todos los análisis](../index.md)
