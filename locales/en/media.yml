@@ -3766,3 +3766,25 @@ analisis-de-empresas/sp500/texas-instruments.md:
   - name: Testing on later lots
     start: 36
     end: 54
+
+analisis-de-empresas/12_acs.md:
+  video: 12_acs-video.mp4
+  video_poster: 12_acs-video.jpg
+  video_title: "ACS: building for AI and using it on the jobsite"
+  video_summary: "What the data centre backlog measures and how Turner uses AI to inform a jobsite decision."
+  video_duration: PT1M12S
+  video_captions: 12_acs-video-visual-text.vtt
+  video_transcript: 12_acs-video-transcript.html
+  video_chapters:
+  - name: "ACS · What did the customer sign?"
+    start: 0
+    end: 18
+  - name: "From construction to rent"
+    start: 18
+    end: 36
+  - name: "Does the work need a permit?"
+    start: 36
+    end: 54
+  - name: "What changed on site?"
+    start: 54
+    end: 72

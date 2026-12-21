@@ -3,6 +3,27 @@ title: "ACS: construir para la IA y usarla en obra"
 description: "Qué mide la cartera de centros de datos y cómo usa Turner IA para preparar una decisión de obra."
 lang: es
 seo_title: "ACS: construir para la IA y usarla en obra"
+video_date: 2026-12-21
+video: 12_acs-video.mp4
+video_poster: 12_acs-video.jpg
+video_title: "ACS: construir para la IA y usarla en obra"
+video_summary: "Qué mide la cartera de centros de datos y cómo usa Turner IA para preparar una decisión de obra."
+video_duration: PT1M12S
+video_captions: 12_acs-video-visual-text.vtt
+video_transcript: 12_acs-video-transcript.html
+video_chapters:
+- name: "ACS · ¿Qué se ha contratado?"
+  start: 0
+  end: 18
+- name: "De la obra a la renta"
+  start: 18
+  end: 36
+- name: "¿Hace falta un permiso?"
+  start: 36
+  end: 54
+- name: "¿Qué cambió en obra?"
+  start: 54
+  end: 72
 ---
 
 # ACS: construir para la IA y usarla en obra

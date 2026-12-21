@@ -3,6 +3,7 @@ title: "ACS: building for AI and using it on the jobsite"
 description: "What the data centre backlog measures and how Turner uses AI to inform a jobsite decision."
 lang: en
 seo_title: "ACS: building for AI and using it on the jobsite"
+video_date: 2026-12-21
 ---
 
 # ACS: building for AI and using it on the jobsite
