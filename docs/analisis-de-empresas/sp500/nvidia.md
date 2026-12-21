@@ -4,7 +4,7 @@ seo_title: "NVIDIA · Vender capacidad que el cliente pueda poner a trabajar"
 description: "Qué cambia al desplegar los sistemas de NVIDIA, cómo se miden y qué falta para demostrar el retorno por carga."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-03
+date_modified: 2026-12-21
 hide:
   - navigation
 video: nvidia-video.mp4
@@ -29,88 +29,149 @@ video_chapters:
 
 # NVIDIA · Vender capacidad que el cliente pueda poner a trabajar
 
-**Corte de investigación:** 3 de diciembre de 2026.
+**Corte de investigación:** 21 de diciembre de 2026.
 
-**Interpretación propia.** El negocio de NVIDIA se amplía cuando el cliente
-compra un sistema que puede poner a trabajar. Además del acelerador, el sistema
-requiere red, software, alimentación y refrigeración. La oportunidad de NVIDIA
-es asumir parte de la integración y vender más componentes por instalación.
-Al operador le interesa saber si la capacidad termina trabajos con la calidad,
-la fiabilidad y el coste que necesita. [NVIDIA, 10-K FY2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+**Interpretación propia.** NVIDIA puede vender una parte mayor de la instalación al integrar cómputo y redes. El valor para el cliente depende del coste por trabajo aceptado bajo condiciones de servicio comparables.
 
-## Lo que dejó preparado la etapa anterior
+## Qué compra el cliente
 
-**Hecho documentado.** NVIDIA empezó con gráficos. Su cronología sitúa CUDA
-como plataforma de cómputo paralelo en 2006. En 2016 presentó DGX-1 como un
-servidor integrado con aceleradores, software y herramientas de desarrollo.
-En abril de 2020 cerró la compra de Mellanox y convirtió su negocio de redes
-en una unidad propia. **Interpretación propia.** Esos pasos le dieron trabajo
-reutilizable en programación, diseño de sistemas y comunicación entre nodos.
-Un cliente puede conservar parte de sus herramientas cuando sustituye un
-sistema, como ilustra el caso de CoreWeave. [Cronología de NVIDIA](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/) ·
-[DGX-1](https://nvidianews.nvidia.com/news/nvidia-launches-world-s-first-deep-learning-supercomputer) ·
-[Carta sobre el cierre de Mellanox](https://blogs.nvidia.com/blog/building-the-new-NVIDIA-together/)
+Una instalación convierte componentes en capacidad disponible. El comprador necesita saber cuándo puede comenzar a ejecutar su carga, con qué continuidad y a qué coste. Un pedido de aceleradores no responde a esas preguntas. Entre el pedido y la primera tarea aceptada hay que disponer de espacio, electricidad, refrigeración, red, almacenamiento y software compatible. Cada dependencia tiene un responsable y un calendario que puede condicionar el conjunto.
 
-## Proceso 1 · Pasar una carga de inferencia a una nueva generación
+<figure>
+  <img src="/assets/images/nvidia/nvidia.jpg" width="1440" height="1081" style="width:100%;max-width:1050px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Cuatro GPU NVIDIA H100 en un nodo de TSUBAME 4.0">
+  <figcaption>GPU NVIDIA H100 en un nodo de TSUBAME 4.0, fotografiado en 2026. La imagen ilustra capacidad instalada en una red de terceros.<br><small><a href="https://commons.wikimedia.org/wiki/File:TSUBAME4.0_P5160984.jpg">Fukumoto · Wikimedia Commons</a> · 2026-05-16 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
 
-**Declaración de las empresas.** Cognition ya entrenaba y servía inferencia
-para Devin en CoreWeave. A principios de septiembre de 2026 los equipos de
-ambas empresas montaron un clúster Vera Rubin NVL72. CoreWeave describe el
-uso de su modelo operativo y herramientas existentes para las flotas GB200
-y GB300. Los ingenieros de Cognition compararon la inferencia de SWE-2 con
-un clúster GB200 NVL72. Cognition comunicó **hasta 4,8 veces** el rendimiento
-agregado en tokens para esa carga. CoreWeave anunció disponibilidad y uso en
-producción por ese cliente el 30 de septiembre. La prueba mide flujo de tokens
-con una carga y una referencia definidas. Para trasladar el resultado a un
-presupuesto hacen falta precio, utilización, latencia bajo carga y tareas de
-programación aceptadas por el usuario. [CoreWeave, comunicado con resultado atribuido a Cognition](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Delivers-NVIDIA-Vera-Rubin-NVL72-Performance-at-Production-Scale-Starting-With-Cognition/default.aspx)
+NVIDIA vende chips y sistemas para ese entorno. Su informe anual explica que la oferta de centro de datos integra computación acelerada y redes, con software que permite desarrollar y ejecutar aplicaciones. En la arquitectura Vera Rubin NVL72, la referencia de la empresa reúne 72 GPU Rubin y 36 CPU Vera, conectadas mediante NVLink 6 y redes adicionales. La configuración describe un sistema de referencia. El proveedor de instalaciones debe comprobar la configuración concreta y sus requisitos antes de presupuestarla. [NVIDIA · 10-K FY26](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+
+La decisión comercial de NVIDIA consiste en asumir más de la integración del sistema y vender componentes que antes podían contratarse por separado. Para el cliente, una arquitectura integrada puede reducir el esfuerzo de conectar piezas y ajustar software. A cambio, cambiar de proveedor puede requerir adaptar aplicaciones y formar equipos de nuevo. El balance depende de cuánto trabajo se evita al instalar y cuánto cuesta mantener una salida alternativa.
+
+Un operador que sirve modelos tiene una demanda variable. Si compra para cubrir el máximo de concurrencia, parte de la capacidad puede quedar ociosa durante el resto del día. Si compra para una demanda media, puede acumular colas en los picos. La opción de alquilar capacidad reduce el desembolso inicial, pero introduce precios por uso, condiciones de disponibilidad y compromisos contractuales. La comparación debe usar el mismo volumen de trabajo y la misma calidad de servicio.
+
+Los compradores directos incluyen fabricantes de sistemas, distribuidores y proveedores de nube. Algunos usuarios finales compran a través de esos intermediarios. Por eso el momento en que NVIDIA reconoce ingresos puede preceder a la fecha en que una instalación presta servicio. Un pedido recibido por un fabricante no equivale a una aplicación funcionando en una empresa.
+
+La distinción importa al interpretar un trimestre de fuerte crecimiento. El ingreso muestra ventas de NVIDIA según sus políticas contables. La utilización y el coste por trabajo pertenecen al operador. Un crecimiento rápido puede reflejar más sistemas, mayor contenido por instalación, una mezcla distinta o compras anticipadas. Para separar esas posibilidades conviene mirar las ventas por plataforma, las entregas y la evidencia de uso de clientes identificables.
+
+La unidad de compra también cambia la negociación. Un proveedor de nube puede contratar un bloque de capacidad para varios clientes y ajustar su oferta con distintos plazos de reserva. Una empresa que compra directamente necesita prever el uso después de amortizar el equipo. La decisión requiere separar capacidad instalada, disponible y efectivamente ocupada. Una instalación puede estar disponible y seguir infrautilizada porque faltan aplicaciones preparadas para ella.
+
+Para hacer comparables ambas opciones, un responsable puede registrar capacidad reservada por período y trabajo completado por tipo. Las horas sin trabajo siguen generando costes cuando existe una reserva fija. Las horas ocupadas por pruebas también consumen capacidad, aunque su utilidad sea distinta de la de una tarea en producción. La separación permite comprobar si una factura menor procede de mayor eficiencia o de haber pospuesto trabajo.
+
+## Del acelerador al sistema
+
+Del acelerador al sistema
+
+La historia comercial ayuda a entender el punto de partida. NVIDIA presentó DGX-1 como un sistema para aprendizaje profundo en 2016. La compra de Mellanox en 2020 incorporó una actividad de redes que conectaba servidores de alto rendimiento. La compañía fue combinando procesadores, interconexión y software en ofertas de mayor escala. La continuidad de la estrategia permite preguntar qué aporta cada elemento al trabajo del cliente. [NVIDIA · timeline](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/avisos.html", anim_shell="on") }}
+
+En una carga de inferencia, el modelo recibe una solicitud y produce una respuesta. Si varios usuarios trabajan a la vez, el sistema reparte recursos y organiza solicitudes. La memoria disponible limita cuántas sesiones y cuánto contexto puede mantener. La red importa cuando la ejecución requiere comunicar datos entre dispositivos. El almacenamiento y los servicios de aplicación también pueden limitar el flujo. Una GPU más rápida puede pasar parte del tiempo esperando a otro componente.
+
+Un equipo que migra una aplicación necesita comprobar compatibilidad de bibliotecas, precisión numérica, disponibilidad del modelo y comportamiento ante errores. Después debe observar latencia y volumen bajo cargas representativas. Si la nueva generación produce respuestas más rápido pero falla más a menudo, el número de resultados aceptables puede caer. Las pruebas deberían incluir solicitudes cortas y largas, picos y períodos normales.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/nvidia/comparacion.html", anim_shell="on") }}
 
-## Proceso 2 · Dar capacidad compartida a equipos industriales
+CoreWeave anunció el 30 de septiembre de 2026 la disponibilidad de Vera Rubin NVL72 y el trabajo con Cognition. Los equipos desplegaron un clúster para cargas de inferencia SWE-2. Cognition comparó el flujo agregado de tokens con una referencia GB200 NVL72 y comunicó hasta 4,8 veces el rendimiento. La nota describe una comparación realizada por el cliente sobre CoreWeave Cloud. No publica una tarifa completa por tarea ni una medición de coste por tarea aceptada. [CoreWeave · Cognition](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Delivers-NVIDIA-Vera-Rubin-NVL72-Performance-at-Production-Scale-Starting-With-Cognition/default.aspx)
 
-**Declaración de la empresa.** En marzo de 2026 Roche comunicó la incorporación
-de 2.176 GPU Blackwell en instalaciones propias de EE. UU. y Europa y más de
-3.500 GPU al contar la nube. Entre los usos descritos, ingenieros de fabricación
-pueden probar diseños y cambios de proceso con réplicas virtuales de líneas de
-producción, usando bibliotecas Omniverse. El cambio observado es la ampliación de
-capacidad compartida bajo un esquema híbrido. La publicación de Roche no detalla
-qué líneas usaban ya simulación, cómo se reparten las GPU entre equipos ni cómo
-se aprueba un cambio en planta. Para comparar con el proceso previo se necesitan
-simulaciones completadas y validadas, horas de ingeniería, tiempo de cola y coste
-por modelo útil, con el mismo perímetro de líneas. [Roche, anuncio de infraestructura y aplicaciones](https://www.roche.com/media/releases/med-cor-2026-03-16)
+El flujo agregado mide cuántos tokens se procesan en conjunto durante un intervalo. El flujo de salida es otra medida y la nota menciona una cifra de 3,8 veces para cargas de aprendizaje por refuerzo. Las dos cifras corresponden a cargas y métricas distintas. No deben sumarse ni interpretarse como el mismo resultado. Tampoco indican que cada usuario reciba una respuesta 4,8 veces más rápida.
 
-## Quién asume el coste y el riesgo
+Para el operador, el siguiente paso sería registrar cuántas tareas de programación pasan la revisión del usuario, cuántas requieren reintentos y cuánto tiempo esperan en cola. Habría que fijar modelo, longitud del contexto, concurrencia y objetivo de latencia. Si el proveedor cambia alguno de esos factores, conviene separar el efecto de la nueva infraestructura del efecto de la configuración.
 
-**Hecho documentado.** En el trimestre terminado el 25 de octubre de 2026,
-NVIDIA registró 115.844 millones de USD de ingresos. Publicó 107.600 millones
-para su plataforma Data Center, aproximadamente el 92,9 % del total según la
-cifra redondeada publicada. El gasto en I+D fue de 7.454 millones y los pagos
-por compras de inmovilizado e intangibles sumaron 4.422 millones. Son partidas
-consolidadas de NVIDIA. La utilización y el coste de sus clientes se miden en
-las instalaciones, con su propia financiación, precio de energía y horas de
-operación. **Declaración de la empresa.** En noviembre NVIDIA comunicó el inicio de envíos
-de Vera Rubin NVL72 y citó racks en funcionamiento en varios socios.
-El calendario de una instalación depende también del operador y de sus
-proveedores. [NVIDIA, resultados Q3 FY2027](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm) ·
-[NVIDIA, información financiera suplementaria](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm)
+La comparación publicada muestra una aplicación concreta de infraestructura nueva. Su valor como evidencia aumenta porque identifica al cliente, la referencia y la carga. Sigue siendo un resultado comunicado por participantes comerciales. Una evaluación independiente necesitaría condiciones reproducibles y datos de coste suficientes para construir una comparación económica.
 
-**Lectura alternativa.** Más ingresos pueden venir de una oleada de compras y
-de más componentes por instalación. Para distinguirlo de una mejora económica
-repetible hay que observar renovaciones después de que los clientes midan sus
-cargas. AMD y HPE ya anunciaron en diciembre envíos de Helios por parte de HPE,
-otra vía de integrar un sistema a escala de rack. La comparación útil exige una
-misma carga, calidad y nivel de servicio. NVIDIA excluyó los ingresos de
-cómputo Data Center procedentes de China de su previsión para el siguiente
-trimestre, un límite geográfico explícito de la previsión. [AMD y HPE, anuncio del 2 de diciembre](https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/) ·
-[NVIDIA, previsión Q4 FY2027](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm)
+Una comparación de inferencia puede variar por la longitud de entrada y salida. Las solicitudes con mucho contexto ocupan memoria durante más tiempo. La concurrencia aumenta el flujo agregado hasta que otro recurso se convierte en límite. Por eso el volumen total de tokens y la velocidad de cada sesión pueden evolucionar de manera distinta. Una media puede esconder sesiones que incumplen el objetivo de respuesta.
 
-**Escenario propio hasta 2028.** La tesis gana fuerza si operadores de distintos
-sectores publican renovaciones tras reducir el coste por trabajo aceptado, con
-objetivos de calidad y latencia comparables y utilización sostenida. La
-debilitarían instalaciones con colas largas por falta de energía, capacidad
-infrautilizada o migraciones a otras plataformas que igualen el servicio por
-menos. El hito observable es un resultado de operación comparable seguido de
-una compra o renovación, con la carga y los precios declarados.
+Para reproducir el resultado sería útil conocer la distribución de tamaños, el número de sistemas y la política de agrupación de solicitudes. También importa si se mantienen constantes los niveles de precisión y los criterios de calidad. La nota de CoreWeave identifica la carga y la referencia, pero no ofrece todos esos datos ni un presupuesto de operación. La ausencia limita las conclusiones económicas que se pueden extraer del multiplicador.
 
-[Ver todos los análisis](../index.md)
+## Dos decisiones de despliegue
+
+Dos decisiones de despliegue
+
+Cognition sirve inferencia para Devin, una herramienta que trabaja sobre tareas de programación. En ese flujo, una respuesta puede generar una acción posterior y el usuario espera a que el conjunto termine. La velocidad agregada del servidor permite atender sesiones simultáneas. La experiencia individual depende también de los pasos secuenciales, las herramientas externas y las revisiones. Si una parte importante del tiempo se consume fuera del modelo, la mejora del servidor tendrá un efecto menor sobre la duración total.
+
+Un responsable de capacidad podría reservar una parte del clúster para comparar cargas similares antes de ampliar el servicio. Registraría la distribución de latencias, el número de sesiones completadas y las tareas aceptadas. El coste incluiría horas contratadas, operación y mantenimiento. Una prueba con capacidad ociosa suficiente puede dar buen resultado y aun así dejar dudas sobre el comportamiento durante un pico de demanda.
+
+Roche anunció en marzo de 2026 una ampliación de infraestructura de IA con 2.176 GPU Blackwell en instalaciones propias de Estados Unidos y Europa y más de 3.500 contando la nube. La empresa describe una arquitectura híbrida para distintos equipos. Entre las aplicaciones industriales menciona entornos de simulación y réplicas virtuales de procesos de fabricación. Es un anuncio de infraestructura y usos previstos. No ofrece una comparación económica por línea de producción. [Roche · infrastructure](https://www.roche.com/media/releases/med-cor-2026-03-16)
+
+En una planta, un equipo de ingeniería puede evaluar un cambio de diseño mediante un modelo virtual antes de solicitar una prueba física. El modelo necesita datos de la línea y supuestos que representen sus restricciones. Una simulación que termina pronto puede no servir para decidir si las entradas están incompletas. La unidad de resultado útil sería un modelo revisado que el equipo acepte para una decisión definida. El número de horas de GPU consumidas no basta para medirla.
+
+Compartir infraestructura entre equipos puede aumentar la utilización si sus picos de demanda ocurren en momentos distintos. También exige asignar prioridades y separar datos según sus permisos. Un equipo con una entrega urgente puede desplazar otros trabajos. Si el planificador favorece tareas cortas, las largas pueden esperar demasiado. La política de asignación debe hacer visibles esas esperas y el coste que generan en cada proyecto.
+
+La alternativa es contratar capacidad de nube para trabajos variables o mantener una infraestructura dedicada a un equipo con demanda estable. La primera opción puede facilitar ajustes rápidos. La segunda puede ofrecer control sobre la planificación y el entorno de datos. Para compararlas hay que incluir transferencia de datos, personal de operación y tiempos de puesta en marcha, junto al precio de cómputo.
+
+En ambos casos la decisión corresponde al propietario de la carga. El proveedor de hardware puede documentar la arquitectura y el operador puede medir disponibilidad. El responsable del proceso debe definir qué resultado acepta y qué errores son tolerables. Sin esa definición, el incremento de capacidad física puede confundirse con un incremento de productividad.
+
+En un proyecto industrial, el coste de una simulación fallida incluye las horas que el equipo dedica a revisar datos y supuestos. Reservar más cómputo puede acortar la espera entre versiones, pero no corrige por sí mismo un modelo incompleto. El equipo puede comparar el número de versiones útiles aceptadas para una decisión con el tiempo total de ingeniería. Es importante registrar si la decisión se tomó antes y si el modelo fue reutilizable.
+
+Una empresa con varias plantas puede tener reglas de acceso diferentes para cada conjunto de datos. Una plataforma compartida necesita permisos claros y costes asignados a cada proyecto. Si la capacidad se contabiliza solo por horas de GPU, un proyecto con mucha preparación de datos puede parecer barato aunque consuma muchas horas humanas. Esa diferencia puede cambiar qué proyectos reciben prioridad.
+
+## Las cuentas y los compromisos
+
+Las cuentas y los compromisos
+
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/escala.html", anim_shell="on") }}
+
+El ejercicio fiscal de NVIDIA terminado el 25 de enero de 2026 registró ingresos de 215.938 millones de USD. Data Center aportó 193.737 millones, frente a 115.186 millones en el ejercicio anterior. Dentro de Data Center, computación representó 162.361 millones y redes 31.376 millones. Son categorías de mercado final que la empresa presenta en sus notas. Los dos componentes suman el total de Data Center y no deben añadirse de nuevo a los ingresos del grupo. [NVIDIA · 10-K FY26](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+
+El trimestre terminado el 25 de octubre de 2026, tercero del ejercicio fiscal 2027, registró 115.844 millones de USD de ingresos frente a 57.006 millones un año antes. Data Center alcanzó 107.610 millones frente a 51.215 millones. El margen bruto GAAP fue del 74,8 %, frente al 73,4 % del trimestre comparable. La empresa comunicó que comenzó los envíos de producción de sistemas Rubin durante el trimestre. El calendario fiscal difiere del año natural. [NVIDIA · Q3 FY27](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm)
+
+El margen bruto refleja ingresos menos coste de ventas. No incluye todos los gastos de operación, como investigación y desarrollo. El trimestre registró 7.454 millones de USD de I+D. Una mayor proporción de sistemas integrados puede cambiar tanto los ingresos por instalación como el coste de los componentes vendidos. La evolución del margen debe leerse junto con la mezcla de productos, las provisiones y los costes de fabricación.
+
+La empresa depende de fabricantes externos y de proveedores de componentes. El informe trimestral describe compromisos de suministro y capacidad de 390.000 millones de USD y 8.000 millones de activos prepagados a determinados proveedores. Los compromisos abarcan períodos futuros y no son gasto reconocido en el trimestre. Tampoco equivalen a ingresos de clientes ya asegurados. Si la demanda o el calendario de instalación cambian, pueden surgir costes por inventario o capacidad contratada. [NVIDIA · 10-Q Q3 FY27](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+NVIDIA también describe acuerdos con proveedores de nube especializados. Algunos compromisos de compra de servicios entran en vigor cuando el proveedor obtiene financiación y la capacidad se despliega y acepta. Las garantías de infraestructura dependen de condiciones de construcción y de cumplimiento de las partes. La exposición máxima anunciada no es una pérdida realizada. Para evaluar el riesgo hay que distinguir importes contractuales, condiciones pendientes y pagos efectivos. [NVIDIA · commitments](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+Los ingresos de NVIDIA y el rendimiento de una instalación responden a preguntas diferentes. Un fabricante puede entregar un rack antes de que el operador disponga de energía suficiente. Si el arranque se retrasa, el cliente soporta costes financieros y posiblemente capacidad alquilada de forma temporal. Si la demora se extiende, también puede retrasar nuevas compras. El informe identifica disponibilidad de terrenos, energía, construcción y capital como restricciones del despliegue.
+
+La concentración de clientes y los controles de exportación añaden riesgos a la previsión. El informe anual indica que dos clientes directos representaron el 22 % y el 14 % de los ingresos de FY2026. Un cliente directo puede suministrar equipos a varios usuarios finales. Por tanto, esa concentración no identifica por sí sola la demanda de cada aplicación. Las limitaciones geográficas también pueden afectar al calendario y al conjunto de productos vendibles.
+
+La comparación trimestral permite observar el crecimiento publicado, pero no una serie de precios por rack. En la tabla de mercados finales del informe trimestral, Data Center representa cerca del 92,9 % de los ingresos del grupo. La proporción se obtiene dividiendo 107.610 entre 115.844. El denominador incluye otros mercados, como juegos y visualización profesional. La proporción puede cambiar aunque los ingresos de Data Center sigan creciendo, si cambia el crecimiento de las demás actividades.
+
+El informe también explica que ciertas condiciones de financiación y aceptación pueden retrasar la entrada en vigor de compromisos. Para valorar exposición interesa revisar el calendario de vencimiento y las condiciones contractuales. Un máximo contractual no describe necesariamente una salida de caja inmediata. La lectura de liquidez debe incorporar cobros, pagos, anticipos y obligaciones a lo largo del tiempo.
+
+## Coste por tarea aceptada
+
+Coste por tarea aceptada
+
+Una prueba económica debe comparar la misma carga y el mismo nivel de servicio. Supongamos un mes de operación con 10.000 tareas aceptadas en una instalación existente. El coste total asignado es de 100.000 USD, incluidos capacidad, energía, red, personal y mantenimiento. El coste por tarea aceptada es de 10 USD. En una instalación nueva se gastan 120.000 USD y se aceptan 15.000 tareas con igual calidad y latencia. El coste unitario baja a 8 USD.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/coste.html", anim_shell="on") }}
+
+El ejemplo es hipotético. El coste total aumenta aunque el coste unitario baja. La decisión depende de si existe demanda para las 5.000 tareas adicionales y de su valor. Si el volumen aceptado fuera de 11.000 con el mismo gasto, el coste subiría a unos 10,91 USD. La conclusión sobre el coste unitario cambiaría. El umbral para igualar los 10 USD anteriores sería de 12.000 tareas aceptadas.
+
+El coste incremental de la migración puede incluir adaptación de software, pruebas, formación y operación paralela. Si son gastos de una sola vez, deben distribuirse sobre un horizonte explícito o presentarse como desembolso inicial. Una comparación mensual que los excluya puede favorecer la nueva instalación durante el período de transición. También conviene distinguir gastos evitables de costes fijos que seguirán pagándose aunque se libere capacidad.
+
+Si se compran sistemas, el cálculo incorpora depreciación o una anualidad de capital, según la finalidad del análisis. No se deben contar ambas como costes independientes. Si se alquila, hay que incluir capacidad reservada sin usar, transferencias y tarifas de servicios adicionales. En ambos casos la energía debe medirse sobre el sistema completo cuando sea posible. Una cifra de potencia nominal sirve para planificar, pero no sustituye al consumo observado.
+
+Para evaluar el trabajo aceptado, el equipo debe fijar una regla de revisión. En programación puede requerirse que una prueba funcional pase y que un responsable acepte el cambio. Los intentos fallidos y las sesiones abandonadas consumen recursos y deben permanecer en el numerador. Una mejora de la tasa de aceptación puede ser tan importante como el incremento del flujo de tokens.
+
+Un presupuesto de prueba puede establecer antes de comenzar un plazo y una tolerancia de latencia. Conviene registrar el uso por franjas horarias y comparar períodos con demanda similar. Si la nueva instalación se prueba solo durante horas de baja carga, la diferencia puede desaparecer durante el pico. Una prueba con grupos equivalentes y una ventana suficiente permite observar tanto el coste medio como los casos lentos.
+
+El cálculo puede extenderse a una decisión de capacidad. Si una instalación produce resultados que el negocio no necesita, el denominador técnico puede aumentar sin generar valor. Si reduce una cola que impedía entregar trabajos necesarios, la capacidad liberada puede tener valor aun cuando no reduzca el gasto. El responsable debe documentar cuál de estos efectos pretende conseguir y cómo lo comprobará.
+
+El coste por tarea puede descomponerse para localizar la causa de una variación. Primero se separa el coste de capacidad reservada del coste que varía con el uso. Después se observa cuánta capacidad se ocupó y cuántos resultados pasaron la revisión. Si aumenta el uso sin mejorar la aceptación, el coste unitario puede permanecer alto. Si mejora la aceptación con igual uso, la diferencia puede aparecer sin añadir sistemas.
+
+Una prueba debería registrar también los trabajos rechazados y las razones de rechazo. Si el equipo cambia el criterio de aceptación después de migrar, pierde comparabilidad. Conviene conservar una muestra revisada con la misma regla en ambos sistemas y revisar casos donde sus resultados discrepan. Una mejora económica robusta debe mantenerse cuando se incluyen costes de integración y tareas que no llegaron a buen término.
+
+## Gobierno y límites de la tesis
+
+Gobierno y límites de la tesis
+
+Un despliegue requiere acuerdos entre ingeniería, compras, operaciones y seguridad. Ingeniería define la carga y los criterios de aceptación. Compras verifica precios, plazos y condiciones de soporte. Operaciones mide disponibilidad, energía y tiempos de recuperación. Seguridad controla accesos y el tratamiento de datos. Cada responsable necesita una evidencia que pueda revisar sin depender de un único indicador comercial.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/resultado.html", anim_shell="on") }}
+
+La arquitectura de referencia de NVIDIA puede orientar la integración, pero el operador debe validar la instalación concreta. Un cambio de refrigeración, alimentación o red puede alterar el calendario. Los equipos necesitan una forma de volver al servicio anterior si el nuevo sistema no cumple el objetivo. Mantener capacidad de respaldo cuesta dinero y debe figurar en la evaluación, especialmente durante la transición.
+
+La comparación con otras plataformas exige la misma carga, precisión, nivel de calidad y latencia. Una cifra de rendimiento anunciada por un proveedor puede usar una configuración distinta de la disponible para el comprador. AMD y HPE comunicaron en diciembre de 2026 avances en el despliegue de Helios. Ese anuncio muestra una alternativa comercial. No aporta por sí solo un coste comparable para la carga SWE-2 de Cognition. [AMD / HPE](https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/)
+
+Los clientes también pueden seguir usando su infraestructura existente durante más tiempo. Esa opción evita una migración inmediata, aunque puede mantener una limitación de capacidad. Cuando el hardware antiguo ya satisface la demanda, el beneficio de una nueva generación depende de precios y costes evitables. Cuando hay una cola creciente, la capacidad adicional puede justificar un gasto superior si se demuestra que los trabajos terminan y se aceptan.
+
+Nuestra interpretación hasta 2028 es que NVIDIA puede ampliar su participación en el coste de cada instalación al ofrecer sistemas y redes integrados. La tesis gana fuerza si clientes de distintos sectores despliegan, utilizan y renuevan esas instalaciones después de medir resultados económicos. Se debilita si la capacidad queda sin utilizar, si las restricciones de energía retrasan la puesta en marcha o si alternativas comparables reducen el coste total.
+
+Los resultados publicados permiten observar ingresos y margen del proveedor. El caso Cognition permite identificar una carga y una referencia de rendimiento. El anuncio de Roche muestra una decisión de infraestructura compartida. Ninguna de esas evidencias publica una serie completa de costes por tarea aceptada para todos los clientes. La prueba económica sigue abierta y exige datos de operación que pertenecen a cada comprador.
+
+La señal que conviene seguir es una renovación o ampliación posterior a una comparación de costes con calidad y latencia equivalentes. Si el cliente reduce el coste por trabajo útil y mantiene la demanda, hay una razón operativa para ampliar. Si no alcanza el umbral de utilización o debe pagar por capacidad de respaldo durante más tiempo, el resultado puede cambiar de signo. Esa posibilidad hace que la tesis sea comprobable.
+
+Una señal temprana de riesgo aparece cuando los contratos de capacidad se firman antes de tener una fecha fiable de puesta en servicio. El responsable puede comparar el coste de reservar con antelación frente al coste de esperar y pagar más tarde. Debe considerar la posibilidad de que la demanda esperada llegue con retraso. La decisión depende de las condiciones de cancelación y de la capacidad de reasignar recursos.
+
+Para revisar la tesis, conviene separar tres niveles de evidencia. Las cuentas muestran ventas y obligaciones del proveedor. Los anuncios de clientes muestran instalaciones o pruebas identificables. Los resultados económicos de cada operador requieren precios, utilización y trabajo aceptado. Una mejora en uno de esos niveles no demuestra automáticamente una mejora en los otros. Una revisión periódica puede conservar esta separación y señalar qué dato falta para decidir.

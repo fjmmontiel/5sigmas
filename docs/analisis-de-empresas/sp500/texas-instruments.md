@@ -4,7 +4,7 @@ seo_title: Texas Instruments · Cómo aplica la IA
 description: Detectar posibles fallos que escapan a las pruebas · Prever rendimiento al transferir fabricación
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 video: texas-instruments-video.mp4
@@ -27,31 +27,152 @@ video_chapters:
   end: 54
 ---
 
+
 # Texas Instruments · Cómo aplica la IA
 
-**Corte de investigación:** 3 de diciembre de 2026.
+## Dos decisiones ante datos industriales
 
-**¿Qué casos de IA propia se pueden verificar en Texas Instruments?** Trabajos con coautores de TI han probado modelos con datos industriales de la empresa para detectar dispositivos en riesgo de fallo y prever el rendimiento al trasladar producción entre fábricas. Son dos experimentos aplicados a procesos propios. Su adopción en producción actual queda abierta. [TI y UT Dallas, experimento de pruebas analógicas/RF](https://personal.utdallas.edu/~gxm112130/papers/techcon22.pdf#page=1) · [Ahmadi y colaboradores de TI, IEEE, dic 2017](https://personal.utdallas.edu/~yiorgos.makris/papers/tcad17.pdf#page=1)
+Un responsable de calidad recibe un informe de dispositivos que pasaron las pruebas y después fueron devueltos. Otro equipo prepara una transferencia de fabricación y necesita estimar el rendimiento de las primeras obleas. Las escenas son hipotéticas. En ambas decisiones hay datos disponibles y consecuencias económicas distintas. Un descarte innecesario encarece la producción. Una previsión equivocada puede alterar el calendario de calificación.
 
+<figure>
+  <img src="/assets/images/texas-instruments/texas-instruments.jpg" width="1280" height="960" style="width:100%;max-width:1050px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Letrero de Texas Instruments en su sede de Dallas">
+  <figcaption>Letrero de Texas Instruments en Dallas en 2018. Contexto corporativo para el análisis de fabricación.<br><small><a href="https://commons.wikimedia.org/wiki/File:Texas_Instruments_Dallas_Headquarters_June_2018.jpg">Crazyblocks · Wikimedia Commons</a> · 2018-06-24 · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
+
+Texas Instruments participó con investigadores universitarios en estudios sobre esas dos preguntas. Uno examinó patrones de mediciones asociados a devoluciones. El otro comparó métodos para prever rendimiento entre fábricas. Los trabajos ofrecen resultados de evaluación con conjuntos concretos. Su antigüedad y sus límites importan al valorar qué se puede afirmar sobre el uso actual en producción.
+
+La compañía opera instalaciones de ensamblaje y prueba y dispone de equipos de análisis de fallos. Esa actividad produce registros con los que investigar la relación entre resultados de prueba y comportamiento posterior. La pregunta empresarial es cuánto mejora una decisión cuando se añade un modelo y cuánto cuesta equivocarse en cada dirección.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/recorrido.html", anim_shell="on") }}
 
-## Qué tenía antes de la IA generativa
+El registro de prueba y el de devolución corresponden a momentos distintos. Para relacionarlos, la empresa necesita conservar identificadores compatibles y una historia de cambios. Una devolución sin correspondencia verificable deja abierta la causa. Si solo se incluyen devoluciones fáciles de asociar, la muestra puede favorecer ciertos productos. El equipo debería contar los registros excluidos y explicar por qué faltan antes de extrapolar los resultados a toda la producción.
 
-TI opera sus centros de ensamblaje y prueba y documenta pruebas eléctricas durante el procesamiento de oblea y tras el encapsulado. Sus ingenieros también investigan los fallos devueltos mediante análisis físico y eléctrico. Esa infraestructura produce los datos que permiten comparar un método estadístico con resultados reales. [TI, ensamblaje y pruebas](https://www.ti.com/en-us/about-ti/worldwide-manufacturing/assembly-test) · [TI, análisis de fallos, 17 mar 2026](https://www.ti.com/en-us/quality-reliability/faqs/failure-analysis)
+## La base de comparación ya existe
 
-## Qué cambió en dos procesos
+Las pruebas industriales permiten aceptar o rechazar dispositivos de acuerdo con criterios establecidos. TI describe pruebas eléctricas durante el procesamiento de oblea y después del encapsulado. El análisis de fallos investiga las piezas devueltas y ayuda a entender qué ocurrió. Son procesos que aportan información de referencia para evaluar una propuesta estadística.
 
-**Proceso 1 · Detectar posibles fallos que escapan a las pruebas.** Los límites convencionales de prueba pueden dejar pasar dispositivos que después fallan. Un trabajo de TI y UT Dallas comparó mediciones de prueba en dos condiciones y buscó patrones atípicos mediante aprendizaje no supervisado. El conjunto industrial incluía más de 24.000 dispositivos, 19 obleas y 19 devoluciones de clientes. El análisis se centró en tres categorías de fallo y utilizó ejemplos sintéticos para compensar su escasez. La evaluación retrospectiva no establece una reducción de devoluciones en producción. [TI y UT Dallas, experimento de pruebas analógicas/RF](https://personal.utdallas.edu/~gxm112130/papers/techcon22.pdf#page=1) · [TI, análisis de fallos, 17 mar 2026](https://www.ti.com/en-us/quality-reliability/faqs/failure-analysis)
+Un límite de prueba puede dejar pasar un dispositivo que después falle. Endurecer todos los límites puede descartar piezas que funcionarían correctamente. La decisión económica combina el coste de probar, el coste de un rechazo innecesario y el de un fallo que llega al cliente. Las proporciones importan tanto como el número absoluto de casos.
 
-**Proceso 2 · Prever rendimiento al transferir fabricación.** Frente a estimar rendimiento por simulación, un trabajo con coautores de TI combinó medidas de producción de dos fábricas y dos generaciones de un transceptor de 65 nm. En la tabla I, la selección de variables redujo el error de previsión de rendimiento de oblea un 12 % y un 17 % relativos en cada fábrica, frente al modelo con todas las mediciones. Son resultados de validación del estudio. No equivalen a mejoras de rendimiento productivo. [Ahmadi y colaboradores de TI, IEEE, dic 2017](https://personal.utdallas.edu/~yiorgos.makris/papers/tcad17.pdf#page=1)
+Para valorar un modelo hay que conservar la política de aceptación de partida. Si cambia al mismo tiempo que el modelo, una caída de devoluciones puede proceder de criterios más estrictos. Una comparación útil separa el efecto del cambio de política y observa cuántas piezas adicionales se rechazan.
 
-## Quién captura valor y qué se puede medir
+En la práctica, el coste de un fallo depende de cuándo se descubre. Una devolución puede exigir sustituir un componente, investigar la causa y revisar otras unidades del mismo lote. El coste de descartar una pieza buena aparece antes y puede afectar al rendimiento de la línea. Cada producto tiene una combinación diferente de estos costes. Una evaluación financiera necesita estimaciones del responsable de calidad y del equipo de operaciones, con un periodo definido.
 
-En el tercer trimestre de 2026 TI publicó 6.060 millones de USD de ingresos y unos 2.430 millones de beneficio neto. Para los casos estudiados, importarían los defectos escapados y el coste por chip probado, además del tiempo y error de estimar rendimiento en una transferencia. Las fuentes no vinculan esos experimentos con mejoras contables o despliegue actual. [TI, resultados 3T 2026, 21 oct](https://investor.ti.com/node/38631/pdf#page=1) · [TI y UT Dallas, experimento de pruebas analógicas/RF](https://personal.utdallas.edu/~gxm112130/papers/techcon22.pdf#page=1) · [Ahmadi y colaboradores de TI, IEEE, dic 2017](https://personal.utdallas.edu/~yiorgos.makris/papers/tcad17.pdf#page=1)
+El trabajo identifica una pregunta de calidad con pocos eventos observados. Una categoría con dos devoluciones puede parecer bien cubierta si se identifican ambas, y aun así dejar una incertidumbre considerable sobre el siguiente lote. La frecuencia histórica tampoco establece la frecuencia futura si cambia la mezcla de productos. Para tomar una decisión comercial interesa conocer el intervalo plausible de resultados y el coste de revisar los casos señalados. Un piloto posterior debería conservar los resultados de todas las piezas examinadas, incluidas las que siguen en servicio sin una devolución conocida.
 
-## Qué puede cambiar hasta 2028
+## Qué encontró el estudio de pruebas
 
-Hasta 2028 se podría evaluar la detección en lotes posteriores separados del entrenamiento, frente a límites eléctricos y reglas estadísticas, midiendo tanto falsos descartes como fallos que escapan. Para el segundo caso, comparar simulación y modelos sobre varias transferencias permitiría medir error por lote, tiempo hasta calificación y coste de decisiones incorrectas. [TI y UT Dallas, experimento de pruebas analógicas/RF](https://personal.utdallas.edu/~gxm112130/papers/techcon22.pdf#page=1) · [Ahmadi y colaboradores de TI, IEEE, dic 2017](https://personal.utdallas.edu/~yiorgos.makris/papers/tcad17.pdf#page=1) · [TI, ensamblaje y pruebas](https://www.ti.com/en-us/about-ti/worldwide-manufacturing/assembly-test)
+Un trabajo de TI y la Universidad de Texas en Dallas estudió mediciones de más de 24.000 dispositivos en dos condiciones de prueba. El conjunto incluía 19 obleas y 19 devoluciones de clientes. Los investigadores analizaron patrones atípicos mediante aprendizaje no supervisado. La escasez de devoluciones limitó el análisis a tres categorías con información suficiente.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/avisos.html", anim_shell="on") }}
+
+El trabajo empleó ejemplos sintéticos para compensar la escasez de observaciones de ciertas categorías. Esos ejemplos ayudan a construir la evaluación, mientras que las devoluciones reales siguen siendo una referencia limitada. El conjunto disponible no representa necesariamente la mezcla de productos, periodos y fábricas que TI opera hoy.
+
+El estudio fue retrospectivo. Permite preguntar si los datos contienen señales asociadas con dispositivos devueltos. No demuestra una reducción de devoluciones después de implantar el método en una línea. Para establecerla haría falta observar lotes posteriores y contar tanto los fallos que escapan como los dispositivos buenos descartados.
+
+El conjunto del estudio contiene muchas mediciones y pocas devoluciones. Ese desequilibrio exige cuidado al interpretar porcentajes de acierto. Un método que acepte todas las piezas podría acertar en la gran mayoría de observaciones y omitir precisamente los casos costosos. La evaluación necesita mostrar por separado cuántas devoluciones conocidas identifica y cuántas piezas sanas señala para revisión. La incertidumbre de las tasas debe acompañar al resultado, especialmente cuando una categoría contiene pocos ejemplos reales.
+
+El coste de una devolución puede variar según la aplicación del cliente y las obligaciones comerciales. Una media general puede ocultar un pequeño grupo de casos con costes elevados. Para comparar políticas, el equipo puede presentar un escenario central y otros con costes distintos, manteniendo las frecuencias observadas separadas de las supuestas. Si la decisión cambia con una variación pequeña del coste unitario, conviene obtener más evidencia antes de ampliar el método. La política debe revisarse cuando cambian los contratos o la mezcla de clientes.
+
+El umbral de revisión puede cambiar con la capacidad disponible del equipo. Si cada señal requiere una comprobación humana, una cola grande puede retrasar la liberación de lotes. La cuenta debe incluir ese tiempo y el coste de mantener capacidad de revisión durante picos. El equipo puede comparar una política que remite pocos casos con otra que remite más y observar qué ocurre con las decisiones finalmente confirmadas. La utilidad del modelo depende del proceso que convierte su señal en una decisión de calidad.
+
+## El coste de dos errores
+
+Supongamos una evaluación hipotética de 100.000 dispositivos. Una política deja escapar diez fallos y descarta veinte piezas buenas. Otra deja escapar seis y descarta cuarenta. Si cada fallo que llega al cliente cuesta 500 dólares y cada falso descarte cuesta diez, la segunda evita 2.000 dólares de fallos y añade 200 de descartes.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/coste.html", anim_shell="on") }}
+
+La segunda política exige además 900 dólares de trabajo y capacidad de prueba. El saldo es positivo en 900 dólares. Si el coste de cada fallo fuese 200 dólares, el ahorro por cuatro fallos sería 800 y el saldo pasaría a −300. Las cifras son supuestos y no estimaciones de costes de TI.
+
+El ejemplo muestra por qué una tasa de detección aislada resulta insuficiente. Una política puede encontrar más casos y consumir demasiado rendimiento útil. Otra puede reducir devoluciones con un coste adicional razonable cuando el impacto de cada fallo es alto. La comparación debe utilizar costes y frecuencias compatibles con el producto y el periodo.
+
+La muestra histórica no permite trasladar una tasa observada directamente a una fábrica futura. La mezcla de productos, los criterios de prueba y las condiciones de fabricación pueden cambiar. Una prueba independiente debería conservar la separación entre los datos utilizados para ajustar el método y los empleados para evaluar el resultado. También debería informar del número de lotes y de las fechas que cubre cada conjunto. Esa información permite valorar si la mejora se mantiene fuera de la muestra original.
+
+La transferencia introduce un problema de comparabilidad. Una medición con el mismo nombre puede tener una distribución diferente en la fábrica de destino. El equipo debe comprobar la definición de cada variable y su disponibilidad en el momento de la decisión. Si una variable solo se conoce después de calificar el lote, utilizarla en una evaluación retrospectiva puede mejorar artificialmente la previsión. La prueba prospectiva debe usar únicamente información disponible cuando el responsable necesita decidir.
+
+La comparación de fábricas puede incorporar varias referencias. Una simulación aporta una estimación con sus propios supuestos. Un modelo basado en mediciones utiliza información que ya se ha obtenido en producción. La selección de variables introduce otra diferencia dentro de esa segunda familia. Si se comparan directamente los extremos, parte de la mejora puede proceder de disponer de datos nuevos. Conviene registrar qué información recibe cada método y en qué fecha está disponible. Esa distinción ayuda a estimar si una ventaja puede repetirse cuando se inicia una transferencia con menos datos.
+
+## Una previsión entre fábricas
+
+El segundo trabajo, publicado en IEEE en 2017 con coautores de TI, estudió previsiones de rendimiento al trasladar fabricación y entre generaciones de diseño. Los investigadores combinaron mediciones de producción de dos fábricas y dos generaciones de un transceptor de 65 nm. La cuestión era cuánto ayudan los datos disponibles a estimar el resultado de una oblea.
+
+En la tabla I, la selección de variables redujo el error de previsión de rendimiento de oblea un 12 % en la fábrica A y un 17 % en la B, en términos relativos. La referencia fue un modelo entrenado con todas las mediciones. La ecuación 39 define la reducción respecto al error de esa referencia. El porcentaje describe error de previsión, sin implicar un aumento equivalente del rendimiento de fabricación.
+
+Una previsión mejor puede ayudar a decidir cuándo una transferencia está suficientemente caracterizada. El resultado depende del coste de esperar y del coste de decidir con información incompleta. Si una nueva fábrica produce datos diferentes, la precisión histórica puede caer. El responsable necesita una estimación de incertidumbre además del valor central.
+
+En el ejemplo de 100.000 piezas, los importes son costes incrementales para el periodo de la prueba. Si las devoluciones llegan meses después, el equipo debe esperar a que madure el seguimiento para comparar las políticas. La tasa de devolución temprana puede infravalorar el coste final. Una decisión provisional puede incorporar varios escenarios de coste y señalar qué observación posterior cambiaría la conclusión. El valor de reducir la incertidumbre depende del volumen que se vaya a fabricar.
+
+El coste de una previsión incorrecta puede aparecer en dos direcciones. Una estimación demasiado optimista puede adelantar una decisión que después requiere revisión. Una demasiado prudente puede retrasar trabajo que ya podía avanzar. Los responsables deberían registrar ambas situaciones y el coste de la respuesta adoptada. El ahorro de jornadas del ejemplo supone que los responsables pueden utilizar ese tiempo y que el nivel de calidad se mantiene durante todo el periodo.
+
+## Una cuenta para la transferencia
+
+Consideremos una transferencia hipotética con diez lotes de validación. El método de referencia requiere dos jornadas de ingeniería adicionales por lote para aclarar discrepancias. Una alternativa reduce ese trabajo a una jornada y añade 12.000 dólares de coste de preparación y seguimiento. A 1.500 dólares por jornada, las diez jornadas liberadas valen 15.000 dólares. El saldo es de 3.000.
+
+Si la alternativa solo evita media jornada por lote, libera cinco jornadas por 7.500 dólares. Tras el coste adicional, el saldo queda en −4.500. El punto de equilibrio es de ocho jornadas, o 0,8 por lote. Son cifras ilustrativas y no corresponden a la validación del estudio de 2017.
+
+La cuenta necesita separar horas recuperadas de ahorro de caja. Si los ingenieros siguen en nómina, la ventaja puede aparecer como capacidad para atender otras transferencias. Si se evitan servicios externos o turnos adicionales, parte del efecto puede convertirse en gasto evitado. El valor depende de lo que el equipo pueda hacer con el tiempo disponible.
+
+Una transferencia puede requerir semanas de trabajo entre ingeniería, calidad y operaciones. El coste de esperar depende de si existe una alternativa de suministro durante ese periodo. Una previsión más precisa puede reducir revisiones, aunque la decisión final siga exigiendo evidencia adicional. Para medir ese efecto conviene registrar cuándo estuvo disponible la información y cuándo se tomó la decisión. Una previsión emitida después de la decisión puede ser exacta y tener poco valor para el calendario.
+
+El informe trimestral ofrece una referencia de escala para el gasto industrial, aunque sus partidas reúnen numerosos productos y centros. Una iniciativa puede reducir la necesidad de revisión en una fábrica y exigir inversión adicional en otra. La conciliación con las cuentas necesitaría identificar gastos evitados, nuevas licencias y cambios de inventario. Los ingresos consolidados no permiten reconstruir esa cuenta a partir de las cifras de los artículos científicos.
+
+## Qué dicen las cuentas de TI
+
+En el tercer trimestre de 2026 TI comunicó ingresos de 6.060 millones de dólares y beneficio neto de 2.430 millones. La empresa señaló crecimiento en áreas industriales, automoción y centros de datos. Son cifras del conjunto del negocio. Los estudios históricos no proporcionan una conciliación con el margen ni una medida del ahorro atribuible a sus métodos.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/escala.html", anim_shell="on") }}
+
+El gasto industrial incluye inversiones que pueden durar varios años. Una reducción de error de previsión puede mejorar una decisión sin generar ingresos identificables en el trimestre. Del mismo modo, una mejora de calidad puede evitar costes futuros que no aparecen como una línea separada. Para valorar el efecto hacen falta registros del proceso y una referencia comparable.
+
+La evolución comercial puede responder a demanda, mezcla de productos y utilización de capacidad. Esas variables también afectan al coste unitario de fabricación. Atribuir el crecimiento de ventas a los dos estudios exigiría evidencia adicional sobre despliegue y resultados en las instalaciones actuales.
+
+Las cifras del estudio de previsión se refieren a una reducción relativa del error. Si un error hipotético fuese del 10 %, una reducción relativa del 12 % lo llevaría al 8,8 %. La diferencia sería de 1,2 puntos porcentuales. Este ejemplo aritmético ayuda a interpretar el indicador y no reproduce los errores observados en el trabajo. Una comparación debe especificar siempre la medida original y la referencia utilizada.
+
+La revisión humana necesita criterios y responsables claros. Una señal puede justificar una comprobación adicional sin determinar por sí sola el destino de una pieza. El equipo debe registrar la decisión final y el motivo de cualquier excepción. Si los revisores conocen la salida del modelo, su juicio puede verse influido por ella. Una muestra revisada de forma independiente ayuda a estimar ese efecto y permite comparar decisiones bajo un criterio común.
+
+## Gobierno de la evidencia
+
+Los datos industriales pueden incluir información sensible sobre productos, clientes y procesos. Los responsables deben establecer quién puede consultar registros, cómo se relacionan los lotes y qué versiones de las mediciones se conservan. Una corrección de datos posterior al análisis puede alterar la interpretación de una previsión.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/resultado.html", anim_shell="on") }}
+
+La separación entre entrenamiento y validación importa cuando se busca estimar comportamiento futuro. Una prueba con lotes posteriores puede revelar cambios que una comparación retrospectiva no detecta. Los criterios de aceptación deben fijarse antes de observar los resultados. También conviene conservar la tasa de casos enviados a revisión humana.
+
+El responsable de calidad necesita conocer las consecuencias de ambos errores. Una señal que merece revisión en un producto de alto coste puede tener otro umbral económico en un producto de gran volumen. Cualquier cambio de criterio debe quedar asociado a su periodo y a los productos afectados.
+
+El seguimiento de un producto nuevo necesita una referencia de coste que refleje su volumen previsto. Un pequeño aumento de descartes puede resultar material en una línea de gran escala. Para una familia de menor volumen, el coste de implantar y mantener una evaluación puede dominar la cuenta. La decisión debería considerar ambos escenarios sin trasladar automáticamente el resultado de una categoría a otra.
+
+El seguimiento puede comenzar con un informe por periodo y familia de producto. Para calidad, el informe relacionaría las unidades probadas con los descartes confirmados y las devoluciones conocidas. Para transferencias, reuniría el error de previsión y las jornadas de revisión. Cada informe necesita indicar cuántos casos siguen abiertos y cuáles carecen de seguimiento. Una reducción aparente puede deberse a que las observaciones más recientes todavía no han tenido tiempo de generar una devolución.
+
+## Cómo comprobar los dos resultados
+
+Para la detección, una evaluación posterior puede comparar límites existentes con una política que incorpore la puntuación del modelo. Debe contar dispositivos examinados, descartes confirmados, falsos descartes y devoluciones posteriores. El periodo de seguimiento tiene que permitir observar las devoluciones que llegan con retraso. La muestra histórica de 19 devoluciones hace especialmente importante la incertidumbre.
+
+Para la previsión, el equipo puede comparar error por lote, tiempo hasta calificación y recursos de revisión en varias transferencias. El modelo con todas las mediciones ofrece una referencia distinta de la simulación tradicional. Separar ambas comparaciones evita atribuir a la selección de variables toda la diferencia entre enfoques.
+
+Una prueba que confirme ventajas en un único producto ofrece evidencia limitada para el resto del parque. La ampliación necesita observar otras familias y condiciones de demanda. Si la mejora desaparece en lotes posteriores o aumenta el coste de revisar excepciones, el equipo tendría motivos para conservar el método anterior.
+
+En las previsiones de transferencia conviene conservar la distribución de errores además de su promedio. Un error grande en un lote crítico puede retrasar la calificación aunque el promedio anual mejore. El equipo puede fijar límites de aceptación por categoría y registrar cuántos lotes requieren revisión. La comparación con el método anterior debe aplicar las mismas reglas de calificación para que una aceleración no se explique por un cambio en el criterio.
+
+La comparación de inversiones requiere distinguir una prueba puntual de un servicio que debe mantenerse. El equipo puede presupuestar la revisión de datos, la actualización de criterios y la formación de responsables. Si el método requiere mucho trabajo para cada nueva familia, el coste de extenderlo puede superar el observado en la primera muestra. Registrar ese esfuerzo permite valorar la repetibilidad del resultado antes de comprometer una ampliación mayor.
+
+Para una decisión de inversión, los dos casos requieren responsables distintos. Calidad sigue las devoluciones y el coste de revisión. Ingeniería sigue los plazos de calificación y las horas dedicadas a investigar discrepancias. Finanzas puede conciliar los gastos evitables con los presupuestos correspondientes. Una presentación conjunta debe conservar esas diferencias y evitar sumar horas y devoluciones sin asignarles un valor explícito. El resultado más útil sería una serie que permita revisar cada supuesto cuando cambie el producto o la demanda.
+
+## Qué observar hasta 2028
+
+Los estudios muestran preguntas que pueden formularse con datos industriales. Para establecer una ventaja actual harían falta resultados posteriores por producto, fábrica y periodo, acompañados del coste de las decisiones. La comparación debería conservar el denominador de cada indicador y distinguir resultados de validación de resultados en operación.
+
+El seguimiento de devoluciones tiene un horizonte distinto del de una prueba de laboratorio. Una previsión de rendimiento puede evaluarse antes, cuando se conocen los resultados de la oblea. Mantener ambos calendarios permite entender qué evidencia llega primero y qué incertidumbre permanece.
+
+Una decisión de ampliar el uso estaría mejor respaldada si la mejora persistiera con lotes nuevos y bajo costes completos comparables. Los ingresos actuales sitúan la escala de TI. La prueba económica sigue siendo el coste de obtener una pieza aceptada y de tomar una decisión de transferencia con información suficiente.
+
+Los responsables pueden documentar una decisión de mantener el método anterior para ciertas familias. Esa decisión aporta información sobre los límites de aplicación. Una evaluación completa incluiría el coste de implantar el modelo, conservar registros y revisar sus resultados. El beneficio observado en una muestra histórica sirve para formular una hipótesis de trabajo. La decisión de escalar requiere comprobarla en el entorno y periodo en que se utilizará.
+
+## Fuentes y alcance
+
+[TI y UT Dallas, Reducing Underkill](https://personal.utdallas.edu/~gxm112130/papers/techcon22.pdf#page=1) · [Ahmadi y colaboradores, IEEE, tabla I](https://personal.utdallas.edu/~yiorgos.makris/papers/tcad17.pdf#page=10)
+
+[TI, ensamblaje y prueba](https://www.ti.com/en-us/about-ti/worldwide-manufacturing/assembly-test) · [TI, análisis de fallos](https://www.ti.com/en-us/quality-reliability/faqs/failure-analysis) · [TI, resultados Q3 2026](https://investor.ti.com/node/38631/pdf#page=1)
+
+**Corte de investigación** 21 de diciembre de 2026. Los ejemplos económicos son hipotéticos. Los estudios citados presentan evaluaciones históricas y no acreditan despliegue actual.
 
 [Ver todos los análisis](../index.md)
