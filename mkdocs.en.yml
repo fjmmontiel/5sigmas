@@ -25,7 +25,7 @@ theme:
 
 extra:
   # Browser titles for chapters with immutable release receipts.
-  chapter_titles:
+  chapter_titles_en:
     series/modelos-razonadores/02-fallos.md: "Why reasoning models fail: shortcuts and cascading errors"
     series/modelos-razonadores/03-test-time-compute.md: "Test-time compute: balancing accuracy, cost and latency"
     series/datacenters-espacio/04-huella-real-datacenter.md: "How to measure data center energy, water and material use"
