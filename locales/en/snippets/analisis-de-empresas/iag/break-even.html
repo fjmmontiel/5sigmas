@@ -1,0 +1,25 @@
+<div class="iag-return" data-demo="iag-return" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.iag-return) {
+ :scope { --blue:#3047aa; --paper:#f5f7fc; --ink:#14213a; --edge:#9ca9bd; padding:clamp(16px,4vw,36px); background:var(--paper); color:var(--ink); border-top:4px solid var(--blue); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.15; margin:0 0 .75rem; }
+ p { margin:.7rem 0; line-height:1.4; }
+ .ledger { display:grid; grid-template-columns:repeat(10,1fr); gap:4px; margin:1rem 0; }
+ .ledger i { height:2.4rem; border:1px solid var(--blue); background:var(--blue); }
+ .ledger i:last-child { background:repeating-linear-gradient(130deg, transparent 0 5px,var(--blue) 5px 7px); }
+ .pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:1rem; }
+ .pair p { margin:0; border-top:1px solid var(--edge); padding-top:.6rem; }
+ strong { display:block; font-size:1.3rem; }
+ .source { font-size:.75rem; }
+}
+[data-md-color-scheme="slate"] .iag-return { --paper:#101827; --ink:#edf1ff; --blue:#adbdff; --edge:#667590; }
+</style>
+<h3>How many connections cover the cost?</h3>
+<p>Illustration per 10,000 connecting passengers. Each block represents one connection saved at a net saving of €200.</p>
+<div class="ledger" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="pair">
+<p><strong>9 connections · −€200</strong>The nine solid blocks cover €1,800 of the €2,000 cost.</p>
+<p><strong>10 connections · €0</strong>The hatched block covers the final €200. The missed connection rate falls by 0.10 percentage points.</p>
+</div>
+<p class="source">Illustrative calculation using our own assumptions. IAG has not reported these costs or this outcome.</p>
+</div>

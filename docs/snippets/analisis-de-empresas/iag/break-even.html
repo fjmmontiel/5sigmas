@@ -1,0 +1,25 @@
+<div class="iag-return" data-demo="iag-return" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.iag-return) {
+ :scope { --blue:#3047aa; --paper:#f5f7fc; --ink:#14213a; --edge:#9ca9bd; padding:clamp(16px,4vw,36px); background:var(--paper); color:var(--ink); border-top:4px solid var(--blue); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.15; margin:0 0 .75rem; }
+ p { margin:.7rem 0; line-height:1.4; }
+ .ledger { display:grid; grid-template-columns:repeat(10,1fr); gap:4px; margin:1rem 0; }
+ .ledger i { height:2.4rem; border:1px solid var(--blue); background:var(--blue); }
+ .ledger i:last-child { background:repeating-linear-gradient(130deg, transparent 0 5px,var(--blue) 5px 7px); }
+ .pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:1rem; }
+ .pair p { margin:0; border-top:1px solid var(--edge); padding-top:.6rem; }
+ strong { display:block; font-size:1.3rem; }
+ .source { font-size:.75rem; }
+}
+[data-md-color-scheme="slate"] .iag-return { --paper:#101827; --ink:#edf1ff; --blue:#adbdff; --edge:#667590; }
+</style>
+<h3>¿Cuántos enlaces compensan el coste?</h3>
+<p>Ejemplo hipotético por cada 10.000 pasajeros en conexión. Cada bloque representa una conexión recuperada con un ahorro neto de 200 €.</p>
+<div class="ledger" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="pair">
+<p><strong>9 enlaces · −200 €</strong>Los nueve bloques sólidos cubren 1.800 € de los 2.000 € de coste.</p>
+<p><strong>10 enlaces · 0 €</strong>El bloque rayado cubre los últimos 200 €. La tasa de enlaces perdidos baja 0,10 puntos porcentuales.</p>
+</div>
+<p class="source">Cálculo propio con supuestos ilustrativos. IAG no ha comunicado estos costes ni este resultado.</p>
+</div>

@@ -1,0 +1,98 @@
+<div class="iag-stand" data-demo="iag-stand" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.iag-stand) {
+ :scope { --ink:#17243b; --bg:#f7f9fc; --line:#b7c3d4; --blue:#324ab2; --teal:#16786f; --warn:#934b12; background:var(--bg); color:var(--ink); border-top:4px solid var(--blue); padding:clamp(16px,3vw,30px); margin:1.6rem 0; font-family:Inter,"Segoe UI",sans-serif; }
+ * { box-sizing:border-box; }
+ h3 { font-size:clamp(22px,3vw,30px); line-height:1.16; color:inherit; margin:0 0 8px; }
+ p { color:inherit; margin:0 0 10px; line-height:1.45; }
+ .sub,.note { font-size:14px; }
+ .choices { position:relative; margin:16px 0; display:flex; flex-wrap:wrap; gap:8px; }
+ input { position:absolute; opacity:0; width:1px; height:1px; }
+ label { cursor:pointer; padding:9px 13px; border:1px solid var(--line); border-radius:6px; font-size:15px; font-weight:650; }
+ input:checked + label { background:color-mix(in srgb,var(--blue) 12%,var(--bg)); color:var(--ink); border-color:var(--blue); box-shadow:inset 0 -3px var(--blue); }
+ input:focus-visible + label { outline:3px solid var(--teal); outline-offset:3px; }
+ .panel { display:none; flex-basis:100%; }
+ #iag-near:checked ~ .near, #iag-remote:checked ~ .remote { display:block; }
+ .map { width:100%; display:block; background:color-mix(in srgb,var(--ink) 4%,transparent); border:1px solid var(--line); border-radius:8px; }
+ svg text { fill:var(--ink); font-family:inherit; font-size:15px; font-weight:600; }
+ .structure { fill:color-mix(in srgb,var(--blue) 12%,var(--bg)); stroke:var(--blue); stroke-width:1.5; }
+ .route { fill:none; stroke:var(--teal); stroke-width:4; stroke-linecap:round; stroke-dasharray:8 7; animation:iagStandFlow 1.4s linear infinite; }
+ .remote .route { stroke:var(--warn); }
+ @keyframes iagStandFlow { to { stroke-dashoffset:-30; } }
+ .metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:14px 0; }
+ .metric { border-left:3px solid var(--teal); padding-left:10px; }
+ .remote .metric:first-child { border-color:var(--warn); }
+ .metric strong { display:block; font-size:clamp(20px,3vw,27px); line-height:1.2; font-variant-numeric:tabular-nums; }
+ .metric span { font-size:14px; }
+ .timeline { border-top:1px solid var(--line); padding-top:12px; }
+ .track { height:16px; background:color-mix(in srgb,var(--ink) 9%,transparent); position:relative; margin:5px 0 8px; border-radius:3px; overflow:hidden; }
+ .track i { position:absolute; height:100%; left:var(--start); width:var(--length); background:var(--blue); }
+ .axis { display:flex; justify-content:space-between; font-size:12px; font-variant-numeric:tabular-nums; }
+ .track .arrival { width:3px; background:var(--teal); }
+ .track .wait { background:repeating-linear-gradient(135deg,transparent 0 4px,var(--warn) 4px 7px); }
+ .note { margin:12px 0 0; }
+ @media(max-width:640px) { svg text { font-size:18px; } }
+ @media(max-width:420px) { .metrics { grid-template-columns:1fr; } }
+ @media(prefers-reduced-motion:reduce) { .route { animation:none; } }
+}
+[data-md-color-scheme="slate"] .iag-stand { --ink:#e2e8f0; --bg:#0b1220; --line:#526176; --blue:#97a8ff; --teal:#61c5b9; --warn:#ffd18b; }
+</style>
+<h3>Un puesto cercano protege la conexión y puede retrasar otro avión</h3>
+<p class="sub">IAG · Ejemplo hipotético de asignación de puestos en un hub. Horas locales.</p>
+<div class="choices" role="group" aria-label="Selecciona el puesto para el primer avión">
+<input type="radio" name="iag-stand-choice" id="iag-near" checked><label for="iag-near">Puesto cercano</label>
+<input type="radio" name="iag-stand-choice" id="iag-remote"><label for="iag-remote">Puesto remoto</label>
+<section class="panel near">
+  <svg class="map" viewBox="0 0 480 212" role="img" aria-label="Ruta de pasajeros: Puesto cercano">
+    <rect class="structure" x="202" y="18" width="258" height="92" rx="8"/>
+    <text x="217" y="40">Terminal</text>
+    <text x="305" y="86">Puerta de salida</text>
+    <rect x="14" y="74" width="105" height="43" rx="6" fill="none" stroke="var(--line)"/>
+    <text x="20" y="68">Puesto cercano</text>
+    <rect x="14" y="151" width="105" height="43" rx="6" fill="none" stroke="var(--line)"/>
+    <text x="20" y="145">Puesto remoto</text>
+    <g transform="translate(40 98)" fill="var(--blue)" aria-hidden="true">
+      <path d="M0 -3 L22 -3 L31 -16 L36 -16 L31 -3 L46 -3 Q54 0 46 3 L31 3 L36 16 L31 16 L22 3 L0 3 L-5 9 L-9 9 L-6 0 L-9 -9 L-5 -9 Z"/>
+    </g>
+    <path class="route" d="M 94 98 L 220 98 L 220 58 L 418 58"/>
+    <circle cx="418" cy="58" r="5" fill="var(--teal)"/>
+    <text x="238" y="139">A pie</text>
+  </svg>
+  <div class="metrics">
+   <div class="metric"><span>Conexión</span><strong>10:14 · a tiempo</strong><span>Cierre de puerta a las 10:20.</span></div>
+   <div class="metric"><span>Segundo avión</span><strong>Espera 14 min</strong><span>Llega a las 10:08</span></div>
+  </div>
+  <div class="timeline"><p><b>Ocupación del puesto cercano</b></p>
+  <div class="track" aria-hidden="true"><i style="--start:6.667%;--length:66.667%"></i></div>
+  <p class="sub">Espera del segundo avión</p><div class="track" aria-hidden="true"><i class="wait" style="--start:26.667%;--length:46.666%"></i></div>
+  <div class="axis" aria-hidden="true"><span>10:00</span><span>10:15</span><span>10:30</span></div>
+  <p class="sub">El primer avión ocupa el puesto cercano de 10:02 a 10:22. El segundo llega a las 10:08 y espera hasta las 10:22.</p></div>
+  </section>
+<section class="panel remote">
+  <svg class="map" viewBox="0 0 480 212" role="img" aria-label="Ruta de pasajeros: Puesto remoto">
+    <rect class="structure" x="202" y="18" width="258" height="92" rx="8"/>
+    <text x="217" y="40">Terminal</text>
+    <text x="305" y="86">Puerta de salida</text>
+    <rect x="14" y="74" width="105" height="43" rx="6" fill="none" stroke="var(--line)"/>
+    <text x="20" y="68">Puesto cercano</text>
+    <rect x="14" y="151" width="105" height="43" rx="6" fill="none" stroke="var(--line)"/>
+    <text x="20" y="145">Puesto remoto</text>
+    <g transform="translate(40 174)" fill="var(--blue)" aria-hidden="true">
+      <path d="M0 -3 L22 -3 L31 -16 L36 -16 L31 -3 L46 -3 Q54 0 46 3 L31 3 L36 16 L31 16 L22 3 L0 3 L-5 9 L-9 9 L-6 0 L-9 -9 L-5 -9 Z"/>
+    </g>
+    <path class="route" d="M 94 174 L 158 174 L 158 98 L 220 98 L 220 58 L 418 58"/>
+    <circle cx="418" cy="58" r="5" fill="var(--teal)"/>
+    <text x="238" y="139">En autobús</text>
+  </svg>
+  <div class="metrics">
+   <div class="metric"><span>Conexión</span><strong>10:23 · puerta cerrada</strong><span>Cierre de puerta a las 10:20.</span></div>
+   <div class="metric"><span>Segundo avión</span><strong>Accede a las 10:08</strong><span>Sin espera</span></div>
+  </div>
+  <div class="timeline"><p><b>Puesto cercano · segundo avión</b></p>
+  <div class="track" aria-hidden="true"><i class="arrival" style="--start:26.667%;--length:3px"></i></div>
+  <div class="axis" aria-hidden="true"><span>10:00</span><span>10:15</span><span>10:30</span></div>
+  <p class="sub">El primer avión ocupa un puesto remoto de 10:03 a 10:25. El segundo usa el cercano desde las 10:08.</p></div>
+  </section>
+</div>
+<p class="note">Supuestos ilustrativos, sin datos operativos de IAG. Llegada a las 10:00. El pasajero llega a la terminal a las 10:02 desde el puesto cercano o a las 10:11 desde el remoto. Desde allí tarda 12 min a pie hasta la puerta. La espera del segundo avión supone que no hay otro puesto compatible disponible.</p>
+</div>
