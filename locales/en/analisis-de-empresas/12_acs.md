@@ -7,7 +7,7 @@ seo_title: "ACS: building for AI and using it on the jobsite"
 
 # ACS: building for AI and using it on the jobsite
 
-**Evidence cut-off · 11 December 2026**
+**Evidence cut-off · 11 December 2026 · Louisiana update, 21 December 2026**
 
 ## The Texas agreement opens up two businesses
 
@@ -51,7 +51,7 @@ The table draws on September results and the Capital Markets Day presentation. E
 
 ## From winning an order to delivering capacity
 
-**Company statements.** ACS included the expansion of Meta’s Richland Parish campus from 2 to 5 GW of planned IT capacity in its awards. Turner identifies DPR Construction and Mortenson as partners on the build. The capacity applies to the customer’s campus. The companies give no public breakdown of individual contractors’ contract values. Entergy reported regulatory approval for generation and transmission investments tied to the project. Its August 2025 announcement projected late 2028 for two new local generating units and the end of 2029 for a third elsewhere. For an adjacent data centre of a Meta subsidiary, Entergy applied in 2026 to certify 5,278 MW of additional generation. The Louisiana commission scheduled consideration of that application for 16 December 2026, after this dossier’s cut-off. The requested MW measure generation capacity. Commissioning of the campus’s 5 GW of IT capacity requires its own evidence. [A1] · [A7] · [A8] · [A12] · [A13]
+**Company statements.** ACS included the expansion of Meta’s Richland Parish campus from 2 to 5 GW of planned IT capacity in its awards. Turner identifies DPR Construction and Mortenson as partners on the build. The capacity applies to the customer’s campus. The companies give no public breakdown of individual contractors’ contract values. Entergy reported regulatory approval for generation and transmission investments tied to the project. Its August 2025 announcement projected late 2028 for two new local generating units and the end of 2029 for a third elsewhere. For an adjacent data centre of a Meta subsidiary, Entergy applied in 2026 to certify 5,278 MW of additional generation. Entergy reports that the Louisiana commission approved the settlement on 16 December 2026. The requested MW measure generation capacity. Commissioning of the campus’s 5 GW of IT capacity requires its own evidence. [A1] · [A7] · [A8] · [A12] · [A13]
 
 **Company statements.** Coravel is a 50–50 joint venture between ACS and BlackRock’s Global Infrastructure Partners. In July 2026, it announced a long-term contract with an unnamed customer for about 140 MW of critical IT load in Dallas-Fort Worth, with rights to about 100 MW of future expansion. Turner would build it in phases, with staggered service dates through 2028. The platform reported 1.2 GW of IT load in its initial development portfolio. A signed lease, expansion rights and projects in development represent different levels of commitment. [A6]
 
@@ -73,7 +73,7 @@ The table draws on September results and the Capital Markets Day presentation. E
 
 **Documented fact.** Fort Worth's municipal report lists Hicks Field as under construction, with 70 MW scalable to 350 MW. The DFW15 state filing, registered on 3 December, describes four data halls and projected dates from January 2027 to May 2029. Those records provide outside evidence of projects in the area. Neither maps the capacity or dates to the three facilities in the 140 MW lease. The registration also leaves commissioning unverified. [A14] · [A15]
 
-**Documentary comparison.** Louisiana discloses more about how grid risk would be allocated. The proposed settlement in docket U-37882 provides for customer contributions to specified interconnection and transmission costs, guarantees and charge adjustments if the supply plan changes. If the customer exits, the utility would have to seek an alternative use for capacity and explain the treatment of residual assets. The revised 16 December agenda lists a possible vote. At the research cut-off, the settlement remained a proposal with redacted sections and attachments. [A16] · [A17]
+**Documentary comparison.** Louisiana discloses more about how grid risk would be allocated. The proposed settlement in docket U-37882 provides for customer contributions to specified interconnection and transmission costs, guarantees and charge adjustments if the supply plan changes. If the customer exits, the utility would have to seek an alternative use for capacity and explain the treatment of residual assets. The public proposal contains redactions. The agenda records the planned vote. Entergy’s regulatory update records the outcome. [A16] · [A17] · [A12]
 
 **Our interpretation.** Dallas discloses a commercial commitment while keeping its terms private. Louisiana lets readers trace who would fund parts of a grid expansion and what exposure could remain in the regulated system. These are different views of schedule risk. Judging ACS by orders or megawatts alone erases the difference between having demand, being able to serve it and getting paid for it.
 
@@ -103,6 +103,12 @@ The table draws on September results and the Capital Markets Day presentation. E
 **The shaft without the assistant.** To assess value, reconstruct the alternative: find the current policy in the manual, check the shaft conditions with the safety lead and record the authorisation. SafeT Coach can shorten the search and prepare that conversation. If a material site detail is missing, a fluent answer may increase review work or encourage a wrong classification. The comparison should count both professionals' time, cases returned for missing information, and errors that reach an authorisation. The published account ends at the conversation with the trade partner's safety manager. [A5]
 
 **Proposed controls.** A persuasive answer might cite a valid rule for a different setting or depend on an incomplete description of the site. The cost of the error varies with the hazard. An evaluation should check agreement with current procedures and measure material errors, escalation and corrections separately. Turner describes the underlying policies. The release gives no basis for identifying the model provider, query retention policy, update frequency or process for withdrawing a faulty answer. [A5]
+
+### When a faster answer costs more time
+
+Imagine two supervisors reviewing the same archived case. One starts with an indexed manual, the other with SafeT Coach. The assistant finds the right paragraph immediately but misses a site condition. The subcontractor spots the omission and sends the question back. Stop the clock at the first answer and the assistant wins. Stop it at a defensible decision and the ranking could reverse.
+
+**Proposed audit.** Give independent teams comparable past cases, including some with a crucial fact missing. Have a reviewer who cannot see which tool was used judge the final record. On incomplete cases, count how often the team asked for the missing fact. On complete cases, compare material errors per decision. Count both professionals’ time across all assigned cases, including rework and unresolved cases. Report unresolved cases separately so that dropping difficult questions cannot improve the score. Turner has not published this comparison. [A5]
 
 {{ include_html("snippets/analisis-de-empresas/acs/evidencia-safet.html", anim_shell="on") }}
 
@@ -139,7 +145,7 @@ The table draws on September results and the Capital Markets Day presentation. E
 [A9]: https://pressroom.grupoacs.com/en/news/acs-sets-2030-growth-strategy-to-capture-global-infrastructure-investment-supercycle "ACS, Capital Markets Day, 12 November 2026"
 [A10]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bb3df39b2-7602-4042-86d2-e8be7dabd425%7D "ACS, Capital Markets Day, printed pp. 30 and 33"
 [A11]: https://www.turnerconstruction.com/uploads/Case-Study-in-Innovation-Rockefeller-University-River-Campus.pdf#page=4 "Turner, Rockefeller University case study, pp. 4–7"
-[A12]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=6PaAyqAncwA%3D#page=1 "Louisiana Public Service Commission, U-37882-A"
+[A12]: https://investors.entergy.com/investors/regulatory-and-other-information-1/regulatory-and-other-information/ "Entergy, 2026-12-16, U-37882"
 [A13]: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=vuPR4bwXjsw%3D#page=3 "Louisiana Public Service Commission, U-37882"
 
 [A14]: https://www.fortworthtexas.gov/files/assets/public/v/1/city-manager/documents/data-centers/11-10-2026-data-center-infrastructure-commission-final-report.pdf#page=9
