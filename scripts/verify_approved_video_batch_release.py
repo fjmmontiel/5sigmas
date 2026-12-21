@@ -112,7 +112,7 @@ def main():
     for path, _ in release_objects().values()
     if path.relative_to('site').as_posix().startswith('en/')
    }
-   assert len(company) == 86, ('company_english_media_count', len(company))
+   assert len(company) == 95, ('company_english_media_count', len(company))
    expected_additions = (expected | company) - old.keys()
    assert added == expected_additions, (
     'english_media_additions',

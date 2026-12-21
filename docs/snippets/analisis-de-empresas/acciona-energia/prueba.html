@@ -1,0 +1,25 @@
+<div class="acciona-energia-prueba" data-demo="acciona-energia-prueba" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.acciona-energia-prueba) {
+ :scope { --paper:#eff8fd; --ink:#17263d; --navy:#245393; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+
+}
+[data-md-color-scheme="slate"] .acciona-energia-prueba { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+
+ @scope (.acciona-energia-prueba) {
+ }
+
+ @scope (.acciona-energia-prueba) {
+ .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
+ .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
+ .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
+ @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ }
+</style>
+<h3>El registro que falta</h3>
+<p>Propuesta de evaluación por intervalo.</p>
+<div class="ledger"><div>01 · Parque<strong>Disponible</strong>Potencia posible con el viento y las máquinas en servicio.</div><div>02 · Red<strong>Admisible</strong>Límite aprobado y otras restricciones vigentes.</div><div>03 · Contador<strong>Entregada</strong>Energía medida y motivo de cada reducción.</div><div>04 · Comparación<strong>Adicional</strong>Diferencia frente al control anterior con las mismas condiciones.</div></div>
+</div>

@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.650 --> 00:00:06.250
+Con el mismo viento, dos parques pueden producir distinto.
+
+00:00:06.250 --> 00:00:12.050
+Si baja el precio, uno podría reducir su producción.
+
+00:00:12.050 --> 00:00:18.000
+¿Cuánta potencia llegará a la red?
+
+00:00:18.650 --> 00:00:24.250
+Red Eléctrica estudia la respuesta de cada instalación.
+
+00:00:24.250 --> 00:00:30.050
+Identifica las que reaccionan al precio.
+
+00:00:30.050 --> 00:00:36.000
+Para cada una estima un umbral.
+
+00:00:36.650 --> 00:00:42.250
+El modelo combina el potencial eólico con el precio diario.
+
+00:00:42.250 --> 00:00:48.050
+Añade los programas de mercado y los umbrales.
+
+00:00:48.050 --> 00:00:54.000
+Una red neuronal estima la generación esperada.
+
+00:00:54.650 --> 00:01:00.250
+Guardemos dos previsiones para la misma hora.
+
+00:01:00.250 --> 00:01:06.050
+Comparemos ambas con la producción medida.
+
+00:01:06.050 --> 00:01:12.000
+Si cambia una decisión, queda calcular cuánto costó.

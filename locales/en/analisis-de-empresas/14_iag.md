@@ -3,6 +3,8 @@ title: "IAG: who decides where the aircraft parks when a connection is at risk?"
 description: "How British Airways uses onward itineraries to allocate stands and what would measure the outcome."
 lang: en
 seo_title: "IAG: who decides where the aircraft parks when a connection is at risk?"
+date: 2026-12-03
+video_date: 2026-12-21
 ---
 
 # IAG: who decides where the aircraft parks when a connection is at risk?

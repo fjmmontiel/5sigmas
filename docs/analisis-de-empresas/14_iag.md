@@ -3,6 +3,28 @@ title: "IAG: quién decide dónde aparca el avión cuando peligra una conexión"
 description: "Cómo British Airways usa itinerarios de conexión para asignar puestos y qué habría que medir para comprobar el resultado."
 lang: es
 seo_title: "IAG: quién decide dónde aparca el avión cuando peligra una conexión"
+date: 2026-12-03
+video_date: 2026-12-21
+video: 14_iag-video.mp4
+video_poster: 14_iag-video.jpg
+video_title: "IAG: quién decide dónde aparca el avión cuando peligra una conexión"
+video_summary: "Cómo British Airways usa itinerarios de conexión para asignar puestos y qué habría que medir para comprobar el resultado."
+video_duration: PT1M12S
+video_captions: 14_iag-video-visual-text.vtt
+video_transcript: 14_iag-video-transcript.html
+video_chapters:
+- name: "IAG · Una conexión en juego"
+  start: 0
+  end: 18
+- name: "¿Quién llega a tiempo?"
+  start: 18
+  end: 36
+- name: "¿Quién decide en la T5?"
+  start: 36
+  end: 54
+- name: "¿Qué mide el ahorro?"
+  start: 54
+  end: 72
 ---
 
 # IAG: quién decide dónde aparca el avión cuando peligra una conexión

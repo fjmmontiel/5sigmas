@@ -1,0 +1,22 @@
+<div class="puig-muestra" data-demo="puig-muestra" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.puig-muestra) {
+ :scope { --paper:#fff8f4; --ink:#17263d; --navy:#773155; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+
+}
+[data-md-color-scheme="slate"] .puig-muestra { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+
+ @scope (.puig-muestra) {
+ .stage { display:grid; grid-template-columns:2.4em 1fr; gap:.75em; padding:.7em 0; border-top:1px solid var(--muted); align-items:center; }
+ .stage b { color:var(--navy); font-size:1.04rem; }
+ .stage span { display:grid; place-items:center; border-radius:50%; border:2px solid var(--teal); color:var(--ink); width:2.3em; height:2.3em; font-weight:700; }
+ .stage p { margin:0; }
+ }
+</style>
+<h3>Del probador al frasco</h3>
+<p>Cuatro preguntas para evaluar una recomendación de perfume. Propuesta de medición.</p>
+<div class="stage"><span>01</span><div><b>Afinidad</b><p>Elige una familia olfativa. ¿Coincide con lo que buscaba?</p></div></div><div class="stage"><span>02</span><div><b>Intención</b><p>Se lleva una muestra. ¿Volvería a usarla al día siguiente?</p></div></div><div class="stage"><span>03</span><div><b>Compra</b><p>Paga por el frasco. ¿Era la misma referencia que probó?</p></div></div><div class="stage"><span>04</span><div><b>Devolución</b><p>Pasado el plazo, ¿conservó el perfume o lo cambió?</p></div></div>
+</div>

@@ -3788,3 +3788,201 @@ analisis-de-empresas/12_acs.md:
   - name: "What changed on site?"
     start: 54
     end: 72
+
+analisis-de-empresas/14_iag.md:
+  video: 14_iag-video.mp4
+  video_poster: 14_iag-video.jpg
+  video_title: "IAG: who decides where the aircraft parks when a connection is at risk?"
+  video_summary: "How British Airways uses onward itineraries to allocate stands and what would measure the outcome."
+  video_duration: PT1M12S
+  video_captions: 14_iag-video-visual-text.vtt
+  video_transcript: 14_iag-video-transcript.html
+  video_chapters:
+  - name: "IAG · A tight connection"
+    start: 0
+    end: 18
+  - name: "Who makes the flight?"
+    start: 18
+    end: 36
+  - name: "Who decides at T5?"
+    start: 36
+    end: 54
+  - name: "What do the savings measure?"
+    start: 54
+    end: 72
+
+analisis-de-empresas/17_sabadell.md:
+  video: 17_sabadell-video.mp4
+  video_poster: 17_sabadell-video.jpg
+  video_title: "Banco Sabadell and the AI that helps decide which transfers to review"
+  video_summary: "How the model selects transfers for review and what the two public counts measure."
+  video_duration: PT1M12S
+  video_captions: 17_sabadell-video-visual-text.vtt
+  video_transcript: 17_sabadell-video-transcript.html
+  video_chapters:
+  - name: "Sabadell · Which payment comes first?"
+    start: 0
+    end: 18
+  - name: "The reviewed sample"
+    start: 18
+    end: 36
+  - name: "A second count for the quarter"
+    start: 36
+    end: 54
+  - name: "What does the model add?"
+    start: 54
+    end: 72
+
+analisis-de-empresas/19_mapfre.md:
+  video: 19_mapfre-video.mp4
+  video_poster: 19_mapfre-video.jpg
+  video_title: "Mapfre: over 60% of requests handled by voice completed without an agent"
+  video_summary: "What the voice assistant can complete and how to measure the roadside service."
+  video_duration: PT1M12S
+  video_captions: 19_mapfre-video-visual-text.vtt
+  video_transcript: 19_mapfre-video-transcript.html
+  video_chapters:
+  - name: "Mapfre · Where is the car?"
+    start: 0
+    end: 18
+  - name: "Two ways to locate it"
+    start: 18
+    end: 36
+  - name: "What does the 60% measure?"
+    start: 36
+    end: 54
+  - name: "How long does the customer wait?"
+    start: 54
+    end: 72
+
+analisis-de-empresas/22_puig.md:
+  video: 22_puig-video.mp4
+  video_poster: 22_puig-video.jpg
+  video_title: "Puig: what shoppers buy after a suggestion"
+  video_summary: "What Charlotte Tilbury’s reported 98% measures and where a fragrance recommendation ends."
+  video_duration: PT1M12S
+  video_captions: 22_puig-video-visual-text.vtt
+  video_transcript: 22_puig-video-transcript.html
+  video_chapters:
+  - name: "Puig · Choosing a shade"
+    start: 0
+    end: 18
+  - name: "Who is in the 98% claim?"
+    start: 18
+    end: 36
+  - name: "Two imaginary stores"
+    start: 36
+    end: 54
+  - name: "What about perfume?"
+    start: 54
+    end: 72
+
+analisis-de-empresas/23_redeia.md:
+  video: 23_redeia-video.mp4
+  video_poster: 23_redeia-video.jpg
+  video_title: "Redeia: forecasting how much wind power reaches the grid"
+  video_summary: "How RedEOL accounts for responses to prices and what evidence is still needed to assess its value in power system operation."
+  video_duration: PT1M12S
+  video_captions: 23_redeia-video-visual-text.vtt
+  video_transcript: 23_redeia-video-transcript.html
+  video_chapters:
+  - name: "Redeia · Wind and the grid"
+    start: 0
+    end: 18
+  - name: "What does RedEOL look for?"
+    start: 18
+    end: 36
+  - name: "The second stage"
+    start: 36
+    end: 54
+  - name: "The missing test"
+    start: 54
+    end: 72
+
+analisis-de-empresas/24_unicaja.md:
+  video: 24_unicaja-video.mp4
+  video_poster: 24_unicaja-video.jpg
+  video_title: "Unicaja. From a NICA enquiry to a resolved banking task"
+  video_summary: "What NICA usage tells us and how to measure the cost of resolving a banking task with the assistant."
+  video_duration: PT1M12S
+  video_captions: 24_unicaja-video-visual-text.vtt
+  video_transcript: 24_unicaja-video-transcript.html
+  video_chapters:
+  - name: "Unicaja · One signature short"
+    start: 0
+    end: 18
+  - name: "What does NICA do?"
+    start: 18
+    end: 36
+  - name: "What does the bank count?"
+    start: 36
+    end: 54
+  - name: "The cost of calling again"
+    start: 54
+    end: 72
+
+analisis-de-empresas/25_merlin.md:
+  video: 25_merlin-video.mp4
+  video_poster: 25_merlin-video.jpg
+  video_title: "MERLIN Properties: what turns reserved capacity into rental income"
+  video_summary: "How available data centre capacity translates into rent and what AI in buildings can measure."
+  video_duration: PT1M12S
+  video_captions: 25_merlin-video-visual-text.vtt
+  video_transcript: 25_merlin-video-transcript.html
+  video_chapters:
+  - name: "MERLIN · What is leased?"
+    start: 0
+    end: 18
+  - name: "Two buildings at Arasur"
+    start: 18
+    end: 36
+  - name: "AI in a shopping centre"
+    start: 36
+    end: 54
+  - name: "What does the controller save?"
+    start: 54
+    end: 72
+
+analisis-de-empresas/26_acciona-energia.md:
+  video: 26_acciona-energia-video.mp4
+  video_poster: 26_acciona-energia-video.jpg
+  video_title: "ACCIONA Energía · How much wind power can an existing line take?"
+  video_summary: "What separates a trial without intervention, commissioning and electricity delivered to the Chilean grid."
+  video_duration: PT1M12S
+  video_captions: 26_acciona-energia-video-visual-text.vtt
+  video_transcript: 26_acciona-energia-video-transcript.html
+  video_chapters:
+  - name: "ACCIONA Energía · Chile"
+    start: 0
+    end: 18
+  - name: "The March trial"
+    start: 18
+    end: 36
+  - name: "How much extra energy?"
+    start: 36
+    end: 54
+  - name: "Where is the model?"
+    start: 54
+    end: 72
+
+analisis-de-empresas/27_grifols.md:
+  video: 27_grifols-video.mp4
+  video_poster: 27_grifols-video.jpg
+  video_title: "Grifols. What does AI save when it controls a building's climate?"
+  video_summary: "The air-conditioning consumption reported in Parets and what remains to be verified after the extension to Clayton."
+  video_duration: PT1M12S
+  video_captions: 27_grifols-video-visual-text.vtt
+  video_transcript: 27_grifols-video-transcript.html
+  video_chapters:
+  - name: "Grifols · What does the meter cover?"
+    start: 0
+    end: 18
+  - name: "Two published figures"
+    start: 18
+    end: 36
+  - name: "From Parets to Clayton"
+    start: 36
+    end: 54
+  - name: "What would change the conclusion?"
+    start: 54
+    end: 72

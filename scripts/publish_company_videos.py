@@ -21,7 +21,7 @@ BUCKET = "5sigmas-media"
 SITEMAP_CONTENT = "{http://www.google.com/schemas/sitemap-video/1.1}content_loc"
 VIDEO_PATH = re.compile(
     r"(?:en/)?analisis-de-empresas/"
-    r"(?:(?:europa|sp500)/[a-z0-9_-]+|01_inditex|02_iberdrola|03_santander|04_bbva|12_acs)-video\.mp4"
+    r"(?:(?:europa|sp500)/[a-z0-9_-]+|01_inditex|02_iberdrola|03_santander|04_bbva|12_acs|14_iag|17_sabadell|19_mapfre|22_puig|23_redeia|24_unicaja|25_merlin|26_acciona-energia|27_grifols)-video\.mp4"
 )
 
 

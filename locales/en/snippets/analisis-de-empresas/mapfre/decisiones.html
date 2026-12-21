@@ -1,0 +1,17 @@
+<div class="mf-decisiones" data-demo="mf-decisiones" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.mf-decisiones) {
+ :scope { --paper:#f6f8fc; --ink:#17263d; --navy:#2847a3; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+  .lanes { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); margin-top:1rem; }
+ .lanes>div { padding:.8rem; border-top:3px solid var(--navy); background:color-mix(in srgb,var(--navy) 6%,var(--paper)); }
+ .lanes b { font-size:.75rem; } .lanes strong { display:block; font-size:1.05rem; margin:.7rem 0; }
+ .lanes p { font-size:.85rem; } .lanes span { color:var(--navy); font-size:1.6rem; }
+}
+[data-md-color-scheme="slate"] .mf-decisiones { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+</style>
+<h3>What each system informs</h3>
+<p>Examples from different markets. A vehicle need not pass through all three.</p>
+<div class="lanes"><div><b>Before cover starts</b><strong>IRIS</strong><p>Used vehicle photographs</p><span aria-hidden="true">↓</span><p>Identify existing damage</p></div><div><b>When asking for help</b><strong>Voice in Spain</strong><p>Breakdown and location</p><span aria-hidden="true">↓</span><p>Submit a request</p></div><div><b>After an incident</b><strong>Tractable in Brazil</strong><p>Images of the damage</p><span aria-hidden="true">↓</span><p>Assess minor damage</p></div></div>
+</div>

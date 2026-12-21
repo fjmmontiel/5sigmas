@@ -1,0 +1,17 @@
+<div class="sab-review-clock" data-demo="sab-review-clock" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.sab-review-clock) {
+ :scope { --blue:#3765ba; --paper:#f5f8fc; --ink:#14213a; --track:#dce4ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--blue); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { line-height:1.4; margin:.6rem 0; }
+ .bar { background:var(--track); height:1rem; position:relative; }
+ .bar i { display:block; height:100%; background:var(--blue); }
+ .bar::after { content:""; position:absolute; left:33.333%; top:-4px; bottom:-4px; width:3px; background:var(--ink); outline:1px solid var(--paper); }
+}
+[data-md-color-scheme="slate"] .sab-review-clock { --blue:#9abaff; --paper:#101827; --ink:#edf1ff; --track:#354258; }
+</style>
+<h3>La misma revisión, dos plazos</h3>
+<p>Ejemplo hipotético, sin datos de Sabadell. Supuesto de diez minutos por revisión iniciada ahora. Escala de 0 a 30 minutos. La marca vertical señala cuándo acaba la revisión.</p>
+<p><b>Pago A · 30 min disponibles</b></p><div class="bar" aria-hidden="true"><i style="width:100.0000%"></i></div><p>Quedan 20 min para actuar</p>
+<p><b>Pago B · 5 min disponibles</b></p><div class="bar" aria-hidden="true"><i style="width:16.6667%"></i></div><p>La revisión termina 5 min tarde</p>
+</div>
