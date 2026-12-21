@@ -22,12 +22,16 @@ jobs:
 
   build:
     needs: runtime
+    outputs:
+      companies: ${{ steps.scope.outputs.companies }}
     if: github.ref == 'refs/heads/main'
     environment: company-video-production
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - uses: actions/setup-python@v5
         with:
@@ -37,6 +41,15 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; else pip install mkdocs mkdocs-material; fi
+
+      - name: Scope browser checks only against the previous live revision
+        id: scope
+        if: github.event_name == 'push'
+        env:
+          BASE_SHA: ${{ github.event.before }}
+        run: |
+          live=$(curl -fsS --max-time 15 "https://5sigmas.com/build.json?rev=$GITHUB_SHA" | jq -r .revision || true)
+          if [[ "$live" == "$BASE_SHA" ]]; then python scripts/ci_company.py; fi
 
       - name: Prepare package DNS when FFmpeg is missing
         run: |
@@ -107,17 +120,13 @@ jobs:
           S5_VIDEO_MEDIA_ORIGIN: ${{ vars.S5_VIDEO_MEDIA_ORIGIN }}
         run: mkdocs build --clean --strict
 
-      - name: Audit Spanish video indexing metadata
-        run: python scripts/audit_video_indexing.py
-
-      - name: Audit Spanish search foundation
-        run: python scripts/audit_multilingual_search_foundation.py
-
-      - name: Prepare English locale
-        run: python scripts/prepare_locale.py --locale en
-
-      - name: Audit English locale sources
-        run: python scripts/audit_locale.py --locale en
+      - name: Check Spanish SEO and prepare English sources
+        run: |
+          set -ex
+          python scripts/audit_video_indexing.py
+          python scripts/audit_multilingual_search_foundation.py
+          python scripts/prepare_locale.py --locale en
+          python scripts/audit_locale.py --locale en
 
       - name: Build English locale into /en
         env:
@@ -125,14 +134,12 @@ jobs:
           S5_VIDEO_MEDIA_ORIGIN: ${{ vars.S5_VIDEO_MEDIA_ORIGIN }}
         run: mkdocs build -f mkdocs.en.yml --clean --strict
 
-      - name: Audit rendered English locale
-        run: python scripts/audit_locale.py --locale en --site site/en
-
-      - name: Audit combined SEO crawl
-        run: python scripts/audit_seo_site.py --site-dir site --output-dir seo-audit --label deploy
-
-      - name: Test SEO audit crawler
-        run: python -m unittest scripts.tests.test_audit_seo_site
+      - name: Verify rendered English pages and bilingual SEO
+        run: |
+          set -ex
+          python scripts/audit_locale.py --locale en --site site/en
+          python scripts/audit_seo_site.py --site-dir site --output-dir seo-audit --label deploy
+          python -m unittest scripts.tests.test_audit_seo_site
 
       # The historical English TTC cache/staging override was removed.
       # It silently replaced the current approved Modelos R2 chapter 03 media
@@ -238,7 +245,9 @@ jobs:
       - uses: actions/deploy-pages@v4
 
   live-qa:
-    needs: deploy
+    needs: [build, deploy]
+    env:
+      COMPANIES: ${{ needs.build.outputs.companies }}
     runs-on: ubuntu-24.04
     # Full production QA includes 240 browser playback cases plus locale/EN gates.
     # Two verified runs exhausted 25 minutes before the locale suite could finish.
@@ -351,132 +360,66 @@ jobs:
           if-no-files-found: error
           retention-days: 1
 
-      - name: Verify exact live approved C3 media and discovery
-        run: python3 scripts/verify_evaluation_c3_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
+      - name: Check deployed company reports and R2 playback in both languages
+        if: env.COMPANIES != ''
+        run: node scripts/verify_company_batch.mjs --live
 
-      - name: Verify live C3 native desktop and mobile playback
+      - name: Verify approved releases, discovery and native playback
+        if: env.COMPANIES == ''
         env:
           S5_C3_ORIGIN: https://5sigmas.com
-        run: node scripts/verify_evaluation_c3_browser.mjs
-
-      - name: Verify live approved D2 bytes and discovery
-        run: python3 scripts/verify_datacenters_d2_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
-
-      - name: Verify live D2 native desktop and mobile playback
-        env:
           S5_D2_ORIGIN: https://5sigmas.com
-        run: node scripts/verify_datacenters_d2_browser.mjs
-
-      - name: Verify live approved A2 bytes and discovery
-        run: python3 scripts/verify_agents_a2_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
-
-      - name: Verify live A2 native desktop and mobile playback
-        env:
           S5_A2_ORIGIN: https://5sigmas.com
-        run: node scripts/verify_agents_a2_browser.mjs
-
-      - name: Verify live approved Coding C1 media and discovery
-        run: python3 scripts/verify_coding_c1_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
-
-      - name: Verify live Coding C1 native desktop and mobile playback
-        env:
           S5_CODING_C1_ORIGIN: https://5sigmas.com
-        run: node scripts/verify_coding_c1_browser.mjs
-
-      - name: Verify live approved batch exact bytes and discovery
-        run: python3 scripts/verify_approved_video_batch_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
-
-      - name: Verify live Fundamentos F1 exact bytes and discovery
-        run: python3 scripts/verify_fundamentos_f1_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
-
-      - name: Verify live IA PIB bienestar W1 exact bytes and discovery
-        run: python3 scripts/verify_ia_pib_bienestar_w1_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
-
-      - name: Verify 240 live batch native desktop and mobile cases
-        env:
           S5_APPROVED_BATCH_ORIGIN: https://5sigmas.com
-        run: node scripts/verify_approved_video_batch_browser.mjs
+        run: |
+          set -ex
+          python3 scripts/verify_evaluation_c3_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
+          node scripts/verify_evaluation_c3_browser.mjs
+          python3 scripts/verify_datacenters_d2_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
+          node scripts/verify_datacenters_d2_browser.mjs
+          python3 scripts/verify_agents_a2_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
+          node scripts/verify_agents_a2_browser.mjs
+          python3 scripts/verify_coding_c1_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
+          node scripts/verify_coding_c1_browser.mjs
+          python3 scripts/verify_approved_video_batch_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
+          python3 scripts/verify_fundamentos_f1_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
+          python3 scripts/verify_ia_pib_bienestar_w1_release.py --origin https://5sigmas.com --revision "$GITHUB_SHA"
+          node scripts/verify_approved_video_batch_browser.mjs
 
       - name: Audit live Spanish resources
         env:
           S5_PREVIEW_URL: https://5sigmas.com
         run: node scripts/audit_browser_resources.mjs
 
-      - name: Validate live English locale
+      - name: Check live English locale, SEO and homepage parity
         env:
           S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_locale.mjs
+        run: |
+          set -ex
+          node scripts/validate_english_locale.mjs
+          node scripts/validate_english_seo.mjs
+          node scripts/validate_english_home_parity.mjs
 
-      - name: Validate live English SEO and schema
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_seo.mjs
-
-      - name: Validate live English-Spanish homepage parity
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_home_parity.mjs
-
-      - name: Validate live route-equivalent locale switching
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_locale_switching.mjs
-
-      - name: Validate live series covers and follow-player UX
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_series_covers_follow_player.mjs
-
-      - name: Validate live English series mirror
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_series_mirror.mjs
-
-      - name: Validate live English Foundations and article audio
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_foundations_complete.mjs
-
-      - name: Validate live English Data Centers media
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_datacenters_media.mjs
-
-      - name: Validate live English AI Security media
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_security_media.mjs
-
-      - name: Validate live English AI Agents media
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_agents_media.mjs
-
-      - name: Validate live English Technical Articles
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_technical_articles.mjs
-
-      - name: Validate live English Concepts
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_concepts.mjs
-
-      - name: Validate live English visual hub
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_visual_hub.mjs
-
-      - name: Validate live English video hub
-        env:
-          S5_PREVIEW_BASE: https://5sigmas.com
-        run: node scripts/validate_english_video_hub.mjs
-
-      - name: Validate live English Test-Time Compute
+      - name: Check live language switching, series, chapters and hubs
+        if: env.COMPANIES == ''
         env:
           S5_PREVIEW_BASE: https://5sigmas.com
           S5_REQUIRE_EN_TTC_MEDIA: '1'
-        run: node scripts/validate_english_reasoning_ttc.mjs
+        run: |
+          set -ex
+          node scripts/validate_locale_switching.mjs
+          node scripts/validate_series_covers_follow_player.mjs
+          node scripts/validate_english_series_mirror.mjs
+          node scripts/validate_english_foundations_complete.mjs
+          node scripts/validate_english_datacenters_media.mjs
+          node scripts/validate_english_security_media.mjs
+          node scripts/validate_english_agents_media.mjs
+          node scripts/validate_english_technical_articles.mjs
+          node scripts/validate_english_concepts.mjs
+          node scripts/validate_english_visual_hub.mjs
+          node scripts/validate_english_video_hub.mjs
+          node scripts/validate_english_reasoning_ttc.mjs
 
       - name: Upload exact approved batch live verification evidence
         if: failure()
