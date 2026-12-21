@@ -4,7 +4,7 @@ seo_title: Novo Nordisk · Medir la IA después de la revisión
 description: Una farmacéutica que también tiene que fabricar a escala · Investigación · De pedir un análisis a revisar una respuesta
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 video: novo-nordisk-video.mp4
@@ -29,27 +29,142 @@ video_chapters:
 
 # Novo Nordisk · Medir la IA después de la revisión
 
-**Corte de investigación:** 3 de diciembre de 2026.
+Un responsable de cartera recibe dos documentos antes de una reunión. El primero contiene una respuesta a una pregunta de investigación que hace unos años habría requerido coordinar varios calendarios. El segundo muestra el resultado de una comprobación visual en una caja. En ambos aparece una cifra. En ambos alguien debe decidir si merece confianza. La escena es hipotética, pero resume una decisión empresarial concreta. ¿Cuánto trabajo queda entre recibir la respuesta y poder utilizarla?
 
-**Interpretación propia.** Novo Nordisk puede ganar tiempo al consultar sus datos clínicos históricos y al comprobar un paso repetitivo de fabricación. En ambos casos conviene medir el trabajo completo. Una respuesta rápida ahorra poco si un especialista tiene que volver a hacer el análisis o si el control de producción necesita tantas revisiones como antes. [Microsoft y Novo Nordisk, análisis clínico](https://www.microsoft.com/en/customers/story/26569-novo-nordisk-as-azure) · [AWS y Novo Nordisk, visión en fabricación](https://aws.amazon.com/solutions/case-studies/novo-nordisk-case-study/).
-
+Novo Nordisk ofrece dos puntos de observación. Microsoft describe un asistente para explorar preguntas con datos históricos y AWS documenta un proyecto de recuento por imagen. La primera herramienta se presenta como desplegada internamente y en ampliación. La segunda se describe como un prototipo que avanzaba hacia una solución de producción. Las dos historias tienen sentido dentro de una empresa que necesita decidir dónde dedicar recursos escasos y cómo mantener la calidad al crecer. La documentación pública permite identificar el mecanismo. Todavía deja abiertas las preguntas decisivas sobre coste y resultado. [Microsoft y Novo Nordisk][ms] · [AWS y Novo Nordisk][aws]
 
 {{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/recorrido.html", anim_shell="on") }}
 
 ## Una farmacéutica que también tiene que fabricar a escala
 
-**Hecho documentado.** En 2025 Novo Nordisk declaró 309.064 millones de coronas danesas de ventas, 127.658 millones de resultado operativo y 52.039 millones de gasto en I+D. Su memoria sitúa en 82.347 millones las ventas de productos para obesidad y describe inversiones para ampliar la capacidad de producción y envasado. Las cifras ilustran el peso de la investigación y la fabricación en el negocio. Las cuentas no desglosan el gasto y retorno de los usos de IA descritos. [Novo Nordisk, resultados de 2025](https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html) · [Novo Nordisk, cuenta de resultados](https://www.novonordisk.com/content/dam/nncorp/global/en/investors/irmaterial/annual_report/2026/novo-nordisk-annual-report-2025.pdf#page=83).
+En 2025 Novo Nordisk declaró ventas de 309.064 millones de coronas danesas, un resultado operativo de 127.658 millones y gastos de investigación y desarrollo de 52.039 millones. Las ventas de productos para obesidad alcanzaron 82.347 millones. La inversión en inmovilizado material ascendió a 60.100 millones, frente a unos 47.200 millones en 2024. La compañía relaciona esa inversión con la ampliación de capacidad y flexibilidad de su cadena de suministro. [Resultados de 2025][fy]
+
+<figure>
+  <img src="/assets/images/novo-nordisk/bagsvaerd.jpg" width="1280" height="828" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Sede de Novo Nordisk en Bagsværd">
+  <figcaption>Bagsværd, Dinamarca. La fotografía muestra la sede del grupo. Los dos casos operativos proceden de publicaciones de sus proveedores.<br><small><a href="https://commons.wikimedia.org/wiki/File:Novo_Nordisk_headquarters_building_Denmark.jpg">News Øresund · Johan Wessman · Wikimedia Commons</a> · 2016-06-08 · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
+
+Las cifras muestran dos compromisos de capital que conviven en la misma empresa. La investigación consume recursos antes de que exista una venta. La capacidad industrial exige inversiones que deben sostenerse incluso cuando cambian la demanda y la mezcla de productos. Ninguna de las dos partidas permite calcular por sí sola el rendimiento de la IA. Un aumento de ventas puede proceder de volumen, precio, tipo de cambio o cambios comerciales. Un gasto de investigación mayor puede reflejar la composición de la cartera y ajustes contables.
+
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/cuentas.html", anim_shell="on") }}
+
+El informe de los nueve primeros meses de 2026 añade una razón para separar los perímetros. Novo declaró ventas de 254.506 millones de coronas y ventas ajustadas de 227.746 millones. El resultado operativo declarado fue de 109.690 millones y el ajustado de 97.967 millones. La conciliación recoge, entre otros elementos, la reversión de provisiones del programa estadounidense 340B y deterioros importantes. Las ventas ajustadas crecieron un 2% a tipos de cambio constantes. Comparar directamente la cifra declarada con una medida ajustada de otro periodo puede producir una historia engañosa. [Informe de nueve meses, pp. 1, 5 y apéndices 6–7][q3]
+
+El tamaño de la compañía explica el interés por pequeñas mejoras repetidas. También puede ocultar un mal proyecto. Una herramienta barata para una decisión aislada puede resultar cara cuando exige integración, formación y revisión permanente. Un ahorro pequeño por tarea puede importar si se repite muchas veces y mantiene el resultado exigido. Para distinguir ambas situaciones hacen falta unidades de trabajo comparables.
 
 ## Investigación · De pedir un análisis a revisar una respuesta
 
-**Declaración del proveedor y del cliente.** En mayo de 2026 Microsoft publicó un caso de Novo Nordisk sobre el uso de un asistente en Azure para explorar preguntas con datos de ensayos históricos. Antes del asistente, la iniciativa FounData había armonizado datos que suman más de 200.000 pacientes-año de seguimiento, una unidad de tiempo acumulado. El asistente permite consultar la base y preparar análisis para que especialistas revisen los resultados. El proveedor describe una reducción de semanas a minutos en el tiempo hasta obtener información, sin detallar muestra, consultas de referencia o tiempo hasta la validación definitiva. Esa rapidez se refiere al análisis, con un posible efecto en el calendario clínico todavía por medir. [Microsoft, caso publicado el 19 de mayo de 2026](https://www.microsoft.com/en/customers/story/26569-novo-nordisk-as-azure).
+La dificultad que relata Microsoft comienza antes del asistente. Novo había dedicado años a armonizar datos mediante FounData. El caso publicado el 19 de mayo de 2026 habla de más de 200.000 pacientes-año de seguimiento acumulado. Esa unidad combina personas y tiempo. No equivale al número de pacientes únicos, al número de estudios ni al de preguntas que el sistema puede resolver. La base común reduce parte del trabajo previo necesario para consultar información histórica. [Caso de Microsoft][ms]
 
-Novo Nordisk anunció en abril de 2026 una alianza más amplia con OpenAI y situó la supervisión humana y el gobierno de datos como condiciones de trabajo. En junio comunicó por separado un incidente de seguridad que afectó a información de participantes de algunos ensayos. La fuente del incidente no identifica el asistente de Azure ni la alianza con OpenAI como parte del incidente. El caso deja abierta una pregunta operativa: qué control de acceso, trazabilidad y revisión requiere cada uso de la base clínica para que siga siendo auditable. [Novo Nordisk, acuerdo del 14 de abril](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916532) · [Novo Nordisk, aviso del 11 de junio](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916571) · [Carta informativa](https://www.novonordisk.com/content/dam/nncorp/global/en/media/pdfs/updates/Patient%20Letter.pdf).
+Sobre esa base, el asistente de Azure ayuda a preparar análisis exploratorios para su revisión por especialistas. El proveedor describe el paso de semanas a minutos para obtener información inicial. También recoge una declaración de Novo según la cual antes había capacidad para abordar entre cinco y diez ideas fuertes por trimestre y ahora se pueden evaluar más de cincuenta. Son dos afirmaciones distintas. Una se refiere al tiempo de una tarea y la otra a la capacidad de explorar ideas. Ninguna informa cuántas llegaron a aprobarse, cuánto trabajo exigió cada una o cuántas se descartaron después.
+
+La distinción cambia el significado económico de la velocidad. Si una respuesta aparece en minutos y requiere dos días de comprobación, el reloj relevante termina al aceptar el análisis. Si el trabajo anterior tardaba semanas por falta de disponibilidad del especialista, una parte de la mejora puede proceder de una cola más corta. Si la nueva herramienta genera muchas consultas que antes nadie habría pedido, aumenta la actividad y también puede aumentar la carga de revisión. La misma cifra de consultas admite interpretaciones muy diferentes.
+
+Hay además una cuestión de selección. Una pregunta sencilla sobre datos bien organizados puede resolverse con rapidez. Otra que requiera interpretar información incompleta puede seguir necesitando trabajo considerable. Si el equipo utiliza el asistente sobre todo en las preguntas fáciles, comparar su tiempo medio con el de todos los encargos anteriores exageraría la ventaja. El contraste útil empareja preguntas de dificultad parecida y conserva también los casos que no llegaron a una respuesta aceptada.
+
+Microsoft describe pruebas automatizadas, evaluación y revisión por expertos antes del despliegue. Los representantes de Novo sitúan la decisión final en manos de los especialistas. Esto aporta evidencia sobre el diseño de gobierno y la intención de uso. La publicación no ofrece una distribución de tiempos hasta aceptación ni una comparación controlada de errores. Tampoco demuestra que la rapidez haya acortado el desarrollo de un medicamento. Esa consecuencia depende de muchas decisiones posteriores y de restricciones ajenas a la herramienta.
+
+## La capacidad de preguntar tiene un coste
+
+Supongamos que un equipo puede estudiar diez propuestas en un trimestre con su proceso habitual. Si la preparación inicial se acelera, quizá reciba cincuenta. El aumento de capacidad puede ser valioso cuando permite descartar pronto opciones débiles y concentrar atención en las prometedoras. También puede producir una lista más larga de resultados pendientes de revisión. La diferencia se aprecia al observar cuántas decisiones se cierran y cuánto cuesta llegar a ellas.
+
+La dirección de cartera tiene varios recursos que repartir. Los especialistas necesitan tiempo para revisar. Los responsables de negocio necesitan entender la incertidumbre antes de asignar presupuesto. Los equipos de datos deben sostener el acceso y la trazabilidad. Cuando una de estas funciones se convierte en el límite, acelerar la primera respuesta puede trasladar el atasco a la siguiente mesa. La métrica debería recoger el trabajo completo de cada propuesta y los motivos por los que se detuvo.
+
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/avisos.html", anim_shell="on") }}
+
+Una comparación económica sencilla separaría tres resultados. Primero, horas liberadas de tareas repetitivas. Segundo, capacidad adicional para examinar propuestas que antes quedaban fuera. Tercero, posibles cambios en la calidad de las decisiones. Los dos primeros pueden medirse relativamente pronto si existen registros adecuados. El tercero requiere observar qué ocurrió después y considerar otras causas. Valorar cada idea explorada como un proyecto exitoso inflaría el beneficio desde el primer día.
+
+También importa si las horas liberadas se convierten en dinero. En una plantilla estable, ahorrar tiempo puede permitir dedicarlo a otras decisiones sin reducir el gasto. Esa capacidad tiene valor si existe trabajo útil esperando y si la reasignación se realiza. Para hablar de ahorro de caja haría falta identificar un gasto que desaparece. La dirección financiera debería poder distinguir ambas cosas antes de comparar el beneficio con el coste de infraestructura y supervisión.
 
 ## Fabricación · Del recuento manual a la comprobación por imagen
 
-**Declaración del proveedor y del cliente.** AWS describe una colaboración de prototipado de seis semanas en la que el equipo de Novo Nordisk pasó de contar manualmente los cartuchos en una caja a probar un recuento mediante visión y mostrar el resultado a un operador. El caso explica cómo el equipo organizó los datos, el despliegue y el seguimiento de modelos en un flujo común. Las seis semanas miden el proyecto de prototipado. La ficha carece de fecha de publicación, número de líneas, tasa de discrepancias y ahorro recurrente. También queda abierta la extensión de ese prototipo a otras instalaciones. [AWS, caso de recuento de cartuchos con testimonio de Novo Nordisk](https://aws.amazon.com/solutions/case-studies/novo-nordisk-case-study/).
+El caso de AWS parte de una tarea delimitada. Novo contó manualmente los cartuchos de una caja y exploró con el proveedor un recuento apoyado en imágenes. El proyecto de prototipado duró seis semanas. AWS describe un sistema que presenta resultados al equipo y permite revisar discrepancias. Su publicación explica también que la compañía había construido una forma más común de gestionar modelos y seguimiento. El recuento concreto seguía avanzando hacia una solución de producción. [Caso de AWS][aws]
 
-**Lectura alternativa y escenario propio hasta 2028.** La base armonizada y el registro digital del control podrían explicar parte de la mejora. Para aislar la aportación del modelo compararíamos, sobre los mismos datos, el tiempo hasta un análisis aceptado por otro especialista. En fabricación, contaríamos horas de revisión por lote, discrepancias frente al recuento de referencia y coste de mantener el sistema. Si solo se adelanta la primera respuesta o solo funciona una demostración, el retorno recurrente y la extensión a otras líneas seguirán abiertos.
+La palabra prototipo delimita lo que sabemos. Se demostró que era posible conectar las partes necesarias para producir y mostrar un recuento. El texto no publica el número de líneas donde se utiliza ese recuento, cuántas cajas se comprobaron ni la frecuencia de discrepancias. Tampoco ofrece un coste por caja o un ahorro anual. Las seis semanas describen la duración del proyecto inicial. No representan seis semanas ahorradas en fabricación.
+
+Una imagen puede resultar difícil de interpretar por motivos ajenos al número real de elementos. El propio caso menciona obstrucciones que el equipo puede revisar. Para el análisis empresarial importa la proporción de comprobaciones que necesita atención adicional. Una herramienta que acierta en la mayoría de los casos puede ser poco rentable si las excepciones consumen mucho tiempo o si cada resultado exige una revisión completa. La tasa de acierto, aislada del coste de los errores y de la frecuencia de uso, ofrece una visión incompleta.
+
+La alternativa tampoco es necesariamente conservar para siempre el proceso manual original. Una mejora de presentación, un registro digital o una reorganización del trabajo puede reducir parte del esfuerzo sin introducir un modelo. La comparación debe enfrentar opciones disponibles para el mismo volumen y con el mismo nivel de calidad exigido. Si el registro digital obtiene casi todo el beneficio, la inversión adicional en visión necesitará una justificación propia.
+
+## Un ejemplo de coste que cambia con las excepciones
+
+Consideremos una operación hipotética de 12.000 cajas al año. La comprobación manual requiere tres minutos por caja. Con asistencia, la revisión ordinaria necesita un minuto. En el 10% de las cajas aparece una excepción que añade cinco minutos. El coste laboral imputado es de 35 coronas por hora. La herramienta cuesta 14.000 coronas al año entre servicio, mantenimiento y la parte anualizada de la inversión. Estas cifras son supuestos editoriales y no describen una instalación de Novo Nordisk.
+
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/tiempo.html", anim_shell="on") }}
+
+El proceso manual consume 36.000 minutos, equivalentes a 600 horas. La revisión asistida consume 12.000 minutos ordinarios y otros 6.000 por las 1.200 excepciones. En total son 300 horas. La diferencia es de 300 horas, valoradas en 10.500 coronas. Frente a un coste anual de 14.000 coronas, el saldo es de −3.500. Incluso si todas las horas liberadas pudieran aprovecharse al coste supuesto, la cuenta seguiría siendo negativa.
+
+Ahora supongamos que las excepciones bajan al 2% sin deteriorar la calidad. Las 240 excepciones añaden 1.200 minutos. El tiempo total queda en 13.200 minutos, o 220 horas. Se liberan 380 horas respecto al proceso manual. A 35 coronas por hora son 13.300 coronas, todavía 700 menos que el coste anual. La reducción de excepciones mejora el resultado en 2.800 coronas. El proyecto sigue necesitando más volumen, menores costes u otro beneficio medible para alcanzar el equilibrio.
+
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/coste.html", anim_shell="on") }}
+
+Con el 10% de excepciones, cada caja ahorra en promedio un minuto y medio. A 35 coronas por hora, el valor de ese tiempo es de 0,875 coronas por caja. Para cubrir 14.000 coronas se necesitan 16.000 cajas al año. Si el coste fijo permaneciera igual al aumentar el volumen, ese sería el umbral del ejemplo. En la práctica habría que comprobar si el servicio, las revisiones y el mantenimiento crecen con el uso. Una cifra de equilibrio solo es tan sólida como los supuestos que la sostienen.
+
+El cálculo tampoco incluye el coste de un error que pase inadvertido, posibles interrupciones ni el trabajo de validar cambios. Esos costes pueden dominar la cuenta. La comparación debe mantener un estándar de calidad equivalente y detenerse si la herramienta no lo alcanza. Una reducción de minutos conseguida a costa de más errores no es un ahorro comparable. Cuando el beneficio principal sea reducir discrepancias, conviene medir ese resultado por separado y valorar únicamente consecuencias respaldadas por datos.
+
+## Qué habría que observar para creer el resultado
+
+Una prueba verificable empezaría por definir qué cuenta como caja revisada y qué resultado se considera aceptado. El equipo registraría el tiempo total de cada revisión, incluidas las excepciones y las comprobaciones posteriores. También conservaría un recuento de referencia para evaluar discrepancias. El denominador sería el número de cajas incluidas en la comparación, con las exclusiones declaradas. Así se evitaría presentar como mejora el hecho de retirar del análisis los casos más difíciles.
+
+La comparación podría alternar periodos equivalentes de revisión habitual y asistida, siempre que el entorno permita mantener las condiciones de calidad. Habría que separar cambios de volumen, personal y presentación de las cajas. El resultado principal sería el coste por caja aceptada. Como medidas adicionales figurarían las discrepancias por cada mil cajas y el tiempo empleado en excepciones. Una revisión independiente de una muestra ayudaría a comprobar que ambas opciones cumplen el mismo criterio.
+
+La hipótesis económica del ejemplo queda expuesta a una refutación sencilla. Si el coste total por caja aceptada no baja después de incluir el mantenimiento, el ahorro previsto no se ha materializado. Si baja pero aumentan las discrepancias por encima del límite acordado, la comparación tampoco demuestra una mejora aceptable. Si se observa una reducción estable con calidad equivalente, todavía quedará por comprobar cuánto de la capacidad liberada se aprovecha y cuánto gasto desaparece realmente.
+
+Para el asistente de investigación, la unidad cambia. Se compararía el coste y el tiempo hasta un análisis aceptado sobre preguntas equivalentes. El registro incluiría consultas sin resolver, trabajo del especialista, correcciones y mantenimiento de la base. También convendría observar cuántas propuestas llegan a una decisión y cuánto tiempo pasa en cada cola. El número de respuestas generadas no sustituye al número de decisiones respaldadas por evidencia revisada.
+
+## Gobierno de datos y confianza en el proceso
+
+La supervisión tiene un coste, pero también forma parte de lo que hace utilizable el resultado. Una respuesta puede parecer convincente y contener una interpretación incompleta. La revisión necesita acceso al origen de la información y a las limitaciones del análisis. Para la empresa, conservar esa trazabilidad implica responsabilidades, controles de acceso y tiempo de especialistas. La comparación económica debe incluir esas tareas en ambos procesos.
+
+En abril de 2026 Novo anunció una alianza con OpenAI que abarcaba investigación, fabricación y operaciones corporativas. La empresa habló de pilotos y de una integración prevista para finales de año, con gobierno de datos y supervisión humana. En agosto anunció una alianza estratégica con AWS y mencionó más de 25.000 empleados habilitados mediante la colaboración. Estar habilitado no significa utilizar una herramienta cada semana ni haber obtenido un ahorro. En septiembre se anunció otra colaboración con Anthropic. Los acuerdos muestran una estrategia con varios socios, cuya contribución concreta debe evaluarse caso por caso. [OpenAI][openai] · [AWS, agosto][awsdeal] · [Anthropic][anthropic]
+
+La cronología impide atribuir automáticamente resultados a un único proveedor. El caso de Microsoft describe una herramienta sobre una base de datos que ya existía. El anuncio de AWS en agosto se apoya en una relación anterior. Una alianza posterior puede ampliar capacidades o cambiar la infraestructura, pero el anuncio no demuestra que haya producido un resultado divulgado meses antes. Para el lector empresarial, la pregunta útil es qué servicio se usa, en qué proceso y con qué medida de resultado.
+
+En junio Novo comunicó un incidente de seguridad que afectó a un número limitado de sistemas internos. Una carta informativa indicó que se había expuesto cierta información seudonimizada de participantes en algunos ensayos. Según la compañía, la información adicional necesaria para identificar directamente a las personas no formó parte de la exposición. Las fuentes consultadas no vinculan el incidente al asistente de Azure ni a las alianzas con AWS u OpenAI. Su relevancia aquí es mostrar que la protección de datos exige una evaluación propia, con independencia de las mejoras de productividad declaradas. [Aviso de junio][incident] · [Carta informativa][letter]
+
+## El presupuesto que falta en los casos publicados
+
+Para decidir una ampliación, una dirección necesita conocer los costes que aparecen después de la demostración. Entre ellos están la integración con los sistemas existentes, el seguimiento de calidad, las revisiones, la formación y el soporte. Algunos son gastos compartidos con otros proyectos. Repartirlos entre todas las iniciativas puede ser razonable para conocer el coste completo. Para decidir si una iniciativa adicional merece continuar, también interesa saber qué gasto cambia realmente al incorporarla.
+
+El coste de oportunidad merece atención. Un especialista que revisa una respuesta deja de dedicar ese tiempo a otro encargo. Si la herramienta libera tiempo de preparación pero duplica la revisión, el efecto neto puede ser pequeño. Si permite que el mismo equipo cierre más preguntas de calidad comparable, existe una ganancia de capacidad aunque la nómina no cambie. La evaluación debe indicar qué interpretación utiliza y evitar sumar el valor de las horas a ingresos futuros que aún no se han observado.
+
+Hay otra alternativa plausible. La mejora puede provenir en buena medida de la armonización previa de los datos y de un proceso de trabajo más claro. FounData había requerido años de preparación antes del asistente. En el caso de visión, una gestión común de modelos reduce fricciones que existían cuando las partes se gestionaban de forma separada. Una evaluación que atribuyera todo el cambio al modelo perdería de vista esas inversiones. La comparación más informativa conserva la misma base y pregunta qué añade la asistencia.
+
+## De una prueba local a una decisión de escala
+
+Una primera prueba puede mostrar que una herramienta funciona en condiciones acotadas. La decisión de extenderla exige saber si esas condiciones se repiten. En investigación, el tipo de pregunta y la disponibilidad de especialistas pueden variar entre equipos. En la comprobación de cajas, el volumen y la frecuencia de excepciones pueden cambiar entre líneas. Un promedio global puede ocultar un grupo rentable y otro que genera costes. La expansión debería apoyarse en resultados desglosados por condiciones relevantes.
+
+La dirección puede fijar una revisión después de un periodo suficiente para observar las excepciones habituales. El informe debería presentar volumen, coste total, calidad y tiempo hasta aceptación. También debería registrar cambios del sistema y su coste. Si el resultado mejora solo al principio, hay que comprobar si el volumen, la composición de tareas o el esfuerzo de soporte explican la diferencia. Una prueba que no incluye el coste de mantener el servicio ofrece una respuesta parcial a una decisión de inversión.
+
+El horizonte hasta 2028 permite formular una pregunta sin convertirla en previsión. Si Novo ampliara estas herramientas, ¿aumentaría la proporción de trabajo aceptado por unidad de coste? La respuesta dependería de datos que la empresa todavía no publica para estos casos. Un registro consistente permitiría comparar periodos y distinguir el efecto de la herramienta del efecto de una cartera distinta. Sin esa información, la extensión y el retorno siguen siendo hipótesis que merecen seguimiento.
+
+## Qué dicen las cifras y qué queda abierto
+
+La evidencia disponible permite afirmar que Novo trabaja con asistentes y modelos en ámbitos empresariales concretos. Microsoft ofrece un caso interno de análisis exploratorio con supervisión. AWS documenta un prototipo delimitado y una infraestructura de gestión de modelos. Los acuerdos de 2026 indican interés por ampliar capacidades. Las cuentas sitúan todo ello dentro de una empresa que destina cantidades importantes a investigación y capacidad industrial. Ninguna fuente desglosa un retorno financiero atribuible a los dos casos.
+
+La prueba pendiente es menos vistosa que una respuesta instantánea. Consiste en seguir el trabajo hasta su aceptación, contar las excepciones y poner precio al tiempo y al servicio. En el ejemplo de las cajas, reducir excepciones del 10% al 2% mejora el saldo, aunque todavía no cubre el coste supuesto. Esa conclusión cambia si varían el volumen, el coste o la calidad. Precisamente por eso resulta útil una cuenta que cualquiera pueda revisar.
+
+Para Novo Nordisk, como para cualquier empresa que evalúe herramientas en procesos exigentes, la pregunta final es cuánto trabajo útil queda después de la revisión. Si la respuesta se sostiene con datos comparables y costes completos, la dirección podrá decidir dónde ampliar. Si solo conocemos la velocidad de la primera respuesta o la duración de un prototipo, la decisión seguirá dependiendo de evidencia que aún falta.
+
+## Fuentes
+
+- [Novo Nordisk, resultados de 2025][fy] — resultados, I+D e inversión material.
+- [Novo Nordisk, informe 9M 2026][q3] — pp. 1 y 5, apéndices 6–7.
+- [Microsoft, caso FounData][ms] — 19 de mayo de 2026.
+- [AWS, caso de visión][aws] — secciones «Opportunity», «Solution» y «Outcome».
+- [Novo Nordisk y OpenAI][openai] — 14 de abril de 2026.
+- [Novo Nordisk y AWS][awsdeal] — 10 de agosto de 2026.
+- [Novo Nordisk y Anthropic][anthropic] — 16 de septiembre de 2026.
+- [Aviso de seguridad][incident] y [carta informativa][letter] — 11 de junio de 2026.
 
 [Ver todos los análisis](../index.md)
+
+[fy]: https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html
+[q3]: https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm
+[ms]: https://www.microsoft.com/en/customers/story/26569-novo-nordisk-as-azure
+[aws]: https://aws.amazon.com/solutions/case-studies/novo-nordisk-case-study/
+[openai]: https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916532
+[awsdeal]: https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916594
+[anthropic]: https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916768
+[incident]: https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916571
+[letter]: https://www.novonordisk.com/content/dam/nncorp/global/en/media/pdfs/updates/Patient%20Letter.pdf
