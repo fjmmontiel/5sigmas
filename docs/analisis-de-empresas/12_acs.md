@@ -42,6 +42,11 @@ seo_title: "ACS: construir para la IA y usarla en obra"
 
 Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos distintos identificados en cada fila. [A2] · [A10]
 
+<figure>
+  <img src="/assets/images/acs/the-dalles.jpg" width="1440" height="1052" loading="lazy" decoding="async" alt="Cartel de Google junto al recinto vallado de su centro de datos en The Dalles, Oregón">
+  <figcaption><strong>The Dalles, Oregón.</strong> El cartel identifica a Google. ¿Cuánta potencia se dedica a entrenar modelos de IA? Incluso con el operador a la vista, harían falta datos del interior. Es un ejemplo del sector. No tenemos evidencia que vincule este edificio con ACS.<br><small><a href="https://commons.wikimedia.org/wiki/File:Google_data_center.jpg">Lambtron</a> · 2020-06-23 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Tamaño reducido</small></figcaption>
+</figure>
+
 **Interpretación propia.** Resulta tentador medir la exposición a IA usando la etiqueta «hiperescalador». El cliente puede contratar infraestructura para entrenamiento, inferencia, almacenamiento o servicios de nube. El desglose de cartera por cliente identifica quién compra y facilita estudiar concentración. Para atribuir ingresos a una clase de carga haría falta una identificación adicional por proyecto y una regla para repartir recursos compartidos.
 
 ## De adjudicar una obra a entregar capacidad
@@ -77,6 +82,11 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 **Declaración de la empresa.** Turner sitúa su trabajo en centros de datos en la expansión de internet del año 2000. Los plazos de compra de generadores y equipos de refrigeración se estaban alargando. Turner Logistics, que después se llamó SourceBlue, se constituyó en 2001 para tratar directamente con fabricantes y agregar compras, con la intención de ganar control sobre especificaciones y plazos. Esta capacidad comercial y operativa ya existía antes de la actual demanda de infraestructura para IA. [A4]
 
 **Declaración de la empresa.** Turner también documenta cómo usó el modelado de información de construcción (BIM) para explicar a las autoridades la secuencia de montaje modular del edificio de investigación de Rockefeller University y coordinar las instalaciones. El primer módulo se colocó en 2016. La secuencia digital y la coordinación entre oficios preceden a la consulta con IA del caso SafeT Coach. [A11]
+
+<figure>
+  <img src="/assets/images/acs/river.jpg" width="1440" height="810" loading="lazy" decoding="async" alt="Soportes blancos en forma de Y bajo la fachada acristalada del River Campus de Rockefeller University, visto desde el otro lado del East River">
+  <figcaption><strong>River Campus, Nueva York.</strong> Bajo los laboratorios discurre la FDR Drive. La longitud del tramo sobre la vía ayuda a entender por qué importaba el orden de montaje. <a href="https://www.turnerconstruction.com/projects/the-rockefeller-university-the-niarchos-foundation-rockefeller-river-campus">Turner explica</a> que una grúa sobre una barcaza colocaba de noche los módulos, que ya llevaban iluminación y protección contra incendios.<br><small><a href="https://commons.wikimedia.org/wiki/File:Rockefeller_River_Campus_platform_jeh.jpg">Jim.henderson</a> · 2019-07-07 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Tamaño reducido</small></figcaption>
+</figure>
 
 **Declaración de la empresa.** En mayo de 2026, Turner abrió al sector SafeT Coach, un asistente gratuito basado en sus normas de medio ambiente, salud y seguridad. El caso concreto que publica ocurrió en un laboratorio universitario sin identificar. El jefe de obra, Darren Dreas, preguntó si un hueco vertical debía tratarse como espacio confinado con permiso. El asistente devolvió un flujo de decisión, una lista de comprobación y referencias a las normas. Dreas las llevó a una conversación con el responsable de seguridad de la subcontrata. Turner reportó más de 25.000 interacciones desde el piloto, incluidas las de personal, socios y equipos de campo. La empresa describe una revisión externa, aunque no publica el protocolo ni sus resultados. El caso documenta asistencia en la consulta y una conversación entre responsables. La clasificación final del hueco, la autorización de trabajo y la reducción de incidentes quedan por verificar. [A5]
 

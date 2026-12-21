@@ -42,6 +42,11 @@ seo_title: "ACS: building for AI and using it on the jobsite"
 
 The table draws on September results and the Capital Markets Day presentation. Each row specifies its relevant period or scope. [A2] · [A10]
 
+<figure>
+  <img src="/assets/images/acs/the-dalles.jpg" width="1440" height="1052" loading="lazy" decoding="async" alt="Google sign outside a fenced data centre in The Dalles, Oregon">
+  <figcaption><strong>The Dalles, Oregon.</strong> The sign identifies Google. How much power goes to training AI models? Even here, with the operator in plain sight, that would take data from inside the facility. This is an industry example. We have no evidence linking this building to ACS.<br><small><a href="https://commons.wikimedia.org/wiki/File:Google_data_center.jpg">Lambtron</a> · 2020-06-23 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized</small></figcaption>
+</figure>
+
 **Our interpretation.** A hyperscaler can buy infrastructure for training, inference, storage or cloud services. The backlog breakdown identifies who buys the infrastructure and helps assess concentration. Attributing revenue to a workload would require project-level identification and a rule for allocating shared resources.
 
 ## From winning an order to delivering capacity
@@ -77,6 +82,11 @@ The table draws on September results and the Capital Markets Day presentation. E
 **Company statement.** Turner traces its data centre work to the internet expansion of 2000. Lead times for generators and cooling equipment were lengthening. Turner Logistics, later renamed SourceBlue, was incorporated in 2001 to buy directly from manufacturers and aggregate orders, aiming for more control over specifications and lead times. That procurement and delivery capability predates today’s demand for AI infrastructure. [A4]
 
 **Company statement.** Turner also documents using building information modelling (BIM) to explain its modular erection sequence for Rockefeller University’s research building to public agencies and coordinate the trades. The first module was set in place in 2016. Digital sequencing and trade coordination predate the use of AI to consult safety standards in the SafeT Coach case. [A11]
+
+<figure>
+  <img src="/assets/images/acs/river.jpg" width="1440" height="810" loading="lazy" decoding="async" alt="White branching supports beneath the long glass facade of Rockefeller University’s River Campus, seen across the East River">
+  <figcaption><strong>River Campus, New York.</strong> FDR Drive runs beneath the laboratories. To see why the order of assembly mattered, look at the span above the road. <a href="https://www.turnerconstruction.com/projects/the-rockefeller-university-the-niarchos-foundation-rockefeller-river-campus">Turner describes</a> how a crane on a barge lifted the modules into place at night, with lighting and fire protection already fitted.<br><small><a href="https://commons.wikimedia.org/wiki/File:Rockefeller_River_Campus_platform_jeh.jpg">Jim.henderson</a> · 2019-07-07 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized</small></figcaption>
+</figure>
 
 **Company statement.** In May 2026, Turner made SafeT Coach available to the industry at no charge. The assistant draws on Turner’s environmental, health and safety standards. The published case took place at an unnamed university lab. Superintendent Darren Dreas asked whether a vertical shaft should be treated as a permit-required confined space. The assistant returned a decision flowchart, a checklist and references to the standards. Dreas took them into a conversation with the trade partner’s safety manager. Turner reported more than 25,000 interactions since the pilot from staff, partners and field teams. Turner describes an external review, with the protocol and results undisclosed. The case documents help with finding guidance and a conversation between the people responsible. The final classification of the shaft, any authorisation to work and incident reduction remain unverified. [A5]
 
