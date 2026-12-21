@@ -5,32 +5,148 @@ description: Manufacturing · Comparing batch performance · Internal work · Fi
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 ---
 
 # Sanofi · How it uses AI
 
-**Research cutoff:** December 3, 2026.
+**Research cutoff:** December 21, 2026.
 
-**Editorial interpretation.** Sanofi reports two kinds of savings. In manufacturing, better batch yields can reduce the cost of producing a saleable volume. In the office, an assistant can shorten information searches or task preparation. The manufacturing case provides a monetary estimate limited to the sites analyzed. [Sanofi, 2025 Form 20-F, p. 20](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28).
+**Editorial interpretation.** Sanofi presents two productivity opportunities with different economic units. In manufacturing, better yield can reduce the cost of obtaining a conforming volume of product. In the office, an assistant can reduce the time an employee spends finding information and preparing work. The first opportunity is assessed through costs and comparable batch results. The second requires following a task until someone validates a usable result. Both consume resources to maintain data, tools and controls.
 
+Sanofi estimated about €10 million in annual savings from its internal analysis of batch results in two countries. It also reported an average of two hours saved per user per week by Concierge. The first figure is a monetary estimate with limited industrial scope. The second is a time average with an unpublished sample and method. A December 2026 article adds Concierge usage figures. Usage helps track adoption, while realized savings require a different measurement. [Sanofi, 2025 Form 20-F](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28) · [Sanofi, data and AI in December 2026](https://www.sanofi.com/en/magazine/ai-in-healthcare/data-foundations-ai-at-scale)
 
 {{ include_html("snippets/analisis-de-empresas/europa/sanofi/recorrido.html", anim_shell="on") }}
 
 ## The economics of manufacturing and selling medicines
 
-**Documented fact.** Sanofi recorded €43.626 billion in net sales in 2025, up from €41.081 billion in 2024. Its report distinguishes the specialty care, general medicines and vaccines units from functions including manufacturing and supply, research and development, and digital. The economics of a manufacturing improvement depend on yield, demand for the units and the cost of maintaining the system. Consolidated sales leave that contribution open. [Sanofi, consolidated FY25 results](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=77) · [Sanofi, organization](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28).
+Sanofi recorded €43.626 billion in net sales in 2025 against €41.081 billion in 2024. The increase was 6.2% as reported and 9.9% at constant exchange rates. Consolidated cost of sales was €13.049 billion against €13.205 billion. These figures cover different products, markets and activities. Changes in cost of sales can reflect commercial mix, volumes and other factors. The accounts do not attribute the difference to SimpLY. [Sanofi, consolidated 2025 results](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=77)
 
-## Manufacturing · Comparing batch performance
+The report distinguishes specialty care, general medicines and vaccines from functions including manufacturing and supply, research and development, and digital. Better yield first affects operating cost. Assessing its financial impact requires knowing which costs actually change when delivering the same conforming volume and whether released capacity can be used. More production without sufficient demand can increase inventory. A reduction in avoidable variable costs can still have value when sales remain constant. [Sanofi, organization](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28)
 
-**Company disclosure.** SimpLY, a tool developed within manufacturing and supply, learns from past and current batch performance to help improve yields. Sanofi reported that it had analyzed more than 13,000 batch runs of the anticoagulant Lovenox/Clexane at sites in France and Singapore. It estimated around €10 million in annual cost savings based on its internal analysis of yield improvements. The source leaves the split of batches and savings between sites, implementation costs, and the comparison used to isolate the tool’s effect open. [Sanofi, 2025 Form 20-F, p. 20](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28).
+<figure>
+  <img src="/assets/images/sanofi/boetie.jpg" width="960" height="1280" style="width:100%;max-width:480px;height:auto" loading="lazy" decoding="async" alt="Former Sanofi headquarters in Paris">
+  <figcaption>Rue La Boétie, Paris, in 2015. The photograph shows Sanofi’s former registered office.<br><small><a href="https://commons.wikimedia.org/wiki/File:Rue_de_la_Bo%C3%A9tie,_54-56.jpg">Tangopaso · Wikimedia Commons</a> · 2015-03-23 · <a href="https://commons.wikimedia.org/wiki/File:Rue_de_la_Bo%C3%A9tie,_54-56.jpg">Dominio público / Public domain</a> · Resized and recompressed</small></figcaption>
+</figure>
 
-## Internal work · Finding information and preparing a task
+Results published on October 30, 2026 show third-quarter net sales of €14.444 billion, up 16.2% as reported and 14.3% at constant exchange rates. Nine-month sales were €36.550 billion, up 13.1% and 15.2% respectively. Management highlighted growth in new medicines and Dupixent. Sales describe demand and portfolio performance at group scale. The release gives no breakdown of manufacturing savings by system or Concierge spending. [Sanofi, Q3 2026 results](https://www.sanofi.com/en/media-room/press-releases/2026/2026-10-30-06-30-00-3392028)
 
-**Company disclosure.** Concierge, launched in October 2024, provides access to internal information through generative AI. In its 2025 report, Sanofi said the tool supported more than 30,000 users and saved two hours a week per user on average. It did not publish how many users were observed for the average, what was measured, or how much time went into checking answers. The reach figure provides no basis for multiplying the time saved and converting it into a cost reduction. [Sanofi, 2025 Form 20-F, p. 20](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28).
+Scale matters. A local saving can be significant for a site and small against total sales. Comparing it with consolidated revenue provides context for size while leaving profitability unresolved. An investment assessment needs the cost of the affected activity, comparable volume and duration of the benefit. It also needs to distinguish lower spending from a capacity gain that allows additional demand to be met.
 
-**Alternative and 2028 scenario.** Statistical batch monitoring and document search with filters offer comparisons. By 2028, manufacturing comparisons should show cost per compliant batch, material discarded and the full system cost at similar sites. For office tasks, the measure would be time to reviewed work that can be used, with rework and errors included.
+## SimpLY · What better batch yield means
+
+Sanofi describes SimpLY as an internal yield optimization solution developed in manufacturing and supply. According to the report, it learns from past and current batch performance. The company said it had analyzed more than 13,000 batch runs of Lovenox/Clexane at sites in France and Singapore. It estimated around €10 million in annual cost savings from its internal analysis of yield improvements at those sites. The publication identifies the case's scope and its economic estimate. [Sanofi, 2025 Form 20-F, p. 20](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28)
+
+The number of runs describes the volume of data analyzed. The report leaves the period of those runs, their split between sites and the allocation of savings unspecified. The €10 million is an annual estimate. Dividing it by 13,000 would produce a per-run amount with unknown time bases. Implementation and maintenance costs and a comparison isolating the system's contribution from other management changes are also unpublished. Net return remains open.
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/alcance.html", anim_shell="on") }}
+
+The case can be understood through a budget decision. A manufacturing lead needs to estimate the cost of delivering a conforming quantity during a period. The number of attempted batches, proportion accepted and avoidable costs affect the estimate. A small yield difference can matter at high volume. Its value depends on whether the difference persists and whether costs associated with additional attempts can actually be avoided.
+
+Cost categories should remain separate. Some expenses vary with the number of batches. Others remain during the period even when production changes. Digital tools, integration and review also have costs. Fewer expected attempts can release capacity without immediately reducing fixed spending. Valuing that capacity requires knowing its alternative use and the demand available.
+
+A financial evaluation of SimpLY would require comparing sites or periods with similar conditions. Volume, product mix, acceptance criteria and concurrent changes can alter the result. A before-and-after comparison can capture organizational improvements that would also have happened with conventional statistical tools. The company could observe a real benefit in the complete operation while the incremental contribution of each component remains open.
+
+The finance question also depends on the decision horizon. A short-term budget may include labor and facility costs that remain fixed even when fewer attempts are needed. Over a longer period, a plant may avoid a planned capacity investment if the improvement persists and demand is sufficiently predictable. Those are different benefits with different evidence. The first requires a spending change in the period; the second requires a credible capacity plan and a comparison with the investment otherwise needed.
+
+An estimate of annual savings should therefore state whether it represents observed spending, an annualized run rate or a forecast at a particular volume. A short observation period may contain an unusual mix of work. Scaling it to a year assumes the mix and operating conditions remain representative. A useful financial review would show the volume assumption and reconcile the estimate with the categories used in the plant budget.
+
+## An economic test at equal conforming volume
+
+Consider a hypothetical cost comparison for delivering 90 equivalent conforming batches. The baseline requires 100 attempted batches. The assisted scenario requires 95. Assume each attempt costs €100,000 in avoidable variable spending and the quality of conforming output is equivalent. Incremental system cost over the period is €350,000. These assumptions describe no Sanofi costs, yields or manufacturing decisions.
+
+| Item | Baseline | Assisted |
+|---|---:|---:|
+| Conforming batches delivered | 90 | 90 |
+| Attempted batches | 100 | 95 |
+| Conforming share | 90.0% | 94.7% |
+| Variable cost per attempt | €100,000 | €100,000 |
+| Total variable cost | €10,000,000 | €9,500,000 |
+| Incremental system cost | €0 | €350,000 |
+| **Comparable total cost** | **€10,000,000** | **€9,850,000** |
+
+The difference is €150,000 in favor of the assisted scenario. Gross variable spending saved is €500,000. That is the break-even incremental system cost under these assumptions. Above €500,000 the comparison ceases to be favorable. Cost per conforming batch moves from approximately €111,111 to €109,444, excluding common fixed costs. The comparison keeps delivered volume constant and avoids valuing extra production whose sale would be uncertain.
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/coste.html", anim_shell="on") }}
+
+The hypothesis requires the spending on five attempts to be genuinely avoidable. If part of those costs remains, actual savings fall. If only €60,000 per attempt is avoidable, gross benefit is €300,000 and the balance after system cost is −€50,000. The result changes even with the same number of batches. The distinction between allocated cost and avoidable spending is decisive when interpreting economic performance.
+
+Incremental cost must cover resources attributable to the system over the same period. It can include licenses, infrastructure, integration, maintenance and time from responsible teams. Initial investment can be spread over an explicit useful life for an economic comparison. First-period cash outlay should also be shown separately. If the system requires adaptation at each site, that work raises the cost of expanding coverage.
+
+Results also change if batches are not equivalent or capacity is constrained. The comparison must preserve quality and volume criteria. When freed capacity permits more output for confirmed demand, value can appear in the margin on that output. Adding it to cost savings requires avoiding double counting the same resource. Without additional demand, free capacity can have operating value without becoming revenue.
+
+The test is falsifiable. If the number of attempts needed does not decline in comparable periods, the variable-saving hypothesis loses support. If it declines but the full system cost exceeds avoided costs, the economic condition still fails. Evaluation should show variation across periods and sites as well as the average. A result concentrated at one site can be a local opportunity with limited expansion potential.
+
+The same example can be viewed from the purchasing decision. With €350,000 of system cost, the break-even avoidable expense per prevented attempt is €70,000, because five attempts are avoided. At €100,000 the valued balance is positive; at €60,000 it is negative. This threshold is useful only if the five-attempt difference is sustained under comparable conditions. It gives the decision owner a concrete quantity to verify in the cost accounts.
+
+The table excludes common fixed costs and any benefit from additional sales. If a cost moves from one department to another, it remains a cost to the group. If the digital system uses shared infrastructure, the allocation should be documented and sensitivity to utilization shown. A purchasing decision can then distinguish the incremental cost of another site from the full cost of operating the capability across the network.
+
+## How to assess the industrial result
+
+The tracking unit can be cost per conforming batch over a defined period, alongside attempted and delivered volumes. Finance needs to know which costs are included and how they are allocated across sites. The industrial team must retain its authorized quality criteria and record changes in scope. Comparisons should respect confidentiality of operational information and use aggregates sufficient for business evaluation.
+
+A useful comparator is statistical monitoring of results within the usual organization. If both approaches receive equivalent information, the effect of adding the tool can be examined. When new data sources, review processes and software are introduced together, the result belongs to the complete configuration. Attributing a share to the model requires a comparison that controls the other changes.
+
+The periods before and after should be recorded under comparable conditions, with calendar differences explained. Capacity expansion, portfolio changes or changes in input costs can affect the average. Comparing sites helps identify common trends when their conditions are sufficiently similar. Important differences should remain visible in the group figures.
+
+The cost of sustaining the solution includes maintaining data and resolving incidents. If a system needs frequent specialist review, those teams' time belongs in the calculation. A pilot's observed value can change as more sites are included. An expansion decision needs to separate shared costs spread across facilities from local costs repeated with each addition.
+
+To assess the reported annual saving, the baseline cost, covered volume and observation period would be useful. Incremental spending and the extent to which reductions appear in purchases, capacity or budgets also matter. Sanofi's estimate gives a magnitude for the sites analyzed. Available data leave open the possibility that some benefit came from other changes in the same period.
+
+## Concierge · From a question to reviewed work
+
+Sanofi launched Concierge in October 2024 as an internal generative AI tool. The 2025 Form 20-F says it gave access to more than 20,000 data points and supported over 30,000 users. The company reported an average of two hours saved per user per week. The report gives no sample size for that mean, type of task observed or time spent verifying answers. [Sanofi, 2025 Form 20-F](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=28)
+
+The December 15, 2026 update describes Concierge as a common entry point to internal information and capabilities. Sanofi says 85% of colleagues use it regularly and more than 30 million conversations have accumulated. It also reports 1.5 million uses of agents available across functions. The publication does not define the frequency it considers regular or give a detailed time base for agent use. These are activity and reach measures with different denominators. [Sanofi, data and AI foundations](https://www.sanofi.com/en/magazine/ai-in-healthcare/data-foundations-ai-at-scale)
+
+The company describes capabilities for finding procedures and helping with internal tasks. A query can end with a useful answer, a further search or a draft requiring review. The cost of completing the task depends on that path. An employee may obtain an initial answer in seconds and then spend time checking its source. Another may find information that previously required coordination among several people. Average usage does not distinguish these situations.
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/avisos.html", anim_shell="on") }}
+
+A business comparison should start with a defined task and accepted result. For an internal question, the result can be information located and checked by the responsible person. For task preparation, it can be a reviewed document the team can use. The comparator is document search and the usual procedure with the same permissions and available sources. Review time belongs on both sides.
+
+Multiplying the two reported hours by more than 30,000 users cannot establish spending savings. The mean's representativeness, usage frequency and share of time that can be reassigned are unknown. The user figure in the 2025 report need not match the population regularly using the tool in December 2026. An economic estimate would require data on completed tasks, service cost and actual utilization.
+
+The December usage figures answer several different questions. The share of colleagues described as regular users is a reach measure. Conversations are interactions, and agent uses are another activity count. One task may require several conversations, while another may be completed without an agent. None of these counts establishes how many results were accepted or how much time a reviewer spent on them.
+
+For adoption planning, the organization could compare the number of people with access, people active in a defined period and people completing a defined task with the tool. A consistent period matters when comparing growth across releases. Expanding availability can increase total activity while average use per employee remains unchanged. Conversely, fewer conversations may accompany an improved workflow if users need fewer attempts to reach an accepted result.
+
+## Measuring office capacity and cash savings
+
+An office test can compare equivalent tasks performed with conventional search and with assistance. The team should record total time to acceptance, including failed attempts and revisions. The number of corrections and time of the person validating the result also matter. A reduction in the requester's time can transfer work to the reviewer. Measuring the complete task reveals that shift.
+
+The value of time depends on how work is organized. Small reductions can free capacity dispersed throughout a week. That capacity is useful if it allows more relevant work to be completed or avoids overtime. A spending reduction requires a verifiable decision and budget effect. Backlog, completed volume and overtime should be observed alongside mean times to estimate both outcomes.
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/revision.html", anim_shell="on") }}
+
+Measurement should account for differences across functions. Some tasks recur frequently and use stable sources. Others require changing information, specialist validation or specific permissions. An aggregate average can conceal groups where assistance adds work. Recording eligible tasks, assisted tasks and accepted results helps estimate actual adoption without confusing conversations with deliverables.
+
+There are also information maintenance costs. Documents change, permissions are reviewed and owners must take responsibility for source currency. Infrastructure and support consume resources even when some users rarely use the tool. An annual calculation should allocate costs over the actual volume of accepted work and show sensitivity to lower usage.
+
+Sanofi describes an architecture with reusable capabilities and human oversight. Reuse can lower the cost of adding a capability to other teams. It also requires clear ownership of data and outcomes. Expansion assessment should consider the cost of another integration, support hours and errors requiring intervention. Conversation counts describe activity, while cost per reviewed task describes the service's economics. [Sanofi, data and AI](https://www.sanofi.com/en/magazine/ai-in-healthcare/data-foundations-ai-at-scale)
+
+A second office test can start with a sample of routine tasks. The team defines in advance what counts as an acceptable result and records time spent by preparers and reviewers. Cases are distributed across procedures of comparable difficulty. Failed attempts remain in the denominator of tasks started. Completed tasks form another denominator for cost per useful result. If a tool abandons more difficult cases, the mean for completed cases can improve while total work increases.
+
+For an investment assessment, fixed costs can be allocated over tasks accepted during the period. Variable costs include service usage and additional review. The comparison should show what happens with lower utilization and more review. If assistance is used only for simple questions, the estimate applies to that set. Extending it to complex tasks requires new evidence on quality and workload.
+
+Trust in information has a cost too. A result citing an outdated document can require another search and correction. Validation by the responsible person is part of time to a usable result. Tracking later corrections helps establish whether initial acceptance holds. Access conditions should be equivalent so time differences do not arise from access to different sources.
+
+In manufacturing, the distribution of results deserves similar attention. An average improvement can coexist with higher-cost periods or substantial differences between sites. For a continuation decision, results by period and volume should be shown with explanations of mix changes. Tracking should distinguish recurring savings from a one-off adjustment. Economic evidence improves when amounts can be reconciled with avoided spending or verifiable use of released capacity.
+
+A useful office comparison can retain the same set of questions and ask reviewers to assess whether the delivered work met the same acceptance criteria. The organization should include time spent by the requester and reviewer, plus support time when a source or permission is missing. Where the work is eventually completed through the old procedure, that effort remains part of the assisted path's cost.
+
+The result can be reported as cost per accepted task and the fraction of started tasks that reach acceptance within the observation period. Reporting both prevents a low cost on easy completed cases from obscuring a backlog of difficult cases. A follow-up period can capture corrections after acceptance. The business decision then rests on the full workload and quality of the result, with separate figures for functions whose tasks differ materially.
+
+## What to check through 2028
+
+The two cases require different tests. In manufacturing, the signal would be a sustained reduction in cost per conforming batch at comparable sites, with constant quality criteria and full system costs. In the office, it would be less time and cost per accepted task after including verification and rework. Results should show denominators and variation across teams.
+
+Our hypothesis is that value will grow when sites and functions can reuse capabilities with known integration costs. It would be strengthened if improvement persisted after maintenance was included and released capacity translated into completed work or avoided spending. It would weaken if results depended on comparisons with periods of different workloads, excluded reviews or costs transferred to other teams.
+
+Financial tracking requires care. Group sales respond to prices, portfolio, demand and currencies. The €10 million SimpLY estimate refers to internal analysis of specific sites. Concierge figures describe reach and a reported time average. Turning them into a conclusion about profitability requires implementation and operating costs, comparable measurements and evidence of how released capacity is used.
+
+An alternative explanation is that some industrial improvement came from management changes and statistical monitoring accompanying the tool. In the office, better document organization may explain part of the search saving. Both improvements can justify investment. To measure the additional contribution of AI, compare procedures with equivalent information access and include review work. Public evidence identifies concrete opportunities and the data still needed to assess their return.
 
 [Explore all company analyses](../index.md)
