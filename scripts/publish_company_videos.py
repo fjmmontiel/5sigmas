@@ -21,7 +21,7 @@ BUCKET = "5sigmas-media"
 SITEMAP_CONTENT = "{http://www.google.com/schemas/sitemap-video/1.1}content_loc"
 VIDEO_PATH = re.compile(
     r"(?:en/)?analisis-de-empresas/"
-    r"(?:(?:europa|sp500)/[a-z0-9_-]+|01_inditex|02_iberdrola|03_santander|04_bbva|12_acs|14_iag|17_sabadell|19_mapfre|22_puig|23_redeia|24_unicaja|25_merlin|26_acciona-energia|27_grifols|28_logista|29_enagas|30_acerinox|31_fluidra|32_sacyr|33_rovi|34_colonial|35_solaria)-video\.mp4"
+    r"(?:(?:europa|sp500)/[a-z0-9_-]+|01_inditex|02_iberdrola|03_santander|04_bbva|12_acs|14_iag|17_sabadell|19_mapfre|22_puig|23_redeia|24_unicaja|25_merlin|26_acciona-energia|27_grifols|28_logista|29_enagas|30_acerinox|31_fluidra|32_sacyr|33_rovi|34_colonial|35_solaria|05_caixabank|06_endesa|07_arcelormittal|08_aena|09_ferrovial|10_repsol|11_naturgy|13_amadeus|15_telefonica|16_cellnex|18_bankinter|20_indra|21_acciona)-video\.mp4"
 )
 
 

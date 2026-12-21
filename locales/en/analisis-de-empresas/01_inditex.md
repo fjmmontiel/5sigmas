@@ -5,14 +5,16 @@ description: "A dossier on Inditex's AI strategy: decisions, capabilities, appli
 lang: en
 date: 2026-11-08
 video_date: 2026-12-04
-date_modified: 2026-11-08
+date_modified: 2026-12-21
 ---
 
 # Inditex and AI: coordinating the business, reshaping the experience
 
 **Our interpretation.** Our hypothesis is that AI could strengthen two valuable capabilities at Inditex: coordinating decisions across an integrated commercial system and presenting its offering visually in new ways. The latter already has concrete public examples. The former is supported by indications of technical capability and intent, but still needs public evidence of operational use and impact. The available evidence does not allow us to calculate a standalone return on AI or describe an autonomous fashion company. An alternative explanation remains open: what we are seeing may primarily be defensive efficiency and wider internal adoption than the company describes.
 
-*Research cutoff and access date: 6 November 2026. Labels distinguish reported facts, company statements, announced targets, our interpretation and our own scenarios.*
+*Research cutoff and access date: 21 December 2026. Labels distinguish reported facts, company statements, announced targets, our interpretation and our own scenarios.*
+
+The decision is where to expand an application and what evidence to require of its return. December's results update the scale of the business while leaving the economic contribution of AI unresolved.
 
 ## A commercial machine that must make decisions quickly
 
@@ -20,7 +22,14 @@ date_modified: 2026-11-08
 
 {{ include_html("snippets/analisis-de-empresas/inditex/escala.html", anim_shell="on") }}
 
+**Documented fact · update.** In the nine months to 31 October 2026, sales reached €30,525 million, up 8.4%. At constant currency they rose 9.3%. The group operated 5,463 stores at period end. Gross margin was 59.9%, up 25 basis points. These are cumulative group figures. They cannot establish how much growth came from Try-on or AI. [Inditex, 9M2026 results, 2 December, pp. 1 and 5](https://www.inditex.com/itxcomweb/api/media/dc5a36e7-f7c3-49df-bde8-251c98e0ab74/INDITEX9M2026Results.pdf?t=1796193094512).
+
 **Our interpretation.** Size can magnify a small improvement, but it also multiplies the cost of a mistake. A commercial decision connects the choice, production, availability and presentation of a garment with customer responses across different places and channels. A poor forecast can leave products unsold, and a late replenishment can lose a sale that store traffic had already brought within reach. Economic value depends on the whole chain, not just on whether a screen looks smarter.
+
+<figure>
+  <img src="/assets/images/inditex/granvia.jpg" width="1280" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Zara store at Gran Vía 34 in Madrid">
+  <figcaption>Gran Vía 34, Madrid. Store inventory determines which garments a customer can find when moving from the screen to the fitting room.<br><small><a href="https://commons.wikimedia.org/wiki/File:Madrid_-_Zara_de_Gran_V%C3%ADa_34_%281%29_06.jpg">Zarateman · Wikimedia Commons</a> · 2021-06-07 · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · Resized and recompressed</small></figcaption>
+</figure>
 
 **Company statement.** Inditex describes an integrated model with proximity sourcing during the season and centralised logistics. FY2025 sales grew 3.2% in euros and 7.0% at constant currency. The difference illustrates the importance of international exposure, although those two figures alone do not identify a single cause for the gap. [Inditex, FY2025 results, “Strategic initiatives” and “Strong sales growth”](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results).
 
@@ -43,7 +52,15 @@ date_modified: 2026-11-08
 
 **Company statement.** Zara Try-on uses AI to generate a synthetic avatar from customer photographs and shows it wearing real products. Inditex dates its launch to mid-December and described it in its FY2025 results. The source does not establish that it predicts the physical fit of a size or provide a comparison of conversion or returns. [Inditex, FY2025 results, “Customer experience”](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results).
 
+**Company statement · reach.** In March 2026, Inditex reported more than seven million sessions in 43 markets. The feature then operated on Zara.com and was being rolled out to other concepts. Sessions count activity, not unique people or purchases. In May, Servimedia attributed a figure of 20 million sessions since December to the chief executive. This update comes from coverage of his remarks. We found no later comparable primary series specifying markets, users or conversion. [Inditex, FY2025 results, p. 7](https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bac094c24-ae3f-4c06-935d-dac65563e251%7D#page=7) · [Servimedia, 19 May 2026](https://www.servimedia.es/noticias/zara-alcanza-ya-20-millones-usos-probador-virtual-ia-desde-estreno-diciembre/1412894806).
+
 **Our interpretation.** The relevant change is from viewing a catalogue image to seeing a personal representation wearing the garment. The decision remains with the customer. The tool may make exploration easier or increase visual confidence, but a convincing likeness does not guarantee that a seam, fabric or size will behave the same way on the body. The distinction matters commercially: reducing uncertainty about appearance and reducing fit-related returns are different outcomes, with different metrics and errors.
+
+**Proposed economic test.** Randomly assigning eligible customers to an experience with or without avatar access would allow purchases and returns by reason to be measured over a common window. The analysis would include people who never open the feature. Comparing only users with non-users would leave selection and effect mixed together. Assignment by customer, where feasible, would reduce crossover between sessions.
+
+A hypothetical example shows the threshold. Among 100,000 eligible customers, a 0.2 percentage point improvement would imply 200 additional buyers. At €18 net contribution per incremental buyer, that is €3,600. With €5,000 of incremental generation, integration and support costs over the period, the balance would be −€1,400. These are our assumptions, not Inditex estimates. A decision would also need to account for late returns, rights costs, shifts between channels and uncertainty around the observed difference.
+
+{{ include_html("snippets/analisis-de-empresas/inditex/coste.html", anim_shell="on") }}
 
 **Our interpretation.** Evaluating the product would require comparing similar customers and purchases, measuring adoption, conversion and returns by reason, and checking whether any effect persists after costs and changes in product mix. Even an increase in conversion could shift purchases that would otherwise have happened in another channel. Without looking across the whole business, redistribution can be mistaken for incremental growth. We also do not know whether people who choose to use the avatar were already buying differently before they used it.
 
@@ -66,6 +83,8 @@ date_modified: 2026-11-08
 **Our interpretation.** It helps to separate three layers: stock data, an estimate of what might sell, and the decision to move or produce merchandise. Tags and inventory visibility help with the first, but they do not by themselves demonstrate the other two or establish a causal effect on margin. Strong operational evidence would describe the previous process, the intervention, the locations and periods affected, the rate at which recommendations were accepted, the errors, and a comparison with decisions made without the system.
 
 **Company statement.** In 2021 Inditex described an automatic task-rotation system in distribution centres based on Orquest and AI, intended to support ergonomics, health and time optimisation. Its 2024 sustainability report mentions SmartPlanner in the context of workforce planning, without explicitly identifying it as AI in that passage. The documents do not establish that these are the same system or that the first remained in use in 2026. [Inditex, 2021 annual report, printed p. 202](https://static.inditex.com/annual_report_2021/en/documents/annual_report_2021.pdf) · [Inditex, 2024 non-financial information, printed p. 236](https://static.pullandbear.net/2/static2/itxwebstandard/legal/pdf/Sustainabilityreport2024_en.pdf).
+
+The 2021 source describes rotation of operators' duties at distribution centres. It does not identify the centres or shifts covered or report health, time or cost outcomes against the previous process. SmartPlanner appears in 2024 as a workforce-planning tool. Its mention does not establish a connection between the tools or confirm continuity of Orquest. The 2026 results reviewed supplied no comparable measurement of that rotation.
 
 **Our interpretation.** Rotation illustrates a decision different from sales forecasting: allocating tasks directly affects people's working days. The stated ergonomic objective may be valuable, but assessing it would require knowing the variables, coverage, outcomes and whether an allocation can actually be corrected or challenged. The absence of those details in the passages consulted does not prove that controls are missing, although it prevents us from judging how they work. Nor do we know what employment changes the system caused.
 
@@ -136,4 +155,8 @@ For Epoch, the relevant milestones are technical and industrial, not a generic m
 - [Coverage of Zara imagery](https://www.investing.com/news/stock-market-news/zara-turns-ai-generate-fashion-imagery-using-reallife-models-4414956). Reuters, Helen Reid, 18 December 2025. Open syndication on Investing.com.
 - [Digital-twin campaign](https://hmgroup.com/news/hm-continues-its-exploration-of-creativity-with-ai/). H&M, 2 July 2025. Company statement about a digital-twin campaign.
 
-All sources were accessed on 6 November 2026. The precise publication date of the cited annual reports has not been verified.
+All sources were accessed on 21 December 2026. The precise publication date of the cited annual reports has not been verified.
+
+- [9M2026 results](https://www.inditex.com/itxcomweb/api/media/dc5a36e7-f7c3-49df-bde8-251c98e0ab74/INDITEX9M2026Results.pdf?t=1796193094512). Inditex, 2 December, pp. 1 and 5. Sales, margin and stores at 31 October.
+- [FY2025 results, CNMV copy](https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bac094c24-ae3f-4c06-935d-dac65563e251%7D#page=7). P. 7, Try-on reach in March.
+- [Servimedia, 19 May 2026](https://www.servimedia.es/noticias/zara-alcanza-ya-20-millones-usos-probador-virtual-ia-desde-estreno-diciembre/1412894806). Later session figure attributed to the chief executive, without conversion breakdown.
