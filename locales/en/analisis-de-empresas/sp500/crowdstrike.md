@@ -5,30 +5,132 @@ description: Reviewing cases that need attention · Reviewing changes to its own
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 ---
 
 # CrowdStrike · How it uses AI
 
-**Research cutoff:** December 3, 2026.
+## An alert in the queue
 
-**Our interpretation.** CrowdStrike uses AI assistance in a service it operates for clients and monitoring tools to check its own applications. The first workflow allocates analyst attention to cases. The second helps determine which internal changes need a security review. They are separate teams with different outcomes and responsibilities. [CrowdStrike, Falcon Complete](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unleashes-new-agentic-outcome-driven-ai-innovations/) · [CrowdStrike, internal Charlotte AI security](https://www.crowdstrike.com/en-us/blog/how-falcon-aspm-secures-charlotte-ai-genai-applications/).
+An analyst starts a shift with a queue of alerts. Two appear to concern the same episode and a third arrives without enough context. The clock is running, but closing the third on instinct may mean reopening the case later. This is a hypothetical scene. In a managed service, the job is to decide what deserves attention and record why. The order of the queue has consequences for the people waiting for an answer.
 
+<figure>
+  <img src="/assets/images/crowdstrike/crowdstrike.jpg" width="960" height="1440" style="width:100%;max-width:540px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="CrowdStrike headquarters building in Austin">
+  <figcaption>CrowdStrike headquarters in Austin in 2025. Corporate context for the analysis of its AI services.<br><small><a href="https://commons.wikimedia.org/wiki/File:Crowdstrike_HQ_%2854987419728%29.jpg">ajay_suresh · Wikimedia Commons</a> · 2025-12-12 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Resized and recompressed</small></figcaption>
+</figure>
+
+[CrowdStrike describes Charlotte AI](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unleashes-new-agentic-outcome-driven-ai-innovations/) as an aid to classifying detections within Falcon Complete. It links the system to decisions made by its expert team. Separately, its product security team uses Falcon ASPM to monitor its own applications, including Charlotte AI. The two stories meet in the product and diverge in responsibility. One concerns client cases. The other concerns reviewing changes to software the company operates.
+
+A queue has a memory. An alert left pending yesterday may return with a different owner and an unanswered question. Productivity comparisons need to distinguish working time from elapsed time. The first helps estimate capacity consumed. The second helps establish whether the client received attention on time. A tool may reduce reading minutes while leaving waiting time unchanged if approval is the bottleneck. A useful record therefore follows the case from arrival to final validation, keeping pauses and handovers visible.
+
+## What the client buys
+
+A managed service combines technology, people and commitments to respond. The client needs to know whether a case reached the right team and received a useful answer within the agreed period. Fast classification can free time for difficult cases. It can also transfer work to the next shift if the summary omits information they need. The economic unit is the validated case, including its reviews and waiting time.
+
+The Falcon Complete documentation describes Charlotte AI assistance and analyst involvement. The specific scope depends on the agreed configuration and service permissions. The launch announcement refers to autonomy bounded by the customer. That wording raises questions about who sets the boundary, who may change it and who is accountable when a recommendation is disputed. A product demonstration helps explain the offer. Evaluating the contract requires records of the work actually commissioned.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/recorrido.html", anim_shell="on") }}
 
-## Reviewing cases that need attention
+The contract also determines what counts as completing a case. Some clients need an explanation their own team can incorporate into a record; others have agreed a different communication process. If a proposal speeds up the summary but requires another person to rewrite it to meet the commitment, the initial saving is incomplete. The comparison must retain the same deliverable in both processes. It should also record requests returned for lack of context and the time spent resolving them, even when the first closure appeared satisfactory.
 
-**Company statement.** Falcon Complete analysts use Charlotte AI to prioritize alerts and review its outputs in daily work. CrowdStrike reports over 98% agreement with the team’s expert decisions in a triage evaluation. The benchmark uses its own team’s decisions, with case mix and severity breakdowns insufficient for an extrapolation to all customers. Measure operational value in minutes to review and decisions that need correction after an initial assessment. [CrowdStrike, design and evaluation](https://www.crowdstrike.com/en-us/blog/inside-crowdstrikes-science-backed-approach-to-building-soc-agents/) · [CrowdStrike, service sheet, p. 2](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/data-sheets/Data-Sheet-Falcon-Complete-for-Service-Providers.pdf#page=2).
+The ability to define autonomy has consequences for the contract. One customer may allow the system to prepare a classification while reserving the decision for a person. Another may accept a different scope within agreed limits. Comparing their results without recording that difference would confuse the product’s effect with that of the commercial commitment. The owner should retain the configuration in force for each period and note when it changed. It also matters who reviews an exception and how long resolution takes. These records help explain why two teams handling the same volume have different costs.
 
-## Reviewing changes to its own applications
+## What 98% means
 
-**Company statement.** Its product security team uses Falcon ASPM on internal infrastructure, including Charlotte AI. Staff can observe changes and service dependencies and decide what needs checking before closing a change. This is a workflow for governing an AI application. The source does not measure review time or attribute the internal control’s effect to a model. [CrowdStrike, internal Charlotte AI security](https://www.crowdstrike.com/en-us/blog/how-falcon-aspm-secures-charlotte-ai-genai-applications/).
+[CrowdStrike reports over 98% agreement](https://www.crowdstrike.com/en-us/blog/inside-crowdstrikes-science-backed-approach-to-building-soc-agents/) between Charlotte AI triage decisions and the expert decisions of Falcon Complete. The methodological note identifies that team as the benchmark. This is a comparison with human judgement, useful for showing how closely decisions resemble one another in the evaluation described. The figure does not directly count incidents prevented or establish the probability that any individual alert is correct.
 
-## Economics and a test
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/avisos.html", anim_shell="on") }}
 
-**Documented fact.** In Q3 FY2027 CrowdStrike reported $1.583 billion of revenue and $6.26 billion of annual recurring revenue as of October 31, 2026. **Our interpretation.** A standardized review process may create operating value before AI assistance comes into play. Track cost per validated case, internal changes reviewed on time and prioritization errors with separate denominators. [CrowdStrike, Q3 FY2027 results](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial).
+Consider a hypothetical sample of one hundred decisions. If 98 agree, two disagreements remain worth examining. They could concern low-consequence cases or be concentrated among the most important ones. The percentage alone cannot distinguish the two scenarios. The distribution of cases and the rule used to resolve disagreements change the interpretation. The CrowdStrike sheet does not provide a complete breakdown by severity from which to calculate these differences for a particular customer.
+
+[The company also reports more](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/data-sheets/crowdstrike-charlotte-ai-datasheet.pdf#page=1) than forty hours of average weekly savings. Its sheet explains the calculation using the average number of alerts triaged and an estimate of five minutes per alert. This is an estimate of equivalent manual work. Turning it into net savings would require deducting review, corrections and operating costs. An hour released may also be spent on other cases without reducing payroll. That additional capacity can have value even if it does not appear as lower staff expenditure.
+
+The denominator deserves further attention. Agreement between decisions can be evaluated by alert, case or episode. If several alerts belong to one case, counting them separately can give repeated patterns considerable weight. CrowdStrike’s note defines the comparison with experts but does not allow the full grouping to be reconstructed for each environment. A buyer should establish the definition used in its own test. It should also check how many cases were not scored and why, as excluding those lacking information can substantially change the observed result.
+
+A useful comparison retains disagreements even when they are resolved without consequence. If the team changes its classification policy during the period, the reference moves. The same proposal can become a disagreement without any change to the system. Recording the policy version and date allows the evaluation to be reconstructed. Where a change is justified, a sample can be scored under both policies to show how much of the movement comes from the definition. This check protects the interpretation of any internally reported trend.
+
+## Human review
+
+An analyst may accept a proposal, amend it or request information before deciding. Comparing teams is easier when each is recorded separately. Acceptance alone does not demonstrate that a proposal was correct, just as a correction may reflect new information. The evaluation needs to establish what was available at the time of the decision and who performed the subsequent check.
+
+A second review of a sample can reveal errors that never led to a customer complaint. The owner can select cases by type and severity, keep the selection stable across periods and compare it with a review independent of the first evaluator. If difficult cases are overrepresented, results should be reported by group or weighted according to their actual frequency. Otherwise the overall figure may change simply because the queue’s composition changed.
+
+Review needs protected time. When a shift is overloaded, an analyst may spend less time checking a proposal that looks routine. Acceptance may rise and recorded duration may fall. Neither change establishes that quality has been maintained. A sample reviewed later by another person can establish whether closures still meet the agreed criterion. The cost of that sample belongs to the evaluation programme and should appear in the budget when the net benefit of assistance is calculated.
+
+## Another queue inside the company
+
+A product team prepares a new version of an internal application. Before closing the change, it needs to determine whether differences from the previous version warrant further review. This scene is illustrative. [CrowdStrike says its product](https://www.crowdstrike.com/en-us/blog/how-falcon-aspm-secures-charlotte-ai-genai-applications/) security team uses Falcon ASPM in its infrastructure, including the Charlotte AI environment. The corporate article describes visibility into dependencies and changes and shows product views in its figures.
+
+Internal use offers a different perspective from case triage. The tool helps gather information for reviewing a change. Acceptance belongs to the product security process. The source describes the use of the company’s own product, but does not publish how many changes were examined, how long each review took or what share needed a second intervention. Nor does it identify how much of the result comes from learned models as distinct from controls and human work.
+
+Product review has a different timetable. A pending decision may delay a release, but it may also protect future working time if it identifies an important issue. Measuring speed alone creates an incentive to close matters before they are clear. A balanced comparison retains reopened reviews, approved exceptions and differences between small and large changes. The company describes monitoring its infrastructure with ASPM. The public documentation does not establish a timely review rate or the share of decisions changed after consulting the tool.
+
+## Putting a price on recovered time
+
+Suppose a month contains 5,000 comparable cases. The usual process takes six minutes of attention per case. The assisted process takes four, including reading and validation. The difference is 10,000 minutes, or about 167 hours. At an attributable cost of &#36;45 an hour, the gross value is &#36;7,500. This hypothetical calculation illustrates the method and does not represent a CrowdStrike price or reported result.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/coste.html", anim_shell="on") }}
+
+Add &#36;4,500 of monthly integration and operating costs and &#36;1,500 of additional reviews. The potential value is &#36;1,500. If those reviews cost &#36;4,000, the balance falls to minus &#36;1,000. Break-even occurs at &#36;3,000 of additional reviews. The comparison is valid only if the initial four minutes exclude that second piece of work. Counting it twice would make the system look less attractive than the measurement indicates.
+
+The gross value of &#36;7,500 assumes the recovered hours have an alternative use at that price. If the team has spare capacity, fewer minutes may have little immediate effect on cash. If a backlog would otherwise require overtime, the value may be closer to the cost avoided. A budget decision needs to establish which situation describes the team. It should also distinguish initial integration expenditure from recurring monthly costs, so that a short horizon does not obscure the investment.
+
+In a pilot it is worth deciding in advance what happens if volume falls. With 2,500 cases and the same two-minute difference, recovered time would be about 83 hours, worth &#36;3,750. If the &#36;4,500 operating cost remains and additional reviews cost &#36;1,500, the balance would be negative by &#36;2,250. The calculation shows why a favourable time average can coexist with an unfavourable economic decision for a small contract. Fixed and variable costs need separate measurement.
+
+The example uses minutes actually worked. A system may respond in seconds yet require several minutes of human reading. It may also leave a recommendation pending until a supervisor is available. Generation speed is interesting for the user experience, but service capacity depends on the work accumulated across everyone involved. Compare complete shifts and retain the number of cases finished. If assistance increases initial closures and also reopenings, the monthly record should link both movements to the original case so that the same need does not count as two independent successes.
+
+## The cost of being wrong
+
+The previous calculation values time and leaves out the possible cost of an incorrect priority. A case handled late may generate additional work, service failures or consequences for the client. There is no uniform price for those outcomes. Record separately cases in which an important review was delayed and those that consumed unnecessary attention. An average can conceal a small group of cases with large consequences.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/resultado.html", anim_shell="on") }}
+
+A cautious test starts with closed cases and retains the information available at the time of the decision. A second group reviews disagreements without knowing which system proposed each option. The usual process can then be compared with assistance over equivalent periods. If assistance reduces minutes but worsens the number of important cases handled on time, the decision requires both effects to be valued. The published agreement figure provides a starting point for framing the test.
+
+The price of a disagreement cannot be inferred from its frequency either. One group may record many cheap disagreements and another a few that consume entire working days. An estimate needs to link each review to the work it generated and separately record consequences that cannot yet be valued. It is reasonable to retain an unpriced category when the evidence does not support a figure. Assigning every error the same amount would give an appearance of precision to a calculation that depends on different circumstances.
+
+A retrospective review can find cases in which both processes agreed and nevertheless made a poor decision. A control sample should therefore include agreements as well as disagreements. The expert reviewing it needs clear criteria and the information available at the time. If later information is used, identify that second assessment separately. Its result may help explain consequences, but it answers a different question. Retaining both views distinguishes disagreement between reviewers from a decision that appeared reasonable with incomplete information.
+
+## Reviewing changes on time
+
+In product security, the unit can be a change requiring review before release. Suppose there are one hundred changes in a month. Under the usual process, eighty are reviewed on time, compared with ninety when additional information is available. The improvement is ten timely reviews. To value it, check whether the same criteria determine which changes enter the denominator and whether the team maintains review quality.
+
+If each avoided delay saves two hours of coordination at &#36;60 an hour, ten avoided delays have an illustrative value of &#36;1,200. A monthly cost of &#36;1,800 leaves a negative balance of &#36;600. The result changes if the hours avoided per delay are four and everything else remains constant. None of these figures comes from a CrowdStrike measurement. The company describes internal use of ASPM without quantifying this economic effect.
+
+The example of one hundred changes needs a deadline defined in advance. If the deadline is extended after a change is late, recorded timeliness can improve without the work finishing any earlier. Keep the original and revised dates alongside the reason for the exception. A team may legitimately decide to postpone a release. The measure should distinguish that planning change from a review completed within the original commitment.
+
+There is an important limit to the value of avoiding delays. Some releases have a contractual date while others can wait without material cost. Mixing them under a single rate may overstate the benefit. The owner should identify which delays actually displaced work, which consumed coordination time and which were resolved within the planned allowance. It is also worth separating the cost of maintaining visibility from the cost of performing reviews. A team may choose to review more changes because it has better information and spend more overall. That increase needs an explanation of scope before it can be interpreted as a loss of efficiency.
+
+## Separating technology from organisation
+
+A better organised queue can reduce time even when the model stays the same. Clearer documentation, adequately staffed shifts and a consistent escalation policy also help. To attribute an improvement to Charlotte AI, compare periods with similar conditions and record changes in process. When a new tool and a new working policy arrive together, the observed effect belongs to the combination until a more precise comparison is available.
+
+The same care applies to the product team. Faster review may reflect smaller changes or a larger team. ASPM information can assist review, but the result needs a record linking each change to its date, size, owner and decision. Justified exceptions should remain visible so that an apparent improvement cannot depend on reclassifying unfinished work.
+
+A comparison between teams needs to consider their responsibilities. A service with clients of different sizes may receive alerts of differing complexity. If a team adopts assistance and also receives a simpler portfolio, its average cost could fall even if each type of case takes the same time. Comparing equivalent groups helps separate the two movements. When the mix changes persistently, report both group results and the total cost actually borne by the service.
+
+To isolate the effect of assistance, an organisation could compare groups of cases assigned on equivalent criteria over a defined period. Selection should be fixed before results are observed. If the team reserves assistance for easy cases, the time difference will also reflect that selection. If a person works in both groups, learning may carry across them. Record that overlap and examine whether it changes the interpretation. A small test can reveal measurement problems before the company commits to a wider integration.
+
+## CrowdStrike’s accounts
+
+In the third quarter of fiscal 2027, ended 31 October 2026, [CrowdStrike reported revenue](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial/) of &#36;1,583.419 million. Subscriptions contributed &#36;1,502.926 million and professional services &#36;80.493 million. The company reported &#36;6,260.640 million of annual recurring revenue, or ARR, at the closing date. This measure annualises the value of subscription contracts under its definition and has a different basis from revenue recognised in the quarter.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/escala.html", anim_shell="on") }}
+
+The financial presentation does not establish how much of those sales relates to Charlotte AI or how much internal use saves. The distinction matters to readers seeking to connect a product decision to the accounts. Subscription revenue may reflect the purchase of several modules. Analyst time released may increase capacity without appearing as a cost reduction. Both routes merit tracking with their own measures and time horizons.
+
+The distinction between subscriptions and professional services helps interpret the business. The former represent contracts for access to the platform and the latter are a separate revenue category in the accounts. Neither line is an income statement for Charlotte AI. Estimating the commercial effect of assistance would require data on purchases, renewals and associated costs, with a consistent product definition. Aggregate growth can include price changes, expansion by existing customers and new contracts.
+
+## What evidence would change the conclusion
+
+The public evidence supports the company’s evaluation of decision agreement and its description of internal use of its monitoring product. Establishing an economic service improvement requires full elapsed work times, additional costs and results by severity in an identified population. Establishing a product security improvement requires change volumes, deadlines and comparable review criteria. Work records can answer these questions without disclosing sensitive client information.
+
+A favourable conclusion should withstand changes in case mix and the cost of second reviews. If it disappears when difficult cases are included, the aggregate result will have described a limited part of the work. If it persists with stable criteria and full costs, the company will have a stronger basis for expanding use. The same principle applies to internal changes, where timeliness must be accompanied by reviews that maintain their quality.
+
+A useful test for a service owner would bring together three views of the same period. One would show total work per validated case, another errors by severity and the third compliance with agreed deadlines. Each should identify included and excluded cases. If cost improves and the other measures remain within agreed limits, there would be a basis for expanding use in that population. If the result depends on removing difficult cases, that restriction would need to remain visible in the conclusion.
+
+The final decision needs an owner and a review date. A favourable result in a normal month may cease to hold during a peak in demand. Volume changes the allocation of fixed costs and the pressure on reviewers. Periodic evaluation should retain the history of system and process changes alongside outcome figures. If the service policy changes, start a new comparison or explain the break in the series. The team can then expand use where the evidence holds and retain additional review where uncertainty remains.
 
 [Explore all company analyses](../index.md)

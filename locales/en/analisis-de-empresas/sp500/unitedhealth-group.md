@@ -5,36 +5,138 @@ description: Handle benefits and administrative inquiries · Prepare the history
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 ---
 
 # UnitedHealth Group · How it uses AI
 
-**Research cutoff:** December 3, 2026.
+## A question that needs an answer
 
-**Which UnitedHealth Group workflows use AI?** UnitedHealthcare uses Avery in administrative member service. At Optum, AI summarizes histories so HouseCalls professionals can prepare for in-home visits. These are operations at different businesses within the group. [UnitedHealthcare, Avery launch, 26 Mar 2026](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html.html) · [UnitedHealth Group, AI use and HouseCalls](https://www.unitedhealthgroup.com/uhg/what-we-do/artificial-intelligence.html) · [UnitedHealth Group, risk adjustment operations report](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/ns/audit/UnitedHealth-Group-Medicare-Advantage-Risk-Adjustment-Report.pdf#page=11)
+A member looks for the status of a claim and finds several screens with different information. Elsewhere, a professional preparing for a HouseCalls visit needs to review the available record. These are hypothetical scenes. The first decision concerns guiding an administrative enquiry. The second concerns presenting information for a responsible professional to review before the visit.
 
+<figure>
+  <img src="/assets/images/unitedhealth-group/unitedhealth-group.jpg" width="1280" height="893" style="width:100%;max-width:1050px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Exterior of Optum’s Eden Prairie headquarters">
+  <figcaption>Optum’s Eden Prairie headquarters in 2015. The subsidiary provides context for the UnitedHealth Group analysis.<br><small><a href="https://commons.wikimedia.org/wiki/File:Optum_Headquarters%2C_Eden_Prairie%2C_MN_%2849120017041%29.jpg">Chad Davis · Wikimedia Commons</a> · 2015-06-17 · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · Resized and recompressed</small></figcaption>
+</figure>
+
+UnitedHealth Group describes two uses of AI in different businesses. UnitedHealthcare offers Avery as a digital companion for members. In HouseCalls, within Optum, the company describes one-page and audio summaries of records. Both tools work with information that already existed. The economic question is how much work they save after accounting for checks and contacts that remain necessary.
+
+A service measure starts by defining the need being resolved. A member may ask about a benefit and return later to find out whether the request has been processed. Both contacts may belong to one matter. If each conversation counts as an independent closure, activity rises even when the number of needs resolved stays the same. Studying the service calls for an internal reference linking contacts and recording channel changes. Personal information should remain within the authorised environment.
+
+Access announced at launch is different from use. An eligible person may continue using the previous portal or call support. Estimating the budget effect requires active users, enquiries per user and the distribution of reasons for contact. The comparison needs to account for people choosing different channels according to their circumstances. Assistant users may have simpler questions than those who call directly. Without adjusting for that difference, the average cost of each channel can mislead.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/recorrido.html", anim_shell="on") }}
 
-## What the company had before generative AI
+## The administrative starting point
 
-UnitedHealthcare already provided benefits and administrative information through its digital channels. HouseCalls professionals already reviewed histories and documented visits in an internal application. At group level UnitedHealth describes a multidisciplinary review board and a common platform for developing and overseeing models. [UnitedHealthcare, Avery launch, 26 Mar 2026](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html.html) · [UnitedHealth Group, risk adjustment operations report](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/ns/audit/UnitedHealth-Group-Medicare-Advantage-Risk-Adjustment-Report.pdf#page=11) · [UnitedHealth Group, AI use and HouseCalls](https://www.unitedhealthgroup.com/uhg/what-we-do/artificial-intelligence.html) · [UnitedHealth Group, governance of AI use](https://www.unitedhealthgroup.com/uhg/what-we-do/artificial-intelligence/ai-responsible-use.html)
+Before Avery, members could already consult benefits and transaction information through digital channels. The change described in March 2026 brings information from several sources into a conversation. The initial offering was available in the UnitedHealthcare app and on myuhc.com for eligible members. The company says it can pass context to an agent when human assistance is needed or requested.
 
-## What changed in two processes
+A coverage question depends on the specific plan and the information available at the time. A useful system needs to present the answer relevant to the member and retain a way to resolve uncertainty. Quality review should compare the answer with current documents. When information is missing or ambiguous, transfer to a person may be the appropriate outcome.
 
-**Process 1 · Handle benefits and administrative inquiries.** When a member needs coverage or claim status information, Avery retrieves it and can hand off context to a human advocate. At the March 2026 launch the company reported access for about 6.5 million employer plan members and 160,000 Medicare Advantage members. It also said human assistance had not been needed on 90% of occasions when people used Avery. The measure has no published period or sample and does not establish full resolution. Reaching 20.5 million members was a year-end target. [UnitedHealthcare, Avery launch, 26 Mar 2026](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html.html)
+A conventional portal can answer questions when the member knows which document to consult. A conversation may help locate it when the question uses different terms from the plan. To estimate that value, a test can offer the same current information through both interfaces. It would observe how long it takes to find a correct answer and how often the person requests help. If content differs between groups, the difference may come from information quality. Keeping content comparable allows the interface contribution to be studied.
 
-**Process 2 · Prepare the history ahead of a HouseCalls visit.** Clinicians already consulted the record while preparing their visits. UnitedHealth says a tool generates one-page and audio summaries to support that review. The disclosed role is preparing information for the clinician. The publication does not provide the number of visits using a summary, fidelity versus the record, or time saved per visit. [UnitedHealth Group, AI use and HouseCalls](https://www.unitedhealthgroup.com/uhg/what-we-do/artificial-intelligence.html) · [UnitedHealth Group, risk adjustment operations report](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/ns/audit/UnitedHealth-Group-Medicare-Advantage-Risk-Adjustment-Report.pdf#page=11)
+A transfer to an agent has a cost that depends on the context received. If the agent has a sufficient summary, the member may avoid repeating the question. If the summary omits an important detail, the conversation starts again. Avery’s announcement describes the transfer of context. Testing its effect calls for measuring the agent’s active time and requests for clarification. The transfer rate can remain constant while the work required to resolve each case changes.
 
-## Who captures value and what can be measured
+The previous system is an economic baseline worth measuring. Better search or document presentation can reduce agent enquiries without a generative conversation. To compare alternatives, estimate the cost of maintaining each interface and the information they share. A test can separate questions answered directly by a document from those requiring several pieces of information. Additional value may vary by category. That difference guides the scope of deployment and avoids extrapolating results from the simplest enquiries to the whole service.
 
-UnitedHealth Group recorded $112.694 billion in consolidated revenues in the third quarter of 2026. Avery activity belongs to the insurer and visit preparation to Optum. Relevant economic outcomes would be effort per administrative case and per history reviewed. The sources do not detail effects on consolidated costs or care outcomes. [UnitedHealth Group, Q3 2026 Form 10-Q](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2026/UNH_2026.9.30_10-Q.pdf#page=22) · [UnitedHealthcare, Avery launch, 26 Mar 2026](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html.html) · [UnitedHealth Group, AI use and HouseCalls](https://www.unitedhealthgroup.com/uhg/what-we-do/artificial-intelligence.html)
+## The scope of Avery’s launch
 
-## What could change through 2028
+[In its 26 March 2026 announcement](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html.html), UnitedHealthcare reported access for about 6.5 million members on employer plans and 160,000 Medicare Advantage members. It also aimed to reach 20.5 million commercial, Medicare and Medicaid members by year end. The first figures describe availability reported at launch. The second was an expansion target whose achievement requires subsequent confirmation.
 
-Through 2028, Avery could be compared with conventional benefits search and forms on accuracy, handoffs and repeat contacts per query. A HouseCalls baseline would be a structured view of the history without generative summarization. Independent review of comparable records could measure omissions, discrepancies and review minutes per record. [UnitedHealthcare, Avery launch, 26 Mar 2026](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html.html) · [UnitedHealth Group, AI use and HouseCalls](https://www.unitedhealthgroup.com/uhg/what-we-do/artificial-intelligence.html) · [UnitedHealth Group, risk adjustment operations report](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/ns/audit/UnitedHealth-Group-Medicare-Advantage-Risk-Adjustment-Report.pdf#page=11)
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/avisos.html", anim_shell="on") }}
+
+The company said that in 90% of occasions when Avery was used, an advocate was not required. The announcement does not provide a sample or period sufficient to reconstruct the measure. No transfer during a contact does not establish that the need was resolved. A member may return later through another channel. Studying that possibility requires following the enquiry to its conclusion.
+
+The launch announcement provides a snapshot of availability. To construct a monthly series, the owner would need to retain the dates when each group joined and the eligible population in each period. Expansion can change the mix of enquiries and alter the transfer rate even when performance within each group stays the same. Report results by cohort and then weight them by their actual share. This distinguishes the effect of extending access from improving resolution within an existing population.
+
+## The calculation per enquiry
+
+Suppose there are 10,000 comparable administrative enquiries a month. The usual process consumes six minutes of human work per enquiry and the assisted process four, including initial review. That releases 20,000 minutes, or about 333 hours. At &#36;36 an hour, gross value is &#36;12,000. This is an illustrative scenario using no internal UnitedHealthcare costs.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/coste.html", anim_shell="on") }}
+
+If the additional service costs &#36;7,000 a month and repeat contacts cost &#36;3,000, &#36;2,000 of potential value remains. At &#36;6,000 for those contacts, the balance falls to minus &#36;1,000. Break-even occurs at &#36;5,000 of additional contacts. The comparison must count work across all channels and avoid including twice the review already captured in the four minutes.
+
+The example’s gross value assumes recovered time can be used elsewhere or avoid expenditure. If staffing remains unchanged and there is no backlog, immediate cash savings may be small. During high demand, recovered capacity may instead avoid overtime. The owner should specify which effect is intended. The decision changes if the service must maintain the same opening hours even when enquiry volumes fall.
+
+Sensitivity to volume is visible if the sample falls to 5,000 enquiries a month. At two minutes recovered per enquiry, gross value would be &#36;6,000 at the same rate. If the additional service cost remains &#36;7,000, the balance would be negative before repeat contacts are counted. The fixed-cost assumption is deliberate. If part of the cost varies with use, the calculation should separate that component and establish the threshold using actual volumes.
+
+The cost of handling an enquiry can include technology, content maintenance and review. An average cost per minute offers a first approximation, though different teams may have different costs and responsibilities. The calculation should identify who performs each task and whether work is avoided or moved. When an agent receives a summary, preparing it also consumes resources. If the same work appears in system costs and human minutes, identify the overlap before adding the figures.
+
+## HouseCalls and preparation
+
+The second application has a different user. [UnitedHealth says its tools summarise records](https://www.unitedhealthgroup.com/uhg/what-we-do/artificial-intelligence.html) on one page and produce audio versions for professionals making home visits. The original information remains necessary to check details and resolve discrepancies. The publication describes preparation for the professional. It gives neither a measure of summary fidelity nor a measurement of review minutes per record.
+
+[The company reports more than three million HouseCalls visits](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2026/unh-enterprise-summit-book-2026.pdf#page=18) in the previous year in its 2026 enterprise summit book. That figure describes completed visits and provides context on scale. It does not indicate how many used an AI summary. Multiplying it by assumed minutes saved would attribute use to records for which that use has not been documented.
+
+A one-page summary entails selection. Quality testing needs to establish which documents were available and what information should be retained for the purpose of preparation. An authorised reviewer can identify differences from the source and classify them against agreed criteria. A shorter summary may be easy to read while requiring more visits to the original. Total time should include those visits. Business evaluation can examine documentary fidelity without making judgements about an individual’s care.
+
+The audio version offers another way to access the prepared information. Its usefulness depends on the circumstances of use and the time needed to check details. A test can compare preparation with a structured record, written summary and audio, keeping the source record the same. Preferences and comprehension errors should be recorded separately. A more frequently used format may be more convenient without reducing total working minutes. That difference matters for product valuation and budgeting.
+
+A comparison of formats should consider accessibility and document availability. A professional may prefer listening to a summary in some circumstances and reading the source in others. Preference can matter for adoption even when average time does not change. To understand use, record the format chosen and checks performed. If audio is used more often for long records, directly comparing its duration with the reading of short cases would produce a biased conclusion.
+
+## Checking the summary
+
+A business evaluation can compare a structured view of the record with assisted preparation, keeping access to the source the same. An authorised reviewer would examine a sample of summaries against the original documents. The reviewer would record omissions and discrepancies against agreed criteria, without turning the test into a clinical decision. The unit would be the reviewed record, and time would include checking and correcting the summary.
+
+The company can measure minutes per comparable record and retain cases where no summary was available separately. If longer records are excluded, selection may make the average look favourable. It is also worth recording when the professional returns to the source document. That return may be a necessary check and belongs in the total work calculation.
+
+Records differ in length and number of documents. A comparison including only short records may give an incomplete picture of effort. The authorised team can define groups by length and information availability before selecting a sample. For each group it would retain preparation time, checking time and detected discrepancies. If long records frequently require returning to the original, that activity should appear in the result. An overall average can then be presented using the actual distribution of each group.
+
+Reviewing a sample also consumes resources. In a pilot this cost may be higher than in a stable operation, although quality monitoring must continue. Separate initial evaluation expenditure from recurring control. If expansion includes records from a different source, some checks may need repeating. A decision to extend use needs a budget for those activities and a review date. A good result in one set does not automatically establish performance in another.
+
+An evaluation sample needs selection criteria defined before results are known. The authorised team can separate records by length and age of documents. It can then review a sample from each group and show how many cases were examined. An aggregate result requires weighting the sample according to its relationship to actual use. Discrepancies should be classified consistently and differences between reviewers resolved through a documented process. Without those foundations, a fidelity percentage would be difficult to interpret.
+
+A test using the same source documents can vary the order of formats to reduce familiarity effects. The authorised team should define a material discrepancy and how disagreements between reviewers are resolved. Results can be reported by category without identifying information. Where review finds differences, analysis can distinguish document coverage, presentation and interpretation problems. Choosing an improvement depends on that distinction and on the cost of maintaining it over time.
+
+## A second calculation
+
+In another hypothetical scenario, 1,000 records each require twelve minutes of preparation and review. With a summary and checking, time falls to nine minutes. That releases 3,000 minutes, or fifty hours. At &#36;60 an hour, gross value would be &#36;3,000. If the additional system cost is &#36;2,100 and further reviews cost &#36;600, &#36;300 remains.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/resultado.html", anim_shell="on") }}
+
+If additional reviews cost &#36;1,200, the balance would be negative by &#36;300. Break-even depends on those reviews not already being included in the nine minutes. The calculation measures work, not care outcomes. Any claim about those outcomes would require a separate evaluation and evidence suited to that purpose.
+
+The example of 1,000 records assumes a uniform three-minute reduction. In practice, some may take longer after summary review. To test the assumption, the team can record the distribution of times rather than only the average. If ten records each consume an additional hour, the cost at &#36;60 an hour is &#36;600. That would reduce the &#36;300 balance to minus &#36;300 if the work were incremental and not already included in the calculation.
+
+The company’s total visit count provides context for HouseCalls operations. It cannot establish aggregate summary value without the share of records in which it was used. The analysis would also need to know whether recovered time was comparable across groups and what review costs remained. Multiplying a hypothetical average by all visits would produce an unsupported figure. A budget estimate needs to start from the actually eligible population and observed use.
+
+The cost of reviewing a discrepancy depends on its nature and the time needed to locate the source. A brief correction may fit within normal preparation. Another may require additional authorised review. The economic calculation concerns incremental cost against the reference process. The period over which later corrections are observed also matters. If the test ends when the summary is produced, it may exclude work that appears when the information is consulted again.
+
+## Governance and limits
+
+UnitedHealth describes a review board for deployed machine-learning models. Its documentation also says clinical denials require review by a qualified professional. Corporate governance provides context about responsibilities. It does not by itself establish the performance of each tool. Checking a specific workflow requires acceptance criteria, owners and records of exceptions.
+
+Privacy limits which data can be used in a test. Review should take place with authorised access and the information necessary to verify the result. Aggregate reports can show discrepancy rates and times without exposing personal records. Evaluation needs to retain traceability within the authorised environment so that a finding can be investigated when necessary.
+
+Responsibility for an administrative answer includes maintaining plan documents and managing changes. When a policy changes, it matters when it became available to the assistant and agents. A discrepancy may arise from an outdated source or an incorrect interpretation. Classifying both causes helps decide whether to improve data, the review process or the tool. Evaluation should retain the response date so a later review uses the relevant version.
+
+Governance needs to link each tool to a process owner and review date. A general policy can establish common principles while teams maintain specific acceptance criteria. If an information source changes or a system produces an unexpected output, the owner needs a way to record and review the incident. Periodic review should consider both cases referred to a person and a sample of apparently completed ones. Quality can then be examined without relying solely on later complaints.
+
+## The group accounts
+
+[UnitedHealth reported consolidated revenue](https://www.unitedhealthgroup.com/newsroom/2026/2026-10-13-uhg-reports-third-quarter-2026-results.html) of &#36;112,694 million in the third quarter of 2026, or approximately &#36;112.7 billion. Its release puts operating earnings at about &#36;6.6 billion. These figures cover the group as a whole. They do not provide a separate account for Avery or HouseCalls summaries. Nor do they establish that either tool caused a change in consolidated margin.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/escala.html", anim_shell="on") }}
+
+The insurer and services business may capture value in different ways. Administrative support is concerned with the cost of resolving a need without further contacts. Preparation concerns review time per record and the cost of maintaining the system. Released hours may absorb additional volume without reducing the budget. A financial reconciliation should identify expenditure actually avoided.
+
+Consolidated operating earnings reflect many factors outside these two workflows. Member volumes, business costs and the mix of activities can change between quarters. Studying an internal initiative requires reconciliation with the specific costs affected. A capacity improvement may matter to service even if it is not visible as a separate line item. Readers should be able to distinguish estimated time, avoided expenditure and a recognised financial result.
+
+The group’s size makes attribution particularly important. A small change in consolidated margin may come from commercial or cost factors unrelated to the tools described. To study a particular initiative, Finance should start with the affected cost centres and reconcile volume with operational units. Time estimates can inform capacity decisions. Turning them into cash savings requires an identifiable reduction in expenditure or verifiable avoided cost.
+
+A useful disclosure would distinguish the share of members with access from the share who used the service at least once. For users, it would show how many needs were resolved and the period over which subsequent contacts were sought. For record preparation, it would publish how many summaries were reviewed and how they were selected. These bases allow results to be interpreted without attributing an experience observed in one part of the population to everyone. The scope of the data determines how far the conclusion can reach.
+
+## What evidence would change the conclusion
+
+An Avery comparison should fix enquiry type, plan and follow-up period before measurement. It would count correct answers, transfers and repeat contacts per resolved need. For HouseCalls, it would follow comparable records and record total time and confirmed discrepancies. An improvement would be more convincing if it persisted when exceptions and all review costs were included.
+
+A pilot can assign comparable enquiries to different channels over a defined period, with appropriate access and privacy safeguards. It should retain cases that switch channels and follow them to resolution. For document preparation, an independently reviewed sample can detect differences that speed alone misses. The owner should set quality and cost limits in advance. If the balance improves within those limits, there is a basis for expanding use in that population.
+
+A later review should check that conditions remain comparable. Plan changes, seasonal enquiries and document types can alter the result. When the process changes, identify the break and establish a new baseline where appropriate. The company can publish aggregate measures of coverage, quality and time without exposing personal data. Those measures would allow readers to distinguish announced availability from sustained operational improvement.
+
+A decision to extend a tool should include a schedule for checking results after introduction. Initial use may be concentrated among people familiar with digital channels. As the population changes, assistance needs may also vary. Cohort tracking allows that evolution to be observed. For document work, adding new sources calls for checking whether the previous evaluation remains relevant. Owners can limit scope when the available evidence does not cover the new conditions.
 
 [Explore all company analyses](../index.md)

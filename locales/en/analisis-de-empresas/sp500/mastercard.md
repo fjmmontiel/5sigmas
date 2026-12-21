@@ -5,36 +5,170 @@ description: Resolve product implementation questions · Find internal opportuni
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 ---
 
 # Mastercard · How it uses AI
 
-**Research cutoff:** December 3, 2026.
+**Research cutoff:** December 21, 2026.
 
-**Where does Mastercard use AI in its own operations?** Its customer onboarding teams use a generative assistant to look up documentation. Unlocked, its internal talent platform, recommends projects and opportunities to employees. The company reports activity for both tools and distinguishes internal use from the AI products it sells. [Mastercard, internal AI adoption, 2025](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html) · [Mastercard, 2026 proxy, Data and AI](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000021/ma-20260427.htm)
+## A question and an opportunity
 
+A Mastercard implementation team needs to answer a product integration question. Product Onboarding Assistant synthesises verified documentation and stakeholder feedback. The company links the tool to an 11% year-over-year increase in closed projects. The publication supplies neither starting counts nor a controlled comparison that would isolate the assistant’s contribution. [Mastercard · IA 2025](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html)
+
+<figure>
+  <img src="/assets/images/mastercard/mastercard.jpg" width="1100" height="769" style="width:100%;max-width:1050px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Aerial view of 2000 Purchase Street in Purchase, New York">
+  <figcaption>Aerial view of 2000 Purchase Street in 1991. The building houses Mastercard’s headquarters.<br><small><a href="https://commons.wikimedia.org/wiki/File:2000PurchaseSt-USGS.jpg">United States Geological Survey (USGS) · Wikimedia Commons</a> · 1991-04-12 · <a href="https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits">Public domain (USGS)</a> · Resized and recompressed</small></figcaption>
+</figure>
+
+An employee wants to develop a skill and looks for an internal project. Unlocked presents opportunities, projects and mentoring based on interests and skills. The team offering the project needs someone with capacity and availability. A recommendation may shorten the search. Benefit depends on the opportunity being filled and the quality of the work delivered. [Mastercard · Unlocked](https://newsroom.mastercard.com/news/perspectives/2024/at-the-inflection-of-ai-and-hr-how-we-re-equipping-employees-for-the-ai-era/)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/mastercard/recorrido.html", anim_shell="on") }}
 
-## What the company had before generative AI
+Both cases belong to internal operations. Mastercard also sells technology services, but these measures describe team work and employee mobility. Valuing the onboarding assistant calls for comparable projects and resolution costs. Valuing Unlocked calls for filled opportunities and the work required to fill them. Their outcomes have different units and different owners.
 
-In 2024 Mastercard was already describing Unlocked and its work with Databricks to build assistants over internal documentation. Its 2026 proxy describes privacy, data protection and AI governance processes that frame operating use and product development. In 2025 it also documented a phased rollout of coding assistants with training adapted for teams. [Mastercard, AI and HR, 2024](https://newsroom.mastercard.com/news/perspectives/2024/at-the-inflection-of-ai-and-hr-how-we-re-equipping-employees-for-the-ai-era/) · [Mastercard, onboarding assistant, 29 Oct 2024](https://preview.mastercard.com/global/en/news-and-trends/press/2024/october/mastercard-launches-new-gen-ai-digital-assistant-capabilities-to-enhance-customer-value.html) · [Mastercard, 2026 proxy, Data and AI](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000021/ma-20260427.htm) · [Mastercard, internal AI adoption, 2025](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html)
+The economic questions are whether a faster answer reduces total implementation effort and whether better internal search shortens vacancies without displacing critical work. Both hypotheses can fail even as tool activity rises. Testing requires outcomes through closure and comparisons with alternatives already in use.
 
-## What changed in two processes
+In an integration project, the first answer may resolve a simple question while technical approval remains pending. Record each stage and its owner. The customer’s total time starts with the query and ends when work can continue. A specialist receiving a referral with full context may avoid reconstructing the conversation. An incomplete answer may require repeated diagnosis. Both routes affect cost and explain why response speed alone is insufficient.
 
-**Process 1 · Resolve product implementation questions.** Customer-facing staff previously searched product and integration instructions and relied on experts to resolve questions. Product Onboarding Assistant synthesizes verified documentation and feedback to help those teams retrieve answers. Mastercard reported an 11% year-over-year increase in closed projects in the context of the tool. The comparison is against the prior year. Without project counts, mix or a control group, the increase cannot isolate its contribution. [Mastercard, onboarding assistant, 29 Oct 2024](https://preview.mastercard.com/global/en/news-and-trends/press/2024/october/mastercard-launches-new-gen-ai-digital-assistant-capabilities-to-enhance-customer-value.html) · [Mastercard, internal AI adoption, 2025](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html)
+A talent opportunity has time, skill and organizational requirements. An employee may express interest and discover that their manager needs their current capacity. The decision requires agreement on availability and expectations. Mobility creates value when the project receives a useful contribution and the original team can maintain commitments. Counting applications alone would omit coordination costs and possible delays.
 
-**Process 2 · Find internal opportunities.** Unlocked recommends short projects, mentoring and other opportunities based on employees’ current skills and those they want to build. In its 2025 update, Mastercard reported one million cumulative project hours, registration by 93% of employees, and 42% average monthly engagement. The publication does not specify the denominator for 42%. A third of those who engaged made a career move. That share describes participants and does not establish causality. [Mastercard, AI and HR, 2024](https://newsroom.mastercard.com/news/perspectives/2024/at-the-inflection-of-ai-and-hr-how-we-re-equipping-employees-for-the-ai-era/) · [Mastercard, internal AI adoption, 2025](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html)
+The product decision has two audiences. The customer needs an answer applicable to the integration. The internal team needs one supported by current documentation. If the first answer requires a second review, customer experience and specialist effort may diverge. Measuring both can reveal this transfer of work.
 
-## Who captures value and what can be measured
+Mobility involves two teams too. The receiving team gains capacity for a task and the original team may temporarily lose it. A positive result for the receiving project can leave another deliverable pending. Analysis should record which work is displaced and who covers it during the period.
 
-Mastercard reported $9.8 billion of net revenue and $3.9 billion of operating expenses in the third quarter of 2026. The relevant onboarding metric would be cost and time for projects of similar complexity. For internal mobility, time to fill opportunities would matter alongside participation. The sources do not break out these workflows’ costs or benefits in group financials. [Mastercard, Q3 2026 results](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm) · [Mastercard, internal AI adoption, 2025](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html)
+A customer receiving an answer earlier can proceed without waiting for a meeting. If the rest of implementation depends on external approval, the final date may stay unchanged. Measuring both waits distinguishes faster service from additional team capacity.
 
-## What could change through 2028
+## Product documentation
 
-Through 2028, the assistant could be benchmarked against a document search tool without generation, measuring accuracy, escalations and implementation time by project class. An alternative to Unlocked is a filtered job board with human selection. Comparing cohorts with equivalent opportunities would help separate the recommender’s contribution from self-selection by more active employees. [Mastercard, internal AI adoption, 2025](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html) · [Mastercard, AI and HR, 2024](https://newsroom.mastercard.com/news/perspectives/2024/at-the-inflection-of-ai-and-hr-how-we-re-equipping-employees-for-the-ai-era/)
+Product documentation changes across versions and markets. A specialist knows which instruction applies to each customer. The assistant can bring scattered information together and help the team produce a first answer. Sources need owners, dates and updates. An answer based on an old version can delay implementation even when it arrives immediately.
+
+Review should establish that an answer fits the applicable product and configuration. When information is missing, referral to a specialist can be the correct resolution. A high automated-answer rate has limited value if correction work rises. Measurement should follow reopened queries and specialist time until resolution.
+
+Mastercard announced generative onboarding capabilities in October 2024. In 2025 it described synthesis of documentation and feedback. The publications establish the function and context. More closed projects can coincide with different demand, staffing changes or process improvements. Public data do not separate these explanations. [Mastercard · incorporación](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html)
+
+The practical comparator is well-maintained conventional search with specialist access. A trial can allocate similar projects to routes, retain categories and measure time to a valid answer and to closure. If an answer accelerates one stage without moving the final date, value may appear as team capacity. Establish where the bottleneck lay.
+
+An assistant trial can start with historical queries and specialist-reviewed answers. It should retain the product version applicable to each case. An answer correct under current documentation may have been inapplicable at the project date. A subsequent user trial observes time, referrals and understanding of context. The stages answer different questions. The first assesses documentary accuracy and the second examines changes in actual work.
+
+Conventional search depends on document quality too. If the team organizes sources before deploying the assistant, some benefit may come from that cleanup. The comparator should use the same updated documentation. Recording maintenance effort helps assess whether improvement persists. An initially favourable difference may disappear as products and markets change and exceptions accumulate.
+
+The assistant may be most useful for questions crossing several sources. For frequent, stable questions, a maintained reference page may solve the problem at lower cost. Separating categories prevents a favourable average from justifying expansion to cases where little is added. The owner can choose a route by query type.
+
+Document review should distinguish accuracy, coverage and usefulness. An answer can be accurate while omitting an important condition. It can cover many sources and remain hard to apply. Specialists can review samples against agreed criteria and record disagreements. Unanswered-query rates add context about actual coverage.
+
+Sources need market-specific effective dates. Historical examples should include product changes and ambiguous questions. The tool should let owners investigate an answer and correct the material that originated it.
+
+## Internal mobility
+
+Unlocked organizes learning, mentoring, projects and jobs. Employees can express current skills and aspirations. The tool recommends options to explore. Project owners retain assignment decisions and need to consider availability. Recommendations can make opportunities visible beyond personal networks that previously carried much of the information.
+
+In September 2025 Mastercard reported one million cumulative project hours. It also said 93% of employees were registered and an average of 42% engaged monthly. The publication does not specify the denominator for 42%. A third of those who engaged saw a career move. That proportion describes a selected group of participants. [Mastercard · Unlocked 2025](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html)
+
+A project hour is work on an opportunity, with value dependent on its deliverables. The cumulative figure can keep rising while monthly activity stabilizes. Registration indicates platform reach, while engagement shows activity under a definition worth establishing. None of these measures alone identifies recruitment savings or assignment quality.
+
+People using the platform may be more interested in changing roles. Comparing their mobility with nonparticipants mixes recommendation effects and self-selection. A cohort trial with similar opportunities could help separate those factors. It should also observe time employees cease to devote to their original teams.
+
+Assignment includes discovering an opportunity, expressing interest, agreeing time commitment and starting. Recommendation may affect discovery most. Time to fill also depends on approvals and availability. Separate these stages and observe recommendations to skilled employees without available time. Click rates can rise while total assignment time stays stable.
+
+An internal board with filters can work well when employees know skill names and business areas. Recommendation may add more when skills are expressed in different ways. Evaluation should observe which opportunities are shown and who can access them. Persistent differences between groups may reveal data or distribution issues hidden by the overall average.
+
+Project recommendations depend on current skill information. People develop capabilities that may take time to appear in profiles. Opportunity owners need to describe work adequately. Incomplete profiles or descriptions can leave relevant opportunities invisible. Data quality is part of the cost of operating the platform.
+
+Voluntary engagement can vary with workload and team practices. A group with more available time might engage more despite having less mobility need. Comparing rates by unit, with privacy protection, helps identify access differences. Evaluation should consider these constraints before attributing outcomes to recommendation.
+
+An employee can decline an opportunity for lack of time and accept it later. An interest record is not an assignment. Measurement should avoid counting repeated recommendations of one opportunity as multiple filled opportunities.
+
+## Reading the indicators
+
+Onboarding and talent measures have different horizons. Project closure can depend on weeks of work across customer and internal teams. An internal opportunity may fill quickly and deliver its result months later. Comparing first answers or clicks alone misses those times. Define a window by category and record cases still open.
+
+The 11% year-over-year increase compares closed projects with the prior year. Without counts or mix it cannot be converted directly into hours saved. A closure may represent a simple or complex integration. Demand and team size can vary too. The figure is an activity signal that merits a specific test.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/avisos.html", anim_shell="on") }}
+
+In talent, registration may be measured against headcount and engagement against registered users or all employees. Each base produces a different interpretation. The article does not detail the monthly denominator. Trend analysis needs stable definitions, unique people and equivalent periods. Cumulative hours also need a start date and a split by opportunity type.
+
+Follow-up observes quality after closure. A customer project can reopen after incomplete integration. An internal assignment may end early or need extra support. These outcomes alter cost per resolution. Counting initial closures alone can favour a route that shifts work into the next period.
+
+To interpret 11%, suppose hypothetical periods with 100 and 111 closed projects. The increase would be 11% even if each project required the same hours. If simpler projects entered in greater numbers, closure could grow without a productivity change. This illustrates the need for incoming volume, size and duration. It does not describe Mastercard’s actual counts.
+
+The million cumulative hours indicate activity over a period. Monthly utilization requires new hours and active opportunities. A mature platform can accumulate many hours while monthly growth is small. Task quality matters too. Hours on a cancelled project may have a different economic interpretation from hours on an accepted deliverable.
+
+A useful dashboard would retain incoming volume, closures and outstanding cases by category. If both intake and closures rise, the queue can grow or shrink depending on their magnitudes. The closure-to-intake relationship helps interpret capacity during a period. Mix changes require checking average time within each category.
+
+For internal opportunities, distinguish unique people from repeated interactions. Monthly activity can count visits, employees or actions under different definitions. Comparing months requires knowing and retaining the unit. The published engagement figure lacks that detail. A careful reading retains the number and avoids converting it into an assignment rate.
+
+If headcount changes, the registered percentage can move without new registrations. Retain numerator and denominator by period. Published data do not reconstruct those series or establish a monthly completed-assignment rate.
+
+## From processes to the accounts
+
+The Q3 2026 release reports &#36;9.8 billion of net revenue and &#36;3.9 billion of operating expenses. The comparable 2025 quarter was &#36;8.6 billion and &#36;3.5 billion respectively, rounded to one decimal billion. These are group figures covering many activities beyond the two tools. They cannot establish a return on internal AI. [Mastercard · Q3 2026](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/escala.html", anim_shell="on") }}
+
+Revenue changes depend on volume, cross-border activity, services and other factors described in the release. Expenses include personnel, technology and other items. Fewer onboarding hours could coexist with higher total expenses. Identifying their effect requires reconciliation between projects, resources used and avoidable costs.
+
+Released time can serve more projects, reduce overtime or remain available. Each outcome has a different value. With demand and constrained capacity, margin from additional projects may matter. With fixed staffing and no additional demand, immediate accounting savings may be small. Evaluation should avoid counting both capacity and removed expense.
+
+For Unlocked, cost includes platform maintenance, opportunity administration and employee and manager time. An internal project can displace other tasks. Comparison should include the cost of covering that capacity and the benefit of the deliverable. Consolidated accounts lack this breakdown and cannot assign a specific profit contribution to recommendation.
+
+Quarterly figures are rounded to billions and describe the whole company. Calculating margin from these amounts can differ slightly from the published percentage based on unrounded data. The release also presents an adjusted basis for certain measures. Comparisons should retain the same basis and distinguish reported growth from currency-neutral changes.
+
+An onboarding cost bridge would identify project time, specialist hours and technology support. It would separate fixed and variable costs and observe additional projects served. The result could be expressed as cost per comparable quality closure. The difference would be tested against tool cost and actual use of released capacity.
+
+Group margin combines revenue and expense from very different businesses. A small onboarding change can matter to a team and be hard to observe in quarterly results. An internal report can reconcile hours to cost centres and show how much moved to other tasks. An absence of aggregate expense decline also does not establish absence of operational value.
+
+Valuing additional projects requires actual demand and contribution margin after variable costs. If released capacity goes unused, valuing it at salary rates describes a theoretical opportunity. If it avoids hiring or overtime, finance can verify avoided expense. The observation period determines how much value can be realised.
+
+To separate demand effects, finance can compare incremental revenue from projects served with additional resources required. Capacity improvement without additional projects does not generate that revenue. Valuation should reflect staffing decisions actually avoided.
+
+## Two economic tests
+
+Assume 200 monthly onboarding projects, a &#36;60 hourly capacity rate and &#36;6,000 monthly incremental cost. At 40 net minutes recovered per project, value is &#36;8,000 and the balance &#36;2,000. At 20 minutes, value is &#36;4,000 and the balance −&#36;2,000. These are hypothetical scenarios, with break-even at 30 minutes per project.
+
+For talent, assume 100 opportunities filled monthly. If each saves 90 minutes of coordination at &#36;40 per hour, capacity is worth &#36;6,000. With &#36;5,000 incremental cost the balance is &#36;1,000. At 60 minutes, value is &#36;4,000 and the balance −&#36;1,000. Break-even is 75 minutes per opportunity.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/coste.html", anim_shell="on") }}
+
+Both calculations require net time after reviews, incidents and displaced work. Cost should include maintenance, training and support. Comparison with conventional search may reveal that much improvement comes from organizing documents or publishing opportunities. The trial should value only the increment attributable to the assisted route under equivalent conditions.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/resultado.html", anim_shell="on") }}
+
+If volume halves with fixed cost unchanged, break-even minutes double. Project mix also changes the average value. Sensitivity testing should vary volume and time separately, then combine plausible scenarios. Released capacity has financial value when it has a verifiable use or avoids an expense.
+
+In the onboarding example, break-even of 30 minutes follows from dividing &#36;6,000 by 200 projects and a &#36;60 hourly rate. The expression assumes time can be fully used at that rate. If only half were usable, 60 gross minutes per project would be required for the same value. This sensitivity makes the decision testable against capacity-utilization data.
+
+In talent, 75 minutes per opportunity equals 1.25 hours at &#36;40, or &#36;50 for each of 100 opportunities. If support cost increases with assignments, replace the fixed-cost assumption with a volume function. Deduct time lost by the original team too. The example balance can change sign without changing recommendation count.
+
+The onboarding test can assign comparable projects to usual search or the assistant. Count query, review and escalation minutes through resolution. An independently reviewed sample helps compare quality. If the assistant saves thirty minutes but adds ten minutes of review, net savings are twenty and the example falls below break-even.
+
+The talent test can compare filtered postings with recommendations, holding requirements and duration similar. Measure time to assignment and work by managers and employees. If assignment occurs earlier but needs more support later, the balance includes that cost. Project outcomes need a window long enough to observe quality.
+
+The onboarding scenario uses 200 comparable completed projects. If only 100 are eligible, the threshold rises to 60 minutes. For talent, 50 opportunities at the same cost require 150 minutes each. Eligibility changes the decision even when tool performance stays constant.
+
+A mobility evaluation should record effort to publish the opportunity, interview candidates and agree time commitments. A recommendation may shorten search while negotiations over availability take longer. Finance can compare coordination hours per completed assignment and add the cost of covering displaced work. The example reaches its threshold only when net recovered time exceeds 75 minutes at the assumed volume and rate. That makes the calculation sensitive to actual allocation decisions as well as discovery speed.
+
+## Governance and conditions for expansion
+
+The 2026 proxy describes Mastercard’s data and AI governance. That structure provides corporate context for deployment. Its existence does not establish each tool’s performance. Application review needs quality criteria, incidents, owners and documented change decisions. Phased training for coding assistants illustrates another internal use and a route to organizational learning. [Mastercard · proxy 2026](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000021/ma-20260427.htm)
+
+Through 2028, useful evidence would include time and cost per comparable project, with escalations and reopenings. For talent, a series on time to fill opportunities, project outcomes and defined engagement would test the hypotheses. Sustained improvement should preserve quality and justify incremental cost. If the result disappears after reviews or displacement, expansion should be limited.
+
+The decision criterion is verifiable at process level. The owner should explain what changed, which group was compared and what expense was avoided. Public figures establish activity and reach with known limits. The thresholds here show which internal data could change the decision. Expansion can be revisited as demand, cost or quality changes.
+
+Periodic review can bring product, operations and talent owners together with privacy and finance. Each owner should know the indicator they control and its source. Expansion criteria should cover errors, closure quality, equitable access and cost. When a measure worsens, establish whether the model, documentation, population or process changed before deciding the next scope.
+
+Future disclosure would be more informative with comparable cohorts and periods. For onboarding, time to closure, cost and reopenings by project class would help. For talent, assignment time, deliverable quality and displaced work would support valuation. Current public information provides activity signals. A financial decision needs sufficient internal data to confirm or refute the proposed thresholds.
+
+A phased expansion allows results to be reviewed before adding teams. Each stage needs entry and exit criteria, owners and an option to return to the usual process. Incidents should be associated with document and tool versions. A simultaneous source change can alter quality even when the model stays the same.
+
+Follow-up should keep product and people decisions separate. A documentation owner can correct a source; a people manager needs assignment and review criteria. A joint evaluation can share cost methodology without combining personal data. Public information identifies the questions and available indicators. Specific economic outcomes still require internal evidence.
+
+The hypothesis fails if time savings disappear after reviews or mobility creates more coverage work than it avoids. Owners can limit scope to categories meeting criteria and reassess after product or demand changes.
+
+Governance calls for owners of documentation and personnel decisions. Onboarding teams need to correct sources and escalate questions. In talent, employees need visibility into opportunities and control over information they provide. Assignment decisions need appropriate human review and attention to unequal access. Records should be limited to what is necessary.
 
 [Explore all company analyses](../index.md)
