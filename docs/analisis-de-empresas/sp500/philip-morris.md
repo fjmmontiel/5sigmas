@@ -4,7 +4,7 @@ seo_title: Philip Morris International · Cómo aplica la IA
 description: Coordinar máquinas en una línea de producción · Formar a empleados en el uso de IA
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-03'
+date_modified: 2026-12-21
 hide:
 - navigation
 video: philip-morris-video.mp4
@@ -29,29 +29,173 @@ video_chapters:
 
 # Philip Morris International · Cómo aplica la IA
 
-**Corte de investigación:** 3 de diciembre de 2026.
+**Corte de investigación:** 21 de diciembre de 2026.
 
-Philip Morris International (PMI) aplica IA a dos tareas internas. Un controlador adapta el flujo de materiales de la línea y un itinerario en línea forma a empleados en el uso de IA. La evidencia disponible describe cambios operativos en fábrica y mide el alcance inicial de la formación. [Estado de la IA en PMI](https://www.pmi.com/sustainability/case-studies-and-market-stories/the-state-of-ai-at-pmi) · [Control de velocidad de línea](https://www.aleph.solutions/solutions/speed-management-controller) · [IA industrial en PMI](https://www.youtube.com/watch?v=1Nu7zw1_fj4)
+## Una línea y un itinerario
 
+En una línea de producción, una máquina puede entregar material más rápido de lo que otra lo recibe. El operador observa el flujo y ajusta velocidades para limitar interrupciones. El proveedor Aleph describe un controlador que utiliza señales de equipos y ajusta la velocidad localmente. Su caso de PMI comunica menos interrupciones por atascos o falta de material. La publicación no ofrece una serie comparable por línea. [Aleph · caso industrial](https://wiot-group.com/think/en/articles/delivering-a-smoke-free-future/)
+
+<figure>
+  <img src="/assets/images/philip-morris/philip-morris.jpg" width="1280" height="853" style="width:100%;max-width:1050px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Exterior del centro de operaciones de Philip Morris International en Lausana">
+  <figcaption>Centro de operaciones de Philip Morris International en Lausana, en 2017.<br><small><a href="https://commons.wikimedia.org/wiki/File:PM_Lausanne.jpg">SimonDes · Wikimedia Commons</a> · 2017-05-05 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Redimensionada y recomprimida</small></figcaption>
+</figure>
+
+En otra parte de PMI, un empleado aprende a usar IA mediante AI Ready. El itinerario en línea fue diseñado por personas con apoyo de IA. La empresa comunicó más de 3.500 participantes hasta diciembre de 2024. Participación identifica alcance inicial. El dato deja abiertas la finalización y la aplicación de habilidades en el trabajo. [PMI · AI Ready](https://www.pmi.com/sustainability/case-studies-and-market-stories/the-state-of-ai-at-pmi)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/recorrido.html", anim_shell="on") }}
 
-## Qué tenía antes de la IA generativa
+Las decisiones tienen unidades diferentes. En la línea interesan interrupciones y disponibilidad durante un turno. En formación interesa si una persona completa el itinerario y realiza después una tarea con calidad suficiente. Una caída de paradas y un aumento de participantes no pueden agregarse en una medida de retorno sin valorar cada proceso por separado.
 
-En 2024 PMI ya ofrecía formación sobre IA y recogía propuestas para su programa de IA generativa. A diciembre había recibido 250 posibles casos de uso. A principios de 2026 lanzó formación obligatoria sobre su política de IA para empleados de oficina a escala mundial. El grupo transversal y la AI Factory dan a los equipos un cauce para construir y revisar aplicaciones. [Estado de la IA en PMI](https://www.pmi.com/sustainability/case-studies-and-market-stories/the-state-of-ai-at-pmi) · [Política y seguimiento de IA](https://www.pmi.com/sustainability/responsible-ai)
+La hipótesis industrial es que la coordinación reduce pérdidas evitables después de costes de integración. La hipótesis de formación es que el tiempo ahorrado para alcanzar competencia compensa el coste del itinerario. Ambas pueden contrastarse con alternativas existentes. La evidencia pública identifica los casos y deja pendiente una valoración neta por flujo.
 
-## Qué cambió en dos procesos
+La decisión de coordinación compara el ritmo de equipos conectados. Una diferencia sostenida puede acumular material entre etapas o dejar una máquina esperando. El operador necesita interpretar el estado de la línea completa. Una mejora local puede trasladar la espera a otra etapa. Medir el flujo hasta la salida permite comprobar si la coordinación mejora el resultado conjunto.
 
-**Proceso 1 · Coordinar máquinas en una línea de producción.** Los operadores ajustaban la velocidad de cada equipo al observar la acumulación o la falta de material. El controlador de Aleph utiliza señales de los equipos para ajustar la velocidad localmente y limitar las paradas en cascada. El proveedor describe menos interrupciones por atascos o falta de material en el despliegue de PMI. El material público carece de datos por línea y de periodo comparable. [Control de velocidad de línea](https://www.aleph.solutions/solutions/speed-management-controller) · [IA industrial en PMI](https://www.youtube.com/watch?v=1Nu7zw1_fj4)
+La decisión de formación comienza con una necesidad concreta del puesto. Un empleado puede aprender a revisar información generada y reconocer cuándo necesita ayuda especializada. El itinerario ofrece práctica bajo un diseño definido. La utilidad aparece si la persona aplica la competencia con calidad en su tarea habitual. Una encuesta de satisfacción puede complementar esa evidencia.
 
-**Proceso 2 · Formar a empleados en el uso de IA.** PMI lanzó AI Ready, un itinerario en línea diseñado por personas y apoyado por IA. En diciembre de 2024 habían participado más de 3.500 empleados. Esa cifra cuenta participantes. Quedan abiertos la finalización, los resultados de evaluaciones y el uso de esas competencias en el trabajo. [Estado de la IA en PMI](https://www.pmi.com/sustainability/case-studies-and-market-stories/the-state-of-ai-at-pmi)
+Un caso de evaluación puede comparar dos turnos con igual producto y carga. El primero utiliza los ajustes habituales y el segundo el procedimiento asistido. Se registran paradas por causa, duración y producción conforme. La comparación necesita considerar mantenimiento y disponibilidad de material. Una reducción de paradas atribuible a otra condición no demostraría la contribución del controlador. El resultado debe mantenerse en más de un turno.
 
-## Quién captura valor y qué se puede medir
+En formación, dos cohortes pueden perseguir el mismo objetivo práctico. Una utiliza AI Ready y otra el curso habitual. La evaluación mide horas hasta una tarea aprobada bajo criterios comunes. Si una cohorte tiene más experiencia inicial, la comparación necesita ajustar o emparejar participantes. El apoyo posterior se registra durante una ventana equivalente.
 
-PMI declaró 11.438 millones de dólares de ingresos netos y 4.866 millones de resultado de explotación en el trimestre cerrado el 30 de septiembre de 2026. La empresa sigue costes y retornos de IA por proyecto o programa y conserva internamente esas cifras financieras. El retorno neto de cada flujo sigue abierto. [Control de velocidad de línea](https://www.aleph.solutions/solutions/speed-management-controller) · [Política y seguimiento de IA](https://www.pmi.com/sustainability/responsible-ai) · [Formulario 10-Q del tercer trimestre de 2026](https://www.sec.gov/Archives/edgar/data/1413329/000162828026066976/pm-20260930.htm)
+El punto de partida es una decisión operativa observable. Una línea puede registrar cuándo empieza una interrupción, su causa y cuándo vuelve a producir conforme. El itinerario de aprendizaje puede registrar inicio, finalización y evaluación práctica. Esos registros ofrecen una base para contrastar resultados con los procedimientos habituales. La frecuencia de uso de la herramienta aporta contexto y requiere una medida separada.
 
-## Qué puede cambiar hasta 2028
+La disponibilidad de un recurso compartido requiere definir el límite de línea. Una parada puede afectar varias etapas. Sumar minutos recuperados por máquina puede duplicar el beneficio cuando coinciden. Conviene registrar salida de línea además de observaciones locales.
 
-Un escenario comprobable hacia 2028 sería comparar líneas similares con control adaptativo y con consignas fijas más ajustes de operador, usando paradas por turno, minutos de línea disponible y coste de integración. Para la formación, una comparación con un curso convencional en cohortes equivalentes podría medir finalización y desempeño en una tarea común. [Estado de la IA en PMI](https://www.pmi.com/sustainability/case-studies-and-market-stories/the-state-of-ai-at-pmi) · [Control de velocidad de línea](https://www.aleph.solutions/solutions/speed-management-controller) · [Política y seguimiento de IA](https://www.pmi.com/sustainability/responsible-ai)
+## Coordinar la línea
+
+El controlador descrito por Aleph observa señales de equipos y adapta velocidades. El objetivo es limitar interrupciones asociadas a acumulación o falta de material. El operador conserva responsabilidades de supervisión bajo los procedimientos de la planta. Las condiciones de operación y seguridad determinan cuándo puede utilizarse una versión. El caso del proveedor ofrece una descripción del flujo y afirmaciones cualitativas.
+
+Una parada puede tener varias causas. La falta de material, el mantenimiento y una decisión de calidad requieren respuestas diferentes. Para medir resultados conviene clasificar interrupciones por causa y duración. Un número menor de paradas puede coexistir con paradas más largas. La disponibilidad necesita una medida de tiempo total bajo una ventana estable.
+
+La comparación relevante considera líneas similares con consignas habituales y ajustes de operador. El control adaptativo puede cambiar la frecuencia de intervención y el trabajo de soporte. La prueba debe conservar volumen, mezcla y condiciones de mantenimiento. Si coinciden cambios de equipo, la contribución del controlador requiere una evaluación separada.
+
+El resultado puede variar entre líneas por antigüedad y configuración. Una instalación con señales fiables puede requerir menos integración que otra con equipos heterogéneos. El coste de mantener interfaces y validar cambios forma parte de la inversión. La ampliación debe considerar el coste incremental de cada línea y la capacidad del equipo de soporte.
+
+La disponibilidad de línea se puede expresar como tiempo operativo sobre tiempo planificado. Conviene conservar las reglas sobre descansos y mantenimiento. Cambiar el denominador puede mejorar la tasa sin recuperar minutos. Una comparación necesita la misma ventana y clasificación de paradas. El tiempo recuperado debe contrastarse con producción conforme y demanda real.
+
+La evaluación del controlador puede separar errores de señal, intervenciones del operador y limitaciones de equipos. Una intervención puede ser necesaria para mantener calidad o seguridad. El número de intervenciones aislado no mide el éxito. Conviene observar su causa y el tiempo empleado. La revisión de incidentes ayuda a decidir qué cambios necesitan validación adicional.
+
+El análisis de paradas necesita un historial suficientemente largo para observar eventos poco frecuentes. Una semana sin interrupciones no establece una mejora sostenida. Los equipos pueden comparar minutos perdidos por hora planificada y distribución por causa. Cuando cambia la mezcla de productos, conviene presentar resultados por categoría antes de agregar. La ponderación debe ser común entre las líneas comparadas.
+
+Para una expansión industrial, el coste inicial de integrar equipos puede superar el soporte recurrente durante el arranque. Una línea adicional puede compartir plataforma y necesitar validación propia. El cálculo debe separar inversión inicial, mantenimiento y horas de especialistas. La comparación con el ajuste habitual incluye también los recursos que ese procedimiento consume y los cambios de calidad observados.
+
+Una prueba puede identificar periodos donde la diferencia de ritmo genera esperas sin pérdida de producción total. La intervención puede mejorar estabilidad y dejar igual el volumen vendido. Conviene conservar ambas medidas antes de asignar valor. Un supervisor puede revisar muestras de intervenciones para identificar cambios de condiciones que la serie agregada no refleje.
+
+Una parada larga puede sustituir varias cortas y elevar el tiempo perdido aunque baje el recuento. Conviene registrar la ventana planificada y la producción conforme. Un aumento de velocidad acompañado de rechazos puede dejar igual la producción utilizable.
+
+## Aprender y aplicar
+
+PMI describe AI Ready como un itinerario para desarrollar conocimientos y habilidades. En 2024 también recogía propuestas de casos de uso y formaba a responsables. La empresa informó de 250 ideas potenciales hasta diciembre de ese año. Una propuesta es una entrada a evaluación. La selección, implantación y resultado de cada caso requieren pasos posteriores.
+
+La formación puede ayudar a reconocer tareas apropiadas y revisar respuestas. Una prueba práctica necesita una tarea común, criterios explícitos y revisión de resultados. La finalización indica exposición al contenido. El desempeño posterior permite valorar si la competencia se aplica cuando el empleado vuelve a su trabajo.
+
+La alternativa puede ser un curso convencional con ejercicios y apoyo de responsables. Una comparación entre cohortes debe mantener experiencia previa, rol y tiempo disponible. La formación apoyada por IA puede cambiar el tiempo de práctica y soporte. Conviene registrar horas del participante y del equipo formador hasta alcanzar el mismo criterio.
+
+A principios de 2026 PMI lanzó formación obligatoria sobre su política de IA para empleados de oficina. Esta iniciativa tiene un objetivo de cumplimiento distinto del aprendizaje práctico de AI Ready. Completar una política no demuestra competencia en una tarea. La evaluación debe conservar ambas poblaciones y sus fechas. [PMI · formación](https://www.pmi.com/sustainability/case-studies-and-market-stories/the-state-of-ai-at-pmi)
+
+La plataforma de aprendizaje puede adaptar la experiencia a necesidades distintas. El propietario del curso debe definir qué competencia se busca y cómo evaluarla. Un participante puede completar contenidos sin alcanzar el nivel necesario. Una evaluación posterior con una tarea común aporta información sobre transferencia. El apoyo de responsables y las oportunidades de práctica también influyen.
+
+Para valorar el itinerario conviene incluir tiempo de preparación, práctica y revisión. Una duración nominal menor puede exigir más apoyo posterior. El comparador convencional debería ofrecer los mismos objetivos y materiales relevantes. Si el nivel final difiere, comparar únicamente horas puede favorecer una formación menos eficaz.
+
+Una formación obligatoria y un itinerario de habilidades pueden compartir plataforma y tener metas distintas. La primera puede medirse por cobertura de una obligación y comprensión de la política. El segundo requiere una tarea que demuestre competencia. Mezclar las finalizaciones ocultaría cuál de los objetivos se alcanzó. Conviene conservar fechas de lanzamiento y población elegible para cada iniciativa.
+
+El aprendizaje aplicado depende también de oportunidades reales para utilizarlo. Una persona puede aprobar una evaluación y no tener tareas relacionadas durante el periodo. La evaluación posterior debe distinguir falta de oportunidad y falta de competencia. Los responsables pueden revisar muestras de trabajo bajo criterios comunes. El coste de ese seguimiento pertenece al programa.
+
+Para una cohorte, el criterio práctico puede fijarse antes del curso y aplicarse de igual forma al comparador. La evaluación debe observar errores y necesidad de asistencia además del tiempo. Si la persona termina antes y necesita más apoyo en el puesto, parte del ahorro inicial desaparece. La ventana posterior debe ser suficiente para observar tareas comparables.
+
+El responsable puede definir una muestra de trabajo evaluada con criterios comunes y sin conocer el curso utilizado. El tiempo hasta alcanzar ese nivel ofrece una base económica junto con el coste de revisión.
+
+## Qué mide la evidencia
+
+Los más de 3.500 participantes corresponden a diciembre de 2024. La cifra no proporciona el total elegible ni el número de finalizaciones. Para calcular una tasa hacen falta ambos. La participación puede incluir personas en distintas etapas del itinerario. Una serie posterior necesita definiciones estables y evitar contar varias veces a quien vuelve al curso.
+
+Las 250 ideas potenciales del mismo periodo describen propuestas recibidas. Una idea puede duplicar otra o necesitar una evaluación de viabilidad. El recuento no establece cuántos proyectos pasaron a producción. Para estudiar conversión conviene seguir cada propuesta hasta una decisión y registrar las razones de selección o rechazo.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/avisos.html", anim_shell="on") }}
+
+En línea, una afirmación cualitativa de menos interrupciones necesita una base de comparación. Puede referirse a frecuencia, duración o ambas. El proveedor no publica una distribución de resultados por turno. Para estimar disponibilidad habría que conocer minutos productivos y paradas bajo condiciones equivalentes.
+
+Una mejora en un turno puede depender de producto, mantenimiento y dotación. La comparación debe conservar esas variables y observar suficientes turnos. Una semana con demanda distinta puede alterar la mezcla. Registrar la variación ayuda a distinguir una mejora persistente de un resultado puntual.
+
+Una serie de paradas necesita numerador y exposición. Diez interrupciones en un turno corto y diez en uno largo representan frecuencias distintas. La duración acumulada aporta una dimensión adicional. La publicación del proveedor permite identificar el tipo de problema abordado. Una estimación precisa requiere registros de línea que no aparecen en el caso público.
+
+Una serie de formación puede mostrar inscritos, participantes, finalizaciones y aprobaciones. Cada transición tiene una tasa distinta. La cifra de 3.500 participantes no permite reconstruirlas. Tampoco indica cuántas personas siguieron utilizando la competencia. Para estudiar transferencia se necesita una medición posterior vinculada al tipo de tarea bajo controles de privacidad.
+
+La afirmación del proveedor sobre interrupciones es una fuente comercial vinculada al caso. Su descripción ayuda a identificar qué medir. La falta de datos de línea impide calcular un intervalo de confianza o un ahorro atribuible. Para una decisión interna, la planta necesita observaciones verificables y un comparador documentado. La revisión debe registrar diferencias de mantenimiento y demanda.
+
+Los datos de participación proceden del balance publicado por PMI. La cifra tiene fecha de corte y población propia. Compararla con el número actual de empleados podría introducir un denominador de otro periodo. Para una tasa de finalización hay que conocer quién inició el itinerario y qué criterio marca su cierre. Los datos públicos disponibles dejan abierta esa tasa.
+
+Los resultados pueden presentarse por línea y por cohorte sin mezclar poblaciones. Una media global ponderada por número de turnos puede diferir de otra ponderada por producción. En formación, ponderar por participantes y por horas cambia la interpretación. Publicar las bases permitiría reconstruir las medidas y valorar su alcance bajo otros supuestos.
+
+El número de ideas puede crecer aunque los proyectos financiados permanezcan estables. Registrar propuestas, decisiones e implantación ayuda a comprender la selección sin atribuir retorno a cada idea.
+
+## De los casos a las cuentas
+
+PMI declaró ingresos netos de 11.438 millones de USD y resultado de explotación de 4.866 millones en el tercer trimestre de 2026. Son cifras consolidadas de negocios y geografías distintos. El informe no asigna esos resultados al controlador ni a AI Ready. La escala financiera proporciona contexto para evaluar materialidad, con los costes específicos aún sin publicar. [PMI · Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1413329/000162828026066976/pm-20260930.htm)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/escala.html", anim_shell="on") }}
+
+La disponibilidad industrial puede afectar producción vendible cuando la línea es el cuello de botella y existe demanda. Si otra etapa limita la salida, los minutos recuperados pueden aportar flexibilidad. La valoración debe separar material perdido, trabajo y margen incremental. Sumar todas las categorías sin conciliación puede duplicar el beneficio.
+
+En formación, el coste incluye tiempo del empleado, plataforma y apoyo. Una competencia mejor puede reducir errores o acelerar tareas posteriores. Para atribuir ese resultado hay que observar una tarea equivalente y su calidad. La cifra de participantes no permite convertir el programa en ahorro laboral o margen.
+
+La política de IA describe seguimiento de costes y retornos por proyecto o programa. Los importes concretos permanecen internos. Una evaluación financiera necesita identificar inversión inicial, mantenimiento y horizonte de uso. Las cuentas consolidadas no permiten reconstruir esa distribución. [PMI · IA responsable](https://www.pmi.com/sustainability/responsible-ai)
+
+La valoración de disponibilidad depende del coste evitado y de la capacidad de utilizar el tiempo. Si la línea tiene capacidad sobrante, recuperar minutos puede reducir presión de horario. Si existe demanda no atendida, puede generar contribución adicional. La cuenta debe identificar cuál de esos efectos se realiza y evitar sumar dos veces el mismo tiempo.
+
+En aprendizaje, la inversión inicial puede beneficiar a varias cohortes. El coste por participante depende del volumen y del periodo de amortización utilizado. La comparación debe mostrar coste incremental de una cohorte adicional y coste completo asignado. Una reducción de horas tiene valor financiero cuando evita gasto o libera capacidad con uso verificable.
+
+La contribución económica de una línea puede expresarse como margen por minuto utilizable después de costes variables. Si recuperar tiempo desplaza producción de otra línea, hay que considerar ese desplazamiento. Si el beneficio es menor desperdicio, se valora el material evitado bajo una base consistente. La misma unidad no debe contarse dos veces como producción recuperada y pérdida evitada.
+
+Para formación, el valor de horas recuperadas es una aproximación de capacidad. Finanzas puede verificar si evitó gasto o permitió trabajo adicional. Si el tiempo se utiliza para práctica que ya estaba presupuestada, el ahorro realizable puede diferir. El coste completo incluye diseño y mantenimiento; la decisión de añadir una cohorte necesita también el coste incremental.
+
+Una evaluación financiera debe separar gasto realizado y coste evitado futuro. El personal puede usar tiempo liberado para otras tareas sin que cambie el gasto del periodo. El valor depende de esas tareas y de la demanda. Para contrastarlo, finanzas necesita registros de asignación y presupuestos comparables. Los costes compartidos requieren una regla de reparto explícita.
+
+El resultado trimestral incluye precio, volumen, moneda y otros efectos. Una conciliación interna vincularía resultados verificados de línea con centros de coste bajo el mismo periodo. Formación requiere un puente separado.
+
+## Dos pruebas económicas
+
+Supongamos 40 turnos mensuales de una línea y dos minutos netos de disponibilidad recuperados por turno. Son 80 minutos. Si cada minuto utilizable aporta 75 USD de contribución y el coste incremental mensual es 5.000 USD, el saldo es 1.000 USD. A un minuto por turno el saldo es −2.000 USD. El equilibrio es 1,67 minutos aproximadamente.
+
+Para formación, supongamos 200 empleados por cohorte y 45 minutos netos recuperados por persona al alcanzar una competencia común. A 40 USD por hora, la capacidad vale 6.000 USD. Con 5.000 USD de coste incremental, el saldo es 1.000 USD. A 30 minutos, el saldo es −1.000 USD. El equilibrio es 37,5 minutos.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/coste.html", anim_shell="on") }}
+
+Son escenarios hipotéticos. El minuto industrial requiere demanda y capacidad aguas abajo para generar la contribución supuesta. El tiempo de formación debe incluir práctica y revisión. Una reducción de duración del curso sin competencia equivalente no satisface el criterio. Los costes incluyen integración o soporte según el caso.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/resultado.html", anim_shell="on") }}
+
+Si el volumen se reduce a la mitad con costes fijos constantes, el umbral de línea pasa a unos 3,33 minutos por turno y el de formación a 75 minutos. Si los costes variables cambian, hay que recalcular. La sensibilidad muestra por qué la frecuencia de uso es importante para la decisión.
+
+En la línea, un minuto disponible vale lo supuesto únicamente cuando puede utilizarse. Si parte del tiempo recuperado ocurre sin demanda, la contribución efectiva cae. Con dos minutos brutos y solo uno utilizable por turno, el saldo del ejemplo sería −2.000 USD. El ensayo debe separar minutos técnicamente recuperados de minutos económicamente aprovechados.
+
+En formación, los 37,5 minutos representan 125 horas para una cohorte de 200 empleados. A 40 USD por hora son 5.000 USD. Si las personas necesitan más apoyo tras el curso, el tiempo debe descontarse. La prueba compara el esfuerzo total hasta competencia equivalente y verifica su uso posterior.
+
+El ejemplo industrial mantiene constante el coste mensual para hacer visible el umbral. Cuarenta turnos por 1,67 minutos producen unos 67 minutos útiles. A 75 USD por minuto cubren aproximadamente 5.000 USD. Si solo la mitad de los turnos ofrece demanda suficiente, el tiempo técnico requerido se duplica. La planta debe verificar esa utilización antes de proyectar contribución.
+
+El ejemplo de formación supone 200 personas y una tarifa uniforme. En una evaluación real, el tiempo del formador y del empleado puede tener valores distintos. Las horas de soporte posterior deben incluirse. Si el curso asistido reduce treinta minutos pero requiere quince adicionales de revisión, el ahorro neto puede quedar por debajo del umbral.
+
+En el ejemplo de línea, los 75 USD por minuto representan contribución después de costes variables, como supuesto. Si la contribución fuese de 60 USD, harían falta unos 2,08 minutos por turno. En formación, una tarifa distinta cambiaría el umbral. La decisión debe ensayar valores plausibles y verificar cuál representa el proceso observado.
+
+A la tarifa supuesta, cada minuto útil por turno en cuarenta turnos aporta 3.000 USD al mes. La tarifa debe contrastarse con demanda y costes variables. Formación utiliza otra unidad y tarifa.
+
+## Gobierno y condiciones para ampliar
+
+Una revisión periódica debe observar calidad junto con tiempo y coste. En fábrica, comparar causas y duración de paradas con líneas equivalentes. En formación, comparar finalización y desempeño posterior bajo criterios comunes. Una mejora aislada puede desaparecer al incluir soporte o correcciones. La decisión de ampliar debe quedar documentada.
+
+Hasta 2028, una evidencia convincente sería una serie por línea y cohorte con bases comparables. Los responsables podrían publicar resultados agregados sin exponer datos individuales. Si los beneficios no cubren costes o se deteriora calidad, la hipótesis queda refutada para ese alcance. El retorno específico sigue requiriendo datos internos.
+
+La revisión de planta necesita un propietario de operación y otro de tecnología. Las versiones deben validarse bajo condiciones pertinentes y conservar una vía de retirada. Los registros de incidencias permiten distinguir cambios de equipo y de modelo. Una ampliación puede limitarse a líneas con señales y procedimientos suficientemente estables.
+
+La revisión de formación debe diferenciar cumplimiento y competencia. Los responsables pueden observar resultados agregados por cohorte y actualizar contenido cuando cambian políticas o herramientas. La información individual requiere protección apropiada. La evaluación futura puede contrastar tiempo y calidad con un curso habitual bajo condiciones equivalentes.
+
+Una decisión de ampliar necesita criterios establecidos antes de la prueba. Para la línea, disponibilidad, calidad y seguridad deben mantenerse dentro de límites acordados. Para formación, la competencia final debe ser comparable. Si una condición falla, el dueño puede restringir el alcance y revisar causas. El seguimiento debe conservar las versiones y periodos utilizados.
+
+La evidencia futura podría separar implantaciones, resultados y retornos. En fábrica, publicar paradas y minutos disponibles por línea permitiría valorar persistencia. En formación, tasas de finalización y desempeño por cohorte ayudarían a evaluar transferencia. Las cuentas consolidadas seguirían requiriendo una conciliación específica. La decisión económica puede revisarse cuando cambien demanda o costes.
+
+La ampliación requiere identificar quién puede detener una implantación y quién revisa sus resultados. Los registros de versiones ayudan a investigar cambios inesperados. El seguimiento de formación debe limitar los datos individuales a lo necesario. Los propietarios pueden publicar indicadores agregados con fechas y definiciones. Una mejora sostenida debe resistir la revisión de calidad y coste.
+
+El responsable debe conservar validación y calidad por línea, y criterios y muestras por cohorte. Un resultado adverso puede limitar el alcance mientras se investiga la causa.
+
+Los responsables de planta deben conservar criterios de seguridad, validación y retirada de versiones. El personal necesita una vía para comunicar desviaciones y volver al procedimiento habitual. Los propietarios de formación deben revisar contenido, accesibilidad y evaluación. Los datos de empleados requieren acceso limitado y propósitos definidos.
 
 [Ver todos los análisis](../index.md)
