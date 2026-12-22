@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "An early warning helps teams schedule maintenance."
+  - "MethaneLive combines readings and alerts operators."
+  - "Detection and verified repair mark the start and end of the response interval."
 ---
 
 # TotalEnergies · How it uses AI

@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Margen y consumo
   start: 36
   end: 54
+video_takeaways:
+  - "BEES Force adapta las tareas a cada comercio."
+  - "AB InBev comunicó un ahorro medio del 2 % de energía en refrigeración y del 4 % de combustible en calderas."
+  - "La comparación por hectolitro debe tener en cuenta la carga y el clima."
 ---
 
 # AB InBev · Qué cambia en la visita al comercio y en el consumo energético de la fábrica

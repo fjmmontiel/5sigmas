@@ -25,6 +25,10 @@ video_chapters:
 - name: Pedidos y uso
   start: 36
   end: 54
+video_takeaways:
+  - "SAP propone qué partida corresponde a cada cobro."
+  - "Una persona acepta o rechaza la propuesta."
+  - "El aumento del 300 % comunicado en el caso de Accenture es relativo a la tasa inicial."
 ---
 
 

@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Planes y eventos
   start: 36
   end: 54
+video_takeaways:
+  - "Los especialistas evalúan cuándo actuar ante un aviso."
+  - "Safran comunicó el seguimiento de más de 600.000 vuelos en dos años con FleetLife."
+  - "Los cambios de plan aceptados y el coste de revisión ayudan a medir la utilidad del sistema."
 ---
 
 # Safran · Qué mantenimiento puede adelantarse

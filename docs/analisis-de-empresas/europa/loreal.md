@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Aprobación y compra
   start: 36
   end: 54
+video_takeaways:
+  - "CreAItech permite probar variantes de una misma pieza."
+  - "La producción mensual publicada deja abierta la cifra de piezas aprobadas."
+  - "Maybelline conecta las sugerencias con una prueba virtual y la búsqueda de tiendas."
 ---
 
 # L’Oréal · De producir una imagen a ayudar a elegir un producto

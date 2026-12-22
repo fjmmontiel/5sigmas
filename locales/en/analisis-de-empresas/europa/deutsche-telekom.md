@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Customers can ask Frag Magenta to put them through to an agent."
+  - "RAN Guardian spots network capacity issues."
+  - "Telekom reported that response time fell from hours to about a minute."
 ---
 
 # Deutsche Telekom · How it uses AI

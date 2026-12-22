@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Tiempo en taller
   start: 36
   end: 54
+video_takeaways:
+  - "Un especialista decide si una tendencia del motor requiere seguimiento."
+  - "Optimiser reúne trabajo previsto, capacidad y repuestos."
+  - "Comparar motores de la misma familia ayuda a interpretar los días de indisponibilidad."
 ---
 
 # Rolls-Royce · De anticipar la intervención a reservar el taller

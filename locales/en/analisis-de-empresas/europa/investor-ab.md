@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Piab ranks sales opportunities for its team."
+  - "Sarnova reported using voice and email agents."
+  - "Evaluating service means measuring the cost of resolving a query without a repeat contact."
 ---
 
 # Investor AB · How it uses AI

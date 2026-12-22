@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Hermès is developing tools to flag deviations from procedures."
+  - "The company did not disclose the volume reviewed by AI."
+  - "Resolution time helps assess whether the alerts are useful."
 ---
 
 # Hermès · How it uses AI

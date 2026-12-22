@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "BEES Force tailors tasks to each store."
+  - "AB InBev reported average savings of 2% on cooling energy and 4% on boiler fuel."
+  - "Comparisons per hectolitre need to account for load and weather."
 ---
 
 # AB InBev · How retail visits and brewery energy use can change

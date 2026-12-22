@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Disponibilidad y reparación
   start: 36
   end: 54
+video_takeaways:
+  - "Una señal temprana ayuda a programar una intervención."
+  - "MethaneLive cruza lecturas y avisa a los operadores."
+  - "La detección y la reparación verificada marcan los extremos del tiempo de respuesta."
 ---
 
 # TotalEnergies · Cada alerta vale lo que cambia en el activo

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "BAT’s software test covered 423 steps across 12 scenarios."
+  - "Specialists reviewed the generated scripts."
+  - "In the factory, sensor readings help teams plan maintenance."
 ---
 
 # British American Tobacco · Testing software changes and monitoring factory equipment

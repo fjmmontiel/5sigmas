@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Pruebas y producción
   start: 36
   end: 54
+video_takeaways:
+  - "La prueba de software de BAT incluyó 423 pasos en 12 escenarios."
+  - "Los especialistas revisaron los guiones generados."
+  - "En fábrica, las señales de los sensores ayudan a planificar el mantenimiento."
 ---
 
 # British American Tobacco · Probar cambios de software y vigilar equipos en fábrica

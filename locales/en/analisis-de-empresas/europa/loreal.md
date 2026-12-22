@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "CreAItech lets teams try variations of a creative asset."
+  - "Reported monthly output leaves the number of approved assets open."
+  - "Maybelline connects suggestions with virtual try-on and store search."
 ---
 
 # L’Oréal · From making an image to helping someone choose a product

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Skywise analyses technical data from easyJet’s fleet."
+  - "Airbus credited the service with avoiding 44 cancellations in July 2024."
+  - "In surface inspections, the quality team decides how to handle each finding."
 ---
 
 # Airbus · How it uses AI

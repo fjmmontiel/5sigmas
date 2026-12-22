@@ -25,6 +25,10 @@ video_chapters:
 - name: Matriz · Supervisión y valor de la cartera
   start: 36
   end: 54
+video_takeaways:
+  - "Piab ordena las oportunidades que recibe su equipo comercial."
+  - "Sarnova comunicó el uso de agentes de voz y correo."
+  - "Para evaluar el servicio importa cuánto cuesta resolver una consulta sin que el cliente tenga que repetirla."
 ---
 
 # Investor AB · Cómo distinguir la gestión de la cartera del uso de IA en las participadas

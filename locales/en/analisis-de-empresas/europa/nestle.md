@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "The finance team interprets changes in forecasts."
+  - "A single packaging model can serve several markets."
+  - "In June 2025, Nestlé reported 4,000 master models and set a target of 10,000."
 ---
 
 # Nestlé · Preparing reports and reusing package imagery

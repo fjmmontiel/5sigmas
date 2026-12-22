@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "SAP suggests which open item matches a payment."
+  - "A person can accept or reject the match."
+  - "The 300% increase reported in the Accenture case is relative to the starting rate."
 ---
 
 

@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Control y reposición
   start: 36
   end: 54
+video_takeaways:
+  - "Hermès desarrolla herramientas para detectar desvíos de procedimiento."
+  - "La empresa no detalló el volumen que revisa la IA."
+  - "El tiempo de resolución permite contrastar la utilidad de los avisos."
 ---
 
 # Hermès · Dónde entra la IA en una casa artesanal

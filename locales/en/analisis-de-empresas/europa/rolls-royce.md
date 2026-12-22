@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "A specialist decides whether an engine trend needs follow-up."
+  - "Optimiser brings together planned work, capacity and spare parts."
+  - "Comparing engines from the same family helps explain time out of service."
 ---
 
 # Rolls-Royce · How it uses AI

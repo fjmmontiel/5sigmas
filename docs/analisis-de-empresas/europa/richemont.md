@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Identificación y citas
   start: 36
   end: 54
+video_takeaways:
+  - "Una foto permite buscar hasta tres relojes parecidos en el catálogo."
+  - "La tasa de acierto de la primera sugerencia sigue sin publicarse."
+  - "El tiempo hasta identificar el modelo correcto permite evaluar la búsqueda."
 ---
 
 # Richemont · Identificar un reloj y preparar una cita en tienda

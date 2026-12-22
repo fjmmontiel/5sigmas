@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Piezas y unidades conformes
   start: 36
   end: 54
+video_takeaways:
+  - "Una réplica digital permite reutilizar un envase en varias imágenes."
+  - "En Tailandia, Unilever comunicó un 87 % menos de coste de creación."
+  - "El caso de la fábrica de Raeford mide desperdicio y capacidad por separado."
 ---
 
 # Unilever · Qué ahorra un gemelo digital en un anuncio y en una fábrica
