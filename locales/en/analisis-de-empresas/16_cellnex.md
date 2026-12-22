@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Cellnex. When can another antenna fit on the same tower?"
 video_date: 2026-12-21
+video_takeaways:
+  - "A digital twin lets engineers test where another antenna might fit."
+  - "A discrepancy in the image may still require a site visit."
+  - "Include visits, review time and corrections in the cost."
 ---
 
 # Cellnex. When can another antenna fit on the same tower?

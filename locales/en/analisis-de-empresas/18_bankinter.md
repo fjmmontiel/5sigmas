@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Bankinter and the AI that prioritises business banking tasks"
 video_date: 2026-12-21
+video_takeaways:
+  - "A summary can flag a signature that is due soon."
+  - "A single task can generate several requests."
+  - "Savings must cover the tool and the time spent checking its work."
 ---
 
 # Bankinter and the AI that prioritises business banking tasks

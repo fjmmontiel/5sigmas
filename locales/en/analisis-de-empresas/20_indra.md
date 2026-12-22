@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Indra. How does a vehicle get from the road to the bill?"
 video_date: 2026-12-21
+video_takeaways:
+  - "The system must match sensor readings to the same vehicle."
+  - "The initial rate depended on the route and time."
+  - "Trip volume alone cannot tell us how many charges were correct."
 ---
 
 # Indra. How does a vehicle get from the road to the bill?

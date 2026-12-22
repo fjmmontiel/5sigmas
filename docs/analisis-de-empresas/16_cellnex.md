@@ -25,6 +25,10 @@ video_chapters:
 - name: "El coste de comprobar"
   start: 54
   end: 72
+video_takeaways:
+  - "El gemelo permite ensayar dónde colocar otra antena."
+  - "Una discrepancia con la imagen puede obligar a visitar la torre."
+  - "La cuenta incluye las visitas, la revisión y las correcciones."
 ---
 
 # Cellnex. Cuándo cabe otra antena en la misma torre

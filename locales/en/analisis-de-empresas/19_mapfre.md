@@ -5,6 +5,10 @@ lang: en
 seo_title: "Mapfre: over 60% of requests handled by voice completed without an agent"
 date: 2026-12-03
 video_date: 2026-12-21
+video_takeaways:
+  - "The direction of travel matters when dispatching a recovery vehicle."
+  - "Drivers can request a human agent during the conversation."
+  - "Correcting a location can use up the time saved on the call."
 ---
 
 # Mapfre: over 60% of requests handled by voice completed without an agent

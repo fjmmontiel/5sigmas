@@ -25,6 +25,10 @@ video_chapters:
 - name: "¿Cuánto añade el modelo?"
   start: 54
   end: 72
+video_takeaways:
+  - "La puntuación de riesgo orienta qué pagos revisar."
+  - "Las 160 transferencias revisadas y las 365 detecciones tienen bases distintas."
+  - "Para medir el valor del modelo hay que saber qué detectaban ya las reglas."
 ---
 
 # Banco Sabadell y la IA que ayuda a decidir qué transferencia revisar

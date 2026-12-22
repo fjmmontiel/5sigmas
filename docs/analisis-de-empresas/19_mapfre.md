@@ -25,6 +25,10 @@ video_chapters:
 - name: "¿Cuánto espera el cliente?"
   start: 54
   end: 72
+video_takeaways:
+  - "El sentido de circulación importa para enviar la grúa."
+  - "El conductor puede pedir un gestor durante la conversación."
+  - "Una corrección de ubicación puede consumir el tiempo ahorrado en el trámite."
 ---
 
 # Mapfre: el asistente de voz completa más del 60 % de las solicitudes que atiende sin pasar a un gestor
