@@ -110,6 +110,7 @@
     if (state.activeShell && state.placeholder && state.placeholder.parentNode) {
       state.activeShell.removeAttribute("data-anim-shell-live");
       state.placeholder.replaceWith(state.activeShell);
+      state.activeShell.querySelector("[data-anim-shell-open]")?.focus({ preventScroll: true });
     }
     if (state.body) state.body.innerHTML = "";
     document.body.classList.remove("anim-shell-modal-open");
@@ -184,6 +185,7 @@
     state.overlay.setAttribute("aria-hidden", "false");
     document.body.classList.add("anim-shell-modal-open");
     state.isOpen = true;
+    state.overlay.querySelector(".anim-shell-modal__close").focus();
 
     if (window.TabbedAnimations && typeof window.TabbedAnimations.initAll === "function") {
       window.TabbedAnimations.initAll();

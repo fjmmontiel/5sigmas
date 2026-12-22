@@ -16,7 +16,7 @@ from pathlib import Path
 _READING_WPM = 230
 _REPO_ROOT = Path(__file__).resolve().parent
 _CANONICAL_MIRROR_MARKER = "<!-- 5sigmas-canonical-mirror -->"
-_SECURITY_ANIMATION_PREFIX = "snippets/seguridad-ia/"
+_LOCALIZED_ANIMATION_PREFIXES = ("snippets/seguridad-ia/", "snippets/temas/")
 
 
 def _locale() -> str:
@@ -114,20 +114,14 @@ def _has_existing_shell(html: str) -> bool:
 
 
 def _should_wrap_locale_shell(path: str, html: str, shell_mode: object | None = "auto") -> bool:
-    """Match the Spanish animation shell only for the requalified Security scope.
-
-    The previous locale renderer returned raw snippets, which made ES and EN render
-    different interaction/chrome for the same visual. Scope this repair to Security
-    so Datacenters and earlier reference series remain untouched while requalification
-    proceeds series by series.
-    """
+    """Enable the shared fullscreen control for reviewed Security and topic visuals."""
     mode = _normalize_shell_mode(shell_mode, default="auto")
     if mode == "off" or _has_existing_shell(html):
         return False
     if mode == "on":
         return True
     normalized = str(path or "").strip().replace("\\", "/")
-    return normalized.startswith(_SECURITY_ANIMATION_PREFIX) and normalized.endswith(".html")
+    return normalized.startswith(_LOCALIZED_ANIMATION_PREFIXES) and normalized.endswith(".html")
 
 
 def _wrap_animation_shell(
