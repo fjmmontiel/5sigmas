@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-stack.html",
-  "source_blob_sha": "063b7d6b0794f67a4df108d5a7f4e939cf7e314a",
+  "source_blob_sha": "f3fbd6e9ea68dc0fe8d04336175dfa7274be03c1",
   "replacements": {
     ">PILA DE EVALUACIÓN</div>": ">EVALUATION STACK</div>",
     ">Seis capas, seis preguntas distintas</div>": ">Six layers, six different questions</div>",
@@ -36,13 +36,13 @@
     ">Modelo / prompt / sistema / producto</strong>": ">Model / prompt / system / product</strong>",
     ">La métrica útil es la que cambia una decisión concreta sobre esa capa.</span>": ">The useful metric is the one that changes a concrete decision about that layer.</span>",
     ">Reglas deterministas</span>": ">Deterministic checks</span>",
-    ">Casos de referencia</span>": ">Reference cases</span>",
     ">Benchmarks externos</span>": ">External benchmarks</span>",
-    ">Juicio humano y automático</span>": ">Human and automated review</span>",
     ">Seguridad</span>": ">Safety</span>",
-    ">Resultados en uso</span>": ">Outcomes in use</span>",
     ">¿Qué prueba detectaría el fallo que te preocupa?</div>": ">Which test would catch the failure you care about?</div>",
-    ">Pruebas por capa</summary>": ">Tests by layer</summary>"
+    ">Pruebas por capa</summary>": ">Tests by layer</summary>",
+    ">Datos de referencia</span>": ">Reference data</span>",
+    ">Juez + humanos</span>": ">Judge + humans</span>",
+    ">Métricas online</span>": ">Online metrics</span>"
   },
   "forbidden_output_tokens": [
     "PILA DE EVALUACIÓN",

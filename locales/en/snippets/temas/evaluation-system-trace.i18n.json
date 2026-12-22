@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-system-trace.html",
-  "source_blob_sha": "1cc917b8edac22d6a834423b57136489e4e08fef",
+  "source_blob_sha": "cc2d426b8eb53fd1c9a2cf92e6003308fce99e67",
   "replacements": {
     ">DIAGNÓSTICO DE SISTEMAS</div>": ">SYSTEM DIAGNOSTICS</div>",
     ">No puntúes solo la respuesta: localiza dónde nació el fallo</div>": ">Do not score only the answer: locate where the failure began</div>",
@@ -41,11 +41,11 @@
     ">PRINCIPIO</span>": ">PRINCIPLE</span>",
     ">El mismo “fallo de respuesta” exige fixes distintos si la causa fue retrieval, ranking, tool selection, argumentos, estado o generación.</strong>": ">The same “answer failure” requires different fixes when the cause was retrieval, ranking, tool selection, arguments, state or generation.</strong>",
     ">Información recuperada</span>": ">Retrieved information</span>",
-    ">Respuesta con citas</span>": ">Answer with citations</span>",
     ">Acción solicitada</span>": ">Requested action</span>",
-    ">Estado resultante</span>": ">Resulting state</span>",
     ">Busca la primera diferencia entre lo esperado y la traza real.</div>": ">Find the first difference between the expected and actual trace.</div>",
-    ">Dos recorridos de diagnóstico</summary>": ">Two diagnostic paths</summary>"
+    ">Dos recorridos de diagnóstico</summary>": ">Two diagnostic paths</summary>",
+    ">Respuesta + citas</span>": ">Answer + citations</span>",
+    ">Estado resultante → Respuesta final</span>": ">Resulting state → Final answer</span>"
   },
   "forbidden_output_tokens": [
     "DIAGNÓSTICO DE SISTEMAS",
