@@ -1,37 +1,36 @@
 <div class="cb-figure" data-demo="caixabank-agentes" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.cb-figure, .cb-figure * { box-sizing: border-box; }
-.cb-figure {
-  --ink: #0f172a;
-  --canvas: #f7f9fc;
-  --blue: #324AB2;
-  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
-  padding: clamp(16px, 3vw, 36px);
-  color: var(--ink);
-  background: var(--canvas);
-  border-top: 4px solid var(--blue);
-}
-[data-md-color-scheme="slate"] .cb-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
-.cb-figure h3 { margin: 0 0 12px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
-.cb-figure h4 { margin: 0 0 6px; font-size: 18px; line-height: 1.2; }
-.cb-figure p { margin: 5px 0; font-size: 15px; line-height: 1.45; }
-.cb-figure .data { margin-top: 18px; padding-top: 11px; border-top: 1px solid var(--rule); font-size: 14px; }
-.cb-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
-.cb-figure .lane { margin-top: 16px; border-top: 1px solid var(--rule); padding-top: 12px; }
-.cb-figure .flow { display: grid; grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr); align-items: center; gap: 8px; padding: 10px 0; }
-.cb-figure .flow > div { min-width: 0; padding: 9px 10px; border-left: 3px solid var(--blue); }
-.cb-figure .arrow { text-align: center; color: var(--blue); }
-.cb-figure .forecast { padding: 10px 12px; border-left: 3px dashed #FFB343; }
-.cb-figure .milestone { display: grid; grid-template-columns: minmax(68px, .7fr) minmax(0, 4fr); gap: 16px; padding-block: 10px; border-top: 1px solid var(--rule); }
-.cb-figure .year { color: var(--blue); font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; }
-.cb-figure .amount { color: var(--blue); font-weight: 800; }
-@media (max-width: 690px) {
-  .cb-figure .flow { grid-template-columns: minmax(0, 1fr); }
-  .cb-figure .arrow { transform: rotate(90deg); }
-}
+[data-demo="caixabank-agentes"] { box-sizing:border-box; container-type:inline-size; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="caixabank-agentes"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="caixabank-agentes"] * { box-sizing:border-box; }
+[data-demo="caixabank-agentes"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="caixabank-agentes"] h3 { font-size:clamp(23px,5cqi,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; }
+[data-demo="caixabank-agentes"] p { margin:10px 0; }
+[data-demo="caixabank-agentes"] .diagram { display:block; margin:auto; width:100%; overflow:visible; color:var(--focus); }
+[data-demo="caixabank-agentes"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; }
+[data-demo="caixabank-agentes"] .pair b { display:block; font-size:clamp(18px,4cqi,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="caixabank-agentes"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="caixabank-agentes"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="caixabank-agentes"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="caixabank-agentes"] details[data-proof] > summary::before, [data-demo="caixabank-agentes"] details[data-proof] > summary::after { display:none; }
+[data-demo="caixabank-agentes"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
+
+[data-demo="caixabank-agentes"] .paths { max-width:510px; margin:auto; }
+[data-demo="caixabank-agentes"] .pair { margin-top:12px; }
+[data-demo="caixabank-agentes"] .pair b, [data-demo="caixabank-agentes"] .pair strong { color:var(--focus); }
+[data-demo="caixabank-agentes"] .pair div:last-child :is(b,strong) { color:var(--alt); }
 </style>
-<h3>Qué ocurre después de hablar con cada agente</h3>
-<section class="lane"><h4>Tarjetas en la app · julio de 2025</h4><div class="flow"><div>El agente responde y compara opciones</div><span class="arrow" aria-hidden="true">→</span><div>El cliente puede solicitar la tarjeta en la app</div></div><p class="scope"><b>200.000 clientes habilitados.</b> El comunicado no mide uso activo.</p></section>
-<section class="lane"><h4>Asistencia en préstamos preconcedidos · desde febrero de 2026</h4><div class="flow"><div>El agente responde, simula cuota y plazo y recoge contexto</div><span class="arrow" aria-hidden="true">→</span><div>El especialista recibe la conversación para continuar la contratación</div></div><p class="forecast"><b>Ampliación anunciada en abril.</b> Contempla que el cliente pueda continuar por su cuenta cuando esté disponible. La previsión al completar el despliegue era de cerca de 40 productos y unas 6.000 conversaciones al mes.</p></section>
-<p class="data"><a href="https://www.caixabank.com/docs/comunicacion/86985.pdf#page=1">Tarjetas, julio de 2025</a> · <a href="https://www.caixabank.com/es/actualidad/noticias/caixabank-lanza-el-primer-agente-ia-que-acompana-a-los-clientes-en-la-contratacion-de-productos-desde-su-app">Lanzamiento, febrero de 2026</a> · <a href="https://www.caixabank.com/es/actualidad/noticias/caixabank-extiende-su-agente-ia-como-asistente-en-la-contratacion-de-toda-la-gama-de-productos-a-traves-de-web-y-app">Extensión, abril de 2026</a></p>
+<div class="kicker">CaixaBank · atención en la app</div>
+<h3>¿Dónde termina el trabajo del agente?</h3>
+<div class="paths"><svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 112" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M142 3H178Q184 3 184 9V27Q184 33 178 33H160L150 41V33H142Q136 33 136 27V9Q136 3 142 3Z"/>
+<path d="M148 14H172M148 22H165M130 17H89Q75 17 75 31V55M69 49L75 55L81 49"/>
+<rect x="48" y="66" width="54" height="35" rx="4"/><path d="M48 77H102M56 92H65"/>
+<g stroke="var(--alt)"><path d="M190 17H231Q245 17 245 31V55M239 49L245 55L251 49"/>
+<circle cx="245" cy="77" r="10"/><path d="M225 105Q225 92 245 92T265 105ZM228 79V77A17 17 0 0 1 262 77V82L255 87"/></g></svg><div class="pair"><div><b>Tarjetas</b>Julio de 2025</div><div><b>Préstamos</b>Febrero de 2026</div></div><div class="pair"><div>El agente compara tarjetas.</div><div>Simula cuotas y plazos.</div></div><div class="pair"><div><strong>El cliente solicita la tarjeta en la app.</strong></div><div><strong>Un especialista recibe la conversación.</strong></div></div></div>
+<p class="note"><b>200.000 clientes</b> tenían acceso al agente de tarjetas. CaixaBank no indicó cuántos lo usaron.</p>
+<details data-proof>
+<summary>Préstamos preconcedidos y planes de abril</summary>
+<p>El agente de tarjetas responde preguntas y compara opciones. En préstamos preconcedidos, el agente resuelve dudas, recoge contexto y envía la conversación al especialista que continúa la contratación.</p><p>En abril de 2026 el banco anunció que el cliente podría continuar por su cuenta donde estuviera disponible. Al completar el despliegue preveía unos 40 productos y 6.000 conversaciones al mes.</p>
+<p><a href="https://www.caixabank.com/docs/comunicacion/86985.pdf#page=1">Tarjetas, julio de 2025</a> · <a href="https://www.caixabank.com/es/actualidad/noticias/caixabank-lanza-el-primer-agente-ia-que-acompana-a-los-clientes-en-la-contratacion-de-productos-desde-su-app">Lanzamiento, febrero de 2026</a> · <a href="https://www.caixabank.com/es/actualidad/noticias/caixabank-extiende-su-agente-ia-como-asistente-en-la-contratacion-de-toda-la-gama-de-productos-a-traves-de-web-y-app">Extensión, abril de 2026</a></p>
+</details>
 </div>

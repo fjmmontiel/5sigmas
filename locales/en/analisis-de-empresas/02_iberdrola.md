@@ -28,7 +28,7 @@ The difference becomes clear if two networks use an identical analytical model. 
   <figcaption>Algirós substation in Valencia, as identified by Wikimedia Commons. The photograph illustrates grid infrastructure. AI use at this particular facility is unconfirmed.<br><small><a href="https://commons.wikimedia.org/wiki/File:Subestaci%C3%B3n_el%C3%A9ctrica_de_Benimaclet_03.jpg">Dorieo · Wikimedia Commons</a> · 2016-04-09 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized and recompressed</small></figcaption>
 </figure>
 
-{{ include_html("snippets/analisis-de-empresas/iberdrola/red-digital.html") }}
+{{ include_html("snippets/analisis-de-empresas/iberdrola/red-digital.html", anim_shell="on") }}
 
 ## A second history under the same name
 
@@ -50,7 +50,7 @@ If the previous response time is represented by an index of 100, a 75% reduction
 
 The group accounts summarise the Brazilian development alongside a reference to operating costs. Their wording can be read broadly. The subsidiary’s report specifies that the 75% refers to response time and mentions a reduction in costs without quantifying it. For an economic assessment, the more specific scope is the starting point. Comparable costs, their period and the volume inspected would be needed to estimate the financial magnitude. [Group accounts, p. 377][cuentases] · [Neoenergia report, p. 98][neo]
 
-{{ include_html("snippets/analisis-de-empresas/iberdrola/inspecciones-brasil.html") }}
+{{ include_html("snippets/analisis-de-empresas/iberdrola/inspecciones-brasil.html", anim_shell="on") }}
 
 ## What would have to happen for costs to fall
 

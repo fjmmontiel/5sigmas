@@ -1,46 +1,36 @@
 <div class="bbva-blue" data-demo="bbva-blue" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.bbva-blue) {
- :scope { --paper:#f3f9ff; --ink:#17263d; --navy:#09457e; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
+[data-demo="bbva-blue"] { box-sizing:border-box; container-type:inline-size; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="bbva-blue"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="bbva-blue"] * { box-sizing:border-box; }
+[data-demo="bbva-blue"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="bbva-blue"] h3 { font-size:clamp(23px,5cqi,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; }
+[data-demo="bbva-blue"] p { margin:10px 0; }
+[data-demo="bbva-blue"] .diagram { display:block; margin:auto; width:100%; overflow:visible; color:var(--focus); }
+[data-demo="bbva-blue"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; }
+[data-demo="bbva-blue"] .pair b { display:block; font-size:clamp(18px,4cqi,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="bbva-blue"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="bbva-blue"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="bbva-blue"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="bbva-blue"] details[data-proof] > summary::before, [data-demo="bbva-blue"] details[data-proof] > summary::after { display:none; }
+[data-demo="bbva-blue"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:bbva-blue-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .bbva-blue { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes bbva-blue-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.bbva-blue) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.bbva-blue) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="bbva-blue"] .compare { max-width:540px; margin:auto; }
+[data-demo="bbva-blue"] .pair b { color:var(--focus); }
+[data-demo="bbva-blue"] .pair div:last-child b { color:var(--alt); }
 </style>
-<h3>Qué versión de Blue se evalúa</h3>
-<p>El calendario publicado cambia durante 2026.</p>
-<div class="ledger"><div>Versión en uso<strong>Más de 150</strong>Tipos de consulta y operación admitidos en 2025.</div><div>Previsión de abril<strong>2.º semestre</strong>Renovación prevista para 2026.</div><div>Plan posterior<strong>2027</strong>Despliegue multimodal gradual anunciado.</div><div>Prueba pendiente<strong>Calidad</strong>Exactitud y derivación a gestores por consulta.</div></div>
-<h3>Quién decide y qué habría que medir</h3>
-<div class="ledger"><div><strong>Blue</strong><p><b>Datos</b><br>Petición del cliente</p><p><b>Propuesta</b><br>Respuesta o apoyo a una operación habilitada</p><p><b>Decisión</b><br>El cliente decide si continúa.</p><p><b>Resultado a medir</b><br>Operaciones correctas sin nueva consulta</p></div><div><strong>AI Banker</strong><p><b>Datos</b><br>Datos de la empresa y su sector</p><p><b>Propuesta</b><br>Informe y alternativas para la reunión</p><p><b>Decisión</b><br>El gestor valora qué recomendar.</p><p><b>Resultado a medir</b><br>Recomendaciones aceptadas tras revisión</p></div></div>
+<div class="kicker">BBVA · dos asistentes</div>
+<h3>¿Quién toma la decisión?</h3>
+<div class="compare"><div class="pair"><div><b>Blue</b>Petición del cliente</div><div><b>AI Banker</b>Empresa y sector</div></div><svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 83" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2">
+<rect x="57" y="5" width="36" height="66" rx="6"/><path d="M70 11H80M71 65H79"/>
+<path d="M42 20H80Q85 20 85 25V41Q85 46 80 46H62L53 54V46H42Q37 46 37 41V25Q37 20 42 20" fill="var(--md-default-bg-color)"/>
+<path d="M48 30H73M48 37H64"/>
+<g stroke="var(--alt)"><path d="M216 30V8H258L273 23V66H233M258 8V23H273M241 54V43M251 54V37M261 54V32"/>
+<circle cx="211" cy="41" r="10"/><path d="M191 71Q191 56 211 56T231 71Z"/></g></g></svg><div class="pair"><div>Respuesta o ayuda en una operación</div><div>Informe y opciones para la reunión</div></div><svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M75 5V29M69 23L75 29L81 23"/><path stroke="var(--alt)" d="M245 5V29M239 23L245 29L251 23"/></svg><div class="pair"><div><b>El cliente</b>decide si sigue.</div><div><b>El gestor</b>decide qué recomendar.</div></div></div>
+<p class="note"><b>Qué medir.</b> En Blue, operaciones correctas sin otra consulta. En AI Banker, recomendaciones aceptadas tras la revisión.</p>
+<details data-proof>
+<summary>Cómo cambió el calendario de Blue</summary>
+<p><b>2025.</b> Blue admitía más de 150 tipos de consultas y operaciones. La calidad depende de la exactitud y de cuándo deriva cada consulta a un gestor.</p><p><b>Abril de 2026.</b> BBVA preveía renovar Blue en el segundo semestre. El plan posterior situó el despliegue multimodal gradual en 2027. Conviene distinguir las capacidades ya disponibles de las que siguen en el calendario.</p>
+
+</details>
 </div>

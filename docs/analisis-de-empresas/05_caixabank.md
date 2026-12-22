@@ -54,7 +54,7 @@ La hipótesis favorable es que un apoyo bien integrado ahorre tiempo al cliente 
 
 **Declaración de la empresa.** En noviembre de 2021 CaixaBank anunció el fin de la integración tecnológica y operativa de Bankia. Comunicó una migración de 10,4 petabytes, una plataforma unificada y un catálogo único. La nota daba una capacidad del sistema de hasta 29.000 transacciones por segundo. [C11]
 
-{{ include_html("snippets/analisis-de-empresas/caixabank/canales.html") }}
+{{ include_html("snippets/analisis-de-empresas/caixabank/canales.html", anim_shell="on") }}
 
 ## Tres agentes y tres tareas diferentes
 
@@ -68,7 +68,7 @@ En abril CaixaBank anunció una extensión progresiva del asistente de contratac
 
 La nota de abril afirma que la formalización final se realiza siempre con intervención de un especialista y añade que el cliente informado puede completar el proceso por sí mismo. La atención humana se ofrece desde el inicio y durante la conversación. La fuente deja abierta la distribución de ambas vías por producto y las comprobaciones anteriores a la firma. Conviene conservar ambas afirmaciones hasta disponer de una descripción operativa más precisa. [C3]
 
-{{ include_html("snippets/analisis-de-empresas/caixabank/agentes.html") }}
+{{ include_html("snippets/analisis-de-empresas/caixabank/agentes.html", anim_shell="on") }}
 
 ## Qué debe sobrevivir al cambio de canal
 

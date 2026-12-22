@@ -34,7 +34,7 @@ The favourable hypothesis is that well-integrated support saves time for custome
 
 **Company statement.** In November 2021 CaixaBank announced the completion of Bankia's technological and operational integration. It reported migrating 10.4 petabytes, a unified platform and a single catalogue. The announcement described system capacity of up to 29,000 transactions per second. [C11]
 
-{{ include_html("snippets/analisis-de-empresas/caixabank/canales.html") }}
+{{ include_html("snippets/analisis-de-empresas/caixabank/canales.html", anim_shell="on") }}
 
 ## Three agents and three different tasks
 
@@ -48,7 +48,7 @@ In April CaixaBank announced a progressive extension of the contracting assistan
 
 The April announcement says that final formalisation always involves a specialist and adds that an informed customer can complete the process independently. Human support is available from the beginning and throughout the conversation. The source leaves open how the two routes apply across products and which checks precede signing. Both statements should stand until a more precise operational description is available. [C3]
 
-{{ include_html("snippets/analisis-de-empresas/caixabank/agentes.html") }}
+{{ include_html("snippets/analisis-de-empresas/caixabank/agentes.html", anim_shell="on") }}
 
 ## What needs to survive a change of channel
 

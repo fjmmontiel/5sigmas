@@ -46,7 +46,7 @@ The 80% reported in 2022 referred to IT infrastructure in the cloud. The later p
 
 Gravity can make it easier to test a change before replacing a system and reuse common capabilities. Economic value depends on the cost of parallel operation, interface adaptation and local differences. A completed migration can enable new services while leaving the effect of a specific credit or fraud model unproven.
 
-{{ include_html("snippets/analisis-de-empresas/santander/gravity.html") }}
+{{ include_html("snippets/analisis-de-empresas/santander/gravity.html", anim_shell="on") }}
 
 ## What changes when Data & AI is deployed
 
@@ -84,7 +84,7 @@ The target above €1,000m is an annual run-rate against the 2025 baseline for 2
 
 The institutional presentation shows an efficiency ratio of 45.3% in 2025 and 42.6% in the first nine months of 2026. Management attributes −1.8 percentage points to ONE Transformation, −0.2 to AI, −0.4 to global technology, −0.6 to network businesses and +0.2 to announced acquisitions. Rounded bars sum to −2.8 points while the endpoints differ by −2.7. The slide retains both values. The 2028 target is around 36%. [S3]
 
-{{ include_html("snippets/analisis-de-empresas/santander/eficiencia.html") }}
+{{ include_html("snippets/analisis-de-empresas/santander/eficiencia.html", anim_shell="on") }}
 
 The ratio compares ordinary costs with ordinary revenue. A reduction can come from lower costs, higher revenue or both. In 9M26 ordinary revenue totaled €46,807m, compared with €43,243m in 9M25. Net interest income rose from €31,599m to €34,614m, net fees from €9,462m to €10,349m, while other income moved from €2,182m to €1,844m. Ordinary costs in 9M26 were €19,925m. These figures describe the group as a whole. [S4]
 

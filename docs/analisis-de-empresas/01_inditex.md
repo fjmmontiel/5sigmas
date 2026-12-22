@@ -37,7 +37,7 @@ La decisión es dónde ampliar una aplicación y con qué prueba exigirle retorn
 
 **Hecho documentado.** Inditex cerró su ejercicio 2025, terminado el 31 de enero de 2026, con 39.864 millones de euros de ventas, de los que unos 10.700 millones correspondieron al canal online, y 5.460 tiendas. El canal digital forma parte de la cifra total, no se suma a ella. En el primer semestre del ejercicio siguiente, las ventas alcanzaron 19.755 millones. Son magnitudes de un negocio consolidado, no resultados atribuibles a una tecnología concreta. [Inditex, resultados FY2025, «Strong sales growth» y «Very strong execution»](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results) · [CNMV, informe financiero H1 2026, cuenta de resultados, p. 3](https://www.cnmv.es/webservices/verdocumento/ver?e=x2nr8h8c2xhhP723fHLUSFzWKkWgDybUdOsLCgb8yTD1xVx9TYwe6nqlQTLZolJy).
 
-{{ include_html("snippets/analisis-de-empresas/inditex/escala.html") }}
+{{ include_html("snippets/analisis-de-empresas/inditex/escala.html", anim_shell="on") }}
 
 **Hecho documentado · actualización.** En los nueve meses hasta el 31 de octubre de 2026, las ventas ascendieron a 30.525 millones de euros, un 8,4 % más; a moneda constante crecieron un 9,3 %. El grupo operaba 5.463 tiendas al cierre. El margen bruto fue del 59,9 %, 25 puntos básicos más. Son cifras acumuladas del grupo y no permiten asignar el crecimiento a Try-on ni a la IA. [Inditex, resultados 9M2026, 2 de diciembre, pp. 1 y 5](https://www.inditex.com/itxcomweb/api/media/dc5a36e7-f7c3-49df-bde8-251c98e0ab74/INDITEX9M2026Results.pdf?t=1796193094512).
 
@@ -105,7 +105,7 @@ La fuente de 2021 describe la rotación de funciones de operadores en centros de
 
 **Interpretación propia.** La rotación ilustra una decisión diferente de la previsión de ventas: asignar tareas afecta directamente a la jornada de personas. El objetivo ergonómico declarado puede ser valioso, pero para evaluarlo habría que conocer variables, cobertura, resultados y la posibilidad real de corregir o recurrir una asignación. La ausencia de esos detalles en los pasajes consultados no demuestra que falten controles, aunque impide valorar su funcionamiento. Tampoco sabemos qué cambios laborales causó el sistema.
 
-{{ include_html("snippets/analisis-de-empresas/inditex/evidencia.html") }}
+{{ include_html("snippets/analisis-de-empresas/inditex/evidencia.html", anim_shell="on") }}
 
 ## Construir, comprar y aprender fuera del negocio principal
 
@@ -127,17 +127,17 @@ La fuente de 2021 describe la rotación de funciones de operadores en centros de
 
 **Declaración de la empresa.** La política de Zara Irlanda indica que las fotos se eliminan tras crear el avatar. Este se conserva hasta un año con cuenta —prorrogable con consentimiento— o 24 horas sin ella. Es una declaración para Irlanda, no una auditoría de implementación ni una regla universal. [Zara Irlanda, política de privacidad, §§2, 4 y 5, pp. 6 y 10–11](https://static.zara.net/static/pdfs/IE/privacy-policy/privacy-policy-en_IE-20251202.pdf).
 
-{{ include_html("snippets/analisis-de-empresas/inditex/privacidad.html") }}
+{{ include_html("snippets/analisis-de-empresas/inditex/privacidad.html", anim_shell="on") }}
 
 **Interpretación propia.** El borrado de la fotografía y la conservación del avatar son decisiones distintas, al igual que consentimiento, seguridad y derecho de acceso. Un gobierno convincente tendría que mostrar cómo se comprueban estos compromisos, qué ocurre ante un error o abuso y quién puede parar una aplicación. En sistemas que influyen sobre trabajadores, además, importan la explicación de la decisión y su revisión práctica. No hemos identificado evidencia pública suficiente para valorar esos mecanismos en cada caso. Esa laguna no equivale a un incidente ni prueba incumplimiento.
 
-{{ include_html("snippets/analisis-de-empresas/inditex/cronologia.html") }}
+{{ include_html("snippets/analisis-de-empresas/inditex/cronologia.html", anim_shell="on") }}
 
 ## Dos explicaciones y tres escenarios observables
 
 **Interpretación propia.** La hipótesis de coordinación y distribución tiene una lógica de recursos: la infraestructura comercial y logística, los equipos técnicos declarados y las aplicaciones visuales ofrecen lugares concretos donde una mejora puede multiplicarse. Pero una explicación alternativa merece el mismo examen: Inditex podría estar difundiendo herramientas de IA internamente para defender eficiencia y calidad de servicio, sin que exista todavía una estrategia unificada de coordinación que pueda demostrarse desde fuera. La escasez de detalles puede reflejar tanto adopción amplia no divulgada como experimentos limitados. Ninguna lectura autoriza a ordenar competidores por «liderazgo en IA».
 
-{{ include_html("snippets/analisis-de-empresas/inditex/estrategia.html") }}
+{{ include_html("snippets/analisis-de-empresas/inditex/estrategia.html", anim_shell="on") }}
 
 **Escenario propio, próximos 12–24 meses: integración demostrada.** Si la compañía publica un caso operativo con proceso anterior, alcance, intervención humana y comparación consistente de disponibilidad, error y coste, la tesis de coordinación ganaría apoyo. El supuesto es que el sistema afecte decisiones reales a escala suficiente y no solo una prueba aislada. Debilitaría la tesis de creación de valor en ese caso una mejora que desaparezca frente a un grupo comparable o cuyos costes completos superen el beneficio. La publicación de un caso exitoso tampoco probaría que todos los procesos funcionen igual.
 
