@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-judge-calibration.html",
-  "source_blob_sha": "5548096420216faa5436bee96edfb348607d35b8",
+  "source_blob_sha": "3637fa27e45e2dab9a77ff97e9af05d84b66fc7a",
   "replacements": {
     ">JUEZ AUTOMÁTICO → CALIBRACIÓN → GATE</div>": ">AUTOMATED JUDGE → CALIBRATION → GATE</div>",
     ">Un LLM juez escala una rúbrica; no sustituye su validación</div>": ">An LLM judge scales a rubric; it does not replace its validation</div>",
@@ -42,7 +42,13 @@
     ">un promedio global puede ocultar fallos concentrados en una clase de casos</strong>": ">a global average can hide failures concentrated in one class of cases</strong>",
     ">RECALIBRA</span>": ">RECALIBRATE</span>",
     ">si cambian modelo juez, rúbrica, dominio o distribución de entradas</strong>": ">if the judge model, rubric, domain, or input distribution changes</strong>",
-    ">Fuente primaria:": ">Primary source:"
+    ">Fuente primaria:": ">Primary source:",
+    ">REFERENCIA HUMANA</span>": ">HUMAN REFERENCE</span>",
+    ">JUEZ CANDIDATO</span>": ">CANDIDATE JUDGE</span>",
+    ">CALIBRACIÓN</span>": ">CALIBRATION</span>",
+    ">Con acuerdo estable → evaluación automática</span>": ">With stable agreement → automated evaluation</span>",
+    ">Con sesgo sistemático → revisión humana</div>": ">With systematic bias → human review</div>",
+    ">Cuándo confiar en el juez</summary>": ">When to trust a judge</summary>"
   },
   "forbidden_output_tokens": [
     "JUEZ AUTOMÁTICO",

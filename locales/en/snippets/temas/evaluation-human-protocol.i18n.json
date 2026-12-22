@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-human-protocol.html",
-  "source_blob_sha": "5074bd8e20b3382ddd2e884822e8a0e9c02cba2f",
+  "source_blob_sha": "482d3bf70bc48d6ba6f2cda3fe2f70a007aeaad6",
   "replacements": {
     "RÚBRICA → CEGADO → JUICIOS INDEPENDIENTES → DESACUERDO → EVIDENCIA": "RUBRIC → BLINDING → INDEPENDENT JUDGMENTS → DISAGREEMENT → EVIDENCE",
     "Una evaluación humana fiable necesita un protocolo, no solo votos": "Reliable human evaluation needs a protocol, not just votes",
@@ -60,7 +60,14 @@
     "Fuentes primarias:": "Primary sources:",
     "Chiang et al., Chatbot Arena (2024) · comparación pareada anónima y aleatorizada": "Chiang et al., Chatbot Arena (2024) · anonymous randomized pairwise comparison",
     "Oortwijn et al. (2021) · resolución sistemática del desacuerdo": "Oortwijn et al. (2021) · systematic disagreement resolution",
-    "Shimorina &amp; Belz (2022) · documentación reproducible de evaluación humana": "Shimorina &amp; Belz (2022) · reproducible human-evaluation documentation"
+    "Shimorina &amp; Belz (2022) · documentación reproducible de evaluación humana": "Shimorina &amp; Belz (2022) · reproducible human-evaluation documentation",
+    ">Define la dimensión antes de mirar respuestas</span>": ">Define the dimension before looking at answers</span>",
+    ">Mismo caso, identidad oculta y orden aleatorio</span>": ">Same case, hidden identity, randomized order</span>",
+    ">Solapa una muestra entre evaluadores</span>": ">Overlap a sample across evaluators</span>",
+    ">El conflicto es información sobre el protocolo</span>": ">Conflict is information about the protocol</span>",
+    ">Reporta algo más útil que una media</span>": ">Report something more useful than an average</span>",
+    ">CEGADO ≠ OBJETIVIDAD · ACUERDO ≠ VERDAD · PREFERENCIA ≠ CORRECCIÓN</div>": ">BLINDING ≠ OBJECTIVITY · AGREEMENT ≠ TRUTH · PREFERENCE ≠ CORRECTNESS</div>",
+    ">Ver el protocolo completo</summary>": ">See the full protocol</summary>"
   },
   "forbidden_output_tokens": [
     "RÚBRICA",

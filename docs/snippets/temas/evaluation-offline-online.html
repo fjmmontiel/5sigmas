@@ -2,8 +2,22 @@
   <div class="eoo-head">
     <div class="eoo-kicker">OFFLINE → HIPÓTESIS MEDIBLE → ONLINE → DECISIÓN DE PRODUCTO</div>
     <div class="eoo-title">Una eval offline no es el resultado del usuario</div>
-    <div class="eoo-sub">Offline te da repetibilidad y diagnóstico. Online comprueba si esas señales se traducen en comportamiento real. La conexión útil es explícita: cada proxy offline debe tener una métrica online asociada, guardrails y un criterio de rollback.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><circle cx="62" cy="90" r="39" class="wash "/><circle cx="62" cy="90" r="21" class="wash "/><path d="M53 90l7 7 13-16" class="pass"/><path d="M119 90h54m-9-9 9 9-9 9" class="reveal"/><path d="M189 90h27V45h26m-26 45v45h26" class=""/><circle cx="266" cy="34" r="10" class="wash "/><path d="M248 64v-6a18 13 0 0 1 36 0v6" class=""/><circle cx="266" cy="124" r="10" class="wash "/><path d="M248 154v-6a18 13 0 0 1 36 0v6" class=""/><path d="M306 45l7 7 13-16" class="pass"/><path d="M309 129l12 12m0-12-12 12" class="flag"/></svg>
+    <div class="steps">
+      <span>Exactitud por intención → Éxito de tarea</span>
+      <span>Calidad → Reformulación y abandono</span>
+      <span>Latencia → Espera percibida y abandono</span>
+      <span>Acciones → Incidentes, reversión y escalado</span>
+      <span>Coste por caso → Coste por tarea completada</span>
+    </div>
+    <div class="lesson">PROXY ≠ OUTCOME · SEGMENTA · GUARDRAILS</div>
+  </div>
+
+  <details class="eval-worked">
+    <summary>Por qué el mismo acierto puede dar dos resultados</summary>
+    <div class="eoo-sub">Offline te da repetibilidad y diagnóstico. Online comprueba si esas señales se traducen en comportamiento real. La conexión útil es explícita: cada proxy offline debe tener una métrica online asociada, guardrails y un criterio de rollback.</div>
 
   <div class="eoo-grid" role="img" aria-label="Mapa entre señales de evaluación offline, métricas online y decisión de producto con guardrails">
     <div class="eoo-colhead eoo-colhead--offline"><span>OFFLINE · ENTORNO CONTROLADO</span><strong>¿Qué cambió técnicamente?</strong></div>
@@ -60,6 +74,7 @@
     <a href="https://www.microsoft.com/en-us/research/publication/online-experimentation-at-microsoft/">Microsoft Research · experimentación online controlada</a> ·
     <a href="https://www.microsoft.com/en-us/research/publication/principles-for-the-design-of-online-a-b-metrics/">Microsoft Research · diseño de métricas A/B</a>
   </div>
+  </details>
 </div>
 
 <style>

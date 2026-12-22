@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-uncertainty.html",
-  "source_blob_sha": "00e04b23f3244e975bc938b73d7dca6bbd0cb253",
+  "source_blob_sha": "2d256c679fa6462173152deb8a3de58067e59c9d",
   "replacements": {
     ">MISMO TEST → DIFERENCIAS PAREADAS → INCERTIDUMBRE → DECISIÓN</div>": ">SAME TEST → PAIRED DIFFERENCES → UNCERTAINTY → DECISION</div>",
     ">Un punto estimado no es una conclusión</div>": ">A point estimate is not a conclusion</div>",
@@ -46,7 +46,14 @@
     ">NIST · observaciones pareadas</a>": ">NIST · paired observations</a>",
     ">NIST · intervalos para diferencias</a>": ">NIST · intervals for differences</a>",
     ">Koehn · pruebas de significación en evaluación NLP (2004)</a>": ">Koehn · significance tests for NLP evaluation (2004)</a>",
-    ">ASA · significación ≠ tamaño/importancia del efecto (2016)</a>": ">ASA · significance ≠ effect size/importance (2016)</a>"
+    ">ASA · significación ≠ tamaño/importancia del efecto (2016)</a>": ">ASA · significance ≠ effect size/importance (2016)</a>",
+    ">EMPAREJA POR CASO → AGREGA LAS DIFERENCIAS</span>": ">PAIR BY CASE → AGGREGATE THE DIFFERENCES</span>",
+    ">No resuelto por la muestra</span>": ">Unresolved by the sample</span>",
+    ">Diferencia estimada, impacto pequeño</span>": ">Estimated difference, small impact</span>",
+    ">Diferencia compatible con valor práctico</span>": ">Difference compatible with practical value</span>",
+    ">MUESTREO DE CASOS · GENERACIÓN ESTOCÁSTICA</span>": ">CASE SAMPLING · STOCHASTIC GENERATION</span>",
+    ">δ marca el umbral práctico. Geometría ilustrativa · no representa resultados medidos.</div>": ">δ marks the practical threshold. Illustrative geometry · not measured results.</div>",
+    ">Leer los intervalos</summary>": ">Reading the intervals</summary>"
   },
   "forbidden_output_tokens": [
     "MISMO TEST",

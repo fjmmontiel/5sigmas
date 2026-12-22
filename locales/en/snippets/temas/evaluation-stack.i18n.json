@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-stack.html",
-  "source_blob_sha": "f71eff43a9d560c8cf61c02d5625e5d0d6f4733e",
+  "source_blob_sha": "063b7d6b0794f67a4df108d5a7f4e939cf7e314a",
   "replacements": {
     ">PILA DE EVALUACIÓN</div>": ">EVALUATION STACK</div>",
     ">Seis capas, seis preguntas distintas</div>": ">Six layers, six different questions</div>",
@@ -34,7 +34,15 @@
     ">coste</span>": ">cost</span>",
     ">DECISIÓN</div>": ">DECISION</div>",
     ">Modelo / prompt / sistema / producto</strong>": ">Model / prompt / system / product</strong>",
-    ">La métrica útil es la que cambia una decisión concreta sobre esa capa.</span>": ">The useful metric is the one that changes a concrete decision about that layer.</span>"
+    ">La métrica útil es la que cambia una decisión concreta sobre esa capa.</span>": ">The useful metric is the one that changes a concrete decision about that layer.</span>",
+    ">Reglas deterministas</span>": ">Deterministic checks</span>",
+    ">Casos de referencia</span>": ">Reference cases</span>",
+    ">Benchmarks externos</span>": ">External benchmarks</span>",
+    ">Juicio humano y automático</span>": ">Human and automated review</span>",
+    ">Seguridad</span>": ">Safety</span>",
+    ">Resultados en uso</span>": ">Outcomes in use</span>",
+    ">¿Qué prueba detectaría el fallo que te preocupa?</div>": ">Which test would catch the failure you care about?</div>",
+    ">Pruebas por capa</summary>": ">Tests by layer</summary>"
   },
   "forbidden_output_tokens": [
     "PILA DE EVALUACIÓN",

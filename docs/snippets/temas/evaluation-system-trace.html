@@ -2,8 +2,21 @@
   <div class="evt-head">
     <div class="evt-kicker">DIAGNÓSTICO DE SISTEMAS</div>
     <div class="evt-title">No puntúes solo la respuesta: localiza dónde nació el fallo</div>
-    <div class="evt-sub">RAG y agentes añaden pasos observables. Separarlos permite convertir una salida incorrecta en una causa concreta y una corrección verificable.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><path d="M52 46H305" class="reveal"/><rect x="33" y="24" width="38" height="44" rx="7" class="wash pass"/><path d="M43 46l7 7 13-16" class="pass"/><rect x="118" y="24" width="38" height="44" rx="7" class="wash flag"/><path d="M131 40l12 12m0-12-12 12" class="flag"/><rect x="203" y="24" width="38" height="44" rx="7" class="wash "/><rect x="288" y="24" width="38" height="44" rx="7" class="wash "/><path d="M52 132H305" class="reveal"/><rect x="33" y="110" width="38" height="44" rx="7" class="wash pass"/><path d="M43 132l7 7 13-16" class="pass"/><rect x="118" y="110" width="38" height="44" rx="7" class="wash pass"/><path d="M128 132l7 7 13-16" class="pass"/><rect x="203" y="110" width="38" height="44" rx="7" class="wash flag"/><path d="M216 126l12 12m0-12-12 12" class="flag"/><rect x="288" y="110" width="38" height="44" rx="7" class="wash "/></svg>
+    <div class="steps">
+      <span>Información recuperada</span>
+      <span>Respuesta con citas</span>
+      <span>Acción solicitada</span>
+      <span>Estado resultante</span>
+    </div>
+    <div class="lesson">Busca la primera diferencia entre lo esperado y la traza real.</div>
+  </div>
+
+  <details class="eval-worked">
+    <summary>Dos recorridos de diagnóstico</summary>
+    <div class="evt-sub">RAG y agentes añaden pasos observables. Separarlos permite convertir una salida incorrecta en una causa concreta y una corrección verificable.</div>
 
   <div class="evt-lanes">
     <section class="evt-lane evt-lane--rag" aria-label="Trayectoria de evaluación para un sistema RAG">
@@ -45,6 +58,7 @@
     <span>PRINCIPIO</span>
     <strong>El mismo “fallo de respuesta” exige fixes distintos si la causa fue retrieval, ranking, tool selection, argumentos, estado o generación.</strong>
   </div>
+  </details>
 </div>
 
 <style>

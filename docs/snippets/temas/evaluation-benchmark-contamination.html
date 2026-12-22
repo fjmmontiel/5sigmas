@@ -2,8 +2,21 @@
   <div class="ebc-head">
     <div class="ebc-kicker">TEST PÚBLICO → EXPOSICIÓN → PUNTUACIÓN → EVIDENCIA NUEVA</div>
     <div class="ebc-title">Un benchmark pierde fuerza como prueba cuando entra en el ciclo de optimización</div>
-    <div class="ebc-sub">La puntuación sigue siendo observable, pero puede mezclar capacidad con exposición al test o adaptación repetida al mismo objetivo. La defensa no es ignorar benchmarks: es renovar y separar la evidencia.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="28" y="57" width="48" height="62" rx="7" class="wash "/><path d="M38 72h28m-28 12h28m-28 12h16" class=""/><path d="M91 88h45m-9-9 9 9-9 9" class="reveal"/><circle cx="199" cy="89" r="59" class="wash "/><circle cx="243" cy="89" r="59" class="wash flag"/><path d="M216 64l14 46m-25-28 15 43m8-72 13 38" class="flag"/><text class="" x="161" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">1</text><text class="flag" x="281" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">2</text></svg>
+    <div class="steps">
+      <span>Casos fijos y comparables</span>
+      <span>El test toca entrenamiento o tuning</span>
+      <span>Si sube la nota, ¿capacidad, exposición o ambas?</span>
+      <span>CONTAMINACIÓN · SATURACIÓN / SOBREOPTIMIZACIÓN</span>
+    </div>
+    <div class="lesson">PÚBLICO ≠ LIMPIO · SCORE ≠ GENERALIZACIÓN · RENUEVA + VERIFICA</div>
+  </div>
+
+  <details class="eval-worked">
+    <summary>Cómo se contamina una prueba</summary>
+    <div class="ebc-sub">La puntuación sigue siendo observable, pero puede mezclar capacidad con exposición al test o adaptación repetida al mismo objetivo. La defensa no es ignorar benchmarks: es renovar y separar la evidencia.</div>
 
   <div class="ebc-flow" role="img" aria-label="Flujo causal desde un benchmark público hasta contaminación o sobreoptimización y renovación de la evidencia">
     <section class="ebc-stage ebc-stage--test">
@@ -67,6 +80,7 @@
     <a href="https://arxiv.org/abs/2403.07974">Jain et al., LiveCodeBench (2024) · problemas recientes + ejecución</a> ·
     <a href="https://arxiv.org/abs/2312.10523">Magnusson et al., PALOMA (2023) · decontaminación del benchmark</a>
   </div>
+  </details>
 </div>
 
 <style>
