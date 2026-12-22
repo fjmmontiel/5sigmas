@@ -25,6 +25,10 @@ video_chapters:
 - name: "¿Qué aportó la ruta?"
   start: 54
   end: 72
+video_takeaways:
+  - "El horario de apertura puede cambiar el orden de las paradas."
+  - "La entrega premium al primer intento pasó del 89 % al 94 %."
+  - "Para aislar el efecto de la ruta conviene registrar los cambios del repartidor."
 ---
 
 # Logista: del código de barras a la ruta de reparto

@@ -1,40 +1,25 @@
 <div class="enagas-alert" data-demo="enagas-alert" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.enagas-alert {
-  --ink: #17233a;
-  --canvas: #f7f9fc;
-  --blue: #324ab2;
-  --accent: #05766b;
-  --muted: #64748b;
-  --fill: #e7eef9;
-  background: var(--canvas);
-  color: var(--ink);
-  border-top: 4px solid var(--blue);
-  padding: clamp(16px, 3vw, 36px);
-}
-[data-md-color-scheme="slate"] .enagas-alert {
-  --ink: #e8eef8;
-  --canvas: #0c1525;
-  --blue: #89b1ff;
-  --accent: #68ded0;
-  --muted: #abb9cb;
-  --fill: #17253f;
-}
-.enagas-alert h3 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 780; }
-.enagas-alert p { margin: 6px 0; font-size: 15px; line-height: 1.4; }
-.enagas-alert .flow { display:grid; gap:6px; margin:18px 0 12px; }
-.enagas-alert .flow > div { border-inline-start:3px solid var(--blue); padding:8px 12px; background:var(--fill); }
-.enagas-alert .flow > div:last-of-type { border-inline-start-color:var(--accent); }
-.enagas-alert .boundary { padding:8px 10px; border:2px dashed var(--muted); }
-.enagas-alert .source { margin-top:15px; font-size:14px; }
+[data-demo="enagas-alert"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="enagas-alert"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="enagas-alert"] * { box-sizing:border-box; }
+[data-demo="enagas-alert"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="enagas-alert"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="enagas-alert"] p { margin:10px 0; }
+[data-demo="enagas-alert"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="enagas-alert"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="enagas-alert"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="enagas-alert"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="enagas-alert"] details[data-proof] > summary::before, [data-demo="enagas-alert"] details[data-proof] > summary::after { display:none; }
+[data-demo="enagas-alert"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>What happens when a reading departs from its pattern</h3>
-<p>Cryogenic tank pump case described by Enagás and Keepler.</p>
-<div class="flow">
-  <div><strong>Observe</strong><p>Collect operating measurements.</p></div>
-  <div><strong>Flag</strong><p>A model per pump looks for readings away from its usual pattern.</p></div>
-  <div><strong>Review</strong><p>The technical team interprets the deviation before deciding whether to investigate.</p></div>
-</div>
-<p class="boundary">The sources do not quantify assets covered, warning time or faults avoided.</p>
-<p class="source"><a href="https://keepler.io/project/case-study-enagas-anomaly-detection/">Keepler · anomaly case</a> · <a href="https://goodnewenergy.enagas.es/innovadores/el-impacto-del-big-data-en-la-energia-la-tecnologia-que-esta-transformando-el-sector/">Enagás · data analytics</a></p>
+<div class="kicker">Enagás · Cryogenic pumps</div>
+<h3>Fault or change in use?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 106" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 80L30 71L62 78L88 67L111 73L135 21L159 64L185 59"/><circle cx="135" cy="21" r="13" stroke="var(--alt)"/><path d="M199 50H226L217 41M226 50L217 59"/><g stroke="var(--alt)"><circle cx="276" cy="32" r="19"/><path d="M243 90V75Q276 44 309 75V90"/></g></svg>
+<p class="note">Keepler describes one model per pump. When a reading departs from its usual pattern, the technical team decides whether to investigate.</p>
+<details data-proof>
+<summary>How to assess the warning</summary>
+<p>The curve is illustrative. The case describes operating measurements on tank pumps. It gives no figures for coverage, lead time or failures prevented.</p>
+<p><a href="https://keepler.io/project/case-study-enagas-anomaly-detection/">Keepler · anomaly case</a> · <a href="https://goodnewenergy.enagas.es/innovadores/el-impacto-del-big-data-en-la-energia-la-tecnologia-que-esta-transformando-el-sector/">Enagás · data analytics</a></p>
+</details>
 </div>

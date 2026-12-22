@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Fluidra: when the pool alerts the lifeguard"
 video_date: 2026-12-21
+video_takeaways:
+  - "Mildenhall used Lynxight before the investment announcement."
+  - "The alert reaches the lifeguard’s watch."
+  - "Measure response times, false alarms and incidents without alerts."
 ---
 
 # Fluidra: when the pool alerts the lifeguard

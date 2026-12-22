@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "MERLIN Properties: what turns reserved capacity into rental income"
 video_date: 2026-12-21
+video_takeaways:
+  - "The 160 MW leased include future deliveries."
+  - "The two Bilbao buildings have equal capacity and different delivery dates."
+  - "Compare similar days to measure savings from climate control."
 ---
 
 # MERLIN Properties: what turns reserved capacity into rental income

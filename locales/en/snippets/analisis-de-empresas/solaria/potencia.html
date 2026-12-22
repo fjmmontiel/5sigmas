@@ -1,44 +1,25 @@
 <div class="solaria-potencia" data-demo="solaria-potencia" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.solaria-potencia) {
- :scope { --paper:#fffbf0; --ink:#17263d; --navy:#8c440d; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:solaria-potencia-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .solaria-potencia { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes solaria-potencia-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.solaria-potencia) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.solaria-potencia) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="solaria-potencia"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="solaria-potencia"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="solaria-potencia"] * { box-sizing:border-box; }
+[data-demo="solaria-potencia"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="solaria-potencia"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="solaria-potencia"] p { margin:10px 0; }
+[data-demo="solaria-potencia"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="solaria-potencia"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="solaria-potencia"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="solaria-potencia"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="solaria-potencia"] details[data-proof] > summary::before, [data-demo="solaria-potencia"] details[data-proof] > summary::after { display:none; }
+[data-demo="solaria-potencia"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Four theoretical hours</h3>
-<p>Castilla y León · Case presented in November 2026.</p>
-<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:1em 0" aria-hidden="true"><b style="background:var(--navy);color:var(--paper);padding:1.5em 0;text-align:center">1 h</b><b style="background:var(--navy);color:var(--paper);padding:1.5em 0;text-align:center">2 h</b><b style="background:var(--navy);color:var(--paper);padding:1.5em 0;text-align:center">3 h</b><b style="background:var(--navy);color:var(--paper);padding:1.5em 0;text-align:center">4 h</b></div><strong>50 usable MWh / 12.5 MW = 4 h</strong><p>At rated power each hour represents 12.5 MWh. Actual duration depends on available charge and plant constraints.</p>
+<div class="kicker">Castilla y León · November 2026</div>
+<h3>Why four hours?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 85" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="8" width="288" height="68" rx="5"/><rect x="297" y="30" width="14" height="24"/><rect x="19" y="17" width="60" height="50" fill="currentColor"/><text x="49" y="50" fill="var(--md-default-bg-color,#fff)" stroke="none" text-anchor="middle" font-weight="700" font-size="18">1 h</text><rect x="88" y="17" width="60" height="50" fill="currentColor"/><text x="118" y="50" fill="var(--md-default-bg-color,#fff)" stroke="none" text-anchor="middle" font-weight="700" font-size="18">2 h</text><rect x="157" y="17" width="60" height="50" fill="currentColor"/><text x="187" y="50" fill="var(--md-default-bg-color,#fff)" stroke="none" text-anchor="middle" font-weight="700" font-size="18">3 h</text><rect x="226" y="17" width="60" height="50" fill="currentColor"/><text x="256" y="50" fill="var(--md-default-bg-color,#fff)" stroke="none" text-anchor="middle" font-weight="700" font-size="18">4 h</text></svg>
+<p class="note">The battery has 50 MWh of usable energy. At a constant 12.5 MW, each hour uses a quarter of its charge.</p>
+<details data-proof>
+<summary>Theoretical and actual duration</summary>
+<p>Dividing 50 MWh by 12.5 MW gives four hours. Actual duration depends on available charge and plant constraints.</p>
+
+</details>
 </div>

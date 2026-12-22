@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Puig: what shoppers buy after a suggestion"
 video_date: 2026-12-21
+video_takeaways:
+  - "A photo and answers guide the shade recommendation."
+  - "The reported 98% refers to buyers."
+  - "Two shops with the same rate can sell very different amounts."
 ---
 
 # Puig: what shoppers buy after a suggestion

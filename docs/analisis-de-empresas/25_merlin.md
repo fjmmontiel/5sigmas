@@ -25,6 +25,10 @@ video_chapters:
 - name: "¿Qué ahorro aporta el control?"
   start: 54
   end: 72
+video_takeaways:
+  - "Los 160 MW alquilados incluyen entregas futuras."
+  - "Los dos edificios de Bilbao tienen la misma potencia y distintos plazos."
+  - "Para medir el ahorro de climatización hay que comparar días similares."
 ---
 
 # MERLIN Properties: qué convierte la potencia reservada en renta

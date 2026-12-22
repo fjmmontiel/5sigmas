@@ -25,6 +25,10 @@ video_chapters:
 - name: "¿Dónde está el modelo?"
   start: 54
   end: 72
+video_takeaways:
+  - "El límite de una línea depende de la temperatura del conductor."
+  - "En el ensayo de marzo la regulación estaba desactivada."
+  - "La cifra de 239 GWh es una estimación sin periodo publicado."
 ---
 
 # ACCIONA Energía · ¿Cuánto viento puede aceptar una línea ya construida?

@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "ROVI: from digitising contracts to authorising AI use"
 video_date: 2026-12-21
+video_takeaways:
+  - "Version two already handled contracts digitally."
+  - "AI was planned for version three."
+  - "Include time spent checking the result when estimating savings."
 ---
 
 # ROVI: from digitising contracts to authorising AI use

@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Logista: from barcode to delivery route"
 video_date: 2026-12-21
+video_takeaways:
+  - "Opening times can change the order of stops."
+  - "First-attempt premium deliveries rose from 89% to 94%."
+  - "Record courier changes to isolate the effect of routing."
 ---
 
 # Logista: from barcode to delivery route

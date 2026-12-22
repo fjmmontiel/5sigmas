@@ -1,25 +1,27 @@
 <div class="acciona-energia-mecanismo" data-demo="acciona-energia-mecanismo" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.acciona-energia-mecanismo) {
- :scope { --paper:#eff8fd; --ink:#17263d; --navy:#245393; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
-
-}
-[data-md-color-scheme="slate"] .acciona-energia-mecanismo { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-
- @scope (.acciona-energia-mecanismo) {
- }
-
- @scope (.acciona-energia-mecanismo) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="acciona-energia-mecanismo"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="acciona-energia-mecanismo"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="acciona-energia-mecanismo"] * { box-sizing:border-box; }
+[data-demo="acciona-energia-mecanismo"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="acciona-energia-mecanismo"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="acciona-energia-mecanismo"] p { margin:10px 0; }
+[data-demo="acciona-energia-mecanismo"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="acciona-energia-mecanismo"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="acciona-energia-mecanismo"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="acciona-energia-mecanismo"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="acciona-energia-mecanismo"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="acciona-energia-mecanismo"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="acciona-energia-mecanismo"] details[data-proof] > summary::before, [data-demo="acciona-energia-mecanismo"] details[data-proof] > summary::after { display:none; }
+[data-demo="acciona-energia-mecanismo"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>¿Qué se ha documentado?</h3>
-<p>Dos aplicaciones de ACCIONA Energía con funciones distintas.</p>
-<div class="ledger"><div>ACT · Chile<strong>Límite térmico</strong>La carta técnica describe medidas y cálculo físico. Falta identificar un modelo entrenado.</div><div>WindBrain<strong>Anomalías</strong>El informe de 2020 identifica aprendizaje automático para mantenimiento. Falta medir averías evitadas.</div></div>
+<div class="kicker">ACCIONA Energía</div>
+<h3>¿Qué aprende el modelo?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 101" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 85L37 24L61 85M19 36H55Q89 57 123 36M105 36H141M99 85L123 24L147 85"/><g stroke="var(--alt)"><path d="M187 65H219L231 18L246 85L259 45L271 65H307"/><circle cx="231" cy="18" r="10"/></g></svg><div class="pair"><div><b>ACT</b>Calcula el límite térmico de una línea.</div><div><b>WindBrain</b>Busca anomalías en los equipos.</div></div>
+<p class="note">La carta técnica chilena detalla un cálculo físico. El informe de 2020 sí identifica aprendizaje automático en WindBrain.</p>
+<details data-proof>
+<summary>Qué queda por demostrar</summary>
+<p>Para ACT falta identificar un modelo entrenado. Para WindBrain falta medir cuántas averías se evitaron gracias al aviso.</p>
+
+</details>
 </div>

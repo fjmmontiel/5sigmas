@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "ACCIONA · What can a desalination plant do with two hours’ warning?"
 video_date: 2026-12-21
+video_takeaways:
+  - "The warning uses bay data before the change reaches the plant."
+  - "The pilot reported at least two hours of lead time over plant instruments."
+  - "Value depends on what the operator can change in that time."
 ---
 
 # ACCIONA · What can a desalination plant do with two hours’ warning?

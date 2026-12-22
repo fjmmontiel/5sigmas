@@ -25,6 +25,10 @@ video_chapters:
 - name: "A quién compra Newport"
   start: 54
   end: 72
+video_takeaways:
+  - "Mildenhall ya usaba Lynxight antes del anuncio de inversión."
+  - "El aviso llega al reloj del socorrista."
+  - "Para evaluar la ayuda hay que medir tiempos, falsas alarmas e incidentes sin aviso."
 ---
 
 # Fluidra: cuando la piscina avisa al socorrista

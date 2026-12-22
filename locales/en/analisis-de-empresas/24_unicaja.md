@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Unicaja. From a NICA enquiry to a resolved banking task"
 video_date: 2026-12-21
+video_takeaways:
+  - "A payment batch can remain pending after one signature."
+  - "One task can take several sessions."
+  - "Include follow-up queries and human support in the cost."
 ---
 
 # Unicaja. From a NICA enquiry to a resolved banking task

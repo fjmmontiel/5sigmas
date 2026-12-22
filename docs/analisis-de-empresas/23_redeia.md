@@ -25,6 +25,10 @@ video_chapters:
 - name: "La prueba pendiente"
   start: 54
   end: 72
+video_takeaways:
+  - "El viento determina la producción posible."
+  - "El precio puede cambiar cuánto entrega cada parque."
+  - "Para evaluar la previsión hay que contrastarla con la producción medida."
 ---
 
 # Redeia: prever cuánta eólica llegará a la red

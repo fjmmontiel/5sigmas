@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Acerinox · Surface inspection and predictive quality"
 video_date: 2026-12-21
+video_takeaways:
+  - "ISR reports about 6,000 sheets inspected."
+  - "A mark in an image needs review."
+  - "Predicting hardness and detecting defects require different tests."
 ---
 
 # Acerinox · Surface inspection and predictive quality

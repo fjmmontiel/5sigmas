@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Grifols. What does AI save when it controls a building's climate?"
 video_date: 2026-12-21
+video_takeaways:
+  - "The savings reported in Parets cover climate control."
+  - "The published figures lack comparable periods."
+  - "Clayton needs its own measurement."
 ---
 
 # Grifols. What does AI save when it controls a building's climate?

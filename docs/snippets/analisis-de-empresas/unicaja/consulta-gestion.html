@@ -1,41 +1,27 @@
 <figure class="unicaja-nica" data-demo="unicaja-nica" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.unicaja-nica, .unicaja-nica * { box-sizing: border-box; }
-.unicaja-nica {
-  --ink: #13223d; --sub: #425572; --link: #324ab2; --line: #bbc9de; --role: #adbde8;
-  --canvas: #f7f9fc; --panel: #fff; --tag: #e8eefb; --staff: #08786d; --help: #e2f2ef;
-  background: var(--canvas); color: var(--ink); margin: 0;
-  padding: clamp(17px, 4vw, 36px); border-top: 4px solid var(--link);
-}
-[data-md-color-scheme="slate"] .unicaja-nica {
-  --ink: #e9f1fb; --sub: #c3d0e4; --link: #a9bbff; --line: #7588a5; --role: #687ba4;
-  --canvas: #111b31; --panel: #192742; --tag: #243659; --staff: #76ddcb; --help: #1d3940;
-}
-.unicaja-nica h3 { margin: 0 0 .45rem; color: var(--ink); font-size: clamp(23px, 4vw, 33px); line-height: 1.12; }
-.unicaja-nica p { margin: 0; font-size: 15px; line-height: 1.43; }
-.unicaja-nica .nica-intro, .unicaja-nica .nica-source { color: var(--sub); }
-.unicaja-nica .nica-layout { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); gap: 13px; align-items: stretch; margin: 15px 0 13px; }
-.unicaja-nica .panel { border: 1px solid var(--line); background: var(--panel); min-width: 0; }
-.unicaja-nica .panel h4 { border-bottom: 2px solid var(--role); background: var(--tag); margin: 0; padding: 8px 11px; font-size: 17px; color: var(--ink); line-height: 1.2; }
-.unicaja-nica .body { padding: 10px 11px; }
-.unicaja-nica .question { width: fit-content; max-width: 100%; margin: 0 0 8px auto; border-radius: 12px 12px 3px 12px; background: var(--tag); color: var(--link); font-weight: 760; padding: 8px 10px; }
-.unicaja-nica .answer { padding: 8px 9px; border-top: 2px solid var(--staff); background: var(--help); }
-.unicaja-nica .action + .action { border-top: 1px solid var(--line); margin-top: 7px; padding-top: 7px; }
-.unicaja-nica .action b { color: var(--link); display: block; }
-.unicaja-nica .nica-source { margin-top: 9px; font-size: 14px; }
-.unicaja-nica a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 620px) {
-  .unicaja-nica .nica-layout { grid-template-columns: minmax(0,1fr); gap: 10px; }
-}
+[data-demo="unicaja-nica"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="unicaja-nica"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="unicaja-nica"] * { box-sizing:border-box; }
+[data-demo="unicaja-nica"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="unicaja-nica"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="unicaja-nica"] p { margin:10px 0; }
+[data-demo="unicaja-nica"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="unicaja-nica"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="unicaja-nica"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="unicaja-nica"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="unicaja-nica"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="unicaja-nica"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="unicaja-nica"] details[data-proof] > summary::before, [data-demo="unicaja-nica"] details[data-proof] > summary::after { display:none; }
+[data-demo="unicaja-nica"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-  <h3>Qué puede responder NICA y qué requiere confirmación</h3>
-  <p class="nica-intro">NICA ayuda a consultar información. Unicaja también documenta cómo se confirma una operación o dónde buscar apoyo.</p>
-  <div class="nica-layout">
-    <section class="panel"><h4>NICA · Ejemplo ilustrativo</h4><div class="body"><p class="question">¿Cuánto he gastado este mes por categorías?</p><p class="answer"><b>Consulta de la cuenta</b><br>Gastos e ingresos agrupados por categoría</p></div></section>
-    <section class="panel"><h4>Otras capacidades de la banca</h4><div class="body"><p class="action"><b>Unicaja Key</b>En las operaciones con Unicaja Key, el cliente confirma con biometría o PIN de firma.</p><p class="action"><b>Gestor u otros canales</b>Unicaja ofrece apoyo personal cuando la gestión requiere asesoramiento.</p></div></section>
-  </div>
-  <figcaption>
-    <p>La pregunta es ilustrativa. Las fuentes describen estas capacidades por separado y no documentan un traspaso de NICA a Unicaja Key.</p>
-    <p class="nica-source"><a href="https://cloud.google.com/customers/unicajabanco?hl=es-419">Google Cloud · caso NICA</a> · <a href="https://www.unicajabanco.es/es/banca-digital/unicaja-key">Unicaja Key · guía</a> · <a href="https://www.unicajabanco.com/ca/sala-de-comunicacion/buscador-noticias/2026/12/aumento-del-53--de-las-transacciones-de-empresas-desde-el-canal-">Unicaja · empresas, 1 dic 2026</a></p>
-  </figcaption>
+<div class="kicker">Unicaja · Banca digital</div>
+<h3>Consultar y firmar son dos acciones</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 98" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 11H129V75H60L37 91V75H19ZM43 54V43M66 54V25M89 54V32M112 54V39" /><g stroke="var(--alt)"><rect x="213" y="37" width="79" height="51" rx="6"/><path d="M230 37V27A22 22 0 0 1 274 27V37M240 61L250 71L269 51"/></g></svg><div class="pair"><div><b>NICA</b>Consulta los gastos por categoría.</div><div><b>Unicaja Key</b>Confirma con biometría o PIN.</div></div>
+<p class="note">El banco documenta ambas funciones por separado. Sus fuentes no describen un traspaso de NICA a Unicaja Key.</p>
+<details data-proof>
+<summary>Ejemplo y canales de ayuda</summary>
+<p>«¿Cuánto he gastado este mes?» ilustra una consulta de cuenta. Para acreditar un pago hay que comprobar el resultado de la orden. El banco ofrece atención personal si hace falta asesoramiento.</p>
+<p><a href="https://cloud.google.com/customers/unicajabanco?hl=es-419">Google Cloud · caso NICA</a> · <a href="https://www.unicajabanco.es/es/banca-digital/unicaja-key">Unicaja Key · guía</a> · <a href="https://www.unicajabanco.com/ca/sala-de-comunicacion/buscador-noticias/2026/12/aumento-del-53--de-las-transacciones-de-empresas-desde-el-canal-">Unicaja · empresas, 1 dic 2026</a></p>
+</details>
 </figure>

@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Redeia: forecasting how much wind power reaches the grid"
 video_date: 2026-12-21
+video_takeaways:
+  - "Wind sets the potential output."
+  - "The price can change how much each farm supplies."
+  - "Test the forecast against metered generation."
 ---
 
 # Redeia: forecasting how much wind power reaches the grid

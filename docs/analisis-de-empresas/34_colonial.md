@@ -25,6 +25,10 @@ video_chapters:
 - name: "Cuánto vale la diferencia"
   start: 54
   end: 72
+video_takeaways:
+  - "El piloto cambió motores y controles juntos."
+  - "El ahorro depende de qué equipo se use como referencia."
+  - "Para aislar la predicción hay que mantener el confort."
 ---
 
 # Colonial SFL · El ahorro al cambiar motores de ventilación

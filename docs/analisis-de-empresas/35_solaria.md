@@ -25,6 +25,10 @@ video_chapters:
 - name: "La diferencia neta"
   start: 54
   end: 72
+video_takeaways:
+  - "La batería permite cambiar la hora de venta."
+  - "El caso económico no identifica qué versión del software tomó las decisiones."
+  - "Hay que descontar los costes adicionales de cada estrategia."
 ---
 
 # Solaria: qué sabemos del retorno de una batería

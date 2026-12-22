@@ -1,25 +1,25 @@
 <div class="logista-unidades" data-demo="logista-unidades" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.logista-unidades) {
- :scope { --paper:#fff9f2; --ink:#17263d; --navy:#863d12; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
-
-}
-[data-md-color-scheme="slate"] .logista-unidades { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-
- @scope (.logista-unidades) {
- }
-
- @scope (.logista-unidades) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="logista-unidades"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="logista-unidades"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="logista-unidades"] * { box-sizing:border-box; }
+[data-demo="logista-unidades"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="logista-unidades"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="logista-unidades"] p { margin:10px 0; }
+[data-demo="logista-unidades"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="logista-unidades"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="logista-unidades"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="logista-unidades"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="logista-unidades"] details[data-proof] > summary::before, [data-demo="logista-unidades"] details[data-proof] > summary::after { display:none; }
+[data-demo="logista-unidades"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Un paquete, cuatro medidas</h3>
-<p>Cada etapa admite una mejora diferente.</p>
-<div class="ledger"><div>01 · Lectura<strong>Segundos</strong>Identificar el paquete correcto.</div><div>02 · Clasificación<strong>Envíos por hora</strong>Encaminarlo a la salida prevista.</div><div>03 · Planificación<strong>Paradas</strong>Asignar una secuencia y registrar cambios.</div><div>04 · Reparto<strong>Primer intento</strong>Comprobar la entrega efectiva.</div></div>
+<div class="kicker">Logista · Operaciones</div>
+<h3>¿Llegó el paquete?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 85" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="21" width="56" height="45"/><path d="M39 21V38M83 43H142L131 32M142 43L131 54"/><g stroke="var(--alt)"><path d="M161 44L202 13L243 44M173 38V73H231V38M193 73V50H211V73M262 41L278 57L310 25"/></g></svg>
+<p class="note">Un lector más rápido ahorra segundos en el almacén. Para el destinatario cuenta si el paquete llegó al primer intento.</p>
+<details data-proof>
+<summary>Cuatro medidas para un envío</summary>
+<p>Cronometrar la identificación correcta, contar envíos clasificados por hora y registrar las paradas y cambios de ruta. Al final, comprobar si el mensajero tuvo que volver.</p>
+
+</details>
 </div>

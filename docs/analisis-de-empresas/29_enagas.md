@@ -25,6 +25,10 @@ video_chapters:
 - name: "Metano · otra iniciativa"
   start: 54
   end: 72
+video_takeaways:
+  - "Cada bomba tiene un patrón de funcionamiento."
+  - "Una desviación requiere interpretación técnica."
+  - "Medir el valor del aviso exige saber qué decisión cambió."
 ---
 
 # Enagás: qué añade una alerta al mantenimiento que ya existía

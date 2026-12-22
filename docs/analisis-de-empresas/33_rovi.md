@@ -25,6 +25,10 @@ video_chapters:
 - name: "El coste de comprobar"
   start: 54
   end: 72
+video_takeaways:
+  - "La segunda versión ya digitalizaba contratos."
+  - "La IA estaba prevista para la tercera versión."
+  - "El ahorro debe incluir el tiempo de revisar el resultado."
 ---
 
 # ROVI: de digitalizar contratos a autorizar el uso de IA
