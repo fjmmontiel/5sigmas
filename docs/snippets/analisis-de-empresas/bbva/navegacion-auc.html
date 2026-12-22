@@ -76,17 +76,18 @@
 <figure class="bbva-auc" aria-labelledby="bbva-auc-title">
 <p class="type">Hecho documentado</p>
 <h3 id="bbva-auc-title">Decoder-MEAN obtuvo el mayor AUC en esta prueba</h3>
-<p class="intro">Un modelo de BBVA estima quién contratará un producto. El AUC indica cuánto distingue a quienes contratan de quienes no.</p>
+<p class="intro">El AUC mide cómo distingue el modelo a quienes contratarán el producto de quienes no lo harán.</p>
 <div class="plot">
-<div class="heading"><span>AUC · tres representaciones de navegación · escala ampliada 0,86–0,90</span></div>
+<div class="heading"><span>AUC · escala ampliada 0,86–0,90</span></div>
 <div class="methods" role="list">
 <div role="listitem" class="row"><span class="name">Variables manuales de navegación</span><span class="track" aria-hidden="true"><i class="mark" style="--x:25.00%"></i></span><span class="auc">0,8700</span></div>
 <div role="listitem" class="row"><span class="name">Word2Vec</span><span class="track" aria-hidden="true"><i class="mark" style="--x:49.2500%"></i></span><span class="auc">0,8797</span></div>
 <div role="listitem" class="row focus"><span class="name">Decoder-MEAN</span><span class="track" aria-hidden="true"><i class="mark" style="--x:83.7500%"></i></span><span class="auc">0,8935</span></div></div>
 <div class="row axis" aria-hidden="true"><span class="ticks"><span class="" style="--tick:0%">0,86</span><span class="tick-minor" style="--tick:25%">0,87</span><span class="" style="--tick:50%">0,88</span><span class="tick-minor" style="--tick:75%">0,89</span><span class="" style="--tick:100%">0,90</span></span></div></div>
-<p class="caveat">La comparación mantiene las variables demográficas y financieras de base. Un banco y una evaluación temporal, sin intervalos de confianza. El estudio mide capacidad predictiva. No estima contratación incremental ni retorno.</p>
+<p class="caveat">Un AUC mayor no demuestra que la oferta genere más contrataciones o beneficios.</p>
 <p class="source"><a href="https://thebal.ai/mfmb2026/papers/mfmb2026-1265.pdf?v=20261104#page=4">Medina Sánchez et al., MFMB/ICAIF, 15 nov 2026 · tabla 3</a></p>
 <details><summary>Ver datos y método</summary>
+<p>Se comparan tres formas de representar la navegación con las mismas variables demográficas y financieras. La prueba cubre un banco y un único periodo de evaluación, sin intervalos de confianza.</p>
 <p>Los datos de evaluación pertenecen al banco. Se mantienen el objetivo, el estimador LightGBM, los hiperparámetros y el protocolo. Prueba con clientes nuevos para el modelo y de fechas posteriores.</p>
 <table><thead><tr><th scope="col">Configuración</th><th scope="col">AUC</th></tr></thead><tbody><tr><td>Base sin datos de navegación</td><td>0,8659</td></tr><tr><td>Variables manuales de navegación</td><td>0,8700</td></tr><tr><td>Word2Vec</td><td>0,8797</td></tr><tr><td>Decoder-MEAN</td><td>0,8935</td></tr></tbody></table></details></figure>
 </div>

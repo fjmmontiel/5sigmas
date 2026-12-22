@@ -25,7 +25,7 @@ video_chapters:
 video_takeaways:
   - "El sistema completa campos del CRM a partir de las llamadas."
   - "En Brasil, la cifra de rapidez se refiere al trámite de reclamación."
-  - "Para evaluar el resultado hay que contar errores y resoluciones al primer contacto."
+  - "Además del tiempo de respuesta, cuenta los errores y los casos resueltos en el primer contacto."
 ---
 
 # Cómo usa Santander la IA en banca

@@ -6,7 +6,7 @@ lang: en
 seo_title: "CaixaBank: from connected branches to assisted contracting"
 video_date: 2026-12-21
 video_takeaways:
-  - "Browsing the catalogue and applying for a card are separate steps."
+  - "Customers can browse cards in the catalogue. Applying for one takes a separate step."
   - "The loan in the example was already pre-approved."
   - "Include the specialist’s time when assessing the application process."
 ---

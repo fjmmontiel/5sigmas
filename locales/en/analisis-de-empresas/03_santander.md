@@ -8,7 +8,7 @@ video_date: 2026-12-04
 video_takeaways:
   - "The system fills CRM fields from customer calls."
   - "The Brazilian speed figure refers to the claims process."
-  - "Track errors and first-contact resolution alongside speed."
+  - "Measure errors and cases resolved on first contact alongside response time."
 ---
 
 # How Santander uses AI in banking

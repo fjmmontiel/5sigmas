@@ -25,7 +25,7 @@ video_chapters:
   end: 54
 video_takeaways:
   - "El orden de las pantallas aporta información al modelo."
-  - "Decoder-MEAN logró el mayor AUC en esta comparación."
+  - "Decoder-MEAN obtuvo un AUC de 0,8935, el mayor de las tres alternativas."
   - "Una prueba aleatoria permitiría medir cuántas contrataciones genera la oferta."
 ---
 
