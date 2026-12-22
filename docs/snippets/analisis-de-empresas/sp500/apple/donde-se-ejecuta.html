@@ -35,6 +35,21 @@
 .s5-placement [role=status] { font-weight:650; min-height:2rem; margin:.8rem 0; }
 @media(max-width:600px) { .s5-placement .s5-paths { grid-template-columns:1fr; } }
 @media(prefers-reduced-motion:reduce) { .s5-placement .s5-path { transition:none; } }
+.s5-placement .s5-choice { padding:0; margin-bottom:.55rem; }
+.s5-placement .s5-choice legend { margin-bottom:.1rem; }
+.s5-placement .s5-choice label { display:flex; gap:.45rem; min-height:2.1rem; margin:.12rem 0; padding:.2rem .4rem; border:1px solid var(--line); border-radius:.3rem; }
+.s5-placement .s5-choice label:has(:checked) { border-color:var(--active); font-weight:650; }
+.s5-placement .s5-path h4 { margin:0; }
+.s5-placement .s5-path p { margin:.12rem 0 0; }
+@media(max-width:600px){
+ .s5-placement { padding:.76rem; margin:.5rem 0; text-align:left; font-size:.8rem; line-height:1.38; }
+ .s5-placement .s5-paths { gap:.45rem; }
+ .s5-placement .s5-path { padding-top:.35rem; }
+ .s5-placement .s5-choice:not([hidden]) + .s5-paths .s5-path { display:none; }
+ .s5-placement[data-route="local"] .s5-choice:not([hidden]) + .s5-paths [data-path="local"],
+ .s5-placement[data-route="cloud"] .s5-choice:not([hidden]) + .s5-paths [data-path="cloud"] { display:block; }
+ .s5-placement [role=status] { margin:.62rem 0; }
+}
 </style>
 <script>
 (() => {

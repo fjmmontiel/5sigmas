@@ -39,6 +39,21 @@
  .bar { margin:.2em 0 .4em; border-radius:4px; overflow:hidden; }
  @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
  }
+ @scope (.amazon-escala) {
+ .unit { font-variant-numeric:tabular-nums; align-items:baseline; }
+ .unit span:last-child { color:var(--navy); }
+ @media(max-width:540px){
+ :scope { padding:.76rem; }
+ :scope h3 { margin:.1rem 0 .45rem; }
+ :scope p { font-size:.84rem; margin:.4rem 0 .55rem; }
+ :scope fieldset { margin:.55rem 0 0; gap:.38rem; }
+ :scope legend { margin-bottom:.25rem; font-size:.83rem; }
+ :scope label span { min-width:2.55rem; text-align:center; }
+ .unit { margin:.53rem 0 .21rem; font-size:.8rem; }
+ .bar { height:1.06rem; margin:.15rem 0 .36rem; }
+ .case strong { margin:.5rem 0 .28rem; font-size:1.1rem; }
+ }
+ }
 </style>
 <h3>AWS crece en ventas y resultado</h3>
 <p>Q3 2025 y Q3 2026 · Millones de USD. Escala de 0 a 50.000.</p>

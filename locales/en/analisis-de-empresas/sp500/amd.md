@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "AMD IT’s assistant checks availability in the ERP system."
+  - "The team aimed to cut a 20–30 minute query to under two minutes."
+  - "In engineering, AMD IT reported 20% more usable memory with MEXT."
 ---
 
 

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "Seat counts show how many licences a customer buys."
+  - "Foundry lets teams test several models on the same task."
+  - "Cost per verified task helps compare routes."
 ---
 
 

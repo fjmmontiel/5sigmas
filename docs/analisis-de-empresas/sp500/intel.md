@@ -25,6 +25,10 @@ video_chapters:
 - name: El aviso y la confirmación
   start: 36
   end: 54
+video_takeaways:
+  - "Intel probó la inspección de obleas en el propio equipo de producción."
+  - "En otra prueba, Data on the Spot procesó seis meses de registros en menos de un minuto."
+  - "Queda por medir el tiempo de revisión de ingeniería."
 ---
 
 # Intel · Una oblea todavía puede recuperarse

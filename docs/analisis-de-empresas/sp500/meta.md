@@ -25,6 +25,10 @@ video_chapters:
 - name: Datos económicos separados
   start: 36
   end: 54
+video_takeaways:
+  - "Andromeda selecciona candidatos antes de ordenar los anuncios."
+  - "Meta comunicó más de mil millones de candidatos puntuados por segundo."
+  - "El resultado comercial requiere medir qué conversiones se consiguen."
 ---
 
 # Meta · Qué mide un anuncio y una consulta resuelta

@@ -25,6 +25,10 @@ video_chapters:
 - name: Medir para el usuario y el editor
   start: 34
   end: 51
+video_takeaways:
+  - "Pew observó clics tradicionales en el 8 % de las búsquedas con resumen y el 15 % de las búsquedas sin él."
+  - "Las consultas de ambos grupos eran distintas."
+  - "Para el editor importa cuántas visitas llegan a la fuente."
 ---
 
 

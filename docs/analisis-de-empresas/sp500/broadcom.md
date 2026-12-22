@@ -25,6 +25,10 @@ video_chapters:
 - name: El equipo administra dónde corre
   start: 36
   end: 54
+video_takeaways:
+  - "OpenAI y Broadcom presentaron Jalapeño para inferencia."
+  - "OpenAI publicó un pico aproximado de 1,9 veces la referencia GB200 en su prueba."
+  - "La utilización y el coste del rack requieren otras mediciones."
 ---
 
 

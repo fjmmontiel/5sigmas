@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "MyAgent brings sales information together for pipeline reviews."
+  - "In support, case context can travel with a request to engineering."
+  - "Cisco reported 25% to 30% faster resolution than through traditional channels."
 ---
 
 # Cisco · How it uses AI

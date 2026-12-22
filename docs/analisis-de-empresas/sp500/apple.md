@@ -31,6 +31,10 @@ video_chapters:
 - name: Medir la tarea completa
   start: 76
   end: 95
+video_takeaways:
+  - "Una app puede resolver una tarea en el dispositivo o pedir capacidad a un servidor."
+  - "La longitud del texto influye en la elección."
+  - "Comparar ambas rutas exige medir el tiempo y las correcciones hasta completar la tarea."
 ---
 
 

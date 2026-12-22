@@ -32,15 +32,24 @@
  }
 
  @scope (.nvidia-resultado) {
- .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); min-width:0; }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- .unit { margin:.6em 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2em 0 .4em; border-radius:4px; overflow:hidden; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem 1.5rem; }
+ .ledger > div { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.18rem .6rem; border-top:1px solid var(--muted); padding:.58rem 0; }
+ .ledger b { font-size:.86rem; line-height:1.26; font-weight:650; }
+ .ledger strong { color:var(--navy); font-size:clamp(19px,2.1vw,27px); line-height:1.2; margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+ .ledger small { grid-column:1 / -1; font-size:.78rem; line-height:1.38; }
+ @media(max-width:840px) { .ledger { grid-template-columns:1fr; gap:0; } }
+ @media(max-width:540px) {
+  :scope { padding:.76rem; }
+  :scope h3 { margin:.1rem 0 .45rem; }
+  :scope p { font-size:.84rem; margin:.42rem 0 .62rem; }
+  .ledger > div { padding:.53rem 0; gap:.14rem .44rem; }
+  .ledger b { font-size:.81rem; }
+  .ledger strong { max-width:7rem; overflow-wrap:break-word; }
+  .ledger small { font-size:.76rem; }
+ }
  }
 </style>
 <h3>Más gasto puede reducir el coste unitario</h3>
 <p>Ejemplo hipotético con calidad y latencia iguales.</p>
-<div class="ledger"><div>Referencia<strong>$10</strong>100.000 USD / 10.000 tareas</div><div>Nueva instalación<strong>$8</strong>120.000 USD / 15.000 tareas</div><div>Cambio unitario<strong>−20 %</strong>El gasto total sube 20 %.</div><div>Umbral<strong>12.000</strong>Tareas para igualar 10 USD.</div></div>
+<div class="ledger"><div><b>Referencia</b><strong>$10</strong><div class="bar" style="grid-column:1/-1;height:.6rem" aria-hidden="true"><i style="--w:100%"></i></div><small>100.000 USD / 10.000 tareas</small></div><div><b>Nueva instalación</b><strong>$8</strong><div class="bar" style="grid-column:1/-1;height:.6rem" aria-hidden="true"><i style="--w:80%"></i></div><small>120.000 USD / 15.000 tareas</small></div><div><b>Cambio unitario</b><strong>−20 %</strong><small>El gasto total sube 20 %.</small></div><div><b>Umbral</b><strong>12.000</strong><small>Tareas para igualar 10 USD.</small></div></div>
 </div>

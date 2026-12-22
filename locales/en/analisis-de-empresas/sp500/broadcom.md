@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "OpenAI and Broadcom introduced Jalapeño for inference."
+  - "OpenAI reported a peak of about 1.9 times the GB200 baseline in its test."
+  - "Rack utilisation and cost require separate measurements."
 ---
 
 

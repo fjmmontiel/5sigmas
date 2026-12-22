@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Control charts help technicians decide which chamber to investigate."
+  - "Lam reported over 34 tasks across seven products for its collaborative robot."
+  - "Assessing savings requires counting downtime and technician time."
 ---
 
 # Lam Research · How it uses AI

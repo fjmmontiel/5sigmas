@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Applied uses assisted inspection in its Singapore factory."
+  - "In services, the company reported over 37,000 connected process chambers."
+  - "Downtime and cost per chamber help assess operating performance."
 ---
 
 # Applied Materials · A customer must decide whether to service a chamber

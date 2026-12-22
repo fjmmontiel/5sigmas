@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "TI and UT Dallas studied unusual patterns across more than 24,000 devices."
+  - "In a second study, feature selection reduced forecast error by 12% and 17% relative to the baseline at two factories."
+  - "The baseline used all measurements."
 ---
 
 

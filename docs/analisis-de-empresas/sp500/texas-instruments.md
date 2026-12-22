@@ -25,6 +25,10 @@ video_chapters:
 - name: Comprobar en lotes posteriores
   start: 36
   end: 54
+video_takeaways:
+  - "TI y UT Dallas estudiaron patrones atípicos en más de 24.000 dispositivos."
+  - "En otro estudio, seleccionar variables redujo el error relativo de previsión un 12 % y un 17 % en dos fábricas."
+  - "La referencia utilizaba todas las mediciones."
 ---
 
 

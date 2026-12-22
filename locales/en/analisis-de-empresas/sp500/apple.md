@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "An app can run a task on the device or request server capacity."
+  - "Text length affects that choice."
+  - "Compare the time and corrections needed to finish the same task on each route."
 ---
 
 

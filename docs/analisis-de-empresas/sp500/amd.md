@@ -25,6 +25,10 @@ video_chapters:
 - name: Presupuestos y unidades distintas
   start: 36
   end: 54
+video_takeaways:
+  - "El asistente de AMD IT consulta la disponibilidad en el ERP."
+  - "El equipo se propuso pasar de 20 a 30 minutos por consulta a menos de dos."
+  - "En ingeniería, AMD IT comunicó un 20 % más de memoria utilizable con MEXT."
 ---
 
 

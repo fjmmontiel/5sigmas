@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "Alexa for Shopping brings together information to compare products."
+  - "On AWS, equipment utilisation affects the cost of running a task."
+  - "A completed purchase and a completed workload need different measures."
 ---
 
 # Amazon · Resolving a purchase and running a workload

@@ -25,6 +25,10 @@ video_chapters:
 - name: Dos resultados distintos
   start: 36
   end: 54
+video_takeaways:
+  - "La visión agrupa defectos de las obleas para su revisión."
+  - "Micron comunicó envíos en volumen de HBM4 de 36 GB."
+  - "La variante de 48 GB se anunció como muestra."
 ---
 
 # Micron · Inspeccionar obleas y entregar memoria para IA
