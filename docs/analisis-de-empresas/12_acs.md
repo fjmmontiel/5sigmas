@@ -87,7 +87,7 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 
 **3. Conexión y puesta en servicio.** El cliente necesita carga crítica disponible en el edificio. Entre una obra en marcha y la entrega al cliente están la alimentación eléctrica, las pruebas de la instalación y la aceptación. Son condiciones analíticas del recorrido, no hitos confirmados del proyecto. El expediente de Luisiana muestra qué evidencia puede aportar una empresa eléctrica o un regulador en un proyecto distinto. La autorización de generación allí no rellena el vacío de conexión en Texas. [A6] · [A8] · [A12]
 
-**4. Margen, caja y renta.** Una fase puede generar ingresos de construcción antes de que el cliente use la instalación. El cobro de obra depende de los hitos pactados y la renta depende del contrato del propietario. Un retraso puede prolongar el capital comprometido en el activo y aumentar costes de obra. Quién paga ese coste depende de cláusulas que no conocemos. Por eso habría que seguir por separado certificaciones y cobros de Turner, inversión y rentas de Coravel, y fechas de servicio aceptadas por el cliente. [A2] · [A6]
+**4. Margen, caja y renta.** Turner puede reconocer ingresos de obra antes de que el cliente encienda el primer servidor. El cobro sigue los hitos pactados y la renta, el contrato del propietario. Un retraso puede inmovilizar capital y encarecer la obra. Las cláusulas que repartirían ese coste se desconocen. Conviene distinguir las certificaciones y los cobros de Turner, la inversión y las rentas de Coravel y la fecha en que el cliente acepta cada fase. [A2] · [A6]
 
 {{ include_html("snippets/analisis-de-empresas/acs/hitos-capacidad.html", anim_shell="on") }}
 

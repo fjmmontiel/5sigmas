@@ -36,24 +36,41 @@
 [data-md-color-scheme="slate"] .acs-journey {
   --acs-ink:#edf1ff; --acs-canvas:#101827; --acs-card:#192437; --acs-accent:#aebdff; --acs-rule:#4e5e79;
 }
+
+[data-demo="acs-capacity"] h3 { margin:0 0 12px; font-size:clamp(23px,3vw,34px); line-height:1.13; text-wrap:balance; }
+[data-demo="acs-capacity"] p { margin:8px 0; font-size:16px; line-height:1.4; }
+[data-demo="acs-capacity"] details[data-proof] { font-size:15px; margin:14px 0 0; border:0; border-top:1px solid currentColor; padding:0; background:none; box-shadow:none; }
+[data-demo="acs-capacity"] details[data-proof] > summary { cursor:pointer; padding:13px 0 5px; background:none; display:list-item; list-style:revert; margin:0; color:inherit; font-size:15px; }
+[data-demo="acs-capacity"] details[data-proof] > summary::before, [data-demo="acs-capacity"] details[data-proof] > summary::after { display:none; }
+
+[data-demo="acs-capacity"] .acs-load { margin:12px 0; }
+[data-demo="acs-capacity"] .acs-load small { font-size:15px; }
+[data-demo="acs-capacity"] .acs-track { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:14px 0; }
+[data-demo="acs-capacity"] .acs-step-label { padding:9px 5px; gap:5px; min-height:44px; font-size:15px; }
+[data-demo="acs-capacity"] .acs-stage h4 { font-size:20px; margin:5px 0; }
+[data-demo="acs-capacity"] .acs-stage p { margin:0; }
+[data-demo="acs-capacity"] .acs-status { font-size:14px; }
+@media (min-width:800px) { [data-demo="acs-capacity"] .acs-track { grid-template-columns:repeat(4,minmax(0,1fr)); } }
 </style>
-<h3>From 140 MW under contract to usable capacity</h3>
-<p>Dallas–Fort Worth · Select a milestone to see who is involved and what the evidence supports.</p>
+<h3>How much of the contract is optional?</h3>
 <div class="acs-load">
   <div><b>≈140 MW</b>Contracted</div>
   <div><b>≈100 MW</b>Expansion rights</div>
-  <small>The hatched portion is optional. Neither figure tells us how much IT load is live today.</small>
+  <small>Dallas–Fort Worth · Hatching marks the option. The live load is still unknown.</small>
 </div>
 <fieldset class="acs-track"><legend>Choose a step</legend>
 <label><input type="radio" name="acs-capacity-locales-en" value="1" checked><span class="acs-step-label"><span class="acs-step-number">01</span>Agreement</span></label>
 <label><input type="radio" name="acs-capacity-locales-en" value="2"><span class="acs-step-label"><span class="acs-step-number">02</span>Build</span></label>
 <label><input type="radio" name="acs-capacity-locales-en" value="3"><span class="acs-step-label"><span class="acs-step-number">03</span>Power</span></label>
 <label><input type="radio" name="acs-capacity-locales-en" value="4"><span class="acs-step-label"><span class="acs-step-number">04</span>Service</span></label>
-<div class="acs-stage" data-step="1"><p class="acs-status">Reported · Coravel</p><h4>≈140 MW initially</h4><p>The agreement covers three facilities. Rights to another 100 MW belong to an optional expansion.</p></div>
+<div class="acs-stage" data-step="1"><p class="acs-status">Reported · Coravel</p><h4>Three facilities</h4><p>The initial agreement covers about 140 MW. The customer decides whether to expand.</p></div>
 <div class="acs-stage" data-step="2"><p class="acs-status">Planned · Turner</p><h4>Phased delivery</h4><p>Turner will deliver construction. The release gives no cost or payment breakdown by phase.</p></div>
 <div class="acs-stage" data-step="3"><p class="acs-status">Unconfirmed · Project</p><h4>Power and testing</h4><p>Counting usable critical load requires evidence of the power supply, testing and acceptance in Texas.</p></div>
 <div class="acs-stage" data-step="4"><p class="acs-status">Scheduled · Customer</p><h4>Dates through 2028</h4><p>The announced dates are a service schedule. Phase acceptance and first rent would confirm delivery.</p></div>
 </fieldset>
+<details data-proof>
+<summary>Louisiana and the Texas connection</summary>
 <p class="acs-note">Louisiana is a separate project. Its generation approval does not establish a Texas grid connection.</p>
 <p><a href="https://coravel.com/news/acs-group-global-infrastructure-partners-launch-coravel-secure-first-major-hyperscaler-customer-agreement">Coravel · 15 July 2026 announcement</a></p>
+</details>
 </div>

@@ -67,7 +67,7 @@ The table draws on September results and the Capital Markets Day presentation. E
 
 **3. Connection and commissioning.** The customer needs critical load available inside the facility. Between construction and handover lie power supply, commissioning tests and acceptance. These are analytical steps, with no confirmation of those project milestones in the release. Louisiana illustrates the evidence a utility or regulator can provide on a separate project. The generation approval there tells us nothing about the Texas connection. [A6] · [A8] · [A12]
 
-**4. Margin, cash and rent.** A phase can generate construction revenue before the customer uses the facility. Construction payments depend on agreed milestones and rent depends on the owner's agreement. A delay can tie up capital for longer and increase construction costs. Who absorbs that bill depends on undisclosed contract terms. Track Turner certifications and payments, Coravel investment and rent, and dates of service accepted by the customer as separate records. [A2] · [A6]
+**4. Margin, cash and rent.** Turner can recognise construction revenue before the customer switches on the first server. Payments follow agreed milestones and rent follows the owner’s contract. Delays can tie up capital and raise costs. The terms that allocate those costs remain undisclosed. Track Turner’s certifications and payments, Coravel’s investment and rent, and the date the customer accepts each phase separately. [A2] · [A6]
 
 {{ include_html("snippets/analisis-de-empresas/acs/hitos-capacidad.html", anim_shell="on") }}
 

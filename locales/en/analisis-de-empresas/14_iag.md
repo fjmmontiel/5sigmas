@@ -30,7 +30,7 @@ Stand planning starts hours before arrival. Heathrow’s manual separates two le
 
 Consider the same arrival at two points in time. Early in the day, the passenger in row 12 is due to leave from a building near the planned stand. During descent, her onward flight changes gates. The booking is still accurate, yet the walk that justified the allocation has changed. A useful recommendation would show which version of the plan it used and which alternative remained available when the team saw it.
 
-Nor does a passenger walk in a straight line. Depending on the itinerary, a transfer may involve changing terminals and clearing security. A bag travels through a separate system. Time saved reaching the gate and the likelihood that the bag makes the same flight deserve separate measurements. [Heathrow flight connections guide][I14]
+A connecting passenger may have to change terminals and clear security. Their bag takes a different route. Two outcomes matter here. Does the passenger reach the gate in time? Does the bag make the same flight? In the example, switch the first aircraft’s stand and watch what happens to the second. [Heathrow flight connections guide][I14]
 
 {{ include_html("snippets/analisis-de-empresas/iag/stand-choice.html", anim_shell="on") }}
 

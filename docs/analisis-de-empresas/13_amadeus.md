@@ -87,7 +87,7 @@ El caso de McKinsey identifica a Sabre como vía de contenido de agencia y a Ame
 
 {{ include_html("snippets/analisis-de-empresas/amadeus/avisos.html", anim_shell="on") }}
 
-La nota de adquisición acredita una decisión estratégica. El informe de 9M26 recoge 58,8 M€ de flujos de M&A principalmente relacionados con SkyLink. Es una cifra agregada de flujos de adquisiciones, con alcance distinto del precio individual de la operación. Las cuentas no publican ingresos o margen de SkyLink suficientes para calcular su retorno. [A5] [A4]
+¿Cuánto pagó Amadeus por SkyLink? Los 58,8 M€ de flujos de adquisiciones de los nueve primeros meses de 2026 se atribuyen principalmente a SkyLink. Ese total no permite aislar el precio de compra. Las cuentas tampoco desglosan los ingresos y el margen necesarios para calcular el retorno. Sí podemos seguir el recorrido de una reserva. [A5] [A4]
 
 {{ include_html("snippets/analisis-de-empresas/amadeus/reserva-chat.html", anim_shell="on") }}
 

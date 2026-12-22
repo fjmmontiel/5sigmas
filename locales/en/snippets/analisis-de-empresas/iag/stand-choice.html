@@ -16,7 +16,7 @@
  .map { width:100%; display:block; background:color-mix(in srgb,var(--ink) 4%,transparent); border:1px solid var(--line); border-radius:8px; }
  svg text { fill:var(--ink); font-family:inherit; font-size:15px; font-weight:600; }
  .structure { fill:color-mix(in srgb,var(--blue) 12%,var(--bg)); stroke:var(--blue); stroke-width:1.5; }
- .route { fill:none; stroke:var(--teal); stroke-width:4; stroke-linecap:round; stroke-dasharray:8 7; animation:iagStandFlow 1.4s linear infinite; }
+ .route { fill:none; stroke:var(--teal); stroke-width:4; stroke-linecap:round; stroke-dasharray:8 7; animation:iagStandFlow 1.4s linear 3; }
  .remote .route { stroke:var(--warn); }
  @keyframes iagStandFlow { to { stroke-dashoffset:-30; } }
  .metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:14px 0; }
@@ -36,9 +36,24 @@
  @media(prefers-reduced-motion:reduce) { .route { animation:none; } }
 }
 [data-md-color-scheme="slate"] .iag-stand { --ink:#e2e8f0; --bg:#0b1220; --line:#526176; --blue:#97a8ff; --teal:#61c5b9; --warn:#ffd18b; }
+
+[data-demo="iag-stand"] h3 { margin:0 0 12px; font-size:clamp(23px,3vw,34px); line-height:1.13; text-wrap:balance; }
+[data-demo="iag-stand"] p { margin:8px 0; font-size:16px; line-height:1.4; }
+[data-demo="iag-stand"] details[data-proof] { font-size:15px; margin:14px 0 0; border:0; border-top:1px solid currentColor; padding:0; background:none; box-shadow:none; }
+[data-demo="iag-stand"] details[data-proof] > summary { cursor:pointer; padding:13px 0 5px; background:none; display:list-item; list-style:revert; margin:0; color:inherit; font-size:15px; }
+[data-demo="iag-stand"] details[data-proof] > summary::before, [data-demo="iag-stand"] details[data-proof] > summary::after { display:none; }
+
+[data-demo="iag-stand"] .choices { margin:12px 0; }
+[data-demo="iag-stand"] .choices label { padding:10px 8px; font-size:15px; min-height:44px; }
+[data-demo="iag-stand"] .map { max-width:620px; margin:auto; }
+[data-demo="iag-stand"] .metrics { grid-template-columns:repeat(2,minmax(0,1fr)); margin:12px 0 6px; }
+[data-demo="iag-stand"] .metric strong { font-size:clamp(18px,3vw,24px); }
+[data-demo="iag-stand"] .sub { font-size:15px; }
+[data-demo="iag-stand"] .timeline p { font-size:15px; }
+@media(max-width:359px) { [data-demo="iag-stand"] .choices label { font-size:14px; padding:10px 5px; } }
 </style>
-<h3>A nearby stand protects the connection and can delay another aircraft</h3>
-<p class="sub">IAG · Hypothetical hub stand assignment. Local times.</p>
+<h3>Who waits when the stand changes?</h3>
+<p class="sub">Illustrative scenario · Local time</p>
 <div class="choices" role="group" aria-label="Select the stand for the first aircraft">
 <input type="radio" name="iag-stand-choice" id="iag-near" checked><label for="iag-near">Nearby stand</label>
 <input type="radio" name="iag-stand-choice" id="iag-remote"><label for="iag-remote">Remote stand</label>
@@ -59,7 +74,7 @@
     <text x="238" y="139">On foot</text>
   </svg>
   <div class="metrics">
-   <div class="metric"><span>Connection</span><strong>10:14 · on time</strong><span>Gate closes at 10:20.</span></div>
+   <div class="metric"><span>Connection</span><strong>10:14 · on time</strong><span>Gate closes · 10:20</span></div>
    <div class="metric"><span>Second aircraft</span><strong>Waits 14 min</strong><span>Arrives at 10:08</span></div>
   </div>
   <div class="timeline"><p><b>Nearby stand occupancy</b></p>
@@ -85,7 +100,7 @@
     <text x="238" y="139">By bus</text>
   </svg>
   <div class="metrics">
-   <div class="metric"><span>Connection</span><strong>10:23 · gate closed</strong><span>Gate closes at 10:20.</span></div>
+   <div class="metric"><span>Connection</span><strong>10:23 · gate closed</strong><span>Gate closes · 10:20</span></div>
    <div class="metric"><span>Second aircraft</span><strong>Uses stand at 10:08</strong><span>No wait</span></div>
   </div>
   <div class="timeline"><p><b>Nearby stand · second aircraft</b></p>
@@ -94,5 +109,8 @@
   <p class="sub">The first aircraft occupies a remote stand from 10:03 to 10:25. The second uses the nearby stand from 10:08.</p></div>
   </section>
 </div>
+<details data-proof>
+<summary>How the times are calculated</summary>
 <p class="note">Illustrative assumptions, without IAG operational data. Arrival at 10:00. The passenger reaches the terminal at 10:02 from the nearby stand or 10:11 from the remote stand. The walk to the gate takes another 12 min. The second aircraft waits if no other compatible stand is available.</p>
+</details>
 </div>

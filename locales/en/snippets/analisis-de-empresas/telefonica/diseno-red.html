@@ -1,47 +1,27 @@
 <div class="tef-fractal" data-demo="tef-fractal" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.tef-fractal {
-  --ink: #17233a;
-  --canvas: #f7f9fc;
-  --blue: #324ab2;
-  --accent: #00796b;
-  --fill: #e6ecf8;
-  --line: color-mix(in srgb, var(--ink) 24%, transparent);
-  background: var(--canvas);
-  color: var(--ink);
-  border-top: 4px solid var(--blue);
-  padding: clamp(16px, 3vw, 36px);
-}
-[data-md-color-scheme="slate"] .tef-fractal {
-  --ink: #e8eef8;
-  --canvas: #0c1525;
-  --blue: #89b1ff;
-  --accent: #68ded0;
-  --fill: #17253f;
-}
-.tef-fractal h3 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 780; }
-.tef-fractal p { margin: 7px 0; font-size: 15px; line-height: 1.4; }
-.tef-fractal .design { background: var(--fill); border-inline-start: 4px solid var(--blue); margin: 18px 0 10px; padding: 14px; }
-.tef-fractal .timing { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin: 10px 0; }
-.tef-fractal .timing > div { border-top: 1px solid var(--line); padding: 6px 0; }
-.tef-fractal .timing strong { display: block; color: var(--blue); font-size: clamp(23px, 4vw, 34px); line-height: 1.1; }
-.tef-fractal .pending { padding: 10px 14px; border: 2px dashed var(--line); }
-.tef-fractal .pending strong { color: var(--accent); }
-.tef-fractal .source { margin-top: 14px; font-size: 14px; }
+[data-demo="tef-fractal"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="tef-fractal"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="tef-fractal"] * { box-sizing:border-box; }
+[data-demo="tef-fractal"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="tef-fractal"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="tef-fractal"] p { margin:10px 0; }
+[data-demo="tef-fractal"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="tef-fractal"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="tef-fractal"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="tef-fractal"] details[data-proof] > summary::before, [data-demo="tef-fractal"] details[data-proof] > summary::after { display:none; }
+[data-demo="tef-fractal"] details[data-proof] a { color:var(--focus); text-decoration:underline; }[data-demo="tef-fractal"] .bar { background:var(--axis); height:16px; margin:4px 0 15px; }
+[data-demo="tef-fractal"] .bar i { display:block; height:100%; background:var(--focus); transform-origin:left; }
+[data-demo="tef-fractal"] .bar + .values + .bar i { background:var(--alt); }
+[data-demo="tef-fractal"] .values { display:flex; justify-content:space-between; gap:8px; font-variant-numeric:tabular-nums; }
 </style>
-<h3>Faster design. Activation needs its own measure.</h3>
-<p>Fractal builds a network design for Vivo from constraints, inventory and demand.</p>
-<div class="design">
-  <strong>Technical project creation, as reported by Telefónica</strong>
-  <div class="timing">
-    <div>Before<strong>60 days</strong></div>
-    <div>With Fractal<strong>1 week</strong></div>
-  </div>
-  <p>The account does not state how many projects it measured or how it compared them.</p>
-</div>
-<div class="pending">
-  <strong>Until the site carries traffic</strong>
-  <p>Engineering validation, construction or reuse and activation require their own timing.</p>
-</div>
-<p class="source"><a href="https://www.telefonica.com/es/sala-comunicacion/blog/automatizacion-inteligencia-artificial-creacion-capacidad-red-proyecto-fractal-vivo/">Telefónica · Fractal</a> · <a href="https://www.telefonica.com/es/wp-content/uploads/sites/4/2025/03/Automating-Network-Capacity-Creation-with-AI-Vivos-Fractal-Project6.jpg">KPI table</a></p>
+<div class="kicker">Vivo · Brazil</div>
+<h3>How long does network design take?</h3>
+<div class="values"><span>Before</span><b>60 days</b></div><div class="bar" aria-hidden="true"><i style="width:100.000%"></i></div><div class="values"><span>With Fractal</span><b>7 days</b></div><div class="bar" aria-hidden="true"><i style="width:11.667%"></i></div>
+<p class="note">Telefónica measures the design phase. The customer also waits for validation, construction or reuse of infrastructure, and activation.</p>
+<details data-proof>
+<summary>What Telefónica compares</summary>
+<p>Fractal uses demand, inventory and constraints to design the network. The table compares 60 days with one week. The publication gives neither the sample size nor the comparison method.</p>
+<p><a href="https://www.telefonica.com/es/sala-comunicacion/blog/automatizacion-inteligencia-artificial-creacion-capacidad-red-proyecto-fractal-vivo/">Telefónica · Fractal</a> · <a href="https://www.telefonica.com/es/wp-content/uploads/sites/4/2025/03/Automating-Network-Capacity-Creation-with-AI-Vivos-Fractal-Project6.jpg">KPI table</a></p>
+</details>
 </div>
