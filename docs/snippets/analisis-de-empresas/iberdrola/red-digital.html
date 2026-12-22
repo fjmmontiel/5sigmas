@@ -1,76 +1,36 @@
 <div class="ibe-star" data-demo="iberdrola-star" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.ibe-star, .ibe-star * { box-sizing: border-box; }
-.ibe-star {
-  --ink: #0f172a;
-  --canvas: #f7f9fc;
-  --accent: #324AB2;
-  --rule: color-mix(in srgb, var(--ink) 24%, transparent);
-  padding: clamp(16px, 3vw, 36px);
-  color: var(--ink);
-  background: var(--canvas);
-  border-top: 4px solid var(--accent);
-}
-[data-md-color-scheme="slate"] .ibe-star {
-  --ink: #e2e8f0;
-  --canvas: #0b1220;
-  --accent: #7cc7ff;
-}
-.ibe-star h3 { margin: 0 0 18px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
-.ibe-star h4 { margin: 0 0 8px; font-size: 19px; line-height: 1.25; }
-.ibe-star p { margin: 0; font-size: 15px; line-height: 1.45; }
-.ibe-star .stages {
-  display: grid;
-  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
-  align-items: start;
-  gap: clamp(18px, 3vw, 34px);
-}
-.ibe-star .stage { min-width: 0; border-top: 1px solid var(--rule); padding-top: 12px; }
-.ibe-star .stage-ai { border-top-style: dashed; }
-.ibe-star .year {
-  font-size: clamp(28px, 4vw, 46px);
-  font-weight: 800;
-  line-height: 1;
-  color: var(--accent);
-  margin: 0 0 8px;
-  font-variant-numeric: tabular-nums;
-}
-.ibe-star dl { margin: 12px 0; }
-.ibe-star .measure {
-  display: grid;
-  grid-template-columns: minmax(112px, 0.8fr) minmax(0, 1.2fr);
-  align-items: baseline;
-  padding: 8px 0;
-  gap: 12px;
-  border-bottom: 1px solid var(--rule);
-}
-.ibe-star dt { font-weight: 800; font-size: clamp(18px, 2.4vw, 24px); line-height: 1.25; }
-.ibe-star dd { margin: 0; font-size: 15px; line-height: 1.25; }
-.ibe-star .reading { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--rule); }
-.ibe-star .sources { margin-top: 12px; font-size: 14px; }
-.ibe-star a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
-@media (max-width: 720px) {
-  .ibe-star .stages { grid-template-columns: minmax(0, 1fr); }
-}
+[data-demo="iberdrola-star"] { box-sizing:border-box; container-type:inline-size; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="iberdrola-star"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="iberdrola-star"] * { box-sizing:border-box; }
+[data-demo="iberdrola-star"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="iberdrola-star"] h3 { font-size:clamp(23px,5cqi,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; }
+[data-demo="iberdrola-star"] p { margin:10px 0; }
+[data-demo="iberdrola-star"] .diagram { display:block; margin:auto; width:100%; overflow:visible; color:var(--focus); }
+[data-demo="iberdrola-star"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; }
+[data-demo="iberdrola-star"] .pair b { display:block; font-size:clamp(18px,4cqi,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="iberdrola-star"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="iberdrola-star"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="iberdrola-star"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="iberdrola-star"] details[data-proof] > summary::before, [data-demo="iberdrola-star"] details[data-proof] > summary::after { display:none; }
+[data-demo="iberdrola-star"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
+
+[data-demo="iberdrola-star"] .wires { max-width:540px; margin:auto; }
+[data-demo="iberdrola-star"] .pair b { font-size:clamp(20px,5cqi,30px); color:var(--focus); }
+[data-demo="iberdrola-star"] .pair div:last-child b { color:var(--alt); }
 </style>
-  <h3>Dos hitos de la digitalización de Iberdrola</h3>
-  <div class="stages">
-    <section class="stage">
-      <p class="year">2018</p>
-      <h4>STAR en España</h4>
-      <dl>
-        <div class="measure"><dt>10,7 M</dt><dd>contadores digitales instalados</dd></div>
-        <div class="measure"><dt>≈90.000</dt><dd>centros de transformación adaptados</dd></div>
-        <div class="measure"><dt>2.000 M€</dt><dd>invertidos según Iberdrola</dd></div>
-      </dl>
-      <p>La empresa incorporó telegestión, supervisión y automatización a los centros adaptados.</p>
-    </section>
-    <section class="stage stage-ai">
-      <p class="year">2022</p>
-      <h4>Centro de Excelencia de IA</h4>
-      <p>Iberdrola sitúa el inicio de su actividad en septiembre de 2022, dentro del proyecto IA4TES. El centro describe estudios y pruebas de concepto.</p>
-    </section>
-  </div>
-  <p class="reading"><strong>Interpretación propia.</strong> La red digital amplió los datos disponibles para operar. Queda por demostrar qué resultados de IA se deben a esa inversión.</p>
-  <p class="sources"><a href="https://www.iberdrola.com/press-room/news/detail/iberdrola-completes-digitisation-distribution-networks-intelligent-electricity">Iberdrola · cierre de STAR (27/12/2018)</a> · <a href="https://www.iberdrola.com/about-us/our-innovation-model/our-innovation-centres/centre-excellence-ai">Iberdrola · Centro de Excelencia de IA</a></p>
+<div class="kicker">España · proyecto STAR · 2018</div>
+<h3>Qué conectó Iberdrola con 2.000 M€</h3>
+<div class="wires"><svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 117" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.8">
+<path d="M75 26H126Q138 26 138 38V79Q138 91 150 91H205M75 58H224M75 90H115Q126 90 126 78V38Q126 26 138 26H205" stroke-dasharray="4 5"/>
+<g fill="var(--md-default-bg-color)"><rect x="40" y="12" width="36" height="28" rx="6"/><rect x="55" y="44" width="36" height="28" rx="6"/><rect x="40" y="76" width="36" height="28" rx="6"/></g>
+<path d="M49 29a9 9 0 0 1 18 0M58 29l5-6M64 61a9 9 0 0 1 18 0M73 61l5-6M49 93a9 9 0 0 1 18 0M58 93l5-6"/>
+<g stroke="var(--alt)"><path d="M199 101H295M205 101V51H283V101M199 51L221 28H267L289 51ZM217 101V63H230V101M248 70H271M248 76H271M248 82H271M231 28V16H237V28M251 28V16H257V28M226 16H242M246 16H262"/></g>
+<g fill="currentColor"><circle cx="126" cy="58" r="3"/><circle cx="169" cy="26" r="3"/><circle cx="173" cy="91" r="3"/></g></g></svg><div class="pair"><div><b>10,7 millones</b>de contadores digitales</div><div><b>≈90.000</b>centros de transformación adaptados</div></div></div>
+<p class="note"><b>2022 · IA4TES.</b> El centro de IA empieza a probar ideas. Los datos de la red permiten investigar, pero el despliegue de STAR por sí solo no mide el efecto de la IA.</p>
+<details data-proof>
+<summary>Qué comunicó Iberdrola en cada fecha</summary>
+<p>En diciembre de 2018 Iberdrola anunció el cierre de STAR con telegestión, supervisión y automatización en los centros adaptados. La inversión corresponde a esa digitalización.</p><p>El Centro de Excelencia de IA sitúa el inicio de su actividad en septiembre de 2022 dentro de IA4TES. Describe estudios y pruebas de concepto. El esquema ilustra la conexión, sin representar la topología ni la proporción real de equipos.</p>
+<p><a href="https://www.iberdrola.com/press-room/news/detail/iberdrola-completes-digitisation-distribution-networks-intelligent-electricity">Iberdrola · cierre de STAR (27/12/2018)</a> · <a href="https://www.iberdrola.com/about-us/our-innovation-model/our-innovation-centres/centre-excellence-ai">Iberdrola · Centro de Excelencia de IA</a></p>
+</details>
 </div>

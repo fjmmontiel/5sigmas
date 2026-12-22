@@ -63,7 +63,7 @@ El 80 % comunicado en 2022 se refería a infraestructura IT en la nube. La previ
 
 Gravity puede facilitar que una modificación se pruebe antes de sustituir un sistema y que capacidades comunes se reutilicen. El valor económico depende del coste de mantener la operación paralela, adaptar interfaces y atender las diferencias locales. Una migración completada puede habilitar nuevos servicios sin demostrar que un modelo concreto mejore las decisiones de crédito o fraude.
 
-{{ include_html("snippets/analisis-de-empresas/santander/gravity.html") }}
+{{ include_html("snippets/analisis-de-empresas/santander/gravity.html", anim_shell="on") }}
 
 ## Qué cambia al desplegar Data & AI
 
@@ -101,7 +101,7 @@ El objetivo superior a 1.000 M€ se expresa como ritmo anual frente a la base d
 
 La presentación institucional muestra una ratio de eficiencia del 45,3 % en 2025 y del 42,6 % en los nueve primeros meses de 2026. La dirección atribuye −1,8 puntos porcentuales a ONE Transformation, −0,2 a IA, −0,4 a tecnología global, −0,6 a negocios en red y +0,2 a adquisiciones anunciadas. Las barras redondeadas suman −2,8 puntos y los extremos difieren en −2,7. La lámina conserva ambos valores. El objetivo de 2028 ronda el 36 %. [S3]
 
-{{ include_html("snippets/analisis-de-empresas/santander/eficiencia.html") }}
+{{ include_html("snippets/analisis-de-empresas/santander/eficiencia.html", anim_shell="on") }}
 
 La ratio compara costes ordinarios con ingresos ordinarios. Una reducción puede proceder de costes menores, ingresos mayores o ambos. En 9M26 los ingresos ordinarios sumaron 46.807 M€, frente a 43.243 M€ en 9M25. El margen de intereses pasó de 31.599 a 34.614 M€; las comisiones netas de 9.462 a 10.349 M€; otros ingresos de 2.182 a 1.844 M€. Los costes ordinarios de 9M26 fueron 19.925 M€. Estas cifras describen el grupo y no la actividad de IA. [S4]
 

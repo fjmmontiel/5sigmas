@@ -45,7 +45,7 @@ La diferencia se ve al imaginar dos redes con idéntico modelo analítico. Una d
   <figcaption>Subestación de Algirós, Valencia, según la ficha de Wikimedia Commons. La fotografía ilustra la infraestructura de red. No hay constancia del uso de IA en esta instalación.<br><small><a href="https://commons.wikimedia.org/wiki/File:Subestaci%C3%B3n_el%C3%A9ctrica_de_Benimaclet_03.jpg">Dorieo · Wikimedia Commons</a> · 2016-04-09 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Redimensionada y recomprimida</small></figcaption>
 </figure>
 
-{{ include_html("snippets/analisis-de-empresas/iberdrola/red-digital.html") }}
+{{ include_html("snippets/analisis-de-empresas/iberdrola/red-digital.html", anim_shell="on") }}
 
 ## Una segunda historia bajo el mismo nombre
 
@@ -67,7 +67,7 @@ Si se representa el tiempo anterior mediante un índice de 100, una reducción d
 
 Las cuentas del grupo resumen el avance brasileño junto a una referencia a los costes operativos. Su redacción puede leerse de forma amplia. El informe de la filial precisa que el 75 % corresponde al tiempo de respuesta y menciona una reducción de costes sin cuantificarla. Para una evaluación económica, el alcance más específico es el punto de partida. Harían falta costes comparables, su periodo y el volumen inspeccionado para estimar la magnitud financiera. [Cuentas del grupo, p. 377][cuentases] · [Informe de Neoenergia, p. 98][neo]
 
-{{ include_html("snippets/analisis-de-empresas/iberdrola/inspecciones-brasil.html") }}
+{{ include_html("snippets/analisis-de-empresas/iberdrola/inspecciones-brasil.html", anim_shell="on") }}
 
 ## Qué tendría que pasar para ahorrar dinero
 

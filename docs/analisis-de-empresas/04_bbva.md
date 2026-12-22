@@ -92,7 +92,7 @@ La publicación no identifica muestras, periodos comparables, escalado a gestore
 
 **Hecho documentado.** Un artículo de investigadores de BBVA presentado el 15 de noviembre estudia cómo convertir secuencias de pantallas de la app en representaciones reutilizables para estimar la propensión a contratar un producto. La empresa describe el modelo fundacional con múltiples fuentes como un proyecto en desarrollo. [S31](https://thebal.ai/mfmb2026/papers/mfmb2026-1265.pdf?v=20261104#page=4), [S32](https://www.bbva.com/en/innovation/bbva-uses-ai-to-better-understand-its-customers-and-takes-a-step-towards-developing-a-foundation-model/)
 
-{{ include_html("snippets/analisis-de-empresas/bbva/navegacion-auc.html") }}
+{{ include_html("snippets/analisis-de-empresas/bbva/navegacion-auc.html", anim_shell="on") }}
 
 **Interpretación propia.** Homogeneizar la infraestructura puede acelerar la distribución, mientras que acordar qué significa un dato, quién puede reutilizarlo y con qué calidad sigue siendo trabajo de cada proceso y mercado. La propiedad por áreas puede ayudar a resolver ese problema. Las fuentes describen el enfoque y no miden todavía la interoperabilidad de los datos. [S05](https://www.bbva.com/en/innovation/bbva-completes-its-global-move-to-the-cloud-with-a-single-data-and-artificial-intelligence-platform/), [S10](https://www.bbva.com/en/innovation/bbva-develops-a-new-technology-architecture-with-aws-to-accelerate-its-ai-solutions/)
 
@@ -130,13 +130,13 @@ En reclamaciones, el 30 % de abril se refiere al tiempo de resolución en Méxic
 
 **Dos puntos de decisión distintos.** Blue recibe una petición del cliente y puede responder o apoyar una operación dentro de las capacidades habilitadas. La renovación multimodal tiene un despliegue anunciado para 2027. AI Banker reúne información de la empresa y su sector para preparar el trabajo del gestor. El gestor conserva el juicio sobre el asesoramiento. La filtración de más de la mitad de las conversaciones dirigidas a gestores mediante la app en España corresponde a otro tramo del servicio. El 90 % de resolución comunicado para agentes de voz pertenece a pilotos en Perú y México. Cada porcentaje necesita su propio denominador antes de convertirlo en una medida de calidad o compararlo con AI Banker. [S11](https://www.bbva.com/en/innovation/bbva-creates-a-model-to-scale-ai-across-the-group-and-drive-its-customer-centric-transformation/), [S21](https://www.bbva.com/es/empresas/bbva-impulsa-con-ai-banker-una-nueva-experiencia-de-asesoramiento-para-las-empresas/)
 
+{{ include_html("snippets/analisis-de-empresas/bbva/blue.html", anim_shell="on") }}
+
 ## Producto, clientes y competencia
 
 **Interpretación propia.** Blue puede ahorrar pasos cuando el cliente sabe qué operación quiere hacer. La exigencia sube si el sistema interpreta objetivos financieros, propone productos o ejecuta operaciones. Para juzgar ese salto harían falta resultados públicos sobre exactitud, inclusión, calidad de recomendación y capacidad de llegar a una persona. [S07](https://www.bbva.com/en/innovation/bbva-deploys-the-eight-its-strategy-to-transform-the-financial-experience-with-ai/), [S11](https://www.bbva.com/en/innovation/bbva-creates-a-model-to-scale-ai-across-the-group-and-drive-its-customer-centric-transformation/), [S26](https://www.bbva.com/es/innovacion/alvaro-martin-bbva-la-ia-supone-un-cambio-de-perspectiva-sobre-como-trabajamos-y-atendemos-a-los-clientes/)
 
 **Declaraciones de las empresas.** Santander describió en junio un modelo operativo Data & AI, creado en 2025, para implantar IA en todo el banco. En octubre CaixaBank anunció que ampliaba su acuerdo con Google Cloud hasta 2033 y que desplegaría Gemini Enterprise para crear y gobernar agentes. [S27](https://www.santander.com/en/stories/ai-at-santander-from-learning-to-practical-use), [S28](https://www.caixabank.com/en/headlines/news/caixabank-expands-strategic-collaboration-with-google-cloud-to-accelerate-ai-and-data-capabilities)
-
-{{ include_html("snippets/analisis-de-empresas/bbva/blue.html", anim_shell="on") }}
 
 **Interpretación propia.** Esos casos prueban que hay alternativas a la forma de organizar el despliegue de BBVA. Un contraste competitivo tendría que comparar el mismo proceso y fase, con costes por expediente, calidad, cobertura y retención del cliente bajo definiciones equivalentes. Las fuentes de los tres bancos no ofrecen esa comparación. [S11](https://www.bbva.com/en/innovation/bbva-creates-a-model-to-scale-ai-across-the-group-and-drive-its-customer-centric-transformation/), [S20](https://shareholdersandinvestors.bbva.com/wp-content/uploads/2026/07/2Q26-ENG-Earnings-Presentation_Analysts.pdf#page=15), [S27](https://www.santander.com/en/stories/ai-at-santander-from-learning-to-practical-use), [S28](https://www.caixabank.com/en/headlines/news/caixabank-expands-strategic-collaboration-with-google-cloud-to-accelerate-ai-and-data-capabilities)
 
