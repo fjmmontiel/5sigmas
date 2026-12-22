@@ -37,30 +37,27 @@ hide:
     </div>
   </div>
 
-  <article class="s5-start-card">
+  <article class="s5-start-card" aria-labelledby="first-lesson">
     <header class="s5-start-card__header">
-      <span>Empieza aquí</span>
-      <span>01 · Fundamentos de IA</span>
+      <div class="s5-start-card__series">Fundamentos de IA<span>01 / 04</span></div>
+      <h2 id="first-lesson">¿Qué es la IA?</h2>
+      <p>Una misma decisión puede venir de una regla escrita a mano o de un modelo que aprende con ejemplos.</p>
     </header>
-
-    <a class="s5-start-card__media" href="/series/#serie-fundamentos-ia-iag" aria-label="Empezar desde cero con Fundamentos de IA">
-      <img src="/series/fundamentos-ia-iag/01-que-es-ia.jpg" alt="Visual de la primera explicación sobre qué es la inteligencia artificial" />
-    </a>
-
-    <a class="s5-start-card__cta" href="/series/#serie-fundamentos-ia-iag">
-      <span>
-        <small>Si no sabes por dónde empezar</small>
-        <strong>Entiende qué es la IA desde cero</strong>
-      </span>
-      <span class="s5-start-card__cta-meta">4 capítulos →</span>
-    </a>
-
-    <div class="s5-start-card__detail">
-      <p>Distingue software, aprendizaje automático, deep learning e IA generativa antes de entrar en agentes, razonamiento o infraestructura.</p>
-      <a class="s5-start-card__chapter" href="/videos/series/fundamentos-ia-iag/01-que-es-ia/">
-        <span>Ver la primera explicación</span>
-        <small><span aria-hidden="true">▶</span> 1:26 →</small>
-      </a>
+    <div class="s5-start-card__media s5-video-embed" data-s5-inline-video>
+      <div class="s5-video-embed__frame">
+        <video controls playsinline preload="none" poster="/series/fundamentos-ia-iag/01-que-es-ia.jpg" aria-label="¿Qué es la IA?" data-s5-inline-video-player>
+          <source src="/series/fundamentos-ia-iag/01-que-es-ia.mp4" type="video/mp4">
+          <track kind="captions" src="/series/fundamentos-ia-iag/01-que-es-ia-visual-text.vtt" srclang="es" label="Español">
+        </video>
+        <button class="s5-video-embed__poster" type="button" data-s5-inline-video-start aria-label="Reproducir ¿Qué es la IA? · 2:12">
+          <img src="/series/fundamentos-ia-iag/01-que-es-ia.jpg" alt="" width="1920" height="1080">
+          <span class="s5-start-card__play">Reproducir · 2:12</span>
+        </button>
+      </div>
+      <div class="s5-start-card__cta">
+        <a href="/videos/series/fundamentos-ia-iag/01-que-es-ia/">Transcripción ↗</a>
+        <a href="/series/#serie-fundamentos-ia-iag">Ver los 4 capítulos →</a>
+      </div>
     </div>
   </article></section>
 

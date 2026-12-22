@@ -116,163 +116,131 @@
   line-height: 1.35;
 }
 
-/* A single guided starting object, inspired by interactive essays rather than card grids. */
+/* One lesson, with the series link kept outside the 16:9 player. */
 .s5-start-card {
+  --card-inset: clamp(.8rem, 2vw, 1.3rem);
   min-width: 0;
   border: 1px solid var(--s5-line);
+  border-radius: 1rem;
   background: var(--s5-bg);
+  box-shadow: 0 .45rem 1.6rem rgba(20, 35, 75, .06);
 }
 
 .s5-start-card__header {
+  padding: var(--card-inset);
+  padding-bottom: .85rem;
+}
+
+.s5-start-card__series {
   display: flex;
-  min-height: 2.55rem;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: .65rem .9rem;
-  border-bottom: 1px solid var(--s5-line);
-  color: var(--s5-muted);
-  font-size: .59rem;
-  font-weight: 800;
-  letter-spacing: .055em;
-  text-transform: uppercase;
-}
-
-.s5-start-card__header span:first-child {
-  color: var(--s5-brand-orange);
-}
-
-.s5-start-card__media {
-  position: relative;
-  display: block;
-  overflow: hidden;
-  color: inherit !important;
-  text-decoration: none !important;
-}
-
-.s5-start-card__media img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  background: #101928;
-  transition: transform 180ms ease;
-}
-
-.s5-start-card__media:hover img {
-  transform: scale(1.012);
-}
-
-/* Outcome-first CTA: what the learner will achieve, then medium and duration. */
-.s5-start-card__cta {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 1rem;
-  min-height: 4.4rem;
-  align-items: center;
-  margin: -4.4rem 1rem 0;
-  padding: .85rem 1rem;
-  border-left: 4px solid var(--s5-brand-orange);
-  background: var(--s5-brand-blue);
-  color: #fff !important;
-  text-decoration: none !important;
-  transition: transform 150ms ease, background 150ms ease;
-}
-
-.s5-start-card__cta:hover {
-  background: #2547c8;
-  transform: translateY(-2px);
-}
-
-[data-md-color-scheme="slate"] .s5-start-card__cta:hover {
-  background: #667fe9;
-}
-
-.s5-start-card__cta small,
-.s5-start-card__cta strong {
-  display: block;
-}
-
-.s5-start-card__cta small {
-  margin-bottom: .25rem;
-  color: rgba(255, 255, 255, .72);
-  font-size: .58rem;
-  font-weight: 800;
-  letter-spacing: .055em;
-  text-transform: uppercase;
-}
-
-.s5-start-card__cta strong {
-  color: #fff;
-  font-size: clamp(.9rem, 1.35vw, 1.08rem);
-  line-height: 1.1;
-}
-
-.s5-start-card__cta-meta {
-  display: inline-flex;
   gap: .45rem;
-  align-items: center;
-  white-space: nowrap;
-  font-size: .68rem;
-  font-weight: 800;
+  color: var(--s5-brand-blue);
+  font-size: .62rem;
+  font-weight: 750;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.s5-start-card__series::before {
+  content: "";
+  width: .38rem;
+  height: .38rem;
+  background: var(--s5-brand-orange);
+  border-radius: 50%;
+}
+
+.s5-start-card__series span {
+  margin-left: auto;
+  color: var(--s5-muted);
   font-variant-numeric: tabular-nums;
 }
 
-.s5-start-card__detail {
-  padding: 1.35rem 1rem 1rem;
+.md-typeset .s5-start-card__header h2 {
+  margin: .55rem 0 .3rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  font-size: clamp(1.45rem, 2.45vw, 2rem) !important;
+  font-weight: 750;
+  line-height: 1.1;
+  letter-spacing: -.045em;
 }
 
-.s5-start-card__detail > p {
-  max-width: 58ch !important;
+.md-typeset .s5-start-card__header p {
   margin: 0;
   color: var(--s5-muted);
-  font-size: .79rem;
-  line-height: 1.55;
+  font-size: .82rem;
+  line-height: 1.45;
+  text-wrap: pretty;
 }
 
-.s5-start-card__route {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-top: 1.15rem;
-  border-top: 1px solid var(--s5-line);
+.s5-start-card .s5-start-card__media {
+  margin: 0;
+  box-shadow: none;
 }
 
-.s5-start-card__route > * {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: .5rem;
-  min-width: 0;
-  padding: .8rem .7rem .15rem 0;
+.s5-start-card .s5-video-embed__frame {
+  border-inline: 0;
+  border-radius: 0;
+}
+
+.s5-start-card__play {
+  position: absolute;
+  bottom: 16%;
+  left: 4%;
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .38rem .76rem;
+  background: #2548c9;
+  color: white;
+  border-radius: 2rem;
+  font-size: clamp(.62rem, 1vw, .73rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 .15rem .5rem #14245d26;
+}
+
+.s5-start-card__play::before {
+  content: "";
+  border-block: .28rem solid transparent;
+  border-left: .43rem solid currentColor;
+}
+
+.s5-start-card button:hover .s5-start-card__play {
+  background: #163497;
+}
+
+.s5-start-card__cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 .45rem;
+  padding: .32rem var(--card-inset);
+}
+
+.md-typeset .s5-start-card__cta a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--s5-text) !important;
-  font-size: .64rem;
-  font-weight: 800;
-  line-height: 1.2;
+  font-size: clamp(.7rem, 1.1vw, .79rem);
+  font-weight: 650;
   text-decoration: none !important;
 }
 
-.s5-start-card__route > * + * {
-  padding-left: .7rem;
-  border-left: 1px solid var(--s5-line);
-}
-
-.s5-start-card__route b {
-  color: var(--s5-muted);
-  font-size: .56rem;
-  font-variant-numeric: tabular-nums;
-}
-
-.s5-start-card__route small {
-  grid-column: 2;
-  margin-top: .2rem;
-  color: var(--s5-muted);
-  font-size: .56rem;
-  font-weight: 500;
-}
-
-.s5-start-card__route a:hover {
+.md-typeset .s5-start-card__cta a:last-child {
   color: var(--s5-brand-blue) !important;
+}
+
+.md-typeset .s5-start-card__cta a:hover {
+  text-decoration: underline !important;
+}
+
+.s5-start-card :is(a, button):focus-visible {
+  outline: 3px solid var(--s5-brand-orange);
+  outline-offset: -3px;
 }
 
 .s5-entry-section {
@@ -297,13 +265,6 @@
 
 .s5-entry:nth-child(2):hover {
   box-shadow: inset 0 -3px 0 var(--s5-brand-orange);
-}
-
-.s5-start-card__cta:focus-visible,
-.s5-start-card__media:focus-visible,
-.s5-start-card__route a:focus-visible {
-  outline: 3px solid var(--s5-brand-orange);
-  outline-offset: 3px;
 }
 
 @media (max-width: 960px) {
@@ -376,73 +337,6 @@
     line-height: 1.25;
   }
 
-  .s5-start-card__header {
-    min-height: 2.15rem;
-    padding: .5rem .7rem;
-    font-size: .51rem;
-  }
-
-  .s5-start-card__media img {
-    aspect-ratio: 16 / 8.5;
-  }
-
-  .s5-start-card__cta {
-    grid-template-columns: minmax(0, 1fr) auto;
-    min-height: 4rem;
-    margin: -4rem .65rem 0;
-    padding: .72rem .75rem;
-  }
-
-  .s5-start-card__cta small {
-    font-size: .5rem;
-  }
-
-  .s5-start-card__cta strong {
-    font-size: .82rem;
-  }
-
-  .s5-start-card__cta-meta {
-    gap: .35rem;
-    font-size: .61rem;
-  }
-
-  .s5-start-card__detail {
-    padding: 1.1rem .75rem .75rem;
-  }
-
-  .s5-start-card__detail > p {
-    font-size: .72rem;
-  }
-
-  .s5-start-card__route {
-    margin-top: .85rem;
-  }
-
-  .s5-start-card__route > * {
-    display: block;
-    padding: .65rem .35rem .05rem 0;
-    font-size: .56rem;
-  }
-
-  .s5-start-card__route > * + * {
-    padding-left: .35rem;
-  }
-
-  .s5-start-card__route b,
-  .s5-start-card__route small {
-    display: block;
-  }
-
-  .s5-start-card__route b {
-    margin-bottom: .25rem;
-    font-size: .49rem;
-  }
-
-  .s5-start-card__route small {
-    margin-top: .25rem;
-    font-size: .49rem;
-  }
-
   .s5-entry-section {
     margin-top: .65rem;
   }
@@ -463,13 +357,6 @@
 
   .s5-learning-loop small {
     max-width: 12ch;
-  }
-
-  .s5-start-card__cta {
-    margin-right: .55rem;
-    margin-left: .55rem;
-    padding-right: .65rem;
-    padding-left: .65rem;
   }
 }
 
