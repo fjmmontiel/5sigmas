@@ -7,7 +7,7 @@ seo_title: "Acerinox · Inspección de superficie y calidad predictiva"
 video_date: 2026-12-21
 video: 30_acerinox-video.mp4
 video_poster: 30_acerinox-video.jpg
-video_title: "Acerinox · Ver un defecto antes de acabar la bobina"
+video_title: "Acerinox · Inspección de superficie y calidad predictiva"
 video_summary: "Cómo distinguir volumen de inspección de la calidad predictiva y el retrabajo en la planta."
 video_duration: PT1M12S
 video_captions: 30_acerinox-video-visual-text.vtt

@@ -13,6 +13,33 @@ def objects(v):
   for x in v.values():yield from objects(x)
  elif isinstance(v,list):
   for x in v:yield from objects(x)
+# These two already published videos can move only from the original English
+# title to the corrected one. The new title is immutable on subsequent PRs.
+TITLE_CORRECTIONS = {
+    'analisis-de-empresas/30_acerinox.md': (
+        'Acerinox · Spotting a defect before the coil is finished',
+        'Acerinox · Surface inspection and predictive quality',
+    ),
+    'analisis-de-empresas/34_colonial.md': (
+        'Colonial SFL: measuring ventilation savings',
+        'Colonial SFL · Measuring savings from fan motor upgrades',
+    ),
+}
+
+
+def verify_protected_media(old, new, allowed):
+    assert old.keys() <= new.keys(), ('removed_english_media', sorted(old.keys() - new.keys()))
+    for path, before in old.items():
+        if path.startswith(allowed) or before == new[path]:
+            continue
+        correction = TITLE_CORRECTIONS.get(path)
+        assert (
+            correction
+            and before.get('video_title') == correction[0]
+            and new[path] == {**before, 'video_title': correction[1]}
+        ), ('changed_english_media', path)
+
+
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--site-dir',default='site');ap.add_argument('--origin');ap.add_argument('--revision',default=os.environ.get('GITHUB_SHA',''));ap.add_argument('--base-ref');ap.add_argument('--output',default='/tmp/approved-video-batch-20260928-integration.json');a=ap.parse_args()
  m=json.loads((ROOT/'docs/approved-video-batch-20260928-release.json').read_text());assert len(m['objects'])==60 and len(m['collections'])==5;assert m['owner_approval']=='EXPLICIT_APPROVALS_2026-09-26_2026-09-27_AND_2026-09-28'
@@ -95,8 +122,7 @@ def main():
  if a.base_ref:
   rel='locales/en/media.yml';old=yaml.safe_load(subprocess.check_output(['git','show',a.base_ref+':'+rel],cwd=ROOT));new=yaml.safe_load((ROOT/rel).read_text())
   allowed=tuple('series/'+c['series']+'/' for c in m['collections'])+('series/fundamentos-ia-iag/','series/ia-pib-bienestar-energia/')
-  assert old.keys() <= new.keys(), ('removed_english_media', sorted(old.keys() - new.keys()))
-  assert all(old[k] == new[k] for k in old if not k.startswith(allowed))
+  verify_protected_media(old, new, allowed)
   added = new.keys() - old.keys()
   if added:
    series = Path('series/ai-accelerator-supply-chain')
