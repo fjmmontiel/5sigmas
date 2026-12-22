@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/transformer-residual-norm.html",
-  "source_blob_sha": "365d2e108df10bfa461f13931c32004bc91709b6",
+  "source_blob_sha": "3cdb81474a415c22333e714d17ffceab5c7b484d",
   "replacements": {
     ">RESIDUAL + NORMALIZACIÓN</div>": ">RESIDUAL + NORMALIZATION</div>",
     ">La posición de la normalización cambia la ruta por la que viaja la representación</div>": ">Normalization placement changes the path followed by the representation</div>",
@@ -28,7 +28,11 @@
     ">SÍ CAMBIA</span>": ">CHANGES</span>",
     ">dónde se normaliza la señal que atraviesa el bloque</strong>": ">where the signal passing through the block is normalized</strong>",
     ">El Transformer de 2017 usó post-norm. Xiong et al. analizaron por qué la colocación de LayerNorm afecta a la estabilidad de optimización y mostraron gradientes mejor comportados al inicio para pre-norm en su análisis y experimentos; eso no implica que una variante sea universalmente superior en cualquier arquitectura.</div>": ">The 2017 Transformer used post-norm. Xiong et al. analyzed why LayerNorm placement affects optimization stability and found better-behaved gradients at initialization for pre-norm in their analysis and experiments; that does not imply one variant is universally superior for every architecture.</div>",
-    ">Fuentes primarias: <a": ">Primary sources: <a"
+    ">Fuentes primarias: <a": ">Primary sources: <a",
+    ">RUTA RESIDUAL · conserva la entrada</span>": ">RESIDUAL PATH · preserves the input</span>",
+    ">RAMA DE LA SUBCAPA · calcula el cambio</span>": ">SUBLAYER BRANCH · computes the update</span>",
+    ">Primero se suma y después se normaliza.</div>": ">Add first, then normalize.</div>",
+    ">Comparar pre-norm y post-norm</summary>": ">Compare pre-norm and post-norm</summary>"
   },
   "forbidden_output_tokens": [
     "NORMALIZACIÓN",

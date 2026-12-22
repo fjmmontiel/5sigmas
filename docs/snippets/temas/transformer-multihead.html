@@ -2,8 +2,18 @@
   <div class="tmh-head">
     <div class="tmh-kicker">MULTI-HEAD ATTENTION</div>
     <div class="tmh-title">Varias proyecciones leen relaciones distintas antes de recombinarse</div>
-    <div class="tmh-sub">Cada cabeza recibe la misma secuencia, aprende sus propias proyecciones Q/K/V y produce una salida contextual. Después se concatenan todas las cabezas y una proyección W<sup>O</sup> las vuelve a mezclar.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="10" y="71" width="60" height="38" rx="7" class="wash "/><text class="" x="40" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">X</text><path d="M70 90 C121 90 88 30 139 30" class=" reveal"/><rect x="139" y="11" width="72" height="38" rx="7" class="wash "/><text class="" x="175" y="36" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">H1</text><path d="M211 30 C262 30 238 90 289 90" class="pass reveal"/><path d="M70 90 C121 90 88 90 139 90" class=" reveal"/><rect x="139" y="71" width="72" height="38" rx="7" class="wash "/><text class="" x="175" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">H2</text><path d="M211 90 C262 90 238 90 289 90" class="pass reveal"/><path d="M70 90 C121 90 88 150 139 150" class=" reveal"/><rect x="139" y="131" width="72" height="38" rx="7" class="wash "/><text class="" x="175" y="156" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">H3</text><path d="M211 150 C262 150 238 90 289 90" class="pass reveal"/><rect x="290" y="71" width="57" height="38" rx="7" class="wash pass"/><text class="pass" x="318" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">Y</text></svg>
+    <div class="steps">
+      <span>La cabeza 1 usa sus propias proyecciones.</span>
+      <span>Las demás pueden aprender relaciones distintas.</span>
+    </div>
+    <div class="lesson">RECOMBINAR → salida multi-head</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Ver matrices, dimensiones y proyección</summary>
+    <div class="tmh-sub">Cada cabeza recibe la misma secuencia, aprende sus propias proyecciones Q/K/V y produce una salida contextual. Después se concatenan todas las cabezas y una proyección W<sup>O</sup> las vuelve a mezclar.</div>
 
   <div class="tmh-flow" role="img" aria-label="Multi-head attention: una representación de entrada se proyecta en varias cabezas de atención, sus salidas se concatenan y se mezclan con W O">
     <div class="tmh-input">
@@ -73,6 +83,7 @@
 
   <div class="tmh-note">Los patrones de las matrices son ilustrativos. La arquitectura permite subespacios de atención distintos; no implica que una cabeza concreta tenga siempre una función interpretable y estable.</div>
   <div class="tmh-ref">Fuente primaria: <a href="https://arxiv.org/abs/1706.03762">Vaswani et al., <em>Attention Is All You Need</em> (2017), §3.2.2</a>.</div>
+  </details>
 </div>
 
 <style>

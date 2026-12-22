@@ -2,8 +2,19 @@
   <div class="acms-head">
     <div class="acms-kicker">TRES CAPAS · TRES RESPONSABILIDADES</div>
     <div class="acms-title">Contexto, memoria y estado responden a preguntas distintas</div>
-    <div class="acms-sub">El modelo recibe una vista de trabajo; la memoria conserva información recuperable; el runtime mantiene el estado autoritativo de la ejecución.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="16" y="35" width="92" height="91" rx="7" class="wash "/><path d="M32 55h59" class=""/><path d="M32 77h59" class=""/><path d="M32 99h59" class=""/><rect x="134" y="31" width="89" height="29" rx="7" class="wash "/><rect x="134" y="67" width="89" height="29" rx="7" class="wash "/><rect x="134" y="103" width="89" height="29" rx="7" class="wash "/><circle cx="295" cy="82" r="37" class="wash pass"/><path d="M286 82l7 7 13-16" class="pass"/><text class="" x="62" y="163" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">01</text><text class="" x="179" y="163" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">02</text><text class="" x="295" y="163" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">03</text></svg>
+    <div class="steps">
+      <span>Contexto · ¿Qué ve el modelo ahora?</span>
+      <span>Memoria · ¿Qué puede recuperar después?</span>
+      <span>Estado operativo · ¿Qué ocurrió de verdad?</span>
+    </div>
+    <div class="lesson">Que se acepte una solicitud todavía deja pendiente su ejecución.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Simular una operación en cuatro etapas</summary>
+    <div class="acms-sub">El modelo recibe una vista de trabajo; la memoria conserva información recuperable; el runtime mantiene el estado autoritativo de la ejecución.</div>
 
   <div class="acms-tabs" role="group" aria-label="Etapa de una operación asíncrona">
     <button type="button" data-stage="requested" aria-pressed="true"><span>1</span>Solicitado</button>
@@ -106,6 +117,7 @@
     <strong>No derives el estado operativo de lo que dice la conversación.</strong>
     <small>Contexto = vista · memoria = persistencia · estado = verdad de ejecución.</small>
   </div>
+  </details>
 </div>
 
 <style>

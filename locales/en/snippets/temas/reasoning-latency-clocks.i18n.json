@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/reasoning-latency-clocks.html",
-  "source_blob_sha": "17227dec8ecdc05f3e7e18e67cabcceee5d318ff",
+  "source_blob_sha": "58d5dc2c7e52c4d325465845ba395dbba0d4f982",
   "replacements": {
     ">LATENCIA INTERACTIVA · RELOJES SOLAPADOS</div>": ">INTERACTIVE LATENCY · OVERLAPPING CLOCKS</div>",
     ">No midas una sola latencia</div>": ">Do not measure a single latency</div>",
@@ -48,7 +48,12 @@
     ">Más acierto puede no compensar una ruta que tarda demasiado para la superficie de producto.</strong>": ">Higher accuracy may not compensate for a path that is too slow for the product surface.</strong>",
     ">CONTRATO</span>": ">CONTRACT</span>",
     ">Instrumenta marcas reales del runtime, la tool y el playback. No infieras experiencia de usuario a partir de “latencia del modelo” solamente.</strong>": ">Instrument real runtime, tool and playback events. Do not infer user experience from “model latency” alone.</strong>",
-    ">Fuentes oficiales:": ">Official sources:"
+    ">Fuentes oficiales:": ">Official sources:",
+    ">RELOJ CONVERSACIONAL · FIN DE TURNO → PRIMER AUDIO</span>": ">CONVERSATION CLOCK · TURN END → FIRST AUDIO</span>",
+    ">RELOJ OPERACIONAL · PRIMERA DECISIÓN → OPERACIÓN</span>": ">OPERATION CLOCK · FIRST DECISION → OPERATION</span>",
+    ">NO SUMAR A CIEGAS · Hay tiempos que se solapan.</span>": ">DO NOT ADD BLINDLY · Some intervals overlap.</span>",
+    ">BENCHMARK ≠ INTERACCIÓN</div>": ">BENCHMARK ≠ INTERACTION</div>",
+    ">Comparar esperas y solapamientos</summary>": ">Compare waiting times and overlaps</summary>"
   },
   "forbidden_output_tokens": [
     "LATENCIA INTERACTIVA",

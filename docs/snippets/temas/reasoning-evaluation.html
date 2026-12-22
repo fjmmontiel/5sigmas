@@ -2,8 +2,20 @@
   <div class="rev-head">
     <div class="rev-kicker">NO MIDAS SOLO LA RESPUESTA FINAL</div>
     <div class="rev-title">Seis señales observan partes distintas del mismo sistema</div>
-    <div class="rev-sub">Una evaluación útil conecta cada métrica con el punto del recorrido donde puede aparecer el fallo.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="23" y="16" width="80" height="60" rx="7" class="wash pass"/><text class="pass" x="63" y="52" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">01 ✓</text><rect x="140" y="16" width="80" height="60" rx="7" class="wash "/><text class="" x="180" y="52" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">02 ?</text><rect x="257" y="16" width="80" height="60" rx="7" class="wash "/><text class="" x="297" y="52" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">03 ?</text><rect x="23" y="102" width="80" height="60" rx="7" class="wash "/><text class="" x="63" y="138" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">04 ?</text><rect x="140" y="102" width="80" height="60" rx="7" class="wash "/><text class="" x="180" y="138" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">05 ?</text><rect x="257" y="102" width="80" height="60" rx="7" class="wash "/><text class="" x="297" y="138" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">06 ?</text></svg>
+    <div class="steps">
+      <span>Corrección y Robustez · ¿Acierta al cambiar el caso?</span>
+      <span>Eficiencia y Calibración · ¿Cuánto cuesta y con qué confianza responde?</span>
+      <span>Fidelidad · Usa la explicación como evidencia, no como lectura de la causalidad interna.</span>
+      <span>Acción · Comprueba el efecto real.</span>
+    </div>
+    <div class="lesson">La exactitud final no cubre robustez, coste ni efectos externos.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Comparar con un baseline simple</summary>
+    <div class="rev-sub">Una evaluación útil conecta cada métrica con el punto del recorrido donde puede aparecer el fallo.</div>
 
   <div class="rev-trace" role="img" aria-label="Recorrido de evaluación desde variantes de la tarea hasta respuesta, incertidumbre, herramientas y estado externo">
     <div class="rev-stage">
@@ -87,6 +99,7 @@
   </div>
 
   <div class="rev-sources">Fuentes primarias: <a href="https://arxiv.org/abs/2211.09110">Liang et al. · HELM (2022)</a> · <a href="https://arxiv.org/abs/2305.04388">Turpin et al. (2023)</a> · <a href="https://openai.github.io/openai-agents-python/running_agents/">OpenAI Agents SDK · Running agents</a></div>
+  </details>
 </div>
 
 <style>

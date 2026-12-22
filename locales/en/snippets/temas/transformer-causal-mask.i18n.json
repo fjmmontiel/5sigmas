@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/transformer-causal-mask.html",
-  "source_blob_sha": "90d0ed1a1695f447b3eace8c6682d62ded0ddbf0",
+  "source_blob_sha": "852352e0195046611acfdfcbfe840f041d233941",
   "replacements": {
     ">DECODER AUTOREGRESIVO</div>": ">AUTOREGRESSIVE DECODER</div>",
     ">La máscara causal separa paralelismo de acceso al futuro</div>": ">The causal mask separates parallel computation from access to the future</div>",
@@ -13,7 +13,11 @@
     ">GENERACIÓN</div>": ">GENERATION</div>",
     ">Secuencial en tokens nuevos</strong>": ">Sequential for new tokens</strong>",
     ">El token siguiente todavía no existe. La caché KV reutiliza keys y values del prefijo para no recomputarlos en cada paso.</p>": ">The next token does not exist yet. The KV cache reuses prefix keys and values instead of recomputing them at every step.</p>",
-    "<strong>Contrato:</strong> posición <code>t</code> puede usar <code>1…t</code>; nunca <code>t+1…n</code>.": "<strong>Contract:</strong> position <code>t</code> may use <code>1…t</code>; never <code>t+1…n</code>."
+    "<strong>Contrato:</strong> posición <code>t</code> puede usar <code>1…t</code>; nunca <code>t+1…n</code>.": "<strong>Contract:</strong> position <code>t</code> may use <code>1…t</code>; never <code>t+1…n</code>.",
+    ">La primera posición solo se ve a sí misma.</span>": ">The first position can only see itself.</span>",
+    ">La tercera ya puede leer tres posiciones.</span>": ">The third can read three positions.</span>",
+    ">La diagonal delimita el contexto permitido.</div>": ">The diagonal marks the boundary of the allowed context.</div>",
+    ">Ver qué puede leer cada posición</summary>": ">See what each position can read</summary>"
   },
   "forbidden_output_tokens": [
     "DECODER AUTOREGRESIVO",

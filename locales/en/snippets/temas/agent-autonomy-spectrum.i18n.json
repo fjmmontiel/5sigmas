@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/agent-autonomy-spectrum.html",
-  "source_blob_sha": "d95707302b29d0c52bfbd1b116779d040e2a03f0",
+  "source_blob_sha": "9e12333a12d1f0b291328bec8769d4c115d0b24f",
   "replacements": {
     ">CUATRO PATRONES · QUIÉN DECIDE · QUIÉN EJECUTA</div>": ">FOUR PATTERNS · WHO DECIDES · WHO EXECUTES</div>",
     ">La diferencia está en quién decide el siguiente paso y quién puede ejecutar</div>": ">The difference is who chooses the next step and who can execute it</div>",
@@ -47,7 +47,13 @@
     ">Fuentes primarias:": ">Primary sources:",
     ">Anthropic · Trustworthy agents in practice</a>": ">Anthropic · Trustworthy agents in practice</a>",
     ">OpenAI Agents SDK · orchestration</a>": ">OpenAI Agents SDK · orchestration</a>",
-    ">OpenAI Agents SDK · agent loop</a>": ">OpenAI Agents SDK · agent loop</a>"
+    ">OpenAI Agents SDK · agent loop</a>": ">OpenAI Agents SDK · agent loop</a>",
+    ">CHATBOT · contesta</span>": ">CHATBOT · responds</span>",
+    ">WORKFLOW · RECORRIDO FIJADO EN CÓDIGO</span>": ">WORKFLOW · PATH FIXED IN CODE</span>",
+    ">COPILOTO · sugiere y espera una decisión</span>": ">COPILOT · suggests and awaits a decision</span>",
+    ">AGENTE ACOTADO · SECUENCIA DECIDIDA EN RUNTIME</span>": ">BOUNDED AGENT · SEQUENCE DECIDED AT RUNTIME</span>",
+    ">NO ES UN RANKING · Separar la SEÑAL DE AGENCIA de la SEÑAL DE SEGURIDAD.</div>": ">NOT A RANKING · Separate the AGENCY SIGNAL from the SAFETY SIGNAL.</div>",
+    ">Comparar los cuatro patrones</summary>": ">Compare the four patterns</summary>"
   },
   "forbidden_output_tokens": [
     "CUATRO PATRONES · QUIÉN DECIDE · QUIÉN EJECUTA",

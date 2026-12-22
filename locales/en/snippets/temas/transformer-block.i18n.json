@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/transformer-block.html",
-  "source_blob_sha": "91b05b1175458cb7392efc74c3d389d52ec32ddb",
+  "source_blob_sha": "6de9692720f360fccf41f6fed20fedfe57ed8bab",
   "replacements": {
     ">ARQUITECTURA</div>": ">ARCHITECTURE</div>",
     ">Un bloque Transformer, sin saltos</div>": ">A Transformer block, end to end</div>",
@@ -22,7 +22,11 @@
     ">Atención</span>": ">Attention</span>",
     ">mueve información entre posiciones</strong>": ">moves information across positions</strong>",
     ">transforma información dentro de cada posición</strong>": ">transforms information within each position</strong>",
-    ">mantiene una ruta directa para señal y gradiente</strong>": ">preserves a direct path for signal and gradients</strong>"
+    ">mantiene una ruta directa para señal y gradiente</strong>": ">preserves a direct path for signal and gradients</strong>",
+    ">La atención mezcla posiciones.</span>": ">Attention mixes positions.</span>",
+    ">La red feed-forward transforma cada una.</span>": ">The feed-forward network transforms each one.</span>",
+    ">Las conexiones residuales conservan un camino para la entrada.</div>": ">Residual connections preserve a path for the input.</div>",
+    ">Abrir el bloque paso a paso</summary>": ">Open the block step by step</summary>"
   },
   "forbidden_output_tokens": [
     "ARQUITECTURA",

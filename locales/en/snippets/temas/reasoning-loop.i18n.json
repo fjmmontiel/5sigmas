@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/reasoning-loop.html",
-  "source_blob_sha": "3c038984075c12ef668e530d1a287e2fdc120a6a",
+  "source_blob_sha": "3c1c4a7752213b767a6ceb8aabd8e37a88bb0d30",
   "replacements": {
     ">CÓMPUTO EN INFERENCIA</div>": ">INFERENCE COMPUTE</div>",
     ">Razonar no es escribir una explicación larga: es gastar cómputo para llegar a una decisión mejor</div>": ">Reasoning is not writing a long explanation: it is spending compute to reach a better decision</div>",
@@ -29,7 +29,11 @@
     ">tools · argumentos · resultados · tiempos · cambios de estado</small>": ">tools · arguments · results · timings · state changes</small>",
     ">Idea clave</span>": ">Key idea</span>",
     ">Corrección final, robustez del proceso y fidelidad de la explicación son preguntas distintas.</strong>": ">Final correctness, process robustness and explanation faithfulness are different questions.</strong>",
-    ">Fuentes: <": ">Sources: <"
+    ">Fuentes: <": ">Sources: <",
+    ">Problema → Estado intermedio</span>": ">Problem → Intermediate state</span>",
+    ">Una comprobación puede devolver el proceso al paso anterior.</span>": ">A check can send the process back to the previous step.</span>",
+    ">La TRAZA OPERACIONAL registra las acciones observables.</div>": ">The OPERATIONAL TRACE records observable actions.</div>",
+    ">Recorrer el ciclo de verificación</summary>": ">Explore the verification loop</summary>"
   },
   "forbidden_output_tokens": [
     "CÓMPUTO EN INFERENCIA",

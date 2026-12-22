@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/agent-context-memory-state.html",
-  "source_blob_sha": "42204e7681bb5a3980e702a6fd4e99c2ebe40648",
+  "source_blob_sha": "e2d284bc41b5a5a7129edaf970cc3a19fa122737",
   "replacements": {
     ">TRES CAPAS · TRES RESPONSABILIDADES</div>": ">THREE LAYERS · THREE RESPONSIBILITIES</div>",
     ">Contexto, memoria y estado responden a preguntas distintas</div>": ">Context, memory and state answer different questions</div>",
@@ -50,7 +50,12 @@
     ">autoritativo · transaccional · propiedad del runtime</strong>": ">authoritative · transactional · owned by the runtime</strong>",
     ">REGLA DE DISEÑO</span>": ">DESIGN RULE</span>",
     ">No derives el estado operativo de lo que dice la conversación.</strong>": ">Do not derive operational state from what the conversation says.</strong>",
-    ">Contexto = vista · memoria = persistencia · estado = verdad de ejecución.</small>": ">Context = view · memory = persistence · state = execution truth.</small>"
+    ">Contexto = vista · memoria = persistencia · estado = verdad de ejecución.</small>": ">Context = view · memory = persistence · state = execution truth.</small>",
+    ">Contexto · ¿Qué ve el modelo ahora?</span>": ">Context · What does the model see now?</span>",
+    ">Memoria · ¿Qué puede recuperar después?</span>": ">Memory · What can it retrieve later?</span>",
+    ">Estado operativo · ¿Qué ocurrió de verdad?</span>": ">Operational state · What actually happened?</span>",
+    ">Que se acepte una solicitud todavía deja pendiente su ejecución.</div>": ">An accepted request may still be waiting to run.</div>",
+    ">Simular una operación en cuatro etapas</summary>": ">Simulate a four-stage operation</summary>"
   },
   "forbidden_output_tokens": [
     "TRES CAPAS · TRES RESPONSABILIDADES",

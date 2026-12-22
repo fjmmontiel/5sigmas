@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/llm-adaptation-stages.html",
-  "source_blob_sha": "256ba9760017e05d014b47c26489f3ba157077e8",
+  "source_blob_sha": "cee5712664196b4227a3b035e65c10c72c8ff4a8",
   "replacements": {
     ">DEL MODELO BASE AL ASISTENTE</div>": ">FROM BASE MODEL TO ASSISTANT</div>",
     ">Preentrenamiento, ajuste por instrucciones y preferencias optimizan señales distintas</div>": ">Pretraining, instruction tuning, and preference optimization use different learning signals</div>",
@@ -31,7 +31,12 @@
     ">Las acciones fiables necesitan contratos, permisos y verificación fuera del texto.</small>": ">Reliable actions need contracts, permissions, and verification outside the text.</small>",
     ">Lectura correcta</span>": ">Correct interpretation</span>",
     ">Estas etapas forman una cadena de adaptación del comportamiento; no son tres nombres para el mismo entrenamiento.</strong>": ">These stages form a behavior-adaptation chain; they are not three names for the same training process.</strong>",
-    ">Fuente primaria: <": ">Primary source: <"
+    ">Fuente primaria: <": ">Primary source: <",
+    ">Optimizar probabilidad de continuación</span>": ">Optimizing continuation probability</span>",
+    ">Seguir una instrucción</span>": ">Following an instruction</span>",
+    ">Preferir una respuesta frente a otra</span>": ">Preferring one answer over another</span>",
+    ">La señal de aprendizaje cambia en cada etapa.</div>": ">The learning signal changes at each stage.</div>",
+    ">Comparar objetivos y datos</summary>": ">Compare objectives and data</summary>"
   },
   "forbidden_output_tokens": [
     "DEL MODELO BASE AL ASISTENTE",

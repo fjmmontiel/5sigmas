@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/reasoning-evidence-surfaces.html",
-  "source_blob_sha": "96e6d93b3d8d1484095fc9dbd0e464f4dc727f66",
+  "source_blob_sha": "18f2fd65e7fa00a7d83d7b20af63bb539837601b",
   "replacements": {
     ">TRES SUPERFICIES · TRES CONTRATOS DE EVIDENCIA</div>": ">THREE SURFACES · THREE EVIDENCE CONTRACTS</div>",
     ">Pensamiento, explicación y traza operacional no son lo mismo</div>": ">Reasoning, explanation and operational trace are not the same thing</div>",
@@ -54,7 +54,12 @@
     ">CoT si está disponible, pero con un contrato explícito de fidelidad limitada</strong>": ">CoT when available, but with an explicit limited-faithfulness contract</strong>",
     ">PRINCIPIO</span>": ">PRINCIPLE</span>",
     ">La transparencia útil no consiste en volcar más texto. Consiste en vincular cada afirmación a la superficie de evidencia que realmente puede sostenerla.</strong>": ">Useful transparency is not about dumping more text. It is about linking each claim to the evidence surface that can actually support it.</strong>",
-    ">Fuentes primarias / oficiales:": ">Primary / official sources:"
+    ">Fuentes primarias / oficiales:": ">Primary / official sources:",
+    ">CÓMPUTO INTERNO / CoT · ¿QUÉ RAZONAMIENTO USÓ?</span>": ">INTERNAL COMPUTE / CoT · WHICH REASONING DID IT USE?</span>",
+    ">JUSTIFICACIÓN AL USUARIO · ¿POR QUÉ AFIRMAS X?</span>": ">USER-FACING JUSTIFICATION · WHY DO YOU CLAIM X?</span>",
+    ">TRAZA OPERACIONAL · ¿QUÉ ACCIÓN OCURRIÓ?</span>": ">OPERATIONAL TRACE · WHICH ACTION HAPPENED?</span>",
+    ">La transparencia útil no consiste en volcar más texto.</div>": ">Useful transparency is not about dumping more text.</div>",
+    ">Examinar la evidencia de cada capa</summary>": ">Inspect evidence for each layer</summary>"
   },
   "forbidden_output_tokens": [
     "TRES SUPERFICIES",

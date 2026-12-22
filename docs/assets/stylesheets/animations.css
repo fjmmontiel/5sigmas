@@ -244,8 +244,8 @@
     color: rgba(255, 255, 255, 0.76);
 }
 
-/* Evaluation diagrams pair one visual example with an expandable worked explanation. */
-[data-demo^="topic-evaluation-"] .eval-map {
+/* Concept diagrams pair one visual example with an expandable worked explanation. */
+[data-demo^="topic-"] .eval-map {
     --map-blue: #3053c3;
     --map-green: #007365;
     --map-warn: #a53d12;
@@ -255,7 +255,7 @@
     align-items: center;
     margin: .85rem 0;
 }
-[data-md-color-scheme="slate"] [data-demo^="topic-evaluation-"] .eval-map {
+[data-md-color-scheme="slate"] [data-demo^="topic-"] .eval-map {
     --map-blue: #a9bbff;
     --map-green: #83e3ca;
     --map-warn: #ffb389;
@@ -325,7 +325,7 @@
 }
 [data-demo^="topic-evaluation-"] > [class$="-head"] > [class$="-kicker"] { font-size: .64rem; line-height: 1.4; }
 @container (max-width: 710px) {
-    [data-demo^="topic-evaluation-"] .eval-map { grid-template-columns: 1fr; gap: .52rem; }
+    [data-demo^="topic-"] .eval-map { grid-template-columns: 1fr; gap: .52rem; }
     .eval-map svg { max-width: 325px; }
     .eval-map .steps { gap: .15rem; }
 }
@@ -335,7 +335,7 @@
 }
 [data-demo="topic-evaluation-cycle"] .evc-mobile-return span { font-size: .68rem; }
 @container (min-width: 711px) {
-    [data-demo^="topic-evaluation-"] .eval-map { margin-block: 1.5rem; gap: 1.4rem; }
+    [data-demo^="topic-"] .eval-map { margin-block: 1.5rem; gap: 1.4rem; }
     .eval-map .steps { gap: .55rem; }
     .eval-map .steps > span { padding: .5rem 0; font-size: .86rem; }
     .eval-map .lesson { font-size: .8rem; }
@@ -354,3 +354,56 @@
 .md-typeset .eval-map .evc-stage > :not(summary) { padding: .25rem .55rem; }
 .md-typeset .eval-map .evc-stage .evc-tags { justify-content: flex-start; }
 .md-typeset .eval-map .evc-stage .evc-tags span { white-space: normal; }
+
+/* The worked calculation stays visible alongside its area model. */
+.eval-map .rct-example, .eval-map .rct-steps {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .3rem;
+}
+.eval-map .rct-problem, .eval-map .rct-step {
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: .16rem .4rem;
+    padding: .38rem .5rem;
+}
+.eval-map .rct-example :is(.rct-arrow, .rct-step-arrow) { display: none; }
+.eval-map .rct-example :is(span, strong, small) {
+    grid-area: auto;
+    font-size: .68rem;
+    line-height: 1.35;
+}
+.eval-map .rct-example small { grid-column: 1/-1; }
+.eval-map .rct-example strong { font-size: .83rem; }
+.eval-map text { font-family: var(--md-text-font-family, inherit); }
+.md-typeset [data-demo^="topic-"] > [class$="-head"]:has(+ .eval-map) > [class$="-kicker"] {
+    font-size: .64rem;
+    line-height: 1.4;
+}
+[data-demo^="topic-"]:has(> .eval-map) { container-type: inline-size; }
+@container (min-width: 711px) {
+    .md-typeset :is(.tac-wrap, .res-wrap, .pit-wrap) > .eval-map {
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+        gap: 2rem;
+    }
+    :is(.tac-wrap, .res-wrap, .pit-wrap) .eval-map svg { max-width: 510px; }
+    :is(.tac-wrap, .res-wrap, .pit-wrap) .eval-map .steps > span { font-size: .94rem; padding-block: .7rem; }
+}
+.eval-worked .aas-axis i::after { right: 2px; }
+@container (min-width: 431px) {
+    .eval-worked .tra-sequence { grid-template-columns: repeat(4, auto 1rem) auto; }
+}
+@container (max-width: 980px) and (min-width: 561px) {
+    .eval-worked .tqv-flow { grid-template-columns: 1fr 1fr; }
+}
+@container (max-width: 560px) {
+    .eval-worked .tqv-flow { grid-template-columns: 1fr; }
+}
+.eval-worked .pit-flow {
+    grid-template-columns: 1fr;
+    gap: .12rem;
+}
+.eval-worked .pit-flow i { justify-self: center; transform: rotate(90deg); }
+.eval-map .rct-step--answer strong { color: var(--map-green); }

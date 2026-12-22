@@ -2,9 +2,10 @@
   <div class="rct-head">
     <div class="rct-kicker">CHAIN OF THOUGHT</div>
     <div class="rct-title">Los pasos intermedios pueden ayudar a resolver; no demuestran cómo tomó la decisión el modelo</div>
-    <div class="rct-sub">CoT hace explícita una secuencia intermedia antes de la respuesta. El ejemplo muestra una descomposición útil, pero la explicación visible no debe tratarse como una traza causal perfecta.</div>
   </div>
-
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="18" y="21" width="192" height="103" rx="7" class="wash "/><rect x="210" y="21" width="133" height="103" rx="7" class="wash pass"/><text class="" x="111" y="81" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">240</text><text class="pass" x="277" y="81" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">168</text><text class="" x="181" y="158" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">240 + 168 = 408</text></svg>
+    <div class="steps">
   <div class="rct-example" role="img" aria-label="Ejemplo simplificado: el problema 24 por 17 se descompone, se resuelven las partes, se combinan y se responde 408">
     <div class="rct-problem">
       <span>PROBLEMA</span>
@@ -38,6 +39,14 @@
       </section>
     </div>
   </div>
+    </div>
+    <div class="lesson">explicación visible ≠ traza causal</div>
+  </div>
+  <details class="eval-worked">
+    <summary>UTILIDAD · RIESGO · FIDELIDAD</summary>
+    <div class="rct-sub">CoT hace explícita una secuencia intermedia antes de la respuesta. El ejemplo muestra una descomposición útil, pero la explicación visible no debe tratarse como una traza causal perfecta.</div>
+
+
 
   <div class="rct-contracts">
     <div class="rct-contract">
@@ -58,6 +67,7 @@
   </div>
 
   <div class="rct-ref">Fuentes primarias: <a href="https://arxiv.org/abs/2201.11903">Wei et al. (2022)</a> · <a href="https://arxiv.org/abs/2305.04388">Turpin et al. (2023)</a>.</div>
+  </details>
 </div>
 
 <style>

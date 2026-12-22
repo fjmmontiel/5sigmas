@@ -2,8 +2,18 @@
   <div class="tcm-head">
     <div class="tcm-kicker">DECODER AUTOREGRESIVO</div>
     <div class="tcm-title">La máscara causal separa paralelismo de acceso al futuro</div>
-    <div class="tcm-sub">Durante el entrenamiento se calculan muchas posiciones a la vez, pero cada query solo puede atender a su propio prefijo.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="35" y="12" width="28" height="28" rx="2" class="wash pass"/><circle cx="81" cy="26" r="1" class="wash flag"/><circle cx="113" cy="26" r="1" class="wash flag"/><circle cx="145" cy="26" r="1" class="wash flag"/><circle cx="177" cy="26" r="1" class="wash flag"/><rect x="35" y="44" width="28" height="28" rx="2" class="wash pass"/><rect x="67" y="44" width="28" height="28" rx="2" class="wash pass"/><circle cx="113" cy="58" r="1" class="wash flag"/><circle cx="145" cy="58" r="1" class="wash flag"/><circle cx="177" cy="58" r="1" class="wash flag"/><rect x="35" y="76" width="28" height="28" rx="2" class="wash pass"/><rect x="67" y="76" width="28" height="28" rx="2" class="wash pass"/><rect x="99" y="76" width="28" height="28" rx="2" class="wash pass"/><circle cx="145" cy="90" r="1" class="wash flag"/><circle cx="177" cy="90" r="1" class="wash flag"/><rect x="35" y="108" width="28" height="28" rx="2" class="wash pass"/><rect x="67" y="108" width="28" height="28" rx="2" class="wash pass"/><rect x="99" y="108" width="28" height="28" rx="2" class="wash pass"/><rect x="131" y="108" width="28" height="28" rx="2" class="wash pass"/><circle cx="177" cy="122" r="1" class="wash flag"/><rect x="35" y="140" width="28" height="28" rx="2" class="wash pass"/><rect x="67" y="140" width="28" height="28" rx="2" class="wash pass"/><rect x="99" y="140" width="28" height="28" rx="2" class="wash pass"/><rect x="131" y="140" width="28" height="28" rx="2" class="wash pass"/><rect x="163" y="140" width="28" height="28" rx="2" class="wash pass"/><path d="M10 9l8 0 0 26m0-26h173M12 78v17m0-17h11M12 95h11" class=""/><text class="" x="260" y="34" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">1 / 5</text><text class="pass" x="260" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">3 / 5</text><text class="pass" x="260" y="159" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">5 / 5</text></svg>
+    <div class="steps">
+      <span>La primera posición solo se ve a sí misma.</span>
+      <span>La tercera ya puede leer tres posiciones.</span>
+    </div>
+    <div class="lesson">La diagonal delimita el contexto permitido.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Ver qué puede leer cada posición</summary>
+    <div class="tcm-sub">Durante el entrenamiento se calculan muchas posiciones a la vez, pero cada query solo puede atender a su propio prefijo.</div>
 
   <div class="tcm-grid">
     <div class="tcm-matrix-card">
@@ -38,6 +48,7 @@
   </div>
 
   <div class="tcm-bottom"><strong>Contrato:</strong> posición <code>t</code> puede usar <code>1…t</code>; nunca <code>t+1…n</code>.</div>
+  </details>
 </div>
 
 <style>

@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/llm-token-pipeline.html",
-  "source_blob_sha": "251ec1c9966571d0260301191f3c112942e42b3d",
+  "source_blob_sha": "963db31238abc5dffa933dd539881cf2cc76c85b",
   "replacements": {
     ">DEL TEXTO A LA PREDICCIÓN</div>": ">FROM TEXT TO PREDICTION</div>",
     ">Un LLM repite el mismo ciclo: representar el contexto, calcular una distribución y añadir un token</div>": ">An LLM repeats the same cycle: represent the context, compute a distribution, and append one token</div>",
@@ -30,7 +30,12 @@
     ">el token se añade y el ciclo se repite</strong>": ">the token is appended and the cycle repeats</strong>",
     ">Separación importante</span>": ">Important separation</span>",
     ">Memoria, RAG, tools y políticas pueden rodear al modelo, pero no forman parte automáticamente de sus pesos.</strong>": ">Memory, RAG, tools, and policies can surround the model, but they are not automatically part of its weights.</strong>",
-    ">Fuentes primarias: <": ">Primary sources: <"
+    ">Fuentes primarias: <": ">Primary sources: <",
+    ">El texto se divide en tokens.</span>": ">Text splits into tokens.</span>",
+    ">Cada posición incorpora información del contexto.</span>": ">Each position incorporates information from its context.</span>",
+    ">El modelo calcula una distribución de probabilidad sobre el vocabulario.</span>": ">The model computes a distribution of probability over the vocabulary.</span>",
+    ">El token elegido entra en el siguiente paso.</div>": ">The chosen token becomes part of the next step.</div>",
+    ">Seguir un token por el modelo</summary>": ">Follow a token through the model</summary>"
   },
   "forbidden_output_tokens": [
     "DEL TEXTO A LA PREDICCIÓN",

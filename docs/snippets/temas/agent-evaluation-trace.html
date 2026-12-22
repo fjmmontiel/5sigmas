@@ -2,8 +2,18 @@
   <div class="aev-head">
     <div class="aev-kicker">EVALUACIÓN DE AGENTES · TRAZA COMPLETA</div>
     <div class="aev-title">Evalúa el resultado y cada transición que lo produjo</div>
-    <div class="aev-sub">Una respuesta final correcta no basta: hay que comprobar qué decidió el agente, qué pudo ejecutar, qué efecto ocurrió realmente y si el sistema quedó en un estado recuperable.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="18" y="49" width="48" height="62" rx="7" class="wash "/><path d="M28 64h28m-28 12h28m-28 12h16" class=""/><path d="M80 80h38m-9-9 9 9-9 9" class="reveal"/><rect x="141" y="17" width="83" height="30" rx="7" class="wash pass"/><path d="M173 32l7 7 13-16" class="pass"/><rect x="141" y="65" width="83" height="30" rx="7" class="wash flag"/><path d="M176 74l12 12m0-12-12 12" class="flag"/><rect x="141" y="113" width="83" height="30" rx="7" class="wash pass"/><path d="M173 128l7 7 13-16" class="pass"/><path d="M240 80h42m-9-9 9 9-9 9" class="reveal"/><circle cx="316" cy="80" r="20" class="wash flag"/><text class="flag" x="316" y="86" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">?</text></svg>
+    <div class="steps">
+      <span>El contrato define el objetivo.</span>
+      <span>El registro enlaza decisión, ejecución y resultado.</span>
+    </div>
+    <div class="lesson">Comprueba el estado final incluso cuando el mensaje parezca correcto.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Revisar el registro de la operación</summary>
+    <div class="aev-sub">Una respuesta final correcta no basta: hay que comprobar qué decidió el agente, qué pudo ejecutar, qué efecto ocurrió realmente y si el sistema quedó en un estado recuperable.</div>
 
   <div class="aev-trace" role="img" aria-label="Traza de evaluación de un agente desde el objetivo hasta la respuesta final">
     <div class="aev-step aev-step--goal">
@@ -75,6 +85,7 @@
   </div>
 
   <div class="aev-source">Referencia operativa: <a href="https://openai.github.io/openai-agents-python/tracing/">OpenAI Agents SDK · Tracing</a> · <a href="https://openai.github.io/openai-agents-python/guardrails/">Tool guardrails</a></div>
+  </details>
 </div>
 
 <style>

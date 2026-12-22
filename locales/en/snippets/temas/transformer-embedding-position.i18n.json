@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/transformer-embedding-position.html",
-  "source_blob_sha": "6974cba344d8cebde594b75f6cecc92fd7c6a571",
+  "source_blob_sha": "0fc953642bc68536479a806a6f29773554772ed6",
   "replacements": {
     ">ENTRADA DEL TRANSFORMER</div>": ">TRANSFORMER INPUT</div>",
     ">Identidad del token + posición: el orden cambia la relación</div>": ">Token identity + position: order changes the relationship</div>",
@@ -27,7 +27,12 @@
     "><b>Identidad ≠ orden</b><span>El embedding de token representa qué unidad es; la señal posicional indica dónde aparece.</span>": "><b>Identity ≠ order</b><span>The token embedding represents which unit it is; the positional signal indicates where it appears.</span>",
     "><b>Mismos tokens ≠ misma secuencia</b><span>Cambiar posiciones puede invertir relaciones aunque el vocabulario sea casi idéntico.</span>": "><b>Same tokens ≠ same sequence</b><span>Changing positions can reverse relationships even when the vocabulary is nearly identical.</span>",
     "><b>No hay un único mecanismo</b><span>La suma sinusoidal explica el Transformer original; posiciones aprendidas, relativas y RoPE usan contratos distintos.</span>": "><b>There is no single mechanism</b><span>Sinusoidal addition describes the original Transformer; learned, relative and RoPE positions use different mechanisms.</span>",
-    ">Fuentes primarias: <a": ">Primary sources: <a"
+    ">Fuentes primarias: <a": ">Primary sources: <a",
+    ">corrigió</text>": ">corrected</text>",
+    ">El modelo corrigió al evaluador.</span>": ">The model corrected the evaluator.</span>",
+    ">El evaluador corrigió al modelo.</span>": ">The evaluator corrected the model.</span>",
+    ">Cambiar el orden cambia quién realiza la acción.</div>": ">Changing the order changes who acts.</div>",
+    ">Comparar los vectores de ambas frases</summary>": ">Compare the vectors in both sentences</summary>"
   },
   "forbidden_output_tokens": [
     "ENTRADA DEL TRANSFORMER",

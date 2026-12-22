@@ -2,8 +2,18 @@
   <div class="rsp-head">
     <div class="rsp-kicker">BÚSQUEDA Y PLANIFICACIÓN</div>
     <div class="rsp-title">Buscar no es generar más texto: es mantener estados, evaluarlos y decidir qué explorar después</div>
-    <div class="rsp-sub">El diagrama abstrae el mecanismo común: generar candidatos, aplicar una señal de evaluación, conservar una frontera y expandir o retroceder hasta encontrar un estado aceptable.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><circle cx="31" cy="90" r="14" class="wash "/><path d="M45 90 C96 90 89 45 140 45" class=" reveal"/><circle cx="155" cy="45" r="15" class="wash "/><path d="M45 90 C96 90 89 135 140 135" class=" reveal"/><circle cx="155" cy="135" r="15" class="wash "/><path d="M170 45 C221 45 235 20 286 20" class=" reveal"/><circle cx="301" cy="20" r="14" class="wash "/><path d="M170 45 C221 45 235 64 286 64" class="pass reveal"/><circle cx="301" cy="64" r="14" class="wash pass"/><path d="M170 135 C221 135 235 116 286 116" class=" reveal"/><circle cx="301" cy="116" r="14" class="wash "/><path d="M170 135 C221 135 235 160 286 160" class="flag reveal"/><circle cx="301" cy="160" r="14" class="wash flag"/><path d="M295 154l12 12m0-12-12 12" class="flag"/><path d="M292 64l7 7 13-16" class="pass"/></svg>
+    <div class="steps">
+      <span>Expande los estados posibles.</span>
+      <span>Valora qué rama merece otro paso.</span>
+    </div>
+    <div class="lesson">La búsqueda descarta rutas y conserva alternativas.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Seguir las ramas de búsqueda</summary>
+    <div class="rsp-sub">El diagrama abstrae el mecanismo común: generar candidatos, aplicar una señal de evaluación, conservar una frontera y expandir o retroceder hasta encontrar un estado aceptable.</div>
 
   <div class="rsp-main" role="img" aria-label="Árbol de búsqueda: desde un problema se generan tres candidatos, se descarta uno, se expanden los prometedores y un verificador confirma el estado objetivo">
     <section class="rsp-tree" aria-label="Árbol de estados candidatos">
@@ -75,6 +85,7 @@
   </div>
 
   <div class="rsp-ref">Fuentes primarias: <a href="https://arxiv.org/abs/2305.10601">Yao et al. · Tree of Thoughts (2023)</a> · <a href="https://doi.org/10.1007/11871842_29">Kocsis &amp; Szepesvári · UCT (2006)</a>.</div>
+  </details>
 </div>
 
 <style>

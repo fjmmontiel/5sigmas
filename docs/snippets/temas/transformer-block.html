@@ -2,8 +2,18 @@
   <div class="tvb-head">
     <div class="tvb-kicker">ARQUITECTURA</div>
     <div class="tvb-title">Un bloque Transformer, sin saltos</div>
-    <div class="tvb-sub">La atención mezcla información entre posiciones; la red feed-forward transforma cada posición. Las rutas residuales conservan una vía directa.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><path d="M42 44L42 132" class="reveal"/><path d="M42 44L97 132" class="reveal"/><path d="M42 44L152 132" class="reveal"/><path d="M97 44L42 132" class="reveal"/><path d="M97 44L97 132" class="reveal"/><path d="M97 44L152 132" class="reveal"/><path d="M152 44L42 132" class="reveal"/><path d="M152 44L97 132" class="reveal"/><path d="M152 44L152 132" class="reveal"/><circle cx="42" cy="30" r="12" class="wash "/><circle cx="97" cy="30" r="12" class="wash "/><circle cx="152" cy="30" r="12" class="wash "/><circle cx="42" cy="146" r="12" class="wash "/><circle cx="97" cy="146" r="12" class="wash "/><circle cx="152" cy="146" r="12" class="wash "/><path d="M176 90h24m-9-9 9 9-9 9" class="reveal"/><rect x="214" y="30" width="30" height="116" rx="7" class="wash pass"/><path d="M229 49v77m-7-8 7 8 7-8" class="pass"/><rect x="262" y="30" width="30" height="116" rx="7" class="wash pass"/><path d="M277 49v77m-7-8 7 8 7-8" class="pass"/><rect x="310" y="30" width="30" height="116" rx="7" class="wash pass"/><path d="M325 49v77m-7-8 7 8 7-8" class="pass"/></svg>
+    <div class="steps">
+      <span>La atención mezcla posiciones.</span>
+      <span>La red feed-forward transforma cada una.</span>
+    </div>
+    <div class="lesson">Las conexiones residuales conservan un camino para la entrada.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Abrir el bloque paso a paso</summary>
+    <div class="tvb-sub">La atención mezcla información entre posiciones; la red feed-forward transforma cada posición. Las rutas residuales conservan una vía directa.</div>
 
   <div class="tvb-pipeline" role="img" aria-label="Flujo conceptual de un Transformer desde tokens hasta la salida">
     <div class="tvb-node tvb-node--input">
@@ -75,6 +85,7 @@
     <div><span>FFN</span><strong>transforma información dentro de cada posición</strong></div>
     <div><span>Residual</span><strong>mantiene una ruta directa para señal y gradiente</strong></div>
   </div>
+  </details>
 </div>
 
 <style>

@@ -2,8 +2,19 @@
   <div class="rsc-head">
     <div class="rsc-kicker">SELF-CONSISTENCY</div>
     <div class="rsc-title">Una trayectoria puede equivocarse; varias permiten estimar qué respuesta es estable</div>
-    <div class="rsc-sub">En vez de confiar en una única cadena, se muestrean varias trayectorias y se agregan sus respuestas normalizadas. El método ayuda cuando caminos distintos convergen; no corrige un sesgo compartido por todas las muestras.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><circle cx="33" cy="90" r="20" class="wash "/><text class="" x="33" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">?</text><path d="M54 90 C105 90 77 21 128 21" class=" reveal"/><text class="pass" x="153" y="27" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">42</text><path d="M177 21 C228 21 222 91 273 91" class="pass reveal"/><path d="M54 90 C105 90 77 67 128 67" class=" reveal"/><text class="flag" x="153" y="73" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">41</text><path d="M177 67 C228 67 222 91 273 91" class="flag reveal"/><path d="M54 90 C105 90 77 113 128 113" class=" reveal"/><text class="pass" x="153" y="119" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">42</text><path d="M177 113 C228 113 222 91 273 91" class="pass reveal"/><path d="M54 90 C105 90 77 159 128 159" class=" reveal"/><text class="pass" x="153" y="165" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">42</text><path d="M177 159 C228 159 222 91 273 91" class="pass reveal"/><rect x="274" y="72" width="67" height="38" rx="7" class="wash pass"/><text class="pass" x="307" y="97" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">42</text></svg>
+    <div class="steps">
+      <span>TRAYECTORIA A → 42</span>
+      <span>Otras tres rutas → 41, 42 y 42</span>
+      <span>AGREGAR RESPUESTAS · 42 gana por 3 a 1</span>
+    </div>
+    <div class="lesson">Un sesgo compartido puede ganar la votación.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Ver cómo se cuentan los votos</summary>
+    <div class="rsc-sub">En vez de confiar en una única cadena, se muestrean varias trayectorias y se agregan sus respuestas normalizadas. El método ayuda cuando caminos distintos convergen; no corrige un sesgo compartido por todas las muestras.</div>
 
   <div class="rsc-stage" role="img" aria-label="Cuatro trayectorias de razonamiento producen respuestas 42, 41, 42 y 42, que se agregan para seleccionar 42">
     <div class="rsc-problem"><span>PROBLEMA</span><strong>x = ?</strong><small>misma entrada</small></div>
@@ -30,6 +41,7 @@
   </div>
 
   <div class="rsc-ref">Fuente primaria: <a href="https://arxiv.org/abs/2203.11171">Wang et al., Self-Consistency Improves Chain of Thought Reasoning in Language Models (2022)</a>.</div>
+  </details>
 </div>
 
 <style>

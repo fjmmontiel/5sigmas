@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/llm-tokenization.html",
-  "source_blob_sha": "923aa6a0cae9ac06c2e6a3a536fbe2cbfb91d991",
+  "source_blob_sha": "89bd749e843162b580fc44b81d7fdc2092fa6459",
   "replacements": {
     ">TOKENIZACIÓN · TEXTO → UNIDADES DISCRETAS</div>": ">TOKENIZATION · TEXT → DISCRETE UNITS</div>",
     ">El modelo no recibe palabras: recibe una secuencia de IDs definida por un tokenizador concreto</div>": ">The model does not receive words: it receives a sequence of IDs defined by a specific tokenizer</div>",
@@ -42,7 +42,16 @@
     ">Más tokens consumen más contexto y pueden aumentar el coste de inferencia.</strong>": ">More tokens consume more context and can increase inference cost.</strong>",
     ">IDEA OPERATIVA</span>": ">OPERATIONAL RULE</span>",
     ">Cuando comparas modelos, límites de contexto o costes, cuenta tokens con el tokenizador real del modelo; no estimes a partir de palabras o caracteres.</strong>": ">When comparing models, context limits or costs, count tokens with the model's actual tokenizer; do not estimate from words or characters.</strong>",
-    ">Fuentes primarias: ": ">Primary sources: "
+    ">Fuentes primarias: ": ">Primary sources: ",
+    ">arquitectura</text>": ">neural</text>",
+    ">neuronal</text>": ">architecture</text>",
+    ">arqui</text>": ">neu</text>",
+    ">tectura</text>": ">ral</text>",
+    ">neuro</text>": ">archi</text>",
+    ">nal</text>": ">tecture</text>",
+    ">Una misma frase puede ocupar dos o cuatro tokens.</span>": ">One phrase can take two or four tokens.</span>",
+    ">Nota sobre el ejemplo · las segmentaciones de este diagrama son pedagógicas.</div>": ">Example note · the segmentations in this diagram are pedagogical.</div>",
+    ">Comparar los dos vocabularios</summary>": ">Compare both vocabularies</summary>"
   },
   "forbidden_output_tokens": [
     "TOKENIZACIÓN",

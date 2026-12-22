@@ -2,8 +2,19 @@
   <div class="trn-head">
     <div class="trn-kicker">RESIDUAL + NORMALIZACIÓN</div>
     <div class="trn-title">La posición de la normalización cambia la ruta por la que viaja la representación</div>
-    <div class="trn-sub">Cada subcapa aprende una transformación <strong>F</strong> —atención o FFN— mientras una ruta residual conserva la representación de entrada. <em>Post-norm</em> y <em>pre-norm</em> colocan la normalización en puntos distintos de ese mismo circuito.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><circle cx="29" cy="91" r="20" class="wash "/><text class="" x="29" y="97" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">X</text><path d="M49 91h24V34h143v35" class="pass"/><path d="M73 91v48h32M173 139h43v-27" class=""/><rect x="105" y="120" width="68" height="38" rx="7" class="wash "/><text class="" x="139" y="145" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">F(X)</text><circle cx="216" cy="91" r="20" class="wash "/><text class="" x="216" y="97" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">+</text><path d="M238 91h36m-9-9 9 9-9 9" class="reveal"/><rect x="279" y="72" width="72" height="38" rx="7" class="wash "/><text class="" x="315" y="97" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">Norm</text></svg>
+    <div class="steps">
+      <span>RUTA RESIDUAL · conserva la entrada</span>
+      <span>RAMA DE LA SUBCAPA · calcula el cambio</span>
+      <span>POST-NORM · TRANSFORMER ORIGINAL</span>
+    </div>
+    <div class="lesson">Primero se suma y después se normaliza.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Comparar pre-norm y post-norm</summary>
+    <div class="trn-sub">Cada subcapa aprende una transformación <strong>F</strong> —atención o FFN— mientras una ruta residual conserva la representación de entrada. <em>Post-norm</em> y <em>pre-norm</em> colocan la normalización en puntos distintos de ese mismo circuito.</div>
 
   <div class="trn-grid">
     <section class="trn-variant trn-variant--post" aria-label="Post-norm: la entrada y la salida de la subcapa se suman antes de aplicar normalización">
@@ -55,6 +66,7 @@
 
   <div class="trn-note">El Transformer de 2017 usó post-norm. Xiong et al. analizaron por qué la colocación de LayerNorm afecta a la estabilidad de optimización y mostraron gradientes mejor comportados al inicio para pre-norm en su análisis y experimentos; eso no implica que una variante sea universalmente superior en cualquier arquitectura.</div>
   <div class="trn-ref">Fuentes primarias: <a href="https://arxiv.org/abs/1706.03762">Vaswani et al., <em>Attention Is All You Need</em> (2017), §3.1</a> · <a href="https://arxiv.org/abs/2002.04745">Xiong et al., <em>On Layer Normalization in the Transformer Architecture</em> (2020)</a>.</div>
+  </details>
 </div>
 
 <style>

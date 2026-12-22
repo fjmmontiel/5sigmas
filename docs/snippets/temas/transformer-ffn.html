@@ -2,8 +2,18 @@
   <div class="tff-head">
     <div class="tff-kicker">RED FEED-FORWARD · POR POSICIÓN</div>
     <div class="tff-title">La atención mezcla información entre tokens; la FFN transforma cada posición por separado</div>
-    <div class="tff-sub">Después de la atención, cada vector pasa por la <strong>misma transformación</strong> de la capa: expansión a una dimensión interna, no linealidad o puerta y proyección de vuelta a <code>d<sub>model</sub></code>. Durante esta operación no hay mezcla lateral entre posiciones.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><path d="M35 36L35 144" class=""/><path d="M35 36L89 144" class=""/><path d="M35 36L143 144" class=""/><path d="M89 36L35 144" class=""/><path d="M89 36L89 144" class=""/><path d="M89 36L143 144" class=""/><path d="M143 36L35 144" class=""/><path d="M143 36L89 144" class=""/><path d="M143 36L143 144" class=""/><circle cx="35" cy="25" r="11" class="wash "/><circle cx="35" cy="155" r="11" class="wash "/><circle cx="89" cy="25" r="11" class="wash "/><circle cx="89" cy="155" r="11" class="wash "/><circle cx="143" cy="25" r="11" class="wash "/><circle cx="143" cy="155" r="11" class="wash "/><path d="M180 10v160" class=""/><path d="M220 38v105" class="pass"/><rect x="205" y="59" width="30" height="62" rx="7" class="wash pass"/><circle cx="220" cy="25" r="11" class="wash pass"/><circle cx="220" cy="155" r="11" class="wash pass"/><path d="M273 38v105" class="pass"/><rect x="258" y="59" width="30" height="62" rx="7" class="wash pass"/><circle cx="273" cy="25" r="11" class="wash pass"/><circle cx="273" cy="155" r="11" class="wash pass"/><path d="M326 38v105" class="pass"/><rect x="311" y="59" width="30" height="62" rx="7" class="wash pass"/><circle cx="326" cy="25" r="11" class="wash pass"/><circle cx="326" cy="155" r="11" class="wash pass"/></svg>
+    <div class="steps">
+      <span>Atención · mezcla entre posiciones</span>
+      <span>FFN · transformación independiente</span>
+    </div>
+    <div class="lesson">Cada posición pasa por la misma función.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>FORMA GENERAL y dimensiones internas</summary>
+    <div class="tff-sub">Después de la atención, cada vector pasa por la <strong>misma transformación</strong> de la capa: expansión a una dimensión interna, no linealidad o puerta y proyección de vuelta a <code>d<sub>model</sub></code>. Durante esta operación no hay mezcla lateral entre posiciones.</div>
 
   <div class="tff-compare">
     <section class="tff-panel tff-panel--attention" aria-label="La atención combina información entre posiciones">
@@ -76,6 +86,7 @@
   </div>
 
   <div class="tff-ref">Fuentes primarias: <a href="https://arxiv.org/abs/1706.03762">Vaswani et al., <em>Attention Is All You Need</em> (2017), §3.3</a> · <a href="https://arxiv.org/abs/2002.05202">Shazeer, <em>GLU Variants Improve Transformer</em> (2020)</a>.</div>
+  </details>
 </div>
 
 <style>

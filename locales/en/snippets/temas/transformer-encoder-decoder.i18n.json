@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/transformer-encoder-decoder.html",
-  "source_blob_sha": "f1f6ea93f38f35beb5e718be4414c9ad686689b9",
+  "source_blob_sha": "ce54bc5b0add349e9a580be697236905210be87a",
   "replacements": {
     ">FAMILIAS TRANSFORMER</div>": ">TRANSFORMER FAMILIES</div>",
     ">Encoder, decoder y encoder-decoder: cambia el contrato de atención</div>": ">Encoder, decoder and encoder-decoder: the attention contract changes</div>",
@@ -26,7 +26,11 @@
     "><b>Decoder</b><span>Visibilidad causal dentro de la salida.</span>": "><b>Decoder</b><span>Causal visibility within the output.</span>",
     "><b>Encoder-decoder</b><span>Causalidad en la salida + cross-attention sobre todo el input.</span>": "><b>Encoder-decoder</b><span>Causality in the output + cross-attention over the full input.</span>",
     "><b>Idea clave:</b> “Transformer” no describe un único diagrama. Describe bloques reutilizables cuyo patrón de atención cambia según la tarea.</div>": "><b>Key idea:</b> “Transformer” does not describe one single diagram. It describes reusable blocks whose attention pattern changes with the task.</div>",
-    ">Fuentes primarias: <a": ">Primary sources: <a"
+    ">Fuentes primarias: <a": ">Primary sources: <a",
+    ">El encoder lee toda la entrada.</span>": ">The encoder reads the full input.</span>",
+    ">El decoder causal ve hasta la posición actual.</span>": ">A causal decoder sees up to its current position.</span>",
+    ">La atención cruzada conecta la salida con la entrada codificada.</div>": ">Cross-attention connects the output to the encoded input.</div>",
+    ">Examinar las tres máscaras de atención</summary>": ">Inspect the three attention masks</summary>"
   },
   "forbidden_output_tokens": [
     "FAMILIAS TRANSFORMER",

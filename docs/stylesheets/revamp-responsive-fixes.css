@@ -254,3 +254,6 @@
   .s5-series-row__desc { grid-area: description; margin-top: .25rem; font-size: .84rem !important; line-height: 1.55 !important; }
   .s5-series-row__chapters { grid-area: chapters; justify-self: start !important; margin-top: .35rem; }
 }
+@media (max-width: 360px) {
+    .md-typeset > h1#razonamiento-en-llms { font-size: 2rem; }
+}

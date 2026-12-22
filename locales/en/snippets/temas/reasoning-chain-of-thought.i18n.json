@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/reasoning-chain-of-thought.html",
-  "source_blob_sha": "5598df0fe2401212fce7f20031cd442911a8126c",
+  "source_blob_sha": "848ef12294f7eafafda92bc9b1d55c20fae2d9c3",
   "replacements": {
     ">Los pasos intermedios pueden ayudar a resolver; no demuestran cómo tomó la decisión el modelo</div>": ">Intermediate steps can help solve a problem; they do not prove how the model made its decision</div>",
     ">CoT hace explícita una secuencia intermedia antes de la respuesta. El ejemplo muestra una descomposición útil, pero la explicación visible no debe tratarse como una traza causal perfecta.</div>": ">CoT makes an intermediate sequence explicit before the answer. The example shows a useful decomposition, but the visible explanation should not be treated as a perfect causal trace.</div>",
@@ -24,7 +24,9 @@
     ">FIDELIDAD</span>": ">FAITHFULNESS</span>",
     ">explicación visible ≠ traza causal</strong>": ">visible explanation ≠ causal trace</strong>",
     ">Evalúa la respuesta y la evidencia; no asumas que cada paso textual revela el mecanismo interno real.</small>": ">Evaluate the answer and the evidence; do not assume every textual step reveals the real internal mechanism.</small>",
-    ">Fuentes primarias: <": ">Primary sources: <"
+    ">Fuentes primarias: <": ">Primary sources: <",
+    ">explicación visible ≠ traza causal</div>": ">visible explanation ≠ causal trace</div>",
+    ">UTILIDAD · RIESGO · FIDELIDAD</summary>": ">UTILITY · RISK · FAITHFULNESS</summary>"
   },
   "forbidden_output_tokens": [
     "Los pasos intermedios pueden ayudar",

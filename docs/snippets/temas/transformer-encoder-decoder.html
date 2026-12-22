@@ -2,8 +2,18 @@
   <div class="ted-head">
     <div class="ted-kicker">FAMILIAS TRANSFORMER</div>
     <div class="ted-title">Encoder, decoder y encoder-decoder: cambia el contrato de atención</div>
-    <div class="ted-sub">Comparten bloques Transformer, pero no exponen la misma información a cada posición. La diferencia está en qué puede atender a qué y en cómo fluye la información entre entrada y salida.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="9" y="43" width="21" height="21" rx="2" class="wash "/><rect x="34" y="43" width="21" height="21" rx="2" class="wash "/><rect x="59" y="43" width="21" height="21" rx="2" class="wash "/><rect x="84" y="43" width="21" height="21" rx="2" class="wash "/><rect x="9" y="68" width="21" height="21" rx="2" class="wash "/><rect x="34" y="68" width="21" height="21" rx="2" class="wash "/><rect x="59" y="68" width="21" height="21" rx="2" class="wash "/><rect x="84" y="68" width="21" height="21" rx="2" class="wash "/><rect x="9" y="93" width="21" height="21" rx="2" class="wash "/><rect x="34" y="93" width="21" height="21" rx="2" class="wash "/><rect x="59" y="93" width="21" height="21" rx="2" class="wash "/><rect x="84" y="93" width="21" height="21" rx="2" class="wash "/><rect x="9" y="118" width="21" height="21" rx="2" class="wash "/><rect x="34" y="118" width="21" height="21" rx="2" class="wash "/><rect x="59" y="118" width="21" height="21" rx="2" class="wash "/><rect x="84" y="118" width="21" height="21" rx="2" class="wash "/><rect x="133" y="43" width="21" height="21" rx="2" class="wash pass"/><circle cx="168" cy="53" r="1" class="wash flag"/><circle cx="193" cy="53" r="1" class="wash flag"/><circle cx="218" cy="53" r="1" class="wash flag"/><rect x="133" y="68" width="21" height="21" rx="2" class="wash pass"/><rect x="158" y="68" width="21" height="21" rx="2" class="wash pass"/><circle cx="193" cy="78" r="1" class="wash flag"/><circle cx="218" cy="78" r="1" class="wash flag"/><rect x="133" y="93" width="21" height="21" rx="2" class="wash pass"/><rect x="158" y="93" width="21" height="21" rx="2" class="wash pass"/><rect x="183" y="93" width="21" height="21" rx="2" class="wash pass"/><circle cx="218" cy="103" r="1" class="wash flag"/><rect x="133" y="118" width="21" height="21" rx="2" class="wash pass"/><rect x="158" y="118" width="21" height="21" rx="2" class="wash pass"/><rect x="183" y="118" width="21" height="21" rx="2" class="wash pass"/><rect x="208" y="118" width="21" height="21" rx="2" class="wash pass"/><rect x="258" y="30" width="22" height="22" rx="2" class="wash "/><rect x="284" y="30" width="22" height="22" rx="2" class="wash "/><rect x="310" y="30" width="22" height="22" rx="2" class="wash "/><rect x="258" y="56" width="22" height="22" rx="2" class="wash "/><rect x="284" y="56" width="22" height="22" rx="2" class="wash "/><rect x="310" y="56" width="22" height="22" rx="2" class="wash "/><rect x="258" y="82" width="22" height="22" rx="2" class="wash "/><rect x="284" y="82" width="22" height="22" rx="2" class="wash "/><rect x="310" y="82" width="22" height="22" rx="2" class="wash "/><path d="M296 109v22m-7-9 7 9 7-9" class="pass"/><rect x="246" y="139" width="102" height="24" rx="7" class="wash pass"/><text class="" x="56" y="26" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">01</text><text class="" x="180" y="26" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">02</text><text class="" x="297" y="20" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">03</text></svg>
+    <div class="steps">
+      <span>El encoder lee toda la entrada.</span>
+      <span>El decoder causal ve hasta la posición actual.</span>
+    </div>
+    <div class="lesson">La atención cruzada conecta la salida con la entrada codificada.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Examinar las tres máscaras de atención</summary>
+    <div class="ted-sub">Comparten bloques Transformer, pero no exponen la misma información a cada posición. La diferencia está en qué puede atender a qué y en cómo fluye la información entre entrada y salida.</div>
 
   <div class="ted-grid" aria-label="Comparación entre encoder, decoder y encoder-decoder">
     <section class="ted-variant ted-encoder">
@@ -56,6 +66,7 @@
 
   <div class="ted-note"><b>Idea clave:</b> “Transformer” no describe un único diagrama. Describe bloques reutilizables cuyo patrón de atención cambia según la tarea.</div>
   <div class="ted-ref">Fuentes primarias: <a href="https://arxiv.org/abs/1706.03762">Vaswani et al. (2017), §3.2.3</a> · <a href="https://arxiv.org/abs/1810.04805">Devlin et al. (2018, BERT)</a>.</div>
+  </details>
 </div>
 
 <style>

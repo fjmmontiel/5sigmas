@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/transformer-attention-cost.html",
-  "source_blob_sha": "d4d6dd19cb0de22010252c637ebff89bda5875e2",
+  "source_blob_sha": "1adfe6c46a34fb8a4e2afa0256212190381ef2e7",
   "replacements": {
     ">COSTE DE ATENCIÓN DENSA</div>": ">DENSE ATTENTION COST</div>",
     ">La longitud crece linealmente; las interacciones por pares, cuadráticamente</div>": ">Sequence length grows linearly; pairwise interactions grow quadratically</div>",
@@ -41,7 +41,10 @@
     ">FlashAttention mejora el movimiento de datos sin convertir la atención densa exacta en atención lineal</strong>": ">FlashAttention improves data movement without turning exact dense attention into linear attention</strong>",
     ">O(n²) NO DESCRIBE TODO EL MODELO</span>": ">O(n²) DOES NOT DESCRIBE THE WHOLE MODEL</span>",
     ">FFN, proyecciones y otros componentes también contribuyen al coste total</strong>": ">FFNs, projections, and other components also contribute to total cost</strong>",
-    ">Fuentes primarias:": ">Primary sources:"
+    ">Fuentes primarias:": ">Primary sources:",
+    ">INTERACCIÓN ALL-TO-ALL · n × n</span>": ">ALL-TO-ALL INTERACTION · n × n</span>",
+    ">O(n²) NO DESCRIBE TODO EL MODELO</div>": ">O(n²) DOES NOT DESCRIBE THE WHOLE MODEL</div>",
+    ">FlashAttention · menos tráfico de memoria</summary>": ">FlashAttention · less memory traffic</summary>"
   },
   "forbidden_output_tokens": [
     "COSTE DE ATENCIÓN DENSA",

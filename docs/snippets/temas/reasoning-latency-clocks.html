@@ -2,8 +2,19 @@
   <div class="rl-head">
     <div class="rl-kicker">LATENCIA INTERACTIVA · RELOJES SOLAPADOS</div>
     <div class="rl-title">No midas una sola latencia</div>
-    <div class="rl-sub">Marca eventos observables. Conversación, modelo, tools y playback pueden avanzar a la vez; el usuario percibe cuándo oye algo útil y cuándo recibe el resultado.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><path d="M24 142h311m-12-9 12 9-12 9M24 29v111M155 29v111M224 29v111M332 29v111" class="reveal"/><rect x="24" y="46" width="200" height="25" rx="7" class="wash "/><rect x="155" y="96" width="177" height="25" rx="7" class="wash pass"/><text class="" x="90" y="31" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">01</text><text class="pass" x="278" y="84" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">02</text><path d="M155 154v10h69v-10" class="flag"/></svg>
+    <div class="steps">
+      <span>RELOJ CONVERSACIONAL · FIN DE TURNO → PRIMER AUDIO</span>
+      <span>RELOJ OPERACIONAL · PRIMERA DECISIÓN → OPERACIÓN</span>
+      <span>NO SUMAR A CIEGAS · Hay tiempos que se solapan.</span>
+    </div>
+    <div class="lesson">BENCHMARK ≠ INTERACCIÓN</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Comparar esperas y solapamientos</summary>
+    <div class="rl-sub">Marca eventos observables. Conversación, modelo, tools y playback pueden avanzar a la vez; el usuario percibe cuándo oye algo útil y cuándo recibe el resultado.</div>
 
   <div class="rl-timeline" aria-label="Cronología desde el final del turno hasta la entrega del resultado">
     <div class="rl-event"><small>t₀ · HABLA</small><strong>termina el turno</strong></div>
@@ -59,6 +70,7 @@
     <a href="https://platform.openai.com/docs/api-reference/realtime">OpenAI Realtime API</a> ·
     <a href="https://openai.github.io/openai-agents-python/tracing/">OpenAI Agents SDK — Tracing</a>
   </div>
+  </details>
 </div>
 
 <style>

@@ -2,8 +2,18 @@
   <div class="tep-head">
     <div class="tep-kicker">ENTRADA DEL TRANSFORMER</div>
     <div class="tep-title">Identidad del token + posición: el orden cambia la relación</div>
-    <div class="tep-sub">La autoatención no incorpora el orden por sí sola. El modelo necesita una señal posicional para distinguir secuencias con casi los mismos tokens pero relaciones distintas.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><circle cx="48" cy="36" r="20" class="wash "/><text class="" x="48" y="42" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">A</text><circle cx="310" cy="36" r="20" class="wash pass"/><text class="pass" x="310" y="42" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">B</text><circle cx="48" cy="144" r="20" class="wash pass"/><text class="pass" x="48" y="150" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">B</text><circle cx="310" cy="144" r="20" class="wash "/><text class="" x="310" y="150" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">A</text><path d="M85 36h184m-9-9 9 9-9 9" class="reveal"/><path d="M85 144h184m-9-9 9 9-9 9" class="reveal"/><text class="" x="177" y="83" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">corrigió</text><path d="M58 62l35 47m-14-2 14 2 1-13M300 62l-35 47m14-2-14 2-1-13" class="flag"/></svg>
+    <div class="steps">
+      <span>El modelo corrigió al evaluador.</span>
+      <span>El evaluador corrigió al modelo.</span>
+    </div>
+    <div class="lesson">Cambiar el orden cambia quién realiza la acción.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Comparar los vectores de ambas frases</summary>
+    <div class="tep-sub">La autoatención no incorpora el orden por sí sola. El modelo necesita una señal posicional para distinguir secuencias con casi los mismos tokens pero relaciones distintas.</div>
 
   <div class="tep-sequences" aria-label="Dos secuencias con los mismos tokens principales en posiciones diferentes">
     <div class="tep-lane">
@@ -51,6 +61,7 @@
   </div>
 
   <div class="tep-ref">Fuentes primarias: <a href="https://arxiv.org/abs/1706.03762">Vaswani et al. (2017)</a> · <a href="https://arxiv.org/abs/2104.09864">Su et al. (2021, RoPE)</a>.</div>
+  </details>
 </div>
 
 <style>

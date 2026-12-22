@@ -2,8 +2,19 @@
   <div class="ltp-head">
     <div class="ltp-kicker">DEL TEXTO A LA PREDICCIÓN</div>
     <div class="ltp-title">Un LLM repite el mismo ciclo: representar el contexto, calcular una distribución y añadir un token</div>
-    <div class="ltp-sub">La tokenización define las unidades discretas; los embeddings las convierten en vectores; el Transformer mezcla información del contexto; la capa de salida produce puntuaciones sobre el vocabulario.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="10" y="27" width="51" height="38" rx="7" class="wash "/><text class="" x="35" y="52" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">A</text><rect x="72" y="27" width="51" height="38" rx="7" class="wash "/><text class="" x="97" y="52" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">B</text><rect x="134" y="27" width="51" height="38" rx="7" class="wash "/><text class="" x="159" y="52" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">C</text><path d="M192 46h51m-9-9 9 9-9 9" class="reveal"/><rect x="264" y="17" width="77" height="15" rx="7" class="wash pass"/><rect x="264" y="42" width="51" height="15" rx="7" class="wash pass"/><rect x="264" y="67" width="25" height="15" rx="7" class="wash pass"/><path d="M303 85v46h-60m10-9-10 9 10 9" class="reveal"/><rect x="13" y="112" width="45" height="38" rx="7" class="wash "/><text class="" x="35" y="137" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">A</text><rect x="69" y="112" width="45" height="38" rx="7" class="wash "/><text class="" x="91" y="137" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">B</text><rect x="125" y="112" width="45" height="38" rx="7" class="wash "/><text class="" x="147" y="137" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">C</text><rect x="181" y="112" width="45" height="38" rx="7" class="wash pass"/><text class="pass" x="203" y="137" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">D</text></svg>
+    <div class="steps">
+      <span>El texto se divide en tokens.</span>
+      <span>Cada posición incorpora información del contexto.</span>
+      <span>El modelo calcula una distribución de probabilidad sobre el vocabulario.</span>
+    </div>
+    <div class="lesson">El token elegido entra en el siguiente paso.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Seguir un token por el modelo</summary>
+    <div class="ltp-sub">La tokenización define las unidades discretas; los embeddings las convierten en vectores; el Transformer mezcla información del contexto; la capa de salida produce puntuaciones sobre el vocabulario.</div>
 
   <div class="ltp-flow" role="img" aria-label="Flujo de un modelo de lenguaje: texto, tokens, embeddings, bloques Transformer, logits y probabilidades del siguiente token">
     <div class="ltp-card ltp-card--text">
@@ -49,6 +60,7 @@
 
   <div class="ltp-rule"><span>Separación importante</span><strong>Memoria, RAG, tools y políticas pueden rodear al modelo, pero no forman parte automáticamente de sus pesos.</strong></div>
   <div class="ltp-ref">Fuentes primarias: <a href="https://arxiv.org/abs/1808.06226">SentencePiece</a> · <a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a></div>
+  </details>
 </div>
 
 <style>

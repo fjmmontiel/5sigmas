@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/agent-tool-gate.html",
-  "source_blob_sha": "747ee3f63e3307727c38ddc32657cdcdd9590a26",
+  "source_blob_sha": "9dee172d02fa104ee12a4860fe5fb24f9c15215e",
   "replacements": {
     ">FRONTERA DE AUTORIDAD</div>": ">AUTHORITY BOUNDARY</div>",
     ">Una tool call es una propuesta, no un permiso</div>": ">A tool call is a proposal, not permission</div>",
@@ -29,7 +29,12 @@
     ">5 · SIGUIENTE DECISIÓN</span>": ">5 · NEXT DECISION</span>",
     ">continuar · reintentar · responder · parar</strong>": ">continue · retry · respond · stop</strong>",
     ">PRINCIPIO</span>": ">PRINCIPLE</span>",
-    ">El modelo propone la acción. El runtime decide si esa acción puede convertirse en un efecto.</strong>": ">The model proposes the action. The runtime decides whether that action may become an effect.</strong>"
+    ">El modelo propone la acción. El runtime decide si esa acción puede convertirse en un efecto.</strong>": ">The model proposes the action. The runtime decides whether that action may become an effect.</strong>",
+    ">Permisos · ¿Se permite ejecutar esta acción?</span>": ">Permissions · Is the action allowed?</span>",
+    ">GATE DEL RUNTIME · comprueba la propuesta</span>": ">RUNTIME GATE · checks the proposal</span>",
+    ">RESULTADO OBSERVABLE → SIGUIENTE DECISIÓN</span>": ">OBSERVABLE RESULT → NEXT DECISION</span>",
+    ">La autorización se comprueba antes de actuar.</div>": ">Authorization is checked before acting.</div>",
+    ">Abrir el recorrido de una llamada</summary>": ">Trace a tool call</summary>"
   },
   "forbidden_output_tokens": [
     "FRONTERA DE AUTORIDAD",

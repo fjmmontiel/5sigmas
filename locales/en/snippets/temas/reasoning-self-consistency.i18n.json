@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/reasoning-self-consistency.html",
-  "source_blob_sha": "edebae093bee39684daac379d9ab085449517846",
+  "source_blob_sha": "01af2d2bd2a6f6ac5c04e70f8bfdc5038b6aa609",
   "replacements": {
     ">Una trayectoria puede equivocarse; varias permiten estimar qué respuesta es estable</div>": ">One trajectory can be wrong; several let us estimate which answer is stable</div>",
     ">En vez de confiar en una única cadena, se muestrean varias trayectorias y se agregan sus respuestas normalizadas. El método ayuda cuando caminos distintos convergen; no corrige un sesgo compartido por todas las muestras.</div>": ">Instead of trusting a single chain, the system samples several trajectories and aggregates their normalized answers. The method helps when different paths converge; it does not fix a bias shared by every sample.</div>",
@@ -28,7 +28,12 @@
     ">COSTE</span>": ">COST</span>",
     ">≈ número de muestras</strong>": ">≈ number of samples</strong>",
     ">más candidatos implican más tokens, latencia y evaluación.</small>": ">more candidates mean more tokens, latency and evaluation.</small>",
-    ">Fuente primaria: <": ">Primary source: <"
+    ">Fuente primaria: <": ">Primary source: <",
+    ">TRAYECTORIA A → 42</span>": ">TRAJECTORY A → 42</span>",
+    ">Otras tres rutas → 41, 42 y 42</span>": ">Three other paths → 41, 42 and 42</span>",
+    ">AGREGAR RESPUESTAS · 42 gana por 3 a 1</span>": ">AGGREGATE ANSWERS · 42 wins 3 to 1</span>",
+    ">Un sesgo compartido puede ganar la votación.</div>": ">A shared bias can win the vote.</div>",
+    ">Ver cómo se cuentan los votos</summary>": ">See how the votes are counted</summary>"
   },
   "forbidden_output_tokens": [
     "Una trayectoria puede equivocarse",
