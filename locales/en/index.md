@@ -37,30 +37,27 @@ hide:
     </div>
   </div>
 
-  <article class="s5-start-card">
+  <article class="s5-start-card" aria-labelledby="first-lesson">
     <header class="s5-start-card__header">
-      <span>Start here</span>
-      <span>01 · AI Foundations</span>
+      <div class="s5-start-card__series">AI foundations<span>01 / 04</span></div>
+      <h2 id="first-lesson">What is AI?</h2>
+      <p>A hand-written rule and a model that learns from examples can reach the same decision.</p>
     </header>
-
-    <a class="s5-start-card__media" href="/en/series/#serie-fundamentos-ia-iag" aria-label="Start from scratch with AI Foundations">
-      <img src="/en/series/fundamentos-ia-iag/01-que-es-ia.jpg" alt="Visual for the first explanation of what artificial intelligence is" />
-    </a>
-
-    <a class="s5-start-card__cta" href="/en/series/#serie-fundamentos-ia-iag">
-      <span>
-        <small>If you do not know where to begin</small>
-        <strong>Understand AI from first principles</strong>
-      </span>
-      <span class="s5-start-card__cta-meta">4 chapters →</span>
-    </a>
-
-    <div class="s5-start-card__detail">
-      <p>Separate software, machine learning, deep learning and generative AI before moving into agents, reasoning or infrastructure.</p>
-      <a class="s5-start-card__chapter" href="/en/videos/series/fundamentos-ia-iag/01-que-es-ia/">
-        <span>Watch the first explanation</span>
-        <small><span aria-hidden="true">▶</span> 1:03 →</small>
-      </a>
+    <div class="s5-start-card__media s5-video-embed" data-s5-inline-video>
+      <div class="s5-video-embed__frame">
+        <video controls playsinline preload="none" poster="/en/series/fundamentos-ia-iag/01-que-es-ia.jpg" aria-label="What is AI?" data-s5-inline-video-player>
+          <source src="/en/series/fundamentos-ia-iag/01-que-es-ia.mp4" type="video/mp4">
+          <track kind="captions" src="/en/series/fundamentos-ia-iag/01-que-es-ia-visual-text.vtt" srclang="en" label="English">
+        </video>
+        <button class="s5-video-embed__poster" type="button" data-s5-inline-video-start aria-label="Play What is AI? · 2:12">
+          <img src="/en/series/fundamentos-ia-iag/01-que-es-ia.jpg" alt="" width="1920" height="1080">
+          <span class="s5-start-card__play">Play · 2:12</span>
+        </button>
+      </div>
+      <div class="s5-start-card__cta">
+        <a href="/en/videos/series/fundamentos-ia-iag/01-que-es-ia/">Transcript ↗</a>
+        <a href="/en/series/#serie-fundamentos-ia-iag">All 4 chapters →</a>
+      </div>
     </div>
   </article></section>
 
