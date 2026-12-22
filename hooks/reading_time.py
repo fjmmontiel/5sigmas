@@ -11,11 +11,20 @@ lo renderice, por lo que el valor aparece en el header de la página.
 """
 import re
 
-WORDS_PER_MINUTE = 230  # velocidad de lectura técnica en español
+WORDS_PER_MINUTE = 230  # velocidad de lectura técnica
 FRONT_MATTER_RE = re.compile(r"\A---\s*\n[\s\S]*?\n---\s*(?:\n|$)")
 
 
+def is_company_report(page):
+    path = page.file.src_uri
+    return path.startswith("analisis-de-empresas/") and not path.endswith("/index.md")
+
+
 def on_page_markdown(markdown, page, **kwargs):
+    page.meta['reading_time'] = reading_minutes(page, markdown)
+
+
+def reading_minutes(page, markdown=""):
     # Keep the existing hook order so the `reading_time` page metadata cannot
     # shadow the mkdocs-macros helper with the same name. Count the source file
     # instead of macro-expanded Markdown when MkDocs exposes it (1.6+).
@@ -38,6 +47,11 @@ def on_page_markdown(markdown, page, **kwargs):
     # Links markdown: conservar solo el texto visible [texto](url)
     text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', text)
 
+    if is_company_report(page):
+        # References, Markdown delimiters and link identifiers are not prose.
+        text = re.sub(r"^ {0,3}\[[^\]\n]+\]:.*$", "", text, flags=re.MULTILINE)
+        text = re.sub(r"\[([^\]]+)\]\[[^\]]*\]", r"\1", text)
+        text = re.sub(r"(?<!\S)[#|>*_:~-]+(?!\S)", "", text)
+
     words = len(text.split())
-    minutes = max(1, round(words / WORDS_PER_MINUTE))
-    page.meta['reading_time'] = minutes
+    return max(1, round(words / WORDS_PER_MINUTE))

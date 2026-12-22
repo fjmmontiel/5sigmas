@@ -7,7 +7,7 @@ seo_title: "Colonial SFL · El ahorro al cambiar motores de ventilación"
 video_date: 2026-12-21
 video: 34_colonial-video.mp4
 video_poster: 34_colonial-video.jpg
-video_title: "Colonial SFL: cómo medir el ahorro de climatización"
+video_title: "Colonial SFL · El ahorro al cambiar motores de ventilación"
 video_summary: "La sustitución de motores, el control y la evidencia del ahorro en dos edificios de oficinas."
 video_duration: PT1M12S
 video_captions: 34_colonial-video-visual-text.vtt

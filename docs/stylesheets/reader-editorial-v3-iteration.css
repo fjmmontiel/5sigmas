@@ -206,6 +206,12 @@ body:has(.s5-reader-shell) .sm-wrap .sm-dot {
   }
 }
 
+.md-typeset > .s5-company-time {
+  margin: 0 0 .65rem !important;
+  font-size: .68rem !important;
+  line-height: 1.5;
+}
+
 /* Inline article videos use a deterministic poster-first surface. The native
    video remains in the DOM for media coordination and indexing, but its browser
    chrome cannot leak into first paint before the reader asks to play it. */

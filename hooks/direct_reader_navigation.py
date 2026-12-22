@@ -5,7 +5,14 @@ from __future__ import annotations
 from html import escape
 from pathlib import Path
 import re
+import sys
 from typing import Any
+
+
+HOOKS_DIR = Path(__file__).resolve().parent
+if str(HOOKS_DIR) not in sys.path:
+    sys.path.insert(0, str(HOOKS_DIR))
+from reading_time import is_company_report, reading_minutes
 
 
 _DEFAULT_UI = {
@@ -285,6 +292,21 @@ def _render(
         "</button>"
     )
     return aside, toggle
+
+
+def on_page_content(html, page, config, **kwargs):
+    if not is_company_report(page):
+        return html
+
+    label = _reader_ui(config)["reading_time_label"]
+    # Spanish pages already carry the estimate. The English build uses
+    # the same source calculation here without changing other page types.
+    minutes = page.meta.get("reading_time") or reading_minutes(page)
+    return (
+        '<div class="s5-reading-meta s5-company-time">'
+        f'<span>{escape(label)}</span><strong>{minutes} min</strong>'
+        '</div>\n' + html
+    )
 
 
 def _reading_time_pattern(ui: dict[str, str]) -> re.Pattern[str]:
