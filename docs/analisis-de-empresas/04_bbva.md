@@ -23,6 +23,10 @@ video_chapters:
 - name: Del AUC al efecto real
   start: 36
   end: 54
+video_takeaways:
+  - "El orden de las pantallas aporta información al modelo."
+  - "Decoder-MEAN logró el mayor AUC en esta comparación."
+  - "Una prueba aleatoria permitiría medir cuántas contrataciones genera la oferta."
 ---
 
 # BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA

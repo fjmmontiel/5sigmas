@@ -23,6 +23,10 @@ video_chapters:
 - name: Qué medir · Compra y ergonomía
   start: 36
   end: 54
+video_takeaways:
+  - "El avatar muestra la prenda. El ajuste real se comprueba al probarla."
+  - "En 2021 Inditex describió cómo rotaba tareas con Orquest e IA."
+  - "Para evaluar la compra, compara conversión y motivos de devolución."
 ---
 
 # Inditex y la IA: coordinar el negocio, transformar la experiencia

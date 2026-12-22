@@ -25,6 +25,10 @@ video_chapters:
 - name: "La prueba pendiente"
   start: 54
   end: 72
+video_takeaways:
+  - "Poder consultar el catálogo y solicitar una tarjeta son pasos distintos."
+  - "El préstamo que aparece en el ejemplo ya estaba preconcedido."
+  - "Para evaluar el proceso hay que incluir el tiempo del especialista."
 ---
 
 # CaixaBank: de la oficina conectada a la contratación asistida

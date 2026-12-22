@@ -6,6 +6,10 @@ lang: en
 date: 2026-12-03
 video_date: 2026-12-04
 seo_title: "How BBVA uses AI agents and a shared data platform"
+video_takeaways:
+  - "The sequence of screens provides a signal for the model."
+  - "Decoder-MEAN had the highest AUC in this comparison."
+  - "A randomised test could measure the extra sign-ups caused by the offer."
 ---
 
 # BBVA: from digitising channels to organising work around AI

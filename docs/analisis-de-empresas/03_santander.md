@@ -22,6 +22,10 @@ video_chapters:
 - name: Qué medir · Registro y resolución
   start: 36
   end: 54
+video_takeaways:
+  - "El sistema completa campos del CRM a partir de las llamadas."
+  - "En Brasil, la cifra de rapidez se refiere al trámite de reclamación."
+  - "Para evaluar el resultado hay que contar errores y resoluciones al primer contacto."
 ---
 
 # Cómo usa Santander la IA en banca

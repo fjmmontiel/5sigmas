@@ -22,6 +22,10 @@ video_chapters:
 - name: Cuánto tarda una inspección
   start: 36
   end: 54
+video_takeaways:
+  - "Al cierre de STAR, Iberdrola comunicó 10,7 millones de contadores en España."
+  - "MeteoFlow adapta la previsión a cada parque renovable."
+  - "En Brasil, el dato de tiempo de respuesta no aísla el efecto de la IA."
 ---
 
 # Cómo usa Iberdrola la IA en la red eléctrica
