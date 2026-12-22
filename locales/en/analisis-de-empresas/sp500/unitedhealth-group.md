@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Avery can pass a member’s question to an agent with its context."
+  - "Before a visit, a professional can review a written or audio summary."
+  - "Track omissions and repeat contacts separately."
 ---
 
 # UnitedHealth Group · How it uses AI

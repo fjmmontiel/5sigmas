@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Energía y reparto
   start: 36
   end: 54
+video_takeaways:
+  - "La demanda y las restricciones condicionan el plan horario."
+  - "El nivel del depósito y el consumo ayudan a programar una entrega."
+  - "Los kilómetros y las urgencias se pueden comparar por depósito y semana."
 ---
 
 # Linde · Un coste energético depende del momento

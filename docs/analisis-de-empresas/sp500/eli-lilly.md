@@ -25,6 +25,10 @@ video_chapters:
 - name: De la propuesta al uso
   start: 36
   end: 54
+video_takeaways:
+  - "Lilly usa inspección visual asistida en líneas de autoinyectores."
+  - "El catálogo interno permite revisar las herramientas disponibles."
+  - "Tener acceso y usar una herramienta son medidas distintas."
 ---
 
 # Eli Lilly · Un cambio de planta llega a la mesa de decisión

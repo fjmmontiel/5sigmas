@@ -25,6 +25,10 @@ video_chapters:
 - name: La calidad después de la velocidad
   start: 36
   end: 54
+video_takeaways:
+  - "APOLO combina datos de producción, geología y diseño para generar previsiones."
+  - "ApEX busca documentos para el equipo técnico."
+  - "El error de previsión y la calidad de las fuentes requieren pruebas distintas."
 ---
 
 # Chevron · Cómo aplica la IA

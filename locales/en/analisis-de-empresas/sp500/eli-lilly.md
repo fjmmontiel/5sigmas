@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "Lilly uses assisted visual inspection on autoinjector lines."
+  - "An internal catalog supports tool review."
+  - "Access and actual use measure different things."
 ---
 
 # Eli Lilly · A factory change reaches the decision table

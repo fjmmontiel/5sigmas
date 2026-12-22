@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Demand and constraints shape the hourly plan."
+  - "Tank levels and consumption help schedule deliveries."
+  - "Compare mileage and urgent deliveries per tank per week."
 ---
 
 # Linde · Energy cost depends on timing

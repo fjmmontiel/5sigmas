@@ -25,6 +25,10 @@ video_chapters:
 - name: Comparar un expediente y un indicador
   start: 36
   end: 54
+video_takeaways:
+  - "CAKE propone mercados y obligaciones con referencias."
+  - "MANTIS reúne datos de distintas fuentes de fabricación."
+  - "El tiempo hasta la aprobación incluye la revisión humana."
 ---
 
 # Merck & Co. · Un cambio necesita una evaluación regulatoria

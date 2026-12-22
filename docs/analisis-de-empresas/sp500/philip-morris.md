@@ -25,6 +25,10 @@ video_chapters:
 - name: Disponibilidad y aprendizaje aplicado
   start: 36
   end: 54
+video_takeaways:
+  - "Aleph ajusta la velocidad de línea según las señales de los equipos."
+  - "AI Ready mide su alcance inicial por las personas que participan."
+  - "El desempeño en una tarea ayuda a comprobar lo aprendido."
 ---
 
 # Philip Morris International · Cómo aplica la IA

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Ad planning starts with the audience, objectives and schedule."
+  - "The sales team prepares the proposal with the advertiser."
+  - "The Disney+ text and voice search test left its effect on playback open."
 ---
 
 # The Walt Disney Company · How it uses AI

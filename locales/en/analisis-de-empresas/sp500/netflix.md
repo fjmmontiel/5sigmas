@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "AI Discover lets viewers pick and refine a topic on supported TVs."
+  - "MediaFM combines video, sound and text to retrieve clips."
+  - "Time to playback and cost per approved clip measure different processes."
 ---
 
 # Netflix · How it uses AI

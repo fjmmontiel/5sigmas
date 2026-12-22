@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Consultas y asientos
   start: 36
   end: 54
+video_takeaways:
+  - "AskHR atiende las consultas habituales y deriva las complejas."
+  - "Jobotx coteja los datos con el libro mayor antes de la aprobación."
+  - "Un caso reabierto cambia el coste de resolverlo."
 ---
 
 # IBM · Cómo aplica la IA

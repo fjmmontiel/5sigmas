@@ -25,6 +25,10 @@ video_chapters:
 - name: Cómo comprobar ambos controles
   start: 36
   end: 54
+video_takeaways:
+  - "Los registros de mantenimiento pueden anticipar una alerta."
+  - "El operario recibe un aviso si el montaje se desvía de la referencia."
+  - "Para valorar el sistema también cuentan las falsas alarmas."
 ---
 
 # AbbVie · Un operario encuentra una discrepancia en el montaje

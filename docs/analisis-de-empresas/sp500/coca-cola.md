@@ -25,6 +25,10 @@ video_chapters:
 - name: La prueba y las cuentas
   start: 36
   end: 54
+video_takeaways:
+  - "El algoritmo combina ventas, clima y ubicación para recomendar un producto."
+  - "La prueba llegó a unos mil puntos de venta."
+  - "En I+D, interpretar las reacciones grabadas con consentimiento requiere validación."
 ---
 
 # The Coca-Cola Company · Cómo aplica la IA
@@ -34,7 +38,7 @@ video_chapters:
 Un comerciante recibe una propuesta para completar su nevera. En otra mesa, un equipo de investigación revisa qué evidencia tiene para decidir entre dos ideas de producto. Las escenas son hipotéticas. En la primera, el valor depende de lo que acaba vendiéndose en la tienda. En la segunda, depende de si la información ayuda a tomar una mejor decisión.
 
 <figure>
-  <img src="/assets/images/coca-cola/coca-cola.jpg" width="810" height="1440" style="width:100%;max-width:540px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Torre de la sede de Coca-Cola en Atlanta">
+  <img src="/assets/images/coca-cola/coca-cola.jpg" width="810" height="1440" style="width:100%;max-width:min(420px,32svh);display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Torre de la sede de Coca-Cola en Atlanta">
   <figcaption>Sede de The Coca-Cola Company en Atlanta, en enero de 2020.<br><small><a href="https://commons.wikimedia.org/wiki/File:Coca-Cola_World_Headquarters.jpg">JJonahJackalope · Wikimedia Commons</a> · 2020-01-12 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Redimensionada y recomprimida</small></figcaption>
 </figure>
 

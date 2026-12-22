@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "CIB reported reviewing more than twice the volume."
+  - "The bank said manual checks fell by half."
+  - "Calculating the absolute change requires the original counts."
 ---
 
 # JPMorgan Chase · How it uses AI

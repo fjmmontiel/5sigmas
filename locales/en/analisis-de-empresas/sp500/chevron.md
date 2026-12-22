@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "APOLO combines production, geology and design data to make forecasts."
+  - "ApEX retrieves documents for the technical team."
+  - "Forecast error and source quality require different tests."
 ---
 
 # Chevron · How it uses AI

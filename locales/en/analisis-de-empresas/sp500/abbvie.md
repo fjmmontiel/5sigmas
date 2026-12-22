@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Maintenance records can trigger an early warning."
+  - "Operators get an alert when assembly differs from the reference."
+  - "False alarms also matter when evaluating the system."
 ---
 
 # AbbVie · An operator encounters an assembly discrepancy

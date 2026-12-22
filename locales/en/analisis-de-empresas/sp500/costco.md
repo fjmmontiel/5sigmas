@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "An SAP trial used sales history to produce daily forecasts."
+  - "Vertex AI ranks results in the search engine."
+  - "Bakery waste and search relevance are measured separately."
 ---
 
 # Costco · How it uses AI

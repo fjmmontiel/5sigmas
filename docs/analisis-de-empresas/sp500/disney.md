@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Propuestas y reproducciones
   start: 36
   end: 54
+video_takeaways:
+  - "La planificación publicitaria parte del público, los objetivos y el calendario."
+  - "El equipo comercial prepara la propuesta con el anunciante."
+  - "En Disney+, la prueba de búsqueda por texto o voz dejó abierto el efecto sobre las reproducciones."
 ---
 
 # The Walt Disney Company · Cómo aplica la IA

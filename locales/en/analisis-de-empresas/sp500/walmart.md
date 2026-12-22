@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Sparky suggests available products from a photo of a shopping list."
+  - "The customer reviews the selection before buying."
+  - "The initial estimate of 90 to 30 minutes refers to planning overnight restocking."
 ---
 
 # Walmart · How it uses AI

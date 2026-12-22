@@ -27,17 +27,17 @@
 @keyframes jpmorgan-escala-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
 
  @scope (.jpmorgan-escala) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.jpmorgan-escala) {
- .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); min-width:0; }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- .unit { margin:.6em 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
+ .unit { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:baseline; gap:.3em .6em; margin:.6em 0 0; font-weight:650; }
+ .unit span:last-child { font-variant-numeric:tabular-nums; color:var(--navy); }
  .bar { margin:.2em 0 .4em; border-radius:4px; overflow:hidden; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ .bar + .unit:has(+ .bar .trip) { margin-top:1.2em; }
+ @media(max-width:540px) {
+  :scope { padding:.76rem; }
+  :scope h3 { margin:.1rem 0 .45rem; }
+  :scope p { font-size:.84rem; margin:.4rem 0 .55rem; }
+  .unit { font-size:.8rem; }
+  .bar { height:1rem; }
+ }
  }
 </style>
 <h3>JPMorgan Chase · Q3</h3>

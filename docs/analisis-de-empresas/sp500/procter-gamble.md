@@ -25,6 +25,10 @@ video_chapters:
 - name: Actualización, desperdicio y prototipos
   start: 36
   end: 54
+video_takeaways:
+  - "En fábrica, el equipo puede investigar una desviación en los datos."
+  - "Pantene Europe probó conceptos, envases y anuncios con IA."
+  - "El coste de prototipos equivalentes permite valorar el esfuerzo creativo."
 ---
 
 # Procter & Gamble · Cómo aplica la IA

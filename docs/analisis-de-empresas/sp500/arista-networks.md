@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Versiones e incidencias
   start: 36
   end: 54
+video_takeaways:
+  - "Los ingenieros eligen qué hallazgos investigar antes de publicar."
+  - "FEED agrupa anomalías para que el operador las valore."
+  - "Las reaperturas ayudan a comprobar si la corrección duró."
 ---
 
 # Arista Networks · Verificar una versión y entender una anomalía

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "With consent, Debrief prepares notes and a follow-up draft."
+  - "The adviser can edit it before sending."
+  - "AskResearchGPT links to the reports so an employee can check the sources."
 ---
 
 # Morgan Stanley · A meeting ends with work outstanding

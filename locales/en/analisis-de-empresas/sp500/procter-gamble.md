@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Factory staff can investigate a deviation in equipment data."
+  - "Pantene Europe used AI to explore concepts, packaging and ads."
+  - "The cost of comparable prototypes helps assess creative effort."
 ---
 
 # Procter & Gamble · How it uses AI

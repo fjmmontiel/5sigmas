@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "GEICO policyholders can switch from the assistant to a person."
+  - "BNSF combines thermal sensing and vision to monitor moving wheels."
+  - "An alert needs confirmation before it counts as a defect."
 ---
 
 # Berkshire Hathaway · How it uses AI

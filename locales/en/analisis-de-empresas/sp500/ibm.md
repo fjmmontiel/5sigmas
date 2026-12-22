@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "AskHR handles routine requests and passes complex ones to specialists."
+  - "Jobotx checks data against the ledger before approval."
+  - "Reopened cases change the cost of resolving a request."
 ---
 
 # IBM · How it uses AI

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "The integration assistant summarizes verified documentation."
+  - "Unlocked suggests projects and mentors based on skills an employee wants to develop."
+  - "Time to fill an opening measures something different from project hours."
 ---
 
 # Mastercard · How it uses AI

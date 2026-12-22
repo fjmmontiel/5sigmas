@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "A person reviews the summary that Copilot prepares."
+  - "The Breda site documented its use of smart cameras."
+  - "Comparisons require batches of similar formats."
 ---
 
 # Amgen · How it uses AI

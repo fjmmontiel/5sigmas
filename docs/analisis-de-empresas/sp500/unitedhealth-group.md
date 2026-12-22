@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir por consulta y por expediente
   start: 36
   end: 54
+video_takeaways:
+  - "Avery puede trasladar la consulta de un afiliado a un agente."
+  - "Antes de una visita, el profesional puede revisar un resumen escrito o en audio."
+  - "Las omisiones y las consultas repetidas se miden por separado."
 ---
 
 # UnitedHealth Group · Cómo aplica la IA
