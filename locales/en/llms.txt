@@ -48,6 +48,7 @@
 - [Air Liquide · How it uses AI](https://5sigmas.com/en/analisis-de-empresas/europa/air-liquide/index.html.md)
 - [Airbus · How it uses AI](https://5sigmas.com/en/analisis-de-empresas/europa/airbus/index.html.md)
 - [Allianz · How it uses AI](https://5sigmas.com/en/analisis-de-empresas/europa/allianz/index.html.md)
+- [Arm and AI · Performance per chip and per server rack](https://5sigmas.com/en/analisis-de-empresas/europa/arm/index.html.md)
 - [How ASML uses machine learning to measure wafers](https://5sigmas.com/en/analisis-de-empresas/europa/asml/index.html.md)
 - [AstraZeneca · Which part of a trial can Evinova make cheaper](https://5sigmas.com/en/analisis-de-empresas/europa/astrazeneca/index.html.md)
 - [British American Tobacco · How it uses AI](https://5sigmas.com/en/analisis-de-empresas/europa/british-american-tobacco/index.html.md)

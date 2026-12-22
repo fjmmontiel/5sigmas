@@ -47,6 +47,7 @@
 - [Air Liquide · Decidir qué planta produce y cuándo sale el camión](https://5sigmas.com/analisis-de-empresas/europa/air-liquide/index.html.md)
 - [Airbus · Detectar una avería antes de que interrumpa un vuelo](https://5sigmas.com/analisis-de-empresas/europa/airbus/index.html.md)
 - [Allianz · Qué parte de un siniestro puede resolver la automatización](https://5sigmas.com/analisis-de-empresas/europa/allianz/index.html.md)
+- [Arm y la IA · Rendimiento por chip y por armario de servidores](https://5sigmas.com/analisis-de-empresas/europa/arm/index.html.md)
 - [Cómo usa ASML el aprendizaje automático para medir obleas](https://5sigmas.com/analisis-de-empresas/europa/asml/index.html.md)
 - [AstraZeneca · Qué parte de un ensayo puede abaratar Evinova](https://5sigmas.com/analisis-de-empresas/europa/astrazeneca/index.html.md)
 - [British American Tobacco · Probar cambios de software y vigilar equipos en fábrica](https://5sigmas.com/analisis-de-empresas/europa/british-american-tobacco/index.html.md)

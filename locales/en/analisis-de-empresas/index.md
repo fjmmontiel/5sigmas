@@ -4,7 +4,7 @@ description: "In-depth analysis of corporate AI strategies, with charts, public 
 lang: en
 seo_title: How companies in Spain, Europe and the United States use AI
 date: 2026-11-08
-date_modified: 2026-12-03
+date_modified: 2026-12-22
 template: company-catalogue.html
 hide:
   - navigation
@@ -25,7 +25,7 @@ hide:
       <small>Spain</small>
       <span class="company-arrow" aria-hidden="true">↓</span>
     </a>
-    <a href="#mercado-europa"><strong>Europe</strong><small>STOXX Europe 600</small><span class="company-arrow" aria-hidden="true">↓</span></a>
+    <a href="#mercado-europa"><strong>Europe</strong><small>European selection</small><span class="company-arrow" aria-hidden="true">↓</span></a>
     <a href="#mercado-sp500"><strong>S&amp;P 500</strong><small>United States</small><span class="company-arrow" aria-hidden="true">↓</span></a>
   </nav>
 </header>
@@ -169,6 +169,8 @@ hide:
 
 <h3 id="market-europa-title">Europe</h3>
 
+<p class="company-market-source">This selection includes European companies listed in other markets. Companies shared with the IBEX 35 and S&amp;P 500 have a single report.</p>
+
 <div class="company-sectors" markdown="1">
 
 <section class="company-sector" data-sector="industry" aria-labelledby="sector-europa" markdown="1">
@@ -180,6 +182,7 @@ hide:
 - [**Siemens** <small>Engineering · From draft to validated change</small>](europa/siemens.md)
 - [**Schneider Electric** <small>Equipment, software and services</small>](europa/schneider-electric.md)
 - [**ABB** <small>ABB’s revenue and the value to the customer</small>](europa/abb.md)
+- [**Linde** <small>Industrial gases · Power and demand</small>](sp500/linde.md)
 - [**Air Liquide** <small>Production · Allocating the load across connected plants</small>](europa/air-liquide.md)
 - [**Rio Tinto** <small>Rail · Shortening the transport cycle</small>](europa/rio-tinto.md)
 
@@ -264,6 +267,7 @@ hide:
 
 <h4 id="sector-europa-technology">Technology and telecoms</h4>
 
+- [**Arm** <small>AI agents · Power and server density</small>](europa/arm.md)
 - [**Deutsche Telekom** <small>An operator with service revenue and ongoing investment</small>](europa/deutsche-telekom.md)
 
 </section>

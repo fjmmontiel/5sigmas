@@ -4,7 +4,7 @@ description: "Análisis profundos de estrategias empresariales de IA, con gráfi
 lang: es
 seo_title: Cómo usan la IA las empresas del IBEX 35, Europa y Estados Unidos
 date: 2026-11-08
-date_modified: 2026-12-03
+date_modified: 2026-12-22
 template: company-catalogue.html
 hide:
   - navigation
@@ -25,7 +25,7 @@ hide:
       <small>España</small>
       <span class="company-arrow" aria-hidden="true">↓</span>
     </a>
-    <a href="#mercado-europa"><strong>Europa</strong><small>STOXX Europe 600</small><span class="company-arrow" aria-hidden="true">↓</span></a>
+    <a href="#mercado-europa"><strong>Europa</strong><small>Selección europea</small><span class="company-arrow" aria-hidden="true">↓</span></a>
     <a href="#mercado-sp500"><strong>S&amp;P 500</strong><small>Estados Unidos</small><span class="company-arrow" aria-hidden="true">↓</span></a>
   </nav>
 </header>
@@ -169,6 +169,8 @@ hide:
 
 <h3 id="market-europa-title">Europa</h3>
 
+<p class="company-market-source">Esta selección incluye empresas europeas con cotización en otros mercados. Las fichas compartidas con el IBEX 35 y el S&amp;P 500 mantienen una dirección única.</p>
+
 <div class="company-sectors" markdown="1">
 
 <section class="company-sector" data-sector="industry" aria-labelledby="sector-europa" markdown="1">
@@ -180,6 +182,7 @@ hide:
 - [**Siemens** <small>Ingeniería · Del borrador a un cambio validado</small>](europa/siemens.md)
 - [**Schneider Electric** <small>Equipos, software y servicio</small>](europa/schneider-electric.md)
 - [**ABB** <small>Inspección · Separar un interruptor con un posible defecto</small>](europa/abb.md)
+- [**Linde** <small>Gases industriales · Energía y demanda</small>](sp500/linde.md)
 - [**Air Liquide** <small>Producción · Repartir la carga entre plantas conectadas</small>](europa/air-liquide.md)
 - [**Rio Tinto** <small>Ferrocarril · Acortar el ciclo de transporte</small>](europa/rio-tinto.md)
 
@@ -264,6 +267,7 @@ hide:
 
 <h4 id="sector-europa-technology">Tecnología y telecomunicaciones</h4>
 
+- [**Arm** <small>Agentes de IA · Potencia y densidad de servidores</small>](europa/arm.md)
 - [**Deutsche Telekom** <small>Una operadora con ingresos de servicio e inversión continua</small>](europa/deutsche-telekom.md)
 
 </section>

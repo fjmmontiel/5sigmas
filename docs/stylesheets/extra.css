@@ -1420,3 +1420,13 @@ a.scat-card[data-series-slug]:hover {
 .s5-article-audio__player {
     width: 100%;
 }
+
+/* Keep the diagram's reading width when the modal adds its own frame. */
+@media (max-width: 480px) {
+    .anim-shell-modal__body:has(.eval-map) { padding: 0; }
+    .anim-shell-modal__body .anim-brand-shell:has(.eval-map) {
+        padding-inline: 0;
+        border: 0;
+        box-shadow: none;
+    }
+}

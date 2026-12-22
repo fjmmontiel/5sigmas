@@ -3159,6 +3159,25 @@ analisis-de-empresas/europa/ubs.md:
     start: 36
     end: 54
 
+analisis-de-empresas/europa/arm.md:
+  video: arm-video.mp4
+  video_poster: arm-video.jpg
+  video_title: Arm and AI · Performance per chip and per server rack
+  video_summary: What the Arm AGI CPU test against AMD EPYC 9755 measures, how memory affects the comparison and how much a customer must save to recover migration costs.
+  video_duration: PT55S
+  video_captions: arm-video-visual-text.vtt
+  video_transcript: arm-video-transcript.html
+  video_chapters:
+  - name: Licences and royalties
+    start: 0
+    end: 18
+  - name: What the CPU does
+    start: 18
+    end: 37
+  - name: From benchmarks to cost per task
+    start: 37
+    end: 55
+
 analisis-de-empresas/europa/unilever.md:
   video: unilever-video.mp4
   video_poster: unilever-video.jpg
