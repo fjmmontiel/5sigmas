@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué cuesta resolver cada caso
   start: 36
   end: 54
+video_takeaways:
+  - "EricaAssist resume el motivo de la llamada para el agente."
+  - "AskGPS reúne información interna para los especialistas de tesorería."
+  - "El tiempo ahorrado se contrasta con las correcciones y las consultas repetidas."
 ---
 
 # Bank of America · Cómo aplica la IA

@@ -25,6 +25,10 @@ video_chapters:
 - name: Dos filiales, dos métricas
   start: 36
   end: 54
+video_takeaways:
+  - "En GEICO, el asegurado puede pasar del asistente a una persona."
+  - "BNSF combina sensores térmicos y visión para observar ruedas en marcha."
+  - "Una alerta necesita confirmación antes de contarla como defecto."
 ---
 
 # Berkshire Hathaway · La IA se mide en las filiales

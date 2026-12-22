@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "EricaAssist summarizes the reason for a call for the agent."
+  - "AskGPS retrieves internal information for treasury specialists."
+  - "Check time saved against corrections and repeat contacts."
 ---
 
 # Bank of America · How it uses AI

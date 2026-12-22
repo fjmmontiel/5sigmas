@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "In Guyana, the system recommends drilling adjustments."
+  - "In refining pilots, the operator assesses Sofia’s diagnosis."
+  - "The energy savings attributable to the tool remain unclear."
 ---
 
 # ExxonMobil · How it uses AI

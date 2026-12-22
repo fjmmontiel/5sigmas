@@ -25,6 +25,10 @@ video_chapters:
 - name: Tiempo de técnico y de taller
   start: 36
   end: 54
+video_takeaways:
+  - "Un técnico examina imágenes de los álabes del GEnx."
+  - "Los planificadores anticipan los pedidos de piezas para motores LEAP."
+  - "Las revisiones repetidas también cuentan al medir el tiempo ahorrado."
 ---
 
 # GE Aerospace · Cómo aplica la IA

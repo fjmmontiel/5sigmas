@@ -25,6 +25,10 @@ video_chapters:
 - name: Evaluar la resolución completa
   start: 36
   end: 54
+video_takeaways:
+  - "Las excepciones de facturación pasan a revisión."
+  - "Un agente clasifica las solicitudes de soporte y las deriva."
+  - "El coste de resolver un caso incluye la supervisión."
 ---
 
 # Thermo Fisher Scientific · Tramitar facturas y derivar consultas de clientes

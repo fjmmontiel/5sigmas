@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué mide cada flujo
   start: 36
   end: 54
+video_takeaways:
+  - "CIB comunicó más del doble de volumen revisado."
+  - "Las comprobaciones manuales se redujeron a la mitad según el banco."
+  - "Faltan los recuentos de partida para calcular el cambio absoluto."
 ---
 
 # JPMorgan Chase · Del asistente interno al proceso bancario

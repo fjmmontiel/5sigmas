@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Engineers decide which findings to investigate before a release."
+  - "FEED groups anomalies for an operator to assess."
+  - "Reopened cases help show whether a fix lasted."
 ---
 
 # Arista Networks · How it uses AI

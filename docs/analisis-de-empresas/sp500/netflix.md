@@ -25,6 +25,10 @@ video_chapters:
 - name: De una sugerencia a un resultado
   start: 36
   end: 54
+video_takeaways:
+  - "AI Discover permite elegir y refinar un tema en televisores compatibles."
+  - "MediaFM combina vídeo, sonido y texto para recuperar fragmentos."
+  - "El tiempo hasta reproducir y el coste por clip aprobado miden procesos distintos."
 ---
 
 # Netflix · Cómo aplica la IA

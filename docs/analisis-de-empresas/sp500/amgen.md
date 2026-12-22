@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Preparación y control
   start: 36
   end: 54
+video_takeaways:
+  - "Una persona revisa el resumen que prepara Copilot."
+  - "El centro de Breda documentó el uso de cámaras inteligentes."
+  - "Para contrastar resultados hacen falta lotes de formato similar."
 ---
 
 # Amgen · Preparación de reuniones y control de envasado

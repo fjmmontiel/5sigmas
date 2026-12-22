@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Aleph adjusts line speed using signals from equipment."
+  - "AI Ready tracks initial reach through participation."
+  - "Performance on a task helps check what participants learned."
 ---
 
 # Philip Morris International · How it uses AI

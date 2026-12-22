@@ -25,6 +25,10 @@ video_chapters:
 - name: Tiempo de activación y nivel de servicio
   start: 36
   end: 54
+video_takeaways:
+  - "El equipo clínico valora la viabilidad de los centros candidatos."
+  - "Agent Alpha reúne datos de planificación y distribución."
+  - "El tiempo de activación de un centro y las existencias responden a preguntas distintas."
 ---
 
 # Johnson & Johnson · Un centro candidato aún necesita una evaluación

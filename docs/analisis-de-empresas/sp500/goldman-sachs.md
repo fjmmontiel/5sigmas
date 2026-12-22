@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Cambios y análisis revisados
   start: 36
   end: 54
+video_takeaways:
+  - "El ingeniero fija el objetivo y guía al agente."
+  - "Marquee AI reúne información para responder a una consulta de mercado."
+  - "El equipo puede rastrear tanto las afirmaciones como los cálculos."
 ---
 
 # Goldman Sachs · Un cambio de software necesita aceptación
@@ -34,7 +38,7 @@ video_chapters:
 Un ingeniero recibe una solicitud para modificar una aplicación interna. Define el resultado esperado, revisa una propuesta de implementación y comprueba que las pruebas cubren el cambio. Puede delegar parte de la escritura a un agente. La decisión de aceptar el cambio sigue necesitando evidencia. Esta escena hipotética permite contar el trabajo completo, incluidas las correcciones que aparecen después de la primera propuesta.
 
 <figure>
-  <img src="/assets/images/goldman-sachs/goldman-sachs.jpg" width="810" height="1440" style="width:100%;max-width:540px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Vista desde la calle de la sede de Goldman Sachs">
+  <img src="/assets/images/goldman-sachs/goldman-sachs.jpg" width="810" height="1440" style="width:100%;max-width:min(420px,32svh);display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Vista desde la calle de la sede de Goldman Sachs">
   <figcaption>Sede de Goldman Sachs, fotografiada en 2024.<br><small><a href="https://commons.wikimedia.org/wiki/File:Goldman_Sachs_Headquarters_%2853876567922%29.jpg">Eden, Janine and Jim from New York City · Wikimedia Commons</a> · 2024-07-23 · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · Redimensionada y recomprimida</small></figcaption>
 </figure>
 

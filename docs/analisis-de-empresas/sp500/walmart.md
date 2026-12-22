@@ -25,6 +25,10 @@ video_chapters:
 - name: El pedido y la estantería
   start: 36
   end: 54
+video_takeaways:
+  - "Sparky propone artículos disponibles a partir de una foto de la lista."
+  - "El cliente revisa la selección antes de comprar."
+  - "La estimación inicial de 90 a 30 minutos corresponde a planificar la reposición nocturna."
 ---
 
 # Walmart · Del carrito a la estantería

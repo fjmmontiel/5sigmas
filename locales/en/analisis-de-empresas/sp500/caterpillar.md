@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "A shared platform collects and checks operating data."
+  - "Caterpillar and NVIDIA are working on production forecasting and scheduling."
+  - "Compare plants with similar workloads."
 ---
 
 # Caterpillar · A record needs validation before reuse

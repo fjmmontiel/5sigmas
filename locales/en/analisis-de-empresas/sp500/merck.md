@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "CAKE suggests markets and obligations with references."
+  - "MANTIS brings together data from manufacturing sources."
+  - "Time to approval includes human review."
 ---
 
 # Merck & Co. · A change needs regulatory assessment

@@ -25,6 +25,10 @@ video_chapters:
 - name: El coste de dos decisiones
   start: 36
   end: 54
+video_takeaways:
+  - "El asistente de integración resume documentación verificada."
+  - "Unlocked propone proyectos y mentorías según las habilidades que interesa desarrollar."
+  - "El tiempo para cubrir una vacante mide otra cosa que las horas de proyecto."
 ---
 
 # Mastercard · Cómo aplica la IA

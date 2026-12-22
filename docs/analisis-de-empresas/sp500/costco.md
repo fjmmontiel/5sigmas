@@ -25,6 +25,10 @@ video_chapters:
 - name: Medir desperdicio y relevancia
   start: 36
   end: 54
+video_takeaways:
+  - "Una prueba de SAP usó el historial de ventas para generar previsiones diarias."
+  - "En el buscador, Vertex AI ordena los resultados."
+  - "El desperdicio en panadería y la relevancia de una búsqueda se miden por separado."
 ---
 
 # Costco · Cómo aplica la IA

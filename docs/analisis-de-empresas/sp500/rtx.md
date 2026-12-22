@@ -25,6 +25,10 @@ video_chapters:
 - name: Por informe y por kit
   start: 36
   end: 54
+video_takeaways:
+  - "Aiir señala imágenes del V2500 para que el inspector decida."
+  - "Spot revisa kits de más de 150 elementos."
+  - "Las discrepancias por kit permiten evaluar el control."
 ---
 
 # RTX · Cómo aplica la IA

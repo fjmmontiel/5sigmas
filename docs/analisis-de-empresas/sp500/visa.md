@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué queda por medir
   start: 36
   end: 54
+video_takeaways:
+  - "Visa aporta la señal de riesgo y el emisor decide si autoriza."
+  - "El comprador aprueba la factura antes del pago por el agente."
+  - "El plazo de cobro sigue pendiente de medición."
 ---
 
 # Visa · Cómo aplica la IA

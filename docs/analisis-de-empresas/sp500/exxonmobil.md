@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir en pozo y refinería
   start: 36
   end: 54
+video_takeaways:
+  - "En Guyana, el sistema recomienda ajustes de perforación."
+  - "En los pilotos de refino, el operador valora el diagnóstico de Sofia."
+  - "El ahorro energético atribuible a la herramienta sigue abierto."
 ---
 
 # ExxonMobil · Cómo aplica la IA

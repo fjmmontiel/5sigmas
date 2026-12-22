@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Aiir flags V2500 images for an inspector to assess."
+  - "Spot checks kits with more than 150 items."
+  - "Discrepancies per kit help assess the checks."
 ---
 
 # RTX · How it uses AI

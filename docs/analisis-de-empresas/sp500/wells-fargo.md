@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Consultas y cambios aceptados
   start: 36
   end: 54
+video_takeaways:
+  - "Fargo ayuda a buscar una transacción y puede derivar la consulta."
+  - "El banco comunicó un aumento del código escrito donde desplegó la herramienta."
+  - "El retrabajo por cambio aceptado permite comprobar cuánto esfuerzo se ahorra."
 ---
 
 # Wells Fargo · Una consulta de cuenta empieza en la aplicación

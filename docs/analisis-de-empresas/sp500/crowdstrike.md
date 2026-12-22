@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Casos y cambios
   start: 36
   end: 54
+video_takeaways:
+  - "Charlotte AI propone qué avisos revisar primero."
+  - "Los analistas contrastan la prioridad con su propio criterio."
+  - "En el software interno importa qué cambios se revisan a tiempo."
 ---
 
 # CrowdStrike · Priorizar avisos y revisar cambios internos

@@ -25,6 +25,10 @@ video_chapters:
 - name: Una comparación exige condiciones
   start: 36
   end: 54
+video_takeaways:
+  - "El conductor debe supervisar FSD y estar listo para intervenir."
+  - "Tesla cuenta las millas acumuladas sin supervisión."
+  - "Para comparar viajes hacen falta condiciones y criterios de gravedad equivalentes."
 ---
 
 # Tesla · De asistir al conductor a operar un viaje

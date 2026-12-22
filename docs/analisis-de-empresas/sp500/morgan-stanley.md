@@ -25,6 +25,10 @@ video_chapters:
 - name: Lo que falta medir
   start: 36
   end: 54
+video_takeaways:
+  - "Con consentimiento, Debrief prepara notas y un borrador de seguimiento."
+  - "El asesor puede editarlo antes de enviarlo."
+  - "AskResearchGPT enlaza los informes para que el empleado contraste las fuentes."
 ---
 
 # Morgan Stanley · Una reunión termina con trabajo pendiente

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Sidekick flags gaps for staff to restock."
+  - "Magic Apron can locate an item in the shopper’s chosen store."
+  - "Track the time for a restocking task separately from a customer query."
 ---
 
 # The Home Depot · How it uses AI

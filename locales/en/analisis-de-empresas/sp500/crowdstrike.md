@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Charlotte AI suggests which alerts to review first."
+  - "Analysts check the proposed priorities against their own judgment."
+  - "For internal software, track which changes get reviewed on time."
 ---
 
 # CrowdStrike · How it uses AI

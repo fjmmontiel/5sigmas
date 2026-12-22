@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Visa supplies the risk signal and the issuer decides whether to authorize."
+  - "The buyer approves the invoice before the agent pays it."
+  - "The effect on collection time remains unmeasured."
 ---
 
 # Visa · How it uses AI

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "The algorithm combines sales, weather and location to recommend a product."
+  - "The trial reached about a thousand outlets."
+  - "In research, interpreting reactions recorded with consent requires validation."
 ---
 
 # The Coca-Cola Company · How it uses AI
@@ -17,7 +21,7 @@ hide:
 A retailer receives a suggestion for filling a cooler. At another table, a research team reviews the evidence available to choose between two product ideas. These scenes are hypothetical. In the first, value depends on what eventually sells in the shop. In the second, it depends on whether the information improves a decision.
 
 <figure>
-  <img src="/assets/images/coca-cola/coca-cola.jpg" width="810" height="1440" style="width:100%;max-width:540px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Tower at Coca-Cola’s headquarters in Atlanta">
+  <img src="/assets/images/coca-cola/coca-cola.jpg" width="810" height="1440" style="width:100%;max-width:min(420px,32svh);display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Tower at Coca-Cola’s headquarters in Atlanta">
   <figcaption>The Coca-Cola Company headquarters in Atlanta in January 2020.<br><small><a href="https://commons.wikimedia.org/wiki/File:Coca-Cola_World_Headquarters.jpg">JJonahJackalope · Wikimedia Commons</a> · 2020-01-12 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized and recompressed</small></figcaption>
 </figure>
 

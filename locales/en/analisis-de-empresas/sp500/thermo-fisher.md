@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Invoice exceptions go to a reviewer."
+  - "An agent classifies and routes support requests."
+  - "The cost of resolving a case includes oversight."
 ---
 
 # Thermo Fisher Scientific · How it uses AI

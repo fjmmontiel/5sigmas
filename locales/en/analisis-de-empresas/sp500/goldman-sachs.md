@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "The engineer sets the goal and guides the agent."
+  - "Marquee AI combines research and data to answer a market query."
+  - "The team can trace both claims and calculations."
 ---
 
 # Goldman Sachs · A software change needs acceptance
@@ -17,7 +21,7 @@ hide:
 An engineer receives a request to modify an internal application. She defines the expected result, reviews an implementation proposal and checks that tests cover the change. She can delegate part of the writing to an agent. Acceptance still needs evidence. This hypothetical scene makes the complete workload visible, including corrections after the first proposal. The useful unit is a change accepted under the repository’s criteria.
 
 <figure>
-  <img src="/assets/images/goldman-sachs/goldman-sachs.jpg" width="810" height="1440" style="width:100%;max-width:540px;display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Street-level view of Goldman Sachs headquarters">
+  <img src="/assets/images/goldman-sachs/goldman-sachs.jpg" width="810" height="1440" style="width:100%;max-width:min(420px,32svh);display:block;margin:auto;height:auto" loading="lazy" decoding="async" alt="Street-level view of Goldman Sachs headquarters">
   <figcaption>Goldman Sachs headquarters, photographed in 2024.<br><small><a href="https://commons.wikimedia.org/wiki/File:Goldman_Sachs_Headquarters_%2853876567922%29.jpg">Eden, Janine and Jim from New York City · Wikimedia Commons</a> · 2024-07-23 · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · Resized and recompressed</small></figcaption>
 </figure>
 

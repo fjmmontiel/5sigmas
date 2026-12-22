@@ -25,6 +25,10 @@ video_chapters:
 - name: La estantería y la visita
   start: 36
   end: 54
+video_takeaways:
+  - "Sidekick señala los huecos que debe reponer el personal."
+  - "Magic Apron puede indicar dónde encontrar un artículo en la tienda elegida."
+  - "Una tarea de reposición y una consulta del comprador tienen tiempos distintos."
 ---
 
 # The Home Depot · Cómo aplica la IA

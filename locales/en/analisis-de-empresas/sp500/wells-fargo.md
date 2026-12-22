@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Fargo helps find transactions and can hand off the request."
+  - "The bank reported more code where it deployed the tool."
+  - "Rework per accepted change helps test how much effort is saved."
 ---
 
 # Wells Fargo · An account question starts in the app

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Clinical teams assess whether candidate sites are viable."
+  - "Agent Alpha brings planning and distribution data together."
+  - "Site activation time and stock levels answer different questions."
 ---
 
 # Johnson & Johnson · A candidate site still needs assessment

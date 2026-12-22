@@ -25,6 +25,10 @@ video_chapters:
 - name: Validar el dato y comprobar el plan
   start: 36
   end: 54
+video_takeaways:
+  - "Una plataforma reúne y comprueba los datos operativos."
+  - "Caterpillar y NVIDIA trabajan en la previsión y programación de la producción."
+  - "Para comparar plantas importa que tengan una carga similar."
 ---
 
 # Caterpillar · Un dato necesita validación antes de reutilizarse
