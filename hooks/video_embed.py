@@ -20,6 +20,7 @@ if str(HOOKS_DIR) not in sys.path:
     sys.path.insert(0, str(HOOKS_DIR))
 from company_video_urls import company_video_url
 from video_publication_policy import is_video_source_published
+from video_sitemap import _clock_label, _duration_to_seconds
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -187,12 +188,23 @@ def on_post_page(output: str, page, config, **kwargs) -> str:
     track = ""
     if captions_url:
         track = f'      <track kind="captions" src="{_esc(captions_url)}" srclang="{ui["caption_lang"]}" label="{_esc(ui["caption_label"])}">\n'
+    play_label = ui["play"]
+    play_text = ""
+    if release_url:
+        duration = _duration_to_seconds(str(meta.get("video_duration") or ""))
+        english = ui["caption_lang"] == "en"
+        play_text = "Play" if english else "Reproducir"
+        if duration:
+            clock = _clock_label(round(duration))
+            play_text += f" · {clock}"
+            play_label += f" · {clock}"
+        ui["watch"] = "Video page ↗" if english else "Ficha del vídeo ↗"
     watch_html = f'  <p class="s5-video-embed__watch"><a href="{_esc(watch_url)}">{_esc(ui["watch"])}</a></p>\n' if watch_url else ""
     video_html = (
         '<div class="s5-video-embed" data-s5-inline-video>\n  <div class="s5-video-embed__frame">\n'
         f'<video id="{video_dom_id}" data-s5-inline-video-player controls crossorigin="anonymous" controlsList="nodownload" oncontextmenu="return false" preload="none" poster="{_esc(poster_url)}" playsinline aria-label="{title}">\n'
         f'<source src="{_esc(video_url)}" type="video/mp4">\n{track}      {_esc(ui["unsupported_video"])}\n</video>\n'
-        f'<button class="s5-video-embed__poster" type="button" data-s5-inline-video-start aria-label="{_esc(ui["play"])}: {title}"><img src="{_esc(poster_url)}" alt="" decoding="async" aria-hidden="true"><span class="s5-video-embed__play" aria-hidden="true"></span></button>\n'
+        f'<button class="s5-video-embed__poster" type="button" data-s5-inline-video-start aria-label="{_esc(play_label)}: {title}"><img src="{_esc(poster_url)}" alt="" decoding="async" aria-hidden="true"><span class="s5-video-embed__play" aria-hidden="true">{_esc(play_text)}</span></button>\n'
         '<noscript><style>.s5-video-embed__frame>video{visibility:visible!important}.s5-video-embed__poster{display:none!important}</style></noscript>\n  </div>\n'
         f'{watch_html}</div>'
     )
