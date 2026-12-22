@@ -428,6 +428,7 @@ plugins:
       enabled: true
 
 hooks:
+  - hooks/reading_time.py
   - hooks/video_sitemap_en.py
   - hooks/video_embed.py
   - hooks/reading_navigation.py
