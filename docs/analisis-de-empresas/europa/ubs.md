@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Trabajo verificado
   start: 36
   end: 54
+video_takeaways:
+  - "Red prepara respuestas a partir de documentos internos."
+  - "El asesor comprueba la información antes de usarla."
+  - "UBS sitúa cerca del 20 % la gestión automática de alertas en el caso de pagos."
 ---
 
 # UBS · Encontrar información interna y revisar alertas de pagos

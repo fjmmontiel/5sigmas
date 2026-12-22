@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Tiempo hasta revisión
   start: 36
   end: 54
+video_takeaways:
+  - "FounData reúne más de 200.000 pacientes-año de seguimiento."
+  - "Un especialista revisa los análisis del asistente."
+  - "En fábrica, el recuento por imagen se contrasta con una referencia."
 ---
 
 # Novo Nordisk · Medir la IA después de la revisión

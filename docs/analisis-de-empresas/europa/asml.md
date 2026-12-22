@@ -28,6 +28,10 @@ video_chapters:
 - name: La inversión abre otra vía.
   start: 45
   end: 60
+video_takeaways:
+  - "La impresión se desvía del contorno previsto."
+  - "ASML ajusta la máscara para compensar esa desviación."
+  - "La inversión en Mistral abre una vía de investigación cuyo impacto en fábrica queda por medir."
 ---
 
 # Cómo usa ASML el aprendizaje automático para medir obleas

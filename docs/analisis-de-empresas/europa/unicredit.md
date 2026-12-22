@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Mandatos y cheques
   start: 36
   end: 54
+video_takeaways:
+  - "El cliente valida la lista de contrapartes que propone DealSync."
+  - "UniCredit comunicó 450 mandatos y documentó un primer cierre."
+  - "En cheques, resolver excepciones también forma parte del coste."
 ---
 
 

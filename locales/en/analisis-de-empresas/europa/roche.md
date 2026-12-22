@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "The pathologist validates the report after reviewing the digital image."
+  - "Agreement reached 92.00% for digital images and 92.61% for light microscopy."
+  - "The 240 slides measure scanner capacity."
 ---
 
 # Roche · From digitizing a slide to changing how it is read

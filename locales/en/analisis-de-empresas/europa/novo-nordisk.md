@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "FounData brings together over 200,000 patient-years of follow-up."
+  - "A specialist reviews the assistant’s analyses."
+  - "In manufacturing, operators can check image counts against a reference."
 ---
 
 # Novo Nordisk · How it uses AI

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "Simulations let teams compare plans before a trial opens."
+  - "An early warning gives the team time to respond to a delay."
+  - "Assessing the warning’s value requires knowing which decision changed."
 ---
 
 # Novartis · Anticipating what can delay a trial

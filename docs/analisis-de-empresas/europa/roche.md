@@ -25,6 +25,10 @@ video_chapters:
 - name: Más capacidad abre otra pregunta
   start: 34
   end: 51
+video_takeaways:
+  - "El patólogo valida el informe tras revisar la imagen digital."
+  - "La concordancia alcanzó el 92,00 % en digital y el 92,61 % con microscopio óptico."
+  - "Las 240 láminas miden la capacidad del escáner."
 ---
 
 # Roche · De digitalizar la lámina a cambiar la lectura

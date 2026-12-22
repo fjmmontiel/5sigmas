@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Engineers on Jurong Island allocated production across seven plants."
+  - "In Canada, tank readings help plan deliveries."
+  - "Energy per tonne and on-time delivery measure different parts of the service."
 ---
 
 # Air Liquide · Deciding which plant produces and when the truck leaves

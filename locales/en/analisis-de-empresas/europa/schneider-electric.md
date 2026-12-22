@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Sensor data helps the team decide when to send a technician."
+  - "Schneider reported 40% fewer on-site interventions in the Compass case."
+  - "Cost per asset and downtime help assess that decision."
 ---
 
 # Schneider Electric · How it uses AI
