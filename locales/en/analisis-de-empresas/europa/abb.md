@@ -71,6 +71,8 @@ The following comparison is hypothetical. It does not reproduce Frosinone result
 | Incremental system cost | $0 | $1,200 |
 | **Total cost** | **$6,480** | **$6,240** |
 
+Of the 100 extra inspections in this example, five uncover defects and 95 are false alarms.
+
 {{ include_html("snippets/analisis-de-empresas/europa/abb/defectos.html", anim_shell="on") }}
 
 The system prevents five escapes, valued at $2,500. It requires one hundred additional reviews costing $300 and generates 95 additional false alarms costing $760. Incremental cost of $1,200 leaves a saving of $240 per 10,000 units. Before that cost, the assisted method totals $5,040. The break-even incremental cost is $1,440. Above it, the comparison ceases to be favorable under these assumptions.

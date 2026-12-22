@@ -32,13 +32,24 @@
  }
 
  @scope (.lvmh-compras) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem 1.5rem; }
+ .ledger > div { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.18rem .6rem; border-top:1px solid var(--muted); padding:.58rem 0; }
+ .ledger b { font-size:.86rem; line-height:1.26; font-weight:650; }
+ .ledger strong { color:var(--navy); font-size:clamp(19px,2.1vw,27px); line-height:1.2; margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+ .ledger small { grid-column:1 / -1; font-size:.78rem; line-height:1.38; }
+ @media(max-width:840px) { .ledger { grid-template-columns:1fr; gap:0; } }
+ @media(max-width:540px) {
+  :scope { padding:.76rem; }
+  :scope h3 { margin:.1rem 0 .45rem; }
+  :scope p { font-size:.84rem; margin:.42rem 0 .62rem; }
+  .ledger > div { padding:.53rem 0; gap:.14rem .44rem; }
+  .ledger b { font-size:.81rem; }
+  .ledger strong { max-width:7rem; overflow-wrap:break-word; }
+  .ledger small { font-size:.76rem; }
+ }
  }
 </style>
 <h3>Sephora · How many more purchases are needed?</h3>
 <p>Scenario based on 10,000 eligible queries.</p>
-<div class="ledger"><div>Conversion<strong>4% → 5%</strong>100 more purchases</div><div>Contribution<strong>1 800 €</strong>€18 per purchase</div><div>Balance<strong>−200 €</strong>Cost of €2,000</div><div>Threshold<strong>112</strong>Extra purchases</div></div>
+<div class="ledger"><div><b>Conversion</b><strong>4% → 5%</strong><small>100 more purchases</small></div><div><b>Contribution</b><strong>1 800 €</strong><small>€18 per purchase</small></div><div><b>Balance</b><strong>−200 €</strong><small>Cost of €2,000</small></div><div><b>Threshold</b><strong>112</strong><small>Extra purchases</small></div></div>
 </div>

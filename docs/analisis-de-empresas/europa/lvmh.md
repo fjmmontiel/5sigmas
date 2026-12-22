@@ -25,6 +25,10 @@ video_chapters:
 - name: El avance se mide por canal
   start: 36
   end: 54
+video_takeaways:
+  - "Cada maison mantiene separados sus datos de clientes."
+  - "El piloto de Sephora ofrecía recomendaciones y dejaba el pago para una fase posterior."
+  - "Las devoluciones afectan al margen de cada venta."
 ---
 
 # LVMH · Preparar una conversación y descubrir un producto

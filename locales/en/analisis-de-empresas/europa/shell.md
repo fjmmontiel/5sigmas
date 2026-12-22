@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "Shell started the Pernis case with 15 valves."
+  - "A specialist decides whether an alert warrants an inspection."
+  - "Comparing downtime per operating hour helps assess the value of the alert."
 ---
 
 # Shell · Which decision can an alert bring forward

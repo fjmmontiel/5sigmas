@@ -67,6 +67,8 @@ La empresa describe en su informe de 2025 un uso creciente del aprendizaje autom
 
 Para un fabricante, el tiempo de cálculo puede importar cuando una corrección exige evaluar muchas condiciones. Para valorar el beneficio habría que comparar correcciones de calidad equivalente, incluir el tiempo de preparación y comprobar que el resultado se mantiene al cambiar el patrón. Una ejecución más rápida pierde atractivo si obliga a repetir simulaciones o si el equipo debe revisar más candidatos. La unidad económica útil puede ser una corrección aceptada por ingeniería, con su coste y plazo completos.
 
+Pulsa «Aplicar una corrección» para ver cómo se alinean los dos contornos.
+
 {{ include_html("snippets/analisis-de-empresas/europa/asml/medicion-y-correccion.html", anim_shell="on") }}
 
 ## YieldStar 1390 y las dos fuentes de mejora

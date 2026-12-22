@@ -32,13 +32,24 @@
  }
 
  @scope (.ubs-alertas) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem 1.5rem; }
+ .ledger > div { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.18rem .6rem; border-top:1px solid var(--muted); padding:.58rem 0; }
+ .ledger b { font-size:.86rem; line-height:1.26; font-weight:650; }
+ .ledger strong { color:var(--navy); font-size:clamp(19px,2.1vw,27px); line-height:1.2; margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+ .ledger small { grid-column:1 / -1; font-size:.78rem; line-height:1.38; }
+ @media(max-width:840px) { .ledger { grid-template-columns:1fr; gap:0; } }
+ @media(max-width:540px) {
+  :scope { padding:.76rem; }
+  :scope h3 { margin:.1rem 0 .45rem; }
+  :scope p { font-size:.84rem; margin:.42rem 0 .62rem; }
+  .ledger > div { padding:.53rem 0; gap:.14rem .44rem; }
+  .ledger b { font-size:.81rem; }
+  .ledger strong { max-width:7rem; overflow-wrap:break-word; }
+  .ledger small { font-size:.76rem; }
+ }
  }
 </style>
 <h3>CORISC economics</h3>
 <p>Illustrative test on 100,000 eligible alerts.</p>
-<div class="ledger"><div>Automated<strong>20%</strong>20,000 alerts</div><div>Net time<strong>6 min</strong>Per automated alert</div><div>Hours released<strong>2 000</strong>At $50/hour</div><div>Annual balance<strong>−20 kUSD</strong>100,000 of value against 120,000 of cost</div></div>
+<div class="ledger"><div><b>Automated</b><strong>20%</strong><small>20,000 alerts</small></div><div><b>Net time</b><strong>6 min</strong><small>Per automated alert</small></div><div><b>Hours released</b><strong>2 000</strong><small>At $50/hour</small></div><div><b>Annual balance</b><strong>−20 kUSD</strong><small>100,000 of value against 120,000 of cost</small></div></div>
 </div>

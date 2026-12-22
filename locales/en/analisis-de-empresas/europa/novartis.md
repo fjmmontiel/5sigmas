@@ -87,6 +87,8 @@ The report records $5.150 billion of R&D expense in Q3 2026 against $2.944 billi
 
 Break-even requires avoiding seven study-months, or 35% of the initial exposure. If only five are avoided, gross savings are $1 million and the balance is minus $400,000. One additional study-month of delay caused by unnecessary review would consume the $200,000 in the favourable case. The calculation assumes the monthly cost is genuinely avoidable. It excludes future medicine revenue and the value of changing a scientific decision.
 
+Select seven months of delay avoided, then eight. The eighth month takes the balance above zero.
+
 {{ include_html("snippets/analisis-de-empresas/europa/novartis/coste.html", anim_shell="on") }}
 
 The study-month unit avoids confusing ten studies with ten months. Two studies finishing a month earlier represent two study-months. A calendar month can carry very different costs depending on contracts in force. Some staff and infrastructure are paid for even if a study finishes earlier. Only redeployed capacity or eliminated expense constitutes verifiable economic savings. Supplier payments may depend on milestones instead of elapsed time. The financial model must use the contract terms and discount upfront outlays if investment covers several years.

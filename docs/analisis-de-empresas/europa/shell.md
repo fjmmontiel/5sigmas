@@ -25,6 +25,10 @@ video_chapters:
 - name: Compartir la información
   start: 36
   end: 54
+video_takeaways:
+  - "Shell inició el caso de Pernis con 15 válvulas."
+  - "Un especialista decide si la alerta justifica una inspección."
+  - "Para medir la utilidad del aviso conviene comparar paradas por hora de operación."
 ---
 
 # Shell · Qué decisión puede adelantar una alerta

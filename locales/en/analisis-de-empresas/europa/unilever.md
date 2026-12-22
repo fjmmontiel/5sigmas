@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "A digital model lets teams reuse one pack across several images."
+  - "Unilever reported 87% lower creation costs in Thailand."
+  - "The Raeford factory case measures waste and capacity separately."
 ---
 
 # Unilever · What a digital twin saves in an advert and a factory

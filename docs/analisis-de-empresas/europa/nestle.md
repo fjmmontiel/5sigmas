@@ -25,6 +25,10 @@ video_chapters:
 - name: Trabajo revisado por mercado
   start: 36
   end: 54
+video_takeaways:
+  - "El equipo financiero interpreta los cambios en las previsiones."
+  - "Una misma réplica de un envase sirve para varios mercados."
+  - "En junio de 2025, Nestlé declaró 4.000 representaciones maestras y fijó una meta de 10.000."
 ---
 
 # Nestlé · Preparar informes y reutilizar el envase

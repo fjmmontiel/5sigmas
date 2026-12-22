@@ -123,6 +123,8 @@ An office test can compare equivalent tasks performed with conventional search a
 
 The value of time depends on how work is organized. Small reductions can free capacity dispersed throughout a week. That capacity is useful if it allows more relevant work to be completed or avoids overtime. A spending reduction requires a verifiable decision and budget effect. Backlog, completed volume and overtime should be observed alongside mean times to estimate both outcomes.
 
+Trace the time saved on the first draft through to the expense it actually changes.
+
 {{ include_html("snippets/analisis-de-empresas/europa/sanofi/revision.html", anim_shell="on") }}
 
 Measurement should account for differences across functions. Some tasks recur frequently and use stable sources. Others require changing information, specialist validation or specific permissions. An aggregate average can conceal groups where assistance adds work. Recording eligible tasks, assisted tasks and accepted results helps estimate actual adoption without confusing conversations with deliverables.

@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Vuelos y reinspección
   start: 36
   end: 54
+video_takeaways:
+  - "Skywise analiza datos técnicos de la flota de easyJet."
+  - "Airbus atribuyó al servicio 44 cancelaciones evitadas en julio de 2024."
+  - "En inspección de superficies, el equipo de calidad decide qué hacer con cada hallazgo."
 ---
 
 # Airbus · Detectar una avería antes de que interrumpa un vuelo

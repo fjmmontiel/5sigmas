@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Servicio al cliente
   start: 36
   end: 54
+video_takeaways:
+  - "El cliente puede pedir que Frag Magenta le pase con un agente."
+  - "RAN Guardian detecta problemas de capacidad en la red."
+  - "Telekom comunicó que el tiempo de respuesta pasó de horas a cerca de un minuto."
 ---
 
 # Deutsche Telekom · Resolver la consulta y responder a la congestión

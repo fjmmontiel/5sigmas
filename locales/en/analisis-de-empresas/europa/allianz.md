@@ -96,6 +96,8 @@ System cost must include integration, maintenance, oversight and support during 
 
 Sensitivity shows the weight of reopenings. If there were 600 additional reopenings at 30 minutes, they would consume 300 hours. Assisted work would total 3,800 hours, valued at €152,000. With €45,000 system cost, total cost would be €197,000 and the favorable balance would fall to €3,000. With 800 additional reopenings, cost would reach €201,000 and the balance would be negative by €1,000. The comparison changes even if first-handling time stays the same.
 
+Switch from 600 to 900 reopened claims in the simulation. The extra cost turns the saving into a loss.
+
 {{ include_html("snippets/analisis-de-empresas/europa/allianz/coste.html", anim_shell="on") }}
 
 A real test should measure reopenings and their reasons. Some arise from new information the customer could not previously provide. Others can indicate incomplete checks or an incorrect decision. Causes should be distinguished before attributing them to automation. Economic analysis can use total additional cost to value the workflow and a separate analysis to determine which part is attributable to the tool.

@@ -88,6 +88,8 @@ La siguiente comparación es hipotética. No reproduce resultados de Frosinone n
 | Coste incremental del sistema | 0 $ | 1.200 $ |
 | **Coste total** | **6.480 $** | **6.240 $** |
 
+De las 100 revisiones adicionales de este ejemplo, cinco descubren defectos y 95 son falsas alarmas.
+
 {{ include_html("snippets/analisis-de-empresas/europa/abb/defectos.html", anim_shell="on") }}
 
 El sistema evita cinco escapes, valorados en 2.500 dólares. Requiere cien revisiones adicionales por 300 dólares y genera 95 falsas alarmas adicionales por 760 dólares. El coste incremental de 1.200 dólares deja un ahorro de 240 dólares por cada 10.000 unidades. Antes de incorporar ese coste, el método asistido suma 5.040 dólares. El umbral de empate del coste incremental es 1.440 dólares. Por encima, la comparación deja de ser favorable con estos supuestos.

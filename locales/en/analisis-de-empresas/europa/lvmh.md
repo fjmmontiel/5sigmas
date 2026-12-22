@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "Each fashion house keeps its customer data separate."
+  - "Sephora’s pilot offered recommendations and left checkout for a later phase."
+  - "Returns affect the margin on each sale."
 ---
 
 # LVMH · Preparing a conversation and discovering a product

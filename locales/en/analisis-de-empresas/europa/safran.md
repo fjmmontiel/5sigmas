@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Specialists assess when to act on an alert."
+  - "Safran reported monitoring over 600,000 flights in two years with FleetLife."
+  - "Accepted plan changes and review costs help assess how useful the system is."
 ---
 
 # Safran · What maintenance can be brought forward?

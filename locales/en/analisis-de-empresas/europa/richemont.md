@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "A photo can return up to three similar watches from the catalogue."
+  - "The first suggestion’s accuracy remains undisclosed."
+  - "Time to identify the right model helps assess the search."
 ---
 
 # Richemont · How it uses AI

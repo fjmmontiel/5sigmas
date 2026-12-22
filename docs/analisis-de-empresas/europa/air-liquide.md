@@ -60,6 +60,8 @@ En enero de 2018 Air Liquide anunció la apertura de su centro de operaciones re
 
 En la presentación, los responsables explicaron que habían utilizado datos históricos para representar equipos y enlazar sus modelos en un gemelo de la red. La herramienta ayudaba a identificar una combinación de equipos y cargas con menor consumo eléctrico. Los ingenieros del centro de Kuala Lumpur aplicaban las decisiones en tiempo real. La empresa dijo que el sistema llevaba meses funcionando. La transcripción recoge una valoración favorable del ahorro energético y no publica una cifra de euros o kilovatios hora ahorrados. [Jornada de inversores, p. 9][jurong]
 
+En Jurong, la red de distribución conecta las decisiones de las siete plantas.
+
 {{ include_html("snippets/analisis-de-empresas/europa/air-liquide/red.html", anim_shell="on") }}
 
 El interés económico nace de que los activos conectados pueden contribuir de maneras diferentes al suministro. Una opción que parece atractiva al observar una unidad puede resultar menos conveniente al considerar el conjunto de la red y sus compromisos. El modelo permite comparar escenarios antes de que el equipo responsable decida. La disponibilidad de los activos, la demanda y las condiciones de operación limitan las alternativas admisibles.

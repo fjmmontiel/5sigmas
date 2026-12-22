@@ -32,10 +32,44 @@
  }
 
  @scope (.unicredit-coste) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem 1.5rem; }
+ .ledger > div { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.18rem .6rem; border-top:1px solid var(--muted); padding:.58rem 0; }
+ .ledger b { font-size:.86rem; line-height:1.26; font-weight:650; }
+ .ledger strong { color:var(--navy); font-size:clamp(19px,2.1vw,27px); line-height:1.2; margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+ .ledger small { grid-column:1 / -1; font-size:.78rem; line-height:1.38; }
+ @media(max-width:840px) { .ledger { grid-template-columns:1fr; gap:0; } }
+ @media(max-width:540px) {
+  :scope { padding:.76rem; }
+  :scope h3 { margin:.1rem 0 .45rem; }
+  :scope p { font-size:.84rem; margin:.42rem 0 .62rem; }
+  .ledger > div { padding:.53rem 0; gap:.14rem .44rem; }
+  .ledger b { font-size:.81rem; }
+  .ledger strong { max-width:7rem; overflow-wrap:break-word; }
+  .ledger small { font-size:.76rem; }
+ }
+ .ledger { grid-template-columns:1fr; gap:0; }
+ .ledger > div:last-child { background:color-mix(in srgb,var(--teal) 7%,var(--paper)); border-top:2px solid var(--teal); padding:.58rem; }
+ .ledger > div:last-child strong { color:var(--teal); }
+ .ledger > div.loss strong { color:var(--rust); }
+ .ledger > div.loss { border-top-color:var(--rust); background:color-mix(in srgb,var(--rust) 6%,var(--paper)); }
+ .ledger > div.even strong { color:var(--ink); }
+ .balance { grid-column:1 / -1; height:.74rem; margin:.38rem 0 .21rem; background:var(--track); position:relative; }
+ .balance::after { content:""; position:absolute; inset:-.15rem auto -.15rem 50%; width:2px; background:var(--ink); }
+ .balance::before { content:""; position:absolute; inset:0 auto 0 50%; width:var(--value); background:var(--teal); }
+ .loss .balance::before { left:auto; right:50%; background:var(--rust); }
+ @media(prefers-reduced-motion:no-preference) { .balance::before { animation:unicredit-coste-reveal .38s ease-out both; } }
+ }
+ @scope (.unicredit-coste) {
+ :scope fieldset { margin:.7rem 0 .14rem; }
+ :scope legend { font-size:.87rem; line-height:1.32; }
+ :scope label span { min-width:2.5rem; text-align:center; }
+ @media(max-width:540px) {
+  :scope { padding:.76rem; }
+  :scope h3 { margin:.1rem 0 .45rem; }
+  :scope p { font-size:.84rem; margin:.42rem 0 .62rem; }
+  :scope fieldset { gap:.3rem; }
+  :scope label span { padding:.42rem .52rem; }
+ }
  }
 </style>
 <h3>How many exceptions can the process absorb?</h3>
@@ -43,8 +77,8 @@
 <fieldset><legend>Exception rate</legend><label><input type="radio" name="unicredit-coste" value="0" checked><span>10%</span></label>
 <label><input type="radio" name="unicredit-coste" value="1"><span>12%</span></label>
 <label><input type="radio" name="unicredit-coste" value="2"><span>20%</span></label>
-<div class="case case0"><div class="ledger"><div>Exceptions<strong>1000</strong>Five extra minutes each</div><div>Total cost<strong>14500 €</strong>Includes the system</div><div>Balance<strong>+500 €</strong>Against €15,000</div></div></div>
-<div class="case case1"><div class="ledger"><div>Exceptions<strong>1200</strong>Five extra minutes each</div><div>Total cost<strong>15000 €</strong>Includes the system</div><div>Balance<strong>+0 €</strong>Against €15,000</div></div></div>
-<div class="case case2"><div class="ledger"><div>Exceptions<strong>2000</strong>Five extra minutes each</div><div>Total cost<strong>17000 €</strong>Includes the system</div><div>Balance<strong>-2000 €</strong>Against €15,000</div></div></div>
+<div class="case case0"><div class="ledger"><div><b>Exceptions</b><strong>1000</strong><small>Five extra minutes each</small></div><div><b>Total cost</b><strong>14500 €</strong><small>Includes the system</small></div><div class="gain"><b>Balance</b><strong>+500 €</strong><i class="balance" aria-hidden="true" style="--value:12.500%"></i><small>Against €15,000</small></div></div></div>
+<div class="case case1"><div class="ledger"><div><b>Exceptions</b><strong>1200</strong><small>Five extra minutes each</small></div><div><b>Total cost</b><strong>15000 €</strong><small>Includes the system</small></div><div class="even"><b>Balance</b><strong>+0 €</strong><i class="balance" aria-hidden="true" style="--value:0.000%"></i><small>Against €15,000</small></div></div></div>
+<div class="case case2"><div class="ledger"><div><b>Exceptions</b><strong>2000</strong><small>Five extra minutes each</small></div><div><b>Total cost</b><strong>17000 €</strong><small>Includes the system</small></div><div class="loss"><b>Balance</b><strong>-2000 €</strong><i class="balance" aria-hidden="true" style="--value:50.000%"></i><small>Against €15,000</small></div></div></div>
 </fieldset>
 </div>
