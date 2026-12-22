@@ -1,41 +1,25 @@
 <div class="mapfre-road" data-demo="mapfre-road" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.mapfre-road {
-  --ink: #17233a;
-  --canvas: #f7f9fc;
-  --blue: #324ab2;
-  --accent: #05766b;
-  --muted: #64748b;
-  --fill: #e7eef9;
-  background: var(--canvas);
-  color: var(--ink);
-  border-top: 4px solid var(--blue);
-  padding: clamp(16px, 3vw, 36px);
-}
-[data-md-color-scheme="slate"] .mapfre-road {
-  --ink: #e8eef8;
-  --canvas: #0c1525;
-  --blue: #89b1ff;
-  --accent: #68ded0;
-  --muted: #abb9cb;
-  --fill: #17253f;
-}
-.mapfre-road h3 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 780; }
-.mapfre-road p { margin: 6px 0; font-size: 15px; line-height: 1.4; }
-.mapfre-road .handoff { display: grid; gap: 7px; margin: 18px 0; }
-.mapfre-road .step { position: relative; border-inline-start: 3px solid var(--blue); background: var(--fill); padding: 8px 12px 9px 16px; }
-.mapfre-road .step:last-child { border-inline-start: 3px dashed var(--muted); background: transparent; padding-top: 12px; }
-.mapfre-road .step b { font-size: 16px; }
-.mapfre-road .boundary { padding: 6px 12px; border-block: 1px solid var(--accent); color: var(--accent); font-weight: 730; }
-.mapfre-road .source { margin-top: 15px; font-size: 14px; }
+[data-demo="mapfre-road"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="mapfre-road"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="mapfre-road"] * { box-sizing:border-box; }
+[data-demo="mapfre-road"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="mapfre-road"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="mapfre-road"] p { margin:10px 0; }
+[data-demo="mapfre-road"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="mapfre-road"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="mapfre-road"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="mapfre-road"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="mapfre-road"] details[data-proof] > summary::before, [data-demo="mapfre-road"] details[data-proof] > summary::after { display:none; }
+[data-demo="mapfre-road"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>From locating the car to receiving help</h3>
-<p>Mapfre’s voice assistant can submit requests for breakdowns, battery trouble and punctures.</p>
-<div class="handoff">
-  <div class="step"><b>Locate the car</b><p>Give a landmark in the conversation or use a text-message geolocation link.</p></div>
-  <div class="step"><b>Complete the request</b><p>The caller can ask for a human agent during intake.</p></div>
-  <div class="boundary">Over 60% of requests handled by the assistant in these cases are completed without a handoff. Measurement stops here.</div>
-  <div class="step"><b>Measure actual assistance</b><p>Record dispatch, arrival and location corrections.</p></div>
-</div>
-<p class="source"><a href="https://www.mapfre.com/comunicacion/negocio-espana-comunicacion/mapfre-gestiona-mas-del-60-por-ciento-de-las-solicitudes-atendidas-por-su-asistente-de-voz-en-carretera/">Mapfre · voice assistant, November 2026</a></p>
+<div class="kicker">Mapfre · Roadside assistance</div>
+<h3>Same location, opposite directions</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 125" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="var(--axis)" d="M4 13H315M4 109H315"/><path stroke-width="4" d="M4 61H315"/><g stroke="var(--alt)"><rect x="61" y="22" width="52" height="30" rx="7"/><path d="M71 23V51M99 23V51M130 37H256M246 28L256 37L246 46"/></g><rect x="206" y="70" width="52" height="30" rx="7"/><path d="M219 71V99M248 71V99M189 85H63M73 76L63 85L73 94"/></svg>
+<p class="note">The driver can describe a landmark or share a location via an SMS link. The recovery vehicle also needs the direction of travel.</p>
+<details data-proof>
+<summary>What the figure above 60% measures</summary>
+<p>For breakdowns, battery issues and punctures, the assistant completes over 60% of the requests it handles without transferring to a human. Customers can request an agent. Evaluating service also requires dispatch, arrival and location correction data.</p>
+<p><a href="https://www.mapfre.com/comunicacion/negocio-espana-comunicacion/mapfre-gestiona-mas-del-60-por-ciento-de-las-solicitudes-atendidas-por-su-asistente-de-voz-en-carretera/">Mapfre · voice assistant, November 2026</a></p>
+</details>
 </div>

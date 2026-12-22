@@ -1,55 +1,27 @@
 <figure class="bankinter-signed" data-demo="bankinter-signed" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-
-.bankinter-signed, .bankinter-signed * { box-sizing: border-box; }
-.bankinter-signed {
-  --ink: #0f172a; --muted: #435472; --canvas: #f7f9fc; --blue: #324ab2;
-  --teal: #15766c; --line: #c1ccdf; --ribbon: #e7f3f1;
-  background: var(--canvas); color: var(--ink); margin: 0;
-  border-top: 4px solid var(--blue); padding: clamp(17px, 3.5vw, 32px);
-  font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
-}
-[data-md-color-scheme="slate"] .bankinter-signed {
-  --ink: #e2e8f0; --muted: #b7c8e3; --canvas: #0b1220; --blue: #a4afff;
-  --teal: #7ad8ca; --line: #50617f; --ribbon: #172f36;
-}
-.bankinter-signed h3 { margin: 0 0 8px; color: inherit; font-size: clamp(22px, 3vw, 32px); line-height: 1.12; font-weight: 780; letter-spacing: -.025em; }
-.bankinter-signed p { margin: 0 0 8px; font-size: 15px; line-height: 1.45; }
-.bankinter-signed .sequence { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 24px 0 0; gap: 0 24px; }
-.bankinter-signed .phase { border-top: 3px solid var(--blue); position: relative; padding-top: 13px; }
-.bankinter-signed .phase::before {
-  content: ""; position: absolute; top: -7.5px; left: 0; border-radius: 50%;
-  width: 12px; height: 12px; background: var(--blue);
-}
-.bankinter-signed .phase h4 { color: var(--blue); margin: 0 0 9px; font-size: 17px; line-height: 1.22; }
-.bankinter-signed .phase ul { margin: 0; padding: 0; list-style: none; }
-.bankinter-signed .phase li { padding: 0 0 9px; margin: 0; font-size: 16px; line-height: 1.35; }
-.bankinter-signed .authority {
-  margin: 10px 0 0; padding: 10px 12px; border-left: 4px solid var(--teal);
-  background: var(--ribbon); font-weight: 700;
-}
-.bankinter-signed figcaption { margin-top: 13px; color: var(--muted); font-size: 14px; line-height: 1.45; }
-.bankinter-signed a { color: var(--blue); text-decoration: underline; text-underline-offset: .17em; }
-.bankinter-signed a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
-@media (max-width: 640px) {
-  .bankinter-signed .sequence { display: block; margin-top: 16px; }
-  .bankinter-signed .phase { border-top: 0; border-left: 2px solid var(--blue); padding: 0 0 12px 14px; margin-left: 7px; }
-  .bankinter-signed .phase:last-child { padding-bottom: 0; }
-  .bankinter-signed .phase::before { top: 2px; left: -7px; }
-}
+[data-demo="bankinter-signed"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="bankinter-signed"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="bankinter-signed"] * { box-sizing:border-box; }
+[data-demo="bankinter-signed"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="bankinter-signed"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="bankinter-signed"] p { margin:10px 0; }
+[data-demo="bankinter-signed"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="bankinter-signed"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="bankinter-signed"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="bankinter-signed"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="bankinter-signed"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="bankinter-signed"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="bankinter-signed"] details[data-proof] > summary::before, [data-demo="bankinter-signed"] details[data-proof] > summary::after { display:none; }
+[data-demo="bankinter-signed"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-  <h3>The summary guides. The company decides.</h3>
-  <p>Bankinter Business Banking · a pending signature as an example.</p>
-  <div class="sequence">
-    <section class="phase">
-      <h4>2022 · looking up a transaction</h4>
-      <ul><li>The user opens the pending signatures module.</li><li>The website shows pending transactions.</li></ul>
-    </section>
-    <section class="phase">
-      <h4>2026 · reviewing priorities</h4>
-      <ul><li>Agents analyse events such as pending signatures.</li><li>The summary prioritises issues and suggests actions.</li></ul>
-    </section>
-  </div>
-  <p class="authority">The customer decides which transactions to carry out.</p>
-  <figcaption>Diagram of the workflow described by the bank. <a href="https://www.bankinter.com/blog/noticias-bankinter/novedades-web-empresas-bankinter-2022">Bankinter · Business Banking website, 23 Dec 2022</a> · <a href="https://www.bankinter.com/webcorporativa/sala-de-comunicacion/noticias/institucional/bankinter-incorpora-la-ia-agentica-para-facilitar-las-operaciones-a-las-empresas-clientes">Bankinter · Business Banking, 17 Nov 2026</a></figcaption>
+<div class="kicker">Bankinter · Business banking</div>
+<h3>Who can sign the transaction?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 123" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g stroke="var(--axis)"><rect x="7" y="14" width="116" height="23" rx="4"/><rect x="7" y="49" width="116" height="23" rx="4"/><rect x="197" y="49" width="116" height="23" rx="4"/><rect x="197" y="84" width="116" height="23" rx="4"/></g><rect x="7" y="84" width="116" height="23" rx="4"/><path d="M20 95H89M135 95C177 95 143 25 185 25M176 17L185 25L176 33"/><g stroke="var(--alt)"><rect x="197" y="14" width="116" height="23" rx="4"/><path d="M210 25H279"/></g></svg><div class="pair"><div><b>2022</b>The customer opens the list.</div><div><b>2026</b>The agent ranks tasks.</div></div>
+<p class="note">The summary can highlight a pending signature. The company decides whether to proceed.</p>
+<details data-proof>
+<summary>What the bank describes</summary>
+<p>The 2022 site included a pending signatures module. In 2026 the bank described agents that analyse events and suggest actions. The ordering shown here is illustrative.</p>
+<p><a href="https://www.bankinter.com/blog/noticias-bankinter/novedades-web-empresas-bankinter-2022">Bankinter · Business Banking website, 23 Dec 2022</a> · <a href="https://www.bankinter.com/webcorporativa/sala-de-comunicacion/noticias/institucional/bankinter-incorpora-la-ia-agentica-para-facilitar-las-operaciones-a-las-empresas-clientes">Bankinter · Business Banking, 17 Nov 2026</a></p>
+</details>
 </figure>

@@ -25,6 +25,10 @@ video_chapters:
 - name: "La prueba del coste"
   start: 54
   end: 72
+video_takeaways:
+  - "El resumen puede destacar una firma que vence pronto."
+  - "Una gestión puede generar varias peticiones."
+  - "El ahorro debe cubrir el coste de la herramienta y las revisiones."
 ---
 
 # Bankinter y la IA que prioriza las gestiones de empresa

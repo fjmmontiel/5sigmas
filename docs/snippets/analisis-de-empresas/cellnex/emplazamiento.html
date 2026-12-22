@@ -1,88 +1,27 @@
 <figure class="cellnex-site" data-demo="cellnex-site" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.cellnex-site, .cellnex-site * { box-sizing: border-box; }
-.cellnex-site {
-  --ink: #13223d; --sub: #425572; --link: #324ab2; --line: #bbc9de; --grid: #dce5f1;
-  --canvas: #f7f9fc; --panel: #fff; --model: #e8eefb; --field: #08786d; --caveat: #a76b13;
-  background: var(--canvas); color: var(--ink); margin: 0;
-  padding: clamp(17px, 4vw, 36px); border-top: 4px solid var(--link);
-}
-[data-md-color-scheme="slate"] .cellnex-site {
-  --ink: #e9f1fb; --sub: #c3d0e4; --link: #a9bbff; --line: #687e9d; --grid: #354462;
-  --canvas: #111b31; --panel: #192742; --model: #243659; --field: #76ddcb; --caveat: #ffba62;
-}
-.cellnex-site h3 { margin: 0 0 .45rem; color: var(--ink); font-size: clamp(23px, 4vw, 33px); line-height: 1.12; }
-.cellnex-site p { margin: 0; font-size: 15px; line-height: 1.43; }
-.cellnex-site .site-intro, .cellnex-site .site-source { color: var(--sub); }
-.cellnex-site .model {
-  margin: 15px 0 0; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr);
-  border: 1px solid var(--line); background: var(--panel); align-items: stretch;
-}
-.cellnex-site .blueprint {
-  display: grid; place-items: center; padding: 10px 0; color: var(--link);
-  background-color: var(--model);
-  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-  background-size: 14px 14px;
-}
-.cellnex-site .model p { align-self: center; padding: 11px; }
-.cellnex-site .model b { display: block; color: var(--link); font-size: clamp(22px, 5vw, 38px); line-height: 1.08; margin-bottom: 5px; }
-.cellnex-site .route { display: grid; margin: 12px 0 15px; padding: 0; list-style: none; }
-.cellnex-site .route li {
-  list-style: none; margin: 0; padding: 9px 0 9px 17px;
-  position: relative; border-left: 2px solid var(--line); font-size: 14px; line-height: 1.36;
-}
-.cellnex-site .route li::before {
-  content: ''; position: absolute; top: 14px; left: -6px; width: 10px; height: 10px;
-  border: 2px solid var(--link); border-radius: 50%; background: var(--canvas);
-}
-.cellnex-site .route li:last-child::before { border-color: var(--field); }
-.cellnex-site .route b { display: block; color: var(--ink); font-size: 15px; }
-.cellnex-site .site-note { padding-left: 10px; border-left: 3px solid var(--caveat); }
-.cellnex-site .site-source { margin-top: 9px; font-size: 14px; }
-.cellnex-site a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
-.cellnex-site .tower { width: 78px; height: 116px; }
-@media (min-width: 700px) {
-  .cellnex-site .route { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-  .cellnex-site .route li { border-top: 2px solid var(--line); border-left: 0; padding: 11px 6px 4px 0; }
-  .cellnex-site .route li::before { top: -6px; left: 0; }
-}
-.cellnex-site .tower {
-  position: relative;
-  color: inherit;
-}
-.cellnex-site .tower i { position: absolute; display: block; }
-.cellnex-site .tower-body {
-  inset: 20% 5% 7%; background: currentColor;
-  clip-path: polygon(39% 0, 44% 0, 9% 100%, 0 100%, 39% 0, 56% 0, 61% 0, 100% 100%, 91% 100%, 56% 0);
-}
-.cellnex-site .tower-face {
-  inset: 21% 9% 8%;
-  background: repeating-linear-gradient(45deg, transparent 0 10%, currentColor 11% 13%, transparent 14% 21%),
-              repeating-linear-gradient(-45deg, transparent 0 10%, currentColor 11% 13%, transparent 14% 21%);
-  clip-path: polygon(40% 0, 60% 0, 99% 100%, 1% 100%);
-}
-.cellnex-site .tower-mast { left: 47%; width: 6%; top: 4%; height: 31%; background: currentColor; }
-.cellnex-site .tower-antenna { top: 14%; width: 15%; height: 22%; border-radius: 3px; background: currentColor; }
-.cellnex-site .tower-antenna.left { left: 26%; }
-.cellnex-site .tower-antenna.right { right: 26%; }
-.cellnex-site .tower-ground { bottom: 4%; left: 0; width: 100%; height: 3%; background: currentColor; }
+[data-demo="cellnex-site"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="cellnex-site"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="cellnex-site"] * { box-sizing:border-box; }
+[data-demo="cellnex-site"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="cellnex-site"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="cellnex-site"] p { margin:10px 0; }
+[data-demo="cellnex-site"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="cellnex-site"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="cellnex-site"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="cellnex-site"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="cellnex-site"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="cellnex-site"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="cellnex-site"] details[data-proof] > summary::before, [data-demo="cellnex-site"] details[data-proof] > summary::after { display:none; }
+[data-demo="cellnex-site"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-  <h3>De medir la torre a comprobar la instalación</h3>
-  <p class="site-intro">El gemelo permite comprobar una configuración antes de decidir qué trabajo hace falta en el emplazamiento.</p>
-  <div class="model">
-    <div class="blueprint"><div class="tower" aria-hidden="true">
-  <i class="tower-body"></i>
-  <i class="tower-face"></i>
-  <i class="tower-mast"></i>
-  <i class="tower-antenna left"></i>
-  <i class="tower-antenna right"></i>
-  <i class="tower-ground"></i>
-</div></div>
-    <p><b>≈10.000</b>emplazamientos de España con gemelo implantado · Noviembre de 2026</p>
-  </div>
-  <ol class="route"><li><b>Levantar</b>Planos, drones y láser.</li><li><b>Modelar</b>Representación del emplazamiento.</li><li><b>Comprobar</b>Posición, carga y cobertura.</li><li><b>Aceptar</b>Seguimiento del montaje y pruebas de servicio.</li></ol>
-  <figcaption>
-    <p class="site-note">Cellnex identifica el reconocimiento de imágenes como ayuda a la captura. No publica qué funciones de IA estaban activas en cada emplazamiento.</p>
-    <p class="site-source"><a href="https://informeanual.cellnex.com/2023/soluciones-de-conectividad">Cellnex · 2023</a> · <a href="https://www.cellnex.com/app/uploads/2026/11/Cellnex-Results-Q3-2026.pdf#page=32">Cellnex · 9M 2026</a> · <a href="https://www.cellnex.com/app/uploads/2026/03/Informe-Anual-Integrado-2025_EN_Optimized.pdf#page=19">Cellnex · 2025</a> · <a href="https://informeanual.cellnex.com/2022/soluciones-de-conectividad">Cellnex · montaje 2022</a></p>
-  </figcaption>
+<div class="kicker">Cellnex · España</div>
+<h3>¿Cabe otra antena en la torre?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 128" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(72 5)"><path d="M-23 96L-6 22H6L23 96M-14 62L20 85M14 62L-20 85M-9 40L14 62M9 40L-14 62M-25 34H25"/><rect x="-32" y="16" width="7" height="32" rx="2"/><rect x="25" y="16" width="7" height="32" rx="2"/></g><path d="M124 58H187L178 49M178 67L187 58"/><g stroke="var(--alt)" transform="translate(247 5)"><rect x="-58" y="1" width="116" height="107" rx="5"/><path d="M-23 96L-6 22H6L23 96M-14 62L20 85M14 62L-20 85M-9 40L14 62M9 40L-14 62M-25 34H25"/><rect x="-32" y="16" width="7" height="32" rx="2"/><rect x="25" y="16" width="7" height="32" rx="2"/><path stroke-dasharray="3 4" d="M-46 54H46M0 10V96"/></g></svg><div class="pair"><div><b>Torre</b>Planos, dron y láser</div><div><b>Gemelo</b>Posición, carga y cobertura</div></div>
+<p class="note">El gemelo permite ensayar el cambio. Para aceptar el montaje hay que comprobar la instalación y probar el servicio.</p>
+<details data-proof>
+<summary>Dónde se usa la IA y qué se desconoce</summary>
+<p>En noviembre de 2026, Cellnex comunicó unos 10.000 emplazamientos en España con gemelo. Cita el reconocimiento de imágenes como ayuda a la captura. No detalla las funciones de IA activas en cada torre.</p>
+<p><a href="https://informeanual.cellnex.com/2023/soluciones-de-conectividad">Cellnex · 2023</a> · <a href="https://www.cellnex.com/app/uploads/2026/11/Cellnex-Results-Q3-2026.pdf#page=32">Cellnex · 9M 2026</a> · <a href="https://www.cellnex.com/app/uploads/2026/03/Informe-Anual-Integrado-2025_EN_Optimized.pdf#page=19">Cellnex · 2025</a> · <a href="https://informeanual.cellnex.com/2022/soluciones-de-conectividad">Cellnex · montaje 2022</a></p>
+</details>
 </figure>

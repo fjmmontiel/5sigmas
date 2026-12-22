@@ -5,6 +5,10 @@ lang: en
 seo_title: "Banco Sabadell and the AI that helps decide which transfers to review"
 date: 2026-12-03
 video_date: 2026-12-21
+video_takeaways:
+  - "Risk scores help prioritise transfers for review."
+  - "The 160 reviewed transfers and the 365 detections are separate counts."
+  - "Measuring the model’s contribution requires checking what the rules already caught."
 ---
 
 # Banco Sabadell and the AI that helps decide which transfers to review

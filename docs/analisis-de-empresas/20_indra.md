@@ -25,6 +25,10 @@ video_chapters:
 - name: "Una prueba de precisión"
   start: 54
   end: 72
+video_takeaways:
+  - "El sistema debe asociar las lecturas con el mismo coche."
+  - "La tarifa inicial dependía del trayecto y el horario."
+  - "El volumen de viajes no indica cuántos cobros fueron correctos."
 ---
 
 # Indra. Cómo pasa un vehículo de la carretera a la factura
