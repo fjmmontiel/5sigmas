@@ -7,8 +7,12 @@ seo_title: "CaixaBank: de la oficina conectada a la contratación asistida"
 video_date: 2026-12-21
 video: 05_caixabank-video.mp4
 video_poster: 05_caixabank-video.jpg
-video_title: 'CaixaBank: de la oficina conectada a la contratación asistida'
-video_summary: Cómo CaixaBank lleva la IA a la elección y contratación de productos y qué límites marcan sus flujos y sus datos.
+video_title: "CaixaBank · ¿Quién completa la solicitud?"
+video_summary: "El asistente compara tarjetas y resuelve dudas sobre un préstamo preconcedido. ¿En qué momento interviene un especialista?"
+video_takeaways:
+  - "Poder consultar el catálogo y solicitar una tarjeta son pasos distintos."
+  - "El préstamo que aparece en el ejemplo ya estaba preconcedido."
+  - "Para evaluar el proceso hay que incluir el tiempo del especialista."
 video_duration: PT1M12S
 video_captions: 05_caixabank-video-visual-text.vtt
 video_transcript: 05_caixabank-video-transcript.html

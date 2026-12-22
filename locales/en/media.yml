@@ -3219,8 +3219,12 @@ analisis-de-empresas/sp500/exxonmobil.md:
 analisis-de-empresas/01_inditex.md:
   video: 01_inditex-video.mp4
   video_poster: 01_inditex-video.jpg
-  video_title: 'Inditex and AI: coordinating the business, reshaping the experience'
-  video_summary: 'A dossier on Inditex''s AI strategy: decisions, capabilities, applications, risks and scenarios, with public sources and clearly identified independent analysis.'
+  video_title: "Inditex · What does Zara’s virtual fitting room show?"
+  video_summary: "Zara shows garments on an avatar. How could we tell if it helps shoppers? In distribution, a separate test would measure the impact of rotating tasks."
+  video_takeaways:
+    - "An avatar can show the garment. Fit still depends on the person wearing it."
+    - "In 2021 Inditex described how it used Orquest and AI to rotate tasks."
+    - "Compare conversion and reasons for returns across similar purchases."
   video_duration: PT54S
   video_captions: 01_inditex-video-visual-text.vtt
   video_transcript: 01_inditex-video-transcript.html
@@ -3295,8 +3299,12 @@ analisis-de-empresas/europa/richemont.md:
 analisis-de-empresas/03_santander.md:
   video: 03_santander-video.mp4
   video_poster: 03_santander-video.jpg
-  video_title: How Santander uses AI in banking
-  video_summary: How Santander uses AI in banking, where Gravity fits in, and what the bank includes in the value reported for Data & AI.
+  video_title: "Santander · From call records to card fraud claims"
+  video_summary: "How Santander logs calls in Spain and processes card claims in Brazil. Which errors should we track alongside time saved?"
+  video_takeaways:
+    - "The system fills CRM fields from customer calls."
+    - "The Brazilian speed figure refers to the claims process."
+    - "Track errors and first-contact resolution alongside speed."
   video_duration: PT54S
   video_captions: 03_santander-video-visual-text.vtt
   video_transcript: 03_santander-video-transcript.html
@@ -3390,8 +3398,12 @@ analisis-de-empresas/sp500/arista-networks.md:
 analisis-de-empresas/04_bbva.md:
   video: 04_bbva-video.mp4
   video_poster: 04_bbva-video.jpg
-  video_title: 'BBVA: from digitising channels to organising work around AI'
-  video_summary: BBVA’s AI strategy, from digital channels and a shared data platform to changes in processes and the rollout of agents.
+  video_title: "BBVA · What can a path through the app predict?"
+  video_summary: "BBVA compares four sets of inputs. What would it take to go from ranking customers by propensity to measuring the effect of an offer?"
+  video_takeaways:
+    - "The sequence of screens provides a signal for the model."
+    - "Decoder-MEAN had the highest AUC in this comparison."
+    - "A randomised test could measure the extra sign-ups caused by the offer."
   video_duration: PT54S
   video_captions: 04_bbva-video-visual-text.vtt
   video_transcript: 04_bbva-video-transcript.html
@@ -3523,8 +3535,12 @@ analisis-de-empresas/sp500/ge-aerospace.md:
 analisis-de-empresas/02_iberdrola.md:
   video: 02_iberdrola-video.mp4
   video_poster: 02_iberdrola-video.jpg
-  video_title: How Iberdrola uses AI on the electricity grid
-  video_summary: How Iberdrola uses AI for grid inspections, maintenance and renewable generation forecasts, and what the evidence says about the results.
+  video_title: "Iberdrola · From smart meters to inspection drones"
+  video_summary: "Follow the data from remote meter readings to renewable generation forecasts and drone inspections in Brazil."
+  video_takeaways:
+    - "Iberdrola reported 10.7 million meters in Spain at the end of STAR."
+    - "MeteoFlow adapts forecasts to each renewable generation site."
+    - "The reported response time in Brazil does not isolate the effect of AI."
   video_duration: PT54S
   video_captions: 02_iberdrola-video-visual-text.vtt
   video_transcript: 02_iberdrola-video-transcript.html
@@ -4166,8 +4182,12 @@ analisis-de-empresas/35_solaria.md:
 analisis-de-empresas/05_caixabank.md:
   video: 05_caixabank-video.mp4
   video_poster: 05_caixabank-video.jpg
-  video_title: 'CaixaBank: from connected branches to assisted contracting'
-  video_summary: How CaixaBank brings AI into product selection and contracting, and what its workflows and data can establish.
+  video_title: "CaixaBank · Who completes the application?"
+  video_summary: "The assistant compares cards and answers questions about a pre-approved loan. When does a specialist step in?"
+  video_takeaways:
+    - "Browsing the catalogue and applying for a card are separate steps."
+    - "The loan in the example was already pre-approved."
+    - "Include the specialist’s time when assessing the application process."
   video_duration: PT1M12S
   video_captions: 05_caixabank-video-visual-text.vtt
   video_transcript: 05_caixabank-video-transcript.html

@@ -8,8 +8,12 @@ date_modified: 2026-12-21
 video: 01_inditex-video.mp4
 video_date: 2026-12-04
 video_poster: 01_inditex-video.jpg
-video_title: 'Inditex y la IA: coordinar el negocio, transformar la experiencia'
-video_summary: 'Dossier de estrategia de IA de Inditex: decisiones, capacidades, aplicaciones, riesgos y escenarios, con fuentes públicas y análisis propio identificado.'
+video_title: "Inditex · ¿Qué muestra el probador virtual de Zara?"
+video_summary: "Zara muestra las prendas sobre un avatar. ¿Cómo comprobar si mejora la compra? En distribución, ¿cómo evaluar la rotación de tareas?"
+video_takeaways:
+  - "El avatar muestra la prenda. El ajuste real se comprueba al probarla."
+  - "En 2021 Inditex describió cómo rotaba tareas con Orquest e IA."
+  - "Para evaluar la compra, compara conversión y motivos de devolución."
 video_duration: PT54S
 video_captions: 01_inditex-video-visual-text.vtt
 video_transcript: 01_inditex-video-transcript.html
