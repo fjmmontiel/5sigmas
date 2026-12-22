@@ -7,12 +7,8 @@ date: 2026-12-03
 video: 03_santander-video.mp4
 video_date: 2026-12-04
 video_poster: 03_santander-video.jpg
-video_title: "Santander · De la llamada a la reclamación de tarjeta"
-video_summary: "Cómo se registra una llamada en España y se tramita una reclamación en Brasil. ¿Qué errores habría que medir junto al tiempo ahorrado?"
-video_takeaways:
-  - "El sistema completa campos del CRM a partir de las llamadas."
-  - "En Brasil, la cifra de rapidez se refiere al trámite de reclamación."
-  - "Para evaluar el resultado hay que contar errores y resoluciones al primer contacto."
+video_title: Cómo usa Santander la IA en banca
+video_summary: Cómo aplica Santander la IA en banca, qué papel cumple Gravity y qué incluye el valor de Data & AI que el grupo atribuye a sus iniciativas.
 video_duration: PT54S
 video_captions: 03_santander-video-visual-text.vtt
 video_transcript: 03_santander-video-transcript.html
@@ -26,6 +22,10 @@ video_chapters:
 - name: Qué medir · Registro y resolución
   start: 36
   end: 54
+video_takeaways:
+  - "El sistema completa campos del CRM a partir de las llamadas."
+  - "En Brasil, la cifra de rapidez se refiere al trámite de reclamación."
+  - "Para evaluar el resultado hay que contar errores y resoluciones al primer contacto."
 ---
 
 # Cómo usa Santander la IA en banca

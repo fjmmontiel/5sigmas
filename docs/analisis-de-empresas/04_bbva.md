@@ -8,12 +8,8 @@ seo_title: "BBVA: de digitalizar canales a reorganizar el trabajo alrededor de I
 video: 04_bbva-video.mp4
 video_date: 2026-12-04
 video_poster: 04_bbva-video.jpg
-video_title: "BBVA · ¿Qué predice el recorrido por la app?"
-video_summary: "El estudio de BBVA compara cuatro conjuntos de datos. ¿Cómo se pasa de ordenar clientes por propensión a medir el efecto de una oferta?"
-video_takeaways:
-  - "El orden de las pantallas aporta información al modelo."
-  - "Decoder-MEAN logró el mayor AUC en esta comparación."
-  - "Una prueba aleatoria permitiría medir cuántas contrataciones genera la oferta."
+video_title: 'BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA'
+video_summary: La estrategia de IA de BBVA, desde los canales digitales y la plataforma de datos hasta la reorganización de procesos y el despliegue de agentes.
 video_duration: PT54S
 video_captions: 04_bbva-video-visual-text.vtt
 video_transcript: 04_bbva-video-transcript.html
@@ -27,6 +23,10 @@ video_chapters:
 - name: Del AUC al efecto real
   start: 36
   end: 54
+video_takeaways:
+  - "El orden de las pantallas aporta información al modelo."
+  - "Decoder-MEAN logró el mayor AUC en esta comparación."
+  - "Una prueba aleatoria permitiría medir cuántas contrataciones genera la oferta."
 ---
 
 # BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA

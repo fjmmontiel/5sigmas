@@ -7,12 +7,8 @@ date: 2026-12-03
 video: 02_iberdrola-video.mp4
 video_date: 2026-12-04
 video_poster: 02_iberdrola-video.jpg
-video_title: "Iberdrola · Del contador al dron de inspección"
-video_summary: "Tres usos de los datos de la red. Lectura a distancia, previsión de la generación renovable e inspecciones con drones en Brasil."
-video_takeaways:
-  - "Al cierre de STAR, Iberdrola comunicó 10,7 millones de contadores en España."
-  - "MeteoFlow adapta la previsión a cada parque renovable."
-  - "En Brasil, el dato de tiempo de respuesta no aísla el efecto de la IA."
+video_title: Cómo usa Iberdrola la IA en la red eléctrica
+video_summary: Cómo usa Iberdrola la IA en inspecciones de red, mantenimiento y previsión renovable, y qué resultados se pueden atribuir a esos usos.
 video_duration: PT54S
 video_captions: 02_iberdrola-video-visual-text.vtt
 video_transcript: 02_iberdrola-video-transcript.html
@@ -26,6 +22,10 @@ video_chapters:
 - name: Cuánto tarda una inspección
   start: 36
   end: 54
+video_takeaways:
+  - "Al cierre de STAR, Iberdrola comunicó 10,7 millones de contadores en España."
+  - "MeteoFlow adapta la previsión a cada parque renovable."
+  - "En Brasil, el dato de tiempo de respuesta no aísla el efecto de la IA."
 ---
 
 # Cómo usa Iberdrola la IA en la red eléctrica

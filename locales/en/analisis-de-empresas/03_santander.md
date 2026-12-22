@@ -5,6 +5,10 @@ description: "How Santander uses AI in banking, where Gravity fits in, and what 
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
+video_takeaways:
+  - "The system fills CRM fields from customer calls."
+  - "The Brazilian speed figure refers to the claims process."
+  - "Track errors and first-contact resolution alongside speed."
 ---
 
 # How Santander uses AI in banking

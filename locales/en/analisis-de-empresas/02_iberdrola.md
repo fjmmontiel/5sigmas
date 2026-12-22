@@ -5,6 +5,10 @@ description: "How Iberdrola uses AI for grid inspections, maintenance and renewa
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
+video_takeaways:
+  - "Iberdrola reported 10.7 million meters in Spain at the end of STAR."
+  - "MeteoFlow adapts forecasts to each renewable generation site."
+  - "The reported response time in Brazil does not isolate the effect of AI."
 ---
 
 # How Iberdrola uses AI in the electricity grid

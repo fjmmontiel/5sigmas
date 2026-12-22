@@ -6,6 +6,10 @@ lang: en
 date: 2026-11-08
 video_date: 2026-12-04
 date_modified: 2026-12-21
+video_takeaways:
+  - "An avatar can show the garment. Fit still depends on the person wearing it."
+  - "In 2021 Inditex described how it used Orquest and AI to rotate tasks."
+  - "Compare conversion and reasons for returns across similar purchases."
 ---
 
 # Inditex and AI: coordinating the business, reshaping the experience
