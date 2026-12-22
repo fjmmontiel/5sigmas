@@ -25,6 +25,10 @@ video_chapters:
 - name: Del aviso al valor
   start: 36
   end: 54
+video_takeaways:
+  - "Las simulaciones permiten comparar planes antes de abrir un ensayo."
+  - "Una alerta de retraso da al equipo tiempo para intervenir."
+  - "Para medir el valor del aviso hay que saber qué decisión cambió."
 ---
 
 # Novartis · Anticipar qué puede retrasar un ensayo

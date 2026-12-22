@@ -25,6 +25,10 @@ video_chapters:
 - name: La prueba incluye el retrabajo
   start: 34
   end: 51
+video_takeaways:
+  - "El diseño del ensayo determina las visitas previstas."
+  - "DAPA-MI preveía cuatro visitas presenciales en dos años y DAPA-HF, diez."
+  - "Son estudios distintos y la diferencia por sí sola no demuestra un ahorro."
 ---
 
 # AstraZeneca · Qué parte de un ensayo puede abaratar Evinova

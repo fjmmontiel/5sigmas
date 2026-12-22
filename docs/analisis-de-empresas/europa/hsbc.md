@@ -25,6 +25,10 @@ video_chapters:
 - name: La decisión sigue en el banco
   start: 36
   end: 54
+video_takeaways:
+  - "El orden de las alertas cambia qué expediente ve primero el analista."
+  - "HSBC comunicó un 60 % menos de alertas."
+  - "La actividad sospechosa identificada se mide en otra etapa."
 ---
 
 # HSBC · Qué alertas debe revisar un analista

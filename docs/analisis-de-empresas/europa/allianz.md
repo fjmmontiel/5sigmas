@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Resolución y revisión
   start: 36
   end: 54
+video_takeaways:
+  - "Las facturas dudosas pasan a un especialista."
+  - "En Alemania, Allianz automatizó por completo el 49,7 % de los siniestros de mascotas en 2025."
+  - "Las reaperturas también cuentan al medir el coste por expediente."
 ---
 
 # Allianz · Qué parte de un siniestro puede resolver la automatización

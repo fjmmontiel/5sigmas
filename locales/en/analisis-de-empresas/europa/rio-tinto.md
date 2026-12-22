@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "AutoHaul moves ore from mine to port."
+  - "Predicta looks for early signs of crusher failure."
+  - "Downtime and cost per tonne delivered help assess performance."
 ---
 
 # Rio Tinto · How it uses AI

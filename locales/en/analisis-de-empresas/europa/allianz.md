@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Invoices with unresolved questions go to a specialist."
+  - "Allianz fully automated 49.7% of pet insurance claims in Germany in 2025."
+  - "Reopened cases also count towards the cost per claim."
 ---
 
 # Allianz · How it uses AI

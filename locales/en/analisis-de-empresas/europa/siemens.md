@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "An engineer tests Copilot’s proposed change."
+  - "Siemens reports 10% to 20% less scrap from visual inspection, depending on the product."
+  - "Defects that reach customers also count."
 ---
 
 # Siemens · When industrial AI reduces work or waste

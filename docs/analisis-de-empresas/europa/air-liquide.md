@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Toneladas producidas y entregadas
   start: 36
   end: 54
+video_takeaways:
+  - "En Jurong Island, los ingenieros repartían la producción entre siete plantas."
+  - "En Canadá, los datos de los depósitos ayudan a planificar las entregas."
+  - "La energía por tonelada y la puntualidad miden partes distintas del servicio."
 ---
 
 # Air Liquide · Decidir qué planta produce y cuándo sale el camión

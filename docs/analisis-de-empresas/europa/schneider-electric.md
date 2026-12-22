@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Activos y cambios aprobados
   start: 36
   end: 54
+video_takeaways:
+  - "Los datos de los sensores ayudan a decidir cuándo enviar a un técnico."
+  - "Schneider comunicó un 40 % menos de intervenciones presenciales en el caso de Compass."
+  - "El coste por activo y las horas de parada permiten evaluar la decisión."
 ---
 
 # Schneider Electric · Cuándo intervenir en un centro de datos y cómo cambiar una línea de producción

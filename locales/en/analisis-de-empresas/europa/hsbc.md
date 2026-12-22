@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "The order of alerts changes which case an analyst sees first."
+  - "HSBC reported 60% fewer alerts."
+  - "Suspicious activity identified is measured at a different stage."
 ---
 
 # HSBC · Which alerts should an analyst review

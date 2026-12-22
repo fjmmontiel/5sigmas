@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "SimpLY compares results across batches."
+  - "Sanofi estimated about €10 million in annual savings in the manufacturing case."
+  - "In office work, review time affects the actual savings."
 ---
 
 # Sanofi · How it uses AI

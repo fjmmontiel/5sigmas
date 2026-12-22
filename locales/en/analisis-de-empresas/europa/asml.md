@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "The printed outline can differ from the design."
+  - "ASML adjusts the mask to compensate for that difference."
+  - "The manufacturing impact of ASML’s investment in Mistral still needs to be measured."
 ---
 
 # How ASML uses machine learning to measure wafers

@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Lotes conformes y trabajo revisado
   start: 36
   end: 54
+video_takeaways:
+  - "SimpLY compara los resultados de distintos lotes."
+  - "Sanofi estimó unos 10 millones de euros de ahorro anual en el caso industrial."
+  - "En oficina, el tiempo de revisión afecta al ahorro efectivo."
 ---
 
 # Sanofi · Mejorar el rendimiento de fabricación y recuperar tiempo de oficina

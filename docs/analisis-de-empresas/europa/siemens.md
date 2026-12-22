@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Cambios y descartes
   start: 36
   end: 54
+video_takeaways:
+  - "Un ingeniero prueba el cambio que propone Copilot."
+  - "Siemens atribuye a la inspección visual entre un 10 % y un 20 % menos de descartes según el producto."
+  - "También importa cuántos defectos llegan al cliente."
 ---
 
 # Siemens · Cuándo la IA industrial se traduce en menos trabajo o desperdicio

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "The client approves the shortlist of counterparties proposed by DealSync."
+  - "UniCredit reported 450 mandates and documented a first closing."
+  - "For cheques, handling exceptions is part of the cost."
 ---
 
 

@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Calidad y disponibilidad
   start: 36
   end: 54
+video_takeaways:
+  - "La cámara identifica interruptores que conviene separar."
+  - "ABB estudió 30 bombas durante 30 meses."
+  - "Las falsas alarmas también consumen horas de mantenimiento."
 ---
 
 # ABB · Detectar defectos en la línea y desgaste antes de una parada

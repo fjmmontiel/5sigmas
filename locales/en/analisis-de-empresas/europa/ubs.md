@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Red drafts answers from internal documents."
+  - "The adviser checks the information before using it."
+  - "UBS reports that about 20% of alerts in the payments case were handled automatically."
 ---
 
 # UBS · How it uses AI

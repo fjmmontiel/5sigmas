@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Toneladas entregadas y paradas
   start: 36
   end: 54
+video_takeaways:
+  - "AutoHaul lleva mineral de la mina al puerto."
+  - "Predicta busca señales tempranas de avería en las trituradoras."
+  - "Las horas de parada y el coste por tonelada entregada permiten contrastar el resultado."
 ---
 
 # Rio Tinto · Llevar mineral al puerto y detectar desgaste antes de una parada
