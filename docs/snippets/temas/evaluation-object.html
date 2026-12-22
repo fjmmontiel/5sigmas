@@ -2,8 +2,21 @@
   <div class="evo-head">
     <div class="evo-kicker">OBJETO DE EVALUACIÓN</div>
     <div class="evo-title">La misma respuesta puede fallar en capas distintas</div>
-    <div class="evo-sub">Antes de elegir una métrica, fija el límite del sistema que quieres medir. Cada capa añade comportamiento y nuevos modos de fallo.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="15" y="14" width="285" height="151" rx="7" class="wash "/><rect x="40" y="32" width="235" height="115" rx="7" class="wash "/><rect x="65" y="50" width="185" height="79" rx="7" class="wash "/><rect x="90" y="68" width="135" height="43" rx="7" class="wash pass"/><text class="" x="155" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">1</text><text class="" x="79" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">2</text><text class="" x="53" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">3</text><text class="" x="28" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">4</text><circle cx="331" cy="75" r="10" class="wash "/><path d="M313 105v-6a18 13 0 0 1 36 0v6" class=""/><path d="M300 90h12" class="pass"/></svg>
+    <div class="steps">
+      <span>Modelo aislado</span>
+      <span>Modelo y prompt</span>
+      <span>Contexto y herramientas</span>
+      <span>Producto en uso</span>
+    </div>
+    <div class="lesson">Una respuesta correcta aún puede dejar la tarea a medias.</div>
+  </div>
+
+  <details class="eval-worked">
+    <summary>Capas del sistema</summary>
+    <div class="evo-sub">Antes de elegir una métrica, fija el límite del sistema que quieres medir. Cada capa añade comportamiento y nuevos modos de fallo.</div>
 
   <div class="evo-grid" role="img" aria-label="Cuatro niveles de evaluación: modelo aislado, modelo con prompt, sistema con RAG y tools, y producto usado por personas">
     <div class="evo-level evo-level--1">
@@ -57,6 +70,7 @@
     <span class="evo-rule">Regla práctica</span>
     <strong>No uses una métrica del nivel 1 para afirmar que el nivel 4 funciona.</strong>
   </div>
+  </details>
 </div>
 
 <style>

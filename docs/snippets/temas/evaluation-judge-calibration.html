@@ -2,8 +2,21 @@
   <div class="ejc-head">
     <div class="ejc-kicker">JUEZ AUTOMÁTICO → CALIBRACIÓN → GATE</div>
     <div class="ejc-title">Un LLM juez escala una rúbrica; no sustituye su validación</div>
-    <div class="ejc-sub">Antes de usarlo en volumen, compáralo con decisiones humanas sobre los mismos casos, localiza en qué segmentos discrepa y separa automatización de autoridad.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><circle cx="42" cy="34" r="10" class="wash "/><path d="M24 64v-6a18 13 0 0 1 36 0v6" class=""/><rect x="18" y="115" width="48" height="37" rx="7" class="wash "/><path d="M29 128h26m-26 11h20" class=""/><circle cx="111" cy="45" r="16" class="wash pass"/><path d="M102 45l7 7 13-16" class="pass"/><circle cx="111" cy="134" r="16" class="wash pass"/><path d="M102 134l7 7 13-16" class="pass"/><circle cx="165" cy="45" r="16" class="wash pass"/><path d="M156 45l7 7 13-16" class="pass"/><circle cx="165" cy="134" r="16" class="wash pass"/><path d="M156 134l7 7 13-16" class="pass"/><circle cx="219" cy="45" r="16" class="wash pass"/><path d="M210 45l7 7 13-16" class="pass"/><circle cx="219" cy="134" r="16" class="wash pass"/><path d="M210 134l7 7 13-16" class="pass"/><circle cx="273" cy="45" r="16" class="wash pass"/><path d="M264 45l7 7 13-16" class="pass"/><circle cx="273" cy="134" r="16" class="wash flag"/><path d="M267 128l12 12m0-12-12 12" class="flag"/><circle cx="327" cy="45" r="16" class="wash pass"/><path d="M318 45l7 7 13-16" class="pass"/><circle cx="327" cy="134" r="16" class="wash pass"/><path d="M318 134l7 7 13-16" class="pass"/><rect x="250" y="14" width="46" height="149" rx="7" class="wash flag"/></svg>
+    <div class="steps">
+      <span>REFERENCIA HUMANA</span>
+      <span>JUEZ CANDIDATO</span>
+      <span>CALIBRACIÓN</span>
+      <span>Con acuerdo estable → evaluación automática</span>
+    </div>
+    <div class="lesson">Con sesgo sistemático → revisión humana</div>
+  </div>
+
+  <details class="eval-worked">
+    <summary>Cuándo confiar en el juez</summary>
+    <div class="ejc-sub">Antes de usarlo en volumen, compáralo con decisiones humanas sobre los mismos casos, localiza en qué segmentos discrepa y separa automatización de autoridad.</div>
 
   <div class="ejc-pipeline" role="img" aria-label="Calibración de un LLM juez desde una muestra anotada por humanos hasta un gate que separa evaluación automática y revisión humana">
     <section class="ejc-card ejc-card--human">
@@ -66,6 +79,7 @@
   <div class="ejc-ref">Fuente primaria:
     <a href="https://arxiv.org/abs/2306.05685">Zheng et al., Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (2023)</a>
   </div>
+  </details>
 </div>
 
 <style>

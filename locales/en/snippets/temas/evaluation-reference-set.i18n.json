@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-reference-set.html",
-  "source_blob_sha": "ba96948089a206e32d139013f1bffcd0ddb80db6",
+  "source_blob_sha": "997b4aa5b855d0a7926847e999eec288d978955b",
   "replacements": {
     ">COBERTURA → CASOS → REGRESIONES</div>": ">COVERAGE → CASES → REGRESSIONS</div>",
     ">Un dataset de referencia útil representa fallos, no solo ejemplos</div>": ">A useful reference set represents failure modes, not just examples</div>",
@@ -62,7 +62,13 @@
     ">conserva casos estables para comparar y añade fallos nuevos como regresiones</strong>": ">keep stable cases for comparison and add new failures as regressions</strong>",
     ">TRAZA</span>": ">TRACE</span>",
     ">entrada, criterio, etiquetas, severidad y procedencia deben viajar con cada caso</strong>": ">input, criterion, labels, severity, and provenance should travel with every case</strong>",
-    ">Fuentes primarias:": ">Primary sources:"
+    ">Fuentes primarias:": ">Primary sources:",
+    ">TAXONOMÍA</span>": ">TAXONOMY</span>",
+    ">COBERTURA</span>": ">COVERAGE</span>",
+    ">CASO REPRODUCIBLE</span>": ">REPRODUCIBLE CASE</span>",
+    ">INCIDENTE REAL → VERSIÓN N+1</span>": ">REAL INCIDENT → VERSION N+1</span>",
+    ">Cada hueco señala una combinación que falta por probar.</div>": ">Each gap marks a combination that still needs testing.</div>",
+    ">Del incidente a la regresión</summary>": ">From incident to regression</summary>"
   },
   "forbidden_output_tokens": [
     "COBERTURA → CASOS",

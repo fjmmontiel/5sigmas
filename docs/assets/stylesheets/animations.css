@@ -243,3 +243,114 @@
     background: rgba(255, 255, 255, 0.06);
     color: rgba(255, 255, 255, 0.76);
 }
+
+/* Evaluation diagrams pair one visual example with an expandable worked explanation. */
+[data-demo^="topic-evaluation-"] .eval-map {
+    --map-blue: #3053c3;
+    --map-green: #007365;
+    --map-warn: #a53d12;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 1.1rem;
+    align-items: center;
+    margin: .85rem 0;
+}
+[data-md-color-scheme="slate"] [data-demo^="topic-evaluation-"] .eval-map {
+    --map-blue: #a9bbff;
+    --map-green: #83e3ca;
+    --map-warn: #ffb389;
+}
+.eval-map svg {
+    display: block;
+    margin: auto;
+    width: 100%;
+    max-width: 440px;
+    color: var(--map-blue);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.eval-map .pass { color: var(--map-green); }
+.eval-map .flag { color: var(--map-warn); }
+.eval-map .wash { fill: currentColor; fill-opacity: .09; }
+.eval-map .steps { display: grid; gap: .4rem; counter-reset: step; }
+.eval-map .steps > span {
+    display: grid;
+    grid-template-columns: 1.35rem 1fr;
+    align-items: baseline;
+    padding: .27rem 0;
+    line-height: 1.36;
+    font-size: .79rem;
+    font-weight: 640;
+    border-bottom: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+.eval-map .steps > span::before {
+    counter-increment: step;
+    content: counter(step, decimal-leading-zero);
+    color: var(--map-blue);
+    font-size: .68rem;
+    font-variant-numeric: tabular-nums;
+}
+.eval-map .lesson {
+    grid-column: 1/-1;
+    color: var(--map-green);
+    font-size: .74rem;
+    line-height: 1.45;
+    font-weight: 700;
+}
+.md-typeset details.eval-worked {
+    box-shadow: none;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    margin: .6rem 0 0;
+    color: inherit;
+}
+.md-typeset details.eval-worked > summary {
+    margin: 0;
+    padding: .65rem 2rem .65rem .65rem;
+    background: color-mix(in srgb, currentColor 6%, transparent);
+    font-size: .8rem;
+    line-height: 1.35;
+}
+.md-typeset details.eval-worked > summary::before { display: none; }
+.md-typeset details.eval-worked > summary:focus-visible { outline: 2px solid currentColor; }
+.md-typeset details.eval-worked[open] > summary { margin-bottom: .7rem; }
+.md-typeset .eval-worked :is(span,b,strong,p,small,a,div,i) {
+    font-size: max(.68rem, 13px);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+[data-demo^="topic-evaluation-"] > [class$="-head"] > [class$="-kicker"] { font-size: .64rem; line-height: 1.4; }
+@container (max-width: 710px) {
+    [data-demo^="topic-evaluation-"] .eval-map { grid-template-columns: 1fr; gap: .52rem; }
+    .eval-map svg { max-width: 325px; }
+    .eval-map .steps { gap: .15rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .eval-map .reveal { animation: eval-line-in .65s ease-out both; }
+    @keyframes eval-line-in { from { stroke-dasharray: 0 1000; } to { stroke-dasharray: 1000 0; } }
+}
+[data-demo="topic-evaluation-cycle"] .evc-mobile-return span { font-size: .68rem; }
+@container (min-width: 711px) {
+    [data-demo^="topic-evaluation-"] .eval-map { margin-block: 1.5rem; gap: 1.4rem; }
+    .eval-map .steps { gap: .55rem; }
+    .eval-map .steps > span { padding: .5rem 0; font-size: .86rem; }
+    .eval-map .lesson { font-size: .8rem; }
+}
+.md-typeset .eval-map .evc-stage {
+    display: block;
+    padding: 0;
+    min-height: 0;
+    margin: 0;
+    border-radius: .2rem;
+    color: inherit;
+    grid-column: 1;
+    grid-row: auto;
+}
+.md-typeset .eval-map .evc-stage > summary { padding-block: .45rem; }
+.md-typeset .eval-map .evc-stage > :not(summary) { padding: .25rem .55rem; }
+.md-typeset .eval-map .evc-stage .evc-tags { justify-content: flex-start; }
+.md-typeset .eval-map .evc-stage .evc-tags span { white-space: normal; }

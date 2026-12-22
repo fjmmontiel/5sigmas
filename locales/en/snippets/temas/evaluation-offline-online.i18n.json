@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-offline-online.html",
-  "source_blob_sha": "b8920f964a365cba005a02bfff4dfb96a2721f9b",
+  "source_blob_sha": "552536eb42dc82b6e1c547ff3e0af9108091dd56",
   "replacements": {
     "OFFLINE → HIPÓTESIS MEDIBLE → ONLINE → DECISIÓN DE PRODUCTO": "OFFLINE → MEASURABLE HYPOTHESIS → ONLINE → PRODUCT DECISION",
     "Una eval offline no es el resultado del usuario": "An offline eval is not the user outcome",
@@ -67,7 +67,14 @@
     "Fuentes:": "Sources:",
     "OpenAI Evals · detectar fallos y prevenir regresiones": "OpenAI Evals · identify shortcomings and prevent regressions",
     "Microsoft Research · experimentación online controlada": "Microsoft Research · controlled online experimentation",
-    "Microsoft Research · diseño de métricas A/B": "Microsoft Research · A/B metric design"
+    "Microsoft Research · diseño de métricas A/B": "Microsoft Research · A/B metric design",
+    ">Exactitud por intención → Éxito de tarea</span>": ">Accuracy by intent → Task success</span>",
+    ">Calidad → Reformulación y abandono</span>": ">Quality → Reformulation and abandonment</span>",
+    ">Latencia → Espera percibida y abandono</span>": ">Latency → Perceived wait and abandonment</span>",
+    ">Acciones → Incidentes, reversión y escalado</span>": ">Actions → Incidents, rollback, and escalation</span>",
+    ">Coste por caso → Coste por tarea completada</span>": ">Cost per case → Cost per completed task</span>",
+    ">PROXY ≠ OUTCOME · SEGMENTA · GUARDRAILS</div>": ">PROXY ≠ OUTCOME · SEGMENT · GUARDRAILS</div>",
+    ">Por qué el mismo acierto puede dar dos resultados</summary>": ">Why the same test result can lead to different outcomes</summary>"
   },
   "forbidden_output_tokens": [
     "HIPÓTESIS MEDIBLE",

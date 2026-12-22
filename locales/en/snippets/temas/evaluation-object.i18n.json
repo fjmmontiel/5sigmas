@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-object.html",
-  "source_blob_sha": "d86d94187ba68a7fe425071d496dceb3941a4b58",
+  "source_blob_sha": "7c7b450f1ae19204087c3d1c0f2ee247f482385c",
   "replacements": {
     ">OBJETO DE EVALUACIÓN</div>": ">EVALUATION TARGET</div>",
     ">La misma respuesta puede fallar en capas distintas</div>": ">The same bad answer can fail at different layers</div>",
@@ -26,7 +26,13 @@
     ">resultado de producto</b>": ">product outcome</b>",
     ">UX · tiempo · coste · incidentes</b>": ">UX · time · cost · incidents</b>",
     ">Regla práctica</span>": ">Practical rule</span>",
-    ">No uses una métrica del nivel 1 para afirmar que el nivel 4 funciona.</strong>": ">Do not use a level-1 metric to claim that level 4 works.</strong>"
+    ">No uses una métrica del nivel 1 para afirmar que el nivel 4 funciona.</strong>": ">Do not use a level-1 metric to claim that level 4 works.</strong>",
+    ">Modelo aislado</span>": ">Model alone</span>",
+    ">Modelo y prompt</span>": ">Model and prompt</span>",
+    ">Contexto y herramientas</span>": ">Context and tools</span>",
+    ">Producto en uso</span>": ">Product in use</span>",
+    ">Una respuesta correcta aún puede dejar la tarea a medias.</div>": ">A correct answer can still leave the task unfinished.</div>",
+    ">Capas del sistema</summary>": ">System layers</summary>"
   },
   "forbidden_output_tokens": [
     "OBJETO DE EVALUACIÓN",

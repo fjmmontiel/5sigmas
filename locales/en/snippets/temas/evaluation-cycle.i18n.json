@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-cycle.html",
-  "source_blob_sha": "2ac0690a4f88bbe9a9f11774bdf0f360a401640a",
+  "source_blob_sha": "ca8fd2e7353642ddc4ea6ca65280399b96d55bab",
   "replacements": {
     ">BUCLE OPERATIVO</div>": ">OPERATIONAL LOOP</div>",
     ">Cada cambio debe volver convertido en evidencia</div>": ">Every change must come back as evidence</div>",
@@ -43,7 +43,9 @@
     ">no olvidar</span>": ">do not forget</span>",
     ">VUELVE A SEÑAL</span>": ">BACK TO SIGNAL</span>",
     ">CIERRA EL BUCLE</span>": ">CLOSE THE LOOP</span>",
-    ">El historial de fallos se convierte en tests de regresión: la siguiente versión empieza con más conocimiento que la anterior.</strong>": ">The failure history becomes regression tests: the next version starts with more knowledge than the previous one.</strong>"
+    ">El historial de fallos se convierte en tests de regresión: la siguiente versión empieza con más conocimiento que la anterior.</strong>": ">The failure history becomes regression tests: the next version starts with more knowledge than the previous one.</strong>",
+    ">CIERRA EL BUCLE</div>": ">CLOSE THE LOOP</div>",
+    ">Cómo cerrar el ciclo</summary>": ">How to close the loop</summary>"
   },
   "forbidden_output_tokens": [
     "BUCLE OPERATIVO",

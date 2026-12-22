@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/evaluation-benchmark-contamination.html",
-  "source_blob_sha": "b8f9756cf03c38a8c7047915f675521bd1669932",
+  "source_blob_sha": "0953ceff4beca115603761bd2b12e5ef25f09c3b",
   "replacements": {
     "TEST PÚBLICO → EXPOSICIÓN → PUNTUACIÓN → EVIDENCIA NUEVA": "PUBLIC TEST → EXPOSURE → SCORE → NEW EVIDENCE",
     "Un benchmark pierde fuerza como prueba cuando entra en el ciclo de optimización": "A benchmark loses strength as a test when it enters the optimization loop",
@@ -44,7 +44,13 @@
     "Fuentes primarias:": "Primary sources:",
     "Sainz et al. (2023) · niveles y medición de contaminación": "Sainz et al. (2023) · contamination levels and measurement",
     "Jain et al., LiveCodeBench (2024) · problemas recientes + ejecución": "Jain et al., LiveCodeBench (2024) · recent problems + execution",
-    "Magnusson et al., PALOMA (2023) · decontaminación del benchmark": "Magnusson et al., PALOMA (2023) · benchmark decontamination"
+    "Magnusson et al., PALOMA (2023) · decontaminación del benchmark": "Magnusson et al., PALOMA (2023) · benchmark decontamination",
+    ">Casos fijos y comparables</span>": ">Fixed, comparable cases</span>",
+    ">El test toca entrenamiento o tuning</span>": ">The test reaches training or tuning</span>",
+    ">Si sube la nota, ¿capacidad, exposición o ambas?</span>": ">The score rises. More capability, exposure, or both?</span>",
+    ">CONTAMINACIÓN · SATURACIÓN / SOBREOPTIMIZACIÓN</span>": ">CONTAMINATION · SATURATION / OVER-OPTIMIZATION</span>",
+    ">PÚBLICO ≠ LIMPIO · SCORE ≠ GENERALIZACIÓN · RENUEVA + VERIFICA</div>": ">PUBLIC ≠ CLEAN · SCORE ≠ GENERALIZATION · REFRESH + VERIFY</div>",
+    ">Cómo se contamina una prueba</summary>": ">How a test gets contaminated</summary>"
   },
   "forbidden_output_tokens": [
     "TEST PÚBLICO",

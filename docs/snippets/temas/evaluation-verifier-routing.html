@@ -2,8 +2,21 @@
   <div class="evd-head">
     <div class="evd-kicker">SEÑAL → VERIFICADOR → DECISIÓN</div>
     <div class="evd-title">Comprueba el fallo donde existe la verdad</div>
-    <div class="evd-sub">Antes de pedir a otro modelo que juzgue una salida, pregunta si el éxito ya puede observarse directamente en la estructura, la ejecución o el estado. Solo lo que no admite un criterio determinista necesita una rúbrica.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="22" y="59" width="48" height="62" rx="7" class="wash "/><path d="M32 74h28m-28 12h28m-28 12h16" class=""/><path d="M70 90H136V31H207M136 90h71m-71 0v59h71" class="reveal"/><rect x="207" y="9" width="130" height="44" rx="7" class="wash pass"/><rect x="207" y="68" width="130" height="44" rx="7" class="wash pass"/><rect x="207" y="127" width="130" height="44" rx="7" class="wash pass"/><path d="M250 25h45m-45 12h45M262 78l27 12-27 12z" class=""/><circle cx="270" cy="137" r="10" class="wash "/><path d="M252 167v-6a18 13 0 0 1 36 0v6" class=""/></svg>
+    <div class="steps">
+      <span>Comparador determinista</span>
+      <span>Ejecuta y observa</span>
+      <span>Rúbrica + referencia humana</span>
+      <span>MISMO CASO, VARIAS SEÑALES</span>
+    </div>
+    <div class="lesson">VERIFICA ABAJO → ESCALA DESPUÉS</div>
+  </div>
+
+  <details class="eval-worked">
+    <summary>Elegir un verificador</summary>
+    <div class="evd-sub">Antes de pedir a otro modelo que juzgue una salida, pregunta si el éxito ya puede observarse directamente en la estructura, la ejecución o el estado. Solo lo que no admite un criterio determinista necesita una rúbrica.</div>
 
   <div class="evd-question" role="img" aria-label="Selección del tipo de evaluador según si el criterio puede verificarse por estructura, ejecución, estado o requiere juicio humano">
     <span>¿QUÉ AFIRMACIÓN QUIERES VERIFICAR?</span>
@@ -59,6 +72,7 @@
     <a href="https://platform.openai.com/docs/api-reference/graders">OpenAI Graders API</a> ·
     <a href="https://arxiv.org/abs/2306.05685">Zheng et al., LLM-as-a-Judge (2023)</a>
   </div>
+  </details>
 </div>
 
 <style>
