@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Fusion Cloud ERP extracts receipt data and matches charges."
+  - "Oracle attributed a 70% reduction in time per line to the combined automations."
+  - "Corrections also matter when evaluating performance."
 ---
 
 

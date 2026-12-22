@@ -25,6 +25,10 @@ video_chapters:
 - name: Contrato y uso son etapas distintas
   start: 36
   end: 54
+video_takeaways:
+  - "Las licencias indican cuántas plazas contrata un cliente."
+  - "Foundry permite probar la misma tarea con varios modelos."
+  - "El coste por tarea verificada ayuda a comparar las rutas."
 ---
 
 

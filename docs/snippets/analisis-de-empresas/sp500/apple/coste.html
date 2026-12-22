@@ -30,6 +30,21 @@
  .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
  .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
  }
+ @scope (.apple-coste) {
+ .unit { font-variant-numeric:tabular-nums; align-items:baseline; }
+ .unit span:last-child { color:var(--navy); }
+ @media(max-width:540px){
+ :scope { padding:.76rem; }
+ :scope h3 { margin:.1rem 0 .45rem; }
+ :scope p { font-size:.84rem; margin:.4rem 0 .55rem; }
+ :scope fieldset { margin:.55rem 0 0; gap:.38rem; }
+ :scope legend { margin-bottom:.25rem; font-size:.83rem; }
+ :scope label span { min-width:2.55rem; text-align:center; }
+ .unit { margin:.53rem 0 .21rem; font-size:.8rem; }
+ .bar { height:1.06rem; margin:.15rem 0 .36rem; }
+ .case strong { margin:.5rem 0 .28rem; font-size:1.1rem; }
+ }
+ }
 </style>
 <h3>Cuándo compensa la ruta mixta</h3>
 <p>Simulación mensual de 10.000 solicitudes. Costes fijos de 2.000 y 5.600 €, con 2.000 y 1.000 fallos respectivamente. Escala hasta 10.000 €.</p>

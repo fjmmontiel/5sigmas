@@ -25,6 +25,10 @@ video_chapters:
 - name: Dos unidades de valor
   start: 36
   end: 54
+video_takeaways:
+  - "Alexa for Shopping reúne información para comparar productos."
+  - "En AWS, la utilización de los equipos afecta al coste de ejecutar una tarea."
+  - "Una compra resuelta y una carga completada requieren medidas distintas."
 ---
 
 # Amazon · Resolver una compra y ejecutar una carga

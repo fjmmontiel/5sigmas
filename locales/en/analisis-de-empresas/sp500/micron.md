@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Computer vision groups wafer defects for review."
+  - "Micron reported volume shipments of 36 GB HBM4."
+  - "The 48 GB version was announced as a sample."
 ---
 
 # Micron · How it uses AI

@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "General Mills reviewed about 400 recommendations a day."
+  - "The Aramark case reported automation for 99% of classified items."
+  - "Palantir’s margin requires separate analysis."
 ---
 
 # Palantir · How it uses AI

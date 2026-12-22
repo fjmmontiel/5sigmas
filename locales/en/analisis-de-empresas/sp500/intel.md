@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "Intel tested wafer inspection on the production equipment itself."
+  - "In a separate test, Data on the Spot processed six months of logs in under a minute."
+  - "Engineering review time remains to be measured."
 ---
 
 # Intel · A wafer can still be recovered

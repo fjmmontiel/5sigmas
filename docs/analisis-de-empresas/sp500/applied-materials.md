@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir en fábrica y servicio
   start: 36
   end: 54
+video_takeaways:
+  - "Applied utiliza inspección asistida en su fábrica de Singapur."
+  - "En servicio, la compañía comunicó más de 37.000 cámaras de proceso conectadas."
+  - "Las paradas y el coste por cámara permiten evaluar el resultado operativo."
 ---
 
 # Applied Materials · Un cliente debe decidir si interviene una cámara

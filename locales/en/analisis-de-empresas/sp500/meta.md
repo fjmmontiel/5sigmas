@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "Andromeda retrieves candidates before ads are ranked."
+  - "Meta reported scoring over a billion candidates per second."
+  - "Assessing commercial impact requires measuring conversions."
 ---
 
 # Meta · What an ad and a resolved conversation measure

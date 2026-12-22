@@ -25,6 +25,10 @@ video_chapters:
 - name: Finanzas, soporte y nube
   start: 36
   end: 54
+video_takeaways:
+  - "Fusion Cloud ERP extrae datos de los justificantes y concilia cargos."
+  - "Oracle atribuyó al conjunto de automatizaciones un 70 % menos de tiempo por línea."
+  - "Para evaluar el resultado también conviene contar las correcciones."
 ---
 
 

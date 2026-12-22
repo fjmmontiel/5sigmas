@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "A workload relies on both accelerators and networking."
+  - "Cognition reported up to 4.8 times the aggregate token throughput of its baseline."
+  - "Cost per accepted task also accounts for queues and failures."
 ---
 
 # NVIDIA · Selling capacity the customer can put to work

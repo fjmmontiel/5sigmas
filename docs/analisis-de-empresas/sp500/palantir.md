@@ -25,6 +25,10 @@ video_chapters:
 - name: Dónde se obtiene el beneficio
   start: 36
   end: 54
+video_takeaways:
+  - "En General Mills se revisaban unas 400 recomendaciones al día."
+  - "Aramark comunicó automatización en el 99 % de los elementos clasificados."
+  - "El margen de Palantir requiere su propio análisis."
 ---
 
 # Palantir · Cómo aplica la IA

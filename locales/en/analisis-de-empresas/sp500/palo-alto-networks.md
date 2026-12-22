@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
 - navigation
+video_takeaways:
+  - "The internal help desk investigates connection issues before a ticket arrives."
+  - "The customer support team uses its own assistant."
+  - "Reopened cases affect the cost of resolving each issue."
 ---
 
 # Palo Alto Networks · An agent needs to close a case that remains open

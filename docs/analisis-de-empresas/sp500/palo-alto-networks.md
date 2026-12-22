@@ -25,6 +25,10 @@ video_chapters:
 - name: Calidad y coste de soporte
   start: 36
   end: 54
+video_takeaways:
+  - "La mesa interna investiga fallos de conexión antes de recibir una incidencia."
+  - "El equipo que atiende a clientes utiliza su propio asistente."
+  - "Las reaperturas afectan al coste de resolver cada caso."
 ---
 
 # Palo Alto Networks · Un agente necesita cerrar un caso que sigue abierto

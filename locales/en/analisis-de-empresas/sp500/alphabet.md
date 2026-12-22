@@ -8,6 +8,10 @@ video_date: 2026-12-04
 date_modified: 2026-12-21
 hide:
   - navigation
+video_takeaways:
+  - "Pew observed traditional clicks in 8% of searches with a summary and 15% without one."
+  - "The queries differed between groups."
+  - "Publishers need to know how many visits reach the source."
 ---
 
 

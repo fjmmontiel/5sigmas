@@ -25,6 +25,10 @@ video_chapters:
 - name: De la actividad al coste
   start: 36
   end: 54
+video_takeaways:
+  - "MyAgent reúne datos para revisar oportunidades de venta."
+  - "En soporte, el contexto del caso puede llegar al equipo de ingeniería."
+  - "Cisco comunicó resoluciones entre un 25 % y un 30 % más rápidas frente a las vías tradicionales."
 ---
 
 # Cisco · Cómo aplica la IA

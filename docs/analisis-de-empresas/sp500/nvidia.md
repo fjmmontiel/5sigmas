@@ -25,6 +25,10 @@ video_chapters:
 - name: Importa la tarea aceptada
   start: 34
   end: 51
+video_takeaways:
+  - "Una carga de trabajo combina aceleradores y red."
+  - "Cognition comunicó hasta 4,8 veces más flujo agregado de tokens frente a su referencia."
+  - "El coste por tarea aceptada también incorpora colas y fallos."
 ---
 
 # NVIDIA · Vender capacidad que el cliente pueda poner a trabajar

@@ -25,6 +25,10 @@ video_chapters:
 - name: Qué medir · Diagnóstico y mantenimiento
   start: 36
   end: 54
+video_takeaways:
+  - "Los gráficos de control orientan al técnico sobre qué cámara investigar."
+  - "Lam declaró más de 34 tareas del robot colaborativo en siete productos."
+  - "Para evaluar el ahorro hay que contar las paradas y el tiempo del técnico."
 ---
 
 # Lam Research · Diagnóstico de flota y mantenimiento de precisión

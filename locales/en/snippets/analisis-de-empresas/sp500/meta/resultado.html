@@ -32,15 +32,35 @@
  }
 
  @scope (.meta-resultado) {
- .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); min-width:0; }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- .unit { margin:.6em 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2em 0 .4em; border-radius:4px; overflow:hidden; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem 1.5rem; }
+ .ledger > div { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.18rem .6rem; border-top:1px solid var(--muted); padding:.58rem 0; }
+ .ledger b { font-size:.86rem; line-height:1.26; font-weight:650; }
+ .ledger strong { color:var(--navy); font-size:clamp(19px,2.1vw,27px); line-height:1.2; margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+ .ledger small { grid-column:1 / -1; font-size:.78rem; line-height:1.38; }
+ @media(max-width:840px) { .ledger { grid-template-columns:1fr; gap:0; } }
+ @media(max-width:540px) {
+  :scope { padding:.76rem; }
+  :scope h3 { margin:.1rem 0 .45rem; }
+  :scope p { font-size:.84rem; margin:.42rem 0 .62rem; }
+  .ledger > div { padding:.53rem 0; gap:.14rem .44rem; }
+  .ledger b { font-size:.81rem; }
+  .ledger strong { max-width:7rem; overflow-wrap:break-word; }
+  .ledger small { font-size:.76rem; }
+ }
+ .ledger { grid-template-columns:1fr; gap:0; }
+ .ledger > div:last-child { background:color-mix(in srgb,var(--teal) 7%,var(--paper)); border-top:2px solid var(--teal); padding:.58rem; }
+ .ledger > div:last-child strong { color:var(--teal); }
+ .ledger > div.loss strong { color:var(--rust); }
+ .ledger > div.loss { border-top-color:var(--rust); background:color-mix(in srgb,var(--rust) 6%,var(--paper)); }
+ .ledger > div.even strong { color:var(--ink); }
+ .balance { grid-column:1 / -1; height:.74rem; margin:.38rem 0 .21rem; background:var(--track); position:relative; }
+ .balance::after { content:""; position:absolute; inset:-.15rem auto -.15rem 50%; width:2px; background:var(--ink); }
+ .balance::before { content:""; position:absolute; inset:0 auto 0 50%; width:var(--value); background:var(--teal); }
+ .loss .balance::before { left:auto; right:50%; background:var(--rust); }
+ @media(prefers-reduced-motion:no-preference) { .balance::before { animation:meta-resultado-reveal .38s ease-out both; } }
  }
 </style>
 <h3>The balance of a campaign</h3>
 <p>Simulation · $1,000 spend and $30 contribution per incremental conversion.</p>
-<div class="ledger"><div>30 conversions<strong>−$100</strong>$900 − $1,000</div><div>40 conversions<strong>+$200</strong>$1,200 − $1,000</div><div>50 conversions<strong>+$500</strong>$1,500 − $1,000</div><div>Break-even<strong>34</strong>Minimum whole conversions.</div></div>
+<div class="ledger"><div class="loss"><b>30 conversions</b><strong>−$100</strong><i class="balance" aria-hidden="true" style="--value:10.000%"></i><small>$900 − $1,000</small></div><div class="gain"><b>40 conversions</b><strong>+$200</strong><i class="balance" aria-hidden="true" style="--value:20.000%"></i><small>$1,200 − $1,000</small></div><div class="gain"><b>50 conversions</b><strong>+$500</strong><i class="balance" aria-hidden="true" style="--value:50.000%"></i><small>$1,500 − $1,000</small></div><div><b>Break-even</b><strong>34</strong><small>Minimum whole conversions.</small></div></div>
 </div>
