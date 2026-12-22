@@ -1,42 +1,33 @@
 <div class="company-figure aena-turn" data-demo="aena-turn" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.company-figure, .company-figure * { box-sizing: border-box; }
-.company-figure {
-  --ink: #0f172a;
-  --canvas: #f7f9fc;
-  --blue: #324AB2;
-  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
-  padding: clamp(16px, 3vw, 36px);
-  color: var(--ink);
-  background: var(--canvas);
-  border-top: 4px solid var(--blue);
-}
-[data-md-color-scheme="slate"] .company-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
-.company-figure h3 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
-.company-figure h4 { margin: 0 0 6px; font-size: 19px; line-height: 1.2; }
-.company-figure p { margin: 6px 0; font-size: 15px; line-height: 1.45; }
-.company-figure .data { margin-top: 12px; font-size: 14px; }
-.company-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
-.aena-turn .phases { display: flex; justify-content: space-between; gap: 12px; border-bottom: 2px solid var(--blue); padding: 8px 0; font-weight: 750; }
-.aena-turn .lane { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 2fr); gap: 16px; padding: 14px 0; border-top: 1px solid var(--rule); align-items: start; }
-.aena-turn .lane:first-of-type { border-top: 0; }
-.aena-turn .events { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px; }
-.aena-turn .events span { border-left: 3px solid #26A69A; padding-inline: 8px; font-size: 15px; line-height: 1.2; }
-.aena-turn .scope { border-left: 3px dashed #FFB343; padding-left: 12px; }
-.aena-turn .award { padding-top: 12px; border-top: 1px solid var(--rule); }
-.aena-turn .award strong { display: block; color: var(--blue); font-size: clamp(24px, 4vw, 38px); line-height: 1.18; }
-@media (max-width: 760px) {
-  .aena-turn .lane { grid-template-columns: minmax(0,1fr); gap: 4px; }
-  .aena-turn .events { grid-template-columns: repeat(2, minmax(0,1fr)); }
-}
+[data-demo="aena-turn"] { box-sizing:border-box; container-type:inline-size; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="aena-turn"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="aena-turn"] * { box-sizing:border-box; }
+[data-demo="aena-turn"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="aena-turn"] h3 { font-size:clamp(23px,5cqi,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="aena-turn"] p { margin:10px 0; }
+[data-demo="aena-turn"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="aena-turn"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="aena-turn"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="aena-turn"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="aena-turn"] details[data-proof] > summary::before, [data-demo="aena-turn"] details[data-proof] > summary::after { display:none; }
+[data-demo="aena-turn"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
+[data-demo="aena-turn"] .roles > div { display:grid; grid-template-columns:30% 1fr; gap:5%; padding:11px 0; align-items:baseline; }
+[data-demo="aena-turn"] .roles b { color:var(--focus); }
+[data-demo="aena-turn"] .roles > div:first-child { border-bottom:2px dashed var(--axis); }
+[data-demo="aena-turn"] .roles > div:last-child { border-top:1px solid var(--axis); }
+[data-demo="aena-turn"] .roles > div:last-child b { color:var(--alt); }
 </style>
-  <h3>Observar una escala y coordinar la salida son tareas distintas</h3>
-  <p>Primera fase de vídeo en Madrid, Barcelona y Palma, según Aena en marzo de 2026.</p>
-  <div class="phases"><span>Llegada al puesto</span><span>Siguiente salida</span></div>
-  <section class="lane"><h4>Observación por vídeo</h4><div class="events"><span>Calzos</span><span>Equipaje</span><span>Repostaje</span><span>Catering</span></div></section>
-  <p class="scope">La conexión entre el vídeo y el sistema A-CDM queda sin verificar.</p>
-  <section class="lane"><h4>Coordinación de la escala</h4><p>A-CDM permite compartir hitos y estimaciones. En Barcelona, la aerolínea o su agente actualiza la hora objetivo de salida del puesto (TOBT).</p></section>
-  <section class="lane"><h4>Autorización de salida</h4><p>En Barcelona, el control de tránsito aéreo concede la autorización de puesta en marcha.</p></section>
-  <p class="award"><strong>3.225.668,18 € sin IVA</strong>Importe adjudicado a Indra por el sistema de vídeo de escala.</p>
-  <p class="data"><a href="https://www.aena.es/doc/detalleprensa/260316-aena-proyecto-analitica-video.pdf#page=1">Aena, marzo de 2026</a> · <a href="https://www.indragroup.com/cms-content/2026/03/260316-NP-Indra-Plataforma-IA-aeropuertos-Aena-1.pdf#page=1">Indra, marzo de 2026</a> · <a href="https://www.eurocontrol.int/concept/airport-collaborative-decision-making">EUROCONTROL · A-CDM</a> · <a href="https://aip.enaire.es/AIP/contenido_AIP/AD/AD2/LEBL/LE_AD_2_LEBL_es.html">AIP Barcelona</a> · <a href="https://contratacion.aena.es/contratacion/principal?idexp=9610161658&portal=infocontrato&tipoexp=417">Contrato DIE-536/2023-2</a></p>
+<div class="kicker">Aena · escala en Barcelona</div>
+<h3>La cámara observa. ¿Quién autoriza la salida?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 104" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M153 40L155 15Q160 -3 165 15L167 40L225 65L225 73L167 58L164 85L180 95V100L160 96L140 100V95L156 85L153 58L95 73V65Z" fill="currentColor" fill-opacity=".09"/>
+<g stroke="var(--alt)"><rect x="12" y="24" width="40" height="23" rx="4"/><path d="M52 32L65 25V46L52 39M32 47V59M22 59H42"/>
+<path d="M72 30L132 13M72 42L124 48" stroke-dasharray="4 5"/>
+<path d="M248 67H304V96H248ZM264 67V58H288V67M259 67V96M293 67V96"/></g></svg><div class="roles"><div><b>Vídeo</b><span>Observa calzos, equipaje, repostaje y catering.</span></div><div><b>A-CDM</b><span>La aerolínea o su agente actualiza la hora objetivo de salida del puesto.</span></div><div><b>Control aéreo</b><span>Autoriza la puesta en marcha.</span></div></div>
+<p class="note">No hemos podido verificar una conexión entre el vídeo y el sistema de coordinación A-CDM.</p>
+<details data-proof>
+<summary>Aeropuertos, contrato y responsabilidades</summary>
+<p>En marzo de 2026 Aena situó la primera fase en Madrid, Barcelona y Palma. El contrato de vídeo de escala se adjudicó a Indra por 3.225.668,18 € sin IVA.</p><p>A-CDM permite compartir hitos y estimaciones entre la llegada al puesto y la salida siguiente. El reparto de responsabilidades sobre la hora objetivo de salida del puesto (TOBT) y la autorización de arranque corresponde al procedimiento de Barcelona.</p>
+<p><a href="https://www.aena.es/doc/detalleprensa/260316-aena-proyecto-analitica-video.pdf#page=1">Aena, marzo de 2026</a> · <a href="https://www.indragroup.com/cms-content/2026/03/260316-NP-Indra-Plataforma-IA-aeropuertos-Aena-1.pdf#page=1">Indra, marzo de 2026</a> · <a href="https://www.eurocontrol.int/concept/airport-collaborative-decision-making">EUROCONTROL · A-CDM</a> · <a href="https://aip.enaire.es/AIP/contenido_AIP/AD/AD2/LEBL/LE_AD_2_LEBL_es.html">AIP Barcelona</a> · <a href="https://contratacion.aena.es/contratacion/principal?idexp=9610161658&portal=infocontrato&tipoexp=417">Contrato DIE-536/2023-2</a></p>
+</details>
 </div>

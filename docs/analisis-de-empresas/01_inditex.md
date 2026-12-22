@@ -125,13 +125,13 @@ La fuente de 2021 describe la rotación de funciones de operadores en centros de
 
 **Declaración de la empresa.** En 2024 el equipo de seguridad dijo colaborar con otras áreas en una iniciativa para desarrollar un marco de uso responsable de IA. En 2025 Inditex identificó la transformación tecnológica y la IA entre riesgos emergentes, junto con posibles fallos, ataques y exposición de datos. El informe de sostenibilidad 2025 añade que el comité asesor de ciberseguridad examinó el impacto de la IA y que la formación contemplaba amenazas relacionadas con IA y deepfakes. Esta evolución de la divulgación no demuestra que el marco iniciado estuviera terminado ni abandonado. [Inditex, información no financiera 2024, «Cybersecurity», p. 320 impresa](https://static.pullandbear.net/2/static2/itxwebstandard/legal/pdf/Sustainabilityreport2024_en.pdf) · [Inditex, informe de sostenibilidad 2025, pp. 197–198 impresas](https://www.inditex.com/itxcomweb/api/media/f8d28973-3e94-45a5-9b0f-9e4d4b1c14b3/SustainabilityReport.pdf?t=1773404719972) · [Inditex, informe de gobierno corporativo 2025, «Emerging risks», p. 83](https://www.inditex.com/itxcomweb/api/media/bc056846-807b-4924-b11c-c85797226a7f/IAGC2025_ENG.pdf?t=1773251265953).
 
+{{ include_html("snippets/analisis-de-empresas/inditex/cronologia.html", anim_shell="on") }}
+
 **Declaración de la empresa.** La política de Zara Irlanda indica que las fotos se eliminan tras crear el avatar. Este se conserva hasta un año con cuenta —prorrogable con consentimiento— o 24 horas sin ella. Es una declaración para Irlanda, no una auditoría de implementación ni una regla universal. [Zara Irlanda, política de privacidad, §§2, 4 y 5, pp. 6 y 10–11](https://static.zara.net/static/pdfs/IE/privacy-policy/privacy-policy-en_IE-20251202.pdf).
 
 {{ include_html("snippets/analisis-de-empresas/inditex/privacidad.html", anim_shell="on") }}
 
 **Interpretación propia.** El borrado de la fotografía y la conservación del avatar son decisiones distintas, al igual que consentimiento, seguridad y derecho de acceso. Un gobierno convincente tendría que mostrar cómo se comprueban estos compromisos, qué ocurre ante un error o abuso y quién puede parar una aplicación. En sistemas que influyen sobre trabajadores, además, importan la explicación de la decisión y su revisión práctica. No hemos identificado evidencia pública suficiente para valorar esos mecanismos en cada caso. Esa laguna no equivale a un incidente ni prueba incumplimiento.
-
-{{ include_html("snippets/analisis-de-empresas/inditex/cronologia.html", anim_shell="on") }}
 
 ## Dos explicaciones y tres escenarios observables
 

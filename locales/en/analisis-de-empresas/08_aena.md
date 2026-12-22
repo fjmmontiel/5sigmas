@@ -24,7 +24,7 @@ In March 2026 Aena reported that it had deployed the first phase of video analyt
 
 Answering that question means following information from the apron to the decision and from the decision to a cost avoided. A turnaround depends on several companies and shared procedures. An improvement may benefit the airline operating the aircraft, the handling agent or a passenger who makes a connection. Aena may benefit from more predictable use of airport infrastructure. To assess the investment for each party, we need to know who pays for the system, who uses its data and which financial outcome changes.
 
-{{ include_html("snippets/analisis-de-empresas/aena/escala.html") }}
+{{ include_html("snippets/analisis-de-empresas/aena/escala.html", anim_shell="on") }}
 
 ## Barcelona already shared a forecast
 

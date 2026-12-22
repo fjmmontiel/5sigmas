@@ -19,7 +19,7 @@ For an electricity company, the value of an alert depends on what changes after 
 
 Endesa and the Pontifical University of Comillas have documented studies that help examine this gap. A report from the Chair for Applications of AI to Data-Driven Maintenance presents diagnostic cases. A subsequent paper compares the analysis of a pump with its maintenance history. Both sources allow us to study past signals and decisions. The public evidence provides no measure of savings attributable to AI across Endesa’s entire fleet. [Comillas and Endesa, Chair report][chair] · [Bellido-López and others, 2025 paper][paper]
 
-{{ include_html("snippets/analisis-de-empresas/endesa/diagnostico-turbina.html") }}
+{{ include_html("snippets/analisis-de-empresas/endesa/diagnostico-turbina.html", anim_shell="on") }}
 
 ## The platform and the model do different jobs
 

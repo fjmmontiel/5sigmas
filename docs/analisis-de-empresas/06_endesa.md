@@ -39,7 +39,7 @@ Para una empresa eléctrica, el valor de una alerta depende de lo que cambia des
 
 Endesa y la Universidad Pontificia Comillas han documentado estudios que ayudan a examinar esa distancia. Una memoria de la Cátedra de Aplicaciones de la IA al Mantenimiento Basado en Datos presenta casos de diagnóstico. Un artículo posterior compara el análisis de una bomba con su historial de mantenimiento. Ambas fuentes permiten estudiar señales y decisiones pasadas. La evidencia pública no ofrece una medida de ahorro atribuible a IA para toda la flota de Endesa. [Comillas y Endesa, memoria de la Cátedra][chair] · [Bellido-López y otros, artículo de 2025][paper]
 
-{{ include_html("snippets/analisis-de-empresas/endesa/diagnostico-turbina.html") }}
+{{ include_html("snippets/analisis-de-empresas/endesa/diagnostico-turbina.html", anim_shell="on") }}
 
 ## La plataforma y el modelo hacen trabajos distintos
 

@@ -39,7 +39,7 @@ La decisión tiene una historia tecnológica. Antes de incorporar aprendizaje au
 
 El negocio ofrece cifras recientes para situar la pregunta. En los primeros nueve meses de 2026, LBJ registró 36,1 millones de transacciones y un ingreso medio de 5,8 dólares por transacción. Son datos de la concesión completa. Para conocer el retorno del modelo habría que identificar qué decisiones cambió, qué ingresos o costes produjo esa diferencia y qué habría ocurrido con el algoritmo anterior. [Ferrovial, resultados 9M 2026, diap. 5][results]
 
-{{ include_html("snippets/analisis-de-empresas/ferrovial/peaje.html") }}
+{{ include_html("snippets/analisis-de-empresas/ferrovial/peaje.html", anim_shell="on") }}
 
 ## La infraestructura decide qué se puede vender
 

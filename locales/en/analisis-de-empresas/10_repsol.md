@@ -52,7 +52,7 @@ The 85% and 14% refer to proposals accepted unchanged and with quantity adjustme
 
 Unchanged acceptance can save time if the manager quickly checks a suitable proposal. It can also conceal a superficial review. An adjustment may improve the outcome or correct a recurring limitation. Comparing acceptance rates alone would penalise useful adjustments and reward agreement with a proposal even if the product eventually expired.
 
-{{ include_html("snippets/analisis-de-empresas/repsol/pedidos.html") }}
+{{ include_html("snippets/analisis-de-empresas/repsol/pedidos.html", anim_shell="on") }}
 
 ## Delivery notes change another part of the work
 

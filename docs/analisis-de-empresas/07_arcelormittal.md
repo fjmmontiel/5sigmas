@@ -86,7 +86,7 @@ En abril, ArcelorMittal describió EfficientNet para predecir la orientación de
 
 La nota de junio menciona reducción de incidencias, reprocesos y desperdicios, además de una valoración positiva de los usuarios del Tren de Alambrón. No publica el tamaño de la encuesta ni una comparación de toneladas perdidas antes y después. Tampoco distingue cuántos fallos de la muestra fueron abstenciones y cuántos asociaciones equivocadas. La decisión de extender el dispositivo necesitaría esas diferencias junto con el tiempo que consume la revisión manual. [A6]
 
-{{ include_html("snippets/analisis-de-empresas/arcelormittal/palanquillas.html") }}
+{{ include_html("snippets/analisis-de-empresas/arcelormittal/palanquillas.html", anim_shell="on") }}
 
 ## El horno cambia el contexto de la comparación
 

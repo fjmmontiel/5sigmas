@@ -1,41 +1,42 @@
 <div class="portfolio-figure fer-rtpf" data-demo="fer-rtpf" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.portfolio-figure, .portfolio-figure * { box-sizing: border-box; }
-.portfolio-figure {
-  --ink: #0f172a;
-  --canvas: #f7f9fc;
-  --blue: #324AB2;
-  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
-  padding: clamp(16px, 3vw, 36px);
-  color: var(--ink);
-  background: var(--canvas);
-  border-top: 4px solid var(--blue);
-}
-[data-md-color-scheme="slate"] .portfolio-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
-.portfolio-figure h3 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
-.portfolio-figure h4 { margin: 0 0 8px; font-size: 19px; line-height: 1.25; }
-.portfolio-figure p { margin: 6px 0; font-size: 15px; line-height: 1.45; }
-.portfolio-figure .data { margin-top: 12px; font-size: 14px; }
-.portfolio-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
-.fer-rtpf .steps { display: grid; grid-template-columns: minmax(0,1fr) 21px minmax(0,1.3fr) 21px minmax(0,1fr); align-items: stretch; gap: 10px; margin: 16px 0; }
-.fer-rtpf .step { border-top: 3px solid var(--blue); padding: 10px 0; }
-.fer-rtpf .window { border-top: 3px dashed #FFB343; }
-.fer-rtpf .arrow { color: var(--blue); align-self: center; text-align: center; }
-.fer-rtpf .place { padding-top: 12px; border-top: 1px solid var(--rule); }
-@media (max-width: 750px) {
-  .fer-rtpf .steps { grid-template-columns: minmax(0,1fr); }
-  .fer-rtpf .arrow { transform: rotate(90deg); }
+[data-demo="fer-rtpf"] { box-sizing:border-box; container-type:inline-size; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="fer-rtpf"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="fer-rtpf"] * { box-sizing:border-box; }
+[data-demo="fer-rtpf"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="fer-rtpf"] h3 { font-size:clamp(23px,5cqi,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="fer-rtpf"] p { margin:10px 0; }
+[data-demo="fer-rtpf"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="fer-rtpf"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="fer-rtpf"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="fer-rtpf"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="fer-rtpf"] details[data-proof] > summary::before, [data-demo="fer-rtpf"] details[data-proof] > summary::after { display:none; }
+[data-demo="fer-rtpf"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
+[data-demo="fer-rtpf"] fieldset { border:0; text-align:center; margin:0 auto 10px; padding:0; }
+[data-demo="fer-rtpf"] legend { width:100%; font-size:15px; }
+[data-demo="fer-rtpf"] label { display:inline-flex; align-items:center; gap:5px; cursor:pointer; padding:8px; min-height:44px; }
+[data-demo="fer-rtpf"] input { margin:0; width:19px; height:19px; accent-color:var(--alt); }
+[data-demo="fer-rtpf"] .phases { display:grid; grid-template-columns:27% 46% 27%; text-align:center; max-width:540px; margin:auto; color:var(--focus); }
+[data-demo="fer-rtpf"] .phases b:nth-child(2) { color:var(--alt); }
+[data-demo="fer-rtpf"]:has([value="up"]:checked) .down, [data-demo="fer-rtpf"]:has([value="down"]:checked) .up { display:none; }
+@media (prefers-reduced-motion:no-preference) {
+  [data-demo="fer-rtpf"] .up, [data-demo="fer-rtpf"] .down { stroke-dasharray:240; animation:fer-draw .55s ease-out; }
+  @keyframes fer-draw { from { stroke-dashoffset:240; } to { stroke-dashoffset:0; } }
 }
 </style>
-  <h3>Cómo se aplica el ajuste temporal del peaje</h3>
-  <p>Secuencia descrita por Cintra en enero de 2022, sin duración a escala.</p>
-  <div class="steps">
-    <section class="step"><h4>Peaje dinámico de base</h4><p>El algoritmo paramétrico calcula el precio con señales de tráfico.</p></section>
-    <span class="arrow" aria-hidden="true">→</span>
-    <section class="step window"><h4>Ajuste RTPF</h4><p>El modelo estima cambios atípicos de propensión por acceso. Con peaje, tiempo ahorrado y franja como contexto, el precio puede subir o bajar durante un intervalo.</p></section>
-    <span class="arrow" aria-hidden="true">→</span>
-    <section class="step"><h4>Vuelve el algoritmo base</h4><p>Tras el ajuste puntual, el cálculo paramétrico retoma el control.</p></section>
-  </div>
-  <p class="place">LBJ, NTE y 35W TEXpress eran los tres corredores citados. La fuente no publica cuántas transacciones pasaron por el ajuste.</p>
-  <p class="data"><a href="https://www.ferrovial.com/blog/en/2022/01/how-machine-learning-is-leveling-up-cintras-real-time-dynamic-pricing/">Cintra, enero de 2022</a> · <a href="https://www.ferrovial.com/en-ca/business/projects/real-time-propensity-factor/">Ficha RTPF</a></p>
+<div class="kicker">Ferrovial · carriles TEXpress</div>
+<h3>¿Cuándo cambia el cálculo del peaje?</h3>
+<fieldset><legend>Ejemplo de ajuste RTPF</legend><label><input type="radio" name="fer-rtpf-es" value="up" checked> Sube</label><label><input type="radio" name="fer-rtpf-es" value="down" > Baja</label></fieldset><svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 125" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 62H307" stroke-dasharray="4 5" opacity=".55"/>
+<path d="M13 62H87M233 62H307M299 55L307 62L299 69" stroke-width="4"/>
+<path d="M87 7V118M233 7V118" opacity=".4"/>
+<path class="up" d="M87 62Q105 62 110 38T134 14H186Q204 14 210 38T233 62" stroke="var(--alt)" stroke-width="4"/>
+<path class="down" d="M87 62Q105 62 110 86T134 110H186Q204 110 210 86T233 62" stroke="var(--alt)" stroke-width="4"/>
+<circle cx="87" cy="62" r="5" fill="currentColor"/><circle cx="233" cy="62" r="5" fill="currentColor"/>
+<path d="M160 38V86" opacity=".3" stroke-dasharray="4 5"/></svg><div class="phases"><b>Base</b><b>Ajuste</b><b>Base</b></div>
+<p class="note">El precio base ya varía con el tráfico. El ajuste modifica el peaje temporalmente y después el algoritmo base retoma el control.</p>
+<details data-proof>
+<summary>Qué representa la curva y qué se desconoce</summary>
+<p>La línea discontinua representa la referencia dinámica del algoritmo paramétrico. La curva muestra la dirección del ajuste respecto a esa referencia, sin escala de tiempo o precio.</p><p>Cintra describió en enero de 2022 cambios atípicos de propensión por acceso según el peaje, el tiempo ahorrado y la franja. Citó LBJ, NTE y 35W TEXpress sin cuantificar las transacciones afectadas.</p>
+<p><a href="https://www.ferrovial.com/blog/en/2022/01/how-machine-learning-is-leveling-up-cintras-real-time-dynamic-pricing/">Cintra, enero de 2022</a> · <a href="https://www.ferrovial.com/en-ca/business/projects/real-time-propensity-factor/">Ficha RTPF</a></p>
+</details>
 </div>

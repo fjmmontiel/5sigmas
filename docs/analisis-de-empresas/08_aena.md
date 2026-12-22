@@ -44,7 +44,7 @@ En marzo de 2026 Aena comunicó que había implantado una primera fase de analí
 
 La respuesta requiere seguir el recorrido de una información desde la plataforma hasta la decisión y desde la decisión hasta un coste evitado. Una escala depende de varias empresas y de procedimientos compartidos. Una mejora puede beneficiar a la aerolínea que opera el avión, al agente que presta la asistencia o al pasajero que conserva una conexión. Aena puede beneficiarse de una coordinación más previsible de la infraestructura. Para valorar la inversión de cada parte hace falta saber quién paga el sistema, quién utiliza sus datos y qué resultado económico cambia.
 
-{{ include_html("snippets/analisis-de-empresas/aena/escala.html") }}
+{{ include_html("snippets/analisis-de-empresas/aena/escala.html", anim_shell="on") }}
 
 ## Barcelona ya compartía una previsión
 

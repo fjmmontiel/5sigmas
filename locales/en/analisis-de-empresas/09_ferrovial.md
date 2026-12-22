@@ -19,7 +19,7 @@ The decision has a technological history. Before introducing machine learning, C
 
 Recent figures help put the question in context. In the first nine months of 2026, LBJ recorded 36.1 million transactions and average revenue of $5.8 per transaction. These are figures for the entire concession. To establish the model’s return, we would need to identify which decisions it changed, what additional revenue or cost resulted and what would have happened under the previous algorithm. [Ferrovial, 9M 2026 results, slide 5][results]
 
-{{ include_html("snippets/analisis-de-empresas/ferrovial/peaje.html") }}
+{{ include_html("snippets/analisis-de-empresas/ferrovial/peaje.html", anim_shell="on") }}
 
 ## Infrastructure determines what can be sold
 
