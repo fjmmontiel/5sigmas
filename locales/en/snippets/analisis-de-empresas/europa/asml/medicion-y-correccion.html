@@ -5,7 +5,7 @@
 <p class="s5-overlay-detail">Dashed outline: target. Solid outline: observed pattern.</p>
 <p role="status" data-offset="The observed pattern is offset from the target." data-aligned="The corrected pattern aligns with the target.">The observed pattern is offset from the target.</p>
 <button type="button" hidden data-apply="Apply a correction" data-reset="Reset">Apply a correction</button>
-<ol><li>Measure the pattern after printing.</li><li>Calibrate the model with machine and test-wafer data.</li><li>Correct the mask and measure again.</li></ol>
+<details><summary>Three measurement steps</summary><ol><li>Measure the pattern after printing.</li><li>Calibrate the model with machine and test-wafer data.</li><li>Correct the mask and measure again.</li></ol></details>
 <figcaption><a href="https://www.asml.com/products/computational-lithography">Source and interpretation</a></figcaption>
 
 <style>
@@ -36,6 +36,11 @@
 .s5-overlay ol { padding-left:1.2rem; }
 .s5-overlay ol li { margin:.25rem 0; }
 @media(prefers-reduced-motion:reduce) { .s5-overlay .s5-pattern[data-print] { transition:none; } }
+.s5-overlay details { margin:.8rem auto; text-align:left; color:var(--text); background:var(--canvas); border:1px solid var(--line); font-size:.84rem; }
+.s5-overlay summary { cursor:pointer; padding:.55rem .65rem; background:transparent; color:var(--text); }
+.s5-overlay summary:focus-visible { outline:2px solid var(--focus); }
+.s5-overlay ol { padding:0 .7rem 0 1.65rem; }
+@media(max-width:540px){.s5-overlay { margin:.6rem 0; padding:.7rem; } .s5-overlay .s5-overlay-lead { margin-bottom:.55rem; } }
 </style>
 <script>
 (() => {

@@ -104,6 +104,8 @@ El informe recoge 5.150 millones de gasto de I+D en Q3 2026 frente a 2.944 millo
 
 El equilibrio exige evitar siete meses-estudio, equivalentes al 35 % de la exposición inicial. Si solo se evitan cinco, el ahorro bruto es un millón y el saldo queda en −400.000 dólares. Una demora adicional de un mes-estudio causada por revisión innecesaria consumiría los 200.000 dólares del escenario favorable. El cálculo supone que el coste mensual es realmente evitable. No incluye ingresos futuros de un medicamento ni el valor de cambiar una decisión científica.
 
+Prueba con siete meses de demora evitada y luego con ocho. El octavo mes lleva el saldo por encima de cero.
+
 {{ include_html("snippets/analisis-de-empresas/europa/novartis/coste.html", anim_shell="on") }}
 
 La unidad mes-estudio evita confundir diez estudios con diez meses. Dos estudios que terminan un mes antes representan dos meses-estudio. Un mes de calendario puede tener costes muy distintos según los contratos vigentes. Parte del personal y la infraestructura se paga aunque el estudio termine antes. Solo la capacidad reasignada o el gasto eliminado constituye ahorro económico verificable. Los pagos a proveedores pueden depender de hitos y no del tiempo transcurrido. El modelo financiero debe usar las condiciones contractuales y descontar desembolsos iniciales si la inversión cubre varios años.

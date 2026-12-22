@@ -43,6 +43,8 @@ In January 2018 Air Liquide announced the opening of its remote operations centr
 
 At the presentation, the team explained that historical data had been used to represent equipment and link its models in a network twin. The tool helped identify a combination of equipment and loads with lower electricity consumption. Engineers at the Kuala Lumpur centre implemented decisions in real time. The company said the system had been running for months. The transcript offers a favourable assessment of energy savings and gives no figure for euros or kilowatt-hours saved. [Investor day, p. 9][jurong]
 
+At Jurong, the distribution network links the decisions made at all seven plants.
+
 {{ include_html("snippets/analisis-de-empresas/europa/air-liquide/red.html", anim_shell="on") }}
 
 The economic interest arises because connected assets can contribute to supply in different ways. An option that looks attractive when viewing one unit may be less attractive across the network and its commitments. The model allows scenarios to be compared before the responsible team decides. Asset availability, demand and operating conditions limit the acceptable options.

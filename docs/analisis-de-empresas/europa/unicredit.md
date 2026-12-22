@@ -121,6 +121,8 @@ Si las excepciones afectaran al 10 %, el trabajo asistido bajaría a aproximadam
 
 El ejemplo supone que el proceso anterior ya incluye todo el trabajo necesario para llegar a una resolución correcta. Si también genera excepciones, sus minutos deben añadirse a la referencia. Si algunas entradas terminan con un error que se descubre días después, hay que imputar la corrección al lote correspondiente. Una comparación que termina en la primera decisión favorable puede pasar por alto reclamaciones, reprocesos y verificaciones posteriores. La calidad del resultado determina si las horas liberadas representan una mejora real.
 
+Selecciona el 12 % de excepciones para localizar el punto de equilibrio de este ejemplo.
+
 {{ include_html("snippets/analisis-de-empresas/europa/unicredit/coste.html", anim_shell="on") }}
 
 La seguridad operativa impone otra condición. Los errores pueden tener consecuencias distintas según el tipo de comprobación. Una tasa media puede ocultar un pequeño número de fallos costosos. El banco necesitaría observar los casos corregidos, los cheques remitidos a revisión y las incidencias posteriores, con definiciones estables. El responsable de operaciones también debería poder identificar dónde se acumulan las excepciones y cuánto tiempo tardan en resolverse. El informe público no aporta una distribución de esos resultados para este caso.

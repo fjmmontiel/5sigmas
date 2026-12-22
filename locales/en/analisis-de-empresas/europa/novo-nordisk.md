@@ -33,6 +33,8 @@ In 2025 Novo Nordisk reported sales of DKK 309.064 billion, operating profit of 
 
 The figures show two commitments of capital within the same company. Research consumes resources before a sale exists. Industrial capacity requires investment that must be sustained even as demand and the product mix change. Neither figure alone tells us what return AI delivers. Sales may rise because of volumes, prices, exchange rates or commercial changes. Higher research spending may reflect the composition of the portfolio and accounting adjustments.
 
+Compare the two sales figures first, then the two operating profit figures. Each pair uses different reporting bases.
+
 {{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/cuentas.html", anim_shell="on") }}
 
 The report for the first nine months of 2026 gives another reason to distinguish between measures. Novo reported sales of DKK 254.506 billion and adjusted sales of DKK 227.746 billion. Reported operating profit was DKK 109.690 billion and adjusted operating profit DKK 97.967 billion. The reconciliation includes the reversal of provisions under the US 340B programme and significant impairments, among other items. Adjusted sales grew 2% at constant exchange rates. Comparing a reported figure directly with an adjusted measure for another period can tell a misleading story. [Nine-month report, pp. 1, 5 and appendices 6–7][q3]

@@ -96,6 +96,8 @@ La frase empresarial sobre cambios antes medidos en semanas y ahora en horas req
 
 **Prueba económica propuesta.** Considérese un cambio hipotético con 40 horas de configuración y documentación y 60 horas de revisión, simulación y puesta en servicio. Si las primeras tareas se reducen un 50 %, se liberan 20 horas, el 20 % de las 100 horas iniciales. A 75 euros por hora de coste cargado, el valor bruto de capacidad es 1.500 euros. Si las licencias, preparación de modelos y revisiones adicionales imputables al cambio cuestan 900 euros, quedan 600 euros de valor de capacidad antes de considerar defectos o retrasos. Este cálculo ilustra el denominador y no describe una instalación de Schneider. El coste horario cargado puede sobreestimar el ahorro de caja.
 
+Sigue el cambio hasta la línea de producción. Una hora menos de diseño puede reaparecer en las pruebas.
+
 {{ include_html("snippets/analisis-de-empresas/europa/schneider-electric/cambio.html", anim_shell="on") }}
 
 Si la asistencia introduce diez horas adicionales de retrabajo a ese mismo coste, el saldo sería −150 euros. Un defecto que obligue a detener producción podría dominar el cálculo. La comparación debe cubrir cambios de complejidad similar, incluir pruebas fallidas y contar el tiempo del revisor. Conviene registrar por separado horas de ingeniería, tiempo de calendario hasta la aprobación y defectos tras la puesta en servicio. Un cambio rechazado consume horas aunque nunca llegue a producción. Excluirlo premiaría un flujo que genera más propuestas sin mejorar la entrega de cambios válidos.

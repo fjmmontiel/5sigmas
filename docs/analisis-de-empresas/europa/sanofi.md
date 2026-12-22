@@ -128,6 +128,8 @@ Una prueba de oficina puede comparar tareas equivalentes realizadas con búsqued
 
 El valor del tiempo depende de la organización del trabajo. Un conjunto de pequeñas reducciones puede liberar capacidad dispersa a lo largo de la semana. Esa capacidad tiene utilidad si permite completar más trabajo relevante o evitar horas adicionales. Una reducción de gasto requiere una decisión y un efecto presupuestario verificables. Para estimar ambos resultados conviene observar la carga pendiente, el volumen terminado y las horas extraordinarias junto con los tiempos medios.
 
+Sigue el tiempo que se gana en el primer borrador hasta ver qué partida de gasto cambia.
+
 {{ include_html("snippets/analisis-de-empresas/europa/sanofi/revision.html", anim_shell="on") }}
 
 La medición debe considerar diferencias entre funciones. Algunas tareas se repiten con frecuencia y usan fuentes estables. Otras requieren información cambiante, validación especializada o permisos específicos. Un promedio agregado puede ocultar grupos donde la asistencia añade trabajo. Registrar tareas elegibles, tareas asistidas y resultados aceptados permite estimar la adopción efectiva sin confundir conversaciones con entregables.

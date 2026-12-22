@@ -110,6 +110,8 @@ La revisión manual de esas 20.000 alertas habría consumido 160.000 minutos. El
 
 Si la automatización redujera el tiempo de seguimiento a un minuto, se liberarían unas 2.333 horas respecto al proceso manual. A 50 dólares por hora serían unos 116.667 dólares, todavía algo menos que el coste supuesto. Otra posibilidad sería que el sistema redujera el tiempo de los casos que permanecen en manos de analistas. Ese efecto tendría que medirse por separado. Sumarlos sin comprobar si las mismas horas ya están incluidas duplicaría el beneficio.
 
+En este supuesto, incluso al valorar las 2.000 horas liberadas, quedan 20.000 dólares por cubrir.
+
 {{ include_html("snippets/analisis-de-empresas/europa/ubs/alertas.html", anim_shell="on") }}
 
 También cabe el escenario contrario. Si una parte de las alertas tramitadas necesita volver a revisarse, la carga aumenta. El coste medio por alerta correctamente resuelta debe incorporar ese recontacto y las correcciones. Un incremento pequeño de trabajo por excepción puede consumir una parte considerable del saldo. Para saber si se mantiene la calidad, una muestra revisada de forma independiente debe incluir casos resueltos automáticamente y casos enviados a analistas.

@@ -32,13 +32,24 @@
  }
 
  @scope (.totalenergies-episodio) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
+ .ledger { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem 1.5rem; }
+ .ledger > div { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.18rem .6rem; border-top:1px solid var(--muted); padding:.58rem 0; }
+ .ledger b { font-size:.86rem; line-height:1.26; font-weight:650; }
+ .ledger strong { color:var(--navy); font-size:clamp(19px,2.1vw,27px); line-height:1.2; margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+ .ledger small { grid-column:1 / -1; font-size:.78rem; line-height:1.38; }
+ @media(max-width:840px) { .ledger { grid-template-columns:1fr; gap:0; } }
+ @media(max-width:540px) {
+  :scope { padding:.76rem; }
+  :scope h3 { margin:.1rem 0 .45rem; }
+  :scope p { font-size:.84rem; margin:.42rem 0 .62rem; }
+  .ledger > div { padding:.53rem 0; gap:.14rem .44rem; }
+  .ledger b { font-size:.81rem; }
+  .ledger strong { max-width:7rem; overflow-wrap:break-word; }
+  .ledger small { font-size:.76rem; }
+ }
  }
 </style>
 <h3>An earlier repair</h3>
 <p>Hypothetical example at a constant flow rate.</p>
-<div class="ledger"><div>Rate<strong>4 kg/h</strong>Methane</div><div>Time gained<strong>30 h</strong>Against the next survey</div><div>Mass avoided<strong>120 kg</strong>4 × 30</div><div>Direct balance<strong>−900 USD</strong>900 in value and 1,800 in cost</div></div>
+<div class="ledger"><div><b>Rate</b><strong>4 kg/h</strong><small>Methane</small></div><div><b>Time gained</b><strong>30 h</strong><small>Against the next survey</small></div><div><b>Mass avoided</b><strong>120 kg</strong><small>4 × 30</small></div><div><b>Direct balance</b><strong>−900 USD</strong><small>900 in value and 1,800 in cost</small></div></div>
 </div>

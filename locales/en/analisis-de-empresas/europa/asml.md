@@ -47,6 +47,8 @@ In its 2025 report, ASML describes increasing use of machine learning in computa
 
 For a manufacturer, computation time can matter when a correction requires evaluating many conditions. To value the benefit, a comparison would need corrections of equivalent quality, preparation time and a check that results hold when the pattern changes. A faster run becomes less attractive if it requires repeated simulations or the team must review more candidates. The useful economic unit may be a correction accepted by engineering, with its complete cost and elapsed time.
 
+Apply the correction to bring the two outlines into alignment.
+
 {{ include_html("snippets/analisis-de-empresas/europa/asml/medicion-y-correccion.html", anim_shell="on") }}
 
 ## YieldStar 1390 and two sources of improvement

@@ -105,6 +105,8 @@ El coste del sistema debe incluir integración, mantenimiento, supervisión y so
 
 La sensibilidad muestra el peso de las reaperturas. Si fueran 600 adicionales a 30 minutos, consumirían 300 horas. La asistencia sumaría 3.800 horas, valoradas en 152.000 euros. Con 45.000 euros de sistema, el coste total sería de 197.000 euros y el saldo favorable se reduciría a 3.000. Con 800 reaperturas adicionales, el coste alcanzaría 201.000 euros y el saldo sería negativo en 1.000. La comparación cambia aunque el tiempo de primera gestión permanezca igual.
 
+Pasa de 600 a 900 reaperturas en la simulación. El coste adicional convierte el ahorro en pérdida.
+
 {{ include_html("snippets/analisis-de-empresas/europa/allianz/coste.html", anim_shell="on") }}
 
 Una prueba real debe medir tanto las reaperturas como sus motivos. Algunas surgen por información nueva que el cliente no podía aportar antes. Otras pueden indicar una comprobación incompleta o una decisión incorrecta. Conviene distinguir las causas antes de atribuirlas a la automatización. El análisis económico puede usar el coste adicional total para valorar el flujo y un análisis separado para identificar qué parte es atribuible a la herramienta.

@@ -104,6 +104,8 @@ If exceptions affected 10%, assisted work would fall to approximately 417 hours.
 
 The example assumes the old process already includes all the work needed for a correct resolution. If it also generates exceptions, their minutes must be added to the baseline. If some entries end with an error discovered days later, the correction must be charged to the corresponding batch. A comparison ending at the first favourable decision may miss complaints, rework and later checks. The quality of the outcome determines whether the freed hours represent a real improvement.
 
+Select a 12% exception rate to find the break-even point in this example.
+
 {{ include_html("snippets/analisis-de-empresas/europa/unicredit/coste.html", anim_shell="on") }}
 
 Operational safety imposes another condition. Errors can have different consequences depending on the type of check. An average rate can hide a small number of expensive failures. The bank would need to observe corrected cases, cheques sent to review and subsequent incidents using stable definitions. The operations owner should also be able to identify where exceptions accumulate and how long they take to resolve. The public report provides no distribution of these outcomes for this case.

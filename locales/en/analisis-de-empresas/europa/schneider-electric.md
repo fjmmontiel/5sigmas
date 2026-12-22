@@ -79,6 +79,8 @@ The company’s statement about changes once measured in weeks and now in hours 
 
 **Proposed economic test.** Consider a hypothetical change with 40 hours of configuration and documentation and 60 hours of review, simulation and commissioning. A 50% reduction in the first tasks frees 20 hours, or 20% of the original 100 hours. At €75 per loaded hour, gross capacity value is €1,500. If licences, model preparation and additional reviews attributable to the change cost €900, €600 in capacity value remains before defects or delays. The calculation illustrates the denominator and does not describe a Schneider installation. The loaded hourly cost may overstate cash savings.
 
+Follow the change through to the production line. An hour saved in design can resurface in testing.
+
 {{ include_html("snippets/analisis-de-empresas/europa/schneider-electric/cambio.html", anim_shell="on") }}
 
 If assistance creates ten extra hours of rework at the same cost, the balance becomes minus €150. A defect requiring a production stop could dominate the calculation. The comparison needs changes of similar complexity and must include failed tests and reviewer time. Engineering hours, elapsed time to approval and post-commissioning defects should be recorded separately. A rejected change consumes hours even if it never reaches production. Excluding it would reward a workflow that generates more proposals without improving delivery of valid changes.

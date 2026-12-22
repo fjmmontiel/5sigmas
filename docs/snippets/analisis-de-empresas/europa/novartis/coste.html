@@ -37,6 +37,18 @@
  .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
  @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
  }
+ @scope (.novartis-coste) {
+ :scope fieldset { margin:.7rem 0 .14rem; }
+ :scope legend { font-size:.87rem; line-height:1.32; }
+ :scope label span { min-width:2.5rem; text-align:center; }
+ @media(max-width:540px) {
+  :scope { padding:.76rem; }
+  :scope h3 { margin:.1rem 0 .45rem; }
+  :scope p { font-size:.84rem; margin:.42rem 0 .62rem; }
+  :scope fieldset { gap:.3rem; }
+  :scope label span { padding:.42rem .52rem; }
+ }
+ }
 </style>
 <h3>Cuándo se cubre el coste de revisión</h3>
 <p>Simulación · Diez estudios con dos meses de riesgo cada uno. Escala de 0 a 2 M USD.</p>

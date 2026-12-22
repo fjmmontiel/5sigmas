@@ -50,6 +50,8 @@ En 2025 Novo Nordisk declaró ventas de 309.064 millones de coronas danesas, un 
 
 Las cifras muestran dos compromisos de capital que conviven en la misma empresa. La investigación consume recursos antes de que exista una venta. La capacidad industrial exige inversiones que deben sostenerse incluso cuando cambian la demanda y la mezcla de productos. Ninguna de las dos partidas permite calcular por sí sola el rendimiento de la IA. Un aumento de ventas puede proceder de volumen, precio, tipo de cambio o cambios comerciales. Un gasto de investigación mayor puede reflejar la composición de la cartera y ajustes contables.
 
+Compara primero las dos cifras de ventas y después las dos de resultado operativo. Cada pareja cambia de base contable.
+
 {{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/cuentas.html", anim_shell="on") }}
 
 El informe de los nueve primeros meses de 2026 añade una razón para separar los perímetros. Novo declaró ventas de 254.506 millones de coronas y ventas ajustadas de 227.746 millones. El resultado operativo declarado fue de 109.690 millones y el ajustado de 97.967 millones. La conciliación recoge, entre otros elementos, la reversión de provisiones del programa estadounidense 340B y deterioros importantes. Las ventas ajustadas crecieron un 2% a tipos de cambio constantes. Comparar directamente la cifra declarada con una medida ajustada de otro periodo puede producir una historia engañosa. [Informe de nueve meses, pp. 1, 5 y apéndices 6–7][q3]

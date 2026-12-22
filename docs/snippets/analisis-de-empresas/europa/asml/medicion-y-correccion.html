@@ -5,7 +5,7 @@
 <p class="s5-overlay-detail">Contorno discontinuo: objetivo. Contorno continuo: patrón observado.</p>
 <p role="status" data-offset="Patrón desplazado respecto al objetivo." data-aligned="El patrón corregido se alinea con el objetivo.">Patrón desplazado respecto al objetivo.</p>
 <button type="button" hidden data-apply="Aplicar una corrección" data-reset="Restablecer">Aplicar una corrección</button>
-<ol><li>Medir el patrón después de imprimirlo.</li><li>Calibrar el modelo con datos de máquina y de obleas de prueba.</li><li>Corregir la máscara y volver a medir.</li></ol>
+<details><summary>Medición en tres pasos</summary><ol><li>Medir el patrón después de imprimirlo.</li><li>Calibrar el modelo con datos de máquina y de obleas de prueba.</li><li>Corregir la máscara y volver a medir.</li></ol></details>
 <figcaption><a href="https://www.asml.com/products/computational-lithography">Fuente e interpretación</a></figcaption>
 
 <style>
@@ -36,6 +36,11 @@
 .s5-overlay ol { padding-left:1.2rem; }
 .s5-overlay ol li { margin:.25rem 0; }
 @media(prefers-reduced-motion:reduce) { .s5-overlay .s5-pattern[data-print] { transition:none; } }
+.s5-overlay details { margin:.8rem auto; text-align:left; color:var(--text); background:var(--canvas); border:1px solid var(--line); font-size:.84rem; }
+.s5-overlay summary { cursor:pointer; padding:.55rem .65rem; background:transparent; color:var(--text); }
+.s5-overlay summary:focus-visible { outline:2px solid var(--focus); }
+.s5-overlay ol { padding:0 .7rem 0 1.65rem; }
+@media(max-width:540px){.s5-overlay { margin:.6rem 0; padding:.7rem; } .s5-overlay .s5-overlay-lead { margin-bottom:.55rem; } }
 </style>
 <script>
 (() => {

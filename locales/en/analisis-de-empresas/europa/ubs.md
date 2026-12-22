@@ -93,6 +93,8 @@ Manual review of those 20,000 alerts would have taken 160,000 minutes. Assisted 
 
 If automation reduced follow-up to one minute, around 2,333 hours would be released compared with the manual process. At $50 an hour that would be about $116,667, still slightly below the assumed cost. Another possibility is that the system reduces time spent on cases remaining with analysts. That effect would need to be measured separately. Adding the benefits without checking whether the same hours are already included would double-count them.
 
+In this scenario, even after valuing the 2,000 hours freed up, a $20,000 shortfall remains.
+
 {{ include_html("snippets/analisis-de-empresas/europa/ubs/alertas.html", anim_shell="on") }}
 
 The opposite scenario is also possible. If some processed alerts need to be reviewed again, the workload rises. Average cost per correctly resolved alert should include that repeat review and any corrections. A small increase in work per exception can consume a substantial part of the balance. To establish whether quality is maintained, an independently reviewed sample should include automatically resolved cases and cases sent to analysts.
