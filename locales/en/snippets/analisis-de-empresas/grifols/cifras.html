@@ -1,25 +1,27 @@
 <div class="grifols-cifras" data-demo="grifols-cifras" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.grifols-cifras) {
- :scope { --paper:#f9f5fc; --ink:#17263d; --navy:#70467f; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
-
-}
-[data-md-color-scheme="slate"] .grifols-cifras { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-
- @scope (.grifols-cifras) {
- }
-
- @scope (.grifols-cifras) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="grifols-cifras"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="grifols-cifras"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="grifols-cifras"] * { box-sizing:border-box; }
+[data-demo="grifols-cifras"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="grifols-cifras"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="grifols-cifras"] p { margin:10px 0; }
+[data-demo="grifols-cifras"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="grifols-cifras"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="grifols-cifras"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="grifols-cifras"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="grifols-cifras"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="grifols-cifras"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="grifols-cifras"] details[data-proof] > summary::before, [data-demo="grifols-cifras"] details[data-proof] > summary::after { display:none; }
+[data-demo="grifols-cifras"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Two results from the same trial?</h3>
-<p>The published information leaves that question open.</p>
-<div class="ledger"><div>Diagnostic brochure<strong>18%</strong>Energy reduction over four months. The baseline dates are missing.</div><div>2025 report<strong>Over 15%</strong>Climate control electricity at Diagnostic in Parets. No matching period is disclosed.</div></div>
+<div class="kicker">Grifols · Diagnostic</div>
+<h3>Do the time periods match?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 88" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="7"><path d="M13 35H133"/><path d="M190 35H307" stroke="var(--alt)" stroke-dasharray="6 10"/></g><path d="M13 21V49M43 21V49M73 21V49M103 21V49M133 21V49"/><text x="246" y="70" font-size="29" text-anchor="middle" fill="var(--alt)" stroke="none">?</text></svg><div class="pair"><div><b>18%</b>Four months in the brochure.</div><div><b>Over 15%</b>2025 report.</div></div>
+<p class="note">The report gives no comparable dates for Parets. It is unclear whether both publications refer to the same trial.</p>
+<details data-proof>
+<summary>What each publication compares</summary>
+<p>The brochure measures energy and omits the baseline dates. The report measures electricity for climate control at Diagnostic in Parets.</p>
+
+</details>
 </div>

@@ -25,6 +25,10 @@ video_chapters:
 - name: "¿Y si es un perfume?"
   start: 54
   end: 72
+video_takeaways:
+  - "La foto y las respuestas orientan la elección del tono."
+  - "El 98 % publicado se refiere a clientes que compran."
+  - "Dos tiendas con el mismo porcentaje pueden vender cantidades muy distintas."
 ---
 
 # Puig: qué compra el cliente después de una recomendación

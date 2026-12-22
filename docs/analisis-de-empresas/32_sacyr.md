@@ -25,6 +25,10 @@ video_chapters:
 - name: "El margen de Agua"
   start: 54
   end: 72
+video_takeaways:
+  - "Una grieta puede aparecer en varios fotogramas."
+  - "El mapa permite situar cada hallazgo."
+  - "La distancia inspeccionada en Vitoria no indica la cobertura de VIDIA."
 ---
 
 # Sacyr: del vídeo del colector a la decisión de intervenir

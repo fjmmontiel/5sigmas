@@ -1,29 +1,25 @@
 <figure class="grifols-energy" data-demo="grifols-climatizacion" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.grifols-energy { margin: 0; padding: 17px; border-top: 4px solid var(--gf-accent); background: var(--gf-bg); color: var(--gf-ink); line-height: 1.42; --gf-bg: #f5f8fc; --gf-ink: #17243b; --gf-soft: #3a4d6c; --gf-accent: #233992; --gf-card: #e5ecfa; --gf-border: #8ca0c4; }
-[data-md-color-scheme="slate"] .grifols-energy { --gf-bg: #131e31; --gf-ink: #ecf2ff; --gf-soft: #c3d1e8; --gf-accent: #b6c8ff; --gf-card: #233555; --gf-border: #8299c7; }
-.grifols-energy h3 { margin: 0 0 6px; font-size: clamp(20px,3vw,27px); line-height: 1.15; }
-.grifols-energy p { margin: 0; }
-.grifols-energy .energy-intro,.grifols-energy .energy-note { color: var(--gf-soft); font-size: 15px; }
-.grifols-energy .boundary-reading { margin: 16px 0 10px; padding: 12px; border-left: 5px solid var(--gf-accent); background: var(--gf-card); }
-.grifols-energy .boundary-reading b { display: block; font-size: 17px; }
-.grifols-energy .boundary-reading p { color: var(--gf-soft); font-size: 15px; }
-.grifols-energy .boundary-reading strong { display: inline-block; color: var(--gf-accent); font-size: 33px; line-height: 1.12; margin: 9px 5px 0 0; }
-.grifols-energy .boundary-missing { margin-bottom: 12px; padding: 9px 12px; border: 1px dashed var(--gf-border); font-size: 15px; color: var(--gf-soft); }
-.grifols-energy .boundary-missing b { display: block; color: var(--gf-ink); }
-.grifols-energy .energy-source { margin-top: 8px; font-size: 14px; }
-.grifols-energy .energy-source a { color: var(--gf-accent); text-decoration: underline; text-underline-offset: 2px; }
+[data-demo="grifols-climatizacion"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="grifols-climatizacion"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="grifols-climatizacion"] * { box-sizing:border-box; }
+[data-demo="grifols-climatizacion"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="grifols-climatizacion"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="grifols-climatizacion"] p { margin:10px 0; }
+[data-demo="grifols-climatizacion"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="grifols-climatizacion"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="grifols-climatizacion"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="grifols-climatizacion"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="grifols-climatizacion"] details[data-proof] > summary::before, [data-demo="grifols-climatizacion"] details[data-proof] > summary::after { display:none; }
+[data-demo="grifols-climatizacion"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-  <h3>Dónde se midió el ahorro de climatización</h3>
-  <p class="energy-intro">Grifols aplicó IA al control de climatización. El dato de Parets se limita a unas salas concretas.</p>
-  <div class="boundary-reading">
-    <b>Parets del Vallès · Diagnostic</b>
-    <p>Salas de producción · Electricidad de climatización</p>
-    <strong>&gt;15 %</strong> reducción declarada
-  </div>
-  <div class="boundary-missing"><b>Desglose sin publicar</b>kWh absolutos y periodo de referencia en Parets</div>
-  <figcaption>
-    <p class="energy-note">Grifols comunicó la reducción de Parets y la extensión a Clayton. El informe de 2025 tampoco cuantifica el ahorro en Clayton.</p>
-    <p class="energy-source"><a href="https://www.grifols.com/documents/3625622/8322595/IAR%2BENG%2BFY25_AuditReport.pdf/14bdaff8-fb41-f6a5-7228-8afaed316d6a?t=1777268622066#page=54">Grifols · 2025, p. 54</a></p>
-  </figcaption>
+<div class="kicker">Grifols · Diagnostic</div>
+<h3>¿Dónde bajó el consumo más del 15 %?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 104" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 89V33L52 13V33L92 13V33L132 13V89ZM32 57H51V74H32ZM72 57H91V74H72Z"/><g stroke="var(--alt)"><circle cx="243" cy="52" r="43"/><circle cx="243" cy="52" r="5"/><path d="M243 48Q259 22 230 22L243 48M248 52Q274 70 274 42L248 52M243 57Q225 83 255 83L243 57M238 52Q212 34 212 63L238 52"/></g></svg>
+<p class="note">Grifols atribuye el ahorro a la climatización de las salas de producción de Diagnostic en Parets. El porcentaje se refiere a la electricidad de esos equipos.</p>
+<details data-proof>
+<summary>Qué sabemos de Clayton</summary>
+<p>Grifols aplicó IA al control de climatización y comunicó su extensión a Clayton. El informe de 2025 no cuantifica el ahorro allí ni publica los kWh absolutos o el periodo de referencia de Parets.</p>
+<p><a href="https://www.grifols.com/documents/3625622/8322595/IAR%2BENG%2BFY25_AuditReport.pdf/14bdaff8-fb41-f6a5-7228-8afaed316d6a?t=1777268622066#page=54">Grifols · 2025, p. 54</a></p>
+</details>
 </figure>

@@ -1,25 +1,27 @@
 <div class="unicaja-unidades" data-demo="unicaja-unidades" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.unicaja-unidades) {
- :scope { --paper:#f1faf6; --ink:#17263d; --navy:#006554; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
-
-}
-[data-md-color-scheme="slate"] .unicaja-unidades { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-
- @scope (.unicaja-unidades) {
- }
-
- @scope (.unicaja-unidades) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="unicaja-unidades"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="unicaja-unidades"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="unicaja-unidades"] * { box-sizing:border-box; }
+[data-demo="unicaja-unidades"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="unicaja-unidades"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="unicaja-unidades"] p { margin:10px 0; }
+[data-demo="unicaja-unidades"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="unicaja-unidades"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="unicaja-unidades"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="unicaja-unidades"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="unicaja-unidades"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="unicaja-unidades"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="unicaja-unidades"] details[data-proof] > summary::before, [data-demo="unicaja-unidades"] details[data-proof] > summary::after { display:none; }
+[data-demo="unicaja-unidades"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Cuatro cifras sin un denominador común</h3>
-<p>Datos de Unicaja y Google Cloud. Los periodos y las unidades impiden sumar los recuentos.</p>
-<div class="ledger"><div>Unicaja · noviembre 2026<strong>>33.000</strong>sesiones al mes</div><div>Empresas · diciembre 2026<strong>>6.000</strong>sesiones mensuales en el «último trimestre»</div><div>Google Cloud · desde el lanzamiento<strong>>295.000</strong>conversaciones</div><div>Dialogflow · seis meses sin fechar<strong>>1,5 millones</strong>de interacciones</div></div>
+<div class="kicker">Unicaja · Google Cloud</div>
+<h3>¿Sesiones o conversaciones?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g><rect x="6" y="9" width="73" height="64" rx="4"/><path d="M6 28H79M22 5V17M62 5V17M25 51H59"/></g><g stroke="var(--alt)"><rect x="225" y="10" width="86" height="47" rx="8"/><path d="M244 57V73L262 57M246 33H290"/></g><path d="M141 32H179M141 49H179M145 60L175 19"/></svg><div class="pair"><div><b>&gt;33.000</b>sesiones al mes</div><div><b>&gt;295.000</b>conversaciones desde el lanzamiento</div></div>
+<p class="note">El primer dato es de Unicaja, de noviembre de 2026. Google Cloud acumula conversaciones desde el estreno. Las unidades y los periodos impiden sumar ambas cifras.</p>
+<details data-proof>
+<summary>Empresas y Dialogflow</summary>
+<p>En diciembre de 2026, Unicaja comunicó más de 6.000 sesiones mensuales de empresas en el «último trimestre». Para Dialogflow se publicaron más de 1,5 millones de interacciones durante seis meses sin fechas precisas.</p>
+
+</details>
 </div>

@@ -1,28 +1,27 @@
 <figure class="fluidra-pool" data-demo="fluidra-pool" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.fluidra-pool { margin: 0; padding: 17px; border-top: 4px solid var(--fp-blue); background: var(--fp-bg); color: var(--fp-ink); line-height: 1.42; --fp-bg: #f5f8fc; --fp-ink: #17243b; --fp-soft: #3a4d6c; --fp-blue: #233992; --fp-blue-bg: #e6ecfa; --fp-teal: #07695e; --fp-teal-bg: #e1efec; --fp-stroke: #5f77a4; }
-[data-md-color-scheme="slate"] .fluidra-pool { --fp-bg: #131e31; --fp-ink: #ecf2ff; --fp-soft: #c3d1e8; --fp-blue: #b6c8ff; --fp-blue-bg: #233555; --fp-teal: #8fe6d5; --fp-teal-bg: #183937; --fp-stroke: #9eb2d8; }
-.fluidra-pool h3 { margin: 0 0 6px; font-size: clamp(20px,3vw,27px); line-height: 1.15; }
-.fluidra-pool p { margin: 0; }
-.fluidra-pool .lead-in,.fluidra-pool .figure-note { color: var(--fp-soft); font-size: 15px; }
-.fluidra-pool .pool-root { display: inline-block; margin: 16px 0 0; padding: 8px 11px; border: 1px solid var(--fp-stroke); color: var(--fp-blue); font-size: 16px; }
-.fluidra-pool .pool-fork { position: relative; padding: 10px 0 0 26px; }
-.fluidra-pool .pool-fork::before { position: absolute; content: ''; top: 0; left: 11px; bottom: 0; border-left: 2px solid var(--fp-stroke); }
-.fluidra-pool .pool-output { position: relative; margin-bottom: 10px; padding: 9px 10px 10px; background: var(--fp-blue-bg); font-size: 15px; }
-.fluidra-pool .pool-output::before { position: absolute; content: ''; top: 0; left: -15px; width: 15px; border-top: 2px solid var(--fp-stroke); }
-.fluidra-pool .pool-output:last-child { background: var(--fp-teal-bg); }
-.fluidra-pool .pool-output:last-child::after { position: absolute; content: ''; top: 2px; left: -15px; bottom: -1px; border-left: 2px solid var(--fp-bg); }
-.fluidra-pool .pool-output b { display: block; color: var(--fp-blue); font-weight: 780; }
-.fluidra-pool .pool-output:last-child b { color: var(--fp-teal); }
-.fluidra-pool .pool-source { margin-top: 8px; font-size: 14px; }
-.fluidra-pool .pool-source a { color: var(--fp-blue); text-decoration: underline; text-underline-offset: 2px; }
+[data-demo="fluidra-pool"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="fluidra-pool"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="fluidra-pool"] * { box-sizing:border-box; }
+[data-demo="fluidra-pool"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="fluidra-pool"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="fluidra-pool"] p { margin:10px 0; }
+[data-demo="fluidra-pool"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="fluidra-pool"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="fluidra-pool"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="fluidra-pool"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="fluidra-pool"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="fluidra-pool"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="fluidra-pool"] details[data-proof] > summary::before, [data-demo="fluidra-pool"] details[data-proof] > summary::after { display:none; }
+[data-demo="fluidra-pool"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-  <h3>Two uses of pool observations</h3>
-  <p class="lead-in">Documented at the main pool at Mildenhall Hub, operated by Abbeycroft.</p>
-  <b class="pool-root">Pool cameras</b>
-  <div class="pool-fork"><div class="pool-output"><b>Alert to lifeguard</b><p>The lifeguard can check what is happening and decide how to respond.</p></div><div class="pool-output"><b>Occupancy by area and at peak times</b><p>The operator uses this information to plan lane-swimming sessions.</p></div></div>
-  <figcaption>
-    <p class="figure-note">The case describes a system in service and gives no comparable series of alerts, response times or incidents.</p>
-    <p class="pool-source"><a href="https://www.westsuffolk.gov.uk/news/pr20241203ws02.cfm">RLSS UK / West Suffolk · Mildenhall</a></p>
-  </figcaption>
+<div class="kicker">Mildenhall Hub · Lynxight</div>
+<h3>One pool, two decisions</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 104" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="12" width="172" height="80" rx="3"/><path d="M5 38H175M5 65H175" stroke-dasharray="4 5"/><path stroke-width="5" d="M37 24H60M129 51H150M70 78H92"/><circle cx="68" cy="24" r="3"/><circle cx="158" cy="51" r="3"/><circle cx="100" cy="78" r="3"/><g stroke="var(--alt)"><path d="M190 51H222L215 43M222 51L215 59M253 23V5H289V23M253 80V98H289V80"/><rect x="242" y="23" width="58" height="57" rx="8"/><path d="M271 37V55M271 64V66" stroke-width="4"/></g></svg><div class="pair"><div><b>Now</b>The lifeguard checks the alert.</div><div><b>Later</b>The operator plans lanes around demand.</div></div>
+<p class="note">Cameras at the main pool help alert staff and show which areas get busy at peak times.</p>
+<details data-proof>
+<summary>What the case documents</summary>
+<p>Abbeycroft’s Mildenhall case describes use in service. Comparable figures for alerts, response times and incidents are missing.</p>
+<p><a href="https://www.westsuffolk.gov.uk/news/pr20241203ws02.cfm">RLSS UK / West Suffolk · Mildenhall</a></p>
+</details>
 </figure>

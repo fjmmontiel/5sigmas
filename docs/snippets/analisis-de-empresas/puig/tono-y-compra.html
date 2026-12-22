@@ -1,36 +1,25 @@
 <div class="puig-choice" data-demo="puig-choice" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.puig-choice {
-  --ink: #17233a;
-  --canvas: #f7f9fc;
-  --blue: #324ab2;
-  --accent: #05766b;
-  --muted: #64748b;
-  --fill: #e7eef9;
-  background: var(--canvas);
-  color: var(--ink);
-  border-top: 4px solid var(--blue);
-  padding: clamp(16px, 3vw, 36px);
-}
-[data-md-color-scheme="slate"] .puig-choice {
-  --ink: #e8eef8;
-  --canvas: #0c1525;
-  --blue: #89b1ff;
-  --accent: #68ded0;
-  --muted: #abb9cb;
-  --fill: #17253f;
-}
-.puig-choice h3 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 780; }
-.puig-choice p { margin: 6px 0; font-size: 15px; line-height: 1.4; }
-.puig-choice .steps { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin: 18px 0 12px; }
-.puig-choice .steps > div { background: var(--fill); padding: 8px 10px; border-top: 2px solid var(--blue); }
-.puig-choice .tag { border: 2px dashed var(--muted); padding: 10px 12px; }
-.puig-choice .tag strong { color: var(--accent); display: block; font-size: clamp(27px, 5vw, 44px); line-height: 1.1; }
-.puig-choice .source { margin-top: 15px; font-size: 14px; }
+[data-demo="puig-choice"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="puig-choice"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="puig-choice"] * { box-sizing:border-box; }
+[data-demo="puig-choice"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="puig-choice"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="puig-choice"] p { margin:10px 0; }
+[data-demo="puig-choice"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="puig-choice"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="puig-choice"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="puig-choice"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="puig-choice"] details[data-proof] > summary::before, [data-demo="puig-choice"] details[data-proof] > summary::after { display:none; }
+[data-demo="puig-choice"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Qué mide el 98 % del selector de tonos</h3>
-<p>Charlotte Tilbury lo publica para clientes que compran.</p>
-<div class="steps"><div><strong>Elegir un tono</strong><p>El selector usa preguntas y una foto para sugerir una referencia.</p></div><div><strong>Decidir qué comprar</strong><p>Una persona puede comprar, elegir otro producto o salir.</p></div></div>
-<div class="tag"><strong>98 %</strong><p>La nota remite a 66.896 emparejamientos de maquillaje de rostro de mayo y junio de 2025 y a compras sin devolución. El porcentaje carece de una verificación independiente del tono en esa publicación.</p></div>
-<p class="source"><a href="https://www.charlottetilbury.com/us/content/beauty-tools/concealer-shade-finder">Charlotte Tilbury · selector de corrector, nota de la cifra</a></p>
+<div class="kicker">Puig · Charlotte Tilbury</div>
+<h3>¿Quién entra en el 98 %?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 91" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="10" r="5" fill="currentColor"/><circle cx="24" cy="10" r="5" fill="currentColor"/><circle cx="40" cy="10" r="5" fill="currentColor"/><circle cx="56" cy="10" r="5" fill="currentColor"/><circle cx="72" cy="10" r="5" fill="currentColor"/><circle cx="88" cy="10" r="5" fill="currentColor"/><circle cx="104" cy="10" r="5" fill="currentColor"/><circle cx="120" cy="10" r="5" fill="currentColor"/><circle cx="136" cy="10" r="5" fill="currentColor"/><circle cx="152" cy="10" r="5" fill="currentColor"/><circle cx="168" cy="10" r="5" fill="currentColor"/><circle cx="184" cy="10" r="5" fill="currentColor"/><circle cx="200" cy="10" r="5" fill="currentColor"/><circle cx="216" cy="10" r="5" fill="currentColor"/><circle cx="232" cy="10" r="5" fill="currentColor"/><circle cx="248" cy="10" r="5" fill="currentColor"/><circle cx="264" cy="10" r="5" fill="currentColor"/><circle cx="280" cy="10" r="5" fill="currentColor"/><circle cx="296" cy="10" r="5" fill="currentColor"/><circle cx="312" cy="10" r="5" fill="currentColor"/><circle cx="8" cy="27" r="5" fill="currentColor"/><circle cx="24" cy="27" r="5" fill="currentColor"/><circle cx="40" cy="27" r="5" fill="currentColor"/><circle cx="56" cy="27" r="5" fill="currentColor"/><circle cx="72" cy="27" r="5" fill="currentColor"/><circle cx="88" cy="27" r="5" fill="currentColor"/><circle cx="104" cy="27" r="5" fill="currentColor"/><circle cx="120" cy="27" r="5" fill="currentColor"/><circle cx="136" cy="27" r="5" fill="currentColor"/><circle cx="152" cy="27" r="5" fill="currentColor"/><circle cx="168" cy="27" r="5" fill="currentColor"/><circle cx="184" cy="27" r="5" fill="currentColor"/><circle cx="200" cy="27" r="5" fill="currentColor"/><circle cx="216" cy="27" r="5" fill="currentColor"/><circle cx="232" cy="27" r="5" fill="currentColor"/><circle cx="248" cy="27" r="5" fill="currentColor"/><circle cx="264" cy="27" r="5" fill="currentColor"/><circle cx="280" cy="27" r="5" fill="currentColor"/><circle cx="296" cy="27" r="5" fill="currentColor"/><circle cx="312" cy="27" r="5" fill="currentColor"/><circle cx="8" cy="44" r="5" fill="currentColor"/><circle cx="24" cy="44" r="5" fill="currentColor"/><circle cx="40" cy="44" r="5" fill="currentColor"/><circle cx="56" cy="44" r="5" fill="currentColor"/><circle cx="72" cy="44" r="5" fill="currentColor"/><circle cx="88" cy="44" r="5" fill="currentColor"/><circle cx="104" cy="44" r="5" fill="currentColor"/><circle cx="120" cy="44" r="5" fill="currentColor"/><circle cx="136" cy="44" r="5" fill="currentColor"/><circle cx="152" cy="44" r="5" fill="currentColor"/><circle cx="168" cy="44" r="5" fill="currentColor"/><circle cx="184" cy="44" r="5" fill="currentColor"/><circle cx="200" cy="44" r="5" fill="currentColor"/><circle cx="216" cy="44" r="5" fill="currentColor"/><circle cx="232" cy="44" r="5" fill="currentColor"/><circle cx="248" cy="44" r="5" fill="currentColor"/><circle cx="264" cy="44" r="5" fill="currentColor"/><circle cx="280" cy="44" r="5" fill="currentColor"/><circle cx="296" cy="44" r="5" fill="currentColor"/><circle cx="312" cy="44" r="5" fill="currentColor"/><circle cx="8" cy="61" r="5" fill="currentColor"/><circle cx="24" cy="61" r="5" fill="currentColor"/><circle cx="40" cy="61" r="5" fill="currentColor"/><circle cx="56" cy="61" r="5" fill="currentColor"/><circle cx="72" cy="61" r="5" fill="currentColor"/><circle cx="88" cy="61" r="5" fill="currentColor"/><circle cx="104" cy="61" r="5" fill="currentColor"/><circle cx="120" cy="61" r="5" fill="currentColor"/><circle cx="136" cy="61" r="5" fill="currentColor"/><circle cx="152" cy="61" r="5" fill="currentColor"/><circle cx="168" cy="61" r="5" fill="currentColor"/><circle cx="184" cy="61" r="5" fill="currentColor"/><circle cx="200" cy="61" r="5" fill="currentColor"/><circle cx="216" cy="61" r="5" fill="currentColor"/><circle cx="232" cy="61" r="5" fill="currentColor"/><circle cx="248" cy="61" r="5" fill="currentColor"/><circle cx="264" cy="61" r="5" fill="currentColor"/><circle cx="280" cy="61" r="5" fill="currentColor"/><circle cx="296" cy="61" r="5" fill="currentColor"/><circle cx="312" cy="61" r="5" fill="currentColor"/><circle cx="8" cy="78" r="5" fill="currentColor"/><circle cx="24" cy="78" r="5" fill="currentColor"/><circle cx="40" cy="78" r="5" fill="currentColor"/><circle cx="56" cy="78" r="5" fill="currentColor"/><circle cx="72" cy="78" r="5" fill="currentColor"/><circle cx="88" cy="78" r="5" fill="currentColor"/><circle cx="104" cy="78" r="5" fill="currentColor"/><circle cx="120" cy="78" r="5" fill="currentColor"/><circle cx="136" cy="78" r="5" fill="currentColor"/><circle cx="152" cy="78" r="5" fill="currentColor"/><circle cx="168" cy="78" r="5" fill="currentColor"/><circle cx="184" cy="78" r="5" fill="currentColor"/><circle cx="200" cy="78" r="5" fill="currentColor"/><circle cx="216" cy="78" r="5" fill="currentColor"/><circle cx="232" cy="78" r="5" fill="currentColor"/><circle cx="248" cy="78" r="5" fill="currentColor"/><circle cx="264" cy="78" r="5" fill="currentColor"/><circle cx="280" cy="78" r="5" fill="currentColor"/><circle cx="296" cy="78" r="5" stroke="var(--alt)"/><circle cx="312" cy="78" r="5" stroke="var(--alt)"/></svg>
+<p class="note">La marca cuenta las compras sin devolución. Quien se hace una foto, recibe un tono y se va sin comprar queda fuera del cálculo.</p>
+<details data-proof>
+<summary>Qué midió la marca</summary>
+<p>El selector combina preguntas y una foto. La nota de Charlotte Tilbury cita 66.896 emparejamientos de maquillaje de rostro en mayo y junio de 2025. Los puntos representan el porcentaje publicado. Conservar el producto no demuestra que el tono fuera el correcto.</p>
+<p><a href="https://www.charlottetilbury.com/us/content/beauty-tools/concealer-shade-finder">Charlotte Tilbury · selector de corrector, nota de la cifra</a></p>
+</details>
 </div>

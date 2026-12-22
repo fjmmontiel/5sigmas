@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Enagás: what does an alert add to an established maintenance programme?"
 video_date: 2026-12-21
+video_takeaways:
+  - "Each pump has its own operating pattern."
+  - "A deviation needs technical interpretation."
+  - "To measure the value of a warning, check which decision changed."
 ---
 
 # Enagás: what does an alert add to an established maintenance programme?

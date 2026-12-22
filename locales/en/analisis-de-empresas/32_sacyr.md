@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Sacyr: from sewer footage to an intervention decision"
 video_date: 2026-12-21
+video_takeaways:
+  - "One crack may appear in several frames."
+  - "The map locates each finding."
+  - "The length inspected in Vitoria does not establish VIDIA coverage."
 ---
 
 # Sacyr: from sewer footage to an intervention decision

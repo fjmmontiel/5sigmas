@@ -1,43 +1,25 @@
 <div class="merlin-rent" data-demo="merlin-rent" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.merlin-rent {
-  --ink: #17233a;
-  --canvas: #f7f9fc;
-  --blue: #324ab2;
-  --accent: #05766b;
-  --muted: #64748b;
-  --fill: #e7eef9;
-  background: var(--canvas);
-  color: var(--ink);
-  border-top: 4px solid var(--blue);
-  padding: clamp(16px, 3vw, 36px);
-}
-[data-md-color-scheme="slate"] .merlin-rent {
-  --ink: #e8eef8;
-  --canvas: #0c1525;
-  --blue: #89b1ff;
-  --accent: #68ded0;
-  --muted: #abb9cb;
-  --fill: #17253f;
-}
-.merlin-rent h3 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 34px); line-height: 1.15; font-weight: 780; }
-.merlin-rent p { margin: 6px 0; font-size: 15px; line-height: 1.4; }
-.merlin-rent .rows { display: grid; gap: 12px; margin: 18px 0 10px; }
-.merlin-rent .rows p { display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin:0 0 5px; font-variant-numeric:tabular-nums; }
-.merlin-rent .bar { background:var(--fill); height:18px; border-inline-start:1px solid var(--ink); }
-.merlin-rent .bar::before { content:''; display:block; width:var(--share); height:100%; background:var(--blue); }
-.merlin-rent .rows > div:nth-child(2) .bar::before { background:var(--accent); }
-.merlin-rent .axis { display:flex; justify-content:space-between; font-size:13px; }
-.merlin-rent .estimate { border:2px dashed var(--muted); padding:9px 12px; margin-top:15px; }
-.merlin-rent .source { margin-top:15px; font-size:14px; }
+[data-demo="merlin-rent"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="merlin-rent"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="merlin-rent"] * { box-sizing:border-box; }
+[data-demo="merlin-rent"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="merlin-rent"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="merlin-rent"] p { margin:10px 0; }
+[data-demo="merlin-rent"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="merlin-rent"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="merlin-rent"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="merlin-rent"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="merlin-rent"] details[data-proof] > summary::before, [data-demo="merlin-rent"] details[data-proof] > summary::after { display:none; }
+[data-demo="merlin-rent"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Cuánto ingresan los centros de datos por alquiler</h3>
-<p>Rentas brutas de toda la división en los nueve meses hasta septiembre.</p>
-<div class="rows">
-  <div><p><strong>9M 2025</strong><span>19,094 M€</span></p><div class="bar" style="--share:38.188%" aria-hidden="true"></div></div>
-  <div><p><strong>9M 2026</strong><span>46,461 M€</span></p><div class="bar" style="--share:92.922%" aria-hidden="true"></div></div>
-</div>
-<div class="axis" aria-hidden="true"><span>0</span><span>Millones de euros</span><span>50</span></div>
-<p class="estimate"><strong>97 M€ es una previsión distinta.</strong> MERLIN la calcula para toda la fase I en el ejercicio 2027, una vez estabilizada.</p>
-<p class="source"><a href="https://ir.merlinproperties.com/wp-content/uploads/2026/11/Executive-Summary-9M26.pdf#page=11">MERLIN · cuenta de resultados 9M26</a> · <a href="https://ir.merlinproperties.com/wp-content/uploads/2026/11/Executive-Summary-9M26.pdf#page=6">MERLIN · previsión de fase I</a></p>
+<div class="kicker">MERLIN · Centros de datos</div>
+<h3>¿Cuánta renta generaron hasta septiembre?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 133" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g stroke="none" fill="currentColor" font-size="18" font-weight="700"><text x="7" y="24">9M 2025</text><text x="313" y="24" text-anchor="end">19,094 M€</text><rect x="7" y="35" height="19" width="116.86"/><g fill="var(--alt)"><text x="7" y="94">9M 2026</text><text x="313" y="94" text-anchor="end">46,461 M€</text><rect x="7" y="105" height="19" width="284.34"/></g></g></svg>
+<p class="note">Las rentas brutas de la división pasaron de 19,094 a 46,461 millones de euros en los primeros nueve meses de cada año.</p>
+<details data-proof>
+<summary>Dónde encaja la previsión de 97 M€</summary>
+<p>Las dos barras parten de cero y comparten una escala de 50 millones de euros. Los 97 millones corresponden a otra base. MERLIN los prevé para todo 2027 una vez estabilizada la fase I.</p>
+<p><a href="https://ir.merlinproperties.com/wp-content/uploads/2026/11/Executive-Summary-9M26.pdf#page=11">MERLIN · cuenta de resultados 9M26</a> · <a href="https://ir.merlinproperties.com/wp-content/uploads/2026/11/Executive-Summary-9M26.pdf#page=6">MERLIN · previsión de fase I</a></p>
+</details>
 </div>

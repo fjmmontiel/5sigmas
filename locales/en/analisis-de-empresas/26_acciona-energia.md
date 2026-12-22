@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "ACCIONA Energía · How much wind power can an existing line take?"
 video_date: 2026-12-21
+video_takeaways:
+  - "A line’s limit depends on conductor temperature."
+  - "Regulation was disabled during the March trial."
+  - "The 239 GWh estimate comes without a published time frame."
 ---
 
 # ACCIONA Energía · How much wind power can an existing line take?

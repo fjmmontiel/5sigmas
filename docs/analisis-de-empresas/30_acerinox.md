@@ -25,6 +25,10 @@ video_chapters:
 - name: "La factura de la calidad"
   start: 54
   end: 72
+video_takeaways:
+  - "ISR informa de unas 6.000 planchas inspeccionadas."
+  - "Una marca en una imagen necesita revisión."
+  - "La predicción de dureza y la detección de defectos requieren pruebas diferentes."
 ---
 
 # Acerinox · Inspección de superficie y calidad predictiva

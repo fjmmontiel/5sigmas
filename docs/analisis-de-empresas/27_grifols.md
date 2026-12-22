@@ -25,6 +25,10 @@ video_chapters:
 - name: "¿Qué cambiaría la conclusión?"
   start: 54
   end: 72
+video_takeaways:
+  - "El ahorro declarado en Parets se refiere a climatización."
+  - "Las dos cifras publicadas no tienen periodos comparables."
+  - "Clayton necesita su propia medición."
 ---
 
 # Grifols. Qué ahorra la IA cuando controla la climatización de una planta

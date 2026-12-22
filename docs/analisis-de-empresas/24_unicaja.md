@@ -25,6 +25,10 @@ video_chapters:
 - name: "El coste de volver a llamar"
   start: 54
   end: 72
+video_takeaways:
+  - "Una remesa puede seguir pendiente después de la primera firma."
+  - "Una gestión puede requerir varias sesiones."
+  - "El coste incluye las consultas posteriores y la atención personal."
 ---
 
 # Unicaja. De la consulta en NICA a la gestión resuelta

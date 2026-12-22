@@ -1,44 +1,27 @@
 <div class="acciona-documentos" data-demo="acciona-documentos" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.acciona-documentos) {
- :scope { --paper:#f3fafc; --ink:#17263d; --navy:#00536a; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:acciona-documentos-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .acciona-documentos { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes acciona-documentos-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.acciona-documentos) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.acciona-documentos) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="acciona-documentos"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="acciona-documentos"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="acciona-documentos"] * { box-sizing:border-box; }
+[data-demo="acciona-documentos"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="acciona-documentos"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="acciona-documentos"] p { margin:10px 0; }
+[data-demo="acciona-documentos"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="acciona-documentos"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="acciona-documentos"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="acciona-documentos"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="acciona-documentos"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="acciona-documentos"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="acciona-documentos"] details[data-proof] > summary::before, [data-demo="acciona-documentos"] details[data-proof] > summary::after { display:none; }
+[data-demo="acciona-documentos"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Dos informes sobre Site C</h3>
-<p>ACCIONA · Clasificación documental, 2024.</p>
-<div class="ledger"><div>Impactos<strong>85 %</strong>Más de 80.000 documentos en seis horas.</div><div>Sostenibilidad<strong>Más del 85 %</strong>Piloto de clasificación y extracción de metadatos.</div></div><p>Sin la definición de acierto y la muestra revisada, el número real de errores sigue abierto.</p>
+<div class="kicker">Site C · 2024</div>
+<h3>Un piloto, dos cifras publicadas</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 69" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="14" stroke-linecap="butt"><path d="M10 40H134M186 40H310" stroke="var(--axis)"/><path d="M10 40H115.4M186 40H291.4"/><path d="M294 40H309" stroke="var(--alt)" stroke-width="3"/><path d="M303 35L309 40L303 45" stroke="var(--alt)" stroke-width="3"/></g></svg><div class="pair"><div><b>85 %</b>Impactos</div><div><b>Más del 85 %</b>Sostenibilidad</div></div>
+<p class="note">ACCIONA clasificó más de 80.000 documentos en seis horas. ¿Cuántos quedaron mal archivados?</p>
+<details data-proof>
+<summary>Qué falta para contar errores</summary>
+<p>El informe de sostenibilidad describe la clasificación y la extracción de metadatos. La flecha marca un límite abierto. Para contar errores hace falta conocer la definición de acierto y la muestra revisada.</p>
+
+</details>
 </div>

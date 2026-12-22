@@ -1,22 +1,25 @@
 <div class="puig-muestra" data-demo="puig-muestra" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.puig-muestra) {
- :scope { --paper:#fff8f4; --ink:#17263d; --navy:#773155; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
-
-}
-[data-md-color-scheme="slate"] .puig-muestra { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-
- @scope (.puig-muestra) {
- .stage { display:grid; grid-template-columns:2.4em 1fr; gap:.75em; padding:.7em 0; border-top:1px solid var(--muted); align-items:center; }
- .stage b { color:var(--navy); font-size:1.04rem; }
- .stage span { display:grid; place-items:center; border-radius:50%; border:2px solid var(--teal); color:var(--ink); width:2.3em; height:2.3em; font-weight:700; }
- .stage p { margin:0; }
- }
+[data-demo="puig-muestra"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="puig-muestra"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="puig-muestra"] * { box-sizing:border-box; }
+[data-demo="puig-muestra"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="puig-muestra"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="puig-muestra"] p { margin:10px 0; }
+[data-demo="puig-muestra"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="puig-muestra"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="puig-muestra"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="puig-muestra"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="puig-muestra"] details[data-proof] > summary::before, [data-demo="puig-muestra"] details[data-proof] > summary::after { display:none; }
+[data-demo="puig-muestra"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>From tester to bottle</h3>
-<p>Four questions for a proposed fragrance recommendation study.</p>
-<div class="stage"><span>01</span><div><b>Affinity</b><p>A shopper picks a fragrance family. Does it fit the brief?</p></div></div><div class="stage"><span>02</span><div><b>Intent</b><p>They take a sample. Would they wear it again tomorrow?</p></div></div><div class="stage"><span>03</span><div><b>Purchase</b><p>They pay for a bottle. Is it the scent they tested?</p></div></div><div class="stage"><span>04</span><div><b>Return</b><p>Once the return window closes, did they keep or exchange it?</p></div></div>
+<div class="kicker">Fragrance · Proposed test</div>
+<h3>What happened to the sample?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 96" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g><rect x="16" y="33" width="25" height="51" rx="4"/><path d="M20 33V17H37V33M21 25H36M63 51H104L96 43M104 51L96 59"/><rect x="132" y="31" width="54" height="54" rx="6"/><path d="M147 31V15H171V31M142 49H176V68H142Z"/></g><g stroke="var(--alt)"><path d="M207 51H248L240 43M248 51L240 59"/><text x="284" y="71" font-size="54" fill="var(--alt)" stroke="none" text-anchor="middle" font-weight="700">?</text></g></svg>
+<p class="note">Someone takes home a perfume sample. Did they come back to buy that fragrance and keep it past the return window?</p>
+<details data-proof>
+<summary>Four questions for the shop</summary>
+<p>Was it the scent family they wanted? Did they try the sample again the next day? Did they buy the same fragrance? Did they keep it or exchange it?</p>
+
+</details>
 </div>

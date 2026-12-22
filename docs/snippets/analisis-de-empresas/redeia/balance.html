@@ -1,32 +1,27 @@
 <div class="redeia-balance" data-demo="redeia-balance" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.redeia-balance) {
- :scope { --paper:#f7f5ff; --ink:#17263d; --navy:#3c42a3; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
-
-}
-[data-md-color-scheme="slate"] .redeia-balance { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-
- @scope (.redeia-balance) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.redeia-balance) {
- .axis { position:relative; border-bottom:2px solid currentColor; margin:1em 0; display:grid; grid-template-columns:1fr 1fr; }
- .axis div { padding:1em .3em; font-weight:750; }
- .axis div:first-child { border-right:2px solid currentColor; text-align:right; }
- .axis i { display:block; height:1em; background:var(--navy); margin-block:.3em; }
- .axis div:first-child i { background:var(--teal); }
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="redeia-balance"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="redeia-balance"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="redeia-balance"] * { box-sizing:border-box; }
+[data-demo="redeia-balance"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="redeia-balance"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="redeia-balance"] p { margin:10px 0; }
+[data-demo="redeia-balance"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="redeia-balance"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="redeia-balance"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="redeia-balance"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="redeia-balance"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="redeia-balance"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="redeia-balance"] details[data-proof] > summary::before, [data-demo="redeia-balance"] details[data-proof] > summary::after { display:none; }
+[data-demo="redeia-balance"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Dos errores que se cancelan</h3>
-<p>Ejemplo de energía entregada por encima o por debajo de lo previsto.</p>
-<div class="axis"><div>Parque A<i></i>−20 MWh</div><div>Parque B<i></i>+20 MWh</div></div><div class="ledger"><div>Error del conjunto<strong>0 MWh</strong></div><div>Suma de errores absolutos<strong>40 MWh</strong></div></div><p>El total encaja. La distribución geográfica del error importa cuando la red tiene límites de transporte.</p>
+<div class="kicker">Ejemplo · Desvío de energía</div>
+<h3>Un error de cero oculta 40 MWh</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 89" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M160 4V82" stroke="var(--axis)"/><path d="M151 44H26L40 30M26 44L40 58" stroke-width="5"/><path stroke="var(--alt)" d="M169 44H294L280 30M294 44L280 58" stroke-width="5"/></svg><div class="pair"><div><b>−20 MWh</b>Parque A</div><div><b>+20 MWh</b>Parque B</div></div>
+<p class="note">Los errores se compensan en el total. La red puede tener límites para transportar el excedente hasta donde falta energía.</p>
+<details data-proof>
+<summary>Dos formas de sumar</summary>
+<p>El error conjunto es −20 + 20 = 0 MWh. La suma de los errores absolutos conserva el tamaño de ambos desvíos, 20 + 20 = 40 MWh.</p>
+
+</details>
 </div>

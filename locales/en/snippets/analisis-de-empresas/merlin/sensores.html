@@ -1,25 +1,27 @@
 <div class="merlin-sensores" data-demo="merlin-sensores" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.merlin-sensores) {
- :scope { --paper:#fff8ef; --ink:#17263d; --navy:#9c4014; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
-
-}
-[data-md-color-scheme="slate"] .merlin-sensores { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-
- @scope (.merlin-sensores) {
- }
-
- @scope (.merlin-sensores) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="merlin-sensores"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="merlin-sensores"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="merlin-sensores"] * { box-sizing:border-box; }
+[data-demo="merlin-sensores"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="merlin-sensores"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="merlin-sensores"] p { margin:10px 0; }
+[data-demo="merlin-sensores"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="merlin-sensores"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="merlin-sensores"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="merlin-sensores"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="merlin-sensores"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="merlin-sensores"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="merlin-sensores"] details[data-proof] > summary::before, [data-demo="merlin-sensores"] details[data-proof] > summary::after { display:none; }
+[data-demo="merlin-sensores"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Two meters, two questions</h3>
-<p>Example with on-site solar generation.</p>
-<div class="ledger"><div>Climate control<strong>940,000 kWh</strong>Equipment demand regardless of the electricity source.</div><div>On-site use<strong>50,000 kWh</strong>Out of 80,000 kWh generated on the roof. Grid purchases fall even if demand stays flat.</div></div>
+<div class="kicker">Example · Solar power</div>
+<h3>Buying less power while using just as much</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 99" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g stroke="var(--alt)"><circle cx="40" cy="27" r="13"/><path d="M40 3V9M16 27H22M58 27H64M24 10L28 14M52 14L56 10M13 57H67L79 88H1ZM41 57V88M7 73H72M71 32H200V50H239L229 40M239 50L229 60"/></g><rect x="254" y="15" width="61" height="69" rx="5"/><path d="M267 31H302M267 46H302M267 61H285"/></svg><div class="pair"><div><b>940,000</b>kWh for cooling</div><div><b>50,000</b>kWh used on site</div></div>
+<p class="note">The roof generates 80,000 kWh. Using 50,000 of those on site cuts grid purchases.</p>
+<details data-proof>
+<summary>What the meters measure</summary>
+<p>The cooling system needs the same amount of power regardless of its source. To attribute savings to changes in the controls, compare equipment consumption under equivalent conditions.</p>
+
+</details>
 </div>

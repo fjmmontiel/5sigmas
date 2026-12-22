@@ -25,6 +25,10 @@ video_chapters:
 - name: "El valor de actuar antes"
   start: 54
   end: 72
+video_takeaways:
+  - "El aviso usa datos de la bahía antes de que el cambio llegue a la planta."
+  - "El piloto comunicó al menos dos horas de adelanto frente a los instrumentos."
+  - "El valor depende de lo que el operador pueda cambiar en ese tiempo."
 ---
 
 # ACCIONA · ¿Qué puede hacer una desaladora con dos horas de aviso?

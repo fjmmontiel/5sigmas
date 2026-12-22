@@ -1,36 +1,27 @@
 <figure class="acciona-alert" data-demo="acciona-aviso" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.acciona-alert, .acciona-alert * { box-sizing: border-box; }
-.acciona-alert {
-  --ink: #0f172a; --muted: #43566d; --canvas: #f7f9fc; --lane: #edf2fb; --line: #324ab2; --muted-lane: #e9eef5; --divider: #9aa8bb;
-  margin: 0; padding: clamp(16px, 3.2vw, 36px);
-  color: var(--ink); background: var(--canvas); border-top: 4px solid var(--line);
-}
-[data-md-color-scheme="slate"] .acciona-alert {
-  --ink: #e2e8f0; --muted: #bdcbe0; --canvas: #101927; --lane: #222f46; --line: #91b5ff; --muted-lane: #1c2839; --divider: #879ab4;
-}
-.acciona-alert h3 { margin: 0; font-size: clamp(23px, 3.5vw, 34px); line-height: 1.12; color: var(--ink); }
-.acciona-alert p { margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
-.acciona-alert .compare { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 18px 0 0; padding: 0; list-style: none; }
-.acciona-alert .compare li { margin: 0; padding: 12px; border-top: 3px solid var(--line); background: var(--lane); line-height: 1.2; }
-.acciona-alert .compare li:first-child { border-top-color: var(--divider); background: var(--muted-lane); }
-.acciona-alert .sample { padding: 12px; border: 2px solid var(--line); margin-top: 12px; }
-.acciona-alert .sample b { display: block; }
-.acciona-alert figcaption { margin-top: 16px; padding-top: 8px; border-top: 1px solid var(--divider); text-align: left; }
-.acciona-alert a { color: var(--line); text-underline-offset: 3px; }
-@media (max-width: 550px) {
-  .acciona-alert .compare { grid-template-columns: 1fr; gap: 8px; }
-  .acciona-alert .compare li { border-top: 0; border-left: 3px solid var(--line); }
-  .acciona-alert .compare li:first-child { border-left-color: var(--divider); }
-}
+[data-demo="acciona-aviso"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="acciona-aviso"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="acciona-aviso"] * { box-sizing:border-box; }
+[data-demo="acciona-aviso"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="acciona-aviso"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="acciona-aviso"] p { margin:10px 0; }
+[data-demo="acciona-aviso"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="acciona-aviso"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="acciona-aviso"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="acciona-aviso"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="acciona-aviso"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="acciona-aviso"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="acciona-aviso"] details[data-proof] > summary::before, [data-demo="acciona-aviso"] details[data-proof] > summary::after { display:none; }
+[data-demo="acciona-aviso"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-  <h3>What does the model add to the warning?</h3>
-  <p>Proposed comparison for the Tampa Bay pilot</p>
-  <ol class="compare">
-    <li><b>Instruments</b><p>Existing plant monitoring.</p></li>
-    <li><b>Rule</b><p>A simple rule using data from the bay.</p></li>
-    <li><b>Model</b><p>Machine learning using the same data from the bay.</p></li>
-  </ol>
-  <div class="sample"><b>Same verified events</b><p>Lead time for valid alerts · missed events · false alerts per day</p></div>
-  <figcaption><p>ACCIONA reported ≥2 h versus installed plant instruments. The proposed test adds a rule using the same external data as the model.</p><p><a href="https://www.acciona.com/es/actualidad/noticias/acciona-desarrolla-sistema-predictivo-garantizar-calidad-agua-plantas-tratamiento">ACCIONA · Tampa Bay pilot, January 2026</a></p></figcaption>
+<div class="kicker">ACCIONA · Tampa Bay</div>
+<h3>How early was the warning?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 102" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M37 73H283M265 60L283 73L265 86"/><circle cx="37" cy="73" r="8" fill="currentColor"/><circle cx="283" cy="73" r="8" fill="var(--alt)" stroke="var(--alt)"/><text x="160" y="46" font-weight="750" font-size="41" text-anchor="middle" fill="currentColor" stroke="none">≥ 2 h</text></svg><div class="pair"><div><b>Model</b>Bay data</div><div><b>Plant</b>On-site sensors</div></div>
+<p class="note">The pilot reported at least two hours’ lead time over plant sensors. Would a simple rule using the same bay data have warned operators in time?</p>
+<details data-proof>
+<summary>Testing the model’s contribution</summary>
+<p>For the same confirmed events, compare plant sensors, a rule using external data and the model using those same data. Track lead time for valid alerts, missed events and false alarms per day.</p>
+<p><a href="https://www.acciona.com/es/actualidad/noticias/acciona-desarrolla-sistema-predictivo-garantizar-calidad-agua-plantas-tratamiento">ACCIONA · Tampa Bay pilot, January 2026</a></p>
+</details>
 </figure>

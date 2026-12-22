@@ -5,6 +5,10 @@ date: 2026-12-03
 lang: en
 seo_title: "Solaria: what do we know about a battery’s return?"
 video_date: 2026-12-21
+video_takeaways:
+  - "The battery lets the operator shift the sale time."
+  - "The business case does not identify which software version made the decisions."
+  - "Deduct the extra costs of each strategy."
 ---
 
 # Solaria: what do we know about a battery’s return?
