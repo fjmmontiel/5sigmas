@@ -2,8 +2,20 @@
   <div class="rvs-head">
     <div class="rvs-kicker">DÓNDE ENTRA LA SEÑAL DE VERIFICACIÓN</div>
     <div class="rvs-title">Resultado, proceso y ejecución responden preguntas distintas</div>
-    <div class="rvs-sub">Elige el verificador más cercano a la verdad observable de la tarea. No todos ven la misma parte de la trayectoria.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><circle cx="40" cy="92" r="20" class="wash "/><text class="" x="40" y="98" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">1</text><circle cx="129" cy="92" r="20" class="wash "/><text class="" x="129" y="98" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">2</text><circle cx="218" cy="92" r="20" class="wash "/><text class="" x="218" y="98" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">3</text><circle cx="307" cy="92" r="20" class="wash "/><text class="" x="307" y="98" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">4</text><path d="M67 92h32m-9-9 9 9-9 9" class="reveal"/><path d="M156 92h32m-9-9 9 9-9 9" class="reveal"/><path d="M245 92h32m-9-9 9 9-9 9" class="reveal"/><path d="M298 37l7 7 13-16" class="pass"/><path d="M39 124v22h178v-22" class="flag"/><path d="M122 140l12 12m0-12-12 12" class="flag"/><text class="" x="128" y="42" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">PRM</text><text class="pass" x="307" y="151" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">ORM</text></svg>
+    <div class="steps">
+      <span>DETERMINISTA / EXTERNO · pass / fail</span>
+      <span>OUTCOME · ORM · resultado final</span>
+      <span>PROCESS · PRM · pasos intermedios</span>
+      <span>Una respuesta correcta no demuestra que la trayectoria fuese correcta.</span>
+    </div>
+    <div class="lesson">La verificación no demuestra la causalidad interna del modelo.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Qué se verifica en cada paso</summary>
+    <div class="rvs-sub">Elige el verificador más cercano a la verdad observable de la tarea. No todos ven la misma parte de la trayectoria.</div>
 
   <div class="rvs-grid" role="img" aria-label="Comparación entre verificación determinista, verificación del resultado y verificación del proceso según la parte de la trayectoria que observan">
     <section class="rvs-card rvs-card--det">
@@ -44,6 +56,7 @@
   </div>
 
   <div class="rvs-sources">Fuentes primarias: <a href="https://arxiv.org/abs/2110.14168">Cobbe et al. (2021)</a> · <a href="https://arxiv.org/abs/2305.20050">Lightman et al. (2023)</a></div>
+  </details>
 </div>
 
 <style>

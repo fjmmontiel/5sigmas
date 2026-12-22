@@ -2,8 +2,19 @@
   <div class="lke-head">
     <div class="lke-kicker">DÓNDE VIVE LA INFORMACIÓN</div>
     <div class="lke-title">Parámetros, contexto y sistemas externos cambian en momentos distintos</div>
-    <div class="lke-sub">No son tres nombres para “memoria”. Separarlos aclara qué puede estar actualizado, qué evidencia entra en esta petición y qué parte del sistema puede leer o modificar estado fuera del modelo.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><circle cx="49" cy="42" r="20" class="wash "/><text class="" x="49" y="48" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">θ</text><path d="M69 42 C120 42 183 90 234 90" class=" reveal"/><rect x="24" y="100" width="48" height="62" rx="7" class="wash "/><path d="M34 115h28m-28 12h28m-28 12h16" class=""/><path d="M73 132 C124 132 183 90 234 90" class=" reveal"/><rect x="234" y="71" width="84" height="38" rx="7" class="wash pass"/><text class="pass" x="276" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">LLM</text><path d="M276 69V45h42M276 111v24h42" class=""/><rect x="319" y="23" width="32" height="14" rx="7" class="wash "/><rect x="319" y="45" width="32" height="14" rx="7" class="wash "/><rect x="319" y="129" width="32" height="14" rx="7" class="wash "/><rect x="319" y="151" width="32" height="14" rx="7" class="wash "/></svg>
+    <div class="steps">
+      <span>PARÁMETROS θ · Lo aprendido</span>
+      <span>CONTEXTO DE ESTA PETICIÓN · Lo que se ve ahora</span>
+      <span>RECUPERACIÓN / TOOLS · Lo que se consulta</span>
+    </div>
+    <div class="lesson">Cambiar el contexto deja intactos los parámetros.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>CÓMO SE CONECTAN EN UN SISTEMA REAL</summary>
+    <div class="lke-sub">No son tres nombres para “memoria”. Separarlos aclara qué puede estar actualizado, qué evidencia entra en esta petición y qué parte del sistema puede leer o modificar estado fuera del modelo.</div>
 
   <div class="lke-grid">
     <section class="lke-layer lke-layer--params">
@@ -90,6 +101,7 @@
     <a href="https://arxiv.org/abs/2005.11401">Lewis et al., RAG (2020)</a> ·
     <a href="https://arxiv.org/abs/2210.03629">Yao et al., ReAct (2022)</a>
   </div>
+  </details>
 </div>
 
 <style>

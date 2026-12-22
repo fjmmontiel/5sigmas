@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/reasoning-evaluation.html",
-  "source_blob_sha": "968dbe63e82f057923b320461cefbb37cf783d72",
+  "source_blob_sha": "bdb9c90be17e654fee49e0b8a8dc6edbc70a1b76",
   "replacements": {
     ">NO MIDAS SOLO LA RESPUESTA FINAL</div>": ">DO NOT MEASURE ONLY THE FINAL ANSWER</div>",
     ">Seis señales observan partes distintas del mismo sistema</div>": ">Six signals observe different parts of the same system</div>",
@@ -48,7 +48,13 @@
     ">La exactitud final no cubre robustez, coste ni efectos externos.</strong>": ">Final accuracy does not cover robustness, cost or external effects.</strong>",
     ">La explicación visible se evalúa como evidencia observable, no como lectura de la causalidad interna.</strong>": ">The visible explanation is evaluated as observable evidence, not as a readout of internal causality.</strong>",
     ">Compara también contra un baseline simple con el mismo contrato de tarea.</strong>": ">Also compare against a simple baseline under the same task contract.</strong>",
-    ">Fuentes primarias:": ">Primary sources:"
+    ">Fuentes primarias:": ">Primary sources:",
+    ">Corrección y Robustez · ¿Acierta al cambiar el caso?</span>": ">Correctness and Robustness · Does it still work when the case changes?</span>",
+    ">Eficiencia y Calibración · ¿Cuánto cuesta y con qué confianza responde?</span>": ">Efficiency and Calibration · What does it cost and how confident is it?</span>",
+    ">Fidelidad · Usa la explicación como evidencia, no como lectura de la causalidad interna.</span>": ">Faithfulness · Use the explanation as evidence, not as a readout of internal causality.</span>",
+    ">Acción · Comprueba el efecto real.</span>": ">Action · Check the actual effect.</span>",
+    ">La exactitud final no cubre robustez, coste ni efectos externos.</div>": ">Final accuracy does not cover robustness, cost or external effects.</div>",
+    ">Comparar con un baseline simple</summary>": ">Compare with a simple baseline</summary>"
   },
   "forbidden_output_tokens": [
     "NO MIDAS SOLO",

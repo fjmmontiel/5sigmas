@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/agent-system-boundary.html",
-  "source_blob_sha": "e60e160c4ad8b32e7f023ec4933541a9ae9ef503",
+  "source_blob_sha": "e4984949b28a4a967851a8c031adcc9bb13b41af",
   "replacements": {
     ">ARQUITECTURA DEL AGENTE</div>": ">AGENT ARCHITECTURE</div>",
     ">El modelo decide; el runtime convierte esa decisión en un sistema controlable</div>": ">The model decides; the runtime turns that decision into a controllable system</div>",
@@ -38,7 +38,11 @@
     ">estado</span>": ">state</span>",
     ">memoria</span>": ">memory</span>",
     ">política</span>": ">policy</span>",
-    ">verificación</span>": ">verification</span>"
+    ">verificación</span>": ">verification</span>",
+    ">El modelo propone el siguiente paso.</span>": ">The model proposes a next step.</span>",
+    ">Los permisos acotan la acción.</span>": ">Permissions limit the action.</span>",
+    ">El resultado actualiza el estado operativo.</div>": ">The outcome updates the operational state.</div>",
+    ">Ver cómo se coordinan los componentes</summary>": ">See how the components work together</summary>"
   },
   "forbidden_output_tokens": [
     "ARQUITECTURA DEL AGENTE",

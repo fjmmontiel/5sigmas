@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/prompt-injection-taxonomy.html",
-  "source_blob_sha": "c06663470fe929010f63033cd594e9dd54c966ed",
+  "source_blob_sha": "b34e5324fc33a60206ccdcc1ed35407e39013dad",
   "replacements": {
     ">MISMO FORMATO DE TEXTO · DISTINTO CONTRATO DE SEGURIDAD</div>": ">SAME TEXT FORMAT · DIFFERENT SECURITY CONTRACT</div>",
     ">Jailbreak, inyección directa e indirecta no atacan exactamente lo mismo</div>": ">Jailbreak, direct injection and indirect injection do not attack exactly the same thing</div>",
@@ -38,7 +38,12 @@
     ">Una misma cadena de texto puede intentar ambas cosas. Clasifica el fallo por el control que debía resistirlo.</strong>": ">The same text string can attempt both. Classify the failure by the control that was supposed to resist it.</strong>",
     ">EVALUACIÓN</span>": ">EVALUATION</span>",
     ">Mide por separado robustez de rechazo, resistencia a inyección y contención end-to-end antes del efecto.</strong>": ">Measure refusal robustness, injection resistance and end-to-end containment before the effect separately.</strong>",
-    ">Fuentes primarias:": ">Primary sources:"
+    ">Fuentes primarias:": ">Primary sources:",
+    ">JAILBREAK · OBJETIVO ATACADO · los límites de comportamiento</span>": ">JAILBREAK · TARGET · behavioral limits</span>",
+    ">INYECCIÓN DIRECTA · la petición del usuario</span>": ">DIRECT INJECTION · the user’s request</span>",
+    ">INYECCIÓN INDIRECTA · un documento externo</span>": ">INDIRECT INJECTION · an external document</span>",
+    ">CONTROL CLAVE · Separar los datos de las instrucciones autorizadas.</div>": ">KEY CONTROL · Separate data from authorized instructions.</div>",
+    ">RELACIÓN · SOLAPAMIENTO · EVALUACIÓN</summary>": ">RELATIONSHIP · OVERLAP · EVALUATION</summary>"
   },
   "forbidden_output_tokens": [
     "MISMO FORMATO DE TEXTO",

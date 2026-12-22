@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/transformer-rnn-vs-attention.html",
-  "source_blob_sha": "53382bcca5aeeb597eaaec2dc8f535c3e3c98060",
+  "source_blob_sha": "ae628f7ac8a40d75808294a04cdb6a0b36a01e01",
   "replacements": {
     "RECURRENCIA → DEPENDENCIA SECUENCIAL · ATENCIÓN → INTERACCIÓN DIRECTA": "RECURRENCE → SEQUENTIAL DEPENDENCY · ATTENTION → DIRECT INTERACTION",
     "Por qué la atención cambió la ruta entre posiciones": "Why attention changed the path between positions",
@@ -30,7 +30,11 @@
     "IMPORTANTE": "IMPORTANT",
     "Esto describe el cómputo dentro de una capa sobre posiciones ya conocidas. Un decoder autoregresivo sigue generando tokens nuevos secuencialmente: el token t+1 no existe hasta decidir t.": "This describes computation within a layer over positions that are already known. An autoregressive decoder still generates new tokens sequentially: token t+1 does not exist until t has been chosen.",
     "Fuentes primarias:": "Primary sources:",
-    "Vaswani et al. (2017), <em>Attention Is All You Need</em>, Tabla 1": "Vaswani et al. (2017), <em>Attention Is All You Need</em>, Table 1"
+    "Vaswani et al. (2017), <em>Attention Is All You Need</em>, Tabla 1": "Vaswani et al. (2017), <em>Attention Is All You Need</em>, Table 1",
+    ">DEPENDENCIA x₁ → h₄ · O(n) pasos</span>": ">DEPENDENCY x₁ → h₄ · O(n) steps</span>",
+    ">DEPENDENCIA x₁ ↔ y₄ · O(1) pasos</span>": ">DEPENDENCY x₁ ↔ y₄ · O(1) steps</span>",
+    ">IMPORTANTE · CAMINO CORTO describe la distancia entre posiciones.</div>": ">IMPORTANT · SHORT PATH describes distance between positions.</div>",
+    ">Ver cómo cambia el PARALELISMO</summary>": ">Explore how PARALLELISM changes</summary>"
   },
   "forbidden_output_tokens": [
     "RECURRENCIA",

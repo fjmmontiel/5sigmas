@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/llm-knowledge-layers.html",
-  "source_blob_sha": "ac8ad5c93ada24a4892e3c5fdda32a5479af2d8e",
+  "source_blob_sha": "99891d6a25ba6fed878d66460edc218657410840",
   "replacements": {
     ">DÓNDE VIVE LA INFORMACIÓN</div>": ">WHERE THE INFORMATION LIVES</div>",
     ">Parámetros, contexto y sistemas externos cambian en momentos distintos</div>": ">Parameters, context, and external systems change at different times</div>",
@@ -45,7 +45,12 @@
     "<div><span>RAG</span><strong>recupera evidencia; no reentrena los pesos en cada consulta</strong></div>": "<div><span>RAG</span><strong>retrieves evidence; it does not retrain the weights on every query</strong></div>",
     "<div><span>CONTEXTO</span><strong>condiciona esta inferencia; no equivale a memoria persistente</strong></div>": "<div><span>CONTEXT</span><strong>conditions this inference; it is not persistent memory</strong></div>",
     "<div><span>TOOLS</span><strong>conectan el modelo con un runtime; los efectos ocurren fuera del LLM</strong></div>": "<div><span>TOOLS</span><strong>connect the model to a runtime; effects happen outside the LLM</strong></div>",
-    ">Fuentes primarias:": ">Primary sources:"
+    ">Fuentes primarias:": ">Primary sources:",
+    ">PARÁMETROS θ · Lo aprendido</span>": ">PARAMETERS θ · Learned information</span>",
+    ">CONTEXTO DE ESTA PETICIÓN · Lo que se ve ahora</span>": ">REQUEST CONTEXT · What is visible now</span>",
+    ">RECUPERACIÓN / TOOLS · Lo que se consulta</span>": ">RETRIEVAL / TOOLS · What can be queried</span>",
+    ">Cambiar el contexto deja intactos los parámetros.</div>": ">Changing the context leaves the parameters intact.</div>",
+    ">CÓMO SE CONECTAN EN UN SISTEMA REAL</summary>": ">HOW THEY CONNECT IN A REAL SYSTEM</summary>"
   },
   "forbidden_output_tokens": [
     "DÓNDE VIVE LA INFORMACIÓN",

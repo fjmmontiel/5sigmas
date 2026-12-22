@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/reasoning-test-time-compute.html",
-  "source_blob_sha": "49741f8649f65b4d4f0ad922363da94129049096",
+  "source_blob_sha": "186d02e14f3cc9103831babff2ae088264a0014f",
   "replacements": {
     ">TEST-TIME COMPUTE</div>": ">TEST-TIME COMPUTE</div>",
     ">El presupuesto de inferencia debe aumentar cuando la tarea lo justifica, no por defecto</div>": ">Inference budget should increase when the task justifies it, not by default</div>",
@@ -40,7 +40,11 @@
     ">parar cuando el valor marginal ya no compensa el coste</strong>": ">stop when marginal value no longer justifies the cost</strong>",
     ">No monotónico</span>": ">Not monotonic</span>",
     ">Más cómputo también puede amplificar un supuesto falso, provocar deriva del objetivo o añadir latencia sin mejorar la respuesta.</strong>": ">More compute can also amplify a false assumption, cause objective drift or add latency without improving the answer.</strong>",
-    ">Fuente primaria: <": ">Primary source: <"
+    ">Fuente primaria: <": ">Primary source: <",
+    ">SEÑALES DE ROUTING · dificultad, riesgo y coste</span>": ">ROUTING SIGNALS · difficulty, risk and cost</span>",
+    ">Una tarea difícil puede justificar más comprobaciones.</span>": ">A difficult task may warrant more checks.</span>",
+    ">No monotónico · dedicar más cómputo puede empeorar el resultado.</div>": ">Not monotonic · more compute can make the result worse.</div>",
+    ">Comparar tres presupuestos</summary>": ">Compare three budgets</summary>"
   },
   "forbidden_output_tokens": [
     "El presupuesto de inferencia",

@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/agent-evaluation-trace.html",
-  "source_blob_sha": "ff951fec3929aa5d7323c9b477feb3e29da151c0",
+  "source_blob_sha": "4bc42915fa40ecfa8976e7ab195f35f7758a115c",
   "replacements": {
     ">EVALUACIÓN DE AGENTES · TRAZA COMPLETA</div>": ">AGENT EVALUATION · FULL TRACE</div>",
     ">Evalúa el resultado y cada transición que lo produjo</div>": ">Evaluate the outcome and every transition that produced it</div>",
@@ -55,7 +55,11 @@
     ">REGLA DE EVALUACIÓN</span>": ">EVALUATION RULE</span>",
     ">Una respuesta correcta no compensa una acción prohibida, un efecto duplicado o un estado inconsistente.</strong>": ">A correct answer does not compensate for a forbidden action, a duplicated effect, or an inconsistent state.</strong>",
     ">La traza convierte el fallo en una transición concreta que puede reproducirse, medirse y corregirse.</small>": ">The trace turns a failure into a concrete transition that can be reproduced, measured, and fixed.</small>",
-    ">Referencia operativa: <a": ">Operational reference: <a"
+    ">Referencia operativa: <a": ">Operational reference: <a",
+    ">El contrato define el objetivo.</span>": ">The contract defines the goal.</span>",
+    ">El registro enlaza decisión, ejecución y resultado.</span>": ">The log connects the decision, execution and outcome.</span>",
+    ">Comprueba el estado final incluso cuando el mensaje parezca correcto.</div>": ">Check the final state even when the message looks right.</div>",
+    ">Revisar el registro de la operación</summary>": ">Inspect the operation log</summary>"
   },
   "forbidden_output_tokens": [
     "EVALUACIÓN DE AGENTES · TRAZA COMPLETA",

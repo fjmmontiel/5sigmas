@@ -2,8 +2,18 @@
   <div class="ltk-head">
     <div class="ltk-kicker">TOKENIZACIÓN · TEXTO → UNIDADES DISCRETAS</div>
     <div class="ltk-title">El modelo no recibe palabras: recibe una secuencia de IDs definida por un tokenizador concreto</div>
-    <div class="ltk-sub">La segmentación depende del vocabulario y del algoritmo. El mismo texto puede ocupar distinto número de tokens con tokenizadores distintos, aunque los caracteres visibles sean idénticos.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="14" y="27" width="178" height="42" rx="7" class="wash "/><text class="" x="103.0" y="54" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">arquitectura</text><rect x="202" y="27" width="146" height="42" rx="7" class="wash "/><text class="" x="275.0" y="54" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">neuronal</text><rect x="14" y="108" width="74" height="42" rx="7" class="wash pass"/><text class="pass" x="51.0" y="135" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">arqui</text><rect x="94" y="108" width="98" height="42" rx="7" class="wash pass"/><text class="pass" x="143.0" y="135" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">tectura</text><rect x="202" y="108" width="80" height="42" rx="7" class="wash pass"/><text class="pass" x="242.0" y="135" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">neuro</text><rect x="288" y="108" width="60" height="42" rx="7" class="wash pass"/><text class="pass" x="318.0" y="135" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">nal</text></svg>
+    <div class="steps">
+      <span>Una misma frase puede ocupar dos o cuatro tokens.</span>
+      <span>LOS IDs NO SON UNIVERSALES</span>
+    </div>
+    <div class="lesson">Nota sobre el ejemplo · las segmentaciones de este diagrama son pedagógicas.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Comparar los dos vocabularios</summary>
+    <div class="ltk-sub">La segmentación depende del vocabulario y del algoritmo. El mismo texto puede ocupar distinto número de tokens con tokenizadores distintos, aunque los caracteres visibles sean idénticos.</div>
 
   <div class="ltk-pipeline" role="img" aria-label="Flujo conceptual de tokenización: texto, segmentación en subpalabras e identificadores de vocabulario">
     <section class="ltk-stage ltk-stage--text">
@@ -72,6 +82,7 @@
   </div>
 
   <div class="ltk-ref">Fuentes primarias: <a href="https://arxiv.org/abs/1508.07909">Sennrich et al. · BPE subword units (2015)</a> · <a href="https://arxiv.org/abs/1808.06226">Kudo &amp; Richardson · SentencePiece (2018)</a>.</div>
+  </details>
 </div>
 
 <style>

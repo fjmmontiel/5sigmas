@@ -2,8 +2,18 @@
   <div class="ags-head">
     <div class="ags-kicker">ARQUITECTURA DEL AGENTE</div>
     <div class="ags-title">El modelo decide; el runtime convierte esa decisión en un sistema controlable</div>
-    <div class="ags-sub">Un agente fiable separa razonamiento, autoridad, estado y efectos externos. El LLM propone el siguiente paso; el runtime conserva la fuente de verdad y aplica las reglas antes de actuar.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><rect x="12" y="68" width="76" height="38" rx="7" class="wash "/><text class="" x="50" y="93" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">LLM</text><path d="M97 87h35m-9-9 9 9-9 9" class="reveal"/><rect x="149" y="24" width="61" height="126" rx="7" class="wash "/><path d="M170 56l7 7 13-16" class="pass"/><path d="M173 113l12 12m0-12-12 12" class="flag"/><path d="M157 87h45" class=""/><path d="M221 87h42m-9-9 9 9-9 9" class="reveal"/><rect x="287" y="56" width="48" height="62" rx="7" class="wash "/><path d="M297 71h28m-28 12h28m-28 12h16" class=""/><path d="M302 106l7 7 13-16" class="pass"/></svg>
+    <div class="steps">
+      <span>El modelo propone el siguiente paso.</span>
+      <span>Los permisos acotan la acción.</span>
+    </div>
+    <div class="lesson">El resultado actualiza el estado operativo.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Ver cómo se coordinan los componentes</summary>
+    <div class="ags-sub">Un agente fiable separa razonamiento, autoridad, estado y efectos externos. El LLM propone el siguiente paso; el runtime conserva la fuente de verdad y aplica las reglas antes de actuar.</div>
 
   <div class="ags-canvas" role="img" aria-label="Arquitectura de un agente con objetivo y contexto, modelo, política, runtime, memoria, estado, herramientas y verificación">
     <section class="ags-input">
@@ -58,6 +68,7 @@
   <div class="ags-footer">
     <span>objetivo</span><span>contexto</span><span>tools</span><span>estado</span><span>memoria</span><span>política</span><span>verificación</span>
   </div>
+  </details>
 </div>
 
 <style>

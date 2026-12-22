@@ -2,8 +2,19 @@
   <div class="lsc-head">
     <div class="lsc-kicker">ESCALA = BALANCE ENTRE N, D Y C</div>
     <div class="lsc-title">Más parámetros ayudan solo cuando datos y cómputo acompañan</div>
-    <div class="lsc-sub">Las <em>scaling laws</em> describen relaciones empíricas entre pérdida y tres recursos de entrenamiento. Si uno se queda corto, aumentar otro entra en rendimientos decrecientes.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><text class="" x="31" y="46" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">N</text><text class="pass" x="31" y="133" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">D</text><rect x="62" y="21" width="24" height="38" rx="7" class="wash "/><rect x="93" y="21" width="24" height="38" rx="7" class="wash "/><rect x="124" y="21" width="24" height="38" rx="7" class="wash "/><rect x="155" y="21" width="24" height="38" rx="7" class="wash "/><rect x="62" y="107" width="24" height="38" rx="7" class="wash pass"/><path d="M191 85h34m-9-9 9 9-9 9" class="reveal"/><rect x="237" y="21" width="24" height="38" rx="7" class="wash "/><rect x="237" y="107" width="23" height="38" rx="7" class="wash pass"/><rect x="266" y="107" width="23" height="38" rx="7" class="wash pass"/><rect x="295" y="107" width="23" height="38" rx="7" class="wash pass"/><rect x="324" y="107" width="23" height="38" rx="7" class="wash pass"/><text class="" x="119" y="87" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">280B</text><text class="" x="258" y="87" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">70B</text><text class="pass" x="109" y="133" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">1×</text></svg>
+    <div class="steps">
+      <span>PARÁMETROS N · 280B → 70B</span>
+      <span>DATOS D · 4× tokens</span>
+      <span>CÓMPUTO C · MISMO PRESUPUESTO</span>
+    </div>
+    <div class="lesson">EJEMPLO CHINCHILLA · MISMO PRESUPUESTO DE ENTRENAMIENTO</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Ver las RELACIONES DE POTENCIA EMPÍRICAS</summary>
+    <div class="lsc-sub">Las <em>scaling laws</em> describen relaciones empíricas entre pérdida y tres recursos de entrenamiento. Si uno se queda corto, aumentar otro entra en rendimientos decrecientes.</div>
 
   <div class="lsc-system">
     <div class="lsc-levers">
@@ -82,6 +93,7 @@
     <a href="https://arxiv.org/abs/2001.08361">Kaplan et al., Scaling Laws (2020)</a> ·
     <a href="https://arxiv.org/abs/2203.15556">Hoffmann et al., Chinchilla (2022)</a>
   </div>
+  </details>
 </div>
 
 <style>

@@ -2,8 +2,19 @@
   <div class="tqv-head">
     <div class="tqv-kicker">SELF-ATTENTION</div>
     <div class="tqv-title">La ecuación de atención convertida en flujo</div>
-    <div class="tqv-sub">Q decide qué busca cada posición; K calcula compatibilidad; V aporta el contenido que finalmente se mezcla.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><circle cx="30" cy="90" r="20" class="wash "/><text class="" x="30" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">Q</text><path d="M51 90 C102 90 62 30 113 30" class=" reveal"/><circle cx="133" cy="30" r="20" class="wash "/><text class="" x="133" y="36" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">K1</text><path d="M154 30H216" class="pass"/><circle cx="239" cy="30" r="20" class="wash pass"/><text class="pass" x="239" y="36" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">V1</text><path d="M260 30 C311 30 272 90 323 90" class="pass reveal"/><path d="M51 90 C102 90 62 90 113 90" class=" reveal"/><circle cx="133" cy="90" r="20" class="wash "/><text class="" x="133" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">K2</text><path d="M154 90H216" class="pass"/><circle cx="239" cy="90" r="20" class="wash pass"/><text class="pass" x="239" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">V2</text><path d="M260 90 C311 90 272 90 323 90" class="pass reveal"/><path d="M51 90 C102 90 62 150 113 150" class=" reveal"/><circle cx="133" cy="150" r="20" class="wash "/><text class="" x="133" y="156" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">K3</text><path d="M154 150H216" class="pass"/><circle cx="239" cy="150" r="20" class="wash pass"/><text class="pass" x="239" y="156" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">V3</text><path d="M260 150 C311 150 272 90 323 90" class="pass reveal"/><circle cx="335" cy="90" r="13" class="wash pass"/></svg>
+    <div class="steps">
+      <span>Q busca una relación.</span>
+      <span>K permite puntuar cada posición.</span>
+      <span>V aporta el contenido que se combina.</span>
+    </div>
+    <div class="lesson">El peso de cada posición decide cuánto aporta.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Ver la ecuación completa</summary>
+    <div class="tqv-sub">Q decide qué busca cada posición; K calcula compatibilidad; V aporta el contenido que finalmente se mezcla.</div>
 
   <div class="tqv-flow">
     <div class="tqv-step">
@@ -58,6 +69,7 @@
     <strong>= softmax(QK<sup>T</sup> / √d<sub>k</sub>) V</strong>
   </div>
   <div class="tqv-note">Los colores son una guía pedagógica, no pesos de un modelo concreto. La operación real se ejecuta sobre matrices.</div>
+  </details>
 </div>
 
 <style>

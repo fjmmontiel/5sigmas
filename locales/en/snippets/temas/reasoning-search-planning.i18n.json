@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/reasoning-search-planning.html",
-  "source_blob_sha": "d31ee5557637f94f1728e9ed2e8f571b3441433c",
+  "source_blob_sha": "fbbcd57cf4cd5055b3f6f4e1a889dab15db71f0f",
   "replacements": {
     ">BÚSQUEDA Y PLANIFICACIÓN</div>": ">SEARCH AND PLANNING</div>",
     ">Buscar no es generar más texto: es mantener estados, evaluarlos y decidir qué explorar después</div>": ">Search is not just generating more text: it is maintaining states, evaluating them and deciding what to explore next</div>",
@@ -46,7 +46,11 @@
     ">CONDICIÓN NECESARIA</span>": ">NECESSARY CONDITION</span>",
     ">La búsqueda solo aporta señal si el evaluador distingue estados prometedores de estados plausibles pero malos.</strong>": ">Search only adds signal if the evaluator can distinguish promising states from plausible but bad states.</strong>",
     ">Sin una señal útil, aumentar ramas aumenta coste y candidatos; no crea por sí solo una mejor política de selección.</small>": ">Without a useful signal, adding branches increases cost and candidates; it does not create a better selection policy by itself.</small>",
-    ">Fuentes primarias: <": ">Primary sources: <"
+    ">Fuentes primarias: <": ">Primary sources: <",
+    ">Expande los estados posibles.</span>": ">Expand the possible states.</span>",
+    ">Valora qué rama merece otro paso.</span>": ">Assess which branch deserves another step.</span>",
+    ">La búsqueda descarta rutas y conserva alternativas.</div>": ">Search prunes paths while retaining alternatives.</div>",
+    ">Seguir las ramas de búsqueda</summary>": ">Follow the search branches</summary>"
   },
   "forbidden_output_tokens": [
     "BÚSQUEDA Y PLANIFICACIÓN",

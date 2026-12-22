@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/transformer-ffn.html",
-  "source_blob_sha": "19be7e65298bf614b1721d8c9d1b5566f736cd68",
+  "source_blob_sha": "0330478c0f443229f4e9a1cbd98ff3c8aecd5b9d",
   "replacements": {
     ">RED FEED-FORWARD · POR POSICIÓN</div>": ">FEED-FORWARD NETWORK · PER POSITION</div>",
     ">La atención mezcla información entre tokens; la FFN transforma cada posición por separado</div>": ">Attention mixes information across tokens; the FFN transforms each position independently</div>",
@@ -29,7 +29,11 @@
     ">transforma localmente la representación resultante</strong>": ">locally transforms the resulting representation</strong>",
     ">PARÁMETROS</span>": ">PARAMETERS</span>",
     ">se comparten entre posiciones de una capa; cambian entre capas</strong>": ">are shared across positions in one layer; they differ across layers</strong>",
-    ">Fuentes primarias: <a": ">Primary sources: <a"
+    ">Fuentes primarias: <a": ">Primary sources: <a",
+    ">Atención · mezcla entre posiciones</span>": ">Attention · mixes across positions</span>",
+    ">FFN · transformación independiente</span>": ">FFN · independent transformation</span>",
+    ">Cada posición pasa por la misma función.</div>": ">Every position runs through the same function.</div>",
+    ">FORMA GENERAL y dimensiones internas</summary>": ">GENERAL FORM and hidden dimensions</summary>"
   },
   "forbidden_output_tokens": [
     "POR POSICIÓN",

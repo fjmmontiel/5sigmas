@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/reasoning-verifier-signal.html",
-  "source_blob_sha": "23ecf7fc02ceac5b2ea026d3fbf67dc0cf960656",
+  "source_blob_sha": "52bf1db02dfe2750d6109f1a565e1bf517661369",
   "replacements": {
     ">DÓNDE ENTRA LA SEÑAL DE VERIFICACIÓN</div>": ">WHERE THE VERIFICATION SIGNAL ENTERS</div>",
     ">Resultado, proceso y ejecución responden preguntas distintas</div>": ">Outcome, process and execution answer different questions</div>",
@@ -32,7 +32,13 @@
     ">Si existe verdad ejecutable, úsala antes que una opinión generativa.</strong>": ">If executable ground truth exists, use it before a generative opinion.</strong>",
     ">Una respuesta correcta no demuestra que la trayectoria fuese correcta.</strong>": ">A correct answer does not prove that the trajectory was correct.</strong>",
     ">Un PRM puntúa pasos observados; no demuestra la causalidad interna del modelo.</strong>": ">A PRM scores observed steps; it does not prove the model's internal causality.</strong>",
-    ">Fuentes primarias:": ">Primary sources:"
+    ">Fuentes primarias:": ">Primary sources:",
+    ">DETERMINISTA / EXTERNO · pass / fail</span>": ">DETERMINISTIC / EXTERNAL · pass / fail</span>",
+    ">OUTCOME · ORM · resultado final</span>": ">OUTCOME · ORM · final result</span>",
+    ">PROCESS · PRM · pasos intermedios</span>": ">PROCESS · PRM · intermediate steps</span>",
+    ">Una respuesta correcta no demuestra que la trayectoria fuese correcta.</span>": ">A correct answer does not prove that the trajectory was correct.</span>",
+    ">La verificación no demuestra la causalidad interna del modelo.</div>": ">Verification does not prove the model&#x27;s internal causality.</div>",
+    ">Qué se verifica en cada paso</summary>": ">What each check verifies</summary>"
   },
   "forbidden_output_tokens": [
     "DÓNDE ENTRA",

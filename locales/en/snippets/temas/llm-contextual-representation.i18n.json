@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/llm-contextual-representation.html",
-  "source_blob_sha": "20ea81fc0e5ccf923fdce740c757da58a6b3ff18",
+  "source_blob_sha": "6d1514d763879c00716fc28f03dae2f1f9afaa96",
   "replacements": {
     ">REPRESENTACIÓN CONTEXTUAL</div>": ">CONTEXTUAL REPRESENTATION</div>",
     ">El embedding identifica el token; las capas Transformer construyen un estado dependiente de posición y contexto</div>": ">The embedding identifies the token; Transformer layers build a state that depends on position and context</div>",
@@ -26,7 +26,12 @@
     ">incorpora señales como «sentamos» y «río»</small>": ">incorporates signals such as “sat” and “river”</small>",
     ">Lectura correcta</span>": ">Correct reading</span>",
     ">El embedding de token es el punto de partida. La representación que usan las capas posteriores es contextual y puede ser distinta en cada aparición.</strong>": ">The token embedding is the starting point. The representation used by later layers is contextual and can differ at every occurrence.</strong>",
-    ">Fuente primaria: <": ">Primary source: <"
+    ">Fuente primaria: <": ">Primary source: <",
+    ">banco</text>": ">bank</text>",
+    ">El embedding de token es el punto de partida.</span>": ">The token embedding is the starting point.</span>",
+    ">El contexto cambia el sentido de la palabra.</span>": ">Context changes the meaning of the word.</span>",
+    ">La misma entrada puede acabar en dos representaciones distintas.</div>": ">The same input can end up with two different representations.</div>",
+    ">Seguir el ejemplo de «banco»</summary>": ">Follow the example of “bank”</summary>"
   },
   "forbidden_output_tokens": [
     "REPRESENTACIÓN CONTEXTUAL",

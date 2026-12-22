@@ -2,8 +2,18 @@
   <div class="tra-head">
     <div class="tra-kicker">RECURRENCIA → DEPENDENCIA SECUENCIAL · ATENCIÓN → INTERACCIÓN DIRECTA</div>
     <div class="tra-title">Por qué la atención cambió la ruta entre posiciones</div>
-    <div class="tra-sub">La diferencia no es que una RNN “no pueda recordar” y un Transformer sí. Es la geometría del cómputo: una red recurrente propaga estado paso a paso; self-attention puede conectar dos posiciones conocidas dentro de una sola capa y procesar esas posiciones en paralelo.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><path d="M62 33h48m-9-9 9 9-9 9" class="reveal"/><path d="M154 33h48m-9-9 9 9-9 9" class="reveal"/><path d="M246 33h48m-9-9 9 9-9 9" class="reveal"/><circle cx="41" cy="33" r="20" class="wash "/><text class="" x="41" y="39" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">1</text><circle cx="133" cy="33" r="20" class="wash "/><text class="" x="133" y="39" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">2</text><circle cx="225" cy="33" r="20" class="wash "/><text class="" x="225" y="39" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">3</text><circle cx="317" cy="33" r="20" class="wash "/><text class="" x="317" y="39" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">4</text><circle cx="41" cy="148" r="20" class="wash pass"/><text class="pass" x="41" y="154" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">1</text><circle cx="133" cy="148" r="20" class="wash pass"/><text class="pass" x="133" y="154" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">2</text><circle cx="225" cy="148" r="20" class="wash pass"/><text class="pass" x="225" y="154" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">3</text><circle cx="317" cy="148" r="20" class="wash pass"/><text class="pass" x="317" y="154" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">4</text><path d="M42 126Q180 40 315 126m-15 1 15-1-5-14" class="pass reveal"/></svg>
+    <div class="steps">
+      <span>DEPENDENCIA x₁ → h₄ · O(n) pasos</span>
+      <span>DEPENDENCIA x₁ ↔ y₄ · O(1) pasos</span>
+    </div>
+    <div class="lesson">IMPORTANTE · CAMINO CORTO describe la distancia entre posiciones.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Ver cómo cambia el PARALELISMO</summary>
+    <div class="tra-sub">La diferencia no es que una RNN “no pueda recordar” y un Transformer sí. Es la geometría del cómputo: una red recurrente propaga estado paso a paso; self-attention puede conectar dos posiciones conocidas dentro de una sola capa y procesar esas posiciones en paralelo.</div>
 
   <div class="tra-compare" role="img" aria-label="Comparación entre una red recurrente que propaga estado secuencialmente y una capa de self-attention que conecta posiciones directamente y procesa posiciones conocidas en paralelo">
     <section class="tra-lane tra-lane--rnn">
@@ -68,6 +78,7 @@
     <a href="https://arxiv.org/abs/1706.03762">Vaswani et al. (2017), <em>Attention Is All You Need</em>, Tabla 1</a> ·
     <a href="https://arxiv.org/abs/1409.3215">Sutskever et al. (2014), <em>Sequence to Sequence Learning with Neural Networks</em></a>
   </div>
+  </details>
 </div>
 
 <style>

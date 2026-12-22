@@ -1,6 +1,6 @@
 {
   "source": "snippets/temas/llm-scale-balance.html",
-  "source_blob_sha": "3b82e15cc8e22c1c33807d1092cccf1a822bf374",
+  "source_blob_sha": "6f24d7211875b099defd39753c86bcdfb7e16e0e",
   "replacements": {
     ">ESCALA = BALANCE ENTRE N, D Y C</div>": ">SCALE = BALANCE ACROSS N, D, AND C</div>",
     ">Más parámetros ayudan solo cuando datos y cómputo acompañan</div>": ">More parameters help only when data and compute scale with them</div>",
@@ -31,7 +31,12 @@
     ">son leyes empíricas de pérdida, no leyes físicas universales</strong>": ">these are empirical loss laws, not universal physical laws</strong>",
     ">COMPARACIÓN</span>": ">COMPARISON</span>",
     ">“más grande” no basta: importa cómo se repartió el presupuesto</strong>": ">“larger” is not enough: how the budget was allocated matters</strong>",
-    ">Fuentes primarias:": ">Primary sources:"
+    ">Fuentes primarias:": ">Primary sources:",
+    ">PARÁMETROS N · 280B → 70B</span>": ">PARAMETERS N · 280B → 70B</span>",
+    ">DATOS D · 4× tokens</span>": ">DATA D · 4× tokens</span>",
+    ">CÓMPUTO C · MISMO PRESUPUESTO</span>": ">COMPUTE C · SAME BUDGET</span>",
+    ">EJEMPLO CHINCHILLA · MISMO PRESUPUESTO DE ENTRENAMIENTO</div>": ">CHINCHILLA EXAMPLE · SAME TRAINING BUDGET</div>",
+    ">Ver las RELACIONES DE POTENCIA EMPÍRICAS</summary>": ">Explore the EMPIRICAL POWER-LAW RELATIONSHIPS</summary>"
   },
   "forbidden_output_tokens": [
     "ESCALA = BALANCE",

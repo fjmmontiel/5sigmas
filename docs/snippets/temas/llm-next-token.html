@@ -2,8 +2,18 @@
   <div class="lnt-head">
     <div class="lnt-kicker">OBJETIVO AUTORREGRESIVO</div>
     <div class="lnt-title">El modelo no predice una frase completa: puntúa el siguiente token condicionado por todo el prefijo</div>
-    <div class="lnt-sub">En entrenamiento conocemos el token correcto y minimizamos su log-loss. En generación no existe una respuesta dada: se transforma la distribución en una elección y ese token pasa a formar parte del siguiente contexto.</div>
   </div>
+  <div class="eval-map">
+    <svg viewBox="0 0 360 180" aria-hidden="true" focusable="false"><text class="" x="68" y="41" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">París</text><rect x="131" y="21" width="206" height="28" rx="7" class="wash pass"/><text class="" x="68" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">Lyon</text><rect x="131" y="76" width="78" height="28" rx="7" class="wash "/><text class="" x="68" y="151" text-anchor="middle" fill="currentColor" stroke="none" font-size="18" font-weight="700">una</text><rect x="131" y="131" width="38" height="28" rx="7" class="wash "/></svg>
+    <div class="steps">
+      <span>La capital de Francia es…</span>
+      <span>París encabeza este ejemplo.</span>
+    </div>
+    <div class="lesson">Las barras muestran orden relativo. Su longitud es ilustrativa.</div>
+  </div>
+  <details class="eval-worked">
+    <summary>Ver cómo cambia el objetivo al entrenar</summary>
+    <div class="lnt-sub">En entrenamiento conocemos el token correcto y minimizamos su log-loss. En generación no existe una respuesta dada: se transforma la distribución en una elección y ese token pasa a formar parte del siguiente contexto.</div>
 
   <div class="lnt-grid">
     <div class="lnt-context">
@@ -37,6 +47,7 @@
 
   <div class="lnt-rule"><span>Consecuencia</span><strong>Optimizar probabilidad de continuación no equivale a verificar verdad. La factualidad necesita señales, datos o comprobaciones adicionales.</strong></div>
   <div class="lnt-ref">Fuente primaria: <a href="https://arxiv.org/abs/2005.14165">Brown et al., Language Models are Few-Shot Learners (2020)</a></div>
+  </details>
 </div>
 
 <style>
