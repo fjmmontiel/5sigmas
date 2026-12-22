@@ -212,6 +212,18 @@ body:has(.s5-reader-shell) .sm-wrap .sm-dot {
   line-height: 1.5;
 }
 
+/* Company names and technical terms must fit the narrowest reading column. */
+@media (max-width: 425px) {
+  .md-main__inner .md-content__inner.md-typeset > .s5-company-time + h1 {
+    max-width: 100%;
+    font-size: clamp(1.7rem, 11vw, 2.4rem);
+    line-height: 1.04;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+    margin-bottom: 0.65em;
+  }
+}
+
 /* Inline article videos use a deterministic poster-first surface. The native
    video remains in the DOM for media coordination and indexing, but its browser
    chrome cannot leak into first paint before the reader asks to play it. */
@@ -353,4 +365,59 @@ body:has(.s5-reader-shell) .sm-wrap .sm-dot {
   .s5-video-embed__play {
     transform: none !important;
   }
+}
+
+/* A separate action row keeps the company diagram fully visible. */
+.s5-company-time + h1 + .s5-video-embed {
+  --company-controls: 60px;
+  position: relative;
+  padding-bottom: var(--company-controls);
+}
+
+.s5-company-time + h1 + .s5-video-embed:not(.is-playing) .s5-video-embed__frame {
+  overflow: visible;
+}
+
+.s5-company-time + h1 + .s5-video-embed .s5-video-embed__play {
+  position: absolute;
+  top: calc(100% + 9px);
+  left: 8px;
+  display: inline-flex;
+  gap: 7px;
+  width: auto;
+  height: 44px;
+  padding: 0 clamp(10px, 3vw, 18px);
+  border: 0;
+  border-radius: 6px;
+  background: #2949b6;
+  box-shadow: none;
+  font-size: clamp(13px, 3.6vw, 16px);
+  font-weight: 700;
+  letter-spacing: 0;
+  transform: none;
+}
+
+.s5-company-time + h1 + .s5-video-embed .s5-video-embed__poster {
+  overflow: visible;
+}
+
+.s5-company-time + h1 + .s5-video-embed .s5-video-embed__poster:is(:hover, :focus-visible) .s5-video-embed__play {
+  background: #19358e;
+}
+
+.s5-company-time + h1 + .s5-video-embed .s5-video-embed__watch {
+  position: absolute;
+  display: flex !important;
+  align-items: center;
+  bottom: 0;
+  right: 9px;
+  height: var(--company-controls);
+  margin: 0 !important;
+}
+
+.s5-company-time + h1 + .s5-video-embed .s5-video-embed__watch a {
+  display: inline-flex !important;
+  align-items: center;
+  min-height: 44px !important;
+  font-size: clamp(13px, 3.6vw, 16px) !important;
 }

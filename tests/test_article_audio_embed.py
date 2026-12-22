@@ -111,3 +111,16 @@ def test_on_post_page_skips_audio_when_locale_index_has_no_entry(monkeypatch) ->
 
     assert 'class="s5-video-embed"' in output
     assert 'class="s5-article-audio"' not in output
+
+
+def test_company_player_labels_include_duration_in_both_languages(monkeypatch) -> None:
+    monkeypatch.setattr(video_embed, "company_video_url", lambda *args: "https://media.5sigmas.com/test.mp4")
+    page = make_page("analisis-de-empresas/06_endesa.md", video="06_endesa-video.mp4")
+    page.meta["video_duration"] = "PT1M12S"
+    for locale, play, link in (("es", "Reproducir", "Ficha del vídeo"), ("en", "Play", "Video page")):
+        output = video_embed.on_post_page(
+            "<html><body><h1>Endesa</h1></body></html>", page, FakeConfig(locale=locale)
+        )
+        assert f">{play} · 1:12</span>" in output
+        assert f'aria-label="{play}' in output and ' · 1:12: ' in output
+        assert f">{link} ↗</a>" in output
