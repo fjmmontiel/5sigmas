@@ -37,7 +37,7 @@ Imaginemos que un responsable de distribución dispone de tiempo para organizar 
 
 Una buena selección puede ahorrar desplazamientos y ayudar a resolver antes una irregularidad. También puede dejar casos sin revisar si el sistema concentra la atención en los patrones más fáciles de reconocer. Para valorar una herramienta de inteligencia artificial interesa conocer ambos resultados. El número de avisos que produce dice poco sobre las visitas que conviene hacer o sobre el coste de los casos que quedan fuera.
 
-UFD, distribuidora eléctrica de Naturgy, ha publicado junto con E.DSO un caso de detección de indicios de fraude desarrollado con Ariadna Grid. El documento describe una escala de uso considerable y comunica un 95 % de acierto. La cifra carece de una definición que permita reconstruirla. Esa limitación cambia la pregunta para el gestor. ¿Qué mejora puede observarse en las inspecciones confirmadas y cuánto cuesta obtenerla? [UFD y E.DSO, caso de 2025][edso]
+UFD, la distribuidora eléctrica de Naturgy, y E.DSO describen cómo UFD y Ariadna Grid buscan indicios de fraude. El caso comunica un 95 % de acierto sin explicar cómo reconstruir el cálculo. Para quien organiza las visitas, la pregunta es cuántos casos más confirma el equipo y a qué coste. [UFD y E.DSO, caso de 2025][edso]
 
 {{ include_html("snippets/analisis-de-empresas/naturgy/inspeccion-dirigida.html", anim_shell="on") }}
 

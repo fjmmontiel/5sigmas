@@ -42,7 +42,7 @@ Each stage answers a different question. Grouping nearby sites helps narrow the 
 
 The project name could invite an overly broad account of AI. The source identifies specific algorithms and technical inputs. It does not document a generative model drawing routes or issuing construction authorization. Nor does it publish a comparison isolating each algorithm's effect from data cleaning, engineering rules or changes to the workflow. [T1]
 
-To assess a proposal, engineering needs to distinguish what the system calculates from what a person validates. Engineers can review constraints, capacity and route consistency before accepting a project. Field teams can check physical conditions absent from the inventory. This division is our proposed evaluation framework. The public Fractal documentation does not provide a complete record of approvals and exceptions for each deployment.
+What happens between a design and a working connection? We propose that engineers check the constraints, capacity and route in Fractal’s design, and that field crews verify conditions the inventory misses. Public documentation does not list every approval and exception for each deployment.
 
 {{ include_html("snippets/analisis-de-empresas/telefonica/diseno-red.html", anim_shell="on") }}
 

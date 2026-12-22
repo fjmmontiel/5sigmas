@@ -50,7 +50,7 @@ El plano de puestos empieza a tomar forma horas antes de la llegada. El manual d
 
 Pensemos en la misma llegada en dos momentos. A primera hora, el vuelo de conexión de la pasajera de la fila 12 sale de un edificio próximo al puesto previsto. Durante el descenso, ese vuelo cambia de puerta. La reserva sigue siendo correcta y, sin embargo, el recorrido que justificaba la asignación ha cambiado. Una recomendación útil debería indicar con qué versión del plan se calculó y qué alternativa seguía libre cuando la recibió el equipo.
 
-El pasajero tampoco recorre una línea recta. Según el itinerario, puede cambiar de terminal y pasar controles de seguridad. La maleta sigue su propio circuito. El tiempo ahorrado hasta la puerta de embarque y la probabilidad de que el equipaje viaje en el mismo avión merecen dos mediciones. [Guía de conexiones de Heathrow][I14]
+El pasajero puede tener que cambiar de terminal y pasar un control de seguridad. Su maleta sigue otro circuito. Conviene medir por separado si llega a la puerta a tiempo y si el equipaje viaja en el mismo avión. En el ejemplo, cambia el puesto del primer avión y observa qué ocurre con el segundo. [Guía de conexiones de Heathrow][I14]
 
 {{ include_html("snippets/analisis-de-empresas/iag/stand-choice.html", anim_shell="on") }}
 

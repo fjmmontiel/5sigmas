@@ -17,7 +17,7 @@ Imagine a distribution manager who has time to organise only a limited number of
 
 Good selection may save journeys and help resolve an irregularity sooner. It may also leave cases unreviewed if the system concentrates attention on patterns that are easier to recognise. Both outcomes matter when assessing an artificial intelligence tool. The number of alerts it produces says little about which visits are worth making or the cost of cases left out.
 
-UFD, Naturgy’s electricity distributor, has published a fraud-indication detection case with E.DSO, developed with Ariadna Grid. The document describes considerable scale of use and reports 95% accuracy. The figure lacks a definition that would allow it to be reconstructed. That limitation changes the manager’s question. What improvement can be observed in confirmed inspections, and what does it cost to achieve? [UFD and E.DSO, 2025 case][edso]
+UFD, Naturgy’s electricity distributor, and E.DSO describe how UFD and Ariadna Grid flag possible fraud. The case reports 95% accuracy without enough detail to reproduce the calculation. For the person scheduling visits, the question is how many more cases the team confirms and at what cost. [UFD and E.DSO, 2025 case][edso]
 
 {{ include_html("snippets/analisis-de-empresas/naturgy/inspeccion-dirigida.html", anim_shell="on") }}
 

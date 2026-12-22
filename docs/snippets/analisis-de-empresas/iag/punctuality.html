@@ -1,72 +1,30 @@
 <div class="iag-punctuality" data-demo="iag-punctuality" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.iag-punctuality) {
-  :scope {
-    --ink: #0f172a;
-    --canvas: #f7f9fc;
-    --blue: #324ab2;
-    --muted: #64748b;
-    --rule: color-mix(in srgb, var(--ink) 23%, transparent);
-    background: var(--canvas);
-    color: var(--ink);
-    box-sizing: border-box;
-    padding: clamp(16px, 3vw, 32px);
-    border-top: 4px solid var(--blue);
-    margin-block: 1.65rem;
-    font-family: Inter, "Avenir Next", Avenir, "Segoe UI", sans-serif;
-  }
-  * { box-sizing: border-box; }
-  h3 { margin: 0 0 8px; color: inherit; font-size: clamp(22px, 3vw, 32px); line-height: 1.15; font-weight: 780; letter-spacing: -.025em; }
-  h4 { margin: 0; color: inherit; font-size: 19px; line-height: 1.3; }
-  p { margin: 0; color: inherit; font-size: 16px; line-height: 1.45; }
-  .scope-row { padding-block: 16px; border-bottom: 1px solid var(--rule); }
-  .years { list-style: none; padding: 0; margin: 8px 0 0; }
-  .years li { display: grid; grid-template-columns: 48px minmax(0, 1fr) 53px; gap: 8px; align-items: center; margin: 5px 0; font-size: 15px; font-variant-numeric: tabular-nums; }
-  .track { height: 13px; background: color-mix(in srgb, var(--ink) 9%, transparent); border-left: 1px solid var(--ink); }
-  .fill { display: block; height: 100%; width: var(--value); background: var(--blue); }
-  .previous .fill { background: var(--muted); }
-  .axis { display: flex; justify-content: space-between; margin: 0 61px 0 56px; font-size: 13px; }
-  .quarter { border-left: 4px solid var(--blue); margin-top: 16px; padding-left: 12px; }
-  .quarter strong { font-size: 24px; font-variant-numeric: tabular-nums; }
-  .note { margin-top: 14px; }
-  .source { margin-top: 12px; font-size: 14px; }
-  .source a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: .17em; }
-  .source a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
-}
-[data-md-color-scheme="slate"] .iag-punctuality {
-  --ink: #e2e8f0;
-  --canvas: #0b1220;
-  --blue: #97a8ff;
-  --muted: #8293ac;
-}
+[data-demo="iag-punctuality"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="iag-punctuality"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="iag-punctuality"] * { box-sizing:border-box; }
+[data-demo="iag-punctuality"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="iag-punctuality"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="iag-punctuality"] p { margin:10px 0; }
+[data-demo="iag-punctuality"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="iag-punctuality"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="iag-punctuality"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="iag-punctuality"] details[data-proof] > summary::before, [data-demo="iag-punctuality"] details[data-proof] > summary::after { display:none; }
+[data-demo="iag-punctuality"] details[data-proof] a { color:var(--focus); text-decoration:underline; }[data-demo="iag-punctuality"] .bar { background:var(--axis); height:16px; margin:4px 0 15px; }
+[data-demo="iag-punctuality"] .bar i { display:block; height:100%; background:var(--focus); transform-origin:left; }
+[data-demo="iag-punctuality"] .bar i + i { background:var(--alt); }
+[data-demo="iag-punctuality"] .values { display:flex; justify-content:space-between; gap:8px; font-variant-numeric:tabular-nums; }
+[data-demo="iag-punctuality"] .bar { display:flex; }
+[data-demo="iag-punctuality"] .values span { white-space:nowrap; }
+[data-demo="iag-punctuality"] .dates { font-size:15px; }
 </style>
-  <h3>La puntualidad mejoró en tres perímetros distintos</h3>
-  <p>Salidas puntuales · 2024 y 2025 · escala de 0 a 100 %</p>
-  <section class="scope-row">
-    <h4>British Airways · red según cuentas IAG</h4>
-    <ul class="years">
-      <li class="previous"><span>2024</span><span class="track" aria-hidden="true"><span class="fill" style="--value:73%"></span></span><b>73 %</b></li>
-      <li><span>2025</span><span class="track" aria-hidden="true"><span class="fill" style="--value:80%"></span></span><b>80 %</b></li>
-    </ul>
-    <div class="axis" aria-hidden="true"><span>0</span><span>100 %</span></div>
-  </section>
-  <section class="scope-row">
-    <h4>British Airways · red principal</h4>
-    <ul class="years">
-      <li class="previous"><span>2024</span><span class="track" aria-hidden="true"><span class="fill" style="--value:73%"></span></span><b>73 %</b></li>
-      <li><span>2025</span><span class="track" aria-hidden="true"><span class="fill" style="--value:82%"></span></span><b>82 %</b></li>
-    </ul>
-    <div class="axis" aria-hidden="true"><span>0</span><span>100 %</span></div>
-  </section>
-  <section class="scope-row">
-    <h4>Heathrow · conjunto del aeropuerto</h4>
-    <ul class="years">
-      <li class="previous"><span>2024</span><span class="track" aria-hidden="true"><span class="fill" style="--value:70%"></span></span><b>70 %</b></li>
-      <li><span>2025</span><span class="track" aria-hidden="true"><span class="fill" style="--value:79%"></span></span><b>79 %</b></li>
-    </ul>
-    <div class="axis" aria-hidden="true"><span>0</span><span>100 %</span></div>
-  </section>
-  <section class="quarter"><h4>Heathrow · BA, T1 2025</h4><strong>86 %</strong></section>
-  <p class="note">El 86 % corresponde a otro periodo. Heathrow incluye vuelos de BA y no es un control independiente. Estas cifras no miden el éxito de las conexiones ni el efecto aislado de la aplicación.</p>
-  <p class="source"><a href="https://www.iairgroup.com/media/vdghgv15/iag-annual-report-and-accounts-2025.pdf#page=48">IAG · cuentas 2025</a> · <a href="https://mediacentre.britishairways.com/factsheet/details/86/25/43">BA · red principal</a> · <a href="https://mediacentre.britishairways.com/pressrelease/details/22785">BA · T1</a> · <a href="https://www.eurocontrol.int/sites/default/files/2026-05/eurocontrol-annual-network-operations-report-2025.pdf#page=16">EUROCONTROL · figura 8</a></p>
+<div class="kicker">Salidas puntuales · 0–100 %</div>
+<h3>Tres formas de medir la puntualidad</h3>
+<div class="values"><b>BA · cuentas de IAG</b><span>+7 pp</span></div><div class="dates">2024 · 73 % → 2025 · 80 %</div><div class="bar" aria-hidden="true"><i style="width:73%"></i><i style="width:7%"></i></div><div class="values"><b>BA · red principal</b><span>+9 pp</span></div><div class="dates">2024 · 73 % → 2025 · 82 %</div><div class="bar" aria-hidden="true"><i style="width:73%"></i><i style="width:9%"></i></div><div class="values"><b>Heathrow · todo el aeropuerto</b><span>+9 pp</span></div><div class="dates">2024 · 70 % → 2025 · 79 %</div><div class="bar" aria-hidden="true"><i style="width:70%"></i><i style="width:9%"></i></div>
+<p class="note">La franja verde muestra la mejora en puntos porcentuales. Heathrow incluye vuelos de BA. Estas series no aíslan el efecto de la aplicación.</p>
+<details data-proof>
+<summary>Qué significa el 86 % de BA y fuentes</summary>
+<p>El 86 % de BA en Heathrow corresponde al primer trimestre de 2025. El aeropuerto no es un control independiente y las salidas puntuales no miden cuántos pasajeros consiguen enlazar.</p>
+<p><a href="https://www.iairgroup.com/media/vdghgv15/iag-annual-report-and-accounts-2025.pdf#page=48">IAG · cuentas 2025</a> · <a href="https://mediacentre.britishairways.com/factsheet/details/86/25/43">BA · red principal</a> · <a href="https://mediacentre.britishairways.com/pressrelease/details/22785">BA · T1</a> · <a href="https://www.eurocontrol.int/sites/default/files/2026-05/eurocontrol-annual-network-operations-report-2025.pdf#page=16">EUROCONTROL · figura 8</a></p>
+</details>
 </div>

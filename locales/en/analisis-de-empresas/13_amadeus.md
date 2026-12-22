@@ -67,7 +67,7 @@ The McKinsey case identifies Sabre as the route for agency content and Amex GBT 
 
 {{ include_html("snippets/analisis-de-empresas/amadeus/avisos.html", anim_shell="on") }}
 
-The acquisition announcement documents a strategic decision. The 9M26 report records €58.8m of M&A cash flows, mainly related to SkyLink. This is an aggregate acquisitions cash-flow figure with a different scope from the individual transaction price. The accounts do not disclose enough SkyLink revenue or margin to calculate its return. [A5] [A4]
+How much did Amadeus pay for SkyLink? The €58.8m of M&A cash flows in the first nine months of 2026 relates mainly to SkyLink. The aggregate figure does not isolate its purchase price. The accounts also lack the revenue and margin detail needed to calculate the return. We can, however, trace a booking. [A5] [A4]
 
 {{ include_html("snippets/analisis-de-empresas/amadeus/reserva-chat.html", anim_shell="on") }}
 

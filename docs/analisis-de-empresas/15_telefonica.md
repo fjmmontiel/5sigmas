@@ -62,7 +62,7 @@ Cada etapa responde a una pregunta distinta. Agrupar sitios cercanos ayuda a red
 
 El nombre del proyecto se presta a una explicación demasiado amplia de IA. La fuente identifica algoritmos concretos y entradas técnicas. No documenta que un modelo generativo dibuje los trazados ni publique una autorización de obra. Tampoco ofrece una comparación que aísle el efecto de cada algoritmo frente a limpieza de datos, reglas de ingeniería o cambios en el proceso de trabajo. [T1]
 
-Para evaluar una propuesta, ingeniería necesita distinguir lo que calcula el sistema de lo que valida una persona. Puede revisar restricciones, capacidad y consistencia del trazado antes de aceptar un proyecto. Campo puede comprobar condiciones físicas que el inventario no recoge. Esta división es una propuesta de evaluación. La documentación pública de Fractal no ofrece un registro completo de firmas y excepciones de cada despliegue.
+¿Qué falta entre el plano y la conexión? Proponemos que ingeniería revise las restricciones, la capacidad y el trazado que calcula Fractal, y que el equipo de campo compruebe lo que el inventario no recoge. La documentación pública no permite reconstruir todas las aprobaciones y excepciones de cada despliegue.
 
 {{ include_html("snippets/analisis-de-empresas/telefonica/diseno-red.html", anim_shell="on") }}
 
