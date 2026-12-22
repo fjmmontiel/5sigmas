@@ -72,7 +72,7 @@ El 85 % y el 14 % se refieren a propuestas aceptadas sin cambios y con ajuste so
 
 Una aceptación sin cambios puede ahorrar tiempo si el gerente comprueba rápidamente una propuesta adecuada. Puede también ocultar una revisión superficial. Un ajuste puede mejorar el resultado o corregir una limitación que se repite. Comparar únicamente tasas de aceptación penalizaría ajustes útiles y premiaría la coincidencia con una propuesta aunque el producto terminara caducando.
 
-{{ include_html("snippets/analisis-de-empresas/repsol/pedidos.html") }}
+{{ include_html("snippets/analisis-de-empresas/repsol/pedidos.html", anim_shell="on") }}
 
 ## El albarán cambia otra parte del trabajo
 

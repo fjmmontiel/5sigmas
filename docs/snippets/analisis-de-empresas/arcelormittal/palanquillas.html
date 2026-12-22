@@ -1,35 +1,32 @@
 <div class="portfolio-figure arc-billet" data-demo="arc-billet" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.portfolio-figure, .portfolio-figure * { box-sizing: border-box; }
-.portfolio-figure {
-  --ink: #0f172a;
-  --canvas: #f7f9fc;
-  --blue: #324AB2;
-  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
-  padding: clamp(16px, 3vw, 36px);
-  color: var(--ink);
-  background: var(--canvas);
-  border-top: 4px solid var(--blue);
-}
-[data-md-color-scheme="slate"] .portfolio-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
-.portfolio-figure h3 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
-.portfolio-figure h4 { margin: 0 0 8px; font-size: 19px; line-height: 1.25; }
-.portfolio-figure p { margin: 6px 0; font-size: 15px; line-height: 1.45; }
-.portfolio-figure .data { margin-top: 12px; font-size: 14px; }
-.portfolio-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
-.arc-billet .uses { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; margin: 18px 0; }
-.arc-billet .use { border-top: 2px solid var(--blue); padding-top: 12px; }
-.arc-billet .validated { border-top: 2px solid #26A69A; }
-.arc-billet .rate { display: block; font-size: clamp(34px, 6vw, 65px); line-height: 1.1; color: var(--blue); }
-.arc-billet .origin { padding-top: 12px; border-top: 1px solid var(--rule); }
-@media (max-width: 700px) { .arc-billet .uses { grid-template-columns: minmax(0,1fr); } }
+[data-demo="arc-billet"] { box-sizing:border-box; container-type:inline-size; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="arc-billet"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="arc-billet"] * { box-sizing:border-box; }
+[data-demo="arc-billet"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="arc-billet"] h3 { font-size:clamp(23px,5cqi,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="arc-billet"] p { margin:10px 0; }
+[data-demo="arc-billet"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="arc-billet"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="arc-billet"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="arc-billet"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="arc-billet"] details[data-proof] > summary::before, [data-demo="arc-billet"] details[data-proof] > summary::after { display:none; }
+[data-demo="arc-billet"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
+[data-demo="arc-billet"] .readout { display:flex; flex-wrap:wrap; align-items:center; gap:4px 20px; margin:14px auto; max-width:540px; }
+[data-demo="arc-billet"] .readout strong { font-size:clamp(43px,10cqi,64px); letter-spacing:-.05em; color:var(--alt); line-height:1.08; }
+[data-demo="arc-billet"] .readout span { flex:1 1 152px; }
 </style>
-  <h3>El 96 % mide identificación móvil de palanquillas</h3>
-  <p>Gijón · ATRACKSYST · junio de 2026</p>
-  <div class="uses">
-    <section class="use"><h4>Geometría en operación</h4><p>El sistema integrado en la colada añade mediciones de geometría a la información que recibe el control de laminación. En junio la empresa comunicó que llevaba meses en funcionamiento.</p></section>
-    <section class="use validated"><h4>Reidentificación móvil en validación</h4><strong class="rate">96 %</strong><p>de identificaciones correctas en una muestra aleatoria de 144 palanquillas, según ArcelorMittal. La cifra corresponde a esa prueba.</p></section>
-  </div>
-  <p class="origin">El antecedente de 2012 comparaba fotografías de las marcas de oxicorte en acería y laminación.</p>
-  <p class="data"><a href="https://spain.arcelormittal.com/noticias/avances-proyecto-atracksyst/">Integración, abril 2026</a> · <a href="https://spain.arcelormittal.com/noticias/atracksyst-consolidacion-trazabilidad-control-calidad/">Validación, junio 2026</a> · <a href="https://spain.arcelormittal.com/wp-content/uploads/publicaciones-informes-memoria-rc-espana-2012.pdf#page=13">Memoria, 2012</a></p>
+<div class="kicker">Gijón · ATRACKSYST · junio de 2026</div>
+<h3>¿Puede el móvil reconocer la misma pieza?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 117" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 56L103 15L151 26L64 68ZM16 56V89L64 101V68M64 101L151 59V26"/>
+<g stroke="var(--alt)"><path d="M25 63L35 75L31 87M44 69L38 85M55 73L50 90M171 59H203M194 50L203 59L194 68"/>
+<rect x="223" y="6" width="72" height="104" rx="8"/><path d="M249 15H269M250 100H268"/>
+<path d="M233 36V27H242M276 27H285V36M233 75V84H242M276 84H285V75"/>
+<path d="M243 40L253 52L249 64M262 46L256 62M273 50L268 67" stroke-width="3"/></g></svg><div class="readout"><strong>96 %</strong><span>de identificaciones correctas en una prueba móvil con <b>144 palanquillas</b>.</span></div>
+<p class="note">La fábrica ya medía la geometría del acero en la colada. La prueba móvil evaluaba otra tarea, reconocer una pieza concreta.</p>
+<details data-proof>
+<summary>Qué se validó y qué estaba en operación</summary>
+<p>ArcelorMittal comunicó el resultado de una muestra aleatoria. No lo extrapolamos a toda la línea. En junio la empresa indicó que el sistema integrado llevaba meses enviando las medidas de geometría al control de laminación.</p><p>En 2012 se comparaban fotografías de las marcas de oxicorte en acería y laminación. Las marcas dibujadas ilustran esa idea de reidentificación.</p>
+<p><a href="https://spain.arcelormittal.com/noticias/avances-proyecto-atracksyst/">Integración, abril 2026</a> · <a href="https://spain.arcelormittal.com/noticias/atracksyst-consolidacion-trazabilidad-control-calidad/">Validación, junio 2026</a> · <a href="https://spain.arcelormittal.com/wp-content/uploads/publicaciones-informes-memoria-rc-espana-2012.pdf#page=13">Memoria, 2012</a></p>
+</details>
 </div>

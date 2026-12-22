@@ -108,13 +108,13 @@ The 2021 source describes rotation of operators' duties at distribution centres.
 
 **Company statement.** In 2024 the security team said it was working with other areas on an initiative to develop a framework for responsible AI use. In 2025 Inditex identified technological transformation and AI among emerging risks, alongside possible failures, attacks and data exposure. The 2025 sustainability report adds that the cybersecurity advisory committee examined AI's impact and that training covered AI- and deepfake-related threats. This evolution in disclosure does not demonstrate that the framework had been completed or abandoned. [Inditex, 2024 non-financial information, “Cybersecurity”, printed p. 320](https://static.pullandbear.net/2/static2/itxwebstandard/legal/pdf/Sustainabilityreport2024_en.pdf) · [Inditex, 2025 sustainability report, printed pp. 197–198](https://www.inditex.com/itxcomweb/api/media/f8d28973-3e94-45a5-9b0f-9e4d4b1c14b3/SustainabilityReport.pdf?t=1773404719972) · [Inditex, 2025 corporate governance report, “Emerging risks”, p. 83](https://www.inditex.com/itxcomweb/api/media/bc056846-807b-4924-b11c-c85797226a7f/IAGC2025_ENG.pdf?t=1773251265953).
 
+{{ include_html("snippets/analisis-de-empresas/inditex/cronologia.html", anim_shell="on") }}
+
 **Company statement.** Zara Ireland's policy says photos are deleted after the avatar is created. The avatar is retained for up to a year for account holders, extendable with consent, or 24 hours without an account. This is a statement for Ireland, not an audit of implementation or a universal rule. [Zara Ireland, privacy policy, §§2, 4 and 5, pp. 6 and 10–11](https://static.zara.net/static/pdfs/IE/privacy-policy/privacy-policy-en_IE-20251202.pdf).
 
 {{ include_html("snippets/analisis-de-empresas/inditex/privacidad.html", anim_shell="on") }}
 
 **Our interpretation.** Deleting the photograph and retaining the avatar are separate decisions, as are consent, security and rights of access. Convincing governance would show how these commitments are checked, what happens after an error or misuse, and who can stop an application. For systems that affect workers, explanations and practical review of decisions matter too. We have not identified enough public evidence to assess those mechanisms in each case. That gap is neither an incident nor proof of non-compliance.
-
-{{ include_html("snippets/analisis-de-empresas/inditex/cronologia.html", anim_shell="on") }}
 
 ## Two explanations and three observable scenarios
 

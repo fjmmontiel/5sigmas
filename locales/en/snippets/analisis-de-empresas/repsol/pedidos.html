@@ -1,44 +1,34 @@
 <div class="company-figure rep-orders" data-demo="rep-orders" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-.company-figure, .company-figure * { box-sizing: border-box; }
-.company-figure {
-  --ink: #0f172a;
-  --canvas: #f7f9fc;
-  --blue: #324AB2;
-  --rule: color-mix(in srgb, var(--ink) 25%, transparent);
-  padding: clamp(16px, 3vw, 36px);
-  color: var(--ink);
-  background: var(--canvas);
-  border-top: 4px solid var(--blue);
-}
-[data-md-color-scheme="slate"] .company-figure { --ink: #e2e8f0; --canvas: #0b1220; --blue: #7cc7ff; }
-.company-figure h3 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 34px); line-height: 1.12; }
-.company-figure h4 { margin: 0 0 6px; font-size: 19px; line-height: 1.2; }
-.company-figure p { margin: 6px 0; font-size: 15px; line-height: 1.45; }
-.company-figure .data { margin-top: 12px; font-size: 14px; }
-.company-figure a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
-.rep-orders .distribution {
-  display: grid;
-  grid-template-columns: 85fr 14fr 1fr;
-  height: 28px;
-  margin: 18px 0 12px;
-  outline: 1px solid var(--rule);
-}
-.rep-orders .unchanged { background: #26A69A; }
-.rep-orders .adjusted { background: repeating-linear-gradient(45deg, var(--blue) 0 4px, var(--canvas) 4px 6px); }
-.rep-orders .measurements { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-bottom: 14px; }
-.rep-orders .measure { display: grid; grid-template-columns: 14px minmax(0,1fr); align-content: start; gap: 8px; }
-.rep-orders .key { margin-top: 9px; height: 14px; }
-.rep-orders .share { color: var(--blue); font-size: clamp(25px, 5vw, 46px); line-height: 1.12; font-weight: 800; }
-.rep-orders .note { border-left: 3px solid #FFB343; padding-left: 12px; }
+[data-demo="rep-orders"] { box-sizing:border-box; container-type:inline-size; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="rep-orders"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="rep-orders"] * { box-sizing:border-box; }
+[data-demo="rep-orders"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="rep-orders"] h3 { font-size:clamp(23px,5cqi,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="rep-orders"] p { margin:10px 0; }
+[data-demo="rep-orders"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="rep-orders"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="rep-orders"] .pair b { display:block; font-size:clamp(18px,4cqi,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="rep-orders"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="rep-orders"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="rep-orders"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="rep-orders"] details[data-proof] > summary::before, [data-demo="rep-orders"] details[data-proof] > summary::after { display:none; }
+[data-demo="rep-orders"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
+
+[data-demo="rep-orders"] .pair b { color:var(--focus); }
+[data-demo="rep-orders"] .pair div:last-child b { color:var(--alt); }
+[data-demo="rep-orders"] .manager { max-width:540px; margin:18px auto 0; border-left:3px solid var(--alt); padding:4px 12px; }
 </style>
-  <h3>When managers adjust a suggested order</h3>
-  <p>More than 800 participating stations and more than 100,000 product suggestions a month, according to the main text of Repsol’s case study in September 2026.</p>
-  <div class="distribution" aria-hidden="true"><span class="unchanged"></span><span class="adjusted"></span><span></span></div>
-  <div class="measurements">
-    <div class="measure"><span class="key unchanged" aria-hidden="true"></span><div><strong class="share">85%</strong><p>Accepted unchanged</p></div></div>
-    <div class="measure"><span class="key adjusted" aria-hidden="true"></span><div><strong class="share">14%</strong><p>Accepted with quantity changes only</p></div></div>
-  </div>
-  <p class="note">Acceptance records what a person did with a proposal. Stockouts, waste and time against the previous process remain unmeasured. Repsol does not break down the remaining proposals.</p>
-  <p class="data"><a href="https://www.repsol.com/es/energia-avanzar/innovacion/inteligencia-artificial-estaciones-servicio/index.cshtml">Repsol · suggested orders in shops (16 Sep 2026)</a></p>
+<div class="kicker">Repsol · shops · September 2026</div>
+<h3>From expected demand to an order</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 94" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 18H128M23 51H128M23 84H128M28 12V89M123 12V89"/>
+<path d="M35 51V27H54V51M60 51V27H79V51M85 51V27H104V51M35 84V60H54V84M60 84V60H79V84" fill="currentColor" fill-opacity=".12"/>
+<path d="M139 50H182M173 41L182 50L173 59"/>
+<g stroke="var(--alt)"><path d="M203 32L248 13L293 32L248 52ZM203 32V66L248 87L293 66V32M248 52V87M225 22L271 42V58L263 62V46L218 26"/></g></svg><div class="pair"><div><b>Forecast</b>What will sell?</div><div><b>Order</b>How much to restock?</div></div><div class="manager"><b>The manager decides</b><br>The manager can accept the quantity or adjust it for a local change.</div>
+<p class="note">To judge the order, compare stockouts, waste and time with the previous process.</p>
+<details data-proof>
+<summary>Suggestion volume and acceptance</summary>
+<p>The body of Repsol’s case study reports over 800 participating stations and more than 100,000 product suggestions a month. Each suggestion covers a product rather than a complete order.</p><p>Staff accepted 85% unchanged and adjusted only the quantity in 14%. Repsol does not detail the rest. Acceptance alone cannot establish forecast accuracy.</p>
+<p><a href="https://www.repsol.com/es/energia-avanzar/innovacion/inteligencia-artificial-estaciones-servicio/index.cshtml">Repsol · suggested orders in shops (16 Sep 2026)</a></p>
+</details>
 </div>

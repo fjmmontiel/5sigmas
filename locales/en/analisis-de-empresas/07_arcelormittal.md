@@ -66,7 +66,7 @@ In April ArcelorMittal described EfficientNet for predicting billet orientation 
 
 The June note mentions reductions in incidents, rework and waste, as well as a positive assessment by users at the wire rod mill. It does not publish the survey size or a before-and-after comparison of tonnes lost. Nor does it distinguish how many failures in the sample were abstentions and how many were incorrect matches. A decision to expand the device would need those distinctions alongside the time spent on manual review.
 
-{{ include_html("snippets/analisis-de-empresas/arcelormittal/palanquillas.html") }}
+{{ include_html("snippets/analisis-de-empresas/arcelormittal/palanquillas.html", anim_shell="on") }}
 
 ## The furnace changes the comparison
 
