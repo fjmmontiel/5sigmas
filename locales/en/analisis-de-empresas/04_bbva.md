@@ -8,7 +8,7 @@ video_date: 2026-12-04
 seo_title: "How BBVA uses AI agents and a shared data platform"
 video_takeaways:
   - "The sequence of screens provides a signal for the model."
-  - "Decoder-MEAN had the highest AUC in this comparison."
+  - "Decoder-MEAN scored 0.8935 AUC, the highest of the three alternatives."
   - "A randomised test could measure the extra sign-ups caused by the offer."
 ---
 

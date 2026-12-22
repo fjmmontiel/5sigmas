@@ -1,44 +1,27 @@
 <div class="iberdrola-trayectorias" data-demo="iberdrola-trayectorias" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.iberdrola-trayectorias) {
- :scope { --paper:#f3faf6; --ink:#17263d; --navy:#165a3b; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:iberdrola-trayectorias-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .iberdrola-trayectorias { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes iberdrola-trayectorias-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.iberdrola-trayectorias) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.iberdrola-trayectorias) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="iberdrola-trayectorias"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="iberdrola-trayectorias"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="iberdrola-trayectorias"] * { box-sizing:border-box; }
+[data-demo="iberdrola-trayectorias"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="iberdrola-trayectorias"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="iberdrola-trayectorias"] p { margin:10px 0; }
+[data-demo="iberdrola-trayectorias"] .diagram { display:block; margin:auto; width:100%; max-width:540px; overflow:visible; color:var(--focus); }
+[data-demo="iberdrola-trayectorias"] .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; text-align:center; max-width:540px; margin:auto; }
+[data-demo="iberdrola-trayectorias"] .pair b { display:block; font-size:clamp(18px,2.1vw,26px); line-height:1.2; margin-bottom:5px; }
+[data-demo="iberdrola-trayectorias"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="iberdrola-trayectorias"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="iberdrola-trayectorias"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="iberdrola-trayectorias"] details[data-proof] > summary::before, [data-demo="iberdrola-trayectorias"] details[data-proof] > summary::after { display:none; }
+[data-demo="iberdrola-trayectorias"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
 </style>
-<h3>Red y previsión siguen dos caminos</h3>
-<p>STAR en España y desarrollo de MeteoFlow.</p>
-<div class="ledger"><div>STAR · 2018<strong>10,7 millones</strong>Contadores digitales.</div><div>STAR · 2018<strong>Unos 90.000</strong>Centros de transformación.</div><div>MeteoFlow · 2004–05<strong>Previsión</strong>Inicio en 2004 y redes neuronales en 2005.</div><div>MeteoFlow · 2026<strong>1 h a 10 días</strong>Horizonte de previsión publicado.</div></div>
+<div class="kicker">Iberdrola</div>
+<h3>¿Qué cambia con la previsión?</h3>
+<svg class="diagram" aria-hidden="true" focusable="false" viewBox="0 0 320 86" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M25 73L57 11L89 73M22 30H92M35 46H79M55 13L114 31"/><g stroke="var(--alt)"><path d="M191 57Q215 25 245 45Q285 62 302 25M191 70Q230 45 248 61T301 52"/><circle cx="221" cy="21" r="13"/></g></svg><div class="pair"><div><b>STAR</b>Digitaliza la red.</div><div><b>MeteoFlow</b>Anticipa la generación.</div></div>
+<p class="note">STAR cerró en España en 2018 con 10,7 millones de contadores. MeteoFlow ya empleaba redes neuronales en 2005.</p>
+<details data-proof>
+<summary>Fechas y alcance</summary>
+<p>STAR también cubrió unos 90.000 centros de transformación. MeteoFlow nació en 2004. En 2026 la empresa publicó un horizonte de previsión de una hora a diez días.</p>
+
+</details>
 </div>

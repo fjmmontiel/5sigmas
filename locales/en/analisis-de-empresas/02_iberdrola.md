@@ -6,7 +6,7 @@ lang: en
 date: 2026-12-03
 video_date: 2026-12-04
 video_takeaways:
-  - "Iberdrola reported 10.7 million meters in Spain at the end of STAR."
+  - "When STAR ended in 2018, Iberdrola reported 10.7 million digital meters in Spain."
   - "MeteoFlow adapts forecasts to each renewable generation site."
   - "The reported response time in Brazil does not isolate the effect of AI."
 ---

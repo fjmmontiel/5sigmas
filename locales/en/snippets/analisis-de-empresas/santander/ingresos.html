@@ -1,44 +1,29 @@
 <div class="santander-ingresos" data-demo="santander-ingresos" data-anim-fullscreen="on" data-anim-contrast="force">
 <style>
-@scope (.santander-ingresos) {
- :scope { --paper:#fff8f8; --ink:#17263d; --navy:#8a2521; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
- h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
- p { margin:.6rem 0; line-height:1.42; }
-
- fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
- legend { font-weight:700; margin-bottom:.55rem; }
- label { position:relative; cursor:pointer; display:flex; }
- input { position:absolute; opacity:0; width:1px; height:1px; }
- label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
- input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
- input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
- .case { display:none; flex-basis:100%; min-width:0; }
- fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
- .scale { display:flex; justify-content:space-between; font-size:.75rem; }
- .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
- .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
- .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
- .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
- @media(prefers-reduced-motion:no-preference) { .bar { animation:santander-ingresos-reveal .38s ease-out both; } }
-
-}
-[data-md-color-scheme="slate"] .santander-ingresos { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
-@keyframes santander-ingresos-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
-
- @scope (.santander-ingresos) {
- .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
- .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
- }
-
- @scope (.santander-ingresos) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
+[data-demo="santander-ingresos"] { box-sizing:border-box; display:block; width:100%; margin:0; padding:clamp(16px,3vw,32px); background:var(--md-default-bg-color,#fff); color:var(--md-default-fg-color,#14213a); --axis:color-mix(in srgb,currentColor 23%,transparent); --focus:#324ab2; --alt:#007567; font:inherit; font-size:16px; line-height:1.4; overflow-wrap:anywhere; }
+[data-md-color-scheme="slate"] [data-demo="santander-ingresos"] { --focus:#97c8ff; --alt:#63dec8; }
+[data-demo="santander-ingresos"] * { box-sizing:border-box; }
+[data-demo="santander-ingresos"] .kicker { font-size:13px; font-weight:750; color:var(--focus); letter-spacing:.06em; text-transform:uppercase; }
+[data-demo="santander-ingresos"] h3 { font-size:clamp(23px,3vw,34px); font-weight:750; letter-spacing:-.03em; line-height:1.12; margin:7px 0 20px; text-wrap:balance; }
+[data-demo="santander-ingresos"] p { margin:10px 0; }
+[data-demo="santander-ingresos"] .note { border-top:1px solid var(--axis); padding-top:14px; margin:18px 0 0; }
+[data-demo="santander-ingresos"] details[data-proof] { font-size:15px; line-height:1.5; margin:16px 0 0; padding:0; border:0; border-top:1px solid var(--axis); border-radius:0; box-shadow:none; background:none; color:inherit; }
+[data-demo="santander-ingresos"] details[data-proof] > summary { cursor:pointer; padding:14px 0 6px; margin:0; background:none; border:0; color:var(--focus); font-size:15px; font-weight:700; list-style:revert; display:list-item; }
+[data-demo="santander-ingresos"] details[data-proof] > summary::before, [data-demo="santander-ingresos"] details[data-proof] > summary::after { display:none; }
+[data-demo="santander-ingresos"] details[data-proof] a { color:var(--focus); text-decoration:underline; }
+[data-demo="santander-ingresos"] .measure { display:flex; text-align:left; justify-content:space-between; gap:1em; }
+[data-demo="santander-ingresos"] .measure b { white-space:nowrap; }
+[data-demo="santander-ingresos"] .track { height:16px; background:var(--axis); margin:4px 0 15px; }
+[data-demo="santander-ingresos"] .track span { background:var(--focus); display:block; height:100%; }
+[data-demo="santander-ingresos"] .track:last-of-type span { background:var(--alt); }
 </style>
-<h3>What makes up underlying income</h3>
-<p>Santander Group · First nine months of 2025 and 2026, in millions of euros.</p>
-<div class="ledger"><div>Net interest income<strong>31,599 → 34,614</strong>Interest earned less interest paid.</div><div>Net fee income<strong>9,462 → 10,349</strong>Service income after fee expenses.</div><div>Other<strong>2,182 → 1,844</strong>Remaining underlying income.</div><div>Total<strong>43,243 → 46,807</strong>Denominator of the efficiency ratio.</div></div>
+<div class="kicker">Santander · Underlying income</div>
+<h3>What goes into the efficiency ratio?</h3>
+<div class="measure"><span>9M 2025</span><b>€43,243m</b></div><div class="track"><span style="width:86.486%"></span></div><div class="measure"><span>9M 2026</span><b>€46,807m</b></div><div class="track"><span style="width:93.614%"></span></div>
+<p class="note">Underlying income is the denominator. Net interest income and net fees rose in the first nine months of 2026.</p>
+<details data-proof>
+<summary>Breakdown in millions of euros</summary>
+<p>From 9M25 to 9M26, net interest income rose from 31,599 to 34,614 and net fee income from 9,462 to 10,349. Other income fell from 2,182 to 1,844. The bars use a common zero to €50 billion scale.</p><p>Net interest income deducts interest paid from interest earned. Net fee income deducts the related fee expenses.</p>
+
+</details>
 </div>

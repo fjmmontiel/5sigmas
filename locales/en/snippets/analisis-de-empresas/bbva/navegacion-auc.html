@@ -76,17 +76,18 @@
 <figure class="bbva-auc" aria-labelledby="bbva-auc-title">
 <p class="type">Documented fact</p>
 <h3 id="bbva-auc-title">Decoder-MEAN had the highest AUC in this test</h3>
-<p class="intro">A BBVA model estimates who will take out a product. AUC measures how well it distinguishes those who take one out from those who do not.</p>
+<p class="intro">AUC measures how well the model distinguishes future buyers from non-buyers.</p>
 <div class="plot">
-<div class="heading"><span>AUC · three navigation representations · zoomed 0.86–0.90</span></div>
+<div class="heading"><span>AUC · expanded scale 0.86–0.90</span></div>
 <div class="methods" role="list">
 <div role="listitem" class="row"><span class="name">Handcrafted navigation features</span><span class="track" aria-hidden="true"><i class="mark" style="--x:25.00%"></i></span><span class="auc">0.8700</span></div>
 <div role="listitem" class="row"><span class="name">Word2Vec</span><span class="track" aria-hidden="true"><i class="mark" style="--x:49.2500%"></i></span><span class="auc">0.8797</span></div>
 <div role="listitem" class="row focus"><span class="name">Decoder-MEAN</span><span class="track" aria-hidden="true"><i class="mark" style="--x:83.7500%"></i></span><span class="auc">0.8935</span></div></div>
 <div class="row axis" aria-hidden="true"><span class="ticks"><span class="" style="--tick:0%">0.86</span><span class="tick-minor" style="--tick:25%">0.87</span><span class="" style="--tick:50%">0.88</span><span class="tick-minor" style="--tick:75%">0.89</span><span class="" style="--tick:100%">0.90</span></span></div></div>
-<p class="caveat">The comparison keeps the demographic and financial inputs in every configuration. One bank and one temporal evaluation, with no confidence intervals. The study measures predictive performance. It does not estimate additional take-up or returns.</p>
+<p class="caveat">A higher AUC alone cannot tell us whether the offer generates extra sales or profit.</p>
 <p class="source"><a href="https://thebal.ai/mfmb2026/papers/mfmb2026-1265.pdf?v=20261104#page=4">Medina Sánchez et al., MFMB/ICAIF, 15 Nov 2026 · Table 3</a></p>
 <details><summary>Data and method</summary>
+<p>The three ways of representing browsing activity use the same demographic and financial inputs. The test covers one bank and one evaluation period. No confidence intervals were reported.</p>
 <p>The evaluation data are held by the bank. The target, LightGBM estimator, hyperparameters and protocol stayed fixed. The model was tested on previously unseen customers and later dates.</p>
 <table><thead><tr><th scope="col">Configuration</th><th scope="col">AUC</th></tr></thead><tbody><tr><td>Base without navigation data</td><td>0.8659</td></tr><tr><td>Handcrafted navigation features</td><td>0.8700</td></tr><tr><td>Word2Vec</td><td>0.8797</td></tr><tr><td>Decoder-MEAN</td><td>0.8935</td></tr></tbody></table></details></figure>
 </div>
