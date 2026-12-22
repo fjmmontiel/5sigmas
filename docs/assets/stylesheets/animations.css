@@ -300,7 +300,7 @@
     line-height: 1.45;
     font-weight: 700;
 }
-.md-typeset details.eval-worked {
+:is(.md-typeset, .anim-shell-modal) details.eval-worked {
     box-shadow: none;
     background: transparent;
     border: 0;
@@ -308,17 +308,17 @@
     margin: .6rem 0 0;
     color: inherit;
 }
-.md-typeset details.eval-worked > summary {
+:is(.md-typeset, .anim-shell-modal) details.eval-worked > summary {
     margin: 0;
     padding: .65rem 2rem .65rem .65rem;
     background: color-mix(in srgb, currentColor 6%, transparent);
     font-size: .8rem;
     line-height: 1.35;
 }
-.md-typeset details.eval-worked > summary::before { display: none; }
-.md-typeset details.eval-worked > summary:focus-visible { outline: 2px solid currentColor; }
-.md-typeset details.eval-worked[open] > summary { margin-bottom: .7rem; }
-.md-typeset .eval-worked :is(span,b,strong,p,small,a,div,i) {
+:is(.md-typeset, .anim-shell-modal) details.eval-worked > summary::before { display: none; }
+:is(.md-typeset, .anim-shell-modal) details.eval-worked > summary:focus-visible { outline: 2px solid currentColor; }
+:is(.md-typeset, .anim-shell-modal) details.eval-worked[open] > summary { margin-bottom: .7rem; }
+:is(.md-typeset, .anim-shell-modal) .eval-worked :is(span,b,strong,p,small,a,div,i) {
     font-size: max(.68rem, 13px);
     line-height: 1.4;
     overflow-wrap: anywhere;
@@ -340,7 +340,7 @@
     .eval-map .steps > span { padding: .5rem 0; font-size: .86rem; }
     .eval-map .lesson { font-size: .8rem; }
 }
-.md-typeset .eval-map .evc-stage {
+:is(.md-typeset, .anim-shell-modal) .eval-map .evc-stage {
     display: block;
     padding: 0;
     min-height: 0;
@@ -350,10 +350,10 @@
     grid-column: 1;
     grid-row: auto;
 }
-.md-typeset .eval-map .evc-stage > summary { padding-block: .45rem; }
-.md-typeset .eval-map .evc-stage > :not(summary) { padding: .25rem .55rem; }
-.md-typeset .eval-map .evc-stage .evc-tags { justify-content: flex-start; }
-.md-typeset .eval-map .evc-stage .evc-tags span { white-space: normal; }
+:is(.md-typeset, .anim-shell-modal) .eval-map .evc-stage > summary { padding-block: .45rem; }
+:is(.md-typeset, .anim-shell-modal) .eval-map .evc-stage > :not(summary) { padding: .25rem .55rem; }
+:is(.md-typeset, .anim-shell-modal) .eval-map .evc-stage .evc-tags { justify-content: flex-start; }
+:is(.md-typeset, .anim-shell-modal) .eval-map .evc-stage .evc-tags span { white-space: normal; }
 
 /* The worked calculation stays visible alongside its area model. */
 .eval-map .rct-example, .eval-map .rct-steps {
@@ -378,13 +378,13 @@
 .eval-map .rct-example small { grid-column: 1/-1; }
 .eval-map .rct-example strong { font-size: .83rem; }
 .eval-map text { font-family: var(--md-text-font-family, inherit); }
-.md-typeset [data-demo^="topic-"] > [class$="-head"]:has(+ .eval-map) > [class$="-kicker"] {
+:is(.md-typeset, .anim-shell-modal) [data-demo^="topic-"] > [class$="-head"]:has(+ .eval-map) > [class$="-kicker"] {
     font-size: .64rem;
     line-height: 1.4;
 }
 [data-demo^="topic-"]:has(> .eval-map) { container-type: inline-size; }
 @container (min-width: 711px) {
-    .md-typeset :is(.tac-wrap, .res-wrap, .pit-wrap) > .eval-map {
+    :is(.md-typeset, .anim-shell-modal) :is(.tac-wrap, .res-wrap, .pit-wrap) > .eval-map {
         grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
         gap: 2rem;
     }
@@ -407,3 +407,17 @@
 }
 .eval-worked .pit-flow i { justify-self: center; transform: rotate(90deg); }
 .eval-map .rct-step--answer strong { color: var(--map-green); }
+
+/* Keep the diagram's reading width when the modal adds its own frame. */
+@media (max-width: 480px) {
+    .anim-shell-modal__body:has(.eval-map) { padding: 0; }
+    .anim-shell-modal__body .anim-brand-shell:has(.eval-map) {
+        padding-inline: 0;
+        border: 0;
+        box-shadow: none;
+    }
+}
+.anim-shell-modal details.eval-worked > summary {
+    cursor: pointer;
+    padding-inline-end: .65rem;
+}
