@@ -2,7 +2,7 @@
 
   <div class="pat-hd">
     <div class="pat-title">Más allá del Transformer: tres problemas, tres respuestas</div>
-    <div class="pat-sub">Mamba, Titans y enfoques de aprendizaje continuo atacan límites distintos del Transformer. No son sustitutos generales: son soluciones a problemas concretos.</div>
+    <div class="pat-sub">¿Qué se pierde al comprimir el contexto?</div>
   </div>
 
   <!-- Staged revelation tabs -->
@@ -20,17 +20,17 @@
         <div class="pat-card pat-card--problem">
           <div class="pat-card-tag">LIMITACIÓN DEL TRANSFORMER</div>
           <div class="pat-card-sym">O(N²)</div>
-          <div class="pat-card-body">La autoatención tiene coste cuadrático. Al doblar el contexto, el cómputo se cuadruplica. Para secuencias largas (audio, genómica, documentos extensos), el Transformer es prohibitivamente caro.</div>
+          <div class="pat-card-body">El doble de tokens implica cuatro veces más pares que comparar en atención completa.</div>
         </div>
         <div class="pat-card pat-card--idea">
           <div class="pat-card-tag">IDEA NUEVA</div>
           <div class="pat-card-sym">SSM</div>
-          <div class="pat-card-body">Los State Space Models procesan tokens en un estado oculto compacto que se actualiza en cada paso. Coste lineal O(N). Mamba añade selectividad: el estado decide qué información retener en cada momento.</div>
+          <div class="pat-card-body">Mamba decide qué retener al actualizar un estado compacto por token. El coste crece con N.</div>
         </div>
         <div class="pat-card pat-card--tradeoff">
           <div class="pat-card-tag">TRADEOFF</div>
           <div class="pat-card-sym">±</div>
-          <div class="pat-card-body">Eficiente en secuencias largas, pero el estado oculto es comprimido: puede perder dependencias a largo plazo que la atención completa captaría. Menos expresivo en tareas donde importa cada relación entre tokens.</div>
+          <div class="pat-card-body">El procesamiento es lineal. Un detalle lejano puede perderse en el resumen.</div>
         </div>
       </div>
     </div>

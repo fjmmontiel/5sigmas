@@ -1,7 +1,7 @@
 <div class="prl-wrap" data-demo="04-prior-linguistico">
   <div class="prl-hd">
-    <div class="prl-title">Prior lingüístico: responder por probabilidad, no por evidencia</div>
-    <div class="prl-sub">La tendencia de los modelos a generar respuestas estadísticamente probables dado el texto de la pregunta, con independencia del contenido real de la imagen.</div>
+    <div class="prl-title">¿En qué se fija el modelo al responder?</div>
+    <div class="prl-sub">Compara la imagen con la respuesta más frecuente.</div>
   </div>
 
   <div class="prl-tabs">
@@ -14,13 +14,22 @@
   <div class="prl-panel" data-panel="1">
     <div class="prl-panel-inner">
       <div class="prl-def">
-        <div class="prl-def-label">Qué es el prior lingüístico</div>
-        <div class="prl-def-text">Durante el preentrenamiento, el modelo aprende distribuciones de respuesta para cada tipo de pregunta. Esas distribuciones actúan como atajos: ante preguntas cuya respuesta es muy predecible, el modelo la genera directamente desde el prior sin necesitar la imagen.</div>
+        <div class="prl-def-label">Atajo aprendido</div>
+        <div class="prl-def-text">Si casi siempre responde «blanco», ¿mira el coche?</div>
       </div>
 
       <div class="prl-dist-label">¿De qué color es el coche?</div>
+      <svg viewBox="0 0 220 70" width="220" height="70" role="img" aria-label="Coche rojo visto de perfil" style="display:block;max-width:100%;margin:auto">
+        <path d="M5 56H215" stroke="currentColor" opacity=".35"/>
+        <path d="M20 50V35Q20 29 28 28L57 24L77 8Q81 5 88 5H135Q142 5 148 11L165 28L192 33Q201 35 201 43V51Z" fill="#db3739"/>
+        <path d="M69 25L83 11H108V25ZM115 11H136L153 25H115Z" fill="#e2f1fb"/>
+        <path d="M24 37H38M183 39H197" stroke="#ffe0a6" stroke-width="5"/>
+        <circle cx="56" cy="50" r="13" fill="#202738" stroke="#e2e8f0" stroke-width="2"/>
+        <circle cx="163" cy="50" r="13" fill="#202738" stroke="#e2e8f0" stroke-width="2"/>
+        <path d="M56 50h.1M163 50h.1" stroke="#bbc7d1" stroke-width="11" stroke-linecap="round"/>
+      </svg>
       <div class="prl-dist-wrap">
-        <div class="prl-dist-note">Distribución de respuesta aprendida (sin ver la imagen)</div>
+        <div class="prl-dist-note">Ejemplo sin imagen · respuestas frecuentes</div>
         <div class="prl-bars">
           <div class="prl-bar-row">
             <div class="prl-bar-label">blanco</div>
@@ -55,13 +64,13 @@
         </div>
         <div class="prl-dist-verdict">
           <div class="prl-verdict-tag">Resultado</div>
-          <div class="prl-verdict-text">El modelo responde <strong>"blanco"</strong> aunque el coche de la imagen sea rojo. Cuando el prior es suficientemente fuerte, el modelo no necesita consultar la imagen para generar la respuesta más probable.</div>
+          <div class="prl-verdict-text">Responde <strong>«blanco»</strong>. El coche es rojo.</div>
         </div>
       </div>
 
       <div class="prl-effect">
-        <div class="prl-effect-label">Por qué es difícil de detectar</div>
-        <div class="prl-effect-text">El error es invisible cuando la distribución estadística coincide con la distribución de respuestas correctas. En benchmarks donde la mayoría de los coches son blancos o grises, un modelo sin visión real puede obtener puntuaciones altas usando solo el prior.</div>
+        <div class="prl-effect-label">Cómo comprobarlo</div>
+        <div class="prl-effect-text">Cambia solo el color. Si repite la respuesta, prueba también sin imagen.</div>
       </div>
     </div>
   </div>

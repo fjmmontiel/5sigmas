@@ -1,7 +1,7 @@
 <div class="da-wrap" data-demo="02-datos-alineamiento">
   <div class="da-hd">
     <div class="da-title">Progresión del entrenamiento multimodal</div>
-    <div class="da-sub">Tres etapas con requisitos de datos distintos. Los fallos de cada etapa se propagan a las siguientes: datos ruidosos en la base producen representaciones frágiles que el ajuste fino no puede corregir.</div>
+    <div class="da-sub">Un pie de foto equivocado enseña una asociación equivocada.</div>
   </div>
 
   <div class="da-tabs">
@@ -12,7 +12,7 @@
 
   <!-- TAB 1: Preentrenamiento con pares -->
   <div class="da-panel" data-panel="1">
-    <div class="da-stage-badge da-stage-badge--blue">Preentrenamiento con pares imagen-texto</div>
+    <div class="da-stage-badge da-stage-badge--blue">Pares de imagen y texto</div>
     <div class="da-p1-layout">
       <div class="da-contrastive">
         <div class="da-ct-title">Aprendizaje contrastivo</div>
@@ -34,7 +34,7 @@
                 <text x="60" y="10" font-size="8" fill="#26A69A" font-family="'Courier New',monospace" text-anchor="middle">↔ cerca</text>
               </svg>
             </div>
-            <div class="da-ct-action da-ct-action--ok">sim(v<sub>I</sub>, v<sub>T</sub>) ↑ — acercar en el espacio</div>
+            <div class="da-ct-action da-ct-action--ok">sim(v<sub>I</sub>, v<sub>T</sub>) ↑</div>
           </div>
 
           <div class="da-ct-pair da-ct-pair--bad">
@@ -54,19 +54,19 @@
                 <text x="60" y="10" font-size="8" fill="#e04c4c" font-family="'Courier New',monospace" text-anchor="middle">↔ lejos</text>
               </svg>
             </div>
-            <div class="da-ct-action da-ct-action--bad">sim(v<sub>I</sub>, v<sub>T'</sub>) ↓ — alejar en el espacio</div>
+            <div class="da-ct-action da-ct-action--bad">sim(v<sub>I</sub>, v<sub>T'</sub>) ↓</div>
           </div>
         </div>
         <div class="da-ct-scale">
           <span class="da-scale-tag">CLIP</span> 400M pares ·
-          <span class="da-scale-tag">ALIGN</span> 1.800M pares — alta escala, baja precisión por par
+          <span class="da-scale-tag">ALIGN</span> 1.800 M de pares
         </div>
       </div>
 
       <div class="da-p1-risk-col">
         <div class="da-risk-block">
-          <div class="da-risk-title">Qué sale bien</div>
-          <div class="da-risk-body">Categorías frecuentes aprenden representaciones sólidas. "perro", "ciudad", "comida" aparecen millones de veces en combinaciones distintas.</div>
+          <div class="da-risk-title">Muchas muestras</div>
+          <div class="da-risk-body">«Perro» aparece junto a distintas razas.</div>
           <div class="da-bar-row">
             <span class="da-bar-label">Categorías frecuentes</span>
             <div class="da-bar-track"><div class="da-bar-fill da-bar-fill--good" style="width:88%"></div></div>
@@ -74,8 +74,8 @@
           </div>
         </div>
         <div class="da-risk-block da-risk-block--danger">
-          <div class="da-risk-title">Qué falla</div>
-          <div class="da-risk-body">Pares ruidosos (pie de foto irrelevante, imagen de contexto) y categorías infrecuentes producen representaciones frágiles que el ajuste fino no puede corregir.</div>
+          <div class="da-risk-title">Pocas muestras</div>
+          <div class="da-risk-body">Un pie incorrecto pesa más si la raza aparece poco.</div>
           <div class="da-bar-row">
             <span class="da-bar-label">Categorías raras</span>
             <div class="da-bar-track"><div class="da-bar-fill da-bar-fill--bad" style="width:28%"></div></div>
@@ -86,7 +86,7 @@
     </div>
     <div class="da-cascade">
       <span class="da-cascade-icon">⤷</span>
-      Datos ruidosos aquí → representaciones frágiles → el ajuste fino trabaja sobre una base débil
+      Comprueba si distingue dos razas parecidas.
     </div>
   </div>
 
@@ -857,6 +857,11 @@
   .da-scope-divider { width: 100%; height: 1px; }
   .da-sources { flex-direction: column; }
   .da-source-vs { justify-content: center; }
+}
+@media (max-width: 600px) {
+  .da-triple { flex-direction: column; }
+  .da-triple-item { width: 100%; min-width: 0; flex-wrap: wrap; }
+  .da-triple-arrow { transform: rotate(90deg); }
 }
 </style>
 

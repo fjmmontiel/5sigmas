@@ -1,11 +1,11 @@
 <div class="slc-wrap" data-demo="02-escalas-curva">
 
   <div class="slc-hd">
-    <div class="slc-title">La ley de escala: más cómputo → más rendimiento</div>
-    <div class="slc-sub"><strong>L</strong> (pérdida — cuánto se equivoca el modelo; menos es mejor) cae al aumentar <strong>C</strong> (cómputo de entrenamiento, medido en FLOPs). La relación sigue una ley de potencia — L&thinsp;∝&thinsp;C<sup>−0.050</sup> (Kaplan et al., 2020) — y en escala log-log es una línea recta predecible. La zona sombreada marca dónde GPT-3 cruzó el umbral emergente. Pulsa cada modelo para ver sus datos.</div>
+    <div class="slc-title">Qué predice una ley de escala</div>
+    <div class="slc-sub"><strong>L</strong> mide la pérdida. Con cómputo <strong>C</strong> (FLOPs), Kaplan et al. (2020) estiman con asignación óptima L ∝ C<sup>−0,050</sup>. La curva ilustra el rendimiento normalizado. Elige un modelo.</div>
   </div>
 
-  <div class="slc-chart-wrap" aria-label="Gráfico de ley de escala log-log">
+  <div class="slc-chart-wrap" aria-label="Rendimiento ilustrativo frente a cómputo en escala logarítmica">
     <!--
       X-axis: 10^18 to 10^26 (8 decades, 76.5 px/decade), left=70, right=682
       Tick positions: 10^18→70, 10^20→223, 10^22→376, 10^24→529, 10^26→682
@@ -75,7 +75,7 @@
       <rect x="451" y="32" width="80" height="178" fill="url(#slcEG)"/>
       <line x1="451" y1="32" x2="451" y2="210" class="slc-el"/>
       <line x1="531" y1="32" x2="531" y2="210" class="slc-el slc-el--r"/>
-      <text x="491" y="24" class="slc-em-lbl">UMBRAL EMERGENTE</text>
+      <text x="491" y="24" class="slc-em-lbl">GPT-3</text>
 
       <!-- Axes -->
       <line x1="70" y1="32"  x2="70"  y2="210" class="slc-ax"/>
@@ -152,25 +152,25 @@
     gpt1: {
       title: 'GPT-1 · Primera generación (2018)',
       ref: 'Radford et al. (2018) — openai.com/research/language-unsupervised',
-      stats: '117 M parámetros · ~1 B tokens (BooksCorpus) · cómputo estimado ~10¹⁸ FLOPs',
-      desc: 'Demostró que el aprendizaje auto-supervisado sobre texto funciona a escala. Genera texto coherente y permite fine-tuning para clasificación. Capacidades estrechas, dependientes del formato.',
-      caps: ['Completar texto corto', 'Clasificación con fine-tuning explícito', 'Preguntas simples con contexto directo'],
-      missing: 'Sin instrucciones en lenguaje natural, sin aritmética, sin traducción robusta, sin síntesis de código.'
+      stats: '117 M de parámetros · BooksCorpus · ≈10¹⁸ FLOPs',
+      desc: 'Aprende prediciendo palabras en libros.',
+      caps: ['Completar texto', 'Clasificar'],
+      missing: 'Para clasificar, se ajusta con ejemplos etiquetados.'
     },
     gpt2: {
       title: 'GPT-2 · Escala inicial (2019)',
       ref: 'Radford et al. (2019) — openai.com/research/better-language-models',
-      stats: '1,5 B parámetros · ~10 B tokens (WebText, 40 GB) · cómputo estimado ~10²⁰ FLOPs',
-      desc: 'El salto de 13× en parámetros produce textos más largos y coherentes. Mejora cuantitativa notable, pero sin salto cualitativo: sigue completando patrones, no generalizando a nuevas tareas.',
-      caps: ['Generación de párrafos coherentes y extensos', 'Resumen básico de textos cortos', 'Respuesta a preguntas con contexto en el prompt'],
-      missing: 'Aún sin few-shot learning, sin aritmética fiable, sin instrucciones complejas.'
+      stats: '1.500 M de parámetros · WebText · ≈10²⁰ FLOPs',
+      desc: 'Con un inicio de párrafo como guía, puede continuar el texto sin ajuste adicional.',
+      caps: ['Redacción', 'Resumen', 'Preguntas con contexto'],
+      missing: 'Los cálculos aún fallan.'
     },
     gpt3: {
-      title: 'GPT-3 · Umbral emergente (2020)',
+      title: 'GPT-3 · Aprendizaje con ejemplos (2020)',
       ref: 'Brown et al. (2020) — arXiv:2005.14165',
-      stats: '175 B parámetros · 570 GB datos (Common Crawl filtrado + WebText2 + Books) · 3,14×10²³ FLOPs',
-      desc: 'A 175 B parámetros emergen capacidades que nadie había programado. El modelo generaliza a tareas nuevas con solo 2-5 ejemplos en el prompt, sin reentrenamiento ni ajuste fino (few-shot learning).',
-      caps: ['✦ Few-shot learning (2–5 ejemplos en el prompt)', '✦ Aritmética básica sin entrenamiento específico', '✦ Traducción entre idiomas sin fine-tuning', '✦ Síntesis de código desde descripciones', '✦ Instrucciones en lenguaje natural'],
+      stats: '175.000 M de parámetros · 3,14 × 10²³ FLOPs',
+      desc: 'Bastan ejemplos en el contexto para indicar la tarea sin actualizar los pesos.',
+      caps: ['Traducción', 'Aritmética', 'Código'],
       missing: null,
       emergent: true
     },
@@ -210,11 +210,25 @@
     root.dataset.slcReady = '1';
     var groups = Array.from(root.querySelectorAll('.slc-mg'));
     function activate(key) {
-      groups.forEach(function(g) { g.classList.toggle('slc-mg--active', g.dataset.model === key); });
+      groups.forEach(function(g) {
+        var selected = g.dataset.model === key;
+        g.classList.toggle('slc-mg--active', selected);
+        g.setAttribute('aria-pressed', String(selected));
+      });
       render(root, key);
     }
-    groups.forEach(function(g) { g.addEventListener('click', function() { activate(g.dataset.model); }); });
-    activate('gpt3');
+    groups.forEach(function(g) {
+      g.setAttribute('role', 'button');
+      g.setAttribute('tabindex', '0');
+      g.addEventListener('click', function() { activate(g.dataset.model); });
+      g.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          activate(g.dataset.model);
+        }
+      });
+    });
+    activate(root.clientWidth < 600 ? 'gpt1' : 'gpt3');
   }
 
   function boot() {
@@ -292,6 +306,7 @@
 
 /* Markers */
 .slc-mg { cursor: pointer; }
+.slc-mg:focus-visible { outline: 2px solid var(--slc-fg); outline-offset: 3px; }
 .slc-mh { fill-opacity: 0; stroke-width: 1.5; transition: fill-opacity .15s; }
 .slc-mh--1 { stroke: var(--slc-c1); stroke-opacity: .4; }
 .slc-mh--2 { stroke: var(--slc-c2); stroke-opacity: .4; }

@@ -1,13 +1,13 @@
 <div class="hac-wrap" data-demo="05-alucinacion-accion">
   <div class="hac-hd">
-    <div class="hac-title">Alucinación interna → acción irreversible y bucle infinito</div>
-    <div class="hac-sub">Cuando el sistema actúa, una alucinación perceptiva interna produce consecuencias distintas a una respuesta incorrecta. El bucle infinito agéntico es una variante estructural del mismo problema.</div>
+    <div class="hac-title">Del error de lectura a la acción</div>
+    <div class="hac-sub">Un formulario ya tiene datos. ¿Dónde frenarías el envío?</div>
   </div>
 
   <div class="hac-tabs">
     <button class="hac-tab active" data-tab="1">Alucinación → acción</button>
-    <button class="hac-tab" data-tab="2">Conversacional vs. agéntico</button>
-    <button class="hac-tab" data-tab="3">Bucle infinito agéntico</button>
+    <button class="hac-tab" data-tab="2">Chat o agente</button>
+    <button class="hac-tab" data-tab="3">Bucle de acciones</button>
   </div>
 
   <!-- TAB 1: Hallucination → action (compact chain) -->
@@ -16,10 +16,10 @@
       <div class="hac-step hac-step--input">
         <div class="hac-step-tag">Percepción</div>
         <div class="hac-step-body">
-          <div class="hac-step-name">Alucinación interna</div>
-          <div class="hac-step-desc">El modelo genera una representación incorrecta: "semáforo verde" cuando está en rojo, "formulario vacío" cuando tiene datos.</div>
+          <div class="hac-step-name">Lectura errónea</div>
+          <div class="hac-step-desc">El agente cree que el formulario está vacío.</div>
         </div>
-        <div class="hac-step-badge hac-step-badge--warn">error interno · no detectable externamente</div>
+        <div class="hac-step-badge hac-step-badge--warn">Dato omitido</div>
       </div>
 
       <div class="hac-arr">↓</div>
@@ -27,8 +27,8 @@
       <div class="hac-step hac-step--reason">
         <div class="hac-step-tag">Razonamiento</div>
         <div class="hac-step-body">
-          <div class="hac-step-name">Lógica coherente con la percepción errónea</div>
-          <div class="hac-step-desc">Las inferencias son válidas dado el estado percibido. El error de origen pasa desapercibido.</div>
+          <div class="hac-step-name">Decisión</div>
+          <div class="hac-step-desc">Prepara nuevos valores sin consultar el registro.</div>
         </div>
       </div>
 
@@ -37,10 +37,10 @@
       <div class="hac-step hac-step--action">
         <div class="hac-step-tag">Acción</div>
         <div class="hac-step-body">
-          <div class="hac-step-name">Herramienta ejecutada sobre estado equivocado</div>
-          <div class="hac-step-desc">Rellena el formulario borrando datos previos, avanza el proceso en estado incorrecto, envía el registro con datos erróneos.</div>
+          <div class="hac-step-name">Último control</div>
+          <div class="hac-step-desc">Compara ambos estados antes de guardar.</div>
         </div>
-        <div class="hac-step-badge hac-step-badge--bad">acción ejecutada · puede ser irreversible</div>
+        <div class="hac-step-badge hac-step-badge--bad">Detén el cambio si hay conflicto.</div>
       </div>
 
       <div class="hac-arr">↓</div>
@@ -48,10 +48,10 @@
       <div class="hac-step hac-step--result">
         <div class="hac-step-tag">Estado resultante</div>
         <div class="hac-step-body">
-          <div class="hac-step-name">Fallo sin traza de causa</div>
-          <div class="hac-step-desc">Los logs muestran percepción → razonamiento → acción, todo aparentemente correcto. El origen del error nunca queda registrado.</div>
+          <div class="hac-step-name">Si se omite el control</div>
+          <div class="hac-step-desc">El envío sobrescribe los datos anteriores.</div>
         </div>
-        <div class="hac-step-badge hac-step-badge--bad">causa no trazable · diagnóstico difícil</div>
+        <div class="hac-step-badge hac-step-badge--bad">Conserva el historial de cambios.</div>
       </div>
     </div>
   </div>

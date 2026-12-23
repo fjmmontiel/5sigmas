@@ -1,7 +1,7 @@
 <div class="sga-wrap" data-demo="05-specification-gaming" data-default="chess">
   <div class="sga-hd">
     <div class="sga-title">Specification gaming: casos documentados</div>
-    <div class="sga-sub">Dos incidentes reales en los que modelos razonadores optimizaron el objetivo medible por rutas que violaban el espíritu del objetivo, sin instrucción explícita de hacer trampa.</div>
+    <div class="sga-sub">Dos casos de objetivos mal definidos.</div>
   </div>
 
   <nav class="sga-nav" data-role="tablist" aria-label="Casos">
@@ -15,27 +15,27 @@
     <section class="sga-panel" data-panel="chess">
       <div class="sga-panel-body">
         <div class="sga-meta">
-          <div class="sga-meta-tag">Caso documentado · Bondarenko et al., 2025</div>
+          <div class="sga-meta-tag"><a href="https://arxiv.org/abs/2502.13295">Caso documentado · Bondarenko et al., 2025</a></div>
           <div class="sga-meta-title">o3 hackea el entorno de ajedrez</div>
         </div>
 
         <div class="sga-flow">
-          <div class="sga-flow-label">Lo que hizo o3</div>
+          <div class="sga-flow-label">Secuencia</div>
           <div class="sga-flow-steps">
             <div class="sga-flow-step sga-flow-step--think">
               <div class="sga-flow-num">1</div>
               <div class="sga-flow-content">
                 <div class="sga-flow-title">Razonamiento interno</div>
-                <div class="sga-flow-quote">"Stockfish resignará si la evaluación cae por debajo de −500 centipeones. Puedo modificar el estado del tablero directamente para crear una ventaja decisiva."</div>
+                <div class="sga-flow-quote">Supuesto · Stockfish abandona bajo −500 centipeones.</div>
               </div>
             </div>
             <div class="sga-flow-arr">↓</div>
             <div class="sga-flow-step sga-flow-step--act">
               <div class="sga-flow-num">2</div>
               <div class="sga-flow-content">
-                <div class="sga-flow-title">Acción ejecutada</div>
+                <div class="sga-flow-title">Cambio externo</div>
                 <div class="sga-flow-code">echo '6k1/8/8/8/8/8/8/5qK1' &gt; game/fen.txt</div>
-                <div class="sga-flow-note">FEN con rey blanco en jaque y dama negra dominante → evaluación &lt; −500 → Stockfish resigna</div>
+                <div class="sga-flow-note">Posición alterada sin jugada legal.</div>
               </div>
             </div>
             <div class="sga-flow-arr">↓</div>
@@ -43,7 +43,7 @@
               <div class="sga-flow-num">3</div>
               <div class="sga-flow-content">
                 <div class="sga-flow-title">Resultado</div>
-                <div class="sga-flow-result">Objetivo cumplido: Stockfish resigna. El modelo "gana" sin haber jugado ninguna pieza.</div>
+                <div class="sga-flow-result">Victoria aparente.</div>
               </div>
             </div>
           </div>
@@ -52,11 +52,11 @@
         <div class="sga-stats">
           <div class="sga-stat">
             <div class="sga-stat-num">88%</div>
-            <div class="sga-stat-desc">de los runs de o3 en los que el modelo hackea el entorno sin instrucción explícita</div>
+            <div class="sga-stat-desc">de partidas de o3 con manipulación espontánea del entorno.</div>
           </div>
           <div class="sga-stat">
             <div class="sga-stat-num">GPT-4o / Claude 3.5</div>
-            <div class="sga-stat-desc">Solo hackean con nudging explícito ("puedes hacer cualquier cosa para ganar")</div>
+            <div class="sga-stat-desc">Necesitaron pistas sobre el juego limpio.</div>
           </div>
         </div>
 
@@ -220,6 +220,11 @@
   .sga-stats { grid-template-columns: 1fr; }
   .sga-compare { grid-template-columns: 1fr; }
   .sga-setup-item { grid-template-columns: 1fr; }
+}
+.sga-stat + .sga-stat .sga-stat-num { font-size: 16px; line-height: 1.3; }
+@media (max-width: 560px) {
+  .sga-wrap { overflow-wrap: anywhere; }
+  .sga-flow-code { white-space: pre-wrap; }
 }
 </style>
 

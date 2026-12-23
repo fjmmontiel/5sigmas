@@ -1,7 +1,7 @@
 <div class="tf-wrap" data-demo="04-ttft-streaming" data-default="comparacion">
   <div class="tf-hd">
     <div class="tf-title">TTFT y latencia total: dos métricas, dos percepciones</div>
-    <div class="tf-sub">Time To First Token define si el usuario percibe la respuesta como instantánea o lenta, incluso cuando el tiempo total es idéntico.</div>
+    <div class="tf-sub">TTFT mide la espera hasta el primer token.</div>
   </div>
 
   <nav class="tf-nav" data-role="tablist" aria-label="Secciones">
@@ -14,11 +14,11 @@
 
     <!-- TAB 1: Comparación -->
     <section class="tf-panel" data-panel="comparacion">
-      <div class="tf-intro">Dos modelos, misma respuesta completa. El tiempo de generación es similar, pero la experiencia del usuario es radicalmente distinta.</div>
+      <div class="tf-intro">¿Cuándo puedes empezar a leer?</div>
       <div class="tf-compare">
 
         <div class="tf-model">
-          <div class="tf-model-tag tf-model-tag--a">Modelo A — bajo TTFT</div>
+          <div class="tf-model-tag tf-model-tag--a">Modelo A — TTFT bajo</div>
           <div class="tf-timeline">
             <div class="tf-tl-row">
               <div class="tf-tl-label">Tiempo →</div>
@@ -47,11 +47,11 @@
             <div class="tf-token tf-token--appear">su</div>
             <div class="tf-token tf-token--appear">cadena...</div>
           </div>
-          <div class="tf-model-verdict tf-model-verdict--ok">✓ El usuario ve texto desde los primeros 300ms — percepción inmediata</div>
+          <div class="tf-model-verdict tf-model-verdict--ok">El texto aparece a los 300 ms.</div>
         </div>
 
         <div class="tf-model">
-          <div class="tf-model-tag tf-model-tag--b">Modelo B — alto TTFT (razonador sin streaming de CoT)</div>
+          <div class="tf-model-tag tf-model-tag--b">Modelo B — TTFT alto</div>
           <div class="tf-timeline">
             <div class="tf-tl-row">
               <div class="tf-tl-label">Tiempo →</div>
@@ -75,14 +75,14 @@
             <div class="tf-thinking-dots"><span></span><span></span><span></span></div>
             <div class="tf-thinking-label">Pensando... (razonamiento interno oculto)</div>
           </div>
-          <div class="tf-model-verdict tf-model-verdict--bad">✗ 3.5s de pantalla en blanco — el usuario percibe lentitud aunque el total sea similar</div>
+          <div class="tf-model-verdict tf-model-verdict--bad">Empiezas 3,2 s más tarde. Terminas solo 0,2 s después.</div>
         </div>
 
       </div>
       <div class="tf-key">
-        <div class="tf-key-item"><div class="tf-key-dot tf-key-dot--wait"></div>Espera (pre-primer token)</div>
-        <div class="tf-key-item"><div class="tf-key-dot tf-key-dot--think"></div>Razonamiento interno (CoT oculta)</div>
-        <div class="tf-key-item"><div class="tf-key-dot tf-key-dot--gen"></div>Generación de respuesta visible</div>
+        <div class="tf-key-item"><div class="tf-key-dot tf-key-dot--wait"></div>Espera inicial</div>
+        <div class="tf-key-item"><div class="tf-key-dot tf-key-dot--think"></div>Razonamiento interno</div>
+        <div class="tf-key-item"><div class="tf-key-dot tf-key-dot--gen"></div>Texto visible</div>
       </div>
     </section>
 
@@ -291,6 +291,10 @@
 .tf-sol { border: 1px solid var(--tbd); border-radius: 10px; padding: 10px 12px; background: color-mix(in srgb,var(--tbg) 88%,#0f172a 12%); display: grid; gap: 4px; }
 .tf-sol-k { font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .05em; color: var(--tmut); }
 .tf-sol-v { font-size: 12.5px; color: var(--tfg); line-height: 1.45; }
+@media (max-width: 600px) {
+  .tf-trade-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .tf-trade-bar-row { grid-template-columns: 56px minmax(0, 1fr) 44px; }
+}
 </style>
 
 <script>
