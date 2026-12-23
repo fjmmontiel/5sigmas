@@ -88,13 +88,13 @@
     return el;
   }
 
-  function renderChart(series) {
+  function renderChart(series, selected = series.points.length - 1) {
     const host = root.querySelector('[data-output="chart"]');
     if (!host) return;
     host.replaceChildren();
-    const width = 920;
-    const height = 400;
-    const margin = { top: 34, right: 34, bottom: 64, left: 58 };
+    const width = Math.max(260, host.clientWidth);
+    const height = width < 560 ? 250 : 340;
+    const margin = { top: 16, right: 18, bottom: 44, left: 54 };
     const innerW = width - margin.left - margin.right;
     const innerH = height - margin.top - margin.bottom;
     const times = series.points.map((p) => Date.parse(`${p.date}T00:00:00Z`));
@@ -131,29 +131,66 @@
     const xDates = [series.points[0].date];
     for (let year = firstYear + 1; year <= lastYear; year += 1) xDates.push(`${year}-01-01`);
     if (series.points[series.points.length - 1].date !== xDates[xDates.length - 1]) xDates.push(series.points[series.points.length - 1].date);
-    Array.from(new Set(xDates)).forEach((date) => {
+    let prevX = -Infinity;
+    Array.from(new Set(xDates)).forEach((date, index) => {
       const xx = x(date);
-      const label = svgNode('text', { x: xx, y: height - 24, 'text-anchor': 'middle', class: 's5-timeline-axis-label' });
+      const last = date === series.points.at(-1).date;
+      if (!last && index && (xx - prevX < 100 || width - margin.right - xx < 100)) return;
+      prevX = xx;
+      const label = svgNode('text', { x: xx, y: height - 12, 'text-anchor': last ? 'end' : index ? 'middle' : 'start', class: 's5-timeline-axis-label' });
       label.textContent = new Intl.DateTimeFormat(locale === 'es' ? 'es-ES' : 'en-US', { year: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${date}T00:00:00Z`));
       svg.appendChild(label);
     });
 
+    const legend = document.createElement('div');
+    legend.className = 's5-timeline-key';
+    const groups = [];
+    function highlight(index) {
+      host.dataset.selectedPoint = String(index);
+      groups.forEach((g, i) => {
+        g.classList.toggle('is-current', i === index);
+        legend.children[i].setAttribute('aria-pressed', String(i === index));
+      });
+    }
     series.points.forEach((point, index) => {
-      const xx = x(point.date);
-      const yy = y(point.score);
-      const group = svgNode('g', { class: 's5-timeline-point', tabindex: '0', role: 'group', 'aria-label': `${point.model}: ${format(point.score)}${series.unit || '%'}, ${formatDate(point.date)}. ${point.conditions}` });
-      const circle = svgNode('circle', { cx: xx, cy: yy, r: 6 });
-      group.appendChild(circle);
-      const score = svgNode('text', { x: xx, y: yy - 13, 'text-anchor': 'middle', class: 's5-timeline-point-score' });
-      score.textContent = `${format(point.score)}${series.unit || '%'}`;
-      group.appendChild(score);
-      const model = svgNode('text', { x: xx, y: yy + (index % 2 === 0 ? 22 : 35), 'text-anchor': 'middle', class: 's5-timeline-point-model' });
-      model.textContent = point.model;
-      group.appendChild(model);
+      const group = svgNode('g', { class: 's5-timeline-point' });
+      const circle = svgNode('circle', { cx: x(point.date), cy: y(point.score), r: 5 });
+      const title = svgNode('title');
+      title.textContent = `${point.model} · ${format(point.score)}${series.unit || '%'} · ${formatDate(point.date)}`;
+      group.append(title, circle);
+      group.addEventListener('click', () => highlight(index));
+      groups.push(group);
       svg.appendChild(group);
-    });
 
-    host.appendChild(svg);
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.title = point.conditions;
+      const date = document.createElement('span');
+      date.textContent = formatDate(point.date);
+      const model = document.createElement('span');
+      model.textContent = point.model;
+      const score = document.createElement('strong');
+      score.textContent = `${format(point.score)}${series.unit || '%'}`;
+      button.append(date, model, score);
+      button.addEventListener('click', () => highlight(index));
+      legend.appendChild(button);
+    });
+    highlight(selected);
+    host.append(svg, legend);
+  }
+
+  const chart = root.querySelector('[data-output="chart"]');
+  if (chart && window.ResizeObserver) {
+    const observer = new ResizeObserver(() => {
+      if (!chart.isConnected) return observer.disconnect();
+      const svg = chart.querySelector('svg');
+      if (!activeSeries || !svg || svg.viewBox.baseVal.width === Math.max(260, chart.clientWidth)) return;
+      const restore = chart.contains(document.activeElement);
+      const index = Number(chart.dataset.selectedPoint);
+      renderChart(activeSeries, index);
+      if (restore) chart.querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+    });
+    observer.observe(chart);
   }
 
   function renderTable(series) {
