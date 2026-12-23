@@ -1,6 +1,6 @@
 {
   "source": "snippets/fundamentos-ia-iag/04-benchmarks-evolucion.html",
-  "source_blob_sha": "bd25a61a17c6a3bb9448730260dee0d1f6882af9",
+  "source_blob_sha": "01d22d23c997cd8089b161e0753ad026ad548d44",
   "replacements": {
     "Cómo medir el progreso hacia AGI": "How to measure progress towards AGI",
     "Ingeniería de software real": "Real-world software engineering",
@@ -97,7 +97,7 @@
     "48,4%": "48.4%",
     "Selecciona una prueba para ver qué tarea mide.": "Choose a benchmark to see what task it measures.",
     " · 500 incidencias de GitHub con pruebas de validación.": " · 500 GitHub issues with validation tests.",
-    ">Qué cambia en SWE-bench Pro<": ">What changes in SWE-bench Pro<"
+    ">Cómo comparar las versiones de SWE-bench<": ">How to compare SWE-bench versions<"
   },
   "forbidden_output_tokens": [
     "Cómo medir el progreso",
