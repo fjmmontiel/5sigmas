@@ -394,6 +394,7 @@
     ui.allow.disabled = !available || privacySignal() || state.pendingChoices > 0 || !navigator.locks || typeof navigator.locks.request !== 'function';
     ui.status.textContent = state.pendingChoices ? copy.pendingChoice : state.storageError ? copy.storageError : privacySignal() ? copy.signal : !available ? copy.unavailable : copy[choice];
     ui.trigger.textContent = copy.settings;
+    ui.trigger.title = copy.settings;
     ui.panel.hidden = !(open || (available && choice === 'unknown') || state.storageError || state.pendingChoices);
     ui.trigger.hidden = !ui.panel.hidden;
     ui.trigger.setAttribute('aria-expanded', String(!ui.panel.hidden));
@@ -547,7 +548,13 @@
       #s5-measurement-privacy button{flex:1;min-width:0;min-height:44px;padding:.5rem .35rem}
       #s5-measurement-privacy button:disabled{opacity:.6;cursor:default}
       #s5-measurement-privacy button:focus-visible,#s5-measurement-preferences:focus-visible,#s5-measurement-privacy summary:focus-visible{outline:3px solid #3367d6;outline-offset:3px}
-      #s5-measurement-preferences{position:fixed;bottom:.5rem;left:.5rem;z-index:999;font-size:.65rem}
+      #s5-measurement-preferences{font-size:.65rem;margin:.5rem}
+      .md-header__inner #s5-measurement-preferences{order:3;flex:none;width:44px;height:44px;margin:0;padding:0;border:0;background:transparent;color:inherit;font-size:0}
+      .md-header__inner #s5-measurement-preferences::before{
+        content:"";display:block;width:22px;height:22px;margin:auto;background:currentColor;
+        mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='black' stroke-width='2' fill='none'%3E%3Cpath d='M12 2 3.5 5.5V11c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5.5Z'/%3E%3Cpath d='m8 11 3 3 5-6'/%3E%3C/svg%3E") center/contain no-repeat;
+      }
+      @media(forced-colors:active){.md-header__inner #s5-measurement-preferences::before{forced-color-adjust:none;background:ButtonText}}
       @media (max-width:600px){
         #s5-measurement-privacy{inset:auto .6rem .6rem;padding:.7rem;font-size:.7rem}
         #s5-measurement-privacy h2{font-size:.85rem}
@@ -578,6 +585,7 @@
     allow.addEventListener('click', () => chooseConsent('granted'));
     deny.addEventListener('click', () => chooseConsent('denied'));
     const trigger = create('button', document.body);
+    document.querySelector('.md-header__inner [data-md-component="palette"]')?.after(trigger);
     trigger.type = 'button';
     trigger.id = 's5-measurement-preferences';
     trigger.setAttribute('aria-controls', panel.id);
