@@ -789,3 +789,54 @@
   .s5-video-embed__frame.is-following,
   .s5-video-watch__player.is-following{transition:none!important;}
 }
+
+/* A still frame remains scrollable by touch and keyboard at each zoom level. */
+button.s5-frame-reader {
+  display: block;
+  margin: .25rem auto;
+  padding: .5rem .7rem;
+  color: var(--md-typeset-a-color);
+  font-weight: 650;
+  font-size: 14px;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  cursor: zoom-in;
+}
+button.s5-frame-reader[hidden] { display: none; }
+body:has(.s5-frame-dialog[open]) { overflow: hidden; }
+.s5-frame-dialog {
+  width: min(96vw, 150vh);
+  max-width: 100vw;
+  max-height: 98dvh;
+  padding: 0;
+  border: none;
+  border-radius: 12px;
+  margin: auto;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+.s5-frame-dialog::backdrop { background: rgb(5 12 27 / 86%); }
+.s5-frame-dialog header {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 6px;
+}
+.s5-frame-dialog button {
+  min-width: 40px;
+  min-height: 44px;
+  padding: 0 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 650;
+  border-radius: 8px;
+}
+.s5-frame-dialog button:last-child { margin-left: auto; }
+.s5-frame-dialog button[aria-pressed="true"] { background: #2548c9; color: white; }
+.s5-frame-dialog > div {
+  max-height: calc(96dvh - 60px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.s5-frame-dialog canvas { display: block; width: 100%; max-width: none; height: auto; }
