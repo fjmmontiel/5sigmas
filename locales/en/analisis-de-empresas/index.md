@@ -208,6 +208,9 @@ hide:
 - [**HSBC** <small>Alerts and bank investigations</small>](europa/hsbc.md)
 
 - [**Chubb** <small>Underwriting · Spotting a misplaced exclusion</small>](europa/chubb.md)
+- [**Zurich** <small>Commercial insurance · Waiting times</small>](europa/zurich.md)
+- [**BNP Paribas** <small>Mortgages · Matching data and cutting delays</small>](europa/bnp-paribas.md)
+- [**Intesa Sanpaolo** <small>Digital Branch · Transfers and repeat calls</small>](europa/intesa-sanpaolo.md)
 - [**Allianz** <small>Claims · Reading, checking and escalating</small>](europa/allianz.md)
 - [**UBS** <small>Red · From searching documents to verifying a response</small>](europa/ubs.md)
 - [**UniCredit** <small>DealSync · Finding counterparties for mid-sized businesses</small>](europa/unicredit.md)
@@ -230,6 +233,9 @@ hide:
 
 <h4 id="sector-europa-energy">Energy and grids</h4>
 
+- [**Omterra (Siemens Energy)** <small>Electric grids · Which repair comes first</small>](europa/siemens-energy.md)
+- [**BP** <small>PlantPulse · Warnings and production downtime</small>](europa/bp.md)
+- [**Enel** <small>Wind · Energy recovered per intervention</small>](europa/enel.md)
 - [**Shell** <small>Predictive maintenance and seismic interpretation</small>](europa/shell.md)
 
 - [**TotalEnergies** <small>The cost of keeping an asset available</small>](europa/totalenergies.md)
