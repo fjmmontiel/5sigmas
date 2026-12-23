@@ -91,6 +91,20 @@ published_routes:
   - analisis-de-empresas/europa/loreal.md
   - analisis-de-empresas/europa/ab-inbev.md
   - analisis-de-empresas/europa/hermes.md
+  - analisis-de-empresas/europa/arm.md
+  - analisis-de-empresas/europa/chubb.md
+  - analisis-de-empresas/europa/accenture.md
+  - analisis-de-empresas/europa/spotify.md
+  - analisis-de-empresas/europa/siemens-energy.md
+  - analisis-de-empresas/europa/zurich.md
+  - analisis-de-empresas/europa/bp.md
+  - analisis-de-empresas/europa/bnp-paribas.md
+  - analisis-de-empresas/europa/enel.md
+  - analisis-de-empresas/europa/intesa-sanpaolo.md
+  - analisis-de-empresas/europa/axa.md
+  - analisis-de-empresas/europa/gsk.md
+  - analisis-de-empresas/europa/equinor.md
+  - analisis-de-empresas/europa/atlas-copco.md
   - analisis-de-empresas/europa/unilever.md
   - analisis-de-empresas/europa/british-american-tobacco.md
   - analisis-de-empresas/europa/richemont.md
@@ -605,6 +619,62 @@ published_files:
   - analisis-de-empresas/sp500/unitedhealth-group-video.jpg
   - analisis-de-empresas/sp500/unitedhealth-group-video-visual-text.vtt
   - analisis-de-empresas/sp500/unitedhealth-group-video-transcript.html
+  - analisis-de-empresas/europa/arm-video.mp4
+  - analisis-de-empresas/europa/arm-video.jpg
+  - analisis-de-empresas/europa/arm-video-visual-text.vtt
+  - analisis-de-empresas/europa/arm-video-transcript.html
+  - analisis-de-empresas/europa/chubb-video.mp4
+  - analisis-de-empresas/europa/chubb-video.jpg
+  - analisis-de-empresas/europa/chubb-video-visual-text.vtt
+  - analisis-de-empresas/europa/chubb-video-transcript.html
+  - analisis-de-empresas/europa/accenture-video.mp4
+  - analisis-de-empresas/europa/accenture-video.jpg
+  - analisis-de-empresas/europa/accenture-video-visual-text.vtt
+  - analisis-de-empresas/europa/accenture-video-transcript.html
+  - analisis-de-empresas/europa/spotify-video.mp4
+  - analisis-de-empresas/europa/spotify-video.jpg
+  - analisis-de-empresas/europa/spotify-video-visual-text.vtt
+  - analisis-de-empresas/europa/spotify-video-transcript.html
+  - analisis-de-empresas/europa/siemens-energy-video.mp4
+  - analisis-de-empresas/europa/siemens-energy-video.jpg
+  - analisis-de-empresas/europa/siemens-energy-video-visual-text.vtt
+  - analisis-de-empresas/europa/siemens-energy-video-transcript.html
+  - analisis-de-empresas/europa/zurich-video.mp4
+  - analisis-de-empresas/europa/zurich-video.jpg
+  - analisis-de-empresas/europa/zurich-video-visual-text.vtt
+  - analisis-de-empresas/europa/zurich-video-transcript.html
+  - analisis-de-empresas/europa/bp-video.mp4
+  - analisis-de-empresas/europa/bp-video.jpg
+  - analisis-de-empresas/europa/bp-video-visual-text.vtt
+  - analisis-de-empresas/europa/bp-video-transcript.html
+  - analisis-de-empresas/europa/bnp-paribas-video.mp4
+  - analisis-de-empresas/europa/bnp-paribas-video.jpg
+  - analisis-de-empresas/europa/bnp-paribas-video-visual-text.vtt
+  - analisis-de-empresas/europa/bnp-paribas-video-transcript.html
+  - analisis-de-empresas/europa/enel-video.mp4
+  - analisis-de-empresas/europa/enel-video.jpg
+  - analisis-de-empresas/europa/enel-video-visual-text.vtt
+  - analisis-de-empresas/europa/enel-video-transcript.html
+  - analisis-de-empresas/europa/intesa-sanpaolo-video.mp4
+  - analisis-de-empresas/europa/intesa-sanpaolo-video.jpg
+  - analisis-de-empresas/europa/intesa-sanpaolo-video-visual-text.vtt
+  - analisis-de-empresas/europa/intesa-sanpaolo-video-transcript.html
+  - analisis-de-empresas/europa/axa-video.mp4
+  - analisis-de-empresas/europa/axa-video.jpg
+  - analisis-de-empresas/europa/axa-video-visual-text.vtt
+  - analisis-de-empresas/europa/axa-video-transcript.html
+  - analisis-de-empresas/europa/gsk-video.mp4
+  - analisis-de-empresas/europa/gsk-video.jpg
+  - analisis-de-empresas/europa/gsk-video-visual-text.vtt
+  - analisis-de-empresas/europa/gsk-video-transcript.html
+  - analisis-de-empresas/europa/equinor-video.mp4
+  - analisis-de-empresas/europa/equinor-video.jpg
+  - analisis-de-empresas/europa/equinor-video-visual-text.vtt
+  - analisis-de-empresas/europa/equinor-video-transcript.html
+  - analisis-de-empresas/europa/atlas-copco-video.mp4
+  - analisis-de-empresas/europa/atlas-copco-video.jpg
+  - analisis-de-empresas/europa/atlas-copco-video-visual-text.vtt
+  - analisis-de-empresas/europa/atlas-copco-video-transcript.html
   - analisis-de-empresas/europa/unilever-video.mp4
   - analisis-de-empresas/europa/unilever-video.jpg
   - analisis-de-empresas/europa/unilever-video-visual-text.vtt

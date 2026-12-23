@@ -11,6 +11,7 @@
     es: {
       allProviders: 'Todos los proveedores',
       models: 'modelos',
+      costComparison: 'Coste por solicitud · USD',
       noModels: 'Ningún modelo cumple estos filtros.',
       frontier: 'frontera precio/inteligencia',
       notFrontier: 'fuera de la frontera',
@@ -48,6 +49,7 @@
     en: {
       allProviders: 'All providers',
       models: 'models',
+      costComparison: 'Cost per request · USD',
       noModels: 'No models match these filters.',
       frontier: 'price/intelligence frontier',
       notFrontier: 'off the frontier',
@@ -176,8 +178,32 @@
     return { state, rows: api.sortModels(filtered, state.sortBy) };
   }
 
+  function renderCostComparison({ cheapest, smartest }) {
+    const panel = root.querySelector('[data-model-snapshot]');
+    if (!panel) return;
+    if (!cheapest) {
+      panel.textContent = strings.noModels;
+      return;
+    }
+    const leaders = [[strings.cheapest, cheapest]];
+    if (smartest === cheapest) leaders[0][0] += ' · ' + strings.highest;
+    else if (smartest) leaders.push([strings.highest, smartest]);
+    const maximum = Math.max(...leaders.map(([, row]) => row.scenario.costPerRequest));
+    panel.innerHTML = `<strong>${escapeHtml(strings.costComparison)}</strong>` + leaders.map(([label, row]) => {
+      const cost = row.scenario.costPerRequest;
+      const share = maximum > 0 ? 100 * cost / maximum : 0;
+      const caption = row === smartest ? label : label + ' · ' + strings.tableIndex;
+      return `<div class="s5-model-comparison">
+        <small>${escapeHtml(caption)} ${escapeHtml(formatNumber(row.intelligence_index, 0))}</small>
+        <b>${escapeHtml(row.model)}</b><span>${escapeHtml(axis.cost.format(cost))}</span>
+        <div aria-hidden="true"><div style="width:${share}%"></div></div>
+      </div>`;
+    }).join('');
+  }
+
   function renderSummary(rows) {
     const summary = api.summary(rows);
+    renderCostComparison(summary);
     const frontierCount = rows.filter((row) => row.on_frontier).length;
     outputs.visibleCount.textContent = formatNumber(summary.count, 0);
     outputs.frontierCount.textContent = formatNumber(frontierCount, 0);
@@ -327,11 +353,13 @@
     }
   }
 
+  let plotWidth = 0;
   function renderChart(rows, state) {
     if (!chart || !chartPoints) return;
     const xMetric = axis[state.xAxis] || axis.cost;
     const yMetric = axis[state.yAxis] || axis.intelligence;
     const drawable = rows.filter((row) => metricValue(row, state.xAxis) !== null && metricValue(row, state.yAxis) !== null);
+    plotWidth = chartPoints.clientWidth;
     const compactPlot = window.matchMedia('(max-width: 640px)').matches;
     const minHeight = compactPlot ? 640 : 560;
     const perModel = compactPlot ? 40 : 34;
@@ -380,7 +408,8 @@
       point.addEventListener('click', () => {
         selectedModelId = row.id;
         renderFocus(row);
-        renderChart(rows, state);
+        for (const other of chartPoints.querySelectorAll('[data-selected]')) delete other.dataset.selected;
+        point.dataset.selected = 'true';
       });
       chartPoints.append(point);
       pointItems.push({ row, point, x, y });
@@ -390,20 +419,17 @@
 
   function shortName(row) {
     const names = {
-      'anthropic-claude-opus-5-5-xhigh': 'Opus 5.5',
-      'anthropic-claude-sonnet-5-5-max': 'Sonnet 5.5',
-      'anthropic-claude-fable-5-1-max': 'Fable 5.1',
-      'openai-gpt-6-astra-max': 'Astra',
-      'openai-gpt-6-1-sol-max': 'Sol 6.1',
+      'anthropic-claude-opus-5-6-max': 'Opus 5.6',
+      'anthropic-claude-sonnet-5-6-max': 'Sonnet 5.6',
+      'anthropic-claude-fable-5-2-max': 'Fable 5.2',
+      'anthropic-claude-haiku-5-5-max': 'Haiku 5.5',
       'openai-gpt-6-luna-max': 'Luna',
-      'openai-gpt-5-6-terra-max': 'Terra',
-      'google-gemini-3-8-flash-high': 'Gemini 3.8',
-      'google-gemini-3-6-flash-high': 'Gemini 3.6',
+      'google-gemini-4-neon-high': '4 Neon',
+      'google-gemini-4-hydrogen-high': '4 Hydrogen',
+      'google-gemini-helium-xhigh': 'Helium',
+      'baidu-ernie-5-5-flash-preview': 'ERNIE 5.5',
+      'mistral-mistral-large-4-high': 'Mistral L4',
       'spacexai-grok-4-7-high': 'Grok 4.7',
-      'deepseek-v4-1-flash-max': 'DeepSeek 4.1',
-      'alibaba-qwen-3-8-max-0902': 'Qwen Max',
-      'alibaba-qwen-3-8-flash-next': 'Qwen Flash',
-      'meta-muse-spark-1-3-max': 'Muse 1.3',
       'xiaomi-mimo-v2-6-pro': 'MiMo 2.6',
       'stepfun-step-5-preview': 'Step 5',
       'zai-glm-5-3-flash': 'GLM 5.3'
@@ -476,10 +502,10 @@
   function render({ trackCompletion = false } = {}) {
     if (!data) return;
     const { state, rows } = activeRows();
+    if (!selectedModelId || !rows.some((row) => row.id === selectedModelId)) selectedModelId = rows[0]?.id || null;
     renderSummary(rows);
     renderChart(rows, state);
     renderTable(rows);
-    if (!selectedModelId || !rows.some((row) => row.id === selectedModelId)) selectedModelId = rows[0]?.id || null;
     const selected = rows.find((row) => row.id === selectedModelId) || rows[0];
     if (selected) renderFocus(selected);
     else if (focus) focus.innerHTML = '';
@@ -612,6 +638,17 @@
   root.querySelector('[data-action="share"]')?.addEventListener('click', share);
   root.querySelector('[data-action="export"]')?.addEventListener('click', exportCsv);
   root.querySelector('[data-action="reset"]')?.addEventListener('click', reset);
+
+  // Label offsets are in pixels. Reflow only the plot when the available width changes.
+  if (chartPoints && typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(() => {
+      if (!data || chartPoints.clientWidth === plotWidth) return;
+      const focused = document.activeElement?.dataset.modelId;
+      const { state, rows } = activeRows();
+      renderChart(rows, state);
+      if (focused) chartPoints.querySelector(`[data-model-id="${focused}"]`)?.focus({ preventScroll: true });
+    }).observe(chartPoints);
+  }
 
   initialize();
 })();

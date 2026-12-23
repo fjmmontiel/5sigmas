@@ -4,7 +4,7 @@ description: "In-depth analysis of corporate AI strategies, with charts, public 
 lang: en
 seo_title: How companies in Spain, Europe and the United States use AI
 date: 2026-11-08
-date_modified: 2026-12-03
+date_modified: 2026-12-23
 template: company-catalogue.html
 hide:
   - navigation
@@ -25,7 +25,7 @@ hide:
       <small>Spain</small>
       <span class="company-arrow" aria-hidden="true">↓</span>
     </a>
-    <a href="#mercado-europa"><strong>Europe</strong><small>STOXX Europe 600</small><span class="company-arrow" aria-hidden="true">↓</span></a>
+    <a href="#mercado-europa"><strong>Europe</strong><small>European selection</small><span class="company-arrow" aria-hidden="true">↓</span></a>
     <a href="#mercado-sp500"><strong>S&amp;P 500</strong><small>United States</small><span class="company-arrow" aria-hidden="true">↓</span></a>
   </nav>
 </header>
@@ -169,6 +169,8 @@ hide:
 
 <h3 id="market-europa-title">Europe</h3>
 
+<p class="company-market-source">This selection includes European companies listed in other markets. Companies shared with the IBEX 35 and S&amp;P 500 have a single report.</p>
+
 <div class="company-sectors" markdown="1">
 
 <section class="company-sector" data-sector="industry" aria-labelledby="sector-europa" markdown="1">
@@ -178,8 +180,10 @@ hide:
 - [**ASML** <small>Wafer measurement and lithography</small>](europa/asml.md)
 
 - [**Siemens** <small>Engineering · From draft to validated change</small>](europa/siemens.md)
+- [**Atlas Copco** <small>Compressors · Savings per cubic metre</small>](europa/atlas-copco.md)
 - [**Schneider Electric** <small>Equipment, software and services</small>](europa/schneider-electric.md)
 - [**ABB** <small>ABB’s revenue and the value to the customer</small>](europa/abb.md)
+- [**Linde** <small>Industrial gases · Power and demand</small>](sp500/linde.md)
 - [**Air Liquide** <small>Production · Allocating the load across connected plants</small>](europa/air-liquide.md)
 - [**Rio Tinto** <small>Rail · Shortening the transport cycle</small>](europa/rio-tinto.md)
 
@@ -190,6 +194,7 @@ hide:
 <h4 id="sector-europa-health">Healthcare and pharmaceuticals</h4>
 
 - [**Roche** <small>Agreement in digital pathology</small>](europa/roche.md)
+- [**GSK** <small>Vaccines · Comparing health records</small>](europa/gsk.md)
 - [**AstraZeneca** <small>Clinical trial design and operations</small>](europa/astrazeneca.md)
 - [**Novartis** <small>Trial planning and alerts</small>](europa/novartis.md)
 
@@ -204,6 +209,11 @@ hide:
 
 - [**HSBC** <small>Alerts and bank investigations</small>](europa/hsbc.md)
 
+- [**Chubb** <small>Underwriting · Spotting a misplaced exclusion</small>](europa/chubb.md)
+- [**Zurich** <small>Commercial insurance · Waiting times</small>](europa/zurich.md)
+- [**BNP Paribas** <small>Mortgages · Matching data and cutting delays</small>](europa/bnp-paribas.md)
+- [**Intesa Sanpaolo** <small>Digital Branch · Transfers and repeat calls</small>](europa/intesa-sanpaolo.md)
+- [**AXA** <small>Insurance · The cost of checking an answer</small>](europa/axa.md)
 - [**Allianz** <small>Claims · Reading, checking and escalating</small>](europa/allianz.md)
 - [**UBS** <small>Red · From searching documents to verifying a response</small>](europa/ubs.md)
 - [**UniCredit** <small>DealSync · Finding counterparties for mid-sized businesses</small>](europa/unicredit.md)
@@ -217,6 +227,7 @@ hide:
 
 <h4 id="sector-europa-enterprise">Enterprise software</h4>
 
+- [**Accenture** <small>Bids · From first draft to signature</small>](europa/accenture.md)
 - [**SAP** <small>Payment reconciliation and ERP modernization</small>](europa/sap.md)
 
 </section>
@@ -225,6 +236,10 @@ hide:
 
 <h4 id="sector-europa-energy">Energy and grids</h4>
 
+- [**Omterra (Siemens Energy)** <small>Electric grids · Which repair comes first</small>](europa/siemens-energy.md)
+- [**BP** <small>PlantPulse · Warnings and production downtime</small>](europa/bp.md)
+- [**Enel** <small>Wind · Energy recovered per intervention</small>](europa/enel.md)
+- [**Equinor** <small>Energy · Who captures industrial savings</small>](europa/equinor.md)
 - [**Shell** <small>Predictive maintenance and seismic interpretation</small>](europa/shell.md)
 
 - [**TotalEnergies** <small>The cost of keeping an asset available</small>](europa/totalenergies.md)
@@ -264,6 +279,8 @@ hide:
 
 <h4 id="sector-europa-technology">Technology and telecoms</h4>
 
+- [**Arm** <small>AI agents · Power and server density</small>](europa/arm.md)
+- [**Spotify** <small>DJ · Extra listening and Premium renewals</small>](europa/spotify.md)
 - [**Deutsche Telekom** <small>An operator with service revenue and ongoing investment</small>](europa/deutsche-telekom.md)
 
 </section>

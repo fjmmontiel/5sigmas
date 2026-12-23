@@ -1,0 +1,109 @@
+---
+title: Arm · How a CPU that trails in MySQL pulls ahead across a rack
+seo_title: Arm and AI · Performance per chip and per server rack
+description: What the Arm AGI CPU test against AMD EPYC 9755 measures, how memory affects the comparison and how much a customer must save to recover migration costs.
+lang: en
+date: '2026-12-22'
+date_modified: '2026-12-22'
+hide:
+- navigation
+video_date: '2026-12-22'
+video_takeaways:
+- Royalties contributed $2.613 billion in fiscal 2026.
+- The rack comparison depends on rated server power.
+- Buyers need to know the cost of each task completed correctly and on time.
+---
+
+# Arm · How a CPU that trails in MySQL pulls ahead across a rack
+
+**Research cutoff · 22 December 2026**
+
+For every hundred MySQL transactions completed by an AMD EPYC 9755 processor, Arm’s chip completed 88 in the test published by Signal65. Moving from one processor to a rack of servers reversed the result. Arm’s model puts its system at 143 transactions for every hundred on the competing platform. Between those two numbers lies an engineering decision that matters to Arm’s earnings. How many machines can a customer plug in before the rack runs out of power? [Signal65, workload results and power model, tables 2 and 3](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=10).
+
+**Our interpretation.** Arm’s first data centre CPU designed for sale as a product puts the company in competition for that space. Its strongest commercial case is a customer with a large backlog of work and a power limit that rules out installing more equipment. A service that spends much of its day waiting for third parties could incur the full cost of moving its software yet have little use for the extra capacity.
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/mysql.html", anim_shell="on") }}
+
+## What Arm sells when customers design their own chips
+
+A manufacturer looking to incorporate a processor into a product can acquire rights to Arm technology. The design goes into a project that still has to pass tests, reach manufacturing and find buyers. Arm can earn licence revenue and later collect royalties as customers ship chips incorporating its technology. The interval matters. Losing a design still in development has a different financial impact from losing one already used in millions of devices. [Arm, results for the year to March](https://newsroom.arm.com/news/arm-q4-fye26-results) and [second quarter fiscal 2027 shareholder letter](https://investors.arm.com/static-files/0b5baa2e-fc47-4d05-b724-e49de7bd4356#page=2).
+
+Arm reported $4.920 billion in revenue for the twelve months ended 31 March 2026. Royalties contributed $2.613 billion and licensing and other revenue contributed $2.307 billion. A year earlier the two streams had totalled $4.007 billion. They split the $913 million increase almost equally. Royalties grew by $445 million and the other line by $468 million. The royalty share of total revenue edged down from 54.1% to 53.1% even as royalties grew in dollar terms. [Arm’s revenue breakdown filed with the SEC, note 4](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/R13.htm).
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/ingresos.html", anim_shell="on") }}
+
+### Where the extra $913 million came from
+
+The same accounting note lets us look at growth from the other side of the contract. External customer revenue went from $3.184 billion to $3.421 billion. Related party revenue rose from $823 million to $1.499 billion. Of every hundred dollars of revenue growth, about 74 came from related parties. That is $676 million divided by $913 million. The classification describes the relationship between the contracting parties. It says little about the application running on the final device.
+
+Licensing and other revenue illustrates why that distinction matters. Within this line, external customer revenue fell by $123 million, from $1.421 billion to $1.298 billion. Related party revenue rose by $591 million, from $418 million to $1.009 billion. An analyst looking only at aggregate growth would have reached the wrong conclusion about the direction of licensing sales to external customers. Royalties grew in both groups. [Note 4, external customers and related parties](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/R13.htm).
+
+That distinction also shapes how to track the processor launch. An equipment maker buying a design takes on the job of integrating it into its own silicon. One buying Arm’s CPU receives a component that has to fit a board, a memory configuration and a cooling budget. Some of the work changes hands. Judging the profitability of that transfer will require knowing what it costs to deliver and support each unit alongside its selling price.
+
+## Meta and the work between two model responses
+
+On 24 March 2026, a week before the financial year closed, Arm introduced its AGI CPU with Meta as lead development partner. Arm’s offering already ranged from intellectual property to integrated compute subsystems. With the new product Arm is moving into the supply of its own processor designs as finished data centre chips. The announcement identifies the designer and its development partner. Physical wafer fabrication occupies a separate stage in the [chip supply chain](../../series/ai-accelerator-supply-chain/04-diseno-ip-mascaras.md). [Arm’s announcement with Meta](https://newsroom.arm.com/news/arm-agi-cpu-launch).
+
+Consider a developer asking an agent to find the change that broke a software test. The model suggests where to look. A process opens a copy of the repository, finds the files, prepares an isolated environment and runs the test. The result goes back to the model, which suggests a fix. The application has to apply the patch, run the test again and keep enough information to explain the change. Every round adds work outside the model.
+
+During one cycle the accelerator might finish generating text before an environment is available to test it. A second agent might be waiting for a remote service to send a file. A third already has the file and is compiling it. Adding CPU capacity affects each differently. The first needs capacity to start an environment, the second depends on the remote response and the third uses the processor while compiling. That is a reason to measure the queues separately even when all three jobs sit behind the same button in the product. [Arm on the components of agent workloads](https://newsroom.arm.com/news/arm-agi-cpu-agentic-benchmarks).
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/esperas.html", anim_shell="on") }}
+
+### What four seconds are worth
+
+In a hypothetical example, a sequential job takes twenty seconds. Eight go to CPU execution and twelve to other stages. Halving CPU time brings the total to sixteen seconds. The user saves four seconds and the service can complete 25% more jobs per unit of time if each waits for the previous one to finish. Run the same calculation with only two seconds of CPU work and the saving falls to one second out of twenty.
+
+In production, tasks often overlap. While one waits, another can use the same processor. The number I would ask operations for is the interval between a task becoming ready to run and the moment it actually gets CPU time. If that queue grows at peak demand, additional capacity may cut delays even for agents needing just milliseconds of processing. If the queue stays empty, I would start looking elsewhere.
+
+## How Arm arrived at 1.99 times the performance
+
+Arm ran the tests at its facilities. Signal65 observed remotely, reviewed the logs and reconstructed the calculations. Arm commissioned the study. The review makes it possible to trace the path from machine output to the published figures. The step up to a full rack relied on a rated power model. The report separates these two types of evidence in its [verification appendix and limitations](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=10).
+
+The calculation starts with a 24 kW rack and reserves about 8% for networking and power distribution. Each server has two processors. The model allocates 1,700 W to a complete AMD machine and 1,050 W to the Arm version used for MySQL. The figures include memory, input and output, chassis and cooling. A budget of just over 22 kW allows thirteen of the first servers or twenty-one of the second. The two processors per machine cancel out when calculating the ratio. That leaves 21 divided by 13.
+
+Multiplying 0.88 by that ratio gives about 1.42. The lab reports 1.43 from its underlying data. Keeping the small difference visible distinguishes the precision available to a reader using rounded numbers from the precision of the published result. Overcoming a 12% disadvantage per chip takes just over 13.6% more processors. Against thirteen reference servers, fourteen fall short and fifteen clear the threshold.
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/pruebas.html", anim_shell="on") }}
+
+### An average of seven very different jobs
+
+Two tests put Arm below one per chip. They are MySQL at 0.88 and Milvus vector search at 0.95. At the other end is fastText, training word representations on a CPU. It reaches 1.97 per chip and 3.19 per rack. For the operator of a document search service, the upper end of the chart may carry little weight in the workload that has to pay for the investment. [Signal65, workload descriptions and results](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=4).
+
+Six ratios measure work completed over time. For Terminal-Bench the lab divides AMD’s elapsed time by Arm’s so that a value above one still indicates an advantage for Arm. The test uses 72 types of task with 128 copies running concurrently. The SWE-bench replay covers 259 tasks. Both tests used Arm’s 128-core variant. The other five used the 136-core variant. The report attributes the difference to system availability during testing.
+
+This matters when interpreting 1.99. The arithmetic mean gives fastText training the same weight as database work. Removing fastText alone to test how sensitive the average is leaves six published ratios totalling 10.73. Dividing by six gives 1.79. This exercise illustrates how much the headline can move with the choice of tests. A buyer with service logs can do better by replaying calls in the proportions that actually occur.
+
+In the vLLM test, the lab bypassed model computation to isolate CPU work handling requests. The resulting 1.88 per rack answers a question about that supporting work. Measuring how long the model takes to return its first token requires restoring the computation and timing the entire request. The AMD configuration also changes for this test, with simultaneous multithreading disabled. The report explains that choice in the note to the workload table.
+
+## The power budget hidden in memory
+
+The model allocates four gigabytes per hardware thread. With two threads per core on the AMD system, the reference machine gets roughly two terabytes of memory against one on Arm. The model assigns 336 W to memory on the first platform and 192 W on the second. The operator of a service that holds a complete index on each node should first ask how large that index is. Data size may determine each server’s minimum capacity.
+
+The lab provides an alternative calculation. Sizing memory per physical core cuts the 136-core variant’s density factor from 1.62 to about 1.41. The seven-workload average drops from 1.99 to 1.81. Changing a sizing rule changes how much equipment fits in the same room. [Signal65, table 3 and memory sensitivity](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=11).
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/memoria.html", anim_shell="on") }}
+
+An index that fits in memory on a single machine might need several when capacity per server falls. Each query would then have to reach several nodes, wait for their responses and combine them. The slowest node could dictate response time. This is a hypothesis to test with site data. I would load the same index on both platforms, verify that searches return equivalent results and record free memory at normal concurrency.
+
+## Orders, deliveries and the cost of switching
+
+In its letter for the quarter ended 30 September 2026, Arm reported orders from several customers extending through 2027. It expected the first commercial deliveries in the fourth quarter of fiscal 2027 and described Oracle Cloud Infrastructure’s plans to offer instances in 2027. It also reiterated an expectation of up to $2 billion in CPU revenue across fiscal 2027 and 2028. These milestones have different meanings. An order helps plan capacity, delivery lets a customer start measuring use, and reported sales will emerge in the results for those periods. [Arm shareholder letter, pages 2 and 3](https://investors.arm.com/static-files/0b5baa2e-fc47-4d05-b724-e49de7bd4356#page=2).
+
+For a company considering a move, the first expense can arise well before a server arrives. The team has to check whether the runtime, native libraries, container images and diagnostic tools are available on the new architecture. Even once the service works, maintaining two versions through the transition takes engineering time. The Signal65 study leaves out cloud instance prices and accelerator utilisation. Both may decide the purchase. [Signal65, study limitations](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=12).
+
+### When it pays to support two versions
+
+Suppose adapting and testing the service costs €120,000. Each month the deployment would avoid €15,000 of infrastructure expense while adding €5,000 to operations. At net savings of €10,000 a month, payback takes twelve months. If only half the infrastructure can be retired because another product still uses it, gross savings fall to €7,500. With the extra operating expense unchanged, recovering the same outlay takes 48 months. These are illustrative assumptions. Arm has supplied none of these prices.
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/retorno.html", anim_shell="on") }}
+
+The purchasing team can check this calculation with a specific question. Which bill disappears next month if the migration goes ahead? If a data centre contract keeps the company paying for the same space until renewal, the immediate benefit may be the ability to meet growing demand within the current agreement. I would ask for the price and date of the expansion it avoids. Also counting savings from cancelling that same space would count the benefit twice.
+
+## The test I would run before buying
+
+I would take a week of work spanning both quiet periods and the busiest hours. Model version, permissions, tools and acceptance criteria would stay fixed. For the programming task at the start, a run counts when it delivers the requested change, passes the tests and meets the deadline. A retry consumes resources and remains attached to the original request. A quick fix that somebody had to redo goes into the review cost.
+
+I would first give the machines equal usable memory to measure how much work one server can finish. Then I would impose the room’s actual power limit and repeat the trial with the machines that fit. I would keep two separate measures. The first divides accepted tasks by kilowatt-hours recorded at the power feed. The second divides full monthly cost, including migration spread over the service’s expected life, by accepted tasks. The first helps explain a physical change. The second tells the buyer whether that change is worth paying for.
+
+I would revise my favourable view of Arm in power-constrained facilities if, with the full index in memory and real agent workloads, extra capacity went unused while agents waited for tools or people reviewed answers. I would have more confidence if a buyer could retire hardware, maintain response time during peak hours and reduce the cost of delivering a valid fix. The gap between 88 and 143 transactions is where the investigation starts. The final evidence would come from the customer’s task logs and invoices.

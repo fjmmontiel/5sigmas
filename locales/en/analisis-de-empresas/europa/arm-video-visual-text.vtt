@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.650 --> 00:00:06.250
+Arm licenses processor designs.
+
+00:00:06.250 --> 00:00:12.050
+Revenue reached $4.92 billion in the year to March 2026.
+
+00:00:12.050 --> 00:00:18.050
+Royalties accounted for $2.613 billion.
+
+00:00:18.700 --> 00:00:24.300
+Arm moved into production silicon with the Arm AGI CPU.
+
+00:00:24.300 --> 00:00:29.900
+The CPU runs the agent while other chips handle networking.
+
+00:00:29.900 --> 00:00:36.700
+Arm modelled 1.99 times the rack performance of AMD EPYC 9755 over seven workloads.
+
+00:00:37.350 --> 00:00:42.950
+This is a modelled average. Results vary by task.
+
+00:00:42.950 --> 00:00:48.550
+I would hold the model, tools and latency limit constant.
+
+00:00:48.550 --> 00:00:54.550
+How many tasks does each rack complete correctly per kilowatt-hour?

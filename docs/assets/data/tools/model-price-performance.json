@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-23",
   "currency": "USD",
   "freshness_policy": {
     "review_interval_days": 7,
@@ -10,14 +10,14 @@
   },
   "release_coverage": {
     "previous_snapshot": "2026-12-04",
-    "reviewed_through": "2026-12-21",
+    "reviewed_through": "2026-12-23",
     "source": {
       "title": "Language Model Releases | Artificial Analysis",
       "url": "https://artificialanalysis.ai/models/releases"
     },
     "included_release_names": [
-      "Claude Opus 5.5",
-      "Claude Sonnet 5.5",
+      "Claude Opus 5.6",
+      "Claude Sonnet 5.6",
       "Claude Haiku 5.5",
       "GPT-6.1 Terra",
       "GPT-6 Luna",
@@ -633,9 +633,25 @@
       {
         "model": "Ling 3.2 Flash",
         "reason": "Release feed reviewed on 2026-12-21. The exact configuration, first-party prices and context have not all been independently verified for this chart."
+      },
+      {
+        "model": "Claude Opus 5.5",
+        "reason": "Superseded by Claude Opus 5.6. Artificial Analysis marks the Claude Opus 5.5 benchmark as deprecated. This concerns the benchmark configuration only."
+      },
+      {
+        "model": "Claude Sonnet 5.5",
+        "reason": "Superseded by Claude Sonnet 5.6. Artificial Analysis marks the Claude Sonnet 5.5 benchmark as deprecated. This concerns the benchmark configuration only."
+      },
+      {
+        "model": "SubQ Savant 1.5",
+        "reason": "Early access. On 2026-12-23 SubQ listed $0.05/$0.25 per million text input/output tokens while Artificial Analysis showed $0.10/$0.50. https://docs.subq.ai/using-the-api/models/"
+      },
+      {
+        "model": "Kimi K3.2 Flash",
+        "reason": "The launch post describes future API access. A generally available first-party API configuration and matching prices have not been verified. https://www.kimi.com/en/blog/kimi-k3-2-flash"
       }
     ],
-    "latest_release_slug": "gemini-helium",
+    "latest_release_slug": "claude-opus-5-6",
     "supersession_events": [
       {
         "model": "GPT-6 Sol",
@@ -838,6 +854,42 @@
             "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
           }
         ]
+      },
+      {
+        "model": "Claude Opus 5.5",
+        "replacement": "Claude Opus 5.6",
+        "status": "superseded",
+        "detected_on": "2026-12-23",
+        "reason": "Artificial Analysis marks the Claude Opus 5.5 benchmark as deprecated. This concerns the benchmark configuration only.",
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/models/claude-opus-5-5"
+          },
+          {
+            "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
+          },
+          {
+            "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+          }
+        ]
+      },
+      {
+        "model": "Claude Sonnet 5.5",
+        "replacement": "Claude Sonnet 5.6",
+        "status": "superseded",
+        "detected_on": "2026-12-23",
+        "reason": "Artificial Analysis marks the Claude Sonnet 5.5 benchmark as deprecated. This concerns the benchmark configuration only.",
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5/"
+          },
+          {
+            "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6/"
+          },
+          {
+            "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+          }
+        ]
       }
     ]
   },
@@ -850,76 +902,76 @@
   },
   "models": [
     {
-      "id": "anthropic-claude-opus-5-5-xhigh",
+      "id": "anthropic-claude-opus-5-6-max",
       "provider": "Anthropic",
-      "model": "Claude Opus 5.5",
-      "variant": "Reasoning effort · max, default fallback",
+      "model": "Claude Opus 5.6",
+      "variant": "Adaptive reasoning · max, default fallback",
       "reasoning": true,
-      "release_date": "2026-09-22",
+      "release_date": "2026-12-21",
       "context_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_usd_per_million": 4,
       "output_usd_per_million": 20,
-      "intelligence_index": 55,
+      "intelligence_index": 65,
       "output_tokens_per_second": null,
       "ttft_seconds": null,
       "sources": {
         "specs_pricing": {
-          "title": "Claude Opus 5.5 | Claude Platform Docs",
-          "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
-          "verified_on": "2026-12-21",
-          "note": "Primary Anthropic Opus 5.5 model page: standard API $4 input/$20 output per MTok; 1M-token context. Reverified 2026-12-03."
+          "title": "Claude Opus 5.6 | Claude Platform Docs",
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+          "verified_on": "2026-12-23",
+          "note": "Anthropic standard pricing for Claude Opus 5.6: $4 input and $20 output per million tokens. Context 1M, maximum output 128K."
         },
         "benchmark": {
-          "title": "Claude Opus 5.5 (Max, Default Fallback) | Artificial Analysis",
-          "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "title": "Claude Opus 5.6 (Max, Default Fallback) | Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
-            "source_url": "https://artificialanalysis.ai/models/claude-opus-5-5",
-            "confirmation_url": "https://artificialanalysis.ai/models/claude-opus-5-5/providers",
+            "checked_on": "2026-12-23",
+            "source_url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+            "confirmation_url": "https://artificialanalysis.ai/models/claude-opus-5-6/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
           }
         }
       }
     },
     {
-      "id": "anthropic-claude-sonnet-5-5-max",
+      "id": "anthropic-claude-sonnet-5-6-max",
       "provider": "Anthropic",
-      "model": "Claude Sonnet 5.5",
+      "model": "Claude Sonnet 5.6",
       "variant": "Adaptive reasoning · max, default fallback",
       "reasoning": true,
-      "release_date": "2026-09-28",
+      "release_date": "2026-12-21",
       "context_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_usd_per_million": 2,
       "output_usd_per_million": 10,
-      "intelligence_index": 52,
+      "intelligence_index": 59,
       "output_tokens_per_second": null,
       "ttft_seconds": null,
       "sources": {
         "specs_pricing": {
-          "title": "Claude Sonnet 5.5 | Claude Platform Docs",
-          "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
-          "verified_on": "2026-12-21",
-          "note": "Primary Anthropic model page : standard API $2 input/$10 output per MTok and 1M context; existing price and context values unchanged. Reverified 2026-12-03."
+          "title": "Claude Sonnet 5.6 | Claude Platform Docs",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+          "verified_on": "2026-12-23",
+          "note": "Anthropic standard pricing for Claude Sonnet 5.6: $2 input and $10 output per million tokens. Context 1M, maximum output 128K."
         },
         "benchmark": {
-          "title": "Claude Sonnet 5.5 (Max, Default Fallback) | Artificial Analysis",
-          "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5/",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "title": "Claude Sonnet 5.6 (Max, Default Fallback) | Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6/",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
-            "source_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5/",
-            "confirmation_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5/providers",
+            "checked_on": "2026-12-23",
+            "source_url": "https://artificialanalysis.ai/models/claude-sonnet-5-6/",
+            "confirmation_url": "https://artificialanalysis.ai/models/claude-sonnet-5-6/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
           }
         }
@@ -954,13 +1006,13 @@
         "benchmark": {
           "title": "Claude Haiku 5.5 (Max) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/claude-haiku-5-5/",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/claude-haiku-5-5/",
             "confirmation_url": "https://artificialanalysis.ai/models/claude-haiku-5-5/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -997,13 +1049,13 @@
         "benchmark": {
           "title": "GPT-6.1 Terra (max) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/gpt-6-1-terra",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/gpt-6-1-terra",
             "confirmation_url": "https://artificialanalysis.ai/models/gpt-6-1-terra/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1040,13 +1092,13 @@
         "benchmark": {
           "title": "GPT-6 Luna (max) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/gpt-6-luna/",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/gpt-6-luna/",
             "confirmation_url": "https://artificialanalysis.ai/models/gpt-6-luna/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1082,13 +1134,13 @@
         "benchmark": {
           "title": "Grok 4.7 (Xhigh) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/grok-4-7",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/grok-4-7",
             "confirmation_url": "https://artificialanalysis.ai/models/grok-4-7/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1119,13 +1171,13 @@
         "benchmark": {
           "title": "MiMo-V2.6-Pro | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
             "confirmation_url": "https://artificialanalysis.ai/models/mimo-v2-6-pro/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1156,13 +1208,13 @@
         "benchmark": {
           "title": "Step 5 | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/step-5",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/step-5",
             "confirmation_url": "https://artificialanalysis.ai/models/step-5/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1194,13 +1246,13 @@
         "benchmark": {
           "title": "GLM 5.3 Flash (Max) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/glm-5-3-flash/",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/glm-5-3-flash/",
             "confirmation_url": "https://artificialanalysis.ai/models/glm-5-3-flash/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1231,13 +1283,13 @@
         "benchmark": {
           "title": "Mistral Large 4 (high) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/mistral-large-4",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/mistral-large-4",
             "confirmation_url": "https://artificialanalysis.ai/models/mistral-large-4/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1269,13 +1321,13 @@
         "benchmark": {
           "title": "GPT-6.3 Astra (Max) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
             "confirmation_url": "https://artificialanalysis.ai/models/gpt-6-3-astra/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1312,13 +1364,13 @@
         "benchmark": {
           "title": "GPT-6.2 Sol (max) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/gpt-6-2-sol",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/gpt-6-2-sol",
             "confirmation_url": "https://artificialanalysis.ai/models/gpt-6-2-sol/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1355,13 +1407,13 @@
         "benchmark": {
           "title": "Claude Fable 5.2 (Max, Default Fallback) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/claude-fable-5-2",
             "confirmation_url": "https://artificialanalysis.ai/models/claude-fable-5-2/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1393,13 +1445,13 @@
         "benchmark": {
           "title": "Gemini 4 Neon (Xhigh) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/gemini-4-neon",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/gemini-4-neon",
             "confirmation_url": "https://artificialanalysis.ai/models/gemini-4-neon/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1431,13 +1483,13 @@
         "benchmark": {
           "title": "Gemini 4 Hydrogen (Xhigh) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
             "confirmation_url": "https://artificialanalysis.ai/models/gemini-4-hydrogen/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1469,13 +1521,13 @@
         "benchmark": {
           "title": "Qwen4 Max (high) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/qwen4-max",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/qwen4-max",
             "confirmation_url": "https://artificialanalysis.ai/models/qwen4-max/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1507,13 +1559,13 @@
         "benchmark": {
           "title": "Amazon Ergo | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/amazon-ergo",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/amazon-ergo",
             "confirmation_url": "https://artificialanalysis.ai/models/amazon-ergo/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1544,13 +1596,13 @@
         "benchmark": {
           "title": "ERNIE 5.5 Flash Preview | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/ernie-5-5-flash",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/ernie-5-5-flash",
             "confirmation_url": "https://artificialanalysis.ai/models/ernie-5-5-flash/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1583,13 +1635,13 @@
         "benchmark": {
           "title": "Gemini Helium (Xhigh) | Artificial Analysis",
           "url": "https://artificialanalysis.ai/models/gemini-helium",
-          "verified_on": "2026-12-21",
-          "performance_snapshot_on": "2026-12-21",
+          "verified_on": "2026-12-23",
+          "performance_snapshot_on": "2026-12-23",
           "performance_surface": "English model and provider pages; Performance v3 reports incompatible quantities",
           "index_family": "Artificial Analysis Intelligence Index v5.1",
           "performance_availability": {
             "status": "unavailable",
-            "checked_on": "2026-12-21",
+            "checked_on": "2026-12-23",
             "source_url": "https://artificialanalysis.ai/models/gemini-helium",
             "confirmation_url": "https://artificialanalysis.ai/models/gemini-helium/providers",
             "reason": "Performance v3 reports end-to-end output speed including first-token time and time to first answer token. These are not the legacy post-start speed and first-token latency; neither legacy value is established by the reviewed model and provider pages."
@@ -1599,7 +1651,7 @@
     }
   ],
   "performance_refresh": {
-    "refreshed_on": "2026-12-21",
+    "refreshed_on": "2026-12-23",
     "source": "Live Artificial Analysis model pages and explicit model-specific provider availability confirmation",
     "changed_model_count": 19,
     "note": "Reverified every model page. Unavailable performance metrics are null with dated model/provider evidence; previous measurements are not reused as current evidence."

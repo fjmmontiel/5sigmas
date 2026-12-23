@@ -2,7 +2,8 @@
   const copy = {
     es: {
       loading: "Cargando el atlas…", error: "El atlas no se ha cargado. Vuelve a abrir la página para intentarlo.",
-      hero: "Busca por material, chip o empresa", inventoryLink: "Buscar un material", compareLink: "Comparar chips", companyLink: "Ver quién hace cada trabajo",
+      hero: "Del mineral al chip", inventoryLink: "Materiales", compareLink: "Chips", companyLink: "Empresas",
+      memory: "Memoria HBM por chip o GPU", unknown: "Sin cifra", limit: "Hasta", specs: "Especificaciones y fuentes",
       summary: (items, platforms) => `${items} materiales e insumos · ${platforms} chips y sistemas`,
       evidence: count => count === 1 ? "Ver la fuente" : `Ver ${count} fuentes`,
       asOf: "Última consulta", compare: "Qué lleva cada acelerador", select: "Elegir qué equipos comparar",
@@ -17,7 +18,8 @@
     },
     en: {
       loading: "Loading the atlas…", error: "The atlas could not load. Reopen the page to try again.",
-      hero: "Search by material, chip, or company", inventoryLink: "Look up a material", compareLink: "Compare chips", companyLink: "See who does each job",
+      hero: "From mineral to chip", inventoryLink: "Materials", compareLink: "Chips", companyLink: "Companies",
+      memory: "HBM per chip or GPU", unknown: "Not disclosed", limit: "Up to", specs: "Specifications and sources",
       summary: (items, platforms) => `${items} materials and inputs · ${platforms} chips and systems`,
       evidence: count => count === 1 ? "See source" : `See ${count} sources`,
       asOf: "Sources checked through", compare: "What each accelerator contains", select: "Choose equipment to compare",
@@ -85,6 +87,10 @@
     buttons.setAttribute("role", "group");
     buttons.setAttribute("aria-label", labels.select);
     const { region, table } = tableRegion(labels.compare, "ac-matrix");
+    const chart = element("div", "", "ac-capacities");
+    chart.setAttribute("aria-live", "polite");
+    const specs = element("details", "", "ac-specs");
+    specs.append(element("summary", labels.specs), region);
     const selected = new Set(data.platforms.slice(0, 2).map(platform => platform.id));
     const maxCapacity = Math.max(...data.platforms.map(platform => platform.memoryCapacityGb || 0));
 
@@ -94,6 +100,15 @@
         const active = selected.has(button.value);
         button.setAttribute("aria-pressed", active);
         button.setAttribute("aria-disabled", active && selected.size === 1);
+      }
+      chart.replaceChildren(element("strong", labels.memory));
+      for (const platform of visible) {
+        const row = element("div", "", "ac-capacity");
+        const qualifier = platform.id === "rubin" ? labels.limit + " " : "";
+        const amount = platform.memoryCapacityGb;
+        row.append(element("span", platform.name), element("b", amount ? qualifier + amount + " GB" : labels.unknown));
+        if (amount) row.append(compareMemory(platform, maxCapacity));
+        chart.append(row);
       }
       const top = element("thead");
       const heading = element("tr");
@@ -114,7 +129,6 @@
           const status = element("span", labels.statuses[claim.status], "ac-status");
           status.dataset.status = claim.status;
           cell.append(status);
-          if (field === "hbm" && platform.memoryCapacityGb) cell.append(compareMemory(platform, maxCapacity));
           cell.append(document.createTextNode(claim.text[lang]), evidenceLinks(data, claim.sources, labels));
           row.append(cell);
         }
@@ -143,7 +157,8 @@
       element("p", labels.compareHelp, "ac-lede"),
       element("span", `${labels.asOf} · ${date}`, "ac-asof"),
       buttons,
-      region
+      chart,
+      specs
     );
     render();
     return section;
@@ -211,9 +226,11 @@
       for (const button of stages.children) {
         button.setAttribute("aria-pressed", button.value === family.select.value);
       }
-      const records = matched.slice(0, limit).map(({ item }) => {
-        const row = element("article", "", "ac-record");
-        const identity = element("div");
+      if (limit === pageSize) list.replaceChildren();
+      const records = matched.slice(list.children.length, limit).map(({ item }, i) => {
+        const row = element("details", "", "ac-record");
+        row.open = limit === pageSize && i === 0;
+        const identity = element("summary");
         identity.append(
           element("strong", item.name[lang], "ac-material-name"),
           element("span", `${data.families[item.family][lang]} · ${data.roles[item.role][lang]}`, "ac-secondary")
@@ -223,7 +240,7 @@
         row.append(identity, use);
         return row;
       });
-      list.replaceChildren(...records);
+      list.append(...records);
       count.textContent = records.length ? labels.count(records.length, matched.length) : labels.noMatches;
       more.hidden = limit >= matched.length;
     }
@@ -298,6 +315,9 @@
         inventory(data, lang, labels),
         comparison(data, lang, labels, date)
       );
+      if (["#accelerator-comparison", "#accelerator-materials"].includes(location.hash)) {
+        root.querySelector(location.hash)?.scrollIntoView();
+      }
     } catch (error) {
       loading.textContent = labels.error;
       console.error("AI accelerator atlas:", error);

@@ -314,3 +314,14 @@
     gap: .55rem;
   }
 }
+
+.ac-life .ac-life-appendix .ac-life-filters { grid-template-columns: 1fr; }
+.ac-life .ac-life-metals { margin: 0; border: 0; padding: 0; min-width: 0; font-size: .73rem; }
+.ac-life .ac-life-metals legend { font-weight: 650; }
+.ac-life .ac-life-metals label {
+  display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center;
+  gap: .22rem .45rem; cursor: pointer; padding: .38rem .35rem; font-variant-numeric: tabular-nums;
+}
+.ac-life .ac-life-metals label:has(:checked) { background: var(--life-panel); font-weight: 700; }
+.ac-life .ac-life-metals input { margin: 0; accent-color: var(--life-accent); }
+.ac-life .ac-life-metals span:last-child { grid-column: 2/-1; height: .32rem; background: var(--life-accent); }

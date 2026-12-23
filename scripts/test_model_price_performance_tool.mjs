@@ -42,7 +42,7 @@ assert.match(data.release_coverage?.source?.url || '', /^https:\/\/artificialana
 assert.ok(data.models.length >= 15, 'expected the refreshed current comparison set');
 
 for (const requiredRelease of [
-  'Claude Opus 5.5', 'Claude Sonnet 5.5', 'GPT-6.2 Sol', 'GPT-6 Luna', 'GPT-6.3 Astra', 'Grok 4.7',
+  'Claude Opus 5.6', 'Claude Sonnet 5.6', 'GPT-6.2 Sol', 'GPT-6 Luna', 'GPT-6.3 Astra', 'Grok 4.7',
   'Gemini Helium', 'Gemini 4 Neon', 'Gemini 4 Hydrogen', 'Qwen4 Max', 'MiMo-V2.6-Pro', 'Step 5', 'Amazon Ergo',
   'GLM 5.3 Flash', 'Claude Fable 5.2', 'Mistral Large 4', 'Claude Haiku 5.5', 'GPT-6.1 Terra'
 ]) {
@@ -97,6 +97,8 @@ for (const retiredId of [
   'google-gemini-3-8-flash-high',
   'alibaba-qwen-3-8-max-0902',
   'openai-gpt-5-6-sol-max',
+  'anthropic-claude-opus-5-5-xhigh',
+  'anthropic-claude-sonnet-5-5-max',
   'openai-gpt-6-sol-max',
   'openai-gpt-5-6-luna-max',
   'google-gemini-3-6-flash-high'
@@ -105,8 +107,8 @@ for (const retiredId of [
 }
 
 const byId = new Map(data.models.map((model) => [model.id, model]));
-const opus = byId.get('anthropic-claude-opus-5-5-xhigh');
-const sonnet = byId.get('anthropic-claude-sonnet-5-5-max');
+const opus = byId.get('anthropic-claude-opus-5-6-max');
+const sonnet = byId.get('anthropic-claude-sonnet-5-6-max');
 const haiku = byId.get('anthropic-claude-haiku-5-5-max');
 const astra = byId.get('openai-gpt-6-3-astra-max');
 const sol = byId.get('openai-gpt-6-2-sol-max');

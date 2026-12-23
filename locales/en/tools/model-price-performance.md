@@ -39,15 +39,12 @@ hide:
 
 <section class="s5-page-intro">
   <div class="s5-eyebrow">Tools · Models · 02</div>
-  <h1>Compare models for your workload, not with one universal ranking.</h1>
-  <p>Set request size and filter by measured intelligence, latency, context or cost. The explorer keeps API pricing provenance separate from independent Artificial Analysis measurements so you can see the trade-off among quality, speed and spend. Provider-published USD rates are preferred; when a public USD table is unavailable, the row explicitly falls back to Artificial Analysis's observed first-party API rate.</p>
+  <h1>What does each model cost?</h1>
+  <p>Change the token counts to compare cost per request and Intelligence Index.</p>
+  <nav class="s5-model-jump" aria-label="Jump to comparison">
+    <a href="#model-filters">Filters ↓</a> <a href="#model-map">Chart ↓</a> <a href="#model-data">Table ↓</a>
+  </nav>
 </section>
-
-<div class="s5-tool-summary-strip" aria-label="Data used in the comparison">
-  <div><small>Quality</small><strong>Intelligence Index</strong></div>
-  <div><small>Performance</small><strong>tokens/s + TTFT</strong></div>
-  <div><small>Price</small><strong>sourced first-party API</strong></div>
-</div>
 
 <div class="s5-tool-workbench s5-model-workbench">
   <form class="s5-tool-controls" data-s5-tool-form aria-label="Explorer assumptions and filters" onsubmit="return false">
@@ -63,10 +60,10 @@ hide:
           <input id="s5-model-en-output" data-field="outputTokens" type="number" min="0" step="100" inputmode="numeric" value="500" />
         </div>
       </div>
-      <p class="s5-tool-control-note">Displayed cost uses these quantities and current standard rates. Published long-context pricing rules are applied automatically when relevant.</p>
+      <div class="s5-model-snapshot" data-model-snapshot aria-live="polite"></div>
     </section>
 
-    <section class="s5-tool-controls__section">
+    <section id="model-filters" class="s5-tool-controls__section">
       <h2>Filters</h2>
       <div class="s5-tool-field-grid">
         <div class="s5-tool-field">
@@ -153,7 +150,7 @@ hide:
       <div class="s5-tool-kpi" data-output="lowestLatency"><small>Lowest TTFT</small><strong>—</strong></div>
     </div>
 
-    <section class="s5-model-chart-wrap" aria-labelledby="s5-model-chart-title">
+    <section id="model-map" class="s5-model-chart-wrap" aria-labelledby="s5-model-chart-title">
       <div class="s5-tool-breakdown__head"><strong id="s5-model-chart-title">Comparison map</strong><span>select a point to inspect its provenance</span></div>
       <div class="s5-model-chart" data-model-chart>
         <div class="s5-model-chart__ylabel" data-output="chartYLabel">Intelligence Index</div>
@@ -172,7 +169,7 @@ hide:
   </section>
 </div>
 
-<section class="s5-section s5-model-table-section" aria-labelledby="s5-model-table-title">
+<section id="model-data" class="s5-section s5-model-table-section" aria-labelledby="s5-model-table-title">
   <div class="s5-section-head s5-section-head--with-copy">
     <div><div class="s5-eyebrow">Comparable data</div><h2 id="s5-model-table-title">The same comparison, without hiding dimensions.</h2></div>
     <p>Reasoning variants are compared as distinct configurations. A higher index does not mean a model is better for every task.</p>
@@ -185,17 +182,19 @@ hide:
   </div>
 </section>
 
-<section class="s5-tool-method" aria-labelledby="s5-model-method-title">
-  <div><div class="s5-eyebrow">Method</div><h2 id="s5-model-method-title">What the numbers mean.</h2></div>
+<details class="s5-model-method">
+  <summary id="s5-model-method-title">How the calculations work and where the data comes from</summary>
+  <p>Set request size and filter by measured intelligence, latency, context or cost. The explorer keeps API pricing provenance separate from independent Artificial Analysis measurements so you can see the trade-off among quality, speed and spend. Provider-published USD rates are preferred; when a public USD table is unavailable, the row explicitly falls back to Artificial Analysis's observed first-party API rate.</p>
+      <p class="s5-tool-control-note">Displayed cost uses these quantities and current standard rates. Published long-context pricing rules are applied automatically when relevant.</p>
   <div class="s5-tool-method__body">
     <p><strong>Cost.</strong> The explorer applies each provider's current public standard price to the token counts you define. For GPT-5.6 it also applies the published multiplier when input exceeds 272k tokens. Cache, tools, search, discounts, batch pricing and premium tiers are excluded.</p>
     <div class="s5-tool-method__formula">request_cost = T<sub>input</sub> × P<sub>input</sub> / 10⁶ + T<sub>output</sub> × P<sub>output</sub> / 10⁶</div>
     <p><strong>Intelligence Index.</strong> This is Artificial Analysis's composite index for the named configuration. It aggregates multiple evaluations covering reasoning, knowledge, coding and tool use. It is a useful comparison signal, not a universal measure of "intelligence" and not a substitute for your own evals.</p>
     <p><strong>Output speed and TTFT.</strong> This tool defines <em>tokens/s</em> as generation speed after output starts and TTFT as time to the first token. For reasoning models, latency can be dominated by deliberation and vary substantially with the selected reasoning effort.</p>
     <p><strong>Frontier.</strong> There is no hidden composite score and no arbitrary weighting. The Pareto frontier only identifies configurations that are not simultaneously dominated on both cost and Intelligence Index.</p>
-    <p class="s5-tool-method__notes">Benchmarks and availability reviewed December 21, 2026 against Artificial Analysis Intelligence Index v5.1. The chart contains 19 current configurations with sourced price, context and index. Prices and context retain their own verification dates in each configuration’s provenance. Performance v3 reports end-to-end speed including time to first token and time to first answer token: these differ from this tool’s post-start output speed and TTFT. Both metrics therefore show “no data” until equivalent measurements are verified; axes and filters that require them will be empty. The release ledger records exclusions and their reasons.</p>
+    <p class="s5-tool-method__notes">Benchmarks and availability reviewed December 23, 2026 against Artificial Analysis Intelligence Index v5.1. The chart contains 19 current configurations with sourced price, context and index. Prices and context retain their own verification dates in each configuration’s provenance. Performance v3 reports end-to-end speed including time to first token and time to first answer token: these differ from this tool’s post-start output speed and TTFT. Both metrics therefore show “no data” until equivalent measurements are verified; axes and filters that require them will be empty. The release ledger records exclusions and their reasons.</p>
   </div>
-</section>
+</details>
 
 <section class="s5-section" data-s5-source aria-labelledby="s5-model-sources-title">
   <details class="s5-model-sources-details">
