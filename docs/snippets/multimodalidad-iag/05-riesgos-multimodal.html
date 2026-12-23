@@ -1,12 +1,12 @@
 <div class="rmm-wrap" data-demo="05-riesgos-multimodal">
   <div class="rmm-hd">
     <div class="rmm-title">Sesgos y regulación en sistemas multimodales</div>
-    <div class="rmm-sub">Los sesgos demográficos codificados en los datos de entrenamiento se amplifican en el alineamiento y son invisibles para los benchmarks genéricos. El EU AI Act clasifica por riesgo y exige garantías específicas para los sistemas que afectan a personas.</div>
+    <div class="rmm-sub">Un buen promedio puede ocultar errores. Compara grupos.</div>
   </div>
 
   <div class="rmm-tabs">
     <button class="rmm-tab active" data-tab="1">Sesgos demográficos</button>
-    <button class="rmm-tab" data-tab="2">EU AI Act — clasificación por riesgo</button>
+    <button class="rmm-tab" data-tab="2">Riesgo en el EU AI Act</button>
   </div>
 
   <!-- TAB 1: Sesgos demográficos -->
@@ -14,40 +14,38 @@
     <div class="rmm-flow">
       <div class="rmm-fstep rmm-fstep--src">
         <div class="rmm-fstep-tag">Origen</div>
-        <div class="rmm-fstep-name">Datos de entrenamiento sesgados</div>
-        <div class="rmm-fstep-desc">Las imágenes de internet no representan de forma equitativa demografías, geografías ni contextos culturales. El modelo aprende las distribuciones de los datos, no del mundo real.</div>
+        <div class="rmm-fstep-name">Muestra desigual</div>
+        <div class="rmm-fstep-desc">Un grupo apenas aparece en las imágenes.</div>
       </div>
-      <div class="rmm-farr">→</div>
       <div class="rmm-fstep rmm-fstep--amp">
         <div class="rmm-fstep-tag">Amplificación</div>
-        <div class="rmm-fstep-name">El alineamiento refuerza el sesgo</div>
-        <div class="rmm-fstep-desc">El alineamiento con preferencias humanas puede amplificar los sesgos del preentrenamiento en lugar de corregirlos, si los anotadores comparten los mismos sesgos culturales.</div>
+        <div class="rmm-fstep-name">Alineamiento</div>
+        <div class="rmm-fstep-desc">Los evaluadores pueden repetir el sesgo.</div>
       </div>
-      <div class="rmm-farr">→</div>
       <div class="rmm-fstep rmm-fstep--blind">
-        <div class="rmm-fstep-tag">El problema</div>
-        <div class="rmm-fstep-name">Los benchmarks genéricos no lo detectan</div>
-        <div class="rmm-fstep-desc">Un benchmark de capacidad general puede dar puntuación alta aunque el modelo falle sistemáticamente en grupos subrepresentados. El sesgo solo es visible en benchmarks de subgrupos específicos.</div>
+        <div class="rmm-fstep-tag">Medición</div>
+        <div class="rmm-fstep-name">Promedio engañoso</div>
+        <div class="rmm-fstep-desc">Desglosa los errores por grupo.</div>
       </div>
     </div>
 
     <div class="rmm-high-risk">
-      <div class="rmm-hr-label">Contextos de mayor impacto</div>
+      <div class="rmm-hr-label">Qué comprobar</div>
       <div class="rmm-hr-cards">
         <div class="rmm-hr-card">
           <div class="rmm-hr-icon">👤</div>
           <div class="rmm-hr-name">Reconocimiento facial</div>
-          <div class="rmm-hr-note">tasas de error sistemáticamente más altas en personas de piel más oscura y en mujeres</div>
+          <div class="rmm-hr-note">Compara falsos rechazos por tono de piel.</div>
         </div>
         <div class="rmm-hr-card">
           <div class="rmm-hr-icon">📋</div>
           <div class="rmm-hr-name">Selección de personal</div>
-          <div class="rmm-hr-note">análisis de CV con foto o vídeo puede penalizar rasgos físicos sin relación con el puesto</div>
+          <div class="rmm-hr-note">Repite la evaluación del mismo CV sin foto.</div>
         </div>
         <div class="rmm-hr-card">
           <div class="rmm-hr-icon">🏥</div>
           <div class="rmm-hr-name">Evaluación médica</div>
-          <div class="rmm-hr-note">diagnóstico por imagen con representación desigual de grupos en los datos de entrenamiento</div>
+          <div class="rmm-hr-note">Compara diagnósticos omitidos por grupo.</div>
         </div>
       </div>
     </div>
@@ -138,9 +136,19 @@
 
 /* TAB 1 — FLOW */
 .rmm-flow { display: flex; gap: 8px; align-items: stretch; }
-.rmm-farr {
-  font-size: 18px; font-weight: 900; color: var(--rmut);
-  display: flex; align-items: center; flex-shrink: 0;
+@media (min-width: 701px) {
+  .rmm-flow { gap: 26px; }
+  .rmm-fstep { position: relative; }
+  .rmm-fstep + .rmm-fstep::before {
+    content: "→";
+    position: absolute;
+    right: 100%;
+    width: 26px;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: var(--rmut);
+  }
 }
 .rmm-fstep {
   flex: 1; padding: 10px 12px; border-radius: 10px;
@@ -216,7 +224,6 @@
 
 @media (max-width: 640px) {
   .rmm-flow { flex-direction: column; }
-  .rmm-farr { display: none; }
   .rmm-hr-cards { flex-direction: column; }
   .rmm-tiers { grid-template-columns: 1fr 1fr; }
 }

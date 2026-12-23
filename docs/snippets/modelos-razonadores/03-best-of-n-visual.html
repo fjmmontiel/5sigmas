@@ -1,7 +1,7 @@
 <div class="bn-wrap" data-demo="03-best-of-n-visual" data-default="mecanismo">
   <div class="bn-hd">
     <div class="bn-title">Best-of-N: generar múltiples respuestas y elegir la mejor</div>
-    <div class="bn-sub">La palanca más simple de test-time compute: más intentos independientes, mejor resultado esperado. Tres variantes con distintos criterios de selección.</div>
+    <div class="bn-sub">¿Qué prueba te convence más?</div>
   </div>
 
   <nav class="bn-nav" data-role="tablist" aria-label="Secciones">
@@ -14,7 +14,7 @@
 
     <!-- TAB 1: Mecanismo -->
     <section class="bn-panel" data-panel="mecanismo">
-      <div class="bn-intro">Mismo prompt, N ejecuciones independientes con temperatura > 0. El criterio de selección determina qué variante es.</div>
+      <div class="bn-intro">Tres intentos independientes. Compara los pasos antes de ver las notas.</div>
       <div class="bn-flow">
         <div class="bn-prompt">
           <div class="bn-prompt-label">PROMPT</div>
@@ -26,35 +26,60 @@
           <div class="bn-fanout-arr">↘</div>
         </div>
         <div class="bn-candidates">
-          <div class="bn-candidate bn-candidate--winner">
+          <div class="bn-candidate">
             <div class="bn-cand-tag">Candidato 1</div>
-            <div class="bn-cand-body">"Traza una recta paralela al lado BC por el vértice A. Los ángulos alternos internos dan α = α', β = β'. La recta completa es 180°, luego α + β + γ = 180°."</div>
-            <div class="bn-cand-score">
-              <div class="bn-score-bar"><div class="bn-score-fill" style="width:91%"></div></div>
-              <div class="bn-score-val">0.91 ★ Seleccionado</div>
-            </div>
+            <div class="bn-cand-body">Por A, traza una paralela a BC. Los tres ángulos forman una recta.</div>
           </div>
           <div class="bn-candidate">
             <div class="bn-cand-tag">Candidato 2</div>
-            <div class="bn-cand-body">"Considera la suma de los ángulos exteriores que siempre es 360°. Como cada ángulo exterior + interior = 180°, para los tres vértices: 3×180° - (α+β+γ) = 360°, luego α+β+γ = 180°."</div>
-            <div class="bn-cand-score">
-              <div class="bn-score-bar"><div class="bn-score-fill" style="width:78%"></div></div>
-              <div class="bn-score-val">0.78</div>
-            </div>
+            <div class="bn-cand-body">Los exteriores suman 360°. Los interiores suman 3 × 180° − 360°.</div>
           </div>
           <div class="bn-candidate">
             <div class="bn-cand-tag">Candidato 3</div>
-            <div class="bn-cand-body">"Por el postulado de Euclides, en geometría plana la suma de ángulos internos de cualquier polígono de n lados es (n-2)×180°. Para n=3, el resultado es 180°."</div>
+            <div class="bn-cand-body">Un polígono suma (n − 2) × 180°. Aquí n = 3.</div>
+          </div>
+        </div>
+        <details class="s5-worked-detail">
+          <summary>Ver puntuaciones y criterio</summary>
+          <div>
+            <div class="bn-cand-score bn-cand-score--winner">
+              <div class="bn-cand-tag">Candidato 1</div>
+              <div class="bn-score-bar"><div class="bn-score-fill" style="width:91%"></div></div>
+              <div class="bn-score-val">0.91 ★ Seleccionado</div>
+            </div>
             <div class="bn-cand-score">
+              <div class="bn-cand-tag">Candidato 2</div>
+              <div class="bn-score-bar"><div class="bn-score-fill" style="width:78%"></div></div>
+              <div class="bn-score-val">0.78</div>
+            </div>
+            <div class="bn-cand-score">
+              <div class="bn-cand-tag">Candidato 3</div>
               <div class="bn-score-bar"><div class="bn-score-fill" style="width:65%"></div></div>
               <div class="bn-score-val">0.65</div>
             </div>
+            <div class="bn-select">
+              <svg role="img" aria-label="Triángulo ABC con una paralela a BC por A" viewBox="0 0 240 136" width="240" style="display:block;max-width:100%;margin:auto">
+                <path d="M96 26H70A26 26 0 0 0 80.4 46.8ZM36 106H62A26 26 0 0 0 51.6 85.2Z" fill="#4187ee"/>
+                <path d="M96 26H122A26 26 0 0 1 116.8 41.6ZM202.67 106H176.67A26 26 0 0 1 181.87 90.4Z" fill="#ec7c27"/>
+                <path d="M96 26L80.4 46.8A26 26 0 0 0 116.8 41.6Z" fill="#24ab87"/>
+                <g stroke="currentColor" stroke-width="1.6" fill="none">
+                  <path d="M8 26H232" stroke-dasharray="5 3"/>
+                  <path d="M96 26L36 106H202.67Z"/>
+                </g>
+                <g fill="currentColor" font-size="16" font-weight="700" text-anchor="middle">
+                  <text x="96" y="19">A</text>
+                  <text x="36" y="126">B</text>
+                  <text x="203" y="126">C</text>
+                </g>
+              </svg>
+              <div>Los ángulos de B y C se repiten en A por ser alternos internos. Junto al ángulo de A forman 180°.</div>
+            </div>
+            <div class="bn-select">
+              <div class="bn-select-label">CRITERIO DE SELECCIÓN (PRM)</div>
+              <div class="bn-select-result">Gana la primera por la media de sus pasos. Las tres llegan a 180°. Las notas son ilustrativas.</div>
+            </div>
           </div>
-        </div>
-        <div class="bn-select">
-          <div class="bn-select-label">CRITERIO DE SELECCIÓN (PRM)</div>
-          <div class="bn-select-result">→ Candidato 1 seleccionado por mayor puntuación media de pasos intermedios</div>
-        </div>
+        </details>
       </div>
     </section>
 
@@ -205,15 +230,14 @@
 .bn-fanout-arr--center { font-size: 16px; }
 .bn-candidates { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
 .bn-candidate { border: 1px solid var(--bbd); border-radius: 12px; padding: 10px 12px; background: color-mix(in srgb,var(--bbg) 88%,#0f172a 12%); display: grid; gap: 7px; }
-.bn-candidate--winner { border-color: color-mix(in srgb,var(--ba) 30%,var(--bbd)); background: color-mix(in srgb,var(--ba) 6%,var(--bbg)); }
 .bn-cand-tag { font-size: 9px; font-weight: 900; text-transform: uppercase; letter-spacing: .07em; color: var(--bmut); }
 .bn-cand-body { font-size: 11.5px; color: var(--bfg); line-height: 1.45; }
 .bn-cand-score { display: grid; gap: 4px; }
 .bn-score-bar { height: 5px; background: color-mix(in srgb,var(--bfg) 8%,transparent); border-radius: 999px; overflow: hidden; }
 .bn-score-fill { height: 100%; background: #26A69A; border-radius: 999px; }
-.bn-candidate--winner .bn-score-fill { background: #26A69A; }
+.bn-cand-score--winner .bn-score-fill { background: #26A69A; }
 .bn-score-val { font-size: 10.5px; font-weight: 900; color: var(--bmut); font-family: "SF Mono","JetBrains Mono","Courier New",monospace; }
-.bn-candidate--winner .bn-score-val { color: var(--ba); }
+.bn-cand-score--winner .bn-score-val { color: var(--ba); }
 .bn-select { border: 1px solid color-mix(in srgb,var(--ba) 25%,var(--bbd)); border-radius: 10px; padding: 8px 14px; background: color-mix(in srgb,var(--ba) 6%,var(--bbg)); display: grid; gap: 3px; }
 .bn-select-label { font-size: 9px; font-weight: 900; text-transform: uppercase; letter-spacing: .07em; color: var(--bmut); }
 .bn-select-result { font-size: 12.5px; font-weight: 700; color: var(--ba); }

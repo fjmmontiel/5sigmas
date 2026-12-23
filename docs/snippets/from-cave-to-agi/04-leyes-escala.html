@@ -2,21 +2,21 @@
 
   <div class="les-hd">
     <div class="les-title">Escalar tiene retorno predecible</div>
-    <div class="les-sub">Antes de las leyes de escala, nadie sabía si doblar el compute produciría un modelo mejor. Las leyes de escala dijeron que sí, y exactamente cuánto mejor: la mejora sigue una curva de potencia consistente en parámetros, datos y cómputo.</div>
+    <div class="les-sub">¿Qué aporta 10× más cómputo?</div>
   </div>
 
   <!-- Main concept: the insight = predictability -->
   <div class="les-insight-row">
     <div class="les-insight-card les-insight-card--before">
       <div class="les-insight-tag">ANTES · 2019</div>
-      <div class="les-insight-q">"¿Vale la pena invertir 10× más compute?"</div>
-      <div class="les-insight-a les-insight-a--unk">Desconocido. Se probaba y se veía.</div>
+      <div class="les-insight-q">¿Cómo estimarlo?</div>
+      <div class="les-insight-a les-insight-a--unk">Entrenar y medir.</div>
     </div>
     <div class="les-insight-arrow">→</div>
     <div class="les-insight-card les-insight-card--after">
       <div class="les-insight-tag les-insight-tag--after">DESPUÉS · Kaplan et al. 2020</div>
-      <div class="les-insight-q">"¿Vale la pena invertir 10× más compute?"</div>
-      <div class="les-insight-a les-insight-a--ok">Sí. La pérdida baja en un factor predecible. Puedes planificarlo antes de entrenar.</div>
+      <div class="les-insight-q">¿Cómo estimarlo?</div>
+      <div class="les-insight-a les-insight-a--ok">Extrapolar pruebas pequeñas y comparables.</div>
     </div>
   </div>
 
@@ -41,12 +41,12 @@
         <div class="les-examples">
           <div class="les-example">
             <div class="les-ex-prompt">Pregunta: ¿Cuál es la capital de Francia?</div>
-            <div class="les-ex-out les-ex-out--bad">Respuesta del modelo: "Francia es un país. Los países tienen capitales. Una capital es una ciudad. Ciudades como Londres son capitales."</div>
+            <div class="les-ex-out les-ex-out--bad">«Francia tiene una capital. Londres es una.»</div>
             <div class="les-ex-label les-label--bad">Incoherente · no responde</div>
           </div>
           <div class="les-example">
             <div class="les-ex-prompt">Tarea: Traduce "Hello" al español</div>
-            <div class="les-ex-out les-ex-out--bad">Respuesta del modelo: "Hola. Es una palabra. Saludar es importante. Las palabras cambian entre idiomas."</div>
+            <div class="les-ex-out les-ex-out--bad">«Hola. Los idiomas cambian.»</div>
             <div class="les-ex-label les-label--bad">No sigue la instrucción</div>
           </div>
         </div>
@@ -216,6 +216,9 @@
 
 .les-formula-note { font-size: 10.5px; color: var(--emut); font-style: italic; line-height: 1.55; padding: 8px 12px; border-radius: 8px; background: color-mix(in srgb,var(--ec) 5%,transparent); border: 1px solid color-mix(in srgb,var(--ec) 12%,transparent); }
 .les-formula-eq { font-family: "SF Mono","JetBrains Mono","Courier New",monospace; font-style: normal; font-weight: 800; color: var(--ec); margin-right: 6px; }
+@media (max-width: 400px) {
+  .les-example { padding: 8px; }
+}
 </style>
 
 <script>

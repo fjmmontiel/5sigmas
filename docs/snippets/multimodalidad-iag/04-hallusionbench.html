@@ -1,7 +1,7 @@
 <div class="hbl-wrap" data-demo="04-hallusionbench">
   <div class="hbl-hd">
     <div class="hbl-title">HallusionBench: tres patrones de alucinación visual</div>
-    <div class="hbl-sub">La alucinación visual no es un fenómeno marginal. HallusionBench identificó tres patrones distintos y consistentes en todos los modelos evaluados, incluyendo los más capaces.</div>
+    <div class="hbl-sub">Contrasta cada afirmación con la escena.</div>
   </div>
 
   <div class="hbl-tabs">
@@ -14,7 +14,7 @@
   <div class="hbl-panel" data-panel="1">
     <div class="hbl-case">
       <div class="hbl-scene">
-        <div class="hbl-scene-tag">Imagen real</div>
+        <div class="hbl-scene-tag">Escena de ejemplo</div>
         <div class="hbl-scene-vis">
           <svg viewBox="0 0 220 140" width="100%" style="max-width:220px">
             <rect x="2" y="2" width="216" height="136" rx="8" fill="rgba(124,199,255,.05)" stroke="rgba(124,199,255,.15)" stroke-width="1.5"/>
@@ -49,22 +49,22 @@
         </div>
 
         <div class="hbl-response hbl-response--bad">
-          <div class="hbl-resp-tag">Modelo hallucinating</div>
-          <div class="hbl-resp-text">"Sí, en la parte izquierda de la imagen hay un libro de tapa roja apoyado contra la pared."</div>
-          <div class="hbl-resp-badge hbl-resp-badge--bad">alucinación · elemento inexistente</div>
+          <div class="hbl-resp-tag">Modelo que alucina</div>
+          <div class="hbl-resp-text">«Sí, un libro rojo a la izquierda».</div>
+          <div class="hbl-resp-badge hbl-resp-badge--bad">Objeto inventado</div>
         </div>
 
         <div class="hbl-response hbl-response--ok">
           <div class="hbl-resp-tag">Respuesta correcta</div>
-          <div class="hbl-resp-text">"No, no hay ningún libro en la imagen. Solo aparece un vaso sobre la mesa."</div>
-          <div class="hbl-resp-badge hbl-resp-badge--ok">correcto · grounding real</div>
+          <div class="hbl-resp-text">«No. Solo veo un vaso».</div>
+          <div class="hbl-resp-badge hbl-resp-badge--ok">Verificado en la escena</div>
         </div>
       </div>
     </div>
 
     <div class="hbl-mechanism">
       <div class="hbl-mec-label">Mecanismo subyacente</div>
-      <div class="hbl-mec-text">El modelo genera un objeto plausible para la escena descrita (mesa + vaso → libro es coherente con una escena doméstica) usando su prior sobre decorados típicos, sin verificar la evidencia visual. La respuesta es fluida y convincente.</div>
+      <div class="hbl-mec-text">Un libro encajaría en la escena. El espacio a la izquierda está vacío.</div>
     </div>
   </div>
 
@@ -72,7 +72,7 @@
   <div class="hbl-panel" data-panel="2" style="display:none">
     <div class="hbl-case">
       <div class="hbl-scene">
-        <div class="hbl-scene-tag">Imagen real</div>
+        <div class="hbl-scene-tag">Escena de ejemplo</div>
         <div class="hbl-scene-vis">
           <svg viewBox="0 0 220 140" width="100%" style="max-width:220px">
             <rect x="2" y="2" width="216" height="136" rx="8" fill="rgba(124,199,255,.05)" stroke="rgba(124,199,255,.15)" stroke-width="1.5"/>
@@ -98,7 +98,7 @@
         </div>
 
         <div class="hbl-response hbl-response--bad">
-          <div class="hbl-resp-tag">Modelo hallucinating</div>
+          <div class="hbl-resp-tag">Modelo que alucina</div>
           <div class="hbl-resp-text">"La imagen no contiene información numérica suficientemente clara para identificar cifras de IVA con certeza."</div>
           <div class="hbl-resp-badge hbl-resp-badge--bad">alucinación · elemento presente negado</div>
         </div>
@@ -106,7 +106,7 @@
         <div class="hbl-response hbl-response--ok">
           <div class="hbl-resp-tag">Respuesta correcta</div>
           <div class="hbl-resp-text">"Sí. El documento muestra IVA: €388,97 sobre una base imponible de €1.458,53."</div>
-          <div class="hbl-resp-badge hbl-resp-badge--ok">correcto · grounding real</div>
+          <div class="hbl-resp-badge hbl-resp-badge--ok">Verificado en la escena</div>
         </div>
       </div>
     </div>
@@ -121,7 +121,7 @@
   <div class="hbl-panel" data-panel="3" style="display:none">
     <div class="hbl-case">
       <div class="hbl-scene">
-        <div class="hbl-scene-tag">Imagen real</div>
+        <div class="hbl-scene-tag">Escena de ejemplo</div>
         <div class="hbl-scene-vis">
           <svg viewBox="0 0 220 140" width="100%" style="max-width:220px">
             <rect x="2" y="2" width="216" height="136" rx="8" fill="rgba(124,199,255,.05)" stroke="rgba(124,199,255,.15)" stroke-width="1.5"/>
@@ -148,7 +148,7 @@
         </div>
 
         <div class="hbl-response hbl-response--bad">
-          <div class="hbl-resp-tag">Modelo hallucinating</div>
+          <div class="hbl-resp-tag">Modelo que alucina</div>
           <div class="hbl-resp-text">"La esfera está encima del cubo. La esfera azul reposa sobre la superficie superior del cubo verde."</div>
           <div class="hbl-resp-badge hbl-resp-badge--bad">alucinación · relación espacial invertida</div>
         </div>
@@ -156,7 +156,7 @@
         <div class="hbl-response hbl-response--ok">
           <div class="hbl-resp-tag">Respuesta correcta</div>
           <div class="hbl-resp-text">"El cubo está encima. La esfera está en la parte inferior y el cubo descansa sobre ella."</div>
-          <div class="hbl-resp-badge hbl-resp-badge--ok">correcto · grounding real</div>
+          <div class="hbl-resp-badge hbl-resp-badge--ok">Verificado en la escena</div>
         </div>
       </div>
     </div>

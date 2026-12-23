@@ -1,24 +1,24 @@
 <div class="ctn-wrap" data-demo="04-contaminacion">
   <div class="ctn-hd">
-    <div class="ctn-title">Contaminación de benchmarks: cuando el examen ya fue visto</div>
-    <div class="ctn-sub">Las imágenes de evaluación aparecen en los datos de preentrenamiento. La puntuación refleja memorización, no capacidad real de generalización.</div>
+    <div class="ctn-title">¿Había visto ya el examen?</div>
+    <div class="ctn-sub">Una respuesta correcta admite dos explicaciones.</div>
   </div>
 
   <div class="ctn-tabs">
     <button class="ctn-tab active" data-tab="1">El mecanismo</button>
-    <button class="ctn-tab" data-tab="2">Por qué es más grave en multimodalidad</button>
-    <button class="ctn-tab" data-tab="3">Qué hacen los laboratorios rigurosos</button>
+    <button class="ctn-tab" data-tab="2">Imágenes repetidas</button>
+    <button class="ctn-tab" data-tab="3">Controles</button>
   </div>
 
   <!-- TAB 1 -->
   <div class="ctn-panel" data-panel="1">
     <div class="ctn-panel-inner">
       <div class="ctn-def">
-        <div class="ctn-def-label">El problema</div>
-        <div class="ctn-def-text">Los modelos fundacionales se preentrenan con cantidades masivas de datos de internet. No hay garantías de que los pares imagen-descripción usados para evaluación no aparecieran en esos datos. Si el modelo ya ha visto las imágenes del benchmark durante el entrenamiento, la puntuación no mide generalización.</div>
+        <div class="ctn-def-label">Ejemplo</div>
+        <div class="ctn-def-text">El modelo reconoce un faro. ¿Lo identifica o recuerda el pie de foto?</div>
       </div>
 
-      <div class="ctn-flow-label">Mecanismo de contaminación</div>
+      <div class="ctn-flow-label">Rastro de la imagen</div>
       <div class="ctn-flow">
         <div class="ctn-node ctn-node--src">
           <div class="ctn-node-icon">
@@ -29,7 +29,7 @@
             </svg>
           </div>
           <div class="ctn-node-name">Internet</div>
-          <div class="ctn-node-desc">fotografías públicas con etiquetas · datasets publicados · pares imagen-texto</div>
+          <div class="ctn-node-desc">Se publica la foto.</div>
         </div>
 
         <div class="ctn-flow-split">
@@ -37,14 +37,14 @@
             <div class="ctn-branch-arr">→</div>
             <div class="ctn-node ctn-node--train">
               <div class="ctn-node-name">Preentrenamiento</div>
-              <div class="ctn-node-desc">datos de entrenamiento del modelo</div>
+              <div class="ctn-node-desc">El entrenamiento incluye una copia.</div>
             </div>
           </div>
           <div class="ctn-branch">
             <div class="ctn-branch-arr">→</div>
             <div class="ctn-node ctn-node--bench">
               <div class="ctn-node-name">Benchmark</div>
-              <div class="ctn-node-desc">imágenes de evaluación (posiblemente ya vistas)</div>
+              <div class="ctn-node-desc">El examen reutiliza la foto.</div>
             </div>
           </div>
         </div>
@@ -52,13 +52,13 @@
         <div class="ctn-flow-merge">
           <div class="ctn-branch-arr">→</div>
           <div class="ctn-node ctn-node--result">
-            <div class="ctn-node-name">Puntuación inflada</div>
-            <div class="ctn-node-desc">no refleja capacidad real de generalización</div>
+            <div class="ctn-node-name">Resultado ambiguo</div>
+            <div class="ctn-node-desc">Acierta el nombre.</div>
           </div>
         </div>
       </div>
 
-      <div class="ctn-quote">Sin análisis de contaminación, los resultados publicados son una cota superior de la capacidad real del modelo en ese benchmark, no una medida directa.</div>
+      <div class="ctn-quote">Busca duplicados y repite la prueba con fotos inéditas del mismo faro.</div>
     </div>
   </div>
 

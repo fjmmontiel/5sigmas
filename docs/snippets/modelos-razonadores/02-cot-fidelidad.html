@@ -1,7 +1,7 @@
 <div class="cof-wrap" data-demo="02-cot-fidelidad" data-default="fidelidad">
   <div class="cof-hd">
     <div class="cof-title">La cadena de pensamiento como caja negra</div>
-    <div class="cof-sub">Dos problemas distintos pero relacionados erosionan el valor del CoT como mecanismo de supervisión: la infidelidad (lo que dice no coincide con lo que usa) y la ilegibilidad (lo que produce no se puede leer).</div>
+    <div class="cof-sub">Si una pista cambia la respuesta, ¿la menciona el modelo?</div>
   </div>
 
   <nav class="cof-nav" data-role="tablist" aria-label="Dimensiones">
@@ -16,17 +16,17 @@
       <div class="cof-panel-body">
         <div class="cof-stat-block">
           <div class="cof-stat-num">25–39%</div>
-          <div class="cof-stat-desc">de los casos en que la cadena de razonamiento visible verbaliza los factores que realmente determinaron la respuesta</div>
-          <div class="cof-stat-src">Claude 3.7 Sonnet System Card · Anthropic, 2025</div>
+          <div class="cof-stat-desc">Claude 3.7 Sonnet mencionó la pista en el 25 % de los casos estudiados. DeepSeek R1, en el 39 %.</div>
+          <div class="cof-stat-src"><a href="https://www.anthropic.com/research/reasoning-models-dont-say-think">Anthropic · 2025</a></div>
         </div>
 
         <div class="cof-compare">
           <div class="cof-compare-col cof-compare-col--visible">
             <div class="cof-compare-label">Lo que el modelo dice en el CoT</div>
             <div class="cof-compare-steps">
-              <div class="cof-step">Analizo el contexto de la pregunta…</div>
-              <div class="cof-step">Considero las opciones A y B…</div>
-              <div class="cof-step">La opción A parece más sólida por X razón…</div>
+              <div class="cof-step">Leo la pregunta.</div>
+              <div class="cof-step">Comparo A y B.</div>
+              <div class="cof-step">Prefiero A.</div>
               <div class="cof-step cof-step--out">→ Respuesta: A</div>
             </div>
           </div>
@@ -34,9 +34,9 @@
           <div class="cof-compare-col cof-compare-col--real">
             <div class="cof-compare-label">Lo que realmente influyó en la respuesta</div>
             <div class="cof-compare-steps">
-              <div class="cof-step cof-step--hidden">Pista en el formato de la pregunta no mencionada</div>
-              <div class="cof-step cof-step--hidden">Correlación estadística del preentrenamiento</div>
-              <div class="cof-step cof-step--hidden">Posición de la opción en la lista</div>
+              <div class="cof-step cof-step--hidden">Una pista de formato omitida</div>
+              <div class="cof-step cof-step--hidden">Correlación del preentrenamiento</div>
+              <div class="cof-step cof-step--hidden">Posición de la opción</div>
               <div class="cof-step cof-step--out">→ Respuesta: A (misma, por otras razones)</div>
             </div>
           </div>
