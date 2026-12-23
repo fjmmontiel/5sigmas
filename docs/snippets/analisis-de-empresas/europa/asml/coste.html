@@ -19,7 +19,16 @@
  .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
  .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
  .bar .redo { background:var(--rust); }
- .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
+ .case strong { display:block; font-size:1.26rem; line-height:1.2; margin:.42rem 0; color:var(--teal); }
+ .case1 strong { color:var(--ink); }
+ .case2 strong { color:var(--rust); }
+ .case2 .trip { background:var(--rust); }
+ .case { font-variant-numeric:tabular-nums; }
+ .case .unit { justify-content:space-between; }
+ .case .bar { height:.93rem; }
+ .case .bar::after { content:""; position:absolute; inset:0 auto 0 92.5%; border-left:2px solid var(--ink); }
+ fieldset { margin:.6rem 0; }
+ label span { min-height:44px; display:flex; align-items:center; padding-inline:.48rem; }
  @media(prefers-reduced-motion:no-preference) { .bar { animation:asml-coste-reveal .38s ease-out both; } }
 
 }
@@ -31,20 +40,33 @@
  .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
  }
 
- @scope (.asml-coste) {
- .ledger { display:grid; grid-template-columns:1fr 1fr; gap:1.2em; }
- .ledger div { padding-top:.7em; border-top:3px solid var(--teal); }
- .ledger strong { font-size:clamp(23px,3vw,34px); display:block; line-height:1.15; margin:.4em 0; }
- @media(max-width:540px){ .ledger {grid-template-columns:1fr;} }
- }
 </style>
 <h3>El precio de revisar cuatro lotes más</h3>
 <p>Ejemplo hipotético · Revisión, demora y pérdidas por desviaciones omitidas. Escala de 0 a 12.000 €.</p>
 <fieldset><legend>Coste incremental</legend><label><input type="radio" name="asml-coste" value="0" checked><span>700 €</span></label>
 <label><input type="radio" name="asml-coste" value="1"><span>2.300 €</span></label>
 <label><input type="radio" name="asml-coste" value="2"><span>3.000 €</span></label>
-<div class="case case0"><strong>Ahorro de +1.600 €</strong>Inicial · 11.100 €<div class="bar" aria-hidden="true"><i class="call" style="--w:92.5%"></i></div>Asistido<div class="bar" aria-hidden="true"><i class="trip" style="--w:79.16666666666667%"></i></div><p>Evitar una desviación más compensa tres falsas alarmas adicionales hasta 2.300 € de coste incremental.</p></div>
-<div class="case case1"><strong>Ahorro de +0 €</strong>Inicial · 11.100 €<div class="bar" aria-hidden="true"><i class="call" style="--w:92.5%"></i></div>Asistido<div class="bar" aria-hidden="true"><i class="trip" style="--w:92.5%"></i></div><p>Evitar una desviación más compensa tres falsas alarmas adicionales hasta 2.300 € de coste incremental.</p></div>
-<div class="case case2"><strong>Ahorro de -700 €</strong>Inicial · 11.100 €<div class="bar" aria-hidden="true"><i class="call" style="--w:92.5%"></i></div>Asistido<div class="bar" aria-hidden="true"><i class="trip" style="--w:98.33333333333333%"></i></div><p>Evitar una desviación más compensa tres falsas alarmas adicionales hasta 2.300 € de coste incremental.</p></div>
+<div class="case case0">
+  <strong>Ahorro de 1.600 €</strong>
+  <div class="unit"><span>Inicial</span><b>11.100 €</b></div>
+  <div class="bar" aria-hidden="true"><i class="call" style="--w:92.5%"></i></div>
+  <div class="unit"><span>Asistido</span><b>9.500 €</b></div>
+  <div class="bar" aria-hidden="true"><i class="trip" style="--w:79.17%"></i></div>
+</div>
+<div class="case case1">
+  <strong>Mismo coste</strong>
+  <div class="unit"><span>Inicial</span><b>11.100 €</b></div>
+  <div class="bar" aria-hidden="true"><i class="call" style="--w:92.5%"></i></div>
+  <div class="unit"><span>Asistido</span><b>11.100 €</b></div>
+  <div class="bar" aria-hidden="true"><i class="trip" style="--w:92.5%"></i></div>
+</div>
+<div class="case case2">
+  <strong>Sobrecoste de 700 €</strong>
+  <div class="unit"><span>Inicial</span><b>11.100 €</b></div>
+  <div class="bar" aria-hidden="true"><i class="call" style="--w:92.5%"></i></div>
+  <div class="unit"><span>Asistido</span><b>11.800 €</b></div>
+  <div class="bar" aria-hidden="true"><i class="trip" style="--w:98.33%"></i></div>
+</div>
 </fieldset>
+<p>Por cada 100 lotes, el ahorro cubre hasta 2.300 € de coste adicional.</p>
 </div>
