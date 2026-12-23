@@ -36,15 +36,15 @@ The [municipality of Cubatão’s July 2025 guidance](https://cubatao.sp.gov.br/
 
 ## Why Sabesp’s revenue includes construction
 
-Operating revenue reached R$38,092.1 million in 2025, up 5.4% on 2024. The revenue reconciliation lists R$24,761.1 million from sanitation services and R$14,437.4 million from construction separately. The final figure also reflects the concession’s financial asset and deductions including taxes and fees. [Form 20-F, reconciliation of gross to net revenue](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
+Operating revenue reached R&#36;38,092.1 million in 2025, up 5.4% on 2024. The revenue reconciliation lists R&#36;24,761.1 million from sanitation services and R&#36;14,437.4 million from construction separately. The final figure also reflects the concession’s financial asset and deductions including taxes and fees. [Form 20-F, reconciliation of gross to net revenue](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
 
 {{ include_html("snippets/analisis-de-empresas/latam/sabesp/cuentas.html", anim_shell="on") }}
 
-Construction accounts for much of the year-to-year movement. That line stood at R$6,225.9 million in 2024. The amount linked to the concession’s financial asset, meanwhile, fell from R$9,151.3 million to R$1,676.4 million. Group growth tells us little about the calls Sabesp had to handle. [Sabesp’s accounting breakdown](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
+Construction accounts for much of the year-to-year movement. That line stood at R&#36;6,225.9 million in 2024. The amount linked to the concession’s financial asset, meanwhile, fell from R&#36;9,151.3 million to R&#36;1,676.4 million. Group growth tells us little about the calls Sabesp had to handle. [Sabesp’s accounting breakdown](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
 
 {{ include_html("snippets/analisis-de-empresas/latam/sabesp/cambio.html", anim_shell="on") }}
 
-The company offers another way to gauge scale. In the [adjusted net revenue section of its third-quarter 2026 release](https://www.sec.gov/Archives/edgar/data/1170858/000129281426005156/sbspr3q26_6k.htm), core services contributed R$5.958 billion in the quarter, up 9% year on year. Sabesp breaks that movement down into a positive 7.7% net price effect, a positive 2.1% volume effect and a negative 0.8% sales mix effect. This is an adjusted measure for part of the business over three months. Annualising it and comparing it directly with reported annual revenue would mix two different scopes.
+The company offers another way to gauge scale. In the [adjusted net revenue section of its third-quarter 2026 release](https://www.sec.gov/Archives/edgar/data/1170858/000129281426005156/sbspr3q26_6k.htm), core services contributed R&#36;5.958 billion in the quarter, up 9% year on year. Sabesp breaks that movement down into a positive 7.7% net price effect, a positive 2.1% volume effect and a negative 0.8% sales mix effect. This is an adjusted measure for part of the business over three months. Annualising it and comparing it directly with reported annual revenue would mix two different scopes.
 
 ## From minutes on the phone to cubic metres
 

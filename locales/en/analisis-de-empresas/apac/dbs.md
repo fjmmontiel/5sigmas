@@ -26,15 +26,15 @@ The situation is hypothetical. Looking up a transaction from the chat is a real 
 
 ## How the Singapore group earns its income
 
-DBS serves individuals and businesses and manages wealth. Its [2025 consolidated accounts](https://www.dbs.com/annualreports/2025/i/pdf/dbs-ar-2025-financial-statements.pdf#page=1) show total income of S$22.9 billion, up from S$22.297 billion in 2024. Net interest income was S$14.5 billion and non-interest income totalled S$8.4 billion.
+DBS serves individuals and businesses and manages wealth. Its [2025 consolidated accounts](https://www.dbs.com/annualreports/2025/i/pdf/dbs-ar-2025-financial-statements.pdf#page=1) show total income of S&#36;22.9 billion, up from S&#36;22.297 billion in 2024. Net interest income was S&#36;14.5 billion and non-interest income totalled S&#36;8.4 billion.
 
 {{ include_html("snippets/analisis-de-empresas/apac/dbs/cuentas.html", anim_shell="on") }}
 
-Of the S$603 million increase, S$527 million came from non-interest income. Changes in wealth management fees or markets income can move that figure. Isolating the contribution of a corporate banking assistant requires looking at the task that changed.
+Of the S&#36;603 million increase, S&#36;527 million came from non-interest income. Changes in wealth management fees or markets income can move that figure. Isolating the contribution of a corporate banking assistant requires looking at the task that changed.
 
 ## The billion dollars DBS attributes to data and AI
 
-The [chairman and CEO’s letter](https://www.dbs.com/annualreports/2025/letter-from-chairman-ceo.html) attributes about S$1 billion of economic value in 2025 to data analytics, AI and machine learning. That estimate covers more than 2,000 models and over 430 use cases. Dividing the amount by the case count would give equal weight to projects with different functions and reach.
+The [chairman and CEO’s letter](https://www.dbs.com/annualreports/2025/letter-from-chairman-ceo.html) attributes about S&#36;1 billion of economic value in 2025 to data analytics, AI and machine learning. That estimate covers more than 2,000 models and over 430 use cases. Dividing the amount by the case count would give equal weight to projects with different functions and reach.
 
 {{ include_html("snippets/analisis-de-empresas/apac/dbs/valor.html", anim_shell="on") }}
 

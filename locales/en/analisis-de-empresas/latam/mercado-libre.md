@@ -26,9 +26,9 @@ The scene is fictional, but it illustrates a real decision at Mercado Ads. Its E
 
 ## A business that earns from selling, financing and visibility
 
-Mercado Libre brings together a marketplace, a logistics network, payments and lending. Net revenues and financial income reached US$28.893 billion in 2025, up from US$20.777 billion in 2024 and US$15.107 billion in 2023. The 2025 figure rose 39.1% and measures what the company recognises as income from its activities. The full value of products sold by third parties is a separate measure. [2025 Form 10-K, business and consolidated results](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm).
+Mercado Libre brings together a marketplace, a logistics network, payments and lending. Net revenues and financial income reached US&#36;28.893 billion in 2025, up from US&#36;20.777 billion in 2024 and US&#36;15.107 billion in 2023. The 2025 figure rose 39.1% and measures what the company recognises as income from its activities. The full value of products sold by third parties is a separate measure. [2025 Form 10-K, business and consolidated results](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm).
 
-Commerce contributed US$16.294 billion in 2025 and fintech US$12.599 billion. Together they added US$8.116 billion compared with 2024. Commerce accounted for US$4.135 billion of that increase and fintech for US$3.981 billion. Although commerce remains the larger business, the two contributions to growth were only US$154 million apart. [Revenue breakdown by activity in the 10-K](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm).
+Commerce contributed US&#36;16.294 billion in 2025 and fintech US&#36;12.599 billion. Together they added US&#36;8.116 billion compared with 2024. Commerce accounted for US&#36;4.135 billion of that increase and fintech for US&#36;3.981 billion. Although commerce remains the larger business, the two contributions to growth were only US&#36;154 million apart. [Revenue breakdown by activity in the 10-K](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm).
 
 {{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/actividades.html", anim_shell="on") }}
 
@@ -56,7 +56,7 @@ If sixty people buy in the campaign group and fifty in the control group, the ob
 
 ## The margin left for the store
 
-Suppose the campaign costs US$300 and each sale contributes US$24 after product costs, logistics and returns. Ten additional sales would contribute US$240, leaving a US$60 shortfall. At that margin it would take thirteen whole additional sales to cover the spend. Spreading the cost over all sixty observed sales would make it look as though a sale cost just US$5 to acquire.
+Suppose the campaign costs US&#36;300 and each sale contributes US&#36;24 after product costs, logistics and returns. Ten additional sales would contribute US&#36;240, leaving a US&#36;60 shortfall. At that margin it would take thirteen whole additional sales to cover the spend. Spreading the cost over all sixty observed sales would make it look as though a sale cost just US&#36;5 to acquire.
 
 {{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/margen.html", anim_shell="on") }}
 

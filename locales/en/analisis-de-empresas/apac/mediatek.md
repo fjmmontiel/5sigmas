@@ -26,9 +26,9 @@ That imaginary scene helps explain two figures MediaTek published in February 20
 
 ## Why an engineering hour matters
 
-The Taiwanese company designs chips for phones and other connected devices. One example is the Dimensity 9500, whose production ramp contributed to sequential revenue growth in the fourth quarter of 2025. Full-year revenue reached NT$595.966 billion, up 12.3% on 2024. [Consolidated results](https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Press%20Release.pdf#page=1).
+The Taiwanese company designs chips for phones and other connected devices. One example is the Dimensity 9500, whose production ramp contributed to sequential revenue growth in the fourth quarter of 2025. Full-year revenue reached NT&#36;595.966 billion, up 12.3% on 2024. [Consolidated results](https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Press%20Release.pdf#page=1).
 
-Research and development expenses reached NT$148.306 billion. That represented 24.9% of sales, the same rounded share as a year earlier. Operating profit rose from NT$102.412 billion to NT$103.470 billion. At that scale, gaining design capacity can matter even if engineering payroll stays flat. [Annual comparison, page 6](https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Press%20Release.pdf#page=6).
+Research and development expenses reached NT&#36;148.306 billion. That represented 24.9% of sales, the same rounded share as a year earlier. Operating profit rose from NT&#36;102.412 billion to NT&#36;103.470 billion. At that scale, gaining design capacity can matter even if engineering payroll stays flat. [Annual comparison, page 6](https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Press%20Release.pdf#page=6).
 
 {{ include_html("snippets/analisis-de-empresas/apac/mediatek/cuentas.html", anim_shell="on") }}
 

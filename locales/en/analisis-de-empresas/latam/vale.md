@@ -26,9 +26,9 @@ That question emerged from a simulation Carlos Medeiros, Vale’s vice president
 
 ## One plant inside a mining group
 
-Vale sells iron ore and related products including pellets made by binding fine particles together. It also produces copper and nickel. Group net operating revenue rose 0.9% from US$38.056 billion in 2024 to US$38.403 billion in 2025. [2025 annual report, page 33](https://www.vale.com/documents/d/guest/relatorio-anual-2025_14042026#page=33).
+Vale sells iron ore and related products including pellets made by binding fine particles together. It also produces copper and nickel. Group net operating revenue rose 0.9% from US&#36;38.056 billion in 2024 to US&#36;38.403 billion in 2025. [2025 annual report, page 33](https://www.vale.com/documents/d/guest/relatorio-anual-2025_14042026#page=33).
 
-The small change in the total hides two large moves. Iron Ore Solutions lost US$1.314 billion of revenue and Vale Base Metals gained US$1.661 billion. Within the first division, pellet sales fell from US$5.921 billion to US$4.396 billion. Vale reports declines in both price and volume sold. [Form 20-F, revenue by product](https://vale.com/documents/d/guest/form-20-f-2025-en#page=118).
+The small change in the total hides two large moves. Iron Ore Solutions lost US&#36;1.314 billion of revenue and Vale Base Metals gained US&#36;1.661 billion. Within the first division, pellet sales fell from US&#36;5.921 billion to US&#36;4.396 billion. Vale reports declines in both price and volume sold. [Form 20-F, revenue by product](https://vale.com/documents/d/guest/form-20-f-2025-en#page=118).
 
 {{ include_html("snippets/analisis-de-empresas/latam/vale/ventas.html", anim_shell="on") }}
 

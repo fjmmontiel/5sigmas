@@ -20,7 +20,7 @@ video_takeaways:
 
 A crew plans to inspect a substation on the 12th. A later appendix brings the deadline forward to the 8th. The maintenance contract still says the 12th. Both documents exist and both dates are legible. Picking the wrong one is enough to arrive four days late.
 
-This is a hypothetical test for Sigma, the environmental management platform that AXIA Energia [introduced in July 2026](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1). The Brazilian company invested R$1.8 million in the project with Bip Brasil. The system uses generative AI to analyse documents and brings together information previously scattered across applications.
+This is a hypothetical test for Sigma, the environmental management platform that AXIA Energia [introduced in July 2026](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1). The Brazilian company invested R&#36;1.8 million in the project with Bip Brasil. The system uses generative AI to analyse documents and brings together information previously scattered across applications.
 
 {{ include_html("snippets/analisis-de-empresas/latam/axia-energia/fecha.html", anim_shell="on") }}
 
@@ -30,15 +30,15 @@ AXIA generates electricity and transmits it. When it introduced Sigma, it manage
 
 {{ include_html("snippets/analisis-de-empresas/latam/axia-energia/red.html", anim_shell="on") }}
 
-In 2025 it reported gross revenue of R$48.405 billion, up 1.4% on 2024. Generation contributed R$27.748 billion, transmission R$20.116 billion and other activities R$541 million. The [annual sustainability report](https://axia.com.br/documents/d/guest/relatorio-anual-sustentabilidade-2025#page=64) shows which business drove growth.
+In 2025 it reported gross revenue of R&#36;48.405 billion, up 1.4% on 2024. Generation contributed R&#36;27.748 billion, transmission R&#36;20.116 billion and other activities R&#36;541 million. The [annual sustainability report](https://axia.com.br/documents/d/guest/relatorio-anual-sustentabilidade-2025#page=64) shows which business drove growth.
 
-While gross generation revenue fell by R$348 million, transmission revenue rose by R$823 million. The network supporting growth also requires inspections and contracts to be coordinated over long distances. The deadline matters even when the fieldwork takes just a few hours.
+While gross generation revenue fell by R&#36;348 million, transmission revenue rose by R&#36;823 million. The network supporting growth also requires inspections and contracts to be coordinated over long distances. The deadline matters even when the fieldwork takes just a few hours.
 
 {{ include_html("snippets/analisis-de-empresas/latam/axia-energia/ingresos.html", anim_shell="on") }}
 
 ## What the investment in Sigma buys
 
-According to [AXIA’s announcement](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1), just over 400 operating permits entailed roughly 4,000 environmental obligations and involved more than R$300 million of investment. That last figure measures the activity under oversight. The budget for developing the tool belongs in a separate account.
+According to [AXIA’s announcement](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1), just over 400 operating permits entailed roughly 4,000 environmental obligations and involved more than R&#36;300 million of investment. That last figure measures the activity under oversight. The budget for developing the tool belongs in a separate account.
 
 {{ include_html("snippets/analisis-de-empresas/latam/axia-energia/importes.html", anim_shell="on") }}
 

@@ -26,7 +26,7 @@ The scene is fictional. It is the test I would give the investment assistant [Sa
 
 ## The business behind the message
 
-Santander Brasil ended 2025 with 73.9 million customers. The bank’s management figures show total revenue of R$83,505 million, up 2.3% on 2024. Gross financial margin contributed R$61,858 million and fees another R$21,647 million. [Integrated report, page 71](https://cms.santander.com.br/sites/WPS/documentos/arq-santander-anual-2025/26-04-20_152720_santander-rai-2025.pdf#page=71).
+Santander Brasil ended 2025 with 73.9 million customers. The bank’s management figures show total revenue of R&#36;83,505 million, up 2.3% on 2024. Gross financial margin contributed R&#36;61,858 million and fees another R&#36;21,647 million. [Integrated report, page 71](https://cms.santander.com.br/sites/WPS/documentos/arq-santander-anual-2025/26-04-20_152720_santander-rai-2025.pdf#page=71).
 
 {{ include_html("snippets/analisis-de-empresas/latam/santander-brasil/ingresos.html", anim_shell="on") }}
 

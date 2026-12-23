@@ -26,7 +26,7 @@ I would use this fictional case to test Aura, the AI assistant for Vivo, Telefô
 
 ## What one contract can cover
 
-In 2025 the Brazilian operator generated revenue of R$59.6 billion, up 6.7% year on year. EBITDA reached R$24.8 billion, up 8.5%. [Results released on 23 February 2026](https://www.telefonica.com.br/noticias/2026/fevereiro/lucro-da-vivo-em-2025).
+In 2025 the Brazilian operator generated revenue of R&#36;59.6 billion, up 6.7% year on year. EBITDA reached R&#36;24.8 billion, up 8.5%. [Results released on 23 February 2026](https://www.telefonica.com.br/noticias/2026/fevereiro/lucro-da-vivo-em-2025).
 
 {{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/escala.html", anim_shell="on") }}
 

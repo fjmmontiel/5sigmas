@@ -26,13 +26,13 @@ The example is hypothetical. It matters to Itaúsa, the Brazilian holding compan
 
 ## How a holding company earns its money
 
-Move two columns to the right in the [2025 income statement](https://vipfiles.valor.com.br/BDEmpresas/e42cb22b-9d74-4578-9efd-023984bf6705.pdf#page=25) and the scope changes. The parent records no sales of its own. It recognised R$17.291 billion in earnings from its investments, up 10.5% from R$15.641 billion a year earlier. Two columns over, the consolidated group reports R$8.249 billion in net sales. Adding those figures would mix sales and profits measured across different sets of companies.
+Move two columns to the right in the [2025 income statement](https://vipfiles.valor.com.br/BDEmpresas/e42cb22b-9d74-4578-9efd-023984bf6705.pdf#page=25) and the scope changes. The parent records no sales of its own. It recognised R&#36;17.291 billion in earnings from its investments, up 10.5% from R&#36;15.641 billion a year earlier. Two columns over, the consolidated group reports R&#36;8.249 billion in net sales. Adding those figures would mix sales and profits measured across different sets of companies.
 
 Consider a 20% stake in a business that earns 100 and distributes 30. Leaving accounting adjustments aside, the investor recognises 20 in earnings and receives 6 in dividends. A summary that treats those amounts as interchangeable would budget for 14 in cash still held by the business.
 
 {{ include_html("snippets/analisis-de-empresas/latam/itausa/participacion.html", anim_shell="on") }}
 
-The [2025 integrated report](https://api.mziq.com/mzfilemanager/v2/d/afd9200b-9b01-4d1c-bdd9-9b2c1e9b3b4d/93f626ea-02be-5fdc-ffc8-4b73efa07c4d?origin=2#page=82) provides a further measure that takes in the company’s other activities and adjusts for one-off items. Recurring net income rose from R$14.8 billion to R$16.5 billion. Recurring return on equity climbed from 17.4% to 18.4%. Here the label matters as much as the number. Calling those earnings sales would change the entire reading of the business.
+The [2025 integrated report](https://api.mziq.com/mzfilemanager/v2/d/afd9200b-9b01-4d1c-bdd9-9b2c1e9b3b4d/93f626ea-02be-5fdc-ffc8-4b73efa07c4d?origin=2#page=82) provides a further measure that takes in the company’s other activities and adjusts for one-off items. Recurring net income rose from R&#36;14.8 billion to R&#36;16.5 billion. Recurring return on equity climbed from 17.4% to 18.4%. Here the label matters as much as the number. Calling those earnings sales would change the entire reading of the business.
 
 {{ include_html("snippets/analisis-de-empresas/latam/itausa/retorno.html", anim_shell="on") }}
 

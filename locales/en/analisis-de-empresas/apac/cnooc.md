@@ -30,7 +30,7 @@ CNOOC Limited explores for and produces oil and gas, with a large part of its op
 
 {{ include_html("snippets/analisis-de-empresas/apac/cnooc/ventas.html", anim_shell="on") }}
 
-The [breakdown of prices and volumes](https://www.cnoocltd.com/english/investorrelations/reports/annualreport/material/e00883-2025AnnualResults-en.pdf#page=71) helps explain why oil and gas sales fell 5.6% even as volume increased 6.4%. CNOOC sold 589.2 million barrels of crude and liquids, 26.3 million more than in 2024. The average realised price per barrel fell from US$76.75 to US$66.47.
+The [breakdown of prices and volumes](https://www.cnoocltd.com/english/investorrelations/reports/annualreport/material/e00883-2025AnnualResults-en.pdf#page=71) helps explain why oil and gas sales fell 5.6% even as volume increased 6.4%. CNOOC sold 589.2 million barrels of crude and liquids, 26.3 million more than in 2024. The average realised price per barrel fell from US&#36;76.75 to US&#36;66.47.
 
 {{ include_html("snippets/analisis-de-empresas/apac/cnooc/precio.html", anim_shell="on") }}
 

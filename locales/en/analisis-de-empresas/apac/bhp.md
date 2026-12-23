@@ -26,9 +26,9 @@ The numbers are illustrative. The decision resembles one faced by operators at B
 
 ## An Australian miner and a Chilean operation
 
-BHP produces copper, iron ore and coal among other commodities. In the year ended 30 June 2026 it generated US$58.76 billion in revenue, up from US$51.262 billion a year earlier. The company attributed much of the growth to higher realised prices for copper, iron ore and steelmaking coal. [2026 annual report, financial results](https://www.bhp.com/-/media/documents/investors/annual-reports/2026/260818_bhpannualreport2026.pdf#page=19).
+BHP produces copper, iron ore and coal among other commodities. In the year ended 30 June 2026 it generated US&#36;58.76 billion in revenue, up from US&#36;51.262 billion a year earlier. The company attributed much of the growth to higher realised prices for copper, iron ore and steelmaking coal. [2026 annual report, financial results](https://www.bhp.com/-/media/documents/investors/annual-reports/2026/260818_bhpannualreport2026.pdf#page=19).
 
-Escondida, in Chile’s Antofagasta region, accounted for US$17.054 billion of group revenue, up from US$13.177 billion a year earlier. That puts a single operation at roughly 29% of consolidated revenue. [Annual report, revenue by asset](https://www.bhp.com/-/media/documents/investors/annual-reports/2026/260818_bhpannualreport2026.pdf#page=138).
+Escondida, in Chile’s Antofagasta region, accounted for US&#36;17.054 billion of group revenue, up from US&#36;13.177 billion a year earlier. That puts a single operation at roughly 29% of consolidated revenue. [Annual report, revenue by asset](https://www.bhp.com/-/media/documents/investors/annual-reports/2026/260818_bhpannualreport2026.pdf#page=138).
 
 {{ include_html("snippets/analisis-de-empresas/apac/bhp/ingresos.html", anim_shell="on") }}
 

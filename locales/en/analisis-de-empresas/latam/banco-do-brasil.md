@@ -26,11 +26,11 @@ Banco do Brasil [reports a reduction of up to 90%](https://imprensa.bb.com.br/ba
 
 ## The size of the bank
 
-In 2025 Banco do Brasil reported a gross financial margin of R$103,128 million and R$34,813 million in service revenue. Adjusted net income came to R$20,685 million, down 45.4% on 2024. [Fourth-quarter performance analysis, PDF page 14](https://api.mziq.com/mzfilemanager/v2/d/5760dff3-15e1-4962-9e81-322a0b3d0bbd/0c488fdf-d384-201d-b5f8-37a795f1ac43?origin=2#page=14).
+In 2025 Banco do Brasil reported a gross financial margin of R&#36;103,128 million and R&#36;34,813 million in service revenue. Adjusted net income came to R&#36;20,685 million, down 45.4% on 2024. [Fourth-quarter performance analysis, PDF page 14](https://api.mziq.com/mzfilemanager/v2/d/5760dff3-15e1-4962-9e81-322a0b3d0bbd/0c488fdf-d384-201d-b5f8-37a795f1ac43?origin=2#page=14).
 
 {{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/banco.html", anim_shell="on") }}
 
-The first two items add up to R$137,941 million. Moving from bank scale to savings at an FX desk requires two more figures. How many files follow this process, and how often does the bank have to contact the company again? [Management accounts, page 19](https://api.mziq.com/mzfilemanager/v2/d/5760dff3-15e1-4962-9e81-322a0b3d0bbd/0c488fdf-d384-201d-b5f8-37a795f1ac43?origin=2#page=19).
+The first two items add up to R&#36;137,941 million. Moving from bank scale to savings at an FX desk requires two more figures. How many files follow this process, and how often does the bank have to contact the company again? [Management accounts, page 19](https://api.mziq.com/mzfilemanager/v2/d/5760dff3-15e1-4962-9e81-322a0b3d0bbd/0c488fdf-d384-201d-b5f8-37a795f1ac43?origin=2#page=19).
 
 ## What the agent does
 

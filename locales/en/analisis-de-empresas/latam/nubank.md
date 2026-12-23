@@ -28,7 +28,7 @@ The scene is fictional. The terms of Nubank para IAs, effective 14 December 2026
 
 Nu Holdings, Nubank’s parent, offers digital accounts, cards and loans. It ended 2025 with 131 million customers. The group operates in Brazil, Mexico and Colombia. The data enquiry annex for this connection covers Nubank account and credit card data in Brazil. Applying a hypothetical adoption rate to all 131 million would overstate the starting population. [Nu Holdings annual report, business and customers](https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm) and [scope of data enquiries](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=12).
 
-Nu recorded total revenue of about US$15.775 billion in 2025, up 37% from US$11.517 billion the previous year. In 2023 it recorded US$8.029 billion. These are consolidated group figures rounded to the nearest million. The service we are examining has terms dated a year after that financial period. [2025 Form 20-F, revenue trends](https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm).
+Nu recorded total revenue of about US&#36;15.775 billion in 2025, up 37% from US&#36;11.517 billion the previous year. In 2023 it recorded US&#36;8.029 billion. These are consolidated group figures rounded to the nearest million. The service we are examining has terms dated a year after that financial period. [2025 Form 20-F, revenue trends](https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm).
 
 {{ include_html("snippets/analisis-de-empresas/latam/nubank/negocio.html", anim_shell="on") }}
 

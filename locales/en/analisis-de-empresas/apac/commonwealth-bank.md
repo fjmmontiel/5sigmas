@@ -26,9 +26,9 @@ Commonwealth Bank of Australia processes more than twenty million payments a day
 
 ## Three numbers on the bank’s desk
 
-The bank lends to households and businesses, takes deposits and processes payments. In the year ended 30 June 2026 it reported statutory operating income of A$30.153 billion. Net interest income accounted for A$25.586 billion and other operating income for A$4.567 billion. [Annual financial summary, PDF page 12](https://www.commbank.com.au/content/dam/commbank-assets/about-us/us-investors/2026-Full-Year-US-Profit-Announcement.pdf#page=12).
+The bank lends to households and businesses, takes deposits and processes payments. In the year ended 30 June 2026 it reported statutory operating income of A&#36;30.153 billion. Net interest income accounted for A&#36;25.586 billion and other operating income for A&#36;4.567 billion. [Annual financial summary, PDF page 12](https://www.commbank.com.au/content/dam/commbank-assets/about-us/us-investors/2026-Full-Year-US-Profit-Announcement.pdf#page=12).
 
-The neighbouring column shows another figure, A$30.224 billion. This is the management measure the bank calls its cash basis. The A$71 million difference sits in other operating income. We use the statutory measure in both years when comparing with 2025. On that basis income rose from A$28.290 billion to A$30.153 billion. [Both measures side by side](https://www.commbank.com.au/content/dam/commbank-assets/about-us/us-investors/2026-Full-Year-US-Profit-Announcement.pdf#page=12).
+The neighbouring column shows another figure, A&#36;30.224 billion. This is the management measure the bank calls its cash basis. The A&#36;71 million difference sits in other operating income. We use the statutory measure in both years when comparing with 2025. On that basis income rose from A&#36;28.290 billion to A&#36;30.153 billion. [Both measures side by side](https://www.commbank.com.au/content/dam/commbank-assets/about-us/us-investors/2026-Full-Year-US-Profit-Announcement.pdf#page=12).
 
 {{ include_html("snippets/analisis-de-empresas/apac/commonwealth-bank/cuentas.html", anim_shell="on") }}
 
@@ -44,7 +44,7 @@ The proportion gives a sense of how much work involves the agent. One rule might
 
 ## What can be attributed to AI?
 
-CommBank reported that fraud losses fell by more than 20% in the first half of fiscal 2026 against the previous first half. It credited its wider detection technology with part of the improvement. Its annual report groups scam prevention, cyber threats and financial crime within investment of more than A$1 billion. [Half-year comparison](https://www.commbank.com.au/articles/newsroom/2026/04/ai-agent-spots-fraud-in-real-time.html) and [scope of annual spending](https://www.commbank.com.au/content/dam/commbank-assets/about-us/us-investors/2026-Full-Year-US-Profit-Announcement.pdf#page=149).
+CommBank reported that fraud losses fell by more than 20% in the first half of fiscal 2026 against the previous first half. It credited its wider detection technology with part of the improvement. Its annual report groups scam prevention, cyber threats and financial crime within investment of more than A&#36;1 billion. [Half-year comparison](https://www.commbank.com.au/articles/newsroom/2026/04/ai-agent-spots-fraud-in-real-time.html) and [scope of annual spending](https://www.commbank.com.au/content/dam/commbank-assets/about-us/us-investors/2026-Full-Year-US-Profit-Announcement.pdf#page=149).
 
 {{ include_html("snippets/analisis-de-empresas/apac/commonwealth-bank/alcance.html", anim_shell="on") }}
 

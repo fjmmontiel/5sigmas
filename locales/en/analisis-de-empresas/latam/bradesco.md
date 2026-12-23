@@ -26,9 +26,9 @@ The dialogue is a test proposed by 5Sigmas. Its setting comes from Bradesco. The
 
 ## The business behind the conversation
 
-Bradesco offers accounts, loans, payments and insurance. One way to understand its scale is to separate what it earns on loans and investments from what it pays for funding. In 2025 it reported R$267.113 billion of interest and similar income. Corresponding expenses reached R$193.844 billion. [Consolidated statements, note 27](https://www.sec.gov/Archives/edgar/data/1160330/000129281426001753/bbdform20f_2025.htm).
+Bradesco offers accounts, loans, payments and insurance. One way to understand its scale is to separate what it earns on loans and investments from what it pays for funding. In 2025 it reported R&#36;267.113 billion of interest and similar income. Corresponding expenses reached R&#36;193.844 billion. [Consolidated statements, note 27](https://www.sec.gov/Archives/edgar/data/1160330/000129281426001753/bbdform20f_2025.htm).
 
-Net interest income rose from roughly R$67.455 billion in 2024 to R$73.270 billion in 2025, up 8.6%. Fee and commission income reached R$31.074 billion, up 9.7%. Each line is rounded independently. [Annual comparison and note 28](https://www.sec.gov/Archives/edgar/data/1160330/000129281426001753/bbdform20f_2025.htm).
+Net interest income rose from roughly R&#36;67.455 billion in 2024 to R&#36;73.270 billion in 2025, up 8.6%. Fee and commission income reached R&#36;31.074 billion, up 9.7%. Each line is rounded independently. [Annual comparison and note 28](https://www.sec.gov/Archives/edgar/data/1160330/000129281426001753/bbdform20f_2025.htm).
 
 {{ include_html("snippets/analisis-de-empresas/latam/bradesco/banco.html", anim_shell="on") }}
 

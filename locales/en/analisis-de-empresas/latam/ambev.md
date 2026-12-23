@@ -28,11 +28,11 @@ This is an arithmetic example. Real temperatures depend on the brewing stage and
 
 The Brazilian company produces and sells beer and non-alcoholic drinks. It sold about 175.83 million hectolitres across its markets in 2025, down from 181.92 million in 2024. A hectolitre is a hundred litres. That puts group sales at around 17.58 billion litres for the year. [2025 Form 20-F, sales volumes](https://www.sec.gov/Archives/edgar/data/1565025/000129281426000640/abevform20f_2025.htm).
 
-Net sales fell 1.4%, from R$89,452.7 million to R$88,242.5 million. Volume shrank 3.3% while net revenue per hectolitre rose 2.1% to R$501.9. The difference between the two rates helps explain why revenue held up better than litres sold. [Annual results](https://www.sec.gov/Archives/edgar/data/1565025/000129281426000640/abevform20f_2025.htm) and [Ambev historical figures](https://ri.ambev.com.br/visao-geral/destaques-financeiros/).
+Net sales fell 1.4%, from R&#36;89,452.7 million to R&#36;88,242.5 million. Volume shrank 3.3% while net revenue per hectolitre rose 2.1% to R&#36;501.9. The difference between the two rates helps explain why revenue held up better than litres sold. [Annual results](https://www.sec.gov/Archives/edgar/data/1565025/000129281426000640/abevform20f_2025.htm) and [Ambev historical figures](https://ri.ambev.com.br/visao-geral/destaques-financeiros/).
 
 {{ include_html("snippets/analisis-de-empresas/latam/ambev/volumen.html", anim_shell="on") }}
 
-Beer sold in Brazil accounted for R$40,230.6 million. Even this figure, closer to the plants in the case study, covers the entire Brazilian beer business. To assess one compressor, we would have to identify the precise lines it cools. [Brazil sales breakdown](https://www.sec.gov/Archives/edgar/data/1565025/000129281426000640/abevform20f_2025.htm).
+Beer sold in Brazil accounted for R&#36;40,230.6 million. Even this figure, closer to the plants in the case study, covers the entire Brazilian beer business. To assess one compressor, we would have to identify the precise lines it cools. [Brazil sales breakdown](https://www.sec.gov/Archives/edgar/data/1565025/000129281426000640/abevform20f_2025.htm).
 
 ## From the thermometer to the equipment
 

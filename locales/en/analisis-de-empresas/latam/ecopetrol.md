@@ -18,7 +18,7 @@ video_takeaways:
 
 **Research cut-off · 22 December 2026**
 
-In 2025 Ecopetrol attributed US$3.50 million in economic benefits to artificial intelligence projects. The investment column for the same year shows US$1.88 million. Subtract the investment and divide the difference by the amount invested and the result is 86%. The Colombian oil company reports 7%. What does the subtraction miss?
+In 2025 Ecopetrol attributed US&#36;3.50 million in economic benefits to artificial intelligence projects. The investment column for the same year shows US&#36;1.88 million. Subtract the investment and divide the difference by the amount invested and the result is 86%. The Colombian oil company reports 7%. What does the subtraction miss?
 
 The first clue comes from [table 7.115 in the integrated report](https://files.ecopetrol.com.co/web/esp/aga2026/informe-integrado-gestion-informe-anual-gc.pdf#page=448). The company separates two ways of making money with AI. One lowers the cost of production. The other raises revenue. An extra dollar of sales can require power purchases, oil transport and other expenses before it yields a margin.
 

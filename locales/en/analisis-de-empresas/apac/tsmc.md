@@ -30,13 +30,13 @@ The number twelve appears twice. One counts the fabs using the system in January
 
 TSMC manufactures semiconductors from designs supplied by its customers. In 2025 the annual capacity of facilities managed by the company and its subsidiaries exceeded 17 million 12-inch equivalent wafers. The conversion expresses the capacity of facilities working with different diameters in a common unit. Actual output depends on how much of that capacity the company uses. [TSMC’s 2025 annual report](https://investor.tsmc.com/static/annualReports/2025/english/index.html).
 
-The group recorded consolidated revenue of NT$3,809.05 billion in 2025, up 31.6% from NT$2,894.31 billion in 2024. In US dollars the company reported $122.42 billion compared with $90.08 billion, an increase of 35.9%. These are the same sales expressed in different currencies. Net income in 2025 was equivalent to US$55.21 billion. [TSMC’s annual financial performance](https://investor.tsmc.com/static/annualReports/2025/english/index.html).
+The group recorded consolidated revenue of NT&#36;3,809.05 billion in 2025, up 31.6% from NT&#36;2,894.31 billion in 2024. In US dollars the company reported &#36;122.42 billion compared with &#36;90.08 billion, an increase of 35.9%. These are the same sales expressed in different currencies. Net income in 2025 was equivalent to US&#36;55.21 billion. [TSMC’s annual financial performance](https://investor.tsmc.com/static/annualReports/2025/english/index.html).
 
 {{ include_html("snippets/analisis-de-empresas/apac/tsmc/ventas.html", anim_shell="on") }}
 
 Operating margin increased from 45.7% to 50.8% over that period. If we tried to explain the change in margin using electricity savings reported five years earlier, we would at least need the actual price of energy, evidence that the project continued, the set of fabs involved and the product mix. Even with those details, we would have to separate the other changes in costs and prices.
 
-The mix moves quickly. In the third quarter of 2026 TSMC reported revenue of NT$1,494.24 billion and net income of NT$763.06 billion. Within wafer revenue, 2-nanometre processes contributed 8%, 3-nanometre 33%, 5-nanometre 28% and 7-nanometre 10%. Together they accounted for 79% of wafer revenue. The company uses that specific denominator for its technology breakdown. [Third-quarter results, 15 October 2026](https://pr.tsmc.com/english/news/3346).
+The mix moves quickly. In the third quarter of 2026 TSMC reported revenue of NT&#36;1,494.24 billion and net income of NT&#36;763.06 billion. Within wafer revenue, 2-nanometre processes contributed 8%, 3-nanometre 33%, 5-nanometre 28% and 7-nanometre 10%. Together they accounted for 79% of wafer revenue. The company uses that specific denominator for its technology breakdown. [Third-quarter results, 15 October 2026](https://pr.tsmc.com/english/news/3346).
 
 {{ include_html("snippets/analisis-de-empresas/apac/tsmc/nodos.html", anim_shell="on") }}
 
