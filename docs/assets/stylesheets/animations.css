@@ -504,7 +504,7 @@
 .md-typeset :is(
   .slc-chart-wrap, .jc-svg-wrap, .kic-svg-wrap, .ot-curve-wrap,
   .memlife__map, .releasegate__map, .jbsearch__trace, .jbbudget__field,
-  .atcs-sheet, .atca-sheet, .mlops-viz, .lops-viz, .agc-loop-wrap, .srch-svg-wrap
+  .atcs-sheet, .atca-sheet, .mlops-viz, .lops-viz
 ) {
   overflow: auto;
   max-width: 100%;
@@ -517,8 +517,47 @@
 .md-typeset :is(.slc-chart-wrap, .jc-svg-wrap) > svg { min-width: 940px; }
 .md-typeset :is(.releasegate__map, .jbbudget__field, .jbsearch__trace) > svg { min-width: 940px; height:auto; }
 .md-typeset :is(.mlops-viz, .lops-viz, .ot-curve-wrap) > svg { min-width: 620px; }
-.md-typeset .agc-loop-wrap > svg { min-width: 472px; }
-.md-typeset .srch-svg-wrap > svg { min-width: 365px; }
+/* Keep the whole five-step loop visible. The captions sit outside the nodes. */
+.md-typeset .agc-wrap .agc-main {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+}
+.md-typeset .agc-loop-wrap { width: min(100%, 340px); margin-inline: auto; }
+.md-typeset .agc-svg :is(.agc-nlbl, .agc-nnum, .agc-ctag, .agc-csub) {
+  font-size: 13px;
+  fill: var(--md-default-fg-color);
+}
+.md-typeset .agc-svg .agc-nnum { transform: translateY(10px); }
+.md-typeset .agc-svg .agc-nlbl {
+  transform: translateY(33px);
+  paint-order: stroke;
+  stroke: var(--md-default-bg-color);
+  stroke-width: 3px;
+}
+.md-typeset .agc-svg .agc-nlbl[y="125"] { transform: translateY(-39px); }
+.md-typeset .agc-svg .agc-ctag { transform: translateY(-5px); }
+.md-typeset .agc-svg .agc-csub { transform: translateY(5px); }
+
+/* Put the long model caption under its box, clear of the arrows. */
+.md-typeset .srch-wrap .srch-bifold {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+}
+.md-typeset .srch-svg-wrap .srch-st {
+  font-size: 11px;
+  fill: var(--md-default-fg-color);
+  font-family: Arial, sans-serif;
+}
+.md-typeset .srch-svg-wrap .srch-st--main { transform: translateY(6px); }
+.md-typeset .srch-svg-wrap .srch-st--tiny { transform: translateY(18px); }
+.md-typeset .srch-side--after .srch-st--tiny { transform: translate(-26px, 26px); }
+.md-typeset .srch-svg-wrap rect[x="168"]:not([y="39"]) { width: 60px; }
+.md-typeset .srch-svg-wrap .srch-st--tiny2 { transform: translateX(8px); letter-spacing: -.5px; }
+[data-md-color-scheme="default"] .md-typeset :is(.agc-details, .srch-side) { background: #f3f6fa; }
+[data-md-color-scheme="default"] .md-typeset .srch-side--after { background: #edf7f4; }
+.md-typeset .srch-svg-wrap :is(line, path) { stroke: currentColor; }
+@media (max-width: 380px) {
+  .md-typeset .srch-side { padding-inline: 5px; }
+  .md-typeset .srch-svg-wrap .srch-st { font-size: 12px; }
+}
 @media (max-width: 700px) {
   .md-typeset .s5v :is(.s5v-verify__stage, .s5v-long__stage, .s5v-authority__stage, .cb-stage) { min-width: 1480px; }
   .md-typeset .ot-panels { min-width: 0; }

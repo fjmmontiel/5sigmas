@@ -295,7 +295,7 @@
       ".ai-row3",
       ".cc2-grid", ".cue-grid", ".eca-scale-row", ".ei-cols", ".elec-channels",
       ".fal-grid", ".ha-cards", ".imp-cards", ".kk-countries", ".ma-fw-grid",
-      ".ml-row", ".pat-card-grid", ".pd-scale", ".rl-destinations", ".rut-cols",
+      ".ml-row", ".pd-scale", ".rl-destinations", ".rut-cols",
       ".sea2-facts", ".wg-grid", ".sc-levers", ".learn-summary",
       ".ivh-list", ".raz-props", ".ai-mat .ai-grid"
     ];
@@ -309,7 +309,7 @@
     const panels = document.querySelectorAll(
       "[data-chart-sequence], .slc-chart-wrap, .jc-svg-wrap, .kic-svg-wrap, .ot-curve-wrap, " +
       ".memlife__map, .releasegate__map, .jbsearch__trace, .jbbudget__field, " +
-      ".atcs-sheet, .atca-sheet, .mlops-viz, .lops-viz, .agc-loop-wrap, .srch-svg-wrap, " +
+      ".atcs-sheet, .atca-sheet, .mlops-viz, .lops-viz, " +
       ".s5v [class*='__scroll'], .s5v [class$='-scroll']"
     );
     for (const panel of panels) {
