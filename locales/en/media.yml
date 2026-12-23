@@ -3349,6 +3349,82 @@ analisis-de-empresas/europa/intesa-sanpaolo.md:
     start: 36
     end: 54
 
+analisis-de-empresas/europa/axa.md:
+  video: axa-video.mp4
+  video_poster: axa-video.jpg
+  video_title: AXA · The email that takes longer to check than to write
+  video_summary: AXA is bringing AI into Outlook, Word and Teams. A travel policy shows how much time a draft can save once the reviewer checks which terms applied.
+  video_duration: PT54S
+  video_captions: axa-video-visual-text.vtt
+  video_transcript: axa-video-transcript.html
+  video_chapters:
+  - name: The scale of AXA
+    start: 0
+    end: 19
+  - name: From Secure GPT to Copilot
+    start: 19
+    end: 36
+  - name: What it costs to check a draft
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/gsk.md:
+  video: gsk-video.mp4
+  video_poster: gsk-video.jpg
+  video_title: GSK · How AI helps researchers choose whom to compare
+  video_summary: GSK used machine learning in Zoster 122. What 25 million years of observation mean and how the choice of a comparison group shapes the result.
+  video_duration: PT54S
+  video_captions: gsk-video-visual-text.vtt
+  video_transcript: gsk-video-transcript.html
+  video_chapters:
+  - name: Medicines and vaccines
+    start: 0
+    end: 18
+  - name: How to form pairs
+    start: 18
+    end: 36
+  - name: What to check in a replication
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/equinor.md:
+  video: equinor-video.mp4
+  video_poster: equinor-video.jpg
+  video_title: Equinor · Who gets the $130 million?
+  video_summary: Equinor uses AI in maintenance, well planning and seismic interpretation. Johan Sverdrup illustrates the gap between partner savings and the operator’s share.
+  video_duration: PT55S
+  video_captions: equinor-video-visual-text.vtt
+  video_transcript: equinor-video-transcript.html
+  video_chapters:
+  - name: Machines and sensors
+    start: 0
+    end: 18
+  - name: Spotting possible failures
+    start: 18
+    end: 36
+  - name: Sharing value among partners
+    start: 36
+    end: 55
+
+analisis-de-empresas/europa/atlas-copco.md:
+  video: atlas-copco-video.mp4
+  video_poster: atlas-copco-video.jpg
+  video_title: Atlas Copco · What does air cost at the end of the line?
+  video_summary: Atlas Copco sells predictive control for compressors by subscription. How to measure savings per cubic metre while maintaining pressure at the last tool.
+  video_duration: PT54S
+  video_captions: atlas-copco-video-visual-text.vtt
+  video_transcript: atlas-copco-video-transcript.html
+  video_chapters:
+  - name: Air demand
+    start: 0
+    end: 18
+  - name: Coordinating compressors
+    start: 18
+    end: 36
+  - name: Measuring energy and pressure
+    start: 36
+    end: 54
+
 analisis-de-empresas/europa/unilever.md:
   video: unilever-video.mp4
   video_poster: unilever-video.jpg

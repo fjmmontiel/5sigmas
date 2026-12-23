@@ -180,6 +180,7 @@ hide:
 - [**ASML** <small>Medición de obleas y litografía</small>](europa/asml.md)
 
 - [**Siemens** <small>Ingeniería · Del borrador a un cambio validado</small>](europa/siemens.md)
+- [**Atlas Copco** <small>Compresores · El ahorro por metro cúbico</small>](europa/atlas-copco.md)
 - [**Schneider Electric** <small>Equipos, software y servicio</small>](europa/schneider-electric.md)
 - [**ABB** <small>Inspección · Separar un interruptor con un posible defecto</small>](europa/abb.md)
 - [**Linde** <small>Gases industriales · Energía y demanda</small>](sp500/linde.md)
@@ -193,6 +194,7 @@ hide:
 <h4 id="sector-europa-health">Salud y farmacia</h4>
 
 - [**Roche** <small>Concordancia comparada en patología</small>](europa/roche.md)
+- [**GSK** <small>Vacunas · Cómo comparar historiales clínicos</small>](europa/gsk.md)
 - [**AstraZeneca** <small>Diseño y operación de ensayos</small>](europa/astrazeneca.md)
 - [**Novartis** <small>Planificación y alertas en ensayos</small>](europa/novartis.md)
 
@@ -211,6 +213,7 @@ hide:
 - [**Zurich** <small>Seguros comerciales · Tiempos de espera</small>](europa/zurich.md)
 - [**BNP Paribas** <small>Hipotecas · Datos cotejados y días de espera</small>](europa/bnp-paribas.md)
 - [**Intesa Sanpaolo** <small>Oficina digital · Transferencias y llamadas repetidas</small>](europa/intesa-sanpaolo.md)
+- [**AXA** <small>Seguros · El coste de revisar una respuesta</small>](europa/axa.md)
 - [**Allianz** <small>Siniestros · Leer, comprobar y derivar</small>](europa/allianz.md)
 - [**UBS** <small>Qué cuesta dar servicio y controlar el riesgo</small>](europa/ubs.md)
 - [**UniCredit** <small>DealSync · Encontrar contrapartes para empresas medianas</small>](europa/unicredit.md)
@@ -236,6 +239,7 @@ hide:
 - [**Omterra (Siemens Energy)** <small>Red eléctrica · Qué reparación priorizar</small>](europa/siemens-energy.md)
 - [**BP** <small>PlantPulse · Alertas y paradas de producción</small>](europa/bp.md)
 - [**Enel** <small>Eólica · Energía recuperada por intervención</small>](europa/enel.md)
+- [**Equinor** <small>Energía · Quién captura el ahorro industrial</small>](europa/equinor.md)
 - [**Shell** <small>Mantenimiento predictivo e interpretación sísmica</small>](europa/shell.md)
 
 - [**TotalEnergies** <small>El coste de mantener un activo disponible</small>](europa/totalenergies.md)

@@ -180,6 +180,7 @@ hide:
 - [**ASML** <small>Wafer measurement and lithography</small>](europa/asml.md)
 
 - [**Siemens** <small>Engineering · From draft to validated change</small>](europa/siemens.md)
+- [**Atlas Copco** <small>Compressors · Savings per cubic metre</small>](europa/atlas-copco.md)
 - [**Schneider Electric** <small>Equipment, software and services</small>](europa/schneider-electric.md)
 - [**ABB** <small>ABB’s revenue and the value to the customer</small>](europa/abb.md)
 - [**Linde** <small>Industrial gases · Power and demand</small>](sp500/linde.md)
@@ -193,6 +194,7 @@ hide:
 <h4 id="sector-europa-health">Healthcare and pharmaceuticals</h4>
 
 - [**Roche** <small>Agreement in digital pathology</small>](europa/roche.md)
+- [**GSK** <small>Vaccines · Comparing health records</small>](europa/gsk.md)
 - [**AstraZeneca** <small>Clinical trial design and operations</small>](europa/astrazeneca.md)
 - [**Novartis** <small>Trial planning and alerts</small>](europa/novartis.md)
 
@@ -211,6 +213,7 @@ hide:
 - [**Zurich** <small>Commercial insurance · Waiting times</small>](europa/zurich.md)
 - [**BNP Paribas** <small>Mortgages · Matching data and cutting delays</small>](europa/bnp-paribas.md)
 - [**Intesa Sanpaolo** <small>Digital Branch · Transfers and repeat calls</small>](europa/intesa-sanpaolo.md)
+- [**AXA** <small>Insurance · The cost of checking an answer</small>](europa/axa.md)
 - [**Allianz** <small>Claims · Reading, checking and escalating</small>](europa/allianz.md)
 - [**UBS** <small>Red · From searching documents to verifying a response</small>](europa/ubs.md)
 - [**UniCredit** <small>DealSync · Finding counterparties for mid-sized businesses</small>](europa/unicredit.md)
@@ -236,6 +239,7 @@ hide:
 - [**Omterra (Siemens Energy)** <small>Electric grids · Which repair comes first</small>](europa/siemens-energy.md)
 - [**BP** <small>PlantPulse · Warnings and production downtime</small>](europa/bp.md)
 - [**Enel** <small>Wind · Energy recovered per intervention</small>](europa/enel.md)
+- [**Equinor** <small>Energy · Who captures industrial savings</small>](europa/equinor.md)
 - [**Shell** <small>Predictive maintenance and seismic interpretation</small>](europa/shell.md)
 
 - [**TotalEnergies** <small>The cost of keeping an asset available</small>](europa/totalenergies.md)
