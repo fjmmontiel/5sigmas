@@ -37,7 +37,7 @@ hide:
 
 <h2 id="company-directory">Explore companies</h2>
 
-202 companies. Companies that appear in more than one selection share a single report.
+232 companies. Companies that appear in more than one selection share a single report.
 
 <div class="company-filters" hidden>
   <div class="company-filter-controls">
@@ -417,7 +417,7 @@ hide:
 
 <h3 id="market-apac-title">APAC</h3>
 
-<p class="company-market-source">Includes Australia and the companies in the Asia selection.</p>
+<p class="company-market-source">The Asia-Pacific selection includes Australia. Companies also listed under Asia share the same report.</p>
 
 <div class="company-sectors" markdown="1">
 
@@ -427,6 +427,7 @@ hide:
 
 - [**Agricultural Bank of China** <small>Call routing and urgent requests</small>](apac/agricultural-bank-of-china.md)
 - [**Bank of China** <small>AI in software development</small>](apac/bank-of-china.md)
+- [**Bank of Communications** <small>Storage diagnostics</small>](apac/bank-of-communications.md)
 - [**China Construction Bank** <small>Business loans and file reviews</small>](apac/china-construction-bank.md)
 - [**China Life** <small>Voice claims reporting</small>](apac/china-life.md)
 - [**China Merchants Bank** <small>Institutional transactions</small>](apac/china-merchants-bank.md)
@@ -435,9 +436,12 @@ hide:
 - [**HDFC Bank** <small>An assistant for merchants</small>](apac/hdfc-bank.md)
 - [**ICBC** <small>Banking and review time</small>](apac/icbc.md)
 - [**ICICI Bank** <small>Voice top-ups</small>](apac/icici-bank.md)
+- [**Mizuho** <small>Meeting minutes and AI spending plans</small>](apac/mizuho.md)
 - [**MUFG** <small>Robotics and bank records</small>](apac/mufg.md)
 - [**Ping An** <small>Reviewing a life claim</small>](apac/ping-an.md)
 - [**SMBC Group** <small>The source page beside the summary</small>](apac/smbc-group.md)
+- [**State Bank of India** <small>Pending payments in YONO Business</small>](apac/state-bank-of-india.md)
+- [**Tokio Marine** <small>Photographs in fire claims</small>](apac/tokio-marine.md)
 
 </section>
 
@@ -449,13 +453,16 @@ hide:
 - [**Bharti Airtel** <small>When to show a warning</small>](apac/bharti-airtel.md)
 - [**China Mobile** <small>Broadband and customer service</small>](apac/china-mobile.md)
 - [**CXMT** <small>Mobile memory and energy use</small>](apac/cxmt.md)
+- [**Foxconn Industrial Internet** <small>Optical inspection of circuits</small>](apac/foxconn-industrial-internet.md)
 - [**Jio Platforms** <small>Mobile network load</small>](apac/jio-platforms.md)
 - [**MediaTek** <small>Chip design and simulation</small>](apac/mediatek.md)
 - [**Samsung Electronics** <small>5G networks and download speeds</small>](apac/samsung-electronics.md)
 - [**SK hynix** <small>HBM and production capacity</small>](apac/sk-hynix.md)
 - [**SoftBank Group** <small>A hundred agents per employee</small>](apac/softbank-group.md)
 - [**Sony Group** <small>Auto framing on live television</small>](apac/sony-group.md)
+- [**TCS** <small>AI sales pace</small>](apac/tcs.md)
 - [**Tencent** <small>Advertising and audience retention</small>](apac/tencent.md)
+- [**Tokyo Electron** <small>Chamber cleaning</small>](apac/tokyo-electron.md)
 - [**TSMC** <small>Chipmaking and cooling</small>](apac/tsmc.md)
 
 </section>
@@ -467,6 +474,9 @@ hide:
 - [**BHP** <small>Copper and plant throughput</small>](apac/bhp.md)
 - [**CATL** <small>Screening battery materials</small>](apac/catl.md)
 - [**Hitachi** <small>Steel sheet control</small>](apac/hitachi.md)
+- [**ITOCHU** <small>Raw material deliveries</small>](apac/itochu.md)
+- [**Keyence** <small>Month-end automation</small>](apac/keyence.md)
+- [**Mitsubishi Corporation** <small>First snowfall and inventory</small>](apac/mitsubishi-corporation.md)
 - [**Toyota** <small>Factory parts inspection</small>](apac/toyota.md)
 
 </section>
@@ -476,6 +486,7 @@ hide:
 <h4 id="sector-apac-energy">Energy and grids</h4>
 
 - [**China Shenhua** <small>The shift report</small>](apac/china-shenhua.md)
+- [**China Yangtze Power** <small>Underwater inspection</small>](apac/china-yangtze-power.md)
 - [**CNOOC Limited** <small>Monitoring from sea and space</small>](apac/cnooc.md)
 - [**PetroChina** <small>Exploration and seismic computing</small>](apac/petrochina.md)
 - [**Reliance Industries** <small>Mobile plans and AI adoption</small>](apac/reliance-industries.md)
@@ -489,6 +500,8 @@ hide:
 - [**Alibaba** <small>Product search and returns</small>](apac/alibaba.md)
 - [**Fast Retailing** <small>From feedback to product</small>](apac/fast-retailing.md)
 - [**Kweichow Moutai** <small>Distilling and development costs</small>](apac/kweichow-moutai.md)
+- [**Midea** <small>Efficiency and output at Jingzhou</small>](apac/midea.md)
+- [**PDD Holdings** <small>The economics of growing strawberries</small>](apac/pdd-holdings.md)
 
 </section>
 
@@ -508,7 +521,7 @@ hide:
 
 <h3 id="market-asia-title">Asia</h3>
 
-<p class="company-market-source">Companies shared with APAC use the same report.</p>
+<p class="company-market-source">Asia and APAC share 48 companies. Excluding Australia brings Postal Savings Bank of China and Sinopec into the Asian selection.</p>
 
 <div class="company-sectors" markdown="1">
 
@@ -518,6 +531,7 @@ hide:
 
 - [**Agricultural Bank of China** <small>Call routing and urgent requests</small>](apac/agricultural-bank-of-china.md)
 - [**Bank of China** <small>AI in software development</small>](apac/bank-of-china.md)
+- [**Bank of Communications** <small>Storage diagnostics</small>](apac/bank-of-communications.md)
 - [**China Construction Bank** <small>Business loans and file reviews</small>](apac/china-construction-bank.md)
 - [**China Life** <small>Voice claims reporting</small>](apac/china-life.md)
 - [**China Merchants Bank** <small>Institutional transactions</small>](apac/china-merchants-bank.md)
@@ -525,9 +539,13 @@ hide:
 - [**HDFC Bank** <small>An assistant for merchants</small>](apac/hdfc-bank.md)
 - [**ICBC** <small>Banking and review time</small>](apac/icbc.md)
 - [**ICICI Bank** <small>Voice top-ups</small>](apac/icici-bank.md)
+- [**Mizuho** <small>Meeting minutes and AI spending plans</small>](apac/mizuho.md)
 - [**MUFG** <small>Robotics and bank records</small>](apac/mufg.md)
 - [**Ping An** <small>Reviewing a life claim</small>](apac/ping-an.md)
+- [**Postal Savings Bank of China** <small>Reading balance sheets</small>](apac/postal-savings-bank-of-china.md)
 - [**SMBC Group** <small>The source page beside the summary</small>](apac/smbc-group.md)
+- [**State Bank of India** <small>Pending payments in YONO Business</small>](apac/state-bank-of-india.md)
+- [**Tokio Marine** <small>Photographs in fire claims</small>](apac/tokio-marine.md)
 
 </section>
 
@@ -539,13 +557,16 @@ hide:
 - [**Bharti Airtel** <small>When to show a warning</small>](apac/bharti-airtel.md)
 - [**China Mobile** <small>Broadband and customer service</small>](apac/china-mobile.md)
 - [**CXMT** <small>Mobile memory and energy use</small>](apac/cxmt.md)
+- [**Foxconn Industrial Internet** <small>Optical inspection of circuits</small>](apac/foxconn-industrial-internet.md)
 - [**Jio Platforms** <small>Mobile network load</small>](apac/jio-platforms.md)
 - [**MediaTek** <small>Chip design and simulation</small>](apac/mediatek.md)
 - [**Samsung Electronics** <small>5G networks and download speeds</small>](apac/samsung-electronics.md)
 - [**SK hynix** <small>HBM and production capacity</small>](apac/sk-hynix.md)
 - [**SoftBank Group** <small>A hundred agents per employee</small>](apac/softbank-group.md)
 - [**Sony Group** <small>Auto framing on live television</small>](apac/sony-group.md)
+- [**TCS** <small>AI sales pace</small>](apac/tcs.md)
 - [**Tencent** <small>Advertising and audience retention</small>](apac/tencent.md)
+- [**Tokyo Electron** <small>Chamber cleaning</small>](apac/tokyo-electron.md)
 - [**TSMC** <small>Chipmaking and cooling</small>](apac/tsmc.md)
 
 </section>
@@ -556,6 +577,9 @@ hide:
 
 - [**CATL** <small>Screening battery materials</small>](apac/catl.md)
 - [**Hitachi** <small>Steel sheet control</small>](apac/hitachi.md)
+- [**ITOCHU** <small>Raw material deliveries</small>](apac/itochu.md)
+- [**Keyence** <small>Month-end automation</small>](apac/keyence.md)
+- [**Mitsubishi Corporation** <small>First snowfall and inventory</small>](apac/mitsubishi-corporation.md)
 - [**Toyota** <small>Factory parts inspection</small>](apac/toyota.md)
 
 </section>
@@ -565,9 +589,11 @@ hide:
 <h4 id="sector-asia-energy">Energy and grids</h4>
 
 - [**China Shenhua** <small>The shift report</small>](apac/china-shenhua.md)
+- [**China Yangtze Power** <small>Underwater inspection</small>](apac/china-yangtze-power.md)
 - [**CNOOC Limited** <small>Monitoring from sea and space</small>](apac/cnooc.md)
 - [**PetroChina** <small>Exploration and seismic computing</small>](apac/petrochina.md)
 - [**Reliance Industries** <small>Mobile plans and AI adoption</small>](apac/reliance-industries.md)
+- [**Sinopec** <small>Downtime at Fuling</small>](apac/sinopec.md)
 
 </section>
 
@@ -578,6 +604,8 @@ hide:
 - [**Alibaba** <small>Product search and returns</small>](apac/alibaba.md)
 - [**Fast Retailing** <small>From feedback to product</small>](apac/fast-retailing.md)
 - [**Kweichow Moutai** <small>Distilling and development costs</small>](apac/kweichow-moutai.md)
+- [**Midea** <small>Efficiency and output at Jingzhou</small>](apac/midea.md)
+- [**PDD Holdings** <small>The economics of growing strawberries</small>](apac/pdd-holdings.md)
 
 </section>
 
@@ -605,14 +633,19 @@ hide:
 
 <h4 id="sector-latam-finance">Banking and insurance</h4>
 
+- [**B3 Brasil** <small>Software delivery times</small>](latam/b3.md)
 - [**Banco de Chile** <small>Internal apps</small>](latam/banco-de-chile.md)
+- [**Banco de Crédito del Perú** <small>Finding help for mobile banking</small>](latam/bcp.md)
 - [**Banco do Brasil** <small>Foreign exchange</small>](latam/banco-do-brasil.md)
 - [**Banorte** <small>Mobile banking and enquiries to Maya</small>](latam/banorte.md)
-- [**Banco de Crédito del Perú** <small>Finding help for mobile banking</small>](latam/bcp.md)
+- [**BB Seguridade** <small>From pilot to rural insurance</small>](latam/bb-seguridade.md)
+- [**BCI Chile** <small>Card benefits</small>](latam/bci.md)
 - [**Bradesco** <small>Voice banking and Pix transfers</small>](latam/bradesco.md)
 - [**BTG Pactual** <small>Treasury and outstanding payments</small>](latam/btg-pactual.md)
+- [**Caixa Seguridade** <small>Internal procedures and contracts</small>](latam/caixa-seguridade.md)
 - [**Credicorp** <small>Payments and chat support</small>](latam/credicorp.md)
 - [**Grupo Cibest** <small>False alarms</small>](latam/grupo-cibest.md)
+- [**Inbursa** <small>Account opening times</small>](latam/inbursa.md)
 - [**Itaú Unibanco** <small>Mobile banking and spending totals</small>](latam/itau-unibanco.md)
 - [**Itaúsa** <small>AI at a holding company</small>](latam/itausa.md)
 - [**Nubank** <small>Open banking and access permissions</small>](latam/nubank.md)
@@ -630,14 +663,30 @@ hide:
 
 </section>
 
+<section class="company-sector" data-sector="health" aria-labelledby="sector-latam-health" markdown="1">
+
+<h4 id="sector-latam-health">Healthcare and pharmaceuticals</h4>
+
+- [**Rede D'Or** <small>Appointment scheduling</small>](latam/rede-dor.md)
+
+</section>
+
 <section class="company-sector" data-sector="industry" aria-labelledby="sector-latam-industry" markdown="1">
 
 <h4 id="sector-latam-industry">Industry and materials</h4>
 
+- [**Cemex** <small>Power use and cement output</small>](latam/cemex.md)
 - [**Cerro Verde** <small>Copper recovery</small>](latam/cerro-verde.md)
+- [**Embraer** <small>Parts for assembly</small>](latam/embraer.md)
 - [**Fresnillo** <small>Driver fatigue</small>](latam/fresnillo.md)
+- [**GMéxico Transportes** <small>Diesel per freight unit</small>](latam/gmexico-transportes.md)
+- [**Grupo Aeroportuario del Pacífico** <small>Passenger flow in Tijuana</small>](latam/grupo-aeroportuario-del-pacifico.md)
 - [**Grupo Carso** <small>Workplace health</small>](latam/grupo-carso.md)
 - [**Grupo México** <small>Rail and terminal dwell time</small>](latam/grupo-mexico.md)
+- [**Industrias Peñoles** <small>Equipment availability</small>](latam/penoles.md)
+- [**LATAM Airlines** <small>The price at checkout</small>](latam/latam-airlines.md)
+- [**SQM** <small>Truck waiting times</small>](latam/sqm.md)
+- [**Suzano** <small>Training at the mill</small>](latam/suzano.md)
 - [**Vale** <small>Mining and predictive maintenance</small>](latam/vale.md)
 - [**WEG** <small>Motors and vibration diagnostics</small>](latam/weg.md)
 
@@ -661,6 +710,7 @@ hide:
 
 - [**Ambev** <small>Brewing and energy consumption</small>](latam/ambev.md)
 - [**Arca Continental** <small>Connected coolers</small>](latam/arca-continental.md)
+- [**Backus** <small>Sign language on Discord</small>](latam/backus.md)
 - [**Coca-Cola FEMSA** <small>Promotions</small>](latam/coca-cola-femsa.md)
 - [**Falabella** <small>Checkout queues</small>](latam/falabella.md)
 - [**FEMSA** <small>Retail and automated checkout</small>](latam/femsa.md)

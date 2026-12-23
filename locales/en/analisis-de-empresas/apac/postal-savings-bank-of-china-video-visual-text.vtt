@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+A business applies for credit and sends the bank a balance sheet photo.
+
+00:00:06.000 --> 00:00:12.000
+Postal Savings Bank of China uses AI to review small business accounts.
+
+00:00:12.000 --> 00:00:18.000
+What if the model reads the amount but misses the unit?
+
+00:00:18.000 --> 00:00:24.000
+PSBC classifies images at its review hub.
+
+00:00:24.000 --> 00:00:30.000
+The bank reports about 98% accuracy in classifying them.
+
+00:00:30.000 --> 00:00:36.000
+Accuracy in extracting key information is around 92%.
+
+00:00:36.000 --> 00:00:42.000
+Imagine a balance sheet showing debt in thousands of yuan.
+
+00:00:42.000 --> 00:00:48.000
+An entry of 50 means 50,000 yuan.
+
+00:00:48.000 --> 00:00:54.000
+Can the analyst see the header next to the figure before signing off?

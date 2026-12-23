@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Chilean bank Bci developed an AI agent called Ceres.
+
+00:00:06.000 --> 00:00:12.000
+Its job is to recommend benefits to cardholders.
+
+00:00:12.000 --> 00:00:18.000
+What if the customer already intended to use the discount?
+
+00:00:18.000 --> 00:00:24.000
+A shop offers a 20% discount capped at 5,000 pesos.
+
+00:00:24.000 --> 00:00:30.000
+On a purchase of 20,000 pesos the customer saves 4,000.
+
+00:00:30.000 --> 00:00:36.000
+On a purchase of 50,000 the customer saves 5,000, the maximum allowed.
+
+00:00:36.000 --> 00:00:42.000
+In a group of a hundred customers, twenty use the benefit after a reminder.
+
+00:00:42.000 --> 00:00:48.000
+In a second group of a hundred, seventeen use it without a reminder.
+
+00:00:48.000 --> 00:00:54.000
+The observed difference is three uses per hundred customers.

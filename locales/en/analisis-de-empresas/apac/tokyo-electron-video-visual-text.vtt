@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Cleaning a chamber interrupts chip production on that tool.
+
+00:00:06.000 --> 00:00:12.000
+Waiting too long can increase the risk of defects.
+
+00:00:12.000 --> 00:00:18.000
+When should the tool stop?
+
+00:00:18.000 --> 00:00:24.000
+Tokyo Electron uses AI to study the interval between wet cleans.
+
+00:00:24.000 --> 00:00:30.000
+It also works with NVIDIA to simulate robotic maintenance.
+
+00:00:30.000 --> 00:00:36.000
+Moving a component can invalidate a planned motion.
+
+00:00:36.000 --> 00:00:42.000
+Suppose we skip a stop and process a hundred extra wafers.
+
+00:00:42.000 --> 00:00:48.000
+Losing a hundred good wafers to defects wipes out that gain.
+
+00:00:48.000 --> 00:00:54.000
+Counting ends after inspection.

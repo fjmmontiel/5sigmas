@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+A bank service starts responding slowly.
+
+00:00:06.000 --> 00:00:12.000
+The team needs to know whether storage is causing the delay.
+
+00:00:12.000 --> 00:00:18.000
+An alert can coincide with a delay without explaining it.
+
+00:00:18.000 --> 00:00:24.000
+Bank of Communications and Huawei combine rules with AI models.
+
+00:00:24.000 --> 00:00:30.000
+Rules recognise familiar problems.
+
+00:00:30.000 --> 00:00:36.000
+For other questions the model can consult documentation.
+
+00:00:36.000 --> 00:00:42.000
+Imagine asking about a particular drive.
+
+00:00:42.000 --> 00:00:48.000
+Asked about yesterday’s status, the system must remember that drive.
+
+00:00:48.000 --> 00:00:54.000
+Does the answer cover the same drive and the right period?
