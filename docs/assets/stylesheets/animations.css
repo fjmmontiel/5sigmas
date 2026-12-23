@@ -1004,3 +1004,50 @@
 [data-md-color-scheme="slate"] .md-typeset :is(
   .fgs-prompt-line.fgs-prompt-line--info, .s5v-turn-note.s5v-turn-note--warning
 ) { color: #ffda88 !important; }
+
+/* Keep each time label anchored to its marker when the two events are close. */
+.md-typeset .tf-tl-annot:has(.tf-annot[style*="left:80%"]) { height: 50px; }
+.md-typeset .tf-annot[style*="left:80%"] + .tf-annot .tf-annot-line { height: 29px; }
+.md-typeset .lops-viz { padding-bottom: 36px; }
+
+/* Leave the input coordinates outside the output markers on both truth tables. */
+.md-typeset .xor-cmp-col .xor-plot {
+  overflow: visible;
+  margin-bottom: 10%;
+  background: var(--md-default-bg-color);
+}
+.md-typeset .xor-cmp-col .xor-tick[y="155"],
+.md-typeset .xor-cmp-col .xor-ax-lbl[y="156"] { transform: translateY(14px); }
+.md-typeset .xor-plot .xor-pt-lbl { transform: translateY(-4px); }
+.md-typeset .xor-plot .xor-pt--0 { fill: #2549b8; }
+.md-typeset .xor-plot .xor-pt--1 { fill: #006955; }
+.md-typeset .xor-cmp-col :is(.xor-tick,.xor-ax-lbl,.xor-qmark) { fill: var(--md-default-fg-color); }
+.md-typeset .xor-cmp-col :is(.xor-axis,.xor-sep-ok) { stroke: var(--md-default-fg-color); }
+@media (max-width: 600px) {
+  .md-typeset .xor-stepper { flex-wrap: wrap; gap: 8px; padding: 10px; }
+  .md-typeset .xor-step { flex: 1 1 72px; max-width: none; }
+  .md-typeset .xor-con { display: none; }
+  .md-typeset .xor-step--active .xor-dot { background: #3156d3; }
+  .md-typeset .xor-bridge { display: grid; grid-template-columns: 1fr; gap: 5px; }
+  .md-typeset .xor-card { padding: 14px 10px; }
+}
+
+/* Leave space between the captions at each trust boundary. */
+.md-typeset .s5v-coding-agent-authority-path .a-control-sub[x="527"] { transform: translateY(-12px); }
+.md-typeset .s5v-coding-agent-authority-path .a-sub[x="979"][y="365"] {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scaleX(.85);
+}
+.md-typeset .s5v-context-retrieval-grounding .rg-edge-label[x="408"] { transform: translateY(29px); }
+[data-md-color-scheme="default"] .md-typeset :is(.xor-stepper,.xor-card) { background: #f5f7fb; }
+@media (max-width: 430px) {
+  .md-typeset :is(.bev-wrap,.rep-wrap,.s5v-turn-evidence-graph__mobile,.memprop__map,.memprop__derivatives) {
+    grid-template-columns: minmax(0, 1fr);
+    overflow-wrap: anywhere;
+  }
+  .md-typeset .s5v-turn-evidence-graph__mobile-diagnosis {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .md-typeset :is(.rep-wrap,.bev-wrap,.s5v-turn-evidence-graph__mobile,.memprop__map) > * { min-width: 0; }
+}
