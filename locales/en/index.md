@@ -50,7 +50,7 @@ hide:
           <track kind="captions" src="/en/series/fundamentos-ia-iag/01-que-es-ia-visual-text.vtt" srclang="en" label="English">
         </video>
         <button class="s5-video-embed__poster" type="button" data-s5-inline-video-start aria-label="Play What is AI? · 2:12">
-          <img src="/en/series/fundamentos-ia-iag/01-que-es-ia.jpg" alt="" width="1920" height="1080">
+          <img src="/en/assets/video-covers/series/fundamentos-ia-iag/01-que-es-ia.svg" alt="" width="1920" height="1080">
           <span class="s5-start-card__play">Play · 2:12</span>
         </button>
       </div>
@@ -122,17 +122,17 @@ hide:
   </div>
   <div class="s5-media-stack">
     <a class="s5-media-card" href="/en/videos/series/multimodalidad-iag/03-arquitecturas/">
-      <img class="s5-media-card__image" src="/en/series/multimodalidad-iag/03-arquitecturas.jpg" alt="Visual about multimodal architectures" />
+      <img class="s5-media-card__image" src="/en/assets/video-covers/series/multimodalidad-iag/03-arquitecturas.svg" alt="Visual about multimodal architectures" />
       <div class="s5-media-card__meta">Video · Multimodality</div>
       <div class="s5-media-card__title">How multimodal models are built</div>
     </a>
     <a class="s5-media-card" href="/en/videos/series/from-cave-to-agi/04-escalar/">
-      <img class="s5-media-card__image" src="/en/series/from-cave-to-agi/04-escalar.jpg" alt="Visual about scaling AI models" />
+      <img class="s5-media-card__image" src="/en/assets/video-covers/series/from-cave-to-agi/04-escalar.svg" alt="Visual about scaling AI models" />
       <div class="s5-media-card__meta">Video · AI history</div>
       <div class="s5-media-card__title">Why scaling changed artificial intelligence</div>
     </a>
     <a class="s5-media-card" href="/en/videos/series/datacenters-espacio/02-energia-calor-conectividad/">
-      <img class="s5-media-card__image" src="/en/series/datacenters-espacio/02-energia-calor-conectividad.jpg" alt="Visual about energy, heat and connectivity for orbital data centers" />
+      <img class="s5-media-card__image" src="/en/assets/video-covers/series/datacenters-espacio/02-energia-calor-conectividad.svg" alt="Visual about energy, heat and connectivity for orbital data centers" />
       <div class="s5-media-card__meta">Video · Infrastructure</div>
       <div class="s5-media-card__title">Energy, heat and connectivity beyond Earth</div>
     </a>

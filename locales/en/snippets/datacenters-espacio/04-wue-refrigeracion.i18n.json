@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-wue-refrigeracion.html",
-  "source_blob_sha": "da139aad771e6315972dd1c5bfc7caee4adee26e",
+  "source_blob_sha": "834330fcde1e86ffffe2856fd0243ded8d09c437",
   "replacements": {
     "data-demo=\"04-wue-refrigeracion\"": "data-demo=\"dc-04-wue\"",
-    ">trade-off WUE</div>": ">WUE trade-off</div>",
-    ">La refrigeración cambia agua directa por energía y complejidad</div>": ">Cooling trades direct water for energy and complexity</div>",
+    ">uso de agua · WUE</div>": ">WUE trade-off</div>",
+    ">Cuánta agua consume cada sistema de refrigeración</div>": ">Cooling trades direct water for energy and complexity</div>",
     ">El WUE mide agua directa, pero cada tecnología desplaza el coste hacia electricidad, clima operativo o CAPEX.</div>": ">WUE measures direct water, but each technology shifts cost toward electricity, operating climate or CAPEX.</div>",
-    "aria-label=\"La refrigeración cambia agua directa por energía y complejidad\"": "aria-label=\"Cooling trades direct water for energy and complexity\"",
+    "aria-label=\"Cuánta agua consume cada sistema de refrigeración\"": "aria-label=\"Cooling trades direct water for energy and complexity\"",
     ">litros consumidos por kWh IT</text>": ">litres consumed per IT kWh</text>",
     ">1,5-2,5</text>": ">1.5–2.5</text>",
     ">evaporativa</text>": ">evaporative</text>",
@@ -17,7 +17,15 @@
     ">mueve coste a energía o CAPEX</text>": ">shifts cost to energy or CAPEX</text>",
     ">Evaporativa: 1,5-2,5 L/kWh IT</span>": ">Evaporative: 1.5–2.5 L/IT kWh</span>",
     ">Iowa adiabática: 0,19 L/kWh IT</span>": ">Iowa adiabatic: 0.19 L/IT kWh</span>",
-    ">Cerrado o inmersión: casi cero agua directa, más complejidad</span>": ">Closed loop or immersion: almost zero direct water, more complexity</span>"
+    ">Cerrado o inmersión: casi cero agua directa, más complejidad</span>": ">Closed loop or immersion: almost zero direct water, more complexity</span>",
+    "aria-label=\"L / kWh IT · máximo del rango · Evaporativa · 1,5–2,5 · Adiabática · Iowa · 0,19 · Circuito cerrado · ≈ 0\"": "aria-label=\"L / IT kWh · upper end of range · Evaporative · 1.5–2.5 · Adiabatic · Iowa · 0.19 · Closed loop · ≈ 0\"",
+    "<text x=\"8\" y=\"21\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">L / kWh IT · máximo del rango</text>": "<text x=\"8\" y=\"21\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">L / IT kWh · upper end of range</text>",
+    "<text x=\"8\" y=\"55\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Evaporativa</text>": "<text x=\"8\" y=\"55\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Evaporative</text>",
+    "<text x=\"308\" y=\"55\" text-anchor=\"end\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">1,5–2,5</text>": "<text x=\"308\" y=\"55\" text-anchor=\"end\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">1.5–2.5</text>",
+    "<text x=\"8\" y=\"108\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Adiabática · Iowa</text>": "<text x=\"8\" y=\"108\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Adiabatic · Iowa</text>",
+    "<text x=\"8\" y=\"161\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Circuito cerrado</text>": "<text x=\"8\" y=\"161\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Closed loop</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "La refrigeración cambia",

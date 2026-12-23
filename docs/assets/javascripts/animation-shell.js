@@ -242,9 +242,162 @@
     });
   }
 
+  function guideChartNotes() {
+    const english = document.documentElement.lang.startsWith("en");
+    const groups = [
+      [".cap-verdict, .pd-foot, .pat-footer, .fd-takeaway, .ei-conclusion, .dif-takeaway",
+        "Cómo interpretar el gráfico", "How to read the chart"],
+      [".ib-note, .ivs-note, .pft-footer-note, .jc-note, .kic-note, .cc2-footnote, .lat-breakdown-note, .tr-note, .emb-footnote",
+        "Notas y contexto", "Notes and context"],
+      [".les-formula-note, .s12-chart-note, .emb-arith-note", "Cómo se calcula", "How it is calculated"]
+    ];
+    for (const [selectors, es, en] of groups) {
+      for (const note of document.querySelectorAll(selectors)) {
+        if (note.closest("details") || note.querySelector("button, input, select, [aria-live]")) continue;
+        const details = document.createElement("details");
+        details.className = "s5-chart-note";
+        details.open = matchMedia("(min-width: 701px)").matches;
+        const title = document.createElement("summary");
+        title.textContent = english ? en : es;
+        note.before(details);
+        details.append(title, note);
+      }
+    }
+  }
+
+  function groupDialogue() {
+    // Keep each challenge next to the answer it elicited.
+    for (const flow of document.querySelectorAll(".sy-chat-flow")) {
+      if (flow.querySelector(".s5-exchange")) continue;
+      const turns = [...flow.children];
+      let group;
+      for (const turn of turns) {
+        if (!group || turn.matches(".sy-arr")) {
+          group = document.createElement("div");
+          group.className = "s5-exchange";
+          flow.append(group);
+        }
+        group.append(turn);
+      }
+    }
+  }
+
+  function guideWideCharts() {
+    if (!window.ResizeObserver) return;
+    // Only independent examples or ordered steps. Parallel plots and interactive
+    // controls must stay together when the page narrows.
+    const steps = [
+      ".atcs-panorama-compact__grid",
+      ".eco-tl", ".mec-timeline", ".sy-chat-flow",
+      ".rlvr-loop", ".po-steps", ".dif2-stages", ".rmm-flow"
+    ];
+    const cases = [
+      ".ai-row3",
+      ".cc2-grid", ".cue-grid", ".eca-scale-row", ".ei-cols", ".elec-channels",
+      ".fal-grid", ".ha-cards", ".imp-cards", ".kk-countries", ".ma-fw-grid",
+      ".ml-row", ".pd-scale", ".rl-destinations", ".rut-cols",
+      ".sea2-facts", ".wg-grid", ".sc-levers", ".learn-summary",
+      ".ivh-list", ".raz-props", ".ai-mat .ai-grid"
+    ];
+    for (const selector of [steps, cases]) {
+      document.querySelectorAll(selector.join(",")).forEach((list) => {
+        if (list.querySelector(":scope > [aria-hidden=true]") || list.children.length < 2 || list.querySelector("input, button, select, [tabindex], a")) return;
+        list.dataset.chartSequence = selector === steps ? "steps" : "cases";
+      });
+    }
+    const english = document.documentElement.lang.startsWith("en");
+    const panels = document.querySelectorAll(
+      "[data-chart-sequence], .slc-chart-wrap, .jc-svg-wrap, .kic-svg-wrap, .ot-curve-wrap, " +
+      ".memlife__map, .releasegate__map, .jbsearch__trace, .jbbudget__field, " +
+      ".atcs-sheet, .atca-sheet, .mlops-viz, .lops-viz, " +
+      ".s5v [class*='__scroll'], .s5v [class$='-scroll']"
+    );
+    for (const panel of panels) {
+      const sequence = panel.dataset.chartSequence;
+      if (panel.dataset.readingChart || (!sequence && !panel.querySelector("svg"))) continue;
+      panel.dataset.readingChart = "true";
+      // Existing technical diagrams are static, keyboard-scrollable regions.
+      // Keep their source topology and give the focused diagram more space.
+      const svg = panel.querySelector("svg[viewBox]");
+      if (!sequence && panel.closest(".s5v")) {
+        if (!svg || svg.viewBox.baseVal.width < 450) continue;
+        const drawing = svg.parentElement === panel ? svg : svg.parentElement;
+        drawing.style.setProperty("--s5-diagram-width", Math.ceil(svg.viewBox.baseVal.width * 1.4) + "px");
+        drawing.classList.add("s5-chart-detail");
+        panel.classList.add("s5-chart-focus");
+        if (!panel.hasAttribute("tabindex")) panel.tabIndex = 0;
+        const note = document.createElement("small");
+        note.className = "s5-chart-help";
+        note.textContent = english ? "Click or focus the diagram to zoom. Press Esc to reset."
+          : "Haz clic o enfoca el gráfico para ampliarlo. Pulsa Esc para volver.";
+        // The zoom hint belongs to the reader, outside the scientific diagram.
+        const figure = panel.closest(".s5v");
+        if (!figure.previousElementSibling?.classList.contains("s5-chart-help")) figure.before(note);
+        panel.setAttribute("aria-description", note.textContent);
+        panel.addEventListener("keydown", event => {
+          if (event.target === panel && event.key === "Escape") panel.blur();
+        });
+        continue;
+      }
+      // Preserve the controls and live output of interactive security diagrams.
+      if (panel.matches(".memlife__map, .releasegate__map, .jbsearch__trace, .jbbudget__field")) {
+        if (!panel.hasAttribute("tabindex")) panel.tabIndex = 0;
+        continue;
+      }
+      const nav = document.createElement("div");
+      nav.className = "s5-chart-pan";
+      const status = document.createElement("span");
+      if (sequence) status.setAttribute("aria-live", "polite");
+      status.textContent = english ? "Explore diagram" : "Recorrer gráfico";
+      const buttons = [-1, 1].map((step) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = step < 0 ? "←" : "→";
+        const labels = english ? ["Pan left", "Pan right"] : ["Mover a la izquierda", "Mover a la derecha"];
+        button.setAttribute("aria-label", labels[step < 0 ? 0 : 1]);
+        button.addEventListener("click", () => {
+          if (button.getAttribute("aria-disabled") === "true") return;
+          const distance = sequence ? panel.clientWidth : panel.clientWidth * .72;
+          panel.scrollBy({left: step * distance,
+            behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"});
+        });
+        return button;
+      });
+      nav.append(buttons[0], status, buttons[1]);
+      // Keep paired grid columns in the same row.
+      if (sequence) {
+        panel.before(nav);
+      } else {
+        panel.after(nav);
+      }
+      const sync = () => {
+        const end = panel.scrollWidth - panel.clientWidth;
+        nav.hidden = !panel.clientWidth || end <= 4;
+        if (nav.hidden) return;
+        if (!panel.hasAttribute("tabindex")) panel.tabIndex = 0;
+        if (sequence) {
+          const label = sequence === "steps" ? (english ? "Step" : "Paso") : (english ? "Card" : "Ficha");
+          const count = panel.children.length;
+          const current = Math.round(panel.scrollLeft / Math.max(1, end) * (count - 1)) + 1;
+          const position = label + " " + current + " / " + count;
+          if (position !== status.textContent) status.textContent = position;
+        }
+        buttons[0].setAttribute("aria-disabled", String(panel.scrollLeft < 1));
+        buttons[1].setAttribute("aria-disabled", String(panel.scrollLeft >= end - 1));
+        nav.style.setProperty("--read-progress", (panel.scrollLeft / Math.max(1, end) * 100) + "%");
+      };
+      panel.addEventListener("scroll", sync, {passive: true});
+      new ResizeObserver(sync).observe(panel);
+      sync();
+    }
+  }
+
   function init() {
     if (state.isOpen) closeModal();
     bindShells(document);
+    groupDialogue();
+    guideChartNotes();
+    guideWideCharts();
   }
 
   onReady(init);

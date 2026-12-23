@@ -104,9 +104,9 @@
     if (!host) return;
     host.replaceChildren();
     const curve = Core.allocationCurve(targetCompute, preset, 57);
-    const width = 920;
+    const width = 660;
     const height = 390;
-    const margin = { top: 34, right: 32, bottom: 72, left: 68 };
+    const margin = { top: 65, right: 56, bottom: 70, left: 76 };
     const innerW = width - margin.left - margin.right;
     const innerH = height - margin.top - margin.bottom;
     const logs = [...curve.points.map((p) => Math.log10(p.N)), Math.log10(sameRatio.N)];
@@ -148,7 +148,13 @@
       const py = y(point.loss);
       const g = svgNode('g', { class: `s5-scaling-marker ${cls}`, tabindex: '0', role: 'group', 'aria-label': `${label}: ${copy.params} ${compactBillions(point.N)}, ${copy.tokens} ${compactBillions(point.D)}, loss ${format(point.loss, 3)}` });
       g.appendChild(svgNode('circle', { cx: px, cy: py, r: index === 0 ? 7 : 6 }));
-      const t = svgNode('text', { x: px, y: py - 14, 'text-anchor': 'middle', class: 's5-scaling-marker-label' });
+      // Separate the two labels even when both parameter choices coincide.
+      const lx = index ? width - margin.right : margin.left;
+      g.appendChild(svgNode('path', {
+        d: `M${lx + (index ? -60 : 30)} 36 V${index ? 50 : 40} H${px} V${py - 10}`,
+        fill: 'none', stroke: 'currentColor', 'stroke-dasharray': '3 5'
+      }));
+      const t = svgNode('text', { x: lx, y: 26, 'text-anchor': index ? 'end' : 'start', class: 's5-scaling-marker-label' });
       t.textContent = label;
       g.appendChild(t);
       svg.appendChild(g);

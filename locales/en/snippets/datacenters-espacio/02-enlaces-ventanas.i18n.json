@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/02-enlaces-ventanas.html",
-  "source_blob_sha": "c26c62d8049136771af192145b6da69820a0358e",
+  "source_blob_sha": "0fd9be90f52ebbc88fa966cdb4b4ab26ff7ffd00",
   "replacements": {
     "data-demo=\"02-enlaces-ventanas\"": "data-demo=\"dc-02-links\"",
     ">embudo de enlace</div>": ">link funnel</div>",
-    ">El enlace decide qué datos merece procesar en órbita</div>": ">The link determines which data is worth processing in orbit</div>",
+    ">Qué datos merece la pena enviar a tierra</div>": ">The link determines which data is worth processing in orbit</div>",
     ">La ventana de comunicación y el ancho de banda hacen valioso filtrar datos brutos antes de bajarlos a tierra.</div>": ">Communication windows and bandwidth make it valuable to filter raw data before sending it down to Earth.</div>",
-    "aria-label=\"El enlace decide qué datos merece procesar en órbita\"": "aria-label=\"The link determines which data is worth processing in orbit\"",
+    "aria-label=\"Qué datos merece la pena enviar a tierra\"": "aria-label=\"The link determines which data is worth processing in orbit\"",
     ">IA en órbita</text>": ">AI in orbit</text>",
     ">resume antes de enviar</text>": ">summarizes before sending</text>",
     ">Dato bruto</text>": ">Raw data</text>",
@@ -22,7 +22,14 @@
     ">no sirve para todo tiempo real</text>": ">not suitable for every real-time workload</text>",
     ">Contacto directo: 5-15 minutos por pasada</span>": ">Direct contact: 5–15 minutes per pass</span>",
     ">La malla láser evita depender de una sola ventana</span>": ">The laser mesh avoids dependence on a single window</span>",
-    ">La IA reduce volumen antes de gastar enlace</span>": ">AI reduces volume before consuming link capacity</span>"
+    ">La IA reduce volumen antes de gastar enlace</span>": ">AI reduces volume before consuming link capacity</span>",
+    "aria-label=\"Datos · Filtro IA · Alerta · 5–15 min · 60–190 ms\"": "aria-label=\"Data · AI filter · Alert · 5–15 min · 60–190 ms\"",
+    "<text x=\"46\" y=\"38\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Datos</text>": "<text x=\"46\" y=\"38\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Data</text>",
+    "<text x=\"158\" y=\"38\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Filtro IA</text>": "<text x=\"158\" y=\"38\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">AI filter</text>",
+    "<text x=\"270\" y=\"38\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Alerta</text>": "<text x=\"270\" y=\"38\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Alert</text>",
+    "<p class=\"dc-context\">Malla láser de 100 Gbps. En el vacío la señal viaja un 35 % más rápido que en la fibra.</p>": "<p class=\"dc-context\">Inter-satellite laser mesh: 100 Gbps and vacuum ~35% faster than fibre.</p>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "embudo de enlace",

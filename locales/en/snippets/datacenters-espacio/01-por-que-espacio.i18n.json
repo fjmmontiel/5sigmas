@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/01-por-que-espacio.html",
-  "source_blob_sha": "86437195c08b67e2bd155b5953d5fbe1a145b81f",
+  "source_blob_sha": "2ba5907387af78d590bffa490b25cbd2000d0e2e",
   "replacements": {
     "data-demo=\"01-por-que-espacio\"": "data-demo=\"dc-01-why-space\"",
-    ">tres palancas</div>": ">three levers</div>",
-    ">El espacio cambia tres palancas, no convierte todo en viable</div>": ">Space changes three levers; it does not make everything viable</div>",
+    ">energía, datos y masa</div>": ">three levers</div>",
+    ">El sol aporta energía y el lanzamiento añade coste</div>": ">Space changes three levers; it does not make everything viable</div>",
     ">Energía, datos y masa tienen reglas distintas en órbita: más continuidad solar, menos volumen si filtras arriba y más coste por cada kilo.</div>": ">Energy, data and mass follow different rules in orbit: more continuous solar power, less data volume if you filter upstream, and more cost for every kilogram.</div>",
-    "aria-label=\"El espacio cambia tres palancas, no convierte todo en viable\"": "aria-label=\"Space changes three levers; it does not make everything viable\"",
+    "aria-label=\"El sol aporta energía y el lanzamiento añade coste\"": "aria-label=\"Space changes three levers; it does not make everything viable\"",
     ">Energia</text>": ">Energy</text>",
     ">solar orbital</text>": ">orbital solar</text>",
     ">mas horas utiles</text>": ">more usable hours</text>",
@@ -18,7 +18,15 @@
     ">nuevo coste</text>": ">new cost</text>",
     ">Energía: más continuidad temporal</span>": ">Energy: more temporal continuity</span>",
     ">Datos: solo mejora si filtras bruto</span>": ">Data: only improves if raw data is filtered</span>",
-    ">Masa: cada kilo lanzado decide diseño</span>": ">Mass: every kilogram launched shapes the design</span>"
+    ">Masa: cada kilo lanzado decide diseño</span>": ">Mass: every kilogram launched shapes the design</span>",
+    "aria-label=\"Sol · Más horas · Filtro · Menos bits · Masa · Más coste\"": "aria-label=\"Sun · More hours · Filter · Fewer bits · Mass · Higher cost\"",
+    "<text x=\"49\" y=\"108\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Sol</text>": "<text x=\"49\" y=\"108\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Sun</text>",
+    "<text x=\"49\" y=\"130\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Más horas</text>": "<text x=\"49\" y=\"130\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">More hours</text>",
+    "<text x=\"158\" y=\"108\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Filtro</text>": "<text x=\"158\" y=\"108\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Filter</text>",
+    "<text x=\"158\" y=\"130\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Menos bits</text>": "<text x=\"158\" y=\"130\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Fewer bits</text>",
+    "<text x=\"267\" y=\"130\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Más coste</text>": "<text x=\"267\" y=\"130\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Higher cost</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "tres palancas",

@@ -20,6 +20,7 @@ if str(HOOKS_DIR) not in sys.path:
     sys.path.insert(0, str(HOOKS_DIR))
 from company_video_urls import company_video_url
 from video_publication_policy import is_video_source_published
+from video_covers import illustrated_cover
 from video_sitemap import _clock_label, _duration_to_seconds
 
 
@@ -178,6 +179,8 @@ def on_post_page(output: str, page, config, **kwargs) -> str:
     video_url = release_url or _media_url(page, video_file, config)
     poster_url = _media_url(page, poster_file, config)
     captions_url = _media_url(page, captions_file, config) if captions_file else ""
+    poster_path = (Path(page.file.src_path).parent / poster_file).as_posix()
+    cover = illustrated_cover(poster_path, fallback=poster_url, english=_locale(config) == "en")
     title = _esc(meta.get("video_title") or page.title or "")
     site_url = (config.site_url or "").rstrip("/")
     extra = config.get("extra") or {}
@@ -204,7 +207,7 @@ def on_post_page(output: str, page, config, **kwargs) -> str:
         '<div class="s5-video-embed" data-s5-inline-video>\n  <div class="s5-video-embed__frame">\n'
         f'<video id="{video_dom_id}" data-s5-inline-video-player controls crossorigin="anonymous" controlsList="nodownload" oncontextmenu="return false" preload="none" poster="{_esc(poster_url)}" playsinline aria-label="{title}">\n'
         f'<source src="{_esc(video_url)}" type="video/mp4">\n{track}      {_esc(ui["unsupported_video"])}\n</video>\n'
-        f'<button class="s5-video-embed__poster" type="button" data-s5-inline-video-start aria-label="{_esc(play_label)}: {title}"><img src="{_esc(poster_url)}" alt="" decoding="async" aria-hidden="true"><span class="s5-video-embed__play" aria-hidden="true">{_esc(play_text)}</span></button>\n'
+        f'<button class="s5-video-embed__poster" type="button" data-s5-inline-video-start aria-label="{_esc(play_label)}: {title}"><img src="{_esc(cover)}" alt="" decoding="async" aria-hidden="true"><span class="s5-video-embed__play" aria-hidden="true">{_esc(play_text)}</span></button>\n'
         '<noscript><style>.s5-video-embed__frame>video{visibility:visible!important}.s5-video-embed__poster{display:none!important}</style></noscript>\n  </div>\n'
         f'{watch_html}</div>'
     )

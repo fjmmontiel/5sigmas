@@ -55,7 +55,7 @@
 .s5-kv-chart__axis-label {
   fill: var(--s5-muted);
   font-family: inherit;
-  font-size: 11px;
+  font-size: 13px;
 }
 
 .s5-kv-chart__line {
@@ -117,6 +117,5 @@
 
 @media (max-width: 700px) {
   .s5-kv-chart { min-height: 220px; }
-  .s5-kv-chart__axis-label { font-size: 13px; }
   .s5-kv-chart-legend { line-height: 1.4; }
 }

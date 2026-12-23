@@ -135,14 +135,19 @@ body:has(.s5-reader-shell) .sm-wrap .sm-dot {
   .s5-reader-global-nav {
     position: absolute;
     top: 0;
-    right: 330px;
     left: 7.5rem;
+    width: max-content;
     display: flex;
-    gap: 1.05rem;
+    gap: clamp(9px, 7vw - 85px, 19px);
     align-items: center;
     height: var(--s5-reader-header-height);
     overflow: hidden;
     white-space: nowrap;
+  }
+
+  /* Leave room for the privacy button without narrowing the open search panel. */
+  body:has(.s5-reader-shell) [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search__inner {
+    width: clamp(9rem, 55vw - 548px, 11.7rem);
   }
 
   .s5-reader-global-nav__link {
@@ -292,6 +297,17 @@ body:has(.s5-reader-shell) .sm-wrap .sm-dot {
   background: rgba(3, 7, 8, .72);
   box-shadow: 0 8px 28px rgba(0, 0, 0, .28);
   backdrop-filter: blur(8px);
+}
+
+/* Keep the play control clear of the main diagram. */
+.s5-video-embed__poster img[src*="/video-covers/"] + .s5-video-embed__play {
+  position: absolute;
+  bottom: 5%;
+  left: 3%;
+  width: clamp(40px, 8%, 54px);
+  height: auto;
+  aspect-ratio: 1;
+  background: #244de5;
 }
 
 .s5-video-embed__play::before {

@@ -128,9 +128,9 @@
     if (!chart) return;
     const contexts = makeContexts(result, preset);
     lastCurve = window.S5KvContext.curve(readScenario(), contexts);
-    const width = 760;
-    const height = 320;
-    const pad = { left: 54, right: 18, top: 18, bottom: 42 };
+    const width = Math.max(256, chart.clientWidth);
+    const height = width < 500 ? 252 : 320;
+    const pad = { left: 66, right: 26, top: 34, bottom: 36 };
     const innerW = width - pad.left - pad.right;
     const innerH = height - pad.top - pad.bottom;
     const xMin = Math.log2(Math.max(1, contexts[0]));
@@ -144,22 +144,30 @@
     chart.setAttribute('viewBox', `0 0 ${width} ${height}`);
     chart.setAttribute('role', 'img');
 
+    const unit = svgEl('text', { x: pad.left - 8, y: 15, 'text-anchor': 'end', class: 's5-kv-chart__axis-label' });
+    unit.textContent = 'GiB';
+    chart.append(unit);
+    const ticks = new Intl.NumberFormat(locale, { notation: yMax >= 10000 ? 'compact' : 'standard', maximumSignificantDigits: 3 });
     for (let i = 0; i <= 4; i += 1) {
       const value = (yMax * i) / 4;
       const yy = y(value);
       chart.append(svgEl('line', { x1: pad.left, x2: width - pad.right, y1: yy, y2: yy, class: 's5-kv-chart__grid' }));
       const label = svgEl('text', { x: pad.left - 8, y: yy + 4, 'text-anchor': 'end', class: 's5-kv-chart__axis-label' });
-      label.textContent = `${formatter.format(value)} GiB`;
+      label.textContent = ticks.format(value);
       chart.append(label);
     }
 
     const tickIndexes = [...new Set([0, Math.floor((contexts.length - 1) / 3), Math.floor((contexts.length - 1) * 2 / 3), contexts.length - 1])];
+    let lastX = -Infinity;
     for (const index of tickIndexes) {
       const tokens = contexts[index];
       const xx = x(tokens);
+      if (index !== contexts.length - 1 && (xx - lastX < 55 || width - pad.right - xx < 55)) continue;
+      lastX = xx;
       chart.append(svgEl('line', { x1: xx, x2: xx, y1: pad.top, y2: height - pad.bottom, class: 's5-kv-chart__grid s5-kv-chart__grid--vertical' }));
       const label = svgEl('text', { x: xx, y: height - 14, 'text-anchor': 'middle', class: 's5-kv-chart__axis-label' });
       label.textContent = tokens >= 1024 ? `${formatter.format(tokens / 1024)}K` : String(tokens);
+      if (index === contexts.length - 1 && label.textContent.length > 5) label.setAttribute('text-anchor', 'end');
       chart.append(label);
     }
 
@@ -337,5 +345,14 @@
   root.querySelector('[data-action="share"]')?.addEventListener('click', share);
   root.querySelector('[data-action="export"]')?.addEventListener('click', exportCsv);
 
+  if (chart && window.ResizeObserver) {
+    const observer = new ResizeObserver(() => {
+      if (!chart.isConnected) observer.disconnect();
+      else if (chart.clientWidth && lastCurve.length) {
+        renderChart(window.S5KvContext.calculate(readScenario()), selectedPreset());
+      }
+    });
+    observer.observe(chart);
+  }
   initialize();
 })();

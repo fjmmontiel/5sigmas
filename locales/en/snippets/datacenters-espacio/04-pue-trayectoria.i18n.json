@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-pue-trayectoria.html",
-  "source_blob_sha": "896502b7cf361fb4a3b18c471b0603cd4c6400f2",
+  "source_blob_sha": "b0a7086b9d5a7517c920f8bffb9e20d282d87d31",
   "replacements": {
     "data-demo=\"04-pue-trayectoria\"": "data-demo=\"dc-04-pue\"",
-    ">energia auxiliar PUE</div>": ">PUE auxiliary energy</div>",
-    ">PUE muestra cuanta energia queda fuera del computo util</div>": ">PUE shows how much energy sits outside useful compute</div>",
+    ">energía auxiliar PUE</div>": ">PUE auxiliary energy</div>",
+    ">El PUE revela qué parte de la energía va al cómputo</div>": ">PUE shows how much energy sits outside useful compute</div>",
     ">Un PUE menor reduce energia auxiliar de edificio, pero no elimina la energia IT ni compensa por si solo el crecimiento de carga.</div>": ">A lower PUE reduces building overhead, but it does not remove IT energy or by itself offset load growth.</div>",
-    "aria-label=\"PUE muestra cuanta energia queda fuera del computo util\"": "aria-label=\"PUE shows how much energy sits outside useful compute\"",
+    "aria-label=\"El PUE revela qué parte de la energía va al cómputo\"": "aria-label=\"PUE shows how much energy sits outside useful compute\"",
     ">PUE 2,0</text>": ">PUE 2.0</text>",
     ">50% no IT</text>": ">50% non-IT</text>",
     ">PUE 1,5</text>": ">PUE 1.5</text>",
@@ -15,7 +15,11 @@
     ">17% no IT</text>": ">17% non-IT</text>",
     ">PUE 2,0: la mitad no es IT</span>": ">PUE 2.0: half is non-IT</span>",
     ">PUE 1,5: un tercio no es IT</span>": ">PUE 1.5: one third is non-IT</span>",
-    ">PUE 1,2: el margen ya es menor</span>": ">PUE 1.2: the remaining overhead is much smaller</span>"
+    ">PUE 1,2: el margen ya es menor</span>": ">PUE 1.2: the remaining overhead is much smaller</span>",
+    "aria-label=\"IT · Otros usos · PUE 2,0 · 50% · 50% · PUE 1,5 · 67% · 33% · PUE 1,2 · 83% · 17%\"": "aria-label=\"IT · Non-IT · PUE 2.0 · 50% · 50% · PUE 1.5 · 67% · 33% · PUE 1.2 · 83% · 17%\"",
+    "<text x=\"132\" y=\"21\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"700\">Otros usos</text>": "<text x=\"132\" y=\"21\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"700\">Non-IT</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "energia auxiliar PUE",

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="1280" height="720" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#f6f9ff"/><stop offset="1" stop-color="#fffaf1"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.3" fill="#8096b6" opacity=".27"/></pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#paper)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <g transform="translate(43 6) scale(.85)"><g transform="translate(126 165) rotate(0) scale(1.04)"><circle cx="0" cy="0" r="52" fill="#fffdf8" stroke="#142c47" stroke-width="5"/><path d="M0-52A52 52 0 0 1 52 0H0Z" fill="#244de5" stroke="#244de5" stroke-width="1"/><path d="M0-35V0L28 18" fill="none" stroke="#142c47" stroke-width="6"/><circle cx="0" cy="0" r="7" fill="#f66524" stroke="#f66524" stroke-width="0"/></g><g transform="translate(208 165) rotate(0) scale(1)"><path d="M0 0H60" fill="none" stroke="#244de5" stroke-width="5"/><path d="M48 -12l14 12-14 12" fill="none" stroke="#244de5" stroke-width="5"/></g><g transform="translate(348 165) rotate(0) scale(1.1)"><rect x="-54" y="-17" width="30" height="34" rx="4" fill="#244de5" stroke="#142c47" stroke-width="2"/><rect x="-16" y="-17" width="30" height="34" rx="4" fill="#244de5" stroke="#142c47" stroke-width="2"/><rect x="22" y="-17" width="30" height="34" rx="4" fill="#a9cefb" stroke="#142c47" stroke-width="2"/></g><g transform="translate(430 165) rotate(0) scale(1)"><path d="M0 0H52" fill="none" stroke="#f66524" stroke-width="5"/><path d="M40 -12l14 12-14 12" fill="none" stroke="#f66524" stroke-width="5"/></g><g transform="translate(554 165) rotate(0) scale(0.87)"><path d="M-55-41H55V29H-11L-35 50V29H-55Z" fill="#244de5" stroke="#142c47" stroke-width="4"/><circle cx="-26" cy="-6" r="6" fill="#fffdf8" stroke="#fffdf8" stroke-width="0"/><circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#fffdf8" stroke-width="0"/><circle cx="26" cy="-6" r="6" fill="#fffdf8" stroke="#fffdf8" stroke-width="0"/></g></g>
+</svg>

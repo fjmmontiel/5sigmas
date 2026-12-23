@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-cobalto-cadena.html",
-  "source_blob_sha": "e616fd18553c60b9dce1dbf12c3407af854daee0",
+  "source_blob_sha": "f5a690d22fd4d8cd546a5153a1ca8c136907c059",
   "replacements": {
     "data-demo=\"04-cobalto-cadena\"": "data-demo=\"dc-04-cobalt\"",
     ">cadena de cobalto</div>": ">cobalt supply chain</div>",
-    ">El cobalto concentra origen, refino y riesgo social</div>": ">Cobalt concentrates origin, refining and social risk</div>",
+    ">Dónde se extrae y se refina el cobalto</div>": ">Cobalt concentrates origin, refining and social risk</div>",
     ">La cadena combina extracción concentrada, refino industrial y demanda final en baterías o UPS; el riesgo no es solo precio.</div>": ">The chain combines concentrated mining, industrial refining and final demand in batteries or UPS systems; the risk is not only price.</div>",
-    "aria-label=\"El cobalto concentra origen, refino y riesgo social\"": "aria-label=\"Cobalt concentrates origin, refining and social risk\"",
+    "aria-label=\"Dónde se extrae y se refina el cobalto\"": "aria-label=\"Cobalt concentrates origin, refining and social risk\"",
     ">RDC: 74%</text>": ">DRC: 74%</text>",
     ">extracción mundial</text>": ">world mine production</text>",
     ">riesgo social localizado</text>": ">localized social risk</text>",
@@ -21,7 +21,16 @@
     ">la cadena de suministro también es una huella humana</text>": ">the supply chain is also a human footprint</text>",
     ">74% de producción en RDC, 67% de refino en China</span>": ">74% of production in DRC, 67% of refining in China</span>",
     ">El riesgo incluye salud local, no solo precio o suministro</span>": ">The risk includes local health, not only price or supply</span>",
-    ">La demanda de UPS y baterías arrastra esa cadena</span>": ">Demand for UPS systems and batteries carries that chain with it</span>"
+    ">La demanda de UPS y baterías arrastra esa cadena</span>": ">Demand for UPS systems and batteries carries that chain with it</span>",
+    "aria-label=\"1 · Extracción · RDC · 74 % del total mundial · 2 · Refino · China · 67 % del total mundial · 3 · Baterías · Alimentación de respaldo\"": "aria-label=\"1 · Mining · DRC · 74% of global production · 2 · Refining · China · 67% of global refining · 3 · Batteries · Backup power\"",
+    "<text x=\"54\" y=\"30\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">Extracción · RDC</text>": "<text x=\"54\" y=\"30\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">Mining · DRC</text>",
+    "<text x=\"54\" y=\"52\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">74 % del total mundial</text>": "<text x=\"54\" y=\"52\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">74% of global production</text>",
+    "<text x=\"54\" y=\"94\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">Refino · China</text>": "<text x=\"54\" y=\"94\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">Refining · China</text>",
+    "<text x=\"54\" y=\"116\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">67 % del total mundial</text>": "<text x=\"54\" y=\"116\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">67% of global refining</text>",
+    "<text x=\"54\" y=\"158\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"17\" font-weight=\"800\">Baterías</text>": "<text x=\"54\" y=\"158\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"17\" font-weight=\"800\">Batteries</text>",
+    "<text x=\"54\" y=\"180\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Alimentación de respaldo</text>": "<text x=\"54\" y=\"180\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Backup power</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "cadena de cobalto",

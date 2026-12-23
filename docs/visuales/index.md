@@ -45,7 +45,7 @@ hide:
 
   <article class="s5-watch-feature" data-s5-topic-card="modelos">
     <div class="s5-watch-player s5-watch-player--feature">
-      <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/series/modelos-razonadores/03-test-time-compute.jpg" aria-label="Test-time compute: más cómputo antes de responder" data-s5-video-id="test-time-compute" data-s5-video-title="Test-time compute" data-s5-video-chapter="/series/modelos-razonadores/03-test-time-compute/">
+      <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/assets/video-covers/series/modelos-razonadores/03-test-time-compute.svg" aria-label="Test-time compute: más cómputo antes de responder" data-s5-video-id="test-time-compute" data-s5-video-title="Test-time compute" data-s5-video-chapter="/series/modelos-razonadores/03-test-time-compute/">
         <source src="/series/modelos-razonadores/03-test-time-compute.mp4" type="video/mp4" />
       </video>
     </div>
@@ -81,7 +81,7 @@ hide:
   <div class="s5-watch-grid" data-s5-filter-grid>
     <article class="s5-watch-card" data-s5-topic-card="multimodalidad">
       <div class="s5-watch-player">
-        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/series/multimodalidad-iag/03-arquitecturas.jpg" aria-label="Arquitecturas multimodales" data-s5-video-id="arquitecturas-multimodales" data-s5-video-title="Arquitecturas multimodales" data-s5-video-chapter="/series/multimodalidad-iag/03-arquitecturas/">
+        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/assets/video-covers/series/multimodalidad-iag/03-arquitecturas.svg" aria-label="Arquitecturas multimodales" data-s5-video-id="arquitecturas-multimodales" data-s5-video-title="Arquitecturas multimodales" data-s5-video-chapter="/series/multimodalidad-iag/03-arquitecturas/">
           <source src="/series/multimodalidad-iag/03-arquitecturas.mp4" type="video/mp4" />
         </video>
       </div>
@@ -95,7 +95,7 @@ hide:
 
     <article class="s5-watch-card" data-s5-topic-card="fundamentos">
       <div class="s5-watch-player">
-        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/series/from-cave-to-agi/04-escalar.jpg" aria-label="Escalar modelos de inteligencia artificial" data-s5-video-id="escalar-modelos" data-s5-video-title="Escalar modelos" data-s5-video-chapter="/series/from-cave-to-agi/04-escalar/">
+        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/assets/video-covers/series/from-cave-to-agi/04-escalar.svg" aria-label="Escalar modelos de inteligencia artificial" data-s5-video-id="escalar-modelos" data-s5-video-title="Escalar modelos" data-s5-video-chapter="/series/from-cave-to-agi/04-escalar/">
           <source src="/series/from-cave-to-agi/04-escalar.mp4" type="video/mp4" />
         </video>
       </div>
@@ -109,7 +109,7 @@ hide:
 
     <article class="s5-watch-card" data-s5-topic-card="infraestructura">
       <div class="s5-watch-player">
-        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/series/datacenters-espacio/02-energia-calor-conectividad.jpg" aria-label="Energía, calor y conectividad en datacenters espaciales" data-s5-video-id="energia-orbita" data-s5-video-title="Energía, calor y conectividad en órbita" data-s5-video-chapter="/series/datacenters-espacio/02-energia-calor-conectividad/">
+        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/assets/video-covers/series/datacenters-espacio/02-energia-calor-conectividad.svg" aria-label="Energía, calor y conectividad en datacenters espaciales" data-s5-video-id="energia-orbita" data-s5-video-title="Energía, calor y conectividad en órbita" data-s5-video-chapter="/series/datacenters-espacio/02-energia-calor-conectividad/">
           <source src="/series/datacenters-espacio/02-energia-calor-conectividad.mp4" type="video/mp4" />
         </video>
       </div>
@@ -123,7 +123,7 @@ hide:
 
     <article class="s5-watch-card" data-s5-topic-card="fundamentos">
       <div class="s5-watch-player">
-        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/series/fundamentos-ia-iag/02-que-es-ia-generativa.jpg" aria-label="Qué hace diferente a la inteligencia artificial generativa" data-s5-video-id="ia-generativa" data-s5-video-title="Qué hace diferente a la IA generativa" data-s5-video-chapter="/series/fundamentos-ia-iag/02-que-es-ia-generativa/">
+        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/assets/video-covers/series/fundamentos-ia-iag/02-que-es-ia-generativa.svg" aria-label="Qué hace diferente a la inteligencia artificial generativa" data-s5-video-id="ia-generativa" data-s5-video-title="Qué hace diferente a la IA generativa" data-s5-video-chapter="/series/fundamentos-ia-iag/02-que-es-ia-generativa/">
           <source src="/series/fundamentos-ia-iag/02-que-es-ia-generativa.mp4" type="video/mp4" />
         </video>
       </div>
@@ -137,7 +137,7 @@ hide:
 
     <article class="s5-watch-card" data-s5-topic-card="infraestructura">
       <div class="s5-watch-player">
-        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/series/ia-pib-bienestar-energia/02-ia-tecnologia-electrica.jpg" aria-label="La inteligencia artificial como una tecnología eléctrica" data-s5-video-id="ia-tecnologia-electrica" data-s5-video-title="La IA como tecnología eléctrica" data-s5-video-chapter="/series/ia-pib-bienestar-energia/02-ia-tecnologia-electrica/">
+        <video class="s5-inline-video" controls controlsList="nodownload" preload="none" playsinline poster="/assets/video-covers/series/ia-pib-bienestar-energia/02-ia-tecnologia-electrica.svg" aria-label="La inteligencia artificial como una tecnología eléctrica" data-s5-video-id="ia-tecnologia-electrica" data-s5-video-title="La IA como tecnología eléctrica" data-s5-video-chapter="/series/ia-pib-bienestar-energia/02-ia-tecnologia-electrica/">
           <source src="/series/ia-pib-bienestar-energia/02-ia-tecnologia-electrica.mp4" type="video/mp4" />
         </video>
       </div>

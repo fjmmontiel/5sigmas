@@ -1,6 +1,6 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/02-geografia-ia.html",
-  "source_blob_sha": "65e4d12c44035a28e09db5cf9793528964da1536",
+  "source_blob_sha": "28d6f7d71923d901d8a21b5c6fb1263611ea01ed",
   "replacements": {
     "La misma IA, dos geografías": "The same AI, two geographies",
     "Entrenar sigue la energía. Servir sigue la latencia.": "Training follows electricity. Serving follows latency.",
@@ -18,7 +18,14 @@
     "cerca de hubs de demanda": "close to demand hubs",
     "Tolera energía más cara si mejora la experiencia.": "It tolerates more expensive electricity if it improves the experience.",
     "La concentración se vuelve un problema de red.": "Concentration becomes a grid problem.",
-    "Irlanda muestra qué ocurre cuando mucha capacidad se agrupa en un hub pequeño.": "Ireland shows what happens when large amounts of capacity cluster in a small hub."
+    "Irlanda muestra qué ocurre cuando mucha capacidad se agrupa en un hub pequeño.": "Ireland shows what happens when large amounts of capacity cluster in a small hub.",
+    ">¿Dónde conviene instalar los equipos?<": ">Where should the hardware go?<",
+    ">Entrenar<": ">Training<",
+    ">Un clúster puede estar lejos del usuario si dispone de potencia y electricidad barata.<": ">A cluster can be far from users if power is abundant and inexpensive.<",
+    ">Responder<": ">Serving<",
+    ">Acercar los equipos al usuario acorta el trayecto de cada petición.<": ">Placing servers near users shortens the network path for every request.<",
+    ">La concentración de equipos en un mismo lugar puede agotar la capacidad de la red local.<": ">Concentrating servers in one place can exhaust local grid capacity.<",
+    ">Ver datos y contexto<": ">See data and context<"
   },
   "forbidden_output_tokens": [
     "La misma IA, dos geografías",

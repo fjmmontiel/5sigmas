@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-minerales-cadena.html",
-  "source_blob_sha": "e26d48a733e9ca4cee0c6528910d6b78d1c53c6b",
+  "source_blob_sha": "5e1408e89af0de713ffbab68f63fd923493c44e1",
   "replacements": {
     "data-demo=\"04-minerales-cadena\"": "data-demo=\"dc-04-minerals\"",
     ">cadena mineral</div>": ">mineral supply chain</div>",
-    ">Un rack de IA concentra minerales con geografías distintas</div>": ">An AI rack concentrates minerals from different geographies</div>",
+    ">De dónde vienen los materiales de un rack</div>": ">An AI rack concentrates minerals from different geographies</div>",
     ">Cada GPU arrastra extracción, refino y fabricación; mover hardware a órbita no borra esa cadena material.</div>": ">Every GPU carries extraction, refining and manufacturing with it; moving hardware to orbit does not erase that material chain.</div>",
-    "aria-label=\"Un rack de IA concentra minerales con geografías distintas\"": "aria-label=\"An AI rack concentrates minerals from different geographies\"",
+    "aria-label=\"De dónde vienen los materiales de un rack\"": "aria-label=\"An AI rack concentrates minerals from different geographies\"",
     ">Rack IA</text>": ">AI rack</text>",
     ">la caja local condensa una cadena global</text>": ">the local box condenses a global chain</text>",
     ">Cobalto</text>": ">Cobalt</text>",
@@ -23,7 +23,14 @@
     ">interconexión y calor</text>": ">interconnects and heat</text>",
     ">Cobalto: extracción y refino concentrados</span>": ">Cobalt: concentrated mining and refining</span>",
     ">Tierras raras y tántalo: dependencias difíciles de sustituir</span>": ">Rare earths and tantalum: dependencies that are hard to substitute</span>",
-    ">El espacio hereda la misma cadena mineral</span>": ">Space inherits the same mineral supply chain</span>"
+    ">El espacio hereda la misma cadena mineral</span>": ">Space inherits the same mineral supply chain</span>",
+    "aria-label=\"Cobalto · 74 % RDC · Tierras raras · 91 % China · Cobre · 40 % Chile + Perú · Tántalo · EE. UU. importa 100 %\"": "aria-label=\"Cobalt · 74% DRC · Rare earths · 91% China · Copper · 40% Chile + Peru · Tantalum · US imports 100%\"",
+    "<text x=\"77\" y=\"46\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">74 % RDC</text>": "<text x=\"77\" y=\"46\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">74% DRC</text>",
+    "<text x=\"239\" y=\"46\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">91 % China</text>": "<text x=\"239\" y=\"46\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">91% China</text>",
+    "<text x=\"77\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">40 % Chile + Perú</text>": "<text x=\"77\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">40% Chile + Peru</text>",
+    "<text x=\"239\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">EE. UU. importa 100 %</text>": "<text x=\"239\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">US imports 100%</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "cadena mineral",

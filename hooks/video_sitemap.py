@@ -51,6 +51,7 @@ if str(HOOKS_DIR) not in sys.path:
     sys.path.insert(0, str(HOOKS_DIR))
 from company_video_urls import company_video_url
 from video_publication_policy import is_video_source_published
+from video_covers import illustrated_cover
 
 
 LOGGER = logging.getLogger("mkdocs.hooks.video_sitemap")
@@ -674,7 +675,7 @@ def _render_hub_card(entry: dict[str, Any]) -> str:
   data-topic="{html_escape(entry['topic'], quote=True)}"
   data-search="{html_escape(search, quote=True)}">
   <a class="s5-video-card__poster" href="{entry['watch_url']}" aria-label="Ver {html_escape(entry['title'], quote=True)}">
-    <img src="{entry['thumb_url']}" alt="" loading="lazy" width="1280" height="720">
+    <img src="{illustrated_cover(entry['thumb_url'])}" alt="" loading="lazy" width="1280" height="720">
     <span>{html_escape(entry['duration_label'])}</span>
   </a>
   <div class="s5-video-card__body">
@@ -788,7 +789,7 @@ def _render_watch_page(
   </header>
 
   <div class="s5-video-watch__player">
-    <video controls crossorigin="anonymous" preload="metadata" poster="{entry['thumb_playback_url']}" playsinline data-s5-watch-player>
+    <video controls crossorigin="anonymous" preload="metadata" poster="{illustrated_cover(entry['thumb_playback_url'])}" playsinline data-s5-watch-player>
       <source src="{entry['video_playback_url']}" type="video/mp4">
       {track}
       Tu navegador no soporta el elemento de vídeo.
@@ -836,7 +837,7 @@ def _render_related_card(entry: dict[str, Any]) -> str:
     return f"""
 <article>
   <a href="{entry['watch_url']}">
-    <img src="{entry['thumb_url']}" alt="" loading="lazy" width="1280" height="720">
+    <img src="{illustrated_cover(entry['thumb_url'])}" alt="" loading="lazy" width="1280" height="720">
     <span>{html_escape(entry['topic_label'])} · {html_escape(entry['duration_label'])}</span>
     <strong>{html_escape(entry['title'])}</strong>
   </a>

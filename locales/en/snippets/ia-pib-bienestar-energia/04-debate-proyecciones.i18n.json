@@ -1,6 +1,6 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/04-debate-proyecciones.html",
-  "source_blob_sha": "89026705d50d700ecec96ecc19a85688e08e9b8c",
+  "source_blob_sha": "c5ef8e72b85b18f78c9a6f0ccc6f57a7364b053f",
   "replacements": {
     "El debate macroeconómico: la cifra cambia según lo que creas transformable": "The macroeconomic debate: the number changes with what you believe can be transformed",
     "Goldman Sachs y Acemoglu no discrepan por una décima. Discrepan sobre cuánta economía puede rehacerse de verdad con la IA actual.": "Goldman Sachs and Acemoglu do not disagree by a decimal point. They disagree about how much of the economy can actually be rebuilt with current AI.",
@@ -27,6 +27,11 @@
     "¿La IA crea productos y capacidades nuevas o solo abarata trabajo existente?": "Does AI create new products and capabilities or only make existing work cheaper?",
     "El rango práctico hoy va desde un escenario alto de ": "The practical range today runs from a high-end scenario of ",
     "$7T-$15,7T": "$7T–$15.7T",
-    " si la difusión se generaliza, hasta uno mucho menor si la IA se queda en automatizar tareas rutinarias sin rehacer suficiente estructura productiva.": " if diffusion becomes widespread, down to a much smaller outcome if AI remains limited to automating routine tasks without rebuilding enough productive structure."
+    " si la difusión se generaliza, hasta uno mucho menor si la IA se queda en automatizar tareas rutinarias sin rehacer suficiente estructura productiva.": " if diffusion becomes widespread, down to a much smaller outcome if AI remains limited to automating routine tasks without rebuilding enough productive structure.",
+    ">Dos previsiones, dos medidas<": ">Two forecasts, two measures<",
+    ">PIB mundial adicional en una década. El escenario contempla tareas automatizables en el 60-70% de las ocupaciones.<": ">Additional global GDP over a decade. The scenario sees automatable tasks in 60-70% of occupations.<",
+    ">Aumento de productividad total de los factores en una década. ~5% de las tareas serían rentables de automatizar.<": ">Total factor productivity gain over a decade. Automating ~5% of tasks could be profitable.<",
+    ">El rango alto de $7–15,7 billones presupone una difusión amplia. Dólares de PIB y puntos de productividad no son comparables.<": ">The high range of $7T–$15.7T assumes widespread diffusion. GDP dollars and productivity percentages use different units.<",
+    ">Ver datos y contexto<": ">See data and context<"
   }
 }

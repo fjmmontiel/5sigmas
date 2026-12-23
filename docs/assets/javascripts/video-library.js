@@ -258,6 +258,67 @@
     requestAnimationFrame(syncFilterStrip);
   };
 
+  // Read a paused diagram at source resolution without loading a second video.
+  const initializeFrameReader = (player) => {
+    if (player.dataset.frameReader || !window.HTMLDialogElement) return;
+    player.dataset.frameReader = 'true';
+    const en = isEnglish();
+    const label = en ? 'Enlarge frame' : 'Ampliar fotograma';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 's5-frame-reader';
+    button.textContent = label;
+    button.setAttribute('aria-haspopup', 'dialog');
+    const frame = player.closest('.s5-video-embed__frame, .s5-watch-player') || player;
+    player.addEventListener('playing', () => frame.after(button), { once: true });
+    player.addEventListener('ended', () => { button.hidden = true; });
+    player.addEventListener('playing', () => { button.hidden = false; });
+    button.addEventListener('click', () => {
+      if (player.readyState < 2) return;
+      player.pause();
+      const dialog = document.createElement('dialog');
+      dialog.className = 's5-frame-dialog';
+      dialog.setAttribute('aria-label', label);
+      const canvas = document.createElement('canvas');
+      canvas.width = player.videoWidth;
+      canvas.height = player.videoHeight;
+      canvas.getContext('2d').drawImage(player, 0, 0);
+      const paper = document.createElement('div');
+      paper.tabIndex = 0;
+      paper.role = 'region';
+      paper.setAttribute('aria-label', en ? 'Paused frame. Scroll to explore.' : 'Fotograma en pausa. Desplázate para explorar.');
+      paper.append(canvas);
+      const bar = document.createElement('header');
+      const controls = [];
+      for (const [name, scale] of [[en ? 'Fit' : 'Ajustar', 1], ['2×', 2], ['4×', 4], ['6×', 6]]) {
+        const zoom = document.createElement('button');
+        zoom.type = 'button';
+        zoom.textContent = name;
+        zoom.addEventListener('click', () => {
+          const x = (paper.scrollLeft + paper.clientWidth / 2) / paper.scrollWidth;
+          const y = (paper.scrollTop + paper.clientHeight / 2) / paper.scrollHeight;
+          canvas.style.width = scale * 100 + '%';
+          paper.scrollLeft = paper.scrollWidth * x - paper.clientWidth / 2;
+          paper.scrollTop = paper.scrollHeight * y - paper.clientHeight / 2;
+          for (const control of controls) control.setAttribute('aria-pressed', String(control === zoom));
+        });
+        controls.push(zoom);
+        bar.append(zoom);
+      }
+      const close = document.createElement('button');
+      close.type = 'button';
+      close.textContent = en ? 'Close' : 'Cerrar';
+      close.addEventListener('click', () => dialog.close());
+      bar.append(close);
+      dialog.append(bar, paper);
+      dialog.addEventListener('close', () => dialog.remove(), { once: true });
+      document.body.append(dialog);
+      dialog.showModal();
+      controls[window.innerWidth < 700 ? 1 : 0].click();
+      paper.focus();
+    });
+  };
+
   const initializeWatchPage = (root) => {
     if (root.dataset.s5VideoWatchReady === 'true') return;
     root.dataset.s5VideoWatchReady = 'true';
@@ -323,6 +384,10 @@
   };
 
   const initialize = () => {
+    for (const player of document.querySelectorAll('video')) {
+      const poster = player.closest('[data-s5-inline-video]')?.querySelector('img')?.src || player.poster;
+      if (poster.includes('/assets/video-covers/')) initializeFrameReader(player);
+    }
     for (const root of document.querySelectorAll('[data-s5-video-library]')) initializeLibrary(root);
     for (const root of document.querySelectorAll('[data-s5-video-watch]')) initializeWatchPage(root);
     for (const root of document.querySelectorAll('[data-s5-inline-video]')) initializeInlineVideo(root);

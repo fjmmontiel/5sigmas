@@ -1,6 +1,6 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/04-evidencia-sectorial.html",
-  "source_blob_sha": "e5909c1acc1fbebb79e0920b6cc0f5ee32dbcca6",
+  "source_blob_sha": "ea637f01d6c4b30f9d3493eebcb8f3a72d43a0e8",
   "replacements": {
     "Dónde el impacto aparece antes que en el PIB: datos sectoriales observados": "Where the impact appears before GDP: observed sector-level evidence",
     "Las ganancias a nivel de tarea son consistentes y documentadas. La pregunta abierta es si el tiempo ahorrado se redirige a actividades de mayor valor o si el excedente se diluye en reorganización.": "Task-level gains are consistent and documented. The open question is whether saved time is redirected toward higher-value activities or whether the surplus is absorbed by reorganization.",
@@ -12,6 +12,14 @@
     "14% más casos resueltos por hora (Brynjolfsson et al., 2023)": "14% more cases resolved per hour (Brynjolfsson et al., 2023)",
     "Diagnóstico por imagen": "Medical imaging",
     "FDA: de 6 a más de 220 dispositivos aprobados con IA entre 2016 y 2023": "FDA: from 6 to more than 220 AI-enabled devices authorized between 2016 and 2023",
-    "Las ganancias a nivel de tarea no se trasladan automáticamente a la economía en el mismo porcentaje: el tiempo ahorrado no siempre se redirige a tareas más productivas. Pero señalan que el potencial físico existe y es medible antes de que aparezca en el PIB agregado.": "Task-level gains do not automatically translate into the same percentage gain for the economy: saved time is not always redirected toward more productive work. But they show that the underlying potential is real and measurable before it appears in aggregate GDP."
+    "Las ganancias a nivel de tarea no se trasladan automáticamente a la economía en el mismo porcentaje: el tiempo ahorrado no siempre se redirige a tareas más productivas. Pero señalan que el potencial físico existe y es medible antes de que aparezca en el PIB agregado.": "Task-level gains do not automatically translate into the same percentage gain for the economy: saved time is not always redirected toward more productive work. But they show that the underlying potential is real and measurable before it appears in aggregate GDP.",
+    ">Qué se midió en cada sector<": ">What each sector measured<",
+    ">Menos tiempo en tareas documentales.<": ">Less time on document work.<",
+    ">Tareas completadas con asistencia de código.<": ">Task completion with coding assistance.<",
+    ">Más casos resueltos por hora.<": ">More cases resolved per hour.<",
+    ">Imagen médica<": ">Medical imaging<",
+    ">Dispositivos con IA aprobados por la FDA. De 6 a más de 220 entre 2016 y 2023.<": ">FDA approvals for AI devices rose from 6 to more than 220 between 2016 and 2023.<",
+    ">Cada indicador usa un denominador distinto. La producción total depende de cómo se aprovecha el tiempo ahorrado.<": ">Each measure has its own denominator. Total output depends on how saved time is used.<",
+    ">Ver datos y contexto<": ">See data and context<"
   }
 }

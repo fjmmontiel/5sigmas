@@ -1,6 +1,6 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/02-agua-golf-datacenters.html",
-  "source_blob_sha": "e3d0a354472d6c660a2a2f3045a84f4f5a19ae9c",
+  "source_blob_sha": "95a9e324e73b4c667517ae21d3a7447de4306717",
   "replacements": {
     "Agua: la comparación depende del perímetro": "Water: the comparison depends on the boundary",
     "Por instalación, un hyperscale de 100 MW consume bastante más agua que un campo de golf mediano. En agregado, la irrigación anual de los campos de golf de EE.UU. supera la huella hídrica global que la IEA estima hoy para los data centers.": "Per facility, a 100 MW hyperscale data center consumes substantially more water than a medium-sized golf course. In aggregate, annual irrigation of US golf courses exceeds the global water footprint the IEA currently estimates for data centers.",
@@ -25,7 +25,20 @@
     "Aquí gana el golf en agregado: solo la irrigación anual de los campos de golf de EE.UU. equivale a unas 3,6 veces la estimación global 2024 de la IEA para data centers.": "At the aggregate level golf is larger: annual irrigation of US golf courses alone is about 3.6 times the IEA's 2024 global estimate for data centers.",
     "Cómo leerlo sin trampear": "How to read it without cheating",
     "No existe aquí una base robusta para afirmar un total mundial de agua de los campos de golf. Por eso la comparación fuerte disponible es EE.UU. golf agregado frente a data centers globales IEA. Además, el dato de golf mide agua de riego aplicada, mientras que el dato IEA para data centers incluye también usos indirectos asociados a electricidad, chips y cadena de suministro.": "There is no robust basis here for claiming a worldwide water total for golf courses. The strongest available comparison is therefore aggregate US golf versus global IEA data centers. In addition, the golf figure measures applied irrigation water, while the IEA data-center figure also includes indirect uses associated with electricity, chips and the supply chain.",
-    "Fuentes: GCSAA Phase IV Water Use Survey 2025 y artículo ASHS HortTechnology 2025 para unos 2,01 billones de litros anuales y una mediana de unos 85 millones de litros por instalación; IEA Energy and AI 2025 para ~2 millones de litros/día en un hyperscale de 100 MW y ~560.000 millones / 1,2 billones de litros anuales para el sector global.": "Sources: GCSAA Phase IV Water Use Survey 2025 and the 2025 ASHS HortTechnology article for about 2.01 trillion liters annually and a median of about 85 million liters per facility; IEA Energy and AI 2025 for ~2 million liters/day at a 100 MW hyperscale facility and ~560 billion / 1.2 trillion liters annually for the global sector."
+    "Fuentes: GCSAA Phase IV Water Use Survey 2025 y artículo ASHS HortTechnology 2025 para unos 2,01 billones de litros anuales y una mediana de unos 85 millones de litros por instalación; IEA Energy and AI 2025 para ~2 millones de litros/día en un hyperscale de 100 MW y ~560.000 millones / 1,2 billones de litros anuales para el sector global.": "Sources: GCSAA Phase IV Water Use Survey 2025 and the 2025 ASHS HortTechnology article for about 2.01 trillion liters annually and a median of about 85 million liters per facility; IEA Energy and AI 2025 for ~2 million liters/day at a 100 MW hyperscale facility and ~560 billion / 1.2 trillion liters annually for the global sector.",
+    ">El agua cambia de escala<": ">Water use at two scales<",
+    ">Un campo de golf<": ">One golf course<",
+    ">Mediana anual de riego en EE. UU.<": ">Median annual irrigation in the US.<",
+    ">Un centro de 100 MW<": ">One 100 MW facility<",
+    ">Consumo anual directo e indirecto estimado.<": ">Estimated annual direct and indirect consumption.<",
+    ">Centros de datos del mundo<": ">Global data centres<",
+    ">560 000 M L<": ">560,000 M L<",
+    ">Estimación de la IEA para 2024.<": ">IEA estimate for 2024.<",
+    ">Golf en EE. UU.<": ">US golf courses<",
+    ">2,01 billones L<": ">2.01 trillion L<",
+    ">Agua de riego aplicada en 2024.<": ">Irrigation water applied in 2024.<",
+    ">Cada pareja usa su propia escala. El agua aplicada al riego y el consumo total estimado miden cosas distintas.<": ">Each pair uses its own scale. Irrigation applied and estimated total consumption measure different things.<",
+    ">Ver datos y contexto<": ">See data and context<"
   },
   "forbidden_output_tokens": [
     "Agua: la comparación depende",

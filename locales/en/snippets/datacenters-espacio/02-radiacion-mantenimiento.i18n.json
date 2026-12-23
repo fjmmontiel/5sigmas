@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/02-radiacion-mantenimiento.html",
-  "source_blob_sha": "705f4157dc849076353d68bbd79fb6dffd1cad2e",
+  "source_blob_sha": "83c8c4ead8f3199ac2973362aa5466c1ec54e5b7",
   "replacements": {
     "data-demo=\"02-radiacion-mantenimiento\"": "data-demo=\"dc-02-radiation\"",
-    ">operacion orbital</div>": ">orbital operations</div>",
-    ">La operación orbital debe sobrevivir sin taller cercano</div>": ">Orbital operations must survive without a nearby repair shop</div>",
+    ">operación orbital</div>": ">orbital operations</div>",
+    ">Cómo aislar un fallo sin enviar un técnico</div>": ">Orbital operations must survive without a nearby repair shop</div>",
     ">Radiación, averías y fin de misión obligan a diseñar redundancia, aislamiento de fallos y retirada orbital desde el inicio.</div>": ">Radiation, failures and end of mission require redundancy, fault isolation and orbital removal to be designed in from the start.</div>",
-    "aria-label=\"La operación orbital debe sobrevivir sin taller cercano\"": "aria-label=\"Orbital operations must survive without a nearby repair shop\"",
+    "aria-label=\"Cómo aislar un fallo sin enviar un técnico\"": "aria-label=\"Orbital operations must survive without a nearby repair shop\"",
     ">nodo sano</text>": ">healthy node</text>",
     ">errores de bit</text>": ">bit errors</text>",
     ">módulo aislado</text>": ">isolated module</text>",
@@ -18,7 +18,14 @@
     ">retirada al fin de misión</text>": ">end-of-mission removal</text>",
     ">Diseñar para 5-7 años, no para reparación manual</span>": ">Design for 5–7 years, not manual repair</span>",
     ">El fallo blando se absorbe con redundancia y migración</span>": ">Soft failures are absorbed through redundancy and migration</span>",
-    ">El módulo agotado se aísla y se retira</span>": ">The exhausted module is isolated and removed</span>"
+    ">El módulo agotado se aísla y se retira</span>": ">The exhausted module is isolated and removed</span>",
+    "aria-label=\"Hardware: 5–7 años · Aislar fallo · Relevo · Migrar\"": "aria-label=\"Hardware: 5–7 years · Isolate fault · Spare node · Migrate\"",
+    "<text x=\"158\" y=\"23\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Hardware: 5–7 años</text>": "<text x=\"158\" y=\"23\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Hardware: 5–7 years</text>",
+    "<text x=\"60\" y=\"144\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Aislar fallo</text>": "<text x=\"60\" y=\"144\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Isolate fault</text>",
+    "<text x=\"251\" y=\"144\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Relevo</text>": "<text x=\"251\" y=\"144\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Spare node</text>",
+    "<text x=\"155\" y=\"76\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Migrar</text>": "<text x=\"155\" y=\"76\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Migrate</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "operacion orbital",

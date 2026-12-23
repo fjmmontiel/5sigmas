@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/01-demanda-cuellos.html",
-  "source_blob_sha": "b2c3d2ea2f7fba8d0cd4928ec9aeb15f872eac25",
+  "source_blob_sha": "5a8a44327f92da1c8dad7094a9d35555b1ec5453",
   "replacements": {
     "data-demo=\"01-demanda-cuellos\"": "data-demo=\"dc-01-bottlenecks\"",
-    ">mapa de cuellos</div>": ">bottleneck map</div>",
-    ">Los cuellos físicos bloquean con severidad y plazos distintos</div>": ">Physical bottlenecks constrain capacity with different severity and lead times</div>",
+    ">cuellos de botella</div>": ">bottleneck map</div>",
+    ">La conexión a la red puede tardar años</div>": ">Physical bottlenecks constrain capacity with different severity and lead times</div>",
     ">La demanda de IA presiona agua, red, permisos, suelo, calor y latencia; el riesgo sube cuando severidad alta coincide con desbloqueos lentos.</div>": ">AI demand pressures water, the grid, permits, land, heat and latency; risk rises when severe constraints also take a long time to unlock.</div>",
-    "aria-label=\"Los cuellos físicos bloquean con severidad y plazos distintos\"": "aria-label=\"Physical bottlenecks constrain capacity with different severity and lead times\"",
+    "aria-label=\"La conexión a la red puede tardar años\"": "aria-label=\"Physical bottlenecks constrain capacity with different severity and lead times\"",
     ">tiempo para desbloquear capacidad</text>": ">time to unlock capacity</text>",
     ">semanas / meses</text>": ">weeks / months</text>",
     ">años</text>": ">years</text>",
@@ -25,7 +25,14 @@
     ">solo tolerable en nichos</text>": ">tolerable only in niches</text>",
     ">Red eléctrica y agua son los bloqueos de mayor severidad</span>": ">Power grid and water are the most severe bottlenecks</span>",
     ">Permisos, suelo y fibra convierten capacidad teórica en espera real</span>": ">Permits, land and fibre turn theoretical capacity into real waiting time</span>",
-    ">La órbita solo ayuda si el workload tolera latencia y enlace</span>": ">Orbit only helps if the workload tolerates latency and the link</span>"
+    ">La órbita solo ayuda si el workload tolera latencia y enlace</span>": ">Orbit only helps if the workload tolerates latency and the link</span>",
+    "aria-label=\"1 · Red eléctrica · 4–10 años en mercados clave · 2 · Agua local · Depende de la cuenca · 3 · Ubicación · Permisos, suelo y fibra\"": "aria-label=\"1 · Power grid · 4–10 years in key markets · 2 · Local water · Depends on the watershed · 3 · Location · Permits, land and fibre\"",
+    "<text x=\"54\" y=\"52\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">4–10 años en mercados clave</text>": "<text x=\"54\" y=\"52\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">4–10 years in key markets</text>",
+    "<text x=\"54\" y=\"116\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Depende de la cuenca</text>": "<text x=\"54\" y=\"116\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Depends on the watershed</text>",
+    "<text x=\"54\" y=\"158\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"17\" font-weight=\"800\">Ubicación</text>": "<text x=\"54\" y=\"158\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"17\" font-weight=\"800\">Location</text>",
+    "<text x=\"54\" y=\"180\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Permisos, suelo y fibra</text>": "<text x=\"54\" y=\"180\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Permits, land and fibre</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "mapa de cuellos",

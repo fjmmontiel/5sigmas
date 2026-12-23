@@ -50,7 +50,7 @@ hide:
           <track kind="captions" src="/series/fundamentos-ia-iag/01-que-es-ia-visual-text.vtt" srclang="es" label="Español">
         </video>
         <button class="s5-video-embed__poster" type="button" data-s5-inline-video-start aria-label="Reproducir ¿Qué es la IA? · 2:12">
-          <img src="/series/fundamentos-ia-iag/01-que-es-ia.jpg" alt="" width="1920" height="1080">
+          <img src="/assets/video-covers/series/fundamentos-ia-iag/01-que-es-ia.svg" alt="" width="1920" height="1080">
           <span class="s5-start-card__play">Reproducir · 2:12</span>
         </button>
       </div>
@@ -122,17 +122,17 @@ hide:
   </div>
   <div class="s5-media-stack">
     <a class="s5-media-card" href="/videos/series/multimodalidad-iag/03-arquitecturas/">
-      <img class="s5-media-card__image" src="/series/multimodalidad-iag/03-arquitecturas.jpg" alt="Visual sobre arquitecturas multimodales" />
+      <img class="s5-media-card__image" src="/assets/video-covers/series/multimodalidad-iag/03-arquitecturas.svg" alt="Visual sobre arquitecturas multimodales" />
       <div class="s5-media-card__meta">Vídeo · Multimodalidad</div>
       <div class="s5-media-card__title">Cómo se construyen los modelos multimodales</div>
     </a>
     <a class="s5-media-card" href="/videos/series/from-cave-to-agi/04-escalar/">
-      <img class="s5-media-card__image" src="/series/from-cave-to-agi/04-escalar.jpg" alt="Visual sobre escalado de modelos de IA" />
+      <img class="s5-media-card__image" src="/assets/video-covers/series/from-cave-to-agi/04-escalar.svg" alt="Visual sobre escalado de modelos de IA" />
       <div class="s5-media-card__meta">Vídeo · Historia de la IA</div>
       <div class="s5-media-card__title">Por qué escalar cambió la inteligencia artificial</div>
     </a>
     <a class="s5-media-card" href="/videos/series/datacenters-espacio/02-energia-calor-conectividad/">
-      <img class="s5-media-card__image" src="/series/datacenters-espacio/02-energia-calor-conectividad.jpg" alt="Visual sobre energía, calor y conectividad en datacenters espaciales" />
+      <img class="s5-media-card__image" src="/assets/video-covers/series/datacenters-espacio/02-energia-calor-conectividad.svg" alt="Visual sobre energía, calor y conectividad en datacenters espaciales" />
       <div class="s5-media-card__meta">Vídeo · Infraestructura</div>
       <div class="s5-media-card__title">Energía, calor y conectividad fuera de la Tierra</div>
     </a>
