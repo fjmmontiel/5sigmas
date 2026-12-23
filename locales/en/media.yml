@@ -3178,6 +3178,63 @@ analisis-de-empresas/europa/arm.md:
     start: 37
     end: 55
 
+analisis-de-empresas/europa/chubb.md:
+  video: chubb-video.mp4
+  video_poster: chubb-video.jpg
+  video_title: Chubb and AI · The cost of getting cover wrong
+  video_summary: How ChubbLLM recommends coverage, what the combined ratio tells us and how a missed exclusion can absorb the savings from automated underwriting.
+  video_duration: PT54S
+  video_captions: chubb-video-visual-text.vtt
+  video_transcript: chubb-video-transcript.html
+  video_chapters:
+  - name: Premiums and earnings
+    start: 0
+    end: 18
+  - name: What ChubbLLM recommends
+    start: 18
+    end: 36
+  - name: Cover in the final policy
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/accenture.md:
+  video: accenture-video.mp4
+  video_poster: accenture-video.jpg
+  video_title: Accenture and AI · How much time does a faster bid save?
+  video_summary: What Accenture’s reported 50% productivity gain on first drafts means and how to check whether the time saving survives technical and legal review.
+  video_duration: PT55S
+  video_captions: accenture-video-visual-text.vtt
+  video_transcript: accenture-video-transcript.html
+  video_chapters:
+  - name: Sales at scale
+    start: 0
+    end: 18
+  - name: The first response to a tender
+    start: 18
+    end: 37
+  - name: The cost of delivering the bid
+    start: 37
+    end: 55
+
+analisis-de-empresas/europa/spotify.md:
+  video: spotify-video.mp4
+  video_poster: spotify-video.jpg
+  video_title: Spotify and AI · How much listening time does DJ add?
+  video_summary: What DJ’s 25% share of listening measures, how to separate the voice from the song choices and what usage can tell us about Premium renewals.
+  video_duration: PT54S
+  video_captions: spotify-video-visual-text.vtt
+  video_transcript: spotify-video-transcript.html
+  video_chapters:
+  - name: Spotify’s business
+    start: 0
+    end: 18
+  - name: Music, commentary and voice
+    start: 18
+    end: 36
+  - name: The full week
+    start: 36
+    end: 54
+
 analisis-de-empresas/europa/unilever.md:
   video: unilever-video.mp4
   video_poster: unilever-video.jpg

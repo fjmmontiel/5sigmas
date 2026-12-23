@@ -1,0 +1,104 @@
+---
+title: Chubb · La exclusión que el suscriptor dejó pasar
+seo_title: Chubb y la IA · El coste de un error de cobertura
+description: Cómo recomienda coberturas ChubbLLM, por qué importa el ratio combinado y cuánto ahorro puede perder un suscriptor al pasar por alto una exclusión.
+lang: es
+date: '2026-12-23'
+date_modified: '2026-12-23'
+hide:
+- navigation
+video_date: '2026-12-23'
+video_takeaways:
+- Las primas brutas emitidas sumaron 65.946 millones de dólares en 2025.
+- ChubbLLM propone coberturas y el suscriptor toma la decisión.
+- Una propuesta aceptada sin cambios también puede contener errores.
+video: chubb-video.mp4
+video_poster: chubb-video.jpg
+video_title: Chubb y la IA · El coste de un error de cobertura
+video_summary: Cómo recomienda coberturas ChubbLLM, por qué importa el ratio combinado y cuánto ahorro puede perder un suscriptor al pasar por alto una exclusión.
+video_duration: PT54S
+video_captions: chubb-video-visual-text.vtt
+video_transcript: chubb-video-transcript.html
+video_chapters:
+- name: Primas y beneficio
+  start: 0
+  end: 18
+- name: Qué recomienda ChubbLLM
+  start: 18
+  end: 36
+- name: La cobertura que llega a la póliza
+  start: 36
+  end: 54
+---
+
+# Chubb · La exclusión que el suscriptor dejó pasar
+
+**Corte de investigación · 22 de diciembre de 2026**
+
+Dos almacenes guardan la misma mercancía. Uno tiene cámaras frigoríficas y el otro depende de un proveedor externo para mantener el producto en frío. El corredor pide cubrir el deterioro del inventario durante un corte de luz. Al preparar la renovación, el sistema recupera una cláusula que exige daños físicos en la maquinaria del asegurado. Si la avería ocurre en la subestación que abastece al barrio, ¿qué ha comprado el segundo cliente?
+
+Es un supuesto para examinar una decisión que Chubb quiere acelerar. En diciembre de 2026, la aseguradora presentó ChubbLLM como una forma de reproducir el trabajo de sus expertos. Entre la recepción de una solicitud y la oferta al cliente, la IA puede recomendar qué riesgos aceptar, a qué precio y con qué coberturas. Según Chubb, la decisión corresponde al profesional. [Chubb, presentación a inversores de diciembre, diapositiva 16](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=17).
+
+**Mi tesis.** El expediente que más me interesa es el que el suscriptor devuelve sin cambios. Puede ser una señal de que la herramienta ha resuelto bien un caso sencillo. También puede contener una exclusión heredada que nadie se ha detenido a leer. Los dos expedientes producen la misma estadística de aceptación. La diferencia se hace visible cuando se estropea la mercancía.
+
+## Por qué una aseguradora de 65.946 millones se fija en una frase
+
+Chubb tiene su sede en Zúrich. Vende seguros a empresas y particulares y acepta parte de los riesgos que otras aseguradoras deciden compartir. También cede parte de su propia exposición a terceros. Estas dos direcciones del reaseguro explican por qué la cifra que describe el tamaño de su actividad es mucho mayor que la que sirve para evaluar el resultado de sus pólizas. [Chubb, actividad y organización del grupo](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=50).
+
+En 2025, el grupo emitió 60.799 millones de dólares en primas directas y asumió otros 5.147 millones en reaseguro. Así llegó a 65.946 millones de primas brutas emitidas. De esa cantidad cedió 11.104 millones. Por cada cien dólares de prima bruta emitida quedaron unos 83,16 de prima neta emitida. Esa proporción describe el reparto de la prima. Para saber quién paga el siguiente dólar de un incendio habría que leer los límites y prioridades del contrato de reaseguro. [Informe anual de 2025, nota de reaseguro, página F-36](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=183).
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/primas.html", anim_shell="on") }}
+
+Queda otra diferencia de 1.828 millones entre los 54.842 millones de primas netas emitidas y los 53.014 millones de primas netas devengadas en el año. Pensemos en una póliza de doce meses que entra en vigor el 1 de octubre. Si la protección se presta uniformemente, a 31 de diciembre han transcurrido tres meses. Una parte de la prima financiará la cobertura del año siguiente. También hay pólizas del año anterior que siguen prestando cobertura en el actual. El saldo entre emitido y devengado recoge ambas direcciones. Tratarlo como una segunda comisión de reaseguro duplicaría un coste que ya hemos descontado.
+
+Chubb obtuvo un beneficio neto atribuible de 10.310 millones de dólares. Dentro de sus cuentas hay dos cifras de magnitud muy parecida que ayudan a situar la oportunidad de la IA. La suscripción de seguros de daños y responsabilidad, que Chubb agrupa bajo las siglas P&C, aportó un resultado técnico de 6.528 millones. Los ingresos netos de inversiones alcanzaron 6.465 millones. Chubb concilia el resultado técnico con sus cuentas eliminando, entre otras cosas, el efecto de las inversiones. Además, el grupo tiene un negocio de vida y paga intereses e impuestos. Sumar las dos partidas para estimar el beneficio generaría una cifra engañosa. [Resumen financiero](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=3) y [conciliación del resultado técnico](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=45).
+
+Una herramienta que recomienda condiciones para el almacén actúa directamente sobre la primera de esas cifras. Puede ahorrar trabajo al personal, cambiar la prima solicitada o alterar cuánto se compromete a pagar la aseguradora. Las tres vías tienen calendarios distintos. El tiempo ahorrado se observa esta tarde. La prima queda fijada al contratar. El coste último de las coberturas puede tardar años en conocerse.
+
+## Qué ocurrió con cada cien dólares de cobertura
+
+En 2025, por cada cien dólares de primas netas devengadas en P&C, Chubb imputó 59,10 a siniestros y su gestión, 18,60 a la adquisición de pólizas y 8 a administración. El total de 85,70 es el **ratio combinado**. Quedaron 14,30 dólares de margen técnico por cada cien, antes de incluir la rentabilidad de las inversiones. El denominador excluye el segmento de vida. Aplicar los 14,30 a los 53.014 millones de todo el grupo mezclaría dos perímetros. [Chubb, definición y componentes del ratio combinado](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=99).
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/ratio.html", anim_shell="on") }}
+
+El gran movimiento entre 2024 y 2025 ocurrió en siniestros. Su peso cayó 1,3 puntos. La administración mejoró una décima, mientras que la adquisición de pólizas consumió medio punto adicional. Chubb atribuye parte de ese encarecimiento a la composición del negocio. Una aseguradora puede emitir más pólizas a través de canales caros al mismo tiempo que mejora la eficiencia de cada equipo. El cambio agregado deja ambas posibilidades abiertas.
+
+Hay una segunda forma de leer el año. Chubb registró 2.921 millones de dólares de pérdidas netas por catástrofes. Entre ellas destaca el impacto de los incendios de California, que la compañía cifra en 1.470 millones. A la vez, revisó favorablemente en 1.133 millones el coste de siniestros de años anteriores. En el negocio activo, las revisiones favorables sumaron 1.439 millones. Una revisión adversa de 306 millones en la cartera que ya estaba en liquidación recortó esa mejora. [Chubb, catástrofes y revisión de reservas, páginas 50 y 51](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=98).
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/reservas.html", anim_shell="on") }}
+
+Para aislar los siniestros del ejercicio sin catástrofes, Chubb resta 6,3 puntos al ratio publicado y vuelve a sumar los 2,5 puntos de mejora procedentes de años anteriores. Así se llega al 81,9 %. La misma operación arroja un 83,1 % en 2024. Las dos medidas responden a preguntas distintas. Quien evalúa la cartera completa se hace cargo de los incendios. Quien investiga si el equipo está valorando mejor las renovaciones ordinarias querrá empezar por separar esos episodios y las revisiones antiguas.
+
+La fecha impone otro límite. Chubb sitúa la introducción de ChubbLLM en 2026 y el despliegue más amplio en 2027. La mejora de 2025 sirve de referencia previa. En el tercer trimestre de 2026, el ratio combinado fue del 84,1 % y el del año de ocurrencia sin catástrofes, del 82,6 %. Son tres meses de una cartera que contiene contratos suscritos en fechas distintas. Para medir el efecto del asistente falta identificar en qué expedientes intervino y cuáles habrían recibido una decisión distinta sin su ayuda. [Calendario de Chubb](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=16) y [resultados del 20 de octubre de 2026](https://news.chubb.com/2026-10-20-Chubb-Reports-Third-Quarter-Per-Share-Net-Income-and-Record-Core-Operating-Income-of-7-30-and-7-66%2C-Respectively%2C-Up-4-4-and-0-8-Consolidated-Net-Premiums-Written-of-15-1-Billion%2C-Up-1-9-%2C-with-P-C-and-Life-Insurance-Up-1-9-and-1-4-P-C-Combined).
+
+## Un documento leído y una cobertura decidida
+
+La presentación a inversores contiene una cifra que se presta a una lectura excesiva. En siniestros de Norteamérica, Chubb indica que el 90 % de los documentos se incorpora, enriquece y procesa sin intervención manual. Un expediente puede contener veinte documentos. Basta con que dos requieran revisión para que el 90 % del trabajo documental, medido por piezas, conviva con la intervención de una persona en ese mismo expediente. También puede haber una decisión compleja después de leer correctamente las veinte piezas. [Chubb, automatización por actividad, diapositiva 15](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=16).
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/documentos.html", anim_shell="on") }}
+
+En suscripción, la compañía describe tres fuentes de información. A los datos de primas, pérdidas y exposiciones añade la actividad diaria de los equipos, como correos y decisiones registradas. El tercer componente es el conocimiento interno sobre qué riesgos quiere asumir y con qué reglas. El modelo puede convertir todo ello en una recomendación durante la preparación de una oferta. El profesional decide y la empresa incorpora esa decisión a su proceso de aprendizaje. [Esquema de ChubbLLM, diapositiva 16](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=17).
+
+Volvamos al inventario refrigerado. El correo más reciente del corredor pide expresamente cubrir fallos del suministro externo. El documento del año pasado describe una cámara que ya se ha vendido. Una herramienta puede transcribir correctamente ambos textos y, sin embargo, dar más peso a la cláusula antigua. Para detectar el error, el suscriptor necesita ver cuál es la instalación actual, qué hecho activa el pago y de dónde sale cada condición. Una cifra de confianza sobre la recomendación completa le ayuda poco a resolver esa discrepancia.
+
+**La prueba que propondría.** Presentaría el mismo expediente dos veces en un entorno de evaluación. En la primera versión, la avería ocurre dentro del establecimiento. En la segunda, sucede fuera. Mantendría constantes el valor del inventario, el tiempo de interrupción y la franquicia. Si la herramienta ofrece idéntica protección, le pediría al evaluador que localice el texto que justifica esa equivalencia. Podría ser correcto si la oferta incluye una extensión explícita para servicios externos. La respuesta se puede comprobar leyendo la cláusula.
+
+## Cómo descubrir los errores que reciben un visto bueno
+
+Chubb plantea que cada decisión real ayude a mejorar el modelo. Hay una asimetría importante. El sistema conoce enseguida lo que decidió el profesional. En el momento en que recibe esa señal todavía ignora qué pólizas acabarán en manos de un cliente, cuáles sufrirán un siniestro y cómo se resolverá. Aprender a imitar con más fidelidad una decisión antigua puede incluso perpetuar una condición que el equipo ha dejado de ofrecer.
+
+Conservaría cuatro versiones con fecha. La petición del corredor, la recomendación que vio el suscriptor, la oferta enviada y el contrato que finalmente se emitió. Esa cadena permite separar una rectificación del profesional de una renegociación posterior. Si el asegurado elige una franquicia mayor a cambio de una prima más baja, la diferencia respecto a la propuesta inicial puede reflejar una preferencia del comprador.
+
+Formaría dos grupos de solicitudes comparables por producto, complejidad y tipo de renovación. Asignaría al azar el acceso a la recomendación antes de que el equipo abra el expediente. Dos revisores que desconozcan esa asignación evaluarían una muestra de las ofertas a partir de la petición original. Les pediría que indicaran qué siniestro cambia de tratamiento, qué texto lo explica y cuánto costaría asumir esa diferencia. Un cambio de estilo quedaría fuera del recuento de errores de cobertura.
+
+Además de las propuestas corregidas, incluiría una muestra aleatoria de las aceptadas sin tocar y las que el cliente rechazó. Revisar únicamente pólizas emitidas puede premiar un sistema que expulsa las operaciones difíciles ofreciendo precios demasiado altos. Para las solicitudes perdidas queda la evaluación documental. Para los contratos en vigor se podrán seguir las reclamaciones, las disputas de cobertura y la evolución de las reservas a igualdad de antigüedad.
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/coste.html", anim_shell="on") }}
+
+## Cuánto vale evitar una sola omisión
+
+**Escenario ilustrativo.** En mil ofertas, ahorrar doce minutos por expediente libera doscientas horas. A 60 dólares por hora serían 12.000 dólares de capacidad de trabajo. Si el modelo y la segunda revisión cuestan en conjunto cuatro dólares por solicitud, quedan 8.000 dólares antes de considerar cambios en el riesgo. El cálculo presupone que todo el tiempo liberado se aprovecha. Si únicamente se puede reutilizar la mitad, el margen baja a 2.000 dólares.
+
+Supongamos que una ampliación de cobertura sin prima adicional introduce una probabilidad del 2 % de pagar 100.000 dólares más en un año. Cada omisión de ese tipo cuesta 2.000 dólares en expectativa. Cuatro omisiones adicionales agotarían los 8.000 dólares del primer escenario. Una sola bastaría en el segundo. La dirección contraria también importa. Una exclusión indebida podría reducir los pagos de la aseguradora mientras deja al cliente sin la protección solicitada. Contaría esos fallos por separado aunque mejorase el margen.
+
+Chubb incluye entre sus objetivos de eficiencia mejorar el ratio combinado en 1,5 puntos, con medidas que abarcan varios procesos y el gasto en terceros. [Objetivos operativos de Chubb](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=16). Para atribuir una parte a ChubbLLM buscaría una disminución del coste por oferta con cobertura correcta, seguida de una experiencia de siniestros al menos comparable cuando las pólizas hayan tenido tiempo de madurar. Antes de llegar ahí, pediría ver el expediente del segundo almacén. ¿Alguien documentó que el cliente necesitaba protección frente a una avería fuera de sus instalaciones y comprobó que la póliza firmada se la concedía?

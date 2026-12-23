@@ -4,7 +4,7 @@ description: "Análisis profundos de estrategias empresariales de IA, con gráfi
 lang: es
 seo_title: Cómo usan la IA las empresas del IBEX 35, Europa y Estados Unidos
 date: 2026-11-08
-date_modified: 2026-12-22
+date_modified: 2026-12-23
 template: company-catalogue.html
 hide:
   - navigation
@@ -207,6 +207,7 @@ hide:
 
 - [**HSBC** <small>Alertas e investigación bancaria</small>](europa/hsbc.md)
 
+- [**Chubb** <small>Suscripción · Cómo detectar exclusiones indebidas</small>](europa/chubb.md)
 - [**Allianz** <small>Siniestros · Leer, comprobar y derivar</small>](europa/allianz.md)
 - [**UBS** <small>Qué cuesta dar servicio y controlar el riesgo</small>](europa/ubs.md)
 - [**UniCredit** <small>DealSync · Encontrar contrapartes para empresas medianas</small>](europa/unicredit.md)
@@ -220,6 +221,7 @@ hide:
 
 <h4 id="sector-europa-enterprise">Software empresarial</h4>
 
+- [**Accenture** <small>Ofertas · Del primer borrador a la firma</small>](europa/accenture.md)
 - [**SAP** <small>Conciliación y modernización del ERP</small>](europa/sap.md)
 
 </section>
@@ -268,6 +270,7 @@ hide:
 <h4 id="sector-europa-technology">Tecnología y telecomunicaciones</h4>
 
 - [**Arm** <small>Agentes de IA · Potencia y densidad de servidores</small>](europa/arm.md)
+- [**Spotify** <small>DJ · Escucha adicional y renovación de Premium</small>](europa/spotify.md)
 - [**Deutsche Telekom** <small>Una operadora con ingresos de servicio e inversión continua</small>](europa/deutsche-telekom.md)
 
 </section>
