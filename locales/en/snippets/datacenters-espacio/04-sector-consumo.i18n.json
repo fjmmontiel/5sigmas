@@ -1,6 +1,6 @@
 {
   "source": "snippets/datacenters-espacio/04-sector-consumo.html",
-  "source_blob_sha": "0e9f1b3d915d93ff1f0714d9e3b4e03255dea043",
+  "source_blob_sha": "3b7ba1de4ac41f36ce4bc9de83895115f5f6603e",
   "replacements": {
     "data-demo=\"04-sector-consumo\"": "data-demo=\"dc-04-sector-power\"",
     ">crecimiento agregado</div>": ">aggregate growth</div>",
@@ -14,7 +14,12 @@
     ">no el PUE medio</text>": ">not average PUE</text>",
     ">Global: 415 TWh en 2024 hacia 945 TWh en 2030</span>": ">Global: 415 TWh in 2024 toward 945 TWh in 2030</span>",
     ">EE.UU.: de 4,4% a hasta 12% de demanda eléctrica</span>": ">US: from 4.4% to as much as 12% of electricity demand</span>",
-    ">La eficiencia por instalación no cancela el crecimiento agregado</span>": ">Per-facility efficiency does not cancel aggregate growth</span>"
+    ">La eficiencia por instalación no cancela el crecimiento agregado</span>": ">Per-facility efficiency does not cancel aggregate growth</span>",
+    "aria-label=\"Consumo mundial · 2024 · 415 TWh · 2030 · previsión · 945 TWh\"": "aria-label=\"Global electricity use · 2024 · 415 TWh · 2030 · projection · 945 TWh\"",
+    "<text x=\"8\" y=\"21\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Consumo mundial</text>": "<text x=\"8\" y=\"21\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Global electricity use</text>",
+    "<text x=\"8\" y=\"108\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">2030 · previsión</text>": "<text x=\"8\" y=\"108\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">2030 · projection</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "crecimiento agregado",

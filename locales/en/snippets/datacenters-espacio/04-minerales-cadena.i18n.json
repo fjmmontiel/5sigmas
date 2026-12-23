@@ -1,6 +1,6 @@
 {
   "source": "snippets/datacenters-espacio/04-minerales-cadena.html",
-  "source_blob_sha": "e26d48a733e9ca4cee0c6528910d6b78d1c53c6b",
+  "source_blob_sha": "7d41218d1ac157c227f47dac9447c665c5b31d97",
   "replacements": {
     "data-demo=\"04-minerales-cadena\"": "data-demo=\"dc-04-minerals\"",
     ">cadena mineral</div>": ">mineral supply chain</div>",
@@ -23,7 +23,14 @@
     ">interconexión y calor</text>": ">interconnects and heat</text>",
     ">Cobalto: extracción y refino concentrados</span>": ">Cobalt: concentrated mining and refining</span>",
     ">Tierras raras y tántalo: dependencias difíciles de sustituir</span>": ">Rare earths and tantalum: dependencies that are hard to substitute</span>",
-    ">El espacio hereda la misma cadena mineral</span>": ">Space inherits the same mineral supply chain</span>"
+    ">El espacio hereda la misma cadena mineral</span>": ">Space inherits the same mineral supply chain</span>",
+    "aria-label=\"Cobalto · 74 % RDC · Tierras raras · 91 % China · Cobre · 40 % Chile + Perú · Tántalo · EE. UU. importa 100 %\"": "aria-label=\"Cobalt · 74% DRC · Rare earths · 91% China · Copper · 40% Chile + Peru · Tantalum · US imports 100%\"",
+    "<text x=\"77\" y=\"46\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">74 % RDC</text>": "<text x=\"77\" y=\"46\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">74% DRC</text>",
+    "<text x=\"239\" y=\"46\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">91 % China</text>": "<text x=\"239\" y=\"46\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">91% China</text>",
+    "<text x=\"77\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">40 % Chile + Perú</text>": "<text x=\"77\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">40% Chile + Peru</text>",
+    "<text x=\"239\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">EE. UU. importa 100 %</text>": "<text x=\"239\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"14\" font-weight=\"560\">US imports 100%</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "cadena mineral",

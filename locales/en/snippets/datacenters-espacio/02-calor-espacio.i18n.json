@@ -1,9 +1,9 @@
 {
   "source": "snippets/datacenters-espacio/02-calor-espacio.html",
-  "source_blob_sha": "11aa6ca85fb4cd533e15f52fe0e5f5148875d58e",
+  "source_blob_sha": "85831c5d60002c94598c0feb95b04ebc5bab9ebc",
   "replacements": {
     "data-demo=\"02-calor-espacio\"": "data-demo=\"dc-02-heat\"",
-    ">seccion termica</div>": ">thermal section</div>",
+    ">sección térmica</div>": ">thermal section</div>",
     ">El vacío no enfría gratis: corta la convección</div>": ">Vacuum does not provide free cooling: it removes convection</div>",
     ">En tierra un fluido transporta calor. En órbita el camino continuo es radiar fotones.</div>": ">On Earth, a fluid transports heat. In orbit, the continuous path is to radiate photons.</div>",
     "aria-label=\"El vacío no enfría gratis: corta la convección\"": "aria-label=\"Vacuum does not provide free cooling: it removes convection\"",
@@ -17,7 +17,14 @@
     ">el límite no es frío, es área y masa radiadora</text>": ">the limit is not cold, but radiator area and mass</text>",
     ">En tierra el fluido transporta calor fuera del rack</span>": ">On Earth, fluid carries heat away from the rack</span>",
     ">En órbita el vacío aísla: no hay convección útil</span>": ">In orbit, vacuum insulates: there is no useful convection</span>",
-    ">La escala la dictan radiadores, temperatura, área y masa</span>": ">Scale is set by radiators, temperature, area and mass</span>"
+    ">La escala la dictan radiadores, temperatura, área y masa</span>": ">Scale is set by radiators, temperature, area and mass</span>",
+    "aria-label=\"Tierra · Aire o líquido · Órbita · Radiación\"": "aria-label=\"Earth · Air or liquid · Orbit · Radiation\"",
+    "<text x=\"80\" y=\"24\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Tierra</text>": "<text x=\"80\" y=\"24\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Earth</text>",
+    "<text x=\"80\" y=\"174\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Aire o líquido</text>": "<text x=\"80\" y=\"174\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Air or liquid</text>",
+    "<text x=\"236\" y=\"24\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Órbita</text>": "<text x=\"236\" y=\"24\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Orbit</text>",
+    "<text x=\"236\" y=\"174\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Radiación</text>": "<text x=\"236\" y=\"174\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Radiation</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "seccion termica",

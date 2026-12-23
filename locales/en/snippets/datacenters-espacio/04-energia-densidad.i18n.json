@@ -1,9 +1,9 @@
 {
   "source": "snippets/datacenters-espacio/04-energia-densidad.html",
-  "source_blob_sha": "37c4876b3f37cb32f9c9dc27f380cf11bf229ad0",
+  "source_blob_sha": "f62506f18ae3ea76ac6bdbbd07e98dd20982e6a1",
   "replacements": {
     "data-demo=\"04-energia-densidad\"": "data-demo=\"dc-04-rack-density\"",
-    ">edificio termico</div>": ">thermal building</div>",
+    ">edificio térmico</div>": ">thermal building</div>",
     ">La densidad por rack convierte el edificio en sistema térmico</div>": ">Rack density turns the building into a thermal system</div>",
     ">Subir potencia por rack obliga a rediseñar cableado, líquido, sala, subestación y permisos: el problema deja de ser solo servidor.</div>": ">Higher power per rack forces redesign of cabling, liquid loops, rooms, substations and permits: the problem stops being only the server.</div>",
     "aria-label=\"La densidad por rack convierte el edificio en sistema térmico\"": "aria-label=\"Rack density turns the building into a thermal system\"",
@@ -15,7 +15,13 @@
     ">exige sala y red nuevas</text>": ">requires a new room and power network</text>",
     ">Rack clásico: 5-15 kW</span>": ">Traditional rack: 5–15 kW</span>",
     ">Primeros racks IA: 50-100 kW</span>": ">Early AI racks: 50–100 kW</span>",
-    ">GB200 NVL72: ~120 kW y refrigeración líquida práctica</span>": ">GB200 NVL72: ~120 kW and liquid cooling as a practical requirement</span>"
+    ">GB200 NVL72: ~120 kW y refrigeración líquida práctica</span>": ">GB200 NVL72: ~120 kW and liquid cooling as a practical requirement</span>",
+    "aria-label=\"Potencia por rack · máximo · Clásico · 5–15 kW · Primeros racks IA · 50–100 kW · GB200 NVL72 · 120 kW\"": "aria-label=\"Power per rack · upper bound · Traditional · 5–15 kW · Early AI racks · 50–100 kW · GB200 NVL72 · 120 kW\"",
+    "<text x=\"8\" y=\"21\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Potencia por rack · máximo</text>": "<text x=\"8\" y=\"21\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Power per rack · upper bound</text>",
+    "<text x=\"8\" y=\"55\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Clásico</text>": "<text x=\"8\" y=\"55\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Traditional</text>",
+    "<text x=\"8\" y=\"108\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Primeros racks IA</text>": "<text x=\"8\" y=\"108\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"16\" font-weight=\"600\">Early AI racks</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "edificio termico",

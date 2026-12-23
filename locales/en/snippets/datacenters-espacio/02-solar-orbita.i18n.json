@@ -1,9 +1,9 @@
 {
   "source": "snippets/datacenters-espacio/02-solar-orbita.html",
-  "source_blob_sha": "d02c80cf63d522f2c53218ca6c7a8ec0980bb78f",
+  "source_blob_sha": "abc5a55ebf1dc40fe613d2203c6f399891d85b79",
   "replacements": {
     "data-demo=\"02-solar-orbita\"": "data-demo=\"dc-02-solar\"",
-    ">orbita solar</div>": ">orbital solar</div>",
+    ">órbita solar</div>": ">orbital solar</div>",
     ">La ventaja solar orbital es continuidad, no magia térmica</div>": ">Orbital solar's advantage is continuity, not thermal magic</div>",
     ">Una órbita bien elegida reduce noches y nubes, pero toda la energía consumida vuelve como calor que hay que radiar.</div>": ">A well-chosen orbit reduces nights and clouds, but all consumed energy returns as heat that must be radiated.</div>",
     "aria-label=\"La ventaja solar orbital es continuidad, no magia térmica\"": "aria-label=\"Orbital solar's advantage is continuity, not thermal magic\"",
@@ -18,7 +18,12 @@
     ">Órbita: casi continuo, no gratis térmicamente</text>": ">Orbit: nearly continuous, not thermally free</text>",
     ">Órbita amanecer-ocaso: 95-99% de disponibilidad solar</span>": ">Dawn–dusk orbit: 95–99% solar availability</span>",
     ">Más irradiancia facilita potencia, no refrigeración</span>": ">More irradiance helps power, not cooling</span>",
-    ">Paneles y radiadores forman el mismo presupuesto térmico</span>": ">Panels and radiators share the same thermal budget</span>"
+    ">Paneles y radiadores forman el mismo presupuesto térmico</span>": ">Panels and radiators share the same thermal budget</span>",
+    "aria-label=\"95–99 % de sol · Órbita amanecer-ocaso\"": "aria-label=\"95–99% sunlight · Dawn–dusk orbit\"",
+    "<text x=\"158\" y=\"148\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"20\" font-weight=\"800\">95–99 % de sol</text>": "<text x=\"158\" y=\"148\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"20\" font-weight=\"800\">95–99% sunlight</text>",
+    "<text x=\"158\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Órbita amanecer-ocaso</text>": "<text x=\"158\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Dawn–dusk orbit</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "orbita solar",

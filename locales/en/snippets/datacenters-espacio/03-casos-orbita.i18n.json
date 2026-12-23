@@ -1,6 +1,6 @@
 {
   "source": "snippets/datacenters-espacio/03-casos-orbita.html",
-  "source_blob_sha": "f80da65d759d97295d4402dae0d222bd7bae21f6",
+  "source_blob_sha": "9cbfb58278307c2a23998af5656b72925c948527",
   "replacements": {
     "data-demo=\"03-casos-orbita\"": "data-demo=\"dc-03-maturity\"",
     ">madurez de casos</div>": ">case maturity</div>",
@@ -22,7 +22,16 @@
     ">la frontera no es la idea: es operar a escala</text>": ">the boundary is not the idea: it is operating at scale</text>",
     ">Hoy: filtrar datos nacidos en órbita</span>": ">Today: filter data born in orbit</span>",
     ">Medio plazo: archivo extremo y nodos especializados</span>": ">Medium term: extreme archive and specialized nodes</span>",
-    ">Lejano: IA general orbital de propósito amplio</span>": ">Distant: broad general-purpose orbital AI</span>"
+    ">Lejano: IA general orbital de propósito amplio</span>": ">Distant: broad general-purpose orbital AI</span>",
+    "aria-label=\"1 · Hoy · Filtrar observaciones · 2 · A medio plazo · Archivo especializado · 3 · Por demostrar · IA general a escala orbital\"": "aria-label=\"1 · Today · Filter observations · 2 · Medium term · Specialised storage · 3 · Still unproven · General AI at orbital scale\"",
+    "<text x=\"54\" y=\"30\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">Hoy</text>": "<text x=\"54\" y=\"30\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">Today</text>",
+    "<text x=\"54\" y=\"52\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Filtrar observaciones</text>": "<text x=\"54\" y=\"52\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Filter observations</text>",
+    "<text x=\"54\" y=\"94\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">A medio plazo</text>": "<text x=\"54\" y=\"94\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">Medium term</text>",
+    "<text x=\"54\" y=\"116\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Archivo especializado</text>": "<text x=\"54\" y=\"116\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">Specialised storage</text>",
+    "<text x=\"54\" y=\"158\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"17\" font-weight=\"800\">Por demostrar</text>": "<text x=\"54\" y=\"158\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"17\" font-weight=\"800\">Still unproven</text>",
+    "<text x=\"54\" y=\"180\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">IA general a escala orbital</text>": "<text x=\"54\" y=\"180\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">General AI at orbital scale</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "madurez de casos",

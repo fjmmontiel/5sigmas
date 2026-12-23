@@ -1,9 +1,9 @@
 {
   "source": "snippets/datacenters-espacio/03-arquitectura-tether.html",
-  "source_blob_sha": "3f51ef682af2c7558b45fc25874052d3de27c1a3",
+  "source_blob_sha": "617b69ab035605c3b02a0c3c7344704effa1dc23",
   "replacements": {
     "data-demo=\"03-arquitectura-tether\"": "data-demo=\"dc-03-megaproject\"",
-    ">topologia tether</div>": ">tether topology</div>",
+    ">topología orbital</div>": ">tether topology</div>",
     ">Una arquitectura con tether reparte potencia, calor y enlace</div>": ">A tether architecture separates power, heat and connectivity</div>",
     ">Paneles, cómputo, radiadores y antenas se separan físicamente para no concentrar masa, superficie térmica y comunicaciones en una caja.</div>": ">Panels, compute, radiators and antennas are physically separated so mass, thermal surface and communications are not concentrated in one box.</div>",
     "aria-label=\"Una arquitectura con tether reparte potencia, calor y enlace\"": "aria-label=\"A tether architecture separates power, heat and connectivity\"",
@@ -19,7 +19,15 @@
     ">un datacenter orbital no es una caja: es una estructura extendida</text>": ">an orbital data center is not a box: it is an extended structure</text>",
     ">La arquitectura separa potencia, cómputo, calor y enlace</span>": ">The architecture separates power, compute, heat and connectivity</span>",
     ">La superficie térmica manda tanto como los chips</span>": ">Thermal surface area matters as much as the chips</span>",
-    ">La geometría es parte del sistema, no decoración</span>": ">Geometry is part of the system, not decoration</span>"
+    ">La geometría es parte del sistema, no decoración</span>": ">Geometry is part of the system, not decoration</span>",
+    "aria-label=\"Paneles · Cómputo · Radiador · Antena\"": "aria-label=\"Panels · Compute · Radiator · Antenna\"",
+    "<text x=\"49\" y=\"54\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Paneles</text>": "<text x=\"49\" y=\"54\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Panels</text>",
+    "<text x=\"158\" y=\"49\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Cómputo</text>": "<text x=\"158\" y=\"49\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Compute</text>",
+    "<text x=\"269\" y=\"54\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Radiador</text>": "<text x=\"269\" y=\"54\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Radiator</text>",
+    "<text x=\"158\" y=\"190\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Antena</text>": "<text x=\"158\" y=\"190\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Antenna</text>",
+    "<p class=\"dc-context\">Las conexiones se extienden entre módulos separados.</p>": "<p class=\"dc-context\">In orbit, an orbital data center is not a box: it is an extended structure.</p>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "topologia tether",

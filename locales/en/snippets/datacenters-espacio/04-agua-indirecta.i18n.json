@@ -1,9 +1,9 @@
 {
   "source": "snippets/datacenters-espacio/04-agua-indirecta.html",
-  "source_blob_sha": "de0550c07aa7226e93ce4cdef7993f6093c463ec",
+  "source_blob_sha": "56d99cac46ad6537b665745f115a2307026cfabc",
   "replacements": {
     "data-demo=\"04-agua-indirecta\"": "data-demo=\"dc-04-indirect-water\"",
-    ">iceberg hidrico</div>": ">water iceberg</div>",
+    ">iceberg hídrico</div>": ">water iceberg</div>",
     ">El agua visible de refrigeracion no es toda la huella hidrica</div>": ">Visible cooling water is not the whole water footprint</div>",
     ">El consumo directo de torres es solo la superficie: la electricidad puede arrastrar agua aguas arriba según el mix energético.</div>": ">Direct cooling-tower consumption is only the visible layer: electricity can carry upstream water use depending on the power mix.</div>",
     "aria-label=\"El agua visible de refrigeracion no es toda la huella hidrica\"": "aria-label=\"Visible cooling water is not the whole water footprint\"",
@@ -17,7 +17,15 @@
     ">depende del mix eléctrico</text>": ">depends on the power mix</text>",
     ">Un datacenter de 100 MW ronda 2 millones de litros diarios en total</span>": ">A 100 MW data center is around 2 million litres per day in total</span>",
     ">La parte indirecta puede superar el 60% por electricidad</span>": ">The indirect share can exceed 60% because of electricity</span>",
-    ">Mirar solo refrigeración local subestima la huella hídrica</span>": ">Looking only at local cooling underestimates the water footprint</span>"
+    ">Mirar solo refrigeración local subestima la huella hídrica</span>": ">Looking only at local cooling underestimates the water footprint</span>",
+    "aria-label=\"Electricidad · Agua local · Datacenter · Agua indirecta · Puede ser &gt;60 %\"": "aria-label=\"Electricity · Local water · Data center · Indirect water · Can exceed 60%\"",
+    "<text x=\"158\" y=\"22\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Electricidad</text>": "<text x=\"158\" y=\"22\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Electricity</text>",
+    "<text x=\"65\" y=\"102\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Agua local</text>": "<text x=\"65\" y=\"102\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Local water</text>",
+    "<text x=\"158\" y=\"164\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Datacenter</text>": "<text x=\"158\" y=\"164\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Data center</text>",
+    "<text x=\"172\" y=\"51\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"15\" font-weight=\"600\">Agua indirecta</text>": "<text x=\"172\" y=\"51\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"15\" font-weight=\"600\">Indirect water</text>",
+    "<text x=\"172\" y=\"72\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"15\" font-weight=\"800\">Puede ser &gt;60 %</text>": "<text x=\"172\" y=\"72\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"15\" font-weight=\"800\">Can exceed 60%</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "iceberg hidrico",

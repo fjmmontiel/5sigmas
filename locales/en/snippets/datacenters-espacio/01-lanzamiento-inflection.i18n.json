@@ -1,6 +1,6 @@
 {
   "source": "snippets/datacenters-espacio/01-lanzamiento-inflection.html",
-  "source_blob_sha": "689cdd4f7ed6a04a77006f1a804a60f587113965",
+  "source_blob_sha": "ac8877b5fcd898236f0e11c624e7b06a6e081194",
   "replacements": {
     "data-demo=\"01-lanzamiento-inflection\"": "data-demo=\"dc-01-launch-cost\"",
     ">curva de lanzamiento</div>": ">launch curve</div>",
@@ -15,7 +15,15 @@
     ">&lt;200 USD/kg</text>": ">&lt;$200/kg</text>",
     ">Antes: decenas de miles por kg</span>": ">Before: tens of thousands per kg</span>",
     ">Ahora: miles por kg, caso a caso</span>": ">Now: thousands per kg, case by case</span>",
-    ">Futuro: depende de coste operativo total</span>": ">Future: depends on total operating cost</span>"
+    ">Futuro: depende de coste operativo total</span>": ">Future: depends on total operating cost</span>",
+    "aria-label=\"1 · Transbordador · ≈ 88.000 USD/kg · 2 · Reutilización · ≈ 1.400–2.500 USD/kg · 3 · Umbral hipotético · &lt; 200 USD/kg\"": "aria-label=\"1 · Space Shuttle · ≈ USD 88,000/kg · 2 · Reuse · ≈ USD 1,400–2,500/kg · 3 · Hypothetical threshold · &lt; USD 200/kg\"",
+    "<text x=\"54\" y=\"52\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">≈ 88.000 USD/kg</text>": "<text x=\"54\" y=\"52\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">≈ USD 88,000/kg</text>",
+    "<text x=\"54\" y=\"94\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">Reutilización</text>": "<text x=\"54\" y=\"94\" text-anchor=\"start\" fill=\"var(--dc-blue)\" font-size=\"17\" font-weight=\"800\">Reuse</text>",
+    "<text x=\"54\" y=\"116\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">≈ 1.400–2.500 USD/kg</text>": "<text x=\"54\" y=\"116\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">≈ USD 1,400–2,500/kg</text>",
+    "<text x=\"54\" y=\"158\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"17\" font-weight=\"800\">Umbral hipotético</text>": "<text x=\"54\" y=\"158\" text-anchor=\"start\" fill=\"var(--dc-amber)\" font-size=\"17\" font-weight=\"800\">Hypothetical threshold</text>",
+    "<text x=\"54\" y=\"180\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">&lt; 200 USD/kg</text>": "<text x=\"54\" y=\"180\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"15\" font-weight=\"550\">&lt; USD 200/kg</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "curva de lanzamiento",

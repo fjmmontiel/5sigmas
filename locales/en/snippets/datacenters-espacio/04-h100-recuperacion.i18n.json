@@ -1,6 +1,6 @@
 {
   "source": "snippets/datacenters-espacio/04-h100-recuperacion.html",
-  "source_blob_sha": "1bd1983fe44bc01eee4c78eb7dd24c5e8074e027",
+  "source_blob_sha": "53bc501b0e947d67388c6633d56bd18470a5a311",
   "replacements": {
     "data-demo=\"04-h100-recuperacion\"": "data-demo=\"dc-04-gpu-recovery\"",
     ">ciclo de GPU</div>": ">GPU lifecycle</div>",
@@ -22,7 +22,14 @@
     ">la circularidad ayuda, pero no reemplaza el crecimiento de la compra</text>": ">circularity helps, but it does not replace growth in new purchases</text>",
     ">Ciclo típico: 3-5 años antes de renovación</span>": ">Typical cycle: 3–5 years before refresh</span>",
     ">90,9% puede gestionarse con reutilización o reciclaje</span>": ">90.9% can be managed through reuse or recycling</span>",
-    ">La circularidad reduce exposición, no sustituye la demanda nueva</span>": ">Circularity reduces exposure; it does not replace new demand</span>"
+    ">La circularidad reduce exposición, no sustituye la demanda nueva</span>": ">Circularity reduces exposure; it does not replace new demand</span>",
+    "aria-label=\"Uso · 3–5 años · Reutilizar o reciclar · Compra · Retirada\"": "aria-label=\"Use · 3–5 years · Reuse or recycle · Purchase · Retirement\"",
+    "<text x=\"158\" y=\"21\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Uso · 3–5 años</text>": "<text x=\"158\" y=\"21\" text-anchor=\"middle\" fill=\"var(--dc-blue)\" font-size=\"16\" font-weight=\"800\">Use · 3–5 years</text>",
+    "<text x=\"158\" y=\"194\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Reutilizar o reciclar</text>": "<text x=\"158\" y=\"194\" text-anchor=\"middle\" fill=\"var(--dc-amber)\" font-size=\"16\" font-weight=\"800\">Reuse or recycle</text>",
+    "<text x=\"62\" y=\"107\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Compra</text>": "<text x=\"62\" y=\"107\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Purchase</text>",
+    "<text x=\"255\" y=\"107\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Retirada</text>": "<text x=\"255\" y=\"107\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"650\">Retirement</text>",
+    "<summary>Ampliar el esquema y ver los datos</summary>": "<summary>Explore the full diagram and data</summary>",
+    "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Esquema ampliado. Desplázate horizontalmente para ver los detalles.\">": "<div class=\"viz-scroll\" role=\"region\" tabindex=\"0\" aria-label=\"Full diagram. Scroll horizontally to explore the details.\">"
   },
   "forbidden_output_tokens": [
     "ciclo de GPU",
