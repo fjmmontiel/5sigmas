@@ -6,7 +6,7 @@ import { chromium } from 'playwright';
 const live = process.argv.includes('--live');
 const origin = live ? 'https://5sigmas.com' : (process.env.S5_PREVIEW_BASE || 'http://127.0.0.1:8000');
 const names = (process.env.COMPANIES || '').split(' ').filter(Boolean);
-assert(names.length && names.every(n => /^(?:(?:europa|sp500)\/)?[a-z0-9_-]+$/.test(n)));
+assert(names.length && names.every(n => /^(?:(?:europa|sp500|apac|latam)\/)?[a-z0-9_-]+$/.test(n)));
 const media = new Map();
 for (const line of fs.readFileSync('.github/receipts/international-company-videos.sha256', 'utf8').trim().split('\n')) {
   const [hash, path] = line.split('  ');

@@ -295,6 +295,78 @@ nav:
       - ROVI: analisis-de-empresas/33_rovi.md
       - Colonial SFL: analisis-de-empresas/34_colonial.md
       - Solaria: analisis-de-empresas/35_solaria.md
+      - "Advantest": analisis-de-empresas/apac/advantest.md
+      - "Agricultural Bank of China": analisis-de-empresas/apac/agricultural-bank-of-china.md
+      - "Alibaba": analisis-de-empresas/apac/alibaba.md
+      - "Ambev": analisis-de-empresas/latam/ambev.md
+      - "América Móvil": analisis-de-empresas/latam/america-movil.md
+      - "Arca Continental": analisis-de-empresas/latam/arca-continental.md
+      - "AXIA Energia": analisis-de-empresas/latam/axia-energia.md
+      - "Banco de Chile": analisis-de-empresas/latam/banco-de-chile.md
+      - "Banco do Brasil": analisis-de-empresas/latam/banco-do-brasil.md
+      - "Bank of China": analisis-de-empresas/apac/bank-of-china.md
+      - "Banorte": analisis-de-empresas/latam/banorte.md
+      - "Banco de Crédito del Perú": analisis-de-empresas/latam/bcp.md
+      - "Bharti Airtel": analisis-de-empresas/apac/bharti-airtel.md
+      - "BHP": analisis-de-empresas/apac/bhp.md
+      - "Bradesco": analisis-de-empresas/latam/bradesco.md
+      - "BTG Pactual": analisis-de-empresas/latam/btg-pactual.md
+      - "CATL": analisis-de-empresas/apac/catl.md
+      - "Cerro Verde": analisis-de-empresas/latam/cerro-verde.md
+      - "China Construction Bank": analisis-de-empresas/apac/china-construction-bank.md
+      - "China Life": analisis-de-empresas/apac/china-life.md
+      - "China Merchants Bank": analisis-de-empresas/apac/china-merchants-bank.md
+      - "China Mobile": analisis-de-empresas/apac/china-mobile.md
+      - "China Shenhua": analisis-de-empresas/apac/china-shenhua.md
+      - "CNOOC Limited": analisis-de-empresas/apac/cnooc.md
+      - "Coca-Cola FEMSA": analisis-de-empresas/latam/coca-cola-femsa.md
+      - "Commonwealth Bank": analisis-de-empresas/apac/commonwealth-bank.md
+      - "Credicorp": analisis-de-empresas/latam/credicorp.md
+      - "CXMT": analisis-de-empresas/apac/cxmt.md
+      - "DBS": analisis-de-empresas/apac/dbs.md
+      - "Ecopetrol": analisis-de-empresas/latam/ecopetrol.md
+      - "Falabella": analisis-de-empresas/latam/falabella.md
+      - "Fast Retailing": analisis-de-empresas/apac/fast-retailing.md
+      - "FEMSA": analisis-de-empresas/latam/femsa.md
+      - "Fresnillo": analisis-de-empresas/latam/fresnillo.md
+      - "Grupo Bimbo": analisis-de-empresas/latam/grupo-bimbo.md
+      - "Grupo Carso": analisis-de-empresas/latam/grupo-carso.md
+      - "Grupo Cibest": analisis-de-empresas/latam/grupo-cibest.md
+      - "Grupo México": analisis-de-empresas/latam/grupo-mexico.md
+      - "Grupo Nutresa": analisis-de-empresas/latam/grupo-nutresa.md
+      - "HDFC Bank": analisis-de-empresas/apac/hdfc-bank.md
+      - "Hitachi": analisis-de-empresas/apac/hitachi.md
+      - "ICBC": analisis-de-empresas/apac/icbc.md
+      - "ICICI Bank": analisis-de-empresas/apac/icici-bank.md
+      - "Itaú Unibanco": analisis-de-empresas/latam/itau-unibanco.md
+      - "Itaúsa": analisis-de-empresas/latam/itausa.md
+      - "Jio Platforms": analisis-de-empresas/apac/jio-platforms.md
+      - "Kweichow Moutai": analisis-de-empresas/apac/kweichow-moutai.md
+      - "MediaTek": analisis-de-empresas/apac/mediatek.md
+      - "Mercado Libre": analisis-de-empresas/latam/mercado-libre.md
+      - "MUFG": analisis-de-empresas/apac/mufg.md
+      - "Nubank": analisis-de-empresas/latam/nubank.md
+      - "Petrobras": analisis-de-empresas/latam/petrobras.md
+      - "PetroChina": analisis-de-empresas/apac/petrochina.md
+      - "Ping An": analisis-de-empresas/apac/ping-an.md
+      - "Recruit Holdings": analisis-de-empresas/apac/recruit-holdings.md
+      - "Reliance Industries": analisis-de-empresas/apac/reliance-industries.md
+      - "Sabesp": analisis-de-empresas/latam/sabesp.md
+      - "Samsung Electronics": analisis-de-empresas/apac/samsung-electronics.md
+      - "Santander Brasil": analisis-de-empresas/latam/santander-brasil.md
+      - "Santander Chile": analisis-de-empresas/latam/santander-chile.md
+      - "SK hynix": analisis-de-empresas/apac/sk-hynix.md
+      - "SMBC Group": analisis-de-empresas/apac/smbc-group.md
+      - "SoftBank Group": analisis-de-empresas/apac/softbank-group.md
+      - "Sony Group": analisis-de-empresas/apac/sony-group.md
+      - "Telefônica Brasil": analisis-de-empresas/latam/telefonica-brasil.md
+      - "Tencent": analisis-de-empresas/apac/tencent.md
+      - "Toyota": analisis-de-empresas/apac/toyota.md
+      - "TSMC": analisis-de-empresas/apac/tsmc.md
+      - "Vale": analisis-de-empresas/latam/vale.md
+      - "Walmex": analisis-de-empresas/latam/walmex.md
+      - "WEG": analisis-de-empresas/latam/weg.md
+      - "YPF": analisis-de-empresas/latam/ypf.md
       - Arm: analisis-de-empresas/europa/arm.md
       - Chubb: analisis-de-empresas/europa/chubb.md
       - Accenture: analisis-de-empresas/europa/accenture.md

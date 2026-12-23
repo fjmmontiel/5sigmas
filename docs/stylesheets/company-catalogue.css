@@ -289,3 +289,21 @@
   .company-catalogue .company-filter-controls { grid-template-columns: minmax(0, 1fr); }
   .company-catalogue .company-filters :is(input, select) { font-size: 16px; }
 }
+
+/* Six market links, including the shared Asia selection. */
+.company-catalogue .company-markets:has(a:nth-of-type(6)) {
+  max-block-size: none;
+  padding: .65rem .85rem .25rem;
+}
+.company-catalogue .company-markets:has(a:nth-of-type(6)) a {
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1fr) auto;
+  min-height: 44px;
+  padding: .38rem 0;
+  gap: .25rem;
+}
+.company-catalogue .company-markets:has(a:nth-of-type(6)) :is(small, .company-arrow) {grid-area: auto}
+.company-catalogue .company-markets:has(a:nth-of-type(6)) strong {font-size:clamp(.92rem,1.65vw,1.14rem);letter-spacing:-.025em}
+@media (min-width:681px) and (max-width:900px) {
+  .company-catalogue:has(.company-markets a:nth-of-type(6)) .company-filter-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .company-catalogue:has(.company-markets a:nth-of-type(6)) .company-filter-controls label:first-child {grid-column:1/-1;}
+}

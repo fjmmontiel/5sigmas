@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+A table says the deadline is ten days.
+
+00:00:06.000 --> 00:00:12.000
+A footnote adds an exception. Does the summary include it?
+
+00:00:12.000 --> 00:00:18.000
+Japanese bank SMBC shows the original page alongside the answer.
+
+00:00:18.000 --> 00:00:24.000
+Its internal assistant can search about 1.3 million files.
+
+00:00:24.000 --> 00:00:30.000
+The team designed a system with 2,000 virtual machines running in parallel.
+
+00:00:30.000 --> 00:00:36.000
+The aim was to process the archive within 48 hours.
+
+00:00:36.000 --> 00:00:42.000
+The team found hallucinations in roughly 10% of its test cases.
+
+00:00:42.000 --> 00:00:48.000
+Yuki Seto explained how seeing the page helps users spot mistakes.
+
+00:00:48.000 --> 00:00:54.000
+How many exceptions would someone spot before replying to a customer?

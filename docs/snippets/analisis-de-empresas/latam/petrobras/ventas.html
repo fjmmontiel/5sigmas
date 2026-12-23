@@ -1,0 +1,64 @@
+<div class="petrobras-ventas" data-demo="petrobras-ventas" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.petrobras-ventas) {
+ :scope { --paper:#f5f8ff; --ink:#17263d; --navy:#163a98; --teal:#08665d; --muted:#758097; --rust:#964112; --track:#e1e6ef; padding:clamp(16px,4vw,36px); color:var(--ink); background:var(--paper); border-top:4px solid var(--navy); }
+ h3 { font-size:clamp(22px,3vw,32px); line-height:1.16; margin:0 0 .75rem; }
+ p { margin:.6rem 0; line-height:1.42; }
+
+ fieldset { display:flex; flex-wrap:wrap; border:none; gap:8px; padding:0; margin:1rem 0; min-width:0; }
+ legend { font-weight:700; margin-bottom:.55rem; }
+ label { position:relative; cursor:pointer; display:flex; }
+ input { position:absolute; opacity:0; width:1px; height:1px; }
+ label span { border:1px solid var(--muted); border-radius:6px; padding:.45rem .7rem; font-size:.8rem; font-weight:650; }
+ input:checked + span { background:color-mix(in srgb,var(--navy) 12%,var(--paper)); border-color:var(--navy); box-shadow:inset 0 -4px var(--navy); }
+ input:focus-visible + span { outline:2px solid var(--navy); outline-offset:2px; }
+ .case { display:none; flex-basis:100%; min-width:0; }
+ fieldset:has([value="0"]:checked) .case0,fieldset:has([value="1"]:checked) .case1,fieldset:has([value="2"]:checked) .case2 { display:block; }
+ .scale { display:flex; justify-content:space-between; font-size:.75rem; }
+ .bar { position:relative; display:flex; height:1.5rem; background:var(--track); }
+ .bar i { display:block; background:var(--navy); width:var(--w); transform-origin:left; }
+ .bar .trip { background:repeating-linear-gradient(130deg,var(--teal) 0 6px,var(--paper) 6px 8px); }
+ .bar .redo { background:var(--rust); }
+ .case strong { display:block; font-size:1.3rem; line-height:1.2; margin:.7rem 0; }
+ @media(prefers-reduced-motion:no-preference) { .bar { animation:petrobras-ventas-reveal .38s ease-out both; } }
+
+}
+[data-md-color-scheme="slate"] .petrobras-ventas { --paper:#101827; --ink:#eff2ff; --navy:#adc0ff; --teal:#83d8c5; --rust:#ffad7f; --track:#303d53; --muted:#9baac0; }
+@keyframes petrobras-ventas-reveal { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0); } }
+
+ @scope (.petrobras-ventas) {
+ .unit { margin:.6rem 0 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:.3em; font-weight:650; }
+ .bar { margin:.2rem 0 .4rem; border-radius:4px; overflow:hidden; }
+ }
+
+
+@scope (.petrobras-ventas) {
+ :scope { font-variant-numeric:tabular-nums; }
+ .key {display:flex;justify-content:space-between;align-items:baseline;gap:.45rem;flex-wrap:wrap;margin:.62rem 0 .2rem;line-height:1.28;font-size:.86rem}
+ .key b {color:var(--navy)}
+ .bar {border-radius:3px;overflow:hidden;height:1.05rem}
+ .bar .second {background:var(--teal)}
+ .ref {font-size:.73rem;border-top:1px solid var(--muted);padding-top:.55rem;margin-top:1rem}
+ .rows {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1rem}
+ .slots {display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:.62em 0;}
+ .slots i {display:block;border:1px solid var(--muted);border-radius:2px;height:1rem}
+ .slots .filled {background:var(--navy);border-color:var(--navy)}
+ .slots .other {background:var(--teal);border-color:var(--teal)}
+ .row {border-top:1px solid var(--muted);padding:.4rem 0}
+ .row b {color:var(--teal)}
+ .outcome {font-weight:700;color:var(--navy);margin-top:.75em}
+
+}
+</style>
+<h3>Qué compensaron las ventas exteriores</h3>
+<p>Millones de dólares.</p>
+<fieldset>
+<legend>Comparar</legend>
+<label><input name="petrobras-ventas" type="radio" value="0" checked><span>2025</span></label>
+<label><input name="petrobras-ventas" type="radio" value="1"><span>2024</span></label>
+<div class="case case0"><div class="key"><span>Brasil</span><b>62.938</b></div><div class="bar" aria-hidden="true"><i class="" style="--w:89.9114%"></i></div><div class="key"><span>Exportaciones</span><b>25.572</b></div><div class="bar" aria-hidden="true"><i class="second" style="--w:36.5314%"></i></div><div class="key"><span>Otras ventas exteriores</span><b>685</b></div><div class="key"><span>Ventas totales</span><b>89.195</b></div></div>
+<div class="case case1"><div class="key"><span>Brasil</span><b>66.275</b></div><div class="bar" aria-hidden="true"><i class="" style="--w:94.6786%"></i></div><div class="key"><span>Exportaciones</span><b>24.251</b></div><div class="bar" aria-hidden="true"><i class="second" style="--w:34.6443%"></i></div><div class="key"><span>Otras ventas exteriores</span><b>890</b></div><div class="key"><span>Ventas totales</span><b>91.416</b></div></div>
+</fieldset>
+<p class="outcome">El descenso en Brasil superó la mejora exterior en 2.221 millones.</p>
+<p class="ref">Petrobras · Formulario 20-F de 2025, nota 9.</p>
+</div>

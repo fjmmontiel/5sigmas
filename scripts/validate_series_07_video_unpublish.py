@@ -24,7 +24,7 @@ BLOCKED = ()
 KEEP_LIVE = ("datacenters-espacio", "modelos-razonadores", "seguridad-ia", "evaluating-ai-systems-production", "agentes-ia", "coding-agents-agent-harnesses", "agentes-voz-tiempo-real", "context-engineering-memory-mcp", "llm-inference-engineering-economics", "from-cave-to-agi", "multimodalidad-iag")
 EXPECTED_BLOCKED_ENTRIES = 0
 # Existing public videos plus one video per company in each locale.
-EXPECTED_PUBLIC_CATALOGUE = 91 + 130
+EXPECTED_PUBLIC_CATALOGUE = 91 + 202
 
 NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 

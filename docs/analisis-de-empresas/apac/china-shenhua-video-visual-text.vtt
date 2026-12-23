@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Un tablero muestra la lectura de gas de una mina.
+
+00:00:06.000 --> 00:00:12.000
+Imagina que la cifra es correcta y el informe la asigna al turno anterior.
+
+00:00:12.000 --> 00:00:18.000
+¿Cómo detectas el error si solo compruebas los dígitos?
+
+00:00:18.000 --> 00:00:24.000
+China Shenhua describe en su informe de 2025 cómo usa IA Shendong Coal.
+
+00:00:24.000 --> 00:00:30.000
+El sistema recoge e identifica las lecturas de los tableros de gas.
+
+00:00:30.000 --> 00:00:36.000
+También las almacena y genera informes automáticamente.
+
+00:00:36.000 --> 00:00:42.000
+Para probarlo compararía los informes con los tableros de origen.
+
+00:00:42.000 --> 00:00:48.000
+Revisaría la cifra, la ubicación y el turno de cada lectura.
+
+00:00:48.000 --> 00:00:54.000
+¿Qué ocurre si el sistema encuentra dos registros incompatibles?
