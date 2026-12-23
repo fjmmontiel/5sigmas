@@ -38,15 +38,12 @@ hide:
 
 <section class="s5-page-intro">
   <div class="s5-eyebrow">Herramientas · Modelos · 02</div>
-  <h1>Compara modelos para tu carga, no con un ranking único.</h1>
-  <p>Define el tamaño de una solicitud y filtra por inteligencia medida, latencia, contexto o coste. El explorador mantiene separada la procedencia del precio API de las mediciones independientes de Artificial Analysis para que puedas ver el compromiso entre calidad, velocidad y gasto. Se priorizan tarifas USD publicadas por el proveedor; si no existe una tabla USD pública, la fila indica el uso de la tarifa observada por Artificial Analysis sobre la API first-party.</p>
+  <h1>¿Cuánto cuesta cada modelo?</h1>
+  <p>Cambia los tokens para comparar el coste por solicitud y el índice de inteligencia.</p>
+  <nav class="s5-model-jump" aria-label="Ir a la comparación">
+    <a href="#model-filters">Filtros ↓</a> <a href="#model-map">Gráfico ↓</a> <a href="#model-data">Tabla ↓</a>
+  </nav>
 </section>
-
-<div class="s5-tool-summary-strip" aria-label="Datos utilizados en la comparación">
-  <div><small>Calidad</small><strong>Intelligence Index</strong></div>
-  <div><small>Rendimiento</small><strong>tokens/s + TTFT</strong></div>
-  <div><small>Precio</small><strong>API first-party con fuente</strong></div>
-</div>
 
 <div class="s5-tool-workbench s5-model-workbench">
   <form class="s5-tool-controls" data-s5-tool-form aria-label="Supuestos y filtros del explorador" onsubmit="return false">
@@ -62,10 +59,10 @@ hide:
           <input id="s5-model-es-output" data-field="outputTokens" type="number" min="0" step="100" inputmode="numeric" value="500" />
         </div>
       </div>
-      <p class="s5-tool-control-note">El coste mostrado usa estas cantidades y las tarifas estándar vigentes. Si el proveedor aplica una regla publicada de contexto largo, se incorpora automáticamente.</p>
+      <div class="s5-model-snapshot" data-model-snapshot aria-live="polite"></div>
     </section>
 
-    <section class="s5-tool-controls__section">
+    <section id="model-filters" class="s5-tool-controls__section">
       <h2>Filtros</h2>
       <div class="s5-tool-field-grid">
         <div class="s5-tool-field">
@@ -152,7 +149,7 @@ hide:
       <div class="s5-tool-kpi" data-output="lowestLatency"><small>Menor TTFT</small><strong>—</strong></div>
     </div>
 
-    <section class="s5-model-chart-wrap" aria-labelledby="s5-model-chart-title">
+    <section id="model-map" class="s5-model-chart-wrap" aria-labelledby="s5-model-chart-title">
       <div class="s5-tool-breakdown__head"><strong id="s5-model-chart-title">Mapa comparativo</strong><span>selecciona un punto para ver su procedencia</span></div>
       <div class="s5-model-chart" data-model-chart>
         <div class="s5-model-chart__ylabel" data-output="chartYLabel">Intelligence Index</div>
@@ -171,7 +168,7 @@ hide:
   </section>
 </div>
 
-<section class="s5-section s5-model-table-section" aria-labelledby="s5-model-table-title">
+<section id="model-data" class="s5-section s5-model-table-section" aria-labelledby="s5-model-table-title">
   <div class="s5-section-head s5-section-head--with-copy">
     <div><div class="s5-eyebrow">Datos comparables</div><h2 id="s5-model-table-title">La misma comparación, sin ocultar dimensiones.</h2></div>
     <p>Las variantes de razonamiento se comparan como configuraciones distintas. Un índice alto no implica que el modelo sea mejor para todas las tareas.</p>
@@ -184,8 +181,10 @@ hide:
   </div>
 </section>
 
-<section class="s5-tool-method" aria-labelledby="s5-model-method-title">
-  <div><div class="s5-eyebrow">Método</div><h2 id="s5-model-method-title">Qué significan las cifras.</h2></div>
+<details class="s5-model-method">
+  <summary id="s5-model-method-title">Cómo se calculan y de dónde salen los datos</summary>
+  <p>Define el tamaño de una solicitud y filtra por inteligencia medida, latencia, contexto o coste. El explorador mantiene separada la procedencia del precio API de las mediciones independientes de Artificial Analysis para que puedas ver el compromiso entre calidad, velocidad y gasto. Se priorizan tarifas USD publicadas por el proveedor; si no existe una tabla USD pública, la fila indica el uso de la tarifa observada por Artificial Analysis sobre la API first-party.</p>
+      <p class="s5-tool-control-note">El coste mostrado usa estas cantidades y las tarifas estándar vigentes. Si el proveedor aplica una regla publicada de contexto largo, se incorpora automáticamente.</p>
   <div class="s5-tool-method__body">
     <p><strong>Coste.</strong> El explorador aplica el precio estándar público del proveedor a los tokens que defines. En GPT-5.6 también aplica el multiplicador publicado cuando la entrada supera 272k tokens. No incluye caché, herramientas, búsquedas, descuentos, batch ni tiers premium.</p>
     <div class="s5-tool-method__formula">coste_solicitud = T<sub>entrada</sub> × P<sub>entrada</sub> / 10⁶ + T<sub>salida</sub> × P<sub>salida</sub> / 10⁶</div>
@@ -194,7 +193,7 @@ hide:
     <p><strong>Frontera.</strong> No se calcula una puntuación secreta ni se asignan pesos arbitrarios. La frontera de Pareto solo identifica configuraciones que no están dominadas simultáneamente en coste e Intelligence Index.</p>
     <p class="s5-tool-method__notes">Benchmarks y disponibilidad revisados el 23 de diciembre de 2026 contra Artificial Analysis Intelligence Index v5.1. El gráfico contiene 19 configuraciones actuales con fuentes de precio, contexto e índice. Los precios y el contexto conservan sus fechas de verificación en la procedencia de cada configuración. Performance v3 publica velocidad de extremo a extremo, incluido el tiempo hasta el primer token, y tiempo hasta el primer token de respuesta: son cantidades distintas de la velocidad tras comenzar la generación y el TTFT que define esta herramienta. Por ello ambas métricas figuran «sin dato» hasta verificar mediciones equivalentes; los ejes y filtros que las requieren quedan vacíos. El registro de releases conserva las exclusiones y sus motivos.</p>
   </div>
-</section>
+</details>
 
 <section class="s5-section" data-s5-source aria-labelledby="s5-model-sources-title">
   <details class="s5-model-sources-details">

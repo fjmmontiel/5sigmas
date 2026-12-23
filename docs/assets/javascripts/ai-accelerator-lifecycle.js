@@ -21,7 +21,7 @@
       disclosure: "Una ficha puede mostrar qué trabajo realiza la empresa, qué relación ha hecho pública o en qué producto participa. El lugar corresponde al ejemplo citado.",
       appendix: "Dónde se funden o refinan cuatro metales",
       appendixHelp: "Estas instalaciones figuran en el informe corporativo de NVIDIA de 2025 para estaño, tantalio, tungsteno y oro. El informe abarca la empresa en su conjunto.",
-      metal: "Metal", sites: "Instalación o país", metals: {Tin: "Estaño", Tantalum: "Tantalio", Tungsten: "Tungsteno", Gold: "Oro"},
+      metal: "Metal", allMetals: "Todos los metales", sites: "Instalación o país", metals: {Tin: "Estaño", Tantalum: "Tantalio", Tungsten: "Tungsteno", Gold: "Oro"},
       loading: "Cargando el recorrido…", error: "El recorrido no se ha cargado. Vuelve a abrir la página para intentarlo."
     },
     en: {
@@ -39,7 +39,7 @@
       disclosure: "An entry can show what work a company does, a relationship it has made public, or a specific product it works on. The location is for the example cited.",
       appendix: "Where four metals are smelted or refined",
       appendixHelp: "NVIDIA's 2025 company-wide report lists these facilities for tin, tantalum, tungsten, and gold.",
-      metal: "Metal", sites: "Facility or country", metals: {Tin: "Tin", Tantalum: "Tantalum", Tungsten: "Tungsten", Gold: "Gold"},
+      metal: "Metal", allMetals: "All metals", sites: "Facility or country", metals: {Tin: "Tin", Tantalum: "Tantalum", Tungsten: "Tungsten", Gold: "Gold"},
       loading: "Loading the journey…", error: "The journey could not load. Reopen the page to try again."
     }
   };
@@ -433,16 +433,18 @@
     const list = node("div");
     const more = node("button", labels.more, "ac-life-more");
     more.type = "button";
-    let limit = 10;
+    const pageSize = 5;
+    let limit = pageSize;
     function render() {
       const matches = getMatches();
       const visible = matches.slice(0, limit);
-      list.replaceChildren(...visible.map(renderItem));
+      if (limit === pageSize) list.replaceChildren();
+      list.append(...visible.slice(list.children.length).map(renderItem));
       status.textContent = matches.length > 0 ? labels.counts(visible.length, matches.length) : labels.noResults;
       more.hidden = limit >= matches.length;
     }
-    for (const input of filters) input.addEventListener(input.tagName === "SELECT" ? "change" : "input", () => {
-      limit = 10;
+    for (const input of filters) input.addEventListener(input.type === "search" ? "input" : "change", () => {
+      limit = pageSize;
       render();
     });
     more.addEventListener("click", () => {
@@ -491,14 +493,30 @@
 
     const appendix = node("section", "", "ac-life-appendix");
     const facilitySearch = search(labels.sites);
-    const metal = select(Object.entries(labels.metals), labels.allScope);
+    const metal = node("fieldset", "", "ac-life-metals");
+    metal.append(node("legend", labels.metal));
+    for (const [value, name] of [["", labels.allMetals], ...Object.entries(labels.metals)]) {
+      const option = node("label");
+      const radio = node("input");
+      radio.type = "radio";
+      radio.name = "ac-life-metal";
+      radio.value = value;
+      radio.checked = !value;
+      const count = data.smelters.filter(site => !value || site.metal === value).length;
+      const bar = node("span");
+      bar.setAttribute("aria-hidden", "true");
+      bar.style.width = 100 * count / data.smelters.length + "%";
+      option.append(radio, node("span", name), node("span", String(count)), bar);
+      metal.append(option);
+    }
     const filterSites = node("div", "", "ac-life-filters");
-    filterSites.append(control(labels.search, facilitySearch), control(labels.metal, metal));
+    filterSites.append(control(labels.search, facilitySearch), metal);
     const reference = data.sources[data.smelterSource];
     const siteList = filteredList([facilitySearch, metal], () => {
       const q = normalize(facilitySearch.value.trim());
+      const selected = metal.querySelector("input:checked").value;
       return data.smelters.filter(site =>
-        (!metal.value || metal.value === site.metal) &&
+        (!selected || selected === site.metal) &&
         normalize(`${site.name} ${site.country}`).includes(q));
     }, site => org(site.name, site.country, labels.metals[site.metal], labels.source, reference.url), labels);
     const text = node("p", labels.appendixHelp + " ", "ac-life-lede");
