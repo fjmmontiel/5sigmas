@@ -1,6 +1,6 @@
 {
   "source": "snippets/modelos-razonadores/02-propagacion-error.html",
-  "source_blob_sha": "572d129522f89c39b4f86f36fff0309f88575a0e",
+  "source_blob_sha": "5b93648360786682d0e8c252f6a32639e3411dd9",
   "replacements": {
     "Propagación de error en cadenas de razonamiento": "Error propagation through reasoning chains",
     "Un error en el paso 2 de 6 no se queda ahí: se amplifica a medida que los pasos siguientes construyen sobre una premisa incorrecta.": "An error at step 2 of 6 does not stay there: it is amplified as subsequent steps build on an incorrect premise.",
@@ -35,7 +35,16 @@
     "El resultado final no basta": "The final answer is not enough",
     "Un modelo puede llegar a la conclusión correcta por pasos incorrectos, o llegar a la incorrecta tras pasos aparentemente válidos. Evaluar solo el output final da una imagen incompleta de la fiabilidad.": "A model can reach the correct conclusion through incorrect steps, or an incorrect conclusion after apparently valid steps. Evaluating only the final output gives an incomplete picture of reliability.",
     "Verificación intermedia": "Intermediate verification",
-    "Estructurar el proceso en fases con checkpoints verificables reduce la propagación. Si el paso 2 se verifica antes de pasar al 3, el error se contiene. Sin verificación, el error viaja hasta el final.": "Structuring the process into phases with verifiable checkpoints reduces propagation. If step 2 is verified before moving to step 3, the error is contained. Without verification, the error travels all the way to the end."
+    "Estructurar el proceso en fases con checkpoints verificables reduce la propagación. Si el paso 2 se verifica antes de pasar al 3, el error se contiene. Sin verificación, el error viaja hasta el final.": "Structuring the process into phases with verifiable checkpoints reduces propagation. If step 2 is verified before moving to step 3, the error is contained. Without verification, the error travels all the way to the end.",
+    ">Del 15 de marzo al 10 de junio, contando ambos extremos, ¿dónde se pierde un día?<": ">From March 15 to June 10, including both dates, where does a day go missing?<",
+    ">Marzo<": ">March<",
+    ">Falta el día 15.<": ">March 15 is missing.<",
+    ">Marzo corregido<": ">March corrected<",
+    ">Del 15 al 31, ambos incluidos.<": ">March 15 through 31, inclusive.<",
+    ">Abril, mayo y junio<": ">April, May and June<",
+    ">El resto del cálculo se mantiene.<": ">The rest of the calculation stays the same.<",
+    ">El resultado pasa de 87 a 88 días al incluir el primer día.<": ">Counting the first day changes the answer from 87 to 88 days.<",
+    ">Revisar los seis pasos del cálculo<": ">Check all six steps<"
   },
   "forbidden_output_tokens": [
     "Propagación de error",

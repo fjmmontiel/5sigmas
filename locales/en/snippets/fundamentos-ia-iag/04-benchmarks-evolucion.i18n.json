@@ -1,9 +1,8 @@
 {
   "source": "snippets/fundamentos-ia-iag/04-benchmarks-evolucion.html",
-  "source_blob_sha": "49833a8be4b9e569f10ff997a4c9b7b2de2fcb95",
+  "source_blob_sha": "bd25a61a17c6a3bb9448730260dee0d1f6882af9",
   "replacements": {
     "Cómo medir el progreso hacia AGI": "How to measure progress towards AGI",
-    "Cinco dimensiones distintas: ingeniería de software, autonomía real, razonamiento general, ciencias duras de frontera e impacto científico directo. Selecciona un benchmark para explorar la evolución.": "Five different dimensions: software engineering, real autonomy, general reasoning, frontier hard sciences, and direct scientific impact. Select a benchmark to explore the evolution.",
     "Ingeniería de software real": "Real-world software engineering",
     "Horizonte de autonomía": "Autonomy horizon",
     "Razonamiento general": "General reasoning",
@@ -95,7 +94,10 @@
     "84,6%": "84.6%",
     "94,3%": "94.3%",
     "50,5%": "50.5%",
-    "48,4%": "48.4%"
+    "48,4%": "48.4%",
+    "Selecciona una prueba para ver qué tarea mide.": "Choose a benchmark to see what task it measures.",
+    " · 500 incidencias de GitHub con pruebas de validación.": " · 500 GitHub issues with validation tests.",
+    ">Qué cambia en SWE-bench Pro<": ">What changes in SWE-bench Pro<"
   },
   "forbidden_output_tokens": [
     "Cómo medir el progreso",

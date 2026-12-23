@@ -1,6 +1,6 @@
 {
   "source": "snippets/multimodalidad-iag/05-rag-envenenamiento.html",
-  "source_blob_sha": "bb6a3ede03908088274b60ac64466f4cb59d4eb1",
+  "source_blob_sha": "29b97894613c9d616c5310595b86a658b4d629f4",
   "replacements": {
     "05-rag-envenenamiento": "mm-05-rag-poisoning",
     "Envenenamiento de RAG multimodal: el ataque que persiste en el tiempo": "Multimodal RAG poisoning: the attack that persists over time",
@@ -72,7 +72,19 @@
     "Mitigación estructural": "Structural mitigation",
     "Separar estrictamente el pipeline de inferencia del mecanismo de actualización de la base de conocimiento.": "Strictly separate the inference pipeline from the knowledge-base update mechanism.",
     "Documentos de fuentes no verificadas: acceso limitado o nulo a la base indexada hasta revisión.": "Documents from unverified sources: limited or no access to the indexed knowledge base until review.",
-    "Auditoría periódica de los documentos indexados, especialmente los de mayor frecuencia de recuperación.": "Periodically audit indexed documents, especially those retrieved most frequently."
+    "Auditoría periódica de los documentos indexados, especialmente los de mayor frecuencia de recuperación.": "Periodically audit indexed documents, especially those retrieved most frequently.",
+    ">Un precio falso sigue apareciendo en las respuestas. ¿Por qué?<": ">Why does a false price keep appearing in the answers?<",
+    ">Ayer<": ">Yesterday<",
+    ">Ficha manipulada<": ">Tampered record<",
+    ">El índice conserva el precio falso.<": ">The index stores the false price.<",
+    ">Hoy<": ">Today<",
+    ">Corrección<": ">Correction<",
+    ">La tienda corrige el catálogo.<": ">The shop corrects its catalogue.<",
+    ">Al consultar<": ">At query time<",
+    ">Precio falso<": ">False price<",
+    ">El buscador todavía devuelve la ficha original.<": ">Search still returns the original record.<",
+    ">Comprueba qué versión se recuperó y cuándo se incorporó al índice.<": ">Check which version was retrieved and when it entered the index.<",
+    ">Seguir un documento desde el índice hasta la respuesta<": ">Follow a document from index to answer<"
   },
   "forbidden_output_tokens": [
     "Envenenamiento de RAG multimodal",

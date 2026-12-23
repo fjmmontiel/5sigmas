@@ -1,7 +1,7 @@
 <div class="xor-wrap" data-demo="03-problema-xor">
   <div class="xor-hd">
     <div class="xor-title">Por qué un perceptrón no puede aprender XOR</div>
-    <div class="xor-sub">Un perceptrón clasifica trazando una línea recta. XOR tiene cuatro casos dispuestos de forma que ninguna línea puede separarlos. Esa incompatibilidad es geométrica, no algorítmica.</div>
+    <div class="xor-sub">¿Puede una sola recta separar los ceros de los unos?</div>
   </div>
 
   <div class="xor-stepper">
@@ -21,8 +21,8 @@
     <!-- Paso 1: La tarea -->
     <div class="xor-panel xor-panel--active" data-p="0">
       <div class="xor-tag">XOR · La función</div>
-      <div class="xor-title-p">Separar con una línea significa: todos los 0s a un lado, todos los 1s al otro</div>
-      <div class="xor-desc">Un perceptrón clasifica trazando una línea en el plano de entrada. Para que funcione, todos los puntos de cada clase deben quedar en lados opuestos de esa línea. La función AND lo permite: sus cuatro casos tienen los 1s agrupados en una esquina. XOR no: sus 0s y sus 1s están en esquinas alternas, en diagonal.</div>
+      <div class="xor-title-p">Una recta para dos clases</div>
+      <div class="xor-desc">En AND, la recta aísla la única esquina con un 1.</div>
       <div class="xor-compare">
         <div class="xor-cmp-col">
           <div class="xor-cmp-label xor-cmp-label--ok">AND — separable ✓</div>
@@ -69,7 +69,7 @@
           </svg>
         </div>
       </div>
-      <div class="xor-bridge"><span class="xor-bl">El problema →</span><span>en AND los tres 0s están juntos y el único 1 está aislado: la línea diagonal los separa limpiamente. En XOR los 0s y los 1s se alternan en diagonal, sin ningún lado donde agruparse.</span></div>
+      <div class="xor-bridge"><span class="xor-bl">El problema →</span><span>En XOR, los unos quedan en diagonal. Al agruparlos, se cuela un cero.</span></div>
     </div>
 
     <!-- Paso 2: El perceptrón -->

@@ -1,7 +1,6 @@
 <div class="ocr-wrap" data-demo="04-ocrbench">
   <div class="ocr-hd">
     <div class="ocr-title">OCRBench v2: "leer" un documento ≠ "razonar sobre" él</div>
-    <div class="ocr-sub">Los modelos que leen texto limpio con alta precisión tropiezan ante el layout real de documentos. OCRBench v2 mide la brecha entre ambos regímenes.</div>
   </div>
 
   <div class="ocr-tabs">
@@ -12,6 +11,19 @@
 
   <!-- TAB 1: SIMPLE OCR -->
   <div class="ocr-panel" data-panel="1">
+      <div class="s5-worked" data-example="receipt">
+        <p>Un recibo permite separar tres tareas que suelen confundirse al evaluar un lector de documentos.</p>
+        <ol>
+          <li><span>Libro</span><strong>12 €</strong></li>
+          <li><span>Envío</span><strong>3 €</strong></li>
+          <li><span>Total</span><strong>15 €</strong></li>
+        </ol>
+        <p>Leer «3» exige reconocer el dígito. Identificarlo como envío exige ubicar la fila. Comprobar el total exige sumar.</p>
+      </div>
+      <details class="s5-worked-detail">
+        <summary>Ver el caso de texto horizontal y su evaluación</summary>
+        <div>
+          <div class="ocr-sub">Los modelos que leen texto limpio con alta precisión tropiezan ante el layout real de documentos. OCRBench v2 mide la brecha entre ambos regímenes.</div>
     <div class="ocr-panel-inner">
       <div class="ocr-regime">
         <div class="ocr-regime-badge ocr-regime-badge--ok">Caso resuelto</div>
@@ -68,7 +80,9 @@
         <div class="ocr-insight-text">El texto en orientación horizontal con fuente estándar está bien representado en los datos de preentrenamiento de los modelos. El modelo puede aplicar su capacidad de reconocimiento de patrones directamente sin necesitar razonar sobre estructura.</div>
       </div>
     </div>
-  </div>
+        </div>
+      </details>
+    </div>
 
   <!-- TAB 2: COMPLEX LAYOUT -->
   <div class="ocr-panel" data-panel="2" style="display:none">

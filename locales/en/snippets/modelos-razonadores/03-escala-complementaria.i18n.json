@@ -1,9 +1,8 @@
 {
   "source": "snippets/modelos-razonadores/03-escala-complementaria.html",
-  "source_blob_sha": "1c83b4b8b9330e96d3b269be471c232491076e1e",
+  "source_blob_sha": "cd6137558501c6258d1a07eaf1efa86a4e5f7eca",
   "replacements": {
     "Escala de entrenamiento y cómputo en inferencia: dos ejes distintos": "Training scale and inference compute: two distinct axes",
-    "Más parámetros y más tiempo de razonamiento mejoran el rendimiento de formas distintas y complementarias. El coste ya no depende solo del tamaño del modelo.": "More parameters and more reasoning time improve performance in different, complementary ways. Cost no longer depends only on model size.",
     "Secciones": "Sections",
     "Evidencia empírica": "Empirical evidence",
     "Dos dimensiones": "Two dimensions",
@@ -55,7 +54,9 @@
     "La elección del modelo ya no es suficiente. Hay que especificar también el presupuesto de TTC por tipo de consulta. Un modelo 7B con presupuesto alto puede superar a un 70B con presupuesto mínimo en tareas de razonamiento.": "Choosing the model is no longer enough. You also need to specify the TTC budget for each query type. A 7B model with a high budget can outperform a 70B model with a minimal budget on reasoning tasks.",
     "economía": "economics",
     "Coste por consulta impredecible": "Unpredictable per-query cost",
-    "Con TTC variable, la factura de inferencia deja de ser plana. Sin presupuestos duros por consulta, una pregunta compleja puede costar 3-10× más que una simple en el mismo sistema.": "With variable TTC, inference cost is no longer flat. Without hard per-query budgets, a complex question can cost 3–10× more than a simple one in the same system."
+    "Con TTC variable, la factura de inferencia deja de ser plana. Sin presupuestos duros por consulta, una pregunta compleja puede costar 3-10× más que una simple en el mismo sistema.": "With variable TTC, inference cost is no longer flat. Without hard per-query budgets, a complex question can cost 3–10× more than a simple one in the same system.",
+    "En AIME 2024, o1 pasa del 74 % al 83 % al combinar 64 respuestas.": "On AIME 2024, o1 goes from 74% to 83% when 64 answers are combined.",
+    ">Interpretar la diferencia y comparar con GPQA Diamond<": ">Interpret the difference and compare with GPQA Diamond<"
   },
   "forbidden_output_tokens": [
     "Escala de entrenamiento",

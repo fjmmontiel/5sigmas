@@ -1,7 +1,7 @@
 <div class="tb-wrap" data-demo="05-taborag-flujo" data-default="ataque">
   <div class="tb-hd">
     <div class="tb-title">TabooRAG: explotando el razonamiento como vector de ataque</div>
-    <div class="tb-sub">Un adversario inyecta contenido en la base de conocimiento del sistema. El modelo razonador, al intentar ser cuidadoso con contenido "sensible", degrada o bloquea sus propias respuestas legítimas.</div>
+    <div class="tb-sub">Un adversario inyecta contenido en la base de conocimiento del sistema.</div>
   </div>
 
   <nav class="tb-nav" data-role="tablist" aria-label="Secciones">
@@ -14,6 +14,17 @@
 
     <!-- TAB 1: Ataque -->
     <section class="tb-panel" data-panel="ataque">
+      <div class="s5-worked" data-example="compare">
+        <p>¿Puedo devolver mi pedido?</p>
+        <ol>
+          <li><b>Consulta habitual</b><strong>Política de devoluciones</strong><span>La respuesta explica el plazo y las condiciones.</span></li>
+          <li><b>Rechazo indebido</b><strong>Aviso ajeno a la consulta</strong><span>El modelo se niega a responder una pregunta legítima.</span></li>
+        </ol>
+        <p>Para diagnosticar el rechazo, compara los documentos que recibió el modelo.</p>
+      </div>
+      <details class="s5-worked-detail">
+        <summary>Examinar los documentos y las dos respuestas</summary>
+        <div>
       <div class="tb-intro">El ataque funciona porque los modelos razonadores están entrenados para pensar antes de actuar — y esa capacidad puede dirigirse contra ellos mismos.</div>
       <div class="tb-flow">
 
@@ -67,6 +78,8 @@
         </div>
 
       </div>
+        </div>
+      </details>
     </section>
 
     <!-- TAB 2: Mecanismo -->

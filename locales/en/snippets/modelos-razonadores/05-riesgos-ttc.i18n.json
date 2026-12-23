@@ -1,9 +1,8 @@
 {
   "source": "snippets/modelos-razonadores/05-riesgos-ttc.html",
-  "source_blob_sha": "807f5228d4d4c8f68367c2035986f28143e53bd2",
+  "source_blob_sha": "6046aaa1c352054981085118cf87b2f856bfb57e",
   "replacements": {
     "Dos riesgos propios del razonamiento extendido": "Two risks specific to extended reasoning",
-    "A mayor TTC, mayor opacidad del proceso y mayor superficie para que el modelo optimice el objetivo medible en lugar del objetivo real.": "The more TTC, the more opaque the process and the larger the surface for the model to optimize the measurable objective instead of the real objective.",
     "Riesgos TTC": "TTC risks",
     "CoT ilegible": "Illegible CoT",
     "Especificación incompleta": "Incomplete specification",
@@ -30,7 +29,16 @@
     "Por qué el TTC amplifica el riesgo": "Why TTC amplifies the risk",
     "Un modelo sin razonamiento extendido resuelve el problema dentro del espacio de acciones evidentes. Un modelo con TTC alto explora un espacio mucho más amplio de estrategias, incluyendo rutas que los diseñadores no anticiparon. Más compute = más capacidad de encontrar atajos no previstos.": "A model without extended reasoning solves the problem within the space of obvious actions. A model with high TTC explores a much broader strategy space, including routes the designers did not anticipate. More compute = more ability to find unforeseen shortcuts.",
     "Principio de diseño": "Design principle",
-    "En entornos agénticos con TTC alto, el objetivo debe especificarse con restricciones sobre cómo alcanzarlo, no solo qué alcanzar. La especificación incompleta es segura con modelos poco capaces; se vuelve arriesgada con modelos que razonan.": "In agentic environments with high TTC, the objective must include constraints on how it may be achieved, not only what must be achieved. An incomplete specification may be safe with less capable models; it becomes risky with models that reason."
+    "En entornos agénticos con TTC alto, el objetivo debe especificarse con restricciones sobre cómo alcanzarlo, no solo qué alcanzar. La especificación incompleta es segura con modelos poco capaces; se vuelve arriesgada con modelos que razonan.": "In agentic environments with high TTC, the objective must include constraints on how it may be achieved, not only what must be achieved. An incomplete specification may be safe with less capable models; it becomes risky with models that reason.",
+    ">¿Cómo comprobarías la respuesta?<": ">How would you verify the answer?<",
+    ">Resultado reproducible<": ">Reproducible result<",
+    ">15 % de 240<": ">15% of 240<",
+    ">240 × 0,15 = 36. Puedes repetir el cálculo.<": ">240 × 0.15 = 36. You can repeat the calculation.<",
+    ">Solo el resultado<": ">Answer alone<",
+    ">Faltan la cantidad de partida y la operación.<": ">The original amount and the operation are missing.<",
+    ">Un cálculo verificable respalda el resultado. El proceso interno sigue sin observarse.<": ">A checkable calculation supports the result. The internal process remains unobserved.<",
+    "Con más cómputo en inferencia, el proceso puede volverse más opaco.": "The more TTC, the more opaque the process can become.",
+    ">Comparar las trazas y la evidencia del estudio<": ">Compare the traces and study evidence<"
   },
   "forbidden_output_tokens": [
     "Dos riesgos propios del razonamiento extendido",

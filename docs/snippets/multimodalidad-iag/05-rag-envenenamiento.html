@@ -1,7 +1,6 @@
 <div class="rgp-wrap" data-demo="05-rag-envenenamiento">
   <div class="rgp-hd">
     <div class="rgp-title">Envenenamiento de RAG multimodal: el ataque que persiste en el tiempo</div>
-    <div class="rgp-sub">Un documento malicioso indexado en la base de conocimiento altera las respuestas de todas las consultas futuras que lo recuperen. A diferencia de la prompt injection, el ataque no afecta a una sesión — afecta a la base compartida.</div>
   </div>
 
   <div class="rgp-tabs">
@@ -12,6 +11,19 @@
 
   <!-- TAB 1: RAG normal -->
   <div class="rgp-panel" data-panel="1">
+      <div class="s5-worked" data-example="chain">
+        <p>Un precio falso sigue apareciendo en las respuestas. ¿Por qué?</p>
+        <ol>
+          <li><b>Ayer</b><strong>Ficha manipulada</strong><span>El índice conserva el precio falso.</span></li>
+          <li><b>Hoy</b><strong>Corrección</strong><span>La tienda corrige el catálogo.</span></li>
+          <li><b>Al consultar</b><strong>Precio falso</strong><span>El buscador todavía devuelve la ficha original.</span></li>
+        </ol>
+        <p>Comprueba qué versión se recuperó y cuándo se incorporó al índice.</p>
+      </div>
+      <details class="s5-worked-detail">
+        <summary>Seguir un documento desde el índice hasta la respuesta</summary>
+        <div>
+          <div class="rgp-sub">Un documento malicioso indexado en la base de conocimiento altera las respuestas de todas las consultas futuras que lo recuperen. A diferencia de la prompt injection, el ataque no afecta a una sesión — afecta a la base compartida.</div>
     <div class="rgp-section-label">Flujo de recuperación aumentada sin documentos maliciosos</div>
     <div class="rgp-flow">
       <div class="rgp-fstep rgp-fstep--query">
@@ -46,7 +58,9 @@
     <div class="rgp-note">
       <span class="rgp-note-label">Condición de seguridad —</span> la calidad de las respuestas del sistema depende directamente de la calidad e integridad de los documentos indexados. Si la base está limpia, las respuestas son fiables.
     </div>
-  </div>
+        </div>
+      </details>
+    </div>
 
   <!-- TAB 2: RAG envenenado -->
   <div class="rgp-panel" data-panel="2" style="display:none">

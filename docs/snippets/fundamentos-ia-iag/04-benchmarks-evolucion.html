@@ -2,7 +2,7 @@
 
   <div class="bev-hd">
     <div class="bev-title">Cómo medir el progreso hacia AGI</div>
-    <div class="bev-sub">Cinco dimensiones distintas: ingeniería de software, autonomía real, razonamiento general, ciencias duras de frontera e impacto científico directo. Selecciona un benchmark para explorar la evolución.</div>
+    <div class="bev-sub">Selecciona una prueba para ver qué tarea mide.</div>
   </div>
 
   <div class="bev-tabs" role="tablist">
@@ -36,7 +36,7 @@
   <!-- ======================== PANEL: SWE-bench ======================== -->
   <div class="bev-panel" data-panel="swe">
     <div class="bev-panel-intro">
-      <strong>SWE-bench Verified</strong> — 500 bugs reales de GitHub. Un modelo autónomo lee el repo, identifica el fallo y genera el parche correcto, sin ver los tests de validación. Mide ingeniería de software real, no completar código en un IDE.
+      <strong>SWE-bench Verified</strong> · 500 incidencias de GitHub con pruebas de validación.
     </div>
     <div class="bev-chart">
       <div class="bev-bars">
@@ -57,13 +57,21 @@
           <div class="bev-bar-track bev-bar-track--human"><div class="bev-bar-fill bev-bar-fill--human" style="--pct:100"><span class="bev-bar-val">~100%</span></div></div>
         </div>
       </div>
-      <div class="bev-tag-row">
+      <details class="s5-worked-detail">
+        <summary>Qué cambia en SWE-bench Pro</summary>
+        <div>
+<div class="bev-panel-intro">
+      <strong>SWE-bench Verified</strong> — 500 bugs reales de GitHub. Un modelo autónomo lee el repo, identifica el fallo y genera el parche correcto, sin ver los tests de validación. Mide ingeniería de software real, no completar código en un IDE.
+    </div>
+<div class="bev-tag-row">
         <div class="bev-tag bev-tag--warn">SWE-bench Pro (2025-2026) · variante más dura · modelos actuales ~30-40% — el benchmark sube cuando el anterior se satura</div>
       </div>
       <div class="bev-insight">
         <div class="bev-insight-icon">↑</div>
         <div>De 1,7% en 2023 a 76,8% en feb 2026 — en menos de tres años. Números con mini-SWE-agent v2 (evaluación estándar). El campo migra ahora a <em>SWE-bench Pro</em> donde los scores vuelven a caer (30-55%), señal de que los benchmarks se saturan antes de que el problema real esté resuelto.</div>
       </div>
+        </div>
+      </details>
     </div>
     <div class="bev-source">Fuente: swebench.com · leaderboard oficial mini-SWE-agent v2.0.0 (feb 2026)</div>
   </div>

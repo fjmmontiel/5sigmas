@@ -1,6 +1,6 @@
 {
   "source": "snippets/multimodalidad-iag/03-tokenizacion-discreta.html",
-  "source_blob_sha": "c4f1ff2a6e384752c116a471081053d7cc973827",
+  "source_blob_sha": "beab34c4ff5ce24b1a43b72a7eeee3c9b1c6d4d6",
   "replacements": {
     "03-tokenizacion-discreta": "mm-03-discrete-tokens",
     "Tokenización nativa en la práctica": "Native tokenization in practice",
@@ -52,7 +52,17 @@
     "Encoder": "Encoder",
     "Codebook": "Codebook",
     "Tokens": "Tokens",
-    "Visual": "Visual"
+    "Visual": "Visual",
+    ">¿Cómo se convierte un fragmento de imagen en un token que se pueda combinar con texto?<": ">How does an image patch become a token that can sit alongside text?<",
+    ">Recorte<": ">Patch<",
+    ">Píxeles<": ">Pixels<",
+    ">El codificador resume su patrón en un vector.<": ">The encoder represents the pattern as a vector.<",
+    ">Diccionario<": ">Codebook<",
+    ">El vector se parece más a la entrada 1.<": ">Entry 1 is the closest match.<",
+    ">Secuencia<": ">Sequence<",
+    ">El modelo recibe el índice de esa entrada.<": ">The model receives the index of that entry.<",
+    ">Dos recortes parecidos pueden compartir código y perder diferencias de detalle.<": ">Similar patches can share a code and lose fine distinctions.<",
+    ">Ver el recorrido en VQ-VAE y compararlo con un conector<": ">Trace the VQ-VAE path and compare it with a connector<"
   },
   "forbidden_output_tokens": [
     "Tokenización nativa en la práctica",

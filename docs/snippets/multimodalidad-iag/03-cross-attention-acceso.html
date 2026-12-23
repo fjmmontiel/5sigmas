@@ -1,7 +1,6 @@
 <div class="cxa-wrap" data-demo="03-cross-attention-acceso">
   <div class="cxa-hd">
     <div class="cxa-title">Cuándo accede el modelo a la imagen</div>
-    <div class="cxa-sub">La diferencia clave entre encoder-conector y cross-attention no está en la arquitectura sino en el momento del acceso: una procesa la imagen una sola vez antes de generar; la otra la consulta en cada capa durante toda la generación.</div>
   </div>
 
   <div class="cxa-tabs">
@@ -11,7 +10,24 @@
 
   <!-- TAB 1: Fixed representation -->
   <div class="cxa-panel" data-panel="1">
-
+      <div class="s5-worked" data-example="glasses">
+        <p>Una foto muestra dos vasos. El usuario pregunta cuál está más lleno.</p>
+        <svg class="s5-glasses" viewBox="0 0 188 62" aria-hidden="true" focusable="false">
+          <g fill="var(--accent)" opacity=".8"><path d="M52 24H83L80 50H55Z"/><path d="M108 38H135L134 50H109Z"/></g>
+          <path d="M48 9H87L82 53H53ZM102 9H141L136 53H107Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M32 24H94M94 38H157" stroke="currentColor" stroke-dasharray="3 3"/>
+        </svg>
+        <ol>
+          <li><b>Antes de responder</b><strong>Imagen</strong><span>El codificador representa los dos vasos.</span></li>
+          <li><b>Al conectar</b><strong>Vectores visuales</strong><span>El conector los adapta al modelo de lenguaje.</span></li>
+          <li><b>Al generar</b><strong>Comparación</strong><span>Cada palabra puede atender a distintos vectores ya calculados.</span></li>
+        </ol>
+        <p>Si se pierde el nivel del agua al codificar, releer esos vectores no lo recupera.</p>
+      </div>
+      <details class="s5-worked-detail">
+        <summary>Ver qué información queda disponible en cada paso</summary>
+        <div>
+          <div class="cxa-sub">La diferencia clave entre encoder-conector y cross-attention no está en la arquitectura sino en el momento del acceso: una procesa la imagen una sola vez antes de generar; la otra la consulta en cada capa durante toda la generación.</div>
     <!-- Pre-gen flow -->
     <div class="cxa-section cxa-section--pre">
       <div class="cxa-stag">Pre-generación — la imagen se procesa una sola vez</div>
@@ -62,7 +78,9 @@
       <div class="cxa-il">Limitación en razonamiento visual fino</div>
       Si el modelo necesita verificar un detalle espacial durante la generación, no puede. Toda la información visual disponible estaba ya en el blob fijo capturado antes del primer token generado.
     </div>
-  </div>
+        </div>
+      </details>
+    </div>
 
   <!-- TAB 2: Dynamic cross-attention -->
   <div class="cxa-panel" data-panel="2" style="display:none">

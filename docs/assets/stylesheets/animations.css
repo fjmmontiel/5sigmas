@@ -1023,13 +1023,30 @@
 .md-typeset .xor-plot .xor-pt--1 { fill: #006955; }
 .md-typeset .xor-cmp-col :is(.xor-tick,.xor-ax-lbl,.xor-qmark) { fill: var(--md-default-fg-color); }
 .md-typeset .xor-cmp-col :is(.xor-axis,.xor-sep-ok) { stroke: var(--md-default-fg-color); }
-@media (max-width: 600px) {
-  .md-typeset .xor-stepper { flex-wrap: wrap; gap: 8px; padding: 10px; }
-  .md-typeset .xor-step { flex: 1 1 72px; max-width: none; }
+/* Keep the two 170-unit plots large enough for axis labels. */
+@media (max-width: 700px) {
+  .md-typeset .xor-wrap { gap: 10px; }
+  .md-typeset .xor-card { padding: 10px; }
+  .md-typeset .xor-compare { grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 8px; }
+  .md-typeset .xor-cmp-col { padding: 8px; justify-items: center; }
+  .md-typeset .xor-cmp-col .xor-plot { max-width: 174px; margin-bottom: 16px; }
+  .md-typeset .xor-cmp-col .xor-plot text:not(.xor-qmark) { font-size: 13px; }
+  .md-typeset .xor-stepper { flex-wrap: wrap; padding: 8px 4px; gap: 6px; }
+  .md-typeset .xor-step { flex: 1 1 68px; max-width: none; }
   .md-typeset .xor-con { display: none; }
+  .md-typeset .xor-panel--active { gap: 8px; }
+}
+@media (max-width: 600px) {
   .md-typeset .xor-step--active .xor-dot { background: #3156d3; }
   .md-typeset .xor-bridge { display: grid; grid-template-columns: 1fr; gap: 5px; }
-  .md-typeset .xor-card { padding: 14px 10px; }
+}
+
+/* Keep both captions off the network paths, with TURN centred under its node. */
+.md-typeset .s5v-network-topology [data-network-path="webrtc-direct"] + text { transform: translateY(-9px); }
+.md-typeset .s5v-network-topology .s5v-network-topology__relay-text { transform: translate(80px, -51px); }
+.md-typeset .s5v-network-topology [data-network-node="turn-relay"] + text {
+  text-anchor: middle;
+  transform: translateX(26px);
 }
 
 /* Leave space between the captions at each trust boundary. */
@@ -1050,4 +1067,149 @@
     grid-template-columns: minmax(0, 1fr);
   }
   .md-typeset :is(.rep-wrap,.bev-wrap,.s5v-turn-evidence-graph__mobile,.memprop__map) > * { min-width: 0; }
+}
+
+/* Worked examples stay in the selected tab, alongside the full explanation. */
+.md-typeset .s5-worked {
+  --ink: #1a304f;
+  --accent: #244bc6;
+  --paper: #f4f7fc;
+  --rule: #cdd7e8;
+  --result: #056553;
+  background: var(--paper);
+  color: var(--ink);
+  padding: clamp(12px, 3vw, 22px);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+[data-md-color-scheme="slate"] .md-typeset .s5-worked {
+  --ink: #f2f5fc;
+  --paper: #17243b;
+  --rule: #425477;
+  --accent: #aec4ff;
+  --result: #76e3cb;
+}
+.md-typeset .s5-worked > p { margin: 0; color: inherit; }
+.md-typeset .s5-worked > ol {
+  margin: 1em 0;
+  padding: 0;
+  display: grid;
+  gap: 1px;
+  list-style: none;
+  background: var(--rule);
+  border-block: 1px solid var(--rule);
+}
+.md-typeset .s5-worked > ol > li {
+  position: relative;
+  margin: 0;
+  padding: .8em 0;
+  background: var(--paper);
+  display: grid;
+  align-content: start;
+  gap: .25em;
+}
+.md-typeset .s5-worked li > b { font-size: 13px; color: var(--accent); }
+.md-typeset .s5-worked li > strong { font-size: 1.16em; line-height: 1.2; color: inherit; }
+.md-typeset .s5-worked li > span { font-size: 14px; }
+.md-typeset .s5-worked > p:last-child { color: var(--result); font-weight: 650; }
+.md-typeset .s5-worked[data-example="chain"] li { padding-left: 1.55em; }
+.md-typeset .s5-worked[data-example="chain"] li::before {
+  content: "";
+  position: absolute;
+  top: 1em;
+  left: 1px;
+  width: .75em;
+  height: .75em;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+}
+.md-typeset .s5-worked[data-example="chain"] li:last-child::before { background: var(--result); border-color: var(--result); }
+.md-typeset .s5-worked[data-example="chain"] li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 2em;
+  bottom: .28em;
+  left: .4em;
+  border-left: 2px solid var(--rule);
+}
+.md-typeset .s5-worked[data-example="calendar"] strong { font-variant-numeric: tabular-nums; }
+.md-typeset .s5-worked[data-example="calendar"] li:nth-child(2) strong { color: var(--result); }
+.md-typeset .s5-worked[data-example="receipt"] li {
+  grid-template-columns: minmax(0, 1fr) auto;
+  font-variant-numeric: tabular-nums;
+}
+.md-typeset .s5-worked[data-example="receipt"] li:last-child { border-top: 2px solid; }
+.md-typeset .s5-worked[data-example="codebook"] li:nth-child(2) strong {
+  width: fit-content;
+  white-space: pre;
+  word-spacing: .22em;
+  color: var(--accent);
+}
+.md-typeset details.s5-worked-detail {
+  margin: .55rem 0 0;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  background: var(--md-default-bg-color);
+  box-shadow: none;
+  padding: 0;
+  border-radius: 10px;
+}
+.md-typeset details.s5-worked-detail > summary {
+  display: list-item;
+  color: var(--md-default-fg-color);
+  background: transparent;
+  list-style: disclosure-closed inside;
+  font-size: 14px;
+  line-height: 1.4;
+  min-height: 44px;
+  padding: 12px;
+  cursor: pointer;
+  margin: 0;
+}
+.md-typeset details.s5-worked-detail[open] > summary { list-style-type: disclosure-open; }
+.md-typeset details.s5-worked-detail > summary::before,
+.md-typeset details.s5-worked-detail > summary::after { display: none; }
+.md-typeset details.s5-worked-detail > summary:focus-visible { outline: 2px solid var(--md-accent-fg-color); }
+.md-typeset details.s5-worked-detail > div { display: grid; gap: 12px; padding: 8px; grid-template-columns: minmax(0,1fr); }
+@media (min-width: 760px) {
+  .md-typeset .s5-worked[data-example="compare"] ol { grid-auto-columns: minmax(0,1fr); grid-auto-flow: column; }
+  .md-typeset .s5-worked[data-example="compare"] li { padding: .85em; }
+}
+/* Give explanatory text its own reading size on a phone. Keep plot labels,
+   axis ticks and compact controls at the size of their respective diagrams. */
+@media (max-width: 700px) {
+  .md-typeset [data-demo][class*="-wrap"] :is(
+    div[class$="-sub"], div[class$="-intro"], div[class$="-note"],
+    div[class$="-desc"], div[class$="-body"], div[class$="-text"],
+    p[class$="-sub"], p[class$="-intro"], p[class$="-desc"], p[class$="-note"],
+    .sy-bubble, .ha-card-detail, .ha-footnote, .kk-country-why, .bn-select-result,
+    .cof-step, .les-insight-a, .les-ex-out, .mem-lane-verdict, .tf-model-verdict,
+    .sga-flow-quote, .sga-flow-result, .rob-ex, .inv-bridge p, .nlp-bridge p
+  ):not(button *, [role="tab"] *, svg *, .lat-bands *, .inv-cycle *, .alg-contrast *, .emb-sub) {
+    font-size: 15px;
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+}
+
+@media (max-width: 700px) {
+  .md-typeset .aix-sec { padding: .8rem; }
+  .md-typeset .aix-sec :is(small, .aix-sec-blocked span) {
+    font-size: 15px;
+    line-height: 1.5;
+    opacity: 1;
+  }
+  .md-typeset .aix-sec .aix-sec-path { gap: .45rem; }
+  .md-typeset .aix-sec :is(.aix-sec-gate, .aix-sec-node) { gap: .15rem; padding: .5rem .65rem; }
+  .md-typeset .aix-sec :is(.aix-sec-blocked, .aix-sec-feedback) { gap: .18rem; }
+}
+.md-typeset .s5-worked > svg {
+  display: block;
+  width: min(100%, 290px);
+  height: auto;
+  margin: 14px auto 0;
+}
+.md-typeset .s5-worked[data-example="glasses"] li {
+  grid-template-columns: minmax(0, 1fr);
 }

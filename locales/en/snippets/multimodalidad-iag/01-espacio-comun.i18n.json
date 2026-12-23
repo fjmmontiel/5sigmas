@@ -1,6 +1,6 @@
 {
   "source": "snippets/multimodalidad-iag/01-espacio-comun.html",
-  "source_blob_sha": "fb2b4082bb7e9921f5f2a18f8eb11ad7c5c604fd",
+  "source_blob_sha": "6a4bc3e16f033f985f2b6165778f42b24b27ce19",
   "replacements": {
     "01-espacio-comun": "mm-01-common-space",
     "Integrar modalidades sin reducirlas demasiado pronto": "Integrating modalities without reducing them too early",
@@ -50,7 +50,18 @@
     "Una respuesta estadísticamente plausible puede estar mal sustentada en la señal perceptiva. OCRBench v2 y MMAU revelan ese límite de forma sistemática en documentos y audio.": "A statistically plausible answer can be poorly supported by the perceptual signal. OCRBench v2 and MMAU expose this limitation systematically in documents and audio.",
     "any-to-any ≠ realidad": "any-to-any ≠ reality",
     "Asimetría": "Asymmetry",
-    "La aspiración es any-to-any. El estado real en 2026: fuerte en embeddings y descripción visual, variable en generación, limitado en audio experto, desigual en vídeo.": "The aspiration is any-to-any. The actual state in 2026: strong in embeddings and visual description, variable in generation, limited in expert audio, uneven in video."
+    "La aspiración es any-to-any. El estado real en 2026: fuerte en embeddings y descripción visual, variable en generación, limitado en audio experto, desigual en vídeo.": "The aspiration is any-to-any. The actual state in 2026: strong in embeddings and visual description, variable in generation, limited in expert audio, uneven in video.",
+    ">Dos personas dicen «de acuerdo». ¿Qué necesita conservar el sistema para interpretar la respuesta?<": ">Two people say “okay”. What must the system retain to interpret their reply?<",
+    ">Transcripción<": ">Transcript<",
+    ">Palabras<": ">Words<",
+    ">Permite buscar la frase exacta.<": ">Useful for finding the exact phrase.<",
+    ">Entonación<": ">Intonation<",
+    ">Permite oír la duda o el énfasis.<": ">Reveals hesitation or emphasis.<",
+    ">Audio y vídeo<": ">Audio and video<",
+    ">Sincronía<": ">Timing<",
+    ">Permite asociar una pausa con un gesto.<": ">Connects a pause to a gesture.<",
+    ">La tarea determina qué se pierde al convertirlo todo en texto.<": ">The task determines which details matter when everything becomes text.<",
+    ">Comparar las tres estrategias de integración<": ">Compare the three integration strategies<"
   },
   "forbidden_output_tokens": [
     "Integrar modalidades",
