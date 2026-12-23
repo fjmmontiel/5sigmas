@@ -557,7 +557,7 @@
   [data-s5-model-explorer] :is(.s5-tool-field-grid,.s5-model-kpis) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
   [data-s5-model-explorer] .s5-tool-field:has(select) { grid-column: 1/-1; }
   [data-s5-model-explorer] .s5-tool-actions { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .3rem; }
-  [data-s5-model-explorer] .s5-tool-action { padding: .3rem .1rem; font-size: .68rem; scroll-margin-block: 5rem; }
+  [data-s5-model-explorer] .s5-tool-action { padding: .3rem .1rem; font-size: .68rem; }
   [data-s5-model-explorer] .s5-tool-field { display: flex; flex-direction: column; justify-content: flex-end; }
   [data-s5-model-explorer] .s5-tool-field label { font-size: .69rem; }
   [data-s5-model-explorer] .s5-tool-field :is(input,select) { width: 100%; padding-inline: .35rem; min-width: 0; }
@@ -565,4 +565,6 @@
   [data-s5-model-explorer] .s5-model-table-section { margin-top: 1.4rem; }
 }
 
-[data-s5-model-explorer] .s5-tool-controls { position: static; }
+/* These forms can exceed the viewport. Let the final actions scroll clear of fixed controls. */
+:is([data-s5-llm-calculator], [data-s5-model-explorer]) .s5-tool-controls { position: static; }
+:is([data-s5-llm-calculator], [data-s5-model-explorer]) .s5-tool-action { scroll-margin-block: 5rem; }
