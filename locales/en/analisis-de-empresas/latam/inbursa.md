@@ -24,7 +24,7 @@ For someone visiting a branch, opening an account may end when they can actually
 
 What a machine can read
 
-Consider proof of address. In its [Cuenta efe brochure](https://www.inbursa.com/sites/gfi/document/folleto-cuenta-efe.pdf#page=1), Inbursa asks for a document no more than three months old. Automated reading can extract an address and a date. Before accepting that date, the process must establish whether it refers to issue, billing period or payment deadline.
+Consider proof of address. In its [Cuenta efe requirements](https://apps.inbursa.com/PrInMo/PrInMoCuEf1.html), Inbursa asks for a document no more than three months old. Automated reading can extract an address and a date. Before accepting that date, the process must establish whether it refers to issue, billing period or payment deadline.
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/fechas.html", anim_shell="on") }}
 
@@ -42,7 +42,7 @@ A branch with a hundred completed applications and twenty abandoned ones can rep
 
 Testing the supplier’s figure
 
-The [financial group’s annual report](https://www.inbursa.com/sites/gfi/document/gfi-anual2025.pdf#page=59) records a loan portfolio of 516,158 million Mexican pesos at the end of 2025 and an operating efficiency ratio of 17.4%. Both cover activities well beyond opening accounts. The 96% comes from Apoint’s published case, which lacks the product-level timing series needed to reproduce the calculation.
+The [group’s 2025 year-end filing with the Mexican Stock Exchange](https://www.bmv.com.mx/docs-pub/infingps/infingps_1529263_2025-04_1.pdf#page=10) records a loan portfolio of 516,158 million Mexican pesos at the end of 2025 and an operating efficiency ratio of 17.4%. Both cover activities well beyond opening accounts. The 96% comes from Apoint’s published case, which lacks the product-level timing series needed to reproduce the calculation.
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/coste.html", anim_shell="on") }}
 

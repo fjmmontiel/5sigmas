@@ -35,13 +35,13 @@ video_chapters:
 
 «He dado la orden y mi proveedor sigue sin cobrar». El mensaje podría llegar a las once de la noche desde una empresa con dos personas autorizadas a firmar. Una respuesta rápida ayuda si explica el siguiente paso. Puede causar un segundo problema si lleva a alguien a repetir una orden que ya estaba en curso.
 
-En la [reunión con analistas del 7 de agosto de 2026](https://sbi.bank.in/documents/17836/41362884/13082026_Transcript%2B-%2BSBI%2BQ1FY27%2BAnalyst%2BMeet.pdf/07f2a40e-4bd3-9d29-974f-db66300ca88f?download=true&t=1786614208399&version=1.0#page=3), State Bank of India presentó YONO Ji como un asistente de IA disponible a todas horas en YONO Business. En la misma intervención habló de integrar servicios de financiación del comercio y de aplicar IA a su tramitación. Son iniciativas relacionadas dentro de la banca de empresas. El anuncio no establece que el asistente pueda firmar pagos por un apoderado.
+En la [reunión con analistas del 7 de agosto de 2026, transcrita en QuarterMark](https://quartermark.in/companies/SBIN/earnings-calls/Q1-FY27/transcript?doc=transcript), State Bank of India presentó YONO Ji como un asistente de IA disponible a todas horas en YONO Business. En la misma intervención habló de integrar servicios de financiación del comercio y de aplicar IA a su tramitación. Son iniciativas relacionadas dentro de la banca de empresas. El anuncio no establece que el asistente pueda firmar pagos por un apoderado.
 
 {{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/roles.html", anim_shell="on") }}
 
 ## La escala que importa a las once de la noche
 
-Según la [serie financiera de SBI](https://sbi.bank.in/en/web/investor-relations/sbi-financial-highlights-past-5), los depósitos pasaron de 5.382.190 a 5.975.642 crore de rupias entre los ejercicios 2025 y 2026. El crédito pasó de 4.163.312 a 4.877.895 crore y el beneficio neto anual, de 70.901 a 80.032 crore. Un crore equivale a diez millones. Los depósitos son saldos en una fecha y el beneficio se genera durante todo el ejercicio.
+Según la [memoria de SBI de 2025-26, reproducida por BankTrack](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=10), los depósitos pasaron de 5.382.190 a 5.975.642 crore de rupias entre los ejercicios 2025 y 2026. El crédito pasó de 4.163.312 a 4.877.895 crore y el beneficio neto anual, de 70.901 a 80.032 crore. Un crore equivale a diez millones. Los depósitos son saldos en una fecha y el beneficio se genera durante todo el ejercicio.
 
 {{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/banco.html", anim_shell="on") }}
 

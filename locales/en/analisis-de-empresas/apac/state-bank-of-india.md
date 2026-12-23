@@ -18,13 +18,13 @@ video_takeaways:
 
 “I submitted the payment and my supplier still hasn’t received it.” That message might arrive at eleven at night from a company with two authorised signatories. A quick reply helps if it explains the next step. It can cause a second problem if it prompts someone to repeat an order already in progress.
 
-At its [7 August 2026 analyst meeting](https://sbi.bank.in/documents/17836/41362884/13082026_Transcript%2B-%2BSBI%2BQ1FY27%2BAnalyst%2BMeet.pdf/07f2a40e-4bd3-9d29-974f-db66300ca88f?download=true&t=1786614208399&version=1.0#page=3), State Bank of India described YONO Ji as a round-the-clock AI assistant on YONO Business. The bank also discussed integrating trade finance services and using AI in trade processing. These initiatives sit alongside one another in business banking. The announcement does not establish that the assistant can sign off payments for an authorised user.
+At its [7 August 2026 analyst meeting, transcribed on QuarterMark](https://quartermark.in/companies/SBIN/earnings-calls/Q1-FY27/transcript?doc=transcript), State Bank of India described YONO Ji as a round-the-clock AI assistant on YONO Business. The bank also discussed integrating trade finance services and using AI in trade processing. These initiatives sit alongside one another in business banking. The announcement does not establish that the assistant can sign off payments for an authorised user.
 
 {{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/roles.html", anim_shell="on") }}
 
 ## The scale that matters at eleven at night
 
-According to [SBI’s five-year figures](https://sbi.bank.in/en/web/investor-relations/sbi-financial-highlights-past-5), deposits rose from 5,382,190 to 5,975,642 crore rupees between FY2025 and FY2026. Advances went from 4,163,312 to 4,877,895 crore and annual net profit from 70,901 to 80,032 crore. One crore is ten million. Deposits are measured at a point in time while profit accrues over a year.
+According to [SBI’s 2025–26 annual report, hosted by BankTrack](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=10), deposits rose from 5,382,190 to 5,975,642 crore rupees between FY2025 and FY2026. Advances went from 4,163,312 to 4,877,895 crore and annual net profit from 70,901 to 80,032 crore. One crore is ten million. Deposits are measured at a point in time while profit accrues over a year.
 
 {{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/banco.html", anim_shell="on") }}
 

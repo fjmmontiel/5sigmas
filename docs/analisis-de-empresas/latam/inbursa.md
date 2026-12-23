@@ -41,7 +41,7 @@ Para la persona que llega a la sucursal, abrir una cuenta puede terminar cuando 
 
 ## Qué puede leer una máquina
 
-Pensemos en el comprobante de domicilio. En el [folleto de Cuenta efe](https://www.inbursa.com/sites/gfi/document/folleto-cuenta-efe.pdf#page=1), Inbursa pide que tenga una antigüedad máxima de tres meses. La lectura automática puede recuperar una dirección y una fecha. Antes de dar por buena esa fecha hay que determinar si corresponde a la emisión del recibo, al periodo facturado o al vencimiento del pago.
+Pensemos en el comprobante de domicilio. En los [requisitos de Cuenta efe](https://apps.inbursa.com/PrInMo/PrInMoCuEf1.html), Inbursa pide que tenga una antigüedad máxima de tres meses. La lectura automática puede recuperar una dirección y una fecha. Antes de dar por buena esa fecha hay que determinar si corresponde a la emisión del recibo, al periodo facturado o al vencimiento del pago.
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/fechas.html", anim_shell="on") }}
 
@@ -59,7 +59,7 @@ Una oficina con cien aperturas completas y veinte abandonos puede presentar un t
 
 ## Cómo contrastar la cifra del proveedor
 
-El [informe anual del grupo financiero](https://www.inbursa.com/sites/gfi/document/gfi-anual2025.pdf#page=59) recoge una cartera de crédito de 516.158 millones de pesos mexicanos al cierre de 2025 y un indicador de eficiencia operativa del 17,4 %. Ambas cifras cubren actividades que van mucho más allá de la apertura de cuentas. El 96 % corresponde al caso publicado por Apoint y carece en ese documento de una serie de tiempos por producto que permita reproducir el cálculo.
+El [informe de cierre de 2025 presentado a la Bolsa Mexicana de Valores](https://www.bmv.com.mx/docs-pub/infingps/infingps_1529263_2025-04_1.pdf#page=10) recoge una cartera de crédito de 516.158 millones de pesos mexicanos al cierre de 2025 y un indicador de eficiencia operativa del 17,4 %. Ambas cifras cubren actividades que van mucho más allá de la apertura de cuentas. El 96 % corresponde al caso publicado por Apoint y carece en ese documento de una serie de tiempos por producto que permita reproducir el cálculo.
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/coste.html", anim_shell="on") }}
 
