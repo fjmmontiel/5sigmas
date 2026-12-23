@@ -2,10 +2,16 @@
 from __future__ import annotations
 import json
 import re
+import sys
 from html import escape
 from pathlib import Path
 import yaml
 from mkdocs.utils.meta import get_data
+
+HOOKS_DIR = Path(__file__).resolve().parent
+if str(HOOKS_DIR) not in sys.path:
+    sys.path.insert(0, str(HOOKS_DIR))
+from video_covers import illustrated_cover
 
 ROOT = Path(__file__).resolve().parents[1]
 CURRICULUM = json.loads((ROOT / 'hooks/series_curriculum.json').read_text(encoding='utf-8'))
@@ -98,7 +104,7 @@ def cover(s, small=False):
     return f'<svg class="sx-cover" viewBox="0 0 340 184" role="img" aria-label="{esc(s["title"])}"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{art}</g></svg>'
 
 def card_visual(s, label):
-    """Editorial series cover built from the already-published GOLDEN presentation poster/video."""
+    """Use the chapter illustration as the cover while retaining the original video preview."""
     intro=s.get('intro') or {}
     source=intro if intro.get('poster') else next((entry for entry in s.get('entries',[]) if entry.get('poster')), {})
     poster=source.get('poster')
@@ -108,7 +114,7 @@ def card_visual(s, label):
     preview=(f'<span class="sx-card-preview-slot" data-sx-card-video data-src="{esc(video)}" aria-hidden="true"></span>' if video else '')
     return (
         f'<span class="sx-card-cover" data-sx-card-cover>'
-        f'<img class="sx-card-poster" src="{esc(poster)}" alt="" loading="lazy" decoding="async" aria-hidden="true">'
+        f'<img class="sx-card-poster" src="{esc(illustrated_cover(poster))}" alt="" loading="lazy" decoding="async" aria-hidden="true">'
         f'{preview}<span class="sx-card-cover-shade" aria-hidden="true"></span>'
         f'<span class="sx-card-number">{s["number"]:02}</span>'
         f'<span class="sx-card-badge">{esc(label)}</span>'
@@ -118,7 +124,7 @@ def card_visual(s, label):
 def video_panel(entry, identifier):
     if not entry or not entry.get('video'): return ''
     track=f'<track kind="captions" src="{esc(entry["track"])}" srclang="{t("es","en")}" label="{t("Español","English")}">' if entry.get('track') else ''
-    return f'''<div class="sx-player" data-sx-player data-sx-follow-player><video id="{identifier}" controls playsinline preload="none" poster="{esc(entry['poster'])}" data-src="{esc(entry['video'])}" aria-label="{esc(entry['title'])}">{track}</video><button type="button" class="sx-player-start" data-sx-play aria-controls="{identifier}"><span aria-hidden="true">▶</span>{t('Reproducir aquí','Play here')}</button><a class="sx-player-fallback" href="{esc(entry['watch'])}">{t('Abrir página del vídeo y transcripción','Open video page and transcript')} ↗</a></div>'''
+    return f'''<div class="sx-player" data-sx-player data-sx-follow-player><video id="{identifier}" controls playsinline preload="none" poster="{esc(illustrated_cover(entry['poster']))}" data-src="{esc(entry['video'])}" aria-label="{esc(entry['title'])}">{track}</video><button type="button" class="sx-player-start" data-sx-play aria-controls="{identifier}"><span aria-hidden="true">▶</span>{t('Reproducir aquí','Play here')}</button><a class="sx-player-fallback" href="{esc(entry['watch'])}">{t('Abrir página del vídeo y transcripción','Open video page and transcript')} ↗</a></div>'''
 
 def gallery():
     by_slug={s['slug']:s for s in SERIES}

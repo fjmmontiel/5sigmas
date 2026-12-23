@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="1280" height="720" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#f6f9ff"/><stop offset="1" stop-color="#fffaf1"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.3" fill="#8096b6" opacity=".27"/></pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#paper)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <g transform="translate(43 6) scale(.85)"><path d="M115 183H535M325 185l-45 75h90Z" fill="#a9cefb" stroke="#142c47" stroke-width="7"/><g transform="translate(172 113) rotate(0) scale(0.91)"><path d="M-48 0H-5V-42H44M-5 0V42H44" fill="none" stroke="#142c47" stroke-width="5"/><path d="M-48-20l20 20-20 20-20-20Z" fill="#244de5" stroke="#142c47" stroke-width="3"/><circle cx="45" cy="-42" r="15" fill="#068579" stroke="#142c47" stroke-width="4"/><circle cx="45" cy="42" r="15" fill="#f66524" stroke="#142c47" stroke-width="4"/></g><g transform="translate(478 113) rotate(0) scale(0.91)"><g transform="translate(-26 12) rotate(0) scale(1.2)"><path d="M0-29Q2-2 27 0Q2 3 0 29Q-3 2-27 0Q-2-2 0-29Z" fill="#f66524" stroke="#142c47" stroke-width="3"/></g><g transform="translate(25 -20) rotate(0) scale(1.1)"><path d="M0-29Q2-2 27 0Q2 3 0 29Q-3 2-27 0Q-2-2 0-29Z" fill="#244de5" stroke="#142c47" stroke-width="3"/></g><g transform="translate(26 35) rotate(0) scale(0.7)"><path d="M0-29Q2-2 27 0Q2 3 0 29Q-3 2-27 0Q-2-2 0-29Z" fill="#a9cefb" stroke="#142c47" stroke-width="3"/></g></g></g>
+</svg>

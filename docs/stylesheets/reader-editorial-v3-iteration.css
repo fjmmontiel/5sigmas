@@ -294,6 +294,17 @@ body:has(.s5-reader-shell) .sm-wrap .sm-dot {
   backdrop-filter: blur(8px);
 }
 
+/* Keep the play control clear of the main diagram. */
+.s5-video-embed__poster img[src*="/video-covers/"] + .s5-video-embed__play {
+  position: absolute;
+  bottom: 5%;
+  left: 3%;
+  width: clamp(40px, 8%, 54px);
+  height: auto;
+  aspect-ratio: 1;
+  background: #244de5;
+}
+
 .s5-video-embed__play::before {
   width: 0;
   height: 0;

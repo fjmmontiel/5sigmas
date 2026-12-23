@@ -31,6 +31,7 @@ if str(HOOKS_DIR) not in sys.path:
     sys.path.insert(0, str(HOOKS_DIR))
 from company_video_urls import company_video_url
 from video_publication_policy import is_video_source_published
+from video_covers import illustrated_cover
 
 
 LOGGER = logging.getLogger("mkdocs.hooks.video_sitemap_en")
@@ -569,7 +570,7 @@ def _render_hub_card(entry: dict[str, Any]) -> str:
     return f"""
 <article class="s5-video-card" data-s5-video-card data-topic="{html_escape(entry['topic'], quote=True)}" data-search="{html_escape(search, quote=True)}">
   <a class="s5-video-card__poster" href="{entry['watch_url']}" aria-label="Watch {html_escape(entry['title'], quote=True)}">
-    <img src="{entry['thumb_url']}" alt="" loading="lazy" width="1280" height="720"><span>{html_escape(entry['duration_label'])}</span>
+    <img src="{illustrated_cover(entry['thumb_url'])}" alt="" loading="lazy" width="1280" height="720"><span>{html_escape(entry['duration_label'])}</span>
   </a>
   <div class="s5-video-card__body">
     <p class="s5-video-card__meta">{html_escape(entry['topic_label'])} · {html_escape(entry['duration_label'])}</p>
@@ -637,7 +638,7 @@ def _render_watch_page(entry: dict[str, Any], related: list[dict[str, Any]], sit
     <h1>{html_escape(entry['title'])}</h1>
   </header>
   <div class="s5-video-watch__player">
-    <video controls crossorigin="anonymous" preload="metadata" poster="{entry['thumb_playback_url']}" playsinline data-s5-watch-player><source src="{entry['video_playback_url']}" type="video/mp4">{track}Your browser does not support the video element.</video>
+    <video controls crossorigin="anonymous" preload="metadata" poster="{illustrated_cover(entry['thumb_playback_url'])}" playsinline data-s5-watch-player><source src="{entry['video_playback_url']}" type="video/mp4">{track}Your browser does not support the video element.</video>
     <p>Links containing <code>?t=</code> open the video at a specific second.</p>
   </div>
   <p class="s5-video-watch__description">{html_escape(entry['description'])}</p>
@@ -654,7 +655,7 @@ def _render_watch_page(entry: dict[str, Any], related: list[dict[str, Any]], sit
 
 
 def _render_related_card(entry: dict[str, Any]) -> str:
-    return f'<article><a href="{entry["watch_url"]}"><img src="{entry["thumb_url"]}" alt="" loading="lazy" width="1280" height="720"><span>{html_escape(entry["topic_label"])} · {html_escape(entry["duration_label"])}</span><strong>{html_escape(entry["title"])}</strong></a></article>'
+    return f'<article><a href="{entry["watch_url"]}"><img src="{illustrated_cover(entry["thumb_url"])}" alt="" loading="lazy" width="1280" height="720"><span>{html_escape(entry["topic_label"])} · {html_escape(entry["duration_label"])}</span><strong>{html_escape(entry["title"])}</strong></a></article>'
 
 
 def _related_entries(current: dict[str, Any], entries: list[dict[str, Any]], limit: int = 3) -> list[dict[str, Any]]:
