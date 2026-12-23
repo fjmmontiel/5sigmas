@@ -3235,6 +3235,196 @@ analisis-de-empresas/europa/spotify.md:
     start: 36
     end: 54
 
+analisis-de-empresas/europa/siemens-energy.md:
+  video: siemens-energy-video.mp4
+  video_poster: siemens-energy-video.jpg
+  video_title: Omterra and Siemens Energy · AI during a power outage
+  video_summary: How to test the Orlando grid lab and when the order of repairs changes. Orders, revenue and margins at Siemens Energy in fiscal 2026.
+  video_duration: PT54S
+  video_captions: siemens-energy-video-visual-text.vtt
+  video_transcript: siemens-energy-video-transcript.html
+  video_chapters:
+  - name: The Siemens Energy business
+    start: 0
+    end: 18
+  - name: The Orlando laboratory
+    start: 18
+    end: 36
+  - name: Minutes of interruption avoided
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/zurich.md:
+  video: zurich-video.mp4
+  video_poster: zurich-video.jpg
+  video_title: Zurich and AI · How much sooner does the quote arrive?
+  video_summary: Zurich reports a 78% processing time reduction in UK commercial underwriting. How to check what the broker and customer actually gain.
+  video_duration: PT54S
+  video_captions: zurich-video-visual-text.vtt
+  video_transcript: zurich-video-transcript.html
+  video_chapters:
+  - name: Property and casualty insurance
+    start: 0
+    end: 18
+  - name: The underwriting workbench
+    start: 18
+    end: 37
+  - name: The broker’s wait
+    start: 37
+    end: 54
+
+analisis-de-empresas/europa/bp.md:
+  video: bp-video.mp4
+  video_poster: bp-video.jpg
+  video_title: BP and PlantPulse · When a warning prevents downtime
+  video_summary: What BP’s AI looks for in equipment histories and how to distinguish upstream plant reliability from hours of downtime actually avoided.
+  video_duration: PT55S
+  video_captions: bp-video-visual-text.vtt
+  video_transcript: bp-video-transcript.html
+  video_chapters:
+  - name: BP’s business
+    start: 0
+    end: 19
+  - name: What PlantPulse looks for
+    start: 19
+    end: 37
+  - name: Evidence of intervention
+    start: 37
+    end: 55
+
+analisis-de-empresas/europa/bnp-paribas.md:
+  video: bnp-paribas-video.mp4
+  video_poster: bnp-paribas-video.jpg
+  video_title: BNP Paribas and AI · Five days off a mortgage application
+  video_summary: What Doc Factory checks in France and how to distinguish half an hour of adviser work from five fewer days spent waiting for a mortgage.
+  video_duration: PT54S
+  video_captions: bnp-paribas-video-visual-text.vtt
+  video_transcript: bnp-paribas-video-transcript.html
+  video_chapters:
+  - name: The bank’s business
+    start: 0
+    end: 18
+  - name: Checking the documents
+    start: 18
+    end: 36
+  - name: The customer’s wait
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/enel.md:
+  video: enel-video.mp4
+  video_poster: enel-video.jpg
+  video_title: Enel and AI · What an hour of wind is worth
+  video_summary: How to assess Enel Green Power’s control room assistant in Spain using available wind, grid constraints and electricity measured at the delivery point.
+  video_duration: PT54S
+  video_captions: enel-video-visual-text.vtt
+  video_transcript: enel-video-transcript.html
+  video_chapters:
+  - name: The electricity business
+    start: 0
+    end: 18
+  - name: The control room assistant
+    start: 18
+    end: 36
+  - name: Energy delivered to the grid
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/intesa-sanpaolo.md:
+  video: intesa-sanpaolo-video.mp4
+  video_poster: intesa-sanpaolo-video.jpg
+  video_title: Intesa Sanpaolo · Which calls should AI transfer?
+  video_summary: The bank aims to automate over 80% of Digital Branch requests by 2029. How to check whether customers have to call again about the same issue.
+  video_duration: PT54S
+  video_captions: intesa-sanpaolo-video-visual-text.vtt
+  video_transcript: intesa-sanpaolo-video-transcript.html
+  video_chapters:
+  - name: The bank’s business
+    start: 0
+    end: 18
+  - name: The Digital Branch
+    start: 18
+    end: 36
+  - name: Resolving the reason for contact
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/axa.md:
+  video: axa-video.mp4
+  video_poster: axa-video.jpg
+  video_title: AXA · The email that takes longer to check than to write
+  video_summary: AXA is bringing AI into Outlook, Word and Teams. A travel policy shows how much time a draft can save once the reviewer checks which terms applied.
+  video_duration: PT54S
+  video_captions: axa-video-visual-text.vtt
+  video_transcript: axa-video-transcript.html
+  video_chapters:
+  - name: The scale of AXA
+    start: 0
+    end: 19
+  - name: From Secure GPT to Copilot
+    start: 19
+    end: 36
+  - name: What it costs to check a draft
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/gsk.md:
+  video: gsk-video.mp4
+  video_poster: gsk-video.jpg
+  video_title: GSK · How AI helps researchers choose whom to compare
+  video_summary: GSK used machine learning in Zoster 122. What 25 million years of observation mean and how the choice of a comparison group shapes the result.
+  video_duration: PT54S
+  video_captions: gsk-video-visual-text.vtt
+  video_transcript: gsk-video-transcript.html
+  video_chapters:
+  - name: Medicines and vaccines
+    start: 0
+    end: 18
+  - name: How to form pairs
+    start: 18
+    end: 36
+  - name: What to check in a replication
+    start: 36
+    end: 54
+
+analisis-de-empresas/europa/equinor.md:
+  video: equinor-video.mp4
+  video_poster: equinor-video.jpg
+  video_title: Equinor · Who gets the $130 million?
+  video_summary: Equinor uses AI in maintenance, well planning and seismic interpretation. Johan Sverdrup illustrates the gap between partner savings and the operator’s share.
+  video_duration: PT55S
+  video_captions: equinor-video-visual-text.vtt
+  video_transcript: equinor-video-transcript.html
+  video_chapters:
+  - name: Machines and sensors
+    start: 0
+    end: 18
+  - name: Spotting possible failures
+    start: 18
+    end: 36
+  - name: Sharing value among partners
+    start: 36
+    end: 55
+
+analisis-de-empresas/europa/atlas-copco.md:
+  video: atlas-copco-video.mp4
+  video_poster: atlas-copco-video.jpg
+  video_title: Atlas Copco · What does air cost at the end of the line?
+  video_summary: Atlas Copco sells predictive control for compressors by subscription. How to measure savings per cubic metre while maintaining pressure at the last tool.
+  video_duration: PT54S
+  video_captions: atlas-copco-video-visual-text.vtt
+  video_transcript: atlas-copco-video-transcript.html
+  video_chapters:
+  - name: Air demand
+    start: 0
+    end: 18
+  - name: Coordinating compressors
+    start: 18
+    end: 36
+  - name: Measuring energy and pressure
+    start: 36
+    end: 54
+
 analisis-de-empresas/europa/unilever.md:
   video: unilever-video.mp4
   video_poster: unilever-video.jpg
