@@ -522,7 +522,6 @@
 @media (max-width: 700px) {
   .md-typeset .s5v :is(.s5v-verify__stage, .s5v-long__stage, .s5v-authority__stage, .cb-stage) { min-width: 1480px; }
   .md-typeset .ot-panels { min-width: 0; }
-.md-typeset .s5v .s5v-action-state-machine__svg { min-width: 1200px !important; }
 }
 .md-typeset .da-ct-distance svg { height: 42px; }
 .md-typeset .vla-block-icon svg { width: 180px; height: auto; }
@@ -632,7 +631,7 @@
 
 .s5-chart-help { display: none; }
 @media screen and (min-width: 701px) {
-  .md-typeset .s5v .s5-chart-help {
+  .md-typeset .s5-chart-help {
     display: block;
     margin: .4rem 0;
     font-size: 14px;
@@ -779,3 +778,190 @@
 [data-md-color-scheme="slate"] .md-typeset :is(.ec-tab, .da-tab, .cdp-tab).active {
   color: #a6cfff !important;
 }
+/* Give node labels space without moving the anchors of the connecting paths. */
+@media (max-width: 480px) {
+  .md-typeset .s5v-inference-mobile-native {
+    padding-inline: 5px;
+  }
+  .md-typeset .s5v-inference-mobile-native__graph .s5v-inference-mobile-native__node {
+    padding-inline: 1px;
+    font-size: clamp(12px, 3.45vw, 15px);
+    font-weight: 720;
+    letter-spacing: -.025em;
+  }
+  /* Keep the outcome branches and reconciliation visible together at the end. */
+  .md-typeset .s5v-action-state-machine__scroll { margin-inline: -20px; }
+  .md-typeset .s5v-action-state-machine__mobile-outcomes {
+    grid-template-columns: repeat(auto-fit, minmax(94px, 1fr));
+  }
+}
+@media (max-width: 365px) {
+  .md-typeset .s5v-action-state-machine__scroll { margin-inline: -32px; }
+  .md-typeset .s5v-action-state-machine__svg { min-width: 920px; }
+  .md-typeset .s5v-inference-mobile-native {
+    margin-inline: -10px;
+  }
+}
+.md-typeset .cdp-bar-tag { width: 5.2em; }
+/* These five bars are shares of a whole. Preserve the encoded widths and
+   align the percentage just beyond each bar, including the smallest two. */
+.md-typeset .prl-bar-fill {
+  justify-content: flex-start;
+  padding-right: 0;
+  white-space: nowrap;
+  color: var(--md-default-fg-color);
+  font-size: 13px;
+}
+.md-typeset .prl-bar-fill::before { content: ""; flex: 0 0 100%; margin-right: 6px; }
+
+/* Shared secondary text tokens in the teaching diagrams. */
+.md-typeset [data-demo] {
+  --s5-caption: #39445a;
+  --amut: var(--s5-caption);
+  --bev-mut: var(--s5-caption);
+  --bmut: var(--s5-caption);
+  --cmut: var(--s5-caption);
+  --dmut: var(--s5-caption);
+  --emut: var(--s5-caption);
+  --fmut: var(--s5-caption);
+  --hmut: var(--s5-caption);
+  --imut: var(--s5-caption);
+  --jmut: var(--s5-caption);
+  --kmut: var(--s5-caption);
+  --lmut: var(--s5-caption);
+  --mmut: var(--s5-caption);
+  --omut: var(--s5-caption);
+  --pmut: var(--s5-caption);
+  --rmut: var(--s5-caption);
+  --smut: var(--s5-caption);
+  --tmut: var(--s5-caption);
+  --wmut: var(--s5-caption);
+}
+[data-md-color-scheme="slate"] .md-typeset [data-demo] { --s5-caption: #cbd6e8; }
+
+/* Short benchmarks use both dark and light fills. Separate values from the bar. */
+.md-typeset .bev-wrap .bev-bar-track .bev-bar-val {
+  background: #15243b;
+  color: #fff !important;
+  padding-inline: 3px;
+  border-radius: 3px;
+  text-shadow: none;
+}
+[data-md-color-scheme="default"] .md-typeset :is(.vn-ex-code, .gate-output) {
+  background-color: #203251;
+}
+[data-md-color-scheme="default"] .md-typeset :is(
+  .xor-cmp-col, .nlp-vis, .buc-formula, .inv-phase, .sim-fn, .srch-badge
+) {
+  background-color: #e7edf5;
+}
+
+/* Small captions need stronger text than full-size headings in the same palette. */
+.md-typeset [data-s5-model-explorer] small { opacity: 1; }
+.md-typeset :is(.slc-ref, .alg-cont-method, .ml-pill) { opacity: 1; }
+.md-typeset .tr-seq-tok--fade { opacity: .8; }
+[data-md-color-scheme="default"] .md-typeset :is(
+  .atcs-panorama-compact__mono, .bn-score-val, .bn-select-result, .cmd-res-ans,
+  .cmd-res-badge.cmd-res-badge--ok, .eco-event--o1 .eco-event-tag,
+  .eco-event--o3 .eco-event-tag, .fgs-badge.fgs-badge--ok, .grn-col--ok .grn-col-tag,
+  .hbl-resp-badge.hbl-resp-badge--ok, .ivh-state, .ma-fw-add,
+  .met-contrast-ans.met-contrast-ans--ok, .met-contrast-col--ok .met-contrast-tag,
+  .pe-step-tag.pe-step-tag--ok, .piv-badge.piv-badge--ok, .po-reward--high .po-reward-val,
+  .raz-step.raz-step--output.raz-step--better, .rgp-badge.rgp-badge--ok,
+  .s5v-latency-segment.s5v-latency-segment--media,
+  .s5v-turn-segment.s5v-turn-segment--continue, .tf-model-tag.tf-model-tag--a,
+  .tf-model-verdict.tf-model-verdict--ok, .tf-token.tf-token--appear, .vla-cmd,
+  .whi-tr-badge.whi-tr-badge--ok
+) { color: #00574f !important; }
+[data-md-color-scheme="default"] .md-typeset :is(
+  .alg-cont-method, .buc-formula-eq, .buc-formula-label, .buc-formula-note,
+  .cxa-mini.cxa-mini--enc, .eco-event--ds .eco-event-tag, .eco-event--gm .eco-event-tag,
+  .ib-node-circle.ib-node-circle--text, .mec-epoch-note, .mec-epoch-range,
+  .nlp-prob-word, .nlp-vis-label, .nlp-win-note, .piv-doc-line.piv-doc-line--title,
+  .sim-fn-lbl, .srch-badge, .tb-step-tag.tb-step-tag--neutral
+) { color: #103666 !important; }
+[data-md-color-scheme="default"] .md-typeset :is(
+  .agc-inp, .agp-step-local, .alg-p-tag, .atcs-panorama-compact__legend > span,
+  .atcs-panorama-compact__pill, .bev-bar-label, .buc-bl, .buc-tag, .cdp-col-tag,
+  .da-bar-pct, .da-ct-action.da-ct-action--ok, .da-ct-badge.da-ct-badge--ok,
+  .ded-bridge-label, .ded-panel-tag, .dif-badge.dif-badge--ok, .ec-lv-keep, .ec-lv-tag,
+  .ecl-ttok, .elec-source-label, .esc-insight-tag, .fd-badge.fd-badge--good,
+  .fd-panel-head.fd-panel-head--reglas, .ib-node-circle.ib-node-circle--grey,
+  .ib-node-label, .ib-sub, .imp-card-icon, .inv-bl, .ivh-domain > span, .ivh-evidence,
+  .jbsearch__decision > div, .kk-score-val, .mec-epoch-label,
+  .mec-type-badge.mec-type-badge--hardware, .ml-pill, .mx-panel-head.mx-panel-head--reglas,
+  .mx-val.mx-val--good, .nlp-bl, .nlp-tag, .num-can-title.num-can-title--yes, .ot-stat-val,
+  .pd-global-pill.pd-global-pill--24, .rep-step-chip, .rie-cot-ex.rie-cot-ex--ok,
+  .sea2-fact-v, .sim-bl, .sim-tag, .slc-ref,
+  .tkd-vq-tok.tkd-vq-tok--txt, .tr-seq-tok.tr-seq-tok--fade, .ttc-tag.ttc-tag--teal,
+  .vn-detail-active, .vn-detail-phase, .xor-bl, .xor-cmp-label.xor-cmp-label--ok, .xor-tag
+) { color: #233149 !important; }
+[data-md-color-scheme="default"] .md-typeset :is(
+  .bev-tag.bev-tag--warn, .cxa-mini.cxa-mini--img, .eco-event--cl .eco-event-tag,
+  .fal-card-tag.fal-tag--amber, .fgs-attack-tag, .hac-step-badge.hac-step-badge--warn,
+  .ib-node-circle.ib-node-circle--image, .mec-item-key, .pe-step-tag.pe-step-tag--cont,
+  .po-reward--mid .po-reward-val, .rep-key, .tb-payload-label,
+  .tb-step-tag.tb-step-tag--warn
+) { color: #804400 !important; }
+[data-md-color-scheme="default"] .md-typeset :is(
+  .fal-card-tag.fal-tag--red, .grn-col--bad .grn-col-tag, .les-ex-label.les-label--bad,
+  .met-contrast-col--bad .met-contrast-tag, .num-can-title.num-can-title--no,
+  .pe-step-tag.pe-step-tag--err, .po-reward--low .po-reward-val, .tb-eg-r.tb-eg-r--blocked,
+  .tb-step-tag.tb-step-tag--err, .tf-model-tag.tf-model-tag--b,
+  .tf-model-verdict.tf-model-verdict--bad, .xor-cmp-label.xor-cmp-label--fail
+) { color: #821921 !important; }
+[data-md-color-scheme="default"] .md-typeset :is(
+  .fgs-prompt-label, .fgs-prompt-line.fgs-prompt-line--rule
+) { color: #a6ceff !important; }
+[data-md-color-scheme="default"] .md-typeset :is(
+  .gate-output, .vn-ex-code
+) { color: #dce4ef !important; }
+[data-md-color-scheme="default"] .md-typeset :is(
+  .fgs-prompt-line.fgs-prompt-line--struck
+) { color: #ffb6ac !important; }
+[data-md-color-scheme="default"] .md-typeset :is(
+  .fgs-prompt-line.fgs-prompt-line--info
+) { color: #ffda88 !important; }
+[data-md-color-scheme="slate"] .md-typeset :is(
+  .atcs-panorama-compact__mono
+) { color: #00574f !important; }
+[data-md-color-scheme="slate"] .md-typeset :is(
+  .atcs-panorama-compact__actor > strong, .atcs-panorama-compact__decision-card > span,
+  .atcs-panorama-compact__decision-card > strong,
+  .atcs-panorama-compact__footer-pill.asincrono > span,
+  .atcs-panorama-compact__footer-pill.proactivo > span,
+  .atcs-panorama-compact__footer-pill.reactivo > span,
+  .atcs-panorama-compact__legend > span, .atcs-panorama-compact__mini > span,
+  .atcs-panorama-compact__mini > strong, .atcs-panorama-compact__pill,
+  .atcs-panorama-compact__process-item > span
+) { color: #233149 !important; }
+[data-md-color-scheme="slate"] .md-typeset :is(
+  .defsim__result-badge, .ragtrace__ctx.ragtrace__ctx--user > b,
+  .s5v-latency-note.s5v-latency-note--stt, .secpath__verdict
+) { color: #7be0cd !important; }
+[data-md-color-scheme="slate"] .md-typeset :is(
+  .ac-life-link, .agp-note-label, .alg-cont-method, .buc-formula-eq, .cdp-insight-label,
+  .cmd-prior-word, .cof-stat-num, .da-stage-badge.da-stage-badge--blue,
+  .elec-outcome-label, .fal-card-tag.fal-tag--blue, .fgs-prompt-label, .gate-formula,
+  .ragtrace__ctx.ragtrace__ctx--system > b, .tkd-vq-cb-label, .tr-seq-tok.tr-seq-tok--fade,
+  .tur-state-badge, .tur-step-badge
+) { color: #a6ceff !important; }
+[data-md-color-scheme="slate"] .md-typeset :is(
+  .agp-step-badge.agp-step-badge--warn, .arc-flow-block--vis .arc-flow-tag,
+  .cue-item-badge.cue-item-badge--growing,
+  .defsim__legend > * > b, .dif-badge.dif-badge--warn, .ec-lv-tag,
+  .fd-badge.fd-badge--warn, .ib-node-circle.ib-node-circle--grey, .ib-node-label,
+  .imp-card-icon, .inv-tag, .kk-score-val, .mec-epoch-label,
+  .s5v-latency-note.s5v-latency-note--post, .srch-badge.srch-badge--after, .vn-ex-code
+) { color: #dce4ef !important; }
+[data-md-color-scheme="slate"] .md-typeset :is(
+  .sc-thr-badge
+) { color: #e0c3ff !important; }
+[data-md-color-scheme="slate"] .md-typeset :is(
+  .fal-card-tag.fal-tag--red, .fgs-prompt-line.fgs-prompt-line--struck,
+  .les-ex-label.les-label--bad, .pe-step-tag.pe-step-tag--err, .tb-eg-r.tb-eg-r--blocked,
+  .tb-step-tag.tb-step-tag--err, .tf-model-tag.tf-model-tag--b
+) { color: #ffb6ac !important; }
+[data-md-color-scheme="slate"] .md-typeset :is(
+  .fgs-prompt-line.fgs-prompt-line--info, .s5v-turn-note.s5v-turn-note--warning
+) { color: #ffda88 !important; }

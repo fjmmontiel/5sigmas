@@ -247,11 +247,9 @@
     const groups = [
       [".cap-verdict, .pd-foot, .pat-footer, .fd-takeaway, .ei-conclusion, .dif-takeaway",
         "Cómo interpretar el gráfico", "How to read the chart"],
-      [".ib-note, .ivs-note, .pft-footer-note, .jc-note, .kic-note, .cc2-footnote, .lat-breakdown-note, .tr-note, .emb-footnote, .ragtrace__foot",
+      [".ib-note, .ivs-note, .pft-footer-note, .jc-note, .kic-note, .cc2-footnote, .lat-breakdown-note, .tr-note, .emb-footnote",
         "Notas y contexto", "Notes and context"],
-      [".les-formula-note, .s12-chart-note, .emb-arith-note", "Cómo se calcula", "How it is calculated"],
-      [".aix-eval-counterexample, .jbladder__counter, .regloop__counter, .memlayers__counter",
-        "Ver un contraejemplo", "See a counterexample"]
+      [".les-formula-note, .s12-chart-note, .emb-arith-note", "Cómo se calcula", "How it is calculated"]
     ];
     for (const [selectors, es, en] of groups) {
       for (const note of document.querySelectorAll(selectors)) {
@@ -289,16 +287,16 @@
     // Only independent examples or ordered steps. Parallel plots and interactive
     // controls must stay together when the page narrows.
     const steps = [
-      ".atcs-panorama-compact__grid", ".s5v-mobile-native__flow",
+      ".atcs-panorama-compact__grid",
       ".eco-tl", ".mec-timeline", ".sy-chat-flow",
       ".rlvr-loop", ".po-steps", ".dif2-stages", ".rmm-flow"
     ];
     const cases = [
-      ".aix-eval-dimensions", ".ai-row3",
+      ".ai-row3",
       ".cc2-grid", ".cue-grid", ".eca-scale-row", ".ei-cols", ".elec-channels",
       ".fal-grid", ".ha-cards", ".imp-cards", ".kk-countries", ".ma-fw-grid",
       ".ml-row", ".pat-card-grid", ".pd-scale", ".rl-destinations", ".rut-cols",
-      ".sea2-facts", ".uplift3__grid", ".wg-grid", ".sc-levers", ".learn-summary",
+      ".sea2-facts", ".wg-grid", ".sc-levers", ".learn-summary",
       ".ivh-list", ".raz-props", ".ai-mat .ai-grid"
     ];
     for (const selector of [steps, cases]) {
@@ -332,10 +330,18 @@
         note.className = "s5-chart-help";
         note.textContent = english ? "Click or focus the diagram to zoom. Press Esc to reset."
           : "Haz clic o enfoca el gráfico para ampliarlo. Pulsa Esc para volver.";
-        panel.before(note);
+        // The zoom hint belongs to the reader, outside the scientific diagram.
+        const figure = panel.closest(".s5v");
+        if (!figure.previousElementSibling?.classList.contains("s5-chart-help")) figure.before(note);
+        panel.setAttribute("aria-description", note.textContent);
         panel.addEventListener("keydown", event => {
           if (event.target === panel && event.key === "Escape") panel.blur();
         });
+        continue;
+      }
+      // Preserve the controls and live output of interactive security diagrams.
+      if (panel.matches(".memlife__map, .releasegate__map, .jbsearch__trace, .jbbudget__field")) {
+        if (!panel.hasAttribute("tabindex")) panel.tabIndex = 0;
         continue;
       }
       const nav = document.createElement("div");
@@ -359,7 +365,7 @@
       });
       nav.append(buttons[0], status, buttons[1]);
       // Keep paired grid columns in the same row.
-      if (sequence || panel.matches(".memlife__map, .releasegate__map, .jbsearch__trace, .jbbudget__field")) {
+      if (sequence) {
         panel.before(nav);
       } else {
         panel.after(nav);
