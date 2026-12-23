@@ -4714,3 +4714,1300 @@ analisis-de-empresas/21_acciona.md:
   - name: "The value of acting sooner"
     start: 54
     end: 72
+
+analisis-de-empresas/apac/advantest.md:
+  video: advantest-video.mp4
+  video_poster: advantest-video.jpg
+  video_title: Advantest · Is it the chip or the tester?
+  video_summary: Advantest sells chip testers and uses AI to spot unusual retest patterns. How much machine time can an early warning save?
+  video_duration: PT54S
+  video_captions: advantest-video-visual-text.vtt
+  video_transcript: advantest-video-transcript.html
+  video_chapters:
+  - name: The second test
+    start: 0
+    end: 18
+  - name: An alert during production
+    start: 18
+    end: 36
+  - name: Where to look
+    start: 36
+    end: 54
+analisis-de-empresas/apac/agricultural-bank-of-china.md:
+  video: agricultural-bank-of-china-video.mp4
+  video_poster: agricultural-bank-of-china-video.jpg
+  video_title: Agricultural Bank of China · A lost card and a misdirected call
+  video_summary: How Agricultural Bank of China identifies what callers need and why lost cards deserve a separate test of call routing quality.
+  video_duration: PT54S
+  video_captions: agricultural-bank-of-china-video-visual-text.vtt
+  video_transcript: agricultural-bank-of-china-video-transcript.html
+  video_chapters:
+  - name: Two problems with a card
+    start: 0
+    end: 18
+  - name: The first sentence of a call
+    start: 18
+    end: 36
+  - name: The cost of a wrong turn
+    start: 36
+    end: 54
+analisis-de-empresas/apac/alibaba.md:
+  video: alibaba-video.mp4
+  video_poster: alibaba-video.jpg
+  video_title: Alibaba · The other end of the cable
+  video_summary: Alibaba improved relevance for complex searches. A cable that ends up back in the warehouse shows what to measure after the click.
+  video_duration: PT54S
+  video_captions: alibaba-video-visual-text.vtt
+  video_transcript: alibaba-video-transcript.html
+  video_chapters:
+  - name: The cable that does not fit
+    start: 0
+    end: 18
+  - name: Alibaba search
+    start: 18
+    end: 36
+  - name: After the click
+    start: 36
+    end: 54
+analisis-de-empresas/latam/ambev.md:
+  video: ambev-video.mp4
+  video_poster: ambev-video.jpg
+  video_title: Ambev · Two beers, one average and two energy bills
+  video_summary: Ambev’s supplier reports a 4% fall in energy use. A comparison per litre shows what else a brewery needs to know to assess the saving.
+  video_duration: PT54S
+  video_captions: ambev-video-visual-text.vtt
+  video_transcript: ambev-video-transcript.html
+  video_chapters:
+  - name: Two beers at the same temperature
+    start: 0
+    end: 18
+  - name: AI in the brewery
+    start: 18
+    end: 36
+  - name: How many litres left the brewery?
+    start: 36
+    end: 54
+analisis-de-empresas/latam/america-movil.md:
+  video: america-movil-video.mp4
+  video_poster: america-movil-video.jpg
+  video_title: América Móvil · The missing call during an outage
+  video_summary: América Móvil uses AI in digital customer service. How to tell whether an outage notice answered a customer’s question or delayed a call.
+  video_duration: PT54S
+  video_captions: america-movil-video-visual-text.vtt
+  video_transcript: america-movil-video-transcript.html
+  video_chapters:
+  - name: One outage and two messages
+    start: 0
+    end: 18
+  - name: Before you call
+    start: 18
+    end: 36
+  - name: The second contact
+    start: 36
+    end: 54
+analisis-de-empresas/latam/arca-continental.md:
+  video: arca-continental-video.mp4
+  video_poster: arca-continental-video.jpg
+  video_title: Arca Continental · What can a cooler camera see?
+  video_summary: Arca Continental invested in Sensify. When does a gap in a shop cooler justify changing a sales route, and what happens to other shops?
+  video_duration: PT54S
+  video_captions: arca-continental-video-visual-text.vtt
+  video_transcript: arca-continental-video-transcript.html
+  video_chapters:
+  - name: A gap in the cooler
+    start: 0
+    end: 18
+  - name: Arca’s investment
+    start: 18
+    end: 36
+  - name: The day’s route
+    start: 36
+    end: 54
+analisis-de-empresas/latam/axia-energia.md:
+  video: axia-energia-video.mp4
+  video_poster: axia-energia-video.jpg
+  video_title: AXIA Energia · Four thousand obligations and one date change
+  video_summary: AXIA Energia invested R$1.8 million in Sigma to track about 4,000 environmental obligations. How would it spot a new deadline?
+  video_duration: PT54S
+  video_captions: axia-energia-video-visual-text.vtt
+  video_transcript: axia-energia-video-transcript.html
+  video_chapters:
+  - name: A date in an appendix
+    start: 0
+    end: 18
+  - name: AXIA’s grid
+    start: 18
+    end: 36
+  - name: A test for Sigma
+    start: 36
+    end: 54
+analisis-de-empresas/latam/banco-de-chile.md:
+  video: banco-de-chile-video.mp4
+  video_poster: banco-de-chile-video.jpg
+  video_title: Banco de Chile · The second branch test
+  video_summary: Banco de Chile gave about 12,000 employees access to Copilot Chat. What does it cost to take a tool from one branch to another?
+  video_duration: PT54S
+  video_captions: banco-de-chile-video-visual-text.vtt
+  video_transcript: banco-de-chile-video-transcript.html
+  video_chapters:
+  - name: The second branch
+    start: 0
+    end: 18
+  - name: What the bank announced
+    start: 18
+    end: 36
+  - name: The time it takes to copy
+    start: 36
+    end: 54
+analisis-de-empresas/latam/banco-do-brasil.md:
+  video: banco-do-brasil-video.mp4
+  video_poster: banco-do-brasil-video.jpg
+  video_title: Banco do Brasil · From 40 to 4 minutes to book an FX trade
+  video_summary: Banco do Brasil reports cutting FX booking time from 40 to 4 minutes. What work does its AI agent do and what do specialists check?
+  video_duration: PT54S
+  video_captions: banco-do-brasil-video-visual-text.vtt
+  video_transcript: banco-do-brasil-video-transcript.html
+  video_chapters:
+  - name: Thirty-six minutes
+    start: 0
+    end: 18
+  - name: The paperwork
+    start: 18
+    end: 36
+  - name: What remains to be measured
+    start: 36
+    end: 54
+analisis-de-empresas/apac/bank-of-china.md:
+  video: bank-of-china-video.mp4
+  video_poster: bank-of-china-video.jpg
+  video_title: Bank of China · The code still in use a month later
+  video_summary: Bank of China measures how much suggested code developers accept. Review and subsequent fixes change how much time the team actually saves.
+  video_duration: PT54S
+  video_captions: bank-of-china-video-visual-text.vtt
+  video_transcript: bank-of-china-video-transcript.html
+  video_chapters:
+  - name: After accepting the code
+    start: 0
+    end: 18
+  - name: The development assistant
+    start: 18
+    end: 36
+  - name: The whole team’s time
+    start: 36
+    end: 54
+analisis-de-empresas/latam/banorte.md:
+  video: banorte-video.mp4
+  video_poster: banorte-video.jpg
+  video_title: Banorte · What is one fewer message worth to Maya?
+  video_summary: Maya gets over two million messages a month at Banorte. How to count distinct requests and include customers who leave before finishing.
+  video_duration: PT54S
+  video_captions: banorte-video-visual-text.vtt
+  video_transcript: banorte-video-transcript.html
+  video_chapters:
+  - name: What is one fewer message worth?
+    start: 0
+    end: 18
+  - name: Messages to Maya
+    start: 18
+    end: 36
+  - name: Two sample conversations
+    start: 36
+    end: 54
+analisis-de-empresas/latam/bcp.md:
+  video: bcp-video.mp4
+  video_poster: bcp-video.jpg
+  video_title: BCP · Finding an old purchase without knowing the bank’s menu
+  video_summary: BCP uses AI to suggest questions on its website. Following an old charge shows how to measure the gap between finding help and finishing a task.
+  video_duration: PT54S
+  video_captions: bcp-video-visual-text.vtt
+  video_transcript: bcp-video-transcript.html
+  video_chapters:
+  - name: A purchase from months ago
+    start: 0
+    end: 18
+  - name: Two different screens
+    start: 18
+    end: 36
+  - name: The last step
+    start: 36
+    end: 54
+analisis-de-empresas/apac/bharti-airtel.md:
+  video: bharti-airtel-video.mp4
+  video_poster: bharti-airtel-video.jpg
+  video_title: Bharti Airtel · A pause before the bank code arrives
+  video_summary: Airtel uses AI to flag a risk when a bank code arrives during a call. How to distinguish warning counts from losses prevented.
+  video_duration: PT54S
+  video_captions: bharti-airtel-video-visual-text.vtt
+  video_transcript: bharti-airtel-video-transcript.html
+  video_chapters:
+  - name: A warning during a call
+    start: 0
+    end: 18
+  - name: A decision on screen
+    start: 18
+    end: 36
+  - name: The missing outcome
+    start: 36
+    end: 54
+analisis-de-empresas/apac/bhp.md:
+  video: bhp-video.mp4
+  video_poster: bhp-video.jpg
+  video_title: BHP · A hundred kilograms of copper that can vanish in an hour
+  video_summary: How BHP uses AI at its Chilean concentrators and why recovering more copper from each tonne can leave less metal at the end of a shift.
+  video_duration: PT54S
+  video_captions: bhp-video-visual-text.vtt
+  video_transcript: bhp-video-transcript.html
+  video_chapters:
+  - name: The copper that gets away
+    start: 0
+    end: 18
+  - name: A decision at the plant
+    start: 18
+    end: 36
+  - name: The cost of one point
+    start: 36
+    end: 54
+analisis-de-empresas/latam/bradesco.md:
+  video: bradesco-video.mp4
+  video_poster: bradesco-video.jpg
+  video_title: Bradesco · Fifteen reais, sorry, fifty
+  video_summary: Bradesco uses generative AI on its BIA platform. How to test whether a spoken payment correction preserves the payee and the final amount.
+  video_duration: PT54S
+  video_captions: bradesco-video-visual-text.vtt
+  video_transcript: bradesco-video-transcript.html
+  video_chapters:
+  - name: A pause before paying
+    start: 0
+    end: 18
+  - name: From question to transaction
+    start: 18
+    end: 36
+  - name: A test without moving money
+    start: 36
+    end: 54
+analisis-de-empresas/latam/btg-pactual.md:
+  video: btg-pactual-video.mp4
+  video_poster: btg-pactual-video.jpg
+  video_title: BTG Pactual · Treasury and outstanding payments
+  video_summary: BTG Empresas lets businesses query bills through an AI assistant. Three bills illustrate the difference between amounts due and amounts still unpaid.
+  video_duration: PT54S
+  video_captions: btg-pactual-video-visual-text.vtt
+  video_transcript: btg-pactual-video-transcript.html
+  video_chapters:
+  - name: Friday’s bills
+    start: 0
+    end: 18
+  - name: From calendar to account
+    start: 18
+    end: 36
+  - name: What remains to be paid
+    start: 36
+    end: 54
+analisis-de-empresas/apac/catl.md:
+  video: catl-video.mp4
+  video_poster: catl-video.jpg
+  video_title: CATL · Seven candidates from over 1,600 compounds
+  video_summary: CATL identified seven candidates from over 1,600 compounds. The cost of discarding materials shows how to evaluate AI in the lab.
+  video_duration: PT54S
+  video_captions: catl-video-visual-text.vtt
+  video_transcript: catl-video-transcript.html
+  video_chapters:
+  - name: Seven materials
+    start: 0
+    end: 18
+  - name: From model to cell
+    start: 18
+    end: 36
+  - name: The laboratory test
+    start: 36
+    end: 54
+analisis-de-empresas/latam/cerro-verde.md:
+  video: cerro-verde-video.mp4
+  video_poster: cerro-verde-video.jpg
+  video_title: Cerro Verde · More ore and a hundred kilos less copper
+  video_summary: Cerro Verde modelled the trade-off between ore throughput and copper recovery. How should we read the team's reported gain of up to 6.5%?
+  video_duration: PT54S
+  video_captions: cerro-verde-video-visual-text.vtt
+  video_transcript: cerro-verde-video-transcript.html
+  video_chapters:
+  - name: The tonnage trap
+    start: 0
+    end: 18
+  - name: Cerro Verde’s calculation
+    start: 18
+    end: 36
+  - name: The final calculation
+    start: 36
+    end: 54
+analisis-de-empresas/apac/china-construction-bank.md:
+  video: china-construction-bank-video.mp4
+  video_poster: china-construction-bank-video.jpg
+  video_title: China Construction Bank · Business loans and file reviews
+  video_summary: China Construction Bank says AI drafts five parts of a credit review in a minute. How much sooner does a business know if its loan will be approved?
+  video_duration: PT54S
+  video_captions: china-construction-bank-video-visual-text.vtt
+  video_transcript: china-construction-bank-video-transcript.html
+  video_chapters:
+  - name: A report in a minute
+    start: 0
+    end: 18
+  - name: The first draft
+    start: 18
+    end: 36
+  - name: The clock that matters
+    start: 36
+    end: 54
+analisis-de-empresas/apac/china-life.md:
+  video: china-life-video.mp4
+  video_poster: china-life-video.jpg
+  video_title: China Life · Can you correct a date by voice?
+  video_summary: China Life accepts voice claim reports. See how that differs from its AI chatbots and the telephone service that supports 53 dialects.
+  video_duration: PT54S
+  video_captions: china-life-video-visual-text.vtt
+  video_transcript: china-life-video-transcript.html
+  video_chapters:
+  - name: Without touching the keyboard
+    start: 0
+    end: 18
+  - name: Help in the app and on the phone
+    start: 18
+    end: 36
+  - name: The wrong date
+    start: 36
+    end: 54
+analisis-de-empresas/apac/china-merchants-bank.md:
+  video: china-merchants-bank-video.mp4
+  video_poster: china-merchants-bank-video.jpg
+  video_title: China Merchants Bank · The work left after 99.4%
+  video_summary: China Merchants Bank reported a 99.4% first-attempt success rate. The exceptions help explain how much work still falls to a specialist.
+  video_duration: PT54S
+  video_captions: china-merchants-bank-video-visual-text.vtt
+  video_transcript: china-merchants-bank-video-transcript.html
+  video_chapters:
+  - name: The first request
+    start: 0
+    end: 18
+  - name: The bank’s figure
+    start: 18
+    end: 36
+  - name: What an exception costs
+    start: 36
+    end: 54
+analisis-de-empresas/apac/china-mobile.md:
+  video: china-mobile-video.mp4
+  video_poster: china-mobile-video.jpg
+  video_title: China Mobile · Counting the same fault twice
+  video_summary: China Mobile links data from shops, call centres and field teams. How to test whether AI prevents a second call about the same broadband fault.
+  video_duration: PT54S
+  video_captions: china-mobile-video-visual-text.vtt
+  video_transcript: china-mobile-video-transcript.html
+  video_chapters:
+  - name: A second call
+    start: 0
+    end: 18
+  - name: Two service measures
+    start: 18
+    end: 36
+  - name: A test with two teams
+    start: 36
+    end: 54
+analisis-de-empresas/apac/china-shenhua.md:
+  video: china-shenhua-video.mp4
+  video_poster: china-shenhua-video.jpg
+  video_title: China Shenhua · The right reading on the wrong shift
+  video_summary: China Shenhua automates gas board records at Shendong Coal. A correct value assigned to the wrong shift puts the archive to the test.
+  video_duration: PT54S
+  video_captions: china-shenhua-video-visual-text.vtt
+  video_transcript: china-shenhua-video-transcript.html
+  video_chapters:
+  - name: When a reading changes places
+    start: 0
+    end: 18
+  - name: From board to report
+    start: 18
+    end: 36
+  - name: Checking the full record
+    start: 36
+    end: 54
+analisis-de-empresas/apac/cnooc.md:
+  video: cnooc-video.mp4
+  video_poster: cnooc-video.jpg
+  video_title: CNOOC · Where did the patch on the satellite image come from?
+  video_summary: CNOOC uses satellite images and AI to trace spills. Thirteen monitoring rounds in Tianjin illustrate what the reported figures can measure.
+  video_duration: PT54S
+  video_captions: cnooc-video-visual-text.vtt
+  video_transcript: cnooc-video-transcript.html
+  video_chapters:
+  - name: A patch on the sea
+    start: 0
+    end: 18
+  - name: Two kinds of observation
+    start: 18
+    end: 36
+  - name: From alert to confirmation
+    start: 36
+    end: 54
+analisis-de-empresas/latam/coca-cola-femsa.md:
+  video: coca-cola-femsa-video.mp4
+  video_poster: coca-cola-femsa-video.jpg
+  video_title: Coca-Cola FEMSA · More sales or earlier sales?
+  video_summary: Coca-Cola FEMSA uses AI simulations in Brazil, Mexico and Colombia. How much extra volume remains once the promotion ends?
+  video_duration: PT54S
+  video_captions: coca-cola-femsa-video-visual-text.vtt
+  video_transcript: coca-cola-femsa-video-transcript.html
+  video_chapters:
+  - name: A week on promotion
+    start: 0
+    end: 18
+  - name: The simulation
+    start: 18
+    end: 36
+  - name: The real increase
+    start: 36
+    end: 54
+analisis-de-empresas/apac/commonwealth-bank.md:
+  video: commonwealth-bank-video.mp4
+  video_poster: commonwealth-bank-video.jpg
+  video_title: Commonwealth Bank · The purchase you really made
+  video_summary: CommBank’s agent proposes rules for human review. How to count interrupted genuine purchases and the time it takes customers to pay again.
+  video_duration: PT54S
+  video_captions: commonwealth-bank-video-visual-text.vtt
+  video_transcript: commonwealth-bank-video-transcript.html
+  video_chapters:
+  - name: A purchase you really made
+    start: 0
+    end: 18
+  - name: Who approves the rules?
+    start: 18
+    end: 36
+  - name: The other side of a warning
+    start: 36
+    end: 54
+analisis-de-empresas/latam/credicorp.md:
+  video: credicorp-video.mp4
+  video_poster: credicorp-video.jpg
+  video_title: Credicorp · One pending payment and two enquiries
+  video_summary: Credicorp measures the requests BCP and Yape chatbots resolve. What changes if the same customer later calls about the same payment?
+  video_duration: PT54S
+  video_captions: credicorp-video-visual-text.vtt
+  video_transcript: credicorp-video-transcript.html
+  video_chapters:
+  - name: One message on two channels
+    start: 0
+    end: 18
+  - name: What Credicorp reports
+    start: 18
+    end: 36
+  - name: Seven days later
+    start: 36
+    end: 54
+analisis-de-empresas/apac/cxmt.md:
+  video: cxmt-video.mp4
+  video_poster: cxmt-video.jpg
+  video_title: CXMT · Mobile memory and energy use
+  video_summary: CXMT reported a 20% power reduction in LPDDR6 tests. A meeting summary illustrates how that could translate into longer phone battery life.
+  video_duration: PT54S
+  video_captions: cxmt-video-visual-text.vtt
+  video_transcript: cxmt-video-transcript.html
+  video_chapters:
+  - name: A summary on your phone
+    start: 0
+    end: 18
+  - name: One component in the phone
+    start: 18
+    end: 36
+  - name: An example with a hundred units
+    start: 36
+    end: 54
+analisis-de-empresas/apac/dbs.md:
+  video: dbs-video.mp4
+  video_poster: dbs-video.jpg
+  video_title: DBS · Two identical invoices and a single transfer
+  video_summary: DBS Joy looks up business transactions in Singapore. Two invoices for the same amount test what one transfer can establish.
+  video_duration: PT54S
+  video_captions: dbs-video-visual-text.vtt
+  video_transcript: dbs-video-transcript.html
+  video_chapters:
+  - name: Two identical invoices
+    start: 0
+    end: 18
+  - name: From menu to transaction
+    start: 18
+    end: 36
+  - name: The missing reference
+    start: 36
+    end: 54
+analisis-de-empresas/latam/ecopetrol.md:
+  video: ecopetrol-video.mp4
+  video_poster: ecopetrol-video.jpg
+  video_title: Ecopetrol · How AI returns came to 7%
+  video_summary: Ecopetrol reported US$3.5 million in AI benefits in 2025. An oil pump illustrates why it uses five years to measure returns.
+  video_duration: PT54S
+  video_captions: ecopetrol-video-visual-text.vtt
+  video_transcript: ecopetrol-video-transcript.html
+  video_chapters:
+  - name: The AI ledger
+    start: 0
+    end: 18
+  - name: The work of a pump
+    start: 18
+    end: 36
+  - name: Five years in one figure
+    start: 36
+    end: 54
+analisis-de-empresas/latam/falabella.md:
+  video: falabella-video.mp4
+  video_poster: falabella-video.jpg
+  video_title: Falabella · Who disappeared from the queue?
+  video_summary: Falabella Retail uses AI cameras to flag long checkout queues. How do you count the shoppers who leave before reaching the till?
+  video_duration: PT54S
+  video_captions: falabella-video-visual-text.vtt
+  video_transcript: falabella-video-transcript.html
+  video_chapters:
+  - name: The six o’clock queue
+    start: 0
+    end: 18
+  - name: What Falabella sees
+    start: 18
+    end: 36
+  - name: Time spent waiting
+    start: 36
+    end: 54
+analisis-de-empresas/apac/fast-retailing.md:
+  video: fast-retailing-video.mp4
+  video_poster: fast-retailing-video.jpg
+  video_title: Fast Retailing · Hearing the request for a softer shirt
+  video_summary: UNIQLO received 39.21 million pieces of feedback in fiscal 2025. See how AI helps separate requests about the same thermal shirt.
+  video_duration: PT54S
+  video_captions: fast-retailing-video-visual-text.vtt
+  video_transcript: fast-retailing-video-transcript.html
+  video_chapters:
+  - name: A winter request
+    start: 0
+    end: 18
+  - name: The product team
+    start: 18
+    end: 36
+  - name: A signal across two sizes
+    start: 36
+    end: 54
+analisis-de-empresas/latam/femsa.md:
+  video: femsa-video.mp4
+  video_poster: femsa-video.jpg
+  video_title: FEMSA · Who paid for the bottle that changed hands?
+  video_summary: How the Grab & Go store OXXO opened in Monterrey works and why inventory can balance even when the wrong customer gets the bill.
+  video_duration: PT54S
+  video_captions: femsa-video-visual-text.vtt
+  video_transcript: femsa-video-transcript.html
+  video_chapters:
+  - name: Two shoppers and one bottle
+    start: 0
+    end: 18
+  - name: The basket the camera sees
+    start: 18
+    end: 36
+  - name: A total that adds up
+    start: 36
+    end: 54
+analisis-de-empresas/latam/fresnillo.md:
+  video: fresnillo-video.mp4
+  video_poster: fresnillo-video.jpg
+  video_title: Fresnillo · Who responds to the alert in the cab?
+  video_summary: Fresnillo uses AI to detect microsleeps at its mines in Mexico. The time from alert to response offers a way to assess how useful the system is.
+  video_duration: PT54S
+  video_captions: fresnillo-video-visual-text.vtt
+  video_transcript: fresnillo-video-transcript.html
+  video_chapters:
+  - name: An alert in the cab
+    start: 0
+    end: 18
+  - name: Two different moments
+    start: 18
+    end: 36
+  - name: The response
+    start: 36
+    end: 54
+analisis-de-empresas/latam/grupo-bimbo.md:
+  video: grupo-bimbo-video.mp4
+  video_poster: grupo-bimbo-video.jpg
+  video_title: Grupo Bimbo · The rule that changed yesterday
+  video_summary: Grupo Bimbo describes an AI agent for policy searches in GB On. A delivery problem tests whether it retrieves the rule currently in force.
+  video_duration: PT54S
+  video_captions: grupo-bimbo-video-visual-text.vtt
+  video_transcript: grupo-bimbo-video-transcript.html
+  video_chapters:
+  - name: The rule that changed yesterday
+    start: 0
+    end: 18
+  - name: The internal portal
+    start: 18
+    end: 36
+  - name: The version test
+    start: 36
+    end: 54
+analisis-de-empresas/latam/grupo-carso.md:
+  video: grupo-carso-video.mp4
+  video_poster: grupo-carso-video.jpg
+  video_title: Grupo Carso · How many people used the assistant?
+  video_summary: Carso launched Coach de Salud in its workplace health programme. How do we distinguish people assessed from those who used the assistant?
+  video_duration: PT54S
+  video_captions: grupo-carso-video-visual-text.vtt
+  video_transcript: grupo-carso-video-transcript.html
+  video_chapters:
+  - name: One number, two questions
+    start: 0
+    end: 18
+  - name: From programme to assistant
+    start: 18
+    end: 36
+  - name: The figure I would request
+    start: 36
+    end: 54
+analisis-de-empresas/latam/grupo-cibest.md:
+  video: grupo-cibest-video.mp4
+  video_poster: grupo-cibest-video.jpg
+  video_title: Grupo Cibest · The alert nobody saw
+  video_summary: Grupo Cibest uses AI to investigate cybersecurity alerts. How can we measure the real incidents that could go missing as the queue shrinks?
+  video_duration: PT54S
+  video_captions: grupo-cibest-video-visual-text.vtt
+  video_transcript: grupo-cibest-video-transcript.html
+  video_chapters:
+  - name: A shorter queue
+    start: 0
+    end: 18
+  - name: The banking group’s experience
+    start: 18
+    end: 36
+  - name: What the analyst never sees
+    start: 36
+    end: 54
+analisis-de-empresas/latam/grupo-mexico.md:
+  video: grupo-mexico-video.mp4
+  video_poster: grupo-mexico-video.jpg
+  video_title: Grupo México · Rail and terminal dwell time
+  video_summary: How Grupo México uses AI to assemble trains and what the average 21.6 hours that wagons spent in terminals in 2025 can tell us.
+  video_duration: PT54S
+  video_captions: grupo-mexico-video-visual-text.vtt
+  video_transcript: grupo-mexico-video-transcript.html
+  video_chapters:
+  - name: From copper to rail
+    start: 0
+    end: 18
+  - name: The rail yard
+    start: 18
+    end: 36
+  - name: The whole journey
+    start: 36
+    end: 54
+analisis-de-empresas/latam/grupo-nutresa.md:
+  video: grupo-nutresa-video.mp4
+  video_poster: grupo-nutresa-video.jpg
+  video_title: Grupo Nutresa · What cameras see in 90 delivery vehicles
+  video_summary: Grupo Nutresa installed AI cameras in 90 vehicles. Why time behind the wheel changes the interpretation of alerts received by each driver.
+  video_duration: PT54S
+  video_captions: grupo-nutresa-video-visual-text.vtt
+  video_transcript: grupo-nutresa-video-transcript.html
+  video_chapters:
+  - name: The camera in the cab
+    start: 0
+    end: 18
+  - name: An alert on the road
+    start: 18
+    end: 36
+  - name: Two hypothetical routes
+    start: 36
+    end: 54
+analisis-de-empresas/apac/hdfc-bank.md:
+  video: hdfc-bank-video.mp4
+  video_poster: hdfc-bank-video.jpg
+  video_title: HDFC Bank · Ten sales and eight credits at closing time
+  video_summary: HDFC Bank announced Vyapar AI in eight languages. Ten sales and eight credits illustrate how to check if merchants find the right report.
+  video_duration: PT54S
+  video_captions: hdfc-bank-video-visual-text.vtt
+  video_transcript: hdfc-bank-video-transcript.html
+  video_chapters:
+  - name: At closing time
+    start: 0
+    end: 18
+  - name: Two million merchants
+    start: 18
+    end: 36
+  - name: One question in two languages
+    start: 36
+    end: 54
+analisis-de-empresas/apac/hitachi.md:
+  video: hitachi-video.mp4
+  video_poster: hitachi-video.jpg
+  video_title: Hitachi · How a rolling mill learns to iron out a ripple
+  video_summary: Hitachi learns from rolling mill operators’ adjustments. JFE Steel put the system on its lines and joined Hitachi to offer it to other mills.
+  video_duration: PT54S
+  video_captions: hitachi-video-visual-text.vtt
+  video_transcript: hitachi-video-transcript.html
+  video_chapters:
+  - name: The wave in the steel
+    start: 0
+    end: 18
+  - name: From sheet to controller
+    start: 18
+    end: 36
+  - name: The production test
+    start: 36
+    end: 54
+analisis-de-empresas/apac/icbc.md:
+  video: icbc-video.mp4
+  video_poster: icbc-video.jpg
+  video_title: ICBC · What it means to do a year’s work for 55,000 people
+  video_summary: ICBC measures the work of its AI applications in staff years. A branch enquiry illustrates how the time spent checking answers affects the result.
+  video_duration: PT54S
+  video_captions: icbc-video-visual-text.vtt
+  video_transcript: icbc-video-transcript.html
+  video_chapters:
+  - name: The scale of the bank
+    start: 0
+    end: 18
+  - name: The work assistants handle
+    start: 18
+    end: 36
+  - name: The second review
+    start: 36
+    end: 54
+analisis-de-empresas/apac/icici-bank.md:
+  video: icici-bank-video.mp4
+  video_poster: icici-bank-video.jpg
+  video_title: ICICI Bank · Two digits change who gets a top-up
+  video_summary: ICICI Bank offers top-ups through iPal. How can we tell a completed chat from a payment that reaches the right phone exactly once?
+  video_duration: PT54S
+  video_captions: icici-bank-video-visual-text.vtt
+  video_transcript: icici-bank-video-transcript.html
+  video_chapters:
+  - name: Two digits
+    start: 0
+    end: 18
+  - name: What iPal can do
+    start: 18
+    end: 36
+  - name: The receipt test
+    start: 36
+    end: 54
+analisis-de-empresas/latam/itau-unibanco.md:
+  video: itau-unibanco-video.mp4
+  video_poster: itau-unibanco-video.jpg
+  video_title: Itaú Unibanco · Did I spend 100 reais on transport or 85?
+  video_summary: A refund arriving the following month can change the answer from Itaú’s assistant. How to check every figure against the transactions on the account.
+  video_duration: PT54S
+  video_captions: itau-unibanco-video-visual-text.vtt
+  video_transcript: itau-unibanco-video-transcript.html
+  video_chapters:
+  - name: A question about travel
+    start: 0
+    end: 18
+  - name: Two charges and a refund
+    start: 18
+    end: 36
+  - name: The numbers behind the reply
+    start: 36
+    end: 54
+analisis-de-empresas/latam/itausa.md:
+  video: itausa-video.mp4
+  video_poster: itausa-video.jpg
+  video_title: Itaúsa and the column that stays out of the chat
+  video_summary: Itaúsa gave all staff access to AI. Ten ambassadors help teams adopt the tools while its code limits how they can use sensitive data.
+  video_duration: PT54S
+  video_captions: itausa-video-visual-text.vtt
+  video_transcript: itausa-video-transcript.html
+  video_chapters:
+  - name: Two versions of one table
+    start: 0
+    end: 18
+  - name: The tool and the permission
+    start: 18
+    end: 36
+  - name: One word changes the figure
+    start: 36
+    end: 54
+analisis-de-empresas/apac/jio-platforms.md:
+  video: jio-platforms-video.mp4
+  video_poster: jio-platforms-video.jpg
+  video_title: Jio Platforms · The cell that fills up after the match
+  video_summary: Jio served 524.4 million customers in March 2026. Fans leaving a stadium illustrate the challenge of using AI to allocate network capacity.
+  video_duration: PT54S
+  video_captions: jio-platforms-video-visual-text.vtt
+  video_transcript: jio-platforms-video-transcript.html
+  video_chapters:
+  - name: Leaving the stadium
+    start: 0
+    end: 18
+  - name: A shifting network
+    start: 18
+    end: 36
+  - name: The next cell
+    start: 36
+    end: 54
+analisis-de-empresas/apac/kweichow-moutai.md:
+  video: kweichow-moutai-video.mp4
+  video_poster: kweichow-moutai-video.jpg
+  video_title: Kweichow Moutai · How 51.53 million yuan became an asset
+  video_summary: How a machine learning project entered Kweichow Moutai’s intangible assets and what a comparison of production batches could establish.
+  video_duration: PT54S
+  video_captions: kweichow-moutai-video-visual-text.vtt
+  video_transcript: kweichow-moutai-video-transcript.html
+  video_chapters:
+  - name: A number from a distillery
+    start: 0
+    end: 18
+  - name: From opening balance to asset
+    start: 18
+    end: 36
+  - name: Testing in production
+    start: 36
+    end: 54
+analisis-de-empresas/apac/mediatek.md:
+  video: mediatek-video.mp4
+  video_poster: mediatek-video.jpg
+  video_title: MediaTek · The chip still waiting for review
+  video_summary: MediaTek reported a 30% productivity gain on two-nanometre designs. Which parts of the work change when GPUs speed up simulation?
+  video_duration: PT54S
+  video_captions: mediatek-video-visual-text.vtt
+  video_transcript: mediatek-video-transcript.html
+  video_chapters:
+  - name: Two speeds for one chip
+    start: 0
+    end: 18
+  - name: The simulator and the team
+    start: 18
+    end: 36
+  - name: Review time
+    start: 36
+    end: 54
+analisis-de-empresas/latam/mercado-libre.md:
+  video: mercado-libre-video.mp4
+  video_poster: mercado-libre-video.jpg
+  video_title: Mercado Libre · The shopper who would have arrived without the ad
+  video_summary: Engage+ helps allocate advertising budgets on Mercado Libre. What a test can reveal about people who would have bought without seeing the ad.
+  video_duration: PT54S
+  video_captions: mercado-libre-video-visual-text.vtt
+  video_transcript: mercado-libre-video-transcript.html
+  video_chapters:
+  - name: A sale after an ad
+    start: 0
+    end: 18
+  - name: How AI selects the audience
+    start: 18
+    end: 36
+  - name: A two-group experiment
+    start: 36
+    end: 54
+analisis-de-empresas/apac/mufg.md:
+  video: mufg-video.mp4
+  video_poster: mufg-video.jpg
+  video_title: MUFG · The staple that has to go before AI can get to work
+  video_summary: MUFG needed to retrieve seal records from over 300 million pages. How to check whether a search leads to the right account.
+  video_duration: PT54S
+  video_captions: mufg-video-visual-text.vtt
+  video_transcript: mufg-video-transcript.html
+  video_chapters:
+  - name: The seal on the account
+    start: 0
+    end: 18
+  - name: The robot’s first job
+    start: 18
+    end: 36
+  - name: A page in the wrong place
+    start: 36
+    end: 54
+analisis-de-empresas/latam/nubank.md:
+  video: nubank-video.mp4
+  video_poster: nubank-video.jpg
+  video_title: Nubank · Who keeps your statement when you disconnect AI?
+  video_summary: What an external assistant can access at Nubank, when a Pix payment needs approval and what happens to data the provider has already received.
+  video_duration: PT54S
+  video_captions: nubank-video-visual-text.vtt
+  video_transcript: nubank-video-transcript.html
+  video_chapters:
+  - name: The assistant’s last request
+    start: 0
+    end: 18
+  - name: What the connection allows
+    start: 18
+    end: 36
+  - name: When access ends
+    start: 36
+    end: 54
+analisis-de-empresas/latam/petrobras.md:
+  video: petrobras-video.mp4
+  video_poster: petrobras-video.jpg
+  video_title: Petrobras · A picture of the seabed that arrives on Monday
+  video_summary: The first phase of the Mero project covered 222 km². How to distinguish a faster image from an earlier decision by the team using it.
+  video_duration: PT54S
+  video_captions: petrobras-video-visual-text.vtt
+  video_transcript: petrobras-video-transcript.html
+  video_chapters:
+  - name: The Petrobras business
+    start: 0
+    end: 18
+  - name: The cables at Mero
+    start: 18
+    end: 36
+  - name: In time for a decision
+    start: 36
+    end: 54
+analisis-de-empresas/apac/petrochina.md:
+  video: petrochina-video.mp4
+  video_poster: petrochina-video.jpg
+  video_title: PetroChina · What faster imaging can tell us about the subsurface
+  video_summary: AI speeds up a seismic calculation at PetroChina. A forty-hour study illustrates how much sooner the team could decide where to drill.
+  video_duration: PT54S
+  video_captions: petrochina-video-visual-text.vtt
+  video_transcript: petrochina-video-transcript.html
+  video_chapters:
+  - name: An image of the subsurface
+    start: 0
+    end: 18
+  - name: The signal left to explain
+    start: 18
+    end: 36
+  - name: A week of work
+    start: 36
+    end: 54
+analisis-de-empresas/apac/ping-an.md:
+  video: ping-an-video.mp4
+  video_poster: ping-an-video.jpg
+  video_title: Ping An · Which part of a claim takes one minute?
+  video_summary: Ping An settled 59% of life claims through its fast service in 2025. Which part of the process does the insurer’s one-minute claim cover?
+  video_duration: PT54S
+  video_captions: ping-an-video-visual-text.vtt
+  video_transcript: ping-an-video-transcript.html
+  video_chapters:
+  - name: One minute for what?
+    start: 0
+    end: 18
+  - name: The 111 promise
+    start: 18
+    end: 36
+  - name: The rest of the wait
+    start: 36
+    end: 54
+analisis-de-empresas/apac/recruit-holdings.md:
+  video: recruit-holdings-video.mp4
+  video_poster: recruit-holdings-video.jpg
+  video_title: Recruit Holdings · The two clocks behind Indeed’s AI
+  video_summary: Indeed studied 225 openings and gathered estimates from 17 employers. Six fewer days to hire and seven hours saved measure different things.
+  video_duration: PT54S
+  video_captions: recruit-holdings-video-visual-text.vtt
+  video_transcript: recruit-holdings-video-transcript.html
+  video_chapters:
+  - name: One opening and two clocks
+    start: 0
+    end: 18
+  - name: How applicants found the opening
+    start: 18
+    end: 36
+  - name: The team’s calendar
+    start: 36
+    end: 54
+analisis-de-empresas/apac/reliance-industries.md:
+  video: reliance-industries-video.mp4
+  video_poster: reliance-industries-video.jpg
+  video_title: Reliance Industries · What Jio can learn in month nineteen
+  video_summary: When Google and Reliance bundled Google AI Pro with Jio plans, they raised two questions about renewing a line and paying for the tool.
+  video_duration: PT54S
+  video_captions: reliance-industries-video-visual-text.vtt
+  video_transcript: reliance-industries-video-transcript.html
+  video_chapters:
+  - name: Month nineteen
+    start: 0
+    end: 18
+  - name: Jio’s reach
+    start: 18
+    end: 36
+  - name: Two different businesses
+    start: 36
+    end: 54
+analisis-de-empresas/latam/sabesp.md:
+  video: sabesp-video.mp4
+  video_poster: sabesp-video.jpg
+  video_title: Sabesp · Two calls about the same leak
+  video_summary: Sabesp uses IBM Watson AI in its contact centre. Two calls about one leak illustrate how to measure the service each resident receives.
+  video_duration: PT54S
+  video_captions: sabesp-video-visual-text.vtt
+  video_transcript: sabesp-video-transcript.html
+  video_chapters:
+  - name: The second call
+    start: 0
+    end: 18
+  - name: The voice of Sabesp
+    start: 18
+    end: 36
+  - name: Following the case
+    start: 36
+    end: 54
+analisis-de-empresas/apac/samsung-electronics.md:
+  video: samsung-electronics-video.mp4
+  video_poster: samsung-electronics-video.jpg
+  video_title: Samsung Electronics · The train leaving the fastest cell
+  video_summary: Samsung and KDDI used AI to tune 5G cells in Japan. A train journey helps explain the reported 31% gain in average peak-hour download speed.
+  video_duration: PT54S
+  video_captions: samsung-electronics-video-visual-text.vtt
+  video_transcript: samsung-electronics-video-transcript.html
+  video_chapters:
+  - name: From phone to network
+    start: 0
+    end: 18
+  - name: The KDDI trial
+    start: 18
+    end: 36
+  - name: The passenger’s clock
+    start: 36
+    end: 54
+analisis-de-empresas/latam/santander-brasil.md:
+  video: santander-brasil-video.mp4
+  video_poster: santander-brasil-video.jpg
+  video_title: Santander Brasil · Which date did the AI see?
+  video_summary: Santander Brasil uses AI to draft messages for investors. What happens when a client updates a detail between a call and the next message?
+  video_duration: PT54S
+  video_captions: santander-brasil-video-visual-text.vtt
+  video_transcript: santander-brasil-video-transcript.html
+  video_chapters:
+  - name: Friday’s figure
+    start: 0
+    end: 18
+  - name: Santander’s draft
+    start: 18
+    end: 36
+  - name: One check before sending
+    start: 36
+    end: 54
+analisis-de-empresas/latam/santander-chile.md:
+  video: santander-chile-video.mp4
+  video_poster: santander-chile-video.jpg
+  video_title: Santander Chile · Who approved delivery charges?
+  video_summary: Santander and Visa tested AI agents buying books in Chile. What happens when shipping takes the total above the customer’s approved limit?
+  video_duration: PT54S
+  video_captions: santander-chile-video-visual-text.vtt
+  video_transcript: santander-chile-video-transcript.html
+  video_chapters:
+  - name: The price of a book
+    start: 0
+    end: 18
+  - name: The Visa pilot
+    start: 18
+    end: 36
+  - name: The limit that matters
+    start: 36
+    end: 54
+analisis-de-empresas/apac/sk-hynix.md:
+  video: sk-hynix-video.mp4
+  video_poster: sk-hynix-video.jpg
+  video_title: SK hynix · The memory waiting at the next machine
+  video_summary: How SK hynix changed its factories to meet demand for HBM and how to measure the number of finished units passing tests at the end of the line.
+  video_duration: PT54S
+  video_captions: sk-hynix-video-visual-text.vtt
+  video_transcript: sk-hynix-video-transcript.html
+  video_chapters:
+  - name: Memory for AI systems
+    start: 0
+    end: 18
+  - name: The packaging line
+    start: 18
+    end: 36
+  - name: The next machine
+    start: 36
+    end: 54
+analisis-de-empresas/apac/smbc-group.md:
+  video: smbc-group-video.mp4
+  video_poster: smbc-group-video.jpg
+  video_title: SMBC · The footnote that can change a bank’s answer
+  video_summary: SMBC shows the original page beside its AI answers. What can branch staff verify when searching 1.3 million internal files?
+  video_duration: PT54S
+  video_captions: smbc-group-video-visual-text.vtt
+  video_transcript: smbc-group-video-transcript.html
+  video_chapters:
+  - name: A footnote
+    start: 0
+    end: 18
+  - name: An archive on a different scale
+    start: 18
+    end: 36
+  - name: What the branch sees
+    start: 36
+    end: 54
+analisis-de-empresas/apac/softbank-group.md:
+  video: softbank-group-video.mp4
+  video_poster: softbank-group-video.jpg
+  video_title: SoftBank Group · Who used the summer’s AI agents again?
+  video_summary: SoftBank Corp. created over 2.5 million agents in ten weeks. Its survey shows what staff learned and leaves open the question of repeat use.
+  video_duration: PT54S
+  video_captions: softbank-group-video-visual-text.vtt
+  video_transcript: softbank-group-video-transcript.html
+  video_chapters:
+  - name: A hundred agents each
+    start: 0
+    end: 18
+  - name: What the survey measured
+    start: 18
+    end: 36
+  - name: The second user
+    start: 36
+    end: 54
+analisis-de-empresas/apac/sony-group.md:
+  video: sony-group-video.mp4
+  video_poster: sony-group-video.jpg
+  video_title: Sony · Six cameras in a glass house
+  video_summary: TVI and EMAV broadcast live for 48 hours. Four Sony cameras used AI to track participants inside a glass house near Lisbon.
+  video_duration: PT54S
+  video_captions: sony-group-video-visual-text.vtt
+  video_transcript: sony-group-video-transcript.html
+  video_chapters:
+  - name: A glass house
+    start: 0
+    end: 18
+  - name: A moving shot
+    start: 18
+    end: 36
+  - name: Inside the mobile unit
+    start: 36
+    end: 54
+analisis-de-empresas/latam/telefonica-brasil.md:
+  video: telefonica-brasil-video.mp4
+  video_poster: telefonica-brasil-video.jpg
+  video_title: Telefônica Brasil · Which month is the bill for?
+  video_summary: Aura delivers Vivo bills on WhatsApp. A test with two months billed at the same amount checks what the customer actually receives.
+  video_duration: PT54S
+  video_captions: telefonica-brasil-video-visual-text.vtt
+  video_transcript: telefonica-brasil-video-transcript.html
+  video_chapters:
+  - name: Two bills for the same amount
+    start: 0
+    end: 18
+  - name: Aura’s reply
+    start: 18
+    end: 36
+  - name: A simple test
+    start: 36
+    end: 54
+analisis-de-empresas/apac/tencent.md:
+  video: tencent-video.mp4
+  video_poster: tencent-video.jpg
+  video_title: Tencent · The ad that interrupts the best minute
+  video_summary: How Tencent uses AI to place ads and why the economics of an episode also depend on how many viewers come back to watch the next one.
+  video_duration: PT54S
+  video_captions: tencent-video-visual-text.vtt
+  video_transcript: tencent-video-transcript.html
+  video_chapters:
+  - name: Tencent’s business
+    start: 0
+    end: 18
+  - name: Timing an ad
+    start: 18
+    end: 36
+  - name: What the publisher earns
+    start: 36
+    end: 54
+analisis-de-empresas/apac/toyota.md:
+  video: toyota-video.mp4
+  video_poster: toyota-video.jpg
+  video_title: Toyota · What does it cost to put AI on the fourth line?
+  video_summary: Two quality colleagues installed three AI models in Miyoshi. What Toyota’s outside quote reveals and how much work another plant would need to repeat.
+  video_duration: PT54S
+  video_captions: toyota-video-visual-text.vtt
+  video_transcript: toyota-video-transcript.html
+  video_chapters:
+  - name: A hundred-million-yen quote
+    start: 0
+    end: 18
+  - name: The camera and the line
+    start: 18
+    end: 36
+  - name: How much would it cost to repeat?
+    start: 36
+    end: 54
+analisis-de-empresas/apac/tsmc.md:
+  video: tsmc-video.mp4
+  video_poster: tsmc-video.jpg
+  video_title: TSMC · The AI at work away from the chips
+  video_summary: How TSMC applied a neural network to chilled water at its fabs and how to test the estimate of 180 GWh in annual electricity savings.
+  video_duration: PT54S
+  video_captions: tsmc-video-visual-text.vtt
+  video_transcript: tsmc-video-transcript.html
+  video_chapters:
+  - name: The heat inside a chip fab
+    start: 0
+    end: 18
+  - name: Controlling chilled water
+    start: 18
+    end: 36
+  - name: How output affects the result
+    start: 36
+    end: 54
+analisis-de-empresas/latam/vale.md:
+  video: vale-video.mp4
+  video_poster: vale-video.jpg
+  video_title: Vale · Three hours for the motor on mill 03
+  video_summary: At Vale Day 2026 an assistant linked energy use and motor vibration in Tubarão. What the simulation showed and what still needs measuring.
+  video_duration: PT54S
+  video_captions: vale-video-visual-text.vtt
+  video_transcript: vale-video-transcript.html
+  video_chapters:
+  - name: The motor on mill 03
+    start: 0
+    end: 18
+  - name: The vibration clue
+    start: 18
+    end: 36
+  - name: Three hours to intervene
+    start: 36
+    end: 54
+analisis-de-empresas/latam/walmex.md:
+  video: walmex-video.mp4
+  video_poster: walmex-video.jpg
+  video_title: Walmex · The six bottles that exist only on screen
+  video_summary: How Walmex piloted Smart Receiving to prioritise stock counts and how to estimate discrepancies that went undetected.
+  video_duration: PT54S
+  video_captions: walmex-video-visual-text.vtt
+  video_transcript: walmex-video-transcript.html
+  video_chapters:
+  - name: What is missing from the box?
+    start: 0
+    end: 18
+  - name: A decision at the loading dock
+    start: 18
+    end: 36
+  - name: The box nobody opens
+    start: 36
+    end: 54
+analisis-de-empresas/latam/weg.md:
+  video: weg-video.mp4
+  video_poster: weg-video.jpg
+  video_title: WEG · What made the motor shake?
+  video_summary: What changed at Honda’s Manaus plant with WEG sensors and how to test whether a diagnosis arrives in time to order spare parts.
+  video_duration: PT54S
+  video_captions: weg-video-visual-text.vtt
+  video_transcript: weg-video-transcript.html
+  video_chapters:
+  - name: An inspection across three shifts
+    start: 0
+    end: 18
+  - name: What the sensor measures
+    start: 18
+    end: 36
+  - name: The workshop test
+    start: 36
+    end: 54
+analisis-de-empresas/latam/ypf.md:
+  video: ypf-video.mp4
+  video_poster: ypf-video.jpg
+  video_title: YPF · When did the engineer find out?
+  video_summary: YPF and Corva connect specialists with field crews. An example calculates how much time an earlier warning can save across a whole shift.
+  video_duration: PT54S
+  video_captions: ypf-video-visual-text.vtt
+  video_transcript: ypf-video-transcript.html
+  video_chapters:
+  - name: A well slows down
+    start: 0
+    end: 18
+  - name: YPF’s operations centre
+    start: 18
+    end: 36
+  - name: The timing test
+    start: 36
+    end: 54

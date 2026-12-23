@@ -1,0 +1,84 @@
+---
+title: Bank of China · El código que sigue en pie un mes después
+seo_title: Bank of China · El código que sigue en pie un mes después
+description: Bank of China mide cuántas sugerencias de código se aceptan. La revisión y las correcciones posteriores cambian el tiempo que recupera el equipo.
+lang: es
+date: '2026-12-23'
+date_modified: '2026-12-23'
+hide:
+- navigation
+video_date: '2026-12-23'
+video_takeaways:
+- En 2025 obtuvo 659.866 millones de yuanes de ingresos operativos.
+- El banco creó más de 400 asistentes de IA para distintas tareas.
+- El banco comunicó una tasa de adopción de código superior al 30 %.
+video: bank-of-china-video.mp4
+video_poster: bank-of-china-video.jpg
+video_title: Bank of China · El código que sigue en pie un mes después
+video_summary: Bank of China mide cuántas sugerencias de código se aceptan. La revisión y las correcciones posteriores cambian el tiempo que recupera el equipo.
+video_duration: PT54S
+video_captions: bank-of-china-video-visual-text.vtt
+video_transcript: bank-of-china-video-transcript.html
+video_chapters:
+- name: Después de aceptar el código
+  start: 0
+  end: 18
+- name: El asistente de desarrollo
+  start: 18
+  end: 36
+- name: El tiempo de todo el equipo
+  start: 36
+  end: 54
+---
+
+# Bank of China · El código que sigue en pie un mes después
+
+**Corte de investigación · 22 de diciembre de 2026**
+
+Una programadora acepta una sugerencia de IA para mostrar el importe de una transferencia. La pantalla funciona en yuanes. Al probar otra moneda, el equipo descubre que la aplicación redondea una cifra que debía conservar. La sugerencia ya cuenta como aceptada. ¿En qué cuenta aparecen los minutos de quien encontró y corrigió el error?
+
+Es una situación imaginaria para leer un dato de Bank of China. En su informe anual de 2025, el banco comunicó que su asistente de investigación y desarrollo tenía cerca de 10.000 usuarios, más de 6.900 activos al mes y una tasa de adopción de código superior al 30 %. La entidad presenta estas tres cifras en el capítulo dedicado al uso de tecnología. [Bank of China, informe anual, página impresa 93](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/uso.html", anim_shell="on") }}
+
+## Una persona puede utilizar varios asistentes
+
+En la [presentación de los resultados del primer semestre de 2026](https://www.boc.cn/english/whatsnew/news/202608/t20260828_25696378.html), Bank of China señaló que había creado más de 2.200 asistentes inteligentes en áreas que incluyen crédito, operaciones, atención al cliente y tecnología. La cifra anterior contaba personas que utilizaban una herramienta de desarrollo. Esta cuenta herramientas de ámbitos muy distintos. Dividir los usuarios de la primera por el número de asistentes del banco no diría cuántos programadores utilizan cada uno.
+
+La diferencia cambia el presupuesto que pediría al equipo. Si varias aplicaciones reutilizan el mismo servicio de modelos, cargar a cada proyecto el coste completo del servicio multiplicaría el gasto. En cambio, repartir el total por igual entre los asistentes ocultaría cuáles consumen más recursos o exigen más revisiones. Para este caso separaría las peticiones del equipo de software, la evaluación de cada versión y el tiempo de quienes mantienen las pruebas de la aplicación.
+
+Esa cuenta también permite reconocer un resultado incómodo. El asistente podría ser rentable en un equipo que modifica a menudo la misma pantalla y resultar caro en otro que solo hace dos cambios al año. Antes de generalizar el ahorro mediría cuántas modificaciones comparables llegan realmente a los clientes y durante cuánto tiempo se reutiliza el trabajo de revisión.
+
+El primer dato nos aproxima al tamaño de la población que ha usado el asistente. El segundo acota el periodo de actividad. Para interpretar el tercero falta conocer la unidad de medida. Aceptar una propuesta de cincuenta líneas y aceptar una de dos cuentan igual si se miden propuestas, pero tienen pesos muy distintos si se cuentan líneas.
+
+## El negocio al que da servicio el software
+
+Bank of China presta servicios a particulares y empresas, gestiona tesorería y opera en banca de inversión y seguros. Su negocio de banca comercial aportó 593.031 millones de yuanes en 2025, el 89,87 % de los ingresos operativos. Dentro de ese importe, los particulares generaron 260.084 millones, las empresas 244.156 millones y la tesorería 88.791 millones. [Ingresos por líneas de actividad](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=39).
+
+El conjunto del grupo registró ingresos operativos de 659.866 millones de yuanes en 2025, frente a los 632.771 millones de 2024. Los intereses netos bajaron 8.229 millones y el resto de los ingresos creció 35.324 millones. La diferencia entre ambos movimientos explica el aumento de 27.095 millones, un 4,28 %. El beneficio atribuido a los accionistas del banco fue de 243.021 millones. [Cuenta de resultados del grupo](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=24).
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/ingresos.html", anim_shell="on") }}
+
+La inversión en tecnología financiera ascendió a 25.001 millones de yuanes con el criterio de los reguladores de China continental. El informe también recoge 19.987 empleados dedicados a tecnología y gestión de operaciones digitales. Esas dos cifras cubren proyectos, equipos y funciones que van mucho más allá del asistente de programación. Dividir la inversión total entre sus usuarios inflaría el coste que corresponde al producto. [Perímetro del gasto tecnológico y personal](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
+
+## Cuatrocientos asistentes y una medida de adopción
+
+El banco desarrolló la plataforma BOCAI, desplegó modelos como DeepSeek y Qwen3 y creó más de 400 asistentes para actividades que incluyen crédito, atención al cliente, marketing y tecnología. La memoria permite ubicar la herramienta de desarrollo en ese conjunto. Queda por saber qué modelo intervino en cada tarea y con qué criterios se eligió. [Aplicaciones e infraestructura del plan de IA](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
+
+Tomemos cuatro sugerencias de dos, tres, cinco y noventa líneas. Si el equipo acepta las tres breves, adopta el 75 % de las sugerencias y el 10 % de las líneas. Si acepta solo la larga, las tasas se convierten en el 25 % y el 90 %. Cambia incluso la respuesta a cuál de los dos equipos usó más la herramienta. El ejemplo utiliza datos ficticios para mostrar por qué importa la definición.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/lineas.html", anim_shell="on") }}
+
+El mismo informe recoge una reducción interanual del 13,4 % en el plazo medio de entrega de proyectos. Esa cifra aparece en la explicación de los cambios en la gestión de proyectos tecnológicos. El banco también describe migraciones a la nube y mejoras de infraestructura. Para atribuir una parte de la reducción al asistente buscaría proyectos de dificultad y duración inicial parecidas y comprobaría cuándo empezó a utilizarlo cada equipo. [Entrega de proyectos y cambios de infraestructura](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
+
+## La revisión también consume tiempo
+
+En el ejemplo de la transferencia, supongamos que redactar el cambio lleva veinte minutos menos y que el equipo necesita quince minutos adicionales para revisar el resultado. Quedan cinco minutos de ahorro. Si después hay que dedicar media hora a corregir el redondeo, la operación habrá exigido veinticinco minutos más de trabajo que el método anterior.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/tiempo.html", anim_shell="on") }}
+
+Compararía tareas de dificultad similar dentro de los mismos equipos, asignando al azar el acceso al asistente cuando fuese posible. Fijaría las pruebas de aceptación antes de empezar. Mediría el tiempo conjunto de programación, revisión y corrección por cambio que supera esas pruebas. Seguiría además los cambios durante treinta días y distinguiría una corrección de un ajuste solicitado después por el negocio.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/mes.html", anim_shell="on") }}
+
+Una sugerencia puede sobrevivir intacta porque resuelve bien el problema o porque nadie volvió a tocar esa pantalla. Por eso comprobaría que las pruebas cubren también importes y monedas poco frecuentes. Si llegara el cierre de mes mañana, ¿cuántas transferencias podría procesar correctamente el código que hoy damos por bueno?

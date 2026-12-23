@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+A board displays a gas reading at a mine.
+
+00:00:06.000 --> 00:00:12.000
+Imagine the number is right but the report assigns it to the last shift.
+
+00:00:12.000 --> 00:00:18.000
+How do you catch that error if you only check the digits?
+
+00:00:18.000 --> 00:00:24.000
+China Shenhua’s 2025 report explains how Shendong Coal uses AI.
+
+00:00:24.000 --> 00:00:30.000
+The system collects and identifies readings from gas monitoring boards.
+
+00:00:30.000 --> 00:00:36.000
+It also stores the readings and generates reports automatically.
+
+00:00:36.000 --> 00:00:42.000
+To test it, I would compare the reports with the original boards.
+
+00:00:42.000 --> 00:00:48.000
+I would check the value, location and shift for each reading.
+
+00:00:48.000 --> 00:00:54.000
+What happens when the system finds two conflicting records?

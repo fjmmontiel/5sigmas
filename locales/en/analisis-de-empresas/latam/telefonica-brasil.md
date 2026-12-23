@@ -1,0 +1,49 @@
+---
+title: Telefônica Brasil · Which month is the bill for?
+seo_title: Telefônica Brasil · Which month is the bill for?
+description: Aura delivers Vivo bills on WhatsApp. A test with two months billed at the same amount checks what the customer actually receives.
+lang: en
+date: '2026-12-23'
+date_modified: '2026-12-23'
+hide:
+- navigation
+video_date: '2026-12-23'
+video_takeaways:
+- Vivo provides fibre and mobile services in Brazil.
+- Its AI assistant Aura lets you request a bill on WhatsApp.
+- Vivo says it sends the amount, due date, barcode and PDF.
+---
+
+# Telefônica Brasil · Which month is the bill for?
+
+**Research cut-off · 22 December 2026**
+
+April, 90 reais. May, another 90. You have already paid the first bill and are looking for the second on WhatsApp. If the reply starts with the amount, you are still in the dark. The detail that settles it is the billing period.
+
+I would use this fictional case to test Aura, the AI assistant for Vivo, Telefônica Brasil’s consumer brand. [Aura’s guide](https://vivo.com.br/para-voce/ajuda/mais-ajuda/aura?level=1) explains how to ask for a copy of a bill. Customers can request it in the conversation even if they have lost the original document.
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/mes.html", anim_shell="on") }}
+
+## What one contract can cover
+
+In 2025 the Brazilian operator generated revenue of R$59.6 billion, up 6.7% year on year. EBITDA reached R$24.8 billion, up 8.5%. [Results released on 23 February 2026](https://www.telefonica.com.br/noticias/2026/fevereiro/lucro-da-vivo-em-2025).
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/escala.html", anim_shell="on") }}
+
+Vivo ended the year with 7.8 million customers connected by fibre. Vivo Total, its combined fibre and mobile offer, had 3.4 million subscribers. The company puts the bundle at 43.2% of fibre connections. The published counts are rounded. [Vivo’s operating figures](https://www.telefonica.com.br/noticias/2026/fevereiro/lucro-da-vivo-em-2025).
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/paquete.html", anim_shell="on") }}
+
+When a customer has several services, the word bill alone can leave two questions open. Which contract do they mean and which month do they want? The company spells out what Aura delivers on WhatsApp. The message includes the amount, due date, barcode and PDF. [Instructions for requesting a copy](https://vivo.com.br/para-voce/ajuda/minha-fatura/2-via-de-fatura).
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/campos.html", anim_shell="on") }}
+
+## A reply we can check
+
+I would set up test accounts with two months billed at the same amount, changing just one condition per attempt. First I would ask for May by name. Then I would ask for the latest unpaid bill. Finally I would add a second line with its own bill. A successful response requires the PDF and the code to refer to the same period and the requested contract.
+
+Suppose 98 documents arrive in a hundred conversations. If four are for the wrong month and three of the remaining customers need help identifying the line, 91 cases are resolved on the first attempt. These are illustrative figures. Vivo describes the service in its [help centre](https://vivo.com.br/para-voce/ajuda/minha-fatura/2-via-de-fatura) without publishing that rate there.
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/prueba.html", anim_shell="on") }}
+
+I would also measure the cost of one extra question. If asking for the month at the start avoids another conversation, how many minutes does the customer save overall?

@@ -2,7 +2,7 @@
 title: Análisis de empresas
 description: "Análisis profundos de estrategias empresariales de IA, con gráficas, fuentes públicas, interpretaciones identificadas y seguimiento de su evolución."
 lang: es
-seo_title: Cómo usan la IA las empresas del IBEX 35, Europa y Estados Unidos
+seo_title: Cómo aplican la IA las empresas en distintos mercados
 date: 2026-11-08
 date_modified: 2026-12-23
 template: company-catalogue.html
@@ -27,12 +27,17 @@ hide:
     </a>
     <a href="#mercado-europa"><strong>Europa</strong><small>Selección europea</small><span class="company-arrow" aria-hidden="true">↓</span></a>
     <a href="#mercado-sp500"><strong>S&amp;P 500</strong><small>Estados Unidos</small><span class="company-arrow" aria-hidden="true">↓</span></a>
+    <a href="#mercado-apac"><strong>APAC</strong><small>Asia y el Pacífico</small><span class="company-arrow" aria-hidden="true">↓</span></a>
+    <a href="#mercado-asia"><strong>Asia</strong><small>Selección asiática</small><span class="company-arrow" aria-hidden="true">↓</span></a>
+    <a href="#mercado-latam"><strong>LATAM</strong><small>América Latina</small><span class="company-arrow" aria-hidden="true">↓</span></a>
   </nav>
 </header>
 
 <section class="company-directory" aria-labelledby="company-directory" markdown="1">
 
 <h2 id="company-directory">Explorar empresas</h2>
+
+202 empresas. Las que aparecen en varias selecciones comparten una sola ficha.
 
 <div class="company-filters" hidden>
   <div class="company-filter-controls">
@@ -50,7 +55,7 @@ hide:
     </label>
   </div>
   <div class="company-filter-status">
-    <span role="status" data-empty="No hay análisis que coincidan con los filtros." data-one="1 análisis" data-many="{count} análisis"></span>
+    <span role="status" data-empty="No hay análisis que coincidan con los filtros." data-one="1 análisis" data-many="{count} resultados"></span>
     <button type="button" hidden>Limpiar filtros</button>
   </div>
 </div>
@@ -401,6 +406,268 @@ hide:
 
 - [**Netflix** <small>Descubrir qué ver en televisión</small>](sp500/netflix.md)
 - [**The Walt Disney Company** <small>Preparar una propuesta publicitaria</small>](sp500/disney.md)
+
+</section>
+
+</div>
+
+</section>
+
+<section class="company-market" id="mercado-apac" aria-labelledby="market-apac-title" markdown="1">
+
+<h3 id="market-apac-title">APAC</h3>
+
+<p class="company-market-source">Incluye Australia y las empresas de la selección asiática.</p>
+
+<div class="company-sectors" markdown="1">
+
+<section class="company-sector" data-sector="finance" aria-labelledby="sector-apac-finance" markdown="1">
+
+<h4 id="sector-apac-finance">Banca y seguros</h4>
+
+- [**Agricultural Bank of China** <small>Llamadas urgentes</small>](apac/agricultural-bank-of-china.md)
+- [**Bank of China** <small>Desarrollo de software con IA</small>](apac/bank-of-china.md)
+- [**China Construction Bank** <small>Revisión del crédito empresarial</small>](apac/china-construction-bank.md)
+- [**China Life** <small>El parte por voz</small>](apac/china-life.md)
+- [**China Merchants Bank** <small>Operaciones de clientes institucionales</small>](apac/china-merchants-bank.md)
+- [**Commonwealth Bank** <small>Pagos con tarjeta y prevención del fraude</small>](apac/commonwealth-bank.md)
+- [**DBS** <small>La consulta de pagos de DBS Joy</small>](apac/dbs.md)
+- [**HDFC Bank** <small>Un asistente para el comercio</small>](apac/hdfc-bank.md)
+- [**ICBC** <small>Banca y tiempo de revisión</small>](apac/icbc.md)
+- [**ICICI Bank** <small>Recargas por voz</small>](apac/icici-bank.md)
+- [**MUFG** <small>Robótica y archivo bancario</small>](apac/mufg.md)
+- [**Ping An** <small>La revisión de un siniestro</small>](apac/ping-an.md)
+- [**SMBC Group** <small>La página original junto al resumen</small>](apac/smbc-group.md)
+
+</section>
+
+<section class="company-sector" data-sector="technology" aria-labelledby="sector-apac-technology" markdown="1">
+
+<h4 id="sector-apac-technology">Tecnología y telecomunicaciones</h4>
+
+- [**Advantest** <small>Ensayos de chips</small>](apac/advantest.md)
+- [**Bharti Airtel** <small>El momento de la alerta</small>](apac/bharti-airtel.md)
+- [**China Mobile** <small>Banda ancha y atención al cliente</small>](apac/china-mobile.md)
+- [**CXMT** <small>Memoria móvil y consumo energético</small>](apac/cxmt.md)
+- [**Jio Platforms** <small>La carga de una red móvil</small>](apac/jio-platforms.md)
+- [**MediaTek** <small>Diseño de chips y simulación</small>](apac/mediatek.md)
+- [**Samsung Electronics** <small>Redes 5G y velocidad de descarga</small>](apac/samsung-electronics.md)
+- [**SK hynix** <small>Memoria HBM y capacidad de producción</small>](apac/sk-hynix.md)
+- [**SoftBank Group** <small>Cien agentes por empleado</small>](apac/softbank-group.md)
+- [**Sony Group** <small>El encuadre automático en directo</small>](apac/sony-group.md)
+- [**Tencent** <small>Publicidad y retención de audiencia</small>](apac/tencent.md)
+- [**TSMC** <small>Fabricación de chips y refrigeración</small>](apac/tsmc.md)
+
+</section>
+
+<section class="company-sector" data-sector="industry" aria-labelledby="sector-apac-industry" markdown="1">
+
+<h4 id="sector-apac-industry">Industria y materiales</h4>
+
+- [**BHP** <small>Cobre y rendimiento de planta</small>](apac/bhp.md)
+- [**CATL** <small>La selección de materiales</small>](apac/catl.md)
+- [**Hitachi** <small>El control de la chapa de acero</small>](apac/hitachi.md)
+- [**Toyota** <small>Inspección de piezas en fábrica</small>](apac/toyota.md)
+
+</section>
+
+<section class="company-sector" data-sector="energy" aria-labelledby="sector-apac-energy" markdown="1">
+
+<h4 id="sector-apac-energy">Energía y redes</h4>
+
+- [**China Shenhua** <small>El informe de cada turno</small>](apac/china-shenhua.md)
+- [**CNOOC Limited** <small>La vigilancia desde el mar y el espacio</small>](apac/cnooc.md)
+- [**PetroChina** <small>Exploración y cálculo sísmico</small>](apac/petrochina.md)
+- [**Reliance Industries** <small>Tarifas móviles y adopción de IA</small>](apac/reliance-industries.md)
+
+</section>
+
+<section class="company-sector" data-sector="consumer" aria-labelledby="sector-apac-consumer" markdown="1">
+
+<h4 id="sector-apac-consumer">Consumo y distribución</h4>
+
+- [**Alibaba** <small>Búsqueda y devoluciones</small>](apac/alibaba.md)
+- [**Fast Retailing** <small>De la opinión al producto</small>](apac/fast-retailing.md)
+- [**Kweichow Moutai** <small>Destilación y costes de desarrollo</small>](apac/kweichow-moutai.md)
+
+</section>
+
+<section class="company-sector" data-sector="enterprise" aria-labelledby="sector-apac-enterprise" markdown="1">
+
+<h4 id="sector-apac-enterprise">Software empresarial</h4>
+
+- [**Recruit Holdings** <small>Los tiempos de contratación</small>](apac/recruit-holdings.md)
+
+</section>
+
+</div>
+
+</section>
+
+<section class="company-market" id="mercado-asia" aria-labelledby="market-asia-title" markdown="1">
+
+<h3 id="market-asia-title">Asia</h3>
+
+<p class="company-market-source">Las empresas compartidas con APAC conservan una ficha única.</p>
+
+<div class="company-sectors" markdown="1">
+
+<section class="company-sector" data-sector="finance" aria-labelledby="sector-asia-finance" markdown="1">
+
+<h4 id="sector-asia-finance">Banca y seguros</h4>
+
+- [**Agricultural Bank of China** <small>Llamadas urgentes</small>](apac/agricultural-bank-of-china.md)
+- [**Bank of China** <small>Desarrollo de software con IA</small>](apac/bank-of-china.md)
+- [**China Construction Bank** <small>Revisión del crédito empresarial</small>](apac/china-construction-bank.md)
+- [**China Life** <small>El parte por voz</small>](apac/china-life.md)
+- [**China Merchants Bank** <small>Operaciones de clientes institucionales</small>](apac/china-merchants-bank.md)
+- [**DBS** <small>La consulta de pagos de DBS Joy</small>](apac/dbs.md)
+- [**HDFC Bank** <small>Un asistente para el comercio</small>](apac/hdfc-bank.md)
+- [**ICBC** <small>Banca y tiempo de revisión</small>](apac/icbc.md)
+- [**ICICI Bank** <small>Recargas por voz</small>](apac/icici-bank.md)
+- [**MUFG** <small>Robótica y archivo bancario</small>](apac/mufg.md)
+- [**Ping An** <small>La revisión de un siniestro</small>](apac/ping-an.md)
+- [**SMBC Group** <small>La página original junto al resumen</small>](apac/smbc-group.md)
+
+</section>
+
+<section class="company-sector" data-sector="technology" aria-labelledby="sector-asia-technology" markdown="1">
+
+<h4 id="sector-asia-technology">Tecnología y telecomunicaciones</h4>
+
+- [**Advantest** <small>Ensayos de chips</small>](apac/advantest.md)
+- [**Bharti Airtel** <small>El momento de la alerta</small>](apac/bharti-airtel.md)
+- [**China Mobile** <small>Banda ancha y atención al cliente</small>](apac/china-mobile.md)
+- [**CXMT** <small>Memoria móvil y consumo energético</small>](apac/cxmt.md)
+- [**Jio Platforms** <small>La carga de una red móvil</small>](apac/jio-platforms.md)
+- [**MediaTek** <small>Diseño de chips y simulación</small>](apac/mediatek.md)
+- [**Samsung Electronics** <small>Redes 5G y velocidad de descarga</small>](apac/samsung-electronics.md)
+- [**SK hynix** <small>Memoria HBM y capacidad de producción</small>](apac/sk-hynix.md)
+- [**SoftBank Group** <small>Cien agentes por empleado</small>](apac/softbank-group.md)
+- [**Sony Group** <small>El encuadre automático en directo</small>](apac/sony-group.md)
+- [**Tencent** <small>Publicidad y retención de audiencia</small>](apac/tencent.md)
+- [**TSMC** <small>Fabricación de chips y refrigeración</small>](apac/tsmc.md)
+
+</section>
+
+<section class="company-sector" data-sector="industry" aria-labelledby="sector-asia-industry" markdown="1">
+
+<h4 id="sector-asia-industry">Industria y materiales</h4>
+
+- [**CATL** <small>La selección de materiales</small>](apac/catl.md)
+- [**Hitachi** <small>El control de la chapa de acero</small>](apac/hitachi.md)
+- [**Toyota** <small>Inspección de piezas en fábrica</small>](apac/toyota.md)
+
+</section>
+
+<section class="company-sector" data-sector="energy" aria-labelledby="sector-asia-energy" markdown="1">
+
+<h4 id="sector-asia-energy">Energía y redes</h4>
+
+- [**China Shenhua** <small>El informe de cada turno</small>](apac/china-shenhua.md)
+- [**CNOOC Limited** <small>La vigilancia desde el mar y el espacio</small>](apac/cnooc.md)
+- [**PetroChina** <small>Exploración y cálculo sísmico</small>](apac/petrochina.md)
+- [**Reliance Industries** <small>Tarifas móviles y adopción de IA</small>](apac/reliance-industries.md)
+
+</section>
+
+<section class="company-sector" data-sector="consumer" aria-labelledby="sector-asia-consumer" markdown="1">
+
+<h4 id="sector-asia-consumer">Consumo y distribución</h4>
+
+- [**Alibaba** <small>Búsqueda y devoluciones</small>](apac/alibaba.md)
+- [**Fast Retailing** <small>De la opinión al producto</small>](apac/fast-retailing.md)
+- [**Kweichow Moutai** <small>Destilación y costes de desarrollo</small>](apac/kweichow-moutai.md)
+
+</section>
+
+<section class="company-sector" data-sector="enterprise" aria-labelledby="sector-asia-enterprise" markdown="1">
+
+<h4 id="sector-asia-enterprise">Software empresarial</h4>
+
+- [**Recruit Holdings** <small>Los tiempos de contratación</small>](apac/recruit-holdings.md)
+
+</section>
+
+</div>
+
+</section>
+
+<section class="company-market" id="mercado-latam" aria-labelledby="market-latam-title" markdown="1">
+
+<h3 id="market-latam-title">LATAM</h3>
+
+<p class="company-market-source">Empresas con actividad principal en América Latina.</p>
+
+<div class="company-sectors" markdown="1">
+
+<section class="company-sector" data-sector="finance" aria-labelledby="sector-latam-finance" markdown="1">
+
+<h4 id="sector-latam-finance">Banca y seguros</h4>
+
+- [**Banco de Chile** <small>Aplicaciones internas</small>](latam/banco-de-chile.md)
+- [**Banco do Brasil** <small>Cambio de divisas</small>](latam/banco-do-brasil.md)
+- [**Banorte** <small>Banca móvil y consultas a Maya</small>](latam/banorte.md)
+- [**Banco de Crédito del Perú** <small>La búsqueda en banca móvil</small>](latam/bcp.md)
+- [**Bradesco** <small>Banca por voz y transferencias Pix</small>](latam/bradesco.md)
+- [**BTG Pactual** <small>Tesorería y pagos pendientes</small>](latam/btg-pactual.md)
+- [**Credicorp** <small>Pagos y atención por chat</small>](latam/credicorp.md)
+- [**Grupo Cibest** <small>Falsas alarmas</small>](latam/grupo-cibest.md)
+- [**Itaú Unibanco** <small>Banca móvil y cálculo de gastos</small>](latam/itau-unibanco.md)
+- [**Itaúsa** <small>IA en una sociedad de cartera</small>](latam/itausa.md)
+- [**Nubank** <small>Banca abierta y permisos de acceso</small>](latam/nubank.md)
+- [**Santander Brasil** <small>Mensajes de inversión</small>](latam/santander-brasil.md)
+- [**Santander Chile** <small>Pagos con agentes</small>](latam/santander-chile.md)
+
+</section>
+
+<section class="company-sector" data-sector="technology" aria-labelledby="sector-latam-technology" markdown="1">
+
+<h4 id="sector-latam-technology">Tecnología y telecomunicaciones</h4>
+
+- [**América Móvil** <small>Telecomunicaciones y cortes de red</small>](latam/america-movil.md)
+- [**Telefônica Brasil** <small>Facturas de Vivo</small>](latam/telefonica-brasil.md)
+
+</section>
+
+<section class="company-sector" data-sector="industry" aria-labelledby="sector-latam-industry" markdown="1">
+
+<h4 id="sector-latam-industry">Industria y materiales</h4>
+
+- [**Cerro Verde** <small>Recuperación de cobre</small>](latam/cerro-verde.md)
+- [**Fresnillo** <small>Fatiga al volante</small>](latam/fresnillo.md)
+- [**Grupo Carso** <small>Salud laboral</small>](latam/grupo-carso.md)
+- [**Grupo México** <small>Ferrocarril y esperas en terminal</small>](latam/grupo-mexico.md)
+- [**Vale** <small>Minería y mantenimiento predictivo</small>](latam/vale.md)
+- [**WEG** <small>Motores y diagnóstico de vibraciones</small>](latam/weg.md)
+
+</section>
+
+<section class="company-sector" data-sector="energy" aria-labelledby="sector-latam-energy" markdown="1">
+
+<h4 id="sector-latam-energy">Energía y redes</h4>
+
+- [**AXIA Energia** <small>Sigma y las licencias ambientales</small>](latam/axia-energia.md)
+- [**Ecopetrol** <small>El retorno de la IA en el bombeo</small>](latam/ecopetrol.md)
+- [**Petrobras** <small>Petróleo y sensores submarinos</small>](latam/petrobras.md)
+- [**Sabesp** <small>Atención telefónica</small>](latam/sabesp.md)
+- [**YPF** <small>Perforación</small>](latam/ypf.md)
+
+</section>
+
+<section class="company-sector" data-sector="consumer" aria-labelledby="sector-latam-consumer" markdown="1">
+
+<h4 id="sector-latam-consumer">Consumo y distribución</h4>
+
+- [**Ambev** <small>Bebidas y consumo de energía</small>](latam/ambev.md)
+- [**Arca Continental** <small>Neveras conectadas</small>](latam/arca-continental.md)
+- [**Coca-Cola FEMSA** <small>Promociones</small>](latam/coca-cola-femsa.md)
+- [**Falabella** <small>Colas en caja</small>](latam/falabella.md)
+- [**FEMSA** <small>Comercio y cobro automático</small>](latam/femsa.md)
+- [**Grupo Bimbo** <small>Normas internas</small>](latam/grupo-bimbo.md)
+- [**Grupo Nutresa** <small>Distribución y seguridad vial</small>](latam/grupo-nutresa.md)
+- [**Mercado Libre** <small>Publicidad y ventas adicionales</small>](latam/mercado-libre.md)
+- [**Walmex** <small>Distribución y recuentos de inventario</small>](latam/walmex.md)
 
 </section>
 

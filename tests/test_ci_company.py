@@ -2,6 +2,7 @@
 import unittest
 from unittest.mock import patch
 
+from scripts.publish_company_videos import VIDEO_PATH
 from scripts.ci_company import companies, RECEIPT, ROOT
 
 
@@ -18,6 +19,17 @@ class CompanyScopeTests(unittest.TestCase):
         with patch("subprocess.check_output", git), patch("pathlib.Path.is_file", return_value=exists), \
                 patch("pathlib.Path.read_text", return_value="assets/images/iag/photo.jpg"):
             return companies(base)
+
+    def test_international_markets(self):
+        names = ["apac/tsmc", "latam/vale"]
+        self.assertEqual(self.scope({"docs/" + ROOT + n + ".md": ("", "") for n in names}),
+                         ["14_iag", *names])
+        for prefix in ("", "en/"):
+            for name in names:
+                self.assertIsNotNone(VIDEO_PATH.fullmatch(prefix + ROOT + name + "-video.mp4"))
+            for name in ("asia/tsmc", "apac/../tsmc", "latam/other/vale", "other/vale"):
+                self.assertIsNone(VIDEO_PATH.fullmatch(prefix + ROOT + name + "-video.mp4"))
+                self.assertEqual(self.scope({"docs/" + ROOT + name + ".md": ("", "")}), [])
 
     def test_batch(self):
         self.assertEqual(self.scope({

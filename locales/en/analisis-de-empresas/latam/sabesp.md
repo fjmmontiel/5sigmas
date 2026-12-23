@@ -1,0 +1,83 @@
+---
+title: Sabesp · Two calls about the same leak
+seo_title: Sabesp · Two calls about the same leak
+description: Sabesp uses IBM Watson AI in its contact centre. Two calls about one leak illustrate how to measure the service each resident receives.
+lang: en
+date: '2026-12-23'
+date_modified: '2026-12-23'
+hide:
+- navigation
+video_date: '2026-12-23'
+video_takeaways:
+- Sabesp provides water and sewerage services in São Paulo.
+- Its 2025 filing describes the use of AI in telephone support.
+- How often does the caller have to repeat the address?
+---
+
+# Sabesp · Two calls about the same leak
+
+**Research cut-off · 22 December 2026**
+
+A resident calls to report water coming through a crack in the street. It takes a minute to explain where it is. An hour later she calls back to ask if anyone is on the way and has to give the address again. The call centre clock records two short calls. Outside there is still just one leak.
+
+This is a hypothetical test of telephone support at Sabesp. At the end of 2025 the company provided water and sewerage services in 375 municipalities in the Brazilian state of São Paulo. [Annual filing with the SEC, segment information](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/caso.html", anim_shell="on") }}
+
+## The leak is in the street. The bill belongs to a household.
+
+The [São Paulo state guide to reporting leaks](https://servicos.sp.gov.br/fcarta/7B226137-A4F4-4398-A500-6F3811EF80C3), updated on 16 April 2026, contains a useful detail for anyone designing the service. Anyone can report a problem in a main or a service connection. The service is free and the guide lists both phone and WhatsApp channels.
+
+The first person to spot the water might be a delivery driver who has stopped at the corner. She may know the street and the shop across the road. She is unlikely to know a local resident’s account number. A system that starts by looking up the bill payer could turn the best witness into an abandoned call.
+
+The opposite mistake costs money too. Two people calling from different phones might be looking at the same crack. A third might be reporting a second leak on the same pavement. Automatically grouping all three reports by street name could save work in the contact centre and leave one leak unattended. The missing information is the link between each report and what the crew finds on site.
+
+The [municipality of Cubatão’s July 2025 guidance](https://cubatao.sp.gov.br/agua-direito-essencial-saiba-como-denunciar-a-falta-de-abastecimento-e-problemas-com-a-rede-de-esgoto/) also lists channels for escalating complaints to the company and public authorities. A test confined to Sabesp’s phone line could lose sight of a resident who continued the process elsewhere.
+
+## Why Sabesp’s revenue includes construction
+
+Operating revenue reached R$38,092.1 million in 2025, up 5.4% on 2024. The revenue reconciliation lists R$24,761.1 million from sanitation services and R$14,437.4 million from construction separately. The final figure also reflects the concession’s financial asset and deductions including taxes and fees. [Form 20-F, reconciliation of gross to net revenue](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/cuentas.html", anim_shell="on") }}
+
+Construction accounts for much of the year-to-year movement. That line stood at R$6,225.9 million in 2024. The amount linked to the concession’s financial asset, meanwhile, fell from R$9,151.3 million to R$1,676.4 million. Group growth tells us little about the calls Sabesp had to handle. [Sabesp’s accounting breakdown](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/cambio.html", anim_shell="on") }}
+
+The company offers another way to gauge scale. In the [adjusted net revenue section of its third-quarter 2026 release](https://www.sec.gov/Archives/edgar/data/1170858/000129281426005156/sbspr3q26_6k.htm), core services contributed R$5.958 billion in the quarter, up 9% year on year. Sabesp breaks that movement down into a positive 7.7% net price effect, a positive 2.1% volume effect and a negative 0.8% sales mix effect. This is an adjusted measure for part of the business over three months. Annualising it and comparing it directly with reported annual revenue would mix two different scopes.
+
+## From minutes on the phone to cubic metres
+
+[Sabesp’s annual discussion of water losses](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) distinguishes water escaping from the network from water that reaches customers but is incorrectly recorded. Detecting and repairing leaks, controlling pressure and renewing pipes affect the first category. Metering and customer records affect the second. The URAE-1 concession agreement includes loss reduction targets for individual municipalities.
+
+Faster phone handling could directly influence only part of that chain. Once the leak has been located, a crew, a spare part or access to the street may still be unavailable. If the utility already knows about the fault, the second call can reassure a resident while making no difference to repair time.
+
+**A 5Sigmas example.** Suppose a leak loses half a litre per second at a steady rate. Stopping it one hour earlier saves 1,800 litres, or 1.8 cubic metres. Log the report an hour earlier but close the valve at the original time and the physical saving is zero. The contact centre’s performance measure improves by the same amount in both cases.
+
+To value the water saved I would ask what it cost to produce and deliver it to that point and how valuable it was to have that water available at the time. Simply applying a household tariff assumes that every cubic metre saved would have generated an extra sale.
+
+## How I would test the voice system
+
+Sabesp says it has expanded the use of IBM Watson AI voice response systems to handle routine requests and free staff for complex enquiries. It also describes the gradual introduction of Salesforce for customer relationship management. [2025 report, Customer Relationship section](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
+
+Company-wide customer satisfaction went from 83% to 82% between 2024 and 2025. Over the same period the Net Promoter Score rose from 44 to 47. Both cover the broader company relationship. To isolate phone support I would ask for timings and outcomes by case. [Survey cited by Sabesp](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/encuesta.html", anim_shell="on") }}
+
+Naming the two vendors leaves several questions open. Can the voice system read an existing case? Can it amend one? Does the agent taking over the call see the address the resident has just confirmed? The customer service section does not identify a specific connection between Watson, Salesforce and field work orders. It also leaves open which leak enquiries the voice system can handle autonomously.
+
+I would test three decisions separately. First, does the system recognise a query about work already in progress? Next, can it find the right case without disclosing someone else’s details to the caller? Finally, what happens when the resident corrects the building number? I would have an agent confirm that change before redirecting a work order. This is a proposed evaluation design. Sabesp has not described that internal procedure in the cited section.
+
+Imagine a hundred faults. If each leads to a three-minute call, the total is 300 minutes. If the first call falls to two minutes but half the residents call back for another two, the centre still spends 300 minutes on the phone.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/minutos.html", anim_shell="on") }}
+
+## The cost of handling the same case twice
+
+Total minutes alone cannot tell us the cost. An automated conversation and one with a person consume different resources. In the hundred-fault example I would separate the cost of the first hundred calls, the fifty follow-ups and the time staff spend reconstructing the conversation. Add the cost of maintaining integrations and duplicate site visits. One unnecessary trip could wipe out the savings from many calls.
+
+I would compare areas with similar demand and network pressure. Within each area I would distinguish new reports, progress enquiries and corrections. For each one, measure the time to locate the fault, assign a crew, stop the loss and tell the resident the outcome. I would also review cases still open at the end of the week. Averaging only closed cases would make the person who has waited longest disappear from the figures.
+
+If repeat enquiries fall and work is completed just as quickly, there is a customer service benefit to value separately. If calls get shorter while visits to the wrong address increase, I would pause the rollout. To claim water savings I would also require the loss to stop sooner at comparable faults.
+
+I would follow each report until the field crew confirms the work and the resident gets a reply. How much time passes between giving the address once and knowing someone is dealing with the problem?

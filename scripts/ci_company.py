@@ -10,7 +10,7 @@ import yaml
 RECEIPT = ".github/receipts/international-company-videos.sha256"
 PUBLISH = "scripts/publish_company_videos.py"
 ROOT = "analisis-de-empresas/"
-ARTICLE = re.compile(r"(?:docs|locales/en)/analisis-de-empresas/((?:europa/|sp500/)?[a-z0-9_-]+)\.md")
+ARTICLE = re.compile(r"(?:docs|locales/en)/analisis-de-empresas/((?:europa/|sp500/|apac/|latam/)?[a-z0-9_-]+)\.md")
 VIDEO_SUFFIXES = ("-video.mp4", "-video.jpg", "-video-visual-text.vtt", "-video-transcript.html")
 
 COUNTERS = {
