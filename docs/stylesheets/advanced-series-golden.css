@@ -227,7 +227,62 @@ body.s5-advanced-series .anim-brand-shell:has(.s5g-visual) .anim-brand-shell__vi
   body.s5-advanced-series .s5g-visual :is(.s5v__head,[class$="__head"]) p,
   body.s5-advanced-series .s5g-visual > [class$="__sub"],body.s5-advanced-series .s5g-visual [class$="__lead"] {font-size:13px!important;line-height:1.55!important}
   body.s5-advanced-series .s5g-technical [class*="__scroll"] {padding:10px!important;max-height:65vh}
-  body.s5-advanced-series .s5g-technical .s5v__copy {font-size:12px!important;padding:12px!important}
+  /* Instructions and interpretation carry the argument on narrow screens. */
+  body.s5-advanced-series .s5v.s5g-visual :is(.s5v__head p, .s5v-network-topology__lead, .s5v__copy, .s5v-network-topology__callout p) {
+    font-size: 17px !important;
+    line-height: 1.58 !important;
+    color: var(--s5g-ink) !important;
+  }
+  body.s5-advanced-series .s5v.s5g-visual .s5v__copy {
+    padding: 14px 17px !important;
+  }
+  body.s5-advanced-series .s5v.s5g-visual [class$="__legend"] {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    color: var(--s5g-ink);
+  }
+  body.s5-advanced-series .s5v .s5v-inference-mobile-native__relation {
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.58;
+    color: var(--s5g-ink);
+    border-color: var(--s5g-accent);
+  }
+  /* Group each decision with its outcome. Edges stay between adjacent nodes. */
+  body.s5-advanced-series .s5v .s5v-mobile-native__path {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+  body.s5-advanced-series .s5v .s5v-mobile-native__edge {
+    min-width: 0;
+    font-size: 18px;
+    color: var(--s5g-ink);
+  }
+  body.s5-advanced-series .s5v .s5v-mobile-native__node {
+    padding: 7px 5px;
+    border-radius: 9px;
+    text-align: center;
+    justify-content: center;
+    color: var(--s5g-ink);
+    background-color: var(--s5g-plot);
+    font-size: 14px;
+    line-height: 1.3;
+    font-weight: 650;
+    hyphens: auto;
+  }
+  body.s5-advanced-series .s5v .s5v-mobile-native__path:has(> :nth-child(3)) {
+    grid-template-columns: minmax(0,1fr) 20px minmax(0,1fr);
+  }
+  body.s5-advanced-series .s5v .s5v-mobile-native__path:has(> :nth-child(5)) {
+    grid-template-columns: minmax(0,1fr) 15px minmax(0,1.25fr) 15px minmax(0,1fr);
+  }
+  body.s5-advanced-series .s5v .s5v-mobile-native__node:last-child {
+    border-color: var(--s5g-accent);
+    background-color: color-mix(in srgb,var(--s5g-accent) 8%,var(--s5g-bg));
+  }
+  body.s5-advanced-series .s5v .s5v-mobile-native__copy { font-size: 17px; line-height: 1.58; }
   body.s5-series-agentes-ia .aix-loop-diagram {padding:14px!important;gap:8px!important}
   body.s5-series-agentes-ia .aix-node {min-height:76px;padding:12px 14px;gap:5px}
   body.s5-series-agentes-ia .aix-node strong {font-size:17px!important}

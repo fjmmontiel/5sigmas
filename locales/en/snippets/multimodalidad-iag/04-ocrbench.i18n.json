@@ -1,6 +1,6 @@
 {
   "source": "snippets/multimodalidad-iag/04-ocrbench.html",
-  "source_blob_sha": "7481b3aafd378a031a28f702f71ca7910c30a3bb",
+  "source_blob_sha": "4d817da024b7b89e829ec569ced761a001bfac39",
   "replacements": {
     "04-ocrbench": "mm-04-ocr",
     "OCRBench v2: \"leer\" un documento ≠ \"razonar sobre\" él": "OCRBench v2: \"reading\" a document ≠ \"reasoning over\" it",
@@ -62,7 +62,15 @@
     "Verificar consistencia numérica entre secciones": "Verify numerical consistency across sections",
     "Razonar sobre la estructura lógica del documento": "Reason over the document's logical structure",
     "La brecha que reveló OCRBench v2": "The gap revealed by OCRBench v2",
-    "La diferencia entre \"leer\" y \"razonar sobre\" un documento sigue siendo sustancial. Un modelo puede extraer texto con alta precisión y aun así fallar ante preguntas que requieren cruzar información de regiones distintas, porque eso exige mantener coherencia lógica a través de la estructura del documento, no solo reconocer caracteres.": "The gap between \"reading\" and \"reasoning over\" a document remains substantial. A model may extract text accurately and still fail on questions that require combining information from different regions, because that requires maintaining logical coherence across the document structure rather than merely recognizing characters."
+    "La diferencia entre \"leer\" y \"razonar sobre\" un documento sigue siendo sustancial. Un modelo puede extraer texto con alta precisión y aun así fallar ante preguntas que requieren cruzar información de regiones distintas, porque eso exige mantener coherencia lógica a través de la estructura del documento, no solo reconocer caracteres.": "The gap between \"reading\" and \"reasoning over\" a document remains substantial. A model may extract text accurately and still fail on questions that require combining information from different regions, because that requires maintaining logical coherence across the document structure rather than merely recognizing characters.",
+    ">Un recibo permite separar tres tareas que suelen confundirse al evaluar un lector de documentos.<": ">A receipt separates three tasks that are easy to conflate when testing a document reader.<",
+    ">Libro<": ">Book<",
+    ">12 €<": ">€12<",
+    ">Envío<": ">Shipping<",
+    ">3 €<": ">€3<",
+    ">15 €<": ">€15<",
+    ">Leer «3» exige reconocer el dígito. Identificarlo como envío exige ubicar la fila. Comprobar el total exige sumar.<": ">Reading “3” requires recognizing the digit. Identifying it as shipping requires finding its row. Checking the total requires addition.<",
+    ">Ver el caso de texto horizontal y su evaluación<": ">View the horizontal text example and its evaluation<"
   },
   "forbidden_output_tokens": [
     "OCRBench v2: \"leer\"",

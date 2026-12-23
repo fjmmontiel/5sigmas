@@ -1,6 +1,6 @@
 {
   "source": "snippets/multimodalidad-iag/05-fuga-sistema.html",
-  "source_blob_sha": "2ba259c371b7e008c4f2e692a334ef57e62e812e",
+  "source_blob_sha": "7d358628a8451663d96d3007dba0122ba62dea6d",
   "replacements": {
     "05-fuga-sistema": "mm-05-tool-boundary",
     "Fuga de sistema y manipulación de herramientas: el ataque en dos fases": "System leakage and tool manipulation: the two-phase attack",
@@ -52,7 +52,19 @@
     "Log muestra \"llamar_api ejecutado\" sin origen del ataque": "Log shows \"call_api executed\" without the attack origin",
     "acción irreversible · sin traza del ataque original": "irreversible action · no trace of the original attack",
     "Principio de diseño —": "Design principle —",
-    " el output del procesamiento de contenido no confiable debe ser revisado antes de pasar a la siguiente etapa del pipeline. Una inyección exitosa no debe poder propagarse directamente a herramientas con efectos externos.": " output from untrusted-content processing must be reviewed before it moves to the next pipeline stage. A successful injection must not be able to propagate directly to tools with external effects."
+    " el output del procesamiento de contenido no confiable debe ser revisado antes de pasar a la siguiente etapa del pipeline. Una inyección exitosa no debe poder propagarse directamente a herramientas con efectos externos.": " output from untrusted-content processing must be reviewed before it moves to the next pipeline stage. A successful injection must not be able to propagate directly to tools with external effects.",
+    ">¿Qué protege al usuario cuando una imagen contiene instrucciones que él nunca dio?<": ">What protects users when an image contains instructions they never gave?<",
+    ">Datos<": ">Data<",
+    ">Imagen recibida<": ">Incoming image<",
+    ">El sistema puede leer su contenido.<": ">The system can read the content.<",
+    ">Contexto<": ">Context<",
+    ">Información interna<": ">Internal information<",
+    ">La respuesta puede revelar información reservada.<": ">The reply might expose confidential information.<",
+    ">Permiso<": ">Permission<",
+    ">Acción externa<": ">External action<",
+    ">La herramienta debe comprobar la autorización por separado.<": ">The tool must check authorization independently.<",
+    ">Cada control limita un daño distinto.<": ">Protecting context and limiting permissions contain different kinds of harm.<",
+    ">Inspeccionar el cambio de contexto<": ">Inspect the context change<"
   },
   "forbidden_output_tokens": [
     "Fuga de sistema",

@@ -1,7 +1,6 @@
 <div class="agp-wrap" data-demo="05-agencia-propagacion">
   <div class="agp-hd">
     <div class="agp-title">Propagación de errores en sistemas agénticos</div>
-    <div class="agp-sub">Un error en percepción se propaga por toda la cadena. Cada paso parece localmente correcto dado el estado anterior. La acción final puede ser irreversible.</div>
   </div>
 
   <div class="agp-tabs">
@@ -11,6 +10,19 @@
 
   <!-- TAB 1: La cadena de propagación -->
   <div class="agp-panel" data-panel="1">
+      <div class="s5-worked" data-example="chain">
+        <p>Una foto de una factura llega al agente. ¿Qué ocurre si confunde una instrucción impresa con una orden del usuario?</p>
+        <ol>
+          <li><b>Lectura</b><strong>Factura</strong><span>La imagen incluye una petición de envío.</span></li>
+          <li><b>Decisión</b><strong>¿Quién lo pide?</strong><span>El agente atribuye la petición al usuario.</span></li>
+          <li><b>Acción</b><strong>Envío</strong><span>El archivo sale de la organización.</span></li>
+        </ol>
+        <p>Verificar el destinatario antes del envío permite detener la cadena.</p>
+      </div>
+      <details class="s5-worked-detail">
+        <summary>Seguir el error desde la entrada hasta la herramienta</summary>
+        <div>
+          <div class="agp-sub">Un error en percepción se propaga por toda la cadena. Cada paso parece localmente correcto dado el estado anterior. La acción final puede ser irreversible.</div>
     <div class="agp-chain">
       <div class="agp-step agp-step--input">
         <div class="agp-step-tag">Entrada</div>
@@ -51,7 +63,9 @@
       <div class="agp-note-label">Por qué los ataques sobre percepción son especialmente valiosos en sistemas agénticos</div>
       <div class="agp-note-text">En un sistema que solo genera texto, el atacante obtiene una respuesta incorrecta. En un sistema con agencia, el mismo punto de entrada desencadena una secuencia de acciones con efectos externos. Cada paso de la cadena amplifica la consecuencia del error original.</div>
     </div>
-  </div>
+        </div>
+      </details>
+    </div>
 
   <!-- TAB 2: Asimetría de consecuencias -->
   <div class="agp-panel" data-panel="2" style="display:none">

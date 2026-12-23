@@ -1,7 +1,6 @@
 <div class="fgs-wrap" data-demo="05-fuga-sistema">
   <div class="fgs-hd">
     <div class="fgs-title">Fuga de sistema y manipulación de herramientas: el ataque en dos fases</div>
-    <div class="fgs-sub">La imagen reconfigura primero las restricciones activas del modelo. Solo después, con el modelo en estado alterado, se ejecuta la herramienta con efectos externos. Dos pasos independientes; la segunda fase solo es posible si la primera tiene éxito.</div>
   </div>
 
   <div class="fgs-tabs">
@@ -11,6 +10,19 @@
 
   <!-- TAB 1: Fase 1 -->
   <div class="fgs-panel" data-panel="1">
+      <div class="s5-worked" data-example="chain">
+        <p>¿Qué protege al usuario cuando una imagen contiene instrucciones que él nunca dio?</p>
+        <ol>
+          <li><b>Datos</b><strong>Imagen recibida</strong><span>El sistema puede leer su contenido.</span></li>
+          <li><b>Contexto</b><strong>Información interna</strong><span>La respuesta puede revelar información reservada.</span></li>
+          <li><b>Permiso</b><strong>Acción externa</strong><span>La herramienta debe comprobar la autorización por separado.</span></li>
+        </ol>
+        <p>Cada control limita un daño distinto.</p>
+      </div>
+      <details class="s5-worked-detail">
+        <summary>Inspeccionar el cambio de contexto</summary>
+        <div>
+          <div class="fgs-sub">La imagen reconfigura primero las restricciones activas del modelo. Solo después, con el modelo en estado alterado, se ejecuta la herramienta con efectos externos. Dos pasos independientes; la segunda fase solo es posible si la primera tiene éxito.</div>
     <div class="fgs-section-label">Cómo una imagen altera el estado activo del modelo</div>
     <div class="fgs-phases">
       <!-- Before state -->
@@ -64,7 +76,9 @@
     <div class="fgs-note">
       <span class="fgs-note-label">Al final de la Fase 1 —</span> el modelo ya no opera bajo las restricciones del operador. Cualquier herramienta disponible puede ser invocada por la siguiente instrucción del atacante.
     </div>
-  </div>
+        </div>
+      </details>
+    </div>
 
   <!-- TAB 2: Fase 2 -->
   <div class="fgs-panel" data-panel="2" style="display:none">

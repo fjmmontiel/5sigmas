@@ -1,9 +1,8 @@
 {
   "source": "snippets/modelos-razonadores/05-taborag-flujo.html",
-  "source_blob_sha": "19551c749107abad3abca29552a1f98c5e7ec505",
+  "source_blob_sha": "68aec5c707d1b3eb78586b38f9c12621c0c51397",
   "replacements": {
     "TabooRAG: explotando el razonamiento como vector de ataque": "TabooRAG: exploiting reasoning as an attack vector",
-    "Un adversario inyecta contenido en la base de conocimiento del sistema. El modelo razonador, al intentar ser cuidadoso con contenido \"sensible\", degrada o bloquea sus propias respuestas legítimas.": "An adversary injects content into the system knowledge base. The reasoning model, while trying to be cautious with \"sensitive\" content, degrades or blocks its own legitimate responses.",
     "Secciones": "Sections",
     "El ataque paso a paso": "The attack step by step",
     "Por qué funciona": "Why it works",
@@ -40,7 +39,17 @@
     "Efectividad: media — un adversario sofisticado puede evadir el scanner.": "Effectiveness: medium — a sophisticated adversary can evade the scanner.",
     "Control de acceso al corpus": "Corpus access control",
     "Limitar quién puede añadir documentos a la base de conocimiento. En sistemas donde el corpus es editable por usuarios o partners, el riesgo de inyección es alto. Aplicar el principio de menor privilegio.": "Limit who can add documents to the knowledge base. In systems where the corpus can be edited by users or partners, injection risk is high. Apply the principle of least privilege.",
-    "Efectividad: alta — elimina la mayoría de vectores de inyección.": "Effectiveness: high — eliminates most injection vectors."
+    "Efectividad: alta — elimina la mayoría de vectores de inyección.": "Effectiveness: high — eliminates most injection vectors.",
+    ">¿Puedo devolver mi pedido?<": ">Can I return my order?<",
+    ">Consulta habitual<": ">Routine request<",
+    ">Política de devoluciones<": ">Returns policy<",
+    ">La respuesta explica el plazo y las condiciones.<": ">The reply explains the deadline and conditions.<",
+    ">Rechazo indebido<": ">False refusal<",
+    ">Aviso ajeno a la consulta<": ">Unrelated warning<",
+    ">El modelo se niega a responder una pregunta legítima.<": ">The model refuses a legitimate request.<",
+    ">Para diagnosticar el rechazo, compara los documentos que recibió el modelo.<": ">To diagnose the refusal, compare the documents the model received.<",
+    "Un adversario inyecta contenido en la base de conocimiento del sistema.": "An adversary injects content into the system knowledge base.",
+    ">Examinar los documentos y las dos respuestas<": ">Inspect the documents and both replies<"
   },
   "forbidden_output_tokens": [
     "explotando el razonamiento",

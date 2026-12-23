@@ -2,7 +2,7 @@
 
   <div class="bev-hd">
     <div class="bev-title">Cómo medir el progreso hacia AGI</div>
-    <div class="bev-sub">Cinco dimensiones distintas: ingeniería de software, autonomía real, razonamiento general, ciencias duras de frontera e impacto científico directo. Selecciona un benchmark para explorar la evolución.</div>
+    <div class="bev-sub">Selecciona una prueba para ver qué tarea mide.</div>
   </div>
 
   <div class="bev-tabs" role="tablist">
@@ -36,7 +36,7 @@
   <!-- ======================== PANEL: SWE-bench ======================== -->
   <div class="bev-panel" data-panel="swe">
     <div class="bev-panel-intro">
-      <strong>SWE-bench Verified</strong> — 500 bugs reales de GitHub. Un modelo autónomo lee el repo, identifica el fallo y genera el parche correcto, sin ver los tests de validación. Mide ingeniería de software real, no completar código en un IDE.
+      <strong>SWE-bench Verified</strong> · 500 incidencias de GitHub con pruebas de validación.
     </div>
     <div class="bev-chart">
       <div class="bev-bars">
@@ -56,13 +56,6 @@
           <div class="bev-bar-label">Ingeniero senior<span class="bev-bar-year">referencia humana</span></div>
           <div class="bev-bar-track bev-bar-track--human"><div class="bev-bar-fill bev-bar-fill--human" style="--pct:100"><span class="bev-bar-val">~100%</span></div></div>
         </div>
-      </div>
-      <div class="bev-tag-row">
-        <div class="bev-tag bev-tag--warn">SWE-bench Pro (2025-2026) · variante más dura · modelos actuales ~30-40% — el benchmark sube cuando el anterior se satura</div>
-      </div>
-      <div class="bev-insight">
-        <div class="bev-insight-icon">↑</div>
-        <div>De 1,7% en 2023 a 76,8% en feb 2026 — en menos de tres años. Números con mini-SWE-agent v2 (evaluación estándar). El campo migra ahora a <em>SWE-bench Pro</em> donde los scores vuelven a caer (30-55%), señal de que los benchmarks se saturan antes de que el problema real esté resuelto.</div>
       </div>
     </div>
     <div class="bev-source">Fuente: swebench.com · leaderboard oficial mini-SWE-agent v2.0.0 (feb 2026)</div>
@@ -368,6 +361,21 @@
     <div class="bev-source">Fuente: Nature (2022, 2023, 2024) · Science 2023 · Nobel de Química 2024 · Google DeepMind · Gemini 3 Deep Think announcement (blog.google, 12 feb 2026) · DeepMind + CFS (deepmind.google, oct 2025)</div>
   </div>
 
+  <details class="s5-worked-detail">
+    <summary>Cómo comparar las versiones de SWE-bench</summary>
+    <div>
+      <div class="bev-panel-intro">
+        <strong>SWE-bench Verified</strong> — 500 bugs reales de GitHub. Un modelo autónomo lee el repo, identifica el fallo y genera el parche correcto, sin ver los tests de validación. Mide ingeniería de software real, no completar código en un IDE.
+      </div>
+      <div class="bev-tag-row">
+        <div class="bev-tag bev-tag--warn">SWE-bench Pro (2025-2026) · variante más dura · modelos actuales ~30-40% — el benchmark sube cuando el anterior se satura</div>
+      </div>
+      <div class="bev-insight">
+        <div class="bev-insight-icon">↑</div>
+        <div>De 1,7% en 2023 a 76,8% en feb 2026 — en menos de tres años. Números con mini-SWE-agent v2 (evaluación estándar). El campo migra ahora a <em>SWE-bench Pro</em> donde los scores vuelven a caer (30-55%), señal de que los benchmarks se saturan antes de que el problema real esté resuelto.</div>
+      </div>
+    </div>
+  </details>
 </div>
 
 <script>
@@ -585,7 +593,8 @@
 .bev-sci-frontier-row { display: grid; gap: 5px; border: 1px solid var(--bev-bd); border-radius: 10px; padding: 10px 12px; background: color-mix(in srgb,var(--bev-bg) 93%,#0f172a 7%); }
 .bev-sci-frontier-name { font-size: 13px; font-weight: 800; line-height: 1.3; }
 .bev-sci-frontier-sub { display: block; font-size: 11px; font-weight: 500; color: var(--bev-mut); font-style: normal; margin-top: 1px; }
-.bev-sci-frontier-bar-wrap { display: flex; align-items: center; gap: 8px; height: 20px; }
+/* All scores use the full row as the scale, regardless of label length. */
+.bev-sci-frontier-bar-wrap { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 18px auto; gap: 4px; }
 .bev-sci-frontier-bar { height: 100%; width: 0%; background: var(--fc, var(--bev-a)); border-radius: 4px; min-width: 3px; flex-shrink: 0; }
 .bev-sci-frontier-bar.bev-animated { animation: bevFrontierGrow .7s cubic-bezier(.22,.68,0,1.2) forwards; }
 @keyframes bevFrontierGrow { from { width:0%; } to { width:calc(var(--fpct)*1%); } }

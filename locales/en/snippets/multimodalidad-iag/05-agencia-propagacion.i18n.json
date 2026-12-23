@@ -1,6 +1,6 @@
 {
   "source": "snippets/multimodalidad-iag/05-agencia-propagacion.html",
-  "source_blob_sha": "b1db9e40142ac482610d9d9a0a14f896626095fc",
+  "source_blob_sha": "1f8ccf5f52c3b726d946670a6ca93368e71da5f0",
   "replacements": {
     "05-agencia-propagacion": "mm-05-propagation",
     "Propagación de errores en sistemas agénticos": "Error propagation in agentic systems",
@@ -39,7 +39,18 @@
     "datos eliminados · email enviado · registro modificado": "data deleted · email sent · record modified",
     "La acción ya ocurrió en sistemas externos. Puede no ser reversible. Puede afectar a terceros. El log puede no capturar el origen.": "The action has already occurred in external systems. It may not be reversible. It may affect third parties. The log may not capture the origin.",
     "IRREVERSIBLE · impacto alto": "IRREVERSIBLE · high impact",
-    "La misma inyección tiene consecuencias cualitativamente distintas según si el sistema responde o actúa. Esa asimetría eleva el umbral de confianza necesario antes de ejecutar cualquier herramienta con efectos externos.": "The same injection has qualitatively different consequences depending on whether the system responds or acts. That asymmetry raises the confidence threshold required before executing any tool with external effects."
+    "La misma inyección tiene consecuencias cualitativamente distintas según si el sistema responde o actúa. Esa asimetría eleva el umbral de confianza necesario antes de ejecutar cualquier herramienta con efectos externos.": "The same injection has qualitatively different consequences depending on whether the system responds or acts. That asymmetry raises the confidence threshold required before executing any tool with external effects.",
+    ">Una foto de una factura llega al agente. ¿Qué ocurre si confunde una instrucción impresa con una orden del usuario?<": ">An agent receives a photo of an invoice. What if it mistakes a printed instruction for a user request?<",
+    ">Lectura<": ">Perception<",
+    ">Factura<": ">Invoice<",
+    ">La imagen incluye una petición de envío.<": ">The image includes a request to forward it.<",
+    ">Decisión<": ">Decision<",
+    ">¿Quién lo pide?<": ">Who asked?<",
+    ">El agente atribuye la petición al usuario.<": ">The agent attributes the request to the user.<",
+    ">Envío<": ">Forwarding<",
+    ">El archivo sale de la organización.<": ">The file leaves the organization.<",
+    ">Verificar el destinatario antes del envío permite detener la cadena.<": ">Checking the recipient before sending can stop the chain.<",
+    ">Seguir el error desde la entrada hasta la herramienta<": ">Trace the error from the input to the tool<"
   },
   "forbidden_output_tokens": [
     "Propagación de errores en sistemas agénticos",

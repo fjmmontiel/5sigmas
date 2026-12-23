@@ -1,6 +1,6 @@
 {
   "source": "snippets/multimodalidad-iag/03-cross-attention-acceso.html",
-  "source_blob_sha": "92601164a22abc03caecaa32241a129807f77516",
+  "source_blob_sha": "7946507739b7dc8c6988273afaac50ac3d2d8d19",
   "replacements": {
     "03-cross-attention-acceso": "mm-03-cross-attention",
     "Cuándo accede el modelo a la imagen": "When the model can access the image",
@@ -32,7 +32,18 @@
     "El modelo accede al detalle visual relevante en el momento exacto en que lo necesita, no solo al inicio": "The model accesses the relevant visual detail exactly when it needs it, not only at the beginning",
     "Coste": "Cost",
     "Overhead en inferencia": "Inference overhead",
-    "Las capas adicionales de cross-attention aumentan el coste por token y dificultan el escalado horizontal": "Additional cross-attention layers increase per-token cost and make horizontal scaling harder"
+    "Las capas adicionales de cross-attention aumentan el coste por token y dificultan el escalado horizontal": "Additional cross-attention layers increase per-token cost and make horizontal scaling harder",
+    ">Una foto muestra dos vasos. El usuario pregunta cuál está más lleno.<": ">A photo shows two glasses. The user asks which one is fuller.<",
+    ">Antes de responder<": ">Before the answer<",
+    ">El codificador representa los dos vasos.<": ">The encoder represents both glasses.<",
+    ">Al conectar<": ">At the connector<",
+    ">Vectores visuales<": ">Visual vectors<",
+    ">El conector los adapta al modelo de lenguaje.<": ">The connector maps them into the language model.<",
+    ">Al generar<": ">During generation<",
+    ">Comparación<": ">Comparison<",
+    ">Cada palabra puede atender a distintos vectores ya calculados.<": ">Each word can attend to different precomputed vectors.<",
+    ">Si se pierde el nivel del agua al codificar, releer esos vectores no lo recupera.<": ">If encoding loses the water level, rereading those vectors cannot recover it.<",
+    ">Ver qué información queda disponible en cada paso<": ">See what each step can still access<"
   },
   "forbidden_output_tokens": [
     "Cuándo accede",

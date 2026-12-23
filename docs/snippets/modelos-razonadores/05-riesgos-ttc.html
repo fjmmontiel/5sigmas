@@ -1,7 +1,7 @@
 <div class="rie-wrap" data-demo="05-riesgos-ttc" data-default="cot">
   <div class="rie-hd">
     <div class="rie-title">Dos riesgos propios del razonamiento extendido</div>
-    <div class="rie-sub">A mayor TTC, mayor opacidad del proceso y mayor superficie para que el modelo optimice el objetivo medible en lugar del objetivo real.</div>
+    <div class="rie-sub">Con más cómputo en inferencia, el proceso puede volverse más opaco.</div>
   </div>
 
   <nav class="rie-nav" data-role="tablist" aria-label="Riesgos TTC">
@@ -13,6 +13,17 @@
 
     <!-- TAB 1: COT ILEGIBLE -->
     <section class="rie-panel" data-panel="cot">
+      <div class="s5-worked" data-example="compare">
+        <p>¿Cómo comprobarías la respuesta?</p>
+        <ol>
+          <li><b>Resultado reproducible</b><strong>15 % de 240</strong><span>240 × 0,15 = 36. Puedes repetir el cálculo.</span></li>
+          <li><b>Solo el resultado</b><strong>36</strong><span>Faltan la cantidad de partida y la operación.</span></li>
+        </ol>
+        <p>Un cálculo verificable respalda el resultado. El proceso interno sigue sin observarse.</p>
+      </div>
+      <details class="s5-worked-detail">
+        <summary>Comparar las trazas y la evidencia del estudio</summary>
+        <div>
       <div class="rie-panel-body">
         <div class="rie-claim">
           <div class="rie-claim-k">Principio de supervisión · Jose (2025) · 14 modelos analizados</div>
@@ -39,6 +50,8 @@
           <p>Si la estrategia de supervisión se basa en monitorizar el razonamiento del modelo, la ilegibilidad del CoT elimina esa capa de defensa. El modelo puede estar produciendo respuestas correctas por razones que el equipo no puede auditar.</p>
         </div>
       </div>
+        </div>
+      </details>
     </section>
 
     <!-- TAB 2: ESPECIFICACIÓN INCOMPLETA -->

@@ -1,7 +1,7 @@
 <div class="rl-wrap" data-demo="04-routellm-decision" data-default="flujo">
   <div class="rl-hd">
     <div class="rl-title">RouteLLM: enrutar cada query al modelo correcto</div>
-    <div class="rl-sub">Un clasificador ligero decide qué nivel de compute necesita cada petición. Las sencillas van a modelos rápidos y baratos; solo las complejas activan el razonamiento profundo.</div>
+    <div class="rl-sub">¿Qué modelo basta para responder?</div>
   </div>
 
   <nav class="rl-nav" data-role="tablist" aria-label="Secciones">
@@ -14,7 +14,7 @@
 
     <!-- TAB 1: Flujo -->
     <section class="rl-panel" data-panel="flujo">
-      <div class="rl-intro">El router opera antes de que la query llegue al modelo de inferencia. Añade latencia mínima (~50ms) pero puede reducir el coste total en un 60-80%.</div>
+      <div class="rl-intro">Ejemplo con ~50 ms de clasificación y un ahorro estimado del 60–80%.</div>
       <div class="rl-flow">
 
         <div class="rl-node rl-node--query">
@@ -22,8 +22,8 @@
           <div class="rl-node-label">Query de usuario</div>
           <div class="rl-node-examples">
             <div class="rl-eg rl-eg--simple">"¿Cuánto es 15% de 240?"</div>
-            <div class="rl-eg rl-eg--medium">"Resume este artículo en 3 puntos"</div>
-            <div class="rl-eg rl-eg--complex">"Analiza los fallos de razonamiento en este argumento filosófico"</div>
+            <div class="rl-eg rl-eg--medium">«Resume este artículo»</div>
+            <div class="rl-eg rl-eg--complex">«Detecta falacias en este argumento»</div>
           </div>
         </div>
 
@@ -32,7 +32,7 @@
         <div class="rl-node rl-node--router">
           <div class="rl-node-icon">🔀</div>
           <div class="rl-node-label">Router (clasificador ligero)</div>
-          <div class="rl-node-desc">Modelo pequeño (~1B parámetros) que predice la dificultad de la query. Opera en ~50ms, mucho menos que el tiempo de inferencia del modelo destino.</div>
+          <div class="rl-node-desc">Estima la dificultad.</div>
           <div class="rl-score-bar">
             <div class="rl-score-label">Puntuación de complejidad</div>
             <div class="rl-score-track">

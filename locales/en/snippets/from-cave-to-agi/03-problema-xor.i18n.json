@@ -1,20 +1,16 @@
 {
   "source": "snippets/from-cave-to-agi/03-problema-xor.html",
-  "source_blob_sha": "af5a02f4d2e8b4b373107df82ca9d65c434f6dc4",
+  "source_blob_sha": "9bfe282ede73d09274238ce2e543312f2105b3a2",
   "replacements": {
     "Por qué un perceptrón no puede aprender XOR": "Why a perceptron cannot learn XOR",
-    "Un perceptrón clasifica trazando una línea recta. XOR tiene cuatro casos dispuestos de forma que ninguna línea puede separarlos. Esa incompatibilidad es geométrica, no algorítmica.": "A perceptron classifies by drawing a straight line. XOR has four cases arranged so that no line can separate them. That incompatibility is geometric, not algorithmic.",
     "La tarea": "The task",
     "El perceptrón": "The perceptron",
     "El problema": "The problem",
     "La prueba": "The proof",
     "La solución": "The solution",
     "XOR · La función": "XOR · The function",
-    "Separar con una línea significa: todos los 0s a un lado, todos los 1s al otro": "Separating with a line means: all 0s on one side, all 1s on the other",
-    "Un perceptrón clasifica trazando una línea en el plano de entrada. Para que funcione, todos los puntos de cada clase deben quedar en lados opuestos de esa línea. La función AND lo permite: sus cuatro casos tienen los 1s agrupados en una esquina. XOR no: sus 0s y sus 1s están en esquinas alternas, en diagonal.": "A perceptron classifies by drawing a line in the input plane. For it to work, all points from each class must lie on opposite sides of that line. AND allows this: its four cases have the 1s grouped in one corner. XOR does not: its 0s and 1s occupy alternating diagonal corners.",
     "XOR — no separable ✗": "XOR — not separable ✗",
     "El problema →": "The problem →",
-    "en AND los tres 0s están juntos y el único 1 está aislado: la línea diagonal los separa limpiamente. En XOR los 0s y los 1s se alternan en diagonal, sin ningún lado donde agruparse.": "in AND the three 0s are together and the only 1 is isolated: a diagonal line separates them cleanly. In XOR the 0s and 1s alternate diagonally, with no side on which either class can be grouped.",
     "El perceptrón · Cómo clasifica": "The perceptron · How it classifies",
     "Un perceptrón suma las entradas con pesos y aplica un umbral. Eso es una línea recta.": "A perceptron weights and sums the inputs, then applies a threshold. Geometrically, that is a straight line.",
     "Un perceptrón toma las entradas A y B, las multiplica por unos pesos w₁ y w₂, suma un término de sesgo b, y decide: si el resultado supera 0, predice clase 1; si no, clase 0. Esa regla de decisión divide el plano en exactamente dos regiones separadas por una línea recta. El aprendizaje consiste en ajustar w₁, w₂ y b para que esa línea separe bien las clases.": "A perceptron takes inputs A and B, multiplies them by weights w₁ and w₂, adds a bias term b, and decides: if the result is above 0, it predicts class 1; otherwise class 0. That decision rule divides the plane into exactly two regions separated by a straight line. Learning adjusts w₁, w₂ and b so that this line separates the classes as well as possible.",
@@ -52,7 +48,11 @@
     "La clave →": "The key →",
     "(0,1) y (1,0) colapsan al mismo punto en el espacio oculto. La capa oculta no clasifica: transforma. La neurona de salida sigue siendo una línea recta, pero trazada en un espacio que la capa oculta ya dobló.": "(0,1) and (1,0) collapse to the same point in the hidden space. The hidden layer does not classify: it transforms. The output neuron still draws a straight line, but in a space that the hidden layer has already bent.",
     "← Anterior": "← Previous",
-    "Siguiente →": "Next →"
+    "Siguiente →": "Next →",
+    "¿Puede una sola recta separar los ceros de los unos?": "Can one straight line separate the zeros from the ones?",
+    "Una recta para dos clases": "One line for two classes",
+    "En AND, la recta aísla la única esquina con un 1.": "For AND, the line isolates the only corner marked 1.",
+    "En XOR, los unos quedan en diagonal. Al agruparlos, se cuela un cero.": "In XOR, the ones are diagonally opposite. Grouping them also picks up a zero."
   },
   "forbidden_output_tokens": [
     "Por qué un perceptrón no puede",

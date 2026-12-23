@@ -1,20 +1,15 @@
 {
   "source": "snippets/modelos-razonadores/04-routellm-decision.html",
-  "source_blob_sha": "aa9dbe094ba62ba8aca4c218ad189b104cb3c200",
+  "source_blob_sha": "46698005f5b0a1985d225acae0d3a476b9162200",
   "replacements": {
     "RouteLLM: enrutar cada query al modelo correcto": "RouteLLM: route each query to the right model",
-    "Un clasificador ligero decide qué nivel de compute necesita cada petición. Las sencillas van a modelos rápidos y baratos; solo las complejas activan el razonamiento profundo.": "A lightweight classifier decides how much compute each request needs. Simple requests go to fast, inexpensive models; only complex ones activate deep reasoning.",
     "Secciones": "Sections",
     "Flujo de decisión": "Decision flow",
     "El clasificador": "The classifier",
     "Impacto en coste": "Cost impact",
-    "El router opera antes de que la query llegue al modelo de inferencia. Añade latencia mínima (~50ms) pero puede reducir el coste total en un 60-80%.": "The router runs before the query reaches the inference model. It adds minimal latency (~50 ms) but can reduce total cost by 60–80%.",
     "Query de usuario": "User query",
     "\"¿Cuánto es 15% de 240?\"": "\"What is 15% of 240?\"",
-    "\"Resume este artículo en 3 puntos\"": "\"Summarize this article in 3 points\"",
-    "\"Analiza los fallos de razonamiento en este argumento filosófico\"": "\"Analyze the reasoning failures in this philosophical argument\"",
     "Router (clasificador ligero)": "Router (lightweight classifier)",
-    "Modelo pequeño (~1B parámetros) que predice la dificultad de la query. Opera en ~50ms, mucho menos que el tiempo de inferencia del modelo destino.": "Small model (~1B parameters) that predicts query difficulty. It runs in ~50 ms, far less than the destination model's inference time.",
     "Puntuación de complejidad": "Complexity score",
     "Simple": "Simple",
     "Medio": "Medium",
@@ -40,7 +35,12 @@
     "Rendimiento": "Performance",
     "Con routing (umbral conservador)": "With routing (conservative threshold)",
     "Con routing (umbral agresivo)": "With routing (aggressive threshold)",
-    "El routing no es solo una optimización de infraestructura — es una decisión de producto. Implica decidir qué tipo de errores el sistema está dispuesto a aceptar y cuánto cuesta la fiabilidad adicional.": "Routing is not only an infrastructure optimization — it is a product decision. It means deciding which errors the system is willing to accept and how much additional reliability is worth."
+    "El routing no es solo una optimización de infraestructura — es una decisión de producto. Implica decidir qué tipo de errores el sistema está dispuesto a aceptar y cuánto cuesta la fiabilidad adicional.": "Routing is not only an infrastructure optimization — it is a product decision. It means deciding which errors the system is willing to accept and how much additional reliability is worth.",
+    "«Detecta falacias en este argumento»": "“Find fallacies in this argument”",
+    "«Resume este artículo»": "“Summarize this article”",
+    "¿Qué modelo basta para responder?": "Which model is enough for the task?",
+    "Ejemplo con ~50 ms de clasificación y un ahorro estimado del 60–80%.": "Example with ~50 ms for classification and estimated savings of 60–80%.",
+    "Estima la dificultad.": "Estimates difficulty."
   },
   "forbidden_output_tokens": [
     "enrutar cada query",

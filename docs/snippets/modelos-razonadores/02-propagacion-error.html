@@ -1,7 +1,6 @@
 <div class="pe-wrap" data-demo="02-propagacion-error" data-default="cadena">
   <div class="pe-hd">
     <div class="pe-title">Propagación de error en cadenas de razonamiento</div>
-    <div class="pe-sub">Un error en el paso 2 de 6 no se queda ahí: se amplifica a medida que los pasos siguientes construyen sobre una premisa incorrecta.</div>
   </div>
 
   <nav class="pe-nav" data-role="tablist" aria-label="Secciones">
@@ -13,6 +12,23 @@
 
     <!-- TAB 1: Cadena con error -->
     <section class="pe-panel" data-panel="cadena">
+      <div class="s5-worked" data-example="calendar">
+        <p>Del 15 de marzo al 10 de junio, contando ambos extremos, ¿dónde se pierde un día?</p>
+        <svg class="s5-count-days" viewBox="0 0 193 42" aria-hidden="true" focusable="false">
+          <rect x="4" y="4" width="8" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-dasharray="2 1"/><rect x="15" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="26" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="37" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="48" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="59" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="70" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="81" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="92" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="103" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="114" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="125" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="136" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="147" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="158" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="169" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="180" y="4" width="8" height="13" rx="1.5" fill="var(--accent)"/>
+          <rect x="4" y="25" width="8" height="13" rx="1.5" fill="var(--result)"/><rect x="15" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="26" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="37" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="48" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="59" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="70" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="81" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="92" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="103" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="114" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="125" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="136" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="147" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="158" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="169" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/><rect x="180" y="25" width="8" height="13" rx="1.5" fill="var(--accent)"/>
+        </svg>
+        <ol>
+          <li><b>Marzo</b><strong>31 − 15 = 16</strong><span>Falta el día 15.</span></li>
+          <li><b>Marzo corregido</b><strong>31 − 15 + 1 = 17</strong><span>Del 15 al 31, ambos incluidos.</span></li>
+          <li><b>Abril, mayo y junio</b><strong>30 + 31 + 10 = 71</strong><span>El resto del cálculo se mantiene.</span></li>
+        </ol>
+        <p>El resultado pasa de 87 a 88 días al incluir el primer día.</p>
+      </div>
+      <details class="s5-worked-detail">
+        <summary>Revisar los seis pasos del cálculo</summary>
+        <div>
+          <div class="pe-sub">Un error en el paso 2 de 6 no se queda ahí: se amplifica a medida que los pasos siguientes construyen sobre una premisa incorrecta.</div>
       <div class="pe-intro">Problema: "¿Cuántos días hay entre el 15 de marzo y el 10 de junio, contando ambos extremos?" — El error en el paso 2 contamina todos los siguientes.</div>
       <div class="pe-chain">
 
@@ -81,6 +97,8 @@
         </div>
 
       </div>
+        </div>
+      </details>
     </section>
 
     <!-- TAB 2: Implicaciones -->
