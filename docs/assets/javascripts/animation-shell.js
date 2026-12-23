@@ -330,9 +330,13 @@
         note.className = "s5-chart-help";
         note.textContent = english ? "Click or focus the diagram to zoom. Press Esc to reset."
           : "Haz clic o enfoca el gráfico para ampliarlo. Pulsa Esc para volver.";
-        // The zoom hint belongs to the reader, outside the scientific diagram.
+        // A standalone embed owns a single diagram. Only the article reader
+        // has room for a sibling hint. Both keep the accessible description.
         const figure = panel.closest(".s5v");
-        if (!figure.previousElementSibling?.classList.contains("s5-chart-help")) figure.before(note);
+        if (figure.closest(".md-content__inner") &&
+            !figure.previousElementSibling?.classList.contains("s5-chart-help")) {
+          figure.before(note);
+        }
         panel.setAttribute("aria-description", note.textContent);
         panel.addEventListener("keydown", event => {
           if (event.target === panel && event.key === "Escape") panel.blur();
