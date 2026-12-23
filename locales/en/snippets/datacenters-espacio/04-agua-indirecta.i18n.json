@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-agua-indirecta.html",
-  "source_blob_sha": "56d99cac46ad6537b665745f115a2307026cfabc",
+  "source_blob_sha": "ab6f5c5e33e5cc21d4a4db9cc0b5d2862d98b37f",
   "replacements": {
     "data-demo=\"04-agua-indirecta\"": "data-demo=\"dc-04-indirect-water\"",
     ">iceberg hídrico</div>": ">water iceberg</div>",
-    ">El agua visible de refrigeracion no es toda la huella hidrica</div>": ">Visible cooling water is not the whole water footprint</div>",
+    ">Generar electricidad también consume agua</div>": ">Visible cooling water is not the whole water footprint</div>",
     ">El consumo directo de torres es solo la superficie: la electricidad puede arrastrar agua aguas arriba según el mix energético.</div>": ">Direct cooling-tower consumption is only the visible layer: electricity can carry upstream water use depending on the power mix.</div>",
-    "aria-label=\"El agua visible de refrigeracion no es toda la huella hidrica\"": "aria-label=\"Visible cooling water is not the whole water footprint\"",
+    "aria-label=\"Generar electricidad también consume agua\"": "aria-label=\"Visible cooling water is not the whole water footprint\"",
     ">Agua directa</text>": ">Direct water</text>",
     ">torres, humidificación, clima local</text>": ">towers, humidification, local climate</text>",
     ">Más del 60% puede ser indirecta</text>": ">More than 60% can be indirect</text>",

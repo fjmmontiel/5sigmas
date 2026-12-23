@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-wue-refrigeracion.html",
-  "source_blob_sha": "d517e3cd5378b3be24362a5715f5c6782214fb19",
+  "source_blob_sha": "834330fcde1e86ffffe2856fd0243ded8d09c437",
   "replacements": {
     "data-demo=\"04-wue-refrigeracion\"": "data-demo=\"dc-04-wue\"",
     ">uso de agua · WUE</div>": ">WUE trade-off</div>",
-    ">La refrigeración cambia agua directa por energía y complejidad</div>": ">Cooling trades direct water for energy and complexity</div>",
+    ">Cuánta agua consume cada sistema de refrigeración</div>": ">Cooling trades direct water for energy and complexity</div>",
     ">El WUE mide agua directa, pero cada tecnología desplaza el coste hacia electricidad, clima operativo o CAPEX.</div>": ">WUE measures direct water, but each technology shifts cost toward electricity, operating climate or CAPEX.</div>",
-    "aria-label=\"La refrigeración cambia agua directa por energía y complejidad\"": "aria-label=\"Cooling trades direct water for energy and complexity\"",
+    "aria-label=\"Cuánta agua consume cada sistema de refrigeración\"": "aria-label=\"Cooling trades direct water for energy and complexity\"",
     ">litros consumidos por kWh IT</text>": ">litres consumed per IT kWh</text>",
     ">1,5-2,5</text>": ">1.5–2.5</text>",
     ">evaporativa</text>": ">evaporative</text>",

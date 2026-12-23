@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/02-solar-orbita.html",
-  "source_blob_sha": "abc5a55ebf1dc40fe613d2203c6f399891d85b79",
+  "source_blob_sha": "0d28c182f84f81ffab1dd6d40f01c293c0477c33",
   "replacements": {
     "data-demo=\"02-solar-orbita\"": "data-demo=\"dc-02-solar\"",
     ">órbita solar</div>": ">orbital solar</div>",
-    ">La ventaja solar orbital es continuidad, no magia térmica</div>": ">Orbital solar's advantage is continuity, not thermal magic</div>",
+    ">Más horas de sol también exigen evacuar calor</div>": ">Orbital solar's advantage is continuity, not thermal magic</div>",
     ">Una órbita bien elegida reduce noches y nubes, pero toda la energía consumida vuelve como calor que hay que radiar.</div>": ">A well-chosen orbit reduces nights and clouds, but all consumed energy returns as heat that must be radiated.</div>",
-    "aria-label=\"La ventaja solar orbital es continuidad, no magia térmica\"": "aria-label=\"Orbital solar's advantage is continuity, not thermal magic\"",
+    "aria-label=\"Más horas de sol también exigen evacuar calor\"": "aria-label=\"Orbital solar's advantage is continuity, not thermal magic\"",
     ">95-99% de sol</text>": ">95–99% sunlight</text>",
     ">órbita amanecer-ocaso</text>": ">dawn–dusk orbit</text>",
     ">+36-40% irradiancia</text>": ">+36–40% irradiance</text>",

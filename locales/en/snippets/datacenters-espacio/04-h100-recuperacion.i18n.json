@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-h100-recuperacion.html",
-  "source_blob_sha": "53bc501b0e947d67388c6633d56bd18470a5a311",
+  "source_blob_sha": "fb693c779e920f84b51bfd169bc9525886ce1ffb",
   "replacements": {
     "data-demo=\"04-h100-recuperacion\"": "data-demo=\"dc-04-gpu-recovery\"",
     ">ciclo de GPU</div>": ">GPU lifecycle</div>",
-    ">La circularidad reduce exposición, pero no sustituye demanda nueva</div>": ">Circularity reduces exposure, but it does not replace new demand</div>",
+    ">Qué se recupera al retirar una GPU</div>": ">Circularity reduces exposure, but it does not replace new demand</div>",
     ">Reutilizar y recuperar hardware baja presión marginal; no borra el tirón de nuevos racks de IA ni la compra de GPUs.</div>": ">Reusing and recovering hardware lowers marginal pressure; it does not erase demand for new AI racks and GPUs.</div>",
-    "aria-label=\"La circularidad reduce exposición, pero no sustituye demanda nueva\"": "aria-label=\"Circularity reduces exposure, but it does not replace new demand\"",
+    "aria-label=\"Qué se recupera al retirar una GPU\"": "aria-label=\"Circularity reduces exposure, but it does not replace new demand\"",
     ">Compra nueva</text>": ">New purchase</text>",
     ">la demanda sigue entrando</text>": ">new demand keeps entering</text>",
     ">3-5 años de ciclo</text>": ">3–5 year cycle</text>",

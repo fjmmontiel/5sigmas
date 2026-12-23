@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/01-por-que-espacio.html",
-  "source_blob_sha": "73c7817f2a9ce2e73faa0ed8cd820857e8a935fd",
+  "source_blob_sha": "2ba5907387af78d590bffa490b25cbd2000d0e2e",
   "replacements": {
     "data-demo=\"01-por-que-espacio\"": "data-demo=\"dc-01-why-space\"",
     ">energía, datos y masa</div>": ">three levers</div>",
-    ">El espacio cambia tres palancas, no convierte todo en viable</div>": ">Space changes three levers; it does not make everything viable</div>",
+    ">El sol aporta energía y el lanzamiento añade coste</div>": ">Space changes three levers; it does not make everything viable</div>",
     ">Energía, datos y masa tienen reglas distintas en órbita: más continuidad solar, menos volumen si filtras arriba y más coste por cada kilo.</div>": ">Energy, data and mass follow different rules in orbit: more continuous solar power, less data volume if you filter upstream, and more cost for every kilogram.</div>",
-    "aria-label=\"El espacio cambia tres palancas, no convierte todo en viable\"": "aria-label=\"Space changes three levers; it does not make everything viable\"",
+    "aria-label=\"El sol aporta energía y el lanzamiento añade coste\"": "aria-label=\"Space changes three levers; it does not make everything viable\"",
     ">Energia</text>": ">Energy</text>",
     ">solar orbital</text>": ">orbital solar</text>",
     ">mas horas utiles</text>": ">more usable hours</text>",

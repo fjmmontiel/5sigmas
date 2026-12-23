@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/02-radiadores-escala.html",
-  "source_blob_sha": "ab0e59605b84864bdc0b6482e2b01b1432837dc0",
+  "source_blob_sha": "431d0acc02dbb9ef937a4cb47a440b6853c37411",
   "replacements": {
     "data-demo=\"02-radiadores-escala\"": "data-demo=\"dc-02-radiator-scale\"",
     ">escala térmica</div>": ">thermal scale</div>",
-    ">A escala MW, disipar calor exige arquitectura de radiadores</div>": ">At MW scale, heat rejection requires radiator architecture</div>",
+    ">Cuánta superficie hace falta para disipar 2 MW</div>": ">At MW scale, heat rejection requires radiator architecture</div>",
     ">En vacío no hay convección útil: la potencia eléctrica acaba como calor y obliga a crecer en superficie emisiva, orientación y masa.</div>": ">In vacuum there is no useful convection: electrical power ends up as heat, forcing growth in emitting area, orientation constraints and mass.</div>",
-    "aria-label=\"A escala MW, disipar calor exige arquitectura de radiadores\"": "aria-label=\"At MW scale, heat rejection requires radiator architecture\"",
+    "aria-label=\"Cuánta superficie hace falta para disipar 2 MW\"": "aria-label=\"At MW scale, heat rejection requires radiator architecture\"",
     ">módulo</text>": ">module</text>",
     ">campo térmico</text>": ">thermal field</text>",
     ">radiador dedicado</text>": ">dedicated radiator</text>",

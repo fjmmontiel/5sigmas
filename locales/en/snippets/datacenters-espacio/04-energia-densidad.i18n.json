@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-energia-densidad.html",
-  "source_blob_sha": "f62506f18ae3ea76ac6bdbbd07e98dd20982e6a1",
+  "source_blob_sha": "5caa93cd30ba8913e91f434a2ed7029749023fba",
   "replacements": {
     "data-demo=\"04-energia-densidad\"": "data-demo=\"dc-04-rack-density\"",
     ">edificio térmico</div>": ">thermal building</div>",
-    ">La densidad por rack convierte el edificio en sistema térmico</div>": ">Rack density turns the building into a thermal system</div>",
+    ">Cuánta potencia concentra un rack de IA</div>": ">Rack density turns the building into a thermal system</div>",
     ">Subir potencia por rack obliga a rediseñar cableado, líquido, sala, subestación y permisos: el problema deja de ser solo servidor.</div>": ">Higher power per rack forces redesign of cabling, liquid loops, rooms, substations and permits: the problem stops being only the server.</div>",
-    "aria-label=\"La densidad por rack convierte el edificio en sistema térmico\"": "aria-label=\"Rack density turns the building into a thermal system\"",
+    "aria-label=\"Cuánta potencia concentra un rack de IA\"": "aria-label=\"Rack density turns the building into a thermal system\"",
     ">rack clásico</text>": ">traditional rack</text>",
     ">primeros racks IA</text>": ">early AI racks</text>",
     ">El límite salta de escala</text>": ">The constraint changes scale</text>",

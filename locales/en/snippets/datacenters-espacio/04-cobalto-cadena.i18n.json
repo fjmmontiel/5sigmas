@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-cobalto-cadena.html",
-  "source_blob_sha": "ccbd86107e6436477ea2cf3c44509aa9b3206008",
+  "source_blob_sha": "f5a690d22fd4d8cd546a5153a1ca8c136907c059",
   "replacements": {
     "data-demo=\"04-cobalto-cadena\"": "data-demo=\"dc-04-cobalt\"",
     ">cadena de cobalto</div>": ">cobalt supply chain</div>",
-    ">El cobalto concentra origen, refino y riesgo social</div>": ">Cobalt concentrates origin, refining and social risk</div>",
+    ">Dónde se extrae y se refina el cobalto</div>": ">Cobalt concentrates origin, refining and social risk</div>",
     ">La cadena combina extracción concentrada, refino industrial y demanda final en baterías o UPS; el riesgo no es solo precio.</div>": ">The chain combines concentrated mining, industrial refining and final demand in batteries or UPS systems; the risk is not only price.</div>",
-    "aria-label=\"El cobalto concentra origen, refino y riesgo social\"": "aria-label=\"Cobalt concentrates origin, refining and social risk\"",
+    "aria-label=\"Dónde se extrae y se refina el cobalto\"": "aria-label=\"Cobalt concentrates origin, refining and social risk\"",
     ">RDC: 74%</text>": ">DRC: 74%</text>",
     ">extracción mundial</text>": ">world mine production</text>",
     ">riesgo social localizado</text>": ">localized social risk</text>",

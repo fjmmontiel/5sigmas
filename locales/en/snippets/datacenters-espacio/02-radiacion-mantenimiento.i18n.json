@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/02-radiacion-mantenimiento.html",
-  "source_blob_sha": "dc1be82f25b905bf3b152211f44d11f4c721fcba",
+  "source_blob_sha": "83c8c4ead8f3199ac2973362aa5466c1ec54e5b7",
   "replacements": {
     "data-demo=\"02-radiacion-mantenimiento\"": "data-demo=\"dc-02-radiation\"",
     ">operación orbital</div>": ">orbital operations</div>",
-    ">La operación orbital debe sobrevivir sin taller cercano</div>": ">Orbital operations must survive without a nearby repair shop</div>",
+    ">Cómo aislar un fallo sin enviar un técnico</div>": ">Orbital operations must survive without a nearby repair shop</div>",
     ">Radiación, averías y fin de misión obligan a diseñar redundancia, aislamiento de fallos y retirada orbital desde el inicio.</div>": ">Radiation, failures and end of mission require redundancy, fault isolation and orbital removal to be designed in from the start.</div>",
-    "aria-label=\"La operación orbital debe sobrevivir sin taller cercano\"": "aria-label=\"Orbital operations must survive without a nearby repair shop\"",
+    "aria-label=\"Cómo aislar un fallo sin enviar un técnico\"": "aria-label=\"Orbital operations must survive without a nearby repair shop\"",
     ">nodo sano</text>": ">healthy node</text>",
     ">errores de bit</text>": ">bit errors</text>",
     ">módulo aislado</text>": ">isolated module</text>",

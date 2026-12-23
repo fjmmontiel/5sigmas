@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/03-proyectos-orbitales.html",
-  "source_blob_sha": "62b3bc48cc522b69bd0533eb7222384de977d6bc",
+  "source_blob_sha": "444c117c119a739f3f73ebea59c2e7fc00b6059c",
   "replacements": {
     "data-demo=\"03-proyectos-orbitales\"": "data-demo=\"dc-03-projects\"",
     ">mapa de evidencia</div>": ">evidence map</div>",
-    ">Los proyectos reales validan piezas, no el datacenter completo</div>": ">Real projects validate components, not the complete data center</div>",
+    ">Qué ha demostrado cada proyecto en órbita</div>": ">Real projects validate components, not the complete data center</div>",
     ">La evidencia actual muestra almacenamiento, cómputo a bordo o pruebas de hardware; no demuestra hiperscala orbital operativa.</div>": ">Current evidence shows storage, onboard compute or hardware tests; it does not demonstrate operational orbital hyperscale.</div>",
-    "aria-label=\"Los proyectos reales validan piezas, no el datacenter completo\"": "aria-label=\"Real projects validate components, not the complete data center\"",
+    "aria-label=\"Qué ha demostrado cada proyecto en órbita\"": "aria-label=\"Real projects validate components, not the complete data center\"",
     ">evidencia real: piezas operativas, no nube orbital completa</text>": ">real evidence: operational components, not a complete orbital cloud</text>",
     ">ejecuta apps y filtra observación</text>": ">runs apps and filters observation data</text>",
     ">límite: cómputo especializado</text>": ">limit: specialized compute</text>",

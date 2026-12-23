@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/03-arquitectura-tether.html",
-  "source_blob_sha": "617b69ab035605c3b02a0c3c7344704effa1dc23",
+  "source_blob_sha": "b10014e6b7992e6ad56c81571fe6207b7071a30e",
   "replacements": {
     "data-demo=\"03-arquitectura-tether\"": "data-demo=\"dc-03-megaproject\"",
     ">topología orbital</div>": ">tether topology</div>",
-    ">Una arquitectura con tether reparte potencia, calor y enlace</div>": ">A tether architecture separates power, heat and connectivity</div>",
+    ">Cómo se conectan los módulos en órbita</div>": ">A tether architecture separates power, heat and connectivity</div>",
     ">Paneles, cómputo, radiadores y antenas se separan físicamente para no concentrar masa, superficie térmica y comunicaciones en una caja.</div>": ">Panels, compute, radiators and antennas are physically separated so mass, thermal surface and communications are not concentrated in one box.</div>",
-    "aria-label=\"Una arquitectura con tether reparte potencia, calor y enlace\"": "aria-label=\"A tether architecture separates power, heat and connectivity\"",
+    "aria-label=\"Cómo se conectan los módulos en órbita\"": "aria-label=\"A tether architecture separates power, heat and connectivity\"",
     ">Potencia separada</text>": ">Separated power</text>",
     ">paneles orientados al Sol</text>": ">panels oriented toward the Sun</text>",
     ">Nodos de cómputo</text>": ">Compute nodes</text>",

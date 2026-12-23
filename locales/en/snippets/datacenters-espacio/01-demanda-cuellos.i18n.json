@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/01-demanda-cuellos.html",
-  "source_blob_sha": "2bfbfbb187ad60c204b8e60a67d4fb244d8a7316",
+  "source_blob_sha": "5a8a44327f92da1c8dad7094a9d35555b1ec5453",
   "replacements": {
     "data-demo=\"01-demanda-cuellos\"": "data-demo=\"dc-01-bottlenecks\"",
     ">cuellos de botella</div>": ">bottleneck map</div>",
-    ">Los cuellos físicos bloquean con severidad y plazos distintos</div>": ">Physical bottlenecks constrain capacity with different severity and lead times</div>",
+    ">La conexión a la red puede tardar años</div>": ">Physical bottlenecks constrain capacity with different severity and lead times</div>",
     ">La demanda de IA presiona agua, red, permisos, suelo, calor y latencia; el riesgo sube cuando severidad alta coincide con desbloqueos lentos.</div>": ">AI demand pressures water, the grid, permits, land, heat and latency; risk rises when severe constraints also take a long time to unlock.</div>",
-    "aria-label=\"Los cuellos físicos bloquean con severidad y plazos distintos\"": "aria-label=\"Physical bottlenecks constrain capacity with different severity and lead times\"",
+    "aria-label=\"La conexión a la red puede tardar años\"": "aria-label=\"Physical bottlenecks constrain capacity with different severity and lead times\"",
     ">tiempo para desbloquear capacidad</text>": ">time to unlock capacity</text>",
     ">semanas / meses</text>": ">weeks / months</text>",
     ">años</text>": ">years</text>",

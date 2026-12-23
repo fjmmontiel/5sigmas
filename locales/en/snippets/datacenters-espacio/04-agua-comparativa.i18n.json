@@ -1,12 +1,12 @@
 {
   "source": "snippets/datacenters-espacio/04-agua-comparativa.html",
-  "source_blob_sha": "b2fc46d465c77910bc1bcd217a1bbc7770e685c2",
+  "source_blob_sha": "3fed0423b2e4a9ce167a5dca2831b3de52eaeef4",
   "replacements": {
     "data-demo=\"04-agua-comparativa\"": "data-demo=\"dc-04-water-scale\"",
     ">doble escala hídrica</div>": ">dual water scale</div>",
-    ">El agua puede ser pequeña en total y crítica en una cuenca</div>": ">Water use can be small in aggregate and critical in one basin</div>",
+    ">El impacto de extraer agua depende de la cuenca</div>": ">Water use can be small in aggregate and critical in one basin</div>",
     ">Una cifra nacional baja no evita conflictos locales: clima, permisos y disponibilidad cambian el peso de cada litro.</div>": ">A low national total does not prevent local conflict: climate, permits and availability change the impact of each litre.</div>",
-    "aria-label=\"El agua puede ser pequeña en total y crítica en una cuenca\"": "aria-label=\"Water use can be small in aggregate and critical in one basin\"",
+    "aria-label=\"El impacto de extraer agua depende de la cuenca\"": "aria-label=\"Water use can be small in aggregate and critical in one basin\"",
     ">datacenters</text>": ">data centers</text>",
     ">golf</text>": ">golf courses</text>",
     ">galones retirados al día en EE.UU.</text>": ">gallons withdrawn per day in the US</text>",
