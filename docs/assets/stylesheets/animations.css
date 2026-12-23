@@ -412,3 +412,370 @@
     cursor: pointer;
     padding-inline-end: .65rem;
 }
+
+/* Labels in the interactive lessons sit inside independent, scoped styles.
+   Keep the small captions legible without changing SVG text coordinates. */
+.md-typeset :is(
+  .agc-wrap .agc-inp,
+  .agp-wrap :is(.agp-note-label, .agp-step-badge, .agp-step-local, .agp-step-tag),
+  .alg-wrap :is(.alg-cont-label, .alg-cont-method, .alg-p-tag, .alg-s-lbl),
+  .arc-wrap :is(.arc-flow-label, .arc-flow-tag, .arc-trait-group-label, .arc-variant-label, .arc-variant-model),
+  .bev-wrap .bev-bar-year,
+  .bn-wrap :is(.bn-cand-tag, .bn-prompt-label, .bn-score-val, .bn-select-label),
+  .buc-wrap :is(.buc-bl, .buc-formula-label, .buc-formula-note, .buc-lbl, .buc-tag),
+  .cap-wrap :is(.cap-cat-bar-label, .cap-cat-sub, .cap-verdict-label),
+  .cdp-wrap :is(.cdp-bar-tag, .cdp-col-tag, .cdp-insight-label),
+  .cmd-wrap :is(.cmd-prior-assoc, .cmd-q-tag, .cmd-res-badge, .cmd-res-reason, .cmd-res-tag, .cmd-sig-tag, .cmd-sig-weight),
+  .cof-wrap .cof-compare-label,
+  .ctn-wrap :is(.ctn-def-label, .ctn-flow-label, .ctn-node-desc),
+  .cue-wrap .cue-item-badge,
+  .cxa-wrap :is(.cxa-blob-label, .cxa-blob-note, .cxa-gnote, .cxa-il, .cxa-lock-label, .cxa-lock-note, .cxa-stag, .cxa-vt),
+  .da-wrap :is(.da-bar-label, .da-bar-pct, .da-ct-action, .da-ct-badge, .da-ct-dot, .da-risk-title, .da-stage-badge),
+  .ded-wrap :is(.ded-axiom-num, .ded-bridge-label, .ded-note, .ded-panel-tag, .ded-step-label),
+  .dif2-wrap .dif2-stage-step,
+  .dp-wrap .dp-premise-k,
+  .ec-wrap :is(.ec-lv-box, .ec-lv-keep, .ec-lv-lose, .ec-lv-sys, .ec-lv-tag),
+  .eca-wrap :is(.eca-scale-output, .eca-scale-tag, .eca-scale-why, .eca-section-label),
+  .ecl-wrap :is(.ecl-bex, .ecl-btag, .ecl-il, .ecl-pc, .ecl-sd, .ecl-ttok),
+  .eco-wrap .eco-event-tag,
+  .elec-wrap .elec-dim-k,
+  .er-wrap .er-step-tag,
+  .esp-wrap :is(.esp-stat-note, .esp-stat-tag),
+  .exv-wrap :is(.exv-doc-size, .exv-hidden-badge, .exv-hidden-sub, .exv-side-tag, .exv-think-label),
+  .fal-wrap .fal-card-tag,
+  .fd-wrap :is(.fd-event-label, .fd-node-num, .fd-node-sub),
+  .fgs-wrap :is(.fgs-arrow-label, .fgs-attack-line, .fgs-attack-tag, .fgs-badge, .fgs-prompt-label, .fgs-prompt-line, .fgs-section-label, .fgs-state-tag),
+  .gate-wrap .gate-tt-title,
+  .grn-wrap :is(.grn-box-desc, .grn-col-tag, .grn-def-label, .grn-note-label, .grn-resp-note, .grn-step-lbl),
+  .ha-wrap .ha-card-label,
+  .hac-wrap :is(.hac-step-badge, .hac-step-tag),
+  .hbl-wrap :is(.hbl-mec-label, .hbl-q-tag, .hbl-resp-badge, .hbl-resp-tag, .hbl-scene-tag),
+  .inv-wrap :is(.inv-bl, .inv-lbl, .inv-tag),
+  .ivs-wrap :is(.ivs-card-models, .ivs-card-type, .ivs-proc-sub),
+  .les-wrap :is(.les-ex-label, .les-explorer-label, .les-formula-eq, .les-formula-note, .les-insight-tag, .les-spanel-badge),
+  .ma-wrap :is(.ma-fw-add-k, .ma-fw-miss-k),
+  .mec-wrap :is(.mec-epoch-note, .mec-epoch-range, .mec-type-badge),
+  .mem-wrap :is(.mem-contrast-label, .mem-ctx-label, .mem-ctx-seg),
+  .met-wrap :is(.met-contrast-note, .met-contrast-tag, .met-exp-tag, .met-signal-label),
+  .nlp-wrap :is(.nlp-bl, .nlp-lbl, .nlp-prob-val, .nlp-tag, .nlp-vis-label, .nlp-win-hl, .nlp-win-note),
+  .num-wrap :is(.num-can-title, .num-era, .num-example-label),
+  .ocr-wrap :is(.ocr-doc-cap, .ocr-doc-tag, .ocr-insight-label, .ocr-perf-label, .ocr-regime-badge, .ocr-result-label, .ocr-result-tag, .ocr-tasks-label),
+  .ot-wrap .ot-curve-label-y,
+  .pat-wrap :is(.pat-card-tag, .pat-footer-label),
+  .pe-wrap .pe-step-tag,
+  .pft-wrap :is(.pft-input-label, .pft-output-label, .pft-tab-num),
+  .piv-wrap :is(.piv-badge, .piv-doc-line, .piv-fstep-tag, .piv-section-label),
+  .po-wrap :is(.po-chain-label, .po-reward-label, .po-reward-note, .po-step-n),
+  .prl-wrap :is(.prl-def-label, .prl-dist-note, .prl-effect-label, .prl-verdict-tag),
+  .raz-wrap .raz-prop-tag,
+  .rep-wrap :is(.rep-era, .rep-step-chip),
+  .rgp-wrap :is(.rgp-badge, .rgp-doc, .rgp-fstep-tag, .rgp-section-label),
+  .rie-wrap :is(.rie-claim-k, .rie-cot-tag),
+  .rl-wrap :is(.rl-dest-ex, .rl-fork-label, .rl-score-label, .rl-score-labels),
+  .rlvr-wrap .rlvr-step-label,
+  .rmm-wrap :is(.rmm-fstep-tag, .rmm-hr-label),
+  .rob-wrap :is(.rob-ex, .rob-note-label, .rob-scale-labels),
+  .rut-wrap .rut-layer-lbl,
+  .s12-wrap :is(.s12-bar-val, .s12-chart-label, .s12-chart-note, .s12-yr),
+  .sc-wrap .sc-pt-badge,
+  .sga-wrap .sga-meta-tag,
+  .sim-wrap :is(.sim-bl, .sim-fn-lbl, .sim-lbl, .sim-tag),
+  .slc-wrap :is(.slc-det-title, .slc-ref, .slc-sub),
+  .srch-wrap .srch-badge,
+  .sy-wrap :is(.sy-status, .sy-turn-label),
+  .tb-wrap :is(.tb-payload-label, .tb-step-tag),
+  .tf-wrap :is(.tf-annot-label, .tf-model-tag, .tf-tl-label),
+  .tkd-wrap :is(.tkd-cmp-tag, .tkd-vq-cb-idx, .tkd-vq-cb-label, .tkd-vq-desc, .tkd-vq-patch, .tkd-vq-seq-label, .tkd-vq-tag, .tkd-vq-tok, .tkd-vq-vec),
+  .trr-wrap .trr-side-tag,
+  .vdg-wrap :is(.vdg-attn-label, .vdg-exp-tag, .vdg-exp-tasks-label, .vdg-meter-ctx, .vdg-meter-label, .vdg-tl-labels, .vdg-tl-win-label),
+  .vla-wrap :is(.vla-block-tag, .vla-note-label),
+  .vn-wrap :is(.vn-detail-active, .vn-detail-phase, .vn-ex-label, .vn-ph-name, .vn-ph-num, .vn-sub),
+  .whi-wrap :is(.whi-ai-val, .whi-side-tag, .whi-tr-badge, .whi-tr-label),
+  .wm-wrap :is(.wm-scene-note, .wm-side-tag),
+  .xor-wrap :is(.xor-bl, .xor-cmp-label, .xor-lbl, .xor-tag)
+) {
+  font-size: max(12px, .6rem) !important;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+
+/* The board and its labels must scale together. Give dense drawings an
+   independently scrollable reading surface instead of shrinking the type. */
+.md-typeset :is(
+  .slc-chart-wrap, .jc-svg-wrap, .kic-svg-wrap, .ot-curve-wrap,
+  .memlife__map, .releasegate__map, .jbsearch__trace, .jbbudget__field,
+  .atcs-sheet, .atca-sheet, .mlops-viz, .lops-viz, .agc-loop-wrap, .srch-svg-wrap
+) {
+  overflow: auto;
+  max-width: 100%;
+  min-width: 0;
+  overscroll-behavior-inline: contain;
+  scrollbar-color: var(--md-accent-fg-color) transparent;
+}
+.md-typeset :is(.atcs-sheet, .atca-sheet) > svg { min-width: 1536px; }
+.md-typeset :is(.kic-svg-wrap, .memlife__map) > svg { min-width: 1080px; }
+.md-typeset :is(.slc-chart-wrap, .jc-svg-wrap) > svg { min-width: 940px; }
+.md-typeset :is(.releasegate__map, .jbbudget__field, .jbsearch__trace) > svg { min-width: 940px; height:auto; }
+.md-typeset :is(.mlops-viz, .lops-viz, .ot-curve-wrap) > svg { min-width: 620px; }
+.md-typeset .agc-loop-wrap > svg { min-width: 472px; }
+.md-typeset .srch-svg-wrap > svg { min-width: 365px; }
+@media (max-width: 700px) {
+  .md-typeset .s5v :is(.s5v-verify__stage, .s5v-long__stage, .s5v-authority__stage, .cb-stage) { min-width: 1480px; }
+  .md-typeset .ot-panels { min-width: 0; }
+.md-typeset .s5v .s5v-action-state-machine__svg { min-width: 1200px !important; }
+}
+.md-typeset .da-ct-distance svg { height: 42px; }
+.md-typeset .vla-block-icon svg { width: 180px; height: auto; }
+.md-typeset .met-contrast-img svg { width: 100px; height: auto; }
+.md-typeset .cmd-sig-icon svg { width: 108px; height: auto; }
+.md-typeset .hbl-scene-vis text { font-size: 11px; }
+.md-typeset .whi-waveform text { font-size: 13px; fill: currentColor; }
+
+.md-typeset .s5-chart-pan:not([hidden]) {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 620;
+  line-height: 1.25;
+}
+.s5-chart-pan > span {
+  position: relative;
+  padding: 6px 0;
+  text-align: center;
+  flex: 0 1 190px;
+  border-bottom: 2px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+.s5-chart-pan > span::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: calc(var(--read-progress) * .8);
+  width: 20%;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--md-accent-fg-color);
+}
+.md-typeset .s5-chart-pan button {
+  flex: 0 0 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  font-size: 20px;
+  line-height: 1;
+}
+.s5-chart-pan button[aria-disabled=true] { opacity: .38; }
+@media screen and (max-width: 700px) {
+  .md-typeset [data-chart-sequence]:not([hidden]) {
+    display: flex !important;
+    flex-flow: row nowrap !important;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    gap: 12px;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    contain: inline-size;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+  }
+  .md-typeset [data-chart-sequence] > * {
+    box-sizing: border-box;
+    flex: 0 0 100%;
+    min-width: 0;
+    max-width: 100%;
+    margin-inline: 0;
+    scroll-snap-align: start;
+  }
+}
+
+.md-typeset .slc-wrap {
+  --slc-muted: color-mix(in srgb, currentColor 79%, var(--md-default-bg-color));
+}
+[data-md-color-scheme="default"] .md-typeset .slc-wrap {
+  --slc-c1: #006f62;
+  --slc-c2: #1056b0;
+  --slc-c3: #623cc2;
+  --slc-c4: #9b4700;
+}
+.md-typeset .s5v-action-lifecycle code { font-size: max(.61rem, 12px); }
+@media screen and (max-width: 480px) {
+  .md-typeset :is(.agi-wrap, .tur-wrap) * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .md-typeset .ga-lanes { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .tur-tape-area { overflow-x: auto; }
+  .md-typeset .xor-plot text:not(.xor-qmark) { font-size: 11px; }
+  .md-typeset .jbladder__model svg text { font-size: 15px; }
+  .md-typeset .wm-svg text { font-size: 12px; }
+  .md-typeset .whi-waveform text { font-size: 15px; }
+}
+@media screen and (max-width: 480px) {
+  .md-typeset :is(.exv-tab, .cxa-tab, .ctn-tab) {
+    white-space: normal;
+    min-width: 0;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  .md-typeset .xor-step { min-width: 0; }
+  .md-typeset .xor-lbl { text-align: center; overflow-wrap: anywhere; }
+}
+@media screen and (max-width: 480px) {
+  .md-typeset .ga-wrap .ga-axis { grid-template-columns: minmax(0,1fr) 24px minmax(0,1fr); gap: 4px; }
+  .md-typeset .ga-node { min-width: 0; overflow-wrap: anywhere; }
+}
+
+.s5-chart-help { display: none; }
+@media screen and (min-width: 701px) {
+  .md-typeset .s5v .s5-chart-help {
+    display: block;
+    margin: .4rem 0;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .s5-chart-focus:not(:focus) { cursor: zoom-in; }
+  .md-typeset .s5v .s5-chart-focus:focus .s5-chart-detail {
+    min-width: var(--s5-diagram-width) !important;
+  }
+}
+
+/* Read the comparison before expanding the evidence and original plots. */
+.md-typeset .s5-energy-glance {
+  --signal: #2247bd;
+  --second: #007565;
+  --rule: color-mix(in srgb, currentColor 20%, transparent);
+  color: var(--md-default-fg-color);
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.48;
+}
+[data-md-color-scheme="slate"] .md-typeset .s5-energy-glance {
+  --signal: #a9bcff;
+  --second: #78ddc8;
+}
+.md-typeset .s5-energy-glance h4 {
+  font-size: clamp(18px, 2vw, 23px);
+  font-weight: 750;
+  line-height: 1.23;
+  margin: 0 0 .65em;
+  color: inherit;
+  text-wrap: balance;
+}
+.md-typeset .s5-energy-glance ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block: 1px solid var(--rule);
+}
+.md-typeset .s5-energy-glance ol li {
+  padding: .62rem 0;
+  margin: 0;
+  break-inside: avoid;
+  color: inherit;
+}
+.md-typeset .s5-energy-glance li:nth-child(even) { --signal: var(--second); }
+.md-typeset .s5-energy-glance ol .s5-energy-pair { border-top: 1px solid var(--rule); }
+.md-typeset .s5-energy-glance li > div {
+  display: flex;
+  gap: 0 .45rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.md-typeset .s5-energy-glance li strong {
+  color: var(--signal);
+  font-weight: 750;
+  font-size: 1.25em;
+  font-variant-numeric: tabular-nums;
+}
+.s5-energy-glance li i {
+  display: block;
+  background: linear-gradient(90deg, var(--signal) var(--share), var(--rule) var(--share));
+  height: 10px;
+  margin: 6px 0;
+  border-radius: 2px;
+}
+.md-typeset .s5-energy-glance p { margin: .65rem 0 0; }
+.md-typeset details.s5-energy-detail {
+  margin: .55rem 0 0;
+  padding: 0;
+  min-width: 0;
+  border: none;
+  background: none;
+  box-shadow: none;
+  font-size: inherit;
+}
+.md-typeset .s5-energy-detail > summary {
+  background: none;
+  font-size: 15px;
+  font-weight: 680;
+  color: var(--md-typeset-a-color);
+  min-height: 44px;
+  padding: 10px 24px 10px 0;
+  margin: 0;
+}
+.md-typeset .s5-energy-detail > summary::before { display: none; }
+.md-typeset .s5-energy-body { display: grid; gap: 16px; min-width: 0; }
+.md-typeset details.s5-chart-note {
+  padding: 0;
+  margin: .55rem 0 0;
+  min-width: 0;
+  border: none;
+  border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  background: none;
+  box-shadow: none;
+  font-size: inherit;
+}
+.md-typeset .s5-chart-note > summary {
+  margin: 0;
+  padding: .6rem 1.6rem .6rem 0;
+  background: none;
+  min-height: 44px;
+  color: inherit;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.md-typeset .s5-chart-note > summary::before { display: none; }
+.s5-exchange { display: grid; gap: .55rem; }
+.md-typeset .vdg-attn-map svg text {
+  font: 600 12px Arial, sans-serif;
+  fill: currentColor;
+}
+@media (max-width: 480px) {
+  .md-typeset .vdg-attn-map svg text { font-size: 13.5px; letter-spacing: -.025em; }
+}
+
+/* Keep selected labels readable when a shell supplies its own foreground. */
+.md-typeset .anim-brand-shell :is(.secpath, .ragtrace, .ctxmix, .uplift3, .memlayers)
+  button[aria-pressed="true"] {
+  color: #fff !important;
+  background-color: #3047a6;
+}
+.md-typeset .anim-brand-shell .causalrt button[aria-pressed="true"] {
+  color: #111 !important;
+  background-color: #26a69a;
+}
+[data-md-color-scheme="default"] .md-typeset :is(
+  .arc-tab, .exv-tab, .hbl-tab, .ecl-tab, .vla-tab, .prl-tab, .kk-tab, .jc-tab, .kic-tab,
+  .ivs-tab, .grn-tab, .met-tab, .vdg-tab, .cxa-tab
+).active {
+  color: #142749 !important;
+}
+[data-md-color-scheme="default"] .md-typeset :is(
+  .pft-tab:not(.active), .les-stab:not(.active), .tur-btn:not(.tur-btn--primary),
+  button[data-role="tab"][aria-selected="false"], .gate-input-btn[data-val="0"]
+) {
+  color: #111827 !important;
+}
+[data-md-color-scheme="default"] .md-typeset .tur-btn.tur-btn--primary {
+  background: #3047a6;
+  color: white !important;
+}
+[data-md-color-scheme="slate"] .md-typeset :is(.ec-tab, .da-tab, .cdp-tab).active {
+  color: #a6cfff !important;
+}

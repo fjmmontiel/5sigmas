@@ -1,6 +1,6 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/04-difusion.html",
-  "source_blob_sha": "20848d03f8d8b40b1719d5e7fd613adc0b3f1e9c",
+  "source_blob_sha": "39f0518e41c70c83f0f24f3e63bfae40baca373c",
   "replacements": {
     "Por qué el impacto tarda y dónde aparece primero": "Why impact takes time and where it appears first",
     "La IA no salta del piloto al PIB. Pasa por tres etapas: primero cambia tareas, luego procesos y solo al final los agregados macro.": "AI does not jump from pilot to GDP. It passes through three stages: first tasks change, then processes, and only at the end do macro aggregates move.",
@@ -29,6 +29,15 @@
     "No importa “usar IA”, sino rediseñar procesos reales alrededor de ella.": "What matters is not “using AI,” but redesigning real processes around it.",
     "Capacidades nuevas": "New capabilities",
     "AlphaFold x45.000 o IA industrial con -2% a -5% de energía: señales que el sistema ya hace cosas nuevas.": "AlphaFold ×45,000 or industrial AI with 2–5% lower energy use: signals that the system can already do new things.",
-    "La mejora se nota antes en capacidad, calidad y reorganización que en output agregado. Por eso los usuarios la perciben antes de que el PIB la registre.": "Improvement appears earlier in capability, quality and reorganization than in aggregate output. That is why users perceive it before GDP records it."
+    "La mejora se nota antes en capacidad, calidad y reorganización que en output agregado. Por eso los usuarios la perciben antes de que el PIB la registre.": "Improvement appears earlier in capability, quality and reorganization than in aggregate output. That is why users perceive it before GDP records it.",
+    ">Del piloto al PIB<": ">From pilot to GDP<",
+    ">Tarea<": ">Task<",
+    ">Una mejora del 20–50% en tareas concretas beneficia primero a quien las realiza.<": ">A 20–50% gain in specific tasks first benefits the person doing them.<",
+    ">Proceso<": ">Workflow<",
+    ">La empresa reorganiza el trabajo para aprovechar el tiempo liberado.<": ">The company reorganises work to use the time saved.<",
+    ">Economía<": ">Economy<",
+    ">El efecto agregado depende de cuántas empresas cambien.<": ">The aggregate effect depends on how many firms change.<",
+    ">AlphaFold ×45.000 y los ahorros industriales de energía del 2–5% ilustran avances específicos. Ninguna cifra mide el crecimiento del PIB.<": ">AlphaFold ×45,000 and industrial energy savings of 2–5% illustrate specific advances. Neither figure measures GDP growth.<",
+    ">Ver datos y contexto<": ">See data and context<"
   }
 }

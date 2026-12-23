@@ -1,6 +1,6 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/03-pib-bienestar.html",
-  "source_blob_sha": "9434b2a8ba701a1e2e70434e6a7b689147c0344c",
+  "source_blob_sha": "8f08590d19bc12101ddb590be4df518d4c6bb4c2",
   "replacements": {
     "PIB vs bienestar: no responden a la misma pregunta": "GDP vs well-being: they do not answer the same question",
     "El PIB mide con precisión la actividad de mercado. El bienestar sirve para ver cómo vive la gente cuando esa actividad se reparte mal o deja costes fuera.": "GDP measures market activity precisely. Well-being shows how people live when that activity is distributed poorly or leaves costs out.",
@@ -31,7 +31,13 @@
     "Externalidades": "Externalities",
     "Crecer puede empeorar aire, tiempo o salud.": "Growth can worsen air quality, time or health.",
     "Automatización": "Automation",
-    "Más output no garantiza propósito ni seguridad.": "More output does not guarantee purpose or security."
+    "Más output no garantiza propósito ni seguridad.": "More output does not guarantee purpose or security.",
+    ">¿Qué ocurre cuando sube la producción?<": ">What changes when output rises?<",
+    ">Cuenta el valor de los bienes y servicios producidos.<": ">Measures the value of goods and services produced.<",
+    ">¿Quién recibe la renta adicional?<": ">Who receives the extra income?<",
+    ">¿Mejoran el tiempo disponible, la salud o la seguridad?<": ">Do people gain time, health or security?<",
+    ">Si la renta adicional se concentra en pocos hogares, puede subir la media sin que mejore la vida de la mayoría.<": ">If a few households capture the gains, the average can rise while most people see little change.<",
+    ">Ver datos y contexto<": ">See data and context<"
   },
   "forbidden_output_tokens": [
     "PIB vs bienestar",

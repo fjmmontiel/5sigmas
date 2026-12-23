@@ -1,6 +1,6 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/02-efecto-rebote.html",
-  "source_blob_sha": "88d0f46fd7f9ddb9de5d099a5edacc87cc8ad096",
+  "source_blob_sha": "60197a9afe82c58de8dbd9906bf21c8d7ec37eb8",
   "replacements": {
     "Por qué la eficiencia no reduce el consumo: el efecto rebote": "Why efficiency does not reduce consumption: the rebound effect",
     "Cuando una tecnología se vuelve más eficiente, su coste por unidad baja. Pero eso incentiva más uso, más casos de uso y modelos más potentes. El resultado neto puede ser mayor consumo total, no menor.": "When a technology becomes more efficient, its unit cost falls. But that encourages more use, more use cases and more powerful models. The net result can be higher total consumption, not lower consumption.",
@@ -16,7 +16,16 @@
     "Resultado": "Result",
     "Mayor demanda total": "Higher total demand",
     "El volumen de uso crece más rápido que la mejora de eficiencia. El consumo energético agregado aumenta aunque cada operación consuma menos.": "Usage volume grows faster than efficiency improves. Aggregate energy consumption rises even though each operation consumes less.",
-    "Este patrón tiene nombre: paradoja de Jevons (1865). Formulado para el carbón, aplicado después al petróleo, ahora observable en semiconductores. El consumo eléctrico de centros de datos creció de forma sostenida en los años en que la eficiencia por operación también mejoró de forma sostenida. Ambas tendencias son simultáneamente ciertas.": "This pattern has a name: the Jevons paradox (1865). Formulated for coal, later applied to oil and now observable in semiconductors. Data-center electricity consumption grew steadily during the same years in which efficiency per operation also improved steadily. Both trends are true at the same time."
+    "Este patrón tiene nombre: paradoja de Jevons (1865). Formulado para el carbón, aplicado después al petróleo, ahora observable en semiconductores. El consumo eléctrico de centros de datos creció de forma sostenida en los años en que la eficiencia por operación también mejoró de forma sostenida. Ambas tendencias son simultáneamente ciertas.": "This pattern has a name: the Jevons paradox (1865). Formulated for coal, later applied to oil and now observable in semiconductors. Data-center electricity consumption grew steadily during the same years in which efficiency per operation also improved steadily. Both trends are true at the same time.",
+    ">¿Qué ocurre si se abarata cada consulta?<": ">What if each query costs less?<",
+    ">El chip mejora<": ">The chip improves<",
+    ">Cada operación requiere menos energía.<": ">Each operation needs less energy.<",
+    ">Aparecen usos nuevos<": ">New uses emerge<",
+    ">Más aplicaciones pueden pagar el coste de inferencia.<": ">More applications can afford inference.<",
+    ">El consumo puede subir<": ">Total use can rise<",
+    ">El volumen crece más deprisa que el ahorro por operación.<": ">Volume grows faster than the savings per operation.<",
+    ">Ejemplo ilustrativo. Con la mitad de energía por consulta y el triple de consultas, el consumo sube un 50 %.<": ">Illustration. Halving energy per query while tripling the number of queries raises consumption by 50%.<",
+    ">Ver datos y contexto<": ">See data and context<"
   },
   "forbidden_output_tokens": [
     "Por qué la eficiencia no reduce",
