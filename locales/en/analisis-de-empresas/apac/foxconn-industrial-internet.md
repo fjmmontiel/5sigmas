@@ -28,11 +28,29 @@ In its [AION announcement](https://panel.fii-foxconn.com/m/xwzx/226.html), FII d
 
 A factory could use the platform to prepare image sets, train versions and distribute an approved model. Evidence for one line would include the deployed version, date, products covered and defects found later at other stations. The two publications do not provide that chain of evidence for the solder joint in our example.
 
+### A number from a different Foxconn line
+
+In January 2021 [Hon Hai described the first use of NxVAE](https://www.honhai.com/en-us/press-center/events/csr-events/533) on selected handheld device lines in mainland China. After eight months of development, the group reported that staffing needs for defect inspection on those lines had halved. The method learnt from unlabelled examples of good products. For a manufacturer starting to assemble a new item with few broken samples available, that has practical appeal.
+
+The figure belongs to a specific technology, set of lines and reporting company. The release does not establish that the lines used AION, belonged to FII or halved group spending on inspection. An employee who stops reviewing every part to investigate exceptions remains on the payroll and may be doing more valuable work.
+
+In [its 2025 annual report](https://mirror.fii-foxconn.com/static/upload/2026/03/12/202603129732.pdf#page=56) FII includes optical inspection in its automation offering. To trace a commercial tool through to a factory outcome I would request the first order naming the camera model, item under inspection, contracted volume and acceptance rule. Then I would look for the handover record. An application running alongside an inspector for six months could still be waiting for authority to make decisions independently.
+
 ## Two ways to misread a perfect photograph
 
 A connector can be intact and occupy another part’s position. A camera looking for scratches and bad solder joints could accept both. Checking that board requires comparing the layout with the work order’s bill of materials. If the customer switches revision mid-shift, the same connector can go from correct to incorrect without a single pixel changing.
 
 [MVTec LOCO AD](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad) offers 3,644 images in five categories to study problems including permissible objects in the wrong place and missing components. [MVTec AD 2](https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2) poses a different challenge with over 8,000 images and lighting conditions that may be absent from training. Both are external references for designing tests. Neither reports an AION score on FII’s line.
+
+### A ten-minute test with the board held still
+
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/decision.html", anim_shell="on") }}
+
+The overlay shows something anyone can try with a sample and two lamps. The highlight changes with the angle and the line stays in the third position. That is enough to organise the next inspection step. The line still has several possible explanations. It might be a crack, a fibre on the part or a mark on the camera’s protective window.
+
+I would move the board a few millimetres and take a third photograph. If the line stays at the same image coordinate while pad C moves, I would examine the camera first. If it moves with the pad, the inspector can magnify the surface and decide whether an electrical test is warranted. It is an inexpensive way to keep photographs of a dirty window out of a training set labelled as defective solder.
+
+[Basler describes how to place polarising filters](https://www.baslerweb.com/en-in/learning/illumination/) on both the light source and the camera to reduce reflections, particularly on non-metallic surfaces. On the board I would distinguish the plastic connector housing from the solder holding it down. A setting that makes the code on the housing legible may erase a detail revealing a deformation in the metal. Before accepting the lighting I would ask the lab to show both faults in the same trial.
 
 ## Manufacturing revenue and inspection costs
 
@@ -42,11 +60,27 @@ A connector can be intact and occupy another part’s position. A camera looking
 
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/presupuesto.html", anim_shell="on") }}
 
+### The servers it sells and the camera it buys
+
+In [the first nine months of 2026](https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/601138_20261030_AC7M.pdf#page=1) FII recorded 941.414 billion yuan in revenue, up 55.88% on the same period in 2025. Profit attributable to shareholders of the listed company was 40.375 billion and operating cash flow came to 3.216 billion. These are rounded amounts from an unaudited quarterly filing. Sales growth coincided with a small cash inflow relative to profit. Understanding why would require reconciling inventory, collection periods and supplier payments.
+
+[Management linked growth](https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/601138_20261030_AC7M.pdf#page=4) to demand for AI computing, share gains with leading customers and business with cloud providers. A company assembling more systems for those buyers may need many more test stations even if productivity per station is unchanged. To identify an AION improvement I would compare minutes per thousand boards of the same revision and the value of material rejected at the same assembly stage.
+
+The [expense statement](https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/601138_20261030_AC7M.pdf#page=10) records 8.173 billion yuan of research and development through September against 7.606 billion a year earlier. In the [cash flow statement](https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/601138_20261030_AC7M.pdf#page=13), payments for fixed assets, intangibles and other long-lived assets rose from 10.034 billion to 14.088 billion. The first line records research and development charged to earnings. The second covers assets with many uses. Estimating investment in AI inspection requires purchase orders for cameras and servers and the cost of the team maintaining the models.
+
 ## Who pays to adapt inspection
 
 FII can keep the savings from reviewing fewer boards if it charges a fixed fee per accepted unit and holds the price. At renewal a customer with access to the cost breakdown may ask for a discount. If the customer also supplies defect labels and requires an isolated environment, less work will transfer to the next contract.
 
 To estimate the margin retained by the factory I would collect engineering hours billed at changeover, the cost of maintaining a control sample and returns charged to the supplier. On a short run, preparing the first board can consume more resources than all the inspections saved over the order.
+
+### An alternative from Amberg
+
+At its [Amberg electronics factory](https://references.siemens.com/en/reference/siemens-ag?id=RMW659284bf-7eb0-4686-8a01-1e40a2866b14_1696503065533), Siemens documents inspection of pins inserted in solder paste for equipment in the SIMATIC S7 family. It describes training in the cloud, packaging the model and delivering it to industrial computers that run inspection alongside the line. The installation includes third-party cameras. It illustrates how a manufacturer with an engineering team can split its purchases among several specialists.
+
+I would ask FII to quote for supplying that whole capability and separately for integration with the customer’s existing cameras. Integration may take more engineering up front. In return, the buyer avoids retiring working equipment and retains the option to replace its model supplier. The complete package makes more sense if a single company bears the cost of resolving a loss of accuracy even when the lens is responsible.
+
+The price of changing a product becomes clearer per unit. With a 60,000 yuan adaptation bill, an order for a million boards bears 0.06 yuan per board. A twenty-thousand-unit run bears three yuan. If the detector needs another adaptation when plastic colour changes, the cost can recur several times despite identical electrical drawings. These illustrative figures help decide which variants belong in the initial quote.
 
 ## The test I would hold back
 
@@ -55,6 +89,10 @@ If a board passes under the camera four times, a random split of photographs mig
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/linea.html", anim_shell="on") }}
 
 I would then reserve an entire line with its own lighting and a batch from a different supplier. Two inspectors would classify a sample separately and retain disagreements. An area neither can resolve from a photograph needs another check, such as an electrical test where appropriate. Forcing a label would turn an instrument limitation into a training error.
+
+On a high-volume line I would devote part of the budget to looking for defects among approved parts. Suppose an inspector checks three hundred boards at random and all are good. If the true escape rate were one per thousand accepted boards, the probability of seeing exactly zero faults in that sample would be about 74%. Raise 0.999 to the power of 300 under the assumption of independent observations.
+
+At three thousand boards the probability falls to about 5%. Even so, three thousand consecutive units might share one component reel and the same oven temperature. I would spread the work across days, ovens and supply lots. I would keep deliberately faulty lab parts separate. They help check whether the system recognises a known crack and distort the natural frequency of cracks if included in the line estimate.
 
 ## Using serial numbers to split the trial
 
@@ -67,6 +105,10 @@ A return months later usually describes a symptom in the assembled device. Match
 Another possible investment changes what the line measures. [MVTec 3D-AD](https://www.mvtec.com/research-teaching/datasets/mvtec-3d-ad) provides over four thousand scans across ten object categories from an industrial 3D sensor. It offers a starting point for comparing a flat image with a depth measurement. The material here does not establish that AION uses this equipment.
 
 I would separate dents and colour changes when buying a camera. For dents I would request a reference depth from the lab. For colour changes I would request a sample under controlled light. If most expensive reviews concern colour, another dimension may offer little while requiring further calibration per line. That breakdown would allow a comparison between lighting investment and a second camera.
+
+Training with images from several buyers raises a contractual issue. A photo detailed enough to identify a missing component may reveal the layout of a board its owner has yet to announce. Before admitting it into a shared collection I would check authorisation, the permitted crop and the retention period. For restricted material I would keep testing inside the customer environment and return counts by defect class to the supplier.
+
+Removing a photograph raises a further question. Which detector version trained on it and which cameras still run that version? I would require production records linking the image collection ID to stations where the model was eventually installed. The same trail helps if a part labelled as good turns out to have come from a newly recalled lot.
 
 ## The paradox of a low defect rate
 
@@ -86,6 +128,16 @@ I would separate critical defects from cosmetic marks before running that calcul
 
 I would extend AION to another line only after repeating the result with a different camera, batch and shift. If moving one lamp floods the review queue, I would spend the first budget on stabilising lighting and labelling another sample. More computing capacity would leave the original ambiguity in place.
 
+### A queue caused by a supplier change
+
+The 108 minutes in the example may fit comfortably into an eight-hour shift and overwhelm the review desk in the first quarter of an hour. If twenty alerts arrive together because a supplier changed a connector’s shade, one inspector will need forty minutes to clear them at the assumed rate. Meanwhile each held board needs a physical space and a tag to prevent it returning to the outbound conveyor by mistake.
+
+Suppose the desk holds only twelve boards. The other eight force a line stop or require a second station. If the demonstration site has that station and the purchasing plant lacks it, deploying exactly the same detector could worsen delivery time. I would include peak simultaneous holds and the wait for the last decision in acceptance testing.
+
+Purchasing can solve part of the problem without touching the model. Asking the connector supplier for notice of a resin change gives the plant time to approve a sample before the truck arrives. To measure that saving I would compare hold hours for changes announced in advance and changes discovered by the camera within the same component family.
+
 ## The first unit of a new run
 
 At changeover, production would confirm the product code and quality would approve a physical sample for that revision. The vision team would retain the reference image, optical settings and model version. If the coating colour changes, I would first compare the two configurations on those same parts. Relabelling every alert from the first shift as good would erase precisely the evidence needed to uncover a manufacturing problem.
+
+At the end of the first week I would make three separate decisions. I would leave repetitive faults that pass the agreed acceptance test to the system. I would retain a human second reading where inspectors disagree about finish. If disagreement clusters around one camera, I would pause expansion until the test could be repeated with different optics. A reference board travelling between stations can establish in a morning whether another month of model training is worth the effort.

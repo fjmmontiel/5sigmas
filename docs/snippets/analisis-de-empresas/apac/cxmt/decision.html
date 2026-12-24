@@ -1,0 +1,49 @@
+<div class="cxmt-decision" data-demo="cxmt-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.cxmt-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+label span {min-width:44px;justify-content:center}
+.pack {display:grid;grid-template-columns:repeat(11,1fr);gap:4px;padding:8px;margin:.65rem 10px .65rem 0;border:2px solid currentColor;border-radius:6px;position:relative}
+.pack:after {content:"";position:absolute;background:currentColor;top:30%;bottom:30%;right:-8px;width:6px}
+.pack i {height:28px;background:var(--bg)}
+.pack i.first {background:var(--a)}
+.pack i.again {background:var(--c)}
+.result {padding:.4rem 0;font-size:1.04rem;color:var(--b);font-weight:bold}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .cxmt-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>La batería también paga los segundos intentos</h3>
+<p>Veinte reuniones. El teléfono inicial gasta 100 unidades por resumen y acierta a la primera. El prototipo gasta 97 por intento.</p>
+<fieldset><legend>Repeticiones en el prototipo</legend>
+<label><input type="radio" name="cxmt-decision" value="0" checked><span>0</span></label>
+<label><input type="radio" name="cxmt-decision" value="1"><span>1</span></label>
+<label><input type="radio" name="cxmt-decision" value="2"><span>2</span></label>
+<div class="case case0"><div class="pack" aria-hidden="true"><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i></i><i></i></div>
+<div>Intentos · 20 × 97 = 1940</div>
+<div>Consumo inicial · 20 × 100 = 2000</div>
+<div class="result">Energía ahorrada · 60</div></div>
+<div class="case case1"><div class="pack" aria-hidden="true"><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="again"></i><i></i></div>
+<div>Intentos · 21 × 97 = 2037</div>
+<div>Consumo inicial · 20 × 100 = 2000</div>
+<div class="result" style="color:var(--c)">Consumo adicional · 37</div></div>
+<div class="case case2"><div class="pack" aria-hidden="true"><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="first"></i><i class="again"></i><i class="again"></i></div>
+<div>Intentos · 22 × 97 = 2134</div>
+<div>Consumo inicial · 20 × 100 = 2000</div>
+<div class="result" style="color:var(--c)">Consumo adicional · 134</div></div>
+</fieldset>
+<p class="source">Hipótesis de 5Sigmas. Cada repetición recupera un resumen que falló. No se asigna a CXMT ninguna tasa de error.</p></div>

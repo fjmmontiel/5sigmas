@@ -45,11 +45,29 @@ En la [presentación de AION](https://panel.fii-foxconn.com/m/xwzx/226.html), FI
 
 Una planta podría usar la plataforma para preparar conjuntos de imágenes, entrenar versiones y distribuir un modelo aprobado. Para acreditar el resultado en una línea pediría la versión desplegada, la fecha, los productos cubiertos y los defectos encontrados después en otras estaciones. Las dos publicaciones no dan esa cadena de pruebas para la soldadura del ejemplo.
 
+### La cifra que viene de otra línea de Foxconn
+
+En enero de 2021 [Hon Hai describió el primer uso de NxVAE](https://www.honhai.com/en-us/press-center/events/csr-events/533) en algunas líneas de dispositivos portátiles en China continental. Tras ocho meses de desarrollo, el grupo comunicó que las necesidades de personal para inspeccionar defectos en esas líneas se habían reducido a la mitad. El método aprendía de ejemplos de producto bueno sin etiquetar. Para un fabricante que empieza a montar una referencia y apenas dispone de piezas rotas, esa es una ventaja práctica.
+
+La cifra pertenece a una tecnología, unas líneas y una empresa que hay que identificar antes de utilizarla como referencia. El comunicado no demuestra que esas líneas trabajaran con AION, que pertenecieran a FII ni que el grupo redujera a la mitad su gasto en inspección. Un empleado que deja de revisar cada pieza para investigar las excepciones sigue cobrando y puede estar haciendo un trabajo más valioso.
+
+En [su informe anual de 2025](https://mirror.fii-foxconn.com/static/upload/2026/03/12/202603129732.pdf#page=56), FII incluye la inspección óptica en su oferta de automatización. Para seguir el recorrido desde una herramienta comercial hasta un resultado de fábrica pediría el primer pedido que especifique modelo de cámara, referencia que se inspecciona, volumen contratado y criterio de aceptación. Después buscaría el acta de entrega. Una aplicación que lleva seis meses funcionando en paralelo con el inspector todavía puede estar esperando la autorización para decidir por sí sola.
+
 ## Dos maneras de equivocarse con una fotografía perfecta
 
 Un conector puede estar intacto y ocupar la posición que correspondía a otro. Una cámara centrada en arañazos y soldaduras defectuosas podría aceptar los dos. En ese caso hace falta comparar la disposición de la placa con la lista de materiales de la orden de fabricación. Si el cliente cambia de revisión a mitad del turno, el mismo conector puede pasar de correcto a incorrecto sin que cambie un solo píxel.
 
 [MVTec LOCO AD](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad) ofrece 3.644 imágenes de cinco categorías para estudiar, entre otros problemas, objetos permitidos en lugares indebidos y componentes ausentes. [MVTec AD 2](https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2) plantea otra dificultad con más de 8.000 imágenes y condiciones de iluminación que pueden faltar durante el entrenamiento. Son dos referencias externas para diseñar pruebas. Ninguna publica la puntuación de AION en la línea de FII.
+
+### Una prueba de diez minutos con la placa inmóvil
+
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/decision.html", anim_shell="on") }}
+
+En la superposición se ve algo que cualquiera puede repetir con una muestra y dos lámparas. El brillo cambia con el ángulo y la raya permanece en la tercera posición. Eso basta para organizar el siguiente turno de inspección. Aún hay varias explicaciones para la raya. Puede ser una grieta, una fibra que cayó sobre la pieza o una marca en la ventana protectora de la cámara.
+
+Desplazaría la placa unos milímetros y tomaría una tercera fotografía. Si la raya permanece en la misma coordenada de la imagen mientras se desplaza el contacto C, revisaría antes la cámara. Si se mueve con el contacto, el inspector puede examinar la superficie con aumento y decidir si necesita una prueba eléctrica. Es una forma barata de evitar que las fotos de una ventana sucia terminen etiquetadas como ejemplos de soldadura defectuosa.
+
+[Basler describe cómo colocar filtros de polarización](https://www.baslerweb.com/en-in/learning/illumination/) en la fuente de luz y en la cámara para reducir reflejos, especialmente en superficies no metálicas. En la placa distinguiría la cubierta de plástico de un conector y la soldadura que lo sujeta. El ajuste que hace legible el código de la cubierta puede eliminar el detalle que delata una deformación en el metal. Para aceptar la iluminación pediría al laboratorio que mostrase los dos defectos en la misma tanda de ensayo.
 
 ## El negocio de fabricar y el de inspeccionar
 
@@ -59,11 +77,27 @@ La [página 72 del informe](https://panel.fii-foxconn.com/static/upload/2026/06/
 
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/presupuesto.html", anim_shell="on") }}
 
+### Los servidores que vende y la cámara que compra
+
+En [los nueve primeros meses de 2026](https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/601138_20261030_AC7M.pdf#page=1), FII ingresó 941.414 millones de yuanes, un 55,88 % más que en el mismo periodo de 2025. El beneficio atribuible a los accionistas de la cotizada fue de 40.375 millones y el flujo de caja de explotación quedó en 3.216 millones. Son cifras redondeadas de un informe trimestral sin auditar. El crecimiento de la facturación convive con una entrada de efectivo pequeña frente al beneficio. Para saber por qué habría que conciliar existencias, plazos de cobro y pagos a proveedores.
+
+[La dirección relacionó el crecimiento](https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/601138_20261030_AC7M.pdf#page=4) con la demanda de capacidad de cálculo para IA, la cuota ganada entre sus principales clientes y la actividad de los proveedores de nube. Una empresa que monta más equipos para esos compradores puede necesitar muchas más estaciones de prueba aunque la productividad de cada una siga igual. Para identificar una mejora de AION compararía minutos por mil placas de la misma revisión y el valor del material rechazado en el mismo punto de montaje.
+
+En las [cuentas de gastos](https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/601138_20261030_AC7M.pdf#page=10) figuran 8.173 millones de yuanes de investigación y desarrollo hasta septiembre, frente a 7.606 millones un año antes. En el [estado de flujos](https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-30/601138_20261030_AC7M.pdf#page=13), los pagos por activos fijos, intangibles y otros activos a largo plazo pasaron de 10.034 a 14.088 millones. La primera partida recoge trabajo de investigación que se lleva a resultados. La segunda incluye activos con usos muy diversos. Para calcular lo invertido en inspección con IA faltan las órdenes de compra de cámaras y servidores y el coste del equipo que mantiene los modelos.
+
 ## Quién paga por adaptar la inspección
 
 FII puede capturar el ahorro de revisar menos placas si cobra una tarifa fija por unidad aceptada y mantiene el precio. En la siguiente negociación, un cliente con acceso al desglose de costes puede pedir una rebaja. Si aporta además las etiquetas de defecto y exige un entorno aislado para su producto, habrá menos trabajo reutilizable al pasar al contrato siguiente.
 
 Para estimar el margen que permanece en la fábrica reuniría las horas facturadas por ingeniería al cambiar de referencia, el coste de mantener una muestra de control y las devoluciones que paga el proveedor. En una serie corta, preparar la primera placa puede consumir más recursos que todas las inspecciones ahorradas durante el pedido.
+
+### La alternativa que tiene el cliente en Amberg
+
+En su [fábrica de electrónica de Amberg](https://references.siemens.com/en/reference/siemens-ag?id=RMW659284bf-7eb0-4686-8a01-1e40a2866b14_1696503065533), Siemens documenta la inspección de terminales insertados en pasta de soldadura para equipos de la familia SIMATIC S7. Describe cómo entrena en la nube, empaqueta el modelo y lo envía a ordenadores industriales que ejecutan la inspección junto a la línea. En la instalación participan cámaras de terceros. Es un ejemplo de cómo un fabricante con equipo de ingeniería propio puede repartir las compras entre varios especialistas.
+
+A FII le pediría una oferta para entregar esa capacidad completa y otra para integrarla con las cámaras que ya posee el cliente. La segunda puede exigir más ingeniería al principio. A cambio, el comprador evita retirar equipos que funcionan y conserva la posibilidad de sustituir al proveedor del modelo. La primera tiene más sentido si una sola empresa asume el coste de resolver una caída de precisión aunque el origen esté en la lente.
+
+El precio de cambiar una referencia se entiende mejor al repartirlo entre unidades. Con una factura de adaptación de 60.000 yuanes, un pedido de un millón de placas soporta seis céntimos de yuan por placa. Una serie de veinte mil soporta tres yuanes. Si el mismo detector requiere otra adaptación al cambiar el color del plástico, el coste puede repetirse varias veces aunque el dibujo eléctrico sea idéntico. Son cifras ilustrativas para decidir qué variantes deben incluirse en el precio inicial.
 
 ## La prueba que reservaría para el final
 
@@ -72,6 +106,10 @@ Si una placa pasa cuatro veces bajo la cámara, una partición aleatoria de foto
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/linea.html", anim_shell="on") }}
 
 Después reservaría una línea completa con su propia iluminación y un lote de otro proveedor. Haría que dos inspectores clasificaran por separado una muestra y guardaría sus desacuerdos. Una zona que ninguno puede resolver con la foto debe pasar a otra prueba, como una comprobación eléctrica cuando corresponda. Etiquetarla a la fuerza convertiría una limitación del instrumento en un error de entrenamiento.
+
+En una línea de alto volumen dedicaría parte del presupuesto a encontrar defectos entre las piezas aprobadas. Supongamos que el inspector comprueba trescientas placas elegidas al azar y todas están bien. Si la tasa real de escapes fuera de una por mil placas aceptadas, la probabilidad de ver precisamente cero defectos en esa muestra sería de alrededor del 74 %. Basta elevar 0,999 a la potencia 300 bajo el supuesto de observaciones independientes.
+
+Con tres mil placas esa probabilidad baja a cerca del 5 %. Aun así, tres mil unidades consecutivas pueden compartir el mismo rollo de componentes y la misma temperatura del horno. Repartiría el esfuerzo entre días, hornos y lotes de suministro. Guardaría aparte las piezas defectuosas preparadas por el laboratorio. Sirven para comprobar si el sistema reconoce una grieta conocida y distorsionan la frecuencia natural de grietas si entran en la estimación de la línea.
 
 ## El número de serie como frontera del ensayo
 
@@ -84,6 +122,10 @@ Una devolución meses después suele describir el síntoma en el aparato montado
 Otra inversión posible consiste en cambiar lo que se mide. [MVTec 3D-AD](https://www.mvtec.com/research-teaching/datasets/mvtec-3d-ad) reúne más de cuatro mil escaneos de diez categorías de objetos obtenidos con un sensor industrial tridimensional. El conjunto ofrece un punto de partida para comparar una imagen plana con una medición de profundidad. No hay constancia aquí de que sea el equipo de AION.
 
 Separaría abolladuras y cambios de color en la compra de una cámara. Para las primeras pediría al laboratorio una referencia de profundidad. Para los segundos, una muestra bajo luz controlada. Si casi todas las revisiones caras nacen del color, la nueva dimensión puede aportar poco y exigir otra calibración por línea. Ese desglose permitiría comparar una inversión en iluminación con la segunda cámara.
+
+Una dificultad contractual aparece al entrenar con imágenes de varios compradores. Una foto suficientemente detallada para identificar la ausencia de un componente puede revelar la disposición de una placa que el cliente aún no ha presentado. Antes de admitirla en un conjunto común comprobaría la autorización, el recorte permitido y el plazo durante el que puede conservarse. Para los casos restringidos mantendría el ensayo dentro del entorno del cliente y devolvería al proveedor los recuentos por clase de defecto.
+
+La retirada de una foto plantea una pregunta posterior. ¿Qué versión del detector se entrenó con ella y qué cámaras siguen usando esa versión? Exigiría que el registro de producción permita pasar del identificador del conjunto de imágenes a las estaciones donde acabó instalado el modelo. El mismo recorrido ayuda cuando se descubre que una pieza etiquetada como buena procedía de un lote que el fabricante acaba de retirar.
 
 ## La paradoja de una línea con pocos defectos
 
@@ -103,6 +145,16 @@ Separaría los defectos críticos de las marcas estéticas antes de hacer esa cu
 
 La decisión de extender AION a otra línea dependería de repetir el resultado al cambiar la cámara, el lote y el turno. Si al mover una lámpara se dispara la cola, dedicaría el primer presupuesto a estabilizar la iluminación y etiquetar otra muestra. Comprar más capacidad de cálculo dejaría intacto el origen de la confusión.
 
+### La cola que aparece al cambiar de proveedor
+
+Los 108 minutos del ejemplo pueden caber sin problemas en un turno de ocho horas y desbordar la mesa de revisión durante el primer cuarto de hora. Si llegan veinte avisos juntos porque el proveedor ha cambiado el tono de un conector, un solo inspector tardará cuarenta minutos en despacharlos al ritmo supuesto. Mientras tanto, cada placa retenida necesita un hueco físico y una etiqueta que impida que vuelva por error a la cinta de salida.
+
+Supongamos que en la mesa solo caben doce placas. Las otras ocho obligan a parar la línea o a utilizar un segundo puesto. Si ese puesto existe en la fábrica de demostración y falta en la planta que compra el sistema, repetir exactamente el mismo detector puede empeorar el plazo de entrega. Incluiría en la prueba de aceptación el máximo de piezas simultáneas en espera y el tiempo que tardó la última en recibir una respuesta.
+
+Una intervención de compras puede resolver parte del problema sin tocar el modelo. Pedir al fabricante del conector que avise de un cambio de resina permite preparar una muestra aprobada antes de que llegue el camión. Para medir ese ahorro compararía las horas de retención en cambios comunicados con antelación y en cambios descubiertos por la cámara, siempre dentro de la misma familia de componentes.
+
 ## La primera unidad de una nueva serie
 
 Al cambiar de orden, producción confirmaría la referencia y calidad aprobaría una muestra física con la revisión correspondiente. El equipo de visión conservaría la imagen de referencia, la configuración óptica y la versión del modelo. Si cambia el color del recubrimiento, contrastaría primero las dos configuraciones sobre esas mismas piezas. Reetiquetar como buenas todas las alertas del primer turno borraría justo la evidencia que permitiría descubrir un problema de fabricación.
+
+Al acabar la primera semana tomaría tres decisiones por separado. Dejaría en manos del sistema los defectos repetitivos que superen la prueba de aceptación acordada. Mantendría una segunda lectura humana donde los inspectores discrepen sobre el acabado. Si la discrepancia se concentra en una cámara, suspendería la ampliación hasta repetir la prueba con otra óptica. Una placa de referencia que viaja entre estaciones puede aclarar en una mañana si merece la pena dedicar otro mes a entrenar el modelo.

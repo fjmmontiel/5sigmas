@@ -1,0 +1,50 @@
+<div class="tokyo-electron-decision" data-demo="tokyo-electron-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.tokyo-electron-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.row {padding:.4rem 0}
+.num {display:flex;justify-content:space-between;font-weight:bold}
+.parts {display:flex;min-height:42px;text-align:center;margin-top:6px;align-items:stretch;font-size:.81rem}
+.parts strong {display:grid;place-items:center;color:var(--paper);background:var(--a)}
+.parts strong+strong{background:var(--b)}
+.key {display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.77rem;margin:.5rem 0}
+.key b {border-left:10px solid var(--a);padding-left:6px}
+.key b+b {border-color:var(--b)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .tokyo-electron-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Qué vendió el servicio posventa</h3>
+<p>Compara el mismo periodo de dos ejercicios fiscales. Cifras en miles de millones de yenes.</p>
+<fieldset><legend>Periodo fiscal</legend>
+<label><input type="radio" name="tokyo-electron-decision" value="0" checked><span>Primer trimestre</span></label>
+<label><input type="radio" name="tokyo-electron-decision" value="1"><span>Segundo trimestre</span></label>
+<label><input type="radio" name="tokyo-electron-decision" value="2"><span>Semestre</span></label>
+<div class="case case0"><div class="key"><b>Piezas y servicios</b><b>Usados y modificaciones</b></div>
+<div class="row"><div class="num"><span>FY2026</span><span>141,2</span></div><div class="parts"><strong style="width:52.5%">98,7</strong><strong style="width:22.606382978723406%">42,5</strong></div></div>
+<div class="row"><div class="num"><span>FY2027</span><span>188,0</span></div><div class="parts"><strong style="width:72.18085106382978%">135,7</strong><strong style="width:27.819148936170212%">52,3</strong></div></div>
+<p>Variación en usados y modificaciones <b>+9,8</b></p></div>
+<div class="case case1"><div class="key"><b>Piezas y servicios</b><b>Usados y modificaciones</b></div>
+<div class="row"><div class="num"><span>FY2026</span><span>160,3</span></div><div class="parts"><strong style="width:53.45549738219895%">102,1</strong><strong style="width:30.471204188481675%">58,2</strong></div></div>
+<div class="row"><div class="num"><span>FY2027</span><span>191,0</span></div><div class="parts"><strong style="width:75.54973821989529%">144,3</strong><strong style="width:24.397905759162306%">46,6</strong></div></div>
+<p>Variación en usados y modificaciones <b>-11,6</b></p></div>
+<div class="case case2"><div class="key"><b>Piezas y servicios</b><b>Usados y modificaciones</b></div>
+<div class="row"><div class="num"><span>FY2026</span><span>301,5</span></div><div class="parts"><strong style="width:52.98153034300792%">200,8</strong><strong style="width:26.56992084432718%">100,7</strong></div></div>
+<div class="row"><div class="num"><span>FY2027</span><span>379,0</span></div><div class="parts"><strong style="width:73.87862796833772%">280,0</strong><strong style="width:26.094986807387865%">98,9</strong></div></div>
+<p>Variación en usados y modificaciones <b>-1,8</b></p></div>
+</fieldset>
+<p class="source">Tokyo Electron, 30 de octubre de 2026, página 9. El semestre suma los dos trimestres publicados. Los componentes pueden diferir del total por redondeo.</p></div>

@@ -34,6 +34,14 @@ The [30 April presentation, page 19](https://www.tel.com/ir/library/report/pjuom
 
 **How much goes to AI?** Those lines disclose no amount for Epsira or the NVIDIA collaboration. Adding research spending to asset purchases and labelling the result AI investment would turn two group accounting categories into an invented project budget. I would ask for allocated development costs, dedicated equipment and the basis used to apportion shared resources.
 
+### What changed in October
+
+Six months later, [the R&D forecast had risen to 335 billion yen](https://www.tel.com/ir/irta3a00000006g5-att/fy27q2presentations-e2.pdf#page=18). Planned capital expenditure held at 190 billion. The 30 October presentation features the Miyagi production centre, scheduled for completion in summer 2027. The change between forecasts amounts to 5 billion in research. Attributing that difference to the agreement announced in July would require a breakdown of projects that gained or lost funding across the group.
+
+The [fiscal first-half accounts](https://www.tel.com/ir/irta3a00000006g5-att/fy27q2transcript-e.pdf#page=6) give us actual spending. Between April and September 2026 TEL recorded 157.3 billion yen in R&D and 72.3 billion in capital expenditure. A year earlier the corresponding amounts were 134.8 billion and 144 billion. Research grew 16.7% while capital spending almost halved. The timing of a building or tool delivery can change the shape of half-year spending considerably.
+
+Meeting the annual plan would require a further 177.7 billion in research and 117.7 billion in capital spending in the second half, by subtraction from the rounded figures. If delivery of a robotics team’s test facility slips, engineering salaries can keep accruing while physical trials wait. To date entry into service I would ask for the first job sheet signed by a customer fab.
+
 ## The business that follows a tool sale
 
 [Tokyo Electron’s investor guide](https://www.tel.com/ir/library/investors-guide/hq95qj0000000734-att/InvestorsGuide_E20261109_rev02.pdf#page=122) puts FY2026 Field Solutions sales at ¥626 billion. The division combines parts and services with used equipment and modifications. Together they represent roughly a quarter of consolidated sales. That gives the company a customer base for remote diagnostics even when a client postpones building another fab.
@@ -42,9 +50,27 @@ The [30 April presentation, page 19](https://www.tel.com/ir/library/report/pjuom
 
 Between 2025 and 2026 parts and services grew by ¥46.8 billion and the second category by ¥40.9 billion. An explanation based solely on software would overlook nearly half the increase and credit AI with conventional repairs. To value the service I would ask how many chambers signed up for additional monitoring, the fee per chamber and which parts stopped selling as interventions became less frequent.
 
+### Inside the parts order
+
+The [quarterly series published in October](https://www.tel.com/ir/irta3a00000006g5-att/fy27q2presentations-e2.pdf#page=9) shows a change in direction. In the quarter to September 2026, parts and service sales exceeded the same period a year earlier by 42.2 billion yen. Used equipment and modifications fell by 11.6 billion. The whole business grew by about 30.7 billion using TEL’s published totals. Rounding accounts for the small difference when adding the components.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/decision.html", anim_shell="on") }}
+
+A more expensive part increases the first category even if the technician spends exactly the same time inside the chamber. Tools may also run for longer and wear through components sooner. To identify a diagnostic business that can sell on its own, I would look for a billing line per covered chamber, the number of contracts up for renewal and the fraction renewed without a discount on parts.
+
+[TEL’s used equipment catalogue](https://www.tel.com/product/service/used-products/index.html) suggests a second distribution channel. The manufacturer can inspect, modify, install and guarantee a tool. Inspection offers a chance to check whether the machine still has the sensors and history the service requires. Two chambers shipped together a decade ago may end up with different buyers and receive so many modifications that a diagnostic model trained on the first is of little use on the second.
+
 ## What the field engineer already bills for
 
 [TEL’s engineering offering](https://www.tel.com/product/service/engineering-services/) already includes periodic work by field engineers and remote analysis of sensor data. If a buyer changes plans when installing Epsira, it matters which services it already paid for. Incremental revenue is the difference between contracts. The cost of responding to new alerts then comes out of that difference.
+
+### The day two cleaning jobs disappear
+
+[TEL introduced Epsira in December 2025](https://www.tel.com/news/topics/2025/20251217_001.html) as an initiative to improve equipment and field productivity. It already offered several ways to support a fab. [Its account of Field Solutions](https://www.tel.com/sustainability/customer/field-solutions/) covers engineers stationed at customer sites, remote support for cleanroom staff and access to work and improvement logs. Daily contact gives the supplier information about chamber condition that an outsider would find costly to reconstruct.
+
+Suppose a contract bills each clean at 400,000 yen and delivery costs 250,000. Avoiding two visits a year saves the buyer 800,000 before quality adjustments. It costs the supplier 300,000 in contribution. If monitoring the chamber also costs 120,000 yen per year, the supplier needs to charge 420,000 for the new service to preserve its contribution. The customer would still have 380,000 to cover validation and retain some savings.
+
+Under an annual fee that already covers all cleans, the first party to recover money changes. A technician can devote the morning to another chamber without an immediate discount for the customer. At renewal the buyer has reason to ask about those freed hours. The supplier would have a good answer if it could show that they shortened waits for urgent repairs elsewhere in the plant. Rates in this example are hypothetical.
 
 ## The first clock measures the interval
 
@@ -56,11 +82,21 @@ These are 5Sigmas assumptions. For an actual decision I would match chambers by 
 
 The last batch before a clean deserves special attention. If rework rises near the end of the interval, a monthly average can hide the cost. I would order batches by hours since the last clean and follow each through the inspection that determines acceptance. The chamber identifier needs to travel with them even after another tool takes over.
 
+The hardest observation to obtain is how much life a chamber had left on the day someone decided to open it. Preventive cleaning cuts off the record just before the period we want to study. If every chamber is cleaned at a hundred hours, the record can say a great deal about hour ninety and very little about hour 105.
+
+To explore that margin I would start with shift changes that left certain chambers running slightly longer within approved limits. I would check why those particular chambers were chosen. If supervisors extended only the ones that looked cleanest on visual inspection, the model risks learning the expert’s selection. To measure its additional value I would record its recommendation before it could see the shift decision.
+
 ## The wafer still waiting in line
 
 An hour recovered in a chamber can be worth very little if wafers then queue at a saturated metrology station. I would examine queues upstream and downstream at fifteen-minute intervals. When an hour opens up, does the line ship more accepted output or does more stock await inspection?
 
 Assume there is room for 40 additional wafers and each contributes $100 if shipped. The immediate ceiling is $4,000. If the fab can measure and ship just twelve by the commercial deadline, the contribution brought forward is $1,200. For the other 28 I would separate the financing value of earlier payment from the margin on a sale that would otherwise have been lost altogether.
+
+### An hour that costs more to recover than to sell
+
+A buyer can examine the value of an extra hour without asking the factory to stop for an experiment. I would look up recent service jobs that ended ahead of schedule. For each I would record ready lots at the door, whether the next test was booked and how the shift lead used the spare time. A chamber sitting empty until a lot arrives already counts as available on many schedules. Its commercial capacity depends on what comes next.
+
+Take two consecutive shifts. The first recovers an hour and finishes forty wafers that would ordinarily have entered the next shift. The second completes forty fewer because the last order moved forward and the customer has yet to send new material. Daily wafer output stays unchanged. If that allowed an overtime shift to be cancelled, the saving will appear on the staffing sheet. If there was no overtime either, the benefit is confined to earlier delivery.
 
 ## The second clock starts when the tool opens
 
@@ -72,11 +108,29 @@ In the diagram a relocated bracket puts a component in the path. A technician’
 
 Elapsed time includes preparation, intervention, checks and a return to processing an acceptable batch. If a robot takes twenty fewer minutes to replace a part but recalibration adds half an hour, the tool has lost ten minutes. This is another hypothetical calculation. The announcement supplies no comparison covering that entire cycle.
 
+### What an arm can already do inside another chamber
+
+In December 2024 [Lam Research introduced Dextro](https://newsroom.lamresearch.com/2024-12-10-Lam-Research-Introduces-the-Semiconductor-Industrys-First-Collaborative-Robot-for-Fab-Maintenance-Optimization) and reported it was already at work in several fabs. The collaborative robot removed polymer deposits from the walls without dismantling the lower chamber. It also installed and compressed consumables. The manufacturer relates the precision of that assembly to etch performance near the wafer edge.
+
+That detail gives the buyer a better test than a race between two arms. I would request a defect map of the first wafers after each service and compare the outer ring with the centre. A ring of defects appearing immediately after consumable replacement would justify checking seating and assembly pressure. If it also appears after cleaning with the old part in place, I would look for another cause before changing the robot motion.
+
+Lam’s description of work on its own equipment helps specify what a buyer might request from TEL. Compatibility with a different chamber requires proof of access to the part, room to remove it and a known tool state when motion stops. A buyer with several brands might prefer two specialised implements if that shortens certification time for each change.
+
 ## Sharing the risk of a deferred clean
 
 For an availability-based fee I would agree in advance which clock stops when a part is missing, an engineer is busy on another line or quality holds a lot. A contract that stops counting when the chamber door closes rewards a quicker intervention even if acceptance testing is still pending.
 
 I would leave approval of interval changes with the fab’s process owner. TEL would provide signal history, diagnostic version and the recommendation issued at the time. Quality would retain measurements from subsequent wafers even across night shifts. If the apparent gain vanishes once held lots enter the calculation, I would renegotiate how the service is paid for.
+
+I would include the case of a chamber changing hands. The buyer needs to know operating hours and the date of the last component replacement. The history may contain the previous owner’s manufacturing settings. I would separate the service record that travels with the serial number from the recipes retained by the fab. Before reactivating remote diagnostics I would require a baseline reading and the new customer’s approval of the signals leaving the plant.
+
+### Who owns the Friday that was saved
+
+Payment per machine hour can create an awkward incentive at quarter end. If the supplier earns a bonus for clearing an availability threshold on Friday and quality checks run on Monday, the team has reason to close the job before an outcome exists. I would set acceptance at the first valid lot and also keep the technician’s finish time. That lets both sides attribute a wait to the lab while retaining it in the factory measure.
+
+To settle the bill I would use an interval covering at least the following clean. If the chamber runs one extra day this month but needs two extra days for residue removal next month, the first bill rewards a loss. A provisional payment with a subsequent adjustment would let the supplier collect for work completed and the buyer recover payment for availability that lasted less than expected.
+
+Finally, I would separate chambers nearing contract expiry. Paying today for an avoided clean makes little sense if the buyer must return freshly serviced equipment in two weeks. A service worth a great deal early in an asset’s life may lose its value on the final cycle. The date of the next mandatory intervention, including handover to another owner, would settle that disagreement.
 
 ## Inspection gets the final word
 
@@ -87,3 +141,5 @@ At fifty wafers per hour with ample demand, recovering two hours would allow a h
 A fab would also check whether the next step can absorb that volume. If inspection is already backed up, greater chamber availability can add work in progress without advancing a delivery. Where wafers carry products of different values, the financial result depends on which batches were lost.
 
 I would approve longer intervals by configuration and recipe after observing several comparable full cycles. I would shorten them again if rework, manual intervention and held lots erased the gain. A supplier can demonstrate a faster robot operation. The customer needs to measure how much earlier it can ship conforming product.
+
+An intermediate outcome could justify paying for part of the system. Testing may argue against longer cleaning intervals yet confirm that the new procedure leaves wafer edges in better condition from the first lot. In that case I would contract separately for assembly and the subsequent check. I would hold back the fee for predicting the next stop until the system proved itself on chambers outside the original development set.

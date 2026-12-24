@@ -55,6 +55,14 @@ Calculado sobre los importes sin redondear, el margen operativo pasó del 10,9 %
 
 En el tercer trimestre de 2026, Mobile eXperience y Networks sumaron ingresos de 37,7 billones de wones y una pérdida operativa de 0,6 billones. Samsung señaló que el resultado de Networks empeoró respecto al trimestre anterior y al mismo periodo de 2025. Entre los motivos citó menores ventas en Norteamérica y de software de alto margen. Estas cifras combinadas impiden asignar la pérdida a la prueba japonesa o conocer por sí solas la rentabilidad de Networks. [Samsung, tercer trimestre de 2026](https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results).
 
+### La cifra que sí conoce el comprador
+
+Hay una segunda cuenta de resultados que merece atención, la del cliente japonés. Para el ejercicio cerrado en marzo de 2026, [KDDI declaró inversiones de capital por 683.749 millones de yenes](https://www.kddi.com/content/dam/kddi-com/extlib/files/english/corporate/ir/ir-library/security/pdf/yuho_2026_4q_e_UQl2L4.pdf#page=67). Incluyen software, estaciones de radio, equipos de conmutación y trabajos en la red fija que soporta el tráfico móvil. Cuando comparte instalaciones, KDDI excluye de esa cuenta los importes pagados por otros operadores.
+
+[La dirección explicó un cambio de composición](https://www.kddi.com/english/corporate/ir/finance/report) que se pierde en la cifra total. La inversión creció unos 4.800 millones de yenes mientras se reducía la dedicada a móviles, sobre todo a 5G. Crecieron las partidas para nuevas áreas de negocio, entre ellas la IA. Un vendedor de equipos de radio y uno de servicios de cálculo podrían salir de la misma presentación con expectativas distintas y tener ambos buenas razones.
+
+Para estimar lo que Samsung puede cobrar por optimizar la red habría que conocer el número de celdas contratadas, los años de soporte y si se paga por separado o dentro de una renovación de equipos. Es perfectamente posible que el operador compre menos máquinas y pague más por el software de cada una. En los documentos citados falta el precio del optimizador. Tampoco puedo asignarle la variación de la inversión de KDDI, que recoge compras a muchos proveedores.
+
 ## El salto de un conjunto de antenas a cada celda
 
 Una celda es una zona de servicio de la red móvil. Dos celdas próximas pueden atender patrones de uso muy diferentes. Una cubre un andén que se llena durante pocos minutos cada hora. Otra da servicio a un edificio donde las personas permanecen toda la mañana. Aplicar una configuración común facilita el trabajo del operador, aunque puede dejar margen para afinar cada caso.
@@ -66,6 +74,14 @@ Samsung llama RAN Speed Optimizer, o RSO, al sistema probado con KDDI. Según la
 El ensayo empezó a finales de 2025 y duró varios meses. Los equipos utilizaron 100 MHz de espectro en la banda de 3,7 GHz con separación temporal de las transmisiones en ambos sentidos. June Moon, responsable de I+D del negocio de redes de Samsung, situó el comienzo de las pruebas de campo y el entrenamiento de la tecnología en 2024. Kazuhiro Furuhata, responsable de red de KDDI, destacó la posibilidad de ajustar las celdas individualmente. [Cronología, condiciones de radio y participantes](https://www.samsung.com/global/business/networks/insights/press-release/0629-samsung-and-kddi-successfully-complete-ai-powered-network-optimization-trial-on-commercial-5g-standalone-network-in-japan/).
 
 El operador tiene una ventaja al evaluar esa recomendación. Puede ver lo que ocurre en las celdas vecinas cuando cambia una de ellas. Para una prueba de movilidad guardaría los parámetros antes y después, el número de usuarios activos y la carga que recibe cada celda. Comprobaría además si cambia el punto del recorrido en el que el teléfono pasa de una a otra.
+
+### Qué había ya instalado en Japón
+
+En enero de 2023 [KDDI anunció el despliegue comercial en Osaka](https://newsroom.kddi.com/english/news/detail/kddi_pr-767.html) de estaciones virtualizadas en colaboración con Samsung y Fujitsu. En ese diseño, parte de las funciones de una estación pasan a ejecutarse como programas en servidores. La separación abre una posibilidad comercial interesante. Una operadora puede conservar la parte de radio que ya ha instalado y estudiar si le conviene sustituir el programa que gobierna una función concreta. Primero debe averiguar qué combinaciones se han probado en condiciones reales.
+
+Ese mismo mes [una prueba en Tokio](https://news.samsung.com/global/samsung-and-kddi-successfully-complete-sla-assurance-network-slicing-field-trial-on-a-live-5g-standalone-network) mostró cómo dividir los recursos de una red comercial en varias redes lógicas. El controlador de Samsung permitía trabajar con compromisos de servicio distintos dentro de la misma infraestructura. Pensemos en una cámara que envía vídeo desde el andén y en quienes descargan archivos a su lado. Incluso si el operador consigue que todos los móviles reciban los datos antes, tendrá que comprobar qué ocurrió con el vídeo que viajaba en sentido contrario.
+
+La prueba de 2023 ayuda a entender quién puede fijar esas prioridades. El resultado de junio de 2026 permite juzgar una intervención distinta, el ajuste de parámetros para mejorar la descarga. Para comprar las dos funciones juntas exigiría una prueba adicional en la que coincidan una cámara transmitiendo, un tren lleno y una incidencia que reduzca la capacidad disponible.
 
 ## Un 31 % más de velocidad no acorta un 31 % la espera
 
@@ -85,15 +101,35 @@ Volvamos al tren. Imaginemos dos descargas consecutivas de 600 megabits cada una
 
 Esta comparación ayuda a definir el objetivo comercial. Si el operador quiere que más clientes terminen una descarga antes de llegar al túnel, puede ser más útil mejorar un tramo lento que elevar el máximo en la estación. Para averiguarlo seguiría la proporción de descargas completadas antes de un punto fijo y el tiempo que tarda el 10 % más lento. Contaría una sola vez cada trayecto aunque pase por varias celdas.
 
+### La persona que empieza a descargar en la puerta
+
+En el ejemplo anterior la misma persona recorre los dos tramos. Cambiemos el punto de observación. En el andén hay diez personas que ya han pedido su archivo cuando se abren las puertas. Otras diez empiezan al arrancar. Supongamos que en el primer grupo hay más margen para terminar y que el equipo puede dar preferencia a una zona o a la otra.
+
+{{ include_html("snippets/analisis-de-empresas/apac/samsung-electronics/decision.html", anim_shell="on") }}
+
+La última opción sacrifica una descarga de las que antes terminaban en el andén y gana tres a la salida. Si solo se cuenta el total, parece una buena elección. Si el operador se ha comprometido a que terminen al menos ocho de cada diez en cada zona, las tres opciones incumplen el objetivo. Ese es el momento de discutir con el proveedor si queda margen para ajustar los parámetros o hace falta capacidad adicional.
+
+La mezcla de pasajeros cambia también el resultado. Con noventa descargas en el andén y diez a la salida, mantener las proporciones del dibujo daría 77 entregas a tiempo con el ajuste inicial y 71 al favorecer la salida. El ajuste que ganaba por dos pasa a perder por seis. Para negociar el precio usaría la distribución de viajes de todo el periodo facturable, con los fines de semana y los días en que hay obras.
+
 ## Qué tendría que demostrar el siguiente contrato
 
 Separaría grupos de celdas vecinas con patrones de tráfico comparables. Alternaría periodos con la configuración habitual y periodos con las recomendaciones que el operador haya aprobado. Registraría los cambios de capacidad, los eventos extraordinarios y las incidencias en los sistemas que sirven los archivos. Conservaría también las sesiones que abandonan la descarga. Excluirlas podría mejorar artificialmente el promedio al eliminar los viajes que salieron peor.
 
 Por último, pediría las horas de ingeniería que exige mantener los ajustes, el coste del software y las ampliaciones de capacidad que el operador pudo aplazar. Un contrato de optimización gana atractivo si permite atender más tráfico con los recursos disponibles sin empeorar la experiencia de los clientes que se desplazan. La prueba decisiva para nuestra pasajera es sencilla. Cuando el tren llega al túnel, ¿está ya el archivo en su teléfono?
 
+Encargaría la revisión de los cambios a un equipo distinto del que optimiza la velocidad. Cada recomendación llevaría una versión de los parámetros, la hora de aplicación, las celdas que pueden recibir tráfico desplazado y un criterio de retirada. Si dos trenes seguidos pierden la sesión al salir de la estación, el centro de operaciones debe poder volver al ajuste anterior sin esperar al informe semanal del proveedor.
+
+Para investigar la incidencia bastaría en muchos casos con conocer la franja, la zona de origen y destino, el modelo de terminal y el tipo de error. Una tabla de recuentos puede revelar que el fallo se concentra en una versión de teléfono. Reservaría el seguimiento de sesiones individuales para una prueba acotada con terminales del equipo de ingeniería. El contrato debería fijar quién conserva esos registros y cuándo los elimina.
+
 ## Quién compra la mejora de velocidad
 
 El caso de [Jio Platforms](https://myjiostatic.cdn.jio.com/cms/assets/iv3/Jio%20Platforms%20Limited%20-%20DRHP.pdf#page=192) permite mirar la compra desde la operadora. Un proveedor puede demostrar un aumento medio en una red concreta y encontrar poco presupuesto en otra que ya tiene capacidad ociosa. Mi primera segmentación para Samsung sería por celdas que exigen intervenciones frecuentes y por aquellas donde el límite depende del enlace que conecta la antena con el resto de la red.
+
+### Qué puede comprar KDDI por separado
+
+En el catálogo de Ericsson figura [una aplicación de Innova para cobertura y capacidad](https://www.ericsson.com/en/portfolio/cross-portfolio/rapp-directory/a-z-directory/innova-solutions-cco-rapp--coverage-and-capacity-optimization). Parte de contadores de cada celda y genera políticas para ajustar la inclinación de las antenas, la potencia de transmisión y el paso de un móvil entre celdas. La ficha describe una vía para automatizar la actuación. La publicación del ensayo japonés destaca las recomendaciones de Samsung. Para comparar ofertas pediría una demostración que terminase en la consola del operador, con el registro del cambio que llegó a ejecutarse.
+
+El precio de instalar una aplicación independiente depende de quién mantiene la conexión con cada versión de radio. Si al actualizar el equipo hay que repetir las pruebas en cincuenta combinaciones, una licencia barata puede resultar cara de conservar. En cambio, si la misma aplicación gobierna varias marcas y permite retirar programas duplicados, el ahorro aparece en las renovaciones del año siguiente. Daría a los dos candidatos el mismo inventario de estaciones antes de abrir la subasta.
 
 ## El viaje que se evita de verdad
 
@@ -103,6 +139,16 @@ Valoraría por separado las visitas que se sustituyen por ajustes remotos y las 
 
 Con 145 visitas hay 1,5 millones de yenes de margen. Si treinta se compartían con otros trabajos y solo ahorran 5.000 cada una, el ajuste resta 1,65 millones. La factura de las contratas puede cambiar el veredicto con la velocidad intacta.
 
+Aplazar una ampliación tiene otra cuenta. Si una obra de diez millones de yenes se puede pagar dentro de un año al mismo precio y el operador utiliza una tasa anual del 5 %, el desembolso futuro equivale hoy a unos 9,52 millones. El aplazamiento vale unos 476.000 yenes antes de licencias y mantenimiento. Una subida del 5 % en el precio de la obra consumiría toda esa ventaja. El ejemplo supone que el servicio sigue cumpliendo el contrato mientras se espera.
+
 ## La frontera de otra red
 
 El operador escogería trayectos que cruzan celdas de proveedores diferentes y revisaría las sesiones interrumpidas durante el cambio. Samsung aportaría la configuración y las horas de adaptación. Si el coste se concentra en esas fronteras, ofrecería el despliegue por corredores completos y conservaría un grupo de recorridos comparable sin cambios.
+
+### La decisión de diciembre
+
+El 16 de diciembre de 2026 [KDDI anunció que iniciaría en 2027 un despliegue nacional](https://newsroom.kddi.com/english/news/detail/kddi_nr-1276_4873.html) con estaciones virtualizadas y la unidad XDU100 de Samsung, equipada con un procesador Intel Xeon 6. El operador explicó una ventaja muy concreta de poder instalar un servidor preparado para la intemperie. Se puede prescindir de la climatización que antes requería el equipo. Para verificarla buscaría el consumo de toda la estación antes y después, incluidos los días de calor.
+
+[Samsung sitúa el acuerdo](https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution) dentro de una relación en la que ya había sido elegida como uno de los proveedores principales de red virtualizada en 2024. El anuncio de diciembre da más lugares donde podría funcionar un optimizador. Sigue pendiente saber en cuántos se activa, con qué licencia y cuánto pesa el ensayo de junio en la decisión de compra.
+
+Si el cliente renueva la electrónica y mantiene el programa anterior, atribuiría a Samsung la venta del equipo. Si activa la optimización en los emplazamientos congestionados, seguiría el coste por sesión adicional completada allí. Si termina extendiéndola a zonas tranquilas, buscaría otra razón económica en la reducción de visitas o en la factura eléctrica. Para la pasajera, la señal de que funcionó seguirá siendo poder abrir su archivo antes de entrar en el túnel.

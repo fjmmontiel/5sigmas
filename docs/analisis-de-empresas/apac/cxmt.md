@@ -53,6 +53,14 @@ En los nueve primeros meses de 2026 la compañía facturó 269.024 millones de y
 
 La compañía relaciona el salto con la escasez de DRAM, la mayor demanda de capacidad de cálculo y los cambios de capacidad de los grandes fabricantes. También menciona su propia expansión y los cambios en la gama que vende. Subieron tanto el precio de venta como la cantidad vendida. Para asignar una parte concreta del aumento a la IA del móvil harían falta precios y unidades por producto y cliente. [Explicación de la dirección, página 3](https://www.cxmt.com/uploadfile/2026/1130/20261130055323658.pdf#page=3).
 
+### El teléfono que compite con su propio catálogo
+
+Antes de comparar a CXMT con otra marca miraría lo que el mismo fabricante ofrecía un año antes. En octubre de 2025, [CXMT explicó el calendario de LPDDR5X](https://www.cxmt.com/en/news/info_19.html). Las versiones a 8.533 y 9.600 megabits por segundo habían entrado en producción en mayo. En la de 10.667, los clientes ya podían pedir muestras. La distinción tiene una consecuencia para la compra. Un ingeniero puede recibir diez unidades para preparar una placa mucho antes de que su jefe de operaciones pueda comprometer una fecha de venta.
+
+El mes siguiente, [en la feria IC China](https://www.cxmt.com/en/news/info_20.html), la empresa mostró también módulos DDR5 para servidores, estaciones de trabajo y ordenadores personales. Son clientes que pueden comprar memoria por razones distintas a la generación de un resumen en el bolsillo. Si sube el precio de los módulos de servidor y el de las piezas para móvil apenas varía, las ventas consolidadas pueden dispararse sin que cambie el número de teléfonos compatibles. Para atribuir ingresos al teléfono buscaría el número de componentes entregados al ensamblador y el precio neto de las devoluciones.
+
+El 20 de septiembre de 2026, solo trece días después del lanzamiento de LPDDR6, [CXMT volvió a presentar productos LPDDR5X](https://www.cxmt.com/en/news/info_22.html). Los dos empleaban chips de 24 gigabits fabricados con su plataforma G5 y ya estaban en producción. La generación anterior seguía recibiendo mejoras. Para el fabricante de un móvil intermedio, aumentar la capacidad y conservar una interfaz conocida puede tener más valor que alcanzar la velocidad máxima de un componente nuevo.
+
 ## El dinero que entra y el que se dedica a activos duraderos
 
 Hay otra forma de ver la dimensión del cambio. Entre enero y septiembre de 2025, la explotación generó 12.968 millones de yuanes en efectivo. Los pagos por inmovilizado, intangibles y otros activos a largo plazo llegaron a 36.191 millones. En el mismo intervalo de 2026, esas cifras fueron 254.751 millones y 36.998 millones, respectivamente. [Estado de flujos de efectivo, página 12](https://www.cxmt.com/uploadfile/2026/1130/20261130055323658.pdf#page=12).
@@ -60,6 +68,14 @@ Hay otra forma de ver la dimensión del cambio. Entre enero y septiembre de 2025
 {{ include_html("snippets/analisis-de-empresas/apac/cxmt/caja.html", anim_shell="on") }}
 
 En el primer periodo, la caja operativa cubría aproximadamente el 36 % de esos pagos. En el segundo, los cubría casi siete veces. Es un cálculo de cobertura para dos intervalos concretos. Los cobros pueden adelantarse o retrasarse, y una fábrica puede requerir pagos varios años antes de entregar los primeros chips. Para valorar una ampliación conviene repetir la cuenta durante un ciclo de precios más amplio.
+
+### Cuánto silicio se puede vender
+
+El comunicado sobre G5 incluye una nota que cambia la lectura de la inversión. CXMT calcula que de una oblea salen al menos un 50 % más de chips brutos que con la plataforma anterior. Para hacer la comparación normaliza las dos generaciones a una densidad de 8 gigabits. La cuenta mide cuántos caben antes de comprobarlos. Queda por averiguar cuántos pasan las pruebas eléctricas y qué precio consigue cada categoría de velocidad.
+
+Supongamos que en un área de referencia cabían cien chips y se vendían noventa. Si ahora caben ciento cincuenta y al principio solo pasan seis de cada diez, se siguen vendiendo noventa. Con ocho de cada diez ya salen ciento veinte. En el segundo caso, el coste por chip válido baja una cuarta parte si cuesta lo mismo procesar esa área y todos los chips se venden en la misma categoría. Con una subida del coste de proceso del 25 %, el ahorro por unidad se limita al 6,25 %. Son hipótesis para examinar el dato de densidad.
+
+La compra de equipos que permite fabricar esos chips figura dentro de un esfuerzo industrial más amplio. Los 36.998 millones de yuanes desembolsados en activos duraderos se refieren a nueve meses de actividad del grupo. Para calcular la inversión en fabricar memoria destinada a modelos de IA necesitaríamos repartir herramientas compartidas entre familias y conocer el destino de las ventas. Para calcular lo invertido en usar IA dentro de la propia fábrica necesitaríamos otra relación de proyectos, licencias y horas de ingeniería. El estado de caja no proporciona esos desgloses.
 
 ## Tres cifras para la misma pieza de memoria
 
@@ -69,6 +85,14 @@ Los 16 GB del componente de CXMT indican cuánto cabe. Los 12.800 megabits por s
 
 Dividir las dos velocidades da una diferencia cercana al 20 % sobre la menor. ¿De dónde viene entonces el 60 % que también anuncia CXMT? La compañía compara el ancho de banda máximo de dos generaciones, LPDDR6 y LPDDR5X. Ese cálculo depende también de cuántos datos pueden viajar en paralelo. El cociente anterior compara dos velocidades de la misma generación. Ninguna de las dos operaciones da los segundos que tarda en aparecer el resumen. [Nota metodológica y arquitectura de doble canal](https://www.cxmt.com/en/news/info_21.html).
 
+### Cómo puede anunciar Micron un porcentaje distinto
+
+[Micron detalla las condiciones de su propia comparación](https://www.micron.com/products/memory/lpddr-components/lpddr6). Pasa de un canal de 16 bits a uno de 24, dividido en dos de doce. En el ejemplo de LPDDR6 describe una ráfaga de 288 bits de los que 256 son datos. Para calcular el ancho de banda útil de ese ejemplo importa tanto el ancho del canal como la parte que transporta los datos de interés.
+
+Podemos reconstruir la aritmética. Los 24 bits multiplicados por 256 y divididos por 288 equivalen a unos 21,33 bits útiles por transferencia en ese supuesto. Frente a 16, la mejora se acerca a un tercio a igual velocidad. Al multiplicar por la relación entre 14,4 y 10,7 gigabits por segundo que utiliza Micron, el resultado se aproxima al 80 % adicional que anuncia. Si en el mismo ejercicio usamos 12,8 y 10,667, el incremento ronda el 60 %.
+
+Esta reconstrucción ayuda a explicar por qué caben dos porcentajes en los folletos de una misma generación. Para elegir el componente del teléfono, repetiría el ensayo a la velocidad que admite su controlador, con la misma mezcla de lecturas y escrituras. Un fabricante que reserva parte del tiempo para otras tareas puede entregar mucho menos al modelo aunque la memoria alcance el máximo en una prueba aislada.
+
 ## Cuando el procesador espera a la memoria
 
 El equipo de aprendizaje automático de Apple explica que el ancho de banda de memoria suele limitar modelos como Llama 3.1 de 8.000 millones de parámetros. Su ensayo utiliza un Mac con un M1 Max. Es una pista sobre qué medir en el teléfono. Para saber si sucede allí lo mismo habría que observar el procesador y el tráfico de memoria mientras genera el texto. [Experimento de Apple con Core ML](https://machinelearning.apple.com/research/core-ml-on-device-llama).
@@ -77,15 +101,37 @@ Supongamos que la respuesta tarda diez segundos y que en cuatro de ellos el proc
 
 {{ include_html("snippets/analisis-de-empresas/apac/cxmt/espera.html", anim_shell="on") }}
 
+El tiempo de espera del usuario tiene además dos partes que se pueden cronometrar desde fuera. Una va desde que pulsa el botón hasta que aparece la primera palabra. La otra transcurre mientras se completa el texto. Una reunión de una hora y una llamada de cinco minutos pueden producir listas de tareas de igual longitud. La diferencia se verá sobre todo al leer las dos transcripciones. Para aislar la generación, fijaría una misma transcripción y pediría después una respuesta breve y otra extensa.
+
+Conservaría también las pausas entre palabras. Una respuesta que sale a ráfagas puede alcanzar una buena media y hacer que el usuario pulse de nuevo porque cree que la aplicación se ha detenido. En ese caso miraría la traza de memoria justo antes de la pausa y comprobaría si el teléfono empezó a recuperar otra aplicación, si el procesador redujo su frecuencia por temperatura o si había terminado la generación y solo quedaba pintar la pantalla.
+
+### El dato que puede cambiar la compra de capacidad
+
+Una aplicación con una sola reunión abierta quizá tenga sitio de sobra para el modelo, la transcripción y la respuesta. Al mantener abierta otra reunión en la segunda mitad de la pantalla plegable, el sistema puede liberar parte de lo que guardaba de la primera. Si volver a ella exige leer de nuevo el texto, el usuario paga una segunda vez el trabajo inicial. Cambiar a una memoria de mayor capacidad puede evitarlo aun manteniendo la velocidad anterior.
+
+Por eso cronometraría un recorrido de ida y vuelta. Abrir la reunión, consultar un documento pesado y regresar a la frase donde se dejó la lectura. Si el primer resumen tarda lo mismo en ambos teléfonos pero uno conserva la frase y el otro tiene que regenerarla, el valor se verá en el tiempo de regreso. Esa es una prueba que compras puede solicitar antes de decidir cuántos gigabytes quiere pagar en toda la serie.
+
 ## La prueba que haría con dos prototipos
 
 Repetiría la misma colección de reuniones en dos equipos comparables, con idéntico modelo, ajustes, brillo y longitud máxima de respuesta. Verificaría que ambos funcionan sin conexión. Alternaría el orden de las pruebas, partiría de la misma temperatura y separaría el tiempo hasta la primera palabra del que lleva completar el resumen. Una segunda ronda con varias reuniones seguidas mostraría si el teléfono pierde velocidad al calentarse.
 
 Mediría la energía de todo el dispositivo y comprobaría si cada resumen conserva los acuerdos, los responsables y los plazos. Incluiría la energía de los intentos fallidos y de las repeticiones antes de dividir por el número de resúmenes aceptados. Si hubiera que cambiar también el procesador, atribuiría el resultado al conjunto. ¿Cuántas reuniones más se podrían resumir con una carga, manteniendo la misma fidelidad a lo que se acordó?
 
+### El resumen que hay que volver a pedir
+
+{{ include_html("snippets/analisis-de-empresas/apac/cxmt/decision.html", anim_shell="on") }}
+
+La memoria puede ahorrar tres unidades en cada intento y el usuario gastar más al final de la tarde. En veinte reuniones, el margen de sesenta unidades desaparece con una sola repetición completa. Una repetición cuesta 97 y deja un exceso de 37. Si la aplicación conserva el análisis del texto y puede rehacer solo la última frase por diez unidades, el resultado cambia otra vez. Pediría registros que distingan una petición completa de una corrección parcial.
+
+Para averiguar quién causó la repetición, entregaría al revisor una lista de acuerdos previamente comprobados. Un nombre mal transcrito al grabar la reunión puede reaparecer en el resumen aunque el modelo haya respetado perfectamente la fuente. Anotaría el error en la etapa de transcripción y mediría por separado el coste de repetirla. Así se conserva la experiencia completa del usuario sin convertir un problema de reconocimiento de voz en un defecto del chip.
+
 ## Dónde termina el contador
 
 En el programa de eficiencia de [TSMC](https://esg.tsmc.com/en-US/articles/371), la frontera de medida puede ser un subsistema de la fábrica. En el teléfono de un comprador de CXMT la batería alimenta varios componentes al mismo tiempo. Para traducir la potencia de una memoria en autonomía pediría el intervalo durante el que permanece activa, el trabajo que completa y el consumo de la aplicación cuando deja de solicitar datos.
+
+[La documentación del perfilador de Android](https://developer.android.com/studio/profile/power-profiler) ilustra el instrumental que buscaría. En teléfonos Pixel compatibles, el monitor permite observar líneas de alimentación como las de memoria y procesador gráfico. El soporte depende del equipo. [Xiaomi identifica el XRING O3](https://ir.mi.com/static-files/c5e93e1b-97ce-4412-947b-6a8b988ce8b1#page=16) como procesador del 18 Fold. Para ese aparato pediría una placa instrumentada del fabricante o las lecturas del propio laboratorio y comprobaría qué componentes comparte cada punto de medida.
+
+Para comprobar el funcionamiento local prepararía conversaciones ficticias con nombres y compromisos reconocibles. Haría una tanda sin conectividad desde el arranque y otra tras recuperar la conexión. Verificaría si quedaron tareas pendientes de sincronización, cuánto duran los archivos temporales y qué ocurre al borrar el resumen. Una prueba de consumo podría terminar demasiado pronto y dejar fuera el envío posterior de la transcripción. El equipo de privacidad debería revisar ese comportamiento antes de usar reuniones reales.
 
 ## El coste de homologar otro componente
 
@@ -95,6 +141,18 @@ Imaginemos que un fabricante necesita adaptar el diseño, repetir ensayos de aut
 
 Con 240.000 equipos quedan 120.000 yuanes. Si una actualización obliga a repetir la homologación por 150.000, el proyecto pierde 30.000. El contrato de soporte importa tanto como el descuento por volumen cuando la vida comercial del terminal es corta.
 
+### La opción de comprar a dos fábricas
+
+La cuenta cambia si homologar otro componente permite mantener la producción durante una interrupción de suministro. En el ejemplo, el margen ordinario de tres yuanes por teléfono corresponde a las unidades que se iban a vender de todas formas. Si una pieza disponible a tiempo evita perder una venta, el beneficio relevante es la contribución de ese terminal completo, descontando el sobreprecio de obtener la memoria con urgencia. Para esa unidad contaría este último beneficio una sola vez.
+
+Supongamos que en un año tranquilo se vendieron 180.000 teléfonos con la pieza nueva. Faltarían 60.000 yuanes para recuperar la adaptación. Si cada venta adicional protegida durante una escasez deja 120 yuanes después de gastos extraordinarios, quinientas ventas realmente salvadas cerrarían la diferencia. Si la mitad de esos compradores habría esperado una semana por el mismo teléfono, solo se conservan 30.000 yuanes de contribución adicional. En los otros casos habría que valorar el coste de llegar tarde.
+
+La pregunta para el segundo proveedor es cuánto tardaría en ampliar las entregas. Una alternativa homologada puede compartir con el primero el mismo taller de encapsulado o la misma estación de prueba final. Si allí se origina el retraso, los dos plazos se alargan juntos. En el contrato pediría la capacidad que se reserva, la antelación necesaria para utilizarla y qué parte del pago se pierde si el comprador termina sin necesitarla.
+
 ## Qué pedir al fabricante del teléfono
 
 Ingeniería repetiría las pruebas con el mismo nivel de brillo y almacenamiento disponible. Producto comprobaría la calidad de los resúmenes sin saber qué memoria ejecutó cada prueba. Para compras conservaría la dispersión entre unidades físicas. Una diferencia pequeña entre medias deja de ser decisiva si cambia de signo al repetir el ensayo en otra partida.
+
+La decisión por gama puede ser distinta. En el modelo de entrada mantendría LPDDR5X si permite ejecutar la misma función con la memoria disponible y una temperatura aceptable. En el plegable pagaría por LPDDR6 si las pruebas demuestran que permite mantener abierta la reunión junto a otra aplicación sin recargarla cada vez. En un tercer modelo que solo alcanza la velocidad prometida durante los primeros segundos, dedicaría el presupuesto a investigar la refrigeración antes de encargar memoria más rápida.
+
+La mejor evidencia para CXMT sería un segundo pedido del mismo cliente tras observar los teléfonos en uso. Buscaría saber si el comprador amplió el componente a otra gama, pidió una versión de mayor capacidad o prefirió reservarlo para la más cara. Esas tres decisiones revelan cuánto está dispuesto a pagar por llevar la reunión entera en el bolsillo.
