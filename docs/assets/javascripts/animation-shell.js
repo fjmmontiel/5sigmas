@@ -384,6 +384,22 @@
         drawing.style.setProperty("--s5-diagram-width", Math.ceil(svg.viewBox.baseVal.width * 1.4) + "px");
         drawing.classList.add("s5-chart-detail");
         panel.classList.add("s5-chart-focus");
+        // Fit a single line to its node, using the same SVG text sizing as the source.
+        // Leave multiline annotations, manual lengths and off-centre labels alone.
+        document.fonts.ready.then(() => {
+          for (const label of svg.querySelectorAll("g[data-node] > text, g[data-source] > text")) {
+            if (label.childElementCount || label.hasAttribute("textLength")) continue;
+            const box = label.parentElement.querySelector(":scope > rect:only-of-type");
+            if (!box || getComputedStyle(label).textAnchor !== "middle") continue;
+            const width = box.width.baseVal.value;
+            const center = box.x.baseVal.value + width / 2;
+            if (!label.x.baseVal.length || Math.abs(label.x.baseVal[0].value - center) > 1 || width < 100) continue;
+            const length = label.getComputedTextLength();
+            if (length <= width - 8 || length > width * 1.3) continue;
+            label.setAttribute("lengthAdjust", "spacingAndGlyphs");
+            label.setAttribute("textLength", width - 8);
+          }
+        });
         if (!panel.hasAttribute("tabindex")) panel.tabIndex = 0;
         const note = document.createElement("small");
         note.className = "s5-chart-help";
