@@ -649,9 +649,13 @@
       {
         "model": "Kimi K3.2 Flash",
         "reason": "The launch post describes future API access. A generally available first-party API configuration and matching prices have not been verified. https://www.kimi.com/en/blog/kimi-k3-2-flash"
+      },
+      {
+        "model": "dfs-flash1",
+        "reason": "On 2026-12-24 Artificial Analysis reported no Intelligence Index score or token prices and listed zero API providers. https://artificialanalysis.ai/models/dfs-flash1 https://artificialanalysis.ai/models/dfs-flash1/providers"
       }
     ],
-    "latest_release_slug": "claude-opus-5-6",
+    "latest_release_slug": "dfs-flash1",
     "supersession_events": [
       {
         "model": "GPT-6 Sol",
