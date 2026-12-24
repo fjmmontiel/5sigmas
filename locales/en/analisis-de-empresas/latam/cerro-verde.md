@@ -34,6 +34,16 @@ Copper concentrate contributed $3,885.3 million, about 82% of revenue. [Note 14,
 
 {{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/ventas.html", anim_shell="on") }}
 
+### Freeport’s cheque and the money reaching the mill
+
+There are three ways to find an investment figure next to Cerro Verde’s name. The first is to follow the shareholder. In May 2026 [Freeport purchased two million shares for US&#36;107 million](https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm). Its holding went from 55.08% to 55.66%. For the buyer this is an investment in the company. The engineer running the concentrator cannot issue a purchase order for instruments against those US&#36;107 million.
+
+Also in May the miner arranged a five-year revolving credit facility for US&#36;350 million. In the same filing Freeport says Cerro Verde had no borrowings outstanding on that facility at 30 September. Having credit available can reduce the need to hold cash for urgent repairs. Counting the whole limit as money that entered the mill would anticipate both the drawdown and the purchase.
+
+The third approach follows payments by the mine itself. [In 2025 Cerro Verde spent US&#36;388.4 million on property, plant and equipment](https://www.cerroverde.pe/pdf/Estados-Financieros-2025.pdf#page=13), up from US&#36;345.8 million in 2024. It also capitalised US&#36;381.6 million in stripping costs, the work of removing material to access ore. Both lines absorb resources. A camera, an analyser and a pump upgrade would compete with very different projects in those accounts.
+
+To estimate investment in the recovery model I would open each concentrator’s asset register and look for the extra instrumentation required by the project. I would add time spent by metallurgists, analysts and operators reviewing trials and the cost of maintaining the software afterwards. If a sensor already served routine operations, I would charge only the adaptation. The cited financial statements leave this AI-specific figure open.
+
 ## Four opportunities per shift
 
 In a [paper published in October 2022](https://revistamineria.com.pe/mineria/541/), Cerro Verde’s Hugo Escobar and Aldo Aliaga explained how they used machine learning to model the relationship between throughput and recovery. The team estimated recovery every three hours, four times per shift. It also found that the first concentrator was more sensitive to throughput changes than the second. [The authors’ technical account](https://revistamineria.com.pe/tecnico-cientifico/uso-de-inteligencia-artificial-en-la-optimizacion-de-la-produccion-de-concentrados-de-cobre-%E2%80%93-sociedad-minera-cerro-verde).
@@ -46,9 +56,37 @@ The authors describe output rising from roughly 32,000 pounds of copper an hour 
 
 To find out whether speeding up pays today, I would measure each concentrator separately. I would compare shifts working ore of similar grade and hardness and record which recommendations the operator accepted. How many extra pounds per hour did the plant recover after allowing for downtime?
 
+### What three hours of ore can contain
+
+There is a way to obtain an initial benchmark independent of shift logs. [Table 10.2 of the technical report filed with the SEC](https://www.sec.gov/Archives/edgar/data/831259/000083125925000006/a2024trscerroverde-finalxp.pdf#page=36) estimates long-term concentrator copper recovery at 90% for primary sulphides and 85% for secondary sulphides. It also distinguishes a third ore type, transitional material. The interactive example uses only the first two to isolate blending.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/decision.html", anim_shell="on") }}
+
+With twenty kilograms of copper in primary sulphides and eighty in secondary, the benchmark is 18 plus 68, or 86 kilograms. With eighty in primary and twenty in secondary, it is 72 plus 17, or 89. Recovering 88 kilograms beats the first by two and falls one short of the second. The three kilograms between benchmarks come entirely from the origin of the metal.
+
+The correct weight here is contained copper. Mix five hundred tonnes of rock grading 0.6% with another five hundred grading 0.3% and the scale gives each an equal share. The assay assigns three tonnes of copper to the first lot and one and a half to the second. The first needs twice the weight in aggregate recovery. That check avoids rewarding a shift for receiving a larger share of favourable feed.
+
+Reserve estimates summarise years of operation and cannot set a target for three in the afternoon. Their use here is to identify a missing input. To evaluate the actual interval I would ask the lab to reconstruct the ore type reaching each line, its share and the uncertainty around it. If a stockpile blends several deliveries I would use a range of possible compositions and show the shift lead whether the recommendation changes within it.
+
 ## What comparison with Escondida reveals
 
 In the Escondida collaboration documented by [BHP](https://www.bhp.com/es/news/media-centre/releases/2023/05/bhp-and-microsoft-use-ai-to-lift-escondida-copper-recovery), plant signals support recommendations to operators. At Cerro Verde the three-hour interval changes what I would ask of a model. If feed changes before the next estimate, even a good prediction for the previous block can lose its value. I would compare the actual interval between decision and feed change.
+
+### The competitor changing the grind
+
+There is another route to extracting more metal from installed equipment. In Peru [Anglo American reports incorporating coarse particle recovery at Quellaveco](https://www.angloamerican.com/our-portfolio/our-products/copper). The technique allows a coarser grind to be considered and some waste to be discarded earlier. A manager allocating funds could seek two offers, one for tuning existing conditions more frequently and one for changing the particle size the next stage can handle.
+
+I would send both teams samples from the same deliveries and request cost per additional payable kilogram of copper. For prediction software I would include the hours operators retain the existing setting. For the physical change I would include line downtime during installation. A small gain starting next week could pay for itself before the higher-capacity alternative finishes installation.
+
+### When the winning plant loses on average
+
+Consider two campaigns of equal duration in which the concentrators receive two types of ore. With assisted adjustment, the first recovers 91% of the copper from the easier type and 86% from the harder one. The second, using the previous method, gets 90% and 85%. Within each type the first plant wins by one point. These hypothetical rates are chosen to make the arithmetic easy to follow.
+
+Now give the first plant only a fifth of its copper in the easier type and the second plant four fifths. For every hundred kilograms of copper entering each plant, the first recovers 18.2 plus 68.8, a total of 87 kilograms. The second adds 72 and 17 and delivers 89 kilograms. Management’s ranking would reward the plant that lost both individual comparisons.
+
+If next quarter’s mine plan splits copper evenly between the two types, the relevant comparison becomes 88.5 against 87.5. That extra point would be my starting hypothesis for the budget. Selecting weights before the trial makes it possible to establish at the end how much the result changed with the mining plan and how much with each concentrator’s performance.
+
+One condition remains before taking the calculation seriously. Both concentrators must have processed enough of each type under comparable conditions. If only one received difficult ore throughout a campaign, I would ask for another observation window before assigning the second plant a rate nobody could measure. A missing comparison deserves a place in the investment report.
 
 ## The value of payable copper
 
@@ -58,17 +96,43 @@ A tonne of concentrate contains only some copper. I would price the change from 
 
 At 160 tonnes margin after support reaches $18,000. A cost increase of $112.50 per tonne consumes it. I would check energy and reagents in accelerated intervals, including material treated again.
 
+### The second settlement from the same shift
+
+In [its production process description](https://www.cerroverde.pe/procesos-productivos), Cerro Verde explains how a dedicated plant separates molybdenum from copper. The company describes the reagents used and how it packs molybdenum concentrate for export. Selling two products from the same feed requires checking whether a setting that recovers more copper also changes what reaches the second plant.
+
+The earlier technical table illustrates the difference. It estimates long-term molybdenum recovery of 55% for primary sulphides and 52% for secondary. For this calculation the weights must be rebuilt from each lot’s molybdenum content. Using the copper proportions in the diagram would assume the two metals always occur in the same ratio.
+
+Suppose the plant in the US&#36;18,000 margin example forgoes sales of 600 kilograms of payable molybdenum, each contributing US&#36;25 after avoidable costs. That leaves US&#36;3,000. If an extra US&#36;4,000 in reagents is needed, the shift finishes a thousand dollars below its starting point. To prevent double counting I would check whether the copper cost per tonne supplied by finance already deducts credits for other metals.
+
 ## When the sample arrives after shift change
 
 The metallurgist would date sampling and laboratory results separately. I would preserve the reading actually available to the operator. A historical evaluation feeding in final assays can make recovery look predictable when nobody knew it at decision time.
+
+I would bring together the sampling lead and the keeper of the command history. I would select one recommendation that went unused and another acted on within a minute. For each I would reconstruct the last grade visible on screen, the one later published for that material and the value used in training. If training received the final result of a sample still on its way to the lab, the model solved an easier task than the operator faced.
+
+That reconstruction may reveal that the best improvement is a scheduling change. A sample taken ten minutes before a setting update may arrive too late. Moving collection an hour earlier could make the result useful at the price of representing older feed. I would compare the error from using an old sample with the cost of waiting for a new one while the mill runs. The answer depends on how much the blend changes in an hour.
 
 ## The tonne still in the circuit
 
 When comparing shifts I would reconcile opening and closing intermediate inventory. Drawing down the circuit can raise concentrate output for hours without improving recovery from new feed. The next shift then has to rebuild inventory.
 
+### What the shift leaves in the tanks
+
+Imagine fifteen tonnes of contained copper entering over three hours and fourteen leaving in concentrate. Apparent recovery is 93.3%. Over the same period copper inventory inside the circuit falls by one and a half tonnes. Removing that drawdown leaves adjusted output of 12.5 tonnes for interval comparisons, or 83.3% of feed. This approximation assumes the inventory change can be valued on the same basis as recoverable product.
+
+To close the physical balance I would check that the other 2.5 tonnes actually left in waste or other identified streams. Tank contents are estimated from level, slurry density and assay. An error in any of the three can resemble a recovery gain when divided by the few tonnes processed in a short interval. Extending the period until tanks finish at similar levels reduces that dependence.
+
+[Freeport’s report on Cerro Verde tailings facilities](https://fcx.com/sites/fcx/files/documents/sustainability/Cerro_Verde_tailings_disclosure_report.pdf#page=11) identifies the three pits and the operation’s different treatment routes. The person reconciling the balance needs to know which route took each load from the mine. If some material went to leaching early in the week, that change belongs in the record before computing what the concentrators could have recovered.
+
 ## A different ore campaign
 
 I would reserve a campaign of different hardness to check recommendation stability. I would report known-ore results separately from time until useful advice resumes after transition.
+
+### Water availability in Arequipa
+
+The [Cerro Verde and Sedapar partnership](https://www.cerroverde.pe/cerro-verde-y-sedapar-formalizan-alianza-estrategica-para-el-desarrollo-sostenible-de-arequipa-291) includes expansion conditional on exceeding treatment capacity at La Enlozada. It contemplates an extra 1,200 litres a second at an estimated US&#36;419 million under the Works for Taxes scheme. This is a sanitation project contingent on demand. The announced capacity is not automatically available to the mill and the investment does not measure the cost of setting its pace.
+
+In plant trials I would fix each shift’s available fresh supply and the volume returned from previous processing. Two shifts can reach identical total consumption from very different sources. I would record a recommendation requiring more recovered water than available as infeasible even if the metallurgical calculation was right. Operations would decide on extending the trial with approval from water and tailings managers.
 
 ## The limit of annual extrapolation
 
@@ -79,3 +143,5 @@ I would multiply observed gains by annual hours meeting comparable conditions. S
 Suppose C1 recovers 80 of every hundred kilograms of copper it receives and C2 recovers 90. Equal copper inputs yield 85% overall. If C2 receives three quarters of the metal, recovery rises to 87.5% with each plant performing exactly as before. Reallocating feed can be an economic achievement in its own right. For an assessment of the team tuning each concentrator I would produce a second calculation holding the feed split constant.
 
 One more boundary matters. [The site profile](https://www.fcx.com/operations/south-america) also lists leaching facilities with capacity of about 200 million pounds a year. I would keep that circuit on a separate line when reconciling project output with mine production. A capacity figure also tells us little about pounds actually produced during the trial hours.
+
+For budgeting I would keep three outcomes open. If both concentrators improve on comparable ore and settlement preserves the margin, I would fund a longer campaign on both. If only C1 responds, I would restrict expansion to its most sensitive hours and retain C2 as a reference while it remains comparable. If the gain disappears once inventories and molybdenum sales reconcile, I would invest first in sampling and balances. That last choice also informs whether to accelerate the next time a thousand tonnes of rock arrive.

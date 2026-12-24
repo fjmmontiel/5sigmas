@@ -55,6 +55,14 @@ En el desglose geográfico, las ventas de 2025 en México ascendieron a 6.407,4 
 
 La decisión de un patio puede ser pequeña en comparación con estos importes. Se repite, sin embargo, cada vez que hay que ordenar vagones para atender pedidos con destinos y plazos distintos. El valor de una recomendación se puede observar antes en el historial de un envío que en la cuenta de resultados de una compañía donde pesa tanto el precio de los metales.
 
+### El presupuesto del patio y el de la vía
+
+En la [presentación del segundo trimestre de 2025](https://gmexico.com/GMDocs/ReportesFinancieros/Presentaciones/2Q25_GM_Presentation_Results.pdf#page=20), Grupo México mostraba un programa de inversión para GMXT de 580,3 millones de dólares. Vías y equipos absorbían 414,5 millones. Otros 82,3 millones correspondían a patios y terminales y 83,5 millones a proyectos especiales. En la lista aparecen sesenta locomotoras, la ampliación de vías de cruce y la reconfiguración de patios. Varias de esas compras pueden acortar una espera aunque el planificador siga trabajando de la misma manera.
+
+[La cuenta del tercer trimestre de aquel año](https://www.gmexico.com/GMDocs/Home/Eng/3th_Quarter_2025_Report.pdf#page=12) permite distinguir el programa de su ejecución. La división de transportes registró 78,1 millones de dólares de inversión entre julio y septiembre y 402,3 millones en los nueve primeros meses. En el trimestre equivalente de 2024 había invertido 103,8 millones y en el acumulado 305,8. Las compras bajaron en el trimestre mientras aumentaban en el conjunto de los nueve meses. Para relacionar una inversión con las horas que pasa un vagón en el patio, la fecha interesante es la primera jornada en que la nueva vía pudo recibirlo.
+
+En los estados citados falta la factura de la IA que selecciona los vagones. Para reconstruirla separaría el coste de dibujar el patio en el sistema, el de conectar el inventario actualizado y el de calcular una propuesta de formación. La primera inversión sirve también al operador que prefiere componer el tren a mano. La última se puede poner a prueba comparando ambas propuestas con exactamente la misma disponibilidad de vías.
+
 ## Tres medidas del ferrocarril que se movieron a la vez
 
 Grupo México informa de que en 2025 la velocidad de los trenes aumentó un 11 % hasta 39,5 kilómetros por hora. La longitud pasó de 1.816 a 1.843 metros. La estancia en terminales se situó en las 21,6 horas del titular. Son tres medidas de partes diferentes del recorrido. Un tren puede avanzar más deprisa entre dos ciudades y perder parte de la ventaja si tarda más en quedar listo para salir del siguiente patio. [Grupo México, productividad ferroviaria](https://bmv.com.mx/docs-pub/infoanua/infoanua_1554188_2025_1.pdf#page=63).
@@ -71,6 +79,16 @@ Hay una cuarta medida que complica la interpretación. El volumen transportado d
 
 Una tonelada que viaja cien kilómetros aporta tantas toneladas-kilómetro como dos toneladas que recorren cincuenta. Los dos envíos pueden exigir cantidades diferentes de maniobras, clasificaciones y entregas. Para construir un grupo de comparación pediría cuántos vagones entraron en cada patio, cuántos destinos atendía y cuántas conexiones disponibles tenía cada envío.
 
+### El plan de servicio ya existía
+
+[El informe de GMXT de 2024](https://gmxt.mx/wp-content/uploads/2025/04/Reporte_Anual_2024_GMXT.pdf#page=22) ya recogía entre sus objetivos mejorar la fluidez de la red y acortar las estancias en terminales dentro del Plan Maestro de Servicio. El año anterior a la comunicación de la IA sirve para buscar trabajos que ya estaban en marcha. Pediría la lista de cambios de horario y el calendario de obras antes de elegir una fecha a partir de la cual medir la mejora del software.
+
+En el segundo trimestre de 2026 [la división contó 524.649 carros cargados](https://gmexico.com/GMDocs/ReportesFinancieros/ING/2026/RF_EN_2026_2Q.pdf#page=7), un 7 % más que un año antes. Los metales crecieron un 26 %, el intermodal un 12 % y el segmento agrícola un 6 %. Para comparar la permanencia en un mismo patio conservaría la procedencia y el destino del tráfico. Un aumento de vagones que llegan juntos y salen como un solo bloque puede reducir las maniobras por unidad, aunque haya más vagones que atender.
+
+[Canadian National publica una medida de distancia diaria por vagón](https://www.cn.ca/en/investors/key-weekly-metrics) que incluye el tiempo en patio y sigue tanto vagones cargados como vacíos en circulación. Me interesa como complemento a las horas de terminal porque el mismo vagón tiene que quedar disponible para el pedido siguiente. Una red que acelera el viaje de ida y alarga la espera del retorno puede necesitar exactamente la misma flota.
+
+Pongamos que un vagón recorre 720 kilómetros durante un ciclo de tres días. Avanza en promedio 240 kilómetros diarios. Si el primer patio libera seis horas y la terminal de retorno añade otras seis, la distancia diaria sigue en 240. Si se conservan las seis horas durante todo el ciclo y puede comenzar de inmediato el siguiente viaje, sube a unos 262 kilómetros al día. La diferencia se comprueba mirando la hora del siguiente encargo aceptado.
+
 ## Qué puede elegir el software
 
 El informe usa el término «carros» para las unidades que aquí llamamos vagones. En el patio se agrupan unidades para formar trenes y se reserva espacio para las que esperan. La descripción de la IA menciona selección, formación y agrupación. La fuente deja abiertos los datos que entran en la recomendación y la importancia que el programa asigna a los plazos de entrega. [Glosario de la compañía](https://bmv.com.mx/docs-pub/infoanua/infoanua_1554188_2025_1.pdf#page=15) y [comunicación sobre el software](https://bmv.com.mx/docs-pub/infoanua/infoanua_1554188_2025_1.pdf#page=19).
@@ -82,6 +100,16 @@ También distinguiría las restricciones que la operación ya exige cumplir de l
 [GMéxico Transportes incluye la reducción del tiempo en terminales](https://gmxt.mx/wp-content/uploads/2026/04/reporteAnual_GMXT_2025_12.pdf#page=22) entre sus objetivos. Al comparar operadores importa incluso qué vagones entran en la media. En una [serie histórica que Union Pacific preparó para el regulador estadounidense](https://www.up.com/cs/groups/public/%40uprr/%40newsinfo/documents/up_pdf_nativedocs/ep724-stb-data-spreadsheet.pdf.pdf#page=1), la permanencia excluye los vagones de trenes que atraviesan la terminal sin descomponerse. La misma hoja calcula la velocidad descontando el tiempo en terminales intermedias. Son criterios útiles para interrogar los datos mexicanos sin presuponer que se hayan calculado igual.
 
 Supongamos que en un patio paran ochenta vagones durante un día y otros veinte lo atraviesan sin espera. La media sobre todos da 19,2 horas. La media sobre los que paran da 24. Si ahora pasan cuarenta sin detenerse y los mismos ochenta siguen esperando un día, la primera cae a 16 horas. Para quien necesita el vagón estacionado nada ha cambiado. Preguntaría al equipo comercial qué clientes se beneficiaron del nuevo servicio directo y al del patio qué ocurrió con los vagones que aún debe clasificar.
+
+### Los tres vagones que quedan al fondo
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/decision.html", anim_shell="on") }}
+
+En la segunda formación del dibujo los vagones ya están ordenados por destino. Es precisamente la que más unidades interpone entre el acceso y la mercancía que se entrega primero. Agrupar bien en origen requiere conocer por qué lado se va a retirar el bloque cuando llegue al siguiente patio. En una aplicación real el responsable comprobaría las posibilidades de acceso, la longitud de vía disponible y el procedimiento autorizado para esa instalación.
+
+Hay una alternativa física al problema que intenta resolver el programa. En Cumberland, Maryland, [CSX anunció una reconfiguración del patio](https://www.csx.com/index.cfm/about-us/csx-making-important-infrastructure-enhancements-at-its-cumberland-maryland-yard/?mobileFormat=false) que incluía retirar la colina de clasificación y añadir vías para realizar las maniobras en plano. La empresa esperaba poder formar trenes en dos vías automatizadas al mismo tiempo que desplazaba otros vagones. El comunicado describe la lógica de la obra y los resultados que CSX esperaba de ella. Para saber lo que consiguió habría que seguir las operaciones posteriores.
+
+La comparación plantea una decisión concreta en México. Si el mejor plan que consiguen el operador y la herramienta deja siempre la misma vía saturada, pediría una estimación del coste de ampliar esa vía. Si con el tendido actual los dos obtienen resultados muy distintos según el orden de llegada de los vagones, empezaría por ensayar el programa en los días de mayor dispersión. Una nueva vía puede ser demasiado cara para resolver tres tardes al mes.
 
 ## El coste de dar prioridad al vagón más antiguo
 
@@ -95,11 +123,23 @@ El ejemplo conserva las once horas ya transcurridas. Ninguna decisión de ahora 
 
 Supongamos que seleccionar B retrasa a treinta vagones en veinte minutos cada uno. Son diez horas adicionales de espera acumulada. Frente a las dieciocho ganadas quedarían ocho. Si el mismo movimiento retrasase a sesenta vagones, se perderían veinte horas y la decisión dejaría un saldo desfavorable de dos. Estos cálculos valoran por igual la hora de cada vagón. Los compromisos de entrega pueden hacer que unas horas cuesten más que otras.
 
+El coste de retrasar al resto cambia a saltos. Imaginemos que de los treinta vagones hay uno que llega al siguiente patio con un margen de doce minutos antes del cierre de su conexión. Veinte minutos más de maniobras le hacen perder la salida. Si el servicio se repite cada ocho horas, la espera de esa unidad domina la comparación. Preguntaría al cliente si tiene una reserva alternativa y qué gastos asume el ferrocarril cuando le obliga a utilizarla.
+
+Para estudiar el resultado usaría el horario que el despachador conocía al decidir. Un tren que acabó saliendo tarde por una avería posterior podría haber admitido el vagón adicional. Utilizar la hora real de salida para reprochar al despachador que lo dejara atrás concedería al programa información sobre el futuro. Guardaría los cambios del horario junto con la hora a la que se comunicó cada uno al patio.
+
 ## Qué pediría antes de atribuir el 18 % a la IA
 
 Buscaría patios con fechas de implantación distintas y compararía periodos de carga, rutas y frecuencia de trenes similares. Para cada recomendación registraría si el responsable la aceptó, si la modificó y qué información motivó el cambio. Incluiría los vagones que quedaron esperando al terminar el turno. Excluirlos permitiría mejorar el tiempo medio despachando primero las unidades fáciles de mover.
 
 El resultado principal sería el coste por vagón entregado dentro del plazo comprometido. Lo acompañaría con la espera de los envíos más lentos y las maniobras adicionales en los patios siguientes. La decisión que parece excelente en una terminal puede limitarse a desplazar el problema a otra. La prueba termina cuando el cliente recibe la carga.
+
+### El patio que sirve de comparación también recibe trenes
+
+El primer sitio donde buscaría una comparación sería una terminal parecida que aún no dispone del programa. Descartaría como referencia principal la que recibe casi todos los trenes de la primera. Si la herramienta empieza a enviarle bloques mejor ordenados, el segundo patio mejorará aunque siga planificando a mano. Una resta entre los dos dejaría fuera una parte del beneficio de red.
+
+Tampoco excluiría ese efecto del informe. Seguiría el número de veces que se reclasifica cada bloque a lo largo de la ruta y sumaría las horas de locomotora de maniobras en las terminales sucesivas. Si una hora de preparación en origen evita tres en destino, el primer jefe de patio puede empeorar su indicador local mientras ahorra dos horas al grupo. Un incentivo por terminal aislada le daría motivos para rechazar esa recomendación.
+
+En la revisión de decisiones conservaría la propuesta original y la que se terminó autorizando. A veces basta con retirar un vagón cuya documentación acaba de cambiar para que toda la secuencia sea distinta. El responsable que modifica la propuesta debería poder indicar ese motivo sin tener que explicar cada diferencia entre los dos trenes. Al volver a evaluar el sistema separaría los cambios motivados por información nueva de las restricciones que la herramienta ya tenía que conocer.
 
 ## La locomotora que espera al último vagón
 
@@ -113,6 +153,12 @@ Una reducción de permanencia libera horas dispersas. El contrato de alquiler pu
 
 El umbral de 1.200 días equivale a cuarenta vagones durante treinta días. Si solo se devuelven treinta, quedan 900 días y faltan 22.500 dólares. El resto del tiempo liberado necesita otro destino que genere margen.
 
+Una dificultad adicional es que no todos los vagones se pueden devolver al mismo arrendador. Supongamos que los cuarenta vagones equivalentes se reparten entre dos tipos de equipo y que el cliente exige mantener una reserva mínima del primero durante la cosecha. El calendario de devolución tendrá que emparejar el número de cada unidad con la fecha de vencimiento, el taller donde se comprueba su estado y el siguiente trabajo al que estaba comprometida.
+
+Los vagones que permanecen en la flota conservan una segunda posibilidad de generar valor. Si antes se alquilaban unidades adicionales durante dos semanas de máxima demanda, utilizar la reserva propia puede evitar ese contrato corto. Lo acreditaría con el pedido extraordinario del año anterior y una comparación de demanda. Para los mismos días elegiría entre el alquiler que se deja de pagar y el ingreso de la nueva carga, según cuál hubiese sido la alternativa disponible.
+
 ## El tren que sale medio vacío
 
 El planificador registraría qué carga dejó esperando y el siguiente servicio disponible. Compararía coste por tonelada entregada a tiempo, kilómetros en vacío y penalizaciones de destino. Una salida puntual puede destruir valor si obliga a contratar un servicio adicional esa tarde.
+
+Al renovar el software pediría una ruta donde disminuyeran tanto las maniobras como los retrasos de entrega, otra donde la mejora solo apareciera en el patio inicial y una tercera donde los planificadores utilizaran poco la propuesta. En la primera intentaría reproducir el resultado con una carga diferente. En la segunda seguiría al vagón hasta el cliente. En la tercera sentaría al equipo de producto junto al despachador durante la última hora de formación del tren. Ahí se ve con claridad qué dato le llega demasiado tarde para utilizarlo.

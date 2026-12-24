@@ -57,6 +57,16 @@ Los [ingresos consolidados](https://www1.hkexnews.hk/listedco/listconews/sehk/20
 
 {{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/grupo.html", anim_shell="on") }}
 
+### Dónde buscar el dinero de la automatización
+
+Alguien que quisiese invertir en esa cadena tendría que escoger entre quitarle una hora de trabajo administrativo a una mina y sacar una hora más de producción de una instalación ya mecanizada. La segunda alternativa parece más fácil de vender al consejo. Basta representar un tren cargado a la espera de un hueco en el puerto para entender por qué podría tener muy poco valor durante ciertas semanas.
+
+En [el cuadro de inversión de China Shenhua](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=72), el grupo da por ejecutados 44.686 millones de yuanes en 2025, excluidos los derechos mineros. De ese total, 14.169 millones corresponden al negocio del carbón, 19.308 millones a generación eléctrica y 7.833 millones a transporte. La memoria describe obras en minas y centrales, locomotoras y ampliaciones portuarias. Una cámara en una explotación puede convivir en el mismo presupuesto con kilómetros de infraestructura.
+
+El [plan aprobado para 2026](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=73) ascendía a 38.023 millones de yuanes con la misma exclusión. En carbón, los 11.859 millones previstos se repartían entre 3.858 para obra nueva y ampliaciones o reformas, 2.842 para compra de equipos y 5.159 para otros desembolsos. Entre los proyectos figuran minas inteligentes. Convertir la partida de equipos en una cifra de inversión en IA atribuiría a un algoritmo hasta el último yuan de maquinaria convencional.
+
+Para reconstruir el coste del reconocimiento empezaría por el inventario de cámaras instalado antes del proyecto. Si ya existía una imagen adecuada, el coste adicional incluye el enlace con el archivo y la comprobación de cada formato. Donde la imagen nunca se guardó habrá que comprar también almacenamiento y decidir cuánto tiempo se conserva. Dos minas que compren el mismo programa pueden acabar con presupuestos muy distintos.
+
 ## Qué se puede comprobar en la mina
 
 En el mismo [balance de iniciativas de IA](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003774.pdf#page=119), China Shenhua presenta Qingyuan, un modelo de 100.000 millones de parámetros para generación eléctrica. El caso de Shendong permite una comprobación más directa. Hay un dato de origen que se puede cotejar con un informe. La empresa describe las dos iniciativas por separado y deja abierta la arquitectura del sistema de lectura.
@@ -67,9 +77,29 @@ Para probar la calidad del archivo tomaría una muestra histórica revisada por 
 
 La memoria describe la automatización documental. Para evaluar si cambió el trabajo de los supervisores pediría los tiempos de corrección y las discrepancias pendientes al cierre de cada turno. ¿Cuánto tarda en localizarse la fuente cuando dos informes discrepan?
 
+### Un reflejo en Jinjie
+
+Hay un relato especialmente útil de lo que cuesta conseguir una imagen adecuada. En enero de 2026, [el periódico de la matriz publicó la experiencia del equipo de Jinjie](https://epaper.ceic.com/pc/content/202601/09/content_19576.html) en el frente 31304. Allí la cámara observa los soportes hidráulicos que acompañan el avance de la maquinaria. Un elemento móvil del soporte ofrecía dificultades al equipo que intentaba reconocer en qué posición se encontraba.
+
+Los técnicos habían dedicado un mes a recoger más de diez mil muestras de vídeo en diferentes turnos y condiciones. En las pruebas de julio de 2025 descubrieron que un reflejo ocultaba los rasgos que necesitaban para reconocer el estado de la placa protectora lateral del frente. Cambiaron la posición de la cámara e incorporaron una corrección de iluminación. El equipo sitúa por encima del 70 % el acierto que alcanzó entonces en esa tarea.
+
+En la misma crónica, el responsable adjunto de operación y mantenimiento habla de 112 avisos acumulados sobre anomalías de los soportes. También comunica mejoras del 4,1 % en la tasa de funcionamiento del frente y del 7,7 % en la eficiencia por turno. Son observaciones del equipo de Jinjie. Extenderlas al reconocimiento de tableros de gas en el conjunto de Shendong mezclaría equipos, objetivos y periodos de observación.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/decision.html", anim_shell="on") }}
+
+Conservaría dos recuentos en Jinjie. Cada aviso que llega a la pantalla consume atención de la persona de guardia y merece figurar en la carga de trabajo. Para medir qué vio el sistema contaría cada episodio una vez. Un equipo que permaneció desviado durante cuatro minutos podría generar cientos de imágenes del mismo suceso. Haría falta examinar también los periodos en que la pantalla permaneció en silencio.
+
 ## Qué se aprende al volver al lugar de la lectura
 
 En la inspección submarina de [China Yangtze Power](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025121210405556948/index.html) los técnicos pudieron contrastar observaciones con la superficie a la vista tras vaciar el recinto en Xiangjiaba. El equivalente documental en Shendong sería conservar la captura original junto a una transcripción independiente realizada en el momento. Volver a fotografiar el tablero al terminar el turno serviría de poco si la cifra ya cambió.
+
+### La comparación con una cinta de mineral
+
+En Chile y Australia Occidental, [BHP utiliza visión artificial](https://www.bhp.com/news/articles/01/ai-is-improving-performance-across-global-mining-operations) para ayudar a identificar derrames, objetos extraños o material demasiado grande en cintas, trituradoras y sistemas de carga ferroviaria. Hay una ventaja para el investigador que estudia un objeto que se ha retirado de una cinta. A veces puede fotografiarlo al lado de una escala y hacer que una segunda persona compruebe su tamaño horas después.
+
+La posición de una placa a las ocho de la mañana desaparece en cuanto la placa se mueve. La escritura sobre un tablero puede desaparecer con la ronda siguiente. En ambos casos preguntaría qué otra evidencia contemporánea se conserva. Si todas las personas que revisan el caso ven el mismo reflejo, el consenso entre ellas demuestra lo difícil que es la fotografía y aporta poca información sobre la posición real de la pieza.
+
+[En la planta de lavado de Daliuta](https://www.ceic.com/gjnyjtww/chnyxfc/202304/4b2b5fedd5ee4b6aa22421de250c5aae.shtml), Shendong comunicó en abril de 2023 un acierto superior al 90 % al identificar la ubicación de personas mediante vídeo y explicó que podía reproducir las imágenes de mantenimiento. Comparar ese 90 % con el 70 % de la prueba de Jinjie castigaría al equipo que se propuso distinguir el movimiento de una pieza en condiciones muy diferentes. La posibilidad de volver a ver el trabajo es el elemento que sí trasladaría de una experiencia a la otra.
 
 ## El coste de reconstruir una hoja
 
@@ -79,17 +109,55 @@ Una supervisora puede dedicar diez minutos a localizar la imagen y otros veinte 
 
 Si el índice evita 300 reconstrucciones, el excedente son 2.400 yuanes. Añadir reconocimiento por 6.000 exigiría evitar otras 150 al mismo coste. El segundo proveedor tendría que localizar esos casos entre los que siguen consumiendo tiempo después de instalar el índice.
 
+### Setenta y cinco horas que quizá nadie pueda vender
+
+El umbral de 150 reconstrucciones equivale a 75 horas si cada una ocupa media hora. Supongamos que las consultas se reparten entre cinco supervisores durante un año. Cada persona recuperaría unos dieciocho minutos semanales de media, con un coste imputado de 80 yuanes por hora. La suma alcanza para justificar los 6.000 yuanes en una hoja de cálculo. Sería difícil retirar un turno completo del calendario con minutos tan dispersos.
+
+Cambiaría mi opinión si las consultas se concentrasen al cierre de mes y obligasen al responsable de archivo a prolongar la jornada. Buscaría en los partes de horas extraordinarias qué días coincidieron con acumulaciones de expedientes. En ese caso una reducción modesta del tiempo de búsqueda podría liberar una tarde completa y dejar una señal en la nómina del mes siguiente.
+
+En el resto de los casos pediría una medida del servicio al relevo. Por ejemplo, cuántas discrepancias de la semana anterior siguen abiertas cuando se cierra la actual. Si caen los minutos de búsqueda y aumenta el número de expedientes pendientes porque cada imagen dudosa genera una segunda consulta, el equipo ha trasladado el trabajo de una mesa a otra.
+
+### La paradoja del coste de personal
+
+La [cuenta de producción del carbón propio](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=50) permite comprobar por qué el ahorro de tiempo es tan difícil de seguir desde fuera. Entre 2024 y 2025 el coste total por tonelada bajó de 168,1 a 167,3 yuanes. El gasto de personal por tonelada subió de 49,2 a 51,9. Las dos series se mueven en sentidos opuestos incluso después de usar el ejercicio anterior reexpresado por la compañía.
+
+La mayor reducción aparece en otros costes, que pasaron de 62 a 58,3 yuanes por tonelada. La empresa señala el menor gasto en retirar material para acceder al carbón en minas a cielo abierto. Reparación y mantenimiento bajó otros 0,9 yuanes por tonelada, en relación con el calendario de grandes revisiones. Sumadas, esas dos reducciones alcanzan 4,6 yuanes. Ya superan con holgura la variación neta del coste unitario.
+
+Quedan los aumentos. A los 2,7 yuanes adicionales de personal se añaden 0,6 de materiales, combustible y electricidad y 0,5 de depreciación y amortización. Los 3,8 yuanes que suman explican cómo una reducción de 4,6 acaba en un ahorro de 0,8. Es posible reconstruir el movimiento entero sin disponer de una sola observación sobre las horas dedicadas a copiar datos de tableros.
+
+El dato que podría cambiar esa lectura sería un registro de la misma mina antes y después, con las horas de supervisión repartidas entre archivo, comprobación y otras responsabilidades. Me interesaría especialmente una mina donde el coste de personal haya subido porque se cubrieron más rondas. Si cada una termina con menos errores y el mismo equipo consigue revisar más registros, la productividad del archivo puede mejorar incluso ese año.
+
 ## Una rectificación que alcanza a dos turnos
 
 En el archivo dejaría la versión inicial, la corrección, quién la autorizó y qué informes usaron la anterior. Al responsable del turno entrante le pediría reconstruir una discrepancia sin ayuda de quien creó la hoja. Si necesita llamar al turno saliente para interpretar la ubicación, la empresa todavía depende de la memoria de una persona.
+
+### La hora de la foto y la hora del informe
+
+En el ejemplo inicial basta retrasar el envío unos minutos para que una foto tomada antes del relevo llegue al archivo después. Conservaría la hora registrada por el dispositivo y la de recepción. En la pantalla que resuelve dudas mostraría además el identificador de la ronda a la que el supervisor asignó la foto. La diferencia entre ambas horas ayuda a encontrar un retraso repetido en una zona concreta.
+
+Al revisar una corrección pediría que dos personas con permisos diferentes intentasen recuperarla. Una tiene acceso al archivo general. La otra solo ve el informe que utiliza en su turno. Si la primera encuentra el dato rectificado y la segunda sigue recibiendo el original, el fallo está en la distribución de versiones. Un lector perfecto seguiría dejando al segundo equipo con la hoja equivocada.
 
 ## El límite de una mejora administrativa
 
 La cuenta anterior solo cubre la elaboración del registro. Un ahorro de horas no demuestra una mejora de seguridad. Para esa afirmación pediría una evaluación independiente de los procedimientos de la mina y del tiempo hasta que el personal competente recibió información válida. Mantendría separadas las decisiones sobre los controles operativos y la compra del archivo.
 
+### Lo que cuenta la persona que sigue de ronda
+
+En noviembre de 2022 [el grupo describió tres etapas en Yujialiang](https://www.ceic.com/gjnyjtwwEn/xwzx/202211/8e068366b5a645399596c8f1eb77fe78.shtml). El sistema pasó de repetir un corte memorizado a incorporar control centralizado, vídeo panorámico e intervención remota, y después a combinar modelos digitales y reconocimiento con el corte automático. La expresión que empleaba la empresa para aquella explotación conservaba una función humana muy concreta, la ronda de inspección.
+
+Preguntaría a esa persona qué descubre hoy que antes quedaba fuera del parte y cuánto tarda en comunicarlo. Una ronda que incorpora la comprobación de cámaras y equipos puede producir más anotaciones incluso si disminuye el trabajo de transcripción. Para comparar periodos conservaría el catálogo de comprobaciones exigidas en cada fecha. En una explotación que ha ampliado ese catálogo, el mismo tiempo por ronda puede significar una cobertura mayor.
+
 ## La segunda explotación
 
 Antes de trasladar el sistema comprobaría cuántos tableros usan otras abreviaturas y qué proporción de las horas de implantación se dedicó a identificarlos. Si cada centro exige rehacer el catálogo, calcularía la amortización por mina. Si el mismo índice identifica equipos en varias instalaciones, tendría sentido financiarlo desde el grupo.
+
+### Cuánto viaja de una mina a otra
+
+[El inventario que publicó la matriz en junio de 2024](https://epaper.ceic.com/pad/content/202406/14/content_4838.html) distingue bajo tierra 188 robots de apoyo al trabajo físico repartidos en 18 tipos y otros 67 de inspección y rescate repartidos en siete. Para una compra centralizada, el segundo grupo parece una familia natural. Al leer la descripción de los equipos aparecen diferencias que hacen arriesgado cobrar la misma tarifa de integración por unidad.
+
+Un robot sobre raíles que inspecciona una subestación puede observar pantallas de interruptores siguiendo un recorrido conocido. En los equipos que inspeccionan un frente de extracción en Daliuta aparecen escáneres láser, cámaras térmicas y captación de sonido. Compartir la identidad del equipo, el historial y la autorización de una rectificación parece razonable. La tarea de interpretar la señal cambia con cada instrumento.
+
+En el contrato separaría una entrega que el grupo puede reutilizar en cualquier centro, el archivo con su historial de cambios, de la aceptación de cada nuevo tipo de imagen. Una prueba práctica consistiría en exportar un mes de registros y pedir a otro equipo que los reconstruya con sus propias herramientas. Si necesita llamar al proveedor para leer las versiones, la empresa seguirá pagando por acceder a su propia historia.
 
 ## La cifra que presentaría al consejo
 
@@ -98,3 +166,5 @@ Presentaría el coste por registro completo que otro turno pudo reconstruir. Con
 Dos antecedentes de Shendong muestran qué trabajo precede al modelo. En julio de 2022 [el grupo describió cómo Daliuta unificó estándares de datos y protocolos de transmisión](https://www.chnenergy.com.cn/gjnyjtww/chnjcxw/202207/4ff0b80915914b11ab815ce1d430170b.shtml). En noviembre comunicó [la entrada en servicio de un robot de inspección en Bulianta](https://www.chnenergy.com.cn/gjnyjtww/chnjcxw/202211/b64cdf1f5c5b439cbade85cde340602c.shtml), a lo largo de 3.100 metros de la cinta 203. El operador podía consultar imágenes a distancia. Son instalaciones diferentes y los anuncios no establecen que ese robot alimente el sistema documental actual.
 
 Para la dirección, la diferencia importa cuando otra mina solicita replicar el proyecto. Presupuestaría primero qué cuesta vincular una imagen con un activo y un instante determinados. Después mediría el trabajo adicional de transcribir el valor y asignarlo al parte correspondiente. Si la mayor parte del tiempo se recupera al normalizar los identificadores, otras aplicaciones podrían compartir ese coste. Cargarlo por entero al lector automático haría parecer muy cara la primera implantación y demasiado baratas las siguientes.
+
+Con un índice que resuelva la mayoría de las consultas y pocas horas extraordinarias, mantendría la transcripción asistida en los formatos de mayor volumen. Si el trabajo pendiente se concentra en un único tablero con reflejos, encargaría una comparación de imágenes antes de ampliar licencias. Y si otro centro consigue reconstruir un mes completo con el mismo archivo y menos horas de adaptación, financiaría esa parte común para el resto de las minas.

@@ -1,0 +1,46 @@
+<div class="cerro-verde-decision" data-demo="cerro-verde-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.cerro-verde-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.mix {display:flex;margin:.75rem 0;height:44px}
+.mix b {display:grid;place-items:center;background:var(--a);color:var(--paper);font-size:.77rem}
+.mix b+b {background:var(--b)}
+.m {font-size:.82rem;display:grid;gap:8px;grid-template-columns:1fr auto}
+.m span {border-left:6px solid var(--a);padding-left:6px}
+.m span:nth-of-type(2){border-color:var(--b)}
+.net {border-top:1px solid currentColor;padding-top:.45rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .cerro-verde-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Un mismo 88 % con tres mezclas</h3>
+<p>Entran 100 kg de cobre y salen 88. Cambia la fracción de metal que entra en sulfuros primarios.</p>
+<fieldset><legend>Cobre de sulfuros primarios</legend>
+<label><input type="radio" name="cerro-verde-decision" value="0" checked><span>20 kg</span></label>
+<label><input type="radio" name="cerro-verde-decision" value="1"><span>60 kg</span></label>
+<label><input type="radio" name="cerro-verde-decision" value="2"><span>80 kg</span></label>
+<div class="case case0"><div class="mix" aria-hidden="true"><b style="width:20%">20 kg</b><b style="width:80%">80 kg</b></div>
+<div class="m"><span>Primarios · 90 %</span><b>18 kg</b><span>Secundarios · 85 %</span><b>68 kg</b></div>
+<p class="net">Referencia · 86 kg<br><strong>Diferencia · +2 kg</strong></p></div>
+<div class="case case1"><div class="mix" aria-hidden="true"><b style="width:60%">60 kg</b><b style="width:40%">40 kg</b></div>
+<div class="m"><span>Primarios · 90 %</span><b>54 kg</b><span>Secundarios · 85 %</span><b>34 kg</b></div>
+<p class="net">Referencia · 88 kg<br><strong>Diferencia · 0 kg</strong></p></div>
+<div class="case case2"><div class="mix" aria-hidden="true"><b style="width:80%">80 kg</b><b style="width:20%">20 kg</b></div>
+<div class="m"><span>Primarios · 90 %</span><b>72 kg</b><span>Secundarios · 85 %</span><b>17 kg</b></div>
+<p class="net">Referencia · 89 kg<br><strong>Diferencia · -1 kg</strong></p></div>
+</fieldset>
+<p class="source">Estimaciones de largo plazo de Freeport, tabla 10.2. Mezclas y salida hipotéticas. No son predicciones para un turno.</p></div>

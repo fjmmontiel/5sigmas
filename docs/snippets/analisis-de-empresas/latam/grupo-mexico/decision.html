@@ -1,0 +1,46 @@
+<div class="grupo-mexico-decision" data-demo="grupo-mexico-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.grupo-mexico-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.track {display:flex;gap:4px;padding-block:12px 9px;border-bottom:4px double currentColor;margin:.45rem 0}
+.track b {position:relative;text-align:center;line-height:38px;flex:1;background:var(--a);color:var(--paper);border-radius:4px 4px 0 0}
+.track b.B {background:var(--b)}
+.track b:before,.track b:after {content:"";position:absolute;bottom:-8px;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.track b:before {left:15%}
+.track b:after {right:15%}
+.origin {font-size:.77rem;font-weight:bold}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .grupo-mexico-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Seis vagones y un solo acceso</h3>
+<p>Los tres A se entregan primero. El patio solo puede retirar vagones desde la izquierda. ¿Cuántos B hay antes del último A?</p>
+<fieldset><legend>Orden desde el acceso</legend>
+<label><input type="radio" name="grupo-mexico-decision" value="0" checked><span>Alternados</span></label>
+<label><input type="radio" name="grupo-mexico-decision" value="1"><span>B primero</span></label>
+<label><input type="radio" name="grupo-mexico-decision" value="2"><span>A primero</span></label>
+<div class="case case0"><div class="origin">← Acceso</div>
+<div class="track"><b class="A">A</b><b class="B">B</b><b class="A">A</b><b class="B">B</b><b class="A">A</b><b class="B">B</b></div>
+<p>Vagones B interpuestos · <strong>2</strong></p></div>
+<div class="case case1"><div class="origin">← Acceso</div>
+<div class="track"><b class="B">B</b><b class="B">B</b><b class="B">B</b><b class="A">A</b><b class="A">A</b><b class="A">A</b></div>
+<p>Vagones B interpuestos · <strong>3</strong></p></div>
+<div class="case case2"><div class="origin">← Acceso</div>
+<div class="track"><b class="A">A</b><b class="A">A</b><b class="A">A</b><b class="B">B</b><b class="B">B</b><b class="B">B</b></div>
+<p>Vagones B interpuestos · <strong>0</strong></p></div>
+</fieldset>
+<p class="source">Esquema de 5Sigmas sin locomotoras ni restricciones de maniobra. Se cuentan vagones interpuestos, no movimientos reales.</p></div>

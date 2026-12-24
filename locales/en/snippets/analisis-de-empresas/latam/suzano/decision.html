@@ -1,0 +1,45 @@
+<div class="suzano-decision" data-demo="suzano-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.suzano-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.shift {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding-top:10px}
+.shift b {padding:8px 0;text-align:center;background:var(--bg);border-radius:3px;font-size:.78rem}
+.shift .one {background:var(--a);color:var(--paper)}
+.shift .all {background:var(--b);color:var(--paper)}
+.shift .over {background:var(--c);color:var(--paper)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+ fieldset:has(input[value="3"]:checked) .case3 {display:block}
+}
+[data-md-color-scheme="slate"] .suzano-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>The week that fills up again</h3>
+<p>Six trainees each bring back three questions that take an hour apiece. Choose how many questions per person can be answered in a shared class.</p>
+<fieldset><legend>Shared questions per person</legend>
+<label><input type="radio" name="suzano-decision" value="0" checked><span>0</span></label>
+<label><input type="radio" name="suzano-decision" value="1"><span>1</span></label>
+<label><input type="radio" name="suzano-decision" value="2"><span>2</span></label>
+<label><input type="radio" name="suzano-decision" value="3"><span>3</span></label>
+<div class="case case0"><div class="shift" aria-hidden="true"><b class="one">A</b><b class="one">B</b><b class="one">C</b><b class="one">D</b><b class="one">E</b><b class="one">F</b><b class="one">A</b><b class="one">B</b><b class="one">C</b><b class="one">D</b><b class="one">E</b><b class="one">F</b><b class="one">A</b><b class="one">B</b><b class="one">C</b><b class="over">D</b><b class="over">E</b><b class="over">F</b></div>
+<p>0 h as a group and 18 h individually (A to F). Three extra hours required.</p></div>
+<div class="case case1"><div class="shift" aria-hidden="true"><b class="all">Class</b><b class="one">A</b><b class="one">B</b><b class="one">C</b><b class="one">D</b><b class="one">E</b><b class="one">F</b><b class="one">A</b><b class="one">B</b><b class="one">C</b><b class="one">D</b><b class="one">E</b><b class="one">F</b><b>·</b><b>·</b></div>
+<p>1 h as a group and 12 h individually (A to F). 2 hours remain free.</p></div>
+<div class="case case2"><div class="shift" aria-hidden="true"><b class="all">Class</b><b class="all">Class</b><b class="one">A</b><b class="one">B</b><b class="one">C</b><b class="one">D</b><b class="one">E</b><b class="one">F</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b></div>
+<p>2 h as a group and 6 h individually (A to F). 7 hours remain free.</p></div>
+<div class="case case3"><div class="shift" aria-hidden="true"><b class="all">Class</b><b class="all">Class</b><b class="all">Class</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b><b>·</b></div>
+<p>3 h as a group and 0 h individually (A to F). 12 hours remain free.</p></div>
+</fieldset>
+<p class="source">Hypothetical schedule. Each block represents one instructor hour. The class initially freed up fifteen hours.</p></div>

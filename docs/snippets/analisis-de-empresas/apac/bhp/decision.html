@@ -1,0 +1,40 @@
+<div class="bhp-decision" data-demo="bhp-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.bhp-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.samples {display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;font-size:.81rem}
+.samples b {display:block;margin:.42rem 0}
+.samples i {display:flex;align-items:end;max-width:85px;height:110px;border:2px solid currentColor;border-top:0;border-radius:0 0 16px 16px;overflow:hidden;background:var(--bg);margin:auto}
+.samples em {display:block;background:var(--c);width:100%}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .bhp-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Los cien kilos y la hora del laboratorio</h3>
+<p>De 10 a 11 se recuperan 100 kg adicionales a ritmo constante. Elige cuánto tarda el material en llegar al muestreo.</p>
+<fieldset><legend>Trayecto hasta la muestra</legend>
+<label><input type="radio" name="bhp-decision" value="0" checked><span>0 min</span></label>
+<label><input type="radio" name="bhp-decision" value="1"><span>30 min</span></label>
+<label><input type="radio" name="bhp-decision" value="2"><span>75 min</span></label>
+<div class="case case0"><div class="samples"><div><b>10–11 h</b><i aria-hidden="true"><em style="height:100%"></em></i><b>100 kg</b></div><div><b>11–12 h</b><i aria-hidden="true"><em style="height:0%"></em></i><b>0 kg</b></div><div><b>12–13 h</b><i aria-hidden="true"><em style="height:0%"></em></i><b>0 kg</b></div></div>
+<p>Atribuidos a otra hora si se ignora el trayecto · <strong>0 kg</strong></p></div>
+<div class="case case1"><div class="samples"><div><b>10–11 h</b><i aria-hidden="true"><em style="height:50%"></em></i><b>50 kg</b></div><div><b>11–12 h</b><i aria-hidden="true"><em style="height:50%"></em></i><b>50 kg</b></div><div><b>12–13 h</b><i aria-hidden="true"><em style="height:0%"></em></i><b>0 kg</b></div></div>
+<p>Atribuidos a otra hora si se ignora el trayecto · <strong>50 kg</strong></p></div>
+<div class="case case2"><div class="samples"><div><b>10–11 h</b><i aria-hidden="true"><em style="height:0%"></em></i><b>0 kg</b></div><div><b>11–12 h</b><i aria-hidden="true"><em style="height:75%"></em></i><b>75 kg</b></div><div><b>12–13 h</b><i aria-hidden="true"><em style="height:25%"></em></i><b>25 kg</b></div></div>
+<p>Atribuidos a otra hora si se ignora el trayecto · <strong>100 kg</strong></p></div>
+</fieldset>
+<p class="source">Ejemplo de 5Sigmas con retraso constante, sin mezcla ni pérdidas. Los kilos corresponden al flujo representado por la muestra.</p></div>

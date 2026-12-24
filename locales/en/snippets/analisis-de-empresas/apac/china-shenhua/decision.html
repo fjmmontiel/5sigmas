@@ -1,0 +1,41 @@
+<div class="china-shenhua-decision" data-demo="china-shenhua-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.china-shenhua-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.rail {display:flex;align-items:flex-start;gap:4px;margin:12px 0;background:linear-gradient(transparent 19px,var(--a) 19px 22px,transparent 22px)}
+.rail div {flex:1;text-align:center;min-width:0;font:600 .68rem/1.5 monospace}
+.rail b {display:block;width:36px;margin:2px auto 5px;background:var(--a);color:var(--paper);font:700 .88rem/36px sans-serif;border-radius:50%}
+.rail .got b {background:var(--b)}
+.rail .miss b {background:var(--paper);color:var(--c);box-shadow:inset 0 0 0 2px var(--c)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .china-shenhua-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>The same unit shows up three times</h3>
+<p>Review one shift’s alerts against four independently documented events.</p>
+<fieldset><legend>View</legend>
+<label><input type="radio" name="china-shenhua-decision" value="0" checked><span>Alerts</span></label>
+<label><input type="radio" name="china-shenhua-decision" value="1"><span>Group</span></label>
+<label><input type="radio" name="china-shenhua-decision" value="2"><span>Inspection</span></label>
+<div class="case case0"><div class="rail"><div><b>A</b>8:01</div><div><b>A</b>8:02</div><div><b>A</b>8:04</div><div><b>B</b>9:23</div><div><b>C</b>9:45</div><div><b>C</b>9:46</div></div>
+<p>Six alerts. The underlying events are still missing.</p></div>
+<div class="case case1"><div class="rail"><div class="got"><b>A</b>× 3</div><div class="got"><b>B</b>× 1</div><div class="got"><b>C</b>× 2</div></div>
+<p>Three separate events appear in the alerts. A accounts for half of the review load.</p></div>
+<div class="case case2"><div class="rail"><div class="got"><b>A</b>8:01</div><div class="got"><b>B</b>9:23</div><div class="got"><b>C</b>9:45</div><div class="miss"><b>D</b>9:59</div></div>
+<p>Inspection finds D. Three of four events were detected, or 75%.</p></div>
+</fieldset>
+<p class="source">Illustration using IDs A to D. Independent inspection determines which alerts belong to each event.</p></div>

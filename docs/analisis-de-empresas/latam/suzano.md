@@ -47,6 +47,16 @@ Suzano ha explicado cómo organiza [la parada general de Três Lagoas](https://w
 
 En [las paradas de Três Lagoas y Ribas do Rio Pardo de 2026](https://www.suzano.com.br/noticia/paradas-gerais-da-suzano-em-ms-impulsionam-economia-local) se movilizaron unos 6.100 profesionales entre las dos instalaciones. Ese recuento incluye una actividad puntual de mantenimiento. No identifica alumnos de Ana Maria. Sí da una idea de la diversidad de tareas y de la frecuencia con que puede cambiar la documentación que encuentra el siguiente grupo de incorporaciones.
 
+### La fábrica que se podía recorrer antes del arranque
+
+En Ribas do Rio Pardo se planteó un problema que ayuda a entender el valor de las quince horas. ¿Cómo aprende una persona a reconocer una desviación en un proceso que todavía no ha empezado a funcionar en su fábrica? Esperar a reunir un historial de incidentes propios habría dejado sin material a la primera promoción justamente cuando más lo necesitaba.
+
+Al abrir [el centro de formación industrial de Ribas](https://www.suzano.com.br/noticia/suzano-inaugura-centro-de-treinamento-industrial-para-capacitar-colaboradoresas-em-ribas-do-rio-pardo-ms), Suzano describió una secuencia de tres etapas. Primero se estudiaban el proceso y los equipos asignados. Después llegaba la especialización técnica por área. La práctica se hacía con simuladores capaces de representar los procesos físicos y químicos de la instalación. El centro también tenía una función durante las pruebas de puesta en marcha de la fábrica.
+
+Para una planta nueva, cada pregunta sin respuesta durante la simulación permite identificar algo que conviene aclarar con el proveedor antes de recibir el equipo. Para una planta veterana como Três Lagoas, uno de los retos consiste en decidir cuál de las numerosas respuestas acumuladas sigue siendo válida. Los dos centros pueden comprar acceso a la misma tecnología de búsqueda y necesitar trabajos de preparación casi opuestos.
+
+Me gustaría ver una pregunta que hubiera hecho el primer grupo de Ribas y repetirla una vez completada la primera gran intervención de mantenimiento. Si la respuesta cambia, preguntaría quién tiene la responsabilidad de actualizar el ejercicio del simulador, el manual y el material al que accede el asistente. Un solo cambio de ingeniería puede abrir tres trabajos de formación en departamentos distintos.
+
 ## El manual y la memoria del turno
 
 [Microsoft, socio tecnológico del proyecto](https://news.microsoft.com/source/latam/features/transformacao-digital-pt-br/microsoft-e-suzano-desenvolvem-solucao-para-impulsionar-eficiencia-industrial-com-ia-generativa/?lang=pt-br), explica que el personal de operaciones e ingeniería puede buscar un apartado de un manual o recuperar incidencias anteriores y cómo se resolvieron. La interfaz está integrada en Teams y puede devolver texto y gráficos. Esa combinación acerca al recién llegado dos fuentes de conocimiento que suelen consultarse por caminos distintos.
@@ -57,6 +67,14 @@ Un parte de hace tres años puede describir con precisión el comportamiento de 
 
 Una prueba exigente incluiría consultas sin respuesta en los documentos disponibles. Si el asistente reconoce el vacío y deriva la pregunta al instructor, el intercambio dura más. El alumno aprende algo útil sobre los límites de lo que puede resolver por su cuenta.
 
+### Dos asistentes en la misma empresa
+
+En [el anuncio de la colaboración con Microsoft](https://www.suzano.com.br/noticia/microsoft-e-suzano-desenvolvem-ia-generativa), el operario abre una conversación en Teams y describe una incidencia en el digestor, el equipo donde se cuece la madera. Ana Maria puede recuperar antecedentes y localizar un pasaje concreto del manual. La integración con Azure OpenAI permite que el operario formule la pregunta en el mismo entorno en que ya conversa con sus compañeros.
+
+En esa misma comunicación aparece otra herramienta, GPT Suzano. La empresa la puso a disposición de casi 50.000 personas en el primer semestre de 2024 para tareas generales como redactar textos. Es fácil encontrar en una misma página las quince horas de Três Lagoas y las casi 50.000 personas del despliegue corporativo. Multiplicarlas produciría una cifra de horas ahorradas para un curso que la gran mayoría de esas personas quizá nunca tenga que hacer.
+
+Para dimensionar el mercado interno de Ana Maria empezaría con las altas en el puesto de cocción. Añadiría a quienes cambian de línea y deben acreditar la competencia de nuevo. Mantendría aparte a los veteranos que consultan una anomalía unas pocas veces al año. Tal vez una de esas consultas tenga más valor que todo un curso, pero exigiría reconstruir lo que ocurrió después de recibir la respuesta.
+
 ## La prueba del manual sustituido
 
 Conservaría una copia de las preguntas que el instructor utilizó antes de una parada. Después del cambio, elegiría tres grupos. En el primero la respuesta sigue vigente. En el segundo ha cambiado el documento aplicable. En el tercero la máquina ya no existe en esa línea. Pediría al asistente que señalase la fuente y que al alumno le resultara posible abrirla y comprobar el alcance.
@@ -64,6 +82,14 @@ Conservaría una copia de las preguntas que el instructor utilizó antes de una 
 Contar solo referencias correctas sería insuficiente. Una cita exacta de la instrucción retirada sigue siendo un error si se presenta como vigente. El dueño del proceso tendría que firmar la fecha de entrada en vigor y poder retirar una versión del uso cotidiano sin perder el historial necesario para entender una incidencia anterior.
 
 La empresa describe en sus [criterios de salud y seguridad](https://centraldesustentabilidade.suzano.com.br/indicadores/?ind=gestao-da-saude-e-seguranca-ocupacional-6562072ae8268) la atención a los requisitos que deben cumplir también las empresas contratistas. Para incorporar a personal de distintas empresas verificaría qué documentación puede ver cada perfil. Una persona de apoyo podría necesitar saber a quién consultar sin tener acceso a todos los registros del turno anterior.
+
+### Cómo examinar a quien enseña
+
+Usaría una pareja de ejercicios preparada por el instructor. En ambos se menciona el mismo equipo y el texto de la pregunta solo cambia en el número de línea. El instructor elige un caso donde ese detalle altera la referencia que debe consultar el alumno. Antes de probar el asistente, otra persona de la fábrica intenta resolver la pareja con las fuentes disponibles. Si tampoco puede, hay un problema en la documentación de partida.
+
+Un segundo par eliminaría la identificación de la línea. En ese caso concedería el punto a quien se dé cuenta de que falta una pregunta antes de buscar la respuesta. Registraría qué hizo la persona después de leer el resultado en Teams. Un asistente que expresa una duda con prudencia pierde buena parte de su utilidad si la interfaz oculta esa duda al copiar un fragmento en el canal del turno.
+
+Guardaría los fallos por separado. Encontrar otro manual requiere revisar cómo se recuperan documentos. Encontrar el correcto y resumirlo mal obliga a revisar cómo se genera el texto. Una instrucción retirada que sigue apareciendo como vigente requiere que el responsable del documento corrija el catálogo. Enviar los tres casos al proveedor del modelo dejaría al menos uno sin dueño dentro de la planta.
 
 ## La primera semana sin el instructor
 
@@ -75,6 +101,14 @@ Compararía promociones que aprenden el mismo proceso con el mismo criterio de e
 
 {{ include_html("snippets/analisis-de-empresas/latam/suzano/prueba.html", anim_shell="on") }}
 
+### La alternativa que puede ofrecer Klabin
+
+En [su relato del proyecto Puma II](https://klabin.com.br/documents/d/guest/livro_puma_final_web1-1#page=140), la brasileña Klabin explica cómo representó en simuladores equipos mecánicos y eléctricos, instrumentos, sensores, transmisores y depósitos. Describe la simulación de la máquina de papel MP27 desde el principio hasta el final de la producción. La empresa buscaba que los operadores pudieran identificar y corregir problemas al entrar en servicio la nueva línea.
+
+En un concurso por el presupuesto de formación de Suzano daría a un grupo más práctica con el simulador y a otro el mismo tiempo con búsqueda asistida. Dejaría que ambos consultasen los manuales. Una semana después introduciría una variación del ejercicio que ninguno hubiese visto. El examinador recibiría una grabación sin saber qué formación siguió cada alumno.
+
+Si el grupo con asistente encuentra antes la referencia y el de simulación reconoce antes que el caso requiere consultar a un especialista, ya sabría dónde emplear el tiempo recuperado en el aula. Reservaría la búsqueda para preparar el ejercicio y la sesión con el experto para discutir qué detalle hizo cambiar de opinión al alumno. El resultado que compraría es que sepa reconocerlo de nuevo a solas.
+
 ## Cuándo una consulta se convierte en una interrupción
 
 Para el instructor dos dudas de cinco minutos pueden ocupar más de diez si obligan a abandonar una actividad y retomarla. También pueden costar menos si se resuelven juntas en un relevo. Mediría el tiempo desde que deja su tarea hasta que puede continuar y distinguiría las sesiones de grupo de las individuales. Eso evita multiplicar el coste de una charla por el número de personas que la escuchan.
@@ -83,11 +117,27 @@ Para el instructor dos dudas de cinco minutos pueden ocupar más de diez si obli
 
 Con seis alumnos, cada uno puede necesitar hasta dos horas y media adicionales de ayuda individual antes de agotar las quince horas del instructor. Si dos necesitan cinco horas cada uno y los otros cuatro una, queda una sola hora libre. La media del grupo esconde el trabajo que exigiría adaptar el material a las dos personas con más preguntas.
 
+{{ include_html("snippets/analisis-de-empresas/latam/suzano/decision.html", anim_shell="on") }}
+
+Una sola duda repetida cambia el signo del ejemplo. Si las seis personas comparten una de sus tres dudas y las demás requieren atención individual, la primera se resuelve en una hora de clase y las otras doce en tutorías. El instructor conserva dos de las quince horas iniciales. Cada alumno sigue dedicando tres horas a aprender. La ganancia procede de haber identificado una pregunta común a tiempo.
+
+Hay una condición de calendario que la cuenta esconde. Las seis personas deben poder coincidir. Si trabajan en tres turnos y el instructor repite la explicación en cada uno, hacen falta tres horas de grupo y doce individuales. El ahorro desaparece. Una respuesta grabada podría servir para la siguiente promoción si el responsable de la línea certifica que el ejemplo sigue vigente.
+
+Pediría a los instructores que durante un mes marcasen las preguntas que ya contestaron en otro turno. Un pequeño grupo de dudas persistentes justificaría rediseñar esa parte del curso. Una colección de consultas únicas y largas justificaría reservar más tiempo de tutoría por persona y revisar la promesa de acelerar el siguiente ingreso.
+
 ## Por qué Limeira necesita otra medida
 
 Suzano también ha documentado [Sala Vision en Limeira](https://www.suzano.com.br/noticia/suzano-amplia-uso-de-ia-em-de-limeira-sp), una plataforma que reúne indicadores de producción y ayuda a detectar anomalías. Un aviso temprano allí se puede evaluar por el tiempo disponible para revisar una desviación. Una respuesta de Ana Maria en Três Lagoas se evalúa por la capacidad de aprender y recuperar conocimiento. Contabilizar ambas como consultas atendidas premiaría a la fábrica que más preguntas necesita hacer.
 
 Sí compartiría entre plantas el registro de versiones y un método para que los instructores corrijan referencias. Es un coste que se puede repartir sin suponer que la respuesta correcta sea idéntica en dos fábricas. Mantendría local la aprobación de las instrucciones y mediría cuántos días transcurren desde un cambio hasta que la búsqueda deja de presentar la versión antigua como actual.
+
+### Qué merece conservarse fuera de la fábrica
+
+Existe otro precedente dentro de Suzano. [La empresa adquirió diez simuladores portátiles de cosecha forestal](https://www.suzano.com.br/noticia/suzano-adota-simuladores-portateis-e-modernos-em-qualificacao-na-area-florestal-em-ribas-do-rio-pardo-ms) para su programa de formación en Ribas do Rio Pardo. El grupo inicial mencionado en el anuncio incluía a 78 participantes. Un simulador portátil permite desplazar el equipo entre grupos y aumentar las oportunidades de práctica allí donde se reúne la clase.
+
+Con los diez disponibles a la vez y un alumno por equipo, una ronda de práctica para 78 personas requiere al menos ocho tandas. En las primeras siete cabrían setenta y en la última quedarían dos plazas libres. Un asistente podría preparar al siguiente grupo mientras espera. La duración mínima de las ocho tandas seguiría dependiendo de la práctica exigida a cada alumno.
+
+Llevaría esa cuenta a la cocción. Si solo existe una franja semanal para examinarse con el especialista de la línea, terminar la teoría el miércoles en vez del jueves puede dejar intacta la fecha de incorporación. Una persona que consigue entrar en el examen de la semana anterior puede recuperar varios días. Preguntaría por las fechas reales de evaluación antes de prometer una reducción uniforme.
 
 ## La escala de otra fábrica
 
@@ -97,8 +147,20 @@ Suzano comunicó [ventas de celulosa y papeles de 14,2 millones de toneladas en 
 
 Para llevar Ana Maria a otra unidad pediría el coste de revisar los manuales locales, mantener las versiones y formar a los instructores. Lo dividiría entre las incorporaciones previstas en ese proceso. Una planta grande con poca rotación puede repartir el coste entre muy pocos alumnos.
 
+### La financiación que llega con nombre de tecnología
+
+El [formulario 20-F de Suzano](https://www.sec.gov/Archives/edgar/data/909327/000090932726000045/suz-20251231.htm) permite reconstruir la inversión pagada en 2025. De los 13.298,7 millones de reales, 7.880 millones fueron a mantenimiento industrial y forestal, 4.412,9 millones a expansión, modernización, terrenos, bosques y otras partidas, y 1.005,8 millones al proyecto Cerrado. En 2024 el desembolso total había alcanzado 17.119,8 millones. La comparación recoge años distintos de construcción y explotación.
+
+En el mismo documento el presupuesto aprobado para 2026 asciende a 10.947,4 millones de reales. Otra cifra que merece leerse por separado son los [411,4 millones de financiación aprobada por el BNDES](https://www.suzano.com.br/noticia/bndes-aprova-411-milhoes-para-suzano-ampliar-modernizacao-das-fabricas). El anuncio asigna 280 millones a maquinaria y equipos con conexión y supervisión remota y 131,4 millones a investigación y desarrollo tecnológico. La aprobación de financiación permite saber para qué se puede pedir dinero. El gasto ejecutado se comprobaría en los pagos de los proyectos correspondientes.
+
+Para calcular cuánto cuesta Ana Maria pediría a tecnología la factura incremental del servicio y al responsable de cocción las horas que dedica a validar respuestas y retirar documentos. Una parte del gasto puede reaparecer cada mes aunque nadie compre un activo nuevo. Las cifras de inversión y financiación anteriores dejan sin identificar cuánto corresponde al asistente.
+
 ## El presupuesto para el siguiente curso
 
 Con un coste hipotético de 12.000 reales para revisar el material de una planta y cien reales por hora de instructor que realmente pueda reasignarse, harían falta 120 horas netas para cubrir la puesta en marcha. A diez horas netas por promoción son doce promociones. A una hora neta serían 120. El cálculo deja fuera los costes recurrentes, que subirían el umbral, y el valor de que el alumno gane autonomía antes, que podría reducirlo.
 
 Ampliaría el uso si las promociones alcanzan antes la misma evaluación práctica y se conserva la disponibilidad de los expertos. Si el aula se acorta a costa de consultas repetidas, dedicaría el presupuesto a reescribir los dos o tres pasajes que más dudas generan. Si una revisión detecta respuestas incompatibles con la línea instalada, retiraría ese bloque hasta validar la documentación. La fecha decisiva es el primer turno en que el equipo puede trabajar con la autonomía prevista.
+
+Con las dos horas netas del caso de una pregunta compartida, cada promoción aportaría 200 reales al presupuesto del ejemplo. Harían falta sesenta promociones para recuperar los 12.000 reales iniciales, antes de pagar por las consultas. Si los manuales cambiasen por completo al cabo de veinte promociones, solo se habrían recuperado 4.000. El calendario de revisiones de ingeniería adquiere así tanta importancia como el número de usuarios.
+
+La decisión más interesante llegaría si el ahorro de horas resulta pequeño y mejora mucho el examen práctico un mes después. En ese caso conservaría las horas del instructor y pediría presupuesto para formación por la mejora en competencias. El primer informe que llevaría a la dirección mostraría qué errores han dejado de cometer los nuevos operarios al enfrentarse a un caso que nunca habían visto.

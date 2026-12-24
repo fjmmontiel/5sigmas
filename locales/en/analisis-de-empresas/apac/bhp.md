@@ -38,6 +38,14 @@ The puzzle appears in the volumes. Escondida sold less physical material as it h
 
 At an assumed 85% recovery, that thousand tonnes in 2025 would have yielded 8.67 tonnes of metal. Matching that with 2026 ore at the same feed rate would require roughly 96.3% recovery. The calculation deliberately fixes tonnage. If the plant closes the gap by processing more rock, I would ask for the associated power and wear costs before estimating the margin on the recommendation.
 
+### The partner with a claim on the copper
+
+The grade comparison also appears in [BHP’s US filing](https://www.sec.gov/Archives/edgar/data/811809/000119312525185641/d941636d20f.htm). In explaining fiscal 2025 the miner brings together record concentrator throughput, better recoveries, richer ore and the start of a leaching project. Four changes appear in the account of one year. If the team behind the model wanted payment for extra copper it would first need to separate what came through each route.
+
+It also matters who has a claim on the metal. [Rio Tinto sets out the ownership of Escondida](https://www.riotinto.com/en/operations/south-america/escondida). BHP holds 57.5% and Rio Tinto 30%. Two JECO interests account for the remainder. If the hundred-kilogram illustration covers the whole operation, BHP’s proportional share would be 57.5 kilograms. Before estimating an effect on consolidated accounts I would check the reporting basis for tonnage and how those accounts present other owners’ interests.
+
+Imagine an engineer presenting a hundred kilograms an hour of improvement at a project meeting and finance following up with 57.5 kilograms attributable to the partner. Both quantities can describe exactly the same gain. Adding the partners’ sheets to the mine total or applying the percentage again to an already apportioned figure would introduce an error. I would keep the plant name, period and ownership basis on every line of the comparison.
+
 ## What the control room sees
 
 In May 2023 BHP and Microsoft described their work at Escondida. Under the plan, operators would combine real-time data from the concentrators with AI recommendations from Microsoft Azure. The plant team would decide which settings to adjust as it processed the ore. [BHP announcement in Spanish](https://www.bhp.com/es/news/media-centre/releases/2023/05/bhp-and-microsoft-use-ai-to-lift-escondida-copper-recovery).
@@ -45,6 +53,22 @@ In May 2023 BHP and Microsoft described their work at Escondida. Under the plan,
 In December 2026 BHP put Escondida’s daily records at over 1.5 billion. It described more than 55,000 real-time field signals and over 900 imaging systems. It also reported gains in throughput and recovery as part of a programme that included changes to processing itself. The data volume describes the whole operation. Which signals tip a decision on a given shift remains an open question. [December update](https://www.bhp.com/news/bhp-insights/2026/12/how-ai-is-transforming-copper-mining-in-chile).
 
 {{ include_html("snippets/analisis-de-empresas/apac/bhp/senales.html", anim_shell="on") }}
+
+### What the 500 million dollars means
+
+[In January 2026 BHP explained](https://www.bhp.com/news/articles/01/ai-is-improving-performance-across-global-mining-operations) that its Escondida models let operators examine how changes in ore or settings might affect plant performance. The key word is “might”. An operator can read a good forecast and leave the setting alone because another blend will arrive in ten minutes. To evaluate the recommendation I would also preserve the feed schedule available to the operator at the time.
+
+In October [management put an economic figure on the portfolio of technology initiatives](https://www.bhp.com/news/bhp-insights/2026/10/how-digital-and-technology-is-transforming-how-we-work). By the end of fiscal 2026 it estimated they were generating incremental EBITDA at an annualised rate of nearly US&#36;500 million. It aimed to exceed US&#36;650 million by the end of the following fiscal year. The first figure expresses the pace reached at period end and the second is a target. The release spans activities across BHP, including automation.
+
+If a system starts contributing a million a month in April and the year ends in June, it closes at a twelve-million annual pace having contributed three. If it only works on the ore type processed that quarter, even the twelve-million expectation for next year becomes doubtful. To move from a published rate to an income statement I would request the start date, active months and contribution month by month after ongoing service costs.
+
+### The budget for replacing Los Colorados
+
+The [appendix to the June results](https://www.bhp.com/-/media/documents/media/reports-and-presentations/2026/260818_bhpresultsfortheyearended30june2026_exchangerelease.pdf#page=21) shows US&#36;2.121 billion of capital expenditure at Escondida. [A year earlier](https://www.bhp.com/-/media/documents/media/reports-and-presentations/2026/260818_bhpresultsfortheyearended30june2026_exchangerelease.pdf#page=22) the amount was US&#36;2.39 billion. Group capital and exploration expenditure reached US&#36;10.257 billion in the latest year. The two series cover different activities and neither separates the cost of predictions, plant analysers and connecting the two to the control room.
+
+In March 2026 [BHP submitted a new concentrator for environmental assessment](https://www.bhp.com/news/articles/03/escondida--bhp-submits-environmental-permit-to-build-a-new-concentrator-plant) with expected investment of US&#36;4.4 billion to US&#36;5.9 billion. Its planned output capacity of 220,000 to 260,000 tonnes of copper a year would replace Los Colorados, which is nearing the end of its useful life. The project would maintain total ore processing capacity at Escondida of 460,000 tonnes a day.
+
+To evaluate the new plant I would compare it with what happens when the old one closes. To evaluate the model I would compare the same new plant running with and without recommendations. The first calculation may legitimately include production otherwise lost at closure. The second can only count differences left after giving both shifts the same equipment and ore.
 
 ## The second mill test
 
@@ -54,6 +78,12 @@ Return to the opening calculation. Suppose a new setting calls for finer grindin
 
 To test the effect, I would match periods on grade, hardness and ore type. I would log the time of each recommendation, the operator’s decision and the time it takes that load to pass through the circuit. Measuring output too soon would credit the new setting with copper from the previous load.
 
+### The rate that cancels out the gain
+
+In the example, each tonne of ore yields 8.6 kilograms at the new setting. Matching the first setting’s 8,500 kilograms an hour requires about 988.4 tonnes per hour. The plant can afford to lose around 11.6 tonnes of throughput. Beyond that point the extra percentage point of recovery is spent. The calculation gives the operator a boundary for deciding which test to request on the second mill.
+
+Suppose a second trial achieves 990 tonnes an hour. Recovered metal reaches 8,514 kilograms, just fourteen more than at the start. A difference of only two hundredths of a percentage point in feed grade is equivalent to about 170 kilograms of recovered copper per hour at that rate. Defending a fourteen-kilogram improvement to the plant manager would require showing how the team measured and adjusted for a grade effect more than ten times as large.
+
 ## Spence has its own water balance
 
 At Spence, another Chilean operation, BHP describes AI recommendations for grinding and flotation. It also links a range of digital and automation projects to savings of over 11 GWh of energy and 1.1 million cubic metres of water. These figures belong to Spence and cover multiple interventions. [Breakdown by operation](https://www.bhp.com/news/bhp-insights/2026/12/how-ai-is-transforming-copper-mining-in-chile).
@@ -62,9 +92,23 @@ At Spence, another Chilean operation, BHP describes AI recommendations for grind
 
 Even if two settings recover the same copper per hour, one might need more water or draw more power. If the ore changes tomorrow, which setting could sustain output with today’s resources?
 
+### The case for less grinding
+
+[Anglo American describes a flotation process at El Soldado and Quellaveco](https://www.angloamerican.com/our-portfolio/our-products/copper) capable of recovering coarser particles. Depending on the application it can improve recovery or allow coarser grinding and earlier rejection of some waste rock. The company also highlights the potential to recover more water. Where the mill sets the pace, that alternative changes the assignment for the optimisation team.
+
+I would take a split sample of the same ore to the lab. One half would follow the usual grind and the other would be separated earlier to study how much copper remains locked in larger particles. I would measure copper lost to waste, grinding energy and water available for recirculation. If copper stays attached to the rock and leaves with it, energy savings could prove expensive at that deposit.
+
+Water cost also depends on the measurement point. Rio Tinto dates Escondida’s exclusive use of desalinated water to 2019. Recovering a cubic metre inside the plant may reduce the need for fresh supply. To value that cubic metre I would check how far billed pumping falls and whether the contract requires payment for a minimum volume even if withdrawals decline. Water savings and a lower monthly bill may arrive at different times.
+
 ## How long it takes copper to reach the lab
 
 In the rolling mill described by [Hitachi](https://www.hitachi.com/en/press/articles/2017/10/1031c/), a defect can be located along a coil. At Escondida a concentrate sample may mix material fed at different times. To identify which adjustment worked I would trace the path from feed to sampling. Crediting whoever was at the screen when the assay arrived could reward the next shift.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bhp/decision.html", anim_shell="on") }}
+
+At 75 minutes the gain from ten o’clock starts arriving at a quarter past eleven and finishes at a quarter past twelve. The first hour’s bottle misses the whole improvement. The second represents 75 kilograms and the third the remaining 25. If the recommendation is turned off at eleven and the next hour is compared with the previous one, the apparent result favours the hour when it was off.
+
+Mixing in tanks complicates the picture. Some material moves quickly through the circuit and some passes through an earlier stage again. Instead of assigning one exact time to the entire sample, I would estimate the fraction from each interval using flow and level records. The transitions hardest to reconstruct would be flagged. I would show the comparison with and without them to see whether the conclusion depended on those minutes.
 
 ## What more frequent sampling buys
 
@@ -74,10 +118,26 @@ I would compare two investments. One increases sampling frequency and the other 
 
 At 42 extra tonnes the surplus is $7,200. A $200 penalty on each of those 42 tonnes would consume $8,400. The margin would turn negative at the same tonnage. I would therefore request the smelter settlement before accepting the gain.
 
+Settlement can come weeks after the trial. I would close the account by linking the sample to the lot sold and any smelter adjustment for moisture, composition or impurities. If two periods’ concentrates were blended, I would apportion settlement by contained metal in each shipment and flag the split as estimated. A commercial difference small relative to uncertainty in that split would hardly justify a variable performance fee.
+
+### What the answer is worth before handover
+
+Suppose there are twelve occasions in a month when an early reading could allow a change of setting. On four the operator already adjusts the circuit because the ore change is visible. On three more water availability constrains the plant. That leaves five occasions where faster analysis could change the decision. At two payable tonnes each I would attribute at most ten tonnes a month to the speed gain. This example excludes adjustments operators were already making through other means.
+
+Before buying an analyser I would ask the lab to reconstruct those five occasions with retained samples. One check matters especially. An earlier reading too imprecise to distinguish two blends could lead to a worse setting. I would compare the decision based on the rapid measurement with one based on the reference assay, keeping the production result hidden until both technicians recorded their choices.
+
+A second check would count how often the instrument goes offline for calibration. A device with six scheduled days out could cover every ore change if maintenance coincides with mill outages. One with two unexpected days out could miss the only weekend with difficult feed. I would therefore settle the service fee against decisions informed in time and retain conventional hourly availability as a separate measure.
+
 ## The shift handover
 
 Metallurgy would retain paired feed and output samples. Shift leads would log the accepted recommendation and the process condition behind any rejection. I would start with steady feed and repeat the analysis during ore changes, where a monthly average can hide the costliest hours.
 
+I would ask the team to document sound rejections too. Someone may dismiss a recommendation after a maintenance call that has yet to reach the system. On shift review the supervisor should be able to add that notice to the record without rewriting what the model knew. If the reason recurs, connecting the maintenance log may be a better investment than training another version on the same incomplete data.
+
+At handover I would display the last outstanding recommendation, the blend it was calculated for and when it expires. Useful advice at ten to six may be stale by ten past. If the next operator discards it then, the record should show that the input expired. Labelling it a bad prediction would push the team to change a model because of a communication problem between shifts.
+
 ## What Spence could reuse
 
 I would share sample timestamping and settlement reconciliation. I would re-estimate the relationship between water use and payable tonnes separately at each operation. Advice that pays where processing capacity is spare can displace other production when it is full.
+
+I would consider three uses for the next budget. If throughput constrains sales and feed grade is well understood, I would fund trials that maintain tonnes per hour. If sample variation exceeds the targeted gain, I would start with the laboratory. If the plant meets production targets but water bills keep growing, I would measure the return on recirculating an additional cubic metre. Each choice can be defended to the partner by showing the cost of producing and getting paid for the next kilogram of copper.

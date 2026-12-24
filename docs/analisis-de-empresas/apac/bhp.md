@@ -55,6 +55,14 @@ La paradoja aparece al mirar el volumen. En Escondida bajaron las ventas física
 
 A una recuperación supuesta del 85 %, las mil toneladas de 2025 habrían aportado 8,67 toneladas de metal. Para igualarlas con mineral de 2026 al mismo ritmo de alimentación haría falta recuperar alrededor del 96,3 %. El cálculo mantiene fijo el tonelaje a propósito. Si la planta compensa la diferencia procesando más roca, pediría el gasto de energía y desgaste asociado a esas toneladas antes de estimar el margen que deja la recomendación.
 
+### El socio que también tiene derecho al cobre
+
+La comparación de leyes se puede seguir también en [el informe de BHP presentado en Estados Unidos](https://www.sec.gov/Archives/edgar/data/811809/000119312525185641/d941636d20f.htm). Al explicar el ejercicio 2025, la minera reúne un récord en el volumen tratado por las concentradoras, mejores recuperaciones, mineral más rico y el arranque de un proyecto de lixiviación. Cuatro cambios aparecen en la explicación de un solo ejercicio. Si el responsable del modelo quisiera cobrar por el cobre adicional tendría que separar primero el que se obtuvo por cada vía.
+
+Hay que mirar además quién recibe el metal. [Rio Tinto detalla la propiedad de Escondida](https://www.riotinto.com/en/operations/south-america/escondida). BHP tiene el 57,5 % y Rio Tinto el 30 %. El resto corresponde a dos participaciones vinculadas a JECO. Si el ejemplo de los cien kilos se refiere a toda la operación, la fracción proporcional de BHP sería de 57,5 kilos. Para estimar el efecto en una cuenta consolidada comprobaría antes en qué base publica esa cuenta las toneladas y cómo presenta la participación de terceros.
+
+Imaginemos que un ingeniero presenta una mejora de cien kilos por hora en una reunión del proyecto y que finanzas presenta a continuación 57,5 kilos atribuibles al socio. Las dos cantidades pueden describir exactamente la misma mejora. El error aparecería al sumar las fichas de los socios a la de la mina o al aplicar otra vez el porcentaje a una cifra que ya viene repartida. Conservaría en cada línea de la comparación el nombre de la planta, el periodo y la base de propiedad.
+
 ## Qué ve quien está en la sala de control
 
 En mayo de 2023 BHP y Microsoft explicaron el trabajo en Escondida. Según el plan, los operadores combinarían datos en tiempo real de las concentradoras con recomendaciones de la IA de Microsoft Azure. El equipo de planta decidiría qué variables ajustar en el tratamiento del mineral. [Anuncio de la colaboración](https://www.bhp.com/es/news/media-centre/releases/2023/05/bhp-and-microsoft-use-ai-to-lift-escondida-copper-recovery).
@@ -62,6 +70,22 @@ En mayo de 2023 BHP y Microsoft explicaron el trabajo en Escondida. Según el pl
 En diciembre de 2026 BHP cifró en más de 1.500 millones los registros diarios de Escondida. Hablaba de más de 55.000 señales de campo en tiempo real y más de 900 sistemas de imagen. También comunicó mejoras conjuntas de capacidad de tratamiento y recuperación, dentro de un programa que incluía cambios del propio proceso. El volumen de datos describe la operación completa. Queda por saber qué señales inclinan la decisión en cada turno. [Actualización de diciembre](https://www.bhp.com/news/bhp-insights/2026/12/how-ai-is-transforming-copper-mining-in-chile).
 
 {{ include_html("snippets/analisis-de-empresas/apac/bhp/senales.html", anim_shell="on") }}
+
+### Qué significan los 500 millones de dólares
+
+[En enero de 2026 BHP explicaba](https://www.bhp.com/news/articles/01/ai-is-improving-performance-across-global-mining-operations) que sus modelos en Escondida permitían al operador estudiar cómo podrían afectar a la planta los cambios de mineral o de ajustes. La palabra importante es «podrían». Un operador puede leer un buen pronóstico y mantener la consigna porque en diez minutos entrará otra mezcla. Para evaluar la recomendación guardaría también la previsión de alimentación que el operador tenía delante cuando decidió.
+
+En octubre [la dirección ofreció una cifra económica para el conjunto de las iniciativas tecnológicas](https://www.bhp.com/news/bhp-insights/2026/10/how-digital-and-technology-is-transforming-how-we-work). Al terminar el ejercicio 2026 estimaba que generaban EBITDA incremental a un ritmo anualizado de casi 500 millones de dólares estadounidenses. Aspiraba a superar los 650 millones al cierre del ejercicio siguiente. La primera cifra expresa el ritmo alcanzado al final del periodo y la segunda es un objetivo. La publicación abarca actividades repartidas por BHP, entre ellas la automatización.
+
+Si una solución empieza a aportar un millón mensual en abril y el ejercicio termina en junio, llega al cierre con un ritmo anual de doce millones tras haber aportado tres. Si además solo funciona con el tipo de mineral que entró ese trimestre, incluso los doce millones como expectativa para el año siguiente quedan en duda. Para pasar del ritmo publicado a una cuenta de resultados pediría la fecha de puesta en marcha, los meses activos y la contribución mes a mes, deducidos los costes de mantener el servicio.
+
+### El presupuesto de reemplazar Los Colorados
+
+En el [anexo de los resultados de junio](https://www.bhp.com/-/media/documents/media/reports-and-presentations/2026/260818_bhpresultsfortheyearended30june2026_exchangerelease.pdf#page=21) aparecen 2.121 millones de dólares de inversión de capital en Escondida. [Un año antes](https://www.bhp.com/-/media/documents/media/reports-and-presentations/2026/260818_bhpresultsfortheyearended30june2026_exchangerelease.pdf#page=22) eran 2.390 millones. El conjunto de BHP declaró 10.257 millones de inversión de capital y exploración en el último ejercicio. Las dos series tienen un alcance distinto y ninguna separa el coste de las predicciones, el de los analizadores de planta y el de conectar ambos al puesto de control.
+
+En marzo de 2026 [BHP presentó a evaluación ambiental una nueva concentradora](https://www.bhp.com/news/articles/03/escondida--bhp-submits-environmental-permit-to-build-a-new-concentrator-plant) con una inversión prevista de entre 4.400 y 5.900 millones de dólares. Su capacidad de producción prevista, entre 220.000 y 260.000 toneladas de cobre al año, sustituiría la de Los Colorados, que se acerca al final de su vida útil. El proyecto permitiría mantener en Escondida una capacidad total de tratamiento de 460.000 toneladas diarias de mineral.
+
+Al evaluar la nueva planta haría la comparación con lo que ocurre cuando cierra la antigua. Al evaluar el modelo compararía la misma planta nueva operando con y sin sus recomendaciones. En la primera cuenta puede tener sentido valorar la producción que se perdería al cerrar. En la segunda solo caben las diferencias que quedan después de poner a disposición de los dos turnos las mismas máquinas y el mismo mineral.
 
 ## La prueba del segundo molino
 
@@ -71,6 +95,12 @@ Volvamos a la cuenta inicial. Imaginemos que el nuevo ajuste exige una molienda 
 
 Para comprobar el efecto, elegiría periodos comparables por ley, dureza y tipo de mineral. Anotaría la hora de la recomendación, la decisión del operador y el tiempo que tarda esa carga en recorrer el circuito. Medir la salida demasiado pronto atribuiría al nuevo ajuste el cobre de la carga anterior.
 
+### La velocidad a la que se anula la mejora
+
+En el ejemplo, cada tonelada de mineral aporta 8,6 kilos recuperados con el nuevo ajuste. Para igualar los 8.500 kilos por hora del primero hacen falta unas 988,4 toneladas por hora. La planta se puede permitir perder alrededor de 11,6 toneladas de caudal. A partir de ahí el punto adicional de recuperación ya se ha consumido. Este cálculo da al operador un límite para decidir qué prueba merece pedir al segundo molino.
+
+Supongamos que en una segunda prueba se consiguen 990 toneladas por hora. El metal recuperado asciende a 8.514 kilos, apenas catorce más que al principio. Una diferencia de solo dos centésimas de punto porcentual en la ley de entrada equivale a unos 170 kilos de cobre recuperado por hora a ese ritmo. Para defender una mejora de catorce kilos ante el director de planta habría que demostrar cómo se ha medido y corregido una variación de ley diez veces mayor.
+
 ## El agua de Spence tiene su propia cuenta
 
 En Spence, otra operación chilena, BHP describe recomendaciones de IA para molienda y flotación. También asocia a varias soluciones digitales y de automatización ahorros de más de 11 GWh de energía y 1,1 millones de metros cúbicos de agua. Son datos de Spence y abarcan varias intervenciones. [Detalle por operación](https://www.bhp.com/news/bhp-insights/2026/12/how-ai-is-transforming-copper-mining-in-chile).
@@ -79,9 +109,23 @@ En Spence, otra operación chilena, BHP describe recomendaciones de IA para moli
 
 Incluso si dos ajustes recuperan el mismo cobre por hora, uno puede necesitar más agua o consumir más electricidad. Si mañana cambia la roca, ¿qué ajuste mantendría el ritmo con los recursos de hoy?
 
+### La alternativa de moler menos
+
+[Anglo American describe en El Soldado y Quellaveco](https://www.angloamerican.com/our-portfolio/our-products/copper) un método de flotación que permite recuperar partículas más gruesas. Según la aplicación, puede mejorar la recuperación o permitir una molienda menos fina y separar antes parte de la roca sin valor. La empresa señala también el potencial de recuperar más agua. En una planta donde el molino marca el ritmo, esa alternativa cambia qué se le pide al equipo de optimización.
+
+Llevaría al laboratorio una muestra dividida del mismo mineral. Una mitad seguiría el tamaño habitual y la otra se separaría antes para estudiar qué fracción de cobre queda atrapada en las partículas mayores. Mediría el cobre que se pierde en el residuo, la energía consumida al moler y el agua que queda disponible para recircular. Si el cobre sigue unido a la roca y se va con ella, el ahorro en energía puede salir caro a ese yacimiento particular.
+
+El coste del agua también depende de dónde se mide. Rio Tinto sitúa el uso exclusivo de agua desalada en Escondida desde 2019. Recuperar un metro cúbico dentro de la planta puede reducir la necesidad de traer agua nueva. Para valorar ese metro cúbico comprobaría cuánto baja el bombeo facturado y si el contrato obliga a pagar un volumen mínimo aunque se retire menos agua. El ahorro de agua y la reducción del pago mensual pueden aparecer en fechas distintas.
+
 ## Lo que tarda el cobre en aparecer en el laboratorio
 
 En el laminador descrito por [Hitachi](https://www.hitachi.com/en/press/articles/2017/10/1031c/), el defecto se puede localizar a lo largo de una bobina. En Escondida una muestra de concentrado puede mezclar material que entró a distintas horas. Para decidir qué ajuste funcionó reconstruiría el trayecto entre alimentación y toma de muestras. Asignar el resultado al operador que estaba delante de la pantalla cuando llegó el análisis premiaría a veces al turno siguiente.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bhp/decision.html", anim_shell="on") }}
+
+Al elegir 75 minutos, el incremento de las diez empieza a llegar a las once y cuarto y termina a las doce y cuarto. El frasco de la primera hora deja fuera toda la mejora. El segundo representa 75 kilos y el tercero los 25 restantes. Si se apaga la recomendación a las once y se compara la hora siguiente con la anterior, el resultado aparente favorece a la hora en que estaba apagada.
+
+La mezcla dentro de los depósitos complica el dibujo. Parte del material recorre el circuito deprisa y otra parte vuelve a pasar por una etapa anterior. En vez de asignar a toda la muestra una hora exacta, estimaría qué fracción procede de cada intervalo con ayuda de los registros de caudal y nivel. Los periodos de transición más difíciles de reconstruir quedarían señalados. Mostraría la comparación incluyéndolos y excluyéndolos para ver si el resultado depende de esos minutos.
 
 ## Qué compra una medición más frecuente
 
@@ -91,10 +135,26 @@ Pondría a competir dos inversiones. Una aumenta la frecuencia de muestreo y otr
 
 Con 42 toneladas adicionales quedan 7.200 dólares. Una penalización de 200 dólares por tonelada aplicada a esas 42 consumiría 8.400. El margen cambiaría de signo incluso manteniendo el mismo tonelaje. Por eso pediría la liquidación de fundición antes de aceptar la mejora.
 
+Una liquidación puede llegar semanas después del ensayo. Para cerrar la cuenta enlazaría la muestra con el lote vendido y el ajuste que hizo la fundición por humedad, composición o impurezas. Si se mezclaron concentrados de dos periodos, repartiría la liquidación según el metal contenido en cada entrega y marcaría el reparto como estimación. Una diferencia comercial pequeña respecto a ese margen de reparto difícilmente justificaría una cuota variable por rendimiento.
+
+### Lo que vale saberlo antes del cambio de turno
+
+Pongamos que en un mes hay doce ocasiones en las que una lectura a tiempo permitiría cambiar el ajuste. En cuatro, el operador ya modifica la marcha del circuito porque ve venir el cambio de roca. En otras tres, la planta está limitada por la disponibilidad de agua. Quedan cinco ocasiones en que un análisis más rápido podría cambiar la decisión. Si en cada una se recuperan dos toneladas pagables, la mejora máxima que atribuiría a esa rapidez son diez toneladas al mes. El ejemplo deja fuera los ajustes que el operador ya hacía por otras vías.
+
+Antes de comprar el analizador pediría al laboratorio que reconstruya esas cinco ocasiones con las muestras que conserva. Hay una comprobación decisiva. Una lectura disponible antes pero demasiado imprecisa para distinguir entre dos mezclas puede llevar a escoger una consigna peor. Confrontaría la decisión que se habría tomado a partir de la medición rápida con el ensayo de referencia, manteniendo oculto el resultado de producción hasta que los dos técnicos dejen firmada su elección.
+
+Una segunda comprobación sería cuántas veces hay que sacar el aparato de servicio para calibrarlo. Un equipo con seis días de indisponibilidad programada puede cubrir todos los cambios de mineral si se coordina el mantenimiento con las paradas del molino. Uno con dos días de fallos inesperados puede perder el único fin de semana en que entra material difícil. Por eso liquidaría el servicio según las decisiones que llega a informar dentro del plazo y conservaría aparte la disponibilidad horaria convencional.
+
 ## El momento de relevar al operador
 
 Metalurgia conservaría muestras emparejadas del material de entrada y salida. El jefe de turno registraría qué recomendación aceptó y qué condición de proceso le hizo descartar otra. Empezaría por periodos de alimentación estable y repetiría el análisis en los cambios de mineral. Es allí donde una media mensual puede esconder las horas más caras.
 
+Pediría al equipo que documente también los rechazos acertados. Alguien puede descartar una recomendación porque acaba de recibir una llamada de mantenimiento que todavía no figura en el sistema. Al revisar el turno, el supervisor debería poder incorporar ese aviso al expediente sin reescribir lo que conocía el modelo. Si el mismo motivo se repite, conectar el parte de mantenimiento puede ser una inversión mejor que entrenar otra versión con los mismos datos incompletos.
+
+Al entregar el mando al turno siguiente, dejaría en pantalla la última recomendación pendiente, la mezcla para la que se calculó y el instante en que dejará de ser válida. Un consejo útil a las cinco y cincuenta puede haberse quedado viejo a las seis y diez. Si a esa hora el siguiente operador lo descarta, el historial debe conservar que caducó el dato de entrada. Calificarlo como una mala predicción acabaría empujando al equipo a corregir el modelo por un problema de comunicación entre turnos.
+
 ## Qué se puede compartir con Spence
 
 Compartiría la forma de fechar las muestras y conciliar liquidaciones. Volvería a estimar la relación entre consumo de agua y toneladas pagables con los datos propios de cada operación. Una recomendación rentable donde sobra capacidad de tratamiento puede desplazar otra producción cuando esa capacidad está ocupada.
+
+Consideraría tres destinos para el siguiente presupuesto. Si el caudal limita la venta y se conoce bien la ley de entrada, pagaría por ensayar ajustes que mantengan las toneladas por hora. Si la variación de las muestras es mayor que la ganancia buscada, empezaría por el laboratorio. Si la planta cumple sus objetivos de producción pero la factura de agua sigue creciendo, mediría el retorno de recircular un metro cúbico adicional. La elección se puede defender ante el socio mostrando el coste de producir y cobrar el siguiente kilo de cobre en cada caso.

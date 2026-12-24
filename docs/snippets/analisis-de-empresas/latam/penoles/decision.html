@@ -1,0 +1,41 @@
+<div class="penoles-decision" data-demo="penoles-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.penoles-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.ruler {margin:1rem 0;background:var(--bg);height:44px;background-image:repeating-linear-gradient(90deg,transparent 0,transparent calc(14.2857% - 1px),var(--paper) calc(14.2857% - 1px),var(--paper) 14.2857%)}
+.size {height:100%;border-right:4px solid var(--c);box-sizing:border-box;position:relative}
+.size b {background:var(--a);color:var(--paper);height:100%;display:grid;place-items:center;min-width:0;font-size:.81rem}
+.size:after {content:"";position:absolute;height:60px;width:4px;background:var(--c);top:-8px;right:-4px}
+.hr {color:var(--c);font-weight:bold;font-size:.8rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+}
+[data-md-color-scheme="slate"] .penoles-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Dos reglas para medir el mismo zinc</h3>
+<p>Compara las 199.109 toneladas de 2025 con dos referencias anuales históricas. La longitud total representa 350.000 toneladas.</p>
+<fieldset><legend>Referencia anual</legend>
+<label><input type="radio" name="penoles-decision" value="0" checked><span>Objetivo de 2021</span></label>
+<label><input type="radio" name="penoles-decision" value="1"><span>Ajuste de 2023</span></label>
+<div class="case case0"><div class="hr">Referencia · 350 000 t</div>
+<div class="ruler" aria-hidden="true"><div class="size" style="width:100%"><b style="width:calc(56.888285714285715% + 2.2755314285714285px)">199 109 t</b></div></div>
+<strong>Producción sobre la referencia · 56,9 %</strong>
+<p>Diferencia · 150 891 t</p></div>
+<div class="case case1"><div class="hr">Referencia · 270 000 t</div>
+<div class="ruler" aria-hidden="true"><div class="size" style="width:77.14285714285714%"><b style="width:calc(73.74407407407408% + 2.949762962962963px)">199 109 t</b></div></div>
+<strong>Producción sobre la referencia · 73,7 %</strong>
+<p>Diferencia · 70 891 t</p></div>
+</fieldset>
+<p class="source">Cálculo de 5Sigmas con las memorias de 2021, 2023 y 2025. No se presupone que una de estas capacidades rigiese todo 2025.</p></div>

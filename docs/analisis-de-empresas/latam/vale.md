@@ -51,6 +51,20 @@ La pequeña variación del total oculta dos movimientos grandes. Iron Ore Soluti
 
 Ahí se aprecia la distancia entre las dos escalas. El precio al que se venden los pellets puede mover cientos de millones en las cuentas anuales. El equipo de un molino puede intervenir sobre los kilovatios hora necesarios para producir una tonelada. La prueba del asistente empieza por esa segunda cifra.
 
+### Dónde buscar el coste del motor 03
+
+El primer sitio donde buscaría una intervención en Tubarão es el registro de mantenimiento de la planta. Las cuentas públicas permiten acotar la búsqueda. En [el tercer trimestre de 2026](https://www.sec.gov/Archives/edgar/data/917851/000129281426005058/vale20261029_6k.htm), Vale declaró inversiones de capital por 1.250 millones de dólares estadounidenses, de los que 1.064 millones correspondían a mantener sus operaciones. De esta última cifra, 761 millones recaían en Iron Ore Solutions y 473 millones dentro de esa división se clasificaban como mejoras de la operación.
+
+Cada cifra está dentro de la anterior. Al sumar las cuatro se contaría más de una vez la misma inversión. El desglose de Vale incluye, además, gestión de presas, filtrado, seguridad y otros programas. Incluso una compra de sensores para el molino podría servir al mismo tiempo para controlar la producción, avisar al técnico y alimentar un modelo. Cargar el importe completo a la IA requeriría justificar que la planta habría prescindido de esos sensores en ausencia del proyecto.
+
+En el mismo documento Vale atribuyó a pellets 1.169 millones de dólares de ingresos operativos netos y 516 millones de EBITDA ajustado en ese trimestre. El desglose por producto ayuda a medir la escala de la actividad. Para ponerle un precio a las tres horas hacen falta en cambio los costes en reales de la cuadrilla, las piezas, la electricidad y la producción que se deja de hacer. Los estados de Vale dejan sin identificar cuánto se pagó por la herramienta mostrada en la demostración.
+
+### La siguiente inversión compite con el cobre
+
+En la [presentación de Vale Day de 2026](https://vale.com/documents/d/guest/valeday26-presentation-eng#page=79), la empresa situó la inversión total prevista para 2027 entre 5.300 y 5.700 millones de dólares. Dentro del presupuesto de crecimiento se aprecia un cambio de dirección. La empresa asigna al mineral de hierro el 80 % en el tramo 2022 a 2026 y el 39 % en el periodo previsto de 2027 a 2030. La participación del cobre pasa del 8 % al 48 %. Las proporciones se refieren a crecimiento y dejan fuera el mantenimiento del parque instalado.
+
+Para el responsable del molino esa distinción importa al defender una propuesta. Si quiere sustituir un motor al final de su vida útil, comparará el precio de varios reemplazos y el coste de prolongar la vida del actual. Si pretende vender más pellets gracias a la capacidad liberada, necesitará demostrar que hay compradores y espacio en el resto de la planta. El mismo aviso de vibración puede terminar justificando un presupuesto de sustitución mucho antes de que exista un argumento para ampliar capacidad.
+
 ## El aviso que seguía abierto
 
 En la demostración, el sistema relacionó el consumo eléctrico con una alerta de vibración del motor principal del molino de bolas 03. El equipo ya había vuelto a lubricarlo y la vibración había bajado. El asistente conservó la hipótesis de un problema en el rodamiento y propuso inspeccionarlo en un plazo de tres días. [Secuencia de diagnóstico descrita por Vale](https://www.vale.com/en/w/vale-day-2026-artificial-intelligence-tubarao/-/categories).
@@ -63,6 +77,14 @@ El sistema propuso encajar unas tres horas en la siguiente ventana de mantenimie
 
 {{ include_html("snippets/analisis-de-empresas/latam/vale/orden.html", anim_shell="on") }}
 
+### Qué rodamiento había que mirar
+
+La [transcripción de la intervención ante los inversores](https://vale.com/documents/d/guest/transcript-valeday-2026-en#page=11) añade un detalle sobre el alcance del aviso. La propuesta era revisar el rodamiento del lado del accionamiento del motor principal del molino de bolas. La ventana sugerida iba de ocho de la mañana a cuatro de la tarde del jueves. Las tres horas cabían en el calendario general. En ese punto un planificador aún necesita comprobar que el especialista y los útiles estarán libres a la vez.
+
+Pediría al sistema que mostrase la etiqueta física del motor y la del sensor junto al historial. Un molino que ha recibido un motor de recambio puede conservar el nombre de la posición en el plano eléctrico y estrenar un historial mecánico. Si las vibraciones de un rodamiento retirado se mezclan con las del que lo sustituye, una tendencia aparentemente larga puede proceder de dos piezas con cargas y edades muy distintas.
+
+La pregunta siguiente es qué material pasaba por el molino. En [su descripción del proceso de peletización](https://vale.com/documents/44618/4305047/Relat%C3%B3rio%2B2018%2B-%2BVolume%2B3%2BS%C3%B3cioecon%2Be%2BEd%2BAmb.pdf/6ba41a56-b959-027d-675e-b5b303fda1cd?t=1684956468982&version=1.1#page=10), Vale explica cómo transforma partículas muy finas de mineral en esferas adecuadas para alimentar la etapa siderúrgica. Si durante una campaña la planta exige una molienda más fina, el mismo motor puede hacer más trabajo por cada tonelada. Al comparar dos semanas pediría la distribución de tamaños a la entrada y a la salida, además de la potencia.
+
 ## Un antecedente en las ruedas del tren
 
 En [una comunicación anterior sobre IA](https://vale.com/documents/44618/2699492/Newsroom_-_Innovation_-_Vale_creates_Artificial_Intelligence_Center_ID%3D1101.pdf/9c8de8f8-33dd-d186-1758-bc80c9370535?download=true&t=1672692635248&version=1.0#page=2), Vale describió sensores junto a la vía que medían señales de desgaste, impacto y temperatura de los conjuntos de ruedas. Al cruzarlos con otros registros, el equipo podía planificar compras y mantenimiento. La compañía comunicó un ahorro de 2,3 millones de reales el primer año, unas diez veces lo invertido en implantar aquel programa ferroviario. Ese resultado tiene un activo y un periodo propios.
@@ -70,6 +92,12 @@ En [una comunicación anterior sobre IA](https://vale.com/documents/44618/269949
 Una rueda vuelve a pasar frente al instrumento en viajes sucesivos. El motor de Tubarão permanece en su sitio y puede cambiar de carga muchas veces durante un turno. En el tren pediría la identificación física del conjunto que vuelve a medirse, incluso después de cambiarlo de vagón. En el molino pediría el régimen de trabajo al tomar cada medida. Ambos proyectos necesitan observaciones comparables antes de calcular deterioro.
 
 El dato ferroviario es útil para preguntar cómo se hizo la cuenta. ¿Qué compras se evitaron y cuáles se aplazaron? Una pieza que se sustituye seis meses después libera capital durante ese intervalo. Si finalmente se compra por el mismo importe, sumar su precio íntegro como ahorro permanente exageraría el resultado del primer año.
+
+### Otro visitante de Tubarão
+
+En agosto de 2022 [Vale presentó al equipo de mantenimiento del puerto de Tubarão un robot de inspección](https://vale.com/pt/w/anymal-porto-de-tubar%C3%A3o-es-recebe-assistente-especial-para-manuten%C3%A7%C3%B5es). Anymal llegaba para entrenarse con el personal y podía recoger información visual, térmica y de vibraciones. El puerto y la planta de pellets comparten nombre geográfico. El anuncio deja sin acreditar que el robot tomara las lecturas del molino 03 en la demostración de 2026.
+
+La comparación útil es entre dos maneras de observar una avería. Un sensor fijo conserva el arranque en el que apareció el ruido de madrugada. Una ronda móvil puede registrar una imagen térmica de varios motores vecinos a la misma hora y con un instrumento común. Para una planta que ya paga por ambos, el primer trabajo del asistente sería poner en la misma ficha la señal del arranque y la imagen posterior con sus horas reales. Si han pasado seis horas, la imagen aporta contexto aunque la vibración haya cesado.
 
 ## Qué significan los 204.000 reales
 
@@ -81,9 +109,35 @@ Imaginemos que la inspección elimina la mitad del exceso de consumo durante qui
 
 La pregunta para la próxima demostración es concreta. De todas las alertas que se enviaron al planificador, ¿cuántas acabaron en una avería confirmada y en una mejora que se mantuvo al volver a producir?
 
+### La lectura que falta en el denominador
+
+{{ include_html("snippets/analisis-de-empresas/latam/vale/decision.html", anim_shell="on") }}
+
+La demostración partía de una producción dentro de lo previsto. El tercer estado del gráfico cambia a propósito esa condición para mostrar qué conviene comprobar en un segundo molino. Con una potencia media idéntica durante una hora, una caída de 1.130 a 1.000 toneladas basta para llevar el indicador de 10 a 11,3. Sale la misma desviación que cuando el contador de energía sube en 1.469 kWh y se conserva la producción.
+
+Ahora se puede intentar reproducir el importe del aviso sin conocer la tarifa de Vale. Si se procesan 400.000 toneladas al mes y el exceso se mantiene en 1,3 kWh por tonelada, la diferencia suma 520.000 kWh. Para llegar a 204.000 reales haría falta un coste efectivo de unos 39,2 céntimos de real por kWh. Si el tonelaje mensual fuese la mitad, el precio necesario se duplicaría. Hay muchas combinaciones coherentes con el importe anunciado.
+
+A la persona que recibe la factura le preguntaría por la parte variable del contrato. Si el molino deja de gastar energía durante un intervalo en que el complejo ya había pagado por una entrega mínima, quizá se libere electricidad para otra unidad. Para valorar esa energía habría que averiguar qué compra pudo evitar la otra unidad. El expediente se cerraría con una factura menor o con una reasignación identificada, sin sumar las dos por los mismos kilovatios hora.
+
 ## El motor que aún no tiene repuesto
 
 La instalación de sensores de [WEG](https://guides.weg.net/institutional/BR/pt/news/produtos-e-solucoes/honda-adota-sensores-weg-para-elevar-eficiencia-e-confiabilidade) en Honda permite separar observación continua y diagnóstico. En el ejemplo de Vale, recibir una indicación con margen para actuar solo tiene valor operativo si se consigue reservar al equipo de taller y el material necesario. Solicitaría las fechas de detección, confirmación y recepción del repuesto para la misma orden.
+
+### Comprar el diagnóstico o integrarlo en la planificación
+
+[ABB ofrece a las minas su servicio de mantenimiento predictivo basado en Asset Vista](https://new.abb.com/mining/services/digital-mining-services/predictive-maintenance-mining). La descripción incluye reunir información de equipos que van desde válvulas y sensores hasta motores y mostrar la condición de los activos en un mismo panel. Si Vale ya tiene un contrato que permite ver la evolución de la vibración, el siguiente comprador interno puede ser el planificador que necesita convertir la observación en una intervención posible.
+
+Haría una prueba de compra con una orden cerrada el mes anterior. Entregaría a cada proveedor la misma información que estaba disponible antes del desmontaje y pediría la primera fecha en que habría propuesto intervenir. A uno podría faltarle la ubicación del repuesto. Otro podría reservar a un especialista que ya estaba asignado a una segunda planta. Daría por válida la primera propuesta que el planificador pudiera ejecutar con los recursos de ese día y conservaría las propuestas descartadas para entender el coste de integración.
+
+Un acuerdo de soporte introduce otra fecha. La garantía de un motor nuevo puede exigir que quien lo suministró esté presente en la inspección. Si esa condición solo figura en el expediente de compras, el asistente puede encontrar un hueco libre que el taller nunca aceptaría. El valor de conectar una base más se puede medir contando cuántas órdenes hubo que volver a preparar por ese motivo y cuánto costó aplazarlas.
+
+### Dos motores y una pieza común
+
+El cálculo cambia si el almacén presta servicio a dos molinos con el mismo rodamiento. Supongamos que en cada uno hay una probabilidad del 20 % de necesitar la pieza durante el plazo que tarda en llegar otra y que ambas necesidades son independientes. En un 64 % de los periodos ninguno la pide, en un 32 % la pide uno y en un 4 % la piden los dos. Con una sola unidad de reserva queda descubierto un motor en ese último caso.
+
+Si esa falta cuesta las ocho horas del ejemplo a 15.000 reales cada una, una segunda pieza evitaría en promedio 4.800 reales de pérdida por periodo. Lo compararía con el coste de financiar, conservar y eventualmente sustituir por obsolescencia la pieza adicional durante el mismo intervalo. La primera pieza y la segunda tienen el mismo precio en el catálogo y valores muy distintos para producción.
+
+Antes de firmar consultaría el historial de los dos motores en las semanas en que ambos trabajaron con el mismo material o recibieron mantenimiento en la misma parada. Si las necesidades coinciden una vez de cada diez, el valor de la segunda reserva sube a 12.000 reales por periodo. Para el comprador, aprender que dos avisos suelen llegar juntos puede cambiar más el presupuesto que anticipar cada uno unas horas.
 
 ## Tres horas dentro de una parada más larga
 
@@ -93,10 +147,20 @@ Supongamos que otra reparación mantiene el molino detenido cinco horas y ambas 
 
 Doce horas pagan el servicio. Equivaldrían a cuatro episodios de tres horas si cada uno evita una parada íntegra posterior. Con quince horas quedarían 45.000 reales. Estas cantidades son independientes de los 204.000 reales de la demostración.
 
+Una forma de poner precio al repuesto es comparar las dos consecuencias de abrir el motor el jueves. Supongamos que en una de cada cinco inspecciones similares se necesita la pieza, que tenerla allí evita ocho horas de espera y que cada hora adicional cuesta 15.000 reales. El valor esperado de disponer de ella es 24.000 reales por intervención si esas ocho horas detendrían producción vendible. Transportarla por 6.000 puede ser razonable. Comprar una pieza dedicada por la cifra completa en cada ocasión consumiría el margen.
+
+Si la pieza puede volver al almacén y utilizarse en cualquiera de otros doce motores, el coste relevante durante la espera es el de reservarla y desplazarla. Si al separarla se deja sin cobertura a otra línea más crítica, añadiría la pérdida esperada allí. El responsable de repuestos debería poder oponerse a una reserva que mejora el indicador de Tubarão a costa de empeorar el del complejo.
+
 ## El informe después del desmontaje
 
 Taller identificaría la pieza intervenida y lo observado. Producción contrastaría el consumo posterior con una carga comparable. Si baja la vibración y la energía permanece alta, conservaría ambos resultados. La coincidencia inicial pudo reunir dos causas distintas que requieren decisiones separadas.
 
+El técnico que abrió el equipo tendría tres respuestas útiles para la persona que entrena el modelo. Encontró el daño previsto, encontró un daño distinto o pudo comprobar la pieza y estaba bien. Mantendría una cuarta categoría para los casos en que el taller pospuso la apertura. Si estos últimos se archivan como falsas alarmas, el sistema aprenderá a restar importancia a las señales de máquinas que precisamente estaban demasiado ocupadas para detenerse.
+
+El informe de cierre conservaría también la primera semana completa tras el arranque. Un descenso de consumo inmediatamente después de la intervención puede coincidir con una carga ligera durante la puesta en marcha. Buscaría la primera jornada en que el molino vuelve a tratar un tonelaje y una granulometría comparables. Si la vibración mejora pero el consumo se mantiene alto, cerraría la incidencia mecánica y dejaría abierta la investigación de energía.
+
 ## El siguiente molino
 
 Probaría la explicación con otro equipo y su propio historial de carga. El coste de adaptar nombres de señales y órdenes antiguas formaría parte de la inversión. Una demostración sobre un motor conocido deja esa tarea pendiente para el comprador.
+
+Al extender la herramienta distinguiría las plantas que necesitan ver antes el problema de las que ya lo ven y tardan en resolverlo. En las primeras ensayaría sensores y muestreo. En las segundas mediría la espera de permisos, piezas y personal. Si en una tercera planta todos los avisos terminan en la misma parada mensual y ninguno cambia lo que se hace ese día, dejaría el sistema en observación hasta encontrar una decisión que merezca las tres horas de trabajo.

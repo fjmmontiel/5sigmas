@@ -1,0 +1,49 @@
+<div class="fresnillo-decision" data-demo="fresnillo-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.fresnillo-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.event {border-left:3px solid var(--a);margin-left:.5rem;padding:7px 0 7px 14px;display:grid;grid-template-columns:4em 1fr;gap:4px;position:relative;font-size:.81rem}
+.event:before {content:"";position:absolute;left:-7px;top:15px;width:11px;height:11px;background:var(--a);border-radius:50%}
+.event strong {color:var(--a)}
+.event b{color:var(--c)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .fresnillo-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Lo que la radio sabe antes que el servidor</h3>
+<p>Un aviso local queda registrado a las 02:10. El servidor recibe el cierre a las 02:25. ¿Qué acredita el parte de radio?</p>
+<fieldset><legend>Parte del turno</legend>
+<label><input type="radio" name="fresnillo-decision" value="0" checked><span>Completo</span></label>
+<label><input type="radio" name="fresnillo-decision" value="1"><span>Sin hora de actuación</span></label>
+<label><input type="radio" name="fresnillo-decision" value="2"><span>Sin parte</span></label>
+<div class="case case0"><div class="event"><strong>02:10</strong><span>Aviso en cabina</span></div>
+<div class="event"><strong>02:11</strong><span>Recepción por radio</span></div>
+<div class="event"><strong>02:13</strong><span>Actuación documentada</span></div>
+<div class="event"><strong>02:25</strong><span>Sincronización</span></div>
+<p>La actuación quedó documentada doce minutos antes de que el cierre llegase al servidor.</p></div>
+<div class="case case1"><div class="event"><strong>02:10</strong><span>Aviso en cabina</span></div>
+<div class="event"><strong>02:11</strong><span>Recepción por radio</span></div>
+<div class="event"><b>—</b><span>Actuación documentada</span></div>
+<div class="event"><strong>02:25</strong><span>Sincronización</span></div>
+<p>Se conoce la recepción. Falta la hora de la actuación.</p></div>
+<div class="case case2"><div class="event"><strong>02:10</strong><span>Aviso en cabina</span></div>
+<div class="event"><b>—</b><span>Recepción por radio</span></div>
+<div class="event"><b>—</b><span>Actuación documentada</span></div>
+<div class="event"><strong>02:25</strong><span>Sincronización</span></div>
+<p>Dos marcas del sistema dejan sin explicar lo ocurrido en cabina.</p></div>
+</fieldset>
+<p class="source">Cronología ficticia de 5Sigmas para revisar registros. Las horas no son umbrales de seguridad.</p></div>
