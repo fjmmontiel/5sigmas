@@ -30,6 +30,14 @@ At the end of the third quarter of 2026, [Embraer’s backlog](https://www.embra
 
 A right may justify reserving supplier capacity when manufacturing takes a long time. Committing to non-cancellable customer-specific parts is a different bet. It turns on whether another configuration can use them, cancellation charges and how long the supplier will hold the production slot. The release gives no procurement terms for those aircraft. The contract change illustrates the information a planner needs.
 
+### The platform procurement already had
+
+A year before presenting Smart Planning, Embraer [completed the ONEChain rollout](https://www.embraer.com/media-center/en/?detail=14879&mediatype=NEWS). In November 2024 it described bringing operations with suppliers and partners onto one platform. If a buyer learned about a delay sooner because the supplier’s confirmation went straight into the system, a source of improvement already existed before the predictive model was announced.
+
+To measure the next improvement I would reconstruct three dates for the same order. When could the buyer see the first sign of delay in the shared data? When did the dashboard issue its alert? When did the order change? A week of advance warning can disappear if the buyer only has authority to change quantities at a monthly supplier meeting.
+
+The [2024 filing with the SEC](https://www.sec.gov/Archives/edgar/data/1355444/000119312525069283/d914513d20f.htm) explains why Embraer wants partners to take responsibility for complete systems. Sharing development reduces the manufacturer’s investment needs and the number of direct suppliers per product. It also changes what procurement can see. A complete assembly can show as confirmed while the partner is still waiting for a part from its own supplier.
+
 ## Timing matters as much as quantity
 
 The bill of materials says what a particular model and configuration require. The assembly schedule adds when it is needed. Two identical items in stock may be reserved for different customers’ orders. A third may be at the receiving dock awaiting document checks.
@@ -42,6 +50,12 @@ There is a limit to what the buyer can resolve. If both kits also need a third p
 
 {{ include_html("snippets/analisis-de-empresas/latam/embraer/tercera.html", anim_shell="on") }}
 
+For that kind of assembly I would ask the partner for the last completed manufacturing milestone and the usual duration of remaining tests. Two suppliers can keep Friday as the delivery date even though one has packed the equipment and the other is waiting for a test result. The distinction matters if the buyer can still book transport or swap two assembly slots.
+
+In its [2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1355444/000162828026021824/erj-20251231.htm), Embraer puts materials and equipment purchased from risk-sharing partners and other major suppliers at 73.7% of consolidated production costs in commercial aviation, executive aviation and defense and security. That explains the interest in anticipating disruptions. Estimating the economic benefit requires knowing which purchases allow a date change and what the change costs.
+
+I would ask the supplier for a second date, the last point at which it accepts a change without penalty. If two alerts predict the same delay cost, I would handle the one whose free adjustment window closes that afternoon first. A report sorted only by part value could miss a chance to move a delivery without paying an extra dollar.
+
 ## Who can release a reservation
 
 An alert ought to show which aircraft loses priority if the buyer accepts it. Suppose a customer postpones acceptance of a completed aircraft. A spare might appear available in the system even though the contract requires delivery alongside the aircraft. Before reallocating it, I would ask planning to identify the affected order and the contract owner to confirm permission. Engineering approval of a substitute part would remain a separate decision.
@@ -50,6 +64,14 @@ The [supplier assessment guide](https://www.embraer.com/media/ut4dt50b/guia-de-f
 
 I would retain three dates for each batch. First comes the supplier’s commitment, then the assembly requirement when purchasing confirmed the order, and finally the actual release after receipt. If the first and last coincide but the requirement moved forward, penalising the supplier would degrade the data behind the next forecast.
 
+### The same part on an aircraft already flying
+
+In aftermarket services, [Embraer offers a pool of repairable components](https://embraer.com/commercial-aviation-service-support/parts-solution/en/). Customers can draw on available parts while a repair is arranged. Lending a unit depends on how many components will return from repair in time for the next operator. In assembly the question is which aircraft can be completed. In the pool the return date of the removed unit matters as well.
+
+In 2019 [Airbus announced development of a flight-hour service linked to Skywise](https://www.aircraft.airbus.com/en/newsroom/press-releases/2019-06-airbus-services-launches-fhs-powered-by-skywise). It proposed connecting identification of a need with component delivery and installation. The useful comparison for Embraer comes at the end of that sequence. A package delivered to the airport can meet its logistics deadline and arrive after the shift of the team authorized to install it.
+
+I would keep rights to factory inventory separate from rights to parts committed to operators. Finding a unit physically close to assembly can trigger an inquiry. The answer depends on ownership, approved configuration and obligations to the customer who funded its availability. Releasing a reservation without checking all three could move a production delay to another customer’s fleet.
+
 ## The express freight test
 
 Suppose expedited freight costs 1,200 dollars and avoiding one day of delay on the batch saves 800 dollars of variable costs. Recover one day and the decision costs 400 dollars. Recover two and it saves 400. A single day flips the outcome. The calculation still needs evidence that resources can actually be reassigned.
@@ -57,6 +79,10 @@ Suppose expedited freight costs 1,200 dollars and avoiding one day of delay on t
 {{ include_html("snippets/analisis-de-empresas/latam/embraer/flete.html", anim_shell="on") }}
 
 To evaluate the forecast I would reconstruct the purchasing plan available each Monday. I would hide subsequent changes, including actual receipt dates. I would compare alerts with the team’s decisions and also record expedited shipments that ended up sitting in the warehouse.
+
+Freight provides a way to measure the cost of a false alarm. If the supplier reports that part B is already moving ahead of schedule and the alert stays open, I would ask how late the rush pickup can be canceled. While cancellation is possible, a timely update is worth at most &#36;1,200 in the example. Once the carrier has left, the same information is worth less.
+
+I would therefore distinguish the quality of the first recommendation from the ability to withdraw it. I would log free cancellations, partial fees and requests made too late. A model flagging more incidents can pay for itself if the team cancels unnecessary precautions in time. The transport contract determines the cost of being wrong early.
 
 ## How much certainty 1,200 dollars buys
 
@@ -68,6 +94,10 @@ I would estimate that probability from similar cases closed before the decision.
 
 For recurring shortages I would price a different way to buy time. Holding an extra interchangeable part for a year may cost less than repeated urgent shipments. Financing, storage and losses on a configuration change all belong in the comparison. For a customer-specific part nearing a design revision, the last item could decide the purchase.
 
+To price a spare unit I would use the timetable of the program that can still consume it. If production of that variant ends in six months, there is little time to recover the money. Procurement should get an alert when the last compatible order is canceled even if total inventory value barely moves. The next way out may involve negotiating a return to the manufacturer.
+
+Embraer’s accounting policy makes the risk concrete. For ordinary inventory it considers inactivity of more than two years together with no planned production use. It also covers expected losses from excess stock. For spare parts it applies a specific test including technical obsolescence or inactivity for more than two years. Buyers can act well before that deadline.
+
 ## The scale of Embraer
 
 Embraer [delivered 244 aircraft in 2025](https://www.embraer.com/media/4i2hiv1w/release_earnings_4q25_eng.pdf#page=5), up from 206 in 2024. The 2025 deliveries included 155 executive jets, 78 commercial aircraft and 11 defence aircraft. The fourth quarter accounted for 91 deliveries. The purchasing schedule has to accommodate both that concentration and differences in configuration.
@@ -76,14 +106,36 @@ Embraer [delivered 244 aircraft in 2025](https://www.embraer.com/media/4i2hiv1w/
 
 In its [2026 guidance](https://www.embraer.com/media/4i2hiv1w/release_earnings_4q25_eng.pdf#page=3) the company expected to deliver 80 to 85 commercial aircraft. That is a production target. To understand Smart Planning’s contribution I would track a different series, complete kits available at the start of each shift, alongside cash tied up in stock and express freight costs. Having everything on time tells us little if every part was bought twice.
 
+### What made up the &#36;3.27 billion in inventory
+
+The [balance sheet published with the 2025 results](https://www.embraer.com/media/4i2hiv1w/release_earnings_4q25_eng.pdf#page=20) provides three inventory snapshots. Starting in September, the manufacturer appears to have released considerable capital in three months. Using the previous year-end reverses the direction of change. That poses a problem for anyone trying to measure the impact of a dashboard announced in December using only the launch quarter.
+
+{{ include_html("snippets/analisis-de-empresas/latam/embraer/decision.html", anim_shell="on") }}
+
+The inventory note in the 20-F explains much of the annual increase. Net raw materials climbed from &#36;1,218 million to &#36;1,356.1 million. Work in progress rose from &#36;840.9 million to &#36;995.4 million. Those changes add up to &#36;292.6 million, about 88% of the &#36;331 million net increase. Inventory still in transit moved the other way, from &#36;163.2 million to &#36;132.2 million.
+
+Another change deserves a discussion with suppliers. Advances in that note rose from &#36;39.1 million to &#36;82.4 million. If a component maker requires early payment to secure a date, Embraer can protect its delivery schedule by parting with cash sooner. I would check how much of the increase fits that explanation and which orders received priority in exchange for payment.
+
+Finished goods barely moved, from &#36;76.8 million to &#36;77.1 million. Yet the count rose from seven aircraft to ten. The table shows three Ipanemas at the end of 2025 against none a year earlier, with unchanged counts for the four Phenom and Praetor models listed. A difference of three aircraft can have little accounting impact because of product mix and the cost of individual aircraft.
+
 ## A factory spreading work more evenly
 
 In [the first nine months of 2026](https://www.embraer.com/media-center/en/?detail=32874&mediatype=NEWS) Embraer delivered 175 aircraft against 153 a year earlier. The company highlighted progress in spreading production more evenly across the year. That offers a competing explanation. Smoothing workloads can reduce rush orders even with unchanged forecasts. The nine-month figure also combines aircraft families while the 80 to 85 guidance covers commercial aircraft alone.
 
 I would match weeks by scheduled assembly positions within a programme. For a family just adopting the dashboard I would measure station hours lost to missing material. I would repeat the measurement for a later adopter using the same supplier. I would check whether improvements began before rollout and whether the newly equipped programme had simply taken parts from the comparison group.
 
+### Which investment can be linked to Smart Planning?
+
+Embraer reports &#36;167.9 million in 2025 capital expenditure across commercial aviation, executive aviation and services and support in its 20-F. The filing describes how it capitalizes certain product development costs and investments in facilities and equipment. The procurement application has no individual line in that figure. Aquarela and Embraer disclose the duration of the initial work and the volume of information studied.
+
+In its [third-quarter 2026 results](https://embraer.com/media-center/en/?detail=33864&mediatype=Not%C3%ADcias) the company reported &#36;627.7 million of adjusted free cash flow excluding Eve. Among the reasons it cited customer payments before delivery. Linking any improvement in cash management to the dashboard would require separating those receipts from payments to suppliers and tracking which payment dates changed after an accepted recommendation.
+
+I would add buyer time spent validating alerts and the cost of keeping connections current to the development contract. Once the system is running I would measure the expense of adding a supplier with different formats. If a second aircraft family can use the data without another manual reconciliation, the same saving per shipment will cover more of the next rollout.
+
 ## The quarter-end buying decision
 
 I would expand the dashboard if lost hours fell consistently at stable capital tied up per equivalent aircraft. If availability improved by bringing every purchase forward, I would assess the result as an inventory investment against its financing cost. If production still stopped despite more accurate alerts, I would look at capacity contracts and change approval times before paying for another model.
 
 The toughest test is following the part the buyer chose to leave in storage. Good planning should leave a trail of shipments that never happened because someone showed, in time, that the aircraft would have had to wait anyway.
+
+I would leave one last check to finance. Whenever a buyer claims to have brought an aircraft delivery forward I would trace the file through customer acceptance. The factory might have gained two days while the customer kept the original appointment. In that case I would count overtime avoided and assembly slots released and keep the payment date actually recorded in the account.

@@ -1,0 +1,43 @@
+<div class="gmexico-transportes-decision" data-demo="gmexico-transportes-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.gmexico-transportes-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.haul {display:grid;grid-template-columns:49.07fr 50.93fr;gap:3px;margin:1.2rem 0;font-size:.81rem}
+.haul div {border-top:17px solid var(--rail);padding-top:.45rem}
+.haul b {display:block}
+.fuel {display:block;font-size:1.1rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .gmexico-transportes-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>El recorrido de 838,9 millones de pesos</h3>
+<p>Diésel, gasolina y gas natural de enero a septiembre. Mantén el gasto de 2025 por tonelada-kilómetro o incorpora el observado en 2026.</p>
+<fieldset><legend>Paso del cálculo</legend>
+<label><input type="radio" name="gmexico-transportes-decision" value="0" checked><span>Base 2025</span></label>
+<label><input type="radio" name="gmexico-transportes-decision" value="1"><span>Volumen 2026</span></label>
+<label><input type="radio" name="gmexico-transportes-decision" value="2"><span>Gasto 2026</span></label>
+<div class="case case0"><strong class="fuel">Gasto · 7.578,2</strong>
+<div class="haul"><div style="--rail:var(--bg)">Por volumen<b>0</b></div><div style="--rail:var(--bg)">Resto<b>0</b></div></div>
+<div>49.616 millones de toneladas-kilómetro</div></div>
+<div class="case case1"><strong class="fuel">Gasto · 7.989,8</strong>
+<div class="haul"><div style="--rail:var(--a)">Por volumen<b>+411,6</b></div><div style="--rail:var(--bg)">Resto<b>0</b></div></div>
+<div>52.311 millones de toneladas-kilómetro</div></div>
+<div class="case case2"><strong class="fuel">Gasto · 8.417,1</strong>
+<div class="haul"><div style="--rail:var(--a)">Por volumen<b>+411,6</b></div><div style="--rail:var(--b)">Resto<b>+427,3</b></div></div>
+<div>52.311 millones de toneladas-kilómetro</div></div>
+</fieldset>
+<p class="source">GMXT, informe del tercer trimestre de 2026. Cálculo de 5sigmas. Los tramos representan el aumento del gasto, en millones de pesos mexicanos.</p></div>

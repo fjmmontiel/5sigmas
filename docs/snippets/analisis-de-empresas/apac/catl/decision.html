@@ -1,0 +1,46 @@
+<div class="catl-decision" data-demo="catl-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.catl-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.pair {display:grid;grid-template-columns:1fr .44fr 1fr;align-items:center;text-align:center;margin:1.2rem 0}
+.pair div {border:2px solid var(--a);border-radius:8px;padding:.65rem .1rem;font-size:.81rem}
+.pair b {display:block;font-size:1.05rem}
+.pair div:last-child {border-color:var(--b)}
+.pair i {display:block;border-bottom:3px solid currentColor;transform:rotate(var(--turn))}
+.move {font-size:1.02rem;display:block;text-align:center}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+ fieldset:has(input[value="3"]:checked) .case3 {display:block}
+}
+[data-md-color-scheme="slate"] .catl-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>El margen visto desde cada negocio</h3>
+<p>De cada cien yuanes de ventas, ¿cuántos quedaron después del coste de ventas? Cambia de negocio para comparar los dos años.</p>
+<fieldset><legend>Margen bruto</legend>
+<label><input type="radio" name="catl-decision" value="0" checked><span>Grupo</span></label>
+<label><input type="radio" name="catl-decision" value="1"><span>Vehículos</span></label>
+<label><input type="radio" name="catl-decision" value="2"><span>Almacenamiento</span></label>
+<label><input type="radio" name="catl-decision" value="3"><span>Materiales y reciclaje</span></label>
+<div class="case case0"><div class="pair"><div>2024<b>24,44 %</b></div><i style="--turn:-18deg"></i><div>2025<b>26,27 %</b></div></div>
+<strong class="move">+183 puntos básicos</strong></div>
+<div class="case case1"><div class="pair"><div>2024<b>23,94 %</b></div><i style="--turn:18deg"></i><div>2025<b>23,84 %</b></div></div>
+<strong class="move">-10 puntos básicos</strong></div>
+<div class="case case2"><div class="pair"><div>2024<b>26,84 %</b></div><i style="--turn:18deg"></i><div>2025<b>26,71 %</b></div></div>
+<strong class="move">-13 puntos básicos</strong></div>
+<div class="case case3"><div class="pair"><div>2024<b>10,51 %</b></div><i style="--turn:-18deg"></i><div>2025<b>27,27 %</b></div></div>
+<strong class="move">+1676 puntos básicos</strong></div>
+</fieldset>
+<p class="source">Informe anual 2025 de CATL, PDF pág. 34. Cien puntos básicos equivalen a un punto porcentual. El grupo incluye otras actividades.</p></div>

@@ -55,6 +55,16 @@ El segmento de automoción generó 2,78 billones de yenes de resultado operativo
 
 {{ include_html("snippets/analisis-de-empresas/apac/toyota/segmentos.html", anim_shell="on") }}
 
+### El dinero que sí figura en las cuentas
+
+En la [presentación del cierre de marzo de 2026](https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_en.pdf#page=29), Toyota sitúa la inversión de capital en 2,39 billones de yenes. Un año antes eran 2,13 billones. Con las cifras sin redondear, el aumento fue de 255.800 millones de yenes. Es fácil imaginar unos cuantos ordenadores dentro de ese incremento. Atribuírselo a la automatización obligaría a identificar los activos que se pusieron en servicio y los equipos a los que sustituyeron.
+
+La misma tabla permite seguir el esfuerzo en I+D. Pasó de 1,33 a 1,52 billones de yenes en un año. Importa leer la nota seis. Toyota recoge aquí los desembolsos asociados a la actividad investigadora y de desarrollo del periodo, con un criterio distinto del que aplica a los costes de I+D de la cuenta de resultados consolidada. Sumar las dos series contaría parte del esfuerzo dos veces.
+
+En la [actualización del segundo trimestre del ejercicio siguiente](https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_en.pdf#page=37), el grupo proyectó 2,3 billones de yenes de inversión de capital y 1,6 billones de I+D para el año que acabaría en marzo de 2027. Ambas previsiones podrían cumplirse con un gasto creciente en visión artificial o con uno decreciente. Incluso un cambio en el régimen de compra de cámaras y licencias alteraría dónde buscar el coste.
+
+Para reconstruir la inversión en Miyoshi empezaría por los partes de trabajo. ¿Cuántas horas se dedicaron a seleccionar piezas de muestra? ¿Cuántas a conseguir que la máquina recibiera la señal a tiempo? Alguien con nómina de Toyota puede hacer ambas tareas sin que llegue una factura específica. El coste para la fábrica incluye el trabajo de calidad que esa persona tuvo que aplazar o delegar.
+
 ## Qué ocurre entre el ordenador y la máquina
 
 Furutani llevaba más de diez años de experiencia en ingeniería de producción antes de pasar a calidad. Okuyama explica por qué ese conocimiento importaba. Una vez preparado un modelo de inspección visual, había que conectarlo a equipos que ya estaban funcionando. Entre ambos podían trabajar con el cableado, el programa que conectaba los componentes y los criterios de calidad. [Relato de Furutani y Okuyama en Toyota Times](https://toyotatimes.jp/en/spotlights/1091.html).
@@ -64,6 +74,16 @@ Imaginemos una cámara que revisa una marca en piezas metálicas. En la mesa de 
 {{ include_html("snippets/analisis-de-empresas/apac/toyota/camara.html", anim_shell="on") }}
 
 En este ejemplo de 5Sigmas pasan mil piezas por la cámara, veinte de ellas defectuosas. El sistema detecta dieciocho y envía a revisión otras doce que estaban bien. Un inspector recibe treinta piezas. Si un cambio en la iluminación reduce las falsas alarmas a cuatro y conserva las dieciocho detecciones, el inspector recibe veintidós. Las dos piezas defectuosas que escapan al control siguen siendo el problema más importante.
+
+### El último intervalo del turno
+
+Un equipo de calidad que acepta treinta revisiones por hora puede tener motivos para rechazar una cámara que genera exactamente treinta avisos por hora. Basta con que la máquina trabaje por lotes. La salida de una cesta de piezas recién tratadas puede concentrar diez dudas en un minuto. Mientras se resuelven, alguien tiene que saber dónde guardar las piezas y cómo evitar que vuelvan por error al flujo ordinario.
+
+{{ include_html("snippets/analisis-de-empresas/apac/toyota/decision.html", anim_shell="on") }}
+
+La primera tanda de quince ocupa al inspector durante media hora. Si recibe tres piezas nuevas cada diez minutos a partir de entonces, en una hora consigue ponerse al día. Invertir el orden de las tandas deja diez piezas para el turno siguiente. El efecto puede llegar hasta expediciones si el cliente necesita una de esas diez para completar el pedido del día.
+
+Probaría primero a escalonar la descarga de dos máquinas que comparten inspector. Es una alternativa barata si ambas admiten un pequeño desfase. Puede salir muy cara si una de ellas debe esperar con el producto caliente. Al diseñar la prueba pediría a producción el límite de espera de cada operación y a logística la hora a la que se cierra el último envío.
 
 ## Qué ocurre después de encontrar la anomalía
 
@@ -77,6 +97,14 @@ Una mejora duradera puede reducir incluso la cantidad de ejemplos nuevos disponi
 
 Un hallazgo temprano puede ahorrar un desmontaje aunque el número de defectos descubiertos antes de la entrega se mantenga. Seleccionaría una familia de piezas, seguiría sus órdenes de retrabajo y agruparía el coste por etapa de detección. Si solo se adelanta la corrección, atribuiría al proyecto la diferencia entre ambos costes de reparación. El precio íntegro del vehículo sobrevaloraría el efecto.
 
+### Qué puede ver el sensor
+
+En las plantas de [Misuri y Tennessee](https://pressroom.toyota.com/a-legacy-built-with-care-5-quality-checks-across-toyotas-u-s-manufacturing-plants/), Toyota utiliza escáneres de tomografía de uso médico para observar piezas de aluminio fundido. La imagen tridimensional permite buscar aire atrapado dentro del material. Una foto impecable de la superficie podría llevar al equipo a dar por buena una pieza con esa clase de defecto. Añadir ejemplos de superficies bien iluminadas al entrenamiento dejaría intacto el problema.
+
+Hay una hipótesis interesante para una planta que ya dispone de ambos instrumentos. Tal vez una combinación de temperatura de colada, tiempo de enfriamiento y aspecto externo permita decidir qué lotes conviene investigar primero. Para comprobarla haría falta conservar el identificador de cada pieza hasta la tomografía. Mezclar dos cavidades de un mismo molde puede borrar la relación que se intenta encontrar.
+
+Reservaría parte del tiempo de escáner para una muestra aleatoria de las piezas que el sistema considera seguras. Dejar que la propia recomendación elija todos los casos que se examinan a fondo crea una ilusión de mejora. La fábrica encontrará más defectos por hora de escáner y perderá la posibilidad de estimar cuántos está dejando pasar. Para autorizar un cambio de control hacen falta ambas cifras.
+
 ## Lo que viaja de una fábrica a otra
 
 El equipo de Miyoshi creó un espacio para realizar pruebas. La comunidad que surgió de ese esfuerzo, D-ROOM, contaba con 18 espacios físicos cuando Toyota publicó el reportaje. Sus miembros comparten equipos, experiencias y problemas de conexión. En una consulta que recoge el artículo, una dificultad técnica recibió 79 respuestas. Una respuesta útil puede evitar que otro equipo repita días de diagnóstico. [Origen de D-ROOM y actividad de la comunidad](https://toyotatimes.jp/en/spotlights/1091.html).
@@ -85,9 +113,27 @@ El equipo de Miyoshi creó un espacio para realizar pruebas. La comunidad que su
 
 Para saber qué se puede trasladar a la cuarta línea, separaría las horas de desarrollo común de las que requiere instalar y mantener el sistema en cada puesto. Compararía los defectos que se escapan, las falsas alarmas y los minutos que pierde la línea durante los ajustes. El resultado que buscaría es una nueva instalación con menos trabajo de integración y el mismo nivel de exigencia en la inspección.
 
+El [relato de los fundadores](https://toyotatimes.jp/en/spotlights/1091.html) permite fechar varios costes que una fábrica nueva quizá se ahorre. En 2019 consiguieron parte de una sala de reuniones y montaron una red separada. Okuyama recuerda más de cien correos solo para las autorizaciones. A la siguiente planta puede resultarle tan valioso disponer del diseño de conexión ya revisado por seguridad como tener acceso al modelo entrenado.
+
+Los ingenieros recuerdan que llegaron a plantearse si podrían resolver el problema por menos de diez mil yenes con una Raspberry Pi. Esa cantidad expresa una aspiración de coste en una fase exploratoria. Compararla con la oferta de cien millones equivale a valorar el encargo de poner en marcha tres instalaciones por el precio que se esperaba pagar por una parte del montaje.
+
+El primer chat abierto reunió a unas quinientas personas. La migración de Toyota a Teams en 2020 dio a D-ROOM canales propios. En 2022 el espacio pasó a formar parte de la división que impulsa la transformación digital. Con ese recorrido se entiende quién podría asumir un trabajo poco vistoso y decisivo para la cuarta línea, retirar de circulación las instrucciones que han quedado obsoletas.
+
 ## El útil que no aparece en la demostración
 
 Una plataforma de inspección como AION, descrita por [Foxconn Industrial Internet](https://panel.fii-foxconn.com/m/xwzx/226.html), ofrece herramientas para desplegar modelos. La cuarta línea de Toyota plantea otra pregunta. ¿Cuánto costaría presentar cada pieza con la misma orientación? Una guía mecánica puede reducir la variación de entrada y simplificar la tarea del modelo. El equipo que pide presupuesto debería poder comparar la guía sola, el modelo solo y los dos juntos.
+
+En otra fábrica de Toyota, una [línea de motores](https://toyotatimes.jp/en/spotlights/159.html) ofrece un precedente para esa comparación. Un útil permite comprobar que ningún cuerpo extraño impida girar al cigüeñal. Según el equipo, la máquina convencional costaba unos veinte millones de yenes. Un dispositivo mecánico de tipo *karakuri* resolvió la comprobación por una fracción de ese importe. Toyota no publica allí un porcentaje de ahorro que podamos aplicar a Miyoshi.
+
+La prueba económica que haría con la guía consiste en introducir una nueva referencia de pieza. ¿Cuánto tarda el taller en mecanizar una guía distinta, quién certifica el ajuste y cuántos días necesita compras para que llegue el material? Una familia de productos estable favorece el útil barato. Con cambios frecuentes de geometría, el tiempo de adaptación empieza a pesar más que el precio de compra.
+
+### El coche de BMW que necesita otro recorrido
+
+En [Regensburg, BMW](https://newsroom.bmwgroup.com/global/automated-surface-processing-at-bmw-group-plant-regensburg---trio-of-digital-paint-shop-processes/) proyecta franjas blancas y negras sobre la carrocería pintada. Las cámaras observan cómo se deforma el reflejo para localizar pequeñas irregularidades. Con esas coordenadas, los robots pueden tratar puntos distintos en cada coche. La planta describe hasta mil vehículos al día en la etapa de acabado. Incluso con un solo color y un solo modelo podría haber mil recorridos diferentes.
+
+La comparación útil para Toyota consiste en seguir una coordenada. Sobre una carrocería, el dato permite dirigir una herramienta al punto que hace falta retocar. En una pieza pequeña puede bastar un mecanismo que la desvíe a una bandeja. Pagar por localizar el defecto al milímetro tendría sentido si el taller de recuperación pudiera aprovechar esa precisión para reparar más piezas o hacerlo en menos tiempo.
+
+Toyota incluye una plataforma de control de fábrica entre las capacidades que destaca en su [exposición sobre robótica](https://toyotatimes.jp/en/toyota_news/toyota_technology_day/002.html). Para saber qué aporta en esta aplicación pediría una demostración al cambiar de cámara. Si se conservan las coordenadas físicas, la identificación de cada pieza y la orden de desvío, el taller podría cambiar de proveedor con menos horas de validación. Queda por demostrar esa compatibilidad en el puesto concreto.
 
 ## El coste de detener la cuarta línea
 
@@ -97,10 +143,26 @@ Supongamos que la herramienta interna exige una parada para instalarse y que el 
 
 Con 52 horas brutas sobran 1,8 millones. Una instalación que ocupe doce horas productivas consumiría todo el excedente. Hacerla coincidir con una parada ya prevista cambiaría la rentabilidad sin modificar una sola predicción.
 
+### Qué hora vale 150.000 yenes
+
+El responsable de planificación puede resolver la duda con las órdenes de fabricación. Para cada parada evitada, buscaría el turno extraordinario que se habría contratado, la fecha en que podía cancelarse y la última hora para avisar al personal. Recuperar la capacidad el jueves puede llegar demasiado tarde si el miércoles ya se había garantizado el pago del sábado. La fábrica gana margen para cumplir el pedido y sigue soportando la nómina.
+
+Si solo treinta de las 52 horas evitan realmente ese coste, el beneficio directo baja a 4,5 millones de yenes. Faltan 1,5 millones para cubrir los seis millones del ejemplo incluso con la instalación en una parada programada. Las 22 horas restantes podrían justificar el proyecto si permiten aceptar un pedido adicional con más de 1,5 millones de margen de contribución y existe capacidad en el resto del recorrido.
+
+Tomaría una precaución con esa última cuenta. Si el mismo pedido explica el turno que se evitó y la venta que se intenta atribuir a la cámara, la comparación correcta enfrenta dos maneras de servirlo. El margen de la venta existe también en el escenario en que Toyota paga el sábado. Solo para un pedido que hubiera rechazado por falta de capacidad computaría el margen adicional.
+
 ## Quién cuida las imágenes de referencia
 
 El equipo de calidad conservaría piezas aceptables y defectuosas de cada proveedor. Después de sustituir una lámpara comprobaría qué imágenes dejaron de ser representativas antes de encargar un nuevo entrenamiento. El responsable de mantenimiento documentaría el cambio y su fecha para explicar cualquier salto en la tasa de avisos.
 
+Una pieza discutida ofrece una prueba sencilla de gobierno. El operario anota por qué la apartó, el especialista decide si cumple la especificación vigente y el equipo que entrena la cámara recibe la resolución junto con la versión del plano. Si mañana se relaja la tolerancia dimensional, la imagen sigue siendo válida. Lo que cambia es la decisión que se espera reproducir al observarla.
+
+Antes de conectar el desvío automático ensayaría un fallo de comunicación. Haría pasar dos piezas de prueba identificadas, una buena y otra defectuosa, retrasando la respuesta correspondiente a la primera. Si la máquina aplica esa respuesta a la segunda, una clasificación acertada acaba liberando la pieza equivocada. Dejaría en manos de calidad la autorización para reanudar el proceso una vez reconciliadas las piezas en tránsito.
+
 ## El valor acumulado de D-ROOM
 
 Mediría las horas que otra fábrica necesita para reproducir el montaje sin desplazar a sus creadores. Si la cuarta planta hereda código, planos y ejemplos pero sigue necesitando al equipo original seis meses, el conocimiento más escaso todavía viaja con las personas.
+
+La decisión de extender el sistema dependería de lo que encuentre esa planta. Si reproduce la instalación durante el mantenimiento previsto y consigue cancelar turnos, publicaría el diseño con el rango de piezas probado y las horas de asistencia que consumió. Si gana velocidad pero acumula trabajo en inspección, dedicaría el siguiente presupuesto al puesto de revisión antes de encargar otra cámara.
+
+Hay un tercer resultado que merecería circular entre los dieciocho espacios. Quizá al probar el montaje se descubra que basta con cambiar la guía y trasladar una lámpara. El siguiente equipo debería poder recuperar esa conclusión al buscar el modelo de cámara. Ahí reside una ventaja que un recuento de implantaciones de IA dejaría fuera, aprender en Miyoshi qué compras pueden ahorrarse las demás fábricas.

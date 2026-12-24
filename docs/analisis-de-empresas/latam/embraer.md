@@ -47,6 +47,14 @@ Al cierre del tercer trimestre de 2026 la [cartera de Embraer](https://www.embra
 
 Un derecho puede justificar reservar capacidad del proveedor si el plazo de fabricación es largo. Hacer un pedido irrevocable de piezas específicas del cliente es otra apuesta. Para decidirla habría que saber si se pueden instalar en otra configuración, cuánto cuesta cancelar y hasta qué fecha se conserva el turno de fabricación. El comunicado no detalla los términos de aprovisionamiento de esos aviones. El cambio contractual muestra qué información debe llegar al planificador.
 
+### La plataforma que ya estaba en compras
+
+Un año antes de presentar Smart Planning, Embraer [dio por terminada la implantación de ONEChain](https://www.embraer.com/media-center/en/?detail=14879&mediatype=NEWS). En noviembre de 2024 explicó que había reunido en una plataforma las operaciones con proveedores y socios. Si un comprador se enteraba antes de un retraso porque la confirmación del proveedor llegaba directamente al sistema, ya había una fuente de mejora previa al anuncio del modelo predictivo.
+
+Para medir la aportación posterior reconstruiría tres fechas en el mismo pedido. ¿Cuándo podía ver el comprador el primer indicio de retraso en los datos compartidos? ¿Cuándo emitió la alerta el panel? ¿Cuándo cambió la orden? Una semana de ventaja en la predicción puede desaparecer si el comprador solo tiene autorización para cambiar las cantidades en la reunión mensual con el proveedor.
+
+El [informe de 2024 depositado en la SEC](https://www.sec.gov/Archives/edgar/data/1355444/000119312525069283/d914513d20f.htm) explica el interés de Embraer en que sus socios asuman la responsabilidad de sistemas completos. Compartir el desarrollo reduce las necesidades de inversión del fabricante y el número de proveedores directos por producto. También cambia qué información puede ver compras. Un conjunto puede aparecer confirmado aunque al socio todavía le falte una pieza de su propio proveedor.
+
 ## La fecha importa tanto como la cantidad
 
 La lista de materiales indica qué hace falta para un modelo y una configuración. El calendario de montaje añade para cuándo se necesita. Dos piezas idénticas en el inventario pueden estar reservadas para pedidos de clientes distintos. Una tercera puede estar en el muelle a la espera de que se compruebe su documentación.
@@ -59,6 +67,12 @@ Hay un límite a lo que puede resolver el comprador. Si los dos juegos necesitan
 
 {{ include_html("snippets/analisis-de-empresas/latam/embraer/tercera.html", anim_shell="on") }}
 
+Para un conjunto de ese tipo pediría al socio el último hito de fabricación completado y el tiempo que suelen consumir las pruebas restantes. Dos proveedores pueden mantener el viernes como fecha de entrega, aunque uno tenga el equipo embalado y otro espere el resultado de un ensayo. La diferencia es útil si el comprador todavía puede reservar un transporte o intercambiar dos turnos de montaje.
+
+En el [20-F de 2025](https://www.sec.gov/Archives/edgar/data/1355444/000162828026021824/erj-20251231.htm), Embraer cifra en el 73,7 % del coste de producción consolidado de aviación comercial, ejecutiva y defensa y seguridad los materiales y equipos adquiridos a socios de riesgo compartido y otros proveedores principales. La cifra explica el interés por anticiparse a sus incidencias. Para acotar el beneficio económico haría falta saber qué compras permiten cambiar la fecha y cuánto cuesta hacerlo.
+
+Hay una segunda fecha que pediría al proveedor, la última a la que acepta una modificación sin penalización. Si dos alertas anticipan el mismo coste de retraso, atendería primero aquella cuya ventana gratuita se cierra esa tarde. Un informe ordenado solo por importe de la pieza podría dejar pasar una oportunidad de mover una entrega sin pagar un dólar adicional.
+
 ## Quién puede liberar una reserva
 
 Un aviso debería mostrar qué avión pierde prioridad si el comprador acepta la sugerencia. Imaginemos que un cliente retrasa la recepción de una aeronave ya montada. Su pieza de repuesto podría parecer disponible en el sistema, aunque el contrato exija entregarla con el avión. Para reasignarla pediría a planificación que identificase el pedido afectado y a la persona responsable del contrato que confirmase el permiso de uso. La aprobación técnica de una referencia alternativa seguiría un circuito independiente.
@@ -67,6 +81,14 @@ La [guía de evaluación de proveedores](https://www.embraer.com/media/ut4dt50b/
 
 Conservaría tres fechas en el historial de cada lote. La primera es la comprometida por el proveedor. La segunda es la que necesitaba el montaje al confirmar la compra. La tercera es la liberación efectiva tras la recepción. Si la primera y la tercera coinciden pero la necesidad se adelantó, penalizar al proveedor empeoraría el dato con el que se entrena la próxima previsión.
 
+### La misma referencia en un avión que ya vuela
+
+En posventa, [Embraer ofrece un programa compartido de componentes reparables](https://embraer.com/commercial-aviation-service-support/parts-solution/en/). El cliente puede apoyarse en piezas disponibles mientras se gestiona una reparación. La decisión de prestar una unidad depende de cuántos componentes volverán del taller a tiempo para atender al siguiente operador. En montaje interesa qué avión queda completo. En el programa de repuestos interesa también cuándo se recuperará la unidad retirada.
+
+En 2019 [Airbus anunció el desarrollo de su servicio por hora de vuelo conectado a Skywise](https://www.aircraft.airbus.com/en/newsroom/press-releases/2019-06-airbus-services-launches-fhs-powered-by-skywise). Planteó unir la identificación de una necesidad con la entrega y la instalación del componente. El punto de comparación útil para Embraer está al final de esa secuencia. Un paquete entregado en el aeropuerto puede cumplir el plazo logístico y llegar después de que termine el turno del equipo autorizado para instalarlo.
+
+Mantendría separados los derechos de uso del inventario de fábrica y del comprometido con operadores. Que el sistema encuentre una pieza físicamente cerca del montaje puede abrir una consulta. La respuesta depende de la titularidad, la configuración aprobada y las obligaciones con el cliente que financió su disponibilidad. Una reserva liberada sin comprobar esos tres puntos puede trasladar un retraso de producción a la flota de otro cliente.
+
 ## La prueba del flete urgente
 
 Supongamos que adelantar el envío cuesta 1.200 dólares y que evitar un día de retraso del lote ahorra 800 dólares de costes variables. Con un día recuperado se pierden 400 dólares. Con dos se ganan 400. La cuenta cambia de signo por una sola jornada. Habrá que confirmar que el ahorro corresponda a recursos que realmente se pueden reasignar.
@@ -74,6 +96,10 @@ Supongamos que adelantar el envío cuesta 1.200 dólares y que evitar un día de
 {{ include_html("snippets/analisis-de-empresas/latam/embraer/flete.html", anim_shell="on") }}
 
 Para evaluar la predicción reconstruiría el plan de compras disponible cada lunes. Ocultaría los cambios que entraron después, incluida la fecha real de recepción. Compararía los avisos con las decisiones que tomó el equipo y registraría también los envíos urgentes que se pagaron para acabar dejando una caja en el almacén.
+
+El flete ofrece una oportunidad de medir el coste de una falsa alarma. Si el proveedor avisa de que la pieza B viaja antes de lo previsto y la alerta sigue activa, preguntaría hasta qué hora puede anularse la recogida urgente. Mientras exista esa posibilidad, una actualización a tiempo tiene un valor máximo de 1.200 dólares en el ejemplo. Cuando el transportista ya ha salido, la misma información vale menos.
+
+Distinguiría por eso la calidad de la primera recomendación de la capacidad para retirarla. Guardaría las cancelaciones sin coste, las que devengaron una tarifa parcial y las que llegaron tarde. Un modelo que avise de más incidencias puede resultar rentable si el equipo consigue cancelar a tiempo las precauciones innecesarias. El contrato de transporte define cuánto cuesta equivocarse pronto.
 
 ## Cuánta certeza comprar por 1.200 dólares
 
@@ -85,6 +111,10 @@ Estimaría esa probabilidad sobre expedientes similares cerrados antes de decidi
 
 Compraría tiempo de otra forma si el problema se repite. Mantener una unidad extra de una pieza reutilizable durante un año puede costar menos que varias expediciones urgentes. En la comparación incluiría el coste financiero, el almacenamiento y la pérdida si cambia la configuración. Para una referencia que solo sirve a un cliente y está a punto de cambiar de versión, ese último término podría decidir la compra.
 
+Para poner precio a la pieza de reserva usaría los plazos del programa que todavía puede consumirla. Si faltan seis meses para que deje de montarse esa variante, el periodo disponible para recuperar el dinero es corto. Compras debería recibir una alerta cuando se cancela la última orden compatible aunque el valor del inventario agregado apenas cambie. La siguiente salida podría requerir negociar una devolución al fabricante.
+
+La política contable de Embraer ayuda a concretar el riesgo. Para existencias ordinarias considera la falta de movimiento durante más de dos años junto con la ausencia de uso previsto en producción. También contempla pérdidas esperadas por exceso. En repuestos aplica un criterio específico que incorpora obsolescencia técnica o inactividad superior a dos años. El comprador puede actuar mucho antes de que se alcance ese plazo.
+
 ## La escala real de Embraer
 
 Embraer [entregó 244 aeronaves en 2025](https://www.embraer.com/media/4i2hiv1w/release_earnings_4q25_eng.pdf#page=5), frente a 206 en 2024. Las entregas de 2025 incluyen 155 aviones ejecutivos, 78 comerciales y 11 de defensa. En el cuarto trimestre salieron 91 aeronaves. El calendario de compras tiene que absorber tanto esa concentración como las diferencias de configuración.
@@ -93,14 +123,36 @@ Embraer [entregó 244 aeronaves en 2025](https://www.embraer.com/media/4i2hiv1w/
 
 En sus [previsiones para 2026](https://www.embraer.com/media/4i2hiv1w/release_earnings_4q25_eng.pdf#page=3) la compañía contemplaba entregar entre 80 y 85 aviones comerciales. Es un objetivo de producción. Para saber cuánto aporta Smart Planning buscaría otra serie, los juegos completos disponibles al inicio de cada turno, junto al inventario inmovilizado y el coste de los portes urgentes. Tener todo a tiempo resulta poco informativo si se ha comprado dos veces cada pieza.
 
+### Qué había en los 3.267 millones de inventario
+
+El [balance publicado con los resultados de 2025](https://www.embraer.com/media/4i2hiv1w/release_earnings_4q25_eng.pdf#page=20) contiene tres fotografías de las existencias. Tomando septiembre como inicio, la fábrica parece haber liberado una cantidad considerable de capital en tres meses. Si se compara con el cierre del año anterior, el sentido de la variación se invierte. Es un problema para cualquiera que intente medir el resultado de un panel anunciado en diciembre usando solo el trimestre del lanzamiento.
+
+{{ include_html("snippets/analisis-de-empresas/latam/embraer/decision.html", anim_shell="on") }}
+
+La nota de existencias del 20-F permite reconstruir buena parte del incremento anual. Las materias primas netas crecieron de 1.218 a 1.356,1 millones de dólares. Los productos en curso pasaron de 840,9 a 995,4 millones. Las dos variaciones suman 292,6 millones, alrededor del 88 % del incremento neto de 331 millones. El material todavía en tránsito, por el contrario, bajó de 163,2 a 132,2 millones.
+
+Otro cambio merece una conversación con los proveedores. Los anticipos incluidos en esa nota subieron de 39,1 a 82,4 millones de dólares. Si un fabricante de componentes exige cobrar antes para garantizar una fecha, Embraer puede proteger el programa de entregas a costa de adelantar caja. Comprobaría qué parte del incremento tiene esa explicación y qué pedidos recibieron prioridad a cambio del pago.
+
+La partida de producto terminado apenas cambió, de 76,8 a 77,1 millones. Sin embargo, pasó de siete a diez aviones. La tabla muestra tres Ipanema al cierre de 2025 frente a ninguno el año anterior y mantiene las cantidades de los cuatro modelos Phenom y Praetor que enumera. Una diferencia de tres aeronaves puede tener un efecto contable pequeño por la mezcla de productos y el coste individual de los aparatos.
+
 ## Una fábrica que reparte mejor el trabajo
 
 En [los nueve primeros meses de 2026](https://www.embraer.com/media-center/en/?detail=32874&mediatype=NEWS) Embraer entregó 175 aeronaves frente a 153 un año antes. La empresa destacó el avance de sus iniciativas para distribuir la producción a lo largo del año. Esa explicación compite con la del algoritmo. Alisando la carga, una fábrica puede reducir los pedidos urgentes incluso con las mismas previsiones. Además, el total de nueve meses reúne distintas familias de aviones y la previsión de 80 a 85 se refiere solo a los comerciales.
 
 Compararía semanas con el mismo número de puestos de montaje previstos por programa. En una familia que acaba de adoptar el panel mediría horas de puesto vacío por falta de material. En otra con el mismo proveedor y una fecha de incorporación posterior repetiría la medición. Revisaría si las primeras mejoras aparecen antes del despliegue. También comprobaría que el programa nuevo no haya ganado piezas a costa del de comparación.
 
+### Qué inversión puede vincularse a Smart Planning
+
+Embraer declara en el 20-F de 2025 inversiones de capital por 167,9 millones de dólares en aviación comercial, ejecutiva y servicios y soporte. El informe detalla cómo incorpora al activo determinados costes de desarrollo de producto y las inversiones en instalaciones y equipos. La aplicación de compras carece de una partida individual en esa cifra. Aquarela y Embraer dan la duración del trabajo inicial y el volumen de información estudiado.
+
+En los [resultados del tercer trimestre de 2026](https://embraer.com/media-center/en/?detail=33864&mediatype=Not%C3%ADcias) la empresa comunicó 627,7 millones de dólares de flujo de caja libre ajustado sin Eve. Entre las razones mencionó los anticipos de clientes previos a la entrega. Para atribuir una mejora de tesorería al panel habría que separar esos cobros de los pagos a proveedores y medir qué plazos cambiaron tras una recomendación aceptada.
+
+Al contrato de desarrollo añadiría las horas de los compradores que validan las alertas y el coste de mantener actualizadas las conexiones. Una vez en marcha, mediría cuánto cuesta incorporar un nuevo proveedor con formatos distintos. Si la segunda familia de aviones puede utilizar los datos sin volver a conciliarlos a mano, el mismo ahorro por expedición financiará una parte mayor de la siguiente implantación.
+
 ## La decisión de compras al cierre del trimestre
 
 Ampliaría el panel si las horas perdidas caen de manera sostenida y se mantiene el capital inmovilizado por avión equivalente. Si mejora la disponibilidad a costa de adelantar todas las compras, trataría el resultado como una inversión en existencias y lo enfrentaría al coste de financiarla. Si las líneas siguen paradas aunque cada vez lleguen más avisos acertados, revisaría los contratos de capacidad y el tiempo de aprobación de cambios antes de pagar por un modelo nuevo.
 
 La prueba más exigente sería seguir la pieza que se decidió dejar en el almacén. En un buen sistema de planificación hay envíos que nunca se hacen porque alguien pudo demostrar a tiempo que el avión iba a esperar por otro motivo.
+
+Dejaría una última comprobación para finanzas. Cada vez que un comprador afirme que adelantó la entrega de un avión, seguiría el expediente hasta la aceptación del cliente. Puede que la fábrica ganara dos días y el cliente mantuviera su cita original. En ese caso contabilizaría el trabajo extraordinario evitado y los puestos de montaje que quedaron libres, y conservaría la fecha de cobro que realmente figura en la cuenta.

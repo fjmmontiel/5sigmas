@@ -49,6 +49,14 @@ Un ensayo de temperatura ilustra el trabajo previo. Una ficha puede indicar el c
 
 El segundo límite es la fecha del inventario. Si dos delegaciones consultan a la vez el mismo almacén pueden ver los mismos cien sacos. Para pasar de propuesta a compromiso haría falta confirmar una reserva y su caducidad. Guardar la hora de consulta permite explicar por qué una recomendación correcta a las nueve dejó de ser viable a las diez.
 
+### El precio de cambiar una especificación
+
+Al comprador de una pieza de plástico le interesa que el molde que ya ha pagado siga funcionando. Si una nueva resina se contrae de forma distinta al enfriarse, una tapa puede salir de la máquina con buen aspecto y encajar mal. Preguntaría al cliente cuánto espacio admite entre tapa y carcasa y qué revisión del plano forma parte de su pedido antes de mostrarle un precio.
+
+La primera entrega de una nueva referencia puede requerir un lote de prueba, horas de máquina y la firma de un cliente del propio comprador. Una rebaja de un euro por saco ahorra cien euros en el pedido de apertura. Si aprobar la alternativa cuesta 600 y los demás costes se mantienen, harán falta seis pedidos iguales para recuperar el trabajo. El volumen de repetición cambia el orden de las ofertas.
+
+La herramienta podría ahorrar más tiempo al recuperar una aprobación antigua que al encontrar otro proveedor. Buscaría pedidos ya aceptados por ese cliente, la fábrica de origen, los aditivos declarados y la vigencia del permiso. Una autorización para fabricar una carcasa exterior en una planta difícilmente resuelve por sí sola el uso del mismo material en una pieza interior que trabaja a otra temperatura.
+
 ## Dos caminos para una carcasa usada
 
 En [el acuerdo con Daikin de julio de 2026](https://www.itochu.co.jp/en/news/press/2026/260709.html), ITOCHU prevé conectar la recogida de equipos comerciales de aire acondicionado usados con el reciclaje y la reincorporación de materiales a los productos. Los socios incluyen las resinas interiores y exteriores entre las familias que aspiran a recuperar progresivamente. Es un plan industrial que ampliaría la información necesaria para vender esos materiales.
@@ -56,6 +64,16 @@ En [el acuerdo con Daikin de julio de 2026](https://www.itochu.co.jp/en/news/pre
 En [ARChemia](https://www.itochu.co.jp/en/csr/environment/pollution_prevention/index.html) aparece otra ruta. ITOCHU describe la colaboración para suministrar a Resonac una mezcla sólida de textiles y plásticos usados destinada a fabricar productos químicos, entre ellos amoniaco bajo en carbono. La expresión «plástico recuperado» podría devolver ambos proyectos en una búsqueda. Para quien necesita moldear una carcasa nueva son propuestas radicalmente distintas.
 
 Ninguno de esos anuncios demuestra que los proyectos utilicen el buscador. Los usaría para ensayar qué hace cuando el destino industrial importa más que la semejanza de los términos. Una respuesta útil excluiría la materia prima incompatible y permitiría al comercial explicar la exclusión a partir del documento de origen.
+
+### La forma de entrega también decide quién compite
+
+En octubre de 2024 ITOCHU [comunicó una colaboración con Aquafil y Asahi Kasei](https://www.itochu.co.jp/en/news/news/2024/241029.html) centrada en materiales de resina para impresión 3D. Aquafil aporta la experiencia de su marca de nailon regenerado ECONYL. El anuncio menciona aplicaciones potenciales en automoción y aeronáutica por sus requisitos de resistencia mecánica y térmica. Para un vendedor, esa lista de usos es un punto de partida para buscar clientes.
+
+Antes de ofrecerlo a un taller pediría la identificación de la máquina, la forma de alimentación y un ensayo sobre la pieza impresa en la orientación que tendrá en servicio. Si la resistencia exigida se obtuvo con otro proceso, la consulta debería regresar al técnico. Ofrecer al cliente una muestra con un plazo de ensayo claro puede ser más útil que enviarle una oferta firme por cien sacos.
+
+Un competidor como [Mitsui presenta Circular PET](https://www.mitsui.com/solution/en/solutions/circular-pet-en) a clientes interesados en convertir botellas usadas en materia prima para nuevas botellas. La instalación de Tsuyama tiene capacidad para producir unas 25.000 toneladas anuales de resina reciclada y acepta también botellas desechadas de baja calidad. La amplitud de lo que puede recibir la fábrica es una ventaja comercial cuando cuesta reunir un flujo homogéneo de residuos.
+
+Desde el lado del comprador pediría el volumen de salida que puede entregarse con una especificación concreta durante ocho semanas seguidas. Una planta capaz de aceptar una mezcla amplia de entradas aún puede tener pocos lotes libres del color solicitado. Ahí competiría ITOCHU si consiguiera reunir varios proveedores aprobados y ofrecer una segunda fuente para cubrir una interrupción de suministro.
 
 ## Cuánto dura una oferta
 
@@ -67,6 +85,14 @@ El origen del material también puede formar parte del pedido. En 2023 [ITOCHU a
 
 En la prueba del comercial reservaría dos ofertas con la misma resina y distinta documentación por lote. Si el certificado cubre ochenta sacos del pedido de cien, el coste relevante incluye completar los veinte pendientes con otra partida y comprobar que el cliente admite dos lotes. La mejor oferta por kilo podría dejar de ser la mejor oferta entregable.
 
+### El cruce que tiene que hacer el almacén
+
+{{ include_html("snippets/analisis-de-empresas/apac/itochu/decision.html", anim_shell="on") }}
+
+La última opción deja veinte sacos impecablemente documentados en manos de otro comprador o aún pendientes de reserva. Al mismo tiempo, veinte de los que sí se han apartado carecen del respaldo solicitado. El envío inmediato se reduce a sesenta. Podría resolverse con un cambio de asignación dentro del almacén si el segundo cliente admite material sin esa documentación y autoriza el cambio.
+
+Un certificado emitido para todo un lote complica aún más la sustitución. Si el fabricante divide una expedición en dos, pediría registrar la cantidad que se ha asignado a cada entrega y el identificador de la que procede. La suma de los documentos que reciben los dos compradores debe poder reconciliarse con la cantidad certificada originalmente. Ese control permanece aunque ambas consultas se hayan resuelto en segundos.
+
 ## El precio de esperar seis días
 
 Volvamos al pedido inicial. Si se necesita el lote completo, la oferta de entrega única adelanta seis días la puesta en marcha. Imaginemos que cuesta 300 euros más y que cada día de espera supone 80 euros de coste evitable. Adelantar seis días vale 480 euros. El comprador conservaría 180 después del suplemento.
@@ -75,11 +101,19 @@ Volvamos al pedido inicial. Si se necesita el lote completo, la oferta de entreg
 
 La ventaja desaparece si la planta tiene cuatro días de trabajo alternativo y solo pierde dos. En ese caso evitaría 160 euros y pagaría 300. Tampoco tendría sentido pagar la prima si los ochenta sacos iniciales bastan para mantener la línea ocupada hasta el día diez. La restricción del cliente puede valer más que un aumento de precisión en la estimación del transporte.
 
+El día que la fábrica consigue dos entregas parciales, la cuenta cambia de nuevo. Supongamos que consume diez sacos diarios a partir de la mañana del día uno. Los ochenta primeros permiten trabajar hasta el final del octavo día. Si los veinte restantes entran antes del primer turno del día diez, solo falta material el noveno. La promesa de recibir los cien el cuarto día le haría esperar más para arrancar.
+
+El comercial puede entonces buscar diez sacos de emergencia para cubrir el hueco. Supongamos que puede reducir en diez la última entrega sin penalización. Si la parada cuesta ochenta euros, una expedición urgente que añada seis euros por saco y diez de transporte todavía deja diez de ventaja. Con un porte mínimo de treinta, la diferencia se vuelve negativa. Una búsqueda que admita completar un pedido pequeño puede tener más valor que otra rebaja sobre el lote completo.
+
 ## El capital que adelanta el intermediario
 
 También puede comprar el lote antes de recibir el pedido firme. Si adelanta 50.000 euros treinta días y financia la compra al 6 % anual simple, consume unos 247 euros de margen en un año de 365 días. Con una ventaja comercial de 180 euros, esa espera bastaría para perder dinero si el coste corre por cuenta del comerciante y la alternativa se cobra al contado.
 
 Son supuestos para negociar los plazos. Revisaría si el proveedor concede crédito, si existe anticipo del cliente y qué valor conserva el lote si aquel cancela. Una referencia estándar se puede vender a otro comprador. Un color desarrollado para una única carcasa puede terminar inmovilizado hasta la siguiente campaña.
+
+El plazo máximo que admite una ventaja de 180 euros se calcula con los mismos datos. Cada día de financiar 50.000 euros al 6 % cuesta unos 8,22 euros. Al pasar de 21 a 22 días el interés acumulado supera la ventaja. El campo decisivo para tesorería puede ser el día de cobro que el comprador acepta por escrito, incluso si todos los proveedores prometen idéntica fecha de llegada.
+
+Otra solución sería pagar solo por el derecho a retirar los sacos en una fecha. Antes de aceptar esa comisión comprobaría si el proveedor puede liberar el material sin previo aviso, si la prima se descuenta del precio al confirmar y si es posible trasladar la reserva a otro cliente. Una opción que permita cambiar de comprador protege mejor al comerciante cuando se cancela un pedido.
 
 ## Dos generaciones de automatización
 
@@ -91,9 +125,23 @@ Dividir 2,27 millones entre 26.000 da unas 87 horas por usuario y año. Es una c
 
 En otra aplicación, [ITOCHU describe la búsqueda de empresas para invertir](https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#page=25). Combina bases internas y datos externos para identificar candidatos, profundizar en el análisis y preparar documentación de aprobación. Ampliar el número de oportunidades examinadas puede incluso aumentar el trabajo total si el equipo decide estudiar más operaciones. Medir solo horas ahorradas penalizaría esa forma de usar el sistema.
 
+### Qué inversión en IA puede identificarse
+
+En enero de 2020 ITOCHU [anunció una inversión en Couger](https://www.itochu.co.jp/en/news/press/2020/200120.html), una empresa que desarrollaba IA y trabajaba, entre otras cosas, en el reconocimiento de gestos y expresiones. El planteamiento incluía facilitar acceso a clientes de la red comercial del grupo. Una participación de esa clase puede producir valor por la revalorización de la empresa y por el negocio que se origine en los canales de distribución.
+
+El [anuncio del sexto fondo de ITOCHU Technology Ventures](https://www.itochu.co.jp/en/news/press/2025/250331.html) en marzo de 2025 identifica otra inversión ya realizada en Sakana AI. En el mismo documento aparecen 16.100 millones de yenes de tamaño del fondo y 2.500 millones que ITOCHU se proponía aportar. Estos últimos representan alrededor del 15,5 % del capital comprometido. El importe de la participación en Sakana AI queda sin especificar.
+
+Para valorar el buscador de materiales abriría una cuenta distinta. Incluiría las conexiones con los almacenes, la lectura inicial de las fichas, las licencias y las horas que dedica calidad a resolver equivalencias dudosas. En los documentos citados falta el coste específico de esa aplicación. Los desembolsos de capital riesgo y las inversiones en instalaciones del segmento de energía y química dejarían esa pregunta sin respuesta.
+
+El [mensaje de Hiroyuki Naka en el informe integrado de 2026](https://www.itochu.co.jp/en/ir/doc/annual_report/online2026/cxomessage.html) indica cómo pretende la dirección sacar partido al tiempo liberado. Quiere reasignar personas a tareas que generen beneficio. Seguiría a los equipos que reciben esas horas. Si se emplean en recuperar solicitudes de clientes pequeños que antes quedaban sin respuesta, mediría la contribución de esos encargos después de entregarlos y cobrar las facturas.
+
 ## La firma que falta en la ficha
 
 Dejaría a calidad la aprobación de equivalencias y al responsable comercial la reserva y el precio. Si el fabricante modifica una ficha, volvería a abrir las ofertas pendientes que dependían del dato cambiado. Mediría el tiempo hasta avisar al comprador antes de que programe su línea. Recuperar una oportunidad perdida exige normalmente otra llamada. Recuperar una producción completa con la resina equivocada implica otra escala de coste.
+
+Un cambio en la ficha puede afectar a una sola propiedad o a todo el producto. Si el fabricante corrige la dirección de la oficina, una revisión manual de todas las ofertas generará trabajo inútil. Si cambia el grado de inflamabilidad declarado, pediría identificar incluso las ofertas ya aceptadas que todavía están en tránsito. La gravedad del cambio determina hasta dónde debe llegar el aviso.
+
+Almacén, calidad y ventas deberían poder reconstruir la decisión sin repetir la búsqueda. Conservaría la copia de la ficha que se usó, el fragmento que justificó cada equivalencia, la respuesta de inventario y la confirmación de reserva. Para un cliente que negocia un precio especial, limitaría la consulta de esa condición al equipo autorizado. Un precedente técnico puede compartirse sin revelar el descuento que recibió otro comprador.
 
 ## La cuenta del comerciante
 
@@ -106,3 +154,11 @@ Para evaluarlo repartiría solicitudes comparables entre vendedores con y sin bu
 {{ include_html("snippets/analisis-de-empresas/apac/itochu/ofertas.html", anim_shell="on") }}
 
 Si el sistema permite cotizar más referencias pero el margen entregado por hora cae, lo limitaría a identificar candidatos y dejaría la promesa de entrega al comercial. En el pedido de los cien sacos la mejor pregunta para cerrar la venta puede ser tan breve como «¿cuántos necesita el primer día?»
+
+### La filial que permite acercar la lupa
+
+La [presentación de resultados de mayo de 2026](https://www.itochu.co.jp/en/ir/financial_statements/2026/__icsFiles/afieldfile/2026/05/14/26_ended_02_e_1.pdf#page=30) ofrece una explicación comercial para la mejora de ITOCHU PLASTICS. Aumentaron las operaciones de envases y materiales electrónicos. En conjunto, el beneficio neto de química pasó de 33.700 a 42.300 millones de yenes. Energía y química en su totalidad registró una caída de 78.600 a 69.300 millones. La agregación oculta la dirección del cambio en la actividad que nos interesa.
+
+En el [semestre terminado en septiembre de 2026](https://www.itochu.co.jp/en/ir/financial_statements/2027/__icsFiles/afieldfile/2026/11/05/27_2nd_02_e.pdf#page=22), la contribución de ITOCHU PLASTICS pasó de 3.100 a 4.100 millones de yenes frente al mismo periodo anterior. La previsión anual figuraba en 6.400 millones. Cumplirla exactamente requeriría otros 2.300 millones en la segunda mitad, frente a los 2.700 millones que se deducen del ejercicio previo al restar 3.100 de 5.800 millones.
+
+Esa evolución da una base para investigar qué operaciones cambiaron. Separaría los contratos de envases que se renuevan cada año de los pedidos de una referencia electrónica nueva. En los primeros comprobaría si el cliente conservó el volumen y redujo las urgencias. En los segundos buscaría cuántos días transcurrieron desde la petición de muestra hasta el primer lote aceptado. La atribución al buscador empieza donde aparece una oferta que el vendedor habría perdido sin él.

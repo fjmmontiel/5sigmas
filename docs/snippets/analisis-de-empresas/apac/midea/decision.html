@@ -1,0 +1,45 @@
+<div class="midea-decision" data-demo="midea-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.midea-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.ramp {display:grid;grid-template-columns:repeat(3,1fr);gap:10px;font-size:.81rem;text-align:center;margin:1rem 0}
+.ramp div {align-content:end}
+.ramp i {display:block;background:var(--b);height:30px;border-bottom:1px solid var(--bg)}
+.ramp em {display:block;background:var(--a);height:var(--d)}
+.ramp b {display:block;padding:.2rem 0}
+.peak {border-top:1px solid currentColor;padding-top:.45rem;display:block}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .midea-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Dos pruebas en 45 minutos</h3>
+<p>Dos bancos consumen 40 kW cada uno durante un cuarto de hora. Mueve el segundo ensayo. El primero empieza a las diez.</p>
+<fieldset><legend>Inicio del segundo ensayo</legend>
+<label><input type="radio" name="midea-decision" value="0" checked><span>10:00</span></label>
+<label><input type="radio" name="midea-decision" value="1"><span>10:15</span></label>
+<label><input type="radio" name="midea-decision" value="2"><span>10:30</span></label>
+<div class="case case0"><div class="ramp"><div><b>160 kW</b><i></i><i></i><em style="--d:60px"></em>10:00</div><div><b>60 kW</b><em style="--d:45px"></em>10:15</div><div><b>100 kW</b><em style="--d:75px"></em>10:30</div></div>
+<strong class="peak">Máximo · 160 kW</strong>
+<div>Consumo total · 80 kWh</div></div>
+<div class="case case1"><div class="ramp"><div><b>120 kW</b><i></i><em style="--d:60px"></em>10:00</div><div><b>100 kW</b><i></i><em style="--d:45px"></em>10:15</div><div><b>100 kW</b><em style="--d:75px"></em>10:30</div></div>
+<strong class="peak">Máximo · 120 kW</strong>
+<div>Consumo total · 80 kWh</div></div>
+<div class="case case2"><div class="ramp"><div><b>120 kW</b><i></i><em style="--d:60px"></em>10:00</div><div><b>60 kW</b><em style="--d:45px"></em>10:15</div><div><b>140 kW</b><i></i><em style="--d:75px"></em>10:30</div></div>
+<strong class="peak">Máximo · 140 kW</strong>
+<div>Consumo total · 80 kWh</div></div>
+</fieldset>
+<p class="source">Ejemplo de 5sigmas. Escala de 0 a 160 kW. La carga del resto de la planta es de 80, 60 y 100 kW. Potencia constante en cada intervalo.</p></div>

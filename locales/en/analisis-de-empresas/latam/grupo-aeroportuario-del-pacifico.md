@@ -32,6 +32,18 @@ In [November 2026](https://www.sec.gov/Archives/edgar/data/1347557/0001171843260
 
 To plan a shift I would request crossings by direction in five-minute intervals. The monthly share can rise even as pressure eases on the busiest lane. Arrivals need only spread out across flights that previously landed together.
 
+### Direction of travel changes the shift
+
+The [bridge operator](https://www.crossborderxpress.com/tickets/) advertises round-the-clock service and quotes an average crossing time of fifteen to twenty minutes. That answers a different question from the one a passenger faces on reaching the terminal. After crossing, the traveler may have to check a bag, clear security and walk to the gate. I would separate those intervals from the start when managing queues.
+
+[GAP’s annual breakdown](https://www.sec.gov/Archives/edgar/data/1347557/000119312526161714/pac-20251231.htm) provides an initial split by direction. In 2025 there were 30,581 fewer crossings than in 2024. Looking only at that difference could suggest a lighter departure workload in Mexico for passengers arriving overland from the United States. The bridge figures show that flow grew by 1,050 passengers. The entire net decline came from the other direction.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/decision.html", anim_shell="on") }}
+
+In the direction of San Diego, an arriving aircraft carrying many bridge users can generate a concentrated wave. Toward departing flights in Tijuana, the flow also depends on when travelers choose to leave home. The same flight delay can shift the first wave and leave the second almost unchanged if passengers are already on their way.
+
+I would isolate days when two flights arrive within minutes of each other. From each actual arrival I would measure the lag before passengers bunch up at the bridge entrance. With that estimate the supervisor can request extra staff when the landing forecast changes. Waiting until travelers are visible in the queue leaves fewer minutes to act.
+
 ## What the sensor knows
 
 [Xovis offers AI features](https://www.xovis.com/solutions/airport) within its airport technology. GAP confirms the flow management installation. Identifying which parts of Tijuana’s calculation use AI would require the enabled features and the way the operator converts counts into forecasts. Dividing thirty people by three processed per minute already gives an initial ten-minute estimate.
@@ -40,6 +52,14 @@ A useful test would record that simple division and the system forecast as each 
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/error.html", anim_shell="on") }}
 
+### What it means to be in a queue
+
+In its [queue analysis product description](https://www.xovis.com/technology/queue-intelligence), Xovis explains how it identifies who belongs to each queue even in loosely structured areas. A terminal can have several kinds of waiting within a few meters. One passenger is looking for the right desk, two companions are holding a place and another group is crossing toward a café. Counting everyone inside a fixed area would mix all three behaviors.
+
+The useful definition depends on who receives the number. All three family members count when sizing the waiting area. To estimate desk transactions remaining, one might suffice if they share a booking and check bags together. I would label each measure with its unit and avoid dividing people by desk transactions without knowing typical party size.
+
+Another function the [vendor describes](https://www.xovis.com/technology/process-intelligence) connects counts and timings at successive stages. If check-in speeds up while the next checkpoint keeps the same capacity, the first measure improves before the second shows a problem. To decide whether to open another desk I would measure time from joining the first queue to clearing the final process the airport controls.
+
 ## Recognising a bad count
 
 Where two flows merge someone may stop to wait for family. Another person may leave and return through the same gate. I would separately check how many people cross a line and how many remain in the area. A counter can record every crossing accurately and overstate the number of distinct passengers awaiting service.
@@ -47,6 +67,10 @@ Where two flows merge someone may stop to wait for family. Another person may le
 For selected intervals I would make independent manual counts at the start and end. Subtract exits from the initial count and add entries. If the result diverges from the second count just after queue barriers move, I would review the area boundaries before attributing the change to a new demand pattern.
 
 [Xovis describes processing on the sensor](https://www.xovis.com/3d-sensors-and-data-privacy). For this installation I would also ask what the external platform receives, how long it retains it and which other systems have access. Area counts and time intervals are enough to check the queue. Linking an individual journey to a boarding pass would add little. A device description alone cannot establish airport-wide data practices.
+
+An audit that avoids retaining images can focus on intervals and zones. Two observers would independently count parties entering and leaving over five minutes. They would note any barrier movement or side entrance opening. Disagreements between observers would help locate places where even people disagree about who is waiting. I would start by redefining the queue boundaries there.
+
+On the public display I would show when the estimate was last updated. A five-minute signal outage coincides with twenty-five arrivals in the next example. Keeping an old estimate on screen as though it were current could send more people to the wrong place. During a prolonged outage I would withdraw the estimate and leave directions to staff in the hall.
 
 ## A lane that takes ten minutes to open
 
@@ -58,6 +82,16 @@ The same warning can produce different outcomes depending on staff location. If 
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/traslado.html", anim_shell="on") }}
 
+### Frankfurt looks ahead and Amsterdam takes bookings
+
+In [Frankfurt, Fraport described a trial](https://www.fraport.com/en/newsroom/press-releases/2021/q2-2021/travel-innovation-award-for-digital-transformation-in-the-frapor.html) using lidar sensors to reconstruct anonymous passenger movement in three dimensions. The aim was to predict security waits ten minutes ahead. It is a useful reference for Tijuana because the German airport’s proposed horizon matches the time needed to open the extra position in our example.
+
+The supervisor still has to decide whether to trust the alert. Spending four minutes confirming the warning and ten opening the position puts a ten-minute forecast four minutes behind. I would ask how long confirmation takes at peak times, when the shift manager can authorize the change directly and how many alerts prove unnecessary. Looking further ahead helps only if the forecast remains reliable.
+
+[Schiphol](https://www.schiphol.nl/en/timeslots/?lng=en&modal=timeslots) offers another lever. From three days before departure passengers can book a free fifteen-minute window to join a dedicated security queue with a QR code. The airport gets an advance signal for part of its demand. To adapt that idea to Tijuana I would first find out how accurately a family can commit to reaching the checkpoint after crossing the border.
+
+I would keep space open for travelers who miss their window because of a crossing delay. A reservation requiring punctuality from people with little control over processing time may bring everyone in too early. If more people sit near the entrance while the recorded queue time drops, part of the wait has simply moved outside the measured area.
+
 ## The cost of an eight-minute delay
 
 Consider congestion above the initial thirty people. With relief after ten minutes the extra queue grows from zero to twenty. An average of ten additional people for ten minutes makes a hundred passenger-minutes. Once the second lane opens the extra queue takes twenty minutes to disappear. That adds another two hundred passenger-minutes.
@@ -66,9 +100,15 @@ Consider congestion above the initial thirty people. With relief after ten minut
 
 With relief after two minutes the same calculation gives four additional passenger-minutes during the rise and eight during recovery. Opening eight minutes sooner avoids 288 passenger-minutes above the reference. The calculation assumes constant rates and staff available until the queue returns to thirty. No individual saves 288 minutes.
 
+The passenger-minute calculation has a geometric interpretation. At the example’s rates each minute of opening delay adds two people to the peak and requires two subsequent minutes of recovery. A five-minute delay adds ten people at the peak and the whole episode lasts fifteen minutes. The resulting triangle covers 75 extra passenger-minutes compared with 300 in the ten-minute case.
+
+That gives management a way to budget for a modest improvement. Going from ten minutes to five saves 225 passenger-minutes. Going from five to two saves another 63. If the first change requires moving staff and the second hiring another shift, I would evaluate them separately. The last part of the reduction may be both the most expensive and the one helping the fewest passengers.
+
 ## Who takes the wait in the other area
 
 If redeploying a member of staff leaves another twelve people waiting an average of twenty extra minutes elsewhere, 240 minutes are lost and the net gain is 48. At an incremental cost of 240 pesos each net minute saved costs five pesos. If the employee was already available, the same outlay divided by 288 falls to about 83 centavos. These are illustrative amounts. The location of reserve staff changes the economics.
+
+A favorable average can hide a poor result for people with little time to spare. Between two responses saving 48 net minutes, I would favor the one leaving fewer travelers with insufficient connection time. For the trial it would suffice to group flights by boarding window and measure the time needed to reach the gate from each area. I would avoid linking sensor paths to individual identities.
 
 ## Two airports and two decisions
 
@@ -78,6 +118,26 @@ According to [GAP’s filing with the SEC](https://www.sec.gov/Archives/edgar/da
 
 For Tijuana I would ask for cost per minute of waiting avoided at peak times, including additional staffing. I would also report the wait exceeded by just one in twenty passengers. That is where a line of thirty can end up costing someone a flight.
 
+### Which part of the budget can be identified?
+
+In its 2025–2029 development plan, [GAP announced over 11.4 billion pesos for Tijuana and Mexicali](https://www.aeropuertosgap.com.mx/es/comunicados-generales/4845-con-inversion-historica-gap-anuncia-ampliacion-de-los-aeropuertos-de-baja-california.html). It projected terminal building expansions of 47% and 23% respectively. The announcement covers two airports and five years. Assigning the figure to queue management would treat construction that adds floor space as a software budget.
+
+The 20-F reports 11.01 billion pesos of capital spending in Mexico during 2025. Projects included expansion of the transit processing building in Tijuana and work in Guadalajara, Puerto Vallarta, Bajío, Los Cabos and Mexicali. The resemblance to the Baja California plan can be misleading. One figure covers the Mexican network in one year and the other refers to two airports over five years.
+
+In Tijuana total revenue grew 35.6% in 2025. Counting only aeronautical and non-aeronautical services, the increase was 17.6%. The cost of improving concession assets rose from 394.8 million to 1,131.9 million pesos. Operating income grew by 291.5 million. Construction progress affects the accounts even while passengers continue using the same checkpoint.
+
+Specific investment would require invoices for sensors, communications, software and installation together with the maintenance contract. If construction forces the sensors to move, I would include recalibration and new reference counts. The cited documents leave that breakdown and the share attributable to AI open. The vendor’s product range also leaves the question of which modules GAP bought unanswered.
+
+The same filing lists twenty gates at Tijuana, ten equipped with boarding bridges, and thirteen remote boarding positions. When comparing days of similar traffic I would separate departures requiring transport to the aircraft. A short queue at the bus can turn into a long wait if the last passenger cannot board and has to wait for the next vehicle.
+
+Ahead of apron expansion I would ask gate planners for remote departures per half hour. If two flights use the same lounge, it helps to know whether the crowd consists of passengers still waiting for transport to the first aircraft or early arrivals for the second. Opening another entrance to the lounge has different consequences in each case.
+
+The decisive record would pair each bus departure time with its unused capacity. If buses leave full and passengers remain behind, I would test an extra vehicle next. If buses have space because screening releases passengers too late, additional staff in the terminal could solve the problem without a larger transport fleet.
+
 ## What supervisors should record
 
 I would retain the original forecast, call time, actual opening and time of queue recovery. If the prediction misses, revise the arrivals model. If it is right but the lane opens late, reposition staff. If the lane opens on time and the next checkpoint fills up, test a coordinated move. The same picture of a crowded terminal can call for three different investments.
+
+When an expanded area opens I would keep a separate series of results for several weeks. Walking distances, queue intersections and the time it takes staff to arrive can all change on the same day. The first measure I would review is the error in predicting when the queue will reach the level that triggers a call for help.
+
+If the timing forecast is good and the position still opens late, I would shift funding to staffing and training. If warnings come too early and leave desks idle while the next queue grows, I would review the activation criteria. To justify another sensor I would first look for an area where staff lose sight of passengers before congestion builds.

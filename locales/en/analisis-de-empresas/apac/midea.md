@@ -36,6 +36,18 @@ Imagine one shift makes a single product and the next alternates between two mod
 
 In the example, grouping six batches of two products cuts changeovers from five to one. At ten minutes per change that releases forty minutes. Before accepting the sequence I would check due dates, intermediate storage and spare capacity at the next station. Time gained at one machine can become a queue a few metres downstream.
 
+### When two tests run at once
+
+In its [2023 account of Jingzhou](https://hvac.midea.com/news/653458969518149.shtml), the building division combines a digital model of the facility with fault detection and diagnosis. Consider a high power alert. It might mean that a motor is starting to encounter too much resistance. It could also mean that two operators started their respective test benches right after the break. The electrician needs to tell the two cases apart.
+
+{{ include_html("snippets/analisis-de-empresas/apac/midea/decision.html", anim_shell="on") }}
+
+The best sequence keeps peak demand in the example at 120 kW. Delaying the second test further pushes the peak to 140 kW because it coincides with higher demand elsewhere. All three schedules use 80 kWh. Under a flat energy-only rate they would cost the same. Whether peak demand matters depends on the bill.
+
+Suppose part of the bill depends on the highest quarter-hour average demand recorded during the month. If another day already reached 155 kW, going from 160 to 120 in this window cuts the monthly peak by just five kilowatts, assuming every other interval stays below that level. Software that credits forty kilowatts of savings every morning will overstate the result.
+
+To recommend a test time I would connect the work orders at both benches to the shared meter. The orders tell us which appliance a customer is waiting for and when it must ship. The meter captures both tests and anything else that starts up nearby. Together they show whether holding a finished unit for fifteen minutes is worthwhile.
+
 ## What a new motor can do
 
 [Midea’s 2025 environmental report](https://www.midea.com/content/dam/midea-aem/id/2025-esg-report.pdf#page=26) describes three interventions that help interpret an energy dashboard. The group attributes annual savings of 100,000 kWh to upgrades on three fan systems at a dishwasher factory. It reports 600,000 kWh from replacing fifteen motors in Wuhu and another 140,000 kWh from moving to more efficient motors in Handan.
@@ -43,6 +55,14 @@ In the example, grouping six batches of two products cuts changeovers from five 
 These are separate sites and projects. They matter because they offer a concrete alternative for the digital budget. At a candidate plant I would ask maintenance for power curves on existing motors and a replacement quote. I would ask software engineers how many hours they could leave them off without affecting orders. The price per avoided kWh would help rank the purchases.
 
 If both go ahead, I would value switching off the new motor at its lower consumption. Using the old consumption twice would credit scheduling with electricity already saved by replacing equipment.
+
+### What if the operation disappeared?
+
+The [2024 report](https://www.midea.com/content/dam/midea-aem/id/2024-esg-report.pdf#page=19) describes a more radical solution in Hefei. The washing machine plant switched from spraying galvanized sheet to buying sheet with a color coating already applied. Midea estimates that removing the spray line cut annual carbon emissions by over 8,200 tonnes. The change affected sourcing, process engineering and safety.
+
+The plant can quickly identify equipment it stopped powering. Measuring savings across the full chain requires asking the supplier about its oven, sheet yield and shipping distances. The paint now travels with the metal. A scratch in transit might force the plant to scrap a surface it once would have painted after unloading.
+
+The case for digital investment shifts at that point. Optimizing oven start times loses its appeal once the oven leaves the plant. Checking sheet for defects on receipt and tracing each coil to its supplier become more valuable. Before approving a five-year software contract, I would check which operations the division plans to outsource.
 
 ## From productivity to staffing
 
@@ -52,11 +72,23 @@ For a line starting at a hundred units per hundred labour hours, a 52% productiv
 
 The second calculation assumes hours can be adjusted continuously. At a plant with minimum staffing per shift, operators may spend the freed time preparing the next batch or checking quality. Economic value depends on whether this avoids another shift, reduces rework or allows an order that would otherwise be lost to ship on time.
 
+### Who gets the alert?
+
+In its [2025 interim report](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0915/2025091500758.pdf#page=37), Midea described using Factory Agent in a dozen scenarios in China, including process, quality and production management issues. The functions range from querying technical information to issuing alerts and managing incidents. Labor savings depend on where the tool’s involvement starts and ends.
+
+I would follow a maintenance technician through a recurring alert. Finding the manual in one minute instead of eight saves seven minutes. If the technician still walks the same distance to the electrical panel and waits for someone to authorize access, the machine could remain idle just as long. I would track search time separately from the interruption to production.
+
+The measurement would have to include questions once settled by asking a colleague on the previous shift. A query might have taken a minute for the person asking and another five for the person interrupted during a repair. I would record both interventions and check whether new technicians can now solve the same issue without calling back the person who wrote the procedure.
+
 ## A twenty per cent gain with unchanged machinery
 
 {{ include_html("snippets/analisis-de-empresas/apac/midea/contraste-economico.html", anim_shell="on") }}
 
 To separate mix from efficiency I would choose a fixed basket of products and keep its weights throughout the comparison. I would measure each family before and after and reconstruct the bill with the original basket. If the gain disappears, sales has changed the product mix while the factory still needs the same energy to make each model.
+
+The group publishes another measure that illustrates the effect of prices. The [2025 environmental appendix](https://www.midea.com/content/dam/midea-aem/id/2025-esg-report.pdf#page=75) lists total energy use of 3,622,857 MWh, rounded, and intensity of 0.07876 MWh per ten thousand in revenue. That works out to 78.76 kWh for that amount of sales. The indicator covers electricity, purchased heat and gas using conversion factors to express them in common units.
+
+At unchanged output and energy use, a 10% price increase would reduce that intensity to about 71.6 kWh per ten thousand. The plant manager would still see exactly the same meter readings. To reconcile the reports I would value both years’ output at first-year prices and show changes to the product range in a separate column.
 
 ## Midea’s scale and the limit of extrapolation
 
@@ -66,11 +98,29 @@ To separate mix from efficiency I would choose a fixed basket of products and ke
 
 Applying 20% to a group expense line would require knowing which sites adopted the same technology mix, their comparable output and the variable share of their utility contracts. Prices can rise as consumption falls. The sales figures also leave Midea’s investment in AI at this site undisclosed.
 
+### Three budgets that may overlap
+
+The closest figure to the AI question appears in the [annual report’s discussion of digital operations](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400678.pdf#page=73). In 2025 Midea allocated over three billion yuan to digitalization and artificial intelligence together. It also identifies a team of over four hundred AI professionals working in fields as different as appliances, offices and manufacturing. Jingzhou competes for resources with all of them.
+
+The [R&D section](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400678.pdf#page=71) reports spending of over 17.8 billion yuan in 2025, up 9.6% year on year. For the next three years Midea outlined plans for over 60 billion across energy, healthcare, robotics and AI. The report leaves open how much of the digital specialists’ work also counted as research. I would keep the two 2025 figures separate.
+
+The third budget appears in energy conservation projects. In 2024 Midea reported 1,741 initiatives and investment above 107 million yuan. [In 2025](https://www.midea.com/content/dam/midea-aem/id/2025-esg-report.pdf#page=22), eight divisions reported 1,390 projects, investment above 91 million and annual savings of 156 million yuan. We can count the difference of 351 projects. Both investment figures are lower bounds, so subtracting them would create false precision.
+
+Even with that limitation we can test a proposal. Dividing 91 by 156 and converting years to months gives seven months. This is the lower bound on simple payback if the two figures cover the same measures, savings persist and there are no other costs. A plant seeking a six-month payback would need to explain its advantage over the reported portfolio.
+
+To decide what to pay for scheduling software, I would compare its proposal with a simple rule against starting two large machines in the same interval. If the rule delivers the same monthly peak and meets deadlines, the software needs to add value elsewhere. I would look for complex orders requiring changes across several lines and count how many the plant can accept without extending shifts.
+
 ## Why Hefei needs a different calculation
 
 The [Hefei washing machine case](https://initiatives.weforum.org/global-lighthouse-network/case-study-details/midea---hefei---sustainability/aJYTG0000000LIz4AM) reports 24 industrial applications, a combined 36.4% reduction in Scope 1 and 2 emissions and solar supplying 31% of energy. These percentages have different bases. Subtracting them to infer an AI effect would mix the supply mix with changes in emissions.
 
 A flexible order can move from night to noon to use on-site generation when available. If motors run the same hours, the line meter will barely change. Grid purchases may fall. I would value solar power at what exporting it or assigning it to another line would have earned and check whether the change extends the shift.
+
+### What the factory roof contributes
+
+The [group’s solar figures](https://www.midea.com/content/dam/midea-aem/id/2025-esg-report.pdf#page=27) show the pace of expansion. Generation went from 220 GWh in 2023 to 311 in 2024 and 376 in 2025. Installed capacity was 280, 379 and 412 MW in those years. Dividing annual generation by the latest capacity figure can penalize a year of rapid expansion if new rooftops came online in December.
+
+To evaluate the production schedule I would ask for the generation profile of the building in question. During a rainy week the planner could delay an order waiting for a solar surplus that never arrives. I would save the weather forecast available when the decision was made. Rebuilding the schedule with actual sunshine would give the software an advantage unavailable on a real shift.
 
 ## What to test at the next site
 
@@ -80,6 +130,18 @@ I would replay historical orders with only the information available at shift st
 
 In a second phase I would alternate policies during weeks of comparable demand. I would measure utilities per accepted unit and on-time orders while retaining absolute consumption. If simple grouping delivers the same savings but more late orders, AI’s value may lie in choosing when to break a long production run for an urgent order. That is where I would look for a return before funding another installation.
 
+### A test against Haier
+
+At its [Tianjin washing machine factory](https://imagegroup1.haier.com/global/csr/W020260121624405644751.pdf#page=16), Haier describes models of equipment loads and energy use per unit that diagnose energy-intensive processes and inform scheduling. The overlap with Midea’s problem is specific enough to ask both companies for the same demonstration. What happens if a machine breaks down midmorning and its work has to move to other equipment?
+
+At [Jiaonan](https://smart-home.haier.com/en/gpxx/esg/P020240430516919834335.pdf#page=41), Haier had already described a cooling tower running two 15 kW pumps around the clock. At that power for a full day the pair would use 720 kWh. Stopping the machines that need cooling for an hour would leave pump consumption unchanged if the tower kept running at the same flow rate. I would ask who has permission to adjust that shared circuit.
+
+Scale also requires comparisons between plants. [Haier’s carbon tracking system](https://imagegroup1.haier.com/global/csr/W020241008360459962808.pdf#page=50) was already receiving data from over fifty factories. Midea explains in its interim report that it used Italy’s Clivet project to develop a European manufacturing template. I would check whether both sets of records for a test wash include water heating, drying and time spent waiting at the bench.
+
 ## Who answers for a rush order
 
 I would leave the decision to interrupt a run with the planner and show the displaced order, its penalty and the next recovery slot. Energy staff would check consumption against the main meter and quality would account for parts going through twice. If a shift improves its figures by leaving rework for the morning, the weekly balance will reveal it.
+
+I would give the electrical team authority to block a schedule that approaches the installation’s technical limit. That limit still applies even if the month has already seen a high peak and the financial incentive to cut it has disappeared. Each exception would record the software version, the reading the supervisor saw and the alternative chosen. That would distinguish a poor forecast from a missing constraint.
+
+The first expansion budget would go to a line with three verifiable conditions. Orders allow some timing flexibility, the current schedule clusters startups and the shared meter confirms those startups account for the billed peak. At a factory with old motors and no scheduling slack, I would first request a quote to replace the motors. Both decisions could come from the same screen in Jingzhou.

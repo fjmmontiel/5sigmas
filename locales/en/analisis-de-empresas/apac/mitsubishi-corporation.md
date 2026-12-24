@@ -32,6 +32,14 @@ In the opening example, aggregate error is zero. Adding absolute errors across s
 
 {{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/error.html", anim_shell="on") }}
 
+### A sale needs four tires and an appointment
+
+The unit of measure changes on the walk from the warehouse to the counter. A shipment of twenty tires of one size can cover five cars if each customer needs four. If the truck carries nineteen, the shop can finish only four cars with that load. The physical shortfall is one unit in twenty. Capacity to complete appointments drops by one in five.
+
+Before rewarding an allocation for accuracy I would ask the distributor for loose stock by size. A store with one unit left from yesterday can finish the fifth appointment. Another with three spare tires of a different size will still leave a car waiting. The last unit in a small shipment can be worth the margin on an entire set if it reaches the right store.
+
+[Bridgestone warns Japanese drivers](https://tire.bridgestone.co.jp/blizzak/winter-tires/column/when-did-studless-tires-start/) that peak season can make appointments hard to secure and lengthen the wait for fitting. To test the model I would add a second inventory that expires every evening, the workshop minutes available. Yesterday’s empty appointment is worth nothing today even if the tire expected for it has just arrived.
+
 ## What Bridgestone measured after rollout
 
 [MCD3’s joint account from November 2026](https://www.mcd3.co.jp/news/mcd3-261105) goes further. Work began in 2022. From September through December 2024 the number of tyres going on backorder was roughly half the 2021 figure. The cost of moving stock between warehouses also fell by about half against 2021. The subsidiary estimates that planning now takes around 200 fewer hours a year.
@@ -42,6 +50,12 @@ The two measures falling together matters. A ban on sharing inventory between wa
 
 The same release places retail sales forecast accuracy in the 90s for the top segment it identifies as the upper 50% of the October–December sales Pareto by district and product. That filter rules out reading the figure as a ten-point improvement over the corporate profile. A slow-moving tyre could be missing just when a garage first asks for it.
 
+The two comparisons with 2021 leave room for an explanation worth testing. If a season requires half as many warehouse transfers and each one costs twice as much, total expenditure stays flat. Conversely, negotiating lower rates can improve the bill even if tires travel the same distances. I would ask for trip counts, mileage and vehicle utilization in both winters.
+
+I would also reconstruct the first allocation from the factories. Savings on subsequent transfers may have required heavier initial loads or opening warehouses earlier than usual. I would add the cost of initial shipments that come back at season end and temporary storage rent. Good planning should still earn its keep after the last surplus tire comes back.
+
+The two hundred hours released equal twenty-five eight-hour days. Where they fall in the calendar matters. Freeing two people on a snowy morning can help them locate trucks and recover sales before the dock closes. Spreading the same time over short intervals in spring would give the team less room to maneuver. I would review the dates of the manual interventions avoided.
+
 ## MCD3 inside the group
 
 In its [consolidated results to March 2026](https://www.mitsubishicorp.com/jp/en/ir/library/earnings/pdf/202605e.pdf#page=5), Mitsubishi Corporation reported revenue of 18,916 billion yen, up from 18,617.6 billion a year earlier. Profit attributable to owners of the parent fell from 950.7 billion to 800.5 billion yen. The group cites market prices and a change in the accounting treatment of Lawson among the factors moving revenue.
@@ -49,6 +63,16 @@ In its [consolidated results to March 2026](https://www.mitsubishicorp.com/jp/en
 {{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/grupo.html", anim_shell="on") }}
 
 Valuing MCD3’s work would require knowing its fees for deployment, local adaptation and winter support. Bridgestone could reduce transfers without changing its supplier’s fee. Conversely, a profitable implementation for the subsidiary could leave little for the customer if urgent replenishment remains necessary. The group figures do not break out AI spending on this contract.
+
+### Who developed the system and who sells it today
+
+One timing detail matters here. The project began in 2022 and the winter comparison runs through 2024. [The MCD3 formation announcement](https://www.mcd3.co.jp/news/250513) set July 1, 2025 for the merger of MC Data Plus, Industry One and MC Digital. The business presenting the results in 2026 brings together capabilities from teams that already existed during the first trials.
+
+The [company profile](https://www.mcd3.co.jp/company) reports capital of ¥560,056,000 and around 280 employees. Share capital covers a company developing and providing multiple digital services. Using it as the cost of the winter system would charge one contract for activities that share offices, staff and infrastructure. The share of engineers who worked for Bridgestone also remains unknown.
+
+Mitsubishi does identify a specific AI investment. In December 2024 it [announced its investment in Preferred Networks](https://www.mitsubishicorp.com/jp/en/news/release/2024/20241223001.html) and the establishment of Preferred Computing Infrastructure with that company and Internet Initiative Japan to provide computing capacity. The announcement also discusses making the PLaMo model available to MC Digital. Charging the project for any of that capacity would require usage records.
+
+In its [December 2026 organizational plans](https://www.mitsubishicorp.com/jp/en/news/release/2026/files/mcpr261218e.pdf#page=20), Mitsubishi proposes moving MCD3 into the new AI and Digital Acceleration Group. The move provides a way to test the parent’s strategy. If other businesses can purchase the same service, it should become possible in the next year to separate the cost of maintaining a shared platform from the cost of adapting inventory planning to another sector.
 
 ## What a second customer could buy
 
@@ -58,6 +82,16 @@ Mitsubishi could reuse the connection between those stages. It would have to ren
 
 On a second rollout I would separate engineering days spent connecting the catalogue from days spent agreeing penalties with purchasing and logistics. If the latter rise with each warehouse, much of what the division sells is consulting even when it runs the same software.
 
+### What a tire distributor can learn from a convenience store
+
+MCD3’s [account of work with Mitsubishi Shokuhin](https://www.mcd3.co.jp/casestudies/interview_msk) provides a test in food distribution. The team used past shipments and product attributes to forecast dispatches from warehouses serving convenience stores. For new products it estimated potential inventory reductions averaging 30% and reaching 40% at an unchanged stockout rate. The Japanese account describes a calculation of potential savings.
+
+For a newly launched tire I would start with its predecessor, compatible vehicles and workshops equipped to fit it. In food distribution, substitution may depend on flavor, pack size and shelf space. Finding an existing reference product is the shared task. Understanding the commercial cost of a bad match requires the person managing the catalog.
+
+A competitive precedent comes from the customer itself. In 2018 [Bridgestone and Goodyear announced TireHub](https://news.goodyear.com/goodyear-bridgestone-join-forces-to-form-us-national-tire-distributor), an equal joint venture set to bring together more than eighty distribution centers and warehouse locations in the United States at launch. One rationale was the difficulty of keeping an expanding range of sizes at every sales outlet. A shared network offers another response to an initial allocation error.
+
+A distributor with two deliveries a day from a nearby warehouse can wait for a firm appointment. Another six hours away by road must decide before the driver calls. To sell its software MCD3 would need to explain the cost of anticipating demand compared with shortening the trip. More frequent deliveries may be the strongest rival to a better forecast.
+
 ## Past shipments can hide lost orders
 
 If seventy buyers visited shop A but only fifty sets were available, the warehouse recorded at most fifty dispatched. Treating that number as total demand during training could perpetuate the shortage in the next snowfall. I would look for rejected orders, out-of-stock enquiries and brand substitutions. One customer may ask several times, so counting every enquiry as a lost sale would overcorrect.
@@ -66,11 +100,19 @@ If seventy buyers visited shop A but only fifty sets were available, the warehou
 
 Weather introduces another trap. Replaying a past winter requires the forecast available when the load was finalised. Feeding in snowfall observed two days later would give the model information the dispatcher never had. I would store the forecast issue time, truck departure and final opportunity to change the route with each prediction.
 
+I would link orders to fitting inquiries with a request identifier. A driver calling in the morning and trying again that afternoon generates two inquiries for the same size. If the driver eventually finds an appointment at another branch, charging the first store with two lost sales and crediting the second with one win distorts the value of moving inventory within the network.
+
+For inquiries with unknown outcomes I would report a range. The lower bound would include only confirmed stock cancellations with no subsequent network sale. The upper bound would add unique unanswered requests that met the conditions to buy. If a truck move works only at the high end, I would first try to recover a sample of those requests by phone.
+
 ## Which forecast can reserve capacity
 
 The [Japan Meteorological Agency](https://www.jma.go.jp/jma/kishou/know/kisetsu_riyou/faq/index.html) explains why seasonal forecasts cover broad regions. Uncertainty around individual events grows with the horizon. A regional outlook could justify reserving trucks with a cancellation option. Allocating the final batch of a scarce size to one city takes a more local signal and verifiable orders.
 
 I would give the dock supervisor authority to reject a load if receiving slots had run out. I would record capacity, the alternative chosen and the time the dock reopened. If Friday plans are routinely rejected because the calendar misses Saturday closures, I would fix the calendar before paying for a better forecast.
+
+I would split the decision across two dates. At the start of the week the distributor can negotiate vehicle availability with the carrier. The day before dispatch it chooses a destination based on fitting appointments. The first agreement has value if it avoids a rush charge. The second keeps open the option of serving the warehouse whose stockout risk rose during the wait.
+
+To price flexibility I would request two additional quotes from the carrier. One for releasing the vehicle without loading it and another for changing the route after booking a dock. Those prices would let the team replay last winter’s calendar and see how many destination changes would have prevented a loss larger than the penalty. That evidence could inform negotiations for the next season.
 
 ## The price of acting too soon
 
@@ -84,8 +126,18 @@ Now assume the move recovers twelve sales if it snows and none otherwise. With a
 
 That calculation covers a single trip. Across a network I would reserve some inventory for later orders and compare preventive transfers with waiting for a more reliable forecast and paying for express delivery. Waiting has value while vehicles and time remain to reach the workshop before the fitting appointment.
 
+{{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/decision.html", anim_shell="on") }}
+
+The last option describes snow reaching both stores. The truck goes to the right destination and leaves the sending area short. With eight sales lost at origin the network gains only four and loses €200. To guard against that outcome I would ask for a joint forecast for both areas and the time needed to replace the stock shipped out.
+
+A cautious policy might cover confirmed appointments first and make only the excess available for transfer. If the sending store has fifty sets and thirty-eight appointments, twelve sets remain free. A truck that costs as much half empty calls for another compatible load. The charge allocated to each customer depends on whose goods would have justified dispatching the truck alone.
+
 ## Deciding on a second season
 
 I would compare areas served by independent warehouses in the same winter, matched by weather and tyre size mix. Some would keep their usual method and others would receive the MCD3 forecast. Routes drawing from a common stock pool belong in one unit so one cannot improve by emptying the other.
 
 At season end I would add up margin on orders filled on time, deduct exceptional freight and clearance discounts, and review heavy snowfall days separately. If average savings arise in quiet weeks but more fittings are missed in the first storm, I would restrict the forecast to routine replenishment. Its value depends on the day it can still change a load.
+
+Before the season I would agree on a renewal test. The margin gain would have to pay for the license, the team reviewing exceptions and integration of next season’s catalog. I would also ask for separate results on low-volume sizes. A distributor known for filling difficult orders could lose regular customers by concentrating too heavily on its best sellers.
+
+The most interesting outcome for Mitsubishi would be a second distributor meeting that threshold with fewer integration days. If every customer requires fresh warehouse connections and manual catalog reconstruction, the business will continue to depend on specialist hours. The next snowfall can reveal the benefit to the customer. The second installation will say much more about the margin MCD3 can retain.

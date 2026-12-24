@@ -36,6 +36,28 @@ The company spent RMB22.1 billion on research and development, about 5.2 yuan pe
 
 {{ include_html("snippets/analisis-de-empresas/apac/catl/investigacion.html", anim_shell="on") }}
 
+### Where margins improved in 2025
+
+The [annual report](https://www.catl.com/en/uploads/1/file/public/202603/20260310105310_46xjbwckvn.pdf#page=33) puts the two markets in perspective. Electric vehicle batteries generated 316.51 billion yuan in sales. Stationary storage batteries brought in 62.44 billion. Together they accounted for nearly nine out of every ten yuan of revenue. In the larger business, an extra tenth of a percentage point of gross margin on 2025 sales would be worth about 317 million yuan a year.
+
+That tenth of a point happens to be exactly what the EV battery business lost in gross margin over the year. Even so, its gross profit rose by nearly 14.86 billion yuan. Sales growth more than compensated for the small drop in profit per yuan of revenue. Across the group, both measures improved.
+
+{{ include_html("snippets/analisis-de-empresas/apac/catl/decision.html", anim_shell="on") }}
+
+[Management’s explanation](https://www.catl.com/en/uploads/1/file/public/202603/20260310105310_46xjbwckvn.pdf#page=34) points to materials, recycling and other activities to explain the improvement in consolidated margin. Gross profit from materials and recycling rose from 3.02 billion to 5.96 billion yuan. In storage it increased by about 1.30 billion. A much smaller business than stationary batteries contributed more than twice as much incremental gross profit.
+
+In its [financial disclosures for the Hong Kong listing](https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=274), CATL explained how cheaper inputs such as lithium carbonate could bring down the price of a battery while lifting the percentage margin. A cell selling for a hundred and earning twenty in gross profit has a 20% margin. If the price drops to eighty and gross profit holds at twenty, the margin rises to 25%.
+
+To identify what a new material contributes, I would look for two orders with similar price adjustment clauses. I would cost both formulations at the same input prices and subtract credits for recovered material. Then I would count the kilowatt-hours that meet the buyer’s specification. An improvement that lets the plant use more of each batch could disappear in the reported margin.
+
+### Holding product margins steady
+
+The two tables in the report allow a more precise exercise. Take 2025 EV battery sales of 316.51 billion yuan and apply the previous year’s margin of 23.94%. That gives roughly 75.77 billion in gross profit against the reported 75.44 billion. The difference is small relative to the business but large enough to fund a substantial development program.
+
+Repeat the exercise for materials and recycling. Applying the earlier 10.51% margin to 2025 revenue gives about 2.30 billion yuan. Against the actual 5.96 billion, the gap is roughly 3.66 billion. The calculation uses margins rounded to two decimal places and holds revenue constant. That is why it differs from comparing the two annual profit figures directly.
+
+Sales here had fallen 23.83%. To explain how the business earned more on less revenue, I would ask for separate tonnage figures for processing on behalf of customers and buying material for resale on CATL’s own account. A waste treatment fee and a metal sale can generate similar profits on very different revenue. The aggregate figures leave both possibilities open.
+
 ## When one candidate competes in two markets
 
 In its [2026 presentation of six innovations](https://www.catl.com/en/news/6811.html), CATL brings together several chemistries. For third-generation Qilin it reports 280 Wh/kg at cell level and targets long-range vehicles. Sodium-ion Naxtra appears in the same presentation. The announcement does not establish that any of the seven candidates from the later search entered these products.
@@ -43,6 +65,16 @@ In its [2026 presentation of six innovations](https://www.catl.com/en/news/6811.
 That variety changes the selection criterion. For a manufacturer reducing vehicle weight, greater energy per kilogram can make room for other components. For a stationary installation buyer, space and weight carry different prices. Material dropped when ranking density may return when ranked by lifetime cost. I would disclose the objective of each search and who could change it.
 
 A numerical example shows the boundary. At 280 Wh/kg, storing 70 kWh would require 250 kilograms of cells if all nominal capacity were used. An assembled battery would include other parts. If a proposal saves five kilograms of cells and requires six more in supports, the customer carries one extra kilogram. I would request the full assembly bill of materials before pricing laboratory progress.
+
+### What five billion yuan buys
+
+In June 2026 CATL [put spending on the Fuding sodium line expansion](https://www.catl.com/en/news/6861.html) at five billion yuan already invested for an extra 40 GWh of annual capacity. The same announcement outlined plans for 160 GWh in Jining. Fuding gives a physical reference for money committed to manufacturing. Jining describes future capacity whose cost could vary with the buildings, equipment and timetable.
+
+The ratio at Fuding is 125 yuan of investment for each kWh of annual capacity added. Translating that into a capital cost per kWh delivered would require knowing how long the lines will last, how much they will produce each year and what share of cells will pass testing. The announcement also leaves open how much went to any algorithms involved in their design.
+
+The [agreement with HyperStrong](https://www.catl.com/en/news/6812.html) covers 60 GWh of sodium battery supply over three years. An even split would mean 20 GWh a year, half the size of the Fuding expansion. This puts one customer’s scale in perspective. The announcement leaves the allocation across factories and years open. Treating 50% utilization at Fuding as guaranteed would assume both decisions in advance.
+
+Timing also matters when interpreting a small number. At the June unveiling of its TENER sodium system, CATL expected cumulative shipments to reach 1 GWh by the end of 2026 and international deliveries to start in June 2027. These were expectations for a particular system. Comparing that first GWh with all available sodium cell capacity would produce a misleading utilization rate.
 
 ## Two different questions for AI
 
@@ -52,6 +84,16 @@ In January that year CATL described a second use. Its [cell design platform](htt
 
 {{ include_html("snippets/analisis-de-empresas/apac/catl/tiempo.html", anim_shell="on") }}
 
+### What counts as an accurate prediction?
+
+The [2025 sustainability report](https://www.catl.com/en/uploads/1/file/public/202603/20260331135628_dciihbv1qr.pdf#page=18) gives a sense of the design platform’s scale. It mentions over a hundred thousand cases, 600 TB of test data, 95% accuracy in predicting performance and a 30% gain in design efficiency. Before applying those figures to the seven finalists, I would ask the lab which property it predicted and how much error each customer allowed.
+
+A model can predict cell capacity within an agreed tolerance and still rank two candidates in the wrong order. The gap between them need only be smaller than the allowed error. An engineer deciding whether to accept an order benefits from knowing that both meet the contractual minimum. Someone who can build only one needs to tell them apart or request another test.
+
+[Note 54 to the 2025 accounts](https://www.catl.com/en/uploads/1/file/public/202603/20260310105310_46xjbwckvn.pdf#page=247) breaks down R&D expense. Of the 22.15 billion yuan spent, around 8.42 billion went to staff, 7.23 billion to materials and 6.50 billion to other expenses. Materials had cost 5.85 billion a year earlier. The increase in that line accounts for around 39% of the total rise in R&D expense.
+
+That growth is compatible with much more efficient selection. A lab that halves spending per design and triples the number of designs ends up spending 50% more. To investigate savings I would ask for material used per variant reaching customer trials and the number of independent variants. Ten temperature adjustments to the same formulation deserve a separate column.
+
 ## The cost of ruling a candidate out too soon
 
 One way to evaluate the screen would be to reserve some lab time for a sample of rejected compounds. If one outperforms several finalists in the agreed test, that would give us a clue about which property the system undervalues.
@@ -60,9 +102,27 @@ One way to evaluate the screen would be to reserve some lab time for a sample of
 
 I would measure the time and cost from the first proposal until a prototype repeats the result in the lab. I would also keep open a second question that the October announcement leaves unanswered. How many of those seven candidates made it into a cell ready for mass production?
 
+The first slot I would reserve is a repeat test. If the seven proposed compounds and the established reference are prepared on different days, a small change in humidity could favor one day’s candidates. In its agreement with HyperStrong, CATL identifies moisture control and foaming in hard carbon production among the challenges it had to resolve when scaling up sodium technology.
+
+I would include the same reference every day and assign candidates randomly across machines. When the reference fails, the team needs to know before adding the batch to the data for the next search. Otherwise an instrument fault can turn into an apparent property of an entire chemical family and shape its funding for months.
+
+### The formulation’s second life
+
+I would add a recovery test for candidates that reach the prototype stage. Two materials with the same electrical performance may require different quantities of reagents to separate their components at end of life. For each batch I would keep a sample with treatment cost, achieved purity and a bid for the recovered product. That record would help procurement negotiate with the customer over who retains the residual value.
+
+If the vehicle manufacturer keeps the retired battery, CATL will need an agreement to obtain it. Estimated processing savings ten years from now may have no value for the supplier if someone else receives the battery. I would give that criterion priority where a return agreement specifies volumes and collection terms. Elsewhere I would keep the information for the next negotiation.
+
 ## The candidate that never reached the test bench
 
 The system at [Advantest](https://www.advantest.com/en/products/software-solutions/acs/ad/) lets a team retest an existing chip. Ranking materials before cell production poses a different problem for CATL. The most interesting result may belong to a compound that never gets measured. The shortlist alone reveals little about that opportunity cost.
+
+### Honda adjusts pressure while defining the cell
+
+In November 2024 [Honda unveiled a demonstration line](https://global.honda/en/newsroom/news/2024/c241121eng.html) covering around 27,400 square meters for solid-state batteries. It planned to check the cost and technology of each process while finalizing cell specifications. A roll press allows continuous compaction of solid electrolyte layers. Honda aims to improve contact with the electrodes and speed up production.
+
+The example raises a problem for any materials ranking. A compound could place eighth at the usual pressure and move into first place with an adjustment the line can handle at full speed. I would run two rankings in parallel. One would hold current factory conditions fixed. The other would allow equipment changes under an explicit investment ceiling.
+
+A carmaker with that testing capability gains leverage in negotiations with a battery supplier. It can ask how much of the price reflects a property the vehicle requires and how much stems from the limitations of a particular factory. CATL has something valuable to offer if it can price the same performance on two different lines.
 
 ## The value of freeing a test bench
 
@@ -72,10 +132,22 @@ With a waiting list, dropping one test can advance the next project’s validati
 
 Thirty orders break even. At 36 the surplus would fund six control tests at the same price. Spending all of it on candidates near the cutoff would test the ranking but leave chemical families the model rarely favours unexplored.
 
+Consider an outside lab contract with a minimum bill. If CATL still had to pay for ten of the 36 tests it gave up, it could avoid 26 charges. At 8,000 yuan each, the cash saving would be 208,000 yuan. That leaves a shortfall of 32,000 against screening costs. The service contract can reverse the decision without any change to the algorithm.
+
+I would ask procurement for a clause allowing other formulations to use those ten slots. If another team is waiting with an approved budget, moving its work into the available time may save an invoice on another project. If the slots go to an idea that would never have secured funding, I would record the results as new research and track whether that idea advances.
+
 ## The sample a second lab would choose
 
 I would give a second team part of the validation budget and product requirements without revealing scores. I would separate reproducibility failures from materials that work in one cell but fail at product integration. If independent selection finds a promising family missing from the list, I would investigate training coverage before tightening the filter.
 
+[CATL’s manufacturing overview](https://www.catl.com/en/manufacture/) distinguishes five data domains spanning research, testing, production, operation and after-sales service. The last link may be the hardest. A warranty replacement usually identifies the product delivered. To improve materials discovery the team needs to trace that product back to the cell batch, the process it followed and the formulation in use at the time.
+
+When reviewing an incident I would ask how many comparable units are still in service and for how long. More claims on the old formulation may simply reflect its years of exposure. I would keep the in-service date and cumulative cycles through failure or last observation. This gives the team deciding whether a new formulation deserves the next contract a fair basis for comparison.
+
 ## From prototype to contract
 
 Procurement would check material availability and exposure to a single supplier. A slightly weaker laboratory performer can reach a customer sooner if two suppliers can provide it and existing equipment can handle it. The commercial result emerges when a line repeats performance at the agreed cost.
+
+With the seven results in hand I would open two investment decisions. A candidate that works on existing equipment would move to a customer batch if it repeated its performance with inputs from a second supplier. For one that only works under special conditions, I would ask the equipment maker for a test at commercial speed before reserving capacity or committing to a delivery date.
+
+The evidence most likely to change my assessment would be a record of several completed programs. For each I would look for the full cost through customer acceptance, elapsed months and the share of initial orders that needed rework. If proposals arrive sooner and the work resurfaces on the factory floor, another part of the chain will have paid for the lab’s gains.
