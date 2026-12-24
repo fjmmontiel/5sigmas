@@ -258,8 +258,38 @@
     requestAnimationFrame(syncFilterStrip);
   };
 
+  // These editions share a six-scene layout with three captions per scene.
+  const alternatingDiagrams = new Set([
+    'agentes-ia', 'agentes-voz-tiempo-real', 'coding-agents-agent-harnesses',
+    'context-engineering-memory-mcp', 'datacenters-espacio', 'evaluating-ai-systems-production',
+    'from-cave-to-agi', 'fundamentos-ia-iag', 'ia-pib-bienestar-energia',
+    'llm-inference-engineering-economics', 'multimodalidad-iag',
+  ]);
+
+  // Bounds in a 640 × 360 grid, scaled to the original 1080p pixels when drawing.
+  function diagramBounds(series, cues, time, en) {
+    if (!cues?.length) return null;
+    if (series === 'seguridad-ia' && cues.length === 15) return [310, 44, 323, 273];
+    // The first caption follows each scene cut by the same lead-in, even across gaps.
+    let index = cues.length - 1;
+    while (index && cues[index].startTime - cues[0].startTime > time + 0.001) index--;
+    if (alternatingDiagrams.has(series) && cues.length === 18) {
+      const scene = Math.floor(index / 3);
+      return [scene === 2 || scene === 4 ? 9 : 291, 40, 340, 278];
+    }
+    if (series !== 'modelos-razonadores') return null;
+    const id = cues[index].id.split('-')[0];
+    // Wide headings span both columns. The English opening of "Risks" uses two columns.
+    if (['steps', 'inj'].includes(id)) return [319, 84, 309, 233];
+    if (['tree', 'allocation', 'routing', 'guard'].includes(id) || (id === 'over' && !en)) {
+      return [10, 84, 304, 233];
+    }
+    const left = ['budget', 'tradeoff', 'training', 'limits', 'bias', 'propagation', 'pipeline', 'ttft', 'over', 'taboo'];
+    return [left.includes(id) ? 10 : 311, 42, 317, 272];
+  }
+
   // Navigate the existing captions without covering any part of the diagram.
-  function addFrameSteps(dialog, player, canvas, en) {
+  function addFrameSteps(dialog, player, paint, en) {
     const source = player.querySelector('track[kind="captions"]');
     const track = source?.track;
     const wasOff = track?.mode === 'disabled';
@@ -307,14 +337,14 @@
     }
 
     function redraw() {
-      if (player.readyState >= 2) canvas.getContext('2d').drawImage(player, 0, 0);
+      if (player.readyState >= 2) paint();
       update();
     }
     // Only copy frames while the reader is open, using the original player's clock.
     let pending;
     function drawNext() {
       if (!dialog.open || player.paused) return;
-      canvas.getContext('2d').drawImage(player, 0, 0);
+      paint();
       pending = player.requestVideoFrameCallback(drawNext);
     }
     function syncPlayback() {
@@ -337,7 +367,7 @@
     next.addEventListener('click', () => step(1));
     player.addEventListener('seeked', redraw);
     track?.addEventListener('cuechange', update);
-    source?.addEventListener('load', update);
+    source?.addEventListener('load', redraw);
     if (wasOff) track.mode = 'hidden';
     syncPlayback();
     dialog.addEventListener('close', () => {
@@ -348,7 +378,7 @@
       player.removeEventListener('pause', syncPlayback);
       player.removeEventListener('seeked', redraw);
       track?.removeEventListener('cuechange', update);
-      source?.removeEventListener('load', update);
+      source?.removeEventListener('load', redraw);
       if (wasOff && track.mode === 'hidden') track.mode = 'disabled';
     }, { once: true });
   }
@@ -378,9 +408,17 @@
       dialog.className = 's5-frame-dialog';
       dialog.setAttribute('aria-label', label);
       const canvas = document.createElement('canvas');
-      canvas.width = player.videoWidth;
-      canvas.height = player.videoHeight;
-      canvas.getContext('2d').drawImage(player, 0, 0);
+      const context = canvas.getContext('2d');
+      const series = new URL(player.currentSrc, document.baseURI).pathname.match(/\/series\/([^/]+)\/[^/]+\.mp4$/)?.[1];
+      const track = player.querySelector('track[kind="captions"]')?.track;
+      let follow = false;
+      function paint() {
+        const bounds = follow && diagramBounds(series, track.cues, player.currentTime, en);
+        const [x, y, w, h] = bounds ? bounds.map(n => n * 3) : [0, 0, player.videoWidth, player.videoHeight];
+        if (canvas.width !== w) canvas.width = w;
+        if (canvas.height !== h) canvas.height = h;
+        context.drawImage(player, x, y, w, h, 0, 0, w, h);
+      }
       const paper = document.createElement('div');
       paper.tabIndex = 0;
       paper.role = 'region';
@@ -388,28 +426,60 @@
       paper.append(canvas);
       const bar = document.createElement('header');
       const controls = [];
+      function select(button) {
+        for (const control of controls) control.setAttribute('aria-pressed', String(control === button));
+      }
       for (const [name, scale] of [[en ? 'Fit' : 'Ajustar', 1], ['2×', 2], ['4×', 4], ['6×', 6]]) {
         const zoom = document.createElement('button');
         zoom.type = 'button';
         zoom.textContent = name;
         zoom.addEventListener('click', () => {
-          const x = (paper.scrollLeft + paper.clientWidth / 2) / paper.scrollWidth;
-          const y = (paper.scrollTop + paper.clientHeight / 2) / paper.scrollHeight;
+          // Keep the current diagram in sight when switching to manual zoom.
+          const bounds = follow && diagramBounds(series, track.cues, player.currentTime, en);
+          const x = bounds ? (bounds[0] + bounds[2] / 2) / 640
+            : (paper.scrollLeft + paper.clientWidth / 2) / paper.scrollWidth;
+          const y = bounds ? (bounds[1] + bounds[3] / 2) / 360
+            : (paper.scrollTop + paper.clientHeight / 2) / paper.scrollHeight;
+          if (follow) {
+            follow = false;
+            canvas.classList.remove('s5-frame-diagram');
+            paint();
+          }
           canvas.style.width = scale * 100 + '%';
           paper.scrollLeft = paper.scrollWidth * x - paper.clientWidth / 2;
           paper.scrollTop = paper.scrollHeight * y - paper.clientHeight / 2;
-          for (const control of controls) control.setAttribute('aria-pressed', String(control === zoom));
+          select(zoom);
         });
         controls.push(zoom);
         bar.append(zoom);
       }
+      let initial = window.innerWidth < 700 ? controls[1] : controls[0];
+      if (track && player.videoWidth === 1920 && player.videoHeight === 1080 &&
+          (alternatingDiagrams.has(series) || series === 'seguridad-ia' || series === 'modelos-razonadores')) {
+        const diagram = document.createElement('button');
+        diagram.type = 'button';
+        diagram.textContent = en ? 'Diagram' : 'Diagrama';
+        diagram.addEventListener('click', () => {
+          follow = true;
+          select(diagram);
+          canvas.classList.add('s5-frame-diagram');
+          canvas.style.width = '100%';
+          paint();
+          paper.scrollTo(0, 0);
+        });
+        controls.push(diagram);
+        bar.append(diagram);
+        bar.className = 's5-frame-modes';
+        if (window.innerWidth < 700) initial = diagram;
+      }
       const close = document.createElement('button');
       close.type = 'button';
       close.textContent = en ? 'Close' : 'Cerrar';
+      close.setAttribute('aria-label', close.textContent);
       close.addEventListener('click', () => dialog.close());
       bar.append(close);
       dialog.append(bar, paper);
-      addFrameSteps(dialog, player, canvas, en);
+      addFrameSteps(dialog, player, paint, en);
       player.dataset.enlarged = 'true';
       dialog.addEventListener('close', () => {
         delete player.dataset.enlarged;
@@ -422,7 +492,7 @@
       }, { once: true });
       document.body.append(dialog);
       dialog.showModal();
-      controls[window.innerWidth < 700 ? 1 : 0].click();
+      initial.click();
       paper.scrollTo(0, 0);
       paper.focus();
     });

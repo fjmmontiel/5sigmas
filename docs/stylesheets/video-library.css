@@ -891,6 +891,20 @@ body:has(.s5-frame-dialog[open]) { overflow: hidden; }
 }
 .s5-frame-dialog canvas { display: block; width: 100%; max-width: none; height: auto; }
 
+.s5-frame-dialog canvas.s5-frame-diagram {
+  max-height: max(45dvh, calc(73dvh - 116px));
+  object-fit: contain;
+}
+@media (min-width: 700px) and (min-height: 600px) {
+  .s5-frame-dialog:has(.s5-frame-diagram) { width: min(96vw, 75dvh); }
+}
+@media (max-width: 430px) {
+  .s5-frame-dialog .s5-frame-modes { padding-inline: 3px; }
+  .s5-frame-dialog .s5-frame-modes button { padding-inline: 3px; font-size: 14px; }
+  .s5-frame-dialog .s5-frame-modes button:last-child { font-size: 0; }
+  .s5-frame-dialog .s5-frame-modes button:last-child::after { content: "×"; font-size: 24px; }
+}
+
 .s5-frame-dialog[open] {
   display: flex;
   flex-direction: column;
