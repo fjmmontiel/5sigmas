@@ -336,6 +336,17 @@ published_routes:
   - series/agentes-ia/04-seguridad-agentes.md
   - series/agentes-ia/05-de-la-demo-a-produccion.md
   - temas/index.md
+  - temas/ia-en-banca.md
+  - temas/ia-en-retail.md
+  - temas/ia-en-fabricacion.md
+  - temas/ia-en-energia.md
+  - temas/ia-en-semiconductores.md
+  - temas/ia-en-farmaceuticas.md
+  - temas/inditex-vs-fast-retailing.md
+  - temas/bbva-vs-santander.md
+  - temas/ubs-vs-unicredit.md
+  - temas/walmart-vs-inditex.md
+  - temas/broadcom-vs-nvidia.md
   - temas/llms.md
   - temas/transformer.md
   - temas/razonamiento.md
