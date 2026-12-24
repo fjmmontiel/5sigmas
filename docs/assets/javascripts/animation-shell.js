@@ -242,6 +242,65 @@
     });
   }
 
+  // Keep the experiment mounted while opening its supporting explanation.
+  const compact = matchMedia("(max-width: 560px)");
+  const noteSelector = [
+    ".secpath__kicker", ".secpath__lead", ".secpath__lesson", ".ragtrace__sub", ".ragtrace__foot",
+    ".defsim__sub", ".defsim__legend", ".ctxmix__sub", ".ctxmix__principle",
+    ".jbsearch__sub", ".jbsearch__note", ".jbladder__sub", ".jbladder__counter", ".jbbudget__sub",
+    ".memlife__copy", ".memlife__sub", ".memlife__lesson", ".memlayers__sub", ".memlayers__counter",
+    ".memprop__sub", ".regloop__sub", ".regloop__counter", ".uplift3__sub", ".uplift3__take",
+    ".causalrt__sub", ".mcpbound__sub", ".killpath__sub", ".releasegate__sub", ".releasegate__copy",
+    ".releasegate__legend", ".aix-loop-sub", ".aix-eval-dimensions", ".aix-eval-counterexample"
+  ].join(",");
+
+  function syncNotes() {
+    const english = document.documentElement.lang.startsWith("en");
+    for (const button of document.querySelectorAll(".s5-reading-toggle")) {
+      const open = !compact.matches || button.dataset.expanded === "true";
+      button.setAttribute("aria-expanded", String(open));
+      button.textContent = english
+        ? (open ? "Hide reading notes" : "Show reading notes")
+        : (open ? "Ocultar explicación" : "Mostrar explicación");
+      for (const id of button.getAttribute("aria-controls").split(" ")) {
+        const panel = document.getElementById(id);
+        if (panel) panel.inert = !open;
+      }
+    }
+  }
+
+  let noteId = 0;
+  function bindReadingNotes() {
+    for (const root of document.querySelectorAll(".anim-brand-shell__viewport, .aix-loop, .aix-eval")) {
+      const notes = [...root.querySelectorAll(noteSelector)].filter(note =>
+        !note.closest(".s5-reading-note") && !note.querySelector("button, a, input, select, [aria-live]")
+      );
+      if (!notes.length) continue;
+      const ids = notes.map(note => {
+        const panel = document.createElement("div");
+        panel.className = "s5-reading-note";
+        panel.id = "s5-reading-note-" + (++noteId);
+        note.before(panel);
+        panel.append(note);
+        return panel.id;
+      });
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "s5-reading-toggle";
+      button.setAttribute("aria-controls", ids.join(" "));
+      button.addEventListener("click", () => {
+        button.dataset.expanded = String(button.dataset.expanded !== "true");
+        syncNotes();
+      });
+      const toolbar = root.closest(".anim-brand-shell")?.querySelector(".anim-brand-shell__toolbar");
+      if (toolbar && getComputedStyle(toolbar).display !== "none") toolbar.prepend(button);
+      else root.before(button);
+    }
+    syncNotes();
+  }
+
+  compact.addEventListener("change", syncNotes);
+
   function guideChartNotes() {
     const english = document.documentElement.lang.startsWith("en");
     const groups = [
@@ -325,6 +384,22 @@
         drawing.style.setProperty("--s5-diagram-width", Math.ceil(svg.viewBox.baseVal.width * 1.4) + "px");
         drawing.classList.add("s5-chart-detail");
         panel.classList.add("s5-chart-focus");
+        // Fit a single line to its node, using the same SVG text sizing as the source.
+        // Leave multiline annotations, manual lengths and off-centre labels alone.
+        document.fonts.ready.then(() => {
+          for (const label of svg.querySelectorAll("g[data-node] > text, g[data-source] > text")) {
+            if (label.childElementCount || label.hasAttribute("textLength")) continue;
+            const box = label.parentElement.querySelector(":scope > rect:only-of-type");
+            if (!box || getComputedStyle(label).textAnchor !== "middle") continue;
+            const width = box.width.baseVal.value;
+            const center = box.x.baseVal.value + width / 2;
+            if (!label.x.baseVal.length || Math.abs(label.x.baseVal[0].value - center) > 1 || width < 100) continue;
+            const length = label.getComputedTextLength();
+            if (length <= width - 8 || length > width * 1.3) continue;
+            label.setAttribute("lengthAdjust", "spacingAndGlyphs");
+            label.setAttribute("textLength", width - 8);
+          }
+        });
         if (!panel.hasAttribute("tabindex")) panel.tabIndex = 0;
         const note = document.createElement("small");
         note.className = "s5-chart-help";
@@ -401,6 +476,7 @@
     bindShells(document);
     groupDialogue();
     guideChartNotes();
+    bindReadingNotes();
     guideWideCharts();
   }
 
