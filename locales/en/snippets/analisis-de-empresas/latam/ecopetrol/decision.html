@@ -1,0 +1,58 @@
+<div class="ecopetrol-decision" data-demo="ecopetrol-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.ecopetrol-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.bridge {margin:20px auto 8px;display:flex;position:relative;background:var(--bg);height:30px}
+.bridge i {background:var(--a);width:40%}
+.bridge b {background:var(--b);border-left:2px solid var(--paper)}
+.bridge::after {content:"";position:absolute;inset:-9px auto -9px 52.222%;width:4px;background:var(--c);box-shadow:0 0 0 1px var(--paper)}
+.marker {font-size:.77rem;text-align:center;color:var(--c)}
+.total {font-size:1.04rem;font-weight:bold}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+ fieldset:has(input[value="3"]:checked) .case3 {display:block}
+}
+[data-md-color-scheme="slate"] .ecopetrol-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>How much of additional sales remains</h3>
+<p>Assume the 2.06 million represents sales before costs. Change the share retained and add 1.44 million in avoided costs.</p>
+<fieldset><legend>Assumed margin</legend>
+<label><input type="radio" name="ecopetrol-decision" value="0" checked><span>10 %</span></label>
+<label><input type="radio" name="ecopetrol-decision" value="1"><span>25 %</span></label>
+<label><input type="radio" name="ecopetrol-decision" value="2"><span>50 %</span></label>
+<label><input type="radio" name="ecopetrol-decision" value="3"><span>100 %</span></label>
+<div class="case case0"><div class="bridge" aria-hidden="true"><i></i><b style="width:5.722%"></b></div>
+<p class="marker">Marker · investment of 1.88</p>
+<p>Savings + sales contribution</p>
+<p class="total">1.440 + 0.206 = 1.646</p>
+<p>Difference from investment · -0.234</p></div>
+<div class="case case1"><div class="bridge" aria-hidden="true"><i></i><b style="width:14.306%"></b></div>
+<p class="marker">Marker · investment of 1.88</p>
+<p>Savings + sales contribution</p>
+<p class="total">1.440 + 0.515 = 1.955</p>
+<p>Difference from investment · 0.075</p></div>
+<div class="case case2"><div class="bridge" aria-hidden="true"><i></i><b style="width:28.611%"></b></div>
+<p class="marker">Marker · investment of 1.88</p>
+<p>Savings + sales contribution</p>
+<p class="total">1.440 + 1.030 = 2.470</p>
+<p>Difference from investment · 0.590</p></div>
+<div class="case case3"><div class="bridge" aria-hidden="true"><i></i><b style="width:57.222%"></b></div>
+<p class="marker">Marker · investment of 1.88</p>
+<p>Savings + sales contribution</p>
+<p class="total">1.440 + 2.060 = 3.500</p>
+<p>Difference from investment · 1.620</p></div>
+</fieldset>
+<p class="source">5Sigmas scenario in millions of US dollars for 2025 only. It neither applies Ecopetrol’s return methodology nor restates its official figures.</p></div>

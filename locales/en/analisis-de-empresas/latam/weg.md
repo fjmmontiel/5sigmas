@@ -34,6 +34,16 @@ A factory can accumulate motors from different suppliers over decades. If monito
 
 The potential commercial advantage lies in the installed base. To measure it we would want the number of connected motors made by third parties, how many customers pay for advanced analysis and how many renew. Consolidated revenue includes the rest of the catalogue and leaves all three questions open.
 
+### The motor leaves Brazil, the diagnosis can travel back
+
+[In its 2025 review](https://developers.weg.net/institutional/BR/pt/news/corporativo/weg-apresenta-relatorio-anual-integrado-2025-e-destaca-avancos-em-sustentabilidade), WEG says 59% of revenue came from sales outside Brazil. That puts sales abroad at roughly R&#36;24.1 billion using the manufacturer’s rounded figures. For a motor sold far from the factory, sending someone to investigate a suspected problem can cost far more than having them review a vibration history from their office.
+
+That distance creates a commercial choice. WEG can train local workshops to resolve most cases and reserve its own specialists for the hardest ones. It can also offer regular reviews of the whole fleet from an operations centre. To compare the two contracts I would ask for the cost per case leading to a maintenance decision and how many cases require another consultation with the factory.
+
+The company reported R&#36;1.4 billion invested in research, development and innovation in 2025. Relative to sales that is about 3.4%. In a portfolio extending from motors to generation equipment, the ratio describes the manufacturer as a whole. Identifying investment in automatic diagnosis would require development hours assigned to the service, data preparation and validation trials.
+
+A separate figure appears in [the plan to expand generator manufacturing in North America](https://developers.weg.net/institutional/BR/pt/news/geral/weg-anuncia-investimento-de-us-165-milhoes-para-ampliar-producao-de-geradores-na-america-do-norte). WEG announced &#36;165 million split between &#36;24 million for an initial phase in Atotonilco de Tula, Mexico, and &#36;141 million to build two facilities in a second stage. The expansion could create equipment to which monitoring can be sold for years. I would wait for that equipment to be delivered and the buyer to activate the service before counting recurring revenue.
+
 ## What can renew after sensor installation
 
 The [WEG Motion Fleet Management catalogue](https://static.weg.net/medias/downloadcenter/hc5/h89/WEG-motion-fleet-management-50107620-en.pdf#page=16) describes a subscription management layer with additional modules such as WEG Specialist and WEG Exchange. This commercial architecture offers different services over one installed base. Catalogue options do not establish which modules Honda bought in Manaus or the price it paid.
@@ -41,6 +51,24 @@ The [WEG Motion Fleet Management catalogue](https://static.weg.net/medias/downlo
 To estimate recurring revenue I would ask WEG how many connected devices reached first renewal, how many stayed on the initial layer and how many added analysis. A physically installed sensor may have stopped transmitting months ago or belong to a free trial. Projecting monthly fees across the entire fleet would mix these states.
 
 Imagine a hundred equipped motors, eighty sending usable data and thirty on the extra module. Penetration is 30% of installations and 37.5% of active units. I would use the first to size the opportunity and the second to examine purchasing once a reliable feed exists. Before proposing a model upgrade I would investigate the twenty silent devices.
+
+### A plant with more sensors than machines
+
+[WEG published a case involving a pet food plant](https://developers.weg.net/institutional/BR/pt/news/produtos-e-solucoes/solucoes-weg-aumentam-a-confiabilidade-e-impulsionam-a-produtividade-em-industria-do-segmento-pet-food) with 149 WEGscan100 sensors across 132 assets. It also installed equipment to collect and process signals. If each asset carries at least one sensor, seventeen units remain above the minimum of one per machine. How those seventeen units are distributed changes the commercial reading of the contract considerably.
+
+A mill can need several measurement points and generate a single work order. If service is billed by sensor, adding a second point changes recurring revenue. If billed by asset, the supplier may have to analyse another signal for the same price. Under a plant-wide fee, specialist time needed to maintain promised coverage matters most. The published case gives sensor and asset counts while leaving the billing unit open.
+
+With support from WEG’s operations centre, thirty technical reports were produced during 2025. The account mentions imbalance, misalignment and bearing wear, especially in mills. Dividing 149 by thirty gives nearly five sensors per report. To understand service costs a different question matters, how many signals the specialist reviews to produce each report and how many reports go back to the workshop for missing data.
+
+At that plant WEG also describes integrating a manufacturing execution system, or MES, and a 17% productivity increase. The system contributes to traceability, loss control and management of materials and energy. To assign part of the 17% to maintenance I would request the mill hours recovered and accepted product made in those hours. A plant can produce more by wasting less raw material even with identical mill availability.
+
+### Why 149 sensors might need five gateways
+
+A figure in WEG’s technical sheet helps refine the initial budget. The manufacturer gives a benchmark of up to forty sensors and about a hundred metres for the X2000 gateway under specified conditions, with partial obstacles and no complete obstruction of the signal. For a smartphone it quotes around twenty-five metres. A factory wanting to check its machines from an office has to ask how readings get there.
+
+For a plant the size of the 149-sensor example, four gateways could accommodate up to 160 under those conditions. Now split the sensors between two buildings that cannot share coverage, with 81 in one and 68 in the other. The first building needs three gateways and the second two. A single sensor above eighty in the first building changes the shopping list. That distribution is illustrative. The communications layout of the pet food plant is undisclosed.
+
+A supplier might propose collecting data from the last motors on a smartphone round. To compare that alternative with a fifth gateway I would measure time until the reading becomes available to the specialist as well as time spent collecting it. Where a weekly review can tolerate the wait, it might be economical. If the purchase rests on receiving a warning before Friday’s shutdown, I would ask who makes the final round and when it ends.
 
 ## A vibration can come from outside
 
@@ -54,6 +82,18 @@ The catalogue and the customer’s account answer different questions. The Manau
 
 {{ include_html("snippets/analisis-de-empresas/latam/weg/evidencia.html", anim_shell="on") }}
 
+### Frequency means two things on the data sheet
+
+[The WEGscan100 technical data sheet](https://static.weg.net/medias/downloadcenter/h0a/h34/WEG-WEGscan100-brochure-50130686-en.pdf#page=18) describes vibration measurements on three axes with a maximum frequency of 13.3 kilohertz. A separate row puts expected battery life from the factory at three years at an ambient temperature of 25 degrees Celsius and 24 acquisitions per day. Those frequencies answer questions a buyer should ask separately.
+
+The first indicates how high a vibration frequency the measurement covers. The second describes how many times a day data are acquired under the conditions used to estimate battery life. Twenty-four evenly spaced acquisitions per day mean one per hour. Recording duration and the events that can trigger another recording determine how much of the day is actually observed.
+
+{{ include_html("snippets/analisis-de-empresas/latam/weg/decision.html", anim_shell="on") }}
+
+In a factory with repeating cycles I would compare each recording time with the stage of the cycle the motor is working through. If the machine performs a different operation every fifteen minutes and the sample always falls at the same minute of each hour, the history can contain thousands of examples of a single phase. Varying observation across phases could reveal which part of the pattern belongs to the normal process.
+
+In the contract I would request the actual history of valid acquisitions on the customer’s motors and the conditions used to estimate the next sensor replacement. Equipment in a warmer setting with a different recording configuration needs its own service forecast. Applying the data sheet’s three years across the fleet to set a single renewal date would ignore those differences.
+
 ## The workshop test
 
 Suppose there are forty alerts in a month and twenty-four match a confirmed fault. Twelve came before the spare parts order deadline. The first fraction, 24 out of 40, describes observed precision. The second, 12 out of 24, tells us which share of correct alerts arrived in time for that order.
@@ -62,9 +102,23 @@ Suppose there are forty alerts in a month and twenty-four match a confirmed faul
 
 I would also check repair logs for failures that never triggered an alert. If the diagnosis arrives after the last parts truck leaves, it can be technically correct and still leave the factory waiting. How much time did the crew actually have to act?
 
+### A cooling tower pump in Wales
+
+[ABB describes a January 2020 incident at a Tarmac plant in South Wales](https://new.abb.com/news/detail/87000/smart-sensors-proven-to-prevent-failures-at-south-wales-aggregate-works). Its sensors identified bearing deterioration in a 132-kilowatt motor driving a cooling tower pump. The team was able to replace them during scheduled downtime. The account combines three elements I would seek in any supplier’s trial, an identifiable machine, a specific component and an intervention placed on the production calendar.
+
+To compare ABB’s offer with WEG’s I would request similar files from both suppliers and a sample of alerts eventually dismissed by the workshop. ABB’s account clarifies what maintenance did. We still need to estimate whether ordinary inspection would have caught the same wear in time. A preventive order already open before the alert would change the value attributable to the sensor.
+
 ## The parts list behind the sensor
 
 In the demonstration by [Vale](https://www.vale.com/en/w/vale-day-2026-artificial-intelligence-tubarao/-/categories) a signal prompts work for the next stop. For a manufacturer like WEG that request opens another commercial opportunity. Customers may need to find the motor version, identify a compatible spare and obtain a delivery date. Those tasks remain valuable even when an outside specialist confirms diagnosis.
+
+### One alert can require two different parts lists
+
+[WEG Motor Specialist](https://static.weg.net/medias/downloadcenter/h62/h15/WEG-WEGscan-brochure-10000183-pt.pdf#page=12) is offered for electric motors from different manufacturers. That expands the number of machines a factory can observe through one tool. It also creates work for the inventory manager. Two motors with the same power rating can come from different makers and one may have undergone a repair that changed the parts installed.
+
+In a commercial trial I would choose another brand’s motor whose record had already changed at the workshop. I would ask the vendor to trace the alert to the serial number of the machine that generated it and the version of its record consulted. Stores would check whether the item showing as available matched the last documented repair. Correctly identifying wear can still end in an urgent shipment if the old part number was reserved.
+
+The item I would request at order close is which part went back to stores unused. Rising returns may mean recommendations came early enough for the workshop to choose among several repairs. They can also signal catalogue errors. I would separate the cost of transporting the part from the cost of keeping it reserved while another machine might need it.
 
 ## Ordering by standard freight
 
@@ -74,10 +128,22 @@ I would separate the part price from delivery before shutdown. If the motor need
 
 Twenty-six shipments leave 14,400 reais. If holding early spares costs 1,500 monthly, the annual result becomes a loss of 3,600. I would test pooling stock across compatible motors before duplicating stores.
 
+### What sharing inventory is worth
+
+Suppose two factories each keep a spare worth R&#36;80,000 and financing inventory costs 12% a year. Combining the two reserves into one frees R&#36;80,000 of capital and avoids R&#36;9,600 in annual financing costs. The R&#36;80,000 is released once. The R&#36;9,600 can recur as long as the inventory difference and financing cost persist.
+
+To test the proposal I would reconstruct a year of requests with the time each reservation started and the part was returned or consumed. If the part was tied up in one factory when the other needed it, I would charge the special shipment and extra wait to the shared reserve. Two special transfers of R&#36;5,000 each would already use up the financing benefit. That is a specific reason to ask the provider to retain the history of cancelled reservations.
+
 ## A diagnosis the workshop rejects
 
 I would retain orders where another machine caused vibration and the motor remained in service. Maintenance would decide whether to return, reassign or keep the part. That decision cost also belongs in the initial alert evaluation.
 
+In disagreements with the workshop I would distinguish an incorrect recommendation from one that cannot yet be checked. If repair is deferred to the next shutdown and the motor continues running, the case stays open. If the workshop examines the assembly and finds the source in the adjacent machine, there is an opportunity to improve attribution. I would request the original report even if the system produces a corrected version after learning the outcome.
+
+A useful check would show the same history to a second reviewer with machine names withheld. First they would see the signal from a single sensor. Then they would receive simultaneous signals from nearby machines and their work schedules. The change between assessments helps determine whether to pay for a different algorithm or to connect a machine still monitored separately.
+
 ## The second plant’s contract
 
 WEG could sell more sensors or charge for monitoring. I would request installation, calibration and first-month review costs at each plant to estimate repeatability. Renewal reveals willingness to pay after equipment purchase.
+
+At renewal I would request three bids for the same motors over the same period. One would include access to measurements alone, another would add automatic diagnosis and the third would include specialist reviews. I would compare the second with the first on analysis time actually freed. The third would have to show which decisions changed relative to what the workshop would have done with the available diagnosis. Each layer of service would then have its own opportunity to earn renewal.

@@ -1,0 +1,40 @@
+<div class="petrochina-decision" data-demo="petrochina-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.petrochina-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.trace {display:grid;grid-template-columns:20px 1fr 72px;gap:8px;align-items:center;margin:10px 0;font-size:.81rem}
+.trace i {position:relative;background:linear-gradient(90deg,transparent 49%,var(--ink) 49% 51%,transparent 51%),repeating-linear-gradient(90deg,var(--bg) 0 1px,transparent 1px 10%);height:45px;box-shadow:inset 0 -2px var(--ink)}
+.trace b {position:absolute;width:15px;height:15px;top:15px;border-radius:50%;background:var(--a);box-shadow:0 0 0 2px var(--paper);transform:translateX(-50%)}
+.trace+.trace b {background:var(--c)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+}
+[data-md-color-scheme="slate"] .petrochina-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Dos modelos y un receptor reservado</h3>
+<p>Compara el tiempo de llegada de una señal. La línea vertical es la medición. Cada punto indica una predicción.</p>
+<fieldset><legend>Receptor</legend>
+<label><input type="radio" name="petrochina-decision" value="0" checked><span>Usado en el ajuste</span></label>
+<label><input type="radio" name="petrochina-decision" value="1"><span>Reservado</span></label>
+<div class="case case0"><p>Medición real del ejemplo · 100 ms</p>
+<div class="trace">A<i aria-hidden="true"><b style="left:55%"></b></i>101 ms</div>
+<div class="trace">B<i aria-hidden="true"><b style="left:30%"></b></i>96 ms</div>
+<p>Error absoluto · A 1 ms y B 4 ms.</p></div>
+<div class="case case1"><p>Medición real del ejemplo · 100 ms</p>
+<div class="trace">A<i aria-hidden="true"><b style="left:90%"></b></i>108 ms</div>
+<div class="trace">B<i aria-hidden="true"><b style="left:40%"></b></i>98 ms</div>
+<p>Error absoluto · A 8 ms y B 2 ms.</p></div>
+</fieldset>
+<p class="source">Ejemplo inventado para una señal. Un estudio de onda completa contrasta la forma de muchas señales además de sus tiempos de llegada.</p></div>

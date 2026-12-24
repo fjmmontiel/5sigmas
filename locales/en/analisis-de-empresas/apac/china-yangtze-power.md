@@ -30,11 +30,31 @@ The company operates six large cascade stations along the main stem of the Yangt
 
 Multiplying inspection days saved by the company’s average daily generation would be a mistake. We would need to know which units were offline, whether another job was running concurrently and how much water could have passed through the turbines. A shorter inspection can reduce crew exposure without returning a turbine to service any earlier.
 
+### The half of research outside the expense line
+
+A second research figure changes the reading of the accounts considerably. In [the R&D breakdown of its annual report](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=14), China Yangtze Power publishes amounts in tens of thousands of yuan. Converted to millions, the 1,166.89 recognised as an expense for the year is accompanied by another 1,287.97 that the company capitalised. The combined effort reaches RMB2,454.86 million, or 2.85% of revenue.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/decision.html", anim_shell="on") }}
+
+Someone comparing companies on the expense line could conclude that the bigger research effort belongs to the one recognising the entire project cost in year one. At the other company, some of the work may have been recorded in an asset whose cost will reach earnings over several years. To compare programmes I would request the expense and newly capitalised amounts for each year, keeping amortisation of earlier projects separate.
+
+In [the consolidated cash flow statement](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=88), payments to acquire or construct fixed, intangible and other long-term assets were RMB18,488 million in 2025 and RMB14,634 million in 2024, rounded to the nearest million. Adding the RMB2,455 million of R&D to those RMB18,488 million would be risky. Some capitalised work could already be reflected in the payments and recognising an investment and paying for it can fall on different dates.
+
+[The research staffing note](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=15) identifies 191 full-time staff and 1,761 working part-time on research. To budget a second inspection campaign I would ask for the days contributed by civil engineering specialists, operators and the image interpretation team. Counting every contributor as though they worked on the robot throughout the year would produce another hard-to-defend figure. These accounts leave the vehicle’s specific AI spending unidentified.
+
 ## From a workboat to a shared fleet
 
 In [an account of the maintenance workshop](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2024081107373736858/index.html), the parent company traces the history of its first multipurpose workboat. Work began in 2013 and took five years across design, selection, testing and commissioning. The aim was to serve different installations at Gezhouba and Three Gorges. Sharing machinery across stations predates this generation of robots.
 
 The [2025 description of the network](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2025121219323831831/index.html) covers more than 1,800 kilometres. The group also reports inspections of three Xiluodu tailrace tunnels, the longest measuring 1.8 kilometres. Reach inside a tunnel and time spent in the basin answer different needs. In valuing the fleet I would separate attachments that travel between sites from those that have to fit a particular geometry.
+
+### What has to be hired to test a robot
+
+[A procurement notice from China Three Gorges](https://eps.ctg.com.cn/cms/channel/2ywgg1/240630464.htm) helps reconstruct some of what happens before a demonstration. The parent sought third-party support for field testing of a project detecting underwater defects on large dams. Requested items include a crane, container transport, vehicles, vessels and support staff to move equipment and handle cables.
+
+One figure in the notice is tempting. A bidder had to demonstrate experience on an individual underwater robot inspection contract worth at least RMB200,000. It is a qualification concerning the supplier’s previous work. Treating it as the price paid for this test, let alone the purchase price of the Xiluodu robot, would change the meaning of the figure entirely.
+
+When choosing between a shared fleet and local equipment, I would separate the items that travel with the machine from those available for hire near each dam. If the supplier has to bring a crane from another province on every visit, a local set of accessories may change little. If container transport entails days of waiting and the other services are available locally, that same set could let the next campaign proceed.
 
 ## Three machines for different surfaces
 
@@ -46,6 +66,16 @@ The 300 metres describe a capability. For the Xiluodu inspection, the [operator�
 
 An earlier project provides an unusually useful check. At Xiangjiaba, the company says it compared the first system’s observations with a subsequent inspection after draining the pool. A surface that can later be seen dry offers a way to study which defects the image missed. That comparison at another station does not establish an error rate at Xiluodu.
 
+### A wall with a known reference
+
+In [a trial the parent described in November 2025](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/dzl_xhl/2025111310013284253/index.html), technicians used a test block of concrete that the vehicle had to locate underwater. The account covers trials at Xin’anjiang and Baihetan and describes several positioning systems used together. The concrete reference changes the quality of the question that can be asked back on shore. Someone knows in advance which object had to be found.
+
+For the next trial I would ask the team preparing the references to retain the positions and measurements without disclosing them to those reviewing the runs. Afterwards I would compare the distance between reported and known positions, measurement error and missed references. One map can identify every object and place them two metres to the right. Another can locate nine accurately and miss the tenth. They require different corrections.
+
+In Canada, [Hydro-Québec’s research institute says Maski has been part of its diving team since 2006](https://www.hydroquebec.com/innovation/en/technological-evolution/research-institute-history/). Its robot is operated from a mobile console and uses sonar and cameras to reconstruct its surroundings in three dimensions. The existence of that capability long before recent models offers a useful benchmark for how much automated analysis adds to a vehicle already capable of remote operation.
+
+I would compare the hours two experienced operators need to return to the same point using a conventional map and automatically selected matches. I would give them runs from different dates with some surfaces covered in sediment. If the machine shortens search time and the expert still has to review every difficult area, I would credit the improvement in localisation and retain the technical review budget.
+
 ## When twenty free days buy another job
 
 {{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/contraste-economico.html", anim_shell="on") }}
@@ -54,17 +84,39 @@ Freed days can go three ways. The operator can bring a repair forward, avoid hir
 
 Multiplying twenty days by Xiluodu’s capacity and an average electricity price would assume the entire station was idle for that inspection and could sell the additional energy. That would require unit status, water constraints and actual dispatch. If the units would have run just as well with divers, the benefit of reducing human exposure remains even with zero generation uplift.
 
+### One machine-hour among eighteen units
+
+[The parent’s operating profile](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2026080516570572629/index.html) puts Xiluodu’s installed capacity at 13.86 gigawatts. The company describes [eighteen generating units across the two banks](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2026060110493127633/index.html). Dividing capacity equally gives a benchmark of 770 megawatts per unit. That average supports a scale test without assuming that all eighteen were stopped or that any one unit was operating at full load.
+
+Suppose an inspection was holding up the return of a single unit and the new technique makes it available six hours earlier. At full benchmark capacity the illustrative maximum would be 4,620 megawatt-hours. If the remaining machines could meet all demand for three of those hours and only 200 megawatts were left to serve for the other three, potential additional delivery falls to 600 megawatt-hours.
+
+The remaining question is what would have happened to the water. If it could have been stored to generate the same energy later, the price difference between the two periods and reservoir operating constraints matter. If that plant could no longer use it, the cascade operator has another question, which downstream units could have used the flow under each scenario. One release can run through more than one income statement.
+
 ## A traceable line of AI research
 
 In May 2025 [China Yangtze Power highlighted its team’s work](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025052208382294936/index.html) on symbolic regression. The [paper in Nature Communications](https://www.nature.com/articles/s41467-025-59288-y) describes Sym-Q, which uses reinforcement learning to search for mathematical expressions that fit observations. A specialist can intervene as the expression takes shape to incorporate knowledge of the phenomenon.
 
 Consider a signal that increases with machine load. Two formulas might fit observations at half load and make quite different predictions near full load. I would hold back observations from other operating regimes to see which relationship remains physically plausible. The paper documents research into the method. The available sources do not connect Sym-Q to the robot that shortened inspection time.
 
+### The inspector that climbs instead of diving
+
+In June 2026 [China Yangtze Power described another robot at Xiluodu](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2026060110493127633/index.html). This one travels along the ducts of gas-insulated power lines that carry electricity from the underground generating halls to the surface. The company describes a vertical rise of nearly 500 metres. In certain sections staff had to wait for the line to be disconnected and use scaffolding to reach the work location.
+
+The operator highlights climbing, inspection around the full circumference and thickness measurement using electromagnetic ultrasound. It reports an error of 0.01 millimetres in thickness measurement. Instrument precision on a metal wall and the ability to recognise the same mark in the concrete of a submerged basin require independent tests. Transferring the number of decimal places from the first to the second would be a poor way to choose a supplier.
+
+There is a useful comparison for procurement. In one application the previous cost may include erecting and dismantling scaffolding and in the other mobilising a diving team. Before valuing automatic image interpretation I would deduct the savings already gained by changing how the site is reached. The AI trial would start with two crews using the same machine and instruments.
+
 ## Finding the same mark a year later
 
 I would keep the original track separate from the interpreted map. For each annotation I would request the fixed landmark used to locate it and the uncertainty around its position. On a return visit, images of a joint taken at different distances can suggest a change in size even if the concrete is unchanged.
 
 The civil engineering lead would decide when two observations refer to the same point. An unresolved discrepancy would remain open alongside the earlier images. I would assess the map by counting how many old marks a different operator can relocate without calling the pilot from the previous campaign.
+
+### What to do with two overlapping measurements
+
+Imagine a mark on a test map measuring twelve millimetres in the first survey and fourteen in the next. Estimated reading uncertainty for each measurement is two millimetres either way. The first admits values between ten and fourteen and the second between twelve and sixteen. An unchanged thirteen-millimetre mark fits both intervals. Different sizes on the two dates are also consistent with the observations.
+
+For the desk review I would retain the scale used, observation distance and the specialist’s decision on whether both measurements cover the same endpoints of the mark. If a new software version includes a shadow in the outline, I would reprocess the first survey with that same version before attributing the difference to the passage of time.
 
 ## What falls outside the map
 
@@ -82,6 +134,10 @@ To evaluate operator assistance I would give the same survey runs to two groups 
 
 For the next campaign I would track surface area with a verifiable assessment per labour hour, alongside missed serious defects and underwater exposure time. If the robot improves access but automatic mapping worsens detection in turbid water, I would retain remote imaging and remove that filter from review. The two purchases can be evaluated separately.
 
+I would add a measure of the work the map causes crews to repeat. A hundred-square-metre wall can be covered in one pass and then require four further visits to particular points to clear up questions. The operator’s log should make it possible to count how many visits arose from a poor image and how many from reviewers disagreeing over a perfectly legible one.
+
 ## What I would buy for the next outage
 
 If most delay comes from moving equipment, I would price a second set of attachments at the destination before a whole new robot. If both sites need the same specialist on the same day, I would compare training another operator with outsourcing the second inspection. The decisive record would be the schedule of jobs that could not go ahead and the resource missing from each.
+
+At close I would compare the cost of returning the machine to a specific point with the cost of a second onshore reading of the recorded run. Where another reading resolves most questions, an archive accessible across stations can free up more vehicle days than another classifier. Where the missing piece is the image needed to decide, funding goes back to the acquisition team. The next campaign can test that choice by counting repeat visits avoided.

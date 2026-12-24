@@ -1,0 +1,43 @@
+<div class="weg-decision" data-demo="weg-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.weg-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.scope {position:relative;margin:20px 10px 0;background:linear-gradient(to right,var(--bg) 36.66%,var(--b) 36.66% 53.33%,var(--bg) 53.33%);height:78px;border-bottom:2px solid currentColor}
+.scope i {position:absolute;top:30px;width:13px;height:13px;border:2px solid var(--paper);border-radius:50%;background:var(--a);transform:translateX(-50%)}
+.scope .hit {background:var(--paper);border-color:var(--ink);box-shadow:0 0 0 2px var(--paper)}
+.ruler {display:flex;justify-content:space-between;font-size:.7rem;margin:4px 0}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .weg-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Ten minutes of vibration</h3>
+<p>The episode lasts from minute 22 to minute 32. Change the spacing between instantaneous readings taken from minute zero.</p>
+<fieldset><legend>Sampling interval</legend>
+<label><input type="radio" name="weg-decision" value="0" checked><span>60 min</span></label>
+<label><input type="radio" name="weg-decision" value="1"><span>15 min</span></label>
+<label><input type="radio" name="weg-decision" value="2"><span>5 min</span></label>
+<div class="case case0"><div class="scope" aria-hidden="true"><i class="out" style="left:0.00%"></i></div>
+<div class="ruler" aria-hidden="true"><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
+<p>The only reading comes before the episode.</p></div>
+<div class="case case1"><div class="scope" aria-hidden="true"><i class="out" style="left:0.00%"></i><i class="out" style="left:25.00%"></i><i class="hit" style="left:50.00%"></i><i class="out" style="left:75.00%"></i></div>
+<div class="ruler" aria-hidden="true"><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
+<p>One of four readings falls inside, at minute 30.</p></div>
+<div class="case case2"><div class="scope" aria-hidden="true"><i class="out" style="left:0.00%"></i><i class="out" style="left:8.33%"></i><i class="out" style="left:16.67%"></i><i class="out" style="left:25.00%"></i><i class="out" style="left:33.33%"></i><i class="hit" style="left:41.67%"></i><i class="hit" style="left:50.00%"></i><i class="out" style="left:58.33%"></i><i class="out" style="left:66.67%"></i><i class="out" style="left:75.00%"></i><i class="out" style="left:83.33%"></i><i class="out" style="left:91.67%"></i></div>
+<div class="ruler" aria-hidden="true"><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
+<p>Two of twelve readings capture it, at minutes 25 and 30.</p></div>
+</fieldset>
+<p class="source">Conceptual illustration by 5Sigmas. Actual recording length and schedule depend on the equipment installed.</p></div>

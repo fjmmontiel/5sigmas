@@ -51,6 +51,26 @@ Para seguir el ritmo de la perforación hay una cifra más cercana al trabajo de
 
 {{ include_html("snippets/analisis-de-empresas/latam/ypf/metros.html", anim_shell="on") }}
 
+### El denominador de Vaca Muerta
+
+La [presentación a inversores de YPF de 2025](https://investors.ypf.com/documents/presentaciones/YPF-IR-DAY-2025-presentation.pdf#page=24) incluye una nota al pie que merece tanta atención como el gráfico de velocidad. Desde el primer trimestre de 2023 la compañía recalculó la serie dividiendo la distancia total perforada por los días de perforación. Para quien compara a dos equipos, la diferencia respecto a hacer una media de sus velocidades puede ser grande.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ypf/decision.html", anim_shell="on") }}
+
+Al asignar ocho días al pozo rápido se obtienen 3.600 metros en diez días. Al reservarle solo dos se obtienen 2.400. La campaña parece ganar o perder 120 metros diarios según a qué pozo se dediquen las jornadas. Los dos equipos han mantenido exactamente su velocidad y el centro de apoyo podría haber funcionado igual de bien en ambas campañas.
+
+En [los resultados del tercer trimestre de 2026](https://www.sec.gov/Archives/edgar/data/904851/000155485526002241/MainDocument.htm), YPF publicó un promedio de 354 metros por día en los bloques principales de petróleo de esquisto para los primeros nueve meses del año. Restar los 341 del último trimestre de 2025 da trece metros diarios. Los intervalos tienen distinta duración. Para llamar a esos trece metros una mejora del centro querría saber cuánto tiempo pasó cada equipo en cada clase de tramo y qué otras cosas cambiaron en la campaña.
+
+El mismo informe da una pista. Durante el trimestre se perforó de una sola carrera una sección horizontal de 4.770 metros en un pozo de diámetro reducido. La compañía explica que repitió el resultado en otros tres pozos en unos diez días con diferentes equipos y proveedores. Para el analista es una oportunidad de estudiar la repetición de una práctica. El récord describe la longitud conseguida de una vez y el promedio describe cuántos metros se consiguieron por día en el conjunto de bloques.
+
+### Cuando hasta el pasado cambia de velocidad
+
+La [presentación de resultados del tercer trimestre de 2026](https://inversores.ypf.com/documents/presentaciones/YPF%20-%20Investor%20Presentation%203Q26.pdf#page=23) permite reconstruir una serie más homogénea. YPF explica que ha vuelto a calcular los datos para los pozos de diámetro reducido, que considera representativos del diseño que quiere extender en Vaca Muerta. Incluye el núcleo de explotación y La Angostura Sur. El ejercicio de 2023 aparece ahora con 274 metros diarios, dos más que en la presentación anterior.
+
+A esos 274 les siguen 303 en 2024, 326 en el conjunto de 2025 y 354 en los primeros nueve meses de 2026. La diferencia entre los dos últimos valores de la serie revisada es de 28 metros al día, un 8,6 % sobre la base de 2025. En la comparación de trece metros que acabamos de hacer se partía de un trimestre, aquí de un año recalculado. Para el presupuesto de otro pozo del mismo diseño elegiría esta serie y conservaría la fecha de la revisión.
+
+También interesa la velocidad del trabajo que viene después. La compañía sitúa la actividad de fractura no convencional en 262 etapas mensuales por equipo durante 2025 y 294 en los primeros nueve meses de 2026. Perforar antes solo adelanta el primer ingreso si hay un equipo disponible para la etapa siguiente y la conexión está lista. Seguiría el tiempo que cada pozo terminado de perforar pasa esperando esa segunda cita.
+
 ## Quién ve la desviación
 
 Corva, proveedor de YPF, describe un centro de integración en tiempo real que reúne a los equipos de campo y a los especialistas que siguen la perforación, la terminación de los pozos y las intervenciones posteriores. Según [Corva](https://www.corva.ai/blog/ypf-corva-real-time-well-construction), la colaboración combina datos operativos, análisis avanzado e IA. La empresa presenta una mayor autonomía como objetivo de la siguiente etapa.
@@ -65,9 +85,29 @@ Si se reduce a dos minutos la espera inicial y el resto se mantiene, el tiempo t
 
 Compararía tramos de pozos de geología y profundidad parecidas. Separaría los casos donde cambió la decisión de aquellos donde el ingeniero confirmó el plan anterior. ¿Cuánto tiempo de equipo parado se evitó en cada grupo?
 
+### Qué significa estar a veintidós metros
+
+En [su explicación de la navegación del pozo](https://vacamuertachallenge.ypf.com/walking-rigs.html), YPF utiliza una sección horizontal de 2.500 metros y una diferencia angular de medio grado. Sostenida a lo largo de toda esa distancia, la desviación deja el extremo a unos 22 metros de la trayectoria de referencia. Es una cuenta de geometría, útil para entender por qué el especialista necesita conocer la posición y la naturaleza de la roca a la vez.
+
+Imaginemos que en el archivo de un turno hay dos curvas que parecen coincidir a las nueve. La primera indica dónde se encontraba el trépano a esa hora. La otra describe una propiedad que el sistema recibió a las nueve y que corresponde a una profundidad recorrida con anterioridad. Leer las dos cifras bajo la misma marca horaria produciría una descripción muy precisa de un lugar equivocado.
+
+Al revisar un expediente conservaría juntos el identificador de pozo, la profundidad a la que corresponde la medición, el instante de captura y el de disponibilidad en la sala. Pediría al equipo que reconstruye la jornada que trabaje primero con la versión recibida en directo y después con la corregida al cierre. Entre ambas aparece la parte de la aparente inteligencia de una recomendación que procede de conocer el futuro.
+
+[La versión inglesa de la memoria de YPF](https://sustentabilidad.ypf.com/assets/docs/en/YPF-Sustainability-report-2024.pdf#page=117) sitúa al asistente PYWO a disposición de los usuarios de perforación e intervención de pozos. Al revisar su aportación distinguiría las ocasiones en que un especialista consulta el dato correcto por primera vez gracias al asistente de las ocasiones en que ya tenía ese dato abierto y utiliza la respuesta para redactar el parte. En el segundo caso buscaría el ahorro al cierre del turno.
+
 ## La experiencia del pozo anterior
 
 La comparación con pozos cercanos descrita en el caso de [Sinopec](https://jhof.sinopec.com/jhof/news/mtjj/2026/6/I1519033101714456577.shtml) ofrece una manera de interrogar la recomendación. Recomponer el historial con todas las perforaciones conocidas hoy sería fácil. Para evaluar la decisión original retiraría las que todavía no existían y fecharía las interpretaciones disponibles al comenzar el turno.
+
+### Cómo construiría Vista el pozo comparable
+
+Otro operador de Vaca Muerta publica parte del trabajo necesario para comparar campañas. En [la presentación de abril de 2025 de Vista](https://vistaenergy.com/contenidos/5e844bf85f0fed4147404c548305ebf6_20250430_Investor_Presentation_-_web.pdf#page=12), la empresa lleva los resultados de Bajada del Palo Oeste a un diseño de 2.800 metros de sección lateral y 47 etapas de fractura. El cálculo de coste de perforación y terminación por pozo pasa de 16,6 millones de dólares para el grupo de 2019 a 14,2 millones para el de 2024.
+
+Una nota identifica hasta las plataformas que entran en la comparación. Las dos primeras representan 2019 y las numeradas de la 22 a la 30 representan 2024. Quien quiera discutir el resultado sabe a qué grupo de pozos dirigirse y puede preguntar por los cambios de diseño, las condiciones del terreno y el aprendizaje acumulado durante las campañas intermedias.
+
+En la lámina de YPF el diseño de referencia incluye cuatro pozos por plataforma, una longitud medida de 6.200 metros, una lateral de 3.000 y cincuenta etapas. Dividir el coste de Vista por 2.800 y multiplicar por 3.000 trataría la preparación de la plataforma, el tramo vertical y las otras tres etapas como si todos variasen con la longitud lateral en la misma proporción. Solicitaría las tarifas de cada parte antes de ordenar las dos empresas por eficiencia.
+
+Para estimar qué puede aprender YPF de un pozo vecino me quedaría con la idea de identificar la cohorte de antemano. En la primera prueba elegiría las plataformas anteriores cuyo historial estaba completo al empezar la nueva. En la segunda añadiría las que terminaron mientras se perforaba. Si las conclusiones cambian mucho, parte de la ventaja se debe a la rapidez con que los equipos comparten experiencias nuevas.
 
 ## El precio de reservar un especialista
 
@@ -77,17 +117,47 @@ La central de apoyo puede atender varias operaciones a la vez. La decisión econ
 
 Treinta horas dejan 24.000 dólares de margen. Si ocho coinciden con otro trabajo que impedía continuar igualmente, las 22 restantes aportan 88.000 y faltan 8.000. La hora en la pantalla y la hora facturada pueden contar historias distintas.
 
+### Qué tendría que ocurrir para ahorrar mil millones
+
+[YPF presentó a sus inversores](https://investors.ypf.com/documents/presentaciones/YPF-IR-DAY-2025-presentation.pdf#page=24) una expectativa de ahorro de unos 1.000 millones de dólares durante el periodo 2025 a 2029, unos 200 millones al año en promedio. El título del cálculo reúne Toyota Well y el centro de integración en tiempo real, RTIC. La fecha, el alcance conjunto y el carácter estimado cambian lo que un comprador de software puede aprender de la cifra.
+
+En esa página conviven un dato de 272 metros diarios en 2023, una estimación de 360 en 2025 y otra de 439 para 2029. El primer número y los dos escenarios figuraban en la misma gráfica.
+
+Una manera de comprobar el orden de magnitud sería repartir los 200 millones entre un número supuesto de pozos comparables. Con doscientos al año sale un millón por pozo. Con cuatrocientos salen 500.000 dólares. En ambos casos pediría una conciliación que distinguiera menos días de alquiler, menos materiales desperdiciados, menos servicios externos y producción que empieza antes. Los tamaños de campaña son ejemplos para interrogar la previsión.
+
+Si el mismo día se ahorra al preparar mejor los equipos y al resolver antes una duda, los dos responsables de proyecto tienen buenos motivos para incluirlo en su presentación. Para el grupo solo existe una factura de alquiler de ese día. Asignaría el ahorro al pozo y dejaría constancia de las dos intervenciones hasta que una comparación permita repartir el mérito con fundamento.
+
 ## Quién recibe el aviso al cambiar el turno
 
 Conservaría el momento de detección y el de aceptación por la persona responsable. Durante el relevo comprobaría si una consulta entró dos veces en la cola o quedó sin destinatario. El coordinador reconciliaría esos episodios con el parte de campo antes de atribuir una reducción de espera a la plataforma.
+
+### La consulta que termina en otro parte
+
+Una petición puede entrar por la sala antes de medianoche, pasar al equipo de intervención y cerrarse después del relevo. Si se toma el registro diario de cada mesa, la primera parece haber dejado una pregunta abierta y la segunda haber resuelto un problema que nunca recibió. Conservaría el identificador de la petición a través de los dos partes y comprobaría quién aceptó la transferencia.
+
+En una auditoría de PYWO daría al responsable del turno entrante una copia de lo que recibió, sin las aclaraciones añadidas después. Le pediría que identificase qué dato faltaba, qué versión de la respuesta había visto el campo y a quién le tocaba contestar. Si para averiguarlo tiene que recurrir al historial personal de mensajes de un compañero, el centro ha ganado una respuesta rápida a costa de una dependencia difícil de mantener.
 
 ## La consulta que no necesita una pantalla nueva
 
 Una instrucción repetida puede resolverse mejor actualizando la documentación de trabajo. Separaría las consultas que exigen interpretar datos recientes de las que solo requieren localizar una referencia aprobada. En las segundas compararía primero un índice común con el servicio especializado.
 
+### Qué se paga al abrir otro frente
+
+En [el 20-F de 2025](https://www.sec.gov/Archives/edgar/data/904851/000119312526126363/d95578d20f.htm) hay un ejemplo de por qué conviene conocer el contrato de operación antes de repartir el coste del centro. En áreas no convencionales de la cuenca Neuquina donde YPF participaba sin ser el operador, su inversión neta ascendió a 416 millones de dólares en perforación y terminación y otros 223 millones en instalaciones de producción y demás inversiones de capital.
+
+Esos 639 millones describen la participación económica de YPF. Para saber si la sala de Torre Madero puede prestar servicio a uno de esos activos habría que conocer los derechos de acceso a los datos del operador, la cobertura de su propio centro y el acuerdo para repartir el coste. Una empresa puede financiar parte de un pozo sin elegir el software que verá el especialista del turno.
+
+En [el tercer trimestre de 2026](https://www.sec.gov/Archives/edgar/data/904851/000155485526002241/MainDocument.htm), YPF comunicó una inversión total de 1.287 millones de dólares, de los que 932 millones correspondían a exploración y producción. Para los primeros nueve meses el grupo acumulaba 3.607 millones. El trimestre está incluido en el acumulado. Ninguno de estos importes identifica lo pagado por Corva ni el coste de desarrollar y mantener PYWO.
+
 ## Dos pozos que preguntan a la vez
 
 Presentaría la espera en horas de baja demanda y durante coincidencias entre equipos. Si el retraso aparece solo con dos consultas simultáneas, estudiaría la distribución de turnos antes de aumentar capacidad de procesamiento.
+
+### Diez minutos de conversación y cuarenta de espera
+
+En una reconstrucción de la cola mantendría las horas reales de llegada y la especialidad que exigió cada caso. Un equipo con dos ingenieros disponibles puede comportarse como una mesa con una sola persona durante los cuarenta minutos en que ambas consultas necesitan al mismo geólogo. Simularía dos cambios con las mismas llegadas, reservar una segunda persona de esa especialidad y adelantar la preparación de la información que recibe la primera.
+
+Si el geólogo dedica treinta minutos a reunir antecedentes y diez a interpretarlos, un buen resumen de casos anteriores podría dejarlo disponible para la segunda consulta mucho antes. Si pasa los cuarenta contrastando interpretaciones con el equipo de campo, el valor de ese resumen sería escaso. Conservaría una muestra de los resúmenes descartados y el motivo. Es el material que permite decidir si el fallo estaba en la documentación o en la selección automática del pozo comparable.
 
 ## La próxima campaña de YPF
 

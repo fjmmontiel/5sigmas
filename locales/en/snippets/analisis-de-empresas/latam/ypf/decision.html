@@ -1,0 +1,43 @@
+<div class="ypf-decision" data-demo="ypf-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.ypf-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.rig {display:grid;grid-template-columns:repeat(10,1fr);gap:3px;align-items:end;box-shadow:0 2px var(--ink);margin:18px 0}
+.rig i {display:grid;place-items:center;min-height:44px;background:var(--b);font-style:normal;color:var(--paper);font-size:.77rem}
+.rig i.top {min-height:88px;background:var(--a)}
+.rig+p {font-size:1.04rem;font-weight:bold}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .ypf-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Ten days shared between two wells</h3>
+<p>A advances 400 metres daily and B advances 200. Change the number of days spent on A.</p>
+<fieldset><legend>Days on A</legend>
+<label><input type="radio" name="ypf-decision" value="0" checked><span>2</span></label>
+<label><input type="radio" name="ypf-decision" value="1"><span>5</span></label>
+<label><input type="radio" name="ypf-decision" value="2"><span>8</span></label>
+<div class="case case0"><div class="rig" aria-hidden="true"><i class="top">A</i><i class="top">A</i><i>B</i><i>B</i><i>B</i><i>B</i><i>B</i><i>B</i><i>B</i><i>B</i></div>
+<p>800 m + 1600 m</p>
+<p>Ten-day average · 240 m/day. The simple average of the two rates stays at 300.</p></div>
+<div class="case case1"><div class="rig" aria-hidden="true"><i class="top">A</i><i class="top">A</i><i class="top">A</i><i class="top">A</i><i class="top">A</i><i>B</i><i>B</i><i>B</i><i>B</i><i>B</i></div>
+<p>2000 m + 1000 m</p>
+<p>Ten-day average · 300 m/day. The simple average of the two rates stays at 300.</p></div>
+<div class="case case2"><div class="rig" aria-hidden="true"><i class="top">A</i><i class="top">A</i><i class="top">A</i><i class="top">A</i><i class="top">A</i><i class="top">A</i><i class="top">A</i><i class="top">A</i><i>B</i><i>B</i></div>
+<p>3200 m + 400 m</p>
+<p>Ten-day average · 360 m/day. The simple average of the two rates stays at 300.</p></div>
+</fieldset>
+<p class="source">5Sigmas illustration using YPF’s method. Total metres divided by drilling days.</p></div>

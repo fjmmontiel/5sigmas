@@ -51,6 +51,16 @@ El error inverso también cuesta dinero. Dos personas que llaman desde teléfono
 
 La [guía del municipio de Cubatão de julio de 2025](https://cubatao.sp.gov.br/agua-direito-essencial-saiba-como-denunciar-a-falta-de-abastecimento-e-problemas-com-a-rede-de-esgoto/) recoge también canales de reclamación ante la empresa y las autoridades. Una prueba limitada a la línea telefónica de Sabesp podría dar por perdido a un vecino que ha continuado el trámite por otra vía.
 
+### Cuando quien llama se mueve y el agua sigue allí
+
+[La página de atención de Sabesp](https://www.sabesp.com.br/fale-com-a-sabesp) permite seguir solicitudes en la oficina virtual, pedir servicios por mensajería y recurrir a una videollamada con intérprete de la lengua de signos brasileña. Pensemos en la repartidora que avisó desde la esquina. Al cerrar su ruta puede estar en otro municipio. Un mensaje posterior que utilice su posición actual como referencia para buscar la avería acabaría en otra oficina.
+
+En la prueba de continuidad guardaría tres identificadores separados. Uno corresponde al aviso que permite a la persona preguntar qué ocurrió con su comunicación. Otro representa la avería que investiga la cuadrilla. El tercero pertenece a la relación comercial de un cliente con la empresa cuando esa relación existe. El primer aviso de una fuga visible puede ser perfectamente útil con los dos primeros.
+
+El caso difícil llega cuando alguien que sí vive en el edificio utiliza el mismo número de aviso para consultar una factura. Esa persona necesita primero conocer el estado del trabajo en la calle y después tratar una cuestión de su cuenta. Revisaría si el servicio puede informar sobre el primer asunto sin revelar datos de la vivienda y mantener la segunda conversación dentro del canal que verifica la identidad del titular.
+
+En la revisión de calidad incluiría avisos que empiezan en una llamada y terminan por escrito. Contaría cuántas personas tuvieron que repetir la ubicación, cuántas conservaron la referencia al cambiar de canal y cuántas recibieron la respuesta en un formato que podían utilizar. Un sistema de voz excelente puede formar parte de un servicio agotador si cada conversación empieza de cero.
+
 ## Por qué la facturación de Sabesp incluye obras
 
 Los ingresos operativos alcanzaron 38.092,1 millones de reales en 2025, un 5,4 % más que en 2024. En la conciliación de ingresos aparecen por separado 24.761,1 millones por saneamiento y 14.437,4 millones por construcción. La cifra final recoge también el activo financiero de la concesión y deducciones como impuestos y tasas. [Informe 20-F, conciliación de ingresos brutos y netos](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm).
@@ -63,6 +73,14 @@ Una parte importante del cambio de un año a otro se explica por la construcció
 
 La compañía ofrece otra forma de mirar la escala. En el [informe del tercer trimestre de 2026, ingresos netos ajustados](https://www.sec.gov/Archives/edgar/data/1170858/000129281426005156/sbspr3q26_6k.htm), los servicios principales aportaron 5.958 millones de reales en el trimestre, un 9 % más que un año antes. La empresa descompone ese cambio en un efecto positivo del precio neto del 7,7 %, otro del volumen del 2,1 % y un efecto negativo del 0,8 % por la composición de las ventas. Es una medida ajustada de una parte del negocio durante tres meses. Extrapolarla al año y compararla directamente con la facturación contable mezclaría dos perímetros.
 
+### Una obra terminada y otra pendiente de ejecución
+
+En febrero de 2026, [Sabesp notificó al mercado una estimación preliminar de 15.200 millones de reales invertidos durante 2025](https://www.sec.gov/Archives/edgar/data/1170858/000129281426000233/sbs20260204_6k.htm) en infraestructura de abastecimiento y saneamiento. La comunicación advertía que la cifra aún no estaba auditada y la comparaba con 6.900 millones en 2024. Sirve para fechar el cambio de ritmo que percibían los equipos que gestionaban las obras.
+
+En [el tercer trimestre de 2026](https://www.sec.gov/Archives/edgar/data/1170858/000129281426005156/sbspr3q26_6k.htm) la empresa comunicó 4.500 millones de reales de inversión en el trimestre y unos 12.000 millones acumulados desde enero. La cartera contratada pendiente de ejecución alcanzaba 44.200 millones. Una contrata en esa cartera puede generar llamadas de vecinos antes de que comiencen las obras. La organización de atención necesita el calendario de trabajos futuros incluso cuando todavía no hay una orden de reparación abierta.
+
+Comprobaría qué información de la contrata se puede utilizar para responder a una persona que avisa de agua en la vía pública. Una obra anunciada para la próxima semana puede explicar una valla y resultar irrelevante para la pérdida de agua de hoy. Si la aplicación descarta automáticamente todo aviso próximo a una obra, parte de la aparente mejora en el número de llamadas atendidas podría proceder de incidencias que dejaron de investigarse.
+
 ## De los minutos de conversación a los metros cúbicos
 
 El [informe anual de Sabesp sobre pérdidas de agua](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) distingue el agua que se escapa de la red de la que llega al usuario y se registra mal. La primera depende, entre otras cosas, de localizar y reparar fugas, controlar la presión y renovar tuberías. En la segunda influyen los contadores y el registro de los usuarios. El contrato de concesión URAE-1 incluye objetivos de reducción de pérdidas por municipio.
@@ -72,6 +90,16 @@ Una atención telefónica más ágil solo podría influir directamente en una pa
 **Ejemplo de 5Sigmas.** Una fuga pierde medio litro por segundo a un ritmo constante. Adelantar una hora el momento en que se detiene evita la pérdida de 1.800 litros, o 1,8 metros cúbicos. Si adelantamos una hora el registro del aviso y la cuadrilla cierra la válvula a la misma hora que antes, el ahorro físico es cero. En los dos escenarios el indicador de la centralita mejora por igual.
 
 Para valorar el agua conservada pediría el coste de producirla y llevarla hasta ese punto y el valor de disponer de ella en ese momento. Aplicar sin más la tarifa de un hogar presupone que todo ese volumen habría generado una venta adicional.
+
+### La fuga que nadie ve desde la acera
+
+[Sabesp distingue en su programa de control de pérdidas](https://www.sabesp.com.br/o-que-fazemos/obras-programas/reducao-perdas/controle-perdas) el trabajo sobre fugas visibles del rastreo de las que permanecen ocultas. Entre las actuaciones que describe aparecen la gestión de la presión y la renovación de redes y conexiones deterioradas. Cada una modifica la frecuencia o el caudal de las averías que quedan disponibles para estudiar el rendimiento de la atención telefónica.
+
+En [su explicación de las inversiones previstas hasta 2029](https://www.sabesp.com.br/a-sabesp/mitos-verdades-saneamento), Sabesp cifra en unos 9.000 millones de reales el conjunto de medidas para combatir pérdidas, renovar redes, digitalizar sistemas e incorporar tecnologías. La empresa describe como operativa la combinación de imágenes de satélite e IA para localizar posibles fugas subterráneas. El presupuesto abarca varias líneas de trabajo y deja sin desglosar tanto el coste del análisis de imágenes como la factura de Watson.
+
+Supongamos que un análisis de imágenes identifica una zona el lunes. El martes llega la llamada que precisa la esquina y el miércoles una cuadrilla confirma la fuga. Para atribuir el adelanto al satélite comprobaría si el lunes ya se había asignado una visita y para qué día. Para valorar la llamada preguntaría si cambió el recorrido, la prioridad o la necesidad de recorrer la calle entera. Los dos equipos pueden aportar información valiosa a una misma reparación.
+
+Si el único adelanto comprobable fuera de treinta minutos y se mantuviera el medio litro por segundo del ejemplo, se habrían conservado 900 litros. La cuenta del agua tendría una sola línea de 900 litros y la del trabajo podría tener dos, una por la búsqueda de campo que se acortó y otra por la conversación que se evitó. Así se conserva el mérito de cada equipo sin contabilizar dos veces el mismo caudal.
 
 ## La prueba que haría al sistema de voz
 
@@ -89,6 +117,16 @@ Imagina cien averías. Si cada una genera una conversación de tres minutos, el 
 
 {{ include_html("snippets/analisis-de-empresas/latam/sabesp/minutos.html", anim_shell="on") }}
 
+### La segunda llamada que acaba en el regulador
+
+[El informe de octubre de 2026 de ARSESP](https://www.arsesp.sp.gov.br/Documentosgerais/Relat%C3%B3rio%20SAU%20ARSESP%20Saneamento%20-%20outubro%20de%202026.pdf#page=7) permite observar lo que llega al servicio de atención del regulador de São Paulo sobre Sabesp. En septiembre figuran 702 reclamaciones y en octubre 583. En los mismos dos meses las comunicaciones clasificadas en la categoría de otros asuntos pasan de 1.030 a 1.114. Para interpretar el cambio hace falta conocer también la actividad que llega por las demás vías.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/decision.html", anim_shell="on") }}
+
+Las reclamaciones bajaron en 119 y los demás asuntos crecieron en 84. Las solicitudes de información cayeron en 1.311. Al sumar los tres movimientos se explican los 1.346 contactos menos que recibió el regulador. La mayor parte de la variación se concentra en la consulta informativa, precisamente la que podría resolverse sin necesidad de desplazar a una cuadrilla.
+
+La proporción de reclamaciones sobre el total apenas varió, alrededor del 8,8 % en ambos meses. Antes de interpretar la reducción como un logro del canal telefónico pediría una muestra de los expedientes que pasaron por los dos servicios y el motivo por el que llegaron al segundo. ARSESP agrupa asuntos de toda la empresa y una reclamación puede tratar de facturación, suministro o saneamiento.
+
 ## El coste de atender dos veces
 
 Los minutos totales tampoco bastan para calcular el coste. Una conversación automática y otra con una persona consumen recursos diferentes. En el ejemplo de las cien averías separaría el gasto de las primeras cien llamadas, el de las cincuenta consultas posteriores y los minutos que el equipo dedica a reconstruir la conversación. Añadiría el mantenimiento de las integraciones y las visitas duplicadas. Una sola salida innecesaria podría borrar el ahorro de muchas llamadas.
@@ -99,9 +137,23 @@ Si las consultas repetidas caen y los trabajos se completan igual de rápido, ha
 
 Seguiría cada aviso hasta que el equipo de campo confirma el trabajo y el vecino recibe respuesta. ¿Cuánto tiempo transcurre entre dar la dirección una vez y saber que alguien se ocupa del problema?
 
+### La llamada que puede evitar un mensaje
+
+[United Utilities explica a sus clientes](https://corporate.unitedutilities.com/emergencies/how-we-manage-incidents/) cómo consultar las incidencias de suministro conocidas en su herramienta Up My Street y cómo comunicar un problema nuevo. La distinción ofrece una prueba barata para Sabesp. Antes de invertir en que una conversación repetida dure veinte segundos menos, comprobaría cuántas personas habrían vuelto a llamar si hubieran recibido una actualización útil en el momento oportuno.
+
+En la prueba compararía calles con trabajos equivalentes y ofrecería a los vecinos que lo deseen una actualización cuando el equipo acepte la orden y otra al terminar. Mantendría disponibles los canales habituales para comunicar cualquier cambio. La unidad de comparación sería la calle con su intervención, porque un vecino puede compartir la noticia con el edificio entero y modificar las llamadas de otras familias.
+
+Separaría a quien vuelve a llamar para saber si alguien irá de quien llama porque el agua ya entró en un local. En el primer grupo una repetición menos indica que quizá la información llegó a tiempo. En el segundo, que deje de llegar un aviso relevante puede empeorar la atención. Para comprobarlo revisaría con el equipo de campo una muestra de incidencias que aumentaron de alcance después del primer contacto.
+
 ## La avería común y la factura individual
 
 La integración de canales de [China Mobile](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301523.pdf#page=43) aporta una idea útil para una calle con varios avisos. Agrupar desplazamientos deja abierta la obligación de responder a cada domicilio. Dos vecinos afectados por la misma fuga pueden recuperar el servicio a horas distintas y necesitar justificantes distintos. Conservaría un identificador de obra y uno por solicitud.
+
+### Lo que sabe la persona que recibe la tercera llamada
+
+[El informe de 2025 de Sabesp](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) permite identificar los productos de atención contratados, pero para comprobar la continuidad haría una prueba de principio a fin. Prepararía tres solicitudes ficticias vinculadas a la misma avería y registraría una corrección de la dirección en la segunda. La persona que atienda la tercera tendría que poder distinguir quién aportó la precisión, qué casa sigue sin servicio y qué dato se ha transmitido a la cuadrilla.
+
+La respuesta al vecino puede ser mucho más breve que el expediente interno. Bastaría con confirmar el tramo que se está revisando, la hora de la última actualización y el siguiente momento en que se espera tener información. Para el análisis guardaría qué campos vio la persona que atendía y si la dirección procedía del aviso nuevo o de la ficha comercial. Así se puede investigar un error sin entregar a otros vecinos una conversación privada.
 
 ## Qué cuesta volver a abrir la calle
 
@@ -111,6 +163,12 @@ Tomaría las visitas de comprobación que se pueden evitar al compartir un parte
 
 Si se evitan 365 visitas quedan 9.100 reales. Sesenta y cinco salidas que haya que recuperar para comprobar otra acometida consumen el margen. La dirección por sí sola puede agrupar varias entradas de un edificio con suministros distintos.
 
+A los 140 reales que cuesta cada desplazamiento del ejemplo les pediría un desglose. Si 90 corresponden a personal con jornada ya contratada y 50 a transporte y otros gastos variables, suprimir 365 salidas libera capacidad valorada en 32.850 reales y evita pagos por otros 18.250. Para una decisión de tesorería interesa cuánto de la primera cantidad permite cancelar horas extra o servicios de una contrata.
+
+Cuando las cuadrillas tienen una cola de trabajos pendientes, el valor de esas horas puede aparecer en otro barrio. Seguiría el siguiente expediente que se adelanta gracias al hueco libre. Si el mismo equipo consigue resolver dos fugas donde antes resolvía una, el beneficio puede justificar el servicio aun con el mismo gasto mensual de personal. Lo comprobaría con intervenciones terminadas y una muestra de las que volvieron a abrirse.
+
 ## El cierre que puede contradecir un vecino
 
 El supervisor de campo registraría qué tramo comprobó y a qué hora. Atención permitiría mantener abierta una solicitud vinculada aunque se cierre la obra principal. Revisaría los casos donde una nueva llamada acaba generando otro parte en la misma acera. La diferencia entre ambas ubicaciones ayuda a decidir si falta precisión al recoger la dirección.
+
+Al cierre distinguiría tres decisiones de inversión. Si la mayoría de los segundos contactos pide noticias de un trabajo ya en curso, daría prioridad a las actualizaciones. Si el personal pasa la llamada buscando la referencia anterior, invertiría en conectar los expedientes. Si la ubicación que llega al equipo es correcta y la calle sigue esperando, llevaría el presupuesto a planificación de campo. Cada semana contrastaría la decisión con un vecino que volvió a llamar y con otro que dejó de hacerlo.
