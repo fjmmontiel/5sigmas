@@ -38,6 +38,16 @@ A number from the third quarter of 2026 gives some sense of how quickly the busi
 
 Comparing a quarter with a year illustrates scale here. To calculate year-on-year growth I would use two periods of equal length. To assess the factory I would go a step further and ask for units shipped, price and order mix by product. The price of memory and the number of parts a line can finish in an hour respond to different forces.
 
+### What 54 trillion won buys
+
+On 7 August 2026 [SK hynix announced approval for two investments](https://news.skhynix.com/en/fab-facility-investment-2026/). The board allocated 35.2 trillion won to Y2 in Yongin for DRAM and 19.1 trillion to M17 in Cheongju for NAND. The Yongin budget even includes the building that houses staff services. That detail matters to anyone trying to add up worldwide AI spending from manufacturers’ announcements.
+
+I would make two adjustments to that tally. One concerns timing. The board authorised a construction project with payments to follow as work progresses. The other concerns what the money buys. The company may build a fab because it expects stronger demand for AI memory and also procure a quality prediction system for the line. The price of the entire building tells us very little about what the company paid for that system. The published figures do not isolate that bill.
+
+In the United States, [the Indiana groundbreaking](https://news.skhynix.com/en/groundbreaking-ceremony-in-indiana/) provides an even more useful timeline. On 28 August the company put expected investment in the advanced packaging project above 4 billion dollars. It expected the cleanroom to open by October 2028 and volume production to start in the second half of 2029. In between, the installed tools will have to work together and produce parts a customer will accept.
+
+In that interval I would judge the team on how quickly it can reproduce a result. If the first tool meets specification on a Monday and the second takes three more weeks, the latter date matters for delivery planning. A system able to spot the difference on the first shift could be valuable even if neither tool ran any faster once calibrated.
+
 ## The decision to reuse a line
 
 Doh explained that demand for HBM and other stacked memory products rose faster than urgent equipment investments could accommodate. The manufacturing and digital transformation teams adapted machines that already existed on packaging lines. That gave them a hybrid system with more flexibility. [SK hynix on the hybrid system](https://news.skhynix.com/en/sk-hynix-vp-seungyong-doh-awarded-bronze-tower-order-of-industrial-service-merit/).
@@ -50,6 +60,14 @@ The change means coordinating work that happens before and after the wafer is co
 
 There are two possible responses. The factory could send more batches to another compatible test station. It could also devote some of the freed time on the first machine to a different product. The second option might leave HBM shipments at 105 per hour and still improve the financial outcome. Measuring that effect means identifying which other orders used the available time and which orders were displaced.
 
+### Twelve floors in the space of eight
+
+The problem is easiest to see from the side. In 2024 [SK hynix announced volume production of twelve-layer HBM3E](https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-the-world-first-12-layer-hbm3e/). Twelve 3 GB chips stored 36 GB within the thickness of the earlier eight-layer stack. As silicon gets thinner, a slight bend can make bonding the layers harder. The company credited part of the solution to its Advanced MR-MUF process, which fills the gaps between chips and limits pressure during assembly.
+
+[Samsung had unveiled a 36 GB memory product that same year](https://news.samsung.com/global/samsung-develops-industry-first-36gb-hbm3e-12h-dram) under the same height constraint. Its account focuses on an insulating film applied with heat and pressure. A buyer choosing between suppliers could request samples of both products, assemble them into its own module and put them through the same load and cooling cycle. The buyer cares how many complete modules stay within specification after the test. The releases cover a design and a production milestone at different times. They cannot establish a reliability ranking.
+
+The customer relationship is changing too. In [the HBM4 development agreement with TSMC](https://news.skhynix.com/en/sk-hynix-partners-with-tsmc-to-strengthen-hbm-technological-leadership/), SK hynix explained that it had used its own technology for the base die through HBM3E. The plan was to use TSMC’s logic process to pack more functions into that die. If a function serves a single buyer, I would ask for a contractual deadline for volume changes. A custom stack can command a higher price and prove much harder to redirect if the buyer postpones an order.
+
 ## A yield percentage needs a starting point
 
 When Doh describes a 21% improvement in yield, the interview gives neither the initial and final rates of good parts nor the exact calculation method. The distinction matters to anyone trying to translate the figure into units available for sale.
@@ -59,6 +77,14 @@ When Doh describes a 21% improvement in yield, the interview gives neither the i
 Suppose that of every thousand units tested, 700 pass the first time. A relative improvement of 21% would take that number to 847. An increase of 21 percentage points would take the rate from 70% to 91%, or 910 units. The difference is 63 units per thousand attempts. Both scenarios are illustrative. Neither represents a starting rate disclosed by SK hynix.
 
 Even with both actual rates, I would check whether the measurements were taken at the output of the same stage. Multiplying the productivity improvement directly by the yield improvement can count some parts twice if productivity is already defined as good units per hour. A record of batches started, passed first time, reprocessed and finally shipped would resolve that question.
+
+### The other 21% at SK hynix
+
+In January 2023 [the company described using Gauss Labs’ Panoptes VM](https://news.skhynix.com/en/gauss-labss-ai-based-virtual-metrology-solution/) to deposit thin films on wafers. From tool signals including pressure and temperature, the system estimated film properties such as thickness and refractive index. Combining these predictions with advanced process control, SK hynix reported an average 21.5% reduction in variability.
+
+Imagine two lines where the spread of film thickness declines equally. On one, almost all films already fell within tolerance and few parts are rescued. On the other, the distribution was close to the upper limit and many more now pass. There is a third possibility. An adjustment moves mean thickness out of tolerance and the machine starts producing the wrong film with remarkable consistency.
+
+That is why I would keep the measurement histogram alongside the limits and actual rejects. The 21.5% published in 2023 and the 21% Doh cited for manufacturing in 2025 answer different questions. We do not even know what fraction of wafers in the first case went into stacked memory.
 
 ## AI infrastructure for building AI components
 
@@ -70,15 +96,31 @@ The group project includes other activities. Assigning all 50,000 GPUs to one me
 
 To examine a digital twin of a plant I would start with a specific decision. Before a shift starts, the team needs to allocate three batches across machines that also handle other products. I would save the plan the team would have chosen and the alternatives proposed by the simulator using the same information. At the end of the shift I would compare predicted times with what happened, including the wait ahead of testing.
 
+### The first wafer after maintenance
+
+The Panoptes team [described two ways in which the data can change](https://news.skhynix.com/en/gauss-labss-ai-based-virtual-metrology-solution/). Tool condition evolves with use and can shift abruptly during maintenance. The system supports automatic updates, an attractive way to track gradual drift. After a component replacement, I would ask quality engineers to specify the physical measurement needed before accepting a new relationship between sensor readings and product.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/decision.html", anim_shell="on") }}
+
+The example poses a choice that seldom shows up in financial results. Stopping at the warning leaves three wafers to check. Waiting until the end of the lot leaves eighteen. The extra fifteen could all be sound. If the warning repeats at every cold start and every sample passes, the cost of reacting early will show up in time lost at each restart.
+
+In February 2026 [SK hynix and Gauss Labs outlined another use in photolithography](https://news.skhynix.com/en/sk-hynix-and-gauss-labs-present-ai-based-semiconductor-virtual-metrology-research-at-spie-al-2026/). When aligning successive circuit layers, the displacement of one relative to the preceding layer matters. With GRACE the team could estimate how much each variable contributed to a prediction of that misalignment. That can help decide what to inspect first. To trace the cause to a tool and authorise a process change, a technician still needs to reproduce the deviation or check it against reference equipment.
+
 ## Where I would look for a return
 
 I would follow several weeks of comparable orders and record good parts delivered on time, equipment hours, work in progress and reprocessing costs. I would separate days when the product changed from those when only the schedule changed. Where the simulator recommended reallocating a machine, I would include the cost of delaying the orders that had occupied that shift.
 
 The question I would leave with the factory manager is how many additional orders left on time with the same equipment and what had to be sacrificed to achieve that. In a plant where every machine has work, finding a spare hour is useful. Knowing which machine can use that hour to change a delivery can be worth a great deal more.
 
+I would price the two choices using the history of similar alerts. Suppose two out of ten comparable starts involved a fault and in both cases all fifteen additional wafers would have been lost. At a loss of one million won per wafer, early stops would have saved thirty million across all ten starts. That strategy can absorb up to three million in average incremental cost per stop before using up the benefit. The figures are illustrative.
+
+The estimate changes once the fab can recover material. If ten of the fifteen can be saved and reworking each costs one fifth of the loss, damage per incident falls to seven million. The average ceiling drops to 1.4 million per stop. That is why I would follow the lot until accounting closes the recovery record. A correct warning can be too expensive to act on immediately.
+
 ## The lot waiting for a retest
 
 Diagnostics at [Advantest](https://www.advantest.com/en/products/software-solutions/acs/ad/) offer a way to locate abnormal retesting at a test station. Suppose scheduling feeds that station earlier and retesting suddenly increases. Product mix may have changed, long-held lots may have arrived or a contact may have deteriorated. Attributing the entire queue to the new schedule would hide those alternatives.
+
+I would retain a small sample of lots the model cleared. If only alerts get checked, the dashboard may show steadily improving accuracy while a new fault leaves the station unnoticed. I would rotate that sample across chambers and shifts with a specific allocation for first runs after service. The monthly report would identify misses found through that review and name the person who authorised renewed use of the prediction.
 
 ## The order with a shipping deadline
 
@@ -91,3 +133,7 @@ At 3,400 units the surplus is eight million won. If the carrier bills full palle
 ## When to reserve the next machine
 
 The scheduler would log decisions to wait for full batches and which orders took priority. Quality would follow lots through final acceptance. If advancing HBM delays other memory with larger penalties, I would reschedule by the cost of missing each order.
+
+The decision to expand capacity depends on how long the queue lasts. If it clusters in the week a buyer changes design, I would reserve shared test shifts during the transition. If it persists across products even after removing avoidable repeats, I would compare the cost of another station with the margin on orders turned away. If the queue disappears as demand softens, I would try to reuse the tool for another memory product before committing capital.
+
+At the next earnings presentation I would look for the interval between a generation’s first HBM lot and the first regular deliveries accepted by a customer. By then the company will have had to solve the stack, factory and partner coordination problems together. Shortening that entire sequence would offer the most convincing evidence for repeating the investment at another site.

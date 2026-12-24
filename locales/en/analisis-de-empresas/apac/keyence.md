@@ -34,6 +34,14 @@ Those accounts cover Keyence as a whole. They cannot tell us how much it spent o
 
 Sharing access raises a practical question. Before allocating costs by department I would ask when people use the software. If every team needs the same month-end window, what matters is how many jobs the contract allows to run at once. A user count hides that concentration.
 
+### Who pays for support
+
+In the six months from 21 March to 20 September 2026 [Keyence reported sales of 735.399 billion yen](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=6) and operating income of 408.262 billion. These grew by 34.9% and 50% respectively on the same half a year earlier. Management mentions product development and strengthening its sales efforts. To understand the cost of selling automation to a small factory I would start by counting the hours spent on those visits.
+
+The [half-year notes](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=17) show 17.466 billion yen in R&D against 16.582 billion a year earlier. [Cash paid for tangible fixed assets](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=16) declined from 11.599 billion to 9.977 billion. Equipment investment can fall while effort devoted to software development grows. Measuring investment in the RK assistant requires identifying its developers, computing costs and components shared with other products.
+
+On the sales side, a specialist spending an afternoon with a customer learns the rules needed to turn a screen demonstration into a usable report. If the same date problem arises in thirty factories, Keyence can build the solution into the product. If every factory interprets a close differently, consulting hours will rise with the customer base. I would compare support for each buyer’s first workflow with support for its fifth. That is where I would look for the economic advantage of a repeatable product.
+
 ## Two ways to sell the same morning
 
 At [Tokai Kikai](https://www.keyence.com/ss/products/software/rk/resources/case-studies/tokaikikai.jsp), staff interviewed by Keyence say they automated 23 processes within a year. With one creator licence they tried to run jobs early in the day to free the seat for people building the next workflows. The scarce resource was the overlap between a finished input file and someone available to correct it.
@@ -41,6 +49,14 @@ At [Tokai Kikai](https://www.keyence.com/ss/products/software/rk/resources/case-
 [OSG describes a different arrangement](https://www.keyence.com/ss/products/software/rk/resources/case-studies/osg-corporation.jsp). It holds one creator and one runner licence, with departments scheduling jobs on dedicated computers. That offers a clue to how Keyence can expand within an account. A second licence becomes valuable when maintaining the automation catalogue and meeting operating deadlines start competing for the same seat.
 
 Both accounts come through the vendor. To estimate how likely another buyer is to follow that path, I would ask how many customers renewed after their first year-end close, how many added capacity and how many returned to spreadsheets. The published cases leave the denominator out.
+
+### What a second licence buys
+
+[Honda LogiCom describes a restriction in its floating agreement](https://www.keyence.com/ss/products/software/rk/resources/case-studies/honda-logicom.jsp). One licence can be used on multiple computers provided use does not overlap. That detail suggests a simple experiment before extending the order. For a month I would record when each department wanted to start and when it actually could. Keeping only the second timestamp makes the entire wait invisible.
+
+There is a useful benchmark for competing offers. [Microsoft explains that a Power Automate Process licence assigned to a machine](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/types) permits one unattended desktop flow at a time. Parallel operation needs additional capacity. A buyer already using Microsoft tools can ask for a quote covering the same deadline and concurrent workload. It then needs to add machines, accounts, support and the work of migrating each rule.
+
+[Taiyo Wire Cloth explains how it used the night shift](https://www.keyence.com/ss/products/software/rk/resources/case-studies/taiyo-wire-cloth.jsp). Its materials department exports orders and other transactions to CSV files, prepares inventory and delivery information and posts the result with comments to Garoon. Scheduling leaves the files ready when staff arrive. A task needing only the previous day’s data can use those hours. One awaiting early morning transport confirmation falls outside that arrangement.
 
 ## Where AI enters the job
 
@@ -54,11 +70,29 @@ Scheduling a run, drafting the rules and checking the output are three different
 
 Identifiers have limits too. A delivery note can span several lines and a partial return may refer to the original number. I would check a combination of document, line and movement type with the warehouse lead. I would retain rejected records and the reasons for exclusion so a second person could reproduce the total.
 
+### Two warehouses with the same delivery note number
+
+[Phillips locates its Shelby and Middletown plants in Ohio](https://phillipstube.com/who-we-are/locations/) and its Advanced Technology Center in Richmond, Indiana. That footprint raises a question for the reporting team. Who assigns delivery note numbers? A key that identifies a shipment perfectly within one plant may appear at another if each site has its own sequence. The following example is a test I would propose to a buyer. Phillips’ internal numbering system is unknown to me.
+
+I would give the assistant two exports with delivery note 312 and the same quantity. In the first test each represents a separate shipment from a different warehouse. In the second one copies the other because the distribution centre received the original record. If the only clue is the filename, I would ask the system to set both lines aside and request the original reference. Guessing which one counts leaves a perfectly tidy total that is very hard to audit.
+
+My test for accepting AI assistance would be how easily another employee can read the rule it produced. I would give that person both examples and a partial return yet to be recorded. If they need to reconstruct the assistant conversation to decide what the program will do, the manufacturer still depends on the author it wanted to cover for.
+
 ## The file that arrives at five past eight
 
 A workflow can finish without errors while reading yesterday’s data. I would have the source system publish a close identifier, row count and unit total once export finishes. The report would carry that identifier through to the outgoing email. If the same close arrives again, the recipient should be able to tell a resend from a correction.
 
 The warehouse lead would sign off the unit total. IT would maintain a read-only account with a separate output folder. I would reserve changes to the distribution list for the report owner. An instruction intended to add a column would then never need permission to change who receives customer pricing.
+
+### A failure between sending and logging
+
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/decision.html", anim_shell="on") }}
+
+In all three cases the warehouse computer shows March as the last recorded delivery. The temptation is to run April again. Only the first case warrants that with the information available. In the third the user already has the file. The missing step is to recover the receipt and file it with the local close. In the second, retrying could produce two identical messages while waiting without investigating could leave the customer without instructions.
+
+I would give the close a reference that travels with the email subject, filename and outbound record. A correction would carry the same business reference and a new revision. To determine whether the correction should cancel a transport order, shipping staff would need to check which order the carrier had already accepted. The email receipt resolves only the first half of that story.
+
+In its [distribution list management example](https://www.keyence.com/ss/products/software/rk/resources/use-cases/distribution-list-and-mailbox-management.jsp), Keyence proposes checking a request against internal policy and recording the change. I would apply a similar control at close. The receipt should preserve list membership at that moment. If someone changes departments the next day, consulting today’s list could lead an investigator to conclude incorrectly that the person received pricing for a customer they never served.
 
 ## The cost of keeping a schedule running
 
@@ -74,6 +108,10 @@ To value the AI assistant I would give comparable workflows to two similarly exp
 
 If the assistant saves four hours at creation and requires two extra two-hour repairs, the entire advantage disappears. The change log needs to extend beyond launch. Keep the version used at each close and any manual corrections that followed.
 
+I would also budget for the first sales application upgrade. Imagine it moves the deliveries column and six tasks locate it by position. Spending half an hour on each repair costs three hours. In year one that consumes all remaining net time in the example if it comes on top of planned repairs. When several reports depend on one field, it is worth preparing a single export with checked column names and a named owner to approve changes.
+
+There are two ways to share the expense. IT can maintain the common export and charge departments by use. It can also include upkeep in a flat fee. Usage charges reveal which report drives a format change. A fixed fee makes it easier for small departments to join without negotiating every modification. I would ask for observed costs from the last two sales system changes before deciding.
+
 ## The value of freeing the seat
 
 {{ include_html("snippets/analisis-de-empresas/apac/keyence/contraste-economico.html", anim_shell="on") }}
@@ -82,12 +120,24 @@ In this example, buying capacity to cover a fifteen-minute delay would be a poor
 
 If each delay requires a $300 rush shipment and separating runs prevents two a year, the spending ceiling for that problem is $600 a year. The second computer and its administration come out of that ceiling. These are assumptions, and the calculation changes if one delay stems from a file nobody has received yet.
 
+### What lateness costs when the truck is waiting
+
+The calculation changes once we include the time taken to resolve a fault during office hours. Two reports may each arrive twenty minutes late with different consequences. If the first delay coincides with a truck still loading, there may be twenty minutes left to check weight with the warehouse. If the second coincides with the departure of a shared route, the next slot may open tomorrow. I would include the carrier’s deadline at scheduling time in the incident record.
+
+I would also test a middle course. Closed lines could be prepared the day before, leaving the morning run for last-minute movements. With 1,000 shipments of which 950 were confirmed, only 5% of the lines remain to process. That saves little time if opening a remote application takes up most of the run. Timing startup separately lets the buyer rule this idea out before paying to develop a second version.
+
+Splitting the job requires reopening the first file when a customer cancels at midnight. To accept the change, accounting should show that a cancellation after the first cut yields the same total as a full read the next morning. A one-line discrepancy in that test is enough to return to a single pass while the team investigates.
+
 ## A rehearsal before allowing the workflow to send
 
 I would replay the last twelve closes using copies of the data as they stood on each date. I would introduce an empty file, a renamed column and an interruption just after delivery. That last fault tests whether the software knows the message has already gone out when the job resumes.
 
 I would keep a second person responsible for release until they could explain discrepancies between the warehouse and report totals without calling the author. If only the original technician can recover a failed close, the dependency Phillips worried about has moved into software maintenance.
 
+I would include a Friday month-end and a holiday at the start of the next month. First I would ask shipping staff to write down when to send the report and which date owns weekend transactions. Only then would I show the program’s answer. Whoever draws up the calendar knows the office’s first working day can be the third production day at a plant running shifts.
+
 ## The handover test
 
 Before renewal I would ask someone outside development to recover a failed close using the available instructions. I would time the interval from the first alert to the warehouse receiving a single valid version, including any call to the author. If the only person who can restart the process is still the one on holiday, automating the schedule has barely changed the risk that prompted the purchase.
+
+At renewal I would retain the shared licence if moving flexible tasks removed the delays. I would buy extra execution capacity when two urgent outputs still coincided and the expected cost exceeded the full fee. If most failures arose from copying data off a screen that changed every few weeks, I would first negotiate a stable export with the application owner. The best news for the replacement would be finding April’s report in the folder and being able to explain every line without calling anyone.

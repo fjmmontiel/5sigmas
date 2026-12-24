@@ -51,6 +51,14 @@ Esas cuentas abarcan el negocio de Keyence. De ellas no se puede deducir cuánto
 
 Compartir acceso tiene una consecuencia práctica. Antes de calcular el coste por departamento pediría las horas de uso. Si todas las áreas necesitan ejecutar sus tareas en la misma ventana del cierre, el dato decisivo es cuántos procesos pueden coincidir con la licencia contratada. Un recuento de usuarios oculta esa concentración.
 
+### El presupuesto de quien presta la asistencia
+
+En el semestre del 21 de marzo al 20 de septiembre de 2026, [Keyence declaró ventas de 735.399 millones de yenes](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=6) y un resultado operativo de 408.262 millones. Crecieron un 34,9 % y un 50 % respectivamente sobre el mismo semestre del año anterior. La dirección menciona el esfuerzo en desarrollo de productos y el refuerzo comercial. Para entender cuánto cuesta vender automatización a una fábrica pequeña, empezaría por contar las horas de esas visitas.
+
+En las [notas del semestre](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=17) figuran 17.466 millones de yenes de I+D, frente a 16.582 millones un año antes. Los [pagos por inmovilizado material](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=16) bajaron de 11.599 a 9.977 millones. La inversión en equipos puede reducirse al tiempo que aumenta la dedicación a desarrollar programas. Para saber lo que se ha invertido en el asistente de RK falta identificar a sus desarrolladores, el coste del servicio de cálculo y las partes que se comparten con otros productos.
+
+Desde el lado comercial, un especialista que pasa una tarde junto al cliente aprende qué reglas hacen falta para convertir el ejemplo de pantalla en un informe utilizable. Si resuelve el mismo problema de fechas en treinta fábricas, Keyence puede incorporar esa solución al producto. Si cada fábrica necesita una interpretación distinta del cierre, las horas de consulta crecerán con la cartera. Compararía la asistencia que requiere el primer flujo de cada comprador con la que exige el quinto. Ahí buscaría la ventaja económica de vender una herramienta repetible.
+
 ## Dos formas de vender la misma mañana
 
 En [Tokai Kikai](https://www.keyence.com/ss/products/software/rk/resources/case-studies/tokaikikai.jsp), los responsables entrevistados por Keyence cuentan que automatizaron 23 procesos en un año. Con una licencia de creación, procuraban ejecutar las tareas a primera hora para dejar libre el puesto a quienes desarrollaban los siguientes flujos. El recurso escaso era el intervalo en que coincidían un fichero ya cerrado y una persona disponible para corregirlo.
@@ -58,6 +66,14 @@ En [Tokai Kikai](https://www.keyence.com/ss/products/software/rk/resources/case-
 [OSG describe otro reparto](https://www.keyence.com/ss/products/software/rk/resources/case-studies/osg-corporation.jsp). Mantiene una licencia de creación y otra de ejecución, con tareas que programan los propios departamentos en ordenadores dedicados. Es una pista sobre cómo puede crecer Keyence dentro de un cliente. Una segunda licencia adquiere valor cuando mantener el catálogo de automatizaciones y cumplir el horario de operaciones empiezan a competir por el mismo puesto.
 
 Ambos testimonios proceden del proveedor. Para calcular la probabilidad de que otro comprador siga ese camino pediría el número de clientes que renovaron después de su primer cierre anual, cuántos añadieron capacidad y cuántos volvieron a la hoja de cálculo. Los casos publicados dejan fuera el denominador de esa tasa.
+
+### Qué compra una segunda licencia
+
+[Honda LogiCom describe una restricción de su contrato flotante](https://www.keyence.com/ss/products/software/rk/resources/case-studies/honda-logicom.jsp). Puede utilizar una licencia en varios ordenadores siempre que los usos no coincidan. El matiz permite plantear un experimento sencillo antes de ampliar el pedido. Durante un mes guardaría la hora a la que cada departamento habría querido empezar y la hora a la que pudo hacerlo. Almacenar solo la segunda hace invisible toda la espera.
+
+Hay una referencia útil para comparar ofertas. [Microsoft explica que una licencia Process de Power Automate asignada a una máquina](https://learn.microsoft.com/en-us/power-platform/admin/power-automate-licensing/types) permite ejecutar un flujo de escritorio desatendido a la vez. Para avanzar en paralelo se necesita capacidad adicional. El comprador que ya utiliza herramientas de Microsoft puede pedir un presupuesto para la misma hora de cierre y el mismo número de tareas simultáneas. Después deberá sumar las máquinas, las cuentas, el soporte y el trabajo necesario para migrar cada regla.
+
+[Taiyo Wire Cloth cuenta cómo aprovechó la noche](https://www.keyence.com/ss/products/software/rk/resources/case-studies/taiyo-wire-cloth.jsp). El departamento de materiales exporta pedidos y otros movimientos a ficheros CSV, prepara información de inventario y fechas de entrega y publica el resultado con comentarios en Garoon. El horario deja los archivos listos al llegar a la oficina. Una tarea que solo necesita datos del día anterior puede ocupar esas horas. La que espera una confirmación de transporte a primera hora de la mañana se queda fuera de ese arreglo.
 
 ## Qué parte del trabajo hace la IA
 
@@ -71,11 +87,29 @@ Programar la ejecución, generar las reglas y revisar el resultado son tres trab
 
 El identificador también tiene límites. Un albarán puede incluir varias líneas y una devolución parcial puede llegar con el número original. Para esa situación usaría la combinación de documento, línea y tipo de movimiento, comprobada con el responsable del almacén. Guardaría los registros descartados y el motivo para que otra persona pueda reproducir el total.
 
+### Dos almacenes y un albarán con el mismo número
+
+[Phillips sitúa sus plantas de Shelby y Middletown en Ohio](https://phillipstube.com/who-we-are/locations/) y su centro de tecnología avanzada en Richmond, Indiana. Esa distribución da pie a otra pregunta para el equipo que define el informe. ¿Quién asigna los números de albarán? Una clave que identifica perfectamente un envío dentro de una planta puede aparecer también en otra si cada centro lleva su propia serie. El ejemplo que sigue es una prueba que propondría al comprador. Desconozco el sistema de numeración interno de Phillips.
+
+Entregaría al asistente dos exportaciones con el albarán 312 y la misma cantidad. En la primera prueba cada una representa un envío independiente de un almacén distinto. En la segunda, una es copia de la otra porque el centro de distribución ha recibido el registro de origen. Si la única pista es el nombre del archivo, pediría que el sistema aparte las dos líneas y solicite la referencia original. Adivinar cuál cuenta deja un total de aspecto impecable y muy difícil de auditar.
+
+El criterio para aceptar la ayuda de IA sería la facilidad con que otro empleado puede leer la regla que produjo. Le daría los dos ejemplos y una devolución parcial aún sin registrar. Si necesita reconstruir la conversación con el asistente para decidir qué hará el programa, el fabricante sigue dependiendo del autor al que quería poder sustituir.
+
 ## El fichero que llega a las ocho y cinco
 
 Un flujo puede terminar sin errores y leer los datos de ayer. Haría que el sistema de origen publicase un identificador de cierre, el número de líneas y el total de unidades una vez terminada la exportación. El informe llevaría ese identificador hasta el correo de salida. Si vuelve a entrar el mismo cierre, el destinatario debería poder distinguir un reenvío de una rectificación.
 
 El responsable de almacén firmaría el total de unidades. Informática mantendría la cuenta de ejecución con acceso de lectura y una carpeta de salida separada. Reservaría la modificación de destinatarios a quien autoriza el informe. Así, una instrucción concebida para añadir una columna jamás necesita permiso para cambiar quién recibe precios de cliente.
+
+### La interrupción entre el correo y el registro
+
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/decision.html", anim_shell="on") }}
+
+En los tres casos, el ordenador del almacén muestra marzo como último envío anotado. La tentación es lanzar abril de nuevo. Solo el primer caso permite hacerlo con la información disponible. En el tercero, el usuario ya tiene el archivo. Lo que falta es recuperar el comprobante y dejarlo junto al cierre local. En el segundo, insistir puede producir dos mensajes idénticos y esperar sin investigar puede dejar al cliente sin instrucciones.
+
+Daría al cierre una referencia que viaje también con el asunto del mensaje, el nombre del archivo y el registro de salida. Una corrección llevaría la misma referencia de negocio y una revisión nueva. Para saber si la corrección debe anular una orden de transporte, el equipo de expediciones tendría que consultar qué orden aceptó ya el transportista. El acuse del correo solo resuelve la primera mitad de esa historia.
+
+En su [ejemplo de administración de listas de distribución](https://www.keyence.com/ss/products/software/rk/resources/use-cases/distribution-list-and-mailbox-management.jsp), Keyence propone comprobar una solicitud frente a la política interna y dejar registro del cambio. Aplicaría un control parecido al cierre. El justificante debería conservar la composición de la lista en ese momento. Si una persona cambia de departamento al día siguiente, mirar la lista actual puede llevar al investigador a concluir erróneamente que recibió precios de un cliente al que nunca atendió.
 
 ## Lo que cuesta mantener el calendario
 
@@ -91,6 +125,10 @@ Para valorar el asistente de IA compararía dos técnicos con experiencia pareci
 
 Si el asistente ahorra cuatro horas al crear el flujo y obliga a dos reparaciones adicionales de dos horas, se consume toda la ventaja. El registro de cambios tiene que sobrevivir al estreno. Conviene conservar qué versión se ejecutó en cada cierre y qué correcciones manuales hicieron falta después.
 
+También presupuestaría la primera actualización del programa de ventas. Imaginemos que mueve la columna de entregas y que hay seis tareas que la buscan por posición. Reparar cada una durante media hora cuesta tres horas. En el primer año consumiría el tiempo neto que quedaba en el ejemplo si esa incidencia se añade a las reparaciones previstas. Cuando el mismo dato alimenta varios informes, merece la pena preparar una sola exportación con los nombres de las columnas comprobados y un responsable que firme los cambios.
+
+El gasto se puede compartir de dos maneras. Informática puede mantener la exportación común y cobrar a cada área por el uso que hace de ella. También puede incluir el mantenimiento en una cuota fija. La primera alternativa hace visible qué informe obliga a cambiar el formato. La segunda facilita que los departamentos pequeños se sumen sin negociar cada modificación. Para decidir pediría el coste observado en los últimos dos cambios del sistema de ventas.
+
 ## Cuánto vale dejar libre el puesto
 
 {{ include_html("snippets/analisis-de-empresas/apac/keyence/contraste-economico.html", anim_shell="on") }}
@@ -99,12 +137,24 @@ En el ejemplo, comprar capacidad para cubrir un retraso de quince minutos sería
 
 Si cada retraso exige un transporte urgente de 300 dólares y separar ejecuciones evita dos al año, el límite de gasto atribuible a ese problema es de 600 dólares anuales. Del límite hay que descontar el segundo ordenador y su administración. Los importes son supuestos y la cuenta cambia si uno de los retrasos se debe a un fichero que todavía nadie ha recibido.
 
+### Qué cuesta llegar tarde cuando el camión espera
+
+La cuenta cambia al incluir el tiempo que lleva resolver un fallo en horario de oficina. Dos informes pueden tardar los mismos veinte minutos en llegar tarde y tener consecuencias diferentes. Si el primer retraso coincide con un camión que aún está cargando, quedan veinte minutos para comprobar el peso con el almacén. Si el segundo coincide con la salida de una ruta compartida, el siguiente hueco puede abrirse mañana. En el registro de incidencias incluiría la hora límite que tenía el transportista cuando se programó la tarea.
+
+También probaría una opción intermedia. El día anterior pueden prepararse las líneas ya cerradas y reservar la ejecución de la mañana para los movimientos de última hora. Con 1.000 envíos, de los que 950 ya estaban confirmados, queda por procesar un 5 % de las líneas. Eso apenas ahorra tiempo si el programa dedica casi toda la ejecución a abrir una aplicación remota. Cronometrar la apertura por separado permite descartar esta idea antes de pagar por desarrollar la segunda versión.
+
+Dividir el trabajo obliga a reabrir el primer archivo cuando un cliente cancela a medianoche. Para aceptar el cambio, contabilidad debería mostrar que una cancelación posterior al primer corte deja el mismo total que una lectura completa a la mañana siguiente. Una discrepancia de una sola línea en ese ensayo basta para volver al proceso de una pasada mientras se investiga qué ocurrió.
+
 ## El ensayo que haría antes de dar acceso a los envíos
 
 Reproduciría los últimos doce cierres con copias de los datos tal como estaban ese día. Introduciría un fichero vacío, un cambio de columna y una interrupción después de enviar el informe. Este último fallo obliga a comprobar que al reanudar la tarea el programa sabe que el mensaje ya salió.
 
 Dejaría la publicación en manos de una segunda persona hasta que pudiera explicar las diferencias entre el total del almacén y el del informe sin recurrir al autor. Si solo el técnico original sabe recuperar un cierre fallido, la dependencia que preocupaba a Phillips se habrá trasladado al mantenimiento del programa.
 
+Incluiría un viernes que cierre el mes y un festivo al principio del siguiente. Primero pediría a expediciones que escriba qué día debe salir el informe y a qué fecha pertenecen los movimientos de fin de semana. Solo después enseñaría la respuesta del programa. La persona que prepara el calendario sabe que el primer día laborable de la oficina puede coincidir con el tercer día de producción de una planta que trabaja por turnos.
+
 ## La prueba del relevo
 
 Antes de renovar pediría a alguien ajeno a la programación que recuperase un cierre fallido con las instrucciones disponibles. Cronometraría desde la primera alerta hasta la recepción de una única versión válida por el almacén. Incluiría la llamada al autor si fuese necesaria. Si la única persona que sabe reanudar el proceso sigue siendo la que está de vacaciones, automatizar el calendario apenas ha cambiado el riesgo por el que empezó la compra.
+
+Al renovar conservaría la licencia compartida si los retrasos desaparecen al desplazar las tareas que admiten otro horario. Compraría ejecución adicional cuando dos salidas urgentes sigan coincidiendo y su coste esperado supere la cuota completa. Si la mayoría de los fallos se produce al copiar datos de una pantalla que cambia cada pocas semanas, negociaría primero una exportación estable con el dueño de la aplicación. La mejor noticia para el sustituto sería que el informe de abril ya estuviese en la carpeta y pudiera explicar cada línea sin llamar a nadie.

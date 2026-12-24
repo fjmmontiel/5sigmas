@@ -51,6 +51,14 @@ La [presentación del 30 de abril, página 19](https://www.tel.com/ir/library/re
 
 **Cuánto corresponde a IA.** Las partidas anteriores no identifican un importe para Epsira o para la colaboración con NVIDIA. Sumar el gasto de investigación y la compra de activos y etiquetar el resultado como inversión en IA convertiría dos categorías contables del grupo en el presupuesto imaginario de un proyecto. Para aislarlo pediría el coste de desarrollo asignado, los equipos dedicados y el criterio de reparto de los recursos compartidos.
 
+### La revisión que llegó en octubre
+
+Seis meses después, [la previsión de I+D había subido a 335.000 millones de yenes](https://www.tel.com/ir/irta3a00000006g5-att/fy27q2presentations-e2.pdf#page=18). La de inversión en activos se mantenía en 190.000 millones. En la presentación del 30 de octubre aparece como ejemplo el centro de producción de Miyagi, cuya terminación se esperaba para el verano de 2027. El cambio entre ambas previsiones es de 5.000 millones en investigación. Asignar esa diferencia al acuerdo anunciado en julio exigiría conocer qué proyectos ganaron presupuesto y cuáles lo perdieron en el resto del grupo.
+
+La [cuenta del primer semestre fiscal](https://www.tel.com/ir/irta3a00000006g5-att/fy27q2transcript-e.pdf#page=6) proporciona el dato de ejecución. Entre abril y septiembre de 2026 TEL registró 157.300 millones de yenes en I+D y 72.300 millones en inversión de capital. Un año antes eran 134.800 y 144.000 millones. Mientras la primera partida crecía un 16,7 %, la segunda caía casi a la mitad. El ritmo de entrega de un edificio o de una máquina puede cambiar mucho el perfil semestral del gasto.
+
+Cumplir el plan anual requeriría otros 177.700 millones en investigación y 117.700 millones en activos en la segunda mitad, por diferencia sobre las cifras redondeadas. Si se aplaza la entrega del centro de pruebas que necesita un equipo de robótica, los salarios de los ingenieros pueden seguir devengándose y los ensayos físicos quedarse en espera. Para fechar la entrada en servicio pediría el primer parte de trabajo firmado por una fábrica cliente.
+
 ## El negocio que sigue a la venta de la máquina
 
 La [guía del inversor de Tokyo Electron](https://www.tel.com/ir/library/investors-guide/hq95qj0000000734-att/InvestorsGuide_E20261109_rev02.pdf#page=122) sitúa las ventas de Field Solutions en 626.000 millones de yenes en el ejercicio 2026. La división combina piezas y servicios con maquinaria usada y modificaciones. En conjunto equivale a aproximadamente una cuarta parte de las ventas consolidadas. Hay una base comercial a la que ofrecer diagnóstico remoto incluso cuando el cliente aplaza la construcción de otra fábrica.
@@ -59,9 +67,27 @@ La [guía del inversor de Tokyo Electron](https://www.tel.com/ir/library/investo
 
 El crecimiento entre 2025 y 2026 fue de 46.800 millones en piezas y servicios y de 40.900 millones en la segunda categoría. Una explicación basada exclusivamente en software olvidaría casi la mitad del incremento y atribuiría a la IA todas las reparaciones convencionales. Para valorar el servicio pediría cuántas cámaras contrataron supervisión adicional, cuál fue la cuota por cámara y qué piezas dejaron de venderse al espaciar las intervenciones.
 
+### Qué cambió dentro de la bolsa de repuestos
+
+La [serie trimestral publicada en octubre](https://www.tel.com/ir/irta3a00000006g5-att/fy27q2presentations-e2.pdf#page=9) muestra un giro. En el trimestre terminado en septiembre de 2026, las ventas de piezas y servicios superaron en 42.200 millones de yenes a las del mismo periodo del año anterior. La venta de usados y las modificaciones cayeron en 11.600 millones. El negocio completo avanzó unos 30.700 millones según los totales que presenta TEL. El pequeño descuadre al sumar se debe al redondeo de las partidas.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/decision.html", anim_shell="on") }}
+
+Una pieza más cara eleva los ingresos de esa primera columna aunque el técnico emplee exactamente el mismo tiempo en la cámara. También puede ocurrir que las máquinas trabajen más horas y desgasten antes los componentes. Para reconocer un negocio de diagnóstico que se venda por sí mismo buscaría una línea de facturación por cámara cubierta, el número de contratos que llegan a renovación y la fracción que renueva sin exigir un descuento en repuestos.
+
+[El catálogo de máquinas usadas de TEL](https://www.tel.com/product/service/used-products/index.html) ofrece una segunda vía para distribuir el servicio. El fabricante puede revisar el equipo, modificarlo, instalarlo y respaldar su funcionamiento. Durante la revisión tiene una ocasión para comprobar si la máquina conserva los sensores y el historial necesarios. Dos cámaras que salieron juntas de fábrica hace una década pueden acabar en manos de clientes distintos y recibir tantas modificaciones que un diagnóstico entrenado en la primera apenas sirva para la segunda.
+
 ## Qué factura ya el técnico
 
 La [oferta de ingeniería de TEL](https://www.tel.com/product/service/engineering-services/) ya contempla mantenimiento periódico por técnicos del proveedor y análisis remoto de datos de sensores. Si un cliente cambia de plan al instalar Epsira, conviene identificar qué prestaciones ya pagaba. El ingreso incremental viene de la diferencia entre ambos contratos, descontando el coste de atender las nuevas alertas.
+
+### El día en que dejan de venderse dos limpiezas
+
+[TEL presentó Epsira en diciembre de 2025](https://www.tel.com/news/topics/2025/20251217_001.html) como una iniciativa para mejorar la productividad del equipo y de quienes trabajan con él. Ya ofrecía distintas formas de atender una fábrica. [Su descripción de Field Solutions](https://www.tel.com/sustainability/customer/field-solutions/) incluye ingenieros destinados en las instalaciones del cliente, apoyo remoto al personal de sala limpia y acceso a los registros de trabajo y mejoras. Esa relación diaria da al proveedor información sobre el estado de la cámara que sería cara de reconstruir desde fuera.
+
+Imaginemos que un contrato factura cada limpieza a 400.000 yenes y atenderla cuesta 250.000. Evitar dos intervenciones al año ahorra 800.000 al comprador antes de ajustes de calidad. Al proveedor le quita 300.000 de contribución. Si además vigilar esa cámara cuesta 120.000 yenes al año, necesitaría cobrar 420.000 por el servicio nuevo para conservar la misma contribución. El cliente aún dispondría de 380.000 para cubrir sus propios gastos de validación y quedarse con una parte del ahorro.
+
+Con una cuota anual que ya cubre todas las limpiezas, cambiaría quién espera recuperar primero el dinero. El técnico puede dedicar la mañana a otra cámara sin que el cliente vea una rebaja inmediata. En la renovación, el comprador tiene razones para preguntar por las horas liberadas. El proveedor tendría una buena respuesta si puede mostrar que con ellas redujo la espera ante fallos urgentes en el resto de la planta. Las tarifas del ejemplo son ficticias.
 
 ## El primer reloj mide el intervalo
 
@@ -73,11 +99,21 @@ Son hipótesis de 5Sigmas. Para tomar la decisión real compararía cámaras con
 
 El último lote antes de limpiar aporta información especial. Si aumenta el reproceso cerca del final del intervalo, una media mensual puede esconder el coste. Ordenaría los lotes por horas desde la última limpieza y seguiría cada uno hasta la inspección que determina su aceptación. El identificador de cámara debe acompañarlos incluso después de pasar por otra herramienta.
 
+El dato más difícil de conseguir es la vida que le quedaba a una cámara el día que se decidió abrirla. Una limpieza preventiva corta la observación justo antes del periodo que queremos estudiar. Si todas las cámaras se limpian a las cien horas, el historial puede decir mucho sobre lo que ocurre a las noventa y muy poco sobre lo que pasaría a las ciento cinco.
+
+Para investigar ese margen empezaría por los cambios de turno que dejaron unas cámaras funcionando algo más de tiempo dentro de los límites ya aprobados. Comprobaría por qué se eligieron precisamente esas cámaras. Si el responsable prolongó solo las que parecían más limpias por inspección visual, el modelo corre el riesgo de aprender la selección que hizo el experto. Para medir qué añade, guardaría su recomendación antes de que pueda ver la decisión del turno.
+
 ## La oblea que se queda esperando
 
 Una hora recuperada en una cámara puede valer muy poco si las obleas esperan después ante una estación de metrología saturada. Examinaría las colas antes y después del equipo en intervalos de quince minutos. Al liberar una hora, ¿aumentan las salidas aceptadas de la línea o crece el inventario que aguarda inspección?
 
 Supongamos que caben 40 obleas adicionales y que cada una aporta 100 dólares si llega a expedición. El techo inmediato sería de 4.000 dólares. Si la planta solo consigue medir y expedir doce antes del cierre comercial, el margen adelantado es de 1.200. Para las otras 28 distinguiría el valor financiero de cobrar antes del margen de una venta que se habría perdido por completo.
+
+### La hora que cuesta menos vender que recuperar
+
+El comprador puede comprobar el valor de una hora adicional sin pedir a la fábrica que pare para hacer un experimento. Buscaría las últimas intervenciones que acabaron antes de la hora prevista. En cada una anotaría cuántos lotes preparados esperaban en la puerta, si tenían reservada la siguiente prueba y qué hizo el jefe de turno con el tiempo sobrante. Una cámara vacía a la espera de un lote ya cuenta como disponible en muchos calendarios. Su capacidad comercial depende de lo que llegue después.
+
+Tomemos dos turnos consecutivos. En el primero se recupera una hora y se terminan cuarenta obleas que en condiciones normales habrían entrado en el turno siguiente. El segundo termina cuarenta menos porque el último pedido se ha adelantado y el cliente aún no ha enviado material nuevo. El balance diario deja el mismo número de obleas. Si a cambio se ha podido cancelar un turno extraordinario, el ahorro aparecerá en el parte de personal. Si tampoco había horas extraordinarias, el valor se limita a entregar antes.
 
 ## El segundo reloj empieza cuando se abre el equipo
 
@@ -89,11 +125,29 @@ En el esquema, mover un soporte deja una pieza en medio del recorrido. La primer
 
 El tiempo relevante incluye preparar la herramienta, intervenir, comprobar y volver a procesar un lote aceptable. Si el robot tarda veinte minutos menos en sustituir una pieza pero la recalibración consume media hora adicional, el equipo ha perdido diez minutos. Es otra cuenta hipotética. La colaboración anunciada no publica una comparación de ese ciclo completo.
 
+### Qué consigue ya un brazo dentro de otra cámara
+
+En diciembre de 2024 [Lam Research presentó Dextro](https://newsroom.lamresearch.com/2024-12-10-Lam-Research-Introduces-the-Semiconductor-Industrys-First-Collaborative-Robot-for-Fab-Maintenance-Optimization) y comunicó que ya trabajaba en varias fábricas. El robot colaborativo retiraba el polímero acumulado en las paredes sin desmontar la parte inferior de la cámara. También instalaba y comprimía consumibles. El fabricante relaciona la precisión de ese montaje con el comportamiento del grabado cerca del borde de la oblea.
+
+Ese detalle ofrece al comprador una prueba mejor que una carrera entre dos brazos. Pediría un mapa de defectos de las primeras obleas tras cada intervención y compararía la corona exterior con el centro. Un anillo de defectos que aparece justo al renovar el consumible justificaría revisar el asiento y la presión de montaje. Si se observa también tras una limpieza que conserva la pieza, buscaría otra causa antes de modificar el movimiento del robot.
+
+Las tareas que Lam describe en un equipo propio sirven para concretar lo que se pediría a TEL. La compatibilidad con una cámara distinta requiere demostrar el acceso a la pieza, el espacio para retirarla y el estado en que queda la máquina cuando se interrumpe la maniobra. Un comprador con varias marcas puede preferir dos útiles especializados si con ello reduce el tiempo que dedica a certificar cada cambio.
+
 ## Cómo repartir el riesgo de una limpieza aplazada
 
 Para evaluar una propuesta de pago por disponibilidad, fijaría por adelantado qué reloj se detiene si la fábrica espera una pieza, si el técnico trabaja en otra línea o si calidad retiene el lote. Un contrato que termina de contar al cerrar la puerta de la cámara induce a acelerar la intervención aunque falte la prueba de aceptación.
 
 Dejaría la autorización para variar el intervalo en manos del responsable de proceso de la fábrica. TEL aportaría el historial de señales, la versión del diagnóstico y la recomendación emitida en ese momento. Calidad conservaría las mediciones de las obleas siguientes, incluso si pertenecen al turno de noche. Si la supuesta ganancia desaparece al incluir los lotes retenidos, renegociaría la forma de remunerar el servicio.
+
+Incluiría también el caso de la cámara que cambia de dueño. El comprador necesita saber cuántas horas lleva el conjunto y cuándo se sustituyó el último componente. El historial puede contener parámetros de fabricación del propietario anterior. Separaría el registro de mantenimiento que acompaña al número de serie de las recetas que conserva la fábrica. Antes de reactivar un diagnóstico remoto pediría una lectura de referencia y la conformidad del nuevo cliente sobre las señales que saldrán de su planta.
+
+### A quién pertenece el viernes recuperado
+
+Una compensación por hora de máquina puede crear un incentivo extraño al acabar el trimestre. Si el proveedor cobra al superar un umbral de disponibilidad el viernes y la comprobación de calidad se realiza el lunes, el equipo tiene motivos para dar por cerrada la intervención antes de que exista un resultado. Fijaría la fecha de aceptación en el primer lote válido y conservaría también la hora a la que el técnico terminó el trabajo. Así se puede atribuir una espera al laboratorio sin esconderla en el indicador de la fábrica.
+
+Para liquidar la factura tomaría un intervalo que incluya al menos la limpieza siguiente. Si la cámara produce un día más este mes y obliga a emplear dos días adicionales para retirar residuos el mes próximo, la primera factura premia una pérdida. Un acuerdo con una cantidad provisional y un ajuste posterior permitiría que el proveedor cobre por el trabajo ya terminado y el comprador recupere lo que pagó por una disponibilidad que duró menos de lo previsto.
+
+Por último, separaría las cámaras con un contrato próximo a vencer. Pagar hoy por una limpieza evitada tiene poco sentido si el comprador debe devolver el equipo recién revisado dentro de dos semanas. Un servicio que vale mucho al principio de la vida del activo puede perder su utilidad en el último ciclo. El dato que resolvería el desacuerdo es la fecha de la próxima intervención obligatoria, incluida la de entrega a otro propietario.
 
 ## La última palabra la tiene la inspección
 
@@ -104,3 +158,5 @@ Con cincuenta obleas por hora y demanda suficiente, recuperar dos horas permitir
 Una fábrica comprobaría además si el paso siguiente puede absorber ese volumen. Si ya hay cola para la inspección, una mayor disponibilidad de la cámara puede aumentar el trabajo en curso sin adelantar una entrega. Y si las obleas alojan productos con valores distintos, el resultado económico dependerá de qué lotes se perdieron.
 
 Autorizaría intervalos mayores por configuración y receta después de observar varios ciclos completos y comparables. Los acortaría de nuevo si la mejora desaparece al contar el reproceso, las intervenciones manuales y los lotes retenidos. El proveedor puede demostrar que una operación robótica se acelera. El cliente tiene que comprobar cuánto antes puede despachar producto conforme.
+
+Hay un resultado intermedio que justificaría seguir pagando por una parte del sistema. Puede ocurrir que las pruebas desaconsejen espaciar las limpiezas, pero confirmen que el nuevo procedimiento deja el borde de la oblea en mejores condiciones desde el primer lote. En ese caso contrataría el montaje y la comprobación posterior por separado. Dejaría en suspenso la tarifa por predecir la fecha de la próxima parada hasta que acierte en cámaras distintas de aquellas con las que se desarrolló.
