@@ -1,10 +1,9 @@
 {
   "source": "snippets/fundamentos-ia-iag/02-llmops.html",
-  "source_blob_sha": "14d3636695743bd18ef1a8b0c983d402977f59c6",
+  "source_blob_sha": "44d104ed29f8780dd2489f76808b63a6a734bc10",
   "replacements": {
     "<div class=\"lops-wrap lops-demo\" data-mk=\"root\"": "<div class=\"lops-wrap lops-demo\" data-demo=\"fnd-llmops\" data-mk=\"root\"",
     ">LLMOps: el ciclo operativo</b>": ">LLMOps: the operational lifecycle</b>",
-    ">El modelo es un servicio externo. Gestionas el prompt, el contexto y la evaluación.</span>": ">The model is an external service. You manage the prompt, context, and evaluation.</span>",
     "title=\"Reproducción automática\"": "title=\"Automatic playback\"",
     "aria-label=\"Pasos del ciclo LLMOps\"": "aria-label=\"LLMOps lifecycle steps\"",
     "><span>Modelo</span></button>": "><span>Model</span></button>",
@@ -33,10 +32,6 @@
     ">Lo que controlas</b>": ">What you control</b>",
     ">Si falla</b>": ">If it fails</b>",
     "title:\"1 · Modelo y proveedor\"": "title:\"1 · Model and provider\"",
-    "desc:\"Seleccionas el modelo base y el proveedor. Es la única decisión que no iteras continuamente: el resto del ciclo opera sobre ella.\"": "desc:\"You select the base model and provider. It is the only decision you do not continuously iterate on: the rest of the lifecycle operates on top of it.\"",
-    "clave:\"La elección no es técnica sino operativa: privacidad, coste por token y latencia pesan tanto como la capacidad del modelo.\"": "clave:\"The choice is operational, not just technical: privacy, cost per token, and latency matter as much as model capability.\"",
-    "controlas:\"Proveedor, modelo base, temperatura, ventana de contexto.\"": "controlas:\"Provider, base model, temperature, context window.\"",
-    "falla:\"Un modelo con política de privacidad inadecuada o coste insostenible invalida el proyecto antes de empezar.\"": "falla:\"A model with an unsuitable privacy policy or unsustainable cost invalidates the project before it starts.\"",
     "desc:\"Diseñas las instrucciones que definen el comportamiento del sistema. Es el artefacto central: define tono, límites y formato de salida.\"": "desc:\"You design the instructions that define system behavior. This is the central artifact: it defines tone, boundaries, and output format.\"",
     "clave:\"El prompt es el código de tu sistema. Lo que antes era «reentrenar» aquí es «reescribir las instrucciones».\"": "clave:\"The prompt is your system's code. What used to be “retraining” here becomes “rewriting the instructions.”\"",
     "controlas:\"System prompt, instrucciones de tarea, formato de salida, guardrails.\"": "controlas:\"System prompt, task instructions, output format, guardrails.\"",
@@ -60,7 +55,12 @@
     "desc:\"En producción el mundo cambia: los temas derivan, emergen casos nuevos, el modelo del proveedor se actualiza. Iteras sobre el prompt y el contexto.\"": "desc:\"In production the world changes: topics drift, new cases emerge, and the provider's model is updated. You iterate on the prompt and context.\"",
     "clave:\"El ciclo vuelve al prompt. La mejora en LLMOps es reescribir instrucciones con evidencia de producción.\"": "clave:\"The lifecycle returns to the prompt. Improvement in LLMOps means rewriting instructions using production evidence.\"",
     "controlas:\"Deriva semántica, feedback de usuarios, A/B de prompts, evaluación continua.\"": "controlas:\"Semantic drift, user feedback, prompt A/B tests, continuous evaluation.\"",
-    "falla:\"Sin monitorización la degradación es silenciosa: el sistema funciona pero decide peor con el tiempo.\"": "falla:\"Without monitoring, degradation is silent: the system still works but makes worse decisions over time.\""
+    "falla:\"Sin monitorización la degradación es silenciosa: el sistema funciona pero decide peor con el tiempo.\"": "falla:\"Without monitoring, degradation is silent: the system still works but makes worse decisions over time.\"",
+    ">Modelo externo, evaluación propia.</span>": ">External model, in-house evaluation.</span>",
+    "desc:\"Elige modelo y proveedor para la tarea.\"": "desc:\"Choose a model and provider for the task.\"",
+    "clave:\"Compara privacidad, coste por token y latencia.\"": "clave:\"Compare privacy, token cost and latency.\"",
+    "controlas:\"Modelo, proveedor, temperatura y contexto.\"": "controlas:\"Model, provider, temperature and context.\"",
+    "falla:\"El proveedor incumple los requisitos de privacidad.\"": "falla:\"The provider fails the privacy requirements.\""
   },
   "forbidden_output_tokens": [
     "el ciclo operativo",

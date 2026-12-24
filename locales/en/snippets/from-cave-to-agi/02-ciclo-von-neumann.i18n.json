@@ -1,12 +1,10 @@
 {
   "source": "snippets/from-cave-to-agi/02-ciclo-von-neumann.html",
-  "source_blob_sha": "65a2997263e1b78c52665f1a1a2bfca167dd5f75",
+  "source_blob_sha": "3e9fd8bf56d0a2812de0c560fb17d74dece899fa",
   "replacements": {
     "El ciclo de Von Neumann: cómo ejecuta una instrucción el procesador": "The von Neumann cycle: how the processor executes an instruction",
-    "Cuatro fases que se repiten miles de millones de veces por segundo. La arquitectura que describe este ciclo es la base de casi todos los procesadores actuales.": "Four phases repeated billions of times per second. The architecture described by this cycle is the basis of almost all current processors.",
     "Fase 1 — FETCH": "Phase 1 — FETCH",
     "Leer la instrucción": "Read the instruction",
-    "La unidad de control lee la dirección del registro PC (Program Counter), busca la instrucción almacenada en esa dirección de memoria y la carga en el registro IR (Instruction Register). El PC se incrementa en 1 para apuntar a la siguiente instrucción.": "The control unit reads the address in the PC (Program Counter) register, fetches the instruction stored at that memory address, and loads it into the IR (Instruction Register). The PC is incremented by 1 to point to the next instruction.",
     "Activo: Memoria + Unidad de control + Registros (PC, IR)": "Active: Memory + Control unit + Registers (PC, IR)",
     "Ejemplo — instrucción ADD R1, R2:": "Example — ADD R1, R2 instruction:",
     "PC=42 → Memoria[42] → IR = \"ADD R1, R2\" · PC = 43": "PC=42 → Memory[42] → IR = \"ADD R1, R2\" · PC = 43",
@@ -28,7 +26,9 @@
     "Guardar el resultado": "Store the result",
     "El resultado del registro temporal T se escribe en el registro destino especificado en la instrucción. Si la instrucción accede a memoria (STORE), el resultado se escribe también en la dirección de memoria correspondiente.": "The result from temporary register T is written to the destination register specified in the instruction. If the instruction accesses memory (STORE), the result is also written to the corresponding memory address.",
     "Activo: Registros + (opcionalmente) Memoria": "Active: Registers + (optionally) Memory",
-    "R1 ← T = 8 · R1 ahora vale 8 · listo para la siguiente instrucción": "R1 ← T = 8 · R1 is now 8 · ready for the next instruction"
+    "R1 ← T = 8 · R1 ahora vale 8 · listo para la siguiente instrucción": "R1 ← T = 8 · R1 is now 8 · ready for the next instruction",
+    "Sigue las cuatro fases.": "Follow the four stages.",
+    "El contador de programa (PC) indica qué dirección leer. La unidad de control carga la instrucción en el registro IR y avanza el PC.": "The program counter (PC) points to the address to read. The control unit loads the instruction into the instruction register (IR) and advances the PC."
   },
   "forbidden_output_tokens": [
     "El ciclo de Von Neumann",

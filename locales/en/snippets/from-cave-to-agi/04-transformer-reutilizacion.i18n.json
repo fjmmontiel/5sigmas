@@ -1,17 +1,13 @@
 {
   "source": "snippets/from-cave-to-agi/04-transformer-reutilizacion.html",
-  "source_blob_sha": "b8c4845d2f03f90c35c5d389184f86aee2c91dc1",
+  "source_blob_sha": "d82572cc8855c1041fcb24a36bca3ed482066fb7",
   "replacements": {
     "La atención desbloquea reutilización": "Attention unlocks reuse",
-    "El Transformer no solo fue más preciso. Fue la primera arquitectura que permitía entrenar una base general y reutilizarla en decenas de tareas distintas sin reentrenar desde cero.": "The Transformer was not only more accurate. It was the first architecture that made it possible to train a general base and reuse it across dozens of different tasks without retraining from scratch.",
     "El límite anterior": "The previous limit",
     "El mecanismo": "The mechanism",
     "La reutilización": "Reuse",
-    "Las RNNs procesaban tokens en secuencia. Eso impedía paralelizar y limitaba cuánto contexto podía integrar el modelo a la vez.": "RNNs processed tokens sequentially. That prevented parallelization and limited how much context the model could integrate at once.",
     "ANTES · RNN/LSTM": "BEFORE · RNN/LSTM",
-    "Secuencial. El token 4 no ve el 1 directamente. Contexto largo = degradación de gradiente.": "Sequential. Token 4 does not see token 1 directly. Long context = gradient degradation.",
     "DESPUÉS · Transformer": "AFTER · Transformer",
-    "Cada token atiende a todos los demás a la vez. Paralelizable. Contexto completo sin degradación.": "Each token attends to all the others at once. Parallelizable. Full context without degradation.",
     "La autoatención permite que cualquier token consulte directamente a cualquier otro. El modelo aprende qué relaciones importan, sin instrucciones explícitas.": "Self-attention lets any token consult any other token directly. The model learns which relationships matter, without explicit instructions.",
     "Preentrenamiento a escala": "Pretraining at scale",
     "Miles de millones de tokens. El objetivo es simple: predecir el siguiente. La red aprende la estructura del lenguaje y del mundo como efecto secundario.": "Billions of tokens. The objective is simple: predict the next one. The network learns the structure of language and the world as a side effect.",
@@ -28,7 +24,11 @@
     "Asistente de código": "Code assistant",
     "Medicina / Legal / Ciencia": "Medicine / Legal / Science",
     "Visión + lenguaje": "Vision + language",
-    "Lo decisivo no fue solo rendir más en un benchmark. Fue cambiar la lógica económica del desarrollo de IA: una base, muchas aplicaciones.": "The decisive change was not only better benchmark performance. It changed the economics of AI development: one base, many applications."
+    "Lo decisivo no fue solo rendir más en un benchmark. Fue cambiar la lógica económica del desarrollo de IA: una base, muchas aplicaciones.": "The decisive change was not only better benchmark performance. It changed the economics of AI development: one base, many applications.",
+    "Compara cómo viaja la información entre palabras durante el entrenamiento.": "Compare how information travels between words during training.",
+    "Una red recurrente procesa los tokens en secuencia.": "A recurrent network processes tokens in sequence.",
+    "Para llegar del token 1 al 4, la información pasa por los estados intermedios.": "Information from token 1 reaches token 4 through intermediate states.",
+    "La atención conecta posiciones directamente y permite procesarlas en paralelo durante el entrenamiento.": "Attention connects positions directly and allows parallel processing during training."
   },
   "forbidden_output_tokens": [
     "La atención desbloquea reutilización",

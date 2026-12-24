@@ -1,17 +1,7 @@
 {
   "source": "snippets/from-cave-to-agi/01-cadena-deductiva.html",
-  "source_blob_sha": "07a346ad2431392d3b6e0192a7aabf4bc45a16d7",
+  "source_blob_sha": "359e638a800c4af26c7563b7e5ab39552e4accbb",
   "replacements": {
-    "La cadena deductiva: cómo Euclides garantizaba la verdad": "The deductive chain: how Euclid guaranteed truth",
-    "Cada paso se apoya en el anterior. Si los cimientos son sólidos y los pasos son válidos, la conclusión es inevitable. Dos mil años de geometría funcionaron exactamente así.": "Each step rests on the previous one. If the foundations are sound and the steps are valid, the conclusion is inevitable. Two thousand years of geometry worked exactly this way.",
-    "Axiomas — verdades aceptadas sin demostración": "Axioms — truths accepted without proof",
-    "Euclides comenzó con cinco postulados. No los demostró: los declaró como base. Todo lo demás se construye sobre ellos.": "Euclid began with five postulates. He did not prove them: he declared them as the foundation. Everything else is built on them.",
-    "Entre dos puntos cualesquiera puede trazarse una línea recta.": "A straight line can be drawn between any two points.",
-    "Una línea finita puede prolongarse indefinidamente en una recta.": "A finite straight line can be extended indefinitely.",
-    "Con centro en un punto y radio dado puede describirse un círculo.": "A circle can be drawn with any point as center and any given radius.",
-    "Todos los ángulos rectos son iguales entre sí.": "All right angles are equal to one another.",
-    "Por un punto exterior a una recta solo puede trazarse una paralela a esa recta. <span class=\"ded-note\">(Postulado de las paralelas — el más debatido en la historia)</span>": "Through a point outside a line, only one parallel to that line can be drawn. <span class=\"ded-note\">(Parallel postulate — the most debated in history)</span>",
-    "definir con precisión los objetos sobre los que razonamos": "precisely define the objects we reason about",
     "Definiciones — qué queremos decir exactamente": "Definitions — exactly what we mean",
     "Antes de demostrar nada, Euclides define sus objetos con precisión. Sin definición clara, la lógica resbala.": "Before proving anything, Euclid defines his objects precisely. Without a clear definition, logic slips.",
     "Lo que no tiene partes. Sin extensión, sin tamaño: pura posición abstracta.": "That which has no parts. No extension, no size: pure abstract position.",
@@ -48,7 +38,17 @@
     "Línea recta": "Straight line",
     "Ángulo recto": "Right angle",
     "← Anterior": "← Previous",
-    "Siguiente →": "Next →"
+    "Siguiente →": "Next →",
+    "Euclides paso a paso": "Euclid step by step",
+    "¿En qué se apoya cada conclusión?": "What supports each conclusion?",
+    "Cinco postulados": "Five postulates",
+    "Euclides los tomó como punto de partida.": "Euclid took these as his starting point.",
+    "Dos puntos se unen con una recta.": "A straight line joins two points.",
+    "Un segmento puede prolongarse indefinidamente.": "A segment can extend indefinitely.",
+    "Un centro y un radio definen un círculo.": "A centre and radius define a circle.",
+    "Todos los ángulos rectos son iguales.": "All right angles are equal.",
+    "Por un punto exterior pasa una única paralela. <span class=\"ded-note\">(Formulación equivalente del quinto postulado)</span>": "Exactly one parallel passes through an external point. <span class=\"ded-note\">(Equivalent formulation of the fifth postulate)</span>",
+    "definir los objetos geométricos": "defining geometric objects"
   },
   "forbidden_output_tokens": [
     "La cadena deductiva",

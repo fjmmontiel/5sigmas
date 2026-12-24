@@ -1,9 +1,8 @@
 {
   "source": "snippets/fundamentos-ia-iag/03-matriz-operacional.html",
-  "source_blob_sha": "317614899409b6ca16da878211716a970260fba3",
+  "source_blob_sha": "4f816757122ba5874de7fdcbcda21425f9a52724",
   "replacements": {
     "La matriz operacional": "The operational matrix",
-    "Cinco tecnologías en espectro de complejidad. Avanzar a la derecha = más capacidad, más coste, más superficie de fallo. Lo correcto es usar la tecnología más simple que resuelve el problema.": "Five technologies across a spectrum of complexity. Moving to the right = more capability, more cost, more failure surface. The right choice is the simplest technology that solves the problem.",
     "aria-label=\"Espectro de tecnologias\"": "aria-label=\"Technology spectrum\"",
     ">Reglas</button>": ">Rules</button>",
     ">ML clásico</button>": ">Classical ML</button>",
@@ -12,12 +11,8 @@
     "Más simple": "Simpler",
     "Más complejo": "More complex",
     "Reglas explícitas": "Explicit rules",
-    "Cuando usarlo": "When to use it",
-    "El problema está bien definido, los casos son enumerables y la lógica no cambia. Descuento del 10% a clientes con más de dos años, bloquear transacción si supera el límite.": "The problem is well defined, the cases are enumerable, and the logic does not change. Give a 10% discount to customers with more than two years, block a transaction if it exceeds the limit.",
     "Ventaja": "Advantage",
-    "Más barato, más auditable y más fiable que cualquier modelo para ese tipo de problema.": "Cheaper, more auditable, and more reliable than any model for that kind of problem.",
     "Límite": "Limit",
-    "Las excepciones se multiplican hasta que el sistema de reglas ya no lo puede mantener nadie.": "Exceptions multiply until nobody can maintain the rule system anymore.",
     "Evaluación": "Evaluation",
     "Coste operativo": "Operating cost",
     "Fiabilidad": "Reliability",
@@ -53,7 +48,12 @@
     ">Muy difícil</span>": ">Very difficult</span>",
     ">Alto</span>": ">High</span>",
     ">Variable</span>": ">Variable</span>",
-    "Acción en el mundo": "Action in the world"
+    "Acción en el mundo": "Action in the world",
+    "Prueba primero la opción más sencilla que resuelva la tarea.": "Try the simplest option that solves the task first.",
+    "Cuándo usar": "When to use it",
+    "Si la condición es estable. Por ejemplo, aplicar un 10 % de descuento tras dos años como cliente.": "When the condition is stable. For example, give customers 10% off after two years.",
+    "Es fácil comprobar por qué se aplicó el descuento.": "It is easy to check why a discount applied.",
+    "Cada excepción añade otra regla que mantener.": "Each exception adds another rule to maintain."
   },
   "forbidden_output_tokens": [
     "La matriz operacional",

@@ -1,7 +1,7 @@
 <div class="nlp-wrap" data-demo="03-nlp-pre-transformer">
   <div class="nlp-hd">
     <div class="nlp-title">NLP antes del Transformer: tres enfoques, un límite común</div>
-    <div class="nlp-sub">Durante cuatro décadas el procesamiento del lenguaje se construyó sobre estadística y secuencias. Cada enfoque fue un avance real y tenía el mismo límite de fondo: el contexto se perdía.</div>
+    <div class="nlp-sub">¿Qué recuerda cada método al predecir una palabra?</div>
   </div>
 
   <div class="nlp-stepper">
@@ -19,7 +19,7 @@
     <div class="nlp-panel nlp-panel--active" data-p="0">
       <div class="nlp-tag">Enfoque estadístico · 1980s–2000s</div>
       <div class="nlp-title-p">N-gramas: predecir la siguiente palabra por contexto local</div>
-      <div class="nlp-desc">Un modelo de N-gramas estima la probabilidad de una palabra dado solo el fragmento inmediatamente anterior. Un trigrama mira las dos palabras previas. Fue la base del reconocimiento de voz y la traducción estadística durante décadas.</div>
+      <div class="nlp-desc">Un trigrama estima la siguiente palabra a partir de las dos anteriores.</div>
       <div class="nlp-vis">
         <div class="nlp-vis-label">Ejemplo — predicción con trigrama</div>
         <div class="nlp-ngram-block">
@@ -49,7 +49,7 @@
           </div>
         </div>
       </div>
-      <div class="nlp-bridge"><span class="nlp-bl">El límite →</span><span>«El gato que compró mi vecina el martes <strong>come</strong> ___» depende de "gato", a nueve palabras. Un trigrama no llega: solo ve dos palabras atrás.</span></div>
+      <div class="nlp-bridge"><span class="nlp-bl">El límite →</span><span>En «El gato de mi vecina <strong>come</strong> ___», el trigrama solo ve «vecina come». Pierde el sujeto.</span></div>
     </div>
 
     <div class="nlp-panel" data-p="1">

@@ -1,8 +1,8 @@
 <div class="tr-wrap" data-demo="02-transformer">
 
   <div class="tr-hd">
-    <div class="tr-title">El Transformer: de secuencial a paralelo</div>
-    <div class="tr-sub">Dos problemas resueltos con un solo cambio de arquitectura.</div>
+    <div class="tr-title">El Transformer</div>
+    <div class="tr-sub">Sigue la palabra «banco».</div>
   </div>
 
   <!-- Before / After -->
@@ -21,8 +21,8 @@
         <span class="tr-seq-tok tr-seq-tok--fade">senté…</span>
       </div>
       <div class="tr-items">
-        <div class="tr-item tr-item--bad">No paralelizable — token a token</div>
-        <div class="tr-item tr-item--bad">El contexto del inicio se olvida</div>
+        <div class="tr-item tr-item--bad">Un token cada vez</div>
+        <div class="tr-item tr-item--bad">Contexto indirecto</div>
         <div class="tr-item tr-item--bad">Entrenamiento lento</div>
       </div>
     </div>
@@ -41,8 +41,8 @@
         <div class="tr-par-note">Todos los tokens a la vez</div>
       </div>
       <div class="tr-items">
-        <div class="tr-item tr-item--good">Procesamiento paralelo — escala con GPUs</div>
-        <div class="tr-item tr-item--good">Acceso directo a cualquier posición del contexto</div>
+        <div class="tr-item tr-item--good">Entrenamiento en paralelo</div>
+        <div class="tr-item tr-item--good">Conexiones directas</div>
         <div class="tr-item tr-item--good">Entrenamiento masivo viable</div>
       </div>
     </div>
@@ -50,7 +50,7 @@
 
   <!-- Attention mechanism -->
   <div class="tr-attn-wrap">
-    <div class="tr-attn-label">Mecanismo de atención — ejemplo: desambiguando "banco"</div>
+    <div class="tr-attn-label">¿Qué significa «banco»?</div>
 
     <div class="tr-sentence">
       <span class="tr-tok">El</span>
@@ -107,7 +107,7 @@
       </div>
     </div>
 
-    <div class="tr-note">Conectar "banco" con "senté" y "mojado" determina que es un mueble, no una entidad financiera. No hay regla escrita: el modelo aprende estos pesos de millones de textos.</div>
+    <div class="tr-note">«Senté» y «mojado» apuntan a un asiento. El modelo aprende esas relaciones a partir de textos.</div>
   </div>
 
 </div>

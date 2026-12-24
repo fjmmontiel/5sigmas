@@ -8,12 +8,12 @@
       <div class="ml-scene-copy">
         <div class="ml-scene-title">Árboles de Decisión</div>
         <span class="ml-scene-kicker">Guía rápida</span>
-        <h3>Primero preguntas; al final decides</h3>
-        <p>Entrenar es elegir cortes. Predecir es bajar por una ruta hasta una hoja final.</p>
+        <h3>De la pregunta a la hoja</h3>
+        <p>Ajusta el caso y entrena el árbol.</p>
       </div>
       <div class="ml-scene-pills" role="list" aria-label="Claves de lectura">
-        <span class="ml-scene-pill" role="listitem">Entrena: elige cortes útiles.</span>
-        <span class="ml-scene-pill" role="listitem">Predice: cae a una hoja.</span>
+        <span class="ml-scene-pill" role="listitem">Entrenar elige cortes</span>
+        <span class="ml-scene-pill" role="listitem">Predecir sigue una ruta</span>
       </div>
     </div>
     <div class="ml-demo ta-demo" data-demo="ml:tree" data-seed="12" data-stop="0.99"></div>
@@ -316,7 +316,7 @@
   }
 
   .ml-card-tree-full {
-    margin-top: 14px;
+    grid-column: 1 / -1;
   }
 
   .ml-card-tree-full .ml-card-title {
@@ -1181,16 +1181,15 @@
               <div class="ml-try" data-try></div>
             </div>
           </div>
-        </div>
-
-        <div class="ml-card ml-card-tree-full">
-          <div class="ml-card-title">
-            <div class="t" data-aux-title>Diagrama de hojas</div>
-            <div class="d" data-aux-sub>de preguntas a decisiones</div>
-          </div>
-          <div class="ml-aux-wrap ml-scroll-x" data-aux-wrap>
-            <canvas data-canvas="aux"></canvas>
-            <div data-aux-html></div>
+          <div class="ml-card ml-card-tree-full">
+            <div class="ml-card-title">
+              <div class="t" data-aux-title>Diagrama de hojas</div>
+              <div class="d" data-aux-sub>de preguntas a decisiones</div>
+            </div>
+            <div class="ml-aux-wrap ml-scroll-x" data-aux-wrap>
+              <canvas data-canvas="aux"></canvas>
+              <div data-aux-html></div>
+            </div>
           </div>
         </div>
       `;

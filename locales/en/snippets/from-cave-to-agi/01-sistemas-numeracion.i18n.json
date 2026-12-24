@@ -1,22 +1,18 @@
 {
   "source": "snippets/from-cave-to-agi/01-sistemas-numeracion.html",
-  "source_blob_sha": "1189bc7dc3572103f27e286fd34d66a301d2d83f",
+  "source_blob_sha": "119d65b8e4bde23a72395bfce7e57abe71bf774b",
   "replacements": {
-    "Cuatro sistemas, cuatro mundos distintos": "Four systems, four different worlds",
-    "La misma cantidad expresada de formas radicalmente distintas. Lo que cambia no son los números, sino qué operaciones se vuelven posibles.": "The same quantity expressed in radically different ways. What changes is not the numbers themselves, but which operations become possible.",
     "Marcas de conteo": "Tally marks",
     "Romano": "Roman",
     "Decimal posicional": "Positional decimal",
     "Binario": "Binary",
     "Paleolítico · ≈ 40 000 a.C.": "Paleolithic · ≈ 40,000 BCE",
-    "Un trazo por unidad. No hay símbolo para \"cero\" ni para cantidades abstractas: cada marca representa un objeto concreto.": "One stroke per unit. There is no symbol for \"zero\" or for abstract quantities: each mark represents a concrete object.",
     "Ejemplo — el número 7:": "Example — the number 7:",
     "Permite": "Makes possible",
     "Contar objetos concretos": "Counting concrete objects",
     "Comparar dos cantidades visualmente": "Comparing two quantities visually",
     "Registrar inventarios simples": "Recording simple inventories",
     "No permite": "Does not make possible",
-    "Aritmética (sumar 47 + 83 requiere volver a contar todo)": "Arithmetic (adding 47 + 83 requires counting everything again)",
     "Representar cantidades grandes de forma compacta": "Representing large quantities compactly",
     "Operar con lo desconocido": "Operating on unknown quantities",
     "El salto conceptual fue separar el símbolo del objeto: la muesca no <em>es</em> la oveja, la <em>representa</em>.": "The conceptual leap was to separate the symbol from the object: the notch is not the sheep; it <em>represents</em> it.",
@@ -52,7 +48,11 @@
     "Transmisión fiable con mínimo error de señal": "Reliable transmission with minimal signal error",
     "Representaciones más largas (13 necesita 4 dígitos frente a 2 en decimal)": "Longer representations (13 needs 4 digits instead of 2 in decimal)",
     "Difícil de leer directamente por humanos": "Difficult for humans to read directly",
-    "El binario convierte el número en señal física. Eso conecta el mundo de las matemáticas abstractas con el de los circuitos electrónicos.": "Binary turns a number into a physical signal. That connects the world of abstract mathematics with electronic circuits."
+    "El binario convierte el número en señal física. Eso conecta el mundo de las matemáticas abstractas con el de los circuitos electrónicos.": "Binary turns a number into a physical signal. That connects the world of abstract mathematics with electronic circuits.",
+    "Cuatro formas de contar": "Four ways to count",
+    "¿Qué operaciones permite cada representación?": "Which operations does each notation support?",
+    "Cada trazo representa un objeto. Falta un símbolo para el cero.": "Each mark represents an object. There is no symbol for zero.",
+    "Sumar sin volver a contar": "Adding without recounting"
   },
   "forbidden_output_tokens": [
     "Cuatro sistemas",

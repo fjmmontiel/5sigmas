@@ -1,15 +1,13 @@
 {
   "source": "snippets/from-cave-to-agi/05-robotica-fundacional.html",
-  "source_blob_sha": "2c07c0f9bf1e3f6fe7895a120ec810f857a36089",
+  "source_blob_sha": "9f7b671d5e94a4996db12f828f3e0bd8e21cf6cd",
   "replacements": {
     "Robótica: escala de madurez real": "Robotics: real-world maturity scale",
-    "En robótica, \"avance\" puede significar cosas muy distintas. Esta escala permite comparar sistemas con honestidad: no es lo mismo una demo controlada que un despliegue documentado en entorno real.": "In robotics, \"progress\" can mean very different things. This scale makes it possible to compare systems honestly: a controlled demo is not the same as a documented deployment in a real environment.",
     "3 · Piloto": "3 · Pilot",
     "4 · Despliegue": "4 · Deployment",
     "Menor madurez": "Lower maturity",
     "Mayor madurez": "Higher maturity",
     "Demo controlada": "Controlled demo",
-    "Demostración impresionante en condiciones diseñadas para el sistema. El entorno está calibrado, los objetos son conocidos y las condiciones de fallo están evitadas.": "An impressive demonstration under conditions designed for the system. The environment is calibrated, the objects are known and failure conditions are avoided.",
     "Vídeos de robótica en entornos de laboratorio": "Robotics videos in laboratory environments",
     "Generalización \"zero-shot\" en objetos muy similares a los de entrenamiento": "\"Zero-shot\" generalization on objects very similar to those seen in training",
     "Benchmark / entorno semi-estructurado": "Benchmark / semi-structured environment",
@@ -27,7 +25,9 @@
     "Líneas de montaje industrial en producción": "Industrial assembly lines in production",
     "Robots de almacén Amazon (entornos dedicados)": "Amazon warehouse robots (dedicated environments)",
     "Por qué importa esta distinción": "Why this distinction matters",
-    "La mayoría de los titulares sobre robótica de IA corresponden al peldaño 1 o 2. Llegar al 3 o 4 requiere resolver problemas de fiabilidad, seguridad y coste que no aparecen en demos. El salto entre peldaños es donde están los retos reales del campo.": "Most AI-robotics headlines correspond to rung 1 or 2. Reaching rung 3 or 4 requires solving reliability, safety and cost problems that do not appear in demos. The jump between rungs is where the field's real challenges lie."
+    "Compara qué cambia al sacar al robot del laboratorio.": "Compare what changes when the robot leaves the lab.",
+    "La tarea se ejecuta en un entorno preparado, con objetos y posiciones conocidos.": "The task runs in a prepared setting with familiar objects and positions.",
+    "Repetir la tarea con seguridad, a un coste viable y en entornos variables exige más que una ejecución espectacular.": "Repeating a task safely and affordably in changing conditions takes more than one striking performance."
   },
   "forbidden_output_tokens": [
     "Robótica: escala de madurez real",

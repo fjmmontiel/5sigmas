@@ -1,7 +1,7 @@
 <div class="mx-wrap" data-demo="03-matriz-operacional" data-anim-tabs data-default="reglas">
   <div class="mx-hd">
     <div class="mx-title">La matriz operacional</div>
-    <div class="mx-sub">Cinco tecnologías en espectro de complejidad. Avanzar a la derecha = más capacidad, más coste, más superficie de fallo. Lo correcto es usar la tecnología más simple que resuelve el problema.</div>
+    <div class="mx-sub">Prueba primero la opción más sencilla que resuelva la tarea.</div>
   </div>
 
   <div class="mx-spectrum" aria-label="Espectro de tecnologias">
@@ -26,16 +26,16 @@
       <div class="mx-panel-head mx-panel-head--reglas">Reglas explícitas</div>
       <div class="mx-panel-body">
         <div class="mx-prop">
-          <div class="mx-prop-k">Cuando usarlo</div>
-          <p>El problema está bien definido, los casos son enumerables y la lógica no cambia. Descuento del 10% a clientes con más de dos años, bloquear transacción si supera el límite.</p>
+          <div class="mx-prop-k">Cuándo usar</div>
+          <p>Si la condición es estable. Por ejemplo, aplicar un 10 % de descuento tras dos años como cliente.</p>
         </div>
         <div class="mx-prop">
           <div class="mx-prop-k">Ventaja</div>
-          <p>Más barato, más auditable y más fiable que cualquier modelo para ese tipo de problema.</p>
+          <p>Es fácil comprobar por qué se aplicó el descuento.</p>
         </div>
         <div class="mx-prop">
           <div class="mx-prop-k">Límite</div>
-          <p>Las excepciones se multiplican hasta que el sistema de reglas ya no lo puede mantener nadie.</p>
+          <p>Cada excepción añade otra regla que mantener.</p>
         </div>
         <div class="mx-metrics">
           <div class="mx-metric"><span class="mx-metric-k">Evaluación</span><span class="mx-val mx-val--good">Trivial</span></div>
@@ -50,7 +50,7 @@
       <div class="mx-panel-head mx-panel-head--ml">ML clásico</div>
       <div class="mx-panel-body">
         <div class="mx-prop">
-          <div class="mx-prop-k">Cuando usarlo</div>
+          <div class="mx-prop-k">Cuándo usar</div>
           <p>Hay datos etiquetados disponibles y la salida es una etiqueta o un número. Detección de fraude, puntuación de riesgo, clasificación de incidencias, predicción de churn.</p>
         </div>
         <div class="mx-prop">
@@ -74,7 +74,7 @@
       <div class="mx-panel-head mx-panel-head--llm">LLM puro</div>
       <div class="mx-panel-body">
         <div class="mx-prop">
-          <div class="mx-prop-k">Cuando usarlo</div>
+          <div class="mx-prop-k">Cuándo usar</div>
           <p>La tarea es lingüística y el conocimiento general del modelo es suficiente: redacción, resumen, traducción, generación de código, explicación de conceptos.</p>
         </div>
         <div class="mx-prop">
@@ -98,7 +98,7 @@
       <div class="mx-panel-head mx-panel-head--rag">LLM + RAG</div>
       <div class="mx-panel-body">
         <div class="mx-prop">
-          <div class="mx-prop-k">Cuando usarlo</div>
+          <div class="mx-prop-k">Cuándo usar</div>
           <p>El modelo necesita razonar sobre documentos actuales o propios sin reentrenarlo. Preguntas sobre documentación técnica interna, bases de conocimiento propias, normativa cambiante.</p>
         </div>
         <div class="mx-prop">
@@ -122,7 +122,7 @@
       <div class="mx-panel-head mx-panel-head--agente">Agente</div>
       <div class="mx-panel-body">
         <div class="mx-prop">
-          <div class="mx-prop-k">Cuando usarlo</div>
+          <div class="mx-prop-k">Cuándo usar</div>
           <p>La tarea requiere múltiples pasos, herramientas externas o actuar sobre sistemas reales. Automatización compleja: buscar, ejecutar código, llamar APIs, ajustar el plan según resultados.</p>
         </div>
         <div class="mx-prop">

@@ -1,14 +1,12 @@
 {
   "source": "snippets/from-cave-to-agi/03-nlp-pre-transformer.html",
-  "source_blob_sha": "07ca8c5626b01b36fe2a16ead6fbbcf8b4e1fd59",
+  "source_blob_sha": "e3e3b522a2d4ec3eb1bc83cfa9e4046796104735",
   "replacements": {
     "NLP antes del Transformer: tres enfoques, un límite común": "NLP before the Transformer: three approaches, one common limit",
-    "Durante cuatro décadas el procesamiento del lenguaje se construyó sobre estadística y secuencias. Cada enfoque fue un avance real y tenía el mismo límite de fondo: el contexto se perdía.": "For four decades, natural-language processing was built on statistics and sequences. Each approach was a real advance, yet shared the same underlying limit: context was lost.",
     "N-gramas": "N-grams",
     "Perspectiva": "Perspective",
     "Enfoque estadístico · 1980s–2000s": "Statistical approach · 1980s–2000s",
     "N-gramas: predecir la siguiente palabra por contexto local": "N-grams: predict the next word from local context",
-    "Un modelo de N-gramas estima la probabilidad de una palabra dado solo el fragmento inmediatamente anterior. Un trigrama mira las dos palabras previas. Fue la base del reconocimiento de voz y la traducción estadística durante décadas.": "An N-gram model estimates the probability of a word using only the immediately preceding fragment. A trigram looks at the previous two words. This was a foundation of speech recognition and statistical machine translation for decades.",
     "Ejemplo — predicción con trigrama": "Example — trigram prediction",
     "ventana activa:": "active window:",
     "gato + come": "cat + eats",
@@ -17,7 +15,6 @@
     "ratones": "mice",
     "mucho": "a lot",
     "El límite →": "The limit →",
-    "«El gato que compró mi vecina el martes <strong>come</strong> ___» depende de \"gato\", a nueve palabras. Un trigrama no llega: solo ve dos palabras atrás.": "\"The cat that my neighbor bought on Tuesday <strong>eats</strong> ___\" depends on \"cat\", nine words away. A trigram cannot reach it: it only sees two words back.",
     "Modelo de estados ocultos · 1970s–2000s": "Hidden-state model · 1970s–2000s",
     "HMM: las etiquetas como estados que generan las palabras": "HMM: labels as states that generate words",
     "Los Modelos Ocultos de Markov tratan las categorías gramaticales como estados no observados que generan las palabras visibles. El algoritmo de Viterbi infiere la secuencia de estados más probable. Dominó el reconocimiento de voz y el etiquetado gramatical durante dos décadas.": "Hidden Markov Models treat grammatical categories as unobserved states that generate visible words. The Viterbi algorithm infers the most probable state sequence. HMMs dominated speech recognition and part-of-speech tagging for two decades.",
@@ -60,7 +57,10 @@
     ">El<": ">The<",
     ">gato<": ">cat<",
     ">come<": ">eats<",
-    ">el<": ">the<"
+    ">el<": ">the<",
+    "¿Qué recuerda cada método al predecir una palabra?": "What can each method recall when predicting a word?",
+    "Un trigrama estima la siguiente palabra a partir de las dos anteriores.": "A trigram estimates the next word from the preceding two.",
+    "En «El gato de mi vecina <strong>come</strong> ___», el trigrama solo ve «vecina come». Pierde el sujeto.": "In “My neighbour’s cat often <strong>eats</strong> ___”, the trigram sees only “often eats”. It loses the subject."
   },
   "forbidden_output_tokens": [
     "NLP antes del Transformer",

@@ -1,9 +1,8 @@
 {
   "source": "snippets/fundamentos-ia-iag/04-ia-vs-humanos.html",
-  "source_blob_sha": "14ea126a41f43aa3ed6b6dffe5d0c332647d3b0a",
+  "source_blob_sha": "dee57f4aa627ecdf64c72a287bad0b07fa788137",
   "replacements": {
     "IA vs. humanos: el mapa es desigual": "AI vs humans: the map is uneven",
-    "No existe un único “nivel humano”. Compara unos pocos dominios representativos para ver dónde la referencia ya cayó y dónde sigue abierta.": "There is no single “human level”. Compare a few representative domains to see where the benchmark has already fallen and where it remains open.",
     "aria-label=\"Estado de capacidades\"": "aria-label=\"Capability status\"",
     "Referencias superadas": "Benchmarks surpassed",
     "Fronteras abiertas": "Open frontiers",
@@ -33,7 +32,8 @@
     "Experiencia y consecuencias reales": "Real experience and consequences",
     "Texto y benchmarks no sustituyen percepción física, acción robusta y aprendizaje continuo en entornos abiertos.": "Text and benchmarks do not replace physical perception, robust action, and continuous learning in open environments.",
     "La conclusión no es “la IA supera al humano”. Es que distintas referencias caen a ritmos muy diferentes.": "The conclusion is not “AI surpasses humans”. It is that different benchmarks fall at very different rates.",
-    "Fuentes desarrolladas en el capítulo: ImageNet · CASP14 · ARC Prize · METR · resultados de laboratorios frontier.": "Sources developed in the chapter: ImageNet · CASP14 · ARC Prize · METR · frontier-lab results."
+    "Fuentes desarrolladas en el capítulo: ImageNet · CASP14 · ARC Prize · METR · resultados de laboratorios frontier.": "Sources developed in the chapter: ImageNet · CASP14 · ARC Prize · METR · frontier-lab results.",
+    "Compara resultados por dominio. Una ventaja en una tarea puede desaparecer en otra.": "Compare results by domain. An advantage on one task may disappear on another."
   },
   "forbidden_output_tokens": [
     "IA vs. humanos",

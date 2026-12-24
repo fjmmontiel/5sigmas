@@ -1,13 +1,11 @@
 {
   "source": "snippets/from-cave-to-agi/04-escala-producto.html",
-  "source_blob_sha": "d67341ec0fc45f573b525c443c03eacdc2bf6848",
+  "source_blob_sha": "505949c0e76ae0c5f818d223dc449490e847f5ab",
   "replacements": {
     "La escala sale del laboratorio y entra en producto": "Scale leaves the lab and enters the product",
-    "GPT-3 demostró que la escala funcionaba. ChatGPT demostró que la escala podía llegar a cien millones de personas. El paso entre ambos no fue más cómputo: fue alineamiento.": "GPT-3 showed that scaling worked. ChatGPT showed that scaling could reach one hundred million people. The step between them was not more compute: it was alignment.",
     "GPT-3: el paper": "GPT-3: the paper",
     "El gap técnico": "The technical gap",
     "ChatGPT: el producto": "ChatGPT: the product",
-    "175 mil millones de parámetros. La escala reveló capacidades que no existían en modelos menores: traducción, resumen, código, razonamiento simple, sin fine-tuning específico.": "175 billion parameters. Scale revealed capabilities that smaller models did not have: translation, summarization, code, simple reasoning, without task-specific fine-tuning.",
     "PARÁMETROS": "PARAMETERS",
     "×1.590 respecto a GPT-2 en 2 años": "×1,590 vs GPT-2 in 2 years",
     "TOKENS DE ENTRENAMIENTO": "TRAINING TOKENS",
@@ -31,9 +29,33 @@
     "9 meses": "9 months",
     "2 meses": "2 months",
     "Fuente: UBS/Similarweb citado por Reuters, enero 2023. La métrica exacta varía según la fuente, pero el orden de magnitud es indiscutible.": "Source: UBS/Similarweb as cited by Reuters, January 2023. The exact metric varies by source, but the order of magnitude is clear.",
-    "La escala dejó de ser un resultado en un paper. Se convirtió en una interfaz pública.": "Scale stopped being a result in a paper. It became a public interface."
+    "La escala dejó de ser un resultado en un paper. Se convirtió en una interfaz pública.": "Scale stopped being a result in a paper. It became a public interface.",
+    "Compara el tamaño del modelo con el alcance del producto.": "Compare model size with product reach.",
+    "GPT-3 alcanzó 175.000 millones de parámetros.": "GPT-3 reached 175 billion parameters."
   },
   "forbidden_output_tokens": [
-    "La escala sale del laboratorio", "demostró que la escala", "El gap técnico", "el producto", "mil millones de parámetros", "PARÁMETROS", "TOKENS DE ENTRENAMIENTO", "libros", "ACCESO", "Solo investigadores", "era impresionante pero inestable", "Entre un buen modelo base", "MODELO BASE", "Predictor de texto", "Completa secuencias", "¿Cómo hago X?", "MODELO ALINEADO", "Aprende las preferencias humanas", "Tiempo en alcanzar", "años", "meses", "Fuente:", "La escala dejó de ser"
+    "La escala sale del laboratorio",
+    "demostró que la escala",
+    "El gap técnico",
+    "el producto",
+    "mil millones de parámetros",
+    "PARÁMETROS",
+    "TOKENS DE ENTRENAMIENTO",
+    "libros",
+    "ACCESO",
+    "Solo investigadores",
+    "era impresionante pero inestable",
+    "Entre un buen modelo base",
+    "MODELO BASE",
+    "Predictor de texto",
+    "Completa secuencias",
+    "¿Cómo hago X?",
+    "MODELO ALINEADO",
+    "Aprende las preferencias humanas",
+    "Tiempo en alcanzar",
+    "años",
+    "meses",
+    "Fuente:",
+    "La escala dejó de ser"
   ]
 }

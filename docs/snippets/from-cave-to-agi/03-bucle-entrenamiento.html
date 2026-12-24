@@ -1,7 +1,7 @@
 <div class="buc-wrap" data-demo="03-bucle-entrenamiento">
   <div class="buc-hd">
     <div class="buc-title">El bucle de entrenamiento: tres piezas, un mecanismo</div>
-    <div class="buc-sub">Todo modelo de aprendizaje automático ajusta sus parámetros mediante el mismo bucle, desde una regresión de 1980 hasta GPT-4. Las tres piezas son inseparables.</div>
+    <div class="buc-sub">Sigue el error desde la predicción hasta el ajuste de los parámetros.</div>
   </div>
 
   <div class="buc-stepper">
@@ -16,8 +16,8 @@
 
     <div class="buc-panel buc-panel--active" data-p="0">
       <div class="buc-tag">Pieza 1 · Probabilidad</div>
-      <div class="buc-title-p">Cuantificar cuánto se equivoca el modelo</div>
-      <div class="buc-desc">El primer elemento es una función de pérdida. Compara la predicción del modelo con la respuesta correcta y produce un número que representa el error. Cuanto mayor, peor. Sin esta medida no hay dirección de mejora.</div>
+      <div class="buc-title-p">Medir el error</div>
+      <div class="buc-desc">La función de pérdida compara la predicción con el objetivo. Un valor mayor indica un ajuste peor.</div>
       <div class="buc-formula">
         <div class="buc-formula-label">Función de pérdida (entropía cruzada)</div>
         <div class="buc-formula-eq">ℒ = − Σ y · log(ŷ)</div>

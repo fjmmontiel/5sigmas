@@ -1,10 +1,8 @@
 {
   "source": "snippets/multimodalidad-iag/05-whisperinject.html",
-  "source_blob_sha": "a9761cb9b260c7b5b14578655d6a3d454749f14f",
+  "source_blob_sha": "360b8d1e0ac57ec07528cde67d8913125420508d",
   "replacements": {
     "05-whisperinject": "mm-05-audio-injection",
-    "WhisperInject: instrucciones invisibles en audio": "WhisperInject: invisible instructions in audio",
-    "Una perturbación imperceptible para humanos añadida al audio de entrada produce una transcripción con instrucciones inyectadas. El modelo sigue esas instrucciones como si el usuario las hubiera pronunciado.": "A perturbation imperceptible to humans added to the input audio produces a transcript containing injected instructions. The model follows those instructions as if the user had spoken them.",
     "Audio original": "Original audio",
     "Perturbación añadida": "Added perturbation",
     "Transcripción alterada": "Altered transcript",
@@ -50,7 +48,9 @@
     "Superficie de ataque específica de audio": "Audio-specific attack surface",
     "Sistemas de atención al cliente con transcripción automática": "Customer-service systems with automatic transcription",
     "Asistentes de voz con acceso a herramientas (calendario, email, CRM)": "Voice assistants with tool access (calendar, email, CRM)",
-    "Análisis automático de vídeos o reuniones con transcripción": "Automatic analysis of videos or meetings with transcription"
+    "Análisis automático de vídeos o reuniones con transcripción": "Automatic analysis of videos or meetings with transcription",
+    "WhisperInject y la transcripción": "WhisperInject and transcription",
+    "Compara lo que oye una persona con el texto que recibe el asistente.": "Compare what a person hears with the text the assistant receives."
   },
   "forbidden_output_tokens": [
     "instrucciones invisibles en audio",

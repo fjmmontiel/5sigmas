@@ -1,7 +1,7 @@
 <div class="grn-wrap" data-demo="04-grounding-concepto">
   <div class="grn-hd">
-    <div class="grn-title">Grounding: qué significa que un modelo "vea" de verdad</div>
-    <div class="grn-sub">La diferencia entre responder desde la evidencia visual y responder desde la distribución estadística aprendida durante el entrenamiento.</div>
+    <div class="grn-title">¿El modelo miró la imagen?</div>
+    <div class="grn-sub">Compara una respuesta probable con la evidencia visual.</div>
   </div>
 
   <div class="grn-tabs">
@@ -14,15 +14,15 @@
   <div class="grn-panel" data-panel="1">
     <div class="grn-panel-inner">
       <div class="grn-def">
-        <div class="grn-def-label">La pregunta central de la evaluación</div>
-        <div class="grn-def-text">Cuando un modelo responde correctamente, ¿lo hace porque procesó la imagen o porque la respuesta era estadísticamente probable independientemente de ella?</div>
+        <div class="grn-def-label">Prueba de color</div>
+        <div class="grn-def-text">¿De qué color es el coche?</div>
       </div>
 
       <div class="grn-compare">
         <div class="grn-col grn-col--bad">
           <div class="grn-col-hd">
             <div class="grn-col-tag">Sin grounding</div>
-            <div class="grn-col-sub">La imagen no determina la respuesta</div>
+            <div class="grn-col-sub">Ignora la imagen</div>
           </div>
           <div class="grn-col-body">
             <div class="grn-step-icon">
@@ -37,12 +37,12 @@
             <div class="grn-arr">↓</div>
             <div class="grn-box grn-box--bad">
               <div class="grn-box-name">Prior estadístico</div>
-              <div class="grn-box-desc">distribución aprendida en el entrenamiento</div>
+              <div class="grn-box-desc">color más frecuente</div>
             </div>
             <div class="grn-arr">↓</div>
             <div class="grn-resp grn-resp--bad">
               <div class="grn-resp-ans">"Blanco"</div>
-              <div class="grn-resp-note">respuesta más frecuente en el corpus</div>
+              <div class="grn-resp-note">predicción por frecuencia</div>
             </div>
           </div>
         </div>
@@ -52,7 +52,7 @@
         <div class="grn-col grn-col--ok">
           <div class="grn-col-hd">
             <div class="grn-col-tag">Con grounding</div>
-            <div class="grn-col-sub">La imagen determina la respuesta</div>
+            <div class="grn-col-sub">Usa la imagen</div>
           </div>
           <div class="grn-col-body">
             <div class="grn-step-icon">
@@ -68,20 +68,20 @@
             <div class="grn-arr">↓</div>
             <div class="grn-box grn-box--ok">
               <div class="grn-box-name">Evidencia visual</div>
-              <div class="grn-box-desc">contenido real de la imagen procesado</div>
+              <div class="grn-box-desc">píxeles del coche</div>
             </div>
             <div class="grn-arr">↓</div>
             <div class="grn-resp grn-resp--ok">
               <div class="grn-resp-ans">"Rojo"</div>
-              <div class="grn-resp-note">color real del objeto en la imagen</div>
+              <div class="grn-resp-note">color observado</div>
             </div>
           </div>
         </div>
       </div>
 
       <div class="grn-note">
-        <div class="grn-note-label">Pregunta de referencia en ambas columnas</div>
-        <div class="grn-note-text">"¿De qué color es el coche de la imagen?" — El coche real es rojo, pero en el corpus de entrenamiento los coches son mayoritariamente blancos o grises.</div>
+        <div class="grn-note-label">Mismo coche, dos respuestas</div>
+        <div class="grn-note-text">En el ejemplo, el coche es rojo. En los datos predominan el blanco y el gris.</div>
       </div>
     </div>
   </div>
@@ -90,8 +90,8 @@
   <div class="grn-panel" data-panel="2" style="display:none">
     <div class="grn-panel-inner">
       <div class="grn-def">
-        <div class="grn-def-label">El problema de fondo</div>
-        <div class="grn-def-text">El fallo solo es detectable cuando el prior estadístico y la respuesta correcta divergen. Si la imagen muestra lo más probable, el modelo sin grounding y el modelo con grounding producen la misma respuesta, y el benchmark no puede distinguirlos.</div>
+        <div class="grn-def-label">Control</div>
+        <div class="grn-def-text">Cambia el color del coche. ¿Cambia también la respuesta?</div>
       </div>
 
       <div class="grn-scenarios">

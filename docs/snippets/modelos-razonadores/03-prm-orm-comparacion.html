@@ -1,7 +1,7 @@
 <div class="po-wrap" data-demo="03-prm-orm-comparacion" data-default="prm">
   <div class="po-hd">
     <div class="po-title">PRMs vs ORMs: dos formas de enseñar a razonar</div>
-    <div class="po-sub">Process Reward Models evalúan cada paso. Outcome Reward Models evalúan solo el resultado. La diferencia es más profunda de lo que parece.</div>
+    <div class="po-sub">Un PRM revisa el proceso. Un ORM evalúa la respuesta final.</div>
   </div>
 
   <nav class="po-nav" data-role="tablist" aria-label="Secciones">
@@ -14,7 +14,7 @@
 
     <!-- TAB 1: PRM -->
     <section class="po-panel" data-panel="prm">
-      <div class="po-intro">El PRM asigna una recompensa a cada paso intermedio de la cadena, no solo al final. Esto permite detectar y penalizar el razonamiento incorrecto aunque la respuesta final sea correcta por suerte.</div>
+      <div class="po-intro">Busca el primer error en los coeficientes.</div>
       <div class="po-chain">
         <div class="po-chain-label">Cadena de razonamiento del modelo</div>
         <div class="po-steps">
@@ -80,7 +80,7 @@
           </div>
         </div>
       </div>
-      <div class="po-prm-note">El PRM detectó el error en P3 aunque la respuesta final sea plausible. El ORM lo pasaría por alto si la forma general parece correcta.</div>
+      <div class="po-prm-note">El PRM localiza el fallo en P3. La nota final del ORM no identifica ese paso.</div>
     </section>
 
     <!-- TAB 2: ORM -->

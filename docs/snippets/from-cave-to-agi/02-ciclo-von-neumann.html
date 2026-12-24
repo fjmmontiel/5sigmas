@@ -1,7 +1,7 @@
 <div class="vn-wrap" data-demo="02-ciclo-von-neumann">
   <div class="vn-hd">
     <div class="vn-title">El ciclo de Von Neumann: cómo ejecuta una instrucción el procesador</div>
-    <div class="vn-sub">Cuatro fases que se repiten miles de millones de veces por segundo. La arquitectura que describe este ciclo es la base de casi todos los procesadores actuales.</div>
+    <div class="vn-sub">Sigue las cuatro fases.</div>
   </div>
 
   <!-- Phase display -->
@@ -30,7 +30,7 @@
   <div class="vn-detail-card" id="vn-detail">
     <div class="vn-detail-phase" id="vn-detail-phase">Fase 1 — FETCH</div>
     <div class="vn-detail-title" id="vn-detail-title">Leer la instrucción</div>
-    <div class="vn-detail-body" id="vn-detail-body">La unidad de control lee la dirección del registro PC (Program Counter), busca la instrucción almacenada en esa dirección de memoria y la carga en el registro IR (Instruction Register). El PC se incrementa en 1 para apuntar a la siguiente instrucción.</div>
+    <div class="vn-detail-body" id="vn-detail-body">El contador de programa (PC) indica qué dirección leer. La unidad de control carga la instrucción en el registro IR y avanza el PC.</div>
     <div class="vn-detail-active" id="vn-detail-active">Activo: Memoria + Unidad de control + Registros (PC, IR)</div>
     <div class="vn-detail-example">
       <div class="vn-ex-label">Ejemplo — instrucción ADD R1, R2:</div>

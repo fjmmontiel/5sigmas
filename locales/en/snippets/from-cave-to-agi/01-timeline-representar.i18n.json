@@ -1,17 +1,13 @@
 {
   "source": "snippets/from-cave-to-agi/01-timeline-representar.html",
-  "source_blob_sha": "2cb6719533a28c8aa3205a81d10fa00587c5e0df",
+  "source_blob_sha": "152fc0e83d1c9a53574759959a0002392e65af94",
   "replacements": {
-    "Del símbolo al cálculo: 40 000 años en 7 pasos": "From symbol to calculus: 40,000 years in 7 steps",
-    "Cada hito resuelve el problema que el anterior dejó abierto. Navega para ver cómo cada pieza hace posible la siguiente.": "Each milestone solves the problem left open by the previous one. Navigate to see how each piece makes the next one possible.",
     "Hace posible →": "Makes possible →",
     "← Anterior": "← Previous",
     "Paleolítico · África del Sur": "Paleolithic · Southern Africa",
     "≈ 43 000 a. C.": "≈ 43,000 BCE",
     "Los primeros contadores": "The first counters",
-    "Muescas en hueso (hueso de Ishango, República Democrática del Congo). Primera separación entre objeto y símbolo: una marca no es la cosa contada, sino su representación abstracta, transferible, acumulable y comunicable.": "Notches in bone (the Ishango bone, Democratic Republic of the Congo). The first separation between object and symbol: a mark is not the thing being counted, but its abstract, transferable, accumulable and communicable representation.",
     "Representación simbólica de cantidad": "Symbolic representation of quantity",
-    "Permite construir reglas para operar sobre los símbolos — hace posible la aritmética": "Makes it possible to build rules for operating on symbols — enabling arithmetic",
     "cantidad =": "quantity =",
     "la marca no es la cosa — es su representación": "the mark is not the thing — it is its representation",
     "Mesopotamia / Egipto": "Mesopotamia / Egypt",
@@ -64,7 +60,11 @@
     "Backprop → redes neuronales modernas": "Backprop → modern neural networks",
     "Paso ": "Step ",
     "Siguiente →": "Next →",
-    "← Inicio": "← Start"
+    "← Inicio": "← Start",
+    "Del símbolo al cálculo en siete pasos": "From symbols to arithmetic in seven steps",
+    "¿Qué problema resuelve cada avance?": "Which problem does each advance solve?",
+    "Las muescas del hueso de Ishango, en la República Democrática del Congo, ilustran cómo una marca puede representar una cantidad.": "The notches on the Ishango bone from the Democratic Republic of the Congo illustrate how a mark can represent a quantity.",
+    "operar con símbolos": "working with symbols"
   },
   "forbidden_output_tokens": [
     "Del símbolo al cálculo",

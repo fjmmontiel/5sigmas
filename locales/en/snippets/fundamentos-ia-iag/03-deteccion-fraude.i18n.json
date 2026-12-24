@@ -1,9 +1,8 @@
 {
   "source": "snippets/fundamentos-ia-iag/03-deteccion-fraude.html",
-  "source_blob_sha": "b485f54cd29039fea65bbb29a83b9cb94b997a67",
+  "source_blob_sha": "03cefff6d68f17211d4c2c9995673e5f70cb4814",
   "replacements": {
     "Detección de fraude a través de la matriz": "Fraud detection across the matrix",
-    "Ninguna tecnología cubre todo bien. La respuesta real combina cuatro capas, cada una haciendo lo que hace mejor.": "No technology covers everything well. The real answer combines four layers, each doing what it does best.",
     "aria-label=\"Capas de detección de fraude\"": "aria-label=\"Fraud-detection layers\"",
     "Transacción": "Transaction",
     ">Reglas</div>": ">Rules</div>",
@@ -15,11 +14,8 @@
     "Investigación": "Investigation",
     "Reglas explícitas — filtro inicial": "Explicit rules — initial filter",
     "Qué hace": "What it does",
-    "Bloquear automáticamente si el importe supera 3× la media del usuario en esa categoría comercial, o si la transacción viene de una ubicación nueva con importe alto.": "Automatically block if the amount exceeds 3× the user's average in that merchant category, or if the transaction comes from a new location with a high amount.",
     "Por qué funciona": "Why it works",
-    "Instantáneo, sin coste por transacción, auditable. Para patrones estables y conocidos es más fiable y más barato que cualquier modelo.": "Instant, with no per-transaction model cost, and auditable. For stable, known patterns it is more reliable and cheaper than any model.",
     "Dónde falla": "Where it fails",
-    "Los fraudadores aprenden a mantenerse por debajo del umbral. Cuando los patrones evolucionan, las reglas quedan obsoletas y nadie las puede mantener al día.": "Fraudsters learn to stay below the threshold. When patterns evolve, the rules become obsolete and nobody can keep them up to date.",
     "Coste: mínimo": "Cost: minimal",
     "Latencia: &lt; 1 ms": "Latency: &lt; 1 ms",
     "Cobertura: patrones conocidos": "Coverage: known patterns",
@@ -50,7 +46,11 @@
     "Coste: alto por caso": "Cost: high per case",
     "Latencia: minutos": "Latency: minutes",
     "Capacidad: razonamiento multi-fuente": "Capability: multi-source reasoning",
-    "La respuesta real combina las cuatro capas: reglas para filtros instantáneos, ML clásico para puntuar todo el volumen, LLM+RAG para explicar alertas al analista, y agente para investigar los casos más complejos de alto riesgo.": "The real answer combines all four layers: rules for instant filters, classical ML to score the full volume, LLM+RAG to explain alerts to the analyst, and an agent to investigate the most complex high-risk cases."
+    "La respuesta real combina las cuatro capas: reglas para filtros instantáneos, ML clásico para puntuar todo el volumen, LLM+RAG para explicar alertas al analista, y agente para investigar los casos más complejos de alto riesgo.": "The real answer combines all four layers: rules for instant filters, classical ML to score the full volume, LLM+RAG to explain alerts to the analyst, and an agent to investigate the most complex high-risk cases.",
+    "Compara cuatro capas de detección.": "Compare four detection layers.",
+    "Regla de ejemplo. Bloquear si el importe triplica la media de la categoría o si es alto y la ubicación es nueva.": "Example rule. Block payments above three times the customer’s category average or large payments from a new location.",
+    "La regla responde al instante y deja constancia del motivo.": "The rule responds immediately and records the reason.",
+    "Si cambia el patrón, el umbral puede dejar de detectar el fraude.": "A changing pattern can make the threshold miss fraud."
   },
   "forbidden_output_tokens": [
     "Detección de fraude",

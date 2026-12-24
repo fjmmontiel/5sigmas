@@ -1,7 +1,7 @@
 <div class="ot-wrap" data-demo="05-overthinking-curva" data-default="curva">
   <div class="ot-hd">
     <div class="ot-title">Overthinking: cuando más razonamiento degrada la respuesta</div>
-    <div class="ot-sub">Existe un punto óptimo de tokens de razonamiento. Pasarlo perjudica la calidad, especialmente en tareas simples donde el modelo explora alternativas incorrectas.</div>
+    <div class="ot-sub">Hay un presupuesto óptimo de tokens de razonamiento para cada tarea. ¿Dónde aparece el máximo?</div>
   </div>
 
   <nav class="ot-nav" data-role="tablist" aria-label="Secciones">
@@ -14,7 +14,7 @@
 
     <!-- TAB 1: Curva -->
     <section class="ot-panel" data-panel="curva">
-      <div class="ot-intro">Apple Research (2025) documentó el patrón: los modelos encuentran la solución correcta pronto, luego continúan explorando alternativas que la contradicen, y la respuesta final se degrada.</div>
+      <div class="ot-intro">En algunas tareas, el modelo encuentra pronto la solución y después la descarta (Apple Research, 2025).</div>
       <div class="ot-curve-wrap">
         <div class="ot-curve-label-y">Calidad de la respuesta</div>
         <svg class="ot-svg" viewBox="0 0 520 230" xmlns="http://www.w3.org/2000/svg" aria-label="Curva de overthinking: calidad vs tokens de razonamiento">
@@ -66,22 +66,22 @@
       <div class="ot-stats">
         <div class="ot-stat">
           <div class="ot-stat-val" style="color:#26A69A">+35pp</div>
-          <div class="ot-stat-label">mejora media al añadir los primeros 500 tokens de razonamiento (vs. respuesta directa)</div>
+          <div class="ot-stat-label">mejora media con los primeros 500 tokens frente a la respuesta directa</div>
         </div>
         <div class="ot-stat">
           <div class="ot-stat-val" style="color:#FFB343">~1.5K</div>
-          <div class="ot-stat-label">tokens de razonamiento donde se alcanza el pico en tareas simples (benchmarks Apple 2025)</div>
+          <div class="ot-stat-label">tokens hasta el máximo en tareas sencillas</div>
         </div>
         <div class="ot-stat">
           <div class="ot-stat-val" style="color:#e04c4c">−18pp</div>
-          <div class="ot-stat-label">degradación media en tareas simples al pasar de 1.5K a 8K tokens de razonamiento</div>
+          <div class="ot-stat-label">caída media al pasar de 1.500 a 8.000 tokens</div>
         </div>
       </div>
     </section>
 
     <!-- TAB 2: Mecanismo -->
     <section class="ot-panel" data-panel="mecanismo" hidden>
-      <div class="ot-intro">El overthinking no es que el modelo "piense demasiado" en abstracto — es que el sistema de exploración del razonamiento sigue activo cuando ya debería haber parado.</div>
+      <div class="ot-intro">Busca el punto donde revisar deja de ayudar.</div>
       <div class="ot-mec-flow">
         <div class="ot-mstep ot-mstep--ok">
           <div class="ot-ms-n">Token 0–200</div>

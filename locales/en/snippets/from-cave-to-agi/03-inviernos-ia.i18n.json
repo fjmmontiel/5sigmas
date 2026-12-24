@@ -1,14 +1,12 @@
 {
   "source": "snippets/from-cave-to-agi/03-inviernos-ia.html",
-  "source_blob_sha": "f3de93f01a2fb5053524461d58fb78f19df281f7",
+  "source_blob_sha": "279bc9b35bdbde9e42ffef2cd9b64ccdcea5456c",
   "replacements": {
     "Los inviernos de la IA: el mismo patrón, dos veces": "The AI winters: the same pattern, twice",
-    "Entre 1956 y 2012 el campo vivió dos ciclos de euforia y colapso. Cada vez la causa fue la misma: las promesas superaron lo que la tecnología del momento podía entregar.": "Between 1956 and 2012, the field went through two cycles of euphoria and collapse. Each time the cause was the same: promises exceeded what the technology of the time could deliver.",
     "Primer ciclo": "First cycle",
     "Segundo ciclo": "Second cycle",
     "Lo que cambió": "What changed",
     "Primer verano y primer invierno": "First summer and first winter",
-    "Dartmouth 1956 lanzó expectativas desbordantes: algunos investigadores predijeron IA general en 20 años. El perceptrón de Rosenblatt parecía abrir una vía de aprendizaje real. Minsky y Papert (1969) demostraron sus límites. Los fondos colapsaron.": "Dartmouth 1956 unleashed outsized expectations: some researchers predicted general AI within 20 years. Rosenblatt's perceptron seemed to open a path to genuine learning. Minsky and Papert (1969) demonstrated its limits. Funding collapsed.",
     "Verano": "Summer",
     "Dartmouth 1956 · perceptrón · predicciones de IA general en 20 años": "Dartmouth 1956 · perceptron · predictions of general AI within 20 years",
     "Invierno": "Winter",
@@ -30,7 +28,9 @@
     "ImageNet Large Scale Visual Recognition Challenge convirtió el progreso en algo medible, comparable y acumulativo.": "The ImageNet Large Scale Visual Recognition Challenge made progress measurable, comparable and cumulative.",
     "AlexNet demostró que la convergencia era real: error top-5 del 25,8% al 15,3% de golpe": "AlexNet showed that the convergence was real: top-5 error fell from 25.8% to 15.3% in one jump",
     "← Anterior": "← Previous",
-    "Siguiente →": "Next →"
+    "Siguiente →": "Next →",
+    "Compara las expectativas con los resultados y la financiación.": "Compare expectations with results and funding.",
+    "Tras Dartmouth (1956), el perceptrón de Rosenblatt despertó expectativas. Minsky y Papert describieron sus límites en 1969. Después cayó la financiación.": "After Dartmouth (1956), Rosenblatt’s perceptron raised hopes. Minsky and Papert described its limits in 1969. Funding later declined."
   },
   "forbidden_output_tokens": [
     "Los inviernos de la IA",

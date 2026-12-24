@@ -1,14 +1,12 @@
 {
   "source": "snippets/modelos-razonadores/03-prm-orm-comparacion.html",
-  "source_blob_sha": "5ce12d977ff64d42b552aa4153c5258009b22d6b",
+  "source_blob_sha": "49147f5827be51b731e689601077c4ba31202ee3",
   "replacements": {
     "PRMs vs ORMs: dos formas de enseñar a razonar": "PRMs vs ORMs: two ways to teach reasoning",
-    "Process Reward Models evalúan cada paso. Outcome Reward Models evalúan solo el resultado. La diferencia es más profunda de lo que parece.": "Process Reward Models evaluate every step. Outcome Reward Models evaluate only the final result. The difference is deeper than it first appears.",
     "Secciones": "Sections",
     "PRM — por pasos": "PRM — step by step",
     "ORM — por resultado": "ORM — by outcome",
     "Cuándo importa la diferencia": "When the difference matters",
-    "El PRM asigna una recompensa a cada paso intermedio de la cadena, no solo al final. Esto permite detectar y penalizar el razonamiento incorrecto aunque la respuesta final sea correcta por suerte.": "A PRM assigns a reward to each intermediate step in the chain, not only to the end. This makes it possible to detect and penalize incorrect reasoning even when the final answer happens to be correct by luck.",
     "Cadena de razonamiento del modelo": "Model reasoning chain",
     "\"Necesito factorizar el denominador: x²-4 = (x-2)(x+2)\"": "\"I need to factor the denominator: x²-4 = (x-2)(x+2)\"",
     "Correcto": "Correct",
@@ -19,7 +17,6 @@
     "Forma correcta, coeficientes erróneos": "Correct form, wrong coefficients",
     "Resp.": "Ans.",
     "ORM: \"parece una integral\"": "ORM: \"looks like an integral\"",
-    "El PRM detectó el error en P3 aunque la respuesta final sea plausible. El ORM lo pasaría por alto si la forma general parece correcta.": "The PRM detected the error at P3 even though the final answer looks plausible. The ORM could miss it if the overall form looks correct.",
     "El ORM solo observa la respuesta final. Si es correcta, todo el proceso se refuerza — incluyendo atajos y razonamientos incorrectos que llegaron al resultado correcto por suerte.": "The ORM observes only the final answer. If it is correct, the entire process is reinforced — including shortcuts and incorrect reasoning that reached the correct result by luck.",
     "Caso 1 — ORM funciona bien": "Case 1 — ORM works well",
     "Razonamiento correcto": "Correct reasoning",
@@ -40,7 +37,10 @@
     "Permite seleccionar el mejor paso en cada punto de la cadena (beam search), no solo la mejor respuesta final": "Makes it possible to select the best step at each point in the chain (beam search), not only the best final answer",
     "Cualquier tarea con respuesta verificable objetivamente — matemáticas básicas, código, preguntas factuales": "Any task with an objectively verifiable answer — basic mathematics, code, factual questions",
     "Escala sin necesidad de etiquetas de pasos intermedios. Señal de entrenamiento barata y escalable": "Scales without requiring labels for intermediate steps. A cheap, scalable training signal",
-    "DeepSeek R1 usa un ORM binario — correcto o incorrecto — y consiguió resultados de frontera sin PRMs ni datos de CoT humanos": "DeepSeek R1 uses a binary ORM — correct or incorrect — and achieved frontier-level results without PRMs or human CoT data"
+    "DeepSeek R1 usa un ORM binario — correcto o incorrecto — y consiguió resultados de frontera sin PRMs ni datos de CoT humanos": "DeepSeek R1 uses a binary ORM — correct or incorrect — and achieved frontier-level results without PRMs or human CoT data",
+    "Un PRM revisa el proceso. Un ORM evalúa la respuesta final.": "A PRM checks the process. An ORM scores the final answer.",
+    "Busca el primer error en los coeficientes.": "Find the first error in the coefficients.",
+    "El PRM localiza el fallo en P3. La nota final del ORM no identifica ese paso.": "The PRM pinpoints the error in P3. The ORM’s final score cannot locate that step."
   },
   "forbidden_output_tokens": [
     "dos formas de enseñar a razonar",

@@ -840,3 +840,38 @@ body:has(.s5-frame-dialog[open]) { overflow: hidden; }
   overscroll-behavior: contain;
 }
 .s5-frame-dialog canvas { display: block; width: 100%; max-width: none; height: auto; }
+
+.s5-frame-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.s5-frame-dialog header { flex: none; }
+.s5-frame-dialog > div { min-height: 0; }
+.s5-frame-dialog footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  flex: none;
+  padding: 0 12px 6px;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+.s5-frame-dialog footer button {
+  justify-self: start;
+  color: var(--md-typeset-a-color);
+}
+.s5-frame-dialog footer button:last-of-type { justify-self: end; }
+.s5-frame-dialog footer button:disabled { opacity: .55; cursor: default; }
+.s5-frame-dialog time { font-size: 15px; font-variant-numeric: tabular-nums; }
+.s5-frame-dialog footer p {
+  grid-column: 1 / -1;
+  max-height: 23dvh;
+  overflow: auto;
+  margin: 0 auto;
+  width: min(100%, 56ch);
+  padding: 6px 12px;
+  border-left: 3px solid #ec6525;
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}

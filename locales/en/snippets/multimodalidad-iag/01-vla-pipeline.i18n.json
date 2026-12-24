@@ -1,10 +1,8 @@
 {
   "source": "snippets/multimodalidad-iag/01-vla-pipeline.html",
-  "source_blob_sha": "a0ec615458b999df66aed61a3664cde95382e8ee",
+  "source_blob_sha": "005b062c8267c2750f18f264dea68b673466ec59",
   "replacements": {
     "01-vla-pipeline": "mm-01-vla-pipeline",
-    "Del lenguaje a la acción física": "From language to physical action",
-    "Los modelos VLA convierten observación visual e instrucción textual directamente en comandos motores. El mismo proceso que genera texto genera acción.": "VLA models turn visual observation and textual instruction directly into motor commands. The same process that generates text generates action.",
     "Observación": "Observation",
     "Codificación conjunta": "Joint encoding",
     "Token de acción": "Action token",
@@ -12,13 +10,10 @@
     "Entrada visual": "Visual input",
     "entorno real · 30 fps": "real environment · 30 fps",
     "Imagen del entorno en tiempo real": "Real-time image of the environment",
-    "El modelo ve la escena: objetos, posiciones, estado actual del brazo. Toda la evidencia espacial está disponible.": "The model sees the scene: objects, positions and the current state of the arm. All spatial evidence is available.",
     "Entrada textual": "Text input",
     "\"Coloca el vaso encima de la caja azul\"": "\"Place the glass on top of the blue box\"",
     "Instrucción en lenguaje natural": "Natural-language instruction",
-    "El operador describe el objetivo en texto. No hay coordenadas, no hay código de control: solo lenguaje.": "The operator describes the goal in text. There are no coordinates and no control code: only language.",
     "Punto de partida": "Starting point",
-    "En un sistema clásico de robótica, la instrucción y la escena se procesan por pipelines separados. El VLA los recibe como una sola secuencia de entrada.": "In a classical robotics system, the instruction and the scene are processed by separate pipelines. The VLA receives them as a single input sequence.",
     "Encoder visual": "Visual encoder",
     "Tokens visuales": "Visual tokens",
     "La imagen se divide en patches y se proyecta al espacio de tokens. Cada token visual lleva información espacial de su región.": "The image is divided into patches and projected into token space. Each visual token carries spatial information about its region.",
@@ -55,7 +50,12 @@
     "generalización 0-shot": "0-shot generalization",
     "tareas nuevas descritas en lenguaje natural": "new tasks described in natural language",
     "Por qué esto cambia el análisis de riesgo": "Why this changes the risk analysis",
-    "El mismo razonamiento que en un LLM produce una respuesta incorrecta descartable, en un VLA produce una acción física con efectos sobre el entorno. Una alucinación perceptiva en el paso 1 se convierte en un comando motor equivocado en el paso 3.": "The same reasoning that produces a discardable incorrect answer in an LLM produces a physical action with effects on the environment in a VLA. A perceptual hallucination at step 1 becomes an incorrect motor command at step 3."
+    "El mismo razonamiento que en un LLM produce una respuesta incorrecta descartable, en un VLA produce una acción física con efectos sobre el entorno. Una alucinación perceptiva en el paso 1 se convierte en un comando motor equivocado en el paso 3.": "The same reasoning that produces a discardable incorrect answer in an LLM produces a physical action with effects on the environment in a VLA. A perceptual hallucination at step 1 becomes an incorrect motor command at step 3.",
+    "De la imagen al movimiento": "From image to motion",
+    "Un modelo VLA combina lo que ve con una instrucción para decidir cómo moverse.": "A VLA model combines what it sees with an instruction to choose a movement.",
+    "El modelo observa los objetos y la posición del brazo.": "The model sees the objects and the arm’s position.",
+    "El operador expresa el objetivo en palabras.": "The operator states the goal in words.",
+    "El VLA procesa la imagen y la instrucción juntas.": "The VLA processes the image and instruction together."
   },
   "forbidden_output_tokens": [
     "Del lenguaje a la acción física",

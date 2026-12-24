@@ -1,16 +1,12 @@
 {
   "source": "snippets/fundamentos-ia/algoritmos/naive_bayes.html",
-  "source_blob_sha": "1b980f7bd7af290462382709cc26382f4e5dacda",
+  "source_blob_sha": "f440794fdc31f45eb1a3fa1f150dbe2c7457971c",
   "replacements": {
     "aria-label=\"Demostración de bayes ingenuo\"": "aria-label=\"Naive Bayes demo\"",
     ">Bayes ingenuo</button>": ">Naive Bayes</button>",
     "<div class=\"ml-scene-title\">Clasificación con Naive Bayes</div>": "<div class=\"ml-scene-title\">Classification with Naive Bayes</div>",
     ">Guía rápida</span>": ">Quick guide</span>",
-    "<h3>La predicción sale de juntar pistas sencillas</h3>": "<h3>The prediction comes from combining simple clues</h3>",
-    "<p>Cuenta qué palabras aparecen más a menudo y luego combina esas señales para decidir.</p>": "<p>Count which words appear most often, then combine those signals to decide.</p>",
     "aria-label=\"Claves de lectura\"": "aria-label=\"Reading guide\"",
-    ">Primero aprende con ejemplos cortos.</span>": ">First it learns from short examples.</span>",
-    ">Después compara qué señales pesan más.</span>": ">Then it compares which signals carry more weight.</span>",
     "title: \"Bayes ingenuo: filtrar mensajes con pistas\"": "title: \"Naive Bayes: filter messages using clues\"",
     "subtitle: \"Clasificación de texto (NO DESEADO / LEGÍTIMO). Entrenar = <b>contar palabras</b> y combinarlas como señales.\"": "subtitle: \"Text classification (UNWANTED / LEGITIMATE). Training = <b>counting words</b> and combining them as signals.\"",
     "vocab: [\"gratis\", \"premio\", \"oferta\", \"descuento\", \"urgente\", \"enlace\", \"reunión\", \"proyecto\", \"factura\"]": "vocab: [\"free\", \"prize\", \"offer\", \"discount\", \"urgent\", \"link\", \"meeting\", \"project\", \"invoice\"]",
@@ -71,7 +67,11 @@
     "setStatus(\"listo\");": "setStatus(\"ready\");",
     "const verdict = trained ? ((st.logOdds > 0) ? \"NO DESEADO\" : \"LEGÍTIMO\") : \"AÚN APRENDIENDO\";": "const verdict = trained ? ((st.logOdds > 0) ? \"UNWANTED\" : \"LEGITIMATE\") : \"STILL LEARNING\";",
     "const msgLabel = st.userOverride ? \"Mensaje escrito\" : \"Mensaje de ejemplo\";": "const msgLabel = st.userOverride ? \"Written message\" : \"Example message\";",
-    "const msg = String(st.testMsg || \"sin mensaje\");": "const msg = String(st.testMsg || \"no message\");"
+    "const msg = String(st.testMsg || \"sin mensaje\");": "const msg = String(st.testMsg || \"no message\");",
+    "<h3>¿Es correo basura?</h3>": "<h3>Is this spam?</h3>",
+    "<p>El modelo combina pistas del mensaje.</p>": "<p>The model combines clues in the message.</p>",
+    ">Entrena con ejemplos</span>": ">Train on examples</span>",
+    ">Compara palabras</span>": ">Compare words</span>"
   },
   "forbidden_output_tokens": [
     "Demostración de bayes ingenuo",

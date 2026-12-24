@@ -1,22 +1,17 @@
 {
   "source": "snippets/modelos-razonadores/04-latencia-umbral.html",
-  "source_blob_sha": "c39841382559df9036df4fabb53ce57afbd23eb4",
+  "source_blob_sha": "df019d3fd3774b8f770c230a467d8287584c0b12",
   "replacements": {
     "Latencia, coste y diseño para modelos razonadores": "Latency, cost and design for reasoning models",
-    "Cuando el test-time compute se convierte en segundos reales de espera, los trade-offs del paper se transforman en decisiones de producto.": "When test-time compute becomes real seconds of waiting, the paper's trade-offs become product decisions.",
     "Secciones": "Sections",
     "Umbrales de latencia": "Latency thresholds",
     "Coste variable": "Variable cost",
     "&lt; 0,1 s": "&lt; 0.1 s",
     "Instantáneo": "Instantaneous",
-    "El usuario siente respuesta directa. Sin diseño adicional necesario.": "The user feels a direct response. No additional waiting-state design is needed.",
     "0,1 – 1 s": "0.1 – 1 s",
     "Fluido": "Fluid",
-    "Pausa perceptible pero el usuario no pierde el hilo de pensamiento.": "The pause is noticeable, but the user does not lose their train of thought.",
     "Requiere feedback": "Requires feedback",
-    "Spinner o progreso necesario. A los 5-7 s el usuario empieza a desengancharse.": "A spinner or progress state is necessary. At 5–7 s the user starts to disengage.",
     "Zona TTC": "TTC zone",
-    "Los modelos razonadores operan aquí. Sin diseño explícito, mala experiencia por defecto.": "Reasoning models operate here. Without explicit design, the default experience is poor.",
     "Distribución real de latencia · LLM + herramientas + RAG": "Real latency distribution · LLM + tools + RAG",
     "Una consulta de complejidad media en un sistema agéntico real: ~20 s en total": "A medium-complexity request in a real agentic system: ~20 s total",
     "Razonamiento · 7-8 s": "Reasoning · 7–8 s",
@@ -33,7 +28,12 @@
     "Con modelos razonadores el coste no es predecible por tipo de consulta. Una pregunta simple y una compleja pueden tener perfiles de coste radicalmente distintos.": "With reasoning models, cost is not predictable from request type alone. A simple question and a complex one can have radically different cost profiles.",
     "Consulta simple · respuesta directa": "Simple request · direct answer",
     "Consulta compleja · 500 tokens de pensamiento = coste 3× mayor": "Complex request · 500 reasoning tokens = 3× higher cost",
-    "Sin presupuestos por consulta, las facturas de API son impredecibles a escala.": "Without per-request budgets, API bills are unpredictable at scale."
+    "Sin presupuestos por consulta, las facturas de API son impredecibles a escala.": "Without per-request budgets, API bills are unpredictable at scale.",
+    "Compara intervalos de espera.": "Compare waiting times.",
+    "La respuesta parece inmediata.": "The response feels immediate.",
+    "Pausa perceptible y breve.": "A short, noticeable pause.",
+    "Indica qué tarea está en curso.": "Show which task is running.",
+    "Un modelo razonador puede tardar. Ofrece progreso y cancelación.": "Reasoning models can take time. Show progress and offer cancellation."
   },
   "forbidden_output_tokens": [
     "Latencia, coste y diseño",
