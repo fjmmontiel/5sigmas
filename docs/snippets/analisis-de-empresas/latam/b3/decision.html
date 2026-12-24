@@ -1,0 +1,45 @@
+<div class="b3-decision" data-demo="b3-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.b3-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.sessions{margin:.65rem 0;display:grid;grid-template-columns:repeat(10,1fr);text-align:center;max-width:28rem;gap:2px;font-size:.73rem}
+.sessions i{padding:.32rem 0;background:var(--bg);font-style:normal;border-bottom:3px solid var(--b)}
+.sessions i:nth-child(n+6){border-bottom-color:var(--c)}
+.sessions i.active{font-weight:bold;outline:2px solid currentColor;outline-offset:-2px}
+.sessions b{grid-column:span 5;font-weight:600;color:var(--b);padding-top:.2rem}
+.sessions b:last-child{color:var(--c)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .b3-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Cuándo tres días valen cuatro semanas</h3>
+<p>Se cierra la lista el viernes 9 incluido. Las pruebas son el 13 y el 10 del mes siguiente, 28 días después. Adelanta tres días la entrega y compara las sesiones.</p>
+<fieldset><legend>Entrega prevista</legend>
+<label><input type="radio" name="b3-decision" value="0" checked><span>Día 9</span></label>
+<label><input type="radio" name="b3-decision" value="1"><span>Día 11</span></label>
+<label><input type="radio" name="b3-decision" value="2"><span>Día 14</span></label>
+<div class="case case0"><div class="sessions" aria-hidden="true"><i>5</i><i class="active">6</i><i>7</i><i>8</i><i class="active">9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><b>Primera sesión</b><b>Segunda sesión</b></div>
+<p>Del día 9 al 6 · Entran ambas en la primera sesión.</p>
+<strong>Días ganados hasta la prueba · 0</strong></div>
+<div class="case case1"><div class="sessions" aria-hidden="true"><i>5</i><i>6</i><i>7</i><i class="active">8</i><i>9</i><i>10</i><i class="active">11</i><i>12</i><i>13</i><i>14</i><b>Primera sesión</b><b>Segunda sesión</b></div>
+<p>Del día 11 al 8 · Se recupera la primera sesión.</p>
+<strong>Días ganados hasta la prueba · 28</strong></div>
+<div class="case case2"><div class="sessions" aria-hidden="true"><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i class="active">11</i><i>12</i><i>13</i><i class="active">14</i><b>Primera sesión</b><b>Segunda sesión</b></div>
+<p>Del día 14 al 11 · Ambas esperan a la segunda sesión.</p>
+<strong>Días ganados hasta la prueba · 0</strong></div>
+</fieldset>
+<p class="source">Calendario ficticio de 5sigmas con un primer mes de 31 días. Se supone que hay plazas y que la versión pasa la revisión.</p></div>
