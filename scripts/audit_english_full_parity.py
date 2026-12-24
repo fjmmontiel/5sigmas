@@ -35,6 +35,9 @@ PUBLIC_ROOT_FILES = (
     "buscar.md",
     "proximamente.md",
     "meta/about.md",
+    "meta/5sigmas-youtube.md",
+    "meta/5sigmas-youtube-privacidad.md",
+    "meta/5sigmas-youtube-condiciones.md",
     "series/index.md",
     "visuales/index.md",
 )

@@ -351,6 +351,9 @@ published_routes:
   - articulos-tecnicos/reactive-proactive-voice-agents.md
   - articulos-tecnicos/voice-agent-architectures.md
   - meta/about.md
+  - meta/5sigmas-youtube.md
+  - meta/5sigmas-youtube-privacidad.md
+  - meta/5sigmas-youtube-condiciones.md
 required_snippets:
   - snippets/analisis-de-empresas/inditex/escala.html
   - snippets/analisis-de-empresas/inditex/estrategia.html
