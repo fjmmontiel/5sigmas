@@ -42,6 +42,14 @@ The mix moves quickly. In the third quarter of 2026 TSMC reported revenue of NT&
 
 A wafer that requires more processing steps may spend longer in equipment. Comparing electricity per wafer without knowing the manufacturing route could penalise a plant for the type of order it receives. To evaluate the chilled water system I would start with a unit closer to the work it performs.
 
+### Paying for a fab and saving in its plant room
+
+On the [October 2026 earnings call](https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=4), management maintained its full-year capital budget of US&#36;60 billion to US&#36;64 billion. It discussed the decision in relation to expected customer demand, including customers developing AI applications. This is one way AI affects capital allocation at TSMC. A customer needs more advanced chips and the company commits money to be able to make them. The bill for installing a system to lower electricity use in those buildings arises from a separate decision.
+
+There is a useful check for anyone building a spreadsheet on this subject. In its [third-quarter management report](https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf#page=5), TSMC shows NT&#36;919.77 billion in cash generated from operations and NT&#36;443.21 billion of capital expenditure. Subtraction gives quarterly free cash flow of NT&#36;476.56 billion. The second figure records an actual outlay in local currency. Management’s range covers the whole year in US dollars. Even to study progress against the overall budget, both time period and currency would need to match.
+
+To isolate the cost of the cooling decision I would start with a different document, the plant purchase order. For a recent expansion I would request two bids to remove the same heat with the same spare capacity. One would use the conventional control system the team already knows how to operate. The other would itemise extra sensors, model commissioning and validation hours required by the change. The difference is a starting point for incremental capital. A chiller needed in both bids could be the largest item on the project and have little bearing on the choice.
+
 ## What a neural network does in the water circuit
 
 In a cooling loop, water picks up heat and is cooled again to repeat the journey. Knowing how much electricity the system uses solves only half the problem. The other half involves measuring how much heat it removes. In our example we would record water flow and the temperature difference between supply and return, alongside the electricity used by chillers and pumps.
@@ -51,6 +59,14 @@ TSMC’s account has two stages. In 2017 the company developed a control program
 Aga Chuang, who TSMC identifies as the inventor of the algorithm, highlighted the challenge of introducing changes that could affect cleanroom stability and manufacturing yield. That is an important economic constraint. Saving electricity for an hour can be expensive if the number of chips that pass testing falls during the same hour. [Account published by TSMC](https://esg.tsmc.com/en-US/articles/136).
 
 The first comparison I would request is with the control programme that already existed in 2017. Comparing the new configuration with a facility without any controls would give the neural network credit for some of the improvements the earlier engineering work already made possible.
+
+### What Fab 15A learnt two years later
+
+In November 2022 [TSMC revisited the cooling circuit](https://esg.tsmc.com/en-US/articles/9). This time it described three functions. One detected unusual energy use by a compressor. Another forecast how loads would be distributed across compressors. A third improved water pressure control. The company dated implementation at Fab 15A to January 2022 and reported two million kWh saved by November. For the wider rollout it projected annual savings of a hundred million kWh.
+
+A consumption alarm saves electricity only when someone changes what would otherwise happen. Suppose a technician would find fouling during a scheduled Friday inspection. If the algorithm flags the deviation on Wednesday and the technician can fix it that day, the specific benefit of the alert is two days of excess consumption avoided. Comparing a whole year after cleaning with consumption by the dirty machine would give a huge advantage to an alarm that actually brought a job forward two days.
+
+Load forecasting poses a recurring decision. At some hours several combinations of machines can deliver equal cooling. A combination that looks attractive for twenty minutes might require another change as the next lot arrives. To see whether forecasting helps I would extend the observation window through that second change. That picks up the transition minutes missing from a chart confined to steady operation.
 
 ## When a 10% efficiency gain saves less than 10%
 
@@ -70,15 +86,35 @@ In September 2025 TSMC described another programme, this time aimed at reducing 
 
 Those 190 million kWh equal 190 GWh. The proximity to the 180 GWh figure for chilled water is deceptive. One figure accumulates projected savings through 2030 and the other was reported as a single year’s saving. We also lack information on whether demand on the cooling system changed during the hours when the tools drew less power. That brings us back to the two meters at the start.
 
+### The fan blade that changes the comparison
+
+A cooling tower helps discharge heat collected inside the fab. In December 2023 [TSMC described work with suppliers](https://esg.tsmc.com/en-US/articles/292) on the material and finish of its fan blades. They replaced aluminium alloy with fibreglass-reinforced plastic and applied a coating to reduce air resistance. The company attributed savings of 6.54 million kWh to the interventions described. Its list of sites included Fab 15.
+
+Seeing the number 15 in two publications poses an audit question. Before joining readings we need to establish which tower served which room and in which months. A fab may have both shared and dedicated utilities. If both projects affect the same circuit, the first can remove some of the consumption the second was supposed to address.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/decision.html", anim_shell="on") }}
+
+The two-kWh difference in the example is the portion both teams could claim if each compared its work with the original equipment. To decide what to pay for software today I would use the row representing the blades currently installed. To assess the year’s combined work I would retain the comparison between opposite corners. Both numbers can be right for different decisions without arbitrarily apportioning the overlap.
+
 ## The test I would run in a fab
 
 I would compare hours with similar outdoor temperature and humidity, equivalent thermal loads and a comparable production mix. I would separate the periods when the operating mode of the lithography machines changed. For each block I would compare electricity use across the whole circuit, cleanroom stability and the proportion of output that passed inspection. Where the plant uses a main meter and separate equipment meters, I would check that each saving is counted only once.
 
 I would then assess the financial effect using the tariffs for those hours, including the cost of maintaining sensors and reviewing the model. The result I would look for fits into one question. How much does it cost to remove the same amount of heat without reducing usable output? That figure would help decide whether to extend the controls to the next fab.
 
+### Comparing with Intel starts with the instrument
+
+In [a paper on fault detection in its factories](https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2023-11/it-fault-detection-for-factory-paper.pdf#page=2), Intel lists monitoring lithography chemical temperatures among projects in production. Both manufacturers have a reason to watch a temperature curve before a defective wafer appears. The temperature of a process liquid, however, is closer to the part than that of a room serving many tools. The same five-minute detection delay could carry very different economic consequences.
+
+In comparing investments I would ask what it costs to investigate ten alerts and how much work remained exposed by the time the last was checked. Where one reading lets maintenance identify the affected tool, the system may save a lengthy search. A signal coming from a shared utility may demand several more measurements to isolate the source. That difference determines how many alerts a shift can handle and the cost of providing coverage outside normal hours.
+
 ## Two plants with the same meter
 
 The operations centre described by [Midea](https://mbt.midea.com/global/news/six-major-products-of-midea-building-technologies-ranked-on-the-) connects energy, production and equipment status. In a chip fab I would also request tool heat-load changes. If a room slows during an upgrade, its water loop may need less cooling even with the previous controller. I would reserve weeks with matching production schedules.
+
+TSMC’s [manufacturing indicators](https://esg.tsmc.com/en-US/ESG-data-hub/framework-disclosure/sasb) offer a way to see the scale without adding projects together. Total energy consumption rose from 98,840,381 gigajoules in 2024 to 111,556,617 in 2025, about 12.9%. The table also shows the renewable share going from 13.2% to 18.66%. Fabs can use more energy overall, buy it from a changing mix of sources and need less electricity per unit of heat removed.
+
+Converting those gigajoules into familiar units reveals another trap. Dividing the 2025 figure by 3,600 gives about 30,988 GWh of total energy equivalent. The conversion is exact but the result still covers all uses in the table. To put the 180 GWh annual estimate announced in 2020 in context we would have to reconstruct consumption at the twelve fabs at the time and isolate their cooling circuits. It would be odd to value a five-year-old change against sites that had yet to take part.
 
 ## Pricing one additional gigawatt-hour
 
@@ -88,6 +124,14 @@ For a new plant budget I would take only incremental savings against the best co
 
 Eight GWh leave a six-million surplus. If the contract saves only two dollars per kWh, eight GWh are worth sixteen million and the shortfall is two million. Applying the average bill rate would include charges the plant still pays.
 
+An investment decision would also need the cost of securing those eight hypothetical GWh. If connection and validation cost NT&#36;12 million up front and the NT&#36;6 million annual margin holds, simple payback is two years before tax. Suppose the first six months are spent validating the installation while the company already pays the NT&#36;18 million annual maintenance fee. It saves only NT&#36;12 million on electricity in year one. The first year would run at a loss of NT&#36;6 million even before the initial investment.
+
+That schedule leaves NT&#36;18 million to recover at the start of year two. It would take three further full years at the expected rate. The start of billing moves payback from year two to year four without changing a single neural network parameter. At renewal I would propose starting part of the fee when the fab accepts the system under verifiable load conditions.
+
 ## The peak demand week
 
 Facilities would check service stability and the process team would review lots affected by any deviation. I would keep annual energy savings separate from contracted peak demand. Lower overnight use can improve the first without changing the capacity needed on the busiest afternoon.
+
+[TSMC’s responsible AI policy](https://esg.tsmc.com/file/public/Responsible_Artificial_Intelligence_Policy_e.pdf#page=2) calls for defined boundaries around systems and the decisions that remain human. A plant room manager should be able to translate that into a question answerable without calling a supplier. If the model proposes a change during an exceptionally hot week, who can keep the earlier regime and what evidence do they need to approve the new one? The public policy states a general principle. Actual permissions in each room would need checking on site.
+
+I would distinguish three outcomes next season. If savings per unit of heat hold on the toughest afternoons and lots retain their quality, I would examine deployment at another fab. If savings appear only at night, I would restrict the budget to periods where they have been demonstrated and revisit pricing. If savings vanish against equipment already running the new blades, I would use the next trial to separate the two interventions. Returning to the two meters at the start costs much less than buying the same expected saving twice.

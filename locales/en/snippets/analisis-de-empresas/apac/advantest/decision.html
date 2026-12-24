@@ -1,0 +1,41 @@
+<div class="advantest-decision" data-demo="advantest-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.advantest-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.row {display:grid;grid-template-columns:1.1em repeat(4,1fr);align-items:center;gap:4px;margin:.3rem 0}
+.row b {font-weight:500;display:grid;place-items:center;min-height:38px;font-size:.7rem;background:var(--bg)}
+.row b.free {background:var(--b);color:var(--paper);font-weight:bold}
+.row b.match {outline:2px solid currentColor;outline-offset:-4px}
+.row b.head {background:transparent;min-height:24px}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .advantest-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>An hour free, can a 30-minute test fit?</h3>
+<p>The lot needs two consecutive quarters of an hour on A or B. C and D have a different card. Each row represents a station.</p>
+<fieldset><legend>Distribution of four free slots</legend>
+<label><input type="radio" name="advantest-decision" value="0" checked><span>Scattered</span></label>
+<label><input type="radio" name="advantest-decision" value="1"><span>Consecutive</span></label>
+<label><input type="radio" name="advantest-decision" value="2"><span>Different card</span></label>
+<div class="case case0"><div class="row"><i></i><b class="head">0–15</b><b class="head">15–30</b><b class="head">30–45</b><b class="head">45–60</b></div><div class="row"><strong>A</strong><b class="free">Free</b><b>Busy</b><b>Busy</b><b>Busy</b></div><div class="row"><strong>B</strong><b>Busy</b><b class="free">Free</b><b>Busy</b><b>Busy</b></div><div class="row"><strong>C</strong><b>Busy</b><b>Busy</b><b class="free">Free</b><b>Busy</b></div><div class="row"><strong>D</strong><b>Busy</b><b>Busy</b><b>Busy</b><b class="free">Free</b></div>
+<p><strong>No complete test.</strong> A and B each have one slot. Moving the part halfway would invalidate the test.</p></div>
+<div class="case case1"><div class="row"><i></i><b class="head">0–15</b><b class="head">15–30</b><b class="head">30–45</b><b class="head">45–60</b></div><div class="row"><strong>A</strong><b>Busy</b><b class="free match">Free</b><b class="free match">Free</b><b>Busy</b></div><div class="row"><strong>B</strong><b>Busy</b><b>Busy</b><b>Busy</b><b>Busy</b></div><div class="row"><strong>C</strong><b class="free">Free</b><b>Busy</b><b>Busy</b><b>Busy</b></div><div class="row"><strong>D</strong><b>Busy</b><b>Busy</b><b>Busy</b><b class="free">Free</b></div>
+<p><strong>One test from minute 15 to 45.</strong> A holds the part through both outlined slots. The remaining two slots are on incompatible stations.</p></div>
+<div class="case case2"><div class="row"><i></i><b class="head">0–15</b><b class="head">15–30</b><b class="head">30–45</b><b class="head">45–60</b></div><div class="row"><strong>A</strong><b>Busy</b><b>Busy</b><b>Busy</b><b>Busy</b></div><div class="row"><strong>B</strong><b>Busy</b><b>Busy</b><b>Busy</b><b>Busy</b></div><div class="row"><strong>C</strong><b class="free">Free</b><b class="free">Free</b><b class="free">Free</b><b class="free">Free</b></div><div class="row"><strong>D</strong><b>Busy</b><b>Busy</b><b>Busy</b><b>Busy</b></div>
+<p><strong>No compatible test.</strong> The entire hour is on C. It would be long enough if C accepted this lot’s card.</p></div>
+</fieldset>
+<p class="source">5Sigmas example. Each cell represents 15 minutes. Cards stay in place for the hour.</p></div>

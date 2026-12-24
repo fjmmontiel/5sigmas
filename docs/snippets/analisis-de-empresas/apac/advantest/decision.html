@@ -1,0 +1,41 @@
+<div class="advantest-decision" data-demo="advantest-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.advantest-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.row {display:grid;grid-template-columns:1.1em repeat(4,1fr);align-items:center;gap:4px;margin:.3rem 0}
+.row b {font-weight:500;display:grid;place-items:center;min-height:38px;font-size:.7rem;background:var(--bg)}
+.row b.free {background:var(--b);color:var(--paper);font-weight:bold}
+.row b.match {outline:2px solid currentColor;outline-offset:-4px}
+.row b.head {background:transparent;min-height:24px}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .advantest-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Una hora libre, ¿cabe un ensayo de 30 minutos?</h3>
+<p>El lote necesita dos cuartos de hora seguidos en A o B. C y D llevan otra tarjeta. Cada fila es una estación.</p>
+<fieldset><legend>Distribución de los cuatro huecos</legend>
+<label><input type="radio" name="advantest-decision" value="0" checked><span>Repartidos</span></label>
+<label><input type="radio" name="advantest-decision" value="1"><span>Consecutivos</span></label>
+<label><input type="radio" name="advantest-decision" value="2"><span>Otra tarjeta</span></label>
+<div class="case case0"><div class="row"><i></i><b class="head">0–15</b><b class="head">15–30</b><b class="head">30–45</b><b class="head">45–60</b></div><div class="row"><strong>A</strong><b class="free">Libre</b><b>Uso</b><b>Uso</b><b>Uso</b></div><div class="row"><strong>B</strong><b>Uso</b><b class="free">Libre</b><b>Uso</b><b>Uso</b></div><div class="row"><strong>C</strong><b>Uso</b><b>Uso</b><b class="free">Libre</b><b>Uso</b></div><div class="row"><strong>D</strong><b>Uso</b><b>Uso</b><b>Uso</b><b class="free">Libre</b></div>
+<p><strong>Ningún ensayo completo.</strong> A y B tienen un hueco cada una. Mover la pieza a mitad de la prueba invalidaría el ensayo.</p></div>
+<div class="case case1"><div class="row"><i></i><b class="head">0–15</b><b class="head">15–30</b><b class="head">30–45</b><b class="head">45–60</b></div><div class="row"><strong>A</strong><b>Uso</b><b class="free match">Libre</b><b class="free match">Libre</b><b>Uso</b></div><div class="row"><strong>B</strong><b>Uso</b><b>Uso</b><b>Uso</b><b>Uso</b></div><div class="row"><strong>C</strong><b class="free">Libre</b><b>Uso</b><b>Uso</b><b>Uso</b></div><div class="row"><strong>D</strong><b>Uso</b><b>Uso</b><b>Uso</b><b class="free">Libre</b></div>
+<p><strong>Un ensayo de 15 a 45 minutos.</strong> A conserva la pieza los dos intervalos marcados. Sobran dos huecos en estaciones incompatibles.</p></div>
+<div class="case case2"><div class="row"><i></i><b class="head">0–15</b><b class="head">15–30</b><b class="head">30–45</b><b class="head">45–60</b></div><div class="row"><strong>A</strong><b>Uso</b><b>Uso</b><b>Uso</b><b>Uso</b></div><div class="row"><strong>B</strong><b>Uso</b><b>Uso</b><b>Uso</b><b>Uso</b></div><div class="row"><strong>C</strong><b class="free">Libre</b><b class="free">Libre</b><b class="free">Libre</b><b class="free">Libre</b></div><div class="row"><strong>D</strong><b>Uso</b><b>Uso</b><b>Uso</b><b>Uso</b></div>
+<p><strong>Ningún ensayo compatible.</strong> La hora completa está en C. La duración bastaría si admitiese la tarjeta del lote.</p></div>
+</fieldset>
+<p class="source">Ejemplo de 5Sigmas. Cada celda representa 15 minutos. El equipo conserva su tarjeta toda la hora.</p></div>
