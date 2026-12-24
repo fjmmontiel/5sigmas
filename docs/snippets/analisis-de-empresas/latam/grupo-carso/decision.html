@@ -1,0 +1,41 @@
+<div class="grupo-carso-decision" data-demo="grupo-carso-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.grupo-carso-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.unique{display:flex;height:2rem;margin:.75rem 0;border:1px solid var(--ink)}
+.unique i{background:var(--a)}
+.unique b{background:repeating-linear-gradient(45deg,var(--a) 0 4px,var(--paper) 4px 8px)}
+.unique u{background:var(--b)}
+.case strong{font-size:1.04rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .grupo-carso-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Las mismas personas en dos canales</h3>
+<p>De 120 personas, 80 encuentran la información en el directorio y 40 en el asistente. Cambia cuántas lo consiguen en ambos.</p>
+<fieldset><legend>En ambos</legend>
+<label><input type="radio" name="grupo-carso-decision" value="0" checked><span>0</span></label>
+<label><input type="radio" name="grupo-carso-decision" value="1"><span>20</span></label>
+<label><input type="radio" name="grupo-carso-decision" value="2"><span>40</span></label>
+<div class="case case0"><div class="unique" aria-hidden="true"><i style="width:66.66666666666667%"></i><b style="width:0%"></b><u style="width:33.333333333333336%"></u></div>
+<p>Solo directorio · 80 <br>Solo asistente · 40</p><strong>Personas distintas · 120 / 120</strong></div>
+<div class="case case1"><div class="unique" aria-hidden="true"><i style="width:50%"></i><b style="width:16.666666666666668%"></b><u style="width:16.666666666666668%"></u></div>
+<p>Solo directorio · 60 <br>Solo asistente · 20</p><strong>Personas distintas · 100 / 120</strong></div>
+<div class="case case2"><div class="unique" aria-hidden="true"><i style="width:33.333333333333336%"></i><b style="width:33.333333333333336%"></b><u style="width:0%"></u></div>
+<p>Solo directorio · 40 <br>Solo asistente · 0</p><strong>Personas distintas · 80 / 120</strong></div>
+</fieldset>
+<p class="source">Ejemplo de 5sigmas. La trama representa a quienes usaron ambos canales con éxito. El hueco final corresponde a quienes no lo lograron.</p></div>

@@ -1,0 +1,36 @@
+<div class="bcp-decision" data-demo="bcp-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.bcp-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.counts{margin-top:.6rem;line-height:1.55}
+.counts b{display:block;height:.9rem;background:var(--bg);margin-bottom:.55rem}
+.counts i{display:block;height:100%;background:var(--a)}
+.counts b:last-child i{background:var(--b)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+}
+[data-md-color-scheme="slate"] .bcp-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>El recibo del hotel</h3>
+<p>Cincuenta personas por grupo. Unas piden ayuda para repartir el viaje. Otras utilizan el nombre del menú. Cambia la forma de preguntar para ver hasta dónde llegan.</p>
+<fieldset><legend>Petición</legend>
+<label><input type="radio" name="bcp-decision" value="0" checked><span>Repartir el viaje</span></label>
+<label><input type="radio" name="bcp-decision" value="1"><span>Movimientos antiguos</span></label>
+<div class="case case0"><div class="counts">Encuentran la guía · 47<b><i style="width:94%"></i></b>Abren la cuenta correcta · 38<b><i style="width:76%"></i></b>Identifican el cargo · 28<b><i style="width:56%"></i></b></div>
+<strong>56 % de aciertos finales</strong></div>
+<div class="case case1"><div class="counts">Encuentran la guía · 41<b><i style="width:82%"></i></b>Abren la cuenta correcta · 39<b><i style="width:78%"></i></b>Identifican el cargo · 35<b><i style="width:70%"></i></b></div>
+<strong>70 % de aciertos finales</strong></div>
+</fieldset>
+<p class="source">Ensayo ilustrativo de 5sigmas. Cada franja completa representa a cincuenta participantes.</p></div>

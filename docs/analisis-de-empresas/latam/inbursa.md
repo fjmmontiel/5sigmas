@@ -49,6 +49,18 @@ Pensemos en una tarea que pasa de cien minutos a diez al digitalizarse y de diez
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/contraste-economico.html", anim_shell="on") }}
 
+### La sucursal que recibe los casos difíciles
+
+Una segunda transformación puede alterar el resultado incluso si el lector de documentos conserva exactamente la misma precisión. [InburCuenta permite iniciar la apertura desde Inbursa Móvil](https://www.inbursa.com/sites/gfi/inburcuenta) y para esa vía pide nacionalidad mexicana e INE vigente. Una parte de las personas que antes habría esperado turno puede completar la gestión sin sentarse delante de un empleado.
+
+Pensemos en una oficina que recibe ochenta expedientes de cinco minutos y veinte de media hora. Dedica mil minutos a cien personas. Si sesenta de las primeras completan el trámite en el móvil, la oficina pasa a dedicar setecientos minutos a cuarenta personas. El tiempo medio presencial sube de diez a diecisiete minutos y medio aunque se han liberado cinco horas.
+
+El cálculo todavía necesita la otra mitad. ¿Cuántas personas empezaron en el teléfono y llegaron después a la oficina con la captura a medias? En esos casos sumaría los dos intentos a una sola apertura y mantendría el tiempo invertido en cada canal. Podría mejorar el promedio de la aplicación porque los casos lentos acaban imputados a las oficinas que los reciben.
+
+Un competidor mexicano proporciona un punto final concreto. [BBVA explica que al finalizar la contratación digital](https://www.bbva.mx/personas/productos/cuentas/cuenta-bancaria.html) envía por correo el número de cuenta y la CLABE interbancaria. El cliente que necesita el plástico puede recogerlo en una sucursal. Para comparar ambas propuestas pediría a los participantes que consigan los datos para recibir su primer depósito. Recoger una tarjeta sería otra tarea, con otro reloj.
+
+Hay otra comparación que puede hacer la propia entidad. El lector al que se atribuye el ahorro y la aplicación pueden compartir una parte del proceso. Si la captura asistida ya funciona en los dos canales, el beneficio de llevar al cliente al móvil consiste en ahorrarle el desplazamiento y liberar la ventanilla. Volver a atribuirle los minutos ahorrados al transcribir los campos otorgaría dos veces el mismo mérito.
+
 ## Qué puede leer una máquina
 
 Pensemos en el comprobante de domicilio. En los [requisitos de Cuenta efe](https://apps.inbursa.com/PrInMo/PrInMoCuEf1.html), Inbursa pide que tenga una antigüedad máxima de tres meses. La lectura automática puede recuperar una dirección y una fecha. Antes de dar por buena esa fecha hay que determinar si corresponde a la emisión del recibo, al periodo facturado o al vencimiento del pago.
@@ -57,17 +69,37 @@ Pensemos en el comprobante de domicilio. En los [requisitos de Cuenta efe](https
 
 El proveedor dice que su sistema procesa más de quince tipos de identificación y más de treinta formatos de comprobantes. Si aparece un formato nuevo, mediría cuántos casos pasan a una persona y qué parte se corrige sin pedir al cliente que vuelva. El tiempo de la segunda visita suele quedar fuera del reloj de la primera ventanilla.
 
+Para probar una actualización tomaría recibos ficticios con tres fechas visibles. Una es la de emisión, otra corresponde al periodo facturado y la tercera indica el vencimiento. El lector puede copiar las tres con absoluta precisión y aun así equivocarse al elegir cuál entregar al sistema que evalúa la antigüedad. Antes de revisar las imágenes pediría al responsable de producto su criterio para cada tipo de comprobante.
+
+Después cambiaría la fecha de solicitud un día a cada lado del límite y repetiría la prueba al pasar de un mes de treinta y un días a otro más corto. Es una forma barata de descubrir si dos oficinas interpretan igual los tres meses. Una discrepancia en el calendario se corrige en el criterio común y puede afectar a solicitudes que nunca pasaron por un modelo.
+
+La dirección añade un problema de edición. Un recibo puede abreviar el nombre de una avenida para que quepa en la factura. Guardaría por separado lo que se leyó y la versión que se propone para el contrato. Si el gestor cambia una abreviatura, el siguiente revisor debería poder comprobar qué se modificó sin volver a pedir el documento al titular.
+
 ## El mismo documento en dos productos
 
 La [ficha de Cuenta Inburcan](https://www.inbursa.com/sites/gfi/cuenta-inburcan) distingue requisitos de domicilio y trámites como el contrato y el registro de firmas. La [ficha de Cuenta Básica de Nómina](https://www.inbursa.com/sites/gfi/cuenta-basica-nomina) describe combinaciones de identificación y documentación complementaria. El [folleto de Cuenta Básica al Público en General](https://www.inbursa.com/sites/gfi/document/folleto-Cuenta-basica-general.pdf#page=1) incluye entre sus ejemplos de comprobantes la telefonía móvil con plan tarifario a nombre del solicitante. Las listas corresponden a productos concretos. Compilarlas en un único catálogo de documentos reconocibles perdería la relación con el contrato.
 
 Evaluaría por separado si la máquina leyó correctamente el dato y si el proceso lo usó conforme a la ficha que correspondía en ese momento. Cuando se incorpora un producto nuevo, una tasa de lectura excelente puede convivir con una avalancha de expedientes enviados a revisión. El trabajo pendiente podría estar en actualizar el catálogo del producto y formar al personal que resuelve las excepciones.
 
+### Cuando quien firma representa a una empresa
+
+El [folleto de Súper Débito Inbursa](https://www.inbursa.com/sites/gfi/document/folleto-super-debito-inbursa.pdf#page=1) pide un comprobante de domicilio del solicitante. En la [Cuenta Control de Gastos](https://www.inbursa.com/sites/gfi/document/folleto-control-gastos.pdf#page=1), vinculada a una cuenta empresarial, aparecen además los representantes legales y las personas autorizadas a firmar. El comprobante ha de coincidir con el domicilio fiscal y el folleto identifica a nombre de quién puede estar. La comprobación exige relacionar datos de documentos distintos.
+
+Una empresa puede tener varias personas autorizadas. Si la tarjeta de gastos corresponde a un empleado y la firma del contrato a su representante, encontrar dos nombres diferentes puede ser perfectamente coherente. Antes de devolver el expediente al cliente preguntaría qué función cumple cada nombre. Ese dato puede estar en el registro de la empresa y ser imposible de deducir de la fotografía del recibo.
+
+Compararía el coste de incorporar ese producto al lector con el de recuperar, con permiso, información empresarial que el banco ya comprobó al abrir la cuenta principal. La segunda opción puede ahorrar más trabajo si el negocio pide veinte tarjetas a la vez. Comprobaría primero que las facultades de firma siguen vigentes y que el domicilio fiscal continúa siendo el mismo.
+
+El precio por documento funciona de forma distinta en esas dos operaciones. Veinte solicitudes con un único documento empresarial compartido pueden generar veinte cargos de procesamiento si se vuelve a leer el archivo en cada alta. Pediría al proveedor la factura simulada de un pedido de una tarjeta y de otro de veinte con la misma empresa. La diferencia revelaría qué reutilización remunera el contrato.
+
 ## A quién llega una discrepancia
 
 El empleado de oficina necesita una explicación que permita continuar. Una imagen ilegible requiere otra captura. Una duda sobre qué documento admite la cuenta requiere al responsable del producto. Una revisión de identidad sigue el procedimiento especializado del banco. Medir juntos esos tres tiempos favorece a la oficina que transfiere más expedientes sin resolverlos.
 
 Conservaría una referencia al documento, la regla vigente y el resultado de la comprobación en el entorno autorizado del expediente. Para analizar tiempos bastaría con identificadores de trámite, intervalo y motivo de derivación. Un equipo de calidad podría revisar una muestra de aceptaciones y rechazos sin distribuir fotografías o datos biométricos por todos los informes de gestión.
+
+El empleado de sucursal también necesita saber qué puede corregir. En la prueba separaría una lectura defectuosa de una letra, una discrepancia entre los comprobantes y una duda sobre la vigencia de la autorización de firma. La primera puede resolverse a la vista del documento. Las otras dos pueden requerir confirmación de otra persona antes de completar la apertura.
+
+Dejaría en manos de un equipo diferente la revisión de las decisiones que más deprisa se aprobaron. Si solo se examinan las solicitudes retenidas, el banco aprende mucho sobre las molestias que causa un rechazo y muy poco sobre los errores que atravesaron el proceso sin que nadie los viera. Haría esa revisión dentro de la entidad y con acceso limitado a la tarea.
 
 ## Nueve clientes rápidos y uno lento
 
@@ -79,11 +111,23 @@ Una oficina con cien aperturas completas y veinte abandonos puede presentar un t
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/abandono.html", anim_shell="on") }}
 
+Publicaría el tiempo de quienes esperan más junto al número de expedientes sin desenlace al cerrar la sucursal. Si se retienen diez solicitudes hasta la mañana siguiente, el puesto puede quedar libre de inmediato y el cliente seguir sin cuenta durante dieciséis horas. Un cambio en el horario de la mesa de revisión podría beneficiar más a ese grupo que otra mejora del reconocimiento óptico.
+
+En los expedientes que se completan fuera de horario distinguiría el momento de aprobación del momento en que el solicitante recibe la noticia. Si se aprueba a las seis y se envía la confirmación al día siguiente, adelantar dos minutos la lectura del documento difícilmente adelanta el primer uso. El retraso está en la comunicación entre el sistema de alta y el titular.
+
 ## El coste de resolver en la primera visita
 
 Supongamos que en un mes se inician mil expedientes. Una mejora evita cuarenta segundas visitas y cada visita evitada libera doce minutos de ventanilla. Son ocho horas. Si el banco necesita revisar antes cien expedientes extra durante tres minutos cada uno, consume cinco de esas horas. Le quedan tres, repartidas entre las oficinas y los días en que ocurrieron las visitas.
 
 Una oficina que paga horas extraordinarias podría reducir gasto si las visitas se concentraban en el cierre. Otra con capacidad libre quizá solo reduzca la espera. Para el cliente desaparecen cuarenta desplazamientos en ambos casos. Antes de convertir el tiempo en pesos preguntaría qué turno dejó de contratarse o cuántos clientes adicionales consiguieron terminar el trámite.
+
+{{ include_html("snippets/analisis-de-empresas/latam/inbursa/decision.html", anim_shell="on") }}
+
+A partir de 160 comprobaciones, la mesa de revisión consume todos los minutos liberados en las ventanillas. Si esas comprobaciones las realiza personal con un coste por hora un 50 % mayor, el equilibrio en dinero llega antes. Cada revisión de tres minutos equivale a cuatro minutos y medio de ventanilla. Con 107 revisiones ya se supera el valor de los 480 minutos ahorrados.
+
+La relación puede funcionar al revés para el cliente. Aunque el banco consuma algo más de tiempo, cuarenta personas pueden evitar un desplazamiento que les llevaría una mañana. Para decidir si merece la pena asumir ese coste seguiría el primer depósito y el uso de la cuenta después de tres meses. Haría la comparación entre personas a las que se ofreció el cambio, incluidas las que desistieron.
+
+Por ejemplo, si el nuevo proceso cuesta 4.000 pesos más al mes y al cabo de tres meses conserva diez cuentas adicionales de esa cohorte, son 400 pesos por cuenta adicional de ese mes de altas. Pediría el margen de esas cuentas después del coste de servicio. Un depósito de 400 pesos pertenece al cliente y no cubre por sí mismo el coste de adquirir la relación.
 
 ## Cómo contrastar la cifra del proveedor
 
@@ -93,6 +137,18 @@ El [informe de cierre de 2025 presentado a la Bolsa Mexicana de Valores](https:/
 
 Pediría una comparación entre oficinas del mismo volumen y para el mismo producto. Al tiempo hasta la primera operación añadiría el coste de comprobación, las cuentas rectificadas durante el primer mes y los expedientes válidos rechazados por error. Son las cifras que permitirían saber cuánto de la rapidez que percibe la ventanilla llega al cliente.
 
+### Las cifras de software tienen dos perímetros
+
+En la [nota 24 de Grupo Financiero Inbursa](https://www.inbursa.com/sites/gfi/document/gfi_efd2524.pdf#page=107) las licencias de software ascendían a 875 millones de pesos en 2025 y la amortización acumulada a 827 millones. La diferencia era de 48 millones, frente a 93 millones un año antes. El mismo cuadro incluye estímulos fiscales. Tomar el total neto de intangibles como si fueran programas informáticos elevaría mucho la estimación.
+
+La amortización de licencias reconocida en los resultados del grupo fue de 37 millones en 2025 y 36 millones en 2024. Las [cuentas de Banco Inbursa](https://www.inbursa.com/sites/gfi/document/banco_efd2524.pdf#page=95) recogen 13 y 24 millones, respectivamente. Son dos vistas que se solapan. Sumarlas contaría parte del gasto dos veces. Además, la amortización reparte costes en el tiempo y no indica cuánto dinero recibió Apoint ese año.
+
+Para separar la parte de IA de la inversión histórica necesitaría una liquidación con cuatro conceptos. El lector que ya funcionaba, las nuevas comprobaciones, el coste de integrarlas en los productos y el trabajo humano que sigue siendo necesario. Pediría también el coste de mantener una versión sin cambios durante un año. Esa sería la alternativa económica frente a la que evaluar la próxima actualización.
+
 ## Qué cambiaría en la siguiente contratación
+
+En la negociación reservaría parte del pago para una prueba con documentos que hayan cambiado de diseño desde la instalación. Una factura con el mismo contenido y un logotipo nuevo debería servir para medir el esfuerzo de adaptación. Si cada modificación exige volver a contratar todo el trabajo de configuración, la dependencia del proveedor crecerá con el número de productos y emisores aceptados.
+
+Pondría fecha a la revisión del contrato después de observar un cierre de mes y una semana normal. Compararía el coste por cuenta utilizable, el tiempo del solicitante que tuvo que cambiar de canal y el volumen de expedientes que necesitan corrección. La dirección podría ver en qué oficinas el dinero compra capacidad, en cuáles mejora la experiencia y en cuáles solo traslada trabajo a otra mesa.
 
 Pagaría por expedientes correctamente resueltos, con una ventana posterior para detectar rectificaciones. Si mejoran los tiempos y disminuyen las segundas visitas sin aumentar los errores de aceptación, ampliaría el alcance al siguiente producto. Si la mejora se concentra en la lectura y crecen las derivaciones, invertiría en la mesa de revisión. Si se reduce la mediana porque los expedientes difíciles desaparecen del recuento, reconstruiría el seguimiento desde el primer contacto antes de renovar.

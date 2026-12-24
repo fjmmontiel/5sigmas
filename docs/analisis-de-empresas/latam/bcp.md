@@ -51,6 +51,16 @@ Los [resultados individuales](https://cdn.financialreports.eu/financialreports/m
 
 Las comisiones netas por servicios bancarios sumaron 3.483 millones de soles en 2025. Es otra línea de la misma cuenta. Para valorar el buscador empezaría por medir cuántas gestiones logra completar un cliente por su cuenta. Las comisiones mezclan muchos servicios y apenas dicen si fue capaz de localizar un recibo.
 
+### El dinero que pasó de proyectos a programas en uso
+
+La [nota sobre intangibles de las cuentas individuales del BCP](https://www.smv.gob.pe/ConsultasP8/temp/Informe%20Auditado%20Anual%20BCP%20Individual.pdf#page=49) permite seguir una inversión tecnológica hasta un punto bastante preciso. En 2025 el banco registró adiciones por 648,1 millones de soles en intangibles de vida limitada, frente a 524,1 millones en 2024. De la primera cifra, 626,6 millones entraron en la columna de trabajos en curso y 21,5 en programas y otros desarrollos.
+
+La misma tabla muestra una transferencia de 515,1 millones desde los proyectos en curso a la otra columna. Es una reclasificación. Al sumarla a las altas del año se contaría dos veces parte del trabajo acumulado. Al cierre aún quedaban 482,5 millones en curso y el valor neto del conjunto de estos intangibles alcanzaba 1.848,9 millones de soles.
+
+BCP cita Yape, la aplicación de la tarjeta IO, Banca Móvil y Telecrédito entre las plataformas a las que destinó recursos. No figura el coste individual del buscador ni una partida de IA atribuible a sus respuestas. Tampoco sabemos qué parte de un cambio de menú se habría pagado de todos modos para atender operaciones ajenas al buscador.
+
+Para aprobar la siguiente versión pediría el coste de mantener una pregunta desde que se redacta hasta que se retira la última pantalla antigua. Ahí entran las consultas al modelo si se utiliza uno, la selección de ejemplos, las pruebas con cada producto y la edición de imágenes. Una pregunta muy frecuente puede justificar todo ese trabajo. Para otra que llega tres veces al año bastaría un enlace estable.
+
 ## Un buscador con dos puertas de entrada
 
 Según la [demostración del banco](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-funciona-el-nuevo-buscador-inteligente-del-bcp), quien ya sabe qué preguntar puede empezar a escribir y seleccionar una sugerencia. Quien se queda en blanco puede explorar preguntas. En ambos recorridos, el usuario elige una, recibe una respuesta que puede incluir imágenes y tiene la opción de valorarla.
@@ -61,6 +71,14 @@ La explicación pública termina ahí. Para consultar el cargo del hotel, la [gu
 
 {{ include_html("snippets/analisis-de-empresas/latam/bcp/pasos.html", anim_shell="on") }}
 
+El [banco propone al usuario valorar la respuesta](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-resolver-dudas-sobre-mis-productos-bcp) y muestra cómo pedir ayuda con productos como los seguros. Una valoración positiva es especialmente útil para detectar que la explicación se entiende. En el caso del hotel se puede dar esa puntuación antes de haber comprobado si el cargo aparece en el mes esperado.
+
+Pondría delante de la persona dos guías del propio BCP. Una enseña a [consultar movimientos de una cuenta de ahorros](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-ver-saldos-movimientos-cuenta-ahorro-bcp). Otra explica [cómo revisar los de la tarjeta de crédito](https://www.viabcp.com/ayuda-bcp/tarjetas/como-ver-mis-saldos-y-movimientos-de-mi-tarjeta-de-credito-bcp). Si pagó la reserva con tarjeta y después pagó la tarjeta desde su cuenta, puede encontrar en esta última un único débito que incluye muchas compras. El importe del hotel seguirá en otro lugar.
+
+La primera aclaración que probaría es si se busca el pago al hotel o el dinero que salió de la cuenta para pagar la tarjeta. Se puede responder sin decir el importe ni dónde se pasó la noche. Para quien recuerda el viaje pero ha olvidado qué tarjeta utilizó, ofrecería ambas rutas y una instrucción sobre cómo regresar al punto de partida.
+
+El detalle contractual también importa al elegir un proveedor. Una demostración comercial puede contestar en lenguaje natural a cientos de variantes de la pregunta. Antes de pagar por esa capacidad pediría la lista de tareas en las que supera a dos botones bien elegidos. El caso interesante para el banco es aquel en que el usuario desconoce incluso la distinción que los botones le piden hacer.
+
 ## El cuarto día hábil
 
 La [guía del BCP para obtener el estado de cuenta de ahorros](https://www.viabcp.com/ayuda-bcp/cuenta-de-ahorros/como-ver-estados-de-cuenta-ahorros-bcp) indica que puede descargarse al cuarto día hábil después del cierre mensual y pide comprobar el correo al que se enviará. La consulta de movimientos antiguos y el extracto formal pueden responder a la misma duda cotidiana. Una persona que necesita presentar el documento para un trámite tiene una fecha de disponibilidad que una búsqueda más rápida no adelanta.
@@ -68,6 +86,14 @@ La [guía del BCP para obtener el estado de cuenta de ahorros](https://www.viabc
 Probaría la frase «necesito demostrar un pago del mes pasado» antes y después de esa fecha. Antes, una respuesta útil puede localizar la operación y explicar cuándo llegará el documento, dejando al usuario comprobar qué justificante admite el destinatario. Después, esperaría que lleve al flujo de solicitud correcto. Contar solo descargas penalizaría al primer grupo por una espera prevista en el propio servicio.
 
 Para planificación separaría peticiones que se pueden resolver hoy y las que necesitan esperar. En las segundas mediría cuántas veces vuelve la misma persona antes de que exista el extracto. Si explicar la fecha elimina esas visitas, la primera ganancia aparecerá en el soporte de principios de mes. Revisar el promedio trimestral sin separar esa semana diluiría la señal.
+
+### Qué documento tendrá que entregar el viajero
+
+En [Banca por Internet](https://www.viabcp.com/canales/banca-por-internet) BCP distingue la exportación de estados de cuenta de la exportación del listado de movimientos o transferencias con detalle. Quien ajusta las cuentas con sus compañeros quizá tenga bastante con leer una cifra. Quien liquida gastos con su empresa puede necesitar una factura del hotel además del comprobante del pago. La pantalla bancaria por sí sola puede dejar el trámite abierto.
+
+En el segundo caso mediría si el usuario sale sabiendo qué parte puede entregar el banco y qué parte tiene que pedir al establecimiento. Enviar por correo un extracto completo para demostrar una sola compra puede exponer otros gastos del mes. Antes de compartirlo conviene comprobar qué exige el destinatario y qué información verá en el archivo.
+
+El calendario añade una dificultad para los viajes al extranjero. Supongamos que la reserva se pagó en enero y el depósito de garantía se liberó en febrero. Buscar solo el mes de la estancia puede ocultar los dos extremos. Probaría que la guía permita ampliar el intervalo sin perder la cuenta elegida y que precise la diferencia entre un cargo y una retención.
 
 ## La prueba que haría con cien personas
 
@@ -77,9 +103,37 @@ Prepararía una cuenta ficticia con un cargo conocido. A la mitad le daría la t
 
 Si ambos grupos encuentran la guía y se atascan al seleccionar fechas, el siguiente cambio debería probarse en el calendario. Si solo llega a la guía quien conoce la expresión bancaria, la oportunidad está en las preguntas que el buscador sugiere al empezar a escribir.
 
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/decision.html", anim_shell="on") }}
+
+En este ejemplo seis personas más encuentran la guía al utilizar palabras cotidianas. Al final siete menos reconocen el movimiento. La mayor pérdida absoluta en ese grupo llega después de abrir la cuenta correcta, donde diez personas se quedan por el camino. Antes de reescribir las sugerencias observaría qué ven esas diez personas al elegir fechas.
+
+Para interpretar la diferencia repetiría el ejercicio intercambiando las instrucciones, con otra reserva de hotel y un importe distinto. Un participante que ya ha aprendido dónde se abre el calendario parte con ventaja. Alternar el orden de las tareas permite comprobar si mejora la guía o si basta una segunda visita para reconocer el menú.
+
+### La pregunta que el banco deja de recibir
+
+Hay una forma de mejorar las cifras de búsqueda que perjudicaría al producto. Supongamos que la página da prioridad a las cinco sugerencias que más votos positivos reciben. Una consulta poco frecuente sobre una devolución parcial en moneda extranjera puede desaparecer de la primera pantalla. Si los usuarios terminan eligiendo una opción aproximada, la estadística indicará que la pregunta original ha perdido interés.
+
+En el viaje compartido, por ejemplo, el hotel devuelve el precio de una noche a quien hizo la reserva. Sus amigos ya le han pagado su parte. Ahora hay que encontrar el abono, comprobar en qué moneda se recibió y decidir cuánto corresponde devolver a cada uno. Una guía centrada en el cargo inicial puede recibir una buena valoración y dejar pendiente el reparto.
+
+La diferencia entre el precio de una noche y el abono puede venir de una penalización del hotel, de la moneda de liquidación o del hecho de que solo se devolviera parte de un servicio. Dejaría que el cliente comparara las dos operaciones. Una explicación automática que atribuya toda diferencia al tipo de cambio podría llevarle a reclamar al banco por una condición del alojamiento.
+
+Para descubrir esa demanda oculta mostraría a una pequeña muestra de voluntarios, después de la guía, una pregunta sobre la parte de la tarea que les falta. Ofrecería opciones como localizar el abono, comprobar la moneda o conseguir una constancia. Las respuestas permiten ordenar el siguiente trabajo sin conservar lo que escribió cada persona en la búsqueda original.
+
+Compararía después la guía con una versión que ofrece consultar los abonos al terminar de revisar los cargos. El principal riesgo es distraer a quienes ya habían acabado. Por cada persona adicional que localice la devolución mediría cuántas abren por error otra pantalla y tienen que regresar. Mantendría esa sugerencia en consultas sobre reembolsos si en las demás provoca más desvíos de los que resuelve.
+
+La prueba también sirve para decidir qué conservar cuando cambia la tecnología. Si una lista breve de preguntas bien ordenadas ya reconoce la mayoría de las devoluciones, la principal inversión seguirá siendo mantener las guías. Si fallan las expresiones nuevas que mezclan una cancelación, dos monedas y una fecha, guardaría ese conjunto de ejemplos inventados para comparar versiones del modelo antes de renovar la licencia.
+
+La decisión final depende de la frecuencia. Un ahorro de seis soles en un caso excepcional puede quedar por debajo de lo que cuesta revisar una respuesta cada vez que cambia la aplicación. Una explicación que además sirva para compras de vuelos y devoluciones de tiendas repartiría ese coste entre más consultas. Comprobaría por separado que las tres rutas conservan sus propios plazos y justificantes.
+
 ## La consulta que pasa del buscador a la app
 
 El volumen de mensajes de Maya en [Banorte](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=147) muestra la actividad que llega al asistente. En BCP interesa también la persona que acepta una sugerencia y se marcha a la aplicación. Esa salida puede ser el principio de una gestión correcta. Contarla como abandono premiaría al buscador que retiene más tiempo a quien ya sabe qué hacer.
+
+Existe otro destino posible dentro del mismo banco. El [canal de WhatsApp de BCP](https://www.viabcp.com/canales/consulta-por-whatsapp-bcp) ofrece consultas de saldos y movimientos. Alguien puede abrir la ayuda en un ordenador, mirar su teléfono y resolver allí el problema. Si se atribuye todo al último canal, el equipo del buscador pierde el mérito de haber orientado bien al usuario y el equipo que atiende la consulta hereda toda la demanda.
+
+Un competidor peruano permite precisar la comparación. [Interbank explica varias formas de obtener el estado de cuenta de la tarjeta](https://interbank.pe/es/centro-de-ayuda/tarjetas-de-credito/en-que-medios-puedo-visualizar-mi-estado-de-cuenta-interbank), entre ellas pedir el envío a AVI por WhatsApp. Para una tarjeta de crédito compararía el tiempo hasta recibir el documento en cada recorrido. Para una cuenta de ahorros del BCP mantendría un ensayo distinto, con su propio calendario de emisión.
+
+Hay una ventaja poco visible en dejar que el viajero elija. Si busca desde el ordenador de la oficina, quizá prefiera terminar en su móvil. Si necesita adjuntar el archivo a una liquidación desde ese ordenador, puede que valore más poder exportarlo allí. Ofrecería el cambio de dispositivo de forma explícita y comprobaría si reduce los envíos del documento a cuentas de correo intermedias.
 
 ## Lo que cuesta mantener las capturas
 
@@ -89,10 +143,24 @@ Compararía una guía ilustrada con otra que identifica los controles por su nom
 
 Con 2.450 contactos se recuperan 14.700 soles. Si una nueva versión de la aplicación obliga a repetir trabajo por 3.000, faltan 300. Programar la publicación junto con la actualización puede cambiar esa cuenta.
 
+### Qué ocurre al cambiar la interfaz
+
+En la cuenta anterior cada contacto evitado aporta seis soles. Con el sobrecoste de edición hacen falta cincuenta contactos más para cubrir los 300 soles pendientes. Si el banco publica otra versión a las dos semanas, el plazo para recuperar esa diferencia puede ser muy corto. Miraría el calendario de lanzamientos antes de decidir cuántas capturas nuevas encargar.
+
+El ahorro depende también de quién deja de llamar. Imaginemos que se evitan quinientas consultas rápidas de dos minutos y aparecen cien de doce minutos para aclarar documentos erróneos. Hay cuatrocientas llamadas menos y doscientos minutos más de conversación. A una tarifa proporcional al tiempo, las imágenes habrían aumentado el coste de soporte.
+
+Prepararía primero la captura del paso que provoca más errores. En el caso del hotel podría ser el selector de fechas. Una sola imagen con el mes anterior y el siguiente visibles puede sobrevivir a una reorganización del menú principal. Mantener una película de todo el recorrido obliga a revisarla incluso cuando cambia una pantalla que los participantes ya sabían utilizar.
+
 ## Quién comprueba el mes correcto
 
 El equipo de experiencia probaría dos cargos iguales separados por un cierre. Preguntaría al usuario qué fecha quería localizar antes de abrir la guía y contrastaría la respuesta al final. Llegar a un movimiento del mismo importe es insuficiente cuando se busca acreditar una compra concreta.
 
+Repartiría la responsabilidad entre dos equipos. El dueño de cada producto confirmaría que la guía lleva a la información que promete. Atención al cliente recogería, con ejemplos ficticios, las expresiones que terminan en la ruta equivocada. En cada actualización probaría primero las tres confusiones que más llamadas largas generaron en la versión anterior.
+
+Un error merece una salida inmediata. Si una búsqueda sobre comprobantes termina pidiendo que el cliente escriba una clave en la caja de ayuda, retiraría esa respuesta y ofrecería la guía revisada. Para reproducir el fallo guardaría el identificador de la sugerencia y la versión de la página. Los datos del pago y las credenciales sobran en ese registro.
+
 ## Lo que ve Credicorp desde el grupo
 
 Si el banco comparte el informe con otras aplicaciones, distinguiría las búsquedas que solo ofrecen orientación de las consultas que acceden a una cuenta. Un producto puede resolver su parte con una instrucción precisa y el siguiente necesitar todavía una operación autenticada.
+
+Al decidir dónde extender el buscador empezaría por los productos que comparten palabras y tienen recorridos diferentes. La tarjeta y la cuenta de ahorros constituyen una buena pareja. Si la pregunta de aclaración reduce las aperturas del producto equivocado entre los viajeros y también entre quienes reclaman un gasto de oficina, probaría otra pareja. Si el efecto se limita al hotel, conservaría una guía específica para viajes.

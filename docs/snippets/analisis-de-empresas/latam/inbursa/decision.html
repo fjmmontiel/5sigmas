@@ -1,0 +1,40 @@
+<div class="inbursa-decision" data-demo="inbursa-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.inbursa-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.ruler{background:var(--bg);height:1.75rem;position:relative;margin:1.05rem 0}
+.ruler i{display:block;height:100%;background:var(--a)}
+.ruler:after{content:"";position:absolute;left:80%;top:-.3rem;bottom:-.3rem;border-left:3px solid var(--ink);box-shadow:2px 0 var(--paper)}
+.case b{font-size:1.15rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .inbursa-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>El turno que se libera en la sucursal</h3>
+<p>Cuarenta visitas menos, a doce minutos por visita. Una comprobación extra requiere tres minutos. Elige cuántos expedientes hay que volver a mirar.</p>
+<fieldset><legend>Expedientes revisados</legend>
+<label><input type="radio" name="inbursa-decision" value="0" checked><span>100</span></label>
+<label><input type="radio" name="inbursa-decision" value="1"><span>160</span></label>
+<label><input type="radio" name="inbursa-decision" value="2"><span>200</span></label>
+<div class="case case0"><div class="ruler" aria-hidden="true"><i style="width:50%"></i></div>
+<p>480 − 300 = 180 min</p><b>3 horas libres</b></div>
+<div class="case case1"><div class="ruler" aria-hidden="true"><i style="width:80%"></i></div>
+<p>480 − 480 = 0 min</p><b>Sin tiempo libre adicional</b></div>
+<div class="case case2"><div class="ruler" aria-hidden="true"><i style="width:100%"></i></div>
+<p>480 − 600 = -120 min</p><b>Una hora de trabajo adicional</b></div>
+</fieldset>
+<p class="source">Minutos de trabajo en un mes ficticio de 5sigmas. La marca señala los 480 minutos disponibles.</p></div>

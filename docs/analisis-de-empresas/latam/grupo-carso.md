@@ -51,6 +51,18 @@ El negocio comercial aportó 74.296 millones de pesos, el industrial y manufactu
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/divisiones.html", anim_shell="on") }}
 
+### La red que ya existía antes de Coach
+
+En [2023 Carso describía la implantación de MIDO](https://www.carso.com.mx/wp-content/InformesAnuales/GC2023/actividades-de-sustentabilidad/) en 1.671 sitios de trabajo de diecinueve grupos de empresas. Ese dato es anterior al lanzamiento de Coach. La infraestructura que permite llegar a una obra, organizar turnos y explicar la herramienta a los empleados ya tenía valor por sí misma. Al medir el rendimiento de la inversión en IA reservaría una cuenta separada para ese trabajo de distribución.
+
+El [informe de 2025, página 85](https://www.carso.com.mx/wp-content/uploads/2026/05/Reporte-Anual-2025-Grupo-Carso.pdf#page=85), recoge valoraciones a más de 43.000 personas en 249 centros de trabajo. También menciona la formación de expertos internos de MIDO y avances en la incorporación de soluciones de IA generativa. No especifica cuántos trabajadores conversaron con Coach, cuántos lo hicieron por primera vez ni cuántos volvieron después de esa primera sesión.
+
+Entre los 1.912 centros que aparecen al describir el alcance del programa en 2024 y los 249 con valoraciones comunicadas en 2025 hay una diferencia que merece explicación. Un centro puede tener acceso al programa y no realizar una ronda de valoraciones ese año. Para afirmar que se cerró el servicio en un lugar concreto pediría la lista de centros activos en ambas fechas y el calendario de cada campaña.
+
+Imaginemos dos obras que duran nueve meses y una tienda que permanece abierta todo el año. En diciembre una de las obras ya ha terminado y su plantilla trabaja en otra ubicación. Si se usa la fotografía de fin de año para calcular cobertura, pueden desaparecer los participantes de la obra terminada y volver a aparecer algunos de ellos en el centro que los recibió.
+
+A cada centro le pediría dos cifras administrativas por trimestre. Cuántos turnos tuvieron una oportunidad efectiva de acceso y cuántos quedaron fuera por fechas u horarios. Una filial podría mejorar esa segunda cifra sin comprar una sola licencia adicional, por ejemplo repitiendo la presentación del servicio cuando entra el turno nocturno. El cambio sería visible incluso sin conocer quién usó la herramienta.
+
 ## Qué información utiliza el asistente
 
 Según [la descripción del programa](https://www.carso.com.mx/wp-content/InformesAnuales/GC2024/actividades-de-sustentabilidad/), Carso emplea la estrategia digital MIDO para las valoraciones. El asistente tiene en cuenta ese perfil al personalizar sus recomendaciones. En el mismo documento, el grupo cuenta que en 2024 dio seguimiento a más del 60 % de las personas valoradas en 2023. El año de entrada en el programa importa al interpretar esa cifra.
@@ -63,9 +75,25 @@ Supongamos que en un centro hay cien participantes con acceso a la herramienta. 
 
 Para evaluar la cobertura pediría cifras agregadas por tipo de centro y turno. Separaría acceso, uso y seguimiento. En las consultas que precisan revisión profesional, mediría el tiempo hasta que esa revisión se completa. ¿Qué ocurre con quienes trabajan cuando el servicio presencial está cerrado?
 
+Para comparar la oferta con la de otro empleador mexicano miraría [el informe de sostenibilidad de OXXO de 2023](https://www.femsa.com/wp-content/uploads/2024/07/Informe-de-Sostenibilidad-OXXO-2023.pdf#page=18). La cadena ya describía asesoría a distancia para sus colaboradores en distintas especialidades. Una persona que necesita localizar el servicio adecuado puede valorar que alguien le conteste fuera del horario de oficina. Esa disponibilidad es una propiedad del servicio que organiza la empresa, al margen de la tecnología elegida para orientar la solicitud.
+
+Haría la comparación con una tarea que pueda repetirse sin utilizar datos de salud reales. Una persona se incorpora a una tienda y quiere saber cómo consultar el horario de atención desde casa. Otra acaba de cambiar de centro y necesita localizar el contacto de su nueva zona. Daría a ambas la misma información de partida y mediría si encuentran una vía que efectivamente responde.
+
+Hay una prueba sencilla de mantenimiento. El responsable del programa cambia el horario de un centro ficticio y avisa al equipo que publica el directorio. A partir de ahí cronometraría cuánto tardan en coincidir la página, la respuesta del asistente y la información del encargado local. Una explicación bien escrita que conserve el horario anterior puede hacer perder al trabajador la única franja que tenía libre.
+
 ## De recibir una invitación a utilizar el servicio
 
 La encuesta de agentes de [SoftBank Corp.](https://www.softbank.jp/en/corp/ir/documents/integrated_reports/fy2026/miyakawa/) permite distinguir a las personas que contestan de las que tuvieron acceso. En Carso hay otro salto entre participar en una evaluación laboral y elegir una herramienta digital. Una empresa grande que invita a toda su plantilla puede dominar la cifra total aunque el asistente apenas llegue a quienes trabajan en turnos sin ordenador.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/decision.html", anim_shell="on") }}
+
+En la opción intermedia del gráfico, cuarenta personas obtienen una respuesta del asistente y veinte de ellas también la encuentran en el directorio. El alcance conjunto es de cien. Para saber cuántas de esas cien dependían realmente del asistente falta observar qué habrían hecho si solo hubiesen tenido el directorio. Algunas podrían haberlo consultado después de intentarlo primero por conversación.
+
+Para estimarlo distribuiría el nuevo acceso en fechas distintas entre centros con turnos comparables. Todos mantendrían las vías de atención existentes. Mediría el cambio en la proporción que sabe dónde pedir ayuda antes y después de abrir la nueva opción en cada centro. Prepararía la misma pregunta para todos y una forma de responder que no obligue a utilizar la aplicación que se evalúa.
+
+Una encuesta dentro de la aplicación dejaría fuera precisamente a quien no consiguió entrar. Ofrecería también una respuesta anónima en papel y registraría por separado cuántas personas recibieron la pregunta. Si los turnos con peor conexión devuelven menos encuestas, presentaría el intervalo que se obtiene al suponer primero que todos los ausentes conocían la respuesta y después que ninguno la conocía.
+
+Por ejemplo, de cien personas invitadas responden sesenta y cuarenta y ocho aciertan. Entre quienes contestan el resultado es del 80 %. Entre todas las personas invitadas sabemos que al menos el 48 % acierta y que el máximo posible es del 88 %. Reducir ese intervalo puede valer más para la próxima decisión de compra que reunir miles de conversaciones de los usuarios frecuentes.
 
 ## El coste de ofrecer otro canal
 
@@ -75,17 +103,49 @@ Para valorar la distribución empezaría por una tarea administrativa, localizar
 
 Con 2.600 consultas quedan 36.000 pesos. Si el directorio por sí solo evita mil de esas consultas, el asistente aporta 1.600 adicionales. Su valor diferencial es de 96.000 pesos. Compararía esa cifra con la diferencia de costes entre ambos servicios.
 
+### Qué se puede leer en las cuentas
+
+La [carta del director general de 2025](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/carta_director.html) sitúa la inversión en activo fijo en 8.163 millones de pesos mexicanos. Las [cuentas consolidadas, página 119](https://www.carso.com.mx/wp-content/uploads/2026/02/Reporte-4o-Trimestre-2025-GCARSO-Dictaminado.pdf#page=119), presentan por separado adiciones de 31,512 millones de pesos en programas informáticos. Una cifra describe el esfuerzo inversor en activos fijos del conglomerado. La otra recoge altas en una categoría de intangibles de todas sus actividades.
+
+En la [página 74 de esas cuentas](https://www.carso.com.mx/wp-content/uploads/2026/02/Reporte-4o-Trimestre-2025-GCARSO-Dictaminado.pdf#page=74) el valor contable de los programas desciende de 110,834 a 96,439 millones de pesos. El cuadro de movimientos incluye amortización, bajas o traspasos y efectos de conversión. Hubo incorporaciones aunque bajara el saldo. Ninguna de estas cifras permite determinar la factura de Coach o si un tercero asumió una parte del desarrollo.
+
+Separaría el coste de ofrecer la herramienta una vez del de actualizarla en cada centro. Puede existir una única conexión con la aplicación, pero alguien tiene que comprobar teléfonos y horarios en cada zona. Si veinte empresas comparten una licencia y cada una mantiene su propio directorio, el ahorro de compra centralizada tiene un límite muy concreto.
+
+En el ejemplo de 96.000 pesos de valor adicional, un recargo de 70.000 frente al directorio deja 26.000 para mantenimiento y revisión. Si cada centro requiere mil pesos adicionales de preparación durante el periodo, se pueden incorporar veintiséis en esas condiciones antes de agotar el margen. La cuenta cambia en cuanto un nuevo centro aporta más consultas resueltas. Haría el presupuesto por oleadas para observarlo.
+
 ## Los datos que no necesita un gerente
 
 Para estudiar cobertura bastaría con cifras agregadas de invitaciones, accesos voluntarios y finalización de la tarea. Evitaría desgloses de grupos tan pequeños que permitan reconocer a una persona. Separaría el seguimiento del servicio de la evaluación del desempeño laboral y mantendría disponible una vía independiente para solicitar ayuda.
+
+El [Código de Ética de Carso, apartado de sistemas de cómputo](https://www.carso.com.mx/wp-content/uploads/2025/03/Codigo-de-Etica-Feb-2025.pdf#page=38), trata la protección de la información que circula por las redes del grupo. En este servicio llevaría esa responsabilidad al diseño del informe de dirección. Un gerente puede saber que su centro necesita ampliar el horario sin recibir una lista de quién pidió ayuda ni el motivo de la petición.
+
+También revisaría la posibilidad de reconocer a alguien comparando dos informes sucesivos. Si un turno incorpora una sola persona y las cifras se publican por separado cada semana, la diferencia puede decir demasiado. Agruparía centros y periodos pequeños antes de entregar resultados y dejaría la atención individual en el canal profesional que corresponde.
+
+En el contrato distinguiría los registros necesarios para resolver una incidencia técnica de cualquier uso posterior para modificar el modelo. Para comprobar un enlace roto basta en muchos casos el identificador de la página y la versión del directorio. La conversación privada del trabajador no tiene por qué acompañar a ese aviso informático.
 
 ## Dos denominadores para veinte empresas
 
 Presentaría la proporción de usuarios sobre invitados del conjunto y la mediana de las proporciones por empresa. La primera responde por la experiencia del grupo y la segunda revela lo que ocurre en una filial intermedia. Las dos se pueden separar mucho si la implantación empieza en las empresas más grandes.
 
+En la discusión presupuestaria añadiría un tercer dato. Cuántas empresas consiguen prestar el servicio en todos sus turnos. Una filial con diez mil empleados puede elevar la participación total y otra de doscientos dejar sistemáticamente fuera al personal de madrugada. Si la segunda carece de tiempo o espacio privado, sería útil conocer cuánto cuesta ofrecer esa oportunidad antes de comparar el uso.
+
+### La coincidencia de las 84.000 personas
+
+Hay otra posibilidad de confusión en los informes públicos. En la misma [página del informe de 2025 que describe las valoraciones](https://www.carso.com.mx/wp-content/uploads/2026/05/Reporte-Anual-2025-Grupo-Carso.pdf#page=85) el grupo sitúa la plantilla de cierre por encima de 84.000 personas. La cifra se parece mucho a la de participantes valorados que se publicó para 2024. Las dos expresiones son límites inferiores, de años distintos y con poblaciones que pueden haber cambiado.
+
+Incluso dentro de 2025 resultaría tentador dividir 43.000 entre 84.000 y presentar el cociente como cobertura. El numerador se acumula a lo largo de un año. El denominador recoge a las personas que trabajan en el grupo en una fecha. Puede haber empleados que participaron y se fueron antes de diciembre o personas incorporadas después de la campaña de su centro.
+
+Una comprobación útil para compras sería reconstruir el total de invitaciones únicas que admite el contrato. Si un trabajador se desplaza entre tres proyectos en un año, interesa saber si la licencia viaja con él, si se factura cada nueva activación o si las plazas se pueden transferir. Los mismos registros agregados de actividad podrían dar lugar a tres facturas distintas.
+
+En una simulación con mil personas, doscientas cambian de destino una vez y las demás permanecen en el mismo centro. A cien pesos por activación, el traslado de esas doscientas licencias supondría una diferencia de veinte mil pesos si hubiera que comprarlas de nuevo. Para valorar esa cláusula bastan los datos de movilidad de la plantilla. No hace falta saber quién abrió una conversación.
+
 ## Qué revela volver al mes siguiente
 
 Un segundo acceso puede reflejar confianza o una petición que sigue pendiente. En una encuesta voluntaria preguntaría si la persona volvió por otro asunto o por el mismo. La respuesta permite interpretar recurrencia sin recoger el contenido de la conversación.
+
+A una persona que encontró el contacto correcto en la primera ocasión puede bastarle guardar el número. Si al mes siguiente llama directamente, desaparece de la estadística del asistente aunque el servicio siga siendo útil. Preguntaría en la encuesta si el trabajador conserva una vía de acceso que funciona. Esa respuesta puede cambiar la interpretación de una caída de usuarios recurrentes.
+
+En el extremo opuesto, tres visitas a la aplicación para corregir un teléfono equivocado generan actividad y consumen tiempo de trabajo. Contaría las descripciones de errores de contacto que llegan al equipo local y la demora hasta su corrección. Si se concentran en centros recién abiertos, la próxima inversión puede consistir en actualizar el directorio antes de la inauguración.
 
 ## Cuándo extender el piloto
 
@@ -98,3 +158,5 @@ Hay dos momentos en que el empleado podría encontrar un algoritmo. [La Fundaci�
 La respuesta tiene consecuencias para la compra. Si la barrera es el horario, pagar más licencias deja el problema intacto. Si lo que falta es capacidad para responder, un asistente que atrae a más personas puede incluso alargar la espera. Compararía el coste de ampliar esa capacidad con el de abrir otro canal y dejaría las valoraciones personales fuera del informe de compras.
 
 Un ejemplo muestra por qué interesa mirar cada centro. Si en una tienda participan noventa de cien personas invitadas y en una obra diez de otras cien, la media es del 50 %. Al mes siguiente, con las mismas tasas, se invita a trescientas personas de la tienda y a cien de la obra. El grupo comunica un 70 % de participación y en ninguno de los centros ha aumentado la probabilidad individual de participar. Mantener el peso inicial de cada centro permite valorar si la ampliación alcanzó a la plantilla que tenía más dificultades.
+
+Al renovar, elegiría para cada tipo de centro el canal que resuelve la tarea con menor esfuerzo para el trabajador y un coste sostenible. En algunos puede bastar el directorio. En otros, una pregunta escrita con las palabras del empleado puede ser la única forma práctica de encontrar la entrada adecuada. Mantendría financiación para la ayuda profesional en ambos escenarios y evaluaría sus resultados por separado.
