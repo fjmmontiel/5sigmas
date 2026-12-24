@@ -170,6 +170,7 @@
       button.type = "button";
       button.dataset.region = id;
       button.addEventListener("click", () => {
+        subset = null;
         market.value = id === market.value ? "" : id;
         query.value = "";
         updateIndex();
@@ -212,12 +213,274 @@
       return box;
     }
 
+    // Every mark is one scored report. The directory also includes unscored reports.
+    const charts = el("section", undefined, "impact-charts");
+    charts.id = "impact-charts";
+    const chartTitle = el("h3", en ? "Inside the index" : "El índice en detalle");
+    chartTitle.id = "impact-chart-title";
+    charts.setAttribute("aria-labelledby", chartTitle.id);
+    const toolbar = el("div", undefined, "impact-toolbar");
+    const modes = el("div", undefined, "impact-modes");
+    const plot = el("div", undefined, "impact-plot");
+    const note = el("div", undefined, "impact-note");
+    const method = el("a", en ? "Method · 24 Dec 2026" : "Método · 24 dic 2026");
+    method.href = "#impact-method";
+    const browse = el("a");
+    browse.href = "#impact-ranking";
+    const caption = el("span");
+    note.append(caption, method, browse);
+    toolbar.append(chartTitle, modes);
+    charts.append(toolbar, plot, note);
+    get("#impact-ranking").before(charts);
+
+    function chartButton(text, action) {
+      const control = el("button", text);
+      control.type = "button";
+      control.addEventListener("click", action);
+      return control;
+    }
+
+    // Use the same thresholds in the profile and in both comparison matrices.
+    const measures = [
+      [2, 2, en ? "Live operation" : "Uso en operación real", en ? "Live" : "Uso"],
+      [3, 1, en ? "Measurement details" : "Medición detallada", en ? "Detail" : "Detalle"],
+      [0, 3, en ? "Operational or task outcome" : "Resultado operativo o en la tarea", en ? "Result" : "Resultado"],
+      [1, 2, en ? "Identified comparator" : "Referencia identificada", en ? "Baseline" : "Referencia"],
+    ];
+    const meets = (item, index) => item.score[measures[index][0]] >= measures[index][1];
+    const counts = list => measures.map((_, i) => list.filter(item => meets(item, i)).length);
+    const percent = new Intl.NumberFormat(locale, { style: "percent" });
+    const decimal = new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    const fraction = (n, total) => n + (en ? " of " : " de ") + total;
+    const cases = n => n + (en ? (n === 1 ? " case" : " cases") : (n === 1 ? " caso" : " casos"));
+    let mode = "scores";
+    let subset = null;
+    const views = [
+      ["scores", en ? "Scores" : "Notas"], ["markets", en ? "Markets" : "Mercados"],
+      ["sectors", en ? "Sectors" : "Sectores"], ["flows", en ? "Overlap" : "Cruces"],
+    ];
+    views.forEach(([key, text]) => {
+      modes.append(chartButton(text, () => {
+        mode = key;
+        subset = null;
+        updateIndex();
+      }));
+    });
+
+    function distribution(list, matches) {
+      const bins = Array(11).fill(0);
+      for (const item of list) bins[item.points]++;
+      const peak = Math.max(...bins);
+      const common = bins.indexOf(peak);
+      const histogram = el("div", undefined, "impact-histogram");
+      const singlePeak = bins.lastIndexOf(peak) === common && peak > 1;
+      const title = singlePeak
+        ? (en ? "Most common score · " : "Nota más frecuente · ") + common + "/10"
+        : (en ? "Cases by score" : "Casos por puntuación");
+      histogram.append(el("h4", title), el("span", en
+        ? "One dot per company. Select a score to filter the ranking."
+        : "Cada punto es una empresa. Elige una nota para filtrar la clasificación."));
+      const bars = el("div", undefined, "impact-bins");
+      bins.forEach((count, value) => {
+        const bar = chartButton(undefined, () => {
+          subset = subset === value ? null : value;
+          updateIndex();
+          plot.querySelectorAll(".impact-bins button")[value].focus({ preventScroll: true });
+        });
+        bar.disabled = !count;
+        bar.setAttribute("aria-label", value + "/10 · " + cases(count));
+        bar.setAttribute("aria-pressed", String(subset === value));
+        const dots = el("span", undefined, "impact-dots");
+        dots.setAttribute("aria-hidden", "true");
+        for (let i = 0; i < count; i++) dots.append(el("i"));
+        bar.append(el("b", count), dots, el("strong", value));
+        bars.append(bar);
+      });
+      histogram.append(bars);
+      const profile = el("div", undefined, "impact-profile");
+      profile.append(el("h4", en ? "What do the sources document?" : "¿Qué documentan las fuentes?"),
+        el("span", cases(matches.length) + (subset === null ? "" : " · " + subset + "/10")));
+      counts(matches).forEach((count, index) => {
+        const line = el("div", undefined, "impact-meter");
+        const ratio = count / matches.length;
+        const fill = el("i");
+        fill.style.width = ratio * 100 + "%";
+        const track = el("div");
+        track.append(fill);
+        line.append(el("span", measures[index][2]), el("b", count + " · " + percent.format(ratio)), track);
+        profile.append(line);
+      });
+      plot.append(histogram, profile);
+      caption.textContent = subset === null
+        ? (en ? "Published evidence for one case per company, not a measure of ROI."
+          : "La nota mide la evidencia publicada sobre un caso por empresa. No estima la rentabilidad.")
+        : (en ? "Select the same score again to show all scores."
+          : "Vuelve a elegir la misma nota para verlas todas.");
+    }
+
+    function comparison(list) {
+      const byMarket = mode === "markets";
+      const filter = byMarket ? market : industry;
+      const matrix = el("div", undefined, "impact-matrix");
+      const header = el("div", undefined, "impact-band");
+      header.append(el("b", en ? "Group · cases" : "Grupo · casos"));
+      for (const metric of measures) header.append(el("b", metric[3]));
+      header.append(el("b", en ? "Mean /10" : "Media /10"));
+      matrix.append(header);
+      const groups = Array.from(filter.options).slice(1).map(option => {
+        const members = list.filter(item => byMarket
+          ? item.markets.includes(option.value) : item.sector === option.value);
+        const total = members.reduce((sum, item) => sum + item.points, 0);
+        return { option, members, average: members.length ? total / members.length : 0 };
+      }).filter(group => group.members.length).sort((a, b) => b.average - a.average);
+      for (const { option, members, average } of groups) {
+        const size = members.length;
+        const band = chartButton(undefined, () => {
+          filter.value = filter.value === option.value ? "" : option.value;
+          updateIndex();
+          plot.querySelectorAll(".impact-band[data-group]").forEach(row => {
+            if (row.dataset.group === option.value) row.focus({ preventScroll: true });
+          });
+        });
+        band.className = "impact-band";
+        band.dataset.group = option.value;
+        band.setAttribute("aria-pressed", String(filter.value === option.value));
+        const name = el("span", option.text);
+        name.append(el("small", size));
+        band.append(name);
+        const summary = [option.text, cases(size)];
+        counts(members).forEach((count, index) => {
+          const ratio = count / size;
+          const cell = el("span", percent.format(ratio));
+          cell.style.setProperty("--share", ratio * 100 + "%");
+          cell.toggleAttribute("data-dark", ratio >= .67);
+          cell.title = measures[index][2] + " · " + fraction(count, size);
+          summary.push(cell.title);
+          band.append(cell);
+        });
+        band.append(el("b", decimal.format(average)));
+        summary.push(header.lastChild.textContent + " · " + decimal.format(average));
+        band.setAttribute("aria-label", summary.join(", "));
+        matrix.append(band);
+      }
+      plot.append(matrix);
+      caption.textContent = (en
+        ? "Share of cases with live use, measurement details, an operational or task outcome, or an identified comparator. Select a row to filter the ranking."
+        : "Porcentaje de casos con uso real, medición detallada, resultado operativo o en la tarea, o referencia de comparación. Elige una fila para filtrar la clasificación.")
+        + (byMarket ? (en ? " Asia and APAC overlap." : " Asia y APAC comparten empresas.") : "");
+    }
+
+    // The ribbons show overlapping criteria, not stages in a deployment timeline.
+    let target = 3;
+    const pair = item => (meets(item, 0) ? 0 : 2) + (meets(item, target) ? 0 : 1);
+    function flows(list) {
+      const sizes = [0, 0, 0, 0];
+      for (const item of list) sizes[pair(item)]++;
+      const live = sizes[0] + sizes[1];
+      const documented = sizes[0] + sizes[2];
+      const left = en ? ["Live use", "Other cases"] : ["Uso real", "Otros casos"];
+      const right = (en ? [
+        [], ["With detail", "No detail"], ["With outcome", "No outcome"], ["With baseline", "No baseline"],
+      ] : [
+        [], ["Con detalle", "Sin detalle"], ["Con resultado", "Sin resultado"], ["Con referencia", "Sin referencia"],
+      ])[target];
+      const diagram = el("div", undefined, "impact-flow");
+      const metric = (en ? ["", "Measurement details", "Outcome", "Baseline"] :
+        ["", "Medición detallada", "Resultado", "Referencia"])[target];
+      const heading = el("h4", live ? (en
+        ? metric + " in " + fraction(sizes[0], live) + (live === 1 ? " live case" : " live cases")
+        : metric + " en " + fraction(sizes[0], live) + (live === 1 ? " caso de uso real" : " casos de uso real"))
+        : (en ? "No documented live use" : "No consta uso real"));
+      diagram.append(heading);
+      function ends(index, a, b) {
+        const line = el("div");
+        line.append(el("span", left[index] + " · " + a), el("span", right[index] + " · " + b));
+        return line;
+      }
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 600 240");
+      svg.setAttribute("preserveAspectRatio", "none");
+      svg.setAttribute("aria-hidden", "true");
+      const unit = 208 / list.length;
+      const starts = [0, sizes[0] * unit, live * unit + 32, (live + sizes[2]) * unit + 32];
+      const endsAt = [0, documented * unit + 32, sizes[0] * unit, (documented + sizes[1]) * unit + 32];
+      const controls = el("div", undefined, "impact-pairs");
+      const selector = el("select");
+      selector.setAttribute("aria-label", en ? "Compare live use with" : "Comparar el uso real con");
+      for (let i = 1; i < measures.length; i++) selector.add(new Option(measures[i][2], i));
+      selector.value = String(target);
+      selector.addEventListener("change", () => {
+        target = Number(selector.value);
+        subset = null;
+        updateIndex();
+        get(".impact-pairs select").focus({ preventScroll: true });
+      });
+      const label = el("label", en ? "Compare live use with" : "Comparar el uso real con");
+      label.append(selector);
+      controls.append(label);
+      sizes.forEach((size, index) => {
+        const a = starts[index], b = endsAt[index], h = size * unit;
+        const path = document.createElementNS(svg.namespaceURI, "path");
+        path.setAttribute("d", "M0 " + a + " C290 " + a + " 310 " + b + " 600 " + b +
+          " v" + h + " C310 " + (b+h) + " 290 " + (a+h) + " 0 " + (a+h) + " Z");
+        const name = left[Math.floor(index / 2)] + " · " + right[index % 2].toLowerCase();
+        const control = chartButton(undefined, () => {
+          subset = subset === index ? null : index;
+          updateIndex();
+          plot.querySelectorAll(".impact-pairs button")[index].focus({ preventScroll: true });
+        });
+        control.append(el("i"), el("span", name), el("b", size));
+        control.disabled = !size;
+        control.setAttribute("aria-pressed", String(subset === index));
+        control.dataset.pair = path.dataset.pair = index;
+        path.addEventListener("click", () => control.click());
+        svg.append(path);
+        controls.append(control);
+      });
+      function highlight(index) {
+        for (const path of svg.children) {
+          path.style.opacity = index === null || path.dataset.pair === String(index) ? "0.91" : "0.19";
+        }
+      }
+      for (const node of [...svg.children, ...controls.querySelectorAll("button")]) {
+        node.addEventListener("pointerenter", () => highlight(node.dataset.pair));
+        node.addEventListener("pointerleave", () => highlight(subset));
+      }
+      highlight(subset);
+      diagram.append(ends(0, live, documented), svg, ends(1, list.length - live, list.length - documented));
+      plot.append(diagram, controls);
+      caption.textContent = en
+        ? "Width shows the number of cases. Select a ribbon to filter the ranking. A missing criterion means the source does not establish it."
+        : "El grosor indica cuántos casos hay. Elige una franja para filtrar la clasificación. Si falta un criterio, la fuente no lo acredita.";
+    }
+
+    function drawCharts(list, matches) {
+      [...modes.children].forEach((control, index) => control.setAttribute("aria-pressed", String(views[index][0] === mode)));
+      plot.replaceChildren();
+      if (mode === "flows") flows(list);
+      else if (mode === "scores") distribution(list, matches);
+      else comparison(list);
+      browse.textContent = (en ? "View " : "Ver ") + cases(matches.length) + " ↓";
+      browse.hidden = !matches.length;
+    }
+
     function updateIndex(resetPage = true) {
       if (resetPage) page = 0;
       const sector = all.filter(item => !industry.value || industry.value === item.sector);
-      const scope = rank(sector.filter(item => !market.value || item.markets.includes(market.value)));
+      const inMarket = item => !market.value || item.markets.includes(market.value);
+      const scope = rank(sector.filter(inMarket));
       const term = normalize(query.value.trim());
-      const matches = scope.filter(item => normalize(item.name).includes(term));
+      const named = item => normalize(item.name).includes(term);
+      const selection = scope.filter(named);
+      const matches = selection.filter(item => subset === null || (mode === "flows" ? pair(item) : item.points) === subset);
+      if (resetPage) {
+        // Compare peers within the other filters, even after selecting a single row.
+        let list = selection;
+        if (mode === "markets") list = sector.filter(named);
+        if (mode === "sectors") list = all.filter(item => inMarket(item) && named(item));
+        charts.hidden = !list.length;
+        if (list.length) drawCharts(list, matches);
+      }
       world.setAttribute("aria-pressed", String(!market.value));
       for (const pin of map.children) {
         const id = pin.dataset.region;
@@ -247,12 +510,17 @@
       next.disabled = (page + 1) * pageSize >= matches.length;
     }
 
-    for (const input of [query, industry, market]) input.addEventListener("input", () => updateIndex());
+    for (const input of [query, industry, market]) input.addEventListener("input", () => {
+      subset = null;
+      updateIndex();
+    });
     world.addEventListener("click", () => {
+      subset = null;
       market.value = query.value = "";
       updateIndex();
     });
     get("[data-reset]").addEventListener("click", () => {
+      subset = null;
       industry.value = market.value = query.value = "";
       updateIndex();
     });
@@ -264,9 +532,12 @@
         get(".impact-rows summary").focus({ preventScroll: true });
       });
     }
-    get('a[href="#impact-method"]').addEventListener("click", () => { get("#impact-method").open = true; });
+    for (const link of atlas.querySelectorAll('a[href="#impact-method"]')) {
+      link.addEventListener("click", () => { get("#impact-method").open = true; });
+    }
     updateIndex();
     atlas.hidden = false;
+    if (location.hash === "#impact-charts") charts.scrollIntoView({ block: "start" });
   }
 
   fetch("/assets/data/ai-impact-index.json")
