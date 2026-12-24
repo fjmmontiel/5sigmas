@@ -4,7 +4,7 @@ seo_title: SK hynix · La memoria que espera en la siguiente máquina
 description: Qué procesos mejoró SK hynix para responder a la demanda de memoria HBM y cómo medir la producción que supera las pruebas al final de la línea.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -92,3 +92,19 @@ Para examinar un gemelo digital de una planta empezaría con una decisión acota
 Seguiría varias semanas de pedidos comparables y registraría piezas válidas entregadas a tiempo, horas de equipo, trabajo pendiente y coste de reproceso. Separaría los días en que cambió el producto de los que solo cambió la planificación. Para los casos en que el simulador sugirió reasignar una máquina, incluiría el coste de aplazar los pedidos que ocupaban ese turno.
 
 La pregunta que dejaría en la mesa del responsable de fábrica es cuántos pedidos adicionales salieron a tiempo con los mismos equipos y qué hubo que sacrificar para conseguirlo. En una planta donde todas las máquinas tienen trabajo, encontrar una hora libre es útil. Saber en qué máquina cambia una entrega puede valer mucho más.
+
+## El lote que esperaba una segunda prueba
+
+El diagnóstico de [Advantest](https://www.advantest.com/en/products/software-solutions/acs/ad/) ofrece una manera de localizar repeticiones anómalas en una estación de prueba. Imaginemos que planificación consigue alimentar antes esa estación y de pronto aumentan las repeticiones. Podría haber cambiado la mezcla de productos, haber llegado lotes que llevaban días retenidos o haber empeorado un contacto. Atribuir la cola entera al nuevo plan ocultaría esas alternativas.
+
+## El pedido con fecha de salida
+
+Para un pedido que se entregará de todas formas, adelantar su salida recupera el coste de urgencia o una penalización. El precio íntegro de la memoria solo entraría si se hubiese perdido la venta y aun entonces habría que descontar fabricación. La simulación se limita al envío extraordinario.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/contraste-economico.html", anim_shell="on") }}
+
+Con 3.400 unidades quedan ocho millones de wones. Si el transportista cobra por palé completo y solo se eliminan recargos equivalentes a 2.800 unidades, faltan cuatro millones. Conciliaría albaranes y factura logística antes de declarar ahorro.
+
+## Cuándo reservar la siguiente máquina
+
+La persona que programa la planta anotaría cada decisión de esperar a completar un lote y los pedidos a los que dio prioridad. Calidad seguiría los lotes hasta aceptación final. Si la mejora de HBM obliga a retrasar otra memoria con penalizaciones mayores, volvería a optimizar según el coste de incumplir cada pedido.

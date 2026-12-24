@@ -4,7 +4,7 @@ seo_title: Grupo Cibest · La alerta que nadie vio
 description: Grupo Cibest usa IA para investigar alertas de ciberseguridad. ¿Cómo medir los incidentes reales que podrían perderse al reducir la cola?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -77,6 +77,10 @@ El décimo incidente quedó fuera. Si afectaba a un servicio esencial, su coste 
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-cibest/perdida.html", anim_shell="on") }}
 
+[La guía de respuesta a incidentes del NIST de 2025](https://csrc.nist.gov/pubs/sp/800/61/r3/final) integra la respuesta en la gestión del riesgo de la organización. Para trasladar esa perspectiva a las cuentas de Cibest separaría el coste de clasificar un aviso del coste de recuperar el servicio y atender a los clientes. Un incidente puede producir muchas alertas. Cada registro puede requerir revisión, pero el tiempo de interrupción para una oficina se cuenta una vez.
+
+En el cierre trimestral pediría dos firmas. Operaciones confirmaría cuándo se recuperó la actividad y el equipo que revisa las alertas indicaría qué información cambió el curso de la investigación. Donde solo se adelantó la redacción del informe contabilizaría horas de analista. Dejaría fuera de la cuenta cualquier reducción de interrupciones que los responsables del servicio no pudieran confirmar.
+
 ## Cuánto vale recuperar una hora
 
 En el ejemplo, el filtro conserva el 90 % de los incidentes y deja escapar uno de cada diez. Con una muestra tan pequeña, acertar o fallar en un único caso mueve el resultado diez puntos porcentuales. La próxima tanda podría invertir la conclusión. Reservaría por adelantado varias semanas para comprobarla, sin escoger únicamente periodos tranquilos.
@@ -92,3 +96,17 @@ Según el [apartado de gobierno del informe anual](https://www.sec.gov/Archives/
 En la prueba que propondría, un segundo equipo revisaría los casos sin ver el veredicto anterior. Si recupera un incidente grave entre los descartados, devolvería ese tipo de aviso a la revisión humana mientras se estudia el motivo. Si los errores permanecen estables y se reduce el tiempo hasta resolver los incidentes importantes, ampliaría el ensayo a una segunda entidad. Un aumento del porcentaje de aciertos acompañado de retrasos en los casos graves me haría rechazar la ampliación.
 
 Para medir el efecto real revisaría cada mes una muestra aleatoria de descartes y todos los incidentes graves que se descubrieron por otra vía. Separaría por gravedad el tiempo que transcurrió hasta su detección. ¿En qué casos habría cambiado el desenlace si el aviso original hubiese llegado al equipo?
+
+## La alerta que ocupa a dos equipos
+
+En el caso que presenta Huawei para [Bank of Communications](https://e.huawei.com/au/case-studies/solutions/storage/bank-of-communications), el operador consulta información de almacenamiento. En Cibest una investigación puede involucrar a varias áreas a la vez. Si dos analistas dejan de leer los mismos registros se libera tiempo aunque el incidente tarde lo mismo en cerrarse. Para valorarlo separaría horas de personal y duración de la investigación.
+
+Mantendría una partida de revisión independiente al calcular la capacidad liberada. Dejar de revisar casos difíciles produciría un ahorro aparente allí donde menos se conoce la calidad. El modelo siguiente estudia exclusivamente si la reducción de trabajo repetido puede financiar esa segunda lectura.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-cibest/contraste-economico.html", anim_shell="on") }}
+
+Con 410 horas quedan 8,8 millones de pesos para formación y seguimiento. Si de esas horas cien correspondían a comprobaciones independientes que deben mantenerse, el margen baja a 800.000. El equipo de control clasificaría ambos tipos de trabajo antes de asignar presupuesto.
+
+## Quién puede cuestionar un cierre
+
+El responsable de riesgos conservaría el motivo del cierre, las discrepancias posteriores y el tiempo hasta su resolución. Presentaría los resultados al comité junto al tamaño de la muestra revisada y los casos pendientes. Una reducción de trabajo solo justificaría la ampliación si las comprobaciones independientes mantienen su cobertura.

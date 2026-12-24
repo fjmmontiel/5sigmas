@@ -4,7 +4,7 @@ seo_title: ICICI Bank · Dos cifras cambian el destino de una recarga
 description: ICICI Bank permite pedir recargas a iPal. ¿Cómo distinguir un chat que termina de un pago que llega una sola vez al móvil correcto?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -90,3 +90,19 @@ Hay otra posibilidad. La pantalla muestra el destino correcto y el pago aparece 
 Por eso cerraría cada prueba con una comprobación independiente del saldo simulado. Si el formulario y el chat llegan al mismo resultado, compararía tiempo y coste. Si el chat gana en rapidez a costa de enviar más recargas a números equivocados, conservaría la ayuda para encontrar el servicio y devolvería la edición del destino al formulario.
 
 El [banco señala](https://www.icici.bank.in/Personal-Banking/ipalchatbot) que conserva conversaciones para entrenar al asistente y pide al usuario que evite incluir credenciales y datos de cuenta. Para evaluar este caso bastarían los identificadores de prueba y sus resultados. ¿En cuál de los dos canales llegan más recargas al móvil correcto, una sola vez y sin una llamada posterior?
+
+## La confirmación que oye el cliente
+
+El uso de voz para comunicar un siniestro en [China Life](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500933.pdf#page=25) permite estudiar correcciones durante una conversación. En una recarga el margen para corregir tiene un final preciso. Después de que el usuario valide el número, el siguiente paso puede enviar saldo. Probaría qué ocurre si cambia de destinatario después de indicar el importe y antes de confirmarlo.
+
+## El precio de conservar una segunda pantalla
+
+Compararía una confirmación leída con otra que mantiene visibles los últimos dígitos y el operador mientras se escucha el resumen. El coste relevante para el banco incluye las consultas sobre recargas que llegaron al destino elegido por error. Mantendría aparte las que nunca salieron por una caída de servicio.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icici-bank/contraste-economico.html", anim_shell="on") }}
+
+La pantalla se paga con 300 investigaciones evitadas. En el caso de 380 quedan 4.800 rupias, suficientes para resolver ochenta consultas adicionales por dudas con el nuevo diseño. Si esas dudas persisten después de la primera semana, simplificaría la presentación.
+
+## Cuando la familia comparte el móvil
+
+En el ensayo incorporaría dos destinatarios guardados bajo el mismo nombre familiar y operadores diferentes. El dueño del producto revisaría los casos en que el cliente corrige el contacto y el sistema conserva el operador anterior. Mediría el éxito por recarga conciliada en el destino que la persona eligió al final, incluida la decisión de cancelar sin cargo.

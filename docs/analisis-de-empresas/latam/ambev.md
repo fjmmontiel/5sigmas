@@ -4,7 +4,7 @@ seo_title: Ambev · Dos cervezas, una media y dos facturas de energía
 description: El proveedor de Ambev comunica una caída del 4 % en consumo energético. Una comparación por litro muestra qué datos hacen falta para valorar el ahorro.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,10 @@ El proveedor comunica una reducción del 76 % en la desviación típica de la te
 
 La ficha pública deja abiertas preguntas sobre las plantas y fechas comparadas, la mezcla de recetas y los litros producidos. Sería arriesgado aplicar el 4 % a todo el gasto energético anual de Ambev. La producción de las máquinas observadas y las ventas del grupo cubren conjuntos distintos.
 
+Ambev ya presenta otro recurso por unidad producida. En [su informe sobre el uso de agua](https://www.ambev.com.br/sites/g/files/wnfebl10941/files/2024-06/Relato%CC%81rio-Anual.pdf#page=68) sitúa la media de 2023 en 2,37 litros por litro de bebida. El indicador abarca una producción más amplia que los lotes que estudia el proveedor de control. Lo tomaría como ejemplo de cómo publicar una serie comparable, sin utilizar ese promedio para estimar el consumo de una línea concreta.
+
+Para una decisión de fábrica pediría a mantenimiento que conciliara los ciclos de limpieza y a calidad que identificara los lotes liberados. Un programa que agrupa recetas similares puede necesitar menos limpiezas. En ese caso repetiría la comparación manteniendo el orden de producción. Si el ahorro desaparece, la programación de la planta merece parte del presupuesto previsto para el controlador.
+
 ## La prueba del litro terminado
 
 Partamos de una línea que necesita cien unidades de energía para cien litros. Si la energía baja a 96 y la producción se mantiene, cada litro cuesta un 4 % menos en energía. Si también salen 96 litros, la intensidad energética se mantiene. Si solo salen 90, sube aproximadamente un 6,7 %.
@@ -74,3 +78,23 @@ Partamos de una línea que necesita cien unidades de energía para cien litros. 
 {{ include_html("snippets/analisis-de-empresas/latam/ambev/litros.html", anim_shell="on") }}
 
 Compararía lotes de la misma receta y tamaño, con una temperatura de entrada semejante. Contaría los litros que pasan el control de calidad e incluiría el coste de volver a procesar un lote. Al estabilizar la temperatura, ¿cuántos litros más llegan a la botella con la misma energía?
+
+## La cerveza que coincide con la limpieza
+
+El circuito de agua fría que documenta [TSMC](https://esg.tsmc.com/en-US/articles/371) permite delimitar un consumo concreto. En una cervecería el contador general también puede incluir la limpieza entre recetas. Si al concentrar las elaboraciones se reduce el número de limpiezas, parte del ahorro vendría de la secuencia comercial. Compararía la energía en producción, la de los cambios y la de espera antes de atribuir la caída al regulador.
+
+## La partida que se paga por consumo
+
+El proveedor puede observar una temperatura más estable sin ver la factura que negoció la fábrica. Separaría los contratos con consumo mínimo de los que facturan cada MWh. En el siguiente ejemplo la reducción se traduce íntegramente en energía que se deja de comprar.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ambev/contraste-economico.html", anim_shell="on") }}
+
+Con 150 MWh se conservan 15.000 reales. Si cuarenta quedan dentro de un mínimo que la planta paga igualmente, los 110 restantes solo recuperan 55.000. El momento para renegociar el contrato podría decidir en qué fábrica empezar.
+
+## La cata posterior al cambio
+
+Calidad conservaría lotes de ambas configuraciones con la misma receta y antigüedad. Compararía rechazos, reproceso y rendimiento en el envasado. Si la espuma reduce los litros aprovechables, el indicador relevante es la energía por litro efectivamente expedido. Una cuba que termina antes puede dejar al llenado el coste de recuperar el volumen.
+
+## El primer mes sin asistencia del proveedor
+
+Repetiría la medición después de que los operadores locales asuman los ajustes. El registro de intervenciones mostraría si hay que contratar asistencia continua para conservar la estabilidad alcanzada durante la puesta en marcha.

@@ -4,7 +4,7 @@ seo_title: China Construction Bank · Business loans and file reviews
 description: China Construction Bank says AI drafts five parts of a credit review in a minute. How much sooner does a business know if its loan will be approved?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -58,6 +58,10 @@ The bank reports an average of over 50,000 documents generated each month across
 
 {{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/revision.html", anim_shell="on") }}
 
+[The bank’s historical working capital guide](https://ccb.com/en/corporate/20090610_1244614168.html) uses seasonal inventory as an example. In [its credit line description](https://www.ccb.com/en/corporate/20090610_1244613984.html), CCB treats each drawdown as a separate loan for term and interest purposes. The distinction helps when reading a file containing annual company accounts alongside the individual terms of several transactions.
+
+I would test two drawdowns by one customer with different maturity dates. A summary could reproduce both dates faithfully while reversing the amounts associated with them. I would ask the reviewer to reconstruct a complete row from its references. The cost of finding four scattered cells could justify presenting a table of original rows first and the credit commentary second.
+
 ## The factory’s clock
 
 In a 5Sigmas example a transaction takes ten hours of internal processing and another thirty hours of waiting. If internal work falls by 30% and waiting stays constant, the company receives an answer in 37 hours instead of 40. From its perspective the reduction is 7.5%. We chose 30% for ease of comparison. The bank reports a larger reduction and its definition of net approval time may differ from this illustration.
@@ -65,3 +69,23 @@ In a 5Sigmas example a transaction takes ten hours of internal processing and an
 {{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/espera.html", anim_shell="on") }}
 
 I would compare applications with similar amounts, collateral and completeness of initial documentation. I would record files returned for corrections and the time the customer receives the decision. For the factory I would also count how many decisions arrive before the supplier’s quote expires. Three hours can make all the difference if the answer comes in time to place the order.
+
+## Two banks facing an old invoice
+
+The review centre at [Postal Savings Bank of China](https://www.psbc.com/en/investor_relations/finance/financial_reports/202604/P020260415322721338496.pdf#page=114) offers a comparison for CCB’s draft. Reading an invoice date correctly solves transcription. Checking whether it remains outstanding requires matching later receipts. An analyst can approve all five sections separately and miss a contradiction between receivables and cash collected after closing.
+
+## The cost of reserving a committee slot
+
+Suppose an incomplete file returns to the branch for resubmission. Cost includes reworking the paper, collecting another signature and preparing the next meeting. To price an extra check I would compare drafting alone with drafting plus automatic reconciliation of dates and amounts.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/contraste-economico.html", anim_shell="on") }}
+
+Avoiding 120 resubmissions covers spending. Of the 165 in the middle case, just 46 attributable to a revised form would make the investment uneconomic. I would keep forms identical across comparison branches.
+
+## Risk still signs the decision
+
+Credit would set the reporting cutoff and flag subsequent events affecting interpretation. Branches would supply records and Risk would resolve discrepancies while preserving the original. I would follow rejected files too. Reducing resubmissions by excluding factories with complex accounts would change the bank’s customer mix.
+
+## A Friday before payroll
+
+For a firm needing cash on Friday, moving funding from the following Monday to Thursday can matter more than saving a week on a deal with no imminent deadline. I would request the original deadline and first day funds became available. The drafting minute matters most if it changes that day.

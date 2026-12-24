@@ -4,7 +4,7 @@ seo_title: WEG · ¿Qué hizo vibrar el motor?
 description: Qué cambió en la planta de Honda en Manaos con los sensores de WEG y cómo comprobar si un diagnóstico llega a tiempo para pedir repuestos.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,14 @@ Una fábrica puede comprar motores de distintos fabricantes a lo largo de décad
 
 La ventaja comercial potencial está en esa base de máquinas ya instaladas. Para medirla querríamos conocer el número de motores conectados que fabricó un tercero, cuántos clientes contratan el análisis avanzado y cuántos renuevan. Los ingresos consolidados incluyen el resto del catálogo y dejan esas tres preguntas abiertas.
 
+## Lo que se puede renovar después de instalar el sensor
+
+El [catálogo de WEG Motion Fleet Management](https://static.weg.net/medias/downloadcenter/hc5/h89/WEG-motion-fleet-management-50107620-en.pdf#page=16) presenta una capa de gestión por suscripción y módulos adicionales como WEG Specialist y WEG Exchange. Es una arquitectura comercial que permite contratar funciones distintas sobre la misma base instalada. Las opciones del catálogo no demuestran qué módulos contrató Honda en Manaos ni qué precio pagó.
+
+Para estimar el ingreso recurrente pediría a WEG el número de equipos conectados que llegaron a su primera renovación, cuántos permanecieron en la capa inicial y cuántos añadieron análisis. Un sensor físicamente instalado puede llevar meses sin transmitir o formar parte de un piloto gratuito. Cobrar una cuota mensual a todo el parque en una proyección mezclaría esos estados.
+
+Imaginemos cien motores equipados, ochenta con datos utilizables y treinta cubiertos por el módulo adicional. Su penetración sería del 30 % sobre instalaciones y del 37,5 % sobre equipos activos. Para ventas utilizaría la primera cifra al dimensionar la oportunidad y la segunda para estudiar la contratación cuando ya existe una señal fiable. Antes de proponer una mejora del modelo investigaría qué ocurrió en los veinte equipos silenciosos.
+
 ## Una vibración puede venir de fuera
 
 Imaginemos dos motores atornillados a una estructura común. Uno empieza a vibrar y el sensor del otro también registra una subida. Si mantenimiento recibe dos alertas independientes puede acabar inspeccionando dos equipos por una sola incidencia. Mirar qué máquina estaba funcionando cuando cambió la señal da una pista que el valor máximo oculta.
@@ -70,3 +78,23 @@ Supongamos que en un mes aparecen cuarenta alertas, veinticuatro vinculadas a un
 {{ include_html("snippets/analisis-de-empresas/latam/weg/taller.html", anim_shell="on") }}
 
 Buscaría también en los partes de reparación los fallos que nunca generaron una alerta. Si el diagnóstico llega después de que salga el último camión con repuestos, puede ser técnicamente correcto y dejar a la fábrica esperando igual que antes. ¿Cuánto margen real tuvo el equipo para actuar?
+
+## La lista de materiales que acompaña al sensor
+
+En la demostración de [Vale](https://www.vale.com/en/w/vale-day-2026-artificial-intelligence-tubarao/-/categories) una señal lleva a proponer trabajo para la siguiente parada. Para un fabricante como WEG esa petición abre otra oportunidad comercial. El cliente puede necesitar localizar la versión del motor, identificar el repuesto compatible y conocer la fecha de entrega. Esas tareas conservan valor incluso si el diagnóstico lo confirma una persona externa.
+
+## El valor de pedir por transporte ordinario
+
+Separaría el precio de la pieza del coste de traerla antes de la parada. Si el motor iba a necesitar el mismo repuesto en cualquier caso, adelantar el diagnóstico puede ahorrar únicamente el envío urgente. Un pedido anticipado que acaba en el almacén también inmoviliza capital.
+
+{{ include_html("snippets/analisis-de-empresas/latam/weg/contraste-economico.html", anim_shell="on") }}
+
+Veintiséis envíos dejan 14.400 reales. Si mantener los repuestos anticipados cuesta 1.500 al mes, el saldo anual pasa a una pérdida de 3.600. Probaría compartir existencias entre motores compatibles antes de duplicar almacenes.
+
+## El diagnóstico que el taller descarta
+
+Conservaría las órdenes donde la vibración procedía de otro equipo y el motor permaneció en servicio. El responsable de mantenimiento decidiría si devolver la pieza, reasignarla o conservarla. El coste de esa decisión también pertenece a la evaluación del aviso inicial.
+
+## El contrato de la segunda planta
+
+WEG podría vender sensores adicionales o cobrar por seguimiento. Para valorar qué parte se repite pediría el coste de instalar, calibrar y revisar el primer mes de datos en cada fábrica. La renovación mostraría cuánto está dispuesto a pagar el cliente una vez comprados los equipos.

@@ -4,7 +4,7 @@ seo_title: China Shenhua · La lectura correcta en el turno equivocado
 description: China Shenhua automatiza la lectura de tableros de gas en Shendong Coal. Una cifra correcta en el turno equivocado pone a prueba el archivo.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -66,3 +66,35 @@ Para probar la calidad del archivo tomaría una muestra histórica revisada por 
 {{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/muestra.html", anim_shell="on") }}
 
 La memoria describe la automatización documental. Para evaluar si cambió el trabajo de los supervisores pediría los tiempos de corrección y las discrepancias pendientes al cierre de cada turno. ¿Cuánto tarda en localizarse la fuente cuando dos informes discrepan?
+
+## Qué se aprende al volver al lugar de la lectura
+
+En la inspección submarina de [China Yangtze Power](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025121210405556948/index.html) los técnicos pudieron contrastar observaciones con la superficie a la vista tras vaciar el recinto en Xiangjiaba. El equivalente documental en Shendong sería conservar la captura original junto a una transcripción independiente realizada en el momento. Volver a fotografiar el tablero al terminar el turno serviría de poco si la cifra ya cambió.
+
+## El coste de reconstruir una hoja
+
+Una supervisora puede dedicar diez minutos a localizar la imagen y otros veinte a averiguar qué versión recibió el relevo. Si la empresa ya conserva las capturas, una alternativa al reconocimiento automático es un índice por zona, equipo y hora. Compararía el archivo actual con ese índice y después añadiría la lectura automática. Así se puede repartir el presupuesto entre recuperar una prueba y transcribirla.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/contraste-economico.html", anim_shell="on") }}
+
+Si el índice evita 300 reconstrucciones, el excedente son 2.400 yuanes. Añadir reconocimiento por 6.000 exigiría evitar otras 150 al mismo coste. El segundo proveedor tendría que localizar esos casos entre los que siguen consumiendo tiempo después de instalar el índice.
+
+## Una rectificación que alcanza a dos turnos
+
+En el archivo dejaría la versión inicial, la corrección, quién la autorizó y qué informes usaron la anterior. Al responsable del turno entrante le pediría reconstruir una discrepancia sin ayuda de quien creó la hoja. Si necesita llamar al turno saliente para interpretar la ubicación, la empresa todavía depende de la memoria de una persona.
+
+## El límite de una mejora administrativa
+
+La cuenta anterior solo cubre la elaboración del registro. Un ahorro de horas no demuestra una mejora de seguridad. Para esa afirmación pediría una evaluación independiente de los procedimientos de la mina y del tiempo hasta que el personal competente recibió información válida. Mantendría separadas las decisiones sobre los controles operativos y la compra del archivo.
+
+## La segunda explotación
+
+Antes de trasladar el sistema comprobaría cuántos tableros usan otras abreviaturas y qué proporción de las horas de implantación se dedicó a identificarlos. Si cada centro exige rehacer el catálogo, calcularía la amortización por mina. Si el mismo índice identifica equipos en varias instalaciones, tendría sentido financiarlo desde el grupo.
+
+## La cifra que presentaría al consejo
+
+Presentaría el coste por registro completo que otro turno pudo reconstruir. Conservaría en el denominador las capturas difíciles y mostraría aparte las rechazadas por falta de legibilidad. Excluirlas al principio premiaría a la aplicación que solo acepta las imágenes más fáciles.
+
+Dos antecedentes de Shendong muestran qué trabajo precede al modelo. En julio de 2022 [el grupo describió cómo Daliuta unificó estándares de datos y protocolos de transmisión](https://www.chnenergy.com.cn/gjnyjtww/chnjcxw/202207/4ff0b80915914b11ab815ce1d430170b.shtml). En noviembre comunicó [la entrada en servicio de un robot de inspección en Bulianta](https://www.chnenergy.com.cn/gjnyjtww/chnjcxw/202211/b64cdf1f5c5b439cbade85cde340602c.shtml), a lo largo de 3.100 metros de la cinta 203. El operador podía consultar imágenes a distancia. Son instalaciones diferentes y los anuncios no establecen que ese robot alimente el sistema documental actual.
+
+Para la dirección, la diferencia importa cuando otra mina solicita replicar el proyecto. Presupuestaría primero qué cuesta vincular una imagen con un activo y un instante determinados. Después mediría el trabajo adicional de transcribir el valor y asignarlo al parte correspondiente. Si la mayor parte del tiempo se recupera al normalizar los identificadores, otras aplicaciones podrían compartir ese coste. Cargarlo por entero al lector automático haría parecer muy cara la primera implantación y demasiado baratas las siguientes.

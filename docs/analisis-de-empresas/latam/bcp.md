@@ -4,7 +4,7 @@ seo_title: BCP · Cómo encontrar una compra sin conocer el menú del banco
 description: El BCP usa IA para sugerir preguntas en su web. Seguir un cargo antiguo permite medir dónde termina la ayuda y empieza la gestión.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -61,6 +61,14 @@ La explicación pública termina ahí. Para consultar el cargo del hotel, la [gu
 
 {{ include_html("snippets/analisis-de-empresas/latam/bcp/pasos.html", anim_shell="on") }}
 
+## El cuarto día hábil
+
+La [guía del BCP para obtener el estado de cuenta de ahorros](https://www.viabcp.com/ayuda-bcp/cuenta-de-ahorros/como-ver-estados-de-cuenta-ahorros-bcp) indica que puede descargarse al cuarto día hábil después del cierre mensual y pide comprobar el correo al que se enviará. La consulta de movimientos antiguos y el extracto formal pueden responder a la misma duda cotidiana. Una persona que necesita presentar el documento para un trámite tiene una fecha de disponibilidad que una búsqueda más rápida no adelanta.
+
+Probaría la frase «necesito demostrar un pago del mes pasado» antes y después de esa fecha. Antes, una respuesta útil puede localizar la operación y explicar cuándo llegará el documento, dejando al usuario comprobar qué justificante admite el destinatario. Después, esperaría que lleve al flujo de solicitud correcto. Contar solo descargas penalizaría al primer grupo por una espera prevista en el propio servicio.
+
+Para planificación separaría peticiones que se pueden resolver hoy y las que necesitan esperar. En las segundas mediría cuántas veces vuelve la misma persona antes de que exista el extracto. Si explicar la fecha elimina esas visitas, la primera ganancia aparecerá en el soporte de principios de mes. Revisar el promedio trimestral sin separar esa semana diluiría la señal.
+
 ## La prueba que haría con cien personas
 
 Prepararía una cuenta ficticia con un cargo conocido. A la mitad le daría la tarea en lenguaje cotidiano. A la otra mitad le pediría consultar movimientos antiguos. Todos usarían la misma página de partida y la misma versión de la aplicación. Mediría el tiempo hasta identificar el importe correcto y anotaría dónde se pierde cada participante.
@@ -68,3 +76,23 @@ Prepararía una cuenta ficticia con un cargo conocido. A la mitad le daría la t
 {{ include_html("snippets/analisis-de-empresas/latam/bcp/prueba.html", anim_shell="on") }}
 
 Si ambos grupos encuentran la guía y se atascan al seleccionar fechas, el siguiente cambio debería probarse en el calendario. Si solo llega a la guía quien conoce la expresión bancaria, la oportunidad está en las preguntas que el buscador sugiere al empezar a escribir.
+
+## La consulta que pasa del buscador a la app
+
+El volumen de mensajes de Maya en [Banorte](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=147) muestra la actividad que llega al asistente. En BCP interesa también la persona que acepta una sugerencia y se marcha a la aplicación. Esa salida puede ser el principio de una gestión correcta. Contarla como abandono premiaría al buscador que retiene más tiempo a quien ya sabe qué hacer.
+
+## Lo que cuesta mantener las capturas
+
+Compararía una guía ilustrada con otra que identifica los controles por su nombre. Cada cambio de menú obliga a revisar imágenes en varios dispositivos. La guía con dibujos tendría que ahorrar suficientes contactos para pagar esa edición adicional. Los clientes que consultan cargos antiguos ofrecen un buen ensayo porque deben elegir cuenta y fechas.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/contraste-economico.html", anim_shell="on") }}
+
+Con 2.450 contactos se recuperan 14.700 soles. Si una nueva versión de la aplicación obliga a repetir trabajo por 3.000, faltan 300. Programar la publicación junto con la actualización puede cambiar esa cuenta.
+
+## Quién comprueba el mes correcto
+
+El equipo de experiencia probaría dos cargos iguales separados por un cierre. Preguntaría al usuario qué fecha quería localizar antes de abrir la guía y contrastaría la respuesta al final. Llegar a un movimiento del mismo importe es insuficiente cuando se busca acreditar una compra concreta.
+
+## Lo que ve Credicorp desde el grupo
+
+Si el banco comparte el informe con otras aplicaciones, distinguiría las búsquedas que solo ofrecen orientación de las consultas que acceden a una cuenta. Un producto puede resolver su parte con una instrucción precisa y el siguiente necesitar todavía una operación autenticada.

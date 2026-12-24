@@ -4,7 +4,7 @@ seo_title: Banorte · What is one fewer message worth to Maya?
 description: Maya gets over two million messages a month at Banorte. How to count distinct requests and include customers who leave before finishing.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,3 +55,27 @@ I would test two routes on the same set of tasks. One asks for each detail separ
 {{ include_html("snippets/analisis-de-empresas/latam/banorte/prueba.html", anim_shell="on") }}
 
 Imagine a hundred attempts in each version. One produces a hundred correct downloads from three hundred messages. In a second test, the shorter route uses two hundred messages but leaves twenty people without a document. Before celebrating a saving of a hundred messages, I would ask what happened to those twenty people and how long they spent on the next channel.
+
+## The half-typed question
+
+In the demonstration from [Banco de Crédito del Perú](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-funciona-el-nuevo-buscador-inteligente-del-bcp), customers can choose a suggested question. If Maya offers a similar path, two people with the same intent could leave very different histories. One taps without typing while another asks three times where to download a statement. I would start measurement when help opens and include sessions without text.
+
+## The cost of signing in twice
+
+A link into the app can open the right account or return to the start screen. I would compare existing guidance with a path retaining the requested month after login. The bank benefits if fewer calls end with staff talking customers through a download.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banorte/contraste-economico.html", anim_shell="on") }}
+
+Three thousand avoided calls break even. Moving a thousand of 3,900 to staffed chat at twenty pesos leaves 8,800 pesos. If each chat requires opening another file, I would include that cost before expanding.
+
+## What the app can confirm
+
+Digital channels would record document opening and month without storing its contents in chat. Support would review later calls about that period. A successful download followed by a disputed charge is a new task and should remain one.
+
+## Testing a second phone
+
+I would compare same-device journeys with customers reading help on a computer and opening the app later. The second route may lose session history despite a successful download. A short survey on that sample could estimate the bias.
+
+[Maya’s product page](https://www.banorte.com/Personal/Canales-Banorte/Centro-de-Contacto/Asistente-Virtual-Maya/) distinguishes product enquiries from transactions in channels that require authentication. There is also a route without a conversation. [Banorte shows how to select an account and filter activity by period](https://www.banorte.com/Personal/Canales-Banorte/Maya-Infografias/Consulta-saldos-y-movimientos.html). That is my benchmark for finding a refund credited last month. For someone who knows where to look, typing into chat could be the extra step.
+
+In a trial with fictional data I would give each participant two accounts and two refunds for the same amount. One arrived on the last day of the month and the other on the first day of the next. I would check which entry the participant marked at the end. If Maya saves three exchanges by opening a screen set to the wrong period, the saving will disappear in the cases where mistakes are hardest to spot.

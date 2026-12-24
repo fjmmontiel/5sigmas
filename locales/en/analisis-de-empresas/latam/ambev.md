@@ -4,7 +4,7 @@ seo_title: Ambev · Two beers, one average and two energy bills
 description: Ambev’s supplier reports a 4% fall in energy use. A comparison per litre shows what else a brewery needs to know to assess the saving.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -50,6 +50,10 @@ The supplier reports a 76% reduction in the standard deviation of process temper
 
 The public case study leaves questions about which plants and dates were compared, the mix of recipes and the litres produced. Applying 4% to Ambev’s entire annual energy bill would be risky. Output from the equipment studied and group sales cover different populations.
 
+Ambev already reports another resource per unit of output. [Its account of water use](https://www.ambev.com.br/sites/g/files/wnfebl10941/files/2024-06/Relato%CC%81rio-Anual.pdf#page=68) puts the 2023 average at 2.37 litres per litre of beverage. The measure spans more production than the batches studied by the control supplier. I would use it as an example of how to publish a comparable series without using the average to estimate consumption on one line.
+
+For a plant decision I would ask maintenance to reconcile cleaning cycles and quality staff to identify released batches. A schedule grouping similar recipes may require fewer washes. I would repeat the comparison holding production sequence fixed. If the saving disappears, plant scheduling deserves some of the budget earmarked for the controller.
+
 ## The finished-litre test
 
 Start with a line using a hundred units of energy to make a hundred litres. If energy falls to 96 and production holds steady, each litre takes 4% less energy. If output also falls to 96 litres, energy intensity is unchanged. At just 90 litres, it rises by about 6.7%.
@@ -57,3 +61,23 @@ Start with a line using a hundred units of energy to make a hundred litres. If e
 {{ include_html("snippets/analisis-de-empresas/latam/ambev/litros.html", anim_shell="on") }}
 
 I would compare batches of the same recipe and size at a similar inlet temperature. Count litres that pass quality control and include the cost of reprocessing a batch. Once the temperature settles, how many more litres make it into bottles on the same energy budget?
+
+## When brewing coincides with cleaning
+
+The chilled-water circuit documented by [TSMC](https://esg.tsmc.com/en-US/articles/371) isolates a particular use. At a brewery the main meter may also cover cleaning between recipes. If batching production reduces cleaning cycles, part of the saving comes from order sequence. I would compare production, changeover and standby energy before crediting the controller.
+
+## The part of the bill driven by use
+
+The supplier can observe steadier temperatures without seeing the plant’s contract. I would distinguish minimum-purchase agreements from contracts billing every MWh. This example assumes the entire reduction translates into purchases avoided.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ambev/contraste-economico.html", anim_shell="on") }}
+
+At 150 MWh the surplus is 15,000 reais. If forty fall within a minimum the plant still pays, the remaining 110 recover just 55,000. Contract renewal timing could decide which brewery goes first.
+
+## Tasting after the change
+
+Quality would retain batches from both settings with matching recipe and age. I would compare rejections, rework and filling yield. If foam reduces usable litres, the relevant measure is energy per litre shipped. A tank finishing earlier may transfer volume recovery costs to packaging.
+
+## The first month without the supplier
+
+I would repeat measurement once local staff take over adjustments. Intervention logs would show whether ongoing support is needed to preserve stability reached at commissioning.

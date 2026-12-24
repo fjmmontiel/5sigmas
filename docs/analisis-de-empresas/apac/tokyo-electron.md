@@ -4,7 +4,7 @@ seo_title: Tokyo Electron · Cuándo detener una cámara para limpiarla
 description: Tokyo Electron usa IA para estudiar los intervalos entre limpiezas. ¿Cuándo compensa mantener una cámara en marcha dos horas más?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,18 @@ La [presentación del 30 de abril, página 19](https://www.tel.com/ir/library/re
 
 **Cuánto corresponde a IA.** Las partidas anteriores no identifican un importe para Epsira o para la colaboración con NVIDIA. Sumar el gasto de investigación y la compra de activos y etiquetar el resultado como inversión en IA convertiría dos categorías contables del grupo en el presupuesto imaginario de un proyecto. Para aislarlo pediría el coste de desarrollo asignado, los equipos dedicados y el criterio de reparto de los recursos compartidos.
 
+## El negocio que sigue a la venta de la máquina
+
+La [guía del inversor de Tokyo Electron](https://www.tel.com/ir/library/investors-guide/hq95qj0000000734-att/InvestorsGuide_E20261109_rev02.pdf#page=122) sitúa las ventas de Field Solutions en 626.000 millones de yenes en el ejercicio 2026. La división combina piezas y servicios con maquinaria usada y modificaciones. En conjunto equivale a aproximadamente una cuarta parte de las ventas consolidadas. Hay una base comercial a la que ofrecer diagnóstico remoto incluso cuando el cliente aplaza la construcción de otra fábrica.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/contraste-economico.html", anim_shell="on") }}
+
+El crecimiento entre 2025 y 2026 fue de 46.800 millones en piezas y servicios y de 40.900 millones en la segunda categoría. Una explicación basada exclusivamente en software olvidaría casi la mitad del incremento y atribuiría a la IA todas las reparaciones convencionales. Para valorar el servicio pediría cuántas cámaras contrataron supervisión adicional, cuál fue la cuota por cámara y qué piezas dejaron de venderse al espaciar las intervenciones.
+
+## Qué factura ya el técnico
+
+La [oferta de ingeniería de TEL](https://www.tel.com/product/service/engineering-services/) ya contempla mantenimiento periódico por técnicos del proveedor y análisis remoto de datos de sensores. Si un cliente cambia de plan al instalar Epsira, conviene identificar qué prestaciones ya pagaba. El ingreso incremental viene de la diferencia entre ambos contratos, descontando el coste de atender las nuevas alertas.
+
 ## El primer reloj mide el intervalo
 
 Supongamos una ventana de 500 horas de máquina, con cuatro limpiezas de dos horas y cuatro horas adicionales de averías. Quedan 488 horas para procesar obleas. Si el análisis permite prescindir de una limpieza sin modificar el resto, se recuperan dos horas. Una incidencia adicional de tres horas bastaría para terminar por debajo de la base.
@@ -61,6 +73,12 @@ Son hipótesis de 5Sigmas. Para tomar la decisión real compararía cámaras con
 
 El último lote antes de limpiar aporta información especial. Si aumenta el reproceso cerca del final del intervalo, una media mensual puede esconder el coste. Ordenaría los lotes por horas desde la última limpieza y seguiría cada uno hasta la inspección que determina su aceptación. El identificador de cámara debe acompañarlos incluso después de pasar por otra herramienta.
 
+## La oblea que se queda esperando
+
+Una hora recuperada en una cámara puede valer muy poco si las obleas esperan después ante una estación de metrología saturada. Examinaría las colas antes y después del equipo en intervalos de quince minutos. Al liberar una hora, ¿aumentan las salidas aceptadas de la línea o crece el inventario que aguarda inspección?
+
+Supongamos que caben 40 obleas adicionales y que cada una aporta 100 dólares si llega a expedición. El techo inmediato sería de 4.000 dólares. Si la planta solo consigue medir y expedir doce antes del cierre comercial, el margen adelantado es de 1.200. Para las otras 28 distinguiría el valor financiero de cobrar antes del margen de una venta que se habría perdido por completo.
+
 ## El segundo reloj empieza cuando se abre el equipo
 
 El [anuncio de julio de 2026 publicado por Tokyo Electron](https://www.tel.com/news/topics/2026/20260716_001.html) describe el uso de NVIDIA Isaac y bibliotecas de Omniverse para llevar diseños a gemelos digitales. La empresa señala que los robots deben trabajar con configuraciones distintas. Ensayar una trayectoria sobre un diseño actualizado permite buscar interferencias antes de reservar una máquina de producción.
@@ -70,6 +88,12 @@ El [anuncio de julio de 2026 publicado por Tokyo Electron](https://www.tel.com/n
 En el esquema, mover un soporte deja una pieza en medio del recorrido. La primera pregunta del técnico sería si el número de revisión de la maqueta coincide con el de la máquina que va a abrir. Una simulación perfecta de la revisión anterior puede aprobar un movimiento imposible en la actual. Por eso conservaría la revisión, el resultado del ensayo y la validación física como tres registros separados.
 
 El tiempo relevante incluye preparar la herramienta, intervenir, comprobar y volver a procesar un lote aceptable. Si el robot tarda veinte minutos menos en sustituir una pieza pero la recalibración consume media hora adicional, el equipo ha perdido diez minutos. Es otra cuenta hipotética. La colaboración anunciada no publica una comparación de ese ciclo completo.
+
+## Cómo repartir el riesgo de una limpieza aplazada
+
+Para evaluar una propuesta de pago por disponibilidad, fijaría por adelantado qué reloj se detiene si la fábrica espera una pieza, si el técnico trabaja en otra línea o si calidad retiene el lote. Un contrato que termina de contar al cerrar la puerta de la cámara induce a acelerar la intervención aunque falte la prueba de aceptación.
+
+Dejaría la autorización para variar el intervalo en manos del responsable de proceso de la fábrica. TEL aportaría el historial de señales, la versión del diagnóstico y la recomendación emitida en ese momento. Calidad conservaría las mediciones de las obleas siguientes, incluso si pertenecen al turno de noche. Si la supuesta ganancia desaparece al incluir los lotes retenidos, renegociaría la forma de remunerar el servicio.
 
 ## La última palabra la tiene la inspección
 

@@ -4,7 +4,7 @@ seo_title: Banco do Brasil · From 40 to 4 minutes to book an FX trade
 description: Banco do Brasil reports cutting FX booking time from 40 to 4 minutes. What work does its AI agent do and what do specialists check?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -42,6 +42,20 @@ Imagine ten consecutive trades with complete paperwork. At 40 minutes per trade,
 
 {{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/serie.html", anim_shell="on") }}
 
+## The exporter’s existing platform
+
+The bank’s [Central de Câmbio](https://www.bb.com.br/site/moeda-estrangeira/cambio-online/) lets businesses obtain quotes, contract transactions and follow international payments and trade credit. [Specialist support operates across channels](https://www.bb.com.br/site/pro-seu-negocio/comercio-exterior/unidades-de-consultoria-em-cambio-e-comercio-exterior/). That gives the AI project buyer a real comparator. Take an application already entering through self-service and measure what changes when documents bypass first manual reading.
+
+Consider a hundred-thousand-dollar invoice settled in two payments. The first submission prepares a transaction for sixty thousand. On the second, retrieving the invoice total again could turn forty thousand outstanding into an apparent hundred thousand. A specialist would need the original invoice, the first contract and the amount already applied. The decision depends on the relationship between documents.
+
+I would test three equally sized groups. The first would contain familiar suppliers’ invoices with one maturity, the second partial payments and the third corrections keeping the original commercial number. For each I would publish minutes waiting and minutes of specialist work. Many simple invoices can lower average elapsed time while expensive work builds up in group three.
+
+Going from forty to four minutes saves 36 elapsed minutes. Across a hundred requests that adds to sixty hours. With ten files running concurrently and one person checking them in turn, sixty accumulated hours could pass in part of a working day. To price them I would request individual activity logs and check whether another contract got through before cutoff.
+
+[The bank’s offering for exporters](https://www.bb.com.br/site/pro-seu-negocio/comercio-exterior/vendas-para-o-exterior/) includes advances linked to sales of goods or services before or after shipment. That suggests a case where the value of thirty-six minutes depends almost entirely on the time of the request. An exporter already holding the funds may value convenience. One waiting for a credit to close the day needs to know which part of the process got shorter.
+
+I would measure contracting and availability of funds separately for transactions with complete paperwork at the outset. For those crossing the end of the business day I would also retain the day the company could use the money. If the advance ends at signature, sales staff can still justify administrative savings. A reduction in financing cost would require evidence from the second clock.
+
 ## The file that comes back
 
 If an invoice needs correcting and the customer takes half an hour to resend it, four minutes of processing become 34 minutes of elapsed time even before a second review. That example is why I would track incomplete requests separately.
@@ -49,3 +63,23 @@ If an invoice needs correcting and the customer takes half an hour to resend it,
 {{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/espera.html", anim_shell="on") }}
 
 Out of a hundred requests submitted before closing, how many can the bank validate that day and how many carry over to the next?
+
+## The document arriving before cutoff
+
+The credit draft at [China Construction Bank](https://en.ccb.com/eng/attachDir/2026/04/2026042717182397306.pdf#page=98) and the Brazilian bank’s foreign exchange agent both precede validation. A currency quote can expire while documents are checked. Measuring reading speed alone misses how many customers had to accept a new quote.
+
+## What keeping a quote changes
+
+An exchange-rate move can help or hurt the buyer. I would first value the verifiable cost of preparing a fresh offer and contacting the customer again. I would separate market-driven changes from those required by an amended amount.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/contraste-economico.html", anim_shell="on") }}
+
+At 260 offers the surplus is 7,200 reais. Sixty repeats caused by invoices amended after submission would exhaust it if counted as avoidable. The company submitting documents also controls part of the timetable.
+
+## The specialist queue
+
+I would reserve a pre-cutoff interval with specialists available and a matching interval with normal staffing. If files arrive earlier but get signed together at closing, changing shifts may rescue more deals than another increase in reading speed.
+
+## Identifying repeat business
+
+I would follow the same company through several transactions. If customers learn the preferred document order after one attempt, clearer instructions may explain part of the improvement. I would test them with new customers before paying for more automation.

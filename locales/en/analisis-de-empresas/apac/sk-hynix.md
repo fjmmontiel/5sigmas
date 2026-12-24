@@ -4,7 +4,7 @@ seo_title: SK hynix · The memory waiting at the next machine
 description: How SK hynix changed its factories to meet demand for HBM and how to measure the number of finished units passing tests at the end of the line.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -75,3 +75,19 @@ To examine a digital twin of a plant I would start with a specific decision. Bef
 I would follow several weeks of comparable orders and record good parts delivered on time, equipment hours, work in progress and reprocessing costs. I would separate days when the product changed from those when only the schedule changed. Where the simulator recommended reallocating a machine, I would include the cost of delaying the orders that had occupied that shift.
 
 The question I would leave with the factory manager is how many additional orders left on time with the same equipment and what had to be sacrificed to achieve that. In a plant where every machine has work, finding a spare hour is useful. Knowing which machine can use that hour to change a delivery can be worth a great deal more.
+
+## The lot waiting for a retest
+
+Diagnostics at [Advantest](https://www.advantest.com/en/products/software-solutions/acs/ad/) offer a way to locate abnormal retesting at a test station. Suppose scheduling feeds that station earlier and retesting suddenly increases. Product mix may have changed, long-held lots may have arrived or a contact may have deteriorated. Attributing the entire queue to the new schedule would hide those alternatives.
+
+## The order with a shipping deadline
+
+For an order shipping anyway, earlier departure saves rush fees or penalties. Full memory pricing matters only for a lost sale and even then manufacturing costs come out. The simulation covers expedited shipping alone.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/contraste-economico.html", anim_shell="on") }}
+
+At 3,400 units the surplus is eight million won. If the carrier bills full pallets and removed charges cover only 2,800 units, the shortfall is four million. I would reconcile shipping notes with freight invoices before claiming savings.
+
+## When to reserve the next machine
+
+The scheduler would log decisions to wait for full batches and which orders took priority. Quality would follow lots through final acceptance. If advancing HBM delays other memory with larger penalties, I would reschedule by the cost of missing each order.

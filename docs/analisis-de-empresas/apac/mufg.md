@@ -4,7 +4,7 @@ seo_title: MUFG · La grapa que hay que quitar antes de usar la IA
 description: MUFG necesitaba consultar fichas de sellos personales en un archivo de más de 300 millones de páginas. Cómo medir si cada consulta da con la cuenta correcta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,10 @@ En marzo de 2024, MUFG Innovation Partners explicaba que todas las máquinas des
 
 {{ include_html("snippets/analisis-de-empresas/apac/mufg/ritmo.html", anim_shell="on") }}
 
+Mientras se digitaliza el fondo histórico, cambia lo que necesita el cliente. [MUFG describe en su aplicación el paso a una cuenta sin sello tras comunicar una pérdida](https://www.bk.mufg.jp/tsukau/app/syotodoke/help/inkanless.html). La pantalla contempla incluso cuentas que comparten una ficha de sello. Un único documento histórico puede interesar a varias cuentas, mientras que algunas operaciones futuras dejarán de requerirlo.
+
+Haría dos previsiones para el archivo. Una empezaría por las páginas pendientes y el coste de prepararlas. La segunda empezaría por las solicitudes de consulta mensuales de cuentas que aún necesitan el dato, añadiendo por separado las búsquedas históricas. Si la demanda baja antes de que termine el escaneo, revisaría el orden de las cajas y el tamaño del equipo de consulta. La obligación de conservar un registro y la frecuencia con que se pide son preguntas distintas.
+
 ## Cuánto cuesta equivocarse muy poco
 
 Supongamos que una página de cada diez mil termina mal clasificada. Aplicado a 300 millones de páginas, daría 30.000 errores. Si cada comprobación llevara cuatro minutos, la revisión de esos errores consumiría 2.000 horas, incluso sabiendo de antemano dónde buscar. Es un supuesto de sensibilidad. Las fuentes citadas no publican esa tasa para MUFG.
@@ -74,3 +78,23 @@ Supongamos que una página de cada diez mil termina mal clasificada. Aplicado a 
 {{ include_html("snippets/analisis-de-empresas/apac/mufg/errores.html", anim_shell="on") }}
 
 Para medir el valor del proyecto empezaría en la sucursal. Elegiría consultas reales de cada banco de origen y comprobaría a ciegas si la primera búsqueda devuelve la ficha correcta. Registraría también las peticiones de papel y las coincidencias que parecen válidas hasta que alguien coteja la cuenta. ¿Qué formato antiguo sigue obligando al empleado a pedir una caja al almacén?
+
+## Dos archivos que cambian mientras se digitalizan
+
+En la lectura documental de [China Shenhua](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003774.pdf#page=119) el turno ayuda a saber qué registro estaba vigente. En MUFG una ficha antigua puede estar perfectamente escaneada y pertenecer a un sello ya sustituido. Para cada lote identificaría las actualizaciones recibidas entre la salida de la carpeta de la oficina y la disponibilidad de la copia digital.
+
+## El precio de abrir el archivo por segunda vez
+
+El ahorro puede aparecer años después del escaneo, cuando una oficina pide una ficha. Compararía procesar primero las cajas que más consultas reciben con seguir el orden físico del almacén. La primera política adelanta beneficios y la segunda abarata la preparación de lotes. La decisión depende de cuánto cuesta localizar el original.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mufg/contraste-economico.html", anim_shell="on") }}
+
+Con 2.400 consultas quedarían 300.000 yenes. Si una de cada cinco exige cotejar el papel, resultan útiles 1.920 y se pierden 60.000. Una página legible pero sin vínculo verificable con la cuenta entra en ese segundo grupo.
+
+## La carpeta con dos titulares
+
+Prepararía una muestra de carpetas con varias cuentas y anexos rectificados. El custodio comprobaría que cada página conserva su asociación después de quitar las grapas. La oficina de origen resolvería excepciones antes de retirar el acceso habitual al archivo. Mediría por separado páginas digitalizadas y expedientes que la oficina ya puede consultar íntegros.
+
+## El último almacén abierto
+
+Digitalizar casi todo puede mantener intacto el alquiler si las cajas pendientes ocupan el mismo local. Para estimar el ahorro de espacio pediría la primera fecha en que se puede liberar una unidad completa y los costes que siguen asociados a los originales que deben conservarse.

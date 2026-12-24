@@ -4,7 +4,7 @@ seo_title: ICICI Bank · Two digits change who gets a top-up
 description: ICICI Bank offers top-ups through iPal. How can we tell a completed chat from a payment that reaches the right phone exactly once?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -73,3 +73,19 @@ There is a further possibility. The screen shows the right destination and the p
 I would therefore finish each test with an independent check of the simulated balance. If the form and the chat produce the same result, I would compare time and cost. If the chat is faster at the expense of more top-ups going to the wrong numbers, I would keep the assistant for finding the service and return destination editing to the form.
 
 The [bank says](https://www.icici.bank.in/Personal-Banking/ipalchatbot) it retains conversations to train the assistant and asks users to keep credentials and account details out of the chat. Test identifiers and their outcomes would suffice for this exercise. Which channel delivers more top-ups to the right phone exactly once, without a follow-up call?
+
+## What the customer hears at confirmation
+
+Voice reporting at [China Life](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500933.pdf#page=25) offers a way to study corrections during conversation. In a top-up the correction window has a precise end. Once the number is confirmed the next step may send credit. I would test changing the recipient after stating the amount but before confirmation.
+
+## The value of a second screen
+
+I would compare spoken confirmation with one keeping the last digits and carrier visible during playback. Relevant bank costs include enquiries about top-ups reaching a mistakenly selected number. I would separate those that never went out during an outage.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icici-bank/contraste-economico.html", anim_shell="on") }}
+
+Three hundred avoided investigations pay for the screen. At 380 the 4,800 rupees left cover eighty extra enquiries about the new design. If confusion persists after the first week, I would simplify the presentation.
+
+## When a family shares the phone
+
+The trial would include two recipients saved under the same family name on different networks. The product owner would examine cases where customers change contact but the old carrier persists. I would measure success by reconciliation with the customer’s final choice, including cancellation without charge.

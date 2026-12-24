@@ -4,7 +4,7 @@ seo_title: PetroChina · What faster imaging can tell us about the subsurface
 description: AI speeds up a seismic calculation at PetroChina. A forty-hour study illustrates how much sooner the team could decide where to drill.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -46,6 +46,14 @@ Consider two interpretations of the same data. The first reproduces the records 
 
 On the same page PetroChina reports 86% accuracy in identifying favourable zones for optimising reservoir treatment. This is a separate measure. Interpreting it requires knowing what counted as a correct identification, how many zones were examined and what share of candidate zones were favourable before the model was applied. [PetroChina’s reported applications and metrics](https://www.petrochina.com.cn/ptr/xhtml/images/shyhj/2025esgen.pdf#page=151).
 
+## The second image of the same ground
+
+[SLB’s 4D seismic documentation](https://www.slb.com/products-and-services/innovating-in-oil-and-gas/reservoir-characterization/seismic/subsurface-imaging/time-lapse-processing) describes the difficulty of separating reservoir change from differences between surveys. This differs from the velocity calculation reported by PetroChina. It offers a repeatability test for cases where two images are used to explain how an area changed.
+
+I would first process one set of observations through both software versions. Geology stays fixed in that exercise. A difference on changing software needs explanation before comparing different years. I would then reverse the test, holding software constant and changing surveys. Interpreters would receive both comparisons without knowing which ran faster.
+
+If making a consistent series requires reprocessing ten historical surveys, I would include that in initial spending. Keeping history accessible may determine whether to migrate the archive or begin with new studies.
+
 ## What it costs to finish sooner
 
 Return to Friday’s example. The study takes forty consecutive hours, with ten spent computing and thirty on preparation and review. Cutting computation to one hour brings the total down to 31. The 22.5% saving assumes tasks run one after another. If the team was already reviewing other materials while the machine ran, the time recovered could be smaller.
@@ -55,3 +63,23 @@ Now suppose an hour on the old machine costs a hundred currency units. Ten hours
 {{ include_html("snippets/analisis-de-empresas/apac/petrochina/coste.html", anim_shell="on") }}
 
 I would test both techniques on the same records with identical acceptance criteria. I would compare cost per accepted image and ask geologists to rank candidate areas before learning which method produced each version. If the team reaches the same conclusion nine hours earlier, it has gained time. If it rules out a once-promising area, a more valuable question remains. What later evidence would tell us whether it was right?
+
+## From image to field decision
+
+The neighbouring-well case at [Sinopec](https://jhof.sinopec.com/jhof/news/mtjj/2026/6/I1519033101714456577.shtml) raises the question of what the team knew at decision time. At PetroChina I would date data availability, image delivery and the resource committee meeting. Faster delivery only changes investment timing when it catches an earlier session.
+
+## Capacity that can be cancelled
+
+Consider a team renting additional processing by full days. Finishing hours earlier leaves the bill unchanged under daily rounding. A second study using the gap may cancel a later booking. Project accounts should identify which study gets the credit.
+
+{{ include_html("snippets/analisis-de-empresas/apac/petrochina/contraste-economico.html", anim_shell="on") }}
+
+Cancelling 36 days leaves 180,000 yuan. Repeating two three-day interpretations would absorb that surplus. I would keep the calculation open until geophysics accepts delivery and required reruns are known.
+
+## Two teams facing the same structure
+
+I would compare team rankings of identical prospects before disclosing historical outcomes. A faster image may suffice to drop an option yet leave the leading pair unresolved. I would reserve the costlier method for ties and measure how often it changes the decision.
+
+## Budgeting for the next block
+
+In an area with little prior data I would require another trial before extrapolating timelines. Computing infrastructure travels between regions while geological familiarity accumulates locally. I would separate those items when comparing bids.

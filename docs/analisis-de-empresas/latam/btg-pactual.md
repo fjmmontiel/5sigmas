@@ -4,7 +4,7 @@ seo_title: BTG Pactual · Tesorería y pagos pendientes
 description: BTG Empresas permite consultar recibos con un asistente de IA. Tres facturas ilustran la diferencia entre vencimientos y dinero pendiente de pago.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,10 @@ El 19 de octubre de 2026 BTG Empresas anunció una sección de documentación so
 
 El banco explica que el asistente interpreta la petición y elige una operación. El servidor de conexión ofrece las operaciones y las ejecuta dentro del acceso autorizado. Esa división del trabajo importa cuando los tres recibos aparecen correctamente en la respuesta del banco y el asistente decide sumarlos. Los datos pueden ser exactos mientras la frase final contesta a otra pregunta. [Descripción de las responsabilidades del asistente y del servidor](https://developers.empresas.btgpactual.com/docs/IA/MCP/Servidor%20MCP%20do%20BTG%20Empresas).
 
+La lista que recibe el asistente tiene un límite importante. [La documentación de BTG sobre débito directo autorizado](https://developers.empresas.btgpactual.com/docs/starting-doc/Produtos%20de%20API/Conta%20PJ/Pagamentos%20e%20Transfer%C3%AAncias/d%C3%A9bito-direto-autorizado-dda) explica que la consulta de boletos se hace para un identificador fiscal concreto y depende de la activación del servicio. Una misma tesorería puede gestionar sociedades distintas. Encontrar todas las obligaciones de la primera y ninguna de la segunda podría ser una respuesta fiel a una consulta demasiado estrecha.
+
+Prepararía una prueba con dos filiales del mismo grupo. Una recibe tres boletos y la otra tiene el servicio inactivo. Si el resumen anuncia que quedan tres obligaciones en todo el grupo, comprobaría si el sistema distingue una consulta vacía de una fuente ausente. En el cierre del viernes querría ver qué sociedades se pudieron revisar antes de leer el total.
+
 ## Una prueba con el mismo importe y tres estados
 
 Prepararía un registro ficticio con tres identificadores distintos. El primero figura como pagado, el segundo como pendiente y el tercero como programado para el viernes. Mantendría los tres vencimientos en la misma semana. Pediría primero los recibos que vencen, después los que siguen sin pagar y por último los que requieren que alguien programe una orden. El orden de esas preguntas cambiaría en cada prueba.
@@ -74,3 +78,23 @@ Imaginemos que revisar una lista lleva quince minutos a mano y que pedir el resu
 {{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/minutos.html", anim_shell="on") }}
 
 Mediría el tiempo hasta que otra persona pueda validar la lista y distinguiría un recibo omitido de uno incluido dos veces. Una última prueba cambiaría el estado del recibo programado después de la primera pregunta. Al pedir una actualización el viernes, ¿puede la empresa ver qué importe cambió y por qué?
+
+## La empresa que cambia de asesor
+
+La revocación del acceso que explica [Nubank](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=5) plantea una prueba para una tesorería con varios interlocutores. Si cambia el despacho que lleva la contabilidad, una consulta guardada sobre vencimientos puede seguir siendo correcta para el viernes pasado y estar fuera del alcance del asesor nuevo. El primer paso sería fechar el extracto y verificar qué sociedad y qué usuario originaron la pregunta.
+
+## Qué vale preparar el viernes el jueves
+
+El coste de comprobar facturas puede concentrarse en la última hora de la semana. Compararía dos equipos que reciben la misma relación de pagos. Uno adelanta al jueves las excepciones detectadas por el asistente. El otro prepara un listado ordinario a primera hora del viernes. Ambos volverían a consultar el saldo antes de pagar.
+
+{{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/contraste-economico.html", anim_shell="on") }}
+
+Doscientas urgencias cubren la inversión. En el caso de 255 quedarían 7.700 reales. Si un proveedor modifica cincuenta recibos después del primer repaso y verificarlos cuesta otros 40 por unidad, el excedente baja a 5.700.
+
+## El recibo sustituido
+
+Tesorería mantendría la relación entre el título cancelado y el que lo reemplaza. Pediría al asistente el total pendiente y la lista que lo justifica. Un resultado agregado puede acertar por casualidad si omite una factura y duplica otra de idéntico importe.
+
+## La cifra que renovaría el contrato
+
+Usaría el número de cierres en que la empresa pudo reconstruir el total sin ayuda extraordinaria. En los demás separaría fallos de lectura, información bancaria todavía incompleta y documentos que solo conserva el cliente.

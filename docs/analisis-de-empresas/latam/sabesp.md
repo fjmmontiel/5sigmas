@@ -4,7 +4,7 @@ seo_title: Sabesp · Dos llamadas por la misma fuga
 description: Sabesp utiliza IA de IBM Watson en su centralita. Dos llamadas por una sola fuga muestran cómo medir la atención que recibe cada vecino.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -98,3 +98,19 @@ Haría la comparación por zonas con volumen y presión de red similares. Dentro
 Si las consultas repetidas caen y los trabajos se completan igual de rápido, habría una mejora de atención que valorar por separado. Si baja la duración de la conversación y crecen las visitas al lugar equivocado, frenaría la ampliación. Para hablar de ahorro de agua exigiría además que la pérdida se detuviera antes en averías comparables.
 
 Seguiría cada aviso hasta que el equipo de campo confirma el trabajo y el vecino recibe respuesta. ¿Cuánto tiempo transcurre entre dar la dirección una vez y saber que alguien se ocupa del problema?
+
+## La avería común y la factura individual
+
+La integración de canales de [China Mobile](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301523.pdf#page=43) aporta una idea útil para una calle con varios avisos. Agrupar desplazamientos deja abierta la obligación de responder a cada domicilio. Dos vecinos afectados por la misma fuga pueden recuperar el servicio a horas distintas y necesitar justificantes distintos. Conservaría un identificador de obra y uno por solicitud.
+
+## Qué cuesta volver a abrir la calle
+
+Tomaría las visitas de comprobación que se pueden evitar al compartir un parte completo de campo. Separaría las segundas visitas necesarias por trabajos pendientes. La centralita puede ahorrar una comprobación administrativa y seguir necesitando una cuadrilla para reparar otra acometida.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/contraste-economico.html", anim_shell="on") }}
+
+Si se evitan 365 visitas quedan 9.100 reales. Sesenta y cinco salidas que haya que recuperar para comprobar otra acometida consumen el margen. La dirección por sí sola puede agrupar varias entradas de un edificio con suministros distintos.
+
+## El cierre que puede contradecir un vecino
+
+El supervisor de campo registraría qué tramo comprobó y a qué hora. Atención permitiría mantener abierta una solicitud vinculada aunque se cierre la obra principal. Revisaría los casos donde una nueva llamada acaba generando otro parte en la misma acera. La diferencia entre ambas ubicaciones ayuda a decidir si falta precisión al recoger la dirección.

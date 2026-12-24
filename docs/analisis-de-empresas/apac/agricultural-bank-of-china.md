@@ -4,7 +4,7 @@ seo_title: Agricultural Bank of China · Llamadas urgentes
 description: Cómo distingue Agricultural Bank of China qué pide quien llama y por qué las tarjetas perdidas merecen una prueba de calidad propia.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -71,6 +71,10 @@ Al restar ambas cifras quedan 301,17 millones de contactos. Ahí caben, por ejem
 
 Hay ocasiones en las que llegar directamente a una persona es el servicio que el banco pretende ofrecer. Durante el año, una línea para clientes mayores facilitó ocho millones de accesos directos al personal. En los puntos de atención Huinong también se probó una vía directa a los agentes del 95599. [Atención a personas mayores](https://www.abchina.com.cn/en/investor-relations/performance-reports/annual-reports/202603/P020260423652699711023.pdf#page=96) y [piloto en zonas rurales](https://www.abchina.com.cn/en/investor-relations/performance-reports/annual-reports/202603/P020260423652699711023.pdf#page=73).
 
+La distinción se aprecia en dos páginas del propio banco. [La descripción de la banca telefónica](https://www.abchina.com/en/personal/ebanking/telephone-banking/) incluye atención automática y humana en el 95599. [La ficha de pérdida de tarjeta de débito](https://www.abchina.com/en/personal/debit-card/Loss-Reporting-of-Debit-Card/) diferencia el aviso verbal de las gestiones posteriores para obtener otra tarjeta o cerrar la cuenta. Al reconstruir una llamada empezaría por determinar qué parte de ese recorrido quería completar la persona.
+
+Una segunda llamada para preguntar por la reposición puede llegar después de un aviso bien registrado. Contarla como fracaso de la primera penalizaría al equipo que resolvió lo urgente. En una muestra de seguimiento pediría al banco que identificara los pares de llamadas que comparten tarjeta y motivo, y los que solo comparten tarjeta. La diferencia entre ambas cuentas estima cuánto cambia el indicador al precisar el objetivo del cliente.
+
 ## Dos errores entre mil llamadas
 
 Imaginemos mil llamadas, veinte de ellas urgentes. Un sistema dirige bien las 980 ordinarias y dieciocho de las urgentes. Su tasa de acierto global alcanza el 99,8 %. Aun así, envía al lugar equivocado una urgencia de cada diez. Es un supuesto para examinar el riesgo de trabajar solo con el promedio.
@@ -86,3 +90,21 @@ Supongamos que en cien llamadas ambiguas una aclaración añade seis segundos a 
 {{ include_html("snippets/analisis-de-empresas/apac/agricultural-bank-of-china/segundos.html", anim_shell="on") }}
 
 Mi primera medida sería el tiempo que transcurre hasta que una persona con una petición urgente llega a alguien capaz de atenderla. Miraría también a quienes cuelgan y a los que vuelven a llamar. Y revisaría por separado las esperas más largas. Si diez clientes recuperan unos segundos y uno que acaba de perder la cartera espera cinco minutos más, ¿qué conclusión sacaríamos del promedio?
+
+## La llamada de quien habla por otra persona
+
+El modo accesible que documenta [China Life](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500933.pdf#page=25) permite escuchar información en voz alta. En una llamada sobre una tarjeta perdida importa también quién la escucha. Imaginemos que un hijo ayuda a su madre a encontrar la opción adecuada y le devuelve el teléfono cuando llega el momento de identificarse. La frase que debe conservar el sistema es el motivo de la urgencia. La identidad de la persona autorizada sigue pendiente de comprobación.
+
+## La guardia que evita una segunda llamada
+
+Daría prioridad a evaluar el relevo entre operadores. Si al derivar se pierde el motivo de la llamada, el cliente vuelve a explicarlo y el segundo operador puede enviarlo de nuevo al menú. En el presupuesto siguiente comparo mantener una guardia de apoyo con pagar devoluciones de llamada. Solo valoro trabajo administrativo evitable. El daño que pueda sufrir el titular queda fuera de esta cuenta.
+
+{{ include_html("snippets/analisis-de-empresas/apac/agricultural-bank-of-china/contraste-economico.html", anim_shell="on") }}
+
+El punto de equilibrio está en 200. Si la implantación se encarece un 20 %, pasa a 240 al contar unidades enteras. En el escenario de 360 el margen inicial para absorber ese sobrecoste es de 4 800 CNY.
+
+Separaría a quienes eligen atención directa desde el principio. Liberar una línea desviando a esas personas hacia un servicio que ya descartaron podría mejorar la cuenta del canal y empeorar la atención del banco.
+
+## El último minuto antes de colgar
+
+El responsable de atención comprobaría una muestra de avisos urgentes con el equipo de tarjetas. Buscaría la confirmación de recepción por el área competente y la hora en que el titular entendió qué quedaba por hacer. Si mejora el coste medio pero crece la espera entre las llamadas más lentas, conservaría el acceso directo en esas franjas.

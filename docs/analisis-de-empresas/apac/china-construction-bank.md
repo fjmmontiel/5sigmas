@@ -4,7 +4,7 @@ seo_title: China Construction Bank · Revisión del crédito empresarial
 description: La IA de China Construction Bank redacta cinco apartados de una evaluación en un minuto. ¿Cuánto antes sabe la empresa si recibirá el crédito?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -75,6 +75,10 @@ El banco cifra en más de 50.000 los documentos generados de media cada mes en s
 
 {{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/revision.html", anim_shell="on") }}
 
+[La ficha histórica de financiación de circulante](https://ccb.com/en/corporate/20090610_1244614168.html) utiliza como ejemplo las existencias que una empresa almacena por motivos estacionales. En [la explicación de las líneas de crédito](https://www.ccb.com/en/corporate/20090610_1244613984.html), CCB trata cada disposición como un préstamo separado a efectos de plazo e interés. Es una distinción útil para leer una carpeta donde conviven los estados anuales de la empresa y las condiciones particulares de varias operaciones.
+
+En la prueba pondría dos disposiciones del mismo cliente con distinta fecha de vencimiento. Un resumen podría reproducir fielmente las dos fechas y asociarlas a los importes al revés. Pediría al revisor reconstruir una fila entera a partir de sus referencias. El coste de buscar cuatro celdas dispersas es un dato de diseño. Puede justificar que el equipo entregue primero una tabla con las filas originales y después el comentario de crédito.
+
 ## El reloj de la fábrica
 
 En un ejemplo de 5Sigmas, una operación tarda diez horas de tramitación interna y otras treinta en esperas. Si el trabajo interno baja un 30 % y las esperas se mantienen, la empresa obtiene una respuesta en 37 horas frente a las 40 anteriores. El recorte desde su punto de vista es del 7,5 %. Hemos elegido el 30 % para facilitar la comparación. El banco informa de una reducción superior a esa cifra y su definición de plazo neto puede diferir de este ejemplo.
@@ -82,3 +86,23 @@ En un ejemplo de 5Sigmas, una operación tarda diez horas de tramitación intern
 {{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/espera.html", anim_shell="on") }}
 
 Compararía expedientes de importes y garantías similares, con el mismo grado de documentación inicial. Registraría las devoluciones por errores y la hora a la que el cliente recibe la decisión. Para la fábrica miraría además cuántas solicitudes se resuelven antes de que venza la oferta del proveedor. Una respuesta tres horas antes puede cambiar una compra entera si llega a tiempo para hacer el pedido.
+
+## Dos bancos ante una factura antigua
+
+El centro de revisión de [Postal Savings Bank of China](https://www.psbc.com/en/investor_relations/finance/financial_reports/202604/P020260415322721338496.pdf#page=114) ofrece una comparación para el borrador de CCB. Extraer bien la fecha de una factura resuelve la transcripción. Saber si esa factura sigue pendiente exige cruzarla con abonos posteriores. Un analista puede aprobar las cinco secciones por separado y dejar pasar una contradicción entre el saldo de clientes y la caja cobrada después del cierre.
+
+## El precio de reservar la sesión del comité
+
+Supongamos que un expediente incompleto vuelve a la sucursal y debe presentarse de nuevo. El coste incluye rehacer el informe, pedir otra firma y preparar la sesión siguiente. Para saber si conviene pagar por una comprobación previa compararía el borrador solo con el borrador acompañado de una conciliación automática de fechas e importes.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-construction-bank/contraste-economico.html", anim_shell="on") }}
+
+Evitar 120 reenvíos cubre el gasto. De los 165 del ejemplo intermedio bastaría con que 46 hubieran desaparecido por un cambio de formulario para que la inversión dejase de compensar. Mantendría el mismo formulario en las sucursales de comparación.
+
+## La firma que sigue siendo de Riesgos
+
+Crédito fijaría el corte contable y señalaría los hechos posteriores que modifican su lectura. La oficina aportaría los justificantes y Riesgos resolvería discrepancias sin sobrescribir la primera versión. Seguiría también los expedientes rechazados. Una caída de reenvíos lograda apartando a las fábricas con cuentas más complejas cambiaría el tipo de cliente que financia el banco.
+
+## Un viernes antes de la nómina
+
+Para una empresa que necesita efectivo el viernes, pasar del lunes al jueves puede valer más que acortar una semana una operación sin vencimiento próximo. Pediría la fecha límite indicada al presentar la solicitud y el primer día en que los fondos estuvieron disponibles. El minuto de redacción importa sobre todo si cambia ese último día.

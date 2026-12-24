@@ -4,7 +4,7 @@ seo_title: ICBC · What it means to do a year’s work for 55,000 people
 description: ICBC measures the work of its AI applications in staff years. A branch enquiry illustrates how the time spent checking answers affects the result.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -60,6 +60,10 @@ To measure the bank’s ability to correct that mistake I would time the full jo
 
 That second test matters. Removing every reference to the old document could fix a recent application while spoiling the review of an earlier one. With hundreds of applications sharing information, one improvement they could all use would be for every answer to identify the version it consulted and the dates it covers.
 
+[ICBC already described a joint human and machine service model](https://www.icbc-ltd.com/icbc/en/newsupdates/icbc%20news/IntelligentServicesofICBCOutletsImproveAcrosstheBoard.htm) when discussing branch changes and transfer and remittance services. A historical comparison should start with what staff could do with the tools available at the time. Reconstructing a paper branch to calculate current savings would credit the latest assistant with several projects’ benefits.
+
+For budget allocation I would time finding the rule with the previous search tool and confirming the new system’s proposed answer. If both take equally long on routine questions I would check shifts when the most experienced colleague is absent. Reducing reliance on that person might change a branch’s opening hours while barely moving the bank average.
+
 ## From gross time to available hours
 
 **A 5Sigmas example.** Across a thousand applications a month, locating a rule and organising the documents takes six minutes per application. That adds up to a hundred hours. With the assistant, checking the suggestion takes two minutes per application. A hundred cases also need an additional ten-minute correction. Routine review costs about 33 hours and corrections another 17. The team gets back fifty of the original hundred hours.
@@ -71,3 +75,23 @@ If corrections affected three hundred applications, they would consume fifty hou
 A branch can use fifty available hours to process more applications, reduce delays or spend more time on difficult cases. To distinguish between these explanations I would look at completed applications, customer waiting time and errors that require a transaction to be reopened. All three indicators can change while the branch payroll stays the same.
 
 The 55,000 figure gives a sense of the volume of work ICBC attributes to its systems. To assess the next investment I would ask for a much smaller number. For each hour of document work the assistant takes on, how many minutes remain available after checking the response and resolving the problems it causes?
+
+## What scattered hours can buy
+
+The multiyear budget at [Mizuho](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=54) suggests reversing the question. I would start with the service the bank wants to offer and the cost of covering it without new tools before converting workload into people. A central pool of specialists can combine spare slots that isolated branches cannot.
+
+## The hour available from a contractor
+
+I would choose one task with invoices for temporary capacity. Both campaigns would use the same cutoff and case complexity. Cash benefit should appear in hours ordered from the contractor. In branches without external support I would study customer waiting separately.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icbc/contraste-economico.html", anim_shell="on") }}
+
+At 1,250 hours the surplus is 62,500 yuan. If a contractual minimum limits cancellations to 800, the result falls to a 50,000 loss. I would review the project when that minimum comes up for negotiation.
+
+## One case in three applications
+
+One application can extract data, another draft the letter and a third check it. If each team claims the full former case time, the bank counts the same hour three times. Finance would keep a single case record and allocate savings after measuring the whole journey.
+
+## The next branch to include
+
+I would choose one branch with irregular demand and another with a permanent queue. Identical hours freed can reduce contractor bills at one and increase capacity at the other. Demanding identical cost cuts would risk discarding a valuable use in the busiest branch.

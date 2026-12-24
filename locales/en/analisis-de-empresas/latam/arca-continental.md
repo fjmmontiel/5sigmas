@@ -4,7 +4,7 @@ seo_title: Arca Continental · What can a cooler camera see?
 description: Arca Continental invested in Sensify. When does a gap in a shop cooler justify changing a sales route, and what happens to other shops?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -71,3 +71,23 @@ For the trial I would leave the route manager in charge of detours and the shopk
 The monthly calculation would include installation, replacements, communications, image review and staff time. I would also require the benefit to persist when the trial moves to less dense routes. If mileage increases faster than margin in sparsely served areas, I would use the alert there for a remote check and keep the existing delivery sequence.
 
 I would compare similar routes with and without alerts and record when a cold drink was available to buyers again. How often did a call to the shopkeeper solve the problem before a truck arrived?
+
+## The case behind the cooler
+
+Selective receiving at [Walmex](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=23) acts before goods reach shelves. Arca’s camera sees the other end. An empty cooler can coexist with three warm cases in storage. Shipping another would increase inventory while the first cold sale still depends on somebody refilling the unit.
+
+## The margin on rerouting a van
+
+I would separate alerts a shopkeeper can handle from those requiring delivery. For the latter I would measure extra cases sold before the scheduled visit and deduct missed sales elsewhere. The whole route is the evaluation unit.
+
+{{ include_html("snippets/analisis-de-empresas/latam/arca-continental/contraste-economico.html", anim_shell="on") }}
+
+At 520 cases the surplus is 5,400 pesos. If next week’s sales fall by 150 cases because shops ordered early, the remaining 370 contribute 16,650. I would close the calculation after the next delivery cycle.
+
+## The shopkeeper’s decision
+
+Each shop would agree which alerts arrive, who confirms replenishment and which images the distributor retains. I would measure managers responding over several weeks. A perfect photo stops helping the route when the manager stops checking the phone.
+
+## Space reserved for another brand
+
+I would check agreed range changes before classifying a gap. When a retailer replaces a product, sales must update the plan. Retraining a camera against an obsolete layout would entrench the error.

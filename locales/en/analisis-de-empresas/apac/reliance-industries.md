@@ -4,7 +4,7 @@ seo_title: Reliance Industries · What Jio can learn in month nineteen
 description: When Google and Reliance bundled Google AI Pro with Jio plans, they raised two questions about renewing a line and paying for the tool.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -48,6 +48,10 @@ The annual report says millions of Jio users received access. To track the offer
 
 Suppose a thousand lines qualify. Four hundred activate the offer and a hundred continue using AI every week. One in four activations retains that habit, or one in ten eligible lines. Those are the same hundred users seen from two different commercial decisions.
 
+[Jio’s terms](https://www.jio.com/jcms/en-in/jio-google-gemini-terms-and-conditions/) describe a subscription of up to eighteen months valued at 1,950 rupees per month and link continued eligibility to a qualifying plan. Multiplying the figures gives 35,100 rupees over the maximum period. This is the advertised value of a subscription lasting that long. Establishing what Reliance pays per activation or month of use would require the commercial terms of the agreement.
+
+Consider two customers using all eighteen months. One has renewed the same plan for two years. The other would have chosen a plan costing one hundred rupees less each month without the offer. Hypothetical incremental revenue for the latter is 1,800 rupees before costs. For the former I would seek evidence of avoided cancellation. Without it, adding the subscription value to phone revenue would double count the assumed benefit.
+
 ## Month nineteen has two bills
 
 Someone might stay with Jio and drop the AI subscription. Someone else might switch networks and keep paying for the tool. To separate the two effects I would follow groups by activation date and compare mobile renewals with those of similar customers before they were offered the bundle. Tenure and data usage matter. People who take the offer might already be the heaviest phone users.
@@ -55,3 +59,23 @@ Someone might stay with Jio and drop the AI subscription. Someone else might swi
 {{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/renovacion.html", anim_shell="on") }}
 
 With ten extra renewals per thousand lines, the next figure would be the margin on those ten lines against the cost of offering the bundle to all thousand. How much of that margin lasts if what customers value most is room for their photos?
+
+## The subscriber already paying for data
+
+At [Jio Platforms](https://myjiostatic.cdn.jio.com/cms/assets/iv3/Jio%20Platforms%20Limited%20-%20DRHP.pdf#page=192) the issue is when an area runs out of network capacity. Reliance’s promotion adds a commercial decision. Two subscribers can activate the same offer yet incur different costs if one uses home broadband at night and the other mobile data at peak time. Consolidated billing is unlikely to reveal the difference.
+
+## What an extra renewal earns
+
+I would follow customers from first eligibility, including those never activating. I would compare renewals at the same plan price and deduct additional retention discounts. Moving between two group plans deserves separate treatment from preventing a switch to another carrier.
+
+{{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/contraste-economico.html", anim_shell="on") }}
+
+At 26,000 renewals the surplus is 540,000 rupees. If higher network costs cut net contribution to 60, the requirement rises to 30,000. Activation counts can stay unchanged through that shift in profitability.
+
+## Two companies looking at one cancellation
+
+I would ask partnerships to separate mobile plan retention from AI service retention. Customers can drop the tool and stay with Jio. I would record displayed renewal terms and charges reaching support. Confusion about who bills next month can absorb some retention gains.
+
+## Separating novelty from habit
+
+Within each enrolment month I would compare repeated use in months three, twelve and eighteen with subsequent renewal. If use falls early but churn stays low, I would first check whether another plan benefit was renewed.

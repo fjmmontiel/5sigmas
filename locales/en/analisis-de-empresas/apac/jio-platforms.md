@@ -4,7 +4,7 @@ seo_title: Jio Platforms · The cell that fills up after the match
 description: Jio served 524.4 million customers in March 2026. Fans leaving a stadium illustrate the challenge of using AI to allocate network capacity.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -60,6 +60,10 @@ Back at the stadium, imagine two cells with room for a hundred units of load eac
 
 {{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/vecinos.html", anim_shell="on") }}
 
+[Jio’s map](https://www.jio.com/selfcare/coverage-map/) approximates outdoor coverage. [The operator also explains](https://www.jio.com/help/faq/mobile/jio-true-5g/about-5g/what-happens-if-i-move-from-5g-coverage-area-to-4g-coverage-area/) that a handset can move from 5G to 4G without user intervention. When a phone disappears from 5G connections outside the stadium, several explanations fit. The fan might have crossed the street, finished the video or continued watching on a different access network.
+
+[Jio Cognitive Platform’s product description](https://www.jio.com/platforms/offerings/automation-ai-ml-platforms/jio-cognitive-platform/) discusses analysing subscriber voice and data experience separately. For the match I would request two aggregate series by area and time window. One would track video sessions continuing through the switch. The other would track dropped calls. If the first recovers while the second worsens, the team must decide how much of one service it is willing to trade for the other. The product description alone leaves that decision open.
+
 ## When another antenna is still needed
 
 Change just one assumption. The second cell receives 90 units instead of 50. Combined demand rises to 220 against capacity of 200. Even a perfect allocation leaves twenty units unserved at that instant. The system might distribute waiting time more effectively, but it would be premature to remove a capacity upgrade from the budget.
@@ -67,3 +71,19 @@ Change just one assumption. The second cell receives 90 units instead of 50. Com
 To assess the investment I would distinguish occasional peaks from periods when both cells are full almost every day. In the first case, ask what it costs to prepare for each event, maintain the model and respond to alerts. In the second, compare that recurring expense with the cost of adding capacity. I would count deferred investment only if an actual project with a cost and a date could be postponed while maintaining the agreed service level.
 
 I would compare matches with similar attendance and measure the slower response times on both streets. If fans can order their rides sooner at the cost of slowing down connections for residents, what has the area gained overall?
+
+## Traffic moving with the crowd
+
+The KDDI trial reported by [Samsung Electronics](https://www.samsung.com/global/business/networks/insights/press-release/0629-samsung-and-kddi-successfully-complete-ai-powered-network-optimization-trial-on-commercial-5g-standalone-network-in-japan/) offers another setting for interpreting network averages. After a match some spectators head to the station and others to the car park. A change improving stadium downloads could arrive late on the platform. I would follow the route by zone and minute using aggregate data.
+
+## Savings on match days
+
+A carrier can reinforce cells temporarily or pay for manual tuning. To isolate automatic allocation I would hold physical reinforcement constant. Savings in the chart cover only engineering work billed separately during the season.
+
+{{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/contraste-economico.html", anim_shell="on") }}
+
+With fifteen matches the system needs eight hours saved per game. If just five get busy enough to save work, each would need to free twenty-four hours across teams. Counting matches as equal opportunities would inflate the market.
+
+## The resident who never bought a ticket
+
+Operations would monitor residential connections in donor cells. I would compare interruption duration and the slowest sessions with evenings without matches. If the stadium gains at the neighbourhood’s expense, I would cap transfers and reconsider physical reinforcement.

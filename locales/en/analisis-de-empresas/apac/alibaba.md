@@ -4,7 +4,7 @@ seo_title: Alibaba · The other end of the cable
 description: Alibaba improved relevance for complex searches. A cable that ends up back in the warehouse shows what to measure after the click.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -34,6 +34,14 @@ The seller and the buyer can speak different languages even when writing in the 
 
 Kaifu Zhang, then responsible for search, recommendations and AI innovation across the group’s e-commerce businesses, discussed the rollout. Alibaba credited AI with a 20 percentage point increase in result relevance for complex queries. It also reported more clicks in certain recommendation settings. The announcement leaves the starting rate and subsequent returns unspecified. [Alibaba’s account and metrics](https://www.alibabagroup.com/en-US/document-1915930722120499200).
 
+## From search to a basket prepared by Qwen
+
+In a [later integration with Taobao](https://home.alibabagroup.com/en-US/document-1991231293551017984), Alibaba opened the catalogue to the Qwen app and introduced an assistant inside Taobao. According to the announcement, users in China can compare products, order and manage deliveries in conversation. The earlier relevance figure comes from search. Completing an order on this newer path requires measuring choices after results appear too.
+
+I would test a conversation where the buyer switches from the car to a laptop while keeping the phone. I would retain confirmed requirements after each turn and have a second person reconstruct the order from the prepared basket alone. An excellent first recommendation can turn into a poor purchase if an obsolete constraint persists.
+
+To locate investment I would retain three outcomes per session. Which compatible variants appeared, which went into the basket and which the customer kept. If valid options disappear before selection I would review index attributes. If the variant changes at checkout I would examine the connection between conversation and order.
+
 ## Where search sits in the accounts
 
 Alibaba runs e-commerce platforms and sells cloud services. Revenue in the year ended 31 March 2026 reached RMB 1,023.670 billion, up 3% from RMB 996.347 billion a year earlier. Operating income fell from RMB 140.905 billion to RMB 50.150 billion. The company attributed the decline primarily to lower adjusted EBITA and higher goodwill impairment. [Form 20-F, item 5, operating results](https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm).
@@ -53,3 +61,25 @@ Imagine two groups of a thousand searches. The original search engine sells 100 
 A late cable calls for a review of delivery promises. If a plug does not fit despite an accurate listing, I would examine how search interpreted the query. If the photo contradicts the description, I would check the catalogue data. All three problems end up in the same returns column.
 
 I would randomly assign shoppers to each version with the same inventory and equivalent prices and promotions. Then I would wait for both groups’ return windows to close. When the query omits the car socket, is it worth interrupting the shopper once to ask which connector they need?
+
+## One listing with three sellers
+
+The industrial search tool at [ITOCHU](https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#page=20) calls for comparing material properties before quoting. Taobao faces a similar problem with variants. One page can advertise three cables with different lengths and connectors. If AI learns from the general title while the price belongs to the cheapest variant, the answer can be true of the page and false of what lands in the basket.
+
+## The margin on asking for a photo
+
+One option is to ask for a photo of the car port when two connectors are plausible. I would compare that with a choice between two drawings. A camera requires another permission and the shopper may be at home. The drawing could settle the question more cheaply. The trial would keep both options open and allow checkout without an image.
+
+{{ include_html("snippets/analisis-de-empresas/apac/alibaba/contraste-economico.html", anim_shell="on") }}
+
+Of the 620 favourable cases at the high end, at least 300 would have to be incremental to recover the outlay. If the previous process already delivered 440, just 180 remain attributable to the change, leaving a 1 440 CNY shortfall.
+
+The seller pays reverse freight in this example. If Alibaba pays for processing and earns only a sales commission, it would need to demonstrate retention or persuade sellers to share the cost. Crediting both benefits to the platform would overstate its margin.
+
+## What to fix after a return
+
+I would retain the selected variant and listing as displayed at checkout. The seller would verify the returned connector and the search team would reconstruct which attribute AI added. If a listing changes the following day, auditing only its latest version can mistakenly clear the original recommendation.
+
+## The buyer who already knows the part number
+
+I would start with queries missing a compatibility detail. A repeat order for last month’s cable offers a better clue than another inference about the car. For reorders I would measure time to find the previous variant and what happens when the seller has replaced it.

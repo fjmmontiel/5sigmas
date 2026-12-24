@@ -4,7 +4,7 @@ seo_title: Mercado Libre · The shopper who would have arrived without the ad
 description: Engage+ helps allocate advertising budgets on Mercado Libre. What a test can reveal about people who would have bought without seeing the ad.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,10 @@ Engage+ retains pricing per thousand impressions. The system adjusts the audienc
 
 Return to the runner. A product page visit may bring her closer to the store or simply replace a click she was about to make on a search result. Counting only sales following the ad makes both paths look equally valuable. In the second case the store has paid for a visit it might have earned for free.
 
+In [its Product Ads guide](https://vendedores.mercadolibre.com.ar/nota/que-significan-las-metricas-en-el-administrador), Mercado Libre separates direct and indirect sales and explains what happens when someone clicks and buys the advertised product. This is a separate tool. I would use that distinction to ask the Engage+ manager which purchase is credited to each contact and how long attribution remains open.
+
+Someone sees an offer for trainers, visits the store and buys socks. Brand, store and marketplace may attach different values to that visit. Before adding reports together I would reconcile order identifiers and deduct returns. To assess incremental sales I would also keep sales from a comparable store outside the campaign.
+
 ## The difference between sixty sales and ten
 
 Mercado Ads says it compares behaviour with that of users who did not see the campaign. Before interpreting the difference I would ask how the groups were formed. If the algorithm targets people with stronger affinity, purchase intent can differ across the two groups from day one. [Engage+ measurement description](https://knowledgehub.academy.mercadoads.com/engage).
@@ -61,3 +65,23 @@ Suppose the campaign costs US&#36;300 and each sale contributes US&#36;24 after 
 {{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/margen.html", anim_shell="on") }}
 
 The platform can earn money from showing ads and the store may gain customers who return later. Before renewing the campaign I would follow both groups for another season. How many of those runners come back for another pair, and how much margin do they leave after the second purchase?
+
+## The bid that displaces another store
+
+At [Tencent](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800388.pdf#page=7) advertising space competes with viewing time. On a marketplace it also competes with another listing on the same screen. If a shopper chooses an ad over a neighbour’s organic result, one seller wins a sale while the marketplace may still deliver just one order. Advertiser and marketplace margins require different controls.
+
+## Winning a repeat buyer
+
+I would separate first brand purchases, switches between sellers of the same brand and usual reorders. A small store needs margin after fees, returns, logistics and ads. I would use settlement for delivered orders instead of listing visits.
+
+{{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/contraste-economico.html", anim_shell="on") }}
+
+At 7,700 orders the gain is $10,200. If two thousand would arrive without ads, 5,700 are incremental and the loss is $1,800. Accurate click attribution can coexist with a campaign the seller would prefer to stop.
+
+## The audience held out
+
+I would reserve eligible shoppers before bidding. I would check whether excluded budget drives higher bids for everyone else and retain spend per person. A change in auction price can explain part of the result even at identical purchase propensity.
+
+## The Saturday stockout
+
+When a campaign clears the warehouse, comparison shoppers lose the opportunity to buy on Sunday. I would repeat with sufficient stock and report separately the value of earlier cash when all available units already sell.

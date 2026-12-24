@@ -4,7 +4,7 @@ seo_title: Grupo México · Rail and terminal dwell time
 description: How Grupo México uses AI to assemble trains and what the average 21.6 hours that wagons spent in terminals in 2025 can tell us.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,10 @@ To assess a proposal I would preserve the set of cars available when someone mad
 
 I would also distinguish the constraints the operation already has to satisfy from customer preferences. I would compare only alternatives the railway team considered feasible. Within that set I would measure waiting time, missed connections and the number of moves required to prepare the departure.
 
+[GMéxico Transportes lists cutting terminal time](https://gmxt.mx/wp-content/uploads/2026/04/reporteAnual_GMXT_2025_12.pdf#page=22) among its objectives. Even the choice of cars entering the average matters across railways. In a [historical series Union Pacific prepared for the US regulator](https://www.up.com/cs/groups/public/%40uprr/%40newsinfo/documents/up_pdf_nativedocs/ep724-stb-data-spreadsheet.pdf.pdf#page=1), dwell excludes cars on run-through trains. The same sheet calculates speed net of intermediate terminal time. Those conventions are useful questions to put to the Mexican figures without assuming identical calculations.
+
+Suppose eighty cars stop in a yard for a day while twenty pass through without waiting. The average across all cars is 19.2 hours. Across stopping cars it is 24. Now let forty pass straight through while the same eighty still wait a day. The first figure drops to 16 hours. Nothing has changed for someone waiting for a stationary car. I would ask sales which customers gained a direct service and yard management what happened to the cars they still have to sort.
+
 ## What it costs to prioritise the car that arrived first
 
 **A 5Sigmas example.** In the opening yard, car A has been waiting eleven hours and has another departure in two hours. Car B has just arrived and its next alternative leaves in twenty hours. Both can take the one available space. If A goes, the two cars will accumulate 31 hours of waiting between them. If B goes, they will accumulate thirteen. The difference is eighteen hours.
@@ -79,3 +83,19 @@ Suppose selecting B delays thirty cars by twenty minutes each. That adds ten hou
 I would look for yards with different deployment dates and compare periods with similar loads, routes and train frequency. For each recommendation I would record whether the person in charge accepted it, whether they changed it and what information prompted the change. I would include cars still waiting at the end of the shift. Excluding them would allow a yard to improve the average by dispatching the easiest units first.
 
 My main outcome would be cost per freight car delivered within the promised time. Alongside it I would track waiting time for the slowest shipments and additional switching at subsequent yards. A decision that looks excellent at one terminal can simply move the problem to another. The test ends when the customer receives the freight.
+
+## The locomotive waiting for the last wagon
+
+The driving system at [GMéxico Transportes](https://www.wabteccorp.com/digital-intelligence/energy-management/trip-optimizer) acts during the journey. Train formation happens earlier. If a consist leaves late and recovers time by burning more fuel, both systems can report gains on their own screens while combined economics deteriorate. I would follow the service from its first incoming wagon to destination.
+
+## When a leased wagon can be returned
+
+Shorter dwell releases scattered hours. A lease may require returning whole wagons for a minimum number of days. I would count days actually removed from invoices and account separately for capacity used for new services.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/contraste-economico.html", anim_shell="on") }}
+
+The 1,200-day threshold equals forty wagons for thirty days. Returning just thirty yields 900 days and a $22,500 shortfall. Remaining capacity needs another use earning margin.
+
+## The half-empty departure
+
+The planner would record freight left behind and the next available service. I would compare cost per tonne delivered on time, empty mileage and destination penalties. A punctual departure can destroy value if it requires another service that afternoon.

@@ -4,7 +4,7 @@ seo_title: CXMT · ¿Cuánta batería cuesta resumir una reunión en el móvil?
 description: CXMT comunicó un 20 % menos de potencia en pruebas de memoria LPDDR6. Un resumen de voz sirve para calcular cuánto podría ganar la batería del móvil.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -82,3 +82,19 @@ Supongamos que la respuesta tarda diez segundos y que en cuatro de ellos el proc
 Repetiría la misma colección de reuniones en dos equipos comparables, con idéntico modelo, ajustes, brillo y longitud máxima de respuesta. Verificaría que ambos funcionan sin conexión. Alternaría el orden de las pruebas, partiría de la misma temperatura y separaría el tiempo hasta la primera palabra del que lleva completar el resumen. Una segunda ronda con varias reuniones seguidas mostraría si el teléfono pierde velocidad al calentarse.
 
 Mediría la energía de todo el dispositivo y comprobaría si cada resumen conserva los acuerdos, los responsables y los plazos. Incluiría la energía de los intentos fallidos y de las repeticiones antes de dividir por el número de resúmenes aceptados. Si hubiera que cambiar también el procesador, atribuiría el resultado al conjunto. ¿Cuántas reuniones más se podrían resumir con una carga, manteniendo la misma fidelidad a lo que se acordó?
+
+## Dónde termina el contador
+
+En el programa de eficiencia de [TSMC](https://esg.tsmc.com/en-US/articles/371), la frontera de medida puede ser un subsistema de la fábrica. En el teléfono de un comprador de CXMT la batería alimenta varios componentes al mismo tiempo. Para traducir la potencia de una memoria en autonomía pediría el intervalo durante el que permanece activa, el trabajo que completa y el consumo de la aplicación cuando deja de solicitar datos.
+
+## El coste de homologar otro componente
+
+Imaginemos que un fabricante necesita adaptar el diseño, repetir ensayos de autonomía y mantener dos configuraciones de software. Recupera la inversión únicamente con los teléfonos que finalmente utilizan la nueva memoria. Una reserva de capacidad del proveedor o un pedido cancelado no amortizan por sí solos el diseño.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cxmt/contraste-economico.html", anim_shell="on") }}
+
+Con 240.000 equipos quedan 120.000 yuanes. Si una actualización obliga a repetir la homologación por 150.000, el proyecto pierde 30.000. El contrato de soporte importa tanto como el descuento por volumen cuando la vida comercial del terminal es corta.
+
+## Qué pedir al fabricante del teléfono
+
+Ingeniería repetiría las pruebas con el mismo nivel de brillo y almacenamiento disponible. Producto comprobaría la calidad de los resúmenes sin saber qué memoria ejecutó cada prueba. Para compras conservaría la dispersión entre unidades físicas. Una diferencia pequeña entre medias deja de ser decisiva si cambia de signo al repetir el ensayo en otra partida.

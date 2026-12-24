@@ -4,7 +4,7 @@ seo_title: ICBC · Qué significa hacer el trabajo anual de 55.000 personas
 description: ICBC estima el trabajo de sus aplicaciones de IA en años de dedicación. Una consulta en una sucursal muestra cuánto importa el tiempo de revisión.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -77,6 +77,10 @@ Para medir la capacidad del banco de corregir ese error cronometraría el recorr
 
 Esa segunda prueba importa. Eliminar toda referencia al documento viejo podría arreglar una solicitud reciente y estropear la revisión de otra anterior. Con centenares de aplicaciones que comparten información, una mejora reutilizable es que cada respuesta indique qué versión consultó y a qué fecha se aplica.
 
+[ICBC ya describía un modelo de atención conjunta de personas y máquinas](https://www.icbc-ltd.com/icbc/en/newsupdates/icbc%20news/IntelligentServicesofICBCOutletsImproveAcrosstheBoard.htm) al explicar la transformación de las sucursales y las gestiones de transferencias y remesas. Por tanto, en la comparación histórica tomaría como referencia lo que podía hacer el empleado con las herramientas de aquel momento. Reconstruir una oficina de papel para calcular el ahorro actual concedería al último asistente los beneficios de varios proyectos.
+
+Para repartir el presupuesto mediría el tiempo hasta localizar la norma por el buscador anterior y hasta confirmar la respuesta sugerida por el nuevo sistema. Si ambos tardan lo mismo en las consultas habituales, investigaría los turnos en que falta la persona más experimentada. Reducir la dependencia de esa persona puede cambiar el horario de una oficina aunque apenas mueva la media del banco.
+
 ## Del tiempo bruto a las horas disponibles
 
 **Ejemplo de 5Sigmas.** En mil expedientes mensuales, localizar una norma y ordenar los documentos consume seis minutos por expediente. Son cien horas. Con el asistente, comprobar la sugerencia exige dos minutos por expediente. Además, cien expedientes requieren una corrección adicional de diez minutos. La revisión ordinaria cuesta unas 33 horas y las correcciones otras 17. El equipo recupera cincuenta de las cien horas iniciales.
@@ -88,3 +92,23 @@ Si las correcciones afectasen a trescientos expedientes, consumirían cincuenta 
 La oficina puede utilizar cincuenta horas disponibles para tramitar más solicitudes, reducir retrasos o dedicar más tiempo a los casos difíciles. Para elegir entre esas explicaciones miraría el número de expedientes terminados, la espera del cliente y los errores que obligan a reabrir una operación. Los tres indicadores pueden cambiar aunque la nómina de la oficina permanezca igual.
 
 La cifra de 55.000 personas permite hacerse una idea del volumen que ICBC atribuye a sus sistemas. Para evaluar la siguiente inversión pediría un dato mucho más pequeño. De cada hora que el asistente dedica a consultar documentación, ¿cuántos minutos quedan disponibles después de verificar la respuesta y resolver las incidencias que provoca?
+
+## Qué comprar con las horas dispersas
+
+El presupuesto plurianual de [Mizuho](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=54) ofrece una manera de plantear la pregunta inversa. En lugar de empezar por cuántas personas equivalen al trabajo realizado, empezaría por el servicio que el banco quiere ofrecer y lo que costaría cubrirlo sin herramientas nuevas. Un equipo de especialistas que centraliza consultas puede aprovechar huecos que una sucursal aislada no consigue reunir.
+
+## La hora que se puede contratar fuera
+
+Seleccionaría una sola tarea para la que existen facturas de refuerzo temporal. Mantendría la misma fecha de corte y complejidad de expedientes en las dos campañas. El beneficio en caja aparecería en el pedido de horas firmado con el proveedor. En las oficinas sin refuerzo externo estudiaría la espera de los clientes por separado.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icbc/contraste-economico.html", anim_shell="on") }}
+
+A 1.250 horas quedan 62.500 yuanes. Si el contrato obliga a pagar un mínimo que solo permite cancelar 800, el resultado cae a una pérdida de 50.000. La fecha para revisar el proyecto coincidiría con la renegociación de ese mínimo.
+
+## El mismo expediente en tres aplicaciones
+
+Una aplicación puede extraer los datos, otra redactar el escrito y una tercera comprobarlo. Si cada equipo declara como ahorro todo el tiempo que antes exigía el expediente, el banco contabiliza tres veces la misma hora. Finanzas mantendría un único registro por gestión y repartiría el ahorro después de medir el recorrido completo.
+
+## La siguiente oficina que incluiría
+
+Elegiría una oficina con demanda irregular y otra donde siempre hay cola. Las mismas horas liberadas pueden reducir pagos a terceros en la primera y aumentar capacidad en la segunda. Pedir a ambas idéntica reducción de gasto induciría a descartar un uso valioso en la oficina más ocupada.

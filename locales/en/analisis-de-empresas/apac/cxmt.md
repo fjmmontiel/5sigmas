@@ -4,7 +4,7 @@ seo_title: CXMT · Mobile memory and energy use
 description: CXMT reported a 20% power reduction in LPDDR6 tests. A meeting summary illustrates how that could translate into longer phone battery life.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -65,3 +65,19 @@ Suppose the answer takes ten seconds and the processor spends four of them just 
 I would run the same set of meetings on two comparable devices with identical models, settings, brightness and output limits. I would verify that both work offline. I would alternate the order of the tests, start at the same temperature and separate time to first word from time to completion. A second round of consecutive meetings would show whether the phone slows down as it heats up.
 
 I would measure the energy used by the entire device and check whether each summary preserves decisions, owners and deadlines. I would include the energy from failed attempts and retries before dividing by the number of accepted summaries. If the processor also had to change, I would attribute the result to the combined system. How many more meetings could one charge cover while capturing the decisions just as faithfully?
+
+## Where the meter stops
+
+In the efficiency programme at [TSMC](https://esg.tsmc.com/en-US/articles/371), the measurement boundary can be one factory subsystem. In a CXMT customer’s phone, the battery powers several components at once. Translating memory power into battery life requires its active interval, work completed and application consumption once it stops requesting data.
+
+## Qualifying another component
+
+Imagine a manufacturer adapting a design, repeating battery tests and maintaining two software configurations. Only phones ultimately using the new memory recover the investment. Reserved supplier capacity or cancelled orders alone cannot pay for the design.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cxmt/contraste-economico.html", anim_shell="on") }}
+
+At 240,000 units the surplus is 120,000 yuan. If an update forces another qualification costing 150,000, the project loses 30,000. Support terms matter as much as volume discounts on a handset with a short commercial life.
+
+## What to ask the handset maker
+
+Engineering would repeat tests at identical brightness and available storage. Product would assess summaries without knowing which memory ran each test. I would retain variation across physical units for procurement. A small average gap becomes less decisive if its sign reverses on another batch.

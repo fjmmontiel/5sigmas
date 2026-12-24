@@ -4,7 +4,7 @@ seo_title: Banco do Brasil · De 40 a 4 minutos para contratar divisas
 description: Banco do Brasil comunica que ha pasado de 40 a 4 minutos para contratar divisas. Qué hace el agente de IA y qué validan los especialistas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,20 @@ Imaginemos diez operaciones consecutivas con todos los documentos en orden. A 40
 
 {{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/serie.html", anim_shell="on") }}
 
+## La plataforma que ya tenía el exportador
+
+La [Central de Câmbio del banco](https://www.bb.com.br/site/moeda-estrangeira/cambio-online/) permite a empresas solicitar cotizaciones, contratar operaciones y seguir pagos internacionales y créditos de comercio exterior. También hay [atención especializada por varios canales](https://www.bb.com.br/site/pro-seu-negocio/comercio-exterior/unidades-de-consultoria-em-cambio-e-comercio-exterior/). El comprador del proyecto de IA tiene por tanto un punto de comparación real. Puede tomar una solicitud que ya entraba por el autoservicio y medir qué ocurre cuando los documentos dejan de pasar por una primera lectura manual.
+
+Imaginemos una factura de cien mil dólares que el importador liquida en dos pagos. El primer envío de documentos prepara una operación por sesenta mil. En el segundo, un sistema que recuperase otra vez el total de la factura podría convertir cuarenta mil pendientes en cien mil aparentes. El especialista necesitaría a la vista la factura original, el primer contrato y la cantidad ya aplicada. El dato que cambia la operación vive en la relación entre documentos.
+
+Haría una prueba con tres grupos de idéntico tamaño. El primero incluiría facturas de proveedores recurrentes con un solo vencimiento. El segundo introduciría pagos parciales. El tercero añadiría rectificaciones con el mismo número comercial. Para cada uno publicaría cuántos minutos estuvieron los documentos esperando y cuántos ocupó el especialista. Un lote grande de facturas sencillas puede bajar el promedio mientras el trabajo más caro se acumula en el tercer grupo.
+
+Pasar de cuarenta a cuatro minutos ahorra 36 de reloj. En cien solicitudes serían sesenta horas acumuladas. Con diez expedientes en paralelo y una persona revisándolos por turnos, esas sesenta horas pueden transcurrir en una fracción de jornada. Para ponerles precio pediría el registro de actividad por persona y comprobaría si el banco pudo atender otro contrato antes del cierre.
+
+[La oferta del banco para exportadores](https://www.bb.com.br/site/pro-seu-negocio/comercio-exterior/vendas-para-o-exterior/) incluye anticipos vinculados a ventas de mercancías o servicios antes o después del embarque. Eso permite plantear un caso en que el valor de treinta y seis minutos depende casi por completo de la hora de la consulta. El exportador que ya tiene los fondos puede apreciar la comodidad. El que espera un abono para cerrar su jornada necesita saber qué parte del recorrido se ha acortado.
+
+Mediría por separado la contratación y la disponibilidad de los fondos para operaciones con documentación completa al empezar. En aquellas que cruzan el cierre de la jornada conservaría además el día en que la empresa pudo disponer del dinero. Si el avance se limita a la firma, el responsable comercial todavía puede defender un ahorro de trabajo administrativo. La reducción del coste de financiación exigiría comprobar el segundo reloj.
+
 ## El expediente que vuelve
 
 Si una factura necesita corrección y el cliente tarda media hora en reenviarla, cuatro minutos de proceso se convierten en 34 de espera total, incluso antes de contar una segunda revisión. El ejemplo ilustra por qué mediría también las solicitudes incompletas.
@@ -66,3 +80,23 @@ Si una factura necesita corrección y el cliente tarda media hora en reenviarla,
 {{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/espera.html", anim_shell="on") }}
 
 De cada cien solicitudes recibidas antes del cierre, ¿cuántas logra validar el banco ese mismo día y cuántas quedan para el siguiente?
+
+## El documento que llega antes del cierre
+
+El borrador de crédito de [China Construction Bank](https://en.ccb.com/eng/attachDir/2026/04/2026042717182397306.pdf#page=98) y el agente de divisas del banco brasileño trabajan antes de una validación. En divisas la cotización puede dejar de estar disponible mientras se revisa el expediente. Registrar solo la velocidad de lectura omitiría cuántos clientes tuvieron que aceptar otra oferta al terminar.
+
+## Qué cambia al conservar la cotización
+
+El efecto del tipo de cambio puede favorecer al comprador o perjudicarlo. Para valorar el proceso empezaría por el coste más verificable de preparar otra oferta y contactar de nuevo. Mantendría separados los cambios de precio que obedecen a condiciones del mercado y los que exige una modificación del importe.
+
+{{ include_html("snippets/analisis-de-empresas/latam/banco-do-brasil/contraste-economico.html", anim_shell="on") }}
+
+A 260 ofertas quedan 7.200 reales. Sesenta repeticiones por facturas modificadas después de presentar la primera solicitud agotarían ese margen si se hubieran contado como evitables. La empresa que envía el documento también controla parte del plazo.
+
+## La cola del especialista
+
+Reservaría una franja anterior al cierre con especialistas disponibles y otra comparable con el turno habitual. Si los expedientes llegan antes pero se firman juntos al final, ajustar los turnos puede recuperar más operaciones que acelerar de nuevo la lectura.
+
+## Cómo reconocer un cliente recurrente
+
+Seguiría a la misma empresa durante varias operaciones. Si después de la primera aprende a entregar los documentos en el orden esperado, parte de la mejora puede proceder de unas instrucciones más claras. Las probaría también con clientes nuevos antes de pagar por otra automatización.

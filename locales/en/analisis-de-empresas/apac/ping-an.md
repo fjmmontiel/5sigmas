@@ -4,7 +4,7 @@ seo_title: Ping An · Which part of a claim takes one minute?
 description: Ping An settled 59% of life claims through its fast service in 2025. Which part of the process does the insurer’s one-minute claim cover?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -50,6 +50,10 @@ Ping An combines image recognition, external data connections and AI-assisted re
 
 {{ include_html("snippets/analisis-de-empresas/apac/ping-an/via.html", anim_shell="on") }}
 
+An interim figure helps trace the series. In [the first half of 2025](https://group.pingan.com/resource/pingan/IR-Docs/2025/pingan-interim25-results.pdf#page=59) Ping An was already reporting 59% of life claims settled through the fast service. A full year with the same rounded proportion can conceal very different months. To see whether the service reached harder cases I would request new cases for each half by benefit type and number of documents required.
+
+In [a 2024 communication](https://group.pingan.com/media/news/2024/pingan-co-hosts-fintech-forum.html) the company cited average settlement of 7.4 minutes and ten seconds for the fastest payment. The record describes what happened once. A family submitting a document late in the day also cares whether a request for clarification sends the file to the back of the queue. I would ask for the end of the first review and the time of actual credit before comparing those 7.4 minutes with the advertised minute for review.
+
 ## The wait that moves to the rest of the queue
 
 **A 5Sigmas example.** Imagine a hundred claims. To make the calculation easy, exactly 59 follow the fast route. Assume each releases ten minutes of staff time and the other 41 take twelve additional minutes each to reconcile discrepancies. The first route releases 590 minutes. The second consumes an extra 492. That leaves 98 minutes across the entire group, slightly less than a minute per incoming claim.
@@ -69,3 +73,19 @@ An automated reader can correctly extract the name on one document and find a di
 The cost would include external checks, corrections and reopened claims as well as the initial reading. If review time fell but requests for documents already submitted increased, I would revisit that step before expanding the service. Fewer repeated requests and a shorter wait for payment without an increase in corrections would provide two consistent signs of improvement.
 
 Back to Monday. I would record first contact, receipt of the final document, completion of review and payment. If families still wait until Wednesday to assemble the paperwork, the most valuable improvement might be identifying the missing document on Monday. How many second requests for paperwork could be avoided?
+
+## The detail a family already supplied
+
+At [China Life](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500933.pdf#page=25) a person can report a claim by voice. A fast route like Ping An’s raises a further question. If a relative made the initial report and documents later arrive from another account, which work can the insurer retain? That depends on who reported, who may see the file and who receives payment.
+
+## What reusing a document is worth
+
+I would compare two routes out of fast processing. In one the reviewer receives extracted fields and provenance. In the other the reviewer starts over from originals. Savings exist only where the second team can verify and reuse earlier work.
+
+{{ include_html("snippets/analisis-de-empresas/apac/ping-an/contraste-economico.html", anim_shell="on") }}
+
+At 390 files the net gain is 6,300 yuan. If checking extraction costs another twenty per file beyond planned work, it consumes 7,800 more. Families can get quicker answers while operations lose money.
+
+## The missing beneficiary
+
+The benefits lead would review cases with multiple beneficiaries. A first transfer does not complete the entire claim. I would measure time to each payment and resolution of the final discrepancy. If only the first payment moves earlier, I would tell customers exactly that and display the balance outstanding.

@@ -4,7 +4,7 @@ seo_title: Bank of China · The code still in use a month later
 description: Bank of China measures how much suggested code developers accept. Review and subsequent fixes change how much time the team actually saves.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -54,6 +54,18 @@ Take four suggestions of two, three, five and ninety lines. If the team accepts 
 
 The report also records a 13.4% year-on-year fall in average project delivery time. That figure appears in the discussion of changes to technology project management. The bank also describes cloud migrations and infrastructure improvements. To attribute part of the decline to the assistant I would look for projects of similar complexity and initial duration and establish when each team started using it. [Project delivery and infrastructure changes](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
 
+## What Google measured between builds
+
+In an [internal completion study](https://research.google/blog/ml-enhanced-code-completion-improves-developer-productivity/), Google reported a 6% reduction in iteration time between builds and tests for single-line completion. It used a control group and reported 90% confidence. The same account separately describes code generation measured in characters. These measures can be observed together without expecting them to match.
+
+For Bank of China I would ask for suggestions displayed and those staff actually had time to read. If an interface change cuts suggestions from a hundred to fifty while preserving thirty acceptances, the rate rises from 30 to 60% with no more work incorporated. If those thirty were the useful ones, avoiding fifty interruptions may still help. I would check task duration.
+
+The Google figure informs measurement design. Applying it to bank users would assume the same tools, tasks and build cycles. I would keep each team’s result tied to its own application for budgeting.
+
+Even teams counting acceptances can differ on the unit. [GitHub defines its code completion acceptance rate](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/interpret-copilot-metrics) over suggestions offered. That definition suggests a test for the bank without assuming which provider it uses. Two teams each accept ten suggestions. The first saw twenty and the second a hundred. One rate is 50% and the other 10%.
+
+If nine changes from the second team survive into the next month and only four from the first remain in use, ranking by retained changes reverses the order. I would also check whether the first team was working on a temporary migration. A retention metric without context can discount the project’s best temporary code.
+
 ## Review takes time too
 
 In the transfer example, suppose writing the change takes twenty minutes less and the team needs fifteen extra minutes to review the result. That leaves five minutes saved. If fixing the rounding issue later takes half an hour, the change will have required twenty-five more minutes of work than the previous method.
@@ -65,3 +77,21 @@ I would compare similarly difficult tasks within the same teams, randomly assign
 {{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/mes.html", anim_shell="on") }}
 
 A suggestion may survive unchanged because it solves the problem well or because nobody has touched that screen since. That is why I would check that tests also cover unusual amounts and currencies. If month-end came tomorrow, how many transfers could the code we approve today process correctly?
+
+## A small change reaching a hundred branches
+
+The work on meeting records at [Mizuho](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53) offers a useful distinction for engineering. Correcting a sentence before distribution costs little. In software, a rounding rule copied to a hundred branches may require reconciling balances even if one line fixes it. I would prioritise review by the operation affected.
+
+## The price of reserving review capacity
+
+A bank can fund a licence per developer or buy specialist review slots for the teams producing the most changes. Suppose both groups already have the assistant. One also receives protected review time. The question becomes whether the second investment prevents changes missing the weekly release window.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/contraste-economico.html", anim_shell="on") }}
+
+At 150 cases my spending ceiling would be 60 000 CNY in total. If each case is worth half as much as expected, recovering 48 000 CNY takes 240 cases. That difference matters when negotiating a fixed fee.
+
+I would exclude artificial splits and group fixes to the same defect. I would also check whether specialists stopped serving other teams. Moving a task to another queue frees no budget.
+
+## The month-end test
+
+The business owner would set expected amounts for transactions spanning month-end. Someone other than the author would review the examples before seeing generated code. I would compare the first real close with the previous version on identical inputs. An unexplained difference would keep the new rule out of other branches even if it passed every test written by the assistant.

@@ -4,7 +4,7 @@ seo_title: Petrobras · A picture of the seabed that arrives on Monday
 description: The first phase of the Mero project covered 222 km². How to distinguish a faster image from an earlier decision by the team using it.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -73,3 +73,19 @@ I would assemble several past decisions for which the data available at the time
 I would first count the updates that arrive in time. Within that group I would distinguish those that change a decision, those that confirm a choice and those that prompt a request for more information. Then I would compare the costs of new actions and those avoided and include maintenance of the network and the specialists’ time.
 
 The most useful information for another investment on the seabed would be a list of decisions that changed because the image was available before the plan closed. A single important decision can justify many weeks of observation. To explain what it was worth, someone also needs to keep the plan the team would have followed that Monday without it.
+
+## Imaging the same spot again
+
+Seismic acceleration reported by [PetroChina](https://www.petrochina.com.cn/ptr/xhtml/images/shyhj/2025esgen.pdf#page=151) separates processing time from the interval between observations. At Mero reservoir evolution matters. Another image computed in an hour from identical data may improve interpretation. A comparable later observation may reveal physical change. I would value these outputs separately.
+
+## The price of changing a survey
+
+A permanent system can change contracted service schedules. I would compare acquisition days actually cancelled with sensor upkeep and data review. Days reassigned to broader coverage buy new information and need their own decision case.
+
+{{ include_html("snippets/analisis-de-empresas/latam/petrobras/contraste-economico.html", anim_shell="on") }}
+
+Twenty-six days leave $360,000. If capacity commitments still require paying eight, effective savings fall to $1.08 million. Renegotiating those commitments could change when installation starts paying.
+
+## What changed on Monday
+
+Geophysics would retain the earlier interpretation, comparable coverage and uncertainty in the difference. Asset staff would record the changed decision and when equivalent information would have arrived under the previous survey schedule. If both precede the same meeting, I would examine decision quality.

@@ -4,7 +4,7 @@ seo_title: China Mobile · Counting the same fault twice
 description: China Mobile links data from shops, call centres and field teams. How to test whether AI prevents a second call about the same broadband fault.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -50,6 +50,10 @@ On 21 July 2025 the company launched ten service commitments. By late December i
 
 Consider the router again. If the engineer returns tomorrow and replaces a damaged cable, the fault will eventually be resolved. The customer has already made two calls. If the calls received different codes, the second might even appear as a fresh incident. An audit should check how records are linked before comparing teams.
 
+In [its 2024 report](https://www.chinamobileltd.com/sc/ir/reports/sd2024_ashare.pdf#page=34), China Mobile explained that 10080 received complaints about issues left unresolved elsewhere, including 10086 and stores. It also described using semantic recognition on call records to identify possible subscription disputes. The first channel leaves a useful trace of unresolved issues. The second may surface a disagreement before the customer decides to complain.
+
+That distinction changes how to read an increase in complaints. A city adopting early detection might uncover more cases during the first month. I would group cases by first incident date and count how many require the customer to intervene again within thirty days. If detections rise while those interventions fall, curtailing the search on the strength of the first month’s headline figure would be premature.
+
 ## A trial on the hotline
 
 Take two groups of a thousand comparable faults, assigned at random. Both teams see the same work orders. One also gets the automated summary. Count lines whose owners call again about the same fault within seven days and check a sample for restored connectivity. That helps distinguish a satisfied customer from someone who has given up trying.
@@ -59,3 +63,25 @@ Take two groups of a thousand comparable faults, assigned at random. Both teams 
 Suppose 180 lines generate a second call in one group and 150 in the other. The difference is 30 lines per thousand, or three percentage points. At one additional six-minute call per line, three hours of agent time would be at stake. Spending an extra eleven seconds reviewing each summary during the thousand initial calls would use slightly more than that.
 
 There is still the home visit to consider. Avoiding an unnecessary trip might justify the extra effort. How many duplicate work orders disappear, and how many households get back online sooner?
+
+## The address where two services fail
+
+The leak reports examined by [Sabesp](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) illustrate several callers describing one event. The opposite also happens on a home network. A neighbourhood outage and a damaged router can coincide at one address. Joining both tickets by address and time could conceal an outstanding repair once the first closes.
+
+## The cost of sending an engineer back
+
+I would distinguish three diary states. Cancelling before routing frees a useful slot. Cancelling while the engineer is travelling saves only work at the home. A return trip consumes two journeys. The budget counts only full visits genuinely avoided.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-mobile/contraste-economico.html", anim_shell="on") }}
+
+Avoiding 340 visits leaves 3,200 yuan. Forty additional trips at the same cost exhaust the gain. I would follow addresses through a billing cycle to find returns even if customers changed channel.
+
+## Who can split two merged tickets
+
+The area lead would keep both original identifiers and the reason for merging them. Support could reopen one without reactivating the entire outage. I would check restoration in a sample of silent households. Customers who stop calling provide the least information to the classifier.
+
+## The coverage decision
+
+In dense neighbourhoods another home on the same street can fill the gap. On rural routes avoided mileage can matter more than minutes. I would choose the next area using cost per resolved order and distance travelled by route type.
+
+I would also keep a separate group for callers routed directly to a person. [In 2023 China Mobile already described this access for older customers on 10086](https://chinamobileltd.com/en/esg/sd/2023/05.pdf#page=4). Expanding direct access could leave the assistant with a simpler mix of enquiries. I would publish both trends alongside the combined result, keeping people who never reached automation in the calculation.

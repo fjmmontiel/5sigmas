@@ -4,7 +4,7 @@ seo_title: Tencent · El anuncio que interrumpe el mejor minuto
 description: Cómo usa Tencent la IA para colocar anuncios y por qué el margen de un episodio depende también de cuántas personas vuelven a ver el siguiente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -53,6 +53,10 @@ Los servicios de valor añadido, donde entran los juegos y las redes sociales, a
 
 Los servicios de marketing representaron el 19,3 % de la facturación de 2025. Un año antes habían generado 121.374 millones de yuanes. El aumento de 23.599 millones equivale al 25,8 % del incremento de ingresos de todo el grupo. Por cada cien yuanes adicionales que entraron en Tencent, alrededor de veintiséis procedieron de este negocio. Esa contribución se calcula con las diferencias entre los dos ejercicios. No identifica qué parte se debe a la IA.
 
+En [la presentación del tercer trimestre de 2024](https://static.www.tencent.com/uploads/2024/11/13/ccffd154b896b6c3e1ae65c13b73761d.pdf#page=13), Tencent comunicó un crecimiento interanual superior al 60 % en los ingresos de marketing de Video Accounts. En la misma explicación relacionaba la mejora de los modelos de selección de anuncios con las posibilidades de completar transacciones dentro de Weixin. Una serie que empieza después de ese cambio ya incorpora parte de la nueva capacidad comercial.
+
+Para seguir el efecto en el tiempo pediría dos comparaciones. La primera mantendría fijo el grupo de anunciantes que ya podían completar una venta dentro de la aplicación. La segunda incorporaría cada trimestre las nuevas tiendas. Si solo crece la segunda, abrir la plataforma a más comercios puede explicar una parte importante del avance incluso con el mismo sistema de selección.
+
 ## Hay dos maneras de ganar más con los mismos espectadores
 
 Un editor puede mostrar más anuncios o conseguir más dinero por cada mil veces que los muestra. Ambas cosas pueden ocurrir a la vez. Tencent atribuyó el crecimiento anual de los servicios de marketing en 2025 al aumento de las impresiones y de los precios. Entre los factores que apoyaron los precios mencionó el uso de IA para elegir a qué público dirigir la publicidad, la creación de más anuncios por los anunciantes mediante IA y el mayor peso de campañas que llevan al usuario a destinos dentro de su propio ecosistema. [Tencent, explicación del crecimiento de 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800388.pdf#page=7).
@@ -90,3 +94,19 @@ Hay una precaución adicional. Si el cálculo de margen futuro ya incluye el val
 Asignaría a cada espectador una de las dos políticas de pausa durante varias sesiones. Evitaría cambiar su grupo en mitad de una serie. Mantendría la duración fija al empezar y probaría después otros tiempos, para distinguir si el efecto se debe al momento o a los segundos de espera. Incluiría las sesiones abandonadas antes de que termine el anuncio.
 
 Seguiría el margen por mil personas que inician el episodio, las que llegan al siguiente y las que vuelven durante la semana. Del lado del anunciante compararía compradores adicionales frente a un grupo sin exposición. La cifra que decidiría si conservar la nueva pausa sería cuánto margen adicional queda después de contar a quienes abandonaron la historia. Una interrupción rentable durante seis segundos puede salir cara el resto de la semana.
+
+## La audiencia que el anunciante ya tenía
+
+Una campaña en [Mercado Libre](https://knowledgehub.academy.mercadoads.com/engage) puede recibir crédito por una venta que habría llegado de todos modos. En Tencent esa discusión también afecta al editor del vídeo. El anunciante observa compras, el editor observa abandono y la plataforma cobra por la impresión. Una pausa colocada justo antes del desenlace puede parecer excelente desde la consola publicitaria aunque el espectador decida ver la siguiente entrega en otra aplicación.
+
+## El precio de conservar el siguiente episodio
+
+Probaría una política que reserva los últimos minutos para la narración. Sacrificaría ingresos de hoy y mediría los que recupera el mismo grupo de espectadores durante una semana. Mantendría separados los nuevos seguidores que llegaron por promoción externa.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tencent/contraste-economico.html", anim_shell="on") }}
+
+Si vuelven 14.000 personas más, quedan 20.000 yuanes. Con la mitad del margen por espectador, el resultado sería una pérdida de 15.000. Comprobaría qué inventario publicitario se vendió en los episodios siguientes antes de extrapolar una tasa de retorno.
+
+## La serie corta y el directo
+
+El editor marcaría las escenas donde una interrupción cambia el sentido y conservaría la última decisión. Una serie admite observar el siguiente episodio. En un directo mediría la vuelta a la misma señal y el tiempo hasta recuperar la acción. No trasladaría el precio de un retorno entre formatos sin observar qué publicidad se consiguió servir.

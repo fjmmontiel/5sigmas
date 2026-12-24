@@ -4,7 +4,7 @@ seo_title: Grupo México · Las 21,6 horas que un vagón pasa en la terminal
 description: Cómo aplica Grupo México la IA a la formación de trenes y qué explican las 21,6 horas que los vagones pasaron de media en las terminales en 2025.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -79,6 +79,10 @@ Para evaluar una propuesta guardaría la composición disponible cuando se tomó
 
 También distinguiría las restricciones que la operación ya exige cumplir de las preferencias del cliente. Solo compararía alternativas que el equipo ferroviario haya considerado viables. Dentro de ese conjunto mediría la espera de los vagones, las conexiones que se pierden y el número de movimientos necesarios para preparar la salida.
 
+[GMéxico Transportes incluye la reducción del tiempo en terminales](https://gmxt.mx/wp-content/uploads/2026/04/reporteAnual_GMXT_2025_12.pdf#page=22) entre sus objetivos. Al comparar operadores importa incluso qué vagones entran en la media. En una [serie histórica que Union Pacific preparó para el regulador estadounidense](https://www.up.com/cs/groups/public/%40uprr/%40newsinfo/documents/up_pdf_nativedocs/ep724-stb-data-spreadsheet.pdf.pdf#page=1), la permanencia excluye los vagones de trenes que atraviesan la terminal sin descomponerse. La misma hoja calcula la velocidad descontando el tiempo en terminales intermedias. Son criterios útiles para interrogar los datos mexicanos sin presuponer que se hayan calculado igual.
+
+Supongamos que en un patio paran ochenta vagones durante un día y otros veinte lo atraviesan sin espera. La media sobre todos da 19,2 horas. La media sobre los que paran da 24. Si ahora pasan cuarenta sin detenerse y los mismos ochenta siguen esperando un día, la primera cae a 16 horas. Para quien necesita el vagón estacionado nada ha cambiado. Preguntaría al equipo comercial qué clientes se beneficiaron del nuevo servicio directo y al del patio qué ocurrió con los vagones que aún debe clasificar.
+
 ## El coste de dar prioridad al vagón más antiguo
 
 **Ejemplo de 5Sigmas.** En el patio del inicio, el vagón A lleva once horas esperando y tiene otra salida en dos horas. El vagón B acaba de llegar y su siguiente alternativa sale dentro de veinte horas. Los dos pueden ocupar el único espacio disponible. Si sale A, entre ambos acumularán 31 horas de espera. Si sale B, acumularán trece. La diferencia es de dieciocho horas.
@@ -96,3 +100,19 @@ Supongamos que seleccionar B retrasa a treinta vagones en veinte minutos cada un
 Buscaría patios con fechas de implantación distintas y compararía periodos de carga, rutas y frecuencia de trenes similares. Para cada recomendación registraría si el responsable la aceptó, si la modificó y qué información motivó el cambio. Incluiría los vagones que quedaron esperando al terminar el turno. Excluirlos permitiría mejorar el tiempo medio despachando primero las unidades fáciles de mover.
 
 El resultado principal sería el coste por vagón entregado dentro del plazo comprometido. Lo acompañaría con la espera de los envíos más lentos y las maniobras adicionales en los patios siguientes. La decisión que parece excelente en una terminal puede limitarse a desplazar el problema a otra. La prueba termina cuando el cliente recibe la carga.
+
+## La locomotora que espera al último vagón
+
+El sistema de conducción de [GMéxico Transportes](https://www.wabteccorp.com/digital-intelligence/energy-management/trip-optimizer) actúa sobre el trayecto. La formación del tren se decide antes. Si una composición sale tarde del patio y recupera tiempo gastando más combustible, cada sistema puede mostrar una mejora en su propia pantalla y la cuenta conjunta empeorar. Seguiría el mismo servicio desde la recepción del primer vagón hasta el destino.
+
+## Cuándo se puede devolver un vagón alquilado
+
+Una reducción de permanencia libera horas dispersas. El contrato de alquiler puede exigir devolver vagones completos durante un mínimo de días. Convertiría las horas a días realmente cancelados en la factura y dejaría aparte la capacidad que se destinó a nuevos servicios.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/contraste-economico.html", anim_shell="on") }}
+
+El umbral de 1.200 días equivale a cuarenta vagones durante treinta días. Si solo se devuelven treinta, quedan 900 días y faltan 22.500 dólares. El resto del tiempo liberado necesita otro destino que genere margen.
+
+## El tren que sale medio vacío
+
+El planificador registraría qué carga dejó esperando y el siguiente servicio disponible. Compararía coste por tonelada entregada a tiempo, kilómetros en vacío y penalizaciones de destino. Una salida puntual puede destruir valor si obliga a contratar un servicio adicional esa tarde.

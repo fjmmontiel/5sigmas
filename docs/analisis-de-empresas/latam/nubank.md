@@ -4,7 +4,7 @@ seo_title: Nubank · ¿Quién conserva el extracto cuando desconectas la IA?
 description: Qué puede consultar una IA externa en Nubank, cuándo hace falta confirmar un pago Pix y qué ocurre con los datos que ya recibió el proveedor.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -61,6 +61,14 @@ Para el pago asistido por Pix, el anexo describe un flujo distinto. El agente pu
 
 La diferencia se ve al volver al ejemplo del taxi. Consultar cargos anteriores para sumarlos entra en el ámbito de lectura. Pagar un nuevo trayecto a un establecimiento requiere otra decisión. Antes de conectar el asistente, comprobaría si una persona que solo pretende sumar gastos entiende qué otra información queda al alcance del permiso de consulta.
 
+## El alcance cambia según el conector
+
+La [guía de Nubank para conectar asistentes](https://nu-mcp.nubank.com.br/) delimita funciones por producto. En particular, describe para el conector oficial de Muse el inicio de compras por Pix en tiendas digitales con aprobación en la aplicación del banco. Esa descripción concreta no se puede trasladar automáticamente a cualquier proveedor que aparece en las condiciones generales.
+
+Para el equipo de atención prepararía una tabla de pruebas por proveedor, versión y fecha. En una columna anotaría qué permite el acuerdo y en otra qué opción vio realmente el usuario. Una persona puede tener acceso a la consulta de movimientos en una herramienta y encontrar solo la preparación de una compra en otra. La diferencia importa al explicar qué registros quedan disponibles para revisar una incidencia.
+
+En cada versión repetiría una cancelación antes de la aprobación. El comprobante del banco y el estado del pedido en la tienda tendrían que poder conciliarse incluso si el cliente ya cerró la conversación. Mediría el tiempo que requiere hacerlo sin solicitar al usuario una transcripción completa.
+
 ## Qué se puede comprobar después de desconectar
 
 Nubank señala que en el historial de acciones de la aplicación aparecen las consultas y el tipo de información que pidió cada agente. Ese historial permite revisar qué datos se consultaron en el banco. Para solicitar la eliminación de los que ya recibió el proveedor, las condiciones remiten al propio proveedor. [Historial de consultas](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=13) y [responsabilidad sobre los datos entregados](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=14).
@@ -72,3 +80,25 @@ Haría una prueba de comprensión con extractos ficticios. Antes de explicar los
 {{ include_html("snippets/analisis-de-empresas/latam/nubank/prueba.html", anim_shell="on") }}
 
 Imaginemos que de cien participantes noventa entienden que el acceso termina en ese momento, pero solo sesenta de esos noventa saben que el proveedor puede conservar datos anteriores. El resultado relevante para este ejercicio sería que sesenta de cien comprendieron las dos consecuencias. ¿Mejoraría esa cifra si la aplicación explicara el destino de los datos antes de la primera consulta?
+
+## La autorización que deja un rastro
+
+La prueba de compra comunicada por [Santander Chile](https://banco.santander.cl/saladecomunicacion/noticias/negocios/detalles/santander-y-visa-completan-en-latinoamerica-los-primeros-pagos-gestionados-integramente-por-agentes-de-ia) permite separar lo que el cliente pidió de lo que terminó pagando. Para el acceso a movimientos en Nubank hay un paso previo. La persona puede haber autorizado una consulta y olvidarse de cerrar el acceso después. Reconstruiría qué proveedor recibió el permiso, cuándo terminó y qué información explica el banco sobre las solicitudes anteriores.
+
+## Qué cambia al entregar un comprobante
+
+Compararía el mensaje habitual de desconexión con un comprobante que identifique el proveedor y la hora efectiva. Preguntaría al usuario si espera que desaparezcan las respuestas que ya obtuvo. Las dudas sobre datos anteriores seguirían un canal separado de las incidencias sobre nuevas consultas.
+
+{{ include_html("snippets/analisis-de-empresas/latam/nubank/contraste-economico.html", anim_shell="on") }}
+
+Con dos mil consultas se conservan 8.000 reales. Si quinientas se trasladan al proveedor a igual coste, desaparece la ganancia conjunta aunque el banco siga mostrando un ahorro. Separaría el coste de cada empresa del esfuerzo que sigue haciendo el cliente.
+
+## La respuesta que sigue apareciendo
+
+En una demostración con cuentas ficticias mostraría primero una respuesta guardada y después una petición nueva. El equipo de producto contrastaría las marcas de tiempo con el registro del banco. Que un dato antiguo siga en pantalla merece una explicación distinta de que se haya obtenido otro después de revocar el permiso.
+
+## El usuario que vuelve al mes siguiente
+
+Repetiría la prueba cuando la persona decide conectar otra aplicación. Comprobaría si distingue las relaciones activas de las antiguas y si puede atribuir cada respuesta a su proveedor. El éxito de una desconexión incluye saber qué relación permanece abierta.
+
+Hay un dato que permite conciliar esos registros sin conservar el diálogo. [El Banco Central do Brasil incluye el identificador de la transacción en la descripción del comprobante de Pix](https://bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf#page=16). En una prueba con dos pedidos de igual precio comprobaría que cada referencia de tienda acaba vinculada a la operación correcta. Si el pedido cancelado comparte importe con el aceptado, una pantalla que solo devuelve la cantidad puede aparentar que se cobraron los dos.

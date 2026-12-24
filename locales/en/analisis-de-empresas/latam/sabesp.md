@@ -4,7 +4,7 @@ seo_title: Sabesp · Two calls about the same leak
 description: Sabesp uses IBM Watson AI in its contact centre. Two calls about one leak illustrate how to measure the service each resident receives.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -81,3 +81,19 @@ I would compare areas with similar demand and network pressure. Within each area
 If repeat enquiries fall and work is completed just as quickly, there is a customer service benefit to value separately. If calls get shorter while visits to the wrong address increase, I would pause the rollout. To claim water savings I would also require the loss to stop sooner at comparable faults.
 
 I would follow each report until the field crew confirms the work and the resident gets a reply. How much time passes between giving the address once and knowing someone is dealing with the problem?
+
+## One shared fault and separate bills
+
+Channel integration at [China Mobile](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301523.pdf#page=43) suggests an approach for streets generating multiple reports. Combining trips still leaves each household needing an answer. Neighbours affected by one leak may regain service at different hours and need separate records. I would keep one works identifier and one per request.
+
+## The cost of returning to a street
+
+I would count inspections avoidable through a shared field report separately from return visits needed for unfinished work. The call centre can save an administrative check and still need a crew to fix another connection.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/contraste-economico.html", anim_shell="on") }}
+
+Avoiding 365 visits leaves 9,100 reais. Sixty-five trips reinstated to check other connections consume the surplus. One address can group several building entrances with separate supplies.
+
+## A closure residents can dispute
+
+Field supervisors would record which section they checked and when. Support would allow a linked request to stay open after the main job closes. I would examine later calls generating another job on the same pavement. Location differences help identify whether address capture needs improvement.

@@ -4,7 +4,7 @@ seo_title: Nubank · Who keeps your statement when you disconnect AI?
 description: What an external assistant can access at Nubank, when a Pix payment needs approval and what happens to data the provider has already received.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,14 @@ For assisted Pix payments the annex describes a different process. An agent can 
 
 The distinction becomes clear in the taxi example. Looking up past charges to add them together falls under data access. Paying a merchant for a new trip requires a separate decision. Before connecting the assistant, I would check whether someone who only wants to total expenses understands what else falls within the enquiry permission.
 
+## Scope depends on the connector
+
+[Nubank’s assistant connection guide](https://nu-mcp.nubank.com.br/) describes capabilities by product. For the official Muse connector it specifically describes initiating online purchases via Pix with approval in the bank app. That particular description cannot automatically be applied to every provider mentioned in the general terms.
+
+Support staff would maintain a test table by provider, version and date. One column would record what the agreement allows and another what the user actually saw. A person might have transaction lookup in one tool and only purchase preparation in another. That distinction determines which records support can use when investigating a problem.
+
+I would repeat a cancellation before approval on each version. The bank record and merchant order status should reconcile even after the chat closes. I would time resolution without asking for the full conversation.
+
 ## What can be checked after disconnecting
 
 Nubank says the app’s action history lists enquiries and the type of information requested by each agent. This lets users review which categories of data were accessed at the bank. For requests to erase data already received by the provider, the terms direct customers to that provider. [Enquiry history](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=13) and [responsibility for delivered data](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=14).
@@ -55,3 +63,25 @@ I would run a comprehension study with fictional statements. Before explaining t
 {{ include_html("snippets/analisis-de-empresas/latam/nubank/prueba.html", anim_shell="on") }}
 
 Suppose ninety of a hundred participants understand that access ends immediately, but only sixty of those ninety know the provider may retain earlier data. The result that matters for this exercise is that sixty people out of a hundred understood both consequences. Would that number rise if the app explained what happens to data before the very first enquiry?
+
+## What an authorisation leaves behind
+
+The purchase trial reported by [Santander Chile](https://banco.santander.cl/saladecomunicacion/noticias/negocios/detalles/santander-y-visa-completan-en-latinoamerica-los-primeros-pagos-gestionados-integramente-por-agentes-de-ia) separates what customers requested from what they paid. Access to Nubank transactions adds an earlier step. People may authorise a lookup and forget to disconnect. I would reconstruct which provider received access, when it ended and what the bank explains about earlier requests.
+
+## What a receipt changes
+
+I would compare normal disconnection messages with receipts identifying the provider and effective time. I would ask users whether they expect earlier answers to disappear. Questions on previous data would follow a separate path from incidents involving new requests.
+
+{{ include_html("snippets/analisis-de-empresas/latam/nubank/contraste-economico.html", anim_shell="on") }}
+
+Two thousand enquiries leave 8,000 reais. If five hundred shift to the provider at identical cost, combined gains disappear while bank savings remain. I would separate each firm’s cost from continuing customer effort.
+
+## The answer that remains visible
+
+Using fictional accounts I would show a stored answer followed by a new request. Product staff would compare timestamps with the bank record. Old information remaining on screen requires a different explanation from information newly retrieved after revocation.
+
+## Returning next month
+
+I would repeat the trial when someone connects another app. I would check recognition of active and previous relationships and whether each answer can be traced to its provider. Successful disconnection includes knowing which relationship remains open.
+
+One field can reconcile those records without retaining the dialogue. [Banco Central do Brasil includes a transaction identifier in its description of a Pix receipt](https://bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf#page=16). In a test using two orders for the same price I would check that each merchant reference ends up linked to the correct transaction. When a cancelled order has the same value as an accepted one, a screen showing only the amount may suggest both were charged.

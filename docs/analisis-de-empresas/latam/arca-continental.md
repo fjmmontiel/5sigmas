@@ -4,7 +4,7 @@ seo_title: Arca Continental · ¿Qué ve la cámara en la nevera?
 description: Arca Continental invirtió en Sensify. ¿Cuándo compensa cambiar la ruta comercial tras ver un hueco en la nevera de una tienda?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -88,3 +88,23 @@ Para el ensayo dejaría al responsable de la ruta la última decisión sobre los
 En la cuenta mensual incluiría instalación, sustituciones, comunicaciones, revisión de imágenes y tiempo comercial. Exigiría además que el beneficio se mantuviera al repetir la prueba en rutas menos densas. Si en zonas dispersas aumenta el kilometraje más deprisa que el margen, reservaría allí el aviso para una consulta remota y mantendría la secuencia de reparto.
 
 Compararía rutas semejantes con y sin los avisos, registrando la hora en que vuelve a haber bebida fría a disposición del cliente. ¿Cuántas veces bastó una llamada al tendero para resolver el problema antes de que llegara el camión?
+
+## La caja detrás de la nevera
+
+La recepción selectiva de [Walmex](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=23) actúa antes de que el producto llegue al estante. La cámara de Arca observa el otro extremo. Una nevera vacía puede coexistir con tres cajas calientes en el almacén. Enviar otra caja aumentaría inventario mientras la primera venta fría sigue dependiendo de que alguien rellene el equipo.
+
+## El margen de desviar la camioneta
+
+Separaría los avisos que puede resolver el tendero de aquellos que exigen reparto. En el segundo grupo mediría cajas adicionales vendidas antes de la visita prevista y restaría las que la ruta dejó de servir en otra tienda. La unidad de evaluación es la ruta completa.
+
+{{ include_html("snippets/analisis-de-empresas/latam/arca-continental/contraste-economico.html", anim_shell="on") }}
+
+Con 520 cajas quedan 5.400 pesos. Si las ventas de la semana siguiente caen en 150 cajas porque la tienda adelantó compras, las 370 restantes aportan 16.650. Haría el cierre después del siguiente ciclo de reparto.
+
+## El permiso del tendero
+
+Cada establecimiento acordaría qué avisos recibe, quién confirma la reposición y qué imágenes necesita conservar el distribuidor. Para evaluar adopción contaría encargados que respondieron durante varias semanas. Una foto impecable deja de ser útil para la ruta si el encargado dejó de mirar el teléfono.
+
+## El hueco reservado a otra marca
+
+Revisaría cambios del surtido pactado antes de clasificar un hueco. Si el comerciante sustituyó una referencia, el equipo comercial debe actualizar el plano. Reentrenar la cámara sobre una distribución caducada consolidaría el error.

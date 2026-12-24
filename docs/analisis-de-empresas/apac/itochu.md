@@ -4,7 +4,7 @@ seo_title: ITOCHU · El último saco decide la fecha de entrega
 description: ITOCHU compara plásticos, existencias y plazos con IA. Un pedido de cien sacos muestra qué debe verificar el vendedor antes de prometer una fecha.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -49,6 +49,24 @@ Un ensayo de temperatura ilustra el trabajo previo. Una ficha puede indicar el c
 
 El segundo límite es la fecha del inventario. Si dos delegaciones consultan a la vez el mismo almacén pueden ver los mismos cien sacos. Para pasar de propuesta a compromiso haría falta confirmar una reserva y su caducidad. Guardar la hora de consulta permite explicar por qué una recomendación correcta a las nueve dejó de ser viable a las diez.
 
+## Dos caminos para una carcasa usada
+
+En [el acuerdo con Daikin de julio de 2026](https://www.itochu.co.jp/en/news/press/2026/260709.html), ITOCHU prevé conectar la recogida de equipos comerciales de aire acondicionado usados con el reciclaje y la reincorporación de materiales a los productos. Los socios incluyen las resinas interiores y exteriores entre las familias que aspiran a recuperar progresivamente. Es un plan industrial que ampliaría la información necesaria para vender esos materiales.
+
+En [ARChemia](https://www.itochu.co.jp/en/csr/environment/pollution_prevention/index.html) aparece otra ruta. ITOCHU describe la colaboración para suministrar a Resonac una mezcla sólida de textiles y plásticos usados destinada a fabricar productos químicos, entre ellos amoniaco bajo en carbono. La expresión «plástico recuperado» podría devolver ambos proyectos en una búsqueda. Para quien necesita moldear una carcasa nueva son propuestas radicalmente distintas.
+
+Ninguno de esos anuncios demuestra que los proyectos utilicen el buscador. Los usaría para ensayar qué hace cuando el destino industrial importa más que la semejanza de los términos. Una respuesta útil excluiría la materia prima incompatible y permitiría al comercial explicar la exclusión a partir del documento de origen.
+
+## Cuánto dura una oferta
+
+{{ include_html("snippets/analisis-de-empresas/apac/itochu/contraste-economico.html", anim_shell="on") }}
+
+Una consulta de existencias caduca cuando otro vendedor se adelanta. Guardaría la hora de la consulta y la del compromiso del proveedor. Contaría cuántas ofertas se perdieron entre ambas y en qué referencias ocurre con frecuencia. Una integración para reservar durante unos minutos puede ganar más pedidos que una respuesta instantánea basada en inventario que sigue a la venta.
+
+El origen del material también puede formar parte del pedido. En 2023 [ITOCHU anunció con sus socios una prueba en tres tiendas FamilyMart de Tokio](https://www.itochu.co.jp/en/news/press/2023/230608.html) para seguir botellas desde el contenedor de recogida hasta su transformación en material o producto reciclado. El proyecto permite imaginar qué ocurre si la ficha de un plástico contiene todos los valores físicos solicitados y el cliente exige además una procedencia documentada.
+
+En la prueba del comercial reservaría dos ofertas con la misma resina y distinta documentación por lote. Si el certificado cubre ochenta sacos del pedido de cien, el coste relevante incluye completar los veinte pendientes con otra partida y comprobar que el cliente admite dos lotes. La mejor oferta por kilo podría dejar de ser la mejor oferta entregable.
+
 ## El precio de esperar seis días
 
 Volvamos al pedido inicial. Si se necesita el lote completo, la oferta de entrega única adelanta seis días la puesta en marcha. Imaginemos que cuesta 300 euros más y que cada día de espera supone 80 euros de coste evitable. Adelantar seis días vale 480 euros. El comprador conservaría 180 después del suplemento.
@@ -56,6 +74,12 @@ Volvamos al pedido inicial. Si se necesita el lote completo, la oferta de entreg
 {{ include_html("snippets/analisis-de-empresas/apac/itochu/espera.html", anim_shell="on") }}
 
 La ventaja desaparece si la planta tiene cuatro días de trabajo alternativo y solo pierde dos. En ese caso evitaría 160 euros y pagaría 300. Tampoco tendría sentido pagar la prima si los ochenta sacos iniciales bastan para mantener la línea ocupada hasta el día diez. La restricción del cliente puede valer más que un aumento de precisión en la estimación del transporte.
+
+## El capital que adelanta el intermediario
+
+También puede comprar el lote antes de recibir el pedido firme. Si adelanta 50.000 euros treinta días y financia la compra al 6 % anual simple, consume unos 247 euros de margen en un año de 365 días. Con una ventaja comercial de 180 euros, esa espera bastaría para perder dinero si el coste corre por cuenta del comerciante y la alternativa se cobra al contado.
+
+Son supuestos para negociar los plazos. Revisaría si el proveedor concede crédito, si existe anticipo del cliente y qué valor conserva el lote si aquel cancela. Una referencia estándar se puede vender a otro comprador. Un color desarrollado para una única carcasa puede terminar inmovilizado hasta la siguiente campaña.
 
 ## Dos generaciones de automatización
 
@@ -66,6 +90,10 @@ La [misma presentación](https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#p
 Dividir 2,27 millones entre 26.000 da unas 87 horas por usuario y año. Es una comprobación de orden de magnitud. La base de usuarios se midió en una fecha, los empleados pueden haberse incorporado en meses distintos y las horas dependen de la metodología interna. Ese promedio no indica qué ahorró el comercial de plásticos ni cuánto dejó de pagar la empresa.
 
 En otra aplicación, [ITOCHU describe la búsqueda de empresas para invertir](https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#page=25). Combina bases internas y datos externos para identificar candidatos, profundizar en el análisis y preparar documentación de aprobación. Ampliar el número de oportunidades examinadas puede incluso aumentar el trabajo total si el equipo decide estudiar más operaciones. Medir solo horas ahorradas penalizaría esa forma de usar el sistema.
+
+## La firma que falta en la ficha
+
+Dejaría a calidad la aprobación de equivalencias y al responsable comercial la reserva y el precio. Si el fabricante modifica una ficha, volvería a abrir las ofertas pendientes que dependían del dato cambiado. Mediría el tiempo hasta avisar al comprador antes de que programe su línea. Recuperar una oportunidad perdida exige normalmente otra llamada. Recuperar una producción completa con la resina equivocada implica otra escala de coste.
 
 ## La cuenta del comerciante
 

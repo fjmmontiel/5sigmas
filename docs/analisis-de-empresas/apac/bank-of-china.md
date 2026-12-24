@@ -4,7 +4,7 @@ seo_title: Bank of China · El código que sigue en pie un mes después
 description: Bank of China mide cuántas sugerencias de código se aceptan. La revisión y las correcciones posteriores cambian el tiempo que recupera el equipo.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -71,6 +71,18 @@ Tomemos cuatro sugerencias de dos, tres, cinco y noventa líneas. Si el equipo a
 
 El mismo informe recoge una reducción interanual del 13,4 % en el plazo medio de entrega de proyectos. Esa cifra aparece en la explicación de los cambios en la gestión de proyectos tecnológicos. El banco también describe migraciones a la nube y mejoras de infraestructura. Para atribuir una parte de la reducción al asistente buscaría proyectos de dificultad y duración inicial parecidas y comprobaría cuándo empezó a utilizarlo cada equipo. [Entrega de proyectos y cambios de infraestructura](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
 
+## Qué midió Google entre dos compilaciones
+
+En [un estudio interno de autocompletado](https://research.google/blog/ml-enhanced-code-completion-improves-developer-productivity/), Google comunicó una reducción del 6 % en el intervalo de iteración entre compilaciones y pruebas para la función de una línea. Lo hizo con un grupo de control y publicó el nivel de confianza del 90 %. En la misma explicación distingue la parte del código generado que se mide en caracteres. Son unidades que se pueden observar simultáneamente sin esperar que coincidan.
+
+Para Bank of China pediría tanto el número de propuestas mostradas como las que el empleado tuvo ocasión de leer. Si un cambio de interfaz reduce las sugerencias de cien a cincuenta y mantiene treinta aceptaciones, la tasa pasa del 30 al 60 % sin que aumente el trabajo incorporado. Si esas treinta son las de mayor utilidad, puede haber una ganancia por las cincuenta interrupciones evitadas. La comprobaría en el tiempo de tarea.
+
+La cifra de Google sirve para diseñar una medición. Aplicarla a los usuarios del banco supondría que trabajan con las mismas herramientas, tareas y ciclos de compilación. Para fijar el presupuesto mantendría el resultado de cada equipo vinculado a su propia aplicación.
+
+Incluso entre equipos que cuentan aceptaciones puede cambiar la unidad. [GitHub define la tasa de aceptación de sugerencias de código](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/interpret-copilot-metrics) sobre las sugerencias ofrecidas. Esa definición sirve para plantear una prueba al banco sin dar por hecho qué proveedor utiliza. Dos equipos aceptan diez sugerencias cada uno. El primero vio veinte y el segundo cien. La tasa es del 50 % en uno y del 10 % en otro.
+
+Si nueve cambios del segundo equipo llegan al mes siguiente y solo cuatro del primero siguen en uso, la clasificación se invierte al contar cambios conservados. Revisaría además si el primero trabajaba en una migración destinada a desaparecer. Una estadística de permanencia sin contexto puede descartar el mejor código temporal del proyecto.
+
 ## La revisión también consume tiempo
 
 En el ejemplo de la transferencia, supongamos que redactar el cambio lleva veinte minutos menos y que el equipo necesita quince minutos adicionales para revisar el resultado. Quedan cinco minutos de ahorro. Si después hay que dedicar media hora a corregir el redondeo, la operación habrá exigido veinticinco minutos más de trabajo que el método anterior.
@@ -82,3 +94,21 @@ Compararía tareas de dificultad similar dentro de los mismos equipos, asignando
 {{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/mes.html", anim_shell="on") }}
 
 Una sugerencia puede sobrevivir intacta porque resuelve bien el problema o porque nadie volvió a tocar esa pantalla. Por eso comprobaría que las pruebas cubren también importes y monedas poco frecuentes. Si llegara el cierre de mes mañana, ¿cuántas transferencias podría procesar correctamente el código que hoy damos por bueno?
+
+## Un cambio pequeño que alcanza a cien oficinas
+
+El trabajo con actas de [Mizuho](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53) plantea una distinción útil para desarrollo. Corregir una frase antes de distribuirla cuesta poco. En software, una regla de redondeo que se copia a cien oficinas puede exigir reconciliar saldos aunque se repare con una sola línea. La unidad que usaría para ordenar las revisiones es la operación afectada por el cambio.
+
+## El precio de reservar capacidad de revisión
+
+Un banco puede financiar una licencia por programador o comprar un bloque de revisiones de especialistas para los equipos que más cambios generan. Imaginemos que los dos grupos ya tienen el asistente. Uno recibe además tiempo protegido de revisión. La pregunta pasa a ser si esa segunda inversión evita que los cambios terminen fuera de la ventana semanal de publicación.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/contraste-economico.html", anim_shell="on") }}
+
+Para 150 casos, el máximo que pagaría por el conjunto es de 60 000 CNY. Si cada caso solo vale la mitad de lo previsto, harían falta 240 para recuperar 48 000 CNY. Esa diferencia importa al negociar la parte fija del contrato.
+
+Excluiría cambios divididos artificialmente en varias entregas y agruparía las correcciones del mismo error. También revisaría si el especialista dejó de atender otros equipos. Una tarea desplazada a otra cola no libera presupuesto.
+
+## La prueba del cierre mensual
+
+El dueño funcional fijaría importes esperados para operaciones que cruzan el fin de mes. Una persona distinta del autor revisaría esos ejemplos antes de ver la propuesta generada. Compararía el primer cierre real con el de la versión anterior sobre la misma entrada. Una diferencia sin explicación mantendría la regla nueva fuera de otras oficinas aunque pasase todas las pruebas redactadas por el asistente.

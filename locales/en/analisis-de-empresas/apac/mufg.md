@@ -4,7 +4,7 @@ seo_title: MUFG · The staple that has to go before AI can get to work
 description: MUFG needed to retrieve seal records from over 300 million pages. How to check whether a search leads to the right account.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -50,6 +50,10 @@ In March 2024 MUFG Innovation Partners said all the deployed machines were opera
 
 {{ include_html("snippets/analisis-de-empresas/apac/mufg/ritmo.html", anim_shell="on") }}
 
+As the archive is digitised, customer needs change. [MUFG describes switching to a seal-free account in its app after reporting a loss](https://www.bk.mufg.jp/tsukau/app/syotodoke/help/inkanless.html). The screen even accounts for several accounts sharing one seal record. One historical document can matter to several accounts while some future transactions cease to require it.
+
+I would make two forecasts for the archive. One would start with pages awaiting preparation and their cost. The other would start with monthly requests from accounts still needing the record, adding retrospective searches separately. If demand falls before scanning ends, I would revisit box order and staffing for enquiries. The need to preserve a record is separate from how often it is requested.
+
 ## The cost of being wrong very rarely
 
 Suppose one page in ten thousand ends up misfiled. Across 300 million pages that would mean 30,000 mistakes. At four minutes a check, reviewing those errors would take 2,000 hours even if the team knew where to look. This is a sensitivity test. The sources cited here give no such error rate for MUFG.
@@ -57,3 +61,23 @@ Suppose one page in ten thousand ends up misfiled. Across 300 million pages that
 {{ include_html("snippets/analisis-de-empresas/apac/mufg/errores.html", anim_shell="on") }}
 
 I would start measuring the project at the branch. Sample real requests from each predecessor bank and independently check whether the first search returns the correct record. Track requests for paper and apparent matches that fail when someone checks the account. Which old layout still sends a member of staff back to the warehouse for a box?
+
+## Two archives changing during digitisation
+
+In document reading at [China Shenhua](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003774.pdf#page=119), the shift helps establish which record applied. At MUFG a flawless scan may show a superseded seal. For each batch I would identify updates received between a folder leaving its branch and its digital copy becoming available.
+
+## Opening the archive a second time
+
+Savings can arise years after scanning when a branch requests a card. I would compare processing frequently requested boxes first with following physical shelf order. The former accelerates benefits and the latter reduces batch preparation. Original retrieval cost determines the choice.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mufg/contraste-economico.html", anim_shell="on") }}
+
+At 2,400 queries the surplus would be 300,000 yen. If one in five still needs paper, 1,920 remain useful and the loss is 60,000. A legible page without a verifiable account link belongs in that second group.
+
+## The folder with two holders
+
+I would sample folders with multiple accounts and amended attachments. Custodians would check that every page retains its association after staple removal. Original branches would clear exceptions before normal archive access is retired. I would track scanned pages separately from complete files branches can retrieve.
+
+## The last warehouse still open
+
+Digitising almost everything may leave rent unchanged if remaining boxes still occupy the premises. To estimate space savings I would ask when an entire unit can first be vacated and which costs continue for retained originals.

@@ -4,7 +4,7 @@ seo_title: Samsung Electronics · El tren que sale de la mejor antena
 description: Samsung y KDDI ajustaron celdas 5G con IA en Japón. El recorrido de un tren ayuda a interpretar el 31 % de mejora en la velocidad media en hora punta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -90,3 +90,19 @@ Esta comparación ayuda a definir el objetivo comercial. Si el operador quiere q
 Separaría grupos de celdas vecinas con patrones de tráfico comparables. Alternaría periodos con la configuración habitual y periodos con las recomendaciones que el operador haya aprobado. Registraría los cambios de capacidad, los eventos extraordinarios y las incidencias en los sistemas que sirven los archivos. Conservaría también las sesiones que abandonan la descarga. Excluirlas podría mejorar artificialmente el promedio al eliminar los viajes que salieron peor.
 
 Por último, pediría las horas de ingeniería que exige mantener los ajustes, el coste del software y las ampliaciones de capacidad que el operador pudo aplazar. Un contrato de optimización gana atractivo si permite atender más tráfico con los recursos disponibles sin empeorar la experiencia de los clientes que se desplazan. La prueba decisiva para nuestra pasajera es sencilla. Cuando el tren llega al túnel, ¿está ya el archivo en su teléfono?
+
+## Quién compra la mejora de velocidad
+
+El caso de [Jio Platforms](https://myjiostatic.cdn.jio.com/cms/assets/iv3/Jio%20Platforms%20Limited%20-%20DRHP.pdf#page=192) permite mirar la compra desde la operadora. Un proveedor puede demostrar un aumento medio en una red concreta y encontrar poco presupuesto en otra que ya tiene capacidad ociosa. Mi primera segmentación para Samsung sería por celdas que exigen intervenciones frecuentes y por aquellas donde el límite depende del enlace que conecta la antena con el resto de la red.
+
+## El viaje que se evita de verdad
+
+Valoraría por separado las visitas que se sustituyen por ajustes remotos y las que se aplazan hasta la próxima revisión. Si un técnico ya tenía que desplazarse para cambiar otro equipo, el ahorro del ajuste es solo el tiempo de trabajo en la estación.
+
+{{ include_html("snippets/analisis-de-empresas/apac/samsung-electronics/contraste-economico.html", anim_shell="on") }}
+
+Con 145 visitas hay 1,5 millones de yenes de margen. Si treinta se compartían con otros trabajos y solo ahorran 5.000 cada una, el ajuste resta 1,65 millones. La factura de las contratas puede cambiar el veredicto con la velocidad intacta.
+
+## La frontera de otra red
+
+El operador escogería trayectos que cruzan celdas de proveedores diferentes y revisaría las sesiones interrumpidas durante el cambio. Samsung aportaría la configuración y las horas de adaptación. Si el coste se concentra en esas fronteras, ofrecería el despliegue por corredores completos y conservaría un grupo de recorridos comparable sin cambios.

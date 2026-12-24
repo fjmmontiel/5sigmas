@@ -4,7 +4,7 @@ seo_title: Jio Platforms · La antena que se satura al terminar el partido
 description: Jio atendía a 524,4 millones de clientes en marzo de 2026. La salida de un estadio ilustra el problema de repartir capacidad con IA.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -77,6 +77,10 @@ Volvamos al estadio. Imagina dos celdas que admiten cien unidades de carga cada 
 
 {{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/vecinos.html", anim_shell="on") }}
 
+[El mapa de Jio](https://www.jio.com/selfcare/coverage-map/) presenta una aproximación a la cobertura en exteriores. [El operador explica también](https://www.jio.com/help/faq/mobile/jio-true-5g/about-5g/what-happens-if-i-move-from-5g-coverage-area-to-4g-coverage-area/) que el terminal puede pasar de 5G a 4G sin intervención del usuario. A la salida del estadio, que un móvil deje de aparecer entre las conexiones 5G admite varias lecturas. El aficionado ha podido cruzar la calle, terminar el vídeo o seguir viéndolo a través de otra red de acceso.
+
+[La descripción comercial de Jio Cognitive Platform](https://www.jio.com/platforms/offerings/automation-ai-ml-platforms/jio-cognitive-platform/) habla de analizar por separado la experiencia de voz y datos de los abonados. Para el partido pediría dos series agregadas por zona y franja horaria. Una recogería las sesiones de vídeo que continuaron tras el cambio. La otra, las llamadas interrumpidas. Si se recuperan las primeras mientras empeoran las segundas, el equipo tiene que decidir cuánto servicio está dispuesto a intercambiar. El catálogo del producto por sí solo deja esa decisión pendiente.
+
 ## Cuándo sigue haciendo falta otra antena
 
 Cambiemos un solo dato del ejemplo. La segunda celda recibe 90 unidades en vez de 50. La demanda conjunta pasa a 220 para una capacidad de 200. Incluso con un reparto perfecto quedan veinte unidades sin atender en ese instante. El sistema podría decidir mejor cómo distribuir la espera, pero sería prematuro descontar una ampliación de capacidad del presupuesto.
@@ -84,3 +88,19 @@ Cambiemos un solo dato del ejemplo. La segunda celda recibe 90 unidades en vez d
 Para valorar la inversión distinguiría los picos ocasionales de las horas en las que las dos celdas están llenas casi todos los días. En el primer caso pediría el coste de preparar el dispositivo para cada evento, mantener el modelo y atender sus avisos. En el segundo compararía ese gasto recurrente con el de ampliar la capacidad. Solo reconocería inversión aplazada si existía un proyecto con fecha y coste que pudo retrasarse manteniendo el nivel de servicio acordado.
 
 Compararía partidos con aforos similares y mediría los tiempos de respuesta más lentos en ambas calles. Si los aficionados consiguen pedir su coche antes a costa de retrasar las conexiones de los vecinos, ¿qué ha ganado la zona en conjunto?
+
+## El tráfico que se mueve con la multitud
+
+La prueba de [Samsung Electronics](https://www.samsung.com/global/business/networks/insights/press-release/0629-samsung-and-kddi-successfully-complete-ai-powered-network-optimization-trial-on-commercial-5g-standalone-network-in-japan/) con KDDI ofrece otro contexto para interpretar los promedios de red. Al salir del estadio, una parte de los espectadores se dirige al metro y otra al aparcamiento. Un cambio que mejora las descargas en las gradas podría llegar tarde al andén. Seguiría el recorrido por zonas y minutos con datos agregados.
+
+## Qué se ahorra en los días de partido
+
+Un operador puede reforzar temporalmente un grupo de celdas o pagar horas de ajuste manual. Para aislar la aportación del reparto automático mantendría el mismo refuerzo físico durante la prueba. El ahorro del gráfico se refiere solo a intervenciones de ingeniería facturadas aparte durante la temporada.
+
+{{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/contraste-economico.html", anim_shell="on") }}
+
+Con quince partidos se necesitan ocho horas evitadas por encuentro. Si solo cinco generan saturación suficiente para ahorrar trabajo, cada uno tendría que liberar veinticuatro horas entre todos los equipos. Contar partidos disputados como oportunidades equivalentes inflaría el mercado.
+
+## El vecino que nunca compró entrada
+
+Operaciones vigilaría las conexiones residenciales en las celdas que ceden capacidad. Compararía la duración de las interrupciones y el rendimiento de las sesiones más lentas frente a tardes sin partido. Si mejora el estadio a costa del barrio, limitaría la cesión y volvería a valorar el refuerzo físico.

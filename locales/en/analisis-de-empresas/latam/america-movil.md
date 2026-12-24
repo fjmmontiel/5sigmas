@@ -4,7 +4,7 @@ seo_title: América Móvil · The missing call during an outage
 description: América Móvil uses AI in digital customer service. How to tell whether an outage notice answered a customer’s question or delayed a call.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -57,3 +57,23 @@ I would check the reach of the alert and the quality of targeting separately. If
 {{ include_html("snippets/analisis-de-empresas/latam/america-movil/destino.html", anim_shell="on") }}
 
 Finally, I would return to eleven that morning. I would compare actual recovery time for each line against messages and later contacts, counting customers who moved from chat to phone only once. The number I most want to know is how many households were still offline after receiving a message saying the incident had been resolved.
+
+## Two neighbours behind one account
+
+Channel integration at [China Mobile](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301523.pdf#page=43) illustrates how to reconstruct an incident. At América Móvil I would add a subscriber paying for a second home. The alert reaches the payer’s phone while the person at home keeps calling. Recording the payer as informed tells us little about whether the person waiting for an engineer could change plans.
+
+## The interval that triggers extra staffing
+
+During an outage a thousand calls over eight hours cost differently from a thousand in ten minutes. I would inspect contractor terms and intervals triggering extra capacity. A warning sent after the peak barely changes that order.
+
+{{ include_html("snippets/analisis-de-empresas/latam/america-movil/contraste-economico.html", anim_shell="on") }}
+
+If 4,000 calls disappear and 1,500 would have gone to salaried staff, 2,500 carry variable charges. Recovery is 62,500 pesos. The 12,500 gap can disappear in a report valuing all calls at overflow rates.
+
+## The second promised time
+
+Network staff would log who changed restoration estimates and support would check which version customers received. I would separate new questions from repeats prompted by expired promises. If an initial alert cuts calls but a late update creates another peak, I would revise forecast review frequency.
+
+## The household still offline
+
+I would sample customers receiving the final message without calling again and verify recovery with technical support. A home waiting for internet to return before opening the app can be absent from every survey on that channel.

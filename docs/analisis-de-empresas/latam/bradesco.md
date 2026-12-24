@@ -4,7 +4,7 @@ seo_title: Bradesco · Quince reales, perdón, cincuenta
 description: Bradesco usa IA generativa en su plataforma BIA. Cómo probar si una petición de pago corregida por voz conserva el destinatario y el importe final.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,12 @@ Volvamos al ejemplo. Hacemos la primera petición con un destinatario ficticio y
 
 Probaría primero en una maqueta sin capacidad de enviar dinero. Repetiría las mismas frases por escrito y en voz alta. Para cada caso anotaría el último importe explícito, el destinatario esperado y lo que muestra la pantalla final. Cuando la frase se interrumpa antes de dar la nueva cantidad, mediría si el asistente pide una aclaración.
 
+[Bradesco anuncia el envío del comprobante](https://banco.bradesco/facilita/) en la propia conversación de WhatsApp después de un Pix iniciado por texto o voz. Ahí aparece un punto de control adicional para el ensayo. Con operaciones simuladas compararía cuatro importes independientes. El que la persona quiso enviar, el que apareció en la última pantalla de confirmación, el del movimiento registrado y el del comprobante. Una coincidencia entre los dos últimos puede ocultar un error en los dos primeros.
+
+Un segundo grupo introduciría la misma corrección mediante el teclado. Si el fallo se reproduce al escribir, investigaría cómo se conserva la orden entre turnos antes de financiar otra mejora de reconocimiento de voz. Si solo ocurre en el audio, una lectura detallada de las transcripciones permitiría distinguir un número mal oído de una pausa interpretada como final de la instrucción.
+
+El [documento de experiencia de usuario de Pix del Banco Central do Brasil](https://bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf#page=16) recoge el importe y el identificador de la transacción entre los campos del comprobante. Para probar dos pagos por la misma cantidad usaría ese identificador como referencia. Si el comprobante tarda en aparecer, una segunda consulta puede mostrar la primera operación y dar una falsa impresión de duplicidad. Los dos identificadores permiten resolver esa duda sin interpretar otra vez el audio.
+
 ## La respuesta que merece otra pregunta
 
 Tomemos cien órdenes completas y otras diez en las que falta el nuevo importe. Un asistente que pide confirmación adicional exactamente en esos diez casos produce diálogos más largos que otro que da todo por entendido. Para saber cuál ayuda más dividiría las preguntas entre necesarias e innecesarias y contaría las discrepancias que llegan a la pantalla final.
@@ -74,3 +80,23 @@ Tomemos cien órdenes completas y otras diez en las que falta el nuevo importe. 
 {{ include_html("snippets/analisis-de-empresas/latam/bradesco/duda.html", anim_shell="on") }}
 
 La próxima vez que un banco anuncie que ha acortado el diálogo de pago conviene preguntar qué turno ha eliminado. ¿Era la repetición de un dato inequívoco o la oportunidad de corregir una cifra?
+
+## El dato que sobrevive a una rectificación
+
+Las recargas de [ICICI Bank](https://www.icici.bank.in/personal-banking/payments/bill-payments-and-recharges/online-recharge/faqs) muestran el coste de acertar la cantidad y fallar el número. En BIA probaría la corrección inversa. El usuario cambia el importe y mantiene al destinatario. Una segunda versión añade una pausa larga antes de decir «perdón». Una tercera corrige dos veces. El criterio de referencia sería la última orden completa que confirma la persona.
+
+## Lo que vale resolver la duda por voz
+
+El banco puede devolver una operación ambigua al formulario habitual o pedir que se repita solo el importe. Compararía la proporción que acaba necesitando ayuda humana en ambas rutas. Incluiría la atención posterior cuando alguien pregunta si se hicieron dos operaciones.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bradesco/contraste-economico.html", anim_shell="on") }}
+
+Con 640 consultas quedan 4.200 reales. Ciento cuarenta comprobaciones posteriores al mismo coste agotan esa ventaja. Antes de celebrar una conversación más corta contaría cuántos clientes abren el historial varias veces después de terminar.
+
+## Lo que escucha un segundo revisor
+
+Pagos prepararía ejemplos autorizados y dos revisores anotarían la intención final por separado. Una discrepancia entre ellos exigiría pedir confirmación al usuario en la prueba. Forzar una respuesta única cuando ni las personas coinciden premia a un sistema que adivina.
+
+## La siguiente versión de BIA
+
+Repetiría los mismos ejemplos al cambiar el reconocimiento de voz o el sistema que interpreta el texto. Guardar la transcripción intermedia permite distinguir una cantidad mal oída de otra bien transcrita que se aplicó al campo anterior.

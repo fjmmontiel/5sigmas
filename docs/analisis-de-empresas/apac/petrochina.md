@@ -4,7 +4,7 @@ seo_title: PetroChina · Qué se gana al acelerar una imagen del subsuelo
 description: La IA acelera el cálculo sísmico de PetroChina. Un estudio de cuarenta horas ilustra el tiempo que se puede ganar antes de decidir dónde perforar.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -63,6 +63,14 @@ Pensemos en dos interpretaciones de los mismos datos. La primera reproduce muy b
 
 En la misma página del informe, PetroChina comunica una precisión del 86 % al identificar zonas favorables para optimizar la intervención sobre un yacimiento. Es un indicador distinto. Para interpretarlo haría falta saber qué consideró un acierto, cuántas zonas examinó y qué proporción de las zonas candidatas resultaba favorable antes de aplicar el modelo. [PetroChina, aplicaciones y métricas comunicadas](https://www.petrochina.com.cn/ptr/xhtml/images/shyhj/2025esgen.pdf#page=151).
 
+## La segunda imagen del mismo terreno
+
+[SLB explica en su documentación de sísmica 4D](https://www.slb.com/products-and-services/innovating-in-oil-and-gas/reservoir-characterization/seismic/subsurface-imaging/time-lapse-processing) la dificultad de separar cambios del yacimiento de variaciones entre campañas. Es otro problema distinto del cálculo de velocidad que comunica PetroChina. Sirve para diseñar una prueba de repetibilidad cuando dos imágenes se utilizan para explicar cómo ha cambiado una zona.
+
+Procesaría primero un mismo conjunto de observaciones con las dos versiones del programa. La geología permanece fija en ese ejercicio. Una diferencia que aparece al cambiar de software debería quedar explicada antes de comparar datos de años distintos. Después haría el ensayo inverso, manteniendo el programa y variando la campaña. El equipo de interpretación recibiría ambas comparaciones sin saber cuál se calculó más deprisa.
+
+Si hace falta volver a procesar diez campañas antiguas para construir una serie comparable, incluiría esa tarea en el presupuesto inicial. Mantener el histórico accesible puede ser la partida que determine si conviene migrar todo el archivo o empezar con los estudios nuevos.
+
 ## Cuánto cuesta llegar antes
 
 Retomemos el ejemplo del viernes. El estudio ocupa cuarenta horas consecutivas, diez de cálculo y treinta de preparación y revisión. Si el cálculo baja a una hora, el plazo completo pasa a 31. El ahorro del 22,5 % asume que las tareas se hacen una detrás de otra. Si el equipo ya realizaba la revisión de otros materiales mientras la máquina trabajaba, el tiempo recuperado podría ser menor.
@@ -72,3 +80,23 @@ Ahora supongamos que una hora de la máquina anterior cuesta cien unidades monet
 {{ include_html("snippets/analisis-de-empresas/apac/petrochina/coste.html", anim_shell="on") }}
 
 Probaría las dos técnicas con los mismos registros y el mismo criterio de aceptación. Compararía el coste por imagen aceptada y pediría a los geólogos que ordenasen las zonas candidatas antes de conocer qué método produjo cada versión. Si el equipo llega a la misma conclusión nueve horas antes, ha ganado tiempo. Si decide descartar una zona que parecía prometedora, queda una pregunta más valiosa. ¿Qué evidencia posterior permite saber si acertó?
+
+## La imagen y la decisión sobre el terreno
+
+El caso del pozo vecino de [Sinopec](https://jhof.sinopec.com/jhof/news/mtjj/2026/6/I1519033101714456577.shtml) plantea qué información podía conocer el equipo al decidir. En PetroChina fijaría tres fechas para cada interpretación sísmica. La de disponibilidad de los datos, la de entrega de la imagen y la del comité que asigna recursos. Acelerar la segunda solo cambia el calendario de inversión cuando permite llegar a una sesión anterior.
+
+## La reserva de capacidad que se puede cancelar
+
+Consideremos un equipo que contrata procesamiento adicional por días completos. Terminar unas horas antes no cambia la factura si el contrato redondea al día siguiente. Un segundo estudio que aprovecha el hueco sí puede cancelar una reserva posterior. La contabilidad de cada estudio tendría que señalar cuál de los dos se atribuye el ahorro.
+
+{{ include_html("snippets/analisis-de-empresas/apac/petrochina/contraste-economico.html", anim_shell="on") }}
+
+Con 36 días cancelados quedan 180.000 yuanes. Repetir dos interpretaciones de tres días agotaría ese excedente. Mantendría la cuenta abierta hasta que el equipo de geofísica haya aceptado el producto y se conozcan las repeticiones necesarias.
+
+## Dos equipos ante la misma estructura
+
+Compararía cómo ordenan los equipos los mismos candidatos antes de conocer el resultado histórico. Una imagen más rápida puede ser suficiente para descartar una alternativa y demasiado incierta para decidir entre las dos mejores. En ese caso reservaría el método más costoso para desempatar y mediría cuántas veces cambia la decisión.
+
+## El presupuesto del siguiente bloque
+
+En una zona con pocos datos previos pediría otro ensayo antes de extrapolar los plazos. La plataforma de cálculo puede viajar entre zonas, mientras la experiencia del intérprete con esa geología se acumula localmente. Separaría ambas partidas al comparar ofertas.

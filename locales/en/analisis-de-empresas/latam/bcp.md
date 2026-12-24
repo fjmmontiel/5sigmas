@@ -4,7 +4,7 @@ seo_title: BCP · Finding an old purchase without knowing the bank’s menu
 description: BCP uses AI to suggest questions on its website. Following an old charge shows how to measure the gap between finding help and finishing a task.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,14 @@ The public explanation ends there. To look up the hotel charge, the [mobile bank
 
 {{ include_html("snippets/analisis-de-empresas/latam/bcp/pasos.html", anim_shell="on") }}
 
+## The fourth business day
+
+[BCP’s savings statement guide](https://www.viabcp.com/ayuda-bcp/cuenta-de-ahorros/como-ver-estados-de-cuenta-ahorros-bcp) says it can be downloaded on the fourth business day after month-end and asks customers to check the email address receiving it. Past transactions and a formal statement can answer the same everyday question. A person needing the document for an application faces an availability date that faster search cannot move.
+
+I would test “I need proof of a payment last month” before and after that date. Beforehand a useful answer may locate the transaction and explain when the document will arrive, letting customers check what proof the recipient accepts. Afterwards I would expect the right request path. Counting only downloads penalises the first group for a wait built into the service.
+
+For planning I would separate tasks available today from those requiring a wait. For the latter I would measure repeat visits before statements exist. If explaining the date removes visits, the first gain will show in early-month support. A quarterly average without that week separated would dilute the signal.
+
 ## A test with a hundred people
 
 I would set up a dummy account with a known charge. Half the participants would get the task in everyday language. The other half would be asked to view past transactions. Everyone would use the same starting page and app version. I would time how long it took to identify the right amount and record where each participant got stuck.
@@ -51,3 +59,23 @@ I would set up a dummy account with a known charge. Half the participants would 
 {{ include_html("snippets/analisis-de-empresas/latam/bcp/prueba.html", anim_shell="on") }}
 
 If both groups find the guide and struggle to set dates, the calendar is where to test the next change. If only those familiar with banking terminology reach the guide, the opportunity lies in the questions suggested as people start typing.
+
+## From search to app
+
+Maya’s message volume at [Banorte](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=147) shows activity reaching an assistant. At BCP someone accepting a suggestion and moving to the app matters too. Leaving may start a successful task. Counting that as abandonment would favour search that keeps informed users around longer.
+
+## Keeping screenshots current
+
+I would compare an illustrated guide against one naming controls. Every menu change requires reviewing pictures across devices. The visual guide needs to save enough contacts to pay for extra editing. Customers tracing old charges offer a useful test because they select accounts and dates.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/contraste-economico.html", anim_shell="on") }}
+
+At 2,450 contacts recovery reaches 14,700 soles. If a new app version forces 3,000 of repeated work, the shortfall is 300. Coordinating publication with the update can change that result.
+
+## Who checks the month
+
+The experience team would test equal charges across statement periods. I would ask users for their target date before opening help and check the result afterwards. Finding the same amount is insufficient when documenting a specific purchase.
+
+## What Credicorp sees at group level
+
+When sharing reports across apps I would separate guidance searches from account lookups. One product may fulfil its role with precise instructions while the next still requires an authenticated transaction.

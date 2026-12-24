@@ -4,7 +4,7 @@ seo_title: Walmex · Las seis botellas que solo existen en el ordenador
 description: Cómo Walmex probó Smart Receiving para elegir qué artículos contar y cómo estimar los errores que quedaron fuera de las alertas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -61,6 +61,18 @@ En su presentación de excelencia operativa de 2026 explicó la decisión que pr
 
 Para las botellas, comprobar la caja cuando llega permite contrastarla con el envío. Esperar al cierre facilita contar lo que queda, aunque entre tanto haya habido ventas, roturas o movimientos internos. A la misma diferencia de seis unidades se llega por caminos distintos.
 
+## Cuando llegan antes los palés
+
+En abril de 2024, [Walmart en Estados Unidos](https://corporate.walmart.com/news/2024/04/11/a-fork-in-the-road-walmart-bets-on-associates-automation) anunció que, después de dieciséis meses de prueba, desplegaría diecinueve carretillas autónomas en cuatro centros de distribución. El caso describe otro eslabón de la recepción. Los centros y equipos de ese anuncio estadounidense no acreditan el grado de automatización en los almacenes mexicanos de Walmex.
+
+Imaginemos que un muelle pasa de descargar veinte palés por hora a treinta. El personal puede revisar cuatro por hora y el modelo marca uno de cada cinco. Al ritmo antiguo llegaban cuatro revisiones por hora. Con el nuevo llegan seis. En cuatro horas se acumulan ocho palés pendientes, incluso si la calidad de las predicciones permanece idéntica. La cola también consume espacio para la siguiente descarga.
+
+En el piloto registraría la hora de llegada del camión, la de disponibilidad de cada palé y la primera hora en que la tienda pudo pedir esas unidades. Si el primer intervalo cae y el último crece, reforzaría la comprobación en las franjas de llegada. Bajar el número de alertas solo para despejar el muelle dificultaría saber qué parte del error se desplazó hasta la tienda.
+
+[La guía de embalaje de Walmart](https://corporate.walmart.com/content/dam/corporate/documents/suppliers/requirements/supply-chain-packaging-guide.pdf#page=9) distingue la mercancía que se queda en el inventario del centro de la que sigue de paso. Usaría esa distinción como hipótesis de trabajo para México, verificando el circuito local antes de trasladar categorías. La caja que sale enseguida tiene menos oportunidades de que otro recuento en el centro descubra una diferencia.
+
+Si el piloto reduce los minutos de recepción, buscaría también las incidencias abiertas por las tiendas durante la descarga. Cuando una caja errónea atraviesa el centro y obliga a reconciliar tres documentos en destino, incluiría el trabajo de la tienda al decidir si conviene seguir omitiendo ese recuento.
+
 ## Cómo averiguar qué se le escapa a la IA
 
 Supongamos que llegan mil cajas. El sistema marca cien y los empleados encuentran veinte con diferencias. La precisión de las alertas es del 20 %. Con esa cifra todavía ignoramos cuántos errores hay en las otras novecientas.
@@ -72,3 +84,23 @@ Reservemos tiempo para abrir noventa cajas elegidas al azar entre las que pasaro
 {{ include_html("snippets/analisis-de-empresas/latam/walmex/muestra.html", anim_shell="on") }}
 
 Repetiría la prueba por proveedor y por categoría. También registraría cuánto tarda la corrección en llegar al sistema de pedidos. El recuento tiene valor para quien entra a comprar si las seis botellas que faltan dejan de figurar a tiempo para que salga el siguiente camión.
+
+## El error que desaparece al contar dos cajas
+
+La tienda de [FEMSA](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-abre-la-primera-tienda-grab-go-con-un-sistema-totalmente-digital-y-sin-fricciones/) puede tener el inventario correcto y asignar una compra a la persona equivocada. En recepción ocurre algo parecido si una caja de seis botellas sustituye a otra del mismo tamaño con un sabor distinto. El total de botellas cuadra. Para descubrir el cambio hace falta conciliar referencia, presentación y proveedor.
+
+## Qué vale contar una caja más
+
+El equipo puede dedicar la siguiente hora a mercancía de alto valor o reservarla para una muestra aleatoria. La muestra sirve para estimar qué errores sigue dejando fuera la selección. Presupuestaría su coste antes de calcular el ahorro por concentrar recuentos en las referencias con alerta.
+
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/contraste-economico.html", anim_shell="on") }}
+
+Con 650 diferencias recuperadas quedan 15.000 pesos. Si el proveedor impugna 180 y todavía no hay abono, las 470 firmes cubren solo 47.000. Separaría el valor de aprender dónde falla la selección del efectivo que ya entró en la cuenta.
+
+## El albarán que cambia de unidad
+
+Compras conservaría la equivalencia entre cajas y unidades que regía al emitir el pedido. Un auditor volvería a contar mercancía aceptada sin conocer la puntuación del sistema. Si los errores se concentran al cambiar el tamaño del envase, corregiría el catálogo antes de aumentar el número de revisores.
+
+## Del centro de distribución a la tienda
+
+Seguiría una muestra hasta la primera reposición. Un ajuste hecho después de que la tienda intente pedir producto puede recuperar dinero y dejar un estante vacío. Mediría ambos resultados con la misma referencia de entrega.
