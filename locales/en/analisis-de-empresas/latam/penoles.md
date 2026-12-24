@@ -22,7 +22,7 @@ On the same page of its [2025 annual report](https://www3.penoles.com.mx/assets/
 
 The Mexican company produced [199,109 tonnes of refined zinc](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA25-ESP.pdf#page=37), down from 241,216 the year before. The difference comes to 42,107 tonnes. The company also reports a longer annual maintenance shutdown and less material available to process. Each cause calls for a different check.
 
-What came through the gate
+## What came through the gate
 
 The [circuit feed table](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA25-ESP.pdf#page=38) offers a clue. In 2025 the plant received 548,975 tonnes of concentrates, down from 619,961 in 2024. Receipts from third parties fell from 113,287 to 73,810 tonnes. The rest came from Peñoles and Fresnillo mines. Outside suppliers therefore accounted for more than half of the fall in incoming volume despite supplying only 13.4% of 2025 receipts.
 
@@ -32,7 +32,7 @@ Subtracting zinc output from concentrate tonnage would give an operationally mea
 
 {{ include_html("snippets/analisis-de-empresas/latam/penoles/contenido.html", anim_shell="on") }}
 
-When it pays to stop early
+## When it pays to stop early
 
 Consider a pump whose vibration changes. A model flags a possible failure on the next shift. Before scheduling work the maintenance team needs to know whether a spare is available, how long installation takes and whether the line can keep running on another unit. The warning has value when there is time to change one of those decisions.
 
@@ -44,6 +44,6 @@ Warnings that lead to unnecessary inspections count too. At two hours of downtim
 
 {{ include_html("snippets/analisis-de-empresas/latam/penoles/avisos.html", anim_shell="on") }}
 
-What I would ask the maintenance manager
+## What I would ask the maintenance manager
 
 I would start with the list of covered assets and each activation date. I would match alerts to work orders and actual minutes of line downtime. I would compare equipment of similar age, load and maintenance history and review failures without warnings separately. Only then could the changes be linked to cost per available hour and the extra tonnes for which the plant actually had feedstock.

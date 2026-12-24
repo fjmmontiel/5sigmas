@@ -22,7 +22,7 @@ A mill uses less electricity per ton of cement and the monthly power bill goes u
 
 The [Cemex Smart Operations pilot](https://www.cemex.com/documents/44331/9507144/cemex-integrated-report-2025-eng.pdf/1d772d6d-a90f-1cc3-7e94-e8d55277899f?download=true&t=1777266689400&version=1.0#page=21) in New Braunfels, Texas, offers a reason to do that calculation carefully. In its 2025 report the company attributed about 93,000 extra tons of cement to AI optimisation at Balcones. It also reported a 6% productivity improvement in the proof of concept and a 5% drop in kilowatt-hours per ton in raw and finish mills.
 
-What is being optimised
+## What is being optimised
 
 Raw material is ground before it enters the kiln. Finish grinding turns clinker and other constituents into cement meeting the required specifications. Cemex describes an AI control system operating across the mills and kilns. Each stage places a limit on the next. Speeding up the first can fill a silo without sending a single extra truck out of the gate.
 
@@ -30,7 +30,7 @@ Raw material is ground before it enters the kiln. Finish grinding turns clinker 
 
 That distinction matters when reading the results. The productivity percentage covers the pilot. The power figure covers specific equipment. Adding them into an 11% saving would combine two different measures, and part of the improvement in one could explain the other.
 
-The meter test
+## The meter test
 
 Suppose ten tons used a hundred units of electricity each. With a 5% improvement the same batch needs 950 units. Making eleven takes 1,045. Once volume rises by more than roughly 5.26%, total consumption exceeds the starting level. The illustration assumes constant intensity under the new operating conditions.
 
@@ -38,7 +38,7 @@ Suppose ten tons used a hundred units of electricity each. With a 5% improvement
 
 For the actual bill I would add time of use and peak demand charges. I would also compare cement of the same specification. A mix requiring less grinding can improve a plant’s figures even with unchanged mill controls.
 
-A ton that finds a buyer
+## A ton that finds a buyer
 
 In the same report [Cemex describes AI order validation](https://www.cemex.com/documents/44331/9507144/cemex-integrated-report-2025-eng.pdf/1d772d6d-a90f-1cc3-7e94-e8d55277899f?download=true&t=1777266689400&version=1.0#page=20). That is another part of the business. To reconcile output with sales I would look at Balcones shipments, inventory movements and deliveries previously supplied from a more distant plant. Replacing a distant shipment with a local one can save freight without adding group revenue.
 

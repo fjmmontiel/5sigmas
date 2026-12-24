@@ -22,7 +22,7 @@ There are thirty people ahead. A passenger looking down the line wants to know w
 
 [Grupo Aeroportuario del Pacífico, or GAP](https://www.linkedin.com/posts/aeropuertosgap_tij-activity-7370861495200649216-7VwY), says it uses the Xovis flow management system at Tijuana airport and in the NEP cross-border processing area. Three-dimensional sensors track passenger movement and help estimate processing times. At Tijuana a pedestrian bridge links the Mexican airport with a terminal in San Diego.
 
-What the sensor knows
+## What the sensor knows
 
 [Xovis offers AI features](https://www.xovis.com/solutions/airport) within its airport technology. GAP confirms the flow management installation. Identifying which parts of Tijuana’s calculation use AI would require the enabled features and the way the operator converts counts into forecasts. Dividing thirty people by three processed per minute already gives an initial ten-minute estimate.
 
@@ -30,7 +30,7 @@ A useful test would record that simple division and the system forecast as each 
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/error.html", anim_shell="on") }}
 
-A lane that takes ten minutes to open
+## A lane that takes ten minutes to open
 
 Suppose five people join every minute and three get through. Start with thirty and ten minutes later there are fifty. A second lane processing three more people per minute lifts capacity to six. With five arrivals a minute, the queue shrinks by one person per minute. It takes another twenty minutes to get back to thirty.
 
@@ -40,7 +40,7 @@ The same warning can produce different outcomes depending on staff location. If 
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/traslado.html", anim_shell="on") }}
 
-Two airports and two decisions
+## Two airports and two decisions
 
 According to [GAP’s filing with the SEC](https://www.sec.gov/Archives/edgar/data/1347557/000119312526161714/pac-20251231.htm), Tijuana and Guadalajara accounted for 54.6% of the 57.4 million terminal passengers at its Mexican airports in 2025. In an [interview on Guadalajara’s World Cup preparations](https://www.segurilatam.com/entrevistas/martin-pablo-zazueta-chavez-gap-plan-de-seguridad-y-facilitacion-mundial-de-futbol-2026_20251128.html), an executive outlined plans to expand video surveillance with behavioural analytics. That is a separate security project. The interview alone cannot establish that the proposed expansion was completed.
 
