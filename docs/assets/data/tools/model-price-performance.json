@@ -1195,7 +1195,7 @@
       "context_tokens": 1000000,
       "input_usd_per_million": 1,
       "output_usd_per_million": 2.7,
-      "intelligence_index": 36,
+      "intelligence_index": 37,
       "output_tokens_per_second": null,
       "ttft_seconds": null,
       "sources": {
@@ -1470,7 +1470,7 @@
       "max_output_tokens": 65536,
       "input_usd_per_million": 1.5,
       "output_usd_per_million": 7.5,
-      "intelligence_index": 50,
+      "intelligence_index": 51,
       "output_tokens_per_second": null,
       "ttft_seconds": null,
       "sources": {
@@ -1653,7 +1653,7 @@
   "performance_refresh": {
     "refreshed_on": "2026-12-24",
     "source": "Live Artificial Analysis model pages and explicit model-specific provider availability confirmation",
-    "changed_model_count": 19,
+    "changed_model_count": 2,
     "note": "Reverified every model page. Unavailable performance metrics are null with dated model/provider evidence; previous measurements are not reused as current evidence."
   }
 }
