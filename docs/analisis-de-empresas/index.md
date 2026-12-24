@@ -4,7 +4,7 @@ description: "Análisis profundos de estrategias empresariales de IA, con gráfi
 lang: es
 seo_title: Cómo aplican la IA las empresas en distintos mercados
 date: 2026-11-08
-date_modified: 2026-12-23
+date_modified: 2026-12-24
 template: company-catalogue.html
 hide:
   - navigation
@@ -13,12 +13,69 @@ hide:
 
 <div class="s5-landing company-catalogue" markdown="1">
 
-<header class="company-intro">
-  <div>
-    <h1 id="analisis-de-empresas">Análisis de empresas</h1>
-    <p>Cómo aplican la IA las empresas, qué decisiones cambia y qué resultados se pueden comprobar.</p>
-  </div>
-  <nav class="company-markets" aria-labelledby="company-markets">
+<header class="impact-title">
+  <h1 id="analisis-de-empresas">Análisis de empresas</h1>
+  <a href="#company-directory">Explorar las 232 empresas ↓</a>
+</header>
+
+<section markdown="1" class="impact" id="ai-impact-index" aria-labelledby="impact-title" data-language="es" hidden>
+
+<div class="impact-heading">
+<div>
+<h2 id="impact-title">5sigmas AI Impact Index</h2>
+<p>¿Qué empresas muestran resultados medibles con IA?</p>
+</div>
+<a href="#impact-method">Cómo puntuamos ↓</a>
+</div>
+
+<div class="impact-stage">
+
+<div class="impact-map">
+
+<div class="impact-map-title">Atlas mundial <button type="button" data-world aria-pressed="true">Todo el mundo</button></div>
+
+<div class="impact-world" role="group" aria-label="Filtrar por mercado"></div>
+<p>Los puntos representan selecciones de mercado. Una empresa puede aparecer en varias.</p>
+</div>
+
+<div class="impact-lead" aria-live="polite"></div>
+</div>
+
+<div class="impact-tools">
+<label>Mercado<select data-market><option value="">Todo el mundo</option></select></label>
+<label>Sector<select data-industry><option value="">Todos los sectores</option></select></label>
+<label>Buscar empresa<input type="search" autocomplete="off" placeholder="Nombre de empresa"></label>
+<button type="button" data-reset>Restablecer</button>
+</div>
+
+<div class="impact-heading" id="impact-ranking">
+<h3>Clasificación</h3>
+<span role="status"></span>
+</div>
+
+<div class="impact-rows"></div>
+
+<div class="impact-pages">
+<button type="button" data-prev>← Anterior</button>
+<span></span>
+<button type="button" data-next>Siguiente →</button>
+</div>
+<details id="impact-method">
+<summary>Metodología y alcance</summary>
+<p>Primera edición del 24 de diciembre de 2026. Contrastamos con las fuentes originales un caso por cada una de las 202 empresas del catálogo del 23 de diciembre. Las 30 incorporaciones posteriores siguen disponibles en el directorio, sin puntuación. Las selecciones de S&amp;P 500, Europa, Asia, APAC y LATAM son parciales. Asia y APAC comparten fichas. El mercado no indica dónde se ejecutó el proyecto.</p>
+<p>La nota mide la evidencia publicada sobre ese caso. Una mejora comunicada por una empresa o un proveedor puede incluir otros cambios. La asociación entre dos variables no establece causalidad. La puntuación tampoco estima la rentabilidad de una inversión.</p>
+<ol>
+<li>Resultado (0–4). Plan, función descrita, actividad o estimación, resultado operativo o asociado, cambio cuantificado en la tarea asistida.</li>
+<li>Comparación (0–3). Sin contraste aplicable, variación sin base concreta, alternativa identificada, niveles de ambos grupos o periodos detallados.</li>
+<li>Uso (0–2). Sin uso acreditado, prueba limitada, operación real.</li>
+<li>Medición (0–1). Un punto si se especifican muestra, cobertura cuantificada, periodo observado o control de calidad.</li>
+</ol>
+<p>Sumamos los cuatro criterios. A igual nota aplicamos los criterios en el orden anterior. Los perfiles idénticos comparten puesto. Mercado y sector recalculan la posición. Buscar por nombre conserva el puesto dentro de la selección.</p>
+<p>Cartografía · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></p>
+</details>
+</section>
+
+<nav class="company-markets" aria-labelledby="company-markets">
     <h2 id="company-markets">Mercados</h2>
     <a href="#analisis-del-ibex-35">
       <strong>IBEX 35</strong>
@@ -31,7 +88,6 @@ hide:
     <a href="#mercado-asia"><strong>Asia</strong><small>Selección asiática</small><span class="company-arrow" aria-hidden="true">↓</span></a>
     <a href="#mercado-latam"><strong>LATAM</strong><small>América Latina</small><span class="company-arrow" aria-hidden="true">↓</span></a>
   </nav>
-</header>
 
 <section class="company-directory" aria-labelledby="company-directory" markdown="1">
 

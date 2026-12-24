@@ -307,3 +307,250 @@
   .company-catalogue:has(.company-markets a:nth-of-type(6)) .company-filter-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .company-catalogue:has(.company-markets a:nth-of-type(6)) .company-filter-controls label:first-child {grid-column:1/-1;}
 }
+
+/* AI Impact Index */
+.company-catalogue .impact-title,
+.impact-heading, .impact-map-title, .impact-kicker, .impact-pages {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+.company-catalogue .impact-title { margin: 1.15rem 0 .85rem; }
+.company-catalogue .impact-title h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3.5vw, 2.45rem);
+  line-height: 1.1;
+  letter-spacing: -.055em;
+}
+.impact-title a, .impact-heading a, .impact-links a {
+  font-size: .73rem;
+  font-weight: 650;
+  text-underline-offset: .15em;
+}
+.company-catalogue .impact { margin-bottom: 1.25rem; }
+.company-catalogue .impact-heading { padding: .8rem 0; border-top: 1px solid var(--s5-line); }
+.company-catalogue .impact-heading :is(h2,h3) {
+  font-size: clamp(1.08rem, 2vw, 1.42rem);
+  line-height: 1.18;
+  letter-spacing: -.035em;
+  margin: 0;
+}
+.company-catalogue .impact-heading p, .impact-heading [role="status"] {
+  margin: .2rem 0 0;
+  font-size: .8rem;
+  color: var(--s5-muted);
+}
+.impact-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+  background: #102640;
+  color: #eef6ff;
+  border-radius: .85rem;
+  overflow: hidden;
+}
+.impact-map {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: radial-gradient(ellipse at 48% 54%, #1a3e60, #0b1c34 90%);
+  padding: .7rem 0;
+}
+.impact-map-title { padding: 0 .9rem; font-size: .85rem; font-weight: 650; }
+.company-catalogue .impact-map p {
+  margin: 0;
+  padding: 0 .9rem;
+  color: #c1d3e6;
+  font-size: .65rem;
+  line-height: 1.4;
+}
+.impact button, .impact :is(select, input) {
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  cursor: pointer;
+  min-height: 2rem;
+  border: 1px solid var(--s5-line);
+  border-radius: .4rem;
+  padding: .35rem .55rem;
+}
+.impact button:hover:not(:disabled) { border-color: currentColor; }
+.impact button:disabled { opacity: .5; cursor: default; }
+.impact :is(button,input,select,summary,a):focus-visible {
+  outline: 3px solid var(--catalogue-focus);
+  outline-offset: 2px;
+}
+.impact-stage :is(button,a):focus-visible { outline-color: #ffcd78; }
+.impact-world {
+  position: relative;
+  aspect-ratio: 1000/411;
+  margin: .5rem 0;
+  background: url("../assets/images/impact-world.svg") center/contain no-repeat;
+}
+.impact-map button {
+  background: #0c203b;
+  color: #fff;
+  border: 1px solid #819eba;
+  border-radius: 2rem;
+  font-size: .68rem;
+  line-height: 1.2;
+  min-height: 1.7rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.impact-map button[aria-pressed="true"], .impact-map button:hover {
+  background: #80f3d9;
+  border-color: #80f3d9;
+  color: #07263b;
+}
+.impact-world button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 2px 6px #04132766;
+}
+.impact-world button::before {
+  content: "";
+  display: inline-block;
+  background: #6bedda;
+  width: .34rem;
+  height: .34rem;
+  border-radius: 50%;
+  margin-right: .25rem;
+}
+.impact-world :is(button[aria-pressed="true"],button:hover)::before { background: #102640; }
+.impact-world [data-region="ibex"] { left: 47%; top: 42%; }
+.impact-world [data-region="europa"] { left: 55%; top: 14%; }
+.impact-world [data-region="sp500"] { left: 21%; top: 27%; }
+.impact-world [data-region="latam"] { left: 33%; top: 70%; }
+.impact-world [data-region="asia"] { left: 78%; top: 35%; }
+.impact-world [data-region="apac"] { left: 84%; top: 78%; }
+.impact-lead {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1rem, 2.7vw, 1.65rem);
+  border-left: 1px solid #34516e;
+}
+.company-catalogue .impact-kicker strong { color: #8af1db; font-size: 1rem; }
+.impact-kicker { color: #8af1db; font-size: .78rem; font-weight: 650; }
+.company-catalogue .impact-lead h3 {
+  color: #fff !important;
+  font-size: clamp(1.4rem, 2.8vw, 2.15rem);
+  margin: .7rem 0 .5rem;
+  letter-spacing: -.04em;
+  line-height: 1.08;
+}
+.company-catalogue .impact-lead p { color: #e4edf7; margin: 0; font-size: .83rem; line-height: 1.55; }
+.impact-links, .impact-scores { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: .8rem; }
+.company-catalogue .impact-lead a { color: #8af1db !important; text-decoration: underline; }
+.impact-tools {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 1.25fr auto;
+  gap: .65rem;
+  font-size: .79rem;
+  padding: .9rem 0;
+  align-items: end;
+}
+.impact-tools label { min-width: 0; font-size: .7rem; font-weight: 650; }
+.impact-tools :is(select,input) {
+  display: block;
+  width: 100%;
+  margin: .2rem 0 0;
+  font-weight: 400;
+  font-size: .8rem;
+  background: var(--md-default-bg-color);
+}
+.impact-tools input { cursor: text; }
+.impact-tools input::placeholder { color: var(--s5-muted); }
+.impact-tools button { font-size: .73rem; }
+.impact :is(#impact-ranking,#impact-method) { scroll-margin-top: 6rem; }
+.company-catalogue .impact details {
+  border: none;
+  border-top: 1px solid var(--s5-line);
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  font-size: .79rem;
+}
+.company-catalogue .impact summary {
+  display: flex;
+  align-items: center;
+  padding: .7rem .45rem;
+  margin: 0;
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 600;
+  min-height: 2.5rem;
+}
+.impact summary::-webkit-details-marker { display:none; }
+.company-catalogue .impact summary::before { display: none; }
+.company-catalogue .impact summary::after {
+  content: "+";
+  position: static;
+  background: none;
+  mask: none;
+  width: auto;
+  height: auto;
+  margin-left: auto;
+  font-size: 1rem;
+  transform: none;
+  color: var(--catalogue-accent);
+}
+.company-catalogue .impact details[open] > summary::after { content: "−"; }
+.company-catalogue .impact summary:hover, .company-catalogue .impact details[open] { background: var(--catalogue-panel); }
+.company-catalogue .impact-rows summary {
+  display: grid;
+  grid-template-columns: 2.55rem 1.3fr 1fr 4rem 1rem;
+  gap: .6rem;
+}
+.impact-rows summary small, .impact-rows summary span:nth-child(3) {
+  display: block;
+  font-weight: 400;
+  font-size: .68rem;
+  color: var(--s5-muted);
+}
+.impact-rows summary b { color: var(--catalogue-accent); }
+.impact-rows summary b::after {
+  display: block;
+  content: "";
+  height: 4px;
+  margin-top: 3px;
+  border-radius: 3px;
+  background: linear-gradient(to right, currentColor var(--score), var(--s5-line) var(--score));
+}
+.impact-detail { padding: 0 1rem .85rem 3.6rem; }
+.impact-detail p { max-width: 75ch; margin: 0; }
+.impact-scores { font-size: .7rem; color: var(--catalogue-panel-text); }
+.impact-scores span { flex: 1 1 8rem; }
+.impact-scores strong { display: block; color: inherit; }
+.impact-pages { padding: .6rem 0; font-size: .72rem; }
+.company-catalogue #impact-method { border-bottom: 1px solid var(--s5-line); }
+#impact-method p, #impact-method ol { margin: .5rem 1rem 1rem; line-height: 1.6; }
+.company-catalogue .impact + .company-markets { margin: 1rem 0; }
+@media (max-width: 880px) {
+  .impact-stage { grid-template-columns: minmax(0, 1fr); }
+  .impact-lead { border-left: none; border-top: 1px solid #34516e; }
+  .impact-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .impact-world { min-height: 8rem; width: 100%; aspect-ratio: auto; height: clamp(8rem, 37vw, 16rem); }
+}
+@media (max-width: 560px) {
+  .impact-map button { font-size: .6rem; min-height: 1.6rem; padding: .25rem .4rem; }
+  .impact-world button::before { display: none; }
+  .impact-world [data-region="sp500"] {left: 19%;top: 22%}
+  .impact-world [data-region="ibex"] {left: 45%;top: 44%}
+  .impact-world [data-region="asia"] {left: 81%;top: 39%}
+  .impact-world [data-region="apac"] {left: 81%}
+  .impact-world [data-region="europa"] {top: 14%}
+  .impact-tools label:nth-child(2) { grid-column: 1/-1; grid-row: 2; }
+  .impact-tools label:nth-child(3) { grid-column: 1/-1; grid-row: 3; }
+  .impact-tools button { grid-column: 2; grid-row: 1; }
+  .company-catalogue .impact-rows summary { grid-template-columns: 2rem 1fr 2.6rem .65rem; gap: .35rem; }
+  .impact-rows summary span:nth-child(3) { display:none; }
+  .impact-detail { padding-left: .55rem; }
+}
