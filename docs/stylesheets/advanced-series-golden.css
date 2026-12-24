@@ -586,3 +586,40 @@ body.s5-advanced-series .s5g-rail > .s5g-visual { margin: 0; }
   border-left: 3px solid #e86924;
   background: color-mix(in srgb, #e86924 7%, transparent);
 }
+
+/* Native inference graphs have their own mobile layout. Lead with the graph
+   and give its explanation a separate column at the same reading width. */
+.s5g-views:has(button:nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+body.s5-advanced-series .s5g-native .s5v__canvas {
+  display: grid;
+  grid-template-columns: 100% 100%;
+  grid-template-rows: repeat(3, auto);
+  column-gap: 24px;
+  padding: 2px 6px !important;
+  overflow: clip;
+}
+.s5g-native .s5v__canvas > * { grid-column: 2; min-width: 0; }
+.s5g-native .s5v__canvas > [data-inference-mobile-native] {
+  grid-area: 1 / 1 / 4 / 2;
+  margin-block: 0;
+}
+.s5g-native .s5v__canvas > [inert] { height: 0; min-height: 0; overflow: clip; }
+.s5g-native.s5g-guide-open .s5v__canvas > * { grid-column: 1; }
+.s5g-native.s5g-guide-open .s5v__canvas > [data-inference-mobile-native] { grid-column: 2; }
+body.s5-advanced-series .s5g-rail > .s5g-visual { margin-block: 0 !important; }
+body.s5-advanced-series .s5g-native .s5v-inference-mobile-native {
+  margin: 0;
+  padding: 8px;
+  border: 0;
+  gap: 6px;
+}
+body.s5-advanced-series .s5g-native .s5v-inference-mobile-native h4 {
+  font-size: 18px;
+  margin: 3px 0;
+}
+body.s5-advanced-series .s5g-native .s5v-inference-mobile-native__relation {
+  font-size: 16px;
+  line-height: 1.4;
+  padding: 8px;
+  margin: 0;
+}

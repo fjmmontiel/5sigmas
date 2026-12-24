@@ -241,41 +241,52 @@
     controls.setAttribute('aria-label', en ? 'Diagram view' : 'Vista del diagrama');
     const rail = make('div');
     rail.className = 's5g-rail';
-    const panels = [example, root];
-    figure.append(controls, rail);
-    const buttons = [make('button', en ? 'Example' : 'Ejemplo'),
-      make('button', en ? 'Full diagram' : 'Diagrama completo')];
-    let current = 0;
+    const graph = root.closest('.s5-series-llm-inference-engineering-economics') && root.querySelector('.s5v__canvas');
+    const labels = graph
+      ? (en ? ['Diagram', 'Guide', 'Example'] : ['Diagrama', 'Claves', 'Ejemplo'])
+      : (en ? ['Example', 'Full diagram'] : ['Ejemplo', 'Diagrama completo']);
+    const panels = graph ? [root, example] : [example, root];
+    const buttons = labels.map(label => make('button', label));
     const narrow = matchMedia('(max-width: 650px)');
-    function resize() {
-      if (!rail.isConnected) return;
-      rail.style.height = panels[current].offsetHeight + 'px';
-    }
+    let current = 0;
+    figure.append(controls, rail);
+
     function select(index) {
       current = index;
-      buttons.forEach((button, i) => {
-        button.setAttribute('aria-pressed', String(i === index));
-        panels[i].inert = i !== index;
-      });
+      buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+      const active = index === buttons.length - 1 ? panels[1] : panels[0];
+      panels.forEach(panel => { panel.inert = panel !== active; });
+      if (graph && active === root) {
+        root.classList.toggle('s5g-guide-open', index === 1);
+        for (const part of graph.children) part.inert = part.matches('[data-inference-mobile-native]') !== (index === 0);
+      }
+      rail.scrollLeft = active === panels[0] ? 0 : rail.clientWidth;
       resize();
+    }
+    function resize() {
+      if (!rail.isConnected) return;
+      const panel = panels.find(item => !item.inert);
+      rail.style.height = panel.offsetHeight + 'px';
     }
     buttons.forEach((button, i) => {
       button.type = 'button';
-      button.addEventListener('click', () => {
-        select(i);
-        rail.scrollLeft = rail.clientWidth * i;
-      });
+      button.addEventListener('click', () => select(i));
       controls.append(button);
     });
     rail.addEventListener('scroll', () => {
-      const index = Number(rail.scrollLeft > rail.clientWidth / 2);
-      if (index !== current) select(index);
+      if (!rail.isConnected || !rail.clientWidth) return;
+      const second = rail.scrollLeft > rail.clientWidth / 2;
+      if (second !== panels[0].inert) select(second ? buttons.length - 1 : 0);
     }, {passive: true});
     const observer = new ResizeObserver(resize);
     function restore() {
       observer.disconnect();
       if (root.parentNode === rail) {
         root.inert = false;
+        if (graph) {
+          root.classList.remove('s5g-guide-open', 's5g-native');
+          for (const part of graph.children) part.inert = false;
+        }
         figure.replaceWith(root);
       }
     }
@@ -283,8 +294,8 @@
       if (narrow.matches) {
         root.before(figure);
         rail.append(...panels);
+        if (graph) root.classList.add('s5g-native');
         select(current);
-        rail.scrollLeft = rail.clientWidth * current;
         panels.forEach(panel => observer.observe(panel));
       } else restore();
     }
