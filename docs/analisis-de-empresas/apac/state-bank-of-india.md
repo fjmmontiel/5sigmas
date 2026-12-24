@@ -4,7 +4,7 @@ seo_title: State Bank of India · El pago que sigue pendiente
 description: El asistente de State Bank of India atiende a empresas a cualquier hora. ¿Cómo distinguir una consulta cerrada de un pago resuelto?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -47,6 +47,18 @@ Según la [memoria de SBI de 2025-26, reproducida por BankTrack](https://www.ban
 
 El cierre de marzo de 2026 precede a la presentación de agosto. Esas cifras sitúan al banco y no identifican un gasto en YONO Ji. Para dimensionar el servicio pediría el número de empresas que contactan fuera del horario de oficina, cuántas gestiones pueden cerrar entonces y cuáles necesitan una intervención posterior. Una cuenta con un saldo grande puede generar menos consultas que un comercio que paga a varios proveedores cada día.
 
+## La prueba que el tesorero puede descargar
+
+El [manual de transferencias de YONO Business](https://yonobusiness.sbi.bank.in/ybdocs/User_Manual_Fund_Transfer_and_Quick_Transfer.pdf#page=73) muestra una pantalla de autorización conjunta en la que se puede imprimir o descargar el estado de la operación. El ejemplo dice que la orden se ha enviado al autorizador. Un tesorero puede tener en su poder un PDF perfectamente auténtico y seguir esperando a que un compañero firme.
+
+Para un proveedor que retiene el camión hasta cobrar, el verbo decisivo cambia otra vez. Necesita saber si ha recibido el abono. Si le llega una captura con el estado recortado, una referencia y la hora de creación pueden parecer suficientes para despachar. En la respuesta al ordenante mantendría juntos la hora de consulta, el estado literal y el paso que queda pendiente.
+
+## Cada red deja una pista distinta
+
+Para NEFT, el [Banco de la Reserva de la India](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQNEFT20112026.pdf#page=5) explica cómo el ordenante y el beneficiario pueden consultar a sus respectivas entidades. Menciona la referencia única de la operación, la fecha y el importe entre los datos útiles para localizarla. En otro sistema, IMPS, [NPCI distingue en sus estadísticas](https://www.npci.org.in/what-we-do/imps/imps-bank-performance) operaciones cuya confirmación de abono sigue pendiente. Tomar esa categoría de IMPS y aplicarla a toda orden de YONO crearía una certeza ficticia.
+
+El primer dato que pediría al equipo de producto es la proporción de consultas que se pueden enlazar con una operación y una red concretas dentro de la sesión autorizada. En las demás ofrecería instrucciones generales y una vía para localizar la orden. Atribuir a la cuenta una transferencia deducida por semejanza de importe haría muy difícil corregir el error en la siguiente llamada.
+
 ## Tres grados de autoridad en la misma conversación
 
 El [manual de autorización de pagos nacionales de YONO Business](https://yonobusiness.sbi.bank.in/ybdocs/3.7%20UM_Authorize_Transactons%20%28Authorier_Approver%29%20.pdf#page=4) describe un perfil que aprueba operaciones en las modalidades multiusuario VYApaar y Vistaar. Ese procedimiento ayuda a entender el problema del proveedor. Haber introducido los datos de una orden puede ser una etapa anterior a que la persona correspondiente la autorice.
@@ -56,6 +68,16 @@ Una pregunta general sobre dónde encontrar el menú de aprobación puede resolv
 {{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/estado.html", anim_shell="on") }}
 
 Probaría conversaciones en las que el cliente cambia de empresa a mitad de la consulta. También incluiría dos órdenes idénticas en importe y fecha con destinatarios distintos. Un resultado correcto debe remitir a la referencia adecuada y conservar la diferencia entre «pendiente de firma» y «enviado». Si falta información, pedir una aclaración puede ser la mejor respuesta del turno.
+
+## El reloj de la segunda firma
+
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/contraste-economico.html", anim_shell="on") }}
+
+Si las empresas que esperan una firma concentran el retraso, probaría un aviso al apoderado designado por ellas. Compararía su efecto con el de una explicación más detallada en el chat. La empresa conservaría la elección del firmante y el banco comprobaría que el permiso sigue vigente cuando esa persona abre la operación.
+
+## Qué recibe el turno de mañana
+
+En una derivación guardaría el identificador de la consulta y el último estado comprobado, con su hora. Quien abre el caso al día siguiente consultaría de nuevo el registro antes de responder. El objetivo es que un abono recibido de madrugada cierre la investigación correcta, incluso si nadie volvió a escribir en el chat.
 
 ## Setenta chats cerrados, ¿cuántas gestiones resueltas?
 
@@ -74,3 +96,7 @@ El coste del seguimiento puede cambiar el resultado económico. Si los treinta c
 Compararía el asistente con el buscador y la atención ya existentes en franjas y tipos de cuenta equivalentes. Revisaría por separado las horas sin personal disponible. Derivar a una cola que abre al día siguiente puede dejar una gestión pendiente justo cuando el cliente busca una respuesta inmediata.
 
 Ampliaría las consultas que orientan al firmante correcto si aumenta la finalización verificada sin aumentar órdenes duplicadas ni revelar datos de otra sociedad. En una consulta sobre pagos, la prueba más útil llega después de la conversación, cuando se puede conciliar la respuesta con el registro del banco.
+
+## Cómo valorar una noche de nóminas
+
+Una empresa puede preguntar una sola vez por una remesa con centenares de empleados. Revisaría el resultado por remesa y por instrucción individual. Si 199 de 200 abonos constan como completados, la consulta sobre la persona que falta seguirá abierta aunque el porcentaje agregado redondee al alza. Ampliar el servicio depende de que se pueda aislar esa excepción sin enseñar al interlocutor el resto de la nómina.

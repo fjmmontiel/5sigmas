@@ -4,7 +4,7 @@ seo_title: PDD Holdings · What is a second strawberry harvest worth?
 description: Pinduoduo organised a growing trial with AI. We compare strawberry weight, fruit sold and the cost of repeating the harvest.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -32,6 +32,14 @@ A grower can harvest more fruit and earn less if neighbouring farms all pick in 
 
 Consider two farms with identical monthly output. One ships every Monday. The other ships everything in the final week. With standing weekly orders, the latter could run short before the peak and then pay to dispose of fruit. Picking dates become a commercial variable.
 
+## Who promises to buy the fruit
+
+In [Duo Duo Orchard](https://investor.pddholdings.com/corporate-blog/duo-duo-orchard-brings-fun-mobile-shopping), users tended a virtual tree and could receive real fruit. Pinduoduo says pooled orders let it buy directly from growers and share forecasts so they could delay picking. This second use of AI changes the value of the first. The greenhouse suggests a picking date. The store can find someone willing to receive the box on that date.
+
+The platform knows when a promotion ends and how many rewards are close to redemption. A cooperative with only order history could mistake that spike for a lasting preference for a variety. If it expands acreage and the campaign ends, the farm bears the surplus.
+
+I would split each forecast into kilos reserved at an agreed price, expressions of interest and fruit for rewards. I would follow the order through to settlement with the grower. A full-price sale and a box paid for out of the acquisition budget could earn the farm the same money and leave PDD with opposite outcomes.
+
 ## Between the camera and the valve
 
 The winning team, CyberFarmer.HortiGraph, organised grower expertise, historical cultivation records and image recognition in a knowledge graph. [The organisers](https://www.globenewswire.com/de/news-release/2020/12/16/2145844/0/en/technology-beats-humans-at-growing-strawberries-in-pinduoduo-smart-agriculture-competition.html) describe how the team combined that information with water, fertiliser and climate models. The technology teams also had automatic temperature and humidity controls. The growers made adjustments manually.
@@ -43,6 +51,14 @@ Suppose a sensor detects dry growing medium. A timer opens the valve on schedule
 A blocked emitter changes the diagnosis. A longer watering cycle could soak neighbouring plants while leaving the one that triggered the alert dry. A flow meter on the irrigation zone and an inspection of the emitter help distinguish a fault from changing demand. This matters for training too. Recording the incident as a water shortage could teach the model to prescribe longer cycles for mechanical problems.
 
 To isolate the algorithm’s contribution I would compare beds with the same equipment, cultivar and planting date. Some would use rules agreed with the grower and others would follow the model. Each arm needs a separate irrigation circuit. A shared valve would carry a treatment decision into the control beds.
+
+## Two experiments in one bed
+
+[FAO China’s material for the March 2022 meeting](https://assets.e-agriculture.fao.org/public/blog-post/Webinar%20on%20Smart%20Agriculture%20in%20China%20by%20FAO%20China%20and%20Pinduoduo%20%28Invitation%29.pdf#page=1) reports both competition averages. FAO served as technical adviser. Finding the percentages there helps trace the original comparison, but treating them as a second independent harvest would count the evidence twice.
+
+To separate growing better from selling better, I would first split beds between conventional irrigation and algorithmic assistance. Within each harvest I would divide similar grades between the usual outlet and scheduled delivery. I would tag the boxes before the buyer picks favourites and keep rejected boxes in their original group.
+
+If both kinds of bed earn more when the buyer changes, I would start by negotiating distribution. If only assisted crops improve and only with booked delivery, I would price the equipment together with a pickup commitment. Selling it separately to a grower using the wholesale market would extend a promise the trial never tested.
 
 ## How much can disappear between weighing and payment?
 
@@ -60,6 +76,12 @@ Useful life can decide the purchase. Six cycles with no residual value imply a f
 
 {{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/precio.html", anim_shell="on") }}
 
+## The cost of holding a box overnight
+
+{{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/contraste-economico.html", anim_shell="on") }}
+
+The grower has to decide before final spoilage is known. With a 150-yuan gain in the best case and a 150-yuan loss in the worst, both equally likely, waiting has zero expected value relative to selling today. A minimum purchase guarantee could be worth more than a further tenth of a point in forecast accuracy.
+
 ## Repeating the test in another season
 
 The [2025 call published by FAO](https://www.fao.org/china/news/detail/Call-for-Applications-2025-DuoDuo-Smart-Agriculture-Competition/en) specified six months of trials with domestic strawberry varieties in a three-dimensional growing system. Teams were to build standardised facilities, use domestic hardware and software and consider profitability. These are specifications for a fresh test. Applying the 2020 result would mix different growing environments and time horizons.
@@ -69,3 +91,7 @@ On a commercial farm I would meter electricity at each level. An extra shelf can
 I would also log each manual override and the reason for it. If the farm needs the winning team’s agronomist to interpret images every morning, that time belongs in the cost of replication. A second cycle on another farm would help expose that dependency.
 
 **My purchasing decision.** If simple rules match the model’s margin with fewer hours of supervision, I would keep the sensors and valves. I would pay for prediction once the advantage survives a different operator, a change of season and a deduction for every box that went unsold.
+
+## The last decision before picking
+
+I would leave the farm manager in charge of picking early if refrigeration fails. The cooperative would record time, temperature, available buyer and alternative price. At settlement I would review with the platform who received the alert and when rerouting was still possible. If the order was lost because the truck had already left, the next investment should make it possible to reschedule pickup in time.

@@ -4,7 +4,7 @@ seo_title: China Yangtze Power · The robot that went down at Xiluodu
 description: At Xiluodu a robot took under twenty days to complete a forty-day inspection. How much can be attributed to AI?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -30,6 +30,12 @@ The company operates six large cascade stations along the main stem of the Yangt
 
 Multiplying inspection days saved by the company’s average daily generation would be a mistake. We would need to know which units were offline, whether another job was running concurrently and how much water could have passed through the turbines. A shorter inspection can reduce crew exposure without returning a turbine to service any earlier.
 
+## From a workboat to a shared fleet
+
+In [an account of the maintenance workshop](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2024081107373736858/index.html), the parent company traces the history of its first multipurpose workboat. Work began in 2013 and took five years across design, selection, testing and commissioning. The aim was to serve different installations at Gezhouba and Three Gorges. Sharing machinery across stations predates this generation of robots.
+
+The [2025 description of the network](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2025121219323831831/index.html) covers more than 1,800 kilometres. The group also reports inspections of three Xiluodu tailrace tunnels, the longest measuring 1.8 kilometres. Reach inside a tunnel and time spent in the basin answer different needs. In valuing the fleet I would separate attachments that travel between sites from those that have to fit a particular geometry.
+
 ## Three machines for different surfaces
 
 [Parent company China Three Gorges](https://www.ctg.com.cn/ctgenglish/news_media/news37/2024080621153481506/index.html) described three systems in November 2019. The submersible could reach 300 metres and carried instruments for observation, measurement and intervention. Another robot clung to the concrete surface of a channel to locate damage. A third used vision and three-dimensional modelling to inspect penstocks, the pipes that carry pressurised water to turbines.
@@ -40,11 +46,25 @@ The 300 metres describe a capability. For the Xiluodu inspection, the [operator�
 
 An earlier project provides an unusually useful check. At Xiangjiaba, the company says it compared the first system’s observations with a subsequent inspection after draining the pool. A surface that can later be seen dry offers a way to study which defects the image missed. That comparison at another station does not establish an error rate at Xiluodu.
 
+## When twenty free days buy another job
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/contraste-economico.html", anim_shell="on") }}
+
+Freed days can go three ways. The operator can bring a repair forward, avoid hiring a second crew or return the equipment to storage until the next window. Only the second lends itself directly to finding an avoided invoice. For the first I would request the repair order and the time the affected asset became available again.
+
+Multiplying twenty days by Xiluodu’s capacity and an average electricity price would assume the entire station was idle for that inspection and could sell the additional energy. That would require unit status, water constraints and actual dispatch. If the units would have run just as well with divers, the benefit of reducing human exposure remains even with zero generation uplift.
+
 ## A traceable line of AI research
 
 In May 2025 [China Yangtze Power highlighted its team’s work](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025052208382294936/index.html) on symbolic regression. The [paper in Nature Communications](https://www.nature.com/articles/s41467-025-59288-y) describes Sym-Q, which uses reinforcement learning to search for mathematical expressions that fit observations. A specialist can intervene as the expression takes shape to incorporate knowledge of the phenomenon.
 
 Consider a signal that increases with machine load. Two formulas might fit observations at half load and make quite different predictions near full load. I would hold back observations from other operating regimes to see which relationship remains physically plausible. The paper documents research into the method. The available sources do not connect Sym-Q to the robot that shortened inspection time.
+
+## Finding the same mark a year later
+
+I would keep the original track separate from the interpreted map. For each annotation I would request the fixed landmark used to locate it and the uncertainty around its position. On a return visit, images of a joint taken at different distances can suggest a change in size even if the concrete is unchanged.
+
+The civil engineering lead would decide when two observations refer to the same point. An unresolved discrepancy would remain open alongside the earlier images. I would assess the map by counting how many old marks a different operator can relocate without calling the pilot from the previous campaign.
 
 ## What falls outside the map
 
@@ -61,3 +81,7 @@ To evaluate operator assistance I would give the same survey runs to two groups 
 {{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/ruta.html", anim_shell="on") }}
 
 For the next campaign I would track surface area with a verifiable assessment per labour hour, alongside missed serious defects and underwater exposure time. If the robot improves access but automatic mapping worsens detection in turbid water, I would retain remote imaging and remove that filter from review. The two purchases can be evaluated separately.
+
+## What I would buy for the next outage
+
+If most delay comes from moving equipment, I would price a second set of attachments at the destination before a whole new robot. If both sites need the same specialist on the same day, I would compare training another operator with outsourcing the second inspection. The decisive record would be the schedule of jobs that could not go ahead and the resource missing from each.

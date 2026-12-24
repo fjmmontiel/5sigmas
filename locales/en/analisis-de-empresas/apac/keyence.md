@@ -4,7 +4,7 @@ seo_title: Keyence · Who runs the report when its author is away?
 description: How Phillips Tube Group uses Keyence software to schedule work and which errors can slip through an automated close.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -34,6 +34,14 @@ Those accounts cover Keyence as a whole. They cannot tell us how much it spent o
 
 Sharing access raises a practical question. Before allocating costs by department I would ask when people use the software. If every team needs the same month-end window, what matters is how many jobs the contract allows to run at once. A user count hides that concentration.
 
+## Two ways to sell the same morning
+
+At [Tokai Kikai](https://www.keyence.com/ss/products/software/rk/resources/case-studies/tokaikikai.jsp), staff interviewed by Keyence say they automated 23 processes within a year. With one creator licence they tried to run jobs early in the day to free the seat for people building the next workflows. The scarce resource was the overlap between a finished input file and someone available to correct it.
+
+[OSG describes a different arrangement](https://www.keyence.com/ss/products/software/rk/resources/case-studies/osg-corporation.jsp). It holds one creator and one runner licence, with departments scheduling jobs on dedicated computers. That offers a clue to how Keyence can expand within an account. A second licence becomes valuable when maintaining the automation catalogue and meeting operating deadlines start competing for the same seat.
+
+Both accounts come through the vendor. To estimate how likely another buyer is to follow that path, I would ask how many customers renewed after their first year-end close, how many added capacity and how many returned to spreadsheets. The published cases leave the denominator out.
+
 ## Where AI enters the job
 
 The [RK product description](https://www.keyence.com/ss/products/software/rk/platform/) distinguishes recording steps from generating a draft from a written instruction. Keyence also offers assistance with fragile steps and error diagnosis. Its [FAQ](https://www.keyence.com/ss/products/software/rk/faq/) describes robotic process automation as software carrying out rule-based tasks such as copying data from one application to another.
@@ -45,6 +53,12 @@ Scheduling a run, drafting the rules and checking the output are three different
 {{ include_html("snippets/analisis-de-empresas/apac/keyence/albaranes.html", anim_shell="on") }}
 
 Identifiers have limits too. A delivery note can span several lines and a partial return may refer to the original number. I would check a combination of document, line and movement type with the warehouse lead. I would retain rejected records and the reasons for exclusion so a second person could reproduce the total.
+
+## The file that arrives at five past eight
+
+A workflow can finish without errors while reading yesterday’s data. I would have the source system publish a close identifier, row count and unit total once export finishes. The report would carry that identifier through to the outgoing email. If the same close arrives again, the recipient should be able to tell a resend from a correction.
+
+The warehouse lead would sign off the unit total. IT would maintain a read-only account with a separate output folder. I would reserve changes to the distribution list for the report owner. An instruction intended to add a column would then never need permission to change who receives customer pricing.
 
 ## The cost of keeping a schedule running
 
@@ -60,8 +74,20 @@ To value the AI assistant I would give comparable workflows to two similarly exp
 
 If the assistant saves four hours at creation and requires two extra two-hour repairs, the entire advantage disappears. The change log needs to extend beyond launch. Keep the version used at each close and any manual corrections that followed.
 
+## The value of freeing the seat
+
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/contraste-economico.html", anim_shell="on") }}
+
+In this example, buying capacity to cover a fifteen-minute delay would be a poor choice if purchasing can move earlier. That option disappears when the supplier delivers its statement at eight. I would compare actual arrival times over twelve closes with the contracted schedule. A 7:30 average can hide two deliveries after eight, both at quarter-end.
+
+If each delay requires a $300 rush shipment and separating runs prevents two a year, the spending ceiling for that problem is $600 a year. The second computer and its administration come out of that ceiling. These are assumptions, and the calculation changes if one delay stems from a file nobody has received yet.
+
 ## A rehearsal before allowing the workflow to send
 
 I would replay the last twelve closes using copies of the data as they stood on each date. I would introduce an empty file, a renamed column and an interruption just after delivery. That last fault tests whether the software knows the message has already gone out when the job resumes.
 
 I would keep a second person responsible for release until they could explain discrepancies between the warehouse and report totals without calling the author. If only the original technician can recover a failed close, the dependency Phillips worried about has moved into software maintenance.
+
+## The handover test
+
+Before renewal I would ask someone outside development to recover a failed close using the available instructions. I would time the interval from the first alert to the warehouse receiving a single valid version, including any call to the author. If the only person who can restart the process is still the one on holiday, automating the schedule has barely changed the risk that prompted the purchase.

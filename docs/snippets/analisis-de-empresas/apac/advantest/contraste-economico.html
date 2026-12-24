@@ -1,0 +1,39 @@
+<div class="advantest-contraste-economico" data-demo="advantest-contraste-economico" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.advantest-contraste-economico) {
+
+ :scope { color:#17263d; background:#f5f8ff; padding:clamp(16px,4vw,36px); border-top:4px solid #163a98; --gain:#08665d; --loss:#964112; --pivot:#163a98; --track:#dae3f5; }
+ h3 { margin:0; font-size:clamp(22px,3vw,32px); line-height:1.16; }
+ p { margin:.65rem 0; line-height:1.45; }
+ fieldset { display:flex; flex-wrap:wrap; gap:.4rem; border:0; padding:0; min-width:0; margin:.9rem 0; }
+ legend { font-weight:700; margin-bottom:.45rem; }
+ label { position:relative; cursor:pointer; display:flex; }
+ input { position:absolute; opacity:0; height:1px; width:1px; }
+ label span { border:1px solid currentColor; padding:.45rem .6rem; border-radius:6px; min-height:44px; display:flex; align-items:center; font-size:.8rem; font-weight:600; }
+ input:focus-visible + span { outline:3px solid currentColor; outline-offset:3px; }
+ input:checked + span { box-shadow:inset 0 -4px 0 var(--pivot); color:var(--pivot); }
+ .case { display:none; flex-basis:100%; min-width:0; margin-top:.5rem; }
+ .axis { position:relative; height:30px; background:var(--track); margin:.7rem 0 .4rem; }
+ .axis::before { display:none; content:""; position:absolute; height:calc(100% + 12px); top:-6px; left:50%; border-left:2px solid currentColor; }
+ .axis i { display:block; height:100%; position:absolute; top:0; }
+ .scale { display:flex; justify-content:space-between; gap:8px; font-size:.75rem; }
+ .scale span:last-child { text-align:right; }
+ .result { display:block; text-align:center; font-variant-numeric:tabular-nums; font-size:1.3rem; margin:.6rem 0; }
+ .ref { padding-top:.7rem; border-top:1px solid currentColor; font-size:.72rem; }
+ @media (prefers-reduced-motion:no-preference) { .axis i { animation:widen .34s ease-out; } }
+ @keyframes widen { from { transform:scaleX(0) } }
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .advantest-contraste-economico {color:#eef2ff;background:#17263d;--pivot:#b5caff;--track:#364966;--gain:#69dec9;--loss:#ffbe8e}
+</style>
+<h3>Qué ocupa la estación de prueba</h3><p>Las tres barras utilizan la misma escala de tiempo. Se excluye el ensayo común a las tres.</p><fieldset><legend>Selecciona la vista</legend>
+<label><input name="advantest-contraste-economico" type="radio" value="0" checked><span>Intervalo fijo</span></label>
+<label><input name="advantest-contraste-economico" type="radio" value="1"><span>Intervalo variable</span></label>
+<label><input name="advantest-contraste-economico" type="radio" value="2"><span>Contacto inestable</span></label>
+<div class="case case0"><strong class="result">16 min</strong><div class="axis" style="display:flex;background:transparent" aria-hidden="true"><i style="position:static;background:var(--gain);width:66.667%;border-right:2px solid var(--track)"></i><i style="position:static;background:var(--pivot);width:22.222%;border-right:2px solid var(--track)"></i></div><p style="border-left:6px solid var(--gain);padding-left:.6rem">Limpieza <strong>12</strong></p><p style="border-left:6px solid var(--pivot);padding-left:.6rem">Repeticiones <strong>4</strong></p><p>Seis limpiezas de dos minutos y ocho repeticiones de medio minuto.</p></div>
+<div class="case case1"><strong class="result">12 min</strong><div class="axis" style="display:flex;background:transparent" aria-hidden="true"><i style="position:static;background:var(--gain);width:33.333%;border-right:2px solid var(--track)"></i><i style="position:static;background:var(--pivot);width:33.333%;border-right:2px solid var(--track)"></i></div><p style="border-left:6px solid var(--gain);padding-left:.6rem">Limpieza <strong>6</strong></p><p style="border-left:6px solid var(--pivot);padding-left:.6rem">Repeticiones <strong>6</strong></p><p>Tres limpiezas y doce repeticiones. Quedan cuatro minutos disponibles.</p></div>
+<div class="case case2"><strong class="result">18 min</strong><div class="axis" style="display:flex;background:transparent" aria-hidden="true"><i style="position:static;background:var(--gain);width:33.333%;border-right:2px solid var(--track)"></i><i style="position:static;background:var(--pivot);width:66.667%;border-right:2px solid var(--track)"></i></div><p style="border-left:6px solid var(--gain);padding-left:.6rem">Limpieza <strong>6</strong></p><p style="border-left:6px solid var(--pivot);padding-left:.6rem">Repeticiones <strong>12</strong></p><p>Con veinticuatro repeticiones se pierden dos minutos frente al intervalo fijo.</p></div>
+</fieldset><p class="ref">Supuestos de 5Sigmas con pruebas en serie. No son resultados de STMicroelectronics.</p>
+</div>

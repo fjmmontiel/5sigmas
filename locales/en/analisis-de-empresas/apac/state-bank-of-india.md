@@ -4,7 +4,7 @@ seo_title: State Bank of India · The payment that is still pending
 description: State Bank of India offers businesses an AI assistant at all hours. How can the bank tell a closed chat from a resolved payment?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -30,6 +30,18 @@ According to [SBI’s 2025–26 annual report, hosted by BankTrack](https://www.
 
 The March 2026 year end precedes the August presentation. Those figures put the bank in context and identify no spending on YONO Ji. To size the service I would ask how many businesses get in touch outside office hours, which requests can be completed then and which need later intervention. A large balance can generate fewer questions than a shop paying several suppliers every day.
 
+## The record the treasurer can download
+
+The [YONO Business transfer manual](https://yonobusiness.sbi.bank.in/ybdocs/User_Manual_Fund_Transfer_and_Quick_Transfer.pdf#page=73) shows a joint authorisation screen where users can print or download transaction status. The example says the order has been sent to the authoriser. A treasurer can hold a perfectly authentic PDF while still waiting for a colleague to sign.
+
+For a supplier holding a truck until payment arrives, the decisive verb changes again. The supplier needs to know whether the credit has arrived. A cropped screenshot showing a reference and creation time might look sufficient for dispatch. In the answer to the payer I would keep the lookup time, literal status and outstanding step together.
+
+## Different payment networks leave different clues
+
+For NEFT, the [Reserve Bank of India](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQNEFT20112026.pdf#page=5) explains how senders and beneficiaries can check with their respective banks. It lists the unique transaction reference, date and amount among useful tracing details. For a different system, IMPS, [NPCI’s statistics](https://www.npci.org.in/what-we-do/imps/imps-bank-performance) distinguish transactions where credit confirmation is still outstanding. Applying that IMPS category to every YONO order would create false certainty.
+
+The first figure I would request from product is the share of enquiries that can be linked to a particular transaction and network inside the authorised session. Elsewhere I would offer general guidance and a way to locate the order. Inferring a transfer from a similar amount would make an error particularly difficult to unwind on the next call.
+
 ## Three levels of authority in one conversation
 
 The [YONO Business domestic payment manual](https://yonobusiness.sbi.bank.in/ybdocs/3.7%20UM_Authorize_Transactons%20%28Authorier_Approver%29%20.pdf#page=4) describes an authoriser role for multi-user VYApaar and Vistaar accounts. The procedure helps explain the supplier question. Entering instructions can be a separate stage before the relevant person authorises the payment.
@@ -39,6 +51,16 @@ A general question about finding the approval menu can be answered from current 
 {{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/estado.html", anim_shell="on") }}
 
 I would test conversations where a customer switches companies halfway through. I would also include two orders on the same day for the same amount but with different recipients. A correct answer must preserve the right reference and distinguish “awaiting signature” from “sent”. When information is missing, a clarification can be the best response.
+
+## The second signature clock
+
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/contraste-economico.html", anim_shell="on") }}
+
+If most delay concerns companies waiting for a signature, I would test notifying the signatory they designate. I would compare that with a more detailed chat explanation. The company would retain the choice of signer and the bank would check that authority is current when the signer opens the transaction.
+
+## What the morning shift inherits
+
+On handover I would save the enquiry identifier and the last verified status with its timestamp. The person opening the case the next day would refresh the record before replying. An overnight credit should close the correct investigation even if nobody returns to the chat.
 
 ## Seventy chats ended. How many issues were resolved?
 
@@ -57,3 +79,7 @@ Follow-up costs can change the economics. If the thirty escalations take six adv
 I would compare the assistant with existing search and support during equivalent hours and for similar account types. I would examine unstaffed periods separately. Routing someone to a queue that opens the next morning can leave a case pending precisely when the customer wants an immediate answer.
 
 I would expand guidance to the correct signatory if verified completion rises without duplicate orders or disclosure across businesses. For payment enquiries, the strongest test comes after the conversation, when the answer can be reconciled with the bank’s record.
+
+## Valuing a payroll night
+
+A company may ask just once about a payroll file covering hundreds of employees. I would examine the outcome by file and by individual instruction. If 199 of 200 credits show as complete, the enquiry about the missing person stays open however high the rounded percentage. Expanding the service depends on isolating that exception without showing the caller the rest of the payroll.

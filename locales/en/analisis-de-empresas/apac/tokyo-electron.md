@@ -4,7 +4,7 @@ seo_title: Tokyo Electron · When to stop a chamber for cleaning
 description: Tokyo Electron uses AI to study the gap between wet cleans. When does running a chamber for two extra hours pay off?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -34,6 +34,18 @@ The [30 April presentation, page 19](https://www.tel.com/ir/library/report/pjuom
 
 **How much goes to AI?** Those lines disclose no amount for Epsira or the NVIDIA collaboration. Adding research spending to asset purchases and labelling the result AI investment would turn two group accounting categories into an invented project budget. I would ask for allocated development costs, dedicated equipment and the basis used to apportion shared resources.
 
+## The business that follows a tool sale
+
+[Tokyo Electron’s investor guide](https://www.tel.com/ir/library/investors-guide/hq95qj0000000734-att/InvestorsGuide_E20261109_rev02.pdf#page=122) puts FY2026 Field Solutions sales at ¥626 billion. The division combines parts and services with used equipment and modifications. Together they represent roughly a quarter of consolidated sales. That gives the company a customer base for remote diagnostics even when a client postpones building another fab.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/contraste-economico.html", anim_shell="on") }}
+
+Between 2025 and 2026 parts and services grew by ¥46.8 billion and the second category by ¥40.9 billion. An explanation based solely on software would overlook nearly half the increase and credit AI with conventional repairs. To value the service I would ask how many chambers signed up for additional monitoring, the fee per chamber and which parts stopped selling as interventions became less frequent.
+
+## What the field engineer already bills for
+
+[TEL’s engineering offering](https://www.tel.com/product/service/engineering-services/) already includes periodic work by field engineers and remote analysis of sensor data. If a buyer changes plans when installing Epsira, it matters which services it already paid for. Incremental revenue is the difference between contracts. The cost of responding to new alerts then comes out of that difference.
+
 ## The first clock measures the interval
 
 Imagine a 500-hour machine window, four two-hour cleans and four more hours of breakdowns. That leaves 488 hours to process wafers. If analysis removes one clean with everything else unchanged, it recovers two hours. One extra three-hour incident would be enough to finish below the baseline.
@@ -44,6 +56,12 @@ These are 5Sigmas assumptions. For an actual decision I would match chambers by 
 
 The last batch before a clean deserves special attention. If rework rises near the end of the interval, a monthly average can hide the cost. I would order batches by hours since the last clean and follow each through the inspection that determines acceptance. The chamber identifier needs to travel with them even after another tool takes over.
 
+## The wafer still waiting in line
+
+An hour recovered in a chamber can be worth very little if wafers then queue at a saturated metrology station. I would examine queues upstream and downstream at fifteen-minute intervals. When an hour opens up, does the line ship more accepted output or does more stock await inspection?
+
+Assume there is room for 40 additional wafers and each contributes $100 if shipped. The immediate ceiling is $4,000. If the fab can measure and ship just twelve by the commercial deadline, the contribution brought forward is $1,200. For the other 28 I would separate the financing value of earlier payment from the margin on a sale that would otherwise have been lost altogether.
+
 ## The second clock starts when the tool opens
 
 [Tokyo Electron’s July 2026 announcement](https://www.tel.com/news/topics/2026/20260716_001.html) describes using NVIDIA Isaac and Omniverse libraries to bring designs into digital twins. Robots have to work on different configurations. Rehearsing a path on an up-to-date design makes it possible to look for obstructions before booking time on a production tool.
@@ -53,6 +71,12 @@ The last batch before a clean deserves special attention. If rework rises near t
 In the diagram a relocated bracket puts a component in the path. A technician’s first question would be whether the revision number on the model matches the tool about to be opened. A perfect simulation of the previous revision could approve an impossible move on the current one. I would retain separate records of the revision, simulated result and physical validation.
 
 Elapsed time includes preparation, intervention, checks and a return to processing an acceptable batch. If a robot takes twenty fewer minutes to replace a part but recalibration adds half an hour, the tool has lost ten minutes. This is another hypothetical calculation. The announcement supplies no comparison covering that entire cycle.
+
+## Sharing the risk of a deferred clean
+
+For an availability-based fee I would agree in advance which clock stops when a part is missing, an engineer is busy on another line or quality holds a lot. A contract that stops counting when the chamber door closes rewards a quicker intervention even if acceptance testing is still pending.
+
+I would leave approval of interval changes with the fab’s process owner. TEL would provide signal history, diagnostic version and the recommendation issued at the time. Quality would retain measurements from subsequent wafers even across night shifts. If the apparent gain vanishes once held lots enter the calculation, I would renegotiate how the service is paid for.
 
 ## Inspection gets the final word
 

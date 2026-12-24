@@ -4,7 +4,7 @@ seo_title: Foxconn Industrial Internet · ¿Defecto o reflejo?
 description: FII describe la inspección óptica con AION. Calculamos cómo influyen los falsos avisos y los defectos omitidos en el coste de revisar una placa.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,12 @@ En la [presentación de AION](https://panel.fii-foxconn.com/m/xwzx/226.html), FI
 
 Una planta podría usar la plataforma para preparar conjuntos de imágenes, entrenar versiones y distribuir un modelo aprobado. Para acreditar el resultado en una línea pediría la versión desplegada, la fecha, los productos cubiertos y los defectos encontrados después en otras estaciones. Las dos publicaciones no dan esa cadena de pruebas para la soldadura del ejemplo.
 
+## Dos maneras de equivocarse con una fotografía perfecta
+
+Un conector puede estar intacto y ocupar la posición que correspondía a otro. Una cámara centrada en arañazos y soldaduras defectuosas podría aceptar los dos. En ese caso hace falta comparar la disposición de la placa con la lista de materiales de la orden de fabricación. Si el cliente cambia de revisión a mitad del turno, el mismo conector puede pasar de correcto a incorrecto sin que cambie un solo píxel.
+
+[MVTec LOCO AD](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad) ofrece 3.644 imágenes de cinco categorías para estudiar, entre otros problemas, objetos permitidos en lugares indebidos y componentes ausentes. [MVTec AD 2](https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2) plantea otra dificultad con más de 8.000 imágenes y condiciones de iluminación que pueden faltar durante el entrenamiento. Son dos referencias externas para diseñar pruebas. Ninguna publica la puntuación de AION en la línea de FII.
+
 ## El negocio de fabricar y el de inspeccionar
 
 [FII declaró en 2025](https://panel.fii-foxconn.com/static/upload/2026/06/30/202606302260.pdf#page=6) ingresos de 902.887 millones de yuanes y activos totales de 456.224 millones. El primer importe acumula ventas de un ejercicio y el segundo mide recursos en una fecha. Ninguno permite calcular el margen que aporta una cámara o la inversión dedicada a AION. Es importante conservar el perímetro de FII al leer las cifras de otras empresas del grupo Foxconn.
@@ -53,6 +59,12 @@ La [página 72 del informe](https://panel.fii-foxconn.com/static/upload/2026/06/
 
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/presupuesto.html", anim_shell="on") }}
 
+## Quién paga por adaptar la inspección
+
+FII puede capturar el ahorro de revisar menos placas si cobra una tarifa fija por unidad aceptada y mantiene el precio. En la siguiente negociación, un cliente con acceso al desglose de costes puede pedir una rebaja. Si aporta además las etiquetas de defecto y exige un entorno aislado para su producto, habrá menos trabajo reutilizable al pasar al contrato siguiente.
+
+Para estimar el margen que permanece en la fábrica reuniría las horas facturadas por ingeniería al cambiar de referencia, el coste de mantener una muestra de control y las devoluciones que paga el proveedor. En una serie corta, preparar la primera placa puede consumir más recursos que todas las inspecciones ahorradas durante el pedido.
+
 ## La prueba que reservaría para el final
 
 Si una placa pasa cuatro veces bajo la cámara, una partición aleatoria de fotografías puede dejar tres tomas en el entrenamiento y la cuarta en la evaluación. El detector ya habrá visto la geometría, los arañazos y el color del mismo objeto. Para empezar, mantendría juntas todas las tomas de cada número de serie.
@@ -60,6 +72,14 @@ Si una placa pasa cuatro veces bajo la cámara, una partición aleatoria de foto
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/linea.html", anim_shell="on") }}
 
 Después reservaría una línea completa con su propia iluminación y un lote de otro proveedor. Haría que dos inspectores clasificaran por separado una muestra y guardaría sus desacuerdos. Una zona que ninguno puede resolver con la foto debe pasar a otra prueba, como una comprobación eléctrica cuando corresponda. Etiquetarla a la fuerza convertiría una limitación del instrumento en un error de entrenamiento.
+
+## El número de serie como frontera del ensayo
+
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/contraste-economico.html", anim_shell="on") }}
+
+Guardaría juntas las imágenes tomadas antes y después de girar una placa, así como las que se repiten al atascarse la cinta. Reservaría después una semana completa con un lote de componentes distinto. La primera separación elimina pistas sobre ejemplares conocidos. La segunda expone cambios del proveedor que podrían afectar a toda una tirada.
+
+Una devolución meses después suele describir el síntoma en el aparato montado. Para asociarla con una imagen hace falta mantener la relación entre el número de serie final y la placa instalada, incluidas las sustituciones del taller. Sin ese enlace, un defecto que escapó puede acabar en la cuenta de otra revisión del producto.
 
 ## La paradoja de una línea con pocos defectos
 
@@ -78,3 +98,7 @@ Valoremos el minuto de revisión en un yuan. Si el defecto extra se descubre en 
 Separaría los defectos críticos de las marcas estéticas antes de hacer esa cuenta. Una regla que ahorra minutos al aceptar riesgos incompatibles con la especificación del producto debe quedar fuera de la comparación económica. También seguiría una muestra de piezas aprobadas hasta la prueba final para conocer los fallos que el detector nunca envió a la cola.
 
 La decisión de extender AION a otra línea dependería de repetir el resultado al cambiar la cámara, el lote y el turno. Si al mover una lámpara se dispara la cola, dedicaría el primer presupuesto a estabilizar la iluminación y etiquetar otra muestra. Comprar más capacidad de cálculo dejaría intacto el origen de la confusión.
+
+## La primera unidad de una nueva serie
+
+Al cambiar de orden, producción confirmaría la referencia y calidad aprobaría una muestra física con la revisión correspondiente. El equipo de visión conservaría la imagen de referencia, la configuración óptica y la versión del modelo. Si cambia el color del recubrimiento, contrastaría primero las dos configuraciones sobre esas mismas piezas. Reetiquetar como buenas todas las alertas del primer turno borraría justo la evidencia que permitiría descubrir un problema de fabricación.

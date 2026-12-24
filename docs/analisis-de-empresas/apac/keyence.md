@@ -4,7 +4,7 @@ seo_title: Keyence · Quién prepara el informe cuando falta su autor
 description: Cómo usa Phillips Tube Group el software de Keyence para programar tareas y qué errores pueden sobrevivir a un cierre automático.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,14 @@ Esas cuentas abarcan el negocio de Keyence. De ellas no se puede deducir cuánto
 
 Compartir acceso tiene una consecuencia práctica. Antes de calcular el coste por departamento pediría las horas de uso. Si todas las áreas necesitan ejecutar sus tareas en la misma ventana del cierre, el dato decisivo es cuántos procesos pueden coincidir con la licencia contratada. Un recuento de usuarios oculta esa concentración.
 
+## Dos formas de vender la misma mañana
+
+En [Tokai Kikai](https://www.keyence.com/ss/products/software/rk/resources/case-studies/tokaikikai.jsp), los responsables entrevistados por Keyence cuentan que automatizaron 23 procesos en un año. Con una licencia de creación, procuraban ejecutar las tareas a primera hora para dejar libre el puesto a quienes desarrollaban los siguientes flujos. El recurso escaso era el intervalo en que coincidían un fichero ya cerrado y una persona disponible para corregirlo.
+
+[OSG describe otro reparto](https://www.keyence.com/ss/products/software/rk/resources/case-studies/osg-corporation.jsp). Mantiene una licencia de creación y otra de ejecución, con tareas que programan los propios departamentos en ordenadores dedicados. Es una pista sobre cómo puede crecer Keyence dentro de un cliente. Una segunda licencia adquiere valor cuando mantener el catálogo de automatizaciones y cumplir el horario de operaciones empiezan a competir por el mismo puesto.
+
+Ambos testimonios proceden del proveedor. Para calcular la probabilidad de que otro comprador siga ese camino pediría el número de clientes que renovaron después de su primer cierre anual, cuántos añadieron capacidad y cuántos volvieron a la hoja de cálculo. Los casos publicados dejan fuera el denominador de esa tasa.
+
 ## Qué parte del trabajo hace la IA
 
 La [descripción de RK](https://www.keyence.com/ss/products/software/rk/platform/) distingue la grabación de pasos de la generación de un borrador mediante una instrucción escrita. Keyence también ofrece asistencia para localizar pasos frágiles y diagnosticar errores. En sus [preguntas frecuentes](https://www.keyence.com/ss/products/software/rk/faq/) describe la automatización robótica de procesos como software que ejecuta tareas basadas en reglas, por ejemplo copiar datos de una aplicación a otra.
@@ -62,6 +70,12 @@ Programar la ejecución, generar las reglas y revisar el resultado son tres trab
 {{ include_html("snippets/analisis-de-empresas/apac/keyence/albaranes.html", anim_shell="on") }}
 
 El identificador también tiene límites. Un albarán puede incluir varias líneas y una devolución parcial puede llegar con el número original. Para esa situación usaría la combinación de documento, línea y tipo de movimiento, comprobada con el responsable del almacén. Guardaría los registros descartados y el motivo para que otra persona pueda reproducir el total.
+
+## El fichero que llega a las ocho y cinco
+
+Un flujo puede terminar sin errores y leer los datos de ayer. Haría que el sistema de origen publicase un identificador de cierre, el número de líneas y el total de unidades una vez terminada la exportación. El informe llevaría ese identificador hasta el correo de salida. Si vuelve a entrar el mismo cierre, el destinatario debería poder distinguir un reenvío de una rectificación.
+
+El responsable de almacén firmaría el total de unidades. Informática mantendría la cuenta de ejecución con acceso de lectura y una carpeta de salida separada. Reservaría la modificación de destinatarios a quien autoriza el informe. Así, una instrucción concebida para añadir una columna jamás necesita permiso para cambiar quién recibe precios de cliente.
 
 ## Lo que cuesta mantener el calendario
 
@@ -77,8 +91,20 @@ Para valorar el asistente de IA compararía dos técnicos con experiencia pareci
 
 Si el asistente ahorra cuatro horas al crear el flujo y obliga a dos reparaciones adicionales de dos horas, se consume toda la ventaja. El registro de cambios tiene que sobrevivir al estreno. Conviene conservar qué versión se ejecutó en cada cierre y qué correcciones manuales hicieron falta después.
 
+## Cuánto vale dejar libre el puesto
+
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/contraste-economico.html", anim_shell="on") }}
+
+En el ejemplo, comprar capacidad para cubrir un retraso de quince minutos sería una mala decisión si se puede adelantar compras. Pero esa opción desaparece cuando el proveedor entrega su extracto a las ocho. Compararía la hora real de llegada durante doce cierres con el horario contractual. Un promedio de las siete y media puede esconder dos llegadas después de las ocho, ambas en fin de trimestre.
+
+Si cada retraso exige un transporte urgente de 300 dólares y separar ejecuciones evita dos al año, el límite de gasto atribuible a ese problema es de 600 dólares anuales. Del límite hay que descontar el segundo ordenador y su administración. Los importes son supuestos y la cuenta cambia si uno de los retrasos se debe a un fichero que todavía nadie ha recibido.
+
 ## El ensayo que haría antes de dar acceso a los envíos
 
 Reproduciría los últimos doce cierres con copias de los datos tal como estaban ese día. Introduciría un fichero vacío, un cambio de columna y una interrupción después de enviar el informe. Este último fallo obliga a comprobar que al reanudar la tarea el programa sabe que el mensaje ya salió.
 
 Dejaría la publicación en manos de una segunda persona hasta que pudiera explicar las diferencias entre el total del almacén y el del informe sin recurrir al autor. Si solo el técnico original sabe recuperar un cierre fallido, la dependencia que preocupaba a Phillips se habrá trasladado al mantenimiento del programa.
+
+## La prueba del relevo
+
+Antes de renovar pediría a alguien ajeno a la programación que recuperase un cierre fallido con las instrucciones disponibles. Cronometraría desde la primera alerta hasta la recepción de una única versión válida por el almacén. Incluiría la llamada al autor si fuese necesaria. Si la única persona que sabe reanudar el proceso sigue siendo la que está de vacaciones, automatizar el calendario apenas ha cambiado el riesgo por el que empezó la compra.

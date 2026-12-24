@@ -4,7 +4,7 @@ seo_title: Foxconn Industrial Internet · Defect or reflection?
 description: FII describes optical inspection with AION. We calculate how false alarms and missed defects affect the cost of checking a circuit board.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -28,6 +28,12 @@ In its [AION announcement](https://panel.fii-foxconn.com/m/xwzx/226.html), FII d
 
 A factory could use the platform to prepare image sets, train versions and distribute an approved model. Evidence for one line would include the deployed version, date, products covered and defects found later at other stations. The two publications do not provide that chain of evidence for the solder joint in our example.
 
+## Two ways to misread a perfect photograph
+
+A connector can be intact and occupy another part’s position. A camera looking for scratches and bad solder joints could accept both. Checking that board requires comparing the layout with the work order’s bill of materials. If the customer switches revision mid-shift, the same connector can go from correct to incorrect without a single pixel changing.
+
+[MVTec LOCO AD](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad) offers 3,644 images in five categories to study problems including permissible objects in the wrong place and missing components. [MVTec AD 2](https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2) poses a different challenge with over 8,000 images and lighting conditions that may be absent from training. Both are external references for designing tests. Neither reports an AION score on FII’s line.
+
 ## Manufacturing revenue and inspection costs
 
 [FII reported](https://panel.fii-foxconn.com/static/upload/2026/06/30/202606302260.pdf#page=6) 2025 revenue of 902.887 billion yuan and total assets of 456.224 billion. The first figure covers sales over a year and the second measures resources at a point in time. Neither gives the contribution of an inspection camera or the investment in AION. The boundary of the listed FII business matters when reading figures from other Foxconn companies.
@@ -36,6 +42,12 @@ A factory could use the platform to prepare image sets, train versions and distr
 
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/presupuesto.html", anim_shell="on") }}
 
+## Who pays to adapt inspection
+
+FII can keep the savings from reviewing fewer boards if it charges a fixed fee per accepted unit and holds the price. At renewal a customer with access to the cost breakdown may ask for a discount. If the customer also supplies defect labels and requires an isolated environment, less work will transfer to the next contract.
+
+To estimate the margin retained by the factory I would collect engineering hours billed at changeover, the cost of maintaining a control sample and returns charged to the supplier. On a short run, preparing the first board can consume more resources than all the inspections saved over the order.
+
 ## The test I would hold back
 
 If a board passes under the camera four times, a random split of photographs might leave three shots in training and the fourth in evaluation. The detector will already have seen the geometry, scratches and colour of the same object. I would start by keeping all shots from each serial number together.
@@ -43,6 +55,14 @@ If a board passes under the camera four times, a random split of photographs mig
 {{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/linea.html", anim_shell="on") }}
 
 I would then reserve an entire line with its own lighting and a batch from a different supplier. Two inspectors would classify a sample separately and retain disagreements. An area neither can resolve from a photograph needs another check, such as an electrical test where appropriate. Forcing a label would turn an instrument limitation into a training error.
+
+## Using serial numbers to split the trial
+
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/contraste-economico.html", anim_shell="on") }}
+
+I would keep images taken before and after rotating a board together, including repeats when the belt jams. I would then reserve a complete week with a different batch of components. The first split removes clues about familiar units. The second exposes supplier changes that could affect a whole run.
+
+A return months later usually describes a symptom in the assembled device. Matching it to an image requires maintaining the link between the final serial number and the installed board, including workshop replacements. Without that link, an escaped defect can be charged to another product revision.
 
 ## The paradox of a low defect rate
 
@@ -61,3 +81,7 @@ Value one minute of inspection at one yuan. If the extra defect surfaces at the 
 I would separate critical defects from cosmetic marks before running that calculation. A rule that saves minutes by accepting risks incompatible with the product specification belongs outside the economic comparison. I would also follow a sample of accepted parts to final testing to find failures the detector never sent to review.
 
 I would extend AION to another line only after repeating the result with a different camera, batch and shift. If moving one lamp floods the review queue, I would spend the first budget on stabilising lighting and labelling another sample. More computing capacity would leave the original ambiguity in place.
+
+## The first unit of a new run
+
+At changeover, production would confirm the product code and quality would approve a physical sample for that revision. The vision team would retain the reference image, optical settings and model version. If the coating colour changes, I would first compare the two configurations on those same parts. Relabelling every alert from the first shift as good would erase precisely the evidence needed to uncover a manufacturing problem.

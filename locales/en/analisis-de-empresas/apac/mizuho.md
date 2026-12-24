@@ -4,7 +4,7 @@ seo_title: Mizuho · From faster minutes to a bank’s AI budget
 description: Mizuho plans 50 to 100 billion yen in AI investment over three years. How can a branch check the time saved on meeting minutes?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -34,6 +34,12 @@ The bank acknowledges in the same section that it is still developing its approa
 
 For scale, in the [year to March 2026](https://library.mizuhogroup.com/asset/2d3add2c-4d21-4328-babb-e46ceefc6f80/fg_20260515_2release_eng.pdf) Mizuho reported ordinary income of 9,085,438 million yen, ordinary profit of 1,573,159 million and profit attributable to owners of the parent of 1,248,632 million. Comparing a three-year investment plan directly with one year of earnings mixes periods and accounting categories. Those lines also give no allocation to producing minutes.
 
+## Two projects compete for one budget
+
+In June 2023 [Fujitsu and Mizuho announced trials](https://www.mizuho-fg.co.jp/release/20230619release_jp.html) of generative AI for systems development and maintenance. Generating code was among the tasks under consideration. Three years later the group plan poses a capital allocation question. How much should go into shortening a frequent task and how much into preventing an occasional change from interrupting a critical operation?
+
+A minutes pilot can establish review time within weeks. For the maintenance tool I would ask two teams to reconstruct the scope of a past change without seeing its resolution file. I would count missed dependencies and time until a second engineer reproduced the result. Choosing a winner by daily users would favour meetings from the outset.
+
 ## Who can look things up and who can write
 
 [Mizuho distinguishes](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53) its integrated data infrastructure DAICHI, its financial language model Mizuho LLM and Mizuho Wiz Base for running agents under governance controls. It also lists Wiz Search for consulting procedures and RM Studio for preparing proposals. These components serve different purposes. Knowing which tools exchange information and under what permissions would require the specific configuration at a branch.
@@ -43,6 +49,12 @@ In the opening example I would allow the tool to retrieve an authorised transcri
 {{ include_html("snippets/analisis-de-empresas/apac/mizuho/permiso.html", anim_shell="on") }}
 
 A useful test would include meetings without a decision, conditional offers and approvals granted later. For each, I would record changes to the decision, missing conditions and figures imported from another file. A high average word accuracy can conceal all three when the rest of the conversation is transcribed well.
+
+## The cost of correcting a promise
+
+If the sentence about credit is corrected as the meeting ends, it costs a few minutes of the relationship manager’s time. Once it reaches the sales record, someone has to trace the tasks it triggered. If the customer received a message, the correction may require a new conversation with management. I would log how far each error travelled before discovery.
+
+I would prepare sentence pairs that change a single condition. The client wants to renew if rates fall. The client wants to renew even if rates rise. A reviewer reading only the minutes would choose a next action and point to the wording behind it. Vocabulary overlap would give too much credit to near-identical instructions with opposite commercial consequences.
 
 ## From forty minutes to an available appointment
 
@@ -56,8 +68,20 @@ The monthly hours per employee are a separate measure across tools. Adding them 
 
 In principle, rearranging the diary could fit six appointments. To value them I would track requests received, appointments actually held and time the manager subsequently spent correcting records. At a branch with spare capacity, the benefit might instead appear as fewer late finishes. A comparison across branches should capture both outcomes without valuing the same time twice.
 
+## What would release the next tranche
+
+{{ include_html("snippets/analisis-de-empresas/apac/mizuho/contraste-economico.html", anim_shell="on") }}
+
+A new appointment and a reduction in overtime might both claim the same opening in the calendar. Finance should count it once. For appointments I would use the contribution from meetings that actually happened, removing those simply brought forward from next week. For overtime I would check the branch payroll.
+
 ## When to expand the pilot
 
 I would stagger the rollout across comparable branches and have a sample of minutes reviewed independently without disclosing how they were produced. I would separate simple meetings from files involving several companies or guarantees. A tool used first for the shortest visits can appear faster even if the workflow barely changes.
 
 Time released on simple tasks could justify retaining the assistant there. Before widening permissions to credit decisions I would also require evidence that omitted conditions have not increased, corrections reach every affected record and a second person can trace each approval. That would give one specific part of the three-year plan an economic test.
+
+## A morning without generated minutes
+
+The [Basel Committee’s operational resilience principles](https://www.bis.org/publications/fsi-summary-principles-operational-resilience-executive-summary) call for mapping critical dependencies and testing disruption. I would apply that reasoning to a morning of renewals without the generator. The branch manager would distribute a minimal template covering request, condition, deadline and decision authority. Risk would check which cases progressed and which stalled.
+
+That morning would also yield an inexpensive alternative for comparison. If the form captures conditions just as well and almost as quickly on simple renewals, I would focus Menki-kun on meetings with several speakers and interlocking commitments. I would test it separately there, where misidentifying the speaker could change who owes an obligation.
