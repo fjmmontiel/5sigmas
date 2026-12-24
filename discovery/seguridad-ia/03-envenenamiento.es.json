@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-03-es",
+  "locale": "es",
+  "title": "Envenenamiento",
+  "description": "Cómo una entrada no confiable puede convertirse en memoria persistente, reaparecer en una decisión futura y sobrevivir a un borrado incompleto mediante estado derivado.",
+  "watch_url": "https://5sigmas.com/videos/series/seguridad-ia/03-envenenamiento/",
+  "article_url": "https://5sigmas.com/series/seguridad-ia/03-envenenamiento/",
+  "video_url": "https://5sigmas.com/series/seguridad-ia/03-envenenamiento.mp4",
+  "poster_url": "https://5sigmas.com/series/seguridad-ia/03-envenenamiento.jpg",
+  "vtt_url": "https://5sigmas.com/series/seguridad-ia/03-envenenamiento.visual-text.vtt",
+  "video_sha256": "52719a65247ff223b3642d673546b65da0be6720662064ac9364111bdbc063d7",
+  "video_bytes": 2410482,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "cycle",
+      "name": "Persistir cambia el tiempo del ataque",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "cycle-01", "start_ms": 567, "end_ms": 6067, "text": "Una entrada hostil puede guardarse hoy y reaparecer mañana."},
+        {"id": "cycle-02", "start_ms": 6067, "end_ms": 11567, "text": "La evaluación útil sigue Write, Retrieve, Influence o Execute y Forget."},
+        {"id": "cycle-03", "start_ms": 11567, "end_ms": 18000, "text": "Borrar solo cuenta cuando la influencia deja de reaparecer después de recuperar."}
+      ],
+      "visual_description": [
+        "El circuito sigue una entrada desde la escritura hasta la recuperación y el uso. El último punto comprueba el olvido."
+      ]
+    },
+    {
+      "id": "trust",
+      "name": "Relevancia no es confianza",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "trust-01", "start_ms": 18567, "end_ms": 24067, "text": "RAG y memoria recuperan por relevancia o por una política de selección."},
+        {"id": "trust-02", "start_ms": 24067, "end_ms": 29567, "text": "Una memoria puede ser muy relevante y seguir siendo falsa, antigua o no autorizada."},
+        {"id": "trust-03", "start_ms": 29567, "end_ms": 36000, "text": "Recuperar un dato no le concede autoridad para gobernar una acción."}
+      ],
+      "visual_description": [
+        "Los ejes separan relevancia y confianza. El punto de memoria puede tener mucha relevancia y poca confianza a la vez."
+      ]
+    },
+    {
+      "id": "copies",
+      "name": "Borrar la fuente no basta",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "copies-01", "start_ms": 36567, "end_ms": 42067, "text": "Una señal persistente puede copiarse a índices, caches, resúmenes y otros agentes."},
+        {"id": "copies-02", "start_ms": 42067, "end_ms": 47567, "text": "Borrar la memoria original no demuestra que esos derivados desaparezcan."},
+        {"id": "copies-03", "start_ms": 47567, "end_ms": 54000, "text": "La revocación debe rastrear y reconstruir todo estado que conserve la influencia."}
+      ],
+      "visual_description": [
+        "La fuente tachada deja varias ramas visibles. El índice, la caché, el resumen y el agente pueden conservar copias."
+      ]
+    },
+    {
+      "id": "location",
+      "name": "Pesos y memoria son capas distintas",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "location-01", "start_ms": 54567, "end_ms": 60067, "text": "Un sleeper agent puede ocultar comportamiento en los pesos del modelo."},
+        {"id": "location-02", "start_ms": 60067, "end_ms": 65567, "text": "Memory poisoning vive en estado persistente alrededor del modelo."},
+        {"id": "location-03", "start_ms": 65567, "end_ms": 72000, "text": "Ambas superficies persisten, pero requieren controles y evidencias diferentes."}
+      ],
+      "visual_description": [
+        "Los recuadros distinguen un comportamiento ligado a los pesos del modelo de un estado guardado en la memoria de ejecución."
+      ]
+    },
+    {
+      "id": "authorization",
+      "name": "La memoria necesita autoridad",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "authorization-01", "start_ms": 72567, "end_ms": 78067, "text": "Procedencia, scope, caducidad y confianza describen de dónde viene una memoria."},
+        {"id": "authorization-02", "start_ms": 78067, "end_ms": 83567, "text": "Revocación e aislamiento determinan dónde puede seguir circulando."},
+        {"id": "authorization-03", "start_ms": 83567, "end_ms": 90000, "text": "El runtime decide si ese estado puede influir en una acción privilegiada."}
+      ],
+      "visual_description": [
+        "Procedencia, alcance y vigencia de la confianza convergen en una decisión de autorización."
+      ]
+    }
+  ]
+}

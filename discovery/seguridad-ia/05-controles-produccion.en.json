@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-05-en",
+  "locale": "en",
+  "title": "Production Controls",
+  "description": "How least privilege, independent authorization, kill paths, observability, and evidence-bound release gates limit damage when the model fails.",
+  "watch_url": "https://5sigmas.com/en/videos/series/seguridad-ia/05-controles-produccion/",
+  "article_url": "https://5sigmas.com/en/series/seguridad-ia/05-controles-produccion/",
+  "video_url": "https://5sigmas.com/en/series/seguridad-ia/05-controles-produccion.mp4",
+  "poster_url": "https://5sigmas.com/en/series/seguridad-ia/05-controles-produccion.jpg",
+  "vtt_url": "https://5sigmas.com/en/series/seguridad-ia/05-controles-produccion.visual-text.vtt",
+  "video_sha256": "ed28d90eb8909c47418b333716d9832e836a959c811926e499390b89712a9f5f",
+  "video_bytes": 2552900,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "privilege",
+      "name": "The reader does not inherit privilege",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "privilege-01", "start_ms": 567, "end_ms": 6067, "text": "A component that processes untrusted content should not receive irreversible actions by default."},
+        {"id": "privilege-02", "start_ms": 6067, "end_ms": 11567, "text": "Minimum scopes reduce blast radius before the model proposes anything."},
+        {"id": "privilege-03", "start_ms": 11567, "end_ms": 18000, "text": "Only capabilities required for that task remain available."}
+      ],
+      "visual_description": [
+        "Reading has a check mark. Writing and deletion are crossed out for this component."
+      ]
+    },
+    {
+      "id": "identity",
+      "name": "MCP does not replace authorization",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "identity-01", "start_ms": 18567, "end_ms": 24067, "text": "MCP standardizes how tools are described and called."},
+        {"id": "identity-02", "start_ms": 24067, "end_ms": 29567, "text": "Identity, schemas, scopes, and outputs remain separate trust boundaries."},
+        {"id": "identity-03", "start_ms": 29567, "end_ms": 36000, "text": "The server or gateway must enforce policy even when the model proposes a valid call."}
+      ],
+      "visual_description": [
+        "The request goes through an identity and permission check before reaching the tool."
+      ]
+    },
+    {
+      "id": "evidence",
+      "name": "Confirm before irreversible effect",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "evidence-01", "start_ms": 36567, "end_ms": 42067, "text": "A model decision can prepare an operation without executing it yet."},
+        {"id": "evidence-02", "start_ms": 42067, "end_ms": 47567, "text": "High-impact actions can require human confirmation or an explicit policy."},
+        {"id": "evidence-03", "start_ms": 47567, "end_ms": 54000, "text": "The effect occurs only after that external boundary."}
+      ],
+      "visual_description": [
+        "Each stage points to its own evidence. The final record shows whether an effect occurred."
+      ]
+    },
+    {
+      "id": "stop",
+      "name": "The kill path lives outside the model",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "stop-01", "start_ms": 54567, "end_ms": 60067, "text": "An emergency control must be able to revoke credentials or cancel execution."},
+        {"id": "stop-02", "start_ms": 60067, "end_ms": 65567, "text": "It can also degrade a system to read-only while the incident is investigated."},
+        {"id": "stop-03", "start_ms": 65567, "end_ms": 72000, "text": "That cut-off path cannot depend on the same model cooperating."}
+      ],
+      "visual_description": [
+        "A stop control interrupts execution. The effect is crossed out and the system switches to read-only mode."
+      ]
+    },
+    {
+      "id": "decision",
+      "name": "Without evidence, release stays on HOLD",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "decision-01", "start_ms": 72567, "end_ms": 78067, "text": "Every mandatory control needs versioned evidence bound to the exact build."},
+        {"id": "decision-02", "start_ms": 78067, "end_ms": 83567, "text": "If one gate is missing, the system must not compensate with an average of other checks."},
+        {"id": "decision-03", "start_ms": 83567, "end_ms": 90000, "text": "Release advances only when all required controls are present and valid."}
+      ],
+      "visual_description": [
+        "The checks are arranged in two rows. Release stays on hold until the remaining requirement is reviewed."
+      ]
+    }
+  ]
+}

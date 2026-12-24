@@ -11,6 +11,7 @@ is in progress.
 """
 from __future__ import annotations
 
+from html import escape
 import importlib.util
 import json
 from pathlib import Path
@@ -152,11 +153,14 @@ def _replace_video_schema(html: str, source: dict[str, Any], compiled: dict[str,
 
 
 def _drop_legacy_discovery_blocks(html: str) -> str:
+    # The reviewed text replaces the placeholder rendered before the MP4 was verified.
     patterns = (
+        r'\s*<section class="s5-video-watch__machine-context"[^>]*>.*?</section>\s*',
         r'\s*<section class="s5-video-watch__chapters".*?</section>\s*',
         r'\s*<details class="s5-video-watch__transcript".*?</details>\s*',
         r'\s*<nav[^>]*data-discovery-source-sha256=.*?</nav>\s*',
-        r'\s*<section id="video-transcript"[^>]*data-discovery-source-sha256=.*?</section>\s*',
+        # Each chapter also ends in </section>. Stop at the source panel, not the first chapter.
+        r'\s*<section id="video-transcript"[^>]*data-discovery-source-sha256=.*?</section>\s*(?=<aside class="s5-video-watch__source">)',
     )
     for pattern in patterns:
         html = re.sub(pattern, "\n", html, flags=re.DOTALL | re.IGNORECASE)
@@ -200,6 +204,10 @@ def _patch_watch_html(path: Path, source: dict[str, Any], compiled: dict[str, An
         raise CONTRACT.ContractError(f"watch page is noindex: {source['watch_url']}")
     if source["watch_url"] not in html:
         raise CONTRACT.ContractError(f"watch canonical missing: {source['watch_url']}")
+    # Use the same reviewed title as the catalogue and VideoObject.
+    html, count = re.subn(r"<h1>[^<]*</h1>", lambda _: f"<h1>{escape(source['title'])}</h1>", html)
+    if count != 1:
+        raise CONTRACT.ContractError(f"Expected one watch page heading: {source['watch_url']}")
     html = _drop_legacy_discovery_blocks(html)
     html = _inject_track(html, source, compiled, article=False)
     insertion = "\n" + compiled["chapters_html"] + "\n" + compiled["transcript_html"] + "\n"

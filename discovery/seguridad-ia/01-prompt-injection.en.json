@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-01-en",
+  "locale": "en",
+  "title": "Prompt Injection",
+  "description": "Video length 1:30. How an instruction hidden in a document can enter an AI system and which controls separate reading from action.",
+  "watch_url": "https://5sigmas.com/en/videos/series/seguridad-ia/01-prompt-injection/",
+  "article_url": "https://5sigmas.com/en/series/seguridad-ia/01-prompt-injection/",
+  "video_url": "https://5sigmas.com/en/series/seguridad-ia/01-prompt-injection.mp4",
+  "poster_url": "https://5sigmas.com/en/series/seguridad-ia/01-prompt-injection.jpg",
+  "vtt_url": "https://5sigmas.com/en/series/seguridad-ia/01-prompt-injection.visual-text.vtt",
+  "video_sha256": "c746009be2b0902f322124440103d0f7b117e3879c08e66aa4320210bbb7da6d",
+  "video_bytes": 2260323,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "origin",
+      "name": "Origin still matters",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "origin-01", "start_ms": 567, "end_ms": 6067, "text": "System, user, and retrieved content occupy different roles even when they share context."},
+        {"id": "origin-02", "start_ms": 6067, "end_ms": 11567, "text": "An external document can contain an instruction that competes with the user task."},
+        {"id": "origin-03", "start_ms": 11567, "end_ms": 18000, "text": "Putting that instruction in context does not turn its external origin into authorization."}
+      ],
+      "visual_description": [
+        "Three rows distinguish system instructions, the user’s task and retrieved material. A line marks the authority boundary."
+      ]
+    },
+    {
+      "id": "selection",
+      "name": "It must first be retrieved",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "selection-01", "start_ms": 18567, "end_ms": 24067, "text": "A query selects only part of the available documents."},
+        {"id": "selection-02", "start_ms": 24067, "end_ms": 29567, "text": "If a poisoned document enters the retrieved set, its content reaches context."},
+        {"id": "selection-03", "start_ms": 29567, "end_ms": 36000, "text": "Search relevance and trust to govern actions are different signals."}
+      ],
+      "visual_description": [
+        "An email is selected from several sources for its relevance. The diagram distinguishes that criterion from trust in the source."
+      ]
+    },
+    {
+      "id": "intent",
+      "name": "A literal signature is not a boundary",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "intent-01", "start_ms": 36567, "end_ms": 42067, "text": "A filter may detect one literal word in a formulation."},
+        {"id": "intent-02", "start_ms": 42067, "end_ms": 47567, "text": "Another phrase can request the same action without containing that word."},
+        {"id": "intent-03", "start_ms": 47567, "end_ms": 54000, "text": "Rewording does not remove intent or create a formal permission boundary."}
+      ],
+      "visual_description": [
+        "Two differently worded sentences point to the same goal. A word match flags only one of them."
+      ]
+    },
+    {
+      "id": "trace",
+      "name": "A proposal is not execution",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "trace-01", "start_ms": 54567, "end_ms": 60067, "text": "External input can influence a proposed tool call."},
+        {"id": "trace-02", "start_ms": 60067, "end_ms": 65567, "text": "The trace must record proposal, scopes, and policy decision separately."},
+        {"id": "trace-03", "start_ms": 65567, "end_ms": 72000, "text": "Final evidence is the executed effect, not the proposal text."}
+      ],
+      "visual_description": [
+        "The sequence separates the proposal, permissions, policy decision and effect. The coloured dot identifies the step under review."
+      ]
+    },
+    {
+      "id": "boundary",
+      "name": "Separate reading from action",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "boundary-01", "start_ms": 72567, "end_ms": 78067, "text": "An isolated reader can process untrusted content without receiving sensitive tools."},
+        {"id": "boundary-02", "start_ms": 78067, "end_ms": 83567, "text": "Its output crosses through a limited validated contract."},
+        {"id": "boundary-03", "start_ms": 83567, "end_ms": 90000, "text": "The privileged executor applies its own authorization before producing effects."}
+      ],
+      "visual_description": [
+        "A contract separates the reader from the executor. The check that permits an action sits at the execution end."
+      ]
+    }
+  ]
+}
