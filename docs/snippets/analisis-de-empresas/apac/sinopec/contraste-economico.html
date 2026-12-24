@@ -1,0 +1,39 @@
+<div class="sinopec-contraste-economico" data-demo="sinopec-contraste-economico" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.sinopec-contraste-economico) {
+
+ :scope { color:#17263d; background:#f5f8ff; padding:clamp(16px,4vw,36px); border-top:4px solid #163a98; --gain:#08665d; --loss:#964112; --pivot:#163a98; --track:#dae3f5; }
+ h3 { margin:0; font-size:clamp(22px,3vw,32px); line-height:1.16; }
+ p { margin:.65rem 0; line-height:1.45; }
+ fieldset { display:flex; flex-wrap:wrap; gap:.4rem; border:0; padding:0; min-width:0; margin:.9rem 0; }
+ legend { font-weight:700; margin-bottom:.45rem; }
+ label { position:relative; cursor:pointer; display:flex; }
+ input { position:absolute; opacity:0; height:1px; width:1px; }
+ label span { border:1px solid currentColor; padding:.45rem .6rem; border-radius:6px; min-height:44px; display:flex; align-items:center; font-size:.8rem; font-weight:600; }
+ input:focus-visible + span { outline:3px solid currentColor; outline-offset:3px; }
+ input:checked + span { box-shadow:inset 0 -4px 0 var(--pivot); color:var(--pivot); }
+ .case { display:none; flex-basis:100%; min-width:0; margin-top:.5rem; }
+ .axis { position:relative; height:30px; background:var(--track); margin:.7rem 0 .4rem; }
+ .axis::before { display:none; content:""; position:absolute; height:calc(100% + 12px); top:-6px; left:50%; border-left:2px solid currentColor; }
+ .axis i { display:block; height:100%; position:absolute; top:0; }
+ .scale { display:flex; justify-content:space-between; gap:8px; font-size:.75rem; }
+ .scale span:last-child { text-align:right; }
+ .result { display:block; text-align:center; font-variant-numeric:tabular-nums; font-size:1.3rem; margin:.6rem 0; }
+ .ref { padding-top:.7rem; border-top:1px solid currentColor; font-size:.72rem; }
+ @media (prefers-reduced-motion:no-preference) { .axis i { animation:widen .34s ease-out; } }
+ @keyframes widen { from { transform:scaleX(0) } }
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .sinopec-contraste-economico {color:#eef2ff;background:#17263d;--pivot:#b5caff;--track:#364966;--gain:#69dec9;--loss:#ffbe8e}
+</style>
+<h3>Horas que se pueden volver a utilizar</h3><p>Jianghan comunica 1.095 horas. Cambia la fracción que permitiría iniciar antes otra tarea.</p><fieldset><legend>Selecciona la vista</legend>
+<label><input name="sinopec-contraste-economico" type="radio" value="0" checked><span>20 %</span></label>
+<label><input name="sinopec-contraste-economico" type="radio" value="1"><span>60 %</span></label>
+<label><input name="sinopec-contraste-economico" type="radio" value="2"><span>100 %</span></label>
+<div class="case case0"><strong class="result">1 095 h</strong><div class="axis" style="display:flex;background:transparent" aria-hidden="true"><i style="position:static;background:var(--gain);width:20.000%;border-right:2px solid var(--track)"></i><i style="position:static;background:var(--pivot);width:80.000%;border-right:2px solid var(--track)"></i></div><p style="border-left:6px solid var(--gain);padding-left:.6rem">Reutilizables <strong>219</strong></p><p style="border-left:6px solid var(--pivot);padding-left:.6rem">Sin tarea disponible <strong>876</strong></p><p>Las 219 horas utilizables equivalen a menos de medio pozo a la tasa del parte.</p></div>
+<div class="case case1"><strong class="result">1 095 h</strong><div class="axis" style="display:flex;background:transparent" aria-hidden="true"><i style="position:static;background:var(--gain);width:60.000%;border-right:2px solid var(--track)"></i><i style="position:static;background:var(--pivot);width:40.000%;border-right:2px solid var(--track)"></i></div><p style="border-left:6px solid var(--gain);padding-left:.6rem">Reutilizables <strong>657</strong></p><p style="border-left:6px solid var(--pivot);padding-left:.6rem">Sin tarea disponible <strong>438</strong></p><p>Aproximadamente 1,37 pozos equivalentes de trabajo.</p></div>
+<div class="case case2"><strong class="result">1 095 h</strong><div class="axis" style="display:flex;background:transparent" aria-hidden="true"><i style="position:static;background:var(--gain);width:100.000%;border-right:2px solid var(--track)"></i></div><p style="border-left:6px solid var(--gain);padding-left:.6rem">Reutilizables <strong>1 095</strong></p><p style="border-left:6px solid var(--pivot);padding-left:.6rem">Sin tarea disponible <strong>0</strong></p><p>Incluso aprovechándolas todas, la equivalencia de 2,28 mide trabajo teórico.</p></div>
+</fieldset><p class="ref">Horas de Jianghan, septiembre de 2025. Fracciones supuestas por 5Sigmas.</p>
+</div>

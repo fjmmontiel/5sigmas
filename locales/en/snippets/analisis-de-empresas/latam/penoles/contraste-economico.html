@@ -1,0 +1,39 @@
+<div class="penoles-contraste-economico" data-demo="penoles-contraste-economico" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.penoles-contraste-economico) {
+
+ :scope { color:#17263d; background:#f5f8ff; padding:clamp(16px,4vw,36px); border-top:4px solid #163a98; --gain:#08665d; --loss:#964112; --pivot:#163a98; --track:#dae3f5; }
+ h3 { margin:0; font-size:clamp(22px,3vw,32px); line-height:1.16; }
+ p { margin:.65rem 0; line-height:1.45; }
+ fieldset { display:flex; flex-wrap:wrap; gap:.4rem; border:0; padding:0; min-width:0; margin:.9rem 0; }
+ legend { font-weight:700; margin-bottom:.45rem; }
+ label { position:relative; cursor:pointer; display:flex; }
+ input { position:absolute; opacity:0; height:1px; width:1px; }
+ label span { border:1px solid currentColor; padding:.45rem .6rem; border-radius:6px; min-height:44px; display:flex; align-items:center; font-size:.8rem; font-weight:600; }
+ input:focus-visible + span { outline:3px solid currentColor; outline-offset:3px; }
+ input:checked + span { box-shadow:inset 0 -4px 0 var(--pivot); color:var(--pivot); }
+ .case { display:none; flex-basis:100%; min-width:0; margin-top:.5rem; }
+ .axis { position:relative; height:30px; background:var(--track); margin:.7rem 0 .4rem; }
+ .axis::before { content:""; position:absolute; height:calc(100% + 12px); top:-6px; left:50%; border-left:2px solid currentColor; }
+ .axis i { display:block; height:100%; position:absolute; top:0; }
+ .scale { display:flex; justify-content:space-between; gap:8px; font-size:.75rem; }
+ .scale span:last-child { text-align:right; }
+ .result { display:block; text-align:center; font-variant-numeric:tabular-nums; font-size:1.3rem; margin:.6rem 0; }
+ .ref { padding-top:.7rem; border-top:1px solid currentColor; font-size:.72rem; }
+ @media (prefers-reduced-motion:no-preference) { .axis i { animation:widen .34s ease-out; } }
+ @keyframes widen { from { transform:scaleX(0) } }
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .penoles-contraste-economico {color:#eef2ff;background:#17263d;--pivot:#b5caff;--track:#364966;--gain:#69dec9;--loss:#ffbe8e}
+</style>
+<h3>The quarter that narrowed the shortfall</h3><p>The reference is refined zinc output through September 2025. The centre marks parity. Compare three outcomes for 2026.</p><fieldset><legend>Scenario</legend>
+<label><input name="penoles-contraste-economico" type="radio" value="0" checked><span>Flat third quarter</span></label>
+<label><input name="penoles-contraste-economico" type="radio" value="1"><span>Reported 2026</span></label>
+<label><input name="penoles-contraste-economico" type="radio" value="2"><span>Parity</span></label>
+<div class="case case0"><p>129 175 − 141 219</p><div class="axis" aria-hidden="true"><i style="right:50%;transform-origin:right;background:var(--loss);width:50.000%"></i></div><div class="scale"><span>Shortfall</span><span>0</span><span>Surplus</span></div><strong class="result">−12 044 t</strong><p>Repeating the 45,517 tonnes from the 2025 quarter would have preserved the June gap.</p></div>
+<div class="case case1"><p>134 816 − 141 219</p><div class="axis" aria-hidden="true"><i style="right:50%;transform-origin:right;background:var(--loss);width:26.582%"></i></div><div class="scale"><span>Shortfall</span><span>0</span><span>Surplus</span></div><strong class="result">−6 403 t</strong><p>The quarter produced 51,158 tonnes and closed the gap by 5,641.</p></div>
+<div class="case case2"><p>141 219 − 141 219</p><div class="axis" aria-hidden="true"><i style="right:50%;transform-origin:right;background:var(--loss);width:0.000%"></i></div><div class="scale"><span>Shortfall</span><span>0</span><span>Surplus</span></div><strong class="result">0 t</strong><p>Quarterly output of 57,561 tonnes would have matched the previous cumulative figure.</p></div>
+</fieldset><p class="ref">Peñoles, third-quarter 2026 report, p. 10. First and last cases are hypothetical.</p>
+</div>
