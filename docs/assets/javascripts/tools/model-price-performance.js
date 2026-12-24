@@ -650,5 +650,114 @@
     }).observe(chartPoints);
   }
 
+  // On narrow screens the same form drives four views. Reuse the live controls
+  // so selections, source links, exports and share URLs stay in sync.
+  function mobileComparison() {
+    const narrow = matchMedia('(max-width: 740px)');
+    const nav = root.querySelector('.s5-model-jump');
+    const form = root.querySelector('[data-s5-tool-form]');
+    const [cost, filters, axes] = form.querySelectorAll('.s5-tool-controls__section');
+    const actions = form.querySelector('.s5-tool-actions');
+    const feedback = form.querySelector('.s5-tool-feedback');
+    const sections = [
+      [cost],
+      [filters, root.querySelector('.s5-model-counts'), root.querySelector('.s5-model-kpis')],
+      [axes, root.querySelector('#model-map'), focus],
+      [root.querySelector('#model-data')]
+    ];
+    const related = root.querySelector('[data-s5-related-content]');
+    const costLink = document.createElement('a');
+    costLink.href = '#model-cost';
+    costLink.textContent = locale === 'es' ? 'Coste' : 'Cost';
+    const links = [costLink, ...nav.querySelectorAll('a')];
+    const names = links.map(link => link.textContent);
+    const track = document.createElement('div');
+    track.className = 's5-model-pages';
+    const pages = sections.map(() => track.appendChild(document.createElement('div')));
+    pages.forEach((page, i) => {
+      page.tabIndex = -1;
+      page.setAttribute('role', 'group');
+      page.setAttribute('aria-label', names[i].replace(' ↓', ''));
+    });
+    const more = document.createElement('details');
+    const caption = document.createElement('summary');
+    caption.textContent = locale === 'es' ? 'Lecturas relacionadas' : 'Related reading';
+    more.append(caption);
+    const markers = new Map();
+    function move(node, parent) {
+      const marker = document.createComment('');
+      markers.set(node, marker);
+      node.before(marker);
+      parent.append(node);
+    }
+    let selected = 0;
+    function size() {
+      if (track.isConnected) track.style.height = pages[selected].offsetHeight + 'px';
+    }
+    function select(index, scroll) {
+      selected = index;
+      links.forEach((link, i) => {
+        if (index === i) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+      size();
+      if (scroll) track.scrollLeft = index * track.clientWidth;
+    }
+    function followHash() {
+      const i = links.findIndex(link => link.hash === location.hash);
+      if (track.isConnected && i >= 0) select(i, true);
+    }
+    const observer = new ResizeObserver(size);
+    function layout() {
+      if (narrow.matches) {
+        links.forEach((link, i) => { link.textContent = names[i].replace(' ↓', ''); });
+        cost.id = 'model-cost';
+        sections[1][1].setAttribute('aria-live', 'polite');
+        nav.prepend(costLink);
+        form.prepend(track);
+        sections.forEach((nodes, i) => nodes.forEach(node => move(node, pages[i])));
+        move(actions, form);
+        move(feedback, form);
+        related.before(more);
+        move(related, more);
+        pages.forEach(page => observer.observe(page));
+        select(selected, true);
+        followHash();
+      } else if (track.isConnected) {
+        observer.disconnect();
+        markers.forEach((marker, node) => marker.replaceWith(node));
+        markers.clear();
+        track.remove();
+        more.remove();
+        costLink.remove();
+        cost.removeAttribute('id');
+        sections[1][1].removeAttribute('aria-live');
+        links.forEach((link, i) => {
+          link.textContent = names[i];
+          link.removeAttribute('aria-current');
+        });
+      }
+    }
+    links.forEach((link, i) => link.addEventListener('click', event => {
+      if (!track.isConnected || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      select(i, true);
+      history.replaceState(history.state, '', link.hash);
+      if (event.detail === 0) pages[i].focus({ preventScroll: true });
+    }));
+    track.addEventListener('scroll', () => {
+      const index = Math.round(track.scrollLeft / track.clientWidth);
+      if (pages[index] && index !== selected) select(index, false);
+    }, { passive: true });
+    track.addEventListener('focusin', event => {
+      const index = pages.findIndex(page => page.contains(event.target));
+      if (index >= 0 && index !== selected) select(index, true);
+    });
+    window.addEventListener('hashchange', followHash);
+    narrow.addEventListener('change', layout);
+    layout();
+  }
+
+  mobileComparison();
   initialize();
 })();

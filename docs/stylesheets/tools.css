@@ -568,3 +568,45 @@
 /* These forms can exceed the viewport. Let the final actions scroll clear of fixed controls. */
 :is([data-s5-llm-calculator], [data-s5-model-explorer]) .s5-tool-controls { position: static; }
 :is([data-s5-llm-calculator], [data-s5-model-explorer]) .s5-tool-action { scroll-margin-block: 5rem; }
+
+@media (max-width: 740px) {
+  [data-s5-model-explorer]:has(.s5-model-pages) .s5-page-intro { margin-bottom: 0; padding-bottom: .4rem; }
+  [data-s5-model-explorer]:has(.s5-model-pages) .s5-model-jump {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2px;
+    margin-top: .5rem;
+  }
+  .s5-model-jump:has([aria-current]) a {
+    display: grid;
+    place-items: center;
+    min-height: 44px;
+    font-size: 14px;
+    text-decoration: none;
+    color: var(--s5-text);
+    border-bottom: 2px solid var(--s5-line);
+  }
+  .s5-model-jump:has([aria-current]) a[aria-current] {
+    color: var(--comparison-blue);
+    border-color: currentColor;
+  }
+  .s5-model-workbench:has(.s5-model-pages) { display: block; margin-top: 0; }
+  .s5-model-workbench:has(.s5-model-pages) .s5-model-results { display: none; }
+  .s5-model-pages {
+    display: grid;
+    grid-auto-columns: 100%;
+    grid-auto-flow: column;
+    align-items: start;
+    overflow: auto hidden;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+  }
+  .s5-model-pages > div { min-width: 0; scroll-snap-align: start; display: flow-root; }
+  .s5-model-pages :is(#model-cost, #model-filters, #model-map, #model-data) { scroll-margin-top: 6rem; }
+  [data-s5-model-explorer]:has(.s5-model-pages) :is(.s5-model-method,[data-s5-source].s5-section,details:has(> [data-s5-related-content])) { margin-block: .6rem; padding-block: 0; }
+  [data-s5-model-explorer]:has(.s5-model-pages) > :is(details, [data-s5-source].s5-section) { margin-top: .6rem !important; }
+  .s5-model-pages > div:focus-visible { outline: 2px solid var(--comparison-blue); outline-offset: -2px; }
+  .s5-model-pages .s5-tool-controls__section { border-bottom: 0; }
+  .s5-model-pages .s5-model-table-section { margin: 0; }
+}

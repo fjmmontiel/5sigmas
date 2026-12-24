@@ -33,7 +33,7 @@
       statuses: {documented: "Published information", disclosed: "See what the source covers", undisclosed: "Unspecified in these sources"}
     }
   };
-  const pageSize = 6;
+  const narrow = matchMedia("(max-width: 650px)");
 
   function element(tag, value = "", className = "") {
     const node = document.createElement(tag);
@@ -82,7 +82,9 @@
   function comparison(data, lang, labels, date) {
     const section = element("section", "", "ac-section");
     section.id = "accelerator-comparison";
-    const title = element("h2", labels.compare);
+    const panel = element("details", "", "ac-compare-panel");
+    panel.open = !narrow.matches || location.hash === "#accelerator-comparison";
+    const title = element("summary", labels.compare);
     const buttons = element("div", "", "ac-choice");
     buttons.setAttribute("role", "group");
     buttons.setAttribute("aria-label", labels.select);
@@ -152,7 +154,7 @@
       });
       buttons.append(button);
     }
-    section.append(
+    panel.append(
       title,
       element("p", labels.compareHelp, "ac-lede"),
       element("span", `${labels.asOf} · ${date}`, "ac-asof"),
@@ -160,6 +162,7 @@
       chart,
       specs
     );
+    section.append(panel);
     render();
     return section;
   }
@@ -214,6 +217,7 @@
         data.families[item.family][lang], data.roles[item.role][lang]
       ].join(" "))
     }));
+    const pageSize = narrow.matches ? 2 : 6;
     let limit = pageSize;
 
     function render() {
@@ -229,7 +233,7 @@
       if (limit === pageSize) list.replaceChildren();
       const records = matched.slice(list.children.length, limit).map(({ item }, i) => {
         const row = element("details", "", "ac-record");
-        row.open = limit === pageSize && i === 0;
+        row.open = !narrow.matches && limit === pageSize && i === 0;
         const identity = element("summary");
         identity.append(
           element("strong", item.name[lang], "ac-material-name"),
@@ -241,7 +245,7 @@
         return row;
       });
       list.append(...records);
-      count.textContent = records.length ? labels.count(records.length, matched.length) : labels.noMatches;
+      count.textContent = records.length ? labels.count(list.children.length, matched.length) : labels.noMatches;
       more.hidden = limit >= matched.length;
     }
 
@@ -264,7 +268,7 @@
       control.addEventListener(event, resetPage);
     }
     more.addEventListener("click", () => {
-      limit += pageSize;
+      limit += 6;
       render();
       if (more.hidden) {
         const last = list.lastElementChild;
@@ -315,6 +319,10 @@
         inventory(data, lang, labels),
         comparison(data, lang, labels, date)
       );
+      const panel = root.querySelector(".ac-compare-panel");
+      root.querySelector('a[href="#accelerator-comparison"]').addEventListener("click", () => {
+        panel.open = true;
+      });
       if (["#accelerator-comparison", "#accelerator-materials"].includes(location.hash)) {
         root.querySelector(location.hash)?.scrollIntoView();
       }
