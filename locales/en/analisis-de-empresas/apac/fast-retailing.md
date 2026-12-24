@@ -34,6 +34,16 @@ The same data show 3,510 stores at the end of fiscal 2026, sixty fewer than a ye
 
 {{ include_html("snippets/analisis-de-empresas/apac/fast-retailing/tiendas.html", anim_shell="on") }}
 
+### What the group spends on systems
+
+At the end of August 2026 [Fast Retailing reported capital expenditure of 112.7 billion yen](https://www.fastretailing.com/eng/ir/library/pdf/tanshin202608_4q_eng.pdf#page=5). UNIQLO International accounted for 68.8 billion and the brand’s Japanese business for 11.3 billion. The systems and other category stands at 26.7 billion, close to 24 in every hundred yen of the total. That category gives an initial sense of the weight shared infrastructure can carry at a company growing across continents.
+
+In [the plan for the year ending August 2027](https://www.fastretailing.com/eng/ir/library/pdf/yearendreport202608_eng.pdf#page=53), the group envisages investment of 133.45 billion yen. The other category, which includes IT, comes to 28.2 billion. UNIQLO International has 87.437 billion allocated to about 105 openings and construction of an automated warehouse. The table excludes investment in right-of-use assets relating to lease payments.
+
+Comparing the category including IT with the previous year’s systems and other line gives a planned increase of about 1.5 billion yen. The increase for UNIQLO International exceeds 18.6 billion. Before reading the larger budget as a commitment to feedback analysis I would check how much of the new capacity is needed just to run warehouses and serve additional stores.
+
+The cost relevant to the knitwear team may be much smaller. It includes linking each observation to a garment, maintaining size equivalents across markets, translating local expressions and preparing a second sample when a pattern emerges. The two financial publications leave the share attributable to the AI system open. We also lack the time specialists spend resolving ambiguous readings.
+
 ## What UNIQLO could already do in 2013
 
 In a [September 2013 presentation](https://www.fastretailing.com/eng/ir/library/pdf/presen130925_uq_02_en.pdf#page=19), Fast Retailing used HEATTECH to explain how a request for thinner yet warmer underwear became a design decision. The route from customer feedback to garment predates current AI analysis. To assess recent spending I would reconstruct how long it took a comment to reach the next prototype under the earlier process.
@@ -41,6 +51,26 @@ In a [September 2013 presentation](https://www.fastretailing.com/eng/ir/library/
 The fabric buying calendar creates a cutoff. Suppose specifications close on the twentieth. Getting a complaint through on the nineteenth instead of the twenty-first could change the whole season. Going from the eighteenth to the twelfth might merely lengthen the backlog. Both shorten reading time, but the commercial effect depends on when orders can still change.
 
 For each collection I would link the first signal, sample approval and first revised order. Recommendations arriving after approval would receive no model credit. I would retain cases where minority feedback prompted a sample the previous team would never have ordered.
+
+### There was already an answer for feel in 2010
+
+[The chronology published by UNIQLO in 2012](https://www.fastretailing.com/eng/ir/library/pdf/presen120926_ht_en.pdf#page=5) traces HEATTECH back to its 2003 launch. In 2007 stretch was added to the men’s and women’s ranges. Antistatic and shape retention features appear in 2009. In 2010 and 2011 the company specifically mentions finer yarn in the women’s range to improve the feel against the skin.
+
+In [its retrospective on twenty years of the line](https://www.fastretailing.com/eng/ir/library/pdf/ar2023_en_sp.pdf#page=26), the group described a combination of four fibres in three threads and recalled a version with cotton on the inside. The cashmere blend in the 2025 report makes more sense alongside that history. The company has addressed requests for softness through yarn thickness, the surface in contact with skin and garment composition.
+
+A designer reading the word “soft” therefore has several options. If irritation occurs only at the neck I would first try a different finish in that area. If it appears when bending the arm I would compare the inside of the sleeve after several wears. Changing the blend across the whole shirt is a much bigger purchasing decision than changing a seam.
+
+To justify using AI here I would look for cases where it brought together equivalent comments in different languages before the sampling deadline. HEATTECH’s history means comparing that result with work already done by people in stores and visiting factories. The extra value may be found in a fabric decision made in time for a particular season.
+
+### The year that starts before winter
+
+[UNIQLO places the concept meeting a year before launch](https://www.fastretailing.com/eng/group/strategy/uniqlobusiness.html). Participants include research and development, merchandising, marketing and materials staff. The company also explains that many products are made in runs of around a million units and that merchandising tracks sales through the season to decide whether to adjust production. These are two different moments to bring the same observation to the buyer.
+
+If the comment reaches the first meeting, the group can request material proposals from several suppliers and prepare samples with different textures. If it comes in as the shirt starts selling, there may still be time to change replenishment volumes across existing variants. The number of shirts that can be changed and the cost of trying will have shifted dramatically.
+
+On a hypothetical run of a million units, one extra yen of material per garment commits a million yen. At the six hundred yen of contribution recovered in the example below, 1,667 garments would have to sell at full price instead of a markdown to pay for that extra yen. The lot size illustrates scale. The size of the cashmere shirt run is undisclosed.
+
+That is why I would keep two outcomes when evaluating the customer centre. The first is the production volume still open to change when the recommendation arrived. The second is the share for which there was time to order a sample, test it and decide. A tool can bring forward the reading of thousands of comments and still miss by a day the last meeting where the order could be changed.
 
 ## From feedback to the product team
 
@@ -50,6 +80,16 @@ Noguchi cites the relaunch of EZY Jeans after incorporating customer input. [UNI
 
 {{ include_html("snippets/analisis-de-empresas/apac/fast-retailing/decisiones.html", anim_shell="on") }}
 
+### Almost eight million more comments
+
+In [the November 2024 review of the Ariake project](https://www.fastretailing.com/eng/sustainability/news/2411131510.html), Fast Retailing reported 31.4 million observations in the year ended that August. The group included contributions to customer centres, online store reviews and information passed on by store staff. Since 2023 it had a shared platform, Management Cockpit, where teams could see information from different markets.
+
+The difference between 31.4 million and the next year’s 39.21 million is 7.81 million, close to 25%. Before interpreting it I would ask which countries joined collection during the year, whether counting changed for a conversation with several requests and how often shoppers were invited to comment after purchase. A new prompt on a receipt can change a historical series in weeks.
+
+[UNIQLO’s account of its business model](https://www.fastretailing.com/eng/group/strategy/uniqlobusiness.html) gives the customer centre a role in distributing feedback to product teams and stores. It is a two-way journey. The employee who heard the original request can check next season whether the complaint persists and whether it concerns the newly arrived version or one bought in the last sale.
+
+To complete that journey I would give the store a photograph of both versions, product codes and a short explanation of what changed. I would count questions resolved by showing the difference and those ending in a return. This provides a way to measure the return on sharing findings even with a full season left before the next manufacturing change.
+
 ## The size with more complaints
 
 Imagine size A draws four complaints about sleeve length in one month and size B draws two. The count suggests looking at A first. Yet the company sold 2,000 units of A and only 500 of B. Per thousand garments sold, A draws two complaints and B draws four.
@@ -58,9 +98,23 @@ Imagine size A draws four complaints about sleeve length in one month and size B
 
 Six comments provide only a clue. I would check for multiple messages from a single purchase and look for the pattern in other weeks. Then I would compare returns for that reason before and after the cutting pattern changed. What happened to the sleeves on size B in the next collection?
 
+### “Long” can also be good news
+
+On [the US product page for a HEATTECH Cashmere Blend shirt](https://www.uniqlo.com/us/en/products/E469765-000/02?colorDisplayCode=03) one reviewer appreciates the slightly long sleeves in cold months and even considers whether they could provide more coverage. A system correctly identifying the garment part and adjective could still send the wrong instruction to pattern makers. I would keep the direction of change the person wants alongside the intended use.
+
+I would prepare a test with three invented comments. “The sleeve is long and covers my wrist nicely.” “The sleeve is long and sticks out of my coat.” “The sleeve was long until I washed it.” The last calls for asking whether the person likes the present result. All three contain words that a count by topic could put in the same column.
+
+{{ include_html("snippets/analisis-de-empresas/apac/fast-retailing/decision.html", anim_shell="on") }}
+
+Leaving the workshop, A is a centimetre longer. After the first wash they are level. By the fifth, B retains a centimetre and a half more than A. The recommendation for the next production run changes depending on when the measurement was taken. Investigating the cause would also require knowing how each sample was washed and dried.
+
 ## The words a store learns
 
 The search engine at [Alibaba](https://www.alibabagroup.com/en-US/document-1915930722120499200) can add a shopper’s intended use to a listing. UNIQLO can take that same phrase into design. If “soft” appears mainly in search and rarely in returns, changing the description deserves a test before ordering another fabric. If it appears after the first wash, the materials team has a different lead.
+
+In the store I would run a blind comparison of two product descriptions for the same shirt. One would explain where the cuff sits when worn under a jacket. The other would keep the general fabric description. I would measure the share choosing the right size first time and the share exchanging it afterwards. More precise wording could address some requests before anyone touches the pattern.
+
+On the search side I would retain queries ending on a product page and those the customer rephrased. If “long sleeves” brings up every winter shirt, offering a filter in centimetres may be more helpful than adding another adjective to the sales copy. The solution belongs to the team responsible for finding a garment.
 
 ## The batch that would have been marked down
 
@@ -70,10 +124,26 @@ A new fabric might sell earlier without lifting seasonal units. Its benefit woul
 
 At 1,800 garments the surplus is 180,000 yen. If fabric adds 30 yen to all 10,000 produced, the added cost is 300,000 yen and the result becomes a loss of 120,000. The fabric premium also affects items already selling well.
 
+### What happens to the price of the other 8,200 garments
+
+In the example, the trial and extra fabric cost together require 1.2 million yen of recovery. At six hundred per unit, two thousand garments must retain their price. The shortfall is two hundred. The yarn buyer could try to close the gap elsewhere in the order.
+
+With 1,800 sales recovered, the amount available to pay for better fibre after funding the trial is 180,000 yen. Divided across ten thousand garments that leaves a maximum premium of eighteen yen each. That is a concrete figure for the purchasing meeting. A negotiated price of fifteen yen leaves thirty thousand yen before returns and other differences.
+
+The next question would be whether the improved fibre can be used only where fabric touches skin. To estimate that option I would ask the supplier for its minimum run and the cost of separating two materials on the line. Half as much special fabric in each garment may still require buying a whole batch and holding the remainder until next winter.
+
 ## What the pattern maker keeps
 
 Design would retain original and proposed samples under distinct identifiers. A panel without access to reviews would compare both after several washes. If preference changes but fit returns rise, I would examine shrinkage and cut before concluding that feedback was misread.
 
+[Fast Retailing’s quality policy](https://www.fastretailing.com/eng/sustainability/products/quality_and_safety.html) describes material testing by outside organisations and other entities at sampling and again before mass production. Colour fastness is one example. The company also describes checks before shipping. To implement sleeve review I would use those stages and distinguish in the record between tests proposed here and those the company already documents.
+
+The record for a new version would have three sign-offs. Customer service would confirm the request was interpreted correctly. Pattern makers would document the change and sizes affected. Quality would record the result of comparing the sample with the delivered batch. If the first industrial run behaves differently from the prototype, even flawless feedback classification leaves a problem in the store.
+
 ## The size nobody could buy
 
 I would add visits selecting an unavailable size. Those potential buyers cannot leave a verified review for that garment. A small replenishment order can reveal whether missing reviews reflect weak interest or missing stock.
+
+On restocking a missing size I would separate notifications leading to purchases from those arriving after the customer chose another item. An order recovered in March has a different value in a city where winter is already over. To decide next year’s production I would ask for the first day the size disappeared and the last day it could still sell at full price.
+
+My last test would bring the two shirts back to the team that received the comments. If the person wanting warmth chooses one and the person seeking softness chooses the other, keeping the requests apart will have helped organise the range. Merging them at the start could have led to a third variant that left both people dissatisfied.

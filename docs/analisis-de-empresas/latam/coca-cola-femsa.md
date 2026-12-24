@@ -53,6 +53,22 @@ Dividir los ingresos totales entre las cajas unidad arroja 66,22 pesos en 2024 y
 
 Hay un ejemplo en [el desglose del tercer trimestre de 2025](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2025/coca-cola-femsa-resultados-3t25.pdf#page=15). México representó el 50 % del volumen y el 39 % de las transacciones según los porcentajes redondeados de la presentación. Al dividir ambas participaciones se obtiene un volumen por transacción cercano a 1,28 veces el promedio del grupo. Una campaña puede parecer mejor por cajas que por ocasiones de compra sencillamente por el peso de México en la muestra.
 
+### La nota que cambia el importe de la inversión
+
+En [el presupuesto publicado al cierre de 2024](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_en/2024/reporte-anual-2024-xbrl.pdf#page=89), Coca-Cola FEMSA situaba la inversión en activos fijos de 2025 entre el 8,5 % y el 9,5 % de los ingresos totales. Hay varias formas de contestar si cumplió ese plan. La primera consiste en buscar al año siguiente la misma tabla del informe para el mercado de valores y conservar su definición.
+
+[La tabla de 2025](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_en/2026/reporte-anual-2025.pdf#page=76) incluye inmuebles, planta y equipo, cargos diferidos y otras inversiones. Comunica un importe neto de 26.765 millones de pesos, equivalente al 9,17 % de los ingresos. Dentro de ese total, México y Centroamérica bajaron de 19.772 a 16.207 millones, mientras que Sudamérica subió de 9.644 a 10.558 millones. Las dos regiones se movieron en direcciones distintas en el año en que Advisor se extendió en México.
+
+Hay una segunda lectura en [la página 12 de los resultados del cuarto trimestre](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2025/coca-cola-femsa-resultados-4t25.pdf#page=12). Al pie de la tabla, la nota octava sitúa lo efectivamente pagado en activos fijos e intangibles en 23.325 millones de pesos, un 7,99 % sobre los mismos ingresos. Se puede gastar dentro de la banda prevista bajo la primera definición y desembolsar una cantidad que queda por debajo de ella.
+
+{{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/decision.html", anim_shell="on") }}
+
+Hay además un porcentaje que dejaría pendiente de conciliación. En [el informe integrado, página 20](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=20), la empresa sitúa el CAPEX sobre ingresos en aproximadamente el 8,2 %. Con los ingresos totales de la cuenta de resultados, ninguna de las dos operaciones anteriores reproduce ese porcentaje. Pediría la lista de ajustes y la base de ingresos que utilizó el equipo que preparó esa página. Los 3.440 millones de diferencia entre las dos barras tampoco permiten identificar el saldo pendiente de pago a un proveedor.
+
+Para 2026 la empresa presupuestó entre un 7 % y un 7,5 % de los ingresos y estimó que México recibiría el 41,6 % de ese presupuesto. En [los primeros nueve meses](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2026/coca-cola-femsa-results-3q26.pdf#page=12), a la cifra de inversión de 11.384 millones le corresponden pagos que la nota de ese trimestre describe como 9.902 millones en activos fijos. En esa misma tabla se aprecia que el CAPEX acumulado hasta septiembre de 2025 había sido de 17.301 millones.
+
+En el cuarto trimestre de 2025 entraron otros 9.464 millones, más de un tercio de todo el año. Al comparar el acumulado de 2026 con un presupuesto anual dejaría margen para el calendario de instalación y aceptación de las líneas. Las inversiones que enumera la embotelladora incluyen producción, distribución, refrigeradores, envases retornables y tecnología. Queda sin identificar la cantidad dedicada a recomendar una promoción.
+
 ## El recorrido de una recomendación hasta el estante
 
 La [página 32 del informe integrado de 2025](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=32) da una pista sobre quién recibe la información. Al completar el despliegue de Juntos+ Advisor en México y Brasil, Coca-Cola FEMSA comunicó que había alcanzado al 72 % de su fuerza de ventas total. El vendedor puede usar la herramienta para decidir qué clientes visitar primero y qué productos revisar cuando está frente al estante.
@@ -67,6 +83,18 @@ La cronología también ayuda. En ese informe la compañía situaba la llegada d
 
 Imaginemos que se entregan veinte cajas adicionales a crédito y al vencimiento quedan ocho en la tienda. A cien pesos de coste por caja, el comerciante aún tiene ochocientos pesos inmovilizados. Antes de repetir la oferta preguntaría si adelantó fondos propios, dejó de pedir otra referencia o consiguió ampliar el plazo. Cada respuesta cambia la rentabilidad de mantener la promoción durante otro ciclo.
 
+### Qué vio primero el vendedor de Brasil
+
+[La presentación de producto de la compañía](https://investors.coca-colafemsa.com/assets/files/presentaciones_es/2023/KOF-Juntos-Presentation-VF.pdf#page=19) muestra una pantalla con el progreso del día, las visitas previstas y los indicadores que cuentan para el cierre del mes. El diseño combina tareas seleccionadas para cada cliente y pedidos que pueden entrar por varios canales. Para valorar el asistente me fijaría en una decisión de apenas unos segundos. Al entrar un pedido por la aplicación de la tienda, ¿qué ocurre con la tarea que esperaba al vendedor en su próxima visita?
+
+Si el pedido ya cubre la recomendación, el comercial puede revisar la ubicación del producto o resolver una devolución. Si al vendedor se le reconoce el pedido solo cuando lo registra personalmente, tiene motivos para repetir la operación o pedir al tendero que espere a la visita. La forma de calcular la comisión puede decidir cuántos pedidos acaban pasando por cada canal.
+
+En [el informe integrado de 2024](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2024/kof-ii-2024-esp.pdf#page=32) la compañía situaba el uso de Advisor en torno al 40 % de los representantes en Brasil. En [la presentación del segundo trimestre de 2025 a analistas](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2025/transcript-2q25.pdf#page=7), la dirección atribuyó a la herramienta mejoras de volumen del orden del 1 % al 2 % en ese país. También anticipó que el despliegue mexicano empezaría entre agosto y septiembre.
+
+En [la llamada del tercer trimestre](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2025/transcript-kof-3q25.pdf#page=4) ya daba cuenta del despliegue en México. El paso del 40 % brasileño al 72 % del equipo total en la memoria siguiente documenta extensión geográfica. Restar los dos porcentajes como si hubieran respondido las mismas personas daría un crecimiento de adopción que la empresa tendría que calcular de nuevo sobre un grupo común.
+
+En [la presentación de cierre de 2025](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2025/kof-4q25-earnings-call-transcript-1.pdf#page=5), los directivos añadieron un dato brasileño de ejecución. La eficiencia geográfica de Advisor había mejorado en más de 9,2 puntos hasta alcanzar el 95,6 %. Para entender qué le aporta al tendero querría ver las reglas con que la aplicación da por válida la localización, las visitas de una misma ruta que quedan fuera y la proporción que acaba en una reposición necesaria.
+
 ## Qué le pides a una simulación
 
 La embotelladora explica que utiliza simulaciones con IA para personalizar promociones en Brasil, México y Colombia. Entre los objetivos menciona cuota de mercado, ingresos y volumen. La propia elección cambia qué oferta parece mejor. [Gestión comercial, página 33](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=33).
@@ -79,6 +107,14 @@ La tienda tendría que vender otras 26 botellas a diez pesos para recuperar esa 
 
 {{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/umbral.html", anim_shell="on") }}
 
+### Cuánto tendría que valer el 1 %
+
+Tomemos la parte baja del intervalo que mencionó la dirección para Brasil. Una ruta hipotética que vende 10.000 cajas en un periodo ganaría cien con una mejora del 1 %. Si cada caja aporta cuatro pesos después de los costes variables, como en la prueba económica de este artículo, se generan 400 pesos para cubrir el servicio durante ese periodo. Mantengo pesos mexicanos en el ejemplo para poder seguir la misma cuenta a lo largo del texto.
+
+Si la mitad de esas cien cajas reaparece como una falta en el siguiente pedido, quedan doscientos pesos. A ese nivel, media hora más de trabajo al día podría cambiar la decisión. Pediría una medida del tiempo que el vendedor dedica a resolver las excepciones generadas por las recomendaciones. Una respuesta rápida en la tienda puede trasladar parte de la jornada al cierre de la ruta.
+
+En la conversación con analistas, el equipo también trataba la recuperación de cuota en la zona de Porto Alegre tras la pérdida de una planta. Para interpretar el intervalo del 1 % al 2 % preguntaría si se incluyeron las tiendas de esa zona, con qué fecha de inicio y cuándo recuperaron la frecuencia normal de entrega. Una mejora de abastecimiento puede tener el mismo aspecto que una gran recomendación cuando solo se mira el volumen.
+
 ## Quién financia los dos pesos de rebaja
 
 El [informe 20-F de Coca-Cola FEMSA, política de reconocimiento de ingresos](https://www.sec.gov/Archives/edgar/data/910631/000162828026025313/kof-20251231.htm) explica que los descuentos de venta se reflejan en la facturación al cliente y se registran por su importe neto en ventas. También describe acuerdos con mayoristas en los que el descuento depende del volumen vendido durante un periodo. Para reconstruir una campaña harían falta las condiciones de la factura al comercio y el precio al que se vendió cada botella al consumidor.
@@ -86,6 +122,10 @@ El [informe 20-F de Coca-Cola FEMSA, política de reconocimiento de ingresos](ht
 Volvamos al ejemplo de 5Sigmas. Supongamos que la tienda paga seis pesos por botella y que ese coste se mantiene. Antes, las 200 botellas le dejaban 800 pesos de margen bruto. Tras la oferta, el coste sigue siendo de 1.200 pesos y el margen baja a 540. Vender otras 26 botellas recuperaría la facturación inicial, pero añadiría solo 104 pesos de margen. Le seguirían faltando 156. Para recuperar los 260 pesos de margen perdidos exclusivamente con ventas a precio normal necesitaría 65 botellas adicionales.
 
 Si la embotelladora aporta un peso por cada una de las 130 botellas en oferta, la tienda recupera 130 pesos. La otra mitad de la pérdida sigue ahí. Desde el punto de vista de la embotelladora hay que observar si esa aportación generó pedidos adicionales o le ayudó a conservar un espacio que iba a perder frente a otra marca. La misma campaña puede merecer dos decisiones diferentes a ambos lados del mostrador.
+
+El modo en que se paga la ayuda también cambia el resultado para el comercio. Si se descuenta un peso en la factura de todas las botellas que entran el lunes, la tienda recibe el apoyo antes de conocer las ventas. Si cobra después por cada unidad que pasó por caja a precio reducido, adelanta el dinero y necesita conservar una prueba de la venta. Para la misma oferta elegiría por adelantado qué registro acepta la embotelladora.
+
+En una tienda que recibe 150 botellas y vende 130 durante la promoción, esa diferencia de criterio afecta a veinte pesos. Si las veinte restantes se venden a precio completo al día siguiente, las dos liquidaciones producirán el mismo número de botellas vendidas y un reparto diferente del margen. Antes de entrenar una nueva simulación preguntaría cuál de los dos convenios estaba en vigor.
 
 ## Cómo saber si la IA eligió mejor
 
@@ -97,9 +137,19 @@ Llevaría las cuentas hasta que el inventario vuelva a un nivel habitual. Descon
 
 Para evaluar la recomendación de la IA compararía grupos de tiendas similares, asignando la oferta al azar dentro de cada grupo. Seguiría las ventas al consumidor, los pedidos y el inventario hasta la siguiente reposición. Al descontar lo que se dejó de vender después, ¿qué margen adicional quedó para cada parte?
 
+### La tienda que queda al otro lado de la calle
+
+Al elegir las tiendas del ensayo miraría cuánto tarda un cliente en caminar desde una hasta la siguiente. En una calle con dos comercios enfrentados, un cartel de descuento puede trasladar público de una acera a otra. Si asignamos una tienda al grupo de promoción y la otra al de comparación, una sola compra que cambia de acera aparece dos veces en la diferencia entre grupos.
+
+Supongamos que ambas vendían cien botellas. Diez compradores cruzan la calle y compran una cada uno. La diferencia entre 110 y 90 es veinte, mientras que la embotelladora sigue vendiendo doscientas entre las dos tiendas. Compararía barrios completos cuando esa sustitución sea frecuente y conservaría el resultado de cada establecimiento para saber a quién beneficia la oferta.
+
 ## La promoción que no llegó fría
 
 La experiencia de [Arca Continental](https://www.arcacontal.com/en/noticia/financial/arca-continental-invests-startup-enhance-traditional-channel-ai-cooling-equipment) con cámaras de nevera aporta una variable ausente en muchos planes comerciales. Un descuento puede estar activo en caja sin que quede producto frío a la vista. Clasificar esa tienda como una promoción fallida atribuiría al precio una limitación de reposición. Revisaría la disponibilidad durante las horas de mayor venta antes de volver a entrenar la simulación.
+
+Examinaría tres horas del mismo día. Por la mañana, al llegar el vendedor, hay botellas y el precio es correcto. A las dos de la tarde el producto se ha agotado. A las seis vuelve a estar disponible y la oferta termina a las siete. Para estimar cuántas ventas se perdieron necesito saber a qué hora suele pasar la gente por delante de la nevera. La parte de la jornada en que estuvo vacía da una respuesta incompleta.
+
+Aprovecharía el contraste con Arca para definir una intervención barata. En una parte de las tiendas el vendedor comprobaría la reserva antes de aceptar la promoción y acordaría con el tendero quién repone a mediodía. Si ese acuerdo produce el mismo resultado que un descuento mayor, la siguiente recomendación que merece probarse es una tarea de reposición.
 
 ## Cuánto deja la segunda semana
 
@@ -109,6 +159,10 @@ La cuenta se hace desde la embotelladora. Descontaría el apoyo al comercio, el 
 
 Si entran 15.000 cajas adicionales y en la semana posterior faltan 4.000 frente al control, quedan 11.000. El saldo es una pérdida de 4.000 pesos. Cerrar el informe el domingo anterior habría mostrado una ganancia de 12.000.
 
+A cuatro pesos de contribución, el coste fijo requiere doce mil cajas. De las quince mil iniciales se pueden perder tres mil en los pedidos siguientes antes de consumir todo el beneficio. El umbral es más fácil de seguir para el equipo comercial si se expresa como la parte del primer aumento que hay que conservar. En este caso son cuatro de cada cinco cajas.
+
 ## El incentivo del equipo comercial
 
 Liquidaría la prueba con ventas del establecimiento al consumidor y pedidos posteriores de reposición. El vendedor conservaría la posibilidad de rechazar una propuesta por falta de espacio y anotaría la razón. Compararía también esas tiendas para evitar que el modelo solo reciba información de promociones fáciles de ejecutar.
+
+Al cierre devolvería a cada vendedor las recomendaciones que descartó y lo que ocurrió después. Si las tiendas en obras repiten el mismo problema, permitiría registrar el fin previsto de la obra y aplazar la sugerencia hasta esa fecha. Una excepción útil deja de consumir tiempo cuando el sistema aprende durante cuánto tiempo sigue siendo válida.

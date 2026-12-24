@@ -1,0 +1,39 @@
+<div class="ambev-decision" data-demo="ambev-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.ambev-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.read {display:grid;grid-template-columns:1fr auto;gap:6px;margin:.8rem 0;font-size:.81rem}
+.read i {grid-column:1/-1;display:block;height:16px;background:linear-gradient(to right,var(--col) var(--kwh),var(--bg) 0)}
+.amt {border-top:2px solid currentColor;padding-top:.45rem;display:block;font-size:1.04rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .ambev-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Dos motores, una factura</h3>
+<p>Se enfría el mismo lote en el mismo tiempo. Varía el caudal y compara la electricidad que demandan el compresor y la bomba.</p>
+<fieldset><legend>Caudal supuesto</legend>
+<label><input type="radio" name="ambev-decision" value="0" checked><span>Bajo</span></label>
+<label><input type="radio" name="ambev-decision" value="1"><span>Medio</span></label>
+<label><input type="radio" name="ambev-decision" value="2"><span>Alto</span></label>
+<div class="case case0"><div class="read">Compresor<b>86</b><i style="--col:var(--a);--kwh:86%"></i>Bomba<b>14</b><i style="--col:var(--b);--kwh:14%"></i></div>
+<strong class="amt">Total · 100 kWh</strong></div>
+<div class="case case1"><div class="read">Compresor<b>74</b><i style="--col:var(--a);--kwh:74%"></i>Bomba<b>20</b><i style="--col:var(--b);--kwh:20%"></i></div>
+<strong class="amt">Total · 94 kWh</strong></div>
+<div class="case case2"><div class="read">Compresor<b>69</b><i style="--col:var(--a);--kwh:69%"></i>Bomba<b>32</b><i style="--col:var(--b);--kwh:32%"></i></div>
+<strong class="amt">Total · 101 kWh</strong></div>
+</fieldset>
+<p class="source">Cifras ficticias en kWh por lote. Escala de cada medidor de 0 a 100. Se supone la misma calidad de salida.</p></div>

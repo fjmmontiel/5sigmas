@@ -1,0 +1,54 @@
+<div class="grupo-nutresa-decision" data-demo="grupo-nutresa-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.grupo-nutresa-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.dash {display:flex;margin:6px 0 12px}
+.dash b {background:var(--a);color:var(--paper);text-align:center;line-height:2;font-size:.81rem}
+.dash b + b {background:var(--b)}
+.trip {margin:1rem 0 .4rem;font-size:.82rem}
+.town,.road {padding-left:6px;border-left:7px solid var(--a);font-size:.77rem}
+.road {border-color:var(--b)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .grupo-nutresa-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>A hundred hours at the wheel</h3>
+<p>In the first period there were 20 alerts per hundred hours in town and 5 on the highway. Both rates fell to 15 and 4. Change the time on each route.</p>
+<fieldset><legend>City hours in period two</legend>
+<label><input type="radio" name="grupo-nutresa-decision" value="0" checked><span>20</span></label>
+<label><input type="radio" name="grupo-nutresa-decision" value="1"><span>50</span></label>
+<label><input type="radio" name="grupo-nutresa-decision" value="2"><span>80</span></label>
+<div class="case case0"><span class="town">City</span> <span class="road">Highway</span>
+<div class="trip">Before · 8 expected alerts</div>
+<div class="dash"><b style="width:20%">20 h</b><b style="width:80%">80 h</b></div>
+<div class="trip">After · 6.2 expected alerts</div>
+<div class="dash"><b style="width:20%">20 h</b><b style="width:80%">80 h</b></div>
+<strong>The fleet average falls.</strong></div>
+<div class="case case1"><span class="town">City</span> <span class="road">Highway</span>
+<div class="trip">Before · 8 expected alerts</div>
+<div class="dash"><b style="width:20%">20 h</b><b style="width:80%">80 h</b></div>
+<div class="trip">After · 9.5 expected alerts</div>
+<div class="dash"><b style="width:50%">50 h</b><b style="width:50%">50 h</b></div>
+<strong>The fleet average rises.</strong></div>
+<div class="case case2"><span class="town">City</span> <span class="road">Highway</span>
+<div class="trip">Before · 8 expected alerts</div>
+<div class="dash"><b style="width:20%">20 h</b><b style="width:80%">80 h</b></div>
+<div class="trip">After · 12.8 expected alerts</div>
+<div class="dash"><b style="width:80%">80 h</b><b style="width:20%">20 h</b></div>
+<strong>The fleet average rises.</strong></div>
+</fieldset>
+<p class="source">5sigmas example with full observation. Fractions represent expected alerts.</p></div>

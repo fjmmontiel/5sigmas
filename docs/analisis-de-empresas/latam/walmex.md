@@ -51,6 +51,18 @@ Las ventas netas sumaron 1.004.494 millones de pesos mexicanos en 2025. Al añad
 
 Los gastos generales crecieron un 7,7 %. La compañía menciona inversiones en aperturas, comercio electrónico y tecnología. Para saber si merece la pena automatizar una tarea concreta, hace falta acercarse al muelle de descarga y cronometrar el trabajo que desaparece y el que se traslada a otra persona. [Comentario sobre gastos y margen](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=41).
 
+### La diapositiva de 41.800 millones y el cierre de 39.000
+
+La [presentación de Walmex del cuarto trimestre de 2025](https://files.walmex.mx/upload/files/2025/EN/Quarterly/4Q25/Walmex_Overview_4Q25.pdf#page=39) conserva una diapositiva titulada en inglés «Investment Plan 2025». La barra de 2025 llega a 41.800 millones de pesos. A su lado, un gráfico reparte el importe entre remodelaciones, aperturas, cadena de suministro y tecnología. La proximidad al cierre del año puede hacer pensar al lector que está mirando el dinero ya invertido.
+
+[En la página 131 de su reporte anual para la Bolsa Mexicana de Valores](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=131), la empresa cifra la inversión de capital realizada en 39.000 millones. Explica que quedó por debajo de lo anunciado por un desfase en la inversión de tiendas y por retrasos en algunos proyectos tecnológicos. Con los importes redondeados, la distancia es de 2.800 millones, alrededor del 6,7 % del programa inicial.
+
+En aquella diapositiva correspondían a tecnología el 11 % del presupuesto y a la cadena de suministro el 18 %. Eso arroja importes previstos de unos 4.598 y 7.524 millones de pesos. Aplicar los mismos porcentajes a los 39.000 millones supondría que todas las áreas sufrieron retrasos proporcionales. La explicación que da la empresa invita precisamente a investigar en qué partidas se concentraron.
+
+El [programa anunciado para 2026](https://files.walmex.mx/upload/files/2026/ES/BMV/Walmex_Programa_de_Inversion_2026.pdf#page=1) asciende a unos 43.000 millones de pesos. Los porcentajes de esas dos áreas pasan al 8 % y al 24 %. En dinero, el plan para tecnología se sitúa en 3.440 millones y el de suministro en 10.320 millones. Una instalación que automatiza el recuento en un centro de distribución puede competir por recursos de ambas áreas. Antes de sumarlas para estimar la oportunidad de un proveedor preguntaría quién firma el pedido.
+
+Hay una advertencia explícita en [la presentación de creación de valor de marzo de 2026](https://files.walmex.mx/upload/files/2026/ES/Walmex%20Day/Walmex%20Day%202026%20-%20Creacion%20de%20Valor%20script%20VF.pdf#page=3). Cuando se incorporan los gastos operativos, entre ellos los de plataformas globales, la parte de tecnología recogida en la inversión de capital representa solo una fracción del esfuerzo total. El coste anual de ejecutar el modelo de recepción podría quedar fuera de la cifra que un inversor obtiene multiplicando el presupuesto por el 8 %.
+
 ## Elegir qué contar y cuándo
 
 Walmex describió Smart Receiving como un piloto en centros de distribución. La IA señala artículos de mayor riesgo con el objetivo de reducir el tiempo que dedican las tiendas a los recuentos manuales periódicos. En el informe de 2025, la implantación completa figuraba como un plan para 2026. [Estado del piloto](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=23).
@@ -60,6 +72,16 @@ En su presentación de excelencia operativa de 2026 explicó la decisión que pr
 {{ include_html("snippets/analisis-de-empresas/latam/walmex/muelle.html", anim_shell="on") }}
 
 Para las botellas, comprobar la caja cuando llega permite contrastarla con el envío. Esperar al cierre facilita contar lo que queda, aunque entre tanto haya habido ventas, roturas o movimientos internos. A la misma diferencia de seis unidades se llega por caminos distintos.
+
+### Qué cambió en las cinco tiendas de referencia
+
+En [el texto de la presentación de operaciones](https://files.walmex.mx/upload/files/2026/ES/Walmex%20Day/Walmex%20Day%202026%20-%20Excelencia%20Operativa%20script%20VF.pdf#page=4), Walmex cuenta que las cinco tiendas en las que había implantado el nuevo proceso completo de disponibilidad mejoraron cuatro puntos porcentuales en disponibilidad total y dos en la medida que denomina *In Full*. La segunda pregunta por la capacidad de servir el pedido completo. El equipo recoge además una mejora en la valoración de disponibilidad que hacen los clientes.
+
+En esa misma página hay otro cambio significativo. En más de cincuenta tiendas Bodega Aurrera Express la compañía había reducido alrededor de un 30 % el número de referencias. Preparaba además un piloto para reducir hasta un 20 % las de Mi Bodega. La presentación deja sin precisar hasta qué punto coinciden esos establecimientos y las cinco tiendas de referencia. Los resultados del proceso completo incluyen más decisiones que la de abrir una caja.
+
+Un ejemplo ayuda a entender por qué pediría las listas de productos de ambos periodos. Imaginemos una tienda con noventa referencias disponibles de cien ofrecidas. Retira cinco que casi nunca consigue servir y conserva las noventa disponibles. La disponibilidad pasa del 90 % al 94,7 % sin que llegue un solo camión. Para quien buscaba precisamente uno de los artículos retirados, la experiencia sigue siendo mala.
+
+Publicaría la medida con el surtido del día y la repetiría solo con las referencias que permanecieron a la venta durante todo el ensayo. En paralelo contaría las búsquedas que terminan sin compra y las sustituciones aceptadas. Así podría distinguir la mejora de los productos que continúan en el estante del efecto que tuvo cambiar la lista.
 
 ## Cuando llegan antes los palés
 
@@ -73,6 +95,24 @@ En el piloto registraría la hora de llegada del camión, la de disponibilidad d
 
 Si el piloto reduce los minutos de recepción, buscaría también las incidencias abiertas por las tiendas durante la descarga. Cuando una caja errónea atraviesa el centro y obliga a reconciliar tres documentos en destino, incluiría el trabajo de la tienda al decidir si conviene seguir omitiendo ese recuento.
 
+### Tres centros con trabajos distintos
+
+En diciembre de 2021 [Walmart inauguró el centro de Mexicali](https://www.walmartmexico.com/sala-de-prensa/2021/12/08/fortalece-walmart-de-mexico-y-centroamerica-su-red-logistica-omnicanal-en-la-region-noroeste-con-la-apertura-del-cedis-mexicali) con una inversión de 986 millones de pesos y capacidad anunciada para procesar la entrada y salida de cerca de cinco millones de cajas al mes. El centro abastecería tiendas de Baja California y Sonora. Para estimar cuántos recuentos puede hacer un equipo de recepción necesitaría separar las entradas, las salidas y las cajas que aparecen en los dos movimientos.
+
+En mayo de 2026, [la ampliación de Megapark para comercio electrónico](https://www.walmartmexico.com/sala-de-prensa/2026/05/inauguramos-avanzado-sistema-logistico-robotizado-para-ecommerce) supuso una inversión aproximada de 400 millones de pesos. La empresa describe cincuenta robots para trasladar productos dentro de la operación y once para llevar los artículos a las estaciones donde se preparan los pedidos. Atribuye a la ampliación una multiplicación por cuatro de la productividad en la preparación. La unidad que más interesa aquí es el pedido que sale hacia el cliente.
+
+En Tlaxcala, en cambio, [el plan de inversión de 2026](https://files.walmex.mx/upload/files/2026/ES/BMV/Walmex_Programa_de_Inversion_2026.pdf#page=1) situaba la apertura del nuevo centro automatizado en 2027, junto con la de otro en Guanajuato. La dirección esperaba rebajar en más de un 10 % el coste de servicio de las tiendas atendidas por los dos centros. Si Smart Receiving se extiende en esas fechas, guardaría la fecha en que cada tienda cambió de centro antes de atribuirle una reducción de coste al modelo.
+
+Los tres casos permiten ordenar las solicitudes de datos. En Mexicali preguntaría por las cajas distintas que se reciben en una hora. En Megapark, por el tiempo que la estación de preparación pasa esperando mercancía ya descargada. En Tlaxcala prepararía el registro de entregas de las tiendas antes de su traslado. Ninguna de las inversiones anunciadas identifica por separado el coste de elegir las cajas de riesgo.
+
+### Setenta metros multiplicados por mil pedidos
+
+La compañía añade en el comunicado de Megapark una medida intuitiva. Con el cambio, el recorrido se acorta una media de setenta metros por pedido. En una tanda de mil pedidos similares, el ahorro aritmético sería de setenta kilómetros de desplazamientos acumulados. Es una distancia considerable repartida entre quienes preparan pedidos. Para traducirla a tiempo habría que observar qué recorridos se hacían antes para varias compras a la vez.
+
+Si alguien recorre un pasillo una vez para obtener artículos de cinco pedidos, asignar la distancia completa a los cinco infla la comparación. Solicitaría la distancia recorrida por turno y dividiría por pedidos terminados, conservando el número de artículos por pedido. Un día de muchas compras de una sola pieza tampoco es comparable con otro en el que abundan las cestas grandes.
+
+Hay una prueba sencilla para vincular el trabajo de recepción con ese ahorro. Buscaría pedidos en los que la estación pidió una caja disponible según el sistema y tuvo que esperar porque aún estaba en revisión. Si se reduce el recorrido pero crecen los minutos de espera en la estación, la siguiente mejora puede consistir en avisar antes de que una caja está retenida.
+
 ## Cómo averiguar qué se le escapa a la IA
 
 Supongamos que llegan mil cajas. El sistema marca cien y los empleados encuentran veinte con diferencias. La precisión de las alertas es del 20 %. Con esa cifra todavía ignoramos cuántos errores hay en las otras novecientas.
@@ -85,9 +125,19 @@ Reservemos tiempo para abrir noventa cajas elegidas al azar entre las que pasaro
 
 Repetiría la prueba por proveedor y por categoría. También registraría cuánto tarda la corrección en llegar al sistema de pedidos. El recuento tiene valor para quien entra a comprar si las seis botellas que faltan dejan de figurar a tiempo para que salga el siguiente camión.
 
+La extrapolación depende de cómo se eligen las noventa cajas. Si se abren las primeras de cada camión, es posible que la muestra represente siempre la parte de la carga que se preparó en último lugar. Numeraría las posiciones antes de empezar y guardaría las que el equipo no pudo revisar. Sustituir sistemáticamente una caja inaccesible por la siguiente puede ocultar un problema de embalaje en el fondo del palé.
+
+También anotaría las diferencias antes de corregirlas. Si los empleados dejan ajustadas las veinte cajas de alto riesgo y después el auditor extrae su muestra de todo el envío, estas parecerán perfectas. Para aprender de lo que acertó el modelo hace falta conservar el recuento original y la hora en que cambió el inventario.
+
 ## El error que desaparece al contar dos cajas
 
 La tienda de [FEMSA](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-abre-la-primera-tienda-grab-go-con-un-sistema-totalmente-digital-y-sin-fricciones/) puede tener el inventario correcto y asignar una compra a la persona equivocada. En recepción ocurre algo parecido si una caja de seis botellas sustituye a otra del mismo tamaño con un sabor distinto. El total de botellas cuadra. Para descubrir el cambio hace falta conciliar referencia, presentación y proveedor.
+
+### La búsqueda que empieza arriba del estante
+
+[The Home Depot explicó al presentar Sidekick](https://corporate.homedepot.com/news/company/home-depot-launches-new-store-application-help-associates-provide-better-customer) que el sistema orienta a los empleados sobre qué producto tiene mayor demanda, qué estante reponer y dónde localizar el excedente guardado en altura. Utiliza visión artificial para ayudar a encontrar artículos y detectar faltantes. Desde el punto de vista de quien atiende al comprador, la primera hipótesis útil puede ser que la caja esté a tres metros del suelo.
+
+Ese caso y las seis botellas del principio tienen el mismo síntoma en el pasillo. El sistema dice que hay mercancía y el cliente no la encuentra. Antes de reducir la cifra de inventario comprobaría si una parte del envío quedó en una ubicación temporal. Ajustar el saldo cuando la caja sigue en el edificio resolvería la pantalla a costa de pedir producto que ya estaba pagado.
 
 ## Qué vale contar una caja más
 
@@ -97,10 +147,24 @@ El equipo puede dedicar la siguiente hora a mercancía de alto valor o reservarl
 
 Con 650 diferencias recuperadas quedan 15.000 pesos. Si el proveedor impugna 180 y todavía no hay abono, las 470 firmes cubren solo 47.000. Separaría el valor de aprender dónde falla la selección del efectivo que ya entró en la cuenta.
 
+En el ejemplo de los 180 casos impugnados basta que se resuelvan treinta a favor de la tienda para alcanzar el equilibrio. La fecha es importante. Si al cierre del mes se comparan los abonos recibidos por incidencias de hace tres meses con los recuentos que se pagaron esta semana, un proveedor que acaba de incorporarse puede parecer sistemáticamente peor que uno veterano.
+
+Agruparía las diferencias por semana de recepción y comprobaría cuánto se recuperó al cabo de treinta, sesenta y noventa días. Guardaría una segunda serie para el tiempo hasta la corrección del inventario. La tienda puede volver a pedir las seis botellas mientras el proveedor investiga todavía quién debía pagar las que faltaban en la entrega inicial.
+
 ## El albarán que cambia de unidad
 
 Compras conservaría la equivalencia entre cajas y unidades que regía al emitir el pedido. Un auditor volvería a contar mercancía aceptada sin conocer la puntuación del sistema. Si los errores se concentran al cambiar el tamaño del envase, corregiría el catálogo antes de aumentar el número de revisores.
 
+Pediría a un proveedor que preparase una caja de seis unidades y otra de doce con la misma referencia individual. Cuando cambia el envase de transporte, escanear correctamente una botella sigue siendo insuficiente para decidir cuánto entró. Conservaría la referencia logística de la caja y la equivalencia que figuraba en el aviso de expedición. La discrepancia entre ese aviso y el pedido es una razón para detener el ajuste automático.
+
 ## Del centro de distribución a la tienda
 
 Seguiría una muestra hasta la primera reposición. Un ajuste hecho después de que la tienda intente pedir producto puede recuperar dinero y dejar un estante vacío. Mediría ambos resultados con la misma referencia de entrega.
+
+[Walmart describe otra aplicación en Ciudad de México](https://corporate.walmart.com/news/2025/07/17/walmarts-us-supply-chain-playbook-goes-global-and-its-reinventing-retail-at-scale) que redirige el suministro hacia tiendas que lo necesitan cuando detecta excedentes. La empresa la denomina Self-Healing Inventory. Para entender el riesgo que se propaga desde el muelle me interesa qué ocurriría si una tienda apareciera con un excedente ficticio antes de que terminase el recuento. El gráfico combina dos decisiones inventadas para estudiar ese problema. Se desconoce la conexión efectiva entre ambas aplicaciones.
+
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/decision.html", anim_shell="on") }}
+
+Entre las ocho y las diez se pierde la oportunidad de reponer en el primer corte. Entre las diez y el mediodía aparece además un compromiso con otra tienda. En los tres casos el empleado termina el turno con el inventario correcto. Una auditoría realizada a la una que se limite a contrastar el saldo con las botellas disponibles podría dar por buenos los tres resultados.
+
+Para decidir si se amplía el piloto pediría el número de diferencias resueltas antes de que la primera aplicación actuase sobre el saldo equivocado. Empezaría por las rutas en las que los horarios de llegada dejan pocos minutos entre la descarga y el siguiente pedido. Es donde elegir bien el momento de abrir la caja puede evitar dos decisiones equivocadas en una sola mañana.

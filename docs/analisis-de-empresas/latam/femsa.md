@@ -53,6 +53,24 @@ En la tienda sucede algo parecido. Si la embotelladora entrega una caja y la tie
 
 Al cierre de 2025, la división Proximidad Américas sumaba 25.587 tiendas. Un año antes tenía 24.462. La nota de lanzamiento de Monterrey describía una apertura concreta. Entre esa primera tienda y el conjunto de la división queda por determinar cuántas ubicaciones utilizan el mismo sistema, cuánto cuesta instalarlo y en qué horarios compensa. [Recuento de establecimientos](https://www.sec.gov/Archives/edgar/data/1061736/000110465926019414/tm267282d1_ex99-1.htm) y [descripción de la tienda](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-abre-la-primera-tienda-grab-go-con-un-sistema-totalmente-digital-y-sin-fricciones/).
 
+### El campus ya había ensayado otra forma de vender
+
+En julio de 2019, [el Tecnológico de Monterrey describió una tienda OXXO junto al Edificio IV](https://conecta.tec.mx/es/noticias/monterrey/institucion/estrena-tec-oxxo-con-un-concepto-innovador-conocelo), al sur del campus. Tenía terrazas, espacios para reunirse y alimentos fríos y calientes. En la inauguración, FEMSA explicó que contaba con los comentarios de los alumnos para afinar el formato. Una parte del atractivo consistía en poder quedarse allí un rato entre clases.
+
+En 2023, en el mismo campus, la ventaja destacada de Grab & Go era precisamente lo rápido que se podía salir. Las dos publicaciones documentan propuestas dirigidas a la misma comunidad. Para hablar de la transformación de un local concreto primero comprobaría la dirección y el historial de cada establecimiento. La convivencia de ambos tendría sentido para una persona que dispone de cinco minutos por la mañana y de una hora a mediodía.
+
+En [el repaso que hizo al cumplir 45 años](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-cumple-45-anos-de-innovar-y-generar-un-impacto-social/), OXXO enumeraba SMART, INNOVA y Grab & Go entre sus iniciativas. El anuncio de apertura sitúa Grab & Go dentro de SMART. Para preparar un censo de tiendas empezaría con el identificador de local y anotaría aparte el formato, la forma de entrar y el sistema de cobro. Sumar cada mención de una marca podría contar varias veces la misma puerta.
+
+En octubre de 2024, [FEMSA comunicó que en la Facultad de Arquitectura de la Universidad Autónoma del Estado de Coahuila ya operaba una tienda SMART](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-smart-y-oxxo-nichos-presentes-en-comunidades-educativas/). También presentó el formato Nichos para grupos concretos en espacios delimitados. [El informe anual de aquel año](https://www.femsa.com/wp-content/uploads/2025/04/FEMSA_Informe_Anual_2024.pdf#page=22) incluye entre las posibilidades de SMART la recarga de tiempo aire, el pago de servicios y la comida rápida. La descripción de Coahuila deja abierta la pregunta de cómo se atribuye allí la compra de una botella.
+
+### Dónde buscar el dinero de la instalación
+
+En [el cierre de 2025](https://www.sec.gov/Archives/edgar/data/1061736/000110465926019414/tm267282d1_ex99-1.htm), FEMSA comunicó 45.315 millones de pesos mexicanos de inversión de capital, un 11,3 % menos que en 2024. Al explicar la variación mencionó la menor intensidad inversora de Coca-Cola FEMSA y una selección más cuidadosa de las aperturas de Proximidad Américas, con especial atención a México. Esa cifra combina decisiones que van desde una línea de embotellado hasta la expansión de la red comercial.
+
+[El cuadro de OXXO México de septiembre de 2026](https://www.femsa.com/wp-content/uploads/2026/10/Esp-PR-3Q26-vf.pdf#page=17) acerca la lupa. Registra inversión en activo fijo de 8.638 millones de pesos durante nueve meses, frente a 10.166 millones en el mismo periodo de 2025. En el trimestre se invirtieron 3.373 millones y la red mexicana alcanzó 24.759 establecimientos. Estas cifras cubren las tiendas de México. El recuento regional de 2025 que abre el artículo incluye otros mercados.
+
+Para averiguar cuánto cuesta equipar un establecimiento existente buscaría dos presupuestos de reforma para la misma superficie. Uno mantendría las cajas habituales y el otro incorporaría control de acceso, cámaras, conectividad y un modo de venta alternativo si falla el sistema. Restaría el mobiliario y la obra comunes a las dos propuestas. El precio mensual por transacción procesada tendría su propia cuenta. FEMSA no desglosa ese importe en los cuadros citados.
+
 ## La cola empieza antes de entrar
 
 OXXO detalló los pasos de la primera visita. El comprador debía descargar la aplicación, registrarse, añadir una tarjeta de crédito o débito y escanear al entrar el código QR generado por la aplicación. En visitas posteriores bastaba con escanear el código. A la salida recibiría el comprobante del cobro automático. [Instrucciones publicadas por OXXO](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-abre-la-primera-tienda-grab-go-con-un-sistema-totalmente-digital-y-sin-fricciones/).
@@ -65,6 +83,10 @@ Pensemos en dos compradores. Uno trabaja en el edificio y baja a por agua cada t
 
 {{ include_html("snippets/analisis-de-empresas/latam/femsa/tiempo.html", anim_shell="on") }}
 
+Al medir el tiempo de entrada empezaría fuera del local. Haría que una persona llegase con la aplicación instalada y otra con el teléfono sin configurar, en los minutos que siguen al fin de una clase. Anotaría cuántas personas pueden pasar mientras una de ellas recupera su contraseña. Para quien ya tiene el código, la velocidad de lectura del móvil es secundaria si el único acceso sigue ocupado.
+
+Distinguiría además la fecha de inscripción de la fecha de compra. Una campaña de bienvenida en la universidad podría resolver miles de registros durante la primera semana y trasladar casi toda la espera a un puesto de ayuda fuera del establecimiento. La mejora que percibe el comprador en septiembre tendría entonces un coste de atención concentrado en agosto.
+
 ## Lo que sabe la cámara y lo que decide el comercio
 
 El anuncio de OXXO identifica las cámaras, la entrada con QR y el cobro al salir. No especifica cómo resuelve un intercambio de productos entre clientes. Tampoco explica qué señales conserva para resolver una reclamación. Para entender el problema separaría tres preguntas. ¿Qué producto dejó el estante? ¿A qué compra se incorporó? ¿Qué cuenta debe pagarlo?
@@ -73,15 +95,33 @@ La tercera pregunta puede exigir una regla comercial. En la escena inicial, la p
 
 En una prueba permitiría a cada participante comprobar su cesta antes de salir y pedir una corrección. Probaría también una variante en la que solo se pide confirmación cuando un producto ha pasado entre dos cuentas. Si esa comprobación evita disputas sin devolver la cola a la puerta, el comercio habrá encontrado un punto en el que merece la pena preguntar. Es una propuesta de evaluación. OXXO no detalla esas alternativas en su anuncio.
 
+### La regla que se puede decidir en la entrada
+
+[Amazon explica cómo trata a grupos de compradores en Just Walk Out](https://www.aboutamazon.com/news/retail/how-does-amazon-just-walk-out-work). Varias personas pueden entrar con una misma tarjeta. El sistema sigue a los miembros del grupo por separado y reúne sus compras en un solo recibo, incluso cuando salen en distintos momentos. La elección clave se hace en la entrada, al vincular a las personas con un medio de pago común.
+
+Esa regla resuelve una parte de los intercambios sin necesidad de averiguar quién quería invitar a quién. Mientras los dos amigos pertenezcan al mismo grupo de pago, el agua acabará en la única cuenta que aceptaron utilizar. Separar las cuentas, como en la prueba de abajo, deja de nuevo abierta la decisión. Es una referencia de diseño de otro operador. La información pública de OXXO no permite atribuirle esa misma opción.
+
+{{ include_html("snippets/analisis-de-empresas/latam/femsa/decision.html", anim_shell="on") }}
+
+Amazon también describe sensores de peso para artículos pequeños y difíciles de ver, y un identificador temporal que se asigna a cada comprador durante la visita. El peso puede confirmar que salió una botella y el identificador ayudar a reconstruir la secuencia de movimientos. Para descubrir que Ana le pasó el agua a Luis con intención de invitarle seguiría haciendo falta conocer el acuerdo de los dos.
+
 ## Qué se esconde en el importe medio
 
 En el cuarto trimestre de 2025, las ventas comparables de Proximidad Américas crecieron un 4,4 % interanual. El importe medio de compra aumentó un 5 % y el tráfico cayó un 0,6 %. Es posible ingresar más con menos clientes. Para comprobar si evitar la cola atrae visitas que antes se perdían, el dato interesante sería la proporción de personas que llegan a la puerta y completan una compra. [Comentario trimestral de FEMSA](https://www.sec.gov/Archives/edgar/data/1061736/000110465926019414/tm267282d1_ex99-1.htm).
+
+El tercer trimestre de 2026 ofrece un contraste en [la serie mexicana de tiendas comparables](https://www.femsa.com/wp-content/uploads/2026/10/Esp-PR-3Q26-vf.pdf#page=17). FEMSA registra un crecimiento del tráfico del 3,5 % y del importe por compra del 5,5 %. Si la tienda que sirve de referencia hacía cien transacciones de cien pesos, esas tasas llevarían la venta de diez mil a 10.919,25 pesos. El crecimiento conjunto, redondeado al 9,2 %, coincide con el de la tabla.
+
+El tráfico de ese cuadro se expresa en miles de transacciones. Si dos amigos pasan de pagar juntos a pagar por separado, pueden generar un recibo adicional sin gastar un peso más. Al comparar dos formas de cobro contaría también grupos que entraron juntos y ventas por franja de apertura. Es una forma de detectar cuánto del cambio procede de la unidad que registra la caja.
 
 ## La prueba del segundo recibo
 
 Prepararía compras de prueba con dos cuentas independientes. Acordaría de antemano quién debe pagar, haría pasar la botella de mano en mano y probaría también qué sucede al devolverla al estante. Compararía el extracto y el recibo de ambas cuentas con la compra prevista. El criterio quedaría fijado antes de mirar el resultado.
 
 {{ include_html("snippets/analisis-de-empresas/latam/femsa/recibo.html", anim_shell="on") }}
+
+Haría además una prueba que conserve los movimientos y cambie el acuerdo. En una segunda vuelta Ana decide pagar el agua. Ambas personas recorren el mismo pasillo, se pasan la botella en el mismo sitio y salen en el mismo orden. Sin una forma de comunicar el cambio de intención, un sistema que acertó a la primera podría fallar en la repetición aun viendo perfectamente las dos escenas.
+
+Le pediría al encargado que explique la regla aplicable antes de ver los recibos. Si el comercio siempre carga a quien retira el producto, los dos participantes necesitan saberlo al entrar y poder hacer la transferencia por un procedimiento que acepten. En la evaluación separaría el cumplimiento de la regla publicada y la facilidad para hacer la compra que pretendían los clientes.
 
 ## El coste de mantener abierta una tienda pequeña
 
@@ -93,6 +133,14 @@ Compararía el campus con otro establecimiento de frecuencia similar, incluidas 
 
 Una botella cargada a la persona equivocada deja dos cuentas por corregir. Mediría el tiempo hasta que ambas quedan resueltas y lo sumaría a los minutos de registro y espera. Después de incluir las incidencias, ¿cuántas visitas necesita un cliente habitual para empezar a ganar tiempo?
 
+### Qué ocurre al terminar el curso
+
+La cuenta de cincuenta compras adicionales al día cambia en cuanto se introduce el calendario escolar. Con veinte días de actividad al mes se necesitan 75 compras por día abierto para obtener las mismas 1.500 del ejemplo. Si las clases terminan al mediodía durante los exámenes, puede haber menos oportunidades de recuperar el coste precisamente en las semanas en que la comunidad universitaria valora más la rapidez.
+
+En doce meses, la instalación del ejemplo necesita 18.000 compras adicionales. Supongamos nueve meses con 2.000 compras nuevas cada uno y tres sin actividad. La cuenta anual queda equilibrada mientras el coste mensual se mantenga en 12.000 pesos. Si el proveedor permite suspender la cuota durante los meses cerrados, el servicio puede ganar dinero sin cambiar un solo recorrido por la tienda.
+
+Al negociar esa cláusula separaría el coste de los equipos ya instalados del servicio que se pueda interrumpir. Cuando vuelva la actividad habrá que comprobar si las referencias, los precios y la distribución de los estantes cambiaron durante las vacaciones. Incluiría el coste de repetir las compras de prueba antes del primer día de clase.
+
 ## La espera que reaparece al reclamar
 
 Las cámaras de [Falabella](https://assets.falabella.com/v3/assets/bltf4ed0b9a176c126e/blt34271eaf0fb835a5/Reporte%20de%20Sostenibilidad%202025.pdf#page=30) sirven para llamar a otra persona cuando crece la fila. En Grab & Go una parte del trabajo ocurre después de salir. Si el recibo contiene una compra ajena, la fila reaparece como espera de respuesta. Compararía el tiempo total de los clientes que tuvieron que reclamar con el de una caja atendida, incluyendo la corrección del cargo.
@@ -103,6 +151,12 @@ Un equipo de apoyo puede intervenir cuando dos personas intercambian artículos 
 
 Con 740 casos quedan 6.300 pesos. Si interrumpir a clientes sin error cuesta en promedio nueve pesos de asistencia, setecientas intervenciones innecesarias consumen todo el margen. La frecuencia con que se pide ayuda importa tanto como los errores que se corrigen.
 
+A los dos compradores les pediría que consultasen tanto el recibo de la aplicación como el movimiento final de la tarjeta. Una corrección que aparece al instante en el teléfono puede tardar en verse en el saldo disponible. Mediría por separado el tiempo que controla la tienda y el de la entidad que procesa el pago. Para el cliente la espera acaba cuando puede volver a disponer del dinero.
+
 ## La revisión de ambos recibos
 
 El encargado comprobaría, con identificadores de prueba, que la rectificación devuelve el artículo al recibo correcto sin enseñar a nadie las compras de otra persona. Si el ajuste solo corrige el inventario central, el caso permanecería abierto para atención al cliente.
+
+Al decidir dónde abrir el siguiente local buscaría una prueba que se parezca al tráfico de Monterrey, con grupos que entren juntos, poco tiempo entre actividades y una proporción alta de compradores habituales. Si el resultado depende de una inscripción colectiva al principio del curso, intentaría reproducir primero ese mecanismo. Una ubicación con el mismo volumen de paso y visitantes distintos cada día plantea una inversión comercial diferente.
+
+Volvería al ejemplo de los 65 pesos al final de cada actualización del sistema. Conservaría la cesta acordada por cada comprador y el saldo liquidado de ambas cuentas. Si los dos totales de la tienda coinciden mientras los dos compradores reclaman, la cifra que necesita ver el equipo de producto está en cada recibo.
