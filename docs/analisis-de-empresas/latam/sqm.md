@@ -47,6 +47,14 @@ La [memoria de SQM sobre transporte y almacenamiento](https://ir.sqm.com/system/
 
 Con un pago fijo por turno, el primer beneficiario del tiempo libre puede ser el transportista. La minera gana si evita contratar un refuerzo o si queda protegida una entrega que habría llegado tarde. Con una tarifa por espera que empieza después de un periodo de cortesía, el ahorro depende de qué camión superó el límite. La media de minutos de toda la flota resulta insuficiente para reconstruir la factura.
 
+### La misma palabra puede enviar el camión a otro puerto
+
+El recorrido de los productos explica por qué una pregunta de voz puede ahorrar una llamada y provocar otra. Según la memoria, los nitratos terminados de Coya Sur viajan por carretera a Tocopilla. Una parte del producto envasado puede almacenarse y salir también por Mejillones. Si el cliente pregunta por un pedido «para el puerto», el supervisor necesita saber qué reserva de embarque lleva asociada antes de adelantar el camión.
+
+La mercancía que viaja hacia una instalación para continuar el proceso tiene otro reloj. Un retraso de veinte minutos puede ser irrelevante si el depósito de destino tiene varias horas de material. Cuando queda muy poco, esos minutos pueden decidir si la planta trabaja sin interrupción. En el contrato buscaría qué parte de las cargas tiene una cita de descarga y en cuáles el compromiso se refiere únicamente al volumen entregado durante el día.
+
+[La copia del informe anual de SQM disponible en la SEC](https://www.sec.gov/Archives/edgar/data/909037/000090903726000023/sqm-20251231.htm) separa los informes técnicos de Salar de Atacama, Nueva Victoria, Pampa Blanca y Pampa Orcoma, entre otras propiedades. Para valorar el servicio conservaría la misma separación entre orígenes. Una ruta corta con seis viajes diarios por camión ofrece seis ocasiones para perder una ventana. Un trayecto largo con un único viaje puede concentrar todo el coste en perder la conexión con un barco.
+
 ## Dos problemas detrás de la voz
 
 El primer trabajo consiste en entender la consulta. Contar todos los vehículos que van a Coya Sur dará una respuesta equivocada si el supervisor solo quiere los que transportan silvinita. El segundo consiste en predecir la llegada. La aplicación puede entender la pregunta perfectamente y equivocarse porque la última posición registrada tiene media hora.
@@ -57,11 +65,29 @@ El anuncio preveía 28 supervisores iniciales y situaba la iniciativa en una ope
 
 {{ include_html("snippets/analisis-de-empresas/latam/sqm/flota.html", anim_shell="on") }}
 
+### Qué cambió entre el asistente y el reparto de cargas
+
+[SQM ya incluyó ArmonIA en su informe de sostenibilidad de 2021](https://ir.sqm.com/system/files-encrypted/nasdaq_kms/assets/2024/12/08/20-16-14/SQM-Reporte-2021-ingles_Final_compressed.pdf#page=152). El proyecto con Migtra se presentaba dentro de la gestión de la innovación y buscaba continuidad en el transporte. El comunicado de enero de 2022 puso cifras a la implantación inicial prevista. La proximidad entre ambos documentos ayuda a fechar el origen de la iniciativa. Para demostrar continuidad operativa en 2026 hacen falta registros más recientes.
+
+En [su explicación del servicio ETA](https://www.migtra.com/blog/migtra-eta-machine-learning-al-servicio-de-tu-flota-de-transporte), Migtra identifica a SQM como el cliente que pidió mejorar la previsión de llegada. El proveedor cita el tipo de vehículo, la ruta, el perfil del conductor y los hábitos de conducción y descanso. En la ruta 5 Norte pone el ejemplo de un trayecto que puede estar despejado y aun así requerir una pausa. Estimar la distancia pendiente y dividir por la última velocidad registrada dejaría fuera ese tiempo.
+
+Más adelante, [Migtra describe ADI y ArmonIA por separado](https://www.migtra.com/blog/adi-y-armonia-dos-soluciones-migtra-para-una-gestion-mas-productiva-del-transporte/). El primero distribuye cargas y el segundo responde por voz. El proveedor atribuye a ADI una reducción de las estancias de los equipos y la eliminación de tareas manuales de distribución en una operación de SQM en el Salar de Atacama. Para evaluar el asistente en Coya Sur conservaría esa experiencia como referencia de otra aplicación. La publicación no permite trasladar a la voz el ahorro de una regla de distribución.
+
+La distinción se puede convertir en una prueba de compra. Entregaría la misma previsión a dos supervisores, uno con acceso al tablero y otro con la consulta hablada. Después mantendría fijo el canal y cambiaría solo la estimación de llegada. En una tercera etapa daría a ambos la misma información y permitiría que una aplicación proponga el reparto de cargas. El primer ensayo valora cómo se obtiene el dato, el segundo su precisión y el tercero el cambio de decisión.
+
 ## La prueba del último dato conocido
 
 Congelaría la información que el supervisor podía consultar al hacer la pregunta. En una copia del registro compararía la respuesta de voz con una consulta escrita que especificara el mismo destino, carga y hora. Si devuelven conjuntos distintos de camiones, el problema está antes de estimar el viaje. Si coinciden pero ambos llegan tarde a la realidad, revisaría los intervalos entre posiciones y la duración habitual del acceso a la instalación.
 
 El [informe anual presentado en Estados Unidos](https://ir.sqm.com/static-files/ab418621-9175-41b9-a110-4569f86a4986#page=75) distingue las propiedades mineras y sus informes técnicos. Mantendría esa precisión geográfica en las pruebas. Dos nombres similares en una conversación pueden corresponder a áreas que requieren recorridos distintos. Una respuesta útil repetiría el destino y el material interpretados, mostraría la antigüedad de los datos y permitiría al usuario corregir solo el dato dudoso.
+
+### Acertar los minutos y equivocarse de turno
+
+{{ include_html("snippets/analisis-de-empresas/latam/sqm/decision.html", anim_shell="on") }}
+
+Los dos modelos se equivocan en tres minutos por camión. Si se paga por error medio, empatan. Si el encargado compromete el primer hueco al recibir el pronóstico, solo uno acierta con el vehículo que tendrá delante. Antes de penalizar al segundo comprobaría si la reserva se puede intercambiar y cuánto tarda el cambio. Con dos cargas intercambiables, el error puede corregirse en la puerta. Con herramientas de descarga distintas puede obligar a preparar dos veces el puesto.
+
+Guardar solo la última previsión antes de que el camión cruce la entrada haría quedar muy bien al proveedor. Para estudiar una decisión tomada media hora antes conservaría el pronóstico visible justo en ese momento. Compararía después el orden de llegada previsto a treinta, quince y cinco minutos de distancia y el instante en que el operario ya había empezado a preparar el muelle. Las mejoras posteriores a esa hora llegan tarde para evitar el primer coste de preparación.
 
 ## Una hora de espera y cero minutos de producción
 
@@ -71,6 +97,14 @@ El resultado económico depende del origen. Si el conductor espera en la mina ha
 
 {{ include_html("snippets/analisis-de-empresas/latam/sqm/origen.html", anim_shell="on") }}
 
+### Qué pasa cuando hay dos colas
+
+Para ver si la cola se ha desplazado, uniría la hora a la que el conductor queda disponible en origen, la autorización de salida, la entrada a la instalación, la primera pesada y la hora en que el camión vuelve a estar libre. El primer registro es el más fácil de perder. Si el programa solo empieza a contar cuando alguien permite salir al vehículo, puede ocultar un retraso de media hora en la mina y mostrar puntualidad perfecta en la báscula.
+
+También pediría los tiempos de la siguiente carga. El conductor que sale veinte minutos antes de la descarga puede llegar al siguiente punto cuando todavía no está listo. Si se completan los mismos viajes y la jornada dura lo mismo, el beneficio puede limitarse a una zona de espera mejor organizada. Para contratar un camión menos hace falta demostrar que se cubren todos los viajes del día, incluidas las horas en que coinciden varias ventanas estrechas.
+
+En el caso más exigente seguiría dos instalaciones que comparten flota. Adelantar un camión en Coya Sur puede obligar a otro supervisor a esperar la vuelta de ese mismo vehículo. Para comparar la decisión sumaría las esperas facturables en ambos puntos y las entregas que perdieron su reserva. El responsable que tiene acceso al calendario completo debería resolver las prioridades cuando los dos supervisores pidan el mismo camión.
+
 ## Cuántos minutos aparecen en la factura
 
 Apliquemos al ejemplo una franquicia de quince minutos para cada camión. El tercero espera veinte y factura cinco. El cuarto espera treinta y factura quince. Los dos primeros terminan dentro del margen. De la hora acumulada, veinte minutos tienen precio directo bajo ese contrato hipotético. Al escalonar las llegadas desaparecen los veinte, siempre que la espera en origen no genere otro cargo.
@@ -79,11 +113,29 @@ Apliquemos al ejemplo una franquicia de quince minutos para cada camión. El ter
 
 Si el minuto facturable costara dos dólares, la diferencia sería de cuarenta dólares por esa secuencia. Para cubrir un servicio de 4.000 dólares al mes harían falta cien secuencias equivalentes con el mismo resultado. Los 1.400 movimientos diarios del anuncio cuentan operaciones de carga y descarga. Tratarlos como 1.400 oportunidades de ahorrar cuarenta dólares repetiría varias veces el mismo viaje y supondría una congestión idéntica en cada instalación.
 
+### El descuento que cambia al renovar
+
+Imaginemos que se documentan 130 secuencias al mes con los cuarenta dólares de ahorro calculados. Se evitan 5.200 dólares y quedan 1.200 después del servicio. Al renovar, el transportista ofrece una tarifa mensual menor a cambio de ampliar la franquicia a veinticinco minutos. De los cuatro vehículos del ejemplo solo el último facturaría cinco minutos de espera. A dos dólares por minuto, la mejora del programa pasa a valer diez dólares por secuencia.
+
+Las mismas 130 ocasiones permiten ahorrar 1.300 dólares bajo el segundo contrato y dejan 2.700 por cubrir. El ahorro de la nueva tarifa base pertenece a la negociación de transporte salvo que el proveedor demuestre que solo pudo ofrecerla gracias al nuevo calendario. Para mantener el asistente en esas condiciones buscaría otra aportación verificable, como pedidos urgentes que antes exigían contratar vehículos externos.
+
 ## La autoridad para cambiar el turno
 
 SQM comunicó en 2022 la [certificación de su sistema de gestión de seguridad vial](https://www.sqm.com/centro-de-prensa/noticias/sqm-es-la-primera-empresa-minera-en-certificarse-en-la-iso39001-de-seguridad-vial/). La certificación atañe al sistema de gestión. Para evaluar el asistente por separado conservaría la consulta, la recomendación y la decisión de despacho como tres hechos distintos. El responsable del turno tendría que poder mantener la ruta prevista y explicar la restricción que se lo exige sin perder puntos en una evaluación de productividad.
 
 En una prueba evitaría incentivar la recuperación de minutos durante la conducción. El objetivo sería reducir el tiempo que un vehículo permanece sin trabajo por falta de coordinación. Revisaría si la mejora coincide con más interrupciones de descansos previstos o con una cola que simplemente se desplaza fuera del recinto observado.
+
+[Codelco cuenta cómo los operadores de Andina propusieron digitalizar la revisión de los equipos](https://www.codelco.com/prensa/2020/division-andina-activa-chequeo-en-linea-de-camiones-y-palas) e integrar la información en el sistema de despacho. El contraste con la previsión de llegada aclara una carencia que puede tener un registro de posiciones. Un vehículo puede estar en el sitio correcto y seguir pendiente de una revisión que impide asignarle la carga. Para ordenar una salida comprobaría primero el estado que autoriza el equipo responsable de la operación.
+
+El perfil de conducción que cita Migtra merece una decisión explícita de gobierno. El responsable de muelle necesita una estimación de llegada y saber si todavía es válida. Para organizar ese muelle puede bastar el identificador de viaje. Separaría el historial personal que se usa al calcular el pronóstico de la respuesta que se oye en una zona compartida. En el ensayo pediría a los conductores que identifiquen los casos en que el sistema confundió una pausa prevista con un retraso.
+
+### La llamada que vuelve por otro canal
+
+Para atribuir un ahorro a la voz seguiría la consulta desde la primera pregunta hasta que el transportista obtiene una respuesta que puede utilizar. Si un conductor pregunta por la misma carga al asistente, a la oficina y al responsable de turno, aparecen tres contactos en los sistemas de atención y una sola necesidad de información. Conservaría un identificador de expedición para reunirlos sin tener que distribuir la grabación entre los tres equipos.
+
+Supongamos que antes había cien consultas de cuatro minutos al despacho. Después llegan cien al asistente y veinte de ellas vuelven al despacho. Las dudas que quedan son más complejas y duran diez minutos cada una. La caída en llamadas humanas es del 80 %, mientras que los minutos de atención pasan de 400 a 200. Si además hay que revisar diez conversaciones de cinco minutos, el tiempo recuperado queda en 150 minutos.
+
+Para una operación repartida entre turnos querría saber en qué momento se atienden las llamadas y cuándo se revisan. Si el despacho gana dos horas por la mañana y quien verifica las grabaciones tiene que quedarse después de su jornada, el ahorro de tiempo conjunto puede ir acompañado de un aumento del gasto en horas extra. Esa factura pertenece a la decisión de mantener el canal de voz.
 
 ## Lo que explica el precio del litio
 
@@ -93,6 +145,16 @@ En su [memoria de 2025](https://ir.sqm.com/system/files-encrypted/nasdaq_kms/ass
 
 Ninguna de esas variaciones identifica el efecto de una consulta de voz. Buscaría dos turnos con la misma mezcla de carga, distancia y capacidad de descarga. Mediría el error de la hora prevista, los minutos de espera en ambos extremos y el coste por tonelada entregada. Si mejora la previsión pero el coste sigue igual, la siguiente pregunta es qué decisión pudo cambiar el supervisor al recibir el aviso.
 
+### La cifra de inversión que se puede defender
+
+En [el formulario 20-F de 2025](https://www.sec.gov/Archives/edgar/data/909037/000090903726000023/sqm-20251231.htm), SQM registró inversiones de capital por 876,7 millones de dólares ese año y 971,8 millones el anterior. La diferencia es de 95,1 millones. La empresa describe proyectos de ampliación de capacidad en sus negocios. Para buscar el coste concreto de ArmonIA pediría las facturas de integración, el pago por uso y la dedicación del equipo de logística. Parte de esos costes puede acabar en gastos corrientes aunque se considere el proyecto una inversión desde el punto de vista de negocio.
+
+En [los resultados de septiembre de 2026](https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/a6-ksqmx3q2026earningsrele.htm), la compañía estimó unos 3.000 millones de dólares para el periodo 2026 a 2028. De ellos, alrededor del 60 % correspondía a Novandino y un 20 % a cada una de las otras dos divisiones. El total ya incluye unos 300 millones anuales de inversión de sostenimiento. Añadir de nuevo esos 900 millones aproximados de los tres años inflaría el presupuesto casi un tercio.
+
+En la misma actualización SQM comunicó ingresos de 6.340,5 millones de dólares en nueve meses frente a 3.252,4 millones en el periodo comparable. Un año de ventas elevadas puede justificar más vehículos y empeorar las esperas aun cuando mejore cada previsión. Para comparar rutas mantendría fijo el número de camiones por hora que solicita acceso y separaría los días en que estuvo cerrado uno de los muelles.
+
 ## Qué pediría antes de ampliar el servicio
 
 Si el sistema identifica correctamente los vehículos y reduce minutos facturados, buscaría otra instalación con un régimen de espera parecido. Si la previsión acierta pero los camiones ya han salido, movería la consulta al punto de despacho. Si la mayor parte del error aparece en los viajes sin posiciones recientes, el siguiente gasto iría a mejorar la cobertura del dato. Las tres decisiones se pueden tomar sin suponer que la adopción prevista en 2022 llegó a generalizarse.
+
+Al cerrar el piloto dejaría tres decisiones por escrito. Mantener la voz donde ahorra llamadas al personal que está en terreno. Comprar una mejor previsión donde el tablero ya se consulta a tiempo pero falla el orden de llegada. Revisar la distribución de cargas donde todos conocen las horas correctas y aun así compiten por un solo puesto. Cada renovación tendría que aportar su propio comprobante, desde el registro de consultas hasta la factura mensual del transportista.

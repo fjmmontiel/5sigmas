@@ -40,6 +40,16 @@ The mine records a sale to the power business. The power business sells electric
 
 {{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/grupo.html", anim_shell="on") }}
 
+### Where to look for automation spending
+
+Anyone investing in that chain would have to choose between saving an hour of paperwork at a mine and getting another hour of production from an already mechanised facility. The second proposal sounds easier to sell to the board. Picture a loaded train waiting for a slot at the port and it becomes clear why that hour might have very little value in certain weeks.
+
+In [China Shenhua’s capital spending table](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=72), the group reports actual spending of RMB44.686 billion in 2025, excluding mining rights. Of that amount, RMB14.169 billion went into coal, RMB19.308 billion into power generation and RMB7.833 billion into transport. The report describes construction at mines and power stations, locomotives and port extensions. A camera at a mine can sit in the same budget as miles of infrastructure.
+
+The [approved 2026 plan](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=73) totalled RMB38.023 billion on the same basis. The planned RMB11.859 billion for coal comprised RMB3.858 billion for new construction, renovation and expansion, RMB2.842 billion for equipment purchases and RMB5.159 billion for other spending. Intelligent mines appear among the projects. Treating the equipment line as AI investment would credit an algorithm with every yuan spent on conventional machinery.
+
+To reconstruct the cost of recognition I would start with the camera inventory predating the project. Where a suitable image already existed, incremental costs include connecting to the archive and checking every format. Where images were never saved, the mine also has to buy storage and decide how long to retain them. Two mines buying the same software can end up with very different budgets.
+
 ## What can be checked at the mine
 
 In the same [review of AI initiatives](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003774.pdf#page=119), China Shenhua presents Qingyuan, a 100-billion-parameter model for power generation. Shendong offers a more direct test. There is a source record to compare with a report. The company describes the initiatives separately and leaves the architecture of the board reader open.
@@ -50,9 +60,29 @@ To test archive quality I would take a historical sample checked by two reviewer
 
 The report describes document automation. To understand how supervisors’ work changed I would ask for correction times and outstanding discrepancies at shift handover. How long does it take to trace the source when two reports conflict?
 
+### A reflection at Jinjie
+
+An unusually helpful account illustrates what it takes to obtain a usable image. In January 2026, [the parent company’s newspaper published the experience of the Jinjie team](https://epaper.ceic.com/pc/content/202601/09/content_19576.html) at working face 31304. Cameras there watch the hydraulic supports that move with the mining equipment. One moving part of the support was giving the team trouble as it tried to recognise its position.
+
+The technicians had spent a month collecting more than ten thousand video samples across shifts and operating conditions. During tests in July 2025 they found that a reflection obscured the features needed to recognise the position of the face guard. They moved the camera and added light compensation. The team puts recognition accuracy on that particular task at over 70% at that stage.
+
+In the same account, the deputy operations and maintenance lead describes 112 cumulative warnings of abnormal support conditions. He also reports improvements of 4.1% in the operating rate of the face and 7.7% in efficiency per shift. These are observations by the Jinjie team. Extending them to gas board recognition across Shendong would mix equipment, objectives and observation periods.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/decision.html", anim_shell="on") }}
+
+I would keep two counts at Jinjie. Every warning on screen takes the duty operator’s attention and belongs in the workload count. To measure what the system saw I would count each event once. A unit that remained out of position for four minutes could generate hundreds of images of the same event. Periods when the screen stayed quiet would also need examination.
+
 ## What returning to the reading site can teach
 
 During the underwater work described by [China Yangtze Power](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025121210405556948/index.html), technicians could compare observations with the exposed surface after draining the basin at Xiangjiaba. The documentary equivalent at Shendong would be to retain the original capture alongside an independent transcription made at the time. Taking another photograph at shift end would tell little if the figure had changed.
+
+### A comparison with an ore conveyor
+
+In Chile and Western Australia, [BHP uses computer vision](https://www.bhp.com/news/articles/01/ai-is-improving-performance-across-global-mining-operations) to help identify spillage, foreign objects or oversized material on conveyors, crushers and rail loading systems. An analyst studying an object removed from a belt has an advantage. Sometimes the object can be photographed next to a scale and a second person can check its size hours later.
+
+The position of a guard at eight in the morning disappears as soon as the guard moves. Writing on a board can vanish on the next round. In both cases I would ask what other evidence from that moment survives. If every reviewer sees the same reflection, their agreement says a great deal about the difficulty of the photograph and very little about the actual position of the part.
+
+[At the Daliuta preparation plant](https://www.ceic.com/gjnyjtww/chnyxfc/202304/4b2b5fedd5ee4b6aa22421de250c5aae.shtml), Shendong reported over 90% accuracy in identifying people’s locations on video in April 2023 and described replaying maintenance footage. Comparing that 90% with the 70% threshold in the Jinjie trial would penalise the team tackling the movement of a component under very different conditions. The ability to review the work afterwards is what I would carry over from one experience to the other.
 
 ## The cost of reconstructing a record
 
@@ -62,17 +92,55 @@ A supervisor might spend ten minutes finding the image and another twenty tracin
 
 If the index prevents 300 reconstructions, the surplus is 2,400 yuan. Adding recognition for 6,000 would require preventing a further 150 at the same cost. The second vendor would need to find those among the cases still taking time after indexing.
 
+### Seventy-five hours that may never turn into cash
+
+The threshold of 150 reconstructions represents 75 hours if each one takes half an hour. Suppose requests are spread across five supervisors over a year. Each person would recover roughly eighteen minutes a week on average, at an allocated cost of RMB80 an hour. The sum justifies RMB6,000 on a spreadsheet. Taking a whole shift off the roster with minutes scattered in this way would be difficult.
+
+I would change my assessment if queries clustered at month-end and forced the records manager to work late. I would look through overtime sheets to find days that coincided with backlogs. In that case a modest reduction in search time could free up an entire afternoon and leave a trace on the following month’s payroll.
+
+In other cases I would ask for a measure of service to the next shift. How many discrepancies from the previous week remain open at the end of this one? If search time falls and outstanding cases rise because every doubtful image generates a second query, the team has moved work from one desk to another.
+
+### The personnel cost puzzle
+
+The [production account for the group’s own coal](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003712.pdf#page=50) shows why time savings are so difficult to track from outside. Between 2024 and 2025 total cost per tonne fell from RMB168.1 to RMB167.3. Personnel expense per tonne rose from RMB49.2 to RMB51.9. The two series move in opposite directions even after using the prior year as restated by the company.
+
+The largest reduction is in other costs, down from RMB62 to RMB58.3 per tonne. The company points to lower stripping costs at open-cut mines. Repair and maintenance fell a further RMB0.9 per tonne in connection with the overhaul schedule. Together those two reductions amount to RMB4.6. They already exceed the net change in unit cost by a wide margin.
+
+That leaves the increases. Alongside the additional RMB2.7 in personnel costs come RMB0.6 in materials, fuel and power and RMB0.5 in depreciation and amortisation. The total of RMB3.8 explains how a reduction of RMB4.6 ends up as a saving of RMB0.8. The whole movement can be reconciled without a single observation about hours spent copying readings from boards.
+
+What could change that reading is a before-and-after record from the same mine, with supervision hours split between filing, verification and other duties. I would be particularly interested in a mine where personnel costs rose because more rounds were covered. If each ends with fewer errors and the same team reviews more records, filing productivity could improve even in that year.
+
 ## A correction spanning two shifts
 
 I would retain the initial version, amendment, approver and reports using the old entry. I would ask the incoming shift lead to reconstruct a discrepancy without the author’s help. If they have to call the previous shift to interpret location, the company still depends on one person’s memory.
+
+### When the picture was taken and when the report arrived
+
+In the opening example, a few minutes of transmission delay would be enough for a picture taken before handover to reach the archive afterwards. I would preserve both the device timestamp and the time of receipt. The review screen would also show the round to which the supervisor assigned the photograph. The gap between timestamps can reveal recurring delays in a particular area.
+
+To review a correction I would ask two people with different permissions to retrieve it. One has access to the master archive. The other sees only the report used on shift. If the first finds the corrected entry while the second still receives the original, version distribution has failed. A perfect reader would still leave the second team holding the wrong sheet.
 
 ## The limit of an administrative improvement
 
 The calculation covers record production alone. Hours saved cannot demonstrate improved safety. That claim would require independent assessment of mine procedures and time until qualified staff received valid information. I would keep operational controls separate from archive procurement.
 
+### What the person still making rounds can tell us
+
+In November 2022 [the group described three stages at Yujialiang](https://www.ceic.com/gjnyjtwwEn/xwzx/202211/8e068366b5a645399596c8f1eb77fe78.shtml). The system progressed from repeating a memorised cut to central control, panoramic video and remote intervention, and then to combining digital models and recognition with automatic cutting. The company’s description of that operation retained a very specific human role, the inspection round.
+
+I would ask that person what they now discover that used to be left out of the report and how long it takes to pass it on. A round that includes checking cameras and equipment can produce more entries even as transcription work falls. For a comparison over time I would retain the list of checks required on each date. At a mine that has expanded that list, an unchanged round time may represent greater coverage.
+
 ## The second mine
 
 Before transferring the system I would check how many boards use different abbreviations and what share of deployment time went into identifying them. If each site requires a new catalogue, I would calculate payback mine by mine. If one index works across sites, group funding becomes plausible.
+
+### What carries over between mines
+
+[The inventory published by the parent in June 2024](https://epaper.ceic.com/pad/content/202406/14/content_4838.html) distinguishes 188 underground robots of 18 types supporting physical work and a further 67 of seven types for inspection and rescue. For a central purchasing team the second group looks like a natural family. The descriptions reveal differences that make a flat integration charge per unit a risky proposition.
+
+A rail-mounted robot inspecting a substation can observe switch displays along a known route. Equipment inspecting a mining face at Daliuta includes laser scanners, thermal cameras and sound recording. Sharing equipment identifiers, histories and the process for authorising corrections looks reasonable. The task of interpreting the signal changes with each instrument.
+
+In the contract I would separate a deliverable the group can reuse anywhere, the archive and its change history, from acceptance testing of each new image type. A practical trial would export a month of records and ask another team to reconstruct them with its own tools. If it has to call the vendor to read the versions, the company will keep paying for access to its own history.
 
 ## The figure I would take to the board
 
@@ -81,3 +149,5 @@ I would report cost per complete record reconstructed by another shift. I would 
 Two Shendong examples show the work preceding the model. In July 2022 [the group described how Daliuta unified data standards and transmission protocols](https://www.chnenergy.com.cn/gjnyjtww/chnjcxw/202207/4ff0b80915914b11ab815ce1d430170b.shtml). In November it announced [an inspection robot at Bulianta](https://www.chnenergy.com.cn/gjnyjtww/chnjcxw/202211/b64cdf1f5c5b439cbade85cde340602c.shtml) along 3,100 metres of conveyor 203. Operators could view images remotely. These are different sites and the announcements do not establish that this robot feeds today’s reporting system.
 
 The distinction matters when another mine asks to replicate the project. I would first price what it takes to associate an image with a particular asset and timestamp. Then I would measure the incremental work of transcribing the value and assigning it to the correct report. If standardising identifiers saves most of the time, other applications might share that cost. Charging it all to the automated reader would make the first deployment look expensive and the next ones deceptively cheap.
+
+With an index resolving most queries and little overtime, I would keep assisted transcription focused on the highest-volume formats. If outstanding work clusters around a single reflective board, I would commission an image comparison before expanding licences. And if another site can reconstruct an entire month with the same archive and fewer adaptation hours, I would fund that shared component for the remaining mines.

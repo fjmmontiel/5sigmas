@@ -1,0 +1,45 @@
+<div class="cemex-decision" data-demo="cemex-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.cemex-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.silos {display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:500px;margin:12px auto}
+.silos div {padding:8px 6px 24px;text-align:center;color:var(--paper);background:var(--a);clip-path:polygon(0 0,100% 0,100% 77%,54% 100%,46% 100%,0 77%);font-size:.77rem}
+.silos div+div {background:var(--b)}
+.silos b {display:block;color:var(--paper);font-size:1.04rem}
+.output {display:flex;margin-top:12px;height:24px;background:var(--b)}
+.output i {background:var(--a);border-right:2px solid var(--paper)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .cemex-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>One hundred tonnes leaving the mill</h3>
+<p>Change the share of Type IL in the order. The balance is Type I/II.</p>
+<fieldset><legend>Type IL share</legend>
+<label><input type="radio" name="cemex-decision" value="0" checked><span>0 %</span></label>
+<label><input type="radio" name="cemex-decision" value="1"><span>50 %</span></label>
+<label><input type="radio" name="cemex-decision" value="2"><span>100 %</span></label>
+<div class="case case0"><div class="silos"><div>Clinker<b>92.3 t</b></div><div>Other inputs<b>7.7 t</b></div></div>
+<div class="output" aria-hidden="true"><i style="width:92.30%"></i></div>
+<p>Order · 0 t IL + 100 t I/II</p></div>
+<div class="case case1"><div class="silos"><div>Clinker<b>88.65 t</b></div><div>Other inputs<b>11.35 t</b></div></div>
+<div class="output" aria-hidden="true"><i style="width:88.65%"></i></div>
+<p>Order · 50 t IL + 50 t I/II</p></div>
+<div class="case case2"><div class="silos"><div>Clinker<b>85 t</b></div><div>Other inputs<b>15 t</b></div></div>
+<div class="output" aria-hidden="true"><i style="width:85.00%"></i></div>
+<p>Order · 100 t IL + 0 t I/II</p></div>
+</fieldset>
+<p class="source">5Sigmas calculation using the 2023 Balcones environmental declaration, page 3. The composition of each product is held fixed.</p></div>

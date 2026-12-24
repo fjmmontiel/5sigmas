@@ -1,0 +1,37 @@
+<div class="sqm-decision" data-demo="sqm-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.sqm-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.screen {border:1px solid currentColor;padding:12px;border-radius:8px;margin:.45rem 0;background:var(--paper)}
+.screen div {display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;padding:8px 0;font-size:.81rem}
+.screen div+div {border-top:1px solid currentColor}
+.screen .first {color:var(--b);font-weight:bold;background:var(--bg)}
+.select {font-weight:bold;color:var(--a);font-size:1.04rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+}
+[data-md-color-scheme="slate"] .sqm-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>El turno de las ocho</h3>
+<p>Un solo muelle. A llegará a las 08:04 y B a las 08:06. Se reserva primero al que figure más cerca en la previsión.</p>
+<fieldset><legend>Previsión del sistema</legend>
+<label><input type="radio" name="sqm-decision" value="0" checked><span>Modelo I</span></label>
+<label><input type="radio" name="sqm-decision" value="1"><span>Modelo II</span></label>
+<div class="case case0"><div class="screen"><div><b>Camión</b><b>Prevista</b><b>Real</b></div><div class="first"><span>A</span><span>08:01</span><span>08:04</span></div><div><span>B</span><span>08:09</span><span>08:06</span></div></div>
+<span class="select">Primera reserva · A</span><p>La reserva coincide con el primer vehículo en llegar.</p></div>
+<div class="case case1"><div class="screen"><div><b>Camión</b><b>Prevista</b><b>Real</b></div><div class="first"><span>B</span><span>08:03</span><span>08:06</span></div><div><span>A</span><span>08:07</span><span>08:04</span></div></div>
+<span class="select">Primera reserva · B</span><p>A llega antes y encuentra el primer turno reservado para B.</p></div>
+</fieldset>
+<p class="source">Ejemplo de 5Sigmas. El error por vehículo es de tres minutos en las dos previsiones.</p></div>

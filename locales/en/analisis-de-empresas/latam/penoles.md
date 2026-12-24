@@ -34,6 +34,14 @@ Subtracting zinc output from concentrate tonnage would give an operationally mea
 
 {{ include_html("snippets/analisis-de-empresas/latam/penoles/contenido.html", anim_shell="on") }}
 
+### The missing purchase in the warehouse
+
+Peñoles [describes its value chain](https://www3.penoles.com.mx/nuestro-grupo/nuestra-estrategia/cadena-de-valor.html) from deposit studies to sales of metals and by-products. Integration has an analytical advantage. Group records can trace part of the concentrate journey. It also brings a complication. A refinery buyer may miss an internal delivery after a mine shutdown while receiving all external purchases on time. A single tonnage figure would hide decisions made by different managers.
+
+The figures above let us reconstruct the split. Subtracting external purchases, internal deliveries fell from 506,674 tonnes in 2024 to 475,165 in 2025. Of the 70,986 missing tonnes of concentrate, 31,509 came from that difference and 39,477 from outside suppliers. These are tonnes of material. To find out how many hours a line spent waiting we would need opening usable inventory each day.
+
+The word “usable” changes the calculation. A warehouse may be full of material awaiting assay or hold a batch that can only be processed together with another of different composition. If maintenance sees only physical tonnage, bringing a job forward can look costly in lost running hours. If material stays on hold, some of the work fits inside a wait the refinery would have faced anyway.
+
 ## What changed in the third quarter of 2026
 
 The [quarterly management report](https://www3.penoles.com.mx/assets/files/reportes/BMV/informe/Informe_Director_3T26.pdf#page=10) lets us follow the story. Peñoles produced 51,158 tonnes of refined zinc between July and September 2026, against 45,517 in the same months of 2025. The additional 5,641 tonnes represent a 12.4% increase. Extending the window to the first nine months reverses the sign. Production falls from 141,219 to 134,816 tonnes.
@@ -44,6 +52,22 @@ Subtracting the quarter from the cumulative totals reconstructs the first half. 
 
 The [company’s operating commentary](https://www.penoles.com.mx/assets/files/reportes/Highlights/Penoles_highlights_3Q20262.pdf#page=2) identifies roasting and electrolysis stoppages in the comparison period and higher concentrate throughput in 2026. The [mining table](https://www3.penoles.com.mx/assets/files/reportes/BMV/informe/Informe_Director_3T26.pdf#page=9) also shows quarterly mined zinc output rising from 63,166 to 66,181 tonnes. Fewer exceptional failures and more feed can improve a quarter even if predictive alerts played no part in any repair.
 
+### The year the capacity benchmark changed
+
+In [the 2021 annual report](https://www.penoles.com.mx/assets/files/reportes/Anuales/PEN_IA21-ESP.pdf#page=53) management explained that it was working to coordinate the older roasting plant with the new direct leaching plant. Its goal was to reach installed capacity of 350,000 tonnes of refined zinc per year in 2023. The date makes it possible to look up what became of that expectation in the report for the target year itself.
+
+[The 2023 report](https://www.penoles.com.mx/assets/files/reportes/Anuales/PEN_IA23-ESP.pdf#page=52) records a different decision. After repeated failures and a process review, Peñoles temporarily reduced annual capacity from 350,000 to 270,000 tonnes from September while modifying equipment and adjusting operations. This predates the 2025 AI announcement. In a changing plant, the figure beneath output in a ratio can alter the reading as much as the metal going out the door.
+
+{{ include_html("snippets/analisis-de-empresas/latam/penoles/decision.html", anim_shell="on") }}
+
+The example moves almost seventeen points from 56.9% to 73.7% without changing a single tonne of production. Before publishing a 2025 utilisation rate I would ask for a monthly series covering each module’s entry and exit dates and the capacity it could sustain after startup. A stop with equipment ready but material unavailable would sit on a separate line from a capacity restriction caused by construction.
+
+### What would need to happen from October to December
+
+Subtracting the first nine months of 2025 from the full year leaves 57,890 tonnes for the fourth quarter. Matching that annual volume in 2026 would require 64,293 tonnes between October and December, some 13,135 more than the preceding quarter. This measures the work outstanding at the end of September. It is worth keeping as a question to test against final figures when released.
+
+Planning can divide those 13,135 tonnes between additional days, higher daily output or both. If the gain comes from less downtime, I would check hours saved against breakdown reports. If it comes from more feed per hour, I would follow concentrate prices and the electricity needed to process it. The year-end figure alone will be unable to distinguish which team did the work.
+
 ## Where to spend the next maintenance peso
 
 In 2025 Peñoles [invested 545 million US dollars in fixed assets](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA25-ESP.pdf#page=11), including infrastructure and replacement of critical assets. That budget includes alternatives to software. Replacing a failure-prone machine may improve reliability more than predicting its next breakdown. It also leaves a newer asset in the comparison group. Crediting the model for fewer failures after replacement would reward the same investment twice.
@@ -53,6 +77,14 @@ I would follow each serial number from commissioning to retirement. The [metallu
 [The 2024 report](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA24-ESPv2.pdf#page=65) offers a reference before the decline. Peñoles reported that average current efficiency in the electrolysis modules had risen from 78% to 83%. It also cited more competitive electricity prices in explaining costs. Two different forces could make production cheaper at the same time.
 
 I would recalculate the bill using the same energy price in both periods and separate the hours when the modules were available. A repair can restore capacity without changing efficiency while equipment runs. To credit maintenance I would ask how many usable hours it recovered and what feed was available then.
+
+### The example of Odda
+
+The difficulty of coordinating an expansion also appears in Norway. In [its March 2026 presentation](https://investors.boliden.com/sites/boliden-ir/files/files/cmd%20and%20other%20events/2026/Boliden%20Virtual%20CMD%20March%2018%202026.pdf#page=13), Boliden described progress on its Odda zinc expansion. The tankhouse and foundry were operating while the roaster and acid plant were in the final stages of hot commissioning. The company put the expansion at 150,000 tonnes a year. A buyer can verify the date a section becomes available separately from the point when all sections can sustain the planned pace.
+
+[Metso explains the link between roasting and sulphuric acid production](https://www.metso.com/portfolio/zinc-roasting/). In dead roasting, concentrate sulphides become oxides and gas treatment forms part of the installation. A proposal to increase roaster operating hours warrants a second review by the gas circuit team. If that circuit is unavailable for the same hours, improving the first asset may create spare capacity without adding a single tonne to that month’s shipments.
+
+For a useful comparison of Odda and Torreón I would ask each team when it passed three local tests. The first discharge accepted downstream, the first full week without unplanned auxiliary equipment and the first month meeting commercial specification at agreed load. A shorter interval between the first and third tests on the next expansion would make it worth investigating what the commissioning team learnt.
 
 ## When it pays to stop early
 
@@ -66,11 +98,23 @@ Warnings that lead to unnecessary inspections count too. At two hours of downtim
 
 {{ include_html("snippets/analisis-de-empresas/latam/penoles/avisos.html", anim_shell="on") }}
 
+### The pump with a twin
+
+A standby pump changes the calculation. If load can transfer and operations continue, failure of the first unit consumes some of the installation’s safety margin. Repair value depends on how likely the plant is to need the second during those hours and what it costs if that one is unavailable too. A buyer’s first question would be when the standby last ran under real load.
+
+I would also check what they share. If both pumps depend on the same electrical supply and an outage took them both offline, I would avoid adding six lost hours on each to claim twelve for the circuit. The plant lost six. Individual asset records remain useful for investigating the fault, but the economics must start from intervals when the whole system stopped producing.
+
+In [its 2025 environmental report](https://www.penoles.com.mx/IDS25/Ambiental.html) Peñoles cites preventive and predictive maintenance to prevent water leaks. This gives another reason to keep accounts by equipment function. A warning may prevent water loss with unchanged zinc output. I would look for a decline in confirmed leaks and volume lost per incident alongside the inspection that documented the cause. Whether that work used the same AI tool as the metallurgical division remains open.
+
 ## When the operator disagrees
 
 I would ask the control room to distinguish detecting a change, diagnosing it and authorising a stop. Vibration may shift after a load adjustment. A technician who has just worked on the pump may know something that has yet to reach the automatic log. Keeping the explanation alongside the signal lets a subsequent review establish who knew what.
 
 The trickiest case arises when intervention succeeds. A component is replaced in time and the predicted failure is never observed. I would retain the removed part’s inspection, wear record and maintenance assessment. Automatically treating every alert without a subsequent breakdown as false would penalise useful repairs. Safety procedures would still govern even if the system suggested waiting.
+
+In an initial review I would separate parts already on order when the alert arrived. The tool may help prioritise repairs, but crediting it with finding all those faults would inflate results. A ten o’clock alert and a work order opened at nine are easy to distinguish if the record preserves original creation time even when a technician edits the order after the signal.
+
+I would also keep a record of the first job brought forward at the expense of another. If both need the only specialist on shift, the benefit of moving the pump ahead must cover the cost of deferring the other job. The plant manager could review both orders on Monday and check the previous schedule without relying on the model to judge its own performance.
 
 ## Contribution per hour recovered
 
@@ -78,9 +122,13 @@ Suppose one extra hour on a well-supplied shift allows six tonnes to be sold at 
 
 If the order can be completed over the weekend, the contribution on those tonnes will arrive either way. I would replace the margin calculation with the extra cost of the catch-up shift and any penalty avoided. That is the amount I would compare with sensor and support costs.
 
+A software supplier might propose taking a percentage of the US&#36;1,920 of incremental contribution. At an assumed US&#36;700 of incremental cost, at most US&#36;1,220 remains for supplier and plant together. Paying the supplier 20% of the gross amount gives it US&#36;384 and leaves the plant US&#36;836. With only one hour of feed the same rule pays US&#36;96 to the supplier while the customer is already losing money. I would agree a basis deducting accepted costs before sharing the result.
+
 ## What I would ask the maintenance manager
 
 I would start with the list of covered assets and each activation date. I would match alerts to work orders and actual minutes of line downtime. I would compare equipment of similar age, load and maintenance history and review failures without warnings separately. Only then could the changes be linked to cost per available hour and the extra tonnes for which the plant actually had feedstock.
+
+Isolating AI expenditure requires another reconciliation. I would look in contracts for the first payment date for prediction and in work logs for hours spent resolving false alarms. I would separate devices still needed after cancelling the licence. The renewal question is how much cash and labour cancellation releases and which diagnostic capability disappears the next day.
 
 ## Telling three recoveries apart
 
