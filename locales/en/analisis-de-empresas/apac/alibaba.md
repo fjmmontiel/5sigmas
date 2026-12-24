@@ -34,6 +34,14 @@ The seller and the buyer can speak different languages even when writing in the 
 
 Kaifu Zhang, then responsible for search, recommendations and AI innovation across the group’s e-commerce businesses, discussed the rollout. Alibaba credited AI with a 20 percentage point increase in result relevance for complex queries. It also reported more clicks in certain recommendation settings. The announcement leaves the starting rate and subsequent returns unspecified. [Alibaba’s account and metrics](https://www.alibabagroup.com/en-US/document-1915930722120499200).
 
+### Which part of a listing deserves trust?
+
+A listing may carry a title the seller wrote three years ago, an image replaced last week and reviews from buyers who received an earlier version. AI has a commercial opportunity in extracting information missing from the description. It might also retrieve a feature the product lost months ago. The date of each piece of evidence matters as much as its source.
+
+I would ask the seller what happens to reviews after a supplier change. If the page stays up, I would link the version shipped to the purchases behind each review. A review of the old cable’s durability may shed light on the store’s service. To recommend the new cable I would want measurements from the product the seller has in stock today.
+
+A catalog of two billion listings raises a maintenance question. For slow sellers, checking each image daily may cost more than a full year of commissions. I would prioritize a fresh check when the supplier changes, the specification is edited or returns accumulate for a reason that used to be rare.
+
 ## From search to a basket prepared by Qwen
 
 In a [later integration with Taobao](https://home.alibabagroup.com/en-US/document-1991231293551017984), Alibaba opened the catalogue to the Qwen app and introduced an assistant inside Taobao. According to the announcement, users in China can compare products, order and manage deliveries in conversation. The earlier relevance figure comes from search. Completing an order on this newer path requires measuring choices after results appear too.
@@ -41,6 +49,16 @@ In a [later integration with Taobao](https://home.alibabagroup.com/en-US/documen
 I would test a conversation where the buyer switches from the car to a laptop while keeping the phone. I would retain confirmed requirements after each turn and have a second person reconstruct the order from the prepared basket alone. An excellent first recommendation can turn into a poor purchase if an obsolete constraint persists.
 
 To locate investment I would retain three outcomes per session. Which compatible variants appeared, which went into the basket and which the customer kept. If valid options disappear before selection I would review index attributes. If the variant changes at checkout I would examine the connection between conversation and order.
+
+For the [2026 11.11 campaign](https://home.alibabagroup.com/en-US/document-2047546975867371520), Tmall described connecting the catalog to Qwen in May and allowing users to compare products, try on clothing virtually and select offers. The company expected around 60,000 merchants to participate for the first time. A recommendation for any of them may reach shoppers before enough local purchases exist to assess the seller’s returns.
+
+A new store faces a dilemma. If search requires many successful sales before showing an item, the listing may never appear on the page where it could win its first customers. I would reserve trial space for new variants with verified attributes. I would measure time to the first sale the buyer keeps and the cost of handling early complaints before expanding exposure.
+
+### The purchase Amazon can remember
+
+[Amazon describes Alexa for Shopping](https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant) as a tool combining Rufus’s product knowledge with shopping history and personal context from Alexa+. It supports comparisons, up to a year of price history and automation of routine purchases. For the cable, the most valuable information might be an earlier purchase of the charger the traveler left in the car.
+
+I would test both assistants with a change missing from the purchase history. The shopper has just rented a different vehicle. A useful first question would check whether the shopper plans to use the previously purchased charger or the rental car’s built-in port. Memory saves work when it is still relevant. Applying it silently can cause the very return the assistant should prevent.
 
 ## Where search sits in the accounts
 
@@ -52,6 +70,18 @@ Cloud Intelligence Group reported RMB 158.132 billion of revenue, up 34%. Exclud
 
 {{ include_html("snippets/analisis-de-empresas/apac/alibaba/nube.html", anim_shell="on") }}
 
+### From investment announcements to reported spending
+
+On February 24, 2025 Alibaba [announced a minimum of 380 billion yuan over three years](https://home.alibabagroup.com/en-US/document-1830678592242057216) for cloud and AI infrastructure. At [Apsara 2025](https://www.alibabagroup.com/en-US/document-1911884625546838016) it said it intended to go beyond that amount. The second statement changes the intended scale of the original program. Counting the 380 billion twice would create a commitment the company never described in those terms.
+
+The [quarter ended September 2026](https://data.alibabagroup.com/ecms-files/1532295521/22e35d48-9b82-49fa-8c85-3c2bf7b3914c/Alibaba%20Group%20Announces%20September%20Quarter%202026%20Results%20and%20Interim%20Results%20for%20the%20Six%20Months%20Ended%20September%2030%2C%202026.pdf#page=6) gives an actual spending figure. Capital expenditure reached 50.48 billion yuan, up from 31.50 billion in the same quarter a year earlier. Alibaba links the increase to expansion of AI infrastructure. It cites more expensive components, expected processor demand from agents and procurement cycles among the drivers.
+
+Dividing quarterly spending by the original plan gives about 13%. That ratio mixes three months of group investment with a multiyear program covering particular technologies. To report progress I would want cumulative spending since inception on a consistent basis and dates when assets entered service. A server delivered in September could start taking queries in November.
+
+The [cloud and compute disclosure](https://data.alibabagroup.com/ecms-files/1567773279/72cd036e-23ef-47fe-a49a-12053cfb7ec1/September%20Quarter%202026%20Results.pdf#page=11) reports quarterly revenue of 60.97 billion yuan, up 53% year on year. AI-related products contributed 17.92 billion, equivalent to 29.4% of divisional revenue. On the [earnings call](https://data.alibabagroup.com/ecms-files/1508695866/87d58f6a-5e0e-4114-a706-92716642156a/EN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf#page=6) management put the division’s adjusted EBITA margin at 14.5%. Applying that margin to AI products would require evidence about their particular cost structure.
+
+At peak times an extra question about a car port can use capacity another customer would pay for. Overnight the same query might consume resources that would otherwise sit idle. I would log request time and response delay. The distribution of that demand can change the case for processing photos of every cable in advance.
+
 ## When the parcel comes back
 
 Imagine two groups of a thousand searches. The original search engine sells 100 cables and ten come back. Its replacement sells 115 and 28 come back. That gives fifteen more initial sales and three fewer purchases that stick. Knowing why a parcel came back changes the product decision.
@@ -62,9 +92,29 @@ A late cable calls for a review of delivery promises. If a plug does not fit des
 
 I would randomly assign shoppers to each version with the same inventory and equivalent prices and promotions. Then I would wait for both groups’ return windows to close. When the query omits the car socket, is it worth interrupting the shopper once to ask which connector they need?
 
+The example sets a boundary for the next trial. To match the ninety cables kept by the first shoppers, the second group can return at most twenty-five of its 115 purchases. With twenty-four returns it delivers one extra sale. That is a demanding test when the three returns separating the new system from a tie come from a single length and connector combination.
+
+I would then follow shoppers requesting replacements. Someone returning a one-meter cable and keeping its two-meter replacement represents one satisfied purchase and two outbound shipments. Labeling it simply a return misses the recovered sale. Recording only a success hides the second shipment, days of waiting and work needed to resolve the error.
+
+### The return missing from the dashboard
+
+There is one objection to counting purchases kept. An eight-yuan cable may end up in a drawer because starting a return takes more time than the refund is worth. To estimate how many cases disappear this way I would ask a random sample of shoppers whether they could use the cable for its intended purpose. The sample would include people who never contacted the seller.
+
+Suppose shoppers keep ninety cables in each of two comparable groups. Eight buyers in the first group confirm they could not use theirs. Only two say so in the second. With complete responses, the difference would be six successful uses between groups tied in the sales records. Before extrapolating that advantage I would check whether dissatisfied customers answered more often.
+
+That follow-up would help interpret a second purchase a few days later. The shopper may be happy and want another cable at home or may be trying to fix a mistake at personal expense. I would check whether the new purchase changed the car connector specifically and keep that as a clue awaiting confirmation. Rewarding the model for both sales could teach it to repeat the mistake.
+
 ## One listing with three sellers
 
 The industrial search tool at [ITOCHU](https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#page=20) calls for comparing material properties before quoting. Taobao faces a similar problem with variants. One page can advertise three cables with different lengths and connectors. If AI learns from the general title while the price belongs to the cheapest variant, the answer can be true of the page and false of what lands in the basket.
+
+{{ include_html("snippets/analisis-de-empresas/apac/alibaba/decision.html", anim_shell="on") }}
+
+In the example, the main photo could show two USB-C connectors while the starting price of eight yuan belongs to a one-meter cable with a USB-A end. Someone looking for two meters and two USB-C connectors will pay seventeen. With a budget of fifteen, the listing should drop out of the eligible options before the shopper starts comparing reviews.
+
+I would check what happens when the seventeen-yuan variant sells out. The assistant could retrieve a page whose description still has all the right attributes and two variants available. What needs to expire is the association of price and stock with that particular combination. Search can keep the rest of the work already done to understand the catalog.
+
+Once it sells out I would present two distinct choices. The shopper can get a compatible cable from another seller at a higher price or wait for the first to return to stock. The other seller will have its own delivery terms. Carrying over the first promise automatically would be especially costly if the traveler needs the cable before leaving on vacation.
 
 ## The margin on asking for a photo
 
@@ -72,14 +122,24 @@ One option is to ask for a photo of the car port when two connectors are plausib
 
 {{ include_html("snippets/analisis-de-empresas/apac/alibaba/contraste-economico.html", anim_shell="on") }}
 
-Of the 620 favourable cases at the high end, at least 300 would have to be incremental to recover the outlay. If the previous process already delivered 440, just 180 remain attributable to the change, leaving a 1 440 CNY shortfall.
+The chart counts returns avoided compared with the drawing. If a trial records 620 correct matches with a photo and 440 with a drawing among buyers who would otherwise have returned the cable, the difference is 180. That is the first scenario, leaving a shortfall of 1,440 CNY.
 
 The seller pays reverse freight in this example. If Alibaba pays for processing and earns only a sales commission, it would need to demonstrate retention or persuade sellers to share the cost. Crediting both benefits to the platform would overstate its margin.
+
+One cost appears before returns. Some shoppers will leave the page when asked for a photo. If twenty purchases that would each have contributed eight yuan disappear, the test needs an additional 160 yuan to compensate. At twelve yuan saved per return the threshold rises from three hundred to 314 avoided returns after rounding up to whole units.
+
+I would limit photo requests to cases where the shopper has seen both options and still cannot choose. That sample will be harder than the original one and average image recognition accuracy may decline. In return the system processes fewer photos and concentrates spending on queries that would otherwise go unanswered. I would evaluate margin across all shoppers offered help.
 
 ## What to fix after a return
 
 I would retain the selected variant and listing as displayed at checkout. The seller would verify the returned connector and the search team would reconstruct which attribute AI added. If a listing changes the following day, auditing only its latest version can mistakenly clear the original recommendation.
 
+A dashboard photo can include messages on a screen or information about the owner. I would offer a guide to cropping the port before upload and explain when the image is deleted. The seller needs to understand which connector was identified and how uncertain the match was. Fulfilling the order requires only the variant the buyer finally confirmed.
+
+If the shopper changes the intended use halfway through, I would retire the old recommendation and keep only attributes that remain confirmed. The test history should include changes of mind, gifts and households using one account for several phones. In those cases the most recent information about one person may actually belong to someone else.
+
 ## The buyer who already knows the part number
 
 I would start with queries missing a compatibility detail. A repeat order for last month’s cable offers a better clue than another inference about the car. For reorders I would measure time to find the previous variant and what happens when the seller has replaced it.
+
+The decision to expand would depend on the product. For spare parts with a frequent, verifiable compatibility issue I would complete the listing first and measure how much that change alone solves. In fashion a customer can return a garment in the right size because the fabric feels wrong. The same relevance gain merits different budgets depending on what remains for the shopper to decide at home.

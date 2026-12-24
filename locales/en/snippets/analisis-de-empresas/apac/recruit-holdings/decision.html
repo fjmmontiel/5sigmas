@@ -1,0 +1,50 @@
+<div class="recruit-holdings-decision" data-demo="recruit-holdings-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.recruit-holdings-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.diary {display:grid;grid-template-columns:repeat(12,1fr);gap:2px;font-size:.73rem;text-align:center;margin:.3rem 0 .53rem}
+.diary span {background:var(--bg);padding:.5rem 0;border-bottom:3px solid transparent}
+.diary span.met {border-color:var(--b);font-weight:bold}
+.appt {font-size:.85rem;display:block;margin-top:.7rem}
+.lead {display:block;margin-top:1rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .recruit-holdings-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>When the workshop manager can meet you</h3>
+<p>The first suitable profile arrives on day 2 with assistance and day 8 with manual search. Change the available dates. An offer goes out the day after the interview.</p>
+<fieldset><legend>Interview dates</legend>
+<label><input type="radio" name="recruit-holdings-decision" value="0" checked><span>Only day 10</span></label>
+<label><input type="radio" name="recruit-holdings-decision" value="1"><span>4 and 10</span></label>
+<label><input type="radio" name="recruit-holdings-decision" value="2"><span>3 and 12</span></label>
+<div class="case case0"><span class="appt">Assisted · interview on day 10, offer on day 11</span>
+<div class="diary" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span class="met">10</span><span>11</span><span>12</span></div>
+<span class="appt">Manual · interview on day 10, offer on day 11</span>
+<div class="diary" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span class="met">10</span><span>11</span><span>12</span></div>
+<b class="lead">Both offers arrive on the same day.</b></div>
+<div class="case case1"><span class="appt">Assisted · interview on day 4, offer on day 5</span>
+<div class="diary" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span class="met">4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span></div>
+<span class="appt">Manual · interview on day 10, offer on day 11</span>
+<div class="diary" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span class="met">10</span><span>11</span><span>12</span></div>
+<b class="lead">The assisted search brings the offer forward by 6 days.</b></div>
+<div class="case case2"><span class="appt">Assisted · interview on day 3, offer on day 4</span>
+<div class="diary" aria-hidden="true"><span>1</span><span>2</span><span class="met">3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span></div>
+<span class="appt">Manual · interview on day 12, offer on day 13</span>
+<div class="diary" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span class="met">12</span></div>
+<b class="lead">The assisted search brings the offer forward by 9 days.</b></div>
+</fieldset>
+<p class="source">5sigmas example. Each team chooses the first date after the profile arrives. Calendar days.</p></div>

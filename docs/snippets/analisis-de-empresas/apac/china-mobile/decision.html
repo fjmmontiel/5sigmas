@@ -1,0 +1,46 @@
+<div class="china-mobile-decision" data-demo="china-mobile-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.china-mobile-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.parts {display:grid;grid-template-columns:repeat(2,1fr);gap:.65rem;margin-top:1rem}
+.parts div {background:var(--bg);border-top:4px solid var(--a);padding:.55rem .3rem;font-size:.81rem;text-align:center}
+.parts b {display:block}
+.linkage {height:1rem;width:52%;margin:0 auto .75rem;border-width:0 3px 3px;border-style:solid;border-color:var(--b)}
+.linkage.unknown {border-style:dashed}
+.linkage.split {border-bottom:none}
+.ticket {font-size:1.04rem;display:block;margin:.36rem 0}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .china-mobile-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Una vivienda y dos partes abiertos</h3>
+<p>El teléfono fijo y la fibra fallan la misma mañana. Escoge qué ha comprobado el equipo antes de preparar la ruta.</p>
+<fieldset><legend>Evidencia disponible</legend>
+<label><input type="radio" name="china-mobile-decision" value="0" checked><span>Misma hora</span></label>
+<label><input type="radio" name="china-mobile-decision" value="1"><span>Cable común roto</span></label>
+<label><input type="radio" name="china-mobile-decision" value="2"><span>Fallos distintos</span></label>
+<div class="case case0"><div class="parts"><div><b>F17</b>Sin internet</div><div><b>V08</b>Sin tono</div></div>
+<div class="linkage unknown" aria-hidden="true"></div>
+<b class="ticket">Verificar el origen</b><span>La coincidencia horaria deja dos tareas pendientes.</span></div>
+<div class="case case1"><div class="parts"><div><b>F17</b>Sin internet</div><div><b>V08</b>Sin tono</div></div>
+<div class="linkage " aria-hidden="true"></div>
+<b class="ticket">Una reparación y dos pruebas</b><span>Comprobar voz y datos antes de cerrar los partes.</span></div>
+<div class="case case2"><div class="parts"><div><b>F17</b>Sin internet</div><div><b>V08</b>Sin tono</div></div>
+<div class="linkage split" aria-hidden="true"></div>
+<b class="ticket">Dos reparaciones</b><span>Un técnico puede atender ambas si lleva las piezas necesarias.</span></div>
+</fieldset>
+<p class="source">Caso hipotético de 5sigmas. Los dos identificadores originales se conservan en todas las rutas.</p></div>

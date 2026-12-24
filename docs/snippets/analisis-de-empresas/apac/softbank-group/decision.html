@@ -1,0 +1,42 @@
+<div class="softbank-group-decision" data-demo="softbank-group-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.softbank-group-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.ledger {display:grid;grid-template-columns:repeat(2,1fr);gap:.45rem;margin:.9rem 0;font-size:.81rem}
+.ledger div {padding:.4rem .1rem;text-align:center;border:2px solid var(--bg)}
+.ledger div.keep {border-color:var(--b);background:var(--bg)}
+.ledger b {display:block}
+.ledger span {word-spacing:.19rem}
+.ledgerout {display:block;font-size:.91rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .softbank-group-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>¿Quién aceptó el informe?</h3>
+<p>Cada columna es una semana. A indica que solo lo aceptó el autor, B que lo usó otro equipo y la raya que nadie lo aceptó. Cambia la condición para destacar los agentes que la cumplen.</p>
+<fieldset><legend>Criterio</legend>
+<label><input type="radio" name="softbank-group-decision" value="0" checked><span>Alguna entrega</span></label>
+<label><input type="radio" name="softbank-group-decision" value="1"><span>Otro equipo</span></label>
+<label><input type="radio" name="softbank-group-decision" value="2"><span>Tres semanas con B</span></label>
+<div class="case case0"><div class="ledger"><div class="keep"><b>01 ✓</b><span>A A B B</span></div><div class="keep"><b>02 ✓</b><span>B B B A</span></div><div class="keep"><b>03 ✓</b><span>A A A A</span></div><div class="keep"><b>04 ✓</b><span>A – – –</span></div><div class="keep"><b>05 ✓</b><span>– – B –</span></div><div><b>06</b><span>– – – –</span></div><div class="keep"><b>07 ✓</b><span>A B B B</span></div><div class="keep"><b>08 ✓</b><span>A – A –</span></div></div>
+<b class="ledgerout">7 de 8 agentes cumplen la condición.</b></div>
+<div class="case case1"><div class="ledger"><div class="keep"><b>01 ✓</b><span>A A B B</span></div><div class="keep"><b>02 ✓</b><span>B B B A</span></div><div><b>03</b><span>A A A A</span></div><div><b>04</b><span>A – – –</span></div><div class="keep"><b>05 ✓</b><span>– – B –</span></div><div><b>06</b><span>– – – –</span></div><div class="keep"><b>07 ✓</b><span>A B B B</span></div><div><b>08</b><span>A – A –</span></div></div>
+<b class="ledgerout">4 de 8 agentes cumplen la condición.</b></div>
+<div class="case case2"><div class="ledger"><div><b>01</b><span>A A B B</span></div><div class="keep"><b>02 ✓</b><span>B B B A</span></div><div><b>03</b><span>A A A A</span></div><div><b>04</b><span>A – – –</span></div><div><b>05</b><span>– – B –</span></div><div><b>06</b><span>– – – –</span></div><div class="keep"><b>07 ✓</b><span>A B B B</span></div><div><b>08</b><span>A – A –</span></div></div>
+<b class="ledgerout">2 de 8 agentes cumplen la condición.</b></div>
+</fieldset>
+<p class="source">Ocho agentes ficticios de 5sigmas. Contamos como máximo una entrega por agente y semana.</p></div>

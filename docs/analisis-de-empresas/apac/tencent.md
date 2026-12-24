@@ -57,6 +57,22 @@ En [la presentación del tercer trimestre de 2024](https://static.www.tencent.co
 
 Para seguir el efecto en el tiempo pediría dos comparaciones. La primera mantendría fijo el grupo de anunciantes que ya podían completar una venta dentro de la aplicación. La segunda incorporaría cada trimestre las nuevas tiendas. Si solo crece la segunda, abrir la plataforma a más comercios puede explicar una parte importante del avance incluso con el mismo sistema de selección.
 
+### El trimestre en que cayó el margen publicitario
+
+La comparación cambia si acortamos el intervalo. En el [cuadro trimestral de Tencent](https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=5), los ingresos de marketing pasan de 36.242 millones de yuanes en el tercer trimestre de 2025 a 43.049 millones un año después. En los tres meses inmediatamente anteriores habían alcanzado 43.565 millones. El mismo negocio que crece casi un 19 % interanual acaba de perder 516 millones respecto al trimestre anterior.
+
+En el [análisis del beneficio bruto](https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=10), Tencent aporta una explicación que afecta directamente a la escena de la carta. De un trimestre a otro el beneficio bruto de marketing descendió un 10 %, hasta 22.600 millones de yuanes. El margen pasó del 57 % al 52 %. La empresa señala mayores costes operativos relacionados con IA y mayores costes de contenido de su servicio de series cortas.
+
+Mantener el margen del trimestre anterior sobre los ingresos de septiembre habría dejado cerca de 24.538 millones de yuanes de beneficio bruto. Frente a los 22.600 millones comunicados hay unos 1.938 millones de distancia. La aproximación usa el 57 % redondeado y mezcla el efecto de costes y composición de ventas. Para repartir la diferencia entre algoritmos y contenidos necesitamos la cuenta de cada servicio.
+
+### Qué mide Tencent cuando aísla los productos nuevos de IA
+
+En la [primera página de sus resultados](https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=1), el grupo distingue un beneficio operativo ajustado de 68.100 millones de yuanes y otro de 83.300 millones al excluir los nuevos productos de IA. La dirección identifica principalmente Hy, Yuanbao, CodeBuddy, WorkBuddy y Xiaowei. La diferencia de 15.200 millones refleja la contribución negativa implícita de ese conjunto al resultado ajustado del trimestre.
+
+Esta comparación responde a cuánto cambia el resultado bajo el criterio elegido por la dirección. Un producto puede generar ventas y tener costes superiores a esas ventas. Para averiguar el gasto bruto habría que recuperar ambos lados de la cuenta. Además, la herramienta que decide la pausa del episodio forma parte de una actividad publicitaria ya existente y Tencent deja sin cuantificar su resultado individual.
+
+El mismo trimestre registró pagos por inversiones de capital de 65.100 millones. En el [desglose de gastos administrativos](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf#page=8) figuran 44.100 millones, que se reducen a 11.700 millones al excluir I+D. La diferencia aproxima el gasto de investigación y desarrollo a 32.400 millones. Sumarlos a la diferencia anterior cargaría dos veces cualquier gasto de desarrollo de los nuevos productos que ya esté reflejado en el beneficio.
+
 ## Hay dos maneras de ganar más con los mismos espectadores
 
 Un editor puede mostrar más anuncios o conseguir más dinero por cada mil veces que los muestra. Ambas cosas pueden ocurrir a la vez. Tencent atribuyó el crecimiento anual de los servicios de marketing en 2025 al aumento de las impresiones y de los precios. Entre los factores que apoyaron los precios mencionó el uso de IA para elegir a qué público dirigir la publicidad, la creación de más anuncios por los anunciantes mediante IA y el mayor peso de campañas que llevan al usuario a destinos dentro de su propio ecosistema. [Tencent, explicación del crecimiento de 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800388.pdf#page=7).
@@ -69,6 +85,16 @@ En una campaña de ese tipo, una persona puede pasar de un anuncio a una tienda 
 
 Para distinguir ambas vías en una campaña real pediría el número de usuarios únicos, las impresiones por persona y el precio efectivo por mil. Con el total de impresiones únicamente sería imposible saber si la plataforma llegó a más personas o si repitió el mensaje a quienes ya lo habían visto.
 
+### Un punto de corte puede quedar vacío
+
+El número de anuncios que llegan a pantalla depende también de cuántos espectadores alcanzan cada pausa y de si existe una campaña adecuada para ellos en ese instante. Preparar un punto de corte cuando se abre la carta deja una oportunidad de venta. Para cobrarla todavía tiene que haber un anuncio disponible, un usuario que pueda recibirlo y una reproducción que cumpla las condiciones de la campaña.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tencent/decision.html", anim_shell="on") }}
+
+La lectura gana en este ejemplo con 56.000 impresiones. Para superarla al mismo precio, el primer corte necesitaría mostrar el anuncio a más del 56 % de las cien mil personas iniciales. En los créditos quedan cincuenta mil. Incluso si todas reciben publicidad, ese punto solo podría ganar por ingresos del episodio si consiguiera una tarifa superior a 22,40 yuanes por mil impresiones.
+
+La comparación solo concede al editor una pausa. Si ofrece dos, los espectadores que ya recibieron un anuncio quizá alcancen el límite de frecuencia del anunciante o decidan abandonar la serie. Para presupuestar el segundo corte pediría la secuencia completa de exposiciones de cada grupo y el importe adicional que genera una vez descontada la caída de ingresos en los cortes posteriores.
+
 ## Qué decide cada herramienta
 
 En los [resultados del tercer trimestre de 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1113/2025111300286.pdf#page=4), Tencent describió el lanzamiento de AIM+, su herramienta para automatizar campañas. Atribuyó el [aumento interanual de las impresiones](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1113/2025111300286.pdf#page=6) a una mayor actividad de los usuarios y a una mayor carga publicitaria.
@@ -78,6 +104,14 @@ Un año después, en la actualización del tercer trimestre de 2026, la empresa 
 {{ include_html("snippets/analisis-de-empresas/apac/tencent/partes.html", anim_shell="on") }}
 
 Las dos decisiones pueden entrar en tensión. Un anunciante quiere adquirir nuevos clientes a un coste razonable. El editor quiere financiar el contenido y mantener una audiencia que vuelva. La plataforma necesita que ambos encuentren valor para que haya una siguiente campaña. Medir solo el clic inmediato favorece el resultado visible en unos segundos y deja fuera la decisión de volver mañana.
+
+### Cómo deja YouTube intervenir al creador
+
+En su [ayuda sobre vídeos largos](https://support.google.com/youtube/answer/6175006), YouTube explica que permite activar pausas intermedias en vídeos monetizados de ocho minutos o más. Una transición visual o una pausa en el sonido son lugares donde puede haber más posibilidades de servir publicidad. La propia plataforma distingue el lugar que se propone del anuncio que finalmente se muestra. El requisito de duración limita la comparación con una serie de episodios breves.
+
+En [sus pruebas con ubicaciones manuales y automáticas](https://blog.youtube/creator-and-artist-stories/mid-roll-ads-updates-explained/), YouTube comunicó un incremento medio de ingresos del 5 % al combinar ambas opciones. Al subir un vídeo, el creador puede revisar las marcas sugeridas, moverlas, eliminarlas y añadir otras. Para Tencent ensayaría esa posibilidad de revisión en los episodios que concentran más ingresos futuros y mediría el tiempo que cuesta a la productora.
+
+La escena de la carta ofrece un motivo para hacerlo. Justo antes de abrirla puede haber silencio y un cambio de plano. Ambas señales parecen una oportunidad técnica de corte. El guionista sabe que la respuesta del protagonista llega un segundo después y que la expresión pierde parte de su sentido si se separa de la pregunta. Marcaría ese intervalo como una sola unidad de narración.
 
 ## Lo que cuesta perder el siguiente capítulo
 
@@ -89,15 +123,31 @@ Si cada espectador que sigue aporta de media 0,20 yuanes adicionales de margen f
 
 Hay una precaución adicional. Si el cálculo de margen futuro ya incluye el valor del anuncio que aparece al comenzar el siguiente episodio, registrarlo también como impresión perdida duplicaría la pérdida. Mantendría una cuenta por persona y periodo con ingresos y costes definidos de la misma manera en los dos grupos.
 
+El valor medio de quien sigue viendo la serie merece atención. Las tres mil personas que se marchan pueden ser las que solo habían entrado por curiosidad o las que ya habían visto todos los capítulos anteriores. Si el primer grupo deja dos céntimos de margen futuro y el segundo un yuan, perder tres mil personas puede costar desde sesenta hasta tres mil yuanes con esos supuestos.
+
+Clasificaría a la audiencia por su actividad anterior al experimento. Dentro de cada grupo calcularía el cambio en continuidad y la diferencia de margen posterior por persona inicialmente asignada. Elegir solo a quienes terminaron el episodio favorecería a la versión que expulsó antes a los espectadores de menor interés. El punto de partida común es el inicio del capítulo, cuando las dos versiones todavía son iguales.
+
 ## La prueba que pediría al editor
 
 Asignaría a cada espectador una de las dos políticas de pausa durante varias sesiones. Evitaría cambiar su grupo en mitad de una serie. Mantendría la duración fija al empezar y probaría después otros tiempos, para distinguir si el efecto se debe al momento o a los segundos de espera. Incluiría las sesiones abandonadas antes de que termine el anuncio.
 
 Seguiría el margen por mil personas que inician el episodio, las que llegan al siguiente y las que vuelven durante la semana. Del lado del anunciante compararía compradores adicionales frente a un grupo sin exposición. La cifra que decidiría si conservar la nueva pausa sería cuánto margen adicional queda después de contar a quienes abandonaron la historia. Una interrupción rentable durante seis segundos puede salir cara el resto de la semana.
 
+Un segundo riesgo aparece cuando los dos grupos compiten por el mismo presupuesto publicitario. Si una versión consume por la mañana el dinero de la campaña mejor pagada, a la otra pueden quedarle anuncios de menor valor por la tarde. Compararía la distribución de presupuestos restantes a cada hora y repetiría el ensayo con campañas que acepten repartir el gasto entre dos grupos equivalentes desde el inicio.
+
+Dejaría además una parte de las series con la política editorial anterior durante toda la temporada. Así se puede investigar si un aumento del tiempo de visionado en una serie procede de episodios de otra producción que dejaron de verse. El editor que cobra por su propia serie puede ganar audiencia mientras la plataforma sigue vendiendo el mismo número de impresiones totales.
+
 ## La audiencia que el anunciante ya tenía
 
 Una campaña en [Mercado Libre](https://knowledgehub.academy.mercadoads.com/engage) puede recibir crédito por una venta que habría llegado de todos modos. En Tencent esa discusión también afecta al editor del vídeo. El anunciante observa compras, el editor observa abandono y la plataforma cobra por la impresión. Una pausa colocada justo antes del desenlace puede parecer excelente desde la consola publicitaria aunque el espectador decida ver la siguiente entrega en otra aplicación.
+
+### Cuando la serie también compra publicidad
+
+En los [resultados de Kuaishou del tercer trimestre de 2026](https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-third-quarter-2026-unaudited/), el competidor comunicó que el gasto en sus servicios de marketing en línea dentro del sector de consumo de contenidos se había más que duplicado frente al año anterior. Mencionó el papel de las series cortas generadas con IA. Una productora puede ser anunciante cuando busca espectadores y editora cuando vende las pausas de su propia historia.
+
+Seguiría a una persona que entró después de ver un avance pagado. Si la productora gastó dos yuanes en atraerla y recuperó uno y medio con los anuncios de los primeros episodios, faltan cincuenta céntimos para cubrir la captación antes de pagar el rodaje. La continuidad del espectador tiene un precio para esa productora aunque Tencent ya haya cobrado por mostrar el avance.
+
+Si la plataforma también financia la serie, comprobaría los pagos internos. Promocionar un estreno propio en un espacio que habría comprado otro anunciante sacrifica ingresos potenciales. Una campaña interna valorada a cero puede hacer que la nueva producción parezca excepcionalmente rentable. Tomaría como referencia el precio que ofreció el siguiente anunciante elegible y comprobaría si terminó comprando otro espacio de la misma sesión.
 
 ## El precio de conservar el siguiente episodio
 
@@ -107,6 +157,12 @@ Probaría una política que reserva los últimos minutos para la narración. Sac
 
 Si vuelven 14.000 personas más, quedan 20.000 yuanes. Con la mitad del margen por espectador, el resultado sería una pérdida de 15.000. Comprobaría qué inventario publicitario se vendió en los episodios siguientes antes de extrapolar una tasa de retorno.
 
+Acordaría el horizonte con quien financia los derechos de la obra. Si el contrato vence dentro de un mes, el editor quizá deje de cobrar por las sesiones que se recuperan en el segundo. La plataforma puede conservar al usuario y mostrarle otra serie. Para decidir cuánto ofrecer por una renovación conviene separar las personas que siguen la historia de las que permanecen en la plataforma después del desenlace.
+
 ## La serie corta y el directo
 
 El editor marcaría las escenas donde una interrupción cambia el sentido y conservaría la última decisión. Una serie admite observar el siguiente episodio. En un directo mediría la vuelta a la misma señal y el tiempo hasta recuperar la acción. No trasladaría el precio de un retorno entre formatos sin observar qué publicidad se consiguió servir.
+
+En una retransmisión deportiva probaría primero las pausas previstas en el guion de producción. Si el juego se reanuda antes de lo esperado, realización debería poder cancelar el corte pendiente. Registraría la hora de la orden, la del retorno a la señal y las acciones que el espectador perdió. Un anuncio que acabó a la hora contratada puede haber ocultado justo el instante por el que alguien abrió la aplicación.
+
+La primera ampliación que autorizaría sería la que permite al editor retirar un punto de corte sugerido y explicar el motivo. Si los rechazos se concentran antes de una reacción o en cambios de cámara que continúan la misma jugada, el equipo tendrá ejemplos concretos para volver a evaluar el sistema. El resultado que buscaría es recuperar esos segundos sin reducir el margen de la temporada.
