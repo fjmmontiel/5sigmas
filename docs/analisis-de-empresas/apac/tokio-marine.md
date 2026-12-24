@@ -49,11 +49,29 @@ Un equipo que reciba la alerta del tejado podría comprobar la relación entre l
 
 Separaría en el registro la coincidencia técnica, el motivo para pedir una segunda revisión y el resultado final. Si una alerta se convierte automáticamente en etiqueta de fraude para entrenar la versión siguiente, el sistema acaba aprendiendo a repetir los criterios de sospecha del anterior. Los casos aclarados a favor del asegurado son especialmente útiles para corregir ese sesgo.
 
+### El paso intermedio entre leer la foto y buscar su origen
+
+En [agosto de 2025](https://www.shift-technology.com/resources/news/shift-provides-tokio-marine-nichido-fire-insurance-with-new-generative-ai-capabilities-for-fraud-detection-and-claims-processing-optimization-initiatives), Shift ya había anunciado la entrega a Tokio Marine & Nichido de funciones generativas para analizar documentos e imágenes dentro de la recepción de partes y la detección de fraude. El proveedor hablaba de extraer información de fuentes con estructuras diferentes. Reconocer que una factura dice tejado de teja y localizar dónde apareció antes una fotografía son dos consultas distintas sobre el mismo expediente.
+
+La distinción se aprecia en el [caso japonés de seguros de incendios](https://www.shift-technology.com/hubfs/260521-TokioMarine-WP-EN-r1.pdf?hsLang=en#page=4). El equipo combina información de pólizas y siniestros con presupuestos y fotografías. Una de las situaciones descritas es la del proveedor que presenta un deterioro gradual como daño accidental. Una foto perfectamente auténtica de madera podrida puede ser central en esa investigación.
+
+El perito necesita separar el estado anterior del coste de reparar el daño nuevo. Si un temporal desplazó las tejas de un tejado antiguo, es posible que el presupuesto incluya tanto recolocarlas como renovar una viga deteriorada. La información decisiva podría estar en la descripción de dos renglones de la factura o en una inspección anterior. El detector de imágenes aporta una pista sobre dónde buscar.
+
+La evolución desde 2022 cambia también el presupuesto de prueba. En cada siniestro conservaría qué indicios encontró primero el equipo con los datos meteorológicos, cuáles aparecieron al leer la factura y cuáles exigieron comparar fotografías. Si el mismo presupuesto ya había provocado una revisión, la nueva función tendrá que demostrar que acelera el diagnóstico o aporta información que cambia el ajuste.
+
 ## Lo que certifica la historia de una imagen
 
 El [consorcio C2PA](https://spec.c2pa.org/specifications/specifications/2.3/explainer/_attachments/Explainer.pdf#page=13) explica qué información sobre el origen y la edición puede acompañar a una fotografía. Una credencial verificable puede ayudar a reconstruir la cadena de cambios. Aun con una cadena intacta quedaría por demostrar que el coche fotografiado es el asegurado y que el golpe ocurrió en el episodio declarado. Además, una copia puede perder metadatos durante el envío.
 
 En una prueba prepararía tres versiones de una misma toma autorizada. Conservaría el original, una copia comprimida por el canal habitual del cliente y otra recortada para mostrar la abolladura. Si la clasificación cambia al comprimir, mediría cuántos clientes usan ese canal antes de estimar el trabajo que llegará al perito. Es un ensayo propuesto, sin atribuir a Shift el uso de C2PA.
+
+### Una coincidencia conocida en el Reino Unido
+
+[Allianz UK](https://www.allianz.co.uk/news-and-insight/news/allianz-prevents-29-percent-more-fraud-and-partners-with-clearspeed.html) relata un caso de LV= en el que se reclamó por una supuesta grieta en un parachoques delantero y se presentó una factura falsa de más de mil libras. El equipo investigador encontró la imagen del vehículo en una red social y reconoció la edición que añadía el daño. Había un punto de comparación anterior y una factura cuya procedencia se podía investigar.
+
+[Zurich UK](https://www.zurich.co.uk/broker/articles/insurance-must-prepare-for-a-rise-in-deepfake-ai-fraud) plantea un futuro en el que el software examine los documentos y fotografías y las personas intervengan cuando surjan dudas. La declaración sirve para comparar hacia dónde quieren llevar la criba dos aseguradoras. Para comparar resultados haría falta saber qué proporción de las imágenes recibidas admite contraste con una fuente anterior en cada cartera.
+
+El propio [consorcio C2PA](https://c2pa.org/faqs/) explica que técnicas como las marcas de agua invisibles o las huellas digitales pueden ayudar a recuperar una credencial separada del archivo. Esa recuperación permitiría volver a consultar el historial disponible. Si ninguna referencia aparece, dejaría el origen como desconocido. Una fotografía tomada por primera vez en un piso particular puede carecer de referencias por razones ordinarias.
 
 ## Qué se puede leer en las cuentas del grupo
 
@@ -63,11 +81,25 @@ En el [ejercicio cerrado en marzo de 2026](https://www.tokiomarinehd.com/en/ir/e
 
 Una prima emitida en marzo puede cubrir daños del ejercicio siguiente y un pago efectuado en marzo puede liquidar un siniestro anterior. Dividir esas partidas daría una comparación de flujos con calendarios distintos. Mucho menos se podría identificar así el fraude evitado por una función que comenzó a operar después del cierre. Los importes de inversión y explotación del detector quedan sin desglosar.
 
+### Compras, desarrollo y objetivos del grupo
+
+La [nota 15 sobre activos intangibles](https://www.tokiomarinehd.com/en/ir/download/Integrated_Report_2026_e_separate_volume_Print.pdf#page=75) registra en la columna de software 26.120 millones de yenes de adquisiciones y 82.048 millones de desarrollos internos en el ejercicio terminado en marzo de 2026. Un año antes eran 26.613 y 72.780 millones. Hay además una línea distinta para el software que entra en el grupo al adquirir negocios, con 3.214 millones en el último ejercicio.
+
+Las dos primeras líneas sumaron 108.168 millones, frente a 99.393 millones un año antes. El crecimiento procede del desarrollo interno, que aumentó en 9.268 millones mientras las adquisiciones bajaron en 493 millones. Son altas contables de software de todo el grupo. El gasto en licencias que se reconoce durante el periodo puede quedar fuera de esas altas y el documento no identifica una parte atribuible al detector.
+
+Una [presentación a inversores del ejercicio 2025](https://www.tokiomarinehd.com/en/ir/download/f5hrqd0000005pb7-att/Interim_IR_conference_FY2025_e.pdf#page=23) distingue dos horizontes en Japón. El grupo comunicaba una reducción aproximada del 10 % a septiembre de 2025 en el coste de responder a consultas de agentes. Para los centros telefónicos de contratos planteaba recortar entre el 30 % y el 50 % hacia el cierre del ejercicio 2028, sobre unos 8.000 millones de yenes anuales.
+
+Aplicar esa horquilla a la base da entre 2.400 y 4.000 millones anuales si se cumple el objetivo y se mantiene el perímetro. Sería un ahorro previsto de atención telefónica. Para la herramienta de siniestros pediría el coste por imagen procesada, el precio de conservar la referencia y el trabajo de los peritos que investigan cada coincidencia.
+
 ## Quién puede detener una indemnización
 
 El [informe integrado de 2026](https://www.tokiomarinehd.com/en/ir/download/Integrated_Report_2026_Print_e.pdf#page=71) recoge cinco principios de gobierno de la IA del grupo, entre ellos la supervisión y decisión final humanas y el trato equitativo. Las compañías desarrollan directrices propias. Para observar ese compromiso en un expediente miraría qué información recibe el perito además de la puntuación y si queda registrada la razón por la que se apartó de la recomendación.
 
 En una muestra alternaría el orden de lectura. Un perito vería primero las fotos, la póliza y el parte. Otro empezaría por la alerta. Un tercero resolvería discrepancias sin saber qué versión recibió cada uno. Si conocer el aviso multiplica las solicitudes de documentos pero apenas cambia los ajustes firmes, mostraría primero las pruebas y dejaría la señal para una segunda lectura.
+
+El permiso para examinar una coincidencia debería limitarse a lo necesario para resolverla. Al perito del segundo piso puede bastarle saber que la fotografía fue remitida por el administrador para todo el edificio. Mostrarle el contenido del expediente de otro vecino añadiría datos personales que poco ayudan a determinar el origen de la imagen.
+
+Si el perito pide una segunda revisión, le exigiría identificar el hecho pendiente de comprobar y qué prueba permitiría resolverlo. En el caso de la viga podría ser la fecha de una inspección. En el del parachoques, la identificación del vehículo. Una solicitud concreta facilita al asegurado responder y permite medir qué preguntas terminaron siendo necesarias.
 
 ## Cuánto cuesta abrir un expediente por segunda vez
 
@@ -77,6 +109,18 @@ Supongamos que en una mañana llegan diez alertas y cada comprobación lleva qui
 
 La cola no se reparte por igual. El primer expediente puede resolverse enseguida y el último esperar hasta el siguiente turno. Para evaluar el sistema registraría cuánto tardan en cobrar quienes recibieron un aviso que luego se descartó. Revisaría por separado los pagos de emergencia y los casos en que varios hogares comparten documentación de un edificio.
 
+### Diez vecinos y una sola prueba común
+
+Volvamos al edificio. Una comunidad distribuye la foto del tejado entre los afectados para que cada uno documente la causa de la filtración. Todos la presentan junto a fotografías distintas del interior de sus casas. El siguiente cálculo muestra lo que sucede si una herramienta devuelve una coincidencia por cada pareja de expedientes con la misma imagen exterior.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/decision.html", anim_shell="on") }}
+
+Al pasar de cinco a diez vecinos se duplican los partes y las parejas pasan de diez a 45. Si un empleado dedica dos minutos a abrir cada pareja, el edificio consume hora y media solo en consultas. Si confirma una vez el origen común en diez minutos y emplea otros dos por expediente para comprobar la vinculación, el trabajo se queda en media hora.
+
+Con solo dos vecinos, la misma rutina agrupada tardaría catorce minutos frente a dos de consulta directa. Con cinco, ambas cuestan veinte. Para decidir cuándo agrupar, mediría el tamaño habitual de los conjuntos después de una tormenta y durante una semana tranquila. El promedio anual de alertas oculta precisamente el día en que la plantilla puede quedarse corta.
+
+La comparación solo cubre la procedencia común. El sexto vecino puede tener daños distintos o una póliza de otro periodo. Una vez aclarada la fotografía del tejado, cada perito sigue necesitando comprobar las imágenes interiores, la fecha de entrada del agua y la parte del presupuesto que corresponde a su expediente.
+
 ## El taller que aparece en todos los avisos
 
 {{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/contraste-economico.html", anim_shell="on") }}
@@ -84,6 +128,10 @@ La cola no se reparte por igual. El primer expediente puede resolverse enseguida
 Un taller puede adjuntar a varios presupuestos la misma imagen del repuesto y enviar fotografías diferentes de cada vehículo. Antes de buscar redes de reclamantes separaría imágenes de catálogo, presupuestos y pruebas del daño. Vincular a dos personas por una pieza que el programa del taller ilustra automáticamente crearía una relación espuria.
 
 Una corrección en el origen puede evitar trabajo en muchos expedientes futuros. El coste de identificar la plantilla se incurre una vez. Para medir su beneficio contaría las solicitudes repetidas que se evitan durante los meses siguientes y comprobaría que los nuevos daños del mismo taller siguen entrando en revisión cuando corresponda.
+
+Abriría una categoría específica para las imágenes que el taller inserta de manera habitual. Antes de excluir una de la comparación, pediría una muestra de presupuestos anteriores y una confirmación del proveedor del programa. La excepción se referiría a la ilustración exacta y a su función dentro del presupuesto. Extenderla a todo lo que envíe el taller crearía un punto ciego.
+
+Para comprobar la regla usaría dos presupuestos ficticios del mismo taller. En ambos aparece la misma pieza de catálogo. En el segundo se repite además la foto de una matrícula que debería ser diferente. El ensayo solo pasa si deja de generar trabajo la ilustración y sigue siendo posible advertir al perito de la discrepancia del vehículo.
 
 ## El expediente que el método anterior también habría encontrado
 
@@ -97,6 +145,16 @@ Tomemos un coste de revisión de 40 euros por hora y una duración total de tres
 
 Probaría el sistema en paralelo con la revisión anterior y conservaría una muestra aleatoria de casos sin aviso. Una segunda lectura independiente permitiría detectar errores en ambas direcciones. Ampliaría el uso si aparecen irregularidades adicionales confirmadas y se mantiene el plazo de los pagos legítimos. Si el detector solo vuelve a encontrar expedientes ya abiertos, lo emplearía para reunir las pruebas dentro de esos casos antes de crear otra cola.
 
+### El precio máximo de la segunda lectura
+
+En el escenario favorable de 200 euros y tres horas, los 80 restantes equivalen a ocho euros por alerta si solo hay diez. Cuando el contrato cobra por fotografía, el denominador cambia. Si para generar esos diez avisos se analizaron 2.000 imágenes, el margen apenas permite cuatro céntimos por imagen antes de cualquier otro coste. Con 8.000 imágenes se reduce a un céntimo.
+
+En una temporada de tormentas puede aumentar mucho el número de fotos del mismo daño sin que crezca en la misma medida el importe de los ajustes adicionales. Pediría al proveedor la factura simulada de un mes de ese tipo y la compararía con el coste de identificar primero los duplicados exactos dentro de cada parte. La copia original quedaría siempre disponible para el examen.
+
+Si el ahorro procede de ordenar las pruebas para el perito, cambiaría también el contrato de evaluación. Mediría el tiempo hasta que obtiene el primer documento útil y cuántos presupuestos consigue resolver sin volver a llamar al taller. Sumaría únicamente los minutos liberados que se pueden dedicar a otra revisión, evitando volver a contar el mismo trabajo en el ajuste económico.
+
 ## Qué ocurre después de una rectificación
 
 Si una reclamación prospera porque el taller acreditó la procedencia de la foto, pediría que la resolución llegase también al equipo que mantiene las comparaciones. Una etiqueta antigua puede seguir disparando alertas meses después de que se haya pagado el siniestro. Incluiría en la revisión mensual el tiempo hasta retirar asociaciones incorrectas y los expedientes que hubo que reabrir por ellas.
+
+Al mes siguiente volvería a presentar el parte de prueba del edificio acompañado de un daño nuevo en otra planta. El perito debería reconocer la fotografía común ya aclarada y dedicar su atención a la nueva filtración. Esa repetición permite comprobar algo que un recuento de avisos nunca muestra, si la aseguradora conserva lo aprendido cuando el vecino tenía razón.

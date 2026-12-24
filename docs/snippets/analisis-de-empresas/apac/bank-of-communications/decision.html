@@ -1,0 +1,45 @@
+<div class="bank-of-communications-decision" data-demo="bank-of-communications-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.bank-of-communications-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.critical {margin:.8rem 0;font-size:.81rem}
+.critical i {display:block;height:.62rem;background:var(--b);margin:.21rem 0 .45rem}
+.critical i.prev {background:var(--a)}
+.critical i.parallel {background:var(--c)}
+.clockrow {display:flex;justify-content:space-between;font-size:.7rem;border-top:1px solid currentColor;margin:.5rem 0}
+.gain {display:block;margin:.45rem 0;font-size:1.04rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .bank-of-communications-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Dos equipos esperan una sola confirmación</h3>
+<p>El diagnóstico baja de 15 a 6 minutos. En paralelo, otro equipo prepara la recuperación. Cuando ambos terminan hacen falta cuatro minutos para validar el servicio.</p>
+<fieldset><legend>Preparación</legend>
+<label><input type="radio" name="bank-of-communications-decision" value="0" checked><span>4 min</span></label>
+<label><input type="radio" name="bank-of-communications-decision" value="1"><span>12 min</span></label>
+<label><input type="radio" name="bank-of-communications-decision" value="2"><span>20 min</span></label>
+<div class="case case0"><div class="critical">Diagnóstico habitual · 15 min<i class="prev" style="width:62.5%"></i>Con asistencia · 6 min<i style="width:25%"></i>Preparación · 4 min<i class="parallel" style="width:16.67%"></i><div class="clockrow"><span>0</span><span>12</span><span>24 min</span></div></div>
+<span>Servicio validado en 19 min antes y 10 min con asistencia.</span>
+<b class="gain">Espera evitada · 9 min</b></div>
+<div class="case case1"><div class="critical">Diagnóstico habitual · 15 min<i class="prev" style="width:62.5%"></i>Con asistencia · 6 min<i style="width:25%"></i>Preparación · 12 min<i class="parallel" style="width:50.00%"></i><div class="clockrow"><span>0</span><span>12</span><span>24 min</span></div></div>
+<span>Servicio validado en 19 min antes y 16 min con asistencia.</span>
+<b class="gain">Espera evitada · 3 min</b></div>
+<div class="case case2"><div class="critical">Diagnóstico habitual · 15 min<i class="prev" style="width:62.5%"></i>Con asistencia · 6 min<i style="width:25%"></i>Preparación · 20 min<i class="parallel" style="width:83.33%"></i><div class="clockrow"><span>0</span><span>12</span><span>24 min</span></div></div>
+<span>Servicio validado en 24 min antes y 24 min con asistencia.</span>
+<b class="gain">Espera evitada · 0 min</b></div>
+</fieldset>
+<p class="source">Hipótesis de 5sigmas. Escala de 0 a 24 minutos sin pistas falsas. Cada línea refleja una tarea previa.</p></div>

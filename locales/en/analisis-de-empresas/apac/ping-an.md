@@ -32,6 +32,14 @@ The first clock starts when the family needs to begin the process. The second st
 
 The distinction matters when deciding where to invest. If most of the delay comes before the documents are complete, recognising a blurred photograph as soon as it is uploaded might save a second trip to an office. If a later approval is holding things up, reading the image faster will barely change the payment date.
 
+### The day lost before the clock starts
+
+On the family’s kitchen table sits an envelope with two reports and an admission slip. One report includes the patient’s name but lacks the discharge date. If the app spots the problem while the person is still in hospital, a walk back to the desk may suffice. If the warning arrives that evening, going back may cost a day of work.
+
+To value an early warning I would distinguish documents the customer already held from those a third party still had to issue. A reminder can help locate a file on a phone. It can do little if a doctor still needs to sign. One instruction explaining who needs to act and when to check again may prevent more calls than five identical reminders.
+
+I would give the first trial to the team designing claim intake. I would ask them to observe where applicants stop and what information would have let them carry on. One improvement would be more people submitting everything on their first visit. Another would be those who must wait knowing the next step without having to start a new application.
+
 ## A group that also runs a bank and manages assets
 
 Ping An recorded [consolidated revenue](https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-report.pdf#page=204) of RMB1.14 trillion in 2025, close to the prior year. Insurance revenue accounted for RMB559.502 billion of that total. The group also reports banking interest, fees and investment results.
@@ -44,6 +52,16 @@ The [segment note](https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-
 
 The [recognition policy](https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-report.pdf#page=50) adds an important distinction. Ping An recognises revenue as it provides cover and excludes the investment component of the contract. The date a customer pays a premium can therefore differ from the date the company recognises revenue.
 
+### How much of the budget pays for that minute
+
+In its [first-half 2026 answers](https://group.pingan.com/media/perspectives/2026/pingan-2026-interim-results-key-faqs.html), Ping An says it invests more than 10 billion yuan a year in technology. This is management’s indication of scale across the group. The company identifies data, computing power, algorithms and applications among its priorities. The figure leaves the allocation to each business and to AI reviewing claims open.
+
+To estimate investment in the life service I would separate development already paid for, the running cost of shared systems and contracts that would need expanding to cover another benefit. The distinction affects the decision. An existing data centre may handle thousands of additional readings while each new external enquiry generates a charge from the very first file.
+
+There is another tempting figure. [Ping An’s technology chief](https://group.pingan.com/media/news/2026/Ping-An-CTO-Ray-Wang--From-Tokens-to-Value-Creation.html) attributes 7.11 billion yuan in first-half 2026 claims savings to AI fraud detection at Ping An P&C. The question there is which improper payments were prevented. For the life benefit in this example, paying the same correct amount two days earlier may be the best possible result.
+
+Dividing those half-year savings by group-wide annual technology investment would mix periods, companies and functions. I would require a service-level account that includes the cost of answering questions after payment. A family may receive the full amount and keep calling because the settlement letter fails to explain how the benefit was calculated.
+
 ## What we know about 59 claims in every 100
 
 Ping An combines image recognition, external data connections and AI-assisted review. Its [2025 review](https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-report.pdf#page=39) says 59% of life insurance claims were settled through the fast service. The figure measures the share handled through that route. Calculating elapsed time requires the dates of individual claims.
@@ -53,6 +71,12 @@ Ping An combines image recognition, external data connections and AI-assisted re
 An interim figure helps trace the series. In [the first half of 2025](https://group.pingan.com/resource/pingan/IR-Docs/2025/pingan-interim25-results.pdf#page=59) Ping An was already reporting 59% of life claims settled through the fast service. A full year with the same rounded proportion can conceal very different months. To see whether the service reached harder cases I would request new cases for each half by benefit type and number of documents required.
 
 In [a 2024 communication](https://group.pingan.com/media/news/2024/pingan-co-hosts-fintech-forum.html) the company cited average settlement of 7.4 minutes and ten seconds for the fastest payment. The record describes what happened once. A family submitting a document late in the day also cares whether a request for clarification sends the file to the back of the queue. I would ask for the end of the first review and the time of actual credit before comparing those 7.4 minutes with the advertised minute for review.
+
+The share was again 59% in the [first quarter of 2026](https://group.pingan.com/media/news/2026/pingan-reports-steady-growth-in-opat-in-q126.html) and the [first half of the same year](https://group.pingan.com/media/news/2026/pingan-1h-26-results.html). These windows overlap. The first quarter is included in the half-year figure and its weight depends on how many claims were settled in each period. Rounding prevents us from deriving the exact April to June rate from those two figures.
+
+With that track record I would change the growth question. In a hundred cases with 59 fast claims, ten simple files might leave that route while ten previously requiring multiple calls join it. The share would be identical. If the ten complex cases avoid requests for an extra report, the service would have changed substantially for the families involved.
+
+I would ask for four counts by benefit. How many cases qualified for the fast route, how many entered it, how many were settled there and how many reopened in the following thirty days? The first transition measures access to the option. The last tells us whether fast closure left work undone.
 
 ## The wait that moves to the rest of the queue
 
@@ -66,6 +90,10 @@ The other 41 matter too. If straightforward cases enter the fast service first, 
 
 {{ include_html("snippets/analisis-de-empresas/apac/ping-an/espera.html", anim_shell="on") }}
 
+Staffing patterns can amplify that difference. A file sent at six in the evening takes a minute to clear initial review but may have to wait for the only team able to read a foreign document. I would compare the time each queue receives a file with the first slot when someone qualified could deal with it.
+
+The scheduling manager could test two changes with the same staff hours. One extends specialist coverage at the end of the day. The other spots documents needing translation sooner. To decide I would look at the family in ninetieth place when a hundred waits are ranked from shortest to longest, and also check claims still open.
+
 ## When two documents disagree
 
 An automated reader can correctly extract the name on one document and find a different name in another file. In the trial, I would leave the discrepancy to a reviewer. I would record which field triggered the query, whether the document was already available and whether a later correction changed the outcome. The cited public information does not specify which combinations of discrepancies require human review for each policy.
@@ -74,9 +102,21 @@ The cost would include external checks, corrections and reopened claims as well 
 
 Back to Monday. I would record first contact, receipt of the final document, completion of review and payment. If families still wait until Wednesday to assemble the paperwork, the most valuable improvement might be identifying the missing document on Monday. How many second requests for paperwork could be avoided?
 
+A missing second surname may call for simple confirmation. Two different bank accounts require establishing which one the authorised person specified. I would include genuine sample forms with discrepancies created for the trial. I would ask staff to identify the source of each detail and resolve the conflict without assuming that whichever version was uploaded last is correct.
+
+I would separate permission to correct information from permission to order a payment. If someone asks to change the account while an order is in progress, the handler needs to see its status before issuing another. I would measure how long it takes to stop a duplicate and how many cases remain stalled until the bank sends confirmation.
+
 ## The detail a family already supplied
 
 At [China Life](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500933.pdf#page=25) a person can report a claim by voice. A fast route like Ping An’s raises a further question. If a relative made the initial report and documents later arrive from another account, which work can the insurer retain? That depends on who reported, who may see the file and who receives payment.
+
+### What a competitor resolves before hospital admission
+
+In Hong Kong, [AIA](https://www.aia.com.hk/en/help-and-support/pre-approval-medical-expense-cashless-service) explains how a network doctor handles pre-approval and the insurer settles pre-approved medical expenses directly with designated providers. Its procedure also provides for later notice when expenses exceed the amount covered. A customer may avoid a large advance payment and still have a balance yet to be determined.
+
+[Prudential Hong Kong](https://www.prudential.com.hk/en/claims-and-services/claims/medical-expenses-direct-billing-service/) describes submitting a form at least three working days before admission under one of its direct billing arrangements. Administrative work moves ahead of a planned hospital stay. When comparing ease of discharge, it is worth including preparation days and distinguishing customers who had no such time to arrange a visit.
+
+These are medical processes in another jurisdiction. To learn from them in life insurance I would choose one shared task, requesting an existing document only once. I would examine which permission allows the handler to retrieve it, whether it remains valid when the applicant changes and who explains any outstanding balance. Comparing minutes across such different products would miss those decisions.
 
 ## What reusing a document is worth
 
@@ -86,6 +126,28 @@ I would compare two routes out of fast processing. In one the reviewer receives 
 
 At 390 files the net gain is 6,300 yuan. If checking extraction costs another twenty per file beyond planned work, it consumes 7,800 more. Families can get quicker answers while operations lose money.
 
+At that volume a little over sixteen yuan per file is available to absorb extra cost before the 6,300 runs out. If checking costs twelve, 1,620 yuan remains. That margin still has to cover any omitted costs, such as a supervisor’s time reviewing the week’s exceptions.
+
+In a first scenario I would retain reuse for documents from one provider with a stable format. In a second, if extracts from other providers need so many corrections that the margin disappears, I would retain the link to the original and let the handler enter the data. In a third, if most cost comes from explaining the final letter, I would move the next trial there.
+
+### How many cases need to move between routes
+
+Improving the fast route could make the document handover less economical. If the first team settles more cases in full, fewer files remain over which to spread the fixed 21,000 yuan. At 70 saved per reconstruction and twelve spent checking, it takes 363 files a month to cover that amount. With 362 the shortfall is four yuan.
+
+Suppose a thousand applications arrive in a month and 590 settle through the fast route. If all the others went through a handover, 410 would be candidates for data reuse. To reach 363, nearly nine out of ten would need to contain usable material. If 60 reached review with nothing that could be retained, the tool would serve only 350.
+
+In practice some claims may go straight to a specialist while others open in one month and settle in the next. I would therefore reconstruct the flow using case identifiers. Applying the remaining 41% to new arrivals assumes that files opened and closed during the month are the same.
+
+Contract terms would matter. With 350 reuses and a twelve-yuan check, the maximum sustainable fixed cost in the example falls to 20,300. Negotiating a volume-sensitive fee would let staff welcome fewer referrals without having to justify maintaining a service used less and less.
+
 ## The missing beneficiary
 
 The benefits lead would review cases with multiple beneficiaries. A first transfer does not complete the entire claim. I would measure time to each payment and resolution of the final discrepancy. If only the first payment moves earlier, I would tell customers exactly that and display the balance outstanding.
+
+In the following example the orders go out on different days. By Thursday the handler has instructed payment of the entire amount. Marking the claim paid then would send the second person confirmation they cannot yet verify in their account.
+
+{{ include_html("snippets/analisis-de-empresas/apac/ping-an/decision.html", anim_shell="on") }}
+
+The full statement would be for the benefits team. Each beneficiary should be able to check their own status without receiving the other person’s bank details. To reconcile credits I would match each order identifier with the paying institution’s response. If only evidence of dispatch is available, I would leave the credit awaiting confirmation.
+
+At month end I would present the fast-route share alongside the number of families still waiting for part of their benefit and the age of those balances. If both fall and corrections remain stable, there will be a reason to expand the service. For Monday’s family the improvement becomes real when the person paid on Friday can also put the paperwork away.

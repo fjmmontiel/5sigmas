@@ -1,0 +1,41 @@
+<div class="postal-savings-bank-of-china-decision" data-demo="postal-savings-bank-of-china-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.postal-savings-bank-of-china-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.ledger {display:grid;grid-template-columns:1.2fr 1fr 1fr;border:1px solid var(--a);margin:1rem 0;font-variant-numeric:tabular-nums;background:var(--bg);text-align:center}
+.ledger>* {padding:.52rem .1rem;border:1px solid currentColor;font-size:.81rem}
+.ledger strong {grid-column:1/-1;border-bottom:3px double currentColor}
+.ledger b {box-shadow:inset 0 0 0 3px var(--a)}
+.ledger i {background:repeating-linear-gradient(45deg,transparent 0 6px,var(--b) 6px 7px)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .postal-savings-bank-of-china-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Looking at a balance sheet through a window</h3>
+<p>Widen the frame until you can tell how much the company owed at the end of 2025. The original sheet puts the earlier year first.</p>
+<fieldset><legend>Visible area</legend>
+<label><input type="radio" name="postal-savings-bank-of-china-decision" value="0" checked><span>Cell</span></label>
+<label><input type="radio" name="postal-savings-bank-of-china-decision" value="1"><span>Columns</span></label>
+<label><input type="radio" name="postal-savings-bank-of-china-decision" value="2"><span>Sheet</span></label>
+<div class="case case0"><div class="ledger"><strong>···</strong><i></i><i></i><i></i><span>Debt</span><b>50</b><i></i></div>
+Both year and unit are missing. It is too soon to enter CNY 50 in the file.</div>
+<div class="case case1"><div class="ledger"><strong>···</strong><span>Year end</span><span>2024</span><span>2025</span><span>Debt</span><span>50</span><b>65</b></div>
+The 50 belongs to 2024. The scale of the 65 is still unknown.</div>
+<div class="case case2"><div class="ledger"><strong>Thousands of yuan</strong><span>Year end</span><span>2024</span><span>2025</span><span>Debt</span><span>50</span><b>65</b></div>
+At the end of 2025 it owed CNY 65,000, up 30% from a year earlier.</div>
+</fieldset>
+<p class="source">5sigmas example. Amounts and column order are fictional.</p></div>

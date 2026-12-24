@@ -1,0 +1,40 @@
+<div class="china-life-decision" data-demo="china-life-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.china-life-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.calendar {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.36rem;margin:.9rem 0;text-align:center}
+.calendar div {border:1px solid currentColor;border-radius:6px;overflow:hidden;font-size:.74rem;background:var(--paper);padding-bottom:.44rem}
+.calendar b {display:block;border-top:8px solid var(--b);font-size:1.55rem;padding:.38rem 0}
+.calendar .prev {border-color:var(--c);color:var(--c)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .china-life-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>One claim, three dates on display</h3>
+<p>The incident was on 30 May. The first entry says 13. Follow a spoken correction from the app’s readback to the assessor’s file.</p>
+<fieldset><legend>Correction stage</legend>
+<label><input type="radio" name="china-life-decision" value="0" checked><span>Spoken</span></label>
+<label><input type="radio" name="china-life-decision" value="1"><span>Saved</span></label>
+<label><input type="radio" name="china-life-decision" value="2"><span>Reconciled</span></label>
+<div class="case case0"><div class="calendar"><div><b>30</b>Readback</div><div><b class="prev">13</b>Receipt</div><div><b class="prev">13</b>Assessor</div></div>
+The app reads the right date. Both copies still hold the error.</div>
+<div class="case case1"><div class="calendar"><div><b>30</b>Readback</div><div><b>30</b>Receipt</div><div><b class="prev">13</b>Assessor</div></div>
+The customer receives a correct receipt. The office is still examining the 13th.</div>
+<div class="case case2"><div class="calendar"><div><b>30</b>Readback</div><div><b>30</b>Receipt</div><div><b>30</b>Assessor</div></div>
+All three views now match the confirmed date.</div>
+</fieldset>
+<p class="source">Proposed 5sigmas test. The states are simulated. Each box shows the May date held for the incident.</p></div>

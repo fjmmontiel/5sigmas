@@ -51,6 +51,14 @@ Esa cuenta también permite reconocer un resultado incómodo. El asistente podr�
 
 El primer dato nos aproxima al tamaño de la población que ha usado el asistente. El segundo acota el periodo de actividad. Para interpretar el tercero falta conocer la unidad de medida. Aceptar una propuesta de cincuenta líneas y aceptar una de dos cuentan igual si se miden propuestas, pero tienen pesos muy distintos si se cuentan líneas.
 
+### Diez mil personas y una herramienta compartida
+
+Si usamos diez mil como referencia redondeada, 6.900 personas activas al mes dan una proporción cercana al 69 %. La cifra deja abierta una distinción importante. Pueden volver cada mes las mismas personas o alternarse equipos que solo utilizan el asistente durante una fase del proyecto. En el primer caso tendría sentido negociar licencias estables. En el segundo, comprar capacidad por temporada puede evitar pagar por puestos ociosos.
+
+Pediría una tabla que siguiera a quienes hicieron su primera consulta en enero y los separara por el trabajo que estaban haciendo. Volver para escribir pruebas, buscar documentación o modificar una pantalla son usos que exigen cantidades distintas de conocimiento del banco. Mediría también cuántas personas abandonan después del primer intento y si ese abandono se concentra en una aplicación concreta.
+
+Otra comprobación consiste en cruzar el uso mensual con las guardias del equipo. Un ingeniero que atiende consultas sobre un sistema antiguo puede necesitar contexto una vez cada dos meses y ahorrar una mañana en cada ocasión. Si la licencia se renueva solo para quienes abren la herramienta a diario, ese ahorro puede desaparecer sin que empeore la tasa media de uso entre los que se quedan.
+
 ## El negocio al que da servicio el software
 
 Bank of China presta servicios a particulares y empresas, gestiona tesorería y opera en banca de inversión y seguros. Su negocio de banca comercial aportó 593.031 millones de yuanes en 2025, el 89,87 % de los ingresos operativos. Dentro de ese importe, los particulares generaron 260.084 millones, las empresas 244.156 millones y la tesorería 88.791 millones. [Ingresos por líneas de actividad](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=39).
@@ -61,6 +69,18 @@ El conjunto del grupo registró ingresos operativos de 659.866 millones de yuane
 
 La inversión en tecnología financiera ascendió a 25.001 millones de yuanes con el criterio de los reguladores de China continental. El informe también recoge 19.987 empleados dedicados a tecnología y gestión de operaciones digitales. Esas dos cifras cubren proyectos, equipos y funciones que van mucho más allá del asistente de programación. Dividir la inversión total entre sus usuarios inflaría el coste que corresponde al producto. [Perímetro del gasto tecnológico y personal](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
 
+### Qué cambió en el presupuesto desde 2024
+
+En la [memoria del año anterior](https://pic.bankofchina.com/bocappd/report/202504/P020250428606533404882.pdf#page=102), Bank of China consignó 23.809 millones de yuanes de inversión en tecnología de la información, equivalentes al 3,76 % de los ingresos operativos. Usando los importes de tecnología publicados para 2024 y 2025, el aumento es de 1.192 millones, alrededor del 5 %. El banco sitúa la proporción de 2025 en el [3,80 %](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94). Dividir directamente 25.001 entre los 659.866 millones de ingresos del grupo da un 3,79 %.
+
+Las dos memorias remiten al criterio estadístico de China continental y utilizan nombres distintos para la partida en inglés. Antes de interpretar esa centésima de diferencia comprobaría el denominador utilizado por el banco y los proyectos incluidos en cada ejercicio. La comparación permite situar el orden de magnitud. Para valorar el asistente falta aislar el importe pagado por los modelos, la integración con las herramientas del banco y la revisión de resultados.
+
+En 2024 el banco ya describía más de tres mil escenarios de automatización robótica de procesos y una media mensual superior a doscientas mil tareas ejecutadas. También informaba de la puesta en servicio de la primera fase de su parque tecnológico de Horinger. Un modelo puede reutilizar esa infraestructura o sustituir un paso que ya estaba automatizado. La referencia de coste cambia en cada caso.
+
+El tamaño de la distribución multiplica el valor de una corrección. En el [balance de junio de 2026](https://www.boc.cn/aboutboc/bi1/202608/t20260829_25688331.html), la entidad situó por encima de 104 millones los usuarios mensuales de banca móvil y comunicó un crecimiento interanual del 24,46 % en el importe de transacciones de comercio electrónico transfronterizo. El ejemplo de las divisas obliga a distinguir ese volumen de la cantidad de personas que utilizan la pantalla concreta que cambia el equipo.
+
+Pediría por cada modificación el número de operaciones que recorre esa pantalla, cuántas versiones de la aplicación siguen activas y qué divisas aparecen con menor frecuencia. Un error que afecta a una combinación poco habitual puede pasar semanas sin que nadie lo detecte. El seguimiento de treinta días del título tiene sentido para una operación diaria. Para una liquidación trimestral esperaría al siguiente vencimiento.
+
 ## Cuatrocientos asistentes y una medida de adopción
 
 El banco desarrolló la plataforma BOCAI, desplegó modelos como DeepSeek y Qwen3 y creó más de 400 asistentes para actividades que incluyen crédito, atención al cliente, marketing y tecnología. La memoria permite ubicar la herramienta de desarrollo en ese conjunto. Queda por saber qué modelo intervino en cada tarea y con qué criterios se eligió. [Aplicaciones e infraestructura del plan de IA](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
@@ -70,6 +90,14 @@ Tomemos cuatro sugerencias de dos, tres, cinco y noventa líneas. Si el equipo a
 {{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/lineas.html", anim_shell="on") }}
 
 El mismo informe recoge una reducción interanual del 13,4 % en el plazo medio de entrega de proyectos. Esa cifra aparece en la explicación de los cambios en la gestión de proyectos tecnológicos. El banco también describe migraciones a la nube y mejoras de infraestructura. Para atribuir una parte de la reducción al asistente buscaría proyectos de dificultad y duración inicial parecidas y comprobaría cuándo empezó a utilizarlo cada equipo. [Entrega de proyectos y cambios de infraestructura](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
+
+### La cola que hereda el revisor
+
+Supongamos que en una semana se terminan cuarenta modificaciones y el equipo puede revisar cuarenta y cuatro con la profundidad habitual. Si el asistente permite preparar cincuenta y la capacidad de revisión permanece igual, quedan seis esperando cada semana. En cuatro semanas la cola acumula veinticuatro. Las personas que escriben el código pueden ir más rápido y la oficina que pidió el cambio recibirlo más tarde.
+
+En ese caso probaría dedicar parte del tiempo liberado a preparar el ejemplo de cálculo que necesita quien revisa. Para la transferencia inicial, una tabla con monedas, importes de entrada y redondeos esperados permite comprobar el comportamiento sin reconstruir la decisión durante la revisión. El valor de esa tabla se puede medir en preguntas que se evitan y días hasta la aprobación.
+
+También mediría cuántos cambios llegan juntos a la misma persona. Si la única especialista en transferencias recibe las cincuenta propuestas el jueves por la tarde, el promedio semanal oculta un retraso previsible. Una entrega escalonada puede devolver más tiempo al cliente que otro incremento de la velocidad de escritura. Probaría ese cambio de calendario con un equipo que ya utilice el asistente.
 
 ## Qué midió Google entre dos compilaciones
 
@@ -83,6 +111,12 @@ Incluso entre equipos que cuentan aceptaciones puede cambiar la unidad. [GitHub 
 
 Si nueve cambios del segundo equipo llegan al mes siguiente y solo cuatro del primero siguen en uso, la clasificación se invierte al contar cambios conservados. Revisaría además si el primero trabajaba en una migración destinada a desaparecer. Una estadística de permanencia sin contexto puede descartar el mejor código temporal del proyecto.
 
+Google midió además [el trabajo de responder a comentarios de revisión](https://research.google/blog/resolving-code-review-comments-with-ml/). Entre enviar el cambio y dejarlo listo para incorporarse, el autor dedicaba alrededor de una hora de trabajo activo de media. La carga crecía casi en proporción al número de comentarios. Una hora de actividad puede repartirse entre varios días de calendario si el autor tiene que esperar otra respuesta cada vez que hace una corrección.
+
+En su [balance de ingeniería asistida](https://research.google/blog/ai-in-software-engineering-at-google-progress-and-the-path-ahead/), Google indicaba que la IA ya ayudaba a resolver más del 8 % de los comentarios de revisión. Para la pantalla de transferencias separaría peticiones de formato de cuestiones como la regla que debe aplicarse cuando una operación cambia de fecha contable. Las dos generan comentarios. La segunda puede requerir que alguien del negocio decida antes de que tenga sentido escribir otra línea.
+
+Entre bancos, [DBS comunicó en 2025](https://www.dbs.com/annualreports/2025/letter-from-chairman-ceo.html) que sus científicos de datos reducían hasta un 20 % el tiempo de programación en ciertas tareas con ayuda de IA generativa. Ese máximo describe un tramo del trabajo de un colectivo definido. Si la programación ocupara una cuarta parte de la jornada, incluso alcanzar ese máximo durante todo ese tramo liberaría un 5 % del día antes de revisar el resultado.
+
 ## La revisión también consume tiempo
 
 En el ejemplo de la transferencia, supongamos que redactar el cambio lleva veinte minutos menos y que el equipo necesita quince minutos adicionales para revisar el resultado. Quedan cinco minutos de ahorro. Si después hay que dedicar media hora a corregir el redondeo, la operación habrá exigido veinticinco minutos más de trabajo que el método anterior.
@@ -95,9 +129,25 @@ Compararía tareas de dificultad similar dentro de los mismos equipos, asignando
 
 Una sugerencia puede sobrevivir intacta porque resuelve bien el problema o porque nadie volvió a tocar esa pantalla. Por eso comprobaría que las pruebas cubren también importes y monedas poco frecuentes. Si llegara el cierre de mes mañana, ¿cuántas transferencias podría procesar correctamente el código que hoy damos por bueno?
 
+Ampliemos la cuenta a sesenta cambios del mismo tipo. Es una forma de calcular con qué frecuencia pueden volver los errores antes de que el proyecto consuma más trabajo del que libera. Fijaremos la misma duración de la revisión para todos y dejaremos que varíe el número de casos que requieren una segunda intervención.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/decision.html", anim_shell="on") }}
+
+Diez correcciones consumen las cinco horas que quedaban tras la primera revisión. Si quienes corrigen son especialistas más caros, la cuenta en yuanes cambia antes. A 200 yuanes por hora de programación, las veinte horas iniciales valen 4.000. Quince horas de revisión a 250 ya absorben 3.750. A esa misma tarifa bastan dos intervenciones de media hora para gastar los 250 restantes.
+
+Esa estimación sirve para asignar capacidad entre equipos aunque la nómina permanezca estable. Para hablar de caja pediría al responsable de compras la factura de refuerzo que se redujo o al director de la oficina qué solicitudes adicionales pudo tramitar sin ampliar el turno. Si la única consecuencia ha sido adelantar la salida de una pantalla, valoraría qué aportó al negocio durante esos días.
+
 ## Un cambio pequeño que alcanza a cien oficinas
 
 El trabajo con actas de [Mizuho](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53) plantea una distinción útil para desarrollo. Corregir una frase antes de distribuirla cuesta poco. En software, una regla de redondeo que se copia a cien oficinas puede exigir reconciliar saldos aunque se repare con una sola línea. La unidad que usaría para ordenar las revisiones es la operación afectada por el cambio.
+
+### Lo que sobrevive a una actualización
+
+Hay al menos tres formas de seguir el cambio un mes después. Una compara el texto del programa, otra comprueba si la función sigue activa y la tercera vuelve a calcular el importe que ve el cliente. Si se ha cambiado el nombre de una variable y el importe permanece correcto, la primera puede indicar pérdida donde el negocio conserva el resultado.
+
+También puede ocurrir lo contrario. Una función intacta depende de una tabla de divisas que ahora redondea de otra manera. La prueba que guardaría junto a la entrega incluye tanto el importe que debe aparecer antes de confirmar como el que figura después en el justificante. En la revisión mensual comprobaría que los dos siguen utilizando la misma convención que aprobó el responsable del producto.
+
+En una red de cien oficinas, el primer indicador de coste puede ser una explicación repetida. Si cada oficina llama cinco minutos al equipo central para confirmar una discrepancia, se consumen más de ocho horas en un extremo de la conversación y otras tantas en el otro. Corregir una sola función compartida evita multiplicar el tiempo de programación, pero el trabajo de aclarar lo ocurrido ya se ha distribuido.
 
 ## El precio de reservar capacidad de revisión
 
@@ -109,6 +159,14 @@ Para 150 casos, el máximo que pagaría por el conjunto es de 60 000 CNY. Si c
 
 Excluiría cambios divididos artificialmente en varias entregas y agruparía las correcciones del mismo error. También revisaría si el especialista dejó de atender otros equipos. Una tarea desplazada a otra cola no libera presupuesto.
 
+Compararía dos contratos con el mismo presupuesto. En uno todos los desarrolladores pueden utilizar la herramienta y cada equipo organiza sus revisiones. En el otro hay menos licencias y horas reservadas de especialistas en divisas durante el cierre. El primero favorece mejoras frecuentes y pequeñas. El segundo puede ser más barato cuando gran parte del tiempo de espera se concentra en la última comprobación.
+
+Mediría el tiempo hasta la entrega correcta del conjunto de cambios que necesita una oficina. Si una modificación rápida de la pantalla depende de otra del justificante, el valor llega cuando las dos están disponibles. Usar entregas parciales como unidad de pago puede premiar que una función se reparta entre varios equipos y dejar al cliente esperando exactamente lo mismo.
+
 ## La prueba del cierre mensual
 
 El dueño funcional fijaría importes esperados para operaciones que cruzan el fin de mes. Una persona distinta del autor revisaría esos ejemplos antes de ver la propuesta generada. Compararía el primer cierre real con el de la versión anterior sobre la misma entrada. Una diferencia sin explicación mantendría la regla nueva fuera de otras oficinas aunque pasase todas las pruebas redactadas por el asistente.
+
+La [memoria de sostenibilidad](https://pic.bankofchina.com/bocappd/report/202603/P020260330630381413316.pdf#page=106) señala que Bank of China revisó en 2025 sus reglas de ética tecnológica y preparó orientaciones para la planificación y el desarrollo de sistemas de IA. Para el trabajo diario pediría una decisión concreta sobre qué contexto puede consultar el asistente. Los ejemplos de importes y fechas pueden ser ficticios. El procedimiento de aprobación y el resultado esperado deben corresponder a la versión que se va a utilizar.
+
+Ampliaría primero en los equipos donde otra persona pueda reproducir el resultado sin ayuda del autor y donde la revisión no esté acumulando trabajo. En las operaciones con excepciones de fin de mes comenzaría por preparar ejemplos y documentación. Si al cierre siguiente baja el tiempo de entrega y se mantienen correctos los justificantes en todas las divisas ensayadas, habrá una razón para llevar el asistente a la siguiente oficina.
