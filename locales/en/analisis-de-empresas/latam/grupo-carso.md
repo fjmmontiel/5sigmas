@@ -34,6 +34,18 @@ Retail contributed 74,296 million pesos, industry and manufacturing 51,534 milli
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/divisiones.html", anim_shell="on") }}
 
+### The network that preceded Coach
+
+In [2023 Carso described the rollout of MIDO](https://www.carso.com.mx/wp-content/InformesAnuales/GC2023/actividades-de-sustentabilidad/) at 1,671 workplaces across nineteen groups of companies. That predates Coach. The infrastructure for reaching a construction site, organising shifts and explaining the tool to employees already had value of its own. In measuring the return on AI investment I would keep a separate account for that distribution work.
+
+The [2025 report, page 85](https://www.carso.com.mx/wp-content/uploads/2026/05/Reporte-Anual-2025-Grupo-Carso.pdf#page=85), records assessments for more than 43,000 people at 249 workplaces. It also mentions training for internal MIDO experts and progress in incorporating generative AI solutions. It does not specify how many workers spoke to Coach, how many were first-time users or how many returned after their first session.
+
+The gap between the 1,912 workplaces in the 2024 description of programme reach and the 249 reporting assessments in 2025 warrants explanation. A site can have programme access without holding an assessment round that year. To conclude that service ended at a specific location I would request the list of active sites on both dates and each campaign’s schedule.
+
+Imagine two construction projects lasting nine months and a store that stays open all year. By December one project has ended and its workers are at another location. Using a year-end snapshot for coverage could remove participants from the completed project and bring some of them back at the site that received them.
+
+I would ask each site for two quarterly administrative figures. How many shifts had a genuine access opportunity and how many missed out because of dates or hours. A subsidiary could improve the second number without buying another licence, for instance by repeating the introduction when the night shift starts. The change would be visible without knowing who used the tool.
+
 ## What the assistant uses
 
 According to [the programme description](https://www.carso.com.mx/wp-content/InformesAnuales/GC2024/actividades-de-sustentabilidad/), Carso uses its MIDO digital assessment system. The assistant takes the resulting profile into account when tailoring recommendations. The same document says that in 2024 the group followed up with more than 60% of people assessed in 2023. The year people entered the programme matters when interpreting that figure.
@@ -46,9 +58,25 @@ Suppose a site has a hundred participants with access to the tool. Twenty-five p
 
 To evaluate coverage I would ask for aggregate figures by site type and shift. I would track access, use and follow-up separately. For queries requiring professional review, I would measure time to completed review. What happens to people working while the on-site service is closed?
 
+For a comparison with another Mexican employer I would look at [OXXO’s 2023 sustainability report](https://www.femsa.com/wp-content/uploads/2024/07/Informe-de-Sostenibilidad-OXXO-2023.pdf#page=18). The chain already described remote advice for employees across several disciplines. Someone trying to locate the right service may value an answer outside office hours. That availability depends on how the employer organises support, whatever technology guides the request.
+
+I would use a task that can be repeated without real health data. One person joins a store and wants to find service hours from home. Another has just moved and needs the contact for the new area. I would give both the same starting information and check if they find a route that actually responds.
+
+There is a simple maintenance test. The programme owner changes the hours of a fictional site and notifies the team publishing the directory. From then on I would time how long it takes the page, the assistant’s answer and the local coordinator’s information to agree. A well-written explanation retaining old hours could cost a worker their only free period.
+
 ## From invitation to actual use
 
 The agent survey at [SoftBank Corp.](https://www.softbank.jp/en/corp/ir/documents/integrated_reports/fy2026/miyakawa/) helps distinguish respondents from people given access. At Carso there is another gap between attending a workplace assessment and choosing a digital tool. One large subsidiary inviting everyone can dominate totals even if the assistant barely reaches shifts without computer access.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/decision.html", anim_shell="on") }}
+
+In the middle option forty people get an answer from the assistant and twenty of them also find it in the directory. Combined reach is one hundred. To know how many of those hundred truly depended on the assistant, we still need to see what they would have done with the directory alone. Some might have checked it after trying conversation first.
+
+To estimate that I would introduce access on different dates across sites with comparable shifts. Everyone would keep existing support routes. I would measure changes in the share who know where to ask for help before and after each site gets the option. I would use the same question everywhere and a way to reply that does not require the app being evaluated.
+
+An in-app survey would leave out the very people who could not get in. I would also offer an anonymous paper response and record separately how many people received the question. If shifts with poor connectivity return fewer forms, I would show the range obtained by assuming first that all missing respondents knew the answer and then that none did.
+
+For example, sixty of one hundred invitees respond and forty-eight are correct. That gives 80% among respondents. Across invitees we know at least 48% are correct and at most 88% could be. Narrowing that range may be worth more for the next purchasing decision than collecting thousands of conversations from frequent users.
 
 ## The cost of another channel
 
@@ -58,17 +86,49 @@ To value distribution I would start with an administrative task, locating the ri
 
 At 2,600 enquiries the surplus is 36,000 pesos. If the directory alone prevents a thousand of them, the assistant adds 1,600. Its incremental value is 96,000 pesos. I would compare that amount with the cost difference between services.
 
+### What the accounts tell us
+
+The [CEO’s 2025 letter](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/carta_director.html) puts fixed asset investment at 8,163 million Mexican pesos. The [consolidated accounts, page 119](https://www.carso.com.mx/wp-content/uploads/2026/02/Reporte-4o-Trimestre-2025-GCARSO-Dictaminado.pdf#page=119), separately report additions of 31.512 million pesos in computer programs. One figure describes the conglomerate’s investment in fixed assets. The other records additions in one intangible asset category across its businesses.
+
+On [page 74 of those accounts](https://www.carso.com.mx/wp-content/uploads/2026/02/Reporte-4o-Trimestre-2025-GCARSO-Dictaminado.pdf#page=74) the carrying amount of software falls from 110.834 million to 96.439 million pesos. The movement schedule includes amortisation, disposals or transfers and currency translation. There were additions even as the balance declined. None of these figures identifies the Coach bill or whether a third party funded part of development.
+
+I would separate the initial cost of offering the tool from updating it at each site. A single app connection may suffice, yet somebody must check phone numbers and hours in every area. If twenty companies share a licence while each maintains its own directory, central purchasing savings have a clear limit.
+
+With 96,000 pesos of incremental value in the example, a premium of 70,000 over the directory leaves 26,000 for maintenance and review. If each site requires another thousand pesos of preparation during the period, twenty-six can be added under those assumptions before the margin runs out. The calculation changes as soon as a new site adds resolved queries. I would budget in waves to observe it.
+
 ## Information a manager can do without
 
 Coverage analysis needs only aggregate invitations, voluntary access and task completion. I would avoid breakdowns into groups small enough to identify people. I would keep service evaluation separate from employee performance assessment and retain an independent route for assistance.
+
+The [computer systems section of Carso’s ethics code](https://www.carso.com.mx/wp-content/uploads/2025/03/Codigo-de-Etica-Feb-2025.pdf#page=38) addresses protection of information travelling over group networks. For this service I would carry that responsibility into the design of management reporting. A manager can learn that a site needs extended hours without receiving a list of people requesting help or the reasons for doing so.
+
+I would also check whether comparing consecutive reports could identify someone. If a shift gains just one worker and figures are published separately every week, the difference can reveal too much. I would pool small sites and periods before releasing results and keep individual support within the appropriate professional channel.
+
+The contract would distinguish records needed to solve a technical fault from any subsequent use to modify the model. In many cases a page identifier and directory version suffice to check a broken link. A worker’s private conversation need not travel with that technical report.
 
 ## Two denominators across twenty companies
 
 I would report users as a share of all invitees and the median company share. The former reflects group experience while the latter describes a middle subsidiary. They can diverge sharply if rollout starts with the largest businesses.
 
+I would add a third figure to the budget discussion. How many companies can offer the service on every shift? A subsidiary with ten thousand employees can lift overall participation while another with two hundred consistently misses overnight staff. If the latter lacks time or private space, it would help to know what providing that opportunity costs before comparing usage.
+
+### When two figures happen to match
+
+The public reports contain another potential source of confusion. On the same [page of the 2025 report that describes assessments](https://www.carso.com.mx/wp-content/uploads/2026/05/Reporte-Anual-2025-Grupo-Carso.pdf#page=85) the group puts its year-end workforce at more than 84,000 people. The number resembles the count of participants assessed in 2024. Both are lower bounds from different years and the populations may have changed.
+
+Even within 2025 it is tempting to divide 43,000 by 84,000 and call the result coverage. The numerator accumulates over a year. The denominator counts people working for the group on one date. There may be employees who participated and left before December or people who joined after their site’s campaign.
+
+Procurement could usefully reconstruct the count of unique invitations eligible under the contract. If a worker moves across three projects in one year, it matters whether the licence follows them, whether each activation is billed or whether seats are transferable. The same aggregated activity records could result in three different invoices.
+
+In a simulation with one thousand people, two hundred move once and the rest stay at their site. At one hundred pesos per activation, transferring those two hundred licences would make a difference of twenty thousand pesos if they had to be bought again. Workforce mobility data suffice to value that clause. There is no need to know who opened a conversation.
+
 ## What a return next month means
 
 A second visit may reflect trust or an unfinished request. A voluntary survey would ask whether someone returned for a different matter or the same one. That interprets recurrence without collecting conversation content.
+
+Someone who found the right contact the first time may simply save the number. If they call directly the next month, they disappear from assistant statistics even though the service remains useful. I would ask in the survey whether the worker still has a functioning route to support. That answer could change the interpretation of falling repeat use.
+
+At the other extreme, three app visits to correct a wrong number produce activity and use working time. I would count reports of contact errors reaching the local team and the delay before correction. If they cluster at newly opened sites, the next investment might be getting the directory updated before opening day.
 
 ## When to expand the pilot
 
@@ -81,3 +141,5 @@ How can the group distinguish limited access from limited interest? At some site
 The answer affects procurement. Extra licences do little for a scheduling problem. If the limiting factor is staff availability, an assistant that attracts more participants might even lengthen the wait. I would compare the cost of expanding that capacity with opening another channel and keep individual assessments out of the purchasing report.
 
 Consider why each site matters. If ninety out of a hundred invitees take part in a store and ten out of a hundred on a building site, the average is 50%. Next month the rates stay the same but three hundred people receive invitations in the store and a hundred on site. Overall participation reaches 70% with no change in an individual’s likelihood of taking part at either location. Keeping the original site weights shows whether expansion reached people facing greater barriers.
+
+At renewal I would select for each type of site the channel that solves the task with the least effort for the worker at a sustainable cost. A directory may suffice in some. In others a question written in the employee’s own words may be the only practical way to find the right entry. I would retain funding for professional support in both cases and assess its results separately.

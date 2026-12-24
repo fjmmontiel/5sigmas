@@ -47,6 +47,16 @@ Rede D’Or ofrece en su [servicio de gestión de citas](https://www.rededorsaol
 
 Por eso empezaría por comparar el coste de mejorar el enlace de cancelación con el de ordenar las llamadas mediante IA. La primera alternativa beneficia también a quienes nunca aparecen en una lista de alto riesgo. La segunda puede ayudar cuando hay tantas reservas próximas que el equipo necesita elegir a quién llamar. Se pueden usar juntas. Antes de contratar ambas mediría qué problema queda por resolver después de facilitar la cancelación.
 
+### La agenda a la que ya tiene acceso la familia
+
+El recorrido comienza antes de que el hospital identifique una posible ausencia. La [aplicación de Rede D’Or](https://www.rededorsaoluiz.com.br/app) permite buscar por especialidad o por nombre del médico, seleccionar unidad y hora y vincular al perfil hasta cuatro personas a cargo. El titular del teléfono que recibe una oferta puede estar coordinando varias agendas familiares. Un mensaje sin suficiente contexto puede exigir una llamada para aclarar a quién va dirigido.
+
+Por otra vía, [Dora, la asistente digital de la red](https://www.rededorsaoluiz.com.br/dora), permite gestionar confirmaciones, cambios y cancelaciones por WhatsApp. La empresa presenta a Dora como una aplicación de IA generativa. Su descripción pública permite comprobar que existe un canal de conversación. Para saber si la selección de destinatarios de una llamada depende del mismo sistema haría falta conocer la conexión entre la agenda y el equipo que hace las ofertas.
+
+[Einstein también ofrece en Brasil una agenda en línea](https://agendamento.einstein.br/) para consultas presenciales y por telemedicina. Para comparar la experiencia empezaría por la misma tarea en los dos servicios. Una persona busca una nueva hora en un centro determinado y quiere conservar la anterior hasta que compruebe que puede desplazarse. Mediría el tiempo hasta localizar una alternativa que realmente pueda aceptar.
+
+Una pregunta para la dirección es qué parte del valor puede obtener con un calendario más claro. Si el primer horario disponible se encuentra en otra unidad, mostrar el cambio de dirección antes de aceptar puede evitar una segunda modificación. Compararía esa mejora con la de personalizar el orden de las ofertas. Una prueba necesita observar también las reservas que el paciente modifica dos veces.
+
 ## Una llamada con tiempo suficiente
 
 La memoria no detalla qué algoritmo se utiliza en cada hospital. Una forma de evaluar la idea sería priorizar las llamadas de confirmación cuando aún queda tiempo para ofrecer una alternativa. La diferencia entre enterarse de una cancelación la tarde anterior o cinco minutos antes puede decidir si otra persona consigue organizar el desplazamiento.
@@ -59,11 +69,29 @@ De las cuatro personas que acudieron, dos ya tenían cita la semana siguiente. S
 
 {{ include_html("snippets/analisis-de-empresas/latam/rede-dor/semanas.html", anim_shell="on") }}
 
+### El valor viaja con el hueco
+
+{{ include_html("snippets/analisis-de-empresas/latam/rede-dor/decision.html", anim_shell="on") }}
+
+En el tercer estado del calendario hay tres personas atendidas tanto al principio como al final. Cada una ganó siete días y la agenda termina con una vacante. A la cuarta persona se la puede llamar con más antelación que si se hubiera ofrecido directamente el primer martes. El trabajo de mover tres reservas compra tiempo para llenar la última.
+
+El último estado añade una consulta dentro de las cuatro semanas. Queda una pregunta para el cierre del mes siguiente. Si D iba a conseguir una plaza en la quinta semana, conviene seguir esa plaza también. Para poner fin a la cadena fijaría de antemano el periodo de observación y publicaría cuántos cambios dejan una reserva posterior aún pendiente de comprobar.
+
+El riesgo de atribución funciona en ambas direcciones. Si la cuarta persona habría entrado igualmente gracias a una cancelación espontánea, el mérito adicional de la herramienta disminuye. Si al ver una hora más conveniente otra familia deja libre una plaza que habría perdido sin avisar, la recuperación puede aparecer lejos de la primera llamada. Comparar agendas completas ayuda a incluir ambos efectos.
+
+Construiría una medida sencilla de antelación. De cada cien horas liberadas, cuántas se conocen cuando todavía queda un día laborable completo para ofrecerlas. Una cancelación el viernes por la tarde para el lunes a primera hora parece tener un margen amplio en el calendario. Si el equipo que gestiona la lista está cerrado el fin de semana, el margen operativo puede ser de pocos minutos.
+
 ## Dos ensayos que separan la llamada de la predicción
 
 En un [ensayo aleatorizado de atención primaria](https://pubmed.ncbi.nlm.nih.gov/27503436/), las personas seleccionadas por su alto riesgo de ausencia entraron en una cola de llamadas siete días antes de la cita si habían sido asignadas al grupo de intervención. La tasa de inasistencia fue del 22,8 % frente al 29,2 % en el grupo de control. La diferencia fue de 6,4 puntos porcentuales. La asignación aleatoria permite estudiar la llamada en esa población. No responde a cuántas visitas habría recuperado el mismo equipo llamando por orden de reserva.
 
 Otro [estudio en Kaiser Permanente Washington](https://pubmed.ncbi.nlm.nih.gov/35609163/) comparó uno y dos recordatorios por mensaje en citas de alto riesgo. La asignación abarcó 125.076 citas de atención primaria y 33.593 de salud mental. Aquí cambia la intensidad del contacto. En ambos estudios el trabajo útil para Rede D’Or está en el diseño de la comparación. Trasladar el porcentaje de una clínica estadounidense al presupuesto de un hospital brasileño daría una precisión engañosa.
+
+El [texto completo del ensayo de Washington](https://pmc.ncbi.nlm.nih.gov/articles/PMC9126539/) aclara que el mensaje habitual se enviaba dos días laborables antes y el adicional, tres. También separa la ausencia sin cancelación de la cancelación en el día. Al hospital le importa el resultado de ambos cambios. Una ausencia convertida en cancelación media hora antes mejora el primer indicador y puede dejar el mismo hueco vacío.
+
+Brasil tiene un antecedente útil para la comparación. Un [estudio de cuatro clínicas de São Paulo](https://pubmed.ncbi.nlm.nih.gov/19783204/) recogió más de 29.000 citas entre julio de 2007 y mayo de 2008. En 7.890 se envió un recordatorio por mensaje. Los autores comunicaron diferencias de magnitud muy distinta entre centros y en uno de ellos el resultado tuvo un valor p de 0,590. El resumen describe una comparación entre quienes recibieron el aviso y quienes no lo recibieron.
+
+Para Rede D’Or esta experiencia plantea dos preguntas. ¿Qué proporción de las reservas tiene un contacto operativo? ¿En cuántas hay una alternativa disponible cuando alguien responde? La primera determina a cuántas personas llega la intervención. La segunda determina si se puede actuar durante la conversación. Un centro puede mejorar la entrega de mensajes sin tener una sola hora nueva que ofrecer.
 
 ## La prueba que haría en una unidad
 
@@ -73,6 +101,10 @@ Compararía agendas de la misma especialidad y franja horaria durante varias sem
 
 Hay que vigilar a quién deja fuera la prueba. Si la lista favorece a quien siempre responde al primer intento, un trabajador que solo puede atender llamadas a mediodía podría recibir cada vez menos ofertas. Separaría el tiempo de espera según el canal de contacto y mediría también el de quienes nunca aceptan adelantos.
 
+Reservaría el mismo número de minutos de operador en los dos grupos de agendas. Si uno recibe una lista ordenada por el modelo y el otro llama siguiendo el orden de reserva, ambos deberían poder hacer intentos en horarios comparables. Al final contaría también el tiempo que dedican a responder a las llamadas devueltas por pacientes que no pudieron atender en el primer intento.
+
+La unidad de comparación sería una semana de consultas de una especialidad. Si se asigna a dos pacientes de una misma lista a grupos distintos, la plaza que uno acepta deja de estar disponible para el otro. Eso dificulta interpretar el resultado individual. Seguiría además los cambios entre semanas para identificar cuánto de la mejora de una agenda se traslada a la siguiente.
+
 ## El derecho a conservar la cita
 
 En su [memoria de 2024](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2025/05/Rede-DOr-Relato-Integrado-2024-DF-1.pdf#page=138), la red describe Clinical Viewer, que reúne información clínica de distintas fuentes. Que una organización tenga capacidad técnica para reunir esos datos no implica que la agenda los utilice. Para esta prueba pediría una justificación antes de incorporar cualquier dato adicional al horario, el canal elegido, la antelación de la reserva y el resultado de intentos anteriores.
@@ -80,6 +112,12 @@ En su [memoria de 2024](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2025
 Haría que el operador viera la acción permitida, por ejemplo ofrecer otra hora, sin exponer una etiqueta de paciente poco fiable. El personal responsable del servicio mantendría la prioridad asistencial fuera del cálculo de probabilidad de respuesta. Una persona que no atiende el teléfono podría necesitar la cita tanto como quien contesta enseguida.
 
 La red publica un [canal para gestionar solicitudes sobre datos personales](https://www.rededorsaoluiz.com.br/o-grupo/privacidade). En mi propuesta, desde una reclamación se podría rastrear la oferta, el canal de contacto, la aceptación registrada y la liberación de la cita inicial. Una sola cancelación causada por una predicción sin confirmación bastaría para detener esa regla y revisar la secuencia completa.
+
+En una familia con varios perfiles vinculados probaría que aceptar una nueva hora para un miembro deje intactas las citas de los demás. El ensayo utilizaría reservas simuladas en la misma especialidad y con nombres parecidos. Haría que una persona aceptase un cambio desde la aplicación mientras otra intenta confirmar por teléfono la reserva anterior. El resultado correcto sería una sola cita vigente por cada reserva, visible en ambos canales.
+
+El punto más delicado llega cuando dos personas aceptan la misma oferta con segundos de diferencia. Antes de liberar la reserva de ninguna de ellas, la agenda tendría que confirmar quién ha conseguido la plaza. Si la segunda pierde además su cita original, corregir la incidencia puede consumir mucho más tiempo del que ahorra el sistema al preparar la lista.
+
+Incluiría en el balance las ocasiones en que un operador tiene que reconstruir dos confirmaciones incompatibles. Una unidad que consigue tres consultas más pero deja a cinco familias llamando para averiguar si conservan la suya necesita ajustar el proceso antes de ampliar el volumen. La red podría fijar una pausa automática en las ofertas de esa agenda mientras el responsable aclara los casos pendientes.
 
 ## El coste de atender a una persona más
 
@@ -89,6 +127,14 @@ Imaginemos un coste conjunto de 240 reales por cada bloque de llamadas, incluida
 
 La unidad también puede quedarse sin capacidad en otro punto. Si una prueba requiere preparación, personal especializado y una sala, llamar antes solo sirve cuando los tres están disponibles. Registraría las ofertas rechazadas por falta de un recurso del propio centro. Aumentar el número de llamadas en ese caso añade trabajo a recepción y deja intacta la espera.
 
+### Qué parte del presupuesto se recupera
+
+Supongamos que una visita aporta cien reales después del coste variable del profesional, el material y la gestión del cobro. Tres visitas adicionales dejan sesenta reales después de pagar el bloque de llamadas de 240. Con dos faltan cuarenta. Si para recibir a la tercera hace falta prolongar un turno por ochenta reales, el resultado de las tres vuelve a ser negativo.
+
+El cálculo cambia si el hospital ya ha contratado al equipo para toda la jornada y quedan horas ociosas entre dos bloques de consultas. En ese caso miraría qué parte del coste se mueve realmente al recibir a una persona más. Para decidir si merece la pena abrir una franja todos los sábados tendría que incluir, en cambio, todo el personal adicional que requiere mantenerla abierta.
+
+El momento del cobro también importa. Compararía la actividad realizada con las facturas aceptadas y los importes finalmente cobrados por la unidad tras las revisiones del pagador. El contrato de llamadas puede generar un gasto este mes y la visita una entrada de caja bastante después. Presentar los dos calendarios ayuda a dimensionar un despliegue que crece con rapidez.
+
 ## Cuánto se puede extrapolar
 
 Rede D’Or cerró 2025 con [76 hospitales propios en funcionamiento](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=13). De sus [13.555 camas totales, 10.351 estaban operativas](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=5). Estas magnitudes permiten situar el tamaño de la red. Una cama puede permanecer ocupada varios días y una consulta durar minutos. Para valorar esta aplicación pediría el número de citas que admiten cambios con poca antelación.
@@ -96,6 +142,14 @@ Rede D’Or cerró 2025 con [76 hospitales propios en funcionamiento](https://wp
 {{ include_html("snippets/analisis-de-empresas/latam/rede-dor/red.html", anim_shell="on") }}
 
 El indicador económico sería el coste del equipo y de la herramienta por visita adicional realizada. Publicaría a su lado los días de espera evitados y las citas desplazadas involuntariamente. Un servicio que atiende al mismo número de personas antes puede ser útil aunque los ingresos de la unidad permanezcan iguales.
+
+La expansión física tiene su propio calendario. En [los primeros nueve meses de 2023](https://api.mziq.com/mzfilemanager/v2/d/5ecded6f-d02b-4439-bd60-b78400f01f1e/13d29eb4-1682-c4a3-7856-28de28d7592a?origin=1#page=27) la empresa comunicó inversiones por 2.171 millones de reales excluyendo fusiones y adquisiciones. Entre las obras citaba Novo Barra y otras unidades. La [memoria de 2025, página 63](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=63), ya recoge la inauguración del nuevo Barra D’Or en Río de Janeiro. La capacidad disponible para una agenda puede cambiar con la apertura de instalaciones.
+
+Para el ejercicio completo de 2025, [la inversión con esa exclusión](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=175) alcanzó 3.280 millones de reales en cifras redondeadas, un 3,3 % por encima del ejercicio anterior. La red menciona la compra del inmueble del Hospital e Maternidade São Luiz Anália Franco y las obras de expansión. También comunica 576 millones de mantenimiento. El crecimiento interanual publicado compara dos años completos.
+
+Estas cifras dejan sin identificar el gasto específico en predicción de ausencias. Para estimarlo pediría por separado la adaptación de la agenda, el coste de uso del modelo, los contratos de mensajería y las horas adicionales de coordinación. La capacidad del edificio entraría en la decisión solo si abrir una consulta más obliga a contratar espacio o a desplazar otra actividad.
+
+Al comparar hospitales distinguiría los que acaban de abrir una planta de aquellos que trabajan con salas estables. Una nueva consulta puede generar por sí sola muchas primeras visitas y reducir la espera. Empezaría por las unidades estables para estimar la aportación del cambio de agenda y evaluaría en otro grupo cuánto ayuda la herramienta a ocupar nuevas instalaciones.
 
 ## Qué servicio probaría después
 

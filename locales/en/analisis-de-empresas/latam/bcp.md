@@ -34,6 +34,16 @@ The [standalone income statement](https://cdn.financialreports.eu/financialrepor
 
 Net banking service fees reached S/3,483 million in 2025. That is a separate line in the same statement. To assess search, I would start by measuring how many tasks customers can complete on their own. Fees span many services and say little about someone’s ability to find a receipt.
 
+### Money moving from projects into software
+
+The [intangibles note in BCP’s separate accounts](https://www.smv.gob.pe/ConsultasP8/temp/Informe%20Auditado%20Anual%20BCP%20Individual.pdf#page=49) lets us follow technology investment quite far. In 2025 the bank recorded 648.1 million soles in additions to finite-lived intangibles, up from 524.1 million in 2024. Of the 2025 amount, 626.6 million went into work in progress and 21.5 million into software and other developments.
+
+The same table shows a 515.1 million transfer from work in progress to the other column. That is a reclassification. Adding it to annual additions would double count some of the work accumulated over time. At year end 482.5 million remained in progress and the combined carrying value of these intangibles reached 1,848.9 million soles.
+
+BCP names Yape, the IO card app, Banca Móvil and Telecrédito among the platforms receiving investment. It gives no individual cost for search or AI spending attributable to its answers. We also do not know how much of a menu change would have been paid for anyway to support transactions unrelated to search.
+
+To approve the next version I would request the cost of maintaining a question from drafting until the last old screen is retired. That includes model queries if one is used, example selection, product testing and image editing. A frequent question can justify all that work. For a question that comes up three times a year, a stable link might suffice.
+
 ## Two ways into search
 
 According to the [bank’s walkthrough](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-funciona-el-nuevo-buscador-inteligente-del-bcp), people with a question in mind can start typing and select a suggestion. Anyone drawing a blank can browse questions instead. In both paths, the user selects one, gets an answer that may include pictures and has the option to rate it.
@@ -44,6 +54,14 @@ The public explanation ends there. To look up the hotel charge, the [mobile bank
 
 {{ include_html("snippets/analisis-de-empresas/latam/bcp/pasos.html", anim_shell="on") }}
 
+The [bank invites users to rate the answer](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-resolver-dudas-sobre-mis-productos-bcp) and illustrates how to ask for help with products such as insurance. A positive rating is especially useful for detecting whether an explanation makes sense. In the hotel case it can arrive before anyone has checked whether the charge appears in the expected month.
+
+I would give the participant two guides from BCP itself. One explains [how to view savings account transactions](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-ver-saldos-movimientos-cuenta-ahorro-bcp). Another covers [credit card activity](https://www.viabcp.com/ayuda-bcp/tarjetas/como-ver-mis-saldos-y-movimientos-de-mi-tarjeta-de-credito-bcp). If someone booked with a card and later paid off the card from savings, the savings account may show a single debit covering many purchases. The hotel amount will still be elsewhere.
+
+My first clarifying question would ask whether the person wants the payment to the hotel or the money leaving their account to pay the card bill. They can answer without saying how much they spent or where they stayed. For someone who remembers the trip but has forgotten which card they used, I would offer both routes and a way back to the starting point.
+
+Contract terms matter in choosing a vendor too. A sales demo may answer hundreds of variations of the question in natural language. Before paying for that capability I would request the list of tasks where it beats two well-chosen buttons. The interesting case for the bank is the one where the user is unfamiliar even with the distinction the buttons ask them to make.
+
 ## The fourth business day
 
 [BCP’s savings statement guide](https://www.viabcp.com/ayuda-bcp/cuenta-de-ahorros/como-ver-estados-de-cuenta-ahorros-bcp) says it can be downloaded on the fourth business day after month-end and asks customers to check the email address receiving it. Past transactions and a formal statement can answer the same everyday question. A person needing the document for an application faces an availability date that faster search cannot move.
@@ -51,6 +69,14 @@ The public explanation ends there. To look up the hotel charge, the [mobile bank
 I would test “I need proof of a payment last month” before and after that date. Beforehand a useful answer may locate the transaction and explain when the document will arrive, letting customers check what proof the recipient accepts. Afterwards I would expect the right request path. Counting only downloads penalises the first group for a wait built into the service.
 
 For planning I would separate tasks available today from those requiring a wait. For the latter I would measure repeat visits before statements exist. If explaining the date removes visits, the first gain will show in early-month support. A quarterly average without that week separated would dilute the signal.
+
+### Which document the traveller will have to provide
+
+In [online banking](https://www.viabcp.com/canales/banca-por-internet) BCP distinguishes statement exports from exporting transaction or transfer lists with details. Someone settling up with friends may only need to read a number. Someone claiming expenses at work might need a hotel invoice alongside proof of payment. The bank screen alone may leave that process unfinished.
+
+In the second case I would check whether the user leaves knowing which part the bank can supply and which they need to request from the hotel. Emailing a full statement to demonstrate a single purchase can expose other monthly spending. Before sharing it, the user should check what the recipient requires and what information the file will reveal.
+
+Dates add another complication for foreign trips. Suppose the booking was paid in January and the security deposit was released in February. Searching only the month of the stay might hide both events. I would test whether the guide lets people widen the range without losing their chosen account and explains the difference between a charge and a hold.
 
 ## A test with a hundred people
 
@@ -60,9 +86,37 @@ I would set up a dummy account with a known charge. Half the participants would 
 
 If both groups find the guide and struggle to set dates, the calendar is where to test the next change. If only those familiar with banking terminology reach the guide, the opportunity lies in the questions suggested as people start typing.
 
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/decision.html", anim_shell="on") }}
+
+In this example six more people find the guide when using everyday words. In the end seven fewer recognise the transaction. The largest absolute loss in that group comes after opening the right account, where ten people drop out. Before rewriting the suggestions I would observe what those ten see when choosing dates.
+
+To interpret the gap I would repeat the exercise with the instructions reversed, a different hotel booking and a new amount. A participant who already knows how to open the calendar has an advantage. Varying the task order helps distinguish a better guide from the effect of seeing the menu a second time.
+
+### The question the bank stops hearing
+
+One way of improving search statistics could harm the product. Suppose the page prioritises the five suggestions with the most positive votes. An infrequent question about a partial refund in foreign currency could disappear from the first screen. If users settle for a loose match, the statistics will suggest interest in the original question has faded.
+
+For instance, on the shared trip the hotel refunds one night to the person who booked. Friends have already paid their shares. The organiser now needs to find the credit, check the currency received and work out how much to return to each friend. A guide focused on the initial charge might get a favourable review while leaving the split unresolved.
+
+A gap between the price of one night and the credit might come from a hotel penalty, the settlement currency or a partial service refund. I would let customers compare the two transactions. An automatic explanation attributing every difference to exchange rates could lead them to complain to the bank about a lodging condition.
+
+To uncover this hidden demand I would ask a small sample of volunteers after the guide which part of the task remains. Options might include finding the credit, checking the currency or obtaining proof. The answers can guide the next round of work without retaining what each person typed in the original search.
+
+I would then compare the guide with a version offering to show credits after reviewing charges. The main risk is distracting people who have finished. For each additional user finding the refund, I would measure how many open another screen by mistake and have to go back. I would restrict the suggestion to refund queries if it creates more detours than it solves elsewhere.
+
+The exercise also helps decide what to retain when technology changes. If a short ordered list of questions already identifies most refunds, maintaining guides will remain the main investment. If new expressions combining a cancellation, two currencies and a date fail, I would keep that set of fictional examples to compare model versions before renewing the licence.
+
+Frequency determines the final decision. A saving of six soles on a rare case could fall short of the cost of reviewing an answer each time the app changes. An explanation also useful for flights and retail refunds could spread the cost over more enquiries. I would check separately that each route still reflects its own deadlines and supporting documents.
+
 ## From search to app
 
 Maya’s message volume at [Banorte](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=147) shows activity reaching an assistant. At BCP someone accepting a suggestion and moving to the app matters too. Leaving may start a successful task. Counting that as abandonment would favour search that keeps informed users around longer.
+
+There is another possible destination within the same bank. [BCP’s WhatsApp channel](https://www.viabcp.com/canales/consulta-por-whatsapp-bcp) offers balance and transaction enquiries. Someone may open help on a computer, pick up a phone and solve the problem there. Giving the last channel all the credit obscures the search team’s role in guiding the user and leaves the receiving team with all the demand.
+
+A Peruvian competitor sharpens the comparison. [Interbank describes several ways to get a card statement](https://interbank.pe/es/centro-de-ayuda/tarjetas-de-credito/en-que-medios-puedo-visualizar-mi-estado-de-cuenta-interbank), including requesting delivery from AVI over WhatsApp. For credit cards I would compare time to document delivery across the routes. For a BCP savings account I would keep a separate trial with its own issue schedule.
+
+Letting travellers choose has a less visible advantage. Someone searching from an office computer may prefer to finish on a phone. Someone attaching the file to an expense claim from that computer may value a direct export more. I would offer a clear device choice and check whether it reduces the need to forward documents through intermediate email accounts.
 
 ## Keeping screenshots current
 
@@ -72,10 +126,24 @@ I would compare an illustrated guide against one naming controls. Every menu cha
 
 At 2,450 contacts recovery reaches 14,700 soles. If a new app version forces 3,000 of repeated work, the shortfall is 300. Coordinating publication with the update can change that result.
 
+### What happens when the interface changes
+
+In the calculation above each avoided contact contributes six soles. With the extra editing cost it takes fifty more contacts to cover the remaining 300 soles. If the bank releases another version two weeks later, the time to recover that difference may be very short. I would check the release calendar before deciding how many new screenshots to commission.
+
+Savings also depend on who stops calling. Imagine preventing five hundred quick two-minute enquiries while adding a hundred twelve-minute calls about incorrect documents. That means four hundred fewer calls and two hundred more minutes of conversation. With time-based pricing, the images would have increased support costs.
+
+I would prepare a screenshot of the most error-prone step first. For the hotel it might be the date picker. A single image showing the previous and following month can survive a redesign of the main menu. Maintaining a film of the whole journey calls for review even when the changed screen was one participants already knew how to use.
+
 ## Who checks the month
 
 The experience team would test equal charges across statement periods. I would ask users for their target date before opening help and check the result afterwards. Finding the same amount is insufficient when documenting a specific purchase.
 
+I would split responsibility between two teams. Each product owner would confirm that the guide leads to the promised information. Customer service would use fictional examples to record expressions that end up on the wrong route. With each update I would first test the three misunderstandings responsible for the largest number of lengthy calls in the previous release.
+
+One error warrants immediate action. If a search for receipts ends by asking customers to type a passcode in a help box, I would withdraw that answer and offer the reviewed guide. To reproduce the fault I would retain the suggestion identifier and page version. Payment details and credentials have no place in that record.
+
 ## What Credicorp sees at group level
 
 When sharing reports across apps I would separate guidance searches from account lookups. One product may fulfil its role with precise instructions while the next still requires an authenticated transaction.
+
+In deciding where to extend search I would start with products that share vocabulary but have different paths. Cards and savings accounts make a good pair. If clarification reduces wrong-product openings for travellers and people claiming office expenses alike, I would test another pair. If the effect is confined to hotels, I would keep a dedicated travel guide.

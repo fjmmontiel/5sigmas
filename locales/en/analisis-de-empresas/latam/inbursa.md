@@ -32,6 +32,18 @@ Consider a task that falls from a hundred minutes to ten after digitisation and 
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/contraste-economico.html", anim_shell="on") }}
 
+### The branch that gets the difficult cases
+
+A second change can affect the result even if the document reader remains exactly as accurate. [InburCuenta offers account opening through Inbursa Móvil](https://www.inbursa.com/sites/gfi/inburcuenta) and requires Mexican nationality and a valid INE card for that route. Some people who previously would have queued can complete the process without sitting down with an employee.
+
+Consider a branch handling eighty five-minute files and twenty half-hour files. It spends one thousand minutes on one hundred people. If sixty of the first group finish on mobile, the branch now spends seven hundred minutes on forty people. Average in-person time rises from ten to seventeen and a half minutes even though the branch has freed five hours.
+
+The calculation still needs the other half. How many people started on a phone and later arrived at a branch with data entry unfinished? In those cases I would assign both attempts to one opening and retain the time spent in each channel. The app average could improve because slower cases end up booked to the branches that receive them.
+
+A Mexican competitor offers a concrete endpoint. [BBVA explains that after digital sign-up](https://www.bbva.mx/personas/productos/cuentas/cuenta-bancaria.html) it emails the account number and interbank CLABE. Customers who need a physical card can collect it at a branch. To compare the two offers I would ask participants to obtain the details needed to receive a first deposit. Collecting a card would be a different task with its own clock.
+
+The bank can make another comparison internally. The reader credited with the saving and the app might share part of their process. If assisted capture already works in both channels, moving the customer to mobile saves the trip and frees the counter. Crediting it again with time saved transcribing fields would count the same benefit twice.
+
 ## What a machine can read
 
 Consider proof of address. In its [Cuenta efe requirements](https://apps.inbursa.com/PrInMo/PrInMoCuEf1.html), Inbursa asks for a document no more than three months old. Automated reading can extract an address and a date. Before accepting that date, the process must establish whether it refers to issue, billing period or payment deadline.
@@ -40,17 +52,37 @@ Consider proof of address. In its [Cuenta efe requirements](https://apps.inbursa
 
 The supplier says its system processes more than fifteen ID types and over thirty proof-of-address formats. When a new layout appears, I would measure how often a person takes over and how many cases are corrected without asking customers to return. A second visit often falls outside the first counter’s clock.
 
+To test an update I would use fictional bills with three visible dates. One is the issue date, one describes the billing period and the third is the due date. A reader can copy all three perfectly and still choose the wrong one for the system checking document age. Before inspecting images I would request the product owner’s rule for each type of proof.
+
+I would then move the application date one day either side of the limit and repeat the test across a transition from a thirty-one-day month to a shorter one. That is a cheap way to find out whether two branches interpret three months consistently. A calendar discrepancy belongs in the shared rule and can affect applications that never passed through a model.
+
+An address introduces an editing problem. A bill may abbreviate an avenue name to make it fit. I would keep the reading separate from the version proposed for the contract. If a banker expands an abbreviation, the next reviewer should be able to check what changed without asking the holder for the document again.
+
 ## The same document in two products
 
 The [Inburcan account page](https://www.inbursa.com/sites/gfi/cuenta-inburcan) distinguishes address requirements from tasks such as signing the agreement and registering signatures. The [basic payroll account page](https://www.inbursa.com/sites/gfi/cuenta-basica-nomina) describes combinations of identification and supporting evidence. The [basic account brochure for the general public](https://www.inbursa.com/sites/gfi/document/folleto-Cuenta-basica-general.pdf#page=1) includes a mobile phone plan in the applicant’s name among its examples of proof. Each list applies to a particular product. Combining them into one catalogue of recognisable documents would lose the link to the agreement.
 
 I would separately test whether the system read the field correctly and whether the process applied it under the product terms in force at the time. A new product can bring a flood of referrals even when recognition is excellent. Updating product rules and training staff to resolve exceptions might be the work that remains.
 
+### When the signatory represents a company
+
+The [Súper Débito Inbursa brochure](https://www.inbursa.com/sites/gfi/document/folleto-super-debito-inbursa.pdf#page=1) asks for proof of the applicant’s address. The [Cuenta Control de Gastos](https://www.inbursa.com/sites/gfi/document/folleto-control-gastos.pdf#page=1), linked to a business account, also involves legal representatives and authorised signatories. Proof must match the tax address and the brochure specifies whose name may appear. Verification requires relating information from different documents.
+
+A company may have several authorised people. If an expense card belongs to an employee and the contract is signed by a representative, finding two different names can be entirely consistent. Before returning the file I would ask which role each name plays. That information may be in the company record and impossible to infer from a photograph of the bill.
+
+I would compare the cost of adding that product to the reader with retrieving, under permission, company information the bank already verified when opening the main account. The latter might save more work if a business requests twenty cards together. I would first check that signing powers remain current and the tax address is unchanged.
+
+Per-document pricing works differently across those two transactions. Twenty applications sharing a single corporate document may incur twenty processing fees if the file is read again for each opening. I would ask the vendor for simulated invoices for one card and for twenty at the same business. The difference would show which kinds of reuse the contract rewards.
+
 ## Who gets a discrepancy
 
 Branch staff need an explanation that allows the process to continue. An unreadable image requires another capture. Uncertainty over acceptable evidence calls for the product owner. An identity review follows the bank’s specialist process. Pooling these times favours the branch that transfers the most cases without resolving them.
 
 I would keep a document reference, applicable rule and check result in the authorised case record. Timing analysis needs only a case identifier, interval and referral reason. A quality team could review sampled acceptances and rejections without distributing photographs or biometric data through management reports.
+
+Branch staff also need to know what they can correct. I would distinguish a misread letter, conflicting documents and uncertainty over signing authority. The first can be settled by inspecting the document. The other two may require confirmation from someone else before the account can be opened.
+
+I would assign a different team to review the fastest approvals. Examining only held applications teaches the bank a great deal about the inconvenience of rejection and little about errors that passed through unnoticed. I would conduct that review inside the institution with access restricted to the task.
 
 ## Nine fast applications and one slow one
 
@@ -62,11 +94,23 @@ A branch with a hundred completed applications and twenty abandoned ones can rep
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/abandono.html", anim_shell="on") }}
 
+I would publish waiting times for those who wait longest alongside the number of unresolved files when the branch closes. If ten applications are held until morning, the counter can be free immediately while customers spend sixteen hours without an account. Adjusting the review desk’s schedule might help that group more than another improvement in optical recognition.
+
+For files completed after hours I would distinguish approval from the moment the applicant learns about it. If approval comes at six and notification goes out the following day, reading the document two minutes earlier is unlikely to advance first use. The delay lies in communication between the opening system and the holder.
+
 ## The cost of resolving a case on the first visit
 
 Suppose a thousand applications start in a month. An improvement prevents forty return visits and each saves twelve minutes at the counter. That frees eight hours. If the bank first needs a three-minute review on a hundred additional applications, it consumes five of those hours. Three remain, scattered across the branches and days when the visits would have occurred.
 
 A branch paying overtime might reduce expenditure if the visits clustered near closing time. One with spare capacity might simply shorten the wait. Customers avoid forty trips in either case. Before converting time to pesos I would ask which shift was no longer needed or how many additional applicants managed to finish.
+
+{{ include_html("snippets/analisis-de-empresas/latam/inbursa/decision.html", anim_shell="on") }}
+
+At 160 checks the review desk uses all the minutes freed at the counters. If the reviewers cost 50% more per hour, financial break-even comes sooner. Each three-minute check costs the equivalent of four and a half counter minutes. At 107 checks the value of the 480 minutes saved has already been exceeded.
+
+The customer calculation can run the other way. Even if the bank spends more time, forty people may avoid a trip that would take a morning. To decide whether to absorb the cost, I would follow the first deposit and account use after three months. I would compare everyone offered the change, including those who gave up.
+
+For example, if the new process costs an extra 4,000 pesos a month and retains ten additional accounts from that cohort after three months, that is 400 pesos per incremental account from the month’s openings. I would request the margin on those accounts after servicing costs. A deposit of 400 pesos belongs to the customer and does not itself cover the cost of acquiring the relationship.
 
 ## Testing the supplier’s figure
 
@@ -76,6 +120,18 @@ The [group’s 2025 year-end filing with the Mexican Stock Exchange](https://www
 
 I would compare branches handling similar volumes of the same product. Alongside time to first transaction I would include checking costs, accounts corrected in the first month and valid applications rejected in error. Those figures would establish how much of the speed at the counter reaches customers.
 
+### Two sets of software figures
+
+In [Grupo Financiero Inbursa’s note 24](https://www.inbursa.com/sites/gfi/document/gfi_efd2524.pdf#page=107) software licences stood at 875 million pesos in 2025 and accumulated amortisation at 827 million. The difference was 48 million against 93 million a year earlier. The same table includes tax incentives. Treating total net intangibles as software would substantially inflate the estimate.
+
+Licence amortisation recognised in group earnings was 37 million in 2025 and 36 million in 2024. [Banco Inbursa’s accounts](https://www.inbursa.com/sites/gfi/document/banco_efd2524.pdf#page=95) show 13 million and 24 million respectively. These views overlap. Adding them would count part of the expense twice. Amortisation also spreads costs over time and cannot tell us how much money Apoint received that year.
+
+Separating AI from historical investment would require a bill with four items. The existing reader, new checks, integration into products and remaining human work. I would also ask for the cost of keeping a version unchanged for a year. That would be the economic alternative against which to assess the next update.
+
 ## What I would change in the next contract
+
+In negotiations I would reserve part of the payment for testing documents redesigned since installation. A bill with identical content and a new logo should help measure adaptation effort. If every change requires paying again for all the configuration work, dependence on the vendor will grow with the number of accepted products and issuers.
+
+I would schedule the contract review after observing month end and an ordinary week. I would compare cost per usable account, time spent by applicants who switched channels and the volume of files requiring correction. Management could see which branches are buying capacity, which improve the experience and which simply move work to another desk.
 
 I would pay for correctly resolved applications, allowing time for subsequent corrections to emerge. If processing speeds up and return visits fall without an increase in incorrect acceptances, I would extend coverage to the next product. If reading alone improves and referrals rise, I would invest in the review desk. If the median falls because difficult applications vanish from the count, I would rebuild tracking from first contact before renewal.

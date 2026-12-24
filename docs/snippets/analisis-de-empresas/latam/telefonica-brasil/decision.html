@@ -1,0 +1,39 @@
+<div class="telefonica-brasil-decision" data-demo="telefonica-brasil-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.telefonica-brasil-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.stub{padding:.75rem;border:1px solid currentColor;border-bottom:3px dashed var(--b);margin:.55rem 0;background:var(--paper);color:var(--ink)}
+.stub strong{display:block;font-size:1.28rem}
+.case .ledger{font-weight:bold;display:block;color:var(--a)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .telefonica-brasil-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Una factura de mayo en tres momentos</h3>
+<p>La factura original de mayo conserva la fecha y el importe. Elige cuándo se solicita una copia. En este ejemplo el banco confirma el cargo antes de que la operadora lo registre.</p>
+<fieldset><legend>Hora de consulta</legend>
+<label><input type="radio" name="telefonica-brasil-decision" value="0" checked><span>08:00</span></label>
+<label><input type="radio" name="telefonica-brasil-decision" value="1"><span>10:00</span></label>
+<label><input type="radio" name="telefonica-brasil-decision" value="2"><span>14:00</span></label>
+<div class="case case0"><div class="stub">PDF · Emitido el 2 de mayo<strong>R$ 90</strong>Vence el 16 de mayo</div>
+<p>Banco · Cargo programado</p><span class="ledger">Operadora · Pendiente</span></div>
+<div class="case case1"><div class="stub">PDF · Emitido el 2 de mayo<strong>R$ 90</strong>Vence el 16 de mayo</div>
+<p>Banco · Cargo confirmado</p><span class="ledger">Operadora · En conciliación</span></div>
+<div class="case case2"><div class="stub">PDF · Emitido el 2 de mayo<strong>R$ 90</strong>Vence el 16 de mayo</div>
+<p>Banco · Cargo confirmado</p><span class="ledger">Operadora · Pago registrado</span></div>
+</fieldset>
+<p class="source">Caso ficticio de 5sigmas. Los tiempos ilustran la separación entre sistemas.</p></div>
