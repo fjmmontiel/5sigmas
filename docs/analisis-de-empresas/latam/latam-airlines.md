@@ -47,6 +47,14 @@ En el [tercer trimestre de 2026](https://ir.latam.com/English/news/press-release
 
 La ocupación agrega distancia además de pasajeros. Para verlo, imaginemos dos vuelos de cien plazas. En un tramo de mil kilómetros se ocupan todas y en otro de tres mil se ocupan ochenta. Viajan 180 personas en 200 plazas, pero se venden 340.000 de los 400.000 asientos-kilómetro disponibles. La ocupación ponderada es del 85 % y al primer vuelo le quedan cero plazas. La holgura de red puede estar muy lejos de Lima a la hora que interesa.
 
+### La competencia por una venta que ya era digital
+
+En su [20-F de 2025](https://www.sec.gov/Archives/edgar/data/1047716/000104771626000046/ltm-20251231.htm), LATAM indica que el 61 % de los pasajeros hizo la compra a través de latam.com durante el año. Al mismo tiempo continuaba trabajando en la conexión con canales indirectos mediante el estándar de distribución NDC de IATA. La capacidad de mostrar ofertas propias puede extenderse a agencias que ya tienen una relación con el cliente que está organizando el viaje.
+
+Hay por lo menos tres maneras de que el planificador termine en una compra directa. Puede convencer a alguien que iba a elegir otra compañía, atraer a un pasajero que iba a comprar el mismo vuelo en una agencia o acompañar a quien ya estaba a punto de pagar en la web. Las tres generan una reserva atribuible a la conversación en un informe de navegación. Su valor para LATAM es muy distinto.
+
+En el primer caso calcularía el margen de transportar a un pasajero adicional. En el segundo, la diferencia entre el coste de distribuir el billete por las dos vías, teniendo en cuenta quién atenderá un cambio. En el tercero preguntaría qué mejoró para el viajero. Una consulta que evita equivocarse de aeropuerto podría ahorrar una llamada o una devolución aunque el billete ya estuviera prácticamente vendido.
+
 ## Una recomendación con hora de caducidad
 
 LATAM explicó que tardó tres meses en poner la solución en producción con Gemini, Vertex AI y contenido propio seleccionado. [Google Cloud describe además Cosmos](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders), la plataforma de LATAM que aplica criterios comunes al despliegue de IA. Esa infraestructura permite compartir trabajo entre proyectos. Para el pasajero la prueba llega cuando abre la pantalla de pago.
@@ -59,6 +67,14 @@ El viajero del ejemplo podría preferir salir la tarde anterior por 180 dólares
 
 {{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/hotel.html", anim_shell="on") }}
 
+{{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/decision.html", anim_shell="on") }}
+
+Sesenta dólares es el precio de la habitación que iguala las dos alternativas. Si el pasajero se aloja en casa de un familiar, puede ahorrarse la diferencia completa entre los vuelos. Si viaja con un compañero de trabajo y comparten una habitación de noventa dólares a partes iguales, adelantar el viaje todavía ahorra quince dólares por persona. Preguntar por el alojamiento puede cambiar más la decisión que afinar la descripción del destino.
+
+Una distinción que LATAM ya hace en sus canales ayuda a diseñar la conversación. La [ayuda argentina sobre reservas del centro de atención](https://www.latamairlines.com/ar/es/centro-ayuda/preguntas/compras/asistencia/reserva-contact-center) explica que una reserva puede confirmar el cupo mientras el precio sigue sujeto a variación hasta el pago. Es una condición de ese canal. Para el planificador comprobaría por separado si la consulta obtiene una referencia de búsqueda, una reserva con plazo o una tarifa garantizada.
+
+Conservaría en pantalla la moneda, la hora local de llegada y el número de pasajeros a los que se aplica el precio. Si solo queda una plaza a 200 dólares y viajan dos, multiplicar por dos el resultado individual crea una expectativa que el segundo pasajero puede descubrir demasiado tarde. Pediría una cotización conjunta antes de comparar el viaje con la habitación compartida.
+
 ## La prueba del itinerario que cambia
 
 El viajero descubre que la reunión se aplaza. Las [instrucciones de LATAM para modificar un vuelo](https://www.latamairlines.com/mx/es/centro-ayuda/preguntas/cambios/pasajes/cambiar-vuelo-fecha-pasaje) remiten al tramo, la nueva fecha, la tarifa y las condiciones del billete. La empresa [explica dónde consultar el coste del cambio](https://www.latamairlines.com/us/es/centro-ayuda/preguntas/cambios/pasajes/costos-cambios). Son operaciones de gestión de una reserva. El anuncio del planificador no permite asumir que el asistente tenga permiso para ejecutarlas.
@@ -66,6 +82,14 @@ El viajero descubre que la reunión se aplaza. Las [instrucciones de LATAM para 
 En una prueba prepararía dos solicitudes con el mismo destino. La primera busca un viaje nuevo. La segunda ya tiene un billete de ida y vuelta y solo necesita cambiar la ida. Una recomendación de compra nueva podría parecer barata y dejar al viajero con una reserva duplicada. El control decisivo es detectar cuándo dejar de proponer destinos y llevar al usuario a su itinerario existente.
 
 Guardaría la hora y el identificador de cada cotización, el tramo elegido y el motivo por el que se volvió a cotizar. La pantalla de pago conservaría la última palabra sobre precio y condiciones. Si el cliente rechaza una subida, el equipo podría distinguir una tarifa agotada de un error al interpretar qué equipaje quería llevar. La primera exige acortar la consulta y el segundo exige cambiar la pregunta.
+
+### La palabra flexible puede significar dos cosas
+
+En las [condiciones de cambio publicadas para Chile](https://www.latamairlines.com/cl/es/help-center/faq/cambios/pasajes/tu-tarifa-permite-cambiar-el-vuelo), LATAM distingue ruta, tarifa y momento de la solicitud. Para combinaciones de tarifas en una ida y vuelta avisa de que se aplican las condiciones del tramo menos flexible. El asistente que acaba de encontrar un regreso conveniente tendría que recuperar también la condición de la ida antes de estimar el coste de mover la reunión.
+
+En la [descripción de LATAM Flex](https://www.latamairlines.com/cl/es/centro-ayuda/preguntas/cambios/latam-flex/que-es-latam-flex), el grupo explica un servicio adicional de cancelación dentro de un plazo elegido. El importe del pasaje vuelve como crédito en LATAM Wallet con 365 días de vigencia. El servicio se aplica al conjunto de vuelos y pasajeros de la reserva. El precio pagado por contratarlo queda fuera del reembolso. Para el viajero del ejemplo importaría saber si su compañero aún necesita volar.
+
+Usaría precisamente ese caso para comprobar los límites de la herramienta. Dos compañeros quieren empezar el viaje juntos y solo uno necesita cambiar la vuelta. Una buena respuesta debe conservar intacta la reserva mientras pregunta quién viaja, qué se desea cambiar y qué alternativa admite el billete. Antes de ejecutar cualquier modificación mostraría el importe adicional y el alcance exacto de la decisión para ambos pasajeros.
 
 ## Las ventas que habrían llegado igual
 
@@ -79,6 +103,18 @@ Si quedan 30 dólares por billete después de costes variables, cien consultas d
 
 {{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/margen.html", anim_shell="on") }}
 
+### Qué ocurrió con el coste de distribución
+
+Los gastos de distribución de LATAM pasaron de 587,3 millones de dólares en 2023 a 606,2 millones en 2024. El 20-F atribuye el aumento principalmente a costes fijos comerciales y señala que el crecimiento de la venta directa ayudó a reducir comisiones. En un mismo año se puede ahorrar en el pago a intermediarios y gastar más en mantener el equipo y las herramientas que venden directamente.
+
+En 2025 esa partida cayó a 579 millones. La empresa explica los 27,2 millones de descenso principalmente por el menor gasto en sistemas de reserva. Para investigar cuánto aportó el asistente de septiembre habría que separar los cambios de contrato con los proveedores, el volumen de reservas afectado y las comisiones que realmente evitó cada venta trasladada de canal. Atribuirle la reducción anual anticiparía el resultado de esa investigación.
+
+El coste de una reserva también depende de cuántas veces hay que consultar el inventario antes de emitirla. Si el contrato hipotético de una plataforma cobra por búsqueda, un asistente que explora diez fechas y tres aeropuertos puede resultar caro incluso cuando termina en una venta. Si el proveedor factura por segmento emitido, el número de consultas pesará de otra manera en la negociación.
+
+Pediría una prueba con dos versiones de la primera pregunta. Una preguntaría primero por el presupuesto y otra por la hora límite de llegada. Para el viajero de Lima, fijar la hora elimina vuelos que nunca habría comprado y evita cotizar noches que quizá no necesite. Para alguien que organiza vacaciones sin fechas fijas, empezar por el presupuesto puede reducir antes la lista de destinos.
+
+Conservaría por separado las búsquedas que fallan por una respuesta técnica y las que terminan sin una alternativa compatible. Si el grupo de presupuesto devuelve menos vuelos porque se ha agotado el tiempo de consulta, puede parecer más económico y estar dejando clientes sin servicio. La métrica de coste necesita al lado la proporción de solicitudes que llegaron a una oferta válida.
+
 ## El asiento que otra persona habría comprado
 
 El margen de diez dólares del ejemplo supone que el asiento se habría quedado vacío. Si existía la posibilidad de venderlo más tarde a otra persona con cuarenta dólares de margen, hay que descontar esa oportunidad. Con una probabilidad del 25 %, el coste esperado de desplazar la venta posterior ya consume los diez dólares. La probabilidad es una hipótesis y cambiará con la antelación, la ruta y el resto de plazas disponibles.
@@ -87,9 +123,23 @@ El margen de diez dólares del ejemplo supone que el asiento se habría quedado 
 
 Para aproximar ese coste buscaría vuelos donde el asistente estuvo disponible solo para una parte del público, pero mediría el resultado del vuelo entero. Si el viajero tratado compra la última plaza, otra persona del grupo de comparación ya no puede adquirirla. Repetiría la prueba asignando vuelos o mercados completos en semanas alternas, con fechas de salida comparables y una comprobación separada en festivos.
 
+Haría además la cuenta por dirección de viaje. Si la reunión admite acabar a dos horas distintas, el vuelo de regreso puede determinar el margen de la operación. Vender una ida con mucha disponibilidad a cambio de ocupar el último asiento de la vuelta más solicitada puede dejar fuera a quien solo podía regresar en ese horario. El resultado depende del precio de ambos trayectos y de la demanda que queda por llegar.
+
+Buscaría semanas en las que cambió la hora de cierre de una feria o de un congreso. Son ocasiones en las que muchos viajeros desplazan su regreso a la vez. Comprobaría si el asistente sigue sugiriendo el mismo vuelo a todos mientras queden plazas o si muestra también una alternativa que conserva el tiempo necesario para salir del recinto y llegar al aeropuerto.
+
 ## El coste de atender después de vender
 
 Un itinerario con escala puede producir un billete, dos embarques y varias consultas. Para el análisis conservaría el viaje completo. Restaría del margen el coste de resolver diferencias entre la recomendación y la reserva final. Separaría los cambios que pidió el pasajero de los que inició la aerolínea. En una semana con muchas reprogramaciones, atribuir al planificador todas las llamadas posteriores penalizaría al canal que vendió más viajes afectados.
+
+### Iberia busca la elección y Delta atiende el viaje en curso
+
+En 2025 [Iberia GPT](https://www.iberia.com/es/noticias-novedades/gpt/) ofrecía sugerencias de destinos, búsqueda por presupuesto y rutas con varias ciudades dentro de ChatGPT. En junio de 2026 [Iberia presentó una aplicación](https://www.iberia.com/es/noticias-novedades/chat-gpt/) que permitía elegir vuelo y cabina antes de completar la reserva en el entorno de la aerolínea. La transición muestra qué parte del trabajo se puede adelantar antes de entrar en la página de venta.
+
+Compararía con LATAM el paso más fácil de observar desde fuera. Después de elegir un vuelo con equipaje para dos viajeros, abriría la página de compra y comprobaría si conserva las fechas, la cabina, el número de personas y los servicios seleccionados. Si hace falta reconstruir la consulta, mediría cuántos usuarios cambian de vuelo o pierden la tarifa durante ese segundo intento.
+
+[Delta Concierge](https://news.delta.com/more-control-fewer-taps-delta-concierge-expands-all-skymiles-members) se extiende a otra parte del viaje. Delta comunica que sus socios SkyMiles pueden consultar equipaje, pedir asistencia ante interrupciones y gestionar cancelaciones desde su aplicación. El contexto incluye viajes próximos y datos de cuenta. Aquí el ahorro potencial depende de resolver una incidencia sin generar otra. Una conversación breve que obliga a llamar dos veces puede encarecer la atención.
+
+Para LATAM empezaría por conservar el motivo de la consulta cuando el viajero pide hablar con una persona. El agente necesita saber si la prioridad era llegar antes de una hora, viajar juntos o recuperar el dinero. Limitaría el traspaso a esos datos y al itinerario autorizado. Una conversación sobre posibles vacaciones puede incluir información personal ajena a la operación que el agente va a resolver.
 
 ## La prueba que pediría a LATAM
 
@@ -97,6 +147,16 @@ En [2025 el grupo transportó a 87,4 millones de pasajeros](https://ir.latam.com
 
 Seguiría a cada grupo hasta la fecha del vuelo y mediría el margen de los billetes utilizados por cada mil personas a las que se ofreció el servicio. Separaría rutas con plazas libres de las que suelen llenarse. El asistente puede tener su mejor oportunidad en la ruta donde todavía sobran asientos al cerrar la puerta.
 
+### El software que aparece en el balance
+
+El cuadro de movimientos de intangibles del 20-F recoge 124,9 millones de dólares de altas en software en desarrollo durante 2025, frente a 101,4 millones en 2024. En la columna de desarrollo figuran también salidas por transferencias de unos 97,3 millones en 2025. Tratar esas transferencias como una segunda inversión duplicaría parte del trabajo cuando pasa de una fase contable a otra.
+
+La aerolínea menciona un equipo de analítica e IA que trabaja en ofertas personalizadas, planificación de red, combustible y mantenimiento predictivo. El importe de software en desarrollo abarca proyectos de la compañía y el registro de intangibles deja fuera los costes que se reconozcan directamente como gasto. Falta un desglose que permita reconstruir cuánto se invirtió en el planificador y cuánto cuesta mantener una conversación adicional.
+
+Para valorar el uso compartido de Cosmos calcularía dos precios. El primero cubriría el coste adicional de servir las consultas de viajes, incluidas las búsquedas repetidas de disponibilidad. El segundo repartiría entre los proyectos el coste de mantener la plataforma y revisar la calidad de las respuestas. El primero orienta si conviene atender más consultas mañana. El segundo ayuda a decidir si se renueva el presupuesto el año que viene.
+
 ## Cuándo cambiaría la oferta
 
 Con margen positivo y plazas libres, probaría ampliar los horarios que el asistente compara. Si las reservas aumentan pero cae la contribución del vuelo, limitaría la sugerencia de alternativas baratas a viajeros que manifiesten flexibilidad. Si suben las consultas por precios que ya no están disponibles, priorizaría recuperar una cotización vigente antes de invertir en más contenido turístico. El resultado que defendería ante el responsable de la ruta es el del avión que salió, incluidos los asientos que nadie llegó a comprar.
+
+Dejaría una prueba adicional para rutas con muchas consultas y pocas ventas. Ofrecería a una parte de los usuarios una comparación de coste completo como la de Lima y al resto los horarios con el precio del vuelo. Seguiría los pagos y las cancelaciones posteriores. Si la comparación evita compras equivocadas, puede haber menos billetes emitidos el primer día y más pasajeros satisfechos que efectivamente utilizan el viaje.

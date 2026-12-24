@@ -1,0 +1,35 @@
+<div class="embraer-decision" data-demo="embraer-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.embraer-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.hangar {display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:end;text-align:center;margin:1.2rem 0;font-size:.81rem}
+.hangar i {display:block;height:var(--h);background:var(--fill);margin:5px auto;width:70%;border-top:2px solid currentColor}
+.delta {display:block;font-size:1.02rem;border-top:1px solid currentColor;padding-top:.45rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+}
+[data-md-color-scheme="slate"] .embraer-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>One closing balance, two readings</h3>
+<p>Choose a date to compare with net inventories in December 2025. Figures in millions of US dollars.</p>
+<fieldset><legend>Starting point</legend>
+<label><input type="radio" name="embraer-decision" value="0" checked><span>Dec 2024</span></label>
+<label><input type="radio" name="embraer-decision" value="1"><span>Sep 2025</span></label>
+<div class="case case0"><div class="hangar"><div><b>2,936.1</b><i style="--h:117.44px;--fill:var(--a)"></i>Dec 24</div><div><b>3,645.5</b><i style="--h:145.82px;--fill:var(--bg)"></i>Sep 25</div><div><b>3,267.1</b><i style="--h:130.68px;--fill:var(--b)"></i>Dec 25</div></div>
+<strong class="delta">Change · +331.0</strong></div>
+<div class="case case1"><div class="hangar"><div><b>2,936.1</b><i style="--h:117.44px;--fill:var(--bg)"></i>Dec 24</div><div><b>3,645.5</b><i style="--h:145.82px;--fill:var(--a)"></i>Sep 25</div><div><b>3,267.1</b><i style="--h:130.68px;--fill:var(--b)"></i>Dec 25</div></div>
+<strong class="delta">Change · −378.4</strong></div>
+</fieldset>
+<p class="source">Embraer, fourth-quarter 2025 results, page 20. Scale from zero to four billion. Both dates being compared are highlighted.</p></div>

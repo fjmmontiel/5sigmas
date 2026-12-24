@@ -49,6 +49,16 @@ Tras la escisión del negocio financiero, Sony presenta esa actividad por separa
 
 {{ include_html("snippets/analisis-de-empresas/apac/sony-group/resultados.html", anim_shell="on") }}
 
+### La cámara y el sensor ocupan líneas distintas
+
+En el [desglose por productos](https://www.sony.com/en/SonyInfo/IR/library/er/pdf/25q4_sony.pdf#page=19), Sony agrupa las soluciones de creación de imagen y vídeo en la categoría Imaging de su división de entretenimiento, tecnología y servicios. Las ventas a clientes externos de esa categoría pasaron de 737.639 a 722.465 millones de yenes en el ejercicio terminado en marzo de 2026. La serie comparable que ofrece el fabricante recoge una caída cercana al 2,1 %.
+
+En la misma tabla, las ventas externas del segmento de sensores crecieron de 1,71 a 2,06 billones de yenes. El éxito de un sensor que otro fabricante compra para integrarlo en sus productos puede aparecer ahí aunque no se venda una sola cámara adicional para televisión. Para seguir el caso de Lisboa buscaría contratos de producción profesional, la frecuencia de renovación y los servicios que se contratan con el equipo.
+
+El [suplemento de resultados de mayo](https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/25q4_supplement.pdf#page=7) desglosa también el gasto en I+D. En entretenimiento, tecnología y servicios descendió de 138.864 a 138.037 millones de yenes. En sensores aumentó de 228.368 a 238.529 millones. El seguimiento automático puede aprovechar avances de distintos equipos. Los importes publicados abarcan las dos divisiones por entero y dejan sin identificar cuánto se destinó al reconocimiento de personas de la AM7.
+
+En el conjunto de Sony el gasto de investigación y desarrollo ascendió a 762.027 millones de yenes en el ejercicio cerrado. En mayo la empresa proyectó 700.000 millones para el año siguiente. La [actualización de noviembre](https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf#page=6) recoge una previsión de 710.000 millones y registra 177.200 y 170.300 millones en los dos primeros trimestres. La revisión de diez mil millones modifica la expectativa anual. Tampoco ofrece un presupuesto específico de IA para estas cámaras.
+
 ## Cómo se mantiene a alguien dentro del plano
 
 La [ficha técnica de la BRC-AM7](https://pro.sony/ue_US/products/ptz-network-cameras/brc-am7) describe cómo la cámara utiliza señales de la postura, la cabeza, la cara y la ropa para reconocer al sujeto. Con esa referencia puede girar sobre su base, inclinar el objetivo y ajustar el zoom. Son tres decisiones distintas. Seguir un desplazamiento lateral no resuelve por sí solo qué hacer cuando la persona se acerca.
@@ -61,13 +71,35 @@ En Lisboa, el vídeo de las cuatro AM7 y las dos FR7 llegaba al mezclador de rea
 
 El recorrido de esas señales aclara la división del trabajo. Una cámara puede mantener un rostro bien encuadrado mientras el realizador decide que interesa más mostrar la reacción de otra persona. El valor del seguimiento está en tener ese segundo plano disponible justo cuando hace falta.
 
+### Qué aporta la pareja de FR7
+
+En la [historia de diseño de la FR7](https://www.sony.com/en/SonyInfo/design/gallery/ILME-FR7/), Sony recuerda que en 2022 combinó un sensor de formato completo y objetivos intercambiables con movimiento remoto. Para una productora que trabaja en un espacio pequeño, eso permite decidir el ángulo de visión en función de la posición disponible. El pilar puede ofrecer un gran plano de la mesa y obligar a elegir una óptica distinta para incluir a quien entra por la puerta.
+
+En el ensayo asignaría a una de esas posiciones un plano amplio que explique dónde están las personas. Dejaría que una AM7 buscara la reacción cercana. Si el seguimiento falla durante el cruce, el plano amplio sigue dando continuidad al diálogo. El valor de esa segunda imagen se descubre al mirar qué ocurre en los segundos en los que falla la primera.
+
+El [manual del control remoto RM-IP500](https://pro.sony/support/res/manuals/4696/c0e8f25a2e17f02ff8d68f5d11fc5489/46962571M.pdf#page=4) ilustra otra distinción. El equipo puede controlar hasta cien cámaras conectadas por red local e incluye indicaciones para la FR7 y la AM7. Ese máximo describe la capacidad para dirigirse a diferentes dispositivos. Un operador que tiene que corregir dos movimientos en el mismo segundo sigue teniendo que elegir por cuál empieza. El manual sirve de referencia para diseñar la prueba.
+
+### En Madrid coinciden las seis cámaras
+
+La [producción de Live Events España en la Galería de Cristal del Palacio de Cibeles](https://pro.sony/en_QA/live-production/live-production-insights/live-events-espana-live-ptz-brc-am7-fr7) permite repetir la comparación en un recinto distinto. En octubre de 2025, durante una cena de gala en Madrid, la empresa desplegó cuatro AM7 y dos FR7, la misma combinación que aparece en el caso portugués. Sony identifica además dos controladores RM-IP500 y una FX6. Un operador controlaba las cámaras remotas.
+
+Los dos recintos comparten un problema de iluminación y difieren en el tiempo disponible para corregir un error. En Madrid se puede ensayar la llegada de un ponente al escenario antes de que entre el público. En una casa ocupada durante dos días, una conversación relevante puede empezar en un rincón al que nadie prestaba atención. Las horas de preparación se distribuyen de forma diferente aunque coincida la lista de material.
+
+Para comparar los contratos pediría el parte de montaje desglosado por posición. ¿Cuánto costó llevar alimentación y señal a cada pilar? ¿Hubo que trabajar antes de la apertura del centro comercial o esperar al final de otra actividad en el palacio? El tamaño de una cámara tiene un efecto económico si permite aprovechar un soporte existente y evita otra jornada de montaje en altura.
+
+El relato de Madrid aporta una observación favorable sobre el seguimiento durante los cruces. Para generalizarla a Lisboa falta saber cuántas veces una segunda persona se interpuso entre el sujeto y el objetivo, durante cuánto tiempo y con qué iluminación. Pediría dos extractos de ensayo con la misma duración de la obstrucción y observaría dónde continúa el movimiento al desaparecer el obstáculo.
+
 ## Un límite para el movimiento de la cámara
 
-La [documentación técnica de Sony](https://pro.sony/ue_US/pdf/brc-am7#page=6) permite distinguir tres decisiones. El operador puede delimitar la zona de seguimiento, la cámara puede dejar espacio hacia donde mira una persona y el encuadre de grupo puede incluir hasta ocho personas con prioridades distintas. Son posibilidades del equipo descrito en la ficha. Para saber cuáles estuvieron activas en Lisboa haría falta la configuración de cada cámara durante el programa.
+La [documentación técnica de Sony](https://pro.sony/ue_US/products/ptz-network-cameras/brc-am7) permite distinguir tres decisiones. El operador puede delimitar la zona de seguimiento, la cámara puede dejar espacio hacia donde mira una persona y el encuadre de grupo puede incluir hasta ocho personas con prioridades distintas. Son posibilidades del equipo descrito en la ficha. Para saber cuáles estuvieron activas en Lisboa haría falta la configuración de cada cámara durante el programa.
 
 Al preparar el plató probaría dos composiciones. En la primera, quien habla se queda en el borde y mira hacia el centro. En la segunda, otra persona entra por el lado hacia el que mira. Una cámara que amplía el plano puede retener a ambas y perder el gesto que realizaba la primera. Otra que conserva el primer plano pierde la entrada. El guion de la prueba debe indicar qué acción espera ver realización.
 
 Para presupuestar una segunda producción contaría los minutos de preparación por posición y las veces que un operador necesita tomar el control. Si tres cámaras requieren intervención justo al producirse el mismo cruce, las horas totales de asistencia pueden parecer pequeñas mientras sigue haciendo falta más de una persona en un instante crítico.
+
+Guardaría una posición de salida por cámara y ensayaría el regreso a ella cuando se pierde al sujeto. El realizador puede anticipar qué imagen recibirá si llama a esa cámara durante una recuperación. Si la posición muestra una puerta vacía, quizá prefiera mantener una conversación en plano general. Decidir qué debe aparecer mientras el seguimiento está buscando a la persona forma parte de la preparación editorial.
+
+Una prueba nocturna merece su propio presupuesto de ensayo. El responsable de la unidad móvil de EMAV destacó la visión nocturna junto con el seguimiento. En el cristal puede aparecer el reflejo de alguien que está fuera de la casa cuando cambia la relación entre la luz interior y la exterior. Probaría el momento de transición y marcaría en qué posiciones hay que restringir el giro o ajustar la composición.
 
 ## Lo que mediría durante el ensayo
 
@@ -77,9 +109,33 @@ Haría que dos personas se cruzaran frente al objetivo. Una saldría por una pue
 
 Si el sistema necesita cinco segundos para recuperar el plano y la reacción dura dos, un promedio alto de aciertos servirá de poco. ¿En cuántos cruces estaba disponible el plano correcto en el instante en que había que emitirlo?
 
+{{ include_html("snippets/analisis-de-empresas/apac/sony-group/decision.html", anim_shell="on") }}
+
+En los tres casos las cámaras producen seis segundos útiles si se cuentan por separado. Cuando coinciden al principio, dos segundos de cobertura duplicada dejan otros dos sin imagen aprovechable. Mover el plano B hasta que coincide con el hueco resuelve la escena. El beneficio se obtiene con exactamente el mismo tiempo de funcionamiento individual y con la misma cantidad de material grabado.
+
+Esta prueba concede a las dos señales el mismo valor narrativo. Repetiría el ejercicio con una condición más difícil. Durante el segundo tres solo interesa la cara de quien escucha. Si la cámara B enseña a quien habla, el segundo se pierde a efectos de esa edición aunque la imagen esté perfectamente enfocada. El equipo de realización debe especificar ese requisito antes de conocer qué equipo estuvo activo.
+
 ## El plano que el espectador nunca ve
 
 La decisión publicitaria de [Tencent](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800388.pdf#page=7) actúa sobre lo que llega al espectador. La cámara de Sony ofrece una señal que realización puede usar o descartar. Una hora de seguimiento impecable de un participante fuera de emisión podría ser valiosa como respaldo, aunque en las estadísticas de audiencia no aparezca. Pediría las señales individuales y la secuencia de cortes del programa.
+
+En una repetición deportiva puede ser útil disponer de dos imágenes simultáneas. En una conversación sin repetición, la prioridad puede ser disponer de una imagen distinta justo después de la pregunta. Al evaluar el material separaría las señales tomadas en directo, las recuperadas para un resumen y las que sirvieron de reserva. Una imagen con cero segundos emitidos puede haber permitido arriesgar un movimiento en otra cámara.
+
+### Qué compraría una productora que ya tiene cámaras
+
+[Sony distingue dos maneras de incorporar el encuadre automático](https://pro.sony/ue_US/products/ptz-network-cameras/ptz-auto-framing). Una lo integra en la propia cámara y otra utiliza una unidad externa y una licencia. Para un parque de equipos ya amortizado empezaría por identificar las posiciones compatibles con cada alternativa. La comparación cambia si hay que llevar al recinto más unidades que alimentar, conectar, probar y sustituir cuando se estropean.
+
+En Estados Unidos, [Canon ofrece su aplicación RA-AT001](https://www.usa.canon.com/shop/p/auto-tracking-application-ra-at001) para varias cámaras remotas, incluida la CR-N700, con una licencia de prueba de treinta días. El [aviso de software de Canon](https://www.usa.canon.com/support/canon-product-advisories/Software-Notice-Auto-Tracking-Application-RA-AT001-Software-Version-1-1-0) explica que se puede ajustar la sensibilidad de giro, inclinación y zoom a la velocidad del sujeto. Una productora con equipos compatibles puede reservar el mes de prueba para dos montajes de dificultad distinta.
+
+Haría una prueba con una persona que camina a ritmo constante y otra con varias personas que cambian de dirección sin avisar. Entregaría a cada operador el mismo tiempo de preparación y guardaría las correcciones manuales junto a las imágenes. Si uno consigue una composición mejor dedicando dos horas extra al ajuste, el productor debe poder comprar esa mejora con pleno conocimiento de su coste.
+
+### Un cliente que también compra tiempo de ajuste
+
+En el caso de la [empresa educativa Schoo](https://pro.sony/en_QA/education/education-insight/schoo) aparece otro criterio de compra. Cada nuevo estudio utiliza dos AM7 principalmente para planos individuales. El equipo destacó la posibilidad de consultar en kelvin el balance de blancos para igualar el color con sus cámaras PXW-Z200. Al alternar dos imágenes de una misma clase, una diferencia en el color de la piel puede distraer al alumno en cada corte.
+
+Supongamos que en un estudio con seis sesiones diarias se ahorran cinco minutos de ajuste en cada cambio entre clases. Cinco cambios liberan veinticinco minutos diarios. A lo largo de doscientos días son más de ochenta horas. Es una cuenta propia para valorar el flujo de producción. Si el mismo técnico aprovecha ese tiempo para preparar el material del siguiente profesor, el beneficio puede aparecer primero en la puntualidad de la clase.
+
+Separaría ese ahorro del obtenido al seguir automáticamente a un profesor que se levanta a escribir en la pizarra. Para medir el segundo mantendría fijo el ajuste de color y alternaría el seguimiento con un encuadre que incluya desde el principio la mesa y la pizarra. Una imagen más abierta puede resolver el movimiento a costa de hacer ilegible una anotación. El criterio de aceptación lo pondría quien tiene que leerla.
 
 ## El coste de preparar otra localización
 
@@ -89,10 +145,22 @@ En una casa de cristal el ensayo permite localizar reflejos y cruces entre perso
 
 Con 38 horas quedarían 960 euros. Dos ensayos extraordinarios de cuatro horas al mismo coste agotarían la ventaja. El número de cámaras instaladas importa menos para esa factura que los turnos contratados y el mínimo de horas por convocatoria.
 
+El umbral de treinta horas supone que el productor puede cancelar fracciones de turno a 120 euros la hora. Si la empresa de apoyo factura bloques mínimos de seis horas, liberar dos horas en cada una de seis convocatorias quizá no cambie ninguna factura. Concentrar las mismas doce horas en dos convocatorias completas podría ahorrar 1.440 euros. Al aprobar la inversión pediría el calendario de turnos que desaparecerían.
+
+En un contrato anual de alquiler de equipo, la cuenta se puede hacer por producción. Supongamos que el primer montaje exige dieciséis horas de preparación y que los siguientes necesitan cuatro porque se conserva el decorado. Al cabo de cuatro emisiones se habrán dedicado 28 horas de ajuste, siete de media. Cambiar de recinto en cada programa y repetir las dieciséis horas elevaría el total a 64.
+
+La diferencia de 36 horas vale 4.320 euros al precio anterior, siempre que sean horas contratadas y evitables. Es mayor que el coste fijo de 3.600 euros del ejemplo. Una productora de programas semanales en el mismo estudio puede aceptar un precio por el seguimiento que otra dedicada a eventos itinerantes difícilmente recuperará. El patrón de uso ayuda a explicar cuánto podría cobrar el proveedor.
+
 ## La persona que decide el corte
 
 Realización marcaría los segundos donde necesitó una señal concreta y el encuadre disponible en ese instante. Revisaría a ciegas si otro plano habría contado la misma acción. Un fallo sin alternativa durante el desenlace pesaría más que varias pérdidas de seguimiento en un descanso.
 
+Acordaría con el operador qué ocurre si una persona abandona la zona prevista y otra ocupa su lugar. Durante el ensayo, realización debería poder pedir que la cámara conserve el plano vacío, pase a una posición conocida o espere instrucciones. Guardaría la elección junto al plano de la estancia para que el relevo de madrugada pueda reconocer qué conducta es intencionada y cuál exige intervenir.
+
+Para revisar un incidente bastaría con conservar en el entorno de producción el fragmento autorizado, el identificador de la cámara y las órdenes del operador durante ese intervalo. Si la realización decidió mantener otro plano por motivos editoriales, el registro debería decirlo. Clasificar todas las señales descartadas como fallos empujaría al equipo a corregir movimientos que en realidad funcionaron como se esperaba.
+
 ## Qué repetiría antes del siguiente directo
 
 Haría que dos participantes intercambiasen posiciones detrás de una superficie reflectante y salieran por lados opuestos. Mediría la recuperación sobre la persona encargada por realización. Seguir con suavidad al participante equivocado es un resultado técnicamente estable y editorialmente inútil.
+
+Conservaría el seguimiento en las posiciones donde aumenta la disponibilidad de reacciones sin ocupar al operador en correcciones simultáneas. Para una puerta por la que pasan todos los participantes, quizá un plano fijo ensayado cubra mejor el momento. La compra que más información aportaría a Sony sería una renovación después del primer alquiler, con la lista de posiciones en las que el cliente decidió volver a pagar por la función.

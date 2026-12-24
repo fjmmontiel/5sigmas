@@ -1,0 +1,41 @@
+<div class="itochu-decision" data-demo="itochu-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.itochu-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.cross {display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:6px;align-items:center;font-size:.81rem;margin:1.2rem 0}
+.cross b {border:1px solid currentColor;padding:.75rem 0;text-align:center;border-radius:4px;font-size:1.05rem}
+.cross span {text-align:center;overflow-wrap:anywhere;line-height:1.3}
+.cross b:first-of-type {border:3px solid var(--b);background:var(--bg)}
+.offer {font-size:1.04rem;display:block}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .itochu-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>¿Son los mismos ochenta sacos?</h3>
+<p>De cien sacos, ochenta están reservados y ochenta tienen certificado. Elige cuántos de los veinte sin reservar tienen certificado.</p>
+<fieldset><legend>Certificados sin reserva</legend>
+<label><input type="radio" name="itochu-decision" value="0" checked><span>0</span></label>
+<label><input type="radio" name="itochu-decision" value="1"><span>10</span></label>
+<label><input type="radio" name="itochu-decision" value="2"><span>20</span></label>
+<div class="case case0"><div class="cross"><span></span><span>Con doc.</span><span>Sin doc.</span><div>Con reserva</div><b>80</b><b>0</b><div>Sin reserva</div><b>0</b><b>20</b></div>
+<strong class="offer">Oferta firme · 80 sacos</strong></div>
+<div class="case case1"><div class="cross"><span></span><span>Con doc.</span><span>Sin doc.</span><div>Con reserva</div><b>70</b><b>10</b><div>Sin reserva</div><b>10</b><b>10</b></div>
+<strong class="offer">Oferta firme · 70 sacos</strong></div>
+<div class="case case2"><div class="cross"><span></span><span>Con doc.</span><span>Sin doc.</span><div>Con reserva</div><b>60</b><b>20</b><div>Sin reserva</div><b>20</b><b>0</b></div>
+<strong class="offer">Oferta firme · 60 sacos</strong></div>
+</fieldset>
+<p class="source">Caso de 5sigmas. Para prometer un saco se exigen ambas condiciones. Cada saco pertenece a una sola casilla.</p></div>

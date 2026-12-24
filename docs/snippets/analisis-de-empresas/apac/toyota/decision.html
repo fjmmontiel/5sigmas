@@ -1,0 +1,39 @@
+<div class="toyota-decision" data-demo="toyota-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.toyota-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.shift {display:grid;grid-template-columns:repeat(6,1fr);gap:4px;text-align:center;font-size:.81rem;margin-bottom:.8rem}
+.shift span {grid-column:1/-1;text-align:left;margin-top:.4rem;font-weight:600}
+.shift i {display:block;background:linear-gradient(to top,var(--a) var(--q),var(--bg) 0);height:84px;border-bottom:1px solid currentColor}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .toyota-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Treinta avisos en una hora</h3>
+<p>Un inspector revisa cinco piezas cada diez minutos. Cambia el momento en que recibe las treinta piezas y observa cuántas quedan en espera.</p>
+<fieldset><legend>Llegada de los avisos</legend>
+<label><input type="radio" name="toyota-decision" value="0" checked><span>Regular</span></label>
+<label><input type="radio" name="toyota-decision" value="1"><span>Pico al inicio</span></label>
+<label><input type="radio" name="toyota-decision" value="2"><span>Pico al final</span></label>
+<div class="case case0"><div class="shift"><span>Piezas recibidas</span><b>5</b><b>5</b><b>5</b><b>5</b><b>5</b><b>5</b><span>Pendientes de inspección</span><div>0<i style="--q:0%"></i></div><div>0<i style="--q:0%"></i></div><div>0<i style="--q:0%"></i></div><div>0<i style="--q:0%"></i></div><div>0<i style="--q:0%"></i></div><div>0<i style="--q:0%"></i></div><span>Minuto</span><b>10</b><b>20</b><b>30</b><b>40</b><b>50</b><b>60</b></div>
+<strong>Minutos extra para terminar · 0</strong></div>
+<div class="case case1"><div class="shift"><span>Piezas recibidas</span><b>15</b><b>3</b><b>3</b><b>3</b><b>3</b><b>3</b><span>Pendientes de inspección</span><div>10<i style="--q:100%"></i></div><div>8<i style="--q:80%"></i></div><div>6<i style="--q:60%"></i></div><div>4<i style="--q:40%"></i></div><div>2<i style="--q:20%"></i></div><div>0<i style="--q:0%"></i></div><span>Minuto</span><b>10</b><b>20</b><b>30</b><b>40</b><b>50</b><b>60</b></div>
+<strong>Minutos extra para terminar · 0</strong></div>
+<div class="case case2"><div class="shift"><span>Piezas recibidas</span><b>3</b><b>3</b><b>3</b><b>3</b><b>3</b><b>15</b><span>Pendientes de inspección</span><div>0<i style="--q:0%"></i></div><div>0<i style="--q:0%"></i></div><div>0<i style="--q:0%"></i></div><div>0<i style="--q:0%"></i></div><div>0<i style="--q:0%"></i></div><div>10<i style="--q:100%"></i></div><span>Minuto</span><b>10</b><b>20</b><b>30</b><b>40</b><b>50</b><b>60</b></div>
+<strong>Minutos extra para terminar · 20</strong></div>
+</fieldset>
+<p class="source">Ejemplo de 5sigmas. Cada tanda llega al inicio del intervalo. Las barras indican la cola al final, de 0 a 10 piezas.</p></div>
