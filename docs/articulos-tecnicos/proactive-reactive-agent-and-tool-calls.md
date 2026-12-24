@@ -7,6 +7,7 @@ keywords: "agente reactivo, agente proactivo, tool calls, async tool calls, runt
 article_state: published
 video: "reactive-proactive-agent-header-demo.mp4"
 video_duration: "PT20S"
+video_captions: "reactive-proactive-agent-header-demo.vtt"
 tags:
   - IA
   - Agentes

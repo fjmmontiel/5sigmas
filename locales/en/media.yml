@@ -848,6 +848,7 @@ series/seguridad-ia/05-controles-produccion.md:
 articulos-tecnicos/proactive-reactive-agent-and-tool-calls.md:
   video: reactive-proactive-agent-header-demo.mp4
   video_poster: reactive-proactive-agent-header-demo.jpg
+  video_captions: reactive-proactive-agent-header-demo.vtt
   video_title: Proactive and reactive agents and tool calls
   video_duration: PT20S
 

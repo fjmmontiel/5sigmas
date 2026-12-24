@@ -1,0 +1,24 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Soporte pide permisos de administrador
+en cinco aplicaciones.
+
+00:00:04.600 --> 00:00:06.720
+El agente inicia cinco operaciones.
+
+00:00:06.720 --> 00:00:09.240
+El chat sigue disponible.
+«¿Qué es un webhook?»
+
+00:00:09.240 --> 00:00:11.760
+El agente contesta y reintenta
+el acceso a Slack.
+
+00:00:11.760 --> 00:00:16.240
+Jira deniega el acceso.
+GitHub no está disponible.
+
+00:00:16.240 --> 00:00:20.000
+Un solo aviso confirma tres accesos
+y explica los dos fallos.
