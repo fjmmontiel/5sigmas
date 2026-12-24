@@ -1,0 +1,40 @@
+<div class="banco-do-brasil-decision" data-demo="banco-do-brasil-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.banco-do-brasil-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.fxrow{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:.65rem 0}
+.fxrow div{padding:.5rem;border-top:4px solid var(--b);background:var(--bg);font-size:.77rem}
+.fxrow b{font-size:1.15rem;display:block}
+.fxrow div.late{border-top:4px dashed var(--c)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .banco-do-brasil-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>When 36 minutes bring the credit forward a day</h3>
+<p>Assume the funds arrive today if booking finishes before 16:00. Compare 40 minutes with four and move the start time.</p>
+<fieldset><legend>Complete file received at</legend>
+<label><input type="radio" name="banco-do-brasil-decision" value="0" checked><span>15:15</span></label>
+<label><input type="radio" name="banco-do-brasil-decision" value="1"><span>15:35</span></label>
+<label><input type="radio" name="banco-do-brasil-decision" value="2"><span>15:58</span></label>
+<div class="case case0"><div class="fxrow"><div class="early">40 min<b>15:55</b>Today</div><div class="early">4 min<b>15:19</b>Today</div></div>
+Both paths meet the deadline.</div>
+<div class="case case1"><div class="fxrow"><div class="late">40 min<b>16:15</b>Tomorrow</div><div class="early">4 min<b>15:39</b>Today</div></div>
+Only the four-minute path makes the cut-off.</div>
+<div class="case case2"><div class="fxrow"><div class="late">40 min<b>16:38</b>Tomorrow</div><div class="late">4 min<b>16:02</b>Tomorrow</div></div>
+Both paths release funds tomorrow.</div>
+</fieldset>
+<p class="source">The bank reported booking times. The cut-off and credit rule are 5sigmas assumptions with no other delays.</p></div>

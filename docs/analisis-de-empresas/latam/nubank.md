@@ -51,6 +51,18 @@ En 2025 Nu registró ingresos totales de unos 15.775 millones de dólares estado
 
 Los intereses y las ganancias netas de pérdidas en instrumentos financieros representaron el 85,2 % de los ingresos de 2025. El 14,8 % restante procedió de comisiones. Para valorar el servicio de IA, empezaría por observar si cambia el tiempo que un cliente dedica a entender su factura, cuántas veces acaba pidiendo ayuda y qué cuesta atender esas consultas. La cuenta de resultados de 2025 sirve para dimensionar el banco. [Composición de los ingresos del grupo](https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm).
 
+### Tres poblaciones para un mismo anuncio
+
+En el [tercer trimestre de 2026](https://cdn.nubank.com.br/newsletter/nuheadlines-editions/53/nuheadlines-53-pt-ok.html) Nu ya comunicaba 143 millones de clientes en el mundo, con 3,7 millones incorporados durante esos tres meses. En diciembre, en la [comunicación que resumía su presentación a inversores](https://cdn.nubank.com.br/newsletter/nuheadlines-editions/54/nuheadlines-54-pt-ok.html), indicó que 18 millones de clientes utilizaban agentes de IA en su aplicación. La primera cifra mide la franquicia y la segunda describe una actividad dentro del producto propio.
+
+Para contar las conexiones con terceros empezaría por los clientes brasileños a quienes se ha ofrecido la función concreta. Después vendrían quienes abrieron el permiso, quienes lo aceptaron y quienes recibieron una primera respuesta con datos bancarios. Una persona que conecte dos aplicaciones aparecería una vez al medir alcance y dos al presupuestar las relaciones que hay que mantener. El dato de los 18 millones deja abierta esa tercera población.
+
+Hay un antecedente de inversión identificable. En su [informe anual](https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm), Nu fecha el cierre de la adquisición de Hyperplane, especializada en modelos para servicios financieros personalizados, el 31 de julio de 2024. En noviembre de 2025 anunció la [incorporación del equipo de dex Labs](https://international.nubank.com.br/es/compania/nubank-contrata-talentos-de-dex-labs-y-refuerza-su-estrategia-de-datos-e-ia/), con experiencia en infraestructura y tratamiento de datos. Se puede documentar una sucesión de decisiones sobre capacidades sin asignar a esta conexión el coste de todas ellas.
+
+La cuenta de intangibles desarrollados internamente registra altas por 285,7 millones de dólares en 2025. En el mismo año hubo bajas de 55,7 millones, amortización de 62,5 y un efecto positivo por diferencias de cambio de 64,6. El saldo neto pasó de unos 259,8 a 492 millones. Confundir el aumento del saldo con gasto en IA incluiría hasta el movimiento de las divisas.
+
+En gastos de atención y operaciones, Nu comunicó 651,8 millones de dólares en 2025 frente a 604,6 millones el año anterior. El detalle incluye emisión de tarjetas, análisis de crédito, cobro e infraestructura. Para calcular el coste de contestar una pregunta sobre permisos necesitaría separar el tiempo del equipo que la resuelve de los gastos que el banco seguiría teniendo aunque mañana dejara de ofrecer la conexión.
+
 ## Dos permisos para dos decisiones
 
 El banco distingue las consultas de datos de las solicitudes de pago. El cliente puede habilitar una función, la otra o ambas. En el caso de las consultas, el permiso abarca el conjunto de datos descrito en el anexo. Incluye saldos, movimientos, límites de crédito y facturas. El banco indica que no exige una nueva aprobación del cliente para cada consulta durante la conexión. [Datos disponibles](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=12) y [elección de permisos](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=13).
@@ -61,6 +73,12 @@ Para el pago asistido por Pix, el anexo describe un flujo distinto. El agente pu
 
 La diferencia se ve al volver al ejemplo del taxi. Consultar cargos anteriores para sumarlos entra en el ámbito de lectura. Pagar un nuevo trayecto a un establecimiento requiere otra decisión. Antes de conectar el asistente, comprobaría si una persona que solo pretende sumar gastos entiende qué otra información queda al alcance del permiso de consulta.
 
+La decisión de producto tiene un coste de oportunidad. [Nubank ya explica cómo iniciar un Pix por audio en su propia aplicación](https://www.blog.nubank.com.br/pix-por-audio-mensagem/). Si el usuario regresa a ella para aprobarlo, parte de la experiencia se repite en ambos recorridos. La mayor ventaja de empezar fuera puede aparecer antes, cuando el cliente elige una compra y necesita reunir la información de la tienda con la de su cuenta.
+
+Para saberlo probaría una compra ordinaria y otra en la que hay que volver al comercio a corregir el pedido. Cronometraría desde la cesta definitiva hasta que el comprador puede enseñar el justificante. En la segunda anotaría cuántas veces tuvo que volver a explicar qué producto quería. El beneficio para el banco depende de que esas idas y vueltas produzcan ventas adicionales o reduzcan ayuda pagada.
+
+Para la lectura hay un competidor distinto. [Itaú muestra cómo preguntar dentro del banco por los propios gastos](https://feito-itau.cloud.itau.com.br/iai-inteligencia-artificial-conversa-entender-dinheiro/). A un usuario que solo desea sumar taxis quizá le baste esa respuesta. Al que prepara un informe de viaje con citas de calendario y recibos de hotel puede interesarle un asistente externo. La comparación debe incluir el precio de verificar y retirar cada permiso al terminar el viaje.
+
 ## El alcance cambia según el conector
 
 La [guía de Nubank para conectar asistentes](https://nu-mcp.nubank.com.br/) delimita funciones por producto. En particular, describe para el conector oficial de Muse el inicio de compras por Pix en tiendas digitales con aprobación en la aplicación del banco. Esa descripción concreta no se puede trasladar automáticamente a cualquier proveedor que aparece en las condiciones generales.
@@ -68,6 +86,10 @@ La [guía de Nubank para conectar asistentes](https://nu-mcp.nubank.com.br/) del
 Para el equipo de atención prepararía una tabla de pruebas por proveedor, versión y fecha. En una columna anotaría qué permite el acuerdo y en otra qué opción vio realmente el usuario. Una persona puede tener acceso a la consulta de movimientos en una herramienta y encontrar solo la preparación de una compra en otra. La diferencia importa al explicar qué registros quedan disponibles para revisar una incidencia.
 
 En cada versión repetiría una cancelación antes de la aprobación. El comprobante del banco y el estado del pedido en la tienda tendrían que poder conciliarse incluso si el cliente ya cerró la conversación. Mediría el tiempo que requiere hacerlo sin solicitar al usuario una transcripción completa.
+
+La prueba que más me interesa empieza cuando la aplicación cambia de versión. Un cliente pudo aceptar la lectura para consultar su tarjeta meses antes de que el proveedor incorporara la preparación de compras. Le mostraría la nueva función y le pediría explicar qué puede hacer hoy sin otra autorización. La respuesta debe poder verificarse en el estado que muestra el banco para esa conexión.
+
+Para un usuario con dos agentes conectados haría la misma pregunta después de retirar solo uno. Si se desconecta el que preparaba el pago y permanece el que lee los movimientos, el segundo podría seguir encontrando el cargo una vez contabilizado. Para explicar esa aparente contradicción, atención necesita ver la identidad del proveedor, el alcance concedido y el instante de cada cambio.
 
 ## Qué se puede comprobar después de desconectar
 
@@ -81,9 +103,21 @@ Haría una prueba de comprensión con extractos ficticios. Antes de explicar los
 
 Imaginemos que de cien participantes noventa entienden que el acceso termina en ese momento, pero solo sesenta de esos noventa saben que el proveedor puede conservar datos anteriores. El resultado relevante para este ejercicio sería que sesenta de cien comprendieron las dos consecuencias. ¿Mejoraría esa cifra si la aplicación explicara el destino de los datos antes de la primera consulta?
 
+El siguiente ejemplo conserva deliberadamente una copia en el proveedor. Cambia el gasto neto de la cuenta después de la retirada para que se pueda reconocer de qué día procede la información. No se consultan cuentas reales.
+
+{{ include_html("snippets/analisis-de-empresas/latam/nubank/decision.html", anim_shell="on") }}
+
+Una prueba hecha solo el martes podría terminar con una conclusión equivocada. El asistente recuerda ochenta y el banco muestra ochenta. Para distinguir una lectura nueva de un cálculo antiguo cambiaría un movimiento en el entorno de prueba y pediría al banco la hora de la última consulta completada. Al proveedor le pediría la fecha de la información utilizada para contestar.
+
 ## La autorización que deja un rastro
 
 La prueba de compra comunicada por [Santander Chile](https://banco.santander.cl/saladecomunicacion/noticias/negocios/detalles/santander-y-visa-completan-en-latinoamerica-los-primeros-pagos-gestionados-integramente-por-agentes-de-ia) permite separar lo que el cliente pidió de lo que terminó pagando. Para el acceso a movimientos en Nubank hay un paso previo. La persona puede haber autorizado una consulta y olvidarse de cerrar el acceso después. Reconstruiría qué proveedor recibió el permiso, cuándo terminó y qué información explica el banco sobre las solicitudes anteriores.
+
+En banca de empresas, [BTG Pactual indica cómo revocar el consentimiento](https://developers.empresas.btgpactual.com/docs/IA/MCP/seguran%C3%A7a-e-boas-pr%C3%A1ticas) desde su sistema de identidad. Compararía la facilidad para encontrar esa acción en ambas entidades. Un responsable de tesorería puede necesitar mostrar a un auditor que retiró el acceso a un colaborador. Un particular puede necesitar explicar al servicio de atención por qué sigue viendo un saldo antiguo. Los dos requieren fechas y nombres inequívocos.
+
+Haría una prueba de entrega entre empresas. Al banco llegaría una consulta sobre una cifra guardada y al proveedor una duda sobre si el permiso sigue activo. Contaría cuántos contactos hacen falta para que cada cuestión termine donde se puede resolver. En la primera conversación bastaría una referencia que ambas partes puedan reconocer sin que el cliente tenga que volver a enviar el extracto.
+
+En el recibo de retirada separaría la última consulta completada y la hora efectiva de desconexión. Una petición pudo salir antes de la retirada y dar lugar a una respuesta visible después. Para investigar el intervalo pediría las horas de solicitud, autorización, entrega al proveedor y presentación al usuario. El reloj del teléfono por sí solo difícilmente permite ordenar esos hechos.
 
 ## Qué cambia al entregar un comprobante
 
@@ -93,11 +127,33 @@ Compararía el mensaje habitual de desconexión con un comprobante que identifiq
 
 Con dos mil consultas se conservan 8.000 reales. Si quinientas se trasladan al proveedor a igual coste, desaparece la ganancia conjunta aunque el banco siga mostrando un ahorro. Separaría el coste de cada empresa del esfuerzo que sigue haciendo el cliente.
 
+### Lo que cuesta seguir siendo la cuenta principal
+
+La estrategia de Nu puede compensar una parte de ese trabajo si el cliente elige su cuenta como referencia habitual al preguntar por dinero. Lo comprobaría con una medida más exigente que abrir el permiso. Seguiría los ingresos recurrentes que recibe la cuenta, los pagos que salen de ella y la proporción de las semanas en que se utiliza para ambas cosas.
+
+Hay un sesgo evidente. Quien ya cobra la nómina en Nubank y paga casi todo con su tarjeta tiene más razones para conectar la cuenta que quien solo la usa de viaje. Compararía clientes con patrones anteriores similares a los que se ofreció la función en semanas diferentes. Incluiría a quienes rechazaron el acceso para medir el efecto comercial de la oferta completa.
+
+En una simulación con diez mil invitaciones, supongamos que cuatro mil personas prueban el servicio y dos mil lo utilizan de nuevo al mes siguiente. Un coste mensual de integración y soporte de 30.000 reales equivale a tres por invitado y a quince por usuario recurrente. Usar uno u otro divisor cambia la exigencia de margen que presentaríamos a dirección.
+
+Si solo quinientas de esas dos mil personas cambian realmente su actividad bancaria, cada una tendría que aportar sesenta reales adicionales al mes para cubrir aquella factura por sí sola. El umbral sería menor si también cayera el coste de servicio del resto. Para contarlo pediría evidencia de llamadas evitadas y deduciría las consultas que el banco deba atender sobre permisos y respuestas antiguas.
+
 ## La respuesta que sigue apareciendo
 
 En una demostración con cuentas ficticias mostraría primero una respuesta guardada y después una petición nueva. El equipo de producto contrastaría las marcas de tiempo con el registro del banco. Que un dato antiguo siga en pantalla merece una explicación distinta de que se haya obtenido otro después de revocar el permiso.
 
+Incluiría a un cliente que vuelve a autorizar al mismo proveedor tras dos semanas. Al recuperar el historial, el proveedor podría combinar una cifra antigua y otra nueva en una sola frase. La prueba consiste en poder identificar qué consulta respalda cada importe y si ambos cubren las mismas fechas. Volver a conectar puede renovar el acceso sin actualizar cada respuesta guardada.
+
+También comprobaría las instrucciones que se muestran al usuario que quiere retirar los datos que entregó. El banco puede acreditar el cierre de su conexión. Para el tratamiento de la copia que quedó fuera, el cliente necesita saber a qué proveedor dirigirse y qué identificador puede facilitarle. Mediría el tiempo hasta recibir una respuesta que permita entender el estado de cada copia.
+
+El caso más difícil de explicar es el de una respuesta guardada que el usuario compartió con otra persona. Al organizar un viaje, alguien puede enviar al grupo el cálculo de los taxis del lunes. Aunque el banco cierre la conexión el martes y el proveedor borre el original el miércoles, ese resumen puede seguir formando parte de la liquidación entre amigos.
+
+En una prueba de diseño ofrecería una opción de compartir solo el total, con fecha y moneda, y otra de abrir el detalle para revisarlo dentro de la aplicación. Observaría qué eligen los viajeros y cuántos entienden que el destinatario conserva su propia copia de un mensaje. Esa decisión de interfaz puede ahorrar más consultas de privacidad que ampliar el texto de la pantalla inicial.
+
 ## El usuario que vuelve al mes siguiente
+
+La siguiente inversión dependería de dónde se concentren los problemas. Si los usuarios entienden la retirada pero reciben cifras antiguas sin fecha, pediría al proveedor fechar las respuestas antes de ofrecer más categorías de datos. Si la confusión empieza en la pantalla de permisos, simplificaría la selección y probaría la comprensión con personas que nunca hayan utilizado un asistente financiero.
+
+Una lectura nueva atendida después de una retirada ya efectiva justificaría aislar esa conexión mientras se determina el alcance. Una respuesta histórica correctamente fechada merece una explicación distinta. La diferencia se puede investigar examinando los registros de ambas empresas. Por eso reservaría parte del presupuesto de lanzamiento para que atención pueda resolver la primera reclamación sin tener que improvisar un intercambio de documentos.
 
 Repetiría la prueba cuando la persona decide conectar otra aplicación. Comprobaría si distingue las relaciones activas de las antiguas y si puede atribuir cada respuesta a su proveedor. El éxito de una desconexión incluye saber qué relación permanece abierta.
 

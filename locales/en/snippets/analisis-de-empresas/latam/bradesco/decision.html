@@ -1,0 +1,40 @@
+<div class="bradesco-decision" data-demo="bradesco-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.bradesco-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.said {padding:.6rem .8rem;border-radius:.9rem .9rem .9rem .05rem;margin:.5rem 1rem .5rem 0;background:var(--bg)}
+.amount{margin:.65rem 0;padding:.6rem;border-left:4px solid var(--b)}
+.amount b{font-size:1.26rem;color:var(--a);display:block}
+.amount.pending{border-left-color:var(--c)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .bradesco-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Half a correction</h3>
+<p>“Prepare a fifteen-real Pix for Rosa.” Pick the end of the sentence and check the amount that should appear before asking for authorisation.</p>
+<fieldset><legend>End of sentence</legend>
+<label><input type="radio" name="bradesco-decision" value="0" checked><span>Stop there</span></label>
+<label><input type="radio" name="bradesco-decision" value="1"><span>“Sorry…”</span></label>
+<label><input type="radio" name="bradesco-decision" value="2"><span>“Sorry, fifty”</span></label>
+<div class="case case0"><div class="said">Fifteen for Rosa.</div>
+<div class="amount">Rosa<b>BRL 15</b>Review the draft.</div></div>
+<div class="case case1"><div class="said">Fifteen for Rosa, sorry…</div>
+<div class="amount pending">Rosa<b>Amount missing</b>How much would you like to send?</div></div>
+<div class="case case2"><div class="said">Fifteen for Rosa, sorry, fifty.</div>
+<div class="amount">Rosa<b>BRL 50</b>Check the updated amount.</div></div>
+</fieldset>
+<p class="source">Proposed 5sigmas test. Fictional examples with no payment execution.</p></div>

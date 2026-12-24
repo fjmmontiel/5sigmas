@@ -1,0 +1,40 @@
+<div class="btg-pactual-decision" data-demo="btg-pactual-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.btg-pactual-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.ledger{margin:.65rem 0;background:var(--bg);padding:.5rem;font-size:.81rem}
+.ledger div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem;padding:.28rem .14rem}
+.ledger div:last-child{border-top:1px solid currentColor;font-weight:bold}
+.ledger .back{border-left:3px solid var(--b);padding-left:.5rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .btg-pactual-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>El extracto a las cinco</h3>
+<p>Dos recibos de 100 reales. Uno ya está liquidado. En el otro ha habido un débito. Avanza hasta el cierre para ver si el proveedor sigue pendiente.</p>
+<fieldset><legend>Hora de consulta</legend>
+<label><input type="radio" name="btg-pactual-decision" value="0" checked><span>15.00</span></label>
+<label><input type="radio" name="btg-pactual-decision" value="1"><span>16.00</span></label>
+<label><input type="radio" name="btg-pactual-decision" value="2"><span>17.00</span></label>
+<div class="case case0"><div class="ledger"><div>Pago de A<b>−100</b></div><div>Débito de B<b>−100</b></div><div>Cambio de saldo<b>BRL −200</b></div></div>
+B espera conciliación.</div>
+<div class="case case1"><div class="ledger"><div>Pago de A<b>−100</b></div><div>Débito de B<b>−100</b></div><div class="back">Reversión de B<b>+100</b></div><div>Cambio de saldo<b>BRL −100</b></div></div>
+Se devuelve el dinero de B. El proveedor sigue sin cobrar.</div>
+<div class="case case2"><div class="ledger"><div>Pago de A<b>−100</b></div><div>Débito de B<b>−100</b></div><div class="back">Reversión de B<b>+100</b></div><div>Pago final de B<b>−100</b></div><div>Cambio de saldo<b>BRL −200</b></div></div>
+B queda liquidado tras comprobar el primer intento.</div>
+</fieldset>
+<p class="source">Ejemplo ficticio de 5sigmas. Signos desde la cuenta de la empresa. Un abono por reversión devuelve el dinero al pagador.</p></div>

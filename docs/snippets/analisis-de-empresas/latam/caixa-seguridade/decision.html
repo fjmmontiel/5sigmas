@@ -1,0 +1,40 @@
+<div class="caixa-seguridade-decision" data-demo="caixa-seguridade-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.caixa-seguridade-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:.6rem 0;text-align:center}
+.checklist div{padding:.51rem .2rem;background:var(--bg);font-size:.77rem;border-bottom:3px solid var(--b)}
+.checklist div:first-child{grid-column:span 2}
+.checklist div.miss{border:2px dashed var(--c);color:var(--c);background:transparent;font-weight:bold}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .caixa-seguridade-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Dos familias de documentos</h3>
+<p>Imagina dos beneficiarios. Cada uno entrega su identidad y su cuenta. Ambos dependen de un certificado común. Retira un documento y comprueba qué expediente está completo.</p>
+<fieldset><legend>Falta</legend>
+<label><input type="radio" name="caixa-seguridade-decision" value="0" checked><span>Cuenta de Ana</span></label>
+<label><input type="radio" name="caixa-seguridade-decision" value="1"><span>Certificado</span></label>
+<label><input type="radio" name="caixa-seguridade-decision" value="2"><span>Nada</span></label>
+<div class="case case0"><div class="checklist"><div>Certificado común · OK</div><div>Identidad de Ana · OK</div><div>Identidad de Leo · OK</div><div class="miss">Cuenta de Ana · Falta</div><div>Cuenta de Leo · OK</div></div>
+<strong>Solo Leo tiene todo listo.</strong></div>
+<div class="case case1"><div class="checklist"><div class="miss">Certificado común · Falta</div><div>Identidad de Ana · OK</div><div>Identidad de Leo · OK</div><div>Cuenta de Ana · OK</div><div>Cuenta de Leo · OK</div></div>
+<strong>Ambos esperan el certificado.</strong></div>
+<div class="case case2"><div class="checklist"><div>Certificado común · OK</div><div>Identidad de Ana · OK</div><div>Identidad de Leo · OK</div><div>Cuenta de Ana · OK</div><div>Cuenta de Leo · OK</div></div>
+<strong>Dos expedientes completos.</strong></div>
+</fieldset>
+<p class="source">Caso ficticio de 5sigmas. Se comprueba la documentación. La decisión de pago es posterior.</p></div>
