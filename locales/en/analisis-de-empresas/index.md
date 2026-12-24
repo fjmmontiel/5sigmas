@@ -4,7 +4,7 @@ description: "In-depth analysis of corporate AI strategies, with charts, public 
 lang: en
 seo_title: How companies use AI across global markets
 date: 2026-11-08
-date_modified: 2026-12-23
+date_modified: 2026-12-24
 template: company-catalogue.html
 hide:
   - navigation
@@ -13,12 +13,69 @@ hide:
 
 <div class="s5-landing company-catalogue" markdown="1">
 
-<header class="company-intro">
-  <div>
-    <h1 id="company-analysis">Company Analysis</h1>
-    <p>How companies use AI, which decisions it changes and what results the evidence supports.</p>
-  </div>
-  <nav class="company-markets" aria-labelledby="company-markets">
+<header class="impact-title">
+  <h1 id="company-analysis">Company Analysis</h1>
+  <a href="#company-directory">Browse all 232 companies ↓</a>
+</header>
+
+<section markdown="1" class="impact" id="ai-impact-index" aria-labelledby="impact-title" data-language="en" hidden>
+
+<div class="impact-heading">
+<div>
+<h2 id="impact-title">5sigmas AI Impact Index</h2>
+<p>Which companies show measurable results from AI?</p>
+</div>
+<a href="#impact-method">How we score ↓</a>
+</div>
+
+<div class="impact-stage">
+
+<div class="impact-map">
+
+<div class="impact-map-title">World atlas <button type="button" data-world aria-pressed="true">Worldwide</button></div>
+
+<div class="impact-world" role="group" aria-label="Filter by market"></div>
+<p>Markers represent market selections. A company can appear in more than one.</p>
+</div>
+
+<div class="impact-lead" aria-live="polite"></div>
+</div>
+
+<div class="impact-tools">
+<label>Market<select data-market><option value="">Worldwide</option></select></label>
+<label>Sector<select data-industry><option value="">All sectors</option></select></label>
+<label>Find a company<input type="search" autocomplete="off" placeholder="Company name"></label>
+<button type="button" data-reset>Reset</button>
+</div>
+
+<div class="impact-heading" id="impact-ranking">
+<h3>Ranking</h3>
+<span role="status"></span>
+</div>
+
+<div class="impact-rows"></div>
+
+<div class="impact-pages">
+<button type="button" data-prev>← Previous</button>
+<span></span>
+<button type="button" data-next>Next →</button>
+</div>
+<details id="impact-method">
+<summary>Methodology and coverage</summary>
+<p>First edition, 24 December 2026. We checked one case per company against original sources for the 202 companies in our 23 December snapshot. The 30 later additions remain in the directory without a score. The S&amp;P 500, Europe, Asia, APAC and LATAM selections are partial. Asia and APAC share entries. Markets do not indicate where projects took place.</p>
+<p>The score measures published evidence for the selected case. An improvement reported by a company or vendor may reflect other changes. An association does not establish causality. Scores do not estimate investment returns.</p>
+<ol>
+<li>Outcome (0–4). Plan, described capability, activity or estimate, operational result or association, quantified change in the assisted task.</li>
+<li>Comparison (0–3). No applicable comparison, change with no clear baseline, named alternative, values for both groups or detailed comparison periods.</li>
+<li>Use (0–2). No documented use, limited test, live operation.</li>
+<li>Measurement (0–1). One point for a sample, quantified coverage, observation period or quality check.</li>
+</ol>
+<p>We add the four scores. For equal totals we compare the criteria in the order above. Identical profiles share a rank. Market and sector filters recalculate ranks. Name searches preserve positions within the selection.</p>
+<p>Map data · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></p>
+</details>
+</section>
+
+<nav class="company-markets" aria-labelledby="company-markets">
     <h2 id="company-markets">Markets</h2>
     <a href="#ibex-35-company-analyses">
       <strong>IBEX 35</strong>
@@ -31,7 +88,6 @@ hide:
     <a href="#mercado-asia"><strong>Asia</strong><small>Asian companies</small><span class="company-arrow" aria-hidden="true">↓</span></a>
     <a href="#mercado-latam"><strong>LATAM</strong><small>Latin America</small><span class="company-arrow" aria-hidden="true">↓</span></a>
   </nav>
-</header>
 
 <section class="company-directory" aria-labelledby="company-directory" markdown="1">
 
