@@ -22,7 +22,7 @@ A supplier offers to ship two aircraft parts early. The warehouse holds twelve u
 
 That two-part warehouse is imaginary. Brazilian manufacturer [Embraer and Aquarela Analytics](https://www.embraer.com/media-center/en?detail=23600&mediatype=NEWS) spent ten months assessing more than two terabytes of information to integrate supply chain data. In December 2025 Embraer described Smart Planning, a dashboard that uses a predictive model to anticipate material shortages and surpluses and inform purchasing.
 
-Timing matters as much as quantity
+## Timing matters as much as quantity
 
 The bill of materials says what a particular model and configuration require. The assembly schedule adds when it is needed. Two identical items in stock may be reserved for different customers’ orders. A third may be at the receiving dock awaiting document checks.
 
@@ -34,7 +34,7 @@ There is a limit to what the buyer can resolve. If both kits also need a third p
 
 {{ include_html("snippets/analisis-de-empresas/latam/embraer/tercera.html", anim_shell="on") }}
 
-The express freight test
+## The express freight test
 
 Suppose expedited freight costs 1,200 dollars and avoiding one day of delay on the batch saves 800 dollars of variable costs. Recover one day and the decision costs 400 dollars. Recover two and it saves 400. A single day flips the outcome. The calculation still needs evidence that resources can actually be reassigned.
 
@@ -42,7 +42,7 @@ Suppose expedited freight costs 1,200 dollars and avoiding one day of delay on t
 
 To evaluate the forecast I would reconstruct the purchasing plan available each Monday. I would hide subsequent changes, including actual receipt dates. I would compare alerts with the team’s decisions and also record expedited shipments that ended up sitting in the warehouse.
 
-The scale of Embraer
+## The scale of Embraer
 
 Embraer [delivered 244 aircraft in 2025](https://www.embraer.com/media/4i2hiv1w/release_earnings_4q25_eng.pdf#page=5), up from 206 in 2024. The 2025 deliveries included 155 executive jets, 78 commercial aircraft and 11 defence aircraft. The fourth quarter accounted for 91 deliveries. The purchasing schedule has to accommodate both that concentration and differences in configuration.
 

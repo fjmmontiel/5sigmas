@@ -1493,3 +1493,18 @@ a.scat-card[data-series-slug]:hover {
   color: #111 !important;
   background-color: #26a69a;
 }
+
+/* Keep the privacy choice above company reports, clear of their diagrams. */
+body:has([data-s5-inline-video-player] source[src*="/company-video/"]) {
+  &:has(> #s5-measurement-privacy:not([hidden])) > .md-container {
+    order: 1;
+  }
+
+  & > #s5-measurement-privacy {
+    position: static;
+    align-self: center;
+    width: calc(100% - 1.5rem);
+    margin: .75rem auto;
+    scroll-margin-top: 5rem;
+  }
+}

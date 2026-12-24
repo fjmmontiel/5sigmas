@@ -22,7 +22,7 @@ The number 50 is perfectly legible in a photograph of a balance sheet. The probl
 
 This hypothetical case illustrates a real task at Postal Savings Bank of China, or PSBC. In the [risk section of its 2025 report](https://www.psbc.com/en/investor_relations/finance/financial_reports/202604/P020260415322721338496.pdf#page=138) the bank describes a model combining images and text to review small business financial statements. It looks for signs of operating risk during credit assessment. The photograph suggests a practical question. What evidence would an analyst need to check the result?
 
-Behind the 92% figure
+## Behind the 92% figure
 
 Elsewhere PSBC describes a [document review hub](https://www.psbc.com/en/investor_relations/finance/financial_reports/202604/P020260415322721338496.pdf#page=114) supporting more than twenty internal applications. It reports roughly 98% accuracy in image classification and 92% in extracting key information. One task identifies the kind of document. The other has to recover its contents.
 
@@ -34,7 +34,7 @@ Consider ten files with ten fields each and eight mistakes overall. Concentrate 
 
 {{ include_html("snippets/analisis-de-empresas/apac/postal-savings-bank-of-china/carpetas.html", anim_shell="on") }}
 
-Who goes back to the original
+## Who goes back to the original
 
 There is a second distribution problem. Getting an address abbreviation wrong may prompt a phone call. Confusing consolidated debt with company-only debt can change the assessment. To prioritise reviews I would count how often a correction changes the credit recommendation and in which direction.
 
@@ -44,7 +44,7 @@ I would put the figure, unit, date and prior-year column together on the analyst
 
 In a shift covering one hundred files, saving two minutes of transcription per file frees 200 minutes. If thirty need six extra minutes of checking, twenty minutes remain. Four additional reviews are enough to exhaust the balance. This calculation excludes integration costs and the customer’s time if a new copy is requested.
 
-Scale and the limits of the evidence
+## Scale and the limits of the evidence
 
 PSBC ended 2025 with [9.65 trillion yuan in customer loans and 18.68 trillion in assets](https://www.psbc.com/cn/gyyc/ycfm/ycdt/202603/t20260330_408907.html). Those are bank-wide figures. Valuing the model requires a much smaller number, the small business applications passing through this review. The loan book includes older transactions and other segments.
 
