@@ -4,7 +4,7 @@ seo_title: MediaTek · The chip still waiting for review
 description: MediaTek reported a 30% productivity gain on two-nanometre designs. Which parts of the work change when GPUs speed up simulation?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -42,6 +42,10 @@ MediaTek says its analogue design and layout teams adopted Cadence Virtuoso Stud
 
 The sixfold maximum refers to simulation performance on that hardware. The 30% productivity figure covers the combined adoption. Isolating each contribution would require repeating the same design with and without automation on fixed hardware, then changing the hardware alone.
 
+There are two ways to finish a test batch earlier. [The Spectre X product sheet](https://www.cadence.com/en_US/home/tools/custom-ic-analog-rf-design/circuit-simulation/spectre-x-simulator.html) focuses on simulating large circuits to the required accuracy. Another vendor, [Synopsys, describes identifying redundant tests](https://www.synopsys.com/ai/ai-powered-eda/vso-ai.html) in digital verification. The first approach changes the resources or time needed to run a test. The second changes which tests run. These are distinct design stages. The Synopsys example raises a coverage question without implying MediaTek uses that product.
+
+I would budget separately for rerunning a simulation and expanding the conditions explored. If a run falls from six hours to one and an engineer spends the window testing six combinations of temperature and voltage, the launch date may stay put. Value could emerge if an extra combination surfaces a case that requires a design change while there is still time. I would request the history of those decisions alongside compute usage.
+
 ## The ten-hour calculation
 
 Imagine ten consecutive hours of work. Three go to simulation and seven to preparing cases, reviewing results and correcting the circuit. Cutting simulation from three hours to half an hour brings the whole job down to seven and a half hours. Duration falls 25%. With identical jobs waiting and no idle time, hourly capacity would rise by a third.
@@ -57,3 +61,23 @@ Suppose twelve results arrive in one shift and the team can review eight. Four r
 {{ include_html("snippets/analisis-de-empresas/apac/mediatek/cola.html", anim_shell="on") }}
 
 The next metric I would ask for is elapsed time from a design change to an engineer accepting or rejecting it at the same test coverage. How many more decisions fit before the foundry deadline?
+
+## When simulation finishes while the reviewer sleeps
+
+At [SK hynix](https://news.skhynix.com/en/sk-hynix-vp-seungyong-doh-awarded-bronze-tower-order-of-industrial-service-merit/) material movement must line up with receiving tools. At MediaTek a result travels from simulation to an engineer. If both runs finish overnight and review starts at nine, the faster version can free GPU capacity without bringing forward a decision.
+
+## The cost of launching another check
+
+A faster simulation opens more combinations. I would compare one project holding coverage constant with another spending all available time on edge cases. The former can cancel rented capacity. The latter buys information on defects otherwise reaching later review.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mediatek/contraste-economico.html", anim_shell="on") }}
+
+At 260 blocks the surplus is $36,000. Reinvesting a hundred in coverage leaves direct savings $24,000 short of paying for the environment. The project report would need to explain which additional defects those hundred blocks caught.
+
+## The version design receives
+
+I would log design version at launch and review. A valid result for the previous revision can become obsolete before anyone reads it. Verification leads would distinguish timely cancellations, useful results and reruns caused by changed dependencies.
+
+## The delivery that sets the schedule
+
+For the next design I would reserve a week with the same test suite and guaranteed reviewer access. If that reveals a schedule gain missing before, I would compare reorganising shifts with hiring more compute.

@@ -4,7 +4,7 @@ seo_title: YPF · ¿A qué hora se enteró el ingeniero?
 description: YPF y Corva conectan especialistas con equipos de campo. Un ejemplo calcula cuánto tiempo se gana al detectar una desviación antes.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -64,3 +64,37 @@ Si se reduce a dos minutos la espera inicial y el resto se mantiene, el tiempo t
 {{ include_html("snippets/analisis-de-empresas/latam/ypf/ahorro.html", anim_shell="on") }}
 
 Compararía tramos de pozos de geología y profundidad parecidas. Separaría los casos donde cambió la decisión de aquellos donde el ingeniero confirmó el plan anterior. ¿Cuánto tiempo de equipo parado se evitó en cada grupo?
+
+## La experiencia del pozo anterior
+
+La comparación con pozos cercanos descrita en el caso de [Sinopec](https://jhof.sinopec.com/jhof/news/mtjj/2026/6/I1519033101714456577.shtml) ofrece una manera de interrogar la recomendación. Recomponer el historial con todas las perforaciones conocidas hoy sería fácil. Para evaluar la decisión original retiraría las que todavía no existían y fecharía las interpretaciones disponibles al comenzar el turno.
+
+## El precio de reservar un especialista
+
+La central de apoyo puede atender varias operaciones a la vez. La decisión económica es si ampliar cobertura durante las horas en que coinciden consultas. El ejemplo valora solo la espera contractual que se evita al contar antes con una revisión cualificada. Las decisiones operativas permanecen en manos del personal responsable.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ypf/contraste-economico.html", anim_shell="on") }}
+
+Treinta horas dejan 24.000 dólares de margen. Si ocho coinciden con otro trabajo que impedía continuar igualmente, las 22 restantes aportan 88.000 y faltan 8.000. La hora en la pantalla y la hora facturada pueden contar historias distintas.
+
+## Quién recibe el aviso al cambiar el turno
+
+Conservaría el momento de detección y el de aceptación por la persona responsable. Durante el relevo comprobaría si una consulta entró dos veces en la cola o quedó sin destinatario. El coordinador reconciliaría esos episodios con el parte de campo antes de atribuir una reducción de espera a la plataforma.
+
+## La consulta que no necesita una pantalla nueva
+
+Una instrucción repetida puede resolverse mejor actualizando la documentación de trabajo. Separaría las consultas que exigen interpretar datos recientes de las que solo requieren localizar una referencia aprobada. En las segundas compararía primero un índice común con el servicio especializado.
+
+## Dos pozos que preguntan a la vez
+
+Presentaría la espera en horas de baja demanda y durante coincidencias entre equipos. Si el retraso aparece solo con dos consultas simultáneas, estudiaría la distribución de turnos antes de aumentar capacidad de procesamiento.
+
+## La próxima campaña de YPF
+
+El presupuesto distinguiría la conexión inicial con Corva del soporte por cada nuevo equipo. En la segunda campaña mediría las horas necesarias para integrar el historial y formar a los operadores. Esa parte del coste ayuda a decidir si extender el servicio a zonas con menor actividad.
+
+En su [memoria de sostenibilidad de 2024](https://sustentabilidad.ypf.com/assets/docs/es/YPF-Reporte-de-sustentabilidad-2024.pdf#page=115), YPF sitúa en Torre Madero una sala de control para el seguimiento en tiempo real. Menciona a Corva y también a Pywo Bot, un asistente virtual con IA. La distinción cambia el presupuesto. Una conexión más estable con el campo puede acelerar todas las consultas, incluidas las que nadie formula al asistente. Para medir qué aporta el segundo conservaría la misma conexión, los mismos datos y la misma vista de la operación en ambos grupos.
+
+[La explicación de YPF sobre geonavegación](https://desafiovacamuerta.ypf.com/proceso-de-extraccion.html) ayuda a entender qué viaja por esa conexión. La sala recibe la posición del trépano y las propiedades de la roca. Geología y perforación pueden necesitar datos distintos del mismo intervalo. Si la posición ya está disponible y el segundo registro llega más tarde, el primer mensaje puede adelantarse mucho a la primera interpretación que admita una decisión.
+
+Imaginemos dos expedientes históricos. En el primero la sala recibió los datos completos a las ocho y el especialista abrió la consulta a las ocho y veinte. En el segundo los recibió a las ocho y diecinueve y el especialista la abrió a la misma hora que el anterior. Un indicador que arranca a las ocho asigna veinte minutos de espera a ambos. El margen para mejorar la cola de especialistas es de veinte minutos en uno y de un minuto en el otro. Renovaría la herramienta de clasificación en función de esa segunda medida y llevaría el resto del retraso a la revisión del enlace.

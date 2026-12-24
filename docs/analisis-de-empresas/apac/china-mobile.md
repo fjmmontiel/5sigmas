@@ -4,7 +4,7 @@ seo_title: China Mobile · El coste de contar dos veces la misma avería
 description: China Mobile conecta los datos de las tiendas, el teléfono y los técnicos. Cómo comprobar si la IA evita una segunda llamada por la misma avería.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,10 @@ El 21 de julio de 2025 la empresa lanzó diez compromisos de servicio. A finales
 
 La diferencia se ve al volver al rúter. Si el técnico vuelve mañana y sustituye el cable roto, el caso acabará resuelto. El cliente ya necesitó dos llamadas. Y si las dos se registraron con códigos distintos, la segunda podría incluso figurar como una incidencia nueva. Una auditoría debería comprobar cómo se enlazan los expedientes antes de comparar equipos.
 
+En [su memoria de 2024](https://www.chinamobileltd.com/sc/ir/reports/sd2024_ashare.pdf#page=34), China Mobile explicaba que el 10080 recibía reclamaciones sobre problemas que habían quedado pendientes por otros canales, entre ellos el 10086 y las tiendas. También describía el uso de reconocimiento semántico sobre los partes de llamadas para detectar posibles discrepancias en la contratación. La primera vía deja una huella útil de problemas sin resolver. La segunda puede descubrir un desacuerdo antes de que el cliente decida reclamar.
+
+Esa diferencia cambia la lectura de una subida de reclamaciones. En una ciudad donde se adopta la detección anticipada podrían aflorar más casos durante el primer mes. Seguiría los expedientes por fecha de primera incidencia y contaría cuántos acaban necesitando una nueva intervención del cliente en los treinta días siguientes. Si aumentan las detecciones y disminuyen esas intervenciones, recortar la búsqueda por el mal resultado aparente del primer mes sería prematuro.
+
 ## La prueba que haríamos en la centralita
 
 Tomemos dos grupos de mil averías comparables, asignadas al azar. Ambos equipos ven las mismas órdenes de trabajo. Solo uno recibe el resumen automático. Contamos las líneas cuyos titulares vuelven a llamar por la misma avería en siete días y comprobamos con una muestra si la conexión se ha recuperado. Así distinguimos al cliente satisfecho del que ha dejado de insistir.
@@ -76,3 +80,25 @@ Tomemos dos grupos de mil averías comparables, asignadas al azar. Ambos equipos
 Imaginemos 180 líneas con una segunda llamada en un grupo y 150 en el otro. La diferencia serían 30 líneas por cada mil, tres puntos porcentuales. Si cada una hubiera generado una única llamada adicional de seis minutos, estarían en juego tres horas de atención. Con dedicar once segundos extra a revisar el resumen en cada una de las mil primeras llamadas se consumiría algo más de ese tiempo.
 
 Queda la visita a domicilio. Evitar una salida innecesaria podría justificar ese esfuerzo. Para saberlo, ¿cuántas órdenes duplicadas desaparecen y cuántos hogares recuperan la conexión antes?
+
+## El domicilio donde fallan dos servicios
+
+Las llamadas sobre una fuga que analiza [Sabesp](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) ilustran cómo varias personas pueden describir un solo incidente. En una red doméstica también ocurre lo contrario. Una avería de barrio y un router dañado pueden coincidir en la misma vivienda. Si el sistema une ambos partes por dirección y hora, cerrar el primero puede ocultar la reparación pendiente.
+
+## Lo que cuesta devolver al técnico
+
+Distinguiría tres estados en la agenda. Una reserva anulada antes de preparar la ruta deja un hueco aprovechable. Una cancelación con el técnico en camino ahorra únicamente el trabajo en domicilio. Si al final tiene que volver, se consumen dos desplazamientos. El presupuesto compara visitas completas realmente evitadas.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-mobile/contraste-economico.html", anim_shell="on") }}
+
+Con 340 visitas evitadas quedan 3.200 yuanes. Cuarenta desplazamientos adicionales al mismo coste agotan la ventaja. Revisaría el historial de domicilios durante un ciclo de facturación para encontrar esos regresos aunque el cliente haya usado otro canal.
+
+## Quién puede separar dos partes unidos
+
+El responsable de zona conservaría los dos identificadores originales y la razón para juntarlos. Desde soporte se podría reabrir uno sin reactivar toda la incidencia colectiva. Comprobaría la vuelta del servicio en una muestra de hogares que guardaron silencio. Los clientes que dejaron de llamar son los que menos información proporcionan al clasificador.
+
+## La decisión de ampliar la cobertura
+
+En barrios densos puede ocupar el hueco otro domicilio de la misma calle. En rutas rurales el ahorro depende más de evitar kilómetros que de ganar minutos. Para elegir la siguiente zona pediría el coste por orden resuelta y la distancia recorrida, separados por tipo de ruta.
+
+También mantendría un grupo separado para las llamadas que acceden directamente a una persona. [En 2023 China Mobile ya describía ese acceso para clientes mayores en el 10086](https://chinamobileltd.com/en/esg/sd/2023/05.pdf#page=4). Si la empresa amplía el acceso directo, el asistente puede quedarse con una mezcla de consultas más sencilla. Publicaría la evolución de ambas vías junto al resultado combinado, manteniendo en la cuenta a quienes no llegaron a hablar con el sistema automático.

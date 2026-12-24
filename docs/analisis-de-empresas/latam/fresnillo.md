@@ -4,7 +4,7 @@ seo_title: Fresnillo · ¿Quién responde al aviso en la cabina?
 description: Fresnillo usa IA para detectar microsueños en las minas de México. El tiempo entre la alerta y la respuesta permite evaluar su utilidad.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -63,6 +63,10 @@ Si cambian a la vez los turnos y la tecnología, ¿qué parte de la mejora se le
 
 {{ include_html("snippets/analisis-de-empresas/latam/fresnillo/horas.html", anim_shell="on") }}
 
+La cámara tiene historia. [En 2020 Fresnillo ya describía](https://www.fresnilloplc.com/media/iblirhnk/200421-fresnillo-ar2020-web.pdf#page=90) en una de sus minas el uso del sistema DSS de Caterpillar para enviar avisos a un centro de control. [En 2023 explicó](https://www.fresnilloplc.com/media/mumbsyvj/44314-fres-annual-report-2023-web.pdf#page=118) que en las minas a cielo abierto la alarma llegaba al conductor y al centro de control de vehículos, donde el personal de seguridad podía decidir un relevo. Por eso buscaría un periodo con cámara y capacidad de respuesta ya operativas para medir qué cambia al añadir la predicción al comienzo del turno.
+
+Empezaría por una comprobación documental. ¿Los nombres de las minas, los tipos de camión y la duración de los turnos coinciden en los tres informes? Sin un conjunto común de vehículos, una variación del número de avisos podría deberse a que se amplió la flota observada. Mantendría dos series, una para los vehículos comparables y otra para la cobertura de las nuevas incorporaciones.
+
 ## Las horas que la cámara pierde de vista
 
 Supongamos que en un turno de diez horas hay imágenes utilizables durante ocho. En el siguiente, el sistema obtiene imágenes utilizables durante las diez. Incluso con el mismo riesgo por hora, en el segundo turno habría un 25 % más de tiempo observado. Si al final del mes se comunican más alertas, parte del cambio podría proceder de una mejora en la cobertura.
@@ -86,3 +90,19 @@ Pediría además que la revisión de los resultados distinguiera los datos perso
 Una caída del número de avisos junto a una caída de la cobertura me impediría hablar de mejora. La señal más convincente sería una respuesta más rápida ante episodios comparables, con cobertura estable y sin concentrar la espera en el turno con menos personal.
 
 Compararía después rutas, cargas y turnos de duración similar. La prueba más exigente para la mina estaría en los avisos que más tardaron en atenderse. ¿Qué recurso faltaba esa noche y cómo cambió el siguiente turno?
+
+## El relevo empieza antes del aviso
+
+La vigilancia en vehículos de reparto de [Grupo Nutresa](https://www.tmluc.com/wp-content/uploads/2025/06/informe-de-sostenibilidad-2024-grupo-nutresa.pdf#page=119) y la de una cabina minera comparten el problema de medir exposición. Una ruta puede pasar cerca de varios puntos de relevo mientras otra permanece lejos del equipo de apoyo. Para comparar la respuesta distinguiría tiempo al volante, distancia y disponibilidad de personal habilitado en cada franja.
+
+## La cuenta de organizar las guardias
+
+Compararía dos formas de prestar la misma cobertura aprobada por el equipo de seguridad. Una concentra recursos en una base y otra distribuye relevos entre zonas. El ejemplo valora únicamente desplazamientos extraordinarios evitados con la segunda distribución. Las obligaciones de protección y las decisiones de seguridad se mantienen en ambos casos.
+
+{{ include_html("snippets/analisis-de-empresas/latam/fresnillo/contraste-economico.html", anim_shell="on") }}
+
+Con 315 viajes evitados quedan 15.000 dólares para cambios de coordinación. Si cada zona necesita mantener equipos duplicados por encima de esa cantidad, la distribución cuesta más aunque reduzca trayectos. El resultado económico no decide qué cobertura es aceptable.
+
+## El turno que termina sin registro
+
+El responsable de seguridad revisaría con los representantes de los trabajadores las horas sin señal y los casos sin cierre documentado. Compararía el registro del vehículo con la disponibilidad del equipo de respuesta. Mantendría separadas las interrupciones técnicas de la ausencia de eventos y evitaría evaluar a un conductor por el mero número de avisos.

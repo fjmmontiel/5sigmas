@@ -67,6 +67,10 @@ En 2025 Peñoles [invirtió 545 millones de dólares en activos fijos](https://w
 
 Seguiría cada número de serie desde su puesta en marcha hasta su retirada. En el [complejo metalúrgico](https://www.penoles.com.mx/nuestras-operaciones/metales.html) hay varios circuitos y productos. Si una orden beneficia a más de uno, asignaría el tiempo de reparación una sola vez y estimaría en cada línea qué parte de la producción se habría detenido. Un parte contable repetido en dos centros de coste no crea dos averías evitadas.
 
+[La memoria de 2024](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA24-ESPv2.pdf#page=65) ofrece una referencia anterior a la caída. En los módulos de electrólisis, Peñoles comunicó que la eficiencia media de corriente había pasado del 78 % al 83 %. En su explicación de los costes también mencionó precios eléctricos más competitivos. Dos fuerzas distintas podían abaratar la producción al mismo tiempo.
+
+Recalcularía la factura con el mismo precio por unidad de energía en ambos periodos y separaría las horas en que los módulos estaban disponibles. Una reparación puede devolver capacidad sin cambiar la eficiencia mientras el equipo funciona. Para reconocer el trabajo del equipo de mantenimiento preguntaría cuántas horas útiles recuperó y qué alimentación había disponible para aprovecharlas.
+
 ## Cuándo merece la pena parar antes
 
 Pensemos en una bomba cuya vibración cambia. El modelo señala una posible avería para el próximo turno. Antes de programar la intervención, mantenimiento debe saber si hay un repuesto, cuánto se tarda en instalarlo y si la línea puede seguir funcionando con otro equipo. El aviso tiene valor cuando llega con tiempo para cambiar alguna de esas decisiones.

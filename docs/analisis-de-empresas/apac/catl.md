@@ -4,7 +4,7 @@ seo_title: CATL · Siete candidatos entre más de 1.600 compuestos
 description: CATL eligió siete candidatos entre más de 1.600 compuestos. El coste de descartar materiales muestra cómo evaluar la IA en el laboratorio.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -53,6 +53,14 @@ La compañía destinó 22.100 millones de yuanes a investigación y desarrollo, 
 
 {{ include_html("snippets/analisis-de-empresas/apac/catl/investigacion.html", anim_shell="on") }}
 
+## Cuando un candidato compite en dos mercados
+
+En su [presentación de seis innovaciones de 2026](https://www.catl.com/en/news/6811.html), CATL reúne tecnologías de químicas diferentes. Para la tercera generación de Qilin comunica 280 Wh/kg a nivel de celda y la dirige a vehículos de autonomía elevada. En la misma presentación figura Naxtra, de ion sodio. El anuncio no establece que ninguno de los siete candidatos de la búsqueda posterior haya entrado en esos productos.
+
+Esa variedad cambia el criterio de selección. Para un fabricante que intenta reducir el peso del vehículo, un incremento de energía por kilo puede liberar espacio para otros componentes. Para un comprador que opera una instalación fija, el espacio y el peso tienen otro precio. El mismo material que pierde al ordenar por densidad podría volver a la lista al ordenar por coste durante la vida de uso. Publicaría qué objetivo se asignó a cada búsqueda y quién podía modificarlo.
+
+Un ejemplo numérico muestra la frontera de la comparación. A 280 Wh/kg, almacenar 70 kWh exigiría 250 kilos de celdas si se utilizara toda la capacidad nominal. La masa de la batería montada incluiría otros componentes. Si una propuesta ahorra cinco kilos de celdas y exige seis más de soporte, el comprador cargaría un kilo adicional. Pediría la lista de materiales del conjunto antes de poner precio al avance de laboratorio.
+
 ## Dos preguntas distintas para la IA
 
 La búsqueda que presentó Zeng combina experimentos virtuales y físicos. Al probar un material, el laboratorio produce datos con los que puede revisar la siguiente selección. CATL habla de más de un billón de datos de ensayo en su [descripción de octubre](https://www.catl.com/en/news/7044.html). Una medición individual es una unidad mucho más pequeña que un experimento completo.
@@ -68,3 +76,23 @@ Una forma de evaluar la selección sería reservar parte del tiempo de laborator
 {{ include_html("snippets/analisis-de-empresas/apac/catl/prueba.html", anim_shell="on") }}
 
 Mediría los días y el coste desde la propuesta inicial hasta que un prototipo repite el resultado en el laboratorio. Y mantendría abierta una segunda pregunta, que el anuncio de octubre deja sin contestar. ¿Cuántos de aquellos siete candidatos llegaron a una celda que se pueda fabricar en serie?
+
+## El candidato que nunca llegó al banco de pruebas
+
+El sistema de [Advantest](https://www.advantest.com/en/products/software-solutions/acs/ad/) permite volver a examinar un chip que ya existe. Al ordenar materiales antes de fabricar una celda, CATL se enfrenta a una dificultad distinta. El resultado más interesante puede pertenecer a un compuesto del que nunca habrá medición. La lista de finalistas por sí sola enseña muy poco sobre ese coste de oportunidad.
+
+## Qué vale liberar un banco de ensayos
+
+En una campaña con lista de espera, descartar una prueba puede adelantar la validación del siguiente proyecto. En otra con personal y equipo ya contratados, el ahorro inmediato puede limitarse a consumibles. El supuesto siguiente asigna valor únicamente al trabajo que se habría encargado fuera del laboratorio.
+
+{{ include_html("snippets/analisis-de-empresas/apac/catl/contraste-economico.html", anim_shell="on") }}
+
+El punto de equilibrio son treinta encargos. Con 36 se podrían financiar seis pruebas de control al mismo precio. Gastar todo ese margen en candidatos próximos al corte ayudaría a comprobar el orden de la lista, pero dejaría sin explorar las familias químicas a las que el modelo apenas concede opciones.
+
+## La muestra que escogería otro laboratorio
+
+Entregaría a otro equipo una parte del presupuesto de comprobación y los requisitos de producto, sin revelar la puntuación. Separaría los fallos de reproducibilidad de los materiales que funcionan en una celda y fracasan al integrarse en el producto. Si la selección independiente descubre una familia prometedora ausente de la lista, investigaría los datos de entrenamiento antes de endurecer el filtro.
+
+## Del prototipo al contrato
+
+Compras tendría que contrastar la disponibilidad de materia prima y la sensibilidad del margen a un proveedor único. Un compuesto ligeramente peor en el laboratorio puede llegar antes al cliente si se consigue de dos fabricantes y admite los equipos existentes. El resultado comercial se conocerá cuando una línea pueda repetir el rendimiento al coste pactado.

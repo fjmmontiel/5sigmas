@@ -4,7 +4,7 @@ seo_title: Coca-Cola FEMSA · ¿Vendió más o vendió antes?
 description: Coca-Cola FEMSA usa simulaciones con IA en Brasil, México y Colombia. ¿Cuánto volumen adicional queda una vez que termina la promoción?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,8 @@ Dividir los ingresos totales entre las cajas unidad arroja 66,22 pesos en 2024 y
 
 {{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/caja.html", anim_shell="on") }}
 
+Hay un ejemplo en [el desglose del tercer trimestre de 2025](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2025/coca-cola-femsa-resultados-3t25.pdf#page=15). México representó el 50 % del volumen y el 39 % de las transacciones según los porcentajes redondeados de la presentación. Al dividir ambas participaciones se obtiene un volumen por transacción cercano a 1,28 veces el promedio del grupo. Una campaña puede parecer mejor por cajas que por ocasiones de compra sencillamente por el peso de México en la muestra.
+
 ## El recorrido de una recomendación hasta el estante
 
 La [página 32 del informe integrado de 2025](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=32) da una pista sobre quién recibe la información. Al completar el despliegue de Juntos+ Advisor en México y Brasil, Coca-Cola FEMSA comunicó que había alcanzado al 72 % de su fuerza de ventas total. El vendedor puede usar la herramienta para decidir qué clientes visitar primero y qué productos revisar cuando está frente al estante.
@@ -60,6 +62,10 @@ La empresa describe una combinación de datos de transacciones y comportamiento 
 Ese 72 % exige cuidado. El denominador son los integrantes del equipo comercial. Desconocemos la proporción de ofertas que se recomendaron, se aceptaron, llegaron al estante y terminaron en una compra del consumidor. Cada paso reduce el conjunto de casos sobre el que se puede medir el siguiente.
 
 La cronología también ayuda. En ese informe la compañía situaba la llegada de Advisor a Colombia y Guatemala entre sus planes para 2026. En la página siguiente ya mencionaba Colombia al describir las simulaciones de promociones. Es posible trabajar en la selección de ofertas de un país antes de desplegar allí la herramienta de visitas. Tratar ambas iniciativas como un único lanzamiento borraría esa diferencia.
+
+[La presentación de Juntos+ para el comercio tradicional](https://coca-colafemsa.com/assets/files/boletines/2025/05112025-coca-cola-femsa-consolida-su-ecosistema-digital-omnicanal-vf.pdf#page=1) pone al tendero en el centro de la decisión. Es una razón para llevar dos cuentas. La embotelladora reconoce un pedido de cajas. El tendero acaba el día con efectivo, botellas en el refrigerador y quizá una parte de la compra pendiente de pago. Una propuesta puede mejorar la primera cuenta a costa del capital de trabajo de la segunda.
+
+Imaginemos que se entregan veinte cajas adicionales a crédito y al vencimiento quedan ocho en la tienda. A cien pesos de coste por caja, el comerciante aún tiene ochocientos pesos inmovilizados. Antes de repetir la oferta preguntaría si adelantó fondos propios, dejó de pedir otra referencia o consiguió ampliar el plazo. Cada respuesta cambia la rentabilidad de mantener la promoción durante otro ciclo.
 
 ## Qué le pides a una simulación
 
@@ -90,3 +96,19 @@ Antes de empezar acordaría qué decisión conserva el comercial y registraría 
 Llevaría las cuentas hasta que el inventario vuelva a un nivel habitual. Descontaría el margen que se perdió en otros formatos, el coste de visitar la tienda, el descuento y el coste de operar la herramienta. Si el primer pedido aumenta y los siguientes se reducen en la misma cantidad, la simulación habrá adelantado la demanda. Para ampliar su uso exigiría que la selección asistida superase al criterio comercial anterior durante varios ciclos completos.
 
 Para evaluar la recomendación de la IA compararía grupos de tiendas similares, asignando la oferta al azar dentro de cada grupo. Seguiría las ventas al consumidor, los pedidos y el inventario hasta la siguiente reposición. Al descontar lo que se dejó de vender después, ¿qué margen adicional quedó para cada parte?
+
+## La promoción que no llegó fría
+
+La experiencia de [Arca Continental](https://www.arcacontal.com/en/noticia/financial/arca-continental-invests-startup-enhance-traditional-channel-ai-cooling-equipment) con cámaras de nevera aporta una variable ausente en muchos planes comerciales. Un descuento puede estar activo en caja sin que quede producto frío a la vista. Clasificar esa tienda como una promoción fallida atribuiría al precio una limitación de reposición. Revisaría la disponibilidad durante las horas de mayor venta antes de volver a entrenar la simulación.
+
+## Cuánto deja la segunda semana
+
+La cuenta se hace desde la embotelladora. Descontaría el apoyo al comercio, el transporte y la contribución perdida en otros formatos. Una botella pequeña desplazada por un envase familiar puede aumentar litros y reducir el margen del pedido. Expresaría el resultado en cajas equivalentes con el mismo contenido.
+
+{{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/contraste-economico.html", anim_shell="on") }}
+
+Si entran 15.000 cajas adicionales y en la semana posterior faltan 4.000 frente al control, quedan 11.000. El saldo es una pérdida de 4.000 pesos. Cerrar el informe el domingo anterior habría mostrado una ganancia de 12.000.
+
+## El incentivo del equipo comercial
+
+Liquidaría la prueba con ventas del establecimiento al consumidor y pedidos posteriores de reposición. El vendedor conservaría la posibilidad de rechazar una propuesta por falta de espacio y anotaría la razón. Compararía también esas tiendas para evitar que el modelo solo reciba información de promociones fáciles de ejecutar.

@@ -4,7 +4,7 @@ seo_title: Recruit Holdings · Los dos relojes de la IA de Indeed
 description: Indeed estudió 225 vacantes y preguntó a 17 empleadores. Seis días menos para contratar y siete horas de ahorro miden cosas distintas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -92,3 +92,19 @@ Para probarlo repartiría vacantes comparables entre el proceso habitual y el as
 Ampliaría el uso si se cubren más vacantes con el mismo trabajo y se mantiene la permanencia. Si el asistente atrae a quienes ya iban a solicitar el empleo por otra vía, su tasa de contratación puede ser excelente sin que la empresa cubra una plaza más. Esa sería la primera explicación alternativa que intentaría descartar.
 
 Seguiría también las vacantes que quedan abiertas y las personas que abandonan el proceso. Si el primer contacto llega antes pero la entrevista se retrasa, ¿en qué parte de la agenda vuelve a aparecer la espera?
+
+## Cuando muchos empleadores eligen al mismo candidato
+
+Un buscador como el de [Alibaba](https://www.alibabagroup.com/en-US/document-1915930722120499200) puede mostrar el mismo producto a miles de compradores mientras queden unidades. Una persona invitada a varios procesos tiene horas limitadas para entrevistas y puede terminar aceptando una sola oferta. Indeed podría mejorar el tiempo de respuesta de una empresa trasladando la espera a otra. Para comprobarlo agruparía vacantes que compiten por los mismos perfiles en una localidad.
+
+## El coste de reservar entrevistas
+
+Para el empleador el valor aparece si una invitación pertinente evita una búsqueda externa. Contrataría el piloto por centro y compararía funciones con la misma banda salarial, turnos y duración de contrato. Si el equipo aumenta la oferta salarial durante la prueba, registraría ese cambio antes de atribuir el resultado al buscador.
+
+{{ include_html("snippets/analisis-de-empresas/apac/recruit-holdings/contraste-economico.html", anim_shell="on") }}
+
+Treinta búsquedas cubren la cuota. Si de 38 casos favorables nueve vacantes vuelven a abrirse y requieren el mismo servicio, el saldo cae a menos 250 dólares. Esperaría a que se cumpliese el periodo de seguimiento acordado antes de liquidar la parte variable.
+
+## Las personas que dejan de recibir invitaciones
+
+El equipo de selección revisaría una muestra de perfiles que cumplían las condiciones explícitas y quedaron sin invitación. Compararía la cobertura de experiencia equivalente descrita con palabras diferentes y permitiría corregir requisitos innecesarios. Ante un conjunto de candidatos cada vez más estrecho, revisaría los criterios antes de aumentar el volumen de mensajes.

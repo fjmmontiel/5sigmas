@@ -4,7 +4,7 @@ seo_title: Samsung Electronics · The train leaving the fastest cell
 description: Samsung and KDDI used AI to tune 5G cells in Japan. A train journey helps explain the reported 31% gain in average peak-hour download speed.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -73,3 +73,19 @@ The comparison helps define the commercial objective. If the operator wants more
 I would identify groups of neighbouring cells with comparable traffic patterns. I would alternate periods using the usual configuration with periods using recommendations the operator approved. I would log capacity changes, unusual events and incidents in the systems serving the files. I would also retain sessions where people abandon the download. Excluding them could artificially improve the average by removing journeys that went badly.
 
 Finally I would request the engineering hours needed to maintain the settings, the cost of the software and the capacity upgrades the operator was able to defer. An optimisation contract becomes attractive if it lets the network handle more traffic with available resources while preserving the experience of customers on the move. For our passenger the decisive test is straightforward. When the train reaches the tunnel, is the file already on the phone?
+
+## Who buys the speed gain
+
+The case at [Jio Platforms](https://myjiostatic.cdn.jio.com/cms/assets/iv3/Jio%20Platforms%20Limited%20-%20DRHP.pdf#page=192) gives the carrier’s perspective. A supplier can demonstrate higher average speeds in one network and find little budget in another with spare capacity. I would segment Samsung’s prospects by cells requiring frequent intervention and those constrained by the link connecting the antenna to the rest of the network.
+
+## A field trip genuinely avoided
+
+I would separate visits replaced by remote adjustments from those postponed to a scheduled inspection. If technicians already have to travel for another replacement, tuning saves only work time at the site.
+
+{{ include_html("snippets/analisis-de-empresas/apac/samsung-electronics/contraste-economico.html", anim_shell="on") }}
+
+At 145 visits the cushion is 1.5 million yen. If thirty were shared with other jobs and save only 5,000 each, the adjustment removes 1.65 million. Contractor bills can reverse the verdict at unchanged speed.
+
+## Another network’s boundary
+
+The carrier would choose routes crossing cells from different vendors and review sessions interrupted at handover. Samsung would supply configurations and adaptation hours. If cost clusters at those boundaries, I would offer deployment along entire corridors and keep comparable unchanged routes.

@@ -58,7 +58,7 @@ This illustrates the classification problem. If one invoice covers a data migrat
 
 ## A separate investment by the same customer
 
-In June 2024 [AGL announced its agreement with Kaluza](https://www.agl.com.au/about-agl/news-centre/2024/june/strategic-partnership-and-equity-investment-in-kaluza?giha9n=hrd26h). It estimated implementation costs of about A$300 million for the residential and small-business solution in its retail transformation over four financial years from FY2024. It also announced an equity investment of about A$150 million in Kaluza. The latter buys a stake. The former pays for implementation. Neither establishes TCS AI revenue.
+In June 2024 [AGL announced its agreement with Kaluza](https://www.agl.com.au/about-agl/news-centre/2024/june/strategic-partnership-and-equity-investment-in-kaluza). It estimated implementation costs of about AUD 300 million for the residential and small-business solution in its retail transformation over four financial years from FY2024. It also announced an equity investment of about AUD 150 million in Kaluza. The latter buys a stake. The former pays for implementation. Neither establishes TCS AI revenue.
 
 That history matters for attribution. If new billing software corrects duplicate readings before an enquiry arrives, the assistant will receive fewer hard cases. I would compare customers already on the same platform and tariff, separating migration dates from assistant activation. Otherwise two vendors could each claim the reduction in calls.
 

@@ -4,7 +4,7 @@ seo_title: Itaúsa and the column that stays out of the chat
 description: Itaúsa gave all staff access to AI. Ten ambassadors help teams adopt the tools while its code limits how they can use sensitive data.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -36,6 +36,14 @@ The [2025 integrated report](https://api.mziq.com/mzfilemanager/v2/d/afd9200b-9b
 
 {{ include_html("snippets/analisis-de-empresas/latam/itausa/retorno.html", anim_shell="on") }}
 
+## The date that changes the portfolio discount
+
+[Itaúsa explains its discount](https://ri.itausa.com.br/informacoes-financeiras/valor-do-portfolio-e-desconto/) through the difference between its market value and its holdings. Listed companies supply market prices while others require different valuation references. For an assistant drafting a note, retrieving all the right numbers is insufficient when they belong to different dates.
+
+Assume net holdings of one hundred and market capitalisation of eighty. The discount is 20%. If the parent’s market stays closed while the portfolio reference rises to 110, the calculated discount rises to 27.3%. The 7.3-point change could come entirely from misaligned marks. These illustrative figures are unrelated to Itaúsa’s actual price.
+
+I would let investor relations reconstruct both columns with dates, currencies and effective ownership. The assistant could flag mismatches while the human decides whether to update commentary. I would measure errors prevented against the same spreadsheet with a simple warning for inconsistent dates.
+
 ## Ten people to find out where work stalls
 
 Itaúsa surveyed its teams and looked for tasks where AI could help as it assessed tools. It ran workshops for staff and executives, produced a guide and set up a group of ambassadors. They met with departments, answered questions and identified obstacles. By December 2025 the ten people in that group had fifteen adoption initiatives, according to the [programme review](https://api.mziq.com/mzfilemanager/v2/d/afd9200b-9b01-4d1c-bdd9-9b2c1e9b3b4d/93f626ea-02be-5fdc-ffc8-4b73efa07c4d?origin=2#page=59).
@@ -51,3 +59,23 @@ If an analyst stops using the assistant because it takes too long to separate pr
 {{ include_html("snippets/analisis-de-empresas/latam/itausa/minutos.html", anim_shell="on") }}
 
 The clock would stop once the note was fit to circulate. If preparing the data takes five minutes and drafting takes another five, a twenty-minute review uses up the entire advantage over a half-hour manual process. How many of the fifteen initiatives still save time after that check?
+
+## The note that returns to the board
+
+Meeting records at [Mizuho](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53) illustrate how the issue at Itaúsa starts before drafting. One spreadsheet can contain a public column and an internal assumption about a holding. If an analyst copies both to explain a change, checking only the final answer comes too late even if it quotes the first. I would prepare an approved view of source data.
+
+## Checking a table ten times
+
+I would compare individual checks with a team certifying a common table at earnings release. The latter requires maintaining definitions and communicating corrections. It may pay when several notes use one financial statement.
+
+{{ include_html("snippets/analisis-de-empresas/latam/itausa/contraste-economico.html", anim_shell="on") }}
+
+At 265 checks 9,750 reais remain. Three corrections requiring 25 notes each to be redone at the same cost consume 11,250. Tracking which documents depend on each cell prevents reopening reports that never used the changed value.
+
+## Where the ambassador’s role ends
+
+An ambassador would help locate approved tools and replay the query with fictional data. Data owners would decide what may be used and the signer would check numbers against the original. Separating roles prevents informal assistance being mistaken for approval.
+
+## Earnings month
+
+I would measure query resolution when several holdings report in the same week. A good annual average can hide the one queue delaying board delivery.

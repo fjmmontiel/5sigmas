@@ -1,0 +1,39 @@
+<div class="bharti-airtel-contraste-economico" data-demo="bharti-airtel-contraste-economico" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.bharti-airtel-contraste-economico) {
+
+ :scope { color:#17263d; background:#f5f8ff; padding:clamp(16px,4vw,36px); border-top:4px solid #163a98; --gain:#08665d; --loss:#964112; --pivot:#163a98; --track:#dae3f5; }
+ h3 { margin:0; font-size:clamp(22px,3vw,32px); line-height:1.16; }
+ p { margin:.65rem 0; line-height:1.45; }
+ fieldset { display:flex; flex-wrap:wrap; gap:.4rem; border:0; padding:0; min-width:0; margin:.9rem 0; }
+ legend { font-weight:700; margin-bottom:.45rem; }
+ label { position:relative; cursor:pointer; display:flex; }
+ input { position:absolute; opacity:0; height:1px; width:1px; }
+ label span { border:1px solid currentColor; padding:.45rem .6rem; border-radius:6px; min-height:44px; display:flex; align-items:center; font-size:.8rem; font-weight:600; }
+ input:focus-visible + span { outline:3px solid currentColor; outline-offset:3px; }
+ input:checked + span { box-shadow:inset 0 -4px 0 var(--pivot); color:var(--pivot); }
+ .case { display:none; flex-basis:100%; min-width:0; margin-top:.5rem; }
+ .axis { position:relative; height:30px; background:var(--track); margin:.7rem 0 .4rem; }
+ .axis::before { content:""; position:absolute; height:calc(100% + 12px); top:-6px; left:50%; border-left:2px solid currentColor; }
+ .axis i { display:block; height:100%; position:absolute; top:0; }
+ .scale { display:flex; justify-content:space-between; gap:8px; font-size:.75rem; }
+ .scale span:last-child { text-align:right; }
+ .result { display:block; text-align:center; font-variant-numeric:tabular-nums; font-size:1.3rem; margin:.6rem 0; }
+ .ref { padding-top:.7rem; border-top:1px solid currentColor; font-size:.72rem; }
+ @media (prefers-reduced-motion:no-preference) { .axis i { animation:widen .34s ease-out; } }
+ @keyframes widen { from { transform:scaleX(0) } }
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .bharti-airtel-contraste-economico {color:#eef2ff;background:#17263d;--pivot:#b5caff;--track:#364966;--gain:#69dec9;--loss:#ffbe8e}
+</style>
+<h3>Cuánto debe aportar cada unidad</h3><p>Una campaña de soporte cuesta 90.000 rupias. Cada reclamación evitada ahorra 150.</p><fieldset><legend>Selecciona la vista</legend>
+<label><input name="bharti-airtel-contraste-economico" type="radio" value="0" checked><span>280 reclamaciones</span></label>
+<label><input name="bharti-airtel-contraste-economico" type="radio" value="1"><span>700 reclamaciones</span></label>
+<label><input name="bharti-airtel-contraste-economico" type="radio" value="2"><span>1 100 reclamaciones</span></label>
+<div class="case case0"><p>Importes en INR. Mínimo redondeado al alza a dos decimales.</p><p>Valor unitario supuesto <strong>150</strong></p><div style="height:18px;background:var(--track)" aria-hidden="true"><i style="display:block;height:100%;background:var(--pivot);width:46.67%"></i></div><p>Mínimo por unidad <strong>321,43</strong></p><div style="height:18px;background:var(--track)" aria-hidden="true"><i style="display:block;height:100%;background:var(--loss);width:100.00%"></i></div><p>280 × 150 − 90 000</p><strong class="result">−48 000 INR</strong><p>Faltan 320 para cubrir el coste.</p></div>
+<div class="case case1"><p>Importes en INR. Mínimo redondeado al alza a dos decimales.</p><p>Valor unitario supuesto <strong>150</strong></p><div style="height:18px;background:var(--track)" aria-hidden="true"><i style="display:block;height:100%;background:var(--pivot);width:100.00%"></i></div><p>Mínimo por unidad <strong>128,58</strong></p><div style="height:18px;background:var(--track)" aria-hidden="true"><i style="display:block;height:100%;background:var(--gain);width:85.72%"></i></div><p>700 × 150 − 90 000</p><strong class="result">+15 000 INR</strong><p>Queda margen para perder 100 y aún cubrir el coste.</p></div>
+<div class="case case2"><p>Importes en INR. Mínimo redondeado al alza a dos decimales.</p><p>Valor unitario supuesto <strong>150</strong></p><div style="height:18px;background:var(--track)" aria-hidden="true"><i style="display:block;height:100%;background:var(--pivot);width:100.00%"></i></div><p>Mínimo por unidad <strong>81,82</strong></p><div style="height:18px;background:var(--track)" aria-hidden="true"><i style="display:block;height:100%;background:var(--gain);width:54.55%"></i></div><p>1 100 × 150 − 90 000</p><strong class="result">+75 000 INR</strong><p>El gasto total podría alcanzar 165 000 INR antes de agotar la ventaja.</p></div>
+</fieldset><p class="ref">Modelo de 5Sigmas con cantidades hipotéticas. Saldo tras deducir el coste fijo del periodo.</p>
+</div>

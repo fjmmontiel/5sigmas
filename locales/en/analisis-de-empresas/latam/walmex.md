@@ -4,7 +4,7 @@ seo_title: Walmex · The six bottles that exist only on screen
 description: How Walmex piloted Smart Receiving to prioritise stock counts and how to estimate discrepancies that went undetected.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,18 @@ The 2026 operational excellence presentation explained the decision the company 
 
 For the bottles, checking a case on arrival lets staff compare it with the shipment. Waiting until closing makes the remaining stock easier to count, although sales, breakages and transfers may have intervened. Several routes lead to the same six-unit shortfall.
 
+## When pallets arrive sooner
+
+In April 2024 [Walmart in the US](https://corporate.walmart.com/news/2024/04/11/a-fork-in-the-road-walmart-bets-on-associates-automation) announced that after a sixteen-month trial it would deploy nineteen autonomous forklifts across four distribution centres. This covers another stage of receiving. Those US sites and machines cannot establish how far automation has reached in Walmex’s Mexican warehouses.
+
+Suppose a dock increases unloading from twenty pallets an hour to thirty. Staff can inspect four an hour and the model flags one in five. The old pace delivered four inspections an hour. The new pace delivers six. After four hours eight pallets await inspection even at identical prediction quality. The queue also consumes room for the next truck.
+
+I would log truck arrival, pallet availability and the first time a store could order those units. If the first interval falls while the last grows, I would reinforce inspection at peak arrivals. Cutting alerts just to clear the dock would obscure how much error moved downstream.
+
+[Walmart’s packaging guide](https://corporate.walmart.com/content/dam/corporate/documents/suppliers/requirements/supply-chain-packaging-guide.pdf#page=9) distinguishes goods held in distribution centre inventory from freight flowing through. I would test that distinction in Mexico, checking local operations before transferring categories. A case moving straight out offers fewer chances for a second count at the centre to catch a discrepancy.
+
+If the pilot cuts receiving time, I would also check issues reported by stores during unloading. When the wrong case passes through and forces a store to reconcile three documents, I would include the store’s work in deciding whether to keep skipping that count.
+
 ## How to find what the AI misses
 
 Suppose a thousand cases arrive. The system flags a hundred and staff find discrepancies in twenty. Alert precision is 20%. That figure still tells us little about errors in the other nine hundred.
@@ -55,3 +67,23 @@ Set aside time to open ninety randomly chosen cases that passed the check. If th
 {{ include_html("snippets/analisis-de-empresas/latam/walmex/muestra.html", anim_shell="on") }}
 
 I would repeat the test by supplier and product category. I would also time how long a correction takes to reach the ordering system. The count helps a shopper if the six missing bottles come off the books in time for the next truck to leave.
+
+## The error that disappears when two boxes are counted
+
+The store at [FEMSA](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-abre-la-primera-tienda-grab-go-con-un-sistema-totalmente-digital-y-sin-fricciones/) can have correct inventory yet assign a purchase to the wrong person. At receiving, one six-pack can replace another flavour of the same size. Total bottles balance. Detecting the switch requires matching product, pack and supplier.
+
+## Counting another case
+
+Staff can spend the next hour on expensive merchandise or reserve it for a random sample. Sampling estimates errors still missed by selection. I would budget sampling before claiming savings from concentrating counts on flagged products.
+
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/contraste-economico.html", anim_shell="on") }}
+
+At 650 recovered differences the surplus is 15,000 pesos. If suppliers dispute 180 with no credit yet, 470 settled cases cover just 47,000. I would separate learning where selection fails from cash already received.
+
+## A delivery note changing units
+
+Procurement would retain the case-to-unit conversion effective when ordering. An auditor would recount accepted merchandise blind to system scores. If errors cluster around pack changes, I would fix the catalogue before adding reviewers.
+
+## From distribution centre to store
+
+I would follow a sample through first replenishment. An adjustment after the store tries to reorder may recover money and leave an empty shelf. I would measure both outcomes under one delivery reference.

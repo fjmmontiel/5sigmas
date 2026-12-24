@@ -4,7 +4,7 @@ seo_title: Recruit Holdings · The two clocks behind Indeed’s AI
 description: Indeed studied 225 openings and gathered estimates from 17 employers. Six fewer days to hire and seven hours saved measure different things.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -75,3 +75,19 @@ I would assign comparable vacancies to the usual process or the assistant, holdi
 I would expand use if the same amount of work filled more vacancies and retention held up. If the assistant attracts people who would have applied through another route anyway, its hiring rate could look excellent without the company filling one more position. That is the first alternative explanation I would try to rule out.
 
 I would also track vacancies that remain open and applicants who withdraw. If first contact comes earlier but the interview takes longer to arrange, where does the wait reappear in the calendar?
+
+## When employers choose the same candidate
+
+A search engine like the one at [Alibaba](https://www.alibabagroup.com/en-US/document-1915930722120499200) can show a product to thousands while stocks last. A person invited to several hiring processes has limited interview hours and may accept just one offer. Indeed might improve one employer’s response time by moving the wait to another. I would group local vacancies competing for the same candidates.
+
+## The cost of reserving interviews
+
+An employer benefits when a relevant invitation avoids an external search. I would contract the pilot by site and compare roles with matching pay bands, shifts and contract duration. Any pay rise during the trial would enter the record before crediting search.
+
+{{ include_html("snippets/analisis-de-empresas/apac/recruit-holdings/contraste-economico.html", anim_shell="on") }}
+
+Thirty searches cover the fee. If nine of 38 favourable vacancies reopen and need the same service, the balance falls to negative $250. I would wait through the agreed follow-up period before settling the variable fee.
+
+## People who stop receiving invitations
+
+Recruiters would examine a sample meeting explicit requirements but receiving no invitation. I would compare coverage of equivalent experience described differently and allow unnecessary filters to be corrected. If the pool keeps narrowing, I would review criteria before increasing messages.

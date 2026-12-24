@@ -4,7 +4,7 @@ seo_title: BTG Pactual · Treasury and outstanding payments
 description: BTG Empresas lets businesses query bills through an AI assistant. Three bills illustrate the difference between amounts due and amounts still unpaid.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -42,6 +42,10 @@ On 19 October 2026 BTG Empresas announced a documentation section covering MCP, 
 
 The bank explains that the assistant interprets the request and selects an operation. The connecting server makes operations available and executes them within the authorised scope. That division of labour matters when the bank correctly returns all three bills and the assistant decides to add them up. The data can be accurate while the final sentence answers a different question. [Responsibilities of the assistant and the server](https://developers.empresas.btgpactual.com/docs/IA/MCP/Servidor%20MCP%20do%20BTG%20Empresas).
 
+The assistant’s input has an important boundary. [BTG’s documentation for its authorised direct debit service](https://developers.empresas.btgpactual.com/docs/starting-doc/Produtos%20de%20API/Conta%20PJ/Pagamentos%20e%20Transfer%C3%AAncias/d%C3%A9bito-direto-autorizado-dda) explains that bill retrieval applies to a particular corporate tax identifier and depends on activating the service. A single treasury team may run several companies. Finding every obligation of the first and none of the second could faithfully answer an overly narrow query.
+
+I would test two subsidiaries in one group. One receives three bills while the other has the service disabled. If the summary announces three obligations across the group, I would check whether the system distinguishes an empty result from a missing source. At Friday close I would want to see which companies were checked before reading the total.
+
 ## A test with one amount and three statuses
 
 I would create a fictional record with three distinct identifiers. The first is marked paid, the second is outstanding and the third is scheduled for Friday. All fall due in the same week. I would ask which bills fall due, which remain unpaid and finally which still need someone to schedule a payment. I would vary the order of those questions across tests.
@@ -57,3 +61,23 @@ Imagine reviewing a list manually takes fifteen minutes and asking for a summary
 {{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/minutos.html", anim_shell="on") }}
 
 I would measure the time until a second person can validate the list and distinguish a missing bill from one counted twice. One final test would change the status of the scheduled bill after the first question. When requesting an update on Friday, can the company see which amount changed and why?
+
+## When a company changes advisers
+
+Access revocation described by [Nubank](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=5) suggests a test for a treasury with several contacts. When accountants change, a saved answer on due dates can be accurate for last Friday yet outside the new adviser’s remit. I would date the statement and verify which entity and user originated the question.
+
+## Preparing on Thursday for Friday
+
+Invoice checking can concentrate in the last hour of the week. I would compare two teams with identical payment lists. One investigates flagged exceptions on Thursday. The other prepares a conventional list early Friday. Both refresh balances before payment.
+
+{{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/contraste-economico.html", anim_shell="on") }}
+
+Two hundred urgent cases cover investment. At 255 the surplus is 7,700 reais. If a supplier amends fifty bills after initial review and rechecking costs forty each, the surplus falls to 5,700.
+
+## The replacement bill
+
+Treasury would retain the link between a cancelled bill and its replacement. I would ask for the outstanding total and supporting list. An aggregate can be accidentally right if one invoice is missing and another of equal value appears twice.
+
+## The renewal metric
+
+I would count closes where the business reconstructed the total without extra help. Elsewhere I would separate reading errors, incomplete bank information and documents held only by the customer.

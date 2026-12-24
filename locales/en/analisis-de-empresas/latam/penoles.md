@@ -50,6 +50,10 @@ In 2025 Peñoles [invested 545 million US dollars in fixed assets](https://www3.
 
 I would follow each serial number from commissioning to retirement. The [metallurgical complex](https://www.penoles.com.mx/nuestras-operaciones/metales.html) has several circuits and products. Where a work order benefits more than one, I would count repair time once and estimate how much production would have stopped on each line. A journal entry appearing in two cost centres does not create two avoided breakdowns.
 
+[The 2024 report](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA24-ESPv2.pdf#page=65) offers a reference before the decline. Peñoles reported that average current efficiency in the electrolysis modules had risen from 78% to 83%. It also cited more competitive electricity prices in explaining costs. Two different forces could make production cheaper at the same time.
+
+I would recalculate the bill using the same energy price in both periods and separate the hours when the modules were available. A repair can restore capacity without changing efficiency while equipment runs. To credit maintenance I would ask how many usable hours it recovered and what feed was available then.
+
 ## When it pays to stop early
 
 Consider a pump whose vibration changes. A model flags a possible failure on the next shift. Before scheduling work the maintenance team needs to know whether a spare is available, how long installation takes and whether the line can keep running on another unit. The warning has value when there is time to change one of those decisions.

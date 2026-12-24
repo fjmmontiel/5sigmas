@@ -4,7 +4,7 @@ seo_title: Ping An · ¿Qué parte del siniestro dura un minuto?
 description: Ping An liquidó el 59 % de sus siniestros de vida por la vía rápida en 2025. Qué parte del proceso mide el minuto que anuncia la aseguradora.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,10 @@ Ping An combina reconocimiento de imágenes, conexiones con datos externos y rev
 
 {{ include_html("snippets/analisis-de-empresas/apac/ping-an/via.html", anim_shell="on") }}
 
+Hay una cifra intermedia que permite seguir la serie. En [el primer semestre de 2025](https://group.pingan.com/resource/pingan/IR-Docs/2025/pingan-interim25-results.pdf#page=59) Ping An ya comunicaba un 59 % de expedientes de vida liquidados por la vía rápida. Un año completo con la misma proporción redondeada puede contener meses muy distintos. Para averiguar si el servicio se extendió a casos más difíciles pediría las altas de cada semestre clasificadas por tipo de prestación y número de documentos exigidos.
+
+En [una comunicación de 2024](https://group.pingan.com/media/news/2024/pingan-co-hosts-fintech-forum.html) la empresa habló de 7,4 minutos de media para la liquidación y de diez segundos en el caso más rápido. El récord describe lo que pudo suceder una vez. Para una familia que entrega un documento al final del día importa además si el expediente pierde el turno cuando se necesita una aclaración. Pediría la hora de cierre de la primera revisión y la del abono efectivo antes de comparar esos 7,4 minutos con el minuto anunciado para revisar.
+
 ## La espera que se traslada al resto de la cola
 
 **Ejemplo de 5Sigmas.** Imaginemos cien siniestros. Para facilitar la cuenta, exactamente 59 siguen la ruta rápida. Supongamos que en cada uno se liberan diez minutos de trabajo y que en los otros 41 se añaden doce minutos para aclarar discrepancias. La primera vía libera 590 minutos. La segunda consume 492 adicionales. En el conjunto quedan 98 minutos, algo menos de un minuto por expediente recibido.
@@ -86,3 +90,19 @@ Una lectura automática puede extraer bien el nombre de un documento y encontrar
 El coste incluiría las comprobaciones externas, las rectificaciones y las reclamaciones reabiertas, además de la lectura inicial. Si se reduce el tiempo de revisión pero aumentan las peticiones repetidas de un documento que ya se había aportado, revisaría ese paso antes de ampliar el servicio. En cambio, menos solicitudes repetidas y menos tiempo hasta el abono, sin un aumento de rectificaciones, serían dos señales coherentes de mejora.
 
 Volvamos al lunes. Registraría la primera comunicación, la recepción del último documento, el fin de la revisión y el abono. Si las familias siguen esperando hasta el miércoles para reunir los papeles, quizá la mejora más valiosa consista en indicar el lunes qué documento falta. ¿Cuántas segundas solicitudes de documentación se podrían evitar?
+
+## El dato que la familia ya comunicó
+
+En [China Life](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500933.pdf#page=25) una persona puede comunicar el siniestro por voz. Una vía rápida como la de Ping An añade otra pregunta. Si el primer aviso lo hizo un familiar y los documentos llegan después desde otra cuenta, ¿qué trabajo puede conservar la aseguradora? La respuesta exige distinguir quién informó, quién tiene derecho a consultar el expediente y quién recibirá el pago.
+
+## Cuánto vale reutilizar un documento
+
+Compararía dos rutas para una solicitud que abandona el circuito rápido. En una, el revisor recibe los campos extraídos y su procedencia. En otra, reconstruye todo a partir de los originales. El ahorro solo existe si el primer equipo dejó trabajo que el segundo pudo utilizar después de comprobarlo.
+
+{{ include_html("snippets/analisis-de-empresas/apac/ping-an/contraste-economico.html", anim_shell="on") }}
+
+Con 390 expedientes se liberan 6.300 yuanes netos. Si revisar la extracción cuesta veinte por expediente además del trabajo previsto, se consumen otros 7.800. Una respuesta rápida para la familia y una pérdida para la operación pueden coincidir.
+
+## El beneficiario que falta
+
+El responsable de prestaciones revisaría expedientes con varios beneficiarios. Una primera transferencia no equivale al pago íntegro del siniestro. Mediría el tiempo hasta cada abono y hasta la resolución de la última discrepancia. Si solo se adelanta el primero, comunicaría esa mejora al cliente con el saldo pendiente visible.

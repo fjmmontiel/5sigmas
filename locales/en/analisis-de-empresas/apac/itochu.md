@@ -46,6 +46,10 @@ Neither announcement establishes that the projects use the search tool. I would 
 
 A stock lookup expires when another seller gets there first. I would record lookup time and supplier commitment time. I would count quotes lost between the two and identify the products most often affected. An integration that holds stock briefly may win more orders than an instant answer based on inventory still available to others.
 
+Material origin can also be part of an order. In 2023 [ITOCHU and its partners announced a trial at three Tokyo FamilyMart stores](https://www.itochu.co.jp/en/news/press/2023/230608.html) to trace bottles from the collection bin to recycled material or products. Consider a plastic matching all the requested physical properties when the buyer also needs documented provenance.
+
+I would give the salesperson two offers for the same resin with different batch documentation. If the certificate covers eighty bags out of a hundred, relevant cost includes sourcing twenty elsewhere and checking the customer will accept two batches. The lowest price per kilogram could cease to be the best deliverable offer.
+
 ## The price of waiting six days
 
 Return to the first order. If the full batch is required, the single shipment brings the production start forward six days. Assume a premium of 300 euros and an avoidable waiting cost of 80 euros a day. Six earlier days are worth 480 euros. The buyer keeps 180 after the premium.

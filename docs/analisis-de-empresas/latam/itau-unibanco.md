@@ -4,7 +4,7 @@ seo_title: Itaú Unibanco · ¿Gasté 100 reales en transporte u 85?
 description: Un reembolso que llega al mes siguiente cambia la respuesta del asistente de Itaú. Cómo verificar cada cifra con los movimientos de la cuenta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -65,6 +65,12 @@ En octubre, el banco describió cómo la conversación podía continuar en el ch
 
 {{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/fechas.html", anim_shell="on") }}
 
+## El gráfico que el cliente ya tenía
+
+En su [explicación del gráfico de la tarjeta](https://feito.itau.com.br/grafico-fatura-controle-de-orcamento), Itaú distingue visualmente la factura cerrada que espera pago. Una conversación puede aprovechar ese estado para precisar qué significa «este mes». Si la persona mira la factura cerrada y el asistente suma operaciones por mes natural, dos respuestas correctas sobre intervalos distintos parecerán incompatibles.
+
+Pediría a una persona que localice el gasto sin salir del gráfico y a otra que lo haga por conversación. Después intercambiaría los recorridos con una segunda factura. Si ambas llegan al mismo total, mediría quién puede explicar con mayor precisión qué quedó fuera. Esa es una razón para financiar la conversación incluso cuando el cálculo ya está disponible en la pantalla.
+
 ## Qué pediría a una respuesta de 85 reales
 
 Haría la prueba con un extracto ficticio y dos preguntas equivalentes, una escrita y otra hablada. Mantendría fijos el día de consulta y la cuenta seleccionada. Compararía la respuesta con los movimientos que le corresponden. Cambiaría después solo la fecha del abono. Si cambia el resultado, el usuario debería poder identificar por qué.
@@ -74,3 +80,23 @@ Una segunda prueba añadiría otro viaje de 40 reales y un cargo de aparcamiento
 {{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/coste.html", anim_shell="on") }}
 
 Supongamos que atender cien consultas cuesta 200 reales y que resolver cada incidencia posterior añade cinco. Con cuatro incidencias el gasto medio por consulta inicial llega a 2,20 reales. Con veinte sube a tres. Esta cuenta hipotética incluye el trabajo posterior, aunque el cliente haya cerrado el chat. La pregunta que llevaría a Itaú es sencilla. ¿Cuánto cuesta dar una respuesta que el cliente pueda comprobar sin volver a llamar?
+
+## El viaje que se paga dos veces en el gráfico
+
+Una consulta sobre recibos en [BTG Pactual](https://developers.empresas.btgpactual.com/docs/IA/MCP/Servidor%20MCP%20do%20BTG%20Empresas) y un resumen mensual de Itaú requieren decidir qué fecha gobierna la respuesta. Si una devolución entra en febrero por un viaje de enero, atribuirla al viaje explica su precio final. Registrarla en febrero explica la caja disponible. Conservaría ambas vistas y pediría al asistente que indicase cuál está utilizando antes de ofrecer un total.
+
+## El precio de explicar una diferencia
+
+El producto puede mostrar una línea adicional con el reembolso enlazado o esperar a que el cliente pregunte. Compararía la necesidad de abrir un caso de soporte con ambas opciones. Contaría una sola vez al cliente que pide tres explicaciones sobre la misma devolución.
+
+{{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/contraste-economico.html", anim_shell="on") }}
+
+Con 2.750 casos hay 6.750 reales de margen. Si quinientas asociaciones dudosas exigen revisar los recibos a quince reales, el coste adicional asciende a 7.500. Una coincidencia de importe y comercio por sí sola puede dejar varias compras posibles.
+
+## El reembolso que cubre dos billetes
+
+El equipo de datos prepararía una devolución parcial para dos pasajeros con una única referencia de compra. El responsable del extracto comprobaría que el importe conciliado nunca supera lo devuelto. Si falta el detalle individual, presentaría el total conjunto y dejaría abierta la asignación por pasajero.
+
+## Una pregunta que cambia el producto
+
+Preguntaría a una muestra de usuarios si intentaba cuadrar la cuenta o preparar una nota de gastos. La respuesta permite elegir qué vista abrir primero y medir el éxito según el documento que la persona consiguió preparar.

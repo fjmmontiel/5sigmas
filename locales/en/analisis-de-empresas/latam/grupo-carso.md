@@ -4,7 +4,7 @@ seo_title: Grupo Carso · How many people used the assistant?
 description: Carso launched Coach de Salud in its workplace health programme. How do we distinguish people assessed from those who used the assistant?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,3 +45,39 @@ Suppose a site has a hundred participants with access to the tool. Twenty-five p
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/uso.html", anim_shell="on") }}
 
 To evaluate coverage I would ask for aggregate figures by site type and shift. I would track access, use and follow-up separately. For queries requiring professional review, I would measure time to completed review. What happens to people working while the on-site service is closed?
+
+## From invitation to actual use
+
+The agent survey at [SoftBank Corp.](https://www.softbank.jp/en/corp/ir/documents/integrated_reports/fy2026/miyakawa/) helps distinguish respondents from people given access. At Carso there is another gap between attending a workplace assessment and choosing a digital tool. One large subsidiary inviting everyone can dominate totals even if the assistant barely reaches shifts without computer access.
+
+## The cost of another channel
+
+To value distribution I would start with an administrative task, locating the right support channel. I would compare a simple guide, a searchable directory and the assistant. The calculation excludes health outcomes and counts only administrative queries no longer taking staff time.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/contraste-economico.html", anim_shell="on") }}
+
+At 2,600 enquiries the surplus is 36,000 pesos. If the directory alone prevents a thousand of them, the assistant adds 1,600. Its incremental value is 96,000 pesos. I would compare that amount with the cost difference between services.
+
+## Information a manager can do without
+
+Coverage analysis needs only aggregate invitations, voluntary access and task completion. I would avoid breakdowns into groups small enough to identify people. I would keep service evaluation separate from employee performance assessment and retain an independent route for assistance.
+
+## Two denominators across twenty companies
+
+I would report users as a share of all invitees and the median company share. The former reflects group experience while the latter describes a middle subsidiary. They can diverge sharply if rollout starts with the largest businesses.
+
+## What a return next month means
+
+A second visit may reflect trust or an unfinished request. A voluntary survey would ask whether someone returned for a different matter or the same one. That interprets recurrence without collecting conversation content.
+
+## When to expand the pilot
+
+I would choose a subsidiary with different hours and check whether staff can find the same help without the launch team present. A substantial gap would lead me to review distribution and timing before adding features.
+
+There are two points where an employee might encounter an algorithm. [Fundación Carlos Slim explains](https://fundacioncarlosslim.org/mido/) that MIDO combines survey responses with measurements and uses algorithms to interpret results. [Carso describes Salud Inteligente](https://www.carso.com.mx/wp-content/uploads/2025/10/IA-Carso-sustentable-20-de-oct_v2.pdf#page=63) as an application where participants can see MIDO results and access educational material. Someone can complete the first stage without ever starting a conversation in the second.
+
+How can the group distinguish limited access from limited interest? At some sites I would offer a time slot to consult the service privately, with ordinary schedules elsewhere. Both would retain the same professional channels. If app use increases while completed requests remain flat, I would ask anonymously whether digital access replaced an already effective phone call.
+
+The answer affects procurement. Extra licences do little for a scheduling problem. If the limiting factor is staff availability, an assistant that attracts more participants might even lengthen the wait. I would compare the cost of expanding that capacity with opening another channel and keep individual assessments out of the purchasing report.
+
+Consider why each site matters. If ninety out of a hundred invitees take part in a store and ten out of a hundred on a building site, the average is 50%. Next month the rates stay the same but three hundred people receive invitations in the store and a hundred on site. Overall participation reaches 70% with no change in an individual’s likelihood of taking part at either location. Keeping the original site weights shows whether expansion reached people facing greater barriers.

@@ -64,6 +64,10 @@ I would keep images taken before and after rotating a board together, including 
 
 A return months later usually describes a symptom in the assembled device. Matching it to an image requires maintaining the link between the final serial number and the installed board, including workshop replacements. Without that link, an escaped defect can be charged to another product revision.
 
+Another possible investment changes what the line measures. [MVTec 3D-AD](https://www.mvtec.com/research-teaching/datasets/mvtec-3d-ad) provides over four thousand scans across ten object categories from an industrial 3D sensor. It offers a starting point for comparing a flat image with a depth measurement. The material here does not establish that AION uses this equipment.
+
+I would separate dents and colour changes when buying a camera. For dents I would request a reference depth from the lab. For colour changes I would request a sample under controlled light. If most expensive reviews concern colour, another dimension may offer little while requiring further calibration per line. That breakdown would allow a comparison between lighting investment and a second camera.
+
 ## The paradox of a low defect rate
 
 Suppose a shift produces a thousand parts and ten have defects. The system catches nine and misses one. Among the 990 good parts, it flags 45 by mistake. It catches 90% of defective parts, yet only one in six parts sent for review has a defect. Both rates describe the same shift.

@@ -56,6 +56,8 @@ If the sentence about credit is corrected as the meeting ends, it costs a few mi
 
 I would prepare sentence pairs that change a single condition. The client wants to renew if rates fall. The client wants to renew even if rates rise. A reviewer reading only the minutes would choose a next action and point to the wording behind it. Vocabulary overlap would give too much credit to near-identical instructions with opposite commercial consequences.
 
+There is an earlier version against which to compare cost. [Mizuho dates the launch of Wiz Chat for employees in Japan to June 2023](https://www.mizuhogroup.com/digital/aix-generative-ai) and describes support for summarising long texts, including meeting transcripts. Where a branch already uses that function the buyer should measure what connecting minutes to the next task adds. I would prepare a draft in each tool and track how many commitments reach the following day’s diary with the correct owner and date.
+
 ## From forty minutes to an available appointment
 
 Take a forty-minute job and apply exactly a 70% reduction. Twelve minutes remain. If checks are included, twenty-eight minutes are freed. If the clock stopped at a draft and the new review takes eight additional minutes, the saving drops to twenty. The disclosure does not resolve that detail for this example. Adding eight minutes twice would penalise the tool if checking were already measured.

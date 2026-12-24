@@ -4,7 +4,7 @@ seo_title: Petrobras · Una imagen del fondo marino que llega el lunes
 description: La primera fase del proyecto de Mero cubrió 222 km². Cómo distinguir el tiempo que gana una imagen del tiempo que gana el equipo que decide.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -90,3 +90,19 @@ Reuniría varias decisiones pasadas para las que se conserve el conjunto de dato
 Contaría primero las actualizaciones que llegan a tiempo. Dentro de ese grupo distinguiría las que cambian una decisión, las que confirman una elección y las que llevan a pedir información adicional. Después compararía el coste de las actuaciones nuevas y las evitadas e incluiría el mantenimiento de la red y las horas de los especialistas.
 
 La información más útil para otra inversión en el fondo del mar sería una lista de decisiones que cambiaron porque la imagen estuvo disponible antes del cierre del plan. Una sola decisión importante puede justificar muchas semanas de observación. Para explicar cuánto valió, hace falta guardar también el plan que se habría ejecutado aquel lunes sin ella.
+
+## La imagen repetida sobre el mismo punto
+
+La aceleración sísmica descrita por [PetroChina](https://www.petrochina.com.cn/ptr/xhtml/images/shyhj/2025esgen.pdf#page=151) sirve para separar el tiempo de cálculo del intervalo entre observaciones. En Mero interesa cómo evoluciona el yacimiento. Una nueva imagen calculada en una hora con los mismos datos puede mejorar la interpretación. Una observación posterior comparable puede revelar un cambio físico. Para valorar la red distinguiría ambos productos.
+
+## El precio de cambiar una campaña
+
+Un sistema permanente puede alterar el calendario de servicios contratados. Compararía las jornadas de adquisición realmente canceladas con los costes de mantener sensores y revisar datos. Excluiría las jornadas que se dedicaron a ampliar la cobertura. Esas compran información nueva y tendrían que demostrar su valor en otra decisión.
+
+{{ include_html("snippets/analisis-de-empresas/latam/petrobras/contraste-economico.html", anim_shell="on") }}
+
+Veintiséis jornadas dejan 360.000 dólares. Si el contrato obliga a pagar ocho de ellas por reserva de capacidad, el ahorro efectivo baja a 1,08 millones. La renegociación de esas reservas podría cambiar la fecha en que empieza a compensar la instalación.
+
+## La decisión que se tomó el lunes
+
+Geofísica conservaría la interpretación previa, el área donde las observaciones son comparables y la incertidumbre de la diferencia. El equipo del activo registraría qué decisión cambió y en qué fecha habría dispuesto de información equivalente con la campaña anterior. Si ambas llegan antes de la misma reunión, buscaría el valor en la calidad de la decisión.

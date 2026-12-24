@@ -63,6 +63,10 @@ Ninguno de esos anuncios demuestra que los proyectos utilicen el buscador. Los u
 
 Una consulta de existencias caduca cuando otro vendedor se adelanta. Guardaría la hora de la consulta y la del compromiso del proveedor. Contaría cuántas ofertas se perdieron entre ambas y en qué referencias ocurre con frecuencia. Una integración para reservar durante unos minutos puede ganar más pedidos que una respuesta instantánea basada en inventario que sigue a la venta.
 
+El origen del material también puede formar parte del pedido. En 2023 [ITOCHU anunció con sus socios una prueba en tres tiendas FamilyMart de Tokio](https://www.itochu.co.jp/en/news/press/2023/230608.html) para seguir botellas desde el contenedor de recogida hasta su transformación en material o producto reciclado. El proyecto permite imaginar qué ocurre si la ficha de un plástico contiene todos los valores físicos solicitados y el cliente exige además una procedencia documentada.
+
+En la prueba del comercial reservaría dos ofertas con la misma resina y distinta documentación por lote. Si el certificado cubre ochenta sacos del pedido de cien, el coste relevante incluye completar los veinte pendientes con otra partida y comprobar que el cliente admite dos lotes. La mejor oferta por kilo podría dejar de ser la mejor oferta entregable.
+
 ## El precio de esperar seis días
 
 Volvamos al pedido inicial. Si se necesita el lote completo, la oferta de entrega única adelanta seis días la puesta en marcha. Imaginemos que cuesta 300 euros más y que cada día de espera supone 80 euros de coste evitable. Adelantar seis días vale 480 euros. El comprador conservaría 180 después del suplemento.

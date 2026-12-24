@@ -4,7 +4,7 @@ seo_title: Santander Chile · Who approved delivery charges?
 description: Santander and Visa tested AI agents buying books in Chile. What happens when shipping takes the total above the customer’s approved limit?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,8 +44,40 @@ Return to the same book and change only delivery. Free delivery leaves a thousan
 
 {{ include_html("snippets/analisis-de-empresas/latam/santander-chile/limite.html", anim_shell="on") }}
 
+## What an issuer tests and a bookstore sees
+
+In Brazil, [Visa named Santander among five Agentic Ready participants](https://www.visa.com.br/sobre-a-visa/noticias-visa/nova-sala-de-imprensa/visa-agentic-ready-comercio-agentico-brasil.html), alongside Banco do Brasil, Bradesco, Dock and XP. The programme tests payments initiated by agents. Separately, [Visa and Santander described an authentication trial with Click to Pay](https://www.visa.com.br/sobre-a-visa/noticias-visa/nova-sala-de-imprensa/visa-santander-piloto-autenticacao-click-to-pay-passkey.html). These initiatives help distinguish a payment credential from the task a customer assigns an assistant. The Brazilian releases do not identify which components the Chilean bookstore used.
+
+I would request two baskets costing exactly the same. One contains the requested Spanish edition and the other a cheaper English translation with express shipping. The final amounts are indistinguishable. A useful test would retain edition identifier and deadline alongside price. An issuer can check some attributes without seeing detail held only by the catalogue.
+
+For a bookstore, the opportunity could be recovering baskets abandoned during checkout. I would alternate conventional and assisted paths among eligible buyers with titles in stock and equivalent deadlines. I would count books delivered and retained through the return period, deducting help with edition errors and collection costs. That margin belongs to the merchant. The bank would separately estimate income and processing costs.
+
+[Visa’s Intelligent Commerce Connect description](https://corporate.visa.com/en/products/intelligent-commerce-connect.html) discusses checking transaction data against consumer intent and using the information in a dispute. That is a product capability. To establish what was recorded for the Chilean book purchase I would request the receipt for that order and the instruction the agent accepted. Visa’s capability description alone leaves the pilot’s actual record fields open.
+
+Two orders can meet the same overall cap while delivering incompatible outcomes. One buys a hardback with regular shipping. The other delivers a digital edition immediately at the same price. For a physical gift, the second fails even if the statement is flawless. I would compare item description and delivery method alongside amount and measure days to settle each return.
+
 ## A record of a purchase that never happened
 
 The shop keeps a receipt when it takes payment. For a transaction that stopped, I would look for an equivalent record with the approved limit, final amount and reason for stopping. It would distinguish a correct refusal from a technical failure.
 
 I would measure how many in-budget orders went through and how many over-budget orders stopped. Can the customer reconstruct both decisions equally easily?
+
+## Two moments to reconsider
+
+In external access offered by [Nubank](https://cdn.nubank.com.br/nu-mcp/terms-and-conditions.pdf#page=1), customers can withdraw permission. In shopping the key question is how much the merchant executed first. I would compare latest consent time with order confirmation and payment acceptance. A cancellation can arrive between those events.
+
+## Asking for consent again
+
+When shipping changes the product can show previous and revised totals together. I would compare that screen with a full summary requiring line-by-line review. Both require a fresh decision for changes beyond authority. The measurable difference is later support demand.
+
+{{ include_html("snippets/analisis-de-empresas/latam/santander-chile/contraste-economico.html", anim_shell="on") }}
+
+Avoiding 4,200 enquiries leaves 3.6 million. At 30,000 to clarify a disputed purchase, another 120 disputes consume that difference. Spending beyond authority remains a failure even at a positive overall balance.
+
+## The bookseller splitting delivery
+
+I would test a basket of two books shipping from different warehouses. The payments lead would reconstruct the authorised total, partial charges and funds released on cancellation. Each charge needs an explanation and their sum must respect the customer’s decision.
+
+## A partial return
+
+I would follow the order through refunding a single copy. Where the customer can identify the returned book but the statement gives only an aggregate, I would request a matching reference from the merchant before expanding.

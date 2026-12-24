@@ -4,7 +4,7 @@ seo_title: Telefônica Brasil · Which month is the bill for?
 description: Aura delivers Vivo bills on WhatsApp. A test with two months billed at the same amount checks what the customer actually receives.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -47,3 +47,37 @@ Suppose 98 documents arrive in a hundred conversations. If four are for the wron
 {{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/prueba.html", anim_shell="on") }}
 
 I would also measure the cost of one extra question. If asking for the month at the start avoids another conversation, how many minutes does the customer save overall?
+
+## One bill and two delivery channels
+
+At [Banorte](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=147) message volume can be separated from statement requests. Vivo bills add an identity problem. A customer may hold both home fibre and a mobile line. If both fall due the same day, repeating amount and date can leave the question unresolved. I would check which contract the customer means before delivering the document.
+
+## The cost of reopening the chat
+
+An extra question can reduce later requests for another copy. I would compare a list of outstanding bills with immediate retrieval of the latest issue. Support staff would tag subsequent contacts where the document received differed from the initial request.
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/contraste-economico.html", anim_shell="on") }}
+
+At 3,700 avoided reopenings the surplus is 7,000 reais. If guiding people who abandoned the list takes eight hundred ten-real conversations, the outcome is a thousand reais short. I would include those who never downloaded the PDF.
+
+## A second copy after payment
+
+Billing would retain issue, payment and reconciliation times. If the PDF predates payment, the assistant can retrieve the correct copy and still leave a wrong impression of the balance. I would separate requesting a copy from asking what remains due.
+
+## A subscriber switching lines
+
+In a trial I would change the primary phone line while leaving the fibre contract intact. Support would verify that the preference change did not move bills across services. A working link can still lead to the wrong contract.
+
+## Voice versus screen
+
+I would test “last month’s” on the first day of one month and the last of the next. Issue date and usage period can fall in different months. I would display both and check whether users identify their bill without reading out a long number.
+
+## The renewal test for Aura
+
+I would price a resolved request with correct contract, period and document. A second download of the same PDF for printing would not count as a failure when explicitly requested.
+
+[Vivo’s guide to reading a bill](https://vivo.com.br/para-voce/ajuda/minha-fatura/entenda-sua-fatura) distinguishes the usage cycle from payment details. Third-party charges may also appear. “They charged me again” might refer to a subscription across consecutive periods, two charges in a single period or two reminders about the same amount. Only the second case would lead me to look first for two lines within one document.
+
+There is a real example of deliberate duplication. In [a digital billing trial](https://vivo.com.br/para-voce/ajuda/minha-fatura/fatura-digital/experiencia-fatura-digital), Vivo describes three months during which participants receive their mobile bill both on paper and in the app, along with text reminders. Its [payment guide](https://vivo.com.br/para-voce/ajuda/minha-fatura/pagamento) places the Pix QR code in several channels. Treating deliveries and documents as interchangeable would inflate the apparent size of the problem.
+
+I would follow the same group through the overlap and the first subsequent cycle. If enquiries drop just as dual delivery ends, I would look for a similar decline among people who never used Aura. The remaining difference would help decide whether to invest in the assistant or rewrite the transition notices everyone receives.

@@ -4,7 +4,7 @@ seo_title: Bharti Airtel · Una pausa antes de recibir el código del banco
 description: Airtel usa IA para advertir de un riesgo al recibir un código bancario en una llamada. Cómo distinguir los avisos de las pérdidas evitadas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,14 @@ Fraud Alert añade una segunda decisión durante la conversación. Shashwat Shar
 
 {{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/alcance.html", anim_shell="on") }}
 
+## La llamada que cambia de categoría al guardarla
+
+En [la explicación del servicio para abonados](https://airtelcms.airtel.in/the-safe-network/), Airtel relaciona el acceso a la agenda con limitar determinadas alertas a llamadas de números desconocidos. Eso introduce una diferencia importante entre dos personas que reciben una llamada del mismo origen. Una puede tenerlo guardado y la otra no. También pueden haber elegido permisos distintos. Tomaría por separado la población a la que se ofrece la función y aquella en la que se pueden aplicar todas sus señales.
+
+El primer ensayo comercial sería con teléfonos de prueba y llamadas acordadas de antemano. Registraría qué explicación recibió cada participante al configurar la función y si recuerda haberla activado al cabo de un mes. Al comparar el resultado con usuarios reales, separaría las altas voluntarias de las configuraciones que ya estaban presentes al iniciar la medición. Quien configura una protección por iniciativa propia quizá actúe con mayor cautela incluso sin ella.
+
+Para el negocio de telecomunicaciones hay una segunda hipótesis. Una función incluida en la tarifa puede retener clientes aunque nunca necesiten utilizarla. Mediría bajas en grupos comparables antes y después de la comunicación comercial y contrastaría esos resultados con el uso observado. Si cambia la permanencia al anunciar el servicio y apenas cambia después de la primera alerta, revisaría cuánto valor corresponde a la percepción de cobertura.
+
 ## Treinta personas que prefieren esperar
 
 Imagina que cien personas reciben la advertencia y treinta deciden esperar. Sabemos que el 30 % aplazó la entrega. Para estimar cuántas pérdidas se evitaron necesitamos saber qué operaciones eran fraudulentas, cuántas se habrían completado sin el aviso y qué ocurrió después de la llamada.
@@ -66,3 +74,23 @@ Imagina que cien personas reciben la advertencia y treinta deciden esperar. Sabe
 {{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/espera.html", anim_shell="on") }}
 
 Compararía periodos con el mismo volumen de operaciones y seguimiento suficiente para que lleguen las reclamaciones. Mediría por separado las pérdidas confirmadas por cada mil operaciones y el tiempo añadido a pagos legítimos. Una subida de las alertas plantea dos explicaciones. ¿Detecta la red más situaciones de riesgo o está interrumpiendo más conversaciones ordinarias?
+
+## Quién conoce el motivo de la llamada
+
+En el canal de voz de [Agricultural Bank of China](https://www.abchina.com.cn/en/investor-relations/performance-reports/annual-reports/202603/P020260423652699711023.pdf#page=73), el cliente ya se dirige a su banco. En la llamada que preocupa a Airtel puede estar conversando con un tercero mientras recibe un mensaje auténtico del banco. La operadora observa una coincidencia temporal que el emisor del mensaje quizá desconozca. El banco, en cambio, sabe si la operación llegó a completarse. Ninguno puede medir por separado todos los efectos de la pausa.
+
+## Lo que vale una reclamación menos
+
+Antes de asignar a la operadora todo el importe de una pérdida evitada calcularía qué trabajo deja de asumir su propio equipo de atención. Una llamada que termina sin reclamación puede ahorrar tiempo en el banco, en Airtel o en ambos. El gráfico toma únicamente el coste de tramitar la reclamación en la operadora.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/contraste-economico.html", anim_shell="on") }}
+
+Con 600 reclamaciones menos se cubriría la campaña. Si 200 de las 700 evitadas vuelven como dudas sobre el aviso y duran lo mismo, solo se ahorran 75.000 rupias. Un acuerdo con los bancos tendría sentido si estos pueden documentar una reducción adicional de pérdidas entre los mismos usuarios.
+
+## El día que la alerta deja de sorprender
+
+Separaría el primer aviso del quinto. El equipo de producto vería, por grupos y sin consultar el contenido de los códigos, cuántas personas interrumpieron la llamada y cuántas repitieron la petición. Si las repeticiones se concentran entre quienes reciben avisos frecuentes, revisaría los criterios con atención al cliente antes de ampliar la cobertura.
+
+## El coste de llegar tarde
+
+Un aviso leído después de actuar puede aparecer como entregado en las estadísticas de red. Mediría el orden de los acontecimientos en pruebas consentidas con operaciones simuladas y teléfonos de distintas gamas. Si el mensaje llega puntual pero la pantalla tarda en mostrarlo, el siguiente trabajo corresponde al equipo de experiencia móvil.

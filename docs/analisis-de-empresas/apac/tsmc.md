@@ -4,7 +4,7 @@ seo_title: TSMC · La IA que trabaja lejos de los chips
 description: Cómo aplicó TSMC una red neuronal al agua fría de sus fábricas y qué habría que comparar para comprobar los 180 GWh de ahorro anual estimado.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -92,3 +92,19 @@ Los 190 millones de kWh equivalen a 190 GWh. La proximidad a los 180 GWh del agu
 Compararía horas con temperatura y humedad exteriores similares, una carga térmica equivalente y una mezcla de producción comparable. Separaría los periodos en que se modificó el funcionamiento de los equipos de litografía. Para cada bloque contrastaría el consumo del circuito completo, la estabilidad de la sala limpia y la proporción de producto válido. Si la planta utiliza un contador general y otros por equipo, comprobaría que cada ahorro se registra una sola vez.
 
 Después mediría el efecto económico con las tarifas de esas horas, incluyendo los costes de mantener sensores y revisar el modelo. El resultado que buscaría cabe en una pregunta. ¿Cuánto cuesta retirar la misma cantidad de calor sin reducir la producción válida? Esa cifra permitiría decidir si vale la pena extender el control a la siguiente fábrica.
+
+## Dos fábricas con el mismo contador
+
+El centro de operaciones que presenta [Midea](https://mbt.midea.com/global/news/six-major-products-of-midea-building-technologies-ranked-on-the-) permite relacionar energía, producción y estado de los equipos. En una planta de chips pediría además los cambios de carga térmica de las herramientas. Si una sala reduce actividad durante una actualización, el circuito de agua puede necesitar menos refrigeración incluso con el regulador anterior. Reservaría semanas con calendarios de producción coincidentes.
+
+## Cuánto vale un gigavatio hora adicional
+
+Para presupuestar una nueva planta tomaría únicamente el ahorro incremental frente al mejor control convencional disponible allí. El ejercicio utiliza una tarifa variable hipotética de tres dólares taiwaneses por kWh y deja intactos los cargos fijos. Un GWh equivale a un millón de kWh.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/contraste-economico.html", anim_shell="on") }}
+
+Ocho GWh dejan seis millones de margen. Si el contrato solo permite evitar dos dólares por kWh, los ocho GWh valen dieciséis millones y faltan dos. Aplicar el precio medio de toda la factura introduciría conceptos que la planta sigue pagando.
+
+## La semana de mayor demanda
+
+Instalaciones comprobaría la estabilidad del servicio y el equipo de proceso revisaría los lotes afectados por cualquier desviación. Mantendría separados el ahorro anual de energía y la potencia máxima contratada. Bajar el consumo de madrugada puede mejorar el primero sin cambiar la necesidad de capacidad en la tarde más exigente.

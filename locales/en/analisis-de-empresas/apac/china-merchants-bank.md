@@ -4,7 +4,7 @@ seo_title: China Merchants Bank · The work left after 99.4%
 description: China Merchants Bank reported a 99.4% first-attempt success rate. The exceptions help explain how much work still falls to a specialist.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -56,6 +56,10 @@ China Merchants Bank also credits AI-assisted account opening with a 35 percenta
 
 {{ include_html("snippets/analisis-de-empresas/apac/china-merchants-bank/alta.html", anim_shell="on") }}
 
+Branch guides show two concrete journeys. [Guangzhou](https://branch.cmbchina.com/0020/specialbusiness/20201019.htm) explains appointment booking across channels and mentions character recognition in its digital process. [Wuhan](https://branch.cmbchina.com/0027/notice/wh20211122xw.htm) describes checks by video or on a visit for simplified small business accounts. Each guide has local scope. I would use both to build test cases before attempting branch comparisons.
+
+A mobile booking may require a visit because of the characteristics of the business even when every field is correct. In cost per account I would separate that visit from a repeat visit caused by a missing signature. If both take an hour, the document capture budget should only expect to recover the second.
+
 ## The remaining sixty transactions
 
 Return to the opening workload. Suppose forty of the sixty are cleared by repeating a detail and the remaining twenty need a document check. Average time can be misleading. At one minute per retry and twenty per check, the twenty document requests would take four hundred of the four hundred and forty minutes of staff time.
@@ -63,3 +67,19 @@ Return to the opening workload. Suppose forty of the sixty are cleared by repeat
 {{ include_html("snippets/analisis-de-empresas/apac/china-merchants-bank/tiempo.html", anim_shell="on") }}
 
 I would ask for a sample of failed attempts by reason, a record of abandoned requests and a completion time for each task. I would also sample successes to check that the executed operation matched the client’s request. Which change would free more staff time, removing ten simple retries or resolving one twenty-minute document check?
+
+## A first attempt with two signatures
+
+The manual at [State Bank of India](https://yonobusiness.sbi.bank.in/ybdocs/3.7%20UM_Authorize_Transactons%20%28Authorier_Approver%29%20.pdf#page=4) distinguishes order preparation from signatory approval. It offers an edge case for a wholesale measure like CMB’s. If the first user sends a request to the second, the assistant may have completed its assignment while the institution is still waiting. I would separate dialogue success from completion of the approval chain.
+
+## The market’s last fifteen minutes
+
+An early exception leaves room for several questions. The same issue near closing can require special intervention. Consider a desk choosing between standby staff and better information accompanying rejected requests. The calculation values urgent interventions avoided by the second option.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-merchants-bank/contraste-economico.html", anim_shell="on") }}
+
+Thirty fewer interventions would leave 3,000 yuan net. If the six simplest cases would have cleared on renewal of expired permissions, the entire gain would vanish. Renewing permissions is the inexpensive alternative I would test first.
+
+## Sampling apparent successes first
+
+Operations would review requests accepted first time and later cancelled or corrected. I would reconstruct the original mandate and the institutional customer’s confirmation. If errors cluster in instructions spanning subsidiaries, I would require confirmation of the legal entity before interpreting the rest.

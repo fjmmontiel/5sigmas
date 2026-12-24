@@ -4,7 +4,7 @@ seo_title: Vale · Tres horas para el motor del molino 03
 description: En Vale Day 2026 un asistente relacionó el consumo eléctrico y la vibración de un motor en Tubarão. Qué ocurrió en la simulación y qué queda por medir.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -63,6 +63,14 @@ El sistema propuso encajar unas tres horas en la siguiente ventana de mantenimie
 
 {{ include_html("snippets/analisis-de-empresas/latam/vale/orden.html", anim_shell="on") }}
 
+## Un antecedente en las ruedas del tren
+
+En [una comunicación anterior sobre IA](https://vale.com/documents/44618/2699492/Newsroom_-_Innovation_-_Vale_creates_Artificial_Intelligence_Center_ID%3D1101.pdf/9c8de8f8-33dd-d186-1758-bc80c9370535?download=true&t=1672692635248&version=1.0#page=2), Vale describió sensores junto a la vía que medían señales de desgaste, impacto y temperatura de los conjuntos de ruedas. Al cruzarlos con otros registros, el equipo podía planificar compras y mantenimiento. La compañía comunicó un ahorro de 2,3 millones de reales el primer año, unas diez veces lo invertido en implantar aquel programa ferroviario. Ese resultado tiene un activo y un periodo propios.
+
+Una rueda vuelve a pasar frente al instrumento en viajes sucesivos. El motor de Tubarão permanece en su sitio y puede cambiar de carga muchas veces durante un turno. En el tren pediría la identificación física del conjunto que vuelve a medirse, incluso después de cambiarlo de vagón. En el molino pediría el régimen de trabajo al tomar cada medida. Ambos proyectos necesitan observaciones comparables antes de calcular deterioro.
+
+El dato ferroviario es útil para preguntar cómo se hizo la cuenta. ¿Qué compras se evitaron y cuáles se aplazaron? Una pieza que se sustituye seis meses después libera capital durante ese intervalo. Si finalmente se compra por el mismo importe, sumar su precio íntegro como ahorro permanente exageraría el resultado del primer año.
+
 ## Qué significan los 204.000 reales
 
 La demostración estimó que, de persistir la desviación, el impacto rondaría los 204.000 reales brasileños al mes. Para reconstruir el cálculo necesitaríamos el tonelaje mensual y el precio efectivo de la energía. El importe depende de cuánto dure el problema y de qué parte desaparezca con la intervención. [Estimación condicional de la empresa](https://www.vale.com/en/w/vale-day-2026-artificial-intelligence-tubarao/-/categories).
@@ -72,3 +80,23 @@ La demostración estimó que, de persistir la desviación, el impacto rondaría 
 Imaginemos que la inspección elimina la mitad del exceso de consumo durante quince días de un mes de treinta, a producción y tarifa constantes. El coste evitado en ese ejemplo sería de 51.000 reales antes de pagar piezas y trabajo. Si las tres horas coincidieran con una parada ya programada, su coste sería muy distinto al de ampliar esa parada tres horas.
 
 La pregunta para la próxima demostración es concreta. De todas las alertas que se enviaron al planificador, ¿cuántas acabaron en una avería confirmada y en una mejora que se mantuvo al volver a producir?
+
+## El motor que aún no tiene repuesto
+
+La instalación de sensores de [WEG](https://guides.weg.net/institutional/BR/pt/news/produtos-e-solucoes/honda-adota-sensores-weg-para-elevar-eficiencia-e-confiabilidade) en Honda permite separar observación continua y diagnóstico. En el ejemplo de Vale, recibir una indicación con margen para actuar solo tiene valor operativo si se consigue reservar al equipo de taller y el material necesario. Solicitaría las fechas de detección, confirmación y recepción del repuesto para la misma orden.
+
+## Tres horas dentro de una parada más larga
+
+Supongamos que otra reparación mantiene el molino detenido cinco horas y ambas tareas pueden hacerse simultáneamente. Añadir una intervención de tres horas podría dejar intacto el final de la parada. Para estimar el beneficio anual contaría solo horas de indisponibilidad adicional que la planificación consiguió evitar.
+
+{{ include_html("snippets/analisis-de-empresas/latam/vale/contraste-economico.html", anim_shell="on") }}
+
+Doce horas pagan el servicio. Equivaldrían a cuatro episodios de tres horas si cada uno evita una parada íntegra posterior. Con quince horas quedarían 45.000 reales. Estas cantidades son independientes de los 204.000 reales de la demostración.
+
+## El informe después del desmontaje
+
+Taller identificaría la pieza intervenida y lo observado. Producción contrastaría el consumo posterior con una carga comparable. Si baja la vibración y la energía permanece alta, conservaría ambos resultados. La coincidencia inicial pudo reunir dos causas distintas que requieren decisiones separadas.
+
+## El siguiente molino
+
+Probaría la explicación con otro equipo y su propio historial de carga. El coste de adaptar nombres de señales y órdenes antiguas formaría parte de la inversión. Una demostración sobre un motor conocido deja esa tarea pendiente para el comprador.

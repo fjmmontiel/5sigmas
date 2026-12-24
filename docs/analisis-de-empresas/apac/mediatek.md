@@ -4,7 +4,7 @@ seo_title: MediaTek · El chip que todavía espera una revisión
 description: MediaTek comunicó un 30 % más de productividad en diseños de dos nanómetros. Qué parte del trabajo cambia al acelerar la simulación con GPU.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,10 @@ MediaTek explica que sus equipos de diseño analógico y disposición física de
 
 El máximo de seis veces corresponde al rendimiento de la simulación con ese hardware. La productividad del 30 % se comunica para la adopción conjunta. Separar cuánto aporta cada pieza exigiría repetir el mismo diseño con y sin automatización, conservando el hardware, y después cambiar únicamente el hardware.
 
+Hay dos formas de terminar antes una tanda de pruebas. [La ficha de Spectre X](https://www.cadence.com/en_US/home/tools/custom-ic-analog-rf-design/circuit-simulation/spectre-x-simulator.html) pone el foco en simular circuitos grandes con la precisión requerida. Otro proveedor, [Synopsys, describe cómo detecta pruebas redundantes](https://www.synopsys.com/ai/ai-powered-eda/vso-ai.html) en la verificación digital. El primer planteamiento cambia los recursos o el tiempo necesarios para ejecutar una prueba. El segundo cambia cuáles llegan a ejecutarse. Son etapas distintas del diseño. El ejemplo de Synopsys ayuda a plantear la pregunta sobre cobertura sin atribuir esa herramienta a MediaTek.
+
+Separaría en el presupuesto el precio de repetir una simulación y el de ampliar las condiciones estudiadas. Si una ejecución pasa de seis horas a una y el ingeniero utiliza la ventana para probar seis combinaciones de temperatura y tensión, el lanzamiento quizá conserve la misma fecha. El valor aparecería si una combinación adicional descubre a tiempo un caso que obliga a cambiar el diseño. Pediría el historial de esas decisiones junto al consumo de cómputo.
+
 ## La cuenta de las diez horas
 
 Imaginemos un trabajo de diez horas consecutivas. Tres corresponden a simulación y siete a preparar casos, revisar resultados y corregir el circuito. Si la parte de simulación pasa de tres horas a media, la entrega completa baja a siete horas y media. Eso recorta un 25 % la duración. Con una cola de tareas idénticas y sin esperas, la capacidad por hora subiría un tercio.
@@ -74,3 +78,23 @@ Supongamos que en un turno llegan doce resultados y el equipo puede revisar ocho
 {{ include_html("snippets/analisis-de-empresas/apac/mediatek/cola.html", anim_shell="on") }}
 
 La siguiente métrica que pediría sería el tiempo desde una modificación hasta que un ingeniero acepta o rechaza el diseño con la misma cobertura de pruebas. ¿Cuántas decisiones adicionales caben antes de la fecha de envío a fábrica?
+
+## Cuando la simulación acaba mientras duerme el revisor
+
+En la fábrica de [SK hynix](https://news.skhynix.com/en/sk-hynix-vp-seungyong-doh-awarded-bronze-tower-order-of-industrial-service-merit/) hay que coordinar el movimiento del material con las máquinas que lo reciben. En MediaTek el resultado viaja de una simulación a un ingeniero. Si ambas ejecuciones terminan de madrugada y la reunión de revisión empieza a las nueve, la versión rápida puede liberar GPU sin adelantar la decisión del equipo.
+
+## Qué cuesta volver a lanzar una comprobación
+
+Una simulación rápida abre la posibilidad de explorar más combinaciones. Compararía un proyecto que mantiene fija la cobertura con otro que dedica todo el tiempo disponible a buscar casos límite. El primero puede cancelar capacidad contratada. El segundo compra información sobre errores que de otro modo llegarían a una revisión posterior.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mediatek/contraste-economico.html", anim_shell="on") }}
+
+Con 260 bloques quedarían 36.000 dólares. Si ingeniería reinvierte cien en ampliar la cobertura, faltan 24.000 para pagar el entorno mediante ahorro directo. El informe de cierre tendría que explicar qué defectos adicionales se detectaron con esos cien bloques.
+
+## La versión que recibe el equipo de diseño
+
+Registraría la versión del diseño al lanzar y al revisar cada prueba. Un resultado válido para la revisión anterior puede haber quedado obsoleto antes de leerse. El responsable de verificación distinguiría carreras canceladas a tiempo, resultados útiles y aquellos que hubo que repetir porque cambió una dependencia.
+
+## La entrega que fija el calendario
+
+Para el siguiente diseño reservaría una semana con el mismo conjunto de pruebas y acceso garantizado a revisores. Si entonces aparece una ventaja de calendario que antes faltaba, compararía el coste de reorganizar guardias con el de contratar más cómputo.

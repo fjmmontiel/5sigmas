@@ -4,7 +4,7 @@ seo_title: Ecopetrol · Por qué la cuenta de la IA da un 7 %
 description: Ecopetrol atribuye 3,5 millones de dólares a la IA en 2025. Una bomba de crudo explica por qué calcula el retorno a cinco años.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,14 @@ Si ayer consumió 1.000 kWh para mover 10.000 barriles y hoy necesita 900 para m
 
 Una alerta de mantenimiento plantea otro problema. Si adelanta una reparación al turno de noche y evita una parada durante el día, hay que comprobar cuánto petróleo adicional llega a venderse. Si un tanque habría cubierto la parada, es posible que el cliente hubiese recibido el pedido de todas formas.
 
+## Un segundo libro de ahorros en Cenit
+
+En [su balance de eficiencia energética](https://www.ecopetrol.com.co/wps/portal/Home/es/noticias/detalle/ecopetrol-ahorro-gas-y-energia-equivalente-al-consumo-anual-de-mas-de-1-millon-de-hogares), Ecopetrol atribuye a Cenit, la compañía de transporte y logística del grupo, un ahorro de 0,21 petajulios. Convertir esa unidad ayuda a entender el volumen. A razón de 3,6 terajulios por GWh, son unos 58,3 GWh de energía equivalente. Esa equivalencia física no permite valorar todo el ahorro con una tarifa eléctrica ni atribuírselo a un algoritmo.
+
+Para conciliar el informe de energía y el de transformación digital empezaría por las estaciones donde ambos registran proyectos. Buscaría el identificador de la bomba, los periodos de referencia y el instrumento de medida. En una estación con un variador nuevo y un cambio simultáneo de programación, el contador recoge los dos efectos. Sumar íntegramente el ahorro de ambas fichas podría duplicar la misma factura.
+
+El contraste más útil sería un periodo en el que el equipo renovado funcionó con la programación anterior. Si falta, presentaría el resultado conjunto y dejaría abierta la atribución individual. Para el siguiente presupuesto esa distinción decide entre extender el software a otras estaciones o renovar primero los equipos físicos.
+
 ## El tamaño de la operación
 
 En los [estados consolidados](https://files.ecopetrol.com.co/web/esp/estadosfinancieros/202512-pyg-gee.pdf#page=1), los ingresos por contratos con clientes pasaron de 133,328 billones de pesos colombianos en 2024 a 119,694 billones en 2025. El coste de ventas cayó menos que los ingresos. Por cada cien pesos vendidos quedaron 31,4 pesos de beneficio bruto en 2025 frente a 35,1 un año antes.
@@ -68,3 +76,23 @@ Una instalación pagada en 2023 puede seguir ahorrando energía en 2025. Los res
 {{ include_html("snippets/analisis-de-empresas/latam/ecopetrol/plazos.html", anim_shell="on") }}
 
 En el [tercer trimestre de 2026](https://files.ecopetrol.com.co/web/esp/informacion%20relevante/circular-012-3t26.pdf#page=27) la compañía describió cómo organizaría más de 10.000 conjuntos de datos en 23 dominios y 100 subdominios. Para contrastar aquel 7 % pediríamos una conexión muy precisa entre esos datos. ¿Podemos seguir cada alerta desde la lectura de la bomba hasta la factura eléctrica o el barril vendido, con fecha de inversión y coste de la intervención?
+
+## Las horas disponibles antes de parar
+
+El ejemplo de mantenimiento presentado por [Vale](https://www.vale.com/en/w/vale-day-2026-artificial-intelligence-tubarao/-/categories) deja una pregunta para el bombeo de crudo. ¿Cuánto tiempo transcurre desde el aviso hasta que el equipo puede actuar? Si el repuesto tarda más que la antelación obtenida, el modelo puede anticipar el fallo y dejar intacto el coste de parada. Revisaría la disponibilidad de piezas al emitir cada aviso.
+
+## El margen de una hora recuperada
+
+Una bomba redundante permite mantener el caudal aunque una unidad esté fuera de servicio. Valoraría las horas durante las que el sistema completo habría entregado menos producto. Del diferencial restaría la energía y el mantenimiento que exige operar el equipo de reserva.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ecopetrol/contraste-economico.html", anim_shell="on") }}
+
+Setenta y ocho horas dejan 90.000 dólares después de pagar la cobertura. Si veinticuatro se recuperan bombeando más tarde sin coste adicional, solo 54 representan producción adicional. Su valor de 270.000 deja un déficit de 30.000.
+
+## La orden que permite auditar el beneficio
+
+Mantenimiento registraría qué avería esperaba, cuándo se habría intervenido siguiendo el plan ordinario y qué encontró al desmontar. Finanzas comprobaría la producción del periodo y el margen aplicable entonces. Una misma orden puede ahorrar una reparación urgente y evitar una pérdida de volumen. Cada efecto necesita su propia evidencia.
+
+## Cinco años de equipos distintos
+
+Seguiría cada instalación desde su puesta en marcha. Los equipos que se retiraron antes de cinco años permanecerían en la cuenta con el coste ya pagado. Limitar el análisis a los que siguen activos favorecería a los proyectos que sobrevivieron.

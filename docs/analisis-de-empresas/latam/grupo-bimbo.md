@@ -4,7 +4,7 @@ seo_title: Grupo Bimbo · La norma que cambió ayer
 description: Grupo Bimbo describe un agente de IA para consultar políticas en GB On. Una devolución permite probar si el sistema encuentra la versión vigente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -64,3 +64,37 @@ Si el portal responde bien a 98 de cien consultas y las dos equivocaciones corre
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/prueba.html", anim_shell="on") }}
 
 Registraría la hora de entrada en vigor y la de la primera respuesta correcta en cada país. En las horas que separan ambas, ¿cuántas devoluciones tiene que volver a tramitar el equipo?
+
+## El pedido aceptado con la norma anterior
+
+En el asistente interno que presenta [Caixa Seguridade](https://www.caixaseguridade.com.br/Documents/Relatorio_de_Sustentabilidade_CVP_2024.pdf#page=29), dos contratos próximos pueden requerir respuestas distintas. Para Bimbo plantearía una devolución solicitada hoy por un pedido aceptado el mes pasado. La política aplicable podría depender de la fecha del pedido, del reparto o de la devolución. Antes de medir si el agente recupera el documento más reciente, pediría al responsable comercial que identifique el hecho que determina la versión correcta.
+
+## El coste de volver a la tienda
+
+Una duda resuelta antes de que salga el vehículo puede evitar un segundo viaje. Otra aclarada después de la visita quizá solo ahorre una llamada. La prueba compara el agente con un índice de políticas actualizado que muestre la misma información al preparar la ruta. El beneficio pertenece a la diferencia entre ambos.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/contraste-economico.html", anim_shell="on") }}
+
+Con 260 visitas se conservan 10.800 pesos. Si setenta coincidían con una entrega prevista para el día siguiente y apenas requerían trabajo adicional, quedarían 190 viajes completos. A 180 pesos cada uno se recuperan 34.200, por debajo del coste mensual.
+
+## Las instrucciones de una cadena concreta
+
+Una cadena puede haber acordado condiciones distintas de las generales. En la prueba dejaría que dos comerciales pregunten por el mismo producto para clientes diferentes. El dueño del contrato verificaría que cada uno recibe la instrucción aplicable a su cuenta y una referencia que pueda abrir con sus permisos.
+
+## La circular que sigue en la furgoneta
+
+El día del cambio compararía la respuesta del portal con la copia descargada la víspera. Si el reparto trabaja sin conexión durante parte del día, registraría cuándo el material nuevo llegó realmente a cada ruta. La fecha de publicación central puede preceder en horas a la primera oportunidad de utilizarla.
+
+## El incentivo de preguntar menos
+
+Una buena respuesta puede hacer innecesaria la misma pregunta mañana. Mediría errores de devolución por pedido y tiempo hasta la primera respuesta válida después de cada cambio. Pagar por volumen de mensajes premiaría procedimientos difíciles de entender.
+
+## La siguiente política que incorporaría
+
+Empezaría por documentos con muchas consultas y pocos anexos exclusivos. Para incorporar acuerdos complejos exigiría primero que el área comercial pueda identificar qué excepciones siguen vivas. Un índice de contratos caducados consume trabajo aun cuando ninguna respuesta llegue a producción.
+
+El empleado quizá sea la segunda persona en hacer la pregunta. En 2022 [Bimbo explicó cómo concentró la comunicación con clientes y consumidores](https://grupobimbo.com/en/node/1489) en GB Connection Center e incorporó la atención por WhatsApp. Dos años antes ya había contado [cómo cambiaron los horarios de reparto](https://grupobimbo.com/es/prensa/noticias/comunidad/bimbo-y-covid-19-la-operacion-y-la-ayuda-pasan-la-prueba) y qué papel desempeñaba el centro de contacto para escuchar a los tenderos. Son precedentes de trabajo entre canales. La documentación citada deja abierta la conexión técnica entre el centro y el agente de GB On.
+
+Imaginemos que un tendero preguntó el lunes y recibió una promesa de recogida para el miércoles. Una circular del martes cambia el procedimiento. El repartidor que pregunta el miércoles recibe una instrucción perfectamente vigente y llega a una conclusión incompatible con lo prometido. Un evaluador que solo conozca la última circular calificará la respuesta como correcta.
+
+Para reconstruir la incidencia buscaría el compromiso original y la fecha desde la que el cambio afecta a pedidos pendientes. Si la circular guarda silencio sobre esa transición, enviaría el caso al responsable de la política. Su resolución puede servir a todos los pedidos abiertos esa semana. El ahorro más duradero puede venir de corregir una frase cada vez que cambia la norma.

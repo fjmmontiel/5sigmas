@@ -75,7 +75,7 @@ El ejemplo ayuda a entender el problema de clasificación. Si la misma factura c
 
 ## Otra inversión del mismo cliente
 
-En junio de 2024 [AGL anunció su acuerdo con Kaluza](https://www.agl.com.au/about-agl/news-centre/2024/june/strategic-partnership-and-equity-investment-in-kaluza?giha9n=hrd26h). Estimó en unos 300 millones de dólares australianos el coste de implantar el componente residencial y de pequeños negocios de su transformación minorista durante cuatro ejercicios desde el fiscal 2024. También anunció una inversión de unos 150 millones de dólares australianos en el capital de Kaluza. La segunda compra una participación. La primera financia una implantación. Ninguna permite calcular los ingresos de IA de TCS.
+En junio de 2024 [AGL anunció su acuerdo con Kaluza](https://www.agl.com.au/about-agl/news-centre/2024/june/strategic-partnership-and-equity-investment-in-kaluza). Estimó en unos 300 millones de dólares australianos el coste de implantar el componente residencial y de pequeños negocios de su transformación minorista durante cuatro ejercicios desde el fiscal 2024. También anunció una inversión de unos 150 millones de dólares australianos en el capital de Kaluza. La segunda compra una participación. La primera financia una implantación. Ninguna permite calcular los ingresos de IA de TCS.
 
 Ese antecedente importa al repartir méritos. Si el nuevo sistema de facturación corrige lecturas duplicadas antes de que llegue la consulta, el asistente recibirá menos casos difíciles. Compararía clientes que ya comparten plataforma y tarifa, separando las fechas de migración y de activación del asistente. De otro modo, la reducción de llamadas podría acabar en los informes de éxito de dos proveedores.
 

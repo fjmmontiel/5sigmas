@@ -4,7 +4,7 @@ seo_title: TSMC · The AI at work away from the chips
 description: How TSMC applied a neural network to chilled water at its fabs and how to test the estimate of 180 GWh in annual electricity savings.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -75,3 +75,19 @@ Those 190 million kWh equal 190 GWh. The proximity to the 180 GWh figure for chi
 I would compare hours with similar outdoor temperature and humidity, equivalent thermal loads and a comparable production mix. I would separate the periods when the operating mode of the lithography machines changed. For each block I would compare electricity use across the whole circuit, cleanroom stability and the proportion of output that passed inspection. Where the plant uses a main meter and separate equipment meters, I would check that each saving is counted only once.
 
 I would then assess the financial effect using the tariffs for those hours, including the cost of maintaining sensors and reviewing the model. The result I would look for fits into one question. How much does it cost to remove the same amount of heat without reducing usable output? That figure would help decide whether to extend the controls to the next fab.
+
+## Two plants with the same meter
+
+The operations centre described by [Midea](https://mbt.midea.com/global/news/six-major-products-of-midea-building-technologies-ranked-on-the-) connects energy, production and equipment status. In a chip fab I would also request tool heat-load changes. If a room slows during an upgrade, its water loop may need less cooling even with the previous controller. I would reserve weeks with matching production schedules.
+
+## Pricing one additional gigawatt-hour
+
+For a new plant budget I would take only incremental savings against the best conventional control available there. This exercise assumes a variable tariff of three Taiwan dollars per kWh with fixed charges unchanged. One GWh equals one million kWh.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/contraste-economico.html", anim_shell="on") }}
+
+Eight GWh leave a six-million surplus. If the contract saves only two dollars per kWh, eight GWh are worth sixteen million and the shortfall is two million. Applying the average bill rate would include charges the plant still pays.
+
+## The peak demand week
+
+Facilities would check service stability and the process team would review lots affected by any deviation. I would keep annual energy savings separate from contracted peak demand. Lower overnight use can improve the first without changing the capacity needed on the busiest afternoon.

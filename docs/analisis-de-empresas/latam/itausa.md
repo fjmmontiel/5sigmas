@@ -4,7 +4,7 @@ seo_title: Itaúsa y la columna que conviene dejar fuera del chat
 description: Itaúsa abrió la IA a toda su plantilla. Diez embajadores ayudan a distinguir qué datos pueden salir de una hoja de cálculo.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -53,6 +53,14 @@ El [informe integrado de 2025](https://api.mziq.com/mzfilemanager/v2/d/afd9200b-
 
 {{ include_html("snippets/analisis-de-empresas/latam/itausa/retorno.html", anim_shell="on") }}
 
+## La fecha que cambia el descuento de la cartera
+
+[Itaúsa explica su descuento](https://ri.itausa.com.br/informacoes-financeiras/valor-do-portfolio-e-desconto/) a partir de la diferencia entre su valor de mercado y las participaciones que mantiene. Las cotizadas aportan precios de mercado y las demás requieren otras referencias de valoración. Para un asistente que prepara una nota, recuperar todos los números correctos no basta si corresponden a fechas diferentes.
+
+Supongamos una cartera neta de cien y una capitalización de ochenta. El descuento sería del 20 %. Si el mercado de la matriz permanece cerrado mientras la valoración empleada para la cartera sube a 110, el cálculo pasa al 27,3 %. El cambio de 7,3 puntos puede proceder enteramente del desfase de las referencias. Las cifras son ilustrativas y no corresponden a la cotización de Itaúsa.
+
+Pediría que la persona encargada de relaciones con inversores pueda reconstruir las dos columnas con fecha, moneda y participación efectiva. El asistente podría señalar diferencias de corte y reservar a la persona la decisión de actualizar el comentario. Mediría errores evitados frente a la misma hoja con una regla sencilla que avise de fechas diferentes.
+
 ## Diez personas para detectar dónde se atasca el trabajo
 
 Antes de elegir herramientas, Itaúsa consultó a sus equipos y buscó tareas donde la IA pudiera ayudar. Impartió talleres a la plantilla y a la dirección, preparó una guía y creó un grupo de embajadores. Su trabajo consistía en reunirse con cada área, resolver dudas y localizar barreras. En diciembre de 2025, diez personas reunían quince iniciativas de adopción, según el [balance del programa](https://api.mziq.com/mzfilemanager/v2/d/afd9200b-9b01-4d1c-bdd9-9b2c1e9b3b4d/93f626ea-02be-5fdc-ffc8-4b73efa07c4d?origin=2#page=59).
@@ -68,3 +76,23 @@ El [código de Itaúsa](https://api.mziq.com/mzfilemanager/v2/d/afd9200b-9b01-4d
 {{ include_html("snippets/analisis-de-empresas/latam/itausa/minutos.html", anim_shell="on") }}
 
 El reloj se detendría cuando la nota fuese apta para circular. Si preparar los datos lleva cinco minutos y redactar otros cinco, una revisión de veinte minutos agota todo el margen frente a un proceso manual de media hora. ¿Cuántas de las quince iniciativas siguen ahorrando tiempo después de esa revisión?
+
+## La nota que vuelve al consejo
+
+El uso de actas descrito por [Mizuho](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53) permite situar el problema de Itaúsa antes de redactar. Una hoja puede contener una columna pública y otra con una hipótesis interna sobre la participada. Si el analista copia ambas para explicar una variación, el control llega tarde aunque el resultado final solo cite la primera. Prepararía una vista autorizada de los datos de partida.
+
+## El coste de comprobar diez veces una tabla
+
+Compararía la revisión individual por cada analista con un equipo que certifica una tabla común al publicar resultados. La segunda alternativa exige mantener las definiciones y comunicar rectificaciones. Puede compensar cuando varias notas distintas parten del mismo estado financiero.
+
+{{ include_html("snippets/analisis-de-empresas/latam/itausa/contraste-economico.html", anim_shell="on") }}
+
+Con 265 revisiones quedan 9.750 reales. Tres rectificaciones que obliguen a rehacer 25 notas cada una al mismo coste consumirían 11.250. Registrar qué documentos dependen de cada celda evita reabrir informes que nunca usaron el dato cambiado.
+
+## Los límites del embajador
+
+Un embajador ayudaría a localizar la herramienta autorizada y a reproducir la consulta con datos ficticios. El propietario del dato resolvería qué información puede utilizarse y la persona que firma la nota comprobaría las cifras contra el documento original. Separar esas tareas evita que una ayuda informal se interprete como autorización.
+
+## El mes de resultados
+
+Mediría el tiempo hasta resolver dudas durante la semana en que varias participadas publican a la vez. Un buen promedio anual puede ocultar la única cola que retrasa la entrega al consejo.

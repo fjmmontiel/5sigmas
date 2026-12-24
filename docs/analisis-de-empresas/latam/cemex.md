@@ -57,6 +57,8 @@ La desviación estándar resume la dispersión en torno a la media. Si partiera 
 
 La propia página del piloto sitúa la adopción de IA en los molinos de crudo y acabado en torno al 80 %. Para entender qué queda fuera pediría una distinción que la cifra agregada deja abierta. ¿Se cuentan horas de control, decisiones aceptadas o equipos conectados? Si el operador retoma el mando al cambiar de producto, evaluar solo los periodos en automático dejaría fuera justo las transiciones que más interesa mejorar.
 
+La [ficha de la planta de cemento de New Braunfels](https://www.cemexusa.com/w/new-braunfels-balcones-cement-plant) sirve para fijar el perímetro. En una comparación de plantas prepararía una cuenta por producto y cliente. Si Balcones dedica más horas al cemento de mayor salida, los molinos pueden elevar la producción vendible aunque ningún equipo gane velocidad. Para separar el efecto de la programación repetiría el cálculo con la mezcla de pedidos anterior.
+
 ## La prueba del contador
 
 Supongamos que diez toneladas consumían cien unidades de electricidad cada una. Con una mejora del 5 % se necesitan 950 unidades para el mismo lote. Al fabricar once se llega a 1.045. A partir de un crecimiento del volumen de aproximadamente el 5,26 %, el consumo total supera al inicial. Es una cuenta ilustrativa con una intensidad constante en el nuevo régimen.

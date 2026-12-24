@@ -81,6 +81,10 @@ Guardaría juntas las imágenes tomadas antes y después de girar una placa, as�
 
 Una devolución meses después suele describir el síntoma en el aparato montado. Para asociarla con una imagen hace falta mantener la relación entre el número de serie final y la placa instalada, incluidas las sustituciones del taller. Sin ese enlace, un defecto que escapó puede acabar en la cuenta de otra revisión del producto.
 
+Otra inversión posible consiste en cambiar lo que se mide. [MVTec 3D-AD](https://www.mvtec.com/research-teaching/datasets/mvtec-3d-ad) reúne más de cuatro mil escaneos de diez categorías de objetos obtenidos con un sensor industrial tridimensional. El conjunto ofrece un punto de partida para comparar una imagen plana con una medición de profundidad. No hay constancia aquí de que sea el equipo de AION.
+
+Separaría abolladuras y cambios de color en la compra de una cámara. Para las primeras pediría al laboratorio una referencia de profundidad. Para los segundos, una muestra bajo luz controlada. Si casi todas las revisiones caras nacen del color, la nueva dimensión puede aportar poco y exigir otra calibración por línea. Ese desglose permitiría comparar una inversión en iluminación con la segunda cámara.
+
 ## La paradoja de una línea con pocos defectos
 
 Supongamos que en un turno salen mil piezas y diez tienen defectos. El sistema detecta nueve y deja escapar una. Entre las 990 buenas señala 45 por error. Encuentra el 90 % de las defectuosas y, al mismo tiempo, solo una de cada seis piezas que envía a revisión tiene un defecto. Los dos porcentajes describen el mismo turno.

@@ -73,6 +73,8 @@ Si la frase sobre el crédito se corrige al terminar la reunión, consume minuto
 
 Prepararía pares de frases en los que solo cambie una condición. El cliente quiere renovar si baja el tipo. El cliente quiere renovar aunque suba el tipo. Pediría a un revisor que, leyendo únicamente el acta, eligiese la acción siguiente y señalase qué palabras la justifican. Medir coincidencia de vocabulario daría demasiado crédito a dos instrucciones casi idénticas con efectos comerciales contrarios.
 
+Hay una versión anterior con la que comparar el coste. [Mizuho sitúa el lanzamiento de Wiz Chat para empleados en Japón en junio de 2023](https://www.mizuhogroup.com/digital/aix-generative-ai) y describe funciones de resumen de textos largos, incluidas transcripciones de reuniones. Si una oficina ya utiliza esa función, el comprador debería medir qué se gana al conectar el acta con la siguiente tarea. Prepararía un borrador con cada herramienta y seguiría cuántos compromisos llegan con el responsable y la fecha correctos a la agenda del día siguiente.
+
 ## De cuarenta minutos a una cita disponible
 
 Tomemos una tarea de cuarenta minutos y apliquemos justo el 70 % de reducción. Quedarían doce minutos. Si la comprobación ya está incluida, se liberan veintiocho. Si el banco midió solo hasta el borrador y la nueva revisión exige ocho minutos adicionales, el ahorro baja a veinte. El informe no resuelve ese detalle para el ejemplo. Sumar ocho minutos por segunda vez penalizaría al sistema si la revisión ya estaba medida.

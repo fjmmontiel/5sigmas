@@ -4,7 +4,7 @@ seo_title: Coca-Cola FEMSA · More sales or earlier sales?
 description: Coca-Cola FEMSA uses AI simulations in Brazil, Mexico and Colombia. How much extra volume remains once the promotion ends?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -34,6 +34,8 @@ Dividing total revenue by unit cases gives 66.22 pesos in 2024 and 70.30 in 2025
 
 {{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/caja.html", anim_shell="on") }}
 
+Consider [the third quarter 2025 breakdown](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2025/coca-cola-femsa-resultados-3t25.pdf#page=15). Mexico accounted for 50% of volume and 39% of transactions using the presentation’s rounded shares. Dividing those shares gives volume per transaction close to 1.28 times the group average. A campaign could look better by cases than by purchase occasions simply because of Mexico’s weight in the sample.
+
 ## How a recommendation reaches the shelf
 
 [Page 32 of the 2025 integrated report](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=32) gives a clue about who gets the information. After completing the rollout of Juntos+ Advisor in Mexico and Brazil, Coca-Cola FEMSA said it had reached 72% of its total sales force. A sales representative can use the tool to decide which customers to visit first and which products to check on the shelf.
@@ -43,6 +45,10 @@ The company describes a combination of transaction and customer behaviour data, 
 The denominator behind that 72% is the sales force. We still need to know what share of offers were recommended, accepted, put on the shelf and ultimately taken up by a shopper. Each step narrows the population in which the next one can be measured.
 
 The dates also help. The report listed Colombia and Guatemala among the planned 2026 rollouts of Advisor. Yet the next page already mentioned Colombia when describing promotion simulations. A company can work on selecting offers in a country before deploying a field sales tool there. Treating the two initiatives as a single launch would obscure that distinction.
+
+[The Juntos+ presentation for traditional retail](https://coca-colafemsa.com/assets/files/boletines/2025/05112025-coca-cola-femsa-consolida-su-ecosistema-digital-omnicanal-vf.pdf#page=1) puts the shopkeeper at the centre of the decision. That calls for two ledgers. The bottler sees an order for cases. The shopkeeper ends the day with cash, bottles in the cooler and perhaps a balance payable on the delivery. A recommendation could improve the first ledger at the expense of working capital in the second.
+
+Imagine twenty extra cases delivered on credit and eight remaining in store at the due date. At a cost of one hundred pesos each, the retailer still has eight hundred pesos tied up. Before repeating the offer I would ask whether the retailer advanced personal funds, dropped another product or obtained longer terms. Each answer changes the return on running the promotion for another cycle.
 
 ## What you ask a simulation to do
 
@@ -73,3 +79,19 @@ Before starting, agree which decisions remain with the representative and record
 Follow the accounts until stock returns to normal. Deduct lost margin on other pack sizes, the cost of the sales visit, the discount and the cost of running the tool. If the first order rises and subsequent orders fall by the same amount, the simulation has brought demand forward. I would expand use only if assisted selection outperformed the previous commercial process over several complete cycles.
 
 To test the AI recommendation, I would group similar stores and randomly assign the offer within each group. I would track consumer purchases, orders and stock through the next replenishment. After allowing for the subsequent dip in sales, how much extra margin did each party keep?
+
+## The promotion that never chilled
+
+The cooler camera case at [Arca Continental](https://www.arcacontal.com/en/noticia/financial/arca-continental-invests-startup-enhance-traditional-channel-ai-cooling-equipment) adds a variable missing from many commercial plans. A discount may be live at checkout while no cold product remains visible. Calling that a failed promotion would attribute a replenishment constraint to price. I would review availability during peak hours before retraining the simulation.
+
+## What remains in week two
+
+The calculation takes the bottler’s perspective. I would deduct retailer support, freight and lost contribution on other formats. A family pack replacing a small bottle can raise litres while cutting order margin. I would use equivalent cases of equal volume.
+
+{{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/contraste-economico.html", anim_shell="on") }}
+
+If 15,000 extra cases arrive then the following week falls 4,000 short of control, 11,000 remain. The balance is a 4,000-peso loss. Closing the report the previous Sunday would have shown a 12,000 gain.
+
+## The sales team’s incentive
+
+I would settle the trial using store sales to consumers and subsequent replenishment orders. Salespeople could reject a suggestion for lack of space and log why. I would examine those shops too so that the model learns about more than easy promotions.

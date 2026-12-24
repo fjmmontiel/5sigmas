@@ -4,7 +4,7 @@ seo_title: Credicorp · One pending payment and two enquiries
 description: Credicorp measures the requests BCP and Yape chatbots resolve. What changes if the same customer later calls about the same payment?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,14 @@ How many customer issues were resolved? Here the unit changes. The 30% to 50% ra
 
 {{ include_html("snippets/analisis-de-empresas/latam/credicorp/canales.html", anim_shell="on") }}
 
+## The payment that went somewhere else
+
+[Yape’s guide to missing credits](https://www.yape.com.pe/preguntas-frecuentes/enviar-y-recibir-yapeos/que-hago-si-me-hicieron-un-yapeo-y-no-lo-veo-en-mis-movimientos) distinguishes checking entries or balance changes and finding out whether funds reached another wallet or card. It also distinguishes support paths by registration type. I would reconstruct which situation explains each return to chat.
+
+Consider two shops expecting fifty soles. One receives payment minutes after the chat. The other discovers the payer used a different destination. For the first, locating the entry when posted is enough. For the second, refreshing the right screen for the wrong account merely prolongs the wait. I would ask when the merchant considered the sale complete and which record supported that decision.
+
+That design assigns spending to the specific problem. Status information can solve the first. The second requires identifying the payment channel earlier and explaining the handover. Faster bot answers alone would barely change that journey.
+
 ## Seven days to check
 
 In an illustrative sample of a hundred questions about pending payments, the assistant marks forty as resolved. Ten of those people call about the same payment. Linking both contacts by transaction over seven days leaves thirty closures without a repeat. We still need to check whether the recipient got the money or the sender received a refund.
@@ -53,3 +61,27 @@ In an illustrative sample of a hundred questions about pending payments, the ass
 I would also check the reverse case. A customer may receive the money and call again because the confirmation is ambiguous. The payments team settled the transaction and the message created extra work. Separating the causes helps decide whether to change the assistant’s answer, the notification or the payment process.
 
 For the person who started the conversation, the original question still matters most. Where is the money and when can it be used?
+
+## One answer across two brands
+
+The search demonstration at [Banco de Crédito del Perú](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-funciona-el-nuevo-buscador-inteligente-del-bcp) identifies an initial step. Customers may find instructions and then check the movement in Yape. If each team closes its part, one question can generate two resolutions. A financial group needs to know how many people had to repeat themselves when switching apps.
+
+## The value of shared context
+
+I would test a tracking reference customers can take to the second channel. Receiving staff would see the date and issue type within their authorised scope. I would compare reconstruction needs against customers following the existing path.
+
+{{ include_html("snippets/analisis-de-empresas/latam/credicorp/contraste-economico.html", anim_shell="on") }}
+
+Avoiding 3,800 repeats leaves 9,600 soles. At 24 per identity exception, four hundred consume the gain. How many returning customers can retrieve the reference matters to pilot economics.
+
+## Closing on Friday
+
+Reconciliation would follow a sample of payments pending over the weekend. I would separate ordinary settlement from cases needing a corrected instruction. A conversation may reassure without accelerating a transfer. I would ask whether customers understood when to check again.
+
+## What the parent can add up
+
+I would add channel costs and divide by unique cases with verified outcomes, also reporting each brand separately. A consolidated gain can justify group funding for an integration that adds work at one subsidiary while saving more elsewhere.
+
+[Yape’s help centre distinguishes the email receipt from the in-app entry](https://www.yape.com.pe/preguntas-frecuentes/yapeo-de-servicios/recibire-una-constancia-de-pago-por-pagar-mis-servicios-con-yape). [It also describes differences in payment hours across billers](https://www.yape.com.pe/preguntas-frecuentes/yapeo-de-servicios/que-debo-hacer-si-tengo-inconvenientes-para-yapear-mis-servicios). Two people writing “I can’t see the payment” may be waiting for different things. One has a recorded charge and is looking for the email. The other tried to pay after the company stopped accepting payments for the day.
+
+To evaluate support I would reconstruct both journeys with identical opening messages. In the first the clock stops when the person locates proof of payment. In the second I would separately mark when the person learnt the reason and when the biller recorded payment. If responses accelerate but confirmation still comes the following day, shortening that last wait will require a conversation with the biller.

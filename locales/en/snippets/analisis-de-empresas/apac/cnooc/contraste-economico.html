@@ -1,0 +1,39 @@
+<div class="cnooc-contraste-economico" data-demo="cnooc-contraste-economico" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.cnooc-contraste-economico) {
+
+ :scope { color:#17263d; background:#f5f8ff; padding:clamp(16px,4vw,36px); border-top:4px solid #163a98; --gain:#08665d; --loss:#964112; --pivot:#163a98; --track:#dae3f5; }
+ h3 { margin:0; font-size:clamp(22px,3vw,32px); line-height:1.16; }
+ p { margin:.65rem 0; line-height:1.45; }
+ fieldset { display:flex; flex-wrap:wrap; gap:.4rem; border:0; padding:0; min-width:0; margin:.9rem 0; }
+ legend { font-weight:700; margin-bottom:.45rem; }
+ label { position:relative; cursor:pointer; display:flex; }
+ input { position:absolute; opacity:0; height:1px; width:1px; }
+ label span { border:1px solid currentColor; padding:.45rem .6rem; border-radius:6px; min-height:44px; display:flex; align-items:center; font-size:.8rem; font-weight:600; }
+ input:focus-visible + span { outline:3px solid currentColor; outline-offset:3px; }
+ input:checked + span { box-shadow:inset 0 -4px 0 var(--pivot); color:var(--pivot); }
+ .case { display:none; flex-basis:100%; min-width:0; margin-top:.5rem; }
+ .axis { position:relative; height:30px; background:var(--track); margin:.7rem 0 .4rem; }
+ .axis::before { display:none; content:""; position:absolute; height:calc(100% + 12px); top:-6px; left:50%; border-left:2px solid currentColor; }
+ .axis i { display:block; height:100%; position:absolute; top:0; }
+ .scale { display:flex; justify-content:space-between; gap:8px; font-size:.75rem; }
+ .scale span:last-child { text-align:right; }
+ .result { display:block; text-align:center; font-variant-numeric:tabular-nums; font-size:1.3rem; margin:.6rem 0; }
+ .ref { padding-top:.7rem; border-top:1px solid currentColor; font-size:.72rem; }
+ @media (prefers-reduced-motion:no-preference) { .axis i { animation:widen .34s ease-out; } }
+ @keyframes widen { from { transform:scaleX(0) } }
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .cnooc-contraste-economico {color:#eef2ff;background:#17263d;--pivot:#b5caff;--track:#364966;--gain:#69dec9;--loss:#ffbe8e}
+</style>
+<h3>Spending versus value recovered</h3><p>The catalogue costs 180,000 yuan annually. Each avoided duplicate report costs 15,000.</p><fieldset><legend>Select the view</legend>
+<label><input name="cnooc-contraste-economico" type="radio" value="0" checked><span>7 reports</span></label>
+<label><input name="cnooc-contraste-economico" type="radio" value="1"><span>14 reports</span></label>
+<label><input name="cnooc-contraste-economico" type="radio" value="2"><span>23 reports</span></label>
+<div class="case case0"><p>Value recovered <strong>105 000 CNY</strong></p><div class="axis" style="height:5px;margin:12px 8px 20px" aria-hidden="true"><i style="width:30.435%;background:var(--gain);transform-origin:left"><b style="position:absolute;right:-8px;top:-6px;background:var(--gain);width:17px;height:17px;border-radius:50%"></b></i></div><p>Fixed cost <strong>180 000 CNY</strong></p><div class="axis" style="height:5px;margin:12px 8px 20px" aria-hidden="true"><i style="width:52.174%;background:var(--pivot);transform-origin:left"><b style="position:absolute;right:-8px;top:-6px;background:var(--pivot);width:17px;height:17px;border-radius:50%"></b></i></div><p>Balance of -75 000 CNY. Another 5 would cover the cost.</p></div>
+<div class="case case1"><p>Value recovered <strong>210 000 CNY</strong></p><div class="axis" style="height:5px;margin:12px 8px 20px" aria-hidden="true"><i style="width:60.870%;background:var(--gain);transform-origin:left"><b style="position:absolute;right:-8px;top:-6px;background:var(--gain);width:17px;height:17px;border-radius:50%"></b></i></div><p>Fixed cost <strong>180 000 CNY</strong></p><div class="axis" style="height:5px;margin:12px 8px 20px" aria-hidden="true"><i style="width:52.174%;background:var(--pivot);transform-origin:left"><b style="position:absolute;right:-8px;top:-6px;background:var(--pivot);width:17px;height:17px;border-radius:50%"></b></i></div><p>Balance of 30 000 CNY. The project can lose 2 and still cover costs.</p></div>
+<div class="case case2"><p>Value recovered <strong>345 000 CNY</strong></p><div class="axis" style="height:5px;margin:12px 8px 20px" aria-hidden="true"><i style="width:100.000%;background:var(--gain);transform-origin:left"><b style="position:absolute;right:-8px;top:-6px;background:var(--gain);width:17px;height:17px;border-radius:50%"></b></i></div><p>Fixed cost <strong>180 000 CNY</strong></p><div class="axis" style="height:5px;margin:12px 8px 20px" aria-hidden="true"><i style="width:52.174%;background:var(--pivot);transform-origin:left"><b style="position:absolute;right:-8px;top:-6px;background:var(--pivot);width:17px;height:17px;border-radius:50%"></b></i></div><p>Balance of 165 000 CNY. Total spending could reach 345 000 CNY before exhausting the gain.</p></div>
+</fieldset><p class="ref">5Sigmas model using hypothetical amounts. Balance after deducting fixed cost for the period.</p>
+</div>

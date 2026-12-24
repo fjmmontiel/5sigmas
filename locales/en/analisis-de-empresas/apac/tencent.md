@@ -4,7 +4,7 @@ seo_title: Tencent · The ad that interrupts the best minute
 description: How Tencent uses AI to place ads and why the economics of an episode also depend on how many viewers come back to watch the next one.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -35,6 +35,10 @@ Value-added Services, which includes games and social networks, contributed RMB 
 {{ include_html("snippets/analisis-de-empresas/apac/tencent/negocio.html", anim_shell="on") }}
 
 Marketing Services accounted for 19.3% of revenue in 2025. A year earlier it generated RMB 121.374 billion. The RMB 23.599 billion increase represents 25.8% of the rise in group revenue. Of every hundred additional yuan Tencent took in, about twenty-six came from this business. That contribution comes from the differences between the two financial years. It cannot isolate how much came from AI.
+
+In [its third quarter 2024 presentation](https://static.www.tencent.com/uploads/2024/11/13/ccffd154b896b6c3e1ae65c13b73761d.pdf#page=13), Tencent reported year-on-year growth above 60% in Video Accounts marketing revenue. The same discussion connected improvements in ad targeting with transaction capabilities inside Weixin. A series starting after that change already incorporates part of the new commercial capability.
+
+To track the effect over time I would request two comparisons. One would hold fixed the advertisers already able to complete a sale inside the app. The other would add new stores each quarter. If only the second grows, opening the platform to more merchants could explain much of the gain even with unchanged targeting.
 
 ## Two ways to earn more from the same viewers
 
@@ -73,3 +77,19 @@ There is one more precaution. If future margin already includes the value of the
 I would assign each viewer to one of the two break policies across several sessions. I would avoid changing their group midway through a series. I would keep duration constant at first and then test other lengths to distinguish the effect of timing from the seconds spent waiting. I would include sessions where people left before the ad finished.
 
 I would track margin per thousand people starting the episode, how many reached the next one and how many came back during the week. On the advertiser side I would compare incremental buyers against an unexposed group. The figure that would decide whether to keep the new break is how much additional margin remains after accounting for the people who abandoned the story. An interruption that pays for six seconds can be expensive for the rest of the week.
+
+## The audience the advertiser already had
+
+A campaign on [Mercado Libre](https://knowledgehub.academy.mercadoads.com/engage) can receive credit for a sale that would have happened anyway. At Tencent the dispute involves the publisher too. Advertisers see purchases, publishers see exits and the platform bills impressions. A break just before the finale can look excellent on an advertising dashboard even when viewers switch apps for the next instalment.
+
+## The value of keeping the next episode
+
+I would test reserving the closing minutes for the story. The policy would surrender current revenue and track recovery from the same viewers over a week. I would separate new followers acquired through external promotion.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tencent/contraste-economico.html", anim_shell="on") }}
+
+If 14,000 additional viewers return, 20,000 yuan remain. At half the margin per viewer the result becomes a 15,000 loss. I would check inventory actually sold on later episodes before extrapolating return rates.
+
+## A short series and a live broadcast
+
+The publisher would flag scenes where a break changes meaning and retain final authority. A series offers a next episode to observe. For live broadcasts I would measure return to the feed and time until viewers rejoin the action. Pricing a return across formats requires observing which ads were actually served.

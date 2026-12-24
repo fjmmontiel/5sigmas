@@ -4,7 +4,7 @@ seo_title: Itaú Unibanco · Did I spend 100 reais on transport or 85?
 description: A refund arriving the following month can change the answer from Itaú’s assistant. How to check every figure against the transactions on the account.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -48,6 +48,12 @@ In October the bank described how a conversation could continue in chat without 
 
 {{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/fechas.html", anim_shell="on") }}
 
+## The chart customers already had
+
+In its [guide to the card chart](https://feito.itau.com.br/grafico-fatura-controle-de-orcamento), Itaú visually distinguishes the closed statement awaiting payment. A conversation could use that status to clarify “this month”. When the user is looking at a closed statement and the assistant sums calendar-month activity, two correct answers covering different intervals will appear incompatible.
+
+I would ask one person to find spending using the chart and another by conversation. Then I would swap paths with a second statement. If both reach the same total, I would measure who can best explain exclusions. That could justify funding conversation even when the arithmetic is already on screen.
+
 ## What I would expect from an answer of 85 reais
 
 I would test a fictional statement with two equivalent questions, one typed and one spoken. I would hold the enquiry date and the selected account constant. I would check the answer against the entries it should include, then change only the refund date. If the answer changes, the user should be able to tell why.
@@ -57,3 +63,23 @@ A second test would add another 40-real trip and a parking charge for exactly th
 {{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/coste.html", anim_shell="on") }}
 
 Assume that handling a hundred enquiries costs 200 reais and each follow-up case adds five. With four follow-ups the average cost per initial enquiry reaches 2.20 reais. With twenty it rises to three. This hypothetical calculation counts work that happens after the customer closes the chat. The question I would put to Itaú is simple. How much does it cost to give customers an answer they can verify without calling back?
+
+## The journey counted twice on a chart
+
+A bill enquiry at [BTG Pactual](https://developers.empresas.btgpactual.com/docs/IA/MCP/Servidor%20MCP%20do%20BTG%20Empresas) and a monthly summary at Itaú both need a date convention. If a February refund relates to January travel, assigning it back explains the trip’s final price. Recording it in February explains available cash. I would keep both views and ask the assistant to name the one used before offering a total.
+
+## The price of explaining a difference
+
+The product can show an extra line linking the refund or wait for questions. I would compare support cases under both choices. A customer requesting three explanations of one refund counts once.
+
+{{ include_html("snippets/analisis-de-empresas/latam/itau-unibanco/contraste-economico.html", anim_shell="on") }}
+
+At 2,750 cases the cushion is 6,750 reais. Five hundred unclear matches needing review at fifteen reais add 7,500. Amount and merchant alone can leave several possible purchases.
+
+## A refund covering two tickets
+
+Data staff would prepare a partial refund for two passengers sharing a booking. The statement owner would check that matched amounts never exceed the refund. Without individual detail I would show the joint total and leave passenger allocation unresolved.
+
+## A question that changes the product
+
+I would ask users whether they were balancing an account or preparing an expense report. That determines which view to open first and how to measure success against the document they completed.

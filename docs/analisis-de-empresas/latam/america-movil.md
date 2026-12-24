@@ -4,7 +4,7 @@ seo_title: América Móvil · La llamada que desaparece durante una avería
 description: América Móvil usa IA en canales de atención digital. Cómo comprobar si un aviso de avería resolvió la duda del cliente o aplazó la llamada.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -74,3 +74,23 @@ Comprobaría por separado la cobertura del aviso y la calidad de la selección. 
 {{ include_html("snippets/analisis-de-empresas/latam/america-movil/destino.html", anim_shell="on") }}
 
 Volvería por último a las once de la mañana. Cruzaría la hora real de recuperación de cada línea con las comunicaciones y los contactos posteriores, sin contar dos veces a quien pasó del chat al teléfono. El dato que más me interesa es cuántos hogares seguían desconectados después de recibir el mensaje de que la incidencia estaba resuelta.
+
+## Dos vecinos detrás de una misma cuenta
+
+La integración de canales de [China Mobile](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301523.pdf#page=43) ilustra cómo reconstruir el recorrido de una incidencia. En América Móvil añadiría el caso del titular que paga la conexión de otra vivienda. El aviso llega a su teléfono mientras la persona que está en casa sigue llamando. Contar al titular como informado no revela si quien esperaba al técnico pudo cambiar sus planes.
+
+## La franja que obliga a contratar refuerzos
+
+Durante una avería general, mil llamadas repartidas en ocho horas tienen un coste distinto de mil concentradas en diez minutos. Examinaría las condiciones de la centralita externa y las franjas en que se factura capacidad extraordinaria. Una alerta enviada después del pico apenas cambia ese pedido.
+
+{{ include_html("snippets/analisis-de-empresas/latam/america-movil/contraste-economico.html", anim_shell="on") }}
+
+Si 4.000 llamadas desaparecen y 1.500 habrían entrado en la dotación fija, quedan 2.500 de pago variable. Se recuperan 62.500 pesos. El desfase de 12.500 puede pasar inadvertido en un informe que multiplique todas las llamadas por el precio de desborde.
+
+## La segunda hora prometida
+
+Red registraría quién modificó la previsión de recuperación y atención comprobaría qué versión recibió cada cliente. Separaría una pregunta nueva de una repetición causada por una promesa vencida. Si el primer aviso reduce llamadas pero la actualización tardía provoca otro pico, cambiaría la frecuencia de revisión de la previsión.
+
+## El hogar que sigue desconectado
+
+Tomaría una muestra de clientes que recibieron el mensaje final y no volvieron a llamar. Verificaría la recuperación con el servicio técnico. Un hogar que espera a que vuelva internet para abrir la aplicación puede quedar fuera de toda encuesta enviada por ese canal.

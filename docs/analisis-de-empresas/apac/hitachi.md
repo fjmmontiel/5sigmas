@@ -4,7 +4,7 @@ seo_title: Hitachi · Cómo aprende un laminador a corregir una onda
 description: Hitachi aprende de los ajustes de los operarios de laminación. JFE Steel llevó el sistema a sus líneas y hoy ofrece asesoría con Hitachi.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,14 @@ La compañía agrupa bajo la marca Lumada productos y servicios que aprovechan d
 
 {{ include_html("snippets/analisis-de-empresas/apac/hitachi/lumada.html", anim_shell="on") }}
 
+## Quién elige las maniobras que vale la pena imitar
+
+[JFE describe su método DL-ASC](https://www.jfe-steel.co.jp/en/products/solution/data-science/04-deep-learning.html) como una selección de actuaciones de operadores que se ajustan a la forma y la calidad requeridas. Esa selección es una decisión de producto con consecuencias comerciales. Si dos especialistas consiguen el mismo acabado y uno necesita reducir la velocidad, elegir solo por forma final puede enseñar al sistema una respuesta cara.
+
+Para auditar los ejemplos dividiría las bobinas por grado, anchura y estado de los rodillos al empezar. Dentro de cada grupo buscaría maniobras con forma final comparable y diferencias de tiempo o material rechazado. Un ingeniero de la instalación explicaría qué restricciones locales justificaron la diferencia. Los datos del operador con mejor media pueden proceder de los lotes más sencillos de toda la semana.
+
+El comprador debería poder distinguir un lote donde el algoritmo ha visto centenares de casos parecidos de otro que se parece poco al historial. En el segundo, valoraría que identifique la falta de precedentes y remita la decisión al equipo local. Contaría esas situaciones al estimar cuántas horas seguirá necesitando al especialista que aportó los primeros ejemplos.
+
 ## Lo que sabe hacer el operario
 
 En la laminación en frío, los rodillos comprimen la chapa a temperatura ambiente. Las ondas pueden aparecer en el centro o en los bordes. Una indicación de que hay una onda deja abierta la pregunta que interesa al operario. ¿Qué debe cambiar en la máquina para que el siguiente tramo salga plano?
@@ -68,3 +76,23 @@ Imagina una línea que avanza a diez metros por segundo. Si corregir una desviac
 {{ include_html("snippets/analisis-de-empresas/apac/hitachi/metros.html", anim_shell="on") }}
 
 Para saber cuánto se recupera de verdad compararía bobinas del mismo grado, ancho y velocidad. Mediría el tramo que queda fuera de tolerancia al cambiar de bobina y comprobaría qué parte acaba en producto vendible, cuál se reprocesa y cuál se desecha. Ahí se puede poner precio a la reacción del laminador.
+
+## Qué puede vender Hitachi por segunda vez
+
+El despliegue interno de [Toyota](https://toyotatimes.jp/en/spotlights/1091.html) muestra el atractivo de formar a quienes conocen la línea. En la oferta conjunta de Hitachi y JFE el cliente puede comprar también experiencia siderúrgica. Para saber qué parte del contrato se puede repetir separaría las jornadas dedicadas al software de las que requiere interpretar el comportamiento de cada laminador. El equipo que ajusta una línea antigua puede necesitar más tiempo que el que instala los ordenadores.
+
+## El valor de conservar la primera calidad
+
+Una chapa fuera de tolerancia puede tener salida con descuento. El valor de corregirla es la diferencia entre ambos destinos, descontando el trabajo adicional para recuperar la calidad. Consideremos una acería con comprador para ambas categorías y tonelaje constante.
+
+{{ include_html("snippets/analisis-de-empresas/apac/hitachi/contraste-economico.html", anim_shell="on") }}
+
+Trescientas toneladas pagan el servicio. Con 375 quedan 900.000 yenes. Si el descuento de la segunda categoría se estrecha hasta 8.000 por tonelada, las mismas 375 dejan un déficit de 600.000. La mejora física persiste mientras cambia el mercado que la remunera.
+
+## La bobina que compra el cliente
+
+Calidad marcaría la longitud afectada antes de cortar y conservaría el destino comercial de cada tramo. Una ondulación corta en el centro puede impedir entregar una bobina continua del largo pactado. Por eso comprobaría pedidos servidos enteros además de metros recuperados. Al renovar pagaría por las dos cosas solo cuando correspondan a ventas distintas.
+
+## La mano del especialista
+
+Repetiría la comparación una vez que el equipo de JFE se retire de planta. Si el resultado decae al cambiar el grado de acero, presupuestaría asistencia recurrente para los cambios de campaña y comprobaría qué conocimiento queda en la acería.

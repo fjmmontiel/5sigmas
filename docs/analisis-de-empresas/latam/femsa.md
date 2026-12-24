@@ -4,7 +4,7 @@ seo_title: FEMSA · ¿Quién pagó la botella que cambió de manos?
 description: Cómo funciona la tienda Grab & Go que OXXO abrió en Monterrey y por qué el inventario puede cuadrar aunque el recibo llegue al cliente equivocado.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -92,3 +92,17 @@ La inversión se recupera tienda a tienda. Repartiría el coste de las cámaras 
 Compararía el campus con otro establecimiento de frecuencia similar, incluidas las semanas sin clases. Contaría a quienes se detienen en la entrada y se van, las horas con producto disponible y las compras que se desplazan desde otra tienda. Si la ventaja desaparece en vacaciones o cuando se incluyen las ventas perdidas al lado, limitaría la expansión a ubicaciones con demanda recurrente demostrable.
 
 Una botella cargada a la persona equivocada deja dos cuentas por corregir. Mediría el tiempo hasta que ambas quedan resueltas y lo sumaría a los minutos de registro y espera. Después de incluir las incidencias, ¿cuántas visitas necesita un cliente habitual para empezar a ganar tiempo?
+
+## La espera que reaparece al reclamar
+
+Las cámaras de [Falabella](https://assets.falabella.com/v3/assets/bltf4ed0b9a176c126e/blt34271eaf0fb835a5/Reporte%20de%20Sostenibilidad%202025.pdf#page=30) sirven para llamar a otra persona cuando crece la fila. En Grab & Go una parte del trabajo ocurre después de salir. Si el recibo contiene una compra ajena, la fila reaparece como espera de respuesta. Compararía el tiempo total de los clientes que tuvieron que reclamar con el de una caja atendida, incluyendo la corrección del cargo.
+
+Un equipo de apoyo puede intervenir cuando dos personas intercambian artículos y la atribución queda dudosa. La simulación considera únicamente el trabajo posterior que se evita. La devolución de un cobro indebido pertenece al cliente y no constituye ahorro para la tienda.
+
+{{ include_html("snippets/analisis-de-empresas/latam/femsa/contraste-economico.html", anim_shell="on") }}
+
+Con 740 casos quedan 6.300 pesos. Si interrumpir a clientes sin error cuesta en promedio nueve pesos de asistencia, setecientas intervenciones innecesarias consumen todo el margen. La frecuencia con que se pide ayuda importa tanto como los errores que se corrigen.
+
+## La revisión de ambos recibos
+
+El encargado comprobaría, con identificadores de prueba, que la rectificación devuelve el artículo al recibo correcto sin enseñar a nadie las compras de otra persona. Si el ajuste solo corrige el inventario central, el caso permanecería abierto para atención al cliente.

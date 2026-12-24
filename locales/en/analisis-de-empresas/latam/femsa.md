@@ -4,7 +4,7 @@ seo_title: FEMSA · Who paid for the bottle that changed hands?
 description: How the Grab & Go store OXXO opened in Monterrey works and why inventory can balance even when the wrong customer gets the bill.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -75,3 +75,17 @@ The investment has to pay back one location at a time. I would spread the cost o
 I would compare the campus with another site with a similar pattern of repeat visits, including weeks without classes. Count the people who stop at the entrance and leave, hours when the product is available and purchases diverted from another store. If the advantage disappears during holidays or once lost sales nearby are included, I would restrict expansion to locations with proven repeat demand.
 
 Charging the wrong person for one bottle leaves two accounts to put right. I would measure the time until both are settled and add it to registration and waiting time. Once corrections are included, how many visits does a regular need before starting to save time?
+
+## Waiting again to make a claim
+
+Cameras at [Falabella](https://assets.falabella.com/v3/assets/bltf4ed0b9a176c126e/blt34271eaf0fb835a5/Reporte%20de%20Sostenibilidad%202025.pdf#page=30) help call staff when queues grow. In Grab & Go some work happens after leaving. When a receipt includes someone else’s item, waiting returns as support delay. I would compare total time for customers filing claims with staffed checkout, including correction of the charge.
+
+Support staff could help when two people exchange items and attribution is uncertain. This simulation counts only later work avoided. Reversing an incorrect charge returns money to customers and is not store savings.
+
+{{ include_html("snippets/analisis-de-empresas/latam/femsa/contraste-economico.html", anim_shell="on") }}
+
+At 740 cases 6,300 pesos remain. If interrupting customers with correct receipts costs nine pesos in assistance on average, seven hundred unnecessary interventions absorb the gain. How often help is requested matters as much as errors corrected.
+
+## Reviewing both receipts
+
+Using test identifiers, the manager would check that correction restores the item to the right receipt without exposing another person’s purchases. A central inventory adjustment alone would leave the case open for customer support.

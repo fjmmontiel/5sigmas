@@ -4,7 +4,7 @@ seo_title: Telefônica Brasil · ¿De qué mes es la factura?
 description: Aura entrega facturas de Vivo por WhatsApp. Una prueba con dos meses del mismo importe permite comprobar qué recibe el cliente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -64,3 +64,37 @@ Supongamos que en cien conversaciones llegan 98 documentos. Si cuatro son de otr
 {{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/prueba.html", anim_shell="on") }}
 
 Mediría también el coste de una pregunta adicional. Si pedir el mes al principio evita una segunda conversación, ¿cuántos minutos ahorra el cliente en total?
+
+## Una factura y dos canales de entrega
+
+En la atención de [Banorte](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=147) se puede separar el número de mensajes de las solicitudes de extracto. En Vivo la factura añade un problema de identidad. Un cliente puede tener la fibra de casa y una línea móvil a su nombre. Si ambas vencen el mismo día, repetir importe y fecha puede dejar sin resolver por cuál está preguntando. Antes de entregar el documento comprobaría qué contrato identifica el cliente.
+
+## El coste de reabrir la conversación
+
+Una pregunta adicional puede reducir la necesidad de buscar otra copia más tarde. Compararía una lista de facturas pendientes con una respuesta que recupera directamente la última emitida. El agente de soporte etiquetaría los contactos posteriores donde el documento recibido no correspondía a la petición inicial.
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/contraste-economico.html", anim_shell="on") }}
+
+A 3.700 reaperturas quedan 7.000 reales. Si orientar a quienes abandonaron la lista exige ochocientas conversaciones de diez reales, el saldo termina mil reales por debajo del punto de equilibrio. Incluiría también a quienes nunca llegaron a descargar el PDF.
+
+## El segundo ejemplar después del pago
+
+Facturación conservaría la hora de emisión, la del pago y la de conciliación. Si el PDF es anterior al pago, el asistente puede recuperar la copia correcta y dejar al cliente con una impresión equivocada del saldo. Separaría la petición de una copia de la pregunta sobre cuánto queda por abonar.
+
+## El titular que cambia de línea
+
+En una muestra de prueba cambiaría la línea principal del titular sin alterar el contrato de fibra. Atención comprobaría que el cambio de preferencia no mueve una factura de un servicio al otro. Un enlace que funciona puede seguir llevando al contrato equivocado.
+
+## La voz frente a la pantalla
+
+Probaría «la del mes pasado» el primer día de un mes y el último del siguiente. La fecha de emisión y el periodo de consumo pueden caer en meses distintos. Mostraría ambos en las opciones y mediría si el usuario consigue identificar su factura sin dictar un número largo.
+
+## El criterio para renovar Aura
+
+La unidad de compra que elegiría es una solicitud resuelta con el contrato, el periodo y el documento correctos. Una segunda descarga del mismo PDF para imprimirlo no contaría como fallo si corresponde a una nueva petición expresa.
+
+En [la guía de lectura de la factura](https://vivo.com.br/para-voce/ajuda/minha-fatura/entenda-sua-fatura), Vivo separa el ciclo de consumo y los datos para pagar. Incluso puede haber cobros de terceros. «Me han cobrado otra vez» puede referirse a una suscripción incluida en dos periodos consecutivos, a dos cargos en un solo periodo o a dos avisos sobre el mismo importe. Solo en el segundo caso empezaría por buscar dos líneas dentro del mismo documento.
+
+Hay un ejemplo real de duplicidad deliberada. En [una experiencia de transición a factura digital](https://vivo.com.br/para-voce/ajuda/minha-fatura/fatura-digital/experiencia-fatura-digital), Vivo describe tres meses en los que los participantes reciben la factura móvil tanto en papel como en la aplicación, además de recordatorios por SMS. Y su [guía de pago](https://vivo.com.br/para-voce/ajuda/minha-fatura/pagamento) sitúa el código QR de Pix en varios soportes. Contar envíos y documentos como si fueran intercambiables inflaría el tamaño del problema.
+
+Por eso seguiría al mismo grupo durante el periodo de convivencia y el primer ciclo posterior. Si caen las consultas justo al terminar el envío doble, buscaría una reducción semejante entre quienes nunca usaron Aura. La diferencia restante ayudaría a decidir si se debe invertir en el asistente o reescribir los avisos de transición que reciben todos.

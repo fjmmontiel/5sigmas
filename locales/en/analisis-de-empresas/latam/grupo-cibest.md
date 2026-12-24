@@ -4,7 +4,7 @@ seo_title: Grupo Cibest · The alert nobody saw
 description: Grupo Cibest uses AI to investigate cybersecurity alerts. How can we measure the real incidents that could go missing as the queue shrinks?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -60,6 +60,10 @@ The tenth incident was missed. If it affected a critical service, its cost could
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-cibest/perdida.html", anim_shell="on") }}
 
+[NIST’s 2025 incident response guidance](https://csrc.nist.gov/pubs/sp/800/61/r3/final) integrates response into organisational risk management. To bring that perspective into Cibest’s accounts I would separate the cost of classifying a notification from restoring service and assisting customers. One incident can generate many alerts. Each record might need review, but a branch’s downtime is counted once.
+
+At quarter end I would ask for two sign-offs. Operations would confirm when activity resumed and the alert review team would identify what changed the investigation. Where only the written report arrived earlier I would count analyst hours. I would exclude any reduction in disruption that service owners could not confirm.
+
 ## Putting a value on an hour recovered
 
 In the example, the filter retains 90% of the incidents and misses one in ten. In a sample this small, one decision moves that figure by ten percentage points. The next batch could reverse the conclusion. I would set aside several weeks in advance to test it, including busy periods.
@@ -75,3 +79,17 @@ According to the [governance discussion in the annual filing](https://www.sec.go
 In my proposed test, a second team would review cases without seeing the initial verdict. If it found a severe incident among discarded alerts, I would return that class of alert to human review while the team investigated the cause. If errors held steady and important incidents were resolved sooner, I would extend the trial to a second institution. A higher share of genuine incidents in the queue coupled with longer delays on serious cases would lead me to reject expansion.
 
 To measure the real effect, I would review a random sample of discarded alerts each month along with every serious incident discovered through another channel. I would break time to detection down by severity. In which cases would the outcome have changed if the original alert had reached the team?
+
+## The alert that occupies two teams
+
+In Huawei’s account of [Bank of Communications](https://e.huawei.com/au/case-studies/solutions/storage/bank-of-communications), an operator queries storage information. At Cibest an investigation can involve several teams simultaneously. Two analysts avoiding duplicate reading frees time even if closure takes just as long. I would price staff hours and investigation duration separately.
+
+I would retain a budget for independent review when calculating capacity released. Dropping difficult cases produces apparent savings where quality is least known. This model asks solely whether reduced repetition can pay for a second reading.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-cibest/contraste-economico.html", anim_shell="on") }}
+
+At 410 hours 8.8 million pesos remain for training and monitoring. If a hundred were independent checks that must continue, the surplus falls to 800,000. Control staff would classify both kinds of work before allocating budget.
+
+## Who can challenge closure
+
+Risk management would retain closure reasons, later disagreements and resolution times. I would present results alongside reviewed sample size and outstanding cases. Reduced effort would justify expansion only where independent checks retain coverage.

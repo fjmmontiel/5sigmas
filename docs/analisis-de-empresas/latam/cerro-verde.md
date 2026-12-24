@@ -4,7 +4,7 @@ seo_title: Cerro Verde · Más mineral y cien kilos menos de cobre
 description: Cerro Verde modeló el equilibrio entre mineral procesado y cobre recuperado. Cómo interpretar el aumento de hasta el 6,5 % que comunicó el equipo.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,3 +62,37 @@ Los autores describen una producción que pasó de unas 32.000 libras de cobre p
 {{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/planta.html", anim_shell="on") }}
 
 Para saber si hoy merece la pena acelerar, volvería a medir por separado cada concentradora. Compararía turnos con mineral de ley y dureza similares y registraría qué recomendaciones aceptó el operador. ¿Cuántas libras adicionales obtuvo por hora después de descontar el tiempo de las paradas?
+
+## Qué se aprende al comparar con Escondida
+
+En la colaboración que documenta [BHP](https://www.bhp.com/es/news/media-centre/releases/2023/05/bhp-and-microsoft-use-ai-to-lift-escondida-copper-recovery) para Escondida, las señales de planta permiten proponer ajustes al operador. En Cerro Verde el intervalo de tres horas cambia lo que pediría al modelo. Si el material cambia antes de la siguiente estimación, una buena predicción del bloque anterior puede dejar de tener utilidad para el turno. Compararía el tiempo efectivo entre decisión y cambio de alimentación.
+
+## El valor del cobre que sí se factura
+
+Una tonelada de concentrado contiene solo una parte de cobre. Para poner precio al cambio pediría la liquidación con contenido pagable, deducciones y coste adicional de procesar el mineral. La cuenta siguiente utiliza toneladas de cobre pagable adicionales frente al programa habitual. Mantiene constantes las condiciones de venta.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/contraste-economico.html", anim_shell="on") }}
+
+Con 160 toneladas el margen después del soporte asciende a 18.000 dólares. Bastaría un aumento de 112,50 dólares de coste por tonelada para consumirlo. Revisaría energía y reactivos de los intervalos en que se decidió acelerar, incluida la producción que hubo que tratar de nuevo.
+
+## La muestra que llega después del turno
+
+El responsable metalúrgico fecharía la toma y el resultado del laboratorio por separado. Dejaría constancia del dato que tenía disponible el operador. Una evaluación histórica que incluye el ensayo definitivo entre las entradas puede presentar como previsible una recuperación que nadie conocía al decidir.
+
+## La tonelada que queda en el circuito
+
+Al comparar dos turnos conciliaría el inventario intermedio al principio y al final. Vaciar parte del circuito puede elevar la salida de concentrado durante unas horas aunque el mineral nuevo no se aproveche mejor. El siguiente turno tendría que reconstruir ese inventario.
+
+## Una campaña con mineral distinto
+
+Reservaría una campaña de dureza diferente para comprobar la estabilidad de la recomendación. Informaría por separado del resultado con mineral conocido y del intervalo hasta que el equipo vuelve a obtener recomendaciones útiles después de la transición.
+
+## El límite de la extrapolación anual
+
+Multiplicaría el beneficio observado por las horas del año que cumplen condiciones comparables. Si durante una parada programada o una restricción de agua no hay margen para cambiar producción, esas horas quedarían fuera aunque el modelo siga generando estimaciones.
+
+[El informe técnico de Freeport](https://www.fcx.com/sites/fcx/files/documents/operations/TRS-CerroVerde.pdf#page=53) aporta un dato que cambia la interpretación del promedio. C1 tiene una línea de conminución, la etapa en la que se reduce el tamaño de la roca. C2 tiene dos y entró en servicio a finales de 2015 con un diseño para 240.000 toneladas diarias. Si una sola línea pasa parte del turno indisponible, la mezcla de material procesado por el complejo puede cambiar mucho. Antes de estudiar el efecto de una recomendación reconstruiría qué líneas estaban disponibles en cada uno de los cuatro intervalos.
+
+Pongamos que en un turno C1 recupera 80 de cada cien kilos de cobre que recibe y C2 recupera 90. Si entra la misma cantidad de cobre en cada planta, la recuperación conjunta es del 85 %. Si C2 pasa a recibir tres cuartas partes del cobre, sube al 87,5 % sin que ninguna planta haya mejorado. El reparto de la alimentación puede ser una buena decisión económica en sí misma. Para retribuir al equipo que ajusta cada concentradora mantendría fijo ese reparto en una segunda cuenta.
+
+Queda otra frontera en las cuentas. [La ficha de la operación](https://www.fcx.com/operations/south-america) recoge también instalaciones de lixiviación con capacidad para unos 200 millones de libras anuales. Al conciliar el resultado del proyecto con la producción de toda la mina dejaría ese circuito en una línea aparte. Una previsión de capacidad, además, dice poco sobre las libras realmente obtenidas en las horas del ensayo.

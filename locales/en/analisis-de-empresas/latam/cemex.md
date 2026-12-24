@@ -40,6 +40,8 @@ Standard deviation measures dispersion around the mean. Starting at 5, an 8% red
 
 The pilot page puts AI adoption in raw and finish mills at roughly 80%. To understand what is missing I would ask what the percentage counts. Is it hours under control, accepted decisions or connected equipment? If operators take over during product changes, measuring only automated periods would exclude precisely the transitions most worth improving.
 
+The [New Braunfels cement plant profile](https://www.cemexusa.com/w/new-braunfels-balcones-cement-plant) helps establish the site boundary. For a plant comparison I would build a ledger by product and customer. If Balcones allocates more hours to faster-selling cement, the mills may increase saleable output even when no machine runs faster. I would repeat the calculation with the previous order mix to isolate scheduling.
+
 ## The meter test
 
 Suppose ten tons used a hundred units of electricity each. With a 5% improvement the same batch needs 950 units. Making eleven takes 1,045. Once volume rises by more than roughly 5.26%, total consumption exceeds the starting level. The illustration assumes constant intensity under the new operating conditions.

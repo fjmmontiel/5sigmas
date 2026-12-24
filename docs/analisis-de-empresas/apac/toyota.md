@@ -4,7 +4,7 @@ seo_title: Toyota · ¿Cuánto cuesta instalar la IA en la cuarta línea?
 description: Dos compañeros de calidad instalaron tres modelos de IA en Miyoshi. Qué explica el presupuesto de Toyota y qué habría que repetir en otra fábrica.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-24'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -65,6 +65,18 @@ Imaginemos una cámara que revisa una marca en piezas metálicas. En la mesa de 
 
 En este ejemplo de 5Sigmas pasan mil piezas por la cámara, veinte de ellas defectuosas. El sistema detecta dieciocho y envía a revisión otras doce que estaban bien. Un inspector recibe treinta piezas. Si un cambio en la iluminación reduce las falsas alarmas a cuatro y conserva las dieciocho detecciones, el inspector recibe veintidós. Las dos piezas defectuosas que escapan al control siguen siendo el problema más importante.
 
+## Qué ocurre después de encontrar la anomalía
+
+En [su explicación del sistema de producción](https://global.toyota/en/company/vision-and-philosophy/production-system/), Toyota vincula el principio de *jidoka* con detener el proceso ante una anomalía y evitar que el personal tenga que vigilar una máquina continuamente. La decisión que interesa para la cuarta línea es qué parte de ese trabajo puede absorber la nueva inspección. Detectar una pieza dudosa, apartarla y averiguar por qué apareció son tareas diferentes.
+
+Durante una semana recogería el tiempo desde la primera señal hasta que una persona confirmó la causa. Si la cámara encuentra antes la anomalía y obliga a otro equipo a revisar centenares de imágenes sin clasificar, una tarea de vigilancia puede haberse convertido en otra. Pediría una muestra de incidencias que se resolvieron sin recurrir al programador original y el registro de los cambios que evitaron que se repitieran.
+
+Una mejora duradera puede reducir incluso la cantidad de ejemplos nuevos disponibles para entrenar. Si desaparece la causa del defecto, conservaría una muestra histórica para comprobar versiones futuras y revisaría si todavía merece la pena mantener ese detector en todas las estaciones.
+
+[La visita virtual de Toyota a la inspección final](https://global.toyota/en/company/plant-tours/inspection-shipping/) describe una revisión de 1.500 puntos por inspectores certificados. Esa cifra pertenece al vehículo terminado. La usaría para preguntar qué comprobaciones posteriores pueden detectar el mismo problema que el modelo de una línea de componentes y cuánto costaría llegar hasta allí con una pieza defectuosa.
+
+Un hallazgo temprano puede ahorrar un desmontaje aunque el número de defectos descubiertos antes de la entrega se mantenga. Seleccionaría una familia de piezas, seguiría sus órdenes de retrabajo y agruparía el coste por etapa de detección. Si solo se adelanta la corrección, atribuiría al proyecto la diferencia entre ambos costes de reparación. El precio íntegro del vehículo sobrevaloraría el efecto.
+
 ## Lo que viaja de una fábrica a otra
 
 El equipo de Miyoshi creó un espacio para realizar pruebas. La comunidad que surgió de ese esfuerzo, D-ROOM, contaba con 18 espacios físicos cuando Toyota publicó el reportaje. Sus miembros comparten equipos, experiencias y problemas de conexión. En una consulta que recoge el artículo, una dificultad técnica recibió 79 respuestas. Una respuesta útil puede evitar que otro equipo repita días de diagnóstico. [Origen de D-ROOM y actividad de la comunidad](https://toyotatimes.jp/en/spotlights/1091.html).
@@ -72,3 +84,23 @@ El equipo de Miyoshi creó un espacio para realizar pruebas. La comunidad que su
 {{ include_html("snippets/analisis-de-empresas/apac/toyota/cuarta.html", anim_shell="on") }}
 
 Para saber qué se puede trasladar a la cuarta línea, separaría las horas de desarrollo común de las que requiere instalar y mantener el sistema en cada puesto. Compararía los defectos que se escapan, las falsas alarmas y los minutos que pierde la línea durante los ajustes. El resultado que buscaría es una nueva instalación con menos trabajo de integración y el mismo nivel de exigencia en la inspección.
+
+## El útil que no aparece en la demostración
+
+Una plataforma de inspección como AION, descrita por [Foxconn Industrial Internet](https://panel.fii-foxconn.com/m/xwzx/226.html), ofrece herramientas para desplegar modelos. La cuarta línea de Toyota plantea otra pregunta. ¿Cuánto costaría presentar cada pieza con la misma orientación? Una guía mecánica puede reducir la variación de entrada y simplificar la tarea del modelo. El equipo que pide presupuesto debería poder comparar la guía sola, el modelo solo y los dos juntos.
+
+## El coste de detener la cuarta línea
+
+Supongamos que la herramienta interna exige una parada para instalarse y que el equipo debe recuperar horas de producción durante el año. Valoro cada hora por el coste de sustituirla con un turno adicional. Si el turno siguiente ya tiene huecos, el precio de esas horas cae.
+
+{{ include_html("snippets/analisis-de-empresas/apac/toyota/contraste-economico.html", anim_shell="on") }}
+
+Con 52 horas brutas sobran 1,8 millones. Una instalación que ocupe doce horas productivas consumiría todo el excedente. Hacerla coincidir con una parada ya prevista cambiaría la rentabilidad sin modificar una sola predicción.
+
+## Quién cuida las imágenes de referencia
+
+El equipo de calidad conservaría piezas aceptables y defectuosas de cada proveedor. Después de sustituir una lámpara comprobaría qué imágenes dejaron de ser representativas antes de encargar un nuevo entrenamiento. El responsable de mantenimiento documentaría el cambio y su fecha para explicar cualquier salto en la tasa de avisos.
+
+## El valor acumulado de D-ROOM
+
+Mediría las horas que otra fábrica necesita para reproducir el montaje sin desplazar a sus creadores. Si la cuarta planta hereda código, planos y ejemplos pero sigue necesitando al equipo original seis meses, el conocimiento más escaso todavía viaja con las personas.
