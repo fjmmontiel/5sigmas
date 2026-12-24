@@ -1,0 +1,40 @@
+<div class="tsmc-decision" data-demo="tsmc-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.tsmc-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.matrix {display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.matrix div {padding:10px 8px;background:var(--bg);line-height:1.28;font-size:.76rem;display:grid;align-content:space-between}
+.matrix b {font-size:clamp(23px,3vw,34px);display:block;margin-top:8px}
+.case0 .matrix div:is(:first-child,:nth-child(2)),.case1 .matrix div:nth-child(n+3),.case2 .matrix div:is(:first-child,:last-child){outline:3px solid var(--b);outline-offset:-3px;color:var(--b);background:var(--paper)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .tsmc-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Two upgrades share some of the saving</h3>
+<p>Consumption in kWh over one hour at equal heat load. The outline marks the two readings being compared.</p>
+<fieldset><legend>What changes in the room?</legend>
+<label><input type="radio" name="tsmc-decision" value="0" checked><span>Control only</span></label>
+<label><input type="radio" name="tsmc-decision" value="1"><span>After replacing the fan</span></label>
+<label><input type="radio" name="tsmc-decision" value="2"><span>Both upgrades</span></label>
+<div class="case case0"><div class="matrix"><div>Original equipment<b>100</b></div><div>New control only<b>90</b></div><div>New blades only<b>93</b></div><div>Both changes<b>85</b></div></div>
+<p>With the original fan, the new control saves <strong>100 − 90 = 10 kWh</strong>.</p></div>
+<div class="case case1"><div class="matrix"><div>Original equipment<b>100</b></div><div>New control only<b>90</b></div><div>New blades only<b>93</b></div><div>Both changes<b>85</b></div></div>
+<p>With the new blades, the control saves <strong>93 − 85 = 8 kWh</strong>.</p></div>
+<div class="case case2"><div class="matrix"><div>Original equipment<b>100</b></div><div>New control only<b>90</b></div><div>New blades only<b>93</b></div><div>Both changes<b>85</b></div></div>
+<p>The meter shows <strong>100 − 85 = 15 kWh</strong> saved. Adding the two stand-alone effects would give 17 kWh.</p></div>
+</fieldset>
+<p class="source">5Sigmas simulation. All four readings are hypothetical and do not come from a TSMC fab.</p></div>

@@ -59,6 +59,14 @@ La mezcla se mueve deprisa. En el tercer trimestre de 2026, TSMC facturó 1.494.
 
 Una oblea que requiere más etapas de proceso puede pasar por el equipo durante más tiempo. Comparar electricidad por oblea sin conocer la ruta de fabricación podría penalizar una instalación por el tipo de encargo que recibe. Para evaluar el sistema de agua fría empezaría con una unidad más cercana al trabajo que realiza.
 
+### La inversión que paga los edificios y la que se ahorra en la sala de máquinas
+
+En la [conferencia de resultados de octubre de 2026](https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=4), la dirección mantuvo un presupuesto de inversión de entre 60.000 y 64.000 millones de dólares estadounidenses para el conjunto del año. Explicó su decisión en relación con la demanda que espera de sus clientes, incluidos los que desarrollan aplicaciones de IA. Esa es una forma en que la IA afecta al capital de TSMC. Un cliente necesita chips más avanzados y la empresa destina dinero a poder fabricarlos. La factura de instalar un sistema para gastar menos electricidad en los edificios responde a otra decisión.
+
+Hay una comprobación útil para quien prepara una hoja de cálculo sobre el tema. En el [informe de gestión del tercer trimestre](https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf#page=5), TSMC presenta 919.770 millones de dólares taiwaneses de efectivo generado por las operaciones y 443.210 millones de desembolso de capital. La resta da los 476.560 millones de flujo de caja libre del trimestre. El segundo número expresa un desembolso ya efectuado en moneda local. El intervalo que dio la dirección se refiere al año entero, en dólares estadounidenses. Habría que elegir una misma moneda y un mismo periodo incluso para estudiar la ejecución del presupuesto general.
+
+Para aislar el coste de la refrigeración empezaría en otro documento, la orden de compra de la planta. En una ampliación reciente pediría dos ofertas para retirar el mismo calor con la misma reserva de capacidad. Una incluiría el sistema convencional que el equipo ya sabe operar. En la otra separaría sensores adicionales, puesta en marcha del modelo y horas de validación que exige el cambio. La diferencia entre las ofertas es un punto de partida para el capital incremental. La factura de una enfriadora que habría hecho falta en ambas puede ser la partida mayor del proyecto y resultar irrelevante para elegir entre ellas.
+
 ## Qué hace una red neuronal en el circuito de agua
 
 En un circuito de refrigeración, el agua recoge calor y vuelve a enfriarse para repetir el recorrido. Conocer la energía eléctrica que consume el sistema solo resuelve la mitad del problema. La otra mitad consiste en medir cuánto calor retira. En nuestro ejemplo registraríamos el caudal de agua y la diferencia de temperatura entre la ida y el retorno, junto con la electricidad utilizada por las enfriadoras y las bombas.
@@ -68,6 +76,14 @@ La historia que cuenta TSMC tiene dos etapas. En 2017 desarrolló un programa de
 Aga Chuang, a quien TSMC identifica como responsable de la invención del algoritmo, destacó la dificultad de introducir cambios que pudieran afectar a la estabilidad de las salas limpias y al rendimiento de fabricación. Es una restricción económica importante. Ahorrar electricidad durante una hora puede resultar caro si en la misma hora cae el número de chips que superan las pruebas. [Testimonio publicado por TSMC](https://esg.tsmc.com/en-US/articles/136).
 
 El primer punto de comparación que pediría sería el programa de control que ya existía en 2017. Comparar la nueva configuración con una planta sin ningún control atribuiría a la red neuronal parte de las mejoras que la ingeniería anterior ya permitía conseguir.
+
+### Qué aprendió la fábrica 15A dos años después
+
+En noviembre de 2022 [TSMC volvió a describir el circuito](https://esg.tsmc.com/en-US/articles/9). Esta vez detalló tres funciones. Una detectaba cuándo un compresor consumía una cantidad anómala de energía. Otra anticipaba cómo iba a repartirse la carga entre varios compresores. La tercera ajustaba el control de presión del agua. La compañía situó la implantación en Fab 15A en enero de 2022 y comunicó dos millones de kWh ahorrados hasta noviembre. Para la extensión de las funciones a otras plantas anunció una expectativa de cien millones de kWh al año.
+
+Una alarma de consumo solo genera un ahorro si alguien consigue cambiar lo que iba a ocurrir. Supongamos que un técnico localiza suciedad durante una revisión ya prevista para el viernes. Si el algoritmo identifica la desviación el miércoles y el técnico puede resolverla ese día, el beneficio específico de la alerta son los dos días de consumo excesivo que se han evitado. Comparar todo el año posterior a la limpieza con el consumo de la máquina sucia daría una ventaja enorme a una alarma que, en realidad, adelantó un trabajo dos días.
+
+Con la previsión de carga el equipo se enfrenta a una decisión repetida. Hay horas en que distintas combinaciones de máquinas pueden proporcionar la misma refrigeración. Una combinación que parece ventajosa durante veinte minutos puede exigir una nueva maniobra al entrar el siguiente lote. Para saber si la previsión ayuda, ampliaría el intervalo de lectura hasta incluir ese segundo cambio. Así se cobran también los minutos de transición que desaparecen de un gráfico que solo enseña la hora estable.
 
 ## Cuándo mejorar la eficiencia un 10 % ahorra menos del 10 %
 
@@ -87,15 +103,35 @@ En septiembre de 2025 TSMC describió otro programa, esta vez para reducir el co
 
 Los 190 millones de kWh equivalen a 190 GWh. La proximidad a los 180 GWh del agua fría resulta engañosa. Una cifra acumula una previsión hasta 2030 y la otra se comunicó como ahorro de un año. Tampoco sabemos si en las horas en que bajó la potencia de las herramientas cambió la demanda del sistema de refrigeración. Ahí reaparece el problema de los dos contadores del principio.
 
+### La pala del ventilador que cambia la comparación
+
+La torre de refrigeración ayuda a sacar al exterior el calor recogido en la fábrica. En diciembre de 2023 [TSMC explicó un trabajo con sus proveedores](https://esg.tsmc.com/en-US/articles/292) para cambiar el material y el acabado de las aspas de los ventiladores. Sustituyeron la aleación de aluminio por plástico reforzado con fibra de vidrio y utilizaron un recubrimiento para reducir la resistencia del aire. La empresa atribuyó al programa un ahorro de 6,54 millones de kWh entre las intervenciones descritas. La lista de instalaciones incluía Fab 15.
+
+Que aparezca el número 15 en dos publicaciones plantea una cuestión para la auditoría. Antes de unir las lecturas hay que averiguar qué torre sirvió a qué sala y durante qué meses. Una fábrica puede tener instalaciones auxiliares compartidas y otras dedicadas. Si los dos proyectos afectan al mismo circuito, el primero puede quitarle al segundo una parte del consumo sobre la que pensaba actuar.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/decision.html", anim_shell="on") }}
+
+La diferencia de dos kWh en el ejemplo es la parte que ambos equipos podrían reclamar si cada uno compara su trabajo con la instalación de partida. Para decidir cuánto pagar hoy por el software elegiría la fila que representa las aspas que tiene la fábrica hoy. Para juzgar la actuación conjunta del año mantendría la comparación entre los extremos. Se puede llegar a dos cifras correctas y utilizarlas para decisiones distintas sin repartir el solapamiento de forma arbitraria.
+
 ## La prueba que haría en una fábrica
 
 Compararía horas con temperatura y humedad exteriores similares, una carga térmica equivalente y una mezcla de producción comparable. Separaría los periodos en que se modificó el funcionamiento de los equipos de litografía. Para cada bloque contrastaría el consumo del circuito completo, la estabilidad de la sala limpia y la proporción de producto válido. Si la planta utiliza un contador general y otros por equipo, comprobaría que cada ahorro se registra una sola vez.
 
 Después mediría el efecto económico con las tarifas de esas horas, incluyendo los costes de mantener sensores y revisar el modelo. El resultado que buscaría cabe en una pregunta. ¿Cuánto cuesta retirar la misma cantidad de calor sin reducir la producción válida? Esa cifra permitiría decidir si vale la pena extender el control a la siguiente fábrica.
 
+### La comparación con Intel empieza por el instrumento
+
+En [un documento sobre detección de fallos en sus fábricas](https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2023-11/it-fault-detection-for-factory-paper.pdf#page=2), Intel incluye entre los proyectos en producción la vigilancia de la temperatura de productos químicos de litografía. Los dos fabricantes tienen un motivo para mirar una curva de temperatura antes de que aparezca una oblea defectuosa. Sin embargo, la temperatura de un líquido de proceso está más cerca de la pieza que la temperatura de una sala que da servicio a muchos equipos. Un mismo retraso de cinco minutos en detectar una desviación puede tener consecuencias económicas muy diferentes.
+
+Al comparar las inversiones pediría el coste de comprobar diez avisos y el valor del trabajo que seguía expuesto cuando se comprobó el último. Si una sola lectura basta para que mantenimiento encuentre el equipo afectado, el sistema puede ahorrar una búsqueda larga. Si la señal llega de un servicio común, quizá hagan falta varias mediciones adicionales para aislar el origen. Esa diferencia determina cuántos avisos puede gestionar una guardia y cuánto cuesta mantener cobertura fuera de horario.
+
 ## Dos fábricas con el mismo contador
 
 El centro de operaciones que presenta [Midea](https://mbt.midea.com/global/news/six-major-products-of-midea-building-technologies-ranked-on-the-) permite relacionar energía, producción y estado de los equipos. En una planta de chips pediría además los cambios de carga térmica de las herramientas. Si una sala reduce actividad durante una actualización, el circuito de agua puede necesitar menos refrigeración incluso con el regulador anterior. Reservaría semanas con calendarios de producción coincidentes.
+
+Hay una forma de ver la escala sin sumar proyectos. En su [serie de indicadores de fabricación](https://esg.tsmc.com/en-US/ESG-data-hub/framework-disclosure/sasb), TSMC declara un consumo total de energía de 98.840.381 gigajulios en 2024 y 111.556.617 en 2025. Creció aproximadamente un 12,9 %. La tabla también muestra que la proporción renovable pasó del 13,2 % al 18,66 %. Una fábrica puede consumir más energía en total, comprarla de una combinación de fuentes diferente y necesitar menos electricidad por cada unidad de calor retirada.
+
+Al convertir esos gigajulios a una unidad familiar aparece otra trampa. Dividir la cifra de 2025 por 3.600 da unos 30.988 GWh equivalentes de energía total. La conversión de unidades es exacta, pero el resultado sigue incluyendo el conjunto de usos que cubre la tabla. Compararlo con los 180 GWh anuales del anuncio de 2020 exigiría reconstruir cuánto consumían entonces las doce fábricas y aislar sus circuitos de refrigeración. Sería extraño valorar una mejora de hace cinco años usando como denominador instalaciones que todavía no participaban en ella.
 
 ## Cuánto vale un gigavatio hora adicional
 
@@ -105,6 +141,14 @@ Para presupuestar una nueva planta tomaría únicamente el ahorro incremental fr
 
 Ocho GWh dejan seis millones de margen. Si el contrato solo permite evitar dos dólares por kWh, los ocho GWh valen dieciséis millones y faltan dos. Aplicar el precio medio de toda la factura introduciría conceptos que la planta sigue pagando.
 
+A la hora de invertir añadiría el coste de conseguir los ocho GWh del supuesto. Si la conexión y validación cuestan doce millones de dólares taiwaneses al inicio y el margen anual de seis millones se mantiene, el desembolso se recuperaría en dos años antes de impuestos y sin descuento. Si la empresa necesita dedicar los primeros seis meses a validar la instalación mientras ya paga los dieciocho millones de mantenimiento anual, durante el primer año solo evitaría doce millones en electricidad. El saldo del primer año sería negativo en seis millones incluso antes de la inversión inicial.
+
+En ese calendario quedan dieciocho millones por recuperar al empezar el segundo año. Harían falta otros tres ejercicios completos al ritmo previsto. La fecha en que empieza a correr la cuota mueve la recuperación del segundo al cuarto año sin cambiar un solo parámetro de la red neuronal. En la renovación propondría que una parte del pago arrancase cuando la fábrica acepte el sistema en condiciones de carga verificables.
+
 ## La semana de mayor demanda
 
 Instalaciones comprobaría la estabilidad del servicio y el equipo de proceso revisaría los lotes afectados por cualquier desviación. Mantendría separados el ahorro anual de energía y la potencia máxima contratada. Bajar el consumo de madrugada puede mejorar el primero sin cambiar la necesidad de capacidad en la tarde más exigente.
+
+La [política de IA responsable de TSMC](https://esg.tsmc.com/file/public/Responsible_Artificial_Intelligence_Policy_e.pdf#page=2) pide delimitar el uso de los sistemas y las decisiones que siguen correspondiendo a personas. Para el responsable de una sala esa política debería poder traducirse en una pregunta que pueda contestar sin llamar al proveedor. Si el modelo propone un cambio durante una semana excepcional de calor, ¿quién puede mantener el régimen anterior y qué necesita ver para autorizar el nuevo? La política pública fija un criterio general. Los permisos concretos de cada sala tendrían que comprobarse en la planta.
+
+Para la siguiente temporada distinguiría tres resultados. Si el ahorro por unidad de calor se conserva también en las tardes más difíciles y los lotes mantienen la calidad, estudiaría la extensión a otra planta. Si el ahorro aparece solo durante las noches, restringiría el presupuesto a los periodos en que se ha demostrado y revisaría la tarifa. Si el ahorro desaparece al comparar con equipos que ya llevan las aspas nuevas, dedicaría el siguiente ensayo a separar el efecto de cada intervención. Volver a los dos contadores del principio resulta mucho más barato que instalar dos veces la misma promesa de ahorro.

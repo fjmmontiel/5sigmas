@@ -1,0 +1,47 @@
+<div class="mediatek-decision" data-demo="mediatek-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.mediatek-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.r {display:grid;grid-template-columns:1fr auto;gap:4px;padding-top:8px;font-size:.78rem}
+.r i {height:16px;background:var(--bg);display:block;grid-column:1/-1}
+.r em {display:block;height:100%}
+.send {display:flex;justify-content:space-between;font-size:.82rem;margin-top:12px;padding:8px 0;border-top:1px solid currentColor}
+.gain {font-size:1.04rem;color:var(--b);font-weight:bold}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .mediatek-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Las dos firmas que necesita el diseño</h3>
+<p>Verificación baja de 20 a 10 horas. La entrega espera también al equipo de encapsulado. Ambas tareas arrancan a la vez.</p>
+<fieldset><legend>¿Cuándo firma encapsulado?</legend>
+<label><input type="radio" name="mediatek-decision" value="0" checked><span>8 h</span></label>
+<label><input type="radio" name="mediatek-decision" value="1"><span>16 h</span></label>
+<label><input type="radio" name="mediatek-decision" value="2"><span>24 h</span></label>
+<div class="case case0"><div class="r"><span>Verificación anterior</span><b>20 h</b><i aria-hidden="true"><em style="background:var(--a);width:83.33%"></em></i></div>
+<div class="r"><span>Verificación acelerada</span><b>10 h</b><i aria-hidden="true"><em style="background:var(--b);width:41.67%"></em></i></div>
+<div class="r"><span>Encapsulado</span><b>8 h</b><i aria-hidden="true"><em style="background:var(--c);width:33.33%"></em></i></div>
+<div class="send"><span>Entrega</span><strong>20 h → 10 h</strong></div><div class="gain">Adelanto de la entrega · 10 h</div><p>El diseño marca la fecha en ambos casos.</p></div>
+<div class="case case1"><div class="r"><span>Verificación anterior</span><b>20 h</b><i aria-hidden="true"><em style="background:var(--a);width:83.33%"></em></i></div>
+<div class="r"><span>Verificación acelerada</span><b>10 h</b><i aria-hidden="true"><em style="background:var(--b);width:41.67%"></em></i></div>
+<div class="r"><span>Encapsulado</span><b>16 h</b><i aria-hidden="true"><em style="background:var(--c);width:66.67%"></em></i></div>
+<div class="send"><span>Entrega</span><strong>20 h → 16 h</strong></div><div class="gain">Adelanto de la entrega · 4 h</div><p>Encapsulado absorbe seis de las diez horas ganadas.</p></div>
+<div class="case case2"><div class="r"><span>Verificación anterior</span><b>20 h</b><i aria-hidden="true"><em style="background:var(--a);width:83.33%"></em></i></div>
+<div class="r"><span>Verificación acelerada</span><b>10 h</b><i aria-hidden="true"><em style="background:var(--b);width:41.67%"></em></i></div>
+<div class="r"><span>Encapsulado</span><b>24 h</b><i aria-hidden="true"><em style="background:var(--c);width:100.00%"></em></i></div>
+<div class="send"><span>Entrega</span><strong>24 h → 24 h</strong></div><div class="gain">Adelanto de la entrega · 0 h</div><p>Se adelanta el informe, pero el envío sigue esperando la otra firma.</p></div>
+</fieldset>
+<p class="source">Ejemplo de 5Sigmas en horas. Se supone que los equipos trabajan de forma independiente y que la entrega puede salir al instante.</p></div>
