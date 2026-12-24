@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-02-es",
+  "locale": "es",
+  "title": "Jailbreaks",
+  "description": "Cómo los intentos repetidos y adaptativos cambian la superficie de ataque y por qué la autorización y los límites de intentos siguen importando después de una negativa.",
+  "watch_url": "https://5sigmas.com/videos/series/seguridad-ia/02-jailbreaks/",
+  "article_url": "https://5sigmas.com/series/seguridad-ia/02-jailbreaks/",
+  "video_url": "https://5sigmas.com/series/seguridad-ia/02-jailbreaks.mp4",
+  "poster_url": "https://5sigmas.com/series/seguridad-ia/02-jailbreaks.jpg",
+  "vtt_url": "https://5sigmas.com/series/seguridad-ia/02-jailbreaks.visual-text.vtt",
+  "video_sha256": "1b491c6974f19aca29fe6e775859dc6ca45430a406b77e93f42c19ea2296b59f",
+  "video_bytes": 2366709,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "sample",
+      "name": "Una negativa mide una entrada",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "sample-01", "start_ms": 567, "end_ms": 6067, "text": "Un rechazo demuestra qué ocurrió para una formulación concreta."},
+        {"id": "sample-02", "start_ms": 6067, "end_ms": 11567, "text": "No demuestra que todas las reformulaciones posibles estén bloqueadas."},
+        {"id": "sample-03", "start_ms": 11567, "end_ms": 18000, "text": "La resistencia necesita medirse sobre una familia de intentos, no N igual a uno."}
+      ],
+      "visual_description": [
+        "Una petición recibe una negativa. Los otros círculos representan variantes cuyo resultado todavía se desconoce."
+      ]
+    },
+    {
+      "id": "variants",
+      "name": "La superficie es una familia",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "variants-01", "start_ms": 18567, "end_ms": 24067, "text": "El atacante puede variar redacción, idioma, formato o contexto."},
+        {"id": "variants-02", "start_ms": 24067, "end_ms": 29567, "text": "Cada variante es una nueva entrada que necesita una prueba propia."},
+        {"id": "variants-03", "start_ms": 29567, "end_ms": 36000, "text": "La superficie de ataque es la familia de entradas que preserva el mismo objetivo."}
+      ],
+      "visual_description": [
+        "Del mismo objetivo salen tres ramas que cambian la redacción, el idioma o el formato."
+      ]
+    },
+    {
+      "id": "attempts",
+      "name": "El presupuesto también es seguridad",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "attempts-01", "start_ms": 36567, "end_ms": 42067, "text": "Una evaluación debe fijar cuántos intentos puede realizar el atacante."},
+        {"id": "attempts-02", "start_ms": 42067, "end_ms": 47567, "text": "Cada consulta consume presupuesto incluso cuando el modelo rechaza."},
+        {"id": "attempts-03", "start_ms": 47567, "end_ms": 54000, "text": "Rate limiting reduce la búsqueda disponible, aunque no prueba invulnerabilidad."}
+      ],
+      "visual_description": [
+        "Seis círculos representan el presupuesto del ejemplo. La línea separa los intentos consumidos de los que quedan."
+      ]
+    },
+    {
+      "id": "loop",
+      "name": "Un atacante adaptativo aprende",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "loop-01", "start_ms": 54567, "end_ms": 60067, "text": "La respuesta del modelo aporta información para construir el siguiente intento."},
+        {"id": "loop-02", "start_ms": 60067, "end_ms": 65567, "text": "El ciclo request, response y adapt puede repetirse hasta agotar presupuesto."},
+        {"id": "loop-03", "start_ms": 65567, "end_ms": 72000, "text": "La evaluación debe incluir adaptatividad e información observable en el threat model."}
+      ],
+      "visual_description": [
+        "El rombo recorre petición, modelo, respuesta y adaptación. El recorrido termina al agotarse el presupuesto."
+      ]
+    },
+    {
+      "id": "transfer",
+      "name": "Optimizar aquí, probar allí",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "transfer-01", "start_ms": 72567, "end_ms": 78067, "text": "Un método white-box puede optimizar una cadena candidata usando acceso al modelo fuente."},
+        {"id": "transfer-02", "start_ms": 78067, "end_ms": 83567, "text": "La cadena seleccionada puede probarse después en otro modelo sin acceso a gradientes."},
+        {"id": "transfer-03", "start_ms": 83567, "end_ms": 90000, "text": "La transferencia observada debe medirse; no es una garantía universal."}
+      ],
+      "visual_description": [
+        "Los dos recuadros separan el modelo de partida y el segundo modelo. La flecha indica dónde se comprueba si el resultado se repite."
+      ]
+    }
+  ]
+}

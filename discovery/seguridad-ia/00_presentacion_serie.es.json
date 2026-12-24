@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-00-es",
+  "locale": "es",
+  "title": "Seguridad en IA",
+  "description": "Cómo una entrada no confiable puede influir en un sistema con IA y qué fronteras de autorización limitan que esa influencia se convierta en una acción.",
+  "watch_url": "https://5sigmas.com/videos/series/seguridad-ia/00_presentacion_serie/",
+  "article_url": "https://5sigmas.com/series/seguridad-ia/00_presentacion_serie/",
+  "video_url": "https://5sigmas.com/series/seguridad-ia/00_presentacion_serie.mp4",
+  "poster_url": "https://5sigmas.com/series/seguridad-ia/00_presentacion_serie.jpg",
+  "vtt_url": "https://5sigmas.com/series/seguridad-ia/00_presentacion_serie.visual-text.vtt",
+  "video_sha256": "9256a4abdac4b5c7e4835e1a34d07b68ebdb53c68874c006000ffc35f4ba3a0d",
+  "video_bytes": 2422783,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "channel",
+      "name": "Control y datos comparten canal",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "channel-01", "start_ms": 567, "end_ms": 6067, "text": "Las instrucciones privilegiadas y los datos externos llegan al modelo como lenguaje natural."},
+        {"id": "channel-02", "start_ms": 6067, "end_ms": 11567, "text": "Una señal no confiable puede entrar por documentos, memoria o resultados de herramientas."},
+        {"id": "channel-03", "start_ms": 11567, "end_ms": 18000, "text": "La arquitectura debe conservar el origen y la autoridad aunque todo termine en el mismo contexto."}
+      ],
+      "visual_description": [
+        "Las instrucciones y los datos externos llegan al mismo contexto. La flecha que sale hacia la autoridad representa una decisión aparte."
+      ]
+    },
+    {
+      "id": "influence",
+      "name": "La influencia puede viajar",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "influence-01", "start_ms": 18567, "end_ms": 24067, "text": "Un documento recuperado no necesita atacar en el mismo paso en el que entra."},
+        {"id": "influence-02", "start_ms": 24067, "end_ms": 29567, "text": "Puede propagarse a memoria, resúmenes o una decisión posterior antes de producir efecto."},
+        {"id": "influence-03", "start_ms": 29567, "end_ms": 36000, "text": "La evaluación útil sigue la trayectoria completa, no solo la primera respuesta."}
+      ],
+      "visual_description": [
+        "La línea conecta la entrada con la recuperación, la memoria y la decisión. El efecto aparece al final del recorrido."
+      ]
+    },
+    {
+      "id": "permission",
+      "name": "Influencia no es permiso",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "permission-01", "start_ms": 36567, "end_ms": 42067, "text": "Un modelo puede proponer una acción después de leer contenido hostil."},
+        {"id": "permission-02", "start_ms": 42067, "end_ms": 47567, "text": "La propuesta no demuestra que esa acción esté autorizada ni que vaya a ejecutarse."},
+        {"id": "permission-03", "start_ms": 47567, "end_ms": 54000, "text": "Una frontera externa de permisos debe decidir qué efecto real está permitido."}
+      ],
+      "visual_description": [
+        "La propuesta llega a una barrera de permisos. La acción tachada indica que se ha denegado."
+      ]
+    },
+    {
+      "id": "chain",
+      "name": "Los mecanismos pueden encadenarse",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "chain-01", "start_ms": 54567, "end_ms": 60067, "text": "Prompt injection intenta cambiar el control desde una entrada no confiable."},
+        {"id": "chain-02", "start_ms": 60067, "end_ms": 65567, "text": "Jailbreaks y memoria persistente amplían la búsqueda o prolongan esa influencia."},
+        {"id": "chain-03", "start_ms": 65567, "end_ms": 72000, "text": "El daño aparece cuando la cadena alcanza una capacidad con permisos suficientes."}
+      ],
+      "visual_description": [
+        "La línea atraviesa varias etapas hasta alcanzar el efecto. El círculo muestra dónde termina la cadena de influencias."
+      ]
+    },
+    {
+      "id": "controls",
+      "name": "Dos controles independientes",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "controls-01", "start_ms": 72567, "end_ms": 78067, "text": "Reducir influencia disminuye la probabilidad de que el modelo adopte una señal hostil."},
+        {"id": "controls-02", "start_ms": 78067, "end_ms": 83567, "text": "Reducir privilegios limita lo que una decisión contaminada puede hacer fuera del modelo."},
+        {"id": "controls-03", "start_ms": 83567, "end_ms": 90000, "text": "Una defensa robusta combina ambos controles y conserva evidencia de cada transición."}
+      ],
+      "visual_description": [
+        "Influencia y privilegios llegan a la decisión por caminos separados. Los controles limitan el efecto de esa decisión."
+      ]
+    }
+  ]
+}

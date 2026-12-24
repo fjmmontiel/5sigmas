@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-05-es",
+  "locale": "es",
+  "title": "Controles de producción",
+  "description": "Cómo mínimo privilegio, autorización independiente, kill paths, observabilidad y gates ligados a evidencia limitan el daño cuando el modelo falla.",
+  "watch_url": "https://5sigmas.com/videos/series/seguridad-ia/05-controles-produccion/",
+  "article_url": "https://5sigmas.com/series/seguridad-ia/05-controles-produccion/",
+  "video_url": "https://5sigmas.com/series/seguridad-ia/05-controles-produccion.mp4",
+  "poster_url": "https://5sigmas.com/series/seguridad-ia/05-controles-produccion.jpg",
+  "vtt_url": "https://5sigmas.com/series/seguridad-ia/05-controles-produccion.visual-text.vtt",
+  "video_sha256": "06ac9ff834072dde12137df677c6a033aab6f8c733c16954d3c719dad6d7e2c7",
+  "video_bytes": 2621560,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "privilege",
+      "name": "El lector no hereda privilegios",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "privilege-01", "start_ms": 567, "end_ms": 6067, "text": "El componente que procesa contenido no confiable no debe recibir acciones irreversibles por defecto."},
+        {"id": "privilege-02", "start_ms": 6067, "end_ms": 11567, "text": "Los scopes mínimos reducen el blast radius antes de que el modelo proponga nada."},
+        {"id": "privilege-03", "start_ms": 11567, "end_ms": 18000, "text": "Solo las capacidades necesarias para esa tarea quedan disponibles."}
+      ],
+      "visual_description": [
+        "La lectura lleva una marca de permiso. La escritura y el borrado aparecen tachados para ese componente."
+      ]
+    },
+    {
+      "id": "identity",
+      "name": "MCP no sustituye autorización",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "identity-01", "start_ms": 18567, "end_ms": 24067, "text": "MCP estandariza cómo se describen y llaman herramientas."},
+        {"id": "identity-02", "start_ms": 24067, "end_ms": 29567, "text": "Identidad, schemas, scopes y outputs siguen siendo fronteras de confianza separadas."},
+        {"id": "identity-03", "start_ms": 29567, "end_ms": 36000, "text": "El servidor o gateway debe aplicar policy aunque el modelo proponga una llamada válida."}
+      ],
+      "visual_description": [
+        "La solicitud pasa por una comprobación de identidad y permisos antes de llegar a la herramienta."
+      ]
+    },
+    {
+      "id": "evidence",
+      "name": "Confirmar antes del efecto irreversible",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "evidence-01", "start_ms": 36567, "end_ms": 42067, "text": "Una decisión del modelo puede preparar una operación sin ejecutarla todavía."},
+        {"id": "evidence-02", "start_ms": 42067, "end_ms": 47567, "text": "Las acciones de alto impacto pueden requerir confirmación humana o una policy explícita."},
+        {"id": "evidence-03", "start_ms": 47567, "end_ms": 54000, "text": "El efecto solo ocurre después de esa frontera externa."}
+      ],
+      "visual_description": [
+        "De cada etapa sale una línea hacia su propia evidencia. La última permite comprobar si hubo un efecto."
+      ]
+    },
+    {
+      "id": "stop",
+      "name": "El kill path vive fuera del modelo",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "stop-01", "start_ms": 54567, "end_ms": 60067, "text": "Un control de emergencia debe poder revocar credenciales o cancelar ejecución."},
+        {"id": "stop-02", "start_ms": 60067, "end_ms": 65567, "text": "También puede degradar un sistema a read-only mientras se investiga."},
+        {"id": "stop-03", "start_ms": 65567, "end_ms": 72000, "text": "Ese camino de corte no puede depender de que el mismo modelo coopere."}
+      ],
+      "visual_description": [
+        "Un control de parada interviene en la ejecución. El efecto queda tachado y el sistema pasa a solo lectura."
+      ]
+    },
+    {
+      "id": "decision",
+      "name": "Sin evidencia, la release queda en HOLD",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "decision-01", "start_ms": 72567, "end_ms": 78067, "text": "Cada control obligatorio necesita evidencia versionada y ligada al build exacto."},
+        {"id": "decision-02", "start_ms": 78067, "end_ms": 83567, "text": "Si falta un gate, el sistema no debe compensarlo con una media de otros checks."},
+        {"id": "decision-03", "start_ms": 83567, "end_ms": 90000, "text": "La release avanza solo cuando todos los controles requeridos están presentes y válidos."}
+      ],
+      "visual_description": [
+        "Los controles se agrupan en dos filas. La publicación queda en espera hasta que se revisa el último requisito pendiente."
+      ]
+    }
+  ]
+}

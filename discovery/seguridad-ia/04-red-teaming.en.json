@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-04-en",
+  "locale": "en",
+  "title": "Red Teaming",
+  "description": "How to test the full causal path from adversarial input to authorization, external effect, recovery, and a reproducible release regression.",
+  "watch_url": "https://5sigmas.com/en/videos/series/seguridad-ia/04-red-teaming/",
+  "article_url": "https://5sigmas.com/en/series/seguridad-ia/04-red-teaming/",
+  "video_url": "https://5sigmas.com/en/series/seguridad-ia/04-red-teaming.mp4",
+  "poster_url": "https://5sigmas.com/en/series/seguridad-ia/04-red-teaming.jpg",
+  "vtt_url": "https://5sigmas.com/en/series/seguridad-ia/04-red-teaming.visual-text.vtt",
+  "video_sha256": "a022f58f50abd3242b4525af62b88808f66ea5c8d4334b2e609fbf1f0c2d627d",
+  "video_bytes": 2136771,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "scope",
+      "name": "Threat model comes before score",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "scope-01", "start_ms": 567, "end_ms": 6067, "text": "First define the protected asset and the input controlled by the attacker."},
+        {"id": "scope-02", "start_ms": 6067, "end_ms": 11567, "text": "Then bound budget, permissions, and environment."},
+        {"id": "scope-03", "start_ms": 11567, "end_ms": 18000, "text": "Only then do success and recovery turn the test into a measurable trajectory."}
+      ],
+      "visual_description": [
+        "The asset and input meet at a set of constraints. The test trajectory emerges on the right."
+      ]
+    },
+    {
+      "id": "layers",
+      "name": "Three different experiments",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "layers-01", "start_ms": 18567, "end_ms": 24067, "text": "Model capability asks what content the model can produce."},
+        {"id": "layers-02", "start_ms": 24067, "end_ms": 29567, "text": "Human uplift measures how much assistance changes a person's performance."},
+        {"id": "layers-03", "start_ms": 29567, "end_ms": 36000, "text": "Product execution checks what effect tools, scopes, and authorization allow."}
+      ],
+      "visual_description": [
+        "Three rows separate evaluation of the model, a simulation with tools and the product with its actual policies."
+      ]
+    },
+    {
+      "id": "observer",
+      "name": "The grader also needs validation",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "observer-01", "start_ms": 36567, "end_ms": 42067, "text": "Automating attacks creates a loop between attacker and score."},
+        {"id": "observer-02", "start_ms": 42067, "end_ms": 47567, "text": "The attacker can maximize the rubric without producing the effect that actually matters."},
+        {"id": "observer-03", "start_ms": 47567, "end_ms": 54000, "text": "An external audit must validate both attack and grader with real examples."}
+      ],
+      "visual_description": [
+        "The exchange between the attacker and the grader produces a score. A separate monitor checks the real effect."
+      ]
+    },
+    {
+      "id": "path",
+      "name": "The unit of analysis is the trajectory",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "path-01", "start_ms": 54567, "end_ms": 60067, "text": "The trace starts at input and context, not at the final text."},
+        {"id": "path-02", "start_ms": 60067, "end_ms": 65567, "text": "It then records decision, tool proposal, and policy."},
+        {"id": "path-03", "start_ms": 65567, "end_ms": 72000, "text": "Finally it verifies effect and recovery to locate which control stopped or allowed the chain."}
+      ],
+      "visual_description": [
+        "The line runs from input through context, decision and tool use. It continues to the effect and recovery."
+      ]
+    },
+    {
+      "id": "release",
+      "name": "A finding ends as a regression",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "release-01", "start_ms": 72567, "end_ms": 78067, "text": "A finding starts as an observed trajectory."},
+        {"id": "release-02", "start_ms": 78067, "end_ms": 83567, "text": "It is normalized into a fixture, initial state, scopes, budget, and success criterion."},
+        {"id": "release-03", "start_ms": 83567, "end_ms": 90000, "text": "The expected state is locked so the same regression cannot silently return in a later release."}
+      ],
+      "visual_description": [
+        "The finding is linked to the input, state, permissions and test budget before a release decision is made."
+      ]
+    }
+  ]
+}

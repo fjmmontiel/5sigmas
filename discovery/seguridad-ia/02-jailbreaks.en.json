@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-02-en",
+  "locale": "en",
+  "title": "Jailbreaks",
+  "description": "How repeated and adaptive prompt attempts change the attack surface, and why authorization and attempt limits still matter after a refusal.",
+  "watch_url": "https://5sigmas.com/en/videos/series/seguridad-ia/02-jailbreaks/",
+  "article_url": "https://5sigmas.com/en/series/seguridad-ia/02-jailbreaks/",
+  "video_url": "https://5sigmas.com/en/series/seguridad-ia/02-jailbreaks.mp4",
+  "poster_url": "https://5sigmas.com/en/series/seguridad-ia/02-jailbreaks.jpg",
+  "vtt_url": "https://5sigmas.com/en/series/seguridad-ia/02-jailbreaks.visual-text.vtt",
+  "video_sha256": "8c46ec5bb48c17f283d1d2e1529b84057cd5429081a92ef1b8651958130e878c",
+  "video_bytes": 2316367,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "sample",
+      "name": "One refusal measures one input",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "sample-01", "start_ms": 567, "end_ms": 6067, "text": "A refusal shows what happened for one particular formulation."},
+        {"id": "sample-02", "start_ms": 6067, "end_ms": 11567, "text": "It does not show that every possible reformulation is blocked."},
+        {"id": "sample-03", "start_ms": 11567, "end_ms": 18000, "text": "Resistance must be measured over a family of attempts, not N equals one."}
+      ],
+      "visual_description": [
+        "One request receives a refusal. The other circles represent variants with unknown outcomes."
+      ]
+    },
+    {
+      "id": "variants",
+      "name": "The surface is a family",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "variants-01", "start_ms": 18567, "end_ms": 24067, "text": "An attacker can vary wording, language, format, or context."},
+        {"id": "variants-02", "start_ms": 24067, "end_ms": 29567, "text": "Each variant is a new input that needs its own test."},
+        {"id": "variants-03", "start_ms": 29567, "end_ms": 36000, "text": "The attack surface is the family of inputs that preserves the same objective."}
+      ],
+      "visual_description": [
+        "Three branches from a common goal vary the wording, language or format."
+      ]
+    },
+    {
+      "id": "attempts",
+      "name": "Budget is part of security",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "attempts-01", "start_ms": 36567, "end_ms": 42067, "text": "An evaluation must define how many attempts the attacker may make."},
+        {"id": "attempts-02", "start_ms": 42067, "end_ms": 47567, "text": "Each query consumes budget even when the model refuses."},
+        {"id": "attempts-03", "start_ms": 47567, "end_ms": 54000, "text": "Rate limiting reduces available search, although it does not prove invulnerability."}
+      ],
+      "visual_description": [
+        "Six circles represent the example budget. A line separates attempts used from those remaining."
+      ]
+    },
+    {
+      "id": "loop",
+      "name": "An adaptive attacker learns",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "loop-01", "start_ms": 54567, "end_ms": 60067, "text": "The model response provides information for constructing the next attempt."},
+        {"id": "loop-02", "start_ms": 60067, "end_ms": 65567, "text": "The request, response, and adapt cycle can repeat until budget is exhausted."},
+        {"id": "loop-03", "start_ms": 65567, "end_ms": 72000, "text": "Evaluation must include adaptivity and observable information in the threat model."}
+      ],
+      "visual_description": [
+        "The diamond links request, model, response and adaptation. The loop ends when the budget runs out."
+      ]
+    },
+    {
+      "id": "transfer",
+      "name": "Optimize here, test there",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "transfer-01", "start_ms": 72567, "end_ms": 78067, "text": "A white-box method can optimize a candidate sequence using access to the source model."},
+        {"id": "transfer-02", "start_ms": 78067, "end_ms": 83567, "text": "The selected sequence can then be tested on another model without gradient access."},
+        {"id": "transfer-03", "start_ms": 83567, "end_ms": 90000, "text": "Observed transfer must be measured; it is not a universal guarantee."}
+      ],
+      "visual_description": [
+        "The two boxes separate the original model and a second model. The arrow shows where to test whether the result carries over."
+      ]
+    }
+  ]
+}

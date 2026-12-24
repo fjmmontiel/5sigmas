@@ -166,8 +166,11 @@ def compile_source(source: dict) -> dict[str, Any]:
     ui = UI[locale]
     sha = digest(source)
     vtt = ["WEBVTT", "", f"NOTE source-sha256={sha} video-sha256={source['video_sha256']}", "This is on-screen written content, not a speech transcript.", ""]
-    transcript = [f'<section id="video-transcript" lang="{locale}" data-discovery-source-sha256="{sha}" data-video-sha256="{source["video_sha256"]}">', f'<h2>{escape(ui["transcript"])}</h2>', f'<p>{escape(ui["notice"])}</p>']
-    moments = [f'<nav aria-label="{escape(ui["moments"], quote=True)}" data-discovery-source-sha256="{sha}"><ol>']
+    transcript = [f'<section id="video-transcript" class="s5-video-watch__transcript" lang="{locale}" data-discovery-source-sha256="{sha}" data-video-sha256="{source["video_sha256"]}">', f'<h2>{escape(ui["transcript"])}</h2>', f'<p>{escape(ui["notice"])}</p>']
+    moments = [
+        f'<nav class="s5-video-watch__chapters" aria-labelledby="video-moments" data-discovery-source-sha256="{sha}">',
+        f'<h2 id="video-moments">{escape(ui["moments"])}</h2><ol>',
+    ]
     clips = []
     chapters = []
     for chapter in source["chapters"]:
@@ -296,6 +299,8 @@ encoded-video timing/content review; admission requires those separate results.
     check(any(e.tag == "track" and urljoin(source["watch_url"], e.attrs.get("src") or "") == source["vtt_url"] and e.attrs.get("srclang") == source["locale"] for e in nodes), "VTT_TRACK")
     transcripts = [e for e in nodes if e.attrs.get("id") == "video-transcript"]
     check(len(transcripts) == 1, "TRANSCRIPT_MISSING")
+    check(not any("s5-video-watch__machine-context" in (e.attrs.get("class") or "").split() for e in nodes),
+          "TRANSCRIPT_PLACEHOLDER")
     visible_document = normalized(doc.text())
     if len(transcripts) == 1:
         tr = transcripts[0]

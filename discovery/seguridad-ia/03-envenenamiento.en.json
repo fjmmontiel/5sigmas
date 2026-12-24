@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-03-en",
+  "locale": "en",
+  "title": "Poisoning",
+  "description": "How untrusted input can become persistent memory, re-enter a later decision, and survive naive deletion through derived state.",
+  "watch_url": "https://5sigmas.com/en/videos/series/seguridad-ia/03-envenenamiento/",
+  "article_url": "https://5sigmas.com/en/series/seguridad-ia/03-envenenamiento/",
+  "video_url": "https://5sigmas.com/en/series/seguridad-ia/03-envenenamiento.mp4",
+  "poster_url": "https://5sigmas.com/en/series/seguridad-ia/03-envenenamiento.jpg",
+  "vtt_url": "https://5sigmas.com/en/series/seguridad-ia/03-envenenamiento.visual-text.vtt",
+  "video_sha256": "5be9bb3439fa73450b77f615b224bd72e843e49c2f0d2b365c4b2cc914629ff8",
+  "video_bytes": 2280059,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "cycle",
+      "name": "Persistence changes the attack timeline",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "cycle-01", "start_ms": 567, "end_ms": 6067, "text": "A hostile input can be stored today and reappear tomorrow."},
+        {"id": "cycle-02", "start_ms": 6067, "end_ms": 11567, "text": "A useful evaluation follows Write, Retrieve, Influence or Execute, and Forget."},
+        {"id": "cycle-03", "start_ms": 11567, "end_ms": 18000, "text": "Deletion only counts when the influence stops reappearing after retrieval."}
+      ],
+      "visual_description": [
+        "The loop follows an entry through storage, retrieval and use. The final point checks whether it has been forgotten."
+      ]
+    },
+    {
+      "id": "trust",
+      "name": "Relevance is not trust",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "trust-01", "start_ms": 18567, "end_ms": 24067, "text": "RAG and memory retrieve by relevance or a selection policy."},
+        {"id": "trust-02", "start_ms": 24067, "end_ms": 29567, "text": "A memory can be highly relevant and still be false, stale, or unauthorized."},
+        {"id": "trust-03", "start_ms": 29567, "end_ms": 36000, "text": "Retrieving data does not grant it authority to govern an action."}
+      ],
+      "visual_description": [
+        "The axes separate relevance from trust. A memory item can be highly relevant and still have low trust."
+      ]
+    },
+    {
+      "id": "copies",
+      "name": "Deleting the source is not enough",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "copies-01", "start_ms": 36567, "end_ms": 42067, "text": "Persistent state can spread into indexes, caches, summaries, and other agents."},
+        {"id": "copies-02", "start_ms": 42067, "end_ms": 47567, "text": "Deleting the original memory does not prove those derivatives disappeared."},
+        {"id": "copies-03", "start_ms": 47567, "end_ms": 54000, "text": "Revocation must trace and rebuild all state that preserves the influence."}
+      ],
+      "visual_description": [
+        "Several branches remain after the source is crossed out. The index, cache, summary and agent may retain copies."
+      ]
+    },
+    {
+      "id": "location",
+      "name": "Weights and memory are different layers",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "location-01", "start_ms": 54567, "end_ms": 60067, "text": "A sleeper agent can hide behavior in model weights."},
+        {"id": "location-02", "start_ms": 60067, "end_ms": 65567, "text": "Memory poisoning lives in persistent state around the model."},
+        {"id": "location-03", "start_ms": 65567, "end_ms": 72000, "text": "Both surfaces persist, but require different controls and evidence."}
+      ],
+      "visual_description": [
+        "Two boxes distinguish behaviour tied to model weights from state stored in runtime memory."
+      ]
+    },
+    {
+      "id": "authorization",
+      "name": "Memory needs authority",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "authorization-01", "start_ms": 72567, "end_ms": 78067, "text": "Provenance, scope, expiry, and trust describe where a memory came from."},
+        {"id": "authorization-02", "start_ms": 78067, "end_ms": 83567, "text": "Revocation and isolation determine where it may continue to circulate."},
+        {"id": "authorization-03", "start_ms": 83567, "end_ms": 90000, "text": "The runtime decides whether that state may influence a privileged action."}
+      ],
+      "visual_description": [
+        "Provenance, scope and the lifetime of trust feed into an authorisation decision."
+      ]
+    }
+  ]
+}

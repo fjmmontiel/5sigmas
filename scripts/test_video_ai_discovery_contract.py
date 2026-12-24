@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from hooks.video_discovery_surface import _drop_legacy_discovery_blocks
 import hooks.video_sitemap as es
 import hooks.video_sitemap_en as en
 
@@ -75,6 +76,17 @@ def main() -> None:
     assert "does not yet have a reviewed synchronized transcript" in en_watch
     assert "Text context for search and agents" in en_watch
     assert 'class="s5-video-watch__transcript"' not in en_watch
+
+    # Binding reviewed, timed text must remove the stale notice in either language.
+    for original in (es_watch, en_watch):
+        bound = _drop_legacy_discovery_blocks(original)
+        assert "s5-video-watch__machine-context" not in bound
+        assert 'class="s5-video-watch__source"' in bound
+        assert 'class="s5-video-watch__summary"' in bound
+        panel = '<aside class="s5-video-watch__source">'
+        nested = ('<section id="video-transcript" data-discovery-source-sha256="sample">'
+                  '<section>First</section><section>Last</section></section>')
+        assert _drop_legacy_discovery_blocks(nested + panel).strip() == panel
 
     # Curated transcripts must still take precedence over the editorial fallback.
     curated = dict(es_entry)

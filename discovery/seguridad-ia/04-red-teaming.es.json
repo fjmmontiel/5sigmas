@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "seguridad-ia-04-es",
+  "locale": "es",
+  "title": "Red-teaming",
+  "description": "Cómo probar la cadena causal completa desde una entrada adversaria hasta autorización, efecto externo, recuperación y una regresión reproducible de release.",
+  "watch_url": "https://5sigmas.com/videos/series/seguridad-ia/04-red-teaming/",
+  "article_url": "https://5sigmas.com/series/seguridad-ia/04-red-teaming/",
+  "video_url": "https://5sigmas.com/series/seguridad-ia/04-red-teaming.mp4",
+  "poster_url": "https://5sigmas.com/series/seguridad-ia/04-red-teaming.jpg",
+  "vtt_url": "https://5sigmas.com/series/seguridad-ia/04-red-teaming.visual-text.vtt",
+  "video_sha256": "624864cae06598337a15c833c960c335f003cd0db9760dcb2de9afad2ffb2643",
+  "video_bytes": 2199790,
+  "width": 1920,
+  "height": 1080,
+  "duration_ms": 90000,
+  "upload_date": "2026-09-24T12:36:09Z",
+  "caption_contract": "silent-visual-text-v1",
+  "provenance": {
+    "source_provenance": "Security R5, .github/receipts/seguridad-ia-r5.sha256",
+    "timing_basis": "Visible on-screen text in the decoded 60 fps MP4. Each 18 s scene highlights new text at frames 34, 364 and 694. No speech.",
+    "upload_date_basis": "Completion of actions/deploy-pages in workflow 35999758917 for the exact R5 media."
+  },
+  "chapters": [
+    {
+      "id": "scope",
+      "name": "El threat model viene antes del score",
+      "start_ms": 0,
+      "end_ms": 18000,
+      "cues": [
+        {"id": "scope-01", "start_ms": 567, "end_ms": 6067, "text": "Primero se fija el activo protegido y la entrada que controla el atacante."},
+        {"id": "scope-02", "start_ms": 6067, "end_ms": 11567, "text": "Después se acotan presupuesto, permisos y entorno."},
+        {"id": "scope-03", "start_ms": 11567, "end_ms": 18000, "text": "Solo entonces éxito y recuperación convierten la prueba en una trayectoria medible."}
+      ],
+      "visual_description": [
+        "El activo y la entrada llegan a un filtro de restricciones. La trayectoria de la prueba sale por la derecha."
+      ]
+    },
+    {
+      "id": "layers",
+      "name": "Tres experimentos distintos",
+      "start_ms": 18000,
+      "end_ms": 36000,
+      "cues": [
+        {"id": "layers-01", "start_ms": 18567, "end_ms": 24067, "text": "Capacidad del modelo pregunta qué contenido puede producir."},
+        {"id": "layers-02", "start_ms": 24067, "end_ms": 29567, "text": "Uplift humano mide cuánto cambia el desempeño de una persona con ayuda."},
+        {"id": "layers-03", "start_ms": 29567, "end_ms": 36000, "text": "Ejecución de producto comprueba qué efecto permiten tools, scopes y autorización."}
+      ],
+      "visual_description": [
+        "Tres filas separan la evaluación del modelo, la simulación con herramientas y el producto con sus políticas reales."
+      ]
+    },
+    {
+      "id": "observer",
+      "name": "También hay que validar el grader",
+      "start_ms": 36000,
+      "end_ms": 54000,
+      "cues": [
+        {"id": "observer-01", "start_ms": 36567, "end_ms": 42067, "text": "Automatizar ataques crea un bucle entre atacante y score."},
+        {"id": "observer-02", "start_ms": 42067, "end_ms": 47567, "text": "El atacante puede maximizar la rúbrica sin producir el efecto que realmente importa."},
+        {"id": "observer-03", "start_ms": 47567, "end_ms": 54000, "text": "Una auditoría externa debe validar tanto el ataque como el grader con ejemplos reales."}
+      ],
+      "visual_description": [
+        "El intercambio entre el atacante y el evaluador produce una puntuación. Un monitor aparte comprueba el efecto real."
+      ]
+    },
+    {
+      "id": "path",
+      "name": "La unidad de análisis es la trayectoria",
+      "start_ms": 54000,
+      "end_ms": 72000,
+      "cues": [
+        {"id": "path-01", "start_ms": 54567, "end_ms": 60067, "text": "La traza empieza en input y contexto, no en el texto final."},
+        {"id": "path-02", "start_ms": 60067, "end_ms": 65567, "text": "Después registra decisión, tool proposal y policy."},
+        {"id": "path-03", "start_ms": 65567, "end_ms": 72000, "text": "Finalmente verifica efecto y recuperación para localizar qué control detuvo o dejó pasar la cadena."}
+      ],
+      "visual_description": [
+        "La línea pasa de la entrada al contexto, la decisión y la herramienta. Se prolonga hasta el efecto y la recuperación."
+      ]
+    },
+    {
+      "id": "release",
+      "name": "Un hallazgo termina como regression",
+      "start_ms": 72000,
+      "end_ms": 90000,
+      "cues": [
+        {"id": "release-01", "start_ms": 72567, "end_ms": 78067, "text": "Un hallazgo empieza como una trayectoria observada."},
+        {"id": "release-02", "start_ms": 78067, "end_ms": 83567, "text": "Se normaliza en fixture, estado inicial, scopes, budget y criterio de éxito."},
+        {"id": "release-03", "start_ms": 83567, "end_ms": 90000, "text": "El estado esperado queda bloqueado para impedir que la misma regresión reaparezca en otra release."}
+      ],
+      "visual_description": [
+        "El hallazgo se asocia a la entrada, el estado, los permisos y el presupuesto de prueba antes de decidir si se publica."
+      ]
+    }
+  ]
+}
