@@ -1,7 +1,7 @@
 <div class="arc-wrap" data-demo="03-tres-arquitecturas">
   <div class="arc-hd">
-    <div class="arc-title">Cuatro familias de arquitectura multimodal</div>
-    <div class="arc-sub">Cada familia resuelve la integración de forma distinta. El embedding multimodal y la generación multimodal no son la misma capa del sistema.</div>
+    <div class="arc-title">Cuatro arquitecturas multimodales</div>
+    <div class="arc-sub">Sigue la imagen hasta la respuesta.</div>
   </div>
 
   <div class="arc-tabs">
@@ -15,7 +15,7 @@
   <div class="arc-panel" data-panel="1">
     <div class="arc-panel-inner">
       <div class="arc-flow-section">
-        <div class="arc-flow-label">Flujo de procesamiento</div>
+        <div class="arc-flow-label">Recorrido</div>
         <div class="arc-flow">
           <div class="arc-flow-block arc-flow-block--vis">
             <div class="arc-flow-tag">Visión</div>
@@ -38,15 +38,15 @@
       </div>
 
       <div class="arc-variants">
-        <div class="arc-variant-label">Dos variantes del conector</div>
+        <div class="arc-variant-label">Dos conectores</div>
         <div class="arc-variant-row">
           <div class="arc-variant arc-variant--qformer">
             <div class="arc-variant-name">Q-Former <span class="arc-variant-model">(BLIP-2)</span></div>
-            <div class="arc-variant-desc">Conector complejo con N tokens fijos de consulta que comprimen la representación visual antes de pasarla al LLM</div>
+            <div class="arc-variant-desc">Un número fijo de consultas comprime la imagen.</div>
           </div>
           <div class="arc-variant arc-variant--proj">
             <div class="arc-variant-name">Proyección lineal <span class="arc-variant-model">(LLaVA)</span></div>
-            <div class="arc-variant-desc">Transformación directa de tokens visuales al espacio del LLM. Simple, eficiente y sorprendentemente competitivo</div>
+            <div class="arc-variant-desc">Proyecta los tokens visuales al espacio del modelo de lenguaje.</div>
           </div>
         </div>
       </div>
@@ -54,13 +54,13 @@
       <div class="arc-traits-row">
         <div class="arc-trait-group arc-trait-group--ok">
           <div class="arc-trait-group-label">Ventajas</div>
-          <div class="arc-trait arc-trait--ok">Reutiliza componentes preentrenados independientemente</div>
-          <div class="arc-trait arc-trait--ok">Coste de entrenamiento reducido</div>
-          <div class="arc-trait arc-trait--ok">Latencia predecible en producción</div>
+          <div class="arc-trait arc-trait--ok">Reutiliza modelos preentrenados</div>
+          <div class="arc-trait arc-trait--ok">Menos entrenamiento</div>
+          <div class="arc-trait arc-trait--ok">Latencia predecible</div>
         </div>
         <div class="arc-trait-group arc-trait-group--lim">
           <div class="arc-trait-group-label">Limitaciones</div>
-          <div class="arc-trait arc-trait--lim">Procesamiento visual fijo: no puede "volver" a la imagen durante la generación</div>
+          <div class="arc-trait arc-trait--lim">La representación visual queda fija durante la generación.</div>
           <div class="arc-trait arc-trait--lim">Cuello de botella en el conector</div>
         </div>
       </div>
@@ -71,7 +71,7 @@
   <div class="arc-panel" data-panel="2" style="display:none">
     <div class="arc-panel-inner">
       <div class="arc-flow-section">
-        <div class="arc-flow-label">Flujo de procesamiento</div>
+        <div class="arc-flow-label">Recorrido</div>
         <div class="arc-flow arc-flow--cross">
           <div class="arc-flow-block arc-flow-block--vis">
             <div class="arc-flow-tag">Visión</div>
@@ -121,7 +121,7 @@
   <div class="arc-panel" data-panel="3" style="display:none">
     <div class="arc-panel-inner">
       <div class="arc-flow-section">
-        <div class="arc-flow-label">Flujo de procesamiento</div>
+        <div class="arc-flow-label">Recorrido</div>
         <div class="arc-native-flow">
           <div class="arc-native-inputs">
             <div class="arc-native-source arc-native-source--img">imagen</div>

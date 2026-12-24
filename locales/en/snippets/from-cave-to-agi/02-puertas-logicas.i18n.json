@@ -1,9 +1,8 @@
 {
   "source": "snippets/from-cave-to-agi/02-puertas-logicas.html",
-  "source_blob_sha": "3a949416e290dcc2f0d28b62e3d91738ebdde462",
+  "source_blob_sha": "ebefef6b5a3082332a77f6bf37e7cc520fa701fd",
   "replacements": {
     "Puertas lógicas: del pensamiento a los circuitos": "Logic gates: from thought to circuits",
-    "Boole demostró que la lógica es álgebra. Shannon demostró que esa álgebra puede implementarse con interruptores eléctricos. Con solo tres puertas básicas se construye cualquier circuito digital.": "Boole showed that logic is algebra. Shannon showed that this algebra can be implemented with electrical switches. With just three basic gates, any digital circuit can be built.",
     "Combinación": "Combination",
     "Puerta AND": "AND gate",
     "La salida es 1 solo cuando <em>todas</em> las entradas son 1. El interruptor se abre solo si dos personas pulsan a la vez.": "The output is 1 only when <em>all</em> inputs are 1. The switch opens only if two people press at the same time.",
@@ -21,7 +20,8 @@
     "A + B produce un bit de <strong>suma (S)</strong> y un bit de <strong>acarreo (C)</strong>. Dos puertas, cuatro posibles combinaciones.": "A + B produces one <strong>sum bit (S)</strong> and one <strong>carry bit (C)</strong>. Two gates, four possible input combinations.",
     "S (suma)": "S (sum)",
     "C (acarreo)": "C (carry)",
-    "Encadenando sumadores de 1 bit se suman números de cualquier longitud. La CPU contiene miles de millones de estas puertas.": "Chaining 1-bit adders lets us add numbers of any practical width. A CPU contains billions of logic gates built from transistor networks."
+    "Encadenando sumadores de 1 bit se suman números de cualquier longitud. La CPU contiene miles de millones de estas puertas.": "Chaining 1-bit adders lets us add numbers of any practical width. A CPU contains billions of logic gates built from transistor networks.",
+    "Shannon llevó el álgebra de Boole a los circuitos eléctricos.": "Shannon applied Boolean algebra to electrical circuits."
   },
   "forbidden_output_tokens": [
     "Puertas lógicas:",

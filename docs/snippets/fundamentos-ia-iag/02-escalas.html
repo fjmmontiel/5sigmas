@@ -1,22 +1,22 @@
 <div class="sc-wrap" data-demo="02-escalas">
 
   <div class="sc-hd">
-    <div class="sc-title">Leyes de escala: cuando la cantidad se convierte en calidad</div>
-    <div class="sc-sub">Rendimiento y escala siguen una relación predecible. Lo inesperado fue que a cierta escala emergieran capacidades que nadie había programado. Selecciona un modelo para verlas.</div>
+    <div class="sc-title">Leyes de escala</div>
+    <div class="sc-sub">Compara recursos y capacidades.</div>
   </div>
 
   <div class="sc-levers">
     <div class="sc-lever sc-lever--a">
       <div class="sc-lever-k">Parámetros</div>
-      <p>Capacidad del modelo para almacenar y combinar patrones aprendidos durante el entrenamiento.</p>
+      <p>Tamaño del modelo.</p>
     </div>
     <div class="sc-lever sc-lever--b">
       <div class="sc-lever-k">Datos</div>
-      <p>Volumen y diversidad del texto del que emerge la señal de aprendizaje. Más datos amplían el rango de conocimiento.</p>
+      <p>Volumen y variedad de ejemplos.</p>
     </div>
     <div class="sc-lever sc-lever--c">
       <div class="sc-lever-k">Cómputo</div>
-      <p>Potencia de cálculo total invertida. Los tres factores deben escalar juntos en la proporción correcta.</p>
+      <p>Cálculo durante el entrenamiento.</p>
     </div>
   </div>
 
@@ -76,15 +76,15 @@
       missing: 'Aún sin few-shot learning, sin aritmética fiable, sin seguimiento de instrucciones complejas.'
     },
     gpt3: {
-      era: 'Umbral de capacidades emergentes (2020)',
-      desc: 'GPT-3 fue el primer modelo en el que aparecieron capacidades que nadie había programado explícitamente. A 175B de parámetros, el modelo generalizó a tareas nuevas sin reentrenamiento, usando solo ejemplos en el prompt.',
+      era: 'GPT-3 (2020)',
+      desc: 'GPT-3 resolvía tareas nuevas con ejemplos en la propia consulta, sin actualizar sus pesos.',
       caps: [
-        { text: 'Few-shot learning: generaliza con 2–5 ejemplos en el prompt', emergent: true },
-        { text: 'Aritmética básica sin entrenamiento específico', emergent: true },
-        { text: 'Traducción entre idiomas', emergent: true },
-        { text: 'Síntesis de código a partir de descripciones', emergent: true },
-        { text: 'Seguimiento de instrucciones en lenguaje natural', emergent: true },
-        { text: 'Resumen, clasificación y extracción de información', emergent: false },
+        { text: 'Aprendizaje con pocos ejemplos', emergent: true },
+        { text: 'Aritmética básica', emergent: true },
+        { text: 'Traducción', emergent: true },
+        { text: 'Generación de código', emergent: true },
+        { text: 'Seguir instrucciones', emergent: true },
+        { text: 'Resumen y clasificación', emergent: false },
       ],
       missing: null
     },

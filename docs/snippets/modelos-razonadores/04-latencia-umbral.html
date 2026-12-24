@@ -1,7 +1,7 @@
 <div class="lat-wrap" data-demo="04-latencia-umbral" data-default="umbrales">
   <div class="lat-hd">
     <div class="lat-title">Latencia, coste y diseño para modelos razonadores</div>
-    <div class="lat-sub">Cuando el test-time compute se convierte en segundos reales de espera, los trade-offs del paper se transforman en decisiones de producto.</div>
+    <div class="lat-sub">Compara intervalos de espera.</div>
   </div>
 
   <nav class="lat-nav" data-role="tablist" aria-label="Secciones">
@@ -18,22 +18,22 @@
           <div class="lat-band lat-band--instant">
             <div class="lat-band-range">&lt; 0,1 s</div>
             <div class="lat-band-label">Instantáneo</div>
-            <div class="lat-band-desc">El usuario siente respuesta directa. Sin diseño adicional necesario.</div>
+            <div class="lat-band-desc">La respuesta parece inmediata.</div>
           </div>
           <div class="lat-band lat-band--ok">
             <div class="lat-band-range">0,1 – 1 s</div>
             <div class="lat-band-label">Fluido</div>
-            <div class="lat-band-desc">Pausa perceptible pero el usuario no pierde el hilo de pensamiento.</div>
+            <div class="lat-band-desc">Pausa perceptible y breve.</div>
           </div>
           <div class="lat-band lat-band--warn">
             <div class="lat-band-range">1 – 10 s</div>
             <div class="lat-band-label">Requiere feedback</div>
-            <div class="lat-band-desc">Spinner o progreso necesario. A los 5-7 s el usuario empieza a desengancharse.</div>
+            <div class="lat-band-desc">Indica qué tarea está en curso.</div>
           </div>
           <div class="lat-band lat-band--bad">
             <div class="lat-band-range">&gt; 10 s</div>
             <div class="lat-band-label">Zona TTC</div>
-            <div class="lat-band-desc">Los modelos razonadores operan aquí. Sin diseño explícito, mala experiencia por defecto.</div>
+            <div class="lat-band-desc">Un modelo razonador puede tardar. Ofrece progreso y cancelación.</div>
           </div>
         </div>
 

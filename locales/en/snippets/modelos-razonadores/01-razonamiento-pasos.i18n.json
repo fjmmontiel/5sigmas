@@ -1,9 +1,8 @@
 {
   "source": "snippets/modelos-razonadores/01-razonamiento-pasos.html",
-  "source_blob_sha": "d4fb35eb52c99df076ee1dd1a21b2d01994887bc",
+  "source_blob_sha": "196a03351a50d66855a9e0cb0797c5f19748b4c8",
   "replacements": {
     "Qué es \"razonar\" para un LLM": "What does \"reasoning\" mean for an LLM?",
-    "Un proceso con pasos y coste real. Los benchmarks cuantifican lo que el razonamiento extendido produce que la respuesta directa no consigue.": "A process with steps and real cost. Benchmarks quantify what extended reasoning produces that a direct answer cannot.",
     "Secciones": "Sections",
     "El proceso": "The process",
     "Los benchmarks": "The benchmarks",
@@ -19,10 +18,8 @@
     "Más lento · Más caro · Mejor en problemas de múltiples pasos": "Slower · More expensive · Better on multi-step problems",
     "<div class=\"raz-prop-tag\">pasos</div>": "<div class=\"raz-prop-tag\">steps</div>",
     "Con pasos encadenados": "Chained steps",
-    "Cada paso depende de los anteriores. La calidad final depende de la calidad de la cadena completa.": "Each step depends on the previous ones. Final quality depends on the quality of the complete chain.",
     "<div class=\"raz-prop-tag\">coste</div>": "<div class=\"raz-prop-tag\">cost</div>",
     "Consume recursos": "Consumes resources",
-    "Más pasos implica más tokens generados, más latencia y mayor coste por consulta.": "More steps mean more generated tokens, higher latency and greater cost per request.",
     "<div class=\"raz-prop-tag\">fallo</div>": "<div class=\"raz-prop-tag\">failure</div>",
     "No infalible": "Not infallible",
     "Los fallos tienen patrones predecibles según el tipo de problema y la distribución del entrenamiento.": "Failures follow predictable patterns depending on the problem type and training distribution.",
@@ -34,7 +31,10 @@
     "Competición de programación": "Programming competition",
     "Ciencia de nivel PhD · física, química, biología": "PhD-level science · physics, chemistry, biology",
     "Expertos PhD": "PhD experts",
-    "Primera vez que un modelo supera a expertos humanos en este benchmark": "First time a model exceeds human experts on this benchmark"
+    "Primera vez que un modelo supera a expertos humanos en este benchmark": "First time a model exceeds human experts on this benchmark",
+    "¿Qué añade cada paso y cuánto cuesta?": "What does each step add and cost?",
+    "Un error temprano puede alterar la conclusión.": "An early mistake can change the conclusion.",
+    "Generar más tokens aumenta el tiempo y el coste.": "Generating more tokens takes time and money."
   },
   "forbidden_output_tokens": [
     "Qué es \"razonar\"",

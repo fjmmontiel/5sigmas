@@ -2,7 +2,7 @@
 
   <div class="mem-hd">
     <div class="mem-title">Tres tipos de memoria, tres lógicas distintas</div>
-    <div class="mem-sub">Ventana larga ≠ memoria viva ≠ aprendizaje permanente. Confundirlos lleva a expectativas incorrectas sobre qué puede recordar un agente y cuándo.</div>
+    <div class="mem-sub">Una ventana larga permite leer más. ¿Qué queda después?</div>
   </div>
 
   <div class="mem-tabs" role="tablist">
@@ -32,12 +32,12 @@
           <div class="mem-ctx-label">Ventana de contexto (ej: 128K tokens)</div>
         </div>
         <div class="mem-props">
-          <div class="mem-prop mem-prop--ok">Acceso instantáneo y sin latencia</div>
-          <div class="mem-prop mem-prop--warn">Se borra al terminar la sesión</div>
+          <div class="mem-prop mem-prop--ok">Disponible durante la consulta</div>
+          <div class="mem-prop mem-prop--warn">Su continuidad depende de la aplicación</div>
           <div class="mem-prop mem-prop--warn">Coste computacional crece con el tamaño</div>
         </div>
       </div>
-      <div class="mem-lane-verdict">El modelo "ve" todo lo que hay en la ventana, pero no lo aprende ni lo retiene.</div>
+      <div class="mem-lane-verdict">Leer un dato no modifica los pesos del modelo.</div>
     </div>
   </div>
 
@@ -112,7 +112,7 @@
   <!-- Contrast note — always visible -->
   <div class="mem-contrast">
     <div class="mem-contrast-label">El error más común</div>
-    <div class="mem-contrast-text">Ampliar la ventana de contexto no convierte el contexto inmediato en memoria persistente. Y recuperar documentos con RAG no equivale a que el modelo haya aprendido su contenido. Son tres mecanismos distintos con propiedades distintas.</div>
+    <div class="mem-contrast-text">Ampliar la ventana permite leer más. Recuperar un documento aporta contexto. Entrenar puede cambiar los pesos.</div>
   </div>
 
 </div>

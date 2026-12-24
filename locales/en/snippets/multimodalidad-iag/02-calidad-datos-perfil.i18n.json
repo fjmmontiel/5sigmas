@@ -1,10 +1,8 @@
 {
   "source": "snippets/multimodalidad-iag/02-calidad-datos-perfil.html",
-  "source_blob_sha": "4f026fd3154b54939775eac35a2da97a8081910c",
+  "source_blob_sha": "96370ae96299ab4ec29e59f3e8986809da13214a",
   "replacements": {
     "02-calidad-datos-perfil": "mm-02-data-quality",
-    "Calidad de datos y perfil de capacidades": "Data quality and capability profile",
-    "La distribución del conjunto de entrenamiento determina qué sabe hacer el modelo. Las debilidades de la base se amplifican en cada etapa posterior.": "The training-set distribution determines what the model knows how to do. Weaknesses in the foundation are amplified at every later stage.",
     "Datos → capacidades": "Data → capabilities",
     "El efecto de cascada": "The cascade effect",
     "Categorías frecuentes en entrenamiento": "Categories frequent in training",
@@ -18,7 +16,6 @@
     "arte especializado": "specialized art",
     "documentos técnicos": "technical documents",
     "Observación de Radford et al. (CLIP, 2021)": "Observation from Radford et al. (CLIP, 2021)",
-    "La distribución de los datos de entrenamiento se refleja directamente en el perfil de capacidades del modelo. CLIP generalizaba bien en categorías comunes y sistemáticamente peor en categorías infrecuentes, aunque la calidad de las imágenes fuera equivalente. La corrección requería reequilibrar los datos, no cambiar la arquitectura.": "The training-data distribution is reflected directly in the model's capability profile. CLIP generalized well on common categories and systematically worse on infrequent categories even when image quality was equivalent. Fixing the problem required rebalancing the data, not changing the architecture.",
     "Etapa 1 · Preentrenamiento": "Stage 1 · Pretraining",
     "Representaciones": "Representations",
     "Con datos ruidosos o categorías subrepresentadas, el modelo aprende representaciones estadísticamente sólidas pero frágiles en los detalles.": "With noisy data or underrepresented categories, the model learns representations that are statistically strong but fragile in fine details.",
@@ -34,7 +31,10 @@
     "Captura preferencias sobre formato y estilo de respuesta, pero no puede corregir la debilidad de percepción base. Puede introducir además sesgos adicionales según los criterios de los evaluadores.": "It captures preferences about response format and style, but it cannot repair weaknesses in base perception. It can also introduce additional biases depending on evaluator criteria.",
     "amplificación final": "final amplification",
     "La lección más consistente del campo:": "The field's most consistent lesson:",
-    "un modelo con arquitectura subóptima entrenado con datos de alta calidad supera a uno con arquitectura de vanguardia entrenado con datos ruidosos. La corrección de debilidades requiere reequilibrar los datos en la etapa correspondiente, no añadir etapas encima.": "a model with a suboptimal architecture trained on high-quality data outperforms a state-of-the-art architecture trained on noisy data. Fixing weaknesses requires rebalancing the data at the relevant stage, not adding more stages on top."
+    "un modelo con arquitectura subóptima entrenado con datos de alta calidad supera a uno con arquitectura de vanguardia entrenado con datos ruidosos. La corrección de debilidades requiere reequilibrar los datos en la etapa correspondiente, no añadir etapas encima.": "a model with a suboptimal architecture trained on high-quality data outperforms a state-of-the-art architecture trained on noisy data. Fixing weaknesses requires rebalancing the data at the relevant stage, not adding more stages on top.",
+    "Lo que muestran los datos": "What the data shows",
+    "Compara categorías frecuentes y escasas en el entrenamiento.": "Compare common and rare training categories.",
+    "CLIP generalizaba mejor en categorías frecuentes. Comprueba qué ejemplos escasean antes de atribuir el fallo a la arquitectura.": "CLIP generalised better on common categories. Check which examples are scarce before blaming the architecture."
   },
   "forbidden_output_tokens": [
     "Calidad de datos y perfil",

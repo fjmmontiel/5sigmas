@@ -1,7 +1,7 @@
 <div class="met-wrap" data-demo="04-metricas-evaluacion">
   <div class="met-hd">
     <div class="met-title">Cuatro dimensiones que la exactitud no captura</div>
-    <div class="met-sub">Un modelo puede acertar en el benchmark por razones equivocadas. Estas cuatro métricas revelan si la comprensión visual es real o aparente.</div>
+    <div class="met-sub">Cuatro pruebas para averiguar cómo acierta el modelo.</div>
   </div>
 
   <div class="met-tabs">
@@ -18,14 +18,14 @@
         <div class="met-sym met-sym--ea">⊙</div>
         <div class="met-metric-info">
           <div class="met-metric-name">Grounding</div>
-          <div class="met-metric-q">¿La respuesta está anclada en el contenido real de la imagen?</div>
+          <div class="met-metric-q">¿Importa la imagen?</div>
         </div>
       </div>
 
       <div class="met-explanation">
         <div class="met-exp-block met-exp-block--ea">
           <div class="met-exp-tag">Qué mide</div>
-          <div class="met-exp-text">Si la respuesta del modelo depende del contenido real de la imagen o del prior estadístico aprendido durante el entrenamiento. Un modelo con grounding produce respuestas distintas ante imágenes distintas aunque la pregunta sea la misma.</div>
+          <div class="met-exp-text">Distingue una observación de una conjetura frecuente.</div>
         </div>
       </div>
 
@@ -43,7 +43,7 @@
             </div>
             <div class="met-contrast-arr">↓</div>
             <div class="met-contrast-ans met-contrast-ans--bad">"blanco"</div>
-            <div class="met-contrast-note">responde el color más frecuente en el corpus, ignora la imagen</div>
+            <div class="met-contrast-note">elige el color más frecuente</div>
           </div>
         </div>
 
@@ -61,14 +61,14 @@
             </div>
             <div class="met-contrast-arr">↓</div>
             <div class="met-contrast-ans met-contrast-ans--ok">"naranja"</div>
-            <div class="met-contrast-note">responde desde la evidencia visual real</div>
+            <div class="met-contrast-note">lee el color de la imagen</div>
           </div>
         </div>
       </div>
 
       <div class="met-signal met-signal--ea">
         <div class="met-signal-label">Test diagnóstico</div>
-        <div class="met-signal-text">Experimento de ablación: presentar la misma pregunta sin imagen. Si la respuesta no cambia, el prior domina y el grounding es aparente, no real.</div>
+        <div class="met-signal-text">Repite la pregunta sin la imagen. Si coincide la respuesta, prueba con otro color para descartar una coincidencia.</div>
       </div>
     </div>
   </div>

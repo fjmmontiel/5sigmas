@@ -1,16 +1,12 @@
 {
   "source": "snippets/fundamentos-ia/algoritmos/arboles_decision.html",
-  "source_blob_sha": "03dd5b63e0f545ed6231b6b43a97eaa9a94fc19e",
+  "source_blob_sha": "63b682007419b704e08a0ae923d9dadea4b0adf8",
   "replacements": {
     "aria-label=\"Demo de arboles de decision\"": "aria-label=\"Decision-tree demo\"",
     ">Árboles</button>": ">Trees</button>",
     ">Árboles de Decisión</div>": ">Decision Trees</div>",
     ">Guía rápida</span>": ">Quick guide</span>",
-    "<h3>Primero preguntas; al final decides</h3>": "<h3>Ask questions first; decide at the end</h3>",
-    "<p>Entrenar es elegir cortes. Predecir es bajar por una ruta hasta una hoja final.</p>": "<p>Training chooses splits. Prediction follows a path down to a final leaf.</p>",
     "aria-label=\"Claves de lectura\"": "aria-label=\"Reading guide\"",
-    ">Entrena: elige cortes útiles.</span>": ">Train: choose useful splits.</span>",
-    ">Predice: cae a una hoja.</span>": ">Predict: reach a leaf.</span>",
     "return compact ? `ingresos<${v}€` : `ingresos < ${v} €`;": "return compact ? `income<${v}€` : `income < ${v} €`;",
     "return compact ? `deuda<${v}%` : `ratio deuda < ${v}%`;": "return compact ? `debt<${v}%` : `debt ratio < ${v}%`;",
     "return `${Math.round(toIncomeEUR(xNorm))} €/mes`;": "return `${Math.round(toIncomeEUR(xNorm))} €/month`;",
@@ -77,7 +73,11 @@
     "setStatus(\"predicho\");": "setStatus(\"predicted\");",
     "setStatus(cfg.kind === \"tree\" ? \"sin entrenar\" : \"listo\");": "setStatus(cfg.kind === \"tree\" ? \"untrained\" : \"ready\");",
     "setHint(cfg.kind === \"tree\" ? \"pulsa Entrenar\" : \"—\");": "setHint(cfg.kind === \"tree\" ? \"click Train\" : \"—\");",
-    "btnToggle.textContent = \"Entrenar\";": "btnToggle.textContent = \"Train\";"
+    "btnToggle.textContent = \"Entrenar\";": "btnToggle.textContent = \"Train\";",
+    "<h3>De la pregunta a la hoja</h3>": "<h3>From question to leaf</h3>",
+    "<p>Ajusta el caso y entrena el árbol.</p>": "<p>Adjust the case and train the tree.</p>",
+    ">Entrenar elige cortes</span>": ">Training selects splits</span>",
+    ">Predecir sigue una ruta</span>": ">Prediction follows a path</span>"
   },
   "forbidden_output_tokens": [
     "Árboles de Decisión",

@@ -585,11 +585,11 @@
           <span data-mk="ex">...</span>
         </div>
         <div class="mlops-card">
-          <b>Qué sale de este paso</b>
+          <b>Resultado</b>
           <span data-mk="out">...</span>
         </div>
         <div class="mlops-card">
-          <b>Si no se implementa correctamente</b>
+          <b>Riesgo</b>
           <span data-mk="risk">...</span>
         </div>
       </div>
@@ -612,7 +612,7 @@
         root.__mlops_init = true;
 
         const steps = [
-          { id: "datos", title: "1) Datos — capturar señales", desc: "Aquí juntas la información que describe lo que está pasando. Piensa en ello como &ldquo;tomar apuntes&rdquo; del mundo real.", ex: "Cada pago se guarda con sus pistas: importe, país, comercio, hora, dispositivo, historial…", out: "Un conjunto de datos fiable (tablas) que representa la realidad.", risk: "Si faltan campos o hay errores, el sistema aprende mal y después es difícil explicar por qué decide así." },
+          { id: "datos", title: "1) Datos — capturar señales", desc: "Registra cada pago.", ex: "Importe, comercio, hora y dispositivo.", out: "Una fila por pago.", risk: "Sin hora se pierden patrones temporales." },
           { id: "preparar", title: "2) Preparar — ordenar y convertir", desc: "Limpias y conviertes los datos en señales fáciles de usar. Es como pasar de notas sueltas a una lista clara de &ldquo;pistas&rdquo;.", ex: "Creas señales como: compras últimas 24h, distancia a sitios habituales, cambio de móvil.", out: "Variables/&lsquo;features&rsquo; listas para entrenar y también para usar en producción igual.", risk: "Si preparas distinto en entrenamiento y en producción, el modelo se vuelve incoherente sin que lo notes." },
           { id: "entrenar", title: "3) Entrenar — aprender con ejemplos", desc: "Le enseñas al sistema con casos del pasado para que aprenda patrones. Aprende por repetición.", ex: "Con miles de pagos etiquetados, aprende qué combinaciones suelen acabar siendo fraude.", out: "Un modelo que, dado un pago, devuelve un nivel de riesgo.", risk: "Si hay sesgo o pocas etiquetas, puede aprender reglas equivocadas." },
           { id: "evaluar", title: "4) Evaluar — comprobar antes de usarlo", desc: "Verificas con datos que el modelo no ha visto si funciona de verdad y qué errores comete.", ex: "Mides: fraudes detectados vs falsos positivos (bloqueos a gente legítima).", out: "Métricas + decisión: umbral para bloquear, revisar o dejar pasar.", risk: "Sin evaluación puedes empeorar la experiencia o el negocio sin darte cuenta." },

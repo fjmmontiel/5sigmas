@@ -1,9 +1,8 @@
 {
   "source": "snippets/modelos-razonadores/03-ttc-palancas.html",
-  "source_blob_sha": "40a8bd8aa9c0515a5f4d62af0383e2ae6781e428",
+  "source_blob_sha": "6094ca7016b7da58cf98045104659e0e9b195cbf",
   "replacements": {
     "Las tres palancas del test-time compute": "The three levers of test-time compute",
-    "Más cómputo en tiempo de inferencia produce mejores respuestas en problemas de razonamiento. Cada palanca tiene un perfil de calidad, coste y latencia distinto.": "More inference-time compute produces better answers on reasoning problems. Each lever has a different quality, cost and latency profile.",
     "Palancas TTC": "TTC levers",
     "1 · Más pasos": "1 · More steps",
     "2 · Más candidatos": "2 · More candidates",
@@ -28,7 +27,8 @@
     "Rama descartada (pruning)": "Discarded branch (pruning)",
     "Solución encontrada": "Solution found",
     "Mejor en: planificación compleja, optimización, problemas con espacio de búsqueda amplio": "Best for: complex planning, optimization, problems with a broad search space",
-    "Coste: órdenes de magnitud mayor que la cadena lineal — requiere PRMs para ser eficiente": "Cost: orders of magnitude higher than a linear chain — requires PRMs to be efficient"
+    "Coste: órdenes de magnitud mayor que la cadena lineal — requiere PRMs para ser eficiente": "Cost: orders of magnitude higher than a linear chain — requires PRMs to be efficient",
+    "¿Dónde invierte el modelo el tiempo adicional?": "Where does the extra time go?"
   },
   "forbidden_output_tokens": [
     "Las tres palancas",

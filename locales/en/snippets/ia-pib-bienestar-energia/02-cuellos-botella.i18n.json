@@ -1,9 +1,8 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/02-cuellos-botella.html",
-  "source_blob_sha": "53ec479b99fd69343c4a212aac6bb58d5a33812e",
+  "source_blob_sha": "373002fedf3c582305956e629d0c92c808402b4d",
   "replacements": {
     "Cinco cuellos de botella para la expansión de la IA": "Five bottlenecks to AI expansion",
-    "La IA no escala solo con dinero. Cada uno de estos recursos limita la velocidad real de crecimiento de forma independiente.": "AI does not scale on money alone. Each of these resources independently constrains the real pace of growth.",
     "Energía": "Energy",
     "Crítico hoy": "Critical today",
     "Las redes eléctricas no tienen capacidad disponible a corto plazo en muchas regiones. Los plazos de ampliación se miden en años, no en meses.": "Power grids do not have spare capacity available in the short term in many regions. Expansion lead times are measured in years, not months.",
@@ -21,7 +20,8 @@
     "Regulación": "Regulation",
     "Variable": "Variable",
     "El entorno regulatorio varía entre jurisdicciones y cambia con rapidez, añadiendo incertidumbre sobre qué modelos de negocio son viables en cada geografía.": "The regulatory environment varies across jurisdictions and changes quickly, adding uncertainty about which business models are viable in each geography.",
-    "AI Act europeo, restricciones de exportación de chips, debates de soberanía digital: todos condicionan las decisiones de inversión.": "The European AI Act, chip-export restrictions and digital-sovereignty debates all shape investment decisions."
+    "AI Act europeo, restricciones de exportación de chips, debates de soberanía digital: todos condicionan las decisiones de inversión.": "The European AI Act, chip-export restrictions and digital-sovereignty debates all shape investment decisions.",
+    "La IA no escala solo con dinero.": "AI does not scale on money alone."
   },
   "forbidden_output_tokens": [
     "Cinco cuellos de botella",

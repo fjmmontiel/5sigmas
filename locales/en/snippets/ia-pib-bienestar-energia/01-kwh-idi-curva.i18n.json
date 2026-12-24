@@ -1,9 +1,8 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/01-kwh-idi-curva.html",
-  "source_blob_sha": "a8b7e85e771211ec1336affc36d26d74b98e0ab8",
+  "source_blob_sha": "5b01e07a48447ed03628a22d0ea0a53e8666dd84",
   "replacements": {
     "La relación entre energía y desarrollo humano no es lineal": "The relationship between energy and human development is not linear",
-    "Los primeros kilovatios producen saltos de bienestar enormes. A partir de cierto punto, cada kilovatio adicional genera mucho menos retorno. Un umbral concreto separa el acceso básico del desarrollo humano avanzado.": "The first kilowatt-hours produce enormous gains in well-being. Beyond a certain point, each additional kilowatt-hour produces much less return. A specific threshold separates basic access from advanced human development.",
     "Secciones de la curva energía-desarrollo": "Sections of the energy-development curve",
     "La curva completa": "The full curve",
     "Zona de alta rentabilidad": "High-return zone",
@@ -58,7 +57,8 @@
     "No todos los países que superan 4.000 kWh han alcanzado IDH ≥ 0,9": "Not every country above 4,000 kWh has reached HDI ≥ 0.9",
     "La electricidad por encima de ese umbral es necesaria pero no determinante. Los factores que deciden si el potencial energético se traduce en bienestar generalizado son institucionales, distributivos y educativos, no energéticos.": "Electricity above that threshold is necessary but not determinative. Whether energy potential translates into broadly shared well-being depends on institutional, distributive and educational factors, not energy alone.",
     "Implicación directa para la IA": "Direct implication for AI",
-    "Si la IA requiere electricidad estable y abundante para funcionar bien, y si ese acceso sigue siendo desigual a escala global, la brecha de bienestar que la electrificación ayudó a reducir puede reproducirse en una nueva forma con la IA como vector.": "If AI requires stable and abundant electricity to operate well, and access remains unequal globally, the well-being gap that electrification helped reduce can reappear in a new form with AI as the vector."
+    "Si la IA requiere electricidad estable y abundante para funcionar bien, y si ese acceso sigue siendo desigual a escala global, la brecha de bienestar que la electrificación ayudó a reducir puede reproducirse en una nueva forma con la IA como vector.": "If AI requires stable and abundant electricity to operate well, and access remains unequal globally, the well-being gap that electrification helped reduce can reappear in a new form with AI as the vector.",
+    "¿Dónde se aplana la curva al aumentar el consumo eléctrico?": "Where does the curve flatten as electricity use rises?"
   },
   "forbidden_output_tokens": [
     "La relación entre energía y desarrollo humano",

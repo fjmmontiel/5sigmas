@@ -258,6 +258,68 @@
     requestAnimationFrame(syncFilterStrip);
   };
 
+  // Navigate the existing captions without covering any part of the diagram.
+  function addFrameSteps(dialog, player, canvas, en) {
+    const source = player.querySelector('track[kind="captions"]');
+    const track = source?.track;
+    const wasOff = track?.mode === 'disabled';
+    const panel = document.createElement('footer');
+    const caption = document.createElement('p');
+    caption.setAttribute('role', 'status');
+    const clock = document.createElement('time');
+    const back = document.createElement('button');
+    const next = document.createElement('button');
+    back.type = next.type = 'button';
+    panel.append(back, clock, next, caption);
+    dialog.append(panel);
+
+    function update() {
+      const t = player.currentTime;
+      const timed = Boolean(track?.cues?.length);
+      const minutes = Math.floor(t / 60);
+      clock.textContent = minutes + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+      back.textContent = timed ? (en ? 'Previous' : 'Anterior') : '−5 s';
+      next.textContent = timed ? (en ? 'Next' : 'Siguiente') : '+5 s';
+      const text = Array.from(track?.activeCues || [], cue => cue.getCueAsHTML().textContent).join(' ');
+      caption.textContent = text;
+      caption.hidden = !text;
+      back.disabled = t < 0.05;
+      next.disabled = t >= player.duration - 0.1;
+    }
+
+    function step(direction) {
+      const t = player.currentTime;
+      let target = t + direction * 5;
+      if (track?.cues?.length) {
+        const cues = Array.from(track.cues);
+        // Use the middle of the cue to avoid transitions at the boundaries.
+        const cue = direction > 0
+          ? cues.find(item => item.startTime > t + 0.01)
+          : cues.reverse().find(item => item.endTime <= t + 0.01);
+        target = cue ? (cue.startTime + cue.endTime) / 2 : direction > 0 ? player.duration : 0;
+      }
+      player.currentTime = Math.max(0, Math.min(target, player.duration - 0.05));
+    }
+
+    function redraw() {
+      canvas.getContext('2d').drawImage(player, 0, 0);
+      update();
+    }
+    back.addEventListener('click', () => step(-1));
+    next.addEventListener('click', () => step(1));
+    player.addEventListener('seeked', redraw);
+    track?.addEventListener('cuechange', update);
+    source?.addEventListener('load', update);
+    if (wasOff) track.mode = 'hidden';
+    update();
+    dialog.addEventListener('close', () => {
+      player.removeEventListener('seeked', redraw);
+      track?.removeEventListener('cuechange', update);
+      source?.removeEventListener('load', update);
+      if (wasOff && track.mode === 'hidden') track.mode = 'disabled';
+    }, { once: true });
+  }
+
   // Read a paused diagram at source resolution without loading a second video.
   const initializeFrameReader = (player) => {
     if (player.dataset.frameReader || !window.HTMLDialogElement) return;
@@ -311,6 +373,7 @@
       close.addEventListener('click', () => dialog.close());
       bar.append(close);
       dialog.append(bar, paper);
+      addFrameSteps(dialog, player, canvas, en);
       dialog.addEventListener('close', () => dialog.remove(), { once: true });
       document.body.append(dialog);
       dialog.showModal();

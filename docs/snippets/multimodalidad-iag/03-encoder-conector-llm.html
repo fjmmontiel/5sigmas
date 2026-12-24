@@ -1,16 +1,16 @@
 <div class="ecl-wrap" data-demo="03-encoder-conector-llm">
   <div class="ecl-hd">
-    <div class="ecl-title">El conector: punto de diseño crítico</div>
-    <div class="ecl-sub">En la arquitectura encoder-conector-LLM, el conector determina cuánta información visual llega al modelo de lenguaje y con qué coste. Dos variantes dominan en la práctica con filosofías opuestas.</div>
+    <div class="ecl-title">El conector visual</div>
+    <div class="ecl-sub">¿Cuánta información de la imagen llega al modelo de lenguaje?</div>
   </div>
 
   <div class="ecl-tabs">
-    <button class="ecl-tab active" data-tab="1">Pipeline completo</button>
-    <button class="ecl-tab" data-tab="2">Q-Former — compresión fija</button>
-    <button class="ecl-tab" data-tab="3">Proyección lineal — sin compresión</button>
+    <button class="ecl-tab active" data-tab="1">Recorrido</button>
+    <button class="ecl-tab" data-tab="2">Q-Former</button>
+    <button class="ecl-tab" data-tab="3">Proyección lineal</button>
   </div>
 
-  <!-- TAB 1: Pipeline completo -->
+  <!-- TAB 1: Recorrido -->
   <div class="ecl-panel" data-panel="1">
     <div class="ecl-flow">
       <div class="ecl-block ecl-block--img">
@@ -58,8 +58,8 @@
     </div>
 
     <div class="ecl-insight">
-      <div class="ecl-il">Característica arquitectónica fundamental</div>
-      La imagen se procesa completamente antes de que comience la generación. El LLM recibe una representación fija: no puede volver a la imagen durante la generación para buscar detalles adicionales.
+      <div class="ecl-il">Antes de generar</div>
+      Aquí el modelo recibe una representación fija. Para buscar más detalles tendría que procesar la imagen de nuevo.
     </div>
 
     <div class="ecl-stats">

@@ -1,9 +1,8 @@
 {
   "source": "snippets/ia-pib-bienestar-energia/03-marcos-alternativos.html",
-  "source_blob_sha": "19a248c38421b86e8af0926e327b9a0de086775d",
+  "source_blob_sha": "27a2b56f4bd56edce53ae43255c2c16d36fe269c",
   "replacements": {
     "Cuatro marcos alternativos al PIB: qué añade cada uno y qué sigue sin capturar": "Four alternatives to GDP: what each adds and what it still misses",
-    "Ninguno ha desplazado al PIB porque el PIB tiene ventajas reales: es preciso, frecuente y políticamente neutro en su metodología. Lo que estos marcos señalan es lo que se pierde cuando se usa como proxy del bienestar general.": "None has displaced GDP because GDP has real advantages: it is precise, frequent and politically neutral in its methodology. These frameworks show what is lost when it is used as a proxy for general well-being.",
     "Índice de Desarrollo Humano": "Human Development Index",
     "PNUD · desde 1990": "UNDP · since 1990",
     "Añade respecto al PIB": "Adds beyond GDP",
@@ -36,7 +35,8 @@
     "Gobernanza y buena vida": "Governance and good living",
     "Comparación internacional muy difícil": "International comparison is very difficult",
     "Valores enraizados en contexto cultural específico": "Values rooted in a specific cultural context",
-    "No tiene equivalente cuantitativo preciso": "Has no precise quantitative equivalent"
+    "No tiene equivalente cuantitativo preciso": "Has no precise quantitative equivalent",
+    "¿Qué recoge cada indicador y qué queda fuera? El PIB mide producción. Estos cuatro marcos amplían la comparación.": "What does each indicator include and leave out? GDP measures output. These four frameworks broaden the comparison."
   },
   "forbidden_output_tokens": [
     "Cuatro marcos alternativos",

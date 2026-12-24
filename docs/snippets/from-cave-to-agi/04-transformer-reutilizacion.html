@@ -2,7 +2,7 @@
 
   <div class="trr-hd">
     <div class="trr-title">La atención desbloquea reutilización</div>
-    <div class="trr-sub">El Transformer no solo fue más preciso. Fue la primera arquitectura que permitía entrenar una base general y reutilizarla en decenas de tareas distintas sin reentrenar desde cero.</div>
+    <div class="trr-sub">Compara cómo viaja la información entre palabras durante el entrenamiento.</div>
   </div>
 
   <!-- Tabs -->
@@ -14,7 +14,7 @@
 
   <!-- Panel: El límite -->
   <div class="trr-panel trr-panel--active" data-panel="limite">
-    <div class="trr-claim">Las RNNs procesaban tokens en secuencia. Eso impedía paralelizar y limitaba cuánto contexto podía integrar el modelo a la vez.</div>
+    <div class="trr-claim">Una red recurrente procesa los tokens en secuencia.</div>
     <div class="trr-bifold">
       <div class="trr-side trr-side--old">
         <div class="trr-side-tag">ANTES · RNN/LSTM</div>
@@ -27,7 +27,7 @@
           <div class="trr-seq-arr">→</div>
           <div class="trr-seq-token">t₄</div>
         </div>
-        <div class="trr-side-note">Secuencial. El token 4 no ve el 1 directamente. Contexto largo = degradación de gradiente.</div>
+        <div class="trr-side-note">Para llegar del token 1 al 4, la información pasa por los estados intermedios.</div>
       </div>
       <div class="trr-side trr-side--new">
         <div class="trr-side-tag trr-side-tag--new">DESPUÉS · Transformer</div>
@@ -48,7 +48,7 @@
             <line x1="175" y1="5" x2="25" y2="35" stroke="rgba(38,166,154,.2)" stroke-width="1.2"/>
           </svg>
         </div>
-        <div class="trr-side-note">Cada token atiende a todos los demás a la vez. Paralelizable. Contexto completo sin degradación.</div>
+        <div class="trr-side-note">La atención conecta posiciones directamente y permite procesarlas en paralelo durante el entrenamiento.</div>
       </div>
     </div>
   </div>

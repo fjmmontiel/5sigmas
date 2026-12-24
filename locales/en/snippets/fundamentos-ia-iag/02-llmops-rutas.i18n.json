@@ -1,12 +1,10 @@
 {
   "source": "snippets/fundamentos-ia-iag/02-llmops-rutas.html",
-  "source_blob_sha": "67d53a936f79fb54bf92a3d2ba479b4fbbcef545",
+  "source_blob_sha": "23b155454a22522a212cecb85fd305776fb7ad74",
   "replacements": {
     "data-demo=\"02-llmops-rutas\"": "data-demo=\"fnd-llmops-routes\"",
     "API externa": "External API",
     "Open-source propio": "Self-hosted open source",
-    ">Dos rutas para poner un LLM en producción</div>": ">Two routes for putting an LLM into production</div>",
-    ">El ciclo LLMOps es el mismo en ambos casos. Lo que cambia es qué capas de la pila gestionas tú.</div>": ">The LLMOps lifecycle is the same in both cases. What changes is which layers of the stack you manage yourself.</div>",
     ">API externa</div>": ">External API</div>",
     ">Lo gestiona el proveedor</div>": ">Managed by the provider</div>",
     ">Pesos del modelo</span>": ">Model weights</span>",
@@ -35,7 +33,9 @@
     ">Total — versión, fine-tuning, configuración</span>": ">Full — version, fine-tuning, configuration</span>",
     ">Ops adicionales</span>": ">Additional ops</span>",
     ">Alta — servidor, escalado, hardware</span>": ">High — server, scaling, hardware</span>",
-    "La elección no es técnica sino de negocio: velocidad de arranque, volumen de llamadas, requisitos de privacidad y coste a escala. Muchos equipos empiezan con API externa y migran partes a open-source cuando el volumen lo justifica o la regulación lo exige.": "The choice is not purely technical but business-driven: startup speed, request volume, privacy requirements, and cost at scale. Many teams start with an external API and migrate parts to open source when volume justifies it or regulation requires it."
+    ">¿API externa o servidor propio?</div>": ">External API or your own server?</div>",
+    ">Compara quién gestiona cada capa.</div>": ">Compare who manages each layer.</div>",
+    "Compara el coste al volumen previsto y comprueba dónde viajarían los datos.": "Compare costs at the expected volume and check where data would travel."
   },
   "forbidden_output_tokens": [
     "Dos rutas para poner",

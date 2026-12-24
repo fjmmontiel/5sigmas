@@ -1,9 +1,8 @@
 {
   "source": "snippets/from-cave-to-agi/05-world-models-ecosystem.html",
-  "source_blob_sha": "7d7e3d0578a6d668342d2e2d6f48ca5018227398",
+  "source_blob_sha": "1dfde446dbb030cc90792f12939da03cd39211ba",
   "replacements": {
     "World models: simular antes de actuar": "World models: simulate before acting",
-    "Un modelo secuencial predice el siguiente estado. Un world model simula varios futuros posibles antes de elegir qué hacer. La diferencia es la capacidad de anticipar, no solo de continuar.": "A sequential model predicts the next state. A world model simulates several possible futures before choosing what to do. The difference is the ability to anticipate, not just continue.",
     "Comparación": "Comparison",
     "Por qué importa": "Why it matters",
     "MODELO SECUENCIAL": "SEQUENTIAL MODEL",
@@ -23,7 +22,8 @@
     "Para robótica, conducción autónoma o agentes en el mundo físico, simular consecuencias antes de actuar es una capacidad estructural, no un añadido.": "For robotics, autonomous driving or agents in the physical world, simulating consequences before acting is a structural capability, not an add-on.",
     "ESTADO DEL ARTE · DEBATE ABIERTO": "STATE OF THE ART · OPEN DEBATE",
     "¿Arquitectura distinta o LLM?": "Different architecture or LLM?",
-    "DreamerV3 y los modelos JEPA de LeCun apuntan en esta dirección. El debate es si los LLMs ya contienen representaciones implícitas de world model o si hace falta una arquitectura distinta.": "DreamerV3 and LeCun's JEPA models point in this direction. The debate is whether LLMs already contain implicit world-model representations or whether a different architecture is needed."
+    "DreamerV3 y los modelos JEPA de LeCun apuntan en esta dirección. El debate es si los LLMs ya contienen representaciones implícitas de world model o si hace falta una arquitectura distinta.": "DreamerV3 and LeCun's JEPA models point in this direction. The debate is whether LLMs already contain implicit world-model representations or whether a different architecture is needed.",
+    "Antes de actuar, compara los futuros que simula el modelo para cada decisión.": "Before acting, compare the futures the model simulates for each choice."
   },
   "forbidden_output_tokens": [
     "simular antes de actuar",

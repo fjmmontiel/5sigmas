@@ -1,9 +1,8 @@
 {
   "source": "snippets/from-cave-to-agi/05-memoria-tipos.html",
-  "source_blob_sha": "3b7e047b8c98cbeffd683409767ba323ba499141",
+  "source_blob_sha": "5781bc121b0dcd38f5207e9fc861a1d5d182eb3e",
   "replacements": {
     "Tres tipos de memoria, tres lógicas distintas": "Three types of memory, three different mechanisms",
-    "Ventana larga ≠ memoria viva ≠ aprendizaje permanente. Confundirlos lleva a expectativas incorrectas sobre qué puede recordar un agente y cuándo.": "Long context ≠ persistent memory ≠ permanent learning. Confusing them creates false expectations about what an agent can remember and when.",
     "Contexto inmediato": "Immediate context",
     "Memoria externa": "External memory",
     "Memoria paramétrica": "Parametric memory",
@@ -13,10 +12,7 @@
     "documentos adjuntos": "attached documents",
     "consulta actual": "current query",
     "Ventana de contexto (ej: 128K tokens)": "Context window (e.g. 128K tokens)",
-    "Acceso instantáneo y sin latencia": "Direct access without retrieval latency",
-    "Se borra al terminar la sesión": "Usually disappears when the active session ends",
     "Coste computacional crece con el tamaño": "Compute cost grows with context size",
-    "El modelo \"ve\" todo lo que hay en la ventana, pero no lo aprende ni lo retiene.": "The model can use everything in the active window, but it does not learn or retain it persistently.",
     "Lo que se recupera de fuera en tiempo de uso": "What is retrieved from outside the model at use time",
     "Base vectorial / RAG": "Vector database / RAG",
     "búsqueda por similitud": "similarity search",
@@ -33,7 +29,11 @@
     "Sujeto a alucinaciones y corte de datos": "Subject to hallucinations and training-data cutoff",
     "Lo que el modelo \"sabe\" intrínsecamente. No puede actualizarse sin reentrenar.": "What the model knows through its parameters. Updating those parameters requires a training or weight-update process.",
     "El error más común": "The most common mistake",
-    "Ampliar la ventana de contexto no convierte el contexto inmediato en memoria persistente. Y recuperar documentos con RAG no equivale a que el modelo haya aprendido su contenido. Son tres mecanismos distintos con propiedades distintas.": "Expanding the context window does not turn immediate context into persistent memory. Retrieving documents with RAG does not mean the model has learned their contents either. These are three different mechanisms with different properties."
+    "Una ventana larga permite leer más. ¿Qué queda después?": "Long context lets a model read more. What remains afterwards?",
+    "Disponible durante la consulta": "Available during the request",
+    "Su continuidad depende de la aplicación": "Continuity depends on the application",
+    "Leer un dato no modifica los pesos del modelo.": "Reading a fact leaves model weights unchanged.",
+    "Ampliar la ventana permite leer más. Recuperar un documento aporta contexto. Entrenar puede cambiar los pesos.": "A larger window fits more text. Retrieval supplies context. Training can change weights."
   },
   "forbidden_output_tokens": [
     "Tres tipos de memoria",

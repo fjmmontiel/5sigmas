@@ -1203,3 +1203,94 @@
 .md-typeset .s5-worked[data-example="glasses"] li {
   grid-template-columns: minmax(0, 1fr);
 }
+
+/* Keep the diagram, labels and controls together on narrow screens. */
+@media (max-width: 560px) {
+  .md-typeset :is(.grn-wrap,.ivs-wrap,.met-wrap,.arc-wrap,.ecl-wrap,.lops-wrap,.tr-wrap,.raz-wrap) {
+    padding: 10px;
+    gap: 8px;
+    margin-block: 0;
+  }
+  .md-typeset :is(.grn-col-body,.grn-panel-inner,.grn-compare,.ecl-flow,.arc-panel-inner,.arc-flow,.tr-compare,.tr-col,.raz-compare,.lops-body,.lops-cards,.ivs-panel-inner,.met-panel-inner) {
+    gap: 6px;
+  }
+  .md-typeset :is(.grn-col-body,.grn-def,.grn-col-hd,.grn-note,.grn-box,.grn-resp,.ecl-block,.ecl-stat,.arc-variant,.arc-flow-section,.arc-variants,.tr-col,.tr-items,.tr-attn-wrap,.lops-panel,.lops-viz,.lops-card,.raz-col,.raz-card,.raz-props,.ivs-card,.ivs-note,.met-card) {
+    padding: 7px 9px;
+  }
+  .md-typeset :is(.atcs-wrap,.atca-wrap,.ta-learn,.nn3-root,.mlops-walkthrough,.ml-tabs) {
+    margin-block: 0;
+  }
+  .md-typeset :is(.ecl-flow,.arc-flow,.grn-col-body,.ivs-card,.tr-attn-wrap,.raz-col,.learn-flow) { row-gap: 4px; }
+  .md-typeset :is(.ecl-block,.arc-trait-group,.arc-flow-block,.grn-col-body,.ivs-inp,.ivs-proc,.ivs-out,.tr-item,.raz-chain-step,.learn-node,.nn3-h,.nn3-card,.learn-card) { padding-block: 5px; }
+  .md-typeset :is(.arc-flow-block,.ecl-block,.ivs-inp,.grn-def,.grn-col-body,.tr-item,.tr-bar-row,.raz-chain-step,.nn3-h) { margin-block: 3px; }
+  .md-typeset :is(.learn-hero,.learn-summary,.atcs-panorama-compact__section,.atcs-panorama-compact__card,.atcs-panorama-compact__decision-card,.atcs-panorama-compact__actor,.atcs-panorama-compact__mini,.atcs-panorama-compact__process,.atcs-panorama-compact__process-item,.atcs-panorama-compact__footer-pill) { padding: 7px 10px; gap: 5px; }
+  .md-typeset :is(.arc-flow-arr,.ecl-arr) { line-height: 1; padding-block: 0; }
+  .md-typeset :is(.arc-flow-block,.ecl-block,.ecl-flow,.arc-flow,.tr-attn-wrap,.tr-flow-seq,.mlops-viz,.mlops-panel,.mlops-card,.mlops-steps) {
+    padding-block: 5px;
+    row-gap: 4px;
+    margin-block: 0;
+  }
+  .md-typeset :is(.tr-col,.tr-items,.tr-item,.tr-attn-wrap,.tr-bar-row,.ecl-insight,.arc-trait-group,.ecl-stats,.arc-variants) {
+    padding-block: 5px;
+    row-gap: 4px;
+    margin-block: 0;
+  }
+  .md-typeset .ta-learn .learn-node {
+    grid-template-columns: 26px minmax(0,1fr);
+    gap: 1px 9px;
+    min-height: 0;
+    padding: 8px;
+  }
+  .md-typeset .ta-learn .learn-node span { grid-row: span 2; align-self: center; }
+  .md-typeset .ta-learn .learn-flow { padding: 6px; gap: 6px; }
+  .md-typeset .ta-learn .learn-node small { grid-column: 2; }
+  .md-typeset .ml-tabs .ml-scene-intro { padding: 10px; gap: 8px; }
+  .md-typeset .ml-tabs .ml-scene-copy h3 { font-size: 19px; line-height: 1.15; margin-block: 4px; }
+  .md-typeset .ml-tabs .ml-scene-copy p { margin: 4px 0; }
+  .md-typeset .ml-tabs .ml-scene-pills { gap: 4px; }
+  .md-typeset .ml-tabs .ml-scene-pill { padding-block: 4px; }
+  .md-typeset .mlops-walkthrough .mlops-steps { column-gap: 4px; }
+  .md-typeset :is(.mlops-title, .mlops-body, .mlops-panel, .mlops-cards) { gap: 6px; }
+  .md-typeset .mlops-viz > svg { min-width: 550px; }
+  .md-typeset .ml-tabs .ml-scene-intro { margin-bottom: 6px; }
+  .md-typeset .ml-tabs :is(.ml-demo,.ml-card,.ml-block,.ml-inputs-row) { padding: 8px; }
+  .md-typeset .ml-tabs .ml-scene-copy { gap: 3px; }
+  .md-typeset .ml-tabs .ml-scene-title { line-height: 1.15; }
+}
+/* The marker shows duration. Its caption needs the width of the timeline. */
+.md-typeset .vdg-tl-window { height: 66px; }
+.md-typeset .vdg-tl-win-box { position: relative; }
+.md-typeset .vdg-tl-win-label {
+  position: absolute;
+  top: 24px;
+  right: 0;
+  white-space: normal;
+  width: max-content;
+  max-width: min(185px, 55vw);
+  text-align: right;
+  line-height: 1.3;
+}
+.md-typeset .mem-ctx-bar { height: auto; }
+.md-typeset .mem-ctx-seg { white-space: normal; overflow-wrap: anywhere; min-height: 32px; padding: 5px; }
+.md-typeset .lops-viz { padding-bottom: 32px; }
+.md-typeset .buc-bridge { flex-wrap: wrap; }
+.md-typeset .buc-bl { white-space: normal; }
+
+@media (max-width: 600px) {
+  .md-typeset :is(.vla-panel,.vla-lk-item,.vla-loop-content,.vla-enc-mono,.ttc-panels,.ttc-panel,.ttc-panel-body,.ttc-tree,.arc-panel,.arc-panel-inner,.arc-flow-section) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .md-typeset .cdp-stage-status { white-space: normal; flex-shrink: 1; }
+  .md-typeset .ttc-tree-level { flex-wrap: wrap; gap: 5px; }
+  .md-typeset .vla-loop-key { flex-direction: column; }
+  .md-typeset .vla-lk-sep { width: 100%; height: 1px; }
+  .md-typeset .arc-compare-grid { grid-template-columns: 1fr; }
+}
+.md-typeset .buc-bridge > span { flex-shrink: 1; min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .md-typeset .buc-step { min-width: 0; }
+  .md-typeset .buc-lbl { overflow-wrap: anywhere; max-width: 100%; }
+  .md-typeset .buc-bl { flex-basis: 100%; }
+  .md-typeset .vla-enc-mono { white-space: pre-wrap; }
+}

@@ -1,7 +1,7 @@
 <div class="vdg-wrap" data-demo="04-video-degradacion">
   <div class="vdg-hd">
     <div class="vdg-title">Video-MME: la comprensión de vídeo no escala con la duración</div>
-    <div class="vdg-sub">Los modelos que comprenden bien vídeos cortos fallan en versiones largas de las mismas tareas. La coherencia de atención se degrada a escala de minutos u horas.</div>
+    <div class="vdg-sub">Compara la precisión.</div>
   </div>
 
   <div class="vdg-tabs">
@@ -18,7 +18,7 @@
         <div class="vdg-meter">
           <div class="vdg-meter-fill" style="width:78%">78%</div>
         </div>
-        <div class="vdg-meter-ctx">mejor resultado en Video-MME (segmento corto)</div>
+        <div class="vdg-meter-ctx">Video-MME · clips cortos</div>
 
         <div class="vdg-timeline">
           <div class="vdg-tl-track">
@@ -54,8 +54,8 @@
       <div class="vdg-explanation">
         <div class="vdg-exp-block vdg-exp-block--ok">
           <div class="vdg-exp-tag">Situación</div>
-          <div class="vdg-exp-title">Toda la información cabe en el contexto activo</div>
-          <div class="vdg-exp-body">El modelo puede atender a cualquier frame del vídeo con la misma eficacia. Las preguntas que requieren vincular el inicio con el final del clip son manejables porque la distancia en tokens es pequeña.</div>
+          <div class="vdg-exp-title">El clip cabe entero</div>
+          <div class="vdg-exp-body">Pocos tokens separan el inicio del final. Relacionar escenas resulta más fácil.</div>
         </div>
 
         <div class="vdg-exp-tasks">

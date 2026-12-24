@@ -1,13 +1,11 @@
 {
   "source": "snippets/from-cave-to-agi/03-simbolica.html",
-  "source_blob_sha": "a5082de001b37dc5cda5e1845da6f4c69a9d506d",
+  "source_blob_sha": "e63366fbfbcd42d8e727fb1f678c5f17bd3d67a0",
   "replacements": {
     "IA simbólica: el conocimiento escrito a mano": "Symbolic AI: knowledge written by hand",
-    "Durante tres décadas la IA representó el razonamiento experto como reglas formales. Funcionó dentro de dominios acotados. Tocó techo cuando el conocimiento dejó de caber en reglas.": "For three decades, AI represented expert reasoning as formal rules. It worked inside bounded domains. It hit a ceiling when knowledge no longer fit into rules.",
     "Paradigma": "Paradigm",
     "El límite": "The limit",
     "La inteligencia como lista de reglas": "Intelligence as a list of rules",
-    "Si el razonamiento puede expresarse como una secuencia de pasos formales, basta representar esos pasos y dejar que la máquina los recorra. Un experto humano escribe el conocimiento; la máquina lo aplica.": "If reasoning can be expressed as a sequence of formal steps, it is enough to represent those steps and let the machine traverse them. A human expert writes the knowledge; the machine applies it.",
     "Experto": "Expert",
     "Reglas": "Rules",
     "Motor": "Inference engine",
@@ -34,7 +32,9 @@
     "El problema →": "The problem →",
     "no era computacional, sino humano: extraer y formalizar el conocimiento experto era lento, costoso y frágil": "was not computational but human: extracting and formalizing expert knowledge was slow, costly and fragile",
     "← Anterior": "← Previous",
-    "Siguiente →": "Next →"
+    "Siguiente →": "Next →",
+    "¿Cómo se convierte el criterio de un experto en reglas?": "How does expert judgment become a set of rules?",
+    "Un sistema experto aplica reglas explícitas a los hechos disponibles para derivar una conclusión.": "An expert system applies explicit rules to known facts to derive a conclusion."
   },
   "forbidden_output_tokens": [
     "IA simbólica",

@@ -1,16 +1,12 @@
 {
   "source": "snippets/fundamentos-ia/algoritmos/kmeans.html",
-  "source_blob_sha": "5e58448db4b54982fe90cf1e6c74f0faa804b916",
+  "source_blob_sha": "901ecca3fce7190012a33af0b7c857a49a30eae8",
   "replacements": {
     "aria-label=\"Demostración de k-medias\"": "aria-label=\"K-means demo\"",
     ">K-medias</button>": ">K-means</button>",
     "<div class=\"ml-scene-title\">Algoritmos de Clustering</div>": "<div class=\"ml-scene-title\">Clustering Algorithms</div>",
     ">Guía rápida</span>": ">Quick guide</span>",
-    "<h3>Los grupos se recolocan hasta encajar con los clientes</h3>": "<h3>The groups reposition themselves until they fit the customers</h3>",
-    "<p>Primero reparte cada cliente al grupo más cercano. Después recoloca cada grupo y repite hasta que casi no cambia.</p>": "<p>First assign each customer to the nearest group. Then reposition each group and repeat until almost nothing changes.</p>",
     "aria-label=\"Claves de lectura\"": "aria-label=\"Reading guide\"",
-    ">Cada color reúne clientes parecidos.</span>": ">Each color groups similar customers.</span>",
-    ">Probar más o menos grupos cambia el resultado.</span>": ">Trying more or fewer groups changes the result.</span>",
     "title: \"K-medias: agrupar clientes sin etiquetas\"": "title: \"K-means: group customers without labels\"",
     "subtitle: \"Agrupamiento. No hay etiqueta objetivo: solo cercanía. El algoritmo reparte clientes y recoloca grupos hasta estabilizarse.\"": "subtitle: \"Clustering. There is no target label: only proximity. The algorithm assigns customers and repositions groups until it stabilizes.\"",
     "labelX: \"Frecuencia de compra (compras/mes)\"": "labelX: \"Purchase frequency (purchases/month)\"",
@@ -63,7 +59,11 @@
     ": \"Pulsa Entrenar para dejar que el algoritmo ajuste los grupos hasta estabilizarse.\");": ": \"Click Train and let the algorithm adjust the groups until they stabilize.\");",
     "else if (cfg.kind === \"kmeans\") setStatus(reason === \"stable\" ? \"agrupación lista\" : \"entrenado\");": "else if (cfg.kind === \"kmeans\") setStatus(reason === \"stable\" ? \"clustering ready\" : \"trained\");",
     "setStatus(cfg.kind === \"kmeans\" ? \"agrupando…\" : \"entrenando…\");": "setStatus(cfg.kind === \"kmeans\" ? \"clustering…\" : \"training…\");",
-    "setStatus(\"listo\");": "setStatus(\"ready\");"
+    "setStatus(\"listo\");": "setStatus(\"ready\");",
+    "<h3>¿Qué clientes se parecen?</h3>": "<h3>Which customers are alike?</h3>",
+    "<p>Asigna cada punto al centro más cercano y recalcula los centros.</p>": "<p>Assign points to the nearest centre, then update the centres.</p>",
+    ">Un color por grupo</span>": ">One colour per cluster</span>",
+    ">Cambia el número de grupos</span>": ">Change the cluster count</span>"
   },
   "forbidden_output_tokens": [
     "Demostración de k-medias",

@@ -306,7 +306,7 @@
   <div class="lops-top">
     <div class="lops-title">
       <b>LLMOps: el ciclo operativo</b>
-      <span>El modelo es un servicio externo. Gestionas el prompt, el contexto y la evaluación.</span>
+      <span>Modelo externo, evaluación propia.</span>
     </div>
     <div>
       <button class="lops-auto" type="button" data-mk="auto" aria-pressed="false" title="Reproducción automática">
@@ -423,7 +423,7 @@
     };
 
     const STEPS = [
-      { id:"modelo",      title:"1 · Modelo y proveedor",   desc:"Seleccionas el modelo base y el proveedor. Es la única decisión que no iteras continuamente: el resto del ciclo opera sobre ella.",                                                          clave:"La elección no es técnica sino operativa: privacidad, coste por token y latencia pesan tanto como la capacidad del modelo.",                               controlas:"Proveedor, modelo base, temperatura, ventana de contexto.",                           falla:"Un modelo con política de privacidad inadecuada o coste insostenible invalida el proyecto antes de empezar." },
+      { id:"modelo",      title:"1 · Modelo y proveedor",   desc:"Elige modelo y proveedor para la tarea.",                                                          clave:"Compara privacidad, coste por token y latencia.",                               controlas:"Modelo, proveedor, temperatura y contexto.",                           falla:"El proveedor incumple los requisitos de privacidad." },
       { id:"prompt",      title:"2 · System prompt",        desc:"Diseñas las instrucciones que definen el comportamiento del sistema. Es el artefacto central: define tono, límites y formato de salida.",                                                      clave:"El prompt es el código de tu sistema. Lo que antes era «reentrenar» aquí es «reescribir las instrucciones».",                                              controlas:"System prompt, instrucciones de tarea, formato de salida, guardrails.",               falla:"Una instrucción mal formulada degrada el rendimiento igual que un bug. Sin versionarlo no puedes revertir." },
       { id:"contexto",    title:"3 · Contexto (RAG)",       desc:"Si el modelo necesita información interna o actualizada, añades una capa de recuperación. Cómo se trocea y selecciona determina la calidad de la respuesta.",                                  clave:"La calidad del retrieval importa más que la capacidad del modelo en la mayoría de aplicaciones RAG.",                                                       controlas:"Chunking, embeddings, vector store, estrategia de retrieval.",                        falla:"Un retrieval pobre devuelve contexto irrelevante y el modelo alucina aunque el prompt sea perfecto." },
       { id:"evaluar",     title:"4 · Evaluar — paso crítico", desc:"Mides si el sistema funciona según los criterios definidos. Sin evaluación no puedes iterar con criterio: no sabes si un cambio de prompt mejoró o empeoró.",                              clave:"Construir el sistema de evaluación antes que el sistema en sí es la práctica más subestimada del campo.",                                                   controlas:"Dataset de evaluación, criterios de calidad, LLM-as-judge, revisión humana.",        falla:"Sin evaluación iteras a ciegas: los cambios de prompt pueden mejorar un caso y romper cinco sin que lo notes." },

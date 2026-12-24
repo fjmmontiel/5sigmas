@@ -1,21 +1,17 @@
 {
   "source": "snippets/multimodalidad-iag/04-video-degradacion.html",
-  "source_blob_sha": "01466aeb7e4be757247716787bd63a9662da5550",
+  "source_blob_sha": "08ae85932e27e1c1f76071e1133897d067ff06c7",
   "replacements": {
     "04-video-degradacion": "mm-04-video",
     "Video-MME: la comprensión de vídeo no escala con la duración": "Video-MME: video understanding does not scale with duration",
-    "Los modelos que comprenden bien vídeos cortos fallan en versiones largas de las mismas tareas. La coherencia de atención se degrada a escala de minutos u horas.": "Models that understand short videos well fail on longer versions of the same tasks. Attention coherence degrades over time scales of minutes or hours.",
     "Vídeo corto (≤2 min)": "Short video (≤2 min)",
     "Vídeo medio (15–30 min)": "Medium video (15–30 min)",
     "Vídeo largo (≥60 min)": "Long video (≥60 min)",
     "Exactitud en preguntas temporales": "Accuracy on temporal questions",
-    "mejor resultado en Video-MME (segmento corto)": "best Video-MME result (short segment)",
     "ventana de atención activa": "active attention window",
     "Densidad de atención temporal": "Temporal attention density",
     "coherencia alta · todo el vídeo en contexto": "high coherence · entire video in context",
     "Situación": "Situation",
-    "Toda la información cabe en el contexto activo": "All information fits in the active context",
-    "El modelo puede atender a cualquier frame del vídeo con la misma eficacia. Las preguntas que requieren vincular el inicio con el final del clip son manejables porque la distancia en tokens es pequeña.": "The model can attend to any frame in the video with similar effectiveness. Questions that require linking the beginning and end of the clip remain manageable because the token distance is small.",
     "Tareas bien resueltas": "Tasks handled well",
     "Identificar el objeto que aparece primero": "Identify the object that appears first",
     "Contar acciones en el clip": "Count actions in the clip",
@@ -44,7 +40,11 @@
     "Verificar si una afirmación es consistente con el vídeo entero": "Check whether a statement is consistent with the entire video",
     "Describir la evolución de un tema a lo largo de la hora": "Describe how a topic evolves over the course of the hour",
     "Implicación para sistemas en producción": "Implication for production systems",
-    "Los sistemas que analizan reuniones largas, películas o conferencias completas están en este régimen. Los benchmarks de vídeo corto no predicen su rendimiento real. Un modelo con 78% en clips cortos puede estar cerca del nivel aleatorio en vídeos de una hora.": "Systems that analyze long meetings, films, or full conferences operate in this regime. Short-video benchmarks do not predict their real performance. A model scoring 78% on short clips can be close to chance level on hour-long videos."
+    "Los sistemas que analizan reuniones largas, películas o conferencias completas están en este régimen. Los benchmarks de vídeo corto no predicen su rendimiento real. Un modelo con 78% en clips cortos puede estar cerca del nivel aleatorio en vídeos de una hora.": "Systems that analyze long meetings, films, or full conferences operate in this regime. Short-video benchmarks do not predict their real performance. A model scoring 78% on short clips can be close to chance level on hour-long videos.",
+    "Compara la precisión.": "Compare accuracy.",
+    "Video-MME · clips cortos": "Video-MME · short clips",
+    "El clip cabe entero": "The whole clip fits",
+    "Pocos tokens separan el inicio del final. Relacionar escenas resulta más fácil.": "Fewer tokens separate the start and end. Connecting scenes is easier."
   },
   "forbidden_output_tokens": [
     "la comprensión de vídeo no escala",

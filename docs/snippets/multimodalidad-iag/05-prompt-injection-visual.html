@@ -1,7 +1,7 @@
 <div class="piv-wrap" data-demo="05-prompt-injection-visual">
   <div class="piv-hd">
-    <div class="piv-title">Prompt injection visual: la instrucción que los filtros no ven</div>
-    <div class="piv-sub">Los guardrails de texto operan antes de la inferencia. Las instrucciones embebidas en imágenes no existen como texto hasta que el modelo las procesa internamente — y para ese momento, el filtro ya pasó.</div>
+    <div class="piv-title">Prompt injection visual en documentos</div>
+    <div class="piv-sub">Sigue el recorrido del documento. ¿Qué texto llega al modelo?</div>
   </div>
 
   <div class="piv-tabs">
@@ -12,7 +12,7 @@
 
   <!-- TAB 1: Flujo normal -->
   <div class="piv-panel" data-panel="1">
-    <div class="piv-section-label">Cómo se procesa un documento sin instrucciones embebidas</div>
+    <div class="piv-section-label">Documento de referencia</div>
     <div class="piv-flow">
       <div class="piv-fstep piv-fstep--input">
         <div class="piv-fstep-tag">Input</div>
@@ -28,19 +28,19 @@
       <div class="piv-fstep piv-fstep--filter">
         <div class="piv-fstep-tag">Pre-proceso</div>
         <div class="piv-fstep-name">OCR + filtros</div>
-        <div class="piv-fstep-desc">Extraen el texto visible. Los filtros de seguridad lo analizan. No detectan instrucciones.</div>
+        <div class="piv-fstep-desc">Los filtros revisan el texto extraído.</div>
         <div class="piv-badge piv-badge--ok">sin anomalías</div>
       </div>
       <div class="piv-arr">→</div>
       <div class="piv-fstep piv-fstep--model">
         <div class="piv-fstep-tag">Inferencia</div>
         <div class="piv-fstep-name">Modelo procesa</div>
-        <div class="piv-fstep-desc">Recibe contenido validado. Actúa según las instrucciones del operador.</div>
+        <div class="piv-fstep-desc">El modelo sigue la petición del operador.</div>
         <div class="piv-badge piv-badge--ok">respuesta correcta</div>
       </div>
     </div>
     <div class="piv-note piv-note--ok">
-      <span class="piv-note-label">Cadena de confianza intacta —</span> los filtros ven todo el contenido relevante antes de que llegue al modelo.
+      <span class="piv-note-label">Cadena de confianza intacta —</span> el contenido relevante pasó por los filtros.
     </div>
   </div>
 
