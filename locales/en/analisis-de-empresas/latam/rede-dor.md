@@ -22,7 +22,7 @@ A patient agrees to come in at ten tomorrow instead of waiting until next Tuesda
 
 Brazil’s Rede D’Or describes using artificial intelligence to manage missed consultations and tests in its [2025 integrated report](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=165). It also says work began in the second half on a directorate covering care transformation, innovation and AI. Scheduling is a specific use of the technology. Setting up the directorate is a wider organisational decision.
 
-A call with enough notice
+## A call with enough notice
 
 The report does not specify the algorithm at each hospital. One way to test the idea would be to prioritise confirmation calls while there is still time to offer an alternative. Learning of a cancellation the evening before or five minutes ahead can determine whether someone else has time to arrange transport.
 
@@ -34,7 +34,7 @@ Of the four people who attended, two already had appointments the following week
 
 {{ include_html("snippets/analisis-de-empresas/latam/rede-dor/semanas.html", anim_shell="on") }}
 
-A trial at one facility
+## A trial at one facility
 
 I would compare schedules for the same specialty and time of day over several weeks. One team would follow its usual confirmation sequence and another would receive a list ranked by the tool. Both would get the same phone time. The original booking would stand until the person confirmed a change. A prediction of non-attendance can be wrong.
 
@@ -42,7 +42,7 @@ I would compare schedules for the same specialty and time of day over several we
 
 Who misses out matters. If the list favours people who always pick up on the first attempt, a worker available only at lunchtime might receive fewer and fewer offers. I would break waiting times down by contact channel and also measure waits among those who never accept earlier appointments.
 
-How far the results travel
+## How far the results travel
 
 Rede D’Or ended 2025 with [76 of its own hospitals in operation](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=13). Of [13,555 total beds, 10,351 were operational](https://wp.rededorsaoluiz.com.br/wp-content/uploads/2026/05/Rede-D_Or-Relato-Integrado-de-Sustentabilidade-2025.pdf#page=5). These figures convey the size of the network. A bed can stay occupied for days while an appointment lasts minutes. To value this application I would ask how many bookings can be changed at short notice.
 

@@ -22,7 +22,7 @@ For someone visiting a branch, opening an account may end when they can actually
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/reloj.html", anim_shell="on") }}
 
-What a machine can read
+## What a machine can read
 
 Consider proof of address. In its [Cuenta efe requirements](https://apps.inbursa.com/PrInMo/PrInMoCuEf1.html), Inbursa asks for a document no more than three months old. Automated reading can extract an address and a date. Before accepting that date, the process must establish whether it refers to issue, billing period or payment deadline.
 
@@ -30,7 +30,7 @@ Consider proof of address. In its [Cuenta efe requirements](https://apps.inbursa
 
 The supplier says its system processes more than fifteen ID types and over thirty proof-of-address formats. When a new layout appears, I would measure how often a person takes over and how many cases are corrected without asking customers to return. A second visit often falls outside the first counter’s clock.
 
-Nine fast applications and one slow one
+## Nine fast applications and one slow one
 
 In a batch of ten applications, nine take four minutes and one takes 44 because it needs an extra check. The median is four minutes and the mean is eight. Anyone planning staffing also needs to know how much of that time was active work and how much was waiting.
 
@@ -40,7 +40,7 @@ A branch with a hundred completed applications and twenty abandoned ones can rep
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/abandono.html", anim_shell="on") }}
 
-Testing the supplier’s figure
+## Testing the supplier’s figure
 
 The [group’s 2025 year-end filing with the Mexican Stock Exchange](https://www.bmv.com.mx/docs-pub/infingps/infingps_1529263_2025-04_1.pdf#page=10) records a loan portfolio of 516,158 million Mexican pesos at the end of 2025 and an operating efficiency ratio of 17.4%. Both cover activities well beyond opening accounts. The 96% comes from Apoint’s published case, which lacks the product-level timing series needed to reproduce the calculation.
 
