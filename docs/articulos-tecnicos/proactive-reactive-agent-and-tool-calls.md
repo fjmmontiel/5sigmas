@@ -8,6 +8,7 @@ article_state: published
 video: "reactive-proactive-agent-header-demo.mp4"
 video_duration: "PT20S"
 video_captions: "reactive-proactive-agent-header-demo.vtt"
+video_transcript: "reactive-proactive-agent-header-demo-transcript.html"
 tags:
   - IA
   - Agentes
