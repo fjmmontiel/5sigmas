@@ -499,3 +499,90 @@ body.s5-series-agentes-voz-tiempo-real .s5g-visual :is(.s5v-turn-case,.s5v-laten
 body.s5-series-agentes-voz-tiempo-real .s5g-visual :is(.s5v-turn-case__title,.s5v-latency-timeline__caption,.s5v-action-state-machine__caption,.s5v-network-topology__caption,.s5v-turn-evidence-graph__caption){width:100%!important;max-width:none!important;font-style:normal!important;text-align:left!important;margin:0 0 18px!important;padding:0!important}
 body.s5-series-agentes-voz-tiempo-real .s5g-visual :is(.s5v-turn-case__title,.s5v-latency-timeline__caption,.s5v-action-state-machine__caption,.s5v-network-topology__caption,.s5v-turn-evidence-graph__caption) strong{font-size:15px!important;line-height:1.45!important;font-weight:700!important;max-width:52ch}
 body.s5-series-agentes-voz-tiempo-real .s5g-visual :is(.s5v-turn-case__title,.s5v-latency-timeline__caption,.s5v-action-state-machine__caption,.s5v-network-topology__caption,.s5v-turn-evidence-graph__caption) span{font-size:12px!important;line-height:1.5!important;font-weight:400!important;text-align:left!important}
+
+/* A worked example and the original diagram share one swipeable viewport. */
+.md-typeset figure.s5g-walkthrough { display: block; width: 100%; margin: 0; text-align: left; }
+.s5g-views {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 10px;
+  background: color-mix(in srgb, currentColor 8%, transparent);
+  border-radius: 12px;
+}
+.s5g-views button {
+  min-height: 44px;
+  padding: 6px;
+  border-radius: 9px;
+  color: inherit;
+  line-height: 1.3;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.md-typeset .s5g-walkthrough .s5g-views button[aria-pressed="true"] { color: #fff !important; background: #2947bd; }
+.s5g-views button:focus-visible { outline: 2px solid var(--md-default-fg-color); outline-offset: 2px; }
+.s5g-rail {
+  display: grid;
+  grid-auto-columns: 100%;
+  grid-auto-flow: column;
+  align-items: start;
+  overflow: auto hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.s5g-rail > * { scroll-snap-align: start; min-width: 0; }
+body.s5-advanced-series .s5g-rail > .s5g-visual { margin: 0; }
+.s5g-example {
+  --marker: #2947bd;
+  padding: 16px;
+  font-size: 16px;
+  line-height: 1.45;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 16px;
+  text-align: left;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+}
+[data-md-color-scheme="slate"] .s5g-example { --marker: #a7bcff; }
+.s5g-example > strong { display: block; font-size: 21px; line-height: 1.2; letter-spacing: -.025em; }
+.md-typeset .s5g-example ol { margin: 18px 0; padding: 0; list-style: none; counter-reset: stage; }
+.md-typeset .s5g-example li {
+  position: relative;
+  padding: 0 0 16px 38px;
+  margin: 0;
+  counter-increment: stage;
+}
+.s5g-example li::before {
+  content: counter(stage);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 26px;
+  line-height: 26px;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 800;
+  text-align: center;
+  background: color-mix(in srgb, var(--marker) 11%, transparent);
+  color: var(--marker);
+}
+.s5g-example li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 30px;
+  bottom: 4px;
+  width: 2px;
+  background: color-mix(in srgb, var(--marker) 35%, transparent);
+}
+.md-typeset .s5g-example li:last-child { padding-bottom: 0; }
+.s5g-example li b { display: block; color: var(--marker); margin-bottom: 3px; }
+.md-typeset .s5g-example > p {
+  margin: 0;
+  padding: 12px;
+  border-left: 3px solid #e86924;
+  background: color-mix(in srgb, #e86924 7%, transparent);
+}

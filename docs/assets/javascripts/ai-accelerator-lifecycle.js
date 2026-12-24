@@ -433,7 +433,7 @@
     const list = node("div");
     const more = node("button", labels.more, "ac-life-more");
     more.type = "button";
-    const pageSize = 5;
+    const pageSize = matchMedia("(max-width: 650px)").matches ? 1 : 5;
     let limit = pageSize;
     function render() {
       const matches = getMatches();
@@ -491,7 +491,8 @@
       labels.source, data.sources[company.source].url
     ), labels);
 
-    const appendix = node("section", "", "ac-life-appendix");
+    const appendix = node("details", "", "ac-life-appendix");
+    appendix.open = !matchMedia("(max-width: 650px)").matches;
     const facilitySearch = search(labels.sites);
     const metal = node("fieldset", "", "ac-life-metals");
     metal.append(node("legend", labels.metal));
@@ -521,7 +522,7 @@
     }, site => org(site.name, site.country, labels.metals[site.metal], labels.source, reference.url), labels);
     const text = node("p", labels.appendixHelp + " ", "ac-life-lede");
     text.append(link(reference.title, reference.url));
-    appendix.append(node("h3", labels.appendix), text, filterSites, ...siteList);
+    appendix.append(node("summary", labels.appendix), text, filterSites, ...siteList);
     const explorer = node("details", "", "ac-life-explorer");
     explorer.id = "accelerator-lifecycle";
     explorer.open = location.hash === "#accelerator-lifecycle";
@@ -530,10 +531,13 @@
     explorer.append(node("summary", labels.stageExplorer), map);
     renderMap(map, data, lang, labels);
 
+    const guidance = node("details", "", "ac-life-explorer");
+    guidance.append(node("summary", lang === "es" ? "Cómo leer las fichas" : "How to read the entries"),
+      node("p", labels.disclosure, "ac-life-lede"));
     container.append(
       node("h2", labels.directory, "ac-life-title"),
       node("p", labels.count(data.companies.length, data.smelters.length), "ac-life-lede"),
-      node("p", labels.disclosure, "ac-life-lede"), explorer, filter, ...companyList, appendix
+      explorer, filter, ...companyList, guidance, appendix
     );
     root.replaceChildren(container);
     if (location.hash === "#accelerator-companies") root.scrollIntoView();
