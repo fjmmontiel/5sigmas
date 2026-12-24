@@ -24,42 +24,68 @@
     content.appendChild(end);
   };
 
-  const syncGlobalReaderNavigation = () => {
+  // Keep the native tabs as the source for both languages and as a no-JS fallback.
+  const syncGlobalNavigation = () => {
     const header = document.querySelector('.md-header__inner');
-    const reader = document.querySelector('[data-s5-reader-nav]');
-    const existing = header?.querySelector('[data-s5-reader-global-nav]');
+    const title = header?.querySelector('.md-header__title');
+    const sources = [...document.querySelectorAll('.md-tabs__link')];
+    header?.querySelector('[data-s5-reader-global-nav]')?.remove();
+    if (!title || !sources.length) return;
 
-    if (!header || !reader) {
-      existing?.remove();
-      return;
-    }
-
-    const sourceLinks = [...document.querySelectorAll('.md-tabs__link')];
-    if (sourceLinks.length === 0) return;
-
+    const english = document.documentElement.lang.startsWith('en');
+    const primary = ['series', 'analisis-de-empresas', english ? 'tools' : 'herramientas', 'visuales'];
     const nav = document.createElement('nav');
     nav.className = 's5-reader-global-nav';
     nav.dataset.s5ReaderGlobalNav = 'true';
-    const language = (document.documentElement.lang || 'es').toLowerCase();
-    nav.setAttribute('aria-label', language.startsWith('en') ? 'Main navigation' : 'Navegación principal');
+    nav.setAttribute('aria-label', english ? 'Main navigation' : 'Navegación principal');
 
-    for (const source of sourceLinks) {
+    const more = document.createElement('details');
+    const toggle = document.createElement('summary');
+    toggle.textContent = english ? 'More' : 'Más';
+    toggle.className = 's5-reader-global-nav__link';
+    const panel = document.createElement('div');
+    more.append(toggle, panel);
+
+    const mainLinks = new Map();
+    for (const source of sources) {
+      const route = new URL(source.href).pathname.replace(/^\/(en\/)?/, '').split('/')[0];
+      if (!route) continue; // The logo links to the localised home page.
       const link = document.createElement('a');
       link.href = source.href;
-      link.textContent = source.textContent?.trim() || '';
-      link.className = 's5-reader-global-nav__link';
-      const isActive = source.classList.contains('md-tabs__link--active')
-        || source.closest('.md-tabs__item--active') !== null
-        || source.getAttribute('aria-current') === 'page';
-      if (isActive) {
+      link.textContent = source.textContent.trim();
+      if (route === 'analisis-de-empresas') link.textContent = english ? 'Companies' : 'Empresas';
+      const active = source.matches('.md-tabs__link--active, [aria-current="page"]')
+        || source.closest('.md-tabs__item--active');
+      if (active) {
         link.classList.add('is-active');
-        link.setAttribute('aria-current', 'page');
+        link.setAttribute('aria-current', 'location');
       }
-      nav.appendChild(link);
+      if (primary.includes(route)) {
+        link.classList.add('s5-reader-global-nav__link');
+        mainLinks.set(route, link);
+      } else {
+        panel.append(link);
+        if (active) toggle.classList.add('is-active');
+      }
     }
-
-    existing?.replaceWith(nav) || header.appendChild(nav);
+    if (mainLinks.size !== primary.length) return;
+    nav.append(...primary.map(route => mainLinks.get(route)), more);
+    more.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && more.open) {
+        more.open = false;
+        toggle.focus();
+      }
+    });
+    more.addEventListener('focusout', event => {
+      if (!more.contains(event.relatedTarget)) more.open = false;
+    });
+    title.after(nav);
   };
+
+  document.addEventListener('click', event => {
+    const more = document.querySelector('[data-s5-reader-global-nav] details[open]');
+    if (more && !more.contains(event.target)) more.open = false;
+  });
 
   const rememberCurrentPage = (root) => {
     try {
@@ -76,7 +102,7 @@
 
   const initializeReaderNavigation = () => {
     repairReaderEndPlacement();
-    syncGlobalReaderNavigation();
+    syncGlobalNavigation();
 
     for (const root of document.querySelectorAll('[data-s5-reader-nav]')) {
       if (root.dataset.s5ReaderReady === 'true') continue;

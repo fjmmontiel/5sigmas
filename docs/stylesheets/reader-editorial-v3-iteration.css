@@ -89,93 +89,107 @@ body:has(.s5-reader-shell) .sm-wrap .sm-dot {
   display: none;
 }
 
-@media (min-width: 1320px) {
-  body:has(.s5-reader-shell) .md-header {
-    z-index: 5 !important;
+/* Use one row wherever Material would otherwise show desktop tabs. */
+@media (min-width: 76.25em) {
+  body:has(.s5-reader-global-nav) .md-tabs {
+    display: none !important;
   }
 
-  body:has(.s5-reader-shell) .md-header__inner {
-    position: relative;
-  }
-
-  /* Keep Material's native controls in the reserved right-hand header lane.
-     The reader global nav is absolutely positioned in the middle lane; without
-     this flex push, theme/language/search controls can occupy the same pixels. */
-  body:has(.s5-reader-shell) .md-header__option[data-md-component="palette"] {
-    margin-left: auto;
-  }
-
-  /* Material swaps a second, page-title topic into the sticky header after
-     scrolling. The reader already has a contextual rail and its own global
-     navigation, so that long topic competes for the exact same horizontal
-     space. Keep the stable site identity only and reserve a bounded title
-     slot before the reader navigation starts. */
-  body:has(.s5-reader-shell) .md-header__title {
+  .md-header__inner:has(.s5-reader-global-nav) .md-header__title {
     flex: 0 0 4.2rem !important;
     width: 4.2rem !important;
     max-width: 4.2rem !important;
   }
 
-  body:has(.s5-reader-shell) .md-header__topic:first-child {
+  /* Keep the brand stable when Material switches topics on scroll. */
+  .md-header__inner:has(.s5-reader-global-nav) .md-header__topic:first-child {
     display: block !important;
     opacity: 1 !important;
     transform: none !important;
   }
 
-  body:has(.s5-reader-shell) .md-header__topic + .md-header__topic {
-    display: none !important;
-  }
-
-  /* Material's second tab row remains the semantic source, but the reader
-     presents one stable global navigation directly inside the header. */
-  body:has(.s5-reader-shell) .md-tabs {
+  .md-header__inner:has(.s5-reader-global-nav) .md-header__topic + .md-header__topic,
+  [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search__options {
     display: none !important;
   }
 
   .s5-reader-global-nav {
-    position: absolute;
-    top: 0;
-    left: 7.5rem;
-    width: max-content;
     display: flex;
-    gap: clamp(9px, 7vw - 85px, 19px);
-    align-items: center;
-    height: var(--s5-reader-header-height);
-    overflow: hidden;
+    align-items: stretch;
+    gap: clamp(1rem, 2vw, 1.6rem);
+    height: var(--s5-reader-header-height, 3.25rem);
+    margin-inline: 1rem auto;
     white-space: nowrap;
   }
 
-  /* Leave room for the privacy button without narrowing the open search panel. */
-  body:has(.s5-reader-shell) [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search__inner {
-    width: clamp(9rem, 55vw - 548px, 11.7rem);
-  }
-
   .s5-reader-global-nav__link {
-    position: relative;
     display: flex;
     align-items: center;
+    position: relative;
     height: 100%;
     color: var(--s5-muted) !important;
-    font-size: .64rem;
-    font-weight: 660;
+    font-size: .73rem;
+    font-weight: 650;
     line-height: 1;
+    cursor: pointer;
     text-decoration: none !important;
   }
 
-  .s5-reader-global-nav__link:hover,
-  .s5-reader-global-nav__link:focus-visible,
-  .s5-reader-global-nav__link.is-active {
+  .s5-reader-global-nav__link:is(:hover, :focus-visible, .is-active),
+  .s5-reader-global-nav details[open] summary {
     color: var(--s5-text) !important;
   }
 
   .s5-reader-global-nav__link.is-active::after {
     position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: auto 0 0;
     height: 2px;
     background: var(--s5-brand-blue);
     content: '';
+  }
+
+  .s5-reader-global-nav details { position: relative; }
+  .s5-reader-global-nav summary { list-style: none; flex-direction: row-reverse; gap: .45rem; }
+  .s5-reader-global-nav summary::-webkit-details-marker { display: none; }
+  .s5-reader-global-nav summary::before {
+    content: '';
+    width: .32rem;
+    height: .32rem;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-.1rem) rotate(45deg);
+  }
+  .s5-reader-global-nav details[open] summary::before { transform: translateY(.1rem) rotate(225deg); }
+
+  .s5-reader-global-nav details div {
+    position: absolute;
+    top: calc(100% - .25rem);
+    left: -.85rem;
+    min-width: 11rem;
+    padding: .3rem;
+    background: var(--s5-bg);
+    border: 1px solid var(--s5-line);
+    border-radius: .6rem;
+    box-shadow: 0 .45rem 1.5rem #0002;
+  }
+  .s5-reader-global-nav details a {
+    display: block;
+    padding: .55rem;
+    font-size: .75rem;
+    font-weight: 550;
+    color: var(--s5-text);
+    line-height: 1.4;
+    border-radius: .35rem;
+  }
+  .s5-reader-global-nav details a:is(:hover, :focus-visible, .is-active) {
+    background: var(--md-code-bg-color);
+    color: var(--s5-brand-blue);
+  }
+}
+
+@media (min-width: 1320px) {
+  body:has(.s5-reader-shell) .md-header {
+    z-index: 5 !important;
   }
 
   /* The contextual rail already contains every chapter in the active series.
@@ -188,12 +202,6 @@ body:has(.s5-reader-shell) .sm-wrap .sm-dot {
 
   body:has(.s5-reader-shell) .s5-reader-topbar,
   body:has(.s5-reader-shell) .s5-reader-rail {
-    display: none !important;
-  }
-}
-
-@media (max-width: 1319px) {
-  .s5-reader-global-nav {
     display: none !important;
   }
 }
