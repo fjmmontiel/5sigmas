@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Una empresa pide crédito y envía al banco una foto del balance.
+
+00:00:06.000 --> 00:00:12.000
+Postal Savings Bank of China usa IA para revisar cuentas de pymes.
+
+00:00:12.000 --> 00:00:18.000
+¿Qué ocurre si el modelo lee el importe pero pierde la unidad?
+
+00:00:18.000 --> 00:00:24.000
+En su centro de revisión, PSBC clasifica imágenes.
+
+00:00:24.000 --> 00:00:30.000
+El banco comunica cerca de un 98 % de aciertos al clasificarlas.
+
+00:00:30.000 --> 00:00:36.000
+Al extraer información clave, la precisión ronda el 92 %.
+
+00:00:36.000 --> 00:00:42.000
+Imagina un balance que expresa la deuda en miles de yuanes.
+
+00:00:42.000 --> 00:00:48.000
+La cifra de 50 en la casilla equivale a 50.000 yuanes.
+
+00:00:48.000 --> 00:00:54.000
+¿Puede el analista ver la cabecera junto a la cifra antes de firmar?

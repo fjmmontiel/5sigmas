@@ -788,16 +788,6 @@
   .md-typeset .vdg-attn-map svg text { font-size: 13.5px; letter-spacing: -.025em; }
 }
 
-/* Keep selected labels readable when a shell supplies its own foreground. */
-.md-typeset .anim-brand-shell :is(.secpath, .ragtrace, .ctxmix, .uplift3, .memlayers)
-  button[aria-pressed="true"] {
-  color: #fff !important;
-  background-color: #3047a6;
-}
-.md-typeset .anim-brand-shell .causalrt button[aria-pressed="true"] {
-  color: #111 !important;
-  background-color: #26a69a;
-}
 [data-md-color-scheme="default"] .md-typeset :is(
   .arc-tab, .exv-tab, .hbl-tab, .ecl-tab, .vla-tab, .prl-tab, .kk-tab, .jc-tab, .kic-tab,
   .ivs-tab, .grn-tab, .met-tab, .vdg-tab, .cxa-tab

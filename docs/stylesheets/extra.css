@@ -1482,3 +1482,14 @@ a.scat-card[data-series-slug]:hover {
         box-shadow: none;
     }
 }
+
+/* Keep selected labels readable when a shell supplies its own foreground. */
+.md-typeset .anim-brand-shell :is(.secpath, .ragtrace, .ctxmix, .uplift3, .memlayers)
+  button[aria-pressed="true"] {
+  color: #fff !important;
+  background-color: #3047a6;
+}
+.md-typeset .anim-brand-shell .causalrt button[aria-pressed="true"] {
+  color: #111 !important;
+  background-color: #26a69a;
+}

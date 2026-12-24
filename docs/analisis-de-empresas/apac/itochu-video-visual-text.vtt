@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Una fábrica necesita un material que soporte cierta temperatura.
+
+00:00:06.000 --> 00:00:12.000
+Dos proveedores describen el ensayo de forma distinta.
+
+00:00:12.000 --> 00:00:18.000
+¿Se pueden comparar sus cifras?
+
+00:00:18.000 --> 00:00:24.000
+ITOCHU entrenó un modelo con fichas técnicas de materiales.
+
+00:00:24.000 --> 00:00:30.000
+Su herramienta también consulta existencias y calcula costes.
+
+00:00:30.000 --> 00:00:36.000
+El vendedor puede buscar el producto con la entrega más rápida.
+
+00:00:36.000 --> 00:00:42.000
+Imagina un pedido de cien sacos y un almacén con ochenta.
+
+00:00:42.000 --> 00:00:48.000
+La primera entrega puede llegar mañana y el resto dentro de diez días.
+
+00:00:48.000 --> 00:00:54.000
+Si hacen falta todos para empezar, cuenta la llegada del último saco.

@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Para montar un avión hacen falta piezas que llegan en fechas distintas.
+
+00:00:06.000 --> 00:00:12.000
+Embraer desarrolló Smart Planning con Aquarela Analytics.
+
+00:00:12.000 --> 00:00:18.000
+Su modelo anticipa faltas y excesos de material.
+
+00:00:18.000 --> 00:00:24.000
+Supongamos que cada avión necesita una pieza A y otra B.
+
+00:00:24.000 --> 00:00:30.000
+Hay doce de la primera y ocho de la segunda.
+
+00:00:30.000 --> 00:00:36.000
+Solo se pueden formar ocho juegos completos.
+
+00:00:36.000 --> 00:00:42.000
+El proveedor ofrece adelantar dos piezas de un tipo.
+
+00:00:42.000 --> 00:00:48.000
+Con dos piezas A más siguen saliendo ocho juegos.
+
+00:00:48.000 --> 00:00:54.000
+Con dos piezas B más, el equipo puede preparar diez juegos.

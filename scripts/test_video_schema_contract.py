@@ -39,7 +39,7 @@ EN_LOCALE_ROOT = ROOT / "locales" / "en"
 # Exact currently-published bilingual video/watch inventory with AI Security R5 live
 # plus the 12 approved C3 surfaces; other unapproved series stay blocked. Checkpoints are
 # retained as history; unpublished VNext targets are not counted as current public surfaces.
-EXPECTED_VIDEO_LOCALE_SURFACES = 586
+EXPECTED_VIDEO_LOCALE_SURFACES = 646
 EXPECTED_REALTIME_VOICE_LOCALE_SURFACES = 12
 EXPECTED_CODING_AGENTS_LOCALE_SURFACES = 12
 EXPECTED_CONTEXT_ENGINEERING_LOCALE_SURFACES = 12
@@ -346,7 +346,7 @@ def assert_owner_voice_deferral_contract() -> None:
     assert summary["context_engineering_locale_surfaces"] == 12
     assert summary["llm_inference_locale_surfaces"] == 12
     assert summary["evaluating_ai_systems_locale_surfaces"] == 12
-    assert summary["captions_transcript_complete"] == 560
+    assert summary["captions_transcript_complete"] == 620
     assert summary["captions_transcript_review"] == 26
     assert summary["historical_missing_checkpoint"] == 92
     assert summary["historical_budget_exceeded_by"] == 1

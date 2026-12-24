@@ -6011,3 +6011,544 @@ analisis-de-empresas/latam/ypf.md:
   - name: The timing test
     start: 36
     end: 54
+
+analisis-de-empresas/latam/b3.md:
+  video: b3-video.mp4
+  video_poster: b3-video.jpg
+  video_title: B3 · What a 35% shorter delivery time means
+  video_summary: B3 reports a 35% reduction in delivery time with Cursor. Why review queues matter and how to measure what makes it into production.
+  video_duration: PT54S
+  video_captions: b3-video-visual-text.vtt
+  video_transcript: b3-video-transcript.html
+  video_chapters:
+  - name: Code for the exchange
+    start: 0
+    end: 18
+  - name: What delivery time measures
+    start: 18
+    end: 36
+  - name: A review queue
+    start: 36
+    end: 54
+analisis-de-empresas/latam/backus.md:
+  video: backus-video.mp4
+  video_poster: backus-video.jpg
+  video_title: Backus · The second that makes a translation useful
+  video_summary: Pilsen Callao launched E-nterpreters for deaf players in Peru. What word counts reveal and how to measure whether a message arrives in time to take part.
+  video_duration: PT54S
+  video_captions: backus-video-visual-text.vtt
+  video_transcript: backus-video-transcript.html
+  video_chapters:
+  - name: A conversation among friends
+    start: 0
+    end: 18
+  - name: Response time
+    start: 18
+    end: 36
+  - name: What the team understood
+    start: 36
+    end: 54
+analisis-de-empresas/apac/bank-of-communications.md:
+  video: bank-of-communications-video.mp4
+  video_poster: bank-of-communications-video.jpg
+  video_title: Bank of Communications · The drive that changed its name
+  video_summary: How Bank of Communications uses AI in storage operations and why a follow-up question can change a diagnosis.
+  video_duration: PT54S
+  video_captions: bank-of-communications-video-visual-text.vtt
+  video_transcript: bank-of-communications-video-transcript.html
+  video_chapters:
+  - name: One alert among thousands
+    start: 0
+    end: 18
+  - name: Two ways to investigate
+    start: 18
+    end: 36
+  - name: The follow-up question
+    start: 36
+    end: 54
+analisis-de-empresas/latam/bb-seguridade.md:
+  video: bb-seguridade-video.mp4
+  video_poster: bb-seguridade-video.jpg
+  video_title: BB Seguridade · What reaches the farm from the lab?
+  video_summary: Brasilseg grouped twelve AI experiments into two projects. What BB Seguridade can measure when its insurer tests remote crop inspections.
+  video_duration: PT54S
+  video_captions: bb-seguridade-video-visual-text.vtt
+  video_transcript: bb-seguridade-video-transcript.html
+  video_chapters:
+  - name: From experiment to insurance
+    start: 0
+    end: 18
+  - name: A field seen from above
+    start: 18
+    end: 36
+  - name: A second review
+    start: 36
+    end: 54
+analisis-de-empresas/latam/bci.md:
+  video: bci-video.mp4
+  video_poster: bci-video.jpg
+  video_title: Bci Chile · Which discount deserves a Ceres reminder?
+  video_summary: Ceres recommends benefits to Bci cardholders. An example in Chilean pesos shows how campaign caps change which offer delivers the largest saving.
+  video_duration: PT54S
+  video_captions: bci-video-visual-text.vtt
+  video_transcript: bci-video-transcript.html
+  video_chapters:
+  - name: The card offer
+    start: 0
+    end: 18
+  - name: An illustrative offer
+    start: 18
+    end: 36
+  - name: The effect of a reminder
+    start: 36
+    end: 54
+analisis-de-empresas/latam/caixa-seguridade.md:
+  video: caixa-seguridade-video.mp4
+  video_poster: caixa-seguridade-video.jpg
+  video_title: Caixa Seguridade · The clause that changes in July
+  video_summary: Caixa Vida e Previdência piloted ChatCVP with staff. Contracts signed a day apart show how to test whether AI retrieves the right version.
+  video_duration: PT54S
+  video_captions: caixa-seguridade-video-visual-text.vtt
+  video_transcript: caixa-seguridade-video-transcript.html
+  video_chapters:
+  - name: The right procedure
+    start: 0
+    end: 18
+  - name: Two dates
+    start: 18
+    end: 36
+  - name: Before replying
+    start: 36
+    end: 54
+analisis-de-empresas/latam/cemex.md:
+  video: cemex-video.mp4
+  video_poster: cemex-video.jpg
+  video_title: Cemex · What happened in the Balcones mills
+  video_summary: Cemex credits AI with about 93,000 additional tons at Balcones. How to reconcile pilot productivity with electricity per ton and sales.
+  video_duration: PT54S
+  video_captions: cemex-video-visual-text.vtt
+  video_transcript: cemex-video-transcript.html
+  video_chapters:
+  - name: The Texas mills
+    start: 0
+    end: 18
+  - name: Electricity per ton
+    start: 18
+    end: 36
+  - name: The plant meter
+    start: 36
+    end: 54
+analisis-de-empresas/apac/china-yangtze-power.md:
+  video: china-yangtze-power-video.mp4
+  video_poster: china-yangtze-power-video.jpg
+  video_title: China Yangtze Power · The robot that went down at Xiluodu
+  video_summary: At Xiluodu a robot took under twenty days to complete a forty-day inspection. How much can be attributed to AI?
+  video_duration: PT54S
+  video_captions: china-yangtze-power-video-visual-text.vtt
+  video_transcript: china-yangtze-power-video-transcript.html
+  video_chapters:
+  - name: Underwater at Xiluodu
+    start: 0
+    end: 18
+  - name: Who reads the signal?
+    start: 18
+    end: 36
+  - name: Testing the model
+    start: 36
+    end: 54
+analisis-de-empresas/latam/embraer.md:
+  video: embraer-video.mp4
+  video_poster: embraer-video.jpg
+  video_title: Embraer · Which part is worth expediting?
+  video_summary: Smart Planning helps Embraer forecast shortages and excess parts. Which order to expedite when two suppliers determine the assembly date.
+  video_duration: PT54S
+  video_captions: embraer-video-visual-text.vtt
+  video_transcript: embraer-video-transcript.html
+  video_chapters:
+  - name: The missing part
+    start: 0
+    end: 18
+  - name: One kit per aircraft
+    start: 18
+    end: 36
+  - name: Expediting a delivery
+    start: 36
+    end: 54
+analisis-de-empresas/apac/foxconn-industrial-internet.md:
+  video: foxconn-industrial-internet-video.mp4
+  video_poster: foxconn-industrial-internet-video.jpg
+  video_title: Foxconn Industrial Internet · Defect or reflection?
+  video_summary: FII describes optical inspection with AION. We calculate how false alarms and missed defects affect the cost of checking a circuit board.
+  video_duration: PT54S
+  video_captions: foxconn-industrial-internet-video-visual-text.vtt
+  video_transcript: foxconn-industrial-internet-video-transcript.html
+  video_chapters:
+  - name: A glint on a solder joint
+    start: 0
+    end: 18
+  - name: Training for inspection
+    start: 18
+    end: 36
+  - name: The review queue
+    start: 36
+    end: 54
+analisis-de-empresas/latam/gmexico-transportes.md:
+  video: gmexico-transportes-video.mp4
+  video_poster: gmexico-transportes-video.jpg
+  video_title: GMéxico Transportes · The diesel needed to haul a load
+  video_summary: GMXT installed Trip Optimizer on 361 locomotives in two years. How to separate power control from the effect of loading more freight per wagon.
+  video_duration: PT54S
+  video_captions: gmexico-transportes-video-visual-text.vtt
+  video_transcript: gmexico-transportes-video-transcript.html
+  video_chapters:
+  - name: The gradient ahead
+    start: 0
+    end: 18
+  - name: The weight of freight
+    start: 18
+    end: 36
+  - name: The comparison
+    start: 36
+    end: 54
+analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico.md:
+  video: grupo-aeroportuario-del-pacifico-video.mp4
+  video_poster: grupo-aeroportuario-del-pacifico-video.jpg
+  video_title: Grupo Aeroportuario del Pacífico · The Tijuana queue
+  video_summary: GAP uses 3D sensors at Tijuana. How to test whether a wait forecast allows time to open a lane and which AI features are documented.
+  video_duration: PT54S
+  video_captions: grupo-aeroportuario-del-pacifico-video-visual-text.vtt
+  video_transcript: grupo-aeroportuario-del-pacifico-video-transcript.html
+  video_chapters:
+  - name: The queue in Tijuana
+    start: 0
+    end: 18
+  - name: Thirty people ahead
+    start: 18
+    end: 36
+  - name: Opening another lane
+    start: 36
+    end: 54
+analisis-de-empresas/latam/inbursa.md:
+  video: inbursa-video.mp4
+  video_poster: inbursa-video.jpg
+  video_title: Inbursa · Who starts the clock on a new account?
+  video_summary: Apoint reports a 96% cut in Inbursa opening times. What the supplier measured and how long customers need before they can use their account.
+  video_duration: PT54S
+  video_captions: inbursa-video-visual-text.vtt
+  video_transcript: inbursa-video-transcript.html
+  video_chapters:
+  - name: A new account
+    start: 0
+    end: 18
+  - name: Where the clock starts
+    start: 18
+    end: 36
+  - name: The branch average
+    start: 36
+    end: 54
+analisis-de-empresas/apac/itochu.md:
+  video: itochu-video.mp4
+  video_poster: itochu-video.jpg
+  video_title: ITOCHU · The last bag sets the delivery date
+  video_summary: ITOCHU uses AI to compare plastics, stock and lead times. A hundred-bag order shows what the seller needs to check before promising a date.
+  video_duration: PT54S
+  video_captions: itochu-video-visual-text.vtt
+  video_transcript: itochu-video-transcript.html
+  video_chapters:
+  - name: Two plastics data sheets
+    start: 0
+    end: 18
+  - name: ITOCHU’s material finder
+    start: 18
+    end: 36
+  - name: The customer promise
+    start: 36
+    end: 54
+analisis-de-empresas/apac/keyence.md:
+  video: keyence-video.mp4
+  video_poster: keyence-video.jpg
+  video_title: Keyence · Who runs the report when its author is away?
+  video_summary: How Phillips Tube Group uses Keyence software to schedule work and which errors can slip through an automated close.
+  video_duration: PT54S
+  video_captions: keyence-video-visual-text.vtt
+  video_transcript: keyence-video-transcript.html
+  video_chapters:
+  - name: Month-end
+    start: 0
+    end: 18
+  - name: Who writes the rules?
+    start: 18
+    end: 36
+  - name: A month-end test
+    start: 36
+    end: 54
+analisis-de-empresas/latam/latam-airlines.md:
+  video: latam-airlines-video.mp4
+  video_poster: latam-airlines-video.jpg
+  video_title: LATAM Airlines · The extra ticket an AI assistant sells
+  video_summary: Over 52,000 people tried LATAM’s planner in a month. Checkout prices and incremental ticket sales help test its value to the airline.
+  video_duration: PT54S
+  video_captions: latam-airlines-video-visual-text.vtt
+  video_transcript: latam-airlines-video-transcript.html
+  video_chapters:
+  - name: Before booking
+    start: 0
+    end: 18
+  - name: An available seat
+    start: 18
+    end: 36
+  - name: Which sale is new?
+    start: 36
+    end: 54
+analisis-de-empresas/apac/midea.md:
+  video: midea-video.mp4
+  video_poster: midea-video.jpg
+  video_title: Midea · A factory that uses less per unit
+  video_summary: Midea combined AI and automation in Jingzhou. How can utility use per unit fall by 20% while total consumption goes up?
+  video_duration: PT54S
+  video_captions: midea-video-visual-text.vtt
+  video_transcript: midea-video-transcript.html
+  video_chapters:
+  - name: The Jingzhou factory
+    start: 0
+    end: 18
+  - name: Per unit produced
+    start: 18
+    end: 36
+  - name: When volume grows
+    start: 36
+    end: 54
+analisis-de-empresas/apac/mitsubishi-corporation.md:
+  video: mitsubishi-corporation-video.mp4
+  video_poster: mitsubishi-corporation-video.jpg
+  video_title: Mitsubishi Corporation · Tyres before the first snowfall
+  video_summary: MCD3 forecasts winter tyre demand for Bridgestone. When does moving stock between two shops pay for the trip?
+  video_duration: PT54S
+  video_captions: mitsubishi-corporation-video-visual-text.vtt
+  video_transcript: mitsubishi-corporation-video-transcript.html
+  video_chapters:
+  - name: The first snowfall
+    start: 0
+    end: 18
+  - name: The MCD3 forecast
+    start: 18
+    end: 36
+  - name: Before the truck leaves
+    start: 36
+    end: 54
+analisis-de-empresas/apac/mizuho.md:
+  video: mizuho-video.mp4
+  video_poster: mizuho-video.jpg
+  video_title: Mizuho · From faster minutes to a bank’s AI budget
+  video_summary: Mizuho plans 50 to 100 billion yen in AI investment over three years. How can a branch check the time saved on meeting minutes?
+  video_duration: PT54S
+  video_captions: mizuho-video-visual-text.vtt
+  video_transcript: mizuho-video-transcript.html
+  video_chapters:
+  - name: The bank’s budget
+    start: 0
+    end: 18
+  - name: Meeting minutes
+    start: 18
+    end: 36
+  - name: After the draft
+    start: 36
+    end: 54
+analisis-de-empresas/apac/pdd-holdings.md:
+  video: pdd-holdings-video.mp4
+  video_poster: pdd-holdings-video.jpg
+  video_title: PDD Holdings · What is a second strawberry harvest worth?
+  video_summary: Pinduoduo organised a growing trial with AI. We compare strawberry weight, fruit sold and the cost of repeating the harvest.
+  video_duration: PT54S
+  video_captions: pdd-holdings-video-visual-text.vtt
+  video_transcript: pdd-holdings-video-transcript.html
+  video_chapters:
+  - name: Strawberries under glass
+    start: 0
+    end: 18
+  - name: An irrigation decision
+    start: 18
+    end: 36
+  - name: The second harvest
+    start: 36
+    end: 54
+analisis-de-empresas/latam/penoles.md:
+  video: penoles-video.mp4
+  video_poster: penoles-video.jpg
+  video_title: Industrias Peñoles · A breakdown and the missing zinc
+  video_summary: Peñoles added AI to maintenance. Its 2025 refined zinc decline calls for separating breakdowns, the annual shutdown and lower concentrate receipts.
+  video_duration: PT54S
+  video_captions: penoles-video-visual-text.vtt
+  video_transcript: penoles-video-transcript.html
+  video_chapters:
+  - name: A plant shutdown
+    start: 0
+    end: 18
+  - name: Refined zinc
+    start: 18
+    end: 36
+  - name: A timely alert
+    start: 36
+    end: 54
+analisis-de-empresas/apac/postal-savings-bank-of-china.md:
+  video: postal-savings-bank-of-china-video.mp4
+  video_poster: postal-savings-bank-of-china-video.jpg
+  video_title: Postal Savings Bank of China · A debt of 50 or 50,000
+  video_summary: Postal Savings Bank of China reviews small business accounts with AI. Eight errors in a hundred fields can send between one and eight files back for review.
+  video_duration: PT54S
+  video_captions: postal-savings-bank-of-china-video-visual-text.vtt
+  video_transcript: postal-savings-bank-of-china-video-transcript.html
+  video_chapters:
+  - name: A figure on a balance sheet
+    start: 0
+    end: 18
+  - name: Two separate tests
+    start: 18
+    end: 36
+  - name: The crucial field
+    start: 36
+    end: 54
+analisis-de-empresas/latam/rede-dor.md:
+  video: rede-dor-video.mp4
+  video_poster: rede-dor-video.jpg
+  video_title: Rede D’Or · Moving an appointment opens another slot
+  video_summary: Rede D’Or uses AI to manage missed visits and tests. Two weeks of appointments show when moving a booking forward means more people can be seen.
+  video_duration: PT54S
+  video_captions: rede-dor-video-visual-text.vtt
+  video_transcript: rede-dor-video-transcript.html
+  video_chapters:
+  - name: The ten o’clock slot
+    start: 0
+    end: 18
+  - name: An illustrative schedule
+    start: 18
+    end: 36
+  - name: The second appointment
+    start: 36
+    end: 54
+analisis-de-empresas/apac/sinopec.md:
+  video: sinopec-video.mp4
+  video_poster: sinopec-video.jpg
+  video_title: Sinopec · What an hour of drilling is worth at Fuling
+  video_summary: Sinopec compares drilling incidents with AI at Fuling. What 291 recommendations across 84 wells reveal and when faster diagnosis cuts the bill.
+  video_duration: PT54S
+  video_captions: sinopec-video-visual-text.vtt
+  video_transcript: sinopec-video-transcript.html
+  video_chapters:
+  - name: Trouble at the well
+    start: 0
+    end: 18
+  - name: What acceptance measures
+    start: 18
+    end: 36
+  - name: The cost of time
+    start: 36
+    end: 54
+analisis-de-empresas/latam/sqm.md:
+  video: sqm-video.mp4
+  video_poster: sqm-video.jpg
+  video_title: SQM · The truck queue that vanishes from the weighbridge
+  video_summary: SQM and Migtra brought arrival forecasts to the unloading bay. Four trucks show how to tell time saved from a queue that has moved elsewhere.
+  video_duration: PT54S
+  video_captions: sqm-video-visual-text.vtt
+  video_transcript: sqm-video-transcript.html
+  video_chapters:
+  - name: At the unloading bay
+    start: 0
+    end: 18
+  - name: Four trucks
+    start: 18
+    end: 36
+  - name: The full shift
+    start: 36
+    end: 54
+analisis-de-empresas/apac/state-bank-of-india.md:
+  video: state-bank-of-india-video.mp4
+  video_poster: state-bank-of-india-video.jpg
+  video_title: State Bank of India · The payment that is still pending
+  video_summary: State Bank of India offers businesses an AI assistant at all hours. How can the bank tell a closed chat from a resolved payment?
+  video_duration: PT54S
+  video_captions: state-bank-of-india-video-visual-text.vtt
+  video_transcript: state-bank-of-india-video-transcript.html
+  video_chapters:
+  - name: A payment still pending
+    start: 0
+    end: 18
+  - name: Three different questions
+    start: 18
+    end: 36
+  - name: Was the question resolved?
+    start: 36
+    end: 54
+analisis-de-empresas/latam/suzano.md:
+  video: suzano-video.mp4
+  video_poster: suzano-video.jpg
+  video_title: Suzano · Who gets fifteen training hours back?
+  video_summary: Suzano credits Ana Maria with fifteen fewer hours of pulp cooking training. How savings change when trainees, instructors and mill support are included.
+  video_duration: PT54S
+  video_captions: suzano-video-visual-text.vtt
+  video_transcript: suzano-video-transcript.html
+  video_chapters:
+  - name: A mill manual
+    start: 0
+    end: 18
+  - name: Learning the process
+    start: 18
+    end: 36
+  - name: A class of six
+    start: 36
+    end: 54
+analisis-de-empresas/apac/tcs.md:
+  video: tcs-video.mp4
+  video_poster: tcs-video.jpg
+  video_title: TCS · What annualised AI revenue measures
+  video_summary: TCS reported 3.1 billion dollars in annualised AI revenue in September 2026. How to read that figure and test what the customer gains.
+  video_duration: PT54S
+  video_captions: tcs-video-visual-text.vtt
+  video_transcript: tcs-video-transcript.html
+  video_chapters:
+  - name: AI sales pace
+    start: 0
+    end: 18
+  - name: Reading the pace
+    start: 18
+    end: 36
+  - name: What a client buys
+    start: 36
+    end: 54
+analisis-de-empresas/apac/tokio-marine.md:
+  video: tokio-marine-video.mp4
+  video_poster: tokio-marine-video.jpg
+  video_title: Tokio Marine · Two claims with the same photograph
+  video_summary: Tokio Marine & Nichido screens for reused or altered images in Japan. We examine what it costs to investigate a fire claim alert.
+  video_duration: PT54S
+  video_captions: tokio-marine-video-visual-text.vtt
+  video_transcript: tokio-marine-video-transcript.html
+  video_chapters:
+  - name: The second photograph
+    start: 0
+    end: 18
+  - name: Two separate signals
+    start: 18
+    end: 36
+  - name: The cost of checking
+    start: 36
+    end: 54
+analisis-de-empresas/apac/tokyo-electron.md:
+  video: tokyo-electron-video.mp4
+  video_poster: tokyo-electron-video.jpg
+  video_title: Tokyo Electron · When to stop a chamber for cleaning
+  video_summary: Tokyo Electron uses AI to study the gap between wet cleans. When does running a chamber for two extra hours pay off?
+  video_duration: PT54S
+  video_captions: tokyo-electron-video-visual-text.vtt
+  video_transcript: tokyo-electron-video-transcript.html
+  video_chapters:
+  - name: A process chamber
+    start: 0
+    end: 18
+  - name: Rehearsing a maintenance job
+    start: 18
+    end: 36
+  - name: Counting wafers
+    start: 36
+    end: 54

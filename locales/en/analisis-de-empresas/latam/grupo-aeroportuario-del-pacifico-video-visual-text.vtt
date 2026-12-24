@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Grupo Aeroportuario del Pacífico uses Xovis sensors in Tijuana.
+
+00:00:06.000 --> 00:00:12.000
+They track passenger flow at the airport.
+
+00:00:12.000 --> 00:00:18.000
+Two queues of equal length can move at different speeds.
+
+00:00:18.000 --> 00:00:24.000
+Imagine thirty people waiting in line.
+
+00:00:24.000 --> 00:00:30.000
+At three per minute the last person takes ten minutes to get through.
+
+00:00:30.000 --> 00:00:36.000
+At six per minute it takes five minutes.
+
+00:00:36.000 --> 00:00:42.000
+Now five people arrive per minute and three get through.
+
+00:00:42.000 --> 00:00:48.000
+The queue grows by twenty people in ten minutes.
+
+00:00:48.000 --> 00:00:54.000
+How long does it take to get the next lane running?
