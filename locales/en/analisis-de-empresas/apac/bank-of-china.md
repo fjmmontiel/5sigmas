@@ -34,6 +34,14 @@ The calculation also allows for an awkward result. The assistant could pay for i
 
 The first figure approximates the size of the population that has used the assistant. The second narrows the period of activity. Interpreting the third requires knowing the unit of measurement. Accepting a fifty-line suggestion and accepting a two-line suggestion count equally when measuring suggestions but carry very different weights when counting lines.
 
+### Ten thousand people and one shared tool
+
+Using ten thousand as a rounded reference, 6,900 monthly users imply a share near 69%. An important distinction remains. The same people might return each month or different teams may use the assistant during just one project phase. Stable licences could make sense in the first case. Seasonal capacity could avoid paying for idle seats in the second.
+
+I would request a table following people who made their first query in January, split by what they were working on. Returning to write tests, look up documentation or change a screen requires different amounts of banking knowledge. I would also measure how many leave after the first attempt and whether departures cluster around a particular application.
+
+A further check would compare monthly use with on-call rosters. An engineer answering questions about a legacy system may need context once every two months and save a morning each time. Renewing licences only for daily users could remove that benefit while leaving average usage among those who stay untouched.
+
 ## The business the software supports
 
 Bank of China serves individuals and companies, runs treasury operations and provides investment banking and insurance services. Commercial banking contributed 593.031 billion yuan in 2025, or 89.87% of operating income. Of that amount, personal banking generated 260.084 billion, corporate banking 244.156 billion and treasury operations 88.791 billion. [Operating income by business line](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=39).
@@ -44,6 +52,18 @@ Group operating income reached 659.866 billion yuan in 2025, up from 632.771 bil
 
 Financial technology investment reached 25.001 billion yuan under the definitions used by regulators in mainland China. The report also lists 19,987 employees working in technology and digital operations management. Those numbers span projects, teams and functions well beyond the coding assistant. Dividing the entire investment by the assistant’s users would overstate the cost attributable to the product. [Technology investment and staffing scope](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
 
+### What changed in the budget since 2024
+
+In the [previous annual report](https://pic.bankofchina.com/bocappd/report/202504/P020250428606533404882.pdf#page=102), Bank of China recorded 23.81 billion yuan of investment in information technology, equivalent to 3.76% of operating income. Using the published technology amounts for 2024 and 2025 gives an increase of 1.19 billion, roughly 5%. The 2025 figure amounts to 3.79% of revenue. Relative spending moved by barely three basis points.
+
+Both reports refer to mainland Chinese statistical standards and use different English labels for the line. Before interpreting that one-basis-point difference I would check the denominator used by the bank and the projects included in each period. The comparison establishes scale. Valuing the assistant still requires isolating model charges, integration with the bank’s tools and output review.
+
+In 2024 the bank already described over three thousand robotic process automation scenarios and a monthly average exceeding two hundred thousand tasks executed. It also reported the first phase of its Horinger technology park entering operation. A model can reuse that infrastructure or replace a step that was already automated. Each has a different cost baseline.
+
+Distribution magnifies the value of a fix. In its [June 2026 review](https://www.boc.cn/aboutboc/bi1/202608/t20260829_25688331.html), the bank reported more than 104 million monthly mobile banking users and 24.46% year-on-year growth in cross-border e-commerce transaction value. The currency example calls for separating that scale from the people who actually use the particular screen the team changes.
+
+For each change I would ask how many transactions pass through that screen, how many app versions remain active and which currencies appear least often. A mistake affecting an unusual combination could go unnoticed for weeks. The thirty-day follow-up in the title makes sense for a daily operation. For quarterly settlement I would wait for the next due date.
+
 ## Four hundred assistants and one adoption measure
 
 The bank developed the BOCAI platform, deployed models including DeepSeek and Qwen3 and built over 400 assistants for activities including credit, customer service, marketing and technology. The report places the development tool within that wider programme. Which model handled each task and how the bank chose it remain open questions. [AI infrastructure and applications](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
@@ -53,6 +73,14 @@ Take four suggestions of two, three, five and ninety lines. If the team accepts 
 {{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/lineas.html", anim_shell="on") }}
 
 The report also records a 13.4% year-on-year fall in average project delivery time. That figure appears in the discussion of changes to technology project management. The bank also describes cloud migrations and infrastructure improvements. To attribute part of the decline to the assistant I would look for projects of similar complexity and initial duration and establish when each team started using it. [Project delivery and infrastructure changes](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94).
+
+### The queue inherited by reviewers
+
+Suppose a team finishes forty changes a week and reviewers can examine forty-four at their usual depth. If the assistant brings output to fifty with review capacity unchanged, six wait each week. In four weeks the queue grows by twenty-four. The people writing code can go faster while the branch requesting the change receives it later.
+
+I would try devoting some freed time to preparing the calculation example the reviewer needs. For the opening transfer, a table of currencies, input amounts and expected rounding lets someone check behaviour without reconstructing the decision during review. Questions avoided and days to approval can measure the table’s value.
+
+I would also measure how many changes land with one person at once. If the only transfer specialist gets all fifty proposals on Thursday afternoon, the weekly average hides a predictable delay. Staggering submissions may return more time to customers than another increase in writing speed. I would test that schedule change with a team already using the assistant.
 
 ## What Google measured between builds
 
@@ -66,6 +94,12 @@ Even teams counting acceptances can differ on the unit. [GitHub defines its code
 
 If nine changes from the second team survive into the next month and only four from the first remain in use, ranking by retained changes reverses the order. I would also check whether the first team was working on a temporary migration. A retention metric without context can discount the project’s best temporary code.
 
+Google also measured [the work of responding to review comments](https://research.google/blog/resolving-code-review-comments-with-ml/). Authors spent about an hour of active effort on average between sending a change for review and submitting it. Work grew almost in proportion to the number of comments. An hour of activity can span several calendar days if an author must wait for another response after every correction.
+
+In its [review of AI-assisted engineering](https://research.google/blog/ai-in-software-engineering-at-google-progress-and-the-path-ahead/), Google reported AI helping address more than 8% of review comments. For the transfer screen I would separate formatting requests from questions such as which rule applies when an operation changes accounting dates. Both generate comments. The second may require a business decision before writing another line makes sense.
+
+Among banks, [DBS reported in 2025](https://www.dbs.com/annualreports/2025/letter-from-chairman-ceo.html) that data scientists reduced coding time by up to 20% on selected tasks using generative AI. That upper figure describes one part of the work of a defined group. If coding took up a quarter of the day, even achieving that maximum throughout the period would free 5% of the day before review.
+
 ## Review takes time too
 
 In the transfer example, suppose writing the change takes twenty minutes less and the team needs fifteen extra minutes to review the result. That leaves five minutes saved. If fixing the rounding issue later takes half an hour, the change will have required twenty-five more minutes of work than the previous method.
@@ -78,9 +112,25 @@ I would compare similarly difficult tasks within the same teams, randomly assign
 
 A suggestion may survive unchanged because it solves the problem well or because nobody has touched that screen since. That is why I would check that tests also cover unusual amounts and currencies. If month-end came tomorrow, how many transfers could the code we approve today process correctly?
 
+Extend that calculation to sixty similar changes. This lets us calculate how often mistakes can return before the project consumes more work than it saves. We will keep review time constant and vary the number of cases needing a second intervention.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/decision.html", anim_shell="on") }}
+
+Ten fixes consume the five hours left after first review. If fixes require higher-priced specialists, the calculation in yuan turns sooner. At 200 yuan per coding hour the initial twenty hours are worth 4,000. Fifteen review hours at 250 already absorb 3,750. At that rate just two half-hour interventions use the remaining 250.
+
+That estimate can guide the allocation of team capacity even when payroll stays flat. For a cash claim I would ask procurement for a smaller contractor bill or the branch manager which extra requests staff completed without extending shifts. If the sole effect was an earlier screen release, I would assess what it delivered to the business during those days.
+
 ## A small change reaching a hundred branches
 
 The work on meeting records at [Mizuho](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53) offers a useful distinction for engineering. Correcting a sentence before distribution costs little. In software, a rounding rule copied to a hundred branches may require reconciling balances even if one line fixes it. I would prioritise review by the operation affected.
+
+### What survives an update
+
+There are at least three ways to follow a change a month later. One compares program text, one checks whether the feature is still active and one recalculates the amount customers see. A variable rename with the correct amount intact can make the first measure signal a loss where the business retains the result.
+
+The opposite can happen too. An untouched function depends on a currency table that now rounds differently. I would keep a test with the release covering both the amount shown before confirmation and the amount printed on the receipt afterwards. At monthly review I would check that both still follow the convention approved by the product owner.
+
+Across a hundred branches, repeated explanations may be the first cost signal. If each branch calls the central team for five minutes about a discrepancy, that consumes over eight hours at each end of the conversation. Fixing one shared function avoids multiplying programming time, but the effort of explaining what happened has already spread.
 
 ## The price of reserving review capacity
 
@@ -92,6 +142,14 @@ At 150 cases my spending ceiling would be 60 000 CNY in total. If each case is
 
 I would exclude artificial splits and group fixes to the same defect. I would also check whether specialists stopped serving other teams. Moving a task to another queue frees no budget.
 
+I would compare two contracts with the same budget. One gives every developer access and leaves each team to arrange reviews. The other buys fewer licences and reserves currency specialists around close. The first favours frequent small improvements. The second may cost less when much of the waiting time concentrates at the final check.
+
+I would measure time to correct delivery of the full set of changes a branch needs. If a quick screen update depends on a receipt change, value arrives when both are available. Paying for partial releases can reward splitting a feature across teams while leaving the customer waiting just as long.
+
 ## The month-end test
 
 The business owner would set expected amounts for transactions spanning month-end. Someone other than the author would review the examples before seeing generated code. I would compare the first real close with the previous version on identical inputs. An unexplained difference would keep the new rule out of other branches even if it passed every test written by the assistant.
+
+The [sustainability report](https://pic.bankofchina.com/bocappd/report/202603/P020260330630381413316.pdf#page=106) says Bank of China revised its technology ethics rules in 2025 and prepared guidance for AI planning and system development. In daily work I would ask for a concrete decision on the context the assistant may use. Example amounts and dates can be fictional. The approval procedure and expected result must match the version that will go into use.
+
+I would expand first in teams where someone else can reproduce the result without the author and review work is keeping up. For operations with month-end exceptions I would start by preparing examples and documentation. If delivery becomes faster by the next close and receipts remain correct in every tested currency, there will be a reason to take the assistant to the next branch.

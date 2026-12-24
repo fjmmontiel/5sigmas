@@ -1,0 +1,41 @@
+<div class="tokio-marine-decision" data-demo="tokio-marine-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.tokio-marine-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.roof {display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:.7rem;align-items:center;margin:.9rem 0;padding:.85rem .5rem;background:var(--bg)}
+.roof i {display:block;width:.68rem;height:.68rem;border-radius:20%;background:var(--a)}
+.roof div {display:flex;gap:.22rem;margin:.22rem 0;justify-content:center}
+.roof span {font-size:.84rem;text-align:center}
+.roof b {display:block;font-size:1.55rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .tokio-marine-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Una foto del tejado, ¿cuántas coincidencias?</h3>
+<p>Cada vecino incorpora la misma fotografía a su parte. Cada marca representa una pareja de expedientes que comparte la imagen. Solo se compara cada pareja una vez.</p>
+<fieldset><legend>Vecinos</legend>
+<label><input type="radio" name="tokio-marine-decision" value="0" checked><span>2</span></label>
+<label><input type="radio" name="tokio-marine-decision" value="1"><span>5</span></label>
+<label><input type="radio" name="tokio-marine-decision" value="2"><span>10</span></label>
+<div class="case case0"><div class="roof"><section aria-hidden="true"><div><i></i></div></section><span><b>1</b>pareja</span><span><b>1</b>foto</span></div>
+El último vecino añade 1 coincidencia. Hay 2 partes que examinar.</div>
+<div class="case case1"><div class="roof"><section aria-hidden="true"><div><i></i></div><div><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i></div></section><span><b>10</b>parejas</span><span><b>1</b>foto</span></div>
+El último vecino añade 4 coincidencias. Hay 5 partes que examinar.</div>
+<div class="case case2"><div class="roof"><section aria-hidden="true"><div><i></i></div><div><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></section><span><b>45</b>parejas</span><span><b>1</b>foto</span></div>
+El último vecino añade 9 coincidencias. Hay 10 partes que examinar.</div>
+</fieldset>
+<p class="source">Ejemplo combinatorio de 5sigmas. El sistema real puede agrupar los resultados de otra forma.</p></div>

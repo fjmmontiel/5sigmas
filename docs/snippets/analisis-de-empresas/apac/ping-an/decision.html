@@ -1,0 +1,41 @@
+<div class="ping-an-decision" data-demo="ping-an-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.ping-an-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.cheques {margin:.8rem 0;background:var(--bg);padding:.25rem .7rem}
+.cheques div {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.24rem;padding:.54rem 0;border-bottom:1px dashed currentColor}
+.cheques div:last-child {border-bottom:0}
+.cheques span {color:var(--c);font-weight:bold;font-size:.81rem}
+.cheques .ok {color:var(--b)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .ping-an-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>El extracto de dos beneficiarios</h3>
+<p>Dos personas deben cobrar 70.000 y 30.000 yuanes. La primera recibe su parte el martes. La segunda tiene que confirmar la cuenta. Avanza hasta el viernes.</p>
+<fieldset><legend>Extracto al cierre</legend>
+<label><input type="radio" name="ping-an-decision" value="0" checked><span>Martes</span></label>
+<label><input type="radio" name="ping-an-decision" value="1"><span>Jueves</span></label>
+<label><input type="radio" name="ping-an-decision" value="2"><span>Viernes</span></label>
+<div class="case case0"><div class="cheques"><div><b>A · 70.000</b><span class="ok">Abonado</span></div><div><b>B · 30.000</b><span>Falta la cuenta</span></div><div>Pendiente de abono<b>30.000 CNY</b></div></div>
+Ya consta un pago. Falta el 30 % de la prestación.</div>
+<div class="case case1"><div class="cheques"><div><b>A · 70.000</b><span class="ok">Abonado</span></div><div><b>B · 30.000</b><span>Orden emitida</span></div><div>Pendiente de abono<b>30.000 CNY</b></div></div>
+Se emitieron ambas órdenes. Solo consta un abono.</div>
+<div class="case case2"><div class="cheques"><div><b>A · 70.000</b><span class="ok">Abonado</span></div><div><b>B · 30.000</b><span class="ok">Abonado</span></div><div>Pendiente de abono<b>0 CNY</b></div></div>
+El segundo abono llega tres días después del primero.</div>
+</fieldset>
+<p class="source">Simulación de 5sigmas. Los días son ilustrativos y las cantidades corresponden al expediente completo.</p></div>
