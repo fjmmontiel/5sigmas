@@ -790,7 +790,7 @@
   .s5-video-watch__player.is-following{transition:none!important;}
 }
 
-/* A still frame remains scrollable by touch and keyboard at each zoom level. */
+/* The enlarged video remains scrollable by touch and keyboard at each zoom level. */
 button.s5-frame-reader {
   display: block;
   margin: .25rem auto;
@@ -862,6 +862,24 @@ body:has(.s5-frame-dialog[open]) { overflow: hidden; }
 }
 .s5-frame-dialog footer button:last-of-type { justify-self: end; }
 .s5-frame-dialog footer button:disabled { opacity: .55; cursor: default; }
+.s5-frame-dialog footer .s5-frame-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-self: center;
+  margin: 0;
+  color: var(--md-default-fg-color);
+}
+.s5-frame-play::before {
+  content: "";
+  width: 12px;
+  height: 14px;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.s5-frame-play.is-playing::before {
+  clip-path: polygon(0 0, 35% 0, 35% 100%, 65% 100%, 65% 0, 100% 0, 100% 100%, 0 100%);
+}
 .s5-frame-dialog time { font-size: 15px; font-variant-numeric: tabular-nums; }
 .s5-frame-dialog footer p {
   grid-column: 1 / -1;

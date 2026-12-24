@@ -270,7 +270,11 @@
     const back = document.createElement('button');
     const next = document.createElement('button');
     back.type = next.type = 'button';
-    panel.append(back, clock, next, caption);
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 's5-frame-play';
+    toggle.append(clock);
+    panel.append(back, toggle, next, caption);
     dialog.append(panel);
 
     function update() {
@@ -281,7 +285,7 @@
       back.textContent = timed ? (en ? 'Previous' : 'Anterior') : '−5 s';
       next.textContent = timed ? (en ? 'Next' : 'Siguiente') : '+5 s';
       const text = Array.from(track?.activeCues || [], cue => cue.getCueAsHTML().textContent).join(' ');
-      caption.textContent = text;
+      if (caption.textContent !== text) caption.textContent = text;
       caption.hidden = !text;
       back.disabled = t < 0.05;
       next.disabled = t >= player.duration - 0.1;
@@ -289,6 +293,7 @@
 
     function step(direction) {
       const t = player.currentTime;
+      player.pause();
       let target = t + direction * 5;
       if (track?.cues?.length) {
         const cues = Array.from(track.cues);
@@ -302,17 +307,45 @@
     }
 
     function redraw() {
-      canvas.getContext('2d').drawImage(player, 0, 0);
+      if (player.readyState >= 2) canvas.getContext('2d').drawImage(player, 0, 0);
       update();
     }
+    // Only copy frames while the reader is open, using the original player's clock.
+    let pending;
+    function drawNext() {
+      if (!dialog.open || player.paused) return;
+      canvas.getContext('2d').drawImage(player, 0, 0);
+      pending = player.requestVideoFrameCallback(drawNext);
+    }
+    function syncPlayback() {
+      const paused = player.paused;
+      toggle.setAttribute('aria-label', paused ? (en ? 'Play' : 'Reproducir') : (en ? 'Pause' : 'Pausar'));
+      toggle.classList.toggle('is-playing', !paused);
+      if (pending !== undefined) player.cancelVideoFrameCallback(pending);
+      if (!paused && player.requestVideoFrameCallback) pending = player.requestVideoFrameCallback(drawNext);
+      redraw();
+    }
+    toggle.addEventListener('click', () => {
+      if (player.paused) player.play().catch(syncPlayback);
+      else player.pause();
+    });
+    const tick = player.requestVideoFrameCallback ? update : redraw;
+    player.addEventListener('timeupdate', tick);
+    player.addEventListener('playing', syncPlayback);
+    player.addEventListener('pause', syncPlayback);
     back.addEventListener('click', () => step(-1));
     next.addEventListener('click', () => step(1));
     player.addEventListener('seeked', redraw);
     track?.addEventListener('cuechange', update);
     source?.addEventListener('load', update);
     if (wasOff) track.mode = 'hidden';
-    update();
+    syncPlayback();
     dialog.addEventListener('close', () => {
+      player.pause();
+      if (pending !== undefined) player.cancelVideoFrameCallback(pending);
+      player.removeEventListener('timeupdate', tick);
+      player.removeEventListener('playing', syncPlayback);
+      player.removeEventListener('pause', syncPlayback);
       player.removeEventListener('seeked', redraw);
       track?.removeEventListener('cuechange', update);
       source?.removeEventListener('load', update);
@@ -320,12 +353,12 @@
     }, { once: true });
   }
 
-  // Read a paused diagram at source resolution without loading a second video.
+  // Keep the diagram at source resolution without loading a second video.
   const initializeFrameReader = (player) => {
     if (player.dataset.frameReader || !window.HTMLDialogElement) return;
     player.dataset.frameReader = 'true';
     const en = isEnglish();
-    const label = en ? 'Enlarge frame' : 'Ampliar fotograma';
+    const label = en ? 'Enlarge video' : 'Ampliar vídeo';
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 's5-frame-reader';
@@ -333,7 +366,10 @@
     button.setAttribute('aria-haspopup', 'dialog');
     const frame = player.closest('.s5-video-embed__frame, .s5-watch-player') || player;
     player.addEventListener('playing', () => frame.after(button), { once: true });
-    player.addEventListener('ended', () => { button.hidden = true; });
+    const inline = player.closest('[data-s5-inline-video]');
+    player.addEventListener('ended', () => {
+      if (inline && !player.dataset.enlarged) button.hidden = true;
+    });
     player.addEventListener('playing', () => { button.hidden = false; });
     button.addEventListener('click', () => {
       if (player.readyState < 2) return;
@@ -348,7 +384,7 @@
       const paper = document.createElement('div');
       paper.tabIndex = 0;
       paper.role = 'region';
-      paper.setAttribute('aria-label', en ? 'Paused frame. Scroll to explore.' : 'Fotograma en pausa. Desplázate para explorar.');
+      paper.setAttribute('aria-label', en ? 'Video. Scroll to explore.' : 'Vídeo. Desplázate para explorar.');
       paper.append(canvas);
       const bar = document.createElement('header');
       const controls = [];
@@ -374,10 +410,20 @@
       bar.append(close);
       dialog.append(bar, paper);
       addFrameSteps(dialog, player, canvas, en);
-      dialog.addEventListener('close', () => dialog.remove(), { once: true });
+      player.dataset.enlarged = 'true';
+      dialog.addEventListener('close', () => {
+        delete player.dataset.enlarged;
+        dialog.remove();
+        if (inline && player.ended) {
+          button.hidden = true;
+          resetInlineVideo(inline, player);
+          inline.querySelector('[data-s5-inline-video-start]')?.focus();
+        }
+      }, { once: true });
       document.body.append(dialog);
       dialog.showModal();
       controls[window.innerWidth < 700 ? 1 : 0].click();
+      paper.scrollTo(0, 0);
       paper.focus();
     });
   };
@@ -422,6 +468,11 @@
     }
   };
 
+  function resetInlineVideo(root, player) {
+    root.classList.remove('is-playing');
+    player.currentTime = 0;
+  }
+
   const initializeInlineVideo = (root) => {
     if (root.dataset.s5InlineVideoReady === 'true') return;
     root.dataset.s5InlineVideoReady = 'true';
@@ -441,8 +492,7 @@
     });
 
     player.addEventListener('ended', () => {
-      root.classList.remove('is-playing');
-      player.currentTime = 0;
+      if (!player.dataset.enlarged) resetInlineVideo(root, player);
     });
   };
 
