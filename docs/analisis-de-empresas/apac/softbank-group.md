@@ -51,6 +51,24 @@ La relación tiene una tercera dimensión. En [febrero de 2025](https://group.so
 
 {{ include_html("snippets/analisis-de-empresas/apac/softbank-group/papeles.html", anim_shell="on") }}
 
+### El cheque de octubre
+
+La secuencia de aportaciones a OpenAI permite reconstruir la parte de inversión directa con más precisión que la de compras de software. El [cierre de diciembre de 2025](https://group.softbank/en/news/press/20251231) identifica dos desembolsos de SoftBank Vision Fund 2. Primero llegaron 7.500 millones de dólares en abril y después otros 22.500 millones en diciembre. La suma que corresponde a SoftBank en esa operación alcanza los 30.000 millones.
+
+El compromiso inicial que se podía leer en los titulares llegaba a 40.000 millones e incluía a otros inversores. Esa diferencia importa para calcular cuánto dinero del grupo queda expuesto al resultado de una sola empresa. Si el mismo inversor participa después en otra ronda, hay que comprobar además si la cifra nueva se refiere al último pago, a la ronda completa o a todo lo aportado desde el principio.
+
+El [comunicado del 1 de octubre de 2026](https://group.softbank/en/news/press/20261001) cubre los tres niveles. El último pago fue de 10.000 millones de dólares. Con él terminó una aportación adicional de 30.000 millones. La inversión acumulada que comunicó el grupo llegó a 64.600 millones, con una participación aproximada del 13 %. Los 10.000 millones ya están dentro de las otras dos cifras. Sumar las tres inflaría la posición.
+
+La misma nota informa de la cancelación de 10.000 millones de dólares que quedaban disponibles en una línea de financiación puente. Es una coincidencia de importe con el último pago. Cancelar capacidad que nunca se utilizó reduce el dinero que se podrá pedir bajo ese contrato. Para reconstruir la salida de caja seguiría los préstamos efectivamente dispuestos y devueltos en sus propias fechas.
+
+El [informe semestral del grupo](https://group.softbank/en/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf#page=7) permite hacer esa conciliación. En abril y julio recurrió a la línea puente por 10.000 millones de dólares cada vez y había devuelto ambas disposiciones el 15 de septiembre. Para la aportación de octubre utilizó fondos de bonos emitidos en moneda extranjera en septiembre. El inversor mantuvo su exposición a OpenAI y cambió la forma de financiarla.
+
+También consta en la [página anterior](https://group.softbank/en/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf#page=6) otra disposición de 10.000 millones de dólares en agosto bajo un acuerdo que utiliza acciones de OpenAI en poder del fondo. La finalidad declarada cubre necesidades corporativas generales. Asignar esos fondos también a la compra de octubre duplicaría una financiación que el grupo ya ha identificado. Para estudiar liquidez separaría el activo comprado, la garantía aportada y el destino del préstamo.
+
+Un ejercicio de sensibilidad ayuda a situar las cifras. Sobre un saldo constante de 10.000 millones, un punto porcentual adicional de interés supone 100 millones de dólares al año antes de coberturas. Es una hipótesis para dimensionar el coste financiero. El tipo contratado, las fechas de amortización y la moneda que genera caja determinan el coste efectivo. Las horas que ahorran los agentes de la operadora tienen su propia cuenta de resultados.
+
+Ahora imaginemos que un agente de SoftBank Corp. reduce en un tercio el tiempo de atender una devolución. La mejora puede aumentar el margen de la operadora aunque la valoración de OpenAI baje ese trimestre. También puede suceder lo contrario. Para juzgar la inversión del fondo necesito saber qué vale su participación y en qué condiciones puede venderla. Para renovar el agente necesito seguir el expediente hasta el abono al cliente.
+
 ## Qué consiguió la repetición
 
 Según [Aina Ota, integrante del equipo del proyecto](https://www.softbank.jp/en/sbnews/entry/20251217_01), al principio había dudas sobre cómo recibiría la plantilla el objetivo de cien agentes. SoftBank ofreció cursos, seminarios y apoyo por departamento. Los empleados compartían sus creaciones en los canales internos. Ver qué había preparado un compañero daba a otros un punto de partida.
@@ -58,6 +76,14 @@ Según [Aina Ota, integrante del equipo del proyecto](https://www.softbank.jp/en
 La encuesta de septiembre de 2025 reunió 9.207 respuestas. Casi el 90 % consideraba que entendía mejor la IA generativa. Alrededor del 80 % veía una aplicación clara en su trabajo futuro. Ambas preguntas miden la percepción de las personas. Ninguna permite calcular qué porcentaje de los agentes creados siguió activo.
 
 {{ include_html("snippets/analisis-de-empresas/apac/softbank-group/encuesta.html", anim_shell="on") }}
+
+### Qué queda después de la encuesta
+
+Las respuestas de septiembre permiten defender el ejercicio como programa de formación. La prueba más interesante sería volver a reunir a una muestra de quienes empezaron sin experiencia y encargarles una tarea distinta de la que practicaron. Les pediría reconocer una fuente desactualizada, decidir qué resultado necesita revisión y explicar a otra persona cómo corregirlo. Un empleado puede haber aprendido las tres cosas aunque haya retirado sus cien agentes.
+
+Incluiría a personas que dejaron de construir a mitad del verano. Si solo regresan quienes participaron en la demostración final, se pierde la experiencia de la tienda que carecía de un documento utilizable o del equipo que ya tenía una buena herramienta. Ambas respuestas son valiosas cuando la empresa calcula cuánto le costará repetir el programa en otra división.
+
+Para calcular el ahorro neto descontaría las horas que cada persona dedicó a cumplir el objetivo de cien entregas una vez que ya sabía resolver su tarea. Las registraría como coste de formación adicional. Saber en qué intento aparece la primera solución que otro equipo conserva permitiría decidir si el próximo reto debe pedir cien prototipos o dedicar parte de ese tiempo a probar el mejor con usuarios nuevos.
 
 ## La filial que hizo el ejercicio
 
@@ -71,6 +97,16 @@ En [su intervención en SoftBank World de julio de 2025](https://www.softbank.jp
 
 Un informe que ahorra cinco minutos al día y exige una revisión semanal de cuarenta consume quince minutos adicionales en una semana de cinco días. Si el mismo control sirve para cinco equipos que antes redactaban copias independientes, los 125 minutos liberados dejan 85 disponibles. Antes de multiplicar el ahorro comprobaría que cada equipo ha dejado de preparar su propia versión.
 
+### Cómo se lleva un prototipo hasta un cliente
+
+El lanzamiento de [SB OAI Japan en noviembre de 2025](https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251105_02/) añadió un canal comercial. La empresa conjunta presentó Crystal intelligence como una oferta que combina productos de OpenAI con servicios de implantación e integración. Dentro de la operadora, un empleado puede preguntar a un compañero qué significa una columna. Fuera, documentar esa respuesta, adaptarla al sistema del cliente y mantenerla pasan a formar parte del coste de servir el contrato.
+
+En febrero de 2026, [SoftBank anunció que estaba validando Frontier](https://www.softbank.jp/en/corp/news/press/sbkk/2026/20260206_01/) dentro de la propia compañía. El interés de esa prueba está en el paso de consultar un documento a coordinar acciones entre departamentos. Un resumen de ventas puede equivocarse en el nombre de una región y requerir una edición. Si el siguiente agente utiliza ese nombre para repartir comisiones, el mismo error obliga a revisar pagos.
+
+En julio, la operadora añadió una ruta especializada al convertirse en [socio exclusivo de Sierra en Japón](https://www.softbank.jp/en/corp/news/press/sbkk/2026/20260714_01/). La oferta de atención al cliente incluye actuaciones posteriores a la conversación, como tramitar devoluciones. Para un comprador que ya tiene resuelto el acceso a documentos, esa última acción puede justificar elegir una solución especializada incluso si la herramienta más amplia redacta una respuesta igual de buena.
+
+Pediría a los dos equipos comerciales que presupuestaran la misma devolución con una excepción frecuente. El producto llega abierto y hay que consultar una aprobación anterior antes de abonar el importe. Compararía los días hasta la primera operación correcta, el número de sistemas que debe modificar el cliente y el coste de cambiar la regla de devolución al cabo de seis meses.
+
 ## Una prueba para el segundo usuario
 
 En su [mensaje del informe integrado de 2026](https://www.softbank.jp/en/corp/ir/documents/integrated_reports/fy2026/miyakawa/), Junichi Miyakawa describió la ambición de conectar agentes dentro de las empresas mediante Crystal intelligence. Antes de conectarlos mediría algo sencillo. ¿Puede un equipo distinto al que creó el agente usar su trabajo sin tener al autor al lado?
@@ -79,9 +115,23 @@ En su [mensaje del informe integrado de 2026](https://www.softbank.jp/en/corp/ir
 
 Pensemos en un agente que prepara el informe semanal de ventas. Durante cuatro semanas contaría las entregas que otro equipo acepta a la primera y los minutos que dedica a corregir las demás. Si un mismo agente entrega cuatro informes utilizables, aporta más información sobre el cambio de hábitos que otros cien probados una sola vez.
 
+En el siguiente registro, el agente 03 trabaja todas las semanas para su autor. El 06 ya ha desaparecido de la rutina y el 05 solo le ha servido a otra persona una vez. Los tres pueden tener exactamente una entrada en el inventario de verano. La pregunta sobre a quién dar soporte exige otra unidad de medida.
+
+{{ include_html("snippets/analisis-de-empresas/apac/softbank-group/decision.html", anim_shell="on") }}
+
+Al exigir tres semanas de uso por otro equipo quedan dos agentes. El 01 se incorporó a la rutina ajena en las dos últimas semanas, así que le daría tiempo para demostrar continuidad. El 03 podría ser una excelente herramienta personal. Si se quiere estimar la demanda de un servicio común, contar esos dos casos de la misma manera llevaría a decisiones distintas sobre el presupuesto.
+
 ## El agente que hereda un compañero
 
 El caso de un informe periódico de [Keyence](https://www.keyence.com/ss/products/software/rk/resources/case-studies/phillipstube.jsp) permite imaginar una prueba para los agentes del verano. El autor conoce el nombre de la carpeta, la excepción de fin de mes y a quién preguntar si falta una columna. Un segundo empleado recibe solo lo que el autor dejó documentado. La distancia entre ambos resultados mide una parte del coste de convertir una iniciativa individual en un servicio interno.
+
+### Cómo define el rival una sesión resuelta
+
+La [documentación de Microsoft Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/agent-business-value-metrics-reference) distingue las sesiones que terminan con confirmación del usuario de aquellas en que la lógica del agente da el asunto por resuelto al quedarse sin respuesta. Ambas pueden alimentar la tasa de resolución. La distinción resulta útil para un director que compare un desarrollo de SoftBank con una herramienta que su empresa ya utiliza.
+
+Supongamos que en cien consultas aparecen ochenta resoluciones, cincuenta confirmadas y treinta inferidas. Una revisión de los pedidos descubre que doce de las inferidas volvieron al teléfono para completar el mismo trámite. Si las otras sesenta y ocho se verifican, el coste por resolución para una factura de 80.000 yenes pasa de mil a unos 1.176 yenes. La diferencia procede de seguir al cliente cuando cambia de canal.
+
+Aplicaría el mismo criterio al informe de ventas. Pediría al equipo receptor que identificara la versión utilizada en la reunión y las celdas que tuvo que corregir. Si recibió el fichero y rehízo la hoja completa, dejaría constancia del envío y cargaría el tiempo de reparación al coste del servicio. El correo de confirmación automática seguiría sirviendo para comprobar la entrega técnica.
 
 ## Cuánto cuesta mantener el catálogo
 
@@ -91,10 +141,24 @@ Un registro central puede ahorrar al siguiente equipo el diseño de un agente ca
 
 Con quinientas reutilizaciones sobran 1,2 millones de yenes. Si adaptar cada copia exige una hora a 3.000 yenes, se gastan 1,5 millones más. El catálogo tendría que reducir el trabajo de adaptación o concentrarse en desarrollos más caros de repetir.
 
+El excedente inicial de 1,2 millones repartido entre quinientos usos deja un máximo de 2.400 yenes por adaptación. Al coste horario supuesto son 48 minutos. Esa cifra da al responsable del catálogo una tarea concreta. Puede entregar a un equipo nuevo las instrucciones, observar en qué paso pierde más tiempo y comprobar si una plantilla de permisos reduce la preparación por debajo de ese límite.
+
+Si preparar cada copia baja a media hora, el coste conjunto de adaptación cae a 750.000 yenes y quedan 450.000 para imprevistos y beneficio. Una actualización que obligue a dedicar veinte minutos a cada una de las quinientas instalaciones consumiría otros 500.000. En ese escenario conviene mantener una versión central y permitir que cada unidad cambie solo los campos propios de su negocio.
+
+La versión común también concentra el daño potencial. Si la actualización interpreta una devolución como una venta, todos los informes pueden resultar afectados a la vez. Reservaría una parte del presupuesto para ensayar cada cambio con dos equipos que tengan reglas contables diferentes, medir las discrepancias y conservar una versión anterior que pueda recuperar el responsable de cada servicio.
+
 ## La prueba del cambio de departamento
 
 Cuando el creador cambia de equipo, comprobaría quién recibe las alertas y quién puede corregir la fuente. El responsable del proceso aceptaría el relevo con una ejecución sobre datos de prueba. Si depende de los permisos personales del autor, retiraría el agente del catálogo compartido hasta resolver esa dependencia.
 
+El día del traslado retiraría el acceso del creador a la carpeta del departamento anterior y observaría una ejecución supervisada. Un fallo revelaría una dependencia hasta entonces invisible. Un resultado aparentemente perfecto también merece revisión si el agente sigue leyendo documentos que su nuevo responsable jamás podría consultar. Revisaría el origen de cada cifra y el destinatario antes de restaurar la programación diaria.
+
+Ante una devolución separaría las facultades de consultar el pedido, preparar una propuesta y liberar el dinero. El agente puede ayudar en las dos primeras aun cuando la empresa reserve la tercera a una persona. Para probar el relevo enviaría dos veces el mismo expediente ficticio y comprobaría que el sistema conserva una sola autorización y un único abono en el registro de prueba.
+
 ## El aprendizaje que queda al borrar una copia
 
 Borrar diez versiones repetidas puede ser una buena noticia si todos aprendieron a describir la tarea y usan una versión mantenida. Repetiría la encuesta con un ejercicio de trabajo observable meses después y distinguiría experiencia adquirida de ahorro recurrente.
+
+Al cabo de un trimestre elegiría tres destinos para los prototipos. Cuando una tarea cambie cada semana, dejaría la herramienta en manos del autor y presupuestaría formación. Cuando varios equipos acepten la misma salida después de pocas correcciones, financiaría mantenimiento compartido. Cuando cada nuevo usuario necesite reconstruir las fuentes y las reglas, conservaría lo aprendido en una guía y retiraría la copia.
+
+La señal comercial más exigente vendría de fuera de SoftBank. Buscaría un cliente que hubiera completado el primer año, actualizado sus sistemas y renovado después de incluir en su cuenta las horas que dedicó a supervisar el servicio. Si además el segundo despliegue cuesta menos que el primero, el verano habrá dejado algo transferible que la operadora puede volver a vender.

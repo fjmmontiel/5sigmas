@@ -34,6 +34,24 @@ There is a third dimension to the relationship. In [February 2025](https://group
 
 {{ include_html("snippets/analisis-de-empresas/apac/softbank-group/papeles.html", anim_shell="on") }}
 
+### The October cheque
+
+The sequence of investments in OpenAI gives us a clearer view of direct investment than of software purchases. The [December 2025 closing](https://group.softbank/en/news/press/20251231) identifies two payments through SoftBank Vision Fund 2. First came &#36;7.5 billion in April and then another &#36;22.5 billion in December. SoftBank’s share of that transaction comes to &#36;30 billion.
+
+The initial commitment in the headlines went up to &#36;40 billion and included other investors. That difference matters when calculating how much group money depends on the fortunes of a single company. If the same investor takes part in another round, one also has to check whether the new figure refers to the latest payment, the whole round or all capital supplied since inception.
+
+The [1 October 2026 announcement](https://group.softbank/en/news/press/20261001) covers all three levels. The final payment was &#36;10 billion. It completed an additional &#36;30 billion investment. The group reported cumulative investment of &#36;64.6 billion and an ownership interest of roughly 13%. The &#36;10 billion is already inside both larger figures. Adding the three would inflate the position.
+
+The same release reports the cancellation of &#36;10 billion still available under a bridge facility. The amount happens to match the final payment. Cancelling capacity that was never drawn reduces what can be borrowed under that agreement. To reconstruct cash movements I would follow the loans actually drawn and repaid on their respective dates.
+
+The [group’s half-year report](https://group.softbank/en/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf#page=7) lets us reconcile those movements. It drew &#36;10 billion from the bridge in April and again in July and had repaid both drawings by 15 September. For October’s investment it used proceeds from foreign currency notes issued in September. The investor kept its exposure to OpenAI while changing how it funded it.
+
+The [preceding page](https://group.softbank/en/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf#page=6) also records an August draw of &#36;10 billion under an agreement using OpenAI shares held by the fund. Its stated purpose covers general corporate needs. Allocating those proceeds to the October purchase as well would duplicate financing the group has already identified. To assess liquidity I would separate the asset bought, collateral provided and use of loan proceeds.
+
+A sensitivity test gives the figures some scale. On a constant &#36;10 billion balance, an extra percentage point of interest costs &#36;100 million a year before hedging. That is an illustration of financing cost. Contracted rates, repayment dates and the currency generating cash determine the actual cost. Hours saved by the operator’s agents belong in a separate calculation.
+
+Now imagine a SoftBank Corp. agent cuts the time to handle a return by a third. The change could improve the operator’s margin even if OpenAI’s valuation falls that quarter. The reverse can happen too. Judging the fund investment requires the value of its stake and the terms on which it can sell. Renewing the agent requires following the case until the customer receives a refund.
+
 ## What repetition achieved
 
 According to [project team member Aina Ota](https://www.softbank.jp/en/sbnews/entry/20251217_01), the organisers were unsure how staff would react to the target of a hundred agents. SoftBank provided courses, seminars and department support. Employees shared their creations on internal channels. Seeing what a colleague had made gave others a starting point.
@@ -41,6 +59,14 @@ According to [project team member Aina Ota](https://www.softbank.jp/en/sbnews/en
 The September 2025 survey drew 9,207 responses. Nearly 90% reported a better understanding of generative AI. About 80% could see a clear use in their future work. Both questions measure people’s perceptions. Neither gives the percentage of agents that remained active.
 
 {{ include_html("snippets/analisis-de-empresas/apac/softbank-group/encuesta.html", anim_shell="on") }}
+
+### What remains after the survey
+
+The September responses support a case for the exercise as a training programme. A useful test would be to bring back a sample of beginners and give them a task different from the one they practised. I would ask them to spot an outdated source, decide which output needs review and show someone else how to fix it. An employee may have learned all three skills despite retiring every agent they built.
+
+I would include people who stopped building halfway through the summer. If only those in the final demonstration return, we miss the shop with no usable source document and the team that already had a good tool. Both accounts matter when the company estimates what it will cost to repeat the programme in another division.
+
+I would isolate time spent meeting the hundred-agent target after a person already knew how to solve the task. I would record those hours as additional training cost. Knowing which attempt first produced a solution another team kept would help decide whether the next challenge needs a hundred prototypes or more time testing the best one with new users.
 
 ## The subsidiary that ran the exercise
 
@@ -54,6 +80,16 @@ In [his July 2025 SoftBank World presentation](https://www.softbank.jp/en/sbnews
 
 A report saving five minutes a day but requiring a forty-minute weekly review costs an extra fifteen minutes in a five-day week. If one review covers five teams previously drafting independent copies, the 125 minutes released leave 85 available. Before multiplying the saving I would verify that each team had stopped producing its own version.
 
+### Taking a prototype to a customer
+
+The [November 2025 launch of SB OAI Japan](https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251105_02/) added a sales channel. The joint venture presented Crystal intelligence as a combination of OpenAI products and implementation and integration services. Inside the operator, an employee can ask a colleague what a column means. Outside, documenting that answer, adapting it to the customer’s system and maintaining it become part of the cost of serving the contract.
+
+In February 2026, [SoftBank said it was validating Frontier](https://www.softbank.jp/en/corp/news/press/sbkk/2026/20260206_01/) internally. The interesting step is the move from consulting a document to coordinating actions across departments. A sales summary may get a region name wrong and need an edit. If the next agent uses that name to allocate commissions, the same error calls for a review of payments.
+
+In July the operator added a specialist route by becoming [Sierra’s exclusive partner in Japan](https://www.softbank.jp/en/corp/news/press/sbkk/2026/20260714_01/). Its customer service offering includes follow-up actions such as processing returns. For a buyer that already has document access sorted out, that final action can justify choosing a specialist solution even if a broader tool writes an equally good answer.
+
+I would ask both sales teams to price the same return with a common exception. The product arrives opened and a previous approval needs checking before a refund. I would compare days to the first correct transaction, how many systems the customer must change and the cost of changing the return policy six months later.
+
 ## A test for the second user
 
 In his [2026 integrated report message](https://www.softbank.jp/en/corp/ir/documents/integrated_reports/fy2026/miyakawa/), Junichi Miyakawa described plans to connect agents inside businesses through Crystal intelligence. Before connecting them I would test something simple. Can a different team use an agent’s work without its creator sitting beside them?
@@ -62,9 +98,23 @@ In his [2026 integrated report message](https://www.softbank.jp/en/corp/ir/docum
 
 Consider an agent that drafts the weekly sales report. For four weeks I would count the reports another team accepts first time and the minutes it spends correcting the rest. One agent delivering four usable reports tells us more about a change in habits than a hundred tried only once.
 
+In the following log, agent 03 works for its author every week. Agent 06 has fallen out of use and 05 has helped someone else just once. All three can have exactly one entry in the summer inventory. Deciding which ones to support requires another unit of measurement.
+
+{{ include_html("snippets/analisis-de-empresas/apac/softbank-group/decision.html", anim_shell="on") }}
+
+Requiring three weeks of use by another team leaves two agents. Agent 01 joined someone else’s routine in the last two weeks, so I would give it time to demonstrate continuity. Agent 03 could be an excellent personal tool. Counting those two alike when estimating demand for a shared service would change how the budget gets allocated.
+
 ## The agent inherited by a colleague
 
 A recurring report described by [Keyence](https://www.keyence.com/ss/products/software/rk/resources/case-studies/phillipstube.jsp) suggests a test for the summer agents. Authors know the folder name, month-end exception and whom to ask about missing columns. A second employee gets only what the author documented. The gap measures part of the cost of turning individual initiative into an internal service.
+
+### How a rival defines a resolved session
+
+[Microsoft Copilot Studio documentation](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/agent-business-value-metrics-reference) distinguishes sessions ending with user confirmation from those where the agent’s logic treats a matter as resolved when the user stops replying. Both can contribute to the resolution rate. The distinction helps a manager comparing a SoftBank implementation against a tool the company already uses.
+
+Suppose a hundred enquiries produce eighty recorded resolutions, fifty confirmed and thirty inferred. An order review finds that twelve inferred cases went back to the phone to finish the same request. If the remaining sixty-eight check out, a bill of 80,000 yen goes from 1,000 to about 1,176 yen per resolution. The difference comes from following customers across channels.
+
+I would apply the same rule to the sales report. The receiving team would identify the version used at the meeting and cells it had to correct. If it received the file and rebuilt the whole sheet, I would log delivery and charge the repair time to service cost. An automatic confirmation email would still be useful evidence of technical delivery.
 
 ## What catalogue maintenance costs
 
@@ -74,10 +124,24 @@ A central directory can spare the next team building an almost identical agent. 
 
 Five hundred reuses leave 1.2 million yen. If adapting each copy takes an hour at 3,000 yen, another 1.5 million is spent. The directory needs to reduce adaptation work or focus on builds costlier to repeat.
 
+The initial 1.2 million yen surplus spread over five hundred uses leaves at most 2,400 yen per adaptation. At the assumed hourly rate that buys 48 minutes. The catalogue owner now has a concrete task. Give a new team the instructions, observe which step costs the most time and see whether a permissions template brings preparation below the limit.
+
+If each copy takes half an hour to prepare, total adaptation cost falls to 750,000 yen, leaving 450,000 for contingencies and profit. An update requiring twenty minutes on each of five hundred installations would consume another 500,000. In that case a central version with only local business fields open to change makes sense.
+
+A shared version concentrates potential damage too. If an update treats a return as a sale, every report could be affected at once. I would reserve part of the budget to try each change with two teams using different accounting rules, measure discrepancies and keep a previous version each service owner can restore.
+
 ## The department transfer test
 
 When creators transfer, I would check who receives alerts and can correct the source. The process owner would accept handover through a test run. If it depends on personal permissions, I would withdraw the shared entry until that dependency is resolved.
 
+On transfer day I would remove the creator’s access to the former department’s folder and observe a supervised run. Failure would reveal a dependency previously hidden. A seemingly perfect result also deserves review if the agent still reads documents its new owner could never consult. I would check the origin of each figure and its recipient before resuming the daily schedule.
+
+For a return I would separate permission to look up an order, prepare a proposal and release the money. An agent can help with the first two while the company reserves the third for a person. To test handover I would submit the same fictional case twice and check for a single authorisation and one refund in the test ledger.
+
 ## What survives deleting a copy
 
 Deleting ten duplicates can be good news if everyone learned to specify the task and uses one maintained version. I would repeat the survey months later with an observable work exercise and separate acquired skill from recurring savings.
+
+After a quarter I would choose among three paths for the prototypes. Where a task changes weekly, keep the tool with its author and budget for training. Where several teams accept the same output with few corrections, fund shared maintenance. Where every new user needs to rebuild sources and rules, put the lessons in a guide and retire the copy.
+
+The strongest commercial signal would come from outside SoftBank. I would look for a customer that completed a first year, upgraded its systems and renewed after counting the hours spent supervising the service. If a second deployment also costs less than the first, the summer will have left something transferable that the operator can sell again.

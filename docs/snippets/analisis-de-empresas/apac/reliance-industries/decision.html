@@ -1,0 +1,42 @@
+<div class="reliance-industries-decision" data-demo="reliance-industries-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.reliance-industries-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.cross {display:grid;grid-template-columns:1.28fr 1fr 1fr;gap:.32rem;align-items:stretch;text-align:center;margin:1rem 0;font-size:.81rem}
+.cross span,.cross b {display:grid;place-items:center;padding:.5rem .1rem}
+.cross b {font-size:1.3rem;background:var(--bg)}
+.cross b.dual {border:3px solid var(--b)}
+.cross span {line-height:1.3}
+.outside {font-size:.92rem;display:block}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .reliance-industries-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Dos decisiones para cien abonados</h3>
+<p>Ochenta mantienen la línea y treinta pagan por la IA tras la oferta. Cambia cuántos conservan ambas y observa quién se marcha.</p>
+<fieldset><legend>Conservan ambas</legend>
+<label><input type="radio" name="reliance-industries-decision" value="0" checked><span>10</span></label>
+<label><input type="radio" name="reliance-industries-decision" value="1"><span>20</span></label>
+<label><input type="radio" name="reliance-industries-decision" value="2"><span>30</span></label>
+<div class="case case0"><div class="cross"><span></span><span>Pagan IA</span><span>Dejan IA</span><span>Siguen en Jio</span><b class="dual">10</b><b>70</b><span>Dejan Jio</span><b>20</b><b>0</b></div>
+<b class="outside">20 de los 30 clientes de pago de IA dejan Jio.</b></div>
+<div class="case case1"><div class="cross"><span></span><span>Pagan IA</span><span>Dejan IA</span><span>Siguen en Jio</span><b class="dual">20</b><b>60</b><span>Dejan Jio</span><b>10</b><b>10</b></div>
+<b class="outside">10 de los 30 clientes de pago de IA dejan Jio.</b></div>
+<div class="case case2"><div class="cross"><span></span><span>Pagan IA</span><span>Dejan IA</span><span>Siguen en Jio</span><b class="dual">30</b><b>50</b><span>Dejan Jio</span><b>0</b><b>20</b></div>
+<b class="outside">0 de los 30 clientes de pago de IA dejan Jio.</b></div>
+</fieldset>
+<p class="source">Simulación de 5sigmas. Cada persona aparece una vez. La compra de IA puede hacerse por otro canal.</p></div>

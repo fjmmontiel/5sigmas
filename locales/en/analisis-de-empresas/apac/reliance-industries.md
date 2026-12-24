@@ -32,6 +32,22 @@ Deducting ₹100,244 crore in goods and services tax recovered leaves ₹1,075,6
 
 {{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/grupo.html", anim_shell="on") }}
 
+### The investment behind the offer
+
+In the [quarter to September 2026](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=3), Reliance reported capital expenditure of 38,153 crore rupees, or 381.53 billion rupees. The group cites oil-to-chemicals, new energy projects and infrastructure and distribution for consumer businesses among the main uses. This is spending by a company capable of expanding a refinery and internet coverage at the same time.
+
+[Reliance’s capital expenditure table](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=1) excludes spectrum and shows 144,271 crore rupees for the year to March. The [annual cash flow statement](https://www.ril.com/ar2025-26/pdf/07_RIL_IAR_2025-26_Consolidated_22-05-26.pdf#page=19) groups equipment, spectrum and other intangibles in an outflow of 122,916 crore, against 139,967 the previous year. To understand cash paid I would follow the second series and check payment schedules. To track the investment measure used by management I would retain the first.
+
+The digital business and the company housing the platforms also have different boundaries. [Jio Platforms’ accounts](https://www.ril.com/ar2025-26/pdf/07_RIL_IAR_2025-26_Consolidated_22-05-26.pdf#page=105) record operating revenue of 146,885 crore for the same year. That leaves a gap of 3,080 crore against the digital segment’s 149,965. Before calculating margins on the Google bundle I would match the contract and revenue to the entity recording the cost.
+
+For an operator starting to sell third-party services, the treatment of commissions matters as much as volume. If a hypothetical subscriber pays a hundred rupees and the operator keeps ten for distribution, treating the full hundred as its own income makes the distribution activity look ten times as large. We would need to know who sets the price and bears responsibility for delivery before assigning the sale.
+
+An identifiable asset is a useful starting point for tracing AI spending. At the [June 2026 shareholder meeting](https://www.ril.com/sites/default/files/reports/Chairmans-Statement-at-49th-RILAGM.pdf#page=5), management described bringing NVIDIA GB300 processors into operation at Jamnagar. It compared their inference capacity with more than 75,000 H100s. That equivalence estimates work the fleet could perform. Treating it as a physical inventory of H100 chips would distort any budget built from unit prices.
+
+Another business has an identified buyer. The [June agreement with Meta](https://www.ril.com/sites/default/files/2026-06/SE_10062026.pdf#page=2) calls for development of a 168-megawatt data centre within two years, with scope to expand and capacity leased to Meta. For the group that raises questions about construction cost, power and handover timing. A customer activating Gemini in MyJio is making a decision under a different agreement.
+
+Adding the retail price of complimentary subscriptions to the estimated construction cost would mix two markets and two units. For leasing I would request megawatts delivered and billed each quarter and payments to suppliers. For the promotion I would ask what Reliance owes per line per month of service. The cited documents leave that second rate open.
+
 ## The storefront already on the phone
 
 In the quarter ended March 2026 Jio had more than 524 million subscribers. Reliance reported average monthly data usage of 42.3 GB per user. Annual revenue from operations in the digital business reached ₹149,965 crore, up 14.2% on the previous year. [Annual digital services review](https://www.ril.com/ar2025-26/digital-services.html).
@@ -39,6 +55,16 @@ In the quarter ended March 2026 Jio had more than 524 million subscribers. Relia
 {{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/digital.html", anim_shell="on") }}
 
 The appeal to Google is easy to imagine. A customer who already opens MyJio can discover Gemini without searching for an AI application. The original offer also included expanded access to NotebookLM and two terabytes of storage. For some customers the ability to keep backing up photos may matter as much as asking a model questions. [Services in the announcement](https://blog.google/intl/en-in/company-news/partnering-with-reliance-to-bring-the-best-of-google-ai-to-more-people-across-india/).
+
+### What has changed since March
+
+The [September operating table](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=6) shows 542.4 million customers, up from 524.4 million in March. Monthly data use per customer rose from 42.3 to 44.2 GB over that interval. Comparing with the same quarter a year earlier, monthly average revenue per user went from 211.4 to 218.8 rupees and monthly churn fell from 1.9% to 1.6%.
+
+It is tempting to credit Google with part of those thirty basis points. Yet churn was already 1.6% in the June quarter and the same table discusses fixed broadband promotions affecting average revenue. A network steadily adding households is also changing the type of relationship it has with each customer.
+
+I would separate someone with a single prepaid SIM from a family that just took home broadband and put several lines on one bill. The family may stay because changing the whole installation is costly. A comparison with too many families among Gemini activations will credit the tool for retention partly secured by the home connection.
+
+The scale of the numbers is a clue. The monthly benefit value of 1,950 rupees is almost nine times September’s average monthly revenue per user. The first is a retail value for an eligible user and the second an average across the customer base. The way the partners split costs is critical to the economics of the promotion.
 
 ## Subscribers, activations and regular users
 
@@ -52,6 +78,14 @@ Suppose a thousand lines qualify. Four hundred activate the offer and a hundred 
 
 Consider two customers using all eighteen months. One has renewed the same plan for two years. The other would have chosen a plan costing one hundred rupees less each month without the offer. Hypothetical incremental revenue for the latter is 1,800 rupees before costs. For the former I would seek evidence of avoided cancellation. Without it, adding the subscription value to phone revenue would double count the assumed benefit.
 
+### The February change in eligibility
+
+The [offer terms](https://www.jio.com/jcms/en-in/jio-google-gemini-terms-and-conditions/) cover unlimited 5G plans starting at 349 rupees. They also describe a temporary extension from 11 February 2026 to plans with 1.5 GB per day starting at 299 rupees for people over 18. That second route changes who can take part. To reconstruct the outcome I would keep the version of the terms each subscriber saw on the day of enrolment.
+
+Imagine a customer on 299 rupees who was about to move up to 349 for the benefit. The extension lets that customer stay put. Jio gains an activation and may prevent a cancellation, but it may also lose an upgrade the earlier terms would have generated. To estimate the net effect I would follow customers already close to switching tariffs separately.
+
+The extension lets us study the days around the change. I would compare newly eligible subscribers with those whose eligibility held steady. First I would check for similar trends over several recharge cycles and whether a discount, a coverage rollout or a handset price change coincided with the difference.
+
 ## Month nineteen has two bills
 
 Someone might stay with Jio and drop the AI subscription. Someone else might switch networks and keep paying for the tool. To separate the two effects I would follow groups by activation date and compare mobile renewals with those of similar customers before they were offered the bundle. Tenure and data usage matter. People who take the offer might already be the heaviest phone users.
@@ -60,9 +94,25 @@ Someone might stay with Jio and drop the AI subscription. Someone else might swi
 
 With ten extra renewals per thousand lines, the next figure would be the margin on those ten lines against the cost of offering the bundle to all thousand. How much of that margin lasts if what customers value most is room for their photos?
 
+The contract explains what happens when the benefit ends. The promotional subscription [does not renew automatically](https://www.jio.com/jcms/en-in/jio-google-gemini-terms-and-conditions/) and the customer can buy a paid subscription through the company. For someone activating on 30 October 2025 and receiving the full eighteen months, expiry would fall in April 2027. At the research cut-off that decision still lay ahead.
+
+The chart explores what we would know if the two companies reported renewals separately. Jio retains eighty lines in every case and thirty people pay for AI. The sales team needs to find out how many of those thirty it can still reach inside the app before deciding whether to negotiate another joint campaign.
+
+{{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/decision.html", anim_shell="on") }}
+
+At one extreme twenty AI buyers have left the operator. At the other, all paying users stay with Jio. Mobile revenue might differ little between the two while the opportunity to sell another service within MyJio changes substantially. Even in the favourable case we still have to establish how many would have stayed without the promotion.
+
 ## The subscriber already paying for data
 
 At [Jio Platforms](https://myjiostatic.cdn.jio.com/cms/assets/iv3/Jio%20Platforms%20Limited%20-%20DRHP.pdf#page=192) the issue is when an area runs out of network capacity. Reliance’s promotion adds a commercial decision. Two subscribers can activate the same offer yet incur different costs if one uses home broadband at night and the other mobile data at peak time. Consolidated billing is unlikely to reveal the difference.
+
+### Airtel’s head start
+
+On [17 July 2025, Bharti Airtel](https://www.airtel.in/press-release/07-2025/airtel-partners-with-perplexity-powers-every-single-of-its-360mn-customers-with-perplexity-pro/) introduced a free twelve-month Perplexity Pro subscription for its 360 million customers. Under that timetable someone taking it up at launch could already have made a decision at the end of the free year in July 2026. Jio’s equivalent milestone for its earliest eighteen-month sign-ups is still several months away.
+
+Airtel’s design offers a distribution benchmark. Announcing the offer across the base makes it easier to estimate how many people reach the enrolment screen. Jio links continued access to selected recharges and may persuade users to choose a higher tariff while the incentive lasts. That selection makes it harder to separate appetite for AI from demand for data.
+
+I would compare each person’s first full billing cycle after expiry. I would match customers with similar recharge frequency and data use before the announcement and ask about storage use on Jio. If storage explains retention, a cheaper future offer focused on extra space might deliver a similar result for the operator.
 
 ## What an extra renewal earns
 
@@ -72,10 +122,24 @@ I would follow customers from first eligibility, including those never activatin
 
 At 26,000 renewals the surplus is 540,000 rupees. If higher network costs cut net contribution to 60, the requirement rises to 30,000. Activation counts can stay unchanged through that shift in profitability.
 
+The example implies a campaign cost of 1.8 million rupees and a contribution of 90 per renewal in the starting case. Twenty thousand incremental renewals cover the investment on those terms. If there are one hundred thousand activations and each needs ten more rupees of support than expected, cost rises to 2.8 million. The new threshold is 31,112 whole renewals.
+
+In negotiations with the partner I would compare three hypothetical ways to pay for the incentive. A fee per eligible line exposes Jio to the cost of people who never try it. A fee per activation reduces that risk but leaves the cost of people opening the app once. A monthly active-user fee concentrates the bill on regulars, exactly the customers most worth keeping.
+
+One way to choose is to price two months of historical activity under all three rules, including an exam month and a holiday month. If students use the tool much more during exams, a fixed fee can protect the budget from the spike. The sales lead would need to know whether those students renew after term before paying for a full year.
+
 ## Two companies looking at one cancellation
 
 I would ask partnerships to separate mobile plan retention from AI service retention. Customers can drop the tool and stay with Jio. I would record displayed renewal terms and charges reaching support. Confusion about who bills next month can absorb some retention gains.
 
+A phone line and a Google account may belong to different family members. A parent might pay for the line while a daughter uses the storage to study. Reconciliation needs eligibility, start and end dates and the subscription status the partner can confirm. The contents of a school document have no place in that settlement.
+
+Before expiry I would test the notice with someone who wants to keep the phone service and drop the tool. They should understand which part ends, what happens to files under Google’s prevailing terms and where to take a disputed charge. I would measure contacts required to resolve the case when both companies are involved.
+
 ## Separating novelty from habit
 
 Within each enrolment month I would compare repeated use in months three, twelve and eighteen with subsequent renewal. If use falls early but churn stays low, I would first check whether another plan benefit was renewed.
+
+If incremental renewals cluster before expiry and the customer immediately returns to the cheaper plan, I would value the campaign as a temporary tariff upgrade. If the customer keeps the plan and buys AI separately, I would ask the partner what margin distributing that subscription earns before extending the agreement. If the customer takes AI to another network, Google will have gained a customer with a different economic outcome for Jio.
+
+The tougher test will come after the first ordinary bill. I would follow three full recharges to distinguish an automatic habit from a lasting change. The signal to repeat the campaign would be enough additional margin within comparable customer groups to pay for the benefit, network and service each group needed.

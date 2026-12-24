@@ -1,0 +1,40 @@
+<div class="mercado-libre-decision" data-demo="mercado-libre-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.mercado-libre-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.slips {display:flex;gap:.45rem;margin:1rem 0;text-align:center;line-height:1.35;font-size:.81rem}
+.slips div {flex:1;background:var(--bg);border-bottom:3px dashed var(--b);padding:.6rem .1rem}
+.slips b {font-size:1.4rem;display:block;margin:.5rem auto}
+.bill {display:flex;justify-content:space-between;border-top:1px solid currentColor;padding:.45rem 0}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .mercado-libre-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Where ten orders came from</h3>
+<p>Shop A gains ten orders for the red brand. Choose what those shoppers would have done without the ad.</p>
+<fieldset><legend>Without the ad</legend>
+<label><input type="radio" name="mercado-libre-decision" value="0" checked><span>Shop B</span></label>
+<label><input type="radio" name="mercado-libre-decision" value="1"><span>Other brand</span></label>
+<label><input type="radio" name="mercado-libre-decision" value="2"><span>No purchase</span></label>
+<div class="case case0"><div class="slips"><div>Shop A<b>+10</b>Red</div><div>Shop B<b>−10</b>Red</div><div>Shop C<b>0</b>Blue</div></div>
+<div class="bill">Red brand<b>0</b></div><div class="bill">Entire marketplace<b>0</b></div></div>
+<div class="case case1"><div class="slips"><div>Shop A<b>+10</b>Red</div><div>Shop B<b>0</b>Red</div><div>Shop C<b>−10</b>Blue</div></div>
+<div class="bill">Red brand<b>+10</b></div><div class="bill">Entire marketplace<b>0</b></div></div>
+<div class="case case2"><div class="slips"><div>Shop A<b>+10</b>Red</div><div>Shop B<b>0</b>Red</div><div>Shop C<b>0</b>Blue</div></div>
+<div class="bill">Red brand<b>+10</b></div><div class="bill">Entire marketplace<b>+10</b></div></div>
+</fieldset>
+<p class="source">5sigmas assumption. Each person makes at most one purchase. Figures show changes in orders.</p></div>

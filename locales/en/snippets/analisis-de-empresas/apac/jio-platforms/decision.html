@@ -1,0 +1,48 @@
+<div class="jio-platforms-decision" data-demo="jio-platforms-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.jio-platforms-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.surge {display:flex;position:relative;align-items:end;gap:3px;height:9rem;margin:1.6rem 0 .4rem;background:var(--bg)}
+.surge i {flex:1;background:var(--a)}
+.surge::after {position:absolute;content:"";bottom:5rem;left:0;right:0;border-bottom:2px dashed var(--ink);filter:drop-shadow(0 1px var(--paper))}
+.surge i.hot {background:linear-gradient(to top,var(--a) 5rem,var(--c) 5rem)}
+.bounds {display:flex;justify-content:space-between;font-size:.81rem;margin-bottom:.6rem}
+.fault {display:block;margin-top:.4rem;font-size:.95rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .jio-platforms-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>A quiet-looking quarter of an hour</h3>
+<p>Average demand is always 80 units a minute. Each column represents one minute and the line marks the limit of 100. Change how tightly the departures cluster.</p>
+<fieldset><legend>Crowd departure</legend>
+<label><input type="radio" name="jio-platforms-decision" value="0" checked><span>Steady</span></label>
+<label><input type="radio" name="jio-platforms-decision" value="1"><span>Five minutes</span></label>
+<label><input type="radio" name="jio-platforms-decision" value="2"><span>Three minutes</span></label>
+<div class="case case0"><div class="surge" aria-hidden="true"><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i><i class="ok" style="height:4rem"></i></div>
+<div class="bounds"><span>Min 1</span><span>Min 15</span></div>
+<span>80 every minute.</span>
+<b class="fault">0 units beyond capacity.</b></div>
+<div class="case case1"><div class="surge" aria-hidden="true"><i class="ok" style="height:2.5rem"></i><i class="ok" style="height:2.5rem"></i><i class="ok" style="height:2.5rem"></i><i class="ok" style="height:2.5rem"></i><i class="ok" style="height:2.5rem"></i><i class="hot" style="height:7rem"></i><i class="hot" style="height:7rem"></i><i class="hot" style="height:7rem"></i><i class="hot" style="height:7rem"></i><i class="hot" style="height:7rem"></i><i class="ok" style="height:2.5rem"></i><i class="ok" style="height:2.5rem"></i><i class="ok" style="height:2.5rem"></i><i class="ok" style="height:2.5rem"></i><i class="ok" style="height:2.5rem"></i></div>
+<div class="bounds"><span>Min 1</span><span>Min 15</span></div>
+<span>5 minutes at 140 and 10 at 50.</span>
+<b class="fault">200 units beyond capacity.</b></div>
+<div class="case case2"><div class="surge" aria-hidden="true"><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i><i class="hot" style="height:8rem"></i><i class="hot" style="height:8rem"></i><i class="hot" style="height:8rem"></i><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i><i class="ok" style="height:3rem"></i></div>
+<div class="bounds"><span>Min 1</span><span>Min 15</span></div>
+<span>3 minutes at 160 and 12 at 60.</span>
+<b class="fault">180 units beyond capacity.</b></div>
+</fieldset>
+<p class="source">5sigmas simulation with no queue or retries. The area above the line is demand exceeding capacity in that minute.</p></div>

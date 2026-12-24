@@ -32,6 +32,16 @@ A grower can harvest more fruit and earn less if neighbouring farms all pick in 
 
 Consider two farms with identical monthly output. One ships every Monday. The other ships everything in the final week. With standing weekly orders, the latter could run short before the peak and then pay to dispose of fruit. Picking dates become a commercial variable.
 
+### Funding the agriculture initiative
+
+In August 2021 Pinduoduo’s board [approved putting a ten-billion-yuan initiative to shareholders](https://investor.pddholdings.com/static-files/8a90afbc-1d6c-4b8c-8a18-3e3dd8a3b5a5#page=8). The proposal would allocate profit from the second quarter of 2021 and subsequent profits until the commitment was met. Its aims included widening access to digital tools and developing agricultural technology. The strawberry contest had ended the previous year.
+
+When reporting [fourth-quarter 2021 results](https://investor.pddholdings.com/static-files/5c1b2f96-6bd5-4aad-aa08-7aa808d48a4b#page=5), management said it would again allocate quarterly profit to the initiative as it had in the two preceding quarters. Several steps lie between allocating profit and paying for an installation. I would look for awarded contracts, payments to suppliers and equipment received by cooperatives. The announcement dates the funding without assigning an arbitrary share to each greenhouse.
+
+In the [September 2026 financial disclosure](https://investor.pddholdings.com/static-files/2b3289de-9876-41df-81df-57c9a6d60859#page=12), group R&D expense for the first nine months rose from 11.50 billion to 14.04 billion yuan, up 22.1%. The third quarter accounted for 5.06 billion against 4.33 billion a year earlier. Both figures cover research across PDD. The accounts leave spending on agricultural AI undisclosed.
+
+There is a way to find out which costs remain affordable after the competition. I would ask the winner who paid to replace the first failed sensor, how long the replacement took and how many neighboring farms bought full-price maintenance. A demonstration that relies on free support from a university team needs a different distribution strategy from one a local service company can install.
+
 ## Who promises to buy the fruit
 
 In [Duo Duo Orchard](https://investor.pddholdings.com/corporate-blog/duo-duo-orchard-brings-fun-mobile-shopping), users tended a virtual tree and could receive real fruit. Pinduoduo says pooled orders let it buy directly from growers and share forecasts so they could delay picking. This second use of AI changes the value of the first. The greenhouse suggests a picking date. The store can find someone willing to receive the box on that date.
@@ -39,6 +49,14 @@ In [Duo Duo Orchard](https://investor.pddholdings.com/corporate-blog/duo-duo-orc
 The platform knows when a promotion ends and how many rewards are close to redemption. A cooperative with only order history could mistake that spike for a lasting preference for a variety. If it expands acreage and the campaign ends, the farm bears the surplus.
 
 I would split each forecast into kilos reserved at an agreed price, expressions of interest and fruit for rewards. I would follow the order through to settlement with the grower. A full-price sale and a box paid for out of the acquisition budget could earn the farm the same money and leave PDD with opposite outcomes.
+
+### When the reward ripens before the fruit
+
+In Pinduoduo’s mango example a user received six pieces of fruit three days after being told her virtual crop was ripe. The fruit came from a nine-thousand-kilogram order. A platform that can see how many virtual trees are approaching a reward has a demand signal a farmer is unlikely to get by watching wholesale market sales.
+
+The platform itself influences that calendar. Changing the reward for an activity in the app could move thousands of redemptions forward and make a sound forecast obsolete overnight. When evaluating the fruit buying team I would keep the promotion rules in force when it closed each order. Farmers need to know which changes the platform will pay for after confirming volume.
+
+A cooperative could offer a lower price for the first thousand guaranteed kilos and a higher rate for quantities confirmed only hours in advance. The supplement would pay for reserving labor and transport. I would compare that contract with selling the whole harvest to a wholesaler who accepts different sizes. A lower price can win once second-grade fruit is included.
 
 ## Between the camera and the valve
 
@@ -52,6 +70,12 @@ A blocked emitter changes the diagnosis. A longer watering cycle could soak neig
 
 To isolate the algorithm’s contribution I would compare beds with the same equipment, cultivar and planting date. Some would use rules agreed with the grower and others would follow the model. Each arm needs a separate irrigation circuit. A shared valve would carry a treatment decision into the control beds.
 
+### What gets lost on another farm
+
+A fixed camera can show the same plants every day. That history is useful until a supervisor moves a diseased tray during the morning inspection. If the record identifies only the position, the system could read the healthy replacement as a spectacular recovery. I would link measurements to trays and log removals before comparing yields.
+
+I would also keep the weight of fruit rejected at the farm. A system can increase the number of strawberries reaching harvest color on Friday while raising the amount that spoils before Monday delivery. For the second cycle I would ask the evaluation lab to receive one sample at picking and another after traveling the actual distribution route.
+
 ## Two experiments in one bed
 
 [FAO China’s material for the March 2022 meeting](https://assets.e-agriculture.fao.org/public/blog-post/Webinar%20on%20Smart%20Agriculture%20in%20China%20by%20FAO%20China%20and%20Pinduoduo%20%28Invitation%29.pdf#page=1) reports both competition averages. FAO served as technical adviser. Finding the percentages there helps trace the original comparison, but treating them as a second independent harvest would count the evidence twice.
@@ -59,6 +83,10 @@ To isolate the algorithm’s contribution I would compare beds with the same equ
 To separate growing better from selling better, I would first split beds between conventional irrigation and algorithmic assistance. Within each harvest I would divide similar grades between the usual outlet and scheduled delivery. I would tag the boxes before the buyer picks favourites and keep rejected boxes in their original group.
 
 If both kinds of bed earn more when the buyer changes, I would start by negotiating distribution. If only assisted crops improve and only with booked delivery, I would price the equipment together with a pickup commitment. Selling it separately to a grower using the wholesale market would extend a promise the trial never tested.
+
+The sales trial requires agreement on who grades the crates. If the higher payer can pick the best ones before allocation, a revenue gap can appear even when both channels offer the same price per grade. A third party could grade and number the crates without knowing the intended buyer. On receipt, each buyer would attach a separate assessment to the same number.
+
+A month later there would be a record of disagreements. If the cooperative sells fruit as first grade and the distributor downgrades it after transport, I would compare pickup times and conditions on arrival. Paying for an algorithm that grows more uniform fruit offers little relief if crates from one area consistently wait longer at the dock.
 
 ## How much can disappear between weighing and payment?
 
@@ -76,11 +104,29 @@ Useful life can decide the purchase. Six cycles with no residual value imply a f
 
 {{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/precio.html", anim_shell="on") }}
 
+### Same share sold, two grades
+
+{{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/decision.html", anim_shell="on") }}
+
+The break-even point is 275 kilos of first-grade fruit. If all four hundred kilos sold were second grade they would contribute 1,600 yuan. Another 2,200 would be needed to cover costs. Moving one kilo up to first grade adds eight yuan, so 275 kilos have to move up. If the buyer settles by whole fifty-kilo crates, six first-grade crates are needed.
+
+With six crates the farm has two hundred yuan left after recovering the cycle’s share of equipment cost. A one-yuan reduction per kilo on first-grade fruit cuts contribution by three hundred. The farm slips into a loss with the same harvest and sales volume. Locking in a price on part of the crop changes what the grower can pay for the installation.
+
+The destination of downgraded fruit is negotiable too. With a second buyer offering four yuan in contribution, dropping a first-grade crate to second costs four hundred yuan. If disposal is the only outlet the loss is six hundred before collection costs. A cooperative with two channels can afford more variation in harvest quality.
+
 ## The cost of holding a box overnight
 
 {{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/contraste-economico.html", anim_shell="on") }}
 
 The grower has to decide before final spoilage is known. With a 150-yuan gain in the best case and a 150-yuan loss in the worst, both equally likely, waiting has zero expected value relative to selling today. A minimum purchase guarantee could be worth more than a further tenth of a point in forecast accuracy.
+
+### What a contest scored on profit can teach
+
+In the [second Wageningen Autonomous Greenhouse Challenge](https://edepot.wur.nl/526347#page=1), net profit on six months of cherry tomatoes accounted for half the score. The winning team earned €6.86 per square meter against the growers’ reference of €3.10. The shared figure of 6.86 with the Chinese strawberry competition is coincidental. One measured fruit in kilograms and the other calculated profit per area.
+
+The team closest to the reference earned €3.19 per square meter. Its nine-cent advantage leaves little room for support costs omitted from the competition. The gap between the top two was sixty cents. For a farm choosing a vendor, knowing the next best alternative changes the maximum price it would pay the winner.
+
+In the [2024 edition](https://www.wur.nl/en/news/winner-4th-autonomous-greenhouse-challenge-announced), Wageningen used dwarf tomatoes harvested in one go. Choosing when to pick required recognizing how many fruits were ripe. A heavy plant could still carry many green tomatoes. For Pinduoduo that distinction fits a specific commercial obligation, telling the distributor how many crates can ship tomorrow at the quality promised to customers.
 
 ## Repeating the test in another season
 
@@ -92,6 +138,14 @@ I would also log each manual override and the reason for it. If the farm needs t
 
 **My purchasing decision.** If simple rules match the model’s margin with fewer hours of supervision, I would keep the sensors and valves. I would pay for prediction once the advantage survives a different operator, a change of season and a deduction for every box that went unsold.
 
+The [2024 lettuce contest documented by FAO](https://www.fao.org/china/news/detail/Outstanding-Young-Farmers-Compete-in-Vertical-Agriculture-Arena-Achieving-Multiple-Breakthroughs/en) provides an energy benchmark. Teams converted twenty-foot containers. The winning team achieved 0.33 kilos per square meter per day and energy use of 12.25 kWh per kilo. We can calculate price sensitivity without applying that consumption to strawberries or assuming another city will have the contest’s electricity rate.
+
+Each 0.10 yuan increase in the price of a kWh would add 1.225 yuan to the cost of a kilo of lettuce produced at that intensity. With 80% sold, the increase per paid kilo would be around 1.53 yuan. That difference makes it worth asking whether energy was divided by the weight harvested in the container or by the amount buyers accepted.
+
+When buying a second module I would keep two quotes. One would charge a fixed maintenance price per cycle and the other a share of the incremental margin settled by the cooperative. In the latter the vendor shares poor forecast risk but also takes exposure to electricity and transport prices. I would agree up front which prices stay fixed when calculating payment.
+
 ## The last decision before picking
 
 I would leave the farm manager in charge of picking early if refrigeration fails. The cooperative would record time, temperature, available buyer and alternative price. At settlement I would review with the platform who received the alert and when rerouting was still possible. If the order was lost because the truck had already left, the next investment should make it possible to reschedule pickup in time.
+
+At the end of the second harvest I would report separately what the farm received, what the platform spent on rewards and what ordinary fruit sales contributed. If shoppers buy the same variety again after the promotion ends, there is a reason to plant it again. If demand vanishes with the giveaways, next season’s contract will need to specify who funds the incentive.

@@ -34,6 +34,18 @@ The [results summary](https://assets.airtel.in/static-assets/cms/investor/docs/q
 
 {{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/india.html", anim_shell="on") }}
 
+### The price of keeping a line
+
+In the [quarter to September 2026](https://assets.airtel.in/static-assets/cms/investor/docs/quarterly_results/2026-27/Q2/Press-Release.pdf#page=1), average monthly mobile revenue per user in India reached 271 rupees, up from 256 a year earlier. The quarter added a net 1.2 million postpaid customers. A customer moving up to a higher tariff lifts the average even if a warning hardly ever appears on their phone.
+
+I would start the retention calculation with each person’s existing tariff. If a family keeps an additional line for six months, using the 271 average suggests 1,626 rupees in revenue. Family discounts and service costs can leave much less margin. The next question is whether the family planned to leave before learning about the protection.
+
+The same release puts quarterly group capital expenditure at 12,467 crore rupees, including 9,908 crore in India. A crore is ten million rupees. Airtel separately identifies 2,826 crore invested in land to expand data centres in the country. The land has a defined purpose, though future capacity could end up serving many products.
+
+To cost Fraud Alert I would ask the product team for computing usage attributable to the feature, translation upkeep, quality checks and support requests it generates. Dividing the entire Indian network budget by warning count would charge the tool for carrying calls and data that Airtel would have to handle anyway.
+
+On a shared network I would also distinguish the cost of the next warning from the cost of round-the-clock availability. The first can be tiny while the second includes on-call staff and spare infrastructure. To assess expansion into a new area I would use the first alongside local work. For a full service renewal I would include both.
+
 ## What changed from a spam warning
 
 In its [spam identifier terms](https://www.airtel.in/mobile/terms-conditions/spamidentifer), Airtel explains that it analyses network signals, including sender behaviour patterns, to flag a call or message as possible spam. The person sees the warning as the communication comes in.
@@ -41,6 +53,16 @@ In its [spam identifier terms](https://www.airtel.in/mobile/terms-conditions/spa
 Fraud Alert adds a second decision during the conversation. Shashwat Sharma, Airtel’s India chief executive, explained in the [February announcement](https://www.airtel.in/press-release/02-2026/airtel-launches-new-ai-powered-protection-from-frauds-caused-by-otp-leakages/) that the company was making the change within the network. The feature was already live in Haryana. The announced rollout to remaining customers covered the following two weeks. Actual coverage needs separate confirmation.
 
 {{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/alcance.html", anim_shell="on") }}
+
+### Three interventions at different moments
+
+The [September 2024 launch](https://www.airtel.in/press-release/09-2024/airtel-cracks-down-on-spam-launches-indias-first-ai-powered-network-solution-for-spam-detection) focused on flagging suspicious calls and messages from the network. In its [December review](https://www.airtel.in/press-release/12-2024/airtel-releases-spam-report-that-analyses-the-trends-observed-on-its-network-since-the-launch-of-its-spam-solution), Airtel counted eight billion calls and 800 million text messages flagged over two and a half months. One recipient can account for many observations. Measuring personal reach requires grouping them by recipient and period.
+
+In [May 2025](https://www.airtel.in/press-release/05-2025/airtel-launches-fraud-detection-solution-a-first-in-the-world/) the company introduced another intervention to block malicious sites reached through different channels. A customer can see a call label and still pick up. For a blocked site, the questions are whether the page warranted blocking and how long a legitimate business affected by a mistake took to regain access.
+
+In its [2025–26 management review](https://www.airtel.in/airtel-annual-report-2025-26/files/pdfs/Management-Discussion-And-Analysis.pdf#page=27), Airtel cites over 48.3 billion calls identified as spam and 320,000 fraudulent links blocked over a year. It also describes spam alerts in nine Indian languages. I would use that experience to choose languages for testing the new banking message. Each version needs its own comprehension check.
+
+A warning when a code arrives introduces a third unit of observation. One call can contain several messages and a transaction can require another attempt. Counting each warning separately and assigning the purchase amount to each one can make a single purchase of a hundred rupees look like several losses prevented. The impact calculation should settle once per transaction.
 
 ## When saving a number changes the call
 
@@ -50,6 +72,16 @@ The first commercial trial would use test handsets and prearranged calls. I woul
 
 For a carrier there is a second hypothesis. A bundled feature can retain customers even if they never need it. I would measure churn in comparable cohorts before and after the commercial announcement and compare it with observed usage. If retention changes at announcement but barely shifts after the first alert, I would examine the value of perceived coverage.
 
+### The probability that matters when picking up
+
+Suppose a controlled trial shows the system warns in nine out of ten dangerous situations and makes a mistake in one out of a hundred ordinary ones. How much confidence should someone place in a warning they have just seen? We still need the mix of situations reaching the system. The example holds detector quality steady while changing the population.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/decision.html", anim_shell="on") }}
+
+With a hundred risky situations there are ninety justified warnings and ninety-nine unnecessary ones. A little under half of messages correspond to genuine risk. With eight hundred, almost nine out of ten warnings are relevant. Eighty risky situations also go unnoticed, eight times as many as in the first case. The recipient experience improves while the amount of risk left unaddressed grows.
+
+I would sample both warnings and situations without warnings to estimate the two kinds of error. I would retain each group’s weight when reconstructing the estimate. Asking only people who call customer service overrepresents unresolved problems and makes it hard to estimate how many ordinary transactions finished smoothly.
+
 ## Thirty people who choose to wait
 
 Imagine a hundred people receive the warning and thirty decide to wait. We know that 30% delayed delivery. To estimate losses prevented we need to know which transactions were fraudulent, how many would have gone through without the warning and what happened after the call.
@@ -58,9 +90,31 @@ Imagine a hundred people receive the warning and thirty decide to wait. We know 
 
 I would compare periods with similar transaction volumes and enough follow-up for claims to arrive. I would track confirmed losses per thousand transactions separately from the delay added to legitimate payments. An increase in alerts raises two possibilities. Is the network detecting more risky situations or interrupting more ordinary conversations?
 
+A bank may later confirm a transaction is disputed, some money has been recovered or the customer recognises the payment. I would set a common period for updating each case. A complaint opened yesterday should not enter as a final loss alongside one from the prior quarter with a decision and a recovery amount.
+
+I would use actual regional launch dates to compare trends with similar areas getting the feature later. First I would check for comparable trends in complaints, mobile banking activity and tariff changes. If deployment started where fraud had risen most, some subsequent decline could reflect a return to ordinary levels.
+
 ## Who knows why someone called
 
 On the voice channel at [Agricultural Bank of China](https://www.abchina.com.cn/en/investor-relations/performance-reports/annual-reports/202603/P020260423652699711023.pdf#page=73), the customer is already contacting the bank. In the call that concerns Airtel, someone may be talking to a third party while receiving a genuine bank message. The carrier sees a coincidence the sender may miss. The bank knows whether the transaction went through. Neither party alone can measure all the effects of the pause.
+
+### What Vodafone Idea sees before pickup
+
+[Vodafone Idea’s Vi Protect](https://www.myvi.in/spam-protection) includes suspicious message identification and a voice warning combining models with user feedback. In comparing operators I would test three moments separately. Check what information the person understands before picking up, what they remember during the conversation and what help is available if they subsequently want to review an unfamiliar transaction.
+
+For a fair comparison I would use the same test scenes, languages, handsets and share of ordinary calls. A label at the start has the advantage of potentially preventing an unwanted conversation. A later warning has more context but competes for attention with the person already speaking. Designers can observe that difference without collecting real conversations.
+
+The [Indian telecom regulator](https://www.trai.gov.in/complain-or-report-against-ucc) distinguishes a complaint from a report helping identify patterns in its unsolicited commercial communications process. This classification helps interpret spam trends. A banking loss needs a separate record. If an interface change makes unwanted contact easier to report, reports may rise even while financial harm falls.
+
+### Who would sign the contract
+
+Airtel has a precedent in business services. In an [Airtel IQ case study](https://www.airtel.in/b2b/insights/case-studies/one-of-indias-leading-private-bank-partners-with-airtel-iq-spamshield-to-protect-its-customers-from-fraud/), the operator describes work with a private Indian bank that wanted customers to distinguish its messages from imitations. The case outlines how origin is checked and the business notified. The bank remains anonymous and the figures needed to calculate service returns are missing.
+
+A contract of that kind starts with a relationship with the institution sending a message. Fraud Alert intervenes when someone receives a code during a conversation. Even a genuine bank message can reach a person who needs time to check what they are authorising. The first service’s buyer can measure how many communications are identified correctly and still be unsure whether the second decision improved.
+
+In the [same September quarter](https://assets.airtel.in/static-assets/cms/investor/docs/quarterly_results/2026-27/Q2/Press-Release.pdf#page=2), Airtel Business grew 11.4% year on year. The operator also deployed 497 towers and added Apple services to postpaid offers. These are three routes to growth or retention, with different buyers and budgets. I would request identifiable revenue from protection contracts before attributing any of the business division’s growth to this product.
+
+The bank’s incentive also depends on network reach. An institution with customers spread across three operators might prefer to pay for cases resolved across all three. Airtel could offer an initial trial limited to its subscribers and then compare results with similar transactions at the same bank outside its network. I would track changes in the mix of the two populations separately.
 
 ## The value of one fewer complaint
 
@@ -70,10 +124,24 @@ Before crediting the carrier with an entire avoided loss I would calculate the w
 
 Preventing 600 complaints pays for the campaign. If 200 of the 700 return as questions about the alert and take just as long, savings fall to 75,000 rupees. A partnership with banks would make sense if they can document additional loss reductions among the same users.
 
+In the example, the campaign costs 90,000 rupees and handling an ordinary complaint costs 150. If each question about a warning takes half as long, two hundred questions put the equivalent of a hundred complaints back on the team. Of seven hundred initially avoided, the net saving is six hundred. The programme breaks even at that point before any retention benefit.
+
+The bank negotiation changes when funds are recovered. Suppose confirmed losses in a comparable group fall by 200,000 rupees and half that amount used to be recovered. At an unchanged recovery rate the reduction in net loss would be 100,000. We would need to know how much customers and the bank each bore before allocating service cost.
+
+To assess the agreement I would review high-value cases separately. A single large transaction can reverse monthly results in a small area. I would report the number of people affected and the loss distribution alongside the total. That separates a widespread improvement from a month that happened to lack an exceptional case.
+
 ## When the warning loses its novelty
 
 I would separate the first alert from the fifth. Product staff would see by cohort, without inspecting codes, how many people ended the call and how many repeated the request. If repeats cluster among frequent recipients, I would review the criteria with support before expanding coverage.
 
+I would give each team a distinct review. Product would check that options are easy to tell apart on screen and that the message makes sense in the selected language. Support would track recurring questions and time to resolution. The bank would settle cases in its own environment. For joint analysis I would request period and group results aggregated over enough transactions.
+
+If fewer people choose to wait after several warnings, I would return to test cases. Users may recognise the message and complete ordinary purchases sooner. They may also have grown used to dismissing it unread. I would ask a sample to explain the decision in their own words instead of inferring understanding from speed.
+
 ## The cost of arriving late
 
 A warning read after the action can still appear as delivered in network statistics. I would measure event order in consented tests with simulated transactions and different handsets. If delivery is timely but display lags, the next task belongs to the mobile experience team.
+
+I would expand if confirmed bank cases decline, ordinary transactions still complete and cost per person protected is sustainable. If support contacts fall while banking losses barely change, I would value operating savings separately. If delays concentrate in one language or device, I would prioritise fixing that experience before extending coverage.
+
+After a year I would ask for a simple series. Per hundred thousand comparable transactions, how many ended in a confirmed loss, how many people had to repeat a legitimate step and how long did service take to resume? The pause in this story earns its place if it changes the first figure at reasonable cost in the other two.

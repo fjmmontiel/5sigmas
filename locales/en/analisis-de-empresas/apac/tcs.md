@@ -32,17 +32,55 @@ Multiplying quarterly sales by four gives 30.568 billion. Dividing 3.1 by 30.568
 
 The March figure is a threshold. Subtracting 2.3 from 3.1 gives 0.8 billion, but the reported starting point exceeded 2.3. Those headlines do not establish an exact difference of 0.8 billion. Both amounts describe vendor revenue. Measuring TCS’s own AI investment would require identifying the resources spent building and running those services.
 
+### Three stories behind &#36;3.1 billion
+
+A quarter of &#36;3.1 billion is &#36;775 million. This reconstruction asks how much a company would have to bill each quarter to sustain that pace for a year. We still need to know whether TCS uses the full quarter, the last month or a combination of contracts to calculate the metric. The exercise below therefore holds the exit figure constant and varies the preceding months.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tcs/decision.html", anim_shell="on") }}
+
+The first and third paths differ by &#36;1.35 billion in cumulative sales. The risk of hiring also changes. On the first path, the team could end the year with a backlog. On the third, it may still be paying for capacity it needed nine months earlier. The final quarter alone makes the two situations look almost identical.
+
+On the [October earnings call](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Management%20Commentary/Transcript%20of%20the%20Q2%202026-27%20Earnings%20Conference%20Call%20held%20on%20Oct%208%2C%202026.pdf#page=21), the finance chief described margins on AI business as well above the corporate average. Turning that observation into incremental profit requires the earlier revenue from the same project and the common costs previously allocated to it. Relabelling an already profitable service lifts the new group’s average without moving consolidated earnings.
+
+### Where Accenture draws the line
+
+In its [2025 annual report](https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/home/annual-report-2025.pdf#page=5), Accenture reported &#36;2.7 billion in revenue and &#36;5.9 billion in bookings related to advanced AI. Its definition excluded data, classical AI and the use of AI to deliver its own services. That distinction is especially useful when a consultant uses an assistant to finish work a customer commissioned years ago.
+
+Under that definition the consultant’s productivity gain could show up in margin even with zero AI sales. At TCS I would request three rows covering the same customer accounts. I would separate projects delivering a model, data preparation and managed services where the provider changes tools. A fourth column would record each company’s classification rule.
+
+Timing creates another difference. Accenture was reporting revenue from a completed year and deals potentially spanning several years. TCS describes a later pace. Subtracting &#36;2.7 billion from &#36;3.1 billion would suggest a &#36;400 million lead that may disappear once dates, duration and included services line up.
+
 ## When a contract becomes revenue
 
 [TCS’s revenue recognition note](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q4/IFRS/Consolidated%2C%20Audited%20-%20USD.pdf#page=34) describes several schedules. Time and materials work may use units delivered, effort or transactions processed. For certain fixed-price support services where the obligation is to stand ready, the company spreads revenue over the service period. For other fixed-price contracts it uses costs incurred to measure progress.
 
 That changes how to read a multiyear announcement. A migration can concentrate engineering at the start and leave a steady support fee thereafter. If the first quarter includes migration, repeating it four times in a spreadsheet assumes the customer will migrate again or three others will take its place. I would request implementation revenue, renewals and work that disappears after delivery separately.
 
+### How much money reached HyperVault
+
+Data centres offer a more precise sequence. In [November 2025](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-secures-1bn-investment-from-tpg-accelerate-ai-data-center-business-hypervault), TCS and TPG announced combined commitments of up to 180 billion rupees over several years to HyperVault, the AI infrastructure business. The financing design combined capital from the two partners with debt. The parent’s accounts offer a way to check how far that promise had progressed.
+
+The [parent company note for March 2026](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q4/IND%20AS/Standalone.pdf#page=15) sets out up to 91.8 billion rupees for TCS and 88.2 billion for TPG. By then TCS had invested 2.08 billion in equity shares and compulsorily convertible preference shares. That was about 2.3% of its own maximum commitment. This March snapshot leaves subsequent contributions open.
+
+The difference between funding to date and the ceiling does not create an immediate 89.72 billion rupee invoice. Financing the next building depends on the terms of each tranche, bank lending and the share of future capacity backed by a paying customer. A delay by that customer can change the schedule while the initial headline figure stays the same.
+
+The [September consolidated cash flow statement](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/IFRS/Extracts%20from%20Consolidated%2C%20Unaudited%20-%20INR.pdf#page=5) records six-month payments of 19.26 billion rupees for property, plant and equipment and 1.07 billion for intangibles. A year earlier the amounts were 18.68 billion and 1.37 billion. The total rose by 280 million rupees. These are two specific group lines, with payments for rights of use shown separately.
+
+Adding the subsidiary share subscription to those purchases would mix internal financing with the final use of cash. The parent can supply funds in March and the subsidiary pay a builder in June. To estimate physical AI spending I would seek certified construction progress and delivered equipment by project, reconciled with consolidated statements and payment dates.
+
+In September, [HyperVault announced](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-hypervault-establish-large-scale-ai-data-center-campus-telangana) it had secured 264 acres in Hyderabad for a campus of up to one gigawatt. In October management explained it would plan capacity additions as contracts arrived and estimated eighteen to twenty-four months before revenue began. Land availability, a power reservation and a paying tenant occupy different points in that cycle.
+
 ## How automation changes the incentive
 
 {{ include_html("snippets/analisis-de-empresas/apac/tcs/contraste-economico.html", anim_shell="on") }}
 
 In the example, saving minutes cuts the provider’s billings when it continues charging by time. To recover the original $6,000 contribution at $4.50 a case, it would have to handle at least 1,334 whole enquiries in the same period. If the buyer hired it specifically to reduce calls, both companies have reason to discuss pricing before expansion.
+
+### When the fee rewards a call that never happens
+
+A utility could instead buy resolution across the whole billing cycle. For example, on spotting an impossible reading, the provider raises a flag before billing and gets the meter checked. Under a per-call fee, preventive work eliminates the revenue from that call. Paying per account served changes the provider’s economics.
+
+I would add one condition. At a fixed fee per account the provider could also make money by restricting complaint channels. I would link part of payment to a correct balance on the following bill and access to a human agent. I would check both with a sample of customers who never called, including those who abandoned the form.
 
 ## Inside an energy retailer’s engagement
 
@@ -56,15 +94,29 @@ This illustrates the classification problem. If one invoice covers a data migrat
 
 {{ include_html("snippets/analisis-de-empresas/apac/tcs/contrato.html", anim_shell="on") }}
 
+I would trace a sample of those operations from the meter reading. Some feed straight into the bill, some arrive late and a few produce a discrepancy that requires examining the history. On the first path I would measure computing cost per record. On the last I would track the time a specialist spends deciding how much the household owes.
+
+To allocate the value of an improvement I would select two groups of accounts on the same billing software version and meter type. In one, the adviser would receive a model-generated explanation of the anomaly. In the other, the usual data would remain on display. The comparison then focuses on the change actually being sold to the customer.
+
+If a wrongly recorded time caused the anomaly, fixing the data feed may suffice. A fee for avoided incidents should recognise that fix once and document its reach. Monthly payment for detecting the same defect would give the supplier a financial reason to keep it alive.
+
 ## A separate investment by the same customer
 
 In June 2024 [AGL announced its agreement with Kaluza](https://www.agl.com.au/about-agl/news-centre/2024/june/strategic-partnership-and-equity-investment-in-kaluza). It estimated implementation costs of about AUD 300 million for the residential and small-business solution in its retail transformation over four financial years from FY2024. It also announced an equity investment of about AUD 150 million in Kaluza. The latter buys a stake. The former pays for implementation. Neither establishes TCS AI revenue.
 
 That history matters for attribution. If new billing software corrects duplicate readings before an enquiry arrives, the assistant will receive fewer hard cases. I would compare customers already on the same platform and tariff, separating migration dates from assistant activation. Otherwise two vendors could each claim the reduction in calls.
 
+In its [August 2026 results](https://www.agl.com.au/about-agl/news-centre/2026/august/fy26-results-announcement-and-fy27-guidance), AGL said Kaluza’s ENGIE deal had taken the platform’s worldwide base above 25 million contracted meters. For AGL as a shareholder, a larger base could spread development costs across more customers. For its Australian service team, the global count says little about how many local bills have gone through the new system.
+
+That dual interest changes the assessment. If the platform wins customers abroad, AGL’s stake could appreciate despite a delayed local migration. AGL could also cut Australian incidents during a year of heavy Kaluza spending. I would review the return on the stake and the cost per migrated account in separate meetings.
+
 ## Who closes a meter discrepancy
 
 I would give the utility the final say over balance changes. The provider would leave a reproducible calculation with the reading received, current tariff and rule version. A reconciliation team would then check the promised credit against the next statement. Only then would I include the case in the variable service fee.
+
+Before letting the assistant recommend an amount, I would store both original readings, the tariff applicable on each date and any estimate used to cover missing data. A second person should be able to repeat the calculation without consulting the generated explanation. If the paths disagree, I would halt automatic adjustment and show the adviser where the discrepancy arose.
+
+I would also check the other side of error. Overcautious responses can send hundreds of correct bills for review and delay help for households facing genuine problems. During the pilot I would report waiting times for the slowest tenth of corrections and amounts still disputed during that wait. Both measures would set an operating limit on automation.
 
 ## The bill that comes back to support
 
@@ -80,6 +132,14 @@ At 30 dollars per support hour, 800 minutes represent 400 dollars of monthly cap
 
 For renewal I would ask for cost per resolved enquiry after the next billing cycle. I would separate tariff changes, missing readings and billing errors, comparing customers with similar problems. The supplier’s annualised sales can grow while the buyer keeps paying to handle the same questions. In that case I would revisit pricing and resolution incentives before adding another model.
 
+We can locate the point at which the project starts losing money. If the licence and supervision together cost &#36;250 a month, covering them requires 500 minutes at the example hourly rate. From the original 3,200 minutes that leaves 2,700 for repeat calls. At twelve minutes each, exactly 225 fit before savings disappear.
+
+At two hundred repeat calls the surplus is &#36;150. At 250 the loss is the same amount. That is little room when a tariff update requires explaining the same change to thousands of households. I would keep staff in reserve during the first bill under new prices and compare the actual cost of cover with the penalty it avoids.
+
 ## What I would look for next quarter
 
 I would follow customers from initial implementation through first renewal. Growing annualised revenue alongside fewer hours per case, steady margins and renewals without unusual discounts would support scalability. If every quarter requires replacing just-completed projects, I would value the portfolio on its ability to win new contracts and the cost of winning them.
+
+In services I would allocate more teams to AI if AI projects renew at higher margins and customers keep some savings after paying the licence fee. If annualised revenue rises while total sales to those customers fall, I would check how much traditional work the new offering displaced and what happened to the people freed up.
+
+For infrastructure I would ask for different evidence. I would track capital contributions, contracts triggering each construction phase and months until the first payment. If the centres fill slowly, financing costs can rise even as consultants report better margins. Combined returns depend on the two activities generating enough cash to cover the capital each requires.

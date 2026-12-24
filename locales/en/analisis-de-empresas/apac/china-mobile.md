@@ -32,6 +32,14 @@ Operating revenue rose 0.9% to RMB 1,050.187 billion in 2025 from RMB 1,040.759 
 
 {{ include_html("snippets/analisis-de-empresas/apac/china-mobile/escala.html", anim_shell="on") }}
 
+### What moves the average
+
+One way to understand the group’s trajectory is to look at the [first quarter of 2026](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0420/2026042001454.pdf#page=3). Operating revenue reached 266.5 billion yuan, up 1% year on year. Revenue from principal businesses fell 1.1% to 219.9 billion. Other business revenue grew 12.7% to 46.6 billion. The same release contains two different stories about growth.
+
+In the comparable quarter of 2025 the gap between total and principal revenue was 41.4 billion. Other businesses therefore added roughly 5.2 billion while principal businesses lost about 2.5 billion. The net increase of 2.7 billion masks that offset. To value a service that prevents fibre cancellations I would first identify recurring revenue from those lines within the main business.
+
+Return to the household in the opening scene. If it switches from a paid router to one bundled into its tariff, device revenue can fall while retention rises. If it adds a second mobile line while awaiting repairs, household connections grow despite the fault. I would keep histories by service and by address to measure quality.
+
 ## How much revenue does the assistant earn?
 
 One row stands out in China Mobile’s operating data. Lingxi, its AI assistant, went from about 24 million monthly active customers in 2024 to about 117 million in 2025. The table reports the audience in hundreds of millions, rounded to two decimal places. [Operating data](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042300752.pdf#page=24).
@@ -42,6 +50,22 @@ The group booked RMB 90.8 billion in AI services revenue, up 5.3% on 2024. Divid
 
 Spreading that money across Lingxi users would assign some of a corporate buyer’s industrial software bill to an individual. Monthly revenue per Lingxi user would require product revenue and average users over the same period. We also do not know whether the tool used by the telephone agent in our example runs on Lingxi.
 
+### What the operator spent and what it expects to invest
+
+The operator reported [164 billion yuan of capital expenditure in 2024](https://www.chinamobileltd.com/en/media/press/p250320.pdf#page=4) and [150.9 billion in 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042300752.pdf#page=26). The 13.1 billion difference is a decline of roughly 8%. For 2026 the annual report indicated around 136.6 billion. That last figure was the forecast accompanying the 2025 results and needs checking against eventual spending.
+
+The budget covers communications networks, computing capacity, AI experimentation and service improvements. In the same operating review China Mobile mentions more than 2.77 million active 5G base stations and 92.5 exaflops of intelligent computing capacity. These are different kinds of technical inventory. Allocating a share to fault summaries would require knowing capacity used when thousands of calls arrive together.
+
+In a shared network a storm can drive up fault calls just when diagnostic capacity matters most. To budget the assistant I would ask what it costs to produce a summary on a quiet afternoon and to maintain response times during a regional outage. If the second situation requires reserved resources, their price belongs in service cost despite long idle periods.
+
+### How a building’s useful life affects earnings
+
+On [20 November 2026](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112000011.pdf#page=1), China Mobile disclosed a change in estimated useful lives for certain assets. For some power support equipment the range moved from five to ten years to six to fifteen. For reinforced concrete and steel buildings it moved from thirty to fifty years. The company linked the review to usage conditions and longer contracts at data centres.
+
+Its [preliminary estimate](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112000011.pdf#page=2) was a reduction of about 1.2 billion yuan in 2026 depreciation expense. Spreading a building’s cost over more years can improve operating earnings without changing cash paid to the builder. In a year-on-year comparison I would isolate that effect before looking for savings by service teams.
+
+I would also keep the building’s life separate from that of the servers inside it. A hosting contract can keep the premises occupied for years while requiring several equipment replacements. To decide whether a service task pays its way, I would allocate reserved space, electricity and replaceable computing capacity separately.
+
 ## What the 19.2 points measure
 
 On 21 July 2025 the company launched ten service commitments. By late December it reported a 19.2 percentage point improvement in problem resolution and a 24.3 point gain in customer satisfaction. A separate paragraph says first-call resolution improved, without quantifying the change. [Programme results](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301523.pdf#page=43).
@@ -50,9 +74,19 @@ On 21 July 2025 the company launched ten service commitments. By late December i
 
 Consider the router again. If the engineer returns tomorrow and replaces a damaged cable, the fault will eventually be resolved. The customer has already made two calls. If the calls received different codes, the second might even appear as a fresh incident. An audit should check how records are linked before comparing teams.
 
-In [its 2024 report](https://www.chinamobileltd.com/sc/ir/reports/sd2024_ashare.pdf#page=34), China Mobile explained that 10080 received complaints about issues left unresolved elsewhere, including 10086 and stores. It also described using semantic recognition on call records to identify possible subscription disputes. The first channel leaves a useful trace of unresolved issues. The second may surface a disagreement before the customer decides to complain.
+In [its 2024 report](https://www.chinamobileltd.com/en/esg/sd/2024/04.pdf#page=22), China Mobile explained that 10080 received complaints about issues left unresolved elsewhere, including 10086 and stores. It also described using semantic recognition on call records to identify possible subscription disputes. The first channel leaves a useful trace of unresolved issues. The second may surface a disagreement before the customer decides to complain.
 
 That distinction changes how to read an increase in complaints. A city adopting early detection might uncover more cases during the first month. I would group cases by first incident date and count how many require the customer to intervene again within thirty days. If detections rise while those interventions fall, curtailing the search on the strength of the first month’s headline figure would be premature.
+
+### What China Telecom puts at the other end of the call
+
+The channel predates Lingxi’s recent growth. In its [2022 report](https://www.chinamobileltd.com/en/esg/sd/2022/05.pdf#page=13), China Mobile was already describing the 10086 portal with intelligent and video support. That baseline matters for cost comparisons. A new summary competes with tools and working habits that advisers have used for several years.
+
+In its [2025 sustainability report](https://www.chinatelecom-h.com/en/ir/report/esg2025.pdf#page=45), China Telecom describes combining the 10000 hotline with online and human assistance. It expanded its online service portfolio from 161 to 178 items, including enquiries about the assigned engineer. It also reports 150,000 requests handled through individual video assistance for older people with limited mobility.
+
+There is a simple explanation for fewer repeat calls. A customer opens the app and sees the technician is due within an hour. Information about the visit has improved while the connection may still be down. If a competitor displays that information, I would measure how much certainty appointment tracking adds before investing in longer summaries.
+
+Across channels I would compare time to restore the connection the household bought. Separately I would measure time the family spends repeating the story, finding the appointment or showing a router on video. Fifteen minutes of assistance can look slow on a call-centre dashboard while saving a customer a whole morning waiting at home.
 
 ## A trial on the hotline
 
@@ -64,9 +98,21 @@ Suppose 180 lines generate a second call in one group and 150 in the other. The 
 
 There is still the home visit to consider. Avoiding an unnecessary trip might justify the extra effort. How many duplicate work orders disappear, and how many households get back online sooner?
 
+The example allows 10.8 seconds per initial call. Before asking everyone to read a summary, I would try displaying it only when the system finds a recent visit awaiting confirmation. If that happens on two hundred calls and the thirty avoided repeats hold, reading time rises to 54 seconds per displayed case. The trial would have to establish that second condition.
+
+The thirty repeats also carry uncertainty. With independent groups of a thousand lines and rates of 18% and 15%, the approximate standard error of the difference is 1.66 percentage points. A normal 95% interval around three points still includes zero. I would repeat the trial across weeks and districts before budgeting that saving nationwide.
+
 ## The address where two services fail
 
-The leak reports examined by [Sabesp](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) illustrate several callers describing one event. The opposite also happens on a home network. A neighbourhood outage and a damaged router can coincide at one address. Joining both tickets by address and time could conceal an outstanding repair once the first closes.
+The annual filing by [Sabesp](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) confirms that the company uses Watson in its telephone service. Imagine several neighbors calling about the same leak. There are several reports and one incident. The opposite also happens on a home network. A neighbourhood outage and a damaged router can coincide at one address. Joining both tickets by address and time could conceal an outstanding repair once the first closes.
+
+In a home with a landline running over fibre, one broken cable can interrupt both services. Yet a faulty handset can remain unusable when internet returns. The practical decision for the technician is what to check before leaving the property. The following example keeps both requests visible even when a single repair suffices.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-mobile/decision.html", anim_shell="on") }}
+
+First confirm with the family what remains broken after each intervention. If internet returns and the landline still lacks a dial tone, the voice record keeps its original age. Starting a new one would make the problem look as though it began that afternoon and artificially shorten the resolution time the district reports.
+
+On the route I would also distinguish repairs from visits. A technician carrying both spare parts can fix two independent faults without leaving the home. Conversely one broken cable may need a first visit to locate it and a second to access the street cabinet. The rate of merged tickets tells us little about kilometres avoided.
 
 ## The cost of sending an engineer back
 
@@ -76,12 +122,24 @@ I would distinguish three diary states. Cancelling before routing frees a useful
 
 Avoiding 340 visits leaves 3,200 yuan. Forty additional trips at the same cost exhaust the gain. I would follow addresses through a billing cycle to find returns even if customers changed channel.
 
+The forty-trip threshold assumes each extra visit costs eighty yuan. If half happen at night with a 50% premium, the average cost rises to a hundred. In that case 32 returns consume the 3,200 yuan. The mix of shifts can matter as much as the system’s ability to match reports correctly.
+
+I would ask the contractor to distinguish jobs billed per intervention from full shifts. The first group offers a bill that can disappear. In the second, freeing an hour has value if another household gets help or overtime falls. I would check what filled the slot before recognising a cash saving.
+
 ## Who can split two merged tickets
 
 The area lead would keep both original identifiers and the reason for merging them. Support could reopen one without reactivating the entire outage. I would check restoration in a sample of silent households. Customers who stop calling provide the least information to the classifier.
+
+I would add a weekly review of both possible errors. Merging unrelated faults can leave a home without service. Splitting two reports of the same fault can send two people across town for one cable. The district manager needs the cost of each mistake to decide which cases pass automatically and which need a supervisor.
+
+Where a fault affects a whole building, each resident would see the status of their service and the expected time of the shared repair. Neighbours’ other details would stay out of their record. Correcting a bad association would require identifying the common job, recording why the link changed and returning the case to the responsible team.
 
 ## The coverage decision
 
 In dense neighbourhoods another home on the same street can fill the gap. On rural routes avoided mileage can matter more than minutes. I would choose the next area using cost per resolved order and distance travelled by route type.
 
 I would also keep a separate group for callers routed directly to a person. [In 2023 China Mobile already described this access for older customers on 10086](https://chinamobileltd.com/en/esg/sd/2023/05.pdf#page=4). Expanding direct access could leave the assistant with a simpler mix of enquiries. I would publish both trends alongside the combined result, keeping people who never reached automation in the calculation.
+
+I would start in districts where support can see the outcome of a visit during the call. Where the contractor sends completion information a day late, speeding up that handover might solve the opening problem on its own. I would compare that improvement with the assistant before buying computing capacity for the entire region.
+
+I would expand when families recover both services sooner and avoided trips cover the extra cost of reviewing doubtful cases. If calls fall while downtime rises, I would return closure decisions to supervisors. People waiting at home may appreciate telling their story only once, but they still need someone to get the green light back on the router.

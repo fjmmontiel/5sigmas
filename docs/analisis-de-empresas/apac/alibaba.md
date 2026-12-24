@@ -51,6 +51,14 @@ El cambio importa porque vendedor y comprador hablan idiomas distintos incluso c
 
 Kaifu Zhang, responsable entonces de búsqueda, recomendaciones e innovación en IA en los negocios de comercio electrónico del grupo, presentó el despliegue. Alibaba atribuyó a la IA una mejora de 20 puntos porcentuales en la relevancia de los resultados para consultas complejas. También comunicó más clics en determinadas recomendaciones. La nota deja sin detallar la tasa inicial y las devoluciones posteriores. [Explicación y métricas de Alibaba](https://www.alibabagroup.com/en-US/document-1915930722120499200).
 
+### Qué parte del anuncio merece confianza
+
+Una ficha puede contener un título que escribió el vendedor hace tres años, una imagen que renovó la semana pasada y opiniones de compradores que recibieron otra versión del artículo. La IA tiene una oportunidad comercial al extraer de esos comentarios información que falta en la descripción. También puede rescatar una característica que el producto dejó de tener hace meses. La fecha de cada prueba importa tanto como su procedencia.
+
+Preguntaría al vendedor qué ocurre con las opiniones cuando sustituye un proveedor. Si mantiene la página, crearía una relación entre la versión enviada y las compras que dieron lugar a cada comentario. Una reseña sobre la resistencia del cable antiguo puede orientar sobre la atención del comercio. Para recomendar el cable nuevo pediría una medición del producto que el vendedor tiene disponible hoy.
+
+El catálogo de dos mil millones de anuncios plantea una decisión sobre el coste de mantenerlos. Para los artículos que apenas se venden, verificar cada imagen a diario puede costar más que la comisión de todo el año. Priorizaría una nueva comprobación cuando cambia el proveedor, se modifica la ficha técnica o se acumulan devoluciones por un motivo que antes era infrecuente.
+
 ## Del buscador a una cesta preparada por Qwen
 
 En [una integración posterior con Taobao](https://home.alibabagroup.com/en-US/document-1991231293551017984), Alibaba abrió el catálogo a la aplicación Qwen y presentó un asistente dentro de Taobao. Según el anuncio, los usuarios en China pueden comparar productos, pedirlos y gestionar entregas durante la conversación. La cifra anterior de relevancia procede del trabajo de búsqueda. Un pedido completado por este nuevo recorrido exige medir también las decisiones que siguen a la lista de resultados.
@@ -58,6 +66,16 @@ En [una integración posterior con Taobao](https://home.alibabagroup.com/en-US/d
 Probaría una conversación donde el comprador cambia el destino del cable del coche al portátil y conserva el teléfono. Guardaría los requisitos confirmados después de cada turno y pediría a una persona distinta que reconstruya el pedido solo con la cesta preparada. Una recomendación excelente en el primer turno puede convertirse en una mala compra si nadie elimina el requisito que dejó de aplicarse.
 
 Para saber dónde invertir conservaría tres resultados por sesión. Qué variantes compatibles aparecieron, cuál entró en la cesta y cuál conservó el comprador. Si desaparecen opciones válidas antes de elegir, revisaría los atributos del índice. Si la variante cambia al pagar, dirigiría la investigación a la conexión entre la conversación y el pedido.
+
+En la [campaña del 11.11 de 2026](https://home.alibabagroup.com/en-US/document-2047546975867371520), Tmall describió la conexión del catálogo con Qwen en mayo y la posibilidad de comparar productos, probarse ropa de forma virtual y seleccionar ofertas. La empresa esperaba que participaran por primera vez unos 60.000 comerciantes. Para cada uno de ellos, una recomendación puede llegar antes de que haya suficientes compras locales como para evaluar las devoluciones del vendedor.
+
+Un comercio nuevo se enfrenta a una paradoja. Si el buscador exige muchas ventas satisfactorias para mostrar una referencia, el artículo puede quedar fuera de la página en la que conseguiría sus primeros clientes. Reservaría espacio de prueba para referencias nuevas con atributos comprobados. Mediría el tiempo hasta la primera venta conservada y el coste de atender las primeras reclamaciones antes de ampliar su exposición.
+
+### La compra que puede recordar Amazon
+
+[Amazon describe Alexa for Shopping](https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant) como una herramienta que combina el conocimiento de producto de Rufus con el historial de compra y el contexto personal de Alexa+. Permite comparar opciones, consultar hasta un año de precios y automatizar compras rutinarias. Para el cable, la información de mayor valor quizá sea una compra anterior del cargador que el viajero dejó en el coche.
+
+Pondría a prueba a los dos asistentes con un cambio que el historial no puede conocer. El comprador acaba de alquilar otro vehículo. Una buena primera pregunta comprobaría si quiere usar el cargador que compró antes o la toma integrada del coche de alquiler. El recuerdo reduce trabajo si sigue vigente. Si se aplica en silencio, puede ser la causa exacta de la devolución.
 
 ## El buscador dentro de las cuentas
 
@@ -69,6 +87,18 @@ Cloud Intelligence Group registró ingresos de 158.132 millones de yuanes, un 34
 
 {{ include_html("snippets/analisis-de-empresas/apac/alibaba/nube.html", anim_shell="on") }}
 
+### Cuánto dinero ha pasado del anuncio a las cuentas
+
+El 24 de febrero de 2025 Alibaba [anunció un mínimo de 380.000 millones de yuanes en tres años](https://home.alibabagroup.com/en-US/document-1830678592242057216) para infraestructura de nube e IA. En [Apsara 2025](https://www.alibabagroup.com/en-US/document-1911884625546838016) adelantó que pretendía superar esa cantidad. La segunda declaración modifica el alcance previsto del programa inicial. Sumar dos veces los 380.000 millones crearía una inversión que la empresa nunca planteó en esos términos.
+
+El [trimestre terminado en septiembre de 2026](https://data.alibabagroup.com/ecms-files/1532295521/22e35d48-9b82-49fa-8c85-3c2bf7b3914c/Alibaba%20Group%20Announces%20September%20Quarter%202026%20Results%20and%20Interim%20Results%20for%20the%20Six%20Months%20Ended%20September%2030%2C%202026.pdf#page=6) aporta un dato de ejecución. La inversión de capital alcanzó 50.477 millones de yuanes, frente a los 31.501 millones del mismo trimestre anterior. Alibaba relaciona el aumento con la expansión de la infraestructura de IA. Entre los factores menciona el encarecimiento de componentes, las necesidades de procesadores que anticipa para los agentes y los ciclos de compra.
+
+Dividir el gasto trimestral entre el plan inicial produciría alrededor de un 13 %. Ese cociente mezcla las inversiones del grupo durante tres meses con un programa plurianual definido para determinadas tecnologías. Para informar del avance del programa pediría la inversión acumulada desde el inicio con el mismo perímetro y las fechas de entrada en servicio. Un servidor entregado en septiembre podría empezar a atender consultas en noviembre.
+
+La [tabla de nube y capacidad de cálculo](https://data.alibabagroup.com/ecms-files/1567773279/72cd036e-23ef-47fe-a49a-12053cfb7ec1/September%20Quarter%202026%20Results.pdf#page=11) registra 60.973 millones de yuanes de ingresos en el trimestre, un 53 % más interanual. Los productos vinculados a IA sumaron 17.918 millones, equivalentes al 29,4 % de la cifra de la división. En la [conferencia de resultados](https://data.alibabagroup.com/ecms-files/1508695866/87d58f6a-5e0e-4114-a706-92716642156a/EN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf#page=6), la dirección situó el margen de EBITA ajustado de la división en el 14,5 %. Aplicar ese margen a los productos de IA exigiría conocer sus costes específicos.
+
+En hora punta, una pregunta adicional sobre el puerto del coche puede utilizar capacidad que otro cliente estaría dispuesto a pagar. De madrugada, la misma consulta podría consumir recursos que habrían quedado ociosos. Registraría la hora de cada petición y la espera hasta obtener una respuesta. La forma de repartir esa demanda puede cambiar cuánto sentido tiene procesar por adelantado las fotografías de todos los cables.
+
 ## Qué ocurre cuando vuelve el paquete
 
 Imaginemos dos grupos de mil búsquedas cada uno. Con el buscador inicial se venden 100 cables y se devuelven diez. Con el nuevo se venden 115 y vuelven 28. Hay quince ventas iniciales más y tres compras definitivas menos. Conocer la causa de la devolución cambia la decisión que tomaríamos sobre el producto.
@@ -79,9 +109,29 @@ Si el cable llega tarde, tocaría revisar la promesa de entrega. Si el enchufe n
 
 Probaría el cambio con compradores asignados al azar, el mismo inventario, precios y promociones equivalentes. Esperaría a que venciera el plazo de devolución de ambos grupos. Para las búsquedas que omiten la toma del coche, ¿compensa interrumpir al comprador una vez y preguntarle qué conector necesita?
 
+El ejemplo permite fijar de antemano una frontera para el siguiente ensayo. Para igualar los noventa cables que los primeros compradores conservaron, el segundo grupo puede devolver como máximo veinticinco de sus 115 compras. Si devuelve veinticuatro, queda una venta adicional. Es un criterio exigente cuando las tres devoluciones que separan al nuevo sistema del empate se concentran en una sola combinación de longitud y conector.
+
+Seguiría después a quienes piden una sustitución. Si una persona devuelve un cable de un metro, recibe el de dos y lo conserva, hay una compra satisfecha y dos envíos de ida. Clasificarla simplemente como devolución omite la venta que se salvó. Registrarla solo como éxito oculta el segundo porte, los días de espera y el trabajo que exigió resolver el error.
+
+### La devolución que falta en el panel
+
+Queda una objeción al recuento de compras conservadas. Un cable de ocho yuanes puede acabar en un cajón porque iniciar la devolución exige más tiempo de lo que merece el reembolso. Para estimar cuántos casos se pierden por ese motivo, enviaría a una muestra aleatoria de compradores una pregunta sobre si pudieron usar el cable para el fin previsto. Incluiría a quienes nunca contactaron con el vendedor.
+
+Supongamos que en dos grupos comparables se conservan noventa cables. En el primero ocho compradores confirman que el suyo quedó inutilizado. En el segundo solo dos dan esa respuesta. Con respuestas completas, la diferencia sería de seis usos satisfactorios entre grupos que empatan en el registro de ventas. Antes de extrapolar esa ventaja comprobaría si los compradores descontentos contestaron la encuesta con mayor frecuencia.
+
+Ese seguimiento ayudaría a interpretar una segunda compra al cabo de pocos días. Puede tratarse de alguien que quedó satisfecho y quiere otro cable para casa o de alguien que intenta corregir el error a su costa. Buscaría si la nueva compra cambió precisamente el conector del coche y conservaría ese cambio como indicio pendiente de confirmación. Premiar al modelo por ambas ventas podría enseñarle a repetir el fallo.
+
 ## Una ficha con tres vendedores
 
 El buscador industrial de [ITOCHU](https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#page=20) obliga a comparar propiedades de materiales antes de cotizar. Taobao tiene un problema parecido con las variantes. Una sola página puede anunciar tres cables de longitudes y conectores distintos. Si la IA aprende del título general y el precio corresponde a la variante más barata, la respuesta puede ser cierta para la página y falsa para lo que entra en la cesta.
+
+{{ include_html("snippets/analisis-de-empresas/apac/alibaba/decision.html", anim_shell="on") }}
+
+En el ejemplo, la foto principal podría mostrar dos conectores USB-C y el precio inicial de ocho yuanes pertenecer al cable de un metro que tiene un extremo USB-A. Quien busca dos metros y dos conectores USB-C acabará pagando diecisiete. Si la persona tiene un presupuesto de quince, la ficha debería quedar fuera de las opciones compatibles antes de que entre a comparar opiniones.
+
+Comprobaría qué pasa cuando se agota la variante de diecisiete. El asistente podría recuperar una página que mantiene todos los atributos correctos en la descripción y contiene todavía dos variantes disponibles. El dato que debe caducar es la asociación del precio y el inventario con la combinación concreta. El buscador puede conservar el resto del trabajo de lectura realizado sobre el catálogo.
+
+Una vez agotada, presentaría al comprador dos alternativas separadas. Puede recibir otro cable compatible de un segundo vendedor a un precio mayor o esperar a que vuelva a estar disponible el primero. El segundo vendedor tendrá sus propias condiciones de entrega. Conservar automáticamente la promesa del primero sería especialmente costoso si el viajero necesita el cable antes de salir de vacaciones.
 
 ## El margen de pedir una foto
 
@@ -89,14 +139,24 @@ Una alternativa es pedir una imagen del puerto del coche cuando hay dos conector
 
 {{ include_html("snippets/analisis-de-empresas/apac/alibaba/contraste-economico.html", anim_shell="on") }}
 
-De los 620 casos favorables del extremo superior, al menos 300 tendrían que ser adicionales para recuperar el desembolso. Si el procedimiento anterior ya conseguía 440, solo quedan 180 atribuibles al cambio y faltan 1 440 CNY.
+El gráfico cuenta devoluciones evitadas frente al dibujo. Si una prueba registra 620 aciertos con foto y 440 con dibujo entre compradores que de otro modo habrían devuelto el cable, la diferencia es de 180. Corresponde al primer escenario y faltan 1 440 CNY para cubrir el coste.
 
 El vendedor paga el transporte inverso en este supuesto. Si Alibaba paga el procesamiento y solo recibe una comisión por venta, tendría que demostrar que retiene compradores o que el vendedor acepta financiar parte del servicio. Sumar las dos ventajas en la cuenta de la plataforma exageraría su margen.
+
+Hay un coste que se observa antes de las devoluciones. Una parte de los compradores abandonará la página al recibir la petición de foto. Si desaparecen veinte compras que habrían dejado ocho yuanes de margen cada una, hacen falta 160 yuanes adicionales para compensarlo. Con doce yuanes ahorrados por devolución, el umbral pasa de trescientas a 314 devoluciones evitadas al redondear a unidades enteras.
+
+Limitaría la petición a casos donde el comprador ya ha visto las dos opciones y sigue sin poder elegir. La muestra será más difícil que la inicial y quizá empeore la tasa media de reconocimiento de imágenes. A cambio se reduce el número de fotos procesadas y se concentra el gasto en consultas que de otro modo quedarían sin respuesta. Evaluaría el margen sobre todos los compradores a los que se ofreció ayuda.
 
 ## Qué corregir después de la devolución
 
 Conservaría la variante seleccionada y la ficha tal como se mostraba durante el pago. El vendedor validaría el conector del producto devuelto y el equipo de búsqueda reconstruiría qué atributo había añadido la IA. Cuando el anuncio se corrige al día siguiente, auditar solo su última versión puede absolver por error a la recomendación original.
 
+Una fotografía del salpicadero puede incluir mensajes en la pantalla o datos del propietario. Ofrecería una guía para recortar el puerto antes de enviar la imagen y explicaría cuándo se borra. El vendedor necesita saber qué conector se identificó y con qué grado de duda. Para tramitar el pedido basta con que reciba la referencia que el comprador terminó confirmando.
+
+Si el usuario cambia el destino del cable en mitad de la conversación, invalidaría la recomendación anterior y conservaría solo los atributos que siguen confirmados. El historial de pruebas debería incluir cambios de opinión, compras para regalar y hogares que utilizan una misma cuenta para varios teléfonos. Son ocasiones en las que el dato más reciente de una persona puede pertenecer en realidad a otra.
+
 ## El comprador que ya conoce la referencia
 
 Probaría primero la ayuda en consultas donde falta un dato de compatibilidad. Quien vuelve a pedir exactamente el cable del mes pasado aporta una referencia más fiable que otra inferencia sobre su coche. En las recompras mediría cuánto tarda en localizar la variante anterior y qué ocurre si el vendedor la ha sustituido.
+
+La decisión de ampliar la herramienta dependería del tipo de producto. En repuestos con una incompatibilidad frecuente y comprobable, empezaría por completar la ficha y medir cuánto resuelve ese cambio por sí solo. En moda, incluso con la talla correcta, el cliente puede devolver una prenda porque no le convence el tejido. Una misma mejora en relevancia merece presupuestos distintos según lo que todavía falte por decidir en casa.

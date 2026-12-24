@@ -49,6 +49,22 @@ Al descontar 100.244 *crore* de impuesto sobre bienes y servicios recuperado, qu
 
 {{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/grupo.html", anim_shell="on") }}
 
+### La inversión que queda detrás de la oferta
+
+En el [trimestre terminado en septiembre de 2026](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=3), Reliance registró 38.153 crore de rupias de inversión de capital, unos 381.530 millones de rupias. El grupo señala entre los principales destinos la transformación de petróleo en productos químicos, los proyectos de nuevas energías y la infraestructura y distribución de los negocios de consumo. Son desembolsos de una empresa que puede ampliar a la vez una refinería y la cobertura de internet.
+
+La [tabla de capital de Reliance](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=1) excluye el espectro y da 144.271 crore de rupias para el ejercicio cerrado en marzo. En cambio, el [estado anual de flujos de caja](https://www.ril.com/ar2025-26/pdf/07_RIL_IAR_2025-26_Consolidated_22-05-26.pdf#page=19) agrupa equipos, espectro y otros intangibles en una salida de 122.916 crore, frente a los 139.967 del año anterior. Para responder cuánto se pagó seguiría la segunda serie y comprobaría los plazos de pago. Para seguir el esfuerzo inversor que comunica la dirección mantendría la primera.
+
+Tampoco encajan exactamente los límites del negocio digital y los de la sociedad que agrupa las plataformas. Las [cuentas de Jio Platforms](https://www.ril.com/ar2025-26/pdf/07_RIL_IAR_2025-26_Consolidated_22-05-26.pdf#page=105) registran 146.885 crore de ingresos de explotación para el mismo ejercicio. Frente a los 149.965 del segmento digital hay una distancia de 3.080 crore. Antes de calcular márgenes del paquete de Google haría coincidir el contrato y el ingreso con la entidad que registra el coste.
+
+Para un operador que empieza a vender servicios de terceros, el tratamiento de la comisión importa tanto como el volumen. Si en un ejemplo un abonado paga cien rupias y la operadora conserva diez por distribuir el producto, tomar cien como ingreso propio multiplica por diez el tamaño que atribuimos a la intermediación. Haría falta saber quién fija el precio y responde por la prestación antes de asignar la venta.
+
+Para buscar qué parte corresponde a la IA conviene empezar por un activo identificable. En la [junta de junio de 2026](https://www.ril.com/sites/default/files/reports/Chairmans-Statement-at-49th-RILAGM.pdf#page=5), la dirección explicó que estaba poniendo en marcha procesadores NVIDIA GB300 en Jamnagar. Comparó su capacidad de inferencia con la de más de 75.000 H100. Esa equivalencia expresa una estimación de trabajo que el conjunto podría realizar. Contarla como inventario de chips H100 distorsionaría cualquier presupuesto por unidad.
+
+Hay otro negocio con un comprador concreto. El [acuerdo con Meta de junio](https://www.ril.com/sites/default/files/2026-06/SE_10062026.pdf#page=2) contempla desarrollar un centro de datos de 168 megavatios en dos años, con posibilidad de ampliación y capacidad en alquiler para Meta. Para el grupo esa relación abre preguntas sobre el coste de construcción, la energía y el momento de entrega. Quien activa Gemini en MyJio está tomando una decisión que pertenece a otro contrato.
+
+Sumar el precio al público de las suscripciones regaladas al coste estimado de construir ese centro mezclaría dos mercados y dos unidades. Para el alquiler pediría megavatios entregados y cobrados por trimestre, además de los pagos a proveedores. Para la promoción pediría el coste que corresponde a Reliance por línea y mes de servicio. Los documentos citados dejan esa segunda tarifa abierta.
+
 ## La tienda que ya estaba en el teléfono
 
 En el trimestre que terminó en marzo de 2026, Jio superaba los 524 millones de abonados. Reliance comunicó un uso medio mensual de 42,3 GB de datos por usuario. El negocio digital alcanzó unos ingresos de explotación anuales de 149.965 *crore* de rupias, un 14,2 % más que el ejercicio anterior. [Revisión anual de servicios digitales](https://www.ril.com/ar2025-26/digital-services.html).
@@ -56,6 +72,16 @@ En el trimestre que terminó en marzo de 2026, Jio superaba los 524 millones de 
 {{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/digital.html", anim_shell="on") }}
 
 El valor para Google es fácil de imaginar. Una persona que ya entra en MyJio puede descubrir Gemini sin buscar primero una aplicación de IA. La oferta inicial incluía también acceso ampliado a NotebookLM y dos terabytes de almacenamiento. Hay clientes para los que poder seguir guardando fotos puede pesar tanto como hacer preguntas al modelo. [Servicios incluidos en el anuncio](https://blog.google/intl/en-in/company-news/partnering-with-reliance-to-bring-the-best-of-google-ai-to-more-people-across-india/).
+
+### Lo que ha cambiado desde marzo
+
+El [cuadro operativo de septiembre](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=6) ya recoge 542,4 millones de clientes, frente a los 524,4 millones de marzo. El consumo mensual por cliente sube de 42,3 a 44,2 GB en ese intervalo. Si tomamos el mismo trimestre de un año antes, el ingreso mensual medio por cliente pasa de 211,4 a 218,8 rupias y la tasa mensual de bajas cae del 1,9 % al 1,6 %.
+
+Es tentador asignar parte de esas treinta centésimas de punto a Google. Sin embargo, la tasa de bajas ya era del 1,6 % en el trimestre de junio y el propio cuadro comenta el efecto de las promociones de banda ancha fija en el ingreso medio. Una red que incorpora progresivamente a más hogares está cambiando también el tipo de relación que tiene con cada cliente.
+
+Separaría a quien tiene una única tarjeta de prepago de una familia que acaba de contratar internet para casa y reúne varias líneas en la misma factura. La segunda puede quedarse por el coste de cambiar toda la instalación. Una comparación que incluya demasiadas familias en el grupo que activó Gemini atribuirá a la herramienta parte de la permanencia que compra la conexión doméstica.
+
+La propia escala de las cifras alerta sobre su significado. Las 1.950 rupias mensuales de valoración del beneficio equivalen a casi nueve veces el ingreso medio mensual de septiembre. La primera cifra es un precio comercial para el usuario elegible y la segunda, una media de la base de clientes. Para que la promoción tenga sentido económico, el reparto de costes con el socio resulta decisivo.
 
 ## Abonados, activaciones y usuarios habituales
 
@@ -69,6 +95,14 @@ Imaginemos mil líneas elegibles. Cuatrocientas activan la oferta y cien siguen 
 
 Imaginemos dos abonados que disfrutan los dieciocho meses. Uno llevaba dos años renovando el mismo paquete. El otro habría elegido un plan cien rupias más barato sin la promoción. En el segundo caso el ingreso adicional hipotético sería de 1.800 rupias antes de costes. Para el primero buscaría evidencia de una baja evitada. Sin ella, sumarle el valor de la suscripción al ingreso telefónico duplicaría el beneficio supuesto.
 
+### El cambio de condiciones de febrero
+
+Las [condiciones de la oferta](https://www.jio.com/jcms/en-in/jio-google-gemini-terms-and-conditions/) recogen planes con 5G ilimitado desde 349 rupias. También describen una ampliación temporal desde el 11 de febrero de 2026 a planes de 1,5 GB al día desde 299 rupias para mayores de 18 años. Esa segunda puerta cambia a quién llega la promoción. Para reconstruir el resultado conservaría la versión de las condiciones que vio cada abonado el día del alta.
+
+Imaginemos que un cliente de 299 rupias estaba a punto de subir a 349 para conseguir el beneficio. La ampliación le permite quedarse donde estaba. Jio consigue una activación y puede ahorrarse una baja, pero también puede perder la subida que habría logrado con las condiciones anteriores. Para estimar el efecto neto seguiría por separado a los clientes que estaban cerca de cambiar de tarifa.
+
+La ampliación permite estudiar los días anteriores y posteriores al cambio. Compararía el comportamiento de quienes acaban de adquirir el derecho con el de clientes cuya elegibilidad permaneció estable. Primero revisaría que ambos grupos seguían tendencias parecidas durante varias recargas y que la diferencia no coincide con otra rebaja, con la llegada de cobertura o con un cambio en el precio de los terminales.
+
 ## El mes diecinueve tiene dos recibos
 
 Una persona podría mantener la línea con Jio y dejar la suscripción de IA. Otra podría cambiar de operadora y seguir pagando la herramienta. Para separar ambos efectos seguiría grupos por fecha de activación y compararía sus renovaciones móviles con las de clientes similares antes de ofrecerles el paquete. Habría que ajustar por antigüedad y consumo de datos. Quien acepta la oferta puede ser quien más utilizaba ya el teléfono.
@@ -77,9 +111,25 @@ Una persona podría mantener la línea con Jio y dejar la suscripción de IA. Ot
 
 Con diez renovaciones adicionales por cada mil líneas, el siguiente dato sería el margen de esas diez líneas frente al coste de ofrecer el paquete a las mil. ¿Cuánto de ese margen se conserva si lo que más valora el usuario es el espacio para sus fotos?
 
+El contrato aclara qué sucede al terminar el beneficio. La suscripción promocional [carece de renovación automática](https://www.jio.com/jcms/en-in/jio-google-gemini-terms-and-conditions/) y el cliente puede contratar una de pago a través de la compañía. Para una persona que activara el 30 de octubre de 2025 y disfrutara los dieciocho meses completos, el vencimiento llegaría en abril de 2027. Al cierre de este análisis esa decisión todavía pertenece al futuro.
+
+El gráfico permite ensayar qué sabríamos si ambas empresas comunicasen sus renovaciones por separado. En todos los casos Jio conserva ochenta líneas y treinta personas pagan por IA. La dirección comercial necesita averiguar cuántos de esos treinta siguen a su alcance dentro de la aplicación para decidir si le merece la pena negociar otra campaña conjunta.
+
+{{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/decision.html", anim_shell="on") }}
+
+En un extremo hay veinte compradores de IA que han abandonado la operadora. En el otro, todos los compradores siguen en Jio. Entre ambos extremos la diferencia en ingresos móviles podría ser pequeña y la oportunidad de vender otro servicio dentro de MyJio cambiaría mucho. Incluso en el caso más favorable sigue faltando averiguar cuántos se habrían quedado sin la promoción.
+
 ## El abonado que ya pagaba por los datos
 
 En [Jio Platforms](https://myjiostatic.cdn.jio.com/cms/assets/iv3/Jio%20Platforms%20Limited%20-%20DRHP.pdf#page=192) la cuestión es cuándo una zona de red se queda sin capacidad. La promoción de Reliance añade una decisión comercial. Dos abonados pueden activar el mismo beneficio y generar costes distintos si uno utiliza la red doméstica por la noche y el otro consume datos móviles en hora punta. La factura consolidada difícilmente revela esa diferencia.
+
+### La ventaja de calendario de Airtel
+
+El [17 de julio de 2025, Bharti Airtel](https://www.airtel.in/press-release/07-2025/airtel-partners-with-perplexity-powers-every-single-of-its-360mn-customers-with-perplexity-pro/) presentó una suscripción gratuita de doce meses a Perplexity Pro para sus 360 millones de clientes. El calendario de esa promoción permite que alguien que la activara al principio hubiera tomado ya una decisión al terminar el año gratuito en julio de 2026. Para Jio, el aniversario equivalente de las primeras altas a dieciocho meses todavía está a varios meses de distancia.
+
+El diseño de Airtel ofrece una referencia sobre distribución. Anunciar la oferta para toda la base facilita estimar cuánta gente llega a la pantalla de alta. Jio vincula la continuidad a determinadas recargas y puede conseguir que el usuario elija una tarifa superior mientras dura el incentivo. El precio a pagar por esa selección es que resulta más difícil separar el gusto por la IA del interés por los datos.
+
+Para comparar los resultados elegiría el primer ciclo completo de facturación posterior al vencimiento de cada persona. Emparejaría clientes con frecuencia de recarga y uso de datos parecidos antes del anuncio. También preguntaría por el uso de almacenamiento en Jio. Si ese componente explica la permanencia, una oferta futura más barata centrada en espacio adicional podría dar a la operadora un resultado parecido.
 
 ## Lo que vale una renovación adicional
 
@@ -89,10 +139,24 @@ Seguiría grupos de usuarios desde el primer mes de elegibilidad, incluidos los 
 
 Con 26.000 renovaciones quedarían 540.000 rupias. Si la aportación neta cae a 60 por mayor coste de red, se necesitan 30.000. El número de activaciones puede permanecer intacto durante ese cambio de rentabilidad.
 
+El ejemplo implica un coste de campaña de 1,8 millones de rupias y una contribución de 90 por renovación en el caso inicial. Con esas condiciones, veinte mil renovaciones adicionales cubren la inversión. Si hay cien mil activaciones y cada una exige diez rupias más por soporte de las previstas, el coste sube a 2,8 millones. El nuevo umbral es de 31.112 renovaciones enteras.
+
+Para negociar con el socio compararía tres formas hipotéticas de pagar el incentivo. Un pago por línea elegible expone a Jio al coste de quienes nunca lo prueban. Un pago por activación reduce ese riesgo y conserva el de quienes abren la aplicación una sola vez. Un pago mensual por usuario activo concentra la factura en los habituales, precisamente los que más interesa conservar.
+
+Una forma de elegir entre ellas sería liquidar dos meses de actividad histórica bajo las tres reglas, incluyendo un mes de exámenes y otro de vacaciones. Si el alumnado utiliza mucho más la herramienta durante los exámenes, una tarifa fija puede proteger el presupuesto del pico. El responsable comercial necesitaría saber si esos mismos estudiantes renuevan después del curso antes de pagar por un año completo.
+
 ## Dos empresas ante la misma baja
 
 Pediría al responsable de alianzas separar la continuidad del plan móvil de la continuidad del servicio de IA. El cliente puede cancelar la herramienta y seguir en Jio. Registraría las condiciones de renovación que vio y los cargos que llegaron a soporte. Un desacuerdo sobre quién factura el mes siguiente puede absorber parte de la mejora de permanencia.
 
+El teléfono y la cuenta de Google pueden pertenecer a personas distintas en una misma familia. Un padre puede pagar la línea y su hija utilizar el espacio para estudiar. Para conciliar la promoción bastaría registrar el derecho al beneficio, las fechas de alta y fin y el estado de la suscripción que el socio pueda confirmar. El contenido de un documento de clase carece de utilidad para esa liquidación.
+
+Antes de vencer el beneficio probaría el aviso con alguien que quiera conservar el teléfono y renunciar a la herramienta. Debería entender qué parte del servicio termina, qué ocurre con sus archivos según las condiciones vigentes de Google y dónde acudir si discrepa de un cobro. Mediría cuántos contactos hacen falta para resolver el caso cuando intervienen las dos compañías.
+
 ## Cómo distinguir novedad y hábito
 
 Dentro de cada mes de alta compararía uso recurrente en los meses tres, doce y dieciocho con la renovación posterior. Si el uso cae pronto pero las bajas siguen contenidas, comprobaría primero si se renovó otro beneficio de la tarifa.
+
+Si las renovaciones adicionales se concentran antes del vencimiento y el cliente vuelve inmediatamente al plan barato, valoraría la campaña como una mejora temporal de tarifa. Si conserva el plan y contrata la IA por separado, pediría al socio el margen que deja la distribución de esa suscripción antes de ampliar el acuerdo. Si se marcha con la IA a otra red, Google habrá ganado un cliente con una historia económica distinta para Jio.
+
+La prueba más exigente llegará después del primer recibo ordinario. Seguiría tres recargas completas para distinguir una renovación por inercia de un cambio duradero. La señal para repetir la campaña sería encontrar, dentro de los mismos tipos de cliente, margen adicional suficiente para pagar el beneficio, la red y la atención que ha necesitado cada grupo.
