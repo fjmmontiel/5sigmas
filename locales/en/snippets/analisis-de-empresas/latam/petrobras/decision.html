@@ -1,0 +1,42 @@
+<div class="petrobras-decision" data-demo="petrobras-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.petrobras-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.sea {display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:12px auto}
+.sea div {display:grid;grid-template-columns:repeat(5,1fr);gap:7px;min-width:106px;justify-items:center;border:1px solid currentColor;padding:8px;border-radius:4px}
+.sea i {width:13px;height:13px;border:1px solid currentColor;border-radius:50%}
+.sea .ok {background:var(--a);border-color:var(--a)}
+.sea div:last-child .ok {background:var(--b);border-color:var(--b)}
+.sea b {grid-column:1/-1;font-size:.73rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .petrobras-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Two visits to the same ten stations</h3>
+<p>Eight stations supply valid readings on each visit. Change the two missing on the second visit.</p>
+<fieldset><legend>Missing points on the second visit</legend>
+<label><input type="radio" name="petrobras-decision" value="0" checked><span>Same two</span></label>
+<label><input type="radio" name="petrobras-decision" value="1"><span>One in common</span></label>
+<label><input type="radio" name="petrobras-decision" value="2"><span>Different two</span></label>
+<div class="case case0"><div class="sea" aria-hidden="true"><div><b>Visit 1</b><i class="missing"></i><i class="missing"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i></div><div><b>Visit 2</b><i class="missing"></i><i class="missing"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i></div><div><b>Pairs</b><i class="missing"></i><i class="missing"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i></div></div>
+<p>8 valid pairs out of ten possible. Common coverage of 80%.</p></div>
+<div class="case case1"><div class="sea" aria-hidden="true"><div><b>Visit 1</b><i class="missing"></i><i class="missing"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i></div><div><b>Visit 2</b><i class="ok"></i><i class="missing"></i><i class="missing"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i></div><div><b>Pairs</b><i class="missing"></i><i class="missing"></i><i class="missing"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i></div></div>
+<p>7 valid pairs out of ten possible. Common coverage of 70%.</p></div>
+<div class="case case2"><div class="sea" aria-hidden="true"><div><b>Visit 1</b><i class="missing"></i><i class="missing"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i></div><div><b>Visit 2</b><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="missing"></i><i class="missing"></i></div><div><b>Pairs</b><i class="missing"></i><i class="missing"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="missing"></i><i class="missing"></i></div></div>
+<p>6 valid pairs out of ten possible. Common coverage of 60%.</p></div>
+</fieldset>
+<p class="source">Fictional network. A solid circle marks a valid point. Pairs require data on both dates.</p></div>

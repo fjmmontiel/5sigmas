@@ -1,0 +1,41 @@
+<div class="axia-energia-decision" data-demo="axia-energia-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.axia-energia-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.orders {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px auto}
+.orders div {display:grid;text-align:center;border:1px solid currentColor;border-radius:4px;overflow:hidden;padding-bottom:8px;font-size:.73rem}
+.orders b {color:var(--paper);background:var(--a);padding:4px}
+.orders b.changed {background:var(--b)}
+.orders i {font-size:1.45rem;font-weight:bold;font-style:normal}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .axia-energia-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>The amendment moving work to the eighth</h3>
+<p>All three jobs are due on the 12th. Select the sites covered by the amendment bringing the deadline forward.</p>
+<fieldset><legend>Confirmed scope</legend>
+<label><input type="radio" name="axia-energia-decision" value="0" checked><span>Draft</span></label>
+<label><input type="radio" name="axia-energia-decision" value="1"><span>B only</span></label>
+<label><input type="radio" name="axia-energia-decision" value="2"><span>All three</span></label>
+<div class="case case0"><div class="orders"><div><b class="same">A</b><i>12</i>Retained</div><div><b class="same">B</b><i>12</i>Retained</div><div><b class="same">C</b><i>12</i>Retained</div></div>
+<p>The approved calendar remains in place. One review stays open.</p></div>
+<div class="case case1"><div class="orders"><div><b class="same">A</b><i>12</i>Retained</div><div><b class="changed">B</b><i>08</i>Changed</div><div><b class="same">C</b><i>12</i>Retained</div></div>
+<p>One visit moves up four days. A and C keep their dates.</p></div>
+<div class="case case2"><div class="orders"><div><b class="changed">A</b><i>08</i>Changed</div><div><b class="changed">B</b><i>08</i>Changed</div><div><b class="changed">C</b><i>08</i>Changed</div></div>
+<p>Three visits move up four days each. Crew availability needs confirmation.</p></div>
+</fieldset>
+<p class="source">Illustrative 5Sigmas file. Scope is assumed to have been verified by the responsible team.</p></div>

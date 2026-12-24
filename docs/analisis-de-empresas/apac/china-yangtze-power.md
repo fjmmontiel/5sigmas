@@ -47,11 +47,31 @@ La empresa opera seis grandes centrales en cascada en el curso principal del Yan
 
 Sería un error multiplicar los días de inspección ahorrados por la generación media diaria de la compañía. Habría que saber qué unidades se detuvieron, si el trabajo coincidió con otra intervención y cuánta agua se podía turbinar durante ese período. Una revisión más corta puede reducir la exposición del personal sin adelantar un solo día la vuelta de una turbina.
 
+### La mitad de la investigación que queda fuera del gasto
+
+Hay una segunda cifra de investigación que cambia bastante la lectura de las cuentas. En [el desglose de I+D del informe anual](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=14), China Yangtze Power publica las cantidades en decenas de miles de yuanes. Convertidas a millones, los 1.166,89 que reconoce como gasto en el ejercicio van acompañados de otros 1.287,97 que la compañía capitalizó. El esfuerzo conjunto alcanza 2.454,86 millones de yuanes, un 2,85 % de los ingresos.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/decision.html", anim_shell="on") }}
+
+Alguien que compare dos empresas por la línea de gastos podría llegar a la conclusión de que investiga más la que reconoce todo el coste de un proyecto el primer año. En la otra, una parte puede haberse registrado en un activo cuyo coste irá pasando a resultados durante varios ejercicios. Para comparar programas pediría el gasto y las nuevas cantidades capitalizadas de cada año, conservando aparte la amortización de proyectos anteriores.
+
+En [el estado de flujos de efectivo consolidado](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=88), los pagos por adquirir o construir activos fijos, intangibles y otros activos a largo plazo fueron de 18.488 millones de yuanes en 2025 y 14.634 millones en 2024, redondeando al millón. Sumar los 2.455 millones de I+D a esos 18.488 sería arriesgado. Parte del trabajo capitalizado podría estar recogida en los pagos y hay diferencias de fecha entre reconocer una inversión y pagarla.
+
+[La nota sobre el personal investigador](https://www.cypc.com.cn/cypc/attachDir/2026/05/2026051815345898336.pdf#page=15) identifica 191 personas a tiempo completo y 1.761 con dedicación parcial. Para presupuestar una segunda campaña de inspección pediría las jornadas que aportaron los especialistas de obra civil, los operadores y el equipo que interpretó las imágenes. Contar a cada colaborador como si trabajara todo el año en el robot daría otra cifra difícil de defender. El gasto específico en IA del vehículo queda sin separar en estas cuentas.
+
 ## De un barco de obra a una flota compartida
 
 En [una crónica sobre el taller de mantenimiento](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2024081107373736858/index.html), la matriz reconstruye la historia del primer barco multifunción de la compañía. La construcción arrancó en 2013 y el proyecto llevó cinco años entre diseño, selección, pruebas y puesta a punto. Se buscaba prestar servicio a instalaciones distintas de Gezhouba y Tres Gargantas. La economía de compartir maquinaria entre centrales precede a esta generación de robots.
 
 La [descripción de la red en 2025](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2025121219323831831/index.html) abarca más de 1.800 kilómetros. El grupo también relata inspecciones de tres túneles de descarga de Xiluodu, el más largo de 1,8 kilómetros. El alcance del equipo en un túnel y el tiempo empleado en el cuenco responden a necesidades diferentes. Al valorar la flota distinguiría los accesorios que sí viajan entre instalaciones de los que hay que adaptar a cada geometría.
+
+### Qué hace falta alquilar para comprobar un robot
+
+[Un anuncio de contratación de China Three Gorges](https://eps.ctg.com.cn/cms/channel/2ywgg1/240630464.htm) permite reconstruir parte de lo que sucede antes de una demostración. La matriz buscaba apoyo de terceros para la comprobación en campo de un proyecto de detección de defectos bajo el agua en grandes presas. Entre los conceptos solicitados aparecen una grúa, transporte de contenedores, vehículos, embarcaciones y personal auxiliar para mover material y manejar cables.
+
+Hay una cifra tentadora en el pliego. El candidato debía acreditar experiencia en un contrato individual de inspección con robots submarinos de al menos 200.000 yuanes. Es una condición sobre trabajos anteriores del proveedor. Utilizarla como precio pagado por esta prueba, y mucho menos como precio de adquisición del robot de Xiluodu, cambiaría por completo el significado de la cifra.
+
+A la hora de elegir entre una flota compartida y equipos locales, separaría las partidas que viajan con la máquina de las que se pueden contratar cerca de cada presa. Si el mismo proveedor tiene que movilizar la grúa desde otra provincia en cada visita, mantener un juego de accesorios en destino puede cambiar poco. Si el transporte del contenedor obliga a esperar varios días y las demás prestaciones están disponibles allí, ese mismo juego puede desbloquear la siguiente campaña.
 
 ## Tres máquinas para superficies distintas
 
@@ -63,6 +83,16 @@ Los 300 metros describen una capacidad. Para la inspección de Xiluodu, la [cró
 
 Hay una comprobación especialmente valiosa en el historial del proyecto. En Xiangjiaba, la empresa dice que contrastó las observaciones del primer equipo con una revisión después de vaciar el recinto. Tener una superficie que más tarde puede verse en seco permite estudiar qué defectos quedaron fuera de la imagen. Esa comparación en otra central tampoco establece la tasa de error en Xiluodu.
 
+### La pared que tiene una referencia conocida
+
+En [una prueba que la matriz relató en noviembre de 2025](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/dzl_xhl/2025111310013284253/index.html), los técnicos utilizaron un bloque de hormigón de ensayo que el vehículo debía localizar bajo el agua. La crónica relata ensayos en Xin’anjiang y Baihetan y describe el uso combinado de varios sistemas de posicionamiento. La referencia de hormigón cambia la calidad de la pregunta que se puede hacer al volver a tierra. Alguien sabe de antemano qué objeto había que encontrar.
+
+Para la próxima prueba pediría que el equipo que prepara las referencias conserve las posiciones y medidas sin comunicárselas a quienes revisan los recorridos. Al terminar compararía la distancia entre la posición comunicada y la conocida, el error de medida y las referencias omitidas. Un mapa puede identificar todos los objetos y situarlos dos metros a la derecha. Otro puede localizar nueve con precisión y omitir el décimo. Ambos necesitan correcciones diferentes.
+
+En Canadá, [el instituto de investigación de Hydro-Québec cuenta que Maski forma parte de su equipo de buceo desde 2006](https://www.hydroquebec.com/innovation/en/technological-evolution/research-institute-history/). Su robot se gobierna desde una consola móvil y utiliza sonar y cámaras para reconstruir el entorno en tres dimensiones. La existencia de esa capacidad mucho antes de los modelos recientes ofrece un buen punto de comparación para valorar cuánto añade el análisis automático a un vehículo que ya se puede dirigir a distancia.
+
+Compararía las horas que necesitan dos operadores experimentados para volver al mismo punto con el mapa convencional y con una selección automática de coincidencias. Les daría recorridos de fechas distintas, con parte de las superficies cubiertas de sedimento. Si la máquina reduce el tiempo de búsqueda y el experto sigue teniendo que revisar todas las zonas difíciles, acreditaría la mejora en localización y conservaría el presupuesto de revisión técnica.
+
 ## Cuándo veinte días libres pagan otro trabajo
 
 {{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/contraste-economico.html", anim_shell="on") }}
@@ -71,17 +101,39 @@ Los días liberados tienen tres posibles destinos. El operador puede adelantar u
 
 Multiplicar veinte días por la potencia de Xiluodu y por un precio medio de electricidad supondría que toda la central permanecía parada por aquella inspección y que podía vender esa energía adicional. Harían falta el estado de cada grupo, las restricciones de agua y el despacho real. Si la máquina habría funcionado igual con buzos, el beneficio de reducir la exposición humana sigue en pie aunque el incremento de generación sea cero.
 
+### La hora de una máquina entre dieciocho
+
+[La ficha de operación de la matriz](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2026080516570572629/index.html) sitúa la potencia instalada de Xiluodu en 13,86 gigavatios. La empresa describe [dieciocho grupos entre las dos márgenes](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2026060110493127633/index.html). Si dividimos la potencia total a partes iguales obtenemos una referencia de 770 megavatios por grupo. El promedio permite construir una prueba de escala sin suponer que los dieciocho estaban detenidos ni que uno concreto funcionaba a plena carga.
+
+Supongamos que una inspección estaba en el camino que impedía devolver un solo grupo al servicio y que la nueva técnica adelanta seis horas su disponibilidad. A plena potencia de referencia, el máximo del ejemplo sería de 4.620 megavatios hora. Si durante tres de esas horas las demás máquinas podían cubrir toda la demanda y durante las otras tres quedaban 200 megavatios por atender, la entrega adicional posible se reduce a 600 megavatios hora.
+
+Falta comprobar qué habría ocurrido con el agua. Si se podía almacenar para generar la misma energía más tarde, importan la diferencia de precio entre las dos franjas y las condiciones de uso del embalse. Si el agua ya no podía aprovecharse en esa central, aparece otra pregunta para el operador de la cascada, qué unidades aguas abajo habrían aprovechado el caudal en cada escenario. Una misma descarga atraviesa más de una cuenta de resultados.
+
 ## Una línea de IA que sí se puede identificar
 
 En mayo de 2025, [China Yangtze Power presentó el trabajo de su equipo](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025052208382294936/index.html) en regresión simbólica. El [artículo en Nature Communications](https://www.nature.com/articles/s41467-025-59288-y) describe Sym-Q, un método que emplea aprendizaje por refuerzo para buscar expresiones matemáticas a partir de observaciones. Un especialista puede intervenir en la construcción de la expresión para incorporar conocimiento del fenómeno.
 
 Pensemos en una señal que aumenta con la carga de una máquina. Si solo se dispone de mediciones a media carga, dos fórmulas pueden ajustarse a ellas y dar predicciones muy distintas cerca del máximo. Reservaría observaciones de otros regímenes para comprobar cuál conserva sentido físico. La publicación demuestra investigación sobre el método. Las fuentes consultadas no vinculan Sym-Q al robot que redujo los días de inspección.
 
+### El inspector que sube en vez de sumergirse
+
+En junio de 2026, [China Yangtze Power describió otro robot en Xiluodu](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2026060110493127633/index.html). Este recorre los conductos de las líneas eléctricas aisladas en gas que llevan la energía desde las salas subterráneas hasta la superficie. La empresa habla de un desnivel próximo a 500 metros. En determinadas secciones el personal tenía que esperar a la desconexión de la línea y utilizar andamios para acceder al punto de trabajo.
+
+El operador destaca la capacidad de trepar, revisar todo el perímetro y medir espesores mediante ultrasonidos electromagnéticos. Comunica un error de 0,01 milímetros en la medición del espesor. La precisión de un instrumento en una pared metálica y la posibilidad de reconocer la misma marca en el hormigón de un cuenco inundado responden a pruebas independientes. Trasladar el número de decimales de la primera a la segunda sería una mala forma de seleccionar proveedor.
+
+Para el equipo de compras sí hay una comparación útil. En una aplicación el coste previo puede incluir montar y desmontar andamios y en la otra movilizar un equipo de buceo. Antes de calcular lo que vale interpretar las imágenes automáticamente descontaría el ahorro ya obtenido por acceder al lugar de otra manera. La prueba de IA empezaría con dos equipos que disponen de la misma máquina y los mismos instrumentos.
+
 ## Cómo volver a encontrar una marca un año después
 
 Conservaría por separado el recorrido original y el mapa interpretado. Para cada anotación pediría la referencia fija utilizada para localizarla y el margen de incertidumbre de esa posición. En una segunda visita, dos imágenes de una junta tomadas a diferente distancia pueden sugerir un cambio de tamaño aunque el hormigón siga igual.
 
 El responsable de obra civil decidiría cuándo dos observaciones pertenecen al mismo punto. Una discrepancia sin resolver quedaría abierta en el historial, junto con las imágenes previas. Evaluaría la utilidad del mapa contando cuántas marcas antiguas puede volver a localizar otro operador sin llamar al piloto de la campaña anterior.
+
+### Qué hacer con dos medidas que se solapan
+
+Imaginemos que en un mapa de prueba una marca mide doce milímetros en la primera campaña y catorce en la siguiente. La incertidumbre de lectura estimada para cada medida es de dos milímetros en cada sentido. La primera admite valores entre diez y catorce y la segunda entre doce y dieciséis. Una marca de trece milímetros sin cambios cabe en ambos intervalos. También son compatibles con las observaciones tamaños distintos en cada campaña.
+
+En la revisión de oficina conservaría la escala utilizada, la distancia de observación y la decisión del especialista sobre si las dos mediciones pertenecen a los mismos extremos de la marca. Si una versión nueva del programa incluye una sombra en el contorno, repetiría el análisis de la primera campaña con ese mismo programa antes de atribuir la diferencia al paso del tiempo.
 
 ## Lo que se queda fuera del mapa
 
@@ -99,6 +151,10 @@ Para evaluar la ayuda al operador entregaría los mismos recorridos a dos grupos
 
 El indicador que llevaría a la siguiente campaña sería la superficie con dictamen verificable por hora de trabajo, junto a los defectos graves omitidos y el tiempo de exposición bajo el agua. Si el robot mejora el acceso y el mapa automático empeora la detección en agua turbia, conservaría la captura remota y retiraría ese filtro de la revisión. Son decisiones de compra separables.
 
+Añadiría al ensayo una medida del trabajo que el mapa obliga a repetir. Una pared de cien metros cuadrados puede quedar cubierta en una pasada y exigir después otras cuatro visitas a puntos concretos para resolver dudas. El registro del operador debería permitir calcular cuántas de esas visitas se originaron en una imagen deficiente y cuántas en un desacuerdo entre revisores sobre una imagen perfectamente legible.
+
 ## Qué compraría para la próxima parada
 
 Si la espera se concentra en el traslado, presupuestaría un segundo juego de accesorios en destino antes que otro robot completo. Si ambos emplazamientos necesitan al mismo especialista el mismo día, compararía formar a otro operador con contratar la segunda inspección fuera. El registro decisivo sería el calendario de trabajos que no pudieron hacerse y el recurso que faltó en cada uno.
+
+Al cierre compararía el coste de devolver el equipo al mismo punto con el de dedicar una segunda lectura en tierra al recorrido guardado. Donde una segunda lectura resuelve la mayoría de las dudas, un archivo que se pueda consultar entre centrales puede liberar más días de vehículo que otro motor de clasificación. Donde falta la imagen que habría permitido decidir, el presupuesto vuelve al equipo de adquisición. Es una elección que se puede comprobar en la campaña siguiente contando las visitas que dejaron de repetirse.

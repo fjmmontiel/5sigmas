@@ -1,0 +1,44 @@
+<div class="sabesp-decision" data-demo="sabesp-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.sabesp-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.sau {display:flex;align-items:stretch;height:30px;background:var(--bg);margin:14px auto}
+.stats div {display:flex;justify-content:space-between;padding:3px 8px;gap:6px;border-left:8px solid var(--key);margin:4px 0;font-size:.81rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .sabesp-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Qué llega al regulador de São Paulo</h3>
+<p>Elige un mes para ver los contactos sobre Sabesp que registró ARSESP.</p>
+<fieldset><legend>Mes de 2026</legend>
+<label><input type="radio" name="sabesp-decision" value="0" checked><span>Julio</span></label>
+<label><input type="radio" name="sabesp-decision" value="1"><span>Septiembre</span></label>
+<label><input type="radio" name="sabesp-decision" value="2"><span>Octubre</span></label>
+<div class="case case0"><div class="sau" aria-hidden="true"><i style="width:76.056%;background:var(--a)"></i><i style="width:16.733%;background:var(--b)"></i><i style="width:3.367%;background:var(--c)"></i></div>
+<div class="stats"><div style="--key:var(--a)">Información<b>6845</b></div><div style="--key:var(--b)">Reclamaciones<b>1506</b></div><div style="--key:var(--c)">Otros<b>303</b></div></div>
+<p>Total · 8654</p>
+<p>Reclamaciones · 17,40 % del total</p></div>
+<div class="case case1"><div class="sau" aria-hidden="true"><i style="width:69.333%;background:var(--a)"></i><i style="width:7.800%;background:var(--b)"></i><i style="width:11.444%;background:var(--c)"></i></div>
+<div class="stats"><div style="--key:var(--a)">Información<b>6240</b></div><div style="--key:var(--b)">Reclamaciones<b>702</b></div><div style="--key:var(--c)">Otros<b>1030</b></div></div>
+<p>Total · 7972</p>
+<p>Reclamaciones · 8,81 % del total</p></div>
+<div class="case case2"><div class="sau" aria-hidden="true"><i style="width:54.767%;background:var(--a)"></i><i style="width:6.478%;background:var(--b)"></i><i style="width:12.378%;background:var(--c)"></i></div>
+<div class="stats"><div style="--key:var(--a)">Información<b>4929</b></div><div style="--key:var(--b)">Reclamaciones<b>583</b></div><div style="--key:var(--c)">Otros<b>1114</b></div></div>
+<p>Total · 6626</p>
+<p>Reclamaciones · 8,80 % del total</p></div>
+</fieldset>
+<p class="source">Informe de atención al usuario de ARSESP, octubre de 2026. Toda la actividad de Sabesp en este canal. Escala de 9.000 contactos.</p></div>

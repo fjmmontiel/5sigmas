@@ -36,6 +36,14 @@ Of foreign market sales, $25.572 billion came from exports from Brazil and $685 
 
 In 2025 China was the destination for $9.679 billion of sales, up from $7.701 billion a year earlier. Sales to Europe fell from $5.440 billion to $3.657 billion. This table classifies sales by shipping destination. The previous one distinguishes products. Counting a sale of crude bound for China in both tables is appropriate when explaining two dimensions of the business. Adding the two amounts to measure revenue would count that sale twice. [Petrobras shipping destinations in note 9](https://www.sec.gov/Archives/edgar/data/1119639/000129281426002168/pbrform20f_2025.htm).
 
+### Where the &#36;450 million fits
+
+[Petrobras ended 2025 with investments of R&#36;112.9 billion](https://agencia.petrobras.com.br/w/negocio/lucro-l%C3%ADquido-da-petrobras-alcan%C3%A7a-r-110-bilh%C3%B5es-em-2025), equivalent to &#36;20.3 billion according to the company. Approximately 84% went into exploration and production. Spending reflected progress building platforms for Búzios, Atapu and Sépia, drilling campaigns and well connections. A monitoring network at Mero competes for capital with all those ways of obtaining more information or adding capacity.
+
+The &#36;450 million announcement is equivalent in size to 2.2% of that &#36;20.3 billion. This comparison only illustrates scale. The numerator covers several partners and a project spanning different financial years. The denominator covers one year at Petrobras. To turn that ratio into an actual budget share I would need the operator’s payment schedule and the settlement of partner contributions.
+
+In a cost review I would request four identifiable contracts or line items. First, manufacture and installation of the array. Second, vessel campaigns once the cables are in place. Third, processing to turn the recordings into comparable images. Finally, the work with the university to extract additional information. That last line is where I would start looking for spending specifically devoted to AI.
+
 ## What goes on the seabed
 
 A seismic record lets specialists study the structure of the subsurface. Comparing observations from different dates can reveal changes consistent with the movement of fluids such as water, gas or oil. The time dimension explains the term 4D seismic. In February 2023 Petrobras said it had contracted a consortium of Alcatel Submarine Networks and Maersk to build and install Mero’s permanent system. The design called for fibre to connect to the Sepetiba platform and facilitate remote access to the data. [Contract announcement on 14 February 2023](https://agencia.petrobras.com.br/w/petrobras-informa-sobre-o-sistema-de-monitoramento-sismico-permanente).
@@ -45,6 +53,26 @@ In April 2026 the company reported that it had completed the first installation 
 {{ include_html("snippets/analisis-de-empresas/latam/petrobras/fases.html", anim_shell="on") }}
 
 The first phase describes a completed installation. The second describes the work planned at the time of the announcement. If both cover the additional areas specified, the total would reach 362 square kilometres. Cable length and area covered are also different measures. A new cable can increase sensor density somewhere the system already observes.
+
+### What the supplier delivered in 2026
+
+In [the initial contract announcement](https://agencia.petrobras.com.br/w/petrobras-informa-sobre-o-sistema-de-monitoramento-sismico-permanente), Petrobras identified Alcatel Submarine Networks and Maersk as members of the consortium responsible for building and installing the system. Optical fibres would connect to the Sepetiba platform, giving onshore teams remote access to the data. That route identifies three places where the delivery date of an interpretation can change, the seabed, the platform and the office.
+
+On 24 November 2026 [Alcatel Submarine Networks published delivery details for OptoWave](https://www.asn.com/press-release/alcatel-submarine-networks-successfully-deploys-optowave-prm-project-on-mero-field-operated-by-petrobras/). It dates the project launch to 2023 and describes two years of engineering and production followed by marine installation, completed in the first quarter of 2026. For the Mero 1 and 2 areas it reports 4,425 seismic stations at a depth of 2,100 metres over approximately 220 square kilometres.
+
+The supplier’s 220 square kilometres and the operator’s 222 are consistent with a rounded description of the first phase. Either figure gives about twenty stations per square kilometre. That average leaves open what happens near the edge of the array or at a particular location where a team wants to distinguish fluid movement. For that I would request the actual receiver position map.
+
+Each station combines a hydrophone with three accelerometers in perpendicular directions. That adds up to 17,700 measurement components on paper. The hydrophone records pressure variations in water and the other three components distinguish directions of motion. A count of stations responding can hide the loss of a component important to the comparison a geophysicist needs.
+
+{{ include_html("snippets/analisis-de-empresas/latam/petrobras/decision.html", anim_shell="on") }}
+
+The visualisation reduces the network to ten points. When the same two are missing on both visits, eight pairs remain. When the two missing points change entirely, only six remain. Availability reported to each campaign manager stays at 80%. To decide where an observation merits repeating I would overlay the quality maps for both dates on the area of interest and do it separately for each component.
+
+### Two dates for the first survey
+
+The supplier dates completion of the first seismic survey to 27 August 2026 and describes the system as being in use by Petrobras. Meanwhile, [the Santos Basin communications portal](https://comunicabaciadesantos.petrobras.com.br/empreendimentos/pesquisa-sismica-maritima) records marine seismic activity at Mero from 2 February through 4 September 2026. It names Saexploration Brasil and PXGeo do Brasil as the companies carrying out that activity.
+
+Eight days separate the two end dates. To reconstruct the first delivery to the reservoir team I would ask for the last accepted recording, the close of work at sea and receipt of the data onshore. The published documents date the activity and the first survey. It would be premature to assign those eight days to processing delays or AI review.
 
 ## Production grows as the network rolls out
 
@@ -56,6 +84,12 @@ In the unitised field Petrobras is the operator with a 38.6% interest. Shell Bra
 
 {{ include_html("snippets/analisis-de-empresas/latam/petrobras/partes.html", anim_shell="on") }}
 
+### A platform that started producing earlier
+
+On 26 May 2025 [TotalEnergies announced first oil from Mero 4](https://totalenergies.com/newsroom/brazil-first-oil-mero-4/?lang=eng). The phase had launched in August 2021 and envisaged connecting twelve wells to the Alexandre de Gusmão unit, with production capacity of 180,000 barrels per day. First production from the unit preceded the supplier’s completion date for the first Mero 1 and 2 survey by more than a year.
+
+A comparison across the four platforms would have to retain each well’s start date, days available for production and shared constraints. If one unit starts receiving oil during another unit’s scheduled maintenance, the field’s total curve can look stable. Investment in information should be assessed in areas where decisions could change once the interpretation arrived.
+
 ## What changes when information arrives sooner?
 
 The company announced plans to use AI with UFRJ to obtain continuous information from the network. A signal available onshore still needs quality checks, interpretation and technical review before it can influence a decision. To measure that journey I would keep four timestamps for each update. When was the observation recorded? When could the team access it? When did the review finish? When did the team finalise the plan?
@@ -66,6 +100,14 @@ Suppose the Monday meeting ends at six in the evening. Under the previous proces
 
 The second scenario can still have value. Confirming an interpretation might avoid another visit or reduce the need to gather new data. I would record that separately. Otherwise a reduction in processing time too easily turns into an assumed improvement in every decision that follows.
 
+### What continuous observation means
+
+Alcatel distinguishes active seismic acquisition, which it describes as a survey typically possible once or twice a year, from passive microseismic listening planned between surveys. Active acquisition uses a signal source prepared for the study. Passive listening concerns what receivers record in the interval. The cable can be available every day while the two products follow very different calendars.
+
+For the collaboration with UFRJ I would ask which product each model works on and what the geophysicist receives during a week without an active survey. It could be a list of signals needing review, a warning about deteriorating network quality or a new interpretation of existing information. Each possibility can shorten a different task and requires separate testing. The April announcement leaves the split open.
+
+If the product were a network quality warning, I would look for the first day a station could be recovered ahead of the next survey. The economic effect might be a repeat survey avoided in September thanks to a July review. Measuring contribution solely against July barrels would leave out most of the story.
+
 ## How I would test the project
 
 I would assemble several past decisions for which the data available at the time had been preserved. One team would reconstruct the plan using that information. Another would also receive the update under evaluation. Both would record which area they would investigate, what uncertainties remained and what costs they expected. To keep the outcome from influencing their proposals I would withhold subsequent observations until the end of the comparison.
@@ -74,9 +116,23 @@ I would first count the updates that arrive in time. Within that group I would d
 
 The most useful information for another investment on the seabed would be a list of decisions that changed because the image was available before the plan closed. A single important decision can justify many weeks of observation. To explain what it was worth, someone also needs to keep the plan the team would have followed that Monday without it.
 
+### Another investment on the same seabed
+
+Under [the Mero HISEP contract](https://agencia.petrobras.com.br/w/petrobras-assina-contrato-para-o-desenvolvimento-e-implantacao-do-inovador-projeto-hisep-no-campo-de-meropetrobras-assina-contrato-para-o-desenvolvimento-e-implantacao-do-inovador-projeto-hisep-no-campo-de-mero), Petrobras commissioned FMC Technologies do Brasil to engineer, procure, build, install and test a system to separate oil and gas at the seabed and reinject CO₂-rich gas into the reservoir. That description identifies an intervention physically altering fluid movement. The sensor network helps study what happens underground.
+
+For a joint assessment I would establish a chronology of equipment actually available in each area. An installation contract establishes future commitments. To explain a difference between two images we would need to locate the commissioning date and area affected in operating records. Signing a contract alone produces no change for a seismic survey to detect.
+
+I would then reconstruct the decision that would have been made with the production measurements available on the platform. If the image changes where the next study takes place, I would credit the network with the value of the better choice of location. If the same study was already contracted and starts on the same day, I would look for a reduction in uncertainty that allowed another test to be removed from the programme.
+
 ## Imaging the same spot again
 
 Seismic acceleration reported by [PetroChina](https://www.petrochina.com.cn/ptr/xhtml/images/shyhj/2025esgen.pdf#page=151) separates processing time from the interval between observations. At Mero reservoir evolution matters. Another image computed in an hour from identical data may improve interpretation. A comparable later observation may reveal physical change. I would value these outputs separately.
+
+### Lessons from the Norwegian fields
+
+A precedent for comparing contracts is the [permanent cable announcement for Snorre and Grane](https://www.equinor.com/news/archive/2012/12/13/13DecPermanentReservoirMonitoring). In 2012 the Norwegian operator described a vessel carrying a signal source across the field, recording in the cables and transmission to the platform and onshore. Supply and installation contracts were priced separately. That detail helps identify which expenses recur once the cable has been laid.
+
+To compare Mero with a conventional survey I would request a price for covering the same usable area at the same accepted quality. I would include the vessel still required, weather standby and treatment of points lacking a valid pair. If a new survey covers a smaller area because the question concerns two wells, I would show the saving from narrowing the area separately from any reduction in cost per square kilometre.
 
 ## The price of changing a survey
 
@@ -86,6 +142,12 @@ A permanent system can change contracted service schedules. I would compare acqu
 
 Twenty-six days leave $360,000. If capacity commitments still require paying eight, effective savings fall to $1.08 million. Renegotiating those commitments could change when installation starts paying.
 
+There is an alternative to cancellation. If the consortium has already paid for the eight-day reservation, it may be able to use those days for an acquisition it would otherwise have bought separately. At a hypothetical &#36;30,000 per alternative day and five usable days, the project recovers &#36;150,000 of capacity. Before recognising it I would look for the second purchase order that was withdrawn and check whether the contract permits redeploying the vessel.
+
+That alternative use may benefit another field with different partners. In that case I would ask who receives the credit, who pays for additional mobilisation and what cost stays with Mero. The saving visible on the operator’s global schedule can differ from what Libra participants see when they receive their settlement.
+
 ## What changed on Monday
 
 Geophysics would retain the earlier interpretation, comparable coverage and uncertainty in the difference. Asset staff would record the changed decision and when equivalent information would have arrived under the previous survey schedule. If both precede the same meeting, I would examine decision quality.
+
+In reviewing the second phase I would distinguish three outcomes. If images are good and decisions late, I would first fund faster delivery to the interpretation team. If deadlines are met and comparable observations are missing exactly where they matter, I would request a review of acquisition design. If the network brings decisions forward while the next job stays booked for the same date, I would invite procurement to Monday’s meeting.

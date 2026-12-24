@@ -34,6 +34,26 @@ A better guide to drilling pace comes from the field. In the fourth quarter of 2
 
 {{ include_html("snippets/analisis-de-empresas/latam/ypf/metros.html", anim_shell="on") }}
 
+### The denominator in Vaca Muerta
+
+[YPF’s 2025 investor presentation](https://investors.ypf.com/documents/presentaciones/YPF-IR-DAY-2025-presentation.pdf#page=24) contains a footnote that deserves as much attention as the chart of drilling speeds. From the first quarter of 2023 the company restated the series by dividing total distance drilled by drilling days. For anyone comparing two crews, the difference from simply averaging their speeds can be large.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ypf/decision.html", anim_shell="on") }}
+
+Assigning eight days to the faster well yields 3,600 metres in ten days. Giving it only two yields 2,400. The campaign appears to gain or lose 120 metres per day depending on where the days are spent. Both crews have held their speeds exactly and the support centre could have performed equally well in both campaigns.
+
+In [third-quarter 2026 results](https://www.sec.gov/Archives/edgar/data/904851/000155485526002241/MainDocument.htm), YPF reported an average of 354 metres per day in its shale oil hub blocks for the first nine months of the year. Subtracting the 341 in the final quarter of 2025 yields thirteen metres per day. The periods differ in length. Before crediting the centre with those thirteen metres I would want to know how long each crew spent on each kind of section and what else changed in the campaign.
+
+The same filing offers a clue. During the quarter a 4,770-metre horizontal section of a slim well was drilled in one run. The company says it repeated the result in three more wells within about ten days across different rigs and service providers. For an analyst this is an opportunity to study the replication of a practice. The record describes length achieved in one run and the average describes metres achieved per day across the blocks.
+
+### When even past speeds change
+
+The [third-quarter 2026 results presentation](https://inversores.ypf.com/documents/presentaciones/YPF%20-%20Investor%20Presentation%203Q26.pdf#page=23) provides a more consistent series. YPF explains that it has recalculated the figures for slim wells, which it considers representative of the design it plans to roll out in Vaca Muerta. The series includes the core hub and La Angostura Sur. The 2023 figure now stands at 274 metres per day, two above the earlier presentation.
+
+Those 274 are followed by 303 in 2024, 326 for all of 2025 and 354 in the first nine months of 2026. The difference between the last two figures in the revised series is 28 metres a day, or 8.6% of the 2025 base. The thirteen-metre comparison above started from one quarter, whereas this one starts from a restated year. For budgeting another well of the same design I would choose this series and record the revision date.
+
+The speed of the next task also matters. The company puts unconventional fracturing activity at 262 stages per set per month in 2025 and 294 in the first nine months of 2026. Earlier drilling only brings forward first revenue if a crew is available for the next stage and the connection is ready. I would track how long each newly drilled well waits for that second appointment.
+
 ## Who sees the deviation?
 
 Corva, a supplier to YPF, describes a real-time integration centre connecting field crews with specialists following drilling, well completion and subsequent interventions. According to [Corva](https://www.corva.ai/blog/ypf-corva-real-time-well-construction), the collaboration combines operational data, advanced analytics and AI. The supplier describes greater autonomy as a goal for the next phase.
@@ -48,9 +68,29 @@ Cut the initial wait to two minutes and keep the rest constant and the total fal
 
 I would compare well sections of similar geology and depth. I would separate cases where a decision changed from those where the engineer confirmed the original plan. How much equipment downtime did each group avoid?
 
+### What it means to be twenty-two metres away
+
+In [its explanation of well navigation](https://vacamuertachallenge.ypf.com/walking-rigs.html), YPF uses a 2,500-metre horizontal section and an angular difference of half a degree. Sustained over that distance, the deviation leaves the end about 22 metres away from the reference path. This geometry helps explain why the specialist needs to know both position and rock properties.
+
+Imagine a shift archive with two curves that appear to coincide at nine. The first indicates where the bit was at that time. The other describes a property the system received at nine relating to a depth passed earlier. Reading both figures under the same timestamp would produce a very precise description of the wrong place.
+
+In reviewing a file I would keep the well identifier, depth associated with the measurement, capture time and time of availability in the centre together. I would ask the team reconstructing the day to work first with the live version and then with the corrected end-of-shift record. The difference reveals how much of a recommendation’s apparent intelligence comes from knowing the future.
+
+[The English version of YPF’s report](https://sustentabilidad.ypf.com/assets/docs/en/YPF-Sustainability-report-2024.pdf#page=117) describes the PYWO assistant as available to drilling and workover users. In reviewing its contribution I would distinguish occasions when a specialist sees the right reading for the first time thanks to the assistant from those when the reading is already open and the response helps prepare the report. In the latter case I would look for savings at shift close.
+
 ## Experience from the previous well
 
 The nearby wells comparison in the [Sinopec](https://jhof.sinopec.com/jhof/news/mtjj/2026/6/I1519033101714456577.shtml) case offers a way to question recommendations. Reconstructing history with all wells known today would be easy. To evaluate the original decision I would remove later wells and date interpretations available at shift start.
+
+### How Vista would build a comparable well
+
+Another Vaca Muerta operator publishes some of the work required to compare campaigns. In [Vista’s April 2025 presentation](https://vistaenergy.com/contenidos/5e844bf85f0fed4147404c548305ebf6_20250430_Investor_Presentation_-_web.pdf#page=12), the company normalises Bajada del Palo Oeste results to a design with a 2,800-metre lateral and 47 fracture stages. The drilling and completion cost per well moves from &#36;16.6 million for the 2019 group to &#36;14.2 million for the 2024 group.
+
+A footnote even identifies the pads included in the comparison. The first two represent 2019 and those numbered 22 through 30 represent 2024. Anyone questioning the result knows which group of wells to examine and can ask about design changes, ground conditions and learning accumulated over the intervening campaigns.
+
+YPF’s slide uses a reference design with four wells per pad, measured depth of 6,200 metres, a 3,000-metre lateral and fifty stages. Dividing Vista’s cost by 2,800 and multiplying by 3,000 would treat pad preparation, the vertical section and three additional stages as if they all varied in proportion to lateral length. I would request the rates for each component before ranking the two companies on efficiency.
+
+To estimate what YPF can learn from a neighbouring well I would borrow the idea of identifying the cohort in advance. In the first test I would select earlier pads whose history was complete when work on the new one began. In the second I would add those completed while drilling was under way. If the conclusions shift substantially, some of the advantage lies in how quickly teams share fresh experience.
 
 ## Reserving a specialist
 
@@ -60,17 +100,47 @@ A support centre can handle several operations. The economic decision is whether
 
 Thirty hours leave $24,000. If eight overlap with another job already preventing progress, the remaining 22 contribute $88,000 and the shortfall is $8,000. Screen time and billed time can tell different stories.
 
+### What it would take to save a billion
+
+[YPF presented investors](https://investors.ypf.com/documents/presentaciones/YPF-IR-DAY-2025-presentation.pdf#page=24) with expected savings of around &#36;1 billion over 2025 to 2029, an average of about &#36;200 million a year. The heading combines Toyota Well and the real-time integration centre, RTIC. The date, combined scope and estimated nature of the figure change what a software buyer can learn from it.
+
+That page places a figure of 272 metres per day in 2023 alongside estimates of 360 for 2025 and 439 for 2029. The historical number and the two projections appeared on the same chart.
+
+One way to check the order of magnitude is to spread the &#36;200 million over an assumed number of comparable wells. At two hundred a year that works out to a million per well. At four hundred it is &#36;500,000. In either case I would request a reconciliation distinguishing fewer rental days, less wasted material, fewer external services and earlier production. The campaign sizes are illustrations for testing the forecast.
+
+If better equipment preparation and faster answers save the same day, both project leads have good reasons to include it in their presentations. The group has only one rental bill for that day. I would assign the saving to the well and record both interventions until a comparison supports a defensible allocation of credit.
+
 ## Who receives the alert at handover
 
 I would retain detection and acknowledgement times. At handover I would check whether a request entered twice or lost its recipient. The coordinator would reconcile these events against field reports before crediting shorter waits to the platform.
+
+### A query closed in a different report
+
+A request can reach the centre before midnight, move to the workover team and close after handover. The daily logs for the two desks can make it look as though the first left a question open and the second solved a problem it never received. I would carry the request identifier across both reports and check who accepted the transfer.
+
+In a PYWO audit I would give the incoming shift lead a copy of what arrived, without later clarifications. I would ask which reading was missing, which version of the answer the field had seen and whose turn it was to respond. If finding out requires a colleague’s personal message history, the centre has gained a fast answer at the price of a dependency that is hard to sustain.
 
 ## The question needing no new screen
 
 Repeated questions may be better addressed by updating documentation. I would separate interpretation of recent data from retrieval of approved reference material. For the latter I would first compare a common index with specialist support.
 
+### What opening another work front costs
+
+The [2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/904851/000119312526126363/d95578d20f.htm) illustrates why the operating agreement matters when allocating the cost of the centre. In unconventional areas of the Neuquina basin where YPF held an interest without being the operator, its net investment came to &#36;416 million in drilling and completion and another &#36;223 million in production facilities and other capital expenditures.
+
+That &#36;639 million describes YPF’s economic interest. To know whether Torre Madero can serve one of those assets would require the operator’s data access rights, coverage by its own centre and the cost-sharing agreement. A company can finance part of a well without choosing the software on the shift specialist’s screen.
+
+In [the third quarter of 2026](https://www.sec.gov/Archives/edgar/data/904851/000155485526002241/MainDocument.htm), YPF reported total capital expenditure of &#36;1.287 billion, including &#36;932 million in exploration and production. For the first nine months the group had accumulated &#36;3.607 billion. The quarter is included in the running total. None of these amounts identifies payments to Corva or the cost of developing and maintaining PYWO.
+
 ## Two wells asking simultaneously
 
 I would report waits during quiet hours and overlapping requests. If delays occur only with simultaneous enquiries, I would examine staffing patterns before buying processing capacity.
+
+### Ten minutes of conversation and forty of waiting
+
+In a reconstruction of the queue I would keep actual arrival times and the specialty each case required. A team with two available engineers can behave like a one-person desk during the forty minutes when both queries need the same geologist. I would simulate two changes against the same arrivals, reserving a second person in that specialty and preparing information earlier for the first.
+
+If the geologist spends thirty minutes collecting background and ten interpreting it, a useful summary of earlier cases could make them available for the second question much sooner. If all forty go into discussing interpretations with the field crew, the summary would be worth little. I would retain a sample of rejected summaries and the reasons. That evidence helps determine whether the weakness lay in documentation or in automatic selection of a comparable well.
 
 ## YPF’s next campaign
 

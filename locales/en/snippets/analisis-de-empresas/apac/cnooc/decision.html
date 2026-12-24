@@ -1,0 +1,40 @@
+<div class="cnooc-decision" data-demo="cnooc-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.cnooc-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.tiles {display:grid;grid-template-columns:repeat(6,1fr);gap:3px;max-width:390px;margin:12px auto;border:1px solid currentColor;padding:5px;border-radius:4px}
+.tiles b {text-align:center;line-height:1.55rem;font-size:.81rem;background:var(--bg)}
+.tiles .v1 {color:var(--paper);background:var(--a)}
+.tiles .v2 {color:var(--paper);background:repeating-linear-gradient(45deg,var(--b) 0 6px,color-mix(in srgb,var(--b),var(--ink) 32%) 6px 12px)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .cnooc-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Twenty-four sea sectors</h3>
+<p>Each pass covers twelve sectors. Move the second to see how much area has been observed at least once.</p>
+<fieldset><legend>Location of the second image</legend>
+<label><input type="radio" name="cnooc-decision" value="0" checked><span>Same location</span></label>
+<label><input type="radio" name="cnooc-decision" value="1"><span>Partial overlap</span></label>
+<label><input type="radio" name="cnooc-decision" value="2"><span>No overlap</span></label>
+<div class="case case0"><div class="tiles" aria-hidden="true"><b class="v2">2</b><b class="v2">2</b><b class="v2">2</b><b class="v0">·</b><b class="v0">·</b><b class="v0">·</b><b class="v2">2</b><b class="v2">2</b><b class="v2">2</b><b class="v0">·</b><b class="v0">·</b><b class="v0">·</b><b class="v2">2</b><b class="v2">2</b><b class="v2">2</b><b class="v0">·</b><b class="v0">·</b><b class="v0">·</b><b class="v2">2</b><b class="v2">2</b><b class="v2">2</b><b class="v0">·</b><b class="v0">·</b><b class="v0">·</b></div>
+<p>12 sectors observed, including 12 seen twice. 12 remain uncovered.</p></div>
+<div class="case case1"><div class="tiles" aria-hidden="true"><b class="v1">1</b><b class="v2">2</b><b class="v2">2</b><b class="v1">1</b><b class="v0">·</b><b class="v0">·</b><b class="v1">1</b><b class="v2">2</b><b class="v2">2</b><b class="v1">1</b><b class="v0">·</b><b class="v0">·</b><b class="v1">1</b><b class="v2">2</b><b class="v2">2</b><b class="v1">1</b><b class="v0">·</b><b class="v0">·</b><b class="v1">1</b><b class="v2">2</b><b class="v2">2</b><b class="v1">1</b><b class="v0">·</b><b class="v0">·</b></div>
+<p>16 sectors observed, including 8 seen twice. 8 remain uncovered.</p></div>
+<div class="case case2"><div class="tiles" aria-hidden="true"><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b><b class="v1">1</b></div>
+<p>24 sectors observed, including 0 seen twice. 0 remain uncovered.</p></div>
+</fieldset>
+<p class="source">Coverage exercise with equal areas and good visibility. Dots mark unobserved sectors. Numbers count passes.</p></div>

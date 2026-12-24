@@ -53,6 +53,16 @@ El [desglose de precios y volúmenes](https://www.cnoocltd.com/english/investorr
 
 Los ingresos por gas natural aumentaron 8.063 millones de yuanes. El descenso en crudo y líquidos fue de 28.026 millones. El gas compensó así algo menos de un tercio de la caída. El importe de las ventas puede cambiar mucho aunque los equipos sigan vigilando las mismas instalaciones.
 
+### La misma empresa publica dos cifras de inversión
+
+En [la presentación de resultados de 2025](https://www.cnoocltd.com/english/investorrelations/resultspresentations/material/2025AnnualResultsEN.pdf#page=23), CNOOC suma 120.500 millones de yuanes de inversión en petróleo y gas. En [el comentario sobre los flujos de caja](https://www.cnoocltd.com/english/investorrelations/reports/annualreport/material/e00883-2025AnnualResults-en.pdf#page=73) aparecen 111.555 millones de yuanes de pagos por inversiones de capital. La distancia entre ambas cifras, casi nueve mil millones, invita a buscar una partida olvidada. Hay una comprobación anterior que cambia la pregunta. Una tabla clasifica inversión por actividad y la otra registra dinero que ha salido de caja.
+
+Imaginemos que un equipo de observación se entrega en diciembre y el proveedor cobra en febrero. El equipo puede entrar en el registro de activos de un ejercicio y en la relación de pagos del siguiente. Para conciliar las cifras reales pediría las altas pendientes de pago al principio y al final del año y la lista de actividades incluidas en cada cuadro. Atribuir la diferencia entera a facturas pendientes sería adivinar esa conciliación.
+
+Sí se puede seguir el cambio de prioridades dentro de la primera tabla. Entre 2024 y 2025 la inversión en desarrollo bajó de 87.200 a 74.700 millones de yuanes. Solo esa partida cayó 12.500 millones, algo más que los 12.000 millones que descendió el total. La exploración ganó 200 millones y la capitalización de producción otros 1.000, mientras que el resto perdió 700. Las tres últimas variaciones explican los 500 millones de diferencia.
+
+En agosto, [al presentar el primer semestre de 2026](https://www.cnoocltd.com/english/presscenter/pressreleases/2026/202608/t20260826_122439.html), CNOOC situó el presupuesto anual entre 112.000 y 122.000 millones de yuanes y el objetivo de producción entre 780 y 800 millones de barriles equivalentes de petróleo. La inversión de 2025 cabe dentro de ese intervalo de gasto. Conocerlo ayuda a situar el tamaño de la compañía, aunque seguimos sin conocer la factura del análisis de imágenes ni qué parte del contrato remunera el uso de IA.
+
 ## Trece rondas y miles de comprobaciones
 
 Entre julio y octubre de 2025 la empresa reforzó la vigilancia. La división de Tianjin realizó trece rondas de observación por satélite y generó 3.265 registros de inspección sobre el terreno. El [informe ambiental](https://www.cnoocltd.com/english/sustainability/environmentalsocialandgovernancereports/material/2025ESGen.pdf#page=87) señala que en las zonas cubiertas no se detectaron anomalías. Una ronda puede cubrir muchas instalaciones y un registro documenta una actuación local. El informe deja abierta la correspondencia entre ambos.
@@ -60,6 +70,18 @@ Entre julio y octubre de 2025 la empresa reforzó la vigilancia. La división de
 {{ include_html("snippets/analisis-de-empresas/apac/cnooc/tianjin.html", anim_shell="on") }}
 
 CNOOC comunicó también que su [capacidad de respuesta a vertidos](https://www.cnoocltd.com/english/sustainability/environmentalsocialandgovernancereports/material/2025ESGen.pdf#page=67) alcanzó 1.818 metros cúbicos diarios. Es una medida de los recursos disponibles para actuar. Para estimar cuántos incidentes detectó el sistema habría que contrastar cada aviso con lo que encontraron los equipos.
+
+### Qué estaba construyendo CNOOC en Bohai
+
+En [la memoria ambiental de 2024](https://www.cnoocltd.com/english/sustainability/environmentalsocialandgovernancereports/202504/P020250408542745334285.pdf#page=80) la compañía describía un modelo del entorno de producción del mar de Bohai. En su diseño reunía necesidades de las áreas de producción, protección ambiental y respuesta ante vertidos. El proyecto había superado una evaluación de investigación en 2024. Un año después, la mención explícita al rastreo de vertidos en el informe semestral permite formular una pregunta más concreta para el comprador de imágenes.
+
+¿A cuántos de esos equipos les sirve la misma fotografía? Para estudiar los cambios de una costa puede bastar una colección de tomas separadas por semanas. Para reconstruir el recorrido de una mancha interesan las horas en torno a un suceso. El archivo del primer equipo puede aportar una imagen histórica excelente del lugar y carecer de la observación que necesita el segundo. Los informes dejan abierta la relación técnica entre el proyecto de Bohai y la campaña de Tianjin.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cnooc/decision.html", anim_shell="on") }}
+
+En el ejemplo, la primera pasada cubre doce sectores y la segunda compra otros doce. Si se repite exactamente el recorrido hay doce lugares con dos observaciones y doce sin ninguna. Al desplazarlo una columna, cuatro lugares reciben su primera observación y ocho conservan una pareja de imágenes. El presupuesto de veinticuatro observaciones permite responder a preguntas distintas según cómo se reparta.
+
+Para un análisis retrospectivo del desplazamiento de una mancha elegiría los pares y anotaría el tiempo entre ellos. Para elaborar el primer inventario de una zona nueva escogería superficie adicional. Entregaría a dirección las dos magnitudes por separado, kilómetros cuadrados con al menos una imagen interpretable y kilómetros cuadrados con una segunda observación dentro del periodo útil para la pregunta investigada.
 
 ## Por qué una zona oscura admite varias explicaciones
 
@@ -73,6 +95,14 @@ Existe una referencia pública para organizar la revisión. [CleanSeaNet publica
 
 El momento de la comprobación también cambia el coste de evaluar un modelo. Si se revisan primero las imágenes más claras, los casos dudosos tienen más tiempo para cambiar antes de la verificación. Presentaría los resultados por demora y reservaría una muestra de avisos de baja confianza para revisión independiente. Las tasas europeas quedarían fuera del cálculo local.
 
+### Una imagen frente a Córcega
+
+[La Agencia Espacial Europea conserva una imagen de octubre de 2018](https://www.esa.int/ESA_Multimedia/Images/2018/10/Mediterranean_slick) que reúne en la misma escena una mancha de combustible y otras superficies con poca respuesta al radar. Dos buques mercantes habían colisionado al norte de Córcega el 7 de octubre. La agencia relacionó con el choque una mancha de unos veinte kilómetros y advirtió que también se veían zonas oscuras que podían corresponder a aguas muy tranquilas.
+
+La emplearía en un ejercicio con el equipo de compras. Primero mostraría la imagen sin el pie de foto y pediría a cada proveedor que dibujase los contornos que considera relevantes y anotase sus dudas. Después entregaría el parte de colisión y pediría otra respuesta. La diferencia entre ambas entregas revela cuánto aporta la información marítima que acompaña al servicio de imágenes.
+
+El ejemplo tiene un inconveniente como examen de un modelo. La escena lleva años publicada con su desenlace y podría formar parte de los materiales que un proveedor usó durante el desarrollo. Reservaría esta fotografía para explicar el método. Para decidir el contrato haría la misma prueba con episodios que el equipo evaluado nunca hubiera recibido y con su origen documentado de manera independiente.
+
 ## Una prueba con el desenlace conocido
 
 Usaría casos históricos en los que una investigación independiente de la imagen hubiera establecido el origen. Mezclaría esos casos con imágenes sin vertido y ocultaría la respuesta al equipo evaluador hasta el final. El reloj empezaría al recibir la imagen y terminaría al confirmar la fuente.
@@ -81,9 +111,25 @@ Usaría casos históricos en los que una investigación independiente de la imag
 
 Mediría también cuántas veces una mancha inocua obliga a desplazar un equipo y en cuántos casos se pierde una pista real. ¿Sigue siendo más rápida la investigación cuando contamos el tiempo de comprobar una primera hipótesis equivocada?
 
+### La precisión de una alerta rara
+
+Supongamos que en un archivo de diez mil escenas hay veinte con una mancha de combustible confirmada. Un sistema encuentra dieciocho de las veinte. Entre las 9.980 imágenes restantes señala otras cien por error. Un proveedor podría destacar con razón que encontró el 90 % de los casos conocidos. El analista que abre la cola de revisión ve dieciocho aciertos en 118 avisos, algo más del 15 %.
+
+Un segundo proveedor presenta un ejercicio con veinte casos positivos y veinte negativos que eligió para la demostración. Si vuelve a acertar dieciocho y solo confunde una de las veinte imágenes limpias, quien asiste a la presentación ve dieciocho aciertos en diecinueve avisos. Ese porcentaje impresiona. También ha cambiado de manera radical la frecuencia con que aparecen manchas en la muestra.
+
+En una colección tan pequeña, un único fallo entre veinte imágenes limpias representa un 5 %. Si esa tasa persistiera en las 9.980 imágenes limpias del primer archivo, llegarían 499 avisos incorrectos al escritorio. Es una extrapolación para entender el riesgo de comprar a partir de una demostración. Mediría ambos servicios en la misma colección y publicaría cuántos episodios diferentes contiene además del número de escenas.
+
 ## Una mancha repetida en dos pasadas
 
 La comparación de fotografías que el proveedor de [Tokio Marine](https://www.shift-technology.com/resources/news/tokio-marine-expands-use-of-shift-ai-to-detect-ai-manipulated-images-in-insurance-claims) describe para siniestros ayuda a formular otra pregunta sobre las imágenes de mar. Dos observaciones separadas en el tiempo pueden corresponder al mismo episodio aunque cambien de forma y posición. A la inversa, dos zonas de aspecto parecido pueden tener orígenes distintos. La unidad que financiaría es la investigación de un episodio.
+
+### La costa que Petrobras quería conocer antes
+
+[Petrobras explicó al incorporarse al programa de usuarios tempranos de NISAR](https://agencia.petrobras.com.br/en/w/inovacao/petrobras-usara-tecnologia-da-nasa-para-monitorar-a-margem-equatorial) cómo pensaba observar el tramo de costa brasileña que recorre Amapá, Pará y Maranhão. En el diseño del observatorio ObMEQ figuraban imágenes de radar de distintos satélites y recogida de muestras sobre el terreno. Los objetivos incluían actualizar la cartografía costera y seguir fenómenos como la erosión y el depósito de sedimentos.
+
+El aspecto que me interesa para CNOOC es la posibilidad de consultar cómo se veía ese mismo lugar bajo condiciones parecidas meses antes de que alguien señalara una mancha. Si una forma oscura aparece repetidamente junto a la misma desembocadura, querría saber qué análisis de campo se hicieron en las visitas anteriores. El antecedente orienta la investigación y deja abierta la posibilidad de que esta vez haya ocurrido algo distinto.
+
+Al valorar las dos estrategias distinguiría el coste de construir una referencia del litoral y el coste de consultar esa referencia durante una investigación concreta. El anuncio de Petrobras documenta el diseño y los usos previstos. El informe de Tianjin documenta una campaña realizada. Para comparar la calidad de atribución entre ambas empresas aún faltaría una colección de episodios comparables con una resolución externa.
 
 ## Qué se ahorra al compartir una comprobación
 
@@ -93,10 +139,34 @@ Imaginemos que dos departamentos pagan por separado por interpretar imágenes co
 
 A partir del decimotercer encargo evitado el saldo es positivo. Si cuatro de los catorce supuestos duplicados exigían en realidad un segundo dictamen independiente, el ahorro cae a 150.000 yuanes y faltan 30.000. Un revisor externo clasificaría esas parejas antes de renegociar el contrato.
 
+### Qué compra el segundo dictamen
+
+Desglosaría cada uno de los 15.000 yuanes del ejemplo entre el derecho a acceder a la escena, su preparación y la interpretación profesional. Supongamos que los dos primeros conceptos representan 9.000 y los 6.000 restantes remuneran la lectura. Si el contrato permite compartir el fichero preparado entre analistas, los cuatro casos en que se necesita independencia aún podrían ahorrar 36.000 yuanes.
+
+Con los diez encargos eliminados por completo y cuatro parcialmente compartidos, el ahorro bruto alcanza 186.000 yuanes. Frente a los 180.000 que cuesta el catálogo quedan 6.000. Una licencia adicional de 8.000 para permitir esa circulación interna volvería a poner la cuenta en negativo. Antes de pedir un descuento al proveedor confirmaría qué puede consultar cada filial y durante cuánto tiempo.
+
+La independencia también puede perderse durante la preparación del fichero. Recortar la escena en torno al contorno que eligió el primer analista ya indica al segundo dónde mirar. Para aceptar el ahorro comprobaría que los dos reciben toda el área relevante y pueden consultar la imagen de origen con el mismo nivel de detalle.
+
 ## Lo que ve una segunda persona
 
 Haría que el segundo analista describiera la imagen sin conocer la conclusión del primero. Conservaría la cobertura efectiva y las zonas sin observación suficiente. Si dos lectores coinciden porque ambos recibieron el mismo recorte, la aparente confirmación dice poco sobre lo que quedó fuera del encuadre.
 
+### A partir de qué hora se miden veinte minutos
+
+[CleanSeaNet explica](https://www.emsa.europa.eu/csn-menu/csn-faq/item/2215-what-is-cleanseanet-and-what-information-does-the-cleanseanet-provide.html) que suele proporcionar alertas dentro de los veinte minutos posteriores al paso del satélite. El punto de partida es decisivo. Un suceso que empezó dos horas antes de la toma y un aviso entregado quince minutos después de ella son compatibles con un servicio que cumple ese plazo. Aun así, habrían transcurrido dos horas y cuarto desde el inicio del episodio.
+
+En los expedientes cerrados conservaría la primera hora del episodio que se pudo establecer de manera independiente, la hora de adquisición de la imagen, la de entrega y la de lectura profesional. Si la primera es desconocida, la dejaría así. Sustituirla por la hora del satélite haría desaparecer del informe todo el tiempo en que la zona estuvo sin observar.
+
+### A quién pertenece una atribución
+
+El producto más delicado para CNOOC sería una lista de posibles orígenes ordenados por probabilidad. En un ejercicio de revisión pediría dos versiones de la lista, una que permita dejar el origen sin determinar y otra que obligue a seleccionar una instalación del grupo. Si el origen real queda fuera del catálogo, el segundo sistema se equivoca incluso cuando ha ordenado a la perfección todas las opciones que recibió.
+
+Una forma de auditarlo es retirar del catálogo, en una copia de prueba, el origen confirmado de varios expedientes cerrados. Observaría con qué frecuencia el servicio expresa incertidumbre y con qué frecuencia asigna una confianza elevada al segundo candidato. Pediría al proveedor la versión del catálogo que utilizó cada día. Una instalación nueva o una embarcación ausente pueden cambiar la lista sin que cambie un solo píxel de la fotografía.
+
+En el expediente final mantendría separadas la hipótesis del analista y la conclusión firmada por la persona competente tras revisar las demás pruebas. Si meses después se corrige la atribución, conservaría ambos dictámenes y actualizaría los conjuntos usados para evaluar a los proveedores. De otro modo la siguiente licitación podría premiar al modelo que reprodujo una conclusión ya retirada.
+
 ## La próxima campaña de observación
 
 Dividiría la evaluación por condiciones de observación y superficie cubierta. Contar rondas recompensa repetir el recorrido más sencillo. Comparar cuánto territorio recibió una interpretación verificable en cada estación ayuda a decidir si falta otra fuente de imágenes o capacidad de análisis.
+
+Si el retraso mayor ocurre antes de conseguir una imagen válida, pediría precio por cobertura adicional y por el acceso a observaciones de otras fuentes. Si el fichero ya está disponible y tarda en llegar al analista, revisaría los derechos de acceso y la distribución entre equipos. Reservaría la inversión en reconocimiento para el caso en que la revisión de imágenes interpretables siga consumiendo la mayor parte del tiempo y una prueba independiente demuestre que conserva las pistas importantes.
