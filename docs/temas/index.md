@@ -66,6 +66,49 @@ hide:
 </section>
 
 <section class="s5-section">
+  <div class="s5-section-head"><h2>IA por sectores y comparativas</h2></div>
+  <div class="s5-simple-list">
+    <a class="s5-list-row" href="/temas/ia-en-banca/">
+      <span class="s5-list-row__n">01</span>
+      <span class="s5-list-row__title">IA en banca</span>
+      <span class="s5-list-row__desc">¿Basta con resolver más consultas por hora?</span>
+      <span class="s5-list-row__meta">Casos</span>
+    </a>
+    <a class="s5-list-row" href="/temas/ia-en-retail/">
+      <span class="s5-list-row__n">02</span>
+      <span class="s5-list-row__title">IA en retail</span>
+      <span class="s5-list-row__desc">¿Cómo distinguir una venta recuperada de una sustitución?</span>
+      <span class="s5-list-row__meta">Casos</span>
+    </a>
+    <a class="s5-list-row" href="/temas/ia-en-fabricacion/">
+      <span class="s5-list-row__n">03</span>
+      <span class="s5-list-row__title">IA en fabricación industrial</span>
+      <span class="s5-list-row__desc">¿Qué ocurre si el inspector da demasiadas alarmas?</span>
+      <span class="s5-list-row__meta">Casos</span>
+    </a>
+    <a class="s5-list-row" href="/temas/ia-en-energia/">
+      <span class="s5-list-row__n">04</span>
+      <span class="s5-list-row__title">IA en energía</span>
+      <span class="s5-list-row__desc">¿Cuánto vale recuperar dos horas de un aerogenerador?</span>
+      <span class="s5-list-row__meta">Casos</span>
+    </a>
+    <a class="s5-list-row" href="/temas/ia-en-semiconductores/">
+      <span class="s5-list-row__n">05</span>
+      <span class="s5-list-row__title">IA en semiconductores</span>
+      <span class="s5-list-row__desc">¿Qué cambia al contar solo respuestas válidas?</span>
+      <span class="s5-list-row__meta">Casos</span>
+    </a>
+    <a class="s5-list-row" href="/temas/ia-en-farmaceuticas/">
+      <span class="s5-list-row__n">06</span>
+      <span class="s5-list-row__title">IA en farmacéuticas</span>
+      <span class="s5-list-row__desc">¿Cómo comprobar una mejor selección de centros?</span>
+      <span class="s5-list-row__meta">Casos</span>
+    </a>
+  </div>
+  <p><a href="/temas/inditex-vs-fast-retailing/">Inditex vs Fast Retailing</a> · <a href="/temas/bbva-vs-santander/">BBVA vs Santander</a> · <a href="/temas/ubs-vs-unicredit/">UBS vs UniCredit</a> · <a href="/temas/walmart-vs-inditex/">Walmart vs Inditex</a> · <a href="/temas/broadcom-vs-nvidia/">Broadcom vs NVIDIA</a></p>
+</section>
+
+<section class="s5-section">
   <div class="s5-note-feature">
     <div>
       <div class="s5-eyebrow">Siguiente nivel</div>

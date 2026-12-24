@@ -36,6 +36,20 @@
 - [Agentes de voz en tiempo real](https://5sigmas.com/temas/agentes-voz-tiempo-real/index.html.md): arquitecturas de audio, turn-taking, latencia, tools, WebRTC/SIP, capacidad y evaluación por turno.
 - [Qué es prompt injection](https://5sigmas.com/temas/prompt-injection/index.html.md): por qué contenido externo puede influir en un LLM y qué arquitectura mantiene la autorización fuera del prompt.
 
+## IA por sectores y comparativas
+
+- [IA en banca](https://5sigmas.com/temas/ia-en-banca/index.html.md)
+- [IA en retail](https://5sigmas.com/temas/ia-en-retail/index.html.md)
+- [IA en fabricación industrial](https://5sigmas.com/temas/ia-en-fabricacion/index.html.md)
+- [IA en energía](https://5sigmas.com/temas/ia-en-energia/index.html.md)
+- [IA en semiconductores](https://5sigmas.com/temas/ia-en-semiconductores/index.html.md)
+- [IA en farmacéuticas](https://5sigmas.com/temas/ia-en-farmaceuticas/index.html.md)
+- [Inditex vs Fast Retailing](https://5sigmas.com/temas/inditex-vs-fast-retailing/index.html.md)
+- [BBVA vs Santander](https://5sigmas.com/temas/bbva-vs-santander/index.html.md)
+- [UBS vs UniCredit](https://5sigmas.com/temas/ubs-vs-unicredit/index.html.md)
+- [Walmart vs Inditex](https://5sigmas.com/temas/walmart-vs-inditex/index.html.md)
+- [Broadcom vs NVIDIA](https://5sigmas.com/temas/broadcom-vs-nvidia/index.html.md)
+
 ## Análisis de empresas
 
 - [Catálogo de análisis](https://5sigmas.com/analisis-de-empresas/index.html.md)

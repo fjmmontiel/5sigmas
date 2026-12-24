@@ -66,6 +66,49 @@ hide:
 </section>
 
 <section class="s5-section">
+  <div class="s5-section-head"><h2>Industry guides and company comparisons</h2></div>
+  <div class="s5-simple-list">
+    <a class="s5-list-row" href="/en/temas/ia-en-banca/">
+      <span class="s5-list-row__n">01</span>
+      <span class="s5-list-row__title">AI in banking</span>
+      <span class="s5-list-row__desc">Is handling more enquiries per hour enough?</span>
+      <span class="s5-list-row__meta">Cases</span>
+    </a>
+    <a class="s5-list-row" href="/en/temas/ia-en-retail/">
+      <span class="s5-list-row__n">02</span>
+      <span class="s5-list-row__title">AI in retail</span>
+      <span class="s5-list-row__desc">Did the store save a sale or simply move it?</span>
+      <span class="s5-list-row__meta">Cases</span>
+    </a>
+    <a class="s5-list-row" href="/en/temas/ia-en-fabricacion/">
+      <span class="s5-list-row__n">03</span>
+      <span class="s5-list-row__title">AI in manufacturing</span>
+      <span class="s5-list-row__desc">What happens when inspection raises too many alarms?</span>
+      <span class="s5-list-row__meta">Cases</span>
+    </a>
+    <a class="s5-list-row" href="/en/temas/ia-en-energia/">
+      <span class="s5-list-row__n">04</span>
+      <span class="s5-list-row__title">AI in energy</span>
+      <span class="s5-list-row__desc">How much are two hours of turbine uptime worth?</span>
+      <span class="s5-list-row__meta">Cases</span>
+    </a>
+    <a class="s5-list-row" href="/en/temas/ia-en-semiconductores/">
+      <span class="s5-list-row__n">05</span>
+      <span class="s5-list-row__title">AI in semiconductors</span>
+      <span class="s5-list-row__desc">What changes when only valid answers count?</span>
+      <span class="s5-list-row__meta">Cases</span>
+    </a>
+    <a class="s5-list-row" href="/en/temas/ia-en-farmaceuticas/">
+      <span class="s5-list-row__n">06</span>
+      <span class="s5-list-row__title">AI in pharma</span>
+      <span class="s5-list-row__desc">How can a trial team test site selection?</span>
+      <span class="s5-list-row__meta">Cases</span>
+    </a>
+  </div>
+  <p><a href="/en/temas/inditex-vs-fast-retailing/">Inditex vs Fast Retailing</a> · <a href="/en/temas/bbva-vs-santander/">BBVA vs Santander</a> · <a href="/en/temas/ubs-vs-unicredit/">UBS vs UniCredit</a> · <a href="/en/temas/walmart-vs-inditex/">Walmart vs Inditex</a> · <a href="/en/temas/broadcom-vs-nvidia/">Broadcom vs NVIDIA</a></p>
+</section>
+
+<section class="s5-section">
   <div class="s5-note-feature">
     <div>
       <div class="s5-eyebrow">Next level</div>

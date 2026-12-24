@@ -154,6 +154,19 @@ nav:
           - What is an AI agent?: temas/agentes-ia.md
           - Realtime voice agents: temas/agentes-voz-tiempo-real.md
           - What is prompt injection?: temas/prompt-injection.md
+      - AI by industry:
+          - AI in banking: temas/ia-en-banca.md
+          - AI in retail: temas/ia-en-retail.md
+          - AI in manufacturing: temas/ia-en-fabricacion.md
+          - AI in energy: temas/ia-en-energia.md
+          - AI in semiconductors: temas/ia-en-semiconductores.md
+          - AI in pharma: temas/ia-en-farmaceuticas.md
+      - Company comparisons:
+          - Inditex vs Fast Retailing: temas/inditex-vs-fast-retailing.md
+          - BBVA vs Santander: temas/bbva-vs-santander.md
+          - UBS vs UniCredit: temas/ubs-vs-unicredit.md
+          - Walmart vs Inditex: temas/walmart-vs-inditex.md
+          - Broadcom vs NVIDIA: temas/broadcom-vs-nvidia.md
       - AI and Generative AI Foundations:
           - Introduction: series/fundamentos-ia-iag/00_presentacion_serie.md
           - What is AI?: series/fundamentos-ia-iag/01-que-es-ia.md

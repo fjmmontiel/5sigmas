@@ -97,6 +97,19 @@ nav:
           - Qué es un agente de IA: temas/agentes-ia.md
           - Agentes de voz en tiempo real: temas/agentes-voz-tiempo-real.md
           - Qué es prompt injection: temas/prompt-injection.md
+      - IA por sectores:
+          - IA en banca: temas/ia-en-banca.md
+          - IA en retail: temas/ia-en-retail.md
+          - IA en fabricación industrial: temas/ia-en-fabricacion.md
+          - IA en energía: temas/ia-en-energia.md
+          - IA en semiconductores: temas/ia-en-semiconductores.md
+          - IA en farmacéuticas: temas/ia-en-farmaceuticas.md
+      - Comparativas de empresas:
+          - Inditex vs Fast Retailing: temas/inditex-vs-fast-retailing.md
+          - BBVA vs Santander: temas/bbva-vs-santander.md
+          - UBS vs UniCredit: temas/ubs-vs-unicredit.md
+          - Walmart vs Inditex: temas/walmart-vs-inditex.md
+          - Broadcom vs NVIDIA: temas/broadcom-vs-nvidia.md
       - Fundamentos de IA e IA generativa:
           - Presentación: series/fundamentos-ia-iag/00_presentacion_serie.md
           - ¿Qué es la IA?: series/fundamentos-ia-iag/01-que-es-ia.md
