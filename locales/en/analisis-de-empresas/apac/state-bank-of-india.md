@@ -30,17 +30,43 @@ According to [SBI’s 2025–26 annual report, hosted by BankTrack](https://www.
 
 The March 2026 year end precedes the August presentation. Those figures put the bank in context and identify no spending on YONO Ji. To size the service I would ask how many businesses get in touch outside office hours, which requests can be completed then and which need later intervention. A large balance can generate fewer questions than a shop paying several suppliers every day.
 
+### How many people can ask about one instruction
+
+The [bank’s annual report on page 31](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=31) gets closer to the scale of business banking. At the end of March 2026 YONO Business served around 44 lakh businesses and 59 lakh users, equivalent to 4.4 and 5.9 million. Dividing the counts gives roughly 1.34 users per business. The average leaves open how many can authorise payments.
+
+Two companies with three users in total illustrate the problem. One might have a sole owner who does everything while the other has one person preparing orders and another signing them. An external manager may also work for both. Alert design depends on who can act at each point and which account they have open when checking a phone.
+
+In the [YONO Business section](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=101), SBI says the year’s upgrade enabled over 350 journeys to move from the previous system to a microservices platform. The [analytics chapter](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=109) also describes AskSBI for employees. A late-night enquiry may draw on functions the bank had already built for its portal and knowledge an employee previously looked up.
+
+[Schedule 10 of the standalone accounts](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=207) records additions to other fixed assets, including furniture and fixtures, of about 6,714.49 crore rupees for the year against 4,786.56 crore in the previous one. This broad category excludes premises reported separately. Its increase of 1,927.93 crore leaves the amount devoted to AI and specifically YONO Ji undetermined.
+
+The [depreciation policy](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=220) assigns three years to software and development costs. To assess a future extension of the assistant I would separate assets already serving the whole portal, the cost of checking an order and human coverage needed for an incident. Only the part that changes when adding conversation belongs in the expansion decision.
+
 ## The record the treasurer can download
 
 The [YONO Business transfer manual](https://yonobusiness.sbi.bank.in/ybdocs/User_Manual_Fund_Transfer_and_Quick_Transfer.pdf#page=73) shows a joint authorisation screen where users can print or download transaction status. The example says the order has been sent to the authoriser. A treasurer can hold a perfectly authentic PDF while still waiting for a colleague to sign.
 
 For a supplier holding a truck until payment arrives, the decisive verb changes again. The supplier needs to know whether the credit has arrived. A cropped screenshot showing a reference and creation time might look sufficient for dispatch. In the answer to the payer I would keep the lookup time, literal status and outstanding step together.
 
+### Three similar documents in the inbox
+
+The [transfer initiation manual](https://yonobusiness.sbi.bank.in/ybdocs/3.6%20UM_Initiate_Funds_Transfer.pdf#page=18) includes a downloaded example marked Sent to Authoriser. The [quick transfer manual](https://yonobusiness.sbi.bank.in/ybdocs/3.8%20UM_Quick_Transfer.pdf#page=17) shows another marked Processed. And the [authorisation manual](https://yonobusiness.sbi.bank.in/ybdocs/3.7%20UM_Authorize_Transactons%20%28Authorier_Approver%29%20.pdf#page=16) illustrates downloading the result of a rejection. All three can reach a supplier looking like bank receipts. Each documents a different event.
+
+I would give testers fictional copies with the same partial reference and ask them to reconstruct events without sorting files by name. A late download of an old screen may have a creation time after the rejection. I would therefore check the event time in the bank record before relying on the newest document in the folder.
+
+I would keep the supplier message brief. In the pending case it would say the company prepared the payment and still needs to complete authorisation. After a rejection the next step belongs to treasury, which must review the reason. If the order was processed but receipt remains unconfirmed, I would include the lookup reference and the time of the check.
+
 ## Different payment networks leave different clues
 
 For NEFT, the [Reserve Bank of India](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQNEFT20112026.pdf#page=5) explains how senders and beneficiaries can check with their respective banks. It lists the unique transaction reference, date and amount among useful tracing details. For a different system, IMPS, [NPCI’s statistics](https://www.npci.org.in/what-we-do/imps/imps-bank-performance) distinguish transactions where credit confirmation is still outstanding. Applying that IMPS category to every YONO order would create false certainty.
 
 The first figure I would request from product is the share of enquiries that can be linked to a particular transaction and network inside the authorised session. Elsewhere I would offer general guidance and a way to locate the order. Inferring a transfer from a similar amount would make an error particularly difficult to unwind on the next call.
+
+In its [NEFT questions](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQNEFT20112026.pdf#page=5) the central bank places expected credit within two hours of batch settlement. For an order waiting three hours for a second signature the clock described in that answer has yet to start. An alert counting two hours from when the clerk saved the instruction would trigger a delay investigation prematurely.
+
+For [RTGS](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRTGS15102026.pdf#page=5), the same institution describes a positive confirmation sent by the beneficiary bank after crediting the account. This is a message between institutions that answers part of the supplier’s question. The supplier may still have to match the receipt with an invoice. If it requested an order number and the reference arrived incomplete, the issue remains open in its books.
+
+The truck test therefore needs two distinct outcomes. The bank establishes that the transfer reached its destination. The supplier recognises it as payment for the shipment waiting at the loading bay. Improvement in the second stage may depend more on agreeing a commercial reference format than on checking financial status every minute.
 
 ## Three levels of authority in one conversation
 
@@ -52,15 +78,35 @@ A general question about finding the approval menu can be answered from current 
 
 I would test conversations where a customer switches companies halfway through. I would also include two orders on the same day for the same amount but with different recipients. A correct answer must preserve the right reference and distinguish “awaiting signature” from “sent”. When information is missing, a clarification can be the best response.
 
+### What other banks offer the same treasury team
+
+[HDFC Bank](https://www.hdfc.bank.in/msme-banking/payments-and-collections/e-net-services) describes multiple authorisation levels in ENet. [ICICI Bank](https://www.icici.bank.in/business-banking/cms/payment-solutions/bulk-payments/bizpay360) lets BizPay360 users upload multiple payments in one file, approve it through a maker-checker process and download reports. It also highlights individual statement debits as a reconciliation aid. I would compare SBI on those two points before measuring how fluent its responses sound.
+
+I would give each team a mock batch with one rejected item, one pending and one complete. The preparer should locate their part of the work. The signatory should see what remains to approve. The administrator should reconcile entries without creating another valid order. I would measure combined time across all three people and how often they sent one another the file.
+
 ## The second signature clock
 
 {{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/contraste-economico.html", anim_shell="on") }}
 
 If most delay concerns companies waiting for a signature, I would test notifying the signatory they designate. I would compare that with a more detailed chat explanation. The company would retain the choice of signer and the bank would check that authority is current when the signer opens the transaction.
 
+I would split the wait into three periods. From recording the order to notifying the signatory, from notification to opening it and from opening it to deciding. If the company already calls when the file is ready, an extra message may do little for the first period. The signatory might be waiting for a corrected invoice.
+
+Suppose a reminder brings opening forward from ten to nine. If the supplier corrects the invoice at half past ten, authorisation may still arrive at the same time. But if the signatory spots the missing document at nine and requests it immediately, the correction might also come earlier. I would retain the time of the first information request to distinguish those stories.
+
+A timely rejection can be an excellent outcome. If treasury discovers the supplier account is wrong, the sooner it gets the reason the more time it has to check. I would avoid rewarding a branch for the percentage of orders approved after a reminder. I would measure time to a valid decision and the share of decisions that needed correction.
+
 ## What the morning shift inherits
 
 On handover I would save the enquiry identifier and the last verified status with its timestamp. The person opening the case the next day would refresh the record before replying. An overnight credit should close the correct investigation even if nobody returns to the chat.
+
+### What remains of the overnight work
+
+For the handover I would place two easily confused times together. The first records when status was observed and the second when it last changed. A seven in the morning lookup may return an authorisation from eleven the night before. Copying seven as signing time would attribute eight hours of waiting to the wrong party.
+
+I would give the handler a queue ranked by the next deadline still within reach. An invoice accepted by the supplier until noon may leave room for clarification. A rejected salary due before the office opens deserves different treatment. Where the deadline is unknown, the assistant’s response should let the company state it and the handler verify it.
+
+I would then ask staff how many investigations they could continue without requesting the file again. If carrying context forward saves customers repeating their message but forces staff to download the whole batch again, time recovered on one screen may be lost on the next. Review should extend to the last resolved item.
 
 ## Seventy chats ended. How many issues were resolved?
 
@@ -80,6 +126,20 @@ I would compare the assistant with existing search and support during equivalent
 
 I would expand guidance to the correct signatory if verified completion rises without duplicate orders or disclosure across businesses. For payment enquiries, the strongest test comes after the conversation, when the answer can be reconciled with the bank’s record.
 
+The initial three hours need a qualification. Suppose resolving the ten cases lacking evidence takes nine additional minutes per company. Ninety minutes would remain before paying for the platform. At an assumed fully loaded staff cost of 600 rupees an hour, the maximum budget for serving those hundred conversations would be 900 rupees. This is a scenario for comparing offers.
+
+A per-conversation offer and an active-company offer react differently to payday. If all hundred companies ask twice and staff handling costs stay the same, a conversation tariff can absorb only 4.50 rupees per session before exhausting the margin. The company tariff retains a maximum of nine rupees in the example.
+
+There is a third option. If many second enquiries ask whether a signature has arrived, I would test an automatic status update inside the portal. I would let companies opt in and measure whether repeat visits fall without obscuring rejections. That comparison would help choose between funding another conversational answer and improving information already on screen.
+
 ## Valuing a payroll night
 
 A company may ask just once about a payroll file covering hundreds of employees. I would examine the outcome by file and by individual instruction. If 199 of 200 credits show as complete, the enquiry about the missing person stays open however high the rounded percentage. Expanding the service depends on isolating that exception without showing the caller the rest of the payroll.
+
+In the interactive example every company sends the same number of payments. The confirmation rate per employee stays fixed. Only the distribution of outstanding items among companies changes. That distribution determines how many treasurers have a reason to call first thing.
+
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/decision.html", anim_shell="on") }}
+
+When all ten outstanding items sit with one company, I would first look for a common feature of its file. When spread across ten, I would ask whether all used the same network or reached the same beneficiary bank. These are investigative hypotheses. Testing them requires keeping both the individual item and its batch visible.
+
+Returning to the eleven o’clock enquiry, I would ask for an answer the treasurer can use without deciphering a screenshot. Which instruction was found, what last changed, who can act and when will there be another check? The truck leaves when the supplier recognises the receipt. Until then, retaining the right reference may keep the business from paying twice for one delivery.

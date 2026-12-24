@@ -32,6 +32,16 @@ Think of a loan. The bank charges the borrower interest and pays to fund the loa
 
 {{ include_html("snippets/analisis-de-empresas/apac/mufg/banco.html", anim_shell="on") }}
 
+### Three investments behind a single form
+
+In its [June 2026 shareholder meeting materials](https://www.mufg.jp/dam/ir/stock/meeting/pdf/convocation2606_en.pdf#page=52), MUFG puts group capital investment for the year at 504,891 million yen. MUFG Bank accounts for 330,915 million, about 65.5%. The table includes tangible and intangible fixed assets, including software. Even the bank figure brings together projects with very different useful lives and customers.
+
+The [consolidated balance sheet](https://www.mufg.jp/dam/ir/fs/2025/pdf/summary2603_en.pdf#page=6) puts software at 793,542 million yen at the end of March 2026, against 669,248 million at the previous close. The 124,294 million difference is the change in carrying value between two dates. Establishing additions for the year would also require accounting for amortisation, disposals and changes in consolidation scope.
+
+In Nagoya I would distinguish the subsidiary’s investment in Ripcord, the facility preparing and reading documents and the IT service responding to branches. The first can produce a financial investment gain or loss even if lookup volumes stay flat. The other two determine the cost of locating a form when the customer needs it.
+
+The published figures leave the archive AI’s share of general accounts unidentified. To assess the next contract I would ask for cost per box received, cost per page passing checks and the fee for keeping search available after bulk reading ends. These three prices behave differently as the last box approaches.
+
 ## The machine that arrived in Nagoya
 
 MUFG Bank announced its decision to use Ripcord technology in July 2020. It installed equipment in a dedicated facility at its Shikatsu centre in Nagoya. Travel restrictions that year turned the simple matter of getting the supplier’s engineers into Japan to adjust the machines into a project of its own. [Deployment account](https://www.ip.mufg.jp/en/insights/20240226/).
@@ -41,6 +51,16 @@ Ripcord combines automated paper feeding, staple removal, scanning and optical c
 {{ include_html("snippets/analisis-de-empresas/apac/mufg/lectura.html", anim_shell="on") }}
 
 The bank’s account supports a case for AI in document processing. It would be a stretch to say that a model independently authenticates seals or authorises transactions. Those decisions would require different evidence from document classification and retrieval.
+
+### From first contact to regular production
+
+The [2022 integrated report in Japanese](https://www.mufg.jp/dam/ir/report/disclosure/pdf/ir2022_all_ja_print.pdf#page=53) dates the team’s introduction to Ripcord to 2018. The initial demonstration ran into trouble and the supplier addressed it on site. The account matters because the most useful archive for choosing a machine is precisely the one containing forms that jam in the first demonstration.
+
+In its [account of the start](https://www.mufg.jp/profile/strategy/dx/articles/0087/index.html), MUFG says it began digitising stored forms in 2021. The 2022 report states that all machines were in full operation from March that year and around eighty people were involved in digitisation. That figure helps picture the centre. It counts people working on the process and leaves any workforce savings undetermined.
+
+To understand the division of labour I would follow a trolley of folders. I would time the wait for intake inventory checks, the scanning itself and the period set-aside sheets spend waiting for a decision. A staff member who recognises an old form design in seconds can save the team hours of reclassifying an entire box.
+
+I would also record folders removed before the batch is finished. A branch might call because the account holder is waiting at the desk. Serving that exception without losing the position of other pages is part of the service during transition. A pages-per-minute count barely captures that interruption.
 
 ## Five years was a forecast
 
@@ -54,6 +74,16 @@ As the archive is digitised, customer needs change. [MUFG describes switching to
 
 I would make two forecasts for the archive. One would start with pages awaiting preparation and their cost. The other would start with monthly requests from accounts still needing the record, adding retrospective searches separately. If demand falls before scanning ends, I would revisit box order and staffing for enquiries. The need to preserve a record is separate from how often it is requested.
 
+### How demand changes as seals disappear
+
+[MUFG’s guide to accounts without a seal](https://www.bk.mufg.jp/tsukau/inkanless/index.html) distinguishes accounts with a seal already registered and the routes for changing arrangements, including certain app procedures after loss or a name change. That complicates a forecast based solely on account age. An old account can remain active while generating fewer and fewer requests for its historical form.
+
+[Mizuho](https://www.mizuhobank.co.jp/account/branch_noseal.html) describes transactions in which an identity check replaces a seal and specifies a limitation for accounts with a lost registered seal. [SMBC](https://qa.smbc.co.jp/faq/show/8686?back=front%2Fcategory%3Ashow&category_id=57&page=1&site_domain=default&sort=sort_access&sort_order=desc&wizard_id=43) explains that certain paper direct debit applications for accounts without seals require customer confirmation through SMBC Direct. If the deadline expires the form may go back to the collecting organisation.
+
+The comparison shows that checking a seal impression can disappear while handling a paper form continues. To evaluate MUFG I would choose the same direct debit request at all three banks and record steps for the customer, branch worker and collecting company. Total time may depend on how long that company takes to send a corrected form.
+
+For future planning I would build one lookup curve by account opening date and another by date of the latest seal change. If the curves diverge, prioritising the oldest forms may occupy machinery with records rarely retrieved. I would measure how demand changes after a campaign to switch customers to accounts without seals.
+
 ## The cost of being wrong very rarely
 
 Suppose one page in ten thousand ends up misfiled. Across 300 million pages that would mean 30,000 mistakes. At four minutes a check, reviewing those errors would take 2,000 hours even if the team knew where to look. This is a sensitivity test. The sources cited here give no such error rate for MUFG.
@@ -62,9 +92,19 @@ Suppose one page in ten thousand ends up misfiled. Across 300 million pages that
 
 I would start measuring the project at the branch. Sample real requests from each predecessor bank and independently check whether the first search returns the correct record. Track requests for paper and apparent matches that fail when someone checks the account. Which old layout still sends a member of staff back to the warehouse for a box?
 
+Errors may cluster in one generation of forms. Suppose one layout accounts for 1% of the 300 million pages and half the 30,000 errors in the example. That layout would have 15,000 errors in three million pages, one in two hundred. A branch inheriting that archive would have a very different experience from the average.
+
+I would keep two samples. One comes from randomly selected boxes and estimates work across the bank. The other covers every family of forms however small its volume. For decisions on the troublesome layout I would use the second. To budget annual hours I would restore each family’s weight in actual requests.
+
 ## Two archives changing during digitisation
 
 In document reading at [China Shenhua](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003774.pdf#page=119), the shift helps establish which record applied. At MUFG a flawless scan may show a superseded seal. For each batch I would identify updates received between a folder leaving its branch and its digital copy becoming available.
+
+I would retain three dates to reconstruct a replacement. When the change was submitted, when it took effect on the account and when it appeared in the digital index. A new image may arrive before a requested change takes effect. Always choosing the latest file created would be as risky as accepting the first form returned by a search.
+
+Suppose the branch receives a request on Tuesday after the box left on Monday. Monday’s batch goes live on Wednesday. I would ask staff to run a historical lookup for Monday and another for Wednesday using fictional accounts. The answer should identify the applicable document on each date and flag an exception if the change is still pending.
+
+When two accounts share a form, updating one link may leave the other unchanged. The test would require finding the image through both routes and showing which relationship remains current. Whoever corrects the error must be able to fix one association without depriving the second branch of its required lookup.
 
 ## Opening the archive a second time
 
@@ -74,10 +114,30 @@ Savings can arise years after scanning when a branch requests a card. I would co
 
 At 2,400 queries the surplus would be 300,000 yen. If one in five still needs paper, 1,920 remain useful and the loss is 60,000. A legible page without a verifiable account link belongs in that second group.
 
+### Which boxes go through the machine first
+
+At the assumed cost the month needs two thousand avoided physical lookups to break even. Out of 2,400 requests up to four hundred can end up back on paper without a loss. If 480 fail, recovering eighty lookups would be enough before any further costs. The archive manager needs to know whether those eighty belong to a box that can be fixed in one go.
+
+Suppose preparing a box again costs 90,000 yen and saves forty monthly lookups at 750 each. Stable demand would repay the outlay in three months. If half the accounts stop using seals the following month and requests also halve, the first two months together would contribute 45,000 yen. A further three months at the reduced rate would be needed.
+
+A branch with many urgent lookups deserves separate treatment. If locating paper means asking the customer to return another day, 750 yen captures only part of the cost. I would ask how many tasks staff complete on the first visit and check whether freed slots are used to serve other people.
+
 ## The folder with two holders
 
 I would sample folders with multiple accounts and amended attachments. Custodians would check that every page retains its association after staple removal. Original branches would clear exceptions before normal archive access is retired. I would track scanned pages separately from complete files branches can retrieve.
 
+The greatest risk arises when correcting what appears to be a uniform fault across a batch. If an old form puts two account numbers on one side, a rule designed for the first family can alter the second. Before republishing the batch I would check changed lookups and a sample of unchanged ones against the source documents.
+
+I would seek acceptance from one branch handling the usual cases and another barely familiar with the format. The first knows when a result looks strange. The second reveals how much the process depends on the memory of employees from before the banks were integrated. That dependency becomes more important as those staff retire.
+
 ## The last warehouse still open
 
 Digitising almost everything may leave rent unchanged if remaining boxes still occupy the premises. To estimate space savings I would ask when an entire unit can first be vacated and which costs continue for retained originals.
+
+The simulation keeps the remaining original count constant. Each unit has its own contract and all four cost the same. The difference comes from whether the remainder can be consolidated while meeting custody and box identification requirements.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mufg/decision.html", anim_shell="on") }}
+
+If each unit cost 100,000 yen per month, going from four occupied units to one would release 300,000 a month. With moving and fresh inventory checks costing 600,000 yen, two full months of savings would be needed. If the lease expires in six months with no early exit, savings would start at renewal even if the move ends tomorrow.
+
+Before approving that move I would request one last blind search for a shared form. The branch would need to find the right copy, explain which accounts it still applies to and locate the original if required. A picture of the empty shelf documents recovered space. That final lookup shows the archive still works.

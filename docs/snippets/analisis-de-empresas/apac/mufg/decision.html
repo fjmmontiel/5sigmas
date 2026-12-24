@@ -1,0 +1,44 @@
+<div class="mufg-decision" data-demo="mufg-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.mufg-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.shelves {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:.9rem 0}
+.shelves div {display:grid;grid-template-columns:repeat(5,1fr);gap:3px;border-bottom:5px solid var(--a);padding-bottom:3px}
+.shelves span {display:flex;align-items:center;justify-content:center;min-height:1.55rem;font-weight:bold;background:var(--bg);border:1px solid currentColor;font-size:.81rem}
+.shelves div.free {border-color:var(--b);border-bottom-style:dashed}
+.shelves span:empty {border-style:dotted;background:transparent}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .mufg-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Cuatro cajas mantienen abierto el almacén</h3>
+<p>Se pueden retirar 16 de 20 cajas. El alquiler se paga por módulo completo de cinco huecos. Cambia la ubicación de las cuatro cajas que aún necesitan custodia.</p>
+<fieldset><legend>Distribución de los originales</legend>
+<label><input type="radio" name="mufg-decision" value="0" checked><span>4 módulos</span></label>
+<label><input type="radio" name="mufg-decision" value="1"><span>2 módulos</span></label>
+<label><input type="radio" name="mufg-decision" value="2"><span>1 módulo</span></label>
+<div class="case case0"><div class="shelves" aria-hidden="true"><div><span>1</span><span></span><span></span><span></span><span></span></div><div><span>2</span><span></span><span></span><span></span><span></span></div><div><span>3</span><span></span><span></span><span></span><span></span></div><div><span>4</span><span></span><span></span><span></span><span></span></div></div>
+<b>Módulos libres · 0 de 4</b>
+<p>Ahorro potencial de alquiler · 0 %</p></div>
+<div class="case case1"><div class="shelves" aria-hidden="true"><div><span>1</span><span>2</span><span></span><span></span><span></span></div><div><span>3</span><span>4</span><span></span><span></span><span></span></div><div class="free"><span></span><span></span><span></span><span></span><span></span></div><div class="free"><span></span><span></span><span></span><span></span><span></span></div></div>
+<b>Módulos libres · 2 de 4</b>
+<p>Ahorro potencial de alquiler · 50 %</p></div>
+<div class="case case2"><div class="shelves" aria-hidden="true"><div><span>1</span><span>2</span><span>3</span><span>4</span><span></span></div><div class="free"><span></span><span></span><span></span><span></span><span></span></div><div class="free"><span></span><span></span><span></span><span></span><span></span></div><div class="free"><span></span><span></span><span></span><span></span><span></span></div></div>
+<b>Módulos libres · 3 de 4</b>
+<p>Ahorro potencial de alquiler · 75 %</p></div>
+</fieldset>
+<p class="source">Hipótesis de 5sigmas con módulos independientes. Los números identifican originales que deben conservarse.</p></div>

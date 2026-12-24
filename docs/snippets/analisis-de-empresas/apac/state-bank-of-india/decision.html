@@ -1,0 +1,40 @@
+<div class="state-bank-of-india-decision" data-demo="state-bank-of-india-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.state-bank-of-india-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.pays {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.34rem;margin:.9rem 0}
+.pays div {text-align:center;font-size:.73rem;border-bottom:4px solid var(--b);background:var(--bg);padding:.25rem .05rem}
+.pays .openpay {border-color:var(--c)}
+.pays b {display:block;font-size:1.04rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .state-bank-of-india-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Diez abonos pendientes entre mil nóminas</h3>
+<p>Diez empresas envían cien nóminas cada una. Se han confirmado 990 abonos. Distribuye los diez pendientes y observa a cuántas empresas se puede dar el cierre.</p>
+<fieldset><legend>Distribución de los diez casos</legend>
+<label><input type="radio" name="state-bank-of-india-decision" value="0" checked><span>Una empresa</span></label>
+<label><input type="radio" name="state-bank-of-india-decision" value="1"><span>Cinco</span></label>
+<label><input type="radio" name="state-bank-of-india-decision" value="2"><span>Diez</span></label>
+<div class="case case0"><div class="pays"><div class="openpay">A<b>10</b></div><div>B<b>0</b></div><div>C<b>0</b></div><div>D<b>0</b></div><div>E<b>0</b></div><div>F<b>0</b></div><div>G<b>0</b></div><div>H<b>0</b></div><div>I<b>0</b></div><div>J<b>0</b></div></div>
+<b>9 de 10 remesas completas</b><p>Abonos confirmados · 99 %</p></div>
+<div class="case case1"><div class="pays"><div class="openpay">A<b>2</b></div><div class="openpay">B<b>2</b></div><div class="openpay">C<b>2</b></div><div class="openpay">D<b>2</b></div><div class="openpay">E<b>2</b></div><div>F<b>0</b></div><div>G<b>0</b></div><div>H<b>0</b></div><div>I<b>0</b></div><div>J<b>0</b></div></div>
+<b>5 de 10 remesas completas</b><p>Abonos confirmados · 99 %</p></div>
+<div class="case case2"><div class="pays"><div class="openpay">A<b>1</b></div><div class="openpay">B<b>1</b></div><div class="openpay">C<b>1</b></div><div class="openpay">D<b>1</b></div><div class="openpay">E<b>1</b></div><div class="openpay">F<b>1</b></div><div class="openpay">G<b>1</b></div><div class="openpay">H<b>1</b></div><div class="openpay">I<b>1</b></div><div class="openpay">J<b>1</b></div></div>
+<b>0 de 10 remesas completas</b><p>Abonos confirmados · 99 %</p></div>
+</fieldset>
+<p class="source">Ejemplo de 5sigmas. Cada casilla muestra los abonos pendientes de una empresa. El cero indica que puede cerrar su remesa.</p></div>

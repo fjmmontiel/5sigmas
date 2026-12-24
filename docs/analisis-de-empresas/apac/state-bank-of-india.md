@@ -47,17 +47,43 @@ Según la [memoria de SBI de 2025-26, reproducida por BankTrack](https://www.ban
 
 El cierre de marzo de 2026 precede a la presentación de agosto. Esas cifras sitúan al banco y no identifican un gasto en YONO Ji. Para dimensionar el servicio pediría el número de empresas que contactan fuera del horario de oficina, cuántas gestiones pueden cerrar entonces y cuáles necesitan una intervención posterior. Una cuenta con un saldo grande puede generar menos consultas que un comercio que paga a varios proveedores cada día.
 
+### Cuántas personas pueden preguntar por una misma orden
+
+La [memoria del banco en su página 31](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=31) aproxima mejor la escala de la banca de empresas. Al cierre de marzo de 2026, YONO Business daba servicio a unos 44 lakh de empresas y 59 lakh de usuarios, equivalentes a 4,4 y 5,9 millones. Hay aproximadamente 1,34 usuarios por empresa al dividir los dos recuentos. La media deja sin resolver cuántos tienen capacidad para autorizar pagos.
+
+Dos empresas con tres usuarios en total ilustran el problema. Una puede tener un único titular que lo hace todo y la otra una persona que prepara órdenes y otra que las firma. También puede haber un gestor externo que trabaja para ambas. El diseño de las alertas depende de quién pueda actuar en cada momento y de qué cuenta tiene abierta cuando consulta el teléfono.
+
+En el [apartado de YONO Business](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=101), SBI explica que la renovación del ejercicio permitió trasladar más de 350 recorridos desde el sistema anterior a una plataforma de microservicios. En [el capítulo de analítica](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=109) aparece también AskSBI para empleados. Una consulta nocturna puede apoyarse en funciones que el banco ya había desarrollado para el portal y en conocimiento que antes buscaba un gestor.
+
+El [anexo 10 de las cuentas individuales](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=207) registra altas en otros activos fijos, incluidos mobiliario e instalaciones, de unos 6.714,49 crore de rupias en el ejercicio, frente a 4.786,56 crore en el anterior. Esta categoría amplia excluye la línea de inmuebles que se presenta aparte. Su incremento de 1.927,93 crore deja indeterminada la cantidad dedicada a IA y a YONO Ji en particular.
+
+La [política de depreciación](https://www.banktrack.org/download/annual_report_2025_95/260609_sbi_annual_report_fy2026.pdf#page=220) asigna tres años al software y al coste de su desarrollo. Para valorar una futura extensión del asistente separaría los activos que ya prestan servicio a todo el portal, el coste de consultar la situación de una orden y la cobertura humana que necesita una incidencia. Solo la parte que cambia al añadir la conversación entra en la decisión de ampliar.
+
 ## La prueba que el tesorero puede descargar
 
 El [manual de transferencias de YONO Business](https://yonobusiness.sbi.bank.in/ybdocs/User_Manual_Fund_Transfer_and_Quick_Transfer.pdf#page=73) muestra una pantalla de autorización conjunta en la que se puede imprimir o descargar el estado de la operación. El ejemplo dice que la orden se ha enviado al autorizador. Un tesorero puede tener en su poder un PDF perfectamente auténtico y seguir esperando a que un compañero firme.
 
 Para un proveedor que retiene el camión hasta cobrar, el verbo decisivo cambia otra vez. Necesita saber si ha recibido el abono. Si le llega una captura con el estado recortado, una referencia y la hora de creación pueden parecer suficientes para despachar. En la respuesta al ordenante mantendría juntos la hora de consulta, el estado literal y el paso que queda pendiente.
 
+### Tres documentos parecidos en la bandeja de entrada
+
+El [manual de inicio de transferencias](https://yonobusiness.sbi.bank.in/ybdocs/3.6%20UM_Initiate_Funds_Transfer.pdf#page=18) contiene un ejemplo descargado con el estado en inglés Sent to Authoriser. El [manual de transferencias rápidas](https://yonobusiness.sbi.bank.in/ybdocs/3.8%20UM_Quick_Transfer.pdf#page=17) muestra otro con la palabra Processed. Y el [manual de autorización](https://yonobusiness.sbi.bank.in/ybdocs/3.7%20UM_Authorize_Transactons%20%28Authorier_Approver%29%20.pdf#page=16) permite descargar el resultado de un rechazo. Los tres pueden llegar al proveedor con aspecto de justificante bancario. Cada uno acredita un hecho diferente.
+
+Daría al equipo de pruebas copias ficticias con la misma referencia parcial y pediría reconstruir lo ocurrido sin ordenar los archivos por nombre. Una descarga tardía de una pantalla antigua puede tener una hora de creación posterior a la del rechazo. Por eso comprobaría la fecha del hecho en el registro del banco antes de utilizar el documento más reciente de la carpeta.
+
+El texto que enviaría al proveedor sería breve. En el caso pendiente indicaría que la empresa ha preparado el pago y tiene que completar la autorización. Ante un rechazo, el siguiente paso corresponde a la tesorería que debe revisar el motivo. Si la orden se procesó y falta constancia del abono, incluiría la referencia necesaria para localizarla y la hora a la que se comprobó.
+
 ## Cada red deja una pista distinta
 
 Para NEFT, el [Banco de la Reserva de la India](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQNEFT20112026.pdf#page=5) explica cómo el ordenante y el beneficiario pueden consultar a sus respectivas entidades. Menciona la referencia única de la operación, la fecha y el importe entre los datos útiles para localizarla. En otro sistema, IMPS, [NPCI distingue en sus estadísticas](https://www.npci.org.in/what-we-do/imps/imps-bank-performance) operaciones cuya confirmación de abono sigue pendiente. Tomar esa categoría de IMPS y aplicarla a toda orden de YONO crearía una certeza ficticia.
 
 El primer dato que pediría al equipo de producto es la proporción de consultas que se pueden enlazar con una operación y una red concretas dentro de la sesión autorizada. En las demás ofrecería instrucciones generales y una vía para localizar la orden. Atribuir a la cuenta una transferencia deducida por semejanza de importe haría muy difícil corregir el error en la siguiente llamada.
+
+En las [preguntas de NEFT](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQNEFT20112026.pdf#page=5) el banco central sitúa la expectativa de abono dentro de las dos horas siguientes a la liquidación del lote. Para una orden que lleva tres horas esperando la segunda firma, el reloj descrito en esa respuesta ni siquiera ha empezado. Un aviso que cuente dos horas desde que el administrativo guardó la orden dispararía una investigación por retraso antes de tiempo.
+
+Para [RTGS](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRTGS15102026.pdf#page=5), el mismo organismo describe una confirmación positiva que el banco beneficiario envía tras acreditar la cuenta. Es un mensaje entre entidades que permite responder a una parte de la pregunta del proveedor. El proveedor puede tener todavía que casar el ingreso con una factura. Si pidió incluir un número de pedido y la referencia llegó incompleta, la incidencia sigue abierta en su contabilidad.
+
+La prueba del camión necesita por tanto dos cierres distintos. El banco acredita que la transferencia alcanzó su destino. El proveedor reconoce que corresponde a la entrega que espera en el muelle. Una mejora en la segunda etapa puede depender más de acordar el formato de la referencia comercial que de volver a consultar el estado financiero cada minuto.
 
 ## Tres grados de autoridad en la misma conversación
 
@@ -69,15 +95,35 @@ Una pregunta general sobre dónde encontrar el menú de aprobación puede resolv
 
 Probaría conversaciones en las que el cliente cambia de empresa a mitad de la consulta. También incluiría dos órdenes idénticas en importe y fecha con destinatarios distintos. Un resultado correcto debe remitir a la referencia adecuada y conservar la diferencia entre «pendiente de firma» y «enviado». Si falta información, pedir una aclaración puede ser la mejor respuesta del turno.
 
+### Qué ofrecen otros bancos a la misma tesorería
+
+[HDFC Bank](https://www.hdfc.bank.in/msme-banking/payments-and-collections/e-net-services) describe varios niveles de autorización en ENet. [ICICI Bank](https://www.icici.bank.in/business-banking/cms/payment-solutions/bulk-payments/bizpay360) permite en BizPay360 cargar varios pagos en un archivo, aprobarlo mediante un circuito de preparación y comprobación y descargar informes. También señala que los cargos individuales en el extracto facilitan la conciliación. Son dos puntos en los que compararía la propuesta de SBI antes de medir la fluidez de las respuestas.
+
+Entregaría a cada equipo una remesa ficticia con una línea rechazada, otra pendiente y otra completada. Quien preparó el archivo debería localizar su parte del trabajo. El firmante debería ver qué queda por aprobar. La persona de administración tendría que cuadrar los movimientos sin volver a crear una orden válida. Mediría el tiempo conjunto de las tres personas y el número de veces que se enviaron el archivo.
+
 ## El reloj de la segunda firma
 
 {{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/contraste-economico.html", anim_shell="on") }}
 
 Si las empresas que esperan una firma concentran el retraso, probaría un aviso al apoderado designado por ellas. Compararía su efecto con el de una explicación más detallada en el chat. La empresa conservaría la elección del firmante y el banco comprobaría que el permiso sigue vigente cuando esa persona abre la operación.
 
+Distinguiría tres tiempos dentro de la espera. Desde que se registra la orden hasta que alguien avisa al firmante, desde el aviso hasta que esa persona la abre y desde la apertura hasta que decide. Si la empresa ya avisa por teléfono al terminar de preparar el fichero, un mensaje adicional puede cambiar muy poco el primer tramo. Quizá el firmante esté esperando una factura rectificada.
+
+Imaginemos que un aviso adelanta la apertura de las diez a las nueve. Si el proveedor corrige la factura a las diez y media, la autorización puede seguir llegando a la misma hora. En cambio, si el firmante detecta a las nueve que falta el documento y lo pide de inmediato, la corrección también podría adelantarse. Para distinguir ambas historias guardaría la hora de la primera petición de información.
+
+Un pago rechazado a tiempo puede ser un resultado excelente. Si la tesorería descubre que la cuenta del proveedor es incorrecta, cuanto antes tenga el motivo más margen tendrá para verificarlo. Evitaría premiar a la oficina por el porcentaje de órdenes aprobadas después del recordatorio. Mediría el tiempo hasta una decisión válida y la proporción de decisiones que hubo que corregir.
+
 ## Qué recibe el turno de mañana
 
 En una derivación guardaría el identificador de la consulta y el último estado comprobado, con su hora. Quien abre el caso al día siguiente consultaría de nuevo el registro antes de responder. El objetivo es que un abono recibido de madrugada cierre la investigación correcta, incluso si nadie volvió a escribir en el chat.
+
+### Qué queda del trabajo de madrugada
+
+Al organizar el relevo pondría próximas dos horas que suelen confundirse. La primera indica cuándo se observó el estado y la segunda cuándo se produjo el último cambio. Una consulta a las siete de la mañana puede devolver una autorización de las once de la noche. Copiar las siete como hora de la firma desplazaría ocho horas de espera a la empresa equivocada.
+
+Daría al gestor una cola priorizada por el próximo vencimiento que todavía se pueda proteger. Una factura que el proveedor acepta hasta mediodía puede dejar espacio para aclaraciones. Una nómina rechazada que debe pagarse antes de abrir la oficina merece atención distinta. Si se desconoce el plazo, la respuesta del asistente debería permitir que la empresa lo indique y que el gestor pueda comprobarlo.
+
+Preguntaría después al gestor cuántas investigaciones pudo continuar sin volver a solicitar el fichero. Si la transferencia de contexto evita que el cliente repita su mensaje pero obliga a descargar otra vez toda la remesa, el tiempo recuperado en una pantalla puede perderse en la siguiente. La revisión debe incluir hasta la última línea resuelta.
 
 ## Setenta chats cerrados, ¿cuántas gestiones resueltas?
 
@@ -97,6 +143,20 @@ Compararía el asistente con el buscador y la atención ya existentes en franjas
 
 Ampliaría las consultas que orientan al firmante correcto si aumenta la finalización verificada sin aumentar órdenes duplicadas ni revelar datos de otra sociedad. En una consulta sobre pagos, la prueba más útil llega después de la conversación, cuando se puede conciliar la respuesta con el registro del banco.
 
+A las tres horas iniciales les falta una condición. Imaginemos que resolver los diez casos sin evidencia lleva nueve minutos adicionales por empresa. Quedarían noventa minutos antes de pagar por la plataforma. Si el coste completo del gestor fuera de 600 rupias por hora, el presupuesto máximo disponible para atender esas cien conversaciones sería de 900 rupias. Es un supuesto para comparar ofertas.
+
+Una oferta por conversación y otra por empresa activa reaccionan de manera distinta al día de nóminas. Si las cien empresas preguntan dos veces y el coste de tratar los casos humanos permanece igual, una tarifa por conversación solo puede consumir 4,50 rupias por mensaje inicial de cada sesión antes de agotar el margen. La tarifa por empresa conserva un máximo de nueve rupias en el ejercicio.
+
+Hay una tercera opción. Si buena parte de las segundas consultas pregunta si ya llegó una firma, probaría una actualización automática del estado dentro del portal. Daría a la empresa la opción de recibirla y mediría si disminuyen las visitas repetidas sin ocultar los rechazos. La comparación permitiría decidir si financiar otra respuesta conversacional o mejorar la información que ya aparece en pantalla.
+
 ## Cómo valorar una noche de nóminas
 
 Una empresa puede preguntar una sola vez por una remesa con centenares de empleados. Revisaría el resultado por remesa y por instrucción individual. Si 199 de 200 abonos constan como completados, la consulta sobre la persona que falta seguirá abierta aunque el porcentaje agregado redondee al alza. Ampliar el servicio depende de que se pueda aislar esa excepción sin enseñar al interlocutor el resto de la nómina.
+
+En el ejemplo interactivo siguiente todas las empresas envían el mismo número de pagos. La tasa de confirmación por empleado permanece fija. Lo único que cambia es el reparto de los pendientes entre empresas. Ese reparto determina cuántos tesoreros tienen un motivo para llamar a primera hora.
+
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/decision.html", anim_shell="on") }}
+
+Cuando los diez pendientes se concentran en una empresa, empezaría por buscar una característica común del fichero. Cuando se reparten entre diez, preguntaría si todos viajaron por la misma red o llegaron al mismo banco beneficiario. Son hipótesis de investigación. Para comprobarlas hace falta mantener visibles tanto la línea individual como el conjunto al que pertenece.
+
+Al regresar a la consulta de las once, pediría una respuesta que el tesorero pueda utilizar sin interpretar una captura. Qué orden se ha localizado, cuál fue el último cambio, a quién corresponde actuar y cuándo habrá una comprobación nueva. El camión saldrá cuando el proveedor reconozca el ingreso. Hasta entonces, guardar la referencia adecuada puede evitar que la empresa pague dos veces por la misma entrega.

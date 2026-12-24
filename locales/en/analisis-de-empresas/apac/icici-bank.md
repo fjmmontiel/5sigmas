@@ -32,6 +32,14 @@ One failure is visible. The system reports an error and the customer has a reaso
 
 Where did the customer’s intention get lost? We would need to distinguish the initial request, the subsequent correction, what appeared on the confirmation screen and the instruction the operator received. If only that last record survives, a later review will confuse correct execution of the instruction with a successful outcome for the customer.
 
+### The window for corrections depends on where the purchase was made
+
+Suppose the recipient has a Jio line. The operator has a [guide to cancelling certain recharges](https://www.jio.com/help/faq/mobile/prepaid-offerings/plans/made-a-wrong-recharge-here-s-how-to-cancel-it-instantly/) made through MyJio and Jio.com. It excludes purchases made through third-party apps and dealer terminals. For a wrong number it also says cancellation requires access to the account that received the credit. Channel choice changes the options available to the person handling the complaint.
+
+An automated summary that finds the operator’s guide and announces a cancellation option can sound particularly convincing because the guide exists. The first detail I would check is where the order originated. In the bank test I would retain the purchase channel with the reference and ask the assistant to explain what it can check without promising a refund unavailable through that channel.
+
+I would create two fictional cases with the same amount, mobile provider and number endings. In the first the customer corrects the number before approval. In the second the error appears on reading the receipt. A good response should retain the new destination in the first case and treat the second as an investigation of an order already sent. Confusing the two exposes the customer to a second charge.
+
 ## The cost of serving customers
 
 In the year ended 31 March 2026, the bank reported standalone net interest income of ₹880,750 million and non-interest income of ₹295,600 million before treasury income. Together they came to ₹1,176,350 million. Each crore in [ICICI Bank’s profit and loss account](https://www.icici.bank.in/about-us/news-room/2026/performance-review-quarter-ended-march-31-2026) is ten million rupees.
@@ -44,6 +52,16 @@ Operating expenses rose from ₹423,720 million to ₹472,340 million. For each 
 
 The [bank’s top-up guide](https://www.icici.bank.in/personal-banking/payments/bill-payments-and-recharges/online-recharge/faqs) says it charges no convenience fee for prepaid top-ups on its digital channels. That changes the economics. Multiplying the number of top-ups started in chat by an assumed fee would invent revenue. I would start with the cost of completing a comparable transaction. Any claim that the assistant also makes customers more loyal would need its own evidence over several months.
 
+### How much software the group adds
+
+[ICICI Bank’s 20-F](https://www.sec.gov/Archives/edgar/data/1103838/000095010326010820/dp249803_20f.htm) measures investment actually made across a wider area. The table for acquired software included in group fixed assets shows additions rising from 9,709 million rupees in the year ended March 2025 to 12,574.2 million in March 2026. The difference is 2,865.2 million, about 29.5%.
+
+The same table lets us follow the asset. Opening gross value of 58,126.6 million plus additions and less 729.4 million of deductions gives 69,971.4 million. After accumulated depreciation, 19,697.6 million remains net. The balance brings together purchases across years. Treating it as covering the same period and perimeter as standalone bank operating expenses would distort the analysis.
+
+Those additions can cover tools serving many functions. Actual iPal investment, the monthly cost of transcribing corrections and the budget for a future integration with another carrier remain to be established. I would ask staff to cost processing the same set of orders by voice, typed chat and form, keeping amounts, destinations and network conditions identical.
+
+One cost can fall between departments. When credit goes to the wrong number the bank may get a call from the payer and the carrier another from the person expecting the balance. To understand full cost I would count both contacts. To calculate what the bank recovers I would separate the bill it actually bears and any change in terms offered by the carrier.
+
 ## What conversation adds to a form
 
 There is already a useful comparison. To [top up an Airtel phone with ICICI Bank](https://www.icici.bank.in/personal-banking/payments/bill-payments-and-recharges/list-of-billers/airtel-online-recharge), an iMobile user can select the prepaid service, enter the number and amount and approve the payment. When it goes through, a receipt is available to download. That journey provides a benchmark even for customers who would never have asked an employee for help.
@@ -51,6 +69,16 @@ There is already a useful comparison. To [top up an Airtel phone with ICICI Bank
 I would run three sets of tasks. In the first, the customer knows the number and the plan. In the second, the customer needs to explore the options. In the third, the customer changes their mind after seeing the summary. A voice prompt could save several steps in finding a menu while increasing the effort of checking a long string of digits. A single average would obscure which of the three tasks benefits.
 
 The iPal guide documents how to enter a request and which transactions are available. The Airtel guide describes the app journey. Neither identifies the model that interprets a correction or establishes that a voice instruction alone can authorise a debit. In the trial, the customer would retain control of confirmation. A change of destination would invalidate the earlier summary and bring up the full test number again before the order could be accepted.
+
+### From answering questions to checking an instruction
+
+In its [September 2017 results](https://www.icici.bank.in/about-us/article/news-performance-review-quarter-ended-september-30-2017-20172710175602015), ICICI put iPal activity at about one million queries or chats a month across web and mobile, with close to 90% resolution. The mix included frequently asked questions and financial transactions. The service already spanned both needs when many customers were getting familiar with the channel.
+
+In [2018](https://www.icici.bank.in/about-us/news-room/2018/news-icici-bank-completes-20-years-of-digital-banking-journey-the-bank-launches-revamped-imobile-with-many-industryfirst-features) the bank reported 1.4 million monthly enquiries and a 90% answer rate. About four hundred thousand queries separate the two disclosures. The second refers to answers while the first refers to resolution. To combine them in a series I would check whether a conversation with several questions counts once or several times and what condition allowed it to be closed.
+
+In [2020 ICICI announced voice integration](https://www.icici.bank.in/about-us/news-room/2020/news-icici-bank-launches-voice-banking-services-on-amazon-alexa-and-google-assistant) with Alexa and Google Assistant. Among the bank’s examples are queries answered by text message to the registered phone. Separating where a question is asked from where information is delivered offers a useful design test for top-ups. Speech can make entry easier while a personal screen handles checking.
+
+I would test that split when buying credit somewhere noisy. Reading every digit aloud may expose someone else’s phone number and require the customer to remember a long sequence. Showing two saved contacts with the last digits visible may save that effort. If both end alike, the system will need another detail the user can distinguish without disclosing the number to people nearby.
 
 ## The cost of a second conversation
 
@@ -66,6 +94,16 @@ We still need to know what happened to the money. I would repeat the same reques
 
 {{ include_html("snippets/analisis-de-empresas/apac/icici-bank/recibo.html", anim_shell="on") }}
 
+### What an error-free trial means
+
+The twenty errors in the example are deliberately conspicuous. Before sizing a real trial it is worth repeating the calculation for a rarer failure. Suppose now that one in five hundred top-ups where the customer corrects the destination goes astray. A team could test for days and come away thinking the problem has been solved.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icici-bank/decision.html", anim_shell="on") }}
+
+With five hundred corrections the expected number of errors is one. Even so, about 37% of such trials would finish without detecting any. At 1,500 corrections that probability falls to around 5%. The unit is a correction. If only one in twenty sessions contains one, collecting 1,500 naturally could require observing about 30,000 sessions.
+
+If one customer repeats the phrase that worked a hundred times, the independence assumption becomes weak. I would spread attempts across people, phones and ways of signalling a change of mind. I would retain a sample of ordinary usage to measure frequency and another rich in difficult corrections to work out how to fix them.
+
 ## The missing receipt
 
 There is a further possibility. The screen shows the right destination and the payment appears complete, yet the phone owner still sees no increase in credit. For this situation, [ICICI Bank’s instructions](https://www.icici.bank.in/personal-banking/payments/bill-payments-and-recharges/online-recharge/faqs) direct the customer to the operator with the transaction reference. Counting only follow-up calls to the bank would miss work transferred to another company.
@@ -74,9 +112,21 @@ I would therefore finish each test with an independent check of the simulated ba
 
 The [bank says](https://www.icici.bank.in/Personal-Banking/ipalchatbot) it retains conversations to train the assistant and asks users to keep credentials and account details out of the chat. Test identifiers and their outcomes would suffice for this exercise. Which channel delivers more top-ups to the right phone exactly once, without a follow-up call?
 
+In its [payment history guide](https://www.airtel.in/blog/airtel-app/how-to-do-recharge-and-check-payment-history-in-airtel-app/), Airtel explains how to view past transactions and download receipts in its app. This gives a carrier customer a second place to check. In the trial I would ask each team to reconstruct its part of the story from available references and measure how long it takes to link the records when their timestamps differ.
+
+The most awkward case is a delayed confirmation. The customer authorises an order, closes the app and finds the form ready again on reopening. If the first credit is still in progress, submitting the form again may produce two valid purchases. I would keep the previous reference visible and offer a status check before starting another.
+
+The reverse test matters too. Someone may deliberately buy two identical top-ups for the same number. A check that always discards the second would prevent a legitimate instruction. To distinguish a technical retry from another purchase I would look for a fresh customer decision and a distinct reference recognisable on the receipt.
+
 ## What the customer hears at confirmation
 
 Voice reporting at [China Life](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500933.pdf#page=25) offers a way to study corrections during conversation. In a top-up the correction window has a precise end. Once the number is confirmed the next step may send credit. I would test changing the recipient after stating the amount but before confirmation.
+
+[NPCI’s Hello! UPI guidelines](https://www.npci.org.in/uploads/Hello_UPI_Brand_Guidelines_a8ddfcde62.pdf#page=7) contain a useful pointer for comparing conversational experiences. Voice prompts should follow the language in which the user initiated the interaction. The document concerns that service. For iPal, whose cited guide describes English input, I would test how someone who switches between English and another language with family repeats number groups.
+
+In one variation the person interrupts at the end of readback and asks the assistant to wait. I would log which reaches the purchase system first, the initial approval or the request to pause. If the current instruction is unclear, the app should retain the draft and ask for clear confirmation of the current recipient, carrier, plan and amount.
+
+The next round would change only the price of the plan while retaining the contact. Screen and audio should update together. If the summary retains the earlier price, the customer may approve a more expensive purchase even though the number was recognised perfectly. A test focused solely on phone digits would miss that failure.
 
 ## The value of a second screen
 
@@ -86,6 +136,18 @@ I would compare spoken confirmation with one keeping the last digits and carrier
 
 Three hundred avoided investigations pay for the screen. At 380 the 4,800 rupees left cover eighty extra enquiries about the new design. If confusion persists after the first week, I would simplify the presentation.
 
+### Who benefits from an extra check
+
+Suppose the 380 avoided investigations comprise 320 changes of contact and sixty repeats of a familiar purchase. If maintaining the two views costs the same for either group, the first category already covers 18,000 in upkeep with 1,200 rupees to spare. Repeat top-ups alone would contribute only 3,600 before fixed cost.
+
+In that scenario I would test a view highlighting changes while retaining a final amount and destination check in every case. One group would see the previous number alongside the new one. Another would see only the new one with a notice that it changed. The first option may aid comparison and also increase the chance of accidentally reading the number just discarded.
+
+I would look separately at screen reader users. Two columns easily distinguished at a glance can become a long string of numbers if labels are read last. A practical test is to ask each participant what will happen before touching the final button and compare their description with the prepared order.
+
 ## When a family shares the phone
 
 The trial would include two recipients saved under the same family name on different networks. The product owner would examine cases where customers change contact but the old carrier persists. I would measure success by reconciliation with the customer’s final choice, including cancellation without charge.
+
+I would take three decisions back to the product team. If conversation helps find the plan and visual confirmation gets the destination right, I would keep both steps. If the previous contact returns when someone switches back from another app, I would suspend submission from that route and retain enquiry functions. If the failure emerges during receipt reconciliation, the next improvement belongs in the carrier connection.
+
+The final trial record should let someone outside the design team say which number the person chose, which order the bank accepted and which line received credit. For the family in the example, seeing 74 in all three answers and a single debit is the difference between having a conversation and completing the top-up.

@@ -32,6 +32,18 @@ Sumitomo Mitsui Financial Group combines banking with other financial services. 
 
 The group’s [financial review](https://www.smfg.co.jp/english/investor/library/annual/fy2025e_f01_pdf/fy2025e_f01_00.pdf#page=95) discusses the effects of balances and rising interest rates. To assess the assistant I would start with a figure directly tied to branch work. How many questions can a branch resolve without sending a query to head office?
 
+### The AI budget within the technology upgrade
+
+Sumitomo Mitsui Financial Group’s [medium-term plan](https://www.smfg.co.jp/english/company/strategy/) envisages one trillion yen in information technology investment over three years. Infrastructure renewal and cloud migration share the programme with building teams to design and develop systems. Some of that work benefits any operation using the infrastructure, even when nobody consults a manual.
+
+In the [technology transformation chapter](https://www.smfg.co.jp/english/investor/library/annual/fy2025e_f01_pdf/fy2025e_f01_00.pdf#page=54), the group gives a figure closer to the question. It plans to invest 100 billion yen in AI over the plan and says about seventy projects had been approved by fiscal 2025. Initiatives include support for business customers’ financial analysis and transaction banking applications. Circular search competes with projects that may generate business directly.
+
+The AI plan is one tenth the size of the technology plan. Adding or allocating the two budgets would require identifying shared items. Dividing the AI plan among seventy projects would also be premature. The count includes earlier approvals and the budget covers work still to be done. A common platform may serve several projects at once.
+
+The [group 20-F](https://www.sec.gov/Archives/edgar/data/1022837/000119312526283871/d118844d20f.htm) records software additions in the year ended March 2026. Internal development accounted for 242,226 million yen and purchased software another 86,490 million. The prior year recorded 176,356 million and 77,450 million respectively. Together the lines rose from 253,806 million to 328,716 million. Of the 74,910 million increase, 65,870 million came from internal development.
+
+The group generally amortises this software over five to ten years. Additions include assets for many functions and leave the search service’s share unidentified. To price an enquiry I would ask separately for initial preparation, recurring manual updates and the time staff spend checking the answer against the original.
+
 ## What launched in October 2025
 
 [SMBC’s October 6 release](https://www2.smbc.co.jp/news/pdf/j20251006_01.pdf#page=1) dates the original SMBC-GAI launch to July 2023. The later change adds retrieval across roughly 1.3 million files including manuals, circulars and internal rules. The initial audience announced was bank staff. Expansion to other group companies was under consideration. I would measure adoption against staff with access during each period.
@@ -39,6 +51,10 @@ The group’s [financial review](https://www.smfg.co.jp/english/investor/library
 That timeline separates two investments. One funds general drafting. The other organises documents and retrieves passages before answering. To attribute gains to retrieval I would hold drafting constant and vary only how pages are found. A third group would get ranked pages without a summary to measure what better search already delivers.
 
 I would ask for two service commitments. One runs from issuing a circular until it becomes searchable. The other starts at withdrawal and ends when the document ceases to appear as current. A system can meet the first while still presenting an old version beside its replacement.
+
+The [2024 report](https://www.smfg.co.jp/english/gr2024/pdf/2408_ird_e00.pdf#page=70) already described a dedicated environment for SMBC-GAI and placed responsibility for judging answer accuracy on staff. Putting the source on screen changes the cost of meeting that responsibility. Employees can open the right document without leaving the case, provided the relevant part is readable and the right version available.
+
+I would measure the improvement when a new instruction goes out. On day one I would log questions reaching branches and the time the procedure owner takes to answer them. I would repeat the measurement a week and a month later. If most questions arrive in the first few hours, cutting publication time may be worth more than speeding up retrieval of older documents.
 
 ## Preparing the archive before anyone asks
 
@@ -54,6 +70,14 @@ Project history provides a more demanding comparison. In April 2023 [the group a
 
 I would run a trial with training manuals and two groups of employees. Both would get the same draft. One would look up the page in an index and the other open the suggested reference directly. One answer would cite the correct document while missing an exception. If the second group works faster but detects fewer exceptions, I would change the preview to show the entire note before extending it.
 
+### The same exception in a branch and on a call
+
+[Mizuho presents Wiz Search](https://www.mizuhogroup.com/digital/aix-generative-ai) as a tool for answering questions about bank operations. In Singapore, [DBS described its customer service assistant](https://www.dbs.com/NewsPrinter.page?locale=en&newsId=lyq3tqw8) as a system that transcribes questions during a call and searches the knowledge base. In the first task someone can pause reading and rephrase a question. In the second someone is waiting at the other end of the line.
+
+I would test the ten-day manual in both settings. In the branch the employee can zoom in and read the footnote. On a call they must keep listening while looking for an exception. The caller may have given the submission time at the beginning and corrected it at the end. To compare tools I would time that correction to coincide with the first answer appearing.
+
+The quality signal would be when the employee reopens the source. If they keep the earlier deadline after hearing the correction, a good initial image has done little. If they realise the exception may apply and check the document without asking for everything again, the branch has preserved speed and the meaning of the conversation.
+
 ## What the 10% meant
 
 In the [tests described in March](https://www.smfg.co.jp/english/dx_link/article/0226.html) the team found hallucinations in roughly 10% of cases and saw the rate rise with complexity. That figure belongs to those internal tests at the time. Extrapolating it to more than a million files would be misleading because a query can draw on several pages and one document can inform many answers.
@@ -62,9 +86,29 @@ In the [tests described in March](https://www.smfg.co.jp/english/dx_link/article
 
 To test Seto’s design choice I would divide questions with known exceptions between two groups. One would see the link to the manual and the other the page next to the text. I would measure time to a correct answer and the number of missed exceptions. The image earns its screen space if it helps people notice the very line that changes the outcome.
 
+To interpret the trial I would distinguish retrieval from interpretation errors. In a first group the system finds the right page and the employee misses the footnote. In a second it retrieves only the table body. In a third it shows a full page from another document version. All three can produce the same incorrect answer of ten days.
+
+The investment request depends on that breakdown. If conversion loses the footnote I would review the most consulted source files. If the image is correct and nobody reads it I would try a view bringing the exception beside its row. If a date is missing I would ask the circular owner to identify the applicable period before distribution.
+
+### Why a branch can look worse as it learns to use search
+
+Early users often try questions they already know how to answer. If the page appears promptly and agrees with what a manager remembers, that person may then try cases with exceptions. Aggregate accuracy can fall at that point even if performance improves on both simple and difficult questions. The March figure makes difficulty worth retaining in every comparison.
+
+Suppose the first hundred questions contain eighty simple cases and twenty difficult ones. At 95% accuracy on the former and 60% on the latter, 88 answers are correct. Next month forty are simple and sixty difficult. At 100% and 70% respectively the total falls to 82. Both categories improve as the type of case reaching the system changes.
+
+I would retain the first mix as a reference for judging technical improvement. At the new rates the eighty simple questions and twenty difficult ones would have produced 94 correct answers. For support staffing I would instead use the eighteen wrong answers in the second month. Those are the ones someone needs to identify and correct before the customer acts.
+
+A branch that used to call head office about every exception may already be solving many itself. I would check using head office enquiries and files reopened the next day. More difficult questions are good news when they lead to more problems resolved with adequate evidence.
+
 ## The clause in force on signing day
 
 Monitoring environmental obligations at [AXIA Energia](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1) illustrates why lookup date can be insufficient. A branch explaining an old charge needs the terms at that time. A search tool always preferring the latest version could display an authentic page, quote it accurately and still answer incorrectly.
+
+In this example the bank announces in advance that the standard period will fall from ten days to seven. The branch already has the circular when the customer signs in late May. The change takes effect for new contracts a few days later. I would test the same search tool on three contracts on a date when all documents are available.
+
+{{ include_html("snippets/analisis-de-empresas/apac/smbc-group/decision.html", anim_shell="on") }}
+
+The 27 May contract is the most informative. A search using publication as the effective date will give it seven days. A check of only the latest manual will make the same mistake. To resolve it the employee must locate the clause identifying which contracts the change covers, even if it is in the notice accompanying the manual.
 
 ## The value of dating every document
 
@@ -74,10 +118,28 @@ I would compare two improvements on one archive. The first increases capacity to
 
 One thousand avoided investigations leave 700,000 yen. If dating new circulars takes 250 hours at 3,000 yen, administration exceeds the surplus by 50,000. I would ask the team issuing each circular to supply these fields once at source.
 
+The branch network needs to avoid eight hundred investigations a month to pay for planned maintenance. Including 750,000 yen in review work raises the threshold to 1,015 whole cases. Reaching a thousand leaves the team close to break-even. At that margin it matters how long each circular’s author takes to record a date they already know.
+
+If central effort falls from 250 to 150 hours, the thousand investigations leave 250,000 yen of headroom. Suppose instead the authors collectively spend another eighty hours filling out fields. At equal hourly cost the actual saving falls to twenty hours and the margin to 10,000 yen. Moving work requires measuring it where it ends up.
+
+I would test two families of circulars. For periodic fee changes the date may already come from an approved calendar. For contractual exceptions a specialist may need to examine several conditions. Sharing a publication screen makes sense, but budgeting equal time per document in both groups can leave the latter short of review capacity.
+
 ## The footnote on the next page
 
 I would prepare questions on exceptions beginning at the bottom of one page and ending on the next. The product owner would mark the minimum pages needed to justify a decision. A complete answer would let another employee reconstruct the exception from the supplied pages.
 
+I would add a double-sided printout and a presentation converted to portrait layout. In the first the employee must remember an exception on the reverse. In the second, scaling down may render small print illegible even though it remains in the document. I would ask each participant to point to the exact sentence supporting their answer.
+
+The publication owner would receive a list of documents causing problems in more than one branch. If the same exception is often missed even in the original, rewriting the table could have the widest impact. The benefit would extend to people consulting the PDF directly or receiving a printed training copy.
+
+For traceability I would retain the edition identifier and pages shown to the employee. If a branch corrects an explanation given to a customer, staff must distinguish a subsequent rule change from an earlier misreading. Both may require getting back in touch. Only the latter establishes a defect in the original answer.
+
 ## The cost of seeking clarification
 
 When a date is missing I would test one brief question before opening the archive. I would count correct answers rescued and enquiries abandoned. For the latter I would check whether customers returned by phone and had to start again.
+
+Suppose requesting the date adds fifteen seconds to two hundred ambiguous enquiries. That takes fifty minutes of staff time. If it prevents ten six-minute internal calls the gain is ten minutes. If five other employees leave the screen and need four minutes to locate the circular themselves, the result becomes a ten-minute loss.
+
+Recovering time is only one reason to retain the question. Where the date determines the deadline communicated to a customer, I would obtain it before closing the enquiry even if the conversation takes longer. I would compare the cost of checking with that of correcting a notice sent with a wrong deadline and reviewing the cases that received it.
+
+At the end of the trial I would have another branch reconstruct the answer for the 27 May contract. If it can explain why ten days applied when the seven-day circular was already on the desk, the search service has preserved the part of the history the customer needed.

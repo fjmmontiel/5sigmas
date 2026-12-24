@@ -1,0 +1,40 @@
+<div class="santander-chile-decision" data-demo="santander-chile-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.santander-chile-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.check {background:var(--paper);padding:.75rem;max-width:23rem;border-top:3px dashed var(--a);margin:.55rem auto}
+.check div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem;margin:.2rem 0}
+.check div:last-child{border-top:1px solid currentColor;padding-top:.45rem;font-weight:bold}
+.check b{font-variant-numeric:tabular-nums}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .santander-chile-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>The retry button</h3>
+<p>The bank places a CLP 19,000 hold for a book with free shipping. The connection drops. Choose what happens next under a CLP 20,000 limit.</p>
+<fieldset><legend>After the outage</legend>
+<label><input type="radio" name="santander-chile-decision" value="0" checked><span>Wait</span></label>
+<label><input type="radio" name="santander-chile-decision" value="1"><span>Try again</span></label>
+<label><input type="radio" name="santander-chile-decision" value="2"><span>Release and retry</span></label>
+<div class="case case0"><div class="check"><div>First hold<b>19 000</b></div><div>Second hold<b>0</b></div><div>Total on hold<b>CLP 19 000</b></div></div>
+Awaiting confirmation from the shop.</div>
+<div class="case case1"><div class="check"><div>First hold<b>19 000</b></div><div>Second hold<b>19 000</b></div><div>Total on hold<b>CLP 38 000</b></div></div>
+Holds exceed the limit by CLP 18,000.</div>
+<div class="case case2"><div class="check"><div>First hold<b>0</b></div><div>Second hold<b>19 000</b></div><div>Total on hold<b>CLP 19 000</b></div></div>
+The shop must also confirm cancellation of the earlier order.</div>
+</fieldset>
+<p class="source">5sigmas simulation. Each active hold reduces available funds. The final amount collected may differ.</p></div>

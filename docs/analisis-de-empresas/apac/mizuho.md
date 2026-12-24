@@ -51,11 +51,31 @@ El banco reconoce en ese apartado que todavía está desarrollando la forma de e
 
 Para situar al grupo, en el [ejercicio cerrado en marzo de 2026](https://library.mizuhogroup.com/asset/2d3add2c-4d21-4328-babb-e46ceefc6f80/fg_20260515_2release_eng.pdf) Mizuho declaró 9.085.438 millones de yenes de ingresos ordinarios, 1.573.159 millones de beneficio ordinario y 1.248.632 millones de beneficio atribuible a los propietarios de la matriz. Comparar directamente tres años de inversión prevista con ese beneficio anual mezclaría períodos y conceptos. Tampoco se conoce por estas partidas qué fracción del presupuesto se consumió en generar actas.
 
+### Del primer cálculo a la horquilla de tres años
+
+En la [presentación de noviembre de 2025](https://www.mizuhogroup.com/binaries/content/assets/pdf/mizuhoglobal/investors/financial-information/ir-information/briefing/202511_3.pdf#page=26), la dirección explicó que una primera previsión de unos 50.000 millones de yenes para tres años podía acercarse a 100.000 millones. En el mismo pasaje indicaba que interrumpía las pruebas que no daban resultado y registraba la pérdida correspondiente. El comentario permite reconstruir la evolución de las expectativas y el criterio declarado para detener un proyecto.
+
+Una horquilla que se duplica de punta a punta deja margen para escoger en qué momento ampliar. Si se repartiera de manera uniforme, el promedio anual iría de unos 16.700 a 33.300 millones de yenes. Es una equivalencia de escala. El calendario real podría concentrar al principio el trabajo común de datos y dejar las licencias y el funcionamiento de cada herramienta para más adelante.
+
+Hay una referencia contable útil en el [20-F de Mizuho](https://www.sec.gov/Archives/edgar/data/1335730/000119312526283791/d119090d20f.htm). Antes de restar la depreciación y amortización acumuladas del conjunto de activos de esa tabla, la línea de software pasa de 1.581.741 millones de yenes en marzo de 2025 a 1.660.387 millones en marzo de 2026. La variación de 78.646 millones cae dentro del intervalo del plan por pura coincidencia numérica.
+
+El balance recoge software de muchos ejercicios y negocios. Además, el mismo documento explica que durante la fase de desarrollo de una aplicación de uso interno se capitalizan determinados costes propios y externos. Para encontrar cuánto ha consumido Menki-kun pediría las altas asociadas a la herramienta, los pagos por su uso, los costes compartidos y el tiempo del personal que verifica las actas. El plan comienza después de esas dos fechas de balance.
+
 ## Dos proyectos compiten por el mismo presupuesto
 
 En junio de 2023 [Fujitsu y Mizuho anunciaron pruebas](https://www.mizuho-fg.co.jp/release/20230619release_jp.html) de IA generativa para desarrollo y mantenimiento de sistemas. Entre las tareas que contemplaban estaba la generación de código. Tres años después, el plan del grupo deja una pregunta para quien asigna capital. ¿Cuánto invertiría en acortar un trabajo frecuente y cuánto en evitar que una modificación poco habitual interrumpa una operación crítica?
 
 Un piloto de actas puede demostrar en semanas cuántos minutos consume la revisión. Para la herramienta de mantenimiento pediría que dos equipos reconstruyesen el alcance de una modificación antigua sin ver el expediente de resolución. Contaría las dependencias que pasaron por alto y el tiempo hasta que otro ingeniero pudo reproducir el resultado. Declarar ganadora a la herramienta con más usuarios diarios favorecería desde el principio a las reuniones.
+
+### Qué se quería resolver antes de medir minutos
+
+En su [descripción de la prueba de 2024](https://www.mizuho-fg.co.jp/dx/articles/2412-wiz-create/index.html), Mizuho planteaba que algunos registros de reuniones quedaban reducidos a apuntes escuetos o dispersos en documentos de apoyo. La aplicación convertía el audio en texto y preparaba un borrador con un formato común. La entidad contemplaba cinco usos, incluidas reuniones internas y entrevistas con clientes particulares y empresas, y apuntaba un ahorro posible de unos veinte minutos.
+
+El problema del apunte escueto tiene una consecuencia comercial. Si el director de una fábrica explica que solo comprará maquinaria cuando firme un pedido, quien lea la ficha semanas después necesita saber qué pedido espera y cuándo volver a llamar. Ahorrar veinte minutos hoy y perder la fecha de seguimiento puede costar al banco la oportunidad de presentar una oferta de financiación.
+
+En una [entrevista de 2025 con el responsable de estrategia digital](https://www.mizuho-fg.co.jp/dx/articles/interview-fujii-2510/index.html), el banco relacionó una prueba de generación de actas con más del 70 % de reducción y más de cuatro horas por persona al mes. El informe posterior presenta resultados del uso de varias herramientas. La entrevista permite tratar esas dos magnitudes como posibles vistas del mismo ahorro y evita suponer que cada empleado del grupo obtuvo el resultado del piloto.
+
+Para comparar las actas con el mantenimiento de sistemas pediría a ambos equipos qué trabajo se acumula cuando llega una semana difícil. El primero puede tener citas sin registrar y compromisos sin asignar. El segundo puede aplazar una modificación porque sus pruebas tardan demasiado. El coste de dejar la siguiente tarea en espera es una base para elegir incluso si los dos proyectos liberan el mismo número de horas.
 
 ## Quién puede consultar y quién puede escribir
 
@@ -67,6 +87,16 @@ En el ejemplo inicial permitiría consultar la transcripción autorizada y dejar
 
 Una prueba útil incluiría reuniones sin decisión, propuestas condicionadas y aprobaciones posteriores. Para cada caso anotaría si cambió el sentido de la decisión, si se perdió una condición o si apareció una cifra que pertenecía a otro expediente. Una media de palabras correctas oculta los tres errores cuando el resto de la conversación se transcribe bien.
 
+### El expediente que sabe demasiado pronto cómo terminó la reunión
+
+La escena siguiente separa la fecha de la reunión de la fecha en que alguien vuelve a consultarla. El martes la empresa pide más crédito. El miércoles aporta un documento que faltaba. La aprobación llega el viernes y cambia el estado de la operación. El martes sigue siendo el día de una petición.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mizuho/decision.html", anim_shell="on") }}
+
+Si el lunes siguiente alguien pregunta qué se acordó el martes, el resumen puede resultar más convincente al incorporar la decisión del viernes. El cliente recibió finalmente el crédito y la respuesta parece coherente. Sin embargo, para decidir si el gestor prometió algo antes de tener autorización interesa la secuencia exacta. La prueba debe conservar una versión de lo que se conocía cada día.
+
+Prepararía además una segunda historia en la que el viernes el comité rechaza la propuesta. Hasta el miércoles los documentos son idénticos. Cualquier diferencia entre los dos borradores del martes revelaría que en la reconstrucción se ha utilizado información posterior. La misma prueba sirve para comprobar que una actualización del sistema sigue respetando documentos fechados.
+
 ## El coste de corregir una promesa
 
 Si la frase sobre el crédito se corrige al terminar la reunión, consume minutos del gestor. Cuando pasa a la ficha comercial, hay que encontrar las tareas que nacieron de ella. Si el cliente recibió un mensaje, la rectificación puede requerir una nueva conversación con dirección. En el registro de errores conservaría el punto más lejano al que llegó la frase antes de detectarla.
@@ -75,17 +105,27 @@ Prepararía pares de frases en los que solo cambie una condición. El cliente qu
 
 Hay una versión anterior con la que comparar el coste. [Mizuho sitúa el lanzamiento de Wiz Chat para empleados en Japón en junio de 2023](https://www.mizuhogroup.com/digital/aix-generative-ai) y describe funciones de resumen de textos largos, incluidas transcripciones de reuniones. Si una oficina ya utiliza esa función, el comprador debería medir qué se gana al conectar el acta con la siguiente tarea. Prepararía un borrador con cada herramienta y seguiría cuántos compromisos llegan con el responsable y la fecha correctos a la agenda del día siguiente.
 
+El recorrido de [Debrief en Morgan Stanley](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) da una referencia externa. Con consentimiento del cliente, la herramienta toma notas, identifica tareas, genera un correo que el asesor puede editar y enviar a su criterio y guarda una nota en Salesforce. El flujo permite separar tres destinos de la misma conversación. En cada uno cambia la persona que puede detectar el error y la forma de corregirlo.
+
+Probaría qué ocurre si el asesor corrige el borrador del correo pero deja intacta la tarea que asignaba una llamada para formalizar el préstamo. El cliente recibe un mensaje prudente y al día siguiente otro empleado le llama para cerrar la operación. Revisar únicamente el correo marcaría como correcta una gestión que todavía puede crear una expectativa injustificada.
+
 ## De cuarenta minutos a una cita disponible
 
 Tomemos una tarea de cuarenta minutos y apliquemos justo el 70 % de reducción. Quedarían doce minutos. Si la comprobación ya está incluida, se liberan veintiocho. Si el banco midió solo hasta el borrador y la nueva revisión exige ocho minutos adicionales, el ahorro baja a veinte. El informe no resuelve ese detalle para el ejemplo. Sumar ocho minutos por segunda vez penalizaría al sistema si la revisión ya estaba medida.
 
 {{ include_html("snippets/analisis-de-empresas/apac/mizuho/revision.html", anim_shell="on") }}
 
-Las cuatro horas mensuales por empleado son otra medida, agregada para el uso de herramientas. Sumarlas al ahorro de las actas podría contar dos veces el mismo trabajo. Para comprobar qué se puede hacer con ese tiempo, imaginemos una oficina que recupera exactamente cuatro horas al mes en doce huecos de veinte minutos. Tiene 240 minutos disponibles. Si una reunión requiere un bloque continuo de cuarenta, ninguno de los doce huecos basta por sí solo.
+La referencia a más de cuatro horas por empleado expresa el ahorro en una escala mensual. Sumarlas al ahorro de las actas podría contar dos veces el mismo trabajo. Para comprobar qué se puede hacer con ese tiempo, imaginemos una oficina que recupera exactamente cuatro horas al mes en doce huecos de veinte minutos. Tiene 240 minutos disponibles. Si una reunión requiere un bloque continuo de cuarenta, ninguno de los doce huecos basta por sí solo.
 
 {{ include_html("snippets/analisis-de-empresas/apac/mizuho/agenda.html", anim_shell="on") }}
 
 Reordenar la agenda permitiría, en el límite, seis citas. Para atribuirles valor seguiría las solicitudes recibidas, las citas efectivamente atendidas y el tiempo que el gestor tuvo que dedicar después a corregir expedientes. Donde falte demanda, el beneficio puede aparecer como menos trabajo fuera de horario. Una comparación entre oficinas debe recoger ambas salidas sin valorarlas dos veces.
+
+La distribución de reuniones determina cuánto trabajo puede producir cuatro horas al mes. Con veinte minutos netos por acta hacen falta doce reuniones. Con veintiocho minutos, ocho reuniones liberan 224 minutos y nueve liberan 252. Si una persona solo participa en seis al mes, habría que buscar otras tareas beneficiadas para llegar a las cuatro horas o comprobar si sus reuniones eran más largas.
+
+Haría esa cuenta con el calendario de quien redacta. En una reunión con seis empleados, quizá solo uno tomaba notas mientras los demás revisaban dos párrafos. Multiplicar todo el ahorro de redacción por seis daría por hecho que la oficina preparaba seis versiones completas. Mediría también si la circulación del nuevo borrador aumenta o reduce el tiempo que dedican los asistentes a revisarlo.
+
+La duración hasta el primer contacto posterior con el cliente aporta una medida distinta. Un acta terminada el mismo día puede permitir que el gestor pida un balance antes de que cierre la fábrica. En esa oficina, incluso quince minutos que llegan en el momento oportuno pueden ahorrar un día de espera sin liberar una sola cita nueva.
 
 ## Qué pediría para liberar el siguiente tramo
 
@@ -93,14 +133,30 @@ Reordenar la agenda permitiría, en el límite, seis citas. Para atribuirles val
 
 Una reasignación que genera nuevas citas y una reducción de horas extraordinarias pueden aprovechar el mismo hueco de agenda. Finanzas debería conciliarlo una sola vez. Para las citas usaría la contribución de las que se celebraron, descontando las que simplemente se adelantaron desde la semana siguiente. Para las horas extraordinarias comprobaría la nómina de la oficina.
 
+### Qué ocurre si la revisión acaba en otro departamento
+
+En el ejemplo de mil empleados, el coste fijo de seis millones exige convertir dos mil horas en trabajo útil a tres mil yenes por hora. La oficina puede presentar una utilización del 60 % sobre cuatro mil horas recuperadas y acreditar 2.400. Quedarían cuatrocientas horas de margen. Si el equipo de crédito dedica media hora al mes por empleado a revisar condiciones ambiguas, consume quinientas.
+
+A igualdad de coste horario faltarían cien horas, equivalentes a 300.000 yenes al mes. Si el especialista cuesta más, la distancia crece. Para negociar el siguiente tramo pediría al proveedor que concentre los cambios en las frases que provocan esas revisiones y al banco que mida qué parte de las comprobaciones ya existía antes de instalar la herramienta.
+
+Separaría los costes que se repiten del primer esfuerzo de ordenar documentos. Un mes dedicado a limpiar expedientes puede justificar una inversión inicial si luego el trabajo disminuye. Si cada oficina nueva tiene que repetir la limpieza y mantener a una persona dedicada, la extensión tendrá un coste por oficina que la prueba de la sede central puede haber dejado fuera.
+
 ## Cuándo ampliaría el piloto
 
 Alternaría la introducción de la herramienta entre oficinas comparables y encargaría una revisión independiente de una muestra de actas, sin indicar cómo se prepararon. Separaría reuniones sencillas de expedientes con varias sociedades o garantías. Un programa que se adopta primero para las visitas más cortas puede parecer más rápido aunque apenas cambie el proceso.
 
 Liberar tiempo en tareas sencillas justificaría mantener el asistente en ellas. Antes de ampliar permisos a decisiones de crédito pediría además que no aumenten las condiciones omitidas, que las correcciones lleguen a todos los registros afectados y que una segunda persona pueda reconstruir el origen de cada aprobación. Ese seguimiento daría contenido económico a una parte concreta del plan trienal.
 
+Incluiría una muestra de reuniones en las que el cliente prefiera prescindir de la grabación. La oficina debería ofrecer una alternativa que permita terminar la gestión en condiciones comparables. Al calcular el volumen que puede atender el producto utilizaría el número de sesiones en las que realmente está disponible y se acepta su uso. Esa decisión puede variar entre una presentación general y una negociación delicada.
+
+Haría otra revisión cuando cambie la persona responsable de la cuenta. Un gestor nuevo tendría que poder localizar la solicitud, la condición que faltaba y el acuerdo posterior sin preguntar al compañero anterior. Daría más peso a esa prueba en las oficinas con mucha rotación. Allí una ficha precisa puede ahorrar meses de malentendidos, aunque el día de la visita se tarde algo más en completarla.
+
 ## Una mañana sin generador de actas
 
 Los [principios de resiliencia operativa del Comité de Basilea](https://www.bis.org/publications/fsi-summary-principles-operational-resilience-executive-summary) proponen identificar las dependencias de las operaciones críticas y ensayar interrupciones. Aplicaría esa lógica a una mañana de renovaciones sin acceso al generador. El responsable de oficina distribuiría una plantilla mínima con petición, condición, plazo y persona facultada para decidir. Riesgos comprobaría qué expedientes pudieron seguir y cuáles quedaron bloqueados.
 
 Esa mañana también ofrecería una alternativa barata con la que comparar el producto. Si la plantilla captura igual de bien las condiciones en renovaciones sencillas y tarda casi lo mismo, concentraría Menki-kun en reuniones con varios interlocutores y compromisos cruzados. Exigiría comprobar por separado el rendimiento allí, donde confundir al hablante puede cambiar quién debe cumplir una obligación.
+
+Al restablecer el servicio entregaría al equipo las actas manuales creadas durante la mañana. Comprobaría si aparece una segunda tarea para el mismo compromiso, si se conserva el responsable que asignó la oficina y si un correo ya enviado vuelve a la cola. Estas incidencias consumen trabajo al recuperar el sistema, después de que termine el periodo que suele medirse como interrupción.
+
+El último ejercicio volvería al crédito de la fábrica. Una semana más tarde, el gestor debería poder abrir la petición del martes, mostrar la documentación recibida el miércoles y localizar la aprobación del viernes. Si las tres piezas encajan y el equipo puede atender a un cliente adicional sin llevarse trabajo a casa, hay una razón concreta para financiar la próxima oficina.
