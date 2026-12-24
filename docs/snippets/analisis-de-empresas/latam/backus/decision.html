@@ -1,0 +1,43 @@
+<div class="backus-decision" data-demo="backus-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.backus-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.pair {display:grid;grid-template-columns:52px 1fr auto;align-items:center;font-size:.81rem;gap:7px;margin:1rem 0}
+.pair div {height:29px;background:var(--bg)}
+.pair i {display:block;width:var(--v);background:var(--a);height:100%}
+.pair div:last-of-type i {background:var(--b)}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .backus-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>La cuenta de publicidad de Backus</h3>
+<p>Elige qué incluir en relaciones públicas y publicidad. Importes en millones de soles.</p>
+<fieldset><legend>Perímetro y columnas</legend>
+<label><input type="radio" name="backus-decision" value="0" checked><span>Sociedad · ventas</span></label>
+<label><input type="radio" name="backus-decision" value="1"><span>Grupo · ventas</span></label>
+<label><input type="radio" name="backus-decision" value="2"><span>Grupo · total</span></label>
+<div class="case case0"><p>Solo venta y distribución.</p>
+<div class="pair"><span>2024</span><div><i style="--v:74.006%"></i></div><b>199,816</b><span>2025</span><div><i style="--v:65.520%"></i></div><b>176,905</b></div>
+<strong>Variación · −22,911</strong></div>
+<div class="case case1"><p>Solo venta y distribución.</p>
+<div class="pair"><span>2024</span><div><i style="--v:91.801%"></i></div><b>247,863</b><span>2025</span><div><i style="--v:92.856%"></i></div><b>250,712</b></div>
+<strong>Variación · +2,849</strong></div>
+<div class="case case2"><p>Incluye coste de ventas, venta y distribución y administración.</p>
+<div class="pair"><span>2024</span><div><i style="--v:97.369%"></i></div><b>262,897</b><span>2025</span><div><i style="--v:97.494%"></i></div><b>263,234</b></div>
+<strong>Variación · +0,337</strong></div>
+</fieldset>
+<p class="source">Estados financieros de 2025, páginas 61 y 63 de los PDF. Servicios de terceros. La escala llega a 270 millones.</p></div>

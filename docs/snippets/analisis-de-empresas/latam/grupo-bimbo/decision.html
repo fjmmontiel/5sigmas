@@ -1,0 +1,43 @@
+<div class="grupo-bimbo-decision" data-demo="grupo-bimbo-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.grupo-bimbo-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.packs {display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin:.7rem 0}
+.packs b {display:grid;place-items:center;min-height:44px;background:var(--bg);color:var(--ink);border-radius:8px 8px 3px 3px;border-block:4px double currentColor}
+.packs .rep {background:var(--b);color:var(--paper)}
+.pedido {color:var(--a);font-size:1.08rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .grupo-bimbo-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Doce paquetes de vuelta</h3>
+<p>La tienda pidió 60 y se quedó con 48. Marca cuántos de los doce devueltos quiere reponer porque llegaron dañados.</p>
+<fieldset><legend>Dañados con reposición</legend>
+<label><input type="radio" name="grupo-bimbo-decision" value="0" checked><span>0</span></label>
+<label><input type="radio" name="grupo-bimbo-decision" value="1"><span>4</span></label>
+<label><input type="radio" name="grupo-bimbo-decision" value="2"><span>12</span></label>
+<div class="case case0"><div class="packs" aria-hidden="true"><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b></div>
+<p>Reponer (+) · 0<br>Excedente (−) · 12</p>
+<strong class="pedido">Necesidad confirmada · 48 + 0 = 48</strong></div>
+<div class="case case1"><div class="packs" aria-hidden="true"><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b><b>−</b></div>
+<p>Reponer (+) · 4<br>Excedente (−) · 8</p>
+<strong class="pedido">Necesidad confirmada · 48 + 4 = 52</strong></div>
+<div class="case case2"><div class="packs" aria-hidden="true"><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b><b class="rep">+</b></div>
+<p>Reponer (+) · 12<br>Excedente (−) · 0</p>
+<strong class="pedido">Necesidad confirmada · 48 + 12 = 60</strong></div>
+</fieldset>
+<p class="source">Ejemplo de 5sigmas. Suponemos que el resto sobraba y que el comerciante confirma lo que necesita.</p></div>

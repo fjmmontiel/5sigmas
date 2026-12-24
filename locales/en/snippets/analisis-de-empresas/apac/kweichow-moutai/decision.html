@@ -1,0 +1,48 @@
+<div class="kweichow-moutai-decision" data-demo="kweichow-moutai-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.kweichow-moutai-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.parts {display:flex;gap:2px;align-items:end;margin:1.2rem 0 .7rem}
+.parts i {flex:var(--v);height:35px;background:var(--bg);border-bottom:2px solid currentColor}
+.parts .focus {background:var(--a);height:60px}
+.mtotal {display:block;font-size:1.28rem;color:var(--a);margin:.35rem 0}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+ fieldset:has(input[value="3"]:checked) .case3 {display:block}
+}
+[data-md-color-scheme="slate"] .kweichow-moutai-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>When the 51.53 million originated</h3>
+<p>Select a period to see its share of cumulative project cost. Millions of yuan.</p>
+<fieldset><legend>Period added</legend>
+<label><input type="radio" name="kweichow-moutai-decision" value="0" checked><span>Before 2023</span></label>
+<label><input type="radio" name="kweichow-moutai-decision" value="1"><span>2023</span></label>
+<label><input type="radio" name="kweichow-moutai-decision" value="2"><span>2024</span></label>
+<label><input type="radio" name="kweichow-moutai-decision" value="3"><span>2025</span></label>
+<div class="case case0"><div class="parts" aria-hidden="true"><i class="focus" style="--v:10.03534"></i><i class="rest" style="--v:26.10473"></i><i class="rest" style="--v:9.21787"></i><i class="rest" style="--v:6.16991"></i></div>
+<p>Opening amount · 10.035</p>
+<b class="mtotal">19.5% of total</b></div>
+<div class="case case1"><div class="parts" aria-hidden="true"><i class="rest" style="--v:10.03534"></i><i class="focus" style="--v:26.10473"></i><i class="rest" style="--v:9.21787"></i><i class="rest" style="--v:6.16991"></i></div>
+<p>Additions in 2023 · 26.105</p>
+<b class="mtotal">50.7% of total</b></div>
+<div class="case case2"><div class="parts" aria-hidden="true"><i class="rest" style="--v:10.03534"></i><i class="rest" style="--v:26.10473"></i><i class="focus" style="--v:9.21787"></i><i class="rest" style="--v:6.16991"></i></div>
+<p>Additions in 2024 · 9.218</p>
+<b class="mtotal">17.9% of total</b></div>
+<div class="case case3"><div class="parts" aria-hidden="true"><i class="rest" style="--v:10.03534"></i><i class="rest" style="--v:26.10473"></i><i class="rest" style="--v:9.21787"></i><i class="focus" style="--v:6.16991"></i></div>
+<p>Additions in 2025 · 6.170</p>
+<b class="mtotal">12.0% of total</b></div>
+</fieldset>
+<p class="source">The first segment is the opening balance in 2023. Calculated from unrounded amounts in the three annual reports.</p></div>

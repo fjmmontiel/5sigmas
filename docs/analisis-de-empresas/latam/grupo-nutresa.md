@@ -55,6 +55,16 @@ El estado de resultados ofrece más precisión. Por cada cien pesos de ingresos,
 
 La distribución llega mucho más lejos que las cabinas observadas en Colombia. Para dar el salto desde esos 90 vehículos a las cuentas del grupo harían falta datos sobre la proporción de la flota cubierta, las horas de uso real y el coste de revisar los avisos. Un margen consolidado puede variar por cambios de precios, costes de producto o gastos de reestructuración. Tiene poca utilidad como medida del rendimiento de una cámara.
 
+### La flota antes de tener cámaras
+
+En [el balance de 2017](https://data.gruponutresa.com/informes/Informe_exhaustivo_2017-Grupo_Nutresa.pdf#page=196), Nutresa contó que 898 conductores de Opperar recibieron formación en conducción eficiente para optimizar el consumo de combustible. Me interesa recuperar ese programa porque ya planteaba la pregunta de hasta dónde puede llegar una empresa para cambiar la forma de conducir desde fuera de la cabina. El objetivo era otro y el resultado que se publicaba era la participación en el curso.
+
+Cinco años más tarde, [una operadora de transporte primario explicó cómo llegó a Opperar por el programa Amelias](https://data.gruponutresa.com/informes/Informe_integrado_2022-Grupo_Nutresa.pdf#page=49). Cuando se incorporó al proceso de selección llevaba más de una década al volante de vehículos pesados. Si se usa la fecha de contratación para separar a los conductores nuevos de los experimentados, alguien con ese recorrido entra en el primer grupo. Una sola historia basta para descubrir el problema de esa clasificación.
+
+También cambia el vehículo. En [el informe climático de 2023](https://data.gruponutresa.com/informes/2023/Informe_de_Sostenibilidad_2023-accion_climatica.pdf#page=10) aparece la adquisición de doce camiones eléctricos para transportar productos refrigerados en Medellín mediante una alianza entre Opperar y Renting Colombia. El documento permite identificar una ciudad, una mercancía y una tecnología. Queda por averiguar cuántos de esos doce camiones, si los hubo, entraron en el despliegue de cámaras.
+
+Para formar dos grupos comparables preguntaría a los responsables de tráfico qué vehículos pueden sustituirse entre sí mañana por la mañana. Un furgón disponible al otro lado de la ciudad y sin el equipo necesario para conservar la carga quizá aparezca como equivalente en una hoja de cálculo. La persona que prepara la salida sabe por qué jamás lo asignaría a esa ruta.
+
 ## Lo que la ruta decidió antes de salir
 
 El [manual de transporte limpio alojado por Nutresa](https://data.gruponutresa.com/planeta/manual_transporte_limpio_vol2.pdf#page=128) ya incluía la disponibilidad de flota, la ubicación de las entregas, los plazos y los costes variables entre los criterios de planificación. Esa perspectiva permite estudiar qué parte del patrón de alertas se origina al asignar la ruta y qué parte depende de las condiciones que encuentra la persona al conducir.
@@ -62,6 +72,20 @@ El [manual de transporte limpio alojado por Nutresa](https://data.gruponutresa.c
 Compararía dos recorridos con idéntico kilometraje y franjas de entrega diferentes. Si uno acumula esperas de descarga en los supermercados, el tiempo de jornada se puede alargar aun con las mismas horas de conducción. Un informe por kilómetros no recoge ese cambio. Vincularía los tiempos de llegada y descarga con la planificación original y con los relevos disponibles.
 
 Una prueba de organización consistiría en renegociar las ventanas de descarga de un grupo de clientes y observar si se reduce la variabilidad de la jornada. Mantendría las medidas de protección durante toda la prueba. Si cambian las esperas, la primera explicación que investigaría sería el acuerdo de entrega y su cumplimiento.
+
+### Los 154.892 kilómetros que desaparecieron
+
+En [su balance de emisiones de 2024](https://data.gruponutresa.com/informes/2024/Emisiones-y-cambio-climatico.pdf#page=3), Nutresa atribuye a la planificación dinámica de rutas con datos en tiempo real una reducción de 154.892 kilómetros y de 128 toneladas de CO₂ equivalente. Es una de las pocas ocasiones en las que se puede seguir una decisión de software sobre la distribución hasta una magnitud física. La cifra corresponde a la cadena de suministro descrita por Nutresa. Se desconoce la parte que recorrieron los vehículos equipados con cámaras.
+
+Dividir las dos cifras arroja unos 826 gramos de CO₂ equivalente por kilómetro evitado. El cociente sirve para conciliar los dos totales publicados. Aplicarlo al siguiente kilómetro de un camión eléctrico que lleva refrigeración exigiría conocer la carga, el tiempo detenido con el equipo funcionando y la forma en que la empresa calcula las emisiones de la energía consumida.
+
+Una ruta más corta puede llevar más tiempo. Pensemos en un itinerario que recorta un tramo de autopista y añade varias calles con colegios y cruces. Si una alerta se produce sobre todo al aproximarse a intersecciones, su frecuencia por kilómetro puede subir el mismo día que cae el consumo. Antes de emitir un juicio sobre lo ocurrido en cabina reconstruiría el cambio de itinerario.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-nutresa/decision.html", anim_shell="on") }}
+
+Con veinte horas urbanas al principio se esperan cuatro avisos en ciudad y otros cuatro en carretera. Después, con cincuenta horas de cada tipo, los valores pasan a 7,5 y dos. La media conjunta sube de ocho a 9,5 avisos pese a que ha bajado la frecuencia en los dos entornos. Una flota puede terminar la revisión con peores números agregados aunque cada equipo haya mejorado en la ruta que conoce.
+
+Entregaría al jefe de tráfico los dos cálculos. Con la distribución inicial de horas, el segundo periodo habría generado 6,2 avisos esperados. Ese resultado ayuda a estudiar el cambio de frecuencia en condiciones parecidas. Los 9,5 que corresponden al reparto real del ejemplo son los que utilizaría para organizar el trabajo del personal que recibe las alertas.
 
 ## Qué se instaló y qué se exploró
 
@@ -75,6 +99,14 @@ Hay una intervención anterior que puede cambiar el resultado de la comparación
 
 Una posibilidad sería que los conductores se turnaran en camiones con cámara y sin ella. En ese caso una pauta aprendida en un vehículo puede acompañar al conductor al otro. Para estimar cuánto duró el aprendizaje, ordenaría los viajes por semanas desde la primera experiencia con el sistema y observaría también los trayectos posteriores sin cámara.
 
+### Dos centros que necesitan ponerse de acuerdo
+
+Nutresa documenta en [la página 219 de su memoria de 2024](https://data.gruponutresa.com/informes/informe-de-sostenibilidad-2024-grupo-nutresa.pdf#page=219) la puesta en marcha de la primera fase del modelo para la torre de control del transporte de Opperar. Su objetivo era ganar visibilidad sobre la operación. En el mismo apartado describe mesas de trabajo para gestionar los datos maestros de clientes y productos en Colombia. Es una pista de lo que ya se había organizado cuando apareció la oportunidad de cruzar un aviso con una entrega.
+
+En [el documento dedicado a seguridad](https://data.gruponutresa.com/informes/2024/Seguridad-y-salud-en-el-trabajo.pdf#page=8), la conexión que se menciona expresamente es la de las cámaras con el Centro de Experiencia de Cuidado e Innovación. La misma publicación presenta Amatia, una aplicación para seguir accidentes e incidentes de trabajo. Las fuentes permiten dibujar tres lugares donde buscar información. Para asegurar que se pueden consultar juntos pediría una demostración con un viaje ya cerrado.
+
+Empezaría por un pedido entregado en dos visitas. El cliente tiene un código, el pedido otro y cada salida del vehículo debería conservar su propia referencia. Si se unen los avisos a la ficha del pedido, una alerta en la segunda visita puede duplicarse en la primera. El error se hace especialmente caro si las dos entregas corresponden a turnos distintos.
+
 ## Los viajes en los que nadie recibió un aviso
 
 Imaginemos que un equipo autorizado revisa veinte avisos y encuentra doce que sí corresponden al tipo de incidente buscado. De cada cinco avisos, tres resultaron pertinentes. Hasta aquí solo conocemos los casos que seleccionó la cámara. Para averiguar qué se le escapó hace falta una referencia independiente que incluya también periodos de conducción sin alertas.
@@ -85,9 +117,21 @@ En una muestra de prueba completamente revisada, los doce aciertos podrían repr
 
 Antes de extender el sistema compararía rutas, turnos y vehículos con una exposición similar. Revisaría si los avisos llegaron a tiempo, qué seguimiento recibieron y cómo evolucionaron los incidentes confirmados por hora de conducción. Cuando el número de alertas baja, ¿hay menos situaciones que atender o menos oportunidades de verlas?
 
+El tramo que elegiría para una revisión independiente empieza quince minutos antes de que falle la transmisión y termina cuando vuelve a recibirse señal. Pediría distinguir una cámara que continúa registrando localmente, un equipo que se ha quedado sin alimentación y una conexión que acumula mensajes para enviarlos más tarde. Los tres pueden dejar en blanco el mismo intervalo de la pantalla central.
+
+Si llegan seis avisos juntos al recuperar la cobertura, la hora de recepción los sitúa a todos en el mismo sitio. La hora del suceso podría repartirlos a lo largo de veinte kilómetros. Para valorar la utilidad del aviso al conductor falta todavía un tercer dato, el instante en que se produjo la indicación dentro de la cabina.
+
 ## La ruta que termina después de la descarga
 
 En una mina como las de [Fresnillo](https://www.fresnilloplc.com/media/zgcbodxt/46566-fresnillo-ar24-web.pdf#page=81) se puede situar la respuesta dentro del turno. Para una flota de reparto añadiría el regreso al depósito. El último cliente ya recibió su pedido y el conductor todavía tiene que volver. Medir solo el trayecto con mercancía perdería exposición justamente al final de la jornada.
+
+### Lo que hace una cervecera en el mismo tramo
+
+En [su memoria de 2021](https://www.ab-inbev.com/assets/pdfs/ABINBEV_ESG_2021_Final.pdf#page=43), AB InBev ya contaba que estaba extendiendo la detección de fatiga en camiones de sus zonas de América Central y del Sur, y que usaba telemetría para gestionar la conducción de la flota. Es una comparación más cercana a las entregas de alimentos. En los dos negocios el responsable de operaciones puede modificar la secuencia de clientes o el lugar de descarga antes de que el conductor se encuentre con el problema.
+
+La pregunta que trasladaría de una empresa a otra es qué cambios de programación se mantienen al mes siguiente. Si la misma tienda acumula esperas de dos horas tres viernes seguidos, el responsable de la cuenta puede acordar una franja distinta. Para saber si la nueva hora funciona miraría también la fila de camiones que llega detrás. El primer proveedor puede haberse limitado a cambiar su lugar en la cola.
+
+También pediría los motivos de alerta que el fabricante permite configurar. Si en una empresa se cuenta cada detección y en otra se agrupan todas las de un mismo episodio, las cifras solo llegarán a ser comparables cuando ambas puedan reconstruir el episodio con una regla común. Se puede hacer esa prueba con registros de tiempo y tipo de evento, sin transferir imágenes de las personas entre empresas.
 
 ## El coste de revisar el mismo trayecto
 
@@ -97,10 +141,26 @@ Separaría la revisión de los avisos que corresponde al equipo de seguridad de 
 
 Se necesitan trescientas horas al año. Si las noventa unidades aportasen por igual, serían tres horas y veinte minutos por vehículo. La concentración de viajes en una parte de la flota puede dejar ese objetivo fuera del alcance de las rutas cortas.
 
+### Lo que se puede encontrar en las cuentas
+
+En [los flujos de efectivo consolidados de enero a septiembre de 2025](https://gruponutresa.com/wp-content/uploads/2025/10/3T25-Grupo-Nutresa-EF-Consolidados.pdf#page=8), las compras de propiedades, planta y equipo absorbieron 255.492 millones de pesos colombianos. Un año antes, en los mismos nueve meses, habían supuesto 353.162 millones. Los desembolsos por intangibles y otros activos productivos pasaron de 35.089 a 33.876 millones. La diferencia entre los dos ritmos de caída es importante al decidir dónde buscar un contrato tecnológico.
+
+La primera salida de efectivo se redujo cerca del 28 % y la segunda alrededor del 3,5 %. Ambas recogen inversiones del grupo entero. Las cámaras ya figuraban en la memoria del ejercicio anterior. Para reconstruir lo invertido en ellas empezaría por los contratos vigentes en 2024 y comprobaría si los equipos se adquirieron por separado o se incluyeron en una cuota por vehículo conectado.
+
+En la misma revisión pediría las facturas de conectividad, las sustituciones en garantía y las horas de instalación. Para valorar una ampliación a otros noventa vehículos separaría lo que se paga una sola vez por incorporar un nuevo centro y lo que se repite por cabina. Si la empresa ya dispone de una torre de control, el coste adicional de darle acceso a otro equipo puede depender del turno que haya que cubrir.
+
+En el ejemplo de 375 horas ahorradas, a 40.000 pesos por hora, la capacidad recuperada vale quince millones. Quedan tres millones sobre la cuota. Si preparar los datos exige cinco horas semanales de una persona durante cincuenta semanas, a la misma tarifa se consumen diez millones. El resultado pasa a una pérdida de siete millones. Es la partida que comprobaría durante el primer mes de operación, mientras se puede observar qué trabajo hace el proveedor para arrancar.
+
 ## El registro que puede corregir el conductor
 
 Daría al personal una vía para señalar errores de asignación cuando dos conductores comparten vehículo. Antes de comparar franjas, el responsable de flota conciliaría relevos y horas al volante. Un aviso asociado al conductor anterior puede permanecer meses en un agregado aunque se corrija el parte del día.
 
+A las correcciones de turno añadiría la posibilidad de consultar cómo se resolvió el error. Si alguien reclama un aviso por un intercambio de vehículo, la rectificación debería llegar al informe mensual y a cualquier expediente que hubiese recibido una copia. Haría una segunda comprobación al cerrar el mes siguiente para asegurarme de que la importación automática del archivo original no ha vuelto a introducir la asignación equivocada.
+
 ## Qué se puede compartir entre rutas
 
 Repetiría la revisión en una ruta urbana con muchas paradas y otra interurbana. Si la carga administrativa depende de las entregas y los avisos de las horas al volante, repartir ambos presupuestos por número de vehículos distorsionaría la comparación.
+
+La ampliación que más información aportaría es la que cambia una sola circunstancia. Primero escogería vehículos de otro centro que hagan el mismo tipo de reparto y utilicen un sistema de turnos parecido. Si el seguimiento conserva su calidad, probaría una operación con cargas y tiempos de espera distintos. Ante un fallo, ese orden de pruebas permite averiguar si lo que viaja mal es el procedimiento del centro o la regla que interpreta el trayecto.
+
+Me quedaría con la doble lectura del gráfico. Para saber qué ha cambiado en la conducción conservaría la misma mezcla de rutas. Para decidir cuántas personas tienen que estar disponibles en el centro el próximo viernes utilizaría el reparto que los clientes han pedido esta semana.

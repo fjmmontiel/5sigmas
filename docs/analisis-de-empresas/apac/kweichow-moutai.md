@@ -57,6 +57,14 @@ Visto por canales, los ingresos por venta directa alcanzaron 84.543 millones de 
 
 Los márgenes brutos también difieren. El de venta directa se situó en el 94,58 % y el mayorista en el 87,86 %. Para averiguar si un cambio en el proceso de elaboración redujo los costes, compararía primero el mismo producto dentro del mismo canal. Un aumento del peso de la venta directa puede cambiar el margen agregado aunque la destilería siga trabajando igual.
 
+### La cifra que faltaba a mitad de año
+
+El lector que hubiera buscado el proyecto al cierre de junio de 2025 habría visto una cuenta aparentemente inmóvil. En [el informe semestral, página 80](https://www.moutaichina.com/mtgf/articleFileDir/2025-08/18/a5327efacb974a98aea62d0a95998f12.pdf#page=80), Moutai registraba un saldo inicial de 45.357.946,43 yuanes y un saldo final idéntico. En la fila del proyecto no aparecían nuevas incorporaciones. En octubre la empresa publicaría un relato de casi cuatro años de trabajo y situaría la conclusión del proyecto en agosto.
+
+La comparación con [el cuadro anual en chino](https://www.moutaichina.com/mtgf/articleFileDir/2026-04/17/07cf01cc11a14ea18cfadf9ebe2a4eb3.pdf#page=118) permite situar el movimiento en el segundo semestre. A los 45.357.946,43 yuanes se añaden 6.169.911,50 y salen 51.527.857,93. El saldo que quedaba en desarrollo se agota hasta el último céntimo de yuan. Para saber en qué fecha exacta quedó disponible el sistema y empezó a amortizarse necesitaríamos el registro individual del activo.
+
+También hay una cifra nueva sobre la empresa. [Los nueve primeros meses de 2026](https://www.moutaichina.com/mtgf/articleFileDir/2026-11/10/2cc56d1a831c4563abd5f9fc75f45116.pdf#page=1) cerraron con ingresos operativos de unos 130.971 millones de yuanes, un 1,96 % más que un año antes. El tercer trimestre aportó unos 40.267 millones. Que la tendencia cambie de signo después del cierre del proyecto puede despertar curiosidad. Para relacionar esos ingresos con el sistema habría que seguir la producción sobre la que se hicieron las recomendaciones hasta el momento en que llegó al mercado.
+
 ## La parte de la investigación que llega al balance
 
 En 2025 Moutai destinó 803,13 millones de yuanes a investigación y desarrollo. De esa cantidad reconoció 674,66 millones como gasto y capitalizó 128,47 millones. Los 6,17 millones que añadió al proyecto de aprendizaje automático equivalen aproximadamente al 4,8 % de lo capitalizado ese año. Ese cálculo compara dos movimientos del mismo ejercicio. [Inversión total en I+D](https://www.moutaichina.com/mtgf/articleFileDir/2026-04/17/2e947d5d376d41a980aa01ae581fe13b.pdf#page=13) y [detalle de las incorporaciones por proyecto](https://www.moutaichina.com/mtgf/articleFileDir/2026-04/17/2e947d5d376d41a980aa01ae581fe13b.pdf#page=158).
@@ -64,6 +72,18 @@ En 2025 Moutai destinó 803,13 millones de yuanes a investigación y desarrollo.
 {{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/desarrollo.html", anim_shell="on") }}
 
 En septiembre de 2026 la compañía publicó su política de IA responsable. Incluye la investigación de producto, la gestión de la cadena de suministro, el marketing y la atención al cliente. El alcance es más amplio que el del proyecto registrado en las cuentas. Para estudiar una aplicación concreta conviene identificar el paso que cambió y quién comprueba el resultado. [Política de IA responsable de Kweichow Moutai](https://www.moutaichina.com/mtgf/2026-09/14/article_2026091410533495547.html).
+
+### El año que aportó más de la mitad
+
+En [las cuentas de 2023 publicadas en inglés](https://www.moutaichina.com/mtgf/attachDir/2024/05/2024050716524984087.pdf#page=147) ya aparece la investigación de aprendizaje automático para la elaboración de Moutai. Al entrar en el año tenía 10.035.344,19 yuanes acumulados. Los trabajos incorporados durante el ejercicio sumaron 26.104.727,73 y el saldo quedó en 36.140.071,92. Esa es la cifra con la que arranca la fila en [la memoria de 2024](https://www.moutaichina.com/mtgf/attachDir/2025/04/2025040817443093022.pdf#page=119).
+
+En 2024 se añadieron otros 9.217.874,51 yuanes. El resultado coincide con el importe que seguiría intacto en junio de 2025. En una comparación de proyectos de IA por fecha de alta, Moutai entraría con fuerza en 2025. En otra clasificación por el año en que se incorporó el mayor volumen de trabajo de los tres que podemos separar, su posición destacada correspondería a 2023.
+
+{{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/decision.html", anim_shell="on") }}
+
+La incorporación de 2023 representa el 50,7 % del coste que finalmente salió de desarrollo. He dejado el saldo que recibió ese ejercicio en un tramo independiente. El relato técnico permite fechar el comienzo del trabajo en octubre de 2021, pero las tres memorias empleadas para el gráfico no reparten los primeros diez millones entre 2021 y 2022. Conservar ese tramo por separado evita inventar una fecha de inversión.
+
+Hay una diferencia adicional entre el gasto del proyecto y su financiación. Para ligar los 26,1 millones de 2023 a salidas de tesorería pediría las nóminas imputadas, el registro de entregas de los contratistas y las condiciones de pago de los equipos. Es perfectamente posible que el año que más contribuyó al activo y el año en que más dinero recibieron los proveedores sean distintos.
 
 ## El sistema de citas que también deja una huella digital
 
@@ -77,7 +97,25 @@ Para comparar la inversión con la de una empresa extranjera utilizaría como re
 
 Pediría una conciliación que acompañe al proyecto desde la primera prueba hasta la fecha de puesta en uso. Un proveedor puede cobrar por adelantado, el equipo puede seguir probando durante meses y la amortización empezar en otro ejercicio. Si se usan los tres registros para estimar la inversión acumulada se corre el riesgo de contar un mismo trabajo varias veces. Para estimar el retorno fecharía los pagos y los beneficios por separado.
 
+### Lo que sí llegó al taller
+
+[La crónica técnica de Moutai del 10 de octubre de 2025](https://www.moutaichina.com/mtgf/2025-10/10/article_2025101009063173047.html) pone equipos y personas detrás de los importes. La empresa sitúa el arranque en octubre de 2021 y la conclusión en agosto de 2025. Describe 124 cámaras, 186 sensores inalámbricos y veinte algoritmos de reconocimiento visual desarrollados para la tarea. La combinación permitía recoger automáticamente 34 indicadores del trabajo que se realiza en la destilería.
+
+En [el dibujo del sistema que publica en su memoria de sostenibilidad](https://www.moutaichina.com/mtgf/attachDir/2026/04/2026041715553489911.pdf#page=25) se distinguen cámaras convencionales, infrarrojas y tridimensionales, una red de comunicaciones y dos repositorios para datos y modelos. La información llega a tres niveles. El personal del turno consulta lo que está ocurriendo, el responsable del taller compara equipos de trabajo y la empresa puede volver sobre diferentes campañas. Cada usuario necesita que la información llegue a una hora distinta.
+
+La coincidencia del objeto de estudio, el calendario y la descripción técnica hace plausible relacionar el proyecto descrito con la fila de desarrollo. Para asignar un precio a las 124 cámaras pediría el inventario de activos físicos asociado al número de proyecto. Dividir los 51,53 millones entre las cámaras atribuiría a cada equipo trabajo de desarrollo y otros elementos que probablemente sigan una contabilidad distinta.
+
+La empresa dice que formó a cinco personas para tareas técnicas de operación y mantenimiento. También da cuenta de nueve solicitudes de patente y tres publicaciones en revistas especializadas. Son tres formas de conservar parte del conocimiento adquirido. Para evaluar la continuidad del servicio preguntaría cuántos turnos pueden atender esas personas, cuánto tarda una reparación y qué ocurre si la incidencia coincide con una intervención en otra zona.
+
 ## La prueba que haría en la destilería
+
+### El 83,2 % que comunica la empresa
+
+En su descripción del sistema, Moutai habla de cinco modelos de evaluación y nueve indicadores que intenta predecir. Publica una exactitud global del 83,2 % y valores superiores al 96 % para dos indicadores concretos. Los indicadores que se recogen automáticamente son 34. Una cosa es poder observar una medida y otra anticipar su valor con el margen de error que pide el usuario.
+
+Para interpretar la cifra pediría el número de observaciones de cada indicador, la tolerancia con que se dio por buena una predicción y el modo de repartir el peso entre talleres. Un promedio puede estar dominado por las señales que se recogen más a menudo. La medida que solo se registra una vez por lote puede pesar poco en el cálculo y ser la que más tiempo ahorra a la persona responsable.
+
+El número que daría al responsable financiero es la proporción de predicciones que llegaron antes de que alguien hubiese tomado la misma decisión. Para estimarla conservaría la hora a la que el equipo anotó su propio criterio y la primera hora de disponibilidad de cada aviso. La prueba de segundas inspecciones que sigue es una forma hipotética de poner precio al tiempo ganado.
 
 Imaginemos que un sistema recomienda qué lotes requieren una segunda inspección. Es una propuesta para medir el valor de una herramienta de este tipo. La memoria no especifica que ese sea el uso del proyecto. Compararía lotes de características similares y mantendría fijo el criterio de aceptación. Un equipo independiente revisaría también una muestra de los lotes que el sistema hubiera dejado pasar.
 
@@ -89,6 +127,12 @@ Si cada inspección adicional consume media hora y se pasa de veinte a doce revi
 
 El gasto de I+D que comunica [CATL](https://www.catl.com/en/news/6773.html) permite ver por qué una comparación por titulares engaña. Para Moutai conocemos una incorporación concreta al activo. Para el fabricante de baterías se suele citar el presupuesto de toda la investigación. Compararía por empresa el trabajo iniciado, el importe que pasó a explotación y los costes posteriores de mantenerlo. Una transferencia al balance puede recoger varios ejercicios de trabajo.
 
+En su comunicación de 2025 CATL cifra su esfuerzo total en investigación y desarrollo en 22.100 millones de yuanes. El dato de Moutai que tiene un alcance más próximo son los 803,13 millones de I+D conjunta, con las reservas que exigen las diferencias entre negocios y criterios contables. Los 51,53 millones trasladados a intangible responden a otra pregunta, cuánto trabajo se había acumulado en un proyecto cuando pasó a la siguiente cuenta.
+
+Dentro de la propia Moutai hay un contraste más cercano. [El balance de innovación de febrero de 2026](https://www.moutaichina.com/mtgf/2026-02/05/article_2026020515405654405.html) describe una línea de demostración en el área de envasado que incorpora inspección visual con IA y detección de fugas. Allí es posible contar envases revisados y rechazados durante el mismo turno. Para comparar ambos proyectos preguntaría cuánto tiempo transcurre desde que el sistema emite una predicción hasta que un técnico puede comprobarla.
+
+Si una aplicación permite descubrir sus errores con más rapidez, el equipo puede corregir los fallos de instalación antes de que se extiendan al resto de talleres. Al programar una ampliación consideraría el número de resultados comprobados que habrá disponibles en la fecha de la próxima compra. Contar únicamente meses de funcionamiento favorece a los proyectos cuya calidad tarda más en conocerse.
+
 ## Cómo recuperar 51,53 millones
 
 Para dimensionar el proyecto supongamos cinco años de uso, sin valor residual ni descuento. Repartir el importe exige recuperar 10,306 millones de yuanes al año. Si mantener el sistema consumiese otros 5,153 millones anuales, la exigencia subiría a 15,459 millones. Es un ejercicio económico independiente del calendario contable que aplique la destilería.
@@ -97,10 +141,24 @@ Para dimensionar el proyecto supongamos cinco años de uso, sin valor residual n
 
 Hacen falta 5.153 lotes adicionales al año con ese beneficio. Si la planta no tiene tantos reprocesos evitables, la hipótesis de justificar todo el activo mediante esta tarea quedaría descartada de inmediato. Pediría primero el registro anual de incidencias y después el rendimiento del modelo.
 
+### Lo que cuesta seguir utilizándolo mañana
+
+El director que debe decidir si renueva el servicio en 2026 se enfrenta a una cuenta distinta de la que hizo al aprobar el desarrollo. Los trabajos ya realizados siguen formando parte de la inversión cuya rentabilidad quiere evaluar el consejo. Para decidir si merece la pena seguir el próximo año compararía el coste que se puede evitar al detener el servicio y el beneficio que se perdería.
+
+Si los 5,153 millones anuales de mantenimiento del ejemplo fueran totalmente evitables y el beneficio de cada lote se mantuviese en tres mil yuanes, bastarían 1.718 lotes al año para cubrir ese mantenimiento. Con dos mil lotes se recuperarían seis millones y quedarían 847.000 yuanes de saldo anual. En ese escenario seguir utilizando el sistema aporta dinero aunque el volumen quede lejos de justificar la inversión original en cinco años.
+
+Para abrir otro taller repetiría la cuenta desde el presupuesto incremental. Parte del software podría reutilizarse. Habría que comprar e instalar equipos, comprobar su funcionamiento y formar a los responsables de turno. Asignar a cada nueva apertura los 51,53 millones completos haría que el proyecto pareciera difícil de replicar incluso si la mayor parte del desarrollo ya estuviera disponible para todos.
+
 ## El expediente que llega al maestro de mezcla
 
 En el ensayo separaría el coste de repetir una medición del coste de rehacer producto. El personal de calidad conservaría una muestra sin conocer el orden sugerido por la herramienta. Si el mismo lote dispara tres alertas, el ahorro máximo sigue siendo el de una sola intervención evitada.
 
+La pantalla que compara equipos de trabajo merece una revisión propia. Si un turno registra más desviaciones porque conserva todas las intervenciones manuales y otro solo anota las que requieren ayuda, el responsable del taller verá una diferencia de comportamiento que empieza en el registro. Revisaría con ambos turnos las reglas de anotación antes de utilizar esos resultados para evaluar su trabajo.
+
 ## Qué otra evidencia cambiaría la valoración
 
 Un activo utilizado por varias áreas puede resultar rentable aunque ninguna justifique el total. Pediría el reparto del mantenimiento y los beneficios firmados por cada responsable. Si producción y aprovisionamiento reclaman la misma reducción de merma, conservaría una sola vez el valor del material recuperado.
+
+La crónica de octubre presenta como siguientes pasos la extensión de las técnicas maduras a nuevos talleres y el desarrollo de herramientas de consulta y reconocimiento de anomalías con modelos de lenguaje. Para dar por realizada esa extensión buscaría el acta de entrega de cada taller, la fecha de formación de los operadores y una serie de intervenciones cerradas después de la instalación.
+
+La primera pregunta al volver a las cuentas sería si aparece una nueva fila de desarrollo o si la extensión se factura como servicio sobre el activo existente. En el segundo caso puede crecer el uso mientras la cuenta que nos llevó a descubrir el proyecto sigue vacía.

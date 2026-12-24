@@ -51,6 +51,16 @@ Las ventas netas bajaron un 1,4 %, de 89.452,7 a 88.242,5 millones de reales bra
 
 La cerveza vendida en Brasil aportó 40.230,6 millones de reales. Incluso esa cifra, bastante más cercana a las fábricas del caso, incluye todo el negocio brasileño de cerveza. Para valorar el efecto de un compresor habría que localizar las líneas concretas que reciben su frío. [Desglose de ventas en Brasil](https://www.sec.gov/Archives/edgar/data/1565025/000129281426000640/abevform20f_2025.htm).
 
+### La inversión subió en Brasil y cayó en el resto del grupo
+
+En [las cuentas de 2024](https://www.sec.gov/Archives/edgar/data/1565025/000129281425000831/abevform20f_2024.htm), Ambev comunicó inversiones en inmovilizado material e intangibles por 4.749,1 millones de reales. De ellos, 2.838 millones correspondieron a Brasil. En [el ejercicio de 2025](https://www.sec.gov/Archives/edgar/data/1565025/000129281426000640/abevform20f_2025.htm) la cifra consolidada bajó a 4.590,5 millones y la brasileña subió a 3.045,2. Para una empresa que quiere vender un sistema de control a una cervecería brasileña la tendencia del grupo puede transmitir la señal equivocada.
+
+Por diferencia, en el resto de mercados se invirtieron 1.911,1 millones en 2024 y 1.545,3 millones en 2025. El descenso de 365,8 millones fuera de Brasil absorbió con holgura el incremento de 207,2 millones dentro del país. La participación brasileña pasó de cerca del 60 % a algo más del 66 %. Una reducción del gasto consolidado puede coincidir con una renovación importante de los equipos que interesan al proveedor.
+
+Hay que leer hasta el final de la lista de inversiones. Ambev incluye automatización, control de calidad y tecnología de la información junto a la reposición de botellas y cajas, líneas de envasado, almacenes, equipos de frío y una nueva fábrica de vidrio en Paraná. La dirección podría dedicar más dinero a automatizar la fabricación de envases mientras mantiene intactas las consignas de las calderas de cerveza.
+
+Para encontrar el gasto de Leaf empezaría por el nombre de la instalación y la fecha de aceptación del sistema. Buscaría el coste de los sensores nuevos y de la conexión a los controladores de planta. Después añadiría las facturas por mantenimiento de modelos y las horas que aporta el personal de proceso. Los documentos financieros citados no ofrecen una suma separada que pueda atribuirse a la IA del proveedor.
+
 ## Del termómetro al equipo
 
 Según iSystems, su software Leaf utiliza IA para controlar variables del proceso en 77 equipos, entre ellos calderas, evaporadores y compresores de refrigeración. Analiza cientos de datos por segundo y envía órdenes a los equipos en tiempo real siguiendo reglas fijadas de antemano. [Descripción del proveedor](https://isystems.ai/case/ambev/).
@@ -58,6 +68,26 @@ Según iSystems, su software Leaf utiliza IA para controlar variables del proces
 Pensemos en una línea que recibe de pronto más líquido caliente. Un control que reaccione tarde puede enfriar de más justo cuando vuelve a bajar el caudal. Para comprobar si el sistema se anticipa, querríamos ver tres curvas con el mismo reloj. La primera mostraría la entrada de líquido, la segunda la orden enviada al equipo y la tercera la temperatura resultante.
 
 {{ include_html("snippets/analisis-de-empresas/latam/ambev/control.html", anim_shell="on") }}
+
+### El vapor de Cachoeiras de Macacu
+
+Una pista de lo que puede cambiar a la vez que el programa aparece en [el relato de Ambev sobre el vapor de sus fábricas](https://www.ambev.com.br/sites/g/files/wnfebl5836/files/2023-05/Annual%20and%20ESG%20Report%202023.pdf#page=64). La instalación de calderas de biomasa en Brasil se remonta a comienzos de siglo. En el periodo que describe el informe, catorce operaciones producían vapor con combustibles renovables como biomasa o aceite vegetal. El trabajo para cambiar el origen del calor llevaba años en marcha.
+
+En 2022 la empresa inauguró en Cachoeiras de Macacu, en el estado de Río de Janeiro, su primera cervecería brasileña que usaba biometano procedente de un vertedero. Ambev ya empleaba ese combustible de otras procedencias. La compañía explica que combinó el cambio con medidas para reducir el consumo de vapor y que bajaron tanto el uso de aceite vegetal como las emisiones residuales.
+
+Para distinguir los efectos pediría la masa de vapor entregada al proceso por cada hectolitro aceptado y el combustible empleado para producir cada tonelada de vapor en condiciones equivalentes de presión y temperatura. Si baja la primera relación, buscaría un cambio en la elaboración. Si mejora la segunda, miraría primero la generación de vapor. La fuente de combustible puede cambiar las emisiones con las dos relaciones estables.
+
+La fábrica de Río sirve para mostrar lo que debería contener el registro de cambios de una cervecería. La ficha de iSystems identifica tipos de equipos y deja sin especificar dónde está cada uno. Incluir Cachoeiras en los resultados de Leaf requeriría confirmar primero que forma parte de la muestra.
+
+### Dos grupos de veintidós plantas
+
+En [la actualización de 2023](https://www.ambev.com.br/sites/g/files/wnfebl10941/files/2024-06/Relato%CC%81rio-Anual.pdf#page=67), Ambev ya situaba en unas veintidós las operaciones brasileñas que generaban vapor con combustible renovable. A la fábrica de Cachoeiras de Macacu se sumaba la cervecería Colorado de Ribeirão Preto en el uso de biometano de vertedero. La lista de combustibles mencionaba biomasa, aceite vegetal y biometano.
+
+En el párrafo siguiente del mismo informe hay otras veintidós plantas. Son las que generan vapor aprovechando biogás de las estaciones de tratamiento de efluentes. Una adicional lo emplea para producir electricidad. La segunda cifra organiza la información según el uso de un combustible que se recupera en las instalaciones. La primera la organiza según el origen renovable del combustible utilizado en Brasil.
+
+Antes de sumar las dos listas pediría un código por instalación, país, meses de actividad y fuente que alimentó cada caldera. Una misma planta puede aprovechar el gas que recupera en sus instalaciones y comprar combustible para cubrir los días de mayor demanda. La última unidad de vapor que se deja de consumir puede ahorrar precisamente el combustible más caro del mes.
+
+En la negociación con el proveedor de control pondría sobre la mesa dos turnos con igual reducción de vapor y distinto precio del combustible que se dejó de comprar. En uno se evitó una compra externa. En otro quedó disponible gas que la planta ya había producido. Para valorar ese segundo turno buscaría dónde se pudo utilizar el excedente y qué gasto sustituyó en ese otro destino.
 
 ## Qué se redujo un 76 %
 
@@ -71,6 +101,14 @@ Ambev ya presenta otro recurso por unidad producida. En [su informe sobre el uso
 
 Para una decisión de fábrica pediría a mantenimiento que conciliara los ciclos de limpieza y a calidad que identificara los lotes liberados. Un programa que agrupa recetas similares puede necesitar menos limpiezas. En ese caso repetiría la comparación manteniendo el orden de producción. Si el ahorro desaparece, la programación de la planta merece parte del presupuesto previsto para el controlador.
 
+### La pregunta que falta después del 76 %
+
+Pediría al proveedor la distancia entre la temperatura media y la temperatura que pide el maestro cervecero en cada momento. Una señal que se estabiliza un grado por encima del objetivo puede tener una desviación típica casi nula. Quien tenga que liberar el lote querrá saber cuánto tiempo pasó fuera de los límites definidos para esa receta.
+
+Incluso la serie de cuatro valores del principio admite dos lecturas. Si el primer termómetro pasa de 19 a 21 dos veces en cuatro minutos, la respuesta que se pide al sistema será distinta de la que se espera si cada medición corresponde a una hora. En el segundo caso queda mucho tiempo sin observar. Mantendría la frecuencia de muestreo original al repetir la comparación.
+
+Otra comprobación consiste en separar el arranque de la parte estable del lote. Un fabricante puede decidir que la medición empieza al alcanzar la temperatura de trabajo. Si el nuevo control tarda más en llegar hasta allí, el tramo que queda fuera de la estadística consume una parte del turno. Para calcular la capacidad de la línea incluiría desde la primera carga hasta la entrega al siguiente proceso.
+
 ## La prueba del litro terminado
 
 Partamos de una línea que necesita cien unidades de energía para cien litros. Si la energía baja a 96 y la producción se mantiene, cada litro cuesta un 4 % menos en energía. Si también salen 96 litros, la intensidad energética se mantiene. Si solo salen 90, sube aproximadamente un 6,7 %.
@@ -79,9 +117,31 @@ Partamos de una línea que necesita cien unidades de energía para cien litros. 
 
 Compararía lotes de la misma receta y tamaño, con una temperatura de entrada semejante. Contaría los litros que pasan el control de calidad e incluiría el coste de volver a procesar un lote. Al estabilizar la temperatura, ¿cuántos litros más llegan a la botella con la misma energía?
 
+### La alternativa que cabe en un intercambiador
+
+En [su memoria de 2022](https://www.ab-inbev.com/assets/pressreleases/2023/AB%20InBev_2022%20ESG%20Report_FINAL.pdf#page=39), AB InBev explica que el mosto pasa por un enfriador antes de añadir la levadura. Según el grupo, aumentar el tamaño del enfriador puede reducir en torno al 6 % la energía utilizada en esa etapa. Es una alternativa física que el responsable de inversiones puede estudiar al mismo tiempo que una oferta de control avanzado.
+
+Si el enfriamiento del mosto representase una décima parte del consumo de la planta, reducir esa fase un 6 % movería el contador general un 0,6 % con todo lo demás constante. El peso de una décima parte es un supuesto para hacer la cuenta. Habría que medirlo en cada cervecería antes de comparar el resultado con el 4 % que comunica iSystems.
+
+Si se aprueban las dos inversiones, mediría una campaña después de la primera y antes de la segunda siempre que el calendario de paradas lo permita. Un intercambiador mayor puede dejar al regulador menos margen de mejora o facilitarle trabajar a una temperatura que antes resultaba inalcanzable. La oferta conjunta debería comprometerse con una cifra a la salida de la línea.
+
 ## La cerveza que coincide con la limpieza
 
-El circuito de agua fría que documenta [TSMC](https://esg.tsmc.com/en-US/articles/371) permite delimitar un consumo concreto. En una cervecería el contador general también puede incluir la limpieza entre recetas. Si al concentrar las elaboraciones se reduce el número de limpiezas, parte del ahorro vendría de la secuencia comercial. Compararía la energía en producción, la de los cambios y la de espera antes de atribuir la caída al regulador.
+El circuito de agua fría que documenta [TSMC](https://esg.tsmc.com/en-US/articles/265) permite delimitar un consumo concreto. En una cervecería el contador general también puede incluir la limpieza entre recetas. Si al concentrar las elaboraciones se reduce el número de limpiezas, parte del ahorro vendría de la secuencia comercial. Compararía la energía en producción, la de los cambios y la de espera antes de atribuir la caída al regulador.
+
+El equipo de [TSMC describe cómo reunió medio millón de registros operativos](https://esg.tsmc.com/en-US/articles/265) y los combinó con curvas de rendimiento de las máquinas. La instalación incluye enfriadora, bombas y torre de refrigeración. El programa calcula cuánto consumiría el conjunto con diferentes temperaturas de trabajo y ajusta la selección cuando varían la carga o las condiciones exteriores.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ambev/decision.html", anim_shell="on") }}
+
+Al pasar del caudal medio al alto, el compresor del ejemplo ahorra cinco kWh y la bomba consume doce más. El responsable que recibe solo el dato del compresor tiene buenos motivos para elegir la opción que acaba costándole siete kWh adicionales a la fábrica. En una instalación que sirve a dos líneas comprobaría además cuál de las dos estaba pidiendo frío en ese momento.
+
+### La comparación que permite Manchester
+
+En el Reino Unido, [Heineken anunció una inversión de 25 millones de libras](https://www.heineken.co.uk/media/a-city---united) en una red de bombas de calor para recuperar y distribuir calor entre elaboración y envasado en Manchester. En [el balance publicado en septiembre de 2026](https://www.heineken.co.uk/media/heineken-uk-cuts-manchester-brewery-carbon-emissions-intensity-by-42), la empresa situó la inversión en 28,2 millones e indicó que combinó capital y una subvención pública. La cuenta que haría el dueño de la planta depende de la parte que terminó financiando.
+
+La nota ofrece un detalle especialmente útil para Ambev. Heineken compara julio a diciembre de 2025 con los mismos meses de 2024. Cifra la caída del consumo de gas natural de la fábrica en un 33 % y la de la intensidad de emisiones de CO₂ en un 42 %. Para esta última utiliza kilos por hectolitro. Una fábrica podría reducir el gas comprando más electricidad y alterar a la vez el volumen envasado.
+
+Para comparar la inversión británica con una mejora del control en Brasil pediría la factura completa de ambas fuentes de energía, la producción y la intensidad de emisiones de cada una. Con los porcentajes disponibles podemos comparar la calidad de la información publicada. Todavía nos faltan las mismas unidades y el mismo perímetro para decidir qué proyecto aporta más a la cuenta de resultados.
 
 ## La partida que se paga por consumo
 
@@ -91,10 +151,22 @@ El proveedor puede observar una temperatura más estable sin ver la factura que 
 
 Con 150 MWh se conservan 15.000 reales. Si cuarenta quedan dentro de un mínimo que la planta paga igualmente, los 110 restantes solo recuperan 55.000. El momento para renegociar el contrato podría decidir en qué fábrica empezar.
 
+### Qué día conviene renegociar
+
+Con esos precios, la fábrica necesita que 120 MWh de ahorro reduzcan la factura para cubrir el coste. Si consigue eliminar 150, hay margen para que treinta queden atrapados en el mínimo sin entrar en pérdidas. En el caso de los cuarenta, recuperar el valor de diez bastaría para equilibrar la cuenta. Esa cifra puede ayudar a negociar el volumen que se garantiza al comercializador en la siguiente renovación.
+
+Supongamos que la compañía eléctrica permite reducir el mínimo a cambio de encarecer en cinco reales cada MWh que se sigue comprando. Si se consiguen recuperar los cuarenta MWh completos, el beneficio adicional sería de 20.000 reales antes de la subida. Con 4.000 MWh de compra restante, el nuevo precio consumiría todo ese beneficio. Una misma propuesta puede funcionar en una línea pequeña y resultar cara para la fábrica que firma el contrato.
+
 ## La cata posterior al cambio
 
 Calidad conservaría lotes de ambas configuraciones con la misma receta y antigüedad. Compararía rechazos, reproceso y rendimiento en el envasado. Si la espuma reduce los litros aprovechables, el indicador relevante es la energía por litro efectivamente expedido. Una cuba que termina antes puede dejar al llenado el coste de recuperar el volumen.
 
+A la cata añadiría una revisión de las decisiones que tomó el operador al final de cada turno. Puede haber corregido manualmente una consigna para proteger el lote y haber conseguido un producto impecable. Si se registra únicamente el resultado de calidad, el proveedor verá una campaña que podría parecer completamente autónoma. Conservaría la versión del controlador, la hora de la intervención y el motivo que anotó la persona a cargo.
+
+Para decidir si se puede repetir la configuración en otra planta revisaría las excepciones con el equipo de destino. Una corrección que aquí resuelve en minutos alguien que conoce la línea desde hace años puede exigir allí una llamada al fabricante. El coste de atenderla de madrugada debería figurar en la propuesta de ampliación.
+
 ## El primer mes sin asistencia del proveedor
 
 Repetiría la medición después de que los operadores locales asuman los ajustes. El registro de intervenciones mostraría si hay que contratar asistencia continua para conservar la estabilidad alcanzada durante la puesta en marcha.
+
+La primera réplica la buscaría en una fábrica con el mismo equipo de frío y una mezcla distinta de recetas. Si la estabilidad se conserva y el consumo por litro vuelve a bajar, tendría un motivo para probar una segunda marca de compresor. Si el resultado desaparece en los días de muchos cambios de producto, dedicaría el próximo presupuesto a entender qué ocurre entre el final de una cerveza y el comienzo de la siguiente.

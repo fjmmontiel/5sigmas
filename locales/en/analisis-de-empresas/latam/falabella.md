@@ -34,6 +34,20 @@ The company announced earnings of $1,485 million. Excluding the impact of fair v
 
 {{ include_html("snippets/analisis-de-empresas/latam/falabella/valor.html", anim_shell="on") }}
 
+### Why there are two numbers for technology
+
+A figure open to misreading appears in [the January 2026 investment announcement](https://investors.grupofalabella.com/blog/2026/01/19/grupo-falabella-invertira-us-900-millones-en-la-region-con-foco-en-fortalecer-la-experiencia-en-tiendas-y-malls-e-impulsar-capacidades-tecnologicas/). Falabella scheduled 900 million dollars for the year, against 650 million in the plan announced in 2025. At a store considering a system for monitoring queues, part of the cost might sit in the floor refurbishment budget, part in technology and part in the hours of the team receiving alerts.
+
+[Page 34 of the 2025 annual report](https://investors.grupofalabella.com/app/uploads/2026/02/MemoriaAnualFalabella2025_Web.pdf#page=34) lets us reconstruct the first figure. Expansion and transformation of physical space account for 500 million, openings for 113 million and logistics for 22 million. Technology comprises 93 million dollars of capital investment and 172 million of operating expense. Counting both categories puts the technology budget at 265 million. Of every hundred dollars planned for technology, about 65 are operating costs.
+
+The [2025 programme](https://investors.grupofalabella.com/app/uploads/2025/04/Memoria_2024.pdf#page=33) set aside 192 million dollars for technology and logistics, of which 26 million went to logistics. That left 166 million for technology by subtraction. The rise to 265 million comes to about 60%. Keeping logistics in the comparison gives a new amount of 287 million and growth closer to 49%. Both headlines can be reconstructed from the two tables.
+
+The small print matters as much as the addition. The 2026 programme includes 100% of investment and specifically names Sodimac Colombia, Sodimac Mexico and CMR Mexico among operations outside consolidation. Dividing the entire programme by consolidated revenue produces a ratio whose numerator includes businesses that do not contribute their sales to the denominator in the same way.
+
+For actual payments I would turn to [the cash flows of the non-banking businesses](https://investors.grupofalabella.com/app/uploads/sites/2/2026/02/Estados_financieros_FSA_2025.pdf#page=18). In 2025 purchases of property, plant and equipment took about 197,436 million Chilean pesos, against 166,948 million a year earlier. Purchases of intangibles moved in the opposite direction, from some 10,274 million to 10,037 million. The table is in thousands of pesos and I have rounded to the nearest million.
+
+To reach the cameras I would ask Falabella Retail for equipment order numbers, the portion of video service already paid for other uses and the cost of processing each additional hour. A programme reusing existing installations might take little up-front cash and build up a substantial December bill. The available accounts leave that cost unidentified.
+
 ## How many stores could use an alert
 
 The [third-quarter 2026 floor space table](https://investors.grupofalabella.com/app/uploads/sites/2/2026/12/Earnings-Release-3Q26-ENG.pdf#page=46) lists 524 locations and 3,194,516 square metres across retail formats, against 529 and 3,208,614 in the comparison column. The group flags a revision to supermarket and IKEA Colombia floor space. This gives operating scale. The table does not identify how many department stores have alerts enabled.
@@ -43,6 +57,14 @@ The average moves from roughly 6,065 square metres per location to 6,096. It is 
 On a floor with three tills and one line, opening the third helps people waiting at the other two. Comparing the new till with existing ones during that minute would assign part of the improvement to controls. I would alternate whole afternoons on the same floor on matched weekdays and log promotions, staff absences and payment terminal outages.
 
 I would also check entry time. If a group arrives before an alert and pays afterwards, assigning it by payment time can make the newly assisted line look slowest. I would use queue entry time to identify who experienced the change.
+
+### One in two online purchases
+
+In [the 2024 annual report](https://investors.grupofalabella.com/app/uploads/2025/04/Memoria_2024.pdf#page=137), Falabella explained that collection had gained ten percentage points in a year to account for close to half of regional deliveries. For sellers on its platform, the share going through collection had risen sixteen points. These orders originate in another channel and can end up using the same space as in-store shoppers.
+
+In [the third-quarter 2026 results](https://investors.grupofalabella.com/app/uploads/2026/11/Earnings-Release-3Q26-ESP.pdf#page=8), the company put collection at over 50% of orders. The group figure indicates a potentially important source of footfall. Before applying it at one store I would request volume at its collection desk, the position of its entrance and the proportion served without crossing the floor containing the tills.
+
+A customer collecting an order and deciding to change size can join two queues in minutes. The first ends in a handover. The second may leave them with a different garment and a price difference of zero. For the staffing manager that was two service encounters. For the revenue analyst there is still one purchase. The experience manager needs to know how long the whole journey took.
 
 ## The alert the retailer describes
 
@@ -56,6 +78,22 @@ One exception can be investigated in the store itself. [Falabella Peru describes
 
 A Saturday with many collections may increase both foot traffic and exits without a new payment. I would group handovers into fifteen-minute intervals and review a sample of zone crossings manually. If mistakes cluster around the signs for a pickup desk, I would test a route change before adding checkout staff.
 
+### The till that moves onto the floor
+
+[In its 2025 technology review](https://investors.grupofalabella.com/app/uploads/2026/02/MemoriaAnualFalabella2025_Web.pdf#page=182), the group explained that self-checkout and mobile terminals were already processing over 1.6 million sales transactions a month. Rollout covered Falabella, Sodimac and Tottus stores in several countries and had moved beyond a pilot. The volume belongs to digital checkout. A purchase can go through it without any queue alert.
+
+That figure sends us back to the start with a new question. If the person receiving the alert carries a terminal, they might take payment on the spot from the last customer in line. The customer will step aside while the fixed till keeps printing receipts at the usual rate. A camera measuring queue length and a database counting only those receipts could each describe what they saw accurately and together lead us to the wrong conclusion.
+
+### Ninety minutes in Colombia and three hours in Peru
+
+In [the review of 2025 logistics operations](https://investors.grupofalabella.com/app/uploads/2026/02/MemoriaAnualFalabella2025_Web.pdf#page=170), Falabella Retail Colombia describes ninety-minute collection at its stores and the launch of same-day delivery in Bogotá. In Peru it mentions extending 180-minute deliveries to more districts of metropolitan Lima. The first clock ends in a store and the second follows the order to the address chosen by the customer.
+
+To measure the queue at a Colombian collection point I would request four times. Purchase, notification that the goods are ready, arrival at the counter and handover. A shop could prepare the package well ahead of schedule and keep the customer waiting at the end. Another might just meet its preparation deadline and immediately serve someone arriving later.
+
+I would then check whether notifications go out in batches. If twenty orders prepared over an hour receive confirmation at the same time, the messaging system could be creating part of the arrival peak the camera sees. I would look at days when confirmations went out as soon as each package was ready, always respecting the promised time.
+
+This gives operations a specific investment alternative. If adjusting collection messages eases congestion by the tills, some support hours can be saved for afternoons when payment itself causes the problem. Distinguishing those origins requires observing which side of the counter the queue began on.
+
 ## The missing denominator
 
 Return to the eight shoppers in the example. Six finish shopping. Limit the analysis to those six receipts and the completion rate looks perfect. Count everyone who joined the queue and only three in four made it to the end.
@@ -64,9 +102,21 @@ Return to the eight shoppers in the example. Six finish shopping. Limit the anal
 
 I would compare periods with similar footfall and staffing using aggregate counts. Did both waiting time and the number of people leaving before payment fall?
 
+{{ include_html("snippets/analisis-de-empresas/latam/falabella/decision.html", anim_shell="on") }}
+
+In the variant with one mobile purchase, seven people paid and one walked away. The proportion rises from the 75% suggested by six fixed till receipts to 87.5%. The 12.5-point improvement in the estimate comes from locating the seventh receipt. To establish that the extra employee saved a sale we still have to ask what the shopper would have done if made to wait in the original queue.
+
+One local check would alternate two responses at the same occupancy level by shift. In some the manager would send an associate with a terminal. In others they would open an extra till. I would maintain adequate staffing in both and record occasions when the manager had to change the plan because of store conditions.
+
 ## The queue that changes location
 
 The sensor supplier in the [Grupo Aeroportuario del Pacífico](https://www.xovis.com/solutions/airport) case helps study people flowing through a zone. In a store two adults and a child may represent one basket. If one person waits while another fetches an item, a second entry raises headcount without adding a purchase. I would calibrate alerts against waiting baskets in comparable intervals.
+
+### The fitting room already has a time slot
+
+[In its 2020 report Inditex described](https://www.inditex.com/itxcomweb/api/media/186b228a-cf0c-4d1a-bb68-9ed36f8300ac/Memoria%20Anual%20Inditex%202020.pdf?t=1655306361345#page=144) functions in the Zara app for finding items, reserving a fitting room and collecting online purchases in store. Reservations matter because they reveal some of the demand for assistance in another department at the time checkout queues develop. A manager can consult that schedule before moving anyone.
+
+In a store with reservations I would test whether adding the number of appointments starting in the next ten minutes changes who is chosen to help at checkout. On a floor without reservations I would look at actual fitting room occupancy and garments waiting to go back on display. Both counts can be made by zone without identifying anyone entering a fitting room.
 
 ## Who leaves the fitting room
 
@@ -76,10 +126,26 @@ Opening a till can draw staff from fitting rooms. A store saves a sale at the en
 
 At 530 baskets the surplus is 780,000 pesos. If lost fitting-room sales average 12,000 margin, just 65 exhaust it. I would compare whole-floor margin for the shift.
 
+### What it costs the next department
+
+In the example with 530 additional purchases each basket contributes six thousand pesos. If the store achieving those sales mainly sells small accessories, applying the entire floor’s average could be generous. At five thousand pesos per basket the balance after paying 2.4 million for assistance falls to 250,000 pesos. Just 21 lost fitting room sales contributing 12,000 pesos each would turn the result negative.
+
+I would ask the team to retain product categories on both sides of the calculation. A coat requiring help to find the right size and a last-minute purchase by the till can have very different prices, costs and return probabilities. When both teams are judged by receipt count, nobody may be watching the entire floor’s margin.
+
+Attribution also needs care outside the store. In [a September 2026 interview published by Falabella](https://investors.grupofalabella.com/blog/2026/09/03/cio-de-falabella-anticipa-que-inversion-tecnologica-seguira-subiendo-este-ano-crecio-60-y-ia-y-data-son-nuestras-apuestas-fuertes/) its technology chief credited a personalised recommendation with over 78 million dollars of sales directed to Falabella.com during the preceding twelve months. That figure belongs to a different application. To estimate incremental purchases in either channel I would ask what eligible customers who were randomly excluded from the recommendation bought.
+
 ## When the manager gets the alert
 
 I would separate detection, alert reading, staff arrival and first checkout. If queues clear before staff arrive, I would test reserving a nearby post during predictable peaks. Revised shifts might cover normal peaks while cameras handle exceptional days.
 
+I would keep each department’s scheduled breaks. If a supervisor already planned to open a till at six and the alert arrived at five fifty-nine, the potential benefit is concentrated in one minute. Crediting the alert with every purchase handled at that till through closing would give the camera credit for a decision on the roster since Monday.
+
+To test a new threshold I would calculate how many alerts it would have generated in an earlier week using the schedule then in force. I would select moments when the proposed and current rules disagree. Reviewing them with managers can uncover constraints hidden from a headcount, such as the need for someone authorised to handle exchanges or a rejected payment.
+
 ## Next week’s return
 
 A discount event can advance purchases later returned. I would close margin after the returns window and keep the original sale date to allocate it to the correct trial.
+
+The first expansion I would fund includes a store with heavy order collection and another dominated by in-person purchases. I would keep fixed tills and mobile terminals separate in the results. If improvement appears only where staff can take payment in the aisle, the next decision is how many terminals and trained people are needed before fitting more cameras.
+
+At six the next Saturday the manager should be able to answer two questions from store records. Where did the two people who left the line go? Who helped the customers waiting in the department that lent a member of staff? Together the answers can guide the next shift change.

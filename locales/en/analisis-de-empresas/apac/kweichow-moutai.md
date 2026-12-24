@@ -40,6 +40,14 @@ By channel, direct sales reached 84.543 billion yuan against 84.232 billion for 
 
 Gross margins also differ. Direct sales carried a 94.58% gross margin and wholesale 87.86%. To find out whether a production change cut costs, I would first compare the same product within the same channel. A greater share of direct sales can move the combined margin even if nothing changes at the distillery.
 
+### The missing figure at midyear
+
+A reader following the project at the end of June 2025 would have seen an apparently motionless account. In [the half-year report, page 80](https://www.moutaichina.com/mtgf/articleFileDir/2025-08/18/a5327efacb974a98aea62d0a95998f12.pdf#page=80), Moutai recorded an opening balance of 45,357,946.43 yuan and an identical closing balance. The project line showed no additions. In October the company would publish an account of almost four years of work and date completion to August.
+
+Comparing that with [the annual table in Chinese](https://www.moutaichina.com/mtgf/articleFileDir/2026-04/17/07cf01cc11a14ea18cfadf9ebe2a4eb3.pdf#page=118) places the movement in the second half. The 45,357,946.43 yuan is joined by 6,169,911.50 and 51,527,857.93 leaves the account. The development balance clears to the last hundredth of a yuan. The individual asset register would tell us exactly when the system became available for use and amortisation began.
+
+There is also a fresh company figure. [The first nine months of 2026](https://www.moutaichina.com/mtgf/articleFileDir/2026-11/10/2cc56d1a831c4563abd5f9fc75f45116.pdf#page=1) ended with operating revenue of about 130.971 billion yuan, up 1.96% year on year. The third quarter contributed some 40.267 billion. The turn in the trend after the project closed may catch the eye. Linking that revenue to the system would require following production covered by recommendations all the way to market.
+
 ## How much research spending reaches the balance sheet
 
 Moutai invested 803.13 million yuan in research and development in 2025. Of that amount it expensed 674.66 million and capitalised 128.47 million. The 6.17 million added to the machine learning project corresponds to about 4.8% of the year’s capitalised R&D. This calculation compares two flows from the same period. [Total R&D investment](https://www.moutaichina.com/mtgf/articleFileDir/2026-04/17/2e947d5d376d41a980aa01ae581fe13b.pdf#page=13) and [project additions](https://www.moutaichina.com/mtgf/articleFileDir/2026-04/17/2e947d5d376d41a980aa01ae581fe13b.pdf#page=158).
@@ -47,6 +55,18 @@ Moutai invested 803.13 million yuan in research and development in 2025. Of that
 {{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/desarrollo.html", anim_shell="on") }}
 
 In September 2026 the company published its responsible AI policy. It covers product research, supply chain management, marketing and customer service. Its scope is broader than that of the project in the accounts. Studying a particular application requires identifying which step changed and who checks the result. [Kweichow Moutai’s responsible AI policy](https://www.moutaichina.com/mtgf/2026-09/14/article_2026091410533495547.html).
+
+### The year that contributed more than half
+
+[The 2023 accounts published in English](https://www.moutaichina.com/mtgf/attachDir/2024/05/2024050716524984087.pdf#page=147) already list machine learning research for Moutai production. The project entered the year with 10,035,344.19 yuan accumulated. Work added that year came to 26,104,727.73 and the balance reached 36,140,071.92. That is the opening figure on the corresponding line in [the 2024 report](https://www.moutaichina.com/mtgf/attachDir/2025/04/2025040817443093022.pdf#page=119).
+
+In 2024 another 9,217,874.51 yuan was added. The result matches the amount that would still be unchanged in June 2025. In a ranking of AI projects by recognition date Moutai would make a strong appearance in 2025. A ranking by the year with most additions among the three we can distinguish would give it prominence in 2023.
+
+{{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/decision.html", anim_shell="on") }}
+
+The 2023 addition accounts for 50.7% of the cost ultimately transferred out of development. I have kept that year’s opening balance in a separate segment. The technical account dates work to October 2021, but the three annual reports used in the chart do not divide the first ten million between 2021 and 2022. Keeping the segment separate avoids assigning an invented investment date.
+
+There is a further distinction between project cost and its financing. To match the 26.1 million in 2023 to cash leaving the company I would request allocated payroll, contractor delivery records and equipment payment terms. The year contributing most to the asset could easily differ from the year suppliers received most of their money.
 
 ## The appointment system that leaves another data trail
 
@@ -60,7 +80,25 @@ For a comparison with an overseas company I would start with [the research and d
 
 I would request a reconciliation tracking the project from the first test to the date it entered use. A supplier may collect an advance, testing may last several months and amortisation may start in another year. Summing all three records to estimate cumulative investment could count the same work several times. To estimate return I would date payments and benefits separately.
 
+### What reached the production floor
+
+[Moutai’s technical account of 10 October 2025](https://www.moutaichina.com/mtgf/2025-10/10/article_2025101009063173047.html) puts equipment and people behind the amounts. The company dates the start to October 2021 and completion to August 2025. It describes 124 cameras, 186 wireless sensors and twenty visual recognition algorithms developed for the task. Together they enabled automatic collection of 34 indicators of work on the production floor.
+
+[The system diagram in the sustainability report](https://www.moutaichina.com/mtgf/attachDir/2026/04/2026041715553489911.pdf#page=25) distinguishes ordinary, infrared and three-dimensional cameras, a communications network and separate repositories for data and models. Information reaches three levels. Shift staff check what is happening, workshop managers compare teams and the company can revisit different campaigns. Each user needs information at a different time.
+
+The subject matter, timing and technical description make a link to the development line plausible. To price the 124 cameras I would request the physical asset register linked to the project number. Dividing 51.53 million by the camera count would assign development work and other items that may follow different accounting treatments to each device.
+
+The company says it trained five people for technical operations and maintenance. It also reports nine patent applications and three specialist journal papers. These are three ways of retaining some of the knowledge acquired. To evaluate continuity of service I would ask how many shifts those people can cover, how long repairs take and what happens if a fault coincides with work in another area.
+
 ## The test I would run at the distillery
+
+### The company’s 83.2% figure
+
+In its description of the system, Moutai refers to five evaluation models and nine indicators it seeks to predict. It reports overall accuracy of 83.2% and values above 96% for two particular indicators. There are 34 indicators collected automatically. Observing a measurement is one task and predicting its value within the user’s tolerance is another.
+
+To interpret the figure I would request the observation count for each indicator, the tolerance used to accept a prediction and how weight was distributed across workshops. Averages can be dominated by frequently collected signals. A measure recorded only once per batch may carry little weight in the calculation and save the person responsible the most time.
+
+The number I would give finance is the share of predictions that arrived before someone had already made the same decision. To estimate it I would retain the time staff recorded their own judgement and when each alert first became available. The second-inspection test below is a hypothetical way of valuing time gained.
 
 Imagine a system recommends which batches need a second inspection. This is a proposed way to measure the value of such a tool. The report does not specify that the project serves that purpose. I would compare similar batches and keep acceptance criteria fixed. An independent team would also review a sample of batches the system would have cleared.
 
@@ -72,6 +110,12 @@ If each extra inspection takes half an hour and reviews fall from twenty to twel
 
 The research spending reported by [CATL](https://www.catl.com/en/news/6773.html) illustrates the danger of headline comparisons. For Moutai we have a specific asset addition. For the battery manufacturer the familiar figure spans research as a whole. I would compare work started, amounts placed in service and subsequent maintenance at each business. A transfer to the balance sheet may span several years of work.
 
+In its 2025 release CATL puts its total research and development effort at 22.1 billion yuan. The closest figure in scope at Moutai is 803.13 million for overall R&D, subject to differences in businesses and accounting policies. The 51.53 million transferred to intangible assets answers a different question about how much work one project had accumulated by the time it entered the next account.
+
+Moutai itself offers a closer comparison. [Its February 2026 innovation review](https://www.moutaichina.com/mtgf/2026-02/05/article_2026020515405654405.html) describes a demonstration line in packaging incorporating AI visual inspection and leak detection. There staff can count packages checked and rejected on the same shift. To compare the projects I would ask how long it takes between a system prediction and the point at which a technician can check it.
+
+When an application reveals its errors sooner, staff can fix installation faults before they spread to the remaining workshops. In scheduling expansion I would consider the number of verified outcomes available by the next purchase date. Counting only months in service favours projects whose quality takes longer to become known.
+
 ## Recovering 51.53 million
 
 For scale assume five years of use with no residual value or discounting. Spreading the amount requires recovering 10.306 million yuan annually. If maintenance consumed another 5.153 million a year, the requirement would rise to 15.459 million. This economic exercise is independent of the distillery’s accounting schedule.
@@ -80,10 +124,24 @@ For scale assume five years of use with no residual value or discounting. Spread
 
 That benefit requires 5,153 additional batches annually. If the plant has fewer avoidable instances of rework, the case for justifying the entire asset through this task falls immediately. I would ask for the annual incident register before model performance.
 
+### What it costs to keep using it tomorrow
+
+A manager deciding whether to renew service in 2026 faces a different calculation from the one made when approving development. Completed work remains part of the investment whose return the board wants to assess. To decide whether to continue next year I would compare costs avoidable by stopping the service with benefits that would be lost.
+
+If the 5.153 million annual maintenance in the example were entirely avoidable and each batch still yielded three thousand yuan, 1,718 batches a year would suffice to cover that maintenance. Two thousand batches would recover six million and leave an annual surplus of 847,000 yuan. Continued use would contribute cash even though the volume falls far short of justifying the original investment over five years.
+
+For another workshop I would start again with the incremental budget. Some software might be reusable. Equipment would need to be purchased, installed and checked and shift managers trained. Assigning the entire 51.53 million to each opening would make replication look difficult even if most development were already available to everyone.
+
 ## What reaches the blending specialist
 
 In the trial I would distinguish a repeat measurement from product rework. Quality staff would retain a sample without seeing the tool’s ranking. If one batch triggers three alerts, the maximum saving still comes from one avoided intervention.
 
+The display comparing teams deserves its own review. If one shift records more deviations because it retains every manual intervention and another logs only those requiring help, the workshop manager will see a difference in behaviour that starts in record keeping. I would review logging rules with both shifts before using the results to evaluate their work.
+
 ## What else could change the valuation
 
 An asset shared across departments can pay even if none justifies the total. I would ask for maintenance allocation and benefits signed by each owner. If production and sourcing both claim the same waste reduction, I would count recovered material once.
+
+The October account presents expansion of mature techniques to new workshops and development of tools for questions and anomaly recognition using language models as next steps. To establish that expansion took place I would look for each workshop’s handover record, operator training dates and a series of interventions closed after installation.
+
+The first question on returning to the accounts would be whether a new development line appears or expansion is billed as a service on the existing asset. In the latter case use can grow while the account that first drew attention to the project stays empty.

@@ -55,6 +55,26 @@ El margen EBITDA del trimestre fue del 21 %, superior al 20,2 % del año complet
 
 {{ include_html("snippets/analisis-de-empresas/latam/arca-continental/margen.html", anim_shell="on") }}
 
+### La cuenta en la que buscaría una nevera
+
+Para aproximarse al tamaño de la inversión en el punto de venta conviene volver al ejercicio anterior a la entrada en Sensify. A finales de 2024, [el balance consolidado de Arca](https://www.arcacontal.com/media/420150/ac_rai_2024_esp.pdf#page=99) recogía 83.097 millones de pesos en propiedades, planta y equipo, por encima de los 66.311 millones de un año antes. Dentro de ese conjunto hay una categoría que agrupa refrigeradores y equipo de venta. Su movimiento cuenta una historia bastante más concreta.
+
+En [el desglose del cuarto trimestre, nota 4](https://www.arcacontal.com/media/417228/xbrl_ac_4t24.pdf#page=117), esa categoría termina el año con un valor de 9.014,8 millones de pesos. El coste acumulado de los activos era de 24.116,1 millones y la depreciación acumulada alcanzaba 15.101,3 millones. Las tres cifras aparecen en el mismo cuadro. Para saber cuánto creció el parque durante el año todavía hay que separar los movimientos de los equipos que ya estaban en tienda.
+
+{{ include_html("snippets/analisis-de-empresas/latam/arca-continental/decision.html", anim_shell="on") }}
+
+Las adiciones del año sumaron 1.831,9 millones y las transferencias aportaron otros 957,7 millones. Una instalación que se estaba preparando puede incorporarse a la categoría mediante una transferencia. Si el director financiero contase esa transferencia como una nueva compra y ya hubiese registrado el pago mientras se preparaba el proyecto, pagaría dos veces sobre el papel por el mismo activo.
+
+Hay otro movimiento de tamaño parecido. La conversión de moneda, el efecto de la contabilidad en economías hiperinflacionarias y la línea de otros importes aportaron entre las tres cerca de 949,2 millones. El saldo en pesos puede crecer aunque esa mañana nadie haya llevado otra nevera a una tienda. Los 1.885 millones de aumento neto dejan de parecer una aproximación tan buena a las adiciones cuando se reconstruye el recorrido.
+
+En [la política de depreciación publicada en ese cierre](https://www.arcacontal.com/media/417132/xbrl_ac_4t24.pdf#page=112), Arca asigna diez años a refrigeradores y equipo de venta y cuatro años al equipo de cómputo. Una cámara montada en la puerta podría tener un calendario de reparación o sustitución propio. Pediría la clasificación que utiliza la empresa para el dispositivo, la posibilidad de trasladarlo a otra nevera y el precio de mantener la conexión después de la garantía.
+
+### Dos anuncios y un trimestre de ejecución
+
+[El plan anunciado para 2025](https://www.arcacontal.com/es/noticia/financiera/fortalecera-arca-continental-inversiones-para-impulsar-crecimiento-en-2025) contemplaba unos 18.000 millones de pesos de inversión. El de 2026 añadió unos 500 millones a esa referencia inicial. La diferencia se refiere a lo que la empresa se proponía hacer al presentar cada programa. Para medir qué cambió en las compras de refrigeradores habría que repetir el ejercicio del gráfico con las altas de cada año y separar las cámaras de otros accesorios.
+
+En [el tercer trimestre de 2026](https://www.arcacontal.com/en/noticia/financial/arca-continental-reports-revenue-growth-59-and-ebitda-increase-62-3q26), Arca registró ventas netas de 66.613 millones y EBITDA de 13.625 millones, con un margen del 20,5 %. Durante los nueve primeros meses, las ventas ascendieron a 187.229 millones y el margen acumulado fue del 20 %. Son cifras posteriores al anuncio de Sensify que cubren varios países, negocios y decisiones de precio. Las utilizaría para estudiar la empresa y dejaría la evaluación de la cámara en manos de las rutas participantes.
+
 ## El pedido y la fotografía cuentan historias distintas
 
 En octubre de 2024 Arca Continental presentó [TUALI, la evolución de AC Digital](https://www.arcacontal.com/es/noticia/corporativa/fortalece-arca-continental-evolucion-digital-del-canal-tradicional). La empresa describió una plataforma de pedidos para cerca de un millón de tenderos en México, Perú, Ecuador y Argentina. Entre las funciones anunciadas figuraban sugerencias de pedidos con IA. Para el canal tradicional, la compañía situó el volumen que ya gestionaba digitalmente en el 60 % en 2023.
@@ -64,6 +84,16 @@ Ese antecedente importa porque el comercial ya tenía una señal para planificar
 Imaginemos que las últimas cuatro semanas el tendero pidió dos cajas cada jueves. Hoy es miércoles y la primera fila está vacía. Si la segunda caja de la semana pasada sigue cerrada en la trastienda, una llamada puede devolver las botellas al frío. Si el tendero ya ha vendido las dos, importa saber cuándo pasa el siguiente camión y si lleva el formato adecuado. Si el refrigerador está averiado, enviar otra caja deja sin resolver el problema.
 
 La prueba que interesa comienza con la ruta que el equipo habría elegido a partir de los pedidos. Después añadiría la imagen y registraría en cuántas tiendas cambia la decisión. Un sistema puede identificar correctamente miles de huecos y aportar muy poco si todos se iban a resolver en la visita prevista.
+
+### Qué significa estar digitalizado
+
+En [el balance de la plataforma de 2024](https://www.arcacontal.com/media/420540/ac_rai_2024_esp.pdf#page=35), Arca comunicó ventas digitales superiores a 2.900 millones de dólares y situó el volumen digital en el 67 % del canal tradicional. En la página siguiente informó de que el 93 % de los clientes del canal utilizaban la plataforma como medio de contacto. Es perfectamente posible que una tienda que pregunta por una factura en el teléfono haga la mayor parte del pedido con el vendedor.
+
+El [dato mexicano de TUALI](https://www.arcacontal.com/media/420540/ac_rai_2024_esp.pdf#page=36) añade una comparación de volumen. La compañía comunicó un crecimiento del 5,6 % para quienes usaban la plataforma frente a clientes sin digitalizar. Sería importante saber cómo evolucionaban esos grupos antes de empezar. Un comerciante que abre un segundo local tiene más motivos para organizar sus compras en una aplicación y también más oportunidades de vender cajas.
+
+La dirección ya había dado [una explicación sobre la finalidad comercial de TUALI](https://www.arcacontal.com/media/417780/ac_4q24_earnings_call_transcript.pdf#page=11) en la conversación con analistas del cuarto trimestre de 2024. Quería ampliar el alcance de la plataforma y mejorar su facilidad de uso. La reducción del coste de atender al cliente quedaba en segundo plano. Los responsables esperaban que el nuevo modelo dejara más tiempo para trabajar con cada tienda.
+
+La cámara pone a prueba esa promesa. Si el vendedor recibe treinta imágenes al empezar la jornada, parte del tiempo que se ahorraba introduciendo pedidos puede volver a perderse clasificando avisos. Mediría cuántos casos se resuelven desde la tienda, cuántos requieren una llamada y cuántos terminan en visita. En cada grupo pediría al vendedor que identificase una acción que cambió al ver la imagen.
 
 ## Del hueco a la siguiente visita
 
@@ -77,6 +107,14 @@ Con un margen de contribución hipotético de tres pesos por botella, esas seis 
 
 {{ include_html("snippets/analisis-de-empresas/latam/arca-continental/desvio.html", anim_shell="on") }}
 
+### La otra mitad de la imagen
+
+Sensify fabrica otras herramientas para seguir el funcionamiento de los equipos. [El manual de su controlador N150](https://sensify.com.ar/manuales/N150_general.pdf#page=7) identifica una entrada para el sensor de apertura de puerta y otra para la temperatura del condensador. Describe además una función para estudiar el consumo energético de los componentes. En [el panel de otra familia de dispositivos](https://sensify.com.ar/manuales/Sensify_InstructivoFull_NV-N1050-WiFi_v1.0.pdf#page=7) se puede consultar cómo varió la temperatura durante un intervalo elegido.
+
+Esas fichas ayudan a formular preguntas al proveedor. Para conocer las señales disponibles en una tienda de Arca pediría los modelos instalados y la relación de datos que pueden intercambiar. El anuncio de inversión en Sensify se centra en Cooler Eye. Incorporar por nuestra cuenta todas las funciones del catálogo de la empresa a la aplicación de la cámara produciría una descripción engañosa del proyecto.
+
+Imaginemos que en cinco minutos desaparecen seis botellas, la puerta se abre una vez y el registro de caja sigue vacío. El tendero puede haber movido las bebidas a una hielera portátil para un evento. Si se sabe que hay una segunda ubicación, basta revisar su inventario. Si nadie ha registrado ese uso, la combinación de tres sensores puede llevar al mismo pedido equivocado que una sola foto.
+
 ## La prueba del viernes por la tarde
 
 Antes de trasladar esa cuenta a una flota, pediría a una persona que comprobara una muestra de neveras justo después de tomar la imagen. Anotaría cuántas unidades frías se podían comprar, cuántas quedaban fuera del encuadre y si la tienda tenía más en el almacén. Incluiría locales donde la cámara no hubiera detectado ningún problema. Sin ellos no sabríamos cuántas veces dejó pasar un estante vacío.
@@ -89,9 +127,17 @@ En la cuenta mensual incluiría instalación, sustituciones, comunicaciones, rev
 
 Compararía rutas semejantes con y sin los avisos, registrando la hora en que vuelve a haber bebida fría a disposición del cliente. ¿Cuántas veces bastó una llamada al tendero para resolver el problema antes de que llegara el camión?
 
+Hay una comparación especialmente difícil cuando el fabricante instala un equipo nuevo y aprovecha la visita para montar la cámara. En [el apartado de refrigeración de su informe de 2024](https://www.arcacontal.com/media/420382/ac_rai_2024_eng.pdf#page=42), Arca indica que introdujo en el mercado más de 120.358 refrigeradores durante el año y que los equipos más recientes requerían de media un 40 % menos de energía que los instalados en 2023. Es una comparación entre generaciones de equipo previa al anuncio de la inversión.
+
+Haría que una parte de los establecimientos que estrenan nevera empiece a recibir recomendaciones más tarde. Durante las primeras semanas todos tendrían el mismo modelo nuevo, con una antigüedad y una capacidad parecidas. Tomaría el consumo eléctrico de cada equipo y las ventas de la tienda antes de activar el servicio. Así se podría observar qué ocurrió simplemente al cambiar el mueble.
+
+También dejaría que el tendero eligiese dónde colocarlo antes de saber cuándo recibirá los avisos. Ganar una posición junto a la caja en lugar de ocupar el fondo del local puede hacer que se venda más y que la puerta se abra más veces. Fotografiaría la ubicación acordada con el comercio y registraría cualquier traslado durante el ensayo.
+
 ## La caja detrás de la nevera
 
 La recepción selectiva de [Walmex](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=23) actúa antes de que el producto llegue al estante. La cámara de Arca observa el otro extremo. Una nevera vacía puede coexistir con tres cajas calientes en el almacén. Enviar otra caja aumentaría inventario mientras la primera venta fría sigue dependiendo de que alguien rellene el equipo.
+
+En la cuenta de resultados del tendero hay una diferencia decisiva entre la botella que se queda en el almacén y la que se vende caliente con una rebaja. En el primer caso puede recuperar toda la venta por la tarde. En el segundo, probablemente haya que limitar el beneficio de la reposición al descuento que dejó de conceder. Un cuadro de unidades frías vendidas necesita al lado la cifra de unidades de esa marca a temperatura ambiente.
 
 ## El margen de desviar la camioneta
 
@@ -101,10 +147,20 @@ Separaría los avisos que puede resolver el tendero de aquellos que exigen repar
 
 Con 520 cajas quedan 5.400 pesos. Si las ventas de la semana siguiente caen en 150 cajas porque la tienda adelantó compras, las 370 restantes aportan 16.650. Haría el cierre después del siguiente ciclo de reparto.
 
+### Qué hacer con las treinta cajas que faltan
+
+Las 370 cajas netas del segundo escenario se quedan a treinta de las cuatrocientas necesarias para pagar el servicio. El déficit de 1.350 pesos también se puede cubrir por la vía del coste. Si quince de las visitas del mes se pueden resolver por teléfono con un ahorro real de noventa pesos cada una, el saldo llega al equilibrio con las mismas ventas.
+
+Para aceptar esa cuenta buscaría las quince visitas en el programa de la ruta anterior a la llamada. Un aviso que el propio sistema acaba de generar y se resuelve al instante puede ser una buena señal de servicio. Si nadie pensaba ir a la tienda antes de verlo, la llamada no ahorró un viaje. Esa distinción evita que un exceso de avisos genere por sí solo un supuesto ahorro de distribución.
+
 ## El permiso del tendero
 
 Cada establecimiento acordaría qué avisos recibe, quién confirma la reposición y qué imágenes necesita conservar el distribuidor. Para evaluar adopción contaría encargados que respondieron durante varias semanas. Una foto impecable deja de ser útil para la ruta si el encargado dejó de mirar el teléfono.
 
+Revisaría por separado las imágenes del exterior. Para contar botellas basta con ver el estante. Estudiar qué ocurre delante de la puerta puede poner a personas que pasan por la tienda dentro del campo de visión. Pediría una demostración con la función exterior desactivada y otra que entregue únicamente el recuento necesario. El proveedor tendría que explicar qué decisión adicional se puede tomar con cada una de las vistas.
+
 ## El hueco reservado a otra marca
 
 Revisaría cambios del surtido pactado antes de clasificar un hueco. Si el comerciante sustituyó una referencia, el equipo comercial debe actualizar el plano. Reentrenar la cámara sobre una distribución caducada consolidaría el error.
+
+Al renovar el acuerdo plantearía al tendero una elección entre más espacio frío, una visita en otra franja y un servicio de avisos con la nevera actual. Su preferencia ayuda a localizar la limitación que sigue sin resolver. Después comprobaría cuánto vende la tienda durante las horas de más demanda con la opción elegida y quién paga la electricidad, el trabajo de reposición y las averías.

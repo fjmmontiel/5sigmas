@@ -1,0 +1,42 @@
+<div class="falabella-decision" data-demo="falabella-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.falabella-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.fila {display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:.8rem 0}
+.fila b {font-weight:550;display:grid;place-items:center;min-height:56px;border-radius:20px 20px 5px 5px;color:var(--paper);background:var(--col);font-size:.77rem}
+.rdo {font-size:1.04rem;display:block;margin:.5rem 0}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .falabella-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>Ocho turnos y seis recibos de caja</h3>
+<p>En otra fila de ocho personas, seis pagan en la caja fija. Las dos restantes salen de la fila. Elige cuántas pagaron con un vendedor.</p>
+<fieldset><legend>Pagos en terminal móvil</legend>
+<label><input type="radio" name="falabella-decision" value="0" checked><span>0</span></label>
+<label><input type="radio" name="falabella-decision" value="1"><span>1</span></label>
+<label><input type="radio" name="falabella-decision" value="2"><span>2</span></label>
+<div class="case case0"><div class="fila"><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--c)">Se va</b><b style="--col:var(--c)">Se va</b></div>
+<strong class="rdo">Pagaron 6 de 8 · 75 %</strong>
+<p>Compras abandonadas · 2</p></div>
+<div class="case case1"><div class="fila"><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--b)">Móvil</b><b style="--col:var(--c)">Se va</b></div>
+<strong class="rdo">Pagaron 7 de 8 · 87,5 %</strong>
+<p>Compras abandonadas · 1</p></div>
+<div class="case case2"><div class="fila"><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--a)">Caja</b><b style="--col:var(--b)">Móvil</b><b style="--col:var(--b)">Móvil</b></div>
+<strong class="rdo">Pagaron 8 de 8 · 100 %</strong>
+<p>Compras abandonadas · 0</p></div>
+</fieldset>
+<p class="source">Caso inventado. Cada persona representa una compra independiente. En este ejemplo las demás abandonan la compra.</p></div>
