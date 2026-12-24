@@ -34,11 +34,31 @@ The bank acknowledges in the same section that it is still developing its approa
 
 For scale, in the [year to March 2026](https://library.mizuhogroup.com/asset/2d3add2c-4d21-4328-babb-e46ceefc6f80/fg_20260515_2release_eng.pdf) Mizuho reported ordinary income of 9,085,438 million yen, ordinary profit of 1,573,159 million and profit attributable to owners of the parent of 1,248,632 million. Comparing a three-year investment plan directly with one year of earnings mixes periods and accounting categories. Those lines also give no allocation to producing minutes.
 
+### From the first estimate to a three-year range
+
+In the [November 2025 presentation](https://www.mizuhogroup.com/binaries/content/assets/pdf/mizuhoglobal/investors/financial-information/ir-information/briefing/202511_3.pdf#page=26), management explained that an initial estimate of around 50 billion yen over three years might come closer to 100 billion. In the same passage it said it discontinued unsuccessful trials and recognised the associated loss. The comment helps reconstruct evolving expectations and the stated criterion for stopping a project.
+
+A range that doubles from one end to the other leaves room to decide when to expand. An even split would put the annual average between about 16.7 billion and 33.3 billion yen. That is a scale comparison. The actual schedule could bring shared data work forward and leave licensing and operation of individual tools until later.
+
+[Mizuho’s 20-F](https://www.sec.gov/Archives/edgar/data/1335730/000119312526283791/d119090d20f.htm) provides an accounting reference. Before deduction of accumulated depreciation and amortisation across the assets in that table, the software line rises from 1,581,741 million yen in March 2025 to 1,660,387 million in March 2026. The change of 78,646 million happens to fall within the range of the plan by numerical coincidence.
+
+The balance sheet covers software across years and businesses. The same document also explains that certain internal and external costs are capitalised during the development stage of an internal application. To find what Menki-kun has consumed I would request additions associated with the tool, usage payments, shared costs and staff time checking minutes. The plan begins after both balance sheet dates.
+
 ## Two projects compete for one budget
 
 In June 2023 [Fujitsu and Mizuho announced trials](https://www.mizuho-fg.co.jp/release/20230619release_jp.html) of generative AI for systems development and maintenance. Generating code was among the tasks under consideration. Three years later the group plan poses a capital allocation question. How much should go into shortening a frequent task and how much into preventing an occasional change from interrupting a critical operation?
 
 A minutes pilot can establish review time within weeks. For the maintenance tool I would ask two teams to reconstruct the scope of a past change without seeing its resolution file. I would count missed dependencies and time until a second engineer reproduced the result. Choosing a winner by daily users would favour meetings from the outset.
+
+### The original problem before minutes were measured
+
+In its [2024 trial description](https://www.mizuho-fg.co.jp/dx/articles/2412-wiz-create/index.html), Mizuho noted that some meeting records amounted to sparse notes or information scattered across supporting documents. The application converted audio into text and prepared a draft in a common format. The bank envisaged five uses, including internal meetings and conversations with individuals and companies, and suggested possible savings of around twenty minutes.
+
+A sparse note has commercial consequences. If a factory manager says machinery will only be bought after signing an order, a colleague reading the file weeks later needs to know which order is pending and when to call. Saving twenty minutes today and losing the follow-up date could cost the bank the chance to offer financing.
+
+In a [2025 interview with the digital strategy lead](https://www.mizuho-fg.co.jp/dx/articles/interview-fujii-2510/index.html), the bank linked a minutes trial to a reduction of over 70% and more than four hours per person per month. The later report presents results from several tools. The interview supports treating the figures as potentially two views of the same saving and cautions against assuming every employee in the group achieved the trial outcome.
+
+To compare minutes with systems maintenance I would ask both teams what builds up during a difficult week. The first might have unrecorded appointments and unassigned commitments. The second may defer a change because testing takes too long. The cost of leaving the next task waiting can guide the choice even if the two projects free the same hours.
 
 ## Who can look things up and who can write
 
@@ -50,6 +70,16 @@ In the opening example I would allow the tool to retrieve an authorised transcri
 
 A useful test would include meetings without a decision, conditional offers and approvals granted later. For each, I would record changes to the decision, missing conditions and figures imported from another file. A high average word accuracy can conceal all three when the rest of the conversation is transcribed well.
 
+### The file that knows the outcome too soon
+
+The following scene separates the meeting date from the date someone looks it up. On Tuesday a company asks for more credit. On Wednesday it supplies a missing document. Approval arrives on Friday and changes the status of the transaction. Tuesday remains the day of a request.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mizuho/decision.html", anim_shell="on") }}
+
+If the following Monday someone asks what was agreed on Tuesday, a summary incorporating Friday’s decision may sound more convincing. The customer ultimately received the credit and the answer seems consistent. Yet deciding whether the manager promised anything before authorisation requires the exact sequence. The test must retain a version of what was known each day.
+
+I would also prepare a second history where the committee rejects the proposal on Friday. The documents are identical through Wednesday. Any difference between the two Tuesday drafts would reveal the use of later information in the reconstruction. The same test can check that a system update continues to respect dated records.
+
 ## The cost of correcting a promise
 
 If the sentence about credit is corrected as the meeting ends, it costs a few minutes of the relationship manager’s time. Once it reaches the sales record, someone has to trace the tasks it triggered. If the customer received a message, the correction may require a new conversation with management. I would log how far each error travelled before discovery.
@@ -58,17 +88,27 @@ I would prepare sentence pairs that change a single condition. The client wants 
 
 There is an earlier version against which to compare cost. [Mizuho dates the launch of Wiz Chat for employees in Japan to June 2023](https://www.mizuhogroup.com/digital/aix-generative-ai) and describes support for summarising long texts, including meeting transcripts. Where a branch already uses that function the buyer should measure what connecting minutes to the next task adds. I would prepare a draft in each tool and track how many commitments reach the following day’s diary with the correct owner and date.
 
+[Morgan Stanley’s Debrief workflow](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) offers an external reference. With customer consent the tool takes notes, identifies tasks, generates an email the adviser may edit and send at their discretion and saves a note in Salesforce. The workflow distinguishes three destinations for the same conversation. Each changes who can spot an error and how it can be fixed.
+
+I would test what happens if the adviser corrects the draft email but leaves a task assigning a call to finalise the loan. The customer gets a cautious message and the next day another employee calls to close the deal. Reviewing only the email would mark a process as correct while it could still create an unjustified expectation.
+
 ## From forty minutes to an available appointment
 
 Take a forty-minute job and apply exactly a 70% reduction. Twelve minutes remain. If checks are included, twenty-eight minutes are freed. If the clock stopped at a draft and the new review takes eight additional minutes, the saving drops to twenty. The disclosure does not resolve that detail for this example. Adding eight minutes twice would penalise the tool if checking were already measured.
 
 {{ include_html("snippets/analisis-de-empresas/apac/mizuho/revision.html", anim_shell="on") }}
 
-The monthly hours per employee are a separate measure across tools. Adding them to the minutes saved on meeting records could count the same work twice. Consider a branch recovering exactly four hours per month in twelve twenty-minute gaps. It has 240 minutes available. If an appointment requires forty uninterrupted minutes, none of those gaps can accommodate one on its own.
+The figure of over four hours per employee expresses savings on a monthly basis. Adding them to the minutes saved on meeting records could count the same work twice. Consider a branch recovering exactly four hours per month in twelve twenty-minute gaps. It has 240 minutes available. If an appointment requires forty uninterrupted minutes, none of those gaps can accommodate one on its own.
 
 {{ include_html("snippets/analisis-de-empresas/apac/mizuho/agenda.html", anim_shell="on") }}
 
 In principle, rearranging the diary could fit six appointments. To value them I would track requests received, appointments actually held and time the manager subsequently spent correcting records. At a branch with spare capacity, the benefit might instead appear as fewer late finishes. A comparison across branches should capture both outcomes without valuing the same time twice.
+
+Meeting frequency determines how much work can produce four hours a month. At twenty net minutes per record it takes twelve meetings. At twenty-eight minutes, eight meetings release 224 minutes and nine release 252. If someone attends only six a month, we would need to find other tasks helped by the tool to reach four hours or check whether their meetings ran longer.
+
+I would calculate this from the writer’s calendar. At a meeting of six employees, perhaps only one took notes and the others checked two paragraphs. Multiplying the entire writing saving by six assumes the branch prepared six complete versions. I would also measure whether circulating a new draft increases or reduces time other attendees spend checking it.
+
+Time to the first follow-up with the customer provides a different measure. A record finished the same day may let the manager request a balance sheet before the factory closes. In that branch even fifteen minutes at the right moment can save a day’s wait without freeing a single new appointment.
 
 ## What would release the next tranche
 
@@ -76,14 +116,30 @@ In principle, rearranging the diary could fit six appointments. To value them I 
 
 A new appointment and a reduction in overtime might both claim the same opening in the calendar. Finance should count it once. For appointments I would use the contribution from meetings that actually happened, removing those simply brought forward from next week. For overtime I would check the branch payroll.
 
+### When review lands in another department
+
+In the thousand-employee example, the six million fixed cost requires turning two thousand hours into useful work at three thousand yen an hour. A branch network might report 60% utilisation on four thousand recovered hours and claim 2,400. That leaves four hundred hours to spare. A credit team spending half an hour per employee each month checking ambiguous conditions uses five hundred.
+
+At equal hourly cost the shortfall would be a hundred hours, equivalent to 300,000 yen a month. A more expensive specialist widens the gap. To negotiate the next stage I would ask the supplier to focus changes on phrases prompting those reviews and the bank to measure what share of checks already existed before installation.
+
+I would separate recurring costs from the initial work of organising records. A month spent cleaning files can justify an initial investment if effort subsequently falls. If each new branch repeats that cleaning and needs a dedicated person, rollout carries a per-branch cost that the head office trial may have omitted.
+
 ## When to expand the pilot
 
 I would stagger the rollout across comparable branches and have a sample of minutes reviewed independently without disclosing how they were produced. I would separate simple meetings from files involving several companies or guarantees. A tool used first for the shortest visits can appear faster even if the workflow barely changes.
 
 Time released on simple tasks could justify retaining the assistant there. Before widening permissions to credit decisions I would also require evidence that omitted conditions have not increased, corrections reach every affected record and a second person can trace each approval. That would give one specific part of the three-year plan an economic test.
 
+I would include meetings where a client prefers to do without recording. The branch should offer an alternative that lets them complete the task under comparable conditions. Product capacity estimates should use the number of sessions where the tool is actually available and accepted. That choice may vary between a general introduction and a sensitive negotiation.
+
+I would run another review when account ownership changes. A new manager should be able to locate the request, outstanding condition and subsequent decision without asking the former colleague. I would give this test more weight at branches with high turnover. There a precise record may save months of misunderstandings even if it takes a little longer on the day of the meeting.
+
 ## A morning without generated minutes
 
 The [Basel Committee’s operational resilience principles](https://www.bis.org/publications/fsi-summary-principles-operational-resilience-executive-summary) call for mapping critical dependencies and testing disruption. I would apply that reasoning to a morning of renewals without the generator. The branch manager would distribute a minimal template covering request, condition, deadline and decision authority. Risk would check which cases progressed and which stalled.
 
 That morning would also yield an inexpensive alternative for comparison. If the form captures conditions just as well and almost as quickly on simple renewals, I would focus Menki-kun on meetings with several speakers and interlocking commitments. I would test it separately there, where misidentifying the speaker could change who owes an obligation.
+
+Once service is restored I would give the team the manual notes created that morning. I would check for a duplicate task on the same commitment, whether the branch’s chosen owner remains in place and whether an email already sent returns to the queue. These issues consume staff time during recovery after the period usually measured as downtime.
+
+The final exercise would return to the factory loan. A week later the manager should be able to open Tuesday’s request, show the documents received on Wednesday and locate Friday’s approval. If all three fit together and the team can see an additional customer without taking work home, there is a specific reason to fund the next branch.

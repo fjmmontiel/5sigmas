@@ -1,0 +1,40 @@
+<div class="dbs-decision" data-demo="dbs-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.dbs-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.slip {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:.9rem 0}
+.slip div {border:1px solid currentColor;border-left:5px solid var(--a);padding:.6rem;font-size:.81rem}
+.slip div:last-child {border-left-color:var(--b);background:var(--bg)}
+.slip b {display:block;font-size:1.04rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .dbs-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>The 980 payment that might settle the invoice</h3>
+<p>A SGD 1,000 invoice and an identified payment of 980. Add a credit note for 20 and check which invoice it belongs to.</p>
+<fieldset><legend>Available document</legend>
+<label><input type="radio" name="dbs-decision" value="0" checked><span>No note</span></label>
+<label><input type="radio" name="dbs-decision" value="1"><span>Note for A</span></label>
+<label><input type="radio" name="dbs-decision" value="2"><span>Note for B</span></label>
+<div class="case case0"><div class="slip"><div>Payment for A<b>980</b></div><div>Note · —<b>0</b></div><div>Applied to A<b>980</b></div><div>Balance on A<b>20 SGD</b></div></div>
+There is an undocumented difference.</div>
+<div class="case case1"><div class="slip"><div>Payment for A<b>980</b></div><div>Note · A<b>20</b></div><div>Applied to A<b>1,000</b></div><div>Balance on A<b>0 SGD</b></div></div>
+A is settled. Only 980 reached the bank.</div>
+<div class="case case2"><div class="slip"><div>Payment for A<b>980</b></div><div>Note · B<b>20</b></div><div>Applied to A<b>980</b></div><div>Balance on A<b>20 SGD</b></div></div>
+The note reduces another debt. A stays open.</div>
+</fieldset>
+<p class="source">Fictional 5sigmas case. Only a valid credit note allocated to invoice A is deducted.</p></div>

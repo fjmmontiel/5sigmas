@@ -1,0 +1,40 @@
+<div class="hdfc-bank-decision" data-demo="hdfc-bank-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.hdfc-bank-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.till {background:var(--bg);border-block:3px double var(--a);margin:1rem auto .5rem;max-width:23rem;padding:.65rem}
+.till div {display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;font-size:.81rem;padding:.3rem 0}
+.till b {white-space:nowrap}
+.till div:last-child {border-top:1px dashed currentColor;font-size:.94rem;font-weight:bold}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .hdfc-bank-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>El extracto de las nueve de la noche</h3>
+<p>La tienda vende hoy 5.000 rupias. Ha cobrado 4.000 de esas ventas en la cuenta. Añade un abono de ayer y una comisión del día. ¿Cuánto ha entrado en la cuenta en total?</p>
+<fieldset><legend>Apuntes incluidos</legend>
+<label><input type="radio" name="hdfc-bank-decision" value="0" checked><span>Ventas de hoy</span></label>
+<label><input type="radio" name="hdfc-bank-decision" value="1"><span>Con el abono</span></label>
+<label><input type="radio" name="hdfc-bank-decision" value="2"><span>Con la comisión</span></label>
+<div class="case case0"><div class="till"><div>De hoy<b>+4.000</b></div><div>De ayer<b>—</b></div><div>Comisión<b>—</b></div><div>Entrada neta<b>4.000 INR</b></div></div>
+Siguen pendientes 1.000 rupias de las ventas de hoy.</div>
+<div class="case case1"><div class="till"><div>De hoy<b>+4.000</b></div><div>De ayer<b>+500</b></div><div>Comisión<b>—</b></div><div>Entrada neta<b>4.500 INR</b></div></div>
+Siguen pendientes 1.000 rupias de las ventas de hoy.</div>
+<div class="case case2"><div class="till"><div>De hoy<b>+4.000</b></div><div>De ayer<b>+500</b></div><div>Comisión<b>−40</b></div><div>Entrada neta<b>4.460 INR</b></div></div>
+Siguen pendientes 1.000 rupias de las ventas de hoy.</div>
+</fieldset>
+<p class="source">Ejemplo de 5sigmas sin otros movimientos. Las comisiones son ilustrativas. El abono de ayer llega hoy.</p></div>

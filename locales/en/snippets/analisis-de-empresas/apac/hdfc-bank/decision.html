@@ -1,0 +1,40 @@
+<div class="hdfc-bank-decision" data-demo="hdfc-bank-decision" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.hdfc-bank-decision) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.till {background:var(--bg);border-block:3px double var(--a);margin:1rem auto .5rem;max-width:23rem;padding:.65rem}
+.till div {display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;font-size:.81rem;padding:.3rem 0}
+.till b {white-space:nowrap}
+.till div:last-child {border-top:1px dashed currentColor;font-size:.94rem;font-weight:bold}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+ fieldset:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] .hdfc-bank-decision {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>The nine o’clock statement</h3>
+<p>The shop makes 5,000 rupees in sales today. Its account has received 4,000 from those sales. Add a credit from yesterday’s sales and a fee for today. How much has reached the account in total?</p>
+<fieldset><legend>Entries included</legend>
+<label><input type="radio" name="hdfc-bank-decision" value="0" checked><span>Today’s sales</span></label>
+<label><input type="radio" name="hdfc-bank-decision" value="1"><span>Add credit</span></label>
+<label><input type="radio" name="hdfc-bank-decision" value="2"><span>Add fee</span></label>
+<div class="case case0"><div class="till"><div>From today<b>+4,000</b></div><div>From yesterday<b>—</b></div><div>Fee<b>—</b></div><div>Net inflow<b>4,000 INR</b></div></div>
+There are still 1,000 rupees outstanding from today’s sales.</div>
+<div class="case case1"><div class="till"><div>From today<b>+4,000</b></div><div>From yesterday<b>+500</b></div><div>Fee<b>—</b></div><div>Net inflow<b>4,500 INR</b></div></div>
+There are still 1,000 rupees outstanding from today’s sales.</div>
+<div class="case case2"><div class="till"><div>From today<b>+4,000</b></div><div>From yesterday<b>+500</b></div><div>Fee<b>−40</b></div><div>Net inflow<b>4,460 INR</b></div></div>
+There are still 1,000 rupees outstanding from today’s sales.</div>
+</fieldset>
+<p class="source">5sigmas example with no other entries. Fees are illustrative. Yesterday’s sale settles today.</p></div>

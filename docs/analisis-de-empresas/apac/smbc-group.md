@@ -49,6 +49,18 @@ Sumitomo Mitsui Financial Group reúne actividad bancaria y otros servicios fina
 
 El grupo explica en su [revisión financiera](https://www.smfg.co.jp/english/investor/library/annual/fy2025e_f01_pdf/fy2025e_f01_00.pdf#page=95) la influencia de los saldos y del aumento de los tipos de interés. Para valorar el asistente empezaría por una cifra que depende directamente del trabajo en la oficina. ¿Cuántas consultas resuelve una sucursal sin enviar la pregunta a los servicios centrales?
 
+### El presupuesto de IA dentro de la renovación tecnológica
+
+El [plan de gestión a medio plazo](https://www.smfg.co.jp/english/company/strategy/) de Sumitomo Mitsui Financial Group prevé un billón de yenes de inversión en tecnología de la información en tres años. La modernización de infraestructura y el paso a la nube comparten el programa con la preparación de equipos para diseñar y desarrollar sistemas. Una parte del trabajo beneficia a cualquier operación que utilice la infraestructura, incluso cuando nadie consulta un manual.
+
+En el [capítulo dedicado a transformación tecnológica](https://www.smfg.co.jp/english/investor/library/annual/fy2025e_f01_pdf/fy2025e_f01_00.pdf#page=54), el grupo da una cifra más próxima a la pregunta. Para IA prevé invertir 100.000 millones de yenes durante el plan y señala que hasta el ejercicio 2025 había aprobado unos setenta proyectos. Entre las iniciativas figuran el apoyo al análisis financiero de clientes empresariales y aplicaciones en banca transaccional. La búsqueda de circulares compite con proyectos que pueden generar negocio directo.
+
+El plan de IA equivale en tamaño a una décima parte del tecnológico. Para sumar o repartir ambos presupuestos haría falta conocer las partidas comunes. También sería prematuro dividir el plan de IA entre los setenta proyectos. El recuento incluye aprobaciones anteriores y el presupuesto contempla trabajo que todavía se debe ejecutar. Una plataforma común puede atender a varios proyectos a la vez.
+
+El [20-F del grupo](https://www.sec.gov/Archives/edgar/data/1022837/000119312526283871/d118844d20f.htm) sí registra altas de software en el ejercicio cerrado en marzo de 2026. El desarrollo interno aportó 242.226 millones de yenes y el software adquirido otros 86.490 millones. En el ejercicio anterior habían sido 176.356 y 77.450 millones. Las dos líneas juntas pasaron de 253.806 a 328.716 millones. De los 74.910 millones de incremento, 65.870 correspondieron a desarrollo interno.
+
+El grupo amortiza habitualmente ese software en cinco a diez años. Las altas incluyen activos para muchas funciones y dejan sin identificar cuánto corresponde al buscador. Para determinar el coste de responder a una consulta pediría por separado la preparación inicial, la actualización recurrente de los manuales y el tiempo del empleado que comprueba la respuesta frente al original.
+
 ## Qué se estrenó en octubre de 2025
 
 El [comunicado de SMBC del 6 de octubre](https://www2.smbc.co.jp/news/pdf/j20251006_01.pdf#page=1) sitúa el lanzamiento inicial de SMBC-GAI en julio de 2023. El cambio posterior incorpora búsqueda sobre unos 1,3 millones de archivos, entre ellos manuales, circulares y normas internas. El primer colectivo anunciado era la plantilla del banco. La extensión a otras sociedades del grupo figuraba como posibilidad. Para medir adopción utilizaría el censo que tenía acceso durante cada periodo.
@@ -56,6 +68,10 @@ El [comunicado de SMBC del 6 de octubre](https://www2.smbc.co.jp/news/pdf/j20251
 Ese calendario permite separar dos inversiones. La primera financia una herramienta general de redacción. La segunda organiza documentos y recupera pasajes concretos antes de responder. Para atribuir una mejora a la recuperación mantendría fijo el modelo de redacción y cambiaría únicamente el método de encontrar las páginas. Un tercer grupo recibiría las páginas ordenadas sin resumen, para saber cuánto trabajo hace ya un buscador mejor.
 
 En el contrato de soporte pediría dos plazos distintos. Uno va desde publicar una circular hasta que aparece en el buscador. El otro empieza al retirar la circular y termina cuando deja de aparecer como vigente. Un sistema puede cumplir el primero mientras sigue ofreciendo una versión antigua justo al lado de la nueva.
+
+El [informe de 2024](https://www.smfg.co.jp/english/gr2024/pdf/2408_ird_e00.pdf#page=70) ya describía un entorno dedicado para SMBC-GAI y atribuía a los empleados la tarea de juzgar la exactitud de las respuestas. Cuando se incorpora el original a la pantalla cambia el coste de cumplir esa responsabilidad. El empleado puede abrir el documento correcto sin abandonar el caso, siempre que la parte relevante sea legible y tenga a mano la versión adecuada.
+
+Mediría esa mejora al publicar una instrucción nueva. El primer día registraría las dudas que llegan a la oficina y el tiempo que tarda el dueño del procedimiento en resolverlas. Repetiría la medición después de una semana y de un mes. Si la mayoría de las consultas aparece durante las primeras horas, reducir el tiempo de publicación puede valer más que acelerar la recuperación de documentos de años anteriores.
 
 ## Preparar el archivo antes de preguntar
 
@@ -71,6 +87,14 @@ La historia del proyecto permite definir una comparación más exigente. En abri
 
 Propondría una prueba con manuales de formación y dos grupos de empleados. Ambos recibirían el mismo borrador. Uno tendría que buscar la página en el índice y el otro abriría directamente la referencia sugerida. Introduciría una respuesta que cita el documento correcto pero omite una excepción. Si el segundo grupo tarda menos y detecta menos excepciones, cambiaría la vista previa para que muestre la nota completa antes de extenderla.
 
+### La misma excepción en la sucursal y durante una llamada
+
+[Mizuho presenta Wiz Search](https://www.mizuhogroup.com/digital/aix-generative-ai) como una herramienta para responder a consultas relativas a las operaciones del banco. En Singapur, [DBS describió su asistente para atención al cliente](https://www.dbs.com/NewsPrinter.page?locale=en&newsId=lyq3tqw8) como un sistema que transcribe la pregunta mientras se habla y busca información en la base de conocimiento. En la primera tarea se puede detener la lectura y formular de nuevo una pregunta. En la segunda hay una persona esperando al otro lado de la línea.
+
+Probaría el manual de diez días en las dos situaciones. En la oficina el empleado puede acercar la imagen y leer el pie. Durante una llamada tiene que seguir escuchando mientras busca la excepción. La persona puede haber dicho al principio la hora de presentación y corregirla al final. Para comparar herramientas haría que esa rectificación llegara justo cuando aparece la primera respuesta.
+
+La señal de calidad sería cuándo el empleado reabre la fuente. Si mantiene el plazo anterior después de oír la rectificación, una buena imagen inicial habrá servido de poco. Si reconoce que la excepción puede aplicarse y comprueba el documento sin volver a pedir toda la información, la oficina ha conservado tanto la rapidez como el sentido de la conversación.
+
 ## Qué significa aquel 10 %
 
 En las [pruebas descritas en marzo](https://www.smfg.co.jp/english/dx_link/article/0226.html), el equipo encontró respuestas inventadas en torno al 10 % de los casos y observó que la frecuencia aumentaba con la complejidad. Ese dato pertenece a las pruebas internas de entonces. Extrapolarlo al millón largo de archivos daría una cifra engañosa porque una consulta puede utilizar varias páginas y un documento puede intervenir en muchas respuestas.
@@ -79,9 +103,29 @@ En las [pruebas descritas en marzo](https://www.smfg.co.jp/english/dx_link/artic
 
 Para probar la decisión de Seto repartiría consultas con excepciones conocidas entre dos grupos. Uno vería el enlace al manual y el otro la página junto al texto. Mediría el tiempo hasta dar la respuesta correcta y cuántas excepciones pasan inadvertidas. La imagen se gana el espacio en pantalla si ayuda a detectar precisamente la línea que cambia el resultado.
 
+Para leer el resultado del ensayo separaría el fallo del buscador del fallo de interpretación. En un primer grupo el sistema encuentra la página adecuada y el empleado ignora el pie. En un segundo grupo solo recupera el cuerpo de la tabla. En un tercero aparece la página completa de otra versión del documento. Los tres pueden acabar con la misma respuesta equivocada de diez días.
+
+La inversión que pediría cambia según el reparto. Si se pierde la nota al convertir la presentación, revisaría los archivos originales más consultados. Si la imagen es correcta y nadie la lee, probaría una vista que acerque la excepción junto a la fila correspondiente. Si falta la fecha, encargaría al dueño de la circular que identifique el periodo aplicable antes de distribuirla.
+
+### Por qué una oficina puede empeorar al aprender a usar el buscador
+
+Al principio suelen probarse preguntas cuya respuesta ya se conoce. Si la página aparece enseguida y coincide con lo que recuerda el gestor, es natural que después se atreva a buscar casos con excepciones. En ese momento la precisión agregada puede caer aunque haya mejorado tanto en las preguntas sencillas como en las difíciles. El dato de marzo invita a conservar la dificultad en cada comparación.
+
+Imaginemos que en cien consultas iniciales hay ochenta sencillas y veinte difíciles. Con un 95 % de acierto en las primeras y un 60 % en las segundas salen 88 respuestas correctas. Al mes siguiente hay cuarenta sencillas y sesenta difíciles. Con un 100 % y un 70 % respectivamente, el total baja a 82. Las dos categorías mejoran mientras cambia el tipo de caso que llega al sistema.
+
+Conservaría el primer reparto como referencia para valorar la mejora técnica. A las nuevas tasas, las ochenta preguntas sencillas y las veinte difíciles habrían producido 94 aciertos. Para dimensionar el equipo de ayuda, en cambio, utilizaría las dieciocho respuestas erróneas del segundo mes. Son las que alguien necesita identificar y corregir antes de que el cliente actúe sobre ellas.
+
+Una oficina que antes llamaba a la sede para todas las excepciones podría estar resolviendo ya muchas por su cuenta. Lo comprobaría con las consultas de la sede y con los expedientes que se reabrieron al día siguiente. Un aumento de las preguntas difíciles es una buena noticia cuando se traduce en más problemas resueltos con documentación suficiente.
+
 ## La cláusula vigente el día del contrato
 
 El seguimiento de obligaciones ambientales en [AXIA Energia](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1) muestra por qué la fecha de consulta puede ser insuficiente. Una sucursal que explica hoy un cargo antiguo necesita conocer las condiciones de entonces. Un buscador que prioriza siempre la última versión podría mostrar una página auténtica, acompañarla de una cita exacta y aun así responder mal.
+
+En este ejemplo el banco anuncia con antelación que el plazo general pasará de diez a siete días. La circular ya está en la oficina cuando el cliente firma a finales de mayo. El cambio entra en vigor para contratos nuevos unos días más tarde. Probaría el mismo buscador con los tres contratos un día en que ya se puede consultar la documentación completa.
+
+{{ include_html("snippets/analisis-de-empresas/apac/smbc-group/decision.html", anim_shell="on") }}
+
+El contrato del 27 de mayo es el más informativo. Una búsqueda que usa la publicación como fecha de aplicación le asignará siete días. Una revisión que consulte solo el manual más reciente cometerá el mismo error. Para resolverlo el empleado tiene que localizar la cláusula que define a qué contratos se aplica la novedad, aunque esté en la comunicación que acompañaba al manual.
 
 ## Lo que vale fechar cada documento
 
@@ -91,10 +135,28 @@ Compararía dos mejoras sobre el mismo archivo. La primera aumenta la capacidad 
 
 Con mil investigaciones evitadas quedan 700.000 yenes. Si revisar la vigencia de las nuevas circulares absorbe 250 horas a 3.000 yenes, la administración supera el margen en 50.000. Pediría al equipo que publica la circular que incluya esos campos una sola vez en origen.
 
+La red de oficinas necesita evitar ochocientas investigaciones al mes para pagar el mantenimiento previsto. Cuando se incorpora el trabajo de revisión de 750.000 yenes, el umbral pasa a 1.015 si solo contamos expedientes enteros. Llegar a mil deja al equipo cerca del equilibrio. Con esa diferencia importa cuánto tarda el autor de cada circular en identificar una fecha que ya conoce.
+
+Si el trabajo central baja de 250 a 150 horas, quedan 250.000 yenes de margen sobre las mil investigaciones. Supongamos que en cambio los autores dedican en conjunto otras ochenta horas a completar los campos. A igualdad de coste horario, el ahorro efectivo se queda en veinte horas y el margen en 10.000 yenes. Trasladar el trabajo exige medirlo en el lugar donde termina.
+
+Haría una prueba con dos familias de circulares. Para los cambios periódicos de tarifas, la fecha puede venir ya de un calendario aprobado. Para las excepciones contractuales, un especialista puede tener que examinar varias condiciones. Compartir la misma pantalla de publicación tiene sentido, pero presupuestar el mismo tiempo por documento en ambos grupos puede dejar al segundo sin capacidad de revisión.
+
 ## La nota que está en la página siguiente
 
 Prepararía consultas sobre excepciones cuya definición empieza al pie de una página y termina en la siguiente. El dueño del producto marcaría el conjunto mínimo de páginas para justificar la decisión. Una respuesta contaría como completa cuando otro empleado pudiera reconstruir la excepción leyendo las páginas ofrecidas.
 
+Añadiría al ensayo una impresión a doble cara y una presentación convertida a formato vertical. En la primera, el empleado tiene que recordar que al dorso aparece una excepción. En la segunda, una reducción de escala puede hacer ilegible el texto pequeño aun cuando esté presente en el documento. A cada participante le pediría que señalara la frase exacta que respalda su respuesta.
+
+El responsable de publicación recibiría una lista de documentos que causaron problemas en más de una oficina. Si la misma excepción se pierde con frecuencia incluso leyendo el original, reescribir la tabla puede ser la inversión con mayor alcance. La mejora llegará también a las personas que consultan el PDF directamente o que reciben una copia impresa durante la formación.
+
+Para conservar la trazabilidad guardaría el identificador de la edición consultada y de las páginas que vio el empleado. Si la oficina corrige una explicación dada al cliente, el equipo debe distinguir una modificación posterior de la norma de una lectura equivocada en su momento. Ambas pueden exigir volver a contactar con alguien. Solo la segunda demuestra un defecto en la respuesta original.
+
 ## El coste de pedir una aclaración
 
 Cuando falte la fecha, probaría una pregunta breve antes de abrir el archivo. Contaría las respuestas correctas que esa pregunta rescata y las consultas que se abandonan. En las segundas comprobaría si el usuario volvió al teléfono y tuvo que explicar todo de nuevo.
+
+Supongamos que pedir la fecha añade quince segundos a doscientas consultas ambiguas. Son cincuenta minutos de atención. Si evita diez llamadas internas de seis minutos, quedan diez minutos de ganancia. Si en otras cinco consultas el empleado abandona la pantalla y necesita cuatro minutos para localizar la circular por su cuenta, el saldo pasa a ser una pérdida de diez minutos.
+
+Recuperar tiempo es solo uno de los motivos para conservar la pregunta. Cuando la fecha determina el plazo que la entidad comunica al cliente, preferiría obtenerla antes de cerrar la consulta aunque se alargue la conversación. Mediría el coste de esa comprobación frente al de rectificar una comunicación enviada con un plazo incorrecto y revisar los expedientes que la recibieron.
+
+Al terminar la prueba dejaría que una segunda oficina reconstruyera la respuesta para el contrato del 27 de mayo. Si puede explicar por qué regían diez días cuando la circular de siete ya estaba sobre la mesa, el buscador habrá conservado la parte de la historia que el cliente necesitaba.
