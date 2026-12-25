@@ -2,6 +2,7 @@
 title: "Telefónica: faster network design leaves the activation date open"
 description: "Fractal speeds up network project preparation at Vivo. What its figures measure and how to test the effect on cost and activation."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Telefónica: faster network design leaves the activation date open"
 video_date: 2026-12-21
@@ -90,6 +91,18 @@ The 2025 technical publication attributes level 4 to Vivo in transmission networ
 A network can automate project generation while retaining human approval when physical or commercial constraints arise. To assess actual scope, it would help to know how many requests meet input requirements, how many produce a usable proposal and how many need review. Counting only cases that pass through the automatic flow leaves out work on exceptions.
 
 This distinction affects the decision to expand the tool. A high automation rate in a small, repetitive set can justify local investment. Extending it to areas with incomplete inventories requires checking the cost of updating data and review times. A program average can hide differences between scenarios that determine where investment makes sense.
+
+## Testing a network route in the field
+
+Telefónica describes Fractal as a network capacity planning tool for Vivo. Engineers enter requirements and constraints, and it generates proposed groupings and fibre routes. [The project account](https://www.telefonica.com/es/sala-comunicacion/blog/automatizacion-inteligencia-artificial-creacion-capacidad-red-proyecto-fractal-vivo/) reports that technical project creation fell from 60 days to one week. It does not publish the share of designs accepted without field corrections.
+
+{{ include_html("snippets/analisis-de-empresas/telefonica/umbral-operativo.html", anim_shell="on") }}
+
+The team must decide whether a proposal meets capacity, location and route-diversity requirements before authorising budget and construction. Fractal can organise inventory data and speed up a first design, but the physical network includes shared ducts, permits and interference that may be missing from the data. A proposal can arrive quickly and still need a site visit, a route change and another review. The article documents the process design, not that every project passes these checks.
+
+A quality test would start with all delivered projects and record the inventory version, constraints entered, proposal, engineering review and first field-check result. The measure would be designs accepted at first review divided by all designs in the cohort, with rejected and cancelled projects kept visible. The comparator would be a similar group from the prior process, stratified by route length, capacity and share of reusable infrastructure. The team should also count material corrections per hundred designs and separate missing data from an incorrect algorithmic decision.
+
+The chart uses a hypothetical initial acceptance rate of 80% and shows three possible Fractal outcomes. It does not attribute those rates to Vivo. If acceptance is unchanged, the shorter timeline may free engineering capacity without proving better quality. If it rises by five or ten points, the team must check for increased redundancy problems or later repairs. If acceptance falls, planning savings could shift work to field crews. Comparable cohorts and field records linked to each design would change the conclusion. A return calculation would still need review, maintenance, construction and activated-node costs, not just generated plans.
 
 ## Other digital processes have other units
 

@@ -2,6 +2,7 @@
 title: "Telefónica: acelerar el diseño de red deja abierta la fecha de activación"
 description: "Fractal acelera la preparación de proyectos de red en Vivo. Qué miden sus cifras y cómo comprobar el efecto en el coste y la activación."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Telefónica: acelerar el diseño de red deja abierta la fecha de activación"
 video_date: 2026-12-21
@@ -110,6 +111,18 @@ La publicación técnica de 2025 atribuye a Vivo nivel 4 en creación y planific
 Una red puede automatizar la generación de un proyecto y mantener una aprobación humana cuando aparecen restricciones físicas o comerciales. Para evaluar el alcance real convendría saber cuántas solicitudes cumplen los requisitos de entrada, cuántas producen una propuesta utilizable y cuántas requieren revisión. Si solo se cuentan los casos que atraviesan el flujo automático, queda fuera el trabajo de resolver las excepciones.
 
 Esta distinción afecta a la decisión de ampliar la herramienta. Una tasa alta de automatización en un conjunto pequeño y repetitivo puede justificar una inversión local. Extenderla a áreas con inventarios incompletos exige comprobar el coste de actualizar datos y los tiempos de revisión. La media del programa puede ocultar diferencias entre escenarios que determinan dónde conviene invertir.
+
+## La prueba de campo de una ruta de red
+
+Telefónica describe Fractal como una herramienta de planificación de capacidad de red para Vivo, donde los técnicos introducen requisitos y restricciones que generan propuestas de agrupación y rutas de fibra. [La explicación del proyecto](https://www.telefonica.com/es/sala-comunicacion/blog/automatizacion-inteligencia-artificial-creacion-capacidad-red-proyecto-fractal-vivo/) comunica una reducción del plazo de creación del proyecto técnico de 60 días a una semana. No publica la proporción de diseños aceptados sin corrección en campo.
+
+{{ include_html("snippets/analisis-de-empresas/telefonica/umbral-operativo.html", anim_shell="on") }}
+
+El equipo debe decidir si una propuesta satisface capacidad, ubicación y diversidad de rutas antes de autorizar presupuesto y obra. Fractal puede organizar datos de inventario y acelerar una primera solución, pero la red física incluye ductos compartidos, permisos e interferencias que pueden faltar en los datos. Una propuesta puede ser rápida y aun así requerir visita, cambio de trazado y nueva revisión. El artículo acredita el diseño del proceso, no que todos los proyectos superen esas comprobaciones.
+
+La prueba de calidad empezaría con todos los proyectos entregados y registraría la versión del inventario, las restricciones introducidas, la propuesta, la revisión de ingeniería y el resultado del primer control de campo. La métrica sería diseños aceptados en primera revisión sobre todos los diseños de la cohorte, con proyectos rechazados y cancelados visibles. El comparador sería un conjunto semejante del proceso anterior, estratificado por longitud de ruta, capacidad y proporción de infraestructura reutilizada. También conviene contar correcciones materiales por cada cien diseños y separar una falta de datos de una decisión algorítmica incorrecta.
+
+El gráfico utiliza una tasa inicial hipotética del 80 % y muestra tres resultados posibles con Fractal. No atribuye esas tasas a Vivo. Si no cambia la aceptación, el plazo menor puede liberar capacidad de ingeniería, aunque no pruebe mejor calidad. Si sube cinco o diez puntos, habría que verificar que no aumentan problemas de redundancia o reparaciones posteriores. Si la aceptación cae, el ahorro de planificación podría trasladar trabajo a las cuadrillas. La conclusión cambiaría con cohortes comparables y actas de campo vinculadas al diseño. Para calcular retorno aún harían falta costes de revisión, mantenimiento, obra y nodos activados, no solo planos generados.
 
 ## Otros procesos digitales tienen otras unidades
 

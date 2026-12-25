@@ -4,6 +4,7 @@ description: "How the model selects transfers for review and what the two public
 lang: en
 seo_title: "Banco Sabadell and the AI that helps decide which transfers to review"
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-21
 video_takeaways:
   - "Risk scores help prioritise transfers for review."
@@ -108,6 +109,22 @@ The published €124,000 cannot fill in those blanks. Dividing it by 55 would as
 The cost ledger would have two sides. For the bank, record net losses avoided, review time, subsequent investigations and system upkeep. For the customer, measure delays to legitimate payments and requests for documents or repeat contacts. An hour can matter to someone paying a deposit even if the correct amount eventually arrives.
 
 **The bias in investigated payments.** Files the unit chooses to open tend to generate more information than payments that pass without review. Training and evaluating solely on closed cases risks rewarding a system that reproduces the previous selection. We would reserve an independent sample from each cell in the chart. Estimates for the whole portfolio should weight each group by its actual size and allow the same period for late complaints. Unresolved cases should retain that label.
+
+## The cost of holding a legitimate payment
+
+Banco Sabadell’s [presentation on explainability](https://hubempresa.bancsabadell.com/app/uploads/2024/06/HubEmpresa_IA_Empresa_Regulacion_y_Etica_Julio2024.pdf#page=12) attributes 55 of 365 fraudulent transfers detected in the fourth quarter of 2022 to the model and reports €124,000 in theft prevented in that line of results. It does not allocate the amount to those 55 or report legitimate payments delayed by alerts. The next test needs to assess both effects in the same population.
+
+{{ include_html("snippets/analisis-de-empresas/sabadell/umbral-operativo.html", anim_shell="on") }}
+
+A prioritisation can bring a fraudulent transfer forward while also placing a legitimate payment behind a review. The first outcome depends on the analyst acting before the window to stop or amend the transaction closes. The second affects a customer even if the payment eventually goes through without a loss. Counting detections without recording delay and outcome leaves part of the cost of changing the queue out of view.
+
+The chart uses one thousand eligible transfers and three hypothetical review thresholds. Each pair shows confirmed fraud stopped before payment execution and legitimate payments delayed by review, both per thousand transactions. Higher sensitivity may surface more fraud cases along with more legitimate payments waiting. The figures do not come from Sabadell and do not predict its model’s performance. The relationship shows why an isolated hit rate cannot determine the right threshold.
+
+The final label should come from an independent review and remain open long enough to capture complaints, reversals and recoveries. A stopped payment later released is not prevented fraud. A flagged transaction later confirmed as fraud does not mean the loss was prevented if the alert arrived after funds left. The record needs signal time, decision, execution or hold, amount, confirmed outcome and any later recovery.
+
+The denominator would be every transfer eligible for the comparison during the period, not just those selected by the model. The bank and fraud team would compare the model and rules on the same population, including overlapping alerts and transactions neither flagged. Alongside cases per thousand, they would report net amounts prevented and delay minutes for legitimate payments. The case rate cannot replace the financial measure because a small fraud and a large one have different consequences.
+
+The model would gain support if it adds fraud stopped in time without disproportionate delays to legitimate payments and if net outcomes improve after review costs and recoveries. The thesis would weaken if the rules already find the same cases or if more holds shift harm to customers without reducing losses. The published 55 cases provide a starting point for investigation, not the incremental comparison needed to settle the decision.
 
 ## Three decisions for the next review
 

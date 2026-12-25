@@ -2,6 +2,7 @@
 title: "Indra. How does a vehicle get from the road to the bill?"
 description: "Tolling on I-485 follows a passage from detection to charge and shows which part of the outcome can be attributed to Indra."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Indra. How does a vehicle get from the road to the bill?"
 video_date: 2026-12-21
@@ -58,6 +59,20 @@ A dispute is a case distinct from a charge. One person can dispute multiple char
 The authority reported more than 750,000 cumulative trips from opening through June 2026. This establishes corridor use. A trip can include several segments and is not equivalent to a correct charge. It also does not identify unique users, resolved cases or net collections. The publication provides no denominator for calculating accuracy or cost per transaction. [I4]
 
 The delay announced during initial review gives another reason to observe the full process. A roadway record can reach the back office quickly and take longer to appear in the account. For the driver, it matters when a reliable charge can be consulted. For the operator, it matters how much work each exception consumes. Measuring detection time alone could miss both costs.
+
+## When to phase out manual toll checks
+
+NCDOT said it would manually review I-485 roadway transactions during the first few weeks to ensure accuracy, delaying their appearance in accounts by several days. The notice confirms an initial control, but does not say how many transactions were reviewed or what errors were found. [The opening announcement describes the temporary manual review](https://www.ncdot.gov/news/press-releases/Pages/2026/2026-02-03-I-485-express-lanes-turnpike-authority-opening.aspx).
+
+{{ include_html("snippets/analisis-de-empresas/indra/umbral-operativo.html", anim_shell="on") }}
+
+Manual review can contain errors during launch, but it can also hide whether the automated flow is ready to operate without that support. NCDOT owns the accounts, charges and driver service. Indra provides the roadway detection and correlation architecture described for the system. Keeping those roles separate avoids turning an operator decision into an accuracy metric for the technology supplier.
+
+The chart sets out a hypothetical control across one hundred transactions in three classes. It counts charges with the correct final vehicle class before and after reviewing uncertain cases. For a clear passage, the assumed result does not change: 99 correct charges. Near the 22-foot threshold, the example moves from 91 to 96. With a partly readable payment tag, it moves from 82 to 94. These values do not describe I-485 or Indra performance. They represent a question the authority could answer from its own records.
+
+A real audit should separate detection errors from billing errors. A plate can be read correctly and linked to the wrong account. The correct account can also receive the wrong vehicle-class rate. Each case needs its available images and reads, proposed class, applied toll, human intervention, final charge and any dispute outcome. The denominator must include every eligible transaction, not just those someone chose to review.
+
+Costs include review minutes, invoice delays, disputes and refunds. Extensive review can raise accuracy while making customers wait longer to see a charge. The test should compare the initial manual stage with an audited sample after it is removed, stratified by class, read quality and segment. If errors cluster in one condition, a targeted control may cost less than reviewing everything. If correct charges fall after review is withdrawn, there is not yet enough evidence to expand automation without that safeguard.
 
 ## Two corridors, two sets of responsibilities
 

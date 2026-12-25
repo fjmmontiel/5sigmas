@@ -2,6 +2,7 @@
 title: "Amadeus. Who executes the booking when the trip starts in a chat?"
 description: "A booking and a flight change reveal which Amadeus systems participate and which revenues can be attributed to each layer."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Amadeus. Who executes the booking when the trip starts in a chat?"
 video_date: 2026-12-21
@@ -96,6 +97,18 @@ The product decision has costs. Integrating each airline's rules and data requir
 Participant incentives also matter. Lufthansa Group's guide sets distribution charges for certain tickets and provides exceptions by channel and NDC agreements. The charge belongs to the airline's commercial policy. It can change the buyer's route cost, while its receipt by Amadeus cannot be assumed. The comparison must consider the applicable ticket and agreement conditions. [A11]
 
 The pattern also appears in hotels. Amadeus announced in June a commerce offering for customers of its central reservation system, iHotelier or GDS. Google described in August the start of hotel booking in AI Mode in English in the United States with identified partners. The hotel or platform acts as merchant and handles customer service, while Google mentions Google Pay. The list does not identify Amadeus. Each partner's infrastructure and corresponding remuneration remain unknown. [A12] [A13]
+
+## From a change request to a reissued ticket
+
+Amadeus presented voluntary date or time changes as the first available Max for Travelers use case for Altéa and Nevio customers. [The product explanation](https://amadeus.com/en/blog/articles/amadeus-max-travelers-agentic-ai-airline-support) places fare rules and transaction execution in existing airline systems. It does not identify an airline processing a specific volume or publish the share of changes issued. The test begins when the booking is changed, not when the chat offers an alternative.
+
+{{ include_html("snippets/analisis-de-empresas/amadeus/umbral-operativo.html", anim_shell="on") }}
+
+A traveller asks to move tomorrow’s flight to an evening departure. The assistant must interpret the request, get permission to check the booking, verify availability and fare conditions, show the price and obtain acceptance. The authorised system then changes the record and confirms ticketing. If a rule cannot be interpreted, the case should pass to a human agent without losing the original booking or charging twice. Amadeus describes this route as product design, but its announcement provides no production-use results.
+
+An airline pilot should count every eligible request from the start of the conversation. The primary measure would be correctly issued changes with no correction within a defined window, divided by eligible requests. The comparator would be the usual workflow for the same fare types, routes and advance-purchase periods. The record should also include expired quotes, duplicate changes, price differences, human intervention, total time and abandoned requests. A high share of automated responses would not be enough if many bookings remain unticketed or a person has to redo the work.
+
+The chart uses one hundred hypothetical requests and holds the usual workflow’s reference result constant. The assisted percentages are teaching scenarios, not Amadeus figures. A five-point improvement may justify further testing if errors and support costs do not rise. The same completion rate would leave convenience as a possible benefit, without improving finalisation. If the high result comes from excluding complex fares, the apparent gain may vanish once all requests are included. A real cohort, public eligibility rules and reconciliation across booking, issued ticket, payment and exception resolution would change the value thesis.
 
 ## A test that can distinguish volume from value
 

@@ -4,6 +4,7 @@ description: "Qué puede cerrar el asistente de voz y cómo medir la asistencia 
 lang: es
 seo_title: "Mapfre: el asistente de voz completa más del 60 % de las solicitudes que atiende sin pasar a un gestor"
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-21
 video: 19_mapfre-video.mp4
 video_poster: 19_mapfre-video.jpg
@@ -119,6 +120,20 @@ Una supervisión eficaz también necesita saber qué ocurrió después de la der
 En los nueve meses hasta septiembre de 2026, el ratio combinado de Autos de Iberia fue 96,0 %, una mejora de 2,5 puntos porcentuales que Mapfre atribuyó a medidas técnicas. Mapfre suma los ratios de siniestralidad y de gastos, ambos con primas imputadas netas de reaseguro como denominador. El perímetro Iberia incluye España y Portugal. Autos de Brasil alcanzó el 105,0 %, un aumento de 3,6 puntos. Un ratio puede cambiar con tarifas, frecuencia, coste de reparar y composición de pólizas. La cifra de voz, publicada después, observa una parte de un flujo específico. [Mapfre, resultados 9M26, apartados Iberia y Brasil][M10] · [Mapfre, definiciones 9M26, p. 30][M11]
 
 Compararía averías, baterías y pinchazos equivalentes por canal y zona, conservando el acceso al gestor. Contaría cuántas solicitudes válidas llegan al sistema de despacho sin rehacer datos. Luego mediría grúas asignadas, tiempo hasta la asistencia efectiva, solicitudes repetidas y errores de ubicación resueltos, incluida la parte del trabajo que pasa al gestor. El coste útil es el coste total por asistencia correcta, desde que entra la petición hasta que se presta el servicio. Esa medida permite distinguir una llamada completada más rápido de una ayuda que llega antes. [Mapfre, asistente de voz][M1] · [Mapfre, asistencia desde la app][M2]
+
+## Dónde espera el conductor a la grúa
+
+Mapfre afirma que el asistente puede recoger una referencia de ubicación por voz y ofrece enviar un enlace de geolocalización por SMS. La compañía comunica más del 90 % de acierto para esa geolocalización, pero no define distancia aceptable ni publica la llegada de la asistencia. [Mapfre describe las vías de localización y su tasa comunicada](https://www.mapfre.com/comunicacion/negocio-espana-comunicacion/mapfre-gestiona-mas-del-60-por-ciento-de-las-solicitudes-atendidas-por-su-asistente-de-voz-en-carretera/).
+
+{{ include_html("snippets/analisis-de-empresas/mapfre/umbral-operativo.html", anim_shell="on") }}
+
+La ubicación condiciona qué proveedor recibe la solicitud y cuánto tarda en llegar. Una referencia verbal puede señalar una salida, una gasolinera o el sentido contrario de una autovía. El enlace por SMS aporta coordenadas, aunque una posición precisa en el mapa todavía debe asociarse al carril correcto y a un acceso utilizable. Para la persona varada, equivocarse puede significar una llamada adicional, un cambio de proveedor o una espera más larga.
+
+El gráfico plantea un piloto didáctico con cien solicitudes en cada tipo de lugar. Se cuenta cuántas quedan localizadas correctamente antes del despacho. Las cifras son hipótesis y no resultados de Mapfre. Con una referencia fácil, se suponen 78 ubicaciones correctas usando solo la conversación y 91 tras añadir el enlace. En una salida ambigua, el contraste es 65 frente a 91. En un tramo sin dirección clara, es 52 frente a 92. El resultado que importa es la ubicación que el proveedor puede usar, no la proporción de llamadas que termina sin gestor.
+
+El enlace tampoco debería convertirse en una condición obligatoria. Puede fallar por cobertura, batería, permisos o porque el conductor no puede manipular el móvil con seguridad. El asistente necesita conservar la opción de dar una referencia verbal y permitir que una persona revise el punto antes del envío. Una geolocalización técnicamente precisa puede ser inútil si el vehículo está en la calzada opuesta o detrás de una barrera sin acceso para la grúa.
+
+Para medir el valor, cada solicitud debe enlazarse con el primer punto enviado, correcciones posteriores, proveedor asignado, hora de despacho y hora de llegada. La comparación puede separar ubicaciones fáciles y ambiguas, y registrar cuántos casos requieren una segunda llamada. Conviene informar ubicaciones correctas por cien solicitudes elegibles y minutos entre la llamada y la llegada, con el mismo criterio de inicio. Si se reduce la corrección sin aumentar esperas o incidencias de seguridad, el enlace aporta valor operativo. Si el acierto del mapa mejora pero el proveedor sigue recibiendo el lado equivocado de la vía, la tesis no se sostiene.
 
 ## Cuándo merece la pena una llamada más corta
 

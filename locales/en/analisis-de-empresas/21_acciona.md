@@ -2,6 +2,7 @@
 title: "ACCIONA · What can a desalination plant do with two hours’ warning?"
 description: "What the lead time ACCIONA reports for algal bloom warnings means and how to assess the pilot’s economic outcome."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "ACCIONA · What can a desalination plant do with two hours’ warning?"
 video_date: 2026-12-21
@@ -62,6 +63,22 @@ Suppose two events produce equally early warnings. In one, the shift already had
 In November 2025 ACCIONA reported the modernisation of Tampa Bay and extension of the operation and maintenance contract to 2029. Tampa Bay Water confirms contractual continuity to November that year. Physical and management improvements precede the AI pilot announcement. If output rises or reliability improves, those interventions and water conditions must be considered before attributing the change to the model. [ACCIONA, modernisation and contract][modern] · [Tampa Bay Water, operating partnership][partner]
 
 The distribution of benefits depends on the contract. An avoided interruption may benefit the operator, public owner or network users. The operator may bear staffing and support costs while part of the value of continuity accrues to the supply system. Without knowing the remuneration terms and applicable obligations, the value of an hour of service cannot be converted directly into ACCIONA profit.
+
+## How many water alerts can one shift investigate?
+
+ACCIONA presents the Tampa Bay pilot as a system combining bay signals with weather data to anticipate water-quality changes. The company reports at least two hours of warning ahead of the plant instruments, but it does not publish how many alerts were false or how many changed a decision. [ACCIONA describes the pilot’s data sources and announced scope](https://www.acciona.com/es/actualidad/noticias/acciona-desarrolla-sistema-predictivo-garantizar-calidad-agua-plantas-tratamiento).
+
+{{ include_html("snippets/analisis-de-empresas/acciona/umbral-operativo.html", anim_shell="on") }}
+
+A desalination shift cannot treat every turbidity, salinity or red-tide signal as an instruction to stop production. An early warning gives operators time to check its origin, compare sensors and decide whether to prepare a response. If alerts are frequent and unconfirmed, staff may lose confidence or divert work from other tasks. If the threshold is too demanding, a relevant episode may go unnoticed.
+
+The chart is a teaching comparison across one hundred operating days. For each hypothetical threshold, it counts confirmed episodes that produce an actionable warning and alerts that do not match a confirmed episode. A low threshold produces ten actionable signals and thirty unconfirmed alerts. The medium threshold produces eight and ten. The high threshold leaves five actionable signals and two unconfirmed alerts. These are not Tampa Bay observations and do not represent pilot performance.
+
+The difference between states makes the cost of a threshold visible. The low setting detects more episodes in the example, but requires staff to review thirty signals that are not confirmed. The high setting reduces that work but leaves five relevant episodes without a warning. The middle state retains eight useful signals and ten alerts to review. Value depends on episode type, the time left to act and the cost of preparing a response that turns out to be unnecessary.
+
+A real test would define episodes before examining outcomes. For each one, it would record the pilot’s first warning time, the plant instruments’ warning time, the shift’s decision and the treated-water outcome. It would also record days without an episode to measure false alarms. Metrics would include actionable episodes detected per one hundred eligible episodes and unconfirmed alerts per one hundred observed days, alongside review minutes. Those measures should not be added into one rate.
+
+A simple rule using the same weather and bay data would help separate the value of those new signals from the value of the model. If machine learning preserves useful lead time with fewer alerts that require no action, the case for expansion improves. If it only advances the warning while increasing verification work, the announced operational benefit remains unproven.
 
 ## A calculation for deciding whether to expand
 

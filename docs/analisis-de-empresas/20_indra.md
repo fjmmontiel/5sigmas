@@ -2,6 +2,7 @@
 title: "Indra. Cómo pasa un vehículo de la carretera a la factura"
 description: "El peaje de la I-485 permite seguir un paso desde la detección hasta el cargo y entender qué parte del resultado puede atribuirse a Indra."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Indra. Cómo pasa un vehículo de la carretera a la factura"
 video_date: 2026-12-21
@@ -78,6 +79,20 @@ La disputa es un expediente distinto del cargo. Una persona puede reclamar vario
 La autoridad comunicó más de 750.000 viajes acumulados desde la apertura hasta junio de 2026. La cifra acredita utilización del corredor. Un viaje puede incluir varios segmentos y no equivale a un cargo correcto. Tampoco identifica usuarios únicos, expedientes resueltos ni importe neto cobrado. La publicación no ofrece un denominador para calcular precisión o coste por transacción. [I4]
 
 El retraso anunciado durante la revisión inicial ofrece otro motivo para observar el proceso completo. Un registro de carretera puede llegar rápidamente al back office y tardar más en aparecer en la cuenta. Para el conductor importa cuándo puede consultar un cargo fiable. Para el operador importa cuánto trabajo consume cada excepción. Medir solo el tiempo de detección podría pasar por alto ambos costes.
+
+## Cuándo retirar la revisión manual de los peajes
+
+NCDOT anunció que revisaría manualmente las transacciones de la I-485 durante las primeras semanas para asegurar su exactitud, con varios días de retraso en las cuentas. El aviso confirma un control inicial, pero no dice cuántas operaciones se revisaron ni qué errores aparecieron. [El comunicado de apertura describe la revisión manual temporal](https://www.ncdot.gov/news/press-releases/Pages/2026/2026-02-03-I-485-express-lanes-turnpike-authority-opening.aspx).
+
+{{ include_html("snippets/analisis-de-empresas/indra/umbral-operativo.html", anim_shell="on") }}
+
+Una revisión manual puede contener errores durante la puesta en marcha, pero también puede ocultar si el flujo automático ya está listo para funcionar sin ese apoyo. NCDOT es responsable de las cuentas, los cargos y la atención al conductor. Indra aporta la arquitectura de detección y correlación que se describe para la vía. Mantener separados esos papeles evita convertir una decisión del operador en una métrica de precisión del proveedor tecnológico.
+
+El gráfico formula un control hipotético sobre cien transacciones de tres clases. Se cuentan cargos cuya clase final es correcta antes y después de revisar los casos dudosos. En un paso claro, la revisión no cambia el resultado supuesto, 99 cargos correctos. Cerca del umbral de longitud de 22 pies, el ejemplo pasa de 91 a 96. Con una etiqueta de pago parcialmente legible, pasa de 82 a 94. Los valores no describen I-485 ni desempeño de Indra. Representan una pregunta que la autoridad podría responder con sus propios registros.
+
+Una auditoría real debe distinguir el error de detección del error de facturación. Puede leerse bien una matrícula y vincularse a una cuenta equivocada. También puede identificarse la cuenta correcta y aplicarse la tarifa de clase incorrecta. Para cada caso hay que guardar imágenes y lecturas disponibles, clase propuesta, tarifa aplicada, intervención humana, cargo final y resultado de cualquier disputa. El denominador debe ser todas las transacciones elegibles, no solo aquellas que alguien decidió revisar.
+
+El coste incluye minutos de revisión, retraso de la factura, reclamaciones y devoluciones. Una revisión extensa puede elevar la exactitud y hacer que el cliente espere más para ver un cargo. La prueba debería comparar la etapa manual inicial con una muestra auditada después de retirarla, estratificando por clase, calidad de lectura y segmento. Si los errores se concentran en una condición, un control dirigido puede ser más barato que revisar todo. Si la tasa de cargo correcto cae al retirar la revisión, todavía falta evidencia para ampliar la automatización sin esa salvaguarda.
 
 ## Dos corredores, dos responsabilidades
 

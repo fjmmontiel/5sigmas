@@ -4,6 +4,7 @@ description: "Cómo British Airways usa itinerarios de conexión para asignar pu
 lang: es
 seo_title: "IAG: quién decide dónde aparca el avión cuando peligra una conexión"
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-21
 video: 14_iag-video.mp4
 video_poster: 14_iag-video.jpg
@@ -43,6 +44,18 @@ British Airways atribuye **160.000 minutos de retraso evitados** a una aplicaci�
   <img src="/assets/images/iag/heathrow.jpg" width="1440" height="1080" loading="lazy" decoding="async" alt="Dos Boeing 787-9 de British Airways estacionados en Heathrow junto a una pasarela y vehículos de tierra">
   <figcaption><strong>Heathrow, Terminal 5.</strong> Desde la plataforma se ven los aviones y la distancia entre ellos. Falta el dato que puede cambiar la asignación. ¿Adónde va después cada pasajero?<br><small><a href="https://commons.wikimedia.org/wiki/File:Two_British_Airways_Boeing_787-9_on_stand_at_London_Heathrow.jpg">Tvcameraop</a> · 2020-03-16 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Tamaño reducido</small></figcaption>
 </figure>
+
+## Cómo influye el puesto de estacionamiento en una conexión
+
+British Airways dice que una aplicación asigna puestos en Heathrow usando en tiempo real los itinerarios de continuación y le atribuye 160.000 minutos de retrasos evitados. [El comunicado de puntualidad de la aerolínea](https://mediacentre.britishairways.com/pressrelease/details/22785) explica el mecanismo, aunque no publica cuántas veces cambió la decisión de puesto ni qué conexiones se conservaron. Esa ausencia impide reconstruir la parte del resultado que corresponde a la herramienta.
+
+{{ include_html("snippets/analisis-de-empresas/iag/umbral-operativo.html", anim_shell="on") }}
+
+La decisión ocurre antes de que el avión llegue a plataforma. El equipo puede elegir entre varios puestos factibles, considerando conexiones, equipaje, distancia y la ocupación prevista. Una recomendación puede no usarse porque la seguridad, la disponibilidad o una restricción local prevalece. Si se aplica, quizá proteja una conexión y traslade minutos de espera a otra aeronave. El dato de BA no identifica esos cambios ni demuestra que cada decisión sugerida acortara el viaje de una persona.
+
+Para probar el mecanismo, BA podría contar vuelos entrantes con pasajeros en conexión y al menos dos puestos viables. Por cada cien vuelos elegibles anotaría el puesto recomendado, el asignado, si la recomendación fue aceptada y el motivo de rechazo. El denominador de adopción sería esos cien vuelos, no todos los vuelos de Heathrow. Después enlazaría la asignación con pasajeros que embarcaron en su vuelo de continuación y con la demora impuesta al resto de la plataforma. Una comparación por franjas similares, manteniendo restricciones y congestión visibles, permitiría observar si el cambio mejora la conexión sin empeorar la operación total.
+
+El gráfico presenta cuántos cambios de puesto con recomendación se supondrían por cada cien llegadas elegibles, frente a una referencia hipotética de cinco cambios manuales. No estima los 160.000 minutos ni identifica una tasa real de uso. Más cambios solo serían útiles si las conexiones realmente mejoran y el retraso no se transfiere a otros vuelos. Si hay treinta cambios y no aumenta el embarque a tiempo, la intervención podría añadir trabajo sin beneficio. Una cohorte de vuelos con trazas de recomendación, decisión, embarque y efectos colaterales cambiaría la conclusión. Para hablar de retorno habría que añadir costes de integración y personal, además del contrafactual de demora por vuelo.
 
 ## Quién tiene la última palabra en la Terminal 5
 

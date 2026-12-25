@@ -4,6 +4,7 @@ description: "Cómo se usa el modelo para seleccionar transferencias y cómo lee
 lang: es
 seo_title: "Banco Sabadell y la IA que ayuda a decidir qué transferencia revisar"
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-21
 video: 17_sabadell-video.mp4
 video_poster: 17_sabadell-video.jpg
@@ -128,6 +129,22 @@ Los 124.000 € publicados no rellenan esas casillas. Dividirlos entre 55 atribu
 La tabla de costes tendría dos lados. Del lado del banco registraríamos el importe neto evitado, el tiempo de revisión, las investigaciones posteriores y el mantenimiento del sistema. Del lado del cliente mediríamos el retraso de pagos legítimos y la necesidad de aportar documentos o repetir contactos. Una hora de retraso en el pago de una señal puede ser decisiva para el cliente aunque la transferencia acabe ejecutándose por el importe correcto.
 
 **El sesgo de las operaciones investigadas.** Los expedientes que la unidad decide abrir suelen generar más información que los pagos que pasan sin revisión. Si entrenamos y evaluamos solo con los expedientes cerrados, corremos el riesgo de premiar un sistema por imitar la selección anterior. Por eso reservaríamos una muestra independiente de cada casilla del gráfico. Al estimar resultados para toda la cartera habría que ponderar cada grupo por su tamaño real y dejar un plazo común para reclamaciones tardías. Un caso sin resolver conservaría esa etiqueta.
+
+## El coste de retener un pago legítimo
+
+La [presentación de Banco Sabadell sobre explicabilidad](https://hubempresa.bancsabadell.com/app/uploads/2024/06/HubEmpresa_IA_Empresa_Regulacion_y_Etica_Julio2024.pdf#page=12) atribuye 55 de 365 transferencias fraudulentas detectadas en el cuarto trimestre de 2022 al modelo y comunica 124.000 euros de sustracción evitada en esa línea. No separa el importe por esas 55 ni informa de pagos legítimos demorados. La siguiente prueba debe valorar ambas consecuencias en la misma población.
+
+{{ include_html("snippets/analisis-de-empresas/sabadell/umbral-operativo.html", anim_shell="on") }}
+
+Una priorización puede adelantar una transferencia que sí era fraudulenta y, al mismo tiempo, colocar un pago legítimo detrás de una revisión. El primer resultado depende de que la analista llegue antes de la ventana en que aún puede detenerse o modificarse la operación. El segundo afecta al cliente aunque el pago termine ejecutándose sin pérdida. Contar detecciones sin registrar demora y resultado deja fuera parte del coste de cambiar el orden de la cola.
+
+La gráfica usa mil transferencias elegibles y tres umbrales hipotéticos de revisión. Cada par muestra fraudes confirmados detenidos antes de ejecutar el pago y pagos legítimos demorados por la revisión, siempre por cada mil operaciones. Al aumentar sensibilidad pueden aparecer más casos de fraude, junto con más pagos legítimos que esperan. Los valores no proceden de Sabadell ni predicen el rendimiento de su modelo. La relación permite ver por qué una tasa de acierto aislada no decide qué umbral conviene.
+
+La etiqueta final debe venir de una revisión independiente y permanecer abierta el tiempo suficiente para captar reclamaciones, devoluciones y recuperaciones. Un pago detenido que después se libera no es un fraude evitado. Una operación marcada que acaba siendo fraudulenta tampoco significa que la pérdida se haya prevenido si la alerta llegó después de la salida de fondos. El registro necesita hora de señal, decisión, ejecución o bloqueo, importe, resultado confirmado y cualquier recuperación posterior.
+
+El denominador sería todas las transferencias que podían entrar en la comparación durante el periodo, no solo las seleccionadas por el modelo. Banco y equipo de fraude compararían el modelo y las reglas sobre la misma población, incluyendo avisos coincidentes y operaciones que ninguno señaló. Además de casos por mil, publicarían importes netos evitados y minutos de demora de pagos legítimos. La métrica por casos no debe sustituir la económica, porque un fraude pequeño y uno grande pesan distinto.
+
+El modelo ganaría apoyo si añade fraudes detenidos a tiempo sin producir demoras legítimas desproporcionadas y si el saldo neto mejora después de costes de revisión y recuperaciones. La tesis se debilitaría si las reglas ya encuentran los mismos casos o si el aumento de pagos retenidos desplaza el daño a clientes sin reducir pérdidas. Los 55 casos publicados dan un punto de partida para investigar, no la comparación incremental que resolvería esa decisión.
 
 ## Tres decisiones para la siguiente revisión
 

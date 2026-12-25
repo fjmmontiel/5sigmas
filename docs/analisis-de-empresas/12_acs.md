@@ -4,6 +4,7 @@ description: "Qué mide la cartera de centros de datos y cómo usa Turner IA par
 lang: es
 seo_title: "ACS: construir para la IA y usarla en obra"
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-21
 video: 12_acs-video.mp4
 video_poster: 12_acs-video.jpg
@@ -90,6 +91,18 @@ Fuentes del cuadro: resultados a septiembre y Capital Markets Day, con periodos 
 **4. Margen, caja y renta.** Turner puede reconocer ingresos de obra antes de que el cliente encienda el primer servidor. El cobro sigue los hitos pactados y la renta, el contrato del propietario. Un retraso puede inmovilizar capital y encarecer la obra. Las cláusulas que repartirían ese coste se desconocen. Conviene distinguir las certificaciones y los cobros de Turner, la inversión y las rentas de Coravel y la fecha en que el cliente acepta cada fase. [A2] · [A6]
 
 {{ include_html("snippets/analisis-de-empresas/acs/hitos-capacidad.html", anim_shell="on") }}
+
+## Cuándo puede entrar en servicio la carga contratada en Texas
+
+Coravel anunció un acuerdo a largo plazo que cubre unos 140 MW de carga informática crítica en tres instalaciones de Dallas–Fort Worth. Turner construirá el campus por fases y las fechas de servicio se escalonan hasta 2028. [El comunicado del acuerdo](https://coravel.com/news/acs-group-global-infrastructure-partners-launch-coravel-secure-first-major-hyperscaler-customer-agreement) también concede al cliente derechos sobre unos 100 MW futuros. Ni el contrato ni la opción demuestran cuánta carga está conectada hoy.
+
+{{ include_html("snippets/analisis-de-empresas/acs/umbral-operativo.html", anim_shell="on") }}
+
+Para ACS, la pregunta de ejecución empieza después de adjudicar la obra. El cliente necesita que una sala esté terminada, alimentada, probada y aceptada antes de poder usar su capacidad. Cada fase puede aportar ingresos y activar obligaciones distintas. La nota de Coravel describe el calendario escalonado, pero no identifica la potencia de cada edificio, el hito de aceptación ni la fecha de primera renta por fase. Por eso no corresponde repartir los 140 MW de forma uniforme entre las tres instalaciones.
+
+Una revisión útil seguiría cada fase desde construcción hasta energización, pruebas, aceptación del cliente y facturación. El denominador sería la capacidad informática crítica contratada para esa fase, separada de los 100 MW de ampliación que solo son derechos. Se medirían MW aceptados y disponibles sobre MW comprometidos, junto con días de retraso frente a la fecha contractual y coste de obra atribuible. Con un comparador de proyectos de complejidad semejante, podría verse si la ejecución integrada de desarrollo, inversión y construcción reduce demoras o solo coincide con un mercado de fuerte demanda.
+
+El gráfico convierte tres hipótesis de puesta en servicio en MW efectivamente disponibles al cierre de una fase. Los 140 MW son el tamaño comunicado del acuerdo. Las fracciones energizadas son supuestos pedagógicos, no previsiones de Turner ni resultados observados. Una capacidad en contrato que permanece sin conexión puede sostener una cartera, pero todavía no sirve al cliente ni demuestra caja cobrada. Si los hitos de servicio se cumplen y la aceptación se concilia con ingresos reconocidos, la tesis de conversión a caja gana apoyo. Si la carga se retrasa, aumenta el coste financiero y el comprador espera aunque la demanda esté firmada. La prueba cambiaría de nuevo si Coravel publica potencia por edificio, fechas verificadas y condiciones de aceptación.
 
 ## Quién asume el retraso y qué puede comprobar un tercero
 
