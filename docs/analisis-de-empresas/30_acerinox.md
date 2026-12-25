@@ -2,6 +2,7 @@
 title: "Acerinox · Inspección de superficie y calidad predictiva"
 description: "Cómo distinguir volumen de inspección de la calidad predictiva y el retrabajo en la planta."
 date: 2026-12-03
+date_modified: 2026-12-26
 lang: es
 seo_title: "Acerinox · Inspección de superficie y calidad predictiva"
 video_date: 2026-12-21
@@ -91,6 +92,12 @@ En una planta, el resultado relevante puede ser la cantidad de material que lleg
 Para distinguir esos casos, registraría el instante y la posición de cada aviso, la comprobación independiente y la acción tomada. La unidad de seguimiento sería el tramo de banda, relacionado con su bobina y pedido. Así se evita contar varias imágenes de una misma marca como varios defectos. También registraría tramos sin aviso elegidos al azar. Sin esa muestra, el equipo conocería los avisos confirmados y dejaría sin medir los defectos omitidos.
 
 La comparación mantendría las reglas de seguridad y aceptación vigentes. En una primera fase, el nuevo sistema podría generar señales en paralelo sin cambiar decisiones de producción. Un equipo de calidad revisaría una muestra de tramos avisados y no avisados sin conocer qué método los señaló. Después se compararían ambos métodos sobre los mismos tramos. Si el sistema nuevo supera la referencia bajo condiciones representativas, una prueba operativa autorizada permitiría medir las decisiones y costes que realmente cambian.
+
+Para encontrar una contribución de la calidad predictiva dentro de Beyond Excellence seguiría lotes del mismo grado y espesor. El parte de planta indicaría cuándo se corrigió el proceso y cuántas toneladas requirieron otra pasada. Solo tras descontar las paradas inducidas por falsos avisos tendría sentido comparar ese ahorro con la cifra agregada del programa.
+
+{{ include_html("snippets/analisis-de-empresas/acerinox/contraste.html", anim_shell="on") }}
+
+Imaginemos dos bobinas con la misma marca. En la primera, el equipo corrige el ajuste a tiempo para conservar el acabado solicitado. En la segunda, el cliente acepta otro acabado a menor precio. Para comparar ambas decisiones, ventas tendría que vincular el pedido y la factura final con el tramo señalado. Si la rebaja es inferior al coste de reprocesar, aceptar el cambio de acabado puede preservar más margen incluso cuando empeora el indicador de primera calidad.
 
 ## Una prueba que podría refutar la mejora
 

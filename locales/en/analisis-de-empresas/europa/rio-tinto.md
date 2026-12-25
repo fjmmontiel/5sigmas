@@ -5,7 +5,7 @@ description: Rail · Shortening the transport cycle · Maintenance · Giving war
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: 2026-12-26
 hide:
 - navigation
 video_takeaways:
@@ -61,6 +61,8 @@ The sequence includes loading, running, dumping, returning and making the equipm
 
 The distinction between capacity and production is decisive. Capacity is what the network could move under given loading and operating conditions. Delivered tonnes are what actually passed through the circuit over a period. The former can rise while the latter remains stable because of ore availability, port maintenance or commercial constraints. If the available product changes in quality, its price and treatment requirements can change. An additional tonne’s value depends on that quality and the costs of getting it to market.
 
+## What the train controls and the operator oversees
+
 **What automation contributes.** In December 2018 Rio Tinto reported more than one million kilometres travelled autonomously. It described onboard cameras for supervision from the operations centre and CCTV at public crossings. In July it had said the first delivery followed regulatory approval in May. Remote supervision and field work remain part of the system. The company said it was working with drivers during the transition and then did not expect redundancies in 2019 resulting from deployment. That announcement does not measure long-term employment effects. [S09](https://www.riotinto.com/news/releases/2018/world-first-autonomous-trains-deployed) · [S03](https://www.riotinto.com/en/news/releases/2018/first-autohaul-delivery)
 
 The public AutoHaul description concerns train automation with supervision. It does not specify which share of movement decisions uses machine learning. The seminar separately describes a multidisciplinary team using rail data and random forests to prioritise maintenance. The company reported more than 90% accuracy in predicting optimal removal of existing defects and more than 80% in predicting the location of future defects. Sample details, the accuracy definition and temporal evaluation remain open. Those percentages should stay separate from the AutoHaul movement result. [S05](https://www.riotinto.com/-/media/Content/Documents/Invest/Presentations/2019/RT-Investor-Seminar-2019-speech.pdf#page=16)
@@ -73,11 +75,15 @@ Investment approval and observed benefits belong to different points in time. Th
 
 In June 2019 the Western Australian government reported more than three million kilometres travelled autonomously. It described 2.4-kilometre trains connecting 16 mines with Dampier and Cape Lambert and cameras streaming to the Perth centre. Distance measures accumulated operating exposure. A safety comparison would require consistently defined incidents, distances, severity and operating conditions for the groups compared. The celebratory announcement does not publish that evaluation. [S12](https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/McGowan-Government-congratulates-Rio-Tinto-on-AutoHaul-20190614)
 
+## Why the spread of cycle times matters
+
 An average cycle conceals differences between routes. A loaded train’s schedule depends on crossings with other trains and terminal availability. The return journey may have a different speed and different restrictions. If an improvement reduces waiting in one corridor but increases it in another, the aggregate result depends on the route mix. A useful comparison would hold routes constant and separate running, loading, dumping and waiting time. Released utilisation becomes commercial capacity only when the available slots can be assigned to additional services.
 
 Attributing the result requires separating two questions. To assess the full system, the reference would be the previous railway service cost, adjusted for traffic and infrastructure changes. To assess a particular upgrade, compare configurations with the same automation that differ only in the changed function. The first comparison addresses the programme’s value and the second the new investment. Using historical spending as though it were avoidable today can lead an operator to reject a profitable improvement or approve one that will not cover future costs.
 
 The timing of capacity also matters. An available hour when there is no ore or port space may have little value. An hour at peak demand can avoid a shipping delay. Dispatch should record released slots, which were used and what they displaced. If locomotives are saved, the analysis should check whether a purchase was actually avoided or the units remained as reserves. Reserves may improve resilience, whose value should be estimated through disruption scenarios.
+
+## The port sets the economic limit
 
 **Proposed rail economic test.** Consider a hypothetical network whose mine can supply 330 million tonnes a year, whose railway can move 320 and whose port can load 325. With the three links in series, the initial limit is 320. If an intervention raises rail capacity to 330, the port then limits delivery to 325. The maximum increase in deliveries is 5 million tonnes even though rail capacity gains 10 million. The example simplifies variability, inventories and quality. It does not reproduce actual Pilbara capacities.
 
@@ -86,6 +92,12 @@ If each additional tonne yields $12 in contribution after variable extraction, t
 If the port can load only 321 million, the deliverable increase is one million and the balance becomes minus $20.9 million. A lower ore price could also reduce contribution per tonne. If the railway releases equipment without moving more tonnes, avoided purchases and operating costs need to be valued. The historical $940 million programme and reported 10 million tonnes of capacity do not establish an actual return. Dates differ, incremental cash flows are missing and the timing of benefits is unknown.
 
 A real test would track cycles by route and train type, waiting hours at loading and dumping, tonnes loaded and delivered, locomotive availability and speed restrictions. It would compare periods with equivalent traffic, ore, weather and track work. Simultaneous interventions should be identified by date to separate effects. Safety and regulatory requirements would set operating limits in advance. A productivity improvement requiring greater operating risk would fail the acceptance criterion.
+
+Suppose AutoHaul enables twenty-four trains to reach the terminal during one shift. If the stockyard is full and the next vessel is late, an earlier arrival can lengthen the queue at the unloader. The comparison changes when the ship takes on ore in time to free up space.
+
+{{ include_html("snippets/analisis-de-empresas/europa/rio-tinto/contraste.html", anim_shell="on") }}
+
+To distinguish an extra sale from a shift in timing, I would follow those trains through ship loading and check closing inventory at month-end. If shipments end up unchanged, an economic question remains. Could the same schedule be met with fewer locomotives or less overtime? That gain would show up in fleet utilisation and operating cost.
 
 ## Maintenance · Giving warning before a crusher fails
 
@@ -99,6 +111,8 @@ The 94% refers to lost production time at Pilbara crushers. It does not mean tot
 
 The same report described an ore-blending model to reduce blockages. In a 2019 pilot at Hope Downs 1, Rio Tinto reported a 40% reduction in plant downtime and said models had been extended to five other mines. That result belongs to a different model and pilot. It identifies another possible cause of interruptions, related to the characteristics of material entering the plant. The two reductions cannot be added and do not necessarily share a measurement baseline. [S06](https://www.riotinto.com/-/media/content/documents/invest/reports/annual-reports/2020/rt-annual-report-strategic-2020.pdf?rev=9dfde6be489c4d0ebd523c16e4b6cd5b#page=63)
 
+## The value of recovering an hour of crushing
+
 **Proposed economic test.** An operator can compare crushers matched by operating hours, ore, load and age. It should count failures warned about in time, false alerts, unwarned failures and planned and unplanned downtime. A signal preventing a major failure may be worth much more than several accurate alerts about minor issues. Inspection hours, parts consumed and displaced work also matter. The central measure is full cost per useful tonne, alongside availability and safety within agreed limits.
 
 Suppose a crusher loses 100 hours a year and processes 2,000 tonnes per effective operating hour. Recovering 20 hours would allow up to 40,000 extra tonnes to be processed. If only half can travel through the rest of the system and each delivered tonne contributes $12, the gross incremental contribution is $240,000. If the system and reviews cost $180,000 annually and additional interventions $30,000, $30,000 remains before other risks. With a saturated downstream plant, additional output could be zero and the case would depend on avoided maintenance. These assumptions are unrelated to Rio Tinto’s reported 94%.
@@ -108,6 +122,8 @@ Suppose a crusher loses 100 hours a year and processes 2,000 tonnes per effectiv
 A practical comparator uses threshold alarms and scheduled maintenance with the same sensors and staff. It can reveal what forecasting adds to conventional inspection. If predictive intervention reduces failures but requires more shutdowns, both effects must be counted. If equipment groups receive different ore or components are renewed at the same time, a simple before-and-after comparison can attribute other changes to the model. Measurement by asset and period helps identify those differences.
 
 **Alternative and 2028 scenario.**
+
+## How to test both investments
 
 **Our interpretation.** A network with drivers and central dispatch can improve timetables, train consists and track maintenance. Comparison with AutoHaul should use the same service level, constraints and safety criteria. It also needs the cost of onboard equipment, communications, the operations centre, training and software updates. Supervision and incident response require clear procedures, available staff and the ability to maintain service during interruptions. Public information does not break down each component’s incremental cost.
 

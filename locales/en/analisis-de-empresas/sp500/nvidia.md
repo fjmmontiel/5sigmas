@@ -5,7 +5,7 @@ description: "What changes when NVIDIA systems are deployed, how they are measur
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: 2026-12-26
 hide:
   - navigation
 video_takeaways:
@@ -45,8 +45,6 @@ To compare the options, a manager can record reserved capacity by period and com
 
 ## From accelerator to system
 
-From accelerator to system
-
 The commercial history helps explain the starting point. NVIDIA introduced DGX-1 as a deep learning system in 2016. The 2020 acquisition of Mellanox brought in a networking business that connected high-performance servers. NVIDIA gradually combined processors, interconnects and software in larger offerings. That continuity makes it possible to ask what each element contributes to the customer’s work. [NVIDIA · timeline](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/nvidia/avisos.html", anim_shell="on") }}
@@ -56,6 +54,8 @@ Inference takes a request and produces a response from a model. When several use
 A team migrating an application needs to check library compatibility, numerical precision, model availability and behaviour when errors occur. It then needs to observe latency and volume under representative loads. If the new generation produces answers faster but fails more often, the number of acceptable results can fall. Tests should include short and long requests, peaks and normal periods.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/nvidia/comparacion.html", anim_shell="on") }}
+
+## CoreWeave and Cognition’s inference test
 
 CoreWeave announced availability of Vera Rubin NVL72 and work with Cognition on September 30, 2026. The teams deployed a cluster for SWE-2 inference workloads. Cognition compared aggregate token throughput with a GB200 NVL72 baseline and reported up to 4.8 times the throughput. The release describes a comparison run by the customer on CoreWeave Cloud. It does not publish a complete price per task or a measured cost per accepted task. [CoreWeave · Cognition](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Delivers-NVIDIA-Vera-Rubin-NVL72-Performance-at-Production-Scale-Starting-With-Cognition/default.aspx)
 
@@ -69,9 +69,13 @@ An inference comparison can vary with input and output length. Requests with ext
 
 To reproduce the result, it would help to know the distribution of request sizes, the number of systems and the policy for grouping requests. Keeping precision and quality criteria constant also matters. CoreWeave’s release identifies the workload and baseline, but does not provide all these details or an operating budget. That limits the economic conclusions that can be drawn from the multiplier.
 
-## Two deployment decisions
+The [DGX Vera Rubin NVL72 hardware guide](https://docs.nvidia.com/dgx/dgxvr-user-guide/hardware.html) lets us work up from a single tray. Each of the 18 compute trays holds four Rubin GPUs and two Vera CPUs. Multiplying gives the rack’s 72 GPUs and 36 CPUs. If every GPU is available for an hour, the accounting ceiling is 72 GPU hours.
 
-Two deployment decisions
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/contraste.html", anim_shell="on") }}
+
+The bars illustrate utilisation. A busy GPU could be generating a response the user will discard or running a second attempt. To turn utilisation into a purchasing decision, I would match each interval to requests accepted on time and their context lengths. If peak demand requires reserving the entire rack, the customer still bears the cost of idle hours.
+
+## Two deployment decisions
 
 Cognition serves inference for Devin, a tool that works on programming tasks. In that workflow, one response can generate a later action and the user waits for the overall job to finish. Aggregate server speed makes it possible to serve concurrent sessions. Individual experience also depends on sequential steps, external tools and review. If much of the time is spent outside the model, faster serving will have a smaller effect on total duration.
 
@@ -92,8 +96,6 @@ In an industrial project, the cost of a failed simulation includes the time engi
 A company with several plants may have different access rules for each data set. A shared platform needs clear permissions and costs allocated to each project. If capacity is accounted for only in GPU hours, a project with extensive data preparation can look inexpensive even though it consumes many hours of staff time. That difference can change which projects deserve priority.
 
 ## Accounts and commitments
-
-Accounts and commitments
 
 {{ include_html("snippets/analisis-de-empresas/sp500/nvidia/escala.html", anim_shell="on") }}
 
@@ -117,8 +119,6 @@ The filing also explains that certain financing and acceptance conditions can de
 
 ## Cost per accepted task
 
-Cost per accepted task
-
 An economic test needs the same workload and service level. Suppose a month of operation yields 10,000 accepted tasks on an existing installation. Total allocated cost is $100,000, including capacity, energy, networking, staff and maintenance. Cost per accepted task is $10. A new installation costs $120,000 and delivers 15,000 accepted tasks at equal quality and latency. Unit cost falls to $8.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/nvidia/coste.html", anim_shell="on") }}
@@ -128,6 +128,8 @@ This example is hypothetical. Total spending rises even as unit cost falls. The 
 Incremental migration costs can include software adaptation, testing, training and parallel operation. One-off expenses should be spread over an explicit horizon or shown as an initial outlay. A monthly comparison that excludes them can favour the new installation during transition. Avoidable expenses should also be distinguished from fixed costs that continue even when capacity is released.
 
 For purchased systems, the calculation can include depreciation or a capital annuity, depending on the analysis. Both should not be counted as independent costs. For rented systems, include unused reserved capacity, transfers and additional service fees. In either case, measure energy across the whole system where possible. Rated power helps planning but cannot replace observed consumption.
+
+## Which work counts as accepted
 
 To evaluate accepted work, the team must fix a review rule. In programming, this could require a functional test to pass and an owner to accept the change. Failed attempts and abandoned sessions consume resources and belong in the numerator. A higher acceptance rate can matter as much as increased token throughput.
 
@@ -140,8 +142,6 @@ Cost per task can be broken down to locate the cause of a change. First separate
 A trial should also record rejected jobs and the reasons for rejection. If the team changes the acceptance criterion after migration, comparability is lost. A sample reviewed under the same rule on both systems can help, alongside examination of cases where their results disagree. An economic improvement should survive the inclusion of integration costs and work that did not finish successfully.
 
 ## Governance and limits of the thesis
-
-Governance and limits of the thesis
 
 Deployment requires agreement between engineering, procurement, operations and security. Engineering defines the workload and acceptance criteria. Procurement checks prices, schedules and support terms. Operations measures availability, energy and recovery times. Security controls access and data handling. Each owner needs evidence they can review without relying on a single commercial indicator.
 

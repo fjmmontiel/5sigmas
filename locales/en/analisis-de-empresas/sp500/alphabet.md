@@ -5,7 +5,7 @@ description: "How search, referrals and Alphabet’s costs change as generative 
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: 2026-12-26
 hide:
   - navigation
 video_takeaways:
@@ -67,6 +67,12 @@ Pew Research Center studied the browsing activity of 900 US adults who agreed to
 The figures describe behaviour observed in that sample. Queries that triggered summaries could differ from the others in topic, length and intent. An informational question has more scope to be satisfied on the screen than a search aimed at a particular website. That composition may explain part of the difference. The study did not randomly assign the presence of a summary and cannot attribute the seven-percentage-point gap exclusively to AI.
 
 It does not directly measure publisher revenue either. A short visit may settle a question while another ends in a quote request. Comparing commercial value would require observing sessions arriving at the site, subsequent actions and the margin from those actions. The March 2025 result cannot estimate behaviour across all countries or on the interface announced in December 2026. It provides a starting point for a current test with comparable intentions.
+
+To see the limit of the comparison, imagine a hundred queries of each kind at Pew’s rounded rates. The gap is seven searches with a click per hundred. How many visits would one publisher have received if Google had removed the summary? The count cannot tell us who would have followed a link or which domain they would have visited.
+
+In this hypothetical example, a publisher can separate visits to a specification sheet from visits to a buying guide. If the former answers a quick question and the latter starts a subscription, attaching the same value to every lost visit distorts the result. To value the change I would follow the two paths separately, retaining the query type, destination and subsequent revenue.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/alphabet/contraste.html", anim_shell="on") }}
 
 ## What Alphabet’s accounts tell us
 

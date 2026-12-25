@@ -2,6 +2,7 @@
 title: "Redeia: prever cuánta eólica llegará a la red"
 description: "Cómo RedEOL incorpora la respuesta al precio y qué evidencia falta para medir su valor en la operación eléctrica."
 date: 2026-12-03
+date_modified: 2026-12-26
 lang: es
 seo_title: "Redeia: prever cuánta eólica llegará a la red"
 video_date: 2026-12-21
@@ -79,6 +80,12 @@ Consideremos una hora hipotética con tres parques. La previsión meteorológica
 El ejemplo puede esconder errores que se compensan. Si un parque entrega 20 MWh más de lo previsto y otro 20 menos, el error agregado es cero. La suma de errores absolutos por parque asciende a 40 MWh. Publicaría ambas medidas y señalaría el horizonte de previsión. También separaría horas con restricciones técnicas y fallos de disponibilidad. El error agregado ayuda a observar el balance del sistema. El detalle por instalación ayuda a comprobar si una mejora aparente procede de compensaciones entre errores grandes.
 
 {{ include_html("snippets/analisis-de-empresas/redeia/balance.html", anim_shell="on") }}
+
+Dos horas con el mismo viento y precio pueden terminar con entregas muy distintas si cambia el límite de red. Para evaluar RedEOL conservaría la hora a la que se conoció la restricción. Incluir en la previsión una orden posterior le daría una ventaja imposible de repetir en la sala de control.
+
+{{ include_html("snippets/analisis-de-empresas/redeia/contraste.html", anim_shell="on") }}
+
+El momento de la orden también cambia la interpretación económica. Si el operador ya conocía el límite, una previsión de entrega ajustada podría evitar comprar energía de balance con poco margen. Si la orden se emitió después, el mismo desvío mide la exposición a un cambio de red. Publicar ambas series por separado permitiría saber dónde conviene mejorar el pronóstico y dónde ayudaría más acelerar la comunicación de restricciones.
 
 ## Lo que sabemos de la generación anterior
 

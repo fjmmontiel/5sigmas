@@ -4,7 +4,7 @@ seo_title: "Alphabet · Cuánto cuesta resolver una búsqueda con IA"
 description: "Cómo cambian la búsqueda, los enlaces y los costes de Alphabet al incorporar funciones generativas."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: 2026-12-26
 hide:
   - navigation
 video: alphabet-video.mp4
@@ -84,6 +84,12 @@ Pew Research Center estudió la navegación de 900 adultos estadounidenses que a
 Las cifras describen comportamientos observados en esa muestra. Las consultas que activaron resúmenes podían diferir de las demás en tema, longitud e intención. Una pregunta informativa tiene más posibilidades de quedar satisfecha en la pantalla que una búsqueda dirigida a una web concreta. Esa composición puede explicar parte de la diferencia. El estudio no asignó al azar la presencia del resumen y no permite atribuir los siete puntos porcentuales exclusivamente a la IA.
 
 Tampoco mide directamente ingresos del editor. Una visita breve puede resolver una duda y otra puede terminar en una solicitud de presupuesto. Para comparar valor comercial convendría observar sesiones que llegan al sitio, acciones posteriores y margen de esas acciones. El resultado de marzo de 2025 no estima el comportamiento de todos los países ni el de la interfaz anunciada en diciembre de 2026. Sirve como referencia para formular una prueba actual con intenciones comparables.
+
+Para entender el límite de la comparación, imaginemos cien consultas de cada clase con las tasas redondeadas de Pew. La diferencia son siete búsquedas con clic por cada cien. ¿Cuántas visitas habría recibido un editor concreto si Google hubiera retirado el resumen? El recuento no identifica quién habría pulsado un enlace ni a qué dominio se habría dirigido.
+
+En este ejemplo ficticio, un editor puede separar las visitas que llegan a una ficha técnica de las que llegan a una guía de compra. Si la primera resuelve una duda puntual y la segunda inicia una suscripción, aplicar el mismo valor a cada visita perdida distorsiona el resultado. Para valorar el cambio seguiría las dos rutas por separado, conservando el tipo de consulta, el destino y el ingreso posterior.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/alphabet/contraste.html", anim_shell="on") }}
 
 ## Qué dicen las cuentas de Alphabet
 

@@ -1,0 +1,40 @@
+<div class="contraste-alphabet" data-demo="contraste-alphabet" data-anim-fullscreen="on" data-anim-contrast="force">
+<style>
+@scope (.contraste-alphabet) {
+
+ :scope {color:#142942;background:#f6f9fc;padding:clamp(14px,3vw,30px);--a:#1c519d;--b:#08695f;--c:#943e14;--bg:#dde7f3;--paper:#fff;--ink:#142942;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+ h3 {font-weight:750;font-size:clamp(21px,2.4vw,31px);line-height:1.16;margin:0;color:inherit}
+ p {margin:.7rem 0;line-height:1.45}
+ fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;margin:0;padding:0;gap:8px}
+ legend {font-weight:650;font-size:.81rem;padding:0 0 .35rem}
+ label {cursor:pointer;position:relative;display:flex;max-width:100%}
+ label span {min-height:44px;display:flex;align-items:center;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:.78rem;line-height:1.18}
+ input {position:absolute;width:1px;height:1px;opacity:0}
+ input:checked + span {font-weight:bold;background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 var(--a)}
+ input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+ .case {display:none;flex-basis:100%;min-width:0;margin:.45rem 0 0}
+ .source {border-top:1px solid currentColor;font-size:.72rem;margin-bottom:0;padding-top:.45rem}
+.fila {display:flex;align-items:baseline;gap:8px;justify-content:space-between;font-size:.81rem;margin:.5rem 0 .18rem}
+.fila b {font-size:1.04rem;white-space:nowrap;color:var(--ink)}
+.regla {height:20px;position:relative;background:var(--bg);border-radius:3px;overflow:hidden}
+.regla i {display:block;height:100%;background:var(--a);width:var(--v)}
+.regla:nth-of-type(4) i {background:var(--b)}
+.saldo {margin:.8rem 0 0;padding:.6rem .75rem;border-inline-start:4px solid var(--b);background:var(--paper);font-size:.85rem}
+ fieldset:has(input[value="0"]:checked) .case0 {display:block}
+ fieldset:has(input[value="1"]:checked) .case1 {display:block}
+}
+[data-md-color-scheme="slate"] .contraste-alphabet {color:#f3f6fe;background:#17263d;--a:#afccff;--b:#71e1cf;--c:#ffc18a;--bg:#344c6b;--paper:#17263d;--ink:#f3f6fe}
+</style>
+<h3>A visit that ends in a subscription</h3>
+<p>Compare the two scenarios on the same scale.</p>
+<fieldset><legend>Scenario</legend>
+<label><input type="radio" name="contraste-alphabet" value="0" checked><span>Specification sheet</span></label>
+<label><input type="radio" name="contraste-alphabet" value="1"><span>Buying guide</span></label>
+<div class="case case0"><div class="fila"><span>Visits from search</span><b>100</b></div><div class="regla" aria-hidden="true"><i style="--v:100.000%"></i></div>
+<div class="fila"><span>Subsequent subscriptions</span><b>2</b></div><div class="regla" aria-hidden="true"><i style="--v:2.000%"></i></div>
+<p class="saldo">Subsequent subscriptions · 2%</p></div>
+<div class="case case1"><div class="fila"><span>Visits from search</span><b>100</b></div><div class="regla" aria-hidden="true"><i style="--v:100.000%"></i></div>
+<div class="fila"><span>Subsequent subscriptions</span><b>18</b></div><div class="regla" aria-hidden="true"><i style="--v:18.000%"></i></div>
+<p class="saldo">Subsequent subscriptions · 18%</p></div>
+</fieldset>
+<p class="source">5Sigmas illustration · hypothetical figures</p></div>
