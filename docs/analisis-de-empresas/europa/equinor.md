@@ -4,7 +4,7 @@ seo_title: Equinor · ¿De quién son los 130 millones de dólares?
 description: Equinor atribuye valor a la IA en mantenimiento, pozos y sísmica. El caso de Johan Sverdrup permite separar el ahorro de los socios y la parte del operador.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,6 +55,34 @@ La exploración y producción en Noruega aportó 23.800 millones de dólares de 
 
 Este peso explica el interés por mantener disponibles las instalaciones en la plataforma continental noruega. La ambición expresada por la compañía es sostener hasta 2035 una producción en esa zona de alrededor de 1,2 millones de barriles equivalentes de petróleo al día, similar al nivel de 2020. Es una meta para esa región, con un horizonte de varios años. [Equinor, objetivo de producción y aplicaciones industriales](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million).
 
+### El año que corresponde a una intervención
+
+Una alerta del 29 de diciembre puede provocar una compra antes de cerrar las cuentas y evitar una parada en enero. En un registro de tesorería aparecerá primero un gasto. En el balance técnico de diciembre, el ingeniero puede anotar ya el valor esperado de la parada que intenta evitar. En enero el responsable del activo podrá informar de la producción efectiva. Los tres registros se refieren a la misma decisión y tienen fechas legítimamente distintas.
+
+Al comparar ejercicios conservaría el identificador de la intervención y dos columnas de valor. Una recogería la estimación congelada al aprobar el trabajo. La otra se actualizaría al conocer la duración efectiva, las facturas y el comportamiento del equipo. Si en enero se descubre que otro contrato ya cubría el transporte, se corrige el segundo importe. Mantener el primero permite juzgar qué información tenía la persona que autorizó el gasto. Sumar ambos convertiría una revisión en una segunda fuente de ahorro.
+
+Esta cuenta también permite reconocer el trabajo que se descartó a tiempo. Si dos aplicaciones independientes avisan sobre el mismo equipo, el primer aviso puede adelantar el diagnóstico y el segundo aumentar la confianza en la decisión. Pediría al operador una sola estimación por incidente y conservaría las dos contribuciones técnicas. Un inventario de productos que sumara la estimación de cada equipo de desarrollo podría duplicar el beneficio sin duplicar la producción.
+
+## Volver a la mañana en que se hizo el pronóstico
+
+En el mar del Norte hay una manera de ensayar la pregunta sin esperar a la siguiente avería. Equinor ofrece para investigación los [datos de Volve](https://www.equinor.com/energy/volve-data-sharing?source=post_page-----ef7dfed94077--------------------------------), un campo cuya explotación ya ha terminado. Disponer del desenlace permite corregir el pronóstico. También facilita que un dato posterior se cuele en la información con la que se intenta reproducir el pasado. Para un comprador de predicción importa mucho saber en qué fecha estaba disponible cada registro.
+
+Según acredita Equinor en [el anuncio de apertura de Volve](https://www.equinor.com/news/archive/14jun2018-disclosing-volve-data), la producción comenzó en febrero de 2008, alcanzó un máximo de 56.000 barriles diarios y sumó 63 millones de barriles de petróleo antes del cierre en 2016, liberando modelos estáticos, simulaciones dinámicas, registros de perforación en tiempo real e interpretaciones geofísicas. Para respetar qué sabía el ingeniero en la fecha de decisión, una prueba rigurosa bloquea cualquier archivo fechado después del corte elegido. Así evita que reinterpretaciones sísmicas posteriores o informes finales de cierre mejoren artificialmente las predicciones emitidas años antes.
+
+Validar un modelo petrolero exige separar explícitamente las dimensiones de pozo, campo y tiempo durante todo el experimento. Si el algoritmo agrupa varios pozos sin restricción temporal, aprovecha caídas de presión observadas en perforaciones posteriores para predecir el comportamiento de un pozo antiguo. Mezclar periodos oculta además paradas programadas de la plataforma autoelevable o cuellos de botella en superficie que nada tienen que ver con el yacimiento. Un esquema limpio entrena hasta una fecha fija, proyecta caudales por pozo individual y comprueba después si la suma respeta la capacidad del campo.
+
+Un ejemplo sería una revisión del modelo geológico que use datos de un pozo recién perforado. El archivo puede describir una formación que ya estaba allí diez años antes. Si al reconstruir una decisión tomada entonces le damos al equipo la versión más reciente, le regalamos el resultado de una inversión posterior. Guardaría una copia fechada del material descargado del [catálogo de Equinor](https://www.equinor.com/energy/data-sharing) y anotaría para cada variable la primera versión que pudo consultar el ingeniero.
+
+Imaginemos una intervención operativa en un pozo productor concreto de Volve cuando un modelo alerta de un avance inminente de agua. Ante ese aviso, el ingeniero estrangula la válvula de cabeza o programa un reacondicionamiento mecánico esa misma semana para frenar el corte de agua. La maniobra altera el régimen de presiones y cambia la pendiente de la serie histórica justo después de la alerta. Al revisar el gráfico meses más tarde, el cambio parece confirmar la advertencia del modelo, aunque resulta imposible cuantificar un solo barril incremental sin conocer qué habría ocurrido sin actuar.
+
+La dificultad aumenta si la plataforma tiene un límite común de tratamiento. Una intervención puede mejorar el caudal del pozo estudiado y obligar a reducir la producción de otro. Si los dos campos de la hoja de cálculo pertenecen a equipos distintos, cada responsable puede explicar bien su resultado y el grupo seguir sin saber cuánto ganó. Comprobaría los barriles entregados por la instalación, la proporción de agua y las restricciones que estaban activas en las mismas horas.
+
+Para publicar una evaluación creíble, el equipo investigador debería difundir series diarias inmutables de presión en cabeza, apertura de estrangulador, corte de agua y relación gas-petróleo con sello exacto de registro. Junto a esas curvas conviene publicar una bitácora sincronizada de cada reacondicionamiento, estimulación ácida, parada de plataforma o variación en pozos inyectores vecinos. Cada predicción debería medirse frente a una curva de declinación simple trazada en la misma fecha de corte, evaluando el error medio por pozo en barriles diarios a treinta y noventa días sin reajustar parámetros.
+
+### Qué error merece una segunda revisión
+
+Una desviación de cien barriles diarios tiene una interpretación distinta si la decisión era reservar capacidad para el mes siguiente o si se trataba de adelantar una intervención ya contratada. En el primer caso preguntaría si se pagó por espacio que quedó libre. En el segundo, si se podía mover la cita y a qué coste. En ambos guardaría también los pronósticos que nadie utilizó. De otro modo, la evaluación heredaría la capacidad del equipo para reconocer y descartar malas recomendaciones.
+
 ## Cuánto vale recibir un aviso a tiempo
 
 Equinor comunicó que vigila más de 700 máquinas rotativas con 24.000 sensores repartidos entre sus instalaciones. Atribuyó al mantenimiento predictivo 120 millones de dólares de valor desde 2020. El periodo es decisivo. Dividir esos 120 millones acumulados entre los 130 millones de un solo ejercicio daría una supuesta cuota anual del mantenimiento que la fuente no publica. [Equinor, alcance y valor del seguimiento de equipos](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million).
@@ -71,6 +99,28 @@ Para evaluar ese tiempo pediría cuatro marcas en cada incidencia. Cuándo apare
 
 Con esos supuestos, el punto de equilibrio económico está en una reducción de ocho puntos porcentuales de probabilidad. El cálculo solo compara costes dentro de opciones que el equipo técnico ya considera admisibles. Las obligaciones de seguridad y las restricciones ambientales delimitan primero qué actuaciones se pueden contemplar. En una revisión histórica habría que distinguir además el volumen que se recupera más adelante de la producción que se pierde de forma definitiva.
 
+## Diez días a bordo del Scandi Arctic
+
+En septiembre de 2012, cuando la compañía aún se llamaba Statoil, publicó un caso que sirve de referencia para interpretar lo que significa intervenir a distancia. La operación precede en más de una década al cálculo de los 130 millones de dólares. Precisamente por eso permite preguntar qué parte del trabajo podía hacerse ya con ingeniería convencional y qué decisión nueva habilita un modelo.
+
+En [Åsgard](https://www.equinor.com/news/archive/2012/09/13/13Sephottap) el equipo realizó a distancia una conexión a una tubería en servicio a 265 metros de profundidad. El gas siguió circulando. El parte de la empresa sitúa el éxito de la operación después de diez días de trabajo en el campo a bordo del Scandi Arctic. En la misma semana podía haberse preservado el flujo y haberse incurrido en el coste completo del barco. Los dos registros serían compatibles.
+
+La [cartera de robótica de Equinor](https://www.equinor.com/energy/drones-and-robots) incluye inspección y trabajos submarinos. Un vehículo disponible en el campo podría resolver una duda sobre el estado de un componente sin esperar a movilizar un buque. Otra cosa es que la inspección confirme que hace falta una reparación pesada. En ese caso ganaría valor la antelación con que se pide el equipo adecuado, incluso si al cierre del ejercicio aparecen los mismos días de navegación.
+
+La orientación regulatoria externa también distingue entre detectar un problema y contener sus consecuencias operativas. Según [la norma de barreras de Havtil](https://www.havtil.no/en/regulations/all-acts/the-management-regulations3/II/5/?expandGuideline=true&hideParagraph=false), el operador debe mantener barreras independientes capaces de identificar condiciones que originen fallos, reducir la probabilidad de que escalen y limitar daños posibles durante toda la vida útil de la instalación. Un sensor predictivo o un dron de inspección únicamente cubren la primera función de alerta temprana. Para cumplir los requisitos de desempeño, los elementos técnicos, operativos y organizativos deben permanecer listos para actuar antes de liberar apoyo naval.
+
+Convertir una intervención remota en jornadas de barco ahorradas depende de la coordinación previa de recursos. Conforme a [la regla de planificación de Havtil](https://www.havtil.no/en/regulations/all-acts/the-management-regulations3/IV/12/), la parte responsable debe alinear los planes de mantenimiento y operaciones con objetivos de seguridad y medio ambiente, poniendo a disposición del proyecto la infraestructura, el personal y la información necesarios. Cuando un aviso de diagnóstico llega con la campaña ya cerrada, los repuestos asignados y las tripulaciones comprometidas, reorganizar el calendario exige revisar la coordinación completa entre equipos antes de cancelar cualquier salida al mar.
+
+## Qué permite cancelar el contrato
+
+Tomemos una campaña ficticia de diez días a 80.000 dólares diarios y una inspección alternativa que cuesta 35.000. El equipo cree que terminará dos días antes. Si puede devolver el barco al final del octavo día sin penalización, evita pagar 160.000 dólares. El coste total de la opción nueva asciende a 675.000 y la ventaja a 125.000. Supongo que el resto de la campaña, la producción y la seguridad del trabajo permanecen iguales.
+
+{{ include_html("snippets/analisis-de-empresas/europa/equinor/decision.html", anim_shell="on") }}
+
+Con diez días mínimos de alquiler, la factura del buque sigue siendo de 800.000 dólares y hay que pagar además la inspección. Un director de operaciones puede tener motivos para celebrar los dos días libres. Quizá consiga inspeccionar otro activo antes de que empeore el tiempo. En ese supuesto iría al presupuesto de la segunda campaña para buscar el pedido realmente cancelado. Si ese pedido se mantiene, el beneficio debería explicarse por un adelanto del servicio o por una reducción del riesgo.
+
+Hay una prueba documental especialmente útil. Pediría la primera oferta del armador, la fecha límite para acortar el alquiler y el registro en el que el responsable de la campaña pidió cambiarlo. Una alerta recibida el martes y leída el jueves puede ser técnicamente excelente y llegar tarde para una cancelación que vencía el miércoles. Entre la hora de generación del aviso y la de la decisión está una parte del retorno que depende de la organización.
+
 ## Una alternativa en el fondo del mar
 
 La tercera fase de Johan Sverdrup permite seguir el dinero con más detalle. El 1 de julio de 2025 los socios anunciaron una inversión de 13.000 millones de coronas noruegas. El diseño contemplaba dos estructuras submarinas nuevas conectadas a infraestructura existente y ocho pozos, siete de producción y uno de inyección de agua. La previsión inicial situaba el arranque en el cuarto trimestre de 2027 y el aumento del volumen recuperable entre 40 y 50 millones de barriles equivalentes. [Equinor, decisión de inversión y desglose de la fase 3](https://www.equinor.com/news/20250701-developing-johan-sverdrup).
@@ -82,6 +132,18 @@ Meses después, al explicar el uso de IA en planificación, Equinor indicó que 
 Equinor Energy figura como operadora con un 42,6267 % del proyecto. Si los 12 millones se repartiesen exactamente según las participaciones publicadas, le corresponderían unos 5,12 millones de dólares. Es un ejercicio proporcional de 5Sigmas. El contrato, la naturaleza del coste y el momento de reconocimiento determinarían la cifra real. Tampoco se puede trasladar ese porcentaje al resto de los activos donde Equinor utiliza IA. [Participaciones del proyecto](https://www.equinor.com/news/20250701-developing-johan-sverdrup).
 
 Para comprobar el ahorro de diseño pediría el presupuesto de la alternativa anterior, la fecha en que aún podía ejecutarse y los costes de ingeniería de la nueva solución. Compararía ambos planes con el mismo volumen recuperable y el mismo calendario. Un diseño más barato que retrase el primer barril tendría un coste financiero que la comparación de presupuestos por sí sola dejaría fuera.
+
+## Cuándo merece la pena abandonar un objetivo
+
+La [autoridad noruega de recursos marinos](https://www.sodir.no/4afdc9/globalassets/1-sodir/regelverk/forskrifter/en/guidelines-seismic-surveys.pdf#page=6) describe la adquisición de datos sísmicos que permite cartografiar el subsuelo. Una interpretación más rápida puede cambiar la lista de objetivos que llega a la reunión de inversión. Para medir ese efecto guardaría las dos listas, el presupuesto que competía por ellas y los motivos de descarte. También identificaría los objetivos que ningún equipo iba a perforar con independencia del resultado. Su coste teórico puede ser enorme y su eliminación no liberar un solo dólar.
+
+La [revisión de tecnologías de exploración del organismo noruego](https://www.sodir.no/en/whats-new/publications/reports/resource-report/resource-report-2018/chapter-6/) sitúa la interpretación junto a otros avances en la evaluación geológica. Una nueva imagen puede desplazar un pozo, cambiar su profundidad propuesta o llevar a pedir más información. En los dos primeros casos el gasto de perforación se mantiene en el plan con otro diseño. En el tercero la decisión se aplaza y aparece un coste adicional de estudio. Ninguna de las tres salidas equivale a cancelar el presupuesto entero.
+
+Supongamos que un consorcio podía comprometer 40 millones de dólares para perforar y, tras gastar tres en un estudio adicional, renuncia a hacerlo. Si el contrato se podía cancelar sin penalización, la diferencia inmediata de caja sería de 37 millones. Para un socio al 25 % que asumiera gastos y ahorros en esa proporción serían 9,25 millones. Es una cuenta de desembolsos. Para hablar de valor económico todavía hay que estimar a qué posibilidad de descubrimiento se ha renunciado.
+
+Para comprobar la importancia de esa renuncia, supongamos que el valor actualizado de los ingresos menos los costes posteriores al descubrimiento era de 200 millones en caso de éxito y cero en caso de fracaso. Una probabilidad de éxito del 20 % igualaría los 40 millones que costaba perforar. Una vez pagado el estudio, los tres millones están gastados en ambas alternativas. Influirían al decidir si comprar el estudio antes de recibirlo y desaparecerían al comparar las opciones de perforar o abandonar después de leerlo.
+
+El caso incómodo es el de los descartes. Los pozos perforados acaban ofreciendo información física. Muchos de los descartados nunca la ofrecerán. Revisaría por separado los bloques que volvieron a estudiarse, las áreas colindantes que aportaron nueva información y los proyectos que quedaron pendientes por un recorte general de capital. Un aumento del porcentaje de aciertos entre los pozos elegidos puede convivir con una cartera más pequeña y con oportunidades valiosas que se quedaron fuera.
 
 ## Cuando la unidad son kilómetros cuadrados
 

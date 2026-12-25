@@ -4,7 +4,7 @@ seo_title: BNP Paribas and AI · Five days off a mortgage application
 description: What Doc Factory checks in France and how to distinguish half an hour of adviser work from five fewer days spent waiting for a mortgage.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -46,6 +46,16 @@ In the third quarter of 2026, Commercial & Personal Banking in France reported �
 
 These figures include private banking on the presentation basis the group sets out. The bank subsequently allocates part of the private banking result when reporting divisional pre-tax income. Even the French figure covers far more than straightforward mortgages. I would use the €655 million to understand the scale of the operation. For the project itself I would ask how much it costs a branch to complete an eligible application.
 
+### When half an hour turns into an available appointment
+
+If eight advisers each save half an hour, the regional manager can count four hours of capacity. Turning that time into appointments depends on when it becomes available. Eight consecutive slots at a shared processing desk allow the team to reorganise the morning queue. Eight gaps between meetings in eight branches may end up being used to answer outstanding emails. Service could improve in either case, even if only the former lets the team take applications from another branch that day.
+
+I would compare the schedule already in place when the application arrived with the work actually completed that day. A branch might bring forward a job booked for tomorrow, cover an absence or finish early. Only in the last case would I expect an immediate reduction in overtime. In the first two I would follow the queue into the next day, when the change should leave an appointment free or reduce a delay.
+
+A branch comparison needs the hourly arrival rate. If the branch introducing the tool receives applications before lunch and the reference branch gets them late in the afternoon, the programme could get credit for eliminating an overnight wait. I would match files received at the same local time on the same weekday with a similar existing workload. I would also retain local public holidays and actual availability of the team that has to approve exceptions.
+
+Friday illustrates the problem. If reviews close at five, finishing at 4.50 instead of 5.20 may bring the answer forward to Friday. Where the late review would have waited until Monday, the family gains a whole weekend from a thirty-minute difference. At eleven in the morning the very same gain might barely register. To understand the average I would ask what share of applications moved across each cut-off time.
+
 ## Four documents and two versions of the same number
 
 According to Perrigault, the rollout began in November 2024 across metropolitan France and included Hello bank! and private banking. The initial application covered basic mortgages. It excluded more complex transactions such as bridging loans and financing for real estate partnerships. The bank integrated its own Doc Factory tool into the application advisers already used to prepare a loan. [BNP Paribas, scope and operation of Doc Factory](https://group.bnpparibas/en/newsroom/news/ai-at-bnp-paribas-3-using-artificial-intelligence-to-speed-up-granting-of-mortgage-loans).
@@ -55,6 +65,22 @@ Document processing extracts information from supporting records and compares it
 {{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/nomina.html", anim_shell="on") }}
 
 In the March example, €2,700 can be a perfect reading of the document and a poor representation of a regular salary of €2,400. If the software replaces one amount with the other without explaining the period or the nature of the difference, the adviser loses a useful clue. I would prefer a view that preserves both amounts, the source document and the month each covers. This example illustrates a consistency check. The interview describes document assistance and leaves credit assessment outside the automation metrics it reports.
+
+## A December bonus on a January payslip
+
+Imagine an applicant submitting the first payslip of the year and a statement showing payment of the previous year’s final bonus. A reader can copy the amount correctly from both documents yet leave the adviser with two income entries for a single payment. A second reader might flag the different months and send a perfectly explicable file for review. The difficulty lies in establishing what each date represents.
+
+I would keep separate fields for the earning period, the date the document was issued and the date the funds arrived. A bonus may cover several months of work. The payment shown by the bank may include regular salary and reflect deductions. Looking for two identical amounts would miss some genuine matches. Accepting any similar amount could match the payslip with a different transfer from the same employer.
+
+[BNP Paribas’ fixed-rate mortgage information](https://mabanque.bnpparibas/fr/emprunter/credits-immobiliers/pret-immobilier-taux-fixe) mentions the last three statements from each bank when the customer holds accounts elsewhere. A quality assessment could separate applications where the bank has a history for its own account from those arriving with several external PDFs. The difficulty of reconstructing income changes even when the applicant, employer and salary remain the same.
+
+The [European Banking Authority’s report on loan origination](https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/Guidelines%20on%20loan%20origination%20and%20monitoring/884283/EBA%20GL%202020%2006%20Final%20Report%20on%20GL%20on%20loan%20origination%20and%20monitoring.pdf#page=35) addresses repayment capacity. That question remains open after document processing ends. The adviser in our example might conclude that the bonus was paid once and may never recur. The system would have matched the records correctly even if the bank subsequently used a lower amount in its assessment of recurring income.
+
+The [EBA guidelines on origination and monitoring](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/credit-risk/guidelines-loan-origination-and-monitoring?version=2020) place that check within the life of the loan. When reviewing a decision months later an analyst will need to establish which income was evidenced, what share was considered stable and when that judgement changed. Overwriting the original value during correction makes a reading error indistinguishable from a later risk assessment. I would make the two decisions separately identifiable in the case review.
+
+It also matters what someone who spots an error can do about it. The [French data protection authority’s recommendation on creditworthiness assessments](https://www.cnil.fr/sites/default/files/2026-05/recommandation_octroi_de_credit.pdf#page=10) examines human intervention in automated decisions. BNP Paribas’ description of document reading leaves a separate question open. If someone finds an error, can they correct it before another team makes a decision based on the previous version?
+
+I would follow one correction from the branch to the document the customer receives. I would check the version the adviser saw on screen, the one used by the risk team and the one retained when the offer was issued. If the first two agree but the third restores the old entry, the incident occurs after every reading check has passed. Closing the case as soon as the screen is corrected would miss the second round of work.
 
 ## Three percentages that look remarkably alike
 
@@ -73,6 +99,30 @@ Perrigault cited an average of eleven days to issue a digital offer. He also sai
 Eleven days describes an average for one stage. Five days describes a reduction in the journey and three days was an ambition for a subset of transactions. Subtracting five and three from eleven would produce a promise of three-day delivery that the bank never made in that interview. I would also hesitate to apply the March 2025 figures to all mortgages in 2026 without a fresh measurement of the same population.
 
 {{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/reenvios.html", anim_shell="on") }}
+
+## When does the two-hour clock start?
+
+In the [original French interview of March 2025](https://group.bnpparibas/newsroom/actualite/ai-at-bnp-paribas-3-accelerer-le-delai-doctroi-des-credits-immobiliers-grace-a-lintelligence-artificielle), the bank looked ahead to early 2026, when it expected to be able to issue around 20% of offers electronically, covering the simplest cases, without sending them through the back office. The date and the future tense matter. This was a target for one stage of the process. A later report may use a different population even when discussing the same customers and mortgage product.
+
+In December 2026, the banking group extended that digital push across its mobile channels for both its traditional branch network and its online bank. According to [the joint BNP Paribas and Hello bank announcement](https://group.bnpparibas/newsroom/communique-de-presse/bnp-paribas-et-hello-bank-accelerent-sur-leurs-applications-mobiles), applicants simulate their financing inside the mobile app, receive a tailored interest rate, and finalize the application with an advisor remotely or in branch. For the simplest thirty percent of loan applications, the formal offer becomes available in under two hours, though that stopwatch strictly measures the narrow window following credit approval.
+
+It is tempting to subtract twenty from thirty and report a ten-point gain. Doing that properly would require knowing how many applications turned into offers and how many of those offers bypassed the back office. A response in under two hours could also have passed through a very fast team. The observed duration leaves the route through the bank open to investigation.
+
+The buyer’s calendar includes other milestones. [BNP Paribas’ guide to the offer terms](https://mabanque.bnpparibas/fr/emprunter/credits-immobiliers/reglementation-du-pret-immobilier) describes a ten-day reflection period from receipt. In its [steps for buying a home](https://mabanque.bnpparibas/fr/emprunter/credits-immobiliers/votre-projet-immobilier-etape-par-etape) the bank also asks for the notary’s request for funds at least five days before signing. These intervals refer to different events. Adding them to an internal average without the actual dates could count some days twice.
+
+Consider a signing date that depends on two conditions. All the banking paperwork must be ready and the seller must be able to hand over the home. In this example the first condition is satisfied on day 30 under the old process and day 25 under the new one. Both dates already include all relevant waiting periods for the bank and buyer. We count elapsed days from application and assume all other formalities are complete.
+
+{{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/decision.html", anim_shell="on") }}
+
+If the seller can hand over the property on day 27, signing moves from day 30 to day 27. The five-day internal improvement becomes three days for the customer. The other two days provide a buffer against delays. If the seller can hand over the property only on day 35, the buffer grows and signing stays put. Asking customers how much sooner they received the keys could miss an improvement that saved them from negotiating an extension.
+
+Available appointments are not continuous either. A file arriving on Tuesday before bookings close might keep a Friday appointment. One arriving on Wednesday could have to wait until the following week. To measure that jump I would ask for the first date requested, the first available date and the one chosen. A family might prefer to wait until the end of a tenancy even though the bank is ready.
+
+### Whose workload has fallen?
+
+Customers who have to scan a document again also spend time on the loan. I would track additional requests, which documents recur and how often an applicant has to move from the app to a phone call or visit. If files look cleaner when they reach advisers because the system returns difficult ones to customers before registering them, branch productivity can rise while the total effort required to obtain an offer grows.
+
+I would start at the first identifiable submission of documents, even if the buyer later withdraws. I would separate cases where the property, requested amount or number of applicants changes. Repeating a calculation at the family’s request means something different from repeating it because the bank lost the correction to the bonus. That classification changes both the cost per application and how we interpret withdrawals.
 
 ## The test I would run on returned files
 

@@ -4,7 +4,7 @@ seo_title: Atlas Copco · ¿Cuánto cuesta el aire al final de la línea?
 description: Atlas Copco ofrece predicción por suscripción para coordinar compresores. Cómo medir el ahorro por metro cúbico sin perder presión en la última herramienta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,6 +55,14 @@ Compressor Technique, el área que incluye los sistemas de aire comprimido, regi
 
 Esas cifras ayudan a entender por qué interesa ofrecer un servicio que acompañe al equipo durante años. Para calcular qué parte del negocio procede del paquete S harían falta datos más concretos. Cuántos controladores vendidos admiten esas funciones, cuántos clientes activan la suscripción y cuántos la renuevan tras observar un año de consumo. Las ventas de la división incluyen el resto de equipos y servicios.
 
+### La renovación vista desde el fabricante
+
+En los 77.140 millones de coronas del área conviven clientes que acaban de comprar equipos y propietarios que llevan años explotándolos. Para estimar el negocio de la predicción empezaría por una cifra que se mide en salas. Dos clientes con diez compresores cada uno podrían tener, respectivamente, una instalación centralizada y diez talleres independientes. En la primera hay decisiones de reparto de carga entre máquinas que en la segunda quizá nunca se presenten. Usar el número de compresores como mercado potencial daría el mismo resultado para ambos.
+
+Tomaría las salas que recibieron una oferta del paquete S en el mismo trimestre y seguiría cuántas lo probaron, cuántas pagaron la primera cuota y cuántas renovaron cuando pudieron elegir. Separaría los contratos que incluyen la predicción en una tarifa de mantenimiento. Si el precio de ese contrato apenas varía al retirar la función, atribuir el importe completo al modelo inflaría el ingreso asociado. El diferencial entre dos propuestas de servicio comparables ofrece una pista más precisa.
+
+También pediría las horas de asistencia por sala. La puesta en marcha puede requerir identificar medidores, reconciliar señales y reconstruir los horarios de producción con el cliente. Ese esfuerzo inicial se recupera con sucesivas renovaciones solo si los cambios posteriores se pueden atender con menos trabajo. Una planta que reorganiza sus líneas cada temporada podría renovar satisfecha y consumir todos los años tantas horas del especialista como durante la instalación. El margen recurrente del proveedor dependería entonces de una variable que el ahorro eléctrico del cliente no revela.
+
 ## Qué decide el controlador y qué añade la predicción
 
 Una sala puede tener varias máquinas capaces de atender el mismo pico. La demanda total es solo una parte del problema. Hay que decidir cuáles estarán encendidas y cómo repartir el trabajo. Según Atlas Copco, el controlador coordina equipos para reducir el tiempo que las unidades de velocidad fija funcionan descargadas, mantener las unidades de velocidad variable cerca de una zona eficiente y evitar que los turbocompresores tengan que expulsar aire sobrante. [Descripción técnica del Optimizer 4.0 (S)](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=53).
@@ -64,6 +72,22 @@ El fabricante atribuye al paquete S la capacidad de anticipar tanto la demanda f
 {{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/turno.html", anim_shell="on") }}
 
 Volvamos a las seis de la mañana. Un sistema que conoce el horario puede anticipar la puesta en marcha de la línea todos los lunes. Si el primer pedido se retrasa, esa regla sencilla arranca máquinas antes de tiempo. Un sistema predictivo tendría que demostrar que reconoce la diferencia con suficiente antelación. El rival más informativo para esa prueba sería el controlador central que la planta ya utiliza, con sus horarios ajustados por el equipo de mantenimiento.
+
+## Lo que ve el sensor durante los primeros segundos
+
+Dos gráficas de presión pueden contar historias distintas sobre un mismo incidente. La primera la dibuja el sensor del depósito. La segunda corresponde al extremo de una derivación que alimenta varias herramientas. Si la presión cae a la vez en los dos puntos al empezar el turno, tiene sentido preguntar qué máquina debería haber arrancado antes. Si solo cae en el segundo, habría que averiguar qué ocurre en los metros de tubería que separan las dos lecturas.
+
+Reconstruir ese fallo segundo a segundo exige distinguir entre una caída local y una falta real de capacidad. En el segundo cero, una válvula intermitente abre o un filtro sucio estrangula el paso, hundiendo la presión aguas abajo mientras la sala conserva caudal sobrante. Al segundo siguiente, si la regulación interpreta ese descenso puntual como déficit global, ordena arrancar una unidad fija en espera. Pasados unos segundos, el pulso termina o la red se equilibra, y el compresor recién activado descarga sin poder detenerse al instante, consumiendo energía en vacío.
+
+Un depósito da tiempo para decidir. Durante un pico breve, la planta puede extraer aire que ya estaba comprimido. Cuando el consumo vuelve a su nivel habitual, la capacidad libre permite reponerlo. La [ficha del Departamento de Energía estadounidense sobre almacenamiento](https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air9.pdf#page=1) explica por qué importa la diferencia de presión disponible. Dos depósitos de idéntico volumen tendrían distinta utilidad para la herramienta si uno se aproxima mucho antes a la presión por debajo de la cual la pieza sale defectuosa.
+
+La secuencia cambia con un segundo pico. Si llega antes de que se recupere el depósito, la decisión adecuada al inicio del turno puede resultar equivocada seis minutos después. Un calendario de producción que anticipe dos lotes seguidos podría ayudar. Para averiguarlo guardaría junto a cada previsión la reserva de aire disponible cuando se hizo, el tiempo que faltaba para el siguiente lote y la hora a la que finalmente empezó. Un cambio de programa a última hora también puede explicar un arranque innecesario.
+
+La [guía del Optimizer](https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/compressor-technique-service/documents/optimization/Optimizer%204.0%20sales%20leaflet%20EN%20Antwerp%202936%200740%2001.pdf#page=5) describe cómo se coordinan máquinas con distintas formas de regular el caudal. Para juzgar la elección en esos seis minutos interesa saber cuánto tardaba cada unidad disponible en aportar aire, qué consumo mantuvo al quedar descargada y cuántas veces cambió de estado. Un parte que solo diga qué compresores estuvieron encendidos permite reconstruir las horas de uso. Se pierde la secuencia que habría que comparar con la previsión.
+
+Los [ensayos de verificación del CAGI](https://www.cagi.org/performance-verification) proporcionan una referencia externa sobre las prestaciones declaradas del equipo en condiciones de prueba. Imaginemos que las dos máquinas disponibles cumplen esas especificaciones. Una arranca a menudo y pasa buena parte del turno descargada. La otra trabaja de forma estable. El comprador puede acertar al comparar las fichas de rendimiento y equivocarse al estimar el gasto anual si presupone que ambas pasarán las mismas horas en el punto de ensayo.
+
+Para pasar de la ficha a la fábrica, Atlas Copco ofrece [auditorías AIRScan](https://ebooks.atlascopco.com/story/atlas-copco-company-and-product-portfolio/page/13) y [seguimiento con SMARTLINK](https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/compressor-technique-service/documents/SMARTLINK_brochure_EN_05_spreads.pdf#page=2). Pediría un fragmento de datos antes de pactar la prueba. Si las lecturas llegan agregadas por minuto y el defecto se produce durante tres segundos, una serie impecable de promedios puede resultar compatible con una caja entera de piezas rechazadas. La hora del rechazo también merece revisión. En una línea con inspección al final del proceso, la pieza puede llegar al control bastante después de la caída de presión.
 
 ## La factura puede bajar mientras el aire se encarece
 
@@ -75,6 +99,22 @@ Para que el cociente resulte comparable mediría el volumen en el mismo punto y 
 
 La presión requiere una comprobación separada. Un promedio estable durante ocho horas puede ocultar varios segundos de caída en el primer pico de demanda. Pediría la presión mínima y el tiempo por debajo de lo acordado en los puntos más exigentes de la línea. Compararía el consumo únicamente entre periodos que permitan prestar el mismo servicio.
 
+## Qué cambió en las plantas de Arlington y Milford
+
+La [guía de energía de RTX](https://betterbuildingssolutioncenter.energy.gov/sites/default/files/tools/4519539_RTX%20Energy%20BMP%20Guidebook_Interactive_10-2022.pdf#page=51) dedica una parte del análisis del aire comprimido a los usos que se pueden eliminar. Es una comprobación incómoda para quien vende un controlador. Si el responsable de carrocería sustituye una herramienta neumática, puede desaparecer precisamente el pico de consumo para el que resultaba más útil disponer de una previsión. El mejor momento para negociar el precio de la suscripción sería después de conocer el nuevo perfil de demanda.
+
+En la [planta de General Motors en Arlington](https://betterbuildingssolutioncenter.energy.gov/showcase-projects/general-motors-compressed-air-system-optimization-arlington-assembly-plant/printpdf) se encendía regularmente un compresor cuando ya había aire suficiente. Sobraba caudal y se venteaba. La empresa describe una instalación con más de 9.000 caballos de potencia y un contrato de rendimiento energético que incluía mejoras en los controles y reducción de fugas. También cuenta que en carrocería se fueron introduciendo herramientas eléctricas. El responsable de la sala y el de la línea tenían dos maneras distintas de reducir la lectura del mismo contador.
+
+General Motors presenta una reducción potencial del 50 % en la generación de aire si se ejecutaran todos los proyectos contemplados. Su equivalencia estimada en la electricidad anual del centro es del 1,8 %. Los dos porcentajes pertenecen a la misma propuesta. La distancia entre ellos explica por qué importa tanto conocer la frontera del cálculo. Atribuir la primera cifra al consumo eléctrico de toda la planta multiplicaría varias veces el beneficio anunciado incluso antes de discutir qué parte aporta el control.
+
+Hay otra cuenta pendiente en la línea. La herramienta eléctrica consume energía que antes se registraba en la sala de compresores y que ahora puede aparecer en un cuadro distinto. Tomaría el número de carrocerías que han completado la misma operación y sumaría la electricidad de los dos circuitos. Conservaría además los minutos de parada por cambio de herramienta. Así se puede investigar si la reducción que celebra un departamento ha llegado también a la factura y al ritmo de entrega del conjunto.
+
+En la [fábrica de vidrio de Saint-Gobain en Milford](https://betterbuildingssolutioncenter.energy.gov/showcase-projects/saint-gobain-corporation-milford-compressed-air-system-improvement), el aire comprimido absorbía alrededor de un tercio de la electricidad del centro. Allí la modificación alcanzó al secado del aire y al agua de refrigeración. La planta explica que los nuevos secadores aprovechaban el calor de compresión y que una torre permitió recircular el agua. El proyecto también perseguía evitar alquileres temporales de compresores gracias a la capacidad de respaldo instalada. El ahorro posible incluye partidas que ni siquiera aparecen en el contador eléctrico.
+
+Separaría el alquiler con una comprobación sencilla. Buscaría los contratos del año anterior, la avería o la revisión que motivó cada pedido y la capacidad que quedó libre una vez terminada la obra. Si una máquina de reserva cubre ahora la parada anual, el propietario podría dejar de pagar el alquiler aunque cancelara su suscripción mañana. Esa diferencia pertenece a la inversión en redundancia. Para reconocer un beneficio adicional a la predicción tendría que encontrar otra intervención en la que el aviso cambiara de verdad la necesidad de alquilar.
+
+Los dos proyectos ofrecen una prueba para cualquier propuesta comercial que llegue con resultados de otras fábricas. Pediría dos curvas de demanda del cliente, una anterior a las obras y otra posterior, con las fechas de entrada en servicio de los equipos nuevos. Conservaría la primera para juzgar el proyecto de inversión completo. Utilizaría la segunda al decidir qué valor adicional ofrece el servicio recurrente. Comparar la cuota de hoy con el despilfarro de una instalación que ya se ha desmontado hace muy fácil justificar cualquier precio.
+
 ## Qué justificaría renovar la suscripción
 
 Imaginemos ahora dos periodos comparables de 10.000 metros cúbicos por turno. En uno el consumo es de 1.000 kWh y en el otro de 930. La diferencia es de 70 kWh por turno. Con 500 turnos al año y un precio supuesto de 0,12 euros por kWh, el ahorro bruto sería de 4.200 euros. Si los costes adicionales anuales de sensores, comunicaciones y mantenimiento fueran de 1.200 euros, quedarían 3.000 para pagar la suscripción antes de agotar el ahorro.
@@ -84,6 +124,22 @@ Imaginemos ahora dos periodos comparables de 10.000 metros cúbicos por turno. E
 El ejemplo utiliza euros para una fábrica hipotética y coronas suecas para las cuentas del fabricante. Ningún importe de la simulación es una tarifa de Atlas Copco. Con 250 turnos en lugar de 500, manteniendo el resto de supuestos, el margen para pagar la licencia bajaría a 900 euros. El número de horas de utilización puede decidir la compra incluso con la misma mejora técnica por turno.
 
 Diseñaría una comparación por bloques de turnos similares. Dejaría constancia del tipo de producto, las máquinas disponibles, las reparaciones de fugas y los cambios de presión autorizados. Un técnico revisaría cada excepción. Si el mantenimiento corrige una fuga el mismo día que se activa el nuevo modelo, buscaría otro bloque de referencia antes de asignar el descenso de consumo al software.
+
+## El cuarto de hora que fija el coste de potencia
+
+Hasta aquí cada kWh valía lo mismo. Cambiemos de contrato y de fábrica para estudiar una decisión distinta. Supongamos que en una planta de mecanizado la compañía eléctrica cobra 0,10 euros por kWh y 15 euros por cada kW de la mayor potencia media registrada durante un cuarto de hora del mes. Mantendremos iguales todas las demás horas del mes y todas las operaciones del taller. Solo cambia el modo en que se prepara una noche de trabajo.
+
+Imaginemos una planta de mecanizado ficticia que paga diez céntimos de euro por kilovatio hora y quince euros mensuales por cada kilovatio de punta máxima. Durante un turno nocturno de baja carga, el modo de mínimo consumo apaga máquinas auxiliares hasta que cae la presión, gastando mil kilovatios hora en ocho horas pero provocando una punta de doscientos veinte kilovatios al arrancar dos compresores juntos. En cambio, el modo de mínima punta escalona los arranques y sostiene presión previa, elevando el consumo a mil cien kilovatios hora pero limitando el pico a ciento sesenta kilovatios.
+
+En el primer caso, los 1.000 kWh cuestan 100 euros. En el segundo, 110. Si el resto del mes queda por debajo de 160 kW, los arranques escalonados reducen en 60 kW la potencia facturada. Los 900 euros que se ahorran en ese concepto compensan los diez euros de energía adicional y dejan una diferencia favorable de 890 euros. Los dos importes comparables suman únicamente la energía de esa noche y la potencia de todo el mes.
+
+{{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/decision.html", anim_shell="on") }}
+
+Una prensa que alcanza 250 kW a mediodía cambia el desenlace sin tocar la sala de compresores. Ambas secuencias quedan por debajo de la punta, el término mensual permanece en 3.750 euros y el arranque escalonado cuesta diez euros más. También hay un intervalo intermedio. Con un máximo previo de 200 kW, solamente los últimos veinte del arranque simultáneo encarecen el mes. La ventaja final del escalonado se reduce a 290 euros.
+
+El dato que pediría al comprador es la serie de potencia del contador de entrada de la fábrica. Un proveedor que solo recibe datos de la sala puede conocer perfectamente el orden de arranque y seguir sin saber cuál de los tres importes corresponde a su servicio. A principios de mes tampoco conoce aún la punta que se alcanzará en las semanas restantes. Dejaría la ganancia como provisional hasta cerrar la factura, sin multiplicarla por el número de turnos.
+
+Desde el punto de vista de la planta, las tres noches han consumido los mismos 100 kWh adicionales al escalonar los arranques. Con un factor de emisión constante y positivo por kWh comprado, las emisiones asociadas a esa electricidad aumentan incluso en la variante que ahorra 890 euros. El [estándar de cadena de valor de GHG Protocol](https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613.pdf#page=111) distingue el inventario de emisiones de las reducciones calculadas frente a una alternativa y pide que las emisiones evitadas se presenten por separado. Esa distinción importa al volver a las cifras del fabricante.
 
 ## Un millón de toneladas y el calendario que falta
 

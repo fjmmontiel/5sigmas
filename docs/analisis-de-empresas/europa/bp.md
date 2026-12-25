@@ -4,7 +4,7 @@ seo_title: BP y PlantPulse · Cuándo una alerta evita una parada
 description: Qué detecta la IA de BP al leer historiales de equipos y cómo distinguir la fiabilidad de las instalaciones de las horas de parada realmente evitadas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -73,6 +73,12 @@ Dos equipos detenidos durante una hora pueden afectar a la producción de formas
 
 En el tercer trimestre de 2026 BP comunicó una fiabilidad del 95,3 %, frente al 92,4 % del segundo. En ambos trimestres la producción publicada redondeó a 2,2 millones de barriles equivalentes de petróleo al día. También informó de una disponibilidad de refino del 96,5 % en el tercer trimestre. [BP, resultados del tercer trimestre de 2026](https://www.bp.com/en-US/press-and-publications/press-releases/third-quarter-2026-results). La disponibilidad de las refinerías corresponde a otra actividad. Para relacionar la variación de fiabilidad con PlantPulse falta conocer los equipos cubiertos, el momento en que empezaron a usarlo y la parte de los aplazamientos que dependía de fallos que la herramienta podía anticipar.
 
+### La hora que desaparece del calendario
+
+Para reconstruir la fiabilidad tomaría el calendario aprobado antes de empezar el mes. Una intervención prevista para junio puede adelantarse a mayo después de una alerta. Si el responsable actualiza el programa de mayo y registra el trabajo como previsto, la pérdida por fallos imprevistos puede mejorar aunque la instalación siga parada las mismas horas entre los dos meses. Es una razón para guardar la primera versión del calendario y conciliarla con las horas físicas de producción al cerrar junio.
+
+El traslado puede seguir siendo rentable. Si el comprador acepta una entrega más tarde en mayo y en junio la instalación tiene comprometida toda su capacidad, elegir el mes adecuado protege un contrato. Para demostrarlo buscaría el compromiso comercial anterior al aviso, el coste de sustituir la entrega de junio y la factura real del cambio en mayo. En este ejemplo hipotético, contar solo las horas ocultaría precisamente la decisión que tenía valor.
+
 ## Tres usos de la IA que dejan pruebas distintas
 
 En la descripción de Burns, PlantPulse puede localizar un historial de bajo rendimiento repetido y señalar lagunas en los planes de mantenimiento. El primer resultado comprobable es documental. Quien recibe la alerta debería poder abrir las órdenes anteriores, identificar el equipo y confirmar que las entradas corresponden a episodios distintos. Tres apuntes sobre la misma reparación pueden parecer tres averías al resumir un historial.
@@ -80,6 +86,30 @@ En la descripción de Burns, PlantPulse puede localizar un historial de bajo ren
 La aplicación de inventario trabaja con una pregunta diferente. BP explica que normaliza las especificaciones de las válvulas y busca entre miles de componentes antes de realizar una nueva compra. La prueba útil aquí sería una solicitud de compra que cambió después de encontrar una pieza en existencias, junto con la validación del equipo responsable y la fecha en que la pieza estuvo disponible. Contaría también el transporte y el coste de dejar sin esa reserva al centro que la cedió. [BP, aplicaciones de mantenimiento y compras](https://www.bp.com/en-US/press-and-publications/us-featured-stories/how-ai-helps-unlock-value-in-the-gulf-of-america).
 
 La misma fuente describe una herramienta de planificación que puede analizar unas 1.400 trayectorias de perforación en dos días. BP sitúa en unas seis semanas el tiempo habitual que emplean los equipos en identificar la trayectoria idónea. Analizar alternativas e identificar y aprobar una trayectoria son etapas diferentes. Tomar los dos días como duración del proceso completo daría por terminadas comprobaciones que la publicación no cronometra. Y trasladar esa velocidad a PlantPulse mezclaría dos aplicaciones distintas.
+
+## Dos cifras de producción que no se pueden sumar
+
+Un comprador que quisiera valorar las alertas encontraría dos cifras de producción muy atractivas. En la [actualización estratégica de 2026](https://www.bp.com/api/files/6cqieuqhq4no/master/28I1F55n9you18NzxRPbk6/1efd74ecbcbcca649c179c93c54c4c4d/bp-strategy-and-outlook-2026-slides-script.pdf#page=28), BP explica cómo utiliza las presiones y temperaturas para estudiar ajustes de producción y sitúa en torno a 18.000 barriles equivalentes de petróleo al día la producción adicional que comenta en ese apartado. El volumen reúne decisiones de operación que van más allá de anticipar averías. Además, el barril equivalente permite expresar en una unidad común la energía de productos distintos.
+
+La [presentación de Palantir para el sector energético](https://www.palantir.com/offerings/energy) atribuye a Foundry una contribución de 30.000 barriles diarios de producción adicional en BP. La página describe un gemelo digital que permite estudiar de forma conjunta datos de los pozos y posibilidades de operación. El proveedor expresa el resultado en barriles diarios. La unidad que utiliza BP en su presentación y el periodo de la estimación merecen una comprobación antes de poner una cifra junto a la otra.
+
+La segunda cifra procede de quien vende la plataforma. Una relación comercial que abarca varios años puede incluir una instalación que también aparece en la primera estimación. Antes de calcular una diferencia preguntaría a ambos equipos qué activos entraron en cada corte, si el volumen corresponde a una media o a un día representativo y cómo trataron el gas. También pediría la primera fecha en que la mejora se incorporó al plan ordinario de producción.
+
+Por ejemplo, una restricción que se elimina en enero podría aparecer como una mejora frente al plan en el informe de febrero. Cuando la empresa prepara el presupuesto del año siguiente, puede contar ya con ese caudal. Sumar cada año la diferencia respecto al plan original y añadir después el crecimiento que muestra el nuevo presupuesto atribuiría más de una vez la misma mejora. El historial de versiones del plan tiene aquí tanto interés como el del modelo.
+
+En subsuelo y perforación, la empresa despliega herramientas distintas a la vigilancia de planta. Según [la entrevista al responsable de subsuelo](https://www.bp.com/press-and-publications/energy-in-focus-magazine/interview-with-svp-of-subsurface-ariel-flores), Ariel Flores explica que BP emplea computación de alto rendimiento para afinar modelos sísmicos y planifica pozos nuevos en días en vez de meses mediante inteligencia artificial. Además, la flota de perforación usa analítica para anticipar incidencias y gemelos digitales de árboles submarinos en el golfo de América para simplificar el mantenimiento. En esa área, BP atribuye a su alianza con Palantir la mejora del pronóstico de averías en equipos.
+
+En tierra, [bpx energy describe un proyecto con Palantir](https://www.bp.com/en-US/press-and-publications/us-featured-stories/bpx-energy-leverages-tech-to-boost-us-output) que reúne información de producción, modelos de ingeniería y datos financieros. También presenta PLX como un asistente de voz en pruebas para el personal de campo. Un resumen de tareas recibido al empezar la jornada podría acortar la preparación de una visita. Para medir ese efecto buscaría la hora de salida del técnico y el trabajo que pudo realizar, además del tiempo que tardó en consultar la lista.
+
+Un incremento de volumen tras una actuación técnica tampoco demuestra que la predicción de fallos haya causado esa ganancia. Cuando un equipo de campo responde a una alerta temprana, suele ejecutar varias maniobras simultáneas sobre el mismo activo. Puede ajustar presiones y temperaturas en tiempo casi real según [la estrategia de BP](https://www.bp.com/api/files/6cqieuqhq4no/master/28I1F55n9you18NzxRPbk6/1efd74ecbcbcca649c179c93c54c4c4d/bp-strategy-and-outlook-2026-slides-script.pdf#page=28), o conectar pozos nuevos cuya planificación se aceleró con modelos de subsuelo descritos en [la entrevista de subsuelo](https://www.bp.com/press-and-publications/energy-in-focus-magazine/interview-with-svp-of-subsurface-ariel-flores). Sumar barriles diarios totales después de intervenir confunde el efecto de abrir capacidad adicional con el ahorro aislado de evitar una rotura.
+
+El parte diario debería conciliar el volumen previsto al inicio del turno con el entregado. En una columna dejaría los pozos incorporados. En otra anotaría paradas y cambios de caudal de los que ya estaban activos. Aparte aparecerían las revisiones de medida. Cuando una corrección del contador modifica la serie histórica, se debe recalcular la comparación completa. De lo contrario el día del ajuste parece una mejora operativa que nunca ocurrió.
+
+### El margen de una hora recuperada
+
+Pensemos en una parada de un día que desplaza parte de la producción al mes siguiente. Si la instalación dispone entonces de capacidad libre y recupera todo el volumen, el efecto inmediato es cobrar más tarde y quizá hacerlo a otro precio. Si todos los días siguientes están ocupados hasta el abandono del campo, puede perderse producción de forma definitiva. Multiplicar los barriles del día por la cotización del crudo daría la misma respuesta para dos consecuencias económicas distintas.
+
+Al calcular el margen tendría en cuenta el coste variable de producir y transportar el volumen adicional y la parte que pertenece a los socios. Dejaría en otra cuenta el coste de adelantar una entrega contractual con inventario de otra procedencia. Una operación de compraventa puede proteger al cliente durante una avería y tener un coste para el grupo incluso si al terminar el trimestre la producción propia se ha recuperado por completo.
 
 ## El historial de la alerta que nadie atendió
 
@@ -90,6 +120,28 @@ Después enlazaría la alerta con la revisión de un especialista, la disponibil
 La lista de avisos solo muestra una parte de la historia. Revisaría también las interrupciones imprevistas que se produjeron sin alerta previa. Para compararlas con las anticipadas agruparía equipos con funciones y edades similares, en condiciones de uso comparables. Los responsables de la instalación conservarían sus procedimientos y sus decisiones de seguridad. Durante una evaluación inicial, el modelo podría producir recomendaciones registradas sin alterar el programa de trabajo.
 
 {{ include_html("snippets/analisis-de-empresas/europa/bp/balance.html", anim_shell="on") }}
+
+## Dos órdenes de trabajo para una sola ventana
+
+Evaluar la rentabilidad de adelantar una tarea exige separar el gasto directo del coste de oportunidad sobre recursos escasos en plataforma. Supongamos que el equipo dispone de una ventana de doce horas con grúa y técnicos antes de cerrar la parada del miércoles. Adelantar un cambio preventivo consume esa ventana y ocupa las camas limitadas a bordo. Si surge otra avería al mismo tiempo, el coste de oportunidad nace de la producción diferida y del fletamento adicional necesario al postergar esa segunda reparación hacia otra campaña.
+
+Antes de asignar valor a esa elección distinguiría las actuaciones entre las que realmente se puede escoger. La [documentación del regulador británico HSE sobre instalaciones marinas](https://www.hse.gov.uk/offshore/topics.htm) ofrece una referencia externa para formular las preguntas sobre integridad y gestión del trabajo. Sirve para examinar los supuestos de esta comparación. Los ejemplos de BP en el golfo de México tienen su propio marco de operación y requieren evidencia de cada instalación.
+
+Una de las [notas de inspección británicas](https://www.hse.gov.uk/offshore/assets/docs/is2-2025.pdf#page=6) incluye en el seguimiento las anomalías, modificaciones y revisiones atrasadas. Me interesaría en especial la edad del trabajo pendiente. Un sistema puede aumentar el porcentaje de avisos cerrados esta semana si elige muchas tareas cortas y deja esperando el trabajo difícil. Para analizarlo reconstruiría la lista al principio y al final del periodo, conservando las fechas originales de las tareas que se reprogramaron.
+
+Las competencias del personal y el control del trabajo determinan quién puede ejecutar con seguridad una tarea adelantada. Según [el marco marino del regulador](https://www.hse.gov.uk/offshore/topics.htm), los sistemas de gestión de seguridad dependen del permiso de trabajo, la supervisión, la competencia técnica y el liderazgo efectivo. En la práctica diaria, [las prácticas del programa KP3](https://www.hse.gov.uk/offshore/assets/docs/goodpracticelist.pdf#page=2) destacan reuniones completas de relevo al iniciar cada turno, formación estructurada en el puesto para técnicos de instrumentación y producción y un visor compartido entre tierra y mar con anulaciones activas.
+
+La [nota del Energy Institute sobre procedimientos críticos](https://www.energyinst.org/technical/publications/topics/human-and-organisational-factors/human-factors-briefing-note-no.-6-safety-critical-procedures) explica la importancia de instrucciones claras en trabajos difíciles o poco frecuentes. Si una alerta llega con la referencia de una versión antigua del equipo, una persona tendrá que comprobar qué documento corresponde al activo instalado. Ese tiempo se identifica mejor comparando la consulta original con el parte corregido que preguntando al usuario al final de mes cuántos minutos cree haber ganado.
+
+Volvamos a los dos trabajos y supongamos que ambos admiten programación flexible. Adelantar el primero evita un coste esperado de 60.000 dólares a cambio de 15.000 en logística adicional. Esos importes son supuestos. El segundo ya tenía reservada la ventana. Si moverlo a la semana siguiente añade 20.000 dólares de coste, la ventaja se reduce a 25.000. Si exige otra movilización de 55.000, la misma alerta termina dejando un sobrecoste de 10.000 dólares.
+
+{{ include_html("snippets/analisis-de-empresas/europa/bp/decision.html", anim_shell="on") }}
+
+La frontera son 45.000 dólares de coste adicional para la segunda orden. Pediría al planificador el presupuesto que tenía delante al asignar la ventana. Si el barco tuvo que regresar por otro motivo y aprovechó el viaje para ejecutar el segundo trabajo, imputar a la alerta el importe íntegro de ese regreso la penalizaría en exceso. Si la visita extraordinaria se contrató exclusivamente por el aplazamiento, omitirla sesgaría el resultado en sentido contrario.
+
+Comprobaría después qué parte del coste evitado se había estimado por probabilidad. Una avería que cuesta 300.000 dólares cuando llega a producirse y cuya probabilidad se reduce en veinte puntos porcentuales da los 60.000 dólares esperados del ejemplo. Una caída de solo diez puntos los reduce a 30.000. En el caso de la segunda orden de 20.000 dólares, esa revisión basta para que la ventaja inicial se convierta en una pérdida de 5.000.
+
+Para evaluar esa probabilidad agruparía equipos con un historial de carga y mantenimiento comparable. Guardaría los casos en que el plan original siguió adelante porque la inspección descartó la anomalía, junto con aquellos en los que la cuadrilla decidió cambiarlo. Una comparación directa entre los dos grupos favorecería a las máquinas que ya estaban en mejor estado. La fecha y el resultado de la inspección ayudan a entender por qué el equipo eligió una opción en cada caso.
 
 ## Cuánto puede costar mirar de más
 
