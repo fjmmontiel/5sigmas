@@ -4,7 +4,7 @@ description: "Análisis profundos de estrategias empresariales de IA, con gráfi
 lang: es
 seo_title: Cómo aplican la IA las empresas en distintos mercados
 date: 2026-11-08
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 template: company-catalogue.html
 hide:
   - navigation
@@ -23,7 +23,7 @@ hide:
 <div class="impact-heading">
 <div>
 <h2 id="impact-title">5sigmas AI Impact Index</h2>
-<p>¿Qué empresas muestran resultados medibles con IA?</p>
+<p>Un caso de IA por empresa. La nota indica qué pruebas hay sobre ese caso, no cuánto dinero gana la empresa.</p>
 </div>
 <a href="#impact-method">Cómo puntuamos ↓</a>
 </div>
@@ -35,7 +35,7 @@ hide:
 <div class="impact-map-title">Atlas mundial <button type="button" data-world aria-pressed="true">Todo el mundo</button></div>
 
 <div class="impact-world" role="group" aria-label="Filtrar por mercado"></div>
-<p>Los puntos representan selecciones de mercado. Una empresa puede aparecer en varias.</p>
+<p>Elige un mercado para filtrar los gráficos. Si una empresa aparece en varios mercados, solo cuenta una vez en el total mundial.</p>
 </div>
 
 <div class="impact-lead" aria-live="polite"></div>
@@ -44,6 +44,7 @@ hide:
 <div class="impact-tools">
 <label>Mercado<select data-market><option value="">Todo el mundo</option></select></label>
 <label>Sector<select data-industry><option value="">Todos los sectores</option></select></label>
+<label>Uso de IA<select data-use><option value="">Todos los casos</option><option value="2">En uso real</option><option value="1">En pruebas</option><option value="0">Sin uso confirmado</option></select></label>
 <label>Buscar empresa<input type="search" autocomplete="off" placeholder="Nombre de empresa"></label>
 <button type="button" data-reset>Restablecer</button>
 </div>
@@ -62,15 +63,15 @@ hide:
 </div>
 <details id="impact-method">
 <summary>Metodología y alcance</summary>
-<p>Primera edición del 24 de diciembre de 2026. Contrastamos con las fuentes originales un caso por cada una de las 202 empresas del catálogo del 23 de diciembre. Las 30 incorporaciones posteriores siguen disponibles en el directorio, sin puntuación. Las selecciones de S&amp;P 500, Europa, Asia, APAC y LATAM son parciales. Asia y APAC comparten fichas. El mercado no indica dónde se ejecutó el proyecto.</p>
-<p>La nota mide la evidencia publicada sobre ese caso. Una mejora comunicada por una empresa o un proveedor puede incluir otros cambios. La asociación entre dos variables no establece causalidad. La puntuación tampoco estima la rentabilidad de una inversión.</p>
+<p>25 de diciembre de 2026. Contrastamos un caso con su fuente para cada una de las 232 empresas. Son selecciones de empresas. El grupo S&amp;P 500 cubre 50 de sus integrantes. APAC y Asia comparten 48 empresas. El mercado identifica la selección, no el lugar donde se ejecutó el proyecto.</p>
+<p>La nota depende de lo que documenta la fuente. Una nota baja puede indicar que se publicaron pocos datos. Una nota alta tampoco demuestra que la IA causara por sí sola el cambio. Por ejemplo, saber que un asistente atendió 10.000 consultas indica cuánto se usó. Para saber si redujo la espera necesitamos medir el tiempo y compararlo con una referencia, como el mismo servicio antes del despliegue.</p>
 <ol>
 <li>Resultado (0–4). Plan, función descrita, actividad o estimación, resultado operativo o asociado, cambio cuantificado en la tarea asistida.</li>
 <li>Comparación (0–3). Sin contraste aplicable, variación sin base concreta, alternativa identificada, niveles de ambos grupos o periodos detallados.</li>
 <li>Uso (0–2). Sin uso acreditado, prueba limitada, operación real.</li>
 <li>Medición (0–1). Un punto si se especifican muestra, cobertura cuantificada, periodo observado o control de calidad.</li>
 </ol>
-<p>Sumamos los cuatro criterios. A igual nota aplicamos los criterios en el orden anterior. Los perfiles idénticos comparten puesto. Mercado y sector recalculan la posición. Buscar por nombre conserva el puesto dentro de la selección.</p>
+<p>Sumamos los cuatro criterios. A igual nota aplicamos los criterios en el orden anterior. Los perfiles idénticos comparten puesto. Mercado y sector recalculan la posición. Al buscar por nombre o filtrar por uso, nota o tipo de evidencia se conserva el puesto dentro de esa selección.</p>
 <p>Cartografía · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></p>
 </details>
 </section>

@@ -4,7 +4,7 @@ description: "In-depth analysis of corporate AI strategies, with charts, public 
 lang: en
 seo_title: How companies use AI across global markets
 date: 2026-11-08
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 template: company-catalogue.html
 hide:
   - navigation
@@ -23,7 +23,7 @@ hide:
 <div class="impact-heading">
 <div>
 <h2 id="impact-title">5sigmas AI Impact Index</h2>
-<p>Which companies show measurable results from AI?</p>
+<p>One AI case per company. The score tells you how well the case is documented, not how profitable the company is.</p>
 </div>
 <a href="#impact-method">How we score ↓</a>
 </div>
@@ -35,7 +35,7 @@ hide:
 <div class="impact-map-title">World atlas <button type="button" data-world aria-pressed="true">Worldwide</button></div>
 
 <div class="impact-world" role="group" aria-label="Filter by market"></div>
-<p>Markers represent market selections. A company can appear in more than one.</p>
+<p>Select a market to filter the charts. Companies in several markets count once worldwide.</p>
 </div>
 
 <div class="impact-lead" aria-live="polite"></div>
@@ -44,6 +44,7 @@ hide:
 <div class="impact-tools">
 <label>Market<select data-market><option value="">Worldwide</option></select></label>
 <label>Sector<select data-industry><option value="">All sectors</option></select></label>
+<label>AI use<select data-use><option value="">All cases</option><option value="2">In operation</option><option value="1">In testing</option><option value="0">Use unconfirmed</option></select></label>
 <label>Find a company<input type="search" autocomplete="off" placeholder="Company name"></label>
 <button type="button" data-reset>Reset</button>
 </div>
@@ -62,15 +63,15 @@ hide:
 </div>
 <details id="impact-method">
 <summary>Methodology and coverage</summary>
-<p>First edition, 24 December 2026. We checked one case per company against original sources for the 202 companies in our 23 December snapshot. The 30 later additions remain in the directory without a score. The S&amp;P 500, Europe, Asia, APAC and LATAM selections are partial. Asia and APAC share entries. Markets do not indicate where projects took place.</p>
-<p>The score measures published evidence for the selected case. An improvement reported by a company or vendor may reflect other changes. An association does not establish causality. Scores do not estimate investment returns.</p>
+<p>25 December 2026. We checked one case against its source for each of the 232 companies. These are selected companies. The S&amp;P 500 group covers 50 of its members. APAC and Asia share 48 companies. A market identifies a group of companies, not the location of a project.</p>
+<p>The score describes what the source documents. A low score may reflect limited disclosure. A high score does not establish that AI alone caused a change. For example, an assistant handling 10,000 queries tells us how much it was used. To assess its effect on waiting times we need the time people waited and a comparison, such as the same service before the rollout.</p>
 <ol>
 <li>Outcome (0–4). Plan, described capability, activity or estimate, operational result or association, quantified change in the assisted task.</li>
 <li>Comparison (0–3). No applicable comparison, change with no clear baseline, named alternative, values for both groups or detailed comparison periods.</li>
 <li>Use (0–2). No documented use, limited test, live operation.</li>
 <li>Measurement (0–1). One point for a sample, quantified coverage, observation period or quality check.</li>
 </ol>
-<p>We add the four scores. For equal totals we compare the criteria in the order above. Identical profiles share a rank. Market and sector filters recalculate ranks. Name searches preserve positions within the selection.</p>
+<p>We add the four scores. For equal totals we compare the criteria in the order above. Identical profiles share a rank. Market and sector filters recalculate ranks. Searches and filters for use, score or type of evidence preserve the rank within that group.</p>
 <p>Map data · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></p>
 </details>
 </section>
