@@ -4,6 +4,7 @@ description: BBVA’s AI strategy, from digital channels and a shared data platf
   to changes in processes and the rollout of agents.
 lang: en
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-04
 seo_title: "How BBVA uses AI agents and a shared data platform"
 video_takeaways:
@@ -72,6 +73,18 @@ The release gives no sample sizes, comparable periods, escalation or error rates
 | Preparing risk analysis | In 2018 RedeX already combined transfers, official bulletins and transactions to support credit assessments. | The Eight envisages tools for analysts. In November BBVA reported 30% less time spent on certain tasks when preparing business financial risk programmes, alongside initiatives in Spain and Mexico. | **Company statement:** early result for preparatory tasks. The source does not assign the figure to a country or publish approval, default, loss or bias data. [S07](https://www.bbva.com/en/innovation/bbva-deploys-the-eight-its-strategy-to-transform-the-financial-experience-with-ai/), [S16](https://www.bbva.com/en/innovation/financial-big-data-reveals-bbva-uses/), [S22](https://www.bbva.com/en/innovation/antonio-bravo-bbva-ai-will-help-us-build-a-better-more-profitable-bank-with-greater-growth-potential/) |
 
 {{ include_html("snippets/analisis-de-empresas/bbva/reclamacion.html", anim_shell="on") }}
+
+## From logging a claim to answering the customer
+
+BBVA says the time needed to register complaints fell by nearly 80% in its first AI use cases. [The announcement of The Frame and its early results](https://www.bbva.com/en/innovation/bbva-creates-a-model-to-scale-ai-across-the-group-and-drive-its-customer-centric-transformation/) gives no market, sample, starting duration or comparison method. It identifies registration as the measured stage. That distinction matters because a complaint may still need investigation, documentation and a later resolution.
+
+{{ include_html("snippets/analisis-de-empresas/bbva/umbral-operativo.html", anim_shell="on") }}
+
+When a complaint arrives, the first task may be to capture the facts, attach documents and open a file under the right category. Faster registration can remove friction for customers and free staff time. It does not show that the investigation is shorter or that the case ends correctly. A misclassified file can enter the queue sooner and still trigger a correction, repeat contact or delayed resolution. BBVA presents The Frame as a common framework for building and governing agents, with access controls and human oversight defined for each case. That describes the intended architecture, not the result of every complaint.
+
+To assess a rollout, BBVA could compare eligible files in the prior and assisted workflows during the same period and market. The registration clock would start when the customer submits a complaint and end when the file contains agreed minimum fields and documents. The denominator would be all complaints started, including those requiring correction. The bank would need to report median and percentile times, the share returned for incomplete information and total time to resolution. An independent review of a sample could check whether categories and documents match what the customer supplied.
+
+The chart converts hypothetical reductions into minutes released from a teaching baseline of 30 minutes. It does not reconstruct BBVA’s figure, for which no starting duration is public. A decision to scale would depend on results per correctly resolved complaint, not just the first form. If capture time falls while corrections, reopenings and resolution remain stable, automation may help. If rework increases or customers must explain the case again, time saved during registration may simply move elsewhere in the process. Comparable end-to-end results would change the thesis about productivity and customer value.
 
 ## Data, architecture, talent, and dependence
 

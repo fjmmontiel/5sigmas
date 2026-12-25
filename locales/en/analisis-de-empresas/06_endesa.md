@@ -2,6 +2,7 @@
 title: 'Endesa and AI: from anomaly to maintenance diagnosis'
 description: "What the Endesa and Comillas studies contribute to maintenance and how to measure their value separately from grid investment."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Endesa and AI: from anomaly to maintenance diagnosis"
 video_date: 2026-12-21
@@ -111,6 +112,20 @@ The comparison would need to separate the effects of new measurements, staffing 
 The economic hypothesis would weaken if additional reviews consumed more resources than they saved or if the relevant decisions were already being made in time by the usual method. It would gain support if the model produced additional timely, verifiable findings sufficient to cover integration, support and human work. A small sample could leave the conclusion open even with favourable results.
 
 Endesa’s documentation establishes a history of research, a management platform and retrospective cases with specific findings. It also makes investment and remuneration in the network business visible. The link between alerts, decisions and costs for a defined fleet remains to be measured. That is the evidence needed to move from the promise of better-informed maintenance to an attributable economic estimate.
+
+## Which PASTORA alert warrants a work order?
+
+Endesa’s [PASTORA announcement](https://www.endesa.com/es/prensa/sala-de-prensa/noticias/transicion-energetica/digitalizacion/endesa-avanza-control-red-distribucion-con-inteligencia-artificial) describes sensors, AI and data analysis deployed on Málaga’s distribution grid. That evidence does not measure maintenance models at power plants. To assess the step from alert to value, records should separate alerts that prompt review from those that lead to an additional action that later avoids a verifiable cost.
+
+{{ include_html("snippets/analisis-de-empresas/endesa/umbral-operativo.html", anim_shell="on") }}
+
+The record starts with the asset and the time when the signal became available. The person responsible logs which data they reviewed, what other information they checked and whether they changed an inspection or work order. The confirmed finding, time spent and equipment outcome are then linked. If the asset was already scheduled for the same intervention, the alert may have brought the decision forward, but the whole intervention cannot be counted as new savings. The comparison needs the ordinary maintenance programme as its reference and must retain cases with no finding and events that produced no alert.
+
+The chart shows a hypothetical teaching calculation per additional confirmed decision. In each state it compares the incremental cost of review and intervention with the cost reasonably avoided. Both values are in euros per case. The balance is positive only when the second exceeds the first. These amounts are assumptions, not Endesa results. A fleet with different equipment types would need separate estimates by asset class and a defined observation period.
+
+The cost of being wrong runs in both directions. Treating a false alert as a fault can consume an inspection and displace higher-priority work. Ignoring a useful signal can miss an intervention window. Measuring the first requires reviewed alerts and false findings per period. Measuring the second requires checking all confirmed events, including those with no alert. Counting only favourable alerts would overstate performance.
+
+The thesis would gain support if a prospective comparison found more timely actions than the ordinary programme, without a disproportionate increase in review work. It would weaken if the changes were already covered, full costs exceeded avoidable harm, or missed events clustered among the highest-risk assets. Until that denominator and comparator exist, PASTORA demonstrates a distribution-grid digitisation case, not a return from predictive maintenance in generation.
 
 ## Also in the collection
 

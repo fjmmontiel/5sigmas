@@ -4,6 +4,7 @@ seo_title: "Santander AI strategy: Gravity and banking operations"
 description: "How Santander uses AI in banking, where Gravity fits in, and what the bank includes in the value reported for Data & AI."
 lang: en
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-04
 video_takeaways:
   - "The system fills CRM fields from customer calls."
@@ -123,6 +124,18 @@ To compare quality I would use correctly resolved cases over all eligible cases.
 At an added cost of €24,500 the flows would break even. If it fell to €19,600, assisted cost would be €93,100, equivalent to €9.50 per correct case. The result depends on maintaining resolved volume and quality. If fraud losses or repeat contacts rise, those costs must be included before claiming economic improvement.
 
 The calculation would include staff, computing, integration, maintenance, oversight and exception resolution. It would separate common from incremental costs and check what expenditure is actually avoided. For bank return I would add attributable revenue or lower losses without counting them twice as savings and provisions. The benefit to the customer and value retained by the bank can be distributed differently.
+
+## From an unrecognised charge to a closed claim
+
+Santander reports that AI used in Brazilian card-fraud claims makes the process around 95% faster, automates up to 90% and has an error rate below 1%. [The bank’s account of the Brazilian case](https://www.santander.com/en/stories/santander-turns-its-ai-first-strategy-into-measurable-impact-and-extends-ai-access-to-all-185000-employees) does not define those units or provide a cohort for replication. The operational question is whether less time produces more correctly resolved claims, not merely faster closures.
+
+{{ include_html("snippets/analisis-de-empresas/santander/umbral-operativo.html", anim_shell="on") }}
+
+A customer spots a card charge she does not recognise and provides information through the app or a service channel. The bank must gather the payment record, classify the reason, review the evidence and communicate a decision. AI could organise documents or move repetitive tasks forward. The announcement does not specify which step the system automates, who confirms a refund or which fraud classes are included. The 90% therefore cannot be read as the share of claims resolved without human review, and an error rate below 1% is not, on its own, a rate of undetected fraud.
+
+A sound test would assign comparable eligible cases to the assisted and usual workflows, ideally in parallel. The record would start when a claim arrives and include amount, channel, fraud type, complexity, initial decision, human review, reopening and final recognised loss. The quality denominator would be all claims closed in each group. The bank should report both errors per thousand cases and the share reopened within the same observation window. It should also measure staff minutes and time to resolution per claim using the same definitions in both groups. The comparison needs to account for exclusions and changes in case mix.
+
+The chart shows how many errors would occur in a thousand cases under different hypothetical rates. It does not assign Santander a baseline or turn its below-1% figure into an exact observation. If the assisted group closes claims faster but increases errors, reopened claims or undetected losses, the efficiency thesis weakens. If it reduces minutes per correctly resolved claim while maintaining or improving quality across relevant fraud classes, and the cost includes supervision and losses, the economic case becomes stronger. A decision to scale should depend on that combination rather than automation alone.
 
 ## Governance and the limits of scale
 

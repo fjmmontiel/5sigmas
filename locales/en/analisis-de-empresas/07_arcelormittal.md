@@ -2,6 +2,7 @@
 title: 'ArcelorMittal: measuring steel in time for plant decisions'
 description: Billet traceability and geometry in Gijón, and the economics of extending industrial optimisation.
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "ArcelorMittal: measuring steel in time for plant decisions"
 video_date: 2026-12-21
@@ -121,6 +122,22 @@ For geometry, I would follow deviations from measurement through the lead's deci
 The example assumes that error costs are complete and pieces comparable. In a real plant, an incorrect match may be detected before affecting the product or may lead to extensive rework. I would therefore estimate costs by incident type and test sensitivity to rare events. I would include purchase and integration over an explicit useful life, alongside support and calibration. The result would be complete cost per correctly identified piece and per tonne recovered, with their respective denominators.
 
 For ESMERALDA I would run a separate test. I would compare periods with similar demand and capacity, recording proposed and executed plans. I would measure delivery performance per order, unallocated tonnes and actual cost per tonne produced. I would add integration and operating costs. If improvement disappeared after adjusting for product mix or required more planning work, the hypothesis of incremental value would lose support.
+
+## The last check before rolling a billet
+
+In its [ATRACKSYST update](https://spain.arcelormittal.com/noticias/avances-proyecto-atracksyst/), ArcelorMittal describes how billet geometry measurements are linked to unique identifiers and reach process control before rolling. The announcement places the reading within industrial traceability, but does not publish how many deviations changed production plans or how much rework was avoided. The next useful record would connect measurement, decision and outcome for each billet.
+
+{{ include_html("snippets/analisis-de-empresas/arcelormittal/umbral-operativo.html", anim_shell="on") }}
+
+On the shift, the identifier can link the rhombicity reading to the correct billet and to the casting conditions that preceded it. A deviation may prompt a repeat measurement, a review of a process condition or a change to the handling of downstream material. Each step needs a timestamp and an owner. Without that sequence, a signal available before rolling can be confused with a correction already planned or a check that changed no output.
+
+The economic comparison does not start with the average rhombicity value. It needs to count eligible billets, confirmed deviations, changed decisions and tonnes that eventually required rework or were discarded. If savings are attributed to recovered material, the reference must be the actual cost of reworking or replacing those tonnes, less the additional cost of inspection, intervention and delay. Overall steelworks productivity cannot by itself prove the system’s contribution, because order mix, casting stability and furnace load also change.
+
+The figure is a hypothetical calculation for every thousand billets. Across all three states it holds intervention cost at 300 euros and varies the rework cost that the shift estimates could be avoided after an early correction. The balance reveals an economic threshold, but does not predict performance at Gijón or another plant. Real costs and rates would need to come from work orders, quality reports and weights reconciled against each billet identifier.
+
+An evaluation should include false positives and deviations the system missed. A false alert can trigger duplicate measurements or disrupt production sequencing. A missed deviation can let material advance with a condition that later requires sorting or rework. The denominator must include all eligible billets, not only those that generated alerts. A primary metric could be tonnes of rework per thousand billets, compared across equivalent shifts or lines with and without the new signal.
+
+The thesis would strengthen if intervention repeatedly reduced rework per thousand pieces without increasing total cost or shifting it downstream. It would weaken if alerted pieces would have been corrected by ordinary inspection anyway, or if improvement depended on an exceptional campaign. The identifier makes that chain traceable. The company announcement does not yet provide the series needed to calculate it.
 
 ## What observation would change the conclusion
 

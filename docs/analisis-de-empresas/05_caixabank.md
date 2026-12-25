@@ -2,6 +2,7 @@
 title: 'CaixaBank: de la oficina conectada a la contratación asistida'
 description: Cómo CaixaBank lleva la IA a la elección y contratación de productos y qué límites marcan sus flujos y sus datos.
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "CaixaBank: de la oficina conectada a la contratación asistida"
 video_date: 2026-12-21
@@ -137,6 +138,18 @@ La medida principal sería el coste completo por gestión resuelta correctamente
 Para una decisión de inversión añadiría integración, mantenimiento, formación y controles de calidad. Distribuiría los costes fijos sobre un volumen y horizonte explícitos. Si la plataforma ya presta otros servicios, distinguiría el coste incremental de ampliar el asistente de la asignación del coste compartido. Evaluaría sensibilidad al volumen real, al coste por conversación y a los minutos de atención humana. Un escenario de poco uso puede encarecer mucho cada gestión.
 
 La hipótesis favorable perdería apoyo si el coste completo no disminuyera o si empeorara la calidad. La explicación de que solo crece la disponibilidad perdería apoyo si una comparación equivalente mostrara una mejora neta persistente. El banco podría publicar resultados por producto y fase de despliegue, con número de casos y ventana de seguimiento. Una media general sin esos datos dificultaría distinguir la mejora del asistente de los cambios en la mezcla de clientes.
+
+## Cuándo pasar la solicitud de préstamo a un especialista
+
+CaixaBank anunció que su agente de contratación ya ayudaba en la app a clientes con dificultades en un préstamo al consumo preconcedido. Puede aclarar dudas y simular cuotas y plazos, y deriva a un especialista cuando llega la contratación, transfiriendo la información conversada. [La nota de lanzamiento](https://www.caixabank.com/es/actualidad/noticias/caixabank-lanza-el-primer-agente-ia-que-acompana-a-los-clientes-en-la-contratacion-de-productos-desde-su-app) describe un flujo con apoyo digital y humano, pero no informa cuántos casos llegan a cada etapa ni qué resultado obtienen.
+
+{{ include_html("snippets/analisis-de-empresas/caixabank/umbral-operativo.html", anim_shell="on") }}
+
+La decisión empieza cuando una persona ya inició la solicitud y no entiende una condición o quiere probar otro plazo. El agente puede explicar opciones dentro de la oferta y preparar una simulación. Si la duda requiere confirmar una condición individual, la derivación a un especialista conserva la posibilidad de resolverla con contexto. No es una venta cerrada por el agente ni una aprobación de crédito. El comunicado no detalla los límites de las respuestas, las reglas exactas de derivación ni qué sucede si el cliente abandona después de la simulación.
+
+La primera medida de servicio sería la proporción de solicitudes elegibles que se derivan a una persona, con denominador de todas las solicitudes que abrieron el flujo asistido. Esa cifra permite estimar carga potencial, pero no califica por sí sola el éxito: una derivación puede ser la respuesta correcta y una ausencia de derivación puede esconder una consulta mal resuelta. Habría que seguir también el tiempo hasta respuesta útil, contactos repetidos, correcciones de condiciones, abandono, formalización y reclamaciones. Los casos se compararían con el flujo habitual durante el mismo periodo, separados por producto, canal y tipo de dificultad. El tiempo del agente y del especialista debe entrar en el coste.
+
+El gráfico ilustra cómo cambiaría la carga de derivaciones si una proporción hipotética de casos necesitara atención humana después de recibir apoyo. No mide la operación de CaixaBank y no recomienda reducir derivaciones a cualquier precio. Si bajaran las transferencias y subieran errores, quejas o contactos repetidos, la aparente descarga sería un coste trasladado al cliente. Si las consultas simples se resolvieran correctamente y los especialistas recibieran expedientes completos para los casos complejos, el servicio podría usar mejor el tiempo humano. La decisión de expandirlo debería apoyarse en resolución correcta por solicitud iniciada, calidad comprobada y coste completo, con la contratación medida aparte de la simulación.
 
 ## Qué observar después
 

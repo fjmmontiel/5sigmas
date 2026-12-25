@@ -2,6 +2,7 @@
 title: 'Endesa y la IA: de la anomalía al diagnóstico de mantenimiento'
 description: "Qué aportan los estudios de Endesa y Comillas al mantenimiento y cómo medir su valor sin confundirlo con la inversión en redes."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Endesa y la IA: de la anomalía al diagnóstico de mantenimiento"
 video_date: 2026-12-21
@@ -131,6 +132,20 @@ La comparación tendría que separar el efecto de nuevas mediciones, cambios de 
 La hipótesis económica perdería fuerza si las revisiones adicionales consumieran más recursos de los que permiten ahorrar o si las decisiones relevantes ya se tomaran a tiempo con el método habitual. Ganaría respaldo si el modelo produjera hallazgos adicionales oportunos, verificables y suficientes para cubrir integración, soporte y trabajo humano. Una muestra pequeña podría dejar la conclusión abierta incluso con resultados favorables.
 
 La documentación de Endesa permite reconocer una trayectoria de investigación, una plataforma de gestión y casos retrospectivos con resultados concretos. También permite observar inversión y retribución en el negocio de redes. Queda por medir el vínculo entre avisos, decisiones y costes para una flota definida. Esa sería la evidencia necesaria para pasar de una promesa de mantenimiento mejor informado a una estimación económica atribuible.
+
+## Qué aviso de PASTORA merece una orden de trabajo
+
+La nota de Endesa sobre [PASTORA](https://www.endesa.com/es/prensa/sala-de-prensa/noticias/transicion-energetica/digitalizacion/endesa-avanza-control-red-distribucion-con-inteligencia-artificial) describe sensores, IA y análisis de datos desplegados en la red de distribución de Málaga. Esa evidencia no mide modelos de mantenimiento de centrales. Para evaluar el paso de alerta a valor, conviene registrar por separado cuántos avisos originan una revisión y cuántos llevan a una actuación adicional que después evita un coste verificable.
+
+{{ include_html("snippets/analisis-de-empresas/endesa/umbral-operativo.html", anim_shell="on") }}
+
+El registro empieza en el activo y en el instante en que la señal quedó disponible. La persona responsable anota qué dato revisó, qué información adicional consultó y si modificó una inspección o una orden de trabajo. Después se enlazan el hallazgo confirmado, el tiempo empleado y el resultado del equipo. Si el activo ya estaba programado para la misma intervención, la alerta pudo acelerar la decisión, pero no justifica contar toda la intervención como ahorro nuevo. La comparación debe usar el programa ordinario como referencia y conservar los casos sin hallazgo y los sucesos que no generaron aviso.
+
+La gráfica muestra una cuenta didáctica por decisión adicional confirmada. En cada estado compara el coste incremental de revisar e intervenir con el coste que razonablemente se habría evitado. Ambos valores están expresados en euros por caso. El saldo es positivo solo si el segundo supera al primero. Los importes son supuestos y no resultados de Endesa. Una flota con equipos heterogéneos necesitaría estimaciones separadas por tipo de activo y una ventana temporal definida.
+
+El coste de equivocarse también va en ambas direcciones. Tratar un aviso falso como avería puede consumir una inspección y desplazar trabajo prioritario. Ignorar una señal útil puede dejar pasar una ventana de intervención. Para medir la primera situación hacen falta avisos revisados y falsos hallazgos por periodo. Para la segunda hay que revisar todos los sucesos confirmados, incluidos los que no produjeron alerta. Contar solo avisos favorables inflaría la eficacia.
+
+La tesis ganaría respaldo si una comparación prospectiva mostrara más actuaciones oportunas que con el programa habitual, sin elevar de forma desproporcionada el trabajo de revisión. La refutaría que los cambios ya estuvieran cubiertos, que el coste completo superara el daño evitable o que las omisiones se concentraran en los activos de mayor riesgo. Hasta disponer de ese denominador y comparador, PASTORA prueba un caso de digitalización de distribución, no un retorno de mantenimiento predictivo de generación.
 
 ## También en la colección
 

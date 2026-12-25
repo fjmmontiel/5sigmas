@@ -2,6 +2,7 @@
 title: "Ferrovial N.V. y la IA que ajusta un peaje"
 description: "Cómo Cintra añade una corrección temporal de peaje a la tarificación dinámica y qué se puede atribuir a los modelos."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Ferrovial N.V. y la IA que ajusta un peaje"
 video_date: 2026-12-21
@@ -71,6 +72,20 @@ RTPF añade una corrección basada en esas señales. Según Cintra, cuando detec
 La compañía declaró en enero de 2022 que utilizaba el sistema en LBJ, NTE y 35W TEXpress. La extensión prevista a otra concesión estadounidense era una intención de aquel momento. La evidencia examinada no permite dar por hecho que todos los activos actuales utilicen el modelo. Tampoco publica una relación de fechas de activación por acceso, versión de software o proporción de transacciones sujetas a una corrección.
 
 Ferrovial identifica a BigML como colaborador de Cintra US desde 2018. La página conjunta describe datos de sensores y vehículos, modelos por pórtico y la posibilidad de que el personal revise los datos y vuelva a ejecutar el flujo. Esa capacidad de revisión es relevante para el coste de mantener el sistema. Quedan sin documentar los umbrales de intervención, las autorizaciones concretas y el procedimiento cuando falla una entrada. La devolución al algoritmo base descrita por Cintra tampoco acredita un retorno manual para cada situación. [Ferrovial y BigML, «Business Problem» y «Key Features»][bigml]
+
+## Cuántos viajes más admite el carril sin perder velocidad
+
+El algoritmo base de Cintra ya cambia el peaje cada cinco minutos y busca conservar al menos 50 millas por hora en los carriles gestionados. RTPF añade una corrección cuando la elección de los conductores se aparta de lo esperado en condiciones comparables. Cintra lo describe como una intervención temporal sobre el algoritmo existente, no como una tarifa independiente. [Cintra explica el RTPF y su relación con el algoritmo base](https://www.ferrovial.com/blog/es/2022/01/aprendizaje-automatico-asignacion-dinamica-de-precios-en-tiempo-real-cintra/).
+
+{{ include_html("snippets/analisis-de-empresas/ferrovial/umbral-operativo.html", anim_shell="on") }}
+
+Para valorar esa capa, el operador tendría que guardar cada intervalo en que intervino, el peaje que aplicó y el que habría propuesto la regla base con la misma velocidad, densidad, hora y ahorro de tiempo. También necesitaría registrar las condiciones externas que explican por qué el comportamiento se consideró anómalo. La unidad de comparación serían viajes elegibles en intervalos equivalentes, no todas las transacciones del corredor.
+
+El gráfico plantea un ejercicio didáctico por cada mil conductores elegibles. La regla base produce 300 viajes completados en los tres estados. Con RTPF, el resultado supuesto sería 260, 300 o 340 viajes según cómo respondiera la demanda al ajuste. Son valores hipotéticos, no datos de LBJ, NTE o 35W. El cambio puede ser favorable si el aumento de captación cabe dentro del límite operativo. Si atrae tráfico que hace caer la velocidad por debajo del objetivo, más viajes no demostrarían una mejora del servicio.
+
+El sistema puede elevar o reducir el precio. Una subida puede conservar la fluidez y perder usuarios que habrían pagado. Una bajada puede atraer viajes y acercar el carril a su capacidad. En ambos casos conviene separar el efecto de RTPF de cambios en clasificación vehicular, incidentes, clima y precio de los carriles generales. El propio relato de Cintra dice que el sistema considera variables ambientales y busca equilibrar captura y desempeño.
+
+Una evaluación útil alternaría periodos comparables con la regla base y con RTPF, mantendría las obligaciones de velocidad y revisaría cada intervención excepcional. El denominador tendría que incluir todos los intervalos elegibles, también aquellos donde la capa no cambió el peaje. Luego se compararían viajes, velocidad y variación de ingresos por intervalo, descontando el coste de operación y revisión. Si la captación mejora sin deteriorar el servicio y el margen cubre esos costes, la tesis gana fuerza. Si el efecto desaparece al igualar condiciones, basta la regla base.
 
 ## El precio tiene límites de servicio
 
