@@ -4,7 +4,7 @@ seo_title: "Cómo aplica Apple la IA en el dispositivo y en la nube"
 description: "Cómo se decide dónde ejecutar una tarea con Foundation Models, qué protege Private Cloud Compute y cómo medir su impacto."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: 2026-12-26
 hide:
   - navigation
 video: apple-video.mp4
@@ -88,6 +88,12 @@ La presentación comercial de Apple ha evolucionado durante el año. En septiemb
 Esta diferencia importa al comparar resultados. Una demostración realizada en un Mac en un mercado determinado no acredita la misma experiencia en un iPhone europeo. Una encuesta que mezcle dispositivos compatibles e incompatibles puede ocultar tanto el éxito entre usuarios habilitados como la falta de acceso entre los demás. Conviene registrar el sistema operativo, la versión, el idioma y la región en el momento de la prueba. También hay que distinguir la función anunciada de la que una persona pudo utilizar efectivamente.
 
 Apple indicó además que ciertas funciones basadas en modelos de servidor están sujetas a límites diarios variables. El acceso ampliado está disponible en mercados seleccionados mediante determinados planes de iCloud+. Los límites pueden depender de la función, la complejidad de la petición y la demanda del sistema. Para una empresa que incorpora IA a una tarea repetida, alcanzar un límite a mitad de jornada puede cambiar la utilidad del servicio. El recorrido debe contemplar esa situación y registrar cuántas tareas quedan pendientes.
+
+Para elegir la ruta por defecto de una aplicación de notas probaría una pérdida de conexión a mitad de una reunión. El usuario debería saber qué fragmentos entraron en el resumen y conservar el texto pendiente. Un resultado fluido que omite el anexo donde se acordó el precio fallaría la prueba, aunque el modelo hubiera devuelto una respuesta.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/apple/contraste.html", anim_shell="on") }}
+
+El segundo momento llega al recuperar la red. Si la persona ya corrigió la nota, la aplicación debería conservar esa versión al ofrecerle un nuevo resumen. Contaría los minutos de revisión y las correcciones perdidas tras cada reintento. Ese coste puede cambiar la elección entre acortar el documento con permiso del usuario o esperar a que vuelva a estar disponible la ruta de nube.
 
 ## Dónde está el negocio
 

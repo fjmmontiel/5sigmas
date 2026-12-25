@@ -4,7 +4,7 @@ seo_title: "NVIDIA · Vender capacidad que el cliente pueda poner a trabajar"
 description: "Qué cambia al desplegar los sistemas de NVIDIA, cómo se miden y qué falta para demostrar el retorno por carga."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: 2026-12-26
 hide:
   - navigation
 video: nvidia-video.mp4
@@ -62,8 +62,6 @@ Para hacer comparables ambas opciones, un responsable puede registrar capacidad 
 
 ## Del acelerador al sistema
 
-Del acelerador al sistema
-
 La historia comercial ayuda a entender el punto de partida. NVIDIA presentó DGX-1 como un sistema para aprendizaje profundo en 2016. La compra de Mellanox en 2020 incorporó una actividad de redes que conectaba servidores de alto rendimiento. La compañía fue combinando procesadores, interconexión y software en ofertas de mayor escala. La continuidad de la estrategia permite preguntar qué aporta cada elemento al trabajo del cliente. [NVIDIA · timeline](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/nvidia/avisos.html", anim_shell="on") }}
@@ -73,6 +71,8 @@ En una carga de inferencia, el modelo recibe una solicitud y produce una respues
 Un equipo que migra una aplicación necesita comprobar compatibilidad de bibliotecas, precisión numérica, disponibilidad del modelo y comportamiento ante errores. Después debe observar latencia y volumen bajo cargas representativas. Si la nueva generación produce respuestas más rápido pero falla más a menudo, el número de resultados aceptables puede caer. Las pruebas deberían incluir solicitudes cortas y largas, picos y períodos normales.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/nvidia/comparacion.html", anim_shell="on") }}
+
+## La prueba de inferencia de CoreWeave y Cognition
 
 CoreWeave anunció el 30 de septiembre de 2026 la disponibilidad de Vera Rubin NVL72 y el trabajo con Cognition. Los equipos desplegaron un clúster para cargas de inferencia SWE-2. Cognition comparó el flujo agregado de tokens con una referencia GB200 NVL72 y comunicó hasta 4,8 veces el rendimiento. La nota describe una comparación realizada por el cliente sobre CoreWeave Cloud. No publica una tarifa completa por tarea ni una medición de coste por tarea aceptada. [CoreWeave · Cognition](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Delivers-NVIDIA-Vera-Rubin-NVL72-Performance-at-Production-Scale-Starting-With-Cognition/default.aspx)
 
@@ -86,9 +86,13 @@ Una comparación de inferencia puede variar por la longitud de entrada y salida.
 
 Para reproducir el resultado sería útil conocer la distribución de tamaños, el número de sistemas y la política de agrupación de solicitudes. También importa si se mantienen constantes los niveles de precisión y los criterios de calidad. La nota de CoreWeave identifica la carga y la referencia, pero no ofrece todos esos datos ni un presupuesto de operación. La ausencia limita las conclusiones económicas que se pueden extraer del multiplicador.
 
-## Dos decisiones de despliegue
+La [guía de hardware de DGX Vera Rubin NVL72](https://docs.nvidia.com/dgx/dgxvr-user-guide/hardware.html) permite hacer la cuenta desde cada bandeja. Hay 18 bandejas de cómputo, con cuatro GPU Rubin y dos CPU Vera en cada una. Al multiplicar se obtienen las 72 GPU y las 36 CPU del rack. Si todas las GPU están disponibles durante una hora, el máximo contable son 72 horas de GPU.
 
-Dos decisiones de despliegue
+{{ include_html("snippets/analisis-de-empresas/sp500/nvidia/contraste.html", anim_shell="on") }}
+
+Las barras ilustran ocupación. Una GPU ocupada puede estar generando una respuesta que el usuario descarte o ejecutando un segundo intento. Para pasar de la ocupación a una decisión de compra, cruzaría cada intervalo con solicitudes aceptadas a tiempo y con la longitud de su contexto. Si el pico exige reservar el rack entero, el coste de las horas ociosas sigue dentro de la cuenta del cliente.
+
+## Dos decisiones de despliegue
 
 Cognition sirve inferencia para Devin, una herramienta que trabaja sobre tareas de programación. En ese flujo, una respuesta puede generar una acción posterior y el usuario espera a que el conjunto termine. La velocidad agregada del servidor permite atender sesiones simultáneas. La experiencia individual depende también de los pasos secuenciales, las herramientas externas y las revisiones. Si una parte importante del tiempo se consume fuera del modelo, la mejora del servidor tendrá un efecto menor sobre la duración total.
 
@@ -109,8 +113,6 @@ En un proyecto industrial, el coste de una simulación fallida incluye las horas
 Una empresa con varias plantas puede tener reglas de acceso diferentes para cada conjunto de datos. Una plataforma compartida necesita permisos claros y costes asignados a cada proyecto. Si la capacidad se contabiliza solo por horas de GPU, un proyecto con mucha preparación de datos puede parecer barato aunque consuma muchas horas humanas. Esa diferencia puede cambiar qué proyectos reciben prioridad.
 
 ## Las cuentas y los compromisos
-
-Las cuentas y los compromisos
 
 {{ include_html("snippets/analisis-de-empresas/sp500/nvidia/escala.html", anim_shell="on") }}
 
@@ -134,8 +136,6 @@ El informe también explica que ciertas condiciones de financiación y aceptaci�
 
 ## Coste por tarea aceptada
 
-Coste por tarea aceptada
-
 Una prueba económica debe comparar la misma carga y el mismo nivel de servicio. Supongamos un mes de operación con 10.000 tareas aceptadas en una instalación existente. El coste total asignado es de 100.000 USD, incluidos capacidad, energía, red, personal y mantenimiento. El coste por tarea aceptada es de 10 USD. En una instalación nueva se gastan 120.000 USD y se aceptan 15.000 tareas con igual calidad y latencia. El coste unitario baja a 8 USD.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/nvidia/coste.html", anim_shell="on") }}
@@ -145,6 +145,8 @@ El ejemplo es hipotético. El coste total aumenta aunque el coste unitario baja.
 El coste incremental de la migración puede incluir adaptación de software, pruebas, formación y operación paralela. Si son gastos de una sola vez, deben distribuirse sobre un horizonte explícito o presentarse como desembolso inicial. Una comparación mensual que los excluya puede favorecer la nueva instalación durante el período de transición. También conviene distinguir gastos evitables de costes fijos que seguirán pagándose aunque se libere capacidad.
 
 Si se compran sistemas, el cálculo incorpora depreciación o una anualidad de capital, según la finalidad del análisis. No se deben contar ambas como costes independientes. Si se alquila, hay que incluir capacidad reservada sin usar, transferencias y tarifas de servicios adicionales. En ambos casos la energía debe medirse sobre el sistema completo cuando sea posible. Una cifra de potencia nominal sirve para planificar, pero no sustituye al consumo observado.
+
+## Qué trabajo cuenta como aceptado
 
 Para evaluar el trabajo aceptado, el equipo debe fijar una regla de revisión. En programación puede requerirse que una prueba funcional pase y que un responsable acepte el cambio. Los intentos fallidos y las sesiones abandonadas consumen recursos y deben permanecer en el numerador. Una mejora de la tasa de aceptación puede ser tan importante como el incremento del flujo de tokens.
 
@@ -157,8 +159,6 @@ El coste por tarea puede descomponerse para localizar la causa de una variación
 Una prueba debería registrar también los trabajos rechazados y las razones de rechazo. Si el equipo cambia el criterio de aceptación después de migrar, pierde comparabilidad. Conviene conservar una muestra revisada con la misma regla en ambos sistemas y revisar casos donde sus resultados discrepan. Una mejora económica robusta debe mantenerse cuando se incluyen costes de integración y tareas que no llegaron a buen término.
 
 ## Gobierno y límites de la tesis
-
-Gobierno y límites de la tesis
 
 Un despliegue requiere acuerdos entre ingeniería, compras, operaciones y seguridad. Ingeniería define la carga y los criterios de aceptación. Compras verifica precios, plazos y condiciones de soporte. Operaciones mide disponibilidad, energía y tiempos de recuperación. Seguridad controla accesos y el tratamiento de datos. Cada responsable necesita una evidencia que pueda revisar sin depender de un único indicador comercial.
 

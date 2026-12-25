@@ -2,6 +2,7 @@
 title: "Redeia: forecasting how much wind power reaches the grid"
 description: "How RedEOL accounts for responses to prices and what evidence is still needed to assess its value in power system operation."
 date: 2026-12-03
+date_modified: 2026-12-26
 lang: en
 seo_title: "Redeia: forecasting how much wind power reaches the grid"
 video_date: 2026-12-21
@@ -59,6 +60,12 @@ Consider a hypothetical hour with three farms. The weather forecast totals 300 M
 The example can conceal errors that cancel each other out. If one farm delivers 20 MWh more than forecast and another delivers 20 less, the aggregate error is zero. The sum of absolute errors by farm is 40 MWh. I would publish both measures and specify the forecast horizon. I would also separate hours with technical restrictions and availability failures. The aggregate error helps us understand the system balance. The detail by installation reveals whether an apparent improvement comes from large errors cancelling each other out.
 
 {{ include_html("snippets/analisis-de-empresas/redeia/balance.html", anim_shell="on") }}
+
+Two hours with identical wind and prices can end with very different deliveries if the grid limit changes. To evaluate RedEOL I would retain the time the constraint became known. Including a later instruction in the forecast would give it an advantage the control room could never reproduce.
+
+{{ include_html("snippets/analisis-de-empresas/redeia/contraste.html", anim_shell="on") }}
+
+The timing of the instruction also changes the economics. If the operator already knew the limit, an adjusted delivery forecast might avoid buying balancing energy at short notice. If the instruction came later, the same deviation measures exposure to a grid change. Publishing the two series separately would reveal where to improve the forecast and where faster communication of constraints would help more.
 
 ## What we know about the earlier forecasts
 

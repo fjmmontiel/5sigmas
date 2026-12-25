@@ -4,7 +4,7 @@ seo_title: Rio Tinto · Llevar mineral al puerto y detectar desgaste antes de un
 description: Ferrocarril · Acortar el ciclo de transporte · Mantenimiento · Avisar antes de que falle una trituradora
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: 2026-12-26
 hide:
 - navigation
 video: rio-tinto-video.mp4
@@ -78,6 +78,8 @@ La secuencia comprende carga, circulación, descarga, retorno y disponibilidad d
 
 La diferencia entre capacidad y producción resulta decisiva para interpretar el caso. Capacidad es lo que la red podría mover bajo unas condiciones de carga y operación. Las toneladas entregadas son lo que efectivamente pasó por el circuito durante un periodo. La primera puede aumentar aunque la segunda permanezca estable por falta de mineral, mantenimiento portuario o restricciones comerciales. Si el producto disponible cambia de calidad, el precio y el tratamiento necesario pueden variar. El valor de una tonelada adicional depende de esa calidad y de los costes para llevarla al mercado.
 
+## Qué controla el tren y qué supervisa el operador
+
 **Qué aporta la automatización.** Rio Tinto informó en diciembre de 2018 de más de un millón de kilómetros recorridos de forma autónoma. Describió cámaras a bordo para supervisión desde el centro de operaciones y circuitos públicos equipados con CCTV. En julio había indicado que la primera entrega siguió a la aprobación regulatoria de mayo. La supervisión remota y el trabajo de campo siguen formando parte del sistema. La empresa comunicó que trabajaba con los conductores durante la transición y que entonces no esperaba despidos en 2019 derivados del despliegue. Ese anuncio no mide el efecto laboral a largo plazo. [S09](https://www.riotinto.com/news/releases/2018/world-first-autonomous-trains-deployed) · [S03](https://www.riotinto.com/en/news/releases/2018/first-autohaul-delivery)
 
 La descripción pública de AutoHaul corresponde a automatización de trenes con supervisión. No especifica qué parte de las decisiones de circulación emplea aprendizaje automático. El seminario sí describe por separado un equipo multidisciplinar que usa datos ferroviarios y bosques aleatorios para priorizar mantenimiento. La empresa comunicó más del 90 % de precisión al predecir la retirada óptima de defectos existentes y más del 80 % al predecir la ubicación de defectos futuros. Faltan detalles sobre muestras, definición de precisión y evaluación temporal. Esos porcentajes no deben trasladarse al resultado de circulación de AutoHaul. [S05](https://www.riotinto.com/-/media/Content/Documents/Invest/Presentations/2019/RT-Investor-Seminar-2019-speech.pdf#page=16)
@@ -90,11 +92,15 @@ La autorización de inversión y el beneficio observado pertenecen a momentos di
 
 En junio de 2019 el Gobierno de Australia Occidental informó de más de tres millones de kilómetros recorridos autónomamente. Describió trenes de 2,4 kilómetros que conectaban 16 minas con Dampier y Cape Lambert, y cámaras que transmitían al centro de Perth. Los kilómetros dan una medida de exposición operativa acumulada. Para comparar seguridad harían falta incidentes definidos de forma equivalente, distancias, severidad y condiciones de operación de los grupos comparados. El anuncio de celebración no publica esa evaluación. [S12](https://www.wa.gov.au/government/media-statements/McGowan%20Labor%20Government/McGowan-Government-congratulates-Rio-Tinto-on-AutoHaul-20190614)
 
+## Por qué importa la dispersión de los ciclos
+
 Una media de ciclo oculta diferencias entre rutas. El horario de un tren cargado depende de los cruces con otros trenes y de la disponibilidad de la terminal. La vuelta puede hacerse con otra velocidad y con distintas restricciones. Si una mejora reduce las esperas en un corredor pero las aumenta en otro, el resultado agregado dependerá de la mezcla de rutas. Una comparación útil mantendría constantes las rutas y separaría tiempo de marcha, carga, descarga y espera. La utilización liberada solo genera capacidad comercial cuando los intervalos disponibles pueden asignarse a servicios adicionales.
 
 La asignación del resultado requiere distinguir dos preguntas. Para evaluar el sistema completo, la referencia sería el coste del servicio ferroviario anterior, ajustado por tráfico y cambios de infraestructura. Para evaluar una actualización concreta, conviene comparar configuraciones que compartan la misma automatización y difieran solo en la función modificada. La primera comparación responde al valor del programa y la segunda al de la nueva inversión. Si se usa el coste histórico como si fuera el coste evitable hoy, se puede rechazar una mejora rentable o aprobar una que no cubre sus gastos futuros.
 
 También importa cuándo se utiliza la capacidad. Una hora disponible en una franja sin mineral o sin espacio en puerto puede valer poco. Una hora en el periodo de máxima demanda puede evitar demoras de embarque. El despacho debería registrar los intervalos liberados, cuáles se emplearon y qué desplazaron. Si se ahorran locomotoras, hay que comprobar si se evitó realmente una compra o si las unidades quedaron como reserva. La reserva puede mejorar resiliencia, cuyo valor debe estimarse con escenarios de interrupción.
+
+## El límite económico lo pone el puerto
 
 **Prueba económica ferroviaria propuesta.** Supongamos una red hipotética cuya mina puede aportar 330 millones de toneladas al año, cuyo ferrocarril puede mover 320 y cuyo puerto puede cargar 325. Con los tres eslabones en serie, el límite inicial es 320. Si una intervención eleva la capacidad ferroviaria a 330, el puerto pasa a limitar la entrega a 325. El máximo incremento entregado sería 5 millones de toneladas, aun cuando el ferrocarril gane 10 millones de capacidad. Este ejemplo simplifica variabilidad, inventarios y calidad. No reproduce las capacidades reales del Pilbara.
 
@@ -103,6 +109,12 @@ Si cada tonelada adicional aporta 12 dólares de margen de contribución despué
 Si el puerto solo pudiera cargar 321 millones, el incremento entregable sería un millón y el saldo pasaría a −20,9 millones. Si el precio del mineral bajara, el margen de contribución también podría reducirse. Si el ferrocarril liberara material sin mover más toneladas, habría que valorar compras evitadas y costes de operación ahorrados. La inversión histórica de 940 millones y las 10 millones de toneladas de capacidad comunicadas no permiten calcular un retorno real: difieren las fechas, faltan flujos incrementales y se desconoce el calendario de beneficios.
 
 Una prueba real seguiría ciclos por ruta y tipo de tren, horas de espera en carga y descarga, toneladas cargadas y entregadas, disponibilidad de locomotoras y restricciones de velocidad. Compararía periodos con tráfico, mineral, meteorología y trabajos de vía equivalentes. Las intervenciones simultáneas deberían identificarse por fecha para separar efectos. La seguridad y los requisitos regulatorios fijarían límites previos de operación. Una mejora de productividad que exigiera más riesgo operativo no cumpliría el criterio de aceptación.
+
+Imaginemos que AutoHaul permite presentar veinticuatro trenes en la terminal durante un turno. Si el parque de mineral está lleno y el siguiente buque se retrasa, adelantar la llegada puede alargar la cola del descargador. La comparación cambia cuando el buque retira material a tiempo para dejar espacio libre.
+
+{{ include_html("snippets/analisis-de-empresas/europa/rio-tinto/contraste.html", anim_shell="on") }}
+
+Para distinguir una venta adicional de un simple cambio de turno, seguiría esos trenes hasta el embarque y comprobaría el inventario al cierre del mes. Si el volumen embarcado acaba igual, todavía queda una pregunta económica. ¿Se pudo cumplir el mismo programa con menos locomotoras o menos horas extraordinarias? Esa ganancia se buscaría en la utilización de la flota y en el coste de operación.
 
 ## Mantenimiento · Avisar antes de que falle una trituradora
 
@@ -116,6 +128,8 @@ El 94 % se refiere a tiempo de producción perdido en trituradoras del Pilbara. 
 
 El mismo informe describió un modelo de mezcla de mineral para reducir bloqueos. En un piloto de 2019 en Hope Downs 1, Rio Tinto comunicó una reducción del 40 % del tiempo de parada de planta y señaló que había extendido modelos a otras cinco minas. Ese resultado corresponde al modelo de mezcla y a un piloto distinto. Ayuda a identificar otra causa posible de interrupciones, relacionada con las características del material que entra en planta. Las dos reducciones no se suman y no comparten necesariamente la misma base de medición. [S06](https://www.riotinto.com/-/media/content/documents/invest/reports/annual-reports/2020/rt-annual-report-strategic-2020.pdf?rev=9dfde6be489c4d0ebd523c16e4b6cd5b#page=63)
 
+## El valor de recuperar una hora de trituración
+
 **Prueba económica propuesta.** Un operador puede comparar trituradoras similares por horas de funcionamiento, mineral, carga y antigüedad. Debe contar fallos detectados con tiempo útil, falsas alertas, fallos sin aviso y horas de parada programada y no programada. Una señal que evita una avería grave puede valer mucho más que varias alertas acertadas sobre problemas menores. Conviene registrar también horas de inspección, repuestos consumidos y trabajos desplazados. El indicador central es coste completo por tonelada útil, acompañado de disponibilidad y seguridad dentro de límites acordados.
 
 Supongamos que una trituradora pierde 100 horas al año y procesa 2.000 toneladas por hora efectiva cuando funciona. Recuperar 20 horas permitiría procesar hasta 40.000 toneladas adicionales. Si solo la mitad puede recorrer el resto del sistema y cada tonelada entregada aporta 12 dólares de contribución, el beneficio bruto incremental sería 240.000 dólares. Si el sistema y las revisiones cuestan 180.000 al año y las intervenciones adicionales 30.000, quedarían 30.000 antes de otros riesgos. Con una planta aguas abajo saturada, la producción adicional puede ser nula y la justificación dependería del mantenimiento evitado. Son supuestos, ajenos al 94 % comunicado por Rio Tinto.
@@ -125,6 +139,8 @@ Supongamos que una trituradora pierde 100 horas al año y procesa 2.000 tonelada
 Un comparador práctico usa alarmas por umbral y mantenimiento programado con los mismos sensores y personal. Así puede examinarse cuánto añade el pronóstico frente a una estrategia de inspección convencional. Si la intervención predictiva reduce fallos pero obliga a parar más veces, hay que contar ambos efectos. Si los grupos de equipos reciben mineral distinto o se renuevan componentes al mismo tiempo, una comparación simple antes y después puede atribuir al modelo cambios de otra causa. La medición por activo y periodo permite detectar esas diferencias.
 
 **Alternativa y escenario a 2028.**
+
+## Cómo contrastar las dos inversiones
 
 **Interpretación propia.** Una red con conductores y despacho centralizado puede mejorar horarios, composición de trenes y mantenimiento de vía. La comparación con AutoHaul debe usar el mismo nivel de servicio, restricciones y criterios de seguridad. También debe incorporar el coste de equipos a bordo, comunicaciones, centro de operaciones, formación y actualización del software. La supervisión y las respuestas a incidentes necesitan procedimientos claros, personal disponible y capacidad de mantener el servicio ante interrupciones. La información pública no detalla el coste incremental de cada componente.
 

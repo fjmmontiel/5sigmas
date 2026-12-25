@@ -5,7 +5,7 @@ description: "How apps choose where Foundation Models tasks run, what Private Cl
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: 2026-12-26
 hide:
   - navigation
 video_takeaways:
@@ -65,6 +65,12 @@ Apple’s commercial offering changed during the year. In September 2026 the com
 That difference matters when comparing results. A demonstration on a Mac in one market does not establish the same experience on a European iPhone. A survey mixing compatible and incompatible devices can obscure both success among eligible users and lack of access among others. Tests should record the operating system, version, language and region at the time. They should also distinguish an announced feature from one a person could actually use.
 
 Apple also said that certain features based on server models have variable daily limits. Expanded access is available in selected markets with certain iCloud+ plans. Limits can depend on the feature, request complexity and system demand. For a business incorporating AI into a recurring task, reaching a limit halfway through the working day can change the service’s usefulness. The workflow needs to account for that possibility and record how many tasks remain outstanding.
+
+To choose a default route for a notes app, I would test a connection dropping halfway through a meeting. The user should know which passages made it into the summary and retain any pending text. A fluent result that omits the attachment containing the agreed price would fail the test even if the model returned an answer.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/apple/contraste.html", anim_shell="on") }}
+
+A second test comes when the network returns. If the user has edited the note, the app should preserve that version when offering a new summary. I would count review minutes and edits lost on each retry. That cost can change the choice between shortening the document with permission and waiting for the cloud route to become available again.
 
 ## Where the business sits
 

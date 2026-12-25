@@ -2,6 +2,7 @@
 title: "Enagás: qué añade una alerta al mantenimiento que ya existía"
 description: "Cómo evaluar las alertas de mantenimiento de Enagás, separar sus resultados de los estudios históricos y medir su valor económico."
 date: 2026-12-03
+date_modified: 2026-12-26
 lang: es
 seo_title: "Enagás: qué añade una alerta al mantenimiento que ya existía"
 video_date: 2026-12-21
@@ -85,6 +86,12 @@ Los avisos restantes merecen una clasificación cuidadosa. Un aviso sin hallazgo
 La antelación también necesita una referencia. Un aviso puede llegar antes de una revisión y después de que el equipo ya hubiera detectado el problema por otra vía. Para estimar el tiempo ganado interesa comparar el momento del aviso con el primer conocimiento documentado por el programa habitual. Si no existe esa referencia, se puede informar de la distancia entre aviso y hallazgo, aclarando que mide otra cosa. Una señal temprana sin una decisión distinta puede tener interés técnico y escaso efecto económico.
 
 La revisión corresponde al equipo responsable del mantenimiento. Las fuentes describen participación de expertos y capacidad de evaluación técnica, aunque no detallan una regla pública y uniforme de escalado. El procedimiento concreto, la autorización y los límites de actuación pertenecen a los responsables de la instalación. Una evaluación del negocio puede registrar quién revisó la señal y si cambió una decisión sin divulgar información operativa sensible.
+
+En las tres bombas de Huelva un aviso que repite el diagnóstico de la ronda anterior aporta una confirmación. Otro que permite adelantar la compra de un repuesto puede cambiar una parada. Para distinguirlos reconstruiría qué sabía mantenimiento a la hora de cada alerta de la prueba de concepto, sin incorporar partes escritos después.
+
+{{ include_html("snippets/analisis-de-empresas/enagas/contraste.html", anim_shell="on") }}
+
+Tomemos un repuesto que tarda tres semanas en llegar. Un aviso con diez días de ventaja sobre la ronda habitual podría seguir siendo demasiado tardío para modificar la intervención. Por cada bomba compararía la fecha más temprana de diagnóstico con el último día para pedir la pieza y tenerla a tiempo. Si el almacén ya disponía de ella, el posible beneficio pasa a depender de la disponibilidad del personal y de la ventana de mantenimiento.
 
 ## Un ejemplo de coste que puede salir mal
 

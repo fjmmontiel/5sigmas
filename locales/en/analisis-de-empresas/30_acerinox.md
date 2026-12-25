@@ -2,6 +2,7 @@
 title: "Acerinox · Surface inspection and predictive quality"
 description: "How to distinguish inspection volume from predictive quality and rework in the plant."
 date: 2026-12-03
+date_modified: 2026-12-26
 lang: en
 seo_title: "Acerinox · Surface inspection and predictive quality"
 video_date: 2026-12-21
@@ -71,6 +72,12 @@ In a plant, the relevant outcome may be the amount of material that reaches the 
 To distinguish these cases, I would record the time and position of each alert, the independent check and the action taken. The unit of tracking would be a strip section linked to its coil and order. This avoids counting several images of one mark as several defects. I would also record a random sample of sections without alerts. Without that sample, the team would know which alerts were confirmed and leave missed defects unmeasured.
 
 The comparison would retain current safety and acceptance rules. In a first phase, the new system could generate signals in parallel without changing production decisions. A quality team would review a sample of alerted and non-alerted sections without knowing which method flagged them. Both methods would then be compared on the same sections. If the candidate outperforms the baseline under representative conditions, an authorised operational trial could measure which decisions and costs actually change.
+
+To identify a contribution from predictive quality within Beyond Excellence, I would follow batches of the same grade and thickness. Plant records would show when the process changed and how many tonnes needed another pass. Comparing those savings with the programme total would only make sense after deducting stoppages caused by false warnings.
+
+{{ include_html("snippets/analisis-de-empresas/acerinox/contraste.html", anim_shell="on") }}
+
+Imagine two coils with the same mark. On the first, the team adjusts the process in time to keep the specified finish. On the second, the customer accepts another finish at a lower price. Comparing those choices requires sales staff to link the order and final invoice to the flagged length of strip. If the discount is smaller than the reprocessing cost, accepting a different finish could preserve more margin even as the first-quality rate deteriorates.
 
 ## A test that could disprove the improvement
 

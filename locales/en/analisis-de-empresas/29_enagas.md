@@ -2,6 +2,7 @@
 title: "Enagás: what does an alert add to an established maintenance programme?"
 description: "How to assess Enagás’s maintenance alerts, distinguish their results from historical studies and measure their economic value."
 date: 2026-12-03
+date_modified: 2026-12-26
 lang: en
 seo_title: "Enagás: what does an alert add to an established maintenance programme?"
 video_date: 2026-12-21
@@ -65,6 +66,12 @@ The remaining alerts need careful classification. An alert without a finding may
 Lead time also needs a reference point. An alert may arrive before a review but after the team has already identified the problem by another route. To estimate time gained, the alert timestamp should be compared with the first documented awareness under the usual programme. Without that reference, the interval between alert and finding can be reported, with the clarification that it measures something else. An early signal that changes no decision may have technical interest and little economic effect.
 
 The team responsible for maintenance conducts the review. The sources describe expert involvement and the ability of technical staff to assess signals, although they do not detail a uniform public rule for escalation. The specific procedure, authorisation and limits of action belong to the people responsible for the facility. A business assessment can record who reviewed the signal and whether it changed a decision without disclosing sensitive operational information.
+
+Across the three Huelva pumps, a warning repeating the last inspection’s diagnosis provides confirmation. One that lets staff order a spare sooner could change a shutdown. To tell them apart, I would reconstruct what maintenance knew at each alert in the proof of concept, excluding reports written later.
+
+{{ include_html("snippets/analisis-de-empresas/enagas/contraste.html", anim_shell="on") }}
+
+Consider a spare with a three-week lead time. A warning ten days ahead of the scheduled inspection might still arrive too late to change the intervention. For each pump I would compare the earliest diagnosis with the last day to order the part for timely delivery. If it was already in stock, the potential benefit instead depends on crew availability and the maintenance window.
 
 ## An example where the costs can outweigh the benefits
 
