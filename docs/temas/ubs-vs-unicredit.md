@@ -4,14 +4,19 @@ seo_title: "UBS vs UniCredit: IA en asesoramiento y control bancario"
 description: "Red, CORISC XAI, DealSync y control de cheques: comparación de la IA aplicada al asesoramiento y operaciones."
 keywords: "UBS, UniCredit, IA en banca, Red, CORISC, DealSync, cheques"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # UBS vs UniCredit: IA en asesoramiento y control bancario
 
-UBS y UniCredit proporcionan dos formas de observar la IA en la banca europea. Ambas combinan aplicaciones orientadas a profesionales con automatización de procesos de control. Pero las tareas y los denominadores son diferentes: encontrar una referencia, identificar una empresa idónea, revisar una alerta y comprobar la imagen de un cheque.
+UBS ayuda al asesor a encontrar una fuente. UniCredit ayuda al cliente a encontrar una empresa con la que negociar. **¿Qué tiene que pasar después para que la búsqueda tenga valor?**
+
+{{ include_html("snippets/temas/decisiones/ubs-vs-unicredit.html") }}
 
 ## Cuatro casos de uso
+
+<details markdown="1">
+<summary>Ver la tabla completa</summary>
 
 | Banco | Aplicación | Métrica comunicada | Resultado que evaluar |
 | --- | --- | --- | --- |
@@ -19,6 +24,8 @@ UBS y UniCredit proporcionan dos formas de observar la IA en la banca europea. A
 | UBS | CORISC XAI | Alrededor del 20 % de alertas gestionadas automáticamente | Alertas correctamente resueltas |
 | UniCredit | DealSync | 450 mandatos y más de 3.000 oportunidades identificadas desde lanzamiento en cuatro países | Mandatos que llegan a cierre |
 | UniCredit | Cheques | 5.000 cheques al día de media | Cheques correctamente tramitados |
+
+</details>
 
 UBS describe el acceso a Red para unos 100.000 empleados y un ahorro semanal medio de 80 minutos según opiniones de usuarios. No publica el tamaño de muestra ni el uso semanal efectivo. CORISC actúa sobre alertas de menor riesgo. La cifra superior a diez millones de alertas anuales corresponde al ecosistema de control más amplio y no permite extrapolar el 20 %. [UBS, innovación e IA](https://www.ubs.com/global/en/our-firm/what-we-do/technology/innovation-and-ai.html).
 
@@ -32,7 +39,9 @@ En control, la unidad común es un expediente resuelto con calidad comparable. U
 
 ## Una prueba económica
 
-Supongamos 10.000 entradas de un proceso de control. Automatizar 2.000 ahorra cinco minutos por entrada, unas 167 horas. Si el resto necesita un minuto adicional de validación, se consumen 133 horas, dejando solo 34 horas de capacidad antes de licencias y coste de errores. Este ejemplo hipotético muestra que la proporción automatizada necesita acompañarse de trabajo residual.
+{{ include_html("snippets/temas/decisiones/ubs-vs-unicredit-sim.html") }}
+
+Supongamos 10.000 entradas de un proceso de control. Automatizar 2.000 ahorra cinco minutos por entrada, unas 167 horas. Si el resto necesita un minuto adicional de validación, se consumen 133 horas, dejando 33 horas y 20 minutos de capacidad antes de licencias y coste de errores. Este ejemplo hipotético muestra que la proporción automatizada necesita acompañarse de trabajo residual.
 
 En asesoramiento estableceríamos otro panel: tiempo por respuesta verificada, candidatos aceptados por mandato, conversaciones iniciadas, cierres en cohortes maduras y remuneración neta. Para el segundo grupo mediríamos falsos positivos y negativos, excepciones por canal y coste por expediente correcto. Nuestra comparación se sostendría si los resultados se repiten con el mismo criterio de aceptación después de ampliar la cobertura.
 

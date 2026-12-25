@@ -4,14 +4,19 @@ seo_title: "BBVA vs Santander: IA en el trabajo bancario"
 description: "Comparativa de BBVA y Santander: ADA, The Frame, Gravity, agentes y medición económica de la IA."
 keywords: "BBVA, Santander, IA en banca, agentes, ADA, Gravity, Blue, AI Banker"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # BBVA vs Santander: IA en el trabajo bancario
 
-Los dos bancos intentan extender la IA a procesos que atraviesan datos, sistemas y empleados. BBVA explica esta transformación mediante una plataforma de datos común y un modelo de gestión de agentes. Santander la vincula a la modernización tecnológica y a una función global de Data & AI con atribución financiera. La pregunta comparativa es cuánto trabajo correcto se consigue reutilizar entre mercados.
+En BBVA, un gestor prepara una reunión con ayuda de la IA. En Santander Brasil, un cliente pide que se revise un pago. **¿Cuánto trabajo ahorra cada banco después de comprobar el resultado?**
+
+{{ include_html("snippets/temas/decisiones/bbva-vs-santander.html") }}
 
 ## Qué habilita cada infraestructura
+
+<details markdown="1">
+<summary>Ver la tabla completa</summary>
 
 | Eje | BBVA | Santander |
 | --- | --- | --- |
@@ -19,6 +24,8 @@ Los dos bancos intentan extender la IA a procesos que atraviesan datos, sistemas
 | Organización | The Eight y The Frame, modelo para agentes | Data & AI global, negocios y equipos locales |
 | Ejemplos | Blue, AI Banker | Speech Analytics, reclamaciones de tarjeta en Brasil |
 | Prueba económica | Resolución, calidad del asesoramiento y coste por expediente | Valor de Data & AI y resultados por proceso |
+
+</details>
 
 ADA unifica la plataforma de datos cuyo despliegue BBVA declaró completo en 2025. The Frame incorpora límites sobre el acceso a datos y sistemas y distingue acciones con supervisión. Gravity permite probar cargas de manera paralela durante la migración del core; Santander comunicó la culminación española en junio de 2025. Son capacidades de infraestructura con funciones diferentes. [BBVA, plataforma común](https://www.bbva.com/en/innovation/bbva-completes-its-global-move-to-the-cloud-with-a-single-data-and-artificial-intelligence-platform/) · [BBVA, modelo de agentes](https://www.bbva.com/en/innovation/bbva-creates-a-model-to-scale-ai-across-the-group-and-drive-its-customer-centric-transformation/) · [Santander, Gravity en España](https://www.santander.com/en/press-room/press-releases/2025/06/santander-completes-the-digitalization-of-its-technology-infrastructure-in-spain-with-the-deployment-of-gravity).
 
@@ -33,6 +40,8 @@ Una consulta, una reunión y un expediente de fraude son resultados de naturalez
 ## El coste de reutilizar un proceso
 
 Santander atribuyó 194 millones de euros acumulados a Data & AI en 9M26, sumando ingresos incrementales, ahorros y menores provisiones crediticias. Su objetivo supera los 1.000 millones de euros de ritmo anual en 2028 respecto a la base de 2025. La cifra requiere conciliación con el coste de ejecución y el contrafactual de negocio. [Santander, presentación 9M26](https://www.santander.com/content/dam/santander-com/en/documentos/presentacion-institucional/2026/pi-2026-institutional-presentation-9m26-en.pdf#page=34).
+
+{{ include_html("snippets/temas/decisiones/bbva-vs-santander-sim.html") }}
 
 Consideremos un agente hipotético que ahorra seis minutos en 120.000 expedientes al año. Son 12.000 horas, valoradas en 420.000 € a un coste de 35 € por hora. Si la extensión a un país nuevo añade cuatro minutos de revisión por expediente, quedan solo 4.000 horas liberadas, valoradas en 140.000 €, antes de licencias y despliegue.
 

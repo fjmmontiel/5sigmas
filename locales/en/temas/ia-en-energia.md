@@ -4,12 +4,14 @@ seo_title: "AI in energy for power grids, wind farms and maintenance"
 description: "AI use cases at Iberdrola, Enel Green Power, Shell. Compare decisions, performance measures and the limits of published evidence."
 keywords: "AI in energy, Iberdrola, Enel Green Power, Shell"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # AI in energy for power grids, wind farms and maintenance
 
 An alert can predict a breakdown without changing output. To estimate the impact of AI in energy, work out what the asset could have generated or carried during the hours it recovered.
+
+{{ include_html("snippets/temas/decisiones/ia-en-energia.html") }}
 
 ## What each company uses AI to decide
 
@@ -32,6 +34,8 @@ Equipment readings can give maintenance teams advance warning. A signal changes 
 [Report on Shell](/en/analisis-de-empresas/europa/shell/) · [Video on Shell](/en/videos/analisis-de-empresas/europa/shell-video/)
 
 ## How much are two hours of turbine uptime worth?
+
+{{ include_html("snippets/temas/decisiones/ia-en-energia-sim.html") }}
 
 Suppose the wind could sustain 3 MW for two hours. That puts 6 MWh within reach. If the grid can take only 1 MW of additional power throughout that period, the meter would record at most 2 extra MWh. In still air the figure would be zero.
 

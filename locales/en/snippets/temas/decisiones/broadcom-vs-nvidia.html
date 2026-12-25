@@ -1,0 +1,23 @@
+<div class="s5-decisions" data-anim-fullscreen="on" data-anim-contrast="force">
+<link rel="stylesheet" href="/assets/stylesheets/decisiones.css">
+<div class="dv-kicker">Two AI use cases</div>
+<div class="dv-title">What does your inference workload need?</div>
+<fieldset class="dv-switch" aria-label="What to compare">
+<label><input type="radio" name="broadcom-vs-nvidia" value="0" checked><span>Process</span></label>
+<label><input type="radio" name="broadcom-vs-nvidia" value="1"><span>Evidence</span></label>
+<label><input type="radio" name="broadcom-vs-nvidia" value="2"><span>What to track</span></label>
+</fieldset>
+<div class="dv-pair">
+<div class="dv-side"><div class="dv-name">Broadcom</div><div class="dv-art"><img src="/assets/images/decisiones/asic.svg" alt="" width="300" height="154"></div><div>
+<div class="dv-fact"><div class="dv-stage">Fit the chip to the job</div><div class="dv-body">A custom accelerator focuses resources on recurring operations.</div></div>
+<div class="dv-fact"><div class="dv-stage">Jalapeño versus GB200</div><div class="dv-body">OpenAI reported about 1.9× in mixed tokens per second per nominal chip kW on GPT-OSS 120B.</div></div>
+<div class="dv-fact"><div class="dv-stage">Accelerator utilisation</div><div class="dv-body">How many hours a month can you use the specialised design?</div></div>
+</div></div>
+<div class="dv-side"><div class="dv-name">NVIDIA</div><div class="dv-art"><img src="/assets/images/decisiones/rack.svg" alt="" width="300" height="154"></div><div>
+<div class="dv-fact"><div class="dv-stage">Coordinate a system</div><div class="dv-body">GPUs exchange data over the network as software distributes the work.</div></div>
+<div class="dv-fact"><div class="dv-stage">Rubin versus GB200 NVL72</div><div class="dv-body">Cognition reported up to 4.8× aggregate token throughput on SWE-2 workloads.</div></div>
+<div class="dv-fact"><div class="dv-stage">Cost per usable response</div><div class="dv-body">How many responses meet both quality and time targets?</div></div>
+</div></div>
+</div>
+<div class="dv-note">The published tests measure different things. Replay the same requests with identical quality and latency requirements.</div>
+</div>

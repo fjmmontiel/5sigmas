@@ -4,14 +4,19 @@ seo_title: "Walmart vs Inditex: AI from shopping to store operations"
 description: "Compare Sparky, Zara Try-on and store work coordination to evaluate retail AI."
 keywords: "Walmart, Inditex, Sparky, Zara Try-on, retail AI, inventory, ecommerce"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # Walmart vs Inditex: AI from shopping to store operations
 
-Walmart and Inditex integrate physical and digital channels, but a grocery basket and a fashion choice require different information. Walmart describes an assistant that helps assemble a basket and tools for planning replenishment. Inditex describes virtual try-on and data capabilities that can support coordination across its fashion business.
+Walmart helps you fill your basket. Zara shows you how a garment might look. **The margin depends on what you actually receive and what you decide to keep.**
+
+{{ include_html("snippets/temas/decisiones/walmart-vs-inditex.html") }}
 
 ## The promise to the shopper
+
+<details markdown="1">
+<summary>View the full comparison table</summary>
 
 | Dimension | Walmart | Inditex |
 | --- | --- | --- |
@@ -19,6 +24,8 @@ Walmart and Inditex integrate physical and digital channels, but a grocery baske
 | Constraint | Basket availability and fulfillment | Product representation, availability and selection |
 | Operations | Suggested priorities for associates | Integrated logistics and data capabilities |
 | Final outcome | Fulfilled order | Order retained by customer |
+
+</details>
 
 In Q3 FY2027 Walmart reported 129% year-over-year growth in US Sparky usage, without specifying the precise usage denominator. Inditex reported more than 7 million Try-on sessions in 43 markets in March 2026. These represent activity under different definitions and time windows. [Walmart Q3 FY27](https://corporate.walmart.com/content/corporate/en_us/news/2026/11/walmart-releases-q3-fy27-earnings.html) · [Inditex FY2025](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results).
 
@@ -31,6 +38,8 @@ A Zara visualization may help a shopper choose between garments, but the item an
 The shared implication is that catalog data, inventory accuracy and access permissions affect AI usefulness. Product characteristics determine which errors matter most. At Walmart it might be a lost component of a basket; at Zara it might be an incorrect expectation leading to a return.
 
 ## From click to margin
+
+{{ include_html("snippets/temas/decisiones/walmart-vs-inditex-sim.html") }}
 
 Imagine 10,000 eligible baskets. A two percentage point improvement in fulfilled orders adds 200 orders. At €8 contribution per order, added value would be €1,600 before inference and operating costs. If 100 orders require further handling at an average €7 each, €900 remains. This is an illustrative scenario.
 

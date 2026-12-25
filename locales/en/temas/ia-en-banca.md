@@ -4,12 +4,14 @@ seo_title: "How five banks use AI in branches, payments and research"
 description: "AI use cases at BBVA, Santander, CaixaBank, UBS, UniCredit. Compare decisions, performance measures and the limits of published evidence."
 keywords: "AI in banking, BBVA, Santander, CaixaBank, UBS, UniCredit"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # How five banks use AI in branches, payments and research
 
 In banking, the cost of a mistake depends on what the next screen lets someone do. A missing detail in a summary sends an analyst back to the document. A payment alert ranked too low can leave a transaction unchecked.
+
+{{ include_html("snippets/temas/decisiones/ia-en-banca.html") }}
 
 ## What each company uses AI to decide
 
@@ -44,6 +46,8 @@ DealSync suggests potential counterparties for acquisitions and sales. The clien
 [Report on UniCredit](/en/analisis-de-empresas/europa/unicredit/) · [Video on UniCredit](/en/videos/analisis-de-empresas/europa/unicredit-video/)
 
 ## Is handling more enquiries per hour enough?
+
+{{ include_html("snippets/temas/decisiones/ia-en-banca-sim.html") }}
 
 Suppose a team handles 120 enquiries a day, up from 100. If reopened cases rise from 5 to 30, first-time resolutions fall from 95 to 90. Group contacts by customer and issue over a fixed period to test that explanation.
 

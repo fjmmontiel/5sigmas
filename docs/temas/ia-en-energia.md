@@ -4,12 +4,14 @@ seo_title: "IA en energía para redes, parques eólicos y mantenimiento"
 description: "Casos de IA en Iberdrola, Enel Green Power, Shell. Decisiones, indicadores y límites de la evidencia publicada."
 keywords: "IA en energía, Iberdrola, Enel Green Power, Shell"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # IA en energía para redes, parques eólicos y mantenimiento
 
 Una alerta puede anticipar una avería y aun así no cambiar la producción. Para estimar el efecto de la IA en energía hay que reconstruir qué habría podido generar o transportar el activo durante las horas que se recuperaron.
+
+{{ include_html("snippets/temas/decisiones/ia-en-energia.html") }}
 
 ## Qué decisión cambia en cada empresa
 
@@ -32,6 +34,8 @@ Los datos de los equipos permiten anticipar intervenciones. Una señal solo camb
 [Informe de Shell](/analisis-de-empresas/europa/shell/) · [Vídeo de Shell](/videos/analisis-de-empresas/europa/shell-video/)
 
 ## ¿Cuánto vale recuperar dos horas de un aerogenerador?
+
+{{ include_html("snippets/temas/decisiones/ia-en-energia-sim.html") }}
 
 Supongamos que el viento permitiría producir 3 MW durante dos horas. El máximo recuperable sería 6 MWh. Si la red solo admite 1 MW adicional en ese intervalo, el contador registraría como mucho 2 MWh extra. Con calma total, serían cero.
 

@@ -4,14 +4,19 @@ seo_title: "Inditex vs Fast Retailing: AI from fitting room to product design"
 description: "Compare AI at Zara and UNIQLO through virtual try-on, customer feedback, product design and business metrics."
 keywords: "Inditex, Fast Retailing, Zara, UNIQLO, fashion AI, virtual try-on, product design"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # Inditex vs Fast Retailing: AI from fitting room to product design
 
-Zara and UNIQLO collect signals from shoppers at different moments. A Zara Try-on user wants to see an existing garment on a personal avatar. A UNIQLO customer's feedback about an existing shirt may inform the design of its successor. Those different starting points determine how long it takes to measure an economic outcome.
+Zara helps you decide whether to buy a garment. UNIQLO uses customer feedback to shape the next one. **You can measure a sale in days. A redesign may take a season to assess.**
+
+{{ include_html("snippets/temas/decisiones/inditex-vs-fast-retailing.html") }}
 
 ## Two routes from data to decisions
+
+<details markdown="1">
+<summary>View the full comparison table</summary>
 
 | Dimension | Inditex | Fast Retailing |
 | --- | --- | --- |
@@ -20,6 +25,8 @@ Zara and UNIQLO collect signals from shoppers at different moments. A Zara Try-o
 | Immediate output | Generated visualization | Organized information for teams |
 | Subsequent decision | Customer's choice | Commercial or design change |
 | Reported metric | More than 7 million sessions across 43 markets (March 2026) | 39.21 million pieces of feedback received (FY2025) |
+
+</details>
 
 Feedback count measures the volume of incoming information. Session count measures activity in a feature. The disclosures provide no shared denominator for measuring AI penetration. [Inditex FY2025 results](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results) · [Fast Retailing 2025 annual report, customer service interview](https://www.fastretailing.com/eng/ir/library/pdf/ar2025_en_06.pdf#page=4).
 
@@ -32,6 +39,8 @@ UNIQLO faces a prioritization problem. A request for a softer shirt may concern 
 ## Comparing the economics
 
 A Zara experiment could track eligible sessions, fulfilled orders, contribution margin and subsequent returns. For UNIQLO we would need cohorts of requests, time to prototype, approved product changes, full-price sales and markdowns.
+
+{{ include_html("snippets/temas/decisiones/inditex-vs-fast-retailing-sim.html") }}
 
 Imagine 100,000 eligible sessions, a 0.5 percentage point increase in retained orders and €20 contribution per order. The incremental value would be €10,000 before generation, review and operating costs. In design, a change that avoids €10 markdowns on 1,000 garments would produce €10,000 in gross benefit if units sell at full price and remaining costs stay constant. Both examples are hypothetical.
 

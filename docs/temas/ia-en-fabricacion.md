@@ -4,12 +4,14 @@ seo_title: "IA en fabricación industrial, control de línea e inspección"
 description: "Casos de IA en Philip Morris International, Siemens, Applied Materials. Decisiones, indicadores y límites de la evidencia publicada."
 keywords: "IA en fabricación industrial, Philip Morris International, Siemens, Applied Materials"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # IA en fabricación industrial, control de línea e inspección
 
 En una fábrica, acelerar una máquina puede aumentar la cola delante de la siguiente. La IA aporta valor cuando consigue que salgan más unidades conformes de la línea completa o permite detectar antes un defecto costoso.
+
+{{ include_html("snippets/temas/decisiones/ia-en-fabricacion.html") }}
 
 ## Qué decisión cambia en cada empresa
 
@@ -32,6 +34,8 @@ La inspección en Tampines y el diagnóstico de equipos instalados con AIx ocurr
 [Informe de Applied Materials](/analisis-de-empresas/sp500/applied-materials/) · [Vídeo de Applied Materials](/videos/analisis-de-empresas/sp500/applied-materials-video/)
 
 ## ¿Qué ocurre si el inspector da demasiadas alarmas?
+
+{{ include_html("snippets/temas/decisiones/ia-en-fabricacion-sim.html") }}
 
 En un turno hipotético con 10.000 piezas y 20 defectos, detectar 18 deja dos defectos sin identificar. Si además saltan 100 falsas alarmas, el equipo debe revisar 118 piezas para confirmar 18 fallos. Solo un 15 % de las alertas corresponde a defectos reales.
 

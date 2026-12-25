@@ -4,12 +4,14 @@ seo_title: "AI in retail, from garment design to shelf replenishment"
 description: "AI use cases at Fast Retailing, Inditex, Walmart, The Home Depot. Compare decisions, performance measures and the limits of published evidence."
 keywords: "AI in retail, Fast Retailing, Inditex, Walmart, The Home Depot"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # AI in retail, from garment design to shelf replenishment
 
 A size can show up in inventory and still be out of a shopper’s reach. Retail AI addresses different stages of that problem, from identifying a missing product to choosing which carton to open first in the stockroom.
+
+{{ include_html("snippets/temas/decisiones/ia-en-retail.html") }}
 
 ## What each company uses AI to decide
 
@@ -38,6 +40,8 @@ Sidekick directs staff to items that may need restocking. The test begins when s
 [Report on The Home Depot](/en/analisis-de-empresas/sp500/home-depot/) · [Video on The Home Depot](/en/videos/analisis-de-empresas/sp500/home-depot-video/)
 
 ## Did the store save a sale or simply move it?
+
+{{ include_html("snippets/temas/decisiones/ia-en-retail-sim.html") }}
 
 Imagine a store restocks a black T-shirt earlier and sells ten more units. If sales of blue T-shirts fall by eight, the category gains two units. Returns and the time spent looking for the carton still matter.
 

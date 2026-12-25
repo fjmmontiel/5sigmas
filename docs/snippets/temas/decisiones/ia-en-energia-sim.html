@@ -1,0 +1,17 @@
+<div class="s5-decisions" data-anim-fullscreen="on" data-anim-contrast="force">
+<div class="dv-kicker">Simulación · cifras hipotéticas</div>
+<div class="dv-title">¿Cuánta energía llega a la red?</div>
+<div data-scenario="ia-en-energia">
+<div class="dv-note">Dos horas de viento a 3 MW constantes permiten generar 6 MWh. La red limita la entrega.</div>
+<div class="dv-controls" hidden>
+<div class="dv-control"><label for="slider-ia-en-energia">Potencia adicional admitida (MW)</label><output for="slider-ia-en-energia"></output><input id="slider-ia-en-energia" type="range" min="0" max="3" step="0.1" value="1"></div>
+<div class="dv-scale"><span></span><span></span></div>
+</div>
+<div class="dv-chart" hidden>
+<div class="dv-row"><div class="dv-label"><span>Generación posible</span><b></b></div><div class="dv-track"><i></i></div></div>
+<div class="dv-row"><div class="dv-label"><span>Energía entregada</span><b></b></div><div class="dv-track"><i></i></div></div>
+</div>
+<div class="dv-result" hidden><div aria-live="polite">Energía que no se puede entregar <strong></strong></div><button type="button">Restablecer</button></div>
+</div>
+<script src="/assets/javascripts/decisiones.js" defer></script>
+</div>

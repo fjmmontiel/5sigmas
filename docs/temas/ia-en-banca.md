@@ -4,12 +4,14 @@ seo_title: "Cómo usan la IA cinco bancos, de la sucursal a los pagos"
 description: "Casos de IA en BBVA, Santander, CaixaBank, UBS, UniCredit. Decisiones, indicadores y límites de la evidencia publicada."
 keywords: "IA en banca, BBVA, Santander, CaixaBank, UBS, UniCredit"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # Cómo usan la IA cinco bancos, de la sucursal a los pagos
 
 En banca, el coste de un error depende de lo que permita hacer la pantalla siguiente. Un resumen incompleto obliga a volver al documento. Una alerta de pago mal priorizada puede dejar pasar una operación que requería revisión.
+
+{{ include_html("snippets/temas/decisiones/ia-en-banca.html") }}
 
 ## Qué decisión cambia en cada empresa
 
@@ -44,6 +46,8 @@ DealSync propone posibles contrapartes en operaciones de compraventa. El cliente
 [Informe de UniCredit](/analisis-de-empresas/europa/unicredit/) · [Vídeo de UniCredit](/videos/analisis-de-empresas/europa/unicredit-video/)
 
 ## ¿Basta con resolver más consultas por hora?
+
+{{ include_html("snippets/temas/decisiones/ia-en-banca-sim.html") }}
 
 Supongamos que un equipo pasa de 100 a 120 consultas diarias. Si antes reabría 5 y ahora reabre 30, las resueltas en el primer intento caen de 95 a 90. Para comprobarlo hay que agrupar los contactos de un mismo cliente y motivo durante un plazo fijo.
 

@@ -4,12 +4,14 @@ seo_title: "IA en retail, desde el diseño de la prenda hasta el estante"
 description: "Casos de IA en Fast Retailing, Inditex, Walmart, The Home Depot. Decisiones, indicadores y límites de la evidencia publicada."
 keywords: "IA en retail, Fast Retailing, Inditex, Walmart, The Home Depot"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # IA en retail, desde el diseño de la prenda hasta el estante
 
 Una talla puede figurar en el inventario y seguir fuera del alcance del comprador. Las aplicaciones de IA en retail intervienen en momentos distintos de ese problema, desde entender qué producto falta hasta decidir qué caja abrir primero en el almacén.
+
+{{ include_html("snippets/temas/decisiones/ia-en-retail.html") }}
 
 ## Qué decisión cambia en cada empresa
 
@@ -38,6 +40,8 @@ Sidekick orienta al personal hacia productos que necesitan reposición. La prueb
 [Informe de The Home Depot](/analisis-de-empresas/sp500/home-depot/) · [Vídeo de The Home Depot](/videos/analisis-de-empresas/sp500/home-depot-video/)
 
 ## ¿Cómo distinguir una venta recuperada de una sustitución?
+
+{{ include_html("snippets/temas/decisiones/ia-en-retail-sim.html") }}
 
 Imaginemos que se repone antes una camiseta negra y se venden diez unidades más. Si se venden ocho camisetas azules menos, el aumento neto de la categoría son dos unidades. Aún falta descontar devoluciones y el tiempo dedicado a buscar la caja.
 

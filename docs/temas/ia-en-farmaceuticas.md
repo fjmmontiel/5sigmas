@@ -4,12 +4,14 @@ seo_title: "IA en farmacéuticas, del ensayo clínico al lote de fábrica"
 description: "Casos de IA en Johnson & Johnson, Roche, Sanofi. Decisiones, indicadores y límites de la evidencia publicada."
 keywords: "IA en farmacéuticas, Johnson & Johnson, Roche, Sanofi"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # IA en farmacéuticas, del ensayo clínico al lote de fábrica
 
 En la industria farmacéutica, un modelo puede ayudar a elegir dónde abrir un ensayo, qué imagen revisar o qué lote investigar. Cada decisión deja una evidencia distinta. Un ahorro de fábrica apenas dice nada sobre el beneficio clínico de un tratamiento.
+
+{{ include_html("snippets/temas/decisiones/ia-en-farmaceuticas.html") }}
 
 ## Qué decisión cambia en cada empresa
 
@@ -32,6 +34,8 @@ El análisis de lotes permite investigar diferencias de rendimiento entre proces
 [Informe de Sanofi](/analisis-de-empresas/europa/sanofi/) · [Vídeo de Sanofi](/videos/analisis-de-empresas/europa/sanofi-video/)
 
 ## ¿Cómo comprobar una mejor selección de centros?
+
+{{ include_html("snippets/temas/decisiones/ia-en-farmaceuticas-sim.html") }}
 
 Imaginemos que diez centros previstos para un ensayo identifican a 200 candidatos y consiguen incorporar a 40 en tres meses. Otros diez identifican a 120 e incorporan a 48. La primera lista parecía más prometedora, pero la segunda incorporó a ocho personas más en el mismo plazo.
 
