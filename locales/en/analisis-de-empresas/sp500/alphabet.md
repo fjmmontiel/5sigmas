@@ -146,7 +146,7 @@ For a small publisher, traffic volatility may matter as much as the average. A d
 
 [Google, October link changes](https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/) · [Google, December Search Console updates](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/) · [Google, Personal Intelligence](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/)
 
-[Pew Research Center, browsing methods and results](https://www.pewresearch.org/short-reads/2025/07/21/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
+[Pew Research Center, browsing methods and results](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
 
 **Research cutoff** 21 December 2026. The purchase and economic scenario are hypothetical. Pew’s figures are observational and Alphabet’s accounts cover categories broader than AI Mode.
 

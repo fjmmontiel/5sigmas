@@ -54,7 +54,7 @@ Financial technology investment reached 25.001 billion yuan under the definition
 
 ### What changed in the budget since 2024
 
-In the [previous annual report](https://pic.bankofchina.com/bocappd/report/202504/P020250428606533404882.pdf#page=102), Bank of China recorded 23.81 billion yuan of investment in information technology, equivalent to 3.76% of operating income. Using the published technology amounts for 2024 and 2025 gives an increase of 1.19 billion, roughly 5%. The 2025 figure amounts to 3.79% of revenue. Relative spending moved by barely three basis points.
+In the [previous annual report](https://pic.bankofchina.com/bocappd/report/202504/P020250428606533404882.pdf#page=102), Bank of China recorded 23.809 billion yuan of investment in information technology, equivalent to 3.76% of operating income. Using the published technology amounts for 2024 and 2025 gives an increase of 1.192 billion, roughly 5%. The bank [reports a 2025 ratio of 3.80%](https://pic.bankofchina.com/bocappd/report/202603/P020260330594078083473.pdf#page=94). Dividing 25.001 billion yuan by the group’s operating income of 659.866 billion yuan gives 3.79%.
 
 Both reports refer to mainland Chinese statistical standards and use different English labels for the line. Before interpreting that one-basis-point difference I would check the denominator used by the bank and the projects included in each period. The comparison establishes scale. Valuing the assistant still requires isolating model charges, integration with the bank’s tools and output review.
 

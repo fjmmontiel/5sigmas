@@ -163,7 +163,7 @@ Para un editor pequeño, la volatilidad del tráfico puede importar tanto como s
 
 [Google, enlaces de octubre](https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/) · [Google, Search Console en diciembre](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/) · [Google, Personal Intelligence](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/)
 
-[Pew Research Center, método y resultados de navegación](https://www.pewresearch.org/short-reads/2025/07/21/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
+[Pew Research Center, método y resultados de navegación](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
 
 **Corte de investigación** 21 de diciembre de 2026. La compra y el escenario económico son hipotéticos. Las cifras de Pew son observacionales y las cuentas de Alphabet abarcan categorías más amplias que AI Mode.
 

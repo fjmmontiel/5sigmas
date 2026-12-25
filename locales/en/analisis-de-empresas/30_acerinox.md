@@ -126,5 +126,5 @@ The next reasonable decision would be to select a line and finish family where t
 [A6]: https://isr.es/es/soluciones/inspeccion-de-acero/
 [A7]: https://www.acerinox.com/export/sites/acerinox/es/accionistas-e-inversores/informacion-economica-financiera/informe-anual-integrado/.galleries/Informacion-Anual/Informe-Anual-Integrado-Grupo-Consolidado-2023.pdf#page=65
 [A8]: https://doi.org/10.3390/ma17010147
-[A9]: https://www.acerinox.com/export/sites/acerinox/.content/galerias/galeria-descargas/informacion-eco-financiera/memoria-e-informe-anual/Informe-de-Gestion-Consolidado-Grupo-Acerinox-2025.pdf#page=21
+[A9]: https://www.acerinox.com/wp-content/uploads/Informe-de-Gestion-Consolidado-Grupo-Acerinox-2025.pdf#page=21
 [A10]: https://www.cnmv.es/webservices/verdocumento/ver?t=%7B8bab2459-e48e-4137-b2f7-cc7b9204c4b4%7D
