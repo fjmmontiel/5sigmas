@@ -5,7 +5,7 @@ description: "How GE Aerospace reviews images of engine blades on the wing and a
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -67,6 +67,12 @@ Change management should record when the tool entered each facility. If training
 
 An evaluation sample can separate work by complexity and staff experience. If assistance is used mainly on simple cases, the average may favour it. Record eligibility criteria before the trial and keep excluded cases visible. Extending use to another category requires specific evidence on quality and duration.
 
+## One part can appear in many images
+
+A part photographed from ten angles offers ten opportunities to flag the same area. Counting images could give one observation ten rows in a report. To estimate shop workload I would group images by part and visit while retaining their original identifiers.
+
+The [inspection tool announced by GE Aerospace](https://www.geaerospace.com/news/press-releases/ge-aerospace-deploys-ai-driven-inspection-tool-maximize-narrowbody-engine-time-wing) sits within a broader set of [maintenance technologies](https://www.geaerospace.com/commercial/services/engine-maintenance-technologies). In reading its [account of AI across the life cycle](https://www.geaerospace.com/news/articles/india/ai-across-life-cycle-driving-engine-reliability-and-efficiency-bengaluru) I would distinguish flagged images, parts reviewed and decisions documented by qualified personnel.
+
 ## Materials forecasts before the shop visit
 
 The materials assistant addresses uncertainty before the engine arrives at the shop. The 2025 report describes an individual work-scope forecast for LEAP engines nine months ahead. Planners can use it to request materials earlier. A forecast is a revisable estimate. Actual scope depends on assessment of the engine and conditions confirmed during the visit. [GE Aerospace · 2025 annual report](https://www.geaerospace.com/investor-relations/annual-report)
@@ -88,6 +94,14 @@ Forecast value depends on supply. If a part is immediately available, anticipati
 Supplier capacity matters too. An early order that displaces other work may improve one visit and worsen another. Where a shared resource is limited, measure the effect across the shop’s portfolio. The local cost of an exception may appear small and accumulate when the same policy is applied to many visits.
 
 In materials, omission costs may concentrate in few visits. Average part accuracy can be high while one shortage greatly extends a stay. Weight shortages by turnaround impact and value surplus by time tied up. A comparison of purchasing decisions should preserve both dimensions to avoid favouring excess inventory.
+
+## When a signal changes a material order
+
+In a hypothetical example sixty images are flagged. If three belong to each part, twenty parts need review. Six per part leave ten. Ordering one replacement for every image would multiply the order before anyone knew the review outcome.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/decision.html", anim_shell="on") }}
+
+[TrueChoice Material](https://www.geaerospace.com/commercial/services/true-choice/material) provides the supply context. FAA material on [repair stations](https://www.faa.gov/hazmat/air_carriers/operations/part_145) and [maintenance records](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-9D_Ed_Upd.pdf#page=4) helps frame the evidence request. I would match orders to each part’s documented disposition and delivery date. An early alert only shortens a visit when material availability would otherwise have delayed the engine’s departure.
 
 ## From service to GE’s accounts
 

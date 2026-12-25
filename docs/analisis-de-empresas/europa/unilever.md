@@ -4,7 +4,7 @@ seo_title: Unilever · Qué ahorra un gemelo digital en un anuncio y en una fáb
 description: Cómo se mide el negocio tras separar Helados · TRESemmé Tailandia · Reutilizar la imagen del producto
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: unilever-video.mp4
@@ -92,6 +92,18 @@ Una prueba compararía encargos de dificultad similar asignados al flujo habitua
 
 La intención de compra requiere otra prueba. Mostrar dos versiones a audiencias comparables permitiría examinar respuesta comercial si precio, disponibilidad y exposición se mantienen estables. Una mejora de intención declarada puede ser útil como señal creativa, pero la decisión de ampliar gasto necesita observar ventas incrementales y contribución. La misma pieza puede funcionar mejor porque cambió el mensaje, la inversión en medios o la audiencia. Si todos esos elementos cambian juntos, el efecto específico del gemelo queda sin identificar.
 
+## La etiqueta que cambia a mitad de campaña
+
+Una marca prepara veinte imágenes para un mercado y recibe una etiqueta nueva cuando doce ya están aprobadas. El archivo tridimensional se actualiza una vez. Las doce piezas exportadas siguen mostrando el envase anterior hasta que alguien las vuelve a generar, revisa y sustituye en cada canal.
+
+La explicación de Unilever sobre [producción de imágenes](https://www.unilever.com/news/news-search/2025/unilever-reinvents-product-shoots-with-ai-for-faster-content-creation/) y su trabajo con [señales de consumo](https://hive-beta.unilever.com/news/news-search/2025/leveraging-social-insights-and-technology-to-meet-changing-consumer-behaviours/) sugieren dos relojes distintos. Uno mide cuánto se tarda en preparar una variante y el otro cuándo llega la versión correcta a la tienda. Registraría ambos con el identificador de envase y el país.
+
+## Cuántos usos recuperan el coste del modelo
+
+Imaginemos que preparar la réplica cuesta 1.200 euros y que cada pieza aprobada evita cien euros de fotografía, descontado el coste de producirla con la réplica. Hacen falta doce usos para empatar. Si seis de veinte piezas requieren una segunda aprobación de cincuenta euros cada una, quedan quinientos euros después de pagar la réplica.
+
+{{ include_html("snippets/analisis-de-empresas/europa/unilever/decision.html", anim_shell="on") }}
+
 ## Raeford · Anticipar límites de producción
 
 **Declaración de la empresa.** En junio de 2026 Unilever describió el gemelo de su planta de Raeford, Carolina del Norte. Apoya la producción de Dove, Degree y Axe y se aplica al flujo de fabricación de desodorantes en barra. Según el grupo, pudo predecir el 95 % de las restricciones de flujo y el caso registró un 20 % menos de desperdicio y un 10 % más de capacidad. La nota no publica el período, la línea base, el coste de integración ni la definición operativa completa de las restricciones. El acuerdo con Accenture anunciaba más de 40 gemelos nuevos para los 18 meses siguientes. Esa cifra es un plan y requiere confirmación de puesta en marcha. [Unilever, Raeford y acuerdo con Accenture, 17 de junio de 2026](https://www.unilever.com/news/news-search/2026/unilever-x-accenture-partnership-scales-digital-twins-across-global-manufacturing/).
@@ -133,6 +145,16 @@ La asignación del coste del gemelo cambia según el uso. Una licencia compartid
 El coste por unidad conforme puede expresarse como coste de material y operación dividido por unidades que superan los controles. Conviene acompañarlo de la cantidad absoluta producida. Si una línea reduce turnos y evita los productos difíciles, puede mejorar su media sin mejorar el proceso para el mismo conjunto de pedidos. Un análisis por formato y por turno ayuda a comprobar si la mejora se mantiene cuando vuelve la mezcla habitual.
 
 Para marketing existe un riesgo parecido si se eligen solo campañas con muchas adaptaciones. Las campañas pequeñas pueden no recuperar la inversión inicial. Un despliegue razonable puede empezar por productos con envases estables y uso repetido, conservar el proceso habitual para trabajos excepcionales y revisar la decisión cuando cambie el envase. El criterio económico es el coste esperado de las necesidades reales de cada marca.
+
+## El límite que cambia de máquina
+
+En una línea de desodorantes, una mejora en el llenado puede dejar más unidades esperando el empaquetado. Seguiría una orden desde la mezcla hasta la salida del último palé. Si la espera cambia de sitio y la expedición conserva su hora, la fábrica quizá haya ganado margen para atender una avería, aunque siga enviando el mismo volumen.
+
+## Lo que habría que repetir en otra fábrica
+
+El [despliegue con Accenture](https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-scales-digital-twins-across-global-manufacturing-network-with-accenture/) permite preguntar qué parte del modelo viaja de una planta a otra. Las [experiencias industriales de Unilever](https://www.unilever.com/news/news-search/2025/five-ways-unilevers-new-lighthouse-site-applies-ai-for-impact/) y la [red de fábricas del Foro Económico Mundial](https://www.weforum.org/media/new-global-lighthouse-sites-demonstrate-how-ai-is-rewiring-manufacturing-and-supply-chains) ofrecen referencias para elegir centros comparables. Seleccionaría dos líneas con formatos similares y registraría por separado la adaptación de sensores, el aprendizaje del equipo y las paradas programadas.
+
+Si la segunda planta tarda menos en instalar la herramienta pero necesita el mismo tiempo para estabilizar la producción, la ventaja de reutilización está en la instalación. Para presupuestar una tercera planta aplicaría el ahorro solo a esa partida.
 
 ## Qué tendría que cambiar para sostener la tesis
 

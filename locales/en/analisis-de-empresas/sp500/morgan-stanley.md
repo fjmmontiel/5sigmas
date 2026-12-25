@@ -5,7 +5,7 @@ description: "How Morgan Stanley uses AI to document client meetings and help ad
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -40,6 +40,18 @@ The June 2024 announcement says that, with client consent, Debrief generates not
 Consent determines whether the described capture can be used. Without it, the adviser needs a manual note-taking route. A change of mind during a meeting calls for the bank’s established procedure. Coverage calculations should include eligible and ineligible meetings. A percentage based only on recorded sessions can hide the actual share of work reached by the tool. A measured adoption rate should state whether it counts advisers, teams, meetings or completed notes.
 
 A note may capture the topic correctly while omitting an agreed date. The adviser should check commitments, owners and deadlines before finalising the follow-up. An evaluation can count omissions per meeting and corrections by type. Meetings with several participants may require more review. Comparing them with short conversations can change the average through meeting mix. A fair sample can group meetings by duration, number of participants and complexity of follow-up.
+
+## What the client left open
+
+“I’ll decide when the deposit matures” can appear in a summary as a decision already made. An adviser could find the right words in the draft alongside a task with the wrong date. I would check conditional statements and deadlines before polishing the tone of the email.
+
+The [Debrief launch](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) and [Celent recognition](https://www.morganstanley.com/press-releases/morgan-stanley-wins-2025-celent-model-wealth-manager-awards) describe the tool at two different points in time. The firm’s [AI organisation](https://www.morganstanley.com/about-us/technology/artificial-intelligence-firmwide-team) gives deployment context. To assess outcomes I would request an authorised sample of meetings in which the client left a decision open.
+
+FINRA’s material on [supervision](https://www.finra.org/sites/default/files/2026-03/FEFQ1_2026.pdf#page=3) and [emerging uses](https://www.finra.org/sites/default/files/2025-12/2026-annual-regulatory-oversight-report.pdf#page=25) helps frame questions for the reviewer. I would distinguish draft errors from those reaching the final record and check whether an email correction also reached the calendar.
+
+Twenty hypothetical drafts contain eight misclassified commitments. Correcting seven in the emails leaves one visible to the client. If only four tasks are updated, the team still has four inaccurate reminders.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/decision.html", anim_shell="on") }}
 
 ## AskResearchGPT brings research together
 

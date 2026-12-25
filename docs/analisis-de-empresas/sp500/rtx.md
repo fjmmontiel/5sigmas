@@ -4,7 +4,7 @@ seo_title: RTX · Cómo aplica la IA
 description: Revisar un motor civil con boroscopio · Comprobar kits para el cambio de motor
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: rtx-video.mp4
@@ -88,6 +88,12 @@ El análisis necesita una población elegible definida. Si la asistencia se usa 
 
 La relación entre la evidencia original y el informe es importante para las revisiones posteriores. Si un destinatario cuestiona una observación, el equipo necesita recuperar la fuente y el contexto de la decisión. Un informe rápido que dificulta esa recuperación puede aumentar el coste futuro. Conviene medir también el tiempo de resolver consultas posteriores y conservar una muestra de informes devueltos para analizar las causas.
 
+## Lo que cambia entre dos versiones del informe
+
+En un taller, el inspector corrige una referencia en el borrador y solicita otra imagen para una observación distinta. Contar dos ediciones oculta que la segunda obliga a buscar nueva evidencia. Separaría las correcciones de transcripción de las que alteran el trabajo pendiente.
+
+[EngineWise](https://www.rtx.com/en/prattwhitney/services/enginewise/intelligence) y el [análisis de aceite de Pratt & Whitney Canada](https://www.rtx.com/en/prattwhitney/blogs/airtime/2026/09/28/pwc-leading-the-way-in-engine-oil-analysis-technology) ilustran otras vías de observación del motor. Para cada hallazgo conservaría el origen exacto. Una lectura de otro momento puede aportar contexto y referirse a un estado anterior del equipo.
+
 ## Spot y la comprobación de kits
 
 GASCA utiliza Spot para comprobar kits de cambio de motores GTF. RTX describe un sistema robótico de visión que escanea los elementos y reduce aproximadamente un 70 % la carga manual de esa comprobación. La cifra se refiere a ese paso. La publicación no facilita número de kits, periodo ni coste de instalación. Tampoco establece una reducción del 70 % en el plazo completo de mantenimiento. [RTX · Spot](https://www.rtx.com/news/2026/09/18/how-rtx-is-using-ai-and-data-in-mro)
@@ -109,6 +115,14 @@ La escala de más de 150 elementos hace importante conservar una definición est
 En un ensayo de kits, la referencia debe reflejar las prácticas reales de control. Si se introduce una lista digital al mismo tiempo que la visión, el resultado combina ambos cambios. Una comparación adicional con lista digital y revisión humana permitiría estimar el aporte incremental de la visión. La decisión debe incluir el coste de mantener el inventario actualizado en las dos vías.
 
 El análisis por kit debería distinguir el tiempo de trabajo humano de la duración transcurrida. Una comprobación automatizada puede funcionar mientras el personal realiza otra tarea. Si la espera hasta la aceptación determina el inicio de un trabajo, ambas medidas resultan relevantes. Registrar las marcas de inicio, revisión y aceptación ayuda a identificar dónde se produce la ganancia y dónde permanece el cuello de botella.
+
+## El kit completo que todavía espera
+
+Los ejemplos de [organización del trabajo](https://www.rtx.com/news/2026/02/16/moving-faster-by-working-smarter) y [control de calidad de RTX](https://www.rtx.com/news/2026/02/10/automated-inspection) permiten preguntar qué ocurre después de la comprobación. Tomaría el momento en que el operario recibe el kit y contrastaría la hora con la disponibilidad del puesto. La [referencia de la FAA sobre talleres](https://www.faa.gov/hazmat/air_carriers/operations/part_145) ayuda a situar la responsabilidad de la organización.
+
+Si la comprobación baja de cuarenta a diez minutos desde el inicio del turno y el puesto queda libre en el minuto 35, el trabajo empieza cinco minutos antes. Los otros 25 pueden liberar al verificador para otra tarea. Contarlos también como tiempo ganado por el puesto duplicaría el beneficio.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/rtx/decision.html", anim_shell="on") }}
 
 ## De los casos a las cuentas de RTX
 

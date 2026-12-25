@@ -5,7 +5,7 @@ description: Reviewing cases that need attention · Reviewing changes to its own
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -62,6 +62,16 @@ An analyst may accept a proposal, amend it or request information before decidin
 A second review of a sample can reveal errors that never led to a customer complaint. The owner can select cases by type and severity, keep the selection stable across periods and compare it with a review independent of the first evaluator. If difficult cases are overrepresented, results should be reported by group or weighted according to their actual frequency. Otherwise the overall figure may change simply because the queue’s composition changed.
 
 Review needs protected time. When a shift is overloaded, an analyst may spend less time checking a proposal that looks routine. Acceptance may rise and recorded duration may fall. Neither change establishes that quality has been maintained. A sample reviewed later by another person can establish whether closures still meet the agreed criterion. The cost of that sample belongs to the evaluation programme and should appear in the budget when the net benefit of assistance is calculated.
+
+## What happens when nobody disagrees
+
+Two analysts and the assistant may agree because all three saw the same incomplete file. Reviewing disagreements alone excludes that shared failure. I would reserve some review time for randomly selected agreements and give a second team access to the original evidence.
+
+CrowdStrike describes [Charlotte AI capabilities](https://www.crowdstrike.com/en-us/platform/charlotte-ai/), the [role of an agent](https://www.crowdstrike.com/en-au/cybersecurity-101/artificial-intelligence/ai-agents/) and [workflow automation](https://www.crowdstrike.com/en-us/blog/new-falcon-fusion-features-refine-workflow-automation/). Its discussion of [AI governance](https://www.crowdstrike.com/en-us/cybersecurity-101/artificial-intelligence/ai-governance/) helps frame who reviews a shared decision. In each check I would record whether the outcome changed or the team simply completed the file.
+
+In this illustrative test there are a thousand decisions and twenty initial disagreements. Independent review finds ten errors among those twenty cases. Finding ten more among the 980 agreements doubles the number of detected errors even though initial agreement stays at 98%. These invented data illustrate a limitation of the metric.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/decision.html", anim_shell="on") }}
 
 ## Another queue inside the company
 

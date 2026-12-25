@@ -5,7 +5,7 @@ description: "How Eli Lilly uses simulation to test manufacturing changes and wh
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
   - navigation
 video_takeaways:
@@ -70,6 +70,18 @@ In Q3 2026 Lilly recorded &#36;24,397 million in revenue, versus &#36;17,601 mil
 {{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/escala.html", anim_shell="on") }}
 
 Manufacturing capacity and digital employee access can have different investment horizons. A plant has long-lived assets, qualification costs and utilisation constraints. An internal tool requires maintenance, version control and support while used. Comparison requires costs changing with each decision and a defined period. Released hours may become additional capacity without reducing expenditure. If staffing does not change, value may appear as more useful reviews. That conversion needs evidence of work actually completed.
+
+## How much of the budget can be attributed to AI
+
+Lilly announced a [3.5 billion dollar site in Lehigh Valley](https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-pennsylvanias-lehigh-valley-35-billion-site) and named machine learning and digital automation among the planned technologies. The figure covers the entire industrial project. Measuring actual AI spending would require payments made and a breakdown of equipment, integration, software and services attributable to that function.
+
+The [Limerick description](https://www.lilly.com/ie/who-we-are/about-lilly-limerick) gives another example of data integration and automation. The [lab announced with NVIDIA](https://nvidianews.nvidia.com/news/nvidia-and-lilly-announce-co-innovation-lab-to-reinvent-drug-discovery-in-the-age-of-ai) is a research collaboration. Adding them together as manufacturing payments for the same period would mix projects, schedules and objectives.
+
+To assess capacity, documents on [production controls](https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-regulations-production-and-process) and [active ingredient manufacturing](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7a-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients) help identify the stage at which each measure was taken. I would compare installation with the first accepted output and the point at which the planned rate is sustained.
+
+On a hypothetical line installed at the start of the year, each full month at steady output adds a hundred units. If commissioning takes the first quarter and no product ships during that time, annualised capacity exceeds that year’s deliveries by three hundred units.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/decision.html", anim_shell="on") }}
 
 ## An economic test of the internal marketplace
 

@@ -5,7 +5,7 @@ description: Inspection at the Tampines factory · Installed-base diagnostics wi
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -128,6 +128,18 @@ A contract renewal may reflect improvements perceived over several periods. Attr
 In a pilot, supplier and customer can agree a cost table with a common definition of downtime. Specify when unavailability starts and ends and how waiting for spares or authorisation is treated. Service records may differ from production records. Reconciling samples can reveal clock and classification differences. The economic decision should use an agreed version of the data and show sensitivity to discrepancies that remain open.
 
 The installed base can spread some development costs, although each customer requires integration and support. A deployment in a known family may reuse work. A site with different systems may require more adaptation and maintenance. Budgeting the next connection should separate common cost, site cost and cost per active chamber. Extrapolating the average of large customers to a small site may underestimate fixed costs. The budget should reflect expected volume and an explicit assumption about service duration.
+
+## How the contract changes the sample
+
+Two factories operate a hundred chambers each. The first connects this year’s new chambers to remote service. The second starts with those reporting the most incidents. Comparing intervention rates among connected chambers would attribute part of the initial difference to the service.
+
+The [AIx overview](https://www.appliedmaterials.com/in/en/semiconductor/solutions-and-software/ai-x.html), [platform announcement](https://ir.appliedmaterials.com/node/24181/pdf#page=1) and [service offering](https://www.appliedmaterials.com/us/en/service-solutions.html) suggest asking which chambers are eligible and when they start reporting. I would request three dates per tool. The first is installation, the second is connection and the third is the first recommendation the customer could implement.
+
+The [Singapore expansion announcement](https://investor.appliedmaterials.com/news-releases/news-release-details/applied-materials-expands-singapore-manufacturing-support-ai) and [description of local operations](https://www.appliedmaterials.com/sg/en/about/singapore-overview.html) concern supplier capacity. Assessing service at a customer site also requires the number of months each chamber contributed to observation.
+
+In this exercise twenty chambers connect at the beginning of the year and twenty more in October. Forty are connected at year end. Adding actual months yields three hundred, against the 480 implied by applying December’s count to the entire year.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/decision.html", anim_shell="on") }}
 
 ## From signal to authorised intervention
 

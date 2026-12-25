@@ -4,7 +4,7 @@ seo_title: CrowdStrike · Priorizar avisos y revisar cambios internos
 description: Revisar los casos que requieren atención · Revisar cambios en aplicaciones propias
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: crowdstrike-video.mp4
@@ -79,6 +79,16 @@ La intervención del analista puede adoptar varias formas. Puede aceptar una pro
 Una segunda revisión de una muestra permite examinar errores que nunca llegaron a una reclamación del cliente. El responsable puede seleccionar casos por tipo y gravedad, mantener la selección estable entre periodos y comparar contra una revisión independiente del primer evaluador. Si la muestra sobrerrepresenta casos difíciles, los resultados deben publicarse por grupo o ponderarse según su presencia real. De lo contrario, la cifra agregada puede cambiar simplemente porque cambió la composición de la cola.
 
 La revisión necesita tiempo reservado. Si el turno está saturado, el analista puede dedicar menos atención a comprobar una propuesta que parece rutinaria. En ese caso aumenta la aceptación y quizá disminuye la duración registrada. Ninguna de las dos variaciones demuestra que la calidad se mantenga. Una muestra revisada después por otra persona permite comprobar si los cierres siguen cumpliendo el criterio acordado. El coste de esa muestra forma parte del programa de evaluación y debe aparecer en el presupuesto cuando se calcule el beneficio neto de la asistencia.
+
+## Qué ocurre con los casos en que nadie discrepa
+
+Dos analistas y el asistente pueden coincidir porque los tres han visto el mismo expediente incompleto. Si solo se revisan las discrepancias, ese fallo compartido queda fuera del cálculo. Reservaría parte de la revisión para casos de acuerdo elegidos al azar y daría acceso a un segundo equipo a la evidencia original.
+
+CrowdStrike describe las capacidades de [Charlotte AI](https://www.crowdstrike.com/en-us/platform/charlotte-ai/), el [papel de un agente](https://www.crowdstrike.com/en-au/cybersecurity-101/artificial-intelligence/ai-agents/) y la [automatización de flujos](https://www.crowdstrike.com/en-us/blog/new-falcon-fusion-features-refine-workflow-automation/). Su texto sobre [gobierno de IA](https://www.crowdstrike.com/en-us/cybersecurity-101/artificial-intelligence/ai-governance/) ayuda a preguntar quién revisa una decisión compartida. En cada comprobación anotaría si cambió el resultado o solo se completó el expediente.
+
+En esta prueba ficticia hay mil decisiones y veinte desacuerdos iniciales. La revisión independiente identifica diez errores en esos veinte casos. Si además descubre diez errores entre los 980 acuerdos, la cifra de errores detectados se duplica aunque el acuerdo inicial siga en el 98 %. Este ejercicio ilustra una limitación de la métrica con datos inventados.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/decision.html", anim_shell="on") }}
 
 ## Otra cola dentro de la empresa
 

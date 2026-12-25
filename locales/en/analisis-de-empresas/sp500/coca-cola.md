@@ -5,7 +5,7 @@ description: Suggest what a retailer should order · Prepare evidence for bevera
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -78,6 +78,16 @@ A recommendation improving shop margin may be expensive to serve if it requires 
 An increase in orders to the bottler may bring future sales forward or raise stock without increasing consumption. To distinguish these cases, analysis can track opening inventory, deliveries, sales and closing stock. Where consumer sales data are missing, the estimate needs to acknowledge the limitation and use a horizon long enough to observe turnover.
 
 Distribution costs can change unevenly. An additional delivery may use an existing route or require a new visit. The marginal cost differs between those scenarios. The budget can show both and use observed delivery volumes to establish which best represents normal operations in each area.
+
+## What is left in the cooler on Monday
+
+A store takes thirty cases instead of the usual twenty. On Monday there are ten more cases than usual in storage. Before celebrating order growth, the bottler needs to check how many went through the till and when the retailer will reorder.
+
+[Coca-Cola FEMSA’s description of Juntos+](https://coca-colafemsa.com/assets/files/boletines/2025/05112025-coca-cola-femsa-consolida-su-ecosistema-digital-omnicanal-vf.pdf#page=1) covers the digital relationship with retailers. [The Coca-Cola Company’s strategy](https://investors.coca-colacompany.com/about/growth-strategy) and its disclosures on [product transfer](https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-25-000047/ko-20250626_d2.htm) and [concentrate sales](https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-21-000024/0000021344-21-000024.pdf#page=41) help trace other stages. A store order, a bottler delivery and concentrate revenue can involve different dates and entities.
+
+With identical opening stock and no losses or returns, the increase in consumer sales equals ten extra cases delivered less the increase in closing stock. To check persistence I would repeat the calculation after the next delivery and include actual discounts and returns.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/decision.html", anim_shell="on") }}
 
 ## A calculation for ordering
 

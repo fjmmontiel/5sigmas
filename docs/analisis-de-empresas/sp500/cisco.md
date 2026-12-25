@@ -4,7 +4,7 @@ seo_title: Cisco · Cómo aplica la IA
 description: "Cómo usa Cisco la IA para revisar oportunidades de venta y decidir qué incidencias puede resolver el equipo y cuáles debe escalar."
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: cisco-video.mp4
@@ -80,6 +80,12 @@ El paso desde un asistente en mensajería hasta un agente conectado a aplicacion
 
 Los registros de actividad también pueden cambiar cuando se modifica la instrumentación. Un aumento de solicitudes puede reflejar más tareas, más pasos por tarea o reintentos. Para estudiar una tendencia haría falta una definición estable del evento y una forma de agruparlo por tarea. Cisco publica un total anual de Circuit. Sin esos detalles, la cifra sirve para describir escala y no para calcular productividad.
 
+## La promesa que sobrevivió a la renovación
+
+Una cuenta renovó en octubre. El resumen comercial recupera un descuento del acuerdo anterior y la fecha de vencimiento del nuevo. Cada dato tiene una fuente válida. La combinación describe una oferta que el cliente nunca firmó.
+
+Cisco documenta el [uso inicial de BridgeIT](https://blogs.cisco.com/our-corporate-purpose/how-cisco-leverages-ai-for-impact-fy24-purpose-report) y la evolución hacia [MyAgent](https://blogs.cisco.com/news/my-agent-and-the-rise-of-ambient-intelligence-ciscos-next-step-in-enterprise-ai). Para evaluar la preparación de una reunión probaría cuentas con renovaciones, anexos y propuestas rechazadas. Pediría al vendedor que señalara el documento y el periodo que respaldan cada condición incluida en la ficha.
+
 ## Qué ocurre en cada revisión
 
 En la revisión comercial, el punto de partida es una oportunidad con importe, fecha prevista y estado. Un vendedor puede preguntar qué cambió desde la revisión anterior y preparar preguntas para el cliente. La utilidad depende de distinguir los datos registrados de las inferencias. Si una nota menciona una reunión futura, el sistema no debería convertirla en confirmación de compra. El vendedor necesita contrastar la fuente antes de modificar el compromiso comercial.
@@ -97,6 +103,14 @@ En el traspaso a ingeniería, una ficha breve puede ser más útil que una conve
 Un caso de soporte puede atravesar varios canales antes de cerrarse. Si el primer intento ocurre dentro del producto y el segundo por teléfono, ambos deben vincularse para medir el recorrido completo. La identificación puede ser difícil cuando cambia el usuario que contacta con soporte. Una muestra revisada manualmente ayudaría a estimar cuántos contactos se pierden al unir registros. El objetivo es que el cambio de canal no parezca una resolución adicional.
 
 La documentación contextual tiene valor propio. Puede indicar al usuario qué información reunir y qué pasos habituales comprobar antes de pedir ayuda. Un ensayo que retire simultáneamente la documentación y el modelo no identificaría la aportación del modelo. Una comparación más informativa mantendría la guía y el mecanismo de escalado en ambos grupos y variaría la asistencia generativa. Así se podría observar si mejora la comprensión o introduce trabajo adicional de comprobación.
+
+## Cuándo empieza el trabajo de soporte
+
+La [guía de servicios técnicos](https://www.cisco.com/c/en/us/support/web/tac/technical-services-resource-guide.html) y las [instrucciones para abrir un caso](https://www.cisco.com/c/en/us/support/docs/instructions-guides/220312-open-a-tac-support-case-for-fast-dedica.html) permiten preguntar qué información necesita el equipo receptor. La [nota de transparencia de Webex AI Agent](https://trustportal.cisco.com/c/dam/r/ctp/docs/white-paper/collaboration/ai-transparency-webex-ai-agent-technical-note.pdf#page=1) describe un producto concreto. Sus condiciones no se pueden trasladar directamente a la herramienta interna de ventas.
+
+En un ejemplo, preparar un caso pasa de quince minutos a cinco. Cada devolución por datos incompletos añade veinte minutos. En cuarenta casos, veinte devoluciones adicionales absorben todo el tiempo recuperado. Revisaría el primer intercambio útil con el técnico además de la fecha de apertura.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/cisco/decision.html", anim_shell="on") }}
 
 ## Qué muestran las cuentas
 

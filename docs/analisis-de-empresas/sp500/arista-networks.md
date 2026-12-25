@@ -4,7 +4,7 @@ seo_title: Arista Networks · Verificar una versión y entender una anomalía
 description: Ingeniería · Revisar antes de publicar · Operación de red · De un síntoma a una decisión
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: arista-networks-video.mp4
@@ -97,6 +97,18 @@ El manual señala límites de disponibilidad de recomendaciones para determinada
 El primer cierre de una incidencia puede ser provisional. Si el cliente vuelve a comunicar el mismo síntoma, el equipo debe decidir si reabre el expediente o crea otro vinculado. Esta decisión afecta a la tasa de resolución y al tiempo medio. Una regla estable para relacionar casos evita que el indicador mejore por cambiar la forma de registrar el trabajo. También conviene conservar el tiempo invertido en expedientes que siguen abiertos al final del periodo. Excluirlos puede favorecer artificialmente al proceso que deja pendientes los casos más difíciles.
 
 La aceptación de una recomendación también puede depender de la experiencia del operador. Una persona recién incorporada puede valorar especialmente una explicación que ayude a comprender el contexto. Una persona experta puede llegar antes a la misma decisión con la cronología disponible. Una prueba debería recoger ambos perfiles y observar si el beneficio cambia con el tiempo de uso. La formación inicial puede reducir el esfuerzo posterior de maneras diferentes. Para una decisión de contratación, interesa conocer cuánto dura esa mejora y qué apoyo necesita el equipo cuando se incorporan nuevos miembros.
+
+## El reloj de la red y el del cliente
+
+Después de un cambio de configuración, la consola vuelve al verde a las diez y tres. El primer pedido completo de una tienda llega a las diez y nueve. Los seis minutos de diferencia pueden corresponder a sesiones pendientes, a la propia aplicación o a la ausencia de clientes. El color de la consola por sí solo deja abiertas las tres explicaciones.
+
+Arista presenta [CloudVision](https://www.arista.com/en/products/eos/eos-cloudvision) y describe la información disponible en su [ficha técnica](https://www.arista.com/assets/data/pdf/Datasheets/EOSCloudVision_DataSheet.pdf#page=2). Para reconstruir el episodio alinearía la hora de cada cambio con una transacción de prueba periódica. El [laboratorio de control de cambios](https://labguides.testdrive.arista.com/2026.3.0/cloudvision_portal/cvp_adv_cc/) ofrece un punto de partida para ensayar el proceso fuera de la red del cliente.
+
+También registraría las [extensiones de EOS](https://www.arista.com/assets/data/pdf/EOS_Extensibility_AAG.pdf#page=2) y comprobaría la [vigencia de la versión](https://www.arista.com/en/support/product-documentation/eos-life-cycle-policy). Si solo falla una combinación concreta, mezclar todos los equipos en una media puede hacer que una recomendación parezca segura en una sede donde todavía falla.
+
+El gráfico supone una prueba de compra cada minuto desde las diez. Con esa frecuencia se puede acotar la recuperación entre la última prueba fallida y la primera que termina bien.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/decision.html", anim_shell="on") }}
 
 ## Una cuenta para ingeniería
 

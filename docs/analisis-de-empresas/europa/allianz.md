@@ -4,7 +4,7 @@ seo_title: Allianz · Qué parte de un siniestro puede resolver la automatizaci�
 description: Siniestros · Leer, comprobar y derivar · Oficina · De una consulta puntual a una herramienta de trabajo compartida
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: allianz-video.mp4
@@ -78,6 +78,12 @@ Para evaluar el resultado, conviene seguir un expediente desde su recepción has
 
 Una catástrofe puede alterar el volumen y la mezcla de siniestros. El trabajo sencillo de alta frecuencia puede coexistir con casos complejos que necesitan atención personalizada. En esos periodos, una mejora de capacidad puede reducir la cola mientras aumentan las excepciones. Comparar un periodo normal con otro de emergencia sin ajustar la composición puede atribuir a la herramienta un cambio que procede de la carga. También interesa el coste de mantener capacidad humana disponible para casos sensibles.
 
+## Después de la granizada
+
+Una granizada daña dos coches del mismo hogar y el tejado de la casa. El cliente envía las fotos juntas. Para él hay un incidente. El equipo puede necesitar tres expedientes, distintas pólizas y comprobaciones independientes. Una clasificación rápida que vincule la foto del tejado a un vehículo obligará a reconstruir el envío.
+
+Allianz describe el [riesgo de granizo](https://www.allianz.com/en/mediacenter/news/interviews/260619-hail-an-underestimated-natural-catastrophe.html) y el trabajo de [agentes especializados en siniestros](https://www.allianz.com/en/mediacenter/news/articles/251103-when-the-storm-clears-so-should-the-claim-queue.html). Para contrastar su [enfoque de tramitación](https://www.allianz.com/en/mediacenter/news/articles/250205-smarter-claims-management-smoother-settlements.html), pediría la secuencia completa de cada envío y la hora en que quedó resuelta la última reclamación de ese hogar. Así se podría observar si el trabajo se desplaza a la persona que reclama.
+
 ## Una prueba económica por expediente
 
 Supongamos una cartera hipotética de 10.000 siniestros comparables. Hay 6.000 sencillos y 4.000 complejos. El procedimiento inicial consume 20 minutos de gestión por caso sencillo y 45 por caso complejo. En el procedimiento asistido, los sencillos requieren cinco minutos de trabajo humano medio y los complejos conservan 45. Se añaden 200 reaperturas adicionales de 30 minutos cada una. La comparación supone calidad y resultados equivalentes del siniestro. Estos valores son supuestos y no describen precios, costes ni tasas observados en Allianz.
@@ -111,6 +117,12 @@ Pasa de 600 a 900 reaperturas en la simulación. El coste adicional convierte el
 
 Una prueba real debe medir tanto las reaperturas como sus motivos. Algunas surgen por información nueva que el cliente no podía aportar antes. Otras pueden indicar una comprobación incompleta o una decisión incorrecta. Conviene distinguir las causas antes de atribuirlas a la automatización. El análisis económico puede usar el coste adicional total para valorar el flujo y un análisis separado para identificar qué parte es atribuible a la herramienta.
 
+El resultado depende de la mezcla de siniestros. Con menos expedientes sencillos hay menos oportunidades de recuperar el coste fijo. Una entrada extraordinaria puede abaratar ese coste por expediente y exigir más especialistas. Separaría el volumen que se puede atender en periodos ordinarios del que se puede absorber durante una emergencia.
+
+El ejemplo valora todas las horas al mismo precio. En la práctica, el equipo que recibe una solicitud y el especialista que resuelve una excepción pueden tener costes y disponibilidad diferentes. Si aumenta el peso de los especialistas, usaría sus tarifas y mediría también la espera hasta que puedan intervenir.
+
+Para calcular el coste por expediente bien cerrado hay que definir el acierto y el plazo de seguimiento. Una queja posterior puede acabar en rectificación o confirmar la decisión inicial. Contaría ambos resultados junto con sus motivos y el tiempo de revisión. Las 200 reaperturas adicionales de la tabla son un supuesto para medir la sensibilidad del resultado.
+
 ## Cómo comparar resultados sin perder la calidad
 
 La evaluación debería fijar una cohorte de expedientes con características similares. Tipo de cobertura, cuantía, complejidad, país y periodo afectan al tiempo y al coste. Es importante registrar los casos excluidos y el motivo. Si el sistema recibe solo los casos sencillos, su promedio no representa el conjunto de la cartera. La comparación con el procedimiento habitual debe mantener una mezcla equivalente o mostrar resultados por categorías.
@@ -131,6 +143,20 @@ Para un responsable de operaciones, la cola de excepciones es una señal importa
 
 Una prueba comercialmente útil puede fijar límites de calidad antes de comparar costes. Si aparecen diferencias en decisiones, los responsables autorizados necesitan revisarlas antes de interpretar el ahorro. El coste de esa revisión forma parte del servicio. Los expedientes con reclamación deben tener un seguimiento suficiente para detectar correcciones tardías. La comunicación con el cliente y la disponibilidad de contacto humano siguen siendo partes del recorrido que se evalúa.
 
+Probaría primero la recomendación en paralelo para localizar desacuerdos y después en un grupo controlado para medir cómo cambia el reparto del trabajo y qué recibe el cliente. Definiría un plazo de observación y un responsable de revisar las diferencias en cada fase.
+
+Al comparar mercados incluiría el mantenimiento de reglas y documentos, sobre todo donde conviven varias versiones de una póliza. Mediría el tiempo que cuesta recuperar información ausente y adaptar la herramienta a los procedimientos locales.
+
+En Australia, atender más deprisa durante una catástrofe puede mejorar el servicio. Para traducirlo a dinero hacen falta los siniestros elegibles, la distribución de los tiempos y los recursos que quedaron libres. El porcentaje de automatización en Alemania tiene otra base y deja abiertas las preguntas sobre coste y calidad en Australia.
+
+## El último expediente de cada familia
+
+En cien hogares ficticios hay dos reclamaciones por hogar. Al cabo de una semana se han cerrado 180. Si las veinte pendientes pertenecen a diez hogares, noventa familias han terminado. Si se reparten entre veinte, solo han terminado ochenta. El indicador por reclamación permanece en el 90 %.
+
+{{ include_html("snippets/analisis-de-empresas/europa/allianz/decision.html", anim_shell="on") }}
+
+Al revisar los [principios de Allianz](https://www.allianz.com/en/mediacenter/news/articles/260323-top-questions-and-answers-on-responsible-use-of-ai.html) y la [opinión de EIOPA dirigida a supervisores](https://www.eiopa.europa.eu/publications/opinion-artificial-intelligence-governance-and-risk-management_en), preguntaría además qué vías de revisión encuentra una familia cuando discrepa. Una reclamación abierta por petición del asegurado debe seguir visible en la medición del plazo.
+
 ## Oficina · De una consulta a una herramienta compartida
 
 Allianz lanzó AllianzGPT en septiembre de 2023 para trabajar con documentación interna. La versión clásica alcanzó más de 120.000 usuarios únicos y alrededor de 60 millones de solicitudes antes de su retirada. La empresa completó el despliegue global de la versión 2.0 en junio de 2026 y retiró la anterior al día siguiente. La nueva versión incorpora espacios compartidos y asistentes y flujos reutilizables. Allianz Technology opera la plataforma, mientras que los equipos conservan responsabilidad sobre el trabajo que utilizan. [Allianz, evolución de AllianzGPT](https://www.allianz.com/en/mediacenter/news/articles/261130-how-allianzgpt-evolved-into-the-groups-standard-ai-platform.html)
@@ -150,6 +176,12 @@ El gobierno de una plataforma compartida tiene costes recurrentes. Los equipos n
 La comparación de la versión clásica y la versión 2.0 requiere periodos y definiciones comunes. El número de usuarios únicos acumulados crece con la vida del producto, mientras que los usuarios mensuales describen actividad durante un intervalo. Una persona puede generar muchas solicitudes en una sola tarea. Para valorar continuidad conviene seguir grupos de usuarios a lo largo del tiempo y relacionar su actividad con resultados aceptados, conservando las diferencias entre funciones.
 
 El coste de otra solicitud puede ser pequeño frente al coste de revisar un documento complejo. También puede ocurrir que muchas solicitudes reflejen dificultades para encontrar información. Por eso resulta útil medir cuántas interacciones se necesitan hasta completar una tarea, junto con las correcciones y el tiempo del responsable. Una reducción de interacciones puede acompañar una mejora del producto aunque disminuya el volumen de actividad.
+
+El responsable de la plataforma puede repartir los costes de infraestructura y servicio entre tareas aceptadas durante el mismo periodo y mostrar el uso por función. Si un departamento hace muchas consultas y termina pocas tareas, investigaría si el trabajo es más complejo o si el asistente obliga a repetir intentos.
+
+A quien adopta un asistente de otro equipo le interesa el tiempo de adaptación y el coste posterior de revisar sus resultados. Una inversión inicial alta puede compensar si las tareas futuras se parecen y exigen pocos cambios. Haría explícitos ambos supuestos.
+
+Para la oficina y para la atención al asegurado publicaría juntos los datos de adopción y los resultados de tareas comparables. Mantendría visibles la revisión independiente y la vía que tiene el cliente para cuestionar una decisión.
 
 ## Qué comprobar hasta 2028
 

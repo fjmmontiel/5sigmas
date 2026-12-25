@@ -5,7 +5,7 @@ description: Schedule air separation unit production · Anticipate customer tank
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -46,6 +46,18 @@ Linde describes ForeSight as an AI-supported forecasting platform. Its Global Fo
 A consumption forecast helps identify when a tank may need replenishment. Delivery scheduling incorporates availability and service constraints. An error may lead to an early visit or a later urgent delivery. Evaluation needs to count both effects per tank and week. The ForeSight source describes applications, with tank coverage and unit outcomes unpublished. The call provides a management example of predictive scheduling, with no measured route savings.
 
 A test can compare forecasts issued before each decision with consumption observed later. Retaining horizon and issue time is important. Average accuracy may improve while error rises for irregular-demand customers. The owner can show results by customer type and separate tanks with insufficient data. The final decision needs distance and service alongside forecast error. A lower error alone does not establish a lower distribution cost.
+
+## The urgent delivery that eats up the power saving
+
+A plant shifts production to a cheaper hour and reserves less capacity for the afternoon. A customer also brings consumption forward and requests an unscheduled delivery. The energy manager sees a lower bill. The distribution manager has an extra trip.
+
+[Linde’s interview](https://assets.linde.com/-/media/global/corporate/corporate/documents/news-and-media/sanjiv-lamba-gasworld-interview-2024.pdf#page=3) and its [industrial supply agreement with Tata Steel](https://www.linde.com/news-and-media/2026/linde-expands-supply-of-industrial-gases-to-tata-steel-in-india) illustrate the scale of supply. For a particular route I would look at tank level and order time. The [SECCURA documentation](https://static.prd.echannel.linde.com/wcsstore/REN_Industrial_Gas_Store/SECCURA-automatic-gas-supply-for-tanks-EN.pdf#page=2) illustrates tank monitoring. ForeSight’s capabilities need separate evidence.
+
+The [industrial demand response reference](https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/Demand%20Response%20in%20Industrial%20Manufacturing_Final.pdf#page=18) suggests evaluating the whole shift. In this example twenty megawatt-hours move to a period costing thirty euros less per megawatt-hour. The saving is €600. Two extra trips at €350 each increase the combined cost by €100.
+
+When comparing weeks I would hold deliveries and ending stock constant. Drawing down the tank on Friday can move a cost arising from Friday’s decision into Monday.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/decision.html", anim_shell="on") }}
 
 ## What the accounts show
 

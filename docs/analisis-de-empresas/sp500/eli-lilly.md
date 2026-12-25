@@ -4,7 +4,7 @@ seo_title: "Eli Lilly · De probar un cambio a incorporarlo a la planta"
 description: "Cómo prueba Eli Lilly cambios de fabricación mediante simulación y qué controles aplica antes de incorporar una herramienta a la planta."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
   - navigation
 video: eli-lilly-video.mp4
@@ -87,6 +87,18 @@ En Q3 2026 Lilly registró 24.397 millones de dólares de ingresos, frente a 17.
 {{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/escala.html", anim_shell="on") }}
 
 La capacidad de fabricación y el acceso digital de empleados pueden tener horizontes de inversión diferentes. Una planta tiene activos de larga vida, costes de cualificación y restricciones de utilización. Una herramienta interna requiere mantenimiento, control de versiones y soporte mientras se usa. Para compararlas hay que estimar los costes que cambian con cada decisión y definir el periodo. Un beneficio en horas liberadas puede convertirse en capacidad adicional sin reducir gasto. Si la empresa no modifica la dotación, el valor puede aparecer en más revisiones útiles. Esa conversión requiere evidencia del trabajo efectivamente realizado.
+
+## Qué parte del presupuesto se puede atribuir a la IA
+
+Lilly anunció una planta de [3.500 millones de dólares en Lehigh Valley](https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-pennsylvanias-lehigh-valley-35-billion-site) e identificó el aprendizaje automático y la automatización digital entre las tecnologías previstas. La cifra corresponde al proyecto industrial completo. Para conocer el gasto ejecutado en IA harían falta los pagos realizados y el desglose de equipos, integración, software y servicios asociados a esa función.
+
+La descripción de [Limerick](https://www.lilly.com/ie/who-we-are/about-lilly-limerick) aporta otro ejemplo de integración de datos y automatización. El [laboratorio anunciado con NVIDIA](https://nvidianews.nvidia.com/news/nvidia-and-lilly-announce-co-innovation-lab-to-reinvent-drug-discovery-in-the-age-of-ai) pertenece a una colaboración de investigación. Sumarlos como si fueran pagos de fabricación del mismo periodo mezclaría proyectos, calendarios y objetivos.
+
+Para evaluar la capacidad, los documentos sobre [controles de producción](https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-regulations-production-and-process) y [fabricación de principios activos](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7a-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients) ayudan a precisar en qué etapa se tomó cada medida. Compararía la fecha de instalación con la primera producción aceptada y con el momento en que se sostiene el ritmo previsto.
+
+En una línea ficticia instalada al inicio del año, cada mes completo a ritmo estable aporta cien unidades. Si el primer trimestre se dedica a la puesta en marcha y durante ese periodo no se entrega producto, la capacidad anualizada supera en trescientas unidades lo entregado ese año.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/decision.html", anim_shell="on") }}
 
 ## Una prueba económica del catálogo interno
 

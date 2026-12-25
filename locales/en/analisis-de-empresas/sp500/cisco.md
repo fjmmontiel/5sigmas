@@ -5,7 +5,7 @@ description: "How Cisco uses AI to review its sales pipeline and decide which su
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -63,6 +63,12 @@ Moving from a messaging assistant to an agent connected to applications adds a p
 
 Activity records can change when instrumentation changes. More requests can reflect more tasks, more steps per task or retries. Studying a trend would require a stable event definition and a way to group events by task. Cisco publishes an annual Circuit total. Without those details, the figure describes scale and cannot establish productivity.
 
+## A promise that survived renewal
+
+An account renewed in October. A sales summary retrieves a discount from the earlier agreement and the expiry date from the new one. Each detail has a valid source. Combined, they describe an offer the customer never signed.
+
+Cisco documents the [early use of BridgeIT](https://blogs.cisco.com/our-corporate-purpose/how-cisco-leverages-ai-for-impact-fy24-purpose-report) and its evolution towards [MyAgent](https://blogs.cisco.com/news/my-agent-and-the-rise-of-ambient-intelligence-ciscos-next-step-in-enterprise-ai). To evaluate meeting preparation I would test accounts with renewals, amendments and rejected proposals. I would ask the salesperson to identify the document and effective period supporting each term on the brief.
+
 ## What happens in each review
 
 In a sales review, the starting point is an opportunity with an amount, expected date and status. A seller can ask what changed since the previous review and prepare questions for the customer. Utility depends on separating recorded facts from inference. If a note mentions a future meeting, the system should not turn it into confirmation of a purchase. The seller needs to check the source before changing the commercial commitment.
@@ -80,6 +86,14 @@ For an engineering handoff, a short record may be more useful than a full conver
 A support case can cross several channels before closure. If the first attempt occurs in the product and the second by phone, both need linking to measure the whole journey. Identification can be difficult when the person contacting support changes. A manually reviewed sample could estimate how many contacts are lost when records are joined. The goal is to prevent a channel change from appearing as an additional resolution.
 
 Contextual documentation has value of its own. It can tell a user what information to collect and which routine checks to make before requesting help. A trial removing both documentation and the model would not identify the model’s contribution. A more informative comparison would retain guidance and escalation in both groups and vary generative assistance. It could show whether understanding improves or extra checking work appears.
+
+## When support work begins
+
+The [technical services guide](https://www.cisco.com/c/en/us/support/web/tac/technical-services-resource-guide.html) and [case creation instructions](https://www.cisco.com/c/en/us/support/docs/instructions-guides/220312-open-a-tac-support-case-for-fast-dedica.html) suggest asking what information the receiving team needs. The [Webex AI Agent transparency note](https://trustportal.cisco.com/c/dam/r/ctp/docs/white-paper/collaboration/ai-transparency-webex-ai-agent-technical-note.pdf#page=1) describes a particular product. Its conditions cannot simply be transferred to the internal sales tool.
+
+In this example, preparing a case falls from fifteen minutes to five. Each return for missing information adds twenty minutes. Across forty cases, twenty extra returns use all the time recovered. I would check the first useful exchange with the engineer alongside the opening time.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/cisco/decision.html", anim_shell="on") }}
 
 ## What the accounts show
 

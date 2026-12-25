@@ -5,7 +5,7 @@ description: Handle employee questions and requests · Prepare and approve journ
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -58,6 +58,18 @@ Containment may mean that a question was not passed to a specialist during the o
 It is also worth examining cases where the digital channel was unsuitable. Some requests need contextual interpretation or a conversation with a person. A timely referral may be the right result even if it reduces containment. If the team is rewarded solely for increasing the percentage, useful referrals could be delayed. A balanced evaluation observes time to resolution and answer quality alongside the initial rate.
 
 A common question may have different answers depending on the country or applicable employment conditions. Evaluation needs to check the policy version and authorised context supplied to the system. Samples should protect personal data and be limited to what is needed to verify the result. When information is missing, referral to a specialist may be correct. The containment measure should preserve that distinction so that an incomplete answer does not count as a success. Quality reviews can show which categories need better-maintained information.
+
+## The letter still waiting for a signature
+
+An employee needs proof of employment by Friday. AskHR collects the details on Monday and prepares the request in a minute. If signing happens only on Thursday, delivery depends on the signature queue. Saving another thirty seconds would do little for the employee waiting for the letter.
+
+IBM describes [AskHR](https://www.ibm.com/case-studies/ibm-askhr) as part of its [HR transformation](https://www.ibm.com/case-studies/ibm-transformation/ask-hr). Its discussion of [process redesign](https://www.ibm.com/think/insights/ai-in-hr-needs-a-rethink) suggests following work beyond the conversation. For a new integration I would distinguish [agent functions](https://www.ibm.com/products/watsonx-orchestrate/ai-agent-for-hr) from [handoff to a person](https://www.ibm.com/docs/en/watsonx/watson-orchestrate/base?topic=agents-connecting-live-agent) and check whether all the information collected travels with the request.
+
+In an example with sixty requests ready each morning and capacity to sign fifty, ten more letters are left each evening. In five days fifty accumulate. If the team increases capacity to sixty, the queue stops growing while the earlier backlog remains.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ibm/decision.html", anim_shell="on") }}
+
+When assessing [IBM’s experience as its own first customer](https://www.ibm.com/case-studies/ibm-client-zero), I would request the age of pending letters alongside the number issued. The oldest request would reveal difficult cases averages can hide.
 
 ## Accounting for HR time
 

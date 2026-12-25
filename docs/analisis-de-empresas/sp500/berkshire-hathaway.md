@@ -4,7 +4,7 @@ seo_title: Berkshire Hathaway · La IA se mide en las filiales
 description: Gestionar preguntas de póliza y pasar a una persona · Analizar inspecciones ferroviarias con datos de sensores
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: berkshire-hathaway-video.mp4
@@ -73,6 +73,18 @@ Una transferencia puede ser apropiada cuando la pregunta necesita una interpreta
 Un portal de autoservicio puede resolver preguntas frecuentes cuando el asegurado sabe dónde buscar. La conversación puede facilitar la búsqueda cuando utiliza palabras distintas de las del contrato. Una prueba puede mantener la misma información en ambos canales y comparar el tiempo hasta encontrar una respuesta correcta. Conviene registrar las solicitudes que requieren un agente y comprobar si el usuario vuelve por la misma necesidad. Una mayor tasa de uso del asistente puede coexistir con un volumen estable de contactos humanos.
 
 Las preguntas pueden variar por estado y por tipo de póliza. Para comparar respuestas, el equipo autorizado debería conservar los documentos aplicables en el momento del contacto. Una respuesta correcta para otro contrato puede resultar inadecuada para el asegurado actual. El control de versiones ayuda a distinguir una fuente desactualizada de una interpretación equivocada. Los resultados agregados pueden mostrar la frecuencia de cada problema sin revelar datos personales. La elección de una mejora depende de qué causa explique el trabajo adicional y de cuánto cueste corregirla.
+
+## Dos fechas para una misma póliza
+
+Un conductor cambia el límite de su póliza el viernes y el lunes pregunta qué cobertura tenía el jueves anterior. Un asistente que recupera el registro más reciente podría comunicar el límite actual de forma impecable y contestar mal a la pregunta.
+
+GEICO presenta su [asistente virtual](https://www.geico.com/web-and-mobile/mobile-apps/virtual-assistant/) dentro de la [aplicación móvil](https://www.geico.com/mobileapp/). Para comprobar la respuesta cruzaría el vocabulario de su [glosario](https://www.geico.com/living/glossary-of-insurance-terms/) con la fecha de efecto de cada modificación. Si falta la versión histórica, interesa saber qué recibe el [equipo de atención](https://www.geico.com/contact-us/email/) al hacerse cargo del caso.
+
+El [panorama sectorial de la NAIC](https://content.naic.org/insurance-topics/artificial-intelligence) y su [boletín modelo](https://content.naic.org/article/naic-members-approve-model-bulletin-use-ai-insurers) aportan contexto para documentar decisiones. En una prueba conservaría ambas versiones, la pregunta exacta y el destino del caso. Mostrar un límite contractual y decidir si se indemniza un siniestro son tareas distintas.
+
+Supongamos que en cien consultas todas las actuales se contestan bien y solo la mitad de las históricas se resuelven correctamente. Cambiar la mezcla de fechas altera la precisión total aunque el asistente siga igual.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/decision.html", anim_shell="on") }}
 
 ## Una cuenta para la atención
 

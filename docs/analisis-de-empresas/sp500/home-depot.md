@@ -4,7 +4,7 @@ seo_title: The Home Depot · Cómo aplica la IA
 description: "Cómo usa The Home Depot la IA para priorizar la reposición de productos y ayudar a los clientes a encontrar lo que buscan en tienda."
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: home-depot-video.mp4
@@ -83,6 +83,16 @@ En una prueba escalonada, la asignación de tiendas debe considerar tamaño, reg
 Una actualización del sistema de inventario puede mejorar ambos procesos sin modificar el modelo. Para aislar la aportación de Sidekick o Magic Apron, el comparador debe disponer de registros igualmente actualizados. Una prueba puede documentar cambios simultáneos de mapas, surtido y reposición. El resultado debe atribuirse con cautela cuando varias mejoras llegan a la vez.
 
 Conviene distinguir el intervalo desde el hueco hasta asignar la tarea del intervalo hasta completarla. La prioridad puede acortar el primero y la dotación limitar el segundo. Registrar ambos localiza el cuello de botella.
+
+## Dos compradores y la última herramienta
+
+Un empleado recibe una tarea de reposición porque falta un taladro en el estante. En la trastienda queda uno, reservado para recogida. Moverlo al pasillo mejora la disponibilidad visible y puede dejar a un cliente sin el pedido que espera.
+
+La [aplicación de tienda](https://corporate.homedepot.com/news/company/home-depot-launches-new-store-application-help-associates-provide-better-customer) y las [condiciones de recogida](https://www.homedepot.com/c/pick_up_in_store) permiten reconstruir los dos recorridos. A partir de la [experiencia digital para profesionales](https://corporate.homedepot.com/news/company/home-depot-expands-pro-digital-experience-latest-project-management-and-ai-tools) y de [Magic Apron](https://corporate.homedepot.com/news/company/unveiling-magic-apron-home-depots-smartest-tool-yet), preguntaría cuándo se actualiza la disponibilidad que ve cada comprador. La [estrategia de IA de Home Depot](https://corporate.homedepot.com/news/company/ai-home-depot-look-future-home-improvement) da contexto a esta prueba.
+
+En una tienda ficticia hay doce unidades físicas y se necesitan ocho para reponer el estante. Con siete reservas quedan cinco libres. Mediría cuántas tareas de reposición se corrigieron antes de desplazar al empleado y cuántos pedidos ya confirmados terminaron en cancelación. Así se podría detectar un traslado de problemas entre canales.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/home-depot/decision.html", anim_shell="on") }}
 
 ## Orientar al comprador
 

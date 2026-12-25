@@ -4,7 +4,7 @@ seo_title: Thermo Fisher Scientific · Tramitar facturas y derivar consultas de 
 description: El negocio que sostiene los dos flujos · Facturas · Extraer datos y llevar las excepciones a revisión
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: thermo-fisher-video.mp4
@@ -74,6 +74,16 @@ Los formatos de factura pueden cambiar cuando un proveedor actualiza su sistema.
 
 Una prueba con documentos históricos puede comprobar si los campos extraídos coinciden con la fuente. Para evaluar el registro completo, también necesita la información del pedido disponible en aquel momento. Si se utiliza una versión posterior, la prueba puede atribuir a la herramienta una validación que todavía no era posible. Conviene conservar ambas fechas y registrar las diferencias. Los errores encontrados en la muestra pueden orientar mejoras de datos o de revisión, cada una con un coste propio.
 
+## Una factura para dos entregas
+
+Un proveedor factura diez equipos a mil euros cada uno. El almacén ha registrado seis. Los otros cuatro están en tránsito. La factura coincide con el pedido en precio y cantidad, aunque todavía faltan cuatro justificantes de recepción si cada equipo se registra por separado.
+
+Thermo Fisher publica instrucciones de [compra](https://corporate.thermofisher.com/us/en/index/about/supplier-hub/purchasing.html) y [facturación](https://corporate.thermofisher.com/us/en/index/about/supplier-hub/invoicing.html). Para entender la diferencia entre contrastar dos documentos y añadir la recepción se puede consultar el [ejemplo de Microsoft](https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching) y su [configuración de tolerancias](https://learn.microsoft.com/dynamics365/finance/accounts-payable/tasks/set-up-accounts-payable-invoice-matching-validation). Es una referencia técnica externa. La regla concreta que aplica Thermo Fisher a cada proveedor habría que comprobarla en el pedido correspondiente.
+
+Hasta que llegue el segundo envío separaría el importe respaldado por la recepción del que sigue en tránsito. Si el mismo documento vuelve a entrar por correo, la herramienta debería reconocer el expediente abierto. Contar otra factura procesada inflaría la productividad.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/decision.html", anim_shell="on") }}
+
 ## Una cuenta para cuentas a pagar
 
 Supongamos 10.000 facturas comparables al mes. El proceso habitual requiere ocho minutos de trabajo por factura y el asistido cinco, incluida la revisión inicial. Se recuperan 30.000 minutos, o 500 horas. A 32 dólares por hora, el valor bruto es de 16.000 dólares. Si el coste adicional del sistema es de 9.000 y las correcciones cuestan 4.000, quedan 3.000. Son supuestos ilustrativos ajenos a las cifras de UiPath.
@@ -101,6 +111,8 @@ Una consulta puede requerir respuesta comercial, información sobre un pedido o 
 La clasificación puede producir una categoría correcta y una asignación poco útil si el equipo receptor carece del contexto necesario. Un registro de traspaso debería conservar la pregunta original, la categoría propuesta y la decisión posterior. Para evaluar el flujo, se puede comparar la proporción de casos que llegan al responsable adecuado en el primer intento. También interesa el número de aclaraciones solicitadas al cliente. Una mejor primera asignación puede reducir fricción incluso cuando el tiempo hasta el cierre depende de una respuesta externa.
 
 La respuesta al cliente puede depender de un equipo fuera de la primera cola. Para distinguir una mejora de asignación de una mejora de resolución, el responsable necesita observar el tiempo entre ambos hitos. Un equipo puede recibir solicitudes más completas y resolverlas antes sin que cambie su capacidad. También puede acumular trabajo si aumenta el volumen. Medir llegadas y cierres por categoría permite explicar el movimiento y decidir si la siguiente inversión debe dirigirse a información, personal o tecnología.
+
+En el lado del cliente, [seguir un pedido](https://www.thermofisher.com/us/en/home/support/how-to-manage-orders.html) y [solicitar asistencia](https://assets.thermofisher.com/TFS-Assets/MSD/Flyers/service-request-process-fl0179.pdf#page=1) también dejan registros distintos. Los vincularía por equipo para detectar consultas repetidas sobre la misma entrega.
 
 ## Una cuenta para soporte
 

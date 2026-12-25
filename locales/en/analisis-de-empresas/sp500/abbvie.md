@@ -5,7 +5,7 @@ description: Maintenance · Giving teams information before a failure · Manual 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -74,6 +74,18 @@ Camera position and station conditions are part of the system. If lighting chang
 An error found late may require reviewing an entire batch. Earlier detection can reduce that work, but avoided cost depends on affected units and required correction. Separate a step error, errors propagated across units and documentation issues. If an alert avoids a batch-wide review, its value is not calculated by multiplying each frame by batch cost. Count the episode once. Traceability can establish which units shared the cause.
 
 Work experience matters too. Frequent unhelpful signals may interrupt a task and increase attention burden. Measure review time and dismissed-alert frequency. Operators can contribute observations about ambiguous situations. Their knowledge helps identify references needing clarification. Collect observations under agreed controls without inferring individual performance from station signals. Expansion needs to consider stable work and quality as well as speed.
+
+## When two stations show different instructions
+
+The afternoon shift starts with a new assembly guide. One station displays the update while another still projects the previous version. Differences in discrepancies between operators may stem from the version each saw.
+
+To reconstruct the episode I would record the guide actually displayed, its effective date and the units passing through each station. Central confirmation of distribution leaves open the possibility that a terminal retained an earlier copy.
+
+The [process validation guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/process-validation-general-principles-and-practices), material on [change management](https://www.fda.gov/media/179081/download#page=56) and [FDA production control questions](https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-regulations-production-and-process) provide references for designing the review. The [postapproval inspection programme](https://www.fda.gov/media/164791/download#page=24) illustrates interest in implemented changes. These are general pharmaceutical manufacturing references. Specific treatment depends on the product and process.
+
+In a hypothetical example twenty units per hour pass through the outdated station. Discovering the difference after three hours leaves sixty records to review. This measures exposure to the earlier instruction. Determining how many units have a defect requires examining them.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/abbvie/decision.html", anim_shell="on") }}
 
 ## What is missing from a complete account
 

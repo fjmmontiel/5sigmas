@@ -4,7 +4,7 @@ seo_title: Philip Morris International · Cómo aplica la IA
 description: Coordinar máquinas en una línea de producción · Formar a empleados en el uso de IA
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: philip-morris-video.mp4
@@ -107,6 +107,18 @@ El aprendizaje aplicado depende también de oportunidades reales para utilizarlo
 Para una cohorte, el criterio práctico puede fijarse antes del curso y aplicarse de igual forma al comparador. La evaluación debe observar errores y necesidad de asistencia además del tiempo. Si la persona termina antes y necesita más apoyo en el puesto, parte del ahorro inicial desaparece. La ventana posterior debe ser suficiente para observar tareas comparables.
 
 El responsable puede definir una muestra de trabajo evaluada con criterios comunes y sin conocer el curso utilizado. El tiempo hasta alcanzar ese nivel ofrece una base económica junto con el coste de revisión.
+
+## El primer cambio de formato sin ayuda
+
+Un operador completa un módulo sobre cambios de formato. Al día siguiente necesita que una compañera ajuste las guías de la línea. El registro de formación cuenta un curso terminado. La fábrica ha empleado tiempo de dos personas para completar una tarea.
+
+PMI trata la [capacidad digital](https://www.pmi.com/content/dam/pmicom/markets/germany/docs/EUFootprint-2026.pdf#page=42) y el [uso responsable de IA](https://www.pmi.com/who-we-are/corporate-governance/responsible-ai) en documentos separados. Para comprobar si lo aprendido llega a la planta tomaría como referencia el [trabajo estandarizado](https://www.lean.org/lexicon-terms/standardized-work/). Compararía la misma secuencia, en la misma máquina, al terminar el curso y un mes después. Anotaría por separado cualquier cambio en las instrucciones.
+
+La referencia de [fiabilidad del producto](https://www.pmi.com/sustainability/fundamentals/sustain-product-reliability) añade otra condición. Detendría el reloj al obtener la primera unidad conforme. Reiniciar antes puede aumentar los rechazos iniciales. Para relacionar el resultado con los [estados financieros](https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/pmi-value-report-2025.pdf#page=68) necesitaría saber si el tiempo recuperado evitó horas extra o redujo materiales descartados.
+
+En dos turnos hipotéticos se tarda doce minutos en reiniciar. En uno pasan otros tres hasta obtener una unidad conforme y en el otro pasan nueve. El contador de arranques atribuiría a ambos el mismo rendimiento.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/decision.html", anim_shell="on") }}
 
 ## Qué mide la evidencia
 

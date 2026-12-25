@@ -5,7 +5,7 @@ description: Handle benefits and administrative inquiries · Prepare the history
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -47,7 +47,7 @@ The previous system is an economic baseline worth measuring. Better search or do
 
 ## The scope of Avery’s launch
 
-[In its 26 March 2026 announcement](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html.html), UnitedHealthcare reported access for about 6.5 million members on employer plans and 160,000 Medicare Advantage members. It also aimed to reach 20.5 million commercial, Medicare and Medicaid members by year end. The first figures describe availability reported at launch. The second was an expansion target whose achievement requires subsequent confirmation.
+[In its 26 March 2026 announcement](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html), UnitedHealthcare reported access for about 6.5 million members on employer plans and 160,000 Medicare Advantage members. It also aimed to reach 20.5 million commercial, Medicare and Medicaid members by year end. The first figures describe availability reported at launch. The second was an expansion target whose achievement requires subsequent confirmation.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/avisos.html", anim_shell="on") }}
 
@@ -68,6 +68,18 @@ The example’s gross value assumes recovered time can be used elsewhere or avoi
 Sensitivity to volume is visible if the sample falls to 5,000 enquiries a month. At two minutes recovered per enquiry, gross value would be &#36;6,000 at the same rate. If the additional service cost remains &#36;7,000, the balance would be negative before repeat contacts are counted. The fixed-cost assumption is deliberate. If part of the cost varies with use, the calculation should separate that component and establish the threshold using actual volumes.
 
 The cost of handling an enquiry can include technology, content maintenance and review. An average cost per minute offers a first approximation, though different teams may have different costs and responsibilities. The calculation should identify who performs each task and whether work is avoided or moved. When an agent receives a summary, preparing it also consumes resources. If the same work appears in system costs and human minutes, identify the overlap before adding the figures.
+
+## What a closed file means
+
+A member finds two amounts for the same visit. One appears on the explanation of benefits and the other on a bill she has just received. The assistant finds the claim and confirms it was processed. The discrepancy remains.
+
+The [Avery launch](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html), the [navigation example](https://www.uhc.com/news-articles/benefits-and-coverage/avery-virtual-assistant) and the [employer information](https://www.uhc.com/employer/products-solutions/digital-experience) establish where an enquiry starts. To check how it ends, I would have a reviewer distinguish the document explaining the calculation from the provider bill, using the [guide to reading benefits statements](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits).
+
+I would also separate requests for clarification from challenges to a decision. The [HealthCare.gov glossary](https://www.healthcare.gov/glossary/appeal/) and its [description of the appeals process](https://www.healthcare.gov/appeal-insurance-company-decision/) help construct examples of the second kind. For those I would check that the issue reaches the appropriate team with its context intact.
+
+Of forty illustrative discrepancies the system locates 36 files. If twelve of those require further work, only 24 are explained in that conversation. I would measure time to resolution for all sixteen remaining cases, including the four missing files.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/decision.html", anim_shell="on") }}
 
 ## HouseCalls and preparation
 

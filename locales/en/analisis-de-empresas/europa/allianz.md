@@ -5,7 +5,7 @@ description: Claims · Reading, checking and escalating · Office work · From a
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -61,13 +61,11 @@ To assess the outcome, follow a file from receipt through closure and for a defi
 
 A catastrophe can change both claim volume and mix. High-frequency simple work can coexist with complex cases requiring individual attention. In those periods, capacity improvement can shorten the queue while exceptions increase. Comparing a normal period with an emergency without adjusting for mix may attribute a workload effect to the tool. The cost of maintaining human capacity for sensitive cases also matters.
 
-The automation rate needs a stable definition. It could refer to files received in a period or to files closed during that period. Cases still open at the end can change the result. A comparison should show intake, closures and outstanding files alongside the number closed automatically. Measuring later quality requires following each cohort over a common window.
+## After the hailstorm
 
-Full automation and partial assistance also need separate counts. One file may have its data extracted automatically before a human decides the outcome. Another may be completed automatically under the applicable conditions. Both use technology, but they save different tasks. Average cost per file should retain the distribution of paths. A change in that distribution can explain part of the result even if time on each path remains unchanged.
+A hailstorm damages two cars and a roof at one address. The customer sends the pictures together. To the customer this is one event. The team may need three files, different policies and independent checks. A quick classification that attaches the roof image to a car forces someone to reconstruct the submission.
 
-For an operations manager, the exceptions queue is an important signal. If the share of complex files among those reaching specialists increases, average human handling time can rise. This can coexist with lower total cost. Assessment requires adding hours across teams and observing waiting times by category, especially during peak demand. A decrease in the average for one team can conceal a transfer of work to another.
-
-A commercially useful test can establish quality limits before comparing costs. If decisions differ, authorized owners need to review them before the saving can be interpreted. The cost of review belongs to the service. Files with complaints need sufficient follow-up to detect late corrections. Customer communication and availability of human contact remain part of the path being evaluated.
+Allianz discusses [hail risk](https://www.allianz.com/en/mediacenter/news/interviews/260619-hail-an-underestimated-natural-catastrophe.html) and the work of [specialised claims agents](https://www.allianz.com/en/mediacenter/news/articles/251103-when-the-storm-clears-so-should-the-claim-queue.html). To assess its [approach to claims handling](https://www.allianz.com/en/mediacenter/news/articles/250205-smarter-claims-management-smoother-settlements.html), I would request the full sequence of each submission and the time the last claim from that household was settled. That would reveal whether work shifts to the claimant.
 
 ## An economic test per claim
 
@@ -120,11 +118,27 @@ Customers have their own interest in speed, clarity and the ability to challenge
 
 Document automation using rules and better organization of data offer useful comparators. If they resolve simple cases at lower cost, the additional contribution of models should be sought in tasks where they change the outcome. When several improvements are deployed together, evaluation can measure the whole configuration. Attributing a particular share requires keeping other conditions comparable.
 
+The automation rate needs a stable definition. It could refer to files received in a period or to files closed during that period. Cases still open at the end can change the result. A comparison should show intake, closures and outstanding files alongside the number closed automatically. Measuring later quality requires following each cohort over a common window.
+
+Full automation and partial assistance also need separate counts. One file may have its data extracted automatically before a human decides the outcome. Another may be completed automatically under the applicable conditions. Both use technology, but they save different tasks. Average cost per file should retain the distribution of paths. A change in that distribution can explain part of the result even if time on each path remains unchanged.
+
+For an operations manager, the exceptions queue is an important signal. If the share of complex files among those reaching specialists increases, average human handling time can rise. This can coexist with lower total cost. Assessment requires adding hours across teams and observing waiting times by category, especially during peak demand. A decrease in the average for one team can conceal a transfer of work to another.
+
+A commercially useful test can establish quality limits before comparing costs. If decisions differ, authorized owners need to review them before the saving can be interpreted. The cost of review belongs to the service. Files with complaints need sufficient follow-up to detect late corrections. Customer communication and availability of human contact remain part of the path being evaluated.
+
 The evidence for a new capability can be assembled in stages. A parallel assessment can establish where its recommendations differ from existing decisions. A controlled rollout can then show how workload and customer outcomes change when the capability is used. Each stage needs its own observation period and clear responsibility for reviewing discrepancies.
 
 A comparison should account for the work required to maintain the rules and documents behind the system. Policy versions and local processes can differ across markets. If a team spends more time resolving information gaps, that time belongs in the operating calculation. Reusing the same platform in another market does not guarantee that the cost of adapting it is negligible.
 
 The reported Australian time reduction can be important for service during a catastrophe. To assess financial value, the team would still need the number of eligible claims, the distribution of elapsed times and the amount of staff work. The German automation share answers a separate question about how many claims follow a fully automated route. Neither figure provides the missing cost or quality measures for the other market.
+
+## The last claim in each household
+
+In an illustration a hundred households each have two claims. After a week 180 have closed. If the twenty open claims belong to ten households, ninety families are done. If they span twenty households, only eighty are done. The closure rate per claim stays at 90%.
+
+{{ include_html("snippets/analisis-de-empresas/europa/allianz/decision.html", anim_shell="on") }}
+
+In reviewing [Allianz’s principles](https://www.allianz.com/en/mediacenter/news/articles/260323-top-questions-and-answers-on-responsible-use-of-ai.html) and [EIOPA’s opinion addressed to supervisors](https://www.eiopa.europa.eu/publications/opinion-artificial-intelligence-governance-and-risk-management_en), I would also ask what review routes a family can find when it disagrees. A claim remaining open at the policyholder’s request should stay visible in the timing data.
 
 ## Office work · From a query to a shared tool
 

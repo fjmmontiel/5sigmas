@@ -4,7 +4,7 @@ seo_title: ExxonMobil · Cómo aplica la IA
 description: Ajustar la perforación en aguas profundas · Diagnosticar condiciones de refino
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: exxonmobil-video.mp4
@@ -77,6 +77,16 @@ La calidad del calendario depende de los hitos incluidos. Un proyecto puede adel
 Una prueba retrospectiva debería conservar las condiciones conocidas al aprobar el calendario. Los cambios posteriores pueden explicar parte de la diferencia entre previsión y resultado. Para estudiar una población pequeña, conviene mostrar cada proyecto de forma anonimizada y presentar la distribución, además de la media. Un retraso excepcional puede dominar la comparación. La pregunta es si la diferencia se mantiene al considerar proyectos semejantes, con condiciones externas y decisiones de alcance documentadas.
 
 La participación de personas sigue teniendo un coste en el escenario de asistencia. La empresa describe en el Pérmico una expectativa de dotación similar y reasignación de capacidad. Ese objetivo ilustra por qué horas recuperadas y reducción de plantilla requieren pruebas diferentes. La evaluación debe identificar qué tareas nuevas recibe el equipo y si desplazan gasto que habría ocurrido de otro modo. La calidad y el cumplimiento del trabajo mantienen criterios independientes del calendario.
+
+## El calendario que manda sobre el primer barril
+
+El [primer arranque en Guyana](https://corporate.exxonmobil.com/news/news-releases/2019/1220_exxonmobil-begins-oil-production-in-guyana) y el [inicio de producción de Yellowtail](https://corporate.exxonmobil.com/news/news-releases/2025/0808_exxonmobil-guyana-begins-production-at-fourth-offshore-guyana-project) ofrecen fechas que se pueden contrastar. El [anuncio de Longtail](https://investor.exxonmobil.com/company-information/press-releases/detail/1214/exxonmobil-advances-next-phase-of-guyana-development-with) corresponde a otra etapa del proyecto. Para medir adelantos guardaría la previsión aprobada en cada fase y evitaría enfrentar la primera estimación de un desarrollo con la última de otro.
+
+Imaginemos que un pozo queda listo el día 70 en vez del 90. Si las instalaciones de superficie estarán disponibles el día 85, el primer barril solo se adelanta cinco días. El equipo de perforación, en cambio, podría pasar antes al siguiente trabajo. Valoraría esa disponibilidad por separado.
+
+Los [hitos de producción acumulada](https://corporate.exxonmobil.com/locations/guyana/guyana-newsroom/2026/one-billion-barrels-guyanas-remarkable-journey-continues) resumen el resultado de muchos pozos. La información sobre [tecnología de exploración](https://corporate.exxonmobil.com/who-we-are/technology-and-collaborations/energy-technologies/exploration-technology) ayuda a identificar otras decisiones que cambian el calendario. Para atribuir una parte a la IA pediría las fechas previstas y reales de cada dependencia, incluidas las que se retrasaron.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/exxonmobil/decision.html", anim_shell="on") }}
 
 ## Una cuenta de calendario
 

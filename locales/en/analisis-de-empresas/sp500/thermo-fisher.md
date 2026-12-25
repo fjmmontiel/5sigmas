@@ -5,7 +5,7 @@ description: The business behind the two workflows · Invoices · Extracting dat
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -57,6 +57,16 @@ Invoice formats can change when a supplier updates its system. A successful work
 
 A test on historical documents can check whether extracted fields match the source. Evaluating the complete record also needs the order information available at the time. Using a later version may credit the tool with validation that was not yet possible. Retain both dates and record the differences. Errors found in the sample can guide data or review improvements, each with its own cost.
 
+## One invoice for two deliveries
+
+A supplier invoices ten instruments at a thousand euros each. The warehouse has recorded six. Four are in transit. Price and quantity match the order, though four receipt records are still missing if each instrument is recorded separately.
+
+Thermo Fisher publishes [purchasing](https://corporate.thermofisher.com/us/en/index/about/supplier-hub/purchasing.html) and [invoicing](https://corporate.thermofisher.com/us/en/index/about/supplier-hub/invoicing.html) instructions. [Microsoft’s example](https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching) and its [tolerance settings](https://learn.microsoft.com/dynamics365/finance/accounts-payable/tasks/set-up-accounts-payable-invoice-matching-validation) illustrate the difference between comparing two documents and including the receipt. This is an external technical reference. The applicable Thermo Fisher rule would need checking against the actual purchase order.
+
+Until the second shipment arrives, I would separate the value backed by receipts from the amount still in transit. If the same document arrives again by email, the tool should recognise the open case. Counting another invoice processed would inflate productivity.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/decision.html", anim_shell="on") }}
+
 ## A calculation for accounts payable
 
 Suppose there are 10,000 comparable invoices a month. The usual process requires eight minutes of work per invoice and the assisted process five, including initial review. That releases 30,000 minutes, or 500 hours. At &#36;32 an hour, gross value is &#36;16,000. If the additional system cost is &#36;9,000 and corrections cost &#36;4,000, &#36;3,000 remains. These illustrative assumptions are unrelated to the UiPath figures.
@@ -84,6 +94,8 @@ An enquiry may require a commercial response, order information or specialist su
 Classification may produce a correct category and an unhelpful assignment if the receiving team lacks context. A handover record should retain the original question, proposed category and subsequent decision. Evaluation can compare the share of cases reaching the right owner on the first attempt. The number of clarifications requested from the customer also matters. Better first assignment may reduce friction even when closure time depends on an external response.
 
 A customer response may depend on a team outside the first queue. To distinguish better assignment from better resolution, the owner needs to observe time between the two milestones. A team may receive more complete requests and resolve them sooner without a change in capacity. It may also accumulate work as volume rises. Measuring arrivals and closures by category helps explain the movement and decide whether the next investment belongs in information, staffing or technology.
+
+On the customer side, [tracking an order](https://www.thermofisher.com/us/en/home/support/how-to-manage-orders.html) and [requesting service](https://assets.thermofisher.com/TFS-Assets/MSD/Flyers/service-request-process-fl0179.pdf#page=1) also produce separate records. I would link them by instrument to identify repeat enquiries about one delivery.
 
 ## A calculation for support
 

@@ -4,7 +4,7 @@ seo_title: Goldman Sachs · Cómo aplica la IA
 description: Implementar cambios de software · Preparar una síntesis interna de mercado
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: goldman-sachs-video.mp4
@@ -93,6 +93,18 @@ Supongamos 100 cambios comparables al mes. La ruta habitual requiere seis horas 
 La referencia cuesta 100 × 6 × 100 + 8 × 500 = 64.000 dólares. La propuesta cuesta 100 × 4 × 100 + 10.000 + 500n = 50.000 + 500n. Con 20, 28 o 36 incidencias cuesta 60.000, 64.000 o 68.000 dólares. El ahorro es 4.000, cero o −4.000 dólares. El equilibrio se alcanza con 28 incidencias. Cada incidencia representa trabajo adicional fuera de las horas iniciales.
 
 La prueba puede asignar tareas elegibles a ambas rutas y comparar horas hasta aceptación, incidencias y gravedad. Si la asistencia cambia la mezcla de cambios aceptados, hay que contar también los rechazados o abandonados. Un límite independiente de defectos importantes puede detener el ensayo aunque el saldo sea positivo. El seguimiento debe permitir detectar retrabajo tardío. Si el ahorro desaparece al incluirlo, la hipótesis económica falla.
+
+## El cambio que pasa las pruebas y rompe un informe
+
+Un equipo actualiza una función que devuelve importes. La interfaz sigue entregando un número, pero ahora lo expresa en unidades en vez de miles. Una comprobación de formato lo acepta. El primer informe que suma esos datos multiplica una partida por mil.
+
+Los testimonios de Goldman Sachs sobre la [plataforma de interfaces](https://www.goldmansachs.com/alumni/spotlight/2026/sameer-punde-managing-director-in-engineering) y el [trabajo de ingeniería](https://www.goldmansachs.com/careers/blog/engineering-at-gs-a-boomerang-story) dan contexto a la dependencia entre equipos. Para valorar una propuesta generada por IA pediría que la prueba incluyera un informe consumidor con entradas y resultado conocidos. Guardaría la unidad junto a la cifra esperada.
+
+Como comparación externa, GitHub distingue las funciones de [revisión de código](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review) de las [métricas del repositorio](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/repository-insights-metrics). Esas referencias permiten diseñar la medición sin presuponer qué productos utiliza el banco en cada equipo.
+
+En un ejercicio de cien cambios, noventa pasan la revisión inicial. Si seis de ellos requieren una corrección posterior y cada corrección consume dos horas, se pierden doce horas. Compararía esa factura con el tiempo total de escritura ahorrado en los cien intentos.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/decision.html", anim_shell="on") }}
 
 ## Verificar una respuesta de mercado
 

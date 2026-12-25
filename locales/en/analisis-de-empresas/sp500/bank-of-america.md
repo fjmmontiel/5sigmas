@@ -5,7 +5,7 @@ description: Assist during a service call · Prepare answers about corporate tre
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -106,6 +106,16 @@ Eligible population size defines trial reach. Representatives may use the tool f
 Interpreting the AskGPS employee figure requires the definition of support. It may encompass access or use under the bank's criterion. Without query and closure series, productivity cannot be estimated. The 3,200-document corpus belongs to launch and may have changed. Future evaluation needs a cutoff and scope for available sources.
 
 Reported activity figures have different dates. Comparison requires dates, populations and definitions. The bank could add users while usage per person falls. Tracking queries and closures would help interpret that movement without confusing increased access with productivity improvement.
+
+## Three conversations about one payment
+
+A treasurer checks a payment on mobile, opens a chat and then calls the bank. During the call an employee consults internal guidance. Four tool interactions relate to one issue. If tracking ends whenever a screen closes, nobody measures how long the treasurer waited.
+
+Bank of America announced [one billion Erica interactions](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2022/10/bank-of-america-s-erica-tops-1-billion-client-interactions--now-) and subsequently [three billion](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2025/08/a-decade-of-ai-innovation--bofa-s-virtual-assistant-erica-surpas). Both are cumulative milestones. Estimating activity between dates would require subtracting comparable totals and dividing by elapsed time. [Employee use](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2025/04/ai-adoption-by-bofa-s-global-workforce-improves-productivity--cl) requires its own population.
+
+In treasury, [CashPro Insights](https://business.bofa.com/en-us/content/cashpro-insights.html) and the [chat assistant](https://business.bofa.com/en-us/content/cashpro-service-dashboard.html) provide different entry points. This example groups authorised contacts by issue and week. If a hundred issues generate two hundred enquiries and later three hundred, interactions grow 50% while the issue count stays flat. Interpretation requires knowing how many issues were resolved and why people came back.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/decision.html", anim_shell="on") }}
 
 ## From cases to the accounts
 

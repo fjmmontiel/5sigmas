@@ -4,7 +4,7 @@ seo_title: UnitedHealth Group · Cómo aplica la IA
 description: Atender consultas sobre prestaciones y trámites · Preparar el historial antes de una visita de HouseCalls
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: unitedhealth-group-video.mp4
@@ -64,7 +64,7 @@ El sistema anterior constituye una referencia económica que merece medirse. Una
 
 ## Alcance del lanzamiento de Avery
 
-[En su anuncio del 26 de marzo de 2026](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html.html), UnitedHealthcare comunicó acceso para unos 6,5 millones de afiliados con planes de empresa y 160.000 de Medicare Advantage. También planteó llegar a 20,5 millones de afiliados comerciales, de Medicare y Medicaid antes de terminar el año. La primera cifra describe disponibilidad comunicada al lanzamiento. La segunda era un objetivo de expansión cuya consecución requiere confirmación posterior.
+[En su anuncio del 26 de marzo de 2026](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html), UnitedHealthcare comunicó acceso para unos 6,5 millones de afiliados con planes de empresa y 160.000 de Medicare Advantage. También planteó llegar a 20,5 millones de afiliados comerciales, de Medicare y Medicaid antes de terminar el año. La primera cifra describe disponibilidad comunicada al lanzamiento. La segunda era un objetivo de expansión cuya consecución requiere confirmación posterior.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/avisos.html", anim_shell="on") }}
 
@@ -85,6 +85,18 @@ El valor bruto del ejemplo supone que el tiempo recuperado puede destinarse a ot
 La sensibilidad al volumen puede verse reduciendo la muestra a 5.000 consultas al mes. Con dos minutos recuperados por consulta, el valor bruto sería de 6.000 dólares a la misma tarifa. Si el coste adicional del servicio se mantiene en 7.000, el saldo sería negativo antes de contar contactos repetidos. La hipótesis de coste fijo es deliberada. Si parte del coste varía con el uso, la cuenta debe separar ese componente y calcular el umbral con los volúmenes reales.
 
 El coste de atender una consulta puede incluir tecnología, mantenimiento de contenidos y revisión. Una tarifa media por minuto ofrece una primera aproximación, aunque diferentes equipos pueden tener costes y responsabilidades distintos. La cuenta debe identificar quién realiza cada tarea y si el trabajo se evita o se desplaza. Cuando un agente recibe un resumen, la preparación de ese resumen también consume recursos. Si el mismo trabajo aparece en el coste del sistema y en los minutos humanos, conviene identificar el solapamiento antes de sumar.
+
+## Qué significa que el expediente esté cerrado
+
+Una afiliada encuentra dos importes para la misma visita. Uno figura en la explicación de prestaciones y otro en la factura que acaba de recibir. El asistente localiza el expediente y confirma que se procesó. La diferencia entre los importes sigue pendiente.
+
+La [presentación de Avery](https://www.unitedhealthgroup.com/newsroom/2026/2026-03-26-uhc-introduces-ai-companion-empowering-people-with-simpler-navigation-personal-experience.html), el [ejemplo de navegación](https://www.uhc.com/news-articles/benefits-and-coverage/avery-virtual-assistant) y la [información para empleadores](https://www.uhc.com/employer/products-solutions/digital-experience) permiten situar dónde comienza la consulta. Para comprobar cómo termina, haría que un revisor distinguiera el documento que explica el cálculo de la factura del proveedor, siguiendo la [guía de lectura de prestaciones](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits).
+
+En la evaluación separaría además las solicitudes de aclaración de las que cuestionan una decisión. El [glosario de HealthCare.gov](https://www.healthcare.gov/glossary/appeal/) y su [explicación del proceso de apelación](https://www.healthcare.gov/appeal-insurance-company-decision/) ayudan a construir ejemplos de esta segunda clase. En ellos comprobaría que el asunto llega al equipo competente con su contexto intacto.
+
+De cuarenta discrepancias ficticias, el sistema encuentra 36 expedientes. Si doce necesitan otra gestión, solo 24 se aclaran en esa conversación. Mediría el tiempo hasta resolver las dieciséis restantes, incluidas las cuatro que quedaron sin localizar.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/decision.html", anim_shell="on") }}
 
 ## HouseCalls y la preparación
 

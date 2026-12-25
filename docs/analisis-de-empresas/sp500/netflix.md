@@ -4,7 +4,7 @@ seo_title: Netflix · Cómo aplica la IA
 description: Descubrir qué ver en televisión · Identificar clips aptos para promocionar un título
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: netflix-video.mp4
@@ -133,6 +133,16 @@ Los grupos pequeños pueden producir estimaciones de retención con incertidumbr
 La precisión media y el tiempo de revisión responden preguntas diferentes. Una mejora de orden puede ser valiosa si sitúa candidatos adecuados al principio. La relación depende del presupuesto de revisión y de la calidad requerida. Una prueba puede comparar cuántos candidatos se examinan hasta alcanzar una aprobación. El resultado permite conectar evaluación técnica y trabajo real sin asumir equivalencia automática.
 
 La precisión media resume la ordenación de candidatos relevantes. No representa la proporción de todos los clips del catálogo que aprobaría una campaña real. La distinción importa cuando hay pocas escenas útiles o restricciones editoriales adicionales.
+
+## Qué habría visto esa familia sin la recomendación
+
+Una familia ya ha decidido ver una serie y encuentra el episodio en la primera fila. El sistema puede atribuirse el inicio de la reproducción. Si la serie hubiera estado en la segunda fila, quizá la familia habría hecho exactamente lo mismo diez segundos después.
+
+Netflix explica las [señales de recomendación](https://help.netflix.com/en/node/100639/), permite consultar el [historial](https://help.netflix.com/en/node/101917) y ofrece [perfiles](https://help.netflix.com/en/node/10421). El historial de un perfil compartido mezcla las elecciones de varias personas. Para una prueba mantendría juntas las visitas de una misma cuenta y separaría dos situaciones. Una es continuar una serie. La otra es encontrar algo por primera vez.
+
+La [evolución del sistema](https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-2-d9b96aa399f5) y la investigación sobre el [efecto de personalizar](https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96) sugieren mirar el conjunto de la sesión. En dos grupos comparables de mil visitas, una nueva fila puede ganar ochenta inicios y quitar setenta a otras superficies. La diferencia total sería de diez, pendiente de comprobar cuánto se vio después.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/netflix/decision.html", anim_shell="on") }}
 
 ## De los casos a las cuentas
 

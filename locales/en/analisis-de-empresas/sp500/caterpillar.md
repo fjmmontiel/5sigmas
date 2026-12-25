@@ -5,7 +5,7 @@ description: Validate operating data for reuse · Prepare factory forecasts and 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -40,6 +40,18 @@ In November 2025 Caterpillar described a move from isolated applications to modu
 A record may contain a valid identifier and an incorrect date. A check for invalid formats can pass it even when it is unsuitable for forecasting. Evaluation needs to test usefulness for the data consumer. An owner can define integrity rules, compare samples with original sources and record exceptions requiring review. Different consumers may need different levels of freshness and completeness.
 
 Correction has its own costs. A flag may be resolved by checking a source datum or requesting information from a dealer. An incorrect automatic correction may propagate to other services. The owner needs provenance, version history and a way to reverse changes. The source describes Caterpillar’s focus on quality and reuse, without publishing error rates by record type. A validation result should distinguish a confirmed error from a record that could not be checked.
+
+## Missing hours at shift change
+
+A machine stops reporting at ten and reconnects at noon. The site log records work during those two hours. Filling the gap with zeroes would turn a communications interruption into a production stoppage.
+
+[VisionLink Productivity](https://www.cat.com/en_US/products/new/technology/visionlink/visionlink/132084.html) and [fleet management](https://www.cat.com/en_US/products/new/technology/visionlink/visionlink/132082.html) documentation help distinguish machine activity from asset tracking. The [metric descriptions](https://vlproductivity.cat.com/) include cycle counts and operating hours. To validate a shift I would retain the time zone, last meter reading and arrival time of each message.
+
+During an eight-hour shift 120 cycles appear in six observed hours. Dividing by eight yields fifteen cycles per hour. The observed rate is twenty. Projecting it over the two remaining hours assumes work continued at the same pace. A cumulative reading after reconnection would allow a check.
+
+If data arrives late, I would retain both the initial forecast and its revision. This separates the effect of recovering readings from the effect of changing the model.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/decision.html", anim_shell="on") }}
 
 ## From forecast to plant schedule
 

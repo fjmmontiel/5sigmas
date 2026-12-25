@@ -4,7 +4,7 @@ seo_title: Applied Materials · Calidad en fábrica y diagnóstico de equipos
 description: Inspección en la fábrica de Tampines · Diagnóstico de la base instalada con AIx
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: applied-materials-video.mp4
@@ -145,6 +145,18 @@ La renovación de un contrato puede incorporar mejoras percibidas durante varios
 En un piloto, el proveedor y el cliente pueden acordar una tabla de costes con una definición común de parada. Conviene especificar cuándo empieza la indisponibilidad, cuándo termina y cómo se tratan los periodos en que la cámara espera piezas o autorización. Los registros de servicio pueden diferir de los de producción. Una conciliación de muestras permite detectar diferencias de reloj y clasificaciones. La decisión económica debería utilizar una versión acordada de esos datos y mostrar la sensibilidad a las discrepancias que permanezcan abiertas.
 
 La escala de la base instalada permite distribuir algunos costes de desarrollo, aunque cada cliente requiere integración y soporte. Un despliegue en una familia conocida puede reutilizar trabajo. Una instalación con sistemas distintos puede requerir más adaptación y mantenimiento. Para presupuestar la siguiente conexión conviene separar coste común, coste por instalación y coste por cámara activa. Si se extrapola el promedio de clientes grandes a una instalación pequeña, se pueden infravalorar costes fijos. El presupuesto debería reflejar el volumen previsto y una hipótesis explícita sobre la duración del servicio.
+
+## El contrato que cambia la muestra
+
+Dos fábricas operan cien cámaras cada una. La primera conecta al servicio remoto las que estrena este año. La segunda empieza por las que acumulan más incidencias. Comparar la frecuencia de intervención entre las cámaras conectadas de ambas plantas atribuiría al servicio parte de la diferencia de partida.
+
+La [descripción de AIx](https://www.appliedmaterials.com/in/en/semiconductor/solutions-and-software/ai-x.html), el [anuncio de la plataforma](https://ir.appliedmaterials.com/node/24181/pdf#page=1) y la [oferta de servicio](https://www.appliedmaterials.com/us/en/service-solutions.html) permiten preguntar qué cámaras son elegibles y desde cuándo aportan datos. Exigiría tres fechas por equipo. La primera es la instalación, la segunda la conexión y la tercera la primera recomendación que el cliente pudo aplicar.
+
+El [anuncio de expansión en Singapur](https://investor.appliedmaterials.com/news-releases/news-release-details/applied-materials-expands-singapore-manufacturing-support-ai) y la [descripción de sus operaciones](https://www.appliedmaterials.com/sg/en/about/singapore-overview.html) se refieren a la capacidad del proveedor. Para valorar el servicio en fábrica interesa además cuántos meses de observación aporta cada cámara del cliente.
+
+En este ejercicio se conectan veinte cámaras al inicio del año y otras veinte en octubre. El cierre muestra cuarenta conectadas. Sumar los meses efectivos da trescientos, frente a los 480 que resultarían de aplicar la cifra de diciembre a todo el año.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/decision.html", anim_shell="on") }}
 
 ## De una señal a una intervención autorizada
 
