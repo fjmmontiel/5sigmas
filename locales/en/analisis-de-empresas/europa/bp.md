@@ -4,7 +4,7 @@ seo_title: BP and PlantPulse · When a warning prevents downtime
 description: What BP’s AI looks for in equipment histories and how to distinguish upstream plant reliability from hours of downtime actually avoided.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -56,6 +56,12 @@ Two machines out of service for an hour can affect production quite differently.
 
 In the third quarter of 2026 BP reported upstream plant reliability of 95.3%, compared with 92.4% in the second quarter. Reported production rounded to 2.2 million barrels of oil equivalent a day in both quarters. BP also reported refining availability of 96.5% in the third quarter. [BP, third-quarter 2026 results](https://www.bp.com/en-US/press-and-publications/press-releases/third-quarter-2026-results). Refining availability belongs to a different activity. Linking the reliability movement to PlantPulse would require the equipment covered, the date each team began using it and the share of deferrals caused by faults the tool might have anticipated.
 
+### The hour that disappears from the schedule
+
+To reconstruct reliability I would take the schedule approved before the month began. An alert might bring work planned for June forward to May. If the manager updates the May schedule and records the work as planned, losses from unexpected failures could improve even if total downtime across both months stays the same. Keeping the original schedule allows a comparison with actual hours of production at the end of June.
+
+Moving the work could still pay off. If the buyer can take a later delivery in May while June capacity is fully committed, choosing the right month protects a contract. I would look for the commercial commitment in place before the alert, the cost of replacing the June delivery and the actual bill for the change in May. Counting hours alone would miss the very decision that created value in this example.
+
 ## Three AI applications that leave different evidence
 
 In Burns’s account, PlantPulse can find repeated underperformance and identify gaps in maintenance plans. The first result to verify is documentary. Someone receiving a warning should be able to open the earlier work orders, identify the asset and confirm that the entries refer to different incidents. Three notes about the same repair can look like three breakdowns when summarising a history.
@@ -63,6 +69,30 @@ In Burns’s account, PlantPulse can find repeated underperformance and identify
 The inventory application addresses a different question. BP says it standardises valve specifications and searches thousands of components before a new purchase is made. Useful evidence would be a purchase request that changed after someone found an item in stock, together with validation by the responsible team and the date the part became available. Include transport and the cost of leaving the supplying site without that spare. [BP, maintenance and procurement applications](https://www.bp.com/en-US/press-and-publications/us-featured-stories/how-ai-helps-unlock-value-in-the-gulf-of-america).
 
 The same source describes a planning tool that can analyse around 1,400 drilling trajectories in two days. BP says teams typically spend about six weeks identifying the ideal trajectory. Analysing alternatives and selecting and approving a path are different stages. Counting the two days as the duration of the entire process would assume completion of checks the announcement never times. Applying that speed to PlantPulse would mix up two distinct applications.
+
+## Why two production figures cannot be added
+
+A buyer trying to value alerts will come across two striking production figures. In its [2026 strategy update](https://www.bp.com/api/files/6cqieuqhq4no/master/28I1F55n9you18NzxRPbk6/1efd74ecbcbcca649c179c93c54c4c4d/bp-strategy-and-outlook-2026-slides-script.pdf#page=28), BP describes how it uses pressure and temperature readings to assess production adjustments and discusses additional output of around 18,000 barrels of oil equivalent per day in that context. The volume spans operating decisions beyond anticipating equipment failure. A barrel of oil equivalent also expresses the energy content of different products in a common unit.
+
+[Palantir’s presentation for the energy sector](https://www.palantir.com/offerings/energy) credits Foundry with helping BP capture 30,000 additional barrels of daily production. The page describes a digital twin that allows well data and operating options to be studied together. The supplier expresses the result in daily barrels. The unit BP uses in its own presentation and the period of the estimate need checking before putting the two figures side by side.
+
+The second figure comes from the platform vendor. A commercial relationship spanning several years can include a facility also covered by the first estimate. Before calculating a difference I would ask both teams which assets were included, whether the volume represents an average or a typical day and how they treated gas. I would also ask when each improvement first entered the ordinary production plan.
+
+For instance, removing a constraint in January could show up as an improvement against plan in the February report. When the company prepares next year’s budget it may already count on that flow. Adding up each year’s difference from the original plan and then adding the growth shown in the new budget would credit the same improvement more than once. The history of the production plan matters as much as the history of the model.
+
+Across subsurface and drilling work, the company deploys distinct technologies beyond routine plant monitoring. According to [the subsurface leadership interview](https://www.bp.com/press-and-publications/energy-in-focus-magazine/interview-with-svp-of-subsurface-ariel-flores), Ariel Flores explains that BP uses high-performance computing to sharpen seismic imaging models and plans new wells in days rather than months using artificial intelligence. Its drilling fleet also applies analytics to spot unplanned maintenance early, while digital twins of subsea trees in the Gulf of America simplify facility upkeep. In that domain, BP explicitly credits its Palantir partnership with strengthening predictive analytics and forecasting equipment failures.
+
+Onshore, [bpx energy describes a project with Palantir](https://www.bp.com/en-US/press-and-publications/us-featured-stories/bpx-energy-leverages-tech-to-boost-us-output) bringing together production information, engineering models and financial data. It also describes PLX as a voice assistant being piloted for field staff. A task summary at the beginning of a shift might shorten preparation for a visit. To measure that effect I would look at when the technician set out and which jobs they completed, alongside the time they spent checking the list.
+
+Higher production volume following an engineering intervention does not prove that failure prediction caused the gain. Whenever a field team acts on an early warning, operators frequently execute multiple simultaneous adjustments on the same asset. Crews may optimize operating pressures and temperatures in near real time as noted in [BP's strategy update](https://www.bp.com/api/files/6cqieuqhq4no/master/28I1F55n9you18NzxRPbk6/1efd74ecbcbcca649c179c93c54c4c4d/bp-strategy-and-outlook-2026-slides-script.pdf#page=28), or tie in new wells planned faster through subsurface computing described in [the subsurface interview](https://www.bp.com/press-and-publications/energy-in-focus-magazine/interview-with-svp-of-subsurface-ariel-flores). Counting total daily barrels after an intervention confuses the effect of unlocking new capacity with the isolated saving of preventing equipment breakdown.
+
+The daily log should reconcile expected output at the start of the shift with deliveries. I would keep newly connected wells in one column and shutdowns and changes in flow at existing wells in another. Meter revisions would sit separately. When a correction changes the historical series the entire comparison needs to be recalculated. Otherwise the day of the adjustment looks like an operational improvement that never happened.
+
+### The margin on an hour recovered
+
+Imagine a one-day outage that pushes some output into next month. If the facility has spare capacity then and recovers the full volume, the immediate effect is a later receipt of cash, perhaps at another price. If all subsequent days are fully booked until the field closes, some output may be lost permanently. Multiplying the barrels on the day by the oil price would give the same answer for two different economic consequences.
+
+To calculate margin I would allow for the variable cost of producing and shipping the incremental volume and the share attributable to partners. I would separately record the cost of meeting a contractual delivery from another source of inventory. A trading transaction can protect the customer during an outage and cost the group money even if its own output has fully recovered by quarter end.
 
 ## The history of a warning nobody pursued
 
@@ -73,6 +103,28 @@ Then link the alert to specialist review, materials availability, inspection and
 The list of warnings tells only part of the story. Examine unplanned interruptions that occurred without a prior alert as well. To compare them with anticipated problems, group equipment with similar functions and ages under comparable operating conditions. The people responsible for the facility would retain their safety procedures and decisions. During an initial evaluation the model could log recommendations without changing the work schedule.
 
 {{ include_html("snippets/analisis-de-empresas/europa/bp/balance.html", anim_shell="on") }}
+
+## Two work orders competing for one slot
+
+Assessing the profitability of advancing a task requires separating direct repair expenses from opportunity cost across scarce offshore resources. Suppose the platform crew holds a twelve-hour window with crane support and specialist technicians just before ending Wednesday's planned shutdown. Bringing forward a preventive component swap consumes that tight window and occupies limited offshore bed capacity. Whenever another fault emerges simultaneously, opportunity cost arises directly from deferred hydrocarbon output and extra marine vessel mobilization required after pushing the competing repair into a later campaign.
+
+Before putting a value on that choice I would establish which jobs actually allow discretion. The [UK HSE’s offshore guidance](https://www.hse.gov.uk/offshore/topics.htm) provides an external reference for questions about integrity and management of work. It helps test the assumptions in this comparison. BP’s examples from the Gulf of Mexico have their own operating context and require evidence from each facility.
+
+A [UK inspection document](https://www.hse.gov.uk/offshore/assets/docs/is2-2025.pdf#page=6) includes anomalies, modifications and overdue inspections among the matters to track. I would pay particular attention to the age of unfinished work. A system can improve the share of alerts closed this week by selecting many short tasks and leaving the difficult job waiting. I would reconstruct the list at the start and end of the period, preserving original dates for rescheduled work.
+
+Personnel competence and work control govern who can safely execute an accelerated offshore maintenance task. Under [the HSE offshore framework](https://www.hse.gov.uk/offshore/topics.htm), effective safety management systems rely on formal work control such as permits to work, active supervision, technical competence, and visible safety leadership. In daily platform operations, [the KP3 good-practice guide](https://www.hse.gov.uk/offshore/assets/docs/goodpracticelist.pdf#page=2) highlights full team handover meetings at the start of every tour, structured on-the-job training for instrument and production technicians, and a shared onshore-offshore web browser displaying shift logs, passing valves, and active overrides.
+
+The [Energy Institute’s briefing on safety-critical procedures](https://www.energyinst.org/technical/publications/topics/human-and-organisational-factors/human-factors-briefing-note-no.-6-safety-critical-procedures) explains why clear instructions matter for difficult or infrequent work. If an alert quotes an earlier version of the equipment, someone must establish which document applies to the installed asset. Comparing the original query with the corrected job record captures that time more reliably than asking users at the end of the month how many minutes they think they saved.
+
+Return to the two jobs and assume both allow flexible scheduling. Bringing forward the first avoids an expected cost of &#36;60,000 at the price of &#36;15,000 in additional logistics. These are illustrative amounts. The second job already had the slot. If moving it to the following week adds &#36;20,000 in cost, the advantage falls to &#36;25,000. If it requires a separate mobilisation costing &#36;55,000, the same alert leaves an extra cost of &#36;10,000.
+
+{{ include_html("snippets/analisis-de-empresas/europa/bp/decision.html", anim_shell="on") }}
+
+The break-even point is &#36;45,000 in extra costs for the second order. I would ask the planner for the estimate available when allocating the slot. If the vessel had to return for another reason and took the opportunity to finish the second job, charging the entire return voyage to the alert would overstate its cost. If the extra visit was booked solely because of the delay, leaving it out would bias the result in the other direction.
+
+I would then check the probability behind the avoided cost. A failure costing &#36;300,000 when it occurs and a twenty percentage point reduction in its probability produce the expected &#36;60,000 in the example. A reduction of just ten points brings that down to &#36;30,000. With the second order costing an extra &#36;20,000, that revision alone turns the original advantage into a &#36;5,000 loss.
+
+To assess that probability I would group equipment with similar load and maintenance histories. I would retain cases where inspection ruled out the fault and the original plan stood, alongside those where the crew changed course. A direct comparison between the groups would favour machines already in better condition. The date and result of the inspection help explain why the team chose a particular course in each case.
 
 ## The price of looking too often
 

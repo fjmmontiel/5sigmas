@@ -4,7 +4,7 @@ seo_title: Atlas Copco · What does air cost at the end of the line?
 description: Atlas Copco sells predictive control for compressors by subscription. How to measure savings per cubic metre while maintaining pressure at the last tool.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -38,6 +38,14 @@ Compressor Technique, the business area that includes compressed air systems, re
 
 Those figures help explain the appeal of offering a service that stays with the equipment for years. Estimating the contribution of the S package would require more specific data. How many controllers sold support these features? How many customers activate a subscription? How many renew after observing a year of consumption? Division sales include all the other equipment and services.
 
+### Renewal from the manufacturer’s perspective
+
+The division’s SEK 77,140 million includes customers who have just bought equipment and owners who have operated it for years. To estimate the business opportunity for prediction I would start by counting compressor rooms. Two customers with ten compressors each might operate one central installation and ten independent workshops respectively. The former faces decisions about sharing load across machines that may never arise in the latter. Counting compressors as the potential market would give the same result for both customers.
+
+I would follow the rooms offered the S package in the same quarter, tracking trials, first payments and renewals when customers had a choice. Contracts bundling prediction into a maintenance fee deserve separate treatment. If removing the feature hardly changes the price, assigning the whole fee to the model inflates the revenue associated with it. The price difference between two comparable service proposals gives a better indication.
+
+I would also request support hours per room. Commissioning may involve identifying meters, reconciling signals and working out production schedules with the customer. Successive renewals recover this initial effort only if subsequent changes require less work. A plant that reorganises its lines every season might renew happily yet use as many specialist hours each year as it did at installation. The supplier’s recurring margin would then depend on something the customer’s energy savings cannot reveal.
+
 ## What the controller decides and what prediction adds
 
 A room may have several machines capable of meeting the same peak. Total demand is only part of the problem. Someone has to decide which units to run and how to divide the work. Atlas Copco says the controller coordinates equipment to reduce the time fixed-speed machines run unloaded, keep variable-speed units close to an efficient operating point and prevent turbo compressors from having to release surplus air. [Technical description of Optimizer 4.0 (S)](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=53).
@@ -47,6 +55,22 @@ The manufacturer credits the S package with anticipating both future demand and 
 {{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/turno.html", anim_shell="on") }}
 
 Back at six in the morning, a system that knows the timetable can anticipate the line starting up every Monday. If the first order is delayed, that simple rule starts machines too soon. A predictive system would have to demonstrate that it recognises the difference in time. The most informative comparison would be with the central controller the plant already uses, running schedules tuned by the maintenance team.
+
+## What the sensor sees in the first few seconds
+
+Two pressure traces can tell different stories about the same incident. One comes from the sensor on the air receiver. The other comes from the end of a branch supplying several tools. If pressure falls at both points as the shift starts, it makes sense to ask which machine should have started earlier. If only the second reading falls, the investigation should start with the stretch of pipe between the two sensors.
+
+Reconstructing this failure second by second requires separating a local restriction from an actual capacity shortage. At second zero, an intermittent valve opens or a clogged filter throttles the line, depressing downstream pressure while the compressor room still holds spare flow. One second later, if the controller reads that localized dip as a system-wide deficit, it commands a standby fixed-speed machine to start. Within seconds, the brief pulse ends or header pressure equalizes, leaving the newly started compressor unable to shut down immediately and forcing it to burn electricity while running unloaded.
+
+A receiver buys time. During a brief surge, the plant can draw on air it has already compressed. Once demand returns to normal, spare capacity can replenish that reserve. The US Department of Energy’s [guide to compressed air storage](https://www.energy.gov/sites/prod/files/2014/05/f16/compressed_air9.pdf#page=1) explains why the available pressure differential matters. Two receivers of identical volume would offer different protection to the tool if one reached the pressure at which parts start to fail inspection much earlier.
+
+A second surge changes the sequence. If it arrives before the receiver has recovered, the right decision at the start of the shift could be the wrong one six minutes later. A production schedule showing two batches in close succession might help. To find out, I would record the air reserve available at the time of each forecast, how long the controller expected to wait for the next batch and when it actually began. A late schedule change can also explain a needless start.
+
+The [Optimizer guide](https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/compressor-technique-service/documents/optimization/Optimizer%204.0%20sales%20leaflet%20EN%20Antwerp%202936%200740%2001.pdf#page=5) explains how machines that regulate flow in different ways work together. To assess the choice over those six minutes, it matters how long each available unit took to deliver air, how much power it drew while unloaded and how often it changed state. A log that simply lists which compressors were on can establish operating hours. It loses the sequence needed to test the forecast.
+
+The [CAGI performance verification programme](https://www.cagi.org/performance-verification) provides an external check on equipment ratings under test conditions. Suppose both available machines meet those ratings. One starts frequently and spends much of the shift unloaded. The other runs steadily. A buyer can read the performance sheets correctly and still misjudge annual expenditure by assuming that each machine will spend the same number of hours at the tested operating point.
+
+Atlas Copco offers [AIRScan audits](https://ebooks.atlascopco.com/story/atlas-copco-company-and-product-portfolio/page/13) and [SMARTLINK monitoring](https://www.atlascopco.com/content/dam/atlas-copco/compressor-technique/compressor-technique-service/documents/SMARTLINK_brochure_EN_05_spreads.pdf#page=2) to study equipment in operation. I would request a sample of the data before agreeing on the trial. If readings arrive as one-minute averages and a fault lasts three seconds, an impeccable series of averages can coexist with a whole bin of rejected parts. Rejection timestamps need scrutiny too. When inspection takes place at the end of the line, the part may reach the inspector long after the pressure dip.
 
 ## A lower bill can hide more expensive air
 
@@ -58,6 +82,22 @@ To make that ratio comparable I would measure volume at the same point and under
 
 Pressure requires a separate check. A steady eight-hour average can hide several seconds of low pressure during the first surge in demand. I would ask for the minimum pressure and time spent below the agreed level at the most demanding points on the line. I would compare consumption only across periods that deliver the same service.
 
+## What changed at the Arlington and Milford plants
+
+The [RTX energy guide](https://betterbuildingssolutioncenter.energy.gov/sites/default/files/tools/4519539_RTX%20Energy%20BMP%20Guidebook_Interactive_10-2022.pdf#page=51) looks at uses of compressed air that a plant can eliminate. That is an awkward check for a controller vendor. If the body shop replaces a pneumatic tool, it could remove the very peak that made a forecast most valuable. A good time to negotiate a subscription price would be after the plant has measured its new demand profile.
+
+At [General Motors’ Arlington plant](https://betterbuildingssolutioncenter.energy.gov/showcase-projects/general-motors-compressed-air-system-optimization-arlington-assembly-plant/printpdf), a compressor regularly came on when the system already had enough air. Excess air went to waste through venting. The company describes an installation of more than 9,000 horsepower and an energy performance contract that covered controls and leak reduction. It also reports a shift towards electric tools in the body shop. The compressor room manager and the line supervisor had different ways to bring down the reading on the same meter.
+
+General Motors puts the potential reduction in compressed air generation at 50% if all the projects under consideration were implemented. It estimates the equivalent annual electricity saving for the site at 1.8%. Both percentages refer to the same proposal. The distance between them shows how much the boundary of the calculation matters. Applying the first number to the whole plant’s electricity bill would multiply the stated benefit several times over, even before asking how much came from the controls.
+
+One further cost sits on the line. An electric tool draws power that used to appear on the compressor room meter and may now appear on another circuit. I would count the bodies that completed the same operation and add electricity from both circuits. I would also keep the downtime associated with tool changes. That would show whether the saving reported by one department reached the plant’s bill and whether the plant maintained its delivery rate.
+
+At [Saint-Gobain’s Milford glass plant](https://betterbuildingssolutioncenter.energy.gov/showcase-projects/saint-gobain-corporation-milford-compressed-air-system-improvement), compressed air accounted for about a third of site electricity use. The project extended to air drying and cooling water. The plant reports that new dryers used heat from compression and that a cooling tower allowed water to recirculate. Additional standby capacity was also expected to save short-term compressor rentals. Some of the possible savings would never appear on an electricity meter.
+
+I would check rentals separately. For each hire in the previous year I would look up the contract, the failure or scheduled service that prompted it and the spare capacity left after the upgrade. If a standby machine now covers the annual shutdown, the owner might avoid the hire fee even after cancelling the subscription tomorrow. That difference belongs to the investment in redundancy. Crediting a forecast would require a separate instance where advance notice actually changed the need to hire.
+
+Both projects suggest a test for a sales proposal built on results from other factories. I would ask for two demand curves from the customer, one before the upgrade and one after it, with commissioning dates for the new equipment. I would keep the first to judge the whole capital project. I would use the second to decide how much additional value the recurring service offers. Comparing today’s subscription with waste from equipment that has already been dismantled makes almost any price look reasonable.
+
 ## What would justify renewing the subscription?
 
 Now imagine two comparable periods with 10,000 cubic metres per shift. Energy consumption is 1,000 kWh in one and 930 in the other. The difference is 70 kWh per shift. With 500 shifts a year and an assumed price of €0.12 per kWh, gross savings would be €4,200. If sensors, communications and maintenance added €1,200 in annual costs, €3,000 would remain to pay for the subscription before the saving ran out.
@@ -67,6 +107,22 @@ Now imagine two comparable periods with 10,000 cubic metres per shift. Energy co
 The example uses euros for a hypothetical factory and Swedish kronor for the manufacturer’s accounts. None of the simulated amounts is an Atlas Copco price. At 250 shifts instead of 500, holding the other assumptions constant, the room to pay for a licence would fall to €900. Operating hours can decide the purchase even with the same technical improvement per shift.
 
 I would design a comparison around blocks of similar shifts. I would record product type, available machines, leak repairs and authorised changes in pressure. A technician would review each exception. If maintenance fixed a leak on the same day the new model went live, I would look for another reference period before crediting the software with the drop in consumption.
+
+## The quarter-hour that sets the demand charge
+
+So far every kWh has had the same value. A different plant and tariff reveal another decision. Assume a machine shop pays €0.10 per kWh plus €15 per kW of the highest average demand recorded over any quarter-hour in the month. We will hold the rest of the month and all the operations in the shop constant. The only change is how the plant prepares for one night shift.
+
+Consider a hypothetical machining plant paying ten euro cents per kilowatt-hour alongside fifteen euros per kilowatt of monthly maximum demand. During a low-load night shift, the minimum kilowatt-hour mode shuts down auxiliary units until header pressure drops, burning one thousand kilowatt-hours across eight hours while creating a peak of two hundred twenty kilowatts when two compressors start together. By contrast, the minimum peak mode staggers startups and holds reserve pressure ahead of demand, raising shift electricity use to one thousand one hundred kilowatt-hours while capping the fifteen-minute demand spike at one hundred sixty kilowatts.
+
+The first schedule costs €100 in energy and the second €110. If demand throughout the rest of the month stays below 160 kW, staggered starts cut billed demand by 60 kW. The resulting €900 saving more than covers the extra €10 of energy, leaving a benefit of €890. The two comparable amounts include only that night’s electricity and the whole month’s demand charge.
+
+{{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/decision.html", anim_shell="on") }}
+
+A press drawing 250 kW at midday changes the outcome without touching the compressor room. Both schedules stay below the peak, the monthly demand charge remains €3,750 and staggering starts costs an extra €10. There is a middle ground too. With a previous maximum of 200 kW, only the last 20 kW of the simultaneous start make the month more expensive. The advantage of staggering falls to €290.
+
+I would ask the buyer for the demand series from the factory’s incoming meter. A supplier with access only to the compressor room can know the start sequence perfectly and still have no way to tell which of the three amounts applies to its service. Early in the month, the highest demand in the remaining weeks is also unknown. I would keep the saving provisional until the bill closes and avoid multiplying it by the number of shifts.
+
+From the plant’s perspective, staggering starts uses an extra 100 kWh in all three versions of the night. With a constant positive emissions factor per purchased kWh, emissions associated with that electricity rise even in the version that saves €890. The [GHG Protocol value chain standard](https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613.pdf#page=111) distinguishes an emissions inventory from reductions calculated against an alternative and calls for separate disclosure of avoided emissions. That distinction matters when we return to the manufacturer’s figures.
 
 ## A million tonnes and the missing timeline
 

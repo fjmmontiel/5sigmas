@@ -4,7 +4,7 @@ seo_title: Omterra y Siemens Energy · La IA ante un corte eléctrico
 description: Cómo probar el laboratorio de redes de Orlando y cuándo cambia la prioridad de las reparaciones. Pedidos, ventas y márgenes de Siemens Energy en 2026.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -69,6 +69,14 @@ La rentabilidad también exige distinguir dos medidas. Grid Technologies obtuvo 
 
 **Mi lectura.** Una parte importante de lo que ganó redes en 2026 dependía de las condiciones de contratos cerrados antes de abrir el laboratorio. Para defender que la IA de Orlando añade valor buscaría primero una decisión distinta en una red concreta. Solo después preguntaría si el proveedor consiguió convertir esa mejora en un contrato de servicio, una renovación o una ventaja al vender equipos.
 
+### Qué compraría la distribuidora
+
+Una distribuidora podría contratar una prueba en una sola zona, integrar las predicciones en su sistema de operación y ampliar el servicio a otras regiones al cabo de un año. Cada decisión compromete un importe distinto. Un equipo de ingeniería que trabaje durante la prueba podría cobrar aunque la ampliación se descarte. Por el contrario, una licencia para toda la red podría estar condicionada a la aceptación de una primera entrega. El pedido de un transformador en esa misma zona dice poco sobre esas condiciones.
+
+Para estimar el coste de ampliar la cobertura pediría una relación de los datos que la primera zona ya tenía disponibles. Si los contadores comunicaban su estado y el inventario de equipos estaba actualizado, el ensayo pudo aprovechar inversiones antiguas. En una segunda zona quizá haga falta corregir el inventario de calles, conciliar identificadores y completar la telemedida. El coste por cliente de la primera zona infravaloraría entonces el dinero necesario para incorporar a los siguientes.
+
+Del lado del proveedor separaría las horas que se pueden reutilizar de las que requiere cada integración. El análisis meteorológico puede servir para varios operadores de una región. La correspondencia entre el modelo de la red y los dispositivos instalados puede exigir una revisión local cada vez que cambia un circuito. Preguntaría al equipo comercial por la segunda instalación, cuánto tardó en ponerse en marcha y cuántas horas de asistencia necesitó después de su primer temporal. Esa comparación ayuda a juzgar si el margen puede mejorar con la escala.
+
 ## Lo que se puede saber antes de que pase la tormenta
 
 El proyecto de Orlando reúne infraestructura de IA de NVIDIA y conocimientos de ingeniería de redes de Siemens Energy. La empresa describe la incorporación de sensores en equipos conectados a la red y el uso de observaciones aéreas y geoespaciales. También presenta el uso de las bibliotecas Omniverse y Metropolis de NVIDIA para construir representaciones digitales de las instalaciones, visualizar su estado y simular condiciones de operación. [Siemens Energy, funcionamiento previsto del laboratorio](https://www.omterra.com/content/omterra/global/en/home/press-releases/siemens-energy-opens-ai-lab-in-orlando-to-transform-grid-operations.html).
@@ -81,6 +89,20 @@ Un segundo problema aparece en la hora de captura de los datos. Una imagen aére
 
 Guardar la hora de observación y la de disponibilidad permitiría reconstruir lo que el operador sabía en cada momento. Haría lo mismo con los partes de las cuadrillas y con el estado de las carreteras. Reservaría las fotografías posteriores a la reparación para comprobar qué ocurrió. Para evaluar el diagnóstico inicial solo entraría la información que ya hubiera llegado cuando se tomó la decisión.
 
+## Lo que puede resolverse antes de que llegue la cuadrilla
+
+La [descripción del laboratorio de Orlando](https://www.siemens-energy.com/global/en/home/stories/grid-ai-lab-orlando.html) sitúa el trabajo con los modelos antes de su incorporación al entorno digital Noedra. Para un comprador habría dos demostraciones distintas. En la primera, el equipo reconstruye una tormenta y señala en la pantalla los puntos que pueden quedar sin servicio. En la segunda, una distribuidora enseña qué decisiones cambió con esa información y a qué clientes pudo devolver la luz antes. La segunda necesita una red concreta, sus equipos y su personal.
+
+La comparación se complica porque una parte del trabajo se automatizaba antes de que se abriera el laboratorio. [Siemens comercializa equipos de automatización de la distribución](https://www.siemens.com/en-us/products/distribution-automation/) capaces de localizar un fallo, aislarlo y devolver el suministro a secciones que siguen en buen estado. Siemens y Siemens Energy son empresas distintas. El catálogo de la primera sirve aquí para describir la alternativa a la que se enfrenta un proveedor de predicción, sin presumir que sus equipos formen parte del proyecto de Orlando.
+
+En el [manual de SICAM FASE](https://cache.industry.siemens.com/dl/files/562/109752562/att_935037/v1/SICAM_FASE_EN_MANUAL_2_50.pdf#page=16) aparece un límite fácil de perder en una demostración. La alimentación alternativa solo puede asumir la carga que admite su capacidad. En un plano dos calles pueden parecer igual de próximas a una línea de respaldo. Al contrastar la carga que ya soporta esa línea, una de las dos transferencias podría resultar inviable. El plano explica qué camino existe y el dato de carga ayuda a decidir si se puede contar con él.
+
+El Departamento de Energía de Estados Unidos detalla el alcance operativo de esa automatización en [su informe sobre FLISR de diciembre de 2014](https://www.energy.gov/sites/prod/files/2016/10/f33/Fault_Location_Impact_Duration_Dec_2014.pdf#page=8). La localización, el aislamiento y la reposición de servicio no evitan que ocurra el apagón, pero acotan su impacto y duración al reconfigurar los tramos sanos del circuito. Las maniobras totalmente automáticas suelen completarse en menos de un minuto, mientras las validadas manualmente requieren cinco minutos o más. Las compañías eléctricas evalúan ese efecto contando clientes interrumpidos y minutos totales de interrupción por cliente.
+
+Este precedente cambia la prueba que pediría en Orlando. Conservaría activa la automatización que ya posee la distribuidora al comparar las propuestas del modelo con las del operador. Si una sección recupera el servicio automáticamente mientras la cuadrilla sigue en el almacén, la misma recuperación debería figurar en las dos opciones. Abonar todos esos minutos al nuevo sistema haría parecer muy valiosa una recomendación que quizá ambos equipos dieron a la vez.
+
+El caso contrario también merece atención. Una previsión facilitada la víspera puede permitir que la empresa sitúe personal en un punto desde el que todavía se llega por carretera a dos subestaciones. Al empezar el corte, la actuación registrada parece la habitual. La ganancia está en el trayecto que se evitó antes de abrir la incidencia. Para identificarla guardaría la última distribución de equipos aprobada antes de recibir el pronóstico y la que se utilizó finalmente.
+
 ## Los dieciocho minutos que cambian el orden
 
 En el primer escenario, si se empieza por el barrio pequeño, sus 600 clientes esperan treinta minutos y los 1.500 del otro esperan ciento cincuenta. El total asciende a 243.000 minutos de interrupción. Si se empieza por el grande, sus 1.500 clientes esperan ciento veinte minutos y los 600 restantes esperan ciento cincuenta. El total sube a 270.000. Dividir la diferencia entre los 2.100 clientes afectados da unos 12,9 minutos menos por cliente afectado. Es un promedio para este episodio ficticio. Una medida anual para toda una distribuidora tendría otro denominador.
@@ -92,6 +114,30 @@ El punto de empate se calcula sin necesidad de simular la jornada completa. Pone
 Esto cambia la forma de evaluar la predicción. Estimar treinta minutos cuando el trabajo dura cuarenta conserva el orden preferido en el ejemplo. Estimar cuarenta y siete cuando dura cincuenta comete un error de solo tres minutos y cambia la decisión. Pediría al equipo que identificase los casos cercanos al punto de empate y que mostrase al operador el intervalo plausible de duración. En esos casos una comprobación adicional sobre el terreno puede valer más que otra cifra decimal.
 
 La comparación solo tiene sentido después de aplicar las restricciones reales de seguridad y de servicio prioritario. Si una instalación esencial depende de una de las líneas, si el acceso sigue cerrado o si un trabajo requiere un equipo especializado, la lista de alternativas factibles cambia. Un modelo que atribuya ahorro a una alternativa que el operador no podía elegir infla el resultado incluso cuando predice bien las duraciones.
+
+## El tercer aviso llega desde un contador
+
+Un parte de trabajo puede dar por repuesto un tramo y dejar una calle sin electricidad. El [estudio estadounidense sobre respuesta a tormentas](https://www.energy.gov/sites/prod/files/2016/10/f33/SGI_Improve_Storm_Response_Nov_2014_0.pdf#page=7) describe el uso de consultas a contadores para acotar la interrupción. En una calle donde vuelve la luz a todas las casas salvo a dos, esa diferencia permite buscar una segunda avería. También puede señalar que se ha perdido la comunicación con los dos contadores. El cierre de la primera orden deja abiertas ambas explicaciones.
+
+Guardaría el momento en que la empresa declaró restablecido el suministro y la primera confirmación independiente que recibió del punto de consumo. Separaría los casos sin respuesta. Darles por defecto la hora de cierre de la orden favorece a la zona que peor comunica. Esperar siempre al siguiente mensaje puede exagerar el apagón de un cliente cuyo contador transmite de forma intermitente. Las llamadas de los afectados y el informe de campo ayudan a resolver los casos dudosos.
+
+Para seguir la fiabilidad agregada del sector estadounidense, [la guía de interrupciones de la EIA](https://www.eia.gov/tools/faqs/faq.php?id=1194&t=4) describe tres indicadores anuales sobre interrupciones no momentáneas en el formulario EIA-861 y la tabla once del anuario eléctrico. El índice de frecuencia cuenta cuántas interrupciones sufre el cliente medio, el de duración suma los minutos anuales sin suministro y el índice de reposición calcula los minutos medios necesarios para restablecer el servicio. Además, los boletines mensuales recogen perturbaciones graves, aunque las medias anuales ocultan cuellos de botella en temporales concretos.
+
+La [norma estadounidense de OSHA sobre trabajos en líneas y equipos sin tensión](https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.961) identifica responsabilidades de coordinación entre cuadrillas. Para el análisis importa distinguir una demora de desplazamiento de una espera necesaria para ejecutar el trabajo con seguridad. Una recomendación que acorte la primera puede liberar capacidad. Una estimación que sencillamente suprima la segunda de su calendario promete un tiempo que el responsable de los trabajos podría no tener disponible.
+
+## Diez minutos de luz entre dos cortes
+
+Consideremos un circuito ficticio de mil clientes. Una reparación convencional restablecería el servicio al cabo de noventa minutos. Otra alternativa recupera seiscientos suministros en el minuto uno y deja los otros cuatrocientos a la espera de la misma reparación. Si todo se mantiene estable, los primeros acumulan seiscientos minutos de interrupción y los segundos 36.000. Frente a los 90.000 iniciales, la maniobra ahorra 53.400 minutos de cliente.
+
+Ahora falla la alimentación alternativa en el minuto once. Los seiscientos clientes han disfrutado de diez minutos de servicio y vuelven a quedar sin luz hasta el minuto noventa. Cada uno suma ochenta minutos sin servicio. El ahorro conjunto se reduce a 6.000 minutos y parte de los usuarios ha sufrido dos interrupciones en la misma mañana. Para un pequeño comercio, reiniciar los equipos dos veces puede tener un coste que el total de minutos deja fuera.
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens-energy/decision.html", anim_shell="on") }}
+
+La última variante mantiene las dos interrupciones y retrasa la reparación definitiva hasta el minuto cien para todos. Los seiscientos clientes acumulan noventa minutos cada uno y los demás cien. El total llega a 94.000. Es un supuesto de sensibilidad del cálculo. Para afirmar que el segundo corte provocó la demora habría que encontrarla en la secuencia de órdenes, con la hora de la incidencia adicional y el trabajo que dejó de hacerse mientras se atendía.
+
+Además del promedio, pediría la distribución de los tiempos por punto de suministro. Una mejora de varios miles de minutos concentrada en un barrio grande puede dejar intacta la espera de las últimas casas de un ramal rural. Registraría cuántos clientes siguen a oscuras al terminar cada turno y cuántos han aparecido en esa lista en varias tormentas. Ese seguimiento cambia la conversación entre la distribuidora y el equipo que diseña la prioridad del siguiente envío.
+
+Para auditar de verdad a una eléctrica tras un temporal, un analista debe exigir registros horarios desagregados en lugar de medias anuales agregadas. Hace falta pedir marcas temporales que separen los minutos de maniobra automática, el tiempo de patrulla visual en calle, la espera por permisos de seguridad y la hora real de reposición por tramo. También conviene solicitar el recuento de reinterrupciones breves excluidas del índice anual y comparar alimentadores equivalentes bajo vientos parecidos para aislar cuánto ahorro aporta la automatización frente al despliegue físico de brigadas.
 
 ## Cómo pondría a prueba el laboratorio
 

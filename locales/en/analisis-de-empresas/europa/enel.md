@@ -4,7 +4,7 @@ seo_title: Enel and AI · What an hour of wind is worth
 description: How to assess Enel Green Power’s control room assistant in Spain using available wind, grid constraints and electricity measured at the delivery point.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -48,6 +48,14 @@ Adding up all divisions gives €99.771 billion. Eliminating €19.425 billion o
 
 Suppose the retailer has promised to deliver energy and will have to buy it outside the group if the farm stays down. The value of bringing the machine back depends on the terms of that alternative purchase, existing sales commitments and the cost of the intervention. Applying the tariff a household pays would include items the wind farm could never have earned by producing one more unit.
 
+### When the retailer has already sold the power
+
+Suppose the retailer has promised a customer a fixed amount of electricity for the afternoon and the wind farm was expected to supply part of it. If a turbine stops, the company might buy the shortfall on the market. If the machine returns sooner, the gain may appear as a purchase that is no longer necessary. The customer receives the same amount and pays the same price either way. Looking only at sales to the end customer would miss the saving.
+
+For ten MWh recovered at an assumed replacement cost of €70 per MWh, avoiding the purchase saves €700 in external expenditure. If the farm bills those ten MWh internally at €50 each, its revenue rises by €500 and the retailer books €500 of internal cost. The retailer is €200 better off than with the external purchase. Adding the two gains produces €700 before intervention costs. Adding the internal bill again would inflate the apparent benefit to €1,200.
+
+The calculation changes if the replacement purchase is already binding. The company would need to find a buyer for the surplus or establish how it will be settled. When the operator reports the machine available may determine which options remain open. Alongside the maintenance log I would request the latest forecast received by the trading desk and the price at which it could adjust its position. This is a hypothetical reconstruction of the consolidated economics of an integrated utility.
+
 ## The same installed capacity and less energy
 
 At the end of the third quarter of 2026, Enel reported 3,001 megawatts of consolidated wind capacity in Iberia. A year earlier the closing figure was identical. Yet production for the quarter fell from 1,175 to 1,065 gigawatt-hours, a decline of 9.4%. The first three months of 2026 had gone the other way. Production rose from 1,736 to 2,170 gigawatt-hours. [Operating bulletin, closing capacity](https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2026/trimestrali/9m-2026-quarterly-bulletin.pdf#page=18) and [quarterly production](https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2026/trimestrali/9m-2026-quarterly-bulletin.pdf#page=22).
@@ -68,6 +76,24 @@ In the opening scenario I would show the operator a comparison with neighbouring
 
 Suppose the farm could produce nine megawatts with the machines still running and the delivery limit for the hour is ten. Bringing back a turbine capable of another three megawatts adds only one megawatt at the delivery point while that limit holds. If the rest of the farm is already delivering ten, restoring the turbine adds no energy supplied during that hour. It may still matter for maintenance and future availability.
 
+## From the sound of a blade to the operator’s log
+
+Three Enel Green Power publications help trace the journey. One describes how many machines supplied data. Another follows an acoustic signal through to the diagnosis of a fault. The third explains what reaches the person dealing with several simultaneous shutdowns. Applying the population in the first report to the technology in the second would give the prototype a reach that the company has never claimed for it in these accounts.
+
+In June 2018, Enel Green Power detailed its Wind Big Data Boost initiative, connecting more than four thousand wind turbines across its global fleet, including every machine in Italy and Spain, to predictive maintenance software according to [Enel's Italian wind innovation report](https://www.enelgreenpower.com/stories/articles/2018/06/the-winds-of-innovation-are-blowing-in-italy). Simultaneously, engineers instrumented a single turbine in Sicily as a test bed with microelectromechanical sensors inside the nacelle to measure vibrations and irregular tower movements. That boundary clearly separates fleet-wide operational data collection from localized hardware testing on one experimental unit.
+
+One month later, in July 2018, Enel Green Power and Enel X presented another localized trial under the Wind Blades Monitoring program in [the Elis innovation award announcement](https://www.enelgreenpower.com/media/news/2018/7/egp-iot-project-wind-turbine-have-won-elis-innovation-day-2018). Sensitive microphones inside wind turbines captured acoustic tracks while passive radar from Eurotech, microelectromechanical sensors from STMicroelectronics, and fluid dynamic models from startup SED fed a monitoring interface built by Elis students. Field prototypes detected and localized a real turbine anomaly from sound alone, proving diagnostic capability without establishing commercial fleet deployment or verified financial savings.
+
+Five years later, Enel Green Power described [virtual assistance in the control room](https://www.enelgreenpower.com/stories/articles/2023/09/monitoring-wind-farm-ia). The interesting situation is a queue of alerts. If several machines stop while a specialist is busy with the first, the others accumulate waiting time. A system that assembles the data for each event could shorten the wait for review. To find out whether the outcome changed I would look beyond the diagnosis to the time of the decision and the moment the machine began supplying power again.
+
+The group describes AI across [several stages of the power business](https://www.enel.com/learning-hub/innovation/artificial-intelligence). Its [July 2024 review of projects](https://www.enel.com/media/explore/search-news/news/2024/07/ai-future-on-the-road-to-innovation) includes optimising transport routes for wind turbine installation. The aim there might be to get a component to the site while the crane is available. The saving would arise during construction. A comparison of production hours for two operating turbines would miss it even if both projects used weather forecasts.
+
+I would keep the full sequence of a storm to investigate the control room effect. One event might begin with twelve alerts from a common cause. Grouping them would allow the specialist to read a single summary. The count of completed tasks could fall from twelve to one while the response time improves. A useful comparison would track when the team identified the cause, which machines it affected and the order in which they resumed production.
+
+Calls to the maintenance crew raise a similar issue. Early review might confirm that the work can wait for a scheduled visit. In another instance it might provide enough evidence to reserve a part that takes weeks to arrive. The first outcome saves a trip. The second could involve exactly the same journeys while avoiding a long wait with the machine dismantled. Ending the study when the alert closes would miss the contribution of the parts warehouse.
+
+False alarms deserve equal care. Inspecting an undamaged blade might take the only available slot for looking at another one. I would ask the planner which job fell off the schedule, when it finally took place and whether the delay mattered. The cost of the visit is a starting point. The schedules of the other turbines complete the picture.
+
 ## How to estimate the missing output
 
 **Proposed test.** Begin with periods when the machine was working properly. Hide its output for short intervals and ask the model to reconstruct it using the information the operator would have had. Compare the estimate with the actual meter. A machine downwind of another can experience different airflow. I would therefore check error by wind direction, wind speed and position within the farm.
@@ -75,6 +101,28 @@ Suppose the farm could produce nine megawatts with the machines still running an
 Leave entire farms out of model fitting to see whether the method travels to another installation. When a sensor fails or an instruction to reduce production affects the whole site, ask the system to flag uncertainty. A precise estimate on ordinary days has limited value if the operator stops being able to trust it just as several incidents coincide.
 
 For real outages I would distinguish three moments. The first signal, validation of the incident and the point at which the team can intervene. Saving twenty minutes on the initial reading achieves little while access remains closed. Separate jobs for which a work order was already in place. A later alert can provide context without changing the time the machine comes back.
+
+## How much power reaches the grid
+
+A wind farm operator repairs a damaged turbine blade after detecting abnormal vibrations and notices that metered electricity export at the substation barely shifts. Testing whether that intervention actually recovered useful wind energy runs into a basic measurement trap because counting hours online hides how hard the wind blew during downtime. Under [the IEC availability standard](https://webstore.iec.ch/en/publication/62548) published in May 2019, plant engineers must separate time-based availability from production-based availability using strict entry and exit criteria across concurrent operating categories for every individual wind turbine.
+
+Time-based availability merely tracks minutes when a wind turbine stands ready to spin, whereas production-based availability weights those operating hours by potential generation under prevailing wind speeds. Fixing a damaged blade during calm nights lifts hourly uptime without adding a single megawatt-hour, while stopping a unit during strong gusts destroys revenue even when the outage lasts only one single hour. According to [the availability information model](https://webstore.iec.ch/en/publication/62548), the standard allocates time and energy fractions from individual turbines up to the point of common coupling.
+
+To convert measured wind speed into expected megawatt-hours before and after the blade repair, engineers measure an individual wind turbine power curve. Under [the power performance standard](https://webstore.iec.ch/en/publication/68499) in its third edition published in 2022, testing a grid-connected wind turbine requires pairing the measured power curve and derived energy figures with a combined uncertainty assessment. Because that structural revision moved site calibration, obstacle assessment, and terrain rules into separate standards, testing a single machine still leaves open how surrounding terrain distorts apparent performance gains.
+
+A repaired turbine returning to service can change the wind reaching machines behind it. If the first gains output and the second loses some, the first machine’s power curve overstates the improvement across the farm. The [NREL report](https://docs.nlr.gov/docs/fy22osti/78715.pdf#page=19) describes the collection of plant generation, availability and curtailment data. Its [comparison of wake estimates from three consultants](https://docs.nlr.gov/docs/fy22osti/78715.pdf#page=35) illustrates the uncertainty involved even on the same site.
+
+In a field assessment I would group intervals by wind direction. For one direction a neighbouring machine may make a good reference while both see similar wind. After the wind turns, that same machine could sit behind the repaired turbine and receive less energy. Keeping it as the reference for every interval could count the effect twice, once through the gain at the first machine and again through the decline at the second.
+
+I would ask the wind farm for synchronised turbine meter readings, the power limit at the grid connection and the electricity ultimately delivered. A separate column would track losses between the two measurements. If the turbine total exceeds the settlement volume, it makes sense to identify losses on the internal network before assigning the entire gap to a curtailment instruction.
+
+Suppose bringing a repair forward costs an extra €12,000 and recovers 300 MWh that would have been lost during the wait. The illustrative contract pays €45 per MWh delivered, with no compensation for curtailment. If all the energy can be exported the farm earns an additional €13,500. If restrictions at the grid connection prevent delivery of 60 MWh, it receives €10,800. Both outcomes are consistent with exactly the same successful repair.
+
+{{ include_html("snippets/analisis-de-empresas/europa/enel/decision.html", anim_shell="on") }}
+
+The break-even point is 266.67 MWh delivered, rounded to two decimal places. About 33.33 MWh can be lost before the margin disappears. The calculation uses energy lost. A restriction lasting a fifth of the hours could remove a very different share of energy if it coincides with the strongest winds. I would match each restricted interval to the production estimate for that particular window even if the final settlement comes in monthly totals.
+
+The price of the recovered MWh can change too. Under hourly pricing, an hour of strong output across neighbouring wind farms may be worth little to the seller. When the contract provides compensation, the question is how much the farm would have received anyway had the machine remained offline. Only the difference between the two settlements belongs in the decision to pay for an urgent visit.
 
 ## When the trip pays for itself
 
