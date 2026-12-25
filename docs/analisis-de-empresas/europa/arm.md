@@ -4,7 +4,7 @@ seo_title: Arm y la IA · Rendimiento por chip y por armario de servidores
 description: Qué mide la prueba de Arm AGI CPU frente a AMD EPYC 9755, cuánto depende de la memoria y qué debe ahorrar una empresa para recuperar la migración.
 lang: es
 date: '2026-12-22'
-date_modified: '2026-12-22'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-22'
@@ -73,6 +73,16 @@ En un ejemplo hipotético, una tarea secuencial tarda veinte segundos. Ocho tran
 
 En producción, las tareas suelen solaparse. Mientras una espera, otra puede ocupar el mismo procesador. El dato que pediría al equipo de operaciones es el tiempo que transcurre entre el momento en que una tarea está preparada para ejecutarse y el instante en que de verdad recibe CPU. Si esa cola crece a la hora de mayor demanda, instalar más capacidad puede acortar incluso la espera de los agentes que usan pocos milisegundos de procesador. Si la cola permanece vacía, buscaría primero en otro tramo.
 
+## Quién aprovecha el tiempo libre del servidor
+
+El equipo de publicidad de Meta describe cómo [aprovecha capacidad de inferencia disponible](https://engineering.fb.com/2026/10/12/ml-applications/turning-opportunistic-ai-inference-capacity-into-better-ads-recommendations/) para mejorar las recomendaciones. Es un buen ejemplo de por qué merece la pena preguntar qué tarea se ejecutaría si el servicio principal terminara antes. El artículo de ingeniería describe el uso de capacidad ocasional. Queda por demostrar qué parte de ese trabajo podría asumir una AGI CPU en una instalación determinada.
+
+Imaginemos que un servicio prepara cada madrugada un índice de búsqueda para cien tiendas. Las tiendas abren a las ocho. La máquina actual termina a las siete y la candidata acaba a las cinco. Si los precios se actualizan una sola vez, los clientes de las ocho verán el mismo catálogo. Las dos horas adicionales solo adquieren valor comercial si permiten servir a más tiendas, incorporar una nueva entrega de precios o retirar máquinas que de otro modo habría que mantener.
+
+Ahora supongamos que el proveedor entrega otra lista a las seis y media. Reconstruir el índice tarda una hora. En ese caso hay una ventaja comprobable. El equipo puede medir cuántos clientes encuentran el precio correcto desde la apertura y cuántos pedidos hay que rectificar. Para atribuir el efecto al procesador habría que repetir la actualización en la máquina anterior, que quizá pueda aplicar solo las diferencias en unos minutos.
+
+La [ficha de producto](https://www.arm.com/static/az/pdf/product-brief/arm-agi-cpu-product-brief.pdf#page=1) y el [anuncio presentado a la SEC](https://investors.arm.com/node/7946/html) describen una configuración de hasta 136 núcleos. Si llegan veinte trabajos independientes que solo pueden ocupar un núcleo cada uno, la cola se vacía antes de repartir trabajo a los demás. Conviene pedir el historial de concurrencia del servicio junto a las especificaciones del chip. Una media diaria escondería precisamente la hora en que coinciden las actualizaciones.
+
 ## Cómo se construyó la cifra de 1,99 veces
 
 Arm ejecutó las pruebas en sus instalaciones. Signal65 siguió las ejecuciones en remoto, analizó los registros y reconstruyó los cálculos. Arm encargó el estudio. La revisión ofrece una forma de seguir el recorrido desde los resultados que salieron de las máquinas hasta las cifras publicadas. El paso al armario completo se hizo con un modelo de potencia nominal. El informe separa esos dos niveles de evidencia en el [apéndice de verificación y en sus limitaciones](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=10).
@@ -102,6 +112,20 @@ El propio laboratorio ofrece una segunda cuenta. Si se dimensiona la memoria por
 {{ include_html("snippets/analisis-de-empresas/europa/arm/memoria.html", anim_shell="on") }}
 
 Un índice que cabe en la memoria de una máquina puede exigir varias si se reduce la capacidad individual. En ese caso hay que enviar la consulta a más de un nodo, esperar sus respuestas y reunirlas. La solicitud quedará condicionada por el nodo que tarde más. Esta es una hipótesis para probar con datos de la instalación. Una prueba útil cargaría el mismo índice en los dos sistemas, comprobaría que las búsquedas devuelven resultados equivalentes y anotaría la memoria que queda libre al alcanzar la concurrencia habitual.
+
+## Cuántas respuestas útiles compra un kilovatio hora
+
+La cifra de rendimiento por armario depende de qué cabe físicamente en la sala. El catálogo de Open Compute Project permite comparar dos implementaciones de Open Rack V3, la de [Rittal](https://www.opencompute.org/marketplace/facilities-physical-infrastructure/rittal-open-rack-v3-orv3/) y la de [Eaton](https://www.opencompute.org/marketplace/facilities-physical-infrastructure/eaton-open-rack-v3-orv3/). Antes de trasladar el cálculo a un presupuesto, pediría al operador que dibujara dónde irían los servidores, los equipos de red y la distribución eléctrica. Si la alimentación disponible se agota a media altura, los huecos superiores quedan fuera de la cuenta.
+
+La potencia nominal ayuda a dimensionar la instalación. Para estimar la factura eléctrica pediría el consumo medido durante la ejecución, las esperas y el tiempo que permanece encendido el equipo de reserva. La [metodología de SPECpower](https://www.spec.org/power/docs/SPEC-Power_and_Performance_Methodology.pdf#page=7) ofrece una referencia para pensar en distintos niveles de carga. El ejercicio de Signal65 tiene su propia metodología y sus cifras deben leerse dentro de ella.
+
+Para la parte de inferencia, [MLCommons](https://mlcommons.org/benchmarks/inference-datacenter/) publica pruebas de centro de datos y detalla [criterios específicos según el modelo](https://docs.mlcommons.org/inference/benchmarks/). Tomaría de ahí una precaución práctica. Fijaría de antemano qué precisión necesita el comprador y hasta qué instante acepta una respuesta. A continuación conservaría en el consumo toda la energía de las peticiones fallidas y excluiría sus respuestas del trabajo útil.
+
+En este ejercicio inventado, dos sistemas consumen diez kilovatios hora cada uno durante el ensayo. El primero entrega 900 respuestas útiles. El segundo termina 1.200, aunque algunas llegan tarde. Con 300 respuestas tardías ambos entregan 90 resultados útiles por kilovatio hora. Las cantidades sirven para calcular el punto de empate y no proceden de una medición de Arm o AMD.
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/decision.html", anim_shell="on") }}
+
+Una última comprobación consiste en repetir la prueba con un servidor fuera de servicio. Si las peticiones se redistribuyen y aparecen retrasos, anotaría el coste de mantener una máquina de reserva en cada alternativa. El comprador paga esa capacidad durante todo el contrato aunque solo la utilice unas horas. En una instalación pequeña, añadir un único servidor de reserva puede cambiar la oferta ganadora.
 
 ## El pedido, la entrega y el coste de cambiar
 

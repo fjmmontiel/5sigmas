@@ -4,7 +4,7 @@ seo_title: Palo Alto Networks · Resolver un caso y detectar cuándo empieza el 
 description: Asistir al agente de soporte de clientes · Dar a la mesa interna una señal útil
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: palo-alto-networks-video.mp4
@@ -93,6 +93,18 @@ El diseño del seguimiento debería distinguir alertas duplicadas de incidentes 
 La cobertura también cambia con el despliegue. Una oficina con dispositivos gestionados puede aportar señales que faltan en una conexión doméstica o en una aplicación no instrumentada. La ausencia de alertas en ese entorno no demuestra ausencia de problemas. Conviene publicar la proporción de dispositivos observables y las ventanas en que faltaron datos. Si la cobertura crece durante el periodo de prueba, el número de incidencias detectadas puede aumentar aunque la experiencia permanezca igual. Una comparación por cohortes con cobertura estable ayuda a separar ambos efectos.
 
 Una decisión de ampliación debería considerar el coste de investigar señales que finalmente se descartan. Si cada alerta requiere cinco minutos de un técnico, cien alertas irrelevantes consumen más de ocho horas. El cálculo es ilustrativo y permite traducir ruido a capacidad de soporte. Un umbral más estricto puede reducir esa carga y dejar pasar incidentes relevantes. La elección depende del daño asociado a una omisión y del tiempo disponible para investigar. Registrar ambos tipos de error permite revisar el umbral cuando cambian las condiciones de trabajo.
+
+## Una caída, tres usuarios y dos avisos
+
+Tres personas de una oficina pierden acceso a la misma aplicación. Una consulta la ayuda automática, otra abre un caso y la tercera espera. Cuando vuelve la conexión, el sistema puede registrar dos gestiones y la oficina ha sufrido tres interrupciones de trabajo.
+
+El [registro del servicio de soporte](https://docs.paloaltonetworks.com/cloud-ngfw-azure/administration/manage-cloud-ngfw-for-azure-tenant/register-your-cloud-ngfw-tenant-with-a-palo-alto-networks-support-account) y la [apertura de casos para Cloud NGFW en Azure](https://docs.paloaltonetworks.com/cloud-ngfw-azure/administration/manage-cloud-ngfw-for-azure-tenant/cloud-ngfw-for-azure-create-a-support-case) describen un canal concreto. [ADEM](https://www.paloaltonetworks.com/sase/adem) y su [modalidad de autoservicio](https://docs.paloaltonetworks.com/autonomous-dem/administration/adem-self-serve) permiten estudiar otro. Antes de comparar equipos comprobaría quién podía usar cada vía. La documentación de producto por sí sola deja abierta la configuración del servicio interno.
+
+Como referencia independiente, [ServiceNow distingue resolución y cierre](https://www.servicenow.com/docs/r/it-service-management/incident-management/resolve-and-close-an-incident.html). En el ejemplo agruparía los avisos por servicio, lugar e intervalo y comprobaría cuándo volvió a funcionar la aplicación. Mantendría aparte los [casos de protección de datos](https://docs.paloaltonetworks.com/enterprise-dlp/getting-started/incident-case-management), que pueden requerir una investigación aunque el servicio esté disponible.
+
+Cien avisos cerrados pueden corresponder a cien interrupciones o a diez. Si la agrupación cambia durante una prueba, recalcularía ambos periodos con la misma regla antes de atribuir una mejora al asistente.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/decision.html", anim_shell="on") }}
 
 ## Dónde aparecen los costes y los ingresos
 

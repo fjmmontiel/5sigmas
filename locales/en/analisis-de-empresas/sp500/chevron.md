@@ -5,7 +5,7 @@ description: Forecast production for well planning · Gather evidence to evaluat
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -70,6 +70,18 @@ Management should retain the version presented to the committee. Subsequent chan
 A figure expressed in minutes needs a defined starting and finishing point. Timing may begin when data are ready or when the team submits a request. It may stop at the first output or at file approval. Differences between those definitions change the economic calculation. An independent review should retain all four timestamps where available.
 
 The absence of a published range limits interpretation of the comparison. An unusually slow case in the previous process can produce a striking improvement against a fast alternative. Establishing typical performance requires observations of different sizes and a distribution of times. The median and extreme cases help assess the load the team would face during a period of high demand.
+
+## The well that was idle for ten days
+
+A well produces a hundred barrels per operating day. It sits idle for ten days in a thirty-day month. The engineer estimating the rate while running may have been exactly right. Whoever promised delivery of three thousand barrels has to find a thousand elsewhere.
+
+Chevron discusses [well planning](https://www.chevron.com/newsroom/2026/q4/from-planning-to-production-decisions-that-shape-a-wells-journey) and [offshore development](https://www.chevron.com/newsroom/2024/q2/new-technologies-speed-offshore-development). To test a forecast I would fix the decision date and separate two series. One tracks available days and the other the rate while equipment runs. I would record when each shutdown became known to avoid giving the model information unavailable at decision time.
+
+Research on [inferred production](https://onepetro.org/SPEWRM/proceedings-abstract/22WRM/22WRM/D031S013R005/484148) and the [EIA’s decline curves](https://www.eia.gov/analysis/drilling/curve_analysis/2020/) help distinguish an operating estimate from a long-term trajectory. In either case I would compare cumulative volume against a simple forecast using the same calendar.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/chevron/decision.html", anim_shell="on") }}
+
+[Resource classification](https://jpt.spe.org/update-global-standard-reservesresources-classification-and-definitions) and the [PRMS application guidelines](https://jpt.spe.org/guidelines-updated-for-application-of-the-prms) address another question. Better accuracy over thirty days provides operating information. Revising a project’s recoverable volume would also require its time horizon and economic conditions.
 
 ## ApEX and retrieval
 

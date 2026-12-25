@@ -4,7 +4,7 @@ seo_title: UBS · Encontrar información interna y revisar alertas de pagos
 description: Qué cuesta dar servicio y controlar el riesgo · Red · Pasar de buscar documentos a verificar una respuesta
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: ubs-video.mp4
@@ -117,6 +117,18 @@ En este supuesto, incluso al valorar las 2.000 horas liberadas, quedan 20.000 d�
 También cabe el escenario contrario. Si una parte de las alertas tramitadas necesita volver a revisarse, la carga aumenta. El coste medio por alerta correctamente resuelta debe incorporar ese recontacto y las correcciones. Un incremento pequeño de trabajo por excepción puede consumir una parte considerable del saldo. Para saber si se mantiene la calidad, una muestra revisada de forma independiente debe incluir casos resueltos automáticamente y casos enviados a analistas.
 
 La prueba económica podría fijar como resultado principal el coste completo por expediente correctamente concluido. El denominador incluiría los casos elegibles y las exclusiones se declararían. Como medidas adicionales figurarían el tiempo hasta cierre, las correcciones y el trabajo pendiente. La comparación con reglas de priorización mantenidas y datos equivalentes permitiría comprobar cuánto valor añade el modelo. Si el coste baja al tiempo que empeora la calidad acordada, el resultado no demuestra una mejora aceptable.
+
+## Una segunda lectura de las alertas archivadas
+
+Un banco recibe el mismo nombre abreviado en numerosas transferencias. El equipo ya verificó la identidad en una ocasión. Una alerta posterior incluye otra contraparte. Reutilizar la conclusión anterior ahorra tiempo y puede ocultar precisamente el dato que ha cambiado.
+
+La [visión tecnológica de UBS](https://www.ubs.com/global/en/our-firm/what-we-do/technology/innovation-and-ai.html) y su [informe anual](https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/ubs-ag-consolidated/_jcr_content/mainpar/toplevelgrid/col1/linklistnewlook/link_550227262.1734183613.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2FubnVhbC1yZXBvcnQvMjAyNC9hbm51YWwtcmVwb3J0LXVicy1hZy1ldS0yMDI0LnBkZg%3D%3D/annual-report-ubs-ag-eu-2024.pdf#page=10) sitúan el problema en el contexto del grupo. Para preparar una revisión independiente usaría el [análisis de riesgos de FINMA](https://report.finma.ch/fileadmin/user_upload/Risikomonitor_2026_EN.pdf#page=37) y distinguiría las preguntas de Wolfsberg sobre [proveedores de pagos](https://wolfsberg-group.org/resources/20/206) de sus [principios de corresponsalía bancaria](https://wolfsberg-group.org/resources/193/91). Una relación comercial distinta puede exigir datos distintos.
+
+Supongamos que un equipo archiva mil alertas, novecientas habituales y cien con cambios de contraparte. Si revisa al azar el 10 % de cada grupo, solo examinará diez de las que cambiaron. Con el mismo presupuesto de cien revisiones puede estudiar cincuenta de cada grupo. Para estimar el error conjunto tendrá que devolver a cada grupo su peso real.
+
+Si la segunda revisión encuentra discrepancias en el 2 % de las habituales y en el 10 % de las demás, la estimación ponderada es el 2,8 %. Promediar ambos porcentajes por igual daría el 6 %. Las discrepancias requieren investigación antes de clasificarlas como errores.
+
+{{ include_html("snippets/analisis-de-empresas/europa/ubs/decision.html", anim_shell="on") }}
 
 ## Quién responde por el resultado
 

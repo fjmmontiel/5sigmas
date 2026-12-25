@@ -4,7 +4,7 @@ seo_title: Palantir · Cómo aplica la IA
 description: Revisar decisiones logísticas en General Mills · Clasificar registros de alimentación en Aramark
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: palantir-video.mp4
@@ -64,7 +64,7 @@ El alcance de cada decisión determina qué se mide. Una recomendación de trans
 
 La colaboración de General Mills con Palantir comenzó en 2019, según el caso de AIPCon. La primera base conectó unas 200 tablas maestras y operativas en la Ontology de Palantir. Una tabla puede describir pedidos y otra capacidad o costes. La relación entre ellas permite presentar una entidad operativa con sus atributos. Para que esa representación sea útil, cada identificador debe referirse al objeto correcto y cada dato necesita una actualización adecuada al uso. [Palantir · General Mills](https://www.palantir.com/assets/xrfr7uokpv1b/1aLBn65y83vdytjpXJKZcO/16989b788b34cb677f6d763d56a72349/Building_an_Intelligent_AI-Driven_Supply_Chain_at_General_Mills_-_AIPCon_March_-24_Impact_Study.pdf#page=1)
 
-Foundry aporta integración de datos y flujos de análisis. AIP conecta capacidades de IA con el contexto operativo. La Ontology representa objetos y relaciones que las aplicaciones pueden utilizar para decidir. Estas capas admiten reglas y cálculos convencionales junto con trabajo asistido por modelos. Un sistema construido sobre AIP puede resolver decisiones sin recurrir siempre a un modelo de lenguaje. El caso público de General Mills describe recomendaciones y aceptación humana sin publicar el desglose algorítmico de cada cálculo.
+Foundry aporta integración de datos y flujos de análisis. AIP conecta capacidades de IA con el contexto operativo. La Ontology representa objetos y relaciones que las aplicaciones pueden utilizar para decidir. Estas capas admiten reglas y cálculos convencionales junto con trabajo asistido por modelos. Un sistema construido sobre AIP puede resolver decisiones sin recurrir siempre a un modelo de lenguaje. El caso público de General Mills describe recomendaciones y aceptación humana sin publicar el desglose algorítmico de cada cálculo. [Palantir · documentación de las plataformas](https://www.palantir.com/docs/foundry/architecture-center/platforms)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/palantir/avisos.html", anim_shell="on") }}
 
@@ -79,6 +79,12 @@ Una integración también necesita reconciliar identidades y unidades. El coste 
 La reutilización puede cambiar la economía de una segunda aplicación. Si ya existe un catálogo fiable, añadir un análisis puede requerir menos trabajo de preparación. También puede aumentar el coste de mantener compatibilidad cuando varios equipos dependen de la misma definición. Una evaluación del coste total debería repartir los costes comunes con una regla explícita. Comparar únicamente el coste marginal de un nuevo flujo con todo el coste de la alternativa anterior favorecería artificialmente la plataforma.
 
 La documentación describe capacidades generales y controles que pueden emplearse en aplicaciones. El diseño efectivo depende de qué fuentes se conectan, cómo se actualizan y qué permisos se configuran. Conviene distinguir una función disponible en el producto de una función comprobada en una implantación. Los casos de AIPCon ofrecen una vista parcial de los despliegues. Para confirmar un control concreto haría falta revisar su configuración y observar una operación autorizada y otra denegada en el entorno correspondiente.
+
+## Cuando dos planificadores reservan el mismo camión
+
+Imaginemos que dos almacenes intentan reservar el último camión disponible. El primer planificador confirma el envío mientras el segundo sigue viendo la capacidad de hace cinco minutos. Ambos tienen permiso para reservar. ¿Qué debería pasar con la segunda orden?
+
+La [oferta para alimentación](https://www.palantir.com/offerings/food-and-beverage/) sitúa la planificación entre los usos del software. Para evaluar una instalación concreta pediría ver los [permisos de la acción](https://www.palantir.com/docs/foundry/action-types/permissions) y su [registro de decisiones](https://www.palantir.com/docs/foundry/action-types/action-log/index.html). Buscaría además el acuse del transportista. El registro interno puede acreditar quién envió una orden que el transportista rechazó.
 
 ## Dos resultados con denominadores distintos
 
@@ -139,6 +145,14 @@ En clasificación, una muestra de control debe incluir registros aceptados autom
 Ambas pruebas necesitan definir de antemano qué resultado llevaría a detener la ampliación. En logística, un ahorro que reduce el cumplimiento del servicio puede ser inaceptable aunque el saldo directo parezca positivo. En clasificación, una tasa pequeña de errores en categorías críticas puede justificar revisión adicional. La decisión combina criterios económicos y límites de calidad. Conviene publicar internamente los resultados negativos y las excepciones para que una expansión posterior utilice la evidencia completa.
 
 El criterio de comparación debe fijarse antes de observar resultados. Si una propuesta desplaza inventario a otra región, el ensayo necesita incluir el coste allí generado. Una revisión de muestras puede contrastar la estimación de ahorro de cada cambio con el gasto realizado. Para clasificación, un error detectado tarde puede exigir corregir varios informes. Registrar esa cadena permite estimar el coste esperado y comprobar si el supuesto de 15 USD es razonable.
+
+## Qué ocurre al deshacer una orden
+
+Con [AIP Evals](https://www.palantir.com/docs/foundry/aip-evals/overview) se pueden definir entradas y resultados esperados. Probaría el mismo pedido con el camión libre, reservado y ya en carretera. En el último caso, restaurar una fila de la base de datos deja pendiente quién llama al conductor y paga el desvío. Los [principios de gobierno de Palantir](https://www.palantir.com/docs/foundry/aip/ethics-governance) sirven para plantear esa responsabilidad al cliente.
+
+En un ejemplo ficticio, diez cambios de ruta prometen ahorrar 60 euros cada uno. Cada rectificación cuesta 150 euros adicionales. Con cuatro rectificaciones se consume todo el ahorro antes de pagar por la plataforma. Para relacionar el caso con el [informe anual](https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf#page=6) faltaría conocer cuánto paga el cliente y si renueva.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palantir/decision.html", anim_shell="on") }}
 
 ## Gobierno y condiciones para ampliar
 

@@ -4,7 +4,7 @@ seo_title: Arm and AI · Performance per chip and per server rack
 description: What the Arm AGI CPU test against AMD EPYC 9755 measures, how memory affects the comparison and how much a customer must save to recover migration costs.
 lang: en
 date: '2026-12-22'
-date_modified: '2026-12-22'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-22'
@@ -56,6 +56,16 @@ In a hypothetical example, a sequential job takes twenty seconds. Eight go to CP
 
 In production, tasks often overlap. While one waits, another can use the same processor. The number I would ask operations for is the interval between a task becoming ready to run and the moment it actually gets CPU time. If that queue grows at peak demand, additional capacity may cut delays even for agents needing just milliseconds of processing. If the queue stays empty, I would start looking elsewhere.
 
+## Who gets to use spare server time
+
+Meta’s advertising team explains how it [uses spare inference capacity](https://engineering.fb.com/2026/10/12/ml-applications/turning-opportunistic-ai-inference-capacity-into-better-ads-recommendations/) to improve recommendations. Its experience illustrates why a buyer should ask what job would run if the main service finished earlier. The engineering article describes an application of opportunistic capacity. How much of that work an AGI CPU could handle in a particular deployment remains an open question.
+
+Imagine a service that prepares a search index for a hundred stores every night. Stores open at eight. The existing machine finishes at seven and the candidate finishes at five. If prices change once a day, customers arriving at eight will see the same catalogue. Those two extra hours only acquire commercial value if the operator can serve more stores, include a fresh price update or retire machines it would otherwise need to keep.
+
+Now suppose the supplier sends another price list at half past six. Rebuilding the index takes an hour. There is a testable advantage. The team can measure how many customers see the correct price from opening time and how many orders require corrections. To attribute the effect to the processor, it would need to replay the update on the old machine. That machine might be able to apply just the changes in minutes.
+
+The [product brief](https://www.arm.com/static/az/pdf/product-brief/arm-agi-cpu-product-brief.pdf#page=1) and the [announcement filed with the SEC](https://investors.arm.com/node/7946/html) describe a configuration with up to 136 cores. If twenty independent jobs arrive and each can use only one core, the queue empties before the remaining cores receive work. A buyer should ask for the service’s concurrency history alongside the chip specifications. A daily average could hide the very hour when updates coincide.
+
 ## How Arm arrived at 1.99 times the performance
 
 Arm ran the tests at its facilities. Signal65 observed remotely, reviewed the logs and reconstructed the calculations. Arm commissioned the study. The review makes it possible to trace the path from machine output to the published figures. The step up to a full rack relied on a rated power model. The report separates these two types of evidence in its [verification appendix and limitations](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=10).
@@ -85,6 +95,20 @@ The lab provides an alternative calculation. Sizing memory per physical core cut
 {{ include_html("snippets/analisis-de-empresas/europa/arm/memoria.html", anim_shell="on") }}
 
 An index that fits in memory on a single machine might need several when capacity per server falls. Each query would then have to reach several nodes, wait for their responses and combine them. The slowest node could dictate response time. This is a hypothesis to test with site data. I would load the same index on both platforms, verify that searches return equivalent results and record free memory at normal concurrency.
+
+## How many useful answers a kilowatt-hour buys
+
+Rack throughput depends on what physically fits in the room. The Open Compute Project catalogue provides two Open Rack V3 implementations to compare, one from [Rittal](https://www.opencompute.org/marketplace/facilities-physical-infrastructure/rittal-open-rack-v3-orv3/) and one from [Eaton](https://www.opencompute.org/marketplace/facilities-physical-infrastructure/eaton-open-rack-v3-orv3/). Before putting the estimate into a budget, I would ask the operator to draw where the servers, networking equipment and power distribution would go. If available power runs out halfway up the rack, the remaining slots drop out of the calculation.
+
+Rated power helps size the installation. To estimate the electricity bill I would request measured consumption during execution, idle periods and the time spare equipment remains powered on. The [SPECpower methodology](https://www.spec.org/power/docs/SPEC-Power_and_Performance_Methodology.pdf#page=7) offers a reference for thinking about different load levels. The Signal65 exercise has its own methodology and its figures should be interpreted within that framework.
+
+For inference, [MLCommons](https://mlcommons.org/benchmarks/inference-datacenter/) publishes data centre benchmarks and identifies [criteria for each model](https://docs.mlcommons.org/inference/benchmarks/). One practical lesson is to specify the accuracy a buyer requires and the latest acceptable response time in advance. I would then retain all energy spent on failed requests in the consumption total and exclude their answers from useful output.
+
+In this illustrative exercise, two systems each consume ten kilowatt-hours during the test. The first delivers 900 useful answers. The second completes 1,200, though some arrive late. With 300 late responses both deliver 90 useful results per kilowatt-hour. These figures illustrate the break-even point and come from neither Arm nor AMD measurements.
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/decision.html", anim_shell="on") }}
+
+One final check is to repeat the test with a server out of service. If redistributing requests introduces delays, I would record the cost of keeping a spare machine in each configuration. The buyer pays for that capacity throughout the contract even when it runs for only a few hours. In a small installation, adding a single spare server could change the winning bid.
 
 ## Orders, deliveries and the cost of switching
 

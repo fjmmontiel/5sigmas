@@ -5,7 +5,7 @@ description: Assisting a customer support agent · Giving the internal help desk
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -76,6 +76,18 @@ Tracking should distinguish duplicate alerts from separate incidents. Shared deg
 Coverage also changes during rollout. An office with managed devices may provide signals missing from a home connection or an uninstrumented application. An absence of alerts there does not establish an absence of problems. The share of observable devices and periods of missing data should be reported. If coverage expands during a test, detected incidents may rise even when experience stays constant. Comparing cohorts with stable coverage helps separate these effects.
 
 An expansion decision should consider the cost of investigating signals that are ultimately dismissed. If each alert takes five technician minutes, a hundred irrelevant alerts consume over eight hours. This illustrative calculation translates noise into support capacity. A stricter threshold may reduce the burden while missing relevant incidents. The choice depends on the harm from an omission and time available for investigation. Recording both error types allows the threshold to be reviewed when working conditions change.
+
+## One outage, three users and two reports
+
+Three people in one office lose access to the same application. One consults automated help, another opens a case and the third waits. Once connectivity returns, the system may show two interactions while the office experienced three interruptions to work.
+
+[Support registration](https://docs.paloaltonetworks.com/cloud-ngfw-azure/administration/manage-cloud-ngfw-for-azure-tenant/register-your-cloud-ngfw-tenant-with-a-palo-alto-networks-support-account) and [case creation for Cloud NGFW on Azure](https://docs.paloaltonetworks.com/cloud-ngfw-azure/administration/manage-cloud-ngfw-for-azure-tenant/cloud-ngfw-for-azure-create-a-support-case) describe one channel. [ADEM](https://www.paloaltonetworks.com/sase/adem) and its [self-service option](https://docs.paloaltonetworks.com/autonomous-dem/administration/adem-self-serve) illustrate another. Before comparing teams I would check who could use each route. Product documentation alone leaves the internal deployment configuration open.
+
+As an independent reference, [ServiceNow distinguishes resolution from closure](https://www.servicenow.com/docs/r/it-service-management/incident-management/resolve-and-close-an-incident.html). In this example I would group reports by service, location and time window and check when the application worked again. I would keep [data protection cases](https://docs.paloaltonetworks.com/enterprise-dlp/getting-started/incident-case-management) separate, as they can require investigation while the service remains available.
+
+A hundred closed reports might represent a hundred interruptions or ten. If grouping changes during a trial, I would recalculate both periods under the same rule before crediting the assistant with any improvement.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/decision.html", anim_shell="on") }}
 
 ## Where costs and revenue appear
 

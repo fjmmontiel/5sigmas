@@ -4,7 +4,7 @@ seo_title: Sanofi · Mejorar el rendimiento de fabricación y recuperar tiempo d
 description: Fabricación · Comparar el rendimiento de los lotes · Trabajo interno · Consultar información y preparar una tarea
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: sanofi-video.mp4
@@ -107,6 +107,18 @@ Conviene registrar el periodo anterior y posterior con condiciones comparables y
 El coste de sostener la solución incluye el trabajo de mantener datos y resolver incidencias. Si un sistema necesita revisión frecuente por especialistas, el tiempo de esos equipos forma parte del cálculo. El valor observado en un piloto puede cambiar al ampliar el número de centros. La decisión de expansión necesita distinguir costes comunes que se reparten entre instalaciones y costes locales que se repiten con cada incorporación.
 
 Para evaluar el ahorro anual declarado, sería útil conocer el coste de referencia, el volumen cubierto y el periodo de observación. También interesan el gasto incremental y el grado en que las reducciones se reflejan en compras, capacidad o presupuesto. La estimación publicada por Sanofi da una referencia de magnitud para sus centros analizados. Los datos disponibles dejan abierta la posibilidad de que una parte del beneficio proceda de otros cambios realizados durante el mismo periodo.
+
+## El lote que sigue en espera al cerrar el mes
+
+Dos líneas terminan el mes con el mismo volumen fabricado. La primera ha completado los controles de todos los lotes. La segunda tiene uno pendiente de revisión. Si se compara solo lo liberado a fecha de cierre, la primera parece más productiva. Una semana después la diferencia podría desaparecer.
+
+El [programa digital de Sanofi](https://www.sanofi.com/en/our-science/digital-artificial-intelligence) incluye aplicaciones distintas. El [despliegue de plai](https://www.sanofi.com/en/media-room/press-releases/2023/2023-06-13-12-00-00-2687072) ayuda a entender cómo circula la información. Para el rendimiento de fabricación interesa en especial el [relato de la empresa sobre las plantas](https://www.sanofi.com/en/magazine/our-science/ai-goes-industrial). Preguntaría si sigue a los lotes iniciados en una misma semana hasta conocer el destino de cada uno.
+
+Los documentos sobre [controles de producción](https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-regulations-production-and-process) y [sistemas de calidad](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q10-pharmaceutical-quality-system) ayudan a separar la revisión de una desviación del resultado definitivo. A la luz de la [reflexión de la EMA sobre IA](https://www.ema.europa.eu/en/documents/scientific-guideline/reflection-paper-use-artificial-intelligence-ai-medicinal-product-lifecycle_en.pdf#page=7), conservaría también la versión de la herramienta que generó cada recomendación. Así se podría reconstruir qué información tenía el equipo en aquel momento.
+
+En el ejemplo, de cien unidades de volumen se liberan 85 y se descartan cinco. Las diez pendientes fijan un intervalo de resultados posibles. Para presupuestar ventas importa además cuándo podrían expedirse.
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/decision.html", anim_shell="on") }}
 
 ## Concierge · De una consulta a un trabajo revisado
 

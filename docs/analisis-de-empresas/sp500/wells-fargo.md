@@ -4,7 +4,7 @@ seo_title: Wells Fargo · Cómo aplica la IA
 description: Atender consultas de cuenta en la aplicación · Apoyar la escritura de software
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: wells-fargo-video.mp4
@@ -84,6 +84,16 @@ La referencia cuesta 1.000 × 8/60 × 36 + 100 × 12 = 6.000 dólares. La propue
 
 La prueba puede asignar consultas elegibles a ambas rutas y comprobar una muestra de respuestas frente a registros autorizados. Debe contar contactos posteriores por cualquier canal y distinguir resoluciones correctas de abandonos. Una caída de contactos puede indicar dificultad para encontrar ayuda. Si el coste baja y aumenta el error importante, el resultado requiere revisión. El límite de calidad debe definirse antes del ensayo.
 
+## La llamada que llega al día siguiente
+
+Una clienta pregunta en la aplicación por un cargo que no reconoce. Fargo encuentra el movimiento y termina la conversación. A la mañana siguiente la clienta llama para impugnarlo. Si el banco cuenta conversaciones, la primera parece resuelta. Si sigue el motivo de contacto, queda un trámite pendiente.
+
+Contrastaría las [cifras digitales de Wells Fargo](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Reaches-Major-Digital-Milestones/default.aspx) con las vías de [atención al cliente](https://www.wellsfargo.com/help/) y las dificultades descritas por el [CFPB](https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/). En una muestra autorizada, enlazaría consultas por motivo durante siete días y comprobaría si una derivación llegó a la persona adecuada. Una llamada necesaria y bien encaminada puede ser un buen resultado.
+
+De cien conversaciones ficticias, ochenta terminan dentro de la aplicación. Si veinte generan otro contacto por el mismo asunto, quedan sesenta sin repetición observada. Para saber cuántas resolvieron el problema habría que preguntar también a quienes abandonaron.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/decision.html", anim_shell="on") }}
+
 ## De código escrito a cambios aceptados
 
 Para ingeniería, una comparación puede medir horas de trabajo hasta aceptar un cambio. La muestra necesita categorías de complejidad, criticidad y experiencia del equipo. Las pruebas automatizadas ofrecen evidencia parcial de funcionamiento. Los revisores pueden identificar defectos que aparecen después de integrar el cambio. Registrar retrabajo y tiempo de revisión evita premiar código que exige más correcciones.
@@ -145,6 +155,8 @@ Para ingeniería, un cambio aceptado puede definirse como una modificación revi
 El propietario puede cerrar la prueba con una cuenta de sensibilidad. Primero mantiene fijos el volumen y el coste por contacto para identificar el efecto de las repeticiones. Después varía los costes por canal y la proporción de consultas que requieren personal. La comparación debe conservar el mismo criterio de resolución correcta. Si el signo del saldo cambia bajo supuestos plausibles, conviene ampliar la observación antes de comprometer gasto adicional.
 
 Una revisión de incidencias puede relacionar cada fallo con el cambio que lo introdujo cuando la evidencia lo permita. Algunos fallos tienen varias causas y otros carecen de vínculo confirmado. El equipo debe conservar esas categorías para evitar una atribución automática. La comparación entre cambios asistidos y manuales requiere el mismo método de investigación y el mismo periodo de observación. Así se identifica el trabajo de recuperación que acompaña a las entregas.
+
+En ingeniería aplicaría la misma cautela al cruzar los [campos de uso de Copilot](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields) con la [revisión de código](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review). Seguiría el cambio hasta su incorporación y comprobaría si hubo que retirarlo después.
 
 ## Gobierno y señales hasta 2028
 

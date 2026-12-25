@@ -5,7 +5,7 @@ description: Manufacturing · Comparing batch performance · Internal work · Fi
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -98,6 +98,18 @@ The periods before and after should be recorded under comparable conditions, wit
 The cost of sustaining the solution includes maintaining data and resolving incidents. If a system needs frequent specialist review, those teams' time belongs in the calculation. A pilot's observed value can change as more sites are included. An expansion decision needs to separate shared costs spread across facilities from local costs repeated with each addition.
 
 To assess the reported annual saving, the baseline cost, covered volume and observation period would be useful. Incremental spending and the extent to which reductions appear in purchases, capacity or budgets also matter. Sanofi's estimate gives a magnitude for the sites analyzed. Available data leave open the possibility that some benefit came from other changes in the same period.
+
+## The batch still on hold at month end
+
+Two lines finish the month with the same output. The first has completed checks on every batch. The second has one batch awaiting review. Compare only the volume released by month end and the first appears more productive. A week later the difference could disappear.
+
+[Sanofi’s digital programme](https://www.sanofi.com/en/our-science/digital-artificial-intelligence) spans several applications. The [plai rollout](https://www.sanofi.com/en/media-room/press-releases/2023/2023-06-13-12-00-00-2687072) helps explain how information travels. For manufacturing yield, the company’s [account of industrial applications](https://www.sanofi.com/en/magazine/our-science/ai-goes-industrial) is especially relevant. I would ask whether it follows batches started in the same week until each has a final disposition.
+
+The documents on [production controls](https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-regulations-production-and-process) and [quality systems](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q10-pharmaceutical-quality-system) help distinguish the review of a deviation from the final outcome. In light of the [EMA reflection paper on AI](https://www.ema.europa.eu/en/documents/scientific-guideline/reflection-paper-use-artificial-intelligence-ai-medicinal-product-lifecycle_en.pdf#page=7), I would also retain the tool version behind each recommendation. This would help reconstruct what the team knew at the time.
+
+In the example, 85 of 100 units of volume have been released and five discarded. The ten pending units determine the range of possible outcomes. Sales planning also depends on when they could ship.
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/decision.html", anim_shell="on") }}
 
 ## Concierge · From a question to reviewed work
 
