@@ -18,14 +18,110 @@ hide:
   <a href="#company-directory">Explorar las 232 empresas ↓</a>
 </header>
 
-<section markdown="1" class="impact" id="ai-impact-index" aria-labelledby="impact-title" data-language="es" hidden>
+<div class="ai-study" id="impact-charts">
+<div class="study-top"><h2 id="impact-title">El impacto mundial de la IA</h2>
+<span>5sigmas AI Impact Index · Diciembre de 2026</span></div>
+<div class="impact-modes" role="group" aria-label="Capítulos del informe" hidden>
+<button type="button" aria-controls="study-results">232 empresas</button>
+<button type="button" aria-controls="study-money">Dinero</button>
+<button type="button" aria-controls="study-jobs">Empleo</button>
+<button type="button" aria-controls="study-power">Energía</button>
+<button type="button" aria-controls="study-future">Proyecciones</button>
+</div>
+<div class="study-page" id="study-results">
+<div class="study-main">
+<div><h3>La IA ahorra tiempo. ¿Quién se queda con ese valor?</h3>
+<p>De 232 casos, 173 ya funcionan fuera de pruebas. En 62 conocemos un resultado operativo. El más común es el tiempo de una tarea. Solo cuatro miden la respuesta comercial, desde clics hasta contratos. Elige una barra para ver las empresas.</p></div>
+<div class="study-plot"><h4>Qué miden esos 62 casos · empresas</h4>
+<div class="study-bar"><span>Tiempo de una tarea</span><b>22</b><i style="width:100.00%"></i></div>
+<div class="study-bar"><span>Automatización y uso de sugerencias</span><b>12</b><i style="width:54.55%"></i></div>
+<div class="study-bar"><span>Calidad y detección</span><b>10</b><i style="width:45.45%"></i></div>
+<div class="study-bar"><span>Producción y capacidad</span><b>9</b><i style="width:40.91%"></i></div>
+<div class="study-bar"><span>Costes, energía y residuos</span><b>5</b><i style="width:22.73%"></i></div>
+<div class="study-bar"><span>Respuesta comercial</span><b>4</b><i style="width:18.18%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>En banca, el tiempo es solo la mitad de la historia</h4><p>De 61 casos financieros, 22 publican resultados en uso. Siete miden tiempo y otros siete, automatización. <a href="https://www.santander.com/en/stories/santander-turns-its-ai-first-strategy-into-measurable-impact-and-extends-ai-access-to-all-185000-employees">Santander</a> da las dos cifras para evaluar la rapidez en reclamaciones de tarjeta en Brasil. La tramitación fue un 95 % más rápida y el error quedó por debajo del 1 %.</p></div>
+<div><h4>¿Quién captura el valor?</h4><p><a href="https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/">Meta</a> atribuye un 2,4 % más de conversiones en Facebook a Andromeda. En Google, <a href="https://www.pewresearch.org/short-reads/2025/07/21/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/">Pew</a> observó clics en enlaces tradicionales en el 8 % de las visitas con resumen de IA frente al 15 % sin él. Las consultas pueden diferir. El tráfico de un editor y las ventas de una plataforma pueden ir en direcciones distintas.</p></div>
+<div><h4>Diferencias entre mercados</h4><p>En LATAM, 5 de los 8 resultados en uso miden tiempo. En Asia, 6 de 16 miden calidad o detección. En la selección del S&amp;P 500 aparecen 3 de los 4 casos comerciales. Con un caso elegido por empresa, estas diferencias describen la selección y no la economía de cada región.</p></div>
+</div>
+</div>
+<div class="study-page" id="study-money">
+<div class="study-main">
+<div><h3>Cuatro tecnológicas invierten 115 dólares por cada 100 que generan</h3>
+<p>Amazon, Alphabet, Microsoft y Meta pagaron 201.923 millones de USD por activos físicos en un trimestre, un 108 % más interanual. La caja operativa creció un 10 %. Un año antes invertían 61 de cada 100 dólares. Las compras incluyen servidores, edificios y otros activos de todo el negocio.</p></div>
+<div class="study-plot"><h4>Compras de activos físicos · julio–septiembre de 2026 · millones de USD</h4>
+<div class="study-bar"><span><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Amazon</a></span><b>77.259</b><i style="width:100.00%"></i></div>
+<div class="study-bar"><span><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Alphabet</a></span><b>51.355</b><i style="width:66.47%"></i></div>
+<div class="study-bar"><span><a href="https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/">Microsoft</a></span><b>39.367</b><i style="width:50.95%"></i></div>
+<div class="study-bar"><span><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Meta</a></span><b>33.942</b><i style="width:43.93%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>Inversión mundial en IA</h4><p><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/economy">Stanford</a> cifra la inversión corporativa mundial en IA de 2025 en 581.690 millones de USD. Incluye 344.660 millones de inversión privada y 214.440 millones de fusiones y adquisiciones. Sumarlos a la compra de equipos mezclaría financiación y gasto.</p></div>
+<div><h4>Ventas de chips de IA</h4><p><a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026">Broadcom</a> facturó 22.300 millones de USD en semiconductores de IA en el trimestre fiscal cerrado el 1 de noviembre de 2026. Son casi 63 de cada 100 dólares de ventas del grupo y un 245 % más interanual. La compra de un cliente puede ser la venta de su proveedor.</p></div>
+<div><h4>Retorno para quien usa la IA</h4><p>En 2025, <a href="https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million">Equinor</a> estimó 130 millones de USD en valor y ahorro con sus socios. <a href="https://files.ecopetrol.com.co/web/esp/aga2026/informe-integrado-gestion-informe-anual-gc.pdf#page=319">Ecopetrol</a> atribuyó 3,5 millones de USD de beneficio económico a proyectos de IA. <a href="https://www.dbs.com/annualreports/2025/letter-from-chairman-ceo.html">DBS</a> estimó 1.000 millones de SGD por datos, IA y aprendizaje automático. Sin costes completos y un perímetro común no hay un retorno conjunto calculable.</p></div>
+</div>
+<details class="study-cash"><summary>Ver las cuentas de las cuatro empresas</summary><p>Millones de USD, de julio a septiembre de cada año. Usamos los pagos brutos por inmovilizado material y la caja de explotación del estado de flujos. Dividimos los totales antes de redondear. La diferencia de 26.425 millones en 2026 mide la financiación que excede la caja operativa del trimestre. La parte destinada a IA no está desglosada de forma comparable.</p><table><thead><tr><th>2025</th><th>Compras</th><th>Caja operativa</th></tr></thead><tbody><tr><th><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Amazon</a></th><td>35.095</td><td>35.525</td></tr><tr><th><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Alphabet</a></th><td>23.953</td><td>48.414</td></tr><tr><th><a href="https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/">Microsoft</a></th><td>19.394</td><td>45.057</td></tr><tr><th><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Meta</a></th><td>18.829</td><td>29.999</td></tr><tr><th>Total</th><td>97.271</td><td>158.995</td></tr></tbody></table><table><thead><tr><th>2026</th><th>Compras</th><th>Caja operativa</th></tr></thead><tbody><tr><th><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Amazon</a></th><td>77.259</td><td>42.422</td></tr><tr><th><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Alphabet</a></th><td>51.355</td><td>42.290</td></tr><tr><th><a href="https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/">Microsoft</a></th><td>39.367</td><td>58.000</td></tr><tr><th><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Meta</a></th><td>33.942</td><td>32.786</td></tr><tr><th>Total</th><td>201.923</td><td>175.498</td></tr></tbody></table></details>
+</div>
+<div class="study-page" id="study-jobs">
+<div class="study-main">
+<div><h3>De 40 a 4 minutos para contratar divisas</h3>
+<p><a href="https://imprensa.bb.com.br/banco-do-brasil-reduz-em-90-o-tempo-de-operacoes-de-cambio-com-agente-autonomo-de-ia/">Banco do Brasil</a> comunica ese cambio para grandes empresas. Con mil operaciones iguales, la reducción de 36 minutos equivaldría a 600 horas de espera acumulada. Para convertirlas en ahorro salarial habría que medir los minutos de trabajo humano que se liberan y cuánto cuesta revisar errores.</p></div>
+<div class="study-plot"><h4>Caída interanual del empleo en EE. UU. · 22 a 25 años · noviembre de 2026</h4>
+<div class="study-bar"><span>Ocupaciones más expuestas a IA</span><b>4,2 %</b><i style="width:100.00%"></i></div>
+<div class="study-bar"><span>Menos expuestas</span><b>1,3 %</b><i style="width:30.95%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>¿Qué tareas cambian?</h4><p><a href="https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53">Mizuho</a> comunicó al menos un 70 % menos de tiempo para preparar actas. <a href="https://www.suzano.com.br/noticia/microsoft-e-suzano-desenvolvem-ia-generativa">Suzano</a> recortó 15 horas de formación inicial en cocción de celulosa. <a href="https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#page=20">ITOCHU</a> estima más de 2,27 millones de horas de trabajo ahorradas al año. Son tres formas distintas de liberar capacidad.</p></div>
+<div><h4>¿Quién está expuesto?</h4><p>La <a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">OIT</a> estima que uno de cada cuatro trabajadores del mundo tiene alguna tarea expuesta a la IA generativa. La exposición más alta alcanza al 4,7 % del empleo femenino y al 2,4 % del masculino. La exposición mide tareas que podrían cambiar. No predice despidos.</p></div>
+<div><h4>¿Qué pasa con el empleo joven?</h4><p><a href="https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf">Stanford y ADP</a> observan una brecha de 2,9 puntos en la caída del empleo joven. Las nóminas miden empleo y no aíslan el efecto de la IA. <a href="https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai?stream=business">Amazon</a> prevé reducir su plantilla corporativa en los próximos años. No hay un saldo de empleos atribuible a la IA para las 232 empresas.</p></div>
+</div>
+</div>
+<div class="study-page" id="study-power">
+<div class="study-main">
+<div><h3>La demanda eléctrica de los centros de datos casi se duplicaría en cinco años</h3>
+<p>La <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">Agencia Internacional de la Energía</a> proyecta 465 TWh adicionales al año en 2030, hasta cerca del 3 % del consumo eléctrico mundial. El gráfico incluye todos los centros de datos. En el subconjunto especializado en IA, la agencia prevé que el consumo se triplique.</p></div>
+<div class="study-plot"><h4>Electricidad anual de todos los centros de datos · mundo</h4>
+<div class="study-bar"><span>2025 · estimación</span><b>485 TWh</b><i style="width:51.05%"></i></div>
+<div class="study-bar"><span>2030 · escenario central</span><b>950 TWh</b><i style="width:100.00%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>El cuello de botella está en la red</h4><p>En 2025, el consumo de los centros de IA creció un 50 %, frente al 17 % del conjunto. Ante las esperas de conexión, la <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">AIE</a> estima que entre 15 y 27 GW de capacidad de gas en las propias instalaciones podrían abastecer centros en 2030, sobre todo en EE. UU.</p></div>
+<div><h4>Ahorro en las fábricas</h4><p><a href="https://esg.tsmc.com/en-US/articles/136">TSMC</a> calcula un ahorro anual en refrigeración de 180 GWh en doce fábricas. Son 15 GWh por fábrica de media. En <a href="https://isystems.ai/case/ambev/">Ambev</a>, iSystems comunicó un 4 % menos de consumo energético. En <a href="https://www.diagnostic.grifols.com/documents/5952084/0/dx-sustainability-brochure.pdf/4fdbd48a-11a9-5b82-06e8-c8cc4c4b52e6?t=1756459313426#page=6">Grifols</a>, la climatización de Parets consumió un 18 % menos en cuatro meses.</p></div>
+<div><h4>Cómo calcular el balance</h4><p>Un TWh equivale a 1.000 GWh. Para saber si una planta ahorra energía en términos netos, hay que descontar de los kWh evitados los del cómputo añadido y comparar a igual producción. Sin ubicación, horario y mezcla eléctrica tampoco se pueden deducir emisiones evitadas.</p></div>
+</div>
+</div>
+<div class="study-page" id="study-future">
+<div class="study-main">
+<div><h3>¿Cuánto tendría que crecer la caja para financiar la inversión?</h3>
+<p>Un 15,1 % si las cuatro tecnológicas repitieran el gasto del tercer trimestre de 2026. Si sus compras subieran un 20 %, necesitarían un 38,1 % más de caja operativa para cubrirlas. Es un análisis de sensibilidad de 5sigmas para julio–septiembre de 2027, sin asumir deuda nueva, ventas de activos ni uso de reservas.</p></div>
+<div class="study-plot"><h4>Caja necesaria · cuatro empresas · millones de USD</h4>
+<div class="study-bar"><span>Caja generada en el tercer trimestre de 2026</span><b>175.498</b><i style="width:72.43%"></i></div>
+<div class="study-bar"><span>2027 · compras sin cambios</span><b>201.923</b><i style="width:83.33%"></i></div>
+<div class="study-bar"><span>2027 · compras +10 %</span><b>222.115</b><i style="width:91.67%"></i></div>
+<div class="study-bar"><span>2027 · compras +20 %</span><b>242.308</b><i style="width:100.00%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>Chips · próximo trimestre</h4><p><a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026">Broadcom</a> prevé 26.000 millones de USD en semiconductores de IA para su primer trimestre fiscal de 2027. Supondría un 16,6 % más que el trimestre anterior. La primera comprobación será comparar ventas reales con esa previsión.</p></div>
+<div><h4>Electricidad · 2030</h4><p>Pasar de 485 a 950 TWh implica crecer un 14,4 % anual compuesto. El escenario de la <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">AIE</a> depende de que lleguen chips y conexiones eléctricas a tiempo. Conviene seguir los megavatios conectados y las horas de uso, además de los proyectos anunciados.</p></div>
+<div><h4>Productividad · diez años</h4><p>En sus escenarios a diez años, la <a href="https://www.oecd.org/en/publications/macroeconomic-productivity-gains-from-artificial-intelligence-in-g7-economies_a5319ab5-en.html">OCDE</a> estima que la IA podría añadir entre 0,4 y 1,3 puntos porcentuales al crecimiento anual de la productividad laboral en economías como EE. UU. y Reino Unido. La adopción y el peso de los servicios explican parte de la diferencia entre países.</p></div>
+</div>
+</div>
+</div>
+
+<section markdown="1" class="impact" id="ai-impact-index" aria-labelledby="atlas-title" data-language="es" hidden>
 
 <div class="impact-heading">
 <div>
-<h2 id="impact-title">5sigmas AI Impact Index</h2>
-<p>Un caso de IA por empresa. La nota indica qué pruebas hay sobre ese caso, no cuánto dinero gana la empresa.</p>
+<h2 id="atlas-title">Explora el impacto por mercado y sector</h2>
+<p>Los filtros cambian el mapa, el gráfico y la lista de casos. Las cifras del informe mundial se mantienen fijas.</p>
 </div>
-<a href="#impact-method">Cómo puntuamos ↓</a>
+<a href="#impact-method">Método y fuentes ↓</a>
 </div>
 
 <div class="impact-stage">
@@ -35,7 +131,7 @@ hide:
 <div class="impact-map-title">Atlas mundial <button type="button" data-world aria-pressed="true">Todo el mundo</button></div>
 
 <div class="impact-world" role="group" aria-label="Filtrar por mercado"></div>
-<p>Elige un mercado para filtrar los gráficos. Si una empresa aparece en varios mercados, solo cuenta una vez en el total mundial.</p>
+<p>Si una empresa aparece en varios mercados, solo cuenta una vez en el total mundial.</p>
 </div>
 
 <div class="impact-lead" aria-live="polite"></div>
@@ -50,7 +146,7 @@ hide:
 </div>
 
 <div class="impact-heading" id="impact-ranking">
-<h3>Clasificación</h3>
+<h3>Casos por empresa</h3>
 <span role="status"></span>
 </div>
 
@@ -64,14 +160,14 @@ hide:
 <details id="impact-method">
 <summary>Metodología y alcance</summary>
 <p>25 de diciembre de 2026. Contrastamos un caso con su fuente para cada una de las 232 empresas. Son selecciones de empresas. El grupo S&amp;P 500 cubre 50 de sus integrantes. APAC y Asia comparten 48 empresas. El mercado identifica la selección, no el lugar donde se ejecutó el proyecto.</p>
-<p>La nota depende de lo que documenta la fuente. Una nota baja puede indicar que se publicaron pocos datos. Una nota alta tampoco demuestra que la IA causara por sí sola el cambio. Por ejemplo, saber que un asistente atendió 10.000 consultas indica cuánto se usó. Para saber si redujo la espera necesitamos medir el tiempo y compararlo con una referencia, como el mismo servicio antes del despliegue.</p>
+<p>Los 232 casos incluyen 173 en uso (62 con resultados y 111 con descripciones, actividad o estimaciones), 44 pruebas y 15 sin uso confirmado. Clasificamos cada caso con una métrica operativa por su resultado principal. Una revisión más rápida y con menos errores cuenta en tiempo si la rapidez es la medida principal. El gráfico inicial cuenta resultados en uso. El gráfico interactivo incluye también pruebas salvo que filtres por uso. Una asociación no demuestra causalidad.</p>
 <ol>
 <li>Resultado (0–4). Plan, función descrita, actividad o estimación, resultado operativo o asociado, cambio cuantificado en la tarea asistida.</li>
 <li>Comparación (0–3). Sin contraste aplicable, variación sin base concreta, alternativa identificada, niveles de ambos grupos o periodos detallados.</li>
 <li>Uso (0–2). Sin uso acreditado, prueba limitada, operación real.</li>
 <li>Medición (0–1). Un punto si se especifican muestra, cobertura cuantificada, periodo observado o control de calidad.</li>
 </ol>
-<p>Sumamos los cuatro criterios. A igual nota aplicamos los criterios en el orden anterior. Los perfiles idénticos comparten puesto. Mercado y sector recalculan la posición. Al buscar por nombre o filtrar por uso, nota o tipo de evidencia se conserva el puesto dentro de esa selección.</p>
+<p>Anexo técnico de cada caso · Los cuatro criterios suman hasta diez puntos de documentación. No miden rentabilidad. Primero aparecen los casos en uso, con los resultados operativos antes que las demás métricas y por orden alfabético dentro de cada grupo.</p>
 <p>Cartografía · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></p>
 </details>
 </section>

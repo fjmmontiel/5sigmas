@@ -90,6 +90,39 @@
   });
   filters.hidden = false;
   update();
+  const study = catalogue.querySelector(".ai-study");
+  if (study) {
+    const menu = study.querySelector(".impact-modes");
+    function selectChapter(id) {
+      for (const button of menu.children) {
+        const panel = document.getElementById(button.getAttribute("aria-controls"));
+        panel.hidden = panel.id !== id;
+        button.setAttribute("aria-pressed", String(!panel.hidden));
+      }
+    }
+    for (const button of menu.children) {
+      button.addEventListener("click", () => {
+        const id = button.getAttribute("aria-controls");
+        selectChapter(id);
+        history.replaceState(history.state, "", "#" + id);
+      });
+    }
+    menu.hidden = false;
+    function readChapter() {
+      const anchor = document.getElementById(location.hash.slice(1));
+      const chapter = anchor?.closest(".study-page");
+      if (chapter && study.contains(chapter)) {
+        selectChapter(chapter.id);
+        (chapter === anchor ? study : anchor).scrollIntoView({ block: "start" });
+      } else if (location.hash === "#impact-charts") {
+        selectChapter("study-results");
+      }
+    }
+    selectChapter("study-results");
+    readChapter();
+    window.addEventListener("hashchange", readChapter);
+  }
+
   // Join to the directory so links, translated sectors and shared market entries stay in sync.
   const atlas = catalogue.querySelector("#ai-impact-index");
   if (!atlas) return;
@@ -149,21 +182,58 @@
       return item;
     }
 
-    // Totals take precedence, then the four criteria in editorial order.
-    function rank(list) {
-      let position = 0;
-      return list.map((item, index) => {
-        if (!index || item.key !== list[index - 1].key) position = index + 1;
-        return { ...item, position };
-      });
-    }
+    // One primary outcome per quantified case, including pilots. See methodology.
+    const outcomes = {
+      time: [
+        "latam/banco-do-brasil", "15_telefonica", "sp500/cisco",
+        "europa/deutsche-telekom", "europa/asml", "apac/recruit-holdings",
+        "apac/china-construction-bank", "sp500/palo-alto-networks", "03_santander",
+        "sp500/thermo-fisher", "europa/zurich", "26_acciona-energia",
+        "21_acciona", "sp500/merck", "europa/nestle",
+        "sp500/procter-gamble", "sp500/rtx", "apac/mizuho",
+        "latam/b3", "latam/suzano", "24_unicaja",
+        "latam/grupo-mexico", "02_iberdrola", "europa/abb",
+        "sp500/oracle", "apac/midea", "latam/inbursa",
+      ],
+      resources: [
+        "latam/ambev", "27_grifols", "europa/ab-inbev",
+        "europa/siemens", "sp500/ibm", "europa/unilever",
+        "34_colonial",
+      ],
+      output: [
+        "apac/pdd-holdings", "europa/accenture", "apac/mediatek",
+        "sp500/micron", "apac/petrochina", "europa/rio-tinto",
+        "apac/samsung-electronics", "latam/cerro-verde", "sp500/lam-research",
+        "apac/sk-hynix", "sp500/wells-fargo", "apac/toyota",
+        "latam/cemex",
+      ],
+      quality: [
+        "europa/hsbc", "apac/alibaba", "apac/china-mobile",
+        "europa/safran", "sp500/intel", "17_sabadell",
+        "apac/china-merchants-bank", "22_puig", "apac/bank-of-communications",
+        "apac/mitsubishi-corporation", "apac/postal-savings-bank-of-china", "07_arcelormittal",
+      ],
+      auto: [
+        "sp500/jpmorgan", "europa/sap", "europa/schneider-electric",
+        "europa/allianz", "apac/ping-an", "10_repsol",
+        "apac/sinopec", "apac/bank-of-china", "apac/commonwealth-bank",
+        "latam/credicorp", "sp500/palantir", "europa/ubs",
+      ],
+      sales: [
+        "sp500/alphabet", "sp500/mastercard", "sp500/meta",
+        "europa/unicredit",
+      ],
+    };
+    const topic = new Map(Object.entries(outcomes).flatMap(([key, slugs]) =>
+      slugs.map(slug => [slug, key])));
     const all = records.map(record => {
       const company = entries.get(record.slug);
       if (!company) throw new Error("Missing company " + record.slug);
       const points = record.score.reduce((sum, value) => sum + value, 0);
       return { ...company, score: record.score, claim: en ? record.en : record.es,
-        source: record.source, points, key: points * 10000 + Number(record.score.join("")) };
-    }).sort((a, b) => b.key - a.key || collator.compare(a.name, b.name));
+        source: record.source, points, topic: topic.get(record.slug) };
+    }).sort((a, b) => b.score[2] - a.score[2] || Number(!!b.topic) - Number(!!a.topic)
+      || collator.compare(a.name, b.name));
 
     for (const [id, label] of Object.entries(labels)) {
       market.add(new Option(label, id));
@@ -199,9 +269,7 @@
       const summary = el("summary");
       const name = el("strong", item.name);
       name.append(el("small", item.markets.map(key => labels[key]).join(" · ")));
-      const value = el("b", item.points + "/10");
-      value.style.setProperty("--score", item.points * 10 + "%");
-      summary.append(el("span", "#" + item.position), name, el("span", sectors.get(item.sector)), value);
+      summary.append(name, el("span", sectors.get(item.sector)), el("b", descriptions[2][item.score[2]]));
       const body = el("div", undefined, "impact-detail");
       const scores = el("div", undefined, "impact-scores");
       item.score.forEach((v, i) => {
@@ -209,28 +277,31 @@
         part.prepend(el("strong", criteria[i] + " " + v + "/" + (descriptions[i].length - 1)));
         scores.append(part);
       });
-      body.append(el("p", item.claim), scores, links(item));
+      const method = el("details");
+      method.append(el("summary", (en ? "Documentation · " : "Documentación · ") + item.points + "/10"), scores);
+      body.append(el("p", item.claim), links(item), method);
       box.append(summary, body);
       return box;
     }
 
-    // A company can meet several criteria. Each proportion uses the whole group.
     const measures = en ? [
-      ["AI is used in daily work", "The source describes AI doing a real task, beyond a trial. It may not say whether performance improved.", 2, 2],
-      ["An operational result is reported", "The source gives a result such as time taken or accuracy. Counting users alone does not qualify. Trials can qualify too.", 0, 3],
-      ["The source provides measurement details", "The source gives a sample size, the period studied, the scope of the measurement or a quality check.", 3, 1],
-      ["The source gives a comparison point", "The source identifies a reference, such as a previous process or a comparison group. A percentage alone is not enough.", 1, 2],
+      ["Operational results", "A result for a task in use or in a trial. Estimates of value and user counts are excluded."],
+      ["Time per task", "Time spent, waiting time or how early a problem was identified.", "time"],
+      ["Automation and uptake of suggestions", "Work completed automatically or recommendations people accepted.", "auto"],
+      ["Quality and detection", "Accuracy, detection of problems or successful resolution.", "quality"],
+      ["Output and capacity", "Volume produced, productivity or equipment availability.", "output"],
+      ["Costs, energy and waste", "Expenses, energy consumed or materials discarded.", "resources"],
+      ["Commercial response", "Clicks, conversions, projects completed or deals closed.", "sales"],
     ] : [
-      ["La IA ya se usa en una tarea real", "La fuente describe una tarea real en la que ya se usa IA. Eso por sí solo no indica si la tarea mejoró.", 2, 2],
-      ["Se publica el resultado de una tarea", "Se indica cuánto tardó una tarea, cuántos aciertos hubo u otro resultado. También cuentan las pruebas. Un recuento de usuarios por sí solo no basta.", 0, 3],
-      ["Se dan detalles de la medición", "La fuente indica el tamaño de la muestra, el periodo observado, el alcance de la medición o un control de calidad.", 3, 1],
-      ["Se identifica con qué se comparó", "La fuente explica qué se usó como referencia, por ejemplo el proceso anterior o un grupo de comparación. Un porcentaje aislado no basta.", 1, 2],
+      ["Resultados operativos", "Resultado de una tarea en uso o en pruebas. Se excluyen estimaciones de valor y recuentos de usuarios."],
+      ["Tiempo de una tarea", "Duración, espera o antelación con la que se identifica un problema.", "time"],
+      ["Automatización y uso de sugerencias", "Trabajo automatizado o recomendaciones que aceptaron las personas.", "auto"],
+      ["Calidad y detección", "Precisión, detección de problemas o resolución satisfactoria.", "quality"],
+      ["Producción y capacidad", "Volumen producido, productividad o disponibilidad de equipos.", "output"],
+      ["Costes, energía y residuos", "Gastos, energía consumida o materiales descartados.", "resources"],
+      ["Respuesta comercial", "Clics, conversiones, proyectos completados o acuerdos cerrados.", "sales"],
     ];
-    const meets = (item, index) => {
-      const [, , criterion, minimum] = measures[index];
-      return item.score[criterion] >= minimum;
-    };
-    const number = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 });
+    const meets = (item, index) => index === 0 ? !!item.topic : item.topic === measures[index][2];
     const percentage = new Intl.NumberFormat(locale, { style: "percent", maximumFractionDigits: 1 });
     const fraction = (n, total) => n + (en ? " of " : " de ") + total;
     const cases = n => n + (en ? (n === 1 ? " case" : " cases") : (n === 1 ? " caso" : " casos"));
@@ -238,7 +309,7 @@
     let subset = null;
 
     const charts = el("section", undefined, "impact-charts");
-    charts.id = "impact-charts";
+    charts.id = "impact-sample";
     charts.setAttribute("aria-labelledby", "impact-chart-title");
     const toolbar = el("div", undefined, "impact-toolbar");
     const title = el("h3");
@@ -247,7 +318,6 @@
     const compare = el("label", en ? "Compare" : "Comparar", "impact-compare");
     const measure = el("select");
     measures.forEach(([text], index) => measure.add(new Option(text, index)));
-    measure.add(new Option(en ? "Average evidence score out of 10" : "Nota media de la evidencia sobre 10", "average"));
     compare.append(measure);
     const intro = el("div", undefined, "impact-explain");
     const plot = el("div", undefined, "impact-plot");
@@ -266,7 +336,7 @@
     });
     const views = [
       ["overview", en ? "Overview" : "Resumen"], ["markets", en ? "Markets" : "Mercados"],
-      ["sectors", en ? "Sectors" : "Sectores"], ["scores", en ? "Scores" : "Notas"],
+      ["sectors", en ? "Sectors" : "Sectores"],
     ];
     for (const [key, text] of views) {
       const control = el("button", text);
@@ -314,24 +384,23 @@
     }
 
     function overview(list) {
-      title.textContent = en ? "What does the evidence show?" : "¿Qué dicen las fuentes?";
-      intro.textContent = en
-        ? "Each bar counts companies that meet one condition. A company can count in several rows. Select a bar to see an example."
-        : "Cada barra cuenta las empresas que cumplen una condición. Una empresa puede contar en varias filas. Elige una barra para ver un ejemplo.";
-      const focus = subset ?? measures.findIndex((_, i) => list.some(item => meets(item, i)));
-      if (focus < 0) showExample(en ? "No evidence for these criteria" : "Sin datos para estos criterios",
-        en ? "The sources describe a plan or feature. They do not establish use in daily work." :
-          "Las fuentes describen un plan o una función. No confirman su uso en una tarea real.", list[0]);
+      title.textContent = en ? "What changed in these companies?" : "¿Qué cambió en estas empresas?";
+      const count = list.filter(item => item.topic).length;
+      intro.textContent = fraction(count, list.length) + (en
+        ? " cases report an operational result. Each bar counts one kind of result as a share of the whole selection. Select a bar to see the cases."
+        : " casos tienen un resultado operativo. Cada barra muestra un tipo de resultado sobre toda la selección. Elige una barra para ver los casos.");
+      const focus = subset ?? measures.findIndex((_, i) => i > 0 && list.some(item => meets(item, i)));
+      if (focus < 0) showExample(en ? "No operational results" : "Sin resultados operativos",
+        en ? "The selection includes plans, features, activity or estimates." :
+          "La selección incluye planes, funciones, actividad o estimaciones.", list[0]);
       measures.forEach(([label, explanation], index) => {
+        if (!index) return;
         const group = list.filter(item => meets(item, index));
         const ratio = group.length / list.length;
         bar(label, fraction(group.length, list.length) + " · " + percentage.format(ratio), ratio,
           index, subset === index, () => { subset = subset === index ? null : index; }, !group.length);
         if (index === focus) {
-          // These cases illustrate use, time saved, sample size and a before/after comparison.
-          const names = ["AbbVie", "Mizuho", "Sinopec", "Telefónica"];
-          const sample = group.find(item => item.name === names[index]);
-          showExample(label, explanation, sample || group[0]);
+          showExample(label, explanation, group[0]);
         }
       });
     }
@@ -339,79 +408,46 @@
     function comparison(list) {
       const byMarket = mode === "markets";
       const filter = byMarket ? market : industry;
-      const average = measure.value === "average";
       const index = Number(measure.value);
       title.textContent = byMarket ? (en ? "Markets" : "Mercados") : (en ? "Sectors" : "Sectores");
       const groups = Array.from(filter.options).slice(1).map(option => {
         const members = list.filter(item => byMarket
           ? item.markets.includes(option.value) : item.sector === option.value);
         const size = members.length;
-        const count = average ? members.reduce((sum, item) => sum + item.points, 0)
-          : members.filter(item => meets(item, index)).length;
-        return { option, size, count, ratio: size ? count / size / (average ? 10 : 1) : 0 };
+        const count = members.filter(item => meets(item, index)).length;
+        return { option, size, count, ratio: size ? count / size : 0 };
       }).filter(group => group.size).sort((a, b) => b.ratio - a.ratio || b.size - a.size);
-      intro.textContent = (average
-        ? (en ? "The bar shows the mean evidence score. The count shows how many companies were scored."
-          : "La barra muestra la nota media de la evidencia. Al lado figura cuántos casos se puntuaron.")
-        : (en ? "The first number shows how many cases meet the criterion. The second is the group total."
-          : "La primera cifra indica cuántos casos cumplen el criterio. La segunda es el total del grupo."))
-        + (byMarket ? (en ? " Markets overlap." : " Una empresa puede estar en varios mercados.") : "")
-        + (en ? " Select a group to view its cases." : " Elige un grupo para ver sus casos.");
+      intro.textContent = (en ? "Cases with this result out of all cases in each group. Select a group to view its cases."
+        : "Casos con ese resultado sobre el total de cada grupo. Elige un grupo para ver sus casos.")
+        + (byMarket ? (en ? " Markets overlap." : " Una empresa puede estar en varios mercados.") : "");
       for (const { option, size, count, ratio } of groups) {
-        const value = average ? number.format(ratio * 10) + "/10 · " + cases(size)
-          : fraction(count, size) + " · " + percentage.format(ratio);
-        const active = filter.value === option.value && (average || subset === index);
+        const value = fraction(count, size) + " · " + percentage.format(ratio);
+        const active = filter.value === option.value && subset === index;
         bar(option.text, value, ratio, option.value, active, () => {
           filter.value = active ? "" : option.value;
-          subset = active || average ? null : index;
+          subset = active ? null : index;
         });
       }
       const group = groups.find(g => g.option.value === filter.value) || groups[0];
-      const result = average ? (en
-        ? "Average evidence score for " + cases(group.size) + ". A high score means the case is well documented."
-        : "Nota media de " + cases(group.size) + ". Una nota alta indica que el caso está bien documentado.")
-        : measures[index][1];
-      const summary = average ? number.format(group.ratio * 10) + "/10"
-        : fraction(group.count, group.size);
+      const result = measures[index][1];
+      const summary = fraction(group.count, group.size);
       const hint = group.size < 10 ? (en
         ? " This is a small group. One case can change the figure substantially."
         : " Es un grupo pequeño. Un solo caso puede cambiar mucho la cifra.") : "";
       const sample = list.find(item => (byMarket ? item.markets.includes(group.option.value) :
-        item.sector === group.option.value) && (average || meets(item, index)));
+        item.sector === group.option.value) && meets(item, index));
       showExample(group.option.text + " · " + summary, result + hint, sample);
-    }
-
-    function distribution(list) {
-      const bins = Array(11).fill(0);
-      for (const item of list) bins[item.points]++;
-      title.textContent = en ? "How strong is the evidence?" : "¿Qué nota tiene la evidencia?";
-      intro.textContent = en
-        ? "Each bar counts companies with that score. Select one to see how the points add up."
-        : "Cada barra cuenta cuántas empresas tienen esa nota. Elige una para ver cómo se suman los puntos.";
-      for (let value = 10; value >= 0; value--) {
-        const n = bins[value];
-        bar(value + "/10", cases(n), n / list.length, value, subset === value,
-          () => { subset = subset === value ? null : value; }, !n);
-      }
-      const score = subset ?? bins.indexOf(Math.max(...bins));
-      const sample = list.find(item => item.points === score && item.score[0] === 1 && item.score[2] === 2) ||
-        list.find(item => item.points === score);
-      showExample(score + "/10 · " + cases(bins[score]), (en
-        ? "How this example earned its score. " : "Así se calcula la nota del ejemplo. ") +
-        criteria.map((name, i) => name + " " + sample.score[i] + "/" + (descriptions[i].length - 1)).join(" · "), sample);
     }
 
     function drawCharts(list, matches) {
       for (const button of modes.children) button.setAttribute("aria-pressed", String(button.dataset.view === mode));
       compare.hidden = mode !== "markets" && mode !== "sectors";
       plot.replaceChildren();
-      plot.classList.toggle("impact-distribution", mode === "scores");
       if (mode === "overview") overview(list);
-      else if (mode === "scores") distribution(list);
       else comparison(list);
       const parts = [market, industry, use].filter(control => control.value).map(control => control.selectedOptions[0].text);
       if (query.value.trim()) parts.push(query.value.trim());
-      if (subset !== null) parts.push(mode === "scores" ? subset + "/10" : measures[subset][0]);
+      if (subset !== null) parts.push(measures[subset][0]);
       selectionLabel.textContent = parts.join(" · ") || (en ? "All cases" : "Todos los casos");
       clearChart.hidden = subset === null;
       browse.textContent = (en ? "View " : "Ver ") + cases(matches.length) + " ↓";
@@ -422,12 +458,11 @@
       if (resetPage) page = 0;
       const sector = all.filter(item => !industry.value || industry.value === item.sector);
       const inMarket = item => !market.value || item.markets.includes(market.value);
-      const scope = rank(sector.filter(inMarket));
+      const scope = sector.filter(inMarket);
       const term = normalize(query.value.trim());
       const selected = item => normalize(item.name).includes(term) && (!use.value || item.score[2] === Number(use.value));
       const selection = scope.filter(selected);
-      const matches = selection.filter(item => subset === null ||
-        (mode === "scores" ? item.points === subset : meets(item, subset)));
+      const matches = selection.filter(item => subset === null || meets(item, subset));
       if (resetPage) {
         // Compare peers within the other filters, even after selecting a single row.
         let list = selection;
@@ -452,8 +487,7 @@
         const area = [market.selectedOptions[0].text];
         if (industry.value) area.push(industry.selectedOptions[0].text);
         if (use.value) area.push(use.selectedOptions[0].text);
-        title.append(el("span", "#" + first.position + " · " + area.join(" · ")),
-          el("strong", (en ? "Evidence " : "Evidencia ") + first.points + "/10"));
+        title.append(el("span", area.join(" · ") + " · " + descriptions[2][first.score[2]]));
         lead.append(title, el("h3", first.name), el("p", first.claim), links(first));
       } else {
         lead.append(el("p", en ? "No matches. Change a filter or reset the selection." :
@@ -498,7 +532,25 @@
     }
     updateIndex();
     atlas.hidden = false;
-    if (location.hash === "#impact-charts") charts.scrollIntoView({ block: "start" });
+    // Open the same live cases that make up each global total.
+    if (study) {
+      study.querySelectorAll("#study-results .study-bar").forEach((original, i) => {
+        const button = el("button", undefined, "study-bar");
+        button.type = "button";
+        button.append(...original.childNodes);
+        button.addEventListener("click", () => {
+          mode = "overview";
+          industry.value = market.value = query.value = "";
+          use.value = "2";
+          subset = i + 1;
+          updateIndex();
+          charts.scrollIntoView({ block: "start" });
+          browse.focus({ preventScroll: true });
+        });
+        original.replaceWith(button);
+      });
+    }
+    if (location.hash === "#impact-charts") study?.scrollIntoView({ block: "start" });
   }
 
   fetch("/assets/data/ai-impact-index.json")
