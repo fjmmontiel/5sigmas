@@ -1337,162 +1337,6 @@
   .md-typeset .vla-enc-mono { white-space: pre-wrap; }
 }
 
-/* On phones the notes expand in place, independently of the current experiment. */
-.s5-reading-toggle { display: none; }
-.s5-reading-note { display: contents; }
-@media (max-width: 560px) {
-  .md-typeset .s5-reading-toggle { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; padding: 7px; min-height: 44px; background: var(--md-code-bg-color); color: var(--md-typeset-a-color); font-size: 15px; font-weight: 650; cursor: pointer; border-radius: 10px; margin-bottom: 6px; }
-  .s5-reading-toggle::after { content: "+"; }
-  .s5-reading-toggle[aria-expanded=true]::after { content: "−"; }
-  .s5-reading-note { display: grid; grid-template-rows: 1fr; }
-  .s5-reading-note[inert] { grid-template-rows: 0fr; }
-  .md-typeset .s5-reading-note > * { min-height: 0; overflow: hidden; }
-  .md-typeset .s5-reading-note[inert] > * { margin-block: 0!important; padding-block: 0!important; border-block-width: 0!important; }
-  .md-typeset .anim-brand-shell__toolbar .s5-reading-toggle { flex: 1; min-width: 0; margin: 0; font-size: 14px; padding: 4px; }
-  .md-typeset .anim-brand-shell__toolbar:has(.s5-reading-toggle) { align-items: center; }
-  .md-typeset .s5-reading-note[inert] { min-height: 0; overflow: clip; }
-  .md-typeset :is(.secpath, .ragtrace, .defsim, .ctxmix, .jbsearch, .jbladder, .jbbudget, .memlife, .memlayers, .memprop, .memgov, .regloop, .uplift3, .causalrt, .mcpbound, .killpath, .releasegate, .proddef, .aix-loop, .aix-eval) {
-    padding: 10px;
-    margin-block: 0;
-  }
-  .md-typeset :is(.secpath, .ragtrace, .defsim, .ctxmix, .jbsearch, .jbladder, .jbbudget, .memlife, .memlayers, .memprop, .memgov, .regloop, .uplift3, .causalrt, .mcpbound, .killpath, .releasegate, .proddef) h3 {
-    font-size: 19px;
-    line-height: 1.2;
-    margin-block: 0 6px;
-  }
-  .md-typeset :is(.secpath__canvas, .ragtrace__panel, .defsim__canvas, .memlife__map, .memlife__state, .memprop__col, .memgov__candidate, .memgov__policy, .releasegate__map, .releasegate__trace, .uplift3__card, .mcpbound__client, .mcpbound__bridge, .mcpbound__servers, .causalrt__step, .jbbudget__controls, .jbbudget__field, .jbsearch__trace, .memlayers__outcome, .killpath__state) {
-    padding: 8px;
-    gap: 8px;
-  }
-  .md-typeset :is(.secpath__scenario, .ragtrace__board, .ragtrace__mode, .secpath__canvas, .defsim__canvas, .defsim__toggles, .releasegate__stage, .memlife__stage, .memlayers__lab, .memprop__map, .causalrt__chain, .killpath__run) {
-    margin-top: 8px;
-    gap: 6px;
-  }
-  .md-typeset :is(.memlife__controls, .defsim__toggles, .releasegate__scenarios, .causalrt__controls, .killpath__controls, .uplift3__tabs) {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 6px;
-  }
-  .md-typeset :is(.memlife__controls, .defsim__toggles, .releasegate__scenarios, .causalrt__controls, .killpath__controls, .uplift3__tabs) button {
-    min-width: 0;
-    padding: 6px;
-    overflow-wrap: anywhere;
-  }
-  .md-typeset :is(.secpath__head, .ragtrace__head, .ctxmix__head, .memprop__head, .jbsearch__head, .causalrt__head, .killpath__head) { gap: 8px; }
-  .md-typeset :is(.secpath__readout, .ragtrace__status, .defsim__result, .ctxmix__source, .ctxmix__model, .ctxmix__runtime, .ctxmix__verdict) { padding: 8px; }
-  body:is(.s5-series-seguridad-ia, .s5-series-agentes-ia) .md-typeset .anim-brand-shell .s5g-visual:not(.s5v, .aix-sec) {
-    padding: 8px !important;
-    margin-block: 0 !important;
-  }
-  .md-typeset .anim-brand-shell :is(.secpath, .ragtrace, .defsim, .ctxmix, .jbsearch, .jbladder, .jbbudget, .memlife, .memlayers, .memprop, .memgov, .regloop, .uplift3, .causalrt, .mcpbound, .killpath, .releasegate, .proddef) h3 {
-    font-size: 18px !important;
-    line-height: 1.18 !important;
-  }
-  .md-typeset .anim-brand-shell :is(.secpath__controls, .ragtrace__controls, .secpath__scenario, .ragtrace__mode, .jbsearch__controls, .jbladder__controls) {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 5px;
-  }
-  .md-typeset .anim-brand-shell :is(.secpath__controls, .ragtrace__controls, .secpath__scenario, .ragtrace__mode, .jbsearch__controls) button {
-    min-width: 0;
-    padding: 6px;
-    min-height: 44px;
-    font-size: 14px;
-    line-height: 1.2;
-    overflow-wrap: anywhere;
-  }
-  .md-typeset .anim-brand-shell :is(.secpath__scenario-label, .ragtrace__mode>span, .jbladder__control:last-child) { grid-column: 1/-1; }
-  .md-typeset .anim-brand-shell :is(.defsim__gate, .defsim__endpoint, .ragtrace__row, .ragtrace__query, .secpath__stop, .causalrt__step, .memprop__node, .memprop__result, .killpath__node) {
-    min-height: 0;
-    padding: 6px;
-    margin-block: 4px;
-    gap: 4px;
-  }
-  .md-typeset .anim-brand-shell :is(.memprop__edge, .memprop__col h4, .memprop__lineage, .memprop__note) { margin-block: 4px; }
-  .md-typeset .anim-brand-shell :is(.memprop__future, .memprop__derivatives, .defsim__rail, .ragtrace__ranking) { gap: 4px; }
-  .md-typeset .anim-brand-shell :is(.memprop__future, .memprop__col, .memprop__derivatives, .memprop__note, .memprop__map, .defsim__gate, .defsim__endpoint, .ragtrace__row, .defsim__rail, .defsim__result, .secpath__trace, .secpath__stop) { min-height: 0; }
-  .md-typeset .anim-brand-shell :is(.secpath__head, .ragtrace__head, .ragtrace__board, .secpath__trace, .defsim__canvas, .memprop__head, .memprop__map, .memprop__col, .memprop__future) { gap: 6px; }
-  .md-typeset .anim-brand-shell .secpath__stop { margin-block: 0; padding: 0; }
-  .md-typeset .anim-brand-shell .secpath__role { margin: 0; }
-  .md-typeset .anim-brand-shell .ragtrace__status { margin-top: 6px; }
-  .md-typeset .anim-brand-shell:has(:is(.secpath, .ragtrace, .defsim, .ctxmix, .jbsearch, .jbladder, .jbbudget, .memlife, .memlayers, .memprop, .memgov, .regloop, .uplift3, .causalrt, .mcpbound, .killpath, .releasegate, .proddef, .aix-loop, .aix-eval, .ml-tabs, .atcs-wrap)) { padding-inline: 4px; }
-  .md-typeset .anim-brand-shell:has(:is(.secpath, .ragtrace, .defsim, .ctxmix, .jbsearch, .jbladder, .jbbudget, .memlife, .memlayers, .memprop, .memgov, .regloop, .uplift3, .causalrt, .mcpbound, .killpath, .releasegate, .proddef, .aix-loop, .aix-eval, .ml-tabs, .atcs-wrap)) .anim-brand-shell__viewport { padding-inline: 0; }
-  .md-typeset .anim-brand-shell :is(.jbsearch__trace, .jbbudget__field) > svg { min-width: 720px; }
-  .md-typeset .anim-brand-shell :is(.proddef__cell, .proddef__head, .killpath__run, .killpath__result, .mcpbound__result, .mcpbound__server, .memlayers__node, .jbladder__outcome, .memlife__facts, .memlife__fact, .releasegate__artifact, .releasegate__decision) {
-    padding: 6px;
-    min-height: 0;
-  }
-  .md-typeset .anim-brand-shell :is(.killpath__rail, .killpath__state, .killpath__controls, .mcpbound__controls, .mcpbound__map, .mcpbound__result, .releasegate__scenarios, .memlayers__controls, .memlife__controls, .proddef__matrix, .proddef__scenario, .memlife__facts) { margin-block: 6px; gap: 6px; }
-  .md-typeset .anim-brand-shell .causalrt__step { display: grid; grid-template-columns: 1fr auto; align-items: center; margin: 0; }
-  .md-typeset .anim-brand-shell .causalrt__step > span { grid-row: 2; grid-column: 1/-1; }
-  .md-typeset .anim-brand-shell .causalrt__step > .causalrt__status { grid-column: 2; grid-row: 1; margin: 0; padding: 4px; }
-  .md-typeset .anim-brand-shell .memprop__node { margin: 0; padding: 4px 6px; }
-  .md-typeset .anim-brand-shell .memprop__edge { height: 13px; margin-block: 0; }
-  .md-typeset .anim-brand-shell .memprop__col { padding: 4px 6px; }
-  .md-typeset .anim-brand-shell .memprop__future { gap: 3px; }
-  .md-typeset .anim-brand-shell .memprop__map { gap: 4px; }
-  .md-typeset .anim-brand-shell .aix-loop { margin-block: 0; padding: 8px; }
-  .md-typeset .anim-brand-shell .aix-loop-grid { gap: 6px; }
-  .md-typeset .anim-brand-shell .ragtrace__row { margin: 0; }
-  .md-typeset .anim-brand-shell .secpath__kicker { letter-spacing: .01em; font-size: 12px; }
-  .md-typeset .anim-brand-shell .secpath__stop { grid-template-columns: 32px minmax(0, 1fr); }
-  .md-typeset .anim-brand-shell .secpath__dot { width: 32px; height: 32px; }
-  .md-typeset .anim-brand-shell .memprop__derivatives { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .md-typeset .anim-brand-shell .memprop__node { width: auto; max-width: none; min-width: 0; overflow-wrap: anywhere; justify-self: stretch; }
-  .md-typeset .anim-brand-shell .memprop__col { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: stretch; }
-  .md-typeset .anim-brand-shell .memprop__edge { justify-self: center; }
-  .md-typeset .anim-brand-shell .defsim__gate { grid-template-areas: "name state" "scope scope" !important; gap: 3px; margin-block: 3px; }
-  .md-typeset .anim-brand-shell .defsim__gate.is-stop { margin-bottom: 13px; }
-  .md-typeset .anim-brand-shell .defsim__gate.is-stop::after { right: 4px; bottom:-13px; }
-  .md-typeset .anim-brand-shell .defsim__state { padding: 3px 4px; font-size: 12px; }
-  .md-typeset .anim-brand-shell .defsim__toggles { display: grid!important; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .md-typeset .anim-brand-shell .defsim__toggles button { width: 100%; margin: 0; overflow-wrap: normal; line-height: 1.26; padding: 6px 2px; }
-  .md-typeset .anim-brand-shell .defsim__rail { gap: 3px; }
-  .md-typeset .anim-brand-shell .secpath__readout { grid-template-columns: minmax(0, 1fr) auto; gap: 4px; }
-  .md-typeset .anim-brand-shell .secpath__verdict { padding: 6px; }
-  .md-typeset .anim-brand-shell .secpath__stop { row-gap: 0; }
-  .md-typeset .anim-brand-shell .secpath__readout > div:first-child { grid-column: 1/-1; }
-  .md-typeset .anim-brand-shell .secpath__readout > div:last-child { width: auto; }
-  .md-typeset .anim-brand-shell .jbladder__control { padding: 6px; }
-  .md-typeset .anim-brand-shell .jbladder__controls { margin-block: 8px; }
-  .md-typeset .anim-brand-shell .jbladder__model { margin-block: 6px; }
-  .md-typeset .anim-brand-shell .memlayers__node { min-height: 0; gap: 5px; padding: 6px; }
-  .md-typeset .anim-brand-shell .memlayers__graph { grid-template-rows: repeat(2, auto); gap: 8px; }
-  .md-typeset .anim-brand-shell .memlayers__result, .md-typeset .anim-brand-shell .memlayers__explain { margin: 4px 0; padding: 6px; }
-  .md-typeset .aix-loop .aix-loop-grid { gap: 8px; margin-top: 8px; }
-  .md-typeset .aix-loop .aix-loop-side { padding: 10px; }
-  .md-typeset .anim-brand-shell .memlife__state, .md-typeset .anim-brand-shell .releasegate__trace { gap: 4px; }
-  .md-typeset .anim-brand-shell :is(.memlife__fact, .releasegate__artifact) { padding: 3px; gap: 4px; }
-  .md-typeset .anim-brand-shell :is(.memlife__headline, .releasegate__headline) { font-size: 17px; }
-  .md-typeset .anim-brand-shell .memlife__facts { gap: 3px; }
-  .md-typeset .anim-brand-shell .memlayers__outcome { gap: 4px; }
-  .md-typeset .anim-brand-shell :is(.memlife__state, .releasegate__trace) { padding: 6px; row-gap: 4px; }
-  .md-typeset .anim-brand-shell :is(.memlife__facts, .memlife__state .memlife__fact, .releasegate__artifact) { margin: 0; }
-  .md-typeset .anim-brand-shell :is(.memlife__controls, .releasegate__scenarios) { margin: 4px 0; }
-  .md-typeset .anim-brand-shell .ctxmix__diagram { padding: 6px; margin-block: 6px; gap: 6px; }
-  .md-typeset .anim-brand-shell .ctxmix__mechanism { gap: 6px; margin-block: 6px; }
-  .md-typeset .anim-brand-shell .ctxmix:not([data-state="4"]) .ctxmix__verdict { display: none; }
-  .md-typeset .anim-brand-shell .ctxmix .ctxmix__head { margin-bottom: 6px; }
-  .md-typeset .anim-brand-shell .ctxmix .ctxmix__sources { margin-top: 5px; gap: 6px; }
-  .md-typeset .anim-brand-shell .ctxmix .ctxmix__source { padding: 6px; }
-  .md-typeset .anim-brand-shell .ctxmix .ctxmix__explain { margin-top: 6px; gap: 6px; }
-  .md-typeset .anim-brand-shell .ctxmix .ctxmix__steps { margin-top: 6px!important; }
-  .md-typeset .anim-brand-shell .ctxmix .ctxmix__arrow { height: 22px; font-size: 19px; line-height: 1; }
-  /* Keep the changing retrieval panel below the sticky navigation as steps advance. */
-  html:has(.ragtrace) { scroll-behavior: auto; }
-  .md-typeset .ragtrace { scroll-margin-block-start: 76px; }
-  .md-typeset .anim-brand-shell .jbladder__outcome { margin-top: 6px; gap: 5px; }
-  .md-typeset .anim-brand-shell .jbladder__model { padding: 5px 16px; }
-  .md-typeset .anim-brand-shell .ctxmix .ctxmix__explain p { line-height: 1.36; }
-  [data-md-color-scheme="slate"] .md-typeset .s5-reading-toggle,
-  [data-md-color-scheme="slate"] .md-typeset .ctxmix .ctxmix__model-core { color: #a7bcff; }
-  .md-typeset .ragtrace:is([data-step="0"], [data-step="1"]) .ragtrace__panel:nth-child(2),
-  .md-typeset .ragtrace:is([data-step="2"], [data-step="3"]) .ragtrace__panel:first-child { display: none; }
-}
-@media (max-width: 560px) and (prefers-reduced-motion: no-preference) {
-  .s5-reading-note { transition: grid-template-rows 180ms ease-out; }
-}
-
 /* Preserve the drawing area on narrow devices without scaling its labels. */
 @media (max-width: 375px) {
   .md-typeset :is(.cap-wrap, .cmd-wrap, .jc-wrap, .mec-wrap, .lops-wrap, .tr-wrap, .mlops-walkthrough, .atcs-panorama-compact) { padding: 7px; gap: 6px; }
@@ -1513,4 +1357,90 @@
   .md-typeset .ml-tabs .ml-scene-pills { padding-block: 0; }
   .md-typeset .ml-tabs .ml-scene-title { margin: 0; }
   .md-typeset .ml-tabs .ml-scene-copy h3 { margin: 0; }
+}
+
+/* Worked examples. Native radios keep the diagrams usable without scripts. */
+.lesson-diagram {
+  --ld-blue: #324ab2;
+  --ld-good: #087568;
+  --ld-warn: #a74d00;
+  --ld-line: color-mix(in srgb, currentColor 20%, transparent);
+  --ld-tint: color-mix(in srgb, var(--ld-blue) 8%, transparent);
+  container-type: inline-size;
+  font: 400 16px/1.4 var(--md-text-font-family, sans-serif);
+  padding: clamp(6px, 2vw, 22px);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+[data-md-color-scheme="slate"] .lesson-diagram {
+  --ld-blue: #a7bcff;
+  --ld-good: #69dfce;
+  --ld-warn: #ffb343;
+}
+.ld-kicker { color: var(--ld-blue); font-size: 13px; font-weight: 750; letter-spacing: .07em; text-transform: uppercase; }
+.ld-title { margin: 4px 0 18px; font-size: clamp(20px, 4cqi, 25px); line-height: 1.18; font-weight: 750; text-wrap: balance; }
+.ld-choices { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+.lesson-diagram .ld-choices label {
+  display: flex; align-items: center; gap: 7px; min-height: 44px; margin: 0;
+  border: 1px solid var(--ld-line); padding: 6px 12px; border-radius: 22px;
+  font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.ld-choices label:has(:checked) { background: var(--ld-tint); border-color: var(--ld-blue); }
+.ld-choices label:focus-within { outline: 3px solid var(--ld-blue); outline-offset: 2px; }
+.lesson-diagram .ld-choices input { margin: 0; width: 16px; height: 16px; accent-color: var(--ld-blue); }
+.ld-choices:has(:checked) + .ld-views .ld-view { display: none; }
+.ld-choices:has(label:nth-child(1) :checked) + .ld-views .ld-view:first-child,
+.ld-choices:has(label:nth-child(2) :checked) + .ld-views .ld-view:nth-child(2),
+.ld-choices:has(label:nth-child(3) :checked) + .ld-views .ld-view:nth-child(3) { display: block; }
+.ld-flow { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px; }
+.ld-step { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; font-size: 15px; }
+.ld-step svg {
+  color: var(--ld-blue); background: var(--ld-tint); padding: 12px; border-radius: 50%;
+  width: 60px; height: 60px; fill: none; stroke: currentColor; stroke-width: 1.7;
+  stroke-linecap: round; stroke-linejoin: round; margin-bottom: 4px;
+}
+.ld-step.ld-check svg { color: var(--ld-good); background: color-mix(in srgb,var(--ld-good) 10%,transparent); }
+.ld-step.ld-alert svg { color: var(--ld-warn); background: color-mix(in srgb,#ffb343 16%,transparent); }
+.ld-step:not(:last-child)::after {
+  content: "→"; position: absolute; top: 8px; left: 100%; width: 28px; font-size: 28px; color: var(--ld-blue);
+}
+.ld-fork { display: grid; grid-template-columns: 28% 1fr; align-items: center; row-gap: 12px; }
+.ld-origin { grid-row: span 2; background: var(--ld-tint); border-radius: 12px; padding: 12px; text-align: center; }
+.ld-route { position: relative; display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; margin-left: 32px; }
+.ld-route::before { content: ""; position: absolute; width: 24px; left: -32px; height: calc(50% + 6px); top: 50%; border: solid var(--ld-blue); border-width: 2px 0 0 2px; border-radius: 9px 0 0; }
+.ld-route:last-child::before { top: auto; bottom: 50%; transform: scaleY(-1); }
+.ld-route i { color: var(--ld-blue); font-style: normal; font-size: 22px; }
+.ld-grid,.ld-plot { display: grid; grid-template-columns: fit-content(30%) 1fr fit-content(34%); gap: 12px; align-items: center; font-variant-numeric: tabular-nums; }
+.ld-row { display: contents; }
+.ld-grid b,.ld-plot b { text-align: right; }
+.ld-marks { display: flex; gap: 3px; align-items: stretch; min-height: 23px; }
+.ld-track { width: 100%; background: repeating-linear-gradient(90deg, var(--ld-line) 0 1px, transparent 1px 25%), var(--ld-tint); }
+.ld-track i,.ld-cell { display: block; height: 100%; min-height: 23px; background: var(--ld-blue); border-radius: 4px; }
+.ld-cell { flex: 1; }
+.ld-cell.ld-c0 { background: var(--ld-tint); border: 1px dashed currentColor; }
+.ld-cell.ld-c2 { background: repeating-linear-gradient(45deg, var(--ld-warn) 0 4px, transparent 4px 7px); }
+.ld-row:last-child .ld-track i,.ld-row:last-child .ld-c1 { background: var(--ld-good); }
+.ld-take { margin-top: 20px; padding: 10px 12px; border-left: 4px solid var(--ld-good); background: color-mix(in srgb,var(--ld-good) 7%,transparent); }
+@container (max-width: 460px) {
+  .ld-flow { grid-template-columns: 1fr; gap: 23px; }
+  .ld-step { display: grid; grid-template-columns: 46px 1fr; gap: 0 12px; text-align: left; }
+  .ld-step svg { grid-row: span 2; width: 46px; height: 46px; padding: 9px; margin: 0; }
+  .ld-step:not(:last-child)::after { transform: rotate(90deg); left: 9px; top: 100%; text-align: center; font-size: 21px; line-height: 23px; }
+  .ld-fork { grid-template-columns: 1fr; }
+  .ld-route { font-size: 15px; margin-left: 20px; }
+  .ld-route::before,.ld-route:last-child::before { transform: none; left: -18px; width: 12px; top: -12px; height: calc(50% + 12px); border-width: 0 0 2px 2px; border-radius: 0 0 0 6px; }
+  .ld-route:nth-child(2)::before { height: calc(100% + 12px); border-radius: 0; border-bottom: none; }
+  .ld-route:nth-child(2)::after { content: ""; position: absolute; left: -18px; width: 12px; border-top: 2px solid var(--ld-blue); }
+  .ld-plot,.ld-grid { display: block; font-size: 15px; }
+  .ld-row { display: grid; grid-template-columns: 1fr auto; gap: 4px 6px; align-items: center; }
+  .ld-marks { grid-column: span 2; grid-row: 2; margin-bottom: 8px; min-height: 14px; }
+  .ld-track i,.ld-cell { min-height: 14px; }
+}
+
+/* Position is the evidence in the spatial alignment example. */
+@container (max-width: 460px) {
+  .ld-flow:has(.ld-circle) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .ld-flow:has(.ld-circle) .ld-step { display: flex; text-align: center; }
+  .ld-flow:has(.ld-circle) .ld-step::after { content: none; }
+  .ld-flow:has(.ld-circle) .ld-step:last-child { grid-column: span 2; }
 }
