@@ -4,14 +4,19 @@ seo_title: "Broadcom vs NVIDIA: IA, aceleradores y coste por tarea"
 description: "Comparación de Broadcom Jalapeño y NVIDIA Vera Rubin, redes, inferencia, eficiencia y coste de infraestructura."
 keywords: "Broadcom, NVIDIA, Jalapeño, Vera Rubin, GPU, aceleradores IA, inferencia, semiconductores"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # Broadcom vs NVIDIA: IA, aceleradores y coste por tarea
 
-La economía de la inferencia depende del sistema completo que atiende la petición. Broadcom aborda parte de ese sistema mediante aceleradores diseñados con clientes y redes, además de software de infraestructura. NVIDIA vende plataformas integradas de computación acelerada, interconexión y software para desarrollar y ejecutar modelos. Para el comprador, la cuestión es qué plataforma puede completar sus cargas con calidad, latencia y coste aceptables.
+Broadcom diseña aceleradores con sus clientes. NVIDIA integra chips, redes y software. **Para elegir, compara cuánto cuesta cada respuesta que llega a tiempo y cumple el nivel de calidad exigido.**
+
+{{ include_html("snippets/temas/decisiones/broadcom-vs-nvidia.html") }}
 
 ## Qué se compara realmente
+
+<details markdown="1">
+<summary>Ver la tabla completa</summary>
 
 | Eje | Broadcom | NVIDIA |
 | --- | --- | --- |
@@ -20,6 +25,8 @@ La economía de la inferencia depende del sistema completo que atiende la petici
 | Operación | VMware Cloud Foundation y VMware AI Factory | Plataformas de software para GPU |
 | Riesgo de compra | Dependencia de la carga prevista y despliegue | Utilización, dimensionamiento y puesta en servicio |
 
+</details>
+
 OpenAI y Broadcom presentaron Jalapeño en junio de 2026. En agosto OpenAI publicó para GPT-OSS 120B cifras de 85.448 frente a 44.960 tokens mixtos por segundo y kW, para Jalapeño y GB200 respectivamente, en un punto de rendimiento máximo y longitudes nominales de 8.000 y 1.000 tokens. La normalización usa potencia nominal del chip. La relación de aproximadamente 1,9 no mide consumo total de la instalación ni latencia a igualdad de servicio. [OpenAI, configuración y resultados](https://openai.com/index/jalapeno-first-results/).
 
 CoreWeave comunicó en septiembre de 2026 un clúster Vera Rubin NVL72 para Cognition. Sobre cargas de inferencia SWE-2, Cognition comunicó hasta 4,8 veces el rendimiento agregado en tokens frente a GB200 NVL72. Las cargas, configuraciones y métricas son distintas; esas dos ratios no permiten ordenar Jalapeño y Rubin directamente. [CoreWeave y Cognition](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Delivers-NVIDIA-Vera-Rubin-NVL72-Performance-at-Production-Scale-Starting-With-Cognition/default.aspx).
@@ -27,6 +34,8 @@ CoreWeave comunicó en septiembre de 2026 un clúster Vera Rubin NVL72 para Cogn
 ## Del coste de potencia al coste de una tarea
 
 Una plataforma especializada puede optimizar una familia de cargas previstas. Una plataforma capaz de atender distintos modelos puede repartir sus costes entre servicios, si consigue programarlos manteniendo aislamiento y latencia. En los dos casos importa el perfil de demanda y la inversión necesaria para preparar el software.
+
+{{ include_html("snippets/temas/decisiones/broadcom-vs-nvidia-sim.html") }}
 
 Supongamos dos instalaciones hipotéticas de 120.000 y 180.000 € de coste mensual completo. La primera completa 900.000 tareas a tiempo, de las que un 90 % cumple calidad. La segunda completa 1,6 millones, con un 95 % de aceptación. Los costes por tarea aceptada son unos 0,148 € y 0,118 €. Si se reduce el volumen efectivo de la segunda a 1 millón con calidad constante, su coste aumenta a 0,189 €. La utilización puede cambiar la decisión.
 

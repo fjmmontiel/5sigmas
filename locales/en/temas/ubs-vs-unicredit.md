@@ -4,14 +4,19 @@ seo_title: "UBS vs UniCredit: AI in advisory and banking controls"
 description: "Compare Red, CORISC XAI, DealSync and check controls across advisory and operational banking workflows."
 keywords: "UBS, UniCredit, banking AI, Red, CORISC, DealSync, checks"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # UBS vs UniCredit: AI in advisory and banking controls
 
-UBS and UniCredit offer two ways to examine AI in European banking. Both combine applications for banking professionals with automation of control processes. Their tasks and denominators vary: finding a reference, identifying a suitable company, reviewing an alert and checking a check image.
+UBS helps an adviser find a source. UniCredit helps a client find a company to approach. **What has to happen next for the search to pay off?**
+
+{{ include_html("snippets/temas/decisiones/ubs-vs-unicredit.html") }}
 
 ## Four use cases
+
+<details markdown="1">
+<summary>View the full comparison table</summary>
 
 | Bank | Application | Reported indicator | Outcome to evaluate |
 | --- | --- | --- | --- |
@@ -19,6 +24,8 @@ UBS and UniCredit offer two ways to examine AI in European banking. Both combine
 | UBS | CORISC XAI | Around 20% of alerts automatically handled | Correctly resolved alerts |
 | UniCredit | DealSync | 450 mandates and more than 3,000 leads identified since launch across four countries | Mandates leading to completed deals |
 | UniCredit | Checks | 5,000 checks processed per day on average | Correctly processed checks |
+
+</details>
 
 UBS describes Red access for around 100,000 employees and an average weekly saving of 80 minutes based on user feedback. It does not publish sample size or actual weekly usage. CORISC handles lower-risk alerts. More than ten million annual alerts refers to the wider screening ecosystem and cannot be used to extrapolate the 20% figure. [UBS innovation and AI](https://www.ubs.com/global/en/our-firm/what-we-do/technology/innovation-and-ai.html).
 
@@ -32,7 +39,9 @@ For controls, the common unit is a correctly resolved case with comparable quali
 
 ## An economic test
 
-Imagine 10,000 inputs to a control process. Automating 2,000 saves five minutes per input, or approximately 167 hours. If the rest require an extra minute of validation, 133 hours are consumed, leaving roughly 34 hours of capacity before licensing and error costs. This hypothetical example shows why automation percentages must be accompanied by residual workload.
+{{ include_html("snippets/temas/decisiones/ubs-vs-unicredit-sim.html") }}
+
+Imagine 10,000 inputs to a control process. Automating 2,000 saves five minutes per input, or approximately 167 hours. If the rest require an extra minute of validation, 133 hours are consumed, leaving 33 hours and 20 minutes of capacity before licensing and error costs. This hypothetical example shows why automation percentages must be accompanied by residual workload.
 
 For advisory work, we would track time per verified answer, accepted candidates per mandate, conversations initiated, closed deals in mature cohorts and net remuneration. For controls, we would track false positives and negatives, exceptions by channel and cost per correct case. A comparative advantage would need to persist under the same acceptance criteria after a broader rollout.
 

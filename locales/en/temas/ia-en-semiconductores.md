@@ -4,12 +4,14 @@ seo_title: "AI in semiconductors, from wafers to inference costs"
 description: "AI use cases at ASML, Applied Materials, Broadcom, NVIDIA. Compare decisions, performance measures and the limits of published evidence."
 keywords: "AI in semiconductors, ASML, Applied Materials, Broadcom, NVIDIA"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # AI in semiconductors, from wafers to inference costs
 
 Chipmakers use models to improve production and sell systems that run models. A fab cares about usable dies per wafer. A data centre cares about how many acceptable answers arrive on time.
+
+{{ include_html("snippets/temas/decisiones/ia-en-semiconductores.html") }}
 
 ## What each company uses AI to decide
 
@@ -38,6 +40,8 @@ The system combines compute, networking and software. A performance test needs t
 [Report on NVIDIA](/en/analisis-de-empresas/sp500/nvidia/) · [Video on NVIDIA](/en/videos/analisis-de-empresas/sp500/nvidia-video/)
 
 ## What changes when only valid answers count?
+
+{{ include_html("snippets/temas/decisiones/ia-en-semiconductores-sim.html") }}
 
 In a hypothetical test, a system costs €12 an hour and produces 1,200 answers. Each costs one cent. If only 800 meet both the latency limit and the quality test, the cost per usable answer rises to 1.5 cents.
 

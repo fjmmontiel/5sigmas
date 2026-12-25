@@ -366,6 +366,28 @@ published_routes:
   - meta/5sigmas-youtube-privacidad.md
   - meta/5sigmas-youtube-condiciones.md
 required_snippets:
+  - snippets/temas/decisiones/bbva-vs-santander-sim.html
+  - snippets/temas/decisiones/bbva-vs-santander.html
+  - snippets/temas/decisiones/broadcom-vs-nvidia-sim.html
+  - snippets/temas/decisiones/broadcom-vs-nvidia.html
+  - snippets/temas/decisiones/ia-en-banca-sim.html
+  - snippets/temas/decisiones/ia-en-banca.html
+  - snippets/temas/decisiones/ia-en-energia-sim.html
+  - snippets/temas/decisiones/ia-en-energia.html
+  - snippets/temas/decisiones/ia-en-fabricacion-sim.html
+  - snippets/temas/decisiones/ia-en-fabricacion.html
+  - snippets/temas/decisiones/ia-en-farmaceuticas-sim.html
+  - snippets/temas/decisiones/ia-en-farmaceuticas.html
+  - snippets/temas/decisiones/ia-en-retail-sim.html
+  - snippets/temas/decisiones/ia-en-retail.html
+  - snippets/temas/decisiones/ia-en-semiconductores-sim.html
+  - snippets/temas/decisiones/ia-en-semiconductores.html
+  - snippets/temas/decisiones/inditex-vs-fast-retailing-sim.html
+  - snippets/temas/decisiones/inditex-vs-fast-retailing.html
+  - snippets/temas/decisiones/ubs-vs-unicredit-sim.html
+  - snippets/temas/decisiones/ubs-vs-unicredit.html
+  - snippets/temas/decisiones/walmart-vs-inditex-sim.html
+  - snippets/temas/decisiones/walmart-vs-inditex.html
   - snippets/analisis-de-empresas/inditex/escala.html
   - snippets/analisis-de-empresas/inditex/estrategia.html
   - snippets/analisis-de-empresas/inditex/evidencia.html

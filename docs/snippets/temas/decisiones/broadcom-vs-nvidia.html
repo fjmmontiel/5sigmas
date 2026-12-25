@@ -1,0 +1,23 @@
+<div class="s5-decisions" data-anim-fullscreen="on" data-anim-contrast="force">
+<link rel="stylesheet" href="/assets/stylesheets/decisiones.css">
+<div class="dv-kicker">Dos casos de IA</div>
+<div class="dv-title">¿Qué necesita tu carga de inferencia?</div>
+<fieldset class="dv-switch" aria-label="Qué comparar">
+<label><input type="radio" name="broadcom-vs-nvidia" value="0" checked><span>Proceso</span></label>
+<label><input type="radio" name="broadcom-vs-nvidia" value="1"><span>Evidencia</span></label>
+<label><input type="radio" name="broadcom-vs-nvidia" value="2"><span>Qué medir</span></label>
+</fieldset>
+<div class="dv-pair">
+<div class="dv-side"><div class="dv-name">Broadcom</div><div class="dv-art"><img src="/assets/images/decisiones/asic.svg" alt="" width="300" height="154"></div><div>
+<div class="dv-fact"><div class="dv-stage">Adaptar el chip a la tarea</div><div class="dv-body">Un acelerador a medida concentra recursos en operaciones que se repiten.</div></div>
+<div class="dv-fact"><div class="dv-stage">Jalapeño frente a GB200</div><div class="dv-body">OpenAI comunicó unos 1,9× en tokens mixtos por segundo y kW nominal del chip con GPT-OSS 120B.</div></div>
+<div class="dv-fact"><div class="dv-stage">Utilización del acelerador</div><div class="dv-body">¿Cuántas horas al mes se aprovecha el diseño especializado?</div></div>
+</div></div>
+<div class="dv-side"><div class="dv-name">NVIDIA</div><div class="dv-art"><img src="/assets/images/decisiones/rack.svg" alt="" width="300" height="154"></div><div>
+<div class="dv-fact"><div class="dv-stage">Coordinar un sistema</div><div class="dv-body">Las GPU intercambian datos a través de la red mientras el software reparte el trabajo.</div></div>
+<div class="dv-fact"><div class="dv-stage">Rubin frente a GB200 NVL72</div><div class="dv-body">Cognition comunicó hasta 4,8× en rendimiento agregado de tokens para cargas SWE-2.</div></div>
+<div class="dv-fact"><div class="dv-stage">Coste por respuesta útil</div><div class="dv-body">¿Cuántas respuestas cumplen a la vez los objetivos de calidad y tiempo?</div></div>
+</div></div>
+</div>
+<div class="dv-note">Las pruebas publicadas miden cosas distintas. Para elegir, ejecuta las mismas peticiones y exige la misma calidad y latencia.</div>
+</div>

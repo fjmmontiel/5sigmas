@@ -4,14 +4,19 @@ seo_title: "Inditex vs Fast Retailing: IA del probador al diseño"
 description: "Cómo usan la IA Zara y UNIQLO: probadores virtuales, opiniones de clientes, diseño y métricas de negocio."
 keywords: "Inditex, Fast Retailing, Zara, UNIQLO, IA en moda, probador virtual, diseño de producto"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # Inditex vs Fast Retailing: IA del probador al diseño
 
-Zara y UNIQLO recogen señales del cliente en momentos distintos. En Zara Try-on, una persona que ya ha encontrado una prenda quiere visualizarla sobre su avatar. En UNIQLO, el comentario sobre una camiseta existente puede orientar el diseño de la siguiente. La diferencia condiciona el tiempo necesario para conocer el resultado económico de la IA.
+Zara te ayuda a decidir si compras una prenda. UNIQLO usa opiniones de clientes para decidir cómo fabricar la siguiente. **Una venta se mide en días. Un cambio de diseño puede tardar una temporada.**
+
+{{ include_html("snippets/temas/decisiones/inditex-vs-fast-retailing.html") }}
 
 ## Dos recorridos de los datos
+
+<details markdown="1">
+<summary>Ver la tabla completa</summary>
 
 | Dimensión | Inditex | Fast Retailing |
 | --- | --- | --- |
@@ -20,6 +25,8 @@ Zara y UNIQLO recogen señales del cliente en momentos distintos. En Zara Try-on
 | Resultado inmediato | Visualización generada | Información organizada para los equipos |
 | Decisión posterior | Elección del cliente | Cambio comercial o de diseño |
 | Indicador publicado | Más de 7 millones de sesiones en 43 mercados (marzo de 2026) | 39,21 millones de comentarios recibidos (FY2025) |
+
+</details>
 
 El número de comentarios describe el volumen de entradas y el de sesiones describe el uso de una función. Los informes no proporcionan un denominador común para comparar la penetración de la IA. [Resultados FY2025 de Inditex](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results) · [Informe anual Fast Retailing 2025, entrevista de atención al cliente](https://www.fastretailing.com/eng/ir/library/pdf/ar2025_en_06.pdf#page=4).
 
@@ -32,6 +39,8 @@ UNIQLO afronta un problema de priorización: «más suave» puede señalar una e
 ## Cómo comparar la economía
 
 Un experimento para Zara puede observar sesiones elegibles, pedidos entregados, margen de contribución y devoluciones. Para UNIQLO hacen falta cohortes de solicitudes, tiempos desde la recepción hasta el prototipo, cambios aprobados, ventas a precio completo y liquidaciones por producto.
+
+{{ include_html("snippets/temas/decisiones/inditex-vs-fast-retailing-sim.html") }}
 
 Supongamos 100.000 sesiones elegibles, un aumento de 0,5 puntos porcentuales en pedidos conservados y 20 € de contribución por pedido. El valor incremental sería de 10.000 € antes del coste de generación, revisión y operación. En diseño, un cambio que evita 1.000 unidades vendidas con 10 € de descuento produciría un beneficio bruto de 10.000 €, si se venden al precio original y los demás costes permanecen constantes. Son ejemplos hipotéticos.
 

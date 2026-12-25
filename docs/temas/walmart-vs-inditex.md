@@ -4,14 +4,19 @@ seo_title: "Walmart vs Inditex: IA desde la compra hasta la tienda"
 description: "Comparación de Sparky, Zara Try-on y la coordinación del trabajo en tiendas para medir IA en retail."
 keywords: "Walmart, Inditex, Sparky, Zara Try-on, IA retail, inventario, comercio electrónico"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # Walmart vs Inditex: IA desde la compra hasta la tienda
 
-Walmart e Inditex integran canales físicos y digitales, pero una cesta de compra de supermercado y una elección de moda requieren información diferente. Walmart describe un asistente capaz de ayudar a componer la cesta y herramientas para planificar la reposición. Inditex muestra un probador virtual y capacidades de datos que pueden apoyar la coordinación de un negocio de moda.
+Walmart te ayuda a llenar la cesta. Zara te permite ver cómo quedaría una prenda. **El margen depende de lo que acaba en tus manos y de lo que decides conservar.**
+
+{{ include_html("snippets/temas/decisiones/walmart-vs-inditex.html") }}
 
 ## La promesa al cliente
+
+<details markdown="1">
+<summary>Ver la tabla completa</summary>
 
 | Dimensión | Walmart | Inditex |
 | --- | --- | --- |
@@ -19,6 +24,8 @@ Walmart e Inditex integran canales físicos y digitales, pero una cesta de compr
 | Restricción | Disponibilidad de la cesta y entrega | Representación de la prenda, disponibilidad y elección |
 | Operación | Propuesta de prioridades al personal | Logística integrada y capacidades de datos |
 | Resultado final | Pedido entregado | Pedido conservado por el cliente |
+
+</details>
 
 En Q3 FY2027 Walmart comunicó un crecimiento interanual del uso de Sparky en EE. UU. del 129 %. No precisó el denominador de uso. Inditex cifró Try-on en más de 7 millones de sesiones y 43 mercados en marzo de 2026. Estas medidas describen actividad con distintas ventanas y definiciones. [Walmart Q3 FY27](https://corporate.walmart.com/content/corporate/en_us/news/2026/11/walmart-releases-q3-fy27-earnings.html) · [Inditex FY2025](https://www.inditex.com/itxcomweb/se/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results).
 
@@ -31,6 +38,8 @@ Una visualización de Zara puede ayudar a decidir entre prendas, pero el artícu
 La implicación compartida es que la calidad de datos del catálogo, el inventario y los permisos de acceso condicionan la utilidad de la IA. El producto concreto determina qué error cuesta más. En Walmart puede ser la pérdida de un componente de la cesta; en Zara puede ser una expectativa incorrecta que provoque la devolución.
 
 ## Del clic al margen
+
+{{ include_html("snippets/temas/decisiones/walmart-vs-inditex-sim.html") }}
 
 Supongamos 10.000 carritos elegibles. Una mejora de dos puntos porcentuales en pedidos entregados aporta 200 pedidos adicionales. Si cada pedido deja 8 € de contribución, el valor sería de 1.600 € antes del coste de inferencia y operación. Si 100 de esos pedidos requieren tratamiento adicional con un coste medio de 7 €, quedan 900 €. Se trata de un ejemplo ilustrativo.
 

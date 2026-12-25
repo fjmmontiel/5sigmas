@@ -4,12 +4,14 @@ seo_title: "How pharma uses AI in clinical trials and manufacturing"
 description: "AI use cases at Johnson & Johnson, Roche, Sanofi. Compare decisions, performance measures and the limits of published evidence."
 keywords: "AI in pharma, Johnson & Johnson, Roche, Sanofi"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # How pharma uses AI in clinical trials and manufacturing
 
 In pharma, a model can help decide where to open a trial, which image to review or which batch to investigate. Each decision leaves a different record. Factory savings tell us little about the clinical benefit of a treatment.
+
+{{ include_html("snippets/temas/decisiones/ia-en-farmaceuticas.html") }}
 
 ## What each company uses AI to decide
 
@@ -32,6 +34,8 @@ Batch analysis helps teams investigate differences in process yield. Extending a
 [Report on Sanofi](/en/analisis-de-empresas/europa/sanofi/) · [Video on Sanofi](/en/videos/analisis-de-empresas/europa/sanofi-video/)
 
 ## How can a trial team test site selection?
+
+{{ include_html("snippets/temas/decisiones/ia-en-farmaceuticas-sim.html") }}
 
 Imagine ten trial sites identify 200 candidates and enrol 40 in three months. Ten others identify 120 and enrol 48. The first list looked more promising, yet the second group enrolled eight more people in the same time.
 

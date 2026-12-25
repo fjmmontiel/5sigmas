@@ -4,12 +4,14 @@ seo_title: "Manufacturing AI for line control and defect inspection"
 description: "AI use cases at Philip Morris International, Siemens, Applied Materials. Compare decisions, performance measures and the limits of published evidence."
 keywords: "AI in manufacturing, Philip Morris International, Siemens, Applied Materials"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # Manufacturing AI for line control and defect inspection
 
 Speeding up one machine can lengthen the queue at the next. Manufacturing AI earns its keep when the entire line ships more good units or catches an expensive defect earlier.
+
+{{ include_html("snippets/temas/decisiones/ia-en-fabricacion.html") }}
 
 ## What each company uses AI to decide
 
@@ -32,6 +34,8 @@ Inspection at Tampines and AIx diagnostics on installed equipment happen at diff
 [Report on Applied Materials](/en/analisis-de-empresas/sp500/applied-materials/) · [Video on Applied Materials](/en/videos/analisis-de-empresas/sp500/applied-materials-video/)
 
 ## What happens when inspection raises too many alarms?
+
+{{ include_html("snippets/temas/decisiones/ia-en-fabricacion-sim.html") }}
 
 Take a hypothetical shift with 10,000 parts and 20 defects. Catching 18 leaves two undetected. With another 100 false alarms, staff must check 118 parts to confirm 18 faults. Only about 15% of alerts point to real defects.
 

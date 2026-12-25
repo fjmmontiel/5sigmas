@@ -4,14 +4,19 @@ seo_title: "Broadcom vs NVIDIA: AI accelerators and cost per task"
 description: "Compare Broadcom Jalapeño and NVIDIA Vera Rubin across networking, inference, efficiency and infrastructure cost."
 keywords: "Broadcom, NVIDIA, Jalapeño, Vera Rubin, GPU, AI accelerators, inference, semiconductors"
 date: 2026-12-24
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 ---
 
 # Broadcom vs NVIDIA: AI accelerators and cost per task
 
-Inference economics depends on the complete system that serves a request. Broadcom addresses parts of that system through accelerators co-designed with customers and networking, alongside infrastructure software. NVIDIA sells integrated accelerated computing, interconnect and software platforms for developing and running models. For a buyer, the question is which platform completes workloads with acceptable quality, latency and cost.
+Broadcom designs accelerators with its customers. NVIDIA integrates chips, networks and software. **Compare the cost of each answer that arrives on time and meets your quality target.**
+
+{{ include_html("snippets/temas/decisiones/broadcom-vs-nvidia.html") }}
 
 ## What is actually being compared
+
+<details markdown="1">
+<summary>View the full comparison table</summary>
 
 | Axis | Broadcom | NVIDIA |
 | --- | --- | --- |
@@ -20,6 +25,8 @@ Inference economics depends on the complete system that serves a request. Broadc
 | Operations | VMware Cloud Foundation and VMware AI Factory | GPU software platforms |
 | Purchase risk | Dependence on intended workloads and rollout | Utilization, sizing and commissioning |
 
+</details>
+
 OpenAI and Broadcom introduced Jalapeño in June 2026. In August, OpenAI published 85,448 versus 44,960 mixed tokens per second per kW for Jalapeño and GB200 on GPT-OSS 120B, at a maximum-throughput point with nominal 8,000 and 1,000 token input and output lengths. Normalization uses chip power ratings. The roughly 1.9 ratio measures neither total facility consumption nor latency at equivalent service levels. [OpenAI configuration and results](https://openai.com/index/jalapeno-first-results/).
 
 CoreWeave announced a Vera Rubin NVL72 cluster for Cognition in September 2026. On SWE-2 inference workloads, Cognition reported up to 4.8 times aggregate token throughput relative to GB200 NVL72. Workloads, configurations and metrics differ; these ratios cannot directly rank Jalapeño and Rubin. [CoreWeave and Cognition](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Delivers-NVIDIA-Vera-Rubin-NVL72-Performance-at-Production-Scale-Starting-With-Cognition/default.aspx).
@@ -27,6 +34,8 @@ CoreWeave announced a Vera Rubin NVL72 cluster for Cognition in September 2026. 
 ## From power efficiency to task cost
 
 A specialized platform may optimize for an anticipated family of workloads. A platform supporting different models may spread its costs across services if they can be scheduled with isolation and latency requirements intact. Demand profiles and software preparation costs matter in both cases.
+
+{{ include_html("snippets/temas/decisiones/broadcom-vs-nvidia-sim.html") }}
 
 Imagine two hypothetical installations with all-in monthly costs of €120,000 and €180,000. The first completes 900,000 tasks on time, with 90% meeting the quality requirement. The second completes 1.6 million, with 95% accepted. Costs per accepted task are roughly €0.148 and €0.118. If effective volume falls to one million on the second system at the same quality, its cost rises to €0.189. Utilization can reverse the procurement decision.
 
