@@ -2,6 +2,7 @@
 title: "Naturgy and the AI that guides inspections"
 description: "How UFD uses network measurements to guide inspections and what evidence can establish their economic impact."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Naturgy and the AI that guides inspections"
 video_date: 2026-12-21
@@ -51,6 +52,20 @@ Consider two systems reporting the same success rate among the visits they selec
 The corporate balance for 2025 shows the scale of UFD’s anti-fraud work. The company reported more than 46,800 actions, around 13,300 cases opened and 149 GWh of energy recovered, 12% more than the previous year. These are results for the whole anti-fraud programme. The release does not attribute each action, case or GWh to Ariadna Grid. An opened case requires follow-up and does not by itself constitute a confirmed model detection. [Naturgy, 2025 anti-fraud balance][fraud]
 
 Dividing cases by actions would produce a relationship between two general counts. It would establish neither the 95% nor sensitivity. It would also be insufficient to value recovered energy as cash for UFD. That would require the regularisation criteria, amounts actually collected and the economic treatment of losses under the applicable framework.
+
+## From a meter discrepancy to a field inspection
+
+UFD and E.DSO describe a specific signal before an inspection is sent. The system estimates energy consumed at each meter using feeder-sensor data and individual readings. It divides that estimate by registered energy. A ratio above one triggers a possible-shunt alert. [The technical case explains the ratio and alert threshold on page 2](https://www.edsoforsmartgrids.eu/content/uploads/2025/06/17.-e.dso-success-cases_ufd_fraud_detection-v1.0.pdf).
+
+{{ include_html("snippets/analisis-de-empresas/naturgy/umbral-operativo.html", anim_shell="on") }}
+
+The rule can guide a visit, but it cannot confirm tampering by itself. The chart uses an illustrative hourly period and meter. With four kilowatt-hours registered, an estimate of four gives a ratio of 1. If the network estimate is 4.4, the ratio becomes 1.1 and triggers the alert described in the case. An estimate of six gives 1.5. These values demonstrate the calculation and are not UFD readings.
+
+The measure depends on two comparable quantities covering the same interval. If a feeder sensor aggregates more than 150 supplies, topology changes, technical losses or incomplete readings may affect how consumption is estimated for individual meters. The case says the algorithm calculates individual ratios from this integration. The publication gives no false-alert rates by installation type and does not explain how missing data are handled.
+
+The next step remains physical. A visit may confirm a shunt, dismiss the alert or find another meter issue. Evaluating the selection requires linking each alert to its inspection and resolution, including estimated unregistered energy and the amount eventually regularised. Costs include travel, review and follow-up. A more sensitive threshold could raise alerts and field workload without increasing confirmed fraud.
+
+The reported 95% cannot replace that record. Without the cases included in the calculation and its denominator, it cannot be translated into the probability of fraud after an alert or the share of fraud cases found. An audit should review a sample of alerts and a sample of unflagged meters from the same period under a common protocol. An expansion decision would depend on confirmations per visit, missed cases, regularised energy and total cost per result. A high ratio is a reason to prioritise a check, not to close the case.
 
 ## What does an additional finding cost?
 

@@ -4,6 +4,7 @@ seo_title: "How Iberdrola uses AI on the electricity grid"
 description: "How Iberdrola uses AI for grid inspections, maintenance and renewable generation forecasts, and what the evidence says about the results."
 lang: en
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-04
 video_takeaways:
   - "When STAR ended in 2018, Iberdrola reported 10.7 million digital meters in Spain."
@@ -71,6 +72,18 @@ The test also needs a quality measure. A fall in cost per file can be misleading
 There is also a difference between an hour freed up and a euro saved. If the workforce remains in place and uses the time for other inspections, immediate expenditure may stay the same. The benefit would appear in the number of files closed or in a smaller backlog. If the new capacity avoids external hiring, the effect could appear in another cost line. A financial assessment should establish which situation occurred and for how long. It would also separate initial integration costs from expenses that recur with each campaign.
 
 Volume affects the break-even point. An annual licence can be spread across many inspections and prove expensive for a small unit. Review of each finding, meanwhile, can grow with the number of files. Total and unit costs should therefore be presented alongside observed volume. Extrapolating the result from one area to the whole network requires knowing what share of inspections can use the tool and what happens to the rest.
+
+## Two grid alerts and one available crew
+
+Neoenergia says that expanded use of drones and artificial intelligence in 2025 cut transmission-line inspection response time by 75%. Its report also mentions lower operating costs and more accurate anomaly detection, but it does not separate their magnitudes or describe the comparison. [The transmission section of the annual sustainability report](https://www.neoenergia.com/documents/d/guest/annual_sustainability_report_2025_neoenergia#page=98) establishes the reported result while leaving open the calculation that matters to a grid operator.
+
+{{ include_html("snippets/analisis-de-empresas/iberdrola/umbral-operativo.html", anim_shell="on") }}
+
+Two power lines trigger alerts at the same time. There is only one crew. Which line should it visit first? A remote inspection may bring one assessment forward and help decide which site needs a visit. That sequence is plausible, but the report does not identify alerts, work orders or individual decisions. The 75% refers to inspection response time, not repair time, flight hours or outages avoided.
+
+To test the mechanism, the company would need to record when each signal appears, when it is reviewed, what priority the system assigns and who confirms the visit. Each file would then need to be followed through the field finding, intervention and closure. A useful measure would be the median hours from alert to first assessment, with the number of eligible inspections and a prior or concurrent comparator. The share of alerts ending in a confirmed defect and the share of material anomalies not prioritised should also be reported. Without those denominators, a faster response could mean better triage or merely an accelerated administrative step.
+
+The cost of error is asymmetric. Sending a crew to a harmless alert consumes resources. Delaying a real fault can affect safety and continuity. The chart converts hypothetical durations into waiting time saved. It does not reconstruct the hours behind Neoenergia’s published figure. To support an economic claim, full cost per confirmed anomaly should fall without increasing repeat visits, missed defects or outage time per asset. If response improves while cost or quality worsens, the evidence would support a speed improvement only. Comparable cohorts, field outcomes and costs with the same scope could justify a broader conclusion.
 
 ## The US and the decision to replace
 

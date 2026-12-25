@@ -2,6 +2,7 @@
 title: 'ArcelorMittal: medir el acero a tiempo para decidir en planta'
 description: La trazabilidad y la geometría de palanquillas en Gijón y los límites económicos de extender la optimización industrial.
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "ArcelorMittal: medir el acero a tiempo para decidir en planta"
 video_date: 2026-12-21
@@ -141,6 +142,22 @@ Para la geometría, seguiría las desviaciones desde la medición hasta la decis
 El ejemplo supone que los costes de error están completos y que las piezas son comparables. En una planta real, una asociación incorrecta puede detectarse antes de afectar al producto o llegar a generar un reproceso mayor. Por eso estimaría costes por tipo de incidente y comprobaría la sensibilidad a sucesos infrecuentes. Incorporaría el coste de compra e integración sobre una vida útil explícita, además del soporte y la calibración. El resultado sería coste completo por pieza correctamente identificada y por tonelada recuperada, con sus respectivos denominadores.
 
 Para ESMERALDA haría una prueba separada. Compararía periodos de demanda y capacidad semejantes, con un registro de planes propuestos y ejecutados. Mediría cumplimiento de entregas por pedido, toneladas sin asignar y coste real por tonelada producida. Añadiría costes de integración y operación. Si la mejora desaparece al ajustar por mezcla de productos o si exige más trabajo de planificación, la hipótesis de valor incremental perdería apoyo.
+
+## La última comprobación antes de laminar una palanquilla
+
+En su [avance de ATRACKSYST](https://spain.arcelormittal.com/noticias/avances-proyecto-atracksyst/), ArcelorMittal describe cómo la medición geométrica de palanquillas se asocia a identificadores únicos y llega al control de procesos antes del laminado. La nota sitúa la lectura dentro de la trazabilidad industrial, aunque no publica cuántas desviaciones cambiaron el plan de producción ni cuánto reproceso se evitó. El siguiente registro útil enlazaría medida, decisión y resultado por pieza.
+
+{{ include_html("snippets/analisis-de-empresas/arcelormittal/umbral-operativo.html", anim_shell="on") }}
+
+En el turno, el identificador permite unir la lectura de rombicidad con la palanquilla correcta y con las condiciones de colada que la precedieron. Una desviación puede llevar a repetir la medición, revisar una condición del proceso o ajustar el tratamiento del material posterior. Cada paso debe quedar fechado y atribuido. Sin esa secuencia, una señal disponible antes del laminado puede confundirse con una corrección ya prevista o con una comprobación que no cambió la salida.
+
+La comparación económica no empieza por el valor promedio de rombicidad. Debe contar piezas elegibles, desviaciones confirmadas, decisiones modificadas y toneladas que finalmente requirieron reproceso o se descartaron. Si se atribuye el ahorro a material recuperado, la referencia debe ser el coste real de reprocesar o sustituir esas toneladas, menos el coste adicional de inspección, intervención y demora. La productividad total de la acería no demuestra por sí sola el aporte del sistema, porque también cambia con la mezcla de pedidos, la estabilidad de la colada y la carga del horno.
+
+La figura es una cuenta hipotética por cada mil palanquillas. En los tres estados mantiene un coste de intervención de 300 euros y varía el coste de reproceso que el turno estima evitable tras una corrección temprana. El saldo ayuda a ver el umbral económico, pero no predice el rendimiento de Gijón ni de otra planta. Los costes y las tasas reales tendrían que proceder de órdenes, partes de calidad y pesajes conciliados con el identificador de cada pieza.
+
+Una evaluación debería incluir también los falsos positivos y las desviaciones que el sistema no detectó. Una falsa alarma puede provocar mediciones duplicadas o alterar la secuencia de producción. Una omisión puede dejar avanzar material con una condición que luego exige selección o reproceso. El denominador debe ser todas las palanquillas elegibles, no solo aquellas que recibieron una alerta. La métrica principal podría ser toneladas de reproceso por mil palanquillas, comparadas entre turnos o líneas equivalentes con y sin uso de la nueva señal.
+
+La tesis se fortalecería si la intervención redujera de forma repetible el reproceso por mil piezas sin elevar el coste total ni trasladarlo a una etapa posterior. Perdería fuerza si las piezas alertadas se corregían igualmente con inspección ordinaria o si la mejora dependía de una campaña excepcional. El identificador hace posible seguir esa cadena. La publicación corporativa todavía no entrega la serie que permitiría calcularla.
 
 ## Qué observación cambiaría la conclusión
 

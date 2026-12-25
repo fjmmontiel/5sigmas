@@ -4,6 +4,7 @@ description: La estrategia de IA de BBVA, desde los canales digitales y la plata
   de datos hasta la reorganización de procesos y el despliegue de agentes.
 lang: es
 date: 2026-12-03
+date_modified: '2026-12-25'
 seo_title: "BBVA: de digitalizar canales a reorganizar el trabajo alrededor de IA"
 video: 04_bbva-video.mp4
 video_date: 2026-12-04
@@ -89,6 +90,18 @@ La publicación no identifica muestras, periodos comparables, escalado a gestore
 | Preparación de análisis de riesgo | RedeX ya combinaba transferencias, boletines y operaciones para apoyar la evaluación crediticia en 2018. | The Eight prevé asistentes para analistas. En noviembre, BBVA comunicó un 30 % menos de tiempo en ciertas tareas de preparación de programas de riesgo financiero de empresas, al describir iniciativas en España y México. | **Declaración de la empresa:** resultado inicial de tareas preparatorias. La fuente no atribuye la cifra a un país ni publica aprobaciones, mora, pérdidas o sesgo. [S07](https://www.bbva.com/en/innovation/bbva-deploys-the-eight-its-strategy-to-transform-the-financial-experience-with-ai/), [S16](https://www.bbva.com/en/innovation/financial-big-data-reveals-bbva-uses/), [S22](https://www.bbva.com/en/innovation/antonio-bravo-bbva-ai-will-help-us-build-a-better-more-profitable-bank-with-greater-growth-potential/) |
 
 {{ include_html("snippets/analisis-de-empresas/bbva/reclamacion.html", anim_shell="on") }}
+
+## Del registro de la reclamación a la respuesta al cliente
+
+BBVA afirma que el tiempo necesario para registrar reclamaciones se redujo cerca de un 80 % en sus primeros casos de uso de IA. [El anuncio de The Frame y los resultados iniciales](https://www.bbva.com/en/innovation/bbva-creates-a-model-to-scale-ai-across-the-group-and-drive-its-customer-centric-transformation/) no publica mercado, muestra, duración de partida ni método de comparación. Además, identifica el registro como etapa medida. Esa diferencia importa porque la reclamación todavía puede requerir análisis, documentación y una resolución posterior.
+
+{{ include_html("snippets/analisis-de-empresas/bbva/umbral-operativo.html", anim_shell="on") }}
+
+Cuando llega una reclamación, el primer trabajo puede consistir en capturar los hechos, asociar documentos y abrir un expediente con la categoría adecuada. Reducir ese registro puede quitar fricción al cliente y liberar tiempo del equipo. No prueba que la investigación sea más corta ni que el caso termine correctamente. Un expediente mal clasificado puede entrar antes en la cola y aun así provocar una corrección, un contacto repetido o una resolución tardía. El banco presenta The Frame como un marco común para construir y gobernar agentes, con controles de acceso y supervisión humana definidos por caso. Eso describe la arquitectura prevista, no el resultado de cada reclamación.
+
+Para evaluar una ampliación, BBVA podría comparar expedientes elegibles del flujo anterior y el asistido durante el mismo periodo y mercado. El reloj de registro empezaría cuando el cliente presenta la reclamación y terminaría cuando el expediente contiene los campos y documentos mínimos acordados. El denominador sería el total de reclamaciones iniciadas, incluidas las que necesitan corrección. Habría que publicar mediana y percentiles del tiempo, tasa de expedientes devueltos por datos incompletos y el tiempo total hasta resolución. Una revisión independiente de una muestra comprobaría si las categorías y documentos corresponden a lo aportado.
+
+El gráfico convierte reducciones hipotéticas en minutos liberados desde una base pedagógica de 30 minutos. No reconstruye la cifra de BBVA, que carece de duración inicial pública. La decisión de escalar dependería del resultado por reclamación correctamente resuelta y no solo del primer formulario. Si cae el tiempo de captura y se mantienen correcciones, reaperturas y resolución, la automatización puede ser útil. Si aumenta el retrabajo o el cliente debe volver a explicar el caso, el tiempo ganado al registrar puede desplazarse a otra parte del proceso. Un resultado comparable de principio a fin cambiaría la tesis sobre productividad y valor para el cliente.
 
 ## Datos, arquitectura, talento y dependencia
 

@@ -4,6 +4,7 @@ seo_title: "Cómo usa Iberdrola la IA en la red eléctrica"
 description: "Cómo usa Iberdrola la IA en inspecciones de red, mantenimiento y previsión renovable, y qué resultados se pueden atribuir a esos usos."
 lang: es
 date: 2026-12-03
+date_modified: '2026-12-25'
 video: 02_iberdrola-video.mp4
 video_date: 2026-12-04
 video_poster: 02_iberdrola-video.jpg
@@ -88,6 +89,18 @@ La prueba también necesita una medida de calidad. Un descenso del coste por exp
 Hay además una diferencia entre una hora liberada y un euro ahorrado. Si la plantilla permanece y dedica el tiempo a otras inspecciones, el gasto inmediato puede mantenerse. El beneficio aparecería en el número de expedientes cerrados o en la reducción de trabajo pendiente. Si la nueva capacidad permite evitar contratación externa, el efecto podría aparecer en otra partida. Una evaluación financiera debería identificar cuál de esas situaciones se produjo y durante cuánto tiempo. También tendría que separar los costes iniciales de integración de los gastos que se repiten con cada campaña.
 
 El volumen influye en el punto de equilibrio. Una licencia anual puede repartirse entre muchas inspecciones y resultar cara para una unidad pequeña. En cambio, la revisión de cada hallazgo puede crecer con el número de expedientes. Por eso conviene presentar costes totales y unitarios junto al volumen observado. Extrapolar el resultado de una zona a toda la red exige conocer qué proporción de las inspecciones puede utilizar la herramienta y qué ocurre con las demás.
+
+## Dos alertas en la red y una sola cuadrilla
+
+Neoenergia afirma que en 2025 el uso ampliado de drones e inteligencia artificial redujo un 75 % el tiempo de respuesta de las inspecciones de líneas de transmisión. El informe también menciona menores costes operativos y una detección más precisa, pero no separa sus magnitudes ni describe la comparación. [El apartado de transmisión del informe anual de sostenibilidad](https://www.neoenergia.com/documents/d/guest/annual_sustainability_report_2025_neoenergia#page=98) fija el resultado declarado y deja abierta la cuenta que interesa a una operadora de red.
+
+{{ include_html("snippets/analisis-de-empresas/iberdrola/umbral-operativo.html", anim_shell="on") }}
+
+Dos líneas distintas generan una alerta al mismo tiempo y solo hay una cuadrilla disponible. ¿Cuál debería visitar primero? Una inspección remota puede adelantar la evaluación y ayudar a decidir cuál requiere desplazamiento. Esa secuencia es plausible, aunque el informe no identifica alertas, órdenes de trabajo ni decisiones individuales. El 75 % se refiere al tiempo de respuesta de las inspecciones, no al tiempo de reparación, a horas de vuelo o a interrupciones evitadas.
+
+Para comprobar el mecanismo, la empresa tendría que registrar cuándo aparece cada señal, cuándo se revisa, qué prioridad asigna el sistema y quién confirma la visita. Después habría que seguir cada expediente hasta el hallazgo en campo, la intervención y el cierre. La métrica útil sería la mediana de horas entre alerta y primera evaluación, junto con el número de inspecciones elegibles y un comparador anterior o simultáneo. También conviene publicar el porcentaje de alertas que acaba en defecto confirmado y el de anomalías relevantes que no recibieron prioridad. Sin esos denominadores, una respuesta más rápida puede significar mejor triaje o solo un paso administrativo acelerado.
+
+El coste de equivocarse es asimétrico. Mandar una cuadrilla a una alerta inocua consume recursos. Posponer una avería real puede afectar seguridad y continuidad. El gráfico permite convertir distintas duraciones hipotéticas en un ahorro de espera, no reconstruye las horas publicadas por Neoenergia. Para sostener la tesis económica, el coste completo por anomalía confirmada debería bajar sin aumentar revisitas, fallos de detección ni tiempo de interrupción por activo. Si la respuesta mejora pero el coste o la calidad empeoran, la evidencia solo respaldaría una mejora de velocidad. Si se publican cohortes comparables, resultados de campo y costes con el mismo perímetro, la conclusión podría ampliarse.
 
 ## Estados Unidos y la decisión de sustituir
 

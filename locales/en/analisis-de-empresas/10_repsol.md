@@ -2,6 +2,7 @@
 title: 'Repsol and AI: from demand forecasting to an order decision'
 description: How Repsol applies forecasting and optimisation to shop orders, and what the evidence says about human intervention and economic impact.
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Repsol and AI: from demand forecasting to an order decision"
 video_date: 2026-12-21
@@ -53,6 +54,20 @@ The 85% and 14% refer to proposals accepted unchanged and with quantity adjustme
 Unchanged acceptance can save time if the manager quickly checks a suitable proposal. It can also conceal a superficial review. An adjustment may improve the outcome or correct a recurring limitation. Comparing acceptance rates alone would penalise useful adjustments and reward agreement with a proposal even if the product eventually expired.
 
 {{ include_html("snippets/analisis-de-empresas/repsol/pedidos.html", anim_shell="on") }}
+
+## What a manager risks by cutting a fresh food order
+
+Repsol describes a suggested-order system that forecasts demand and optimises products and quantities. A manager can keep the recommendation or adjust it for local conditions. The company reports that 85% of proposals are accepted unchanged and another 14% with quantity adjustments, but it does not publish the denominator or measurement period. [Repsol separates forecasting, proposing and the manager’s decision](https://www.repsol.com/en/energy-move-forward/innovation/artificial-intelligence-service-stations/index.cshtml).
+
+{{ include_html("snippets/analisis-de-empresas/repsol/umbral-operativo.html", anim_shell="on") }}
+
+An acceptance rate does not show whether an order covered demand or left unsold stock. Consider one fresh product and a delivery meant to cover three days. The system hypothetically suggests 32 units. The manager knows about a local condition and considers reducing the order to 24. The chart measures how far each order falls from demand. It does not describe an actual station or a Repsol model output.
+
+If demand ends at 20 units, both orders cover expected sales, although the 32-unit order leaves twelve units and the adjusted order leaves four before accounting for expiry or opening stock. At demand of 30, the suggested order covers sales and leaves two units. The adjustment falls short by six. If demand rises to 40, both orders run out, but ordering 32 covers eight more units than ordering 24. The same adjustment that helps under low demand can hurt service when the peak is absent from the model.
+
+The cost of an error is not symmetrical. Leftover fresh food may become waste. Missing units may mean a lost sale or a customer choosing another product. A comparison needs sales by item and day, opening inventory, deliveries received, expiry dates, observed stock-outs and waste. The manager would need to record why the recommendation changed, so a useful local signal can be distinguished from coincidence.
+
+The test should follow the same product across comparable stations and weeks. Results can be split among proposals accepted, adjusted and rejected, but every group needs a clear denominator and a window long enough to close the sales cycle. Improvement might mean less waste without more stock-outs, or better availability without excess waste. If the acceptance rate changes while those outcomes do not, the evidence cannot establish operational value from suggested ordering.
 
 ## Delivery notes change another part of the work
 

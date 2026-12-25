@@ -4,6 +4,7 @@ seo_title: "Cómo usa Santander la IA en banca"
 description: "Cómo aplica Santander la IA en banca, qué papel cumple Gravity y qué incluye el valor de Data & AI que el grupo atribuye a sus iniciativas."
 lang: es
 date: 2026-12-03
+date_modified: '2026-12-25'
 video: 03_santander-video.mp4
 video_date: 2026-12-04
 video_poster: 03_santander-video.jpg
@@ -140,6 +141,18 @@ Para comparar calidad usaría expedientes correctamente resueltos sobre todos lo
 Con un coste añadido de 24.500 € habría empate. Si bajara a 19.600 €, el coste asistido sería 93.100 €, equivalente a 9,50 € por expediente correcto. El resultado depende de mantener el volumen resuelto y la calidad. Si aumentan las pérdidas por fraude o los recontactos, habría que incorporar esos costes antes de afirmar una mejora económica.
 
 El cálculo incluiría personal, cómputo, integración, mantenimiento, supervisión y resolución de excepciones. Separaría costes comunes de incrementales y comprobaría qué gasto se evita realmente. Para el retorno del banco añadiría ingresos o menores pérdidas atribuibles sin contarlos dos veces como ahorro y provisión. El beneficio observado para el cliente y el valor retenido por el banco pueden distribuirse de forma diferente.
+
+## Del cargo desconocido al cierre de la reclamación
+
+Santander comunica que la IA aplicada a reclamaciones por fraude de tarjeta en Brasil hace el proceso alrededor de un 95 % más rápido, automatiza hasta un 90 % y mantiene una tasa de error inferior al 1 %. [La descripción corporativa del caso brasileño](https://www.santander.com/en/stories/santander-turns-its-ai-first-strategy-into-measurable-impact-and-extends-ai-access-to-all-185000-employees) no define esas unidades ni ofrece una cohorte para replicar el resultado. La pregunta operativa es si menos tiempo produce más reclamaciones correctas, no solo expedientes cerrados deprisa.
+
+{{ include_html("snippets/analisis-de-empresas/santander/umbral-operativo.html", anim_shell="on") }}
+
+Una persona detecta un cargo que no reconoce y aporta información por la aplicación o el canal de atención. El banco debe reunir el registro de pago, clasificar el motivo, revisar la evidencia y comunicar una decisión. La IA podría ordenar documentos o adelantar tareas repetitivas. La publicación no especifica qué paso automatiza el sistema, quién confirma una devolución ni qué clases de fraude están incluidas. Por eso, el 90 % no puede leerse como proporción de reclamaciones resueltas sin revisión humana, y el error inferior al 1 % no equivale por sí solo a una tasa de fraude perdido.
+
+Una prueba sólida asignaría casos elegibles comparables al flujo asistido y al procedimiento habitual, idealmente en paralelo. El registro empezaría al recibir la reclamación e incluiría importe, canal, tipo de fraude, complejidad, decisión inicial, revisión humana, reapertura y pérdida finalmente reconocida. El denominador de calidad sería el total de reclamaciones cerradas en cada grupo. Habría que publicar tanto errores por cada mil casos como el porcentaje reabierto dentro de una ventana común. También mediría minutos de trabajo y tiempo hasta resolución por expediente, con la misma definición para ambos grupos. La comparación debe contabilizar casos excluidos y cambios de mezcla.
+
+El gráfico ilustra cuántos errores aparecerían en mil casos si las tasas hipotéticas fueran distintas. No asigna al banco una tasa base ni transforma su cifra de menos del 1 % en un dato exacto. Si el grupo asistido acelera cierres pero eleva errores, reclamaciones reabiertas o pérdidas no detectadas, la tesis de eficiencia se debilita. Si reduce minutos por reclamación correctamente resuelta, conserva o mejora la calidad en clases de fraude relevantes y el coste incluye supervisión y pérdidas, habría evidencia económica más convincente. La decisión de escalar debería depender de esa combinación, no de automatización aislada.
 
 ## Gobierno y límites de la escala
 

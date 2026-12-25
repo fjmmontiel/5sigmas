@@ -2,6 +2,7 @@
 title: 'Repsol y la IA: de prever la demanda a decidir un pedido'
 description: Cómo Repsol lleva previsión y optimización al pedido de tienda y qué evidencia hay de la intervención humana y del impacto económico.
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Repsol y la IA: de prever la demanda a decidir un pedido"
 video_date: 2026-12-21
@@ -73,6 +74,20 @@ El 85 % y el 14 % se refieren a propuestas aceptadas sin cambios y con ajuste so
 Una aceptación sin cambios puede ahorrar tiempo si el gerente comprueba rápidamente una propuesta adecuada. Puede también ocultar una revisión superficial. Un ajuste puede mejorar el resultado o corregir una limitación que se repite. Comparar únicamente tasas de aceptación penalizaría ajustes útiles y premiaría la coincidencia con una propuesta aunque el producto terminara caducando.
 
 {{ include_html("snippets/analisis-de-empresas/repsol/pedidos.html", anim_shell="on") }}
+
+## Qué arriesga el gerente al recortar un pedido de frescos
+
+Repsol describe un pedido sugerido que estima demanda y optimiza productos y cantidades. El gerente puede conservarlo o ajustarlo ante una circunstancia de la estación. La empresa informa de 85 % de propuestas aceptadas sin cambios y otro 14 % con ajustes de cantidad, pero no publica su denominador ni el periodo de medición. [La explicación de Repsol separa previsión, propuesta y decisión del gerente](https://www.repsol.com/en/energy-move-forward/innovation/artificial-intelligence-service-stations/index.cshtml).
+
+{{ include_html("snippets/analisis-de-empresas/repsol/umbral-operativo.html", anim_shell="on") }}
+
+Una tasa de aceptación no dice si una cantidad cubrió la demanda o dejó producto sin vender. Para verlo, pensemos en un único producto fresco y una entrega que debe cubrir tres días. El sistema propone hipotéticamente 32 unidades. El gerente conoce una circunstancia local y considera reducir el pedido a 24. El gráfico mide cuánto se desvía cada pedido de la demanda. No describe una estación real ni una salida del sistema de Repsol.
+
+Si la demanda termina en 20 unidades, ambos pedidos abastecen las ventas previstas, aunque el pedido de 32 dejaría doce unidades y el ajuste dejaría cuatro antes de considerar caducidad o existencias iniciales. Con una demanda de 30, el pedido sugerido cubre las ventas y deja dos unidades. El ajuste se queda corto en seis. Si la demanda sube a 40, ambos pedidos generan falta de producto, pero pedir 32 cubre ocho unidades más que pedir 24. La misma corrección que ayuda con demanda baja puede empeorar el servicio cuando el pico no llega al modelo.
+
+El coste de equivocarse tampoco es simétrico. Las unidades sobrantes de un alimento fresco pueden convertirse en merma. Las unidades ausentes pueden traducirse en venta perdida o en un cliente que elige otro producto. Para comparar decisiones hacen falta ventas por referencia y día, inventario inicial, entregas efectivas, fecha de caducidad, roturas observadas y desperdicio. El gerente tendría que registrar por qué ajustó la sugerencia para distinguir una señal local útil de una coincidencia.
+
+La prueba debe seguir el mismo producto en estaciones y semanas comparables. Se puede separar el resultado de propuestas aceptadas, ajustadas y rechazadas, pero cada grupo necesita un denominador claro y una ventana hasta que cierre el ciclo de venta. Una mejora sería menos merma sin aumentar faltantes, o más disponibilidad sin exceder el desperdicio. Si solo cambia la tasa de aceptación y no esos resultados, la evidencia no permite atribuir valor operativo al pedido sugerido.
 
 ## El albarán cambia otra parte del trabajo
 

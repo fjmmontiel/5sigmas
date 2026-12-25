@@ -2,6 +2,7 @@
 title: 'CaixaBank: from connected branches to assisted contracting'
 description: How CaixaBank brings AI into product selection and contracting, and what its workflows and data can establish.
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "CaixaBank: from connected branches to assisted contracting"
 video_date: 2026-12-21
@@ -117,6 +118,18 @@ The primary measure would be complete cost per correctly resolved case. I would 
 For an investment decision I would add integration, maintenance, training and quality controls. I would allocate fixed costs over an explicit volume and horizon. If the platform already serves other functions, I would distinguish the incremental cost of expanding the assistant from allocation of shared costs. I would test sensitivity to actual volume, cost per conversation and minutes of human support. Low usage can make each case much more expensive.
 
 The favourable hypothesis would lose support if complete cost did not fall or quality deteriorated. The explanation that only availability grows would lose support if an equivalent comparison showed a sustained net improvement. The bank could publish results by product and deployment phase, with case counts and follow-up windows. A general average without those details would make it hard to distinguish the assistant's improvement from changes in customer mix.
+
+## When to hand a loan application to a specialist
+
+CaixaBank said its contracting agent was already helping app customers who encountered difficulties with a pre-approved consumer loan. It can answer questions and simulate instalments and terms, then refer the customer to a specialist at the contracting stage while transferring the conversation. [The launch announcement](https://www.caixabank.com/es/actualidad/noticias/caixabank-lanza-el-primer-agente-ia-que-acompana-a-los-clientes-en-la-contratacion-de-productos-desde-su-app) describes a digital and human support flow, but does not say how many cases reach each stage or what results they achieve.
+
+{{ include_html("snippets/analisis-de-empresas/caixabank/umbral-operativo.html", anim_shell="on") }}
+
+The decision begins when someone has already started an application and does not understand a condition or wants to try another term. The agent can explain options within the offer and prepare a simulation. If the question requires confirming an individual condition, referral to a specialist preserves a way to resolve it with context. This is not a sale closed by the agent or a credit approval. The announcement does not detail answer boundaries, exact referral rules or what happens when a customer leaves after a simulation.
+
+The first service measure would be the share of eligible applications referred to a person, using all applications that opened the assisted flow as the denominator. That figure helps estimate potential workload, but does not measure success on its own. A referral may be the right response, while no referral could conceal a poorly handled question. The bank would also need to track time to a useful answer, repeat contacts, corrected terms, abandonment, formalisation and complaints. It should compare cases with the usual workflow during the same period, separated by product, channel and type of difficulty. Agent and specialist time belong in the cost.
+
+The chart shows how referral workload would change if a hypothetical share of cases still needed human help after assistance. It does not measure CaixaBank’s operation or recommend reducing referrals at any cost. If handoffs fell while errors, complaints or repeat contacts rose, the apparent relief would shift cost to the customer. If simple questions were resolved correctly and specialists received complete files for complex cases, the service could use human time better. A decision to expand should rely on correct resolution per application started, verified quality and full cost, with contracting measured separately from simulation.
 
 ## What to watch next
 

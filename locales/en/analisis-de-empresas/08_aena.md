@@ -2,6 +2,7 @@
 title: 'Aena: observing the turnaround to make earlier decisions'
 description: "What video analytics can contribute to turnaround coordination and how to measure its economic value for Aena."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Aena: observing the turnaround to make earlier decisions"
 video_date: 2026-12-21
@@ -113,6 +114,22 @@ The financial test would record minutes avoided, cost per minute by participant 
 Two future scenarios could guide that decision. In the first, timestamps arrive in time and allow forecasts that previously lagged to be corrected. The effect recurs across shifts and cost per covered turnaround falls as infrastructure is shared. In the second, timestamps help reconstruct operations, but decisions are made through other channels and additional savings are small. An analytical use might remain for certain stands, subject to its own costs and data requirements.
 
 The available evidence establishes that Aena contracted for a system and reported an initial deployment at three airports. It also places the project within a long-established system of airport coordination and a regulated business. Actual coverage, accuracy in use and the effect on decisions and costs remain to be established. Those figures will determine whether earlier observation improves decisions and how much of that value Aena can capture.
+
+## When a video query changes the turnaround plan
+
+Aena’s [video analytics announcement](https://www.aena.es/doc/detalleprensa/260316-aena-proyecto-analitica-video.pdf#page=1) places the system at Madrid-Barajas, Barcelona-El Prat and Palma, and says it provides real-time information to support operational decisions. It does not report how many event markers arrive in time or change coordination. Counting by eligible turnaround would separate technical availability from usefulness to staff.
+
+{{ include_html("snippets/analisis-de-empresas/aena/umbral-operativo.html", anim_shell="on") }}
+
+The unit of observation would be a turnaround that meets coverage and operating conditions defined before measurement. For each one, the record would capture visible tasks, markers produced, receipt time and the person or team reviewing them. The chain continues with any query to the handling agent or airline, a plan change if one occurred, and the actual completion time. This separates a correct marker that merely documents events from a signal that enables resources to be reassigned or another team to be warned earlier.
+
+The chart holds reviewed queries at eighteen per hundred turnarounds and varies how many change a decision. These figures are illustrative, not results from the three airports. A denominator of one hundred eligible turnarounds helps prevent a rate based only on alerts or the best-covered stands from appearing representative of all traffic. In operation, the report would also need eligible, observed and usable-data turnarounds, since a high share in a small sample can conceal limited coverage.
+
+A changed decision does not mean the aircraft departs earlier. A query may correct a forecast without affecting the schedule, or reveal a delay that can no longer be recovered. The decision metric must connect to an outcome that matters, such as departure-delay minutes per turnaround, and be compared with similar operations using ordinary coordination. Adjustments should account for airline, aircraft type, time of day, weather and congestion. Without that comparator, a quieter season could make the system appear responsible for an improvement caused by lower congestion.
+
+Intervention costs can fall on different parties. Aena may provide cameras and coordination, while the airline or handling provider supplies staff and changes shifts. A full evaluation should record who reviewed the marker, who carried out the action and who received the benefit. If one company’s staff minutes fall while another’s rise, the aggregate result can hide a transfer of cost.
+
+The hypothesis would gain support if additional queries reduced delays in later periods and across several shifts, with stated coverage and no increase in workload or false markers. It would weaken if decisions were already made by radio or markers arrived after the useful window. Aena’s announcement confirms an initial deployment and its coordination objective. Effects on punctuality, cost and value distribution still need measurement.
 
 ## Also in the collection
 

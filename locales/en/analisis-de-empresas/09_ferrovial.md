@@ -2,6 +2,7 @@
 title: "Ferrovial N.V. and the AI that adjusts a toll"
 description: "How Cintra adds a temporary toll adjustment to dynamic pricing and what can be attributed to the models."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Ferrovial N.V. and the AI that adjusts a toll"
 video_date: 2026-12-21
@@ -51,6 +52,20 @@ RTPF adds an adjustment based on those signals. According to Cintra, when it det
 In January 2022 the company said it was using the system on LBJ, NTE and 35W TEXpress. The planned extension to another US concession was an intention at the time. The evidence examined does not establish that all current assets use the model. Nor does it publish activation dates by entry point, software versions or the proportion of transactions subject to an adjustment.
 
 Ferrovial identifies BigML as a Cintra US collaborator since 2018. Their joint page describes sensor and vehicle data, models by gantry and the ability for staff to review data and rerun the workflow. That review capability matters to the cost of maintaining the system. The intervention thresholds, specific authorisations and procedure when an input fails remain undocumented. The return to the base algorithm described by Cintra also does not establish a manual handover for every situation. [Ferrovial and BigML, “Business Problem” and “Key Features”][bigml]
+
+## How many more trips can the lane handle at the target speed?
+
+Cintra’s base algorithm already changes tolls every five minutes and aims to keep managed lanes at least 50 miles per hour. RTPF adds an adjustment when drivers’ choices depart from what the system expects under comparable conditions. Cintra describes it as a temporary intervention on top of the existing algorithm, not as a separate pricing system. [Cintra explains RTPF and its relationship with the base algorithm](https://www.ferrovial.com/blog/es/2022/01/aprendizaje-automatico-asignacion-dinamica-de-precios-en-tiempo-real-cintra/).
+
+{{ include_html("snippets/analisis-de-empresas/ferrovial/umbral-operativo.html", anim_shell="on") }}
+
+To assess that layer, the operator would need to retain every interval in which RTPF intervened, the toll applied and the toll the base rule would have proposed at the same speed, density, time of day and travel-time saving. It would also need to record the external conditions that made driver behaviour appear unusual. The comparison unit would be eligible trips in equivalent intervals, not every transaction on the corridor.
+
+The chart is a teaching example for every thousand eligible drivers. The base rule produces 300 completed trips in all three states. With RTPF, the assumed result is 260, 300 or 340 trips depending on how demand responds to the adjustment. These are hypothetical values, not LBJ, NTE or 35W data. A higher capture rate could help if the extra traffic fits within operating limits. If it pulls in enough traffic to push speed below the target, more trips would not establish better service.
+
+The system can raise or lower the toll. An increase may preserve flow while losing drivers who would otherwise have paid. A decrease may attract trips and bring the lane closer to capacity. In either case, the effect of RTPF needs to be separated from vehicle-classification changes, incidents, weather and general-purpose-lane prices. Cintra’s own account says the system uses environmental variables and seeks to balance capture with performance.
+
+A useful evaluation would alternate comparable periods under the base rule and RTPF, preserve speed obligations and review exceptional interventions. Its denominator would include every eligible interval, including those where the layer left the toll unchanged. Trips, speed and revenue change per interval could then be compared after deducting operating and review costs. If capture improves without harming service and the margin covers those costs, the case strengthens. If the effect disappears after conditions are matched, the base rule is sufficient.
 
 ## Pricing is subject to service limits
 

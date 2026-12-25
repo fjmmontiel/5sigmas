@@ -2,6 +2,7 @@
 title: "Naturgy y la IA que orienta las inspecciones"
 description: "Cómo UFD usa mediciones de red para orientar inspecciones y qué evidencia permite valorar su efecto económico."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Naturgy y la IA que orienta las inspecciones"
 video_date: 2026-12-21
@@ -71,6 +72,20 @@ Pensemos en dos sistemas que comunican el mismo porcentaje de acierto entre las 
 El balance corporativo de 2025 permite ver la escala del trabajo antifraude de UFD. La empresa comunicó más de 46.800 actuaciones, cerca de 13.300 expedientes abiertos y 149 GWh de energía recuperada, un 12 % más que el año anterior. Son resultados del conjunto del plan antifraude. El comunicado no atribuye cada actuación, expediente o GWh a Ariadna Grid. Un expediente abierto requiere seguimiento y no equivale por sí mismo a una detección confirmada del modelo. [Naturgy, balance antifraude de 2025][fraud]
 
 Dividir los expedientes por las actuaciones daría una relación entre dos recuentos generales. No reconstruiría el 95 % ni mediría la sensibilidad. Tampoco bastaría para valorar la energía recuperada en euros de caja para UFD. Habría que conocer los criterios de regularización, los importes efectivamente cobrados y el tratamiento económico de las pérdidas dentro del marco aplicable.
+
+## Del desfase en el contador a la inspección de campo
+
+El caso de UFD y E.DSO describe una señal concreta antes de enviar una inspección. El sistema estima energía consumida por contador con datos de sensores de alimentador y lecturas individuales. Divide esa estimación por la energía registrada. Una ratio superior a uno dispara una alerta de posible derivación. [El caso técnico explica la ratio y el umbral de alerta en la página 2](https://www.edsoforsmartgrids.eu/content/uploads/2025/06/17.-e.dso-success-cases_ufd_fraud_detection-v1.0.pdf).
+
+{{ include_html("snippets/analisis-de-empresas/naturgy/umbral-operativo.html", anim_shell="on") }}
+
+La regla puede orientar una visita, pero no confirma por sí sola una manipulación. El gráfico usa un periodo horario y un contador ilustrativos. Con cuatro kilovatios hora registrados, una estimación de cuatro produce una ratio de 1. Si la red estima 4,4, la ratio pasa a 1,1 y se activa la alerta descrita. Una estimación de seis da 1,5. Esos valores enseñan la operación matemática y no son lecturas de UFD.
+
+La medida depende de dos cantidades comparables y de que los datos cubran el mismo intervalo. Si el sensor de alimentador agrega más de 150 suministros, cambios de topología, pérdidas técnicas o lecturas incompletas pueden afectar la distribución estimada entre contadores. El propio caso describe que el algoritmo calcula ratios individuales a partir de esa integración. La publicación no ofrece tasas de falsas alertas por tipo de instalación ni explica cómo maneja huecos de datos.
+
+El siguiente paso sigue siendo físico. Una visita puede confirmar una derivación, descartar la alerta o descubrir otra incidencia del contador. Para evaluar la selección se necesita enlazar cada alerta con la inspección y su resolución, incluida la energía no registrada estimada y finalmente regularizada. El coste incluye desplazamiento, revisión y seguimiento. Un umbral más sensible podría elevar las alertas y el trabajo de campo sin que aumenten los fraudes confirmados.
+
+El 95 % comunicado no permite sustituir ese registro. Sin conocer qué casos entran en el cálculo y cuál es su denominador, no se puede traducirlo a probabilidad de fraude tras una alerta ni a porcentaje de fraudes encontrados. Una auditoría debería revisar una muestra de alertas y otra de contadores sin alerta, en el mismo periodo y con un protocolo común. La decisión de ampliar dependería de confirmaciones por visita, casos omitidos, energía regularizada y coste total por resultado. Una ratio alta sirve para priorizar una comprobación, no para cerrar el expediente.
 
 ## Cuánto cuesta un hallazgo adicional
 

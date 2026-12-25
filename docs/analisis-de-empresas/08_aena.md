@@ -2,6 +2,7 @@
 title: 'Aena: observar la escala para decidir antes'
 description: "Qué puede aportar la analítica de vídeo a la coordinación de escalas y cómo medir su valor económico para Aena."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Aena: observar la escala para decidir antes"
 video_date: 2026-12-21
@@ -133,6 +134,22 @@ La prueba financiera registraría minutos evitados, coste por minuto según el p
 Dos escenarios futuros ayudarían a orientar esa decisión. En el primero, las marcas llegan a tiempo y permiten corregir previsiones que antes se actualizaban tarde. El efecto se reproduce en distintos turnos y el coste por escala cubierta cae al compartir infraestructura. En el segundo, las marcas resultan útiles para reconstruir operaciones, pero las decisiones se toman por otros canales y el ahorro adicional es pequeño. En ese caso podría subsistir un uso analítico para determinados puestos, sujeto a sus propios costes y requisitos de datos.
 
 La evidencia disponible permite afirmar que Aena contrató un sistema y comunicó una primera implantación en tres aeropuertos. También permite situar el proyecto dentro de una coordinación aeroportuaria con años de recorrido y de un negocio sujeto a regulación. Quedan por conocer la cobertura real, la precisión en uso y el efecto sobre decisiones y costes. Esas cifras determinarán si observar antes permite decidir mejor y cuánto de ese valor puede capturar Aena.
+
+## Cuándo una consulta de vídeo cambia el plan de escala
+
+La [nota de Aena sobre analítica de vídeo](https://www.aena.es/doc/detalleprensa/260316-aena-proyecto-analitica-video.pdf#page=1) sitúa el sistema en Madrid-Barajas, Barcelona-El Prat y Palma, y afirma que ofrece información en tiempo real para apoyar decisiones operativas. No publica cuántas marcas llegan a tiempo ni cuántas alteran una coordinación. Un recuento por escala elegible separaría disponibilidad técnica de utilidad para el personal.
+
+{{ include_html("snippets/analisis-de-empresas/aena/umbral-operativo.html", anim_shell="on") }}
+
+La unidad de seguimiento sería una escala que reúne las condiciones de cobertura y operación fijadas antes de medir. Para cada una se registrarían las tareas visibles, las marcas emitidas, la hora de recepción y la persona o equipo que las revisó. La cadena continúa con la consulta al agente de handling o a la aerolínea, el cambio de plan si lo hubo y la hora real de finalización. Así se distingue una marca correcta que solo documenta lo ocurrido de una señal que permite reasignar recursos o avisar antes a otro equipo.
+
+La gráfica fija en dieciocho las consultas revisadas por cada cien escalas y varía cuántas cambian una decisión. Estos números son didácticos, no resultados de los tres aeropuertos. El denominador de cien escalas ayuda a evitar que una tasa basada solo en alertas o en las posiciones mejor cubiertas parezca representativa de todo el tráfico. En producción habría que informar además de escalas elegibles, observadas y con datos utilizables, porque una proporción alta dentro de una muestra pequeña puede ocultar cobertura limitada.
+
+Cambiar una decisión tampoco significa que la salida del avión se adelante. Una consulta puede corregir una previsión sin afectar al horario, o revelar una demora que ya no se puede recuperar. La métrica de decisión debe enlazarse con el resultado que importa, como minutos de demora de salida por escala, y compararse con operaciones similares que mantienen la coordinación ordinaria. Conviene ajustar por compañía, tipo de aeronave, franja horaria, meteorología y saturación. Sin ese comparador, una temporada tranquila puede atribuir al sistema una mejora causada por menor congestión.
+
+El coste de una intervención puede repartirse entre actores. Aena puede aportar cámaras y coordinación, mientras que la aerolínea o el proveedor de asistencia asume personal y cambios de turno. Una evaluación completa debe registrar quién consultó la marca, quién ejecutó la acción y quién recibió el beneficio. Si solo disminuyen minutos de trabajo de una empresa pero suben los de otra, el resultado agregado puede ocultar un traslado de coste.
+
+La hipótesis tendría más respaldo si las consultas adicionales redujeran demoras en periodos posteriores y en varios turnos, con cobertura declarada y sin aumentar trabajo o falsas marcas. Se debilitaría si las decisiones ya se tomaban por radio o si las marcas llegaban después de la ventana útil. La comunicación de Aena confirma una primera implantación y su objetivo de coordinación. El efecto sobre puntualidad, coste y reparto de valor sigue pendiente de medición.
 
 ## También en la colección
 
