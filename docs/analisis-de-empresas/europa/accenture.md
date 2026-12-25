@@ -4,7 +4,7 @@ seo_title: Accenture y la IA · Cuánto tiempo ahorra preparar una oferta
 description: Qué significa el 50 % más de productividad que comunica Accenture al redactar borradores y cómo comprobar si el ahorro llega a la firma del contrato.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -65,6 +65,12 @@ En ninguno de esos desgloses aparece una línea que aísle el coste de responder
 
 **Mi interpretación.** La parte más interesante de esta cuenta se encuentra en la frontera entre ventas y prestación del servicio. Una hora que el comercial recupera puede convertirse en dos horas de un arquitecto que tiene que reconstruir el fundamento de una promesa. Si el error llega al contrato, la corrección pasa al equipo que prestará el servicio. Cada responsable puede mostrar una evolución razonable de su presupuesto y dejar sin explicar qué ocurrió con aquella oferta.
 
+### Qué oferta quedó fuera del calendario
+
+El tiempo liberado también puede cambiar la selección de concursos. Un equipo suele reservar el trabajo más costoso para las oportunidades que considera viables. Si redactar una primera versión se abarata, puede volver a estudiar clientes que antes descartaba por falta de capacidad. La tasa de éxito del conjunto podría caer y el número de contratos rentables aumentar. Pediría la lista de invitaciones recibidas antes de que nadie decida responder, incluidas las que quedaron sin propuesta.
+
+Para seguir esa selección, guardaría el motivo del descarte y la previsión de margen anotada al decidir participar. Una invitación rechazada porque exige una presencia local que la empresa no tiene difícilmente se recuperará redactando más deprisa. Otra que llegó a dos días del cierre puede convertirse en una oportunidad real si las referencias están listas. La proporción de estos dos tipos de invitación ayuda a estimar cuánta actividad comercial adicional admite el ahorro de horas.
+
 ## Antes de generar texto, elegir de qué contrato aprender
 
 Accenture cuenta que consolidó varias instalaciones de Salesforce en una plataforma común de gestión de clientes. También reunió los equipos que preparaban propuestas. En esa estructura automatizó tareas como la elaboración de actas y normalizó las reuniones en las que se decide si una oportunidad sigue adelante. Comunica una mejora de productividad superior al 35 % para ese conjunto de tareas. Reserva la cifra del 50 % para un trabajo concreto con IA generativa, la primera respuesta al pliego. [Accenture, secuencia de la transformación comercial](https://www.accenture.com/en/case-studies/about/sales-transformation).
@@ -72,6 +78,26 @@ Accenture cuenta que consolidó varias instalaciones de Salesforce en una plataf
 Son mejoras sobre actividades con bases distintas. Para sumar su efecto sobre una licitación necesitaríamos saber cuánto tiempo exigía cada una, cuántas ofertas pasaban por ellas y si la automatización modificó el volumen de trabajo que recibía la siguiente persona. Una reunión más corta puede liberar a cinco especialistas a la vez. Un acta redactada en segundos puede seguir pendiente de la misma aprobación.
 
 La plataforma común añade una posibilidad más valiosa para el caso del certificado. Si el equipo conserva el centro, la fecha de caducidad y los servicios incluidos en cada prueba, puede recuperar la evidencia correcta antes de redactar. Una respuesta aprobada para el cliente anterior ayuda a encontrar qué buscar. Para garantizar la cobertura del tercer centro hace falta un documento vigente que lo incluya. Esta es una propuesta de control para el ejemplo, no una descripción del sistema interno de Accenture.
+
+## El contrato que no puede viajar con el ejemplo
+
+El martes por la mañana el equipo encuentra una propuesta antigua que responde casi palabra por palabra al nuevo pliego. El cliente anterior tenía diez centros y exigía atención en tres idiomas. El nuevo tiene ocho y necesita los mismos idiomas. El asistente recupera la tabla de horarios, una descripción de la transición y el nombre de quien dirigió la entrega. En apariencia, el redactor solo tiene que ajustar el número de centros. Cada una de esas tres piezas exige una comprobación distinta.
+
+La [entrevista de Salesforce sobre las pruebas internas en Accenture](https://www.salesforce.com/customer-stories/accenture-rajendra-prasad-and-sara-porter-interview/?bc=OTH) describe asistencia a los vendedores a lo largo de la oportunidad comercial, desde la solicitud de propuesta hasta las interacciones con el cliente. Por su parte, [Accenture ofrece proyectos de Agentforce](https://www.accenture.com/en/edge/services/ai-data-automation/ai-agentic-platform/agentforce) con procesos de varios pasos. La perspectiva de proveedor y la experiencia como usuario ayudan a entender dos negocios distintos. Un ahorro de horas en la preparación de una oferta propia y una implantación que factura a un tercero aparecerían en lugares diferentes de sus cuentas.
+
+La [documentación de Einstein Trust Layer](https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_arch.htm&language=en_US&type=5) permite investigar cómo llega la información de la empresa a una consulta. Antes de dar por hecho qué comprobaciones se hacen en una oferta concreta pediría la configuración utilizada. Salesforce señala en sus [consideraciones para agentes de servicio](https://help.salesforce.com/s/articleView?id=service.service_agent_ethics.htm&language=en_US&type=5) que hay que comprobar qué funciones están disponibles y activadas. Ese documento trata otro tipo de agente. Sirve de advertencia frente a la tentación de dar por implantado todo lo que aparece en el catálogo.
+
+Un vendedor puede consultar el contrato anterior porque participó en su ejecución y seguir necesitando autorización para identificar al cliente en una nueva propuesta. Para estudiar el primer borrador marcaría qué afirmaciones describen una capacidad general del equipo y cuáles revelan un resultado de un tercero. La frase «atendemos en tres idiomas» se puede contrastar con la plantilla disponible. La frase «redujimos la espera de este cliente un 40 %» necesita además la medición de origen y una decisión sobre su uso externo.
+
+Al volver al horario aparece un problema menos visible. Los diez centros antiguos podían encontrarse en una franja horaria y los ocho nuevos repartirse entre tres. Copiar el turno de trabajo anterior mantendría la cobertura aparente en cada idioma y podría dejar sin atender el comienzo de la mañana en una región. La comparación útil transforma los horarios locales en horas que tiene que cubrir simultáneamente el equipo de entrega. Es una cuenta que el responsable de personal puede revisar antes de prometer un precio.
+
+El nombre del director del proyecto exige una tercera consulta. La persona que entregó con éxito el contrato anterior puede estar comprometida con otro cliente hasta diciembre. Conservar su experiencia como referencia y reservar su tiempo para una fecha futura son decisiones diferentes. Guardaría la fecha de confirmación de disponibilidad al lado de cada perfil propuesto y repetiría la comprobación si el comprador retrasa el comienzo. El coste puede cambiar aunque ninguna palabra del pliego se haya modificado.
+
+### La revisión que detiene la entrega
+
+Mediría cuánto tiempo pasa el documento en manos de cada revisor y cuánto pasa esperando. Si asistencia jurídica, operaciones y finanzas trabajan al mismo tiempo, adelantar dos horas la revisión financiera no adelanta el envío cuando operaciones aún tiene pendiente el horario. En cambio, entregar el martes una lista fiable de excepciones puede permitir que la única persona disponible el miércoles responda antes de ausentarse. Una hora de antelación puede valer más que varias horas de redacción ahorradas el jueves.
+
+La [descripción de la transformación comercial de Accenture](https://www.accenture.com/en/case-studies/about/sales-transformation) permite identificar el punto donde el equipo comunica una mejora en las propuestas preparadas con IA. Para saber quién obtiene el beneficio, pediría los comentarios de revisión que desaparecieron, los que hubo que añadir y la fecha de entrega que vio el comprador. Si el primer borrador llega antes y el último conserva las mismas correcciones de horario y personal, la siguiente inversión podría ir a actualizar la información de capacidad.
 
 ## Dos maneras de medir el 50 %
 
@@ -96,6 +122,24 @@ Ese «hasta» importa. Con la información publicada sería aventurado multiplic
 En la licitación del martes distinguiría tres permisos. Localizar el certificado deja al comercial una prueba que puede leer. Incorporarlo al anexo exige comprobar que cubre el servicio y que se puede compartir con ese cliente. Marcar el requisito como cumplido puede retirar una alerta a la persona que aprueba la oferta. Para ese último paso pediría un registro del documento, el alcance, la vigencia y la persona que acepta la excepción si falta algo.
 
 {{ include_html("snippets/analisis-de-empresas/europa/accenture/centros.html", anim_shell="on") }}
+
+## De la propuesta ganada al primer mes facturable
+
+En el [informe trimestral de mayo de 2026](https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/acn-5-31-2026-10-q.pdf#page=28), Accenture explica que las nuevas contrataciones incluyen acuerdos nuevos, renovaciones, ampliaciones y cambios de contratos vigentes. También pueden incorporar contratos procedentes de adquisiciones. El vendedor que añade una región a un servicio de cinco años puede generar contratación adicional sin conseguir un nuevo cliente. El importe registrado tampoco identifica qué parte se debe a una herramienta de redacción.
+
+El documento distingue además la conversión a ingresos de los servicios gestionados y la consultoría. Un encargo plurianual suele convertirse a un ritmo más lento. Compararía por separado las propuestas ganadas en cada tipo de servicio y seguiría los primeros meses de actividad. Una campaña comercial que cierre más contratos largos puede mejorar la contratación total y tardar varios trimestres en mostrar todo su efecto en los ingresos. El periodo de observación cambia la lectura del mismo grupo de ofertas.
+
+La [memoria del ejercicio 2025](https://www.sec.gov/ixviewer/ix.html?doc=%2FArchives%2Fedgar%2Fdata%2F1467373%2F000146737325000217%2Facn-20250831.htm) identifica la capacidad de contratar, formar y retener a profesionales con las competencias necesarias entre los factores que afectan al negocio. Es una restricción especialmente interesante cuando varios vendedores preparan ofertas a partir del mismo caso de éxito. Cada uno puede dar por disponible al mismo especialista sin saber que otro equipo también ha contado con él. El problema se hace visible precisamente cuando ambos ganan.
+
+Para ver el efecto, imaginemos una pequeña unidad que puede iniciar cuatro proyectos al trimestre. Cada uno deja 30.000 euros de contribución después de los costes variables de entrega con personal propio. Preparar cuatro ofertas adicionales cuesta 12.000 euros en conjunto entre revisiones, reuniones y uso de herramientas. Se ganan dos. Si todavía hay dos huecos, esos contratos dejan 60.000 euros y quedan 48.000 después del esfuerzo comercial adicional.
+
+Supongamos ahora que cubrir cada proyecto fuera de la capacidad disponible exige 27.000 euros adicionales en apoyo externo. El margen de ese proyecto baja a 3.000 euros. Si las dos plazas están ocupadas, las dos ventas ganadas dejan 6.000 euros antes de descontar la preparación. El resultado incremental termina en una pérdida de 6.000. He mantenido constantes la tasa de éxito, el precio y el contenido de la oferta para aislar el efecto de la disponibilidad.
+
+{{ include_html("snippets/analisis-de-empresas/europa/accenture/decision.html", anim_shell="on") }}
+
+La alternativa de aplazar el arranque merece una cuenta propia. Preguntaría al cliente cuánto puede esperar y qué hitos deben mantenerse. Si el equipo inicia el trabajo el mes siguiente con personal propio, parte del margen puede recuperarse a costa de retrasar cobros. Si el comprador acorta el periodo de transición para conservar la entrega final, quizá sean necesarias semanas de trabajo simultáneo de dos equipos. La fecha de firma no distingue esos recorridos.
+
+Para cerrar la prueba enlazaría propuesta, contrato y primer parte de trabajo. Tomaría el equipo y las tarifas estimadas el martes, las comprometidas el viernes y las que realmente llegaron al proyecto. Una desviación puntual puede explicarse por una baja o un cambio solicitado por el comprador. Una serie de propuestas que subestima sistemáticamente la necesidad de apoyo externo apuntaría a una regla comercial que convendría revisar antes de aumentar el volumen de ofertas.
 
 ## La prueba al entregar el proyecto
 

@@ -4,7 +4,7 @@ seo_title: GSK · How AI helps researchers choose whom to compare
 description: GSK used machine learning in Zoster 122. What 25 million years of observation mean and how the choice of a comparison group shapes the result.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -38,6 +38,16 @@ At constant exchange rates, specialty medicines sales grew 17%, vaccines 2% and 
 
 The company’s role also matters when reading the study. GSK supported the work, took part in its conduct and analysis and covered the cost of publication. Several authors disclosed equity holdings in the company. The full declaration appears at the end of the [Nature Medicine paper](https://www.nature.com/articles/s41591-025-03972-5). In assessing how well the result holds up, I would give particular weight to a replication using independent data.
 
+## What the Shingrix indication covers
+
+An investor seeing dementia discussed alongside Shingrix sales might jump straight to the number of additional people who could receive the vaccine. A research decision stands between those questions. Even if another database reproduced the statistical association, researchers would still need to establish what explains it, in which population it occurs and whether the particular formulation GSK sells has a bearing on the result.
+
+The [European Medicines Agency’s product overview](https://www.ema.europa.eu/en/medicines/human/EPAR/shingrix) identifies prevention of shingles and postherpetic neuralgia. The [US prescribing information](https://www.fda.gov/media/108597/download#page=3) describes the indication for preventing shingles. The [CDC recommendations](https://www.cdc.gov/shingles/hcp/vaccine-considerations/) address vaccination against that disease and its complications. None of these documents presents Shingrix as an approved intervention for preventing dementia. I would keep that hypothesis outside a sales estimate based on current indications.
+
+A sponsor can still learn something useful about where to invest in research. Imagine two candidate studies with the same budget. One would estimate the association again using more records from the same healthcare system. The other would collect information on prior cognitive function missing from those records. If the main uncertainty is who comes forward for vaccination, the second option may be more informative despite enrolling fewer participants. Database size and the value of the next observation answer different questions.
+
+The same caution applies to the AI budget. The annual report identifies the product and the research. To cost the analysis I would separate data access, time spent defining clinical variables, probability estimation and review of results. A pharmaceutical company’s overall research expenditure cannot tell us what this model cost to train or which alternative study the business might have funded with that amount.
+
 ## What 25 million years measure
 
 GSK’s annual report describes more than 25 million patient-years of observation in Zoster 122. The unit adds up the time during which people are observed. Ten people followed for one year contribute as many patient-years as one person followed for ten. The first set offers ten different starting points. Only the second can tell us what was recorded nine years after that starting point. [GSK’s 2025 annual report, printed page 31](https://www.gsk.com/media/0t2lqb2w/2025-annual-report-on-form-20-f.pdf#page=37).
@@ -58,6 +68,32 @@ For each person in one group, researchers looked for a near neighbour in the oth
 
 A narrow window keeps distant pairs out, although it can also leave people with unusual profiles without a match. To judge the comparison I would request two tables. The first would show how many people were left out and what characteristics they had. The second would show the differences between groups before and after matching. The authors publish balance charts and also check what happens when they give records different weights as an alternative to matching. [Sensitivity analyses and extended data](https://pmc.ncbi.nlm.nih.gov/articles/PMC12705433/).
 
+## When the count of diagnoses begins
+
+A file could have two rows for one person, one for each dose. On the first date nobody yet knows whether the second row will ever appear. If the analyst requires both rows for membership of a group and then turns the clock back to the first, future information is being used to classify part of the past. Improving the accuracy of the matching algorithm alone cannot change the order of those events.
+
+To test unapproved hypotheses using routine clinical records, [the BMJ emulation guide](https://www.bmj.com/lookup/doi/10.1136/bmj-2022-071108) outlines how researchers can emulate a randomized target trial rigorously. Study teams must specify eligibility criteria, treatment strategies compatible with observed patient data, outcomes defined through validated diagnostic codes, and clear censoring rules. Above all, time zero must align three exact moments at baseline, when eligibility criteria are met, treatment strategies are assigned, and study outcomes begin to be counted, continuing until outcome, censoring, death, competing events, or administrative follow-up end.
+
+Consider two hypothetical records starting on the same Monday. One person returns months later and completes the course. The other moves away and disappears from the database. Belonging to the group that completed the course required remaining observable. Crediting that group with all the time since Monday can give it a built-in advantage. This example identifies a risk worth checking in a protocol. It does not establish that the GSK study made that error.
+
+Moving the starting date to the second dose does not resolve every question either. It allows a study of subsequent events among those who reached that point. It excludes people who began but never completed the process. A comparison with another vaccine would require an equivalent date and comparable requirements for prior follow-up in the second group. The distinction between one or more doses and two or more doses is particularly important in the [published analysis labels](https://www.nature.com/articles/s41591-025-03972-5.pdf#page=16).
+
+Another way to lose cases is to count only diagnoses recorded during visits within the same network. A person who switches healthcare providers can continue to receive care while ceasing to generate data for the investigator. For each group I would request the proportion still observed each year, known reasons for leaving and available dates of death. A missing entry can mean either that no diagnosis occurred or that the opportunity to observe it disappeared.
+
+Frequency of contact adds a separate difficulty. If one person attends every three months and another only when something serious happens, similar cognitive changes might be recorded earlier in the first person. Matching on prior visits helps describe that difference. To see whether it persists I would compare subsequent contacts too, specifying whether they describe surveillance or enter an adjustment of the result. A later visit may itself be related to the outcome.
+
+### Who drops out when the matching tolerance changes
+
+A simple calculation illustrates the cost of insisting on very similar pairs. Imagine a thousand people in one group and enough candidates in the other. With a wide tolerance, nine hundred find a match. Tightening it leaves six hundred. Before celebrating how alike the groups now look, I would ask for a table describing the three hundred people just dropped. If they were older, had fewer recorded visits or more prior illnesses, the new estimate would concern a population with different needs.
+
+Suppose there are twelve fewer diagnoses in the first group among the six hundred retained pairs and six more among the three hundred discarded ones. In the wider sample the descriptive difference is six in nine hundred, about 6.7 per thousand. In the narrower one it is twelve in six hundred, or twenty per thousand. These are invented figures with equal follow-up within each pair. The second difference is three times the first without a single diagnosis changing. Only the inclusion boundary has moved.
+
+A useful test would show which characteristics reached balance and where in the distribution comparable candidates were scarce. Two groups can have the same mean age when one clusters at the extremes and the other around the average. Plotting the full distribution reveals that case. I would request a similar breakdown for consultation frequency and years spent contributing records to the system.
+
+If researchers try several methods for estimating vaccination probability, I would defer comparing diagnoses until after selecting the method. Letting the most favourable result decide which algorithm survives introduces another round of selection, this time among analyses. Prespecified criteria could cover balance, the number of people still represented and stability across centres. Publishing the rejected alternatives would show whether a reasonable design choice changes what the finding means for the business.
+
+Those choices also determine whether the model travels well to another health system. An empty field may mean a person never received an intervention or that they received it at a practice that does not share records. Before applying the same rules in another country I would check how each variable enters the record and which information is missing by design. A database with more rows can contain less useful information on some of the very variables that make two people comparable.
+
 ## Why choose another vaccine as a reference?
 
 Someone who goes for a vaccination may share habits with other vaccine recipients that are difficult to reconstruct from a health record. One comparison used recipients of PPSV23, a pneumococcal vaccine, as the reference group. People in both groups had made a decision to get vaccinated. They could still differ in their reasons, prior illnesses or access to care.
@@ -67,6 +103,28 @@ At three years, the paper reports a 27% lower risk of a dementia diagnosis among
 {{ include_html("snippets/analisis-de-empresas/europa/gsk/riesgo.html", anim_shell="on") }}
 
 The chart uses fictional baselines to explain the percentage. If a reference group recorded 100 diagnoses per 10,000 people, a relative difference of 27% would amount to 27 diagnoses per 10,000. At a starting value of 200 it would amount to 54. Translating a relative difference into an absolute quantity requires the reference risk and the period it covers. Neither of the two baselines in this example represents the incidence observed in the paper.
+
+## The week that separated two groups in Wales
+
+In the [Welsh natural experiment published in Nature](https://www.nature.com/articles/s41586-025-08800-x), access depended on whether someone was born before 2 September 1933 or on or after that date. Among people a week either side of the threshold, the proportion receiving the vaccine jumped from 0.01% to 47.2%. That is an unusually large change in uptake among people of almost the same age. The Welsh programme used a live attenuated vaccine, a crucial distinction when assessing the research from GSK’s perspective.
+
+The authors estimated that receipt of the vaccine reduced the probability of a new dementia diagnosis over seven years by 3.5 percentage points, with a 95% confidence interval of 0.6 to 7.1 points. The estimate depends on the assumptions of that design and the population close to the threshold. The 27% relative figure in the US comparison concerned a different vaccine, follow-up period and reference group. Subtracting the two figures would have no meaningful interpretation.
+
+There are two possible effects even within the Welsh design. One can ask what changed when access was offered to people who met the rule. One can also try to estimate the effect of vaccination among those who received it because the rule changed their opportunity to do so. Since some eligible people remained unvaccinated, the two questions use different denominators.
+
+Set the study figures aside to see the arithmetic. Suppose two groups of 10,000 people differ by 40 recorded diagnoses and 4,000 vaccinations. The first ratio is four fewer diagnoses per thousand people offered access. The second is ten per thousand additional vaccinations. The chart holds the difference of 40 diagnoses fixed and varies the increase in participation. This is a sensitivity exercise with invented figures.
+
+{{ include_html("snippets/analisis-de-empresas/europa/gsk/decision.html", anim_shell="on") }}
+
+The division needs a causal justification. If crossing the threshold also changes another benefit that influences diagnosis, the entire observed jump might enter the numerator attributed to vaccination. I would check for other programmes using the same date, differences in prior healthcare use and results at nearby dates with no eligibility change. A small change in uptake makes the ratio particularly sensitive to any residual imbalance.
+
+### A replication that could change the interpretation
+
+A [study using Kaiser Permanente data](https://www.nature.com/articles/s41467-026-69289-0) shows why comparator choice still matters even when both groups received vaccines. Before weighting, the authors describe differences between recipients of the recombinant vaccine and Tdap in preventive care, visits and length of membership, among other characteristics. These features help explain why some people leave more detailed records than others.
+
+The [methodological discussion about the AS01 adjuvant](https://www.nature.com/articles/s41541-025-01309-4) adds another caution. Finding an association in people who received a product with several components cannot identify which component might account for it. To direct investment towards a specific biological mechanism I would want a comparison able to distinguish that mechanism from preventive behaviour and effects shared by different formulations. A model that predicts vaccine uptake exceptionally well can leave that question entirely open.
+
+For an independent replication I would specify the primary comparison, qualifying diagnoses and handling of loss to follow-up before examining the results. I would then request a table following everyone eligible through the final analysis, with a reason for each exclusion. That table would show whether apparent precision came at the price of leaving out the very people who had most difficulty attending appointments.
 
 ## Putting an impossible date to work
 

@@ -4,7 +4,7 @@ seo_title: Intesa Sanpaolo · Qué llamadas debería transferir la IA
 description: El banco quiere automatizar más del 80 % de las solicitudes de su oficina digital en 2029. Cómo medir si los clientes tienen que volver a llamar.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -69,6 +69,34 @@ El indicador que Intesa utiliza para su objetivo de automatización completa se 
 
 A medida que la oficina digital absorba llamadas dirigidas antes a las sucursales, puede cambiar la composición de las solicitudes. Si entran muchas consultas sencillas sobre el estado de un documento, la tasa de automatización agregada puede subir aunque la resolución de cada tipo de consulta permanezca igual. Si entran más operaciones que necesitan un especialista, puede ocurrir lo contrario.
 
+## Quién sabe si la firma sigue en pie
+
+La primera barrera aparece en la puerta de entrada digital. Según [el comunicado de diciembre de 2023](https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/newsroom/comunicati-stampa-en/2023/12/CS%20EN%20Premio%20Qorus%20Accenture%20Banking%20Innovation%20Awards.pdf#page=1), Intesa Sanpaolo desarrolló al asistente virtual Ellis junto a Google y su área de datos e inteligencia artificial para responder en lenguaje natural las veinticuatro horas sobre más de mil temas y veinte tareas, transfiriendo al gestor digital casos complejos como valores o movimientos sospechosos. Aunque [la guía de la oficina digital](https://www.intesasanpaolo.com/it/common/landing/filiale-digitale-guida.html) confirma esa disponibilidad continua junto a gestores humanos, ningún documento acredita que Ellis consulte tasaciones hipotecarias ni adelante decisiones de crédito.
+
+La [página de contacto de Intesa Sanpaolo](https://www.intesasanpaolo.com/it/common/parla-con-noi.html) distingue la ayuda telefónica y la posibilidad de concertar una cita. Para nuestra clienta, recibir una respuesta a las diez de la noche tiene un valor incluso si el especialista está fuera de horario. Puede saber qué documento debe localizar para mañana. El ahorro depende de que esa información siga siendo válida cuando la oficina abra el expediente y de que la persona que lo reciba pueda continuar en el punto en que se quedó la llamada.
+
+La [guía hipotecaria del Banco de Italia](https://www.bancaditalia.it/compiti/vigilanza/normativa/archivio-norme/disposizioni/trasparenza_operazioni/3_guide/mutuo/GuidaMutuo_WEB.pdf#page=13) permite situar el informe técnico y la documentación notarial dentro del proceso. Un expediente puede tener una valoración terminada y seguir pendiente de una aclaración sobre la finca. En una consulta sobre fechas, el dato útil sería entonces qué comprobación está pendiente y quién espera una respuesta de quién. La fecha de recepción del informe por sí sola puede ser exacta e insuficiente.
+
+El valor de la tasación tampoco determina por sí solo cuánto dinero prestará la entidad. En [la sección hipotecaria digital](https://www.intesasanpaolo.com/it/common/landing/filiale-digitale-guida.html), Intesa Sanpaolo detalla que el importe máximo de compra se calcula como porcentaje de la cifra menor entre el precio del contrato preliminar y el valor de mercado fijado por la tasación, tras confirmar la solicitud con firma electrónica. A su vez, [el portal educativo del Banco de Italia](https://economiapertutti.bancaditalia.it/aree-tematiche/prestiti/mutuo-ipotecario/index.html?com.dotmarketing.htmlpage.language=1) aclara que la tasación protege al prestamista frente a impagos futuros junto al análisis de solvencia, edad, cotitulares y avalistas.
+
+Para construir una prueba utilizaría dos expedientes ficticios con la misma hora de entrada de la tasación. En uno el documento corresponde a la vivienda prevista y el especialista ya ha validado su contenido. En el otro aparece una referencia distinta a la del contrato. Si el asistente recibe únicamente la marca de recepción, las dos consultas son indistinguibles para él. Una respuesta más larga o un modelo de mayor tamaño tendrían el mismo problema de información.
+
+Para aislar el fallo añadiría después el estado de validación a ambos casos y repetiría las preguntas sin cambiar una palabra. Si la respuesta mejora, el equipo tiene una pista sobre el dato que faltaba. Si el sistema sigue confirmando la firma ante la discrepancia, revisaría los criterios con que interpreta la intención de la persona. El resultado orienta una decisión de inversión entre mejorar la conexión con la oficina y revisar el comportamiento del asistente.
+
+En la prueba también separaría lo que el banco conoce de lo que puede comunicar a la persona que llama. Una solicitud con dos titulares y un teléfono compartido sirve para examinar esa diferencia. El sistema podría acertar el estado interno y equivocarse al elegir qué detalle ofrecer antes de identificar al interlocutor. Un revisor que solo vea el texto final perderá la parte del caso que explica por qué una respuesta más breve era preferible.
+
+## Qué se entrega al pasar la conversación
+
+En Estados Unidos, el [análisis del CFPB sobre asistentes bancarios](https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/) recoge quejas de clientes atrapados en conversaciones repetitivas. La diferencia de mercado impide inferir de esas quejas la frecuencia del problema en Italia. Sí permiten preparar una prueba concreta para el banco italiano. Tras una respuesta que repite el estado del documento, la clienta explica que ya lo sabe y que quiere hablar con quien puede confirmar la fecha. Seguiría lo que ocurre en el turno siguiente.
+
+Consideraría tres posibles salidas. En una la clienta habla con el especialista. En otra acepta que la llamen dentro de una franja concreta. En la tercera recibe un número al que debe volver a llamar por su cuenta. Las tres pueden quedar etiquetadas como derivación. En la última el banco ha devuelto a la persona el trabajo de encontrar a alguien disponible y quizá tenga que pedirle de nuevo que explique el caso.
+
+La [Autoridad Bancaria Europea](https://eba.europa.eu/publications-and-media/publications/special-topic-artificial-intelligence) identifica usos de IA de propósito general en atención y cuestiones de responsabilidad cuando interviene en la relación con el cliente. Para evaluar el traspaso pediría al empleado que recibe la consulta que señale el último dato confirmado, la duda pendiente y la promesa que oyó la clienta. Si el resumen conserva el nombre del producto y omite la fecha que preocupa a la familia, puede ser lingüísticamente impecable y hacer necesaria otra ronda de preguntas.
+
+Una queja merece seguimiento propio. La [guía de reclamaciones de la EBA](https://www.eba.europa.eu/activities/information-consumers/how-complain) distingue contactar con la entidad y presentar una reclamación formal. Al revisar transcripciones incluiría expresiones como «llevo tres semanas pidiendo que lo corrijan». Interesa saber si el sistema detecta que la persona cuestiona la actuación del banco incluso cuando formula su petición como una pregunta sobre la tasación. Buscar solo la palabra reclamación dejaría fuera una parte de los casos que merece la pena escuchar.
+
+Para probar un cambio empezaría con llamadas ya cerradas y revisadas, con los datos personales protegidos. Dos profesionales valorarían las respuestas sin saber qué versión las produjo. Guardaría los desacuerdos. Si uno entiende que basta con leer el estado y otro exige que intervenga un especialista, la diferencia puede indicar que la oficina aún no ha definido quién se hace cargo de esa petición. Aumentar el número de ejemplos etiquetados con criterios incompatibles haría más difícil interpretar el resultado.
+
 ## Cómo cambia una media sin que mejore ninguna respuesta
 
 **Simulación propia.** Tomemos cien solicitudes. El equipo completa automáticamente el 80 % de las consultas sencillas y el 10 % de las complejas. Con treinta sencillas y setenta complejas consigue resolver automáticamente veinticuatro de las primeras y siete de las segundas. El resultado conjunto es un 31 %.
@@ -79,6 +107,14 @@ Si la centralización aporta ahora sesenta consultas sencillas y cuarenta comple
 
 El efecto sobre el equipo humano puede ir en sentido contrario al que sugiere el número de transferencias. Si desaparecen las llamadas rutinarias, las conversaciones restantes pueden durar más y exigir más experiencia. Medir a un gestor por la duración media de esas llamadas penalizaría al equipo que ha recibido los casos que precisamente justifican su intervención.
 
+### Qué ocurre a las cinco de la tarde
+
+Imaginemos que en la última hora de atención hay cuatro especialistas y cada conversación exige doce minutos de trabajo, incluida la anotación final. Sin pausas, podrían atender veinte consultas en esa hora. Si ya hay ocho casos esperando y llegan dieciséis transferencias nuevas, cuatro tendrán que esperar al siguiente turno incluso con una duración perfectamente regular. La última llamada puede recibir una respuesta inmediata del asistente y seguir pendiente toda la noche.
+
+Ahora el resumen que acompaña a cada transferencia ahorra dos minutos a quien recibe el caso. Si los veinticuatro casos disponen de ese resumen, el límite teórico pasa a veinticuatro y la cola podría vaciarse justo al cerrar. Si únicamente lo reciben las dieciséis entradas nuevas, los ocho casos anteriores consumen 96 minutos de trabajo y los nuevos 160. Faltan dieciséis minutos de capacidad sobre los 240 disponibles. La mejora del promedio sigue siendo real, pero deja trabajo para mañana.
+
+Las horas de llegada importan tanto como el volumen. Si la mitad de las consultas aparece en los últimos cinco minutos, parte de la capacidad anterior ya se ha perdido. Mediría el tiempo que pasa entre la aceptación del traspaso y el inicio de la conversación, además de la ocupación de los especialistas por franja. Un compromiso de devolución de llamada puede ser más útil para la clienta que permanecer pendiente del teléfono durante un intervalo que el banco ya sabe que no podrá atender.
+
 ## Cuánto se ve desde la cuenta de resultados
 
 En los nueve meses cerrados en septiembre de 2026, Intesa registró ingresos operativos de 21.457 millones de euros, frente a los 20.441 millones del periodo comparable. Los costes operativos bajaron de 7.983 a 7.876 millones. La diferencia entre ambas partidas pasó de 12.458 a 13.581 millones. El banco comunicó una ratio de costes sobre ingresos del 36,7 %, frente al 39,1 % anterior. [Resultados consolidados del 3 de noviembre de 2026](https://group.intesasanpaolo.com/en/investor-relations/press-releases/2026/11/20261103-ris3q26-uk).
@@ -88,6 +124,18 @@ En los nueve meses cerrados en septiembre de 2026, Intesa registró ingresos ope
 De los 1.123 millones de mejora del resultado operativo, 1.016 millones corresponden al aumento de ingresos y 107 millones a la reducción de costes. Si se mantuvieran los gastos de los nueve primeros meses de 2025 y se sustituyeran solo los ingresos por los de 2026, la ratio rondaría el 37,2 %. Buena parte del descenso aparece al cambiar el denominador. Atribuir los 2,4 puntos de reducción a la automatización de llamadas dejaría sin explicar el principal movimiento de la cuenta.
 
 Tampoco compararía directamente el 36,7 % de nueve meses con el 42,2 % del año completo de 2025 para medir el efecto de la oficina digital. El propio banco comunicó costes de 3.544 millones en el cuarto trimestre de 2025, frente a 2.714 millones en el tercero. Incluir o excluir ese trimestre cambia sensiblemente la relación anual entre gastos e ingresos. [Desglose trimestral y anual de 2025](https://group.intesasanpaolo.com/en/investor-relations/press-releases/2026/02/20260202-ris-fy25-uk).
+
+## El coste de volver a llamar
+
+Tomemos mil consultas iniciales y dos formas hipotéticas de atenderlas. En la primera se transfieren 300 a un empleado. Entre las 700 que terminan en la aplicación, 140 generan una segunda conversación con una persona por el mismo asunto. Suponiendo una sola repetición por caso, el equipo atiende 440 contactos humanos. La segunda alternativa deriva antes a 380 y reduce las repeticiones a 40. Termina con 420 contactos aunque haya transferido más en la primera llamada.
+
+{{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/decision.html", anim_shell="on") }}
+
+La diferencia de veinte conversaciones es pequeña. Si cada una dura ocho minutos en la primera opción, se consumen 3.520 minutos. La segunda puede gastar como máximo unos 8,38 minutos por contacto antes de agotar la ventaja. Bastaría que las nuevas transferencias fueran más difíciles o que el empleado tuviera que reconstruir la consulta para que el resultado cambiara. Compararía la duración real de los dos tipos de llamada y el trabajo que se termina después de colgar.
+
+El seguimiento por teléfono también puede engañar. Si cuarenta clientes optan por desplazarse a la oficina en vez de insistir con una llamada, la métrica telefónica mejora y la sucursal recibe trabajo adicional. Cruzaría las citas por el mismo motivo dentro de un plazo fijado de antemano y preguntaría a una muestra de usuarios que no volvieron si el asunto se resolvió. Una persona que perdió la vivienda o cambió de entidad puede dejar una historia de contactos muy corta.
+
+Una comparación justa conservaría las semanas de mucha demanda. Un sistema que funciona cuando hay especialistas libres puede generar una cola al primer repunte. Registraría la hora prometida para la devolución de llamada, la primera tentativa y la conversación efectiva. Si el banco llama en la franja acordada y el cliente no está disponible, el siguiente paso y el coste son distintos de los de una cita que el propio banco olvidó.
 
 ## La unidad que seguiría hasta el final
 

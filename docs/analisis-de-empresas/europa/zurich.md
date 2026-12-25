@@ -4,7 +4,7 @@ seo_title: Zurich y la IA · Cuánto antes recibe el cliente la oferta
 description: Zurich comunica un 78 % menos de tiempo en suscripción comercial en Reino Unido. Qué mide el procesado y cómo comprobar el plazo que ve el corredor.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -69,6 +69,14 @@ La empresa vincula la evolución de la siniestralidad a la mejora de las cartera
 
 Por eso caben dos errores simétricos. Atribuir la mejora del ratio combinado al entorno británico pasaría por alto los siniestros. Concluir que la herramienta falló porque subió el peso de los gastos pasaría por alto la adquisición y las comisiones. Buscaría los minutos del lunes en los registros de trabajo de las personas que recibieron aquellas solicitudes.
 
+### Qué compararía entre dos renovaciones
+
+Una correduría puede concentrar muchas renovaciones el primer día del año y repartir el resto a lo largo de los trimestres siguientes. Para saber si la capacidad liberada cambia el resultado revisaría cuántos días antes del vencimiento llega la primera solicitud completa y cuánto margen queda para negociar después de recibir la cotización. Una mejora de doce horas conseguida en febrero puede tener poca repercusión para un contrato que vence en junio. Las mismas horas el último día hábil del año pueden decidir si el cliente conserva dos ofertas entre las que elegir.
+
+En el registro dejaría constancia del primer precio, las condiciones que faltaban para considerarlo definitivo y la última versión aceptada. Una indicación orientativa entregada en la mañana puede ser útil para negociar. No tiene el mismo valor que una propuesta completa que el corredor puede llevar al cliente. Comparar un plazo que termina con la primera indicación con otro que termina en la oferta definitiva premiaría al canal que usa antes la palabra respuesta.
+
+Hay además una decisión de selección. Si el nuevo sistema permite devolver enseguida los riesgos que la compañía no desea asumir, el tiempo medio de respuesta bajará aunque ningún cliente aceptado reciba antes su cotización. Publicaría por separado negativas tempranas, solicitudes pendientes de datos y propuestas firmes. Una negativa rápida también libera al corredor para buscar otra compañía. Su valor se aprecia mejor en los días que conserva para hacerlo que en la tasa de conversión de Zurich.
+
 ## Qué ve el suscriptor cuando abre la solicitud
 
 En la jornada de inversores del 17 de noviembre de 2026, Zurich presentó la suscripción comercial en una secuencia que comprende la recepción de la solicitud, la clasificación inicial del riesgo, su evaluación y la decisión del suscriptor. Lisa Williams, responsable de suscripción de International Commercial en aquella presentación, participó en la sesión sobre cómo cambia este trabajo. [Participantes en la sesión](https://www.zurich.com/-/media-assets/project/zurich/dotcom/investor-relations/docs/events/investor-day-presentation-2026.pdf#page=34) y [proceso de suscripción comercial](https://www.zurich.com/-/media-assets/project/zurich/dotcom/investor-relations/docs/events/investor-day-presentation-2026.pdf#page=35).
@@ -76,6 +84,28 @@ En la jornada de inversores del 17 de noviembre de 2026, Zurich presentó la sus
 En el caso de la flota, recibir los documentos permite identificar matrículas, fechas y vehículos repetidos. Clasificar la solicitud exige decidir si hay información suficiente para pasarla a quien estudia el precio. Valorarla implica averiguar si las furgonetas nuevas tienen el mismo uso que las antiguas. Un reparto nocturno de larga distancia puede introducir una exposición distinta a la de un trayecto urbano de día. La decisión final incluye qué condiciones ofrecer y si hace falta una consulta especializada.
 
 El ejemplo permite distinguir tres salidas que, en un informe de velocidad, podrían parecer idénticas. La primera pide al corredor que reenvíe toda la documentación. La segunda identifica dos matrículas sin historial y pregunta por su fecha de incorporación. La tercera da por hecho que esos dos vehículos no tuvieron accidentes. Las tres se pueden generar en once minutos. Solo la segunda acota la duda sin convertir una ausencia de datos en una afirmación.
+
+## Un almacén cambia de dirección entre dos correos
+
+Una correduría que renueva un programa industrial puede enviar el inventario el lunes y corregir una dirección el martes. El primer fichero contiene los valores declarados de veinte edificios. El segundo solo menciona uno. El mensaje dice «sustituye al anterior». ¿Se refiere al documento completo, a la ficha del edificio o a una celda de la hoja de cálculo? Según la respuesta, el sistema puede conservar la información de los otros diecinueve edificios o perderla en una sola actualización.
+
+En [su explicación del trabajo con el correo](https://www.zurich.com/commercial-insurance/sustainability-and-insights/commercial-insurance-risk-insights/the-email-challenge-easing-the-pain-with-artificial-intelligence), Zurich describe solicitudes con varios adjuntos que llegan de intermediarios y la transformación de información dispersa en datos estructurados. La compañía vuelve sobre el problema en [una conversación de sus responsables de suscripción y tecnología](https://www.zurich.com/commercial-insurance/sustainability-and-insights/commercial-insurance-risk-insights/scaling-ai-with-confidence-the-smart-approach-to-unlocking-business-value) acerca del uso de esos datos en los sistemas de entrada y tarificación. El paso delicado del ejemplo está entre ambos momentos. Extraer la nueva dirección lleva al sistema hasta un campo que todavía debe asociar con el edificio correcto.
+
+Si la calle ha cambiado de nombre, el edificio puede seguir en las mismas coordenadas y conservar las protecciones contra incendios que registró el ingeniero. Si la empresa ha trasladado la mercancía a otro almacén, el capital declarado puede ser exactamente el mismo y la inspección anterior perder utilidad. Una búsqueda por similitud entre direcciones podría puntuar mejor la mudanza al número siguiente de la misma calle que un cambio administrativo de nombre. El riesgo se movería en la dirección opuesta.
+
+En un expediente de prueba pediría que la persona encargada de revisarlo pudiera abrir la celda original de la hoja, la frase que la modifica y la última inspección asociada a ese emplazamiento. Mediría el tiempo hasta que esa persona puede explicar qué cambió. Contar los campos que llegan cumplimentados premia a un sistema que copie la columna de dirección y dé por buenos todos los demás datos del lunes. La revisión de un solo cambio puede exigir leer las dos versiones completas.
+
+## Lo que ya puede viajar sin volver a teclearlo
+
+Zurich ofrece a sus clientes empresariales el [portal My Zurich](https://www.zurich.com/commercial-insurance/tools/my-zurich) y describe un [conector para intercambiar datos y documentos](https://www.zurich.com/commercial-insurance/tools/my-zurich-api-connector) con otros sistemas. Los dos productos sugieren una comparación útil para valorar la inversión en lectura automática del correo. Cuando el corredor ya dispone de datos bien identificados y puede entregarlos de forma estructurada, el trabajo que se ahorra al eliminar la copia manual podría conseguirse desde el origen. Una comparación frente al proceso enteramente manual exageraría el espacio que queda para la IA.
+
+Antes de comparar rutas preguntaría por la dirección del intercambio. Recibir del asegurador un documento en el sistema del corredor puede ahorrar una descarga y un archivo manual. Poder enviar una modificación desde ese mismo sistema y conocer su aceptación resuelve otra parte del trabajo. Un contrato puede disponer de la primera capacidad y seguir dependiendo del correo para la segunda. Los tiempos de cada una deberían quedar vinculados a las operaciones que realmente admite la conexión.
+
+El [plan de modernización de Lloyd’s](https://assets.lloyds.com/assets/lloyds-blueprint-two/1/lloyds-blueprint-two.pdf#page=41) describe el intercambio electrónico entre corredor y aseguradora durante la colocación del riesgo. Su [Core Data Record](https://www.lloyds.com/market-resources/requirements-and-standards/core-data-record) identifica datos necesarios para procesar la transacción. Es un contraste de mercado que ayuda a distinguir un documento de la información que necesitan los procesos posteriores. Que un dato esté en el contrato y sea legible para las partes no significa que la aplicación contable sepa a qué versión de la operación pertenece.
+
+Los [estándares de ACORD](https://www.acord.org/standards-architecture/acord-data-standards) ofrecen otro punto de referencia para esos intercambios. En una comparación de costes separaría el trabajo inicial de acordar el significado de cada campo del trabajo repetido de interpretar cada envío. Un mismo corredor que aporta miles de riesgos parecidos puede justificar una integración específica. Para otro que solo negocia una operación muy particular al año, el coste fijo por expediente podría consumir todo el ahorro de transcripción.
+
+La [opinión de EIOPA sobre gobierno de la IA](https://www.eiopa.europa.eu/document/download/8953a482-e587-429c-b416-1e24765ab250_en?filename=EIOPA-BoS-25-007-AI+Opinion.pdf&prefLang=fi#page=11) plantea cuestiones de supervisión humana. En el caso de la mudanza preguntaría qué puede hacer el suscriptor cuando la información de los dos canales discrepa. Poder ver el desacuerdo sin poder detener la segunda cotización dejaría al equipo buscando cómo retirarla después. Revisaría si dispone de tiempo para resolver la duda y quién conserva la responsabilidad mientras llega la contestación del corredor.
 
 ## Qué dicen las doscientas mil horas
 
@@ -88,6 +118,24 @@ Ese perímetro no se identifica en la diapositiva con la herramienta del Reino U
 Hay una comprobación útil que sí podemos hacer bajo supuestos explícitos. Imaginemos que al principio entraban mil solicitudes y se firmaban cien pólizas. Si ambos porcentajes publicados correspondieran exactamente al mismo grupo y periodo, las solicitudes subirían a 1.430 y las contrataciones a 117. El cociente pasaría del 10 % al 8,2 %. El equipo habría firmado más contratos y convertido una fracción menor de las solicitudes. Es un ejemplo condicional, no una estimación de la conversión de Zurich.
 
 La explicación podría ser favorable. Una capacidad mayor permite estudiar solicitudes que antes se descartaban por falta de tiempo y aceptar únicamente las que encajan. También podría ocurrir que el equipo generase más ofertas con poca probabilidad de éxito y distrajera a especialistas de los riesgos más atractivos. Para distinguirlo querría saber qué expedientes adicionales entraron, qué prima tenían y cuánto costó atenderlos.
+
+## Cuántos expedientes pagan la conexión
+
+Pensemos en dos presupuestos ficticios para recibir la misma información de una correduría. Con lectura asistida del correo, la revisión de cada envío y la corrección de los errores cuestan doce euros de media. Una conexión directa tiene un coste anual de 18.000 euros entre desarrollo amortizado y soporte, más tres euros por envío. Las dos opciones incluyen la misma revisión técnica posterior. La diferencia se limita al trabajo de preparar los datos.
+
+Cada envío que pase por la conexión ahorra nueve euros de trabajo variable. Harían falta 2.000 envíos al año para recuperar los 18.000 euros. Si el corredor presenta 3.000 solicitudes y apenas la mitad se ajusta al formato acordado, el volumen que cuenta para la decisión es 1.500. Todavía faltarían 4.500 euros para cubrir el coste fijo y habría que conservar una vía para los expedientes que llegan fuera de formato.
+
+{{ include_html("snippets/analisis-de-empresas/europa/zurich/decision.html", anim_shell="on") }}
+
+La curva podría cambiar el año siguiente. Si la correduría compra otra cartera y conserva los identificadores antiguos, la integración puede requerir una nueva tabla de correspondencias. Si adopta un identificador común, puede aumentar el volumen admisible sin elevar demasiado el gasto de soporte. Pediría la factura de mantenimiento del segundo año y el registro de envíos rechazados por versión. La decisión inicial se puede revisar con esas dos piezas sin volver a estimar el valor de toda la cartera.
+
+### Cuando la corrección llega después de cotizar
+
+En el ejemplo de los veinte edificios, el martes ya podría haber una oferta en manos del cliente. Si la nueva ubicación exige revisar el precio, seguiría tanto la corrección en el sistema de suscripción como la retirada de la versión anterior en el canal del corredor. Una actualización completada en cinco minutos puede coexistir con un PDF antiguo que el cliente tenga abierto durante toda la tarde. Preguntaría cuál de los dos documentos utilizó al comparar las ofertas.
+
+Para conocer el impacto en la capacidad de suscripción anotaría las dos tareas que el especialista dejó de atender mientras reconstruía el cambio. Una podía esperar hasta el día siguiente. La otra vencía a mediodía. La pérdida de esa oportunidad comercial sería difícil de convertir en euros porque se desconoce si el cliente habría aceptado. Sí se puede contar cuántas solicitudes vencieron sin respuesta y comprobar si ese número disminuye después de integrar el intercambio.
+
+La comparación debería mantener la mezcla de riesgos. Una renovación que conserva los veinte edificios y una que sustituye diez pueden aportar el mismo número de filas y requerir horas de trabajo distintas. Emparejaría operaciones por número de cambios materiales, calidad inicial de los datos y plazo de respuesta. Una vez hecho eso, el tiempo que transcurre entre el último dato válido y la primera oferta que el corredor puede utilizar ofrece una medida de servicio inteligible para las dos partes.
 
 ## El reloj que mira la correduría
 
