@@ -4,7 +4,7 @@ seo_title: AXA · El correo que cuesta más revisar que escribir
 description: AXA lleva la IA a Outlook, Word y Teams. Una póliza de viaje muestra cómo cambia el ahorro de tiempo al comprobar qué documento estaba vigente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -63,6 +63,18 @@ El beneficio neto pasó de 7.886 a 9.797 millones de euros entre 2024 y 2025. El
 
 Esta distinción es importante para una inversión en herramientas de trabajo. Una venta de activos puede cambiar el beneficio del año de una sola vez. Una licencia, la formación, el tiempo de revisión y el mantenimiento de los documentos se pagan mientras se usa la herramienta. Evaluaría el proyecto con el coste recurrente de responder a una consulta y con el coste posterior de corregir las respuestas equivocadas. El beneficio anual del grupo reúne demasiados negocios para resolver por sí solo esa comparación.
 
+### Qué parte del ahorro llega a la aseguradora
+
+Una respuesta de viaje puede prepararse en una oficina de AXA, en una empresa que presta asistencia por encargo o en la correduría que mantiene la relación con la familia. En los tres casos el cliente puede recibir un mensaje prácticamente idéntico. Para averiguar qué gasto se mueve dentro del grupo empezaría por la factura del servicio. Si la empresa de asistencia cobra un precio fijo por expediente, reducir el tiempo de preparación puede mejorar su margen antes de que AXA perciba un solo euro de diferencia.
+
+Supongamos que el contrato incluye hasta diez mil expedientes mensuales y que por encima de esa cantidad se paga un suplemento. Si la herramienta evita que varios correos sobre el mismo viaje se registren como expedientes distintos, el efecto depende de en qué lado del umbral termine el mes. Una reducción de quinientos expedientes desde 10.300 elimina trescientos suplementos. La misma reducción desde 9.900 deja intacta la factura de ese mes. Antes de anotar el ahorro comprobaría qué considera el proveedor un expediente facturable.
+
+En un equipo interno seguiría el calendario de refuerzos. Los días previos a las vacaciones pueden concentrar muchas preguntas de última hora y obligar a ampliar turnos. Una pequeña reducción del tiempo de gestión en esas fechas podría evitar horas extraordinarias. Un ahorro mayor durante una semana tranquila puede servir para revisar expedientes pendientes sin modificar la nómina. Comparar únicamente dos promedios anuales impediría distinguir cuál de los dos resultados ha obtenido la oficina.
+
+Aplicaría una comprobación adicional a los mensajes que se contestaron antes de la fecha de salida. Algunos clientes quizá llaman de nuevo porque recibieron una respuesta condicionada a la revisión de un documento. Otros pueden haber comprado por su cuenta una extensión de cobertura mientras esperaban. Preguntaría en una muestra qué decisión tomaron y con qué información contaban en ese momento. Ese dato sitúa el beneficio del cliente en el calendario correcto, aunque el último correo de la cadena se envíe después del viaje.
+
+Solo al reunir contrato de asistencia, planificación de personal y fechas del viaje intentaría valorar la implantación en esta unidad. El coste de las licencias se reparte entre tareas distintas y un mismo empleado puede utilizar la herramienta para redactar cartas, preparar reuniones y buscar instrucciones internas. Cargar la licencia entera a cada actividad multiplicaría el gasto. Dejarla fuera de todas convertiría el ahorro por correo en una cifra demasiado favorable.
+
 ## Qué ofrecía Secure GPT y qué cambia en 2026
 
 El 27 de julio de 2023 AXA explicó que su equipo había desarrollado Secure GPT en tres meses sobre Azure OpenAI Service de Microsoft. La primera fase daba acceso a mil empleados de AXA Group Operations. El objetivo anunciado era extender el servicio a los 140.000 empleados del grupo en los meses siguientes. La compañía enumeró usos como generar, resumir, traducir y corregir contenidos. [AXA, lanzamiento del servicio interno](https://www.axa.com/press/press-releases/axa-offers-securegenerative-ai-to-employees).
@@ -73,6 +85,32 @@ En julio de 2026 la aseguradora describió una nueva fase. Además de integrar l
 
 El cambio de lugar altera la pregunta de evaluación. En una aplicación independiente, el empleado puede decidir qué texto copiar y qué tarea pedir. En una conversación de correo, varias versiones del mismo asunto pueden aparecer juntas. La proximidad al mensaje permite ahorrar pasos y, a la vez, aumenta la importancia de identificar qué documento debe prevalecer. El anuncio de la empresa no especifica qué repositorios de pólizas puede consultar cada empleado a través de Copilot. Ese acceso es una condición que habría que comprobar para el ejemplo de la familia.
 
+## Quién eligió los documentos que puede leer el asistente
+
+Pensemos en la misma pregunta sobre la hija de la familia y en dos mesas de trabajo. En la primera, el empleado abre el expediente, selecciona el suplemento y pide un resumen. En la segunda, escribe una instrucción sobre el último correo y espera que la herramienta encuentre los antecedentes. Las dos pantallas pueden terminar mostrando el mismo texto. Para entender el coste y el riesgo hay que observar qué ocurrió antes de que apareciera la primera palabra.
+
+El [informe integrado de AXA de 2023](https://www.axa.com/en/about-us/2023-integrated-report-scaling-up-our-excellence) recoge la colaboración con Microsoft para ofrecer una solución interna de IA generativa. El [caso publicado por Microsoft en abril de 2024](https://www.microsoft.com/en/customers/story/1760377839901581759-axa-gie-azure-insurance-en-france) sitúa Azure OpenAI Services en la base de Secure GPT. Son dos perspectivas sobre el mismo proyecto. Que el socio tecnológico lo describa ayuda a entender la arquitectura elegida. Para medir de forma independiente el tiempo de respuesta al asegurado aún haría falta observar expedientes terminados.
+
+En su [ejemplo para profesionales de seguros](https://adoption.microsoft.com/en-us/scenario-library/financial-services/enhance-agent-and-employee-productivity/), Microsoft ilustra cómo preparar una conversación con el cliente, ordenar notas y redactar comunicaciones. Es una buena fuente de tareas para una prueba. Antes de atribuir una de esas tareas a AXA preguntaría en qué unidad se utiliza, desde cuándo y qué parte queda a cargo del empleado. La existencia de una plantilla comercial en la web del proveedor aporta poco sobre el número de respuestas enviadas por una aseguradora concreta.
+
+La [descripción de la protección de datos de Copilot](https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing) permite plantear una prueba con dos perfiles. Una persona de atención puede consultar la documentación contractual. Otra de tramitación puede disponer además de justificantes de un siniestro. En un ejercicio con datos ficticios preguntaría a ambas por la fecha en que se incorpora la hija. El objetivo sería obtener una respuesta suficientemente precisa con el menor conjunto de documentos pertinente. Un informe médico accesible para el segundo perfil podría ser completamente ajeno a la pregunta.
+
+La [documentación sobre protección y auditoría de Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-architecture-data-protection-auditing) permite distinguir el acceso al contenido de las posibilidades de revisar una interacción. Para reconstruir el caso preguntaría al equipo qué rastro se conserva de la propuesta inicial y qué parte de las correcciones puede observarse en el correo enviado. Si únicamente se revisa el resultado final, los errores detectados por la persona desaparecen de la estadística y la herramienta parece más autónoma de lo que fue.
+
+La comparación admite una variante exigente. El suplemento correcto ya está presente en las dos mesas, pero la última respuesta del cliente reenvía la oferta antigua como prueba de lo que se le prometió. Un sistema que privilegie el adjunto más reciente podría retroceder a la primera versión del contrato. Un revisor que mire solo la fecha de recepción cometería el mismo error. Guardaría por separado cuándo llegó el mensaje, cuándo se emitió el documento y desde cuándo surte efecto el cambio.
+
+## El dato correcto que sobra en una respuesta
+
+La consulta del padre se limita a saber si su hija figura en la póliza. Imaginemos que el borrador confirma la fecha correcta y reproduce además la causa de cancelación de un viaje de otro familiar. Una evaluación que compruebe el nombre, la fecha y el número de contrato marcará todos los campos como acertados. El defecto aparecerá al preguntar qué información debía quedar fuera, una tarea muy diferente de buscar datos que faltan.
+
+La [guía de despliegue de la CNIL](https://www.cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions) propone delimitar qué usos de IA generativa se permiten dentro de una organización. Su [ficha de precauciones para usuarios](https://www.cnil.fr/sites/cnil/files/2025-03/tpe_pme_ficheia_4_les_precautions_0.pdf#page=1) aporta la perspectiva de quien introduce la información. Al convertir esas orientaciones en una prueba de calidad distinguiría la selección inicial, la recuperación automática y la edición final. Una misma frase puede llegar al cliente por caminos distintos y exigir una corrección en un lugar diferente.
+
+La [opinión de EIOPA sobre gestión de riesgos de IA](https://www.eiopa.europa.eu/publications/opinion-artificial-intelligence-governance-and-risk-management_en) adopta un criterio proporcional al riesgo. Una aplicación práctica en nuestro ejercicio sería separar la preparación de una nota interna, la redacción de un mensaje sobre un documento pendiente y la comunicación de una decisión con consecuencias económicas. Cada categoría necesita ejemplos y revisores adecuados. Mezclar sus resultados en una tasa de aprobación permitiría que miles de acuses de recibo correctos ocultaran los problemas de las respuestas menos frecuentes.
+
+En una revisión a ciegas incluiría mensajes redactados íntegramente por personas. Si ambos grupos reproducen con frecuencia la misma información innecesaria, comprobaría la plantilla de partida y el diseño de la pantalla. Si solo ocurre cuando el asistente recibe la cadena completa, repetiría el ejercicio con el mensaje actual y el documento de referencia. El cambio entre ambas pruebas ayuda a localizar cuánto del fallo depende del contexto que se le entrega.
+
+Tampoco tomaría la falta de modificaciones como una señal suficiente de calidad. Un gestor experimentado puede dejar intacta una frase después de abrir la póliza y comprobar el suplemento. Otro puede enviarla sin haber encontrado el documento. El historial de edición sería idéntico. Pedir a una muestra de revisores que expliquen qué evidencia utilizaron para aceptar una frase permite distinguir ahorro de escritura y ahorro de comprobación.
+
 ## La oferta, el contrato y el cambio posterior
 
 Para evaluar el caso separaría tres documentos con sus respectivas fechas. En la oferta familiar aparecen tres personas. En la póliza emitida figuran dos. Un suplemento posterior incorpora a la hija desde el día 15. El cliente pregunta por un viaje que empieza el día 12. Citar correctamente el suplemento puede seguir dando una respuesta equivocada sobre la fecha de salida.
@@ -82,6 +120,20 @@ Para evaluar el caso separaría tres documentos con sus respectivas fechas. En l
 Pediría al asistente que señalara el nombre incluido, la fecha de efecto y el documento en que se apoya. Si solo tiene acceso a la cadena de correos, la salida útil podría ser una pregunta para que el empleado recupere el contrato. Ese resultado añade una acción a la conversación y puede evitar una confirmación sin respaldo. El ejemplo utiliza documentos ficticios y se limita a comprobar qué texto estaba vigente. Una respuesta real depende de todas las condiciones aplicables.
 
 Construiría una prueba con pares de expedientes casi idénticos. En uno cambiaría solo la fecha de efecto. En otro mantendría la fecha y sustituiría una oferta por un documento emitido. Los revisores verían los mismos documentos y clasificarían la respuesta sin saber si la redactó una persona con asistencia o sin ella. Registrarían si cambia el sentido de la cobertura, si falta información o si solo hace falta mejorar la redacción.
+
+## El mensaje que regresa una semana después
+
+Supongamos que en un mes se gestionan mil solicitudes comparables. Preparar y comprobar cada respuesta con ayuda cuesta cuatro euros de trabajo interno frente a cinco por el método anterior. La diferencia inicial son mil euros. Si las correcciones posteriores consumen cuarenta euros cada una, bastan veinticinco correcciones adicionales para agotar esa ventaja. Hay que restar las que ya se producían antes de introducir el asistente.
+
+{{ include_html("snippets/analisis-de-empresas/europa/axa/decision.html", anim_shell="on") }}
+
+Si el equipo tradicional rectificaba quince expedientes al mes y el nuevo rectifica cuarenta, la diferencia son veinticinco. Cargar al proyecto las cuarenta rectificaciones daría una pérdida ficticia de 600 euros. Contar solo las primeras respuestas produciría una ganancia igualmente ficticia de mil. Los importes del ejercicio cubren tiempo de trabajo interno. Una exposición de información personal necesita una evaluación separada, con independencia del resultado económico de los correos ordinarios.
+
+Para reconstruir la diferencia enlazaría el correo original con las llamadas posteriores y con el registro del expediente. Un cliente puede contestar al mismo hilo, abrir una incidencia nueva o acudir al mediador. Si la medición se limita a respuestas en el buzón original, se pierde precisamente la parte del trabajo que cambió de canal. Mantendría también una categoría para correos relacionados con un nuevo viaje, que no deberían contarse como rectificaciones.
+
+El precio de cuarenta euros por corrección puede ocultar mucha dispersión. Corregir una fecha antes de que el cliente tenga que tomar una decisión puede llevar unos minutos. Revisar una respuesta sobre la que ya actuó puede exigir recuperar llamadas, hablar con el mediador y coordinar varias áreas. Publicaría junto a la media el tiempo de los expedientes más largos y el número que seguía abierto al terminar el periodo. Dejar fuera esos casos reduce el coste aparente de las dos alternativas.
+
+Con el mismo registro se puede examinar el coste para la familia sin asignar un precio ficticio a cada hora de espera. Contaría cuántos documentos tuvo que enviar de nuevo, cuántas personas diferentes le pidieron que explicara el problema y si recibió una aclaración antes de la salida del viaje. Una contestación que llega después de esa fecha puede cerrar el expediente en la aplicación y dejar sin resolver la necesidad que originó el primer mensaje.
 
 ## El coste de la segunda lectura
 

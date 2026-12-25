@@ -4,7 +4,7 @@ seo_title: Spotify y la IA · ¿Cuánto tiempo de escucha añade DJ?
 description: Qué mide el 25 % de escucha de DJ, cómo separar el efecto de la voz del de las canciones y qué relación tiene el uso con la renovación de Premium.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,12 @@ El ingreso medio mensual por usuario Premium, o ARPU, se calcula dividiendo los 
 
 La compañía desglosa los 42 céntimos de aumento del ARPU respecto al mismo trimestre de 2025. Atribuye 48 céntimos a las subidas de precio y ocho al cambio de divisas. La combinación de productos y mercados restó catorce. Así se pasa de 4,53 a 4,95 euros. [Spotify, explicación de la variación interanual](https://s29.q4cdn.com/175625835/files/content_files/Q3-2026-6K-Filing.pdf#page=32). Los tres componentes cuadran con la variación publicada. Si DJ ayuda a sostener una subida de precios, su contribución estaría mezclada con otras razones para seguir pagando. Sumarle otra vez los 42 céntimos supondría contar dos veces el mismo movimiento.
 
+### La cuenta que siguió pagando sin volver a DJ
+
+Una persona puede descubrir una lista con DJ, guardarla y pasar los meses siguientes entrando directamente desde su biblioteca. En un informe de uso de la función aparecería como abandono. En un análisis del servicio completo podría ser una suscriptora que encontró algo por lo que merece la pena seguir pagando. Conservaría el origen del primer guardado y la vía de acceso de las escuchas posteriores para describir ese recorrido sin atribuir de antemano la renovación al descubrimiento.
+
+El caso inverso es un hogar en el que varias personas utilizan DJ con frecuencia mientras quien paga la cuota decide cancelar por un cambio de precio. Las dos historias pueden producir la misma caída de oyentes activos de DJ y consecuencias opuestas para los ingresos. Unir las sesiones con el calendario de facturación y distinguir cambio de plan, baja efectiva y simple falta de uso permite saber qué parte del movimiento interesa al responsable del producto y cuál a quien prepara las cuentas.
+
 ## Qué hace DJ cuando decide hablar
 
 En la explicación original de Spotify hay tres trabajos diferentes. El sistema de recomendación utiliza el historial del oyente para elegir música. Los especialistas editoriales aportan conocimiento sobre artistas y canciones al proceso que genera los comentarios. La tecnología de voz convierte el texto en una intervención audible. Spotify identifica a Xavier Jernigan como modelo de la primera voz de DJ y explica el papel de la tecnología de Sonantic. [Spotify, conversación con quienes desarrollaron DJ](https://newsroom.spotify.com/2023-03-08/spotify-new-personalized-ai-dj-how-it-works/).
@@ -79,6 +85,30 @@ La actualización de noviembre de 2026 incorpora nuevas voces y permite silencia
 
 {{ include_html("snippets/analisis-de-empresas/europa/spotify/retorno.html", anim_shell="on") }}
 
+## El día que el oyente pide cambiar de rumbo
+
+Un usuario pone música para trabajar. A los pocos minutos pide a DJ algo distinto. El sistema cambia de selección y el usuario deja que suene una hora seguida. Una segunda persona hace la misma petición y salta seis temas antes de guardar uno. La primera sesión tiene menos interrupciones. La segunda deja una canción a la que quizá vuelva durante meses. Elegir cuál funcionó mejor exige saber qué estaba intentando hacer cada persona.
+
+La [investigación de Spotify sobre satisfacción durante el descubrimiento musical](https://research.atspotify.com/publications/understanding-and-evaluating-user-satisfaction-with-music-discovery) combinó entrevistas, encuestas y análisis del comportamiento. Los objetivos del oyente cambian el significado de sus acciones. Escuchar una canción hasta el final puede indicar que gusta, que sirve de fondo o que la persona se ha alejado del teléfono. Para diferenciar esas posibilidades preguntaría a una pequeña muestra qué quería conseguir al abrir la aplicación y si lo consiguió. Conservaría la respuesta junto a la secuencia de uso.
+
+La [explicación inicial de DJ](https://newsroom.spotify.com/2023-03-08/spotify-new-personalized-ai-dj-how-it-works/) ayuda a interpretar una sesión en la que el sistema toma la iniciativa y el oyente decide si continúa. La [incorporación de peticiones por voz en mayo de 2025](https://newsroom.spotify.com/2025-05-13/dj-voice-requests/) permite observar algo más. Ahora una parte de los usuarios puede explicar hacia dónde quiere mover la sesión. Esa señal tiene valor para estudiar qué ocurrió después de la petición. También selecciona a las personas que están dispuestas a interrumpir lo que hacían para hablar con la aplicación.
+
+Comparar directamente a quienes hablan con quienes escuchan en silencio mezclaría la calidad de la respuesta con las circunstancias de uso. Una persona que viaja en un transporte lleno puede preferir escribir. Otra que está sola en casa puede probar varias veces por curiosidad. Para aislar la aportación del nuevo control, compararía grupos a los que se ofreció la misma posibilidad de descubrir la función y conservaría en el recuento a quienes nunca hicieron una petición.
+
+## Descubrir un artista que todos acaban de descubrir
+
+La [investigación sobre diversidad de escucha en Spotify](https://research.atspotify.com/publications/algorithmic-effects-on-the-diversity-of-consumption-on-spotify) representa las canciones a partir de patrones de consumo y estudia la proximidad del repertorio que escucha una persona. Esta perspectiva permite distinguir dos canciones de artistas distintos que suelen escucharse juntas de otras dos que llevan al usuario a repertorios muy alejados. Contar nombres nuevos da una medida fácil de explicar. A veces sobreestima cuánto ha cambiado el conjunto que escucha el usuario.
+
+Un [trabajo sobre aprendizaje por refuerzo y diversidad](https://research.atspotify.com/2021/3/shifting-consumption-towards-diverse-content-via-reinforcement-learning) considera además la popularidad general de las canciones. Esa segunda dimensión importa para entender a quién llega la atención. Un artista puede ser completamente nuevo para una persona y ocupar ya una parte considerable de las reproducciones del país. Recomendarlo a alguien que escucha otro género puede ampliar su repertorio y reforzar al mismo tiempo la concentración de la audiencia en unos pocos nombres.
+
+Pensemos en cien oyentes que guardan cada uno una canción de un artista que nunca habían escuchado. La métrica individual registra cien descubrimientos. Si todos eligen al mismo artista, el total de artistas beneficiados es uno. Si se reparten por igual entre veinte, cada uno suma cinco oyentes. Los dos casos podrían producir la misma duración de sesión y la misma satisfacción declarada. El resultado para la distribución del descubrimiento sería muy distinto.
+
+{{ include_html("snippets/analisis-de-empresas/europa/spotify/decision.html", anim_shell="on") }}
+
+El gráfico mantiene constante el número de descubrimientos y reparte las cien elecciones de manera uniforme dentro de cada escenario. Una distribución real puede ser mucho más desigual. Pediría la proporción que acaba en el artista más elegido y la que se reparte entre artistas con poca audiencia previa. Repetiría la cuenta después de retirar estrenos con grandes campañas coincidentes. La comparación ayuda a separar un cambio en el sistema de una semana en la que muchos usuarios ya buscaban el mismo lanzamiento.
+
+Volvería después a esos cien oyentes. Una segunda escucha elegida desde la biblioteca indica un comportamiento diferente de una reproducción que el sistema vuelve a programar por su cuenta. Guardaría la fecha de la elección voluntaria, el lugar desde el que se inició y los días transcurridos desde la primera recomendación. Para quien evalúa el producto, esa separación permite averiguar si DJ está ayudando a construir una colección que conserva utilidad incluso cuando la función está apagada.
+
 ## Separar la música, la voz y la costumbre
 
 **Prueba propuesta.** Empezaría con cuentas Premium que aún no hayan usado DJ y con una medición previa de sus semanas habituales. Separaría a quienes ya escuchan música todos los días de quienes abren la aplicación una vez por semana. Dentro de cada grupo asignaría al azar una invitación a probar DJ o una invitación de visibilidad equivalente a una lista personalizada existente. Mantendría disponibles las funciones contratadas. Lo que cambia es la sugerencia que recibe cada usuario.
@@ -90,6 +120,24 @@ En una segunda prueba, y con el mismo conjunto de canciones, compararía iniciar
 {{ include_html("snippets/analisis-de-empresas/europa/spotify/prueba.html", anim_shell="on") }}
 
 El indicador principal sería el cambio de minutos semanales por cuenta asignada en todo Spotify. Incluiría los días sin escucha y desglosaría música, pódcast y audiolibros. Si DJ suma sesenta minutos y los pódcast pierden cuarenta, la aplicación gana veinte. Si los otros veinte salen de una lista guardada, el total queda igual. Añadiría una medida que capte el valor de ahorrar tiempo. Una persona puede tardar dos minutos menos en elegir música y escuchar exactamente las mismas canciones, satisfecha de haber encontrado antes lo que quería.
+
+## El lunes en que parece que la prueba ya ha ganado
+
+Un equipo puede ver un aumento de uso el lunes siguiente al lanzamiento. El martes, las cuentas que entraron al final de la semana apenas han tenido tiempo de repetir. La [nota de ingeniería de Spotify sobre pruebas secuenciales](https://engineering.atspotify.com/2023/07/bringing-sequential-testing-to-experiments-with-longitudinal-data-part-1-the-peeking-problem-2-0) aborda precisamente el riesgo de examinar repetidamente un experimento con observaciones que se acumulan en el tiempo. Definiría de antemano qué antigüedad debe alcanzar una cuenta para medir repetición y en qué momentos se puede tomar una decisión.
+
+Si la función se introduce primero en un mercado y después en otro, una diferencia de escucha entre países puede ser anterior a DJ. El [análisis de Spotify sobre diferencias en diferencias](https://engineering.atspotify.com/2023/9/how-to-accurately-test-significance-with-difference-in-difference-models) ofrece otra forma de plantear la comparación. Mediría el cambio dentro de cada mercado y después restaría ambos cambios. Antes de interpretar la resta, revisaría si las series ya se alejaban durante las semanas previas y si hubo cambios de tarifa o de catálogo coincidiendo con el lanzamiento.
+
+Supongamos que en el primer país la escucha semanal pasa de 200 a 220 minutos por cuenta y en el segundo de 160 a 175. Comparar solo el final da 45 minutos de diferencia. El primer país ha crecido veinte y el segundo quince. Quedan cinco minutos de crecimiento diferencial. Un acontecimiento local que haya aumentado por sí solo la escucha en cinco minutos bastaría para explicar todo el resultado. Este cálculo ilustra el supuesto que habría que defender antes de atribuir la mejora a DJ.
+
+Spotify también ha investigado [cómo anticipar resultados de largo plazo](https://research.atspotify.com/2023/7/optimizing-for-the-long-term-without-delay) a partir de señales tempranas. Para valorar DJ reservaría cuentas de cohortes antiguas en las que ya se conoce el desenlace. Con sus primeros días intentaría anticipar quién seguía utilizando el servicio varios meses después. Compararía esa predicción con otra que solo conociera la antigüedad, el plan y la frecuencia de escucha anteriores al lanzamiento. Una parte de la retención podía ser previsible mucho antes de que el oyente probara el producto.
+
+### Quién paga el coste de una sesión más larga
+
+Para un abonado que ya paga una cuota fija, veinte minutos adicionales pueden mejorar mucho la experiencia y dejar intacto el cobro de ese mes. El efecto económico podría aparecer en la próxima renovación. En el plan financiado por publicidad comprobaría cuántos anuncios se sirvieron y cuánto ingreso adicional generaron. Una sesión que sustituye a otra monetizada dentro de la misma aplicación puede cambiar el lugar donde se muestra un anuncio y apenas modificar los ingresos del conjunto.
+
+En la cuenta de costes distinguiría el trabajo de preparar el producto en un idioma del que se repite al atender una petición. Si una nueva voz exige una inversión inicial que luego se reparte entre muchas cuentas, el coste medio depende de la audiencia que vuelve. Si el gasto aumenta con cada consulta, los usuarios más entusiastas también pueden ser los más caros de atender. Pediría ambos componentes antes de convertir una cifra de participación en una estimación de margen.
+
+El dato que podría cambiar la decisión de ampliar el producto es la repetición fuera de la semana de estreno. Un episodio de mucha curiosidad puede concentrar los costes de uso y desaparecer antes del primer cobro. Una audiencia menor que vuelve con regularidad y mantiene una suscripción puede justificar una inversión mayor. Para observarla conservaría las cuentas que dejaron de escuchar en el denominador original y anotaría por separado las que cambiaron de plan.
 
 ## El contrato que se renueva está en el hogar
 

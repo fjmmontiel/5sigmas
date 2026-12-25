@@ -4,7 +4,7 @@ seo_title: Chubb y la IA · El coste de un error de cobertura
 description: Cómo recomienda coberturas ChubbLLM, por qué importa el ratio combinado y cuánto ahorro puede perder un suscriptor al pasar por alto una exclusión.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -71,6 +71,38 @@ Para aislar los siniestros del ejercicio sin catástrofes, Chubb resta 6,3 punto
 
 La fecha impone otro límite. Chubb sitúa la introducción de ChubbLLM en 2026 y el despliegue más amplio en 2027. La mejora de 2025 sirve de referencia previa. En el tercer trimestre de 2026, el ratio combinado fue del 84,1 % y el del año de ocurrencia sin catástrofes, del 82,6 %. Son tres meses de una cartera que contiene contratos suscritos en fechas distintas. Para medir el efecto del asistente falta identificar en qué expedientes intervino y cuáles habrían recibido una decisión distinta sin su ayuda. [Calendario de Chubb](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=16) y [resultados del 20 de octubre de 2026](https://news.chubb.com/2026-10-20-Chubb-Reports-Third-Quarter-Per-Share-Net-Income-and-Record-Core-Operating-Income-of-7-30-and-7-66%2C-Respectively%2C-Up-4-4-and-0-8-Consolidated-Net-Premiums-Written-of-15-1-Billion%2C-Up-1-9-%2C-with-P-C-and-Life-Insurance-Up-1-9-and-1-4-P-C-Combined).
 
+### Qué llega al resultado del ejercicio
+
+Cuando se encuentra una omisión antes de firmar, la decisión comercial sigue abierta. El suscriptor puede pedir más información, proponer un límite menor, ofrecer una prima diferente o decidir que el riesgo queda fuera de lo que quiere aceptar. En el primer caso puede crecer el trabajo por expediente. En el segundo cambia la exposición máxima. En el tercero habrá que observar si el cliente acepta y en el último desaparece también la prima. Contar todas esas salidas como pérdidas evitadas confundiría decisiones con pagos.
+
+La comparación que propondría parte de las renovaciones que vencían el mismo mes. Mantendría el historial de las que se retiraron antes de cotizar y de las que el cliente rechazó. Después miraría cuánto negocio se conservó, qué prima se devengó durante los meses de cobertura y qué siniestros se notificaron. Una cartera que ha dejado de aceptar almacenes frigoríficos puede presentar menos siniestros por deterioro de mercancías aunque el sistema siga interpretando igual de mal la cláusula de frío.
+
+Para evitar ese sesgo repetiría la lectura sobre una muestra congelada de documentos anteriores al cambio. Un especialista que desconozca qué versión los procesó registraría las omisiones por tipo de exposición y su importancia para la decisión. Cruzaría después el resultado con la cartera que sí se renovó. Si el primer ejercicio mejora y el segundo empeora, investigaría qué riesgos nuevos entraron y qué documentos dejaron de parecerse a los de la muestra. Así se puede separar el aprendizaje del sistema de una decisión deliberada de cambiar de mercado.
+
+## Tres documentos que una búsqueda puede confundir
+
+Una consulta por avería y pérdida de frío devuelve documentos del propio grupo que servirían para contestar preguntas muy diferentes. En los tres aparece el equipo que preocupa al corredor. Si la evaluación del buscador se limita a comprobar que encuentra esa expresión en una publicación de Chubb, los tres resultados podrían contar como aciertos. Para el suscriptor del almacén, la diferencia empieza en la portada del documento.
+
+En Australia, el [condicionado de daños para comercios](https://www.chubb.com/content/dam/chubb-sites/chubb-com/au-en/businesses/policy-wordings-and-documents/chubb-pcpy-open-isrret-pw-0225-benchmarq-retail-property-policy-wording.pdf#page=44) identifica en su apartado de temperatura mercancías almacenadas en el establecimiento. Entre los ejemplos figuran el vino y determinados productos sanitarios. Una de las situaciones descritas es la interrupción de suministros por daños en bienes del proveedor. El texto remite a las condiciones bajo las cuales esos daños habrían estado amparados si los bienes hubieran estado asegurados en la sección de daños materiales de la propia póliza.
+
+Esa remisión obliga a conservar juntas dos partes del documento. Si el primer fragmento termina en la palabra electricidad y el segundo empieza con las condiciones del daño, una búsqueda que ordene los fragmentos por semejanza con la pregunta del corredor puede presentar el primero muy arriba y el segundo varias pantallas después. El revisor necesita ver la condición que modifica la respuesta aunque esa frase apenas comparta vocabulario con la consulta.
+
+En Singapur, la [presentación comercial del seguro de maquinaria](https://www.chubb.com/sg-en/business/boiler-machinery-breakdown-insurance.html) enumera como opciones la interrupción de negocio y la cobertura de mercancía refrigerada. El dato útil para el corredor es que hay que preguntar qué opciones se han contratado. Para responder sobre el almacén necesitaría además el detalle de la elección del cliente. El hecho de que una cobertura figure entre las posibilidades comerciales de una aseguradora deja abierta esa comprobación.
+
+El [folleto canadiense de avería de equipos](https://www.chubb.com/content/dam/chubb-sites/chubb-com/ca-en/individuals-families/products/documents/pdf/equipment_breakdown_brochure.pdf#page=4) pertenece a la familia residencial Masterpiece. Un documento de vivienda puede ser muy preciso sobre el deterioro de alimentos y obtener una puntuación excelente en una búsqueda sobre refrigeración. Lo utilizaría como prueba deliberadamente difícil. El sistema debería reconocer el país y el tipo de cliente antes de llevar una frase del folleto a la mesa que prepara una renovación comercial.
+
+## La misma avería vista desde la cartera
+
+Chubb explica en su [descripción de la gestión del riesgo](https://about.chubb.com/governance/business-practices.html) que combina información interna y externa y estudia la correlación y la diversificación. Volvamos a los almacenes del principio. Si el mismo proveedor suministra electricidad a los dos, un incidente puede afectar a ambos inventarios al mismo tiempo. Para estudiar esa exposición importa saber qué instalación de suministro comparten. El domicilio postal del tomador puede estar en otra ciudad y ser idéntico para decenas de locales.
+
+Imaginemos dos locales con 100.000 euros de mercancía cada uno. Para aislar la dependencia, supongamos que en un año cada local tiene una probabilidad del 1 % de perder todo el inventario y que el resto del tiempo no pierde nada. El coste esperado por local sería de 1.000 euros. En conjunto serían 2.000 euros tanto si los dos fallos son independientes como si provienen siempre del mismo incidente.
+
+Con fallos independientes, la probabilidad de perder a la vez los dos inventarios en el mismo año sería del 0,01 %. Con un fallo común que siempre alcance a ambos sería del 1 %. La comparación está construida sobre el daño bruto de la mercancía y omite deliberadamente franquicias y límites. No estima la indemnización de Chubb. Muestra qué información se pierde si dos expedientes describen bien cada establecimiento y omiten el vínculo entre ellos.
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/decision.html", anim_shell="on") }}
+
+La [presentación de ChubbLLM a inversores](https://investors.chubb.com/js/pdf-js/web/viewer.html?file=https%3A%2F%2Fs201.q4cdn.com%2F471466897%2Ffiles%2Fcontent_files%2F2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf) describe la intención de reproducir parte del trabajo experto. En un ejercicio como este pediría al suscriptor que identificara las dependencias que faltan antes de mostrarle las propuestas del modelo. Si el sistema consigue recuperar el texto correcto pero el expediente sigue sin indicar qué locales comparten suministro, el equipo necesita saber si la información existía en otro documento o si nadie se la pidió al corredor.
+
 ## Un documento leído y una cobertura decidida
 
 La presentación a inversores contiene una cifra que se presta a una lectura excesiva. En siniestros de Norteamérica, Chubb indica que el 90 % de los documentos se incorpora, enriquece y procesa sin intervención manual. Un expediente puede contener veinte documentos. Basta con que dos requieran revisión para que el 90 % del trabajo documental, medido por piezas, conviva con la intervención de una persona en ese mismo expediente. También puede haber una decisión compleja después de leer correctamente las veinte piezas. [Chubb, automatización por actividad, diapositiva 15](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=16).
@@ -82,6 +114,16 @@ En suscripción, la compañía describe tres fuentes de información. A los dato
 Volvamos al inventario refrigerado. El correo más reciente del corredor pide expresamente cubrir fallos del suministro externo. El documento del año pasado describe una cámara que ya se ha vendido. Una herramienta puede transcribir correctamente ambos textos y, sin embargo, dar más peso a la cláusula antigua. Para detectar el error, el suscriptor necesita ver cuál es la instalación actual, qué hecho activa el pago y de dónde sale cada condición. Una cifra de confianza sobre la recomendación completa le ayuda poco a resolver esa discrepancia.
 
 **La prueba que propondría.** Presentaría el mismo expediente dos veces en un entorno de evaluación. En la primera versión, la avería ocurre dentro del establecimiento. En la segunda, sucede fuera. Mantendría constantes el valor del inventario, el tiempo de interrupción y la franquicia. Si la herramienta ofrece idéntica protección, le pediría al evaluador que localice el texto que justifica esa equivalencia. Podría ser correcto si la oferta incluye una extensión explícita para servicios externos. La respuesta se puede comprobar leyendo la cláusula.
+
+## Lo que cambió en la última versión
+
+A las cuatro de la tarde el corredor pide una excepción por escrito. A las cinco se prepara una nueva propuesta y a las seis llega la aceptación. Durante ese intervalo alguien ha sustituido el inventario adjunto para añadir una nave recién alquilada. La pregunta para el revisor es muy concreta. ¿Qué lista de establecimientos tenía delante la persona que aceptó la excepción y qué lista se incorporó a la documentación emitida?
+
+Como referencia para ordenar esa comprobación, [Lloyd’s aborda la certeza contractual](https://www.lloyds.com/market-resources/customer-oversight/master-policies/policy-level-requirement-six) en el contexto de pólizas colectivas y maestras. Entre los aspectos que distingue están las condiciones de la cobertura y las responsabilidades de quienes intervienen en la documentación. Trasladaría esa distinción a nuestra prueba de lectura. Una columna recogería qué se pidió y otra quién tenía capacidad para aceptar el cambio. El texto de un mensaje, por convincente que sea, no resuelve ambas cuestiones.
+
+En Estados Unidos, la [descripción de usos de IA de la NAIC](https://content.naic.org/insurance-topics/artificial-intelligence) y su [boletín modelo para aseguradoras](https://content.naic.org/sites/default/files/cmte-h-big-data-artificial-intelligence-wg-ai-model-bulletin.pdf.pdf#page=5) aportan otra pregunta. ¿Cómo sabe la entidad que la aplicación se comporta como esperaba en las decisiones que afectan a sus clientes? Tomaría esas referencias como criterios de evaluación del sistema. Para interpretar los compromisos de cada póliza seguiría acudiendo al expediente y al marco que corresponde a su mercado.
+
+Pediría una segunda muestra formada por solicitudes que nunca produjeron una modificación. Algunas contendrán una petición rechazada expresamente. Otras se habrán sustituido por una propuesta diferente. Me interesan sobre todo las que no tienen respuesta identificable. En una revisión que empiece por los suplementos emitidos, cada uno de esos mensajes tendría probabilidad cero de ser elegido y la tasa aparente de omisiones podría quedar artificialmente baja.
 
 ## Cómo descubrir los errores que reciben un visto bueno
 

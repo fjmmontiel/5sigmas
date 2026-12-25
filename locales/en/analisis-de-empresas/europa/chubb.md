@@ -4,7 +4,7 @@ seo_title: Chubb and AI · The cost of getting cover wrong
 description: How ChubbLLM recommends coverage, what the combined ratio tells us and how a missed exclusion can absorb the savings from automated underwriting.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -54,6 +54,38 @@ To isolate the current accident year excluding catastrophes, Chubb subtracts 6.3
 
 Timing imposes another limit. Chubb dates the introduction of ChubbLLM to 2026 and places the broader rollout in 2027. The improvement in 2025 gives us a baseline. In the third quarter of 2026, Chubb reported a combined ratio of 84.1% and a current accident year ratio excluding catastrophes of 82.6%. Those three months cover policies underwritten at different times. Measuring the assistant’s contribution requires identifying which files it touched and which decisions would have been different without it. [Chubb’s rollout timetable](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=16) and [results released on 20 October 2026](https://news.chubb.com/2026-10-20-Chubb-Reports-Third-Quarter-Per-Share-Net-Income-and-Record-Core-Operating-Income-of-7-30-and-7-66%2C-Respectively%2C-Up-4-4-and-0-8-Consolidated-Net-Premiums-Written-of-15-1-Billion%2C-Up-1-9-%2C-with-P-C-and-Life-Insurance-Up-1-9-and-1-4-P-C-Combined).
 
+### What reaches the annual result
+
+When a reviewer finds an omission before signing, the commercial decision is still open. The underwriter might ask for more information, propose a lower limit, offer a different premium or decide the risk lies outside the business they want to write. The first outcome can increase work per file. The second changes maximum exposure. The third depends on the customer accepting and the last also removes the premium. Counting all these outcomes as avoided losses would confuse decisions with payments.
+
+I would begin with renewals due in the same month. I would keep records of files withdrawn before quotation and offers the customer declined. I would then look at business retained, premium earned over the months of cover and claims reported. A portfolio that has stopped accepting refrigerated warehouses could show fewer spoilage claims even if the system is just as poor at interpreting the refrigeration clause.
+
+To avoid that bias I would repeat the reading exercise on a fixed sample of documents predating the change. A specialist blind to the version that processed them would record omissions by exposure and importance to the decision. I would then compare the results with the business actually renewed. If the first exercise improves while the second deteriorates, I would examine incoming risks and documents unlike those in the sample. That helps separate what the system learned from a deliberate decision to move into another market.
+
+## Three documents a search can mix up
+
+A search for equipment breakdown and loss of refrigeration returns documents from the group itself that answer quite different questions. All mention the equipment the broker is concerned about. If the search evaluation simply checks whether that phrase appears in a Chubb publication, all three might count as hits. For the warehouse underwriter, the difference begins on the cover.
+
+In Australia the [commercial property wording for retailers](https://www.chubb.com/content/dam/chubb-sites/chubb-com/au-en/businesses/policy-wordings-and-documents/chubb-pcpy-open-isrret-pw-0225-benchmarq-retail-property-policy-wording.pdf#page=44) identifies goods stored at the premises in its section on temperature. Examples include wine and certain medical products. One event described is a utility interruption caused by damage to the supplier’s property. The text refers to the conditions under which that damage would have been covered had the property been insured under the policy’s own property damage section.
+
+The cross-reference makes it important to keep two parts of the document together. If the first passage ends at the word electricity and the second begins with the conditions on damage, a search ranking passages by similarity to the broker’s question could place the first near the top and the second several screens below. The reviewer needs the qualification that changes the answer even if it shares hardly any words with the query.
+
+In Singapore the [machinery breakdown product description](https://www.chubb.com/sg-en/business/boiler-machinery-breakdown-insurance.html) lists business interruption and cover for goods in cold storage as options. That is a reason for the broker to ask which options the customer bought. Answering the warehouse question would also require the record of that choice. Finding a feature among the insurer’s commercial offerings leaves that check outstanding.
+
+The [Canadian equipment breakdown brochure](https://www.chubb.com/content/dam/chubb-sites/chubb-com/ca-en/individuals-families/products/documents/pdf/equipment_breakdown_brochure.pdf#page=4) belongs to the residential Masterpiece range. A home insurance document can be very precise about food spoilage and score exceptionally well in a search about refrigeration. I would deliberately include it as a difficult test. The system should recognise the country and customer type before taking a sentence from the brochure to the desk handling a commercial renewal.
+
+## The same failure seen across the portfolio
+
+Chubb’s [account of risk management](https://about.chubb.com/governance/business-practices.html) describes combining internal and external information and studying correlation and diversification. Return to the warehouses in the opening example. If the same provider supplies both with electricity, one event could affect both inventories at the same time. Assessing that exposure requires knowing which supply facility they share. The policyholder’s postal address might be in another city and identical across dozens of premises.
+
+Imagine two premises each holding €100,000 of stock. To isolate dependence, assume each has a 1% annual probability of losing all its stock and otherwise suffers no loss. The expected cost at each site would be €1,000. Together they would have an expected loss of €2,000 whether failures were independent or always came from the same incident.
+
+With independent failures the probability of losing both inventories in the same year would be 0.01%. With a common failure always affecting both it would be 1%. This comparison uses gross damage to stock and deliberately leaves out deductibles and limits. It does not estimate a Chubb payment. It shows what goes missing when two files describe each site accurately but leave out the connection between them.
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/decision.html", anim_shell="on") }}
+
+The [investor presentation on ChubbLLM](https://investors.chubb.com/js/pdf-js/web/viewer.html?file=https%3A%2F%2Fs201.q4cdn.com%2F471466897%2Ffiles%2Fcontent_files%2F2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf) describes the ambition to reproduce aspects of expert work. In an exercise like this I would ask an underwriter to identify missing dependencies before showing them the model’s proposals. If the system retrieves the right wording but the file still fails to identify shared supplies, the team needs to establish whether another document contained that information or nobody asked the broker for it.
+
 ## Reading a document and deciding what to cover
 
 One figure in the investor presentation is easy to overinterpret. In North American claims, Chubb says it ingests, enriches and processes 90% of documents without manual intervention. A single claim might contain twenty documents. If two require review, an insurer can process 90% of the documents automatically and still need someone to open that file. Even when all twenty documents have been read correctly, a difficult decision can lie ahead. [Chubb, automation by activity, slide 15](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=16).
@@ -65,6 +97,16 @@ For underwriting, the company describes three sources of information. Alongside 
 Return to the refrigerated stock. The broker’s latest email expressly asks for protection against a failure of the external power supply. Last year’s schedule describes a refrigeration unit the business has since sold. A tool could transcribe both documents perfectly and still give too much weight to the old wording. To catch the error, the underwriter needs to see which equipment is in place today, which event triggers payment and where each proposed condition came from. A single confidence score for the recommendation offers little help in resolving that conflict.
 
 **The test I would run.** Submit two versions of the same file in an evaluation environment. In one, equipment breaks down on the premises. In the other, the failure occurs off site. Keep the stock value, duration of the interruption and deductible constant. If the tool offers identical protection, ask a reviewer to locate the wording that justifies treating the two events alike. The answer could be correct if the quote contains an explicit extension for off-premises utility failures. A reader can check the clause.
+
+## What changed in the final version
+
+At four in the afternoon the broker requests an exception in writing. At five a new proposal is prepared and at six an acceptance arrives. In the meantime someone has replaced the attached inventory to include a newly leased building. The reviewer has a very specific question. Which list of premises was the person accepting the exception looking at, and which list went into the documents issued?
+
+As a reference for organising the review, [Lloyd’s discusses contract certainty](https://www.lloyds.com/market-resources/customer-oversight/master-policies/policy-level-requirement-six) in the context of group and master policies. It distinguishes coverage terms and the responsibilities of those handling documentation. I would carry that distinction into the reading test. One column would record what was requested and another who had authority to accept the change. The wording of a message, however convincing, cannot answer both questions by itself.
+
+In the United States the [NAIC overview of AI uses](https://content.naic.org/insurance-topics/artificial-intelligence) and its [model bulletin for insurers](https://content.naic.org/sites/default/files/cmte-h-big-data-artificial-intelligence-wg-ai-model-bulletin.pdf.pdf#page=5) raise another question. How does an insurer know that an application behaves as expected in decisions affecting customers? I would use those references to help assess the system. Interpreting a particular policy still requires the actual file and the framework applicable in that market.
+
+I would draw a second sample of requests that never resulted in an amendment. Some will contain an explicit refusal. Others will have been replaced by a different proposal. I am particularly interested in requests with no identifiable response. In a review starting from endorsements issued, each of those messages would have zero chance of selection and the apparent rate of omissions could be artificially low.
 
 ## How to find mistakes that get approved
 

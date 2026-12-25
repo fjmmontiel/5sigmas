@@ -4,7 +4,7 @@ seo_title: Accenture and AI · How much time does a faster bid save?
 description: What Accenture’s reported 50% productivity gain on first drafts means and how to check whether the time saving survives technical and legal review.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -48,6 +48,12 @@ Neither statement isolates the expense of responding to tenders. Applying a 50% 
 
 **My interpretation.** The most interesting part of the calculation lies at the boundary between selling and delivering a service. An hour saved by a salesperson can turn into two hours for an architect trying to reconstruct the basis of a promise. Once the error makes it into a contract, the delivery team inherits the correction. Each manager may have a plausible explanation for the movement in their own budget while the fate of the original bid remains a mystery.
 
+### Which bid came off the calendar
+
+Released time can also change the selection of tenders. A team normally reserves the most expensive work for opportunities it considers viable. Cheaper first drafts can bring clients back into consideration after capacity constraints previously ruled them out. The overall win rate could fall while the number of profitable contracts rises. I would ask for the invitations received before anyone decides to bid, including those that went unanswered.
+
+To track selection I would keep the reason for declining and the margin estimate recorded when choosing to bid. Faster writing is unlikely to rescue an invitation requiring a local presence the company lacks. Another arriving two days before the deadline could become viable if references are ready. The mix of those invitations helps estimate how much new sales activity the saved hours can support.
+
 ## Before generating text, decide which contract to learn from
 
 Accenture says it consolidated several Salesforce instances into a common customer management platform. It also brought its proposal teams together. Within that structure it automated tasks such as capturing meeting minutes and standardised the forums that decide whether an opportunity should proceed. It reports a productivity improvement of more than 35% for these activities. The 50% figure applies to a particular use of generative AI, drafting the initial response to a tender. [Accenture, sequence of changes to the sales organisation](https://www.accenture.com/en/case-studies/about/sales-transformation).
@@ -55,6 +61,26 @@ Accenture says it consolidated several Salesforce instances into a common custom
 These are improvements to activities with different starting points. Combining their effects on a bid would require the original hours for each activity, the share of proposals passing through it and any changes in the workload of the next person in line. Shortening one meeting can free up five specialists at once. Minutes generated in seconds can still wait for the same approval.
 
 The common platform opens up a more valuable possibility in the certification example. If each piece of evidence carries the site, expiry date and services it covers, the team can retrieve the correct record before it starts writing. An approved answer for a previous customer is a good clue about what to look for. Certifying the third site requires a current document that actually includes it. This is a proposed control for the example. Accenture’s case study does not describe this particular check.
+
+## The contract that cannot travel with the example
+
+On Tuesday morning the team finds an old proposal matching the new tender almost word for word. The earlier client had ten sites and wanted service in three languages. The new client has eight sites and needs the same languages. The assistant retrieves a schedule, a transition plan and the name of the delivery lead. The writer appears to have only the site count to change. Each of those three items needs a different check.
+
+A [Salesforce interview about Accenture’s internal trials](https://www.salesforce.com/customer-stories/accenture-rajendra-prasad-and-sara-porter-interview/?bc=OTH) describes support for sellers across an opportunity, from the request for proposal to client interactions. [Accenture also offers Agentforce projects](https://www.accenture.com/en/edge/services/ai-data-automation/ai-agentic-platform/agentforce) involving multi-step workflows. The supplier perspective and the experience as a user help explain two distinct businesses. Hours saved on its own bid and an implementation billed to another organisation would appear in different places in its accounts.
+
+The [Einstein Trust Layer documentation](https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_arch.htm&language=en_US&type=5) helps investigate how business information reaches a query. Before assuming which checks apply to a particular bid I would ask for the actual configuration. In its [considerations for service agents](https://help.salesforce.com/s/articleView?id=service.service_agent_ethics.htm&language=en_US&type=5), Salesforce points to the need to check which features are available and enabled. That document deals with a different type of agent. It illustrates the risk of treating a catalogue of capabilities as a record of what is running.
+
+A seller may have access to the prior contract through having worked on it and still need permission to identify the client in a new proposal. In reviewing the first draft I would distinguish claims about general team capabilities from statements revealing another client’s results. “We provide service in three languages” can be checked against available staffing. “We cut this customer’s wait by 40%” also needs the underlying measurement and a decision on external use.
+
+The schedule conceals a less obvious problem. The original ten sites might share one time zone while the new eight span three. Copying the old rota would preserve apparent coverage in each language yet could leave early mornings uncovered in one region. A useful comparison translates local schedules into hours that the delivery team must cover simultaneously. The staffing lead can check that calculation before the seller commits to a price.
+
+The project director’s name calls for a third enquiry. Someone who delivered the previous contract successfully may be booked with another client until December. Citing that experience and reserving the person’s time for a future date are different decisions. I would keep the availability confirmation date next to each proposed role and repeat the check if the buyer delays the start. Costs can change without a single change to the tender wording.
+
+### The review that holds up submission
+
+I would measure how long each reviewer works on the document and how long it waits. If legal, operations and finance work in parallel, finishing finance two hours earlier will not advance submission while operations is still checking the schedule. A reliable exception list delivered on Tuesday might let the only person available on Wednesday respond before going on leave. One hour of advance notice can matter more than several writing hours saved on Thursday.
+
+[Accenture’s account of its sales transformation](https://www.accenture.com/en/case-studies/about/sales-transformation) identifies where the team reports an improvement in bids prepared with AI. To see who benefits, I would examine review comments that disappeared, new ones that had to be added and the delivery date the buyer saw. If the first draft arrives earlier while the final version still needs the same corrections to hours and staffing, the next investment might go into keeping capacity information current.
 
 ## Two ways to read the 50% claim
 
@@ -79,6 +105,24 @@ The words “up to” matter. Multiplying 70,000 by 20% and calling the result a
 For Tuesday’s tender I would distinguish three permissions. Locating the certificate gives the salesperson evidence to read. Attaching it to the bid requires checking that it covers the service and can be shared with this customer. Marking the requirement as met can remove a warning from the approver’s screen. For that last action I would want a record of the document, its scope, its validity and who accepted any exception.
 
 {{ include_html("snippets/analisis-de-empresas/europa/accenture/centros.html", anim_shell="on") }}
+
+## From a winning proposal to the first billable month
+
+In its [May 2026 quarterly filing](https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/acn-5-31-2026-10-q.pdf#page=28), Accenture explains that new bookings include new agreements, renewals, extensions and modifications to existing contracts. They can also include contracts coming from acquisitions. Adding a region to a five-year service can generate bookings without winning a new customer. The recorded amount also leaves open how much credit belongs to a writing tool.
+
+The filing also distinguishes how managed services and consulting convert to revenue. Multi-year work generally converts more slowly. I would compare winning bids within each service type and follow the first months of activity. A sales campaign closing more long contracts can lift total bookings yet take several quarters to show its full effect on revenue. The observation window changes how the same group of bids looks.
+
+The [2025 annual filing](https://www.sec.gov/ixviewer/ix.html?doc=%2FArchives%2Fedgar%2Fdata%2F1467373%2F000146737325000217%2Facn-20250831.htm) identifies the ability to recruit, train and retain people with the necessary skills as a business risk. That constraint matters when several sellers build proposals around the same success story. Each may assume the same specialist is available without knowing another team has also put them in a bid. The problem surfaces precisely when both teams win.
+
+Imagine a small unit that can start four projects per quarter. Each contributes €30,000 after variable delivery costs when staffed internally. Preparing four additional bids costs a combined €12,000 in reviews, meetings and tools. Two are won. If two slots remain, those contracts contribute €60,000, leaving €48,000 after the extra sales effort.
+
+Now assume that delivering each project beyond available capacity requires another €27,000 in external help. That project’s contribution drops to €3,000. With both slots already taken, the two wins produce €6,000 before preparation costs. The incremental result is a €6,000 loss. I have held the win rate, price and proposal content constant to isolate the effect of availability.
+
+{{ include_html("snippets/analisis-de-empresas/europa/accenture/decision.html", anim_shell="on") }}
+
+Delaying the start deserves a separate calculation. I would ask how long the client can wait and which milestones must stay put. If internal staff start the following month, some contribution may be recovered at the expense of later cash receipts. If the buyer shortens transition to keep the final delivery date, two teams may need to work side by side for weeks. The signing date cannot distinguish those paths.
+
+To complete the test I would link the bid, contract and first time record. I would compare the staffing and rates estimated on Tuesday with those committed on Friday and those that actually reached the project. An isolated discrepancy could reflect illness or a client request. A series of bids consistently underestimating external help would point to a sales assumption worth revisiting before increasing bid volume.
 
 ## The test at project handover
 

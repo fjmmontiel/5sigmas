@@ -4,7 +4,7 @@ seo_title: Spotify and AI · How much listening time does DJ add?
 description: What DJ’s 25% share of listening measures, how to separate the voice from the song choices and what usage can tell us about Premium renewals.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -50,6 +50,12 @@ Monthly average revenue per Premium user, or ARPU, is quarterly segment revenue 
 
 The company breaks down the 42-cent increase in ARPU from the same quarter of 2025. It attributes 48 cents to price increases and eight to currency movements. The mix of products and markets took fourteen cents away. That gets us from €4.53 to €4.95. [Spotify, explanation of the year-on-year change](https://s29.q4cdn.com/175625835/files/content_files/Q3-2026-6K-Filing.pdf#page=32). The three components account for the reported movement. If DJ helps sustain a price increase, its contribution would be mixed in with other reasons to keep paying. Crediting it with another 42 cents would count the same movement twice.
 
+### The account that kept paying without returning to DJ
+
+A listener might discover a playlist through DJ, save it and spend the following months going straight to it from the library. A feature usage report would count a departure. Across the whole service this could be a subscriber who found something worth paying for. I would retain the origin of the first save and the entry point of later plays to describe that path without automatically crediting the discovery for renewal.
+
+The reverse case is a household where several people use DJ frequently while the person paying decides to cancel after a price change. Both stories could produce the same fall in active DJ listeners and opposite revenue consequences. Connecting sessions to the billing calendar and distinguishing plan changes, actual cancellations and inactivity shows which part of the movement matters to the product lead and which to the team preparing the accounts.
+
 ## What happens when DJ speaks?
 
 Spotify’s original explanation describes three separate jobs. The recommendation system draws on listening history to select music. Editors bring their knowledge of artists and tracks to the process that generates commentary. Voice technology turns text into a spoken introduction. Spotify identifies Xavier Jernigan as the model for the first DJ voice and describes the role of Sonantic technology. [Spotify, conversation with the people who built DJ](https://newsroom.spotify.com/2023-03-08/spotify-new-personalized-ai-dj-how-it-works/).
@@ -62,6 +68,30 @@ The November 2026 update adds voices and lets users mute commentary between trac
 
 {{ include_html("snippets/analisis-de-empresas/europa/spotify/retorno.html", anim_shell="on") }}
 
+## When the listener asks for a change
+
+A listener puts music on while working. A few minutes later they ask DJ for something different. The selection changes and the music plays for an uninterrupted hour. Another listener makes the same request and skips six tracks before saving one. The first session has fewer interruptions. The second leaves someone with a track they might return to for months. Deciding which worked better depends on what each listener was trying to do.
+
+[Spotify’s research on satisfaction with music discovery](https://research.atspotify.com/publications/understanding-and-evaluating-user-satisfaction-with-music-discovery) combined interviews, surveys and behavioural analysis. A listener’s goals change the meaning of their actions. Playing a song to the end can mean enjoying it, finding it suitable background listening or having walked away from the phone. To tell those possibilities apart I would ask a small sample what they wanted to do when they opened the app and whether they succeeded. I would keep the answer alongside the sequence of actions.
+
+The [original account of DJ](https://newsroom.spotify.com/2023-03-08/spotify-new-personalized-ai-dj-how-it-works/) helps interpret a session where the system takes the initiative and the listener chooses whether to continue. The [introduction of voice requests in May 2025](https://newsroom.spotify.com/2025-05-13/dj-voice-requests/) adds another observation. Some listeners can now explain where they want the session to go. That signal helps study what happens after a request. It also selects people willing to interrupt what they were doing to speak to the app.
+
+Directly comparing people who speak with those who listen in silence would mix response quality with the circumstances of use. A commuter on a crowded train may prefer typing. Someone home alone might try several requests out of curiosity. To isolate the contribution of the new control I would compare groups given the same opportunity to discover the feature and retain people who never made a request in the count.
+
+## Discovering an artist everyone else just discovered
+
+[Research on listening diversity at Spotify](https://research.atspotify.com/publications/algorithmic-effects-on-the-diversity-of-consumption-on-spotify) represents songs through consumption patterns and studies how closely related an individual’s listening choices are. That approach can distinguish songs by different artists often played together from songs that take listeners into very different repertoires. Counting new names is easy to explain. It can overstate how far the listener’s selections have actually moved.
+
+A [study on reinforcement learning and diversity](https://research.atspotify.com/2021/3/shifting-consumption-towards-diverse-content-via-reinforcement-learning) also considers the overall popularity of tracks. This second dimension matters for understanding who receives attention. An artist can be entirely new to one person while already accounting for a substantial share of plays in the country. Recommending that artist to someone who listens to a different genre can broaden one person’s repertoire and concentrate more of the audience on a few names at the same time.
+
+Consider a hundred listeners each saving a track by an artist they have never played before. The individual measure records a hundred discoveries. If everyone chooses the same artist, one artist gains listeners. If the listeners split evenly among twenty artists, each gains five. Both cases could produce the same session length and reported satisfaction. Discovery would be distributed very differently.
+
+{{ include_html("snippets/analisis-de-empresas/europa/spotify/decision.html", anim_shell="on") }}
+
+The chart holds the discovery count constant and divides the hundred choices evenly within each scenario. Actual selections may be much less even. I would request the share going to the most frequently chosen artist and the share reaching artists with small prior audiences. I would repeat the count excluding releases backed by large simultaneous campaigns. This separates a change in the system from a week when many listeners were already looking for the same release.
+
+I would return to those hundred listeners. A second play chosen from the library differs from one the system schedules again on its own. I would retain the date of the voluntary choice, where it started and the days since the initial recommendation. That distinction helps a product team learn whether DJ is building a collection that remains useful even when the feature is switched off.
+
 ## Separating the music, the voice and the habit
 
 **Proposed test.** Start with Premium accounts that have yet to use DJ and measure a few ordinary weeks before the trial. Separate people who already play music every day from those who open the app once a week. Within each group, randomly assign an invitation to try DJ or an equally prominent invitation to an existing personalised playlist. Keep all the features customers have paid for available. What changes is the suggestion each user receives.
@@ -73,6 +103,24 @@ In a second test with the same set of songs, compare starting DJ with commentary
 {{ include_html("snippets/analisis-de-empresas/europa/spotify/prueba.html", anim_shell="on") }}
 
 The main measure would be the change in weekly minutes per assigned account across all of Spotify. Include days with zero listening and break down music, podcasts and audiobooks. If DJ gains sixty minutes while podcasts lose forty, the app gains twenty. If the remaining twenty come from a saved playlist, the total stays flat. I would add a measure of time saved in choosing music. Someone can spend two minutes less deciding what to play, hear exactly the same songs and be glad to have found them sooner.
+
+## The Monday when the test looks won
+
+A team may see usage rise on the Monday after launch. By Tuesday accounts that joined late in the week have barely had time to return. [Spotify’s engineering note on sequential testing](https://engineering.atspotify.com/2023/07/bringing-sequential-testing-to-experiments-with-longitudinal-data-part-1-the-peeking-problem-2-0) addresses the risks of repeatedly inspecting an experiment with observations accumulating over time. I would agree in advance how long an account needs to be observed to measure repeat use and at which points the team may make a decision.
+
+If the feature reaches one market before another, a gap in listening between countries could predate DJ. [Spotify’s analysis of difference-in-differences methods](https://engineering.atspotify.com/2023/9/how-to-accurately-test-significance-with-difference-in-difference-models) suggests another comparison. I would measure the change within each market and then subtract the changes. Before interpreting the result I would check for trends already diverging in previous weeks and for pricing or catalogue changes around launch.
+
+Suppose weekly listening per account rises from 200 to 220 minutes in the first country and from 160 to 175 in the second. Comparing endpoints alone gives a 45-minute gap. The first country gained twenty minutes and the second fifteen, leaving five minutes of differential growth. A local event independently adding five minutes would explain the entire result. The arithmetic illustrates the assumption that would need defending before crediting DJ.
+
+Spotify has also studied [how to anticipate long-term outcomes](https://research.atspotify.com/2023/7/optimizing-for-the-long-term-without-delay) from early signals. To assess DJ I would set aside older account cohorts with known outcomes. Using their first days I would try to predict who still used the service several months later. I would compare that prediction with one using only membership length, plan and listening frequency before launch. Some retention could have been predictable well before listeners tried the product.
+
+### Who pays for a longer session
+
+For someone already paying a fixed subscription, twenty extra minutes could greatly improve the experience while leaving this month’s payment unchanged. The economics could show up at renewal. On the advertising-supported plan I would check how many ads were served and how much additional revenue they generated. A session replacing another monetised session in the same app may change where an ad appears and barely affect overall revenue.
+
+On the cost side I would distinguish preparing the product in a language from work repeated for each request. If a new voice requires an upfront investment shared among many accounts, average cost depends on the returning audience. If expenditure rises with every query, the most enthusiastic users may also be the most expensive to serve. I would ask for both components before translating engagement into a margin estimate.
+
+The figure most likely to change an expansion decision is repeat use beyond launch week. A burst of curiosity can concentrate usage costs and disappear before the first payment. A smaller audience that returns regularly and keeps a subscription could justify a larger investment. I would retain accounts that stopped listening in the original denominator and record plan changes separately.
 
 ## The household holds the subscription
 

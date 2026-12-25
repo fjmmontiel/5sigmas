@@ -4,7 +4,7 @@ seo_title: Zurich and AI · How much sooner does the quote arrive?
 description: Zurich reports a 78% processing time reduction in UK commercial underwriting. How to check what the broker and customer actually gain.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-23'
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -52,6 +52,14 @@ The company links the change in losses to improvements in motor and property por
 
 That leaves room for two symmetrical mistakes. Crediting the UK workbench with the improvement in the combined ratio would overlook claims. Concluding that the tool failed because expenses took a larger share would overlook the acquisition and commissions. I would look for Monday’s minutes in the work records of the people who received those applications.
 
+### Comparing two renewals
+
+A broker might concentrate renewals on the first day of the year and spread the rest over subsequent quarters. To find out whether released capacity changes the outcome I would check how many days before expiry the first complete submission arrives and how much time is left to negotiate once the quote is received. Saving twelve hours in February may matter little to a contract expiring in June. The same hours on the last working day of the year could decide whether a client still has two offers to choose from.
+
+I would record the first price, outstanding conditions and the last version accepted. An indicative price received in the morning can help negotiations. Its value differs from a complete proposal the broker can take to the client. Comparing a clock that stops at the initial indication with one ending at the firm offer would reward whichever channel first uses the word response.
+
+Selection matters too. If the new system allows immediate declines for risks the company does not want, average response time will fall even if no accepted customer receives a quote sooner. I would report early declines, submissions awaiting information and firm quotes separately. A prompt refusal also frees the broker to approach another insurer. Its value is better captured by the days remaining to do so than by Zurich’s conversion rate.
+
 ## What the underwriter sees on opening a file
 
 At its investor day on 17 November 2026, Zurich presented commercial underwriting as a sequence covering submission intake, risk triage, assessment and the underwriter’s decision. Lisa Williams, introduced as Chief Underwriting Officer for International Commercial, took part in the discussion of how the work is changing. [Session participants](https://www.zurich.com/-/media-assets/project/zurich/dotcom/investor-relations/docs/events/investor-day-presentation-2026.pdf#page=34) and [commercial underwriting process](https://www.zurich.com/-/media-assets/project/zurich/dotcom/investor-relations/docs/events/investor-day-presentation-2026.pdf#page=35).
@@ -59,6 +67,28 @@ At its investor day on 17 November 2026, Zurich presented commercial underwritin
 For the fleet, taking in the documents means identifying registration numbers, dates and duplicate vehicles. Triage requires deciding whether there is enough information to pass the case to someone who can price it. Assessment means finding out whether the new vans do the same work as the old ones. Long-distance deliveries at night can introduce a different exposure from daytime trips around town. The final decision includes which terms to offer and whether to bring in a specialist.
 
 Consider three responses that might look identical in a speed report. The first asks the broker to resend all the documents. The second identifies two registration numbers without a history and asks when they joined the fleet. The third assumes those vehicles had no accidents. All three can be produced in eleven minutes. Only the second narrows down the question without turning missing data into a statement of fact.
+
+## A warehouse moves between emails
+
+A broker renewing an industrial programme might send the property schedule on Monday and correct an address on Tuesday. The first file contains declared values for twenty buildings. The second mentions just one. The message says “replaces the previous one”. Does that mean the whole document, the record for that building or a single spreadsheet cell? Depending on the answer, the system could retain the other nineteen buildings or lose them in one update.
+
+In [its account of email processing](https://www.zurich.com/commercial-insurance/sustainability-and-insights/commercial-insurance-risk-insights/the-email-challenge-easing-the-pain-with-artificial-intelligence), Zurich describes submissions with several attachments arriving from intermediaries and the conversion of scattered information into structured data. The company returns to the issue in [a discussion between its underwriting and technology leaders](https://www.zurich.com/commercial-insurance/sustainability-and-insights/commercial-insurance-risk-insights/scaling-ai-with-confidence-the-smart-approach-to-unlocking-business-value) about feeding that information into submission and pricing systems. The delicate step in our example lies between those moments. Extracting the new address leaves the system with a field it still needs to match to the right building.
+
+If the street has been renamed, the building may occupy the same coordinates and retain the fire protection recorded by the engineer. If the business moved the goods into another warehouse, the declared value could be identical while the previous inspection loses relevance. Address similarity could score a move next door higher than an administrative street renaming. The underlying risk would move in the opposite direction.
+
+In a test file I would want the reviewer to be able to open the original spreadsheet cell, the sentence amending it and the last inspection associated with that location. I would measure time until the reviewer can explain what changed. Counting populated fields rewards a system that copies the address column and accepts all of Monday’s other data. Checking a single change may require reading both complete versions.
+
+## What can move without retyping
+
+Zurich offers corporate customers the [My Zurich portal](https://www.zurich.com/commercial-insurance/tools/my-zurich) and describes a [connector for exchanging data and documents](https://www.zurich.com/commercial-insurance/tools/my-zurich-api-connector) with other systems. Both suggest a useful comparison when valuing investment in automated email reading. When brokers already have well-identified data and can supply them in structured form, manual copying could be eliminated at source. Measuring against a wholly manual process would overstate the opportunity left for AI.
+
+Before comparing routes I would ask which way data can travel. Receiving an insurer’s document in a broker’s system could save a download and manual filing. Sending an amendment from that same system and learning whether it was accepted would solve another part of the task. A contract might have the first capability and still rely on email for the second. Timings for each should reflect the operations that the connection actually supports.
+
+[Lloyd’s modernisation blueprint](https://assets.lloyds.com/assets/lloyds-blueprint-two/1/lloyds-blueprint-two.pdf#page=41) describes electronic exchange between broker and insurer during placement. Its [Core Data Record](https://www.lloyds.com/market-resources/requirements-and-standards/core-data-record) identifies information required to process the transaction. This market example helps distinguish a document from the information required downstream. A field can appear in the contract and be legible to both parties while the accounting application still lacks the version of the transaction to which it belongs.
+
+[ACORD’s standards](https://www.acord.org/standards-architecture/acord-data-standards) offer another reference point for those exchanges. A cost comparison should separate the initial work of agreeing what each field means from the repeated work of interpreting each submission. A broker bringing thousands of similar risks may justify a dedicated integration. For one negotiating a single unusual placement each year, the fixed cost per file could consume the entire saving on transcription.
+
+[EIOPA’s opinion on AI governance](https://www.eiopa.europa.eu/document/download/8953a482-e587-429c-b416-1e24765ab250_en?filename=EIOPA-BoS-25-007-AI+Opinion.pdf&prefLang=fi#page=11) raises questions about human oversight. For the warehouse move I would ask what an underwriter can do when the two channels disagree. Seeing the mismatch without being able to hold the second quote would leave the team looking for a way to withdraw it later. I would check whether there is time to resolve the question and who retains responsibility while waiting for the broker’s reply.
 
 ## What two hundred thousand hours tell us
 
@@ -71,6 +101,24 @@ The slide does not equate that scope with the UK workbench. Nor does it provide 
 There is a useful check we can make under explicit assumptions. Imagine a starting point of a thousand applications and a hundred policies sold. If both reported growth rates applied to precisely the same cohort and period, applications would rise to 1,430 and contracts to 117. The ratio would go from 10% to 8.2%. The team would have signed more contracts while converting a smaller fraction of applications. This conditional example cannot establish Zurich’s actual conversion rate.
 
 The explanation could be favourable. Extra capacity allows a team to examine applications it previously turned away for lack of time and accept only those that fit. Equally, the team might be generating more quotes with little chance of success and diverting specialists from the most attractive risks. To distinguish these explanations I would want to know which additional files came in, how much premium they represented and what they cost to handle.
+
+## How many submissions pay for the connection
+
+Consider two hypothetical quotes for receiving the same information from a broker. With assisted email reading, checking each submission and correcting errors costs an average of twelve euros. A direct connection costs €18,000 a year in annualised development and support plus three euros per submission. Both routes include the same subsequent technical review. The difference covers only the work of preparing the data.
+
+Each submission using the connection saves nine euros of variable work. It would take 2,000 submissions a year to recover €18,000. If the broker submits 3,000 applications and only half fit the agreed format, the relevant volume is 1,500. The fixed cost would still be €4,500 short of recovery and the insurer would need to retain a route for applications outside the agreed format.
+
+{{ include_html("snippets/analisis-de-empresas/europa/zurich/decision.html", anim_shell="on") }}
+
+The curve could change the following year. If the broker acquires another book and retains the original identifiers, the integration might require a new mapping table. Adopting a common identifier could expand eligible volume with little extra support expense. I would request the second year’s maintenance invoice and the log of submissions rejected because of version differences. Those two records allow the initial decision to be revisited without repricing the entire book.
+
+### When the correction arrives after pricing
+
+In the twenty-building example the customer may already hold a quote by Tuesday. If the new location requires repricing, I would track both the correction in the underwriting system and the withdrawal of the previous version from the broker’s channel. An update completed in five minutes can coexist with an old PDF that the customer keeps open all afternoon. I would ask which document they used when comparing offers.
+
+To assess underwriting capacity I would record the two tasks the specialist put aside while reconstructing the change. One could wait until tomorrow. The other was due at noon. Pricing the lost opportunity would be difficult because the customer might have declined the offer. It is possible, though, to count requests that expired unanswered and see whether the number falls after integration.
+
+The comparison should preserve the mix of risks. A renewal retaining all twenty buildings and one replacing ten may contain the same number of rows yet require very different hours of work. I would match transactions by material changes, initial data quality and deadline. Time between the last valid data item and the first usable quote then offers a service measure that both parties can understand.
 
 ## The clock the broker watches
 
