@@ -4,7 +4,7 @@ seo_title: Morgan Stanley · Cómo aplica la IA
 description: Documentar una reunión con el cliente · Consultar y sintetizar investigación interna
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: morgan-stanley-video.mp4
@@ -57,6 +57,18 @@ El anuncio de junio de 2024 señala que, con consentimiento del cliente, Debrief
 El consentimiento determina si puede utilizarse la captura descrita. Si falta, el asesor necesita una ruta alternativa de notas manuales. Un cambio de opinión durante la reunión requiere aplicar el procedimiento establecido por el banco. El cálculo de cobertura debe incluir estas reuniones elegibles y no elegibles. Un porcentaje calculado solo sobre sesiones grabadas puede ocultar la proporción real del trabajo al que llega la herramienta.
 
 Una nota puede recoger correctamente el tema y omitir una fecha acordada. El asesor debe comprobar compromisos, responsables y plazos antes de finalizar el seguimiento. Una evaluación puede contar omisiones por reunión y correcciones por tipo. Las reuniones con varias personas pueden necesitar más revisión. Si se comparan con conversaciones breves, el tiempo medio puede cambiar por la mezcla de reuniones y no por la herramienta.
+
+## Lo que el cliente dejó pendiente
+
+«Lo decidiré cuando venza el depósito» puede aparecer en un resumen como una decisión tomada. El asesor encontraría en el borrador las palabras correctas y una tarea con la fecha equivocada. Revisaría primero las frases condicionales y los plazos, antes de pulir el tono del correo.
+
+El [lanzamiento de Debrief](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) y el [reconocimiento de Celent](https://www.morganstanley.com/press-releases/morgan-stanley-wins-2025-celent-model-wealth-manager-awards) describen la herramienta desde dos momentos distintos. La [organización de la IA en la firma](https://www.morganstanley.com/about-us/technology/artificial-intelligence-firmwide-team) da contexto al despliegue. Para evaluar el resultado pediría una muestra de reuniones autorizadas en las que el cliente dejó una decisión abierta.
+
+Los materiales de FINRA sobre [supervisión](https://www.finra.org/sites/default/files/2026-03/FEFQ1_2026.pdf#page=3) y [usos emergentes](https://www.finra.org/sites/default/files/2025-12/2026-annual-regulatory-oversight-report.pdf#page=25) orientan las preguntas para el revisor. Separaría los errores del borrador de los que llegan al registro final y comprobaría si una corrección en el correo se propagó a la agenda.
+
+En veinte borradores hipotéticos hay ocho compromisos mal clasificados. Corregir siete en el correo deja uno visible al cliente. Si solo se actualizan cuatro tareas, el equipo sigue teniendo cuatro recordatorios incorrectos.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/decision.html", anim_shell="on") }}
 
 ## AskResearchGPT reúne investigación
 

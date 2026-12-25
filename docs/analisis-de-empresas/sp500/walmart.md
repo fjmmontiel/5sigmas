@@ -4,7 +4,7 @@ seo_title: Walmart · Del carrito a la estantería
 description: Pasar de buscar un producto a preparar una cesta · Preparar el turno nocturno de reposición
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: walmart-video.mp4
@@ -79,6 +79,16 @@ El aumento de uso comunicado puede ser compatible con una conversión estable. U
 Una sustitución aceptada puede mantener el pedido y cambiar su margen. El equipo puede registrar si el producto propuesto estaba disponible al realizar la consulta y al preparar la cesta. Una diferencia entre esos momentos ayuda a localizar la pérdida. Si la causa es un inventario desactualizado, el coste de corregirlo debe compararse con el de añadir recomendaciones.
 
 En octubre de 2026 Walmart amplió el acceso a millones de compradores y describió entrada por texto, voz e imagen. La ampliación cambia el conjunto de usuarios potenciales. Una comparación anterior y posterior necesita separar el efecto de acceso del cambio de comportamiento entre quienes ya podían utilizar la herramienta. La publicación presenta funciones disponibles y una expansión de alcance, con resultados comerciales pendientes de medición específica.
+
+## Lo que llega a la puerta
+
+Una clienta añade doce artículos desde una lista fotografiada. Al preparar el pedido faltan tres. La tienda ofrece alternativas y la clienta acepta una. En la pantalla del asistente aparecen doce incorporaciones. En la puerta se entregan diez productos, solo nueve de ellos exactamente como se pidieron.
+
+La [presentación de Walmart a inversores](https://corporate.walmart.com/content/dam/corporate/documents/newsroom/events/2026-morgan-stanley-technology-media-telecom-conference/Walmart_MorganStanley_TMT_Conference_2026_Transcript.pdf#page=9) da contexto al asistente. Para reconstruir el resultado combinaría las [reglas de sustitución](https://www.walmart.com/help/article/Substitutions-for-Store-Pickup-and-Delivery-Items/c8dd3973509b42488da66a362af4666d) con las opciones de [cambio o cancelación](https://www.walmart.com/help/article/edit-or-cancel-an-order/2c7e3d99812044f8aaa65aee0eae3d1c). Una baja voluntaria antes de preparar la cesta merece una categoría distinta de un producto que la tienda no pudo encontrar.
+
+Walmart ya explicaba cómo empleaba IA para [proponer alternativas](https://corporate.walmart.com/news/2021/06/24/headline-how-walmart-is-using-a-i-to-make-smarter-substitutions-in-online-grocery-orders) y [anticipar demanda](https://corporate.walmart.com/about/samsclub/news/2022/10/27/what-do-pumpkin-pie-and-ai-have-in-common). Al evaluar Sparky mantendría constantes esos sistemas, la tienda y la franja de entrega. Una mejora de inventario podría elevar las entregas incluso entre compradores que nunca utilizaron el asistente.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/walmart/decision.html", anim_shell="on") }}
 
 ## Qué vale un pedido adicional
 

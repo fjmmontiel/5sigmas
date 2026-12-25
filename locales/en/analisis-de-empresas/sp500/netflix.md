@@ -5,7 +5,7 @@ description: Discover what to watch on TV · Find clips suitable for promoting a
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -116,6 +116,16 @@ Small groups can produce retention estimates with wide uncertainty. An inconclus
 Average precision and review time answer different questions. Better ordering can be valuable if it places suitable candidates first. The relationship depends on review budget and required quality. A trial can compare how many candidates are examined before approval. That connects technical evaluation to actual work without assuming automatic equivalence.
 
 The reported clip evaluation uses average precision. This measure summarizes how well relevant candidates rank across the retrieval result. It cannot be interpreted as the share of all catalog clips that would be approved in a live campaign. The distinction matters when a title has few usable scenes or when an editor applies constraints beyond the annotation task.
+
+## What the household would have watched otherwise
+
+A family has already chosen a series and finds the episode in the first row. The system can attribute the play to that row. Had the title been in the second row, the family might have done exactly the same thing ten seconds later.
+
+Netflix explains its [recommendation signals](https://help.netflix.com/en/node/100639/), provides a [viewing history](https://help.netflix.com/en/node/101917) and offers [profiles](https://help.netflix.com/en/node/10421). A shared profile combines several people’s choices. In a test I would keep visits from one account together and distinguish two situations. One is continuing a series. The other is discovering a title for the first time.
+
+The [system’s evolution](https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-2-d9b96aa399f5) and research on [the impact of personalisation](https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96) suggest looking at the whole session. Across two comparable groups of a thousand visits, a new row could gain eighty starts while other surfaces lose seventy. Total starts would rise by ten, before checking how much people subsequently watched.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/netflix/decision.html", anim_shell="on") }}
 
 ## From cases to the accounts
 

@@ -5,7 +5,7 @@ description: Resolve product implementation questions · Find internal opportuni
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -65,6 +65,16 @@ Document review should distinguish accuracy, coverage and usefulness. An answer 
 
 Sources need market-specific effective dates. Historical examples should include product changes and ambiguous questions. The tool should let owners investigate an answer and correct the material that originated it.
 
+## The test still missing before project closure
+
+An answer can explain a required field correctly while the customer’s system still sends it in the wrong format. To reconstruct the outcome I would follow one question from the [product catalogue](https://developer.mastercard.com/products) to the first test accepted by both parties.
+
+The [cross-border services guide](https://static.developer.mastercard.com/content/cross-border-services/uploads/Cross-Border%20Services%20Product%20Guide%20OI-DD-MTS.pdf#page=49) illustrates testing stages that can remain after a useful [assistant](https://www.mastercard.com/sg/en/news-and-trends/press/2024/october/mastercard-launches-new-gen-ai-digital-assistant-capabilities-to-enhance-customer-value.html) response. I would distinguish documentation issues, implementation errors and waits for a test slot. Even as the first group shrinks, the third may still determine lead time.
+
+Across ten illustrative projects, answering two days earlier only brings delivery forward when the test can also move. If that happens on three projects, total delivery time saved is six project-days against twenty days of documentation wait avoided.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/decision.html", anim_shell="on") }}
+
 ## Internal mobility
 
 Unlocked organizes learning, mentoring, projects and jobs. Employees can express current skills and aspirations. The tool recommends options to explore. Project owners retain assignment decisions and need to consider availability. Recommendations can make opportunities visible beyond personal networks that previously carried much of the information.
@@ -84,6 +94,8 @@ Project recommendations depend on current skill information. People develop capa
 Voluntary engagement can vary with workload and team practices. A group with more available time might engage more despite having less mobility need. Comparing rates by unit, with privacy protection, helps identify access differences. Evaluation should consider these constraints before attributing outcomes to recommendation.
 
 An employee can decline an opportunity for lack of time and accept it later. An interest record is not an assignment. Measurement should avoid counting repeated recommendations of one opportunity as multiple filled opportunities.
+
+In internal mobility I would make a similar distinction between [finding an opportunity](https://preview.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html) and spending time learning. [Reverse mentoring](https://www.mastercard.com/mea/en/news-and-trends/stories/2026/reverse-mentorship-employee-upskilling-mastercard.html) offers a way to ask what activity followed the introduction and who could verify it.
 
 ## Reading the indicators
 

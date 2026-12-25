@@ -4,7 +4,7 @@ seo_title: AbbVie · Anticipar trabajo de mantenimiento y detectar errores de mo
 description: Mantenimiento · Dar al equipo información antes de un fallo · Montaje manual · Revisar un paso durante el trabajo
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: abbvie-video.mp4
@@ -91,6 +91,18 @@ La posición de la cámara y las condiciones de la estación forman parte del si
 Un error detectado al final puede requerir revisar el lote completo. Detectarlo antes puede reducir ese trabajo, aunque el coste evitado depende de la cantidad de unidades afectadas y de la corrección necesaria. Conviene separar errores de un paso, errores propagados a varias unidades y problemas de documentación. Si una alerta evita una revisión masiva, su valor no se obtiene multiplicando cada fotograma por el coste de lote. El episodio debe contarse una vez. Una trazabilidad adecuada permite verificar qué unidades compartían la causa.
 
 La evaluación de experiencia de trabajo también importa. Una señal frecuente y poco útil puede interrumpir una tarea y aumentar la carga de atención. El sistema puede medirse mediante tiempo de revisión y frecuencia de alertas descartadas. Los operarios pueden aportar observaciones sobre situaciones ambiguas. Ese conocimiento ayuda a identificar referencias que necesitan aclaración. Las observaciones deben recogerse bajo los controles acordados y sin inferir desempeño individual a partir de señales de la estación. La decisión de ampliar necesita considerar estabilidad del trabajo y calidad, además de velocidad.
+
+## Cuando dos puestos muestran instrucciones distintas
+
+El turno de tarde empieza con una nueva versión de la guía de montaje. En un puesto se actualizó la proyección y en el otro continúa la anterior. Al comparar discrepancias entre operarios, la diferencia puede proceder de la versión que vio cada uno.
+
+Para reconstruir el episodio registraría la guía que se mostró realmente, su fecha de vigencia y las unidades que pasaron por cada puesto. Una confirmación central de distribución deja abierta la posibilidad de que un terminal conservara una copia anterior.
+
+La [guía de validación de procesos](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/process-validation-general-principles-and-practices), los materiales sobre [gestión de cambios](https://www.fda.gov/media/179081/download#page=56) y las [preguntas de la FDA sobre controles de producción](https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-regulations-production-and-process) ofrecen referencias para diseñar la revisión. El [programa de inspecciones posteriores a la aprobación](https://www.fda.gov/media/164791/download#page=24) ilustra el interés por los cambios implantados. Son referencias generales de fabricación farmacéutica. El tratamiento concreto depende del producto y del proceso.
+
+En un ejemplo ficticio pasan veinte unidades por hora por el puesto desactualizado. Si se detecta la diferencia a las tres horas, hay sesenta registros que revisar. Esa cifra mide la población expuesta a la instrucción anterior. Para saber cuántas unidades presentan un defecto hay que examinarlas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/abbvie/decision.html", anim_shell="on") }}
 
 ## Qué información falta para una cuenta completa
 

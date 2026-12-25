@@ -4,7 +4,7 @@ seo_title: Bank of America · Cómo aplica la IA
 description: Asistir durante una llamada de servicio · Preparar respuestas sobre tesorería corporativa
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: bank-of-america-video.mp4
@@ -123,6 +123,16 @@ El tamaño de la población elegible define el alcance del ensayo. Los represent
 Para interpretar el dato de empleados de AskGPS, conviene conocer la definición de soporte. Puede abarcar acceso o uso bajo el criterio del banco. Sin una serie de consultas y cierres, no se puede estimar productividad. El corpus de 3.200 documentos corresponde al lanzamiento y puede haber cambiado. La evaluación futura necesita fecha de corte y alcance de las fuentes disponibles.
 
 Las cifras de actividad comunicadas tienen fechas diferentes. Compararlas requiere conservar fecha, población y definición. El banco podría ampliar el número de usuarios mientras el uso por persona baja. Un seguimiento de consultas y cierres ayudaría a interpretar esa evolución sin confundir crecimiento de acceso con mejora de productividad.
+
+## Tres conversaciones sobre un solo pago
+
+Una tesorera consulta un pago en el móvil, abre un chat y después llama al banco. En la llamada un empleado consulta la guía interna. Hay cuatro interacciones con herramientas y un único asunto que resolver. Si el seguimiento termina al cerrar cada pantalla, nadie mide cuánto esperó la tesorera.
+
+Bank of America anunció el paso por [mil millones de interacciones de Erica](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2022/10/bank-of-america-s-erica-tops-1-billion-client-interactions--now-) y después por [tres mil millones](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2025/08/a-decade-of-ai-innovation--bofa-s-virtual-assistant-erica-surpas). Ambos son hitos acumulados. Para estimar el cambio de actividad entre fechas habría que restar los saldos comparables y dividir por el tiempo transcurrido. El [uso por empleados](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2025/04/ai-adoption-by-bofa-s-global-workforce-improves-productivity--cl) requiere su propia población.
+
+En tesorería, [CashPro Insights](https://business.bofa.com/en-us/content/cashpro-insights.html) y el [asistente de chat](https://business.bofa.com/en-us/content/cashpro-service-dashboard.html) ofrecen puntos de entrada distintos. El ejemplo agrupa contactos con autorización por asunto y por semana. Si cien asuntos generan doscientas consultas y después trescientas, las interacciones crecen un 50 % aunque el número de asuntos atendidos permanezca igual. Para interpretar el aumento hace falta saber cuántos se resolvieron y por qué se repitió el contacto.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/decision.html", anim_shell="on") }}
 
 ## De los casos a las cuentas
 

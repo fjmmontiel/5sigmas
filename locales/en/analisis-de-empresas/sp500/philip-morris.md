@@ -5,7 +5,7 @@ description: Coordinating machines on a production line · Training employees to
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -90,6 +90,18 @@ Applied learning also depends on opportunities to use it. Someone may pass an as
 For a cohort, a practical criterion can be set before the course and applied equally to the comparator. Observe errors and need for help alongside time. If someone finishes earlier and needs more support at work, some initial savings disappear. Follow-up should be long enough to observe comparable tasks.
 
 A training owner can define a work sample and have reviewers score it without knowing which course the participant used. The exercise should cover the same practical objective for both cohorts. Reviewers need common criteria and a route to resolve disagreements. Time to reach that standard is a more useful economic input than the nominal length of the learning content.
+
+## The first unassisted changeover
+
+An operator completes a module on changeovers. The next day a colleague has to adjust the line guides. The training log records a completed course. The factory has used two people’s time to complete one task.
+
+PMI discusses [digital capabilities](https://www.pmi.com/content/dam/pmicom/markets/germany/docs/EUFootprint-2026.pdf#page=42) and [responsible AI use](https://www.pmi.com/who-we-are/corporate-governance/responsible-ai) separately. To check whether learning reaches the shop floor I would use [standardised work](https://www.lean.org/lexicon-terms/standardized-work/) as a reference. I would compare the same sequence on the same machine just after training and a month later. I would record any changes to instructions separately.
+
+The [product reliability discussion](https://www.pmi.com/sustainability/fundamentals/sustain-product-reliability) adds another condition. I would stop the clock at the first conforming unit. Restarting earlier could increase initial rejects. Connecting the result to the [financial statements](https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/pmi-value-report-2025.pdf#page=68) would require knowing whether recovered time avoided overtime or reduced discarded materials.
+
+Two hypothetical shifts restart in twelve minutes. One takes three more minutes to produce a conforming unit and the other takes nine. A restart timer would assign both the same performance.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/decision.html", anim_shell="on") }}
 
 ## What the evidence measures
 

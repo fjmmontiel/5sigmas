@@ -5,7 +5,7 @@ description: "How ExxonMobil uses operational data to adjust deepwater drilling 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -60,6 +60,16 @@ Schedule quality depends on the milestones included. A project may bring forward
 A retrospective test should retain the conditions known when the schedule was approved. Later changes may explain part of the gap between forecast and outcome. For a small population, show each project anonymously and present the distribution alongside the average. An exceptional delay may dominate the comparison. The question is whether the difference holds for similar projects, with external conditions and scope decisions documented.
 
 Human involvement still has a cost in the assisted scenario. In the Permian, the company describes an expectation of similar staffing and reallocation of capacity. That objective illustrates why recovered hours and staffing reductions require different evidence. Evaluation should identify new tasks assigned to the team and whether they displace expenditure that would otherwise have occurred. Quality and work compliance retain criteria independent of schedule.
+
+## Which schedule determines first oil
+
+[First production in Guyana](https://corporate.exxonmobil.com/news/news-releases/2019/1220_exxonmobil-begins-oil-production-in-guyana) and the [Yellowtail start-up](https://corporate.exxonmobil.com/news/news-releases/2025/0808_exxonmobil-guyana-begins-production-at-fourth-offshore-guyana-project) provide dates that can be checked. The [Longtail announcement](https://investor.exxonmobil.com/company-information/press-releases/detail/1214/exxonmobil-advances-next-phase-of-guyana-development-with) concerns a different project stage. To measure acceleration I would retain the approved forecast at each stage and avoid comparing the earliest estimate for one development with the latest for another.
+
+Imagine a well ready on day 70 instead of day 90. If surface facilities become available on day 85, first oil advances by only five days. The drilling team, however, may move to another assignment sooner. I would value that availability separately.
+
+[Cumulative production milestones](https://corporate.exxonmobil.com/locations/guyana/guyana-newsroom/2026/one-billion-barrels-guyanas-remarkable-journey-continues) reflect many wells. The [exploration technology overview](https://corporate.exxonmobil.com/who-we-are/technology-and-collaborations/energy-technologies/exploration-technology) helps identify other decisions affecting schedules. Attributing part of the change to AI would require planned and actual dates for each dependency, including those that slipped.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/exxonmobil/decision.html", anim_shell="on") }}
 
 ## A schedule calculation
 

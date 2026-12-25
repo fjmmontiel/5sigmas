@@ -4,7 +4,7 @@ seo_title: Texas Instruments · Cómo aplica la IA
 description: Detectar posibles fallos que escapan a las pruebas · Prever rendimiento al transferir fabricación
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: texas-instruments-video.mp4
@@ -30,7 +30,6 @@ video_takeaways:
   - "En otro estudio, seleccionar variables redujo el error relativo de previsión un 12 % y un 17 % en dos fábricas."
   - "La referencia utilizaba todas las mediciones."
 ---
-
 
 # Texas Instruments · Cómo aplica la IA
 
@@ -95,6 +94,18 @@ La transferencia introduce un problema de comparabilidad. Una medición con el m
 
 La comparación de fábricas puede incorporar varias referencias. Una simulación aporta una estimación con sus propios supuestos. Un modelo basado en mediciones utiliza información que ya se ha obtenido en producción. La selección de variables introduce otra diferencia dentro de esa segunda familia. Si se comparan directamente los extremos, parte de la mejora puede proceder de disponer de datos nuevos. Conviene registrar qué información recibe cada método y en qué fecha está disponible. Esa distinción ayuda a estimar si una ventaja puede repetirse cuando se inicia una transferencia con menos datos.
 
+## La prueba independiente del lote
+
+Un equipo evita una prueba larga en dispositivos que considera de bajo riesgo. Si solo investiga unidades devueltas por clientes, los lotes recientes parecerán mejores por el simple hecho de llevar menos tiempo en servicio. Además, una devolución puede deberse a otra causa.
+
+Texas Instruments diferencia sus [pruebas de fiabilidad](https://www.ti.com/en-us/quality-reliability/reliability/testing) del [análisis de fallos](https://edgeworker.ti.com/en-us/quality-reliability/faqs/failure-analysis) dentro de su [programa de calidad](https://www.ti.com/en-us/quality-reliability/quality). Para comprobar la decisión anterior reservaría una muestra aleatoria de los dispositivos exentos y mantendría en ella la prueba completa. Compararía después los resultados por familia, planta y antigüedad.
+
+Los capítulos del NIST sobre [muestreo](https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm) y [control de procesos](https://www.itl.nist.gov/div898/handbook/toolaids/pff/pmc.pdf#page=31) permiten distinguir la decisión sobre un lote de la vigilancia continua. Supongamos que en una muestra independiente cada dispositivo tiene una probabilidad de fallo del 1 % y los fallos son independientes. La probabilidad de observar cero fallos en cien unidades es 0,99 elevado a cien, aproximadamente el 36,6 %.
+
+Si varias unidades proceden de una sola oblea y comparten el mismo defecto, la hipótesis de independencia pierde fuerza. Pediría la distribución de la muestra entre obleas antes de interpretar una racha sin fallos.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/decision.html", anim_shell="on") }}
+
 ## Una previsión entre fábricas
 
 El segundo trabajo, publicado en IEEE en 2017 con coautores de TI, estudió previsiones de rendimiento al trasladar fabricación y entre generaciones de diseño. Los investigadores combinaron mediciones de producción de dos fábricas y dos generaciones de un transceptor de 65 nm. La cuestión era cuánto ayudan los datos disponibles a estimar el resultado de una oblea.
@@ -132,6 +143,10 @@ La evolución comercial puede responder a demanda, mezcla de productos y utiliza
 Las cifras del estudio de previsión se refieren a una reducción relativa del error. Si un error hipotético fuese del 10 %, una reducción relativa del 12 % lo llevaría al 8,8 %. La diferencia sería de 1,2 puntos porcentuales. Este ejemplo aritmético ayuda a interpretar el indicador y no reproduce los errores observados en el trabajo. Una comparación debe especificar siempre la medida original y la referencia utilizada.
 
 La revisión humana necesita criterios y responsables claros. Una señal puede justificar una comprobación adicional sin determinar por sí sola el destino de una pieza. El equipo debe registrar la decisión final y el motivo de cualquier excepción. Si los revisores conocen la salida del modelo, su juicio puede verse influido por ella. Una muestra revisada de forma independiente ayuda a estimar ese efecto y permite comparar decisiones bajo un criterio común.
+
+Para reproducir la decisión importa la fecha en que cada dato estuvo disponible. Al estudiar un archivo histórico, el analista sabe qué dispositivos volvieron. Quien hizo la prueba original aún lo ignoraba. Reservaría las devoluciones posteriores para evaluar el acierto y retiraría de las entradas cualquier medida obtenida al investigar la devolución. En la transferencia entre fábricas aplicaría el mismo criterio. Una previsión hecha antes de recibir el primer lote debe poder reproducirse sin las mediciones de ese lote.
+
+A Finanzas le interesa qué decisión cambió. Un modelo puede mejorar su puntuación en miles de dispositivos corrientes y dejar intactos los pocos casos que concentran el coste. Una mejora pequeña de la previsión media podría, en cambio, evitar un retraso en una transferencia urgente. Antes de asignar valor pediría al responsable la decisión, la fecha y la alternativa. Incluiría el coste de revisar los desacuerdos con el procedimiento anterior.
 
 ## Gobierno de la evidencia
 

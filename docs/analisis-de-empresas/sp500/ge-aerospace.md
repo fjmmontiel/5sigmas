@@ -4,7 +4,7 @@ seo_title: GE Aerospace · Cómo aplica la IA
 description: Revisar imágenes de álabes con el motor instalado · Anticipar piezas para visitas al taller
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: ge-aerospace-video.mp4
@@ -84,6 +84,12 @@ La gestión del cambio necesita documentar cuándo se incorporó la herramienta 
 
 Una muestra de evaluación puede separar trabajos por complejidad y experiencia del personal. Si la asistencia se utiliza sobre todo en casos sencillos, el promedio puede favorecerla. Conviene registrar criterios de elegibilidad antes del ensayo y mantener los casos excluidos visibles. La decisión de extender el uso a otra categoría requiere evidencia específica sobre calidad y duración.
 
+## Una pieza puede aparecer en muchas imágenes
+
+Una pieza fotografiada desde diez ángulos genera diez oportunidades de señalar la misma zona. Si el equipo cuenta imágenes, una única observación puede ocupar diez filas en el informe. Para estimar la carga del taller agruparía las imágenes por pieza y visita y conservaría sus identificadores originales.
+
+La [herramienta de inspección anunciada por GE Aerospace](https://www.geaerospace.com/news/press-releases/ge-aerospace-deploys-ai-driven-inspection-tool-maximize-narrowbody-engine-time-wing) forma parte de una oferta más amplia de [tecnologías de mantenimiento](https://www.geaerospace.com/commercial/services/engine-maintenance-technologies). Al interpretar su [descripción de la IA durante el ciclo de vida](https://www.geaerospace.com/news/articles/india/ai-across-life-cycle-driving-engine-reliability-and-efficiency-bengaluru) distinguiría las imágenes señaladas, las piezas revisadas y las decisiones documentadas por el personal competente.
+
 ## Previsión de materiales antes del taller
 
 El asistente de materiales aborda la incertidumbre antes de que el motor llegue al taller. El informe de 2025 describe una previsión individual del alcance de trabajo para motores LEAP con nueve meses de antelación. El equipo de planificación puede utilizarla para solicitar materiales antes. Una previsión es una estimación revisable. El alcance real depende de la evaluación del motor y de las condiciones que se confirmen en la visita. [GE Aerospace · 2025 annual report](https://www.geaerospace.com/investor-relations/annual-report)
@@ -105,6 +111,14 @@ El valor de la previsión depende del suministro. Si una pieza está disponible 
 La comparación también debe considerar la capacidad de los proveedores. Un pedido temprano que desplaza otro trabajo puede mejorar una visita y empeorar otra. Si el recurso compartido es limitado, conviene medir el efecto sobre toda la cartera del taller. El coste local de una excepción puede parecer pequeño y acumularse cuando la misma política se aplica a muchas visitas.
 
 En materiales, el coste de una omisión puede concentrarse en pocas visitas. Un promedio de exactitud por pieza puede resultar alto aunque un faltante prolongue mucho una estancia. Conviene ponderar faltantes por impacto en plazo y valorar sobrantes por tiempo de inmovilización. Una comparación de decisiones de compra debe conservar ambas dimensiones para evitar favorecer una política de exceso de inventario.
+
+## Cuándo una señal cambia el pedido de material
+
+En un ejemplo ficticio hay sesenta imágenes señaladas. Si tres corresponden a cada pieza, hay veinte piezas que revisar. Si corresponden seis a cada una, quedan diez. Comprar un recambio por cada imagen multiplicaría el pedido antes de conocer el resultado de la revisión.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/decision.html", anim_shell="on") }}
+
+La oferta [TrueChoice Material](https://www.geaerospace.com/commercial/services/true-choice/material) sitúa la decisión de suministro. Los documentos de la FAA sobre [talleres](https://www.faa.gov/hazmat/air_carriers/operations/part_145) y [registros de mantenimiento](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-9D_Ed_Upd.pdf#page=4) ayudan a precisar qué evidencia pedir. Cruzaría el pedido con la disposición documentada de cada pieza y la fecha de entrega. Una alerta temprana solo acorta la estancia si el material habría retrasado la salida del motor.
 
 ## Del servicio a las cuentas de GE
 

@@ -5,7 +5,7 @@ description: "How Goldman Sachs uses AI to implement software changes and prepar
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -76,6 +76,18 @@ Suppose there are 100 comparable changes monthly. The usual route requires six h
 Baseline cost is 100 × 6 × 100 + 8 × 500 = &#36;64,000. Proposal cost is 100 × 4 × 100 + 10,000 + 500n = &#36;50,000 + 500n. With 20, 28 or 36 incidents, cost is &#36;60,000, &#36;64,000 or &#36;68,000. Savings are &#36;4,000, zero or −&#36;4,000. Break-even occurs at 28 incidents. Each incident represents additional work outside the initial hours. The count covers events within the same follow-up period.
 
 The test can assign eligible tasks to both routes and compare hours to acceptance, incidents and severity. If assistance changes the mix of accepted changes, rejected or abandoned work also needs counting. An independent limit on significant defects can stop the test despite a positive balance. Follow-up should capture late rework. If savings disappear after including it, the economic hypothesis fails. A stable observation period makes the result reproducible.
+
+## A change that passes tests and breaks a report
+
+A team updates a function returning amounts. The interface still delivers a number, now in units instead of thousands. A format check accepts it. The first report summing those values inflates a line item a thousandfold.
+
+Goldman Sachs accounts of its [API platform](https://www.goldmansachs.com/alumni/spotlight/2026/sameer-punde-managing-director-in-engineering) and [engineering work](https://www.goldmansachs.com/careers/blog/engineering-at-gs-a-boomerang-story) give context to dependencies between teams. To assess an AI-generated proposal I would ask for a test covering a downstream report with known inputs and output. I would store the unit alongside the expected figure.
+
+As an external comparison, GitHub documents [code review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review) separately from [repository metrics](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/repository-insights-metrics). Those references help design a measurement without assuming which products individual bank teams use.
+
+In a trial of a hundred changes, ninety pass initial review. If six of those need a later fix and each fix takes two hours, twelve hours are lost. I would compare that cost with writing time saved across all hundred attempts.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/decision.html", anim_shell="on") }}
 
 ## Verifying a market answer
 

@@ -4,7 +4,7 @@ seo_title: Intel · Cómo aplica la IA
 description: Detectar defectos durante el adelgazamiento de obleas · Preparar el análisis de modos de fallo
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: intel-video.mp4
@@ -109,6 +109,18 @@ Una evaluación de calidad necesita una población definida antes de mirar los r
 El momento de referencia también importa. Una alarma puede aparecer antes que la inspección convencional y aun así llegar demasiado tarde para recuperar la pieza. Conviene registrar el instante en que se produjo el defecto cuando sea observable, el aviso, la revisión y el resultado final. Si la causa ya había afectado a otras obleas, la unidad de análisis puede ser un episodio de herramienta. La comparación debe evitar contar cada fotograma como una oportunidad independiente. Agrupar por episodio permite estimar efectos compartidos y revisar si una parada protege realmente las piezas siguientes.
 
 Una falsa alarma puede ser una interrupción de segundos o una revisión que inmoviliza un lote. El coste medio esconde esa dispersión. Para presupuestar una línea conviene separar las alarmas que requieren comprobación visual, las que detienen la herramienta y las que obligan a revisar piezas anteriores. También importa el momento del turno. Una revisión sencilla puede prolongarse si no hay especialista disponible. El coste usado en la simulación resume esas categorías en un importe uniforme. En la prueba real se medirían por separado y se ponderarían según su frecuencia.
+
+## La oblea vecina ya conoce la respuesta
+
+Un lote produce varias imágenes con una marca casi idéntica. Si se reparten al azar entre entrenamiento y evaluación, el modelo puede reconocer una familia de imágenes que ya ha visto. El resultado más útil para la fábrica es lo que ocurre al llegar el siguiente lote.
+
+El [caso de análisis de rendimiento de Intel](https://www.intel.com/content/www/us/en/it-management/intel-it-best-practices/transforming-manufacturing-yield-analysis.html) y su [documento técnico](https://cdrdv2-public.intel.com/761169/IT_Intel_Transforming_Manufacturing_Yield_Analysis_AI.pdf#page=1) explican el interés por agrupar patrones. Para contrastar la generalización reservaría lotes completos de semanas posteriores y repetiría el análisis en equipos que no participaron en el ajuste.
+
+Las referencias del NIST sobre [control de procesos](https://itl.nist.gov/div898/handbook/pmc/section1/pmc13.htm) y [gráficos de control](https://itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm) ayudan a plantear otra comprobación. Marcaría en la serie los cambios de equipo y las intervenciones de mantenimiento. Si la precisión cae justo después de una intervención, revisaría los criterios de etiquetado y las condiciones de captura antes de volver a entrenar.
+
+En el ejemplo, la prueba aleatoria acierta 96 de cien clasificaciones. La prueba cronológica acierta 88. La diferencia de ocho puntos equivale a triplicar los errores, de cuatro a doce. Por sí sola no identifica la causa.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/intel/decision.html", anim_shell="on") }}
 
 ## Qué cambia en el trabajo de ingeniería
 

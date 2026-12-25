@@ -4,7 +4,7 @@ seo_title: AB InBev · Qué cambia en la visita al comercio y en el consumo ener
 description: Lo que vende el grupo y lo que pasa por BEES · BEES Force · De tomar el pedido a preparar la visita
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: ab-inbev-video.mp4
@@ -80,6 +80,12 @@ El seguimiento de una visita necesita conectar la tarea con un resultado verific
 
 La calidad de datos limita la personalización. Un comercio con pedidos fuera de la plataforma puede tener una historia incompleta. Si los comercios de mayor tamaño registran más operaciones digitales, el método puede parecer más eficaz en ellos por disponer de mejores datos. Conviene medir la cobertura de información antes de formar grupos y mostrar resultados por nivel de cobertura. Ampliar a comercios con pocos registros exige evaluar si la recomendación sigue siendo útil y cuánto trabajo adicional necesita el vendedor.
 
+## La tienda que ya había hecho su pedido
+
+Un vendedor llega con una propuesta preparada y descubre que el minorista hizo el pedido anoche. La visita aún puede servir para revisar una entrega incompleta. Si se atribuye al vendedor el pedido anterior, la cuenta mezclará el trabajo que acaba de hacer con una venta ya registrada.
+
+El [informe de 2021](https://www.ab-inbev.com/assets/pdfs/AB%20InBev%20-%202021%20Annual%20Report_FINAL.pdf#page=32) y la [evolución de BEES](https://www.ab-inbev.com/news-media/news-stories/three-for-bees-article) permiten situar el pedido digital antes de evaluar nuevas recomendaciones. Cruzaría la hora de envío, los cambios aceptados durante la visita y las cajas finalmente entregadas. Mantendría una categoría propia para las incidencias resueltas sin pedido adicional.
+
 ## Una prueba económica por visita comercial
 
 Supongamos una campaña hipotética en la que se asignan establecimientos comparables a dos métodos. Cada grupo recibe cien visitas, con una por establecimiento. La regla habitual produce treinta pedidos incrementales durante la ventana definida y la asistencia produce treinta y ocho. Los pedidos incrementales son una estimación respecto a un grupo de referencia sin la intervención comercial adicional. Cada pedido aporta 60 dólares de contribución después de producto, promociones y reparto variable. Cada visita cuesta 12 dólares. La asistencia añade 600 dólares de coste de herramienta y supervisión para el grupo. Son supuestos inventados para mostrar el cálculo.
@@ -121,6 +127,14 @@ El informe ESG de 2022 describe una colaboración del programa 100+ Accelerator 
 La electricidad de refrigeración depende de la carga térmica, la temperatura ambiente, las horas de funcionamiento y las condiciones del equipo. Una planta puede consumir menos durante un mes porque produjo menos o porque hizo menos calor. La medida por hectolitro ayuda a ajustar por volumen, pero puede seguir variando con el uso de capacidad. Conviene comparar periodos con cargas similares y registrar condiciones de operación pertinentes. El combustible de caldera requiere su propio denominador, relacionado con la demanda de calor y la producción.
 
 La evaluación debe mantener los requisitos de calidad y operación. Un cambio que reduzca consumo puede ser inaceptable si compromete la estabilidad del proceso. La supervisión del personal de planta y las comprobaciones aplicables forman parte de la decisión. Los costes de medición, integración, mantenimiento del modelo y soporte deben incluirse. La evaluación económica puede realizarse con datos agregados por periodo y equipo, sin exponer detalles técnicos sensibles de la instalación.
+
+## La electricidad que consume una planta en espera
+
+La información de AB InBev sobre [energía y emisiones](https://www.ab-inbev.com/Energy) se puede leer junto con las referencias del Departamento de Energía sobre [gestión energética](https://www1.eere.energy.gov/manufacturing/eguide/iso_step_2_8.html) e [intensidad de consumo](https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/Energy%20Intensity%20Baselining%20and%20Tracking%20Guidance%202020.pdf#page=9). En una planta que mantiene equipos encendidos entre turnos, aumentar el volumen reparte el gasto fijo entre más hectolitros.
+
+Supongamos un consumo fijo de mil kilovatios hora diarios y dos adicionales por hectolitro. Con quinientos hectolitros la media es cuatro. Con mil baja a tres, aunque la planta consume mil kilovatios hora más en total. Antes de atribuir el descenso a un algoritmo compararía jornadas de igual volumen.
+
+{{ include_html("snippets/analisis-de-empresas/europa/ab-inbev/decision.html", anim_shell="on") }}
 
 ## Una prueba económica de electricidad por hectolitro
 

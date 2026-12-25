@@ -5,7 +5,7 @@ description: "How RTX inspects civil aircraft engines with borescopes and checks
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -71,6 +71,12 @@ Analysis needs a defined eligible population. If assistance is used only for cer
 
 The link between original evidence and report matters for later reviews. If a recipient questions an observation, staff need to recover the source and decision context. A fast report that makes retrieval difficult can increase future cost. Measure time to resolve later queries and retain a sample of returned reports to analyse causes.
 
+## What changes between two report versions
+
+In a shop an inspector corrects a reference in the draft and requests another image for a separate observation. Counting two edits hides the fact that the second requires new evidence. I would separate transcription corrections from changes affecting outstanding work.
+
+[EngineWise](https://www.rtx.com/en/prattwhitney/services/enginewise/intelligence) and [Pratt & Whitney Canada’s oil analysis](https://www.rtx.com/en/prattwhitney/blogs/airtime/2026/09/28/pwc-leading-the-way-in-engine-oil-analysis-technology) illustrate other ways of observing an engine. I would preserve the exact source of each finding. A reading taken at another time can provide context while describing an earlier state of the equipment.
+
 ## Spot and kit checking
 
 GASCA uses Spot to check GTF engine change kits. RTX describes a robotic vision system scanning items and reducing manual workload for that check by roughly 70%. The figure concerns that step. The publication gives no kit count, period or installation cost. It does not establish a 70% reduction in total maintenance turnaround. [RTX · Spot](https://www.rtx.com/news/2026/09/18/how-rtx-is-using-ai-and-data-in-mro)
@@ -92,6 +98,14 @@ The scale of more than 150 items makes a stable kit definition important. If ite
 In a kit trial, the baseline must reflect actual checking practice. If a digital list is introduced alongside vision, the result combines both changes. A further comparison with a digital list and human review could estimate vision’s incremental contribution. The decision should include the cost of keeping inventory current on both paths.
 
 Per-kit analysis should distinguish human work time from elapsed duration. An automated check may run while staff perform another task. If waiting for acceptance determines when work starts, both measures matter. Recording start, review and acceptance times helps identify where gains arise and where the bottleneck remains.
+
+## The complete kit still waiting
+
+RTX’s examples of [work organisation](https://www.rtx.com/news/2026/02/16/moving-faster-by-working-smarter) and [quality control](https://www.rtx.com/news/2026/02/10/automated-inspection) suggest asking what happens after verification. I would compare the time the operator receives the kit with the availability of the workstation. The [FAA reference on repair stations](https://www.faa.gov/hazmat/air_carriers/operations/part_145) helps put organisational responsibility in context.
+
+If verification drops from forty to ten minutes after shift start and the station becomes available at minute 35, work begins five minutes earlier. The other 25 minutes may free the checker for another task. Counting them as station time saved as well would double count the benefit.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/rtx/decision.html", anim_shell="on") }}
 
 ## From cases to RTX’s accounts
 

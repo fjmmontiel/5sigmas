@@ -5,7 +5,7 @@ description: Measuring the business after the Ice Cream demerger · TRESemmé Th
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -75,6 +75,18 @@ A test would compare briefs of similar difficulty assigned to the usual and repl
 
 Purchase intent requires a different test. Showing two versions to comparable audiences would allow commercial response to be examined if price, availability and exposure stay stable. An improvement in stated intent can be useful as a creative signal, but a decision to expand spending needs evidence of incremental sales and contribution. The same asset may perform better because the message, media investment or audience changed. If all those elements change together, the specific effect of the twin remains unidentified.
 
+## The label that changes midway through a campaign
+
+A brand prepares twenty images for one market and receives a new label after twelve have been approved. The three-dimensional file is updated once. The twelve exported assets still show the old packaging until someone regenerates, checks and replaces them in each channel.
+
+Unilever’s account of [image production](https://www.unilever.com/news/news-search/2025/unilever-reinvents-product-shoots-with-ai-for-faster-content-creation/) and its use of [consumer insights](https://hive-beta.unilever.com/news/news-search/2025/leveraging-social-insights-and-technology-to-meet-changing-consumer-behaviours/) suggest two different clocks. One measures how long a variant takes to prepare and the other when the correct version reaches the store. I would record both against the pack identifier and country.
+
+## How many uses repay the model cost
+
+Suppose building the replica costs €1,200 and each approved asset saves €100 in photography after deducting the cost of producing it with the replica. Twelve uses break even. If six of twenty assets need a second approval costing €50 each, €500 remains after paying for the replica.
+
+{{ include_html("snippets/analisis-de-empresas/europa/unilever/decision.html", anim_shell="on") }}
+
 ## Raeford · Anticipating production constraints
 
 **Company disclosure.** In June 2026 Unilever described the twin at its Raeford plant in North Carolina. It supports production of Dove, Degree and Axe and applies to the flow of stick deodorant manufacturing. According to the group, it could predict 95% of process flow restrictions, and the case recorded 20% less waste and 10% more capacity. The release does not publish the period, baseline, integration cost or full operational definition of restrictions. The Accenture agreement announced more than 40 new twins for the following 18 months. That is a plan requiring confirmation of go-live. [Unilever, Raeford and Accenture agreement, June 17, 2026](https://www.unilever.com/news/news-search/2026/unilever-x-accenture-partnership-scales-digital-twins-across-global-manufacturing/).
@@ -116,6 +128,16 @@ Allocating twin costs depends on use. A licence shared across plants may have a 
 Cost per conforming unit can be expressed as material and operating cost divided by units passing the checks. It is worth showing the absolute quantity produced alongside it. If a line reduces shifts and avoids difficult products, its average can improve without the process improving for the same set of orders. Analysis by format and shift helps check whether the gain holds when the usual mix returns.
 
 Marketing faces a similar risk if only campaigns with many adaptations are selected. Small campaigns may not recover the initial investment. A rollout could start with products whose packaging is stable and whose images are used repeatedly, retain the usual process for exceptional work and revisit the decision when packaging changes. The economic criterion is the expected cost of each brand’s actual requirements.
+
+## When a different machine sets the pace
+
+On a deodorant line, faster filling can leave more units waiting for packing. I would follow one order from mixing to the last pallet out. If waiting moves elsewhere and dispatch time stays the same, the plant may have gained room to handle a breakdown even while shipping the same volume.
+
+## What another plant would need to reproduce
+
+The [rollout with Accenture](https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-scales-digital-twins-across-global-manufacturing-network-with-accenture/) raises the question of which parts of the model transfer between plants. [Unilever’s industrial experience](https://www.unilever.com/news/news-search/2025/five-ways-unilevers-new-lighthouse-site-applies-ai-for-impact/) and the [World Economic Forum factory network](https://www.weforum.org/media/new-global-lighthouse-sites-demonstrate-how-ai-is-rewiring-manufacturing-and-supply-chains) provide reference points for selecting comparable sites. I would choose two lines handling similar formats and record sensor adaptation, staff learning and scheduled stops separately.
+
+If the second plant installs the tool faster but takes just as long to stabilise production, reuse has saved installation time. In budgeting a third plant I would apply the saving only to that line item.
 
 ## What would need to change to support the thesis
 

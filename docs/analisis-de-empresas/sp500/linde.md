@@ -4,7 +4,7 @@ seo_title: Linde · Cómo aplica la IA
 description: Programar la producción de una unidad de separación de aire · Anticipar cuándo reponer depósitos de clientes
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: linde-video.mp4
@@ -63,6 +63,18 @@ Linde describe ForeSight como plataforma de previsión apoyada por IA. Su Global
 Una previsión de consumo ayuda a identificar cuándo puede necesitar reposición un depósito. La programación de entregas incorpora restricciones de disponibilidad y servicio. Un error puede producir una visita anticipada o una urgencia posterior. Para evaluar el resultado hay que contar ambos efectos por depósito y semana. La fuente de ForeSight describe aplicaciones, con cobertura de depósitos y resultados unitarios sin publicar.
 
 Una prueba puede comparar previsiones emitidas antes de cada decisión con consumo observado después. Es importante conservar el horizonte y el momento de emisión. La precisión media puede mejorar mientras aumenta el error en clientes de demanda irregular. El propietario puede mostrar resultados por tipo de cliente y separar depósitos sin datos suficientes. La decisión final necesita considerar kilómetros y servicio junto con el error de previsión.
+
+## La entrega urgente que consume el ahorro eléctrico
+
+Una planta adelanta producción a una hora barata y reserva menos capacidad para la tarde. Un cliente adelanta también su consumo y pide una entrega fuera de ruta. El responsable de energía verá una factura menor. El de distribución tendrá un viaje más.
+
+La [entrevista de Linde](https://assets.linde.com/-/media/global/corporate/corporate/documents/news-and-media/sanjiv-lamba-gasworld-interview-2024.pdf#page=3) y su [contrato industrial con Tata Steel](https://www.linde.com/news-and-media/2026/linde-expands-supply-of-industrial-gases-to-tata-steel-in-india) ayudan a situar la escala del suministro. Para estudiar una ruta concreta miraría el nivel del depósito y la hora del pedido. La documentación de [SECCURA](https://static.prd.echannel.linde.com/wcsstore/REN_Industrial_Gas_Store/SECCURA-automatic-gas-supply-for-tanks-EN.pdf#page=2) ilustra el seguimiento de depósitos. No permite atribuir a ForeSight las prestaciones de otro sistema.
+
+La [referencia sobre demanda industrial](https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/Demand%20Response%20in%20Industrial%20Manufacturing_Final.pdf#page=18) permite plantear un balance por turno. En un ejercicio ficticio se trasladan veinte megavatios hora a un periodo que cuesta treinta euros menos por megavatio hora. Se ahorran 600 euros. Con dos viajes extraordinarios de 350 euros, el coste conjunto sube cien euros.
+
+Al comparar semanas mantendría constantes el volumen entregado y las existencias finales. Vaciar el depósito un viernes puede desplazar al lunes un coste que pertenece a la decisión del viernes.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/decision.html", anim_shell="on") }}
 
 ## Qué muestran las cuentas
 

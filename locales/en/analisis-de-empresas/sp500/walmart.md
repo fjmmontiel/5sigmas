@@ -5,7 +5,7 @@ description: From finding a product to building a basket · Planning overnight r
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -62,6 +62,16 @@ The reported increase in usage can coexist with stable conversion. A shopper may
 An accepted substitution can preserve an order while changing its margin. The team can record whether the proposed product was available at query time and when the basket was picked. A difference between those points helps locate the loss. If outdated inventory is responsible, the cost of correcting it should be compared with the cost of adding recommendations.
 
 In October 2026 Walmart expanded access to millions of shoppers and described text, voice and image input. Expansion changes the population of potential users. A before-and-after comparison needs to separate access effects from changes in behaviour among those who already had the tool. The announcement presents available functions and wider reach, with commercial outcomes still requiring specific measurement.
+
+## What reaches the doorstep
+
+A shopper adds twelve items from a photographed list. Three are unavailable during picking. The store offers alternatives and the shopper accepts one. The assistant screen shows twelve additions. Ten products reach the doorstep, only nine of them exactly as requested.
+
+[Walmart’s investor presentation](https://corporate.walmart.com/content/dam/corporate/documents/newsroom/events/2026-morgan-stanley-technology-media-telecom-conference/Walmart_MorganStanley_TMT_Conference_2026_Transcript.pdf#page=9) gives context for the assistant. To reconstruct the outcome I would combine [substitution rules](https://www.walmart.com/help/article/Substitutions-for-Store-Pickup-and-Delivery-Items/c8dd3973509b42488da66a362af4666d) with [editing and cancellation options](https://www.walmart.com/help/article/edit-or-cancel-an-order/2c7e3d99812044f8aaa65aee0eae3d1c). A voluntary removal before picking deserves a different category from an item the store could not find.
+
+Walmart had already described using AI to [suggest alternatives](https://corporate.walmart.com/news/2021/06/24/headline-how-walmart-is-using-a-i-to-make-smarter-substitutions-in-online-grocery-orders) and [anticipate demand](https://corporate.walmart.com/about/samsclub/news/2022/10/27/what-do-pumpkin-pie-and-ai-have-in-common). To evaluate Sparky I would hold those systems, store and delivery slot constant. Better stock availability could increase fulfilment even among shoppers who never used the assistant.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/walmart/decision.html", anim_shell="on") }}
 
 ## What an additional order is worth
 

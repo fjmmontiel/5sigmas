@@ -5,7 +5,7 @@ description: "How The Home Depot uses AI to prioritize stock replenishment and h
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -66,6 +66,16 @@ A phased trial should consider store size, region and demand patterns in assignm
 An inventory system update may improve both processes without changing the model. To isolate either tool's contribution, the comparator needs equally current records. A trial can document concurrent changes to maps, assortment and replenishment. Attribution needs caution when multiple improvements arrive together.
 
 For a representative category, distinguish the interval between a shelf gap and task assignment from the interval between assignment and completion. Prioritization can shorten the first while the second remains limited by staffing. Recording both helps locate the bottleneck. If assignment improves but completion does not, the store may need a different staffing decision before availability changes.
+
+## Two buyers and the last tool
+
+An associate gets a restocking task because a drill is missing from the shelf. One remains in the stockroom, reserved for pickup. Moving it to the aisle improves visible availability and could leave a customer without the order they expect.
+
+The [store app](https://corporate.homedepot.com/news/company/home-depot-launches-new-store-application-help-associates-provide-better-customer) and [pickup terms](https://www.homedepot.com/c/pick_up_in_store) help reconstruct both journeys. Looking at the [digital experience for professionals](https://corporate.homedepot.com/news/company/home-depot-expands-pro-digital-experience-latest-project-management-and-ai-tools) and [Magic Apron](https://corporate.homedepot.com/news/company/unveiling-magic-apron-home-depots-smartest-tool-yet), I would ask when the availability shown to each shopper updates. [Home Depot’s AI strategy](https://corporate.homedepot.com/news/company/ai-home-depot-look-future-home-improvement) supplies context for this test.
+
+A hypothetical store holds twelve units and needs eight to restock the shelf. Seven reservations leave five free. I would measure how many tasks were corrected before sending an associate and how many confirmed orders ended in cancellation. This could reveal problems shifting between channels.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/home-depot/decision.html", anim_shell="on") }}
 
 ## Guiding the shopper
 

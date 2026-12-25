@@ -5,7 +5,7 @@ description: What the group sells and what goes through BEES · BEES Force · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -39,6 +39,8 @@ BEES connects the group with retailers and distributors through a B2B platform. 
 
 Third-quarter 2026 results put BEES in 30 markets as of September 30. The share of revenue captured through B2B digital platforms was 73 percent. BEES GMV reached $15.9 billion in the quarter, up 12 percent year on year. GMV for third-party products in BEES Marketplace was $1.4 billion, up 45 percent. The second amount is part of the platform ecosystem. Quarterly figures cover a different period from the 2025 annual total. [AB InBev, third-quarter 2026 results](https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm).
 
+Normalized EBITDA for the first nine months of 2026 was &#36;17,332 million, compared with &#36;15,750 million in the same period of 2025. Changes in scope and currency translation can make reported growth differ from organic growth. Prices, volumes, costs and market mix all affect the result. Digital expansion can influence several sales decisions, but the group accounts provide too little detail to isolate the effect of BEES Force.
+
 Reported nine-month revenue was $48,439 million, compared with $43,764 million. The company reported organic growth of 5.4 percent over that period. Normalized EBITDA grew 5.0 percent under its organic comparison and the corresponding margin was 35.8 percent, with a reported contraction of 15 basis points. Organic growth and the difference between reported amounts can diverge because of currencies and changes in scope. A sales productivity comparison should identify what changed through price, volume or mix and which costs accompanied the change. [Q3 2026 results, summary and reconciliations](https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm).
 
 The platform brings together orders from different sources. Gross value can grow because more retailers use the channel, average order value rises or third-party products are added. Each mechanism has a different effect on group revenue and margin. To evaluate the representative’s work, it matters whether a visit changes availability, assortment or ordering frequency. Digital activity alone gives no measure of those decisions.
@@ -60,6 +62,12 @@ The comparison needs an explicit starting method. A conventional rule can order 
 Following a visit requires connecting the task to a verifiable outcome. A recommendation may ask the representative to check availability of a product. The record can show whether stock was present, whether the order changed and whether replenishment arrived. An order recorded after the visit can contain products the retailer would have bought anyway. Separating the change in recommended products from the change in the total order helps detect substitution between products. Aggregate margin shows whether a gain for one product displaces another.
 
 Data quality limits personalization. A retailer ordering outside the platform may have an incomplete history. If larger stores record more digital transactions, the method can appear more effective there because better data is available. Information coverage should be measured before forming groups, with results shown by coverage level. Expansion to stores with few records requires evaluating whether recommendations remain useful and how much additional work the representative needs.
+
+## The store that had already ordered
+
+A salesperson arrives with a proposal and learns that the retailer ordered last night. The visit may still help resolve an incomplete delivery. Crediting the earlier order to the salesperson would mix today’s work with a sale already recorded.
+
+The [2021 report](https://www.ab-inbev.com/assets/pdfs/AB%20InBev%20-%202021%20Annual%20Report_FINAL.pdf#page=32) and the [evolution of BEES](https://www.ab-inbev.com/news-media/news-stories/three-for-bees-article) place digital ordering in context before newer recommendations are assessed. I would match submission time, changes accepted during the visit and cases ultimately delivered. Issues resolved without an additional order deserve a separate category.
 
 ## An economic test per sales visit
 
@@ -102,6 +110,14 @@ The 2022 ESG report describes a collaboration between the 100+ Accelerator and S
 Refrigeration electricity depends on thermal load, ambient temperature, operating hours and equipment conditions. A plant can consume less during a month because it produced less or because the weather was cooler. A per-hectoliter measure helps adjust for volume but can still vary with capacity utilization. Periods with similar loads should be compared and relevant operating conditions recorded. Boiler fuel requires its own denominator, related to heat demand and production.
 
 The evaluation must retain quality and operating requirements. A change that reduces consumption can be unacceptable if it compromises process stability. Plant staff supervision and applicable checks form part of the decision. Measurement, integration, model maintenance and support costs should be included. An economic evaluation can use aggregate data by period and equipment without exposing sensitive technical details of the facility.
+
+## Electricity used while a plant waits
+
+AB InBev’s [energy and emissions disclosures](https://www.ab-inbev.com/Energy) can be read alongside Department of Energy material on [energy management](https://www1.eere.energy.gov/manufacturing/eguide/iso_step_2_8.html) and [energy intensity](https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/Energy%20Intensity%20Baselining%20and%20Tracking%20Guidance%202020.pdf#page=9). At a plant keeping equipment running between shifts, higher output spreads fixed consumption over more hectolitres.
+
+Suppose fixed consumption is a thousand kilowatt-hours a day plus two per hectolitre. At five hundred hectolitres the average is four. At a thousand it falls to three, though the plant uses a thousand additional kilowatt-hours overall. Before crediting an algorithm I would compare days with equal output.
+
+{{ include_html("snippets/analisis-de-empresas/europa/ab-inbev/decision.html", anim_shell="on") }}
 
 ## An economic test of electricity per hectoliter
 

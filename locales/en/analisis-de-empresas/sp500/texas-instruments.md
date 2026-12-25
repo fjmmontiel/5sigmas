@@ -5,7 +5,7 @@ description: Identify possible test escapes · Forecast yield during manufacturi
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -13,7 +13,6 @@ video_takeaways:
   - "In a second study, feature selection reduced forecast error by 12% and 17% relative to the baseline at two factories."
   - "The baseline used all measurements."
 ---
-
 
 # Texas Instruments · How it uses AI
 
@@ -77,6 +76,18 @@ A historical sample cannot directly establish a rate for a future fab. Product m
 Transfer creates a comparability problem. A measurement with the same name may have a different distribution in the destination fab. The team needs to check each variable’s definition and availability at the decision point. If a variable becomes known only after qualification, using it in a retrospective assessment can artificially improve the forecast. A prospective test should use only information available when the owner needs to decide.
 
 A fab comparison can have several reference points. Simulation provides an estimate under its own assumptions. A measurement-based model uses information already obtained in production. Feature selection introduces another difference within the latter family. Comparing the extremes directly may attribute to the method gains that come from new data. The team should record what information each method receives and when it becomes available. That distinction helps estimate whether an advantage can recur when a transfer begins with less data.
+
+## An independent check on the lot
+
+A team skips a lengthy test on devices judged to be low risk. If it only investigates customer returns, recent lots will look better simply because they have spent less time in service. Returns can also have other causes.
+
+Texas Instruments distinguishes [reliability testing](https://www.ti.com/en-us/quality-reliability/reliability/testing) from [failure analysis](https://edgeworker.ti.com/en-us/quality-reliability/faqs/failure-analysis) within its [quality programme](https://www.ti.com/en-us/quality-reliability/quality). To test the earlier decision I would retain a random sample of exempt devices and run the full test on them. I would then compare results by family, plant and age.
+
+The NIST chapters on [sampling](https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm) and [process monitoring](https://www.itl.nist.gov/div898/handbook/toolaids/pff/pmc.pdf#page=31) distinguish deciding on one lot from continuous monitoring. Suppose each sampled device has a 1% failure probability and failures are independent. The probability of seeing zero failures among a hundred units is 0.99 raised to the hundredth power, about 36.6%.
+
+If several units come from a single wafer and share the same defect, independence becomes less plausible. I would ask how the sample spans wafers before interpreting a run with no failures.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/decision.html", anim_shell="on") }}
 
 ## A forecast across fabs
 

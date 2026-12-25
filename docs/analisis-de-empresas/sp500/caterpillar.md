@@ -4,7 +4,7 @@ seo_title: Caterpillar · Cómo aplica la IA
 description: Validar datos operativos para reutilizarlos · Preparar previsiones y programación de planta
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: caterpillar-video.mp4
@@ -57,6 +57,18 @@ En noviembre de 2025 Caterpillar explicó su recorrido desde aplicaciones aislad
 Un registro puede contener un identificador válido y una fecha incorrecta. Un control que detecta formatos inválidos puede pasar ese registro aunque resulte inadecuado para una previsión. La evaluación necesita comprobar la utilidad para el consumidor del dato. Un propietario puede definir reglas de integridad, contrastar muestras con fuentes originales y registrar las excepciones que requieren revisión.
 
 La corrección tiene costes propios. Un aviso puede resolverse consultando un dato de origen o solicitando información al distribuidor. Una corrección automática errónea puede propagarse a otros servicios. El responsable necesita conservar procedencia y versión, además de un mecanismo para revertir cambios. La fuente describe la orientación de Caterpillar hacia calidad y reutilización, sin publicar tasas de error por tipo de registro.
+
+## Las horas que faltan al cambiar de turno
+
+Una máquina deja de transmitir a las diez y recupera la conexión a mediodía. El parte de obra registra actividad durante esas dos horas. Rellenar el hueco con ceros convertiría una interrupción de comunicaciones en una parada de producción.
+
+La documentación de [VisionLink Productivity](https://www.cat.com/en_US/products/new/technology/visionlink/visionlink/132084.html) y la de [gestión de flotas](https://www.cat.com/en_US/products/new/technology/visionlink/visionlink/132082.html) permiten distinguir la actividad de la máquina del seguimiento del activo. El [detalle de las métricas](https://vlproductivity.cat.com/) incluye recuentos de ciclos y horas de funcionamiento. Para validar una jornada conservaría la zona horaria, la última lectura del contador y el momento en que llegó cada mensaje.
+
+En un turno de ocho horas aparecen 120 ciclos durante seis horas observadas. Repartirlos entre ocho arroja quince ciclos por hora. La tasa observada es veinte. Proyectarla sobre las dos horas restantes supone que el trabajo siguió al mismo ritmo. Un contador acumulado al recuperar la conexión permitiría comprobarlo.
+
+Si el dato llega tarde, guardaría la primera previsión y su revisión. Así se puede separar el efecto de recuperar lecturas del de cambiar el modelo.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/decision.html", anim_shell="on") }}
 
 ## De previsión a programa de planta
 

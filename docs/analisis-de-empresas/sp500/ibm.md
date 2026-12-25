@@ -4,7 +4,7 @@ seo_title: IBM · Cómo aplica la IA
 description: Atender consultas y gestiones de personal · Preparar y aprobar asientos contables
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: ibm-video.mp4
@@ -75,6 +75,18 @@ La contención puede significar que una pregunta no pasó a un especialista dura
 También conviene examinar los casos en que el canal digital no era adecuado. Algunas solicitudes necesitan interpretación contextual o una conversación con una persona. Una derivación oportuna puede ser el resultado correcto aunque reduzca la contención. Si el equipo recibe incentivos exclusivos por subir el porcentaje, podría retrasar derivaciones útiles. Una evaluación equilibrada observa el tiempo hasta la resolución y la calidad de las respuestas junto a la tasa inicial.
 
 Una pregunta frecuente puede tener respuestas distintas según el país o las condiciones laborales aplicables. La evaluación necesita comprobar la versión de la política y el contexto autorizado que recibió el sistema. Las muestras deben proteger los datos personales y limitarse a lo necesario para verificar el resultado. Cuando falta información, derivar al especialista puede ser la opción correcta. El indicador de contención debería conservar esa distinción para evitar que una respuesta incompleta figure como éxito. Las revisiones de calidad pueden mostrar qué categorías necesitan información mejor mantenida.
+
+## La carta que sigue esperando una firma
+
+A una empleada le piden un justificante de empleo para el viernes. AskHR recoge los datos el lunes y prepara la solicitud en un minuto. Si solo se firma el jueves, la fecha de entrega depende de la cola de firmas. Ahorrar otros treinta segundos tendría poco valor para quien espera la carta.
+
+IBM describe [AskHR](https://www.ibm.com/case-studies/ibm-askhr) dentro de la [transformación de Recursos Humanos](https://www.ibm.com/case-studies/ibm-transformation/ask-hr). Su reflexión sobre [rediseño de procesos](https://www.ibm.com/think/insights/ai-in-hr-needs-a-rethink) invita a seguir el trámite tras la conversación. Para una integración nueva distinguiría las [funciones de los agentes](https://www.ibm.com/products/watsonx-orchestrate/ai-agent-for-hr) de la [transferencia a una persona](https://www.ibm.com/docs/en/watsonx/watson-orchestrate/base?topic=agents-connecting-live-agent) y comprobaría si los datos recogidos llegan completos.
+
+En un ejemplo con sesenta solicitudes listas cada mañana y capacidad para firmar cincuenta, quedan diez cartas más cada tarde. En cinco días se acumulan cincuenta. Si el equipo aumenta la capacidad a sesenta, deja de crecer la cola y sigue pendiente el trabajo anterior.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ibm/decision.html", anim_shell="on") }}
+
+Al valorar la experiencia de [IBM como primer usuario](https://www.ibm.com/case-studies/ibm-client-zero) pediría la antigüedad de las cartas pendientes además del número emitido. El plazo de la más antigua detectaría solicitudes difíciles que los promedios ocultan.
 
 ## La cuenta del tiempo de personal
 

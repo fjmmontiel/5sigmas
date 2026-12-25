@@ -4,7 +4,7 @@ seo_title: Mastercard · Cómo aplica la IA
 description: Resolver dudas en la implantación de productos · Identificar oportunidades internas
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: mastercard-video.mp4
@@ -82,6 +82,16 @@ La evaluación documental debe distinguir exactitud, cobertura y utilidad. Una r
 
 Las fuentes necesitan una fecha de vigencia por mercado. Una revisión de ejemplos históricos debería incluir cambios de producto y preguntas ambiguas. La herramienta debe permitir que el responsable investigue una respuesta y corrija el material que la originó.
 
+## La prueba que falta antes de cerrar el proyecto
+
+Una respuesta puede explicar bien un campo obligatorio y dejar pendiente que el sistema del cliente lo envíe en el formato acordado. Para reconstruir el resultado seguiría una pregunta desde la consulta al [catálogo de productos](https://developer.mastercard.com/products) hasta la primera prueba aceptada por ambas partes.
+
+La [guía de servicios transfronterizos](https://static.developer.mastercard.com/content/cross-border-services/uploads/Cross-Border%20Services%20Product%20Guide%20OI-DD-MTS.pdf#page=49) ilustra etapas de prueba que pueden sobrevivir a una buena respuesta del [asistente](https://www.mastercard.com/sg/en/news-and-trends/press/2024/october/mastercard-launches-new-gen-ai-digital-assistant-capabilities-to-enhance-customer-value.html). Distinguiría incidencias de documentación, errores de implementación y esperas por una ventana de ensayo. Si el primer grupo se reduce, el tercero puede seguir determinando el plazo.
+
+En diez proyectos ficticios, adelantar dos días la respuesta solo adelanta la entrega cuando la prueba también puede moverse. Si eso ocurre en tres proyectos, el ahorro conjunto es de seis días de proyecto frente a veinte días de espera evitados en documentación.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/decision.html", anim_shell="on") }}
+
 ## La movilidad interna
 
 Unlocked organiza oportunidades de aprendizaje, mentoría, proyectos y puestos. Los empleados pueden expresar habilidades actuales y aspiraciones. La herramienta recomienda opciones para explorar. El responsable del proyecto conserva la decisión sobre asignación y necesita considerar disponibilidad. La recomendación amplía la visibilidad de oportunidades que antes podían circular principalmente por contactos personales.
@@ -101,6 +111,8 @@ Una recomendación de proyecto requiere que los datos de habilidades sigan vigen
 La participación voluntaria puede variar según la carga de trabajo y las prácticas de cada equipo. Un grupo con más tiempo disponible podría interactuar más aunque tenga menos necesidad de movilidad. Comparar tasas por unidad, con protección de privacidad, ayuda a identificar diferencias de acceso. Una evaluación debe considerar esas restricciones antes de atribuir resultados a la recomendación.
 
 El empleado puede rechazar una oportunidad por falta de tiempo y aceptarla después. Un registro de intereses no equivale a una asignación. La medición debe evitar contar varias recomendaciones de la misma oportunidad como oportunidades cubiertas.
+
+En movilidad aplicaría una distinción parecida entre [encontrar una oportunidad](https://preview.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html) y dedicar tiempo real al aprendizaje. La [mentoría inversa](https://www.mastercard.com/mea/en/news-and-trends/stories/2026/reverse-mentorship-employee-upskilling-mastercard.html) permite preguntar qué actividad se realizó después del contacto y quién pudo comprobarla.
 
 ## Cómo leer los indicadores
 

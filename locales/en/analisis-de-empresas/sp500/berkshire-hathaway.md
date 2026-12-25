@@ -5,7 +5,7 @@ description: Handling policy questions and handing off to staff · Analyzing rai
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -56,6 +56,18 @@ A transfer may be appropriate when a question needs interpretation of the contra
 A self-service portal can answer common questions when the policyholder knows where to look. A conversation may help when they use words different from the contract’s. A test can retain the same information in both channels and compare time to a correct answer. Record requests requiring an agent and check whether users return with the same need. Higher assistant usage can coexist with a stable volume of human contacts.
 
 Questions can vary by state and policy type. To compare answers, the authorised team should retain documents applicable at the time of contact. An answer correct for another contract may be unsuitable for the current policyholder. Version control helps distinguish an outdated source from a mistaken interpretation. Aggregated results can show the frequency of each problem without revealing personal data. Choosing an improvement depends on which cause explains additional work and what it costs to correct.
+
+## Two dates for the same policy
+
+A driver changes a policy limit on Friday and asks on Monday what cover was in place the previous Thursday. An assistant retrieving the most recent record might report the current limit perfectly and answer the wrong question.
+
+GEICO presents its [virtual assistant](https://www.geico.com/web-and-mobile/mobile-apps/virtual-assistant/) within the [mobile app](https://www.geico.com/mobileapp/). To check the answer I would compare the terms in its [glossary](https://www.geico.com/living/glossary-of-insurance-terms/) with the effective date of each amendment. If the historical version is missing, what matters is what reaches the [customer service team](https://www.geico.com/contact-us/email/) at handoff.
+
+The [NAIC industry overview](https://content.naic.org/insurance-topics/artificial-intelligence) and its [model bulletin](https://content.naic.org/article/naic-members-approve-model-bulletin-use-ai-insurers) provide context for documenting decisions. In a test I would retain both versions, the exact question and the destination of the case. Displaying a contractual limit and deciding whether to pay a claim are separate tasks.
+
+Suppose all current questions in a set of a hundred are answered correctly but only half the historical ones are. Changing the mix of dates changes overall accuracy even if the assistant stays the same.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/decision.html", anim_shell="on") }}
 
 ## A calculation for support
 

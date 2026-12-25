@@ -4,7 +4,7 @@ seo_title: The Walt Disney Company · Cómo aplica la IA
 description: "Cómo usa Disney la IA para preparar propuestas publicitarias y ayudar al espectador a descubrir contenidos en su catálogo."
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: disney-video.mp4
@@ -83,6 +83,16 @@ La calidad de los datos de inventario afecta tanto al formulario como a la herra
 Una prueba por encargos puede separar propuestas sencillas de campañas con varios canales. En ambos grupos conviene conservar la tasa de aceptación y la calidad de las condiciones. Si la asistencia acelera sobre todo encargos sencillos, la media puede ocultar revisiones en los complejos. El resultado debe ponderarse por la mezcla real antes de proyectar capacidad.
 
 Una prueba comercial puede dar a ambas rutas el mismo encargo y reglas de inventario. El revisor puede contrastar la propuesta con el objetivo sin conocer la ruta. Los cambios de objetivo del anunciante deben separarse de las correcciones por captura incompleta.
+
+## Dos públicos que comparten hogares
+
+Un anunciante quiere alcanzar a 150.000 hogares distintos. El plan preliminar ofrece dos segmentos de 90.000 cada uno. Sumarlos arroja 180.000, pero basta que compartan más de 30.000 hogares para incumplir el objetivo incluso si se llega a todos los integrantes de ambos segmentos.
+
+Al revisar las [soluciones publicitarias de Disney](https://press.disneyadvertising.com/disney-unveils-new-solutions-powering-its-advertising-ecosystem-at-sixth-annual-global-tech-%26-data-showcase) y su [Brand Portal](https://press.disneyadvertising.com/disney-debuts-brand-portal%2C-expanding-unified-data-platform) preguntaría qué identificador se usa para eliminar duplicados, con qué fecha se construye el público y cuánto inventario queda disponible para el calendario propuesto. La integración con [Walmart Connect](https://press.disneyadvertising.com/disney-advertising-and-walmart-connect-to-bring-closed-loop-attribution-to-streaming-advertisers) abre otra pregunta sobre las compras observadas tras la exposición.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/disney/decision.html", anim_shell="on") }}
+
+En consumo, el [descubrimiento con Verts](https://thewaltdisneycompany.com/news/verts-disney-plus/) ocurre en un servicio que permite [varios perfiles](https://help.disneyplus.com/article/disneyplus-profiles). Dos perfiles que encuentran una película pueden pertenecer a la misma familia. Mantendría separadas las cifras de descubrimiento por perfil, el alcance por hogar y las ventas adicionales estimadas mediante un grupo de comparación.
 
 ## Buscar contenido
 

@@ -5,7 +5,7 @@ description: Engineering · Reviewing before release · Network operations · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -80,6 +80,18 @@ The guide notes limits to recommendation availability for certain causes. A test
 An initial incident closure may be provisional. If the customer reports the same symptom again, the team must decide whether to reopen the case or create a linked one. That decision affects resolution rates and average time. A stable rule for linking cases prevents the measure from improving merely because recording practices changed. It is also worth retaining time spent on cases still open at period end. Excluding them may artificially favour the process that leaves the hardest cases pending.
 
 Acceptance of a recommendation may also depend on operator experience. A new team member may particularly value an explanation that helps establish context. An experienced operator may reach the same decision sooner using the available timeline. A test should capture both profiles and observe whether benefit changes with time using the tool. Initial training can reduce subsequent effort in different ways. A purchasing decision benefits from knowing how long the improvement lasts and what support the team needs when new members join.
+
+## The network clock and the customer clock
+
+Following a configuration change, the dashboard returns to green at 10:03. A store completes its first order at 10:09. The six-minute gap could reflect pending sessions, application behaviour or a lack of customers. The dashboard colour alone leaves all three explanations open.
+
+Arista presents [CloudVision](https://www.arista.com/en/products/eos/eos-cloudvision) and describes the available information in its [data sheet](https://www.arista.com/assets/data/pdf/Datasheets/EOSCloudVision_DataSheet.pdf#page=2). To reconstruct the episode I would align each change timestamp with a periodic test transaction. The [change control lab](https://labguides.testdrive.arista.com/2026.3.0/cloudvision_portal/cvp_adv_cc/) provides a starting point for rehearsing the process outside the customer network.
+
+I would also record [EOS extensions](https://www.arista.com/assets/data/pdf/EOS_Extensibility_AAG.pdf#page=2) and check [release support status](https://www.arista.com/en/support/product-documentation/eos-life-cycle-policy). If only one combination fails, averaging across the fleet can make a recommendation look reliable at a site where it still fails.
+
+The chart assumes a test purchase every minute starting at ten. That frequency places recovery between the last failed test and the first successful one.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/decision.html", anim_shell="on") }}
 
 ## A calculation for engineering
 

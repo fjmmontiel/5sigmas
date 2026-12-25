@@ -5,7 +5,7 @@ description: "How Disney uses AI to prepare advertising proposals and help viewe
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -66,6 +66,16 @@ Inventory data quality affects both forms and assisted tools. An accurate answer
 A brief-level trial can separate simple proposals from multichannel campaigns. Retain acceptance and terms quality in both groups. If assistance mainly speeds simple briefs, the average can hide revisions in complex ones. Weight results by actual mix before projecting capacity. Record staff time and advertiser clarification time separately.
 
 For a comparable sales test, both routes should receive the same brief and inventory rules. The reviewer can assess the proposal against the original objective without knowing which route produced it. Record time spent correcting terms and the number of handoffs. If the advertiser changes the objective, classify that change separately from a correction caused by incomplete capture.
+
+## Two audiences that share households
+
+An advertiser wants to reach 150,000 distinct households. The draft plan offers two segments of 90,000 each. Adding them gives 180,000, yet an overlap above 30,000 households puts the target out of reach even if delivery covers both segments in full.
+
+When reviewing [Disney’s advertising products](https://press.disneyadvertising.com/disney-unveils-new-solutions-powering-its-advertising-ecosystem-at-sixth-annual-global-tech-%26-data-showcase) and its [Brand Portal](https://press.disneyadvertising.com/disney-debuts-brand-portal%2C-expanding-unified-data-platform), I would ask which identifier removes duplicates, when the audience was defined and how much inventory remains available for the proposed dates. The [Walmart Connect](https://press.disneyadvertising.com/disney-advertising-and-walmart-connect-to-bring-closed-loop-attribution-to-streaming-advertisers) integration raises a separate question about purchases observed after exposure.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/disney/decision.html", anim_shell="on") }}
+
+On the viewing side, [discovery through Verts](https://thewaltdisneycompany.com/news/verts-disney-plus/) takes place on a service supporting [multiple profiles](https://help.disneyplus.com/article/disneyplus-profiles). Two profiles discovering a film may belong to one family. I would report discovery per profile, household reach and incremental sales estimated against a comparison group separately.
 
 ## Searching for content
 

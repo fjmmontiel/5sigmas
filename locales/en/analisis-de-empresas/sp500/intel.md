@@ -5,7 +5,7 @@ description: "How Intel detects defects during wafer thinning and prepares a fai
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -92,6 +92,18 @@ A quality evaluation needs a population defined before examining results. Produc
 Timing of the reference matters too. An alert may precede conventional inspection and still arrive too late to recover a piece. Record defect onset where observable, the alert, review and final outcome. If the cause has already affected other wafers, the unit of analysis may be a tool episode. Comparison should avoid counting each frame as an independent opportunity. Grouping by episode helps estimate shared effects and check whether a stop actually protects subsequent pieces.
 
 A false alert may cause a seconds-long interruption or a review that holds a lot. The mean cost hides that spread. For a line budget, separate alerts requiring visual checks, those stopping the tool and those requiring review of earlier pieces. Shift timing matters too. A simple review can take longer when a specialist is unavailable. The simulation compresses these categories into one uniform amount. A real test would measure them separately and weight them by frequency.
+
+## When a neighbouring wafer gives away the answer
+
+A lot produces several images with nearly identical marks. Split them randomly between training and evaluation and the model could recognise a family of images it has already seen. The more useful result for the factory is what happens when the next lot arrives.
+
+[Intel’s yield analysis case](https://www.intel.com/content/www/us/en/it-management/intel-it-best-practices/transforming-manufacturing-yield-analysis.html) and the related [technical paper](https://cdrdv2-public.intel.com/761169/IT_Intel_Transforming_Manufacturing_Yield_Analysis_AI.pdf#page=1) explain the interest in grouping patterns. To test generalisation I would hold out entire lots from later weeks and repeat the analysis on tools excluded from tuning.
+
+NIST guidance on [process control](https://itl.nist.gov/div898/handbook/pmc/section1/pmc13.htm) and [control charts](https://itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm) suggests another check. I would mark equipment changes and maintenance events on the time series. If accuracy falls immediately after maintenance, I would examine labelling criteria and capture conditions before retraining.
+
+In the example, random splitting yields 96 correct classifications out of a hundred. The chronological test gets 88 right. That eight-point gap triples errors from four to twelve. The gap alone cannot identify its cause.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/intel/decision.html", anim_shell="on") }}
 
 ## What changes for engineering work
 

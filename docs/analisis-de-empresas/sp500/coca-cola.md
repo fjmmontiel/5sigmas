@@ -4,7 +4,7 @@ seo_title: The Coca-Cola Company · Cómo aplica la IA
 description: Sugerir qué productos pedir para un comercio · Preparar evidencia para el diseño de bebidas
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: coca-cola-video.mp4
@@ -95,6 +95,16 @@ Una recomendación que mejora el margen de un comercio puede resultar cara de se
 Un incremento del pedido al embotellador puede anticipar ventas futuras o elevar existencias sin aumentar el consumo. Para distinguir ambos casos, el análisis puede seguir inventario inicial, entregas, ventas y saldo final. Si faltan datos de venta al consumidor, la estimación necesita reconocer esa limitación y utilizar un horizonte que permita observar la rotación.
 
 Los costes de distribución pueden cambiar de forma irregular. Una entrega adicional puede aprovechar una ruta existente o exigir una visita nueva. El coste marginal de esos escenarios difiere. El presupuesto puede mostrar ambos y utilizar el volumen observado de entregas para decidir cuál representa mejor el funcionamiento habitual de cada zona.
+
+## Qué queda en la nevera el lunes
+
+Una tienda recibe treinta cajas en lugar de las veinte habituales. El lunes hay diez cajas más de lo normal en el almacén. Antes de celebrar el crecimiento del pedido, el embotellador necesita comprobar cuántas salieron por caja y cuándo volverá a comprar el comercio.
+
+La descripción de [Juntos+ por Coca-Cola FEMSA](https://coca-colafemsa.com/assets/files/boletines/2025/05112025-coca-cola-femsa-consolida-su-ecosistema-digital-omnicanal-vf.pdf#page=1) sitúa la relación digital con el comercio. La [estrategia de The Coca-Cola Company](https://investors.coca-colacompany.com/about/growth-strategy) y sus documentos sobre [transferencia del producto](https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-25-000047/ko-20250626_d2.htm) y [ventas de concentrado](https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-21-000024/0000021344-21-000024.pdf#page=41) ayudan a seguir otras etapas. El pedido de una tienda, la entrega del embotellador y el ingreso por concentrado pueden corresponder a fechas y sociedades diferentes.
+
+Con el mismo inventario inicial, sin pérdidas ni devoluciones, la diferencia de ventas al consumidor equivale a las diez cajas adicionales entregadas menos el aumento del inventario final. Para comprobar si el cambio persiste, repetiría el cálculo tras el siguiente reparto e incluiría descuentos y devoluciones reales.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/decision.html", anim_shell="on") }}
 
 ## Una cuenta para el pedido
 
