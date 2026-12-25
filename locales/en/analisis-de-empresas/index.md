@@ -4,7 +4,7 @@ description: "In-depth analysis of corporate AI strategies, with charts, public 
 lang: en
 seo_title: How companies use AI across global markets
 date: 2026-11-08
-date_modified: 2026-12-24
+date_modified: 2026-12-25
 template: company-catalogue.html
 hide:
   - navigation
@@ -18,14 +18,110 @@ hide:
   <a href="#company-directory">Browse all 232 companies ↓</a>
 </header>
 
-<section markdown="1" class="impact" id="ai-impact-index" aria-labelledby="impact-title" data-language="en" hidden>
+<div class="ai-study" id="impact-charts">
+<div class="study-top"><h2 id="impact-title">The global impact of AI</h2>
+<span>5sigmas AI Impact Index · December 2026</span></div>
+<div class="impact-modes" role="group" aria-label="Report chapters" hidden>
+<button type="button" aria-controls="study-results">232 companies</button>
+<button type="button" aria-controls="study-money">Money</button>
+<button type="button" aria-controls="study-jobs">Jobs</button>
+<button type="button" aria-controls="study-power">Energy</button>
+<button type="button" aria-controls="study-future">Outlook</button>
+</div>
+<div class="study-page" id="study-results">
+<div class="study-main">
+<div><h3>AI saves time. Who captures the value?</h3>
+<p>Of 232 cases, 173 are in live use. Of those, 62 report an operational outcome. Task time is the most common measure. Just four track commercial response, from clicks to contracts. Select a bar to see the companies.</p></div>
+<div class="study-plot"><h4>What the 62 cases measure · companies</h4>
+<div class="study-bar"><span>Time per task</span><b>22</b><i style="width:100.00%"></i></div>
+<div class="study-bar"><span>Automation and uptake of suggestions</span><b>12</b><i style="width:54.55%"></i></div>
+<div class="study-bar"><span>Quality and detection</span><b>10</b><i style="width:45.45%"></i></div>
+<div class="study-bar"><span>Output and capacity</span><b>9</b><i style="width:40.91%"></i></div>
+<div class="study-bar"><span>Costs, energy and waste</span><b>5</b><i style="width:22.73%"></i></div>
+<div class="study-bar"><span>Commercial response</span><b>4</b><i style="width:18.18%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>In banking, speed is half the story</h4><p>Of 61 financial cases, 22 report live outcomes. Seven track time and another seven track automation. <a href="https://www.santander.com/en/stories/santander-turns-its-ai-first-strategy-into-measurable-impact-and-extends-ai-access-to-all-185000-employees">Santander</a> reports two numbers that help assess speed in Brazilian card fraud claims. Processing was 95% faster and the error rate stayed below 1%.</p></div>
+<div><h4>Who captures the value?</h4><p><a href="https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/">Meta</a> credits Andromeda with a 2.4% lift in Facebook conversions. On Google, <a href="https://www.pewresearch.org/short-reads/2025/07/21/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/">Pew</a> observed clicks on traditional results in 8% of visits with AI summaries versus 15% without. Queries may differ. Publisher traffic and platform conversions can move in different directions.</p></div>
+<div><h4>Differences across markets</h4><p>In LATAM, 5 of 8 live outcomes measure time. In Asia, 6 of 16 track quality or detection. Our S&amp;P 500 selection accounts for 3 of the 4 commercial cases. With one case per company, these differences describe our selection and cannot be extrapolated to regional economies.</p></div>
+</div>
+</div>
+<div class="study-page" id="study-money">
+<div class="study-main">
+<div><h3>Four tech companies invest $115 for every $100 in operating cash</h3>
+<p>Amazon, Alphabet, Microsoft and Meta paid $201.923 billion for fixed assets in one quarter, up 108% year over year. Operating cash flow grew 10%. A year earlier they invested $61 per $100. These purchases include servers, buildings and other assets across their businesses.</p></div>
+<div class="study-plot"><h4>Cash spent on fixed assets · July–September 2026 · USD millions</h4>
+<div class="study-bar"><span><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Amazon</a></span><b>77,259</b><i style="width:100.00%"></i></div>
+<div class="study-bar"><span><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Alphabet</a></span><b>51,355</b><i style="width:66.47%"></i></div>
+<div class="study-bar"><span><a href="https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/">Microsoft</a></span><b>39,367</b><i style="width:50.95%"></i></div>
+<div class="study-bar"><span><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Meta</a></span><b>33,942</b><i style="width:43.93%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>Global AI investment</h4><p><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/economy">Stanford</a> puts global corporate AI investment at $581.69 billion in 2025, including $344.66 billion in private investment and $214.44 billion in mergers and acquisitions. Adding these flows to equipment purchases would mix financing with spending.</p></div>
+<div><h4>AI chip sales</h4><p><a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026">Broadcom</a> booked $22.3 billion of AI semiconductor revenue in the quarter ended November 1, 2026. That accounts for nearly $63 per $100 in group sales, up 245% year over year. A customer’s purchase can also be its supplier’s sale.</p></div>
+<div><h4>Returns for adopters</h4><p>In 2025, <a href="https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million">Equinor</a> estimated $130 million in value and savings including partners. <a href="https://files.ecopetrol.com.co/web/esp/aga2026/informe-integrado-gestion-informe-anual-gc.pdf#page=319">Ecopetrol</a> attributed $3.5 million in economic benefits to AI projects. <a href="https://www.dbs.com/annualreports/2025/letter-from-chairman-ceo.html">DBS</a> estimated S$1 billion from data, AI and machine learning. Different scopes and missing full costs rule out a combined return.</p></div>
+</div>
+<details class="study-cash"><summary>Check the four cash flow statements</summary><p>USD millions, July to September each year. We use gross cash purchases of property and equipment and cash from operations in each cash flow statement. We divide totals before rounding. The $26,425 million gap in 2026 measures spending beyond that quarter’s operating cash. Comparable AI-only spending is unavailable.</p><table><thead><tr><th>2025</th><th>Purchases</th><th>Operating cash</th></tr></thead><tbody><tr><th><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Amazon</a></th><td>35,095</td><td>35,525</td></tr><tr><th><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Alphabet</a></th><td>23,953</td><td>48,414</td></tr><tr><th><a href="https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/">Microsoft</a></th><td>19,394</td><td>45,057</td></tr><tr><th><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Meta</a></th><td>18,829</td><td>29,999</td></tr><tr><th>Total</th><td>97,271</td><td>158,995</td></tr></tbody></table><table><thead><tr><th>2026</th><th>Purchases</th><th>Operating cash</th></tr></thead><tbody><tr><th><a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Amazon</a></th><td>77,259</td><td>42,422</td></tr><tr><th><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Alphabet</a></th><td>51,355</td><td>42,290</td></tr><tr><th><a href="https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast/">Microsoft</a></th><td>39,367</td><td>58,000</td></tr><tr><th><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Meta</a></th><td>33,942</td><td>32,786</td></tr><tr><th>Total</th><td>201,923</td><td>175,498</td></tr></tbody></table></details>
+</div>
+<div class="study-page" id="study-jobs">
+<div class="study-main">
+<div><h3>From 40 to 4 minutes to book a currency trade</h3>
+<p><a href="https://imprensa.bb.com.br/banco-do-brasil-reduz-em-90-o-tempo-de-operacoes-de-cambio-com-agente-autonomo-de-ia/">Banco do Brasil</a> reports this change for large corporate clients. Over 1,000 similar transactions, cutting 36 minutes would save 600 hours of combined waiting time. Payroll savings depend on how much employee time is freed up and how much it costs to review errors.</p></div>
+<div class="study-plot"><h4>US employment decline · ages 22–25 · November 2026 vs a year earlier</h4>
+<div class="study-bar"><span>Most exposed occupations</span><b>4.2%</b><i style="width:100.00%"></i></div>
+<div class="study-bar"><span>Least exposed</span><b>1.3%</b><i style="width:30.95%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>Which tasks change?</h4><p><a href="https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53">Mizuho</a> reports at least 70% less time preparing minutes. <a href="https://www.suzano.com.br/noticia/microsoft-e-suzano-desenvolvem-ia-generativa">Suzano</a> cut 15 hours from initial pulp cooking training. <a href="https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#page=20">ITOCHU</a> estimates over 2.27 million work hours saved per year. Each frees up capacity in a different way.</p></div>
+<div><h4>Who is exposed?</h4><p>The <a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">ILO</a> estimates that one in four workers worldwide is in an occupation with some generative AI exposure. The highest exposure category covers 4.7% of female and 2.4% of male employment. Exposure measures potential changes in tasks, not layoffs.</p></div>
+<div><h4>What happens to young workers?</h4><p><a href="https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf">Stanford’s ADP payroll analysis</a> shows a 2.9 percentage point gap in the decline for young workers. Payrolls track employment and cannot isolate AI’s effect. <a href="https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai?stream=business">Amazon</a> expects fewer corporate employees over the next few years. Net jobs attributable to AI across the 232 remain unknown.</p></div>
+</div>
+</div>
+<div class="study-page" id="study-power">
+<div class="study-main">
+<div><h3>Data centre electricity demand could nearly double in five years</h3>
+<p>The <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">International Energy Agency</a> projects an extra 465 TWh per year by 2030, bringing data centres to around 3% of global electricity use. The chart covers all data centres. For the AI-focused subset alone, the agency expects electricity use to triple.</p></div>
+<div class="study-plot"><h4>Annual electricity use of all data centres · worldwide</h4>
+<div class="study-bar"><span>2025 · estimate</span><b>485 TWh</b><i style="width:51.05%"></i></div>
+<div class="study-bar"><span>2030 · central projection</span><b>950 TWh</b><i style="width:100.00%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>The grid is a constraint</h4><p>In 2025, electricity use at AI-focused sites grew 50% versus 17% for all data centres. With grid connections delayed, the <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA</a> estimates 15 to 27 GW of on-site gas capacity could supply data centres by 2030, largely in the US.</p></div>
+<div><h4>Savings on the factory floor</h4><p><a href="https://esg.tsmc.com/en-US/articles/136">TSMC</a> estimates 180 GWh in annual cooling savings across twelve fabs, averaging 15 GWh per fab. At <a href="https://isystems.ai/case/ambev/">Ambev</a>, iSystems reported 4% lower energy use. At <a href="https://www.diagnostic.grifols.com/documents/5952084/0/dx-sustainability-brochure.pdf/4fdbd48a-11a9-5b82-06e8-c8cc4c4b52e6?t=1756459313426#page=6">Grifols</a>, heating, ventilation and cooling in Parets used 18% less energy over four months.</p></div>
+<div><h4>How to calculate the balance</h4><p>One TWh is 1,000 GWh. To calculate net energy savings at a plant, subtract the electricity for extra computing from the kWh avoided at constant output. Estimating avoided emissions also requires location, time of use and the local power mix.</p></div>
+</div>
+</div>
+<div class="study-page" id="study-future">
+<div class="study-main">
+<div><h3>How fast would cash flow have to grow to cover investment?</h3>
+<p>By 15.1% if the four tech companies repeated their Q3 2026 spending. If purchases rose 20%, they would need 38.1% more operating cash to cover them. This is a 5sigmas sensitivity analysis for July–September 2027 assuming no new debt, asset sales or drawdown of reserves.</p></div>
+<div class="study-plot"><h4>Cash required · four companies · USD millions</h4>
+<div class="study-bar"><span>Actual cash generated in Q3 2026</span><b>175,498</b><i style="width:72.43%"></i></div>
+<div class="study-bar"><span>2027 · flat purchases</span><b>201,923</b><i style="width:83.33%"></i></div>
+<div class="study-bar"><span>2027 · purchases +10%</span><b>222,115</b><i style="width:91.67%"></i></div>
+<div class="study-bar"><span>2027 · purchases +20%</span><b>242,308</b><i style="width:100.00%"></i></div>
+</div>
+</div>
+<div class="study-notes">
+<div><h4>Chips · next quarter</h4><p><a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026">Broadcom</a> expects $26 billion in AI semiconductor sales for fiscal Q1 2027. That would be up 16.6% sequentially. Compare actual sales with this target when the quarter closes.</p></div>
+<div><h4>Electricity · 2030</h4><p>Moving from 485 to 950 TWh implies 14.4% compound annual growth. The <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA</a> scenario depends on timely chip supply and power connections. Track connected megawatts and hours of use alongside announcements.</p></div>
+<div><h4>Productivity · ten years</h4><p>Over ten years the <a href="https://www.oecd.org/en/publications/macroeconomic-productivity-gains-from-artificial-intelligence-in-g7-economies_a5319ab5-en.html">OECD</a> estimates AI could add 0.4 to 1.3 percentage points to annual labour productivity growth in economies such as the US and UK. Adoption and the share of services help explain differences across countries.</p></div>
+</div>
+</div>
+</div>
+
+<section markdown="1" class="impact" id="ai-impact-index" aria-labelledby="atlas-title" data-language="en" hidden>
 
 <div class="impact-heading">
 <div>
-<h2 id="impact-title">5sigmas AI Impact Index</h2>
-<p>Which companies show measurable results from AI?</p>
+<h2 id="atlas-title">Explore impact by market and sector</h2>
+<p>Filters update the map, chart and case list. The global report above stays fixed.</p>
 </div>
-<a href="#impact-method">How we score ↓</a>
+<a href="#impact-method">Method and sources ↓</a>
 </div>
 
 <div class="impact-stage">
@@ -35,7 +131,7 @@ hide:
 <div class="impact-map-title">World atlas <button type="button" data-world aria-pressed="true">Worldwide</button></div>
 
 <div class="impact-world" role="group" aria-label="Filter by market"></div>
-<p>Markers represent market selections. A company can appear in more than one.</p>
+<p>Companies in several markets count once worldwide.</p>
 </div>
 
 <div class="impact-lead" aria-live="polite"></div>
@@ -44,12 +140,13 @@ hide:
 <div class="impact-tools">
 <label>Market<select data-market><option value="">Worldwide</option></select></label>
 <label>Sector<select data-industry><option value="">All sectors</option></select></label>
+<label>AI use<select data-use><option value="">All cases</option><option value="2">In operation</option><option value="1">In testing</option><option value="0">Use unconfirmed</option></select></label>
 <label>Find a company<input type="search" autocomplete="off" placeholder="Company name"></label>
 <button type="button" data-reset>Reset</button>
 </div>
 
 <div class="impact-heading" id="impact-ranking">
-<h3>Ranking</h3>
+<h3>Company cases</h3>
 <span role="status"></span>
 </div>
 
@@ -62,15 +159,15 @@ hide:
 </div>
 <details id="impact-method">
 <summary>Methodology and coverage</summary>
-<p>First edition, 24 December 2026. We checked one case per company against original sources for the 202 companies in our 23 December snapshot. The 30 later additions remain in the directory without a score. The S&amp;P 500, Europe, Asia, APAC and LATAM selections are partial. Asia and APAC share entries. Markets do not indicate where projects took place.</p>
-<p>The score measures published evidence for the selected case. An improvement reported by a company or vendor may reflect other changes. An association does not establish causality. Scores do not estimate investment returns.</p>
+<p>25 December 2026. We checked one case against its source for each of the 232 companies. These are selected companies. The S&amp;P 500 group covers 50 of its members. APAC and Asia share 48 companies. A market identifies a group of companies, not the location of a project.</p>
+<p>The 232 cases include 173 in use (62 with outcomes and 111 with descriptions, activity or estimates), 44 trials and 15 without confirmed use. For each case with an operational metric we classify one primary outcome. For example, a shorter review with fewer errors counts under time when speed is the headline metric. The opening chart counts live cases only. The interactive chart also includes trials unless filtered. A reported association does not establish causation.</p>
 <ol>
 <li>Outcome (0–4). Plan, described capability, activity or estimate, operational result or association, quantified change in the assisted task.</li>
 <li>Comparison (0–3). No applicable comparison, change with no clear baseline, named alternative, values for both groups or detailed comparison periods.</li>
 <li>Use (0–2). No documented use, limited test, live operation.</li>
 <li>Measurement (0–1). One point for a sample, quantified coverage, observation period or quality check.</li>
 </ol>
-<p>We add the four scores. For equal totals we compare the criteria in the order above. Identical profiles share a rank. Market and sector filters recalculate ranks. Name searches preserve positions within the selection.</p>
+<p>Technical appendix in each case · The four criteria add up to ten points for documentation. They do not measure profitability. Cases in live use appear first, with operational outcomes before other metrics, then by company name.</p>
 <p>Map data · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></p>
 </details>
 </section>
