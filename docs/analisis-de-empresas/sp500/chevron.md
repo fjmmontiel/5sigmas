@@ -4,7 +4,7 @@ seo_title: Chevron · Cómo aplica la IA
 description: Prever la producción para planificar pozos · Reunir evidencia para evaluar un prospecto
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: chevron-video.mp4
@@ -87,6 +87,18 @@ La dirección debería conservar la versión que se presentó al comité. Los ca
 Una cifra de minutos necesita una definición del punto de inicio y del punto final. Puede comenzar cuando los datos están listos o cuando llega la petición del equipo. Puede terminar al generar una primera salida o al aprobar el expediente. Las diferencias entre esas definiciones cambian la cuenta económica. Una revisión independiente debería conservar las cuatro marcas cuando estén disponibles.
 
 La ausencia de un intervalo publicado limita la interpretación de la comparación. Un caso especialmente lento del proceso anterior puede producir una mejora llamativa frente a una alternativa rápida. Para conocer el resultado típico hacen falta observaciones de distintos tamaños y una distribución de tiempos. La mediana y los casos extremos permiten estudiar la carga que soportaría el equipo durante un periodo de alta demanda.
+
+## El pozo que estuvo parado diez días
+
+Un pozo produce cien barriles por día de funcionamiento. Durante un mes de treinta días pasa diez parado. El ingeniero que evaluaba el caudal mientras operaba puede haber acertado de pleno. Quien comprometió la entrega de tres mil barriles tendrá que buscar mil en otro sitio.
+
+Chevron explica decisiones de [planificación del pozo](https://www.chevron.com/newsroom/2026/q4/from-planning-to-production-decisions-that-shape-a-wells-journey) y [desarrollo marino](https://www.chevron.com/newsroom/2024/q2/new-technologies-speed-offshore-development). Para contrastar un pronóstico congelaría la fecha de decisión y separaría dos series. Una recoge los días disponibles y la otra el caudal mientras el equipo funciona. Anotaría cuándo se conoció cada parada para evitar que el modelo reciba a posteriori información que faltaba al decidir.
+
+Los estudios de [producción inferida](https://onepetro.org/SPEWRM/proceedings-abstract/22WRM/22WRM/D031S013R005/484148) y las [curvas de declive de la EIA](https://www.eia.gov/analysis/drilling/curve_analysis/2020/) ayudan a distinguir una estimación en operación de una trayectoria a largo plazo. En ambos casos compararía el volumen acumulado con una previsión sencilla que tuviera acceso al mismo calendario.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/chevron/decision.html", anim_shell="on") }}
+
+La [clasificación de recursos](https://jpt.spe.org/update-global-standard-reservesresources-classification-and-definitions) y las [directrices de aplicación del PRMS](https://jpt.spe.org/guidelines-updated-for-application-of-the-prms) plantean otra pregunta. Una mayor precisión durante treinta días aporta información operativa. Para revisar el volumen recuperable de un proyecto harían falta además su horizonte y sus condiciones económicas.
 
 ## ApEX y la búsqueda
 

@@ -5,7 +5,7 @@ description: "How Amgen prepares meetings with Copilot and checks packaging in B
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -112,6 +112,18 @@ The team can compare a short template linking to sections of the original. For r
 A document sample can be classified by length and type before cases are selected. A short presentation summary may need little checking, while a review of multiple appendices may take longer. Comparing both without adjusting the mix distorts the average. Evaluation can retain group results and then weight them by actual use. A useful report states how many documents were reviewed and how many were excluded.
 
 Corrections in a sample can be classified by the work needed to resolve them. A brief correction and a full review have different costs. The report can show the distribution of minutes and number of cases per category. If only rejected documents are reviewed, omissions in accepted ones remain outside the assessment. An independent sample of both groups helps establish that limit. Review frequency needs to be feasible within the allocated budget.
+
+## The right table in the wrong version
+
+A researcher finds the desired table in seconds. The document predates a correction. The citation leads straight to the row supporting the summary, yet the team takes an obsolete figure into its meeting.
+
+Amgen describes [office and laboratory uses of AI](https://www-ext.amgen.com/stories/2024/05/from-the-office-to-the-lab-amgen-uses-ai-tools-to-unlock-innovation). Microsoft details the [Copilot rollout](https://www.microsoft.com/en/customers/story/1770157430043720426-amgen-inc-microsoft-copilot-for-microsoft-365-health-provider-en-united-states) and the build of [Catalyst Copilot](https://www.microsoft.com/en/customers/story/23550-amgen-microsoft-copilot-studio). To test retrieval I would prepare pairs of documents differing by one corrected figure, retain their effective dates and ask the reviewer to identify the version applicable on the query date.
+
+Across fifty illustrative questions, the assistant links the relevant table 48 times. If eight links point to superseded versions, coverage with current documents falls from 96% to 80%. Reviewers would still need to check each figure’s interpretation.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amgen/decision.html", anim_shell="on") }}
+
+On the factory floor I would use a different record. [Amgen’s account of its robots](https://wwwext.amgen.com/stories/2025/05/robots-of-amgen) identifies physical work. [FDA manufacturing quality metrics](https://www.fda.gov/drugs/pharmaceutical-quality-resources/quality-metrics-drug-manufacturing) help frame which outcomes to observe afterwards. Attributing an improvement to Breda would require data from that site for the period under review.
 
 ## Governance of expenditure
 

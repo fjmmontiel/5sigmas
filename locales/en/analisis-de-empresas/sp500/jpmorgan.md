@@ -5,7 +5,7 @@ description: Reviewing transactions with fewer manual checks · Getting help and
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -106,6 +106,18 @@ Internal documentation changes with policies and organisation. An owner must mai
 Employee and support time can have different values. A tool may save minutes for many users and add specialist work for a few. Record both and apply rates appropriate to each role. An average rate can hide increased cost for the scarcest resource.
 
 Cost per file can include operator time, quality review and exceptions. Each component should be valued once. If an incident moves to another team, its hours remain part of resolution cost. Shared technology needs an explicit allocation rule. An expansion decision should also show incremental cost, which may differ from fully allocated cost. Both measures can be useful when their purpose and boundaries are clear.
+
+## The exception that vanishes in a summary
+
+A client confirms an instruction subject to a condition in the last email. The summary retains the original instruction and drops the condition. A reviewer who sees only the summary might close the case in seconds. To catch this failure in a test sample, I would give a second reviewer the full thread in order and withhold the first reviewer’s conclusion.
+
+The bank describes [LLM Suite](https://www.jpmorganchase.com/about/technology/blog/llmsuite-ab-award) as a workplace tool and separately discusses the [risks of granting agents access](https://www.jpmorganchase.com/about/technology/blog/frontier-ai). The example involves three permissions. Reading a file allows a summary. Updating its status changes the work queue. Sending an instruction could commit funds. Each transition warrants a separate test with a user who lacks the next permission.
+
+[FINRA’s report](https://www.finra.org/sites/default/files/2025-12/2026-annual-regulatory-oversight-report.pdf#page=27) puts the use of summaries among its members in context. Its [notice on supervision](https://www.finra.org/sites/default/files/2024-06/regulatory-notice-24-09.pdf#page=1) and the [OCC’s revised guidance on model risk](https://www.occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-13.html) have different scopes. Neither establishes how JPMorgan handles this hypothetical case.
+
+Suppose the team saves one minute per summary across a hundred files and each reopened file takes twenty minutes. Five additional reopenings erase the time advantage. An incorrect instruction can also cause losses even if the case closes on time.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/decision.html", anim_shell="on") }}
 
 ## The bridge to the accounts
 

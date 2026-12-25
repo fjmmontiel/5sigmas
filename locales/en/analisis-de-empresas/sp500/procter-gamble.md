@@ -5,7 +5,7 @@ description: Detect quality anomalies during production · Prepare campaign conc
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -68,6 +68,18 @@ If a version reduces deployment time, separate engineer hours, waiting and valid
 Results can vary with failure frequency and equipment stability. A model producing many alerts for a new product needs review before transfer. Comparison can hold production volume constant and observe cost per conforming unit. This establishes whether additional inspection work offsets avoided loss.
 
 Consider two updates that each reach the line one day earlier. One eliminates several hours of engineering work, while the other merely removes a queue between approvals. Both improve elapsed time, but their capacity effects differ. The evaluation should record the work of validation and the production window in which a version can safely be introduced. A faster distribution platform can create scheduling flexibility even when staff hours remain unchanged.
+
+## The pack that slips through
+
+Suppose a camera checks seals on a packaging line. Every time it diverts a pack, an operator checks the seal. By the end of the shift the factory has a detailed count of false alarms. Defects the camera missed went out with the product.
+
+[P&G’s manufacturing priorities](https://us.pg.com/blogs/product-supply-four-priorities/) and its [agreement with Microsoft](https://news.microsoft.com/source/2022/06/08/pg-and-microsoft-co-innovate-to-build-the-future-of-digital-manufacturing/) explain the interest in bringing analytics to the line. To test the kinds of benefits P&G seeks through its [technology strategy](https://origprod-cus-us.pg.com/blogs/executive-talks-innovation-vittorio-cretella/), I would also draw a random sample from the accepted stream and keep the camera’s decision from the inspector.
+
+NIST distinguishes [process capability](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm) from [acceptance sampling](https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm). The first question is whether the line keeps seals within tolerance. The second is what decision to make about a lot based on a sample. Changing a camera threshold can affect the latter without improving the seal.
+
+In a test lot with twenty known defects, increasing sensitivity catches three more faulty packs at the cost of checking forty more good ones. The value depends on the harm avoided and how long each check takes.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/procter-gamble/decision.html", anim_shell="on") }}
 
 ## From observation to prototype
 

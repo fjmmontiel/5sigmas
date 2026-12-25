@@ -4,7 +4,7 @@ seo_title: JPMorgan Chase · Del asistente interno al proceso bancario
 description: Revisar transacciones con menos comprobaciones manuales · Pedir ayuda y actuar desde un entorno de trabajo interno
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: jpmorgan-video.mp4
@@ -64,11 +64,11 @@ En la revisión de operaciones, el denominador útil depende de la pregunta. Par
 
 ## La plataforma y el empleado
 
-La carta de Operaciones del informe 2024 describía más de 6.000 aplicaciones y una estrategia multinube. Ese entorno explica la importancia de una capa compartida de acceso a modelos y datos. Integrar una herramienta en cada aplicación de manera aislada puede duplicar trabajo de seguridad y soporte. Una plataforma común permite reutilizar capacidades, aunque las autorizaciones y requisitos de cada procedimiento siguen necesitando definición local. [JPMorgan Chase · Operations 2025](https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letter-jennifer-piepszak)
+La carta de Operaciones del informe 2024 describía más de 6.000 aplicaciones y una estrategia multinube. Ese entorno explica la importancia de una capa compartida de acceso a modelos y datos. Integrar una herramienta en cada aplicación de manera aislada puede duplicar trabajo de seguridad y soporte. Una plataforma común permite reutilizar capacidades, aunque las autorizaciones y requisitos de cada procedimiento siguen necesitando definición local. [JPMorgan Chase · Operations 2024](https://www.jpmorganchase.com/ir/annual-report/2024/ar-ceo-letter-jennifer-piepszak)
 
 En 2024 LLM Suite se ofreció a más de 200.000 empleados en un entorno controlado. La carta describe acceso a capacidades generativas y reutilización por equipos de negocio. La cifra corresponde al alcance del lanzamiento. La carta de CIB de 2025 informa de más de 65.000 compañeros de esa división que utilizaban activamente LLM Suite. Las poblaciones y definiciones son distintas, por lo que dividir las cifras carecería de sentido como tasa de adopción.
 
-La carta de 2025 de Operaciones anuncia Employee Assistant como recurso personalizado para pedir ayuda y realizar acciones. El paso desde redactar un texto hasta ejecutar una acción cambia los requisitos de autorización. Una respuesta informativa puede comprobarse antes de actuar. Una modificación de un registro necesita identidad, permiso y evidencia de aprobación adecuados. La publicación no detalla los controles de cada acción del asistente.
+La carta de 2025 de Operaciones anuncia Employee Assistant como recurso personalizado para pedir ayuda y realizar acciones. El paso desde redactar un texto hasta ejecutar una acción cambia los requisitos de autorización. Una respuesta informativa puede comprobarse antes de actuar. Una modificación de un registro necesita identidad, permiso y evidencia de aprobación adecuados. La publicación no detalla los controles de cada acción del asistente. [JPMorgan Chase · Operations 2025](https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letter-jennifer-piepszak)
 
 El presupuesto tecnológico anunciado para 2026 fue de unos 19.800 millones de USD. Comprende infraestructura y actividades tecnológicas más amplias que la IA. La dirección lo situó aproximadamente un 10 % por encima del año anterior en su actualización. No publica aquí una asignación a LLM Suite, Employee Assistant o revisión de transacciones. El presupuesto aporta contexto de escala y no permite calcular un coste unitario de los casos. [JPMorgan Chase · Company update](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2026-company-updates/company-update-firm-overview-transcript.pdf#page=5)
 
@@ -123,6 +123,18 @@ La documentación interna cambia con políticas y estructuras organizativas. Un 
 El tiempo del empleado y el del soporte pueden tener valores distintos. Una herramienta puede ahorrar minutos a muchos usuarios y añadir trabajo especializado a pocos. Para evaluar el balance conviene registrar ambos y aplicar tarifas coherentes con cada función. Si se usa una tarifa media, el resultado puede ocultar un aumento del coste del recurso más escaso.
 
 El coste por expediente puede incorporar el tiempo del operador, la revisión de calidad y las excepciones. El cálculo debe valorar cada componente una sola vez. Si una incidencia se deriva a otro equipo, sus horas siguen formando parte del coste de resolución. El presupuesto tecnológico compartido requiere una regla de asignación explícita. Para decidir una ampliación conviene mostrar también el coste incremental, que puede diferir del coste completo asignado.
+
+## La excepción que desaparece al resumir
+
+Un cliente confirma una instrucción con una salvedad en el último correo. El resumen recoge la instrucción original y omite la salvedad. Un revisor que solo ve el resumen podría cerrar la incidencia en segundos. Para detectar ese fallo, en una muestra de prueba entregaría a un segundo revisor la cadena completa, en orden, sin mostrarle la conclusión del primero.
+
+El banco presenta [LLM Suite](https://www.jpmorganchase.com/about/technology/blog/llmsuite-ab-award) como herramienta de trabajo y analiza por separado los [riesgos de dar acceso a los agentes](https://www.jpmorganchase.com/about/technology/blog/frontier-ai). En el ejemplo distinguiría tres permisos. Leer el expediente permite resumirlo. Modificar el estado cambia la cola de trabajo. Enviar una instrucción puede comprometer fondos. Cada salto merece una prueba independiente con un usuario que carezca del permiso siguiente.
+
+El [informe de FINRA](https://www.finra.org/sites/default/files/2025-12/2026-annual-regulatory-oversight-report.pdf#page=27) da contexto al uso de resúmenes entre sus miembros. Su [aviso sobre supervisión](https://www.finra.org/sites/default/files/2024-06/regulatory-notice-24-09.pdf#page=1) y la [guía revisada de la OCC sobre riesgo de modelos](https://www.occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-13.html) tienen ámbitos distintos. Ninguno certifica cómo gestiona JPMorgan este supuesto.
+
+Supongamos que en cien expedientes se gana un minuto por resumen y cada reapertura añade veinte. Bastan cinco reaperturas adicionales para perder la ventaja de tiempo. Una instrucción incorrecta también puede causar pérdidas aunque se cierre a tiempo.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/decision.html", anim_shell="on") }}
 
 ## El puente hacia las cuentas
 

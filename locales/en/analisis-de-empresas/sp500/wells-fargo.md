@@ -5,7 +5,7 @@ description: "How Wells Fargo handles account inquiries in its mobile app and su
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -66,6 +66,16 @@ Suppose there are 1,000 comparable inquiries per month. On the usual route each 
 Baseline cost is 1,000 × 8/60 × 36 + 100 × 12 = &#36;6,000. Proposal cost is 3,000 + 1,000 × 2/60 × 36 + 12n = 4,200 + 12n. With 100, 150 or 200 follow-up contacts it costs &#36;5,400, &#36;6,000 or &#36;6,600. Savings are &#36;600, zero or −&#36;600. Break-even occurs at 150 contacts. The count covers events after the initial inquiry within the same follow-up window.
 
 The test can assign eligible inquiries to both routes and check a sample of answers against authorised records. It should count subsequent contacts across channels and distinguish correct resolutions from abandonment. A decline in contacts can indicate difficulty finding help. If cost falls while significant errors rise, the result needs review. The quality limit should be defined before the test. The denominator is all assigned inquiries, including those that need an agent.
+
+## The call that comes the next day
+
+A customer asks about an unfamiliar charge in the app. Fargo finds the transaction and the conversation ends. The next morning she calls to dispute it. Counting conversations makes the first one look complete. Following the reason for contact reveals unfinished work.
+
+I would compare [Wells Fargo’s digital figures](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Reaches-Major-Digital-Milestones/default.aspx) with its [customer service channels](https://www.wellsfargo.com/help/) and the difficulties described by the [CFPB](https://www.consumerfinance.gov/data-research/research-reports/chatbots-in-consumer-finance/chatbots-in-consumer-finance/). In an authorised sample I would link contacts by reason for seven days and check whether referrals reached the right person. A necessary call routed correctly can be a good outcome.
+
+Of a hundred hypothetical conversations, eighty end inside the app. If twenty lead to another contact about the same issue, sixty remain without an observed repeat. Establishing how many actually solved the problem also requires asking customers who gave up.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/decision.html", anim_shell="on") }}
 
 ## From code written to accepted changes
 
@@ -128,6 +138,8 @@ For engineering, an accepted change can be defined as a reviewed modification me
 The owner can close the test with a sensitivity account. First, volume and cost per contact are held fixed to identify the effect of repeat contacts. Then channel costs and the share of inquiries requiring staff can vary. The comparison needs the same definition of correct resolution. If the balance changes sign under plausible assumptions, further observation is useful before committing additional spending. The decision record can state which assumption drives the uncertainty.
 
 An incident review can link a failure to the change that introduced it where evidence permits. Some failures have several causes and others lack a confirmed link. The team should retain those categories to avoid automatic attribution. Comparing assisted and manual changes requires the same investigation method and observation period. This identifies recovery work accompanying deliveries. The result can then be checked alongside time to acceptance and the number of accepted changes.
+
+In engineering I would take the same care when matching [Copilot usage fields](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields) to [code review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review). I would follow the change through merge and check whether the team later had to revert it.
 
 ## Governance and signals through 2028
 

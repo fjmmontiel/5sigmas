@@ -5,7 +5,7 @@ description: "How Costco uses demand signals to plan daily bakery production and
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -70,6 +70,16 @@ An assessment covering only ordinary days may look different from one including 
 Forecast accuracy can be measured in units or in money. Each definition gives different weights to expensive, slow-moving lines. SAP’s presentation leaves that choice open. Readers can recognise the reported comparison while keeping its translation into economic results pending the criterion used and the evaluation data.
 
 The published comparison refers to a high-performing manager. The presentation places the figure alongside feedback on simplifying bakery work. A subsequent evaluation would need to distinguish forecast accuracy, calculation time and the value of the executed plan. Each measure answers a different question and may move in a different direction.
+
+## Where the last tray goes
+
+A bakery that donates every unsold item could keep food out of landfill while still baking more than it sells. Costco explains the link between [waste reduction](https://www.costco.com/f/-/waste-diversion) and [community programmes](https://www.costco.com/f/-/communities-giving) in its [sustainability report](https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A5c1ef75c-bc32-48ab-9696-a0f4993793b0/original/as/costco-sustainability-report-2025.pdf#page=19). To assess forecasting I would separate items never produced from those that found another destination.
+
+The EPA covers [source reduction](https://www.epa.gov/sustainable-management-food/prevent-wasted-food-through-source-reduction) and [options for grocery stores](https://www.epa.gov/sites/default/files/2016-08/documents/food_loss_prevention_tips_grocerystores_august_2016.pdf#page=1) separately. In a hypothetical shift, staff bake a hundred loaves and sell 84. Donating twelve leaves four to discard. Baking 88 and selling the same 84 also leaves four. Only the second intervention saves the flour and oven capacity used for those twelve loaves.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/costco/decision.html", anim_shell="on") }}
+
+The tricky assumption is holding sales constant. I would compare the last sale with the first empty-shelf observation and unfilled orders. Online I would also check which item was visible in the [search catalogue](https://docs.cloud.google.com/gemini-enterprise-cx/ai-commerce-search/catalog). A day without orders for a hidden item tells us little about demand.
 
 ## Searching the catalogue
 

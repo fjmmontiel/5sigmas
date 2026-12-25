@@ -5,7 +5,7 @@ description: Red · From searching documents to verifying a response · Payments
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -100,6 +100,18 @@ In this scenario, even after valuing the 2,000 hours freed up, a $20,000 shortfa
 The opposite scenario is also possible. If some processed alerts need to be reviewed again, the workload rises. Average cost per correctly resolved alert should include that repeat review and any corrections. A small increase in work per exception can consume a substantial part of the balance. To establish whether quality is maintained, an independently reviewed sample should include automatically resolved cases and cases sent to analysts.
 
 The economic test could use full cost per correctly completed case as its primary outcome. The denominator would include eligible cases and exclusions would be disclosed. Additional measures would cover time to closure, corrections and outstanding work. Comparison with maintained prioritisation rules and equivalent data would help establish what value the model adds. If cost falls while quality against the agreed criterion deteriorates, the result does not demonstrate an acceptable improvement.
+
+## A second look at dismissed alerts
+
+A bank receives the same abbreviated name on numerous transfers. The team has already checked the identity once. A later alert involves a different counterparty. Reusing the earlier conclusion saves time and could obscure the very detail that changed.
+
+[UBS’s technology overview](https://www.ubs.com/global/en/our-firm/what-we-do/technology/innovation-and-ai.html) and its [annual report](https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/ubs-ag-consolidated/_jcr_content/mainpar/toplevelgrid/col1/linklistnewlook/link_550227262.1734183613.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2FubnVhbC1yZXBvcnQvMjAyNC9hbm51YWwtcmVwb3J0LXVicy1hZy1ldS0yMDI0LnBkZg%3D%3D/annual-report-ubs-ag-eu-2024.pdf#page=10) give the group context. In preparing an independent review I would use [FINMA’s risk analysis](https://report.finma.ch/fileadmin/user_upload/Risikomonitor_2026_EN.pdf#page=37) and distinguish Wolfsberg’s questions about [payment providers](https://wolfsberg-group.org/resources/20/206) from its [correspondent banking principles](https://wolfsberg-group.org/resources/193/91). Different business relationships can call for different evidence.
+
+Suppose a team dismisses a thousand alerts, nine hundred routine ones and a hundred involving counterparty changes. A random 10% sample within each group examines only ten changed cases. With the same budget of a hundred reviews it could inspect fifty in each group. To estimate the overall error rate it would have to restore each group’s actual weight.
+
+If reviewers disagree on 2% of routine cases and 10% of the others, the weighted estimate is 2.8%. Giving the two percentages equal weight yields 6%. Disagreements require investigation before they can be classified as errors.
+
+{{ include_html("snippets/analisis-de-empresas/europa/ubs/decision.html", anim_shell="on") }}
 
 ## Who is accountable for the result
 

@@ -4,7 +4,7 @@ seo_title: Procter & Gamble · Cómo aplica la IA
 description: Detectar anomalías de calidad durante la producción · Preparar conceptos y prototipos de campaña
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: procter-gamble-video.mp4
@@ -85,6 +85,18 @@ Si una versión reduce el tiempo de despliegue, conviene separar las horas del i
 El resultado puede variar según la frecuencia de fallos y la estabilidad del equipo. Un modelo que genera muchos avisos en un producto nuevo necesita revisión antes de transferirse. La comparación puede mantener el mismo volumen de producción y observar coste por unidad conforme. Así se identifica si el trabajo adicional de inspección compensa la pérdida evitada.
 
 Dos actualizaciones pueden llegar a línea un día antes. Una elimina horas de ingeniería y otra reduce una cola de aprobación. Ambas mejoran el plazo y tienen efectos distintos sobre capacidad. La evaluación debe registrar validación y ventana de producción disponible para introducir versiones. Una plataforma rápida puede aportar flexibilidad aunque las horas de personal no cambien.
+
+## La prueba del envase que se escapa
+
+Supongamos que una cámara detecta cierres defectuosos en una línea de envasado. Cada vez que aparta una unidad, un operario comprueba el cierre. Al terminar el turno la fábrica conoce con detalle los falsos avisos. Los defectos que la cámara dejó pasar viajaron con el producto.
+
+Las [prioridades industriales de P&G](https://us.pg.com/blogs/product-supply-four-priorities/) y su [acuerdo con Microsoft](https://news.microsoft.com/source/2022/06/08/pg-and-microsoft-co-innovate-to-build-the-future-of-digital-manufacturing/) explican el interés por acercar el análisis a la línea. Para comprobar un beneficio como los que P&G persigue con su [estrategia tecnológica](https://origprod-cus-us.pg.com/blogs/executive-talks-innovation-vittorio-cretella/), tomaría también una muestra aleatoria del flujo aceptado y ocultaría al inspector la decisión de la cámara.
+
+El NIST distingue la [capacidad del proceso](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm) del [muestreo de aceptación](https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm). La primera pregunta es si la línea mantiene los cierres dentro de tolerancia. La segunda es qué decisión tomar sobre un lote a partir de una muestra. Cambiar el umbral de la cámara puede modificar la segunda respuesta sin mejorar el sellado.
+
+En un lote de prueba con veinte defectos conocidos, subir la sensibilidad evita que salgan tres envases defectuosos más a cambio de revisar cuarenta envases buenos adicionales. El valor depende del daño evitado y de cuánto tarda la comprobación.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/procter-gamble/decision.html", anim_shell="on") }}
 
 ## De la observación al prototipo
 

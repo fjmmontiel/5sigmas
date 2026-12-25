@@ -5,7 +5,7 @@ description: Review logistics decisions at General Mills · Classify food servic
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video_takeaways:
@@ -62,6 +62,12 @@ Integration must also reconcile identities and units. Transport systems may expr
 Reuse can change the economics of a second application. An existing reliable catalog may reduce preparation work for another analysis. It can also increase compatibility costs when several teams depend on one definition. A total-cost assessment should allocate shared costs under an explicit rule. Comparing only the marginal cost of a new workflow with the full cost of the old alternative would artificially favour the platform.
 
 Documentation describes general capabilities and controls available to applications. Actual design depends on connected sources, update methods and configured permissions. A product capability differs from a function verified in a deployment. AIPCon cases offer a partial view of deployments. Confirming a specific control would require reviewing its configuration and observing an authorised and a denied operation in the relevant environment.
+
+## When two planners book the same truck
+
+Suppose two warehouses try to book the last available truck. The first planner confirms the shipment while the second still sees capacity as it stood five minutes earlier. Both have booking rights. What should happen to the second order?
+
+Palantir lists planning among its [food industry applications](https://www.palantir.com/offerings/food-and-beverage/). To assess a particular deployment I would inspect its [action permissions](https://www.palantir.com/docs/foundry/action-types/permissions) and [decision log](https://www.palantir.com/docs/foundry/action-types/action-log/index.html). I would also ask for the carrier acknowledgement. The internal log could identify who submitted an order even when the carrier rejected it.
 
 ## Two outcomes with different denominators
 
@@ -122,6 +128,14 @@ For classification, a control sample should include automatically accepted recor
 Both tests need a predefined result that would halt expansion. In logistics, savings that reduce service compliance may be unacceptable even if the direct balance looks positive. In classification, a small error rate in critical categories may justify further review. The decision combines economics and quality limits. Record negative results and exceptions internally so that later expansion uses the complete evidence.
 
 Set the comparison criterion before observing results. If a proposal moves inventory to another region, the trial needs to include the cost generated there. Sample review can compare estimated savings for each change with actual expenditure. A classification error detected late may require correcting several reports. Recording that chain makes it possible to estimate expected cost and test whether the &#36;15 assumption is reasonable.
+
+## What happens when an order is reversed
+
+[AIP Evals](https://www.palantir.com/docs/foundry/aip-evals/overview) supports test inputs and expected outputs. I would run the same order with the truck available, booked and already on the road. In the last case, restoring a database row leaves open who calls the driver and pays for the detour. [Palantir’s governance principles](https://www.palantir.com/docs/foundry/aip/ethics-governance) give the customer a starting point for assigning that responsibility.
+
+In this illustration, ten route changes promise savings of €60 each. Each correction costs an additional €150. Four corrections consume all the savings before platform fees. Connecting the example to the [annual filing](https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf#page=6) would require the price paid by the customer and a renewal decision.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palantir/decision.html", anim_shell="on") }}
 
 ## Governance and conditions for expansion
 

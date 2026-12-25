@@ -4,7 +4,7 @@ seo_title: Amgen · Preparación de reuniones y control de envasado
 description: "Dos aplicaciones de IA en Amgen. Cómo prepara el equipo sus reuniones con Copilot y qué comprueba la planta de Breda durante el envasado."
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: amgen-video.mp4
@@ -129,6 +129,18 @@ El equipo puede comparar una plantilla breve con enlaces a secciones del origina
 Una muestra de documentos puede clasificarse por extensión y tipo antes de seleccionar los casos. Un resumen de una presentación breve puede exigir poco trabajo de verificación, mientras que una revisión de múltiples anexos puede consumir más tiempo. Comparar ambos sin ajustar la mezcla distorsiona el promedio. La evaluación puede conservar resultados por grupo y ponderarlos después según el uso real. Un informe útil indica cuántos documentos se revisaron y cuántos quedaron fuera.
 
 Las correcciones observadas en una muestra pueden clasificarse por el trabajo necesario para resolverlas. Una corrección breve y una revisión completa tienen costes distintos. El informe puede mostrar la distribución de minutos y el número de casos por categoría. Si solo se revisan los documentos que el usuario rechazó, las omisiones en documentos aceptados quedan fuera. Una muestra independiente de ambos grupos ayuda a entender ese límite. La frecuencia de revisión debe ser viable con el presupuesto asignado.
+
+## La tabla correcta en la versión equivocada
+
+Un investigador encuentra en segundos la tabla que buscaba. El documento es una versión anterior a una corrección. La cita conduce exactamente a la fila que respalda el resumen y, aun así, el equipo lleva a la reunión un dato obsoleto.
+
+Amgen describe [usos de IA en oficina y laboratorio](https://www-ext.amgen.com/stories/2024/05/from-the-office-to-the-lab-amgen-uses-ai-tools-to-unlock-innovation). Microsoft detalla el [despliegue de Copilot](https://www.microsoft.com/en/customers/story/1770157430043720426-amgen-inc-microsoft-copilot-for-microsoft-365-health-provider-en-united-states) y la construcción de [Catalyst Copilot](https://www.microsoft.com/en/customers/story/23550-amgen-microsoft-copilot-studio). Para probar la búsqueda prepararía parejas de documentos con una sola cifra corregida, conservaría las fechas de vigencia y pediría al revisor que identificara la versión aplicable al día de la consulta.
+
+De cincuenta preguntas ficticias, el asistente enlaza la tabla pertinente en 48. Si ocho de esos enlaces apuntan a versiones sustituidas, la cobertura con documentos vigentes baja del 96 % al 80 %. Aún habría que comprobar la interpretación de cada cifra.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amgen/decision.html", anim_shell="on") }}
+
+En planta usaría otro registro. El [recorrido de Amgen por sus robots](https://wwwext.amgen.com/stories/2025/05/robots-of-amgen) identifica trabajo físico. Las [métricas de calidad de fabricación de la FDA](https://www.fda.gov/drugs/pharmaceutical-quality-resources/quality-metrics-drug-manufacturing) ayudan a plantear qué resultado observar después. Para atribuir una mejora al centro de Breda exigiría datos del propio centro y del periodo estudiado.
 
 ## La gobernanza del gasto
 

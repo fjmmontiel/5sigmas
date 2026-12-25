@@ -4,7 +4,7 @@ seo_title: Costco · Cómo aplica la IA
 description: Planificar la producción diaria de panadería · Ordenar los resultados del buscador del catálogo
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: costco-video.mp4
@@ -87,6 +87,16 @@ Una evaluación que incluya únicamente días normales puede ofrecer una imagen 
 La precisión de una previsión puede medirse en unidades o en dinero. Cada definición produce ponderaciones distintas para referencias de alto precio y baja rotación. La presentación de SAP deja abierta esa elección. El lector puede reconocer la comparación comunicada y mantener pendiente la traducción a resultados económicos hasta conocer el criterio utilizado y los datos de evaluación.
 
 La comparación publicada se refiere a un responsable de alto rendimiento. La presentación sitúa el dato junto a comentarios sobre simplificación del trabajo de panadería. Una evaluación posterior necesitaría distinguir precisión del pronóstico, tiempo de cálculo y valor del plan ejecutado. Cada medida responde a una pregunta diferente y puede evolucionar en una dirección distinta.
+
+## El destino de la última bandeja
+
+Una panadería que dona todas las piezas sobrantes puede dejar de enviar comida al vertedero y seguir horneando más de lo que vende. Costco explica la relación entre [residuos](https://www.costco.com/f/-/waste-diversion) y [programas comunitarios](https://www.costco.com/f/-/communities-giving) en su [informe de sostenibilidad](https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A5c1ef75c-bc32-48ab-9696-a0f4993793b0/original/as/costco-sustainability-report-2025.pdf#page=19). Para valorar la previsión separaría las piezas que se dejaron de producir de las que encontraron un segundo destino.
+
+La EPA dedica materiales distintos a la [prevención en origen](https://www.epa.gov/sustainable-management-food/prevent-wasted-food-through-source-reduction) y a las [opciones del comercio de alimentación](https://www.epa.gov/sites/default/files/2016-08/documents/food_loss_prevention_tips_grocerystores_august_2016.pdf#page=1). En un turno ficticio se hornean cien panes y se venden 84. Donar doce reduce a cuatro los panes descartados. Hornear 88 y vender los mismos 84 también deja cuatro. Solo la segunda intervención evita consumir harina y tiempo de horno para esos doce panes.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/costco/decision.html", anim_shell="on") }}
+
+La condición delicada es mantener las ventas. Cruzaría la hora de la última venta con la primera comprobación de estante vacío y los pedidos que quedaron sin servir. En el canal digital contrastaría también qué producto estaba visible según el [catálogo de búsqueda](https://docs.cloud.google.com/gemini-enterprise-cx/ai-commerce-search/catalog). Un día sin pedidos de un artículo oculto apenas informa sobre su demanda.
 
 ## Buscar en el catálogo
 

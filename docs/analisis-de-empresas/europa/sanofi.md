@@ -4,7 +4,7 @@ seo_title: Sanofi · Mejorar el rendimiento de fabricación y recuperar tiempo d
 description: Fabricación · Comparar el rendimiento de los lotes · Trabajo interno · Consultar información y preparar una tarea
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-25'
 hide:
 - navigation
 video: sanofi-video.mp4
@@ -70,6 +70,10 @@ Conviene mantener separadas las categorías de coste. Algunos gastos varían con
 
 La evaluación financiera de SimpLY requeriría comparar centros o periodos con condiciones semejantes. El volumen, la mezcla de productos, los criterios de aceptación y los cambios simultáneos pueden alterar el resultado. Una comparación antes y después puede recoger mejoras organizativas que habrían ocurrido con herramientas estadísticas convencionales. La empresa podría observar un beneficio real en el conjunto de la operación y mantener abierta la contribución incremental de cada componente.
 
+También importa el horizonte. En un presupuesto trimestral, el personal y las instalaciones pueden costar lo mismo aunque hagan falta menos intentos. A varios años vista, una mejora sostenida podría aplazar la compra de otra línea. Para defender esa segunda ventaja harían falta una previsión de demanda y el plan de inversión que habría seguido la planta.
+
+Al presentar una cifra anual distinguiría el gasto ya observado, la extrapolación de unos meses y la previsión para un volumen futuro. En los dos últimos casos comprobaría que la mezcla de productos represente el año completo y que el gasto se pueda conciliar con las partidas del presupuesto.
+
 ## Una prueba económica por volumen conforme
 
 Consideremos una comparación hipotética de costes para entregar 90 lotes conformes equivalentes. El escenario inicial requiere 100 lotes intentados. El escenario asistido requiere 95. Suponemos que cada intento cuesta 100.000 euros de gasto variable evitable y que la calidad del volumen conforme es equivalente. El coste incremental del sistema durante el periodo es de 350.000 euros. Los importes son supuestos y no describen costes, rendimientos ni decisiones de fabricación de Sanofi.
@@ -96,6 +100,10 @@ También cambia el resultado si los lotes no son equivalentes o si existe una re
 
 La prueba es refutable. Si el número de intentos necesarios no disminuye en periodos comparables, la hipótesis de ahorro variable pierde sustento. Si disminuye y el coste completo del sistema supera los costes evitados, tampoco se cumple la condición económica. Una evaluación debería mostrar la variación entre periodos y centros, además del promedio. Un resultado concentrado en un centro puede ofrecer una oportunidad local con posibilidades de expansión limitadas.
 
+Desde compras también se puede calcular el umbral por intento. Si la herramienta cuesta 350.000 euros y se evitan cinco intentos, cada uno debe ahorrar 70.000 euros para empatar. Con 100.000 euros se supera ese umbral. Con 60.000 se pierde dinero. La primera comprobación es que se mantenga la diferencia de cinco intentos en condiciones comparables.
+
+La tabla deja fuera los costes fijos comunes y las ventas adicionales. Si una tarea cambia de departamento, el coste permanece en el grupo. En una infraestructura compartida documentaría el reparto y probaría distintas tasas de utilización para separar el coste de incorporar una planta del de operar toda la red.
+
 ## Cómo contrastar el resultado industrial
 
 La unidad de seguimiento puede ser el coste por lote conforme durante un periodo definido, acompañado del volumen intentado y del volumen entregado. El responsable financiero necesita saber qué costes se incluyen y cómo se asignan entre centros. El equipo industrial debe conservar sus criterios autorizados de calidad y registrar cambios de alcance. Las comparaciones deben respetar la confidencialidad de la información operativa y utilizar agregados suficientes para evaluar el resultado empresarial.
@@ -107,6 +115,18 @@ Conviene registrar el periodo anterior y posterior con condiciones comparables y
 El coste de sostener la solución incluye el trabajo de mantener datos y resolver incidencias. Si un sistema necesita revisión frecuente por especialistas, el tiempo de esos equipos forma parte del cálculo. El valor observado en un piloto puede cambiar al ampliar el número de centros. La decisión de expansión necesita distinguir costes comunes que se reparten entre instalaciones y costes locales que se repiten con cada incorporación.
 
 Para evaluar el ahorro anual declarado, sería útil conocer el coste de referencia, el volumen cubierto y el periodo de observación. También interesan el gasto incremental y el grado en que las reducciones se reflejan en compras, capacidad o presupuesto. La estimación publicada por Sanofi da una referencia de magnitud para sus centros analizados. Los datos disponibles dejan abierta la posibilidad de que una parte del beneficio proceda de otros cambios realizados durante el mismo periodo.
+
+## El lote que sigue en espera al cerrar el mes
+
+Dos líneas terminan el mes con el mismo volumen fabricado. La primera ha completado los controles de todos los lotes. La segunda tiene uno pendiente de revisión. Si se compara solo lo liberado a fecha de cierre, la primera parece más productiva. Una semana después la diferencia podría desaparecer.
+
+El [programa digital de Sanofi](https://www.sanofi.com/en/our-science/digital-artificial-intelligence) incluye aplicaciones distintas. El [despliegue de plai](https://www.sanofi.com/en/media-room/press-releases/2023/2023-06-13-12-00-00-2687072) ayuda a entender cómo circula la información. Para el rendimiento de fabricación interesa en especial el [relato de la empresa sobre las plantas](https://www.sanofi.com/en/magazine/our-science/ai-goes-industrial). Preguntaría si sigue a los lotes iniciados en una misma semana hasta conocer el destino de cada uno.
+
+Los documentos sobre [controles de producción](https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-regulations-production-and-process) y [sistemas de calidad](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q10-pharmaceutical-quality-system) ayudan a separar la revisión de una desviación del resultado definitivo. A la luz de la [reflexión de la EMA sobre IA](https://www.ema.europa.eu/en/documents/scientific-guideline/reflection-paper-use-artificial-intelligence-ai-medicinal-product-lifecycle_en.pdf#page=7), conservaría también la versión de la herramienta que generó cada recomendación. Así se podría reconstruir qué información tenía el equipo en aquel momento.
+
+En el ejemplo, de cien unidades de volumen se liberan 85 y se descartan cinco. Las diez pendientes fijan un intervalo de resultados posibles. Para presupuestar ventas importa además cuándo podrían expedirse.
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/decision.html", anim_shell="on") }}
 
 ## Concierge · De una consulta a un trabajo revisado
 
@@ -121,6 +141,10 @@ La empresa describe capacidades para localizar procedimientos y ayudar con tarea
 La comparación empresarial debería comenzar con una tarea definida y un resultado aceptado. Para una consulta interna, ese resultado puede ser información localizada y comprobada por el responsable. Para una preparación de trabajo, puede ser un documento revisado que el equipo puede utilizar. El comparador es la búsqueda documental y el procedimiento habitual con los mismos permisos y fuentes disponibles. El tiempo de revisión debe figurar en ambos lados.
 
 No es posible multiplicar las dos horas declaradas por los más de 30.000 usuarios y presentar el resultado como ahorro de gasto. Desconocemos la representatividad de la media, la frecuencia de uso y la proporción de tiempo que puede reasignarse. La cifra de usuarios del informe de 2025 tampoco coincide necesariamente con la población que usa regularmente la herramienta en diciembre de 2026. Para una estimación económica se necesitarían datos de tareas completadas, coste de servicio y utilización efectiva.
+
+En los datos de diciembre, la proporción de usuarios habituales mide alcance. Las conversaciones y los usos de agentes cuentan actividad. Una misma tarea puede exigir varias conversaciones o terminar sin recurrir a un agente. Falta saber cuántos resultados se aceptaron y cuánto tiempo dedicó el revisor.
+
+Para estudiar la adopción compararía empleados con acceso, usuarios activos y personas que terminaron una tarea concreta en el mismo periodo. Ampliar el acceso puede elevar la actividad total aunque cada empleado mantenga su ritmo. El número de conversaciones también podría caer si ahora basta un intento para obtener un resultado aceptable.
 
 ## Medir capacidad de oficina sin confundirla con caja
 
@@ -145,6 +169,10 @@ Para una evaluación de inversión, los costes fijos pueden distribuirse sobre t
 La confianza en la información también tiene un coste. Un resultado que cita un documento desactualizado puede requerir otra búsqueda y una corrección. La validación por el responsable forma parte del tiempo hasta el resultado utilizable. Un seguimiento de correcciones posteriores permite comprobar si la aceptación inicial se mantiene. Las condiciones de acceso deben ser equivalentes para que las diferencias de tiempo no provengan de disponer de fuentes distintas.
 
 En fabricación, la distribución de resultados merece atención similar. Una mejora media puede coexistir con periodos de mayor coste o con variaciones importantes entre centros. Para una decisión de continuidad, conviene mostrar resultados por periodo y volumen, con una explicación de cambios en la composición. El seguimiento debe permitir distinguir un ahorro recurrente de un ajuste puntual. La evidencia económica mejora cuando los importes pueden reconciliarse con gastos evitados o con una utilización verificable de capacidad liberada.
+
+En una prueba de oficina conservaría las mismas preguntas y los mismos criterios de aceptación. Sumaría el tiempo de quien solicita la tarea, de quien la revisa y del equipo de soporte si falta una fuente o un permiso. Cuando alguien acaba el trabajo por el procedimiento anterior, esas horas también forman parte del coste de la vía asistida.
+
+Publicaría juntos el coste por tarea aceptada y el porcentaje de tareas iniciadas que llega a aceptarse dentro del plazo. Así los casos fáciles no ocultan la cola de asuntos difíciles. Revisaría las correcciones posteriores y separaría las funciones que realizan trabajos distintos.
 
 ## Qué comprobar hasta 2028
 
