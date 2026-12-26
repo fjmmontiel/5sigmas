@@ -4,7 +4,7 @@ seo_title: Siemens · Cuándo la IA industrial se traduce en menos trabajo o des
 description: Ingeniería · Del borrador a un cambio validado · Inspección · Distinguir un defecto de una variación normal
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: siemens-video.mp4
@@ -145,6 +145,20 @@ Para ingeniería, la prueba sería una reducción sostenida del coste por cambio
 Hasta 2028, una explicación posible del crecimiento comercial es que las nuevas funciones aumenten la utilidad de la base instalada de Siemens. Otra es que el software y la automatización se beneficien principalmente de la recuperación de demanda y de grandes pedidos industriales. Ambas fuerzas pueden coexistir. Para estimar la aportación de IA serían útiles ingresos específicos, tasas de renovación y expansión de clientes que adoptan las funciones, junto a una comparación con clientes semejantes que aún no las utilizan.
 
 La pregunta del ingeniero del comienzo sigue siendo la medida más cercana al trabajo real. Si la propuesta llega antes y se acepta con menos horas totales, sin trasladar errores a etapas posteriores, habrá una mejora verificable. Si exige más revisión, el coste puede mantenerse o aumentar. En la línea de P&G, la respuesta requiere observar piezas conformes y desperdicio a lo largo del tiempo. La oportunidad de Siemens consiste en ofrecer herramientas que permitan sostener esas mejoras en muchas instalaciones. La prueba económica sigue residiendo en cada proceso que las utiliza.
+
+## Del código sugerido a la prueba que lo detiene
+
+Siemens describe un agente de ingeniería conectado a TIA Portal que puede adaptar código de automatización y verificarlo mediante simulación. Su [anuncio de cartera](https://press.siemens.com/global/en/pressrelease/siemens-advances-its-automation-portfolio-toward-ai-powered-autonomous-production) documenta esa capacidad, pero no una prueba fallida concreta ni una puesta en marcha autónoma. La pregunta operativa es si un cambio sugerido puede quedar bloqueado antes de llegar al equipo físico cuando se introduce un fallo definido en la simulación.
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens/umbral-operativo.html", anim_shell="on") }}
+
+El recorrido mantiene separados tres estados. Primero, el agente propone una modificación identificada y versionada. Después, ingeniería ejecuta el proyecto en un simulador con condiciones normales y una anomalía de prueba definida, como una señal fuera de rango. Por último, una persona autorizada revisa los resultados y decide si el cambio puede prepararse para puesta en marcha. El fallo sintético pertenece al banco de pruebas, no a una máquina de cliente.
+
+El gráfico convierte una tasa hipotética de aprobación en una decisión de control. De 100 cambios candidatos, una tasa del 20 % deja 20 para revisión. El 40 % deja 40 y el 60 % deja 60. No describe resultados de Siemens. Una tasa alta no siempre es buena: puede indicar que las pruebas no cubren interbloqueos relevantes. Junto a ella hay que medir fallos críticos detectados, rechazos incorrectos y propuestas que llegan a revisión con evidencia reproducible.
+
+El caso límite es una anomalía que el simulador no representa. Si el agente cambia lógica de seguridad o temporización, una simulación incompleta puede aceptar una propuesta peligrosa. La persona responsable debe detenerla cuando la traza no reproduce el comportamiento esperado, falla una condición segura o faltan pruebas. Ninguna sugerencia autoriza por sí sola a cargar código en planta.
+
+Para medir el beneficio, compare el flujo asistido y el proceso base con cambios del mismo tipo. Registre minutos de ingeniería, iteraciones, defectos encontrados antes de instalar y regresiones posteriores. Siemens no publica esas tasas ni un resultado de seguridad atribuible al agente. Si una prueba representativa detecta fallos, no deja escapar fallos críticos y reduce el tiempo total bajo revisión humana, la tesis de escalado ganaría apoyo. El anuncio actual acredita una función de simulación, no esos resultados.
 
 ## También en la colección
 

@@ -4,7 +4,7 @@ seo_title: ABB · Detectar defectos en la línea y desgaste antes de una parada
 description: Inspección · Separar un interruptor con un posible defecto · Mantenimiento · Decidir cuándo revisar una bomba
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: abb-video.mp4
@@ -69,6 +69,22 @@ Para interpretar la reducción conviene reconstruir el trabajo anterior. Un insp
 La calidad exige otro denominador. Si la cámara señala más unidades, puede detectar más defectos y también generar más falsas alarmas. Un interruptor desviado que resulta conforme consume tiempo de revisión y puede interrumpir el flujo. Un defecto que sigue adelante puede generar retrabajo, rechazo posterior o un riesgo de calidad. La gravedad depende del tipo de defecto y de los controles que todavía quedan. Una tasa agregada puede ocultar diferencias importantes entre defectos superficiales y defectos funcionales.
 
 El modelo de visión tampoco ve todas las propiedades relevantes del producto. La iluminación, la posición de la pieza y la resolución determinan qué información entra en la imagen. Un fallo eléctrico interno puede requerir una prueba distinta. Para decidir qué controles conservar, el responsable de calidad necesita un inventario de defectos detectables y de pruebas complementarias. La evaluación debe seguir el recorrido de una unidad hasta su disposición final, con trazabilidad de las revisiones humanas.
+
+## La señal debe llegar antes del siguiente paso
+
+En el [caso de inspección de Frosinone](https://www.abb.com/global/en/company/innovation/news/solving-real-world-problems-fast), ABB describe cámaras que capturan interruptores durante la fabricación y un modelo local que puede enviar por API la señal para desviar una unidad. La mejora depende de que la inferencia llegue antes de que la pieza avance más allá del punto donde aún puede apartarse. La publicación no da latencia ni la distancia entre inspección y siguiente operación.
+
+{{ include_html("snippets/analisis-de-empresas/europa/abb/umbral-operativo.html", anim_shell="on") }}
+
+La pieza pasa por un punto físico donde la cámara captura su estado. Un ordenador industrial analiza la imagen y la interfaz transmite una decisión al mecanismo que deja continuar o desvía la unidad. La prueba no consiste solo en contar defectos detectados. También debe confirmar que la orden llega a tiempo, que la unidad correcta cambia de trayectoria y que el equipo puede seguir con el siguiente ciclo sin generar una cola nueva.
+
+La gráfica compara, en segundos por interruptor, el tiempo hipotético entre captura y señal con el tiempo disponible antes del siguiente paso de línea. Si sobra margen, la señal puede activar el desvío. Si ambos tiempos se igualan, cualquier variación de ciclo o carga puede dejar el defecto avanzar. Si el análisis termina tarde, la inspección solo documenta la pieza cuando ya pasó el punto útil. Los valores son didácticos y no describen la línea de ABB.
+
+Una desviación incorrecta puede apartar un interruptor conforme, detener la secuencia y ocupar a una persona en una revisión. Una omisión puede dejar avanzar una unidad defectuosa y trasladar retrabajo a una estación posterior. Por eso cada unidad debe conservar su identificador, la imagen, la marca temporal, la clasificación, el resultado del desvío y el control final. La prueba incluiría tanto piezas señaladas como una muestra de las que continuaron, con revisión independiente del defecto y del estado real de la línea.
+
+La medida principal sería la proporción de defectos confirmados apartados antes del siguiente proceso por cada mil unidades elegibles. A su lado se registrarían falsas alarmas, latencia de señal, bloqueos de línea y minutos de revisión. Un comparador usaría el control de calidad anterior en unidades y turnos equivalentes. El denominador no puede limitarse a las imágenes que el modelo aceptó analizar, porque fallos de cámara o iluminación también forman parte del proceso.
+
+El caso de Frosinone describe una mejora de inspección de interruptores. La venta de ABB Robotics a SoftBank es otra operación corporativa. En noviembre de 2026 [ABB dijo que seguía en diálogo](https://resources.news.e.abb.com/attachments/published/140154/en-US/0A15DBC92198/20261105_Update_on_divestment_of_ABB_Robotics_EN.pdf#page=1) tras la prohibición comunicada para adquirir el negocio de Robotics en China. Ese estado no prueba ni altera la latencia o la calidad del punto de inspección de Frosinone. Para sostener la mejora industrial hacen falta medidas de línea y una tasa de omisiones, no el cierre de una transacción distinta.
 
 ## Una prueba económica para 10.000 interruptores
 

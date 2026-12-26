@@ -5,7 +5,7 @@ description: Engineering · From draft to validated change · Inspection · Dist
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -128,6 +128,20 @@ For engineering, the test would be a sustained reduction in cost per accepted ch
 Through 2028, one possible explanation for commercial growth is that new functions increase the usefulness of Siemens’ installed base. Another is that software and automation benefit mainly from recovering demand and large industrial orders. Both forces can coexist. Estimating AI’s contribution would benefit from specific revenue figures, renewal and expansion rates among customers adopting the functions, and comparison with similar customers who do not yet use them.
 
 The engineer’s question at the outset remains the measure closest to the work itself. If the proposal arrives sooner and is accepted with fewer total hours, without transferring errors to later stages, there will be a verifiable improvement. If it requires more review, cost may remain unchanged or rise. On the P&G line, the answer requires observing conforming pieces and waste over time. Siemens’ opportunity is to offer tools that can sustain such improvements across many installations. The economic test remains with each process that uses them.
+
+## From suggested code to a test that stops it
+
+Siemens describes an engineering agent connected to TIA Portal that can adapt automation code and verify it through simulation. Its [portfolio announcement](https://press.siemens.com/global/en/pressrelease/siemens-advances-its-automation-portfolio-toward-ai-powered-autonomous-production) documents that capability, but no specific failed test or autonomous commissioning. The operational question is whether a suggested change can be blocked before reaching physical equipment when a defined fault is injected in simulation.
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens/umbral-operativo.html", anim_shell="on") }}
+
+The path should keep three states distinct. First, the agent proposes an identified, versioned change. Next, engineering runs the project in a simulator under normal conditions and a defined test anomaly, such as an out-of-range signal. Finally, an authorized person reviews the results and decides whether the change may be prepared for commissioning. The synthetic fault belongs in the test bench, not on a customer machine.
+
+The chart turns a hypothetical pass rate into a control decision. Out of 100 candidate changes, a 20% rate leaves 20 eligible for review. 40% leaves 40. 60% leaves 60. It does not describe Siemens results. A high rate is not automatically good: it may mean tests do not cover relevant interlocks. Pair the metric with critical faults detected, false rejections and changes reaching review with reproducible evidence.
+
+The edge case is an anomaly the simulator does not represent. If the agent changes safety logic or timing, incomplete simulation may accept a dangerous proposal. The responsible engineer should stop it when the trace fails to reproduce expected behavior, a safe condition fails or tests are missing. No suggestion by itself authorizes loading code onto a plant.
+
+To measure benefit, compare assisted and baseline workflows on changes of the same type. Record engineering minutes, iteration count, defects found before installation and later regressions. Siemens publishes neither these rates nor a safety outcome attributable to the agent. If a representative test shows fault detection, zero critical escapes and lower total time under human review, the scale-up thesis gains support. The current announcement establishes a simulation feature, not those results.
 
 ## Also in the collection
 

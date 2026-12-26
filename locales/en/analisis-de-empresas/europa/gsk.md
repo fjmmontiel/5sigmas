@@ -4,7 +4,7 @@ seo_title: GSK · How AI helps researchers choose whom to compare
 description: GSK used machine learning in Zoster 122. What 25 million years of observation mean and how the choice of a comparison group shapes the result.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -42,6 +42,11 @@ The company’s role also matters when reading the study. GSK supported the work
 
 An investor seeing dementia discussed alongside Shingrix sales might jump straight to the number of additional people who could receive the vaccine. A research decision stands between those questions. Even if another database reproduced the statistical association, researchers would still need to establish what explains it, in which population it occurs and whether the particular formulation GSK sells has a bearing on the result.
 
+<figure>
+  <img src="/assets/images/gsk/contexto.jpg" width="1280" height="633" loading="lazy" decoding="async" alt="A GSK Shingrix pack with two vials in front of the box">
+  <figcaption>The Shingrix box reads “herpes zoster vaccine”. The study of dementia diagnoses asks a different question from the one addressed by the indication on the pack.<br><small><a href="https://commons.wikimedia.org/wiki/File:Shingrix.jpg">Whispyhistory · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
+
 The [European Medicines Agency’s product overview](https://www.ema.europa.eu/en/medicines/human/EPAR/shingrix) identifies prevention of shingles and postherpetic neuralgia. The [US prescribing information](https://www.fda.gov/media/108597/download#page=3) describes the indication for preventing shingles. The [CDC recommendations](https://www.cdc.gov/shingles/hcp/vaccine-considerations/) address vaccination against that disease and its complications. None of these documents presents Shingrix as an approved intervention for preventing dementia. I would keep that hypothesis outside a sales estimate based on current indications.
 
 A sponsor can still learn something useful about where to invest in research. Imagine two candidate studies with the same budget. One would estimate the association again using more records from the same healthcare system. The other would collect information on prior cognitive function missing from those records. If the main uncertainty is who comes forward for vaccination, the second option may be more informative despite enrolling fewer participants. Database size and the value of the next observation answer different questions.
@@ -67,6 +72,22 @@ For each person in one group, researchers looked for a near neighbour in the oth
 {{ include_html("snippets/analisis-de-empresas/europa/gsk/margen.html", anim_shell="on") }}
 
 A narrow window keeps distant pairs out, although it can also leave people with unusual profiles without a match. To judge the comparison I would request two tables. The first would show how many people were left out and what characteristics they had. The second would show the differences between groups before and after matching. The authors publish balance charts and also check what happens when they give records different weights as an alternative to matching. [Sensitivity analyses and extended data](https://pmc.ncbi.nlm.nih.gov/articles/PMC12705433/).
+
+## Who remains in the denominator at the end of follow-up?
+
+The study uses matching to build comparable groups from observed characteristics. [The original publication and its methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC12705433/) describe propensity scores and a 0.005 tolerance, but that technique cannot recover people who stop appearing in the data or adjust for variables that were never measured. A different follow-up denominator can change a rate even when the recorded case count stays fixed.
+
+{{ include_html("snippets/analisis-de-empresas/europa/gsk/umbral-operativo.html", anim_shell="on") }}
+
+Imagine a wholly educational comparison between two groups followed for a fixed period. In the full cohort, 24 diagnoses are recorded among 2,000 exposed people and 30 among 3,000 comparison people. The rates are 12 and 10 diagnoses per 1,000 people. The descriptive difference is two per 1,000. None of these figures comes from the GSK article.
+
+Now assume complete follow-up is available for only 1,500 exposed people and 2,500 comparison people, with the same recorded cases. The rates become 16 and 12 per 1,000. No additional diagnosis appeared. The denominator changed. In a real analysis, the method would need to define whether time at risk, censoring, death and loss of coverage are handled comparably. Counting people without describing how long each was observed can conceal important differences.
+
+Propensity-score matching addresses recorded differences between groups. It does not guarantee that the chance of remaining observable is equal, or that factors such as frailty, care-seeking behaviour or prior cognitive decline were measured in enough detail. An association that survives adjustment remains observational. It should not be read as an individual preventive effect or an approved clinical indication.
+
+To assess robustness, I would publish the starting number and the number still observed at each period, person-time rates, reasons for censoring and results under alternative follow-up definitions. I would also test the analysis in another health database with independent inclusion rules. If the association weakens after weighting for the chance of remaining under follow-up, or changes with a closer comparator, the interpretation would need to be moderated. This scenario teaches denominator sensitivity. It does not estimate actual dementia risk or validate a vaccination decision.
+
+In the first state, the descriptive difference is 12−10=2 cases per 1,000 people. In the second it is 16−12=4, and in the third it is 20−15=5. With the same hypothetical case counts, changing the denominator widens the observed gap. That change does not prove a vaccine effect. It shows why an analysis should report person-time rates and model loss to follow-up before interpreting an association.
 
 ## When the count of diagnoses begins
 

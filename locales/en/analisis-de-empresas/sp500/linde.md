@@ -5,7 +5,7 @@ description: Schedule air separation unit production · Anticipate customer tank
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -38,6 +38,22 @@ Linde says energy can account for up to 80–90% of production costs at certain 
 The publication identifies a pilot in Roethenbach, Germany, and rollout to other plants in Germany, Switzerland and the UK. It also mentions expansion in other regions under way at publication. This scope does not establish how much total production uses the system. Flexibility depends on each site’s conditions and committed supply. The case does not publish consumption per unit or comparable savings for all plants. [Linde case](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai)
 
 The text distinguishes facilities with bulk storage from those directly supplying customers by pipeline. The ability to shift production depends on that configuration and consumption. Valuation needs plans meeting the same obligations. A lower average price may result from market conditions or different contracts. Comparison should identify the price actually avoidable and additional operating costs. The source does not establish that every site has the same flexibility.
+
+## The buffer limits how much demand can move
+
+Linde says [PowerOptimizer adjusts production by the hour](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai) based on prices, demand and constraints, and that flexibility requires bulk storage. If a plant cannot store enough product, a cheaper hour is not enough to move production without jeopardising supply. The decision depends on both the price spread and the volume the system can safely shift.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/umbral-operativo.html", anim_shell="on") }}
+
+An air separation plant can increase production when electricity costs less and reduce it when the price rises. Intermediate storage must cover demand during that reduction. The operator needs to check how much liquid product is available, which orders fall due during the hour and whether contracted flow allows the unit to ramp. Plants feeding customers directly through pipelines have less room to shift load because flow must match customer consumption.
+
+The chart fixes demand at an equivalent one MWh and assumes a price of 150 euros in the current hour against 80 euros in a later hour. Only the buffer volume available changes. With no spare capacity, cost stays at 150 euros. With 0.5 MWh of headroom, only that half is produced in the cheaper hour while the other half remains in the expensive one. With a free MWh, the whole block can move. This is a teaching calculation, not a Linde result. It excludes network charges, losses, inventory costs and additional production costs.
+
+The system’s action must not break the weekly plan or the quantity and purity the customer requires. Before shifting production, the operations lead checks inventory, minimum levels, demand forecasts, maintenance and plant constraints. If actual demand rises after production is reduced, the buffer may run out and require a more expensive ramp or urgent delivery. An apparent gain from the hourly price can be lost through the cost of restoring service levels.
+
+A plant-level evaluation would follow eligible hours, electricity use, price actually avoided, output and withdrawals from storage. The comparator would hold useful production and continuity equivalent under the usual plan. It should also record deviations, ramps, ending inventory and emergency purchases. The denominator could be euros per MWh delivered, but only if incremental costs and the same supply perimeter are included.
+
+The thesis would strengthen if load shifted within available buffer, marginal cost fell and shortages or urgent purchases did not rise. It would weaken if cheap power arrived when tanks were full, capacity was unavailable at expensive hours, or plant flexibility put pipeline flow at risk. The algorithm can schedule an hour. Physical inventory and the supply contract determine whether that hour can move.
 
 ## ForeSight and replenishment
 

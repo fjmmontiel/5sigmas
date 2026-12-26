@@ -5,7 +5,7 @@ description: Production · Allocating the load across connected plants · Distri
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -52,6 +52,22 @@ The economic interest arises because connected assets can contribute to supply i
 For anyone assessing the investment, the relevant measure would be energy consumed per comparable tonne of gas produced and delivered under equivalent quality and service conditions. The effects of physical changes to the site, weather, electricity prices and product mix would need to be separated. A fall in spending in euros may reflect cheaper electricity while consumption per tonne remains constant. Physical and financial measurements answer complementary questions.
 
 A useful comparison would retain the twin’s proposals, the decisions engineers accepted and the results for each period. It would also record occasions when proposals were rejected because of local constraints. Studying only intervals in which the model found a favourable solution could overstate its usefulness. Public sources do not provide that record for Jurong.
+
+## Demand and available capacity
+
+Air Liquide’s presentation describes a digital twin used to compare equipment combinations across Jurong’s seven connected plants. [The 2018 investor day transcript, page 9](https://www.airliquide.com/sites/airliquide.com/files/2018/12/10/transcript.pdf#page=9) also says that shift engineers in Kuala Lumpur implemented decisions. It does not publish a demand curve or measured savings by plant. The example below shows what an operator would need to check before moving load between two units.
+
+{{ include_html("snippets/analisis-de-empresas/europa/air-liquide/umbral-operativo.html", anim_shell="on") }}
+
+Assume two plants can make an equivalent gas. Network demand rises from 80 to 120 units per hour. Plant A can contribute more volume while B keeps a steady load. The system proposes an allocation, then the engineer checks pressure, maintenance, quality and delivery commitments before accepting it. The model output is not an automatic command: an operationally infeasible proposal is rejected even if its calculation appears to lower energy use.
+
+The chart uses three demand levels and compares output from A and B. At 80 units, each plant supplies 40. At 100, A rises to 60 and B stays at 40. At 120, A reaches 80 while B remains at 40. Each allocation exactly covers demand. The final assignment would be feasible only if A can sustain 80 units at the required quality and availability. The chart does not establish that these capacities exist at Jurong.
+
+The cost of a bad decision includes wasted energy, accelerated wear, off-spec product and a late delivery. A useful economic comparison would therefore record kWh per delivered tonne and the share of hours in which all demand was met, using the same quality and system boundary. It would also retain the proposal, engineer decision, active constraints and subsequent outcome. Without that trace, an aggregate energy reduction cannot show whether the digital twin caused it or whether product mix, prices or equipment changes did.
+
+The chart’s assumption changes the allocation, not an observed savings figure. Testing improvement would require intervals matched for demand, product, hourly price and availability, while counting rejected proposals. If kWh per tonne did not fall without a service loss, the efficiency claim would lack support. A quality incident or lower on-time delivery could also erase the value of an energy optimisation. Air Liquide does not publish these denominators for Jurong, so the public evidence establishes the announced mechanism while leaving its economic result open.
+
+The decision changes in the third state: with firm combined capacity of 100 units per hour, demand of 120 leaves a shortfall of 20. The operator needs another available plant, inventory or an explicit supply constraint. Reallocating between the same two units does not close the gap.
 
 ## The cost of electricity and the value of service
 

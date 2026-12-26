@@ -4,7 +4,7 @@ seo_title: Atlas Copco · ¿Cuánto cuesta el aire al final de la línea?
 description: Atlas Copco ofrece predicción por suscripción para coordinar compresores. Cómo medir el ahorro por metro cúbico sin perder presión en la última herramienta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -66,6 +66,11 @@ También pediría las horas de asistencia por sala. La puesta en marcha puede re
 ## Qué decide el controlador y qué añade la predicción
 
 Una sala puede tener varias máquinas capaces de atender el mismo pico. La demanda total es solo una parte del problema. Hay que decidir cuáles estarán encendidas y cómo repartir el trabajo. Según Atlas Copco, el controlador coordina equipos para reducir el tiempo que las unidades de velocidad fija funcionan descargadas, mantener las unidades de velocidad variable cerca de una zona eficiente y evitar que los turbocompresores tengan que expulsar aire sobrante. [Descripción técnica del Optimizer 4.0 (S)](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=53).
+
+<figure>
+  <img src="/assets/images/atlas-copco/contexto.jpg" width="3118" height="3282" loading="lazy" decoding="async" alt="Vista elevada de varias máquinas y tuberías en la sala de compresores de la antigua mina de Zolder, Bélgica">
+  <figcaption>Las tuberías de esta sala de compresores de la antigua mina de Zolder, en Bélgica, conectan varias máquinas. Cuando comparten una red, el orden en que arrancan puede cambiar la punta de potencia. La imagen histórica ilustra la disposición física. Se desconoce la marca de los equipos.<br><small><a href="https://commons.wikimedia.org/wiki/File:Compressor_room_Coal_Mine_Zolder_(Belgium).jpg">Eebie · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 El fabricante atribuye al paquete S la capacidad de anticipar tanto la demanda futura como la respuesta de las máquinas. La suscripción permite recibir mejoras del modelo. La compañía describe además la conexión mediante Smartbox PRO, el seguimiento y las recomendaciones de SMARTLINK, junto con visitas de servicio y actualizaciones de software. Cada uno de esos elementos puede alterar el consumo de la sala. [Atlas Copco, funciones predictivas y servicio](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=53).
 
@@ -140,6 +145,20 @@ Una prensa que alcanza 250 kW a mediodía cambia el desenlace sin tocar la sala 
 El dato que pediría al comprador es la serie de potencia del contador de entrada de la fábrica. Un proveedor que solo recibe datos de la sala puede conocer perfectamente el orden de arranque y seguir sin saber cuál de los tres importes corresponde a su servicio. A principios de mes tampoco conoce aún la punta que se alcanzará en las semanas restantes. Dejaría la ganancia como provisional hasta cerrar la factura, sin multiplicarla por el número de turnos.
 
 Desde el punto de vista de la planta, las tres noches han consumido los mismos 100 kWh adicionales al escalonar los arranques. Con un factor de emisión constante y positivo por kWh comprado, las emisiones asociadas a esa electricidad aumentan incluso en la variante que ahorra 890 euros. El [estándar de cadena de valor de GHG Protocol](https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613.pdf#page=111) distingue el inventario de emisiones de las reducciones calculadas frente a una alternativa y pide que las emisiones evitadas se presenten por separado. Esa distinción importa al volver a las cifras del fabricante.
+
+## La punta que puede cambiar la factura
+
+Atlas Copco estima que los Optimizer 4.0 (S) vendidos en 2025 permitirán evitar alrededor de 1,04 millones de toneladas de CO₂ equivalente durante su vida útil. La [memoria anual, p. 53](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=53) atribuye la estimación a la solución completa y a uso futuro. No muestra cuánto baja la punta facturada en una sala de compresores concreta.
+
+{{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/umbral-operativo.html", anim_shell="on") }}
+
+Para el responsable de planta, el control importa cuando evita que arranques simultáneos coincidan con el intervalo que fija el cargo por potencia. Optimizer coordina compresores y la predicción puede anticipar demanda, pero la factura depende de la tarifa y del perfil medido. Hay que separar el cambio del controlador de producción, presión, fugas, secuenciación manual y clima. Una caída de kW no demuestra ahorro neto si exige alquiler de respaldo o reduce presión útil.
+
+El gráfico usa una sala hipotética con una punta base de 500 kW en el intervalo facturable. Una reducción del 5 % deja 475 kW. Del 10 %, 450 kW. Del 15 %, 425 kW. No son resultados de Atlas Copco ni se convierten directamente en euros. La decisión de renovar depende de que la reducción aparezca en el contador durante periodos comparables y valga más que el servicio y sus efectos operativos.
+
+La prueba necesita demanda por intervalo, presión y caudal entregado, estados y arranques de cada compresor, alarmas, consumo energético y cambios de producción. Compare semanas equivalentes y anote intervenciones manuales. Un turno con menos producción podría bajar la punta sin contribución del algoritmo. Calcule además el cargo con la tarifa real, la energía total y el coste de aire de respaldo.
+
+El límite operativo es proteger presión y continuidad. Si retrasar un arranque deja a una línea sin caudal, una punta menor no compensa la interrupción. Defina umbral de presión, reserva mínima y regla de anulación humana antes de activar control predictivo. Informe tanto máximos de kW como episodios bajo el mínimo. La memoria corporativa ofrece una estimación agregada de CO₂e a vida útil, pero no curva de demanda, periodo ni comparación de factura. Datos emparejados de punta, producción y coste podrían cambiar la tesis. La cifra agregada no acredita ahorro local.
 
 ## Un millón de toneladas y el calendario que falta
 

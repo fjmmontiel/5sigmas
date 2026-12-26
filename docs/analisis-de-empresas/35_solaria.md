@@ -2,6 +2,7 @@
 title: "Solaria: qué sabemos del retorno de una batería"
 description: "Qué muestra el arbitraje de una planta de Solaria y cómo medir la aportación económica de su optimizador."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Solaria: qué sabemos del retorno de una batería"
 video_date: 2026-12-21
@@ -137,6 +138,20 @@ El indicador principal sería el margen neto incremental durante el periodo, aco
 La prueba podría debilitar la hipótesis de valor si una regla sencilla igualara o superara el margen neto del optimizador con los mismos datos. Podría sostenerla si la ventaja persistiera fuera de muestra y superara los costes adicionales con un riesgo aceptable. El resultado tendría que indicar cuánto de la diferencia procede de previsiones, ejecución o intervención humana. Sin esa separación, una mejora operativa no puede atribuirse íntegramente a IA.
 
 Los datos publicados de Solaria permiten reconocer una planta con ingresos brutos observados y una estrategia empresarial de inversión en almacenamiento. También muestran contratos de infraestructura y objetivos de crecimiento de otro alcance. La cifra que falta para evaluar el software es la diferencia de margen frente a una alternativa comparable. Publicarla junto con los costes y límites de la prueba convertiría una expectativa tecnológica en una hipótesis económica que el lector podría contrastar.
+
+## De la compra a la capacidad operativa
+
+Solaria anunció 516 MWh de baterías para ocho proyectos y elevó a 1.878 MWh su capacidad adquirida. El comunicado [describe la nueva compra](https://solariaenergia.com/solaria-eleva-a-150-millones-su-inversion-en-baterias-con-una-nueva-compra-de-516-mwh-en-espana/) y la inversión acumulada comunicada, pero no fecha de puesta en servicio ni energía despachada. La decisión siguiente es cuándo considerar una planta disponible para optimizar, no cuándo contabilizar como operativa toda la capacidad comprada.
+
+{{ include_html("snippets/analisis-de-empresas/solaria/umbral-operativo.html", anim_shell="on") }}
+
+Una batería comprada puede seguir pendiente de entrega, conexión, permisos o pruebas. Sumar sus MWh al parque capaz de desplazar energía antes de superar esas etapas adelanta ingresos en el modelo y oculta capital inmovilizado. El indicador útil es la fracción de la cohorte anunciada que ya está aceptada y habilitada para operar, con la fecha de aceptación y el proyecto como denominador trazable. No equivale a utilización ni a rentabilidad.
+
+El gráfico ilustra esa puerta de entrada con los 516 MWh del anuncio como cohorte hipotética. Al 50 % aceptado habría 258 MWh listos. Al 75 %, 387 MWh. Al 100 %, 516 MWh. Es aritmética didáctica, no un dato de avance de Solaria. Un responsable de cartera puede usarla para decidir si el despacho agregado ya representa activos disponibles o si debe excluir todavía una parte y conservarla como inversión en transición.
+
+La comparación debe registrar por proyecto la entrega, energización, prueba de capacidad, aceptación y primera operación comercial. Cada estado necesita una fecha y una fuente documental. Si la empresa publica solo capacidad comprada, el porcentaje operativo queda sin verificar. La diferencia entre MWh adquiridos y aceptados no debe rellenarse con una estimación del analista.
+
+Después de la aceptación empieza otra evaluación. Para demostrar valor hacen falta ciclos y disponibilidad, energía cargada y descargada, precios de compra y venta, pérdidas, degradación, restricciones de red y coste de financiación. El margen debe compararse con una línea base de la misma planta y periodo. Si el activo opera menos de lo previsto o el diferencial de precios no cubre pérdidas y desgaste, más capacidad contratada no prueba mejor retorno. Una fecha de puesta en servicio y resultados por instalación cambiarían la conclusión. El anuncio disponible no aporta esos datos.
 
 ## También en la colección
 

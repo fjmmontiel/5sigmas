@@ -4,7 +4,7 @@ seo_title: Air Liquide · Decidir qué planta produce y cuándo sale el camión
 description: Producción · Repartir la carga entre plantas conectadas · Distribución · Priorizar entregas de gas líquido
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: air-liquide-video.mp4
@@ -69,6 +69,22 @@ El interés económico nace de que los activos conectados pueden contribuir de m
 Para quien evalúa la inversión, el indicador relevante sería la energía consumida por tonelada comparable de gas producida y entregada bajo condiciones equivalentes de calidad y servicio. Habría que separar el efecto de cambios físicos de la instalación, el clima, los precios eléctricos y la composición de productos. Una caída del gasto en euros puede deberse a electricidad más barata aunque el consumo por tonelada permanezca constante. La medición física y la financiera responden a preguntas complementarias.
 
 Una comparación útil conservaría las propuestas del gemelo, las decisiones que aceptaron los ingenieros y los resultados de cada periodo. También registraría las ocasiones en que la propuesta se rechazó por restricciones locales. Si solo se estudian los intervalos en que el modelo encontró una solución favorable, el resultado puede exagerar su utilidad. Las fuentes públicas no proporcionan ese registro para Jurong.
+
+## Demanda y capacidad disponible
+
+La presentación de Air Liquide describe un gemelo digital para comparar combinaciones de equipos en las siete plantas conectadas de Jurong. [La transcripción de la jornada de inversores de 2018, página 9](https://www.airliquide.com/sites/airliquide.com/files/2018/12/10/transcript.pdf#page=9) también atribuye la ejecución de las decisiones a ingenieros de turno en Kuala Lumpur. No ofrece una curva pública de demanda ni un ahorro medido por planta. El ejemplo siguiente muestra qué debería comprobar el operador antes de trasladar carga entre dos unidades.
+
+{{ include_html("snippets/analisis-de-empresas/europa/air-liquide/umbral-operativo.html", anim_shell="on") }}
+
+Supongamos dos plantas que pueden producir un gas equivalente. La demanda de la red sube de 80 a 120 unidades por hora. La planta A puede aportar más volumen, mientras la B conserva una carga estable. El sistema propone el reparto y el ingeniero comprueba límites de presión, mantenimiento, calidad y compromisos de entrega antes de aceptar. La salida del modelo no es una orden automática: una propuesta físicamente inviable se descarta aunque parezca reducir consumo en el cálculo.
+
+La tabla usa tres niveles de demanda y compara la producción de A y B. A 80 unidades, cada planta aporta 40. A 100, A sube a 60 y B queda en 40. A 120, A llega a 80 y B sigue en 40. En los tres casos la producción conjunta cubre exactamente la demanda. La última asignación solo sería admisible si A puede sostener 80 unidades con calidad y disponibilidad. El gráfico no demuestra que esas capacidades existan en Jurong.
+
+El coste de equivocarse incluye energía desperdiciada, desgaste acelerado, producto fuera de especificación y una entrega tardía. Por eso una comparación económica útil registraría kWh por tonelada entregada y el porcentaje de horas en que se cubrió toda la demanda, con iguales condiciones de calidad y perímetro. También conservaría la propuesta, la decisión del ingeniero, las restricciones activas y el resultado posterior. Sin esa trazabilidad, una reducción agregada de energía no permite saber si la produjo el gemelo o un cambio de mezcla, precio o instalación.
+
+La hipótesis del gráfico cambia el reparto, no una cifra observada de ahorro. Para probar una mejora haría falta comparar intervalos emparejados por demanda, producto, precio horario y disponibilidad, y contabilizar las propuestas rechazadas. Si los kWh por tonelada no bajaran sin perder servicio, la tesis de eficiencia quedaría sin apoyo. Una incidencia de calidad o una reducción de entregas a tiempo también podría anular el valor de una optimización energética. La compañía no publica esos denominadores para Jurong, de modo que la evidencia acredita el mecanismo anunciado y deja abierto su resultado económico.
+
+La decisión cambia en el tercer estado: con una capacidad conjunta firme de 100 unidades por hora, una demanda de 120 deja un déficit de 20. El operador necesita otra planta disponible, inventario o una limitación explícita de suministro. Redistribuir entre las mismas dos unidades no resuelve el faltante.
 
 ## El coste de la electricidad y el valor del servicio
 

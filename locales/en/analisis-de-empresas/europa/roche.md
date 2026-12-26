@@ -5,7 +5,7 @@ description: "How Roche uses data and AI in pharmaceutical research and digital 
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -38,6 +38,20 @@ Figures published through September 2026 show the commercial trend. Pathology La
 {{ include_html("snippets/analisis-de-empresas/europa/roche/segmentos.html", anim_shell="on") }}
 
 The pathology category is growing within a division whose reported franc sales barely changed. Assessing AI's contribution would require the number of laboratories contracting for analysis capabilities, the price paid, implementation cost and sales attributable to other products. Published results allow the commercial category to be tracked. Attribution to a particular capability remains open.
+
+## What happens when teams get their GPU allocations?
+
+Roche announced 2,176 new GPUs and total Blackwell capacity above 3,500 units across on-premise and cloud infrastructure. [Its corporate release of 16 March 2026](https://www.roche.com/media/releases/med-cor-2026-03-16) links the infrastructure to accelerating research and development, but does not report how many hours are used or how many validated outputs it produces. That distinction matters when assessing the cost of reaching a useful scientific decision.
+
+{{ include_html("snippets/analisis-de-empresas/europa/roche/umbral-operativo.html", anim_shell="on") }}
+
+An available GPU is installed capacity. It is not the same as an occupied GPU, a completed experiment or a finding validated by a team. To compare alternatives, assume reference capacity of 3,500 GPUs and assigned workload rising from half to four-fifths and then all of that capacity. The workload bar is a hypothetical allocation. Capacity stays fixed in all three states.
+
+This view separates two decisions. The first is whether to invest in local infrastructure or buy cloud capacity. The second is which jobs receive priority and for how long. At a pharmaceutical company, training, simulation, image analysis and data work can compete. A shorter queue may free time, although the final value depends on the output passing scientific checks and entering a relevant workflow. Roche’s release does not divide capacity among these activities.
+
+A productivity measure would use GPU hours per reproducible experiment or reviewed report, alongside total cost of ownership, electricity use, queue time and failed-job rate. Its denominator should count only deliverables accepted under a stable protocol. Measuring utilisation alone could reward long or redundant jobs. Counting completed experiments alone could hide review, repetition and human oversight.
+
+Idle capacity can be a useful reserve for peaks and confidentiality, but it still carries depreciation and energy costs. Saturated capacity can delay projects and push work to the cloud. Before concluding that cluster expansion improves research, I would compare cost per validated deliverable before and after the change, with the same task mix and review quality. If usage rises but accepted outputs do not, there is no evidence of incremental productivity. Roche’s announcement confirms infrastructure expansion, while utilisation, economics per output and scientific effect remain unpublished.
 
 ## Pharmaceutical research · What is worth testing
 

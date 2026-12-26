@@ -2,6 +2,7 @@
 title: "Solaria: what do we know about a battery’s return?"
 description: "What the arbitrage figures for a Solaria plant show and how to measure the economic contribution of its optimiser."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Solaria: what do we know about a battery’s return?"
 video_date: 2026-12-21
@@ -117,6 +118,20 @@ The main indicator would be incremental net margin over the period, accompanied 
 The test could weaken the value hypothesis if a simple rule matched or exceeded the optimiser’s net margin using the same data. It could support the hypothesis if the advantage persisted out of sample and exceeded additional costs at an acceptable level of risk. The result would need to show how much of the difference came from forecasts, execution or human intervention. Without that separation, an operational improvement cannot be attributed entirely to AI.
 
 Solaria’s published data establish a plant with observed gross revenue and a corporate strategy of investing in storage. They also show infrastructure contracts and growth targets of a different scope. The missing figure for assessing the software is the margin difference against a comparable alternative. Publishing it alongside the costs and limits of the test would turn a technological expectation into an economic hypothesis readers could examine.
+
+## From purchase to operating capacity
+
+Solaria announced 516 MWh of batteries for eight projects, taking acquired capacity to 1,878 MWh. Its [announcement of the new purchase](https://solariaenergia.com/solaria-eleva-a-150-millones-su-inversion-en-baterias-con-una-nueva-compra-de-516-mwh-en-espana/) gives the cumulative investment figure but no commissioning dates or dispatched energy. The next decision is when a plant can be treated as available for optimization, not when all purchased capacity can be counted as operating.
+
+{{ include_html("snippets/analisis-de-empresas/solaria/umbral-operativo.html", anim_shell="on") }}
+
+A purchased battery may still await delivery, grid connection, permits or testing. Adding its MWh to the dispatchable fleet before those steps are complete brings modeled revenue forward and hides capital tied up in transition. A useful gate metric is the share of the announced cohort that has been accepted and enabled for operation, with acceptance date and project recorded as an auditable denominator. It does not measure utilization or profitability.
+
+The chart illustrates this gate using the announced 516 MWh as a hypothetical cohort. At 50% accepted, 258 MWh would be ready. At 75%, 387 MWh. At 100%, 516 MWh. This is teaching arithmetic, not Solaria progress data. A portfolio manager can use it to decide whether aggregate dispatch should include these assets or exclude the portion still in transition.
+
+The comparison should record delivery, energization, capacity testing, acceptance and first commercial operation for each project. Each status needs a date and documentary source. If the company reports only purchased capacity, the operating percentage remains unverified. An analyst should not fill the gap between acquired and accepted MWh with an estimate.
+
+Acceptance starts a separate evaluation. Evidence of value would require cycles and availability, energy charged and discharged, purchase and sale prices, losses, degradation, grid constraints and financing cost. Net margin should be compared with a baseline for the same plant and period. If an asset runs less than planned or the price spread fails to cover losses and wear, contracted capacity alone does not demonstrate a better return. Commissioning dates and installation-level operating results would change the conclusion. The available announcement does not provide them.
 
 ## Also in the collection
 

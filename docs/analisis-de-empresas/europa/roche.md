@@ -4,7 +4,7 @@ seo_title: "Roche · De digitalizar la lámina a cambiar la lectura"
 description: "Cómo usa Roche los datos y la IA en investigación farmacéutica y patología digital con evidencias y límites de cada proceso."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: roche-video.mp4
@@ -55,6 +55,20 @@ Los datos publicados hasta septiembre de 2026 permiten observar la evolución co
 {{ include_html("snippets/analisis-de-empresas/europa/roche/segmentos.html", anim_shell="on") }}
 
 La categoría de patología crece dentro de una división cuyo importe en francos apenas cambia. Para valorar la aportación de la IA haría falta conocer cuántos laboratorios contratan funciones de análisis, qué pagan, cuánto cuesta implantarlas y qué parte de las ventas corresponde a otros productos. Los resultados publicados permiten seguir la categoría comercial. La atribución a una función concreta permanece abierta.
+
+## Qué ocurre cuando se asignan las GPU a los equipos
+
+Roche anunció 2.176 GPU nuevas y una capacidad Blackwell total superior a 3.500 unidades entre infraestructura propia y cloud. [El comunicado corporativo del 16 de marzo de 2026](https://www.roche.com/media/releases/med-cor-2026-03-16) vincula esa infraestructura a acelerar investigación y desarrollo, pero no informa cuántas horas se usan ni cuántos resultados validados produce. Esta diferencia importa al evaluar el coste de llegar a una decisión científica útil.
+
+{{ include_html("snippets/analisis-de-empresas/europa/roche/umbral-operativo.html", anim_shell="on") }}
+
+Una GPU disponible es capacidad instalada. No equivale a una GPU ocupada, a un experimento completado ni a un hallazgo que un equipo haya validado. Para comparar alternativas, supongamos que la capacidad anunciada de referencia es 3.500 GPU y que la carga asignada pasa de la mitad a cuatro quintos y después al total de esa capacidad. La barra de carga representa una asignación hipotética. La cifra de capacidad permanece fija en los tres estados.
+
+Esta lectura obliga a separar dos decisiones. La primera es invertir en infraestructura local o contratar capacidad cloud. La segunda es qué trabajos tienen prioridad y durante cuánto tiempo. En una farmacéutica, pueden competir entrenamiento, simulación, análisis de imágenes y tareas de datos. Una cola más corta puede liberar tiempo, aunque el valor final depende de que el resultado supere controles científicos y llegue a un flujo de trabajo relevante. El comunicado no distribuye la capacidad entre esas actividades.
+
+La cuenta que permitiría evaluar productividad usaría horas de GPU por experimento reproducible o por informe revisado, junto con coste total de propiedad, consumo eléctrico, espera de cola y tasa de trabajos fallidos. El denominador debe contar únicamente entregables aceptados bajo un protocolo estable. Medir solo utilización podría premiar trabajos largos o redundantes. Medir solo experimentos completados podría ocultar revisiones, repetición y supervisión humana.
+
+La capacidad ociosa puede ser una reserva útil para picos y confidencialidad, pero también mantiene depreciación y gasto energético. La capacidad saturada puede retrasar proyectos y empujar trabajos al cloud. Antes de concluir que ampliar el clúster mejora la investigación, compararía coste por entregable validado antes y después, con la misma mezcla de tareas y calidad de revisión. Si aumenta el uso pero no los resultados aceptados, no hay evidencia de productividad incremental. El anuncio de Roche confirma expansión de infraestructura, mientras que utilización, economía por resultado y efecto científico siguen sin publicarse.
 
 ## Investigación farmacéutica · Qué merece una prueba
 
