@@ -4,7 +4,7 @@ seo_title: Mercado Libre · La compradora que habría llegado sin el anuncio
 description: Engage+ ayuda a repartir el presupuesto de publicidad de Mercado Libre. Qué revela una prueba con compradores que habrían llegado sin ver el anuncio.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -154,6 +154,24 @@ El anunciante tiene un motivo para pedir un registro de la conversación con el 
 Conservaría aparte las recomendaciones de bajar el gasto. Una auditoría podría reconstruir qué consejo recibieron dos tiendas con márgenes y existencias parecidos cuando subió el coste de llegar al público. Si ambas aceptaron pagar más y acabaron perdiendo dinero, revisaría los supuestos de margen que vio el sistema antes de pedirle que aconsejara otra subida.
 
 Hay una segunda frontera para el equipo de datos. Una compra financiada puede servir para conciliar lo que cobró la tienda. Trasladar al anunciante detalles de cómo la pagó la corredora exige una decisión distinta. Para esta evaluación bastaría devolver resultados agregados por grupo, limitar quién puede unir los registros y comprobar que el informe de una talla poco frecuente no permite identificar a una persona.
+
+## Compras que añaden la campaña
+
+Mercado Ads dice que Engage+ optimiza audiencias, frecuencia y presupuesto, y que Impact compara grupos expuestos y de control. [La guía de producto](https://knowledgehub.academy.mercadoads.com/engage) describe el mecanismo, no la incrementalidad de una campaña concreta. La decisión del anunciante necesita saber cuántas compras nuevas aparecen por encima de lo que habría pasado sin exposición.
+
+{{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/umbral-operativo.html", anim_shell="on") }}
+
+Supón dos grupos comparables de 1.000 usuarios elegibles: uno recibe la campaña y otro queda fuera. La métrica es compradores nuevos por cada mil, dentro de una ventana predefinida. El gráfico usa cifras hipotéticas. No confunde clics, visitas y ventas ni afirma que la publicidad causó compras observadas de Mercado Libre. Para comparar, se mantiene categoría, calendario y elegibilidad.
+
+Con 42 compradores expuestos y 30 en control, la diferencia es 12 por mil. El anunciante puede mantener la inversión si el margen de esas compras nuevas supera el gasto incremental y el intervalo de incertidumbre no incluye cero. Revisar además frecuencia y exclusiones evita que clientes recientes se cuenten como adquisición nueva.
+
+Con 34 frente a 30, el incremento es cuatro por mil. Antes de aumentar presupuesto, revisar tamaño de muestra, saturación y costo por comprador incremental. Si el margen unitario no cubre inversión, el equipo puede cambiar creatividad o formato, pero no atribuir ventas totales al algoritmo. El reporte de plataforma debe permitir verificar la ventana y el grupo retenido.
+
+Con 28 frente a 30, el control supera al expuesto en dos compradores por mil. Pausar la expansión y comprobar balance entre grupos, exposición cruzada y estacionalidad. Un resultado negativo no demuestra que la campaña haya destruido ventas si hay ruido, pero tampoco justifica decir que fue incremental. La acción es repetir con diseño y duración adecuados o mover el presupuesto a otra prueba.
+
+El protocolo fija unidad de aleatorización, ventanas de exposición y compra, compradores nuevos, exclusiones de compras recientes y presupuesto por grupo. Se reportan tamaño de muestra, conversiones, diferencia absoluta, intervalo de confianza y costo incremental. Un control que comparte anuncios por otros canales o cambia composición deja de ser contrafactual fiable. La guía explica control e incrementalidad, pero no publica condiciones específicas por campaña.
+
+La inversión se amplía cuando ventas incrementales verificadas generan margen después de medios, descuentos y devoluciones. Si el lift es pequeño o incierto, mantener una prueba acotada y mejorar diseño. Si el grupo control no está equilibrado, corregir medición antes de decidir. La IA cambia entrega y frecuencia; la evidencia económica sigue dependiendo del contrafactual y del valor real de cada compra nueva.
 
 ## El inventario que se agota el sábado
 

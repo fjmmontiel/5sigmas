@@ -4,7 +4,7 @@ seo_title: Grupo Nutresa · What cameras see in 90 delivery vehicles
 description: Grupo Nutresa installed AI cameras in 90 vehicles. Why time behind the wheel changes the interpretation of alerts received by each driver.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -139,6 +139,24 @@ In the example saving 375 hours at 40,000 pesos an hour, recovered capacity is w
 I would let staff report assignment errors when two drivers share a vehicle. Before comparing intervals, fleet management would reconcile handovers and driving hours. An alert assigned to the prior driver can persist in aggregates long after correction of the daily report.
 
 Alongside shift corrections I would let staff check how an error was handled. If someone disputes an alert after swapping vehicles, the correction should reach the monthly report and every case file that received a copy. I would check again at the end of the following month to ensure an automated import of the original file has not brought the wrong assignment back.
+
+## Alerts compared with driving exposure
+
+Grupo Nutresa says Operar Colombia installed AI-equipped cameras in 90 vehicles to analyze driving and issue preventive alerts. [The 2024 sustainability report, page 119](https://www.tmluc.com/wp-content/uploads/2025/06/informe-de-sostenibilidad-2024-grupo-nutresa.pdf#page=119) gives no false-positive rate or driver exposure. A useful decision compares alerts with hours and routes driven, not fleet size.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-nutresa/umbral-operativo.html", anim_shell="on") }}
+
+Assume a fleet logs 100 driving hours on an urban route and sets a review threshold of ten confirmed alerts. An alert may flag distraction, short distance or an event the driver believes was misclassified. The chart compares confirmed alerts per 100 hours. Values are illustrative, not Nutresa results. Exposure normalization prevents a long route from appearing riskier just because it produces more events.
+
+With eight confirmed alerts, the team can keep the threshold and review weekly for recurring routes and conditions. Drivers can correct context, such as braking for an obstacle. Confirmation does not replace incident investigation. The supervisor decides whether training or maintenance is needed and avoids disciplining a driver from one alert alone.
+
+At 15 per 100 hours, the rate exceeds the hypothetical threshold of ten. Review each event by duration, light, vibration, rain and maneuver before changing training. If errors recur, prioritize that route and strengthen prevention. If alerts come from a misaligned camera, recalibrate instead of blaming the driver.
+
+At 25, review workload may overwhelm the care center and dilute serious alerts. Tune sensitivity by risk class, verify video and separate urgent alerts from informational ones. Fewer alerts are not good if drowsiness or unsafe distance is missed. The decision must balance safety, alert fatigue and privacy.
+
+The denominator is active-camera driving hours, segmented by driver, route, shift and conditions. Record alerts issued, confirmed, dismissed, driver response, later event and calibration. Review incidents per million km as an outcome without attributing changes to cameras if routes, training or volume also changed. Nutresa’s report confirms 90 vehicles and preventive intent, not performance.
+
+Expand only if validated risk or incidents fall without multiplying false alerts or unfair discipline. If alerts rise without anticipating events, fix classification and sensors. Safety teams and worker representatives should agree on video use and review. The goal is for an alert to trigger a verifiable intervention, not simply count notifications.
 
 ## What travels across routes
 

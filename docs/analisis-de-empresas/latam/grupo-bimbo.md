@@ -4,7 +4,7 @@ seo_title: Grupo Bimbo · La norma que cambió ayer
 description: Grupo Bimbo describe un agente de IA para consultar políticas en GB On. Una devolución permite probar si el sistema encuentra la versión vigente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -158,6 +158,24 @@ El responsable de zona debería poder localizar los comprobantes emitidos con la
 Una buena respuesta puede hacer innecesaria la misma pregunta mañana. Mediría errores de devolución por pedido y tiempo hasta la primera respuesta válida después de cada cambio. Pagar por volumen de mensajes premiaría procedimientos difíciles de entender.
 
 Acompañaría durante varias semanas a dos grupos que reciban a la vez la misma circular y dispongan del mismo índice. Sortearía por centro de ventas el orden de acceso al asistente. Si se comparte una sola conversación entre empleados del mismo centro, repartir el acceso entre individuos puede hacer que todos conozcan la respuesta el primer día. Compararía después cómo cambia cada centro respecto a su propia experiencia anterior.
+
+## Una respuesta rápida que conserva la política correcta
+
+Grupo Bimbo está modernizando GB On, su portal interno de políticas, e implementa un agente de IA para consultarlas en lenguaje natural. [El informe integrado 2025, página 156](https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/IA25_GB_Celebramos_ENG_101126.pdf?VersionId=Dqmxyx2KDwxDNPi8Zx_TNTnMb517f15a#page=156) no publica precisión para cada consulta. En reparto, contestar sin abrir el manual solo ayuda si la respuesta apunta a la política vigente y no elimina una verificación de seguridad.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/umbral-operativo.html", anim_shell="on") }}
+
+Imagina 100 preguntas de conductores sobre embalaje dañado, temperatura o devolución de producto. El empleado necesita encontrar la instrucción aplicable a su ruta y fecha, no una regla parecida de otro país. El gráfico compara respuestas que un supervisor valida con la política vigente. Los valores son hipotéticos y no métricas de GB On. Una respuesta cuenta como válida solo si cita el documento y la versión correctos.
+
+Con 90 respuestas correctas, el equipo puede mantener el piloto en temas de bajo riesgo y auditar una muestra semanal. Las consultas sobre alérgenos, temperatura o seguridad alimentaria siguen una ruta de escalado. El jefe debe revisar citas, fecha de vigencia y si el conductor ejecutó la acción. El tiempo ahorrado no se cuenta como beneficio cuando evita una revisión obligatoria.
+
+Con 70 correctas, 30 necesitan corrección. La decisión es limitar las respuestas a búsqueda de políticas y mostrar enlaces para que el conductor confirme el paso. Se investiga si el fallo viene de una circular antigua, un índice incompleto o una pregunta ambigua. El sistema no debe premiarse por reducir preguntas al supervisor si aumenta devoluciones, merma o incidentes de calidad.
+
+Con 45 correctas, más de la mitad deja riesgo de instrucción errónea. Pausar esa categoría, mantener el canal del supervisor y depurar documentos antes de ampliar usuarios. La empresa puede medir con casos de prueba firmados por cumplimiento y operaciones, incluyendo preguntas sin respuesta documentada. Si el asistente inventa un procedimiento, se registra como fallo crítico aunque la conversación parezca fluida.
+
+La medición define exactitud como respuesta alineada con política vigente, con cita recuperable, en una muestra revisada por especialistas. Registrar tema, país, versión documental, respuesta, tiempo, escalado y resultado operativo. La métrica de satisfacción se mantiene separada de corrección. El reporte corporativo da escala de iniciativas, no prueba de impacto en repartidores, errores evitados ni ahorro de ruta.
+
+Extender el asistente requiere precisión sostenida en cada tipo de política y una ruta clara para excepciones. Si mejora el acceso sin omitir controles, añadir más documentos. Si baja la carga de preguntas pero suben errores de producto, restringir alcance y actualizar fuentes. El responsable de operaciones conserva la decisión de retirar mercancía, aceptar devolución o seguir ruta.
 
 ## La siguiente política que incorporaría
 

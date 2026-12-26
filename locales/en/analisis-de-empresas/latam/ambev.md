@@ -4,7 +4,7 @@ seo_title: Ambev · Two beers, one average and two energy bills
 description: Ambev’s supplier reports a 4% fall in energy use. A comparison per litre shows what else a brewery needs to know to assess the saving.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -147,6 +147,20 @@ Quality would retain batches from both settings with matching recipe and age. I 
 Alongside the tasting I would review the decisions the operator made at the end of each shift. A manual correction to a setpoint might have protected the batch and produced impeccable beer. A record containing only the quality result could make the run look entirely autonomous to the supplier. I would keep the controller version, time of intervention and reason recorded by the person in charge.
 
 To decide whether the configuration travels to another plant I would review exceptions with the receiving team. A correction that takes someone with years on this line a few minutes might require a call to the manufacturer elsewhere. The cost of handling that call in the middle of the night belongs in the expansion proposal.
+
+## Who handles the next adjustment
+
+iSystems presents Ambev’s case with Leaf, an AI controller applied to an industrial process to keep variables within operating conditions. [The provider’s case study](https://isystems.ai/case/ambev/) publishes no energy series, baseline or count of adjustments local teams resolved without support. Before extending the control to another plant, the brewery needs to know whether operators can sustain it when a recipe or equipment deviation appears.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ambev/umbral-operativo.html", anim_shell="on") }}
+
+During a production run, a setpoint may change because of input temperature, cleaning or recipe. A local operator must decide whether the recommendation still applies and reverse it if the product approaches a quality limit. If every deviation requires a provider call, the line may stay stable during commissioning and lose that stability once support ends. Dependence also carries a response cost and risks delaying the next batch.
+
+The chart is hypothetical and compares one hundred adjustments outside the expected range. In the first stage, assume 48 are resolved by the plant team and 52 escalated to the provider. With training on temperature, cleaning and recipe limits, 76 are resolved locally and 24 need outside support. After a documented handover and a night-shift rehearsal, 89 are resolved at the plant and 11 escalated. These are adjustments, not Ambev data or energy savings published by iSystems.
+
+The threshold for starting a replication without continuous support would be no more than fifteen escalations per hundred adjustments. The first state requires keeping the provider available and avoiding a rollout commitment to another factory. The second improves autonomy, but nine cases remain above the gate; check whether they cluster around one recipe or cleaning process. The third supports a supervised local trial, provided all eleven cases are classified and no quality correction is left without an owner.
+
+In the real operation, I would retain controller version, recipe, input condition, recommended adjustment, operator response, resulting product and support calls. Recipe changes should be separated from sensor faults because they need different responses. For each cohort I would measure energy per saleable hectolitre, held batches and provider hours. The control story matters only if beer quality holds and operators handle deviations without disproportionate recurring cost. The test would change direction if the system saves energy but needs outside support at every product transition.
 
 ## The first month without the supplier
 

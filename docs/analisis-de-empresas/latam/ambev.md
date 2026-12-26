@@ -4,7 +4,7 @@ seo_title: Ambev · Dos cervezas, una media y dos facturas de energía
 description: El proveedor de Ambev comunica una caída del 4 % en consumo energético. Una comparación por litro muestra qué datos hacen falta para valorar el ahorro.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -164,6 +164,20 @@ Calidad conservaría lotes de ambas configuraciones con la misma receta y antig�
 A la cata añadiría una revisión de las decisiones que tomó el operador al final de cada turno. Puede haber corregido manualmente una consigna para proteger el lote y haber conseguido un producto impecable. Si se registra únicamente el resultado de calidad, el proveedor verá una campaña que podría parecer completamente autónoma. Conservaría la versión del controlador, la hora de la intervención y el motivo que anotó la persona a cargo.
 
 Para decidir si se puede repetir la configuración en otra planta revisaría las excepciones con el equipo de destino. Una corrección que aquí resuelve en minutos alguien que conoce la línea desde hace años puede exigir allí una llamada al fabricante. El coste de atenderla de madrugada debería figurar en la propuesta de ampliación.
+
+## Quién resuelve el siguiente ajuste
+
+iSystems presenta el caso de Ambev con Leaf, un controlador de IA aplicado al proceso industrial para mantener variables en condiciones de operación. [El caso del proveedor](https://isystems.ai/case/ambev/) no publica consumo energético, línea base ni cuántos ajustes pudo resolver el equipo local sin asistencia. Antes de extender el control a otra planta, la fábrica necesita saber si sus operadores pueden sostenerlo cuando aparece una desviación de receta o equipo.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ambev/umbral-operativo.html", anim_shell="on") }}
+
+Durante una campaña, la consigna puede cambiar por temperatura de entrada, limpieza o receta. Un operador local tiene que reconocer si la recomendación todavía aplica y revertirla si el producto se acerca a un límite de calidad. Si cada desviación exige una llamada al proveedor, la línea puede conservar estabilidad durante la puesta en marcha y perderla cuando termina el acompañamiento. Esa dependencia también tiene coste de respuesta y riesgo de retraso en el siguiente lote.
+
+El gráfico es hipotético y compara cien ajustes que se apartan del rango esperado. En la primera etapa, supongo que 48 se resuelven por el equipo de planta y 52 se escalan al proveedor. Con entrenamiento sobre límites de temperatura, limpieza y receta, 76 quedan resueltos localmente y 24 requieren apoyo externo. Tras una transferencia documentada y una prueba con turno nocturno, 89 se resuelven en planta y 11 se escalan. Son ajustes, no datos de Ambev ni ahorros publicados por iSystems.
+
+El umbral para iniciar una réplica sin asistencia continua sería como máximo quince escalaciones por cada cien ajustes. El primer escenario exige mantener al proveedor disponible y no comprometer una ampliación a otra fábrica. El segundo mejora autonomía, pero nueve casos todavía exceden la puerta; se debe revisar si se concentran en una receta o una limpieza. El tercero permite una prueba local supervisada, siempre que los once casos se clasifiquen y ninguna corrección de calidad quede sin responsable.
+
+En la operación real conservaría versión del controlador, receta, condición de entrada, ajuste recomendado, respuesta del operador, producto resultante y llamadas de soporte. Separaría cambios de receta de fallos de sensor, porque no requieren la misma respuesta. En cada cohorte mediría consumo por hectolitro vendible, lotes retenidos y horas de proveedor. La historia de control solo será útil si la cerveza mantiene calidad y los operadores resuelven desviaciones sin coste recurrente desproporcionado. La prueba cambiaría de sentido si el sistema ahorra energía pero necesita asistencia externa en cada transición de producto.
 
 ## El primer mes sin asistencia del proveedor
 

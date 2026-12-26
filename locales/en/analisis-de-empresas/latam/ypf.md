@@ -4,7 +4,7 @@ seo_title: YPF · When did the engineer find out?
 description: YPF and Corva connect specialists with field crews. An example calculates how much time an earlier warning can save across a whole shift.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -91,6 +91,20 @@ A footnote even identifies the pads included in the comparison. The first two re
 YPF’s slide uses a reference design with four wells per pad, measured depth of 6,200 metres, a 3,000-metre lateral and fifty stages. Dividing Vista’s cost by 2,800 and multiplying by 3,000 would treat pad preparation, the vertical section and three additional stages as if they all varied in proportion to lateral length. I would request the rates for each component before ranking the two companies on efficiency.
 
 To estimate what YPF can learn from a neighbouring well I would borrow the idea of identifying the cohort in advance. In the first test I would select earlier pads whose history was complete when work on the new one began. In the second I would add those completed while drilling was under way. If the conclusions shift substantially, some of the advantage lies in how quickly teams share fresh experience.
+
+## A recommendation travels only until the rock changes
+
+Corva describes its YPF collaboration as an environment combining field data, analytics and AI so specialists can follow drilling, completion and intervention operations. [The provider’s account](https://www.corva.ai/blog/ypf-corva-real-time-well-construction) does not quantify how many recommendations from one well can be reused in another. That is a key scaling gate: the same formation name does not guarantee the same equipment, well condition or response from the rock.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ypf/umbral-operativo.html", anim_shell="on") }}
+
+An observation from the previous well can save time on the next one, but copying a setting without checking context can also increase risk. Pressure, tools, drilled section and signal quality change. An integration centre should retain which evidence supported each recommendation and mark whether it was applied, changed or rejected in the new well. Shared experience helps form a hypothesis; it does not replace local engineering review.
+
+The chart proposes one hundred historical recommendations a team wants to take into a new campaign. Across adjacent wells using the same equipment and a comparable section, assume 62 can be reused after a check and 38 need local revalidation. If the equipment changes but geology is similar, 41 are reusable and 59 need fresh analysis. If the formation changes, only 12 are candidates for reuse and 88 must be studied for that condition. These are teaching recommendations, not YPF or Corva data.
+
+The decision is not to approve everything or abandon the repository. At 62 of one hundred transferable, I would let a specialist load the precedent as a starting point and keep approval before changing parameters. At 41, I would label precedents as context and require full engineering validation. At 12, I would prevent the system from suggesting operating values from the previous campaign without a local test. The evidence burden should increase when equipment or formation changes.
+
+For a field measure, I would classify recommendations by tool type, stage, formation and outcome, with the receiving well engineer’s decision. Count one as reused only when its technical rationale holds and the result falls within the expected window, not merely when text is copied. I would also review reversal rates and safety events by cohort. Corva’s renewed agreement confirms the connected environment and collaboration, but not knowledge portability. The thesis would change if precedents reduce diagnostic time on comparable wells without more corrections or incidents.
 
 ## Reserving a specialist
 

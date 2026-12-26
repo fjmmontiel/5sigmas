@@ -4,7 +4,7 @@ seo_title: Grupo Bimbo · The rule that changed yesterday
 description: Grupo Bimbo describes an AI agent for policy searches in GB On. A delivery problem tests whether it retrieves the rule currently in force.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -141,6 +141,24 @@ The area manager should be able to find receipts issued under the earlier instru
 A good answer can remove the need for the same question tomorrow. I would track return errors per order and time to the first valid answer after each update. Paying by message volume rewards hard-to-understand procedures.
 
 I would follow two groups for several weeks as they receive the same circular at the same time and use the same index. I would randomise the order of assistant access by sales centre. If a conversation is shared among employees at the same centre, allocating access individually could put the answer in everyone’s hands on day one. I would then compare each centre’s change from its own prior experience.
+
+## A quick answer that keeps the right policy
+
+Grupo Bimbo is modernizing GB On, its internal policy portal, and implementing an AI agent to look up policies in natural language. [The 2025 integrated report, page 156](https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/IA25_GB_Celebramos_ENG_101126.pdf?VersionId=Dqmxyx2KDwxDNPi8Zx_TNTnMb517f15a#page=156) does not publish accuracy for each query. During delivery, answering without opening a manual helps only if the answer points to current policy and does not skip a safety check.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/umbral-operativo.html", anim_shell="on") }}
+
+Imagine 100 driver questions about damaged packaging, temperature or product returns. Employees need the instruction that applies to their route and date, not a similar rule from another country. The chart compares answers validated by a supervisor against current policy. Values are hypothetical, not GB On metrics. An answer counts only if it cites the correct document and version.
+
+With 90 correct answers, the team can keep the pilot for low-risk topics and audit a weekly sample. Questions about allergens, temperature or food safety follow an escalation route. The manager checks citations, effective date and whether the driver completed the action. Saved time is not a benefit if it skips a required review.
+
+At 70 correct, 30 need correction. Limit answers to policy search and show links so drivers confirm the step. Investigate outdated circulars, incomplete indexing or ambiguous questions. Do not reward fewer supervisor questions if returns, spoilage or quality incidents increase.
+
+At 45 correct, more than half carry a risk of wrong instruction. Pause that category, keep supervisor support and clean up documents before expanding users. Test with cases signed off by compliance and operations, including questions with no documented answer. An invented procedure is a critical failure even if the chat sounds fluent.
+
+Define accuracy as alignment with current policy, with a retrievable citation, in a specialist-reviewed sample. Record topic, country, document version, answer, time, escalation and operating result. Keep satisfaction separate from correctness. The corporate report gives initiative scale, not proof of impact on delivery staff, avoided errors or route savings.
+
+Expand the assistant only with sustained accuracy by policy type and a clear exception path. If access improves without skipped controls, add documents. If supervisor workload falls but product errors rise, narrow scope and refresh sources. Operations retains decisions about removing product, accepting a return or continuing the route.
 
 ## The next policy to add
 

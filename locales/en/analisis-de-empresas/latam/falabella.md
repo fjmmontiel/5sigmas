@@ -4,7 +4,7 @@ seo_title: Falabella · Who disappeared from the queue?
 description: Falabella Retail uses AI cameras to flag long checkout queues. How do you count the shoppers who leave before reaching the till?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -107,6 +107,22 @@ I would compare periods with similar footfall and staffing using aggregate count
 In the variant with one mobile purchase, seven people paid and one walked away. The proportion rises from the 75% suggested by six fixed till receipts to 87.5%. The 12.5-point improvement in the estimate comes from locating the seventh receipt. To establish that the extra employee saved a sale we still have to ask what the shopper would have done if made to wait in the original queue.
 
 One local check would alternate two responses at the same occupancy level by shift. In some the manager would send an associate with a terminal. In others they would open an extra till. I would maintain adequate staffing in both and record occasions when the manager had to change the plan because of store conditions.
+
+## Attributed sales versus incremental sales
+
+Falabella attributes more than US$78 million in Falabella.com sales to personalized recommendations over twelve months, according to the [CIO corporate interview](https://investors.grupofalabella.com/blog/2026/09/03/cio-de-falabella-anticipa-que-inversion-tecnologica-seguira-subiendo-este-ano-crecio-60-y-ia-y-data-son-nuestras-apuestas-fuertes/). The source describes no method, counterfactual or margin. To decide whether the figure justifies more investment, I would separate sales that saw a recommendation from purchases that would not have happened without it, using a randomized session test with comparable price and availability.
+
+{{ include_html("snippets/analisis-de-empresas/latam/falabella/umbral-operativo.html", anim_shell="on") }}
+
+I would randomly assign one hundred thousand eligible sessions between a group seeing personalized recommendations and a group receiving the usual product order. I would exclude out-of-stock sessions or price errors before results open, using a rule set in advance. The outcome would be paid purchases per thousand assigned sessions, not clicks or gross sales from users the algorithm chose to target. Keeping every visitor in the assigned group measures the effect of offering the recommendation.
+
+The chart illustrates three hypothetical tests: 118 purchases per thousand sessions in control versus 122, 130 or 145 with recommendation. Four additional purchases would not justify expansion without reviewing uncertainty and service cost. Twelve more would support a longer test if net margin per purchase exceeds discounts and returns. Twenty-seven could justify more traffic if cancellations do not rise and the system does not displace purchases that would have happened anyway. None of these figures is Falabella sales data.
+
+The record needs session, eligibility, recommendation, product position, purchase, returns, margin and attribution window. I would not change the campaign midway. A team looking at weekly results may find a chance difference and deploy immediately. I would define a window long enough to capture later purchases and another for returns. Purchases in the banking app mentioned in the interview would remain separate from Falabella.com sessions.
+
+The cost of being wrong runs both ways. Inflated attribution diverts budget from improvements that actually raise conversion. A weak test may hide a valuable recommendation for certain products. I would report the average effect and pre-defined segments such as new customer and category without selecting the winner afterward. I would check whether improvement comes from conversion, basket price or both, and whether margin absorbs promotion and logistics.
+
+The CIO reports US$78 million in referred sales but does not establish that all were incremental. If the recommendation group beats control in purchases and margin after returns, I would raise exposure gradually and retain a control. If only system-attributed volume rises or margin falls, I would require a stronger design before increasing budget. That is a different decision from automating a checkout queue in a physical store.
 
 ## The queue that changes location
 

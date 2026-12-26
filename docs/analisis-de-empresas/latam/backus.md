@@ -4,7 +4,7 @@ seo_title: Backus · El segundo que decide si una traducción sirve
 description: Pilsen Callao lanzó E-nterpreters para jugadores sordos en Perú. Qué revelan las palabras traducidas y cómo medir si el mensaje llega a tiempo para participar.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -74,6 +74,20 @@ En mayo de 2022 [Xbox contó cómo trabajó Playground Games con la comunidad de
 Un jugador que dice «ya está» puede haber terminado de preparar su equipo o haber descubierto que llegó demasiado tarde. La segunda mitad del turno, el tono y la respuesta de otra persona ayudan a resolver la duda. Esperar todos esos datos tiene un coste cuando el grupo acaba de salir. Tomaría del estudio la revisión previa de las expresiones recurrentes y reservaría una prueba aparte para las que dependen de lo que aún no ha sucedido.
 
 Hay otra alternativa que cuesta poco ensayar. Los jugadores pueden acordar antes de empezar una señal específica para pedir una pausa y otra para confirmar que están listos. Para esas dos funciones compararía la facilidad de utilizar el acuerdo del equipo con la traducción libre. El beneficio de interpretar lenguaje abierto debería buscarse en lo que los amigos quieren decirse fuera de ese pequeño repertorio.
+
+## Una palabra nueva necesita revisión local
+
+Backus describe E-nterpreters como un bot de Discord que identifica voces, las separa en canales y transforma conversaciones en una respuesta visual en lengua de señas. [El lanzamiento de Pilsen Callao](https://www.backus.pe/e-nterpreters-pilsen-callao-crea-una-inteligencia-artificial) cuenta que la herramienta se desarrolló durante más de diez meses con comunidades de gamers sordos y se sometió a pruebas de usabilidad. No publica exactitud por expresión. Para ampliar vocabulario hay que saber cuándo una traducción está validada y cuándo necesita una revisión de la comunidad usuaria.
+
+{{ include_html("snippets/analisis-de-empresas/latam/backus/umbral-operativo.html", anim_shell="on") }}
+
+Una palabra corriente, una expresión regional y el nombre inventado de un objeto de videojuego pueden sonar parecido y tener gestos distintos. Si la traducción muestra una seña incorrecta con seguridad, el jugador puede aceptar una indicación que el grupo quiso corregir o perder el turno. Una versión que no reconoce el término debe ofrecer una salida visible y no presentar una seña aproximada como si fuera equivalente. La cobertura se mide por significado entendido, no por el número bruto de palabras procesadas.
+
+El gráfico es hipotético y propone cien mensajes de cada tipo para una prueba conjunta con gamers sordos. En el vocabulario de uso común, supongo que 86 mensajes se traducen con una seña validada y 14 requieren confirmación. En expresiones regionales, 62 quedan validadas y 38 pasan a revisión local. En nombres nuevos de juego, solo 31 son correctos sin ayuda y 69 requieren alternativa o consulta. Son mensajes de prueba, no resultados del bot ni del lanzamiento.
+
+Si el producto fija un umbral de diez mensajes por cien en revisión, el vocabulario común puede entrar a una prueba limitada, pero las catorce excepciones deben conservar una salida de texto. Las expresiones regionales quedan muy por encima del límite y necesitan validar cada variante antes de distribuir el paquete a otro país. Los términos de juego no deberían convertirse en señas automáticas con este resultado. El equipo puede ampliar cobertura después de acordar el significado con usuarios sordos y comprobar que el gesto funciona en velocidad normal de juego.
+
+La prueba registraría la frase original, idioma y variedad, seña propuesta, comprensión por jugadores sordos, tiempo hasta recibir el mensaje y corrección realizada. No publicaría un agregado que esconda diferencias entre comunidades o juegos. El comunicado de Backus describe participación y pruebas, pero no resultados segmentados ni disponibilidad vigente. La tesis cambiaría si una prueba independiente muestra comprensión estable en vocabulario cotidiano, regional y emergente sin aumentar interrupciones. Si el rendimiento cae al cambiar de país o juego, la decisión responsable es mantener una cobertura limitada y publicar sus límites.
 
 ## Quién decide si una seña significa lo mismo
 

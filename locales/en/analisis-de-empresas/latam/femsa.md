@@ -4,7 +4,7 @@ seo_title: FEMSA · Who paid for the bottle that changed hands?
 description: How the Grab & Go store OXXO opened in Monterrey works and why inventory can balance even when the wrong customer gets the bill.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -69,6 +69,22 @@ Consider two shoppers. One works in the building and buys water every afternoon.
 I would start measuring entry time outside the store. I would arrange for one person to arrive with the app installed and another with an unconfigured phone in the minutes after a class ends. I would record how many people can pass while one retrieves a password. For someone who already has the code, scanning speed matters little if the only entrance is still occupied.
 
 I would also separate registration date from purchase date. A university welcome campaign might handle thousands of enrolments in the first week and shift nearly all the waiting to a help desk outside the shop. The better experience a customer enjoys in September would then come with support costs concentrated in August.
+
+## Arrivals that complete a purchase
+
+FEMSA said the pilot OXXO Grab & Go store in Monterrey, opened to the public in February 2023, linked customers to products with cameras and technology and charged them on exit, according to its [opening announcement](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-abre-la-primera-tienda-grab-go-con-un-sistema-totalmente-digital-y-sin-fricciones/). It published no completed-purchase rate or staffed-checkout comparator. To test whether removing checkout recovers visits, I would measure groups entering and leaving with a correct receipt, without confusing more receipts with more customers.
+
+{{ include_html("snippets/analisis-de-empresas/latam/femsa/umbral-operativo.html", anim_shell="on") }}
+
+I would pair fifteen-minute blocks at the same store, weekday and time range. An observer would count groups entering, how many complete a purchase and how many leave without a receipt. I would separately record groups and transactions because two friends can generate two receipts rather than one without spending more. I would check stock and payment status so an empty shelf or failed authorization is not mistaken for a format effect.
+
+The chart uses one hundred arriving groups per state and compares completed purchases. The 68, 78 and 88 groups with correct receipts are teaching assumptions. At 68, I would investigate whether app registration or confusing entry makes people leave. At 78, I would keep the pilot and examine why some exit without proof of purchase. At 88, I would study replication in a similar traffic setting, provided payment complaints do not rise. These states do not describe the store historical performance.
+
+The receipt must be matched to the entering group and intended basket. In an authorized test, I would ask each participant to review the receipt and request a correction. I would also measure delay until purchase notification and settled card status. An initiated purchase later reversed does not count as complete. If two accounts share a basket or someone returns an item, I would record who was charged and how the issue was resolved.
+
+Waiting does not disappear if it moves from the counter to app setup or a later dispute. I would count minutes from arrival until a group leaves with an understandable receipt, along with support requests per hundred entries. A wrong receipt can undermine trust and block a balance. The retailer can also incur review and refund costs. A higher apparent conversion does not compensate for payment errors or customers who abandon the digital process.
+
+The announcement confirms the mechanism and public opening of a pilot store, not current availability or conversion. To extend the format, FEMSA would need to show more groups completing purchases per entry than at a comparable store and hour, with correct receipts and claims follow-up. If receipts per customer rise but completed purchases do not, the new flow has not recovered demand. The decision changes when entry leads to a verifiable purchase without moving the queue into customer support.
 
 ## What the camera knows and what the retailer decides
 

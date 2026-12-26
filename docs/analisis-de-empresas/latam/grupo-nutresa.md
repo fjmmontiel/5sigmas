@@ -4,7 +4,7 @@ seo_title: Grupo Nutresa · Lo que ven las cámaras de 90 vehículos de reparto
 description: Grupo Nutresa instaló cámaras con IA en 90 vehículos. Por qué el tiempo al volante cambia la lectura de los avisos que recibe cada conductor.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -156,6 +156,24 @@ En el ejemplo de 375 horas ahorradas, a 40.000 pesos por hora, la capacidad recu
 Daría al personal una vía para señalar errores de asignación cuando dos conductores comparten vehículo. Antes de comparar franjas, el responsable de flota conciliaría relevos y horas al volante. Un aviso asociado al conductor anterior puede permanecer meses en un agregado aunque se corrija el parte del día.
 
 A las correcciones de turno añadiría la posibilidad de consultar cómo se resolvió el error. Si alguien reclama un aviso por un intercambio de vehículo, la rectificación debería llegar al informe mensual y a cualquier expediente que hubiese recibido una copia. Haría una segunda comprobación al cerrar el mes siguiente para asegurarme de que la importación automática del archivo original no ha vuelto a introducir la asignación equivocada.
+
+## Alertas comparadas con horas de exposición
+
+Grupo Nutresa dice que Operar Colombia instaló cámaras con IA en 90 vehículos para analizar conducción y emitir alertas preventivas. [El informe de sostenibilidad 2024, página 119](https://www.tmluc.com/wp-content/uploads/2025/06/informe-de-sostenibilidad-2024-grupo-nutresa.pdf#page=119) no informa falsos positivos ni exposición por conductor. La decisión útil compara alertas con horas y rutas recorridas, no con el tamaño de la flota.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-nutresa/umbral-operativo.html", anim_shell="on") }}
+
+Supón que una flota acumula 100 horas de conducción en una ruta urbana y fija un umbral de revisión de diez avisos confirmados. Un aviso puede señalar distracción, distancia corta o un evento que el conductor considere mal clasificado. El gráfico compara alertas confirmadas por cada 100 horas. Son valores didácticos, no resultados reportados por Nutresa. La unidad de exposición evita que una ruta larga parezca más riesgosa solo porque produce más eventos.
+
+Con ocho avisos confirmados, el equipo puede mantener el umbral y usar revisión semanal para encontrar tramos y condiciones repetidos. El conductor puede corregir contexto, por ejemplo una frenada por obstáculo. La confirmación no reemplaza la investigación del incidente. El supervisor decide si hace falta entrenamiento o mantenimiento y evita usar una sola alerta para sancionar.
+
+Con 15 por 100 horas, la tasa es alta frente al umbral hipotético de diez. Revisar cada evento por duración, luz, vibración, lluvia y tipo de maniobra antes de cambiar la capacitación. Si se confirman errores repetidos, priorizar esa ruta y reforzar prevención. Si los avisos vienen de cámara mal orientada, se recalibra en vez de culpabilizar al conductor.
+
+Con 25, la carga de revisión puede exceder al centro de cuidado y diluir alertas graves. Ajustar sensibilidad por clase de riesgo, verificar vídeo y separar alertas que requieren acción inmediata de las informativas. Una reducción de avisos no es buena si deja pasar somnolencia o distancia peligrosa. La decisión debe equilibrar seguridad, fatiga de alertas y privacidad.
+
+El denominador es horas efectivas con cámara activa, segmentadas por conductor, ruta, turno y condición. Registrar alertas emitidas, confirmadas, descartadas, respuesta del conductor, evento posterior y calibración del equipo. Revisar incidentes por millón de km como métrica de resultado, sin atribuir cambios a cámara si cambian rutas, formación o volumen. El informe de Nutresa confirma 90 unidades y propósito preventivo, no el rendimiento.
+
+La flota amplía el sistema si caen incidentes o riesgo validado sin multiplicar falsas alarmas ni medidas disciplinarias injustas. Si las alertas aumentan y no anticipan eventos, corregir clasificación y sensores. Seguridad y representantes del personal deben acordar uso de vídeo y revisión. El objetivo es que un aviso convierta riesgo en intervención comprobable, no contabilizar notificaciones.
 
 ## Qué se puede compartir entre rutas
 
