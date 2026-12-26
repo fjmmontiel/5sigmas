@@ -4,7 +4,7 @@ seo_title: Hitachi · Cómo aprende un laminador a corregir una onda
 description: Hitachi aprende de los ajustes de los operarios de laminación. JFE Steel llevó el sistema a sus líneas y hoy ofrece asesoría con Hitachi.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -148,6 +148,24 @@ Al empezar el defecto en el metro 340 quedan dos tramos sanos, uno de 340 y otro
 Si otro comprador admite tramos de 300 metros, parte del sobrante del primer caso recupera valor. Antes de calcular el margen reuniría las órdenes abiertas el día del corte y los límites de ancho, acabado y espesor de cada una. Un pedido que se recibió dos semanas después puede servir para vender el resto almacenado. Usarlo para justificar la decisión que tomó el operario aquella mañana le atribuiría información de la que carecía.
 
 Mediría también la duración del cambio de pedido. En una planta que produce largas series de un solo grado, el coste de ajustar la primera bobina se reparte entre muchas toneladas. En otra que cambia a menudo de anchura, cada transición vuelve a situar al operario ante una combinación distinta. Una propuesta comercial basada en toneladas anuales puede infravalorar precisamente a la acería que más se beneficiaría de acertar a la primera. Para comparar las dos plantas pediría las toneladas degradadas por cambio y el número de cambios de cada familia.
+
+## Defectos antes que velocidad
+
+Hitachi y JFE Steel combinan control automático de planitud en frío y asesoría de operación para acerías. [El comunicado conjunto](https://www.hitachi.com/en/press/articles/2024/03/0326/) dice que la instalación previa de JFE mejoró yield y utilización, sin cifras. En una compra, lo útil es traducir esa promesa en bobinas aceptadas y defectos que no vuelven como reclamación.
+
+{{ include_html("snippets/analisis-de-empresas/apac/hitachi/umbral-operativo.html", anim_shell="on") }}
+
+Supón que una línea produce diez bobinas por turno. El objetivo comercial puede exigir nueve de calidad primera y una tolerancia de planitud determinada. El gráfico modela cuántas bobinas pasan la inspección final, con el mismo volumen de entrada. Son valores didácticos y no describen las plantas de JFE ni un resultado publicado por Hitachi. La diferencia entre material bruto y material aceptado define capacidad facturable.
+
+Si pasan nueve bobinas, la línea cumple el objetivo hipotético. El responsable puede mantener la secuencia de producción y validar que la inspección no está dejando escapar ondas en los bordes o el centro. La aceptación debe confirmarse después de enfriado y medición, con código de producto y criterio del cliente, porque una planitud que parece correcta a la salida del laminador todavía puede fallar en el uso posterior.
+
+Con ocho aceptadas, hay una pieza menos disponible para el pedido. La decisión apropiada es ajustar parámetros o receta con el especialista de proceso y repetir medición por bobina, sin anunciar una mejora de productividad a partir de velocidad del tren. El coste incluye reproceso, clasificación y riesgo de retrasar expedición. El sistema automatizado necesita una regla de salida que no convierta un dato de sensor en liberación automática.
+
+Con seis, el déficit de cuatro unidades supera una variación menor. Se debe contener el lote, investigar mantenimiento, calibración y tipo de acero, y revisar si el control aprendido representa ese formato. Aumentar ritmo agravaría el desperdicio. La consulta de JFE es relevante porque la propia solución incorpora conocimiento de operación y ajustes adaptados al cliente.
+
+La prueba industrial debería comparar bobinas del mismo grado, ancho, espesor, turno y condición de entrada. Registrar rechazo, retrabajo, utilización, rotura y tiempo de ajuste antes y después permite distinguir calidad de velocidad. También hay que conservar muestras de los defectos y confirmar el criterio en laboratorio. El comunicado cita resultados en la planta de JFE, pero no facilita las series que permitirían estimar un retorno.
+
+Un contrato puede fijar una fase de diagnóstico y criterios de aceptación con el cliente antes de instalar. Si suben bobinas de primera sin más defectos posteriores, se amplía a líneas equivalentes. Si solo baja el trabajo manual pero la aceptación no cambia, el caso económico debe apoyarse en horas liberadas, no en yield. La decisión se toma por calidad conforme y coste por bobina vendible.
 
 ## La mano del especialista
 

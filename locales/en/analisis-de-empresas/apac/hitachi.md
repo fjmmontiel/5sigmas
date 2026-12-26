@@ -4,7 +4,7 @@ seo_title: Hitachi · How a rolling mill learns to iron out a ripple
 description: Hitachi learns from rolling mill operators’ adjustments. JFE Steel put the system on its lines and joined Hitachi to offer it to other mills.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -131,6 +131,24 @@ With the fault starting at metre 340, two sound lengths remain, one of 340 and t
 If another buyer accepts 300 m lengths, some of the first case’s leftover material regains value. Before calculating margin I would gather orders open on cutting day and each order’s width, finish and thickness limits. An order received two weeks later may help sell stored remnants. Using it to justify the operator’s decision that morning would give them information they did not have.
 
 I would also measure order changeover time. In a mill making long runs of a single grade, the cost of setting up the first coil spreads over many tonnes. At another that often changes width, each transition presents the operator with a different combination. Pricing on annual tonnage can undervalue the very site that would gain most from getting the first coil right. To compare the two I would request downgraded tonnes per changeover and the number of changes in each family.
+
+## Defects before speed
+
+Hitachi and JFE Steel combine automatic cold-rolling flatness control with operating advice for steelmakers. [Their joint announcement](https://www.hitachi.com/en/press/articles/2024/03/0326/) says JFE’s earlier installation improved yield and utilization but gives no figures. For a buyer, the useful translation is accepted coils and defects that do not return as claims.
+
+{{ include_html("snippets/analisis-de-empresas/apac/hitachi/umbral-operativo.html", anim_shell="on") }}
+
+Assume a line produces ten coils per shift. The commercial target may require nine prime-grade coils within a defined flatness tolerance. The chart models how many pass final inspection at the same input volume. These are teaching values, not JFE plant data or a published Hitachi result. The gap between gross material and accepted material defines billable capacity.
+
+If nine coils pass, the hypothetical line meets its target. The manager can keep the production sequence while checking that inspection catches waves at the edges or center. Acceptance should be confirmed after cooling and measurement, against the product code and customer criterion, because flatness that looks right at the mill can still fail downstream use.
+
+With eight accepted coils, one fewer unit is available for the order. The right move is to adjust settings or recipe with a process specialist and remeasure each coil, not to claim higher productivity from mill speed. Costs include rework, sorting and shipment delay. Automated control needs an output rule that does not turn a sensor reading into automatic release.
+
+With six, a four-unit shortfall is larger than minor variation. Contain the lot, investigate maintenance, calibration and steel grade, and check whether learned control represents that format. Increasing speed would worsen waste. JFE’s consulting matters because the joint solution explicitly includes operating expertise and customer-specific adjustments.
+
+An industrial trial should compare coils of the same grade, width, thickness, shift and input condition. Record rejects, rework, utilization, breakage and adjustment time before and after to separate quality from speed. Keep defect samples and confirm criteria in the lab. The announcement cites results at JFE’s plant but gives no series from which to estimate a return.
+
+A contract can set a diagnostic phase and acceptance criteria with the customer before installation. If prime coils rise without more downstream defects, expand to equivalent lines. If manual work falls but acceptance does not change, the business case should rely on released labor hours rather than yield. Decide using conforming quality and cost per saleable coil.
 
 ## The specialist’s contribution
 

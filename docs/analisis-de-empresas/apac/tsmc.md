@@ -4,7 +4,7 @@ seo_title: TSMC · La IA que trabaja lejos de los chips
 description: Cómo aplicó TSMC una red neuronal al agua fría de sus fábricas y qué habría que comparar para comprobar los 180 GWh de ahorro anual estimado.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -124,6 +124,24 @@ Después mediría el efecto económico con las tarifas de esas horas, incluyendo
 En [un documento sobre detección de fallos en sus fábricas](https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2023-11/it-fault-detection-for-factory-paper.pdf#page=2), Intel incluye entre los proyectos en producción la vigilancia de la temperatura de productos químicos de litografía. Los dos fabricantes tienen un motivo para mirar una curva de temperatura antes de que aparezca una oblea defectuosa. Sin embargo, la temperatura de un líquido de proceso está más cerca de la pieza que la temperatura de una sala que da servicio a muchos equipos. Un mismo retraso de cinco minutos en detectar una desviación puede tener consecuencias económicas muy diferentes.
 
 Al comparar las inversiones pediría el coste de comprobar diez avisos y el valor del trabajo que seguía expuesto cuando se comprobó el último. Si una sola lectura basta para que mantenimiento encuentre el equipo afectado, el sistema puede ahorrar una búsqueda larga. Si la señal llega de un servicio común, quizá hagan falta varias mediciones adicionales para aislar el origen. Esa diferencia determina cuántos avisos puede gestionar una guardia y cuánto cuesta mantener cobertura fuera de horario.
+
+## La eficiencia no compensa una excursión térmica
+
+TSMC comunicó que su sistema de agua fría con red neuronal elevó la eficiencia energética media entre 10 % y 19 % y que operaba en doce fábricas de obleas de 12 pulgadas en enero de 2020. [La publicación ESG de TSMC detalla la cifra agregada](https://esg.tsmc.com/en-US/articles/136), pero no muestra temperatura por planta ni cómo se comprobó estabilidad del proceso.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/umbral-operativo.html", anim_shell="on") }}
+
+Una fábrica de semiconductores no puede evaluar un control de refrigeración únicamente con el contador eléctrico. El agua fría sirve a equipos y salas donde la estabilidad puede influir en producción y rendimiento. Una reducción de consumo que coincide con menos carga de fabricación no demuestra que el algoritmo haya mejorado la eficiencia. Tampoco una media de varias plantas indica si una fábrica concreta quedó fuera de su banda operativa.
+
+El gráfico usa un ensayo hipotético de desviación absoluta de la temperatura de retorno respecto al setpoint definido por la fábrica. Las dos barras comparan el control de referencia con el control candidato bajo la misma carga térmica. El umbral de ±2 °C es solo una condición didáctica para este ensayo, no una especificación de TSMC ni un límite de calidad publicado. Una observación fuera de esa banda obliga a revisar el control antes de atribuir ahorro.
+
+En el primer estado, la desviación cae de 2,8 °C a 1,7 °C y entra en el umbral ilustrativo. El equipo puede continuar el piloto con registro de consumo y respuesta térmica. En el segundo, baja de 1,6 °C a 1,0 °C, aunque ya estaba dentro de banda; ese cambio no justifica por sí solo alterar el sistema si no se demuestra una reducción neta de energía. En el tercero, pasa de 2,3 °C a 2,2 °C y permanece fuera; no se debe ampliar esa configuración.
+
+La comparación necesita intervalos de igual producción, estado de enfriadoras, condiciones ambientales y demanda de los equipos. Registrar kWh, temperaturas de impulsión y retorno, caudal, alarmas, excursiones y acciones del operador. Separar consumo total de la planta del consumo del circuito de agua fría. Una ventana con menor producción debe compararse con otra de carga equivalente, o normalizarse con un método explícito.
+
+Para decidir, usar dos puertas. La primera es mantener el setpoint y los límites acordados en todos los periodos críticos. La segunda es demostrar energía consumida por unidad de carga térmica atendida. Una mejora media con excursiones aisladas puede ocultar riesgo de rendimiento; una temperatura estable sin ahorro puede no justificar mantenimiento adicional. Las pruebas deben repetirse por fábrica porque configuración, clima y mezcla de procesos cambian.
+
+TSMC reporta un ahorro anual agregado, pero no publica la serie por planta o el método de ajuste. Por ello, 180 GWh es una afirmación corporativa que debe conservar su atribución. Antes de extrapolarla a otra instalación, el operador necesita su propia muestra pareada, límites térmicos acordados y una explicación de cualquier cambio en carga. Solo un control que mantenga estabilidad y reduzca consumo neto merece escalarse.
 
 ## Dos fábricas con el mismo contador
 

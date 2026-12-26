@@ -4,7 +4,7 @@ seo_title: ITOCHU · The last bag sets the delivery date
 description: ITOCHU uses AI to compare plastics, stock and lead times. A hundred-bag order shows what the seller needs to check before promising a date.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -125,6 +125,24 @@ I would leave equivalence approval to quality and reservations and pricing to th
 A data sheet change may affect one property or the entire product. If the manufacturer corrects an office address, manually reviewing every offer creates needless work. If the stated flammability rating changes, I would identify even accepted orders still in transit. The severity of the change determines how far the alert must travel.
 
 Warehouse, quality and sales teams should be able to reconstruct the decision without repeating the search. I would keep the data sheet used, the passage supporting each match, the inventory response and the reservation confirmation. For customers negotiating special prices I would restrict those terms to authorized staff. A technical precedent can be shared without disclosing another buyer’s discount.
+
+## A quote that remains profitable
+
+ITOCHU presents Plastics Material Finder as support for sales staff matching specifications, supplier stock and cost including lead time and tariff. [The case slide](https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#page=23) describes a fast proposal during meetings but does not quantify won contracts. The commercial decision still depends on a quote arriving in time and preserving margin.
+
+{{ include_html("snippets/analisis-de-empresas/apac/itochu/umbral-operativo.html", anim_shell="on") }}
+
+Imagine a request for 100 bags of resin with technical tolerances and a delivery date. A recommendation is useful only if the grade matches, stock can be reserved and cost includes freight, tariff and lead time. The chart compares hypothetical gross margin under three decisions. These are not ITOCHU data or an estimate of model impact. The denominator is the same 100-bag order.
+
+At a margin of ¥18,000, the quote clears a ¥15,000 commercial floor and can go to the customer after specification and stock checks. The salesperson keeps the price breakdown and availability source. Approval should not come from a semantic match alone. Check the sales unit, specification revision and stock freshness, since warehouse inventory can change during negotiation.
+
+If margin falls to ¥12,000 because of tariff or lead time, the proposal misses the threshold. Sales can ask for another origin, negotiate volume or consult procurement before quoting. The system’s value is surfacing total cost early and avoiding a delivery commitment that erases margin, not maximizing the number of proposals sent.
+
+At ¥4,000, the order has little room for exchange-rate, freight or return changes. The prudent decision is to withhold automatic confirmation and request a margin exception or a second offer. If a recommendation omits export country, its tariff calculation is wrong. That exception should appear as missing data, not as a confident system-generated number.
+
+To measure live results, record inquiry, eligible products, final quote, planned and realized margin, promised lead time, actual delivery and won or lost contract. Compare offers of similar complexity and distinguish stock shown during search from stock reserved at confirmation. ITOCHU’s presentation gives no conversion data, so faster response does not prove more business.
+
+Renewal makes sense if it shortens time to a correct quote without eroding margin or increasing delivery failures. If it speeds only the first proposal and forces rework, the saving disappears. Sales remains accountable for the recommendation and verifies critical fields. Automation prepares options; the commercial signature commits to price, quality and date.
 
 ## The trading company’s economics
 

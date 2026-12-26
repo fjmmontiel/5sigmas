@@ -4,7 +4,7 @@ seo_title: TSMC · The AI at work away from the chips
 description: How TSMC applied a neural network to chilled water at its fabs and how to test the estimate of 180 GWh in annual electricity savings.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -107,6 +107,24 @@ I would then assess the financial effect using the tariffs for those hours, incl
 In [a paper on fault detection in its factories](https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2023-11/it-fault-detection-for-factory-paper.pdf#page=2), Intel lists monitoring lithography chemical temperatures among projects in production. Both manufacturers have a reason to watch a temperature curve before a defective wafer appears. The temperature of a process liquid, however, is closer to the part than that of a room serving many tools. The same five-minute detection delay could carry very different economic consequences.
 
 In comparing investments I would ask what it costs to investigate ten alerts and how much work remained exposed by the time the last was checked. Where one reading lets maintenance identify the affected tool, the system may save a lengthy search. A signal coming from a shared utility may demand several more measurements to isolate the source. That difference determines how many alerts a shift can handle and the cost of providing coverage outside normal hours.
+
+## Efficiency does not offset a thermal excursion
+
+TSMC reported that its neural-network chilled-water system raised average energy efficiency by 10% to 19% and was operating in twelve 12-inch wafer fabs in January 2020. [TSMC’s ESG publication details the aggregate figure](https://esg.tsmc.com/en-US/articles/136), but does not show temperatures by fab or how process stability was verified.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tsmc/umbral-operativo.html", anim_shell="on") }}
+
+A semiconductor fab cannot evaluate cooling control solely from the electricity meter. Chilled water serves equipment and rooms where stability can affect production and yield. Lower consumption that coincides with lower manufacturing load does not prove that the algorithm improved efficiency. Nor does an average across several fabs show whether a particular site moved outside its operating band.
+
+The chart uses a hypothetical test of absolute return-water temperature deviation from a fab-defined setpoint. The bars compare reference control with candidate control under the same thermal load. The ±2 °C threshold is only a teaching condition for this test, not a TSMC specification or published quality limit. An observation outside that band requires a control review before savings are attributed.
+
+In the first state, deviation falls from 2.8 °C to 1.7 °C, entering the illustrative band. The team can continue the pilot while tracking energy and thermal response. In the second, it falls from 1.6 °C to 1.0 °C, although it was already within the band; that change alone does not justify altering the system without net energy savings. In the third, it moves from 2.3 °C to 2.2 °C and remains outside. That configuration should not be expanded.
+
+The comparison needs intervals with equal output, chiller state, ambient conditions and equipment demand. Record kWh, supply and return temperatures, flow, alarms, excursions and operator actions. Separate total fab consumption from chilled-water circuit consumption. A lower-production window should be matched with an equivalent-load window or normalised by an explicit method.
+
+Use two decision gates. First, maintain the agreed setpoint and limits in every critical period. Second, demonstrate energy consumed per unit of thermal load served. An average improvement with isolated excursions can hide yield risk; stable temperature without savings may not justify extra maintenance. Repeat tests by fab because configuration, climate and process mix differ.
+
+TSMC reports aggregate annual savings but publishes neither the by-fab series nor adjustment method. The 180 GWh figure should therefore remain attributed to the company. Before extrapolating it to another site, the operator needs a paired sample, agreed thermal limits and an explanation of any load change. Only control that preserves stability and reduces net consumption merits scaling.
 
 ## Two plants with the same meter
 

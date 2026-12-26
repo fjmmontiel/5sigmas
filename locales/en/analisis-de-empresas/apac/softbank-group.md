@@ -4,7 +4,7 @@ seo_title: SoftBank Group · Who used the summer’s AI agents again?
 description: SoftBank Corp. created over 2.5 million agents in ten weeks. Its survey shows what staff learned and leaves open the question of repeat use.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -115,6 +115,20 @@ A recurring report described by [Keyence](https://www.keyence.com/ss/products/so
 Suppose a hundred enquiries produce eighty recorded resolutions, fifty confirmed and thirty inferred. An order review finds that twelve inferred cases went back to the phone to finish the same request. If the remaining sixty-eight check out, a bill of 80,000 yen goes from 1,000 to about 1,176 yen per resolution. The difference comes from following customers across channels.
 
 I would apply the same rule to the sales report. The receiving team would identify the version used at the meeting and cells it had to correct. If it received the file and rebuilt the whole sheet, I would log delivery and charge the repair time to service cost. An automatic confirmation email would still be useful evidence of technical delivery.
+
+## A useful copy needs a second user too
+
+SoftBank reported that employees created more than 2.5 million agents in ten weeks. Its [corporate note](https://www.softbank.jp/en/sbnews/entry/20251217_01) also cites 9,207 survey responses on learning and possible applications. Neither figure shows that another team can maintain a colleague’s agent or use it regularly. Scaling a catalogue depends on whether someone other than the author can understand its configuration, sources and permissions.
+
+{{ include_html("snippets/analisis-de-empresas/apac/softbank-group/umbral-operativo.html", anim_shell="on") }}
+
+Reuse starts when the creator documents the task, sources and required permissions. A receiving team checks that instructions remain current, tests normal and exceptional cases, and names an owner for changes. If an agent depends on a personal file or permissions the new user lacks, stop before using real data. The catalogue should retain who published it, the latest review and how to withdraw it.
+
+The chart is hypothetical and compares weekly uses per agent by creator and colleague under three conditions. In the first, the author runs it several times but nobody else tests it. In the second, a colleague runs it after guided review and records errors. In the third, the new team maintains it without help after an update. The measure is not agents created, but whether the design transfers and lasts. Values are not SoftBank data or survey results.
+
+Public evidence confirms large-scale creation and participant perceptions, but not recurring use or productivity. Measuring transfer requires unique active agents, uses per week, distinct users per agent, failures, corrections, maintenance time and completed tasks. The 2.5 million could include versions, trials and copies. An agent reused by several people also needs controls for duplication, source changes and sensitive data access.
+
+The catalogue threshold should require an independent second user, permission tests and a maintenance owner. If only the creator can run it, keep it as an individual draft. If a colleague completes the task with quality and can review changes, retain it for the team. If an update breaks a source or broadens access, withdraw it until fixed. Evidence that could change the conclusion is a series measuring sustained reuse and task outcomes, not only creation and survey opinion. The agent count proves initial activity, not shared capability.
 
 ## What catalogue maintenance costs
 

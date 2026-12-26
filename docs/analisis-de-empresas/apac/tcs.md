@@ -4,7 +4,7 @@ seo_title: TCS · Qué miden los ingresos anualizados de IA
 description: TCS comunicó 3.100 millones de dólares en ingresos anualizados de IA en septiembre de 2026. Cómo leer esa cifra y comprobar el valor para el cliente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -86,6 +86,20 @@ El [estado consolidado de flujos a septiembre](https://www.tcs.com/content/dam/t
 Sumar la suscripción de acciones de la filial a esas compras confundiría la financiación interna con el destino final del dinero. La matriz puede aportar fondos en marzo y la filial pagar a un constructor en junio. Para estimar lo invertido físicamente en IA buscaría certificaciones de obra y equipos entregados por proyecto, conciliados con el estado consolidado y con el periodo en que se pagaron.
 
 En septiembre, [HyperVault anunció](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-hypervault-establish-large-scale-ai-data-center-campus-telangana) que había asegurado 264 acres de terreno en Hyderabad para un campus de hasta un gigavatio. En octubre la dirección explicó que planificaría la creación de capacidad a medida que llegaran contratos y estimó entre dieciocho y veinticuatro meses hasta el inicio de los ingresos. Un terreno disponible, una reserva de potencia y un cliente que ya paga ocupan momentos distintos de ese ciclo.
+
+## El tiempo entre entrega y aceptación
+
+El comunicado de TCS sitúa el ritmo anualizado de IA en USD 3.100 millones para el trimestre cerrado en septiembre, pero esa cifra no indica cuándo un entregable cruza los criterios de aceptación ni cuánto ingreso se reconoce en un periodo. [El resultado trimestral de TCS](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q2-fy-2027) comunica la tasa como métrica anualizada. Para evaluar conversión comercial, conviene seguir cada hito contractual desde la entrega de evidencia hasta la aceptación del cliente, sin convertir el ejemplo siguiente en un dato de TCS.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tcs/umbral-operativo.html", anim_shell="on") }}
+
+En una consultoría, un equipo puede terminar el trabajo técnico el lunes y enviar ese día el paquete de evidencias. El reloj operativo que propongo empieza en esa entrega y termina cuando el cliente acepta formalmente el hito según el contrato. No empieza con la firma ni termina con una demo interna. Así se identifica una fricción que el volumen de contratos o una tasa anualizada no muestra: documentación incompleta, responsable de aprobación ausente o criterio de aceptación discutido.
+
+El gráfico es un ejercicio hipotético para cien entregables de alcance comparable. Sin responsable de escalamiento, el camino habitual tarda catorce días y un expediente preparado con evidencia tarda nueve. Con dueño y lista de aceptación acordada, los caminos tardan cinco y cuatro días. Si además se revisan bloqueos a diario, tardan tres y dos. Son días calendario hipotéticos para dos métodos comparables, no resultados observados ni una explicación de los USD 3.100 millones de TCS.
+
+La decisión depende del umbral contractual. Si el cliente debe aprobar en diez días, catorce días señalan riesgo y obligan a asignar un responsable. Nueve días cruzan el umbral por poco, así que hay que auditar rechazos. Cinco y cuatro días permiten mantener el proceso con revisión de calidad. Tres y dos días pueden justificar automatizar el expediente si los rechazos no aumentan. Reducir días sin controlar rechazos solo desplaza el problema.
+
+Para usar esta medida en una cartera real, separaría fechas de entrega, aceptación, factura y cobro. Una aceptación rápida no demuestra por sí sola que el ingreso ya esté reconocido bajo la política contable, y una factura emitida no confirma el cobro. También pediría la proporción de hitos aceptados en primera revisión, los días con pausa atribuible al cliente y el valor contractual de cada cohorte. La tesis comercial ganaría fuerza si la repetición acelera aceptación sin elevar retrabajo y se reconcilia con ingresos reconocidos; se debilitaría si el ritmo anualizado crece mientras los hitos quedan pendientes.
 
 ## El incentivo que cambia al automatizar
 

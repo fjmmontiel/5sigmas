@@ -4,7 +4,7 @@ seo_title: Tencent · El anuncio que interrumpe el mejor minuto
 description: Cómo usa Tencent la IA para colocar anuncios y por qué el margen de un episodio depende también de cuántas personas vuelven a ver el siguiente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -136,6 +136,20 @@ Seguiría el margen por mil personas que inician el episodio, las que llegan al 
 Un segundo riesgo aparece cuando los dos grupos compiten por el mismo presupuesto publicitario. Si una versión consume por la mañana el dinero de la campaña mejor pagada, a la otra pueden quedarle anuncios de menor valor por la tarde. Compararía la distribución de presupuestos restantes a cada hora y repetiría el ensayo con campañas que acepten repartir el gasto entre dos grupos equivalentes desde el inicio.
 
 Dejaría además una parte de las series con la política editorial anterior durante toda la temporada. Así se puede investigar si un aumento del tiempo de visionado en una serie procede de episodios de otra producción que dejaron de verse. El editor que cobra por su propia serie puede ganar audiencia mientras la plataforma sigue vendiendo el mismo número de impresiones totales.
+
+## Campañas que pasan a revisión humana
+
+Tencent describió AIM+ como una solución que automatiza segmentación, pujas y emplazamiento, además de optimizar la creación del anuncio. [El informe trimestral presentado en Hong Kong](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1113/2025111300286.pdf#page=6) presenta esas funciones y dice que buscan mejorar el retorno de marketing, pero no separa el efecto de AIM+ sobre impresiones o retorno. Una prueba editorial útil empieza antes del lanzamiento: qué recomendaciones se aprueban directamente y cuáles se retienen para revisión.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tencent/umbral-operativo.html", anim_shell="on") }}
+
+El ejemplo del gráfico supone cien propuestas de campaña evaluadas con la misma política de marca, presupuesto y audiencia. Una propuesta puede aprobarse directamente o quedar en espera porque el equipo necesita verificar una afirmación, una imagen, una exclusión de audiencia o una puja inusual. Las barras cuentan campañas en cada estado. No cuentan impresiones, conversiones ni ventas, y no representan el desempeño de AIM+ en Tencent.
+
+En la primera configuración, el sistema solo sugiere cambios de puja y el editor revisa cada propuesta antes de publicarla. Supongamos que 64 pasan a aprobación directa y 36 quedan retenidas. En una segunda, el editor fija límites de audiencia y presupuesto, y el sistema puede completar el flujo dentro de esos límites: 82 se aprueban y 18 requieren revisión. En la tercera, se exige evidencia para afirmaciones sensibles y se retiene automáticamente cualquier pieza que no la incluya: 93 se aprueban y 7 esperan revisión. El aumento de aprobaciones no es automáticamente una mejora; el control decisivo es qué errores se dejaron pasar.
+
+Si el equipo solo puede revisar veinte campañas por ciclo, la primera política no cabe en la capacidad disponible porque 36 quedan pendientes. La segunda deja 18 revisiones y cabe con margen. La tercera consume menos revisión, pero solo sería elegible si una auditoría ciega confirma que las siete retenidas contienen los casos realmente dudosos y que las aprobadas no infringen reglas. Un umbral de seguridad debe prevalecer sobre el objetivo de velocidad.
+
+Para atribuir valor al sistema, mantendría fijo el inventario de ubicaciones, la carga publicitaria y la duración del experimento. Asignaría campañas comparables al flujo asistido o al flujo habitual y mediría aprobación, correcciones posteriores, quejas, conversión y retorno por presupuesto. El informe trimestral también menciona que el crecimiento de impresiones reflejó actividad de usuarios y carga publicitaria, así que ese crecimiento no identifica una contribución de AIM+. La tesis cambiaría si un ensayo controlado mostrara menos trabajo editorial y mejor retorno sin elevar errores ni degradar la experiencia de la audiencia.
 
 ## La audiencia que el anunciante ya tenía
 

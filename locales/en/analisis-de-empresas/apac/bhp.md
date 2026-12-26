@@ -4,7 +4,7 @@ seo_title: BHP · A hundred kilograms of copper that can vanish in an hour
 description: How BHP uses AI at its Chilean concentrators and why recovering more copper from each tonne can leave less metal at the end of a shift.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -135,6 +135,24 @@ Metallurgy would retain paired feed and output samples. Shift leads would log th
 I would ask the team to document sound rejections too. Someone may dismiss a recommendation after a maintenance call that has yet to reach the system. On shift review the supervisor should be able to add that notice to the record without rewriting what the model knew. If the reason recurs, connecting the maintenance log may be a better investment than training another version on the same incomplete data.
 
 At handover I would display the last outstanding recommendation, the blend it was calculated for and when it expires. Useful advice at ten to six may be stale by ten past. If the next operator discards it then, the record should show that the input expired. Labelling it a bad prediction would push the team to change a model because of a communication problem between shifts.
+
+## The next crew needs to know what changed
+
+BHP says operational signals at Escondida help generate grinding and flotation recommendations, and that the concentrator reported higher throughput and recovery alongside technology and processing changes. [BHP’s account describes that context](https://www.bhp.com/news/bhp-insights/2026/12/how-ai-is-transforming-copper-mining-in-chile), but does not isolate AI’s effect or publish a series for each recommendation.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bhp/umbral-operativo.html", anim_shell="on") }}
+
+A recommendation can arrive at the end of one shift and become a change affecting the next. If ore grade, configuration, intervention time and pending sample are not recorded, the next operator may attribute a delayed response to a different action. They may also repeat an adjustment that no longer applies when feed changes.
+
+The chart is a hypothetical batch of operating recommendations during a handover. The first bar counts recommendations received during the shift. The second counts those passed to the next crew with cause, action, owner and check defined. In one set of twelve recommendations, eight have a complete handover and four remain unverified. In another, seven of ten are complete. This count does not measure BHP performance or show that the actions improved recovery.
+
+The supervisor’s decision is whether to authorise an action that may change grinding or flotation, hold the current setting while waiting for evidence, or leave the case for diagnosis. A complete record reduces lost context but does not replace technical approval or process monitoring. A change should be linked to an operating variable and a signal that allows the intervention to be accepted or reversed.
+
+A handover format should include prior state, ore lot and feed grade, throughput, recommendation received, adjustment applied, start time, expected lab sample and stop condition. The next crew confirms whether it executed the action and what result followed. Recommendations not applied should retain the reason, because dismissal may be the right decision rather than a system failure.
+
+To evaluate the workflow, compare recommendations with complete handovers against those that lose context. Measure time to decision, reversals, downtime, recovery and throughput with equivalent ore units and periods. Samples take time to reach the lab, so analysis must attribute each result to the window that actually produced it. Do not mix a recovery value with alert counts or count a documented task as a metallurgical improvement.
+
+With eight of twelve cases complete, the supervisor can keep manual review for the four pending cases and trial the format before automating distribution. If only four of ten preserve evidence, pause expansion and fix the handover. If nine of ten remain traceable and the process confirms improvement without adverse effects, BHP can test the workflow on more shifts. Escondida’s data scale alone does not justify the change; the link between signal, adjustment and observed outcome must be verifiable.
 
 ## What Spence could reuse
 

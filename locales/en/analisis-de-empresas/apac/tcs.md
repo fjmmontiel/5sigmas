@@ -4,7 +4,7 @@ seo_title: TCS · What annualised AI revenue measures
 description: TCS reported 3.1 billion dollars in annualised AI revenue in September 2026. How to read that figure and test what the customer gains.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -69,6 +69,20 @@ The [September consolidated cash flow statement](https://www.tcs.com/content/dam
 Adding the subsidiary share subscription to those purchases would mix internal financing with the final use of cash. The parent can supply funds in March and the subsidiary pay a builder in June. To estimate physical AI spending I would seek certified construction progress and delivered equipment by project, reconciled with consolidated statements and payment dates.
 
 In September, [HyperVault announced](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-hypervault-establish-large-scale-ai-data-center-campus-telangana) it had secured 264 acres in Hyderabad for a campus of up to one gigawatt. In October management explained it would plan capacity additions as contracts arrived and estimated eighteen to twenty-four months before revenue began. Land availability, a power reservation and a paying tenant occupy different points in that cycle.
+
+## The time from delivery to acceptance
+
+TCS put its annualised AI revenue run rate at USD 3.1 billion for the quarter ended in September, but that figure does not show when a deliverable passes acceptance criteria or how much revenue is recognised in a period. [TCS’s quarterly results](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q2-fy-2027) report the run rate as an annualised measure. To examine commercial conversion, track each contractual milestone from evidence delivery to customer acceptance without treating the example below as TCS data.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tcs/umbral-operativo.html", anim_shell="on") }}
+
+In a consulting engagement, a team may finish the technical work on Monday and send its evidence pack that day. The operational clock proposed here starts with that delivery and ends when the customer formally accepts the milestone under the contract. It does not start at signature or stop at an internal demo. This exposes friction that contract volume or an annualised rate cannot show: incomplete documentation, an absent approver, or disputed acceptance criteria.
+
+The chart is a hypothetical exercise for one hundred comparable deliverables. Without an escalation owner, the usual path takes fourteen days and an evidence-prepared file takes nine. With an owner and an agreed acceptance checklist, the paths take five and four days. Adding a daily review of blocked items brings them to three and two. These are hypothetical calendar days for two comparable methods, not observed results or an explanation of TCS’s USD 3.1 billion figure.
+
+The decision turns on the contractual threshold. If the customer is expected to approve within ten days, fourteen days signal delay risk and call for an owner. Nine days clear the threshold narrowly, so rejections need auditing. Five and four days support keeping the process with quality review. Three and two days may justify automating evidence-pack assembly if quality rejections do not rise. Cutting elapsed time without tracking rejections would only move the problem downstream.
+
+For a real portfolio, I would separate delivery, acceptance, invoicing, and cash dates. Fast acceptance alone does not establish that revenue has been recognised under the accounting policy, and an issued invoice does not establish collection. I would also ask for first-pass acceptance, days paused at the customer’s end, and contract value by cohort. The commercial case would strengthen if repeat engagements speed acceptance without increasing rework and reconcile to recognised revenue. It would weaken if the annualised run rate grows while milestones remain unaccepted.
 
 ## How automation changes the incentive
 

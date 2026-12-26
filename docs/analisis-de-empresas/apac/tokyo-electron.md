@@ -4,7 +4,7 @@ seo_title: Tokyo Electron · Cuándo detener una cámara para limpiarla
 description: Tokyo Electron usa IA para estudiar los intervalos entre limpiezas. ¿Cuándo compensa mantener una cámara en marcha dos horas más?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -132,6 +132,24 @@ En diciembre de 2024 [Lam Research presentó Dextro](https://newsroom.lamresearc
 Ese detalle ofrece al comprador una prueba mejor que una carrera entre dos brazos. Pediría un mapa de defectos de las primeras obleas tras cada intervención y compararía la corona exterior con el centro. Un anillo de defectos que aparece justo al renovar el consumible justificaría revisar el asiento y la presión de montaje. Si se observa también tras una limpieza que conserva la pieza, buscaría otra causa antes de modificar el movimiento del robot.
 
 Las tareas que Lam describe en un equipo propio sirven para concretar lo que se pediría a TEL. La compatibilidad con una cámara distinta requiere demostrar el acceso a la pieza, el espacio para retirarla y el estado en que queda la máquina cuando se interrumpe la maniobra. Un comprador con varias marcas puede preferir dos útiles especializados si con ello reduce el tiempo que dedica a certificar cada cambio.
+
+## Un gemelo no conoce todas las configuraciones
+
+Tokyo Electron incluye mantenimiento robótico y gemelos digitales en su colaboración de IA con NVIDIA. La empresa señala que los gemelos pueden acelerar el entrenamiento de robots cuando el servicio debe funcionar sobre configuraciones distintas de una máquina. [El comunicado de TEL detalla la colaboración y sus objetivos](https://www.tel.com/news/topics/2026/20260716_001.html), pero no cuantifica cuántas configuraciones se han validado ni el tiempo de parada evitado.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/umbral-operativo.html", anim_shell="on") }}
+
+Cuando se abre un equipo, el robot debe llegar a la pieza correcta, evitar soportes y mangueras y respetar el orden de intervención. Un gemelo que refleja el diseño de referencia puede entrenar una trayectoria útil y aun así no representar una variante instalada en una fábrica. El riesgo es una ruta que parece segura en simulación y choca con el equipo real o deja una tarea incompleta.
+
+El gráfico plantea un plan hipotético de diez configuraciones de una misma familia de herramienta. La primera barra cuenta variantes que el servicio necesita cubrir. La segunda cuenta variantes cuya trayectoria robótica ha sido simulada, revisada por un técnico y confirmada en una máquina representativa. Si siete de diez están validadas, las otras tres deben permanecer en servicio manual o requerir una revisión local antes del despliegue. Los números no describen la cobertura actual de TEL.
+
+La decisión de puesta en marcha depende de la coincidencia entre el gemelo y el hardware. El equipo debe comprobar altura y posición de soportes, acceso al punto de servicio, envolvente del brazo, herramienta instalada y secuencia de permisos. Un cambio físico menor puede alterar la trayectoria. Si una variante no está en el catálogo, el sistema debe detectarla y pedir autorización, en lugar de extrapolar silenciosamente desde el diseño más parecido.
+
+Para validar cada configuración, registrar si la simulación completó la ruta, si el técnico confirmó el acceso y si el ciclo en equipo real terminó sin colisión, pausa de seguridad o paso omitido. Medir por separado la duración de mantenimiento, los minutos de preparación, intervenciones manuales y reincidencias. El denominador debe ser variantes de máquina en uso, no simulaciones creadas. Una prueba digital exitosa solo cuenta como cobertura cuando la versión de hardware y los puntos de referencia corresponden al equipo del cliente.
+
+Epsira también incluye análisis de intervalo entre limpiezas y troubleshooting. Esas aplicaciones no comparten la misma unidad de éxito: una puede cambiar la frecuencia de una parada programada y otra orientar un diagnóstico. No se debe sumar el tiempo de cada una como si fuera el mismo ahorro ni atribuirlo a mantenimiento robótico. TEL no publica una comparación antes y después por caso.
+
+Si el gemelo cubre siete de diez variantes, el responsable puede limitar el robot a esas siete y conservar revisión manual para el resto. Con nueve de diez, queda una configuración por aprobar antes de ampliar. Solo con diez de diez y sin incidentes críticos en el piloto tendría sentido valorar una cobertura completa de esa familia. La evaluación debe incluir exactitud de la ruta y disponibilidad, no solo una demostración que termine en simulación.
 
 ## Cómo repartir el riesgo de una limpieza aplazada
 

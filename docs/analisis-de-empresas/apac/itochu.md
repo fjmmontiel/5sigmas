@@ -4,7 +4,7 @@ seo_title: ITOCHU · El último saco decide la fecha de entrega
 description: ITOCHU compara plásticos, existencias y plazos con IA. Un pedido de cien sacos muestra qué debe verificar el vendedor antes de prometer una fecha.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -142,6 +142,24 @@ Dejaría a calidad la aprobación de equivalencias y al responsable comercial la
 Un cambio en la ficha puede afectar a una sola propiedad o a todo el producto. Si el fabricante corrige la dirección de la oficina, una revisión manual de todas las ofertas generará trabajo inútil. Si cambia el grado de inflamabilidad declarado, pediría identificar incluso las ofertas ya aceptadas que todavía están en tránsito. La gravedad del cambio determina hasta dónde debe llegar el aviso.
 
 Almacén, calidad y ventas deberían poder reconstruir la decisión sin repetir la búsqueda. Conservaría la copia de la ficha que se usó, el fragmento que justificó cada equivalencia, la respuesta de inventario y la confirmación de reserva. Para un cliente que negocia un precio especial, limitaría la consulta de esa condición al equipo autorizado. Un precedente técnico puede compartirse sin revelar el descuento que recibió otro comprador.
+
+## Una oferta que sigue siendo rentable
+
+ITOCHU presenta Plastics Material Finder como apoyo a vendedores que cruzan especificaciones, inventario de proveedores y coste con plazo y arancel. [La diapositiva del caso](https://www.itochu.co.jp/en/files/ITC251017_2_s_e.pdf#page=23) describe una propuesta rápida en reuniones, pero no cuantifica contratos ganados. La decisión comercial sigue dependiendo de que la oferta llegue a tiempo y conserve margen.
+
+{{ include_html("snippets/analisis-de-empresas/apac/itochu/umbral-operativo.html", anim_shell="on") }}
+
+Imagina una petición de 100 sacos de resina con tolerancias técnicas y fecha de entrega. Una recomendación solo sirve si el grado coincide, existe inventario reservado y el coste incluye flete, arancel y plazo. El gráfico compara el margen bruto de una oferta hipotética bajo tres decisiones. No son datos de ITOCHU ni una estimación del efecto del modelo. El denominador es el mismo pedido de 100 sacos.
+
+Con un margen de 18.000 yenes, la oferta cumple el mínimo comercial de 15.000 y puede enviarse al cliente después de validar ficha y stock. El vendedor conserva el desglose de precio y la fuente de disponibilidad. La aprobación no debe salir de una coincidencia semántica sola. Hay que comprobar unidad de venta, revisión de especificación y vigencia del inventario, ya que el almacén puede cambiar mientras se negocia.
+
+Si el margen baja a 12.000 yenes por un arancel o plazo mayor, la propuesta queda por debajo del umbral. El comercial puede pedir una alternativa de origen, negociar volumen o consultar a compras antes de cotizar. La utilidad del sistema consiste en hacer visible pronto el coste total y evitar comprometer una entrega que borra el margen, no en maximizar el número de propuestas enviadas.
+
+Con 4.000 yenes, el pedido deja poco colchón ante cambio de tipo de cambio, transporte o devolución. La decisión prudente es no confirmar automáticamente y pedir aprobación de margen o una segunda oferta. Si una recomendación omite el país de exportación, el arancel calculado será incorrecto. Esa excepción debe aparecer como dato faltante, no como una cifra segura generada por el sistema.
+
+Para medir el resultado real, registrar consulta, productos elegibles, cotización final, margen previsto y realizado, plazo prometido, entrega efectiva y contrato ganado o perdido. Comparar ofertas con complejidad parecida y separar disponibilidad al buscar de inventario reservado al confirmar. La presentación de ITOCHU no entrega conversiones, por lo que reducción de tiempo de respuesta no demuestra más negocio.
+
+La renovación del producto se justifica si reduce el tiempo hasta una cotización correcta sin erosionar margen ni elevar fallos de entrega. Si acelera solo la primera propuesta y obliga a rehacerla, el ahorro desaparece. El vendedor mantiene responsabilidad sobre la recomendación y valida los campos críticos. La automatización prepara opciones; la firma comercial compromete precio, calidad y fecha.
 
 ## La cuenta del comerciante
 

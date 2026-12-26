@@ -4,7 +4,7 @@ seo_title: SoftBank Group · ¿Quién volvió a usar los agentes del verano?
 description: SoftBank Corp. creó más de 2,5 millones de agentes en diez semanas. La encuesta posterior explica qué aprendió la plantilla y qué queda por medir.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -132,6 +132,20 @@ La [documentación de Microsoft Copilot Studio](https://learn.microsoft.com/en-u
 Supongamos que en cien consultas aparecen ochenta resoluciones, cincuenta confirmadas y treinta inferidas. Una revisión de los pedidos descubre que doce de las inferidas volvieron al teléfono para completar el mismo trámite. Si las otras sesenta y ocho se verifican, el coste por resolución para una factura de 80.000 yenes pasa de mil a unos 1.176 yenes. La diferencia procede de seguir al cliente cuando cambia de canal.
 
 Aplicaría el mismo criterio al informe de ventas. Pediría al equipo receptor que identificara la versión utilizada en la reunión y las celdas que tuvo que corregir. Si recibió el fichero y rehízo la hoja completa, dejaría constancia del envío y cargaría el tiempo de reparación al coste del servicio. El correo de confirmación automática seguiría sirviendo para comprobar la entrega técnica.
+
+## Una copia útil también necesita un segundo usuario
+
+SoftBank comunicó que sus empleados crearon más de 2,5 millones de agentes en diez semanas. La [nota corporativa](https://www.softbank.jp/en/sbnews/entry/20251217_01) también recoge 9.207 respuestas de encuesta sobre aprendizaje y posibles aplicaciones. Ninguna cifra demuestra que otro equipo pueda mantener un agente creado por un colega o usarlo con regularidad. La decisión de escalar un catálogo depende de que la configuración, fuentes y permisos sean comprensibles para alguien distinto del autor.
+
+{{ include_html("snippets/analisis-de-empresas/apac/softbank-group/umbral-operativo.html", anim_shell="on") }}
+
+La reutilización empieza cuando el creador documenta qué tarea resuelve, con qué fuentes y qué permisos necesita. Un equipo receptor comprueba que las instrucciones siguen vigentes, prueba casos normales y excepciones y designa a una persona que responderá por cambios. Si un agente depende de un archivo personal o de permisos que el nuevo usuario no tiene, se detiene antes de usarlo con datos reales. El catálogo debe conservar quién lo publicó, última revisión y forma de retirarlo.
+
+El gráfico es hipotético y compara usos por agente por semana del creador y de un colega durante tres condiciones. En la primera, el autor lo usa varias veces, pero nadie más lo prueba. En la segunda, un colega lo ejecuta tras una revisión guiada y registra errores. En la tercera, el nuevo equipo lo mantiene sin ayuda después de una actualización. La métrica no cuenta agentes creados, sino si el diseño se transfiere y se sostiene. Los valores no son datos de SoftBank ni de su encuesta.
+
+La evidencia pública confirma creación a gran escala y percepciones de participantes, pero no actividad recurrente o productividad. Para medir transferencia hacen falta agentes únicos activos, usos por semana, usuarios distintos por agente, fallos, correcciones, tiempo de mantenimiento y tarea terminada. Los 2,5 millones podrían incluir versiones, pruebas y copias. Un agente reutilizado por varias personas también exige controlar duplicación, cambio de fuentes y acceso a información sensible.
+
+El umbral para publicarlo en catálogo debería exigir un segundo usuario independiente, pruebas de permisos y un responsable de mantenimiento. Si solo el creador lo puede ejecutar, queda como borrador individual. Si el colega completa la tarea con calidad y puede revisar cambios, se mantiene para el equipo. Si una actualización rompe la fuente o amplía permisos, se retira hasta corregir. La conclusión cambiaría con una serie que midiera reutilización sostenida y resultados por tarea, no solo creación y opinión de encuesta. El número de agentes prueba actividad inicial, no capacidad compartida.
 
 ## Cuánto cuesta mantener el catálogo
 

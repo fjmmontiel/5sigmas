@@ -4,7 +4,7 @@ seo_title: Tencent · The ad that interrupts the best minute
 description: How Tencent uses AI to place ads and why the economics of an episode also depend on how many viewers come back to watch the next one.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -119,6 +119,20 @@ I would track margin per thousand people starting the episode, how many reached 
 A second risk arises when both groups compete for the same advertising budget. If one version spends the best-paying campaign’s money in the morning, the other could be left with lower-value ads in the afternoon. I would compare remaining budgets hour by hour and repeat the trial with campaigns willing to split spending between equivalent groups from the start.
 
 I would also keep some series under the old editorial policy for the whole season. That would help reveal whether extra watch time on one show came from unwatched episodes of another production. A publisher paid for its own series can gain audience while the platform sells the same number of impressions overall.
+
+## Campaigns sent to human review
+
+Tencent described AIM+ as a solution that automates targeting, bidding and placement, while also optimising ad creation. [The quarterly report filed in Hong Kong](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1113/2025111300286.pdf#page=6) describes those functions and says they aim to improve marketing return, but it does not isolate AIM+’s effect on impressions or return. A useful publisher test starts before launch: which recommendations are approved directly and which are held for review?
+
+{{ include_html("snippets/analisis-de-empresas/apac/tencent/umbral-operativo.html", anim_shell="on") }}
+
+The chart assumes one hundred campaign proposals assessed under the same brand policy, budget and audience. A proposal can be approved directly or held because a reviewer must check a claim, image, audience exclusion or unusual bid. The bars count campaigns in each status. They do not count impressions, conversions or sales, and they do not represent AIM+ performance at Tencent.
+
+In the first setup, the system only suggests bid changes and an editor reviews every proposal before publication. Assume 64 move to direct approval and 36 are held. In the second, the editor sets audience and budget limits, and the system may complete the workflow within those limits: 82 are approved and 18 need review. In the third, sensitive claims require evidence and any creative without it is held automatically: 93 are approved and 7 wait for review. More approvals are not automatically an improvement; the decisive control is which errors escaped.
+
+If a team can review only twenty campaigns per cycle, the first policy exceeds capacity because 36 remain pending. The second leaves 18 for review and fits with room to spare. The third uses less review time, but it is suitable only if a blind audit confirms that the seven held items contain the genuinely doubtful cases and that approved campaigns do not breach policy. A safety threshold must take precedence over speed.
+
+To attribute value to the system, I would hold placement inventory, ad load and experiment duration constant. Comparable campaigns would be assigned to assisted and usual workflows, then measured for approval, later corrections, complaints, conversion and return per budget. The quarterly report also says impression growth reflected user activity and advertising load, so that growth does not identify an AIM+ contribution. The thesis would change if a controlled trial showed less editorial work and better returns without more errors or a worse audience experience.
 
 ## The audience the advertiser already had
 
