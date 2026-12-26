@@ -8,42 +8,31 @@ hide:
   - footer
 ---
 
-<div class="s5-landing">
+<div class="s5-landing lp-index">
 
-<section class="s5-page-intro">
-  <div class="s5-eyebrow">Construir</div>
+<header class="lp-hero">
   <h1>Sistemas reales. Decisiones explícitas.</h1>
-  <p>Notas técnicas sobre arquitectura, estado, latencia, evaluación y operación. Cada pieza parte de un problema concreto, hace explícitas sus decisiones y termina con sus límites.</p>
-</section>
+  <p>Notas de ingeniería sobre agentes en producción. Elige el problema que quieres resolver.</p>
+</header>
 
-<section class="s5-section">
-  <div class="s5-section-head"><h2>Publicado</h2></div>
-  <div class="s5-note-feature">
-    <div>
-      <div class="s5-eyebrow">Nota 01</div>
-      <h2>Agente reactivo, proactivo y tool calls</h2>
-      <p>Cómo separar el contrato visible con el usuario, la ejecución interna y el cierre diferido sin convertir el historial conversacional en la base de datos del runtime.</p>
-      <a class="s5-text-link" href="/articulos-tecnicos/proactive-reactive-agent-and-tool-calls/">Leer la nota técnica →</a>
-    </div>
-    <div class="s5-note-feature__meta">Contrato conversacional<br />Estado interno<br />Ejecución asíncrona<br />Follow-up</div>
-  </div>
-  <div class="s5-note-feature">
-    <div>
-      <div class="s5-eyebrow">Nota 02</div>
-      <h2>Agentes reactivos y proactivos en voz</h2>
-      <p>Cómo coordinar actividad acústica, generación, playback y tools duraderas para aceptar trabajo sin bloquear y volver con un único cierre cuando sea seguro hablar.</p>
-      <a class="s5-text-link" href="/articulos-tecnicos/reactive-proactive-voice-agents/">Leer la nota técnica →</a>
-    </div>
-    <div class="s5-note-feature__meta">Voice runtime<br />Barge-in<br />ActivityGate<br />Tools asíncronas</div>
-  </div>
-  <div class="s5-note-feature">
-    <div>
-      <div class="s5-eyebrow">Nota 03</div>
-      <h2>Tres arquitecturas para agentes de voz</h2>
-      <p>Una comparación operativa entre full cascade, half cascade y speech-to-speech, con foco en prosodia, latencia, tools, control y full-duplex.</p>
-      <a class="s5-text-link" href="/articulos-tecnicos/voice-agent-architectures/">Leer la nota técnica →</a>
-    </div>
-    <div class="s5-note-feature__meta">Full cascade<br />Half cascade<br />Speech-to-speech<br />Arquitectura híbrida</div>
+<section class="lp-group" aria-labelledby="publicado">
+  <h2 id="publicado">Publicado</h2>
+  <div class="lp-directory">
+    <a class="lp-tile" href="/articulos-tecnicos/proactive-reactive-agent-and-tool-calls/">
+      <svg viewBox="0 0 200 96" aria-hidden="true"><use href="/assets/learning-paths.svg#async"></use></svg>
+      <span class="lp-label"><strong>Agente reactivo, proactivo y tool calls</strong><span>¿Cómo responder ahora si una herramienta tarda minutos?</span></span>
+      <span class="lp-detail">Separa el mensaje al usuario del estado de la tarea para poder confirmar el resultado una sola vez.</span>
+    </a>
+    <a class="lp-tile" href="/articulos-tecnicos/reactive-proactive-voice-agents/">
+      <svg viewBox="0 0 200 96" aria-hidden="true"><use href="/assets/learning-paths.svg#voice"></use></svg>
+      <span class="lp-label"><strong>Agentes reactivos y proactivos en voz</strong><span>¿En qué momento puede hablar el agente sin interrumpir?</span></span>
+      <span class="lp-detail">Coordina el micrófono, la reproducción y las tareas en segundo plano para detectar cuándo retomar el turno.</span>
+    </a>
+    <a class="lp-tile" href="/articulos-tecnicos/voice-agent-architectures/">
+      <svg viewBox="0 0 200 96" aria-hidden="true"><use href="/assets/learning-paths.svg#speech"></use></svg>
+      <span class="lp-label"><strong>Tres arquitecturas para agentes de voz</strong><span>¿En qué paso se pierde el tono de voz?</span></span>
+      <span class="lp-detail">Compara la latencia y la entonación al pasar por texto, procesar audio o responder directamente con voz.</span>
+    </a>
   </div>
 </section>
 

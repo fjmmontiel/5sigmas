@@ -32,11 +32,43 @@ def check_lessons(site, locale):
     return count
 
 
+def check_paths(site, locale, hub):
+    base = site / locale
+    sprite = '/' + locale + 'assets/learning-paths.svg'
+    icons = BeautifulSoup((site / sprite[1:]).read_text(), 'xml')
+    def check_icons(doc, count):
+        images = doc.select('.lp-map use, .lp-directory use')
+        assert len(images) == count
+        for image in images:
+            source, symbol = image['href'].split('#')
+            assert source == sprite and icons.find('symbol', id=symbol), image
+
+    for directory, count in [('temas', 18), ('articulos-tecnicos', 3)]:
+        doc = BeautifulSoup((base / directory / 'index.html').read_text(), 'lxml')
+        check_icons(doc, count)
+        for link in doc.select('.lp-tile'):
+            url = link['href']
+            assert url.startswith('/' + locale + directory + '/') and (site / url[1:] / 'index.html').is_file(), url
+        for jump in doc.select('.lp-jump a'):
+            assert doc.find(id=jump['href'][1:]), jump
+
+    curriculum = Path(__file__).resolve().parents[1] / 'hooks' / 'series_curriculum.json'
+    for slug, series in json.loads(curriculum.read_text()).get('series', {}).items():
+        if 'roadmap' not in series:
+            continue
+        path = base / 'series' / slug / '00_presentacion_serie' / 'index.html'
+        intro = BeautifulSoup(path.read_text(), 'lxml')
+        check_icons(intro, 3)
+        expected = [item['data-sx-chapter-url'] for item in hub.select(f'#serie-{slug} [data-sx-chapter-url]')]
+        assert expected and [link['href'] for link in intro.select('.lp-links a')] == expected, path
+
+
 def check(site: Path, output: Path):
     results=[]
     for locale in ('','en/'):
         prefix='/'+locale
         hub=BeautifulSoup((site/locale/'series/index.html').read_text(),'lxml')
+        check_paths(site, locale, hub)
         cards=hub.select('[data-sx-card]');details=hub.select('[data-sx-detail]');chapters=hub.select('[data-sx-chapter-url]')
         assert len(cards)==14 and len(details)==14 and len(chapters)==81
         assert len(hub.select('[data-sx-card] .sx-card-poster'))==14

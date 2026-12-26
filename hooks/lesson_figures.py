@@ -6,6 +6,7 @@ from pathlib import Path
 
 FIGURES = json.loads(Path(__file__).with_suffix('.json').read_text(encoding='utf-8'))
 ICONS = {
+    'chip': 'M5 5h14v14H5zM9 9h6v6H9zM8 2v3m8-3v3M8 19v3m8-3v3M2 8h3m-3 8h3m14-8h3m-3 8h3',
     'wave': 'M2 10v4m4-8v12M10 3v18m4-14v10m4-12v14m4-9v4',
     'ear': 'M5 10a7 7 0 1 1 13 4c-3 3-2 7-7 7a4 4 0 0 1-4-4M9 10a3 3 0 1 1 5 2l-2 3',
     'send': 'M2 10 22 3l-7 19-4-8-9-4Zm9 4L22 3',
@@ -88,8 +89,14 @@ def add_figures(html, src, english, include_html):
         anchor = spec['after']
         # Reading time starts with a clock inside a blockquote. It is normalised
         # later by direct_reader_navigation and must stay a separate block.
-        pattern = (r'^<p>(?!⏱).*?</p>' if anchor == 'intro' else
-                   rf'^<h[23] id="{re.escape(anchor[locale])}">.*?</h[23]>')
+        if anchor == 'intro':
+            pattern = r'^<p>(?!⏱).*?</p>'
+        elif isinstance(anchor, dict):
+            # Long sections can change topic without a new heading.
+            prefix = re.escape(anchor['paragraph'][locale])
+            pattern = rf'^<p>(?:<strong>)?{prefix}.*?</p>'
+        else:
+            pattern = rf'^<h[23] id="{re.escape(anchor[locale])}">.*?</h[23]>'
         match = re.search(pattern, html, re.M | re.S)
         if not match:
             raise ValueError(f'Missing figure anchor on {src}: {anchor}')

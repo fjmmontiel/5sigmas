@@ -580,6 +580,67 @@
             ]
           }
         }
+      ],
+      "roadmap": [
+        {
+          "art": "agent",
+          "title": {
+            "es": "De petición a acción",
+            "en": "From request to action"
+          },
+          "example": {
+            "es": "«Reserva una mesa» exige consultar disponibilidad antes de confirmar.",
+            "en": "“Book a table” requires checking availability before confirming."
+          },
+          "chapters": [
+            {
+              "es": "Cuándo usar un agente",
+              "en": "When to use an agent"
+            },
+            {
+              "es": "Cómo actúa",
+              "en": "How it acts"
+            }
+          ]
+        },
+        {
+          "art": "guard",
+          "title": {
+            "es": "Verificar el permiso",
+            "en": "Check permission"
+          },
+          "example": {
+            "es": "El agente puede consultar horarios. ¿Puede aceptar un cargo?",
+            "en": "The agent can check opening hours. Can it accept a charge?"
+          },
+          "chapters": [
+            {
+              "es": "Evaluación",
+              "en": "Evaluation"
+            },
+            {
+              "es": "Seguridad",
+              "en": "Safety"
+            }
+          ]
+        },
+        {
+          "art": "async",
+          "title": {
+            "es": "Comprobar el resultado",
+            "en": "Verify the outcome"
+          },
+          "example": {
+            "es": "Si se pierde la confirmación, comprueba la reserva antes de repetirla.",
+            "en": "If confirmation goes missing, check the booking before retrying."
+          },
+          "chapters": [
+            {
+              "es": "Paso a producción",
+              "en": "Going live"
+            }
+          ]
+        }
       ]
     },
     "agentes-voz-tiempo-real": {
@@ -2326,7 +2387,64 @@
       "why": {
         "es": "Continúa con una serie conectada con lo que acabas de aprender.",
         "en": "Continue with a series connected to what you just learned."
-      }
+      },
+      "roadmap": [
+        {
+          "art": "choices",
+          "title": {
+            "es": "Reconocer",
+            "en": "Recognise"
+          },
+          "example": {
+            "es": "Un filtro decide si un correo es spam.",
+            "en": "A filter decides whether an email is spam."
+          },
+          "chapters": [
+            {
+              "es": "Tipos de IA",
+              "en": "Types of AI"
+            }
+          ]
+        },
+        {
+          "art": "tokens",
+          "title": {
+            "es": "Crear",
+            "en": "Create"
+          },
+          "example": {
+            "es": "Un modelo redacta una respuesta token a token.",
+            "en": "A model drafts a reply one token at a time."
+          },
+          "chapters": [
+            {
+              "es": "Generación",
+              "en": "Generation"
+            },
+            {
+              "es": "Clasificar o generar",
+              "en": "Classify or generate"
+            }
+          ]
+        },
+        {
+          "art": "evaluate",
+          "title": {
+            "es": "Generalizar",
+            "en": "Generalise"
+          },
+          "example": {
+            "es": "¿Sabría ese modelo resolver una tarea que nunca ha visto?",
+            "en": "Could the model solve a task it has never seen?"
+          },
+          "chapters": [
+            {
+              "es": "Qué exige la AGI",
+              "en": "What AGI requires"
+            }
+          ]
+        }
+      ]
     },
     "from-cave-to-agi": {
       "lessons": [],
@@ -2341,7 +2459,68 @@
       "why": {
         "es": "Continúa con una serie conectada con lo que acabas de aprender.",
         "en": "Continue with a series connected to what you just learned."
-      }
+      },
+      "roadmap": [
+        {
+          "art": "mechanise",
+          "title": {
+            "es": "Del símbolo a la regla",
+            "en": "From symbol to rule"
+          },
+          "example": {
+            "es": "Anotar una cantidad permite que una máquina opere con ella.",
+            "en": "Writing down a quantity lets a machine operate on it."
+          },
+          "chapters": [
+            {
+              "es": "Representar",
+              "en": "Represent"
+            },
+            {
+              "es": "Mecanizar",
+              "en": "Mechanise"
+            }
+          ]
+        },
+        {
+          "art": "learn",
+          "title": {
+            "es": "De la regla al ejemplo",
+            "en": "From rule to example"
+          },
+          "example": {
+            "es": "Con ejemplos etiquetados, un modelo aprende dónde separar dos grupos.",
+            "en": "A model learns where to separate two groups from labelled examples."
+          },
+          "chapters": [
+            {
+              "es": "Aprender",
+              "en": "Learn"
+            },
+            {
+              "es": "Escalar",
+              "en": "Scale"
+            }
+          ]
+        },
+        {
+          "art": "paths",
+          "title": {
+            "es": "De predecir a explorar",
+            "en": "From prediction to search"
+          },
+          "example": {
+            "es": "Si una ruta falla, ¿cómo encuentra otra y recuerda lo aprendido?",
+            "en": "When one route fails, how can the system find another and remember what worked?"
+          },
+          "chapters": [
+            {
+              "es": "Búsqueda y memoria",
+              "en": "Search and memory"
+            }
+          ]
+        }
+      ]
     },
     "multimodalidad-iag": {
       "lessons": [],
@@ -2356,7 +2535,68 @@
       "why": {
         "es": "Continúa con una serie conectada con lo que acabas de aprender.",
         "en": "Continue with a series connected to what you just learned."
-      }
+      },
+      "roadmap": [
+        {
+          "art": "pictures",
+          "title": {
+            "es": "Conservar la señal",
+            "en": "Preserve the signal"
+          },
+          "example": {
+            "es": "En una foto, «a la izquierda» depende de la posición de cada objeto.",
+            "en": "In a photo, “on the left” depends on where each object sits."
+          },
+          "chapters": [
+            {
+              "es": "Qué se pierde",
+              "en": "What gets lost"
+            }
+          ]
+        },
+        {
+          "art": "fusion",
+          "title": {
+            "es": "Conectar las pistas",
+            "en": "Connect the clues"
+          },
+          "example": {
+            "es": "Relaciona las palabras con la zona de la imagen a la que apuntan.",
+            "en": "Match the words to the region of the image they describe."
+          },
+          "chapters": [
+            {
+              "es": "Alineamiento",
+              "en": "Alignment"
+            },
+            {
+              "es": "Arquitecturas",
+              "en": "Architectures"
+            }
+          ]
+        },
+        {
+          "art": "evaluate",
+          "title": {
+            "es": "Ponerlo a prueba",
+            "en": "Test the match"
+          },
+          "example": {
+            "es": "Intercambia dos objetos. ¿Cambia la respuesta cuando cambia la escena?",
+            "en": "Swap two objects. Does the answer change with the scene?"
+          },
+          "chapters": [
+            {
+              "es": "Evaluación",
+              "en": "Evaluation"
+            },
+            {
+              "es": "Riesgos",
+              "en": "Risks"
+            }
+          ]
+        }
+      ]
     },
     "modelos-razonadores": {
       "lessons": [],
@@ -2371,7 +2611,68 @@
       "why": {
         "es": "Continúa con una serie conectada con lo que acabas de aprender.",
         "en": "Continue with a series connected to what you just learned."
-      }
+      },
+      "roadmap": [
+        {
+          "art": "chain",
+          "title": {
+            "es": "Deducir",
+            "en": "Deduce"
+          },
+          "example": {
+            "es": "Si A llegó antes que B y B antes que C, ¿quién llegó primero?",
+            "en": "A arrived before B and B before C. Who arrived first?"
+          },
+          "chapters": [
+            {
+              "es": "Qué es razonar",
+              "en": "What reasoning means"
+            },
+            {
+              "es": "Detectar fallos",
+              "en": "Spot failures"
+            }
+          ]
+        },
+        {
+          "art": "paths",
+          "title": {
+            "es": "Explorar alternativas",
+            "en": "Explore alternatives"
+          },
+          "example": {
+            "es": "Probar varias soluciones ayuda si puedes descartar las incorrectas.",
+            "en": "Trying several solutions helps if you can rule out the wrong ones."
+          },
+          "chapters": [
+            {
+              "es": "Cálculo al responder",
+              "en": "Test-time compute"
+            }
+          ]
+        },
+        {
+          "art": "time",
+          "title": {
+            "es": "Decidir cuándo parar",
+            "en": "Decide when to stop"
+          },
+          "example": {
+            "es": "¿Compensa esperar otro segundo para comprobar la respuesta?",
+            "en": "Is checking the answer worth another second of waiting?"
+          },
+          "chapters": [
+            {
+              "es": "Latencia",
+              "en": "Latency"
+            },
+            {
+              "es": "Riesgos y coste",
+              "en": "Risk and cost"
+            }
+          ]
+        }
+      ]
     },
     "ia-pib-bienestar-energia": {
       "lessons": [],
@@ -2386,7 +2687,64 @@
       "why": {
         "es": "Continúa con una serie conectada con lo que acabas de aprender.",
         "en": "Continue with a series connected to what you just learned."
-      }
+      },
+      "roadmap": [
+        {
+          "art": "power",
+          "title": {
+            "es": "Seguir la electricidad",
+            "en": "Follow the electricity"
+          },
+          "example": {
+            "es": "De la red al chip, ¿qué trabajo permite hacer cada unidad de energía?",
+            "en": "From grid to chip, what work does each unit of energy enable?"
+          },
+          "chapters": [
+            {
+              "es": "Servicios y bienestar",
+              "en": "Services and welfare"
+            },
+            {
+              "es": "Consumo de la IA",
+              "en": "AI energy use"
+            }
+          ]
+        },
+        {
+          "art": "benefit",
+          "title": {
+            "es": "Separar dos medidas",
+            "en": "Separate two measures"
+          },
+          "example": {
+            "es": "Una consulta más rápida puede ahorrar tiempo sin elevar el PIB en la misma proporción.",
+            "en": "A faster consultation can save time without raising GDP by the same proportion."
+          },
+          "chapters": [
+            {
+              "es": "PIB y bienestar",
+              "en": "GDP and welfare"
+            }
+          ]
+        },
+        {
+          "art": "evidence",
+          "title": {
+            "es": "Buscar el efecto",
+            "en": "Look for the effect"
+          },
+          "example": {
+            "es": "Compara producción por hora antes y después, y con un grupo similar sin IA.",
+            "en": "Compare output per hour before and after adoption and with a similar group without AI."
+          },
+          "chapters": [
+            {
+              "es": "Evidencia económica",
+              "en": "Economic evidence"
+            }
+          ]
+        }
+      ]
     },
     "datacenters-espacio": {
       "lessons": [],
