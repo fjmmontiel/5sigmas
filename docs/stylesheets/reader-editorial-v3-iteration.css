@@ -225,6 +225,14 @@ body:has(.s5-reader-shell) .sm-wrap .sm-dot {
   line-height: 1.5;
 }
 
+/* Company scenarios: let each option and step keep its longest word intact. */
+[data-demo]:has(> .via.segunda) > fieldset > label,
+[data-demo]:has(> .via.segunda) > .flujo > li {
+  min-width: min-content;
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+
 /* Company names and technical terms must fit the narrowest reading column. */
 @media (max-width: 425px) {
   .md-main__inner .md-content__inner.md-typeset > .s5-company-time + h1 {
