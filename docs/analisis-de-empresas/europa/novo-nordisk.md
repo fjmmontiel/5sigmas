@@ -4,7 +4,7 @@ seo_title: Novo Nordisk · Medir la IA después de la revisión
 description: Una farmacéutica que también tiene que fabricar a escala · Investigación · De pedir un análisis a revisar una respuesta
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: novo-nordisk-video.mp4
@@ -91,6 +91,20 @@ La palabra prototipo delimita lo que sabemos. Se demostró que era posible conec
 Una imagen puede resultar difícil de interpretar por motivos ajenos al número real de elementos. El propio caso menciona obstrucciones que el equipo puede revisar. Para el análisis empresarial importa la proporción de comprobaciones que necesita atención adicional. Una herramienta que acierta en la mayoría de los casos puede ser poco rentable si las excepciones consumen mucho tiempo o si cada resultado exige una revisión completa. La tasa de acierto, aislada del coste de los errores y de la frecuencia de uso, ofrece una visión incompleta.
 
 La alternativa tampoco es necesariamente conservar para siempre el proceso manual original. Una mejora de presentación, un registro digital o una reorganización del trabajo puede reducir parte del esfuerzo sin introducir un modelo. La comparación debe enfrentar opciones disponibles para el mismo volumen y con el mismo nivel de calidad exigido. Si el registro digital obtiene casi todo el beneficio, la inversión adicional en visión necesitará una justificación propia.
+
+## La mano que tapa una esquina de la caja
+
+Una mano entra en el encuadre y tapa parte de una caja de cartuchos. ¿Hay que abrir la caja, repetir la imagen o aceptar el recuento? [AWS describe ese fallo](https://aws.amazon.com/solutions/case-studies/novo-nordisk-case-study/) en su relato del prototipo de seis semanas con Novo Nordisk. La imagen permite investigar por qué dos recuentos difieren. Para saber lo que cuesta resolver la discrepancia habría que seguir la caja hasta que el equipo la dé por comprobada.
+
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/umbral-operativo.html", anim_shell="on") }}
+
+Imaginemos que el sistema y la persona encargada de contar coinciden en 95 de 100 cajas. Las otras cinco provocan una segunda comprobación. En una de ellas el encuadre corta la última fila. Basta con volver a fotografiarla para despejar la duda. Otra caja muestra todos los cartuchos y los dos recuentos siguen siendo distintos. Las dos excepciones pesan lo mismo en el gráfico y consumen tiempos muy diferentes.
+
+Hay otro riesgo en las 95 coincidencias. Si la persona y el sistema miran la misma imagen, la mano puede ocultar un cartucho a ambos. Una comprobación independiente de una muestra de cajas, incluidas las aceptadas a la primera, permitiría medir cuántos errores quedan ocultos. Conviene registrar por separado los cartuchos que faltan y los que se cuentan dos veces. Ambos fallos pueden compensarse en el total.
+
+Para comparar el proceso anterior con el asistido, seguiría cajas de formatos y turnos equivalentes. Contaría los minutos de trabajo hasta cerrar cien cajas verificadas, incluidas las nuevas fotografías y la resolución de discrepancias. Mediría también el tiempo de espera del último grupo de cajas. Una cola de excepciones al cierre del turno puede retrasar la salida aunque baje el tiempo medio por imagen.
+
+La decisión de extender el sistema dependería de que el coste por caja comprobada disminuya sin aumentar los errores que llegan al siguiente paso. Si la mejora desaparece al incluir la segunda revisión, la imagen aún puede tener valor como registro de una incidencia. Ese valor exige otra prueba, como el tiempo que tarda el equipo en reconstruir qué ocurrió.
 
 ## Un ejemplo de coste que cambia con las excepciones
 

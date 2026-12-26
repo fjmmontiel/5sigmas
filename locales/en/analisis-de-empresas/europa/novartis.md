@@ -5,7 +5,7 @@ description: "How Novartis uses clinical trial data to plan studies, anticipate 
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -120,6 +120,20 @@ An evaluation can compare alternatives for the same budget. Spending on more tim
 For an investment committee, expansion could follow evidence from a sufficiently representative portfolio over a defined period. Review should include exceptions, maintenance costs and outcomes from projects that did not finish. If quality conditions are not met, estimated savings lose their value as a justification. If those conditions are met and the incremental balance remains positive under conservative monthly costs, there is evidence to consider expansion. The decision can be revisited as contracts, volumes or data change.
 
 A software renewal decision needs a sufficient observation window. A quarter with few milestones may show implementation costs before benefits mature. A very long window can mix tool versions and changes in working rules. The team should set an evaluation period, retain version records and review outcomes at each renewal. Expansion can stop if cost per useful decision rises or alerts cease to provide lead time. Contract exit terms and the ability to retain records reduce the cost of changing providers.
+
+## The alert that enables action
+
+Novartis says it uses AI to simulate scenarios, support site selection and identify risks during clinical studies. Its [description of these uses](https://www.novartis.com/stories/smarter-decisions-scale-how-novartis-using-ai-advance-rd) documents the stated workflow, but publishes neither the number of studies nor the time or cost changed. A useful test measures whether a signal arrives early enough for the team to change a decision.
+
+{{ include_html("snippets/analisis-de-empresas/europa/novartis/umbral-operativo.html", anim_shell="on") }}
+
+A site risk may involve delayed activation, enrollment below plan or data requiring correction. An alert alone does not demonstrate help. The team must specify which action follows, who reviews it and within what time. If it arrives after a visit or recruitment window has passed, it has no operational value even if the model scored risk correctly.
+
+The example compares actionable alerts among 100 hypothetical signals. At 20% precision, 20 alerts would be confirmed. At 40%, 40. At 60%, 60. These are teaching scenarios, not Novartis results. The selection represents the share of alerts the team verifies as real risk before acting. False positives matter because they consume operations time and can distract from other sites.
+
+To validate, freeze the prediction date, define the risk event and horizon, and compare with an existing rule. Record alerts per site, independent confirmation, time to intervention, later enrollment and verification effort. Compare sites with similar phase, country and capacity. A retrospective review may identify missed signals but cannot prove that intervention would have changed the outcome.
+
+Quality also depends on calibration. If sites scored at 30% risk experience delay at a similar rate, the score may support prioritization. If performance shifts by region or phase, recalibration is needed before general use. The article provides no such validation or counterfactual. The value thesis would change if a prospective evaluation reduced delays or workload without raising false alerts or intervention costs. An alert should be counted as useful only when a named team member can take a documented action before the event becomes irreversible. Keep this operational definition fixed across study phases and regions.
 
 ## What to compare before scaling up
 

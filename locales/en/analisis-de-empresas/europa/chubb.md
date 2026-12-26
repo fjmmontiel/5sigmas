@@ -4,7 +4,7 @@ seo_title: Chubb and AI · The cost of getting cover wrong
 description: How ChubbLLM recommends coverage, what the combined ratio tells us and how a missed exclusion can absorb the savings from automated underwriting.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -107,6 +107,24 @@ As a reference for organising the review, [Lloyd’s discusses contract certaint
 In the United States the [NAIC overview of AI uses](https://content.naic.org/insurance-topics/artificial-intelligence) and its [model bulletin for insurers](https://content.naic.org/sites/default/files/cmte-h-big-data-artificial-intelligence-wg-ai-model-bulletin.pdf.pdf#page=5) raise another question. How does an insurer know that an application behaves as expected in decisions affecting customers? I would use those references to help assess the system. Interpreting a particular policy still requires the actual file and the framework applicable in that market.
 
 I would draw a second sample of requests that never resulted in an amendment. Some will contain an explicit refusal. Others will have been replaced by a different proposal. I am particularly interested in requests with no identifiable response. In a review starting from endorsements issued, each of those messages would have zero chance of selection and the apparent rate of omissions could be artificially low.
+
+## Recommendations that need correction
+
+Chubb describes ChubbLLM as recommending risk selection, pricing and coverage while the underwriter makes the decision. The announcement does not quantify how many recommendations need correction before an offer is issued. [Chubb, December 2026 investor presentation](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=17)
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/umbral-operativo.html", anim_shell="on") }}
+
+A coverage recommendation looks useful when it arrives quickly and fits the submitted risk. In a commercial application, though, accepting a recommendation does not prove that the issued policy describes the exposure well. An underwriter may still need to correct a limit, deductible or condition before quoting. The operational question is how many recommendations reach an offer without a material correction.
+
+Chubb’s investor presentation describes ChubbLLM as a digital twin of expert work. AI recommends at speed while the underwriter decides and acts. Its underwriting diagram places data enrichment and recommendations on risk selection, pricing and coverage between submission and quote. The deck also places introduction in 2026 and a wider rollout in 2027. It confirms the stated function and human role, not accuracy or results by policy. [Chubb December 2026 investor presentation, slides 15–16](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=17).
+
+The chart sets out a teaching control for one hundred offers in a comparable portfolio. It assumes the prior process requires a material correction to eighteen recommendations per hundred. In two illustrative cases, a better-supported review reduces corrections to twelve or six. These are assumptions, not Chubb data. The result depends on the number of files with a mismatch between the customer’s exposure and suggested terms. Cosmetic edits and stylistic disagreements do not count.
+
+The cost of a missed correction can surface at different times. An ambiguous condition may produce an offer that a broker interprets differently, a policy that fails to reflect the risk, or a dispute when a claim arrives. Fewer corrections before a quote may speed up the response, but a lower rate does not guarantee that the contract protects the exposure correctly. The denominator should therefore include every reviewed offer, with “material” defined before comparing versions.
+
+A sound evaluation would match files by product, size, complexity and channel. A second underwriter, unaware of which version produced the recommendation, would classify whether a change was necessary and whether the final offer matches the documented risk. Later corrections and claims should be followed as the portfolio matures. The rate per hundred offers tests quality near the decision. Claim cost and severity require a longer window.
+
+The thesis would strengthen if material corrections fall and a blind audit finds no increase in missing conditions, late amendments or contested claims. If improvement comes from relabelling a correction as minor or accepting terms without verifying the risk, a fast recommendation creates no value. The presentation describes a supervised architecture. The file and its outcome remain the evidence to establish.
 
 ## How to find mistakes that get approved
 

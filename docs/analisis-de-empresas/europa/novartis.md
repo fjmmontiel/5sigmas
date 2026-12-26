@@ -4,7 +4,7 @@ seo_title: "Novartis · Anticipar qué puede retrasar un ensayo"
 description: "Cómo usa Novartis los datos de ensayos clínicos para preparar un estudio, anticipar retrasos y decidir qué alertas investigar."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: novartis-video.mp4
@@ -137,6 +137,20 @@ Una evaluación puede comparar el valor de distintas alternativas para el mismo 
 Para un comité de inversión, una decisión razonable sería ampliar el uso solo después de comprobar el efecto en una cartera suficientemente representativa y durante un periodo definido. La revisión debería incluir excepciones, costes de mantenimiento y resultados de proyectos que no terminaron. Si las condiciones de calidad no se cumplen, el ahorro estimado pierde validez como justificación. Si se cumplen y el saldo incremental sigue siendo positivo bajo costes mensuales conservadores, existe evidencia para considerar la expansión. La decisión puede revisarse cuando cambien contratos, volúmenes o datos.
 
 La decisión de renovar un contrato de software exige una ventana de observación suficiente. Un trimestre con pocos hitos puede mostrar costes de implantación sin beneficios maduros. Una ventana demasiado larga puede mezclar versiones de la herramienta y cambios en las reglas de trabajo. Conviene fijar un periodo de evaluación, guardar las versiones y revisar los resultados en cada renovación. El equipo puede detener la expansión si el coste por decisión útil crece o si las alertas dejan de aportar antelación. Las condiciones de salida del contrato y la posibilidad de conservar los registros reducen el coste de cambiar de proveedor.
+
+## La alerta que permite actuar
+
+Novartis explica que usa IA para simular escenarios, apoyar la selección de centros y detectar riesgos durante estudios clínicos. Su [descripción de los usos](https://www.novartis.com/stories/smarter-decisions-scale-how-novartis-using-ai-advance-rd) documenta el flujo declarado, pero no publica cuántos estudios participaron ni cuánto tiempo o coste cambió. Una prueba útil debe medir si una señal llega a tiempo para que el equipo cambie una decisión.
+
+{{ include_html("snippets/analisis-de-empresas/europa/novartis/umbral-operativo.html", anim_shell="on") }}
+
+El riesgo de un centro puede consistir en retraso de activación, reclutamiento por debajo del plan o datos que requieren corrección. Una alerta aislada no demuestra ayuda. El equipo debe identificar qué acción desencadena, quién la revisa y en qué plazo. Si llega después de que una visita o ventana de reclutamiento haya pasado, no ofrece valor operativo aunque el modelo haya puntuado correctamente el riesgo.
+
+El ejemplo compara alertas accionables entre 100 señales hipotéticas. Con 20 % de precisión habría 20 alertas confirmadas. Con 40 %, 40. Con 60 %, 60. Son escenarios didácticos, no resultados de Novartis. La selección representa el porcentaje de alertas que el equipo verifica como riesgo real antes de actuar. Los falsos positivos importan porque consumen tiempo de operaciones y pueden distraer de otros centros.
+
+Para validar, el protocolo de evaluación debe congelar la fecha de predicción, definir el horizonte y el evento de riesgo, y comparar con una regla existente. Registre alertas por centro, confirmación independiente, tiempo hasta intervención, enrolamiento posterior y trabajo de verificación. Compare centros de fase, país y capacidad semejantes. Una revisión retrospectiva puede identificar señales perdidas, pero no prueba que intervenir hubiera cambiado el desenlace.
+
+La calidad también depende de la calibración. Si entre centros puntuados como 30 % de riesgo solo una fracción parecida acaba con retraso, el número puede apoyar la priorización. Si el rendimiento cambia entre regiones o fases, se requiere ajuste antes de generalizar. El artículo no presenta esta validación ni un contrafactual. La tesis de valor cambiaría con una evaluación prospectiva que reduzca retrasos o trabajo sin elevar falsas alarmas ni costes de intervención.
 
 ## Qué comparar antes de ampliar
 

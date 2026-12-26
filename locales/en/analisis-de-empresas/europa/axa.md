@@ -4,7 +4,7 @@ seo_title: AXA · The email that takes longer to check than to write
 description: AXA is bringing AI into Outlook, Word and Teams. A travel policy shows how much time a draft can save once the reviewer checks which terms applied.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -117,6 +117,22 @@ To reconstruct the difference I would link the original message to subsequent ca
 The forty-euro correction cost could hide considerable variation. Fixing a date before a customer needs to make a decision might take minutes. Revisiting an answer someone has already relied on could involve retrieving calls, speaking to the intermediary and coordinating several teams. Alongside the mean I would report time spent on the longest cases and how many remained open at period end. Excluding them understates the cost of both options.
 
 The same record can reveal the burden on the family without inventing a price for every hour of waiting. I would count how many documents they had to resend, how many different people asked them to explain the issue and whether clarification arrived before departure. A reply received after that date can close a file in the application and leave the need that prompted the original message unresolved.
+
+## How many reviews can a summary afford?
+
+AXA announced a rollout of Microsoft 365 Copilot in Teams, Outlook and Word. [Its corporate release of 20 July 2026](https://www.axa.com/en/press/press-releases/axa-accelerates-its-ai-workplace-strategy) describes a progressive global deployment and a productivity ambition, but publishes no net time per task or review cost. Measuring that balance means subtracting the time spent checking and correcting an output from the minutes the assistant saves.
+
+{{ include_html("snippets/analisis-de-empresas/europa/axa/umbral-operativo.html", anim_shell="on") }}
+
+A draft can appear sooner and still require more total work. In insurance, a summary may omit a coverage condition or mix dates, sending the employee back to the file. Generation time does not include that second reading. The comparison should follow a task from its source documents through review and correction, rather than counting only the acceptance click.
+
+One round might verify the names and amounts. If the first draft assigns a clause to the wrong policy, the reviewer must return to the original and correct the summary. In the example, a fourth round brings the total to 32 minutes and absorbs the initial advantage. Recording the reason for each return would show where the time goes.
+
+A credible test would select a narrow task and use the same checklist in both groups. Assign comparable cases to the assistant or existing process and include input retrieval, checking names and dates, corrections, recording the decision and escalations. If feasible, reviewers should not know where the text came from. This reduces expectation bias without disrupting work.
+
+Quality needs a separate measure. Count factual errors, omitted policy conditions, unsupported claims and returns for correction per reviewed summary. An error that changes a coverage decision costs more than awkward wording. Report the share of tasks completed without correction and error severity, using every assigned task as the denominator, including abandoned drafts.
+
+The pilot should include licensing, integration, training and security review. Access is not use, so the comparison should not focus only on enthusiastic employees. If reviewed time falls without more serious errors, there is evidence of net value for that task. If review consumes the gross saving, the productivity case weakens. The release confirms the plan, not those results.
 
 ## The cost of a second reading
 

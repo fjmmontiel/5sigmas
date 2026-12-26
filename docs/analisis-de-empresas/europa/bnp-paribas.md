@@ -4,7 +4,7 @@ seo_title: BNP Paribas y la IA · Cinco días menos para una hipoteca
 description: Qué documentos coteja Doc Factory en Francia y cómo distinguir entre media hora de trabajo del asesor y cinco días menos para obtener una hipoteca.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -116,6 +116,24 @@ Perrigault citó una media de once días para emitir una oferta digital. Tambié
 Los once días describen una media para una etapa. Los cinco describen una reducción del recorrido y los tres eran una aspiración para una parte de las operaciones. Restar cinco y tres a once daría una promesa de tres días que el banco no hizo en esa entrevista. Tampoco extrapolaría los datos de marzo de 2025 a todas las hipotecas de 2026 sin una nueva medición con el mismo alcance.
 
 {{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/reenvios.html", anim_shell="on") }}
+
+## Cuando el ahorro se convierte en trabajo neto
+
+El banco atribuye a su procesamiento inteligente de documentos cerca de 30 minutos menos de trabajo por expediente y cinco días menos en el recorrido hipotecario. [La entrevista de BNP Paribas](https://group.bnpparibas/en/newsroom/news/ai-at-bnp-paribas-3-using-artificial-intelligence-to-speed-up-granting-of-mortgage-loans) limita el sistema a hipotecas básicas y explica que coteja datos extraídos con la herramienta del asesor. No aporta agendas ni plazos de ofertas comparables.
+
+{{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/umbral-operativo.html", anim_shell="on") }}
+
+La diferencia entre minutos de trabajo y días de calendario aparece cuando el asesor espera una pieza o una respuesta. Un expediente puede requerir menos lectura y seguir detenido por una condición pendiente. El dato que resolvería esta duda es el tiempo entre cada devolución y la siguiente acción, separado del tiempo activo de procesamiento.
+
+Con mil expedientes elegibles, ahorrar 30 minutos por expediente liberaría 500 horas de asesoría. Si cada archivo exige después cinco minutos de corrección, 83,3 horas vuelven al proceso y quedan 416,7 horas netas. Con 15 minutos de revisión quedan 250 horas. Con 35 minutos, corregir consume 583,3 horas y el saldo equivale a 83,3 horas adicionales frente a la base. Así se ve por qué la cifra de 30 minutos no basta por sí sola.
+
+El gráfico compara trabajo activo de cotejo ahorrado y tiempo dedicado a corregir. No predice la velocidad de concesión hipotecaria. El tiempo de calendario depende de las respuestas del cliente, las colas de evaluación, la tasación, las comprobaciones legales y la disponibilidad de quien pueda resolver excepciones. Cinco días en todo el recorrido y 30 minutos por expediente miden relojes distintos y deben mantenerse separados.
+
+Una prueba válida seleccionaría hipotecas básicas con las mismas reglas de elegibilidad y compararía expedientes procesados con IDP y sin IDP en periodos emparejados. Registraría errores de extracción, correcciones manuales, solicitudes de documentos, decisiones de riesgo y tiempo desde la solicitud completa hasta la oferta. Publicaría medianas y proporción que supera un plazo de servicio, no solo el promedio. Los casos complejos excluidos por el banco quedarían fuera del denominador.
+
+Una extracción incorrecta puede costar más que los minutos ahorrados. Un ingreso o dato de inmueble equivocado puede exigir rehacer trabajo o afectar una evaluación crediticia. La revisión humana continúa dentro del proceso. Un resultado útil sería el coste por expediente completado correctamente, incluyendo revisión y seguimiento al cliente, junto con rechazos y escalaciones.
+
+Si el tiempo de corrección supera de forma habitual los 30 minutos ahorrados, o si las esperas no bajan en expedientes completos, la eficiencia no demostraría una experiencia más rápida. Si cae el trabajo activo y también el plazo total sin más errores, la evidencia sería más sólida. La publicación no ofrece esos resultados. El ejemplo solo hace medible la condición que falta.
 
 ## Menos de dos horas desde qué momento
 

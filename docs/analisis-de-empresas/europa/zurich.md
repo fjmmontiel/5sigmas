@@ -4,7 +4,7 @@ seo_title: Zurich y la IA · Cuánto antes recibe el cliente la oferta
 description: Zurich comunica un 78 % menos de tiempo en suscripción comercial en Reino Unido. Qué mide el procesado y cómo comprobar el plazo que ve el corredor.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -94,6 +94,24 @@ En [su explicación del trabajo con el correo](https://www.zurich.com/commercial
 Si la calle ha cambiado de nombre, el edificio puede seguir en las mismas coordenadas y conservar las protecciones contra incendios que registró el ingeniero. Si la empresa ha trasladado la mercancía a otro almacén, el capital declarado puede ser exactamente el mismo y la inspección anterior perder utilidad. Una búsqueda por similitud entre direcciones podría puntuar mejor la mudanza al número siguiente de la misma calle que un cambio administrativo de nombre. El riesgo se movería en la dirección opuesta.
 
 En un expediente de prueba pediría que la persona encargada de revisarlo pudiera abrir la celda original de la hoja, la frase que la modifica y la última inspección asociada a ese emplazamiento. Mediría el tiempo hasta que esa persona puede explicar qué cambió. Contar los campos que llegan cumplimentados premia a un sistema que copie la columna de dirección y dé por buenos todos los demás datos del lunes. La revisión de un solo cambio puede exigir leer las dos versiones completas.
+
+## La mezcla de casos mueve el promedio
+
+Zurich atribuye a Connector una reducción del 78 % en el tiempo de proceso de suscripción comercial en Reino Unido en menos de dos años. La página corporativa no define el reloj ni publica el reparto de tiempos por complejidad. [Zurich, inteligencia artificial](https://www.zurich.com/about-us/ai-at-zurich)
+
+{{ include_html("snippets/analisis-de-empresas/europa/zurich/umbral-operativo.html", anim_shell="on") }}
+
+Una dirección distinta en dos documentos puede parecer un campo fácil de extraer. En suscripción, sin embargo, puede significar que cambió el local asegurado, que una sucursal se mudó o que el adjunto corresponde a otra sede. El entorno de trabajo puede ordenar y presentar la información. Alguien todavía debe resolver si ambas referencias describen el mismo riesgo antes de que se calcule una prima.
+
+Zurich afirma que su workbench Connector para suscripción comercial en el Reino Unido redujo el tiempo de proceso un 78 % en menos de dos años. La página corporativa no define qué pasos incluye el tiempo, su muestra, la mezcla de riesgos ni la distribución de los resultados. El porcentaje es una afirmación publicada por la compañía, no una medida reproducible con los datos que hace públicos. [Zurich, IA en Zurich](https://www.zurich.com/about-us/ai-at-zurich).
+
+El gráfico separa una parte que a menudo queda escondida dentro del promedio: solicitudes sencillas frente a expedientes con una excepción que necesita juicio. Es una simulación didáctica por cada cien solicitudes equivalentes. En el supuesto, el proceso anterior consume veinte minutos de trabajo en casos sencillos y cincuenta en excepciones. Con la herramienta, el caso sencillo baja a cuatro minutos, mientras la excepción conserva cincuenta porque todavía requiere resolver la discrepancia documental. No es el resultado de Zurich ni una traducción de su 78 %.
+
+Cuando solo una de cada diez solicitudes es excepción, el promedio simulado cae de veintitrés a 8,6 minutos, un 62,6 %. Si la proporción sube a la mitad, cae de treinta y cinco a veintisiete minutos, solo un 22,9 %. La automatización de la tarea rutinaria no cambia. Lo que cambia es la composición de la bandeja. Así, una media agregada puede cambiar aunque el rendimiento por tipo de expediente permanezca igual.
+
+La comparación empresarial tendría que definir qué empieza el reloj y qué lo detiene. También debería separar tiempo activo, espera del corredor y revisión final, y mostrar mediana y percentil 90 por complejidad. Para comprobar calidad, una auditoría ciega revisaría si las direcciones, ubicaciones y coberturas del documento final coinciden con la exposición original. Una cotización más rápida con una dirección equivocada desplaza el coste al corredor, al cliente o al ajuste del siniestro.
+
+La tesis se fortalecería si Connector reduce el tiempo dentro de cada grupo de complejidad, mantiene baja la corrección posterior y no oculta esperas fuera del reloj. Si solo se acortan expedientes sencillos mientras crece la cola de excepciones, el promedio general puede mejorar sin que el caso difícil reciba respuesta más rápida. La cifra del 78 % merece contexto por distribución, eventos del reloj y calidad de la oferta.
 
 ## Lo que ya puede viajar sin volver a teclearlo
 

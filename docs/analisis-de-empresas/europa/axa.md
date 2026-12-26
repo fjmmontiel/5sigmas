@@ -4,7 +4,7 @@ seo_title: AXA · El correo que cuesta más revisar que escribir
 description: AXA lleva la IA a Outlook, Word y Teams. Una póliza de viaje muestra cómo cambia el ahorro de tiempo al comprobar qué documento estaba vigente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -134,6 +134,22 @@ Para reconstruir la diferencia enlazaría el correo original con las llamadas po
 El precio de cuarenta euros por corrección puede ocultar mucha dispersión. Corregir una fecha antes de que el cliente tenga que tomar una decisión puede llevar unos minutos. Revisar una respuesta sobre la que ya actuó puede exigir recuperar llamadas, hablar con el mediador y coordinar varias áreas. Publicaría junto a la media el tiempo de los expedientes más largos y el número que seguía abierto al terminar el periodo. Dejar fuera esos casos reduce el coste aparente de las dos alternativas.
 
 Con el mismo registro se puede examinar el coste para la familia sin asignar un precio ficticio a cada hora de espera. Contaría cuántos documentos tuvo que enviar de nuevo, cuántas personas diferentes le pidieron que explicara el problema y si recibió una aclaración antes de la salida del viaje. Una contestación que llega después de esa fecha puede cerrar el expediente en la aplicación y dejar sin resolver la necesidad que originó el primer mensaje.
+
+## Cuántas revisiones admite un resumen
+
+AXA anunció que desplegaría Microsoft 365 Copilot en Teams, Outlook y Word. [El comunicado corporativo del 20 de julio de 2026](https://www.axa.com/en/press/press-releases/axa-accelerates-its-ai-workplace-strategy) describe una implantación global progresiva y una aspiración de productividad, sin publicar tiempo neto por tarea ni coste de revisión. Para medir ese saldo hay que restar a los minutos que el asistente ahorra el tiempo de comprobar y corregir el resultado.
+
+{{ include_html("snippets/analisis-de-empresas/europa/axa/umbral-operativo.html", anim_shell="on") }}
+
+Un borrador puede aparecer antes y aun así exigir más trabajo total. En seguros, una síntesis puede omitir una condición de cobertura o mezclar fechas, y obliga a volver al expediente. El tiempo de generación no cuenta esa segunda lectura. La comparación debe seguir una tarea desde los documentos de entrada hasta el resultado revisado y las correcciones, no solo el clic de aceptar.
+
+Una ronda podría bastar para verificar los nombres y los importes. Si la primera versión atribuye una cláusula a la póliza equivocada, hay que volver al documento y corregir el resumen. En el ejemplo, la cuarta ronda eleva el tiempo total a 32 minutos y consume la ventaja inicial. Por eso conviene registrar cada devolución con su motivo.
+
+Una prueba creíble elegiría una tarea acotada y aplicaría la misma lista de comprobación en ambos grupos. Asignaría casos comparables al asistente o al proceso actual e incluiría recuperación de entradas, verificación de nombres y fechas, correcciones, registro de decisión y escalaciones. Si es posible, quien revisa no debería conocer el origen del texto. Así se reduce el sesgo de expectativa sin interferir con el trabajo.
+
+La calidad requiere una medida separada. Contaría errores factuales, condiciones de póliza omitidas, afirmaciones sin respaldo y devoluciones por cada resumen revisado. Un error que cambia una decisión de cobertura cuesta más que una frase torpe. Informaría la proporción de tareas terminadas sin corrección y gravedad de errores, usando todos los casos asignados, incluidos borradores abandonados.
+
+El piloto incluiría licencias, integración, formación y revisión de seguridad. Acceso no equivale a uso, por lo que la comparación no debería limitarse a empleados entusiastas. Si baja el tiempo revisado y no suben errores serios, habría evidencia de valor neto para esa tarea. Si la revisión consume el ahorro bruto, la tesis de productividad se debilita. El comunicado acredita el plan, no esos resultados.
 
 ## El coste de la segunda lectura
 

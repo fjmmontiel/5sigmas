@@ -4,7 +4,7 @@ seo_title: Zurich and AI · How much sooner does the quote arrive?
 description: Zurich reports a 78% processing time reduction in UK commercial underwriting. How to check what the broker and customer actually gain.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -77,6 +77,24 @@ In [its account of email processing](https://www.zurich.com/commercial-insurance
 If the street has been renamed, the building may occupy the same coordinates and retain the fire protection recorded by the engineer. If the business moved the goods into another warehouse, the declared value could be identical while the previous inspection loses relevance. Address similarity could score a move next door higher than an administrative street renaming. The underlying risk would move in the opposite direction.
 
 In a test file I would want the reviewer to be able to open the original spreadsheet cell, the sentence amending it and the last inspection associated with that location. I would measure time until the reviewer can explain what changed. Counting populated fields rewards a system that copies the address column and accepts all of Monday’s other data. Checking a single change may require reading both complete versions.
+
+## Case mix moves the average
+
+Zurich attributes a 78% reduction in UK commercial underwriting processing time to Connector in less than two years. The corporate page does not define the clock or publish the time distribution by complexity. [Zurich, artificial intelligence](https://www.zurich.com/about-us/ai-at-zurich)
+
+{{ include_html("snippets/analisis-de-empresas/europa/zurich/umbral-operativo.html", anim_shell="on") }}
+
+A different address in two documents can look like a simple extraction task. In underwriting, though, it may mean that the insured premises changed, a branch moved or an attachment refers to another site. A workbench can organize and surface the information. Someone still has to decide whether both references describe the same risk before a premium is calculated.
+
+Zurich says its Connector commercial underwriting workbench in the UK cut processing time by 78% in less than two years. The corporate page does not define which steps the clock includes, its sample, the mix of risks or the distribution of results. The percentage is a company-reported claim, not a reproducible measure from the data it publishes. [Zurich, AI at Zurich](https://www.zurich.com/about-us/ai-at-zurich).
+
+The chart separates a part often hidden inside the average: straightforward submissions from files with an exception requiring judgment. It is a teaching simulation for one hundred comparable submissions. The assumption is that the prior process takes twenty minutes of work on a straightforward case and fifty on an exception. With the workbench, the straightforward case falls to four minutes while the exception remains at fifty because the document mismatch still needs to be resolved. This is not a Zurich result or a translation of its 78% figure.
+
+When one in ten submissions is an exception, the simulated average falls from 23 to 8.6 minutes, a 62.6% reduction. If half are exceptions, it falls from 35 to 27 minutes, only 22.9%. Automation of the routine task has not changed. The composition of the queue has. An aggregate average can therefore move even when performance by file type stays the same.
+
+A company comparison would need to define when the clock starts and stops. It should also separate active work, broker waiting time and final review, and report the median and 90th percentile by complexity. To test quality, a blind audit would check whether addresses, locations and coverage in the final document match the original exposure. A faster quote with the wrong address shifts the cost to the broker, customer or claims adjustment.
+
+The thesis would strengthen if Connector reduces time within each complexity group, keeps later corrections low and does not hide waiting outside the clock. If straightforward files move faster while the exception queue grows, the overall average may improve without a faster answer on difficult cases. The 78% figure needs context on its distribution, clock events and quote quality.
 
 ## What can move without retyping
 

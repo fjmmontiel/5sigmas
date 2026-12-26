@@ -4,7 +4,7 @@ seo_title: Intesa Sanpaolo · Which calls should AI transfer?
 description: The bank aims to automate over 80% of Digital Branch requests by 2029. How to check whether customers have to call again about the same issue.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,22 @@ Intesa’s target for full automation concerns customer requests. The bank puts 
 {{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/automatizacion.html", anim_shell="on") }}
 
 As the Digital Branch absorbs calls formerly directed to local offices, the mix of requests may change. A large influx of simple document status enquiries could raise the aggregate automation rate while the resolution rate for every type of question stays the same. A larger share of cases needing a specialist could have the opposite effect.
+
+## An answer does not always close the case
+
+The 2026–2029 plan presentation reports about 18 million Digital Branch contacts and 4–5 million handled by the virtual agent, with accuracy above 90%. [The corporate slide on the 2025 year-end position](https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/investor-relations/presentazioni-en/2026/Piano%20di%20Impresa%202026-2029_UK.pdf#page=31) does not define whether accuracy means answering correctly, resolving the issue or classifying it. Repeat contact helps distinguish an answer from a resolution.
+
+{{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/umbral-operativo.html", anim_shell="on") }}
+
+A request can receive a correct answer and remain open. The customer may still need to send a document, confirm a transaction or repeat the context after transfer to an adviser. Counting every message as a success would overstate problem closure. A service analysis needs a stable unit: one initial request with an identifiable reason and a fixed window for checking whether it returns.
+
+The scenario assumes one thousand comparable requests. In the first state, 900 close without a repeat and 100 return. In the second, 800 close and 200 return. In the third, only 650 close at the first step and 350 need another interaction. Each pair totals one thousand, so the repeat-contact bar shows how much work remains unresolved. These numbers are educational assumptions, not bank results.
+
+A real measure would link contacts by customer and issue, exclude unrelated enquiries and set, for example, a seven-day repeat window. It would also separate transfers, reopenings, abandonment and technical failures. If the same issue moves from the agent to a person, the first channel should not claim resolution until the original reason is closed. The definition must be consistent across the virtual agent, Copilot and human service.
+
+The product decision depends on the bottleneck. If many repeats stem from incomplete answers, improve content and permissions before expanding automation. If the agent resolves simple requests and routes complex ones correctly, it may free capacity without treating every transfer as failure. Cost per resolved request should include agent time, adviser time, repeat contacts and corrections.
+
+The presentation confirms contact volume and stated accuracy but does not publish these closure rates. If high accuracy coexisted with many repeats for the same issue, it would not be a sufficient service measure. If repeat contacts and errors fell without increasing time to resolution, the automation case would be stronger. This example only identifies the missing denominator and outcome needed to assess the claim.
 
 ## Who knows whether the signing can go ahead
 

@@ -4,7 +4,7 @@ seo_title: BNP Paribas and AI · Five days off a mortgage application
 description: What Doc Factory checks in France and how to distinguish half an hour of adviser work from five fewer days spent waiting for a mortgage.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -99,6 +99,24 @@ Perrigault cited an average of eleven days to issue a digital offer. He also sai
 Eleven days describes an average for one stage. Five days describes a reduction in the journey and three days was an ambition for a subset of transactions. Subtracting five and three from eleven would produce a promise of three-day delivery that the bank never made in that interview. I would also hesitate to apply the March 2025 figures to all mortgages in 2026 without a fresh measurement of the same population.
 
 {{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/reenvios.html", anim_shell="on") }}
+
+## When time saved becomes net work
+
+BNP Paribas attributes about 30 minutes less work per mortgage file and five days less across the mortgage journey to intelligent document processing. [The bank’s interview](https://group.bnpparibas/en/newsroom/news/ai-at-bnp-paribas-3-using-artificial-intelligence-to-speed-up-granting-of-mortgage-loans) limits the system to basic mortgages and says extracted data are checked against the adviser’s tool. It does not publish schedules or comparable offer timelines.
+
+{{ include_html("snippets/analisis-de-empresas/europa/bnp-paribas/umbral-operativo.html", anim_shell="on") }}
+
+The gap between working minutes and calendar days appears when an adviser is waiting for a document or a reply. A file can need less reading and still be held up by one outstanding condition. The evidence needed is the time between each return and the next action, separate from active processing time.
+
+Across 1,000 eligible files, 30 minutes saved per file would release 500 hours of adviser time. If each file then needs 5 minutes of extra correction, 83.3 hours return to the process and 416.7 hours remain. At 15 minutes, 250 hours remain. At 35 minutes, correction consumes 583.3 hours and the net becomes 83.3 hours more work than the baseline. This arithmetic explains why the advertised 30-minute figure cannot stand alone.
+
+The chart compares active checking time saved with correction effort. It is not a forecast of mortgage approval speed. Calendar time depends on customer responses, underwriting queues, valuation, legal checks and the availability of staff who can clear exceptions. Five days across a journey and 30 minutes per file use different clocks and should stay separate.
+
+For a valid test, select basic mortgages under the same eligibility rules and compare files processed with and without IDP over matched periods. Record extraction errors, manual corrections, missing-document requests, underwriting decisions and elapsed time from complete application to offer. Report medians and the share beyond a service threshold, not only an average. Complex cases excluded by the bank should remain outside the denominator.
+
+The cost of an incorrect extraction can exceed the saved minutes. A wrong income figure or property detail may trigger rework or affect a credit assessment. Human review therefore remains part of the process. A suitable outcome is cost per correctly completed file, including review and customer follow-up, with rejection and escalation rates alongside it.
+
+If correction time regularly exceeds the saved 30 minutes, or if waiting time does not improve for complete files, the efficiency claim would not establish a faster customer journey. If both active work and end-to-end delay fall without more errors, the case becomes stronger. The public disclosure does not provide those observations, so the example only makes the missing condition measurable.
 
 ## When does the two-hour clock start?
 

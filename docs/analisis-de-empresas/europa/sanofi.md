@@ -4,7 +4,7 @@ seo_title: Sanofi · Mejorar el rendimiento de fabricación y recuperar tiempo d
 description: Fabricación · Comparar el rendimiento de los lotes · Trabajo interno · Consultar información y preparar una tarea
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: sanofi-video.mp4
@@ -73,6 +73,20 @@ La evaluación financiera de SimpLY requeriría comparar centros o periodos con 
 También importa el horizonte. En un presupuesto trimestral, el personal y las instalaciones pueden costar lo mismo aunque hagan falta menos intentos. A varios años vista, una mejora sostenida podría aplazar la compra de otra línea. Para defender esa segunda ventaja harían falta una previsión de demanda y el plan de inversión que habría seguido la planta.
 
 Al presentar una cifra anual distinguiría el gasto ya observado, la extrapolación de unos meses y la previsión para un volumen futuro. En los dos últimos casos comprobaría que la mezcla de productos represente el año completo y que el gasto se pueda conciliar con las partidas del presupuesto.
+
+## El lote que rinde más y el coste de verificación
+
+Sanofi informa de herramientas internas con alcances distintos. Concierge atiende consultas de empleados, mientras SimpLY busca recomendar ajustes para aumentar el rendimiento de lotes. La [descripción de sus fundamentos de IA](https://www.sanofi.com/en/magazine/ai-in-healthcare/data-foundations-ai-at-scale) declara cifras de actividad para Concierge, pero no demuestra ahorro de caja ni productividad neta de SimpLY. Este escenario mantiene la pregunta en el rendimiento del lote y no suma esos flujos.
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/umbral-operativo.html", anim_shell="on") }}
+
+En fabricación, más producto por lote solo crea valor si cumple especificaciones y se libera tras el control de calidad. La recomendación puede sugerir parámetros, pero producción y calidad deben decidir si son aceptables y conservar registro de cada cambio. Si se aumenta el volumen a costa de más reproceso, descarte o demora de liberación, el resultado económico puede empeorar.
+
+El gráfico modela un lote de 1.000 unidades buenas como base y varía el incremento hipotético de rendimiento. A 2 % se obtendrían 1.020 unidades. A 5 %, 1.050. A 8 %, 1.080. No son resultados reales de SimpLY. El lector puede comparar el cambio con el coste de análisis y con la cantidad efectivamente liberada, siempre manteniendo el mismo tamaño de lote de entrada.
+
+La prueba debe emparejar lotes por producto, equipo, receta, materia prima y condiciones de operación. Registre unidades conformes al primer intento, unidades reprocesadas, descartes, tiempo de ciclo, parámetros recomendados y aceptados, y trabajo adicional de ingeniería. Una ventana de datos distinta o un cambio de receta puede explicar el movimiento sin intervención del sistema.
+
+Para separar recomendación y ejecución, documente la versión del modelo, el cambio propuesto, quién lo aprobó y la medición posterior. Compare con lotes de control o un despliegue escalonado y mantenga los mismos criterios de liberación. Informe unidades buenas por lote y coste incremental neto, no una cifra aislada de rendimiento. La página corporativa no publica distribución de resultados, muestras ni coste de integración de SimpLY. Un aumento repetible de unidades conformes sin más rechazo y con costes de validación incluidos sostendría el caso. La actividad de Concierge no lo acredita.
 
 ## Una prueba económica por volumen conforme
 
