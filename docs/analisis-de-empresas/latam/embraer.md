@@ -4,7 +4,7 @@ seo_title: Embraer · Qué pieza merece un envío urgente
 description: Smart Planning ayuda a Embraer a prever faltas y excesos de piezas. Qué pedido conviene adelantar cuando dos proveedores condicionan la fecha de montaje.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -88,6 +88,22 @@ En posventa, [Embraer ofrece un programa compartido de componentes reparables](h
 En 2019 [Airbus anunció el desarrollo de su servicio por hora de vuelo conectado a Skywise](https://www.aircraft.airbus.com/en/newsroom/press-releases/2019-06-airbus-services-launches-fhs-powered-by-skywise). Planteó unir la identificación de una necesidad con la entrega y la instalación del componente. El punto de comparación útil para Embraer está al final de esa secuencia. Un paquete entregado en el aeropuerto puede cumplir el plazo logístico y llegar después de que termine el turno del equipo autorizado para instalarlo.
 
 Mantendría separados los derechos de uso del inventario de fábrica y del comprometido con operadores. Que el sistema encuentre una pieza físicamente cerca del montaje puede abrir una consulta. La respuesta depende de la titularidad, la configuración aprobada y las obligaciones con el cliente que financió su disponibilidad. Una reserva liberada sin comprobar esos tres puntos puede trasladar un retraso de producción a la flota de otro cliente.
+
+## Riesgos de piezas resueltos antes del montaje
+
+Embraer explica en su [comunicado sobre Smart Planning](https://www.embraer.com/media-center/en?detail=23600&mediatype=NEWS) que el panel usa un modelo predictivo para dar más previsibilidad ante faltantes y excesos de materiales de producción. La empresa y Aquarela evaluaron más de dos terabytes durante diez meses, pero no publicaron exactitud ni faltantes evitados. La prueba operativa sería seguir señales de escasez desde la alerta hasta una decisión de compras y el montaje que dependía de esa pieza.
+
+{{ include_html("snippets/analisis-de-empresas/latam/embraer/umbral-operativo.html", anim_shell="on") }}
+
+Tomaría cien alertas de riesgo de suministro asociadas a piezas concretas y registraría configuración de aeronave, proveedor, fecha requerida y orden de compra. El evento solo cuenta como resuelto antes del montaje si compras documenta una intervención y la pieza llega a la estación antes de la fecha necesaria, sin crear un sobrante que quede inmovilizado. Una alerta que desaparece porque cambió la fecha de producción no es una recuperación atribuible al panel. Mantendría esa causa en una categoría propia.
+
+La gráfica plantea tres resultados hipotéticos de alertas resueltas de cada cien. Con 25, conservaría Smart Planning como señal de búsqueda y exigiría que el planificador confirme todas las alternativas con producción y proveedor. Con 60, consideraría priorizar compras urgentes para las familias donde el registro muestra menos reprogramaciones. Con 85, probaría ampliar el uso a otra línea, pero solo después de comprobar que las alertas no aumentan pedidos excesivos. Las barras no son resultados de Embraer, sino niveles que dispararían decisiones operativas diferentes.
+
+Seguiría cada alerta con una clave de pieza y una marca temporal. La predicción debe congelarse antes de la llamada al proveedor, y el motivo de la acción debe quedar anotado. Si la compra urgente adelanta la entrega, compararía la fecha original prometida y la fecha real con otra pieza de la misma familia y horizonte de entrega. También contaría cancelaciones, sustituciones de número de parte y cambios de configuración. De lo contrario, el sistema puede atribuirse una mejora que vino de ingeniería o de una decisión comercial.
+
+El coste tiene dos lados. Un faltante puede detener montaje, desplazar pruebas y afectar la entrega del avión. Un exceso ata efectivo, ocupa almacenamiento y puede volverse obsoleto tras una modificación de diseño. Por eso presentaría junto a la tasa de resolución los días de paro evitados, el valor de inventario añadido y las piezas urgentes que no acabaron utilizándose. La decisión de reservar existencias dependería del riesgo y de la criticidad, no de una puntuación uniforme.
+
+El comunicado confirma evaluación y propósito, no un ahorro medido. Para sostener la tesis de eficiencia, Embraer tendría que mostrar tasas de faltante y exceso por familia antes y después, con volumen, configuración y periodo comparables. Si la proporción de alertas atendidas mejora pero el material sobrante o el flete urgente crecen, la adopción no justificaría por sí sola el coste. Si las intervenciones evitan faltantes sin trasladar el gasto a inventario, el caso para ampliar el sistema sería más sólido.
 
 ## La prueba del flete urgente
 

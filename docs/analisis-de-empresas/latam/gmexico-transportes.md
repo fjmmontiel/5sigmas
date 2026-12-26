@@ -4,7 +4,7 @@ seo_title: GMéxico Transportes · El diésel que cuesta mover una carga
 description: GMXT instaló Trip Optimizer en 361 locomotoras en dos años. Cómo separar el efecto de ajustar la potencia del de llenar mejor los vagones.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,11 @@ La carga de vuelta puede estar lista cinco horas después de que llegue el tren.
 ## Cuánta potencia necesita el convoy
 
 La [ficha técnica de Trip Optimizer](https://www.wabteccorp.com/DE-Trip-Optimizer#page=1) distingue dos actuaciones, regular la tracción y utilizar el freno dinámico. Un perfil de velocidad puede aprovechar la inercia antes de una bajada y evitar que el tren acelere para frenar poco después. Evaluaría el consumo desde antes de entrar en la pendiente hasta recuperar la velocidad prevista a la salida. Cortar la medición en la cumbre podría premiar al tren que llegó arriba más despacio y aún tiene que recuperar el tiempo.
+
+<figure>
+  <img src="/assets/images/gmexico-transportes/contexto.jpg" width="1950" height="1488" loading="lazy" decoding="async" alt="Locomotora diésel eléctrica Ferromex 4036 delante de otras locomotoras y vagones">
+  <figcaption>La locomotora Ferromex 4036 en el patio de Tepic. Para estimar la potencia necesaria hay que añadir al dato de la máquina el peso del convoy y las pendientes de la ruta. La escena ilustra la red donde se toma esa decisión.<br><small><a href="https://commons.wikimedia.org/wiki/File:Ferromex_4036.JPG">Eduardo López (House) · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Wabtec describe además [SmartHPT](https://www.wabteccorp.com/digital-intelligence/energy-management/trip-optimizer-smarthpt), una opción que trabaja con un objetivo de potencia por tonelada. Entre sus funciones está dejar al ralentí unidades que aportan más potencia de la necesaria. Es una posibilidad del catálogo del fabricante. Para incluirla en el cálculo de GMXT habría que comprobar licencias, configuración y registros de actuación por locomotora. Usar una mejora atribuida a esa opción para valorar los 361 equipos supondría conocer el detalle que falta.
 
@@ -130,6 +135,22 @@ El inventario detalla también 35.103 carros, de los que 24.920 estaban arrendad
 Hay además una vía de retorno que depende del contrato de alquiler. Si una rotación más corta permite devolver carros al vencimiento, pediría el coste evitado del siguiente periodo. Si el alquiler ya está cerrado para todo el año, comprobaría si los carros liberados pueden cubrir otra ruta que iba a contratar equipo. Un día menos de circulación solo se convierte en ahorro de caja cuando cambia alguno de esos compromisos.
 
 Un indicador útil para el responsable del corredor sería el tiempo entre dos cargas comerciales del mismo carro. Permite distinguir una marcha más rápida de una espera más corta en la terminal. Si las dos propuestas ahorran el mismo tiempo, el desembolso para descargar antes y el combustible necesario para llegar antes pueden inclinar la decisión en direcciones distintas.
+
+## Diésel por carga y ruta comparable
+
+GMéxico Transportes informa en su [reporte anual 2025](https://gmxt.mx/wp-content/uploads/2026/04/reporteAnual_GMXT_2025_12_ENG.pdf#page=118) que instaló Trip Optimizer en 361 locomotoras durante los dos años anteriores. Describe regulación automática de potencia según la topografía para optimizar combustible por tonelada-kilómetro, pero no publica un ahorro comparable por ruta. Para decidir dónde instalar la siguiente unidad mediría litros sobre el mismo trabajo transportado, con ruta, carga y clima emparejados.
+
+{{ include_html("snippets/analisis-de-empresas/latam/gmexico-transportes/umbral-operativo.html", anim_shell="on") }}
+
+Definiría un tramo de cien kilómetros, el peso remolcado y las paradas programadas antes de comparar viajes. La unidad sería litros de diésel por cada mil toneladas-kilómetro, no litros por locomotora ni consumo del tren sin normalizar la carga. Separaría locomotoras con Trip Optimizer activado y desactivado, y registraría cuándo el maquinista lo desconecta. Si las rutas o pendientes no se parecen, el par no puede interpretarse como efecto del sistema.
+
+El gráfico presenta tres pruebas didácticas con una referencia de 120 litros por mil toneladas-kilómetro. Los valores con control son 115, 108 y 102 litros. En el primer estado, el ahorro de cinco litros sería demasiado pequeño para decidir una expansión sin incluir variación entre viajes. En el segundo, doce litros justificarían ampliar el piloto en rutas emparejadas y observar carga de mantenimiento. En el tercero, dieciocho litros podrían orientar compra de unidades si el resultado se conserva con clima y pendiente distintos. No son resultados publicados por GMXT ni por Wabtec.
+
+Para cada viaje conservaría ruta, locomotora, consist de carros, carga neta, velocidad, tiempo de marcha, ralentí, pendiente, temperatura y estado del equipo. Haría pares en orden alternado para no confundir el efecto con la habilidad de un conductor o con una mejora de vía. La cifra de 361 locomotoras indica despliegue. No aporta número de viajes elegibles, horas de uso real ni un contrafactual sin optimizador.
+
+El coste de atribuir mal el ahorro es concreto. Una locomotora adicional puede inmovilizar capital y exigir soporte de software, mientras que una estimación inflada distorsiona combustible y emisiones. También existe riesgo operativo si un perfil recomendado no respeta una restricción o si el sistema se desconecta y el consumo vuelve a subir. Revisaría viajes con misma ruta y carga pero resultados anómalos, y pediría al despacho motivo y duración de cada desconexión.
+
+La prueba cambiaría la decisión de despliegue si reduce litros por unidad de transporte de forma repetible, sin alargar la entrega ni deteriorar seguridad. GMXT expresa el objetivo de ahorrar combustible, pero no publica aquí una medición de ese ahorro. Si el consumo por tonelada-kilómetro cae solo en trayectos ligeros o el resultado desaparece al incluir ralentí, mantendría el sistema selectivo. La comparación debe mostrar combustible y toneladas-kilómetro en la misma ventana para que otra persona pueda recalcularla.
 
 ## Más carga y menos ingreso por unidad en 2026
 

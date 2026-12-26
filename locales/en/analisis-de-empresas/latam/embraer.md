@@ -4,7 +4,7 @@ seo_title: Embraer · Which part is worth expediting?
 description: Smart Planning helps Embraer forecast shortages and excess parts. Which order to expedite when two suppliers determine the assembly date.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -71,6 +71,22 @@ In aftermarket services, [Embraer offers a pool of repairable components](https:
 In 2019 [Airbus announced development of a flight-hour service linked to Skywise](https://www.aircraft.airbus.com/en/newsroom/press-releases/2019-06-airbus-services-launches-fhs-powered-by-skywise). It proposed connecting identification of a need with component delivery and installation. The useful comparison for Embraer comes at the end of that sequence. A package delivered to the airport can meet its logistics deadline and arrive after the shift of the team authorized to install it.
 
 I would keep rights to factory inventory separate from rights to parts committed to operators. Finding a unit physically close to assembly can trigger an inquiry. The answer depends on ownership, approved configuration and obligations to the customer who funded its availability. Releasing a reservation without checking all three could move a production delay to another customer’s fleet.
+
+## Part risks resolved before assembly
+
+Embraer says in its [Smart Planning announcement](https://www.embraer.com/media-center/en?detail=23600&mediatype=NEWS) that the dashboard uses a predictive model to improve visibility into possible material shortages and excesses in aircraft production. Embraer and Aquarela evaluated more than two terabytes over ten months, but published no accuracy or shortages avoided. An operating test would follow a supply alert through a purchasing decision to the assembly station that needed the part.
+
+{{ include_html("snippets/analisis-de-empresas/latam/embraer/umbral-operativo.html", anim_shell="on") }}
+
+I would take one hundred supply-risk alerts tied to specific parts and record aircraft configuration, supplier, required date and purchase order. An event counts as resolved before assembly only when purchasing documents an intervention and the part reaches the station before it is needed, without creating unused stock that remains tied up. An alert that disappears because the production date moved is not a recovery attributable to the dashboard. I would record that cause separately.
+
+The chart sets out three hypothetical results for alerts resolved out of one hundred. At 25, I would keep Smart Planning as a search signal and require the planner to confirm every option with production and the supplier. At 60, I would consider prioritizing urgent purchases in part families with fewer reschedules. At 85, I would test expansion to another line, but only after checking that alerts do not increase excess orders. These bars are not Embraer results. They are thresholds that would trigger different operating decisions.
+
+I would follow each alert with a part key and timestamp. The prediction must be frozen before the supplier call, and the reason for action recorded. If an urgent purchase brings delivery forward, I would compare the original promise and actual date with another part in the same family and lead-time range. I would also count cancellations, part-number substitutions and configuration changes. Otherwise the system could claim an improvement that came from engineering or a commercial decision.
+
+The cost runs both ways. A shortage can stop assembly, push tests and affect aircraft delivery. Excess stock ties up cash, consumes storage and can become obsolete after a design change. I would therefore report stoppage days avoided, added inventory value and urgent orders that went unused beside the resolution rate. A stocking decision should reflect risk and criticality rather than one uniform score.
+
+The announcement confirms an evaluation and purpose, not measured savings. To support an efficiency claim, Embraer would need to show shortage and excess rates by part family before and after, with comparable volume, configuration and periods. If more alerts are handled but excess stock or expedited freight grows, adoption alone would not justify its cost. If interventions prevent shortages without shifting the bill into inventory, the case for expansion would be stronger.
 
 ## The express freight test
 

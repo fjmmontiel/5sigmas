@@ -4,7 +4,7 @@ seo_title: Grupo Aeroportuario del Pacífico · La fila de Tijuana
 description: GAP utiliza sensores 3D en Tijuana. Cómo medir si una previsión de espera permite abrir otro puesto a tiempo y qué funciones de IA están documentadas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -150,6 +150,24 @@ El mismo documento registra veinte puertas en Tijuana, diez de ellas equipadas c
 Ante una ampliación de la plataforma, pediría al planificador de puertas el número de salidas remotas por cada media hora. Si dos vuelos utilizan la misma sala, conviene saber si la acumulación corresponde a los pasajeros del primer avión que todavía esperan transporte o a los del segundo que se han presentado pronto. Abrir otro acceso a la sala tiene consecuencias distintas en cada caso.
 
 El dato decisivo sería la hora de salida de cada autobús junto con las plazas que quedaron libres. Si salen llenos y dejan gente en tierra, el siguiente recurso que probaría es un vehículo adicional. Si salen con espacio porque el filtro libera a los pasajeros demasiado tarde, el refuerzo en la terminal puede resolver el problema sin aumentar la flota de transporte.
+
+## La cola que cambia de lado
+
+GAP describe CBX como un puente peatonal de 120 metros para pasajeros de Tijuana que cruzan a San Diego. [La ficha oficial](https://www.aeropuertosgap.com.mx/es/tijuana/cross-border-xpress.html) confirma la conexión y los puntos de acceso, pero no documenta IA para prever colas. El reto operativo es decidir si abrir más personal en el lado correcto antes de que dos llegadas concentren pasajeros.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/umbral-operativo.html", anim_shell="on") }}
+
+Supón que llegan dos vuelos con 180 pasajeros cada uno en ventanas cercanas. No todas las personas cruzan CBX y no todas llegan al control a la vez. La decisión del supervisor es colocar personal en Tijuana, en el acceso al puente o en San Diego. Este escenario inventado expresa personas por intervalo y no representa el tráfico real ni un sistema predictivo instalado.
+
+Con 90 pasajeros previstos en la siguiente media hora, un equipo de cuatro agentes puede abrir un puesto adicional si el umbral operativo es 80. La decisión debe apoyarse en recuento del flujo y tiempos de espera en ambos lados. Si el primer lado baja mientras crece la fila en el otro, no se reasigna personal por el total combinado.
+
+Con 65, el supervisor puede mantener la dotación y vigilar la segunda llegada. El valor de una previsión no es acertar un número agregado, sino evitar mover el mismo equipo dos veces con datos tardíos. El registro debe separar hora de aterrizaje, pasajeros con conexión CBX, paso al puente, control y entrada a terminal.
+
+Con 35, un turno adicional podría quedar ocioso y desplazar cobertura de equipaje o asistencia a pasajeros. Antes de convocar refuerzo, confirmar retrasos, proporción de pasajeros con CBX y capacidad de control fronterizo. Una predicción de demanda no elimina las condiciones de ambos países ni convierte una cola en un problema de una sola terminal.
+
+La prueba útil compara pronóstico con conteos observados por lado y cada 15 minutos. También registra espera p50/p90, aperturas de puesto, retrasos y viajes de personal entre zonas. El error se calcula por intervalo y lugar, con un control de días parecidos. La página de GAP confirma la geometría del puente, pero no contiene datos de demanda ni detalle de sensores.
+
+Ampliar una herramienta de previsión tendría sentido si reduce esperas sin aumentar horas ociosas y mantiene cobertura a ambos lados. Si solo mejora el total pero falla la ubicación, no cambia el plan de turnos. El supervisor conserva la decisión ante aduanas, seguridad y retrasos. Antes de comprar, pedir histórico etiquetado y medir una prueba en hora punta, fin de semana y contingencia.
 
 ## Qué decisión debería dejar registrada el supervisor
 

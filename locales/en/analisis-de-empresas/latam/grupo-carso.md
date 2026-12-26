@@ -4,7 +4,7 @@ seo_title: Grupo Carso · How many people used the assistant?
 description: Carso launched Coach de Salud in its workplace health programme. How do we distinguish people assessed from those who used the assistant?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -129,6 +129,24 @@ A second visit may reflect trust or an unfinished request. A voluntary survey wo
 Someone who found the right contact the first time may simply save the number. If they call directly the next month, they disappear from assistant statistics even though the service remains useful. I would ask in the survey whether the worker still has a functioning route to support. That answer could change the interpretation of falling repeat use.
 
 At the other extreme, three app visits to correct a wrong number produce activity and use working time. I would count reports of contact errors reaching the local team and the delay before correction. If they cluster at newly opened sites, the next investment might be getting the directory updated before opening day.
+
+## Follow-up with a traceable cohort
+
+Grupo Carso reported that more than 60% of people assessed in 2023 received follow-up during 2024. [The annual report](https://www.carso.com.mx/wp-content/InformesAnuales/GC2024/actividades-de-sustentabilidad/) does not define which contact counts or attribute the result to Health Coach. To plan capacity, the denominator must be the eligible cohort and the outcome a recorded follow-up action.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/umbral-operativo.html", anim_shell="on") }}
+
+Assume 1,000 employees completed a health assessment last year and need follow-up based on risk. The program must distinguish invitation, contact, completed visit and clinical care. The chart models completed follow-ups, not health improvements. These are assumptions and do not turn the company’s reported share into a digital assistant effect.
+
+With 650 completed follow-ups, the team covers 65% of the cohort. It can maintain capacity but should compare non-returners by site, shift and risk level. If employees with diabetes or hypertension are missing, a high aggregate rate hides the group with the greatest need. The next contact can prioritize risk without replacing clinical judgment.
+
+At 450, 550 people lack a documented visit. The decision is to add hours or bring assessments to remote workplaces before sending more digital reminders. Message opens do not count as follow-up. The owner verifies the examination happened and records a referral when readings need a health professional.
+
+At 250, three quarters do not complete the pathway. The program should not attribute prevention to recommendation volume. Investigate access barriers, privacy, work time and trust. An assistant can clarify the next step but cannot close a clinical case or replace a consultation. Local staff or an appointment during a shift may work better.
+
+To evaluate an improvement, fix the assessment cohort, deadline, completed-contact definition and baseline risk. Segment by site, shift and need, publish denominators and compare prior cohorts using the same method. Then measure health indicators with consent and appropriate clinical follow-up. The report offers an aggregate return share, not the protocol or AI impact.
+
+Invest in reminders or Coach only if completed follow-up rises for priority groups without harming access or privacy. More clicks or chat replies do not prove more care. Responsible decisions require telling each person who reviews their data and when to speak with a professional, while the program retains health checks and referral controls.
 
 ## When to expand the pilot
 

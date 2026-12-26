@@ -4,7 +4,7 @@ seo_title: GMéxico Transportes · The diesel needed to haul a load
 description: GMXT installed Trip Optimizer on 361 locomotives in two years. How to separate power control from the effect of loading more freight per wagon.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,11 @@ The return load might be ready five hours after the train arrives. Before taking
 ## How much power the train needs
 
 The [Trip Optimizer data sheet](https://www.wabteccorp.com/DE-Trip-Optimizer#page=1) identifies two actions, controlling throttle and using dynamic braking. A speed profile can exploit momentum before a descent and avoid accelerating only to brake shortly afterwards. I would measure fuel from before the grade until the train recovers its intended speed on exit. Stopping the comparison at the crest could reward a train that arrived slower and still needs to catch up.
+
+<figure>
+  <img src="/assets/images/gmexico-transportes/contexto.jpg" width="1950" height="1488" loading="lazy" decoding="async" alt="Ferromex diesel-electric locomotive 4036 ahead of other locomotives and freight cars">
+  <figcaption>Ferromex locomotive 4036 in the Tepic yard. Estimating the power needed for a trip takes the train’s weight and the grades along its route as well as locomotive data. The image shows the network where that decision arises.<br><small><a href="https://commons.wikimedia.org/wiki/File:Ferromex_4036.JPG">Eduardo López (House) · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Wabtec also describes [SmartHPT](https://www.wabteccorp.com/digital-intelligence/energy-management/trip-optimizer-smarthpt), an option based on a horsepower-per-ton target. Its functions include idling units that provide more power than required. This is a supplier capability. Counting it at GMXT would require checking licences, configuration and operating logs by locomotive. Applying a benefit for that option to all 361 installations would assume the very detail we lack.
 
@@ -113,6 +118,22 @@ The inventory also lists 35,103 railcars, of which 24,920 were leased. Of the 10
 A further source of return depends on lease terms. If a shorter cycle lets the railroad return cars at expiry, I would ask for the next period’s avoided cost. If leases are locked in for the year, I would check whether released cars can cover another route about to hire equipment. A day saved in circulation turns into cash savings only when one of those commitments changes.
 
 A useful corridor measure would be time between two commercial loadings of the same car. It distinguishes a faster run from a shorter wait at the terminal. If the two options save the same time, spending on earlier unloading and fuel needed to arrive sooner can point to different choices.
+
+## Fuel per comparable load and route
+
+GMéxico Transportes says in its [2025 annual report](https://gmxt.mx/wp-content/uploads/2026/04/reporteAnual_GMXT_2025_12_ENG.pdf#page=118) that it installed Trip Optimizer on 361 locomotives over the prior two years. It describes automatic power regulation based on topography to optimize fuel per ton-kilometre, but publishes no route-comparable saving. To choose where to install the next unit, I would measure litres for the same transport work with route, load and weather matched.
+
+{{ include_html("snippets/analisis-de-empresas/latam/gmexico-transportes/umbral-operativo.html", anim_shell="on") }}
+
+I would define a hundred-kilometre segment, hauled weight and scheduled stops before comparing trips. The unit would be litres of diesel per thousand tonne-kilometres, not litres per locomotive or train consumption without load normalization. I would separate locomotives with Trip Optimizer on and off and record when the driver disengages it. If routes or gradients differ, the pair cannot be read as a system effect.
+
+The chart shows three teaching tests against a reference of 120 litres per thousand tonne-kilometres. Controlled values are 115, 108 and 102 litres. In the first state, a five-litre saving is too small to decide expansion without accounting for trip variation. In the second, twelve litres would justify extending the pilot on matched routes and observing maintenance load. In the third, eighteen litres could guide a purchase if the result holds across weather and gradients. These are not GMXT or Wabtec results.
+
+For each trip I would preserve route, locomotive, consist, net load, speed, running time, idling, gradient, temperature and equipment condition. I would alternate matched trips so driver skill or track improvements are not mistaken for an effect. The count of 361 locomotives shows deployment. It does not show eligible trips, actual hours of use or a no-optimizer counterfactual.
+
+The cost of false attribution is concrete. Another locomotive can tie up capital and require software support, while an inflated estimate distorts fuel and emissions. There is also operating risk if a suggested profile misses a restriction or the system is disengaged and consumption rises again. I would review trips with the same route and load but anomalous results, and ask dispatch to record the reason and duration of every disengagement.
+
+The test would change deployment if it repeatedly reduces litres per transport unit without slowing delivery or harming safety. GMXT states the goal of saving fuel, but does not publish a measurement here. If consumption per tonne-kilometre falls only on light trips or the effect disappears when idling is included, I would keep the system selective. The comparison must show fuel and tonne-kilometres over the same window so another reviewer can recalculate it.
 
 ## More freight and less revenue per unit in 2026
 

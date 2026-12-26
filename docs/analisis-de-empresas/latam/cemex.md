@@ -4,7 +4,7 @@ seo_title: Cemex · Qué pasó en los molinos de Balcones
 description: Cemex atribuye unas 93.000 toneladas adicionales a la IA en Balcones. Cómo conciliar la productividad del piloto con la electricidad por tonelada y las ventas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ Mi lectura es que el resultado más interesante para otra planta puede ser el qu
 ## Qué se está optimizando
 
 La materia prima se muele antes de entrar al horno. La molienda final convierte el clínker y otros componentes en cemento con las características solicitadas. Cemex describe un sistema de control con IA que interviene en los molinos y los hornos. Cada etapa impone un límite a la siguiente. Acelerar la primera puede llenar un silo sin hacer que salga un solo camión adicional.
+
+<figure>
+  <img src="/assets/images/cemex/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Vista de una fábrica de cemento CEMEX en Monterrey, con silos, chimeneas y cintas de transporte">
+  <figcaption>Planta de CEMEX en Monterrey, México, en 2007. El recorrido del material entre equipos explica por qué acelerar una sola etapa puede trasladar la espera a otra. El piloto descrito en el texto corresponde a Balcones.<br><small><a href="https://commons.wikimedia.org/wiki/File:CEMEX_Monterrey.jpg">Hector Martínez · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/cemex/linea.html", anim_shell="on") }}
 
@@ -108,6 +113,20 @@ La [evaluación de riesgos de Cemex](https://www.cemex.com/documents/44331/95071
 En un turno con una señal dudosa hay dos decisiones distintas. El operador necesita poder retirar el control automático en segundos. Volver a activarlo exige saber si se ha recuperado el instrumento o simplemente ha dejado de sonar la alarma. En mi propuesta, mantenimiento registraría la prueba del equipo, el laboratorio confirmaría el producto y el jefe de turno autorizaría la vuelta a la receta concreta en la que ocurrió el incidente.
 
 Guardaría un tramo de datos anterior a cada retirada del automático. Si la lectura de finura llega con retraso, un ajuste que parece prudente al repasar el histórico puede haber sido imposible con la información que se veía en la pantalla. Reproducir esa pantalla con los tiempos originales de llegada permite distinguir una mala decisión de un dato que aún viajaba desde el laboratorio.
+
+## Calidad dentro del límite antes de seguir
+
+Cemex informa que operó los activos críticos de Balcones en modo autopiloto y reporta 5 % más throughput y 3 % menos energía. [El Form 20-F de 2025](https://www.sec.gov/Archives/edgar/data/1076378/000119312526177605/d120395d20f.htm) atribuye esas cifras a la implementación de IA en molinos y hornos, pero no ofrece la serie de intervalos ni la tasa de desviación de calidad. La expansión depende de una condición adicional: no dejar que una mejora de velocidad atraviese el límite químico de la mezcla.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cemex/umbral-operativo.html", anim_shell="on") }}
+
+En producción continua, una consigna puede elevar el tonelaje y a la vez acercar el crudo al borde de la especificación. La medición de laboratorio llega con retraso, mientras que los sensores y el modelo recomiendan cambios en tiempo real. Si la composición de entrada cambia, el mismo ajuste puede dejar de ser seguro. Por eso la decisión del operador necesita separar una recomendación dentro de rango de una que debe ponerse en espera hasta confirmar la muestra.
+
+El gráfico es una simulación didáctica de cien intervalos de control, no una medición de Cemex. En un flujo con límites poco explícitos, supongo que 84 intervalos terminan dentro de especificación y 16 requieren retención o corrección. Si se incorporan límites de composición y una señal de calidad más reciente, 92 pasan y 8 se detienen para verificación. Si además cada cambio de materia prima activa una confirmación humana antes de reanudar, 97 intervalos cumplen y 3 quedan en revisión. Las barras cuentan intervalos, no toneladas, horas ni ahorro energético.
+
+La puerta para mantener el modo automático sería que como máximo cinco de cada cien intervalos quedaran fuera de especificación, con todos los eventos críticos trazados. El primer escenario exige limitar la autonomía y determinar si las desviaciones coinciden con cambios de mezcla o sensor. El segundo reduce las retenciones, pero todavía supera el umbral en tres casos y pide una campaña supervisada. El tercero lo cumple en el ejemplo, aunque la prueba tiene que demostrar que la confirmación humana no baja el throughput ni desplaza los errores al laboratorio.
+
+Para validar el caso real, usaría una comparación por turno con combustible, mezcla de entrada, humedad, calibración e intervalos de muestreo equivalentes. Publicaría por separado energía por tonelada, producción aceptada, desviaciones químicas y anulaciones del operador. El 20-F reporta cifras agregadas de Balcones, no un control independiente que permita atribuir cada punto al software. Repetiría la prueba durante una campaña de mineral o combustible distinta antes de copiarla en otra planta. Si el rendimiento sube mientras crecen los lotes retenidos o baja la calidad del producto final, el balance de 5 % y 3 % deja de ser suficiente para autorizar escala.
 
 ## La tonelada que encuentra comprador
 

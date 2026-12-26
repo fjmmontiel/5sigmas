@@ -4,7 +4,7 @@ seo_title: Fresnillo · Who responds to the alert in the cab?
 description: Fresnillo uses AI to detect microsleeps at its mines in Mexico. The time from alert to response offers a way to assess how useful the system is.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -71,6 +71,22 @@ A driver hearing the alarm and a supervisor reading the record may have differen
 In [Fatigue Science’s account of Lihir](https://fatiguescience.com/blog/newcrests-lihir-mine-deploys-readi-site-wide-for-predictive-fatigue-management), the supplier explains how Newcrest supervisors would receive a notification at the start of each shift for haul truck and bus drivers assessed as high risk. The warning could refer to a time later in the shift. That design allows the mine to examine relief arrangements before a visible event occurs in a cab.
 
 A comparison with Fresnillo would start with transport arrangements. A bus reaching an interchange on a timetable offers different relief opportunities from a truck whose route changes with the working face. Copying the notification schedule without knowing where support staff wait can leave the same gap on both sides of the screen. The Lihir vendor account establishes the deployment approach. Evaluating results requires evidence after startup.
+
+## Fatigue alerts closed before driving
+
+Fresnillo’s [2025 annual report](https://www.fresnilloplc.com/media/jwggz1pk/fresnillo-annual-report-2025-web.pdf#page=51) describes two distinct layers: SAFTE–ReadiWatch estimates fatigue from sleep and circadian rhythms, while the in-cab DSS uses computer vision to detect microsleeps and distraction. It reports no sensitivity, confirmed alerts or crashes avoided. The open decision is whether a risk signal leads to intervention before a vehicle moves.
+
+{{ include_html("snippets/analisis-de-empresas/latam/fresnillo/umbral-operativo.html", anim_shell="on") }}
+
+To test this, I would set one hundred shift starts on a route and record the biomathematical signal, in-cab alert, supervisor confirmation and decision about the driver. The main count would be high-risk driving starts redirected to rest, relief or assessment before movement. I would not classify every alert as an event prevented. I would also adjust comparisons for sleep duration, time of day, task type and accumulated driving hours.
+
+The chart shows three hypothetical outcomes for complete interventions among one hundred confirmed fatigue alerts. At 30, the system may detect risk, but the operation lacks a reliable response loop. I would first secure supervisors and relief drivers. At 65, I would retain the deployment on that route and audit why the remaining alerts were not closed. At 90, I would extend the protocol to another fleet, provided fatigue does not return when the driver resumes work. These are not Fresnillo metrics.
+
+Each case needs a protected timeline covering prediction, visual alert, acknowledgement, relief, rest and return to work. The supervisor’s record should say whether the driver accepted relief, whether the alert was a false positive and what task followed. Computer vision cannot see sleep quality or replace medical context. A forecast does not confirm that a person was drowsy at that moment either. I would therefore keep predictive alerts separate from in-cab detections, even when both result in stopping the vehicle.
+
+The decision has safety and operating consequences. Stopping a unit needs a backup driver and can change the haul sequence. Ignoring fatigue increases exposure to collision and injury on a mine route. I would measure driving hours exposed after an alert, completed driver changes and false alerts per thousand hours. Incidents need long observation windows and route, shift and equipment comparators. An annual decline cannot automatically be attributed to the technology.
+
+The report says shorter shifts reduce the FIN index, but gives no effect size or comparable event series on that page. The thesis would strengthen if timely alerts lead to effective breaks and lower exposure without a surge in false alerts. If alerts appear without available relief or the driver returns fatigued, camera coverage does not demonstrate risk control. The result that changes operations is a documented closure before movement.
 
 ## Hours the camera cannot see
 

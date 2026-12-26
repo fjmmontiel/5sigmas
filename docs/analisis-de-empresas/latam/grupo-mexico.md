@@ -4,7 +4,7 @@ seo_title: Grupo México · Las 21,6 horas que un vagón pasa en la terminal
 description: Cómo aplica Grupo México la IA a la formación de trenes y qué explican las 21,6 horas que los vagones pasaron de media en las terminales en 2025.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -156,6 +156,24 @@ El umbral de 1.200 días equivale a cuarenta vagones durante treinta días. Si s
 Una dificultad adicional es que no todos los vagones se pueden devolver al mismo arrendador. Supongamos que los cuarenta vagones equivalentes se reparten entre dos tipos de equipo y que el cliente exige mantener una reserva mínima del primero durante la cosecha. El calendario de devolución tendrá que emparejar el número de cada unidad con la fecha de vencimiento, el taller donde se comprueba su estado y el siguiente trabajo al que estaba comprometida.
 
 Los vagones que permanecen en la flota conservan una segunda posibilidad de generar valor. Si antes se alquilaban unidades adicionales durante dos semanas de máxima demanda, utilizar la reserva propia puede evitar ese contrato corto. Lo acreditaría con el pedido extraordinario del año anterior y una comparación de demanda. Para los mismos días elegiría entre el alquiler que se deja de pagar y el ingreso de la nueva carga, según cuál hubiese sido la alternativa disponible.
+
+## Diésel por carga comparable
+
+GMéxico Transportes explica que Trip Optimizer regula potencia según topografía y se había implementado en 275 locomotoras. [El informe anual 2024, página 114](https://gmxt.mx/wp-content/uploads/2025/04/Reporte_Anual_2024_GMXT.pdf#page=114) describe el mecanismo, no un ahorro causal por recorrido. Para decidir si cambiar la operación, el indicador debe comparar combustible por tonelada-kilómetro a igual ruta y carga.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/umbral-operativo.html", anim_shell="on") }}
+
+Supón que dos trenes transportan 10.000 toneladas por una ruta de 500 km. Un recorrido genera cinco millones de toneladas-kilómetro. El gráfico compara litros de diésel por millón de toneladas-kilómetro, con carga y perfil de ruta constantes. Es un supuesto, no una cifra de GMXT. Si un tren sale más liviano o evita una pendiente, la comparación de litros totales engaña.
+
+Con 420 litros por millón de t-km frente a una línea base de 450, el operador ahorra 30 litros por millón en el ejemplo. Podría mantener el piloto y revisar que no haya más retrasos, frenadas o desgaste. La decisión de liberar un vagón alquilado exige también comprobar demanda futura y capacidad; ahorro de combustible no basta si crea cuello de botella en temporada alta.
+
+Con 455, el tren consume cinco litros más que la base. Antes de concluir que el optimizador empeoró la eficiencia, separar clima, congestión, potencia o carga y revisar registros de locomotora. Si la diferencia persiste en viajes comparables, ajustar consignas y mantener la configuración previa hasta validar. La cifra se normaliza por trabajo de transporte, no solo por distancia.
+
+Con 500, el aumento es 50 litros por millón, suficiente para investigar y detener una expansión automática. Revisar ralentí, locomotoras asignadas, tiempo detenido y calidad del sensor de combustible. Un ahorro de combustible por una marcha más lenta puede elevar coste de tripulación o incumplir ventana de cliente, así que la operación debe optimizar coste total por servicio.
+
+El conjunto de datos incluye litros de abastecimiento, toneladas netas, kilómetros, ruta, pendiente, velocidad, clima, tren y locomotora. Comparar misma temporada, dirección y composición, y reservar recorridos de control. El informe corporativo acredita la presencia del sistema en 275 máquinas, pero no aporta base por locomotora ni distribución de resultados. La medición interna decide si hay retorno.
+
+Extender el control automático se justifica si baja intensidad de combustible sin deteriorar puntualidad, seguridad o disponibilidad. Si mejora una ruta y empeora otra, restringir por perfil topográfico y revisar la asignación. La compra o devolución de vagones sigue condicionada por demanda, mantenimiento y contratos. Registrar combustible, t-km y servicio entregado permite que la decisión no dependa de ventas consolidadas del grupo.
 
 ## El tren que sale medio vacío
 

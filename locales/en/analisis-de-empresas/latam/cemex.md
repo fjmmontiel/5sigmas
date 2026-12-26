@@ -4,7 +4,7 @@ seo_title: Cemex · What happened in the Balcones mills
 description: Cemex credits AI with about 93,000 additional tons at Balcones. How to reconcile pilot productivity with electricity per ton and sales.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ My reading is that the most transferable finding may be the one least like a sal
 ## What is being optimised
 
 Raw material is ground before it enters the kiln. Finish grinding turns clinker and other constituents into cement meeting the required specifications. Cemex describes an AI control system operating across the mills and kilns. Each stage places a limit on the next. Speeding up the first can fill a silo without sending a single extra truck out of the gate.
+
+<figure>
+  <img src="/assets/images/cemex/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="A CEMEX cement factory in Monterrey, with silos, chimneys and conveyor belts">
+  <figcaption>A CEMEX plant in Monterrey, Mexico, in 2007. Material moves between several pieces of equipment, so speeding up one stage can shift a queue downstream. The pilot discussed in the text took place at Balcones.<br><small><a href="https://commons.wikimedia.org/wiki/File:CEMEX_Monterrey.jpg">Hector Martínez · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/cemex/linea.html", anim_shell="on") }}
 
@@ -91,6 +96,20 @@ Cemex’s [risk assessment](https://www.cemex.com/documents/44331/9507144/cemex-
 There are two decisions to make on a shift with a questionable signal. The operator needs to be able to disengage automatic control in seconds. Before restoring it, the team needs to establish whether the instrument has recovered or the alarm has simply gone quiet. Under my proposed procedure, maintenance would record the equipment test, the lab would confirm the product and the shift supervisor would authorise a return to the specific recipe involved in the incident.
 
 I would retain a window of data leading up to every disengagement. If the fineness reading arrives late, an adjustment that looks prudent in hindsight may have been impossible with the information available on screen. Reconstructing that screen with the original arrival times helps distinguish a poor decision from a reading still on its way from the lab.
+
+## Stay within the quality limit before continuing
+
+Cemex says it operated Balcones’ critical assets in autopilot mode and reports 5% more throughput and 3% less energy. [Its 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1076378/000119312526177605/d120395d20f.htm) attributes these figures to AI deployment across mills and kilns, but does not provide the interval series or a quality-deviation rate. Scaling requires another condition: a speed gain must not cross the chemical limit for the raw mix.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cemex/umbral-operativo.html", anim_shell="on") }}
+
+In continuous production, a setpoint can raise tonnage while moving the raw meal toward the edge of specification. A laboratory result arrives later, while sensors and the model recommend real-time changes. If input composition shifts, the same adjustment may no longer be safe. An operator’s decision therefore needs to separate a recommendation inside range from one that must be held until the sample is checked.
+
+The chart is a didactic simulation of one hundred control intervals, not a Cemex measurement. With poorly explicit limits, assume 84 intervals finish within specification and 16 need a hold or correction. If composition limits and a more recent quality signal are added, 92 pass and 8 stop for verification. If every raw-material change also triggers human confirmation before restarting, 97 intervals comply and 3 remain under review. The bars count intervals, not tonnes, hours or energy savings.
+
+The gate for keeping automatic mode would be no more than five of every hundred intervals outside specification, with every critical event traceable. The first state calls for limiting autonomy and checking whether deviations coincide with a mix or sensor change. The second reduces holds but remains three cases above threshold, calling for a supervised campaign. The third clears the threshold in this example, but the test must show that human confirmation does not reduce throughput or move errors downstream to the laboratory.
+
+To validate the real case, I would compare shifts with equivalent fuel, input mix, moisture, calibration and sampling intervals. I would report energy per tonne, accepted production, chemical deviations and operator overrides separately. The 20-F reports aggregate Balcones figures, not an independent control that attributes each point to the software. I would repeat the test during a different raw-material or fuel campaign before copying it to another plant. If output rises while held batches increase or final product quality falls, the 5% and 3% balance is not enough to authorise scale.
 
 ## A ton that finds a buyer
 

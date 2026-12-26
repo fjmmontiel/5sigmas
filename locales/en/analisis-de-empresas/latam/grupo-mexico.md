@@ -4,7 +4,7 @@ seo_title: Grupo México · Rail and terminal dwell time
 description: How Grupo México uses AI to assemble trains and what the average 21.6 hours that wagons spent in terminals in 2025 can tell us.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -139,6 +139,24 @@ The 1,200-day threshold equals forty wagons for thirty days. Returning just thir
 Another difficulty is that cars may belong to different lessors. Suppose the forty equivalent cars are split between two equipment types and a customer requires a minimum reserve of the first during harvest. The return schedule must match each unit number to its expiry date, the shop that checks its condition and the next job for which it was committed.
 
 Cars retained in the fleet have a second chance to generate value. If extra units used to be hired for two peak weeks, using the existing reserve may avoid that short contract. I would substantiate it with the prior year’s extraordinary order and a demand comparison. For the same days I would choose between avoided rent and revenue from a new load according to the alternative that was actually available.
+
+## Fuel per comparable load
+
+GMéxico Transportes says Trip Optimizer adjusts locomotive power to route topography and had been installed on 275 locomotives. [The 2024 annual report, page 114](https://gmxt.mx/wp-content/uploads/2025/04/Reporte_Anual_2024_GMXT.pdf#page=114) describes the mechanism, not causal savings by trip. To decide whether to change operations, compare fuel per ton-kilometre on the same route and load.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/umbral-operativo.html", anim_shell="on") }}
+
+Assume two trains carry 10,000 tons over a 500 km route. Each trip produces five million ton-kilometres. The chart compares diesel litres per million ton-kilometres with load and route profile held constant. This is hypothetical, not GMXT data. If one train is lighter or avoids a grade, comparing total litres is misleading.
+
+At 420 litres per million ton-km versus a 450 baseline, the example saves 30 litres per million. The operator could keep the pilot while checking that delays, braking or wear do not rise. Returning a leased wagon also requires checking future demand and capacity; fuel savings alone are insufficient if they create a peak-season bottleneck.
+
+At 455, the train uses five litres more than baseline. Before concluding the optimizer reduced efficiency, separate weather, congestion, power or load and review locomotive logs. If the gap persists on comparable trips, tune settings and retain the prior configuration until validated. The metric is normalized by transport work, not distance alone.
+
+At 500, the increase is 50 litres per million, enough to investigate and stop automatic expansion. Review idling, locomotive assignment, stopped time and fuel-sensor quality. Lower fuel from slower running can raise crew cost or miss a customer window, so operations should optimize total service cost.
+
+The dataset includes fuel issued, net tons, kilometres, route, grade, speed, weather, train and locomotive. Compare the same season, direction and consist, and reserve control trips. The corporate report confirms the system was on 275 locomotives but gives no locomotive baseline or result distribution. Internal measurement must establish return.
+
+Expand automated control only if fuel intensity falls without hurting punctuality, safety or availability. If one route improves and another worsens, restrict use by topographic profile and review assignments. Wagon purchase or return still depends on demand, maintenance and contracts. Logging fuel, ton-km and service delivered keeps the decision separate from group-wide sales.
 
 ## The half-empty departure
 
