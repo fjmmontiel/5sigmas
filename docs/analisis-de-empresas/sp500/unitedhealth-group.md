@@ -4,7 +4,7 @@ seo_title: UnitedHealth Group · Cómo aplica la IA
 description: Atender consultas sobre prestaciones y trámites · Preparar el historial antes de una visita de HouseCalls
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: unitedhealth-group-video.mp4
@@ -97,6 +97,24 @@ En la evaluación separaría además las solicitudes de aclaración de las que c
 De cuarenta discrepancias ficticias, el sistema encuentra 36 expedientes. Si doce necesitan otra gestión, solo 24 se aclaran en esa conversación. Mediría el tiempo hasta resolver las dieciséis restantes, incluidas las cuatro que quedaron sin localizar.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/decision.html", anim_shell="on") }}
+
+## Consulta, cobertura y confirmación
+
+La página corporativa actual afirma que el 90 % de usuarios de Avery obtiene respuestas directamente y que el sistema transfiere contexto cuando necesita apoyo humano. [La información de IA de UnitedHealth Group](https://www.unitedhealthgroup.com/uhg/commitment/ai-innovation.html) no define el periodo ni si «respuesta directa» confirma cobertura o prestación. Una consulta sobre cobertura no garantiza que el servicio esté autorizado.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/umbral-operativo.html", anim_shell="on") }}
+
+El afiliado puede preguntar el estado de una reclamación, consultar un beneficio o confirmar si una prestación concreta está cubierta. Son preguntas de distinto riesgo. Un estado administrativo puede aparecer en el expediente. La cobertura depende del plan y sus condiciones. La confirmación de prestación puede requerir proveedor, código, autorización y fecha. Cuando faltan datos, el asistente debe derivar a un representante.
+
+El ejemplo distribuye cien consultas entre respuesta informativa directa y derivación humana. Para estados de reclamación, 90 se responden y 10 se derivan. En cobertura, 60 se responden y 40 requieren revisar el plan. Para confirmar una prestación, solo 20 se resuelven sin representante y 80 se derivan. Son volúmenes ficticios, no tasas de Avery.
+
+La derivación útil debe incluir el motivo, plan, proveedor, fecha y lo ya explicado, con permiso del afiliado. Así se evita pedirle que repita la historia. El agente no debe convertir una explicación general en garantía de pago. Si una respuesta no puede verificar elegibilidad o autorización, debe identificar esa incertidumbre y escalar antes de que el miembro incurra en un gasto.
+
+Para evaluar el servicio, UnitedHealthcare necesitaría publicar consultas únicas por categoría, respuestas directas revisadas, derivaciones, llamadas repetidas, correcciones y cierre dentro de una ventana constante. El porcentaje de usuarios que obtiene respuesta directa no informa cuántas consultas tuvieron, ni si la respuesta fue correcta, ni si la reclamación se pagó como se esperaba.
+
+La política de derivación cambia con la pregunta. Una consulta de estado puede resolverse con información disponible. Una pregunta de cobertura necesita cotejo del plan. La confirmación de prestación debe remitirse si requiere juicio o autorización. El coste de un exceso de derivaciones es tiempo de atención; el de una respuesta incorrecta puede ser una factura inesperada o atención retrasada.
+
+La página de IA aporta una métrica de respuesta directa, pero sin su definición ni seguimiento no equivale a resolución. El lanzamiento inicial publicado en marzo de 2026 describe población con acceso, no uso. Una evaluación económica debería medir coste por consulta correcta y resuelta, recontacto y escalación, con alcance separado por mercado y tipo de plan.
 
 ## HouseCalls y la preparación
 

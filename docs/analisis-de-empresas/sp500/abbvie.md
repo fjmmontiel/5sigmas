@@ -4,7 +4,7 @@ seo_title: AbbVie · Anticipar trabajo de mantenimiento y detectar errores de mo
 description: Mantenimiento · Dar al equipo información antes de un fallo · Montaje manual · Revisar un paso durante el trabajo
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: abbvie-video.mp4
@@ -69,6 +69,24 @@ Una guía tradicional puede mostrar el orden de los pasos y exigir una comprobac
 Una diferencia visual puede ser una pieza ausente o un ángulo de cámara poco favorable. El operario necesita distinguir la señal y poder pedir revisión cuando hay ambigüedad. La evidencia de un paso correcto debe relacionarse con la unidad física. Si se cuentan fotogramas, un único dispositivo puede generar numerosos aciertos aparentes. Una muestra independiente de unidades terminadas permite evaluar errores que escaparon al control. Las unidades sin alerta deben estar representadas en esa muestra para estimar omisiones.
 
 Los falsos rechazos también tienen consecuencias. Una revisión puede liberar una unidad o requerir retrabajo. El tiempo de espera puede afectar al lote si la aceptación se hace por grupos. Conviene registrar avisos únicos, confirmaciones, revisiones y resultado final. Los criterios de calidad prevalecen sobre el coste medio. Una categoría de defecto grave puede exigir una revisión específica aunque sea poco frecuente. La comparación debe evaluar el coste por unidad aceptada bajo los controles aplicables.
+
+## Dos señales, dos revisiones
+
+AbbVie describe dos señales de planta que terminan en decisiones distintas: registros de mantenimiento para advertir necesidad de equipo y visión que compara pasos de montaje con una imagen de referencia. [El artículo corporativo de junio de 2026](https://www.abbvie.com/who-we-are/our-stories/five-technologies-transforming-how-we-make-medicines.html) dice que la persona revisa discrepancias. No publica precisión ni resultados por línea.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/abbvie/umbral-operativo.html", anim_shell="on") }}
+
+Una alerta de mantenimiento se basa en historial de equipo y puede llevar a inspección antes de una avería. Una discrepancia visual aparece durante el montaje de un dispositivo y pide comprobar componente, orientación o secuencia. Ninguna señal sustituye por sí sola el criterio del técnico. Tampoco se deben combinar ambas aplicaciones como una tasa única de calidad.
+
+El ejemplo compara 100 casos hipotéticos de cada flujo. Para mantenimiento, 20 señales requieren inspección. En montaje, 12 discrepancias se confirman al comparar con la referencia. Si suben las confirmaciones, el equipo investiga la causa y corrige instrucciones. Si hay muchas marcas no confirmadas, ajusta iluminación, encuadre o umbral antes de ampliar el sistema. No son resultados observados de AbbVie.
+
+La métrica de mantenimiento sería fallos confirmados por cada alerta revisada y tiempo desde aviso hasta intervención. La visual mediría errores de montaje encontrados antes de completar la unidad y defectos descubiertos en control final. Sus denominadores no son intercambiables: una máquina puede recibir muchas alertas y un producto varias imágenes. Cada flujo necesita identificación de activo o unidad.
+
+Una evaluación útil conservaría imagen o señal de entrada, decisión humana, causa confirmada, acción y resultado posterior. Para montaje, lotes comparables deberían seguir la misma instrucción y revisión final. Para mantenimiento, se necesita una ventana de fallo y un contrafactual que distinga averías evitadas de sustituciones prematuras. Los costes incluyen tiempo de revisión, parada, rechazo y retrabajo.
+
+El umbral cambiaría según el riesgo. Una discrepancia en un componente crítico exige parar y verificar, mientras una variación inocua puede registrarse sin detener la línea. Una alerta de equipo con alta consecuencia justifica una inspección adicional. Si el sistema marca demasiado, puede ralentizar el flujo; si deja pasar fallos, aumenta riesgo de calidad.
+
+El artículo corporativo acredita la función descrita, no la mejora medida. En el escenario hipotético, 20 señales de mantenimiento validadas indicarían que se revise el plan preventivo. Doce discrepancias visuales confirmadas justificarían corregir el paso de montaje. Esas decisiones pertenecen a procesos separados y no prueban una sola ganancia económica de IA.
 
 ## De la señal a una intervención aceptada
 

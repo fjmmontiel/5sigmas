@@ -4,7 +4,7 @@ seo_title: IBM · Cómo aplica la IA
 description: Atender consultas y gestiones de personal · Preparar y aprobar asientos contables
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: ibm-video.mp4
@@ -87,6 +87,20 @@ En un ejemplo con sesenta solicitudes listas cada mañana y capacidad para firma
 {{ include_html("snippets/analisis-de-empresas/sp500/ibm/decision.html", anim_shell="on") }}
 
 Al valorar la experiencia de [IBM como primer usuario](https://www.ibm.com/case-studies/ibm-client-zero) pediría la antigüedad de las cartas pendientes además del número emitido. El plazo de la más antigua detectaría solicitudes difíciles que los promedios ocultan.
+
+## Una respuesta informativa no autoriza un cambio
+
+IBM describe AskHR como una combinación de autoservicio digital para tareas rutinarias y asesores humanos para casos complejos. Su [caso AskHR](https://www.ibm.com/case-studies/ibm-askhr) declara más de 80 tareas automatizadas y 2,1 millones de conversaciones al año, pero no define conversación resuelta ni recontacto. Una consulta sobre una política y un cambio en datos personales no tienen el mismo permiso. El indicador operativo debe seguir el caso hasta la respuesta o la aprobación requerida.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ibm/umbral-operativo.html", anim_shell="on") }}
+
+Una persona puede preguntar cuántos días de permiso le quedan o solicitar que cambie su cuenta bancaria. En el primer caso, AskHR puede recuperar la política y el dato asociado a la identidad, responder con una fuente vigente y permitir que la persona compruebe el cálculo. En el segundo, el agente debe verificar identidad, mostrar el cambio, comprobar la autorización y dejar evidencia antes de actualizar un registro. Si falta un permiso o la política exige una firma, el caso se deriva. El agente no debería transformar una conversación en una escritura silenciosa.
+
+El gráfico es hipotético y compara verificaciones por solicitud. Las barras suman controles automatizados y pasos de revisión humana. Una pregunta informativa requiere comprobar política y perfil, sin modificar datos. Una actualización de dirección añade una confirmación antes de guardar. Un cambio bancario exige validación reforzada y aprobación conforme a la política. Son pasos didácticos, no recuentos observados por IBM. La decisión central es si se permite responder, guardar o derivar, no cuántas conversaciones entran al sistema.
+
+La prueba real necesita solicitudes elegibles, respuestas correctas, gestiones completadas, reaperturas, recontactos, escalaciones y minutos humanos por tipo de tarea. Las 2,1 millones de conversaciones no equivalen a cierres correctos. Para estimar ahorro neto también se incluyen licencias, integración, revisión y coste de los errores. Jobotx y el trabajo financiero deben permanecer separados: un asiento preparado no es una consulta de RR. HH. ni una gestión completa.
+
+El responsable debe conservar la fuente, identidad validada, permiso, cambio propuesto y aprobador. Si la persona no se autentica, AskHR responde a información general o deriva, pero no modifica datos. Si una firma es obligatoria, el expediente espera la autorización en vez de contar como terminado. La conclusión cambiaría con una medición por tarea que mostrara resolución correcta, recontacto y coste total frente al portal anterior. La automatización gana valor cuando cierra la gestión bajo permiso correcto, no cuando solo acorta la conversación.
 
 ## La cuenta del tiempo de personal
 

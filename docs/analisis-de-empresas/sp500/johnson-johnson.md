@@ -4,7 +4,7 @@ seo_title: Johnson & Johnson · Cómo aplica la IA
 description: Priorizar centros para ensayos · Preparar decisiones de inventario y distribución
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: johnson-johnson-video.mp4
@@ -59,6 +59,22 @@ Un centro puede parecer adecuado por población disponible y carecer de capacida
 Para evaluar cobertura conviene revisar una muestra de centros no seleccionados. Si solo se examinan candidatos, el equipo conoce la precisión de sus sugerencias y desconoce cuántas opciones relevantes quedaron fuera. Una referencia elaborada por especialistas puede identificar discrepancias. La cobertura debe examinarse por región y características pertinentes del estudio. Los datos pueden representar peor a instituciones pequeñas o con registros menos completos. La falta de datos no demuestra ausencia de participantes elegibles. Una evaluación humana puede mantener esos casos como incertidumbre explícita.
 
 La política de J&J sobre ensayos describe responsabilidades y protección de participantes. Su política de IA incluye privacidad y equidad. Son principios de gobierno publicados. La aplicación a cada protocolo requiere comprobar acceso autorizado, criterios de elegibilidad aprobados y revisión de decisiones. La selección de un centro no autoriza reclutar fuera del protocolo ni demuestra que un producto esté aprobado. Como ejemplo de alcance regulatorio independiente, la ficha FDA de Tremfya de 2026 especifica indicaciones y poblaciones concretas. Esa autorización no procede del sistema de selección de centros. [Política de ensayos](https://www.jnj.com/policies-reports/our-position-on-conducting-clinical-trials#page=2) · [Política de IA](https://www.jnj.com/policies-reports/doing-the-right-thing-artificial-intelligence-and-ethics#page=4) · [FDA, ficha Tremfya](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761061s034lbl.pdf#page=1)
+
+## Un candidato no es un participante
+
+J&J describe una secuencia concreta: los modelos localizan centros donde podría haber pacientes pertinentes y Clinical Trial Operations evalúa después la probabilidad de incorporar cada centro. [La explicación corporativa de reclutamiento con IA](https://www.jnj.com/innovation/artificial-intelligence-in-healthcare) no da resultados por protocolo. Un centro sugerido, una población elegible y una persona que consiente participar son tres etapas distintas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/johnson-johnson/umbral-operativo.html", anim_shell="on") }}
+
+La diferencia cambia la decisión del equipo. Si una lista amplia genera llamadas a centros sin recursos o sin población pertinente durante la ventana del estudio, la carga de factibilidad sube sin acelerar el reclutamiento. Si el umbral es demasiado estricto, instituciones válidas pueden quedar fuera y la muestra perder diversidad. El objetivo no debería ser maximizar sugerencias, sino localizar centros que superen criterios definidos y puedan ejecutar el protocolo.
+
+El gráfico es hipotético y parte de cien centros examinados por el equipo. Compara cuántos aparecen como candidatos potenciales con cuántos pasan una evaluación operativa. Una selección amplia puede dejar veinte candidatos y ocho evaluaciones aprobadas. Un filtro más preciso puede producir doce candidatos y ocho aprobados. Un filtro restrictivo puede presentar ocho y aprobar siete, pero no revela cuántos centros adecuados se descartaron. Ninguna cifra representa rendimiento publicado por J&J.
+
+Los números no miden pacientes. Una evaluación aprobada significa que el centro parece capaz de participar, no que haya localizado personas elegibles, que el comité haya activado el centro ni que alguien haya sido enrolado. La participación requiere criterios del protocolo, contacto autorizado, consentimiento informado y capacidad para completar visitas. El modelo no sustituye esos pasos ni decide elegibilidad clínica individual.
+
+Para saber si la priorización aporta valor, el protocolo necesita conservar el denominador de centros revisados y registrar identificados, contactados, evaluados, activados y abiertos a reclutamiento. El equipo debe comparar tiempo a activación y pacientes enrolados por centro activo con un proceso previo comparable. También conviene auditar centros no sugeridos para medir cobertura y revisar diferencias por región, tamaño institucional y población atendida. Una tasa alta de aprobación entre pocos candidatos no descarta omisiones.
+
+La métrica de decisión combina horas de factibilidad por centro activado, tiempo hasta el primer participante y representatividad alcanzada frente al protocolo. Debe incluir costes de llamadas fallidas y centros que no abren. Si se reduce el número de evaluaciones pero aumenta el tiempo hasta enrolar, el filtro no mejora el estudio. Si activa centros antes sin estrechar la diversidad ni incumplir criterios, merece una prueba más amplia. J&J comunica objetivos de velocidad y representatividad, pero no publica estas medidas comparativas. Por tanto, cualquier inversión requiere resultados trazables del protocolo, revisión humana y protección de datos desidentificados.
 
 ## Agent Alpha reúne información de suministro
 

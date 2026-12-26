@@ -5,7 +5,7 @@ description: Prioritize clinical trial sites · Inform inventory and distributio
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -42,6 +42,22 @@ A site may look suitable from its available population and lack operational capa
 To assess coverage, review a sample of unselected sites. Examining candidates alone reveals suggestion precision while leaving unknown how many relevant options were missed. A specialist-developed reference may identify discrepancies. Coverage should be examined by region and relevant study characteristics. Smaller institutions or those with less complete records may be poorly represented. Missing data does not establish an absence of eligible participants. Human assessment can retain those cases as explicit uncertainty.
 
 J&J’s trials policy describes responsibilities and participant protection. Its AI policy includes privacy and fairness. These are published governance principles. Applying them to a protocol requires checking authorised access, approved eligibility criteria and decision review. Selecting a site does not authorise recruitment outside the protocol or establish product approval. As an independent regulatory example, the 2026 FDA Tremfya label specifies particular indications and populations. That authorisation does not arise from site selection software. [Trials policy](https://www.jnj.com/policies-reports/our-position-on-conducting-clinical-trials#page=2) · [AI policy](https://www.jnj.com/policies-reports/doing-the-right-thing-artificial-intelligence-and-ethics#page=4) · [FDA Tremfya label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761061s034lbl.pdf#page=1)
+
+## A candidate is not a participant
+
+J&J describes a specific sequence: models locate sites where relevant patients may be present, then Clinical Trial Operations assesses the likelihood of bringing each site into a study. [The company’s account of AI-enabled recruitment](https://www.jnj.com/innovation/artificial-intelligence-in-healthcare) gives no protocol-level results. A suggested site, an eligible population and a person who consents to participate are three different stages.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/johnson-johnson/umbral-operativo.html", anim_shell="on") }}
+
+The distinction changes the team’s decision. If a broad list leads to calls to sites without the resources or relevant population during the study window, feasibility workload rises without speeding recruitment. If the threshold is too strict, valid institutions may be excluded and the sample may lose diversity. The goal should not be to maximize suggestions, but to find sites that meet defined criteria and can run the protocol.
+
+The chart is hypothetical and starts with one hundred sites screened by the team. It compares how many appear as potential candidates with how many pass an operational assessment. A broad selection may leave twenty candidates and eight approved assessments. A more precise filter may produce twelve candidates and eight approvals. A restrictive filter may present eight and approve seven, but does not show how many suitable sites were discarded. None of these figures represents J&J-published performance.
+
+The numbers do not measure patients. An approved assessment means a site appears able to participate, not that eligible people have been found, the site has been activated or anyone has enrolled. Participation requires protocol criteria, authorised outreach, informed consent and the ability to complete visits. The model does not replace these steps or decide individual clinical eligibility.
+
+To determine whether prioritisation adds value, a protocol needs to retain the denominator of sites screened and record those identified, contacted, assessed, activated and open to recruitment. The team should compare time to activation and enrolled patients per active site with a comparable prior process. It should also audit sites not suggested to measure coverage and examine differences by region, institution size and population served. A high approval rate among few candidates does not rule out omissions.
+
+The decision metric combines feasibility hours per activated site, time to the first participant and representativeness achieved against the protocol. It should include the cost of unsuccessful calls and sites that never open. If fewer assessments still mean a longer time to enrol, the filter does not improve the study. If it activates sites earlier without narrowing diversity or violating criteria, it merits a wider trial. J&J reports speed and representativeness as goals, but publishes none of these comparative measures. Any investment therefore requires traceable protocol results, human review and protection of de-identified data.
 
 ## Agent Alpha brings supply information together
 

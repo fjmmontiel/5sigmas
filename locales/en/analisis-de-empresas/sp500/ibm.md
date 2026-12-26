@@ -5,7 +5,7 @@ description: Handle employee questions and requests · Prepare and approve journ
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -70,6 +70,20 @@ In an example with sixty requests ready each morning and capacity to sign fifty,
 {{ include_html("snippets/analisis-de-empresas/sp500/ibm/decision.html", anim_shell="on") }}
 
 When assessing [IBM’s experience as its own first customer](https://www.ibm.com/case-studies/ibm-client-zero), I would request the age of pending letters alongside the number issued. The oldest request would reveal difficult cases averages can hide.
+
+## An information answer does not authorize a change
+
+IBM describes AskHR as a combination of digital self-service for routine tasks and human advisers for complex cases. Its [AskHR case study](https://www.ibm.com/case-studies/ibm-askhr) reports more than 80 automated tasks and 2.1 million annual conversations, but does not define a resolved conversation or repeat contact. A policy question and a personal-data change do not need the same permission. The operating measure should follow a case through its answer or required approval.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ibm/umbral-operativo.html", anim_shell="on") }}
+
+An employee may ask how many leave days remain or request a bank-account change. In the first case, AskHR can retrieve the policy and identity-linked data, answer with a current source and let the employee check the calculation. In the second, the agent must verify identity, show the proposed change, check authorization and retain evidence before updating a record. If permission is missing or policy requires a signature, the case is routed to a person. The agent should not turn a conversation into a silent write.
+
+The chart is hypothetical and compares checks per request. The bars add automated controls and human review steps. An information query checks policy and profile without changing data. An address update adds a confirmation before saving. A bank change requires stronger validation and approval under policy. These are teaching examples, not IBM observed counts. The central decision is whether to answer, save or route, not how many conversations enter the system.
+
+A real test needs eligible requests, correct answers, completed transactions, reopenings, repeat contacts, escalations and human minutes by task type. The 2.1 million conversations do not equal correct closures. Net savings also include licenses, integration, review and error costs. Jobotx and finance work should remain separate: a prepared journal entry is not an HR conversation or completed HR transaction.
+
+The owner should retain source, verified identity, permission, proposed change and approver. If the employee is not authenticated, AskHR can provide general information or route the case, but should not edit data. If a signature is required, the case waits for authorization rather than counting as done. Evidence that could change the conclusion is a task-level measure of correct resolution, repeat contact and total cost against the previous portal. Automation creates value when it closes the request under the right permission, not merely when it shortens the conversation.
 
 ## Accounting for HR time
 

@@ -4,7 +4,7 @@ seo_title: Arista Networks · Verificar una versión y entender una anomalía
 description: Ingeniería · Revisar antes de publicar · Operación de red · De un síntoma a una decisión
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: arista-networks-video.mp4
@@ -73,6 +73,20 @@ Un hallazgo confirmado puede requerir una decisión de prioridad. Algunas correc
 El control de versiones ayuda a fijar la información disponible cuando se tomó una decisión. Una revisión posterior puede conocer un problema que todavía no se había observado al publicar. Para juzgar la decisión original, conviene reconstruir primero qué sabía el equipo en aquel momento. Después puede estudiarse si una comprobación adicional habría cambiado el resultado. Mantener ambas preguntas separadas evita exigir retrospectivamente al proceso una información que no tenía. También permite identificar dónde convendría invertir en pruebas o documentación para futuras versiones.
 
 El responsable de una entrega necesita una vista de las decisiones pendientes. Una lista extensa puede incluir asuntos duplicados, excepciones aprobadas y hallazgos que requieren trabajo. Una comparación útil muestra cuánto tiempo permaneció cada categoría abierta y qué capacidad se destinó a revisarla. Si un equipo cierra rápidamente muchas observaciones repetidas, su tasa de cierre mejora sin que necesariamente cambie la calidad de la entrega. Conservar la relación entre observación, decisión y versión permite comprobar si el esfuerzo llegó a los asuntos relevantes.
+
+## Un defecto reproducible detiene la publicación
+
+Arista afirma que usa IA en desarrollo y seguridad y que ha publicado correcciones halladas con esta capacidad. Su [publicación sobre amenazas a velocidad de máquina](https://blogs.arista.com/blog/racing-against-machine-speed-threats) describe la práctica, pero no ofrece tasa de hallazgo, defectos omitidos ni comparador. El proceso relevante empieza cuando una herramienta señala un cambio de código. La decisión no es aceptar el hallazgo en automático, sino comprobarlo, bloquear el candidato cuando corresponda y repetir las pruebas tras la corrección.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/umbral-operativo.html", anim_shell="on") }}
+
+Una revisión de software reúne código, dependencias, configuración y pruebas. Si aparece una posible vulnerabilidad, el equipo de seguridad reproduce el caso y determina alcance y severidad. El dueño del cambio corrige el defecto. El pipeline vuelve a ejecutar pruebas funcionales y de seguridad antes de permitir la publicación. Un aviso falso puede retrasar una versión y consumir horas. Un defecto omitido puede llegar a una red en servicio y exigir una corrección urgente. Ambos costes deben aparecer en la medida.
+
+El gráfico es hipotético y compara horas de evaluación inicial y reparación hasta una decisión de publicación. Un hallazgo reproducible y de bajo impacto puede resolverse dentro del ciclo normal. Una vulnerabilidad que afecta varias versiones exige revisar más componentes. Una señal ambigua requiere investigación antes de bloquear o descartar; la presión de fecha no debe convertir incertidumbre en aprobación. Las barras suman análisis inicial y revisión/corrección humana. No representan tiempos de Arista ni muestran que IA sea más rápida que el proceso anterior.
+
+Para comprobar el efecto se necesitan cambios revisados, hallazgos confirmados, falsos positivos, defectos escapados, tiempo hasta corrección, regresiones y releases demoradas, todos con denominadores comparables. La empresa debería comparar versiones del mismo alcance y registrar qué hallazgo provino de IA, regla determinista o revisión humana. Una corrección publicada confirma que el hallazgo tuvo consecuencia, pero no demuestra cuántos defectos se habrían escapado sin IA.
+
+El criterio de lanzamiento debe seguir severidad y evidencia reproducible. Si la prueba encuentra un defecto, el candidato queda bloqueado hasta corregirlo y repetir la suite. Si la alerta no se reproduce, se documenta y se libera solo bajo aprobación del responsable. Una serie que mostrara menos defectos críticos escapados sin más falsos bloqueos podría sostener una mejora. Sin esos datos, Arista acredita una práctica de seguridad, no una ganancia cuantificada.
 
 ## CloudVision y la cronología
 

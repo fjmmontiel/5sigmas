@@ -4,7 +4,7 @@ seo_title: "Tesla · De asistir al conductor a operar un viaje"
 description: "Qué decisiones toma el conductor con asistencia supervisada y qué requisitos añade operar una flota de vehículos de Tesla."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: tesla-video.mp4
@@ -97,6 +97,20 @@ La investigación de NHTSA se refiere a situaciones concretas de visibilidad red
 La experiencia del usuario incluye comprender qué tarea sigue siendo suya. Una comunicación comercial que sugiera autonomía puede generar expectativas incorrectas. Las instrucciones del fabricante exigen supervisión activa. Para evaluar comprensión habría que observar si los usuarios identifican esa responsabilidad y reconocen sus límites. Una encuesta de satisfacción puede aportar información de experiencia, aunque carece de exposición y gravedad para medir seguridad.
 
 Un resultado favorable en una prueba limitada necesita interpretarse dentro de sus condiciones. Los sucesos graves son infrecuentes y requieren exposición suficiente para estimar tasas con precisión. Una ausencia de sucesos en una muestra pequeña deja incertidumbre. Para una decisión responsable conviene comunicar tanto los resultados observados como la amplitud de esa incertidumbre y las condiciones no cubiertas por el estudio.
+
+## Una asistencia exige margen para recuperar el control
+
+Tesla Support define FSD (Supervised) como asistencia que requiere supervisión activa y dice que no convierte el vehículo en autónomo. La [ficha oficial de FSD](https://www.tesla.com/support/fsd) asigna al conductor la atención y capacidad de intervenir. Esa condición describe cómo debe usarse el producto. No mide siniestros, intervención por viaje ni seguridad frente a una alternativa. La diferencia importa al evaluar el valor de una suscripción: la asistencia puede reducir ciertas tareas sin transferir la responsabilidad de conducir.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/tesla/umbral-operativo.html", anim_shell="on") }}
+
+Durante una ruta, el sistema puede guiar, cambiar de carril o ejecutar maniobras bajo supervisión. El conductor sigue atento a la carretera, reconoce una situación que exige intervención y toma el control. La interfaz emite avisos de atención y puede suspender funciones tras incumplimientos. Un indicador de uso no demuestra que la persona estuviera preparada. Para entender el mecanismo, la medición debe separar el tiempo del aviso, la respuesta y las condiciones de tráfico.
+
+El gráfico es hipotético y compara segundos disponibles antes de una situación que requiere acción con segundos de respuesta del conductor. No describe el rendimiento de Tesla ni recomienda confiar en el sistema. En un aviso claro con tiempo suficiente, la persona puede recuperar el control. Si los intervalos coinciden, no hay margen y el diseño debe reducir ambigüedad y permitir una intervención inmediata. Si el tiempo disponible es menor, la condición ya exige una respuesta más rápida que el ejemplo puede modelar; el sistema debe seguir bajo supervisión y la situación no se presenta como resuelta.
+
+Una evaluación de seguridad necesitaría viajes comparables, exposición por milla, tipos de carretera, clima, intervenciones, avisos, desactivaciones y eventos con daño. También debe distinguir función disponible de función usada y uso supervisado de autonomía. La página de soporte no publica esa serie. Ingresos por suscripción y kilómetros conducidos tampoco prueban una reducción causal de riesgo. El coste real del conductor incluye atención continua, formación y responsabilidad, incluso si algunas maniobras se automatizan.
+
+La decisión de producto no debería ocultar el requisito: si el conductor no puede atender o responder, no debe usar la función. Una prueba puede comparar versiones y condiciones sin retirar supervisión ni tratar la ausencia de accidentes en una muestra pequeña como prueba suficiente. La tesis cambiaría con evidencia independiente, exposición definida y comparador equivalente que mostrara menos riesgo manteniendo intervención disponible. Hasta entonces, FSD (Supervised) es asistencia con responsabilidad humana, no autonomía demostrada.
 
 ## La operación de Robotaxi
 

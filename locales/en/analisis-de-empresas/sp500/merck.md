@@ -5,7 +5,7 @@ description: What Merck sells and where efficiency matters · CAKE · Preparing 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -42,6 +42,24 @@ AWS reports reductions of up to 90% in assessment duration and 30–70% in manua
 A proposal may affect several markets with different requirements. Suggestion quality depends on current relationships. An old reference may have been correct for an earlier change and cease to apply to the current request. The reviewer needs jurisdiction, version and effective date. If scope data is missing, the system should support clarification. A traceable record helps reconstruct the decision when an obligation changes or an omission is discovered.
 
 Comparison with conventional search should include the work of maintaining the obligations register. An expert can find references through search and filters when the register is well organised. CAKE may reduce work linking dispersed documents. The test needs to observe both methods using the same available information. If a new register improves both, separate that effect from model suggestions. The relevant outcome is a correct, reviewed assessment with references needed to defend it.
+
+## The suggestion before approval
+
+Merck and AWS describe CAKE as a tool that identifies markets and regulatory requirements affected by a change proposal. [The 2021 case study](https://aws.amazon.com/solutions/case-studies/merck/) says recommendations link to regulations and an internal repository, while a scientist performs the assessment. A change affecting two markets can trigger different rules.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/merck/umbral-operativo.html", anim_shell="on") }}
+
+A change to a raw material or process is not assessed in the abstract. The owner needs to know which product, site and market are affected, and which rule requires notification or approval. CAKE may help locate references; it does not authorise implementation. Scientific and regulatory review retains the decision and its trace.
+
+The chart uses two hypothetical markets with requirements detected by the engine and references confirmed through review. In the first state, 8 of 10 references are validated and two remain to search. In the second, six are validated and four remain pending. In the third, only three are validated: the assessment should not close or the product change proceed until the other seven are resolved.
+
+Confirmation requires checking each link against current rules, jurisdiction, product and effective date. The analyst must distinguish a reporting obligation from prior approval. If the graph returns a rule from another market or an obsolete version, the cost may be a delayed lot or an unauthorised change. Link accuracy alone does not measure regulatory safety.
+
+A file-level test would retain the proposal, markets, suggested references, rule version, corrections and final decision. It would measure assessment hours, omitted references, false matches and returned changes. Time should only be compared across files of similar complexity. AWS’s maximum reduction was from its pilot and cannot be transferred to a full portfolio.
+
+The next step depends on the share verified. At 8/10, the team can continue with bounded review. At 6/10, it should expand manual search and correct market data. At 3/10, reject the automated recommendation and rebuild the regulatory map. Waiting costs extra work; proceeding on a wrong rule can cause a deviation and regulator notification.
+
+The corporate case supports an assistance function and pilot outcomes reported by AWS. It does not establish uniform accuracy or current deployment across markets. Regulatory decisions remain human-owned. The hypothetical visual shows where to stop when a suggested reference fails jurisdiction and validity checks.
 
 ## MANTIS brings indicators to teams
 

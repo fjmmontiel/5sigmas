@@ -4,7 +4,7 @@ seo_title: GE Aerospace · Cómo aplica la IA
 description: Revisar imágenes de álabes con el motor instalado · Anticipar piezas para visitas al taller
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: ge-aerospace-video.mp4
@@ -83,6 +83,20 @@ La revisión de una muestra permite examinar si la mejora se mantiene fuera de l
 La gestión del cambio necesita documentar cuándo se incorporó la herramienta a cada instalación. Si coinciden cambios de formación, turnos y herramientas, una comparación antes y después mezcla sus efectos. Un despliegue escalonado puede ofrecer una referencia mejor cuando existen instalaciones comparables. Los resultados deben conservar las condiciones de cada periodo para evitar que una mejora operativa ajena se atribuya al análisis de imágenes.
 
 Una muestra de evaluación puede separar trabajos por complejidad y experiencia del personal. Si la asistencia se utiliza sobre todo en casos sencillos, el promedio puede favorecerla. Conviene registrar criterios de elegibilidad antes del ensayo y mantener los casos excluidos visibles. La decisión de extender el uso a otra categoría requiere evidencia específica sobre calidad y duración.
+
+## Una inspección más corta no equivale a una visita más corta
+
+GE Aerospace informa que su Blade Inspection Tool (BIT) guía a técnicos entrenados para seleccionar imágenes de álabes de turbina y reduce a la mitad el tiempo de inspección, con mayor consistencia. El [comunicado de despliegue](https://www.geaerospace.com/news/press-releases/ge-aerospace-deploys-ai-driven-inspection-tool-maximize-narrowbody-engine-time-wing) dice que más de una docena de instalaciones MRO y clientes LEAP reciben la herramienta; también describe unos tres años de uso en GEnx. No cuantifica el efecto en el tiempo total de visita del motor.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/umbral-operativo.html", anim_shell="on") }}
+
+El técnico obtiene imágenes del álabe Stage 1 con una cámara de inspección. BIT ayuda a seleccionar qué imágenes requieren revisión, pero el inspector examina la zona, confirma si hay un defecto y determina la acción conforme a procedimientos aprobados. Si la imagen no permite concluir, se captura otra vista o se escala el caso. El hallazgo debe conservar el componente, la imagen y la decisión del inspector. La herramienta apoya la revisión; no elimina la responsabilidad técnica ni convierte una señal visual en reparación automática.
+
+El gráfico es hipotético y separa minutos de inspección de minutos de indisponibilidad del motor. El tiempo de inspección puede reducirse mientras el motor sigue esperando repuesto, personal, autorización o una ranura de taller. Si no hay espera externa, la reducción local puede avanzar el retorno. Si una pieza tarda, una inspección que pasa de 30 a 15 minutos quizá no cambie las horas en tierra. Si otra revisión bloquea el despacho, el responsable debe resolver ese cuello de botella antes de atribuir disponibilidad al BIT.
+
+GE comunica que el tiempo de inspección se reduce a la mitad y mejora la precisión, pero no publica muestra, tasa de defectos omitidos, falsas alarmas ni definición de precisión. Para comprobar el resultado, comparar motores y defectos equivalentes, con y sin BIT, manteniendo perfil, técnico, procedimiento y revisión independiente. Registrar minutos de inspección, hallazgos confirmados, repeticiones, reparación, espera de piezas y turnaround completo. No sumar los minutos locales como días recuperados sin demostrar que cambiaron el retorno al servicio.
+
+La decisión de ampliar debe basarse en calidad de hallazgo y carga total. Si el inspector confirma un defecto, la pieza sigue el procedimiento de reparación; si descarta la señal, la justificación queda registrada. Una mejora sería evidencia de inspección más rápida sin defectos escapados y con efecto trazable en la visita. La conclusión cambiaría con una serie publicada que mostrara por separado minutos de inspección y horas hasta retorno, además de casos omitidos. Reducir el tiempo de la tarea no prueba por sí solo mayor disponibilidad.
 
 ## Una pieza puede aparecer en muchas imágenes
 

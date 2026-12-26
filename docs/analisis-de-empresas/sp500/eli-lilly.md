@@ -4,7 +4,7 @@ seo_title: "Eli Lilly · De probar un cambio a incorporarlo a la planta"
 description: "Cómo prueba Eli Lilly cambios de fabricación mediante simulación y qué controles aplica antes de incorporar una herramienta a la planta."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: eli-lilly-video.mp4
@@ -71,6 +71,22 @@ La métrica de volumen requiere cuidado. Contar inspecciones correctas por image
 La FDA determinó en diciembre de 2024 que la escasez de tirzepatida inyectable se había resuelto tras revisar información de disponibilidad, capacidad y demanda. Esa decisión se refiere a la situación nacional evaluada entonces. No identifica qué parte del suministro procedía de un gemelo o de inspección visual. Tampoco garantiza disponibilidad permanente en cada farmacia. Las autorizaciones de producto tienen su propio alcance. La ficha FDA de Mounjaro de 2026 describe su indicación para mejorar el control glucémico en diabetes tipo 2 bajo las condiciones de la etiqueta. No debe inferirse una nueva indicación a partir de mejoras de fabricación. [FDA, memorando de escasez](https://www.fda.gov/media/185577/download?attachment=#page=1) · [FDA, ficha Mounjaro](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s044s045lbl.pdf#page=3)
 
 Las declaraciones de producción, la autorización regulatoria y el resultado clínico responden a preguntas diferentes. Un lote conforme puede llegar al mercado autorizado sin aportar evidencia nueva sobre eficacia clínica. Un estudio clínico, por su parte, no mide horas de línea ni disponibilidad de inventario. La evaluación empresarial debe conservar la jurisdicción y fecha de cada afirmación. Cuando la empresa anuncia una expansión industrial, el calendario de construcción y la cualificación determinan cuándo puede aportar capacidad comercial. La ausencia de una escasez declarada no permite asignar un retorno monetario a una herramienta concreta.
+
+## Una fuente alternativa cambia el riesgo
+
+Lilly presenta dos decisiones que conviene separar: simular una configuración de fábrica y preparar redundancia de suministro. En su página de abastecimiento, la compañía dice que para Foundayo estableció entre dos y tres fuentes cualificadas por cada etapa principal de fabricación y producción en tres regiones. [La política de suministro de Lilly describe esa redundancia](https://sustainability.lilly.com/impactareas/access-supply); no publica aquí cobertura por etapa ni pruebas de recuperación ante una interrupción.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/umbral-operativo.html", anim_shell="on") }}
+
+Una línea puede tener capacidad suficiente en el plan y seguir expuesta a la pérdida de un proveedor, una planta o una región. La pregunta operativa no es solo cuánto produce la red, sino cuántas fuentes aprobadas pueden completar cada paso y si el producto puede moverse entre ellas sin una nueva validación que retrase el suministro. La página afirma que la redundancia mitiga fallos individuales, pero no ofrece tiempos de recuperación ni tasas de interrupción evitadas.
+
+El gráfico es hipotético y representa una etapa crítica, no la red de Lilly. Los dos conteos comparten unidad: fuentes cualificadas capaces de ejecutar la misma etapa. Con una fuente principal y ninguna alternativa, una interrupción deja el paso sin ruta disponible. Añadir una segunda fuente habilita una opción de recuperación, siempre que tenga capacidad y materiales. Una tercera puede diversificar más, pero exige mantener cualificación, auditoría y volumen de prueba. Los valores no son datos observados de Foundayo.
+
+La decisión de inversión cambia cuando una alternativa cumple las especificaciones y supera una prueba de lote, no cuando aparece como proveedor potencial en una lista. El responsable debe comprobar comparabilidad de proceso, registros de calidad, capacidad reservada, plazo de cambio y dependencias compartidas de materias primas. Dos proveedores pueden seguir expuestos al mismo insumo o región y ofrecer menos protección real de la que su número sugiere.
+
+El indicador adecuado es la proporción de etapas críticas con al menos dos fuentes cualificadas, acompañada por capacidad disponible durante el periodo de interrupción elegido. El denominador debe ser el total de etapas principales del producto y la ventana debe distinguir días de recuperación de unidades que pueden liberarse. La prueba compara el plan con y sin una fuente no disponible e incluye validación, transporte, control de calidad y liberación. Una fuente nominal que no puede producir en esa ventana no cuenta como respaldo operativo.
+
+Lilly también atribuye a los gemelos digitales un aumento de volumen de dosis, pero no proporciona un delta ni el contrafactual. Esa afirmación no permite inferir continuidad del suministro ni sustituye la prueba de redundancia. Antes de ampliar una inversión, la empresa tendría que mostrar qué etapa simulada cambió, qué dosis aceptadas se obtuvieron y qué incertidumbre de ejecución quedó. Para la continuidad, el criterio es más concreto: cada fuente alternativa debe demostrar capacidad, calidad y tiempo de entrada bajo el escenario de interrupción relevante.
 
 ## Distribuir herramientas internas con controles
 
