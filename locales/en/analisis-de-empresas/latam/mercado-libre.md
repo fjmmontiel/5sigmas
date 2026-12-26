@@ -4,7 +4,7 @@ seo_title: Mercado Libre · The shopper who would have arrived without the ad
 description: Engage+ helps allocate advertising budgets on Mercado Libre. What a test can reveal about people who would have bought without seeing the ad.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -137,6 +137,24 @@ Advertisers have reason to request a record of the exchange with the adviser. Th
 I would keep recommendations to spend less separately. An audit could reconstruct what two shops with similar margins and stock were told when audiences became more expensive to reach. If both agreed to pay more and ended up losing money, I would review the margin assumptions available to the system before asking it to recommend another increase.
 
 There is another boundary for the data team. A financed purchase can help reconcile the merchant’s proceeds. Sharing details of how the runner paid with the advertiser requires a separate decision. For this evaluation, aggregate group results would suffice. I would restrict who can join records and check that reporting on a rare size cannot identify an individual.
+
+## Purchases added by the campaign
+
+Mercado Ads says Engage+ optimizes audiences, frequency and budget, and that Impact compares exposed and control groups. [The product guide](https://knowledgehub.academy.mercadoads.com/engage) describes the mechanism, not the incrementality of a particular campaign. An advertiser must know how many new purchases appear beyond what would have happened without exposure.
+
+{{ include_html("snippets/analisis-de-empresas/latam/mercado-libre/umbral-operativo.html", anim_shell="on") }}
+
+Assume two comparable groups of 1,000 eligible users: one sees the campaign and one is held out. The metric is new buyers per thousand within a predefined window. Values are hypothetical. Do not mix clicks, visits and purchases or claim Mercado Libre caused observed sales. Hold category, calendar and eligibility constant.
+
+With 42 exposed buyers and 30 in control, the difference is 12 per thousand. The advertiser can maintain spend if margin from those new purchases exceeds incremental cost and the uncertainty interval excludes zero. Check frequency and exclusions so recent buyers are not counted as acquisition.
+
+At 34 versus 30, the lift is four per thousand. Before raising budget, review sample size, saturation and cost per incremental buyer. If unit margin does not cover spend, change creative or format but do not attribute total sales to the algorithm. The platform report should let the advertiser verify window and holdout group.
+
+At 28 versus 30, control leads by two buyers per thousand. Pause expansion and check group balance, cross-exposure and seasonality. A negative result does not prove the campaign destroyed sales if noise is large, but it does not support an incrementality claim either. Repeat with a suitable design and duration or move budget to another test.
+
+Set randomization unit, exposure and purchase windows, new-buyer definition, recent-purchase exclusions and budget by group. Report sample size, conversions, absolute difference, confidence interval and incremental cost. A control exposed through other channels or with a different mix is not a reliable counterfactual. The guide explains control and incrementality but publishes no campaign-specific conditions.
+
+Increase spend when verified incremental sales generate margin after media, discounts and returns. If lift is small or uncertain, keep a bounded test and improve design. If groups are unbalanced, fix measurement before deciding. AI changes delivery and frequency; the economics still depend on a counterfactual and the actual value of each new purchase.
 
 ## The Saturday stockout
 

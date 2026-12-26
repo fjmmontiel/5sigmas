@@ -4,7 +4,7 @@ seo_title: YPF · ¿A qué hora se enteró el ingeniero?
 description: YPF y Corva conectan especialistas con equipos de campo. Un ejemplo calcula cuánto tiempo se gana al detectar una desviación antes.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -108,6 +108,20 @@ Una nota identifica hasta las plataformas que entran en la comparación. Las dos
 En la lámina de YPF el diseño de referencia incluye cuatro pozos por plataforma, una longitud medida de 6.200 metros, una lateral de 3.000 y cincuenta etapas. Dividir el coste de Vista por 2.800 y multiplicar por 3.000 trataría la preparación de la plataforma, el tramo vertical y las otras tres etapas como si todos variasen con la longitud lateral en la misma proporción. Solicitaría las tarifas de cada parte antes de ordenar las dos empresas por eficiencia.
 
 Para estimar qué puede aprender YPF de un pozo vecino me quedaría con la idea de identificar la cohorte de antemano. En la primera prueba elegiría las plataformas anteriores cuyo historial estaba completo al empezar la nueva. En la segunda añadiría las que terminaron mientras se perforaba. Si las conclusiones cambian mucho, parte de la ventaja se debe a la rapidez con que los equipos comparten experiencias nuevas.
+
+## Una recomendación viaja hasta que cambia la roca
+
+Corva describe la colaboración con YPF como un entorno que combina datos de campo, analítica e IA para que especialistas y equipos sigan operaciones de perforación, completación e intervención. [La explicación del proveedor](https://www.corva.ai/blog/ypf-corva-real-time-well-construction) no cuantifica cuántas recomendaciones de un pozo se pueden reutilizar en otro. Esa es una puerta importante para escalar: el mismo nombre de formación no garantiza igual equipo, estado del pozo o respuesta del terreno.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ypf/umbral-operativo.html", anim_shell="on") }}
+
+Una observación del pozo anterior puede ahorrar tiempo en el siguiente, pero copiar un ajuste sin comprobar el contexto también puede aumentar riesgo. La presión, la herramienta, la sección perforada y la calidad de señal cambian. Una sala de integración debería conservar qué dato apoyó cada recomendación y marcar si se aplicó, se modificó o se descartó en el pozo nuevo. La experiencia compartida sirve para formular una hipótesis; no sustituye la revisión de ingeniería local.
+
+El gráfico propone cien recomendaciones históricas que un equipo quiere llevar a una campaña nueva. Entre pozos consecutivos con el mismo equipo y una sección comparable, supongo que 62 pueden reutilizarse tras una comprobación y 38 requieren revalidación local. Si el equipo cambia pero la geología es semejante, 41 se reutilizan y 59 necesitan análisis nuevo. Si cambia la formación, solo 12 son candidatas a reutilización y 88 deben estudiarse para esa condición. Son recomendaciones didácticas, no datos de YPF ni de Corva.
+
+La decisión no es autorizar todo o abandonar el repositorio. Con 62 de cien transferibles, dejaría que el especialista cargue el precedente como punto de partida y mantendría una aprobación antes de modificar parámetros. Con 41, etiquetaría los precedentes como contexto y exigiría una validación de ingeniería completa. Con 12, evitaría que el sistema sugiera valores operativos de la campaña anterior sin una prueba local. La carga de evidencia debe crecer cuando cambia el equipo o la formación.
+
+Para medirlo en campo, clasificaría recomendaciones por tipo de herramienta, etapa, formación y resultado, con la decisión del ingeniero en el pozo receptor. Contaría como reutilizada solo una recomendación que conserva la razón técnica y produce un resultado dentro de la ventana prevista, no una copia de texto. Revisaría además la tasa de reversión y los eventos de seguridad por cohorte. El acuerdo de Corva confirma el entorno conectado y la colaboración, pero no prueba portabilidad del conocimiento. La tesis cambiaría si los precedentes reducen tiempo de diagnóstico en pozos equivalentes sin aumentar correcciones o incidentes.
 
 ## El precio de reservar un especialista
 

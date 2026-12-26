@@ -4,7 +4,7 @@ seo_title: Backus · The second that makes a translation useful
 description: Pilsen Callao launched E-nterpreters for deaf players in Peru. What word counts reveal and how to measure whether a message arrives in time to take part.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -57,6 +57,20 @@ In May 2022 [Xbox described how Playground Games worked with the disability comm
 A player saying “that’s it” might have finished preparing their equipment or discovered they arrived too late. The rest of the turn, tone of voice and another person’s reply help resolve the ambiguity. Waiting for all that information has a cost when the group has just left. I would borrow the studio’s advance review of recurring phrases and set aside a separate test for those that depend on what has yet to happen.
 
 There is another inexpensive alternative to test. Before play begins, players can agree on one specific signal to request a pause and another to confirm readiness. For those two functions I would compare how easy it is to use the team’s convention with free translation. The benefit of interpreting open conversation should be sought in what friends want to say beyond that small repertoire.
+
+## A new word needs local review
+
+Backus describes E-nterpreters as a Discord bot that identifies voices, separates channels and turns conversation into a visual sign-language response. [Pilsen Callao’s launch report](https://www.backus.pe/e-nterpreters-pilsen-callao-crea-una-inteligencia-artificial) says the tool was developed for more than ten months with deaf-gamer communities and underwent usability testing. It publishes no accuracy by expression. Expanding vocabulary requires knowing when a translation is validated and when it needs review by the community using it.
+
+{{ include_html("snippets/analisis-de-empresas/latam/backus/umbral-operativo.html", anim_shell="on") }}
+
+A common word, a regional expression and an invented name for a game object can sound alike and have different signs. If a translation confidently shows the wrong sign, a player may accept an instruction the group meant to correct or lose a turn. A version that does not recognise a term should offer a visible fallback instead of presenting an approximate sign as equivalent. Coverage should be measured by understood meaning, not raw words processed.
+
+The chart is hypothetical and proposes one hundred messages of each type for a joint test with deaf gamers. For common vocabulary, assume 86 messages receive a validated sign and 14 need confirmation. For regional expressions, 62 are validated and 38 go to local review. For new game terms, only 31 are correct without help and 69 need a fallback or consultation. These are test messages, not bot or launch results.
+
+If the product sets a threshold of ten messages per hundred needing review, common vocabulary can enter a limited trial, but the fourteen exceptions must retain a text fallback. Regional expressions remain well above the limit and need each variant validated before a package is distributed to another country. Game terms should not become automatic signs at this result. The team can expand coverage after agreeing on meaning with deaf users and checking that the gesture works at normal game speed.
+
+The test would record the original phrase, language and variety, proposed sign, comprehension by deaf players, time to receive the message and any correction. I would not publish an aggregate that hides differences between communities or games. Backus’s announcement describes participation and usability testing, but not segmented results or current availability. The thesis would change if an independent test shows stable comprehension for common, regional and emerging vocabulary without more interruptions. If performance falls when the country or game changes, the responsible decision is limited coverage with published boundaries.
 
 ## Who decides whether a sign means the same thing
 

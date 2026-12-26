@@ -4,7 +4,7 @@ seo_title: Arca Continental · ¿Qué ve la cámara en la nevera?
 description: Arca Continental invirtió en Sensify. ¿Cuándo compensa cambiar la ruta comercial tras ver un hueco en la nevera de una tienda?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -152,6 +152,20 @@ Con 520 cajas quedan 5.400 pesos. Si las ventas de la semana siguiente caen en 1
 Las 370 cajas netas del segundo escenario se quedan a treinta de las cuatrocientas necesarias para pagar el servicio. El déficit de 1.350 pesos también se puede cubrir por la vía del coste. Si quince de las visitas del mes se pueden resolver por teléfono con un ahorro real de noventa pesos cada una, el saldo llega al equilibrio con las mismas ventas.
 
 Para aceptar esa cuenta buscaría las quince visitas en el programa de la ruta anterior a la llamada. Un aviso que el propio sistema acaba de generar y se resuelve al instante puede ser una buena señal de servicio. Si nadie pensaba ir a la tienda antes de verlo, la llamada no ahorró un viaje. Esa distinción evita que un exceso de avisos genere por sí solo un supuesto ahorro de distribución.
+
+## Tiendas con prueba de venta comparable
+
+Arca Continental anunció inversión en Sensify y colaboración para integrar Cooler Eye en procesos comerciales del canal tradicional. [El comunicado corporativo](https://www.arcacontal.com/en/noticia/financial/arca-continental-invests-startup-enhance-traditional-channel-ai-cooling-equipment) describe una cámara que observa el interior y exterior del refrigerador, pero no informa cuántas tiendas se conectaron ni una venta incremental. Antes de usar una alerta para cambiar rutas, el equipo debe distinguir instalación documentada de evidencia comparable de venta.
+
+{{ include_html("snippets/analisis-de-empresas/latam/arca-continental/umbral-operativo.html", anim_shell="on") }}
+
+Una fotografía del estante puede mostrar un hueco, pero no explica si el producto estaba agotado, esperaba una entrega o había sido sustituido por decisión del tendero. La visita comercial y la factura también pueden contar historias distintas: una venta mayor puede coincidir con una promoción, una ruta distinta o un cambio de clima. Para atribuir valor a la cámara hace falta comparar tiendas similares y conservar la secuencia entre alerta, visita, reposición y venta pagada.
+
+El gráfico es un plan hipotético de madurez de evidencia, no una descripción de instalaciones existentes. En la fase de anuncio no hay tiendas con despliegue ni ventas comparables publicadas en el comunicado. Un piloto podría documentar veinte tiendas conectadas, pero solo cinco con ventas y rutas emparejadas. Una cohorte más completa podría tener cincuenta tiendas activas y treinta con periodos comparables de antes y después. Las barras cuentan tiendas, no alertas, botellas ni pesos de venta.
+
+Con cero pares, no se debe calcular retorno ni decir que el modelo elevó disponibilidad. Con veinte cámaras y cinco tiendas comparables, se puede comprobar funcionamiento y adopción, pero cualquier lectura de ventas se limita a cinco locales. Con cincuenta activas y treinta con periodos emparejados, ya se puede estimar una diferencia local; las veinte restantes no desaparecen del informe y hay que explicar por qué falta su comparador. El despliegue de cámaras por sí solo no constituye evidencia de valor.
+
+En cada tienda registraría consentimiento, surtido y planograma vigente, hora de foto, alerta, confirmación del tendero, visita, pedido y unidades facturadas. Mantendría tiendas de comparación con frecuencia de ruta y promociones similares. Clasificaría por separado huecos reales, productos en tránsito y referencias retiradas del surtido. Solo contaría una venta adicional si supera el nivel que habría ocurrido sin la alerta y no se resta a otra tienda de la ruta. La tesis cambiaría si el efecto se repite en tiendas comparables y el margen incremental cubre cámara, reposición y trabajo comercial. El anuncio confirma inversión y colaboración, no ese resultado.
 
 ## El permiso del tendero
 

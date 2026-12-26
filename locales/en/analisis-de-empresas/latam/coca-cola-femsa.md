@@ -4,7 +4,7 @@ seo_title: Coca-Cola FEMSA · More sales or earlier sales?
 description: Coca-Cola FEMSA uses AI simulations in Brazil, Mexico and Colombia. How much extra volume remains once the promotion ends?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -77,6 +77,22 @@ In [the 2024 integrated report](https://investors.coca-colafemsa.com/assets/file
 On [the third-quarter call](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2025/transcript-kof-3q25.pdf#page=4) it was already reporting rollout in Mexico. The move from the Brazilian 40% figure to 72% of the total team in the next report documents geographical expansion. Subtracting the percentages as if the same people had answered both times would produce an adoption increase the company would need to recalculate on a common population.
 
 In [the year-end 2025 discussion](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2025/kof-4q25-earnings-call-transcript-1.pdf#page=5), executives added a Brazilian execution measure. Advisor’s geographic efficiency had improved by more than 9.2 points to 95.6%. To understand the value to retailers I would want to see the rules used to validate location, the calls on the same route left outside that measure and the share leading to a needed replenishment.
+
+## Recommendations that reach a verified sale
+
+Coca-Cola FEMSA reports in its [2025 Integrated Report](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=8) that annual revenue rose 4.3 percent while unit-case volume fell 1.8 percent. The group total does not measure a promotion effect or confirm a recommendation-driven sale. To assess the step from model to shelf, I would separate seller suggestion, offer decision, store acceptance and final recorded sale, with a campaign identifier and a post-promotion period.
+
+{{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/umbral-operativo.html", anim_shell="on") }}
+
+I would take one hundred recommendations issued for comparable stores, preserving the product, discount, credit and calendar recorded before the visit. A recommendation counts as a verified sale only when the store accepts the offer, the product is delivered and consumer sales appear within the agreed period. A wholesale order alone is not enough. I would separately log recommendations not shown, commercial rejections, undelivered product and purchases shifted from the following week.
+
+The chart sets out 30, 60 or 85 verified sales among one hundred recommendations. These are assumptions, not KOF-reported performance. At 30, I would not fund expansion based on the number of suggestions. I would review product, store and rejection reason. At 60, I would keep the pilot and test whether a salesperson can correct the suggestion when they know about construction, refrigeration or display capacity. At 85, I would consider scaling to another area if added volume persists after the campaign and margin covers discount, delivery and retailer support.
+
+The audit record would preserve the original recommendation and version, store inventory, offer shown to the buyer, delivery invoice and units sold. An independent team would assign stores to assisted recommendations and prior practice with comparable budgets and dates. Salespeople would not be removed from their assigned group when they reject a suggestion. That human correction is part of the process under evaluation, not a result to discard in the model's favor.
+
+Net sales can rise through revenue management while case volume falls, as the annual totals show. There can also be cannibalization between package types, pull-forward purchases or unsold cases still on credit. I would follow units, margin and stock through a later window, not only campaign close. If the store reorders before selling existing inventory, the result can look like a volume win and later become returns or fewer orders.
+
+The report describes AI simulations to personalize promotions but publishes neither recommendation acceptance nor incremental margin. The buying decision would change if an assisted group beats a comparable group in cumulative sales and margin after the carryover period, without more unsold product. If revenue alone rises while cases or margin fall, I would keep the tool as analysis support rather than proof of a profitable promotion.
 
 ## What you ask a simulation to do
 

@@ -4,7 +4,7 @@ seo_title: Falabella · ¿Quién desapareció de la fila?
 description: Falabella Retail utiliza cámaras con IA para avisar de las filas en caja. ¿Cómo contar a quienes abandonan la compra antes de pagar?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -124,6 +124,22 @@ Compararía franjas con afluencia y dotación similares mediante recuentos agreg
 En la variante de una compra móvil, siete personas terminaron pagando y una se fue. La proporción pasa del 75 % que sugieren los seis tickets fijos al 87,5 %. La mejora de 12,5 puntos en la estimación sale de encontrar el séptimo recibo. Para acreditar que el refuerzo salvó una venta falta averiguar qué habría hecho la persona si hubiese tenido que esperar en la fila original.
 
 Una comprobación local consistiría en alternar por turnos dos respuestas al mismo nivel de ocupación. En unos, el encargado enviaría al vendedor con terminal. En otros, abriría una caja adicional. Mantendría una dotación suficiente en ambos casos y registraría las ocasiones en las que el responsable tuvo que modificar el plan por las circunstancias de la tienda.
+
+## Ventas atribuidas frente a ventas incrementales
+
+Falabella atribuye más de US$78 millones en ventas de Falabella.com a recomendaciones personalizadas durante doce meses, según la [entrevista corporativa al CIO](https://investors.grupofalabella.com/blog/2026/09/03/cio-de-falabella-anticipa-que-inversion-tecnologica-seguira-subiendo-este-ano-crecio-60-y-ia-y-data-son-nuestras-apuestas-fuertes/). La fuente no describe método, contrafactual ni margen. Para decidir si la cifra justifica más inversión, separaría ventas que recibieron una recomendación de compras que no habrían ocurrido sin ella, usando una prueba aleatoria por sesión y manteniendo precio y disponibilidad comparables.
+
+{{ include_html("snippets/analisis-de-empresas/latam/falabella/umbral-operativo.html", anim_shell="on") }}
+
+Asignaría cien mil sesiones elegibles al azar entre un grupo que ve recomendaciones personalizadas y otro que recibe el orden habitual de productos. Excluiría sesiones sin inventario o con errores de precio antes de abrir resultados, con una regla fijada de antemano. El resultado sería compras pagadas por mil sesiones asignadas, no clics ni ventas brutas de usuarios que el algoritmo eligió mostrar. Mantener todos los visitantes en el grupo asignado permite medir el efecto de ofrecer la recomendación.
+
+La gráfica ilustra tres pruebas hipotéticas: 118 compras por mil sesiones en control frente a 122, 130 o 145 con recomendación. Cuatro compras adicionales no bastarían para ampliar sin revisar incertidumbre y costo de servirlas. Doce adicionales apoyarían una prueba más larga si el margen neto por compra supera descuentos y devoluciones. Veintisiete podrían justificar más tráfico si no crecen cancelaciones ni se desplaza una compra que ya iba a ocurrir. Ninguna cifra representa ventas reales de Falabella.
+
+El registro necesita sesión, elegibilidad, recomendación, posición del producto, compra, devoluciones, margen y ventana de atribución. No cambiaría la campaña a mitad de prueba. Un equipo que mire resultados por semana puede encontrar una diferencia fortuita y desplegarla de inmediato. Definiría una ventana suficiente para capturar compras completadas después y otra para observar devoluciones. Las compras en la app bancaria mencionadas en la entrevista no se mezclarían con sesiones de Falabella.com.
+
+El costo de equivocarse va en ambas direcciones. Una atribución inflada desvía presupuesto de mejoras que sí elevan conversión. Una prueba débil puede ocultar una recomendación valiosa para ciertos productos. Reportaría el efecto medio y segmentos definidos antes, como cliente nuevo y categoría, sin elegir después el grupo que mejor funcionó. Revisaría si mejora conversión, precio por cesta o ambos, y si el margen absorbe promoción y logística.
+
+El CIO informa US$78 millones de ventas derivadas, pero no establece que todas sean incrementales. Si el grupo recomendado supera al control en compras y margen tras devoluciones, aumentaría gradualmente la exposición y mantendría un control. Si solo sube el volumen atribuido por el sistema o el margen cae, exigiría mejor diseño antes de elevar presupuesto. Es una decisión distinta de automatizar la fila de caja en una tienda física.
 
 ## La cola que cambia de sitio
 

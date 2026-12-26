@@ -4,7 +4,7 @@ seo_title: FEMSA · ¿Quién pagó la botella que cambió de manos?
 description: Cómo funciona la tienda Grab & Go que OXXO abrió en Monterrey y por qué el inventario puede cuadrar aunque el recibo llegue al cliente equivocado.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -86,6 +86,22 @@ Pensemos en dos compradores. Uno trabaja en el edificio y baja a por agua cada t
 Al medir el tiempo de entrada empezaría fuera del local. Haría que una persona llegase con la aplicación instalada y otra con el teléfono sin configurar, en los minutos que siguen al fin de una clase. Anotaría cuántas personas pueden pasar mientras una de ellas recupera su contraseña. Para quien ya tiene el código, la velocidad de lectura del móvil es secundaria si el único acceso sigue ocupado.
 
 Distinguiría además la fecha de inscripción de la fecha de compra. Una campaña de bienvenida en la universidad podría resolver miles de registros durante la primera semana y trasladar casi toda la espera a un puesto de ayuda fuera del establecimiento. La mejora que percibe el comprador en septiembre tendría entonces un coste de atención concentrado en agosto.
+
+## Personas que llegan y completan la compra
+
+FEMSA anunció que la tienda piloto OXXO Grab & Go de Monterrey, abierta al público en febrero de 2023, asociaba mediante cámaras y tecnología al cliente con los productos y cobraba al salir, según el [comunicado de apertura](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-abre-la-primera-tienda-grab-go-con-un-sistema-totalmente-digital-y-sin-fricciones/). No publicó una tasa de compra completada ni un comparador de caja atendida. Para evaluar si retirar el checkout recupera visitas, mediría grupos que cruzan la entrada y terminan con ticket correcto, sin confundir más recibos con más clientes.
+
+{{ include_html("snippets/analisis-de-empresas/latam/femsa/umbral-operativo.html", anim_shell="on") }}
+
+Haría pares de bloques de quince minutos en el mismo local, día de semana y rango horario. Un observador contaría grupos que entran, cuántos terminan compra y cuántos salen sin ticket. Mantendría por separado clientes que llegan juntos y transacciones, porque dos amigos pueden generar dos recibos en vez de uno sin gastar más. Revisaría inventario disponible y estado de pagos para excluir un estante vacío o una autorización caída como efecto del formato.
+
+La gráfica usa cien grupos de entrada por estado y compara compras completadas. Los casos de 68, 78 y 88 grupos con ticket correcto son supuestos didácticos. A 68, investigaría si el registro previo por app o una confusión de acceso hace que la gente se vaya. A 78, mantendría el piloto y analizaría por qué algunos salen sin comprobante. A 88, estudiaría replicación en un espacio de flujo similar, siempre que reclamaciones de cobro no aumenten. Los estados no describen el desempeño histórico de la tienda.
+
+El ticket debe emparejarse con el grupo que entró y con la lista de artículos que quería llevar. En una prueba autorizada, invitaría a cada participante a revisar el recibo y reportar corrección. También mediría el retraso hasta la notificación de compra y el estado asentado en tarjeta. Una compra iniciada y luego anulada no cuenta como completada. Si dos cuentas comparten una bolsa o alguien devuelve un producto, registraría quién asumió el cargo y cómo se resolvió.
+
+La espera no desaparece si se mueve del mostrador al registro de la app o a una disputa posterior. Contaría minutos desde que el grupo llega hasta que abandona el local con recibo entendible, además de consultas de soporte por cien entradas. Un ticket incorrecto puede erosionar confianza y bloquear saldo. El comercio también puede enfrentar costos de revisión y devolución. Una conversión aparente más alta no compensa errores de pago o personas que abandonaron el proceso digital.
+
+El anuncio confirma mecanismo y apertura al público de la tienda piloto, no disponibilidad actual ni tasa de conversión. Para extender el formato, FEMSA necesitaría mostrar más grupos completando compras por entrada frente a tienda y hora comparables, con ticket correcto y seguimiento de reclamos. Si suben recibos por cliente pero no compras completas, el nuevo flujo no habría recuperado demanda. La decisión cambia cuando la entrada conduce a compra verificable sin trasladar la cola a servicio al cliente.
 
 ## Lo que sabe la cámara y lo que decide el comercio
 

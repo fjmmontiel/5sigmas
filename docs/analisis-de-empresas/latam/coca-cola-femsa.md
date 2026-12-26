@@ -4,7 +4,7 @@ seo_title: Coca-Cola FEMSA · ¿Vendió más o vendió antes?
 description: Coca-Cola FEMSA usa simulaciones con IA en Brasil, México y Colombia. ¿Cuánto volumen adicional queda una vez que termina la promoción?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -94,6 +94,22 @@ En [el informe integrado de 2024](https://investors.coca-colafemsa.com/assets/fi
 En [la llamada del tercer trimestre](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2025/transcript-kof-3q25.pdf#page=4) ya daba cuenta del despliegue en México. El paso del 40 % brasileño al 72 % del equipo total en la memoria siguiente documenta extensión geográfica. Restar los dos porcentajes como si hubieran respondido las mismas personas daría un crecimiento de adopción que la empresa tendría que calcular de nuevo sobre un grupo común.
 
 En [la presentación de cierre de 2025](https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_esp/2025/kof-4q25-earnings-call-transcript-1.pdf#page=5), los directivos añadieron un dato brasileño de ejecución. La eficiencia geográfica de Advisor había mejorado en más de 9,2 puntos hasta alcanzar el 95,6 %. Para entender qué le aporta al tendero querría ver las reglas con que la aplicación da por válida la localización, las visitas de una misma ruta que quedan fuera y la proporción que acaba en una reposición necesaria.
+
+## Recomendaciones que llegan a una venta verificable
+
+Coca-Cola FEMSA informa en su [Informe Integrado 2025](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=8) ingresos anuales 4,3 por ciento mayores mientras su volumen de cajas unidad bajó 1,8 por ciento. El agregado no mide el efecto de una promoción ni confirma una venta atribuida a recomendación. Para evaluar el paso del modelo al estante, separaría sugerencia al vendedor, decisión de oferta, aceptación de la tienda y venta final registrada, con identificador de campaña y periodo posterior.
+
+{{ include_html("snippets/analisis-de-empresas/latam/coca-cola-femsa/umbral-operativo.html", anim_shell="on") }}
+
+Tomaría cien recomendaciones emitidas para tiendas comparables, manteniendo producto, descuento, crédito y calendario registrados antes de la visita. Una recomendación cuenta como venta verificada solo cuando la tienda acepta la oferta, el producto se entrega y la venta al consumidor aparece en el periodo acordado. Un pedido mayorista no basta. Mantendría como fallos separados la recomendación no mostrada, rechazo comercial, producto no entregado y compra trasladada desde la semana siguiente.
+
+La gráfica plantea 30, 60 u 85 ventas verificables entre cien recomendaciones. Son supuestos, no un desempeño comunicado por KOF. Con 30, no pagaría una expansión de herramienta con base en el número de sugerencias. Revisaría producto, tienda y razón de rechazo. Con 60, mantendría el piloto y probaría si el vendedor puede corregir la recomendación cuando conoce obras, frío o capacidad de exhibición. Con 85, consideraría escalar a otra zona si el volumen adicional persiste después de la campaña y el margen cubre descuento, entrega y apoyo al detallista.
+
+El archivo de auditoría conservaría recomendación original, versión, inventario de tienda, oferta mostrada al comprador, factura de entrega y unidades vendidas. Un equipo independiente asignaría tiendas a recomendación asistida y práctica anterior, con el mismo presupuesto y fechas comparables. Los vendedores no perderían una recomendación del grupo asignado si la rechazan. Esa corrección humana es parte del proceso que se evalúa, no un resultado que se elimina para favorecer al modelo.
+
+La venta neta puede crecer por gestión de precio aunque se muevan menos cajas, como muestran los agregados anuales. También puede haber canibalización entre presentaciones, compra adelantada o cajas sin vender aún a crédito. Seguiría unidades, margen y existencias hasta una ventana posterior, no solo el cierre de promoción. Si la tienda repone antes de consumir el inventario existente, el resultado puede parecer éxito de volumen y convertirse luego en devoluciones o menos pedidos.
+
+El informe describe simulaciones con IA para personalizar promociones, pero no publica cuántas sugerencias se aceptan ni cuánto margen incremental producen. Cambiaría la decisión si un grupo asistido supera al grupo comparable en ventas acumuladas y margen después del periodo de arrastre, sin aumentar producto no vendido. Si solo crece el ingreso mientras caen cajas o margen, mantendría la herramienta como apoyo al análisis y no como prueba de promoción rentable.
 
 ## Qué le pides a una simulación
 
