@@ -4,7 +4,7 @@ seo_title: Walmex · The six bottles that exist only on screen
 description: How Walmex piloted Smart Receiving to prioritise stock counts and how to estimate discrepancies that went undetected.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -138,7 +138,30 @@ I would group discrepancies by week received and check recoveries after thirty, 
 
 Procurement would retain the case-to-unit conversion effective when ordering. An auditor would recount accepted merchandise blind to system scores. If errors cluster around pack changes, I would fix the catalogue before adding reviewers.
 
+<figure>
+  <img src="/assets/images/walmex/contexto.jpg" width="700" height="525" loading="lazy" decoding="async" alt="Produce section in a Walmart Supercenter in Puerto Vallarta, Mexico">
+  <figcaption>Produce section at a Walmart Supercenter in Puerto Vallarta, Mexico. Receiving a case and counting the units that reach the display are separate tasks. The bottle example shows what happens when those counts get mixed up.<br><small><a href="https://commons.wikimedia.org/wiki/File:Walmartsupercenterproducesection.jpg">Coolcaesar · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 I would ask a supplier to prepare a six-unit case and a twelve-unit case with the same individual item code. When the transport pack changes, a correct scan of one bottle still leaves the quantity received unresolved. I would retain the logistics code on the carton and the conversion on the dispatch notice. A mismatch between notice and order is a reason to pause automatic adjustment.
+
+## Prioritize cases without hiding discrepancies
+
+Walmex describes Smart Receiving as an AI pilot in distribution centers to identify high-risk items and reduce manual cycle-counting time in stores. [The 2025 annual report, printed pages 22–23](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=23) publishes no accuracy or observed savings. The operating decision is which cases to count first when the delivery note and physical receipt differ.
+
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/umbral-operativo.html", anim_shell="on") }}
+
+Imagine a delivery of 100 cases with ten high-risk items and a mismatch between ordered and received units. The system can rank what to count, but a supervisor checks scan, label, unit of measure and package condition before adjusting stock. The chart models how many discrepancies targeted counting finds among 20 hypothetical differences. It does not represent Walmex sites or results.
+
+With 18 discrepancies found, the store recovers most of the signal and can keep the pilot in categories where shortage cost exceeds manual counting. Before releasing receipt, record scan or photo, ordered quantity, case and item units, and signed resolution. An alert is not a confirmed loss; a physical count must verify it.
+
+At 12, eight differences remain undetected. Increase manual audits for high-value items and check whether risk is assigned to the correct unit. A delivery note may list cases while the system reads individual pieces, creating a false discrepancy. To fix the model, log which field failed and validate against each supplier and package.
+
+At six, the pilot leaves 14 discrepancies outside prioritized counting. Do not scale simply because count time fell. Protect inventory, review risk rules and take a random sample of items labelled low risk. This measures false negatives and reveals whether the system allocates attention unevenly.
+
+To evaluate the pilot, fix distribution center, supplier, item type and period. Record alerts, verified differences, false positives, false negatives, count minutes, stock adjustments, shortages and shrink. Measure accuracy by unit and value, not just total flagged items. Walmex’s report confirms objective and pilot status but gives no rates or comparator.
+
+Expand Smart Receiving only if useful discrepancies found per labor hour rise without more false adjustments or low-risk stockouts. If it finds volume but confuses cases and pieces, fix the catalog before relying on its count ranking. Stock changes retain human validation and traceability. Estimate net savings and availability only after comparing equivalent stores or centers.
 
 ## From distribution centre to store
 
