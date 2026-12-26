@@ -4,7 +4,7 @@ seo_title: Cerro Verde · Más mineral y cien kilos menos de cobre
 description: Cerro Verde modeló el equilibrio entre mineral procesado y cobre recuperado. Cómo interpretar el aumento de hasta el 6,5 % que comunicó el equipo.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -128,6 +128,20 @@ El responsable metalúrgico fecharía la toma y el resultado del laboratorio por
 Pondría en la misma mesa al responsable de muestreo y a quien conserva el historial de órdenes. Elegiría una recomendación que quedó sin aplicar y otra que se ejecutó al minuto. Para cada una reconstruiría la última ley disponible en pantalla, la que se publicó después para ese mismo material y la que se utilizó al entrenar el modelo. Si el entrenamiento recibió el resultado definitivo de una muestra que aún viajaba al laboratorio, habrá resuelto una tarea más sencilla que la del operador.
 
 Esa reconstrucción puede revelar que la mejor mejora es de calendario. Una muestra tomada diez minutos antes de actualizar la consigna quizá llegue demasiado tarde. Adelantar la toma una hora podría hacerla útil a costa de representar mineral más antiguo. Para escoger compararía el error de trabajar con una muestra antigua y el coste de esperar a la nueva con la planta en marcha. El resultado dependerá de cuánto cambia la mezcla en una hora.
+
+## La recomendación espera su comprobación
+
+El trabajo de Cerro Verde describe una línea base de recuperación que estimaba cada tres horas y una interfaz donde el operador podía aceptar, rechazar o revisar una recomendación. [El documento presentado en PERUMIN 35](https://app.ingemmet.gob.pe/biblioteca/pdf/PERM35-496.pdf#page=1) también explica que los sensores se vigilaban por anomalías y que las recomendaciones debían acompañarse de otras tareas de implementación. No convierte cada pronóstico en metal producido: la decisión tiene que esperar un balance y una muestra que correspondan al mismo periodo.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/umbral-operativo.html", anim_shell="on") }}
+
+En una concentradora, el modelo puede anticipar tonelaje y recuperación mientras la muestra de laboratorio todavía está en camino. Si el equipo atribuye el resultado del turno a una consigna anterior sin cuadrar mineral de entrada, ley, inventario del circuito y concentrado vendible, puede celebrar una mejora que solo refleja un cambio en el mineral o en la mezcla de líneas. El vínculo de tiempo entre recomendación y muestra determina qué parte de la decisión puede evaluarse.
+
+El gráfico propone cien recomendaciones de operación, todas en periodos comparables. Cuando el archivo no conserva el identificador de muestra y turno, supongo que 58 pueden asociarse a una comprobación final y 42 quedan sin reconciliar. Si se enlazan automáticamente hora, turno y muestra de laboratorio, 79 quedan verificables y 21 aún esperan el cierre del balance. Si además se conserva alimentación por concentradora y tonelaje del circuito, 94 pueden revisarse contra el resultado y 6 se mantienen pendientes. Son recomendaciones hipotéticas, no las cifras del estudio ni una tasa de éxito de la IA.
+
+La puerta para estudiar el efecto en producción sería tener al menos noventa recomendaciones reconciliadas antes de usar el resultado para ampliar el modelo. Con 58, no pagaría una expansión: primero corregiría el registro. Con 79, mantendría la herramienta como apoyo y limitaría las conclusiones a variables ya medidas. Con 94, se puede diseñar una campaña de réplica en una concentradora y un tipo de mineral definidos, pero los seis casos sin cierre no deben descartarse del denominador. La decisión es sobre calidad de evidencia, no sobre el rendimiento de la máquina.
+
+El trabajo técnico reporta hasta 6,5 % más libras de cobre tras más de un año de ejecución y dice que no se perdió calidad de concentrado. Atribuye el resultado a un proceso que combinó modelos, revisión de variables, detección de anomalías e interacción profesional. Para valorar una réplica pediría toneladas procesadas, recuperación, ley y libras pagables por periodo, además de anulaciones y sensores fuera de servicio. Mantendría fijo el reparto entre C1 y C2. Si el aumento desaparece al igualar mezcla y disponibilidad, no financiaría más automatización hasta entender qué cambió en la planta.
 
 ## La tonelada que queda en el circuito
 

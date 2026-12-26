@@ -4,7 +4,7 @@ seo_title: Fresnillo · ¿Quién responde al aviso en la cabina?
 description: Fresnillo usa IA para detectar microsueños en las minas de México. El tiempo entre la alerta y la respuesta permite evaluar su utilidad.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -88,6 +88,22 @@ Un conductor que oye la alarma y el responsable que ve el expediente pueden esta
 En [el relato de Fatigue Science sobre Lihir](https://fatiguescience.com/blog/newcrests-lihir-mine-deploys-readi-site-wide-for-predictive-fatigue-management), el proveedor describe cómo los supervisores de Newcrest recibirían una notificación al inicio de cada turno sobre conductores de camiones y autobuses cuyo riesgo se estimaba alto. El aviso podía referirse a un momento posterior de la jornada. Ese diseño permite preguntar por la preparación del relevo antes de que haya un episodio visible en la cabina.
 
 La comparación con Fresnillo tendría que empezar por la organización del transporte. Un autobús que llega a un punto de intercambio a una hora prevista ofrece oportunidades de relevo distintas de las de un camión cuyo recorrido cambia con el frente de trabajo. Copiar el calendario de notificaciones sin saber dónde espera el personal de apoyo puede dejar la misma carencia a ambos lados de la pantalla. El testimonio comercial de Lihir acredita el planteamiento del despliegue. Para evaluar su resultado pediría datos posteriores al arranque.
+
+## Alertas de fatiga cerradas antes de conducir
+
+El [informe anual 2025 de Fresnillo](https://www.fresnilloplc.com/media/jwggz1pk/fresnillo-annual-report-2025-web.pdf#page=51) describe dos capas distintas: SAFTE–ReadiWatch estima fatiga a partir de sueño y ritmo circadiano, y DSS usa visión artificial para detectar microsueños y distracción en cabina. No informa sensibilidad, alertas confirmadas ni accidentes evitados. La decisión que falta es si una señal de riesgo llega a una intervención antes de que el vehículo empiece a circular.
+
+{{ include_html("snippets/analisis-de-empresas/latam/fresnillo/umbral-operativo.html", anim_shell="on") }}
+
+Para probarlo, fijaría cien inicios de turno en una ruta y registraría la señal biomatemática previa, la alerta en cabina, la confirmación del supervisor y la decisión sobre el conductor. El conteo principal sería inicios de conducción de alto riesgo que se desviaron a descanso, relevo o evaluación antes del movimiento. No clasificaría toda alerta como evento evitado. Tampoco compararía turnos sin ajustar por duración del sueño, horario, tipo de tarea y horas de conducción acumuladas.
+
+El gráfico presenta tres escenarios hipotéticos de intervenciones completas entre cien alertas de fatiga confirmadas. Con 30, el sistema habría detectado riesgo, pero la operación seguiría sin un circuito fiable de respuesta; priorizaría asignar supervisor y relevo. Con 65, mantendría despliegue en esa ruta y auditaría por qué las restantes alertas no se cerraron. Con 90, ampliaría el protocolo a otra flota, condicionando la decisión a que el cansancio no reaparezca al volver a conducir. Los números no son métricas de Fresnillo.
+
+Cada caso necesita una línea temporal protegida: predicción, alerta visual, acuse, relevo, descanso y retorno al trabajo. El registro del supervisor debe indicar si el conductor aceptó relevo, si el aviso era un falso positivo y qué tarea se asignó. La visión no puede observar la calidad del sueño ni sustituir el contexto médico. La previsión tampoco confirma que la persona estuviera somnolienta en ese instante. Por eso mantendría separadas las alertas predictivas y las detecciones en cabina, incluso cuando ambas lleven a detener el vehículo.
+
+La decisión tiene una consecuencia de seguridad y una operativa. Parar una unidad requiere un conductor de respaldo y puede alterar la secuencia de acarreo. Ignorar fatiga eleva la exposición a colisión y lesión en una ruta minera. Mediría horas de conducción expuestas después de alerta, cambios de conductor completados y falsos avisos por cada mil horas. Los incidentes requieren ventanas largas y un comparador por ruta, turno y tipo de equipo; una caída anual no se atribuiría automáticamente a la tecnología.
+
+El informe señala que turnos más cortos reducen el índice FIN, pero no da en la página un tamaño de efecto ni una serie de eventos comparable. La tesis ganaría fuerza si alertas oportunas llevan a pausas efectivas y baja la exposición sin disparar falsos avisos. Si las alertas se muestran sin relevo disponible o el conductor vuelve fatigado, la cobertura de cámara no demostraría control del riesgo. El resultado que cambiaría la operación es un cierre documentado antes de iniciar la marcha.
 
 ## Las horas que la cámara pierde de vista
 

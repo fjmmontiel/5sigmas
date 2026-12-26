@@ -4,7 +4,7 @@ seo_title: Grupo Aeroportuario del Pacífico · The Tijuana queue
 description: GAP uses 3D sensors at Tijuana. How to test whether a wait forecast allows time to open a lane and which AI features are documented.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -133,6 +133,24 @@ The same filing lists twenty gates at Tijuana, ten equipped with boarding bridge
 Ahead of apron expansion I would ask gate planners for remote departures per half hour. If two flights use the same lounge, it helps to know whether the crowd consists of passengers still waiting for transport to the first aircraft or early arrivals for the second. Opening another entrance to the lounge has different consequences in each case.
 
 The decisive record would pair each bus departure time with its unused capacity. If buses leave full and passengers remain behind, I would test an extra vehicle next. If buses have space because screening releases passengers too late, additional staff in the terminal could solve the problem without a larger transport fleet.
+
+## The queue that shifts sides
+
+GAP describes CBX as a 120-metre pedestrian bridge for Tijuana passengers crossing to San Diego. [The official page](https://www.aeropuertosgap.com.mx/es/tijuana/cross-border-xpress.html) confirms the connection and access points, but does not document AI queue forecasting. The operating challenge is deciding whether to staff the right side before two arrivals concentrate passengers.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/umbral-operativo.html", anim_shell="on") }}
+
+Assume two flights arrive with 180 passengers each in nearby windows. Not everyone crosses CBX, and they do not all reach control at once. The supervisor must place staff in Tijuana, at the bridge entrance or in San Diego. This invented scenario uses people per interval; it is not actual traffic or an installed forecasting system.
+
+With 90 passengers forecast in the next half hour, a four-agent team can open another position if the operating threshold is 80. The decision must use flow counts and waits on both sides. If one side clears while the other queue grows, staff should not be reassigned based on the combined total.
+
+At 65, the supervisor can keep staffing and watch the second arrival. A forecast is useful not because it predicts one aggregate number, but because it avoids moving the same team twice with late data. Logs should separate landing time, CBX passengers, bridge crossing, control and terminal entry.
+
+At 35, an extra shift could sit idle and pull coverage from baggage or passenger assistance. Before calling in support, confirm delays, CBX share and border-control capacity. Demand forecasting does not remove conditions on either side or turn a queue into a single-terminal issue.
+
+A useful test compares forecasts with observed counts by side every 15 minutes. Record p50/p90 waits, opened positions, delays and staff moves between zones. Calculate error by interval and location, using comparable days as a control. GAP’s page confirms bridge geometry but contains no demand data or sensor detail.
+
+Expand forecasting only if it reduces waits without increasing idle hours and maintains coverage on both sides. If it improves the total but misses location, it does not change the staffing plan. The supervisor retains the decision around customs, security and delays. Before buying, request labelled history and test peak hours, weekends and disruption days.
 
 ## What supervisors should record
 

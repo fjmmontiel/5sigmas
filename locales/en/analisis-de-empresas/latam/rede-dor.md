@@ -4,7 +4,7 @@ seo_title: Rede D’Or · Moving an appointment opens another slot
 description: Rede D’Or uses AI to manage missed visits and tests. Two weeks of appointments show when moving a booking forward means more people can be seen.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -87,6 +87,20 @@ Who misses out matters. If the list favours people who always pick up on the fir
 I would allocate equal operator minutes to the two groups of schedules. If one receives a model-ranked list and the other calls in booking order, both should be able to make attempts at comparable times. I would also count time spent answering callbacks from patients who missed the first attempt.
 
 The comparison unit would be one week of visits within a specialty. If two people on the same waiting list go to different groups, a slot accepted by one becomes unavailable to the other. That complicates individual attribution. I would also follow changes across weeks to identify how much improvement in one schedule carries into the next.
+
+## A released slot still needs a patient
+
+Rede D’Or lets patients confirm, cancel or reschedule an appointment and says the schedule updates after their choice. [Its appointment-management page](https://www.rededorsaoluiz.com.br/gerenciar-agenda) describes messages three days, one day and a few hours ahead. It does not publish how many released slots are filled again. That is the operational check: a cancellation helps capacity only if there is time to offer the slot and another patient accepts it.
+
+{{ include_html("snippets/analisis-de-empresas/latam/rede-dor/umbral-operativo.html", anim_shell="on") }}
+
+An appointment book can record more cancellations and still see no additional patients. A slot released only minutes beforehand is hard to offer to someone who must work, travel or arrange transport. A rescheduled appointment must also be separated from a cancellation whose original slot is reused. To evaluate the workflow, I would follow each original slot until it is confirmed, cancelled, rescheduled or left empty at close.
+
+The chart is hypothetical and starts with one hundred scheduled appointments. With a reminder three days ahead, assume 32 are cancelled early and 12 of those slots are filled again. Adding a reminder the day before leaves 41 slots released and 26 reused. Adding a message a few hours ahead produces 47 timely cancellations and 37 reassigned appointments. These are appointment slots, not additional patients, and not Rede D’Or data. Reuse rate equals slots filled again divided by slots released.
+
+With a 65% reuse target, the first state reaches 37.5% and calls for checking whether a waitlist and fast offer channel exist. The second reaches 63.4%, just below threshold; before sending more reminders, I would test an availability list by specialty. The third reaches 78.7%, which could justify keeping the message if it does not increase coordination work or rescheduling patients did not want. The raw number of cancellations is not enough to decide.
+
+At a real facility, I would compare weeks with similar clinician availability and specialty mix. I would record when each slot opened, how much notice the patient received, who was offered the slot, and whether that person confirmed and attended. Urgent visits, first appointments and procedures requiring preparation should be tracked separately. A control group using the usual process would show whether the slot would have filled anyway. The thesis would change if completed visits rise without extra clinical hours, without more no-shows among patients taking reopened slots and while respecting their preferred times. The page proves appointment-management actions exist; it does not by itself prove a clinical-capacity effect.
 
 ## Keeping the original appointment
 

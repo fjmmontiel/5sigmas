@@ -4,7 +4,7 @@ seo_title: Telefônica Brasil · Which month is the bill for?
 description: Aura delivers Vivo bills on WhatsApp. A test with two months billed at the same amount checks what the customer actually receives.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -115,6 +115,20 @@ In a trial I would change the primary phone line while leaving the fibre contrac
 I would test the change with a request pending. The first holder asks for a copy, ownership transfers and the message becomes ready afterwards. The system should recheck whether delivery to that recipient remains authorised. A discrepancy would stop automatic delivery while keeping an authenticated route to retrieve the document.
 
 I would ask the operations owner for two separate counts. How many deliveries stopped because the recipient changed, and how many legitimate holders had to start again because of an excessive check? The first measures necessary protection. The second identifies opportunities to improve recovery while keeping that protection.
+
+## The right bill for the right line
+
+Vivo’s guide explains how to check a bill’s consumption cycle and payment details, and notes that third-party charges may appear. [Understanding a Vivo bill](https://vivo.com.br/para-voce/ajuda/minha-fatura/entenda-sua-fatura) helps identify what must be retrieved when a customer asks about a charge. The answer depends on matching the account holder, line and billing period, not returning the first PDF with a matching name.
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/umbral-operativo.html", anim_shell="on") }}
+
+A question such as “I was charged twice” may refer to two lines under one account, a third-party service repeated across billing cycles, or two documents from the same period. If an assistant retrieves a bill for another line, it exposes private information and may prompt the wrong complaint. If it returns only the latest document, it may not answer a dispute about the previous month. The system needs to identify intent and confirm the cycle before showing a bill.
+
+The chart proposes one hundred hypothetical bill requests. In the first state, only the account identifier is checked. Assume the correct document is retrieved in seventy cases and thirty go to manual lookup because several lines or periods match. If the request also verifies the account holder and line number, eighty-seven are resolved with the right bill and thirteen need clarification. If the billing cycle is confirmed and third-party charges are separated before the document is shown, ninety-six are resolved and four remain under review. These are illustrative requests, not Vivo or Aura results.
+
+I would use a ten per cent review rate as the threshold for deciding whether self-service can deliver bills without an agent. Account-only lookup leaves thirty pending and should not enable automatic delivery. Line confirmation improves the workflow but leaves thirteen, still above the threshold. Cycle verification brings that down to four and supports a bounded trial, with a record of every document shown and an easy way to correct the line. An identity mismatch must block delivery even when the overall percentage is low.
+
+To measure real performance, the team should review a sample of closed requests and check that each PDF matches the account holder, line, period and reason for contact. I would count a request as resolved only if it is not reopened or corrected later. Requests requiring an explanation of a third-party charge should be tracked separately, since retrieving the right file does not establish who billed the service. Telefônica Brasil’s annual financial figures do not prove that an assistant reduced these contacts. The thesis would change if a test with comparable groups reduced repeat contacts without increasing wrong-line deliveries.
 
 ## Voice versus screen
 

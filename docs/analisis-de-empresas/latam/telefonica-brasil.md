@@ -4,7 +4,7 @@ seo_title: Telefônica Brasil · ¿De qué mes es la factura?
 description: Aura entrega facturas de Vivo por WhatsApp. Una prueba con dos meses del mismo importe permite comprobar qué recibe el cliente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -132,6 +132,20 @@ El [centro de privacidad de Vivo](https://dev.vivo.com.br/content/vivo-sites/viv
 Probaría el cambio mientras hay una petición pendiente. El primer titular solicita la copia, se produce la transferencia y el mensaje queda listo para enviarse después. El sistema tendría que comprobar de nuevo que puede entregarlo a ese destinatario. Ante una discrepancia retiraría el envío automático y conservaría una vía autenticada para recuperar el documento.
 
 Al responsable de la operación le pediría dos recuentos distintos. Cuántos envíos se detuvieron porque cambió el destinatario y cuántos titulares legítimos tuvieron que volver a empezar por una comprobación excesiva. El primero mide una protección necesaria. El segundo ayuda a identificar una oportunidad de mejorar la recuperación sin eliminar esa protección.
+
+## La factura correcta para la línea correcta
+
+La guía de Vivo explica cómo consultar el ciclo de consumo y los datos de pago de la factura, que también puede incluir cargos de terceros. [Entender la factura de Vivo](https://vivo.com.br/para-voce/ajuda/minha-fatura/entenda-sua-fatura) ayuda a distinguir lo que debe recuperarse cuando una persona pregunta por un cobro. La respuesta depende de identificar titular, línea y periodo, no de devolver el primer PDF que coincide con el nombre.
+
+{{ include_html("snippets/analisis-de-empresas/latam/telefonica-brasil/umbral-operativo.html", anim_shell="on") }}
+
+Una consulta como «me cobraron dos veces» puede referirse a dos líneas del mismo titular, a un servicio de terceros repetido en ciclos distintos o a dos documentos del mismo periodo. Si el asistente recupera una factura de otra línea, expone información privada y puede inducir a una reclamación equivocada. Si solo devuelve el documento más reciente, puede no resolver una disputa sobre el mes anterior. El sistema necesita identificar la intención y confirmar el ciclo antes de mostrar la factura.
+
+El gráfico propone cien solicitudes hipotéticas de factura. En el primer estado solo se compara el identificador de cuenta. Supongo que se recupera el documento correcto en setenta casos y treinta pasan a búsqueda manual porque hay varias líneas o periodos. Si la consulta también verifica titular y número de línea, ochenta y siete se resuelven con la factura correcta y trece requieren aclaración. Si además se confirma el ciclo y se separan cargos de terceros antes de presentar el documento, noventa y seis se resuelven y cuatro siguen en revisión. Son solicitudes ilustrativas, no cifras de Vivo ni resultados de Aura.
+
+Usaría un umbral de diez por ciento de solicitudes en revisión para decidir si el autoservicio puede entregar documentos sin un agente. La búsqueda por cuenta deja treinta casos pendientes y no debería habilitar envío automático. La confirmación de línea mejora el flujo, pero todavía deja trece, por encima del umbral. La verificación de ciclo baja a cuatro y permite una prueba acotada, con registro de cada documento mostrado y una opción sencilla para corregir la línea. Un fallo de identidad debe bloquear la entrega aunque el porcentaje global sea bajo.
+
+Para medir el resultado real, el equipo debería revisar una muestra de solicitudes cerradas y comprobar que el PDF corresponde a titular, línea, periodo y motivo de consulta. Contaría como resuelta solo una interacción sin reapertura ni corrección posterior. Mantendría aparte consultas que requieren explicar un cargo de tercero, porque acertar el archivo no responde quién facturó el servicio. Las cifras anuales de Telefônica Brasil no demuestran que un asistente haya reducido estos contactos. La tesis cambiaría si una prueba con grupos comparables redujera recontactos sin aumentar entregas a una línea equivocada.
 
 ## La voz frente a la pantalla
 

@@ -4,7 +4,7 @@ seo_title: Cerro Verde · More ore and a hundred kilos less copper
 description: Cerro Verde modelled the trade-off between ore throughput and copper recovery. How should we read the team's reported gain of up to 6.5%?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -111,6 +111,20 @@ The metallurgist would date sampling and laboratory results separately. I would 
 I would bring together the sampling lead and the keeper of the command history. I would select one recommendation that went unused and another acted on within a minute. For each I would reconstruct the last grade visible on screen, the one later published for that material and the value used in training. If training received the final result of a sample still on its way to the lab, the model solved an easier task than the operator faced.
 
 That reconstruction may reveal that the best improvement is a scheduling change. A sample taken ten minutes before a setting update may arrive too late. Moving collection an hour earlier could make the result useful at the price of representing older feed. I would compare the error from using an old sample with the cost of waiting for a new one while the mill runs. The answer depends on how much the blend changes in an hour.
+
+## A recommendation waits for its check
+
+Cerro Verde’s paper describes a recovery baseline estimated every three hours and an interface where operators could accept, reject or review a recommendation. [The PERUMIN 35 paper](https://app.ingemmet.gob.pe/biblioteca/pdf/PERM35-496.pdf#page=1) also says instruments were monitored for anomalies and recommendations depended on other implementation work. A forecast is not produced metal: the decision must wait for a balance and a sample tied to the same period.
+
+{{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/umbral-operativo.html", anim_shell="on") }}
+
+At a concentrator, a model can forecast tonnage and recovery while the laboratory sample is still on its way. If the team attributes a shift outcome to an earlier setpoint without reconciling feed, grade, circuit inventory and saleable concentrate, it may celebrate an improvement that only reflects a different ore mix or line allocation. The time link between recommendation and sample determines which part of the decision can be assessed.
+
+The chart proposes one hundred operating recommendations, all from comparable periods. When the file does not retain sample and shift IDs, assume 58 can be matched to a final check and 42 remain unreconciled. If time, shift and laboratory sample are linked automatically, 79 become verifiable and 21 still await balance close. If feed by concentrator and circuit tonnage are also retained, 94 can be checked against the outcome and 6 remain pending. These are hypothetical recommendations, not the paper’s figures or an AI success rate.
+
+The gate for studying a production effect would be at least ninety reconciled recommendations before using the result to scale the model. At 58, I would not fund expansion; first fix the record. At 79, I would keep the tool as decision support and limit conclusions to measured variables. At 94, a replication campaign can be designed for one concentrator and a defined ore type, but the six unresolved cases must stay in the denominator. This is an evidence-quality decision, not a machine-performance result.
+
+The technical paper reports up to 6.5% more copper pounds after more than a year of operation and says concentrate quality was not lost. It attributes the result to a process combining models, variable review, anomaly detection and professional interaction. To assess a repeat, I would ask for processed tonnes, recovery, grade and payable pounds by period, plus overrides and sensors out of service. I would hold the C1/C2 feed split constant. If the gain disappears after matching ore mix and availability, I would not fund more automation until the plant change is understood.
 
 ## The tonne still in the circuit
 

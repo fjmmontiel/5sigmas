@@ -4,7 +4,7 @@ seo_title: Grupo Carso · ¿Cuántas personas usaron el asistente?
 description: Carso lanzó Coach de Salud dentro de su programa de salud laboral. ¿Qué distingue a las personas evaluadas de quienes usaron la IA?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -146,6 +146,24 @@ Un segundo acceso puede reflejar confianza o una petición que sigue pendiente. 
 A una persona que encontró el contacto correcto en la primera ocasión puede bastarle guardar el número. Si al mes siguiente llama directamente, desaparece de la estadística del asistente aunque el servicio siga siendo útil. Preguntaría en la encuesta si el trabajador conserva una vía de acceso que funciona. Esa respuesta puede cambiar la interpretación de una caída de usuarios recurrentes.
 
 En el extremo opuesto, tres visitas a la aplicación para corregir un teléfono equivocado generan actividad y consumen tiempo de trabajo. Contaría las descripciones de errores de contacto que llegan al equipo local y la demora hasta su corrección. Si se concentran en centros recién abiertos, la próxima inversión puede consistir en actualizar el directorio antes de la inauguración.
+
+## Seguimiento con una cohorte verificable
+
+Grupo Carso reportó que más del 60 % de las personas valoradas en 2023 recibió seguimiento durante 2024. [El informe anual](https://www.carso.com.mx/wp-content/InformesAnuales/GC2024/actividades-de-sustentabilidad/) no define qué contacto cuenta ni atribuye el resultado al Coach de Salud. Para planificar capacidad, el denominador debe ser la cohorte elegible y el resultado una acción de seguimiento registrada.
+
+{{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/umbral-operativo.html", anim_shell="on") }}
+
+Supón que 1.000 colaboradores completaron una valoración de salud el año anterior y requieren una oferta de seguimiento según riesgo. El programa debe distinguir invitación, contacto realizado, cita completada y atención clínica. El gráfico modela personas que completan el seguimiento, no mejoras médicas. Las cifras son hipótesis y no convierten el porcentaje corporativo en efecto del asistente digital.
+
+Con 650 seguimientos completos, el equipo cubre 65 % de la cohorte. Puede mantener la capacidad, pero debe comparar quién no volvió por sitio, turno y nivel de riesgo. Si los empleados con diabetes o hipertensión quedan fuera, una tasa alta agregada oculta el grupo con mayor necesidad. El próximo contacto puede priorizar riesgos sin sustituir el criterio clínico.
+
+Con 450, quedan 550 personas sin visita documentada. La decisión sería ampliar horarios o acercar la valoración a centros alejados antes de enviar más recordatorios digitales. Medir aperturas de mensajes no cuenta como seguimiento. El responsable verifica que el examen ocurrió y registra derivación cuando la lectura requiere profesional de salud.
+
+Con 250, tres cuartas partes no completan la ruta. El programa no debería atribuir prevención al volumen de recomendaciones. Debe investigar barreras de acceso, confidencialidad, tiempo laboral y confianza. Un asistente puede aclarar el siguiente paso, pero no cerrar un caso clínico ni reemplazar consulta. La intervención más eficaz podría ser personal local o una cita en horario de turno.
+
+Para evaluar una mejora, fijar cohorte de valoración, fecha límite, definición de contacto completado y riesgo basal. Segmentar resultados por lugar, turno y necesidad, publicar denominadores y comparar con cohortes anteriores bajo el mismo método. Después medir indicadores de salud con consentimiento y seguimiento clínico adecuado. El reporte ofrece un porcentaje agregado de retorno, no el protocolo ni el impacto de IA.
+
+La inversión en recordatorios o Coach se amplía si sube el seguimiento completado de grupos prioritarios sin empeorar acceso ni privacidad. Si solo aumentan clics o respuestas al chat, no se puede afirmar más atención. La decisión responsable exige que cada persona sepa quién revisa sus datos y cuándo debe hablar con un profesional, mientras el programa conserva controles de salud y derivación.
 
 ## Cuándo extender el piloto
 

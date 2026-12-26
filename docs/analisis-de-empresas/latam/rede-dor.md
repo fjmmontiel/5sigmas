@@ -4,7 +4,7 @@ seo_title: Rede D’Or · La cita que se adelanta deja otro hueco
 description: Rede D’Or usa IA para gestionar ausencias en consultas y pruebas. Dos semanas de agenda muestran cuándo adelantar una cita permite atender a más personas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -104,6 +104,20 @@ Hay que vigilar a quién deja fuera la prueba. Si la lista favorece a quien siem
 Reservaría el mismo número de minutos de operador en los dos grupos de agendas. Si uno recibe una lista ordenada por el modelo y el otro llama siguiendo el orden de reserva, ambos deberían poder hacer intentos en horarios comparables. Al final contaría también el tiempo que dedican a responder a las llamadas devueltas por pacientes que no pudieron atender en el primer intento.
 
 La unidad de comparación sería una semana de consultas de una especialidad. Si se asigna a dos pacientes de una misma lista a grupos distintos, la plaza que uno acepta deja de estar disponible para el otro. Eso dificulta interpretar el resultado individual. Seguiría además los cambios entre semanas para identificar cuánto de la mejora de una agenda se traslada a la siguiente.
+
+## Una vacante liberada todavía necesita paciente
+
+Rede D’Or permite confirmar, cancelar o reagendar una consulta y explica que la agenda se actualiza tras la elección del paciente. [La página de gestión de citas](https://www.rededorsaoluiz.com.br/gerenciar-agenda) describe mensajes tres días antes, un día antes y horas antes. No publica cuántos cupos liberados se ocupan de nuevo. Esa es la comprobación operativa: una cancelación ayuda a la capacidad solo si queda tiempo para ofrecer la hora y otra persona la acepta.
+
+{{ include_html("snippets/analisis-de-empresas/latam/rede-dor/umbral-operativo.html", anim_shell="on") }}
+
+Una agenda puede registrar más cancelaciones y, aun así, no atender a más pacientes. Una vacante liberada pocos minutos antes suele ser difícil de ofrecer a alguien que trabaja, se desplaza o necesita coordinar transporte. También hay que distinguir una cita que se mueve a otra hora de una cancelación cuyo cupo se reutiliza. Para evaluar el flujo, seguiría cada hora original hasta saber si se confirmó, se canceló, se reprogramó o quedó vacía al cierre.
+
+El gráfico es hipotético y parte de cien citas programadas. Con un recordatorio tres días antes, supongamos que 32 se cancelan con tiempo y 12 de esas vacantes se vuelven a ocupar. Añadir recordatorio el día anterior deja 41 cupos liberados y 26 reutilizados. Incorporar el mensaje de horas antes produce 47 cancelaciones oportunas y 37 citas reasignadas. Son citas, no pacientes adicionales, y no son datos de Rede D’Or. La tasa de reutilización se calcula como cupos ocupados de nuevo divididos por cupos liberados.
+
+Con una meta de 65 % de reutilización, el primer estado queda en 37,5 % y requiere revisar si hay lista de espera y un canal rápido de oferta. El segundo alcanza 63,4 %, casi el umbral: antes de enviar más recordatorios, probaría una lista de disponibilidad por especialidad. El tercero llega a 78,7 %, que podría justificar mantener el aviso si no aumenta el trabajo de coordinación ni las reprogramaciones que el paciente no quería. El valor bruto de cancelaciones no basta para decidir.
+
+En una unidad real, compararía semanas con disponibilidad médica y mezcla de especialidades similares. Registraría cuándo se liberó cada hueco, cuánto aviso recibió el paciente, a quién se ofreció y si la persona confirmó y asistió. Separaría urgencias, primeras consultas y procedimientos que necesitan preparación. Mantendría un grupo con el flujo habitual para saber si el cupo se habría cubierto sin el nuevo contacto. La tesis cambiaría si suben las consultas completadas sin más horas clínicas, sin aumentar ausencias del paciente que tomó el hueco y respetando sus preferencias de horario. La página prueba que existen acciones de agenda; no demuestra por sí sola el efecto sobre capacidad clínica.
 
 ## El derecho a conservar la cita
 
