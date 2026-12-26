@@ -4,7 +4,7 @@ seo_title: LATAM Airlines · The extra ticket an AI assistant sells
 description: Over 52,000 people tried LATAM’s planner in a month. Checkout prices and incremental ticket sales help test its value to the airline.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -137,6 +137,20 @@ The 20-F intangible asset schedule shows &#36;124.9 million in additions to soft
 The airline describes an analytics and AI team working on personalized offers, network planning, fuel and predictive maintenance. Software under development covers company projects, and the intangible asset schedule leaves out costs recognized directly as expenses. A breakdown is still missing to establish how much went into the planner and what one more conversation costs.
 
 To value shared use of Cosmos I would calculate two prices. The first would cover the incremental cost of serving trip queries, including repeated availability searches. The second would allocate platform maintenance and response quality review costs across projects. The first informs whether to handle more queries tomorrow. The second helps decide whether to renew funding next year.
+
+## Who comes back to plan
+
+LATAM’s Integrated Report says more than 52,000 people used its travel-planning agent in its first month in beta. [LATAM’s 2025 report](https://s205.q4cdn.com/986550758/files/doc_downloads/2026/Memoria-Integrada-2025-LATAM.pdf#page=109) confirms initial reach and adoption, but not how many people returned or booked a flight. The next product decision must distinguish a curious first query from a tool that supports a second step in the journey.
+
+{{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/umbral-operativo.html", anim_shell="on") }}
+
+A first session may help someone discover a destination and end there. Another traveller may return after changing a date, losing a connection or comparing a quote with miles. Counting sessions blends these motives and can make a repeated answer look like a new traveller. To measure continuity, I would follow unique users for thirty days with consent and separate a new planning task from a repeat caused by an error or expired quote.
+
+The chart is hypothetical and represents three experience tests with one hundred unique users each. If the agent only suggests destinations, assume 34 users return to plan within thirty days and 66 do not return during the window. If it can save an itinerary with dates and activities, 53 return and 47 do not. If it also refreshes a quote before showing an alternative and keeps the plan, 71 return and 29 do not. These are teaching cohorts, not LATAM’s reported 52,000 users or a booking measure.
+
+With a product gate of fifty returning users per hundred, destination suggestions alone would not justify expanding personalisation work. A saved plan clears the threshold and merits a route-level trial, provided users can correct its details. The third state brings more return, but should not scale on that figure alone: the team must check that quotes remain available and travellers complete the planned trip, not merely receive more notifications.
+
+In the real beta, LATAM could compare equivalent route groups with the same inventory and available fares. I would record destination, dates, plan changes, current quote, purchase start, issued booking and later cancellation. I would not attribute a booking to the agent if the user had already started that search in another channel. The test would change my recommendation if return use leads to viable itineraries and net bookings without increasing refunds or service contacts. First-month usage confirms reach; it does not yet establish repeat value or incremental sales.
 
 ## When I would change the offer
 

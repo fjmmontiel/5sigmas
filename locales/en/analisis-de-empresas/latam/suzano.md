@@ -4,7 +4,7 @@ seo_title: Suzano · Who gets fifteen training hours back?
 description: Suzano credits Ana Maria with fifteen fewer hours of pulp cooking training. How savings change when trainees, instructors and mill support are included.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -43,6 +43,11 @@ I would like to take a question asked by the first group at Ribas and repeat it 
 ## The manual and the shift log
 
 [Microsoft, the project’s technology partner](https://news.microsoft.com/source/latam/features/transformacao-digital-pt-br/microsoft-e-suzano-desenvolvem-solucao-para-impulsionar-eficiencia-industrial-com-ia-generativa/?lang=pt-br), describes operations and engineering staff looking up a manual section or retrieving earlier incidents and their resolution. The interface sits inside Teams and can return text and charts. It brings new staff closer to two sources of knowledge typically accessed in different ways.
+
+<figure>
+  <img src="/assets/images/suzano/contexto.jpg" width="2126" height="1417" loading="lazy" decoding="async" alt="A visit to a paper production line at Suzano&#x27;s Mucuri factory">
+  <figcaption>A visit to Suzano’s paper production line in Mucuri. Answering a question on the floor depends on identifying the equipment and the current version of its manual. The photograph shows the industrial setting.<br><small><a href="https://commons.wikimedia.org/wiki/File:Governador_visita_às_Instalações_da_Fábrica_da_Suzano_em_Mucuri_(4703516815).jpg">Jaques Wagner Governador / Foto Manu Dias-AGECOM · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 A three-year-old log entry may accurately describe equipment that has since been replaced. An updated manual may cover three configurations of the same machine. Before counting a search as resolved I would check that the assistant showed the reference applicable to that line and displayed the document date.
 
@@ -107,6 +112,20 @@ One repeated question changes the sign of the example. If all six share one of t
 The calculation hides a scheduling condition. All six must be available together. If they work across three shifts and the instructor repeats the explanation on each, the total becomes three group hours and twelve individual ones. The saving disappears. A recording could serve the next intake if the line owner confirms that the example remains current.
 
 I would ask instructors to flag questions they had already answered on another shift for a month. A handful of recurring questions would justify redesigning that part of the course. A collection of long, unique queries would justify reserving more individual tuition and revisiting the promise of faster onboarding for the next intake.
+
+## A sourced answer can prevent another call
+
+Suzano describes Ana Maria as a Teams solution for searching manuals and digestor failure history at its Três Lagoas mill. [The company announcement](https://www.suzano.com.br/noticia/microsoft-e-suzano-desenvolvem-ia-generativa) attributes fifteen fewer integration hours for new professionals to the project, but does not publish how many answers were validated or how many still required a specialist. In a pulp mill, the useful test is how many shift questions are answered from a current passage and how many still interrupt engineering.
+
+{{ include_html("snippets/analisis-de-empresas/latam/suzano/umbral-operativo.html", anim_shell="on") }}
+
+A plausible answer is not enough when a digestor runs at high temperature and pressure. An operator must find the procedure for the right unit, check that it is current and confirm that the observed condition matches the symptom described. If a recommendation omits a safety limit or mixes incidents from another line, a quick answer can delay the right intervention. The assistant should show where an instruction comes from and let the shift escalate when context does not match.
+
+The chart is hypothetical and covers one hundred operating questions. If a user asks without specifying process stage or alarm type, assume 56 answers include a relevant manual passage and 44 need a specialist check. If search is restricted by digestor stage and failure family, 78 are supported by an identified source and 22 go to review. If the operator also confirms that the passage is the current revision for the affected line, 93 are documented and 7 are escalated. These are simulated questions, not Suzano product results.
+
+With a limit of ten answers per hundred lacking verification, the first state should not influence an operating decision. Filtering by stage reduces workload but leaves more than twice the threshold under review. Confirming revision and line supports an assisted trial; the seven unresolved questions must remain visible until a person resolves them. I would not count a conversation as successful until the operator confirms the procedure applies to the equipment.
+
+The company could test this measure with anonymised records containing the question, retrieved document and version, operator assessment, escalation and shift outcome. I would compare assistant answers with the usual process under equivalent operating conditions, separating information requests from active alarms. I would also measure time to resolve the question and instances where an incorrect instruction was followed. The reported fifteen hours may indicate training efficiency, but do not prove lower digestor risk. The thesis would change if more verifiable answers reduce interruptions while new professionals’ practical assessments stay level or improve.
 
 ## Why Limeira needs a different measure
 

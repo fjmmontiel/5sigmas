@@ -4,7 +4,7 @@ seo_title: Ecopetrol · How AI returns came to 7%
 description: Ecopetrol reported US$3.5 million in AI benefits in 2025. An oil pump illustrates why it uses five years to measure returns.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -141,6 +141,24 @@ Maintenance would log the expected fault, normal intervention schedule and findi
 I would request the list of orders immediately before and after the change. If a pump moves from eleventh place to first and only one crew is available, another installation may fall off the day’s schedule. Recognising a benefit requires reviewing the displaced order as well. A local saving of &#36;30,000 accompanied by a &#36;40,000 overrun at another station leaves the group with a &#36;10,000 loss.
 
 The person authorising the change should be able to explain what additional information arrived and what would have happened under the original schedule. If the priority is corrected later, I would retain the first ranking for model evaluation and the correction to reconstruct the operating outcome. Overwriting the initial entry would leave the system with an artificially clean record.
+
+## Turn saved energy into verifiable cost
+
+Ecopetrol attributed 0.21 PJ of energy savings and 41,644 tonnes of CO₂e avoided to Cenit. [The company announcement](https://www.ecopetrol.com.co/wps/portal/Home/es/noticias/detalle/ecopetrol-ahorro-gas-y-energia-equivalente-al-consumo-anual-de-mas-de-1-millon-de-hogares) does not identify which intervention produced each share of savings. To approve a project, finance needs a work order, meter, baseline and the energy price for the period.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ecopetrol/umbral-operativo.html", anim_shell="on") }}
+
+Imagine a pump-station intervention with gas consumption recorded before and after maintenance. Useful savings are calculated using energy normalized by flow and operating hours, not by comparing bills from months with different volumes. The chart shows avoided gigajoules per month against a hypothetical savings target of 100 GJ. It does not break down Cenit’s reported 0.21 PJ.
+
+At 120 GJ avoided per month, the team can retain the change if a calibrated meter confirms equivalent flow and the work order identifies adjusted equipment. Multiply by the tariff and subtract maintenance cost for net benefit. Without those records, do not credit the figure to an AI project.
+
+At 80 GJ, savings are below the 100 baseline. Review flow, pressure, fuel and downtime before attributing the result to a model. Demand or season may have changed. The decision is to repeat a comparable window and avoid using household equivalents as a financial calculation.
+
+At 40 GJ, the gain may be consumed by sensor, inspection or intervention cost. If the asset is critical or emissions-intensive, it may still be a priority, but needs an operating reason independent of savings. The work order should record finding, prediction, action, post-condition and who approved continuation.
+
+A sound control compares the same equipment and operating regime, including input and output energy, flow, pressure, hours, downtime and weather where relevant. Check for overlap with other initiatives and validate the emissions factor. The corporate announcement gives Cenit’s total, not an audit of each intervention or a predictive-maintenance split.
+
+Expand analytics only if normalized energy and cost fall repeatedly against a comparable control without reducing service or safety. If savings come from lower production, it is not efficiency. Finance and operations approve using meter evidence, baseline and a closed work order. The published figure provides scale, not proof of a specific system’s return.
 
 ## Five years of changing equipment
 

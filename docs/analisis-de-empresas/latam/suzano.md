@@ -4,7 +4,7 @@ seo_title: Suzano · Quién recupera quince horas de formación
 description: Suzano atribuye a Ana Maria quince horas menos de formación en cocción de celulosa. Cómo cambia el ahorro al contar alumnos, instructores y apoyo en planta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -60,6 +60,11 @@ Me gustaría ver una pregunta que hubiera hecho el primer grupo de Ribas y repet
 ## El manual y la memoria del turno
 
 [Microsoft, socio tecnológico del proyecto](https://news.microsoft.com/source/latam/features/transformacao-digital-pt-br/microsoft-e-suzano-desenvolvem-solucao-para-impulsionar-eficiencia-industrial-com-ia-generativa/?lang=pt-br), explica que el personal de operaciones e ingeniería puede buscar un apartado de un manual o recuperar incidencias anteriores y cómo se resolvieron. La interfaz está integrada en Teams y puede devolver texto y gráficos. Esa combinación acerca al recién llegado dos fuentes de conocimiento que suelen consultarse por caminos distintos.
+
+<figure>
+  <img src="/assets/images/suzano/contexto.jpg" width="2126" height="1417" loading="lazy" decoding="async" alt="Visita a una línea de producción de papel de la fábrica Suzano en Mucuri">
+  <figcaption>Una visita a la línea de producción de papel de Suzano en Mucuri. Para resolver una duda en planta importa saber de qué equipo se habla y qué versión del manual sigue vigente. La imagen muestra el entorno industrial.<br><small><a href="https://commons.wikimedia.org/wiki/File:Governador_visita_às_Instalações_da_Fábrica_da_Suzano_em_Mucuri_(4703516815).jpg">Jaques Wagner Governador / Foto Manu Dias-AGECOM · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Un parte de hace tres años puede describir con precisión el comportamiento de un equipo que ya se sustituyó. El manual actualizado puede cubrir tres configuraciones de la misma máquina. Antes de contar una búsqueda como resuelta comprobaría que el asistente enseñó la referencia aplicable a esa línea y dejó visible la fecha del documento.
 
@@ -124,6 +129,20 @@ Una sola duda repetida cambia el signo del ejemplo. Si las seis personas compart
 Hay una condición de calendario que la cuenta esconde. Las seis personas deben poder coincidir. Si trabajan en tres turnos y el instructor repite la explicación en cada uno, hacen falta tres horas de grupo y doce individuales. El ahorro desaparece. Una respuesta grabada podría servir para la siguiente promoción si el responsable de la línea certifica que el ejemplo sigue vigente.
 
 Pediría a los instructores que durante un mes marcasen las preguntas que ya contestaron en otro turno. Un pequeño grupo de dudas persistentes justificaría rediseñar esa parte del curso. Una colección de consultas únicas y largas justificaría reservar más tiempo de tutoría por persona y revisar la promesa de acelerar el siguiente ingreso.
+
+## Una respuesta con fuente evita otra llamada
+
+Suzano describe Ana Maria como una solución de Teams para consultar manuales e historial de fallos del digestor de Três Lagoas. [El comunicado de la compañía](https://www.suzano.com.br/noticia/microsoft-e-suzano-desenvolvem-ia-generativa) atribuye al proyecto quince horas menos de integración de nuevos profesionales, pero no publica cuántas respuestas se validaron ni cuántas acabaron en una consulta a un especialista. En una planta de celulosa, la prueba útil es cuántas dudas del turno se resuelven con un pasaje vigente y cuántas todavía exigen interrumpir a ingeniería.
+
+{{ include_html("snippets/analisis-de-empresas/latam/suzano/umbral-operativo.html", anim_shell="on") }}
+
+Una respuesta plausible no es suficiente cuando el digestor opera a temperatura y presión elevadas. El operario debe encontrar el procedimiento de la unidad correcta, revisar su vigencia y confirmar que la condición observada corresponde al síntoma descrito. Si la recomendación omite un límite de seguridad o mezcla incidentes de otra línea, una respuesta rápida puede retrasar la intervención adecuada. El asistente debe mostrar de dónde sale la instrucción y permitir que el turno la escale cuando el contexto no coincide.
+
+El gráfico es hipotético y cubre cien consultas de operación. Si el usuario pregunta sin indicar etapa o tipo de alarma, supongo que 56 respuestas incluyen un pasaje pertinente del manual y 44 deben verificarse con el especialista. Si la búsqueda se restringe por etapa del digestor y familia de fallo, 78 quedan respaldadas por una fuente identificada y 22 pasan a revisión. Si además el operador confirma que el pasaje corresponde a la revisión vigente y a la línea afectada, 93 quedan documentadas y 7 se escalan. Son consultas simuladas, no resultados del producto de Suzano.
+
+Con un límite de diez respuestas por cien sin verificación, el primer estado no debe influir en una decisión de operación. El filtro por etapa reduce la carga pero deja más del doble del umbral en revisión. La confirmación de revisión y línea permite una prueba asistida; las siete dudas restantes tienen que seguir visibles hasta que una persona las resuelva. No contaría como éxito una conversación que termina sin que el operador confirme que el procedimiento aplica a la máquina.
+
+La empresa puede probar esta medida con registros anonimizados que incluyan pregunta, documento y versión recuperados, evaluación del operador, escalamiento y resultado del turno. Compararía respuestas del asistente con el proceso habitual durante condiciones de operación equivalentes, separando consulta informativa de alarma activa. También mediría el tiempo hasta resolver la duda y los casos en que se ejecutó una instrucción incorrecta. Las quince horas declaradas pueden ser una señal de eficiencia de formación, pero no prueban menor riesgo en el digestor. La tesis cambiaría si más respuestas verificables reducen interrupciones y el examen práctico de nuevos profesionales se mantiene o mejora.
 
 ## Por qué Limeira necesita otra medida
 

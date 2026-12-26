@@ -4,7 +4,7 @@ seo_title: Petrobras · Una imagen del fondo marino que llega el lunes
 description: La primera fase del proyecto de Mero cubrió 222 km². Cómo distinguir el tiempo que gana una imagen del tiempo que gana el equipo que decide.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -162,6 +162,24 @@ Veintiséis jornadas dejan 360.000 dólares. Si el contrato obliga a pagar ocho 
 Hay una alternativa a la cancelación. Si el consorcio ya ha pagado la reserva de ocho días, quizá pueda usarlos para una adquisición que antes habría contratado aparte. Con un valor hipotético de 30.000 dólares por jornada alternativa y cinco días aprovechables, el proyecto recupera 150.000 dólares de capacidad. Antes de reconocerlos buscaría la segunda orden de compra que se retiró y comprobaría que el contrato permite trasladar el barco.
 
 Ese uso alternativo puede favorecer a otro yacimiento con socios diferentes. En tal caso preguntaría a quién corresponde el crédito, quién asume la movilización adicional y qué coste sigue en Mero. El ahorro que muestra la agenda global de la operadora puede diferir del que verán los participantes de Libra cuando reciban la liquidación.
+
+## Una relectura que justifica otro paso
+
+Petrobras y socios describen una red sísmica permanente en Mero y una inversión prevista cercana a US$450 millones. [El comunicado](https://agencia.petrobras.com.br/w/negocio/petrobras-investir%C3%A1-us-450-milh%C3%B5es-no-maior-projeto-de-monitoramento-s%C3%ADsmico-mundial) confirma primera fase de 460 km sobre 222 km² y dice que los datos habilitarán mejor gestión del campo. La mejora de producción sigue siendo expectativa, no un resultado publicado.
+
+{{ include_html("snippets/analisis-de-empresas/latam/petrobras/umbral-operativo.html", anim_shell="on") }}
+
+Supón que una interpretación sísmica propone repetir una campaña en un sector antes de cambiar la ubicación de un pozo. Una repetición cuesta tiempo de plataforma y procesamiento, pero una decisión de perforación equivocada puede costar mucho más. El gráfico compara tres opciones hipotéticas por millones de dólares de costo adicional de campaña. No son costos de Mero ni retornos atribuidos al PRM.
+
+Con US$2m de costo adicional, el equipo puede justificar la repetición si reduce incertidumbre en una estructura que afecta una decisión de alto valor. Debe documentar qué dato nuevo se espera, cómo cambia el modelo y qué umbral lleva a avanzar o detenerse. La IA puede ayudar a revisar señales, pero un geofísico valida interpretación y calidad antes de autorizar un pozo.
+
+A US$8m, la campaña necesita responder a una incertidumbre material que no resuelve el monitoreo continuo. La decisión sería comparar su costo con valor de información esperado, tiempo de producción y riesgo de pozo seco. Si no cambia el mapa de alternativas, no se repite por inercia. El sistema permanente no vuelve gratuitas las horas de cómputo, el almacenamiento o la intervención submarina.
+
+A US$20m, repetir puede desplazar otra actividad de campo o elevar exposición operativa. Se exigiría una justificación formal, revisión independiente y contraste con datos previos. Si el modelo no distingue movimiento de fluidos de ruido o cambio instrumental, no se escala. El costo de error es inversión inmovilizada, retraso y riesgo operacional bajo el mar.
+
+La prueba debe registrar datos disponibles, fecha de adquisición, cobertura, resolución, parámetros del modelo, interpretación alternativa, decisión final y resultado observado. Comparar señal repetida con pozos y producción posteriores requiere ventanas temporales y atribución prudente. El anuncio confirma infraestructura e inversión planeada, pero no ofrece un resultado de producción que permita calcular un retorno financiero.
+
+El siguiente paso se autoriza cuando el dato sísmico reduce una incertidumbre que cambia una decisión de producción, con costo y riesgo comparados. Si la recomendación cambia y la validación independiente coincide, avanzar por etapas. Si permanece la misma decisión, mantener monitoreo y no comprar otra campaña. Los US$450m son inversión de consorcio anunciada, no ahorro garantizado por IA.
 
 ## La decisión que se tomó el lunes
 

@@ -4,7 +4,7 @@ seo_title: Industrias Peñoles · A breakdown and the missing zinc
 description: Peñoles added AI to maintenance. Its 2025 refined zinc decline calls for separating breakdowns, the annual shutdown and lower concentrate receipts.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -129,6 +129,20 @@ A software supplier might propose taking a percentage of the US&#36;1,920 of inc
 I would start with the list of covered assets and each activation date. I would match alerts to work orders and actual minutes of line downtime. I would compare equipment of similar age, load and maintenance history and review failures without warnings separately. Only then could the changes be linked to cost per available hour and the extra tonnes for which the plant actually had feedstock.
 
 Isolating AI expenditure requires another reconciliation. I would look in contracts for the first payment date for prediction and in work logs for hours spent resolving false alarms. I would separate devices still needed after cancelling the licence. The renewal question is how much cash and labour cancellation releases and which diagnostic capability disappears the next day.
+
+## An alert needs an asset and a work order
+
+Peñoles says its Integrated Asset Management Solution uses AI to support decisions on the safety and reliability of critical equipment. [The 2025 annual report](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA25-ESP.pdf#page=15) describes the mechanism and objective, but not how many alerts led to useful interventions or avoided downtime. A maintenance test starts by linking each alert to an identified asset, an inspection and a closed work order.
+
+{{ include_html("snippets/analisis-de-empresas/latam/penoles/umbral-operativo.html", anim_shell="on") }}
+
+A temperature alert does not mean the same thing on a motor running at high load as on equipment stopped for maintenance. Without an asset ID and service history, a recommendation can send a technician to the wrong machine or repeat an inspection that has already happened. The system should help prioritise and preserve traceability, while the maintenance owner confirms risk before committing to downtime or a spare-parts purchase.
+
+The chart is hypothetical and follows one hundred alerts for critical equipment. With only an asset list, assume 54 alerts are linked to a validated work order and 46 require history or assignment reconstruction. If operating hours and previous work orders are added, 76 are ready for a decision and 24 still lack sufficient context. If a technician also confirms the anomaly in the field before closing the order, 91 alerts end in a documented decision and 9 are escalated. These are alerts, not avoided failures or Peñoles results.
+
+The operating threshold would be no more than ten alerts per hundred reaching close without a traceable decision. At 54, I would not expand licences; first correct asset identity and maintenance data. At 76, I would trial the tool on one equipment family for a month and keep manual review. At 91, another unit can be considered if the nine exceptions are resolved before equipment is affected. A correct alert does not by itself prove maintenance prevented a failure.
+
+To measure real value, I would compare covered assets with similar equipment by age, load, shift and preventive-maintenance plan. I would retain alert time, work order, inspection, spare part, downtime minutes and confirmed cause. I would count downtime as avoided only if inspection finds the failure mode and an early work order allowed action before production stopped. False alarms and failures without alerts should be reported separately, so a system that only adds work is not rewarded. The thesis would change if unplanned stops per thousand operating hours fall and inspection cost does not exceed recovered capacity.
 
 ## Telling three recoveries apart
 

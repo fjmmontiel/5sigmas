@@ -4,7 +4,7 @@ seo_title: SQM · The truck queue that vanishes from the weighbridge
 description: SQM and Migtra brought arrival forecasts to the unloading bay. Four trucks show how to tell time saved from a queue that has moved elsewhere.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -41,6 +41,11 @@ Material travelling to a site for further processing follows another clock. Twen
 ## Two problems behind the voice
 
 The first task is understanding the enquiry. Counting every vehicle bound for Coya Sur gives the wrong answer if the supervisor cares only about those carrying sylvinite. The second is predicting arrival. The app can understand the question perfectly and still get it wrong because the latest recorded position is half an hour old.
+
+<figure>
+  <img src="/assets/images/sqm/contexto.jpg" width="4256" height="2832" loading="lazy" decoding="async" alt="Polyethylene pipes carrying brine from SQM wells toward evaporation ponds in the Atacama Salt Flat">
+  <figcaption>SQM pipelines carry brine from wells to evaporation ponds in the Salar de Atacama. The voice application concerns a different part of the operation, where each query must be matched to a specific load.<br><small><a href="https://commons.wikimedia.org/wiki/File:SQM_Brine_pipelines,_Salar_de_Atacama.jpg">Chris Hunkeler · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/sqm/carga.html", anim_shell="on") }}
 
@@ -119,6 +124,20 @@ To attribute savings to voice I would follow the query from the first question u
 Suppose dispatch used to handle a hundred four-minute questions. Now a hundred go to the assistant and twenty of those come back to dispatch. The remaining questions are more complex and take ten minutes apiece. Human calls fall by 80% while staff time goes from 400 to 200 minutes. If ten five-minute conversations also need review, time recovered falls to 150 minutes.
 
 In a shift operation I would want to know when each of the two tasks takes place, answering calls and reviewing them. If dispatch gains two hours in the morning and the person reviewing recordings has to stay beyond their shift, overall time savings could come with a higher overtime bill. That expense belongs in the decision to keep the voice channel.
+
+## A query does not confirm the operation
+
+SQM and Migtra described ArmonIA as a voice assistant for checking truck route, load, distance and estimated arrival time. [The launch announcement](https://www.sqm.com/en/press-center/news/chilean-startup-and-sqm-launch-first-mining-logistics-virtual-voice-assistant/) projected 28 initial supervisors supporting 400 trucks and 1,400 daily movements, but published no rate of confirmed arrivals or completed loads. The key test is whether a spoken answer reaches the operating record a supervisor can use.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sqm/umbral-operativo.html", anim_shell="on") }}
+
+A correctly understood question may still be insufficient to change a shift. The truck may have reached another site, the load may have changed, or the driver may have lost coverage after the answer. If a supervisor reshuffles a queue using a stale ETA, voice information creates confidence without updating dispatch. I would separate intent recognition from the physical outcome: who arrived, what they loaded and which gate recorded the movement.
+
+The chart is hypothetical and covers one hundred dispatch queries. With a voice answer and no later confirmation, assume 68 can be linked to a confirmed loading or unloading operation and 32 need a call or manual search. If each query includes truck and site IDs, 85 are linked and 15 remain open. If an operator also confirms the operation at the loading point and records its time and movement type, 94 reconcile and 6 remain pending. These are simulated queries, not ArmonIA data.
+
+The threshold for using voice in sequencing decisions would be no more than ten queries per hundred without operation confirmation. An answer with no closeout is far above that and should serve only as a reference. IDs reduce the pending work, but fifteen cases still exceed the limit. Point-of-load confirmation clears it in this example and supports a supervised trial. I would not change the truck queue merely because the system understood the question.
+
+A real pilot would record the audio or transcript under applicable privacy rules, vehicle and site identity, query, displayed ETA, actual arrival, load, unload and sequence change. Intent errors should be measured separately from arrival and operation errors. I would also retain a group of drivers receiving the usual response to see whether voice reduces coordination time or simply adds another channel. The thesis would change if linked operations rise and billed waiting time falls without more empty movements or dispatch work. The announcement confirms the described design and field use, not that outcome.
 
 ## What lithium prices explain
 
