@@ -4,7 +4,7 @@ seo_title: BTG Pactual · Tesorería y pagos pendientes
 description: BTG Empresas permite consultar recibos con un asistente de IA. Tres facturas ilustran la diferencia entre vencimientos y dinero pendiente de pago.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -154,6 +154,22 @@ Conservaría una relación entre el contrato, el documento bancario y el apunte 
 Al terminar el viernes entregaría al director dos relaciones de recibos. En una figuran las obligaciones que vencían durante la semana. En la otra están las salidas efectivas de la cuenta. Las diferencias pueden incluir un anticipo para el lunes, un cargo devuelto y una factura del viernes que se pagó la semana anterior. Exigiría una explicación de cada diferencia aunque los dos totales coincidan.
 
 El equipo de compras conserva una tercera lista con los pedidos ya recibidos y todavía sin factura. Un proveedor puede haber entregado mercancía el miércoles y emitir el boleto la semana siguiente. Detectar esa ausencia requiere acudir al registro de recepción de la empresa. Un asistente que solo tiene acceso al banco debería poder explicar al director qué parte de la pregunta sigue sin contestar.
+
+## Vencimientos con una ruta hasta el documento
+
+La [documentación MCP de BTG Empresas](https://developers.empresas.btgpactual.com/docs/IA/MCP/Servidor%20MCP%20do%20BTG%20Empresas) pone como ejemplo consultar qué boletos vencen esta semana usando datos reales de la cuenta empresarial. La consulta puede leer información, pero la página no publica una tasa de acierto ni acredita conciliación con pagos. Antes de usar el resumen para planificar caja, pediría que cada vencimiento devuelto conserve una ruta verificable hasta el documento bancario y su fecha.
+
+{{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/umbral-operativo.html", anim_shell="on") }}
+
+Prepararía una prueba de tres boletos ficticios con identificadores distintos, vencimientos dentro de la semana y copias fuente disponibles. El asistente recibiría una pregunta natural sobre lo que vence. Para cada elemento de la respuesta, el operador cotejaría empresa, identificador, fecha e importe con el boleto original. La unidad de la gráfica es el número de registros conciliados de esos tres, no el total monetario ni la cantidad de dinero que el banco ha liquidado.
+
+Los estados de ejemplo muestran uno, dos o tres vencimientos conciliados. En uno de tres, no usaría el resumen para reservar caja y volvería a consultar los documentos. En dos, mantendría la lista como borrador y señalaría la fila pendiente antes de compartirla. En tres, permitiría usarla para preparar una previsión semanal, con fecha de extracción y enlace de evidencia. Ninguno representa una medición de BTG. La prueba pregunta si la lectura tiene trazabilidad suficiente para la decisión de tesorería.
+
+Cambiaría una fecha en el segundo boleto después de la consulta inicial y volvería a preguntar. La respuesta debe mostrar el dato actualizado o dejar claro que aún conserva una versión anterior. Si el cambio no se refleja, una lista que parecía completa puede provocar una reserva de saldo equivocada. También probaría un boleto sustituido y otro con la misma cifra pero diferente identificador. El sistema debe distinguirlos sin sumar dos veces ni esconder el documento que falta.
+
+La guía de BTG precisa que el servidor MCP expone acceso de lectura y escritura autorizado mediante OAuth 2.0 y que una aplicación de IA formula la pregunta. El servidor no es el modelo que interpreta el lenguaje. Por eso separaría tres verificaciones: selección de la cuenta empresarial en el token, respuesta de lectura y confirmación humana para cualquier acción de escritura. Consultar vencimientos no equivale a pagar. No convertiría la lista en instrucción de pago ni daría por conciliado un boleto a partir de una fecha de vencimiento.
+
+El error puede costar una penalidad, una duplicación o una previsión de liquidez falsa. Registraré cada resultado con hora, empresa seleccionada, IDs y fuente consultada, sin exponer datos sensibles en el informe. Para renovar la integración exigiría tres estados probados, cambios posteriores y recuperación ante falta de permiso. Una tasa alta de respuestas con evidencia movería la decisión hacia uso recurrente en planificación. Sin IDs verificables o con fecha desactualizada, mantendría revisión manual completa.
 
 ## La cifra que renovaría el contrato
 

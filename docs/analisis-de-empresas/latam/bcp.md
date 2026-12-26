@@ -4,7 +4,7 @@ seo_title: BCP · Cómo encontrar una compra sin conocer el menú del banco
 description: El BCP usa IA para sugerir preguntas en su web. Seguir un cargo antiguo permite medir dónde termina la ayuda y empieza la gestión.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -134,6 +134,22 @@ Existe otro destino posible dentro del mismo banco. El [canal de WhatsApp de BCP
 Un competidor peruano permite precisar la comparación. [Interbank explica varias formas de obtener el estado de cuenta de la tarjeta](https://interbank.pe/es/centro-de-ayuda/tarjetas-de-credito/en-que-medios-puedo-visualizar-mi-estado-de-cuenta-interbank), entre ellas pedir el envío a AVI por WhatsApp. Para una tarjeta de crédito compararía el tiempo hasta recibir el documento en cada recorrido. Para una cuenta de ahorros del BCP mantendría un ensayo distinto, con su propio calendario de emisión.
 
 Hay una ventaja poco visible en dejar que el viajero elija. Si busca desde el ordenador de la oficina, quizá prefiera terminar en su móvil. Si necesita adjuntar el archivo a una liquidación desde ese ordenador, puede que valore más poder exportarlo allí. Ofrecería el cambio de dispositivo de forma explícita y comprobaría si reduce los envíos del documento a cuentas de correo intermedias.
+
+## La respuesta que evita otra búsqueda
+
+El [centro de ayuda de BCP](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-funciona-el-nuevo-buscador-inteligente-del-bcp) explica que el buscador predictivo sugiere preguntas mientras el cliente escribe, permite elegir una y devuelve una respuesta textual o con imágenes. El usuario también puede calificarla. El banco no publica tasas de resolución ni prueba que la búsqueda complete una operación en la app. Para decidir si la entrada reduce carga de soporte, mediría sesiones que terminan con una respuesta evaluada como útil y sin una segunda búsqueda del mismo problema.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/umbral-operativo.html", anim_shell="on") }}
+
+La prueba empieza con una lista de cien consultas sobre una sola tarea digital, por ejemplo encontrar el lugar donde se consulta un movimiento de tarjeta. Variaría la manera de expresarlo, no el objetivo. Un grupo recibiría el buscador actual y otro el índice de ayuda anterior, si aún está disponible. Mantendría idioma, dispositivo, conectividad y estado de sesión equivalentes. El cronómetro empieza al escribir la consulta y termina cuando la persona identifica el siguiente paso correcto o pide ayuda humana.
+
+La gráfica usa tres resultados hipotéticos de sesiones resueltas de cien. Una sesión cuenta como resuelta solo si la persona elige la guía adecuada, puede indicar la acción siguiente y no reformula la consulta durante esa misma visita. No contaría una respuesta generada como éxito por el hecho de aparecer. A 40 casos resueltos, invertiría primero en corregir páginas confusas y accesos rotos. A 65, mantendría predicción y revisaría las reformulaciones que terminan en la ruta equivocada. A 85, probaría reducir la derivación a agentes para esa intención concreta, con vigilancia de reclamos.
+
+Separaría resultados por consulta nueva, abreviatura, error ortográfico y palabra ambigua. También guardaría cuál sugerencia se mostró, cuál se eligió, la versión del artículo y la respuesta a la pregunta de utilidad. Si el mismo cliente abre la app bancaria después de leer una guía, eso es un paso observado, no una resolución de la operación. No atribuiría una consulta de ayuda sobre movimientos a acceso a información de cuenta si la fuente no lo documenta.
+
+El principal modo de fallo es una respuesta plausible para una intención cercana. Quien busca cómo revisar un cargo puede acabar en una página sobre reportarlo, y posponer una reclamación urgente. En una segunda revisión, un analista etiquetaría si la guía coincidió con el problema expresado y si el camino descrito seguía disponible. Los casos con ambigüedad o información de seguridad se derivarían a atención humana. La métrica se leería junto a errores graves, abandonos y transferencias, no como una tasa aislada de satisfacción.
+
+La página de BCP describe una función de ayuda y solicita valorar la respuesta, pero no revela volumen, calidad ni ahorro operativo. El resultado que cambiaría la decisión sería una mejora sostenida de sesiones útiles por cada cien, sin más consultas repetidas ni problemas sin resolver. Si solo sube la calificación en una pantalla, conservaría la función como navegación asistida y no descontaría capacidad del centro de atención.
 
 ## Lo que cuesta mantener las capturas
 

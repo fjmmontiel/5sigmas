@@ -4,7 +4,7 @@ seo_title: PDD Holdings · ¿Cuánto vale la segunda cosecha de fresas?
 description: Pinduoduo organizó una prueba de cultivo con IA. Comparamos el peso de las fresas, la fruta vendida y el coste de repetir la cosecha.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -160,6 +160,20 @@ La [competición de lechugas de 2024 documentada por la FAO](https://www.fao.org
 Cada diez céntimos de yuan de aumento en el precio del kWh añadirían 1,225 yuanes al coste del kilo de lechuga producido con esa intensidad. Si se vende el 80 %, el incremento por kilo cobrado sería de unos 1,53 yuanes. Esa diferencia obliga a preguntar si la energía se dividió por el peso recogido en el contenedor o por el aceptado por los compradores.
 
 Para comprar un segundo módulo conservaría dos ofertas. Una con precio fijo de mantenimiento por ciclo y otra que cobrase una parte del margen adicional liquidado por la cooperativa. En la segunda, el proveedor comparte el riesgo de una mala previsión de cosecha, pero también queda expuesto a cambios de tarifa y transporte. Pactaría por adelantado qué precios se mantienen constantes al calcular su remuneración.
+
+## Camas emparejadas antes de escalar
+
+La FAO resume que los cuatro equipos tecnológicos de la competición anterior produjeron en promedio más peso de fresas que el equipo agrícola tradicional, dentro de una prueba que combinó análisis de datos, sensores y automatización. [La convocatoria de la competición](https://www.fao.org/china/news/detail/Smart-Agriculture-Competition-2021-calls-for-international-participants/en) no define superficie por equipo ni un diseño de camas emparejadas. Para decidir si una diferencia se repite en otra estación, hay que equilibrar las unidades experimentales antes de comparar cosecha.
+
+{{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/umbral-operativo.html", anim_shell="on") }}
+
+Un equipo puede recibir una cama más soleada, una variedad distinta o una línea de riego con mejor presión. Si la tecnología queda asociada a esas ventajas, el resultado de peso no permite separar manejo de condiciones iniciales. El ensayo de repetición debería asignar camas comparables por ubicación, variedad y fecha, fijar un protocolo de cosecha y anotar cualquier intervención adicional. No se trata de afirmar que el concurso original omitió esos controles, sino de especificar la evidencia necesaria para llevar una señal de competición a una decisión de escala.
+
+El gráfico muestra tres diseños hipotéticos con camas del mismo tamaño. En el diseño exploratorio habría cuatro camas con tecnología y tres de comparación, una estructura cercana al número de equipos citado pero no equivalente a equipos. En la segunda fase se usarían ocho camas por grupo en bloques emparejados, alternando la asignación dentro de cada zona del invernadero. Para validar otra estación, se repetiría el diseño con doce camas por grupo y la misma variedad, calendario de riego y regla de cosecha. Las barras cuentan camas; no representan kilos ni rendimiento observado.
+
+Con siete camas totales solo se detectan señales grandes y cualquier diferencia de posición puede dominar el promedio. Ocho pares permiten revisar si la ventaja aparece en varios bloques, pero no autorizan todavía una afirmación sobre todas las explotaciones. Doce pares repetidos en otra estación ofrecen una base más sólida para decidir una prueba con agricultores, siempre que se publiquen pérdidas de plantas, calidad, agua, fertilizante y cosecha vendible. El tamaño mayor también cuesta más, así que debe elegirse antes de ver los resultados y no ampliarse solo porque el primer promedio parezca favorable.
+
+La FAO habla de peso medio y de tecnologías combinadas. El comunicado de Pinduoduo de 2020 añadió una cifra de retorno sobre inversión, pero el resumen de la FAO no valida ese cálculo. Mantendría ambas afirmaciones separadas. En una nueva prueba registraría costes de sensores, instalación, asistencia y semillas, además de ingresos cobrados por fruta aceptada. La hipótesis se fortalecería si el efecto se repite en bloques y estaciones y deja margen neto positivo; se debilitaría si depende de una sola cama, una variedad o una temporada excepcional.
 
 ## La última decisión antes de cortar
 

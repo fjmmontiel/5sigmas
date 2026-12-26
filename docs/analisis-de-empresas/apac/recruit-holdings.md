@@ -4,7 +4,7 @@ seo_title: Recruit Holdings · Los dos relojes de la IA de Indeed
 description: Indeed estudió 225 vacantes y preguntó a 17 empleadores. Seis días menos para contratar y siete horas de ahorro miden cosas distintas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -136,6 +136,20 @@ En una plantilla estable esas dos horas semanales suelen quedar dentro de la jor
 El caso del taller admite otra cuenta. Imaginemos que adelantar la incorporación permite aceptar dos reparaciones por día, cada una con 90 dólares de margen una vez pagados materiales y mano de obra. En cuatro días laborables se recuperan 720 dólares. Si el resto del equipo ya hacía esas reparaciones cambiando de turno, habría que sustituir esa cifra por el recargo que el taller deja de pagar.
 
 Conviene seguir el calendario hasta el primer turno trabajado. Una persona puede aceptar antes y conservar la misma fecha de salida de su empleo anterior. En ese caso el taller reduce la incertidumbre sobre la próxima semana y puede prometer una fecha a sus clientes. Para reconocer un beneficio pediría pruebas de que aceptó encargos que de otra manera habría rechazado.
+
+## Vacantes listas para buscar
+
+Indeed describe Sourcing Assistant como una herramienta que encuentra perfiles más allá de coincidencias exactas y usa instrucciones en lenguaje natural redactadas por reclutadores. [El comunicado de lanzamiento](https://www.indeed.com/news/releases/indeeds-ai-powered-sourcing-assistant-helps-employers-hire-over-30-faster) también informa resultados de una prueba de 225 vacantes, pero no desglosa cuántas tenían requisitos suficientemente precisos para evaluar la búsqueda. Antes de medir velocidad o contrataciones, un equipo debería comprobar que la vacante está lista para convertirse en una consulta clara.
+
+{{ include_html("snippets/analisis-de-empresas/apac/recruit-holdings/umbral-operativo.html", anim_shell="on") }}
+
+Un prompt no corrige una descripción contradictoria. Si el responsable pide cinco años de experiencia pero acepta perfiles junior, o mezcla una habilidad obligatoria con una preferencia, el asistente puede ampliar la búsqueda en la dirección equivocada. La revisión de preparación debe separar requisitos que determinan elegibilidad, habilidades que admiten equivalencias y condiciones que el reclutador está dispuesto a negociar. El objetivo es que dos personas puedan leer la misma ficha y decidir de manera parecida qué perfil cuenta como pertinente.
+
+El gráfico supone cien solicitudes de búsqueda. En el primer estado, 57 vacantes tienen habilidades obligatorias y preferidas mezcladas y deben volver a su responsable. Si se marca cada requisito como imprescindible o negociable y se identifica ubicación, jornada y autorización laboral, 79 quedan listas y 21 necesitan aclaración. Si además el responsable aprueba dos perfiles de ejemplo que cumplen y uno que no, 91 solicitudes tienen un criterio utilizable y 9 siguen bloqueadas. Son vacantes hipotéticas clasificadas antes de usar el asistente, no cifras de Indeed.
+
+Con una puerta de despliegue de noventa vacantes listas por cada cien, el primer estado no justifica activar búsquedas: demasiadas consultas partirían de criterios ambiguos. El segundo mejora la ficha, pero queda once por debajo del umbral. El tercer estado permite una prueba acotada; las nueve vacantes dudosas deben seguir en revisión y no mezclarse con los resultados. El umbral no significa que noventa contrataciones serán buenas. Solo significa que el equipo puede iniciar una evaluación con reglas definidas.
+
+Después compararía las recomendaciones con una revisión humana ciega por vacante. Registraría perfiles que cumplen, motivos de exclusión, invitaciones enviadas, respuestas, entrevistas y contrataciones, desglosados por criterio laboral legítimo. La cifra de 2,9 veces más probabilidad de contratación publicada por Indeed se basa en hires per apply para 225 vacantes en la prueba descrita por la empresa; no indica por sí sola el efecto de la calidad del prompt. Las siete horas semanales son otra métrica, una mediana autodeclarada de 17 empleadores beta. La tesis de valor cambiaría si mejores fichas reducen búsquedas irrelevantes y mantienen diversidad y calidad de contratación sin aumentar el tiempo de revisión.
 
 ## Cuando muchos empleadores eligen al mismo candidato
 

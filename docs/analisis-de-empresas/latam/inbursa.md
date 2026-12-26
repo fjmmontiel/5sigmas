@@ -4,7 +4,7 @@ seo_title: Inbursa · Quién pone el reloj al abrir una cuenta
 description: Apoint cifra en un 96 % la reducción de los plazos de apertura en Inbursa. Qué midió el proveedor y cuánto tiempo necesita el cliente para usar su cuenta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -144,6 +144,24 @@ En la [nota 24 de Grupo Financiero Inbursa](https://www.inbursa.com/sites/gfi/do
 La amortización de licencias reconocida en los resultados del grupo fue de 37 millones en 2025 y 36 millones en 2024. Las [cuentas de Banco Inbursa](https://www.inbursa.com/sites/gfi/document/banco_efd2524.pdf#page=95) recogen 13 y 24 millones, respectivamente. Son dos vistas que se solapan. Sumarlas contaría parte del gasto dos veces. Además, la amortización reparte costes en el tiempo y no indica cuánto dinero recibió Apoint ese año.
 
 Para separar la parte de IA de la inversión histórica necesitaría una liquidación con cuatro conceptos. El lector que ya funcionaba, las nuevas comprobaciones, el coste de integrarlas en los productos y el trabajo humano que sigue siendo necesario. Pediría también el coste de mantener una versión sin cambios durante un año. Esa sería la alternativa económica frente a la que evaluar la próxima actualización.
+
+## El tiempo baja solo si el expediente termina
+
+Apoint México atribuye a un recorrido de automatización KYC de Inbursa una reducción del 96 % en tiempos de apertura y aprobación. [El caso del proveedor](https://apointmexico.mx/blog-inbursa/) sitúa ICR e integración desde 2005 y la incorporación de IA biométrica y antifraude entre 2015 y 2020. La cifra no aísla ese último componente. La renovación debe basarse en el expediente completo, no en una lectura más rápida del documento.
+
+{{ include_html("snippets/analisis-de-empresas/latam/inbursa/umbral-operativo.html", anim_shell="on") }}
+
+Imagina 100 solicitudes con el mismo conjunto de documentos y el mismo reloj desde recepción hasta decisión. La cifra del proveedor no sirve para calcular ahorro causal de IA porque acumula varias etapas tecnológicas. El ejemplo plantea tres tiempos de ciclo hipotéticos para decidir qué evidencia exigir en la próxima contratación. No representa Inbursa. El denominador debe incluir expedientes aprobados, rechazados y devueltos por datos faltantes.
+
+Con 20 horas por expediente, el banco puede considerar una mejora frente a una línea base de 25 horas, pero debe comprobar que el reloj incluye captura, verificaciones, consulta de listas y aprobación. Si la mayor parte del tiempo se consume esperando al cliente, automatizar OCR no moverá el total. La decisión es medir etapas y segmentar por producto antes de ampliar alcance.
+
+Con 10 horas, el ciclo se reduce a menos de la mitad de la base hipotética. El responsable puede extender a productos similares solo tras auditar identidad, fraude y expedientes que reabren. Una solicitud procesada rápido pero corregida después cuenta como retrabajo, no como resolución. El proveedor tendría que explicar período, cohortes y cómo separó canal digital de automatización.
+
+Con 4 horas, el cambio parece drástico, pero conviene verificar si el conteo termina en “aprobación” o en alta efectiva y si incluye casos sencillos solamente. El banco no debe recompensar velocidad con más fraude, falsos rechazos o pasos manuales no registrados. Una muestra independiente por riesgo y tipo de cliente define si el dato soporta renovar, renegociar o suspender.
+
+La prueba contractual registra marcas de tiempo por etapa, tasa de expedientes completos a primer envío, reproceso, fraude confirmado, falsos positivos, rechazo revertido y coste por alta. Cada comparación conserva el mix de producto, canal y complejidad. Apoint también publica cifras de errores de captura, pero no ofrece el protocolo del 96 %. El caso es evidencia del proveedor, no una evaluación independiente ni una atribución exclusiva de IA.
+
+La próxima contratación puede poner como condición acceso a una cohorte auditable y cálculo anterior/posterior con definiciones estables. Si cae el ciclo total sin elevar errores ni fraude, extender. Si solo OCR acelera y la aprobación queda igual, renegociar alcance y precio. Si no se entrega línea base, no usar el 96 % para aprobar ahorro. La decisión se apoya en coste por cuenta correcta y activa.
 
 ## Qué cambiaría en la siguiente contratación
 

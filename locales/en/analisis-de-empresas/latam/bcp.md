@@ -4,7 +4,7 @@ seo_title: BCP · Finding an old purchase without knowing the bank’s menu
 description: BCP uses AI to suggest questions on its website. Following an old charge shows how to measure the gap between finding help and finishing a task.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -117,6 +117,22 @@ There is another possible destination within the same bank. [BCP’s WhatsApp ch
 A Peruvian competitor sharpens the comparison. [Interbank describes several ways to get a card statement](https://interbank.pe/es/centro-de-ayuda/tarjetas-de-credito/en-que-medios-puedo-visualizar-mi-estado-de-cuenta-interbank), including requesting delivery from AVI over WhatsApp. For credit cards I would compare time to document delivery across the routes. For a BCP savings account I would keep a separate trial with its own issue schedule.
 
 Letting travellers choose has a less visible advantage. Someone searching from an office computer may prefer to finish on a phone. Someone attaching the file to an expense claim from that computer may value a direct export more. I would offer a clear device choice and check whether it reduces the need to forward documents through intermediate email accounts.
+
+## The answer that prevents another search
+
+BCP’s [help center](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-funciona-el-nuevo-buscador-inteligente-del-bcp) says its predictive search suggests questions as customers type, lets them choose one and returns a text or image answer. Customers can also rate it. The bank publishes no resolution rate and does not show that search completes an in-app transaction. To decide whether the entry point reduces support work, I would measure sessions that end with a useful answer and no second search for the same problem.
+
+{{ include_html("snippets/analisis-de-empresas/latam/bcp/umbral-operativo.html", anim_shell="on") }}
+
+The test starts with one hundred queries about a single digital task, such as finding where to review a card transaction. I would vary the wording, not the goal. One group would use current search and another the previous help index, if still available. Language, device, connectivity and session state would stay equivalent. Timing starts when the customer types and ends when they identify the correct next step or request human help.
+
+The chart uses three hypothetical outcomes for resolved sessions out of one hundred. A session counts as resolved only when the person chooses the relevant guide, can state the next action and does not reformulate during that visit. A displayed generated answer alone is not a success. At 40 resolved cases, I would first fix confusing pages and broken routes. At 65, I would retain prediction and review reformulations ending at the wrong route. At 85, I would test fewer agent handoffs for that specific intent while monitoring complaints.
+
+I would separate new queries, abbreviations, misspellings and ambiguous terms. I would also retain which suggestion appeared, which one was selected, the article version and the usefulness rating. If the same customer opens the banking app after reading a guide, that is an observed next step, not proof the transaction was resolved. I would not attribute a help query about transactions to account-data access unless the source documents that capability.
+
+The main failure mode is a plausible answer for a nearby intent. Someone asking how to review a charge might land on a page about reporting it and postpone an urgent dispute. A second reviewer would label whether the guide matched the expressed problem and whether the described path remained available. Ambiguous or security-sensitive cases would go to a human. I would read the metric alongside serious errors, abandonment and handoffs, not as a standalone satisfaction score.
+
+BCP’s page describes a help feature and asks customers to rate answers, but reveals no volume, quality or operating savings. The decision-changing result would be a sustained increase in useful sessions per hundred, with no rise in repeated queries or unresolved issues. If only the on-screen rating improves, I would keep search as assisted navigation and would not reduce support capacity.
 
 ## Keeping screenshots current
 

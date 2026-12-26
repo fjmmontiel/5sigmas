@@ -4,7 +4,7 @@ seo_title: PDD Holdings · What is a second strawberry harvest worth?
 description: Pinduoduo organised a growing trial with AI. We compare strawberry weight, fruit sold and the cost of repeating the harvest.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -143,6 +143,20 @@ The [2024 lettuce contest documented by FAO](https://www.fao.org/china/news/deta
 Each 0.10 yuan increase in the price of a kWh would add 1.225 yuan to the cost of a kilo of lettuce produced at that intensity. With 80% sold, the increase per paid kilo would be around 1.53 yuan. That difference makes it worth asking whether energy was divided by the weight harvested in the container or by the amount buyers accepted.
 
 When buying a second module I would keep two quotes. One would charge a fixed maintenance price per cycle and the other a share of the incremental margin settled by the cooperative. In the latter the vendor shares poor forecast risk but also takes exposure to electricity and transport prices. I would agree up front which prices stay fixed when calculating payment.
+
+## Matched beds before scaling
+
+FAO reports that the four technology teams in the previous competition harvested more strawberry weight on average than the traditional farming team, in a trial combining data analysis, sensors and greenhouse automation. [The competition notice](https://www.fao.org/china/news/detail/Smart-Agriculture-Competition-2021-calls-for-international-participants/en) does not define area per team or a matched-bed design. To decide whether a difference repeats in another season, experimental units must be balanced before comparing harvests.
+
+{{ include_html("snippets/analisis-de-empresas/apac/pdd-holdings/umbral-operativo.html", anim_shell="on") }}
+
+A team may receive a sunnier bed, a different variety or an irrigation line with better pressure. If technology is paired with those advantages, harvested weight cannot separate management from starting conditions. A repeat trial should assign comparable beds by location, variety and date, fix a harvest protocol and record any additional intervention. This does not claim the original competition lacked those controls; it specifies the evidence needed to move a competition signal into a scaling decision.
+
+The chart shows three hypothetical designs using beds of the same size. The exploratory design has four technology beds and three comparison beds, a structure close to the cited number of teams but not equivalent to teams. The second phase uses eight beds per group in matched blocks, alternating assignment within each greenhouse zone. To validate a second season, the design repeats with twelve beds per group and the same variety, irrigation schedule and harvest rule. The bars count beds; they do not represent kilograms or observed yield.
+
+With seven beds in total, only large signals are detectable and position can dominate the average. Eight pairs allow the team to check whether an advantage appears across blocks, but do not yet justify a claim about all farms. Twelve pairs repeated in another season provide a stronger basis for a farmer pilot, provided plant losses, quality, water, fertiliser and saleable harvest are reported. The larger design also costs more, so it should be chosen before seeing results and not expanded merely because the first average looks favourable.
+
+FAO refers to average weight and combined technologies. Pinduoduo’s 2020 release added a return-on-investment figure, but FAO’s summary does not validate that calculation. I would keep the claims separate. A new trial should record sensor, installation, support and seed costs, alongside cash received for accepted fruit. The hypothesis would strengthen if the effect repeats across blocks and seasons and leaves positive net margin. It would weaken if it depends on one bed, one variety or an unusual season.
 
 ## The last decision before picking
 

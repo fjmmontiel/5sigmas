@@ -4,7 +4,7 @@ seo_title: Recruit Holdings · The two clocks behind Indeed’s AI
 description: Indeed studied 225 openings and gathered estimates from 17 employers. Six fewer days to hire and seven hours saved measure different things.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -119,6 +119,20 @@ On a stable payroll those two hours a week tend to remain within the working day
 The workshop supports a different calculation. Imagine that an earlier start lets it take on two repairs per day, each contributing &#36;90 after materials and labour. Four working days recover &#36;720. If the rest of the team already handled those repairs by switching shifts, the calculation should use the shift premium the shop now avoids.
 
 It pays to follow the calendar through the first shift worked. Someone can accept sooner and keep the same departure date at a previous job. The workshop gains certainty about the coming week and can promise customers a date. To recognise a benefit I would want evidence that it accepted bookings it would otherwise have declined.
+
+## Roles ready for sourcing
+
+Indeed describes Sourcing Assistant as finding profiles beyond exact keyword matches and using natural-language instructions written by recruiters. [The launch release](https://www.indeed.com/news/releases/indeeds-ai-powered-sourcing-assistant-helps-employers-hire-over-30-faster) also reports results from a 225-job trial, but does not break down how many roles had sufficiently precise requirements for assessing search. Before measuring speed or hires, a team should check that each role is ready to become a clear query.
+
+{{ include_html("snippets/analisis-de-empresas/apac/recruit-holdings/umbral-operativo.html", anim_shell="on") }}
+
+A prompt cannot fix a contradictory job description. If the owner asks for five years of experience but accepts junior profiles, or mixes a mandatory skill with a preference, the assistant may expand the search in the wrong direction. A readiness review should separate eligibility requirements, skills with acceptable equivalents and conditions the recruiter is willing to negotiate. Two people should be able to read the same brief and reach similar decisions about which profile is relevant.
+
+The chart assumes one hundred sourcing requests. In the first state, 57 roles mix mandatory and preferred skills and must return to their owners. If each requirement is marked essential or negotiable and location, schedule and work authorisation are specified, 79 are ready and 21 need clarification. If the owner also approves two example profiles that qualify and one that does not, 91 requests have usable criteria and 9 remain blocked. These are hypothetical roles classified before using the assistant, not Indeed figures.
+
+With a deployment gate of ninety ready roles per hundred, the first state does not justify activating sourcing: too many queries would start from ambiguous criteria. The second improves the brief but remains eleven below threshold. The third allows a bounded trial; the nine uncertain roles must stay under review and out of the results. This threshold does not mean ninety hires will be good. It means the team can start an evaluation with defined rules.
+
+I would then compare recommendations with a blind human review for each role. I would record qualifying profiles, exclusion reasons, invitations, responses, interviews and hires, broken down by legitimate job criteria. Indeed’s reported 2.9-times higher likelihood of hire is based on hires per apply across 225 jobs in the company’s trial; it does not by itself show the effect of prompt quality. The seven hours per week is a separate measure, a median self-report from 17 beta employers. The value case would change if better briefs reduce irrelevant searches while preserving diversity and hiring quality without increasing review time.
 
 ## When employers choose the same candidate
 

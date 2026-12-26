@@ -4,7 +4,7 @@ seo_title: América Móvil · La llamada que desaparece durante una avería
 description: América Móvil usa IA en canales de atención digital. Cómo comprobar si un aviso de avería resolvió la duda del cliente o aplazó la llamada.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -152,6 +152,24 @@ Volvamos al hogar de las nueve. Si la conexión se recupera a las diez y el avis
 Preguntaría en una muestra voluntaria qué hora recuerda el cliente como final de la interrupción. La compararía con la de recuperación que registró la red y la de entrega de la última comunicación. Una brecha persistente después de la reparación puede justificar invertir en confirmar el restablecimiento antes que en afinar el primer pronóstico de duración.
 
 Supongamos que en un incidente con dos mil hogares la cuarta parte vuelve a la conexión fija media hora antes gracias al aviso final. Se recuperan 250 horas de uso de la red fija entre esos hogares. Es una medida de servicio. Para convertirla en dinero pediría los costes adicionales que dejó de soportar la red móvil y comprobaría si los usuarios habrían consumido los mismos datos más tarde.
+
+## El canal digital debe cerrar la consulta
+
+América Móvil registra un aumento de gestión en línea del 47,98 % en 2020 al 59,87 % en 2024. [El informe de sostenibilidad, página 121](https://sostenibilidad.americamovil.com/portal/su/pdf/Relat%C3%B3rio-de-Sustentabilidade-2024.pdf#page=121) agrupa tareas digitales y atención por chatbot o asesor; no indica cuántas consultas quedan resueltas sin volver a contactar. Para decidir dotación, hace falta medir la resolución por trámite.
+
+{{ include_html("snippets/analisis-de-empresas/latam/america-movil/umbral-operativo.html", anim_shell="on") }}
+
+Imagina 100 consultas sobre factura, recarga o consumo que llegan a web, app o chatbot. La primera respuesta puede aparecer rápido y aun así dejar al cliente esperando una confirmación o repitiendo el trámite. El gráfico compara cuántas consultas de esas 100 se resuelven sin un nuevo contacto en 24 horas. Son cifras hipotéticas; la tasa de gestión en línea publicada por la compañía no es esta métrica.
+
+Con 72 resoluciones, la operación evita 72 seguimientos y conserva 28 casos para atención humana o revisión posterior. El supervisor puede mantener el autoservicio, siempre que la muestra confirme que el cliente obtuvo el resultado prometido y que no hubo una llamada fuera del canal. La decisión cambia si recontactos por facturación o averías se concentran en una sola intención: corregir ese flujo antes de ampliar personal digital.
+
+Con 54 resueltas, casi la mitad de las consultas necesita otra intervención. La empresa debería dirigir agentes a las intenciones con más recontacto y ajustar formularios o respuestas. Una tasa alta de acceso digital no acredita ahorro si el cliente pasa de app a call center. Se necesita medir contactos totales por caso y minutos de trabajo después del primer intento.
+
+Con 30 resueltas, el autoservicio deja 70 consultas abiertas o derivadas. En esa situación se conserva un canal humano visible y no se reduce la capacidad de atención presencial o telefónica. Si la causa es un sistema de pagos lento, entrenar el chatbot no resolverá el bloqueo. La métrica operativa debe distinguir respuesta incorrecta, fallo técnico, derivación legítima y espera de proveedor.
+
+El diseño de medición fija un trámite, país, canal y ventana temporal. Registra solicitudes únicas, resolución verificada, recontacto dentro de 24 horas, abandono, escalado y coste total. La respuesta se valida contra una acción completada —pago aplicado, paquete activado o incidencia restablecida— y no contra el cierre de conversación. También se reporta el porcentaje de clientes con acceso digital para detectar exclusión.
+
+El informe demuestra que creció la gestión en línea, no que la IA sustituyera llamadas ni que solucionara más casos. Si la resolución confirmada aumenta y cae el coste por trámite sin elevar abandono o quejas, se amplía esa intención. Si solo crece el uso de canal y el recontacto sigue alto, se conserva capacidad humana y se repara el proceso subyacente.
 
 ## El hogar que sigue desconectado
 

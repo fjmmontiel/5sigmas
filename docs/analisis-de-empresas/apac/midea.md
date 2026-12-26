@@ -4,7 +4,7 @@ seo_title: Midea · La fábrica que consume menos por unidad
 description: En Jingzhou, Midea combinó IA y automatización. ¿Cómo puede bajar un 20 % el consumo por unidad y aumentar el gasto total de recursos?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -154,6 +154,20 @@ En la [fábrica de lavadoras de Tianjin](https://imagegroup1.haier.com/global/cs
 Haier ya había descrito en [Jiaonan](https://smart-home.haier.com/en/gpxx/esg/P020240430516919834335.pdf#page=41) una torre de refrigeración que alimentaba dos bombas de 15 kW cada una en funcionamiento continuo. Si ambas trabajasen a esa potencia durante un día completo, sumarían 720 kWh. Apagar una hora las máquinas que necesitan refrigeración dejaría intacto el consumo de las bombas si la torre sigue funcionando con el mismo caudal. Preguntaría quién tiene permiso para ajustar ese circuito común.
 
 La ventaja a escala exige además comparar fábricas. El [sistema de Haier para registrar carbono](https://imagegroup1.haier.com/global/csr/W020241008360459962808.pdf#page=50) ya recibía datos de más de cincuenta plantas. Midea explica en su informe semestral que utilizó el proyecto italiano de Clivet para preparar una plantilla industrial europea. Comprobaría si una orden de lavado de prueba incluye en ambos registros el calentamiento del agua, el secado y el tiempo de espera del banco.
+
+## Turnos con consumo y producción emparejados
+
+El WEF atribuye a Midea Jingzhou una caída del 20 % en consumo de servicios por unidad dentro de una transformación conjunta con automatización, IoT e IA. [El comunicado de la red Lighthouse](https://www.weforum.org/media/factories-of-the-future-call-for-responsible-scaling-that-prioritizes-the-planet-and-people) también comunica cambios en productividad y plazo, pero no publica una serie de medidores y producción por turno. Para comprobar un indicador unitario en otra planta, primero hay que asegurarse de que consumo y unidades producidas pertenecen al mismo intervalo y producto.
+
+{{ include_html("snippets/analisis-de-empresas/apac/midea/umbral-operativo.html", anim_shell="on") }}
+
+Una comparación puede parecer favorable si el medidor registra una parada mientras el contador de producción incluye el turno anterior. También puede ocultar un cambio de mezcla: cien motores pequeños y cien unidades de refrigeración no son el mismo denominador energético. La primera puerta de calidad no es atribuir la variación a una tecnología, sino comprobar que la energía o el agua se pueden dividir por una producción comparable y fechada con la misma regla.
+
+El ejercicio hipotético usa cien turnos de una planta y cuenta cuántos tienen lectura de servicios y producción vinculadas al mismo periodo y familia de producto. Con la exportación mensual actual, supongamos que 62 turnos forman una pareja válida y 38 requieren reconstrucción. Si se sincroniza el medidor de línea con el cierre del turno, 83 quedan alineados y 17 siguen con diferencias. Si además se separa la producción por familia y se conserva la versión del contador, 94 turnos son comparables y 6 quedan fuera hasta corregir datos. Los valores no son una serie de Midea ni reproducen el 20 % comunicado.
+
+Si el comité necesita al menos noventa turnos comparables para decidir sobre una expansión, la exportación mensual no supera la puerta: no se debe presentar consumo por unidad como evidencia. La sincronización mejora la cobertura, pero aún deja siete turnos por debajo del mínimo. La tercera política alcanza el umbral y permite estimar una línea base por familia, aunque no prueba causalidad. Una mejora solo sería atribuible al paquete tecnológico con periodos comparables, mismas condiciones de producto y un contrafactual que separe cambios de volumen.
+
+En la siguiente planta pediría identificador y hora del medidor, SKU, cantidad buena, rechazo y minutos de parada por turno. Publicaría unidades y consumo absoluto junto al cociente para que un aumento de producción no convierta una reducción unitaria en una falsa reducción total. También separaría electricidad, gas y agua en vez de agregarlos bajo una etiqueta ambigua de utilities. Si la planta no puede enlazar los datos, el primer trabajo es instrumentación y calidad del registro. Si los enlaza pero el cociente empeora, la expansión necesita una intervención distinta, no una historia optimista basada en el porcentaje de otra instalación.
 
 ## Quién responde al recibir un pedido urgente
 
