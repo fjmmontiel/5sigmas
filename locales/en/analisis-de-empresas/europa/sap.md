@@ -5,7 +5,7 @@ description: "How SAP moves from suggesting an invoice match to clearing a payme
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -73,6 +73,24 @@ Process change complicates attribution. If Accenture reduced billing variants an
 An error can cost more than a short review. An incorrect clearing can leave an invoice apparently paid while the wrong item is closed. The issue may surface during a complaint or a balance review. Tracking therefore needs to include subsequent corrections and time spent by other departments. The automatic clearing rate can rise while reversals also increase. A finance owner should be able to observe both measures for the same population.
 
 The [Oracle expense recording case](../sp500/oracle.md) offers another example of accounting input. There the team starts with an expense receipt. In Cash Application, the work examined here is linking an incoming payment to open items. Timing the two tasks requires their own denominators and controls.
+
+## The threshold changes the review queue
+
+SAP documents that Cash Application complements rules and can clear matching proposals when configured confidence and other conditions are met. The documentation describes the mechanism, not its operating accuracy. [SAP Help Portal, FAQ](https://help.sap.com/docs/SAP_CASH_APPLICATION/1b0635c14d094ca7aea9a65a1b1eb8e5/3e47d55a4e4840089380fabf829405e2.html)
+
+{{ include_html("snippets/analisis-de-empresas/europa/sap/umbral-operativo.html", anim_shell="on") }}
+
+An incoming payment remains open after posting and processing rules fail to find an invoice. Cash Application then looks for a likely match between the bank item and open receivables. If confidence exceeds the configured threshold and the other rules are met, the system can clear the item. Otherwise the finance team retains the review. [SAP Help Portal, Cash Application FAQ](https://help.sap.com/docs/SAP_CASH_APPLICATION/1b0635c14d094ca7aea9a65a1b1eb8e5/3e47d55a4e4840089380fabf829405e2.html).
+
+The operational population to watch is what remains after the rules. Items already cleared by rules should not enter the assistant’s denominator. Nor should every open payment be posted from a suggestion. An invoice may have closed in the meantime, a payment may cover several invoices, or a reference may point to a different customer. The threshold controls which proposals can proceed to automatic clearing, but a score alone does not establish that the accounting entry is correct.
+
+The documentation confirms this order of operations. Machine learning complements rules for unresolved items and generates matching proposals. Automatic clearing depends on configured confidence, the proposed receivable still being open and all other clearing rules being satisfied. The page explains the product mechanism. It does not report production accuracy, reversals, time recovered or a customer result attributable to Cash Application.
+
+The chart sets out a hypothetical batch of one thousand payments that rules could not reconcile. With entirely manual review, all one thousand would be handled one at a time. In three illustrative threshold settings, 200, 350 or 500 clear automatically, with the rest going to a human queue. These are not SAP rates. They show how changing the criterion affects the volume the team must review. The decision must also include the cost of a false match.
+
+A live test would take payments from the same country, entity, bank, channel and complexity. It would hold rules constant and compare cases above different thresholds against clearings confirmed by an independent review. It would track reversals and reopened items per thousand automatic clearings, alongside review minutes for the remaining cases. If the queue shrinks while later corrections rise, the apparent saving may become an invoice that reopens further down the ledger.
+
+The finance team should adjust the threshold only when error rates and their cost remain within agreed limits. An increase of 150 automatic clearings in this example when moving from 35% to 50% could justify the change if validation quality holds. If complex exceptions cluster just above the new cutoff, keeping human review may cost less than repairing the ledger later.
 
 ## Implementation · Understanding the system before changing it
 

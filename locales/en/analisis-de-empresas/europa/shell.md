@@ -5,7 +5,7 @@ description: "How Shell uses equipment data to plan maintenance and seismic inte
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -56,6 +56,24 @@ Comparing the two coverage thresholds gives no exact growth rate. Both are state
 A useful comparison separates alert frequency from usefulness. A system can generate more alerts because it detects more anomalies or because it becomes more sensitive to harmless variation. The share of alerts that change a decision helps explain the work generated. The share of relevant failures preceded by an alert provides another perspective. Both require stable classification criteria and independent review when there is disagreement. A useful intervention in the decision process can also confirm that the original plan was appropriate and avoid unnecessary work.
 
 Economic priority depends on the consequences of failure and the time available to respond. A very early alert may have little value if it cannot support a different decision. One close to shutdown can be useful if it allows resources to be prepared that would otherwise arrive late. The same alert can produce different results at facilities with spare parts and staff available or with access constraints. Analysis should record these conditions to avoid attributing differences in maintenance organization to the model.
+
+## A confirmed alert versus a false one
+
+C3 AI reported in March 2022 that Shell had scaled predictive maintenance to more than 10,000 pieces of equipment. [The supplier release includes a statement from a Shell executive](https://ir.c3.ai/news-releases/news-release-details/shell-achieves-major-milestone-scales-artificial-intelligence) and describes scale, not precision or outages avoided. To decide whether an alert warrants a work order, operators need to know how many predict a real failure.
+
+{{ include_html("snippets/analisis-de-empresas/europa/shell/umbral-operativo.html", anim_shell="on") }}
+
+The 10,000-equipment milestone shows the programme had broad reach in 2021. It does not say every device received an alert or that every alert was confirmed. The maintenance unit that matters is a reviewed alert later linked to an inspection or failure within a defined window. Without an evaluation date, an alert cannot be classified correctly.
+
+The example assigns one hundred hypothetical alerts to two outcomes: confirmed by inspection and not confirmed. In state A, 70 lead to evidence of degradation and 30 do not. In B, half are confirmed. In C, only 30 are confirmed and 70 end without a finding. The cost of inspecting each warning competes with the risk of missing a fault.
+
+A work order alone does not equal a failure avoided. The team should record inspection, diagnosis, action, cost and condition observed at the later date. Precision would be counted by asset type and time horizon, using a technical confirmation criterion defined before reviewing outcomes. Missing sensor data or equipment out of service need separate categories.
+
+Operators can set different thresholds by criticality. A valve with severe safety consequences warrants investigating weaker signals than a redundant component. The same model could therefore show more false alerts on a high-risk asset and still be useful. The operational measure should connect alerts with decisions and consequences rather than reward only an aggregate rate.
+
+The economic comparison would include false-positive cost, preventive work, missed failures and downtime hours. It would compare with a similar portfolio without the intervention and retain equipment condition in both groups. The supplier release publishes no such breakdown and does not confirm current coverage. The chart values are a classification exercise, not Shell results.
+
+If few alerts are confirmed, the team may raise the threshold or improve inputs before expanding to more assets. If a confirmed alert prevents a severe outage at reasonable cost, precision alone may undervalue it. The decision depends on criticality and expected cost. Historical reach is not enough to decide which maintenance policy is profitable today.
 
 ## An economic test per avoided shutdown
 

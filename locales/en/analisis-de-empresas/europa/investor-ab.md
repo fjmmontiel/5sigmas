@@ -5,7 +5,7 @@ description: Portfolio value and the size of the parent company · Parent · Set
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -70,6 +70,20 @@ In November 2026 Sarnova presented live agents in sales, customer care, voice, e
 In customer care, an avoided call can mean the query was resolved through another channel. It can also mean the customer abandoned the attempt or wrote again later. To understand the outcome, contacts about the same query should be linked over a defined window. A quick response may require subsequent review. Agent time, customer waiting time and time to resolution are different measures. Reported satisfaction needs a response rate and comparable user composition to interpret changes.
 
 Healthcare customer care can involve sensitive information. A business evaluation should define which administrative queries are eligible and how exceptions are transferred to authorized staff. Cost review can use aggregate data and preserve applicable privacy controls. The purpose here is to measure service and its cost, without prescribing clinical decisions. When a case requires human intervention, the time spent on that intervention belongs in the full service cost. Fewer calls alongside more emails or referrals can shift work between teams.
+
+## The decision sits in the portfolio company
+
+Sarnova’s [2026 capital markets update](https://www.investorab.com/sites/investorab/files/2026-11/sarnova--cmu-2026.pdf#page=11) places agents in sales, customer service, voice, email and treasury. It also claims fewer calls, faster handling and higher satisfaction, without a baseline or denominators. Sarnova belongs to Patricia Industries within Investor AB. The parent oversees the portfolio, while each portfolio company records the daily decision and workflow cost.
+
+{{ include_html("snippets/analisis-de-empresas/europa/investor-ab/umbral-operativo.html", anim_shell="on") }}
+
+An agent preparing a sales response and another answering a medical-product query can reduce work in different tasks. Their outputs should not be added as one Investor AB metric. At Piab, sales decides which leads to prioritize and whether a customer’s context merits a visit. At Sarnova, service must decide whether available information is enough or an expert is needed. The parent should ask for comparable evidence, not assume a delivered initiative equals impact.
+
+The chart is a hypothetical operating model for Sarnova, not an observed result. It measures combined agent and human minutes per correctly resolved query as question risk changes. A routine query with an approved answer may close at lower cost. A question about product use or safety requires a person even if the agent finds similar wording. If an automated answer is wrong, cost includes detection, correction and documentation. The decision metric is total cost per correct resolution, not the number of agents or raw query volume.
+
+To validate the corporate claim, Sarnova would need eligible queries, first-contact resolution, escalations, corrections, human time, platform cost and satisfaction, each with a denominator and period. Fewer calls could mean effective self-service or customers failing to get an answer. Piab needs leads scored, accepted by sales, contacted and converted, compared with its previous method. Neither measure should be transferred automatically to the parent company.
+
+Expansion should be decided where the workflow occurs. If Sarnova preserves accuracy and lowers cost per correct resolution without worsening escalations, it can extend routine answers. If a sensitive query is answered without review, apparent savings do not offset the risk. Investor AB can require minimum traceability from each portfolio company while keeping operating results separate from consolidated returns. Evidence that could change the conclusion would compare equivalent queries with published quality, full cost and period.
 
 ## An economic test for ranking opportunities
 

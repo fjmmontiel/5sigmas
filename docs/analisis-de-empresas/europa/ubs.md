@@ -4,7 +4,7 @@ seo_title: UBS · Encontrar información interna y revisar alertas de pagos
 description: Qué cuesta dar servicio y controlar el riesgo · Red · Pasar de buscar documentos a verificar una respuesta
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: ubs-video.mp4
@@ -117,6 +117,20 @@ En este supuesto, incluso al valorar las 2.000 horas liberadas, quedan 20.000 d�
 También cabe el escenario contrario. Si una parte de las alertas tramitadas necesita volver a revisarse, la carga aumenta. El coste medio por alerta correctamente resuelta debe incorporar ese recontacto y las correcciones. Un incremento pequeño de trabajo por excepción puede consumir una parte considerable del saldo. Para saber si se mantiene la calidad, una muestra revisada de forma independiente debe incluir casos resueltos automáticamente y casos enviados a analistas.
 
 La prueba económica podría fijar como resultado principal el coste completo por expediente correctamente concluido. El denominador incluiría los casos elegibles y las exclusiones se declararían. Como medidas adicionales figurarían el tiempo hasta cierre, las correcciones y el trabajo pendiente. La comparación con reglas de priorización mantenidas y datos equivalentes permitiría comprobar cuánto valor añade el modelo. Si el coste baja al tiempo que empeora la calidad acordada, el resultado no demuestra una mejora aceptable.
+
+## Dos decisiones, dos salidas verificables
+
+UBS describe mecanismos distintos. Su página de [innovación e inteligencia artificial](https://www.ubs.com/global/en/our-firm/what-we-do/technology/innovation-and-ai.html) atribuye a CORISC XAI el filtrado de alertas de pagos, con cerca del 20 % liberado automáticamente y una mejora de productividad aproximada del 30 %. La fuente no define esos denominadores ni publica errores residuales. Red recupera información interna para responder consultas. Un resultado de búsqueda no es una alerta cerrada y una alerta liberada no es una consulta contestada.
+
+{{ include_html("snippets/analisis-de-empresas/europa/ubs/umbral-operativo.html", anim_shell="on") }}
+
+En pagos, la decisión relevante no es cuántas alertas desaparecen de la cola, sino si una alerta de bajo riesgo puede cerrarse sin que una operación sospechosa pase inadvertida. La salida debe conservar la explicación, la señal que pesó y la ruta para reabrir el caso. Una persona fija el umbral, revisa excepciones y responde por el cierre. El coste de un falso negativo puede superar el tiempo ahorrado en una alerta rutinaria, así que productividad y calidad necesitan denominadores distintos.
+
+El gráfico es hipotético. Compara horas humanas por cada mil alertas cuya clasificación luego se confirma, al cambiar el umbral de automatización. No representa UBS ni sus tasas declaradas. Con un umbral estricto se libera solo lo de alta confianza y la cola consume más horas, pero mantiene amplia cobertura humana. Un umbral medio reduce trabajo mientras deja las señales ambiguas en revisión. Una liberación amplia ahorra horas adicionales, aunque el responsable debería rechazarla si la auditoría encuentra falsos negativos o crece el coste de investigar excepciones. El contraste vale solo si los grupos comparten periodo, complejidad y criterio de clasificación correcta.
+
+Una prueba útil requiere alertas elegibles, liberadas, reabiertas, confirmadas y mal cerradas, además de horas de analistas, coste de plataforma y periodo. Una tasa mayor de liberación no demuestra mejor control. Para Red, la medición paralela debería contar respuestas verificadas, minutos hasta localizar la fuente y correcciones por consulta. Las más de 25 millones de consultas comunicadas por UBS describen volumen, no ahorro neto ni exactitud.
+
+La escala debería depender de cohortes comparables y auditoría independiente de cierres. Si la automatización desplaza horas hacia una cola de excepciones más costosa o aumenta errores de alto impacto, la economía empeora aunque suba la productividad declarada. Si sostiene calidad y baja el coste total por alerta bien resuelta, la tesis gana respaldo.
 
 ## Una segunda lectura de las alertas archivadas
 

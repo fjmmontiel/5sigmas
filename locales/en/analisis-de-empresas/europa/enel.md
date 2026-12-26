@@ -4,7 +4,7 @@ seo_title: Enel and AI · What an hour of wind is worth
 description: How to assess Enel Green Power’s control room assistant in Spain using available wind, grid constraints and electricity measured at the delivery point.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -80,6 +80,11 @@ Suppose the farm could produce nine megawatts with the machines still running an
 
 Three Enel Green Power publications help trace the journey. One describes how many machines supplied data. Another follows an acoustic signal through to the diagnosis of a fault. The third explains what reaches the person dealing with several simultaneous shutdowns. Applying the population in the first report to the technology in the second would give the prototype a reach that the company has never claimed for it in these accounts.
 
+<figure>
+  <img src="/assets/images/enel/contexto.jpg" width="4256" height="2832" loading="lazy" decoding="async" alt="Rotor and blades of a wind turbine at the Taltal wind farm in Chile">
+  <figcaption>A turbine at Taltal wind farm in Chile. In Enel’s trial, microphones helped locate a blade defect. The photograph shows the scale of the rotor. The company does not identify this turbine as part of the trial.<br><small><a href="https://commons.wikimedia.org/wiki/File:Parque_E%C3%B3lico_Taltal.jpg">Chris Hunkeler · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
+
 In June 2018, Enel Green Power detailed its Wind Big Data Boost initiative, connecting more than four thousand wind turbines across its global fleet, including every machine in Italy and Spain, to predictive maintenance software according to [Enel's Italian wind innovation report](https://www.enelgreenpower.com/stories/articles/2018/06/the-winds-of-innovation-are-blowing-in-italy). Simultaneously, engineers instrumented a single turbine in Sicily as a test bed with microelectromechanical sensors inside the nacelle to measure vibrations and irregular tower movements. That boundary clearly separates fleet-wide operational data collection from localized hardware testing on one experimental unit.
 
 One month later, in July 2018, Enel Green Power and Enel X presented another localized trial under the Wind Blades Monitoring program in [the Elis innovation award announcement](https://www.enelgreenpower.com/media/news/2018/7/egp-iot-project-wind-turbine-have-won-elis-innovation-day-2018). Sensitive microphones inside wind turbines captured acoustic tracks while passive radar from Eurotech, microelectromechanical sensors from STMicroelectronics, and fluid dynamic models from startup SED fed a monitoring interface built by Elis students. Field prototypes detected and localized a real turbine anomaly from sound alone, proving diagnostic capability without establishing commercial fleet deployment or verified financial savings.
@@ -123,6 +128,24 @@ Suppose bringing a repair forward costs an extra €12,000 and recovers 300 MWh 
 The break-even point is 266.67 MWh delivered, rounded to two decimal places. About 33.33 MWh can be lost before the margin disappears. The calculation uses energy lost. A restriction lasting a fifth of the hours could remove a very different share of energy if it coincides with the strongest winds. I would match each restricted interval to the production estimate for that particular window even if the final settlement comes in monthly totals.
 
 The price of the recovered MWh can change too. Under hourly pricing, an hour of strong output across neighbouring wind farms may be worth little to the seller. When the contract provides compensation, the question is how much the farm would have received anyway had the machine remained offline. Only the difference between the two settlements belongs in the decision to pay for an urgent visit.
+
+## From recovered power to settlement
+
+Enel describes a virtual assistant supporting wind-plant control-room staff during complex situations, including downtime. [Its 2023 sustainability report, page 347](https://corporate.enel.it/content/dam/enel-corporate/sostenibilita/Enel_Sustainability_Report_2023.pdf#page=347) does not report how many instructions changed or how much generation was recovered. The gap between available and settled energy requires checking the work order and meter.
+
+{{ include_html("snippets/analisis-de-empresas/europa/enel/umbral-operativo.html", anim_shell="on") }}
+
+A turbine produces again only after a person reviews the alert, confirms the cause and approves the action. Even then, physical recovery is not automatically revenue. Output may be constrained by the grid operator, a curtailment instruction or contract terms. The next check is therefore not to add estimated generation to savings, but to reconcile it with a commercial meter.
+
+The chart assumes 100 MWh the operator considers recoverable after an incident. In the first state, the meter records 100 MWh delivered. In the second, it records 80 and leaves 20 unreconciled. In the third, only 50 are metered. The decision changes: inspect telemetry and settlement records before assigning value. These are invented figures for reconciliation, not Enel results.
+
+An intervention record should connect alert, diagnosis, owner, approval time, work order, availability and meter reading. If grid curtailment applies, its duration should also be recorded. A power forecast does not prove generated energy. A generation reading does not prove energy accepted for settlement. Both stages use MWh but represent different points in the workflow.
+
+To evaluate the assistant, compare eligible incidents with equivalent historical cases and record false alerts, accepted actions, time to recovery and metered MWh. The accepted-order rate needs all reviewed recommendations as its denominator, not only cases that ended well. Revenue should use the effective tariff and contract rules for that interval, rather than a wholesale price Enel may not receive.
+
+The error also has an operational cost. Restarting before ruling out a fault can damage equipment or compromise safety. Waiting too long can miss a generation window. Human confirmation remains valuable when the recommendation identifies verifiable evidence and records why the operator acted or declined. The system should support a reviewable decision, not erase operator judgement.
+
+If recovered energy does not appear on the meter or settle, it should not be presented as captured value. If metered MWh match the instruction and improve against a comparable baseline without more incidents, the operational case is stronger. The 2023 report only establishes the assistant’s description. This hypothetical account specifies the evidence needed to connect an intervention with energy and revenue.
 
 ## When the trip pays for itself
 

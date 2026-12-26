@@ -4,7 +4,7 @@ seo_title: "SAP · De proponer una coincidencia a conciliar un cobro"
 description: "Cómo pasa SAP de sugerir una factura para un cobro a conciliarlo y qué implica modernizar el ERP que registra la operación."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: sap-video.mp4
@@ -90,6 +90,24 @@ El cambio de proceso complica la atribución. Si Accenture redujo variantes de f
 El coste de un error puede superar el tiempo de una revisión breve. Una conciliación equivocada deja una factura abierta que parecía pagada o cierra una partida incorrecta. El problema puede descubrirse durante una reclamación o al revisar saldos. Por eso el seguimiento necesita incorporar las correcciones posteriores y el tiempo empleado por otras áreas. El porcentaje de auto conciliación puede subir mientras aumentan las reversas. Un responsable de finanzas debería poder observar ambas medidas sobre la misma población.
 
 El [registro de gastos en Oracle](../sp500/oracle.md) ofrece otro ejemplo de entrada contable. Allí el equipo parte de un justificante de gasto. En Cash Application, el trabajo examinado aquí consiste en relacionar un cobro recibido con partidas abiertas. Los tiempos de ambas tareas requieren denominadores y controles propios.
+
+## El umbral cambia la cola de revisión
+
+SAP documenta que Cash Application complementa las reglas y puede liquidar propuestas de coincidencia si superan la confianza configurada y se cumplen las demás condiciones. La documentación describe el mecanismo, no su precisión operativa. [SAP Help Portal, FAQ](https://help.sap.com/docs/SAP_CASH_APPLICATION/1b0635c14d094ca7aea9a65a1b1eb8e5/3e47d55a4e4840089380fabf829405e2.html)
+
+{{ include_html("snippets/analisis-de-empresas/europa/sap/umbral-operativo.html", anim_shell="on") }}
+
+Un cobro pendiente llega después de que contabilización y reglas de procesamiento no hayan encontrado una factura. Cash Application busca entonces una coincidencia probable entre el movimiento bancario y partidas abiertas. Si la confianza supera el umbral configurado y las demás reglas se cumplen, el sistema puede liquidar la partida. Si no, el equipo financiero conserva la revisión. [SAP Help Portal, FAQ de Cash Application](https://help.sap.com/docs/SAP_CASH_APPLICATION/1b0635c14d094ca7aea9a65a1b1eb8e5/3e47d55a4e4840089380fabf829405e2.html).
+
+El punto operativo que merece observarse es la población restante después de las reglas. Las partidas que ya conciliaron por reglas no deberían aparecer en el denominador del asistente. Tampoco todo cobro pendiente debe terminar contabilizado por una sugerencia. Una factura puede haberse cerrado en el intervalo, un pago puede agrupar varias facturas o la referencia puede apuntar a un cliente distinto. El umbral controla qué propuestas pueden pasar a liquidación automática, pero una puntuación no demuestra por sí sola que el asiento sea correcto.
+
+La documentación confirma ese orden del flujo. El aprendizaje automático complementa las reglas para las partidas no resueltas y emite propuestas de matching. Su limpieza automática depende de una confianza configurada, de que la partida propuesta siga abierta y del cumplimiento de las demás reglas. La página explica el mecanismo del producto. No aporta precisión en producción, reversas, tiempo recuperado ni un cliente con resultados atribuibles a Cash Application.
+
+El gráfico plantea un lote hipotético de mil cobros que las reglas no pudieron conciliar. Con revisión completamente manual se procesarían los mil casos uno a uno. En tres ajustes ilustrativos del umbral, se automatizan 200, 350 o 500 liquidaciones y el resto pasa a la cola humana. Las cifras no son tasas de SAP. Sirven para preguntar qué efecto tiene endurecer o relajar el criterio sobre la carga que revisa el equipo. La decisión debe incluir también el coste de un falso match.
+
+Una prueba real tomaría cobros del mismo país, entidad, banco, canal y complejidad. Mantendría constantes las reglas y compararía los casos que superan distintos umbrales contra liquidaciones confirmadas por una revisión independiente. Seguiría el número de reversas y reaperturas por cada mil liquidaciones automáticas, más los minutos de revisión de los casos restantes. Si se reduce la cola pero aumentan correcciones posteriores, el ahorro puede ser una factura abierta que reaparece más tarde.
+
+El equipo de finanzas debería ajustar el umbral solo cuando la tasa de error y su coste se mantengan dentro de límites acordados. Un incremento de 150 liquidaciones en el ejemplo al pasar de 35 % a 50 % automatizado puede justificar el cambio si las validaciones no se deterioran. Si las excepciones complejas se concentran justo encima del nuevo límite, mantener revisión humana puede costar menos que reparar el libro después.
 
 ## Implantación · Entender el sistema antes de cambiarlo
 

@@ -4,7 +4,7 @@ seo_title: BP y PlantPulse · Cuándo una alerta evita una parada
 description: Qué detecta la IA de BP al leer historiales de equipos y cómo distinguir la fiabilidad de las instalaciones de las horas de parada realmente evitadas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -121,9 +121,32 @@ La lista de avisos solo muestra una parte de la historia. Revisaría también la
 
 {{ include_html("snippets/analisis-de-empresas/europa/bp/balance.html", anim_shell="on") }}
 
+## El aviso debe adelantar una orden
+
+BP describe PlantPulse como un asistente que revisa historiales de equipos y puede señalar bajo rendimiento repetido y lagunas de mantenimiento. La empresa presenta menos paradas como potencial, sin publicar órdenes adelantadas ni averías evitadas. [BP, IA en el Golfo de América](https://www.bp.com/en-US/press-and-publications/us-featured-stories/how-ai-helps-unlock-value-in-the-gulf-of-america)
+
+{{ include_html("snippets/analisis-de-empresas/europa/bp/umbral-operativo.html", anim_shell="on") }}
+
+Una alerta de bajo rendimiento solo puede ayudar a prevenir una avería si llega a tiempo para una decisión de mantenimiento. El equipo tiene que identificar el activo correcto, revisar su historial y comprobar si ya existe una orden para la misma anomalía. Si la orden se abrió antes de la alerta, PlantPulse pudo resumir información, pero no descubrir el problema ni adelantar la intervención.
+
+BP explica que PlantPulse analiza años de registros de mantenimiento e historial de equipos. La herramienta puede marcar equipos con bajo rendimiento repetido y señalar lagunas en planes de mantenimiento. BP presenta como potencial la reducción de paradas y costes. No publica activos cubiertos, alertas emitidas, intervenciones que cambiaron, órdenes duplicadas ni paradas evitadas. [BP, IA en el Golfo de América](https://www.bp.com/en-US/press-and-publications/us-featured-stories/how-ai-helps-unlock-value-in-the-gulf-of-america).
+
+El gráfico separa la hora en que aparece el aviso de la hora en que una persona valida y aprueba una orden de trabajo. Supone una demora de referencia de veinticuatro horas y compara dos escenarios didácticos que reducen esa demora a doce o seis horas. Los minutos y horas son hipotéticos. No son resultados de BP ni afirman que el asistente reduzca la demora. El punto es mostrar cuándo una alerta aún puede modificar la ventana del planificador.
+
+El registro debe conservar dos relojes: desde que el sistema emite la señal hasta que un técnico la revisa, y desde la revisión hasta la orden aprobada. El primero puede reflejar una cola de notificaciones. El segundo incluye comprobaciones de seguridad, piezas, acceso y permisos. Si se informa solo el tiempo de generación de la alerta, se atribuye al modelo una rapidez que no necesariamente cambia la operación offshore.
+
+Para cada aviso enlazaría el activo, el periodo histórico que lo disparó, la última orden existente, la decisión del especialista, la inspección y el hallazgo. Clasificaría si el aviso adelantó una acción, confirmó un trabajo ya planificado, se descartó o quedó sin verificar. También revisaría equipos comparables que fallaron sin alerta. Las alertas confirmadas por cada cien revisadas y las horas hasta la orden son medidas distintas, ambas necesarias para identificar utilidad.
+
+El coste de equivocarse incluye movilizar una cuadrilla para una señal que no se confirma, consumir una ventana de grúa o desplazar otra tarea crítica. Dejar pasar una alerta verdadera puede producir una parada, pero asignarle el valor total de una avería evitada sin conocer la probabilidad exageraría el beneficio. La tesis ganaría fuerza si la revisión y aprobación se adelantan, la inspección confirma el problema y la orden cambia frente al plan original. Si solo disminuye el tiempo entre aviso y lectura, BP ha mejorado la búsqueda. La fiabilidad sigue sin probarse.
+
 ## Dos órdenes de trabajo para una sola ventana
 
 Evaluar la rentabilidad de adelantar una tarea exige separar el gasto directo del coste de oportunidad sobre recursos escasos en plataforma. Supongamos que el equipo dispone de una ventana de doce horas con grúa y técnicos antes de cerrar la parada del miércoles. Adelantar un cambio preventivo consume esa ventana y ocupa las camas limitadas a bordo. Si surge otra avería al mismo tiempo, el coste de oportunidad nace de la producción diferida y del fletamento adicional necesario al postergar esa segunda reparación hacia otra campaña.
+
+<figure>
+  <img src="/assets/images/bp/contexto.jpg" width="1682" height="1260" loading="lazy" decoding="async" alt="Plataforma semisumergible Thunder Horse con grúas sobre la cubierta en el golfo de México">
+  <figcaption>Thunder Horse, en el golfo de México. Para aprovechar una parada en alta mar hay que llevar la pieza hasta la cubierta antes de que termine el turno de mantenimiento. El ejemplo de las dos órdenes es hipotético.<br><small><a href="https://commons.wikimedia.org/wiki/File:Thunder_Horse_Semisub.jpg">Andyminicooper · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Antes de asignar valor a esa elección distinguiría las actuaciones entre las que realmente se puede escoger. La [documentación del regulador británico HSE sobre instalaciones marinas](https://www.hse.gov.uk/offshore/topics.htm) ofrece una referencia externa para formular las preguntas sobre integridad y gestión del trabajo. Sirve para examinar los supuestos de esta comparación. Los ejemplos de BP en el golfo de México tienen su propio marco de operación y requieren evidencia de cada instalación.
 

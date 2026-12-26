@@ -5,7 +5,7 @@ description: Red · From searching documents to verifying a response · Payments
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -100,6 +100,20 @@ In this scenario, even after valuing the 2,000 hours freed up, a $20,000 shortfa
 The opposite scenario is also possible. If some processed alerts need to be reviewed again, the workload rises. Average cost per correctly resolved alert should include that repeat review and any corrections. A small increase in work per exception can consume a substantial part of the balance. To establish whether quality is maintained, an independently reviewed sample should include automatically resolved cases and cases sent to analysts.
 
 The economic test could use full cost per correctly completed case as its primary outcome. The denominator would include eligible cases and exclusions would be disclosed. Additional measures would cover time to closure, corrections and outstanding work. Comparison with maintained prioritisation rules and equivalent data would help establish what value the model adds. If cost falls while quality against the agreed criterion deteriorates, the result does not demonstrate an acceptable improvement.
+
+## Two decisions, two auditable outputs
+
+UBS describes separate mechanisms. Its [innovation and artificial intelligence page](https://www.ubs.com/global/en/our-firm/what-we-do/technology/innovation-and-ai.html) says CORISC XAI screens payment alerts, with about 20% released automatically and an approximate 30% productivity gain. The source does not define those denominators or publish residual errors. Red retrieves internal information for employee queries. A search result is not a closed alert, and a released alert is not an answered query.
+
+{{ include_html("snippets/analisis-de-empresas/europa/ubs/umbral-operativo.html", anim_shell="on") }}
+
+For payments, the relevant decision is not how many alerts disappear from a queue. It is whether a low-risk alert can close without allowing a suspicious transaction to pass unnoticed. The output should preserve its explanation, the signal that mattered and a route to reopen the case. A person sets the threshold, reviews exceptions and owns the closure. A false negative can outweigh time saved on routine alerts, so productivity and quality require separate denominators.
+
+The chart is hypothetical. It compares human review hours per 1,000 alerts whose classification is later confirmed as the automation threshold changes. It does not represent UBS or its reported rates. A strict threshold releases only high-confidence cases and takes more hours, but retains broad human coverage. A middle threshold reduces work while ambiguous signals remain under review. Broad release saves further hours, but the owner should reject it if an audit finds false negatives or exception investigations become more expensive. The comparison is valid only when groups share the same period, complexity and definition of correct classification.
+
+A useful test needs eligible, released, reopened, confirmed and wrongly closed alerts, plus analyst hours, platform costs and the measurement period. A higher release rate does not prove stronger controls. Red needs a parallel measure of verified answers, minutes to find the source and corrections per query. UBS’s reported 25 million-plus queries describe volume, not net savings or accuracy.
+
+Scaling should depend on comparable cohorts and independent closure audits. If automation shifts hours into a more expensive exception queue or increases high-impact errors, economics have worsened even if reported productivity rises. If it maintains quality and lowers total cost per correctly resolved alert, the case is stronger.
 
 ## A second look at dismissed alerts
 

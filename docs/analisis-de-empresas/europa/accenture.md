@@ -4,7 +4,7 @@ seo_title: Accenture y la IA · Cuánto tiempo ahorra preparar una oferta
 description: Qué significa el 50 % más de productividad que comunica Accenture al redactar borradores y cómo comprobar si el ahorro llega a la firma del contrato.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -112,6 +112,20 @@ La distinción se vuelve más importante cuando la propuesta pasa por varias man
 {{ include_html("snippets/analisis-de-empresas/europa/accenture/revision.html", anim_shell="on") }}
 
 El viernes del ejemplo añade otro reloj. Aunque el esfuerzo total baje a dieciséis horas, si el comité se reúne una vez por semana, entregar el martes o el miércoles puede producir la misma fecha de firma. La ganancia es mucho mayor si la prueba aparece el jueves a tiempo para entrar en la agenda y evita perder una semana. Mediría por separado las horas de trabajo y los días naturales hasta la aprobación. Preguntaría además cuántas propuestas llegaron a una reunión que de otro modo habrían perdido.
+
+## El borrador solo cuenta si supera la revisión
+
+En su caso de [transformación comercial](https://www.accenture.com/en/case-studies/about/sales-transformation), Accenture atribuye a la IA generativa una mejora de productividad del 50 % al preparar el primer borrador de respuestas RFP y también dice que las propuestas se generan en la mitad del tiempo. La página no aclara si ambas frases miden tareas y tiempos distintos. Tampoco publica aceptación, correcciones o calidad. La pregunta operativa es cuánto tarda una respuesta que el equipo puede aprobar, no cuánto tarda en aparecer texto.
+
+{{ include_html("snippets/analisis-de-empresas/europa/accenture/umbral-operativo.html", anim_shell="on") }}
+
+Una RFP reúne requisitos, restricciones comerciales y promesas que después deben poder cumplirse. El sistema puede buscar material autorizado y proponer un borrador, pero el equipo comercial y los especialistas siguen siendo responsables de validar cifras, obligaciones y excepciones. Si una respuesta copia una condición de otro cliente, el ahorro inicial puede convertirse en una revisión legal, una corrección tardía o una oferta inviable. El tiempo de generación debe terminar en un borrador aprobado, y las respuestas rechazadas deben quedar en el denominador.
+
+El gráfico es hipotético. Compara horas totales de redacción y revisión por respuesta aprobada en tres casos de complejidad, manteniendo el estándar de aprobación. Una RFP conocida permite reutilizar contenido autorizado y reducir trabajo. Una pregunta técnica que necesita validación de ingeniería añade revisión aunque el borrador llegue rápido. Una cláusula comercial nueva puede exigir detener el flujo y escalar a legal. En ese estado, más velocidad de generación no implica menos horas totales. No son resultados observados en Accenture ni reproducen su porcentaje comunicado.
+
+Para resolver la ambigüedad del 50 %, harían falta tareas comparables con tiempos hasta aprobación, número de respuestas, dificultad, tasa de aceptación inicial, correcciones por tema y coste de licencias e integración. Productividad podría ser más respuestas aprobadas por hora; “mitad del tiempo” podría referirse al reloj entre inicio y borrador. Sin definición y denominador comunes no se deben tratar como una misma métrica.
+
+La intervención debería escalar cuando falte una fuente vigente o haya una promesa contractual no autorizada. El registro debe mostrar fragmento sugerido, fuente, edición humana y aprobador. Si la IA reduce el ciclo hasta una respuesta aprobada sin elevar correcciones ni exposición contractual, el caso mejora. Si solo adelanta el primer borrador y desplaza trabajo a especialistas, la tesis de productividad neta no queda demostrada. Cambiaría la conclusión una comparación publicada de RFP equivalentes que incluya calidad, coste completo y tiempos medidos.
 
 ## De responder una consulta a comprometer un centro
 
