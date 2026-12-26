@@ -98,6 +98,8 @@ La experiencia del usuario incluye comprender qué tarea sigue siendo suya. Una 
 
 Un resultado favorable en una prueba limitada necesita interpretarse dentro de sus condiciones. Los sucesos graves son infrecuentes y requieren exposición suficiente para estimar tasas con precisión. Una ausencia de sucesos en una muestra pequeña deja incertidumbre. Para una decisión responsable conviene comunicar tanto los resultados observados como la amplitud de esa incertidumbre y las condiciones no cubiertas por el estudio.
 
+La [clasificación de asistencia a la conducción de la NHTSA](https://www.nhtsa.gov/vehicle-safety/driver-assistance-technologies) ayuda a interpretar el reparto de responsabilidades. Para comparar versiones de FSD (Supervised) separaría los kilómetros en los que la función estaba disponible, aquellos en que se utilizó y los recorridos después de que el conductor recuperara el control. Excluir esa última parte puede sacar del análisis precisamente la situación que motivó la intervención.
+
 ## Una asistencia exige margen para recuperar el control
 
 Tesla Support define FSD (Supervised) como asistencia que requiere supervisión activa y dice que no convierte el vehículo en autónomo. La [ficha oficial de FSD](https://www.tesla.com/support/fsd) asigna al conductor la atención y capacidad de intervenir. Esa condición describe cómo debe usarse el producto. No mide siniestros, intervención por viaje ni seguridad frente a una alternativa. La diferencia importa al evaluar el valor de una suscripción: la asistencia puede reducir ciertas tareas sin transferir la responsabilidad de conducir.
@@ -159,6 +161,8 @@ Supongamos una cohorte de 1.000 vehículos elegibles y una tarifa hipotética de
 El equilibrio de ese ejemplo es 500 suscriptores activos. Cada uno aporta 80 USD antes del coste mensual fijo supuesto. La tasa de equilibrio es 50 % de la cohorte elegible. Para evaluar permanencia habría que seguir cancelaciones y nuevas altas, y distinguir ingresos de pago inicial. Si la tarifa o el coste de servicio cambia, el umbral también cambia. La tasa de incorporación inicial por sí sola no determina la recuperación de inversión.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/tesla/coste.html", anim_shell="on") }}
+
+## El umbral de viajes por vehículo
 
 Para la flota, supongamos 300 viajes mensuales por vehículo, tarifa media de 15 USD y coste variable de 5 USD por viaje. La contribución es 3.000 USD. Con 2.500 USD mensuales de depreciación, seguro y soporte asignados, quedan 500 USD. A 200 viajes la contribución cae a 2.000 y el saldo a −500 USD. Son supuestos ilustrativos, con coste de recorrido en vacío incluido en los 5 USD medios.
 

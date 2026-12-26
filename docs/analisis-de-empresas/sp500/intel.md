@@ -46,6 +46,8 @@ Intel describes two applications inside manufacturing. Intelligent Wafer Vision 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/intel/recorrido.html", anim_shell="on") }}
 
+Una oblea rechazada a tiempo evita operaciones posteriores. Un modo de fallo identificado antes de fabricar puede cambiar las comprobaciones previstas para toda una serie.
+
 La decisión empresarial consiste en elegir dónde merece la pena añadir observación, revisión y capacidad de respuesta. Una parada innecesaria consume tiempo de equipo. Una omisión puede destruir el valor acumulado en una oblea y afectar a operaciones posteriores. En el análisis de registros, el coste principal puede ser el tiempo de ingeniería empleado en encontrar y validar indicios. Para valorar ambas aplicaciones hay que seguir la cadena desde la señal hasta la acción y registrar qué trabajo permanece después de ejecutar el modelo.
 
 ## Qué observa la inspección en línea

@@ -39,6 +39,8 @@ UBS describe un asistente llamado Red para encontrar información interna y una 
 
 {{ include_html("snippets/analisis-de-empresas/europa/ubs/recorrido.html", anim_shell="on") }}
 
+El gestor puede volver a consultar un documento antes de responder. Una alerta descartada deja de llegar al analista, así que exige comprobar una muestra de los descartes.
+
 ## Qué cuesta dar servicio y controlar el riesgo
 
 En 2025 UBS registró ingresos de 49.573 millones de dólares y un beneficio neto atribuible a los accionistas de 7.767 millones. Los activos invertidos ascendían a 7.005 miles de millones de dólares. Global Wealth Management declaró ingresos de 25.960 millones, la mayor cifra entre las divisiones de negocio. Los activos invertidos son una medida del conjunto de activos atendidos según la definición del grupo, que incluye determinadas duplicidades. No representan ingresos del banco. [Informe anual 2025, pp. 8 y 63 impresas][annual]

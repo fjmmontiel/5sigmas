@@ -31,6 +31,8 @@ Elsewhere in the bank, an employee needs help completing an internal task. LLM S
 
 {{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/recorrido.html", anim_shell="on") }}
 
+One fewer check can lighten the payments team’s workload. The decisive question is what that check would have found and how much it costs to review a sample of dismissed cases.
+
 The two cases share infrastructure. A platform can reduce effort integrating models and controls into new workflows. Each process retains its own decisions and risks. Transaction review needs control quality; employee assistance needs resolution and action traceability. Platform adoption helps describe reach while leaving each process’s economics open.
 
 Economic testing should compare each journey with a plausible operating alternative. For transactions it might be the usual procedure with rules and human review. For assistance, a self-service portal and support queue. Include exceptions, maintenance and corrected errors. Fewer interventions may release capacity without reducing the staffing budget.

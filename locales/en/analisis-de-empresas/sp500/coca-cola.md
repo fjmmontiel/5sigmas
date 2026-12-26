@@ -31,6 +31,8 @@ The Coca-Cola Company has described its own suggested-order algorithm and uses o
 
 {{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/recorrido.html", anim_shell="on") }}
 
+A retailer can edit quantities before placing an order. The product team can drop a beverage concept before making the first sample. Both decisions leave clues about what evidence was missing.
+
 ## The commercial network
 
 The system brings together the company and bottlers with their own responsibilities. A suggested order can influence a retailer’s decision and a partner’s distribution. Additional shop revenue does not flow entirely to the issuer. The effect depends on the product, the contract and whether demand shifts from another item.

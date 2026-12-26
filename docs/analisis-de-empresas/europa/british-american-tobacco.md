@@ -41,6 +41,8 @@ La escena es hipotética. British American Tobacco ha descrito una prueba de con
 
 {{ include_html("snippets/analisis-de-empresas/europa/british-american-tobacco/recorrido.html", anim_shell="on") }}
 
+La primera versión de una prueba de SAP puede estar lista en minutos. Su utilidad depende de si al ejecutarla se detecta el error que el equipo pretendía evitar.
+
 ## Qué pesa en los resultados del negocio
 
 BAT fabrica y distribuye productos de tabaco y nicotina. En 2025 registró 25.610 millones de libras de ingresos netos de impuestos indirectos y 9.997 millones de beneficio operativo declarado. En 2024 este último ascendió a 2.736 millones. La diferencia es considerable, pero la comparación contable incluye acontecimientos que impiden leerla como una medida directa de productividad. En 2024 el grupo reconoció una provisión de unos 6.200 millones relacionada con un acuerdo de litigios en Canadá. En 2025 revisó esa provisión y reconoció un crédito neto de 708 millones, parcialmente compensado por un deterioro del fondo de comercio canadiense de 184 millones. [BAT, resumen de 2025, p. 22](https://www.bat.com/content/dam/batcom/global/main-nav/investors-and-reporting/reporting/combined-annual-and-sustainability-report/BAT_Combined_Performance_and_Sustainability_Summary_2025.pdf#page=22) · [Cuenta de resultados FY25, p. 18](https://www.bat.com/content/dam/batcom/global/main-nav/investors-and-reporting/results-centre/pdf/FY_2025_Announcement.pdf#page=18)

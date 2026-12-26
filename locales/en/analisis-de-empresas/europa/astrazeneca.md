@@ -47,6 +47,8 @@ In February 2026 Evinova announced an agreement with Bristol Myers Squibb to dep
 
 That month Evinova also announced a collaboration with Citeline to integrate Sitetrove and Trialtrove data into Study Designer. The offering lets customers with access to those databases consult site information and trial benchmarks within the tool. A broad database can help contextualize an estimate. Decision quality also depends on the recency and relevance of records for the particular study. Historical capacity does not guarantee future availability. Checking and updating data are part of the cost of use. [Evinova and Citeline](https://evinova.com/press-releases/evinova-citeline-partnership)
 
+## What an external sponsor buys
+
 In July Evinova announced a multi-year collaboration with Merck KGaA, Darmstadt, Germany, for design, documentation and automation capabilities. The company said it would participate in the operational data consortium under an opt-in model. The agreement adds evidence of external interest and another opportunity to observe use and continuity. The announcement establishes no renewal rate and quantifies no economic return for individual modules. [Evinova and Merck KGaA](https://evinova.com/press-releases/evinova-merck-kgaa-darmstadt-partnership)
 
 For the sponsor, the decision unit might be a reviewed budget accepted for progression. The team compares organizational alternatives with cost and feasibility information. An automated estimate can bring forward discussion across development, operations and finance. Responsibility for accepting the design and applying relevant criteria remains with authorized leads. To evaluate the tool, record how much work its estimates require to validate and how often they must be revised before a decision.
@@ -117,6 +119,8 @@ The third outcome is site workload. Reducing sponsor tasks may transfer work to 
 The comparison should record which product version was used and on which projects. A signed agreement does not establish use on every protocol. An active license also does not show that the tool influenced a decision. A record of eligible projects, assisted projects and completed decisions permits estimation of actual adoption. To evaluate incremental effects, compare against the usual procedure, including existing budgeting tools.
 
 A test weakens if the assisted group contains easier projects, difficult reviews are excluded or follow-up ends before rework appears. Simultaneous organizational changes can also explain results. Parallel comparison or gradual implementation can provide information about those differences, subject to each organization's authority and conditions. The aim is for a third party to reconstruct the calculation bases and recognize their limits.
+
+## The value of changing a trial decision
 
 Separating information value from automated access offers another check. A team may already access external data through another tool. If Study Designer makes the same data easier to find, the benefit may appear in fewer search and coordination hours. If it also changes a budget decision, record which information influenced that change. Both improvements can coexist. Assigning costs and benefits to each requires a comparison with equivalent data access.
 

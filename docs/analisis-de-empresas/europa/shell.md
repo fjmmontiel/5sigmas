@@ -74,6 +74,8 @@ Una comparación útil separa la frecuencia de avisos de su utilidad. Un sistema
 
 La prioridad económica depende de las consecuencias del fallo y del tiempo disponible para responder. Un aviso muy temprano puede tener poco valor si no permite una decisión diferente. Uno cercano a la parada puede ser útil si permite preparar recursos que de otro modo llegarían tarde. El mismo aviso puede generar resultados distintos en instalaciones con repuestos y personal disponibles o con restricciones de acceso. El análisis debe registrar estas condiciones para evitar atribuir al modelo diferencias procedentes de la organización del mantenimiento.
 
+Hay un contraste útil en el [servicio de monitorización a bordo de Shell Marine](https://www.shell.com/business-customers/marine/news-and-media-releases/news-and-media-2025/shell-marine-lauches-24-7-onboard-monitoring-service-to-improve-vessel-uptime-in-shipping.html), que sigue el estado del aceite y del equipo durante la navegación. En un buque importa si el aviso llega antes del último puerto donde se puede conseguir un repuesto. En una planta, el plazo equivalente puede ser la fecha de cierre de la siguiente parada programada. Mezclar ambos plazos ocultaría qué decisión pudo cambiar el aviso.
+
 ## La alerta confirmada frente a la falsa
 
 C3 AI informó en marzo de 2022 que Shell había ampliado el mantenimiento predictivo a más de 10.000 equipos. [El comunicado del proveedor incluye una declaración de un ejecutivo de Shell](https://ir.c3.ai/news-releases/news-release-details/shell-achieves-major-milestone-scales-artificial-intelligence) y describe escala, no precisión ni paradas evitadas. Para decidir si una alerta merece una orden, el operador necesita conocer cuántas anticipan un fallo real.
@@ -116,6 +118,8 @@ Con seis paradas evitadas, el saldo es negativo en 10.000 dólares. Si se evitan
 
 La prueba es especialmente sensible a la duración y al valor de las paradas. Si las seis paradas solo hubieran durado dos horas, el beneficio sería de 180.000 dólares y el saldo de menos 190.000. Si una parte de la producción se recupera después, la pérdida económica por hora puede reducirse. En una situación de demanda alta y capacidad limitada, una hora perdida puede ser difícil de recuperar. Se necesita una estimación por activo y periodo que refleje esas restricciones. Aplicar el precio del producto a toda la capacidad nominal exageraría el beneficio cuando hay costes evitables o producción recuperable.
 
+## Cómo comprobar el valor de una alerta
+
 Para ejecutar una evaluación empresarial, se pueden comparar grupos de equipos con edad, carga, historial de fallos y horas observadas semejantes. Un despliegue escalonado puede ofrecer una comparación si las diferencias entre ubicaciones se documentan y se consideran los cambios simultáneos de mantenimiento. No se deben retirar controles de seguridad ni demorar intervenciones necesarias para crear una muestra. La evaluación puede utilizar registros históricos y periodos de despliegue bajo la supervisión de los responsables de operación. La información sobre fallos evitados siempre exige prudencia porque el resultado sin intervención no se observa directamente.
 
 Conviene fijar antes de medir qué constituye una alerta útil y qué evidencia permite clasificar una parada como evitada. Una revisión técnica puede examinar la plausibilidad de cada caso sin conocer el resultado económico agregado. Los casos dudosos pueden mantenerse separados y utilizarse para construir un intervalo de resultados. Si la conclusión cambia al excluir dos incidencias discutibles, el proyecto necesita más evidencia antes de ampliar su alcance por motivos económicos.
@@ -123,6 +127,8 @@ Conviene fijar antes de medir qué constituye una alerta útil y qué evidencia 
 La comparación también debe distinguir gasto de capacidad. Las horas liberadas pueden destinarse a trabajo pendiente, reducir horas extraordinarias o evitar contratación externa. Cada vía tiene efectos financieros distintos. Valorar horas internas a una tarifa no demuestra que disminuya el desembolso. La evaluación puede presentar primero horas y coste de capacidad y después identificar el gasto realmente evitable. La inversión inicial, el soporte, la renovación de sensores y la revisión de modelos requieren un horizonte explícito para evitar que un ahorro anual aparente omita costes futuros.
 
 Una forma de contrastar el valor consiste en reconstruir la decisión con la información disponible cuando se emitió el aviso. El registro debería indicar qué trabajo estaba previsto, qué cambió y por qué. La revisión posterior puede conocer el resultado de la inspección, pero esa información aún no existía para quien tomó la decisión. Si se evalúa la decisión utilizando solo lo que se supo después, se favorecen explicaciones retrospectivas. Una alerta puede haber sido razonable aunque la inspección confirme que el equipo estaba en buen estado.
+
+## Qué cambia al variar el periodo de observación
 
 El resultado de una prueba puede presentarse como un intervalo. El extremo conservador incluiría únicamente las paradas cuya evitación tenga respaldo técnico suficiente. Otro escenario incorporaría casos plausibles con incertidumbre explícita. Para cada uno se puede mostrar qué coste de plataforma soportaría el beneficio estimado. Esta comparación ayuda a decidir si merece la pena obtener más datos o si el proyecto solo resulta atractivo bajo supuestos optimistas.
 
@@ -143,6 +149,8 @@ El tiempo hasta una primera propuesta puede reducirse mientras aumenta el tiempo
 El caso económico de una plataforma común incluye migración, formación, integración y soporte. También puede incluir el coste de mantener acceso a datos y resultados cuando cambian las herramientas. La compatibilidad con un estándar facilita ciertas tareas de intercambio, aunque la calidad de metadatos y los permisos siguen requiriendo trabajo. Una comparación antes y después de migrar puede mezclar beneficios de limpieza de datos, colaboración y asistencia. Si el objetivo es valorar el programa completo, esa combinación forma parte de la intervención. Si se busca estimar la aportación del modelo, la comparación necesita mantener estable la base compartida.
 
 {{ include_html("snippets/analisis-de-empresas/europa/shell/petrel.html", anim_shell="on") }}
+
+## Cómo evaluar una decisión de subsuelo
 
 Una prueba hipotética podría asignar proyectos comparables a dos procedimientos de interpretación sobre la misma base. Supongamos que cada procedimiento requiere revisar veinte proyectos. El método habitual consume 100 horas por proyecto y el asistido 80, incluidas las revisiones ordinarias. Si la asistencia añade 100 horas de revisión extraordinaria para el conjunto, el ahorro neto es de 300 horas. A 100 dólares por hora de capacidad, son 30.000 dólares. Con 24.000 dólares de coste incremental de uso e integración atribuible, el saldo valorado sería de 6.000. Si la revisión adicional asciende a 180 horas, el ahorro baja a 220 horas y el saldo pasa a menos 2.000. Es un ejercicio de capacidad valorada bajo calidad equivalente.
 

@@ -42,6 +42,8 @@ In the fourth quarter of 2025, SAP’s integrated report said more than two-thir
 
 A large purchase may include AI capabilities that have yet to be activated across all departments. It can also contain features included in a subscription that the customer values alongside the rest of the package. Without knowing how orders are weighted and distributed across contracts, it is difficult to translate the percentage into companies or people. The measure can signal commercial interest. Assessing adoption requires tracking which features were activated, how often they were used and which tasks were completed.
 
+## How AI usage is billed
+
 SAP’s commercial model distinguishes base capabilities included in cloud subscriptions, premium features using AI Units and custom solutions built on its platform. Agents can be measured by action, certain features by request or record, and Joule for Consultants by units assigned per user per month. Running custom solutions can incur resource consumption. Effective pricing depends on the product and contract. The commercial document also describes future changes to the classification of some capabilities. [SAP commercial model, pp. 4–7 and 18][model]
 
 A billable unit measures part of technical consumption. An action may be necessary to complete a task, but a task can require several actions and reviews. If a person rejects a proposal and requests another, work and consumption can rise without an increase in correct transactions. Buyers should understand which activity consumes units, how to control the budget and what happens when it runs out. Comparing offers calls for total cost per valid result over a defined period.
@@ -65,6 +67,8 @@ The Accenture case describes a transformation of the order-to-cash process. The 
 The case card presents a 300% increase in the automatic clearing rate. Its narrative says the rate tripled. If the starting rate were 10%, tripling would give 30%, while increasing it by 300% would give 40%. The source provides neither starting nor ending rates to resolve the difference. A later SAP publication records an explanation that again says tripled and mentions approximately 300% improvement. The discrepancy prevents reconstruction of a reliable final rate. [Accenture case][accenture] [SAP News, March 2026][accenture-news]
 
 {{ include_html("snippets/analisis-de-empresas/europa/sap/avisos.html", anim_shell="on") }}
+
+## When it pays to review a match
 
 The 90% confidence figure and the 300% change in rate answer different questions. Proposal confidence helps determine how to process a suggestion. The automatic clearing rate describes a share of items resolved without intervention under the definition used. Neither figure alone gives the share of payments correctly cleared after errors are checked. Neither specifies hours saved. The case mentions other forecasting and cash-flow results that belong to different processes.
 

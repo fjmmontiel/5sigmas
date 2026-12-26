@@ -41,6 +41,8 @@ Sanofi estimó unos 10 millones de euros de ahorro anual a partir de su análisi
 
 {{ include_html("snippets/analisis-de-empresas/europa/sanofi/recorrido.html", anim_shell="on") }}
 
+Un lote permite medir rendimiento físico. Para valorar una respuesta de Concierge hay que seguir la tarea que motivó la consulta hasta que el empleado pueda terminarla.
+
 ## La economía de fabricar y vender medicamentos
 
 Sanofi registró 43.626 millones de euros de ventas netas en 2025 frente a 41.081 millones en 2024. El aumento fue del 6,2 % en moneda reportada y del 9,9 % a tipos de cambio constantes. El coste de ventas consolidado fue de 13.049 millones de euros frente a 13.205 millones. Esas cifras incluyen productos, mercados y actividades diferentes. La variación de coste de ventas puede reflejar mezcla comercial, volúmenes y otros factores. Las cuentas no atribuyen la diferencia a SimpLY. [Sanofi, resultados consolidados 2025](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=77)

@@ -53,6 +53,8 @@ A statistical signal can indicate that a chamber departs from its pattern. Inves
 
 The alternative includes fixed thresholds, scheduled inspections and engineers’ experience. Its cost depends on review frequency and failures that escape routine checks. A model may add information between reviews, although every alert requires attention. A false alert consumes time and a missed alert can prolong a deviation. Valuing the system requires both rates and the cost associated with each decision type.
 
+## When two tools are comparable
+
 Fleet coverage enables comparisons, but comparison requires equivalent conditions. Two chambers in the same family may have different loads, ages or service histories. A chart grouping both without context can mistake normal differences for deterioration. Record which variables define each group and review changes when a new product generation arrives. Performance observed in one family needs a fresh check before extension to another.
 
 Control charts depend on a stable reference. A fab may introduce material or condition changes that alter signal distributions. If the reference is updated without review, a persistent deviation might enter the normal pattern. If it is never updated, legitimate changes can trigger repeated alerts. Management requires documenting reference conditions and validating updates with process engineers.
@@ -119,6 +121,8 @@ A fab can face downstream constraints preventing use of every recovered hour. If
 
 Spares revenue can grow while unnecessary replacements per chamber decline. A larger installed base or more operating hours can offset that reduction. Identifying the diagnostic effect would require comparing parts per equivalent incident and separating changes in tool count. Aggregate accounts describe the scale of support while lacking the intervention-level detail required to measure this effect.
 
+[Lam’s fiscal 2025 annual filing](https://www.sec.gov/Archives/edgar/data/707549/000070754925000075/lrcx-20250629.htm) and the [report for the quarter ended December 2025](https://www.sec.gov/Archives/edgar/data/707549/000070754926000009/lrcx-20251228.htm) provide two windows on the support business. To investigate a particular intervention I would request the chamber identifier and service history. A replacement can generate parts revenue for Lam while reducing the customer’s productive hours that quarter.
+
 ## How to measure recovered value
 
 A diagnostic test can compare equivalent chamber families under usual monitoring and with EI-DA easy added. Record time from first signal to validated decision, avoidable replacements and missed deviations. An independent engineer can review a sample of decisions to classify whether intervention was necessary. Compare periods with similar workloads and record process changes that alter signal patterns.
@@ -128,6 +132,8 @@ Suppose there are 100 investigations monthly. Saving 20 net engineering minutes 
 {{ include_html("snippets/analisis-de-empresas/sp500/lam-research/coste.html", anim_shell="on") }}
 
 The test breaks even at 16 net minutes per investigation. Divide the &#36;2,400 cost by 100 investigations and &#36;90 per hour, then convert to minutes. If unnecessary replacements occur, add their cost separately when it is not already included in review. Keep alert counts linked to actual investigations. One incident with several signals can inflate apparent volume and reduce value per alert.
+
+## The cost of a Dextro intervention
 
 For Dextro, a comparable test would follow complete interventions with and without assistance. Suppose 40 monthly interventions recover half an hour each, valued at &#36;200 per hour of capacity. Gross value is &#36;4,000. With &#36;3,000 incremental cost, &#36;1,000 remains. If only 20 minutes are recovered per intervention, value falls to about &#36;2,667 and the balance to −&#36;333. None of these figures comes from Lam’s case.
 

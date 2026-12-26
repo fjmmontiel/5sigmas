@@ -31,6 +31,8 @@ The owner of each service sees the work differently. HR wants the employee to re
 
 {{ include_html("snippets/analisis-de-empresas/sp500/ibm/recorrido.html", anim_shell="on") }}
 
+An HR reply can settle an employee’s enquiry. A prepared journal entry remains open until it is approved and posted to the correct period.
+
 ## The starting point
 
 AskHR has been developed over several years. IBM says it added watsonx Orchestrate in 2025 to extend its generative AI and automation capabilities. It describes around eighty automated tasks and a two-tier support model. The agent can handle routine enquiries while specialists take complex matters. Earlier simplification and integration matter because a conversational interface needs functioning services behind it.

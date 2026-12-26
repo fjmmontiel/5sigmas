@@ -46,6 +46,8 @@ Morgan Stanley describe Debrief para Wealth Management y AskResearchGPT para per
 
 {{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/recorrido.html", anim_shell="on") }}
 
+El asesor puede comprobar una acción pendiente con el cliente que asistió a la reunión. Para verificar una conclusión de mercado tendrá que acudir al documento que la sustenta.
+
 La decisión empresarial consiste en ampliar el uso cuando el trabajo completo disminuye y la calidad se mantiene. Un asesor citado por el banco estimó unos treinta minutos por reunión. Es un testimonio individual, sin distribución de tiempos ni muestra de comparación. Sirve para formular una hipótesis de capacidad que después necesita medición. El acceso a una herramienta tampoco equivale a uso frecuente ni a ahorro contable. [Debrief](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch)
 
 ## Debrief prepara el seguimiento

@@ -61,6 +61,8 @@ La presentación de resultados de 2025 situó en el 55 % la tasa de resolución 
 
 **Caso de trabajo ilustrativo.** Una persona pregunta por un cargo de su factura móvil. El asistente recoge la consulta y puede ofrecer información disponible para ese cliente tras la identificación pertinente. Si la explicación no resuelve la duda o el cliente pide hablar con alguien, el caso pasa a un agente. El valor depende de que el agente reciba contexto suficiente y de que la persona no tenga que repetir su consulta. La secuencia ilustra un proceso posible, con decisiones y tiempos hipotéticos.
 
+## Qué entiende el cliente por una consulta resuelta
+
 Resolver tiene varias interpretaciones. Una conversación puede cerrarse porque se entregó una respuesta, porque el cliente abandonó o porque el problema quedó solucionado. Si el mismo cliente vuelve al día siguiente, el cierre inicial puede haber desplazado el coste. Para evaluar el resultado conviene definir una consulta única y una ventana de seguimiento. La tasa de resolución publicada no ofrece por sí sola el detalle necesario para reconstruir esa definición.
 
 El ahorro tampoco depende solo de reducir llamadas humanas. Un agente puede dedicar más tiempo a casos complejos cuando el asistente absorbe los sencillos. El tiempo medio por llamada humana podría subir aunque el coste total disminuyera. Medir únicamente duración de llamadas atendidas por personas penalizaría ese cambio de mezcla. La comparación debe incluir los contactos automáticos, las derivaciones, el tiempo de revisión y las consultas que quedan abiertas.
@@ -73,7 +75,7 @@ También importa distinguir una explicación de una modificación efectiva. Info
 
 La comparación comercial debe separar a los clientes que eligieron el asistente de los que recibieron una oferta de ayuda. Quienes aceptan una opción automática pueden tener problemas distintos. Una prueba por grupos elegibles, con asignación comparable cuando sea viable, reduce ese sesgo. Cuando se emplean datos observacionales, conviene mostrar diferencias de motivo, antigüedad y canal. La falta de equivalencia limita cualquier conclusión causal.
 
-### Medir coste por consulta resuelta
+## Medir coste por consulta resuelta
 
 Un ejemplo hipotético compara 1.000 consultas iniciales equivalentes durante una ventana de siete días. Con el proceso habitual, 800 quedan resueltas sin nuevo contacto y el coste completo es de 5.000 euros. El coste por consulta resuelta es de 6,25 euros. Con el proceso asistido, 880 quedan resueltas y el coste total es de 4.400 euros. El coste unitario baja a 5 euros. Son supuestos propios y no resultados de Telekom.
 
@@ -136,13 +138,15 @@ Para un operador, la cobertura de un evento tampoco termina cuando se ejecuta un
 
 La comparación entre reglas y agentes requiere fijar qué se espera de cada uno. Una regla puede funcionar bien ante un evento conocido con un patrón estable. El valor adicional del agente puede concentrarse en situaciones con señales incompletas o combinaciones poco frecuentes. Si solo se comparan incidentes fáciles con el método anterior e incidentes complejos con el nuevo, el resultado refleja la selección. Conviene informar por categoría y por nivel de complejidad.
 
-### Medir afectación por incidente comparable
+## Medir afectación por incidente comparable
 
 Supongamos diez incidentes comparables, cada uno con 1.000 usuarios potencialmente afectados. En el proceso habitual la afectación media observada es de 18 minutos por usuario y en el asistido de 12. La suma pasa de 180.000 a 120.000 minutos de usuario, una diferencia de 60.000. El ejemplo supone grupos equivalentes y ausencia de solapamiento entre usuarios e incidentes. No es un resultado publicado por Telekom.
 
 Si se asignan hipotéticamente 0,02 euros de valor económico a cada minuto de afectación evitado, el beneficio estimado sería de 1.200 euros. Con 900 euros de coste incremental de operación y supervisión para esos incidentes, el saldo sería de 300 euros. El valor de 0,02 euros es un supuesto de evaluación, no un precio observado ni ingreso facturado. Si el valor real fuera inferior a 0,015 euros por minuto, la cuenta no cubriría los 900 euros. El umbral permite comprobar cuánto depende la decisión de esa valoración.
 
 {{ include_html("snippets/analisis-de-empresas/europa/deutsche-telekom/resultado.html", anim_shell="on") }}
+
+## Cuánto cuesta una interrupción de red
 
 La valoración debe tener en cuenta el tipo de afectación. Un minuto con servicio degradado puede tener un coste distinto de un minuto sin servicio. Los usuarios pueden aparecer en varios incidentes y la suma requiere evitar duplicidades. Una medida agregada puede esconder zonas con peor experiencia. Conviene mostrar distribución por zona, duración y severidad, junto con quejas y repetición de incidentes.
 

@@ -39,6 +39,8 @@ Novo Nordisk ofrece dos puntos de observación. Microsoft describe un asistente 
 
 {{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/recorrido.html", anim_shell="on") }}
 
+Una pregunta de investigación admite varias respuestas útiles. Al contar objetos en una imagen de fábrica, una discrepancia exige volver a la muestra y localizar el error.
+
 ## Una farmacéutica que también tiene que fabricar a escala
 
 En 2025 Novo Nordisk declaró ventas de 309.064 millones de coronas danesas, un resultado operativo de 127.658 millones y gastos de investigación y desarrollo de 52.039 millones. Las ventas de productos para obesidad alcanzaron 82.347 millones. La inversión en inmovilizado material ascendió a 60.100 millones, frente a unos 47.200 millones en 2024. La compañía relaciona esa inversión con la ampliación de capacidad y flexibilidad de su cadena de suministro. [Resultados de 2025][fy]

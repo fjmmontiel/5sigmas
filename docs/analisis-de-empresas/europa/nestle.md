@@ -68,6 +68,8 @@ Un cierre reúne datos de ventas, costes y ajustes. Si dos mercados clasifican u
 
 La previsión plantea una pregunta adicional. Un modelo puede reducir el error medio y seguir fallando en un mercado pequeño con alta volatilidad. El error depende del horizonte, de la variable prevista y de la ponderación de cada mercado. Conviene comparar previsiones emitidas en la misma fecha con datos que estaban disponibles entonces. Si el modelo recibe información posterior al momento de previsión, la evaluación exagera su utilidad. La revisión humana puede modificar una previsión por conocimiento comercial que aún no figura en las series históricas.
 
+## Qué cambia al cerrar las cuentas
+
 Una prueba empresarial puede seguir cierres equivalentes durante varios periodos. Se registrarían horas de preparación, conciliación y revisión, además de correcciones posteriores y tiempo de resolución de excepciones. Para previsiones, se conservarían versiones fechadas y resultados posteriores por mercado. Una medida de error absoluto puede acompañarse de una revisión del sesgo, porque sobreestimar sistemáticamente demanda tiene consecuencias para compras e inventario. El criterio de aceptación debe acordarse con finanzas antes de comparar métodos.
 
 El coste del cambio incluye mantener definiciones, resolver incidencias de integración y formar a los equipos. Un modelo puede ahorrar tiempo en la primera preparación mientras desplaza trabajo hacia la revisión. La comparación debe seguir el informe hasta su aprobación. Si el equipo utiliza el tiempo liberado para analizar más desviaciones, conviene registrar cuántas investigaciones adicionales terminan en decisiones documentadas. La existencia de una explicación generada automáticamente tampoco demuestra que la causa económica identificada sea correcta.
@@ -89,6 +91,8 @@ La empresa atribuyó al nuevo servicio una reducción superior al 70 % del tiemp
 Un maestro digital puede representar la forma, la superficie y la apariencia del producto. A partir de él se pueden preparar ángulos y composiciones para varios canales. Cada mercado necesita validar que el envase corresponde a la presentación comercial pertinente. El texto, los idiomas, las promociones y los requisitos de etiquetado pueden variar. Una pieza que utiliza una versión incorrecta del envase puede requerir rehacer el trabajo y retrasar la publicación. El coste de revisión local forma parte de la economía del servicio.
 
 La reutilización puede producir valor incluso sin generar imágenes mediante IA. Un equipo puede partir de una representación común y adaptar la composición con herramientas convencionales. Para medir la aportación adicional de la función generativa, conviene comparar ambos métodos sobre el mismo maestro. Para evaluar la decisión completa de crear el maestro, interesa también una comparación con la producción separada por mercado. Estas dos preguntas tienen costes iniciales y horizontes diferentes.
+
+[NVIDIA describe el uso de activos digitales en Nestlé](https://blogs.nvidia.com/blog/retail-agentic-physical-ai/). Para saber cuándo está lista una variante conviene añadir un criterio de entrega, como la [especificación de imágenes de producto de GS1](https://ref.gs1.org/standards/product-image-specification/). Si cambia la etiqueta de un mercado, una imagen puede conservar la geometría del envase y quedar obsoleta en ese país. Mediría el tiempo hasta sustituir la última copia que seguía publicada.
 
 ## El último día antes de publicar una imagen
 
@@ -125,6 +129,8 @@ La comparación supone doce piezas aceptadas en cada método, calidad equivalent
 Cada variante asistida ahorra 200 francos de preparación. Para cubrir los 1.800 de coste incremental hacen falta nueve variantes. Con nueve el saldo es cero y con diez asciende a 200 francos, si el resto permanece igual. Si la asistencia genera una revisión local adicional de 100 francos por pieza, el ahorro unitario baja a 100 y hacen falta dieciocho variantes para cubrir el coste. Con doce, el saldo sería negativo en 600 francos. El resultado depende del trabajo hasta la aprobación y del número real de piezas utilizables.
 
 {{ include_html("snippets/analisis-de-empresas/europa/nestle/mercados.html", anim_shell="on") }}
+
+## Cuánto se puede reutilizar de un envase
 
 El cálculo presupone que los doce mercados necesitan las variantes y que el maestro sigue siendo válido. Una modificación de envase puede exigir actualizar geometría, etiquetas y materiales. Si el producto cambia a mitad de campaña, algunas piezas pueden necesitar una segunda aprobación. La comparación debe conservar las versiones y asociar las correcciones con su causa. Un error de la herramienta, un cambio comercial y una actualización obligatoria del envase generan costes que conviene distinguir para decidir qué proceso mejorar.
 

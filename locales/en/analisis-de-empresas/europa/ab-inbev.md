@@ -24,6 +24,8 @@ At a brewery, another decision affects the energy consumed to keep production ru
 
 {{ include_html("snippets/analisis-de-empresas/europa/ab-inbev/recorrido.html", anim_shell="on") }}
 
+A recommended visit can replace one the salesperson would have made anyway. The combined margin across all stores on the route gives a clearer view of the sales result.
+
 ## What the group sells and what goes through BEES
 
 AB InBev recorded revenue of $59,320 million in 2025, compared with $59,768 million in 2024. Normalized EBITDA moved from $20,958 million to $21,223 million. The company defines normalized EBITDA as a non-IFRS financial measure. Its reconciliation starts with profit attributable to shareholders and adjusts for items including tax, financing, non-underlying items, and depreciation and amortization. The measure helps track operating performance under the group’s definition. Its amount does not represent available cash flow. [AB InBev, 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm).

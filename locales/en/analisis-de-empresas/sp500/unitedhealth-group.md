@@ -33,6 +33,8 @@ Access announced at launch is different from use. An eligible person may continu
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/recorrido.html", anim_shell="on") }}
 
+A coverage question can be resolved without consulting the full medical record. Preparing for a visit requires a different selection of information and a different reviewer.
+
 ## The administrative starting point
 
 Before Avery, members could already consult benefits and transaction information through digital channels. The change described in March 2026 brings information from several sources into a conversation. The initial offering was available in the UnitedHealthcare app and on myuhc.com for eligible members. The company says it can pass context to an agent when human assistance is needed or requested.

@@ -39,6 +39,8 @@ Air Liquide lleva años utilizando datos para responder a preguntas de ese tipo.
 
 {{ include_html("snippets/analisis-de-empresas/europa/air-liquide/recorrido.html", anim_shell="on") }}
 
+Una planta puede consumir menos electricidad por tonelada y quedar más lejos del cliente. El balance cambia al incorporar los kilómetros y la hora prometida para la entrega.
+
 ## Un negocio que tiene que entregar
 
 Air Liquide registró 26.940 millones de euros de ingresos en 2025 y 5.582 millones de resultado operativo recurrente. En 2024 había facturado 27.058 millones y obtenido 5.391 millones de resultado operativo recurrente. El margen pasó del 19,9 al 20,7 %. En términos publicados, los ingresos descendieron un 0,4 % y el resultado operativo recurrente aumentó un 3,5 %. La compañía presenta también variaciones comparables que ajustan divisa, energía y cambios significativos de perímetro. [Documento universal 2025][urd] · [Resultados de 2025][fy]

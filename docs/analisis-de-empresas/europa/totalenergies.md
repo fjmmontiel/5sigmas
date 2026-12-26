@@ -41,6 +41,8 @@ La compañía ha comunicado cifras de equipos monitorizados, sensores instalados
 
 {{ include_html("snippets/analisis-de-empresas/europa/totalenergies/recorrido.html", anim_shell="on") }}
 
+El tiempo que transcurre hasta recibir una alerta y el que lleva corregir la causa responden a decisiones distintas. El segundo depende también de quién puede intervenir en la instalación.
+
 ## El coste de mantener un activo disponible
 
 TotalEnergies registró en 2025 un flujo de caja de explotación de 27.343 millones de dólares y una inversión bruta de 22.200 millones. El CFFO, su indicador de flujo de explotación excluyendo capital circulante, alcanzó 27.839 millones. El documento de registro explica los ajustes entre ambas medidas de flujo. Las cifras pertenecen al grupo y abarcan muchas actividades. No identifican el gasto en mantenimiento predictivo ni los ingresos que una alerta concreta habría protegido. [Documento de registro 2025, pp. 62 y 66 PDF][urd]

@@ -46,6 +46,8 @@ AbbVie describe un asistente visual para montaje manual y un uso predictivo de d
 
 {{ include_html("snippets/analisis-de-empresas/sp500/abbvie/recorrido.html", anim_shell="on") }}
 
+Una señal de mantenimiento puede cambiar el siguiente turno. Un aviso sobre un paso de montaje debe llegar antes de que el operario avance a la siguiente operación.
+
 La decisión de ampliar un sistema requiere comparar trabajo completo bajo condiciones equivalentes. Una alerta temprana puede evitar retrabajo y también interrumpir una operación correcta. Una recomendación de mantenimiento puede desplazar una parada sin reducir el total. La dirección necesita saber qué intervención se ejecutó y qué resultado siguió. Las cifras publicadas describen aplicaciones y alcance de algunos datos. La prueba económica de este análisis utiliza supuestos propios y mantiene los requisitos de calidad como condición independiente.
 
 ## Mantenimiento con información anticipada

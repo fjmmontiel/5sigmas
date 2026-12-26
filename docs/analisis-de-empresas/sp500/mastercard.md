@@ -48,6 +48,8 @@ Una empleada quiere desarrollar una habilidad y busca un proyecto interno. Unloc
 
 {{ include_html("snippets/analisis-de-empresas/sp500/mastercard/recorrido.html", anim_shell="on") }}
 
+Una consulta de implantación se puede seguir hasta la primera operación correcta del cliente. Una recomendación de movilidad requiere esperar a que el empleado y el equipo decidan si hay encaje.
+
 Los dos casos pertenecen a la operación interna. Mastercard también comercializa servicios tecnológicos, pero estas medidas describen trabajo de sus equipos y movilidad de sus empleados. Para valorar el asistente de incorporación hay que observar proyectos comparables y costes de resolución. Para valorar Unlocked hay que observar oportunidades cubiertas y el trabajo necesario para hacerlo.
 
 La pregunta económica es si una respuesta más rápida reduce el esfuerzo total de implantación y si una mejor búsqueda interna acorta vacantes sin desplazar trabajo crítico. Ambas hipótesis pueden fallar aunque aumente la actividad de las herramientas. El contraste necesita observar resultados hasta el cierre y compararlos con alternativas que ya funcionan.

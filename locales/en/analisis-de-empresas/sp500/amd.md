@@ -64,6 +64,8 @@ Reconstructing an estimate of hours requires the team to know how many queries a
 
 Monitoring can start with a weekly sample of answers. A date correct at the time of the query may change after a supply update. Separating information errors from subsequent changes helps identify which work belongs to the assistant and which arises from the normal order process.
 
+[AMD’s annual report](https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm) places availability in its supply chain context. [Oracle’s documentation on reservations](https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/25d/fascp/keep-availability-in-global-order-promising-and-inventory-management-synchronized.html) illustrates a problem that can be tested regardless of software vendor. If two customers enquire about the last batch and one reserves it, when does the other stop seeing the previous date? I would record that interval before valuing time saved per answer.
+
 ## A delivery date depends on current inventory
 
 AMD describes a generative assistant connected to SAP to answer questions about order allocation and availability. Its [scheduling case](https://www.amd.com/en/blogs/2025/transforming-order-scheduling-with-generative-ai.html) contrasts a 20–30 minute response with a target below two and estimates 3,000 annual hours saved. It reports no task count, measured usage, errors or cost. A fast answer helps only if inventory has not changed while the promise is being prepared.

@@ -29,6 +29,8 @@ Wells Fargo describes Fargo as its virtual assistant and reports a separate use 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/recorrido.html", anim_shell="on") }}
 
+For an account enquiry it is possible to check whether the customer completed the task. In development the team must wait for the change to pass review and tests.
+
 The bank reported nearly 600 million autonomous customer interactions with Fargo in 2025. It also reported 35% more code written where generative AI was deployed with engineers, alongside shorter cycle times. These statements describe different measures. Neither identifies the bankwide reduction in spending or the rate of defects. A decision to expand requires a more complete account of outcomes. [Informe anual](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf)
 
 ## Fargo handles questions within its scope

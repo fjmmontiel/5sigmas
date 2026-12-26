@@ -4,7 +4,7 @@ description: "Cómo British Airways usa itinerarios de conexión para asignar pu
 lang: es
 seo_title: "IAG: quién decide dónde aparca el avión cuando peligra una conexión"
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video_date: 2026-12-21
 video: 14_iag-video.mp4
 video_poster: 14_iag-video.jpg
@@ -130,6 +130,10 @@ La prueba útil empezaría por vuelos entrantes con pasajeros en conexión y má
 {{ include_html("snippets/analisis-de-empresas/iag/puesto-conexion.html", anim_shell="on") }}
 
 El caso de negocio restaría el coste de operación e integración del sistema del coste evitado de recolocaciones y del tiempo operativo recuperado, usando importes observados y contabilizados una vez. Habría que publicar también los días con restricciones, los vuelos fuera de muestra y la incertidumbre. Solo entonces se sabría si la mejora acompaña a la decisión de asignar puestos o a una mejora general de la operación. [IATA, tiempos mínimos de conexión][I5] · [EUROCONTROL, figura 8 del informe 2025][I8] · [British Airways, mayo de 2025][I1]
+
+Para cada puesto reasignado reconstruiría el recorrido desde el puesto original, incluyendo controles y tiempos de espera. Atribuiría una conexión recuperada al cambio de puesto únicamente si el viajero embarcó y el recorrido alternativo le habría dejado fuera. Las estimaciones más inciertas son las que dependen de unos segundos de cola.
+
+{{ include_html("snippets/analisis-de-empresas/iag/contraste.html", anim_shell="on") }}
 
 ## Del enlace recuperado al coste evitado
 

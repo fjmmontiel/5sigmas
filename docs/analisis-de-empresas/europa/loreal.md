@@ -66,6 +66,8 @@ El documento de registro de 2025 indica que CreAItech permite producir más de 4
 
 La página de CreAItech describe imágenes, vídeo, sonido y gemelos digitales en 3D, con modelos de distintos proveedores. También declara una restricción de comunicación externa. El grupo no utiliza rostros, cuerpos, cabello o piel realistas generados con IA para sustentar o potenciar beneficios de producto. La condición importa. Una imagen conceptual de un fondo y una representación que sugiera un resultado cosmético plantean riesgos diferentes. La regla publicada no sustituye la revisión concreta de la pieza. [L’Oréal, descripción de CreAItech y criterio de uso](https://www.loreal.com/en/articles/science-and-technology/loreals-creaitech/).
 
+## Probar variantes antes de producir una campaña
+
 **Caso de trabajo ilustrativo.** Una marca de cuidado capilar quiere preparar una imagen de un envase para varios formatos. El equipo parte de un envase y una identidad visual autorizados, define el mensaje y explora fondos. Antes de aprobar una versión debe comprobar que el nombre y la forma del envase siguen siendo correctos, que las afirmaciones son admisibles y que los elementos visuales tienen derechos adecuados. Una adaptación para otro mercado puede necesitar revisión adicional del texto. El ejemplo describe una secuencia posible de trabajo. L’Oréal no publica una ficha de campaña que permita afirmar que esta secuencia ocurrió tal cual.
 
 El valor de explorar variantes aparece antes de comprometer recursos con una dirección creativa. El equipo puede descartar pronto un fondo que dificulte leer el envase. También puede encontrar que la generación de letras altera la etiqueta y obliga a recomponerla con material autorizado. En ese caso el tiempo ahorrado en el primer boceto puede reaparecer en corrección. Registrar solo los minutos de generación perdería el coste que determina si la pieza resulta utilizable.
@@ -84,7 +86,7 @@ También hay que separar el efecto de la herramienta del efecto de aprendizaje. 
 
 Otra distinción es el coste de la siguiente adaptación. Una vez aprobada la primera imagen, cambiar sus dimensiones puede ser barato. Cambiar una afirmación de producto para otro mercado puede exigir una revisión nueva. Un modelo de costes útil separa el concepto inicial, la adaptación incremental y el trabajo compartido entre versiones. De lo contrario, una campaña con muchas adaptaciones sencillas puede parecer más eficiente que otra que entra en un mercado difícil. Comparar la misma mezcla de entregables hace que la estimación sirva para decidir el siguiente presupuesto.
 
-### Qué cuesta llegar a una pieza útil
+## Qué cuesta llegar a una pieza útil
 
 Un cálculo ilustrativo ayuda a formular la prueba. Supongamos que producir y aprobar 100 piezas comparables cuesta 50.000 euros por el proceso anterior. El coste unitario es 500 euros. En un flujo con generación asistida, el coste completo sería 42.000 euros para las mismas 100 piezas, o 420 euros por pieza. La diferencia de 80 euros equivale al 16 %. Son supuestos de cálculo y no cifras de L’Oréal. El coste de 42.000 debe incluir licencias, generación, revisión, corrección, derechos y localización en el mismo perímetro que el coste anterior.
 
@@ -118,13 +120,15 @@ La experiencia permite formular preguntas sobre maquillaje, recibir sugerencias,
 
 **Caso de trabajo ilustrativo.** Una persona busca un pintalabios rojo que combine con su estilo. Puede describir el acabado deseado, recibir una selección y comparar tonos mediante la prueba virtual. Si elige uno, la función de búsqueda la dirige hacia opciones de venta. En esa secuencia intervienen al menos tres decisiones distintas. El asistente organiza la consulta, la herramienta representa el tono y la tienda resuelve disponibilidad, precio y pago. Un clic hacia un vendedor no acredita que el producto estuviera disponible ni que la persona terminara comprándolo.
 
+## Qué incertidumbre queda al probar el producto
+
 La representación virtual reduce una parte de la incertidumbre visual. La iluminación, la cámara, la pantalla y la diferencia entre el acabado simulado y el real pueden afectar a lo que la persona espera. Por eso una compra inicial y una compra conservada después de devoluciones son resultados diferentes. Para una marca que paga por captar demanda, una subida de pedidos acompañada de más devoluciones puede aportar menos valor del que sugiere la conversión inicial. No hay datos públicos en las fuentes citadas que cuantifiquen ese efecto para esta experiencia.
 
 El canal introduce además una cuestión de atribución. Una persona podría haber comprado Maybelline igualmente en una tienda conocida. La conversación puede facilitar su elección y aun así no aumentar las ventas totales del grupo. También puede desplazar una compra desde un comercio propio a un distribuidor, con una contribución económica distinta. Para identificar valor incremental hay que observar la alternativa que habría ocurrido sin la experiencia y considerar dónde termina la venta.
 
 {{ include_html("snippets/analisis-de-empresas/europa/loreal/resultado.html", anim_shell="on") }}
 
-### De una consulta a una compra conservada
+## De una consulta a una compra conservada
 
 El cálculo relevante puede comenzar con dos grupos de 10.000 visitas comparables. Supongamos que el proceso habitual convierte el 3 % en 300 pedidos y que el 10 % se devuelve. Quedan 270 compras conservadas. En el grupo con la nueva experiencia, una conversión del 3,4 % da 340 pedidos. Con devoluciones del 15 %, quedan 289 compras. El aumento de 40 pedidos iniciales se reduce a 19 compras conservadas. Todos los porcentajes de este ejemplo son hipotéticos.
 

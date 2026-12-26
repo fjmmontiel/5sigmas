@@ -46,6 +46,8 @@ Linde describe PowerOptimizer para planificación energética y ForeSight para p
 
 {{ include_html("snippets/analisis-de-empresas/sp500/linde/recorrido.html", anim_shell="on") }}
 
+Una hora barata para separar el aire puede salir cara si obliga a enviar un camión adicional. El calendario de la planta depende del espacio libre en los depósitos de los clientes.
+
 ## PowerOptimizer y la flexibilidad de producción
 
 Linde explica que la energía puede representar hasta el 80–90 % de los costes de producción de ciertas unidades de separación de aire. El porcentaje se refiere a esas unidades y al alcance descrito, con variación según condiciones. La empresa describe un algoritmo que considera previsiones de precios, temperatura, demanda y restricciones de planta. El objetivo es elaborar planes horarios compatibles con objetivos de producción. [PowerOptimizer](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai)

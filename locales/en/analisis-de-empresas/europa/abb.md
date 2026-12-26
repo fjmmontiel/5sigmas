@@ -97,6 +97,8 @@ Review and false-alarm handling costs have been separated to avoid counting the 
 
 {{ include_html("snippets/analisis-de-empresas/europa/abb/coste.html", anim_shell="on") }}
 
+## When detecting more defects pays off
+
 Sensitivity moves from 90 of 100 defects to 95 of 100. False alarms move from 110 of 9,900 conforming units to 205 of 9,900. Escapes are 1 and 0.5 per thousand units produced respectively. Both bases matter. Sensitivity describes known defects and the escape rate expresses how many pass relative to production volume. The false-alarm rate describes the work imposed on conforming units.
 
 The balance is narrow. If cost per escape falls to $400, the five avoided escapes are worth $2,000. Additional review, false-alarm and system costs total $2,260, so the assisted method costs $260 more. If system cost rises to $1,500 with everything else unchanged, it exceeds the threshold by $60. This sensitivity shows why a percentage of time saved is insufficient for an investment decision.

@@ -48,6 +48,8 @@ En GASCA, un centro de Collins Aerospace y Singapore Airlines Engineering Compan
 
 {{ include_html("snippets/analisis-de-empresas/sp500/rtx/recorrido.html", anim_shell="on") }}
 
+Un motor bien diagnosticado puede seguir parado por un componente ausente del kit. La inspección y la preparación del material tienen plazos distintos dentro de la misma visita.
+
 Ambos casos reducen trabajo de documentación o comprobación cuando funcionan según lo previsto. Sus unidades económicas difieren. En el primero se estudian minutos y calidad por informe aceptado. En el segundo, tiempo y discrepancias por kit verificado. La empresa puede recuperar capacidad de personal, mientras el cliente puede beneficiarse de una preparación más previsible. La distribución depende de costes y contratos.
 
 Los resultados publicados proceden de RTX. Identifican aplicaciones reales y medidas comunicadas por la empresa. Para decidir si una ampliación compensa, otro centro necesita su propia referencia y una evaluación con criterios de calidad constantes. La mejora observada en un entorno puede variar con la mezcla de trabajos, el personal y las condiciones de operación.

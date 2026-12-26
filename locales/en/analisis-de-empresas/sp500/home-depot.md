@@ -5,7 +5,7 @@ description: "How The Home Depot uses AI to prioritize stock replenishment and h
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -30,6 +30,8 @@ A customer looks for an item in a Home Depot store. Inventory may show units ava
 Another customer selects a store in the digital channel. Magic Apron can answer project questions, check availability and locate an item. The shopper may go to the aisle or request help. In August 2026 Home Depot reported local features in over 2,000 US stores. This measures feature coverage, while conversions remain unreported. [Home Depot · Magic Apron](https://ir.homedepot.com/news-releases/2026/08-27-2026-130112388)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/home-depot/recorrido.html", anim_shell="on") }}
+
+An aisle recommendation only helps if the item is where it should be when the shopper arrives. The last restock helps check the answer against what the shopper found.
 
 The processes meet at the shelf. Useful digital guidance depends on the product being where the customer expects it. Replenishment can improve availability and a query can help locate it. Measuring both contributions requires distinguishing staff tasks and shopping sessions. A sale may also have occurred under the usual procedure.
 

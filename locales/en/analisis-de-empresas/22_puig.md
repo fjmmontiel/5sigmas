@@ -28,6 +28,10 @@ The website’s terms describe using the image to provide the shade match. The t
 
 {{ include_html("snippets/analisis-de-empresas/puig/tono-y-compra.html", anim_shell="on") }}
 
+Someone who rejects a shade on screen may disappear from the post-purchase evaluation. To interpret Charlotte Tilbury’s figure it helps to reconstruct who received the recommendation, who bought that product and who rated it within the window. The view of the shopper who abandoned the basket remains unknown.
+
+{{ include_html("snippets/analisis-de-empresas/puig/contraste.html", anim_shell="on") }}
+
 ## The shade missing from the basket
 
 One detail in the footnote changes the scope of the headline. The reader is on a concealer page, while the stated base covers tools for complexion products. Neither the millions of matches advertised on the page nor the 66,896 in the footnote tell us how many different people looked for that concealer. One person may retake the photo or look for a foundation and then a concealer. The page we can consult is the US one. The origin of the sample remains unclear. [The brand’s methodological note][P1]

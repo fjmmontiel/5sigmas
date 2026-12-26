@@ -4,7 +4,7 @@ description: "How the model selects transfers for review and what the two public
 lang: en
 seo_title: "Banco Sabadell and the AI that helps decide which transfers to review"
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video_date: 2026-12-21
 video_takeaways:
   - "Risk scores help prioritise transfers for review."
@@ -60,6 +60,10 @@ It is tempting to divide the 55 detections attributed to the model by the 160 re
 {{ include_html("snippets/analisis-de-empresas/sabadell/coincidencias.html", anim_shell="on") }}
 
 **Two outcomes fit the headline.** At one extreme, the rules would also have flagged all 55 transfers. The value of the model would depend on earlier intervention or fewer reviews. At the other, the rules would have flagged none of them. Even then, we would need to know which alerts lost their place in the queue so that staff could investigate those 55. With limited review capacity, every change of priority affects another customer.
+
+Sabadell’s 55 detections leave open how many would have reached an analyst anyway. I would replay the rules in force on each transfer date using the thresholds in place then. An overlap can still be useful if the new signal arrived in time to stop payment and the previous one would have arrived too late.
+
+{{ include_html("snippets/analisis-de-empresas/sabadell/contraste.html", anim_shell="on") }}
 
 ## One phone, two different kinds of evidence
 

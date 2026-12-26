@@ -4,7 +4,7 @@ description: "What the data centre backlog measures and how Turner uses AI to in
 lang: en
 seo_title: "ACS: building for AI and using it on the jobsite"
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video_date: 2026-12-21
 ---
 
@@ -19,6 +19,10 @@ video_date: 2026-12-21
 **Our thesis.** The same deal lets ACS participate in construction margin through Turner and in the economics of a leased asset as a Coravel partner. The test of an advantage is whether ACS delivers usable capacity on time, with margin and cash in construction and rental income that justifies the owner's capital. A surge in hyperscaler spending could also account for rising backlog. Comparing similar projects from agreement through service would help distinguish these effects.
 
 **The two decisions.** In Texas, we follow a capacity commitment to the point where a customer could use it. In a university laboratory, we follow a safety query to the point where a person would have to validate a decision. Each record confirms an intermediate step. The value depends on what happens next. [A5] · [A6]
+
+To value ACS’s position in Coravel, I would separate the right to expand from the obligation to pay for capacity. The same site plan can support two different payment schedules. Until the customer exercises the option, counting those megawatts as firm commitments would bring forward revenue still contingent on that decision.
+
+{{ include_html("snippets/analisis-de-empresas/acs/contraste.html", anim_shell="on") }}
 
 ## What ACS has sold and what it expects to sell
 

@@ -48,6 +48,8 @@ En banca corporativa, un especialista recibe una consulta de tesorería. AskGPS 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/recorrido.html", anim_shell="on") }}
 
+Una respuesta que el representante puede leer durante la llamada y una propuesta de tesorería que necesita aprobación obedecen a plazos de revisión diferentes.
+
 Los procesos comparten el acceso a orientación durante el trabajo. Una llamada exige responder en directo y mantener el hilo de la conversación. Una consulta de tesorería puede requerir contrastar documentación de varias áreas antes de responder. Los tiempos, los riesgos y los responsables cambian. Una media conjunta ocultaría esas diferencias y dificultaría decidir dónde ampliar.
 
 La hipótesis del primer caso es que el tiempo ahorrado por llamada supera el coste de asistencia sin elevar los contactos repetidos. En el segundo, la búsqueda documental debería reducir horas de especialista por respuesta validada. Los dos contrastes requieren observar el cierre y compararlo con la guía y búsqueda habituales. El volumen de usuarios por sí solo deja abiertas ambas preguntas.

@@ -50,6 +50,8 @@ El acceso anunciado al lanzamiento tampoco equivale a uso. Una persona elegible 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/recorrido.html", anim_shell="on") }}
 
+Una pregunta sobre cobertura puede resolverse sin consultar el historial clínico completo. Preparar una visita exige otra selección de información y otro responsable de validarla.
+
 ## El punto de partida administrativo
 
 Antes de Avery, los afiliados ya podían consultar información de prestaciones y trámites en canales digitales. La novedad descrita en marzo de 2026 reúne información de distintas fuentes en una conversación. La oferta inicial estaba disponible en la aplicación de UnitedHealthcare y en myuhc.com para personas elegibles. La compañía explica que puede transferir el contexto a un agente cuando se necesita o solicita atención humana.

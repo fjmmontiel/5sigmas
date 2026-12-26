@@ -24,6 +24,8 @@ Sanofi estimated about €10 million in annual savings from its internal analysi
 
 {{ include_html("snippets/analisis-de-empresas/europa/sanofi/recorrido.html", anim_shell="on") }}
 
+A batch provides a physical yield measure. Valuing a Concierge answer requires following the task behind the question until the employee can finish it.
+
 ## The economics of manufacturing and selling medicines
 
 Sanofi recorded €43.626 billion in net sales in 2025 against €41.081 billion in 2024. The increase was 6.2% as reported and 9.9% at constant exchange rates. Consolidated cost of sales was €13.049 billion against €13.205 billion. These figures cover different products, markets and activities. Changes in cost of sales can reflect commercial mix, volumes and other factors. The accounts do not attribute the difference to SimpLY. [Sanofi, consolidated 2025 results](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf#page=77)

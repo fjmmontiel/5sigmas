@@ -5,7 +5,7 @@ description: "How Disney uses AI to prepare advertising proposals and help viewe
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -30,6 +30,8 @@ An advertiser approaches Disney's sales team with a campaign objective. Before a
 In another workflow, a user wants to find content without knowing its exact title. ESPN tested natural-language answers based on its archives and data. Disney+ tested capturing intent through text or voice with a small subscriber group. These are beta search experiences with different sources and audiences. [Disney · búsqueda beta](https://thewaltdisneycompany.com/news/ai-powered-search-espn-disney-plus/)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/disney/recorrido.html", anim_shell="on") }}
+
+An advertiser may accept a proposal before a campaign starts. Viewers decide what to watch when they open the app. The first decision alone says little about the second.
 
 Commercial planning and discovery have different final decisions. A sales team agrees a proposal with the advertiser. A viewer chooses playback or continues searching. Completed fields and generated answers are intermediate measures that do not establish ad sales or retention.
 

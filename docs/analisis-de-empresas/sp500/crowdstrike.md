@@ -54,6 +54,8 @@ La documentación de Falcon Complete describe la asistencia de Charlotte AI y la
 
 {{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/recorrido.html", anim_shell="on") }}
 
+Una recomendación de prioridad se puede contrastar con el dictamen del especialista. Para un cambio de código, la comprobación continúa durante las pruebas y después de publicar la versión.
+
 El contrato también determina qué significa completar un caso. Algunos clientes necesitan una explicación que su propio equipo pueda incorporar a un registro; otros han acordado un proceso distinto de comunicación. Si una propuesta acelera el resumen pero exige que otra persona lo rehaga para cumplir el compromiso, el ahorro inicial resulta incompleto. La unidad de comparación debe conservar el mismo entregable en ambos procesos. También conviene registrar las solicitudes devueltas por falta de contexto y el tiempo empleado en resolverlas, incluso cuando el primer cierre figuró como satisfactorio.
 
 La posibilidad de definir autonomía tiene consecuencias para el contrato. Un cliente puede permitir que el sistema prepare una clasificación y reservar la decisión a una persona. Otro puede aceptar un ámbito distinto dentro de los límites acordados. Comparar sus resultados sin registrar esa diferencia confundiría el efecto del producto con el del compromiso comercial. El responsable debería conservar la configuración vigente para cada periodo y anotar cuándo cambió. También importa quién revisa una excepción y cuánto tarda en resolverla. Esos datos permiten explicar por qué dos equipos con el mismo volumen presentan costes diferentes.

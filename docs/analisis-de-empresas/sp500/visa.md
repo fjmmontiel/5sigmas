@@ -78,6 +78,8 @@ La infraestructura de autorización tiene una finalidad acotada. Una señal pued
 
 La pérdida neta puede diferir entre emisores con carteras distintas. Una comparación agregada necesita ponderaciones estables y un desglose por categoría. Si la mezcla cambia, el promedio puede mejorar aunque cada categoría permanezca igual. Conviene conservar los resultados de cada grupo y explicar qué población representa la media.
 
+Visa explica por separado la [puntuación de fraude](https://www.visa.com/en-us/thought-leadership/risk-fraud/what-is-fraud-scoring) y las [soluciones de autorización](https://www.visa.com/en-us/solutions/fraud-management/payment-authorization). El emisor puede usar una misma puntuación para pedir una comprobación adicional o rechazar el pago. Para estimar el coste de esa elección seguiría los reintentos del mismo comprador en el mismo comercio. Recuperar la venta minutos después cambia tanto la pérdida comercial como la carga de atención.
+
 ## La señal no aprueba el pago
 
 Visa estima que Visa Advanced Authorization ayudó a prevenir 27.000 millones de USD de fraude en 2022. La página también describe el papel de los emisores en la autorización, pero no ofrece el detalle de decisiones que conecta una señal de riesgo con un fraude confirmado. [Visa resume su uso de IA en pagos](https://corporate.visa.com/en/sites/visa-perspectives/innovation/thirty-years-of-ai-and-counting.html); el importe es una estimación corporativa agregada, no ahorro neto demostrado para cada participante.
@@ -159,6 +161,8 @@ Para una prueba de riesgo hipotética, supongamos un millón de compras al mes. 
 Con 120 rechazos legítimos adicionales el saldo cae a −200 USD. El equilibrio se sitúa en 112 rechazos con los demás supuestos constantes. El coste por rechazo representa margen perdido y fricción valorados por el participante, no el importe total de la compra. Si cambia el reparto de pérdidas, debe repetirse el cálculo para cada empresa. Las decisiones requieren pérdidas maduras y una comparación equivalente.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/visa/coste.html", anim_shell="on") }}
+
+## El coste de procesar una factura
 
 Para el piloto, supongamos 5.000 facturas mensuales, cuatro minutos netos recuperados por factura y 30 USD por hora. La capacidad vale 10.000 USD. Con costes incrementales de 8.000 USD, el saldo es 2.000 USD. Si solo se recuperan tres minutos, el valor es 7.500 USD y el saldo −500 USD. El equilibrio es 3,2 minutos por factura bajo estos supuestos.
 

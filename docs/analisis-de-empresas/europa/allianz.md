@@ -4,7 +4,7 @@ seo_title: Allianz · Qué parte de un siniestro puede resolver la automatizaci�
 description: Siniestros · Leer, comprobar y derivar · Oficina · De una consulta puntual a una herramienta de trabajo compartida
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: allianz-video.mp4
@@ -40,6 +40,8 @@ video_takeaways:
 Allianz publica ejemplos concretos de tramitación en Alemania y Australia. También describe la evolución de AllianzGPT desde una herramienta de consulta hasta una plataforma compartida de trabajo. Son usos distintos. En siniestros importa el coste de resolver correctamente un expediente y la experiencia del cliente. En oficina importa el tiempo hasta un documento o una tarea revisados. Las cifras de adopción ayudan a conocer el alcance, mientras que el retorno requiere medir costes completos y resultados. [Allianz, ejemplos de siniestros](https://www.allianz.com/en/mediacenter/news/articles/260318-responsible-use-of-ai-at-allianz.html) · [Allianz, evolución de AllianzGPT](https://www.allianz.com/en/mediacenter/news/articles/261130-how-allianzgpt-evolved-into-the-groups-standard-ai-platform.html)
 
 {{ include_html("snippets/analisis-de-empresas/europa/allianz/recorrido.html", anim_shell="on") }}
+
+Un expediente que sale de la cola automática puede concentrar más trabajo que varios de los que salen resueltos. El tiempo de los especialistas permite poner precio a esa selección.
 
 ## La economía de tramitar un expediente
 

@@ -2,7 +2,7 @@
 title: "Indra. How does a vehicle get from the road to the bill?"
 description: "Tolling on I-485 follows a passage from detection to charge and shows which part of the outcome can be attributed to Indra."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Indra. How does a vehicle get from the road to the bill?"
 video_date: 2026-12-21
@@ -18,7 +18,7 @@ video_takeaways:
 
 A driver enters a barrier-free toll lane on I-485 in North Carolina. She sees the posted price and continues. Her car passes through the detection zone. Days later she checks the charge and finds that the extended-vehicle rate was applied. If she believes it is wrong, she can dispute the transaction with NC Quick Pass. Resolving it requires linking the passage, vehicle class, applicable rate and issued charge.
 
-The error in this example is hypothetical. In 2024 the North Carolina Turnpike Authority, NCTA, described an Indra design using 3D LiDAR detection to classify vehicles and correlate the passage with images and payment-device reads. Indra announced that the system entered operation in February 2026. The authority manages accounts, billing and customer service, according to its [FY2026 budget](https://www.ncdot.gov/divisions/turnpike/investor/Documents/fy-2026-budget-report.pdf#page=6). The roadway record is one part of a transaction that finishes in the operator's system. [I1] [I2] [I3]
+The error in this example is hypothetical. In 2024 the North Carolina Turnpike Authority, NCTA, described an Indra design using 3D LiDAR detection to classify vehicles and correlate the passage with images and payment-device reads. Indra announced that the system entered operation in February 2026. The authority manages accounts, billing and customer service, according to its [FY2026 budget](https://www.ncdot.gov/divisions/turnpike/investor/Documents/fy-2026-budget-report.pdf#page=6). The roadway record is one part of a transaction that finishes in the operator's system. [I1][I1], [I2][I2], [I3][I3]
 
 **Our interpretation.** The value of assisted classification depends on whether the final charge is correct and how much work is required to resolve difficult cases. A sensor can produce more records without reducing disputes. Additional review can prevent errors at the cost of delaying billing. Public sources establish the corridor's opening and describe the technology, while leaving class-level accuracy and review cost unmeasured.
 
@@ -34,7 +34,7 @@ In NCTA's design, sensors sit above the roadway and LiDAR measures the vehicle's
 
 The vehicle reading alone does not determine the amount. Under the published I-485 rules, two-axle vehicles shorter than 22 feet and motorcycles pay the posted rate with an NC Quick Pass account. Extended vehicles and certain trailers have another rate. Without an account, a higher invoice rate applies. Specific exemptions also exist. The system needs to apply the rule for the relevant segment and time of passage. [I3]
 
-At opening, NCDOT explained that the initial price would be set by vehicle length, time of day and day of week. The NC Quick Pass FAQ retains that description and places traffic-dependent dynamic pricing in the future. In June the authority adjusted some rates in five segments at certain times. A change to the rate table can respond to demand without establishing that a dynamic-pricing algorithm is active. [I3] [I4]
+At opening, NCDOT explained that the initial price would be set by vehicle length, time of day and day of week. The NC Quick Pass FAQ retains that description and places traffic-dependent dynamic pricing in the future. In June the authority adjusted some rates in five segments at certain times. A change to the rate table can respond to demand without establishing that a dynamic-pricing algorithm is active. [I3][I3], [I4][I4]
 
 ## From detection to charge
 
@@ -42,7 +42,7 @@ Following a transaction requires separating five decisions. First, the system id
 
 These functions can have different rules, systems and owners. Classification can be correct while the account link is wrong. The correct account can also be identified while an incorrect class rate is applied. A measure of tag reading or classification alone would omit other errors affecting the driver.
 
-NCTA attributes LiDAR and correlation of transaction elements to Indra's design. The authority retains accounts, billing and support. February's preparation material mentions interface testing, training and support resources, including image review. NCDOT announced that transactions would be manually reviewed during the first weeks and that this would temporarily delay their appearance in accounts. [I1] [I3] [I5]
+NCTA attributes LiDAR and correlation of transaction elements to Indra's design. The authority retains accounts, billing and support. February's preparation material mentions interface testing, training and support resources, including image review. NCDOT announced that transactions would be manually reviewed during the first weeks and that this would temporarily delay their appearance in accounts. [I1][I1], [I3][I3], [I5][I5]
 
 That announcement establishes an initial control. The source does not state the share reviewed afterward, what triggers review or which specific AI function is active in each case. Nor does it publish a comparison between automatic and assisted classification. Assessing the system in normal operation would require recording the state of each transaction and its human intervention.
 
@@ -50,7 +50,7 @@ That announcement establishes an initial control. The source does not state the 
 
 ## What happens when a charge is disputed
 
-Return to the vehicle in the example. The authority would need to check whether the passage belongs to the vehicle, whether the applied class matches the rules and whether the price matches the segment and time. If the evidence supports the dispute, the process should correct the amount and record the result. If it rejects the dispute, it should explain the decision using available evidence. The public FAQ allows transactions to be disputed but does not detail the entire internal review process. [I3] [I4]
+Return to the vehicle in the example. The authority would need to check whether the passage belongs to the vehicle, whether the applied class matches the rules and whether the price matches the segment and time. If the evidence supports the dispute, the process should correct the amount and record the result. If it rejects the dispute, it should explain the decision using available evidence. The public FAQ allows transactions to be disputed but does not detail the entire internal review process. [I3][I3], [I4][I4]
 
 A dispute is a case distinct from a charge. One person can dispute multiple charges and a charge can require several contacts. To measure workload I would record cases per thousand charges and minutes per case, as well as corrected charges per thousand charges. A low dispute rate can coexist with errors drivers never notice or choose not to challenge. An independent sample is needed to estimate overall quality.
 
@@ -78,11 +78,11 @@ Costs include review minutes, invoice delays, disputes and refunds. Extensive re
 
 Indra describes a different offering for I-66 Outside the Beltway in Virginia. Its 2019 announcement presented Mova Collect for dynamic tolling, with deep-learning capabilities and automatic occupancy detection. The price of paid lanes relates to traffic density. The concession contract assigns operation, review and collection obligations to the developer. The division of tasks between the developer and its suppliers depends on their contracts. [I6]
 
-The IBTTA association recognized Indra's technology on that project in 2024. The award documents industry recognition. Measuring operational effectiveness would still require classification and review results by class, together with the cost of corrections. The cited documentation publishes no independent error or dispute-resolution rate. [I6] [I11]
+The IBTTA association recognized Indra's technology on that project in 2024. The award documents industry recognition. Measuring operational effectiveness would still require classification and review results by class, together with the cost of corrections. The cited documentation publishes no independent error or dispute-resolution rate. [I6][I6], [I11][I11]
 
-In North Carolina, the initial I-485 rule uses length, time and day. In Virginia, Indra's offering includes dynamic pricing and occupancy detection. The difference changes which data must be verified and who bears the consequences of an error. An occupancy rule should not be carried over to I-485, where NCDOT says the general high-occupancy discount available on other regional lanes does not apply. [I3] [I6]
+In North Carolina, the initial I-485 rule uses length, time and day. In Virginia, Indra's offering includes dynamic pricing and occupancy detection. The difference changes which data must be verified and who bears the consequences of an error. An occupancy rule should not be carried over to I-485, where NCDOT says the general high-occupancy discount available on other regional lanes does not apply. [I3][I3], [I6][I6]
 
-There are also complementary systems. Indra describes delivery of a vehicle-to-infrastructure communications subsystem, C-V2X, in December 2025. STV and NCTA reported a connected-tolling pilot in April 2026. Separately, NCTA identifies Valerann's Lanternn in an incident-detection pilot. These functions and deployment stages differ. The presence of several solutions in one corridor does not support attributing their results collectively to Indra. [I2] [I7]
+There are also complementary systems. Indra describes delivery of a vehicle-to-infrastructure communications subsystem, C-V2X, in December 2025. STV and NCTA reported a connected-tolling pilot in April 2026. Separately, NCTA identifies Valerann's Lanternn in an incident-detection pilot. These functions and deployment stages differ. The presence of several solutions in one corridor does not support attributing their results collectively to Indra. [I2][I2], [I7][I7]
 
 ## The business of integration and maintenance
 

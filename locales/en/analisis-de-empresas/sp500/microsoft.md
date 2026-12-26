@@ -46,6 +46,8 @@ The commercial unit also has a time dimension. A seat contracted for a year may 
 
 For the buyer, it helps to know how many eligible people perform each task and how often. Broad allocation may simplify administration and leave capacity unused. Narrower allocation requires identifying the people who need the feature and managing changes of role. The decision depends on the cost of administering both approaches and the value lost if someone lacks access when it is needed.
 
+It helps to read the [Copilot usage report](https://learn.microsoft.com/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage) alongside the [Viva Insights impact analysis](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/microsoft-365-copilot-impact). One person can use Copilot across several apps to prepare a single proposal. For a renewal decision, I would trace the document through approval and count a single deliverable, retaining the time spent by everyone who reviewed it.
+
 ## From document to accepted response
 
 In the contract example, the first step is to establish which documents are relevant and what permissions the person has. The assistant can help locate passages and propose a summary. The manager must check the signed version and whether the email actually changes the contractual deadline. A date extracted correctly from a draft can lead to a wrong answer. Quality depends on the relationship between the detail and the decision being made.

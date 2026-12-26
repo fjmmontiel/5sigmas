@@ -24,6 +24,8 @@ This is a hypothetical scene. British American Tobacco has described a proof of 
 
 {{ include_html("snippets/analisis-de-empresas/europa/british-american-tobacco/recorrido.html", anim_shell="on") }}
 
+A first draft of an SAP test can be ready in minutes. Its usefulness depends on whether running it catches the error the team set out to prevent.
+
 ## What affects business results
 
 BAT manufactures and distributes tobacco and nicotine products. In 2025 it recorded £25,610 million in revenue net of indirect taxes and £9,997 million in reported operating profit. The latter was £2,736 million in 2024. The difference is considerable, but the accounting comparison includes events that prevent it being read as a direct measure of productivity. In 2024 the group recognised a provision of about £6,200 million relating to a litigation settlement in Canada. In 2025 it revised the provision and recognised a net credit of £708 million, partly offset by a £184 million impairment of Canadian goodwill. [BAT, 2025 summary, p. 22](https://www.bat.com/content/dam/batcom/global/main-nav/investors-and-reporting/reporting/combined-annual-and-sustainability-report/BAT_Combined_Performance_and_Sustainability_Summary_2025.pdf#page=22) · [FY25 income statement, p. 18](https://www.bat.com/content/dam/batcom/global/main-nav/investors-and-reporting/results-centre/pdf/FY_2025_Announcement.pdf#page=18)

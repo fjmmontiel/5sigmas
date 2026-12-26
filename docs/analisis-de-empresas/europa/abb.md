@@ -114,6 +114,8 @@ Los costes de revisar y gestionar una falsa alarma se han separado para evitar c
 
 {{ include_html("snippets/analisis-de-empresas/europa/abb/coste.html", anim_shell="on") }}
 
+## Cuántos defectos más compensa detectar
+
 La sensibilidad pasa de 90 de 100 defectos a 95 de 100. Las falsas alarmas pasan de 110 de 9.900 unidades conformes a 205 de 9.900. Los escapes son 1 y 0,5 por cada mil unidades producidas, respectivamente. Conviene conservar ambas bases. La sensibilidad informa sobre los defectos conocidos y la tasa de escapes expresa cuántos pasan por el volumen de producción. La tasa de falsas alarmas describe el trabajo que se impone sobre las unidades conformes.
 
 El saldo es estrecho. Si el coste por escape baja a 400 dólares, los cinco escapes evitados valen 2.000 dólares. Los costes adicionales de revisión, falsas alarmas y sistema suman 2.260 dólares, por lo que el método asistido cuesta 260 dólares más. Si el coste del sistema sube a 1.500 dólares con el resto constante, supera el umbral en 60 dólares. Esta sensibilidad muestra por qué un porcentaje de tiempo ahorrado resulta insuficiente para decidir una inversión.

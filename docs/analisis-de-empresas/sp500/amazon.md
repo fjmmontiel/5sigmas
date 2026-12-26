@@ -64,8 +64,6 @@ La ventaja de integrar estos servicios puede surgir cuando una experiencia inter
 
 ## De la búsqueda a la decisión de compra
 
-De la búsqueda a la decisión de compra
-
 Amazon presentó Rufus como asistente de compras y en mayo de 2026 lo renombró Alexa for Shopping. La empresa describe una experiencia en su aplicación y sitio web que combina información del catálogo, opiniones y contexto de la conversación. También describe funciones de seguimiento de precios y compra automática bajo condiciones elegidas por el cliente. La disponibilidad de cada función puede depender del mercado y del producto. [Amazon · Alexa for Shopping](https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amazon/avisos.html", anim_shell="on") }}
@@ -73,6 +71,8 @@ Amazon presentó Rufus como asistente de compras y en mayo de 2026 lo renombró 
 En octubre de 2026 Amazon afirmó que más de 400 millones de clientes habían usado Alexa for Shopping durante los doce meses anteriores. Su comunicación menciona más de cien acciones nuevas y un crecimiento superior a ocho veces en el número de clientes que usan funciones de agentes desde el inicio del año. Otra comunicación del trimestre sitúa el aumento interanual de interacciones en 570 %. Son períodos y medidas diferentes. [Amazon · Alexa for Shopping, October](https://www.aboutamazon.com/news/retail/alexa-for-shopping-new-capabilities)
 
 La cifra de usuarios indica alcance declarado. No informa de cuántas personas compraron gracias al asistente ni de cuántas compras se habrían producido igualmente. El crecimiento de interacciones puede venir de más usuarios, de mayor frecuencia o de funciones nuevas. Una misma persona puede conversar varias veces. Para estimar efecto incremental hacen falta grupos comparables y una definición estable del evento observado.
+
+## Qué comprueba quien elige una cafetera
 
 En el caso ilustrativo de la cafetera, el asistente puede reunir dimensiones y explicar diferencias entre modelos. El cliente necesita verificar el tamaño disponible y las condiciones de entrega. Una respuesta que omite una medida relevante puede generar una compra que después se devuelve. Por eso el equipo debería seguir el recorrido hasta la entrega y el período de devolución, además de medir la rapidez de respuesta.
 
@@ -108,8 +108,6 @@ La tesis ganaría fuerza si el asistente aumenta pedidos conservados por cada ci
 
 ## En AWS, capacidad que debe producir trabajo
 
-En AWS, capacidad que debe producir trabajo
-
 AWS ofrece servicios de cómputo, almacenamiento y otros servicios para clientes externos. Entre sus opciones de aceleración están las instancias EC2 Trn3 UltraServers con chips Trainium3 y el software Neuron. La documentación describe configuraciones de hasta 144 chips por UltraServer. La configuración máxima no determina la capacidad adecuada para una aplicación concreta. [AWS · Trn3 UltraServers](https://aws.amazon.com/ec2/instance-types/trn3/)
 
 Un equipo que sirve un modelo necesita decidir qué componentes ejecutan el modelo y cuáles reciben solicitudes, almacenan datos y registran errores. Cambiar de acelerador puede exigir adaptar bibliotecas y validar resultados. La integración consume horas de ingeniería incluso si el código principal cambia poco. Una prueba debe mantener constantes modelo, precisión, longitud de contexto y objetivo de latencia.
@@ -129,8 +127,6 @@ El contrato de servicio importa tanto como el precio por hora. La capacidad rese
 El coste por solicitud depende también de la arquitectura de la aplicación. Una consulta breve puede requerir pocos recursos mientras una larga mantiene capacidad ocupada más tiempo. Comparar solo el número de solicitudes puede ocultar cambios en la mezcla. Conviene registrar duración, volumen procesado y reintentos, junto con la tasa de trabajos aceptados. La unidad económica debe conservar el criterio de servicio que importa al cliente.
 
 ## Las cuentas y la inversión
-
-Las cuentas y la inversión
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amazon/escala.html", anim_shell="on") }}
 
@@ -154,8 +150,6 @@ La cuenta de AWS incluye más servicios que la infraestructura de IA. El crecimi
 
 ## Dos pruebas económicas
 
-Dos pruebas económicas
-
 En comercio, supongamos 1.000 consultas elegibles repartidas en grupos comparables. Tras ajustar diferencias de exposición, el asistente genera ocho compras adicionales conservadas. Cada una aporta 12 USD de contribución después de costes variables de producto y entrega. El beneficio incremental es 96 USD. Si servir y revisar las conversaciones cuesta 120 USD adicionales, el saldo es de −24 USD. El ejemplo es hipotético.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amazon/coste.html", anim_shell="on") }}
@@ -163,6 +157,8 @@ En comercio, supongamos 1.000 consultas elegibles repartidas en grupos comparabl
 Con diez compras adicionales se iguala el coste de 120 USD. Con quince, la contribución suma 180 USD y el saldo es +60 USD. El umbral depende del margen real y de las devoluciones. Si aumenta el coste de atender consultas difíciles o cae el margen por compra, hacen falta más compras conservadas. El cálculo debe incluir el coste de las consultas que no terminan en compra.
 
 La atribución exige controlar el efecto de promociones, disponibilidad y cambios de precio. Comparar usuarios que eligen usar el asistente con quienes nunca lo abren puede confundir interés previo con efecto de la herramienta. Una asignación aleatoria entre clientes elegibles y una ventana suficiente permiten estimar el efecto incremental. También conviene revisar quejas y errores de información.
+
+## Cuánto cuesta trasladar el trabajo a otra plataforma
 
 Para AWS, supongamos una carga de 10.000 trabajos aceptados al mes. La plataforma habitual cuesta 30.000 USD al mes, incluyendo capacidad y operación. La nueva cuesta 24.000 con el mismo volumen, calidad y latencia. El ahorro recurrente es 6.000 USD. Si migrar cuesta 30.000 USD una sola vez, el plazo simple de recuperación es cinco meses, sin descuento financiero.
 
@@ -177,8 +173,6 @@ Para la carga de AWS, el cálculo de recuperación puede ampliarse con un coste 
 La incertidumbre puede representarse con un rango de utilización y otro de coste por error. Un escenario prudente supone menos trabajos y más revisiones humanas. Otro mantiene el volumen y reduce los reintentos. Aplicar las mismas reglas a ambos escenarios permite encontrar qué variable domina el saldo. Si el resultado cambia con una pequeña variación, ampliar la muestra puede tener más valor que comprometer capacidad de inmediato.
 
 ## Gobierno y límites de la tesis
-
-Gobierno y límites de la tesis
 
 En comercio, los equipos de producto deben definir cuándo una respuesta es útil y cuándo corresponde pedir aclaraciones. El cliente conserva el control sobre la compra y sus condiciones. Los cambios de precio o de disponibilidad pueden invalidar una recomendación anterior. La evaluación debería registrar errores de catálogo y solicitudes de ayuda, además de compras y devoluciones.
 

@@ -37,6 +37,8 @@ The Falcon Complete documentation describes Charlotte AI assistance and analyst 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/recorrido.html", anim_shell="on") }}
 
+A priority recommendation can be checked against a specialist’s assessment. For a code change, verification continues through testing and after release.
+
 The contract also determines what counts as completing a case. Some clients need an explanation their own team can incorporate into a record; others have agreed a different communication process. If a proposal speeds up the summary but requires another person to rewrite it to meet the commitment, the initial saving is incomplete. The comparison must retain the same deliverable in both processes. It should also record requests returned for lack of context and the time spent resolving them, even when the first closure appeared satisfactory.
 
 The ability to define autonomy has consequences for the contract. One customer may allow the system to prepare a classification while reserving the decision for a person. Another may accept a different scope within agreed limits. Comparing their results without recording that difference would confuse the product’s effect with that of the commercial commitment. The owner should retain the configuration in force for each period and note when it changed. It also matters who reviews an exception and how long resolution takes. These records help explain why two teams handling the same volume have different costs.

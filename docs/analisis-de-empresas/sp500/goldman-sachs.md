@@ -46,6 +46,8 @@ Goldman Sachs describe el uso de asistentes y agentes en ingeniería y una herra
 
 {{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/recorrido.html", anim_shell="on") }}
 
+Un cambio de software puede fallar una prueba reproducible. Una síntesis de mercado puede ser fiel al documento y quedar desactualizada antes de que el equipo la utilice.
+
 La decisión de ampliar depende de si disminuye el coste del cambio aceptado sin deteriorar calidad y de si una respuesta de mercado puede verificarse con menos trabajo. La dirección explica cómo cambia la función del ingeniero, desde ejecutar especificaciones hacia orientar y supervisar. Esa descripción no publica cambios aceptados ni defectos por repositorio. La prueba económica que sigue usa supuestos propios. [Entrevista Goldman Sachs](https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs)
 
 ## Ingeniería guía la implementación

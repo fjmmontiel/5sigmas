@@ -31,6 +31,8 @@ Comparing subsidiaries requires recognising where each responsibility ends. GEIC
 
 {{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/recorrido.html", anim_shell="on") }}
 
+A policyholder’s call and a track inspection belong to separate businesses. Costs show up in places as different as a repeat call and a crew dispatch.
+
 ## Berkshire’s structure
 
 [The annual report explains](https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm) that subsidiaries operate autonomously while the parent allocates significant capital and evaluates performance. This structure allows each business to retain its own operating criteria. A single AI return figure would need to combine activities with different economic units. The reports reviewed do not provide that reconciliation.

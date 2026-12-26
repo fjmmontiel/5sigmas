@@ -48,6 +48,8 @@ La comparación entre filiales exige reconocer dónde termina cada responsabilid
 
 {{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/recorrido.html", anim_shell="on") }}
 
+La llamada de un asegurado y la inspección de una vía pertenecen a negocios distintos. Sus costes aparecen en lugares tan diferentes como la segunda llamada y la salida de una cuadrilla.
+
 ## La estructura de Berkshire
 
 [El informe anual explica](https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm) que las filiales operan con autonomía y que la matriz asigna capital significativo y evalúa sus resultados. Esta estructura permite que cada negocio mantenga sus propios criterios operativos. Una cifra única de retorno de IA necesitaría reunir actividades con unidades económicas distintas. Los informes consultados no ofrecen esa conciliación.

@@ -2,7 +2,7 @@
 title: 'Repsol and AI: from demand forecasting to an order decision'
 description: How Repsol applies forecasting and optimisation to shop orders, and what the evidence says about human intervention and economic impact.
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Repsol and AI: from demand forecasting to an order decision"
 video_date: 2026-12-21
@@ -22,7 +22,7 @@ The favourable hypothesis is that forecasting and human review jointly reduce st
 
 ## Other digital decisions came before the order
 
-**Company statement.** Repsol and the Barcelona Supercomputing Center date the start of their collaboration to 2007. Caleidoscopio applied computing to the formation of seismic images for exploration. The 2009 report identifies IBM, 3DGeo, Stanford and BSC as project partners. In its 2017 report Repsol describes the launch of Waylet for mobile payments at stations. These are different processes with different users and outcomes. [R10] [R12] [R13]
+**Company statement.** Repsol and the Barcelona Supercomputing Center date the start of their collaboration to 2007. Caleidoscopio applied computing to the formation of seismic images for exploration. The 2009 report identifies IBM, 3DGeo, Stanford and BSC as project partners. In its 2017 report Repsol describes the launch of Waylet for mobile payments at stations. These are different processes with different users and outcomes. [R10][R10], [R12][R12], [R13][R13]
 
 <figure>
   <img src="/assets/images/repsol/estacion.jpg" width="1280" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="A Repsol service station in Spain">
@@ -31,7 +31,7 @@ The favourable hypothesis is that forecasting and human review jointly reduce st
 
 A seismic image helps interpret the subsurface. A payment application records a commercial transaction. Neither precedent establishes that its code or data feed the suggested-order system. Their strategic importance is that they show a long relationship with technology and two kinds of capability developed in different businesses.
 
-**Company statement.** The 2025 management report dates the start of the Digital Programme to 2017. The ARiA page, updated in August 2026, dates the first wave to 2018–2022 and the second to 2023–2027. In 2023 the generative AI competence centre announcement described the second wave with a 2023–2025 horizon. The start of the programme and launch of its first wave are different milestones. The extended horizon changes the monitoring period. [R7] [R8] [R14]
+**Company statement.** The 2025 management report dates the start of the Digital Programme to 2017. The ARiA page, updated in August 2026, dates the first wave to 2018–2022 and the second to 2023–2027. In 2023 the generative AI competence centre announcement described the second wave with a 2023–2025 horizon. The start of the programme and launch of its first wave are different milestones. The extended horizon changes the monitoring period. [R7][R7], [R8][R8], [R14][R14]
 
 The programme includes initiatives that do not necessarily share technology, users or outcome measures. To evaluate suggested orders, it helps to follow the specific commercial decision. Programme scale can facilitate access to resources and knowledge, while the value of each application depends on its use and the costs it introduces.
 
@@ -41,7 +41,7 @@ The programme includes initiatives that do not necessarily share technology, use
 
 The distinction between forecasting and optimisation clarifies the work. A forecast estimates future demand using available information. An order proposal must also consider stock, supply conditions and operational constraints. The page does not detail all variables or the cost function used. We cannot establish what weight the system gives to availability, expiry or batch sizes.
 
-**Company statement.** Repsol reports around 1,000 items per station and orders two or three times a week. It describes about 900 forecasting models and another 900 optimisation models run each day, plus more than 100,000 product suggestions per month. The main text places the system in more than 800 participating stations. The frequently asked questions refer to more than 900 stations in July 2026. [R1] [R2]
+**Company statement.** Repsol reports around 1,000 items per station and orders two or three times a week. It describes about 900 forecasting models and another 900 optimisation models run each day, plus more than 100,000 product suggestions per month. The main text places the system in more than 800 participating stations. The frequently asked questions refer to more than 900 stations in July 2026. [R1][R1], [R2][R2]
 
 The coverage figures are compatible as thresholds, but the page provides no single count or explanation of whether they refer to the same date. The number of models is different from the number of stations. Product suggestions are different from complete orders or sales. A station can review several items in one order and an item can receive proposals in successive weeks.
 
@@ -87,7 +87,7 @@ The figure indicates that the programme has an economic measure within incentive
 
 **Company statement.** The 2025 management report records more than 1,300 digital initiatives since the programme began in 2017 and more than 75 generative initiatives after two years of the competence centre. It describes a multi-agent platform developed with Accenture, with 34 agents organised into three workflows. Examples include exploration tasks, industrial documentation and commercial support. [R7]
 
-Initiatives, agents and workflows are different units. Their numbers describe the reported scope of work but do not establish uniform adoption or savings per case. The February 2025 agreement with Accenture sought to accelerate adoption of generative and agentic AI. The subsequent report documents the platform. The public data examined cannot allocate the €557 million among its agents or calculate the cost of suggested orders. [R7] [R9]
+Initiatives, agents and workflows are different units. Their numbers describe the reported scope of work but do not establish uniform adoption or savings per case. The February 2025 agreement with Accenture sought to accelerate adoption of generative and agentic AI. The subsequent report documents the platform. The public data examined cannot allocate the €557 million among its agents or calculate the cost of suggested orders. [R7][R7], [R9][R9]
 
 **Our interpretation.** Reusing infrastructure may reduce the effort of introducing a tool. Cost still depends on integrating catalogues, maintaining data, supervising results and training teams. Staff time and product write-offs matter at a station. In a refinery, operating continuity and the prices of inputs and products dominate another part of the calculation. An aggregate figure cannot replace both evaluations.
 

@@ -49,8 +49,6 @@ On a high-volume line, even a small yield difference can matter when repeated fo
 
 ## From statistics to visual inspection
 
-From statistics to visual inspection
-
 Micron dates its initial use of simple statistical analysis for production improvement to 2014. It later added deep learning and industrial sensors, according to its account of joining the Global Lighthouse network. The Singapore fab plays an important role in NAND. Its results cannot automatically describe every plant or HBM manufacturing. [Micron · Global Lighthouse](https://www.micron.com/about/blog/company/partners/micron-joins-the-wef-global-lighthouse-network)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/micron/avisos.html", anim_shell="on") }}
@@ -60,6 +58,8 @@ The company describes wafer inspection as work combining images and classificati
 In its Singapore account, Micron attributed a 2% yield improvement to deep-learning optical defect detection. Singapore’s development agency repeats the result for the factory case. The publications do not specify here whether the change is relative or in percentage points, and provide no detailed series of wafers and costs. The 2% should retain the form in which it was reported. [Singapore EDB · Micron case](https://www.edb.gov.sg/en/business-insights/insights/singapores-wef-lighthouse-factories-how-theyre-shaping-the-future-of-manufacturing-in-southeast-asia.html)
 
 Other site results refer to different tools. The company reports a 22% reduction in scrap and product downgrades through the connected factory, and 50% less time to ramp products with process analytics. The percentages have different denominators. Adding them would produce a measure without an economic interpretation.
+
+## From the image to the cause of the defect
 
 In an illustrative investigation, a group of images may concentrate at one manufacturing stage. The team reviews wafer history and compares equivalent lots. If it confirms a deviation, it decides how to contain it and checks subsequent units. The journey should record false alarms and defects inspection missed. An alert without confirmed action has a different value from an avoided loss.
 
@@ -95,8 +95,6 @@ To support the industrial result, Micron would need to publish comparable cohort
 
 ## From sample to memory in volume
 
-From sample to memory in volume
-
 HBM is high-bandwidth memory arranged in layers. Its proximity to the processor and its connection allow data to move at high bandwidth. In AI workloads, memory can be a constraint when data does not arrive at the rate compute requires. Memory capacity and bandwidth describe different properties.
 
 In March 2026 Micron reported volume shipments of 36 GB, 12-high HBM4 designed for NVIDIA Vera Rubin. It stated bandwidth above 2.8 TB/s. It also announced samples of a 48 GB, 16-high version. A sample allows a customer to evaluate a configuration. Volume shipments establish a more advanced commercial stage for the 36 GB version. [Micron · HBM4](https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx)
@@ -120,8 +118,6 @@ For expansion planning, the owner can separate nominal capacity, qualified capac
 The memory specification defines capacity and transfer performance. A buyer also needs to understand temperature, power and compatibility constraints for the assembly. Platform validation can reveal limits absent from a component test. Commercial volume delivery requires coordination between the memory manufacturer and integration partners, including agreement on the conditions under which a lot is accepted.
 
 ## Prices, mix and capital
-
-Prices, mix and capital
 
 {{ include_html("snippets/analisis-de-empresas/sp500/micron/escala.html", anim_shell="on") }}
 
@@ -149,13 +145,13 @@ In the quarter, CMBU recorded &#36;20,909 million of revenue and CDBU &#36;20,89
 
 ## Two industrial economics tests
 
-Two industrial economics tests
-
 Suppose a line processes the equivalent of 100,000 units a month at an initial yield of 90%. It produces 90,000 conforming units. A hypothetical one-percentage-point improvement raises yield to 91% and adds 1,000 units. If each provides &#36;5 of incremental value after variable costs, the additional gross benefit is &#36;5,000.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/micron/coste.html", anim_shell="on") }}
 
 If the tool and review cost &#36;4,000 a month, the balance is +&#36;1,000. At a 0.6-point improvement, 600 extra units are worth &#36;3,000 and the balance is −&#36;1,000. Break-even is 800 units, or 0.8 percentage points. These are our assumptions, not Micron figures.
+
+## The value of an additional memory unit
 
 The value of an additional unit depends on whether it can be sold or avoids making another unit. When demand constrains the line, higher yield may reduce costs without raising sales. If missed defects cause later failures, the value of an apparently conforming unit can fall. The test should include those quality costs.
 
@@ -176,8 +172,6 @@ Both examples are simple calculations without discounting or statistical uncerta
 A line’s payback calculation should distinguish avoidable costs from fixed costs. If more units are recovered but the same equipment payments continue, cash savings can be smaller than the accounting benefit. If an expansion is avoided, value can appear later. Recording both consequences makes it possible to review the decision when demand changes.
 
 ## Governance and limits of the thesis
-
-Governance and limits of the thesis
 
 Inspection needs clear owners. Technicians review images and process engineers validate causes and changes. A model can degrade when products or capture equipment change. Retain reviewed samples, measure false alarms and missed defects, and define when to return to the previous inspection process.
 

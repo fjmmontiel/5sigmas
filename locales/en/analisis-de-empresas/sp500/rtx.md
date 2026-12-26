@@ -31,6 +31,8 @@ At GASCA, a Collins Aerospace and Singapore Airlines Engineering Company facilit
 
 {{ include_html("snippets/analisis-de-empresas/sp500/rtx/recorrido.html", anim_shell="on") }}
 
+A correctly diagnosed engine can remain grounded because one part is missing from the kit. Inspection and material preparation run on separate deadlines within the same visit.
+
 Both cases reduce documentation or checking work when they function as intended. Their economic units differ. The first concerns minutes and quality per accepted report. The second concerns time and discrepancies per verified kit. The company may recover staff capacity while customers benefit from more predictable preparation. Distribution depends on costs and contracts.
 
 Published results come from RTX. They identify actual applications and company-reported measures. To decide whether expansion pays, another facility needs its own baseline and evaluation under consistent quality criteria. An improvement observed in one setting can vary with work mix, staffing and operating conditions.

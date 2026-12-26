@@ -39,6 +39,8 @@ video_takeaways:
 
 {{ include_html("snippets/analisis-de-empresas/europa/unilever/recorrido.html", anim_shell="on") }}
 
+Una imagen reutilizada en dos mercados puede ahorrar una sesión fotográfica y exigir dos aprobaciones locales. Conviene seguir el activo hasta que se publica cada versión.
+
 ## Cómo se mide el negocio tras separar Helados
 
 **Hecho documentado.** En 2025 Unilever registró 50.503 millones de euros de facturación y 9.037 millones de resultado operativo en operaciones continuadas. El margen operativo fue del 17,9 %. El resultado operativo subyacente fue de 10.084 millones, el 20,0 % de las ventas. La diferencia de 1.047 millones corresponde a partidas no subyacentes según la conciliación del grupo. Estas medidas describen el conjunto del negocio y no permiten calcular el retorno de los gemelos. [Informe anual 2025, cuenta consolidada y conciliación del resultado operativo](https://www.unilever.com/files/unilever-annual-report-and-accounts-2025.pdf-Jaarverslagunilever#page=46).

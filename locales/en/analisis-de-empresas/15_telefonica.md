@@ -2,7 +2,7 @@
 title: "Telefónica: faster network design leaves the activation date open"
 description: "Fractal speeds up network project preparation at Vivo. What its figures measure and how to test the effect on cost and activation."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Telefónica: faster network design leaves the activation date open"
 video_date: 2026-12-21
@@ -14,7 +14,7 @@ video_date: 2026-12-21
 
 A Vivo team is preparing to connect a new mobile node in Brazil. It can take fiber along a short route that shares part of its path with another connection or examine a longer route that reduces the risk of a common cut. Before deciding, it needs to know what infrastructure exists, how much spare capacity remains and what construction each option requires. The technical project must reach the budget approver and the team that will check the route in the field.
 
-This is an illustrative case. Telefónica describes Fractal as a network capacity planning tool for Vivo, its Brazilian operator. In a table published in March 2025, technical project creation goes from 60 days to one week. A Vivo manager speaks of projects previously delivered in an average of 60 days and now in less than a week. Both references describe engineering work. The date when the node begins carrying traffic still depends on approval, permits, construction, equipment and testing. [T1] [T2]
+This is an illustrative case. Telefónica describes Fractal as a network capacity planning tool for Vivo, its Brazilian operator. In a table published in March 2025, technical project creation goes from 60 days to one week. A Vivo manager speaks of projects previously delivered in an average of 60 days and now in less than a week. Both references describe engineering work. The date when the node begins carrying traffic still depends on approval, permits, construction, equipment and testing. [T1][T1], [T2][T2]
 
 **Our interpretation.** The opportunity is to free engineering capacity and select routes that make use of available infrastructure. Earlier design delivery can advance activation when engineering is on the critical path. If civil works or permits dominate the schedule, the advantage may take the form of less preparation work without earlier service. Distinguishing the two outcomes requires dates and costs for each project.
 
@@ -60,7 +60,7 @@ The Telefónica table contains several rows. Technical project creation is liste
 | Qualification and solution for new sites | 2 hours | 15 minutes |
 | External network and Metro Ethernet project | 1 hour | 10 minutes |
 
-The table also reports a 70–90% efficiency gain in route convergence and 60% quicker budget approval. It does not explain the denominators or calculation methods for these percentages. It gives no project count, observation dates or distribution. Vivo's testimony uses an average of 60 days and less than one week for delivery. Each source's wording should be retained, and the rows should be read separately. [T1] [T2]
+The table also reports a 70–90% efficiency gain in route convergence and 60% quicker budget approval. It does not explain the denominators or calculation methods for these percentages. It gives no project count, observation dates or distribution. Vivo's testimony uses an average of 60 days and less than one week for delivery. Each source's wording should be retained, and the rows should be read separately. [T1][T1], [T2][T2]
 
 A calendar week may include days without engineering activity. The source does not specify whether the original days are calendar or working days or whether the clock includes waiting. An exact percentage reduction in working hours cannot be derived from this comparison. It is also unknown whether the earlier and later projects were equivalent in size, complexity or infrastructure availability.
 
@@ -86,7 +86,7 @@ Telefónica places Fractal within Autonomous Network Journey, its autonomous net
 
 TM Forum defines autonomy levels for specific network scenarios. Its methodology includes structured evaluation and it offers a service to validate that evaluation. The level describes capabilities in a bounded scenario. The case count does not reveal what proportion of group traffic, projects or interventions operates at that level. Nor does it measure financial savings. [T4]
 
-The 2025 technical publication attributes level 4 to Vivo in transmission network creation and planning. The 2026 note includes Fractal II with a different description of scope. Both names and dates matter. The documentation reviewed does not support automatically applying the 2025 table's timings to every Fractal II project or establish independent validation of those timings. [T1] [T3]
+The 2025 technical publication attributes level 4 to Vivo in transmission network creation and planning. The 2026 note includes Fractal II with a different description of scope. Both names and dates matter. The documentation reviewed does not support automatically applying the 2025 table's timings to every Fractal II project or establish independent validation of those timings. [T1][T1], [T3][T3]
 
 A network can automate project generation while retaining human approval when physical or commercial constraints arise. To assess actual scope, it would help to know how many requests meet input requirements, how many produce a usable proposal and how many need review. Counting only cases that pass through the automatic flow leaves out work on exceptions.
 
@@ -110,7 +110,7 @@ In Spain, Smart CapEx FTTH uses design rules and historical costs of deployments
 
 NetCheck, also described by Telefónica, automates IP network checks before and after interventions. Its unit of work is a check associated with a change. A favorable outcome would detect discrepancies in time and reduce review work without increasing subsequent incidents. The time for a check cannot be added to Fractal's design days. [T6]
 
-The 2017 announcement on developing intelligent networks with Juniper and the ANJ program provide background to the automation strategy. Monitoring capabilities, change testing and capacity planning belong to different stages. Establishing their joint contribution would require following specific interventions and knowing which tools participated in each. [T3] [T11]
+The 2017 announcement on developing intelligent networks with Juniper and the ANJ program provide background to the automation strategy. Monitoring capabilities, change testing and capacity planning belong to different stages. Establishing their joint contribution would require following specific interventions and knowing which tools participated in each. [T3][T3], [T11][T11]
 
 **A separate commercial business.** In September 2026 Telefónica Tech reported that Bizum had launched a generative assistant on its website and WhatsApp Business. It uses Bizum documentation and an API of bank contacts to direct queries that are the responsibility of financial institutions. The release reports 90% response accuracy and 30% fewer contact requests by email. It does not publish the evaluation sample or the change in total contacts to banks. [T10]
 

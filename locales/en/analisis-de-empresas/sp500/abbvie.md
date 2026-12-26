@@ -29,6 +29,8 @@ AbbVie describes a visual assistant for manual assembly and a predictive use of 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/abbvie/recorrido.html", anim_shell="on") }}
 
+A maintenance signal may change the next shift. A warning about an assembly step needs to arrive before the operator moves on.
+
 Expansion requires comparing complete work under equivalent conditions. An early alert may prevent rework and also interrupt a correct operation. A maintenance recommendation may shift a stop without reducing total downtime. Management needs to know which intervention occurred and what followed. Published figures describe applications and the reach of some data. The economic test here uses its own assumptions and keeps quality requirements as an independent condition.
 
 ## Maintenance with earlier information

@@ -5,7 +5,7 @@ description: "How Costco uses demand signals to plan daily bakery production and
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -36,6 +36,8 @@ Costco’s structure adds a particular consideration. Members pay a fee and expe
 A store may experiment with range and planning at the same time. If the period also includes changes in opening hours or promotions, a before-and-after comparison combines their effects. A trial across comparable groups can keep a record of these interventions. Where they cannot be separated, the economic conclusion should refer to the combined changes and acknowledge uncertainty.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/costco/recorrido.html", anim_shell="on") }}
+
+A search without a purchase may reflect the ranking of results or a sold-out batch. Hourly inventory helps distinguish the two explanations.
 
 ## The bakery baseline
 

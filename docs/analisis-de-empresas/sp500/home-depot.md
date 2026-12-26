@@ -4,7 +4,7 @@ seo_title: The Home Depot · Cómo aplica la IA
 description: "Cómo usa The Home Depot la IA para priorizar la reposición de productos y ayudar a los clientes a encontrar lo que buscan en tienda."
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: home-depot-video.mp4
@@ -47,6 +47,8 @@ Un cliente busca un artículo en una tienda de Home Depot. La ficha de inventari
 Otro cliente selecciona su tienda en el canal digital. Magic Apron puede responder preguntas de proyecto, comprobar disponibilidad y ubicar un artículo. El comprador puede dirigirse al pasillo o pedir ayuda. Home Depot comunicó en agosto de 2026 funciones locales en más de 2.000 tiendas estadounidenses. La cifra mide cobertura de funciones y no conversiones. [Home Depot · Magic Apron](https://ir.homedepot.com/news-releases/2026/08-27-2026-130112388)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/home-depot/recorrido.html", anim_shell="on") }}
+
+Una recomendación de pasillo solo ayuda si el artículo está en el lugar indicado cuando llega el comprador. La última reposición permite contrastar la respuesta con lo que encontró en la tienda.
 
 Los procesos se encuentran en el estante. Una indicación digital útil depende de que el producto esté donde el cliente espera. La reposición puede mejorar esa disponibilidad y una consulta puede ayudar a encontrarla. Medir ambas contribuciones exige distinguir tareas de personal y sesiones de compra. Una venta observada puede haber ocurrido igualmente con el procedimiento habitual.
 

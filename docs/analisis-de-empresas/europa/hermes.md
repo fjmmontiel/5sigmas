@@ -76,6 +76,8 @@ El trabajo de control combina cobertura y profundidad. Revisar más operaciones 
 
 Un control basado en reglas existentes ofrece un comparador relevante. Si el mismo equipo cambia a la vez las reglas, las fuentes de datos y el procedimiento de revisión, la diferencia observada puede proceder de cualquiera de esos cambios. Una prueba de la aportación adicional de IA necesita mantener comparables las obligaciones de control y la información disponible. Una evaluación del programa completo puede incluir la reorganización, con sus costes de implantación y formación.
 
+Para evaluar la selección de Hermès usaría dos referencias metodológicas. Las [normas del IIA](https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9.pdf#page=66) sitúan el riesgo en la planificación de auditoría. La [norma de muestreo del PCAOB](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315) ayuda a precisar qué población representa una muestra. Aplicaría la segunda idea reservando una parte de la revisión para operaciones sin alerta, elegidas al azar dentro de cada tipo de tienda. Así se podría estimar qué queda fuera del filtro.
+
 ## La señalización no cierra una incidencia
 
 Hermès describe soluciones de IA para automatizar más la detección de transacciones fuera de procedimiento y facilitar la preparación de auditorías. El documento no publica tasas de confirmación, falsos positivos ni casos cerrados. [Hermès, documento universal 2025, p. 191](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf#page=193)
@@ -120,6 +122,8 @@ El coste adicional es de 3.500 euros. Doce incidencias adicionales con una pérd
 La tasa de confirmación permanece en el 20 % en ambos grupos. El sistema asistido aumenta el número de revisiones y el número de incidencias identificadas. La igualdad de tasas no demuestra que las dos políticas tengan la misma cobertura. Tampoco establece cuántas incidencias quedaron sin detectar. Una muestra independiente de operaciones no revisadas puede ayudar a estimar ese riesgo bajo un diseño aprobado por los responsables de control.
 
 La comparación necesita un periodo suficiente para observar correcciones posteriores. Una alerta confirmada tarde puede tener menos valor que una identificada cuando aún es posible corregir la operación. El tiempo hasta resolución debe empezar y terminar en puntos definidos. Si una revisión requiere documentación de otra unidad, ese trabajo pertenece al coste completo. Las revisiones repetidas deben asociarse a una incidencia para evitar contar varias veces el mismo resultado.
+
+## El coste de investigar una operación
 
 El valor de una pérdida evitada es contrafactual. El equipo puede documentar la acción tomada y estimar qué habría ocurrido bajo el proceso habitual. La estimación debe considerar otros controles existentes y la posibilidad de recuperación posterior. Un importe de operación no equivale automáticamente a una pérdida. Para casos con incertidumbre, conviene presentar un rango de beneficio y mostrar si la decisión de ampliar cambia dentro de ese rango.
 
@@ -170,6 +174,8 @@ Veinte retrasos menos aportan 1.600 euros de ahorro bruto. Tras el coste del sis
 Una comparación real debe considerar los envíos puntuales que requirieron trabajo adicional para llegar a tiempo. Si la asistencia reduce retrasos mediante transportes urgentes más caros, esos gastos modifican la cuenta. También importa la calidad de la entrega. Un envío que llega a tiempo con información incorrecta puede requerir una corrección posterior. El seguimiento debe incluir ese trabajo y evitar contar la misma incidencia como retraso y corrección sin distinguir sus costes.
 
 Para aislar la aportación del sistema, se pueden comparar rutas y periodos con cargas, productos y condiciones similares. Un despliegue escalonado ofrece una referencia si se documentan diferencias de capacidad y cambios simultáneos de organización. La estacionalidad puede cambiar tanto el número de envíos como la mezcla de destinos. Comparar promedios sin ajustar esas diferencias puede atribuir a la herramienta una mejora que procede de un periodo más favorable.
+
+## El coste que queda después del envío
 
 El beneficio monetario de una entrega a tiempo requiere prudencia. Parte de las ventas puede recuperarse después y una tienda puede ofrecer otra pieza. Una estimación de ventas perdidas necesita información sobre demanda, sustitución y disponibilidad. El ejemplo utiliza costes evitables de retraso para mantener una base identificable. Si se añaden márgenes comerciales, conviene evitar duplicar costes o beneficios ya incluidos en la valoración de incidencias.
 

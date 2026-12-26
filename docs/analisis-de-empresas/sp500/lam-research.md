@@ -70,6 +70,8 @@ Una señal estadística puede indicar que el comportamiento de una cámara se ap
 
 La alternativa incluye umbrales fijos, inspecciones programadas y experiencia de los ingenieros. Su coste depende de la frecuencia de revisión y de los fallos que escapan a la rutina. Un modelo puede aportar información entre revisiones, aunque cada alerta requiere atención. Una alerta falsa consume tiempo y una alerta omitida puede prolongar una desviación. Para valorar el sistema hacen falta ambas tasas y el coste asociado a cada tipo de decisión.
 
+## Cuándo son comparables dos equipos
+
 La cobertura de flota permite comparar equipos, pero una comparación exige condiciones equivalentes. Dos cámaras de la misma familia pueden tener distintas cargas, edades o historiales de servicio. Un gráfico que agrupa ambas sin contexto puede confundir diferencias normales con deterioro. Conviene registrar qué variables definen cada grupo y revisar cambios cuando se introduce una nueva generación de producto. El rendimiento observado en una familia requiere nueva comprobación antes de extenderse a otra.
 
 Los gráficos de control dependen de la estabilidad de su referencia. Una fábrica puede introducir cambios de materiales o condiciones que alteren la distribución de señales. Si la referencia se actualiza sin revisión, una desviación persistente podría incorporarse al patrón normal. Si nunca se actualiza, los cambios legítimos pueden generar alertas repetidas. La gestión requiere documentar las condiciones de referencia y validar las actualizaciones con ingenieros responsables del proceso.
@@ -136,6 +138,8 @@ Una fábrica puede tener límites aguas abajo que impidan aprovechar todas las h
 
 Los ingresos por repuestos pueden crecer mientras disminuye la necesidad de sustituciones innecesarias por cámara. Una base instalada mayor o más horas de uso puede compensar esa reducción. Para identificar el efecto del diagnóstico habría que comparar piezas por incidente equivalente y separar cambios en el número de equipos. Las cuentas agregadas ayudan a describir la dimensión de soporte, aunque carecen del detalle por tipo de intervención necesario para medir ese efecto.
 
+La [memoria fiscal de 2025 de Lam](https://www.sec.gov/Archives/edgar/data/707549/000070754925000075/lrcx-20250629.htm) y el [informe del trimestre cerrado en diciembre de 2025](https://www.sec.gov/Archives/edgar/data/707549/000070754926000009/lrcx-20251228.htm) permiten seguir el negocio de soporte en dos ventanas distintas. Para estudiar una intervención concreta pediría la identificación de la cámara y el historial de servicio. Una sustitución puede generar ingresos de repuestos para Lam al mismo tiempo que reduce las horas productivas del cliente durante ese trimestre.
+
 ## Cómo medir el valor recuperado
 
 Una prueba de diagnóstico puede comparar familias de cámaras equivalentes con el seguimiento habitual y con EI-DA easy añadido. Registrar el tiempo desde la primera señal hasta una decisión validada, las sustituciones evitables y las desviaciones no detectadas. Un ingeniero independiente puede revisar una muestra de decisiones para clasificar si la intervención era necesaria. Conviene comparar periodos con cargas similares y registrar cambios de proceso que alteren el patrón de señales.
@@ -145,6 +149,8 @@ Supongamos 100 investigaciones al mes. Si cada una ahorra 20 minutos netos de in
 {{ include_html("snippets/analisis-de-empresas/sp500/lam-research/coste.html", anim_shell="on") }}
 
 El umbral de esa prueba es 16 minutos netos por investigación. La fórmula divide el coste de 2.400 USD por 100 investigaciones y por 90 USD/h, y convierte el resultado a minutos. Si aparecen sustituciones innecesarias, su coste se añade por separado cuando no esté incluido en la revisión. El número de alertas debe mantenerse vinculado a investigaciones reales. Una misma incidencia con varias señales puede inflar el volumen aparente y reducir el valor por alerta.
+
+## El coste de una intervención con Dextro
 
 Para Dextro, una prueba comparable seguiría intervenciones completas con y sin asistencia. Supongamos 40 intervenciones mensuales que recuperan media hora cada una y valor de capacidad de 200 USD por hora. El valor bruto sería 4.000 USD. Con coste incremental de 3.000 USD quedan 1.000 USD. Si solo se recuperan 20 minutos por intervención, el valor cae a unos 2.667 USD y el saldo a −333 USD. Ninguna cifra procede del caso de Lam.
 

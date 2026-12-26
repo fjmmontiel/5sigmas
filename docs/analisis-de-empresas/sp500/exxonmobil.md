@@ -4,7 +4,7 @@ seo_title: ExxonMobil · Cómo aplica la IA
 description: Ajustar la perforación en aguas profundas · Diagnosticar condiciones de refino
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: exxonmobil-video.mp4
@@ -49,6 +49,8 @@ ExxonMobil describe un sistema de asistencia utilizado en Guyana y herramientas 
 La lectura de una cifra de días exige conocer el calendario que se tomó como referencia. Un proyecto puede terminar antes por cambios en el alcance, disponibilidad de personal o circunstancias externas. El responsable necesita conservar el plan aprobado y las revisiones posteriores. Si la previsión se modificó a mitad del periodo, conviene mostrar ambas referencias. Una comparación económica puede distinguir el coste de días efectivos del valor de anticipar una entrega. Son efectos diferentes y requieren información distinta para su valoración. El informe debe identificar qué partidas pueden cambiar cuando se recupera tiempo y cuáles permanecen comprometidas.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/exxonmobil/recorrido.html", anim_shell="on") }}
+
+En perforación interesa cuándo cambió el ajuste del equipo. En una refinería, el diagnóstico puede llegar a tiempo y tener que esperar a la siguiente ventana de intervención.
 
 ## El punto de partida digital
 

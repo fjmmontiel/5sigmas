@@ -2,7 +2,7 @@
 title: "Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?"
 description: "Una reserva y un cambio de vuelo permiten seguir qué sistemas usa Amadeus y qué ingresos pueden atribuirse a cada capa."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?"
 video_date: 2026-12-21
@@ -44,7 +44,7 @@ La hipótesis favorable es que las integraciones permitan completar más cambios
 
 Amadeus nació como sistema global de distribución, o GDS, creado en 1987 por Air France, Iberia, Lufthansa y SAS. La plataforma comenzó a operar en 1992. En 2000 British Airways y Qantas contrataron Altéa, que amplió la presencia de Amadeus en los sistemas de servicio al pasajero. El folleto de salida a bolsa explica que el proveedor de viajes pagaba por las reservas de distribución y que parte de la tarifa podía financiar incentivos a las agencias. En Altéa figuraban tarifas por pasajero embarcado. Son antecedentes de dos modelos económicos que siguen siendo útiles para leer las cuentas. [A2]
 
-En distribución, una agencia busca una oferta y puede crear una reserva a través de la plataforma. La aerolínea suministra el contenido y puede mantener su propio sistema de inventario y servicio. En Air IT, Amadeus proporciona software que las aerolíneas usan para operaciones como reservas, inventario y atención al pasajero. Altéa y Navitaire New Skies cubren aerolíneas distintas. Un mismo viaje puede pasar por distribución y por el sistema de la aerolínea, o usar solo una de esas capas de Amadeus. [A3] [A4]
+En distribución, una agencia busca una oferta y puede crear una reserva a través de la plataforma. La aerolínea suministra el contenido y puede mantener su propio sistema de inventario y servicio. En Air IT, Amadeus proporciona software que las aerolíneas usan para operaciones como reservas, inventario y atención al pasajero. Altéa y Navitaire New Skies cubren aerolíneas distintas. Un mismo viaje puede pasar por distribución y por el sistema de la aerolínea, o usar solo una de esas capas de Amadeus. [A3][A3], [A4][A4]
 
 <figure>
   <img src="/assets/images/amadeus/herre.jpg" width="1440" height="2025" style="width:100%;max-width:440px;height:auto" loading="lazy" decoding="async" alt="Edificio Herre en Madrid">
@@ -57,7 +57,7 @@ La diferencia cambia también la pregunta sobre el cobro. La distribución puede
 
 ## Lo que muestran las cuentas
 
-La gestión de 2025 y la de los nueve primeros meses de 2026 publican ingresos y unidades de ambas líneas. La tabla reúne euros corrientes y volúmenes del mismo periodo. Los cocientes son cálculos propios a partir de las cifras publicadas. [A3] [A4]
+La gestión de 2025 y la de los nueve primeros meses de 2026 publican ingresos y unidades de ambas líneas. La tabla reúne euros corrientes y volúmenes del mismo periodo. Los cocientes son cálculos propios a partir de las cifras publicadas. [A3][A3], [A4][A4]
 
 | Periodo y línea | Ingresos, M€ | Unidades, millones | Cociente aproximado |
 |---|---:|---:|---:|
@@ -66,7 +66,7 @@ La gestión de 2025 y la de los nueve primeros meses de 2026 publican ingresos y
 | 9M26 · Distribución aérea | 2.391,5 | 359,2 reservas | 6,66 €/reserva |
 | 9M26 · Air IT Solutions | 1.852,0 | 1.708,8 pasajeros embarcados | 1,08 €/pasajero |
 
-El cociente de distribución divide ingresos del segmento entre reservas aéreas de agencia. El de Air IT divide ingresos entre pasajeros embarcados cubiertos por los módulos de reserva e inventario de Altéa o Navitaire New Skies. Ambos sirven para seguir la relación agregada entre facturación y actividad. Air IT incluye además soluciones de aeropuerto y servicios profesionales. En distribución hay ingresos de software para agencias y otras líneas que no dependen directamente del número de reservas. Ningún cociente revela cuánto paga una aerolínea por un cambio concreto ni cuánto conserva Amadeus después de costes. [A3] [A4]
+El cociente de distribución divide ingresos del segmento entre reservas aéreas de agencia. El de Air IT divide ingresos entre pasajeros embarcados cubiertos por los módulos de reserva e inventario de Altéa o Navitaire New Skies. Ambos sirven para seguir la relación agregada entre facturación y actividad. Air IT incluye además soluciones de aeropuerto y servicios profesionales. En distribución hay ingresos de software para agencias y otras líneas que no dependen directamente del número de reservas. Ningún cociente revela cuánto paga una aerolínea por un cambio concreto ni cuánto conserva Amadeus después de costes. [A3][A3], [A4][A4]
 
 En 2025 la distribución creció un 5,9 % en euros y un 8,0 % a tipo de cambio constante. Las reservas subieron un 2,8 % y el ingreso por reserva un 5,0 % a tipo constante. La compañía atribuye buena parte de la mejora unitaria a renegociaciones, acuerdos nuevos e inflación. En Air IT los ingresos crecieron un 6,4 % en euros y un 8,7 % a tipo constante. Los pasajeros aumentaron un 3,8 % y el ingreso por pasajero un 4,7 % a tipo constante. La venta de soluciones adicionales, Nevio y servicios de aeropuerto y profesionales contribuyeron a esa evolución. [A3]
 
@@ -78,7 +78,7 @@ Los porcentajes a tipo constante usan el criterio de conversión de la compañí
 
 ## El chat encuentra una oferta y alguien debe emitir
 
-SkyLink permite buscar y gestionar viajes desde Teams y Slack. Amadeus anunció su adquisición en febrero de 2026. En el caso publicado sobre McKinsey, SkyLink sitúa el piloto en octubre de 2024 y el lanzamiento formal norteamericano en abril de 2025. El proveedor declara más de 30.000 reservas completadas, 99 segundos de tiempo medio de reserva y un 96 % de satisfacción. BCD Travel incluye SkyLink en su catálogo para búsqueda, reserva y cambios. [A5] [A6]
+SkyLink permite buscar y gestionar viajes desde Teams y Slack. Amadeus anunció su adquisición en febrero de 2026. En el caso publicado sobre McKinsey, SkyLink sitúa el piloto en octubre de 2024 y el lanzamiento formal norteamericano en abril de 2025. El proveedor declara más de 30.000 reservas completadas, 99 segundos de tiempo medio de reserva y un 96 % de satisfacción. BCD Travel incluye SkyLink en su catálogo para búsqueda, reserva y cambios. [A5][A5], [A6][A6]
 
 La ficha de BCD confirma la oferta comercial. El caso de SkyLink describe la integración de contenido de agencia mediante Sabre y la incorporación de contenido Amadeus para Europa. Cuando la automatización no puede completar el trabajo, Amex GBT presta asistencia según el relato del proveedor. La publicación no desglosa las 30.000 reservas por GDS ni indica qué parte pasó por Amadeus. Tampoco ofrece un periodo completo de medición ni el método de cálculo de satisfacción. El tiempo medio no muestra cuánto tarda resolver una excepción. [A6]
 
@@ -88,7 +88,7 @@ El caso de McKinsey identifica a Sabre como vía de contenido de agencia y a Ame
 
 {{ include_html("snippets/analisis-de-empresas/amadeus/avisos.html", anim_shell="on") }}
 
-¿Cuánto pagó Amadeus por SkyLink? Los 58,8 M€ de flujos de adquisiciones de los nueve primeros meses de 2026 se atribuyen principalmente a SkyLink. Ese total no permite aislar el precio de compra. Las cuentas tampoco desglosan los ingresos y el margen necesarios para calcular el retorno. Sí podemos seguir el recorrido de una reserva. [A5] [A4]
+¿Cuánto pagó Amadeus por SkyLink? Los 58,8 M€ de flujos de adquisiciones de los nueve primeros meses de 2026 se atribuyen principalmente a SkyLink. Ese total no permite aislar el precio de compra. Las cuentas tampoco desglosan los ingresos y el margen necesarios para calcular el retorno. Sí podemos seguir el recorrido de una reserva. [A5][A5], [A4][A4]
 
 {{ include_html("snippets/analisis-de-empresas/amadeus/reserva-chat.html", anim_shell="on") }}
 
@@ -116,7 +116,7 @@ La decisión de producto tiene costes. Integrar reglas y datos de cada aerolíne
 
 Los incentivos de los participantes también importan. La guía de Lufthansa Group establece cargos de distribución para determinados billetes y contempla excepciones según canal y acuerdos NDC. El cargo pertenece a la política comercial de la aerolínea. Puede modificar el coste de la ruta para un comprador, pero no equivale automáticamente a ingreso de Amadeus. La comparación debe considerar las condiciones vigentes del billete y del acuerdo. [A11]
 
-El patrón aparece también en hoteles. Amadeus anunció en junio una oferta de comercio para clientes de su sistema central de reservas, iHotelier o GDS. Google describió en agosto el inicio de reservas hoteleras en AI Mode en inglés en Estados Unidos con socios identificados. El hotel o la plataforma actúa como comerciante y atiende al cliente, mientras Google menciona Google Pay. La lista no identifica a Amadeus. La infraestructura de cada socio y la remuneración correspondiente siguen sin conocerse. [A12] [A13]
+El patrón aparece también en hoteles. Amadeus anunció en junio una oferta de comercio para clientes de su sistema central de reservas, iHotelier o GDS. Google describió en agosto el inicio de reservas hoteleras en AI Mode en inglés en Estados Unidos con socios identificados. El hotel o la plataforma actúa como comerciante y atiende al cliente, mientras Google menciona Google Pay. La lista no identifica a Amadeus. La infraestructura de cada socio y la remuneración correspondiente siguen sin conocerse. [A12][A12], [A13][A13]
 
 ## Del cambio solicitado al billete reemitido
 

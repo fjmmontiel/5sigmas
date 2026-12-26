@@ -66,8 +66,6 @@ En una línea de alto volumen, incluso una diferencia pequeña en rendimiento pu
 
 ## De la estadística a la inspección con visión
 
-De la estadística a la inspección con visión
-
 Micron sitúa en 2014 el uso inicial de análisis estadístico sencillo para mejorar procesos de producción. Después incorporó técnicas de aprendizaje profundo y sensores industriales, según su relato de entrada en la red Global Lighthouse. La fábrica de Singapur tiene un papel importante en NAND. Sus resultados no describen automáticamente todas las plantas ni la fabricación de HBM. [Micron · Global Lighthouse](https://www.micron.com/about/blog/company/partners/micron-joins-the-wef-global-lighthouse-network)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/micron/avisos.html", anim_shell="on") }}
@@ -77,6 +75,8 @@ La empresa describe la inspección de obleas como un trabajo que combina imágen
 En la presentación de Singapur, Micron atribuyó a la detección óptica con aprendizaje profundo una mejora del 2 % en rendimiento. La agencia de desarrollo de Singapur reproduce el resultado para el caso de la planta. Las publicaciones no especifican aquí si el cambio es relativo o en puntos porcentuales, ni ofrecen una serie detallada de obleas y costes. Conviene conservar el 2 % tal como se comunica. [Singapore EDB · Micron case](https://www.edb.gov.sg/en/business-insights/insights/singapores-wef-lighthouse-factories-how-theyre-shaping-the-future-of-manufacturing-in-southeast-asia.html)
 
 Otros resultados del centro se refieren a herramientas distintas. La empresa informa de reducción del 22 % en desperdicio y degradación de producto mediante la fábrica conectada, y de 50 % menos tiempo de escalado de productos con análisis de proceso. Los porcentajes tienen denominadores distintos. Sumarlos produciría una medida sin interpretación económica.
+
+## De la imagen al origen del defecto
 
 En una investigación de ejemplo, un grupo de imágenes puede concentrarse en una etapa de fabricación. El equipo revisa el historial de las obleas y compara lotes equivalentes. Si confirma una desviación, decide cómo contenerla y verifica las unidades posteriores. El recorrido debe registrar falsas alarmas y defectos que la inspección omitió. Una alerta sin acción confirmada tiene un valor diferente de una pérdida evitada.
 
@@ -112,8 +112,6 @@ Para sostener el resultado industrial, Micron tendría que publicar cohortes com
 
 ## De la muestra a la memoria en volumen
 
-De la muestra a la memoria en volumen
-
 HBM es memoria de alto ancho de banda organizada en capas. Su proximidad al procesador y su conexión permiten mover datos con un ancho de banda elevado. En cargas de IA, la memoria puede limitar el trabajo cuando los datos no llegan al ritmo que requiere el cómputo. La cantidad de memoria y su ancho de banda describen propiedades distintas.
 
 En marzo de 2026 Micron comunicó envíos en volumen de HBM4 de 36 GB y 12 capas diseñada para NVIDIA Vera Rubin. Declaró ancho de banda superior a 2,8 TB/s. También anunció muestras de 48 GB y 16 capas. Una muestra permite al cliente evaluar una configuración. Los envíos en volumen acreditan una etapa comercial más avanzada para la versión de 36 GB. [Micron · HBM4](https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx)
@@ -137,8 +135,6 @@ Para planificar una ampliación, el responsable puede separar capacidad nominal,
 La especificación de memoria define capacidad y rendimiento de transferencia. El comprador también necesita conocer restricciones de temperatura, energía y compatibilidad del conjunto. La validación de una plataforma puede revelar límites que no aparecen en una prueba de componente. La entrega de un volumen comercial requiere coordinación entre el fabricante de memoria y los socios de integración.
 
 ## Precios, mezcla y capital
-
-Precios, mezcla y capital
 
 {{ include_html("snippets/analisis-de-empresas/sp500/micron/escala.html", anim_shell="on") }}
 
@@ -166,13 +162,13 @@ En el trimestre, CMBU registró 20.909 millones de USD de ingresos y CDBU 20.892
 
 ## Dos pruebas de economía industrial
 
-Dos pruebas de economía industrial
-
 Supongamos una línea que procesa el equivalente a 100.000 unidades al mes con rendimiento inicial del 90 %. Produce 90.000 unidades conformes. Una mejora hipotética de un punto porcentual eleva el rendimiento al 91 % y añade 1.000 unidades. Si cada una aporta 5 USD de valor incremental después de costes variables, el beneficio bruto adicional es de 5.000 USD.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/micron/coste.html", anim_shell="on") }}
 
 Si la herramienta y la revisión cuestan 4.000 USD al mes, el saldo es +1.000 USD. Con una mejora de 0,6 puntos, se obtienen 600 unidades adicionales, valoradas en 3.000 USD, y el saldo es −1.000 USD. El umbral es 800 unidades, equivalente a 0,8 puntos porcentuales. Son supuestos propios y no cifras de Micron.
+
+## Cuánto vale una unidad adicional de memoria
 
 El valor de una unidad adicional depende de si se puede vender o si evita fabricar otra unidad. Cuando la línea está limitada por demanda, más rendimiento puede reducir costes sin aumentar ventas. Si los defectos omitidos generan fallos posteriores, el valor de una unidad aparentemente conforme puede caer. La prueba debe incluir esos costes de calidad.
 
@@ -193,8 +189,6 @@ Ambos ejemplos son cálculos simples sin descuento ni incertidumbre estadística
 El cálculo de recuperación de una línea debe distinguir costes evitables y costes fijos. Si se recuperan unidades pero sigue pagándose el mismo equipo, el ahorro de caja puede ser menor que el beneficio contable. Si se evita una ampliación, el valor puede aparecer más adelante. Registrar ambas consecuencias permite revisar la decisión cuando cambia la demanda.
 
 ## Gobierno y límites de la tesis
-
-Gobierno y límites de la tesis
 
 La inspección necesita responsables claros. Los técnicos revisan imágenes y los ingenieros de proceso validan causas y cambios. Un modelo puede degradarse cuando cambia el producto o el equipo de captura. Conviene conservar muestras revisadas, medir falsas alarmas y defectos omitidos y definir cuándo volver a la inspección anterior.
 

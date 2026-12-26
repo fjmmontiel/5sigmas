@@ -29,6 +29,8 @@ Morgan Stanley describes Debrief for Wealth Management and AskResearchGPT for st
 
 {{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/recorrido.html", anim_shell="on") }}
 
+An adviser can confirm an action item with the client who attended the meeting. Verifying a market conclusion requires going back to the underlying document.
+
 The business decision is whether to expand use when total work falls and quality holds. One adviser quoted by the bank estimated about thirty minutes per meeting. This is an individual account, without a time distribution or comparison sample. It suggests a capacity hypothesis that needs measurement. Access to a tool also differs from frequent use or accounting savings. A firmwide estimate would need the number of eligible meetings and observed time after review.
 
 ## Debrief prepares the follow-up
