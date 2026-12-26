@@ -29,6 +29,8 @@ Caterpillar describes Helios as a shared data platform and reports using models 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/recorrido.html", anim_shell="on") }}
 
+If the same machine appears twice in inventory, a forecast can count two service needs. Checking equipment identity is part of planning.
+
 The business decision is whether to expand validation when full cost per useful record falls and significant errors remain controlled. For scheduling, the test should follow plan fulfilment alongside forecast error. Better data can benefit several uses. Attribution requires identifying which records were reused and which decisions changed. [Helios](https://www.caterpillar.com/en/news/caterpillarNews/2025/digital-data-journey.html) · [NVIDIA collaboration](https://www.caterpillar.com/en/news/corporate-press-releases/h/cat-nvidia-collab.html)
 
 ## Helios organises data for reuse

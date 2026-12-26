@@ -4,7 +4,7 @@ seo_title: "Santander AI strategy: Gravity and banking operations"
 description: "How Santander uses AI in banking, where Gravity fits in, and what the bank includes in the value reported for Data & AI."
 lang: en
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video_date: 2026-12-04
 video_takeaways:
   - "The system fills CRM fields from customer calls."
@@ -22,7 +22,7 @@ This example is hypothetical. In June 2026 Santander said it used AI in card-fra
 
 **Our interpretation.** The case raises the question of what work is removed and what risk remains. An economic test must follow equivalent cases to resolution, count subsequent reviews and check losses. Figures for one Brazilian operation do not measure the return on AI across the group.
 
-Santander also offers an aggregate measure. In 9M26 it attributed €194m of accumulated value to Data & AI and maintains a target above €1,000m in annual run-rate in 2028 against the 2025 baseline. Value combines incremental revenue, savings and lower loan-loss provisions. Assessing progress requires knowing each case's contribution, which costs are deducted and how double counting is avoided. [S2] [S3]
+Santander also offers an aggregate measure. In 9M26 it attributed €194m of accumulated value to Data & AI and maintains a target above €1,000m in annual run-rate in 2028 against the 2025 baseline. Value combines incremental revenue, savings and lower loan-loss provisions. Assessing progress requires knowing each case's contribution, which costs are deducted and how double counting is avoided. [S2][S2], [S3][S3]
 
 ## From a claim to a banking decision
 
@@ -41,13 +41,13 @@ The expression “95% faster” cannot establish a new duration without the defi
 
 ## A bank with decades of system integration
 
-Santander grew through acquisitions and integration of networks in Europe and the Americas. Its 2010 report describes brand and systems consolidation in the UK and data centers in several countries. In 2015 it reported 16.6m digital users and 6.9m mobile users. Digital accounted for 15% of sales and 58% of eligible monetary transactions, excluding cash and direct debits. [S4] [S5]
+Santander grew through acquisitions and integration of networks in Europe and the Americas. Its 2010 report describes brand and systems consolidation in the UK and data centers in several countries. In 2015 it reported 16.6m digital users and 6.9m mobile users. Digital accounted for 15% of sales and 58% of eligible monetary transactions, excluding cash and direct debits. [S4][S4], [S5][S5]
 
 Those figures show activity in the channels of the time. An eligible monetary transaction and a sale are different units. Those users also cannot be directly compared with employees who now have access to AI tools. The continuity in the business is the need to coordinate data, systems and processes across markets with different rules.
 
-In 2022 Santander reported that 80% of its IT infrastructure had moved to the cloud. Gravity, its own software, allows workloads to run in parallel on the previous system and in the cloud to test a gradual migration. In June 2025 the bank announced completion of the Spanish core migration. The 9M26 report lists Gravity as deployed in Spain, Mexico and Chile within Retail. [S6] [S7] [S8]
+In 2022 Santander reported that 80% of its IT infrastructure had moved to the cloud. Gravity, its own software, allows workloads to run in parallel on the previous system and in the cloud to test a gradual migration. In June 2025 the bank announced completion of the Spanish core migration. The 9M26 report lists Gravity as deployed in Spain, Mexico and Chile within Retail. [S6][S6], [S7][S7], [S8][S8]
 
-The 80% reported in 2022 referred to IT infrastructure in the cloud. The later projection of around 80% of the global core had another scope. Deployment of the global app in a country also does not establish completion of its core. The 9M26 report provides no updated global-core share in that passage. [S6] [S7] [S8]
+The 80% reported in 2022 referred to IT infrastructure in the cloud. The later projection of around 80% of the global core had another scope. Deployment of the global app in a country also does not establish completion of its core. The 9M26 report provides no updated global-core share in that passage. [S6][S6], [S7][S7], [S8][S8]
 
 Gravity can make it easier to test a change before replacing a system and reuse common capabilities. Economic value depends on the cost of parallel operation, interface adaptation and local differences. A completed migration can enable new services while leaving the effect of a specific credit or fraud model unproven.
 
@@ -57,11 +57,11 @@ Gravity can make it easier to test a change before replacing a system and reuse 
 
 Santander created its global Data & AI function in 2025. It described three priorities, embedding AI in experience and operations, making decisions with reliable data, and developing models and business solutions. The organization combines central capabilities and business teams. The bank cites an ecosystem of suppliers and startups. [S9]
 
-In June 2026 the bank reported more than 4,500 people in Data & AI. Between 2025 and April 2026, around 35,000 received more than 125,000 hours of training. It also reported a community of over 42,000 people and more than 600 trained as AI Catalysts. In June it extended access to AI tools to 185,000 employees, having indicated close to 40,000 active users. [S1] [S10]
+In June 2026 the bank reported more than 4,500 people in Data & AI. Between 2025 and April 2026, around 35,000 received more than 125,000 hours of training. It also reported a community of over 42,000 people and more than 600 trained as AI Catalysts. In June it extended access to AI tools to 185,000 employees, having indicated close to 40,000 active users. [S1][S1], [S10][S10]
 
 These figures describe people, training and access. An employee can belong to the community and have completed training. An available licence may go unused. Active users need a measurement window. Adding these populations or treating access as productivity would overstate what the rollout shows.
 
-In August 2025 Santander said over 6,000 developers used AI tools and some tasks gained 20% to 30% in productivity. In June 2026 it reported over 17,000 people working with agentic AI in software in May and 40% of code developed by AI in June. The categories and dates differ. Measuring the full cycle would also require review, testing, deployment, incidents and maintenance. [S1] [S11]
+In August 2025 Santander said over 6,000 developers used AI tools and some tasks gained 20% to 30% in productivity. In June 2026 it reported over 17,000 people working with agentic AI in software in May and 40% of code developed by AI in June. The categories and dates differ. Measuring the full cycle would also require review, testing, deployment, incidents and maintenance. [S1][S1], [S11][S11]
 
 In October the bank reported hundreds of production use cases supported by Maisa. It describes records of information used, steps and results for each execution. That traceability can help review and reuse. The publication does not quantify the share of bank decisions covered or the cost of checking each run. [S12]
 
@@ -75,7 +75,7 @@ Automatic logging can free time after a call. To test it I would measure wrap-up
 
 In Brazil, card claims require observing the whole case. High task automation can coexist with lengthy human review in a few complex cases. If the system routes more potential fraud to the team, workload can rise even when each automated step is fast. Outcomes for customers whose claims are rejected or reopened also matter. [S1]
 
-Santander attributes processing of around 100,000 annual anti-money-laundering alerts to Openbank models and says some investigations now take minutes instead of hours. The note does not define error, review coverage or the specific legal entity. In May 2026 Santander Consumer Finance absorbed the historic Open Bank and adopted its name. The commercial name requires care when relating figures from different periods. [S1] [S13]
+Santander attributes processing of around 100,000 annual anti-money-laundering alerts to Openbank models and says some investigations now take minutes instead of hours. The note does not define error, review coverage or the specific legal entity. In May 2026 Santander Consumer Finance absorbed the historic Open Bank and adopted its name. The commercial name requires care when relating figures from different periods. [S1][S1], [S13][S13]
 
 In Spain the bank describes using machine learning and real-time data during onboarding to assess whether a customer may be eligible for a card from day one. Eligibility, approval, take-up and subsequent loss are different stages. Assessing the commercial outcome would require comparing equivalent customers and observing margin, risk and treatment across groups. The communication does not publish those rates. [S1]
 
@@ -83,9 +83,9 @@ In the UK the bank announced an initial rollout of AI voice for card queries. It
 
 ## Reported value and the efficiency ratio
 
-In 2025 the Data & AI head reported over €200m of savings from AI initiatives during 2024. The statement does not publish individual items, total cost or a comparison with a world without those initiatives. In 9M26 the financial presentation uses a broader value measure including incremental revenue, cost savings and lower loan-loss provisions. The €194m is the reported year-to-date accumulation through September. [S2] [S11]
+In 2025 the Data & AI head reported over €200m of savings from AI initiatives during 2024. The statement does not publish individual items, total cost or a comparison with a world without those initiatives. In 9M26 the financial presentation uses a broader value measure including incremental revenue, cost savings and lower loan-loss provisions. The €194m is the reported year-to-date accumulation through September. [S2][S2], [S11][S11]
 
-The target above €1,000m is an annual run-rate against the 2025 baseline for 2028. Nine months of accumulated value and a target annual run-rate answer different questions. Measuring progress toward the target would require the exit run-rate, persistence of benefits and calculation rules. A simple proportion cannot turn €194m into a full-year forecast. [S2] [S3]
+The target above €1,000m is an annual run-rate against the 2025 baseline for 2028. Nine months of accumulated value and a target annual run-rate answer different questions. Measuring progress toward the target would require the exit run-rate, persistence of benefits and calculation rules. A simple proportion cannot turn €194m into a full-year forecast. [S2][S2], [S3][S3]
 
 The institutional presentation shows an efficiency ratio of 45.3% in 2025 and 42.6% in the first nine months of 2026. Management attributes −1.8 percentage points to ONE Transformation, −0.2 to AI, −0.4 to global technology, −0.6 to network businesses and +0.2 to announced acquisitions. Rounded bars sum to −2.8 points while the endpoints differ by −2.7. The slide retains both values. The 2028 target is around 36%. [S3]
 
@@ -147,7 +147,7 @@ In 2024 the bank reported unauthorized access to a database hosted by an externa
 
 ### Reuse requires measuring adaptation
 
-A fraud solution may share components across countries while needing different rules for identity checks, communicating decisions or handling appeals. The initial cost of integrating a system can be spread across uses if data and interfaces are compatible. Each adaptation adds testing and maintenance. Santander's modular architecture makes that reuse conceivable. Its actual economics depend on how many deployments enter operation and for how long. [S9] [S12]
+A fraud solution may share components across countries while needing different rules for identity checks, communicating decisions or handling appeals. The initial cost of integrating a system can be spread across uses if data and interfaces are compatible. Each adaptation adds testing and maintenance. Santander's modular architecture makes that reuse conceivable. Its actual economics depend on how many deployments enter operation and for how long. [S9][S9], [S12][S12]
 
 To compare suppliers I would measure outcomes on the same authorized set of cases, with equal intervention and review limits. I would include the cost of replacing the model, migrating records and repeating control tests. A lower price per interaction can be absorbed by a smaller share of correctly resolved cases. Expansion should depend on cost per valid outcome and subsequent quality.
 

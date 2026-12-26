@@ -4,7 +4,7 @@ seo_title: "Cómo usa Santander la IA en banca"
 description: "Cómo aplica Santander la IA en banca, qué papel cumple Gravity y qué incluye el valor de Data & AI que el grupo atribuye a sus iniciativas."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video: 03_santander-video.mp4
 video_date: 2026-12-04
 video_poster: 03_santander-video.jpg
@@ -39,7 +39,7 @@ El ejemplo es hipotético. En junio de 2026 Santander declaró que utilizaba IA 
 
 **Interpretación propia.** El caso permite preguntar qué trabajo se elimina y qué riesgo permanece. La prueba económica exige seguir expedientes equivalentes hasta su resolución, contar las revisiones posteriores y comprobar las pérdidas. Las cifras de una operación brasileña no miden el retorno de IA en todo el grupo.
 
-Santander ofrece también una medida agregada. En 9M26 atribuyó 194 M€ de valor acumulado a Data & AI y mantiene un objetivo superior a 1.000 M€ de ritmo anual en 2028 frente a la base de 2025. El valor reúne ingresos incrementales, ahorros y menores provisiones crediticias. Para evaluar el avance hace falta conocer cuánto aporta cada caso, qué costes se descuentan y cómo se evita contar dos veces una mejora. [S2] [S3]
+Santander ofrece también una medida agregada. En 9M26 atribuyó 194 M€ de valor acumulado a Data & AI y mantiene un objetivo superior a 1.000 M€ de ritmo anual en 2028 frente a la base de 2025. El valor reúne ingresos incrementales, ahorros y menores provisiones crediticias. Para evaluar el avance hace falta conocer cuánto aporta cada caso, qué costes se descuentan y cómo se evita contar dos veces una mejora. [S2][S2], [S3][S3]
 
 ## Del expediente a la decisión bancaria
 
@@ -58,13 +58,13 @@ La expresión «95 % más rápido» no permite calcular una duración nueva sin 
 
 ## Un banco que lleva décadas integrando sistemas
 
-Santander creció mediante adquisiciones e integración de redes en Europa y América. Su informe de 2010 describe unificación de marca y sistemas en Reino Unido y centros de proceso de datos en varios países. En 2015 reportó 16,6 millones de usuarios digitales y 6,9 millones de usuarios móviles. El 15 % de las ventas era digital y el 58 % de las transacciones monetarias elegibles pasaba por canales digitales, con exclusiones de efectivo y domiciliaciones. [S4] [S5]
+Santander creció mediante adquisiciones e integración de redes en Europa y América. Su informe de 2010 describe unificación de marca y sistemas en Reino Unido y centros de proceso de datos en varios países. En 2015 reportó 16,6 millones de usuarios digitales y 6,9 millones de usuarios móviles. El 15 % de las ventas era digital y el 58 % de las transacciones monetarias elegibles pasaba por canales digitales, con exclusiones de efectivo y domiciliaciones. [S4][S4], [S5][S5]
 
 Aquellas cifras muestran actividad en canales de su época. Una transacción monetaria elegible y una venta son unidades diferentes. Tampoco se pueden comparar directamente aquellos usuarios con los empleados que hoy tienen acceso a herramientas de IA. La continuidad del negocio está en la necesidad de coordinar datos, sistemas y procesos entre mercados con reglas diferentes.
 
-En 2022 Santander comunicó que había migrado el 80 % de su infraestructura IT a la nube. Gravity, su software propio, permite ejecutar cargas en paralelo en el sistema anterior y en la nube para probar la migración gradual. La entidad anunció en junio de 2025 la culminación de la migración del core español. En el informe de 9M26 figura Gravity implantado en España, México y Chile dentro de Retail. [S6] [S7] [S8]
+En 2022 Santander comunicó que había migrado el 80 % de su infraestructura IT a la nube. Gravity, su software propio, permite ejecutar cargas en paralelo en el sistema anterior y en la nube para probar la migración gradual. La entidad anunció en junio de 2025 la culminación de la migración del core español. En el informe de 9M26 figura Gravity implantado en España, México y Chile dentro de Retail. [S6][S6], [S7][S7], [S8][S8]
 
-El 80 % comunicado en 2022 se refería a infraestructura IT en la nube. La previsión posterior de alcanzar cerca del 80 % del core global tenía otro perímetro. La implantación de la aplicación global en un país tampoco equivale a completar su core. El informe de 9M26 no ofrece en ese pasaje una cuota actualizada del core mundial. [S6] [S7] [S8]
+El 80 % comunicado en 2022 se refería a infraestructura IT en la nube. La previsión posterior de alcanzar cerca del 80 % del core global tenía otro perímetro. La implantación de la aplicación global en un país tampoco equivale a completar su core. El informe de 9M26 no ofrece en ese pasaje una cuota actualizada del core mundial. [S6][S6], [S7][S7], [S8][S8]
 
 Gravity puede facilitar que una modificación se pruebe antes de sustituir un sistema y que capacidades comunes se reutilicen. El valor económico depende del coste de mantener la operación paralela, adaptar interfaces y atender las diferencias locales. Una migración completada puede habilitar nuevos servicios sin demostrar que un modelo concreto mejore las decisiones de crédito o fraude.
 
@@ -74,11 +74,11 @@ Gravity puede facilitar que una modificación se pruebe antes de sustituir un si
 
 En 2025 Santander creó la función global Data & AI. La describió con tres prioridades, incorporar IA a experiencia y operaciones, tomar decisiones con datos fiables y desarrollar modelos y soluciones de negocio. La organización combina capacidades centrales y equipos de los negocios. El banco cita un ecosistema de proveedores y startups. [S9]
 
-En junio de 2026 la entidad comunicó más de 4.500 personas en Data & AI. Entre 2025 y abril de 2026, unas 35.000 recibieron más de 125.000 horas de formación. También informó de una comunidad de más de 42.000 personas y de más de 600 formadas como AI Catalysts. En junio extendió acceso a herramientas de IA a 185.000 empleados, después de señalar cerca de 40.000 usuarios activos. [S1] [S10]
+En junio de 2026 la entidad comunicó más de 4.500 personas en Data & AI. Entre 2025 y abril de 2026, unas 35.000 recibieron más de 125.000 horas de formación. También informó de una comunidad de más de 42.000 personas y de más de 600 formadas como AI Catalysts. En junio extendió acceso a herramientas de IA a 185.000 empleados, después de señalar cerca de 40.000 usuarios activos. [S1][S1], [S10][S10]
 
 Estas magnitudes describen personas, formación y acceso. Un empleado puede pertenecer a la comunidad y haber recibido formación. Una licencia disponible puede no utilizarse. Los usuarios activos requieren una ventana de medición. Sumar estas poblaciones o equiparar acceso con productividad inflaría la lectura del despliegue.
 
-En agosto de 2025 Santander dijo que más de 6.000 desarrolladores usaban herramientas de IA y que algunas tareas ganaban entre 20 % y 30 % de productividad. En junio de 2026 declaró más de 17.000 personas trabajando con IA agéntica en software en mayo y un 40 % del código desarrollado por IA en junio. Las categorías y fechas difieren. Para medir el ciclo completo habría que añadir revisión, pruebas, despliegue, incidentes y mantenimiento. [S1] [S11]
+En agosto de 2025 Santander dijo que más de 6.000 desarrolladores usaban herramientas de IA y que algunas tareas ganaban entre 20 % y 30 % de productividad. En junio de 2026 declaró más de 17.000 personas trabajando con IA agéntica en software en mayo y un 40 % del código desarrollado por IA en junio. Las categorías y fechas difieren. Para medir el ciclo completo habría que añadir revisión, pruebas, despliegue, incidentes y mantenimiento. [S1][S1], [S11][S11]
 
 El banco comunicó en octubre cientos de casos en producción con apoyo de Maisa. Describe registros de información utilizada, pasos y resultado de cada ejecución. Esa trazabilidad puede facilitar revisión y reutilización. La publicación no cuantifica qué proporción de las decisiones del banco está cubierta ni cuánto cuesta comprobar cada ejecución. [S12]
 
@@ -92,7 +92,7 @@ El registro automático puede liberar tiempo después de la llamada. Para compro
 
 En Brasil, la reclamación de tarjeta requiere observar el expediente completo. Una automatización elevada de pasos puede convivir con una revisión humana larga en pocos casos complejos. Si el sistema deriva más fraude potencial al equipo, puede aumentar la carga aunque cada paso automático sea rápido. También interesa el efecto sobre el cliente cuya reclamación termina denegada o reabierta. [S1]
 
-Santander atribuye a modelos de Openbank el procesamiento de unas 100.000 alertas anuales de prevención del blanqueo y afirma que algunas investigaciones pasan de horas a minutos. La nota no delimita el error, la cobertura de revisión ni la entidad jurídica concreta. En mayo de 2026 Santander Consumer Finance absorbió al Open Bank histórico y adoptó su nombre. La denominación comercial requiere cuidado al relacionar cifras de distintos periodos. [S1] [S13]
+Santander atribuye a modelos de Openbank el procesamiento de unas 100.000 alertas anuales de prevención del blanqueo y afirma que algunas investigaciones pasan de horas a minutos. La nota no delimita el error, la cobertura de revisión ni la entidad jurídica concreta. En mayo de 2026 Santander Consumer Finance absorbió al Open Bank histórico y adoptó su nombre. La denominación comercial requiere cuidado al relacionar cifras de distintos periodos. [S1][S1], [S13][S13]
 
 En España el banco describe el uso de aprendizaje automático y datos en tiempo real durante el alta para evaluar si un cliente puede optar a una tarjeta desde el primer día. Elegibilidad, aprobación, contratación y pérdida posterior son etapas distintas. Para valorar el resultado comercial habría que comparar clientes equivalentes y observar margen, riesgo y trato entre grupos. La comunicación no publica esas tasas. [S1]
 
@@ -100,9 +100,9 @@ En Reino Unido la entidad anunció un despliegue inicial de voz con IA para cons
 
 ## El valor declarado y la ratio de eficiencia
 
-En 2025 el responsable de Data & AI comunicó más de 200 M€ de ahorro por iniciativas de IA durante 2024. La declaración no publica partidas, coste total o comparación con un escenario sin esas iniciativas. En 9M26 la presentación financiera utiliza una medida más amplia de valor, que incluye ingresos incrementales, ahorros de costes y menores provisiones crediticias. Los 194 M€ son el acumulado declarado durante el año hasta septiembre. [S2] [S11]
+En 2025 el responsable de Data & AI comunicó más de 200 M€ de ahorro por iniciativas de IA durante 2024. La declaración no publica partidas, coste total o comparación con un escenario sin esas iniciativas. En 9M26 la presentación financiera utiliza una medida más amplia de valor, que incluye ingresos incrementales, ahorros de costes y menores provisiones crediticias. Los 194 M€ son el acumulado declarado durante el año hasta septiembre. [S2][S2], [S11][S11]
 
-El objetivo superior a 1.000 M€ se expresa como ritmo anual frente a la base de 2025 para 2028. El acumulado de nueve meses y el ritmo anual objetivo responden a preguntas distintas. Para medir avance hacia la meta habría que conocer el ritmo de salida, la continuidad de los beneficios y las reglas de cálculo. No corresponde convertir los 194 M€ en una previsión anual mediante una simple regla de tres. [S2] [S3]
+El objetivo superior a 1.000 M€ se expresa como ritmo anual frente a la base de 2025 para 2028. El acumulado de nueve meses y el ritmo anual objetivo responden a preguntas distintas. Para medir avance hacia la meta habría que conocer el ritmo de salida, la continuidad de los beneficios y las reglas de cálculo. No corresponde convertir los 194 M€ en una previsión anual mediante una simple regla de tres. [S2][S2], [S3][S3]
 
 La presentación institucional muestra una ratio de eficiencia del 45,3 % en 2025 y del 42,6 % en los nueve primeros meses de 2026. La dirección atribuye −1,8 puntos porcentuales a ONE Transformation, −0,2 a IA, −0,4 a tecnología global, −0,6 a negocios en red y +0,2 a adquisiciones anunciadas. Las barras redondeadas suman −2,8 puntos y los extremos difieren en −2,7. La lámina conserva ambos valores. El objetivo de 2028 ronda el 36 %. [S3]
 
@@ -164,7 +164,7 @@ El banco comunicó en 2024 un acceso no autorizado a una base alojada por un pro
 
 ### Reutilizar exige medir la adaptación
 
-Una solución de fraude puede compartir componentes entre países y necesitar reglas distintas para verificar identidad, comunicar decisiones o tramitar un recurso. El coste inicial de integrar un sistema puede repartirse entre varios usos si los datos y las interfaces son compatibles. Cada adaptación añade pruebas y mantenimiento. La arquitectura modular que describe Santander permite plantear esa reutilización. Su economía efectiva depende de cuántos despliegues llegan a operar y durante cuánto tiempo. [S9] [S12]
+Una solución de fraude puede compartir componentes entre países y necesitar reglas distintas para verificar identidad, comunicar decisiones o tramitar un recurso. El coste inicial de integrar un sistema puede repartirse entre varios usos si los datos y las interfaces son compatibles. Cada adaptación añade pruebas y mantenimiento. La arquitectura modular que describe Santander permite plantear esa reutilización. Su economía efectiva depende de cuántos despliegues llegan a operar y durante cuánto tiempo. [S9][S9], [S12][S12]
 
 Para comparar proveedores mediría resultados sobre el mismo conjunto autorizado de casos, con iguales límites de intervención y revisión. Incluiría el coste de sustituir el modelo, migrar registros y repetir pruebas de control. Una reducción del precio por interacción puede quedar absorbida por un menor porcentaje de expedientes resueltos correctamente. La decisión de ampliar debería depender del coste por resultado válido y de la calidad posterior.
 

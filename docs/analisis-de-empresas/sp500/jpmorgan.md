@@ -48,6 +48,8 @@ En otra parte del banco, un empleado necesita ayuda para completar una tarea int
 
 {{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/recorrido.html", anim_shell="on") }}
 
+Una comprobación menos puede descargar al equipo de pagos. La pregunta decisiva es qué habría encontrado esa revisión y cuánto cuesta comprobar una muestra de lo descartado.
+
 La relación entre ambos casos es la infraestructura común. Una plataforma puede reducir el esfuerzo de integrar modelos y controles en nuevos flujos. Cada proceso conserva decisiones y riesgos propios. La revisión de operaciones necesita calidad de control; la asistencia interna necesita resolución y trazabilidad de acciones. Una medida de adopción de plataforma ayuda a dimensionar alcance, aunque deja abierta la economía de cada proceso.
 
 La prueba económica debe comparar cada recorrido con una alternativa operativa plausible. Para transacciones puede ser el procedimiento habitual con reglas y revisión humana. Para asistencia, un portal de autoservicio y una cola de soporte. La comparación debe incluir excepciones, mantenimiento y errores corregidos. Un menor número de intervenciones puede liberar capacidad sin reducir el presupuesto de personal.

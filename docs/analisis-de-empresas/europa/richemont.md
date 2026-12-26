@@ -72,6 +72,8 @@ Google Cloud señaló que la aplicación se había desplegado en más de 200 tie
 
 Una búsqueda visual puede ser útil cuando el cliente trae una fotografía sin referencia. Si conoce el nombre del modelo, un catálogo con filtros puede resolver la consulta rápidamente. La mezcla de consultas determina el beneficio medio. Para medirlo conviene distinguir imágenes claras, fotografías parciales y consultas con información adicional disponible. Las categorías deben definirse antes de comparar resultados para evitar seleccionar únicamente los casos favorables.
 
+## Qué confirma el asesor de Cartier
+
 Una lista de candidatos requiere verificación humana. Dos relojes de aspecto parecido pueden diferir en características que importan al cliente. El asesor debe confirmar la referencia y consultar información de producto válida. Si el primer candidato es incorrecto, revisar los siguientes añade tiempo. Una búsqueda que no encuentra el modelo debe permanecer en la evaluación, con el coste del método alternativo utilizado para resolverla.
 
 La precisión de una lista y la precisión del primer resultado responden a preguntas distintas. Una lista puede contener el modelo correcto en segundo lugar y resultar útil después de una revisión. Para la experiencia del cliente importa también cuánto tarda esa revisión. Una evaluación puede registrar la posición del modelo correcto, el tiempo hasta confirmarlo y la frecuencia de búsquedas sin resolución. El tiempo de respuesta del sistema es solo una parte del recorrido.
@@ -91,6 +93,8 @@ La velocidad de respuesta del sistema puede tener poco efecto cuando el cliente 
 Una ampliación puede necesitar actualizar imágenes y fichas cuando cambia una colección. El coste de mantener el catálogo depende del ritmo de novedades y de la calidad de los materiales disponibles. Para evaluar el programa se puede registrar cuánto trabajo adicional generan las actualizaciones y qué proporción de las consultas cubre el catálogo actualizado. Las consultas sobre referencias antiguas también consumen recursos de mantenimiento.
 
 La media de tiempo puede ocultar esperas largas. Conviene presentar también la mediana y un percentil alto, con el número de consultas de cada tipo. Un método puede resolver rápidamente muchas consultas sencillas y requerir más tiempo en unas pocas complejas. Si estas últimas afectan a clientes que esperan en tienda, el equipo necesita conocer su frecuencia para planificar capacidad. Las cifras de tiempo deben conservar la misma definición de inicio y cierre en ambos métodos.
+
+La [documentación de búsqueda visual de Google Cloud](https://docs.cloud.google.com/vision/product-search/docs/searching-response) permite interpretar una lista de resultados candidatos. Para atender una consulta de posventa, el asesor tendría que consultar además las condiciones aplicables, como las que recoge la [guía de Cartier sobre garantía](https://www.cartier.com/on/demandware.static/-/Library-Sites-CartierSharedLibraryAESA-BGTJ/default/dw43dfc525/services/watches-care/tank-solarbeat-user-guide/CARTIER_USERGUIDE2_V2_241107_UK_250430F.pdf#page=7). Una fotografía puede ayudar a encontrar el modelo aunque falte la fecha de compra que determina la cobertura.
 
 ## El detalle que separa dos referencias
 
@@ -174,6 +178,8 @@ Consideremos una campaña hipotética con dos grupos comparables de 200 clientes
 {{ include_html("snippets/analisis-de-empresas/europa/richemont/resultado.html", anim_shell="on") }}
 
 La diferencia observada en el ejemplo es de diez citas y cuatro compras. La contribución adicional de 3.200 euros cubre 500 euros de atención adicional y 2.200 de sistema. El saldo es positivo en 500 euros. Con tres compras adicionales, la contribución sería de 2.400 euros y el saldo negativo en 300. El equilibrio exige 3,375 compras adicionales al margen supuesto, o cuatro compras enteras. Esta cuenta presupone que las diferencias son atribuibles a la política y que las compras no se desplazan desde otros canales.
+
+## Qué parte de la venta corresponde a la cita
 
 El resultado principal debe seguir a todos los clientes asignados, incluidos quienes no aceptan la invitación. Comparar solo asistentes puede ocultar diferencias de selección. Una asignación aleatoria de políticas entre grupos elegibles permite estimar el efecto incremental si se mantienen iguales las demás condiciones pertinentes. El seguimiento debe incluir compras posteriores, devoluciones y actividad en otros canales dentro de un periodo común.
 

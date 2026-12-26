@@ -127,6 +127,8 @@ La diferencia es de 1,8 minutos por informe. Sobre 10.000 informes equivale a 30
 
 {{ include_html("snippets/analisis-de-empresas/europa/roche/coste.html", anim_shell="on") }}
 
+## El volumen de informes necesario para cubrir el coste
+
 El umbral de empate se alcanza con aproximadamente 13.334 informes al año si permanecen constantes los tiempos, el valor de la hora y el coste fijo incremental. Cada informe libera capacidad valorada en 2,7 francos. Dividir 36.000 entre 2,7 da 13.333,3 informes y exige redondear al entero superior. Con 10.000 informes, el coste incremental máximo compatible con el empate sería 27.000 francos. Una tarifa por uso aumentaría el coste con el volumen y cambiaría el umbral.
 
 La valoración de horas describe capacidad disponible. El ahorro de caja requiere una reducción efectiva de gasto o un coste evitado demostrable. Si el laboratorio mantiene la plantilla y utiliza el tiempo liberado para atender más trabajo, el beneficio depende de que exista demanda y de que otras etapas puedan acompañarla. Si el tiempo queda fragmentado entre turnos, puede resultar difícil reasignarlo. Conviene registrar horas extraordinarias, carga pendiente y volumen completado junto con el promedio de minutos.

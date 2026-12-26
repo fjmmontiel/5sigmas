@@ -49,6 +49,8 @@ The 2025 registration document says CreAItech makes it possible to produce more 
 
 The CreAItech page describes images, video, sound and 3D digital twins, using models from different suppliers. It also states a restriction on external communications. The group does not use lifelike AI-generated faces, bodies, hair or skin to support or enhance product benefits. The condition matters. A conceptual background and a representation that implies a cosmetic result pose different risks. The published rule leaves a need to review the individual asset. [L’Oréal, CreAItech description and usage principle](https://www.loreal.com/en/articles/science-and-technology/loreals-creaitech/).
 
+## Testing variants before producing a campaign
+
 **Illustrative workflow.** A haircare brand wants an image of a package for several formats. The team starts with an authorised package and visual identity, defines the message and explores backgrounds. Before approving a version it must check that the package name and shape remain correct, that claims are acceptable and that the visual elements have appropriate rights. A version for another market may require additional copy review. This example describes a possible sequence. L’Oréal has not published a campaign record establishing that these steps occurred exactly this way.
 
 The value of exploring variations appears before committing resources to a creative direction. A team may quickly discard a background that makes the package hard to read. It may also find that generated lettering changes the label and requires reconstruction with authorised material. Time saved on the first sketch can then reappear as correction time. Recording generation minutes alone would miss the costs that determine whether the asset is usable.
@@ -67,7 +69,7 @@ The tool’s effect also needs to be separated from learning and team experience
 
 A further distinction is the cost of the next adaptation. Once the first image is approved, changing its dimensions may be inexpensive. Changing the product claim for a different market can require a new review. A useful cost model separates the initial concept, the incremental adaptation and any work shared across versions. Otherwise, a campaign with many easy adaptations can appear more efficient than a campaign that serves a difficult new market. Comparing the same mix of deliverables makes the estimate relevant to the next budget decision.
 
-### What it costs to reach a useful asset
+## What it costs to reach a useful asset
 
 An illustrative calculation helps formulate the test. Suppose producing and approving 100 comparable assets costs €50,000 under the previous process. The unit cost is €500. In an assisted generation workflow, the full cost might be €42,000 for the same 100 assets, or €420 each. The €80 difference is 16%. These are assumptions for the calculation and are not L’Oréal figures. The €42,000 must include licences, generation, review, correction, rights and localisation within the same scope as the earlier cost.
 
@@ -101,13 +103,15 @@ The experience lets users ask makeup questions, receive suggestions, try shades 
 
 **Illustrative workflow.** Someone is looking for a red lipstick that fits their style. They can describe the desired finish, receive a selection and compare shades through virtual try-on. Once they choose one, the search feature directs them to selling options. At least three decisions are involved. The assistant organises the enquiry, the tool represents the shade and the retailer handles availability, price and payment. A click to a retailer establishes neither that the product was available nor that the person bought it.
 
+## What a virtual try-on leaves uncertain
+
 Virtual representation reduces some visual uncertainty. Lighting, camera, screen and differences between simulated and actual finishes can affect expectations. An initial order and a purchase kept after returns are therefore different outcomes. For a brand paying to acquire demand, an increase in orders accompanied by more returns may create less value than initial conversion suggests. The cited public sources do not quantify that effect for this experience.
 
 The channel also raises an attribution question. Someone might have bought Maybelline in a familiar store anyway. The conversation can make selection easier without increasing the group’s total sales. It could also move a purchase from a direct store to a retailer, with a different economic contribution. Identifying incremental value requires observing what would otherwise have happened and considering where the sale ends up.
 
 {{ include_html("snippets/analisis-de-empresas/europa/loreal/resultado.html", anim_shell="on") }}
 
-### From an enquiry to a retained purchase
+## From an enquiry to a retained purchase
 
 The relevant calculation can start with two groups of 10,000 comparable visits. Suppose the usual process converts 3% into 300 orders and 10% are returned. That leaves 270 retained purchases. In the group with the new experience, 3.4% conversion yields 340 orders. With a 15% return rate, 289 purchases remain. The increase of 40 initial orders shrinks to 19 retained purchases. Every percentage in this example is hypothetical.
 

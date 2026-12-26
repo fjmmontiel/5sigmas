@@ -37,6 +37,8 @@ At year-end 2025, adjusted net asset value was SEK 1,087.1 billion, or SEK 355 p
 
 {{ include_html("snippets/analisis-de-empresas/europa/investor-ab/valor.html", anim_shell="on") }}
 
+## How the value of holdings changes
+
 The September 2026 update puts adjusted net asset value at SEK 1,258.0 billion and SEK 411 per share. Investor reported a quarterly change of SEK 43.3 billion, or 4 percent. For the nine months it reported adjusted NAV growth of 17 percent and total shareholder return of 24 percent, compared with 11 percent for the SIXRX index. Asset value growth and share return have different definitions. Shareholder return includes the share price and dividends under the applicable methodology. The market price can change relative to asset value. The figures also leave the contribution of AI unidentified. [Investor AB, January–September 2026 management statement](https://www.investorab.com/press/interim-management-statement-january-september-2026-2488317).
 
 The same report presents total adjusted assets of approximately SEK 1,282 billion. Listed Companies accounted for SEK 949 billion, Patricia Industries for SEK 242 billion and Investments in EQT for SEK 95 billion. The published proportions were 74, 19 and 7 percent of total assets, respectively. These presentation figures are rounded. The three amounts can differ from the published total because of other assets and liabilities and rounding. Net debt and other adjustments explain the transition to adjusted net asset value. Comparisons across periods should use the report’s full reconciliation. Asset shares also differ from shares of sales or employees. [Investor AB, third-quarter presentation, page 4](https://www.investorab.com/sites/investorab/files/pr/interim-management-statement-january-september-2026.pdf#page=4).
@@ -70,6 +72,8 @@ In November 2026 Sarnova presented live agents in sales, customer care, voice, e
 In customer care, an avoided call can mean the query was resolved through another channel. It can also mean the customer abandoned the attempt or wrote again later. To understand the outcome, contacts about the same query should be linked over a defined window. A quick response may require subsequent review. Agent time, customer waiting time and time to resolution are different measures. Reported satisfaction needs a response rate and comparable user composition to interpret changes.
 
 Healthcare customer care can involve sensitive information. A business evaluation should define which administrative queries are eligible and how exceptions are transferred to authorized staff. Cost review can use aggregate data and preserve applicable privacy controls. The purpose here is to measure service and its cost, without prescribing clinical decisions. When a case requires human intervention, the time spent on that intervention belongs in the full service cost. Fewer calls alongside more emails or referrals can shift work between teams.
+
+The [completion of Patricia Industries’ acquisition of Sarnova](https://www.investorab.com/press/patricia-industries-acquisition-sarnova-completed-1564775) places its sales activity within the portfolio. Tracing an effect back to Investor AB would first require isolating the margin on additional Sarnova orders, deducting fulfilment costs and then checking how much cash remained available for reinvestment or distribution.
 
 ## The decision sits in the portfolio company
 
@@ -105,6 +109,8 @@ Suppose that, at this scale, the conventional rule produces 30 sales and assiste
 The six additional sales contribute SEK 24,000 before incremental cost. After subtracting SEK 18,000, the difference is SEK 6,000. Break-even is 4.5 additional sales at the assumed margin. A campaign with whole sales needs at least five to cover the cost. With four additional sales, incremental margin would be SEK 16,000 and the balance negative SEK 2,000. With five, the balance would be positive SEK 2,000. These figures change if the product mix alters margin per sale or the cost of contacting each opportunity differs between methods.
 
 {{ include_html("snippets/analisis-de-empresas/europa/investor-ab/coste.html", anim_shell="on") }}
+
+## The return on each sales contact
 
 Sales per contact can be misleading if some customers buy anyway. To measure incremental sales, all opportunities assigned to each group should be followed, including those that received no contact. The primary outcome can be total margin per eligible opportunity, with full costs and a common window. Margin per contact can also help explain the productivity of sales capacity. Randomization should precede contact selection and prevent the same customer from appearing in both groups. If salespeople share accounts or information, assigning whole teams or territories may be appropriate, with analysis adjusted to that unit.
 

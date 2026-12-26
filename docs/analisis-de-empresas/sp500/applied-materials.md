@@ -46,6 +46,8 @@ Applied Materials interviene en dos lugares de esa cadena. Fabrica equipos para 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/recorrido.html", anim_shell="on") }}
 
+El control de un equipo antes de salir de Tampines deja un registro de fábrica. El diagnóstico posterior necesita enlazar ese registro con la configuración que realmente opera el cliente.
+
 Para Applied, una inspección eficaz puede reducir retrabajo y retrasos de entrega. Para la fábrica cliente, un diagnóstico útil puede reducir paradas y proteger la producción. El valor depende de que una señal conduzca a una actuación correcta. Una alerta descartada también consume tiempo de un técnico. La evaluación necesita seguir cada recorrido hasta una pieza aceptada o una cámara devuelta al servicio. Las cifras de capacidad instalada permiten situar el alcance de la infraestructura y dejan abierta la pregunta sobre el beneficio neto de cada intervención.
 
 La decisión empresarial es cuánto ampliar la inspección y el servicio conectado después de una primera implantación. Un responsable necesita conocer la cobertura de defectos, el coste de revisar avisos y los resultados de disponibilidad. También necesita distinguir costes evitados por Applied de beneficios obtenidos por el cliente. Una mejora puede fortalecer una relación de servicio sin generar una venta adicional inmediata. Para presupuestar una ampliación conviene separar resultados observados, hipótesis sobre mecanismos y escenarios de coste que todavía deben contrastarse.

@@ -29,6 +29,8 @@ Linde describes PowerOptimizer for energy planning and ForeSight for demand fore
 
 {{ include_html("snippets/analisis-de-empresas/sp500/linde/recorrido.html", anim_shell="on") }}
 
+A cheap hour to separate air can prove costly if it requires an extra truck. The production schedule depends on the space available in customers’ tanks.
+
 ## PowerOptimizer and production flexibility
 
 Linde says energy can account for up to 80–90% of production costs at certain air separation units. The percentage concerns those units within the described scope and varies with conditions. The company describes an algorithm considering price forecasts, temperature, demand and plant constraints. Its purpose is to prepare hourly plans compatible with production targets. The share cannot be applied to all company expenses.

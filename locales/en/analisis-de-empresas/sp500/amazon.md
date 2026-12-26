@@ -47,8 +47,6 @@ The advantage of combining these services may arise when an internal experience 
 
 ## From search to a purchase decision
 
-From search to a purchase decision
-
 Amazon introduced Rufus as a shopping assistant and renamed it Alexa for Shopping in May 2026. The company describes an experience in its app and website that combines catalogue information, reviews and conversational context. It also describes price tracking and automatic purchasing under conditions chosen by the customer. Availability of each feature can depend on the market and product. [Amazon · Alexa for Shopping](https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amazon/avisos.html", anim_shell="on") }}
@@ -56,6 +54,8 @@ Amazon introduced Rufus as a shopping assistant and renamed it Alexa for Shoppin
 In October 2026 Amazon said more than 400 million customers had used Alexa for Shopping over the previous twelve months. Its announcement mentions more than one hundred new actions and growth of over eight times in the number of customers using agentic features since the start of the year. Another quarterly communication puts year-on-year interaction growth at 570%. These measures use different periods. [Amazon · Alexa for Shopping, October](https://www.aboutamazon.com/news/retail/alexa-for-shopping-new-capabilities)
 
 The user figure indicates reported reach. It does not show how many people purchased because of the assistant or how many would have purchased anyway. Interaction growth can come from more users, greater frequency or new features. One person can have several conversations. Estimating incremental effect requires comparable groups and a stable definition of the event being observed.
+
+## What a coffee maker shopper checks
 
 In the illustrative coffee machine case, the assistant can bring together dimensions and explain differences between models. The customer needs to check the available space and delivery terms. An answer that omits an important measurement can lead to a purchase that is later returned. The team should therefore follow the journey through delivery and the return window alongside measuring response speed.
 
@@ -91,8 +91,6 @@ The thesis would strengthen if the assistant increases retained orders per hundr
 
 ## On AWS, capacity that must produce work
 
-On AWS, capacity that must produce work
-
 AWS offers compute, storage and other services to external customers. Its acceleration options include EC2 Trn3 UltraServers with Trainium3 chips and the Neuron software stack. The documentation describes configurations of up to 144 chips per UltraServer. The maximum configuration does not determine the right capacity for a particular application. [AWS · Trn3 UltraServers](https://aws.amazon.com/ec2/instance-types/trn3/)
 
 A team serving a model must decide which components run the model and which receive requests, store data and record errors. Changing accelerators can require library adaptation and result validation. Integration consumes engineering time even if little of the main code changes. A test should hold model, precision, context length and latency target constant.
@@ -112,8 +110,6 @@ Service terms matter alongside the hourly price. Reserved capacity may lower uni
 Cost per request also depends on the application architecture. A short query may require few resources while a long one occupies capacity for longer. Comparing only the number of requests can hide changes in the mix. Record duration, processed volume and retries alongside the accepted-job rate. The economic unit should retain the service criterion that matters to the customer. If the share of long requests rises, cost can increase even when each type becomes more efficient.
 
 ## Accounts and investment
-
-Accounts and investment
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amazon/escala.html", anim_shell="on") }}
 
@@ -137,8 +133,6 @@ AWS accounts include more services than AI infrastructure. Growth in databases, 
 
 ## Two economic tests
 
-Two economic tests
-
 In retail, suppose there are 1,000 eligible queries in comparable groups. After adjusting for exposure differences, the assistant generates eight additional purchases that customers keep. Each contributes &#36;12 after variable product and delivery costs. Incremental benefit is &#36;96. If serving and reviewing conversations costs an additional &#36;120, the balance is −&#36;24. This example is hypothetical.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amazon/coste.html", anim_shell="on") }}
@@ -146,6 +140,8 @@ In retail, suppose there are 1,000 eligible queries in comparable groups. After 
 Ten additional purchases would cover the &#36;120 cost. With fifteen, contribution totals &#36;180 and the balance is +&#36;60. The threshold depends on actual margin and returns. If the cost of handling difficult queries rises or margin per purchase falls, more retained purchases are needed. The calculation must include the cost of queries that do not end in a purchase.
 
 Attribution requires controlling for promotions, availability and price changes. Comparing people who choose the assistant with those who never open it can confuse prior interest with the tool’s effect. Random assignment among eligible customers and a sufficient observation window can estimate incremental impact. Complaints and information errors also deserve review.
+
+## The cost of moving work to another platform
 
 For AWS, suppose a workload produces 10,000 accepted jobs per month. The usual platform costs &#36;30,000 a month including capacity and operations. The new one costs &#36;24,000 at the same volume, quality and latency. Recurring savings are &#36;6,000. If migration costs &#36;30,000 once, simple payback is five months, without financial discounting.
 
@@ -160,8 +156,6 @@ For the AWS workload, payback can be extended to include an initial exit cost or
 Uncertainty can be represented with a range of utilisation levels and another for the cost of errors. A cautious scenario assumes fewer jobs and more human reviews. Another keeps volume steady and reduces retries. Applying the same rules to both scenarios reveals which variable drives the balance. If a small change reverses the result, expanding the sample may be more valuable than committing capacity immediately. The horizon matters when a contract continues after the project ends.
 
 ## Governance and limits of the thesis
-
-Governance and limits of the thesis
 
 In retail, product teams should define when an answer is useful and when clarification is needed. The customer retains control over the purchase and its conditions. Changes in price or availability can invalidate an earlier recommendation. Evaluation should record catalogue errors and requests for help alongside purchases and returns.
 

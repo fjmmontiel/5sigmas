@@ -5,7 +5,7 @@ description: "How ExxonMobil uses operational data to adjust deepwater drilling 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -32,6 +32,8 @@ ExxonMobil describes an advisory system used in Guyana and tools supporting refi
 Reading a figure in days requires knowing the schedule used as a baseline. A project may finish sooner because of scope changes, staff availability or external circumstances. The owner needs to retain the approved plan and subsequent revisions. If the forecast changed mid-period, show both references. An economic comparison can distinguish the cost of actual days from the value of an earlier delivery. These are different effects and need different information to value them. The report should identify which expenditure lines can change when time is recovered and which remain committed.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/exxonmobil/recorrido.html", anim_shell="on") }}
+
+In drilling, the timing of an equipment setting change matters. In a refinery, a diagnosis may arrive promptly and still have to wait for the next maintenance window.
 
 ## The digital starting point
 

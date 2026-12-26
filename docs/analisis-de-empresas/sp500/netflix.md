@@ -4,7 +4,7 @@ seo_title: Netflix · Cómo aplica la IA
 description: Descubrir qué ver en televisión · Identificar clips aptos para promocionar un título
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: netflix-video.mp4
@@ -47,6 +47,8 @@ Una persona enciende su televisor y sabe que quiere ver algo ligero, aunque no t
 En otro flujo, un equipo busca fragmentos adecuados para promocionar una película o episodio. MediaFM combina representaciones de vídeo, audio y texto sincronizado para recuperar candidatos. Netflix evaluó la recuperación frente a clips valorados por anotadores. La prueba técnica indica mejoras respecto a referencias del estudio. Los equipos siguen tomando la decisión editorial. [Netflix · MediaFM](https://netflixtechblog.com/mediafm-the-multimodal-ai-foundation-for-media-understanding-at-netflix-e8c28df82e2d)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/netflix/recorrido.html", anim_shell="on") }}
+
+Un programa elegido para verlo y un fragmento elegido para promocionarlo plantean preguntas diferentes. El espectador decide si continúa la reproducción y el editor si el corte representa bien la obra.
 
 Los dos casos trabajan sobre el catálogo con públicos distintos. En televisión el miembro decide qué reproducir. En promoción el editor decide qué fragmento cumple el propósito de una pieza. Una recomendación elegida y un clip recuperado son resultados intermedios. El valor requiere observar satisfacción del miembro o trabajo editorial hasta aprobación.
 

@@ -48,6 +48,8 @@ The November 2026 Commercial Aircraft presentation lists 120 cancellations and a
 
 {{ include_html("snippets/analisis-de-empresas/europa/airbus/escala.html", anim_shell="on") }}
 
+## The cancellation an airline might have faced
+
 **Illustrative workflow.** An airline receives a signal that might affect the future availability of a commercial aircraft. The authorised team assesses the information under its procedures and decides whether an intervention is needed. If it can organise the work without removing a scheduled flight, the operator may avoid part of the cost of a cancellation. If the alert proves unhelpful, review consumes time. This example describes a general economic decision. It does not describe a technical procedure or an identified easyJet event.
 
 The counterfactual is difficult because a flight that departed does not itself show that it would otherwise have been cancelled. Attribution requires a definition of evidence that can support an estimate of what would have happened without the service. Retrospective review can link alerts to decisions, but must consider other reasons the flight might have operated. Fleet conditions, scheduling and resource availability affect the outcome. Changes in operations can confound a comparison across periods.
@@ -64,7 +66,7 @@ Deployment can be evaluated in stages where teams allow it. Gradual adoption pro
 
 {{ include_html("snippets/analisis-de-empresas/europa/airbus/coste.html", anim_shell="on") }}
 
-### Measuring benefit per flight exposed
+## Measuring benefit per flight exposed
 
 Suppose two comparable groups each contain 1,000 flights. Under the usual process there are four cancellations in the category defined for the test. In the service group there are three. The difference is one cancellation per 1,000 flights. If the incremental cost avoided by that cancellation is €18,000, the reduction contributes that amount before service costs. These figures are hypothetical and are not Airbus or easyJet results.
 
@@ -115,6 +117,8 @@ Airbus’s nearly 80 figure for easyJet cannot be recalculated from the public r
 
 A record has value when it links an observation to an aircraft and a specific review. An image without context can require repeated work to locate the observation. A consistent record can help subsequent review. The public source does not quantify time saved or establish that IKSANA replaced an authorised inspection. The outcome depends on how information enters the quality process.
 
+## Checking damage before aircraft release
+
 **Illustrative workflow.** During a surface inspection, a tool proposes a finding and retains a record for review. The responsible staff assess the observation against applicable criteria and determine its treatment. An incorrect proposal can require additional review. A missed observation can create risk that does not appear in the immediate cost. This example concerns the organisation of records and review. It does not describe aircraft inspection or repair procedures.
 
 Evaluation must preserve the quality requirement. Counting fewer reinspections can look like an improvement if the team stops reviewing difficult cases. Interpreting the result requires checking observations against an independent authorised reference and reviewing errors discovered later. The cost of reviewing incorrect proposals belongs in the calculation. Findings of different complexity and stations with different workloads should also be distinguished.
@@ -123,7 +127,7 @@ A review has two outputs worth measuring separately. The first is a quality deci
 
 Evidence quality depends on records remaining accessible and on responsible staff being able to link them to the correct review. Integration with production systems and version changes have costs. It is also necessary to define who verifies an ambiguous proposal. A model score does not authorise quality acceptance. Decision authority stays with the approved process.
 
-### Comparing review cost per aircraft
+## Comparing review cost per aircraft
 
 A hypothetical example considers 100 comparable aircraft. The usual process requires 12 reinspections across the group. With digital support, eight are needed while the same acceptance criterion and verified quality are maintained. If each avoided reinspection costs €3,000 in incremental labour and delay, four fewer represent €12,000. If the additional tool and review cost is €9,000, the balance is €3,000. These are our assumptions and are not IKSANA figures.
 

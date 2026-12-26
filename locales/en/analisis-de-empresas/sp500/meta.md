@@ -49,8 +49,6 @@ A platform change can also affect service providers managing campaigns for sever
 
 ## From eligible ads to conversion
 
-From eligible ads to conversion
-
 Meta documented Andromeda in 2024 as the first stage of personalised ad retrieval. The system narrows a large set of eligible ads to candidates for a later, more expensive ranking stage. Eligibility depends, among other things, on campaign rules. The system must operate within a latency budget that allows the application to load on time. [Meta · Andromeda 2024](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/) [Meta · Andromeda 2024](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/meta/avisos.html", anim_shell="on") }}
@@ -58,6 +56,8 @@ Meta documented Andromeda in 2024 as the first stage of personalised ad retrieva
 In October 2026 Meta described a production version that brings index matching, scoring and top-result selection onto the same GPU. The company reported more than one billion ads scored per second in the retrieval pipeline and a 2.4% increase in Facebook conversions attributed to Andromeda since 2025. These are different measures and periods. [Meta · Andromeda 2026](https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/)
 
 Pipeline throughput describes candidates processed, rather than ads viewed. The source also describes a compute kernel that reaches another throughput figure when measured in isolation. The distinction between the kernel and the full pipeline matters. Better technical performance can allow more candidates to be examined within the same time, but the commercial outcome depends on which are shown and how people respond.
+
+## Which additional sales an advertiser wins
 
 For a gift shop, an ad’s relevance depends on the offer, price and availability. A campaign may get more clicks by showing a popular item that soon sells out. The advertiser should follow retained purchases and contribution after returns. A click alone cannot establish that the purchase was incremental.
 
@@ -91,8 +91,6 @@ A useful decision weighs compute cost against incremental net conversions, not a
 
 ## From an answer to a resolved query
 
-From an answer to a resolved query
-
 Meta offered WhatsApp Business features such as quick replies and away messages from 2019. It also introduced catalogues so small businesses could present products. These tools helped organise conversations before a generative agent was introduced. The usual process is an important comparator because it can already resolve repetitive questions at low cost. [Meta · WhatsApp Business](https://about.fb.com/news/2019/04/bringing-the-whatsapp-business-app-to-iphone/) [Meta · catálogos](https://about.fb.com/news/2019/11/introducing-catalogs-for-small-businesses/amp/) · [Meta · sequence learning](https://engineering.fb.com/2024/11/19/data-infrastructure/sequence-learning-personalized-ads-recommendations/)
 
 In June 2026 Meta announced Business Agent and said more than one million businesses were already using it on WhatsApp and Messenger. The tool can answer questions, recommend catalogue products and book appointments. The business decides when a person steps in. Meta also announced expansion to Instagram and a platform for enterprises connecting systems such as Shopify and Zendesk. [Meta · Business Agent](https://about.fb.com/news/2026/06/meta-business-agent/)
@@ -114,8 +112,6 @@ Customer time matters too. A transfer may reduce staff effort while increasing t
 The cost of a handover includes time spent reading the history and the customer’s effort in explaining the issue again. Sample review can check whether a summary preserves enough context. If the business changes its calendar or cancellation policy, the team should identify when the agent’s information was updated and review cases near that change.
 
 ## Accounts and their denominators
-
-Accounts and their denominators
 
 {{ include_html("snippets/analisis-de-empresas/sp500/meta/escala.html", anim_shell="on") }}
 
@@ -141,8 +137,6 @@ Geographic differences can affect the price mix. An increase in the global avera
 
 ## Two profitability tests
 
-Two profitability tests
-
 For advertising, suppose a hypothetical campaign spends &#36;1,000. A comparable design estimates 40 incremental conversions with the usual system and 50 with new selection. If each conversion contributes &#36;30 after variable costs, attributable contribution is &#36;1,200 and &#36;1,500 respectively. After ad spending, the balances are &#36;200 and &#36;500. Cost per incremental conversion falls from &#36;25 to &#36;20.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/meta/coste.html", anim_shell="on") }}
@@ -150,6 +144,8 @@ For advertising, suppose a hypothetical campaign spends &#36;1,000. A comparable
 If the new selection produces only 30 incremental conversions, contribution is &#36;900 and the balance is −&#36;100. Break-even is about 33.3 conversions, so at least 34 whole conversions are needed to cover spending. These are assumptions, not Meta results. A change in margin per purchase changes the threshold too.
 
 The comparison requires a method for estimating incrementality. Conversions attributed after a click can include purchases that would have happened anyway. Cost per observed conversion can look favourable while cost per incremental conversion is high. A trial should include statistical uncertainty and later returns.
+
+## The cost of resolving an enquiry
 
 For support, suppose there are 1,000 comparable queries a month. The previous process costs &#36;900 and resolves 600 without another contact in the defined window. Cost per resolution is &#36;1.50. The assisted process costs &#36;1,200 and resolves 750, for &#36;1.60 each. More resolutions occur while unit cost worsens.
 
@@ -166,8 +162,6 @@ The examples answer different questions. The advertiser compares incremental con
 In a support experiment, a closure rule might require that an appointment remain valid after a specified period. In advertising, a rule might require a purchase to be kept after the return window. Both avoid counting premature outcomes. Follow-up costs money and can lose cases, so the team should record the share with complete data and check whether missing observations affect one group more.
 
 ## Governance and limits of the thesis
-
-Governance and limits of the thesis
 
 In advertising, the platform decides how to retrieve candidates within campaign conditions. The advertiser controls objectives, budget and offer. To assess the result, they need to distinguish system changes from changes in price, availability and audience. An incrementality test should define who was eligible before exposure and how conversions are observed.
 

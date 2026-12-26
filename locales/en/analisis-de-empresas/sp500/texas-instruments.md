@@ -31,6 +31,8 @@ The company operates assembly and test facilities and has failure-analysis teams
 
 {{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/recorrido.html", anim_shell="on") }}
 
+Returns reveal defects that passed inspection. Moving production raises the reverse question. Which signals from the original factory remain reliable on the new line?
+
 Test records and return records refer to different moments. Linking them requires compatible identifiers and a history of changes. A return without a verifiable match leaves the cause open. Including only easily matched returns may favour certain products. The team should count excluded records and explain their absence before extending results to the whole production run.
 
 ## An existing basis for comparison

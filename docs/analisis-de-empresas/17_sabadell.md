@@ -4,7 +4,7 @@ description: "Cómo se usa el modelo para seleccionar transferencias y cómo lee
 lang: es
 seo_title: "Banco Sabadell y la IA que ayuda a decidir qué transferencia revisar"
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video_date: 2026-12-21
 video: 17_sabadell-video.mp4
 video_poster: 17_sabadell-video.jpg
@@ -80,6 +80,10 @@ La tentación es dividir las 55 detecciones atribuidas al modelo entre las 160 r
 {{ include_html("snippets/analisis-de-empresas/sabadell/coincidencias.html", anim_shell="on") }}
 
 **Dos resultados compatibles con el titular.** En un extremo, las reglas también habrían señalado las 55 operaciones. El valor del modelo dependería de si adelantó la intervención o ahorró revisiones. En el otro, ninguna regla las habría señalado. Aun así, habría que averiguar qué alertas perdieron su turno para que el equipo pudiera investigar esas 55. Con una cola de trabajo limitada, cada cambio de prioridad afecta a otro cliente.
+
+La pregunta que dejan las 55 detecciones de Sabadell es cuántas habrían llegado igualmente a la mesa del analista. Reproduciría las reglas vigentes en la fecha de cada transferencia, con sus umbrales de entonces. Una coincidencia aún puede ser útil si la señal nueva llegó a tiempo para detener el pago y la anterior habría llegado tarde.
+
+{{ include_html("snippets/analisis-de-empresas/sabadell/contraste.html", anim_shell="on") }}
 
 ## Una llamada puede dejar dos rastros distintos
 

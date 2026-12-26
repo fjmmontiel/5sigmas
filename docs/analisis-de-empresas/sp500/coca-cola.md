@@ -48,6 +48,8 @@ The Coca-Cola Company ha descrito un algoritmo propio de pedido sugerido y usos 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/recorrido.html", anim_shell="on") }}
 
+El minorista puede corregir la cantidad antes de enviar el pedido. El equipo de producto puede descartar un concepto de bebida antes de preparar la primera muestra. Ambas decisiones dejan una pista sobre qué evidencia faltaba.
+
 ## La red comercial
 
 El sistema reúne a la compañía y a embotelladores con responsabilidades propias. La sugerencia de pedido puede influir en una decisión del comerciante y en la distribución del socio. El ingreso adicional de una tienda no se convierte íntegramente en ingreso del emisor. El efecto depende del producto, del contrato y de si la demanda se desplaza desde otro artículo.

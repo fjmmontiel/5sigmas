@@ -51,6 +51,8 @@ A close brings together sales, costs and adjustments. If two markets classify a 
 
 Forecasting raises an additional question. A model can reduce average error while continuing to miss a small, volatile market. Error depends on the horizon, the variable being forecast and the weight assigned to each market. Forecasts should be compared as issued on the same date, using information available then. If the model receives information from after the forecast date, the evaluation overstates its usefulness. Human review can change a forecast using commercial knowledge that has yet to appear in historical series.
 
+## What changes at the close
+
 A business test can follow equivalent closes over several periods. It would record preparation, reconciliation and review hours, together with subsequent corrections and time spent resolving exceptions. For forecasts it would retain dated versions and later actuals by market. An absolute error measure can be accompanied by a review of bias, since systematic overestimation of demand has consequences for purchasing and inventory. Finance should agree on acceptance criteria before methods are compared.
 
 The cost of change includes maintaining definitions, resolving integration incidents and training teams. A model can save time in initial preparation while shifting work to review. The comparison should follow the report through approval. If the team uses released time to investigate more variances, it is useful to record how many additional investigations end in documented decisions. An automatically generated explanation also gives no assurance that the economic cause it identifies is correct.
@@ -72,6 +74,8 @@ The company attributed a reduction of more than 70 percent in the time and cost 
 A digital master can represent the shape, surface and appearance of a product. From it, teams can prepare angles and compositions for several channels. Each market needs to validate that the packaging matches the relevant commercial presentation. Text, languages, promotions and labelling requirements can vary. An asset using the wrong package version may require rework and delay publication. Local review cost is part of the service economics.
 
 Reuse can create value without generating images through AI. A team can start from a common representation and adapt the composition with conventional tools. To measure the additional contribution of a generative feature, both methods should be compared using the same master. To evaluate the full decision to create the master, a comparison with separate production by market is also relevant. These questions have different initial costs and horizons.
+
+[NVIDIA describes Nestlé’s use of digital assets](https://blogs.nvidia.com/blog/retail-agentic-physical-ai/). Assessing when a variant is ready calls for a delivery criterion such as the [GS1 product image specification](https://ref.gs1.org/standards/product-image-specification/). When a market changes its label, an image can preserve the shape of the pack yet become obsolete in that country. I would measure time until the last published copy was replaced.
 
 ## An approved variant still has to arrive on time
 
@@ -108,6 +112,8 @@ The comparison assumes twelve accepted assets under each method, equivalent qual
 Each assisted variant saves CHF 200 in preparation. Nine variants are needed to cover the CHF 1,800 incremental cost. At nine the balance is zero and at ten it is CHF 200, with everything else unchanged. If assistance generates an additional CHF 100 of local review per asset, the unit saving falls to CHF 100 and eighteen variants are needed to cover the cost. With twelve, the balance would be negative CHF 600. The result depends on work through approval and the actual number of usable assets.
 
 {{ include_html("snippets/analisis-de-empresas/europa/nestle/mercados.html", anim_shell="on") }}
+
+## How much of a pack can be reused
 
 The calculation assumes that all twelve markets need variants and that the master remains valid. A packaging change may require updates to geometry, labels and materials. If the product changes halfway through a campaign, some assets may need a second approval. The comparison should retain versions and link corrections to their causes. A tool error, a commercial change and a mandatory packaging update create costs worth distinguishing when deciding which process to improve.
 

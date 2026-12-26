@@ -48,6 +48,8 @@ En Aramark, un registro de comida o ubicación puede llegar con categorías dist
 
 {{ include_html("snippets/analisis-de-empresas/sp500/palantir/recorrido.html", anim_shell="on") }}
 
+Para probar un cambio de pedido se puede observar el recorrido de la mercancía. Para probar una clasificación de Aramark hay que volver al registro original y comprobar qué categoría correspondía.
+
 Palantir suministra la plataforma y participa en la integración. Los clientes operan los procesos y el material público recoge resultados comunicados en casos comerciales. Para valorar el negocio hay que seguir dos recorridos distintos. Uno va desde una recomendación hasta un coste evitado del cliente. El otro va desde el uso del software hasta los ingresos y costes del proveedor. Los documentos no permiten unir ambas cuentas para estos clientes.
 
 La comparación útil parte de una alternativa que ya funciona. General Mills podría utilizar planificación basada en restricciones y revisiones manuales. Aramark podría mantener diccionarios de categorías con una cola de excepciones. Una plataforma añade valor cuando mejora resultados verificados frente a esas alternativas después de incluir integración y operación. Si los datos de origen son incompletos, el equipo debe distinguir una mala recomendación de una restricción que nunca estuvo disponible.

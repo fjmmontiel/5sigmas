@@ -103,6 +103,8 @@ El comparador necesita el mismo material de partida que el sistema candidato. Si
 
 La unidad de análisis puede ser un defecto confirmado asociado a una posición. Varias imágenes del mismo daño se agruparían para evitar que una secuencia larga multiplique los aciertos. Además de los avisos emitidos, revisaría una muestra de tramos sin alertas. De otro modo, el equipo conocería qué proporción de avisos resulta correcta y dejaría sin medir los daños que ninguno de los métodos detectó.
 
+La [estrategia digital de Sacyr Agua](https://sacyr.com/web/sacyr-agua/desarrollamos-valor-diferencial/digitalizacion) explica dónde encaja la analítica en la gestión de la red. Una [demostración de campo de la EPA](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100C8E0.TXT) ofrece una referencia independiente para comparar técnicas de inspección. Para contrastar VIDIA reservaría tramos de materiales y diámetros distintos. En cada grupo mediría por kilómetro los defectos omitidos y los minutos que el técnico dedica a corregir el informe.
+
 ## Una prueba que puede mostrar que no compensa
 
 Supongamos una prueba hipotética sobre 20 km de vídeo de varios tramos. Antes de empezar se fijan las categorías, la tolerancia de ubicación y qué se considera un daño grave. Los dos métodos reciben las mismas grabaciones. Un equipo independiente revisa el material y adjudica los desacuerdos. Se conserva la longitud realmente visible y se registra por separado la que no puede evaluarse. Las cifras siguientes son supuestos de cálculo y no resultados de Sacyr.

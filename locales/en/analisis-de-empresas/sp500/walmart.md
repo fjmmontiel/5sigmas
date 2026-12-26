@@ -5,7 +5,7 @@ description: From finding a product to building a basket · Planning overnight r
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -32,6 +32,8 @@ Walmart offers Sparky to help shoppers find and compare items. It has also descr
 The chain’s scale magnifies small differences per order or shift. It also multiplies the cost of a repeated error. An attractive recommendation may point to an item that has sold out, while a task plan may become outdated before a shift begins. The economic decision needs to count those exceptions and the time spent resolving them.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/walmart/recorrido.html", anim_shell="on") }}
+
+An accurately read list can still lead to an incomplete order if the item is in the stockroom. Restocking time connects the promise in the basket to actual fulfilment.
 
 ## The existing infrastructure
 

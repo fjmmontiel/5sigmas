@@ -2,7 +2,7 @@
 title: "Amadeus. Who executes the booking when the trip starts in a chat?"
 description: "A booking and a flight change reveal which Amadeus systems participate and which revenues can be attributed to each layer."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Amadeus. Who executes the booking when the trip starts in a chat?"
 video_date: 2026-12-21
@@ -24,7 +24,7 @@ The favorable hypothesis is that integrations allow more valid changes to be com
 
 Amadeus began as a global distribution system, or GDS, founded in 1987 by Air France, Iberia, Lufthansa and SAS. The platform began operating in 1992. In 2000 British Airways and Qantas contracted for Altéa, extending Amadeus into passenger service systems. The flotation prospectus explains that travel providers paid for distribution bookings and part of the fee could fund agency incentives. Altéa included charges per passenger boarded. These historical models remain useful when reading the accounts. [A2]
 
-In distribution, an agency searches for an offer and can create a booking through the platform. The airline supplies the content and may retain its own inventory and servicing systems. In Air IT, Amadeus supplies software airlines use for operations such as reservations, inventory and passenger service. Altéa and Navitaire New Skies serve different airlines. One trip can pass through distribution and the airline system, or use only one Amadeus layer. [A3] [A4]
+In distribution, an agency searches for an offer and can create a booking through the platform. The airline supplies the content and may retain its own inventory and servicing systems. In Air IT, Amadeus supplies software airlines use for operations such as reservations, inventory and passenger service. Altéa and Navitaire New Skies serve different airlines. One trip can pass through distribution and the airline system, or use only one Amadeus layer. [A3][A3], [A4][A4]
 
 <figure>
   <img src="/assets/images/amadeus/herre.jpg" width="1440" height="2025" style="width:100%;max-width:440px;height:auto" loading="lazy" decoding="async" alt="Herre building in Madrid">
@@ -37,7 +37,7 @@ The distinction also changes the billing question. Distribution can generate rev
 
 ## What the accounts show
 
-The 2025 and nine-month 2026 management reviews publish revenues and units for both lines. The table uses current euros and volumes from the same period. Ratios are our calculations from the published figures. [A3] [A4]
+The 2025 and nine-month 2026 management reviews publish revenues and units for both lines. The table uses current euros and volumes from the same period. Ratios are our calculations from the published figures. [A3][A3], [A4][A4]
 
 | Period and line | Revenue, €m | Units, millions | Approximate ratio |
 |---|---:|---:|---:|
@@ -46,7 +46,7 @@ The 2025 and nine-month 2026 management reviews publish revenues and units for b
 | 9M26 · Air Distribution | 2,391.5 | 359.2 bookings | €6.66/booking |
 | 9M26 · Air IT Solutions | 1,852.0 | 1,708.8 passengers boarded | €1.08/passenger |
 
-The distribution ratio divides segment revenue by agency air bookings. The Air IT ratio divides revenue by passengers boarded covered by the Altéa or Navitaire New Skies reservation and inventory modules. Both track the aggregate relationship between revenue and activity. Air IT also includes airport solutions and professional services. Distribution includes agency software revenue and other lines not directly tied to booking counts. Neither ratio reveals what an airline pays for a particular change or what Amadeus retains after costs. [A3] [A4]
+The distribution ratio divides segment revenue by agency air bookings. The Air IT ratio divides revenue by passengers boarded covered by the Altéa or Navitaire New Skies reservation and inventory modules. Both track the aggregate relationship between revenue and activity. Air IT also includes airport solutions and professional services. Distribution includes agency software revenue and other lines not directly tied to booking counts. Neither ratio reveals what an airline pays for a particular change or what Amadeus retains after costs. [A3][A3], [A4][A4]
 
 In 2025 distribution grew 5.9% in euros and 8.0% at constant currency. Bookings rose 2.8% and revenue per booking increased 5.0% at constant currency. The company attributes much of the unit improvement to renegotiations, new agreements and inflation. Air IT revenue grew 6.4% in euros and 8.7% at constant currency. Passengers increased 3.8% and revenue per passenger rose 4.7% at constant currency. Sales of additional solutions, Nevio and airport and professional services contributed to the evolution. [A3]
 
@@ -58,7 +58,7 @@ Constant-currency percentages use the company's conversion method. Changes betwe
 
 ## The chat finds an offer and someone must issue it
 
-SkyLink lets users search for and manage trips from Teams and Slack. Amadeus announced its acquisition in February 2026. In the published McKinsey case, SkyLink dates the pilot to October 2024 and the formal North American launch to April 2025. The provider reports over 30,000 completed bookings, 99 seconds average booking time and 96% satisfaction. BCD Travel lists SkyLink in its catalogue for search, booking and changes. [A5] [A6]
+SkyLink lets users search for and manage trips from Teams and Slack. Amadeus announced its acquisition in February 2026. In the published McKinsey case, SkyLink dates the pilot to October 2024 and the formal North American launch to April 2025. The provider reports over 30,000 completed bookings, 99 seconds average booking time and 96% satisfaction. BCD Travel lists SkyLink in its catalogue for search, booking and changes. [A5][A5], [A6][A6]
 
 The BCD listing confirms the commercial offering. The SkyLink case describes agency content integrated through Sabre and Amadeus content being added for Europe. When automation cannot complete the work, Amex GBT provides assistance according to the provider's account. The publication does not break down the 30,000 bookings by GDS or say what share passed through Amadeus. It also gives no complete measurement period or satisfaction methodology. Average booking time does not show how long an exception takes to resolve. [A6]
 
@@ -68,7 +68,7 @@ The McKinsey case identifies Sabre as the route for agency content and Amex GBT 
 
 {{ include_html("snippets/analisis-de-empresas/amadeus/avisos.html", anim_shell="on") }}
 
-How much did Amadeus pay for SkyLink? The €58.8m of M&A cash flows in the first nine months of 2026 relates mainly to SkyLink. The aggregate figure does not isolate its purchase price. The accounts also lack the revenue and margin detail needed to calculate the return. We can, however, trace a booking. [A5] [A4]
+How much did Amadeus pay for SkyLink? The €58.8m of M&A cash flows in the first nine months of 2026 relates mainly to SkyLink. The aggregate figure does not isolate its purchase price. The accounts also lack the revenue and margin detail needed to calculate the return. We can, however, trace a booking. [A5][A5], [A4][A4]
 
 {{ include_html("snippets/analisis-de-empresas/amadeus/reserva-chat.html", anim_shell="on") }}
 
@@ -96,7 +96,7 @@ The product decision has costs. Integrating each airline's rules and data requir
 
 Participant incentives also matter. Lufthansa Group's guide sets distribution charges for certain tickets and provides exceptions by channel and NDC agreements. The charge belongs to the airline's commercial policy. It can change the buyer's route cost, while its receipt by Amadeus cannot be assumed. The comparison must consider the applicable ticket and agreement conditions. [A11]
 
-The pattern also appears in hotels. Amadeus announced in June a commerce offering for customers of its central reservation system, iHotelier or GDS. Google described in August the start of hotel booking in AI Mode in English in the United States with identified partners. The hotel or platform acts as merchant and handles customer service, while Google mentions Google Pay. The list does not identify Amadeus. Each partner's infrastructure and corresponding remuneration remain unknown. [A12] [A13]
+The pattern also appears in hotels. Amadeus announced in June a commerce offering for customers of its central reservation system, iHotelier or GDS. Google described in August the start of hotel booking in AI Mode in English in the United States with identified partners. The hotel or platform acts as merchant and handles customer service, while Google mentions Google Pay. The list does not identify Amadeus. Each partner's infrastructure and corresponding remuneration remain unknown. [A12][A12], [A13][A13]
 
 ## From a change request to a reissued ticket
 

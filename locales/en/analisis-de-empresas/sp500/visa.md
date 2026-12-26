@@ -61,6 +61,8 @@ Authorisation infrastructure has a bounded purpose. A signal can arrive on time 
 
 Net loss can differ across issuers with different portfolios. An aggregate comparison needs stable weights and a category breakdown. If the mix changes, the mean can improve even when each category stays unchanged. Retain group results and explain which population the average represents.
 
+Visa describes [fraud scoring](https://www.visa.com/en-us/thought-leadership/risk-fraud/what-is-fraud-scoring) separately from its [authorisation solutions](https://www.visa.com/en-us/solutions/fraud-management/payment-authorization). An issuer can use the same score to request an extra check or decline a payment. To estimate the cost of that choice I would follow retries by the same shopper at the same merchant. Recovering the sale minutes later changes both the commercial loss and the support workload.
+
 ## A signal does not approve the payment
 
 Visa estimates that Visa Advanced Authorization helped prevent $27 billion in fraud in 2022. The page also describes issuers’ role in authorising payments, but does not provide the decision-level detail connecting a risk signal to confirmed fraud. [Visa summarises its use of AI in payments](https://corporate.visa.com/en/sites/visa-perspectives/innovation/thirty-years-of-ai-and-counting.html); the amount is an aggregate corporate estimate, not demonstrated net savings for each participant.
@@ -142,6 +144,8 @@ For a hypothetical risk test, assume one million purchases per month. An improve
 With 120 additional legitimate declines the balance falls to −&#36;200. Break-even is 112 declines with the other assumptions fixed. Cost per decline represents margin and friction valued by the participant, not the full purchase amount. If loss allocation changes, repeat the calculation for each company. Decisions require mature losses and an equivalent comparison.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/visa/coste.html", anim_shell="on") }}
+
+## The cost of processing an invoice
 
 For the pilot, assume 5,000 monthly invoices, four net minutes recovered per invoice and &#36;30 per hour. Capacity is worth &#36;10,000. With &#36;8,000 incremental cost, the balance is &#36;2,000. If only three minutes are recovered, value is &#36;7,500 and the balance −&#36;500. Break-even is 3.2 minutes per invoice under these assumptions.
 

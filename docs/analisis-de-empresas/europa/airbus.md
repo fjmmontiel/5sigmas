@@ -65,6 +65,8 @@ La presentación comercial de noviembre de 2026 incluye para easyJet 120 cancela
 
 {{ include_html("snippets/analisis-de-empresas/europa/airbus/escala.html", anim_shell="on") }}
 
+## La cancelación que habría sufrido la aerolínea
+
 **Caso de trabajo ilustrativo.** Una aerolínea recibe una señal que podría afectar a la disponibilidad futura de una aeronave comercial. El equipo autorizado evalúa la información conforme a sus procedimientos y decide si hace falta una intervención. Si puede organizarla sin retirar un vuelo previsto, el operador puede evitar parte del coste de una cancelación. Si el aviso no resulta útil, la revisión consume tiempo. Este ejemplo describe una decisión económica general y no un procedimiento técnico ni un suceso identificado de easyJet.
 
 El contrafactual es difícil porque un vuelo que salió no muestra por sí mismo que habría sido cancelado. La atribución exige definir qué evidencia permite estimar la incidencia que habría ocurrido sin el servicio. Una revisión retrospectiva puede identificar avisos vinculados a decisiones, pero debe considerar otras razones por las que el vuelo habría operado. Las condiciones de flota, el calendario y la disponibilidad de recursos influyen en el resultado. Una comparación entre períodos puede confundirse con cambios de operación.
@@ -81,7 +83,7 @@ El despliegue puede evaluarse por etapas cuando los equipos lo permiten. Una inc
 
 {{ include_html("snippets/analisis-de-empresas/europa/airbus/coste.html", anim_shell="on") }}
 
-### Medir el beneficio por vuelo expuesto
+## Medir el beneficio por vuelo expuesto
 
 Supongamos dos grupos comparables de 1.000 vuelos. En el proceso habitual se producen cuatro cancelaciones de la categoría definida para la prueba. En el grupo con el servicio se producen tres. La diferencia es una cancelación por 1.000 vuelos. Si el coste incremental evitado de esa cancelación es 18.000 euros, la reducción aporta ese importe antes de costes del servicio. Son cifras hipotéticas y no resultados de Airbus o easyJet.
 
@@ -132,6 +134,8 @@ La cifra casi 80 comunicada por Airbus para easyJet no permite recalcular esta c
 
 La documentación de una incidencia tiene valor cuando permite relacionar la observación con una aeronave y una revisión concreta. Una imagen sin contexto puede obligar a repetir trabajo para localizar lo observado. Un registro consistente puede facilitar la revisión posterior. La fuente pública no cuantifica cuánto tiempo se ahorra ni demuestra que IKSANA haya sustituido una inspección autorizada. El resultado depende de cómo se integra la información en el proceso de calidad.
 
+## Revisar un daño antes de liberar el avión
+
 **Caso de trabajo ilustrativo.** Durante una inspección de superficie, una herramienta propone un hallazgo y conserva un registro para revisión. El personal responsable contrasta la observación con los criterios aplicables y decide su tratamiento. Una propuesta incorrecta puede requerir una revisión adicional. Una observación omitida puede generar un riesgo que no aparece en el coste inmediato. El ejemplo se limita a la organización del registro y de la revisión. No describe procedimientos de inspección o reparación de una aeronave.
 
 La evaluación debe mantener constante la exigencia de calidad. Contar menos reinspecciones puede parecer una mejora si el equipo deja de revisar casos difíciles. Para interpretar el resultado hay que contrastar las observaciones con una referencia independiente autorizada y revisar los errores que se descubren después. El coste de revisar propuestas incorrectas pertenece al cálculo. También hay que distinguir hallazgos de distinta complejidad y estaciones con cargas diferentes.
@@ -140,7 +144,7 @@ Una revisión tiene dos productos que conviene medir por separado. El primero es
 
 La calidad de la evidencia depende de que los registros sigan siendo accesibles y de que los responsables puedan asociarlos a la revisión correcta. La integración con los sistemas de producción y los cambios de versión tienen costes. También hace falta definir quién verifica el resultado cuando una propuesta es ambigua. El artículo no presupone que una puntuación del modelo autorice una aceptación de calidad. La autoridad de decisión permanece en el proceso aprobado.
 
-### Comparar el coste de revisión por aeronave
+## Comparar el coste de revisión por aeronave
 
 Un ejemplo hipotético considera 100 aeronaves comparables. El proceso habitual requiere 12 reinspecciones en ese conjunto. Con el apoyo digital se necesitan ocho, manteniendo el mismo criterio de aceptación y la misma calidad comprobada. Si cada reinspección evitada cuesta 3.000 euros de trabajo y demora incremental, cuatro menos representan 12.000 euros. Si el coste adicional de herramienta y revisión es de 9.000 euros, el saldo es 3.000 euros. Estas cantidades son supuestos propios y no cifras de IKSANA.
 

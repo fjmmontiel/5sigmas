@@ -22,6 +22,8 @@ Siemens sells tools designed for precisely this part of the work. Its strategy c
 
 {{ include_html("snippets/analisis-de-empresas/europa/siemens/recorrido.html", anim_shell="on") }}
 
+An engineer might accept a code suggestion and reject the first part made after the change. The tests between those decisions determine how much work was saved.
+
 ## The business funding the transformation
 
 Siemens closed fiscal 2026 on 30 September with revenue of €83.4 billion, compared with €78.9 billion in the previous year. The company reported €10.9 billion in digital business revenue, up 16%. Digital Industries software reached €7.211 billion, compared with €6.174 billion in 2025. Nominal growth was approximately 17% and comparable growth was 13%. The difference between the two rates reflects the currency and portfolio adjustments the company applies. [2026 results][resultados] · [Annual report, section 3.2][informe]

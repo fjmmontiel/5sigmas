@@ -48,6 +48,8 @@ En soporte, una situación equivalente empieza cuando el cliente busca ayuda den
 
 {{ include_html("snippets/analisis-de-empresas/sp500/cisco/recorrido.html", anim_shell="on") }}
 
+En una oportunidad comercial importa quién da el siguiente paso. En una incidencia importa además cuánto tarda el especialista en recibir contexto suficiente para actuar.
+
 Estos dos recorridos permiten examinar una decisión concreta de Cisco. En ventas importa cuánto cuesta preparar una revisión fiable de la cartera. En soporte importa cuánto cuesta cerrar una incidencia sin que reaparezca. El volumen de solicitudes a un modelo describe actividad de la plataforma, mientras que los ingresos y el beneficio describen el conjunto del negocio. Ninguna de esas magnitudes revela por sí sola el ahorro de los recorridos estudiados.
 
 La investigación se centra en herramientas que utiliza Cisco para su propio trabajo y en la operación de soporte que presta a sus clientes. La frontera importa porque una mejora para el cliente puede exigir más trabajo interno. Una guía mejor puede evitar un contacto, pero también llevar al cliente hacia una comprobación que antes realizaba un ingeniero. Evaluar ambos lados requiere observar el resultado del caso, el tiempo del cliente y el esfuerzo del personal, incluidos los contactos posteriores.

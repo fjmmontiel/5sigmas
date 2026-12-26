@@ -37,7 +37,7 @@ A useful signal must reach someone who can interpret it. Engine Health Monitorin
 
 In 2020 Rolls-Royce reported that more than 11,000 engines were connected to its AI-enabled predictive maintenance systems and that it monitored about 3,000 engines in flight at a time. These figures describe that period. The first is a connected population and the second approximate concurrency. Adding them would double count overlapping engines, while treating concurrency as the annual number of distinct engines would change the unit. Neither figure measures failures avoided. The EHM description explains the service without automatically updating the 2020 figures to 2026. [Rolls-Royce, 2020 account](https://www.rolls-royce.com/media/our-stories/insights/2020/ethical-ai-in-op-practice.aspx).
 
-### Measuring follow-up
+## Measuring follow-up
 
 It helps to distinguish the signal, its review and the action. An early but nonspecific alert may consume specialist time without changing the schedule. A late alert may provide correct information and leave little room to reorganise resources. Counting alerts alone rewards both outcomes equally. A business review should count alerts examined, documented decisions and hours consumed, alongside the distribution of time between the first useful signal and the decision. Each denominator should remain available by engine family and period.
 
@@ -45,7 +45,7 @@ Consider two engines in the same family with different service histories because
 
 It also matters to record cases where no action was taken. A list containing only alerts that led to a visit removes the work spent reviewing signals that were dismissed. That review has a cost even when the final decision is to keep monitoring. Conversely, a case with no prior alert requires separate investigation before it can be classified as a detection failure. Causes may lie outside the available data or in an operational decision unrelated to the system. Public evidence does not establish false-positive or false-negative rates for EHM.
 
-### Lead time and context
+## Lead time and context
 
 The distinction between observation and decision becomes particularly important when a customer must confirm an availability window. A commercial lead may need to communicate a forecast before enough information exists to commit to a visit. At that point, an interval and a review date can convey uncertainty. A single date presented as firm too early may require commitments to be renegotiated later. The value of advance notice depends on information arriving while meaningful options remain open.
 
@@ -65,7 +65,7 @@ Microsoft's October 2026 account places MRO Optimiser within a wider sales, inve
 
 {{ include_html("snippets/analisis-de-empresas/europa/rolls-royce/avisos.html", anim_shell="on") }}
 
-### What the evidence establishes
+## What the evidence establishes
 
 That sequence matters. The planning programme already included optimisation and organisational changes. Agents appear as an exploration intended to extend coordination capability. The article describes exercises that previously involved four or five people for about a week and could be materially reduced. It gives no comparable subsequent duration or series of hours actually saved. It also does not identify what share of visits used each component. Reporting a specific reduction as an observed result would go beyond the published account.
 
@@ -75,7 +75,7 @@ Common information can create value before agents are introduced. A shared calen
 
 A useful review preserves the decision history. The team should be able to reconstruct which alternatives were available, which constraints ruled out a slot and who approved a change. When a recommendation is modified, recording the reason helps distinguish data errors, commercial changes and limitations of the method. The record matters equally when the decision is to retain the plan. A tool that proposes many changes can appear active while increasing coordination work and uncertainty for airlines.
 
-### A scheduling decision
+## A scheduling decision
 
 Imagine two candidate slots in a civil network. The first allows an early start with a tight material availability window. The second starts later and has a firmer supply commitment. The planner must assess what happens if the first date moves and which other visits depend on it. This example does not describe an actual Rolls-Royce case. It shows why ranking slots solely by start date can produce a fragile schedule. The decision needs to identify the conditions under which each option would be preferable.
 
@@ -90,6 +90,8 @@ A planning test should retain the starting plan and every accepted change. The r
 The planning exercises described as potentially reducible involved four or five people for roughly a week. That statement specifies neither full-time dedication nor annual frequency. Calculating hours requires both. A calendar week may include waiting and part-time work. The sound approach is to measure actual hours per comparable exercise and record the number of exercises. Only then can released annual capacity be estimated, with uncertainty around adoption and frequency.
 
 The company and its partners also need to distinguish the usefulness of a recommendation from the ability to execute it. A mathematically attractive schedule may depend on a pending confirmation. The team can retain a conditional option and record the deadline for confirming it. When new information arrives, the change must be reviewed against the whole set of commitments. Update frequency has its own coordination cost. A policy that reopens every decision after every update can create more work than a grouped review of changes with similar importance.
+
+The contract changes how a schedule should be read. [TotalCare](https://www.rolls-royce.com/products-and-services/civil-aerospace/services/totalcare) includes predictive maintenance planning and work scope definition. Rolls-Royce discusses [shop visit costs](https://www.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/investors/capital-markets-day/shop-visit-cost.pdf#page=2) separately. Moving a visit forward can free up a critical slot for the airline while using up parts with remaining service life. An evaluation of the scheduler should track both consequences by engine serial number.
 
 ## A useful date depends on the whole workshop
 
@@ -119,7 +121,7 @@ The first half of 2026 included 712 shop visits under long-term service agreemen
 
 These figures describe a large operation and changing profitability, but cannot allocate margin among planning, prices, contract mix, volume and other factors. Accounting margin can vary with revenue recognition and changes in estimates for long-term service contracts. A scheduling improvement may benefit the airline, the manufacturer or both, depending on the contract. Converting days into money requires identifying who pays the cost and which expenditure or revenue actually changes. The divisional margin does not provide that unit price.
 
-### A hypothetical calculation
+## A hypothetical calculation
 
 I propose a hypothetical test focused on a planning decision. Select 20 comparable visits during an evaluation period. Under the usual procedure, average unavailability attributable to the process under consideration would be 25 days per visit. Assisted planning is hypothesised to reduce it to 24 days. The difference would be 20 engine-days in total. Assume each day avoided demonstrably reduces a contractual cost of £1,000 for the party being evaluated. Gross benefit would be £20,000. These are calculation assumptions and are not figures published by Rolls-Royce.
 
@@ -133,7 +135,7 @@ For the same period, assign £15,000 of incremental system cost and £3,000 of a
 
 Incremental cost should include integration, data maintenance, oversight and service consumption where they apply to the period. If part of the investment serves other uses, the allocation rule should be documented and the result tested with and without that shared cost. Released planning hours may have capacity value, although they become cash savings only if expenditure falls or a hire is avoided. Record those hours separately to avoid counting them again within the daily cost avoided. The cost of rescheduling and exceptions should also remain visible.
 
-### Test design
+## Test design
 
 The test is falsifiable if the eligible population and measure of unavailability are fixed before it begins. The clock might start when the engine becomes unavailable to the customer and end when it becomes available again under an agreed definition. Time inside the workshop is a different measure and can be recorded separately. External waits, customer-requested changes and visits still open at the cutoff must be documented. Excluding long visits that remain unfinished would bias the average towards favourable outcomes.
 
@@ -149,7 +151,7 @@ The relationship between service activity and the income statement requires care
 
 The 712 LTSA visits in the half year include different work categories. Comparing 294 large-engine major visits with 217 a year earlier provides information about mix. It is not a utilisation rate for all shops. Calculating utilisation would require available and consumed hours for the relevant capacity. A shop may have nominally free slots and lack availability of a particular resource. An aggregate occupancy measure would conceal that constraint. The evaluation should retain the effective capacity available when each decision was made.
 
-### From avoided days to money
+## From avoided days to money
 
 In the economic example, the currency is sterling and the assumption concerns the cost actually avoided per engine-day. If a contract pays a fixed fee independent of duration, marginal cost could be very different from the average cost of a visit. Contractual thresholds may also apply. In that case, calculate the amount for each case under its applicable rule and sum the results. Multiplying days by a rate is valid only under the stated linear assumption.
 

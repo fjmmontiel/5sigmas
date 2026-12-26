@@ -54,6 +54,8 @@ Al cierre de 2025, el valor neto ajustado de activos fue de 1.087,1 miles de mil
 
 {{ include_html("snippets/analisis-de-empresas/europa/investor-ab/valor.html", anim_shell="on") }}
 
+## Cómo cambia el valor de las participaciones
+
 La actualización de septiembre de 2026 sitúa el valor neto ajustado en 1.258,0 miles de millones de coronas y 411 por acción. Investor comunicó un cambio trimestral de 43,3 miles de millones, un 4 %. Para los nueve meses informó de un crecimiento del valor neto ajustado del 17 % y una rentabilidad total para el accionista del 24 %, frente al 11 % del índice SIXRX. La evolución del valor de los activos y la rentabilidad de la acción responden a definiciones distintas. La rentabilidad del accionista incorpora la evolución bursátil y los dividendos según la metodología aplicable. La cotización puede cambiar respecto al valor de los activos. Las cifras tampoco identifican la contribución de la IA. [Investor AB, estado de gestión enero-septiembre de 2026](https://www.investorab.com/press/interim-management-statement-january-september-2026-2488317).
 
 El mismo informe presenta activos ajustados totales de aproximadamente 1.282 miles de millones de coronas. Las cotizadas representaban 949, Patricia Industries 242 e inversiones en EQT 95. Las proporciones publicadas eran 74 %, 19 % y 7 % de los activos totales, respectivamente. Son cifras redondeadas de una presentación. Los importes de los tres bloques y el total publicado pueden diferir por otros activos y pasivos y por redondeo. La deuda neta y los demás ajustes explican el paso al valor neto ajustado. Para comparar periodos conviene utilizar la conciliación completa del informe. Los porcentajes de activos tampoco representan porcentajes de ventas o empleados. [Investor AB, presentación del tercer trimestre, página 4](https://www.investorab.com/sites/investorab/files/pr/interim-management-statement-january-september-2026.pdf#page=4).
@@ -87,6 +89,8 @@ Sarnova presentó en noviembre de 2026 agentes activos en ventas, atención al c
 En atención al cliente, una llamada evitada puede significar que la consulta quedó resuelta por otro canal. También puede significar que el cliente abandonó el intento o volvió a escribir más tarde. Para conocer el resultado conviene vincular los contactos de una misma consulta durante una ventana definida. Una respuesta rápida puede requerir una revisión posterior. El tiempo del agente, la espera del cliente y el plazo hasta la resolución son medidas diferentes. La satisfacción declarada necesita una tasa de respuesta y una composición comparable de usuarios para interpretar cambios.
 
 La atención sanitaria puede involucrar información sensible. Una evaluación empresarial debe delimitar qué consultas administrativas son elegibles y cómo se trasladan las excepciones a personal autorizado. La revisión de costes puede utilizar datos agregados y conservar los controles aplicables de privacidad. El objetivo aquí es medir la atención y su coste, sin prescribir decisiones clínicas. Si un caso requiere intervención humana, el tiempo de esa intervención pertenece al coste completo del servicio. Una reducción de llamadas acompañada de más correos o derivaciones puede desplazar carga entre equipos.
+
+El [cierre de la adquisición de Sarnova por Patricia Industries](https://www.investorab.com/press/patricia-industries-acquisition-sarnova-completed-1564775) sitúa la actividad comercial dentro de la cartera. Para seguir el efecto hasta Investor AB habría que aislar primero el margen de los pedidos adicionales en Sarnova, descontar el coste de atenderlos y comprobar después cuánto efectivo quedó disponible para reinvertir o distribuir.
 
 ## La decisión vive en la participada
 
@@ -122,6 +126,8 @@ Supongamos que, a esa escala, la regla convencional produce 30 ventas y la clasi
 Las seis ventas adicionales aportan 24.000 coronas antes del coste incremental. Después de restar 18.000, la diferencia es de 6.000. El punto de equilibrio es de 4,5 ventas adicionales al margen supuesto. En una campaña con ventas enteras se necesitan al menos cinco para cubrir el coste. Con cuatro ventas adicionales, el margen incremental sería de 16.000 y el saldo de menos 2.000. Con cinco, el saldo sería de 2.000. Estas cifras cambian si la mezcla de productos altera el margen por venta o si el coste de atender cada oportunidad difiere entre métodos.
 
 {{ include_html("snippets/analisis-de-empresas/europa/investor-ab/coste.html", anim_shell="on") }}
+
+## El rendimiento de cada contacto comercial
 
 La tasa de ventas por contacto puede resultar engañosa si algunos clientes compran igualmente. Para medir ventas incrementales conviene seguir todas las oportunidades asignadas a cada grupo, incluidas las que no recibieron contacto. El resultado principal puede ser margen total por oportunidad elegible, con costes completos y una ventana común. También puede medirse el margen por contacto para entender el rendimiento de la capacidad comercial. La aleatorización debe hacerse antes de seleccionar los contactos y evitar que el mismo cliente aparezca en ambos grupos. Si los vendedores comparten cuentas o información, puede convenir asignar equipos o territorios completos y ajustar el análisis a esa unidad.
 

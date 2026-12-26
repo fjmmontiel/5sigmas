@@ -46,6 +46,8 @@ Caterpillar describe Helios como plataforma de datos compartida y señala el uso
 
 {{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/recorrido.html", anim_shell="on") }}
 
+Si la misma máquina figura dos veces en el inventario, una previsión puede contar dos necesidades de servicio. Validar la identidad del equipo forma parte de la planificación.
+
 La decisión empresarial es ampliar la validación cuando el coste completo por registro útil disminuye y los errores importantes permanecen bajo control. Para la programación, la prueba debe seguir el cumplimiento del plan junto con el error de previsión. Una mejora de datos puede beneficiar varios usos. La atribución exige identificar qué registros se reutilizaron y qué decisiones cambiaron. [Helios](https://www.caterpillar.com/en/news/caterpillarNews/2025/digital-data-journey.html) · [Colaboración NVIDIA](https://www.caterpillar.com/en/news/corporate-press-releases/h/cat-nvidia-collab.html)
 
 ## Helios organiza datos para reutilizarlos

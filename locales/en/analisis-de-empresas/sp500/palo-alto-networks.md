@@ -29,6 +29,8 @@ The customer company needs its service restored and a comprehensible explanation
 
 {{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/recorrido.html", anim_shell="on") }}
 
+A customer reply and an internal diagnosis have different audiences. In both cases a reopened ticket reveals work left unfinished at first closure.
+
 Palo Alto Networks operates two desks that should be examined separately. One supports customers of its security products and the other helps its own workforce. For the first, management described an internal assistant used in network security cases. For the second, a company case study explains how its global desk used digital experience information to investigate problems before receiving certain requests. Users, data and owners of acceptance differ. Evaluation should follow both chains without adding their results as if they belonged to one population.
 
 The distinction also prevents a misleading commercial interpretation. Staff assistance may improve a supplier’s service capacity even if the customer buys no additional AI product. The internal desk may save time for workers in other departments without generating direct revenue. Management must decide how much to invest in each flow and what evidence to require before expanding it. Fewer minutes in a pilot provide a signal. Cost per accepted case and incidents avoided can show whether that signal becomes an operational improvement.

@@ -57,6 +57,8 @@ A useful comparison separates alert frequency from usefulness. A system can gene
 
 Economic priority depends on the consequences of failure and the time available to respond. A very early alert may have little value if it cannot support a different decision. One close to shutdown can be useful if it allows resources to be prepared that would otherwise arrive late. The same alert can produce different results at facilities with spare parts and staff available or with access constraints. Analysis should record these conditions to avoid attributing differences in maintenance organization to the model.
 
+[Shell Marine’s onboard monitoring service](https://www.shell.com/business-customers/marine/news-and-media-releases/news-and-media-2025/shell-marine-lauches-24-7-onboard-monitoring-service-to-improve-vessel-uptime-in-shipping.html) offers a useful comparison. It tracks oil and equipment condition at sea. On a ship the question is whether the warning arrives before the last port where a spare is available. At a plant the equivalent deadline may be the cutoff for the next scheduled shutdown. Combining the two deadlines would obscure which decision the warning could change.
+
 ## A confirmed alert versus a false one
 
 C3 AI reported in March 2022 that Shell had scaled predictive maintenance to more than 10,000 pieces of equipment. [The supplier release includes a statement from a Shell executive](https://ir.c3.ai/news-releases/news-release-details/shell-achieves-major-milestone-scales-artificial-intelligence) and describes scale, not precision or outages avoided. To decide whether an alert warrants a work order, operators need to know how many predict a real failure.
@@ -99,6 +101,8 @@ With six avoided shutdowns, the balance is negative $10,000. If seven are avoide
 
 The test is particularly sensitive to shutdown duration and value. If the six shutdowns would have lasted only two hours, the benefit would be $180,000 and the balance negative $190,000. If some production is recovered later, the economic loss per hour can fall. Under high demand and limited capacity, a lost hour may be hard to recover. An estimate by asset and period is needed to reflect those constraints. Applying the product price to all nominal capacity would overstate the benefit where costs are avoidable or production recoverable.
 
+## Testing the value of a warning
+
 An enterprise evaluation can compare groups of equipment with similar age, load, failure history and observed hours. A staged deployment can provide a comparison if differences between locations are documented and simultaneous maintenance changes are considered. Safety controls should remain in place and necessary interventions should proceed on schedule. The evaluation can use historical records and deployment periods under the supervision of operations owners. Information about prevented failures always requires care because the outcome without intervention is directly unobserved.
 
 Before measuring, it is useful to define a useful alert and the evidence required to classify a shutdown as avoided. A technical review can examine each case’s plausibility without knowing the aggregate economic result. Doubtful cases can be kept separate to construct a range of outcomes. If the conclusion changes when two disputed incidents are excluded, the project needs more evidence before economic grounds support expansion.
@@ -106,6 +110,8 @@ Before measuring, it is useful to define a useful alert and the evidence require
 The comparison should also distinguish expenditure from capacity. Released hours can go to pending work, reduce overtime or avoid external contracting. Each route has different financial effects. Valuing internal hours at a rate does not establish a cash reduction. The evaluation can first present hours and capacity cost, then identify expenditure actually avoidable. Initial investment, support, sensor renewal and model review require an explicit horizon so an apparent annual saving does not omit future costs.
 
 One way to test value is to reconstruct the decision using information available when the alert was issued. The record should show what work was planned, what changed and why. A subsequent review can know the inspection outcome, but that information was unavailable to the person making the decision. Evaluating the decision solely through what became known later favors hindsight explanations. An alert can have been reasonable even when inspection confirms that the equipment was in good condition.
+
+## How the observation period affects the result
 
 A test result can be presented as a range. The conservative end would include only shutdowns whose prevention has sufficient technical support. Another scenario could include plausible cases with explicit uncertainty. For each, the analysis can show what platform cost the estimated benefit would support. This comparison helps determine whether gathering more data is worthwhile or whether the project is attractive only under optimistic assumptions.
 
@@ -126,6 +132,8 @@ Time to a first proposal can fall while the time needed to check it rises. A rap
 The economic case for a common platform includes migration, training, integration and support. It may also include the cost of maintaining access to data and results when tools change. Compatibility with a standard facilitates some exchange tasks, while metadata quality and permissions still require work. A before-and-after migration comparison can mix benefits of data cleanup, collaboration and assistance. When valuing the whole program, that combination is part of the intervention. To estimate the model’s contribution, the comparison needs to hold the shared foundation stable.
 
 {{ include_html("snippets/analisis-de-empresas/europa/shell/petrel.html", anim_shell="on") }}
+
+## How to evaluate a subsurface decision
 
 A hypothetical test could assign comparable projects to two interpretation procedures on the same foundation. Suppose each procedure requires twenty projects to be reviewed. The usual method takes 100 hours per project and the assisted method 80, including ordinary reviews. If assistance adds 100 hours of extraordinary review for the group, net savings are 300 hours. At $100 per capacity hour, that is $30,000. With $24,000 of attributable incremental usage and integration cost, the valued balance would be $6,000. If additional review rises to 180 hours, savings fall to 220 hours and the balance becomes negative $2,000. This is a capacity valuation exercise under equivalent quality.
 

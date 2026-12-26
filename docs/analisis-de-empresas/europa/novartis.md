@@ -62,6 +62,8 @@ La distinción entre planificación y seguimiento cambia la evaluación. Antes d
 
 **Límites de la comparación.** Los estudios difieren en duración prevista, número y tamaño de centros, países, complejidad administrativa y circunstancias externas. Una comparación bruta entre estudios con y sin IA puede reflejar que los equipos eligieron la herramienta para los proyectos más sencillos. También puede ocurrir que se reserve para los más difíciles y parezca menos eficaz. Conviene definir por adelantado qué estudios son comparables y registrar los cambios de alcance. Las diferencias que permanezcan deben acompañar la interpretación de cualquier ahorro.
 
+La [guía de la FDA sobre participación en ensayos](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enhancing-participation-clinical-trials-eligibility-criteria-enrollment-practices-and-trial-designs) trata por separado los criterios de elegibilidad, el reclutamiento y el diseño. Esa distinción importa al interpretar una previsión de Novartis. Si el equipo amplía la población elegible mientras cambia la herramienta, conviene reconstruir cuántos participantes habría localizado cada método con la misma versión del protocolo.
+
 ## Qué exige la revisión humana
 
 La calidad establece condiciones previas. La guía ICH E6(R3) sitúa los derechos, la seguridad y el bienestar de participantes y la fiabilidad de resultados en el centro de la gestión del riesgo. Sus principios y anexo 1 se adoptaron en enero de 2025. La aplicación concreta depende de la jurisdicción y del estudio. Una reducción de costes no justifica rebajar las salvaguardas ni elegir centros solo por una previsión de rapidez. La evaluación empresarial debe comprobar que las decisiones mantienen la calidad, la privacidad y la representación pertinente. [S06](https://ich.org/guidelines/e6/)
@@ -109,6 +111,8 @@ Prueba con siete meses de demora evitada y luego con ocho. El octavo mes lleva e
 {{ include_html("snippets/analisis-de-empresas/europa/novartis/coste.html", anim_shell="on") }}
 
 La unidad mes-estudio evita confundir diez estudios con diez meses. Dos estudios que terminan un mes antes representan dos meses-estudio. Un mes de calendario puede tener costes muy distintos según los contratos vigentes. Parte del personal y la infraestructura se paga aunque el estudio termine antes. Solo la capacidad reasignada o el gasto eliminado constituye ahorro económico verificable. Los pagos a proveedores pueden depender de hitos y no del tiempo transcurrido. El modelo financiero debe usar las condiciones contractuales y descontar desembolsos iniciales si la inversión cubre varios años.
+
+## Qué parte del retraso puede evitarse
 
 Una prueba real compararía el coste administrativo completo de estudios semejantes con y sin la herramienta, conservando el trabajo de revisión en ambos grupos. Debe considerar cambios de alcance, dificultades externas y madurez de los centros. Si no es posible asignar la herramienta de forma comparable, la estimación seguirá expuesta a diferencias de selección. Registrar alertas útiles, falsas y omitidas ayuda a entender el mecanismo. Los retrasos evitados deben identificarse con un criterio previo y revisarse sin sacrificar seguridad ni fiabilidad. Una mejora de tiempo sin calidad equivalente no satisface la prueba.
 

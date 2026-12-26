@@ -31,6 +31,8 @@ In support, a similar situation begins when a customer seeks help inside the pro
 
 {{ include_html("snippets/analisis-de-empresas/sp500/cisco/recorrido.html", anim_shell="on") }}
 
+In a sales opportunity it matters who takes the next step. In an incident it also matters how soon the specialist receives enough context to act.
+
 These two paths expose a concrete Cisco decision. In sales the question is what it costs to prepare a reliable pipeline review. In support it is what it costs to close an incident without recurrence. Model request volume describes platform activity, while revenue and profit describe the whole business. None of those measures alone reveals savings in the workflows examined here.
 
 The investigation focuses on tools Cisco uses in its own work and the support operation it provides to customers. The boundary matters because a customer improvement can require more internal work. Better guidance may avoid a contact, but it may also move a check previously performed by an engineer to the customer. Evaluating both sides requires observing case outcomes, customer time and staff effort, including subsequent contacts.

@@ -22,6 +22,8 @@ video_takeaways:
 
 {{ include_html("snippets/analisis-de-empresas/europa/unilever/recorrido.html", anim_shell="on") }}
 
+An image reused in two markets can save a photo shoot and still require two local approvals. It is worth following the asset until each version goes live.
+
 ## Measuring the business after the Ice Cream demerger
 
 **Documented fact.** In 2025 Unilever recorded €50,503 million in turnover and €9,037 million in operating profit from continuing operations. The operating margin was 17.9%. Underlying operating profit was €10,084 million, or 20.0% of turnover. The €1,047 million difference represents non-underlying items in the group’s reconciliation. These measures describe the whole business and cannot establish the return on the twins. [2025 annual report, consolidated income statement and operating profit reconciliation](https://www.unilever.com/files/unilever-annual-report-and-accounts-2025.pdf-Jaarverslagunilever#page=46).

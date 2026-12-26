@@ -46,6 +46,8 @@ Wells Fargo describes Fargo as its virtual assistant and reports a separate use 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/recorrido.html", anim_shell="on") }}
 
+En una consulta de cuenta se puede comprobar si el cliente completó la gestión. En desarrollo, el equipo debe esperar a que el cambio supere la revisión y las pruebas.
+
 El banco declaró casi 600 millones de interacciones autónomas de clientes con Fargo en 2025. También declaró un 35 % más de código escrito donde desplegó IA generativa con ingenieros, junto con ciclos más cortos. Son medidas diferentes. Ninguna identifica el ahorro de gasto de todo el banco ni la tasa de defectos. Una ampliación requiere una cuenta más completa. [Informe anual](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf)
 
 ## Fargo atiende consultas dentro de su alcance

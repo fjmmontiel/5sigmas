@@ -2,7 +2,7 @@
 title: "Telefónica: acelerar el diseño de red deja abierta la fecha de activación"
 description: "Fractal acelera la preparación de proyectos de red en Vivo. Qué miden sus cifras y cómo comprobar el efecto en el coste y la activación."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Telefónica: acelerar el diseño de red deja abierta la fecha de activación"
 video_date: 2026-12-21
@@ -34,7 +34,7 @@ video_chapters:
 
 Un equipo de Vivo prepara la conexión de un nodo móvil nuevo en Brasil. Puede llevar la fibra por una ruta corta que comparte parte del trazado con otra conexión o estudiar una ruta más larga que reduzca el riesgo de un corte común. Antes de decidir, necesita saber qué infraestructura existe, cuánta capacidad queda libre y qué obra exigiría cada opción. El proyecto técnico debe llegar a quien autoriza el presupuesto y al equipo que comprobará el trazado en campo.
 
-El caso es ilustrativo. Telefónica describe Fractal como una herramienta de planificación de capacidad de red de Vivo, su operadora brasileña. En una tabla publicada en marzo de 2025, la creación del proyecto técnico pasa de 60 días a una semana. Un responsable de Vivo habla de proyectos antes entregados en una media de 60 días y ahora en menos de una semana. Ambas referencias describen trabajo de ingeniería. La fecha en que el nodo empieza a llevar tráfico sigue dependiendo de la aprobación, los permisos, la obra, los equipos y las pruebas. [T1] [T2]
+El caso es ilustrativo. Telefónica describe Fractal como una herramienta de planificación de capacidad de red de Vivo, su operadora brasileña. En una tabla publicada en marzo de 2025, la creación del proyecto técnico pasa de 60 días a una semana. Un responsable de Vivo habla de proyectos antes entregados en una media de 60 días y ahora en menos de una semana. Ambas referencias describen trabajo de ingeniería. La fecha en que el nodo empieza a llevar tráfico sigue dependiendo de la aprobación, los permisos, la obra, los equipos y las pruebas. [T1][T1], [T2][T2]
 
 **Interpretación propia.** La oportunidad consiste en liberar capacidad de ingeniería y elegir trazados que aprovechen infraestructura disponible. Un diseño entregado antes puede adelantar la activación cuando la ingeniería está en el camino crítico. Si la obra civil o los permisos dominan el plazo, la ventaja puede aparecer como menos trabajo de preparación, sin adelantar el servicio. Para distinguir ambos resultados hacen falta fechas y costes por proyecto.
 
@@ -80,7 +80,7 @@ La tabla de Telefónica contiene varias filas. La creación del proyecto técnic
 | Cualificación y solución de sitios nuevos | 2 horas | 15 minutos |
 | Proyecto de red externa y Metro Ethernet | 1 hora | 10 minutos |
 
-La tabla añade una ganancia de eficiencia de convergencia de rutas del 70–90 % y una aprobación presupuestaria un 60 % más rápida. No explica los denominadores ni cómo se calculan esos porcentajes. Tampoco publica número de proyectos, fechas de observación o dispersión. El testimonio de Vivo utiliza una media de 60 días y un plazo inferior a una semana para la entrega. Conviene conservar las formulaciones de cada fuente y evitar equiparar todas las filas. [T1] [T2]
+La tabla añade una ganancia de eficiencia de convergencia de rutas del 70–90 % y una aprobación presupuestaria un 60 % más rápida. No explica los denominadores ni cómo se calculan esos porcentajes. Tampoco publica número de proyectos, fechas de observación o dispersión. El testimonio de Vivo utiliza una media de 60 días y un plazo inferior a una semana para la entrega. Conviene conservar las formulaciones de cada fuente y evitar equiparar todas las filas. [T1][T1], [T2][T2]
 
 Una semana de calendario puede incluir días sin actividad de ingeniería. La fuente no especifica si los días iniciales son naturales o laborables ni si el cómputo incluye esperas. Por eso no corresponde convertir la comparación en un porcentaje exacto de reducción de horas de trabajo. Tampoco se sabe si los proyectos anteriores y posteriores tenían igual tamaño, dificultad o disponibilidad de infraestructura.
 
@@ -106,7 +106,7 @@ Telefónica sitúa Fractal dentro de Autonomous Network Journey, su programa de 
 
 TM Forum define niveles de autonomía para escenarios concretos de red. Su metodología contempla una evaluación estructurada y ofrece un servicio de validación de esa evaluación. El nivel describe capacidades en un escenario delimitado. El número de casos no informa de qué porcentaje de tráfico, proyectos o intervenciones del grupo funciona en ese nivel. Tampoco mide ahorro financiero. [T4]
 
-La publicación técnica de 2025 atribuye a Vivo nivel 4 en creación y planificación de la red de transmisión. La nota de 2026 incluye Fractal II en otro enunciado de alcance. Conviene conservar ambas denominaciones y fechas. La documentación consultada no permite trasladar automáticamente los tiempos de la tabla de 2025 a todos los proyectos de Fractal II ni acredita una validación independiente de esos tiempos. [T1] [T3]
+La publicación técnica de 2025 atribuye a Vivo nivel 4 en creación y planificación de la red de transmisión. La nota de 2026 incluye Fractal II en otro enunciado de alcance. Conviene conservar ambas denominaciones y fechas. La documentación consultada no permite trasladar automáticamente los tiempos de la tabla de 2025 a todos los proyectos de Fractal II ni acredita una validación independiente de esos tiempos. [T1][T1], [T3][T3]
 
 Una red puede automatizar la generación de un proyecto y mantener una aprobación humana cuando aparecen restricciones físicas o comerciales. Para evaluar el alcance real convendría saber cuántas solicitudes cumplen los requisitos de entrada, cuántas producen una propuesta utilizable y cuántas requieren revisión. Si solo se cuentan los casos que atraviesan el flujo automático, queda fuera el trabajo de resolver las excepciones.
 
@@ -130,7 +130,7 @@ En España, Smart CapEx FTTH usa reglas de diseño y costes históricos de despl
 
 NetCheck, también descrito por Telefónica, automatiza comprobaciones de red IP antes y después de intervenciones. Su unidad de trabajo es una comprobación asociada a un cambio. Un resultado favorable sería detectar discrepancias a tiempo y reducir trabajo de revisión sin elevar incidencias posteriores. No se puede sumar el tiempo de una comprobación a los días de diseño de Fractal. [T6]
 
-El anuncio de 2017 sobre desarrollo de redes inteligentes con Juniper y el programa ANJ ofrecen antecedentes de la estrategia de automatización. Las capacidades de supervisión, las pruebas de cambios y la planificación de capacidad pertenecen a etapas distintas. Para establecer una contribución conjunta habría que seguir intervenciones concretas y saber qué herramientas participaron en cada una. [T3] [T11]
+El anuncio de 2017 sobre desarrollo de redes inteligentes con Juniper y el programa ANJ ofrecen antecedentes de la estrategia de automatización. Las capacidades de supervisión, las pruebas de cambios y la planificación de capacidad pertenecen a etapas distintas. Para establecer una contribución conjunta habría que seguir intervenciones concretas y saber qué herramientas participaron en cada una. [T3][T3], [T11][T11]
 
 **Un negocio comercial separado.** En septiembre de 2026 Telefónica Tech comunicó que Bizum había puesto en marcha un asistente generativo en web y WhatsApp Business. Utiliza documentación de Bizum y una API de contactos bancarios para orientar consultas que corresponden a las entidades. La nota declara 90 % de precisión en respuestas y 30 % menos peticiones de contacto por correo. No publica la muestra de evaluación ni la evolución del total de contactos a bancos. [T10]
 

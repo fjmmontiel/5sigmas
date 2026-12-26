@@ -66,8 +66,6 @@ Un cambio de plataforma también puede afectar a los proveedores de servicios qu
 
 ## De la publicidad elegible a la conversión
 
-De la publicidad elegible a la conversión
-
 Meta documentó Andromeda en 2024 como primera etapa de recuperación personalizada de anuncios. El sistema reduce un conjunto amplio de anuncios elegibles a candidatos para una clasificación posterior más costosa. La elegibilidad depende, entre otras condiciones, de las reglas de campaña. El sistema debe operar dentro de un presupuesto de latencia que permita cargar la aplicación a tiempo. [Meta · Andromeda 2024](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/) [Meta · Andromeda 2024](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/meta/avisos.html", anim_shell="on") }}
@@ -75,6 +73,8 @@ Meta documentó Andromeda en 2024 como primera etapa de recuperación personaliz
 En octubre de 2026 Meta describió una versión en producción que reúne consulta al índice, puntuación y selección de los primeros resultados en la misma GPU. La empresa comunicó más de 1.000 millones de anuncios puntuados por segundo en la canalización de recuperación y un aumento del 2,4 % en conversiones de Facebook atribuido a Andromeda desde 2025. Son medidas y períodos distintos. [Meta · Andromeda 2026](https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/)
 
 El rendimiento de la canalización expresa candidatos procesados, no anuncios vistos. La fuente también describe un núcleo de cálculo que, medido aisladamente, alcanza otra cifra de rendimiento. Conviene conservar la distinción entre el núcleo y la canalización completa. Una mejora técnica puede permitir examinar más candidatos dentro del mismo plazo, pero el resultado comercial depende de cuáles llegan a mostrarse y de cómo responden las personas.
+
+## Qué venta adicional consigue el anunciante
 
 Para una tienda de regalos, la relevancia de un anuncio depende de la oferta, el precio y la disponibilidad. Una campaña puede obtener más clics si muestra un artículo popular que se agota pronto. El anunciante debería seguir compras conservadas y contribución después de devoluciones. Un clic no indica por sí mismo que la compra sea incremental.
 
@@ -108,8 +108,6 @@ Una decisión útil pondera el coste de computación con conversiones incrementa
 
 ## De una respuesta a una consulta resuelta
 
-De una respuesta a una consulta resuelta
-
 Meta ofrecía desde 2019 funciones de WhatsApp Business como respuestas rápidas y mensajes de ausencia. También incorporó catálogos para que pequeños negocios presentaran productos. Esas herramientas permitían organizar conversaciones antes de la introducción de un agente generativo. El proceso habitual es un punto de comparación importante porque ya puede resolver preguntas repetitivas a bajo coste. [Meta · WhatsApp Business](https://about.fb.com/news/2019/04/bringing-the-whatsapp-business-app-to-iphone/) [Meta · catálogos](https://about.fb.com/news/2019/11/introducing-catalogs-for-small-businesses/amp/) · [Meta · sequence learning](https://engineering.fb.com/2024/11/19/data-infrastructure/sequence-learning-personalized-ads-recommendations/)
 
 En junio de 2026 Meta anunció Business Agent y afirmó que más de un millón de negocios ya lo usaban en WhatsApp y Messenger. La herramienta puede responder preguntas, recomendar productos del catálogo y reservar citas. El negocio decide cuándo interviene una persona. Meta anunció además la expansión a Instagram y una plataforma para empresas que conecta sistemas como Shopify y Zendesk. [Meta · Business Agent](https://about.fb.com/news/2026/06/meta-business-agent/)
@@ -131,8 +129,6 @@ También conviene medir el tiempo del cliente. Una derivación puede reducir el 
 El coste de una transferencia incluye el tiempo de leer el historial y el esfuerzo del cliente al explicar de nuevo el problema. Una revisión de muestras puede comprobar si el resumen conserva información suficiente. Si el negocio cambia su calendario o política de cancelación, conviene identificar cuándo se actualizó la información disponible para el agente y revisar los casos cercanos a ese cambio.
 
 ## Las cuentas y sus denominadores
-
-Las cuentas y sus denominadores
 
 {{ include_html("snippets/analisis-de-empresas/sp500/meta/escala.html", anim_shell="on") }}
 
@@ -158,8 +154,6 @@ Las diferencias geográficas pueden afectar a la mezcla de precios. Un aumento d
 
 ## Dos pruebas de rentabilidad
 
-Dos pruebas de rentabilidad
-
 Para publicidad, supongamos una campaña hipotética que gasta 1.000 USD. Un diseño comparable estima 40 conversiones incrementales con el sistema habitual y 50 con la nueva selección. Si cada conversión aporta 30 USD después de costes variables, la contribución atribuible es de 1.200 y 1.500 USD respectivamente. Tras el gasto publicitario, los saldos son 200 y 500 USD. El coste por conversión incremental baja de 25 a 20 USD.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/meta/coste.html", anim_shell="on") }}
@@ -167,6 +161,8 @@ Para publicidad, supongamos una campaña hipotética que gasta 1.000 USD. Un dis
 Si la nueva selección solo produce 30 conversiones incrementales, la contribución es de 900 USD y el saldo queda en −100 USD. El punto de equilibrio es de unas 33,3 conversiones, por lo que hacen falta al menos 34 conversiones enteras para cubrir el gasto. Los números son supuestos y no resultados de Meta. Si el margen por compra cambia, cambia también el umbral.
 
 La comparación necesita un método de estimación incremental. Las conversiones atribuidas después de un clic pueden incluir compras que se habrían producido igualmente. El coste por conversión observada puede parecer favorable mientras el coste por conversión incremental es alto. Una prueba debe incluir incertidumbre estadística y devoluciones posteriores.
+
+## El coste de resolver una consulta
 
 Para atención, supongamos 1.000 consultas comparables al mes. El proceso anterior cuesta 900 USD y resuelve 600 sin nuevo contacto en la ventana definida. El coste por resolución es de 1,50 USD. El proceso asistido cuesta 1.200 USD y resuelve 750, con un coste de 1,60 USD. Aunque aumenta el número de resoluciones, el coste unitario empeora.
 
@@ -183,8 +179,6 @@ Los dos ejemplos responden a preguntas diferentes. El anunciante compara contrib
 En un experimento de atención, una regla de cierre puede exigir que la cita siga válida después de un plazo. Para publicidad, una regla puede exigir una compra conservada tras la devolución. Ambas evitan contar resultados prematuros. El seguimiento tiene coste y puede perder casos, por lo que conviene registrar qué proporción dispone de datos completos y revisar si las pérdidas afectan más a un grupo.
 
 ## Gobierno y límites de la tesis
-
-Gobierno y límites de la tesis
 
 En publicidad, la plataforma decide cómo recuperar candidatos dentro de las condiciones de la campaña. El anunciante controla objetivos, presupuesto y oferta. Para evaluar el resultado necesita distinguir cambios del sistema de cambios en precios, disponibilidad y audiencia. Una prueba de incremento debe definir qué personas eran elegibles antes de la exposición y cómo se observan las conversiones.
 

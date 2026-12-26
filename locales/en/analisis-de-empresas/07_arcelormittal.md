@@ -2,7 +2,7 @@
 title: 'ArcelorMittal: measuring steel in time for plant decisions'
 description: Billet traceability and geometry in Gijón, and the economics of extending industrial optimisation.
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: en
 seo_title: "ArcelorMittal: measuring steel in time for plant decisions"
 video_date: 2026-12-21
@@ -14,11 +14,11 @@ video_date: 2026-12-21
 
 A billet leaves the casting process and is prepared for rolling. The team needs to know which piece it is and whether its cross-section has the expected geometry. If the measurement arrives late, a deviation may be discovered after time and resources have already been spent on the line. If the identity is wrong, even an accurate measurement can lead to a decision about the wrong block. The production lead needs to connect the reading to the piece before deciding how to proceed.
 
-This is an illustrative situation. In Gijón, ArcelorMittal has described how ATRACKSYST feeds geometric measurements into process control and how a portable device recovers the identity of pieces in the storage yard. These are different functions. According to the company, the first has been in production for several months. The second achieved 96% correct identification in a sample of 144 billets during industrial validation. [A5] [A6]
+This is an illustrative situation. In Gijón, ArcelorMittal has described how ATRACKSYST feeds geometric measurements into process control and how a portable device recovers the identity of pieces in the storage yard. These are different functions. According to the company, the first has been in production for several months. The second achieved 96% correct identification in a sample of 144 billets during industrial validation. [A5][A5], [A6][A6]
 
 **Our interpretation.** The economic opportunity lies in intervening on the right piece while there is still time to act. Public evidence lets us follow the data to rolling control and examine an identification validation. We still need to measure how many decisions changed, who made them and what cost was avoided. A faster reading can help the operator, while the return depends on the intervention actually made and the errors introduced by the new process.
 
-The favourable thesis is that linking identity, geometry and decisions reduces reviews and rework without increasing incorrect matches. Another explanation is that much of the benefit comes from improving existing capture and traceability, with the additional contribution of the model still open. The comparison needs to preserve plant conditions and measure the complete journey. [A4] [A5] [A6]
+The favourable thesis is that linking identity, geometry and decisions reduces reviews and rework without increasing incorrect matches. Another explanation is that much of the benefit comes from improving existing capture and traceability, with the additional contribution of the model still open. The comparison needs to preserve plant conditions and measure the complete journey. [A4][A4], [A5][A5], [A6][A6]
 
 ## The physical fingerprint predates the model
 
@@ -33,7 +33,7 @@ The 2012 report describes Billetrack, developed at the Avilés R&D centre to imp
 
 **Our interpretation.** A physical mark can link two separate records. For the link to be useful, the image must be clear enough and the system must distinguish similar pieces. If the surface changes on the journey, the original identifier may still exist in the database even though the photograph can no longer recover it. The operational consequence is a piece whose history needs review before it continues.
 
-The 2012 report gives no accuracy rate and does not confirm that the Argentine plan was implemented. The connection to ATRACKSYST is the physical identification problem. Continuity of code, models or infrastructure between the projects remains to be demonstrated. [A2] [A4]
+The 2012 report gives no accuracy rate and does not confirm that the Argentine plan was implemented. The connection to ATRACKSYST is the physical identification problem. Continuity of code, models or infrastructure between the projects remains to be demonstrated. [A2][A2], [A4][A4]
 
 Another 2012 study shows a different way of bringing data into a plant decision. Molleda and colleagues described a decision-support system for assessing strip welds, installed on two galvanising lines and one tin manufacturing line. It combined mechanical and electrical variables with historical data from comparable welds. Technicians retained the final decision. The published experimental results covered two years of use on one galvanising line. [A3]
 
@@ -47,7 +47,7 @@ In April 2026 the company described validation of geometric analysis for billets
 
 {{ include_html("snippets/analisis-de-empresas/arcelormittal/avisos.html", anim_shell="on") }}
 
-During validation campaigns, the company said plant staff could identify deviations associated with unstable conditions and make corrective decisions. In June it reported several months of geometric measurement in production. Production, IT and R&D teams participated. The sources identify plant staff as users of the information. They do not specify which threshold triggers a stop or establish an automatic order to reject or release each piece. [A5] [A6]
+During validation campaigns, the company said plant staff could identify deviations associated with unstable conditions and make corrective decisions. In June it reported several months of geometric measurement in production. Production, IT and R&D teams participated. The sources identify plant staff as users of the information. They do not specify which threshold triggers a stop or establish an automatic order to reject or release each piece. [A5][A5], [A6][A6]
 
 **Our interpretation.** For the shift lead, the data may change what is checked and when. If several deviations appear under a particular process condition, the lead might request a check before more material advances. This is an illustrative intervention. The corporate note confirms corrective decisions during validation without publishing the complete sequence for each case or the number of tonnes affected.
 
@@ -61,7 +61,7 @@ A useful evaluation would retain the identifier, measurement, applicable limit, 
 
 The percentage refers to the validation sample. The note does not publish the exact number of correct results, rounding rule, error matrix or results by surface condition. It also gives no daily volume processed with the device or coverage of the entire yard. Validation in real conditions supports feasibility. Estimating everyday reliability would require the distribution of pieces and the circumstances in which the system cannot find an identity.
 
-In April ArcelorMittal described EfficientNet for predicting billet orientation before image processing. Segmentation filters irrelevant areas and the team expanded the training dataset with recent images from Gijón. These functions belong to the computer-vision work on traceability. The description does not identify EfficientNet as the method calculating geometry or establish that it alone accounts for the 96% validation result. [A5] [A6]
+In April ArcelorMittal described EfficientNet for predicting billet orientation before image processing. Segmentation filters irrelevant areas and the team expanded the training dataset with recent images from Gijón. These functions belong to the computer-vision work on traceability. The description does not identify EfficientNet as the method calculating geometry or establish that it alone accounts for the 96% validation result. [A5][A5], [A6][A6]
 
 **Our interpretation.** An operational record should distinguish three outcomes. A correctly identified piece can proceed with its history. An unidentified piece may require manual review. An incorrect match can carry the wrong history into later stages. Consequences depend on the steel grade, subsequent checks and whether the error is found before rolling. The cost of each outcome can differ substantially.
 
@@ -77,13 +77,13 @@ The segment covers European flat and long operations. Its EBITDA does not measur
 
 {{ include_html("snippets/analisis-de-empresas/arcelormittal/horno.html", anim_shell="on") }}
 
-The November information expected commissioning of the Gijón electric arc furnace in the fourth quarter, followed by ramp-up. On 10 December the company announced that it had produced the first heat. On 18 December it said the first heat occurred on the 9th and that the wire rod mill first rolled steel from the new route on the 11th. Shipments began on the 16th. The first three heats yielded 307 tonnes of wire rod in 123 coils destined for six Spanish customers. [A10] [A11]
+The November information expected commissioning of the Gijón electric arc furnace in the fourth quarter, followed by ramp-up. On 10 December the company announced that it had produced the first heat. On 18 December it said the first heat occurred on the 9th and that the wire rod mill first rolled steel from the new route on the 11th. Shipments began on the 16th. The first three heats yielded 307 tonnes of wire rod in 123 coils destined for six Spanish customers. [A10][A10], [A11][A11]
 
-The announced capacity is 1.1 million tonnes per year to supply the rail and wire rod mills. The first deliveries establish a reported commercial start, with quality checks passed according to the company. Production ramp-up and product qualification were to continue over the following months. Nameplate capacity does not represent December output or stable utilisation. [A10] [A11]
+The announced capacity is 1.1 million tonnes per year to supply the rail and wire rod mills. The first deliveries establish a reported commercial start, with quality checks passed according to the company. Production ramp-up and product qualification were to continue over the following months. Nameplate capacity does not represent December output or stable utilisation. [A10][A10], [A11][A11]
 
 The 2024 financial report put the furnace investment at €213 million and expected the first heat in the first quarter of 2026. The actual date reported in December shows why an investment forecast and an operating milestone need separate tracking. The €213 million relates to the physical industrial project. It is not an AI budget or the cost of ATRACKSYST. [A12]
 
-**Our interpretation.** The new route may change material mix, energy use and operating conditions. Measuring the effect of traceability requires separating ramp-up from stable operations and comparing pieces under equivalent conditions. The announced emissions reductions depend on the route and its planned development. The company indicates a reduction of more than 80% for products versus the previous process after ramp-up and more than 35% for the overall Asturias footprint. Renewable electricity availability conditions the operation described. These figures do not measure the algorithm's environmental impact. [A10] [A11]
+**Our interpretation.** The new route may change material mix, energy use and operating conditions. Measuring the effect of traceability requires separating ramp-up from stable operations and comparing pieces under equivalent conditions. The announced emissions reductions depend on the route and its planned development. The company indicates a reduction of more than 80% for products versus the previous process after ramp-up and more than 35% for the overall Asturias footprint. Renewable electricity availability conditions the operation described. These figures do not measure the algorithm's environmental impact. [A10][A10], [A11][A11]
 
 ## Scheduling a steel shop means choosing between plans
 

@@ -43,6 +43,8 @@ A proposal may affect several markets with different requirements. Suggestion qu
 
 Comparison with conventional search should include the work of maintaining the obligations register. An expert can find references through search and filters when the register is well organised. CAKE may reduce work linking dispersed documents. The test needs to observe both methods using the same available information. If a new register improves both, separate that effect from model suggestions. The relevant outcome is a correct, reviewed assessment with references needed to defend it.
 
+A CAKE test could start with the same change and two files. The US reviewer would consult [FDA guidance on post-approval changes](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/changes-approved-nda-or-anda) and the European reviewer the [EMA procedure](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/european-medicines-agency-post-authorisation-procedural-advice-users-centralised-procedure-document-tracked-changes_en.pdf#page=15). Retaining the market, version and section retrieved would distinguish an obsolete reference from a misreading of the current rule.
+
 ## The suggestion before approval
 
 Merck and AWS describe CAKE as a tool that identifies markets and regulatory requirements affected by a change proposal. [The 2021 case study](https://aws.amazon.com/solutions/case-studies/merck/) says recommendations link to regulations and an internal repository, while a scientist performs the assessment. A change affecting two markets can trigger different rules.

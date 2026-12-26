@@ -22,6 +22,8 @@ Air Liquide has used data to answer questions of this kind for years. In 2018 it
 
 {{ include_html("snippets/analisis-de-empresas/europa/air-liquide/recorrido.html", anim_shell="on") }}
 
+One plant can use less electricity per tonne yet be further from the customer. Distance and the promised delivery time can change the balance.
+
 ## A business that has to deliver
 
 Air Liquide recorded €26.94 billion in revenue in 2025 and €5.582 billion in recurring operating income. In 2024 it had generated €27.058 billion in revenue and €5.391 billion in recurring operating income. The margin rose from 19.9% to 20.7%. On a reported basis, revenue fell 0.4% and recurring operating income rose 3.5%. The company also presents comparable changes adjusting for currency, energy and significant changes in scope. [2025 universal registration document][urd] · [2025 results][fy]

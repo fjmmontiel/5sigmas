@@ -2,7 +2,7 @@
 title: "Bankinter y la IA que prioriza las gestiones de empresa"
 description: "Qué demuestra la función de agentes para empresas de Bankinter y cómo medir su valor en una firma pendiente."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Bankinter y la IA que prioriza las gestiones de empresa"
 video_date: 2026-12-21
@@ -103,7 +103,7 @@ La prueba puede refutar la hipótesis. Si el modelo produce más aperturas pero 
 
 ## Las cuentas del banco tienen otro perímetro
 
-**Hecho documentado.** Al cierre de septiembre de 2026, Banca de Empresas comunicó una cartera de crédito de 37.000 millones de euros, un 7 % más interanual. La presentación del grupo comparó el crecimiento de su cartera española, 7,6 % a septiembre, con el 4,1 % sectorial del Banco de España a agosto. Los meses y universos difieren. La comparación ofrece contexto comercial y exige mantener esas diferencias al citarla. [B5]
+**Hecho documentado.** Al cierre de septiembre de 2026, Banca de Empresas comunicó una cartera de crédito de 37.000 millones de euros, un 7 % más interanual. La presentación del grupo comparó el crecimiento de su cartera española, 7,6 % a septiembre, con el 4,1 % sectorial del Banco de España a agosto. Los meses y universos difieren. La comparación ofrece contexto comercial y exige mantener esas diferencias al citarla. [B4][B4], [B5][B5]
 
 En agosto, antes del anuncio de los agentes, Bankinter presentó una reorganización de Empresas por tamaño de cliente para reforzar especialización y asesoramiento. Una mayor atención comercial podría afectar a captación, vinculación y crédito. También pueden influir los tipos, la demanda y la composición de la cartera. La función digital podría complementar al gestor en tareas rutinarias. Las cifras disponibles no permiten separar cuánto aporta cada iniciativa. [B6]
 
@@ -119,13 +119,13 @@ Para conectar la función con las cuentas haría falta identificar el coste incr
 
 ## La infraestructura que sostiene el servicio
 
-En mayo de 2025 Bankinter anunció una colaboración con Google Cloud para una plataforma de datos basada en BigQuery. En junio de 2026 describió FactorIA como entorno de referencia para desarrollar y seguir modelos. La entidad señaló dificultades de integración de herramientas, coordinación de equipos y migración de modelos que ya estaban en producción. La continuidad del servicio durante una migración forma parte del coste de mantener una plataforma de este tipo. [B11] [B8]
+En mayo de 2025 Bankinter anunció una colaboración con Google Cloud para una plataforma de datos basada en BigQuery. En junio de 2026 describió FactorIA como entorno de referencia para desarrollar y seguir modelos. La entidad señaló dificultades de integración de herramientas, coordinación de equipos y migración de modelos que ya estaban en producción. La continuidad del servicio durante una migración forma parte del coste de mantener una plataforma de este tipo. [B11][B11], [B8][B8]
 
-El programa IA First, anunciado en enero de 2026, quedó bajo la dirección de la consejera delegada Gloria Ortiz. Sus líneas incluían seleccionar proyectos de impacto y extender el uso de IA en la organización. En abril, el banco comunicó el despliegue de Microsoft 365 Copilot en servicios centrales de España y de Copilot en Dynamics 365 Sales para equipos comerciales. También anunció un despliegue de GitHub Copilot en más de 800 puestos de desarrollo. [B9] [B10]
+El programa IA First, anunciado en enero de 2026, quedó bajo la dirección de la consejera delegada Gloria Ortiz. Sus líneas incluían seleccionar proyectos de impacto y extender el uso de IA en la organización. En abril, el banco comunicó el despliegue de Microsoft 365 Copilot en servicios centrales de España y de Copilot en Dynamics 365 Sales para equipos comerciales. También anunció un despliegue de GitHub Copilot en más de 800 puestos de desarrollo. [B9][B9], [B10][B10]
 
 Esas herramientas tienen usuarios y tareas diferentes. Un desarrollador que recibe ayuda para escribir código, un gestor que consulta información comercial y una tesorera que revisa una firma generan eventos distintos. Las ejecuciones internas de agentes que el banco pueda comunicar no sirven para calcular la adopción de la web de Empresas. Tampoco basta una alianza de infraestructura para identificar qué proveedor ejecuta cada componente del servicio al cliente.
 
-La plataforma común puede facilitar seguimiento y reutilización. Su contribución concreta depende de cómo se integren los datos del canal y de quién supervise los resultados. El comunicado de noviembre no publica costes unitarios, tasas de error ni detalles del modelo utilizado en esta función. Tampoco especifica cuánto tarda en actualizarse un aviso cuando una operación cambia de estado. Estas preguntas siguen abiertas para el caso concreto. [B3] [B8] [B11]
+La plataforma común puede facilitar seguimiento y reutilización. Su contribución concreta depende de cómo se integren los datos del canal y de quién supervise los resultados. El comunicado de noviembre no publica costes unitarios, tasas de error ni detalles del modelo utilizado en esta función. Tampoco especifica cuánto tarda en actualizarse un aviso cuando una operación cambia de estado. Estas preguntas siguen abiertas para el caso concreto. [B3][B3], [B8][B8], [B11][B11]
 
 Una comprobación práctica sería observar qué ocurre cuando una firma se autoriza desde otra sesión mientras el resumen permanece abierto. El enlace debería llevar al estado vigente y evitar que el usuario intente repetir una acción ya cerrada. Es una condición propuesta para evaluar el producto. Las fuentes consultadas no permiten afirmar cómo la implementa Bankinter. Registrar el tiempo entre cambio y actualización ayudaría a medir la fiabilidad de la experiencia.
 

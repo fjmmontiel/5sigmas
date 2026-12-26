@@ -59,6 +59,8 @@ En el cuarto trimestre de 2025, el informe integrado de SAP indicó que más de 
 
 Una compra grande puede incorporar capacidades de IA que todavía no se han activado en todas las áreas. También puede contener funciones incluidas en una suscripción que el cliente valora junto con el resto del paquete. Sin conocer la definición de ponderación de los pedidos y la distribución de contratos, resulta difícil traducir el porcentaje a un número de empresas o personas. La evolución de esa medida puede señalar interés comercial. Para evaluar adopción hace falta seguir qué funciones se activaron, cuántas se utilizaron y qué tareas llegaron a completarse.
 
+## Qué se factura por el uso de IA
+
 El modelo comercial descrito por SAP distingue capacidades básicas incluidas en las suscripciones de nube, funciones prémium mediante unidades de IA y soluciones propias construidas sobre su plataforma. Los agentes pueden medirse por acción, ciertas funciones por solicitud o registro y Joule for Consultants mediante unidades asignadas por usuario y mes. El desarrollo de soluciones propias puede generar consumo de recursos de ejecución. El precio efectivo depende del producto y del contrato. El documento comercial contempla además cambios futuros en la clasificación de algunas capacidades. [Modelo comercial de SAP, pp. 4–7 y 18][model]
 
 Una unidad facturable mide una parte del consumo técnico. Una acción puede ser necesaria para completar una tarea, pero una tarea puede exigir varias acciones y revisiones. Si una persona rechaza una propuesta y vuelve a pedirla, el trabajo realizado y el consumo pueden crecer sin que aumenten las operaciones correctas. El comprador debería conocer qué actividad consume unidades, cómo se controla el presupuesto y qué sucede cuando se agota. Para comparar ofertas conviene calcular el coste total por resultado válido durante un periodo definido.
@@ -82,6 +84,8 @@ El caso de Accenture describe una transformación del proceso de pedido a cobro.
 La ficha comercial presenta un aumento del 300 % de la tasa de conciliación automática. Su texto narrativo dice que la tasa se triplicó. Si una tasa inicial fuera del 10 %, triplicarla daría un 30 %, mientras que aumentarla un 300 % daría un 40 %. La fuente no facilita los valores inicial y final para resolver la diferencia. Una publicación posterior de SAP recoge una explicación que vuelve a emplear la idea de triplicar y menciona aproximadamente un 300 % de mejora. La discrepancia impide reconstruir una tasa final fiable. [Caso Accenture][accenture] [SAP News, marzo 2026][accenture-news]
 
 {{ include_html("snippets/analisis-de-empresas/europa/sap/avisos.html", anim_shell="on") }}
+
+## Cuándo compensa revisar la conciliación
 
 El 90 % de confianza citado y el 300 % de variación de tasa responden a preguntas diferentes. La confianza de una propuesta ayuda a decidir cómo procesarla. La tasa de conciliación automática describe una proporción de partidas que se resuelven sin intervención según la definición usada. Ninguna de las dos cifras proporciona por sí sola el porcentaje de cobros correctamente conciliados después de comprobar errores. Tampoco indica cuántas horas se ahorraron. El caso menciona otros resultados de previsión y flujo de caja que corresponden a procesos distintos.
 

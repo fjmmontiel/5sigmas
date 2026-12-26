@@ -4,7 +4,7 @@ seo_title: The Walt Disney Company · Cómo aplica la IA
 description: "Cómo usa Disney la IA para preparar propuestas publicitarias y ayudar al espectador a descubrir contenidos en su catálogo."
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: disney-video.mp4
@@ -47,6 +47,8 @@ Un anunciante llega al equipo comercial de Disney con un objetivo de campaña. A
 En otro flujo, un usuario quiere encontrar contenido sin conocer el título exacto. ESPN probó respuestas en lenguaje natural basadas en archivos y datos propios. Disney+ probó captar intención por texto o voz con un grupo pequeño de suscriptores. Son experiencias de búsqueda en beta con fuentes y públicos diferentes. [Disney · búsqueda beta](https://thewaltdisneycompany.com/news/ai-powered-search-espn-disney-plus/)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/disney/recorrido.html", anim_shell="on") }}
+
+El anunciante puede aceptar una propuesta antes de que empiece la campaña. El espectador decide qué ver cuando abre la aplicación. La primera decisión por sí sola dice poco sobre la segunda.
 
 La planificación comercial y el descubrimiento tienen decisiones finales distintas. Un equipo de ventas acuerda una propuesta con el anunciante. Un espectador decide reproducir contenido o continuar buscando. Las medidas intermedias de formularios completos y respuestas generadas no establecen por sí solas ventas publicitarias ni retención.
 
