@@ -4,7 +4,7 @@ seo_title: "Meta · Qué mide un anuncio y una consulta resuelta"
 description: "Cómo selecciona Meta los anuncios candidatos y qué distingue una respuesta del asistente de una consulta comercial resuelta."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: meta-video.mp4
@@ -89,6 +89,22 @@ La publicación de ingeniería describe un núcleo integrado que reduce movimien
 Un anuncio elegible puede pertenecer a una campaña con presupuesto limitado. Una mejora de selección puede redistribuir conversiones entre anunciantes o adelantar el gasto. Por eso el análisis debe observar el resultado durante una ventana suficiente y controlar el presupuesto disponible. El anunciante necesita saber si obtiene margen adicional después de tener en cuenta el gasto y las devoluciones, incluso cuando sus conversiones atribuidas aumentan.
 
 Para interpretar una mejora de conversiones hay que conocer el evento contado. Una visita, una compra y una compra conservada representan resultados distintos. El anunciante puede elegir una ventana coherente con su ciclo comercial. Una compra de regalo puede demorarse mientras una reposición es inmediata. Una ventana idéntica para ambas categorías puede ocultar diferencias relevantes en el tiempo de respuesta.
+
+## Candidatos elegibles y conjunto de ranking
+
+El artículo de Meta describe una canalización que filtra reglas de elegibilidad, puntúa anuncios y devuelve un conjunto top-K. [La publicación técnica de octubre de 2026](https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/) informa más de mil millones de anuncios por segundo, una medida de throughput. La decisión del ranking ocurre después: qué candidatos pasan a la siguiente etapa.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/meta/umbral-operativo.html", anim_shell="on") }}
+
+Para un usuario y una solicitud, retrieval no escoge directamente la conversión. Primero aplica las reglas de campaña y busca candidatos elegibles. Después calcula relevancia y conserva un conjunto acotado para ranking y entrega. Si se reduce ese conjunto demasiado pronto, puede excluir un anuncio útil. Si es demasiado amplio, aumenta cómputo y demora.
+
+El gráfico supone una lista de mil anuncios elegibles. Cambia cuántos candidatos avanzan a ranking. Con 50 se conserva más diversidad y sube el trabajo posterior. Con 20 se reduce carga sin vaciar la selección. Con 10 se economiza más, pero una campaña relevante puede perder oportunidad. Son cantidades ilustrativas por solicitud y no parámetros publicados de Meta.
+
+El throughput por segundo y el tamaño de candidatos por solicitud tienen denominadores distintos. La cifra de mil millones describe el sistema agregado según Meta. No prueba por sí sola que un anuncio sea más relevante ni que produzca una compra. Para medir ese efecto haría falta una prueba aleatoria a nivel de usuario o campaña, con la misma mezcla de anuncios, reglas y ventana de conversión.
+
+También registraría solicitudes elegibles, candidatos enviados a ranking, latencia, cobertura de anuncios y errores de filtrado. El equipo debe comprobar que los cambios en top-K no excluyen sistemáticamente campañas pequeñas ni empeoran relevancia para grupos concretos. Los límites de política y segmentación deben aplicarse antes de comparar resultados comerciales.
+
+Una decisión útil pondera el coste de computación con conversiones incrementales netas, no con anuncios puntuados. Si bajar de 50 a 20 candidatos mantiene conversiones y reduce latencia, habría una mejora técnica potencial. Si con 10 cae conversión o cobertura, conviene restaurar margen. El artículo confirma arquitectura y throughput reportados por Meta, pero no publica esta comparación por solicitud.
 
 ## De una respuesta a una consulta resuelta
 

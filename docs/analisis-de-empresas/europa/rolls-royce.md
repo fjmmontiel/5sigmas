@@ -4,7 +4,7 @@ seo_title: Rolls-Royce · De anticipar la intervención a reservar el taller
 description: Detectar señales de un motor en servicio · Situar la visita donde puede ejecutarse
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: rolls-royce-video.mp4
@@ -107,6 +107,20 @@ Una prueba del proceso de planificación debería conservar el plan de partida y
 Los ejercicios de planificación que el artículo describe como potencialmente reducibles ocupaban a cuatro o cinco personas durante cerca de una semana. Esa expresión no especifica dedicación a tiempo completo ni frecuencia anual. Para calcular horas habría que conocer ambas. Una semana de calendario puede incluir esperas y trabajo parcial. La propuesta razonable es medir horas efectivas por ejercicio comparable y registrar el número de ejercicios. Solo después se puede estimar una capacidad anual liberada, con una banda de incertidumbre para la adopción y la frecuencia.
 
 La empresa y sus socios también necesitan distinguir la utilidad de una recomendación de la capacidad de ejecutarla. Un calendario matemáticamente atractivo puede depender de una confirmación pendiente. El equipo puede mantener una opción condicionada y registrar la fecha límite para confirmarla. Si llega una noticia nueva, el cambio debe revisarse sobre el conjunto de compromisos. La frecuencia de actualización tiene un coste de coordinación propio. Una política que reabra todas las decisiones ante cada novedad puede provocar más trabajo que una revisión agrupada de cambios de importancia semejante.
+
+## Una fecha útil depende de todo el taller
+
+Rolls-Royce y Microsoft describen una exploración de agentes de IA para apoyar la planificación posventa, junto al optimizador SIOP. El [relato de Microsoft con responsables de Rolls-Royce](https://ukstories.microsoft.com/features/rolls-royce-explores-how-ai-can-help-keep-more-aircraft-flying-for-longer/) mantiene explícita la responsabilidad humana. No demuestra que el sistema esté desplegado ni que haya reducido días de espera. La decisión concreta es si una visita al taller puede adelantarse sin desplazar otra reparación crítica ni comprometer piezas y personal.
+
+{{ include_html("snippets/analisis-de-empresas/europa/rolls-royce/umbral-operativo.html", anim_shell="on") }}
+
+El planificador parte de la fecha en que se prevé retirar un motor, el alcance técnico y la capacidad del taller. La propuesta debe combinar un hueco real, especialistas disponibles, piezas necesarias y promesas ya asumidas con otros clientes. Un cambio de fecha puede recuperar disponibilidad para una aerolínea y causar una cola más larga para otra. Por eso el sistema puede ordenar alternativas, pero la persona debe verificar restricciones, explicar el intercambio y autorizar el calendario.
+
+El gráfico es hipotético y compara días necesarios para reprogramar una visita tras un cambio de previsión. Una plaza libre y piezas disponibles permiten ajustar pronto. Si la capacidad del taller está comprometida, la coordinación añade tiempo. Si una pieza crítica no está confirmada, adelantar el motor puede generar espera improductiva y desplazar una reparación lista. Las cifras representan dos fases sumables: búsqueda de hueco y comprobación de capacidad y suministro. No son resultados de Rolls-Royce ni prueban una mejora de SIOP.
+
+Una evaluación real necesita fecha de aviso, fecha propuesta, fecha aceptada, restricciones detectadas, cambios manuales y retorno al servicio. Debe comparar visitas equivalentes por tipo de motor, alcance y taller. El beneficio no es la reducción aislada de días en el calendario, sino días de disponibilidad recuperados que la aerolínea pudo utilizar. También hay que registrar cancelaciones, cambios posteriores, horas del planificador, coste de piezas urgentes y efectos sobre otros clientes. Una agenda más llena puede ocultar desplazamiento de trabajo.
+
+El criterio de escala debería ser que los planes factibles se acepten con menos tiempo sin elevar reprogramaciones tardías ni incumplimientos. Si la propuesta viola una restricción de capacidad, el planificador la rechaza y registra por qué. La tesis cambiaría con una prueba de antes/después que publique el tiempo desde aviso hasta fecha confirmada, porcentaje de planes ejecutables y días de retorno al servicio, junto con el coste trasladado a otros trabajos. Hasta entonces, el caso es una exploración de apoyo, no una mejora operativa demostrada.
 
 ## Economía y prueba
 

@@ -4,7 +4,7 @@ seo_title: Spotify y la IA · ¿Cuánto tiempo de escucha añade DJ?
 description: Qué mide el 25 % de escucha de DJ, cómo separar el efecto de la voz del de las canciones y qué relación tiene el uso con la renovación de Premium.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -84,6 +84,20 @@ En octubre de 2025 Spotify incorporó peticiones de texto y peticiones en españ
 La actualización de noviembre de 2026 incorpora nuevas voces y permite silenciar los comentarios entre canciones. En ese anuncio, Spotify dice que el 80 % de los oyentes vuelve a DJ semana tras semana. [Spotify, presentación de los controles](https://newsroom.spotify.com/2026-11-10/dj-new-voices-controls/). En la comunicación de 2023 había dicho que más de la mitad de quienes lo probaban por primera vez volvían al día siguiente. Cambian el periodo, la población y el producto. Sería incorrecto restar ambas cifras y anunciar que la fidelidad ha crecido treinta puntos.
 
 {{ include_html("snippets/analisis-de-empresas/europa/spotify/retorno.html", anim_shell="on") }}
+
+## Silenciar comentarios no elimina cada intervención
+
+Spotify comunicó que el 80 % de los oyentes vuelve a DJ semana tras semana y añadió un control para silenciar comentarios entre canciones. El [anuncio de voces y controles](https://newsroom.spotify.com/2026-11-10/dj-new-voices-controls/) indica que respuestas breves al inicio o al cambiar de contexto pueden permanecer. El dato de recurrencia no separa selección musical, voz y costumbre, ni permite atribuir retención al locutor. Para entender el control conviene medir qué escucha la persona en cada estado, no asumir que “silenciar” elimina toda intervención.
+
+{{ include_html("snippets/analisis-de-empresas/europa/spotify/umbral-operativo.html", anim_shell="on") }}
+
+La sesión recibe señales de escucha y contexto, selecciona música y puede intercalar una explicación hablada. El usuario decide si quiere comentarios entre canciones. Con el control apagado, la voz puede aparecer durante la sesión. Al silenciar esos comentarios, la música sigue y pueden mantenerse indicaciones breves en momentos de transición. Si la persona cambia de rumbo o deja de escuchar, la siguiente selección debe responder al nuevo contexto; la voz no debe imponerse como sustituto de control.
+
+El gráfico es hipotético. Descompone minutos hablados por cada hora de escucha en comentarios entre canciones y avisos breves de inicio o cambio. En el estado habitual, ambas categorías ocupan tiempo audible. Al silenciar comentarios, se reduce la primera barra mientras los avisos breves permanecen. Si la sesión contiene muchos cambios, esos avisos pueden acumularse y el usuario podría querer pausar DJ por completo. Las cifras no son medidas de Spotify ni derivan del 80 % comunicado.
+
+Una evaluación útil separaría oyentes elegibles, uso de DJ, control activado, minutos hablados, pistas saltadas, sesiones completadas y retorno a la semana siguiente. Debería comparar grupos equivalentes y registrar si la música seleccionada se mantuvo mientras cambiaba la voz. El comunicado no facilita ese denominador ni un control que permita atribuir recurrencia. También importan accesibilidad, idioma y si el usuario entiende qué parte se silencia.
+
+La decisión de producto es ofrecer un control granular y predecible. Si la persona silencia comentarios, la app debe reflejar ese estado y no reactivarlos sin una acción clara. Una prueba puede comparar comentarios activos, comentarios silenciados y DJ pausado en duración de escucha, saltos y satisfacción, sin convertir correlación en retención causada. El resultado que cambiaría la tesis sería una medición por cohorte que mostrara que la voz aporta valor incremental y que los controles reducen interrupciones para quienes lo prefieren. Hasta entonces, el 80 % es recurrencia declarada, no efecto causal de la voz.
 
 ## El día que el oyente pide cambiar de rumbo
 

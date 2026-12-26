@@ -5,7 +5,7 @@ description: "How Broadcom accelerators and private inference infrastructure aff
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -71,6 +71,22 @@ An operational test should distinguish installed, available and utilised capacit
 Demand may also cluster in a few hours. Average monthly utilisation can hide queues at peaks and idle equipment for the rest of the day. The operator should measure rejected or delayed requests and the cost of reserve capacity. Raising average utilisation may harm response times if it removes the headroom needed to absorb variation.
 
 The assessment must locate the bottleneck. If the network limits service, adding accelerators may contribute less than improving communication. If demand is insufficient, cheaper electricity alone cannot recover the capital tied up. A purchase decision needs a volume forecast and an alternative if that forecast proves wrong.
+
+## From engineering sample to accepted task
+
+OpenAI and Broadcom announced Jalapeño engineering samples running ML workloads in the lab at target frequency and power. [OpenAI’s announcement](https://openai.com/index/openai-broadcom-jalapeno-inference-chip/) also says final performance was still being measured. The next decision is not to deploy because the chip boots, but to check how many requests meet quality and latency under representative load.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/broadcom/umbral-operativo.html", anim_shell="on") }}
+
+An engineering sample proves that silicon can run a selected workload. It does not yet establish how many responses meet a deadline when memory, networking, batches and concurrency approach real use. In inference, a fast but incomplete response is not a successful service. The criterion should specify model, input and output lengths, latency limit and error rate.
+
+The example compares one hundred requests with the number finishing within the agreed threshold. In the first state, 96 pass and the test can expand. In the second, 82 pass and the team should locate queues or errors before adding capacity. In the third, 60 pass, so live deployment would put service at risk. These are fictional results, not a Jalapeño benchmark.
+
+Testing should compare the sample with an available platform using exactly the same workload and measurement. Report completed requests, tokens, p95 latency, whole-rack energy, availability and outputs failing evaluation. Chip-only power can hide networking, memory, cooling and CPU. Repeat the test under concurrency and a mixed request profile.
+
+Cost per useful task includes depreciation, maintenance, software, energy, space and opportunity cost. A fast platform at low utilisation may be expensive per answer. A platform with higher instantaneous power could win if it serves more accepted requests with lower latency and fewer failures. The promised technical report and a production environment are needed to resolve these alternatives.
+
+The platform team should define a release gate: do not send sensitive traffic until a reproducible workload meets quality, latency and continuity thresholds. Then measure a limited pilot and keep a rollback path. The announcement confirms early lab execution and leaves final efficiency open. The values are only an example of an operational criterion.
 
 ## A newsroom considers its private cloud
 

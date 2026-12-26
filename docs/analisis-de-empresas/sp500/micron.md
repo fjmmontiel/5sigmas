@@ -4,7 +4,7 @@ seo_title: Micron · Inspeccionar obleas y entregar memoria para IA
 description: De clasificar imágenes a investigar el proceso · Preparar memoria para la plataforma de un cliente
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: micron-video.mp4
@@ -91,6 +91,24 @@ La cifra del 2 % se comunica como mejora de rendimiento de fabricación. Para co
 La comparación económica puede separar tres efectos. El primero es el material que deja de perderse. El segundo es el tiempo de especialistas que cambia. El tercero es la capacidad de equipos que queda disponible. Solo la parte que reduce pagos o permite producir trabajo necesario se convierte en beneficio económico realizable.
 
 La prueba de una nueva versión puede ejecutarse sobre una muestra reservada antes de utilizarla para decisiones operativas. Las discrepancias entre versiones merecen revisión porque pueden concentrarse en defectos poco frecuentes. Si la mejora aparente procede de cambiar la etiqueta de referencia, el rendimiento comunicado puede variar sin que cambie el número de unidades vendibles.
+
+## Del sensor a la decisión de lote
+
+Micron describe la fábrica Lighthouse de Singapur como una operación que combina datos de proceso, sensores e inspección óptica. [Su artículo corporativo](https://www.micron.com/about/blog/company/partners/micron-joins-the-wef-global-lighthouse-network) enumera indicadores distintos: disponibilidad de herramientas, scrap/downgrade y rendimiento. El dato de scrap se asocia a IIoT y el de rendimiento a detectar defectos ópticamente. No deben sumarse como un único efecto de IA.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/micron/umbral-operativo.html", anim_shell="on") }}
+
+La inspección transforma una imagen del wafer en una señal que requiere revisión. El modelo puede localizar una anomalía, pero el equipo de proceso decide si es defecto, artefacto de imagen o variación conocida. Después se revisa el lote y se determina si continúa, se retiene o se desvía. Saltar directamente de detección a rechazo podría desechar unidades recuperables.
+
+El ejemplo usa 100 unidades inspeccionadas por lote y varía cuántas marcas automáticas confirma la revisión humana. Con 20 confirmadas, el equipo puede seguir con inspección focalizada. Con 50, conviene priorizar revisión de lote y analizar si el umbral genera demasiadas alertas. Con 80, se retendría el lote hasta descartar un problema de proceso. Los números son hipotéticos.
+
+Esta ilustración no reconstruye el 22 % de reducción de scrap citado por Micron ni el 2 % de mejora de rendimiento. Esos indicadores tienen bases y tecnologías diferentes. Para verificar cada uno se necesita producto, línea, periodo, unidades inspeccionadas y denominador de disponibilidad o rendimiento. El artículo no muestra la línea base ni separa el efecto de cambios simultáneos.
+
+Una trazabilidad útil une identificador de lote, imagen, sensor y punto de proceso, decisión de especialista y destino final de las unidades. Luego se compara la tasa de defectos confirmados con muestreos ciegos y se mide scrap real por lote. Los falsos positivos cuestan revisión y retención; los falsos negativos permiten que un defecto avance a pruebas posteriores o cliente.
+
+El umbral de inspección cambia según el coste de cada error y la capacidad del equipo para revisar. Si se marcan demasiadas imágenes, la cola ralentiza producción. Si se marcan pocas, el defecto puede salir de la fábrica. La decisión correcta es aumentar inspección cuando el riesgo de escapar supera el coste de revisar, y bajarla cuando las alertas no predicen defectos confirmados.
+
+Para sostener el resultado industrial, Micron tendría que publicar cohortes comparables antes y después, volumen por producto y cambios de proceso. El reconocimiento Lighthouse y los indicadores de Singapur no prueban una mejora de HBM ni una ganancia replicable en todas las plantas. La visualización solo enseña cómo enlazar sensor, inspección y revisión de lote con una métrica concreta.
 
 ## De la muestra a la memoria en volumen
 
