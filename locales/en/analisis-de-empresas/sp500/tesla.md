@@ -5,7 +5,7 @@ description: "How supervised driving at Tesla divides responsibility with the dr
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -80,6 +80,20 @@ NHTSA’s investigation concerns particular reduced-visibility situations and in
 User experience includes understanding which task remains theirs. Marketing suggesting autonomy can create incorrect expectations. The manufacturer requires active supervision. Assessing comprehension would require observing whether users identify that responsibility and recognise its limits. A satisfaction survey can inform experience but lacks exposure and severity for safety measurement.
 
 A favourable result in a limited test needs interpretation within its conditions. Serious events are infrequent and require sufficient exposure to estimate rates precisely. No events in a small sample leaves uncertainty. A responsible decision should communicate observed outcomes alongside the extent of that uncertainty and conditions not covered by the study.
+
+## Assistance requires room to take control
+
+Tesla Support defines FSD (Supervised) as driver assistance requiring active supervision and says it does not make the vehicle autonomous. The [official FSD page](https://www.tesla.com/support/fsd) assigns attention and intervention capability to the driver. That condition describes product use. It does not measure crashes, interventions per trip or safety against an alternative. The distinction matters when assessing a subscription: assistance may reduce some tasks without transferring responsibility for driving.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/tesla/umbral-operativo.html", anim_shell="on") }}
+
+During a route, the system may steer, change lanes or perform maneuvers under supervision. The driver remains attentive to the road, recognizes a situation requiring action and takes control. The interface issues attention warnings and may suspend features after violations. A use metric does not prove that the person was ready. To understand the mechanism, measurement should separate warning time, response and traffic conditions.
+
+The chart is hypothetical and compares seconds available before a situation needs action with driver response seconds. It does not describe Tesla performance or recommend reliance on the system. With a clear warning and enough time, the person can take control. If intervals match, there is no margin; design should reduce ambiguity and allow immediate intervention. If available time is shorter, the situation already requires a faster response than the example models; the system remains supervised and the case is not shown as resolved.
+
+A safety evaluation needs comparable trips, exposure per mile, road types, weather, interventions, warnings, disengagements and harmful events. It must also distinguish a feature being available from being used, and supervised use from autonomy. The support page publishes no such series. Subscription revenue and miles driven do not prove a causal reduction in risk either. The driver’s real cost includes continuous attention, training and responsibility even when some maneuvers are automated.
+
+The product decision should make the requirement clear: if a driver cannot attend or respond, they should not use the feature. A test could compare versions and conditions without removing supervision or treating a small sample with no crashes as sufficient proof. Independent evidence with defined exposure and an equivalent comparator showing lower risk while intervention remains available could change the thesis. Until then, FSD (Supervised) is assistance with human responsibility, not demonstrated autonomy.
 
 ## Robotaxi operations
 

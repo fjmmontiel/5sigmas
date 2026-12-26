@@ -5,7 +5,7 @@ description: Handle benefits and administrative inquiries · Prepare the history
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -80,6 +80,24 @@ I would also separate requests for clarification from challenges to a decision. 
 Of forty illustrative discrepancies the system locates 36 files. If twelve of those require further work, only 24 are explained in that conversation. I would measure time to resolution for all sixteen remaining cases, including the four missing files.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/decision.html", anim_shell="on") }}
+
+## Enquiry, coverage and confirmation
+
+UnitedHealth Group’s current corporate page says 90% of Avery users get answers directly and that the system transfers context when live support is needed. [Its AI information page](https://www.unitedhealthgroup.com/uhg/commitment/ai-innovation.html) does not define the period or whether “direct answer” confirms coverage or a service. A coverage enquiry does not guarantee that care is authorised.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/umbral-operativo.html", anim_shell="on") }}
+
+A member may ask about claim status, a benefit or whether a specific service is covered. These questions carry different risks. An administrative status may be in the file. Coverage depends on plan terms. Confirming a service may require provider, code, authorisation and date. When information is missing, the assistant should hand off to an advocate.
+
+The example divides one hundred enquiries between a direct informational answer and human handoff. For claim status, 90 are answered and 10 handed off. For coverage, 60 are answered and 40 need plan review. For confirming a service, only 20 are resolved without an advocate and 80 are handed off. These are fictional volumes, not Avery rates.
+
+A useful handoff should include the issue, plan, provider, date and information already given, with the member’s permission. This avoids asking the member to repeat the story. The agent should not turn a general explanation into a payment guarantee. If it cannot verify eligibility or authorisation, it should identify the uncertainty and escalate before the member incurs a cost.
+
+To evaluate the service, UnitedHealthcare would need to publish unique enquiries by category, reviewed direct answers, handoffs, repeat calls, corrections and closure within a consistent window. The share of users getting a direct answer does not say how many enquiries they made, whether the answer was correct or whether a claim paid as expected.
+
+Handoff policy changes with the question. A status enquiry may be answered from available information. A coverage question needs plan checking. A service confirmation should be escalated if judgement or authorisation is required. Excess handoffs cost support time; an incorrect answer can mean an unexpected bill or delayed care.
+
+The AI page adds a direct-answer metric, but without its definition or follow-up it is not equivalent to resolution. The March 2026 launch described members with access, not usage. An economic evaluation should measure cost per correct, resolved enquiry, repeat contact and escalation, with scope separated by market and plan type.
 
 ## HouseCalls and preparation
 

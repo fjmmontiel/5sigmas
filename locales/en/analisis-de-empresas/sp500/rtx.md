@@ -5,7 +5,7 @@ description: "How RTX inspects civil aircraft engines with borescopes and checks
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -70,6 +70,22 @@ Documentation can vary by customer and format. If the tool produces a format nee
 Analysis needs a defined eligible population. If assistance is used only for certain reports, the result applies to that population. Excluded reports still consume capacity. To value expansion, estimate the share of work meeting usage criteria and the cost of retaining the conventional path for the rest. Actual adoption may differ from technical availability.
 
 The link between original evidence and report matters for later reviews. If a recipient questions an observation, staff need to recover the source and decision context. A fast report that makes retrieval difficult can increase future cost. Measure time to resolve later queries and retain a sample of returned reports to analyse causes.
+
+## A flagged area still needs evidence
+
+RTX describes a specific Aiir use in borescope inspection: the tool tracks patterns and flags areas for a second look, while the inspector retains the decision. In its maintenance account, the company adds that the software compares what the operator found with what it flagged. [RTX explains the assisted inspection workflow](https://www.rtx.com/news/2026/09/18/how-rtx-is-using-ai-and-data-in-mro), but it does not report how many flags are confirmed or how many defects are missed.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/rtx/umbral-operativo.html", anim_shell="on") }}
+
+The distinction matters in an engine because an unsupported flag can add review, disassembly or delay, while an omission can leave a condition undocumented. The company says Aiir has been used on the V2500 and completed pilots on the GTF and F135. That establishes a reported application scope, not equivalent performance across engines. Each family, operating condition and image quality needs validation before an acceptance rule is transferred.
+
+The chart is a hypothetical exercise with one hundred reviewed image areas. Each state counts two things with the same denominator: areas flagged by the software and how many of those a specialist confirms from the visible evidence. If the system flags twelve and eight are confirmed, four flags remain unconfirmed. If it flags five and four are confirmed, the confirmation share rises, although one false flag can still consume time. These figures are not RTX measurements and do not describe an actual engine.
+
+The immediate decision is whether a flag is sufficient to include an observation in the report or whether the team should reopen the video, capture another view or request a second reading. The recommendation keeps the finding pending until a qualified inspector confirms it. Agreement between a person and the system also does not prove that no areas were missed. An audit therefore needs a sample of unflagged images, selected without seeing the model output, and a reference agreed by specialists.
+
+For a shop trial, record every eligible area, each system flag, independent confirmation, review time and report return. The comparator should be the usual inspection on comparable engines and video quality. The useful metric is not only the share of confirmed flags. It should include sensitivity against confirmed findings, false flags per hundred areas and minutes to an accepted report. Results should be separated by engine family and condition.
+
+If time savings disappear while staff search for additional evidence, adoption does not improve the full shift. If flags prioritize reproducible anomalies without increasing omissions, specialists can focus review where it adds value. RTX does not publish those denominators or an error rate. Expansion should wait for validation with double reading and correction tracking, while preserving human approval and traceability to the original video.
 
 ## What changes between two report versions
 

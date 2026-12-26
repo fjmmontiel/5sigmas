@@ -1,0 +1,67 @@
+<div class="s5-merck-umbral" data-demo="merck-umbral" data-anim-fullscreen="on" data-anim-contrast="auto">
+<style>
+@scope ([data-demo="merck-umbral"]) {
+  :scope {
+    --ink:#142942;--a:#1c519d;--b:#08695f;--rail:#dce7f3;--paper:#fff;
+    padding:clamp(14px,3vw,30px);color:var(--ink);background:#f6f9fc;
+    font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.43;
+  }
+  :scope h3 {margin:.3rem 0 .55rem;line-height:1.17;color:inherit;font-weight:750;font-size:clamp(21px,2.4vw,31px)}
+  .tipo {color:var(--a);font-weight:720;font-size:.73rem;letter-spacing:.045em}
+  :scope p {margin:.55rem 0;font-size:.85rem}
+  fieldset {border:0;display:flex;flex-wrap:wrap;min-width:0;padding:0;margin:1rem 0 .7rem;gap:8px}
+  legend {font-size:.82rem;font-weight:bold;padding:0 0 .3rem}
+  label {flex:1 1 80px;display:flex;cursor:pointer;position:relative;max-width:100%}
+  label span {width:100%;text-align:center;justify-content:center;min-height:44px;display:flex;align-items:center;padding:6px 7px;border:1px solid currentColor;border-radius:6px;font-size:.8rem;line-height:1.25}
+  input {position:absolute;width:1px;height:1px;opacity:0}
+  input:checked + span {background:var(--ink);color:var(--paper)}
+  input:focus-visible + span {outline:3px solid var(--b);outline-offset:3px}
+  .case {display:none}
+  .linea {display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;justify-content:space-between;font-size:.86rem;margin:.5rem 0 .2rem}
+  .linea b {font-weight:720;font-size:1.02rem}
+  .via {height:21px;background:var(--rail);border-radius:3px;overflow:hidden}
+  .via i {display:block;transform-origin:left center;height:100%;background:var(--a);transform:scaleX(var(--v1))}
+  .via.segunda i {background:var(--b);transform:scaleX(var(--v2))}
+  .escala {display:flex;justify-content:space-between;font-size:.74rem;gap:8px;margin:.2rem 0 .8rem}
+  :scope p.resultado {border-inline-start:4px solid var(--b);background:var(--paper);padding:.6rem .8rem;margin-bottom:0;font-weight:570}
+  @media (prefers-reduced-motion:no-preference) {
+    .via i {transition:transform 420ms ease-in-out}
+  }
+  :scope ol.flujo {display:flex;flex-wrap:wrap;list-style:none;padding:0;margin:.65rem 0;gap:6px;counter-reset:paso}
+  :scope ol.flujo li {counter-increment:paso;flex:1 1 124px;padding:8px 10px;background:var(--rail);margin:0;font-size:.78rem;font-weight:580;border-radius:4px}
+  :scope ol.flujo li::before {content:counter(paso,decimal-leading-zero) " ";font-weight:750;color:var(--a)}
+  :scope:has(input[value="0"]:checked) {--v1:1.00000000;--v2:0.80000000}
+  :scope:has(input[value="0"]:checked) .case0 {display:block}
+  :scope:has(input[value="1"]:checked) {--v1:1.00000000;--v2:0.60000000}
+  :scope:has(input[value="1"]:checked) .case1 {display:block}
+  :scope:has(input[value="2"]:checked) {--v1:1.00000000;--v2:0.30000000}
+  :scope:has(input[value="2"]:checked) .case2 {display:block}
+}
+[data-md-color-scheme="slate"] [data-demo="merck-umbral"] {--ink:#f3f6fe;--a:#afccff;--b:#71e1cf;--rail:#354c6a;--paper:#17263d;color:var(--ink);background:var(--paper)}
+</style>
+<span class="tipo">EJEMPLO HIPOTÉTICO</span>
+<h3>¿Cuántas referencias regulatorias se verifican?</h3>
+<p>Ejemplo didáctico: 10 referencias sugeridas por mercado y caso. No son resultados de CAKE.</p>
+<ol class="flujo"><li>Cambio identifica producto y mercado</li><li>CAKE sugiere norma y enlace</li><li>Regulatorio verifica y decide</li></ol>
+<fieldset><legend>Referencias por expediente</legend>
+<label><input type="radio" name="s5-merck-umbral" value="0" checked><span>Mercado A</span></label>
+<label><input type="radio" name="s5-merck-umbral" value="1"><span>Mercado B</span></label>
+<label><input type="radio" name="s5-merck-umbral" value="2"><span>Mercado C</span></label>
+</fieldset>
+<div class="linea"><span>Sugeridas</span>
+<b class="case case0" data-amount="10">10 Referencias</b>
+<b class="case case1" data-amount="10">10 Referencias</b>
+<b class="case case2" data-amount="10">10 Referencias</b>
+</div><div class="via" aria-hidden="true"><i></i></div>
+<div class="linea"><span>Verificadas</span>
+<b class="case case0" data-amount="8">8 Referencias</b>
+<b class="case case1" data-amount="6">6 Referencias</b>
+<b class="case case2" data-amount="3">3 Referencias</b>
+</div><div class="via segunda" aria-hidden="true"><i></i></div>
+<div class="escala" aria-hidden="true"><span>0</span><span>10 Referencias</span></div>
+<div aria-live="polite">
+<p class="resultado case case0">8/10: seguir revisión</p>
+<p class="resultado case case1">6/10: ampliar búsqueda</p>
+<p class="resultado case case2">3/10: no cerrar cambio</p>
+</div>
+</div>

@@ -5,7 +5,7 @@ description: Maintenance · Giving teams information before a failure · Manual 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -52,6 +52,24 @@ A traditional guide can show the sequence and require a manual check. The assist
 A visual difference may be a missing piece or an unfavourable camera angle. The operator needs to distinguish the signal and be able to request review when it is ambiguous. Evidence of a correct step should link to the physical unit. Counting frames can produce many apparent hits for one device. An independent sample of finished units can assess errors escaping the control. Units without alerts must be represented to estimate misses.
 
 False rejects also have consequences. A review may release a unit or require rework. Waiting can affect the batch if acceptance occurs in groups. Record unique alerts, confirmations, reviews and final outcomes. Quality criteria take priority over average cost. A serious defect category may require specific review even when infrequent. Compare cost per accepted unit under applicable controls.
+
+## Two signals, two reviews
+
+AbbVie describes two plant-floor signals leading to different decisions: maintenance records flag equipment needs, while vision compares assembly steps with a reference image. [Its June 2026 corporate article](https://www.abbvie.com/who-we-are/our-stories/five-technologies-transforming-how-we-make-medicines.html) says a person reviews discrepancies. It reports no accuracy or line-level outcomes.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/abbvie/umbral-operativo.html", anim_shell="on") }}
+
+A maintenance alert uses equipment history and may prompt inspection before a failure. A visual discrepancy appears during device assembly and calls for checking a component, orientation or sequence. Neither signal replaces technician judgement. Nor should the applications be combined into one quality rate.
+
+The example compares 100 hypothetical cases in each workflow. For maintenance, 20 signals need inspection. In assembly, 12 discrepancies are confirmed against the reference. If confirmations rise, the team investigates the cause and corrects instructions. If many flags are not confirmed, it adjusts lighting, framing or threshold before expanding. These are not AbbVie observations.
+
+The maintenance measure would be confirmed failures per alert reviewed and time from warning to intervention. Vision would measure assembly errors caught before unit completion and defects found at final quality control. Their denominators are not interchangeable: a machine can receive many alerts and a product several images. Each flow needs an asset or unit identifier.
+
+A useful evaluation would retain input signal or image, human decision, confirmed cause, action and subsequent outcome. Assembly should compare similar lots using the same instruction and final inspection. Maintenance needs a failure window and counterfactual separating prevented breakdowns from premature replacement. Costs include review time, downtime, rejects and rework.
+
+Thresholds change with risk. A discrepancy in a critical component requires stopping and checking, while a harmless variation may be logged without stopping the line. An equipment warning with severe consequences justifies extra inspection. Too many flags can slow the process; missed faults raise quality risk.
+
+The corporate article confirms the functions described, not measured improvement. In the hypothetical scenario, 20 validated maintenance signals would justify reviewing the preventive plan. Twelve confirmed visual discrepancies would justify correcting the assembly step. Those decisions belong to separate workflows and do not prove one combined AI economic gain.
 
 ## From signal to accepted intervention
 

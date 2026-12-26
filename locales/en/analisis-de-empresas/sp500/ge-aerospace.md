@@ -5,7 +5,7 @@ description: "How GE Aerospace reviews images of engine blades on the wing and a
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -66,6 +66,20 @@ Sample review can examine whether improvement persists beyond the simplest cases
 Change management should record when the tool entered each facility. If training, shifts and tools change together, a before-and-after comparison mixes their effects. Phased rollout can provide a better reference where comparable facilities exist. Results should preserve each period’s conditions so unrelated operating improvements are not attributed to image analysis.
 
 An evaluation sample can separate work by complexity and staff experience. If assistance is used mainly on simple cases, the average may favour it. Record eligibility criteria before the trial and keep excluded cases visible. Extending use to another category requires specific evidence on quality and duration.
+
+## A shorter inspection does not mean a shorter visit
+
+GE Aerospace says its Blade Inspection Tool (BIT) guides trained technicians in selecting turbine-blade images and cuts inspection time in half while improving consistency. The [deployment release](https://www.geaerospace.com/news/press-releases/ge-aerospace-deploys-ai-driven-inspection-tool-maximize-narrowbody-engine-time-wing) says more than a dozen MRO facilities and LEAP customers are receiving the tool; it also describes about three years of GEnx use. It does not quantify the effect on total engine visit time.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/umbral-operativo.html", anim_shell="on") }}
+
+A technician captures Stage 1 blade images with an inspection camera. BIT helps select images for review, but the inspector examines the area, confirms whether there is a defect and determines the action under approved procedures. If an image is inconclusive, another view is captured or the case is escalated. The finding should retain the component, image and inspector decision. The tool supports review; it does not remove technical responsibility or turn a visual signal into an automatic repair.
+
+The chart is hypothetical and separates inspection minutes from engine downtime minutes. Inspection time may fall while the engine still waits for a part, staff, authorization or shop slot. If there is no external wait, a shorter local task may advance return to service. If a part is delayed, an inspection that falls from 30 to 15 minutes may not change time on the ground. If another review blocks dispatch, the owner must address that bottleneck before attributing availability to BIT.
+
+GE says inspection time is halved and accuracy improves, but publishes no sample, missed-defect rate, false alerts or definition of accuracy. To verify the result, compare equivalent engines and defects with and without BIT while holding profile, technician, procedure and independent review constant. Record inspection minutes, confirmed findings, repeats, repair, parts waits and total turnaround. Do not count local task minutes as recovered days without showing they changed return to service.
+
+Expansion should depend on finding quality and total workload. If the inspector confirms a defect, the part follows the repair procedure; if the signal is dismissed, retain the rationale. An improvement would be faster inspection without escaped defects and with a traceable effect on the visit. A published series separating inspection minutes from hours to return, including missed cases, could change the conclusion. Shortening the task alone does not prove higher availability.
 
 ## One part can appear in many images
 

@@ -5,7 +5,7 @@ description: "How Eli Lilly uses simulation to test manufacturing changes and wh
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -54,6 +54,22 @@ Volume metrics require care. Counting correct inspections per image can overweig
 In December 2024 the FDA determined that the injectable tirzepatide shortage was resolved after reviewing availability, capacity and demand information. The decision concerns the national situation assessed at the time. It does not identify which supply came from a twin or visual inspection. It does not guarantee permanent availability at every pharmacy. Product authorisations have their own scope. The 2026 FDA Mounjaro label describes its indication for improving glycaemic control in type 2 diabetes under the label’s conditions. Manufacturing improvements do not establish a new indication. [FDA shortage memorandum](https://www.fda.gov/media/185577/download?attachment=#page=1) · [FDA Mounjaro label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s044s045lbl.pdf#page=3)
 
 Manufacturing statements, regulatory authorisation and clinical outcomes answer different questions. A conforming batch may enter an authorised market without providing new clinical efficacy evidence. A clinical study does not measure line hours or inventory availability. Business evaluation should retain the jurisdiction and date of each statement. When the company announces industrial expansion, construction and qualification determine when it can add commercial capacity. Absence of a declared shortage cannot allocate monetary return to a specific tool.
+
+## An alternate source changes the risk
+
+Lilly describes two decisions that should be kept separate: simulating a factory configuration and preparing supply redundancy. On its supply page, the company says it established two to three qualified sources for each major manufacturing step for Foundayo, with production across three regions. [Lilly’s supply policy describes that redundancy](https://sustainability.lilly.com/impactareas/access-supply); it does not report coverage by step or recovery tests for an interruption.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/eli-lilly/umbral-operativo.html", anim_shell="on") }}
+
+A line can have enough capacity in a plan and remain exposed to losing a supplier, site or region. The operating question is not only how much the network can produce, but how many approved sources can complete each step and whether the product can move between them without a new validation that delays supply. The page says redundancy mitigates individual failures, but gives no recovery times or avoided interruption rates.
+
+The chart is hypothetical and represents one critical step, not Lilly’s network. Both counts use the same unit: qualified sources able to perform the same step. With one primary source and no alternative, an interruption leaves no available route for that step. Adding a second source creates a recovery option, provided it has capacity and materials. A third may diversify further, but requires ongoing qualification, audit and trial volume. These values are not observed Foundayo data.
+
+The investment decision changes when an alternative meets specifications and passes a lot test, not when a potential supplier appears on a list. The owner should check process comparability, quality records, reserved capacity, changeover time and shared raw-material dependencies. Two suppliers may still depend on the same input or region and provide less real protection than their count suggests.
+
+A suitable indicator is the share of critical steps with at least two qualified sources, alongside available capacity over the selected disruption period. The denominator should be all major product steps, and the window should distinguish recovery days from releasable units. The test compares the plan with and without one unavailable source, including validation, transport, quality control and release. A nominal source that cannot produce within that window is not operational backup.
+
+Lilly also attributes increased dose volume to digital twins, but provides no delta or counterfactual. That claim cannot establish supply continuity or replace a redundancy test. Before expanding an investment, the company would need to show which simulated step changed, how many accepted doses resulted and what execution uncertainty remained. For continuity, the criterion is more concrete: each alternate source must demonstrate capacity, quality and time to enter under the relevant disruption scenario.
 
 ## Distributing internal tools with controls
 

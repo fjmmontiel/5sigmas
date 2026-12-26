@@ -5,7 +5,7 @@ description: Engineering · Reviewing before release · Network operations · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -56,6 +56,20 @@ A confirmed finding may require a priority decision. Some corrections enter the 
 Version history helps establish what information was available when a decision was made. A later review may know about a problem that had not been observed at publication. To assess the original decision, first reconstruct what the team knew at the time. Then examine whether an additional check would have changed the outcome. Keeping those questions separate avoids judging the process as though it had information it lacked. It also helps identify where investment in testing or documentation might benefit future releases.
 
 A release owner needs a view of pending decisions. A long list may include duplicates, approved exceptions and findings requiring work. A useful comparison shows how long each category remained open and what capacity was spent reviewing it. A team that quickly closes many repeated observations may improve its closure rate without necessarily changing release quality. Retaining the relationship between observation, decision and release makes it possible to establish whether effort reached the relevant issues.
+
+## A reproducible defect stops publication
+
+Arista says it uses AI in development and security and has published fixes found with the new capability. Its [post on machine-speed threats](https://blogs.arista.com/blog/racing-against-machine-speed-threats) describes the practice but provides no finding rate, missed defects or comparator. The relevant workflow starts when a tool flags a code change. The decision is not to accept the finding automatically, but to verify it, hold the candidate where needed and rerun tests after correction.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/umbral-operativo.html", anim_shell="on") }}
+
+A software review combines code, dependencies, configuration and tests. When a possible vulnerability appears, security reproduces the case and determines scope and severity. The change owner fixes the defect. The pipeline reruns functional and security checks before release is allowed. A false alert can delay a version and consume hours. A missed defect can reach a live network and require an urgent fix. Both costs belong in the measure.
+
+The chart is hypothetical and compares triage and repair hours to a release decision. A reproducible, low-impact finding may fit the normal cycle. A vulnerability affecting several versions requires more components to be reviewed. An ambiguous signal needs investigation before it is blocked or dismissed; deadline pressure should not turn uncertainty into approval. The bars add initial analysis and human review/correction. They do not represent Arista timings or show that AI is faster than the previous process.
+
+To assess impact, Arista would need changes reviewed, confirmed findings, false positives, escaped defects, time to correction, regressions and delayed releases, all with comparable denominators. The company should compare versions of the same scope and record whether a finding came from AI, a deterministic rule or human review. A published fix confirms a finding had a consequence, but does not show how many defects would have escaped without AI.
+
+The release gate should follow severity and reproducible evidence. If a test finds a defect, hold the candidate until it is fixed and the suite passes again. If the alert cannot be reproduced, document it and release only with owner approval. A series showing fewer escaped critical defects without more false blocks could support an improvement claim. Without those data, Arista documents a security practice, not a quantified gain.
 
 ## CloudVision and the timeline
 

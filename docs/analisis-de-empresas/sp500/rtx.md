@@ -4,7 +4,7 @@ seo_title: RTX · Cómo aplica la IA
 description: Revisar un motor civil con boroscopio · Comprobar kits para el cambio de motor
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: rtx-video.mp4
@@ -87,6 +87,22 @@ El trabajo de documentación puede variar por cliente y formato. Si la herramien
 El análisis necesita una población elegible definida. Si la asistencia se usa solo para ciertos informes, el resultado se aplica a esa población. Los informes excluidos siguen consumiendo capacidad. Para valorar una ampliación, conviene estimar qué proporción del trabajo cumple los criterios de uso y cuánto cuesta mantener la vía convencional para el resto. La adopción efectiva puede diferir del alcance técnicamente disponible.
 
 La relación entre la evidencia original y el informe es importante para las revisiones posteriores. Si un destinatario cuestiona una observación, el equipo necesita recuperar la fuente y el contexto de la decisión. Un informe rápido que dificulta esa recuperación puede aumentar el coste futuro. Conviene medir también el tiempo de resolver consultas posteriores y conservar una muestra de informes devueltos para analizar las causas.
+
+## Una zona señalada todavía requiere evidencia
+
+RTX describe un uso concreto de Aiir en la inspección con boroscopio: la herramienta sigue patrones y señala áreas para una segunda mirada, mientras el inspector conserva la decisión. En su explicación de mantenimiento, la empresa añade que compara lo observado por la persona con lo marcado por el sistema. [RTX explica el flujo de inspección asistida](https://www.rtx.com/news/2026/09/18/how-rtx-is-using-ai-and-data-in-mro), pero no publica cuántas alertas se confirman ni cuántos defectos escapan.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/rtx/umbral-operativo.html", anim_shell="on") }}
+
+La diferencia importa en un motor porque una alerta sin sustento puede añadir revisiones, desmontajes o demora, y una omisión puede dejar una condición sin documentar. La compañía informa que Aiir se ha usado en el V2500 y completó pilotos en GTF y F135. Eso prueba alcance declarado de aplicación, no desempeño equivalente entre motores. El equipo debe validar cada familia, condición de operación y calidad de imagen antes de trasladar una regla de aceptación.
+
+El gráfico plantea un ejercicio hipotético con cien zonas de imagen revisadas. En cada estado se cuentan dos cosas con el mismo denominador: cuántas zonas marca el software y cuántas de esas confirma un especialista con la evidencia visible. Si el sistema marca doce y se confirman ocho, quedan cuatro alertas sin confirmación. Si marca cinco y se confirman cuatro, la proporción confirmada sube, aunque una alerta falsa todavía puede consumir tiempo. Los números no son mediciones de RTX ni describen un motor real.
+
+La decisión inmediata es si el aviso basta para incluir una observación en el informe o si requiere abrir de nuevo el vídeo, capturar otra vista o pedir una segunda lectura. La recomendación conserva el hallazgo como pendiente hasta que un inspector cualificado lo confirme. Una coincidencia entre persona y sistema tampoco demuestra que no haya zonas omitidas. Por eso la auditoría necesita una muestra de imágenes no señaladas, seleccionada sin conocer la salida del modelo, y una referencia acordada por especialistas.
+
+Para una prueba de taller, conviene registrar cada zona elegible, cada señal del sistema, la confirmación independiente, el tiempo de revisión y cualquier devolución del informe. El comparador debe ser la inspección habitual sobre motores y calidades de vídeo comparables. La métrica útil no es solo la fracción de alertas confirmadas: debe acompañarse de sensibilidad frente a hallazgos confirmados, falsos avisos por cien zonas y minutos hasta el informe aceptado. Los resultados deben separarse por familia de motor y condición.
+
+Si el ahorro de minutos desaparece al buscar evidencia adicional, la adopción no mejora el turno completo. Si las alertas priorizan anomalías reproducibles sin elevar omisiones, el especialista puede concentrar revisión donde aporta más. RTX no ofrece esos denominadores ni una tasa de error pública. La decisión de ampliar debe esperar a una validación con doble lectura y seguimiento de correcciones, manteniendo la aprobación humana y la trazabilidad del vídeo original.
 
 ## Lo que cambia entre dos versiones del informe
 

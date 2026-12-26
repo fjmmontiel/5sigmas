@@ -4,7 +4,7 @@ seo_title: Merck (MRK) · Revisar el impacto de un cambio y seguir el rendimient
 description: Quién vende y dónde incide la eficiencia · CAKE · Preparar una evaluación regulatoria
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: merck-video.mp4
@@ -59,6 +59,24 @@ AWS comunica reducciones de hasta el 90 % en duración de evaluación y del 30 a
 Una propuesta puede afectar a varios mercados con requisitos distintos. La calidad de la sugerencia depende de que las relaciones estén actualizadas. Una referencia antigua puede ser correcta para la fecha de un cambio anterior y dejar de serlo para la solicitud actual. El revisor necesita conocer jurisdicción, versión y fecha de vigencia. Si faltan datos sobre el alcance, el sistema debería permitir solicitar aclaraciones. Un registro trazable ayuda a reconstruir la decisión cuando cambia una obligación o se descubre una omisión.
 
 La comparación con una búsqueda convencional debe incluir el tiempo de mantener el registro de obligaciones. Un experto puede encontrar referencias mediante búsqueda y filtros si el registro está bien organizado. CAKE podría reducir el trabajo de relacionar documentos dispersos. La prueba necesita observar ambos métodos sobre la misma información disponible. Si el registro nuevo mejora los dos, conviene separar ese efecto del de las sugerencias del modelo. El resultado relevante es una evaluación correcta y revisada, acompañada de las referencias necesarias para defenderla.
+
+## La sugerencia antes de autorizar
+
+Merck y AWS describen CAKE como herramienta que identifica mercados y requisitos regulatorios afectados por una propuesta de cambio. [El caso publicado en 2021](https://aws.amazon.com/solutions/case-studies/merck/) dice que el sistema enlaza recomendaciones con normas y repositorio, mientras una persona científica realiza la evaluación. Un cambio que toca dos mercados puede activar reglas distintas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/merck/umbral-operativo.html", anim_shell="on") }}
+
+El cambio de una materia prima o proceso no se evalúa en abstracto. La responsable debe saber qué producto, planta y mercado se ven afectados, y qué norma exige notificación o aprobación. CAKE puede ayudar a localizar referencias; no concede permiso para implementar el cambio. La revisión de ciencia y regulación conserva la decisión y su trazabilidad.
+
+El gráfico usa dos mercados hipotéticos con requisitos detectados por el motor y referencias confirmadas por revisión. En el primer estado, 8 de 10 referencias se validan y faltan dos por buscar. En el segundo, 6 se validan y cuatro quedan pendientes. En el tercero solo 3 se validan: no se debería cerrar la evaluación ni cambiar el producto hasta resolver siete referencias.
+
+Una confirmación exige cotejar cada enlace con norma vigente, jurisdicción, producto y fecha efectiva. El analista debe distinguir una obligación de informar de una aprobación previa. Si el grafo devuelve una regla de otro mercado o una versión obsoleta, el coste puede ser retrasar un lote o ejecutar un cambio no autorizado. La tasa de enlaces correctos sola no mide seguridad regulatoria.
+
+La prueba por expediente conservaría propuesta, mercados, referencias sugeridas, versión de norma, correcciones y decisión final. Mediría horas de evaluación, referencias omitidas, falsas coincidencias y cambios devueltos. Los tiempos se comparan solo entre expedientes de complejidad parecida. El máximo de reducción publicado por AWS pertenece al piloto, no puede trasladarse a una cartera completa.
+
+El siguiente paso cambia con la proporción verificada. Con 8/10, el equipo puede seguir con revisión acotada. Con 6/10, amplía búsqueda manual y corrige datos de mercado. Con 3/10, rechaza la recomendación automática y reconstruye el mapa regulatorio. El coste de esperar es trabajo adicional; el de avanzar con una regla errónea puede incluir una desviación y notificación a autoridad.
+
+El caso corporativo prueba una función de apoyo y resultados del piloto atribuidos por AWS. No acredita exactitud uniforme o despliegue vigente en todos los mercados. La decisión regulatoria sigue bajo responsabilidad humana. La visual hipotética muestra dónde detenerse cuando una referencia propuesta no supera comprobación de jurisdicción y vigencia.
 
 ## MANTIS acerca indicadores a los equipos
 
