@@ -5,7 +5,7 @@ description: Inspection at the Tampines factory · Installed-base diagnostics wi
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -150,6 +150,24 @@ In manufacturing, assisted inspection belongs to the quality system. Authority t
 In service, access to customer data needs contractual and operational limits. The people who may see signals, retention and use for model improvement should be defined. An alert does not automatically authorise intervention at a fab. The customer owner must assess impact on the schedule and safety conditions. Recommendations and decisions can be recorded with references to available data. If a recommendation is rejected, retaining the reason helps distinguish a false alert from intervention deferred by production constraints.
 
 Quality validation should include missed signals and dismissed alerts. If only accepted recommendations are reviewed, the system may look accurate while missing important failures. An independent sample of incidents and periods without alerts helps estimate misses. Repeated alerts from one cause should also be grouped. Handling ten duplicate alerts may cost something very different from one intervention. The evaluation unit should be the chamber and defined episode, with time exposure clearly specified.
+
+## A signal does not authorize intervention
+
+Applied Materials lists AMRs, autonomous assembly and testing, and AI-assisted quality inspection at Tampines. The release confirms campus equipment, but gives no lot-level results or single integrated workflow. [Applied Materials, Singapore expansion](https://investors.appliedmaterials.com/news-releases/news-release-details/applied-materials-expands-singapore-manufacturing-support-ai)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/umbral-operativo.html", anim_shell="on") }}
+
+A mobile robot may move an assembly between stations. A quality camera may flag a variation in that assembly. Neither task by itself authorizes stopping the line or adjusting equipment. The technician needs to check whether the signal breaches a tolerance, see whether other units in the lot show the same pattern and record who approved the intervention.
+
+Applied Materials said its US$500 million Tampines Campus was already operating at volume and more than doubled advanced cleanroom capacity in Singapore. The release lists autonomous mobile robots, autonomous assembly and testing, and AI-assisted quality inspection. It does not say they form one workflow or publish confirmed defects, false alerts, stops or lot-level yield. [Applied Materials, Singapore manufacturing expansion](https://investors.appliedmaterials.com/news-releases/news-release-details/applied-materials-expands-singapore-manufacturing-support-ai).
+
+The chart separates camera signals from interventions a technician considers justified across one hundred inspected units. In a bounded case, six signals appear and five are validated. With less clear tolerances or evidence, twelve signals lead to eight justified interventions. In the most uncertain case, twenty signals produce nine decisions to intervene and eleven dismissals or pending reviews. All counts are hypothetical. They are not campus results and do not measure AMR performance.
+
+The robotic task may be moving parts consistently or executing an automated operation. Assisted inspection observes the unit and proposes an anomaly. The technician checks the image against the current specification, looks for a repeated pattern and decides whether to remove, rework or release the equipment. An alert should not close the case when the image is blurred, the product model changed or the lot falls outside the conditions used to validate the system.
+
+A quality evaluation would retain the original image, flagged region, tool, lot, model version and technician decision. The denominator would be every inspected unit, with one event defined per independent episode so ten images of one cause do not count as ten defects. The team would record false positives, escaped defects, line-stop minutes, rework and time to release equipment. The campus release provides none of these series, so the examples show how to calculate review load before assigning savings.
+
+The cost of over-confirming includes inspection time and displaced production capacity. A missed defect can surface later and require rework or scrap. The thesis would strengthen if confirmed signals per hundred units rise without more escapes or unproductive minutes. If the camera generates more alerts but lot disposition stays the same, the system adds observability, not demonstrated quality.
 
 ## Sources and scope
 

@@ -4,7 +4,7 @@ seo_title: Oracle · Cómo aplica la IA
 description: Registrar y justificar gastos · Clasificar y derivar solicitudes de soporte
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: oracle-video.mp4
@@ -92,6 +92,20 @@ Si el 20 % de las líneas necesita además dos minutos de corrección, el ahorro
 Para interpretar una cifra anual de horas también importa quién participa en el proceso. El tiempo del empleado que envía el recibo puede ser diferente del tiempo del aprobador y del de finanzas. Si la medición reúne esas tres funciones, conviene identificar el peso de cada una. Una hora liberada en un equipo con demanda acumulada puede tener más utilidad operativa que una hora dispersa entre muchos empleados.
 
 En una evaluación propia, el registro podría enlazar la línea inicial con la aprobada y conservar la duración de cada revisión. La muestra debería incluir líneas que se devuelven para aportar información adicional. Así sería posible comprobar si el ahorro procede de una entrada más rápida, de menos correcciones o de un cambio de política.
+
+## Una factura discrepante no debe saltar la aprobación
+
+Oracle comunica que el 70 % de las facturas se introduce sin intervención y que se ahorran 200.000 horas al año en informes de gastos, dentro de un conjunto de más de 150 funciones de IA. Su [playbook de excelencia operativa](https://www.oracle.com/playbook/operational-excellence/) no atribuye cada cifra a una sola función ni publica población o cálculo. La entrada automática de una factura y el tiempo de informes son resultados separados. El flujo aún debe explicar qué pasa cuando una línea no coincide.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/oracle/umbral-operativo.html", anim_shell="on") }}
+
+La factura llega como documento y se capturan proveedor, importe, moneda, pedido e impuestos. El sistema intenta asociar cada línea con el pedido y la recepción. Una coincidencia completa puede avanzar a la aprobación establecida por política. Una diferencia de precio, cantidad o entrega debe desviarse al comprador o al responsable de recepción. El pago permanece bloqueado hasta que se apruebe una corrección o se documente la excepción. Automatizar captura no autoriza a pagar una discrepancia.
+
+El gráfico es hipotético y compara minutos por factura hasta decisión de aprobación o bloqueo. Las barras suman captura y matching con revisión y decisión. Una factura alineada con pedido y recepción necesita comprobación corta. Una diferencia de cantidad requiere revisar la entrega y corregir el registro. Un duplicado exige bloquear el pago y confirmar que no se liquida dos veces. El resultado representa carga de control, no un tiempo de Oracle ni la proporción real de facturas touchless.
+
+La prueba debe distinguir facturas elegibles, capturadas sin intervención, líneas aceptadas, excepciones, correcciones, duplicados detectados y pagos bloqueados. Hay que registrar qué parte corresponde a reglas, IA, rediseño y controles humanos. Los denominadores de informes de gastos no se pueden mezclar con facturas. Para calcular ahorro neto se restan licencias, implementación, soporte, trabajo de revisión y errores posteriores. Una captura sin toque puede terminar en horas humanas de investigación.
+
+El dueño de cuentas por pagar debe conservar el motivo de desvío, evidencia, aprobación y hora de desbloqueo. Si el pedido no coincide, se consulta al comprador antes de aprobar. Si se detecta un duplicado, se detiene el pago. El dato que cambiaría la conclusión sería una comparación de facturas equivalentes que muestre menor tiempo hasta una decisión correcta, sin aumentar errores ni coste total. La automatización debe agilizar la ruta correcta y proteger el bloqueo equivocado.
 
 ## Una solicitud necesita llegar al equipo correcto
 

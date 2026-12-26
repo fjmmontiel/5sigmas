@@ -4,7 +4,7 @@ seo_title: Intel · Cómo aplica la IA
 description: Detectar defectos durante el adelgazamiento de obleas · Preparar el análisis de modos de fallo
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: intel-video.mp4
@@ -79,6 +79,24 @@ El propietario del proceso debe establecer cuándo una alarma requiere revisión
 Para FMEA, el resultado útil es un análisis que el ingeniero pueda defender. Un candidato puede sugerir un modo de fallo sin demostrar causalidad. La gravedad, frecuencia y detectabilidad requieren datos y juicio del propietario del equipo. Las prioridades deben revisarse cuando cambia la configuración o se sustituye un componente. Registrar las fuentes que sustentan cada conclusión ayuda a evitar que una coincidencia textual se convierta en una acción costosa. La herramienta puede reducir la búsqueda inicial mientras el trabajo de confirmar causas permanece con el equipo técnico.
 
 La trazabilidad permite comparar dos decisiones que parecían equivalentes. En la primera, el modelo advierte una anomalía y la revisión confirma un defecto recuperable. En la segunda, una alarma similar se descarta porque la imagen estaba degradada. Si ambas figuran como alertas atendidas, el cuadro de mando oculta la diferencia. Una clasificación útil separa alertas confirmadas, descartadas y pendientes. Añadir tiempos de revisión y resultado de la pieza permite asignar un coste a cada recorrido. Conviene estudiar las piezas sin aviso para evitar que la evaluación se limite a lo que el sistema ya encontró.
+
+## Ampliar la zona y confirmar la señal
+
+Intel IT explica que IWVI analiza imágenes de obleas durante el afinado y puede alarmar o parar la herramienta. En un PoC detectó hasta 50 % de problemas antes que la inspección offline, sin publicar la matriz de falsas alarmas. [Intel IT, inspección en línea](https://www.intel.com/content/www/us/en/it-management/intel-it-best-practices/smart-mfg-computer-vision-ai-inspection.html)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/intel/umbral-operativo.html", anim_shell="on") }}
+
+Una marca en una oblea recién afinada puede ser un defecto real, una mota visible en la imagen o un reflejo producido por la iluminación. Si la cámara señala la zona, el técnico necesita ampliar la evidencia y contrastarla con el proceso antes de detener una herramienta o enviar la pieza a reproceso.
+
+Intel IT describe IWVI como inspección en línea durante el afinado de obleas. Cámaras de alta resolución toman varias imágenes por segundo y un modelo de aprendizaje automático las analiza en el borde. Ante un defecto, el sistema puede emitir una alarma o detener la herramienta. La prueba de concepto detectó hasta un 50 % de problemas de afinado antes que la inspección fuera de línea. La cifra habla de anticipación detectada en PoC, no de una reducción del 50 % en defectos, merma o coste. [Intel IT, inspección en línea con visión e IA](https://www.intel.com/content/www/us/en/it-management/intel-it-best-practices/smart-mfg-computer-vision-ai-inspection.html).
+
+El gráfico separa problemas confirmados de falsas alarmas dentro de cien intervalos de oblea. En una configuración estricta, la revisión confirma cuatro problemas y descarta una señal. Un ajuste intermedio confirma ocho y descarta tres. Una configuración más sensible encuentra diez problemas, pero genera ocho señales que el técnico no puede confirmar. Son escenarios hipotéticos para explicar el intercambio entre detección y carga de revisión. No son resultados de Intel ni la matriz de confusión del PoC.
+
+La tarea automatizada es observar imágenes durante el proceso y resaltar una región que merece atención. El modelo no debería decidir por sí solo si un patrón es aceptable para todas las familias de producto. El técnico puede comparar la zona marcada con el resto de la oblea, revisar el lote y la condición del equipo, y documentar por qué confirma o descarta la señal. Si la evidencia visual no basta, una inspección alternativa evita que una incertidumbre se convierta en una parada injustificada.
+
+Una validación de fábrica tomaría lotes consecutivos, conservaría imágenes y marcas, y pediría a revisores independientes clasificar la condición con acceso al resultado físico posterior. El denominador incluiría todas las obleas inspeccionadas, no solo alertas. Se contarían defectos confirmados antes de la metrología fuera de línea, falsas alarmas por cien obleas, paradas, reproceso y defectos que escaparon. Los resultados deben separarse por herramienta, tipo de defecto y versión de modelo.
+
+El coste de una falsa alarma incluye tiempo de herramienta detenida y revisión técnica. El defecto omitido puede exigir separar lotes, repetir trabajo o perder obleas después. La tesis ganaría fuerza si la detección más temprana reduce daño downstream sin aumentar interrupciones inútiles. Si sube el número de marcas y no cambia la disposición final de las obleas, la alerta mejora observabilidad, pero la calidad económica sigue pendiente.
 
 ## Dónde se refleja el valor económico
 

@@ -5,7 +5,7 @@ description: Record and substantiate expenses · Classify and route support requ
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -77,6 +77,20 @@ Those figures show how a small change in corrections can reverse the decision. A
 Interpreting annual hours also requires knowing who participates in the process. The employee submitting a receipt, the approver and finance may each spend different amounts of time. If the measure combines all three functions, their respective shares are worth identifying. An hour released in a team with a backlog may have more operational value than an hour dispersed across many employees.
 
 In a local assessment, the record could link the initial line to the approved version and retain the duration of each review. The sample should include lines returned for additional information. This would help establish whether the saving comes from faster entry, fewer corrections or a policy change.
+
+## A mismatched invoice must not bypass approval
+
+Oracle reports that 70% of invoices are entered without intervention and that 200,000 hours a year are saved in expense reporting, within a set of more than 150 embedded AI features. Its [operational excellence playbook](https://www.oracle.com/playbook/operational-excellence/) does not attribute each figure to one feature or publish population or calculation. Invoice intake and expense-reporting time are separate outcomes. The workflow still needs to show what happens when a line does not match.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/oracle/umbral-operativo.html", anim_shell="on") }}
+
+An invoice arrives as a document and supplier, amount, currency, order and tax are captured. The system tries to match each line to the order and receipt. A complete match can advance to the policy approval. A price, quantity or delivery difference should go to the buyer or receiving owner. Payment remains blocked until a correction is approved or the exception is documented. Automating capture does not authorize payment of a discrepancy.
+
+The chart is hypothetical and compares minutes per invoice to an approval or hold decision. The bars add capture and matching to review and decision. An invoice aligned with order and receipt needs a short check. A quantity mismatch requires receipt review and a record correction. A duplicate requires blocking payment and confirming it is not settled twice. The result represents control workload, not an Oracle time or the actual share of touchless invoices.
+
+A test should distinguish eligible invoices, captured without intervention, accepted lines, exceptions, corrections, detected duplicates and blocked payments. It should record what came from rules, AI, process redesign and human controls. Expense-reporting denominators cannot be mixed with invoices. Net savings must subtract licenses, implementation, support, review work and later errors. Touchless capture may still end in hours of human investigation.
+
+The accounts-payable owner should retain the reason for routing, evidence, approval and release time. If the order does not match, ask the buyer before approval. If a duplicate is detected, stop payment. Evidence that could change the conclusion would compare equivalent invoices and show less time to a correct decision without more errors or total cost. Automation should speed the right path and protect the wrong one from payment.
 
 ## A request needs to reach the right team
 

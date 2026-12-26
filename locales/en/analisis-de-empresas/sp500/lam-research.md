@@ -5,7 +5,7 @@ description: Predictive troubleshooting with EI-DA easy · Physical maintenance 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -82,6 +82,22 @@ First-time quality matters when repeated intervention occupies the chamber again
 The 23% figure comes from a production ramp. Workload, training and process stability may change together during that period. The publication presents the improvement as a combined-deployment result. Applying it to a mature fab would require a comparable baseline and stable availability definition. The figure illustrates a Lam-reported case, with uncertainty about its magnitude under other conditions.
 
 Chamber acceptance after work deserves separate measurement. Staff may complete an intervention quickly and require another review later. Follow equipment through a comparable production window and record the reason for any repeat. If follow-up ends when the chamber is returned, the measure favours interventions that shift work to the next shift. Criteria should reflect the fab’s acceptance practices.
+
+## Diagnosis and physical work remain separate
+
+Lam describes two tools that can support different moments: EI-DA easy visualises fleet health and was piloted to test whether it reduces diagnosis time and unnecessary part replacement. [The 2025 impact report, page 19](https://www.lamresearch.com/content/dam/lamresearch/2026/05/Lam-Research-2025-Global-Impact-Report.pdf#page=19) reports no results. Dextro, described separately by Lam, performs physical maintenance tasks. No claim is made that EI-DA sends work orders to the robot.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/lam-research/umbral-operativo.html", anim_shell="on") }}
+
+EI-DA gives the engineer fleet-health charts and signals of change. A specialist interprets the trend, decides whether to investigate and confirms whether a part needs replacement. The pilot does not show these signals activating a machine. Dextro belongs to another step: a technician prepares work and the cobot performs specific maintenance tasks alongside people.
+
+The visual uses a hypothetical set of 100 physical tasks planned for Dextro. In the first state, the cobot completes 90 and a technician handles 10. In the second, it completes 70 and 30 need human intervention. In the third, it completes only 40, so it should be limited to compatible tasks while stop causes are reviewed. These are not Lam results.
+
+Keeping the boundaries separate prevents attributing a task performed by a robot to fleet analytics. For EI-DA, measure alerts reviewed, replacements confirmed as unnecessary and diagnosis time. For Dextro, record eligible and completed tasks, failures, human time, repeatability and safety. Only a study linking both systems with a shared identifier could prove an integrated chain.
+
+A Dextro economic comparison would include downtime, technician cost, consumables, installation, training and support. EI-DA would include licences, data engineering and analysis time. The pilot aimed to test capabilities, so no hypothetical chart value should be read as realised savings or availability.
+
+A Dextro scale-up gate would require approved tasks completed with equivalent or better precision and safety, without increasing rework or total downtime. For EI-DA, evidence would need to show a recommendation changing a replacement decision. Lam publishes no quantitative test of these outcomes. The example makes clear which task reaches the cobot and where the engineer keeps the decision.
 
 ## From the fab to Lam’s accounts
 

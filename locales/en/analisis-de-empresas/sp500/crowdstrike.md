@@ -5,7 +5,7 @@ description: Reviewing cases that need attention · Reviewing changes to its own
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -62,6 +62,24 @@ An analyst may accept a proposal, amend it or request information before decidin
 A second review of a sample can reveal errors that never led to a customer complaint. The owner can select cases by type and severity, keep the selection stable across periods and compare it with a review independent of the first evaluator. If difficult cases are overrepresented, results should be reported by group or weighted according to their actual frequency. Otherwise the overall figure may change simply because the queue’s composition changed.
 
 Review needs protected time. When a shift is overloaded, an analyst may spend less time checking a proposal that looks routine. Acceptance may rise and recorded duration may fall. Neither change establishes that quality has been maintained. A sample reviewed later by another person can establish whether closures still meet the agreed criterion. The cost of that sample belongs to the evaluation programme and should appear in the budget when the net benefit of assistance is calculated.
+
+## From priority to authorisation
+
+CrowdStrike announced Charlotte AI Agentic Response to investigate detections and guide next steps within expert-defined guardrails. [Its April 2025 corporate release](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unleashes-new-agentic-outcome-driven-ai-innovations/) describes the offering but does not publish how many actions each customer executes or under what authorisation. Prioritising a detection is not the same as starting a response.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/umbral-operativo.html", anim_shell="on") }}
+
+An analyst receives a queue ordered by risk. An investigation can gather evidence, link assets and suggest next steps, but a sensitive action must respect customer permissions and require authorisation where the workflow demands it. Closing a false alert, isolating a host and blocking an account have different consequences. The system should record what it proposed, who approved it and what happened.
+
+The example considers 100 prioritised detections and changes how many move to authorised investigation. In the first state, 90 are approved and that low-risk category could be automated with auditing. In the second, 60 proceed, so the team reviews its prioritisation rule. In the third, only 20 are authorised, so the action should not be automated for the rest. These are assumptions, not CrowdStrike data.
+
+The transition from classification to investigation needs a record of the original signal, related entities, agent questions, retrieved evidence, confidence and approving person. If the investigation finds a privileged account or critical host, the workflow may escalate even when the score is low. Authorisation rules should depend on impact and each organisation’s configured permissions.
+
+To evaluate the product, measure eligible detections, investigations started, approvals, completed actions, reversals and false negatives. The denominator cannot be only cases the system chose to investigate. A correct closure should be checked in a later audit over a fixed window, keeping investigation speed separate from containment and remediation.
+
+The economics compare analyst hours released with review cost, licences and expected risk from an incorrect response. Automating a low-impact investigation may pay. An irreversible action without approval can outweigh those savings. If authorisation level changes, the number automatically closed also changes and should be reported by policy.
+
+CrowdStrike confirms the announced capabilities and guardrails, not a universal result. If more authorised investigations preserve quality and reduce time without raising reversals or harm, the customer can expand that category. If serious errors rise or evidence cannot be audited, require human approval. The hypothetical counts make visible where autonomy changes.
 
 ## What happens when nobody disagrees
 

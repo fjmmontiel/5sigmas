@@ -4,7 +4,7 @@ seo_title: Texas Instruments · Cómo aplica la IA
 description: Detectar posibles fallos que escapan a las pruebas · Prever rendimiento al transferir fabricación
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: texas-instruments-video.mp4
@@ -61,6 +61,22 @@ Para valorar un modelo hay que conservar la política de aceptación de partida.
 En la práctica, el coste de un fallo depende de cuándo se descubre. Una devolución puede exigir sustituir un componente, investigar la causa y revisar otras unidades del mismo lote. El coste de descartar una pieza buena aparece antes y puede afectar al rendimiento de la línea. Cada producto tiene una combinación diferente de estos costes. Una evaluación financiera necesita estimaciones del responsable de calidad y del equipo de operaciones, con un periodo definido.
 
 El trabajo identifica una pregunta de calidad con pocos eventos observados. Una categoría con dos devoluciones puede parecer bien cubierta si se identifican ambas, y aun así dejar una incertidumbre considerable sobre el siguiente lote. La frecuencia histórica tampoco establece la frecuencia futura si cambia la mezcla de productos. Para tomar una decisión comercial interesa conocer el intervalo plausible de resultados y el coste de revisar los casos señalados. Un piloto posterior debería conservar los resultados de todas las piezas examinadas, incluidas las que siguen en servicio sin una devolución conocida.
+
+## Antes del envío o después de la devolución
+
+Un estudio de TI y UT Dallas analizó mediciones de más de 24.000 dispositivos, 19 obleas y dos inserciones de prueba para separar piezas que después se conocieron como devoluciones. [El artículo técnico original, páginas 4 y 5](https://personal.utdallas.edu/~gxm112130/papers/techcon22.pdf#page=4) usa retornos ya identificados y genera muestras sintéticas para evaluar agrupaciones. Una señal conocida después de la devolución no puede usarse como si hubiera estado disponible antes.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/umbral-operativo.html", anim_shell="on") }}
+
+La decisión industrial ocurre antes de enviar cada dispositivo. Si una medición tomada en la prueba de fabricación anticipa un modo de fallo, el equipo puede ampliar la inspección o cambiar la regla de aceptación. Un dato que solo aparece en análisis de devolución puede explicar la causa, pero no evita que esa pieza salga de fábrica.
+
+El gráfico no reproduce el conjunto de TI. Ilustra 100 registros hipotéticos con señales disponibles antes del envío y evidencia añadida tras un retorno. En el primer estado, 8 señales tempranas bastan para revisar la pieza. En el segundo hay 5. En el tercero solo quedan 2, por lo que el modelo necesitaría identificar qué medición adicional puede hacerse dentro de la prueba existente.
+
+El artículo analizó solo tres fault IDs con 6, 6 y 4 devoluciones conocidas. ADASYN añade puntos sintéticos para probar el método, no clientes nuevos observados. Leave-one-out deja cada retorno fuera una vez durante la evaluación, pero tampoco sustituye un lote futuro independiente. Estos límites importan porque un falso descarte pierde rendimiento y un fallo escapado genera garantía y reputación.
+
+Una prueba prospectiva congelaría antes la política de aceptación y separaría por fecha lotes de entrenamiento y evaluación. Cada unidad tendría que registrar resultado de prueba, alerta, decisión, descarte, devolución posterior, tipo de fallo y coste. Se medirían falsos descartes y fallos escapados sobre todas las piezas evaluables, con intervalos por producto y fault ID.
+
+La variable útil no es cuántos patrones encuentra el algoritmo, sino cuántas devoluciones futuras detecta a tiempo sin subir el coste total. Si las señales pre-envío no conservan precisión en otro lote, la herramienta sirve para investigar causas, no para cambiar la aceptación. Si detecta fallos reales en datos posteriores y reduce escapes sin castigar rendimiento, habría base para una adopción controlada. El estudio publica exploración retrospectiva, no ese resultado operacional.
 
 ## Qué encontró el estudio de pruebas
 

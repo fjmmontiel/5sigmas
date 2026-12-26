@@ -5,7 +5,7 @@ description: "How AMD handles questions about order schedules and expands memory
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -63,6 +63,20 @@ A sample of orders with issues can help evaluate exceptions. The system should r
 Reconstructing an estimate of hours requires the team to know how many queries arrive and what share finish without further intervention. A query resolved in two minutes and one referred to a specialist have different costs. The average must include both. AMD provides an annual hours estimate and a time target, but those two figures alone cannot establish the actual query volume.
 
 Monitoring can start with a weekly sample of answers. A date correct at the time of the query may change after a supply update. Separating information errors from subsequent changes helps identify which work belongs to the assistant and which arises from the normal order process.
+
+## A delivery date depends on current inventory
+
+AMD describes a generative assistant connected to SAP to answer questions about order allocation and availability. Its [scheduling case](https://www.amd.com/en/blogs/2025/transforming-order-scheduling-with-generative-ai.html) contrasts a 20–30 minute response with a target below two and estimates 3,000 annual hours saved. It reports no task count, measured usage, errors or cost. A fast answer helps only if inventory has not changed while the promise is being prepared.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amd/umbral-operativo.html", anim_shell="on") }}
+
+The workflow begins when sales asks for a delivery date. The assistant retrieves the order number, allocation and availability from the connected system, then prepares a sourced response. Before committing, the owner confirms the reserved quantity is still free and the date includes transport and plant constraints. If inventory changed since the query, the draft must be marked stale and checked again. The system does not turn an earlier signal into a dispatch guarantee.
+
+The chart is hypothetical and measures minutes per order to a safe response. The bars add the initial query and final check. With stable inventory, validation adds little time and the date can be confirmed. If part of the batch has been consumed, a person recalculates allocation and offers another date. If two systems disagree, the promise pauses until the record is reconciled. These figures are not AMD observations and do not reproduce its sub-two-minute target.
+
+A real evaluation needs eligible orders, time from query to answer, corrected dates, missed commitments, repeat queries, escalation rate and human time. The comparison should use equivalent orders, not response-time averages alone. The 3,000 hours are an annual estimate from AMD, with no published population or costs. Net savings require subtracting implementation, support, review and work shifted to sales or operations.
+
+Deployment should require that confirmed dates survive the inventory check without more errors or repeat contacts. If the record is stale, query again before replying. If no reliable allocation exists, provide a clearly marked provisional date or escalate. Evidence would improve with a series comparing total time, promise accuracy and cost per order against the previous workflow. A faster answer does not justify a delivery date that later needs correction.
 
 ## The alternative is a structured query
 

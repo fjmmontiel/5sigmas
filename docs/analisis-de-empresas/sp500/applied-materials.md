@@ -4,7 +4,7 @@ seo_title: Applied Materials · Calidad en fábrica y diagnóstico de equipos
 description: Inspección en la fábrica de Tampines · Diagnóstico de la base instalada con AIx
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: applied-materials-video.mp4
@@ -167,6 +167,24 @@ En fábrica, la inspección asistida forma parte del sistema de calidad. La auto
 En servicio, el acceso a datos de cliente requiere límites contractuales y operativos. Deben definirse las personas que pueden ver señales, la retención y la posibilidad de usar datos para mejorar modelos. Una alerta no autoriza automáticamente una intervención en una fábrica. El responsable del cliente debe evaluar el impacto sobre el calendario y las condiciones de seguridad. Las recomendaciones y las decisiones pueden registrarse con referencias a los datos disponibles. Si se rechaza una recomendación, conservar el motivo ayuda a distinguir una falsa alarma de una intervención aplazada por restricciones productivas.
 
 La validación de calidad debería incluir señales omitidas y alertas descartadas. Si solo se revisan recomendaciones aceptadas, el sistema puede parecer preciso mientras deja pasar fallos importantes. Una muestra independiente de incidencias y periodos sin alerta permite estimar omisiones. También conviene agrupar avisos repetidos de una misma causa. El coste de atender diez avisos duplicados puede ser muy distinto del coste de una sola intervención. La unidad de evaluación debe ser la cámara y el episodio definido, con la exposición de tiempo claramente especificada.
+
+## La señal no autoriza la intervención
+
+Applied Materials enumera AMR, ensamblaje y pruebas autónomos e inspección de calidad asistida por IA en Tampines. El comunicado confirma el equipamiento del campus, pero no resultados por lote ni una integración única entre esas tareas. [Applied Materials, expansión en Singapur](https://investors.appliedmaterials.com/news-releases/news-release-details/applied-materials-expands-singapore-manufacturing-support-ai)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/umbral-operativo.html", anim_shell="on") }}
+
+Un robot móvil puede transportar un conjunto entre estaciones. Una cámara de calidad puede marcar una variación en ese conjunto. Ninguna de esas dos tareas autoriza por sí misma a detener la línea o ajustar el equipo. El técnico necesita comprobar si la señal corresponde a una tolerancia incumplida, revisar si otras piezas del lote muestran el mismo patrón y registrar quién aprobó la intervención.
+
+Applied Materials anunció que su campus de Tampines, de 500 millones de dólares, ya operaba a volumen y más que duplicaba la capacidad avanzada de sala limpia en Singapur. El comunicado enumera robots móviles autónomos, ensamblaje y pruebas autónomos, e inspección de calidad asistida por IA. No dice que formen un único flujo, ni publica defectos confirmados, falsos avisos, paradas o rendimiento por lote. [Applied Materials, expansión de fabricación en Singapur](https://investors.appliedmaterials.com/news-releases/news-release-details/applied-materials-expands-singapore-manufacturing-support-ai).
+
+El gráfico separa señales de cámara de intervenciones que un técnico considera justificadas dentro de cien unidades inspeccionadas. En un escenario acotado aparecen seis señales y cinco se validan. Con tolerancias o evidencia menos claras, doce señales conducen a ocho intervenciones justificadas. En el caso más incierto, veinte señales producen nueve decisiones de intervenir y once descartes o revisiones pendientes. Todos los conteos son hipotéticos. No son resultados del campus ni miden la eficacia de los AMR.
+
+La tarea robótica puede ser mover piezas de manera repetible o ejecutar una operación automatizada. La inspección asistida observa la pieza y propone una anomalía. El técnico contrasta la imagen con la especificación vigente, busca señales repetidas y decide si retirar, reprocesar o liberar el equipo. Una alarma no debería cerrar el caso si la foto está borrosa, el modelo de producto cambió o el lote está fuera de las condiciones que se usaron para validar el sistema.
+
+Una evaluación de calidad conservaría imagen original, región señalada, herramienta, lote, versión del modelo y dictamen del técnico. El denominador sería cada unidad inspeccionada y la unidad de evento, cada episodio independiente, para no contar diez imágenes de la misma causa como diez defectos. Se registrarían falsos positivos, defectos escapados, minutos de línea detenida, reproceso y hora hasta liberar el equipo. El informe del campus no ofrece esas series, así que los ejemplos muestran cómo calcular la carga de revisión antes de atribuir ahorros.
+
+El coste de confirmar de más incluye inspección y capacidad de producción desplazada. El coste de dejar pasar un defecto puede aparecer en una etapa posterior y requerir retrabajo o descarte. La tesis se fortalecería si crecen las señales confirmadas por cada cien unidades sin aumentar escapes ni minutos improductivos. Si la cámara produce más avisos pero la disposición final del lote no cambia, el sistema añade observabilidad, no calidad demostrada.
 
 ## Fuentes y alcance
 

@@ -4,7 +4,7 @@ seo_title: Palantir · Cómo aplica la IA
 description: Revisar decisiones logísticas en General Mills · Clasificar registros de alimentación en Aramark
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: palantir-video.mp4
@@ -103,6 +103,20 @@ Los 400 elementos del gráfico son recomendaciones revisadas por día. La tasa s
 La confianza del modelo en coincidencias de nombres requiere una interpretación propia. Un valor alto puede ayudar a seleccionar candidatos para automatización, pero su utilidad depende de cómo se calibra frente a coincidencias correctas. El caso comunica un umbral de confianza y la proporción inicial alcanzada. Para evaluar precisión haría falta comprobar una muestra etiquetada y conocer cuántas coincidencias aceptadas eran incorrectas. En productos similares, el tamaño del envase o la unidad de compra pueden ser decisivos para el análisis financiero.
 
 El 99 % de clasificación automática y el 99 % de confianza no comparten denominador. El primero describe elementos clasificados mediante automatización. El segundo es una puntuación en el paso de vincular nombres, alcanzada en el 30 % de coincidencias iniciales. La fuente también menciona automatizar coincidencias por encima del umbral. Conviene seguir los registros de cada etapa para conocer cuántos terminan con una categoría y un vínculo verificados. Multiplicar los dos porcentajes sin esa trazabilidad carecería de fundamento.
+
+## Una ruta útil debe caber en la capacidad real
+
+El estudio de Palantir sobre General Mills describe ELF como un sistema que combina restricciones, capacidad y coste para proponer cambios en la red. La [presentación de impacto](https://www.palantir.com/assets/xrfr7uokpv1b/1aLBn65y83vdytjpXJKZcO/16989b788b34cb677f6d763d56a72349/Building_an_Intelligent_AI-Driven_Supply_Chain_at_General_Mills_-_AIPCon_March_-24_Impact_Study.pdf) informa que se aceptaba más del 70 % de recomendaciones con revisión humana y atribuye unos 40.000 dólares diarios de ahorro. No publica baseline, contrafactual ni desglose del ahorro. Aceptar una propuesta no basta si viola capacidad.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palantir/umbral-operativo.html", anim_shell="on") }}
+
+Una orden propone mover producto entre instalaciones y clientes. ELF puede recalcular la recomendación cuando cambia una restricción de capacidad, pero la propuesta debe mostrar qué demanda cubre y qué ruta queda afectada. El planificador contrasta carga diaria, transporte y compromisos. Puede aceptar el cambio, editar cantidades o rechazarlo si desplaza otra entrega prioritaria. El registro necesita conservar la capacidad que estaba vigente en el momento de la decisión para que la comparación posterior no dependa de un dato actualizado retroactivamente.
+
+El gráfico es hipotético y compara palés por día que una ruta propuesta movería con la capacidad disponible bajo tres estados. No reproduce el ahorro declarado por Palantir ni un resultado de General Mills. Si la carga cabe con margen, la persona puede aceptar la recomendación. Si coincide exactamente con el límite, debe comprobar turnos, camiones y margen de variación. Si la propuesta supera capacidad, el planificador reduce el pedido o rechaza la ruta. El resultado importante es la decisión factible y su efecto en servicio, no el volumen bruto sugerido.
+
+La prueba de valor requiere órdenes elegibles, propuestas, aceptaciones, modificaciones, rechazos, entregas completas y coste real por red. El ahorro debe compararse con el plan anterior en el mismo periodo y controlar cambios de precio, mezcla y demanda. El 70 % de aceptación no informa cuántas recomendaciones quedaron intactas, qué criterio definió “aceptar” ni si la entrega se cumplió. Tampoco separa ahorro algorítmico de negociación y revisión humana.
+
+La ampliación debería limitar recomendaciones a restricciones verificadas y exigir explicación de cada cambio material. Si falta capacidad de transporte, se vuelve a optimizar o se deriva a planificación. Si se rechaza una propuesta, ese motivo alimenta la revisión sin contabilizarla como ahorro realizado. La tesis cambiaría con una serie que compare coste y nivel de servicio frente al plan base, por orden, después de modificaciones humanas y costes de implantación. Un ahorro diario atribuido merece contraste, no extrapolación automática.
 
 ## De los casos a las cuentas de Palantir
 
