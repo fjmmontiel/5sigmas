@@ -4,7 +4,7 @@ seo_title: PetroChina · What faster imaging can tell us about the subsurface
 description: AI speeds up a seismic calculation at PetroChina. A forty-hour study illustrates how much sooner the team could decide where to drill.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -119,6 +119,22 @@ In a valuation I would keep one line for resource identification and others for 
 A second example illustrates how easily the effect of new imagery can be confused with well selection. In December 2026 [SLB described its work with GUPCO in the Gulf of Suez](https://www.slb.com/newsroom/updates/2026/2026-1207-slb-gupco). The supplier combines seabed receivers with advanced processing. Citing Egypt’s ministry, it reports that four of GUPCO’s five exploration wells between 2022 and 2026 succeeded, compared with a rate near 25% over the previous five years.
 
 A single different classification in the recent group would move the rate from 80% to 60% or 100%. To learn from that experience I would request the list of targets dropped after the images were reviewed. The most profitable decision might have been to remove a proposal that looked highly promising before the survey. That prospect would never appear among the five wells drilled.
+
+## Seismic targets that survive the well
+
+Faster seismic inversion changes a decision only if the interpretation survives an independent check. PetroChina’s [2025 ESG report](https://www.petrochina.com.cn/ptr/xhtml/images/shyhj/2025esgen.pdf#page=151) says full waveform inversion efficiency rose tenfold and identification accuracy for favorable zones reached 86 percent. It does not define the baseline, hardware, denominator or end-to-end workflow. This comparison proposes a later well-log check, not a rate reported by PetroChina.
+
+{{ include_html("snippets/analisis-de-empresas/apac/petrochina/umbral-operativo.html", anim_shell="on") }}
+
+Imagine a block with ten structures the team considers drillable after reviewing the image. Before capital is approved, each candidate is frozen with a depth, uncertainty range and agreed success criterion. Once drilled, the well log provides an observation distinct from the seismic prediction. The metric is the number of candidates whose classification is supported by the log, among candidates actually drilled. I would not divide by every pixel or call an untested structure a hit.
+
+The chart represents three, six or eight confirmations among ten wells. These are teaching examples, not PetroChina findings and not an extrapolation from the report’s 86 percent. They would change how much the team trusts the classification and what share of the next budget to reserve for acquisition, reprocessing or drilling. If a higher rate depends on dropping uncertain cases before drilling, the denominator must show the candidates removed.
+
+The record should preserve the image version, interpreted horizon, prospect identifier and date the team fixed its forecast. A geologist outside the interpretation team would compare the forecast with the well log without knowing which configuration produced it. I would separate hydrocarbon presence, reservoir quality and commercial productivity. A dry well can refute a geological prediction, but a small discovery alone does not show that the image estimated volume accurately.
+
+The error costs are asymmetric. Drilling a weakly supported structure consumes capital and rig time. Dropping a valid target can close an opportunity that does not return to the portfolio. I would publish confirmations, false positives and false negatives, with counts and exclusions justified before outcomes are known. The thesis would weaken if faster inversion does not change target ranking or if committee decisions arrive sooner without better selection.
+
+The report lists seismic inversion efficiency, 86 percent accuracy in identifying favorable zones and a 0.3 percentage point increase in ethylene yield. These are different outcomes, and that page does not show that one caused the others. I would measure time to decision separately from geological validation. I would include the saving in the business case only when a specific committee date or drilling resource was advanced, cancelled or reassigned because the result arrived sooner.
 
 ## Capacity that can be cancelled
 

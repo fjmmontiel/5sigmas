@@ -4,7 +4,7 @@ seo_title: Reliance Industries · Lo que Jio descubrirá en el mes diecinueve
 description: Cuando Google y Reliance incluyeron Google AI Pro en planes de Jio, abrieron dos preguntas sobre la renovación de la línea y el pago por la herramienta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -152,6 +152,24 @@ Pediría al responsable de alianzas separar la continuidad del plan móvil de la
 El teléfono y la cuenta de Google pueden pertenecer a personas distintas en una misma familia. Un padre puede pagar la línea y su hija utilizar el espacio para estudiar. Para conciliar la promoción bastaría registrar el derecho al beneficio, las fechas de alta y fin y el estado de la suscripción que el socio pueda confirmar. El contenido de un documento de clase carece de utilidad para esa liquidación.
 
 Antes de vencer el beneficio probaría el aviso con alguien que quiera conservar el teléfono y renunciar a la herramienta. Debería entender qué parte del servicio termina, qué ocurre con sus archivos según las condiciones vigentes de Google y dónde acudir si discrepa de un cobro. Mediría cuántos contactos hacen falta para resolver el caso cuando intervienen las dos compañías.
+
+## El mes diecinueve pone precio a la oferta
+
+Google y Reliance anunciaron 18 meses de Google AI Pro sin coste adicional para clientes elegibles de Jio Unlimited 5G. [El anuncio](https://blog.google/intl/en-in/company-news/partnering-with-reliance-to-bring-the-best-of-google-ai-to-more-people-across-india/) confirma acceso y activación en MyJio, no adopción ni permanencia. La decisión económica aparece cuando termina el beneficio y el cliente tiene que elegir si sigue pagando.
+
+{{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/umbral-operativo.html", anim_shell="on") }}
+
+Supón que 1.000 clientes elegibles reciben la oferta. Activar no significa usar con frecuencia y usar no implica renovar. El gráfico cuenta cuántas renovaciones pagadas llegarían al mes 19 bajo tres escenarios hipotéticos. No es una previsión de Jio ni de Google. El cálculo útil para la alianza es ingreso incremental neto frente al coste de la promoción, después de quitar a quienes ya tenían una suscripción.
+
+Con 120 renovaciones, la tasa es 12 %. Si cada alta retenida deja un margen hipotético antes de la promoción de ₹200 al mes durante seis meses, son ₹144.000 de margen de la cohorte antes de costes promocionales. La alianza puede justificar una extensión segmentada solo si el margen incremental cubre el subsidio, atención y coste de adquisición. La atribución exige separar nuevos pagos de clientes que habrían seguido de todos modos.
+
+Con 60 renovaciones, son ₹72.000 bajo el mismo supuesto. El equipo no debería expandir a toda la base por el número de activaciones gratuitas. Puede probar mensajes de transición y medir uso de funciones antes del vencimiento, pero el siguiente tramo de inversión necesita mejorar conversión o margen. Una cohorte de jóvenes activada primero tampoco representa automáticamente a todas las edades.
+
+Con 20 renovaciones, el margen baja a ₹24.000. Si el coste de beneficio y operación supera esa suma, se detiene la promoción masiva y se investiga si el valor se queda en el operador, en Google o en el cliente. También hay que medir bajas del plan Jio y sustitución de suscripciones existentes, que pueden revertir el ingreso aparente.
+
+El embudo de medición debe informar elegibles, activados, usuarios mensuales, activos en el último mes gratuito, renovaciones pagadas a 30 y 90 días, margen neto y churn. El grupo de comparación debe ser clientes parecidos sin oferta, manteniendo iguales los planes y canales. El anuncio cifra el valor combinado del paquete, pero no es ingreso ni evidencia de que ese valor se convierta en pago.
+
+La decisión del mes 19 se toma con ingresos realmente incrementales y coste compartido, no con descargas de Gemini ni activaciones. Si la retención pagada y el margen superan el coste de promoción sin empeorar bajas, renegociar o extender por segmento. Si no, cerrar la oferta al vencimiento y mantener solo lo que tenga valor medido para el cliente y cada socio.
 
 ## Cómo distinguir novedad y hábito
 

@@ -4,7 +4,7 @@ seo_title: Mitsubishi Corporation · Neumáticos antes de la primera nevada
 description: MCD3 anticipa la demanda de neumáticos de invierno para Bridgestone. ¿Cuándo compensa trasladar existencias entre dos tiendas?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -72,6 +72,20 @@ Las dos comparaciones con 2021 dejan abierta una explicación que se puede inves
 También reconstruiría la primera distribución desde las fábricas. El ahorro en traslados posteriores puede haber exigido aumentar las cargas iniciales o abrir almacenes antes de lo habitual. Añadiría al coste las entregas iniciales que regresan al final de la temporada y el alquiler de espacio temporal. Una buena planificación debería defender su resultado después de devolver el último neumático que sobró.
 
 Las doscientas horas liberadas equivalen a veinticinco jornadas de ocho horas. Su ubicación en el calendario importa. Liberar dos personas durante una mañana de nevada puede permitir localizar camiones y recuperar ventas antes de que cierre el muelle. Repartir el mismo tiempo en pequeños intervalos de primavera ofrecería menos margen de maniobra a ese equipo. Revisaría las fechas de las intervenciones manuales que se evitaron.
+
+## Pedidos que la previsión puede liberar
+
+Mitsubishi describe el trabajo de MCD3 con Bridgestone como predicción de demanda de neumáticos de invierno mediante señales meteorológicas e historial de envíos. [La ficha del proyecto](https://www.mitsubishicorp.com/jp/en/about/project/mcd3/) no define el horizonte ni el denominador de la precisión que menciona para productos clave. Para desplegar una previsión, además de su acierto importa si las entradas están actualizadas cuando se libera una reposición.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/umbral-operativo.html", anim_shell="on") }}
+
+Una previsión calculada con datos válidos al inicio de la semana puede quedar obsoleta cuando cambia el parte meteorológico o el distribuidor registra ventas con retraso. Si el sistema libera una reposición basándose en esa fotografía vieja, la decisión puede inmovilizar producto en una zona que ya no tendrá demanda. El control propuesto separa pedidos que cumplen reglas de frescura y consistencia de los que deben esperar una comprobación humana. No presupone que MCD3 haya usado esta política.
+
+El gráfico usa cien pedidos de reposición hipotéticos y la misma temporada, catálogo y ventana de entrega. Con solo comprobar que existe un pronóstico, 86 pedidos se liberarían y 14 quedarían retenidos. Si se exige que tanto la observación meteorológica como el historial de despachos tengan una marca temporal dentro de las últimas 24 horas, 73 pasan y 27 esperan. Al incorporar además el inventario del distribuidor actualizado ese mismo día, 68 se liberan y 32 se retienen. Son conteos de pedidos evaluados, no precisión de predicción ni resultados de Bridgestone.
+
+Supongamos que el equipo puede revisar manualmente como máximo veinte pedidos por jornada. La regla débil genera catorce retenciones y cabe en esa capacidad, pero admite liberar información potencialmente caducada. La regla de 24 horas se pasa por siete casos y exige ampliar turnos o posponer parte de la reposición. El control más completo rebasa el límite en doce. El responsable debe decidir si prefiere retrasar entrega o aceptar el riesgo de asignar inventario con señales incompletas; no puede presentar la diferencia de conteos como mejora de ventas.
+
+En una prueba real registraría, por pedido, la hora de cada fuente, el pronóstico disponible, el motivo de retención y la decisión final. Mediría demanda observada por producto y región con un horizonte fijo, junto con faltantes, sobrantes y coste de traslado. Mantendría una cohorte de comparación con la regla actual y no cambiaría simultáneamente umbral de pronóstico y política de stock. La afirmación de precisión solo sería útil si se publica su definición y si las decisiones basadas en ella reducen faltantes o excedentes sin elevar el coste total. Si los pedidos retenidos no mejoran esa decisión, el nuevo control añade fricción sin valor.
 
 ## La filial dentro del grupo
 

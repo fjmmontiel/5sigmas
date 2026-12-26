@@ -4,7 +4,7 @@ seo_title: Toyota · What does it cost to put AI on the fourth line?
 description: Two quality colleagues installed three AI models in Miyoshi. What Toyota’s outside quote reveals and how much work another plant would need to repeat.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -101,6 +101,20 @@ The [founders’ account](https://toyotatimes.jp/en/spotlights/1091.html) puts d
 The engineers recall wondering whether a Raspberry Pi could let them solve the problem for under ¥10,000. That figure captures an early cost ambition. Comparing it with the ¥100 million quote would value the job of commissioning three installations at the price the team hoped to pay for part of the equipment.
 
 An early open chat drew around five hundred people. Toyota’s move to Teams in 2020 gave D-ROOM channels of its own. In 2022 it joined the division responsible for digital transformation. That history suggests who could take on an unglamorous job with real consequences for the fourth line, retiring obsolete instructions.
+
+## The handover pack before copying a model
+
+Toyota Times says the Miyoshi team reached three factory-floor AI implementations in six months after creating its own test environment. [The D-ROOM interview](https://toyotatimes.jp/en/spotlights/1091.html) also explains that integrating a model with existing equipment requires production and quality knowledge. Installation count does not prove another plant can repeat the setup without the authors; that depends on a validation and handover pack.
+
+{{ include_html("snippets/analisis-de-empresas/apac/toyota/umbral-operativo.html", anim_shell="on") }}
+
+The chart poses a specific decision for the next factory asking to copy a visual-inspection setup. Before connecting a camera to a line, the receiving team should have the model version, examples of accepted and rejected parts, current tolerances, calibration instructions and a disconnection test that leaves manual control available. Without these items, an installation can work in a demo and fail under different lighting, suppliers or conveyor speed.
+
+The example assumes ten comparable deployment packs across different plants. In the first state, four include every validation item and six require reconstruction with help from Miyoshi. In the second, seven are complete and three still need assistance. In the third, nine pass a cross-site review and one is blocked because a process condition changed. These are hypothetical counts of handover-ready packs, not actual Toyota deployments.
+
+The operating threshold is at least eight of ten packs passing independent review before a copy is authorised. At four, the company should not buy hardware for a simultaneous rollout; it should document failures and assign version ownership first. At seven, it should limit the work to one supervised shift with a manual exit. At nine, it can plan a second wave while keeping the blocked pack out of production until quality resolves the process change.
+
+This test avoids turning the external quote above ¥100 million into internal savings that the interview does not quantify. To compare alternatives, I would ask for total cost per installation, engineering hours, downtime, inspected parts and escaped defects under the same criteria. I would also check that the dataset contains no images from another supplier or a superseded tolerance. The result that would change the thesis is a receiving plant installing, validating and rolling back the model without its creators, at equivalent quality. If the original team must intervene in every adjustment, the transferable asset is still mostly personal knowledge.
 
 ## The fixture missing from the demo
 

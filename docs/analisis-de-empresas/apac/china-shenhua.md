@@ -4,7 +4,7 @@ seo_title: China Shenhua · La lectura correcta en el turno equivocado
 description: China Shenhua automatiza la lectura de tableros de gas en Shendong Coal. Una cifra correcta en el turno equivocado pone a prueba el archivo.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -136,6 +136,20 @@ En el archivo dejaría la versión inicial, la corrección, quién la autorizó 
 En el ejemplo inicial basta retrasar el envío unos minutos para que una foto tomada antes del relevo llegue al archivo después. Conservaría la hora registrada por el dispositivo y la de recepción. En la pantalla que resuelve dudas mostraría además el identificador de la ronda a la que el supervisor asignó la foto. La diferencia entre ambas horas ayuda a encontrar un retraso repetido en una zona concreta.
 
 Al revisar una corrección pediría que dos personas con permisos diferentes intentasen recuperarla. Una tiene acceso al archivo general. La otra solo ve el informe que utiliza en su turno. Si la primera encuentra el dato rectificado y la segunda sigue recibiendo el original, el fallo está en la distribución de versiones. Un lector perfecto seguiría dejando al segundo equipo con la hoja equivocada.
+
+## La lectura necesita lugar y hora
+
+El informe ESG 2025 de China Shenhua afirma que Shendong completó un sistema de IA para reconocer lecturas de tableros de gas y automatizar el flujo de registro. [La página 119 del informe](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003774.pdf#page=119) no aporta precisión ni confirma cómo se comprueba que la hora y el equipo corresponden a la lectura. Una cadena trazable debe poder reconstruir esos metadatos cuando se rectifica un valor después del relevo de turno.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/umbral-operativo.html", anim_shell="on") }}
+
+Imaginemos que un técnico detecta una transcripción dudosa al comparar la hoja con una fotografía del tablero. Corregir el número no basta si el registro no conserva mina, área, instrumento, hora de captura y quién validó la lectura. Sin ese vínculo, una cifra correcta puede quedar asociada al equipo o turno equivocado y propagar una interpretación de seguridad incorrecta. Este es un modo de fallo propuesto para probar el sistema, no un incidente atribuido a Shenhua.
+
+El ejemplo hipotético considera cien registros que necesitan revisión por una discrepancia o una lectura que no superó el control automático. En el primer estado, 61 conservan completos los cinco campos de contexto y 39 requieren reconstrucción desde archivos auxiliares. Si el proceso obliga a capturar identificador de tablero y hora junto con la imagen, 84 quedan trazables y 16 todavía necesitan investigación. Si además el segundo turno confirma la identidad del instrumento antes de cerrar la rectificación, 96 quedan completos y 4 pasan a escalamiento. Las barras cuentan registros, no lecturas correctas ni accidentes evitados.
+
+El umbral de seguridad es que ningún registro usado para decidir una respuesta operativa quede sin instrumento y hora verificables. El estado inicial no puede autorizar correcciones automáticas: 39 de cada cien dependen de reconstrucción posterior. El segundo reduce el trabajo pendiente, pero los 16 casos restantes deben permanecer fuera del flujo de decisión hasta revisión. El tercero permite cerrar 96 registros y escalar cuatro, siempre que una auditoría confirme la evidencia original y la identidad del tablero. Un porcentaje alto no compensa un único registro crítico sin contexto.
+
+Para una prueba de campo, compararía capturas automáticas con lectura presencial en una muestra estratificada por tablero, iluminación y turno. Guardaría imagen original, valor leído, ID del dispositivo, hora sincronizada, corrección, causa y firma de revisión. Publicaría por separado tasa de campos completos, discrepancia numérica y tiempo de resolución. El informe corporativo confirma automatización del flujo, pero no ofrece esos indicadores. Si los errores se concentran en reflejos o cambio de tablero, el remedio sería mejorar captura o identificación, no ampliar el volumen de automatización hasta entender el fallo.
 
 ## El límite de una mejora administrativa
 

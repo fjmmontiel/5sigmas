@@ -4,7 +4,7 @@ seo_title: Alibaba · The other end of the cable
 description: Alibaba improved relevance for complex searches. A cable that ends up back in the warehouse shows what to measure after the click.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -137,6 +137,24 @@ I would retain the selected variant and listing as displayed at checkout. The se
 A dashboard photo can include messages on a screen or information about the owner. I would offer a guide to cropping the port before upload and explain when the image is deleted. The seller needs to understand which connector was identified and how uncertain the match was. Fulfilling the order requires only the variant the buyer finally confirmed.
 
 If the shopper changes the intended use halfway through, I would retire the old recommendation and keep only attributes that remain confirmed. The test history should include changes of mind, gifts and households using one account for several phones. In those cases the most recent information about one person may actually belong to someone else.
+
+## Conversion is not enough if the order comes back
+
+Alibaba said it integrated Qwen models into search and recommendations across a catalog of more than two billion listings. [Its 11.11 announcement](https://home.alibabagroup.com/en-US/document-1915930722120499200) cites double-digit gains in complex-query relevance and clicks in selected scenarios, without absolute values or returns. A useful recommendation must hold up until the right product reaches the buyer.
+
+{{ include_html("snippets/analisis-de-empresas/apac/alibaba/umbral-operativo.html", anim_shell="on") }}
+
+Imagine a replacement-part page with three sellers describing the same connector differently. Search can lift clicks, but the commercial result depends on voltage, dimensions and compatibility matching. The chart uses 100 hypothetical orders and counts returns caused by incompatibility. It does not reproduce Alibaba metrics or claim its model controls these cases.
+
+At five returns, the rate is 5%. The catalog team can keep the recommendation and review a sample of orders to verify that critical data is complete. Compatibility labels should link to a traceable specification, not just similar wording. If return cost remains below margin, test in a bounded category and track contact reasons.
+
+At 12 returns, operating cost changes the decision even if initial click-through looks good. Pause expansion to new sellers, correct attributes and require visible confirmation of model or version before purchase. Compare complex queries against the same product set so a change in assortment or promotion is not credited to AI.
+
+At 25 returns, one in four purchases comes back for incompatibility. Stop automatic recommendations for the category and show guided search asking for dimensions or part number. This adds friction but cuts failed shipments and may be cheaper when reputational or reverse-logistics damage exceeds the cost of a lost click.
+
+The metric should include all eligible orders, confirmed incompatibility returns, refunds, reverse-logistics cost, support contacts and net margin. Keep price, seller and availability comparable across treatments. CTR is an intermediate measure and can rise even when the wrong products are recommended. Alibaba’s announcement limits its improvement to selected scenarios and does not detail these consequences.
+
+The search team should expand, restrict or withdraw the experience based on net returns, not clicks. If relevance improves without more incompatibility, expand gradually. If errors cluster in incomplete listings, require data before generating recommendations. If the problem persists after catalog enrichment, change the ranking objective or return to deterministic results.
 
 ## The buyer who already knows the part number
 

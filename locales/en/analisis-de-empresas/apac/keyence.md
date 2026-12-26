@@ -4,7 +4,7 @@ seo_title: Keyence · Who runs the report when its author is away?
 description: How Phillips Tube Group uses Keyence software to schedule work and which errors can slip through an automated close.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -135,6 +135,20 @@ I would replay the last twelve closes using copies of the data as they stood on 
 I would keep a second person responsible for release until they could explain discrepancies between the warehouse and report totals without calling the author. If only the original technician can recover a failed close, the dependency Phillips worried about has moved into software maintenance.
 
 I would include a Friday month-end and a holiday at the start of the next month. First I would ask shipping staff to write down when to send the report and which date owns weekend transactions. Only then would I show the program’s answer. Whoever draws up the calendar knows the office’s first working day can be the third production day at a plant running shifts.
+
+## One hundred runs with the owner away
+
+KEYENCE’s Phillips Tube case describes scheduled tasks and documented processes intended to reduce reliance on individual employees. [The customer case study](https://www.keyence.com/ss/products/software/rk/resources/case-studies/phillipstube.jsp) gives no comparative success rate, so the operational question is whether another person can spot an exception and complete the cycle when its creator is away. The chart models one hundred monthly runs; it is not customer data.
+
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/umbral-operativo.html", anim_shell="on") }}
+
+A recurring workflow can look stable until a filename changes, an account loses access, or an input arrives in an unexpected format. If the original owner is away, the risk is not only that the program stops. It may continue with a bad input and produce a report that looks valid. A handover therefore needs an execution log, an error condition and a recovery path known by someone other than the author.
+
+In this hypothetical exercise, each state covers one hundred comparable scheduled runs. With scattered notes, assume 72 finish correctly without intervention and 28 require someone to investigate or rerun them. With a central log retaining inputs, outputs and error reasons, 89 finish without intervention and 11 need review. If a backup owner has also rehearsed recovery with a test account, the assumed result is 94 completed and 6 sent for review. These are runs, not hours saved or Phillips Tube results.
+
+The operating threshold is no more than ten of every hundred runs left without documented resolution by day’s end. The first state misses it and justifies pausing automatic delivery of external results until causes are classified. The second clears the threshold, but a person still needs to review eleven exceptions. The third supports keeping the schedule if an audit confirms the six escalations include every material failure and no partial output was published as complete.
+
+For a real workflow, I would retain a run ID, workflow version, input file, output, final status and the owner who resolved each exception. Count a run as successful only after its output passes defined checks, not merely because the task ended without a technical error. The team should simulate an absence, rotate test credentials and change an input format. If a backup can restore the workflow without its creator and exceptions stay visible, documentation has removed a single point of failure. If the backup needs private instructions or failures close without a cause, continuity remains unproven.
 
 ## The handover test
 

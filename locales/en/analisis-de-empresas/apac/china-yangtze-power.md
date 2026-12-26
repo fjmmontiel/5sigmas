@@ -4,7 +4,7 @@ seo_title: China Yangtze Power · The robot that went down at Xiluodu
 description: At Xiluodu a robot took under twenty days to complete a forty-day inspection. How much can be attributed to AI?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,6 +55,24 @@ The [2025 description of the network](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/
 One figure in the notice is tempting. A bidder had to demonstrate experience on an individual underwater robot inspection contract worth at least RMB200,000. It is a qualification concerning the supplier’s previous work. Treating it as the price paid for this test, let alone the purchase price of the Xiluodu robot, would change the meaning of the figure entirely.
 
 When choosing between a shared fleet and local equipment, I would separate the items that travel with the machine from those available for hire near each dam. If the supplier has to bring a crane from another province on every visit, a local set of accessories may change little. If container transport entails days of waiting and the other services are available locally, that same set could let the next campaign proceed.
+
+## A shared fleet needs a service window
+
+China Yangtze Power says its inspection robots travel among six power stations and its maintenance workshop has more than twenty machines across four series. [The company’s report describes the fleet and the Xiluodu case](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025121210405556948/index.html), where a robotic inspection took under twenty days versus forty with divers. The duration does not reveal how many jobs are waiting for a compatible machine.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/umbral-operativo.html", anim_shell="on") }}
+
+Sharing robots between stations can increase utilisation and avoid duplicate purchases, but it can also create a queue when two sites need the same equipment. An underwater mission requires checking the vehicle, cable, tools, transport logistics and reservoir access. A robot listed in inventory is not necessarily free or suitable for every surface.
+
+The chart is a hypothetical maintenance window across six power stations. The first bar counts inspections that need a robot from one series. The second counts jobs that fit in the window after equipment and technical staff are assigned. If there are six jobs and four possible assignments, two stations wait or need another method. With five assignments, one remains uncovered. In the final state, six of six are scheduled. These values do not describe CYPC’s actual fleet utilisation.
+
+The planning decision is whether to move a robot, bring maintenance forward, deploy a reserve unit or keep a manual inspection. Do not count free days as savings if transport uses the window or the machine arrives without a compatible setup, cable or parts. Robots also have different capabilities. A series that inspects walls does not automatically replace a unit that cleans, retrieves objects or works in a long tunnel.
+
+Scheduling should record station, depth, surface, required series, travel time, preparation, inspection hours and time to repeat a scan for every job. The denominator is inspections approved for that same robot family during the window, not all underwater work across the company. Comparing planned and completed work, with travel included, distinguishes utilisation from actual availability.
+
+An unused reserve may still be valuable if it covers a critical failure; evaluation should include that contingency. If the two inspections that do not fit can be rescheduled without risk, sharing the asset may cost less than buying another. If delay exceeds a safe outage window or blocks a project, another unit may be justified. Compare alternatives using waiting time and safety risk, not purchase price alone.
+
+The under-twenty-day figure establishes one process case, but does not attribute the improvement solely to AI or show that a shared fleet covers every schedule. Before expanding robots, CYPC should measure jobs by series, availability, travel and repeat inspections. With six of six critical jobs covered, it can consider the window ready; with four of six, it needs a reserve, rescheduling or an alternative method for the other two.
 
 ## Three machines for different surfaces
 

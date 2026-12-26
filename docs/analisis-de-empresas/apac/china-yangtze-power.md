@@ -4,7 +4,7 @@ seo_title: China Yangtze Power · El robot que bajó a Xiluodu
 description: En Xiluodu un robot tardó menos de veinte días en una inspección que llevaba cuarenta. ¿Qué se puede atribuir a la IA?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -72,6 +72,24 @@ La [descripción de la red en 2025](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/20
 Hay una cifra tentadora en el pliego. El candidato debía acreditar experiencia en un contrato individual de inspección con robots submarinos de al menos 200.000 yuanes. Es una condición sobre trabajos anteriores del proveedor. Utilizarla como precio pagado por esta prueba, y mucho menos como precio de adquisición del robot de Xiluodu, cambiaría por completo el significado de la cifra.
 
 A la hora de elegir entre una flota compartida y equipos locales, separaría las partidas que viajan con la máquina de las que se pueden contratar cerca de cada presa. Si el mismo proveedor tiene que movilizar la grúa desde otra provincia en cada visita, mantener un juego de accesorios en destino puede cambiar poco. Si el transporte del contenedor obliga a esperar varios días y las demás prestaciones están disponibles allí, ese mismo juego puede desbloquear la siguiente campaña.
+
+## Una flota compartida necesita una ventana de servicio
+
+China Yangtze Power explica que los robots de inspección se desplazan entre seis centrales y que el taller dispone de más de veinte equipos en cuatro series. [La noticia corporativa describe esa flota y el caso de Xiluodu](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2025121210405556948/index.html), donde una inspección con robot llevó menos de veinte días frente a cuarenta con buzos. El dato de duración no revela cuántos trabajos esperan un equipo compatible.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-yangtze-power/umbral-operativo.html", anim_shell="on") }}
+
+Compartir robots entre centrales puede elevar su utilización y evitar compras duplicadas, pero también crea una cola cuando dos instalaciones necesitan el mismo tipo de equipo. Una misión submarina requiere revisar el casco, el cable, las herramientas, la logística de transporte y el acceso al embalse. Un robot disponible en el inventario no está necesariamente libre ni sirve para todas las superficies.
+
+El gráfico plantea una ventana hipotética de mantenimiento en seis centrales. La primera barra cuenta inspecciones que necesitan un robot de una misma serie. La segunda cuenta las que caben en la ventana después de asignar equipo y personal técnico. Si hay seis trabajos y cuatro asignaciones posibles, dos centrales quedan en espera o requieren otra solución. Con cinco asignaciones, una permanece sin cubrir. En el último escenario, seis de seis están programadas. Estos números no describen la utilización real de la flota de CYPC.
+
+La decisión de planificación es si mover el robot, adelantar una parada, desplegar una unidad de reserva o mantener una inspección manual. No conviene contar días libres como ahorro si el traslado consume la ventana o si el equipo llega sin configuración, cable o repuestos compatibles. Los robots también tienen distintas capacidades. La serie que inspecciona paredes no sustituye automáticamente a una unidad que limpia, recupera objetos o trabaja en un conducto largo.
+
+La programación debería registrar por cada trabajo central, profundidad, superficie, serie necesaria, duración de viaje, preparación, horas de inspección y margen para repetir una toma. El denominador son inspecciones aprobadas para esa misma familia de robot durante la ventana, no todas las tareas submarinas de la empresa. Comparar trabajos planeados con los terminados y añadir desplazamientos permite distinguir utilización de disponibilidad efectiva.
+
+Una reserva que no se usa en un periodo puede ser valiosa si cubre una avería crítica; la evaluación debe incluir esa contingencia. Si las dos inspecciones que no caben pueden reprogramarse sin riesgo, compartir el activo quizá sea más barato que comprar otro. Si el atraso supera una parada segura o bloquea una obra, una unidad adicional puede justificar su coste. Las alternativas deben compararse con tiempos de espera y riesgo de seguridad, no solo con el precio de adquisición.
+
+La cifra de menos de veinte días prueba un caso de proceso, pero no atribuye la mejora exclusivamente a IA ni demuestra que la flota compartida cubra cualquier calendario. Antes de ampliar robots, CYPC debería medir trabajos por serie, tasa de disponibilidad, traslados y repeticiones. Con seis de seis trabajos críticos cubiertos, puede considerar la ventana lista; con cuatro de seis, necesita reserva, reprogramación o método alternativo para los dos restantes.
 
 ## Tres máquinas para superficies distintas
 

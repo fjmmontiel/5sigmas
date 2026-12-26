@@ -4,7 +4,7 @@ seo_title: CNOOC · Where did the patch on the satellite image come from?
 description: CNOOC uses satellite images and AI to trace spills. Thirteen monitoring rounds in Tianjin illustrate what the reported figures can measure.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -113,6 +113,22 @@ The photo matching described by the supplier to [Tokio Marine](https://www.shift
 What interests me for CNOOC is being able to look up how the same location appeared under similar conditions months before anyone flagged a slick. If a dark shape repeatedly appears near the same river mouth, I would want to know what field analyses were performed on previous visits. That history can guide an investigation while leaving open the possibility that something different happened this time.
 
 In valuing the two strategies I would distinguish the cost of building a coastal baseline from the cost of consulting it during a specific investigation. The Petrobras announcement documents the design and intended uses. The Tianjin report documents a completed campaign. A comparison of attribution quality between the companies would still need a set of comparable events with independently established outcomes.
+
+## Typhoon response is a separate decision chain
+
+CNOOC describes two distinct uses of its offshore digital systems: tracing spill sources and maintaining production capability during typhoons. Its 2025 interim report says typhoon mode cumulatively recovered more than 600,000 tonnes of lost production in tonnes of oil equivalent. [CNOOC’s report records the figure and the combined technology](https://www.cnoocltd.com/english/investorrelations/reports/interimreport/202509/P020250909591355146082.pdf#page=16), but does not isolate the algorithm’s contribution.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cnooc/umbral-operativo.html", anim_shell="on") }}
+
+A typhoon alert is not an instruction to keep all production running. Response depends on safety conditions, platform status, personnel, wells and transport. A control system can help anticipate changes and maintain authorised operations, but the decision to reduce, stop or recover production must follow operating and safety limits. Continuity should be measured only after showing that the facility could keep operating within permitted conditions.
+
+The chart is a hypothetical platform case during a storm. Both bars use tonnes of oil equivalent: volume the initial plan expected to lose and volume actually recovered against that forecast. If expected loss is one thousand tonnes and six hundred fifty are recovered, three hundred fifty remain unrecovered. At eight hundred fifty recovered, the team may review remaining operating constraints if it is safe. These figures are not a CNOOC event.
+
+The comparator should record forecast loss before the event, production decision, closure hours, actual volume produced, and marine and operating conditions. Do not call production “recovered” if it only shifted to another time or was produced before the warning. Also compare platforms with similar exposure and equipment, and account for the production plan that existed before the storm.
+
+A useful metric is recovered volume against a documented counterfactual, per event, alongside hours of continuity and unplanned stops. Hydrocarbon recovery alone can hide increased risk. Each decision should retain who authorised the mode, which safety limits were active and why production continued or was reduced. If a scenario exceeds the approved envelope, control must move to a safe mode even when interruption cost rises.
+
+CNOOC reports more than 600,000 tonnes of oil equivalent recovered cumulatively, but does not detail events, period, baseline or the specific contribution of satellites, unmanned equipment or AI. That figure is an operational-mode outcome, not proof of spill detection or unit return. Expansion requires an audit of comparable events showing production recovery without relaxing safety constraints. With 650 of one thousand tonnes recovered in a teaching case, the decision is to review the remaining loss, not call the plan complete.
 
 ## Savings from sharing a check
 

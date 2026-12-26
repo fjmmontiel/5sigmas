@@ -4,7 +4,7 @@ seo_title: Alibaba · El otro extremo del cable
 description: Alibaba mejoró la relevancia de las búsquedas complejas. El cable que acaba de vuelta en el almacén explica qué falta medir después del clic.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -154,6 +154,24 @@ Conservaría la variante seleccionada y la ficha tal como se mostraba durante el
 Una fotografía del salpicadero puede incluir mensajes en la pantalla o datos del propietario. Ofrecería una guía para recortar el puerto antes de enviar la imagen y explicaría cuándo se borra. El vendedor necesita saber qué conector se identificó y con qué grado de duda. Para tramitar el pedido basta con que reciba la referencia que el comprador terminó confirmando.
 
 Si el usuario cambia el destino del cable en mitad de la conversación, invalidaría la recomendación anterior y conservaría solo los atributos que siguen confirmados. El historial de pruebas debería incluir cambios de opinión, compras para regalar y hogares que utilizan una misma cuenta para varios teléfonos. Son ocasiones en las que el dato más reciente de una persona puede pertenecer en realidad a otra.
+
+## La conversión no basta si el pedido vuelve
+
+Alibaba informó que integró modelos Qwen en búsqueda y recomendación sobre un catálogo de más de dos mil millones de listings. [El comunicado de 11.11](https://home.alibabagroup.com/en-US/document-1915930722120499200) cita mejoras de dos dígitos en relevancia de consultas complejas y clics en ciertos escenarios, sin dar valores absolutos ni devoluciones. Una recomendación útil tiene que sostenerse hasta que el producto correcto llega al comprador.
+
+{{ include_html("snippets/analisis-de-empresas/apac/alibaba/umbral-operativo.html", anim_shell="on") }}
+
+Imagina una página de una pieza de recambio con tres vendedores y fichas que describen de forma distinta el mismo conector. El buscador puede elevar clics, pero el resultado comercial depende de que voltaje, medidas y compatibilidad coincidan. El gráfico usa 100 pedidos hipotéticos y calcula cuántos terminan en devolución por incompatibilidad. No reproduce métricas de Alibaba ni afirma que su modelo controle estos casos.
+
+Con cinco devoluciones, la tasa es 5 %. El equipo de catálogo puede mantener la recomendación y revisar una muestra de pedidos para confirmar que los datos críticos están completos. La etiqueta de compatibilidad debe vincularse a una ficha técnica trazable, no solo a texto parecido. Si el coste de devolución queda bajo el margen, se puede probar con una categoría acotada y seguir motivos de contacto.
+
+Con 12 devoluciones, el coste operativo cambia la decisión aunque la tasa de clic inicial parezca buena. Hay que pausar la expansión a nuevos vendedores, corregir atributos y exigir confirmación visible del modelo o versión antes de comprar. Se comparan consultas complejas con el mismo conjunto de productos para no adjudicar a IA un cambio de surtido o promoción.
+
+Con 25 devoluciones, una de cada cuatro compras vuelve por incompatibilidad. Se detiene la recomendación automática para la categoría y se muestra una búsqueda guiada que pide medidas o número de parte. Aumenta la fricción, pero reduce envíos fallidos y puede ser la opción más barata cuando el daño reputacional o logístico supera el coste de un clic perdido.
+
+La métrica debe incluir todos los pedidos elegibles, devoluciones confirmadas por incompatibilidad, reembolsos, coste de logística inversa, contactos de soporte y margen neto. Para cada tratamiento se mantiene precio, vendedor y disponibilidad comparables. CTR es un indicador intermedio y puede subir incluso cuando se recomiendan productos equivocados. El anuncio de Alibaba acota su mejora a escenarios específicos y no detalla esas consecuencias.
+
+La decisión del equipo de búsqueda es expandir, restringir o retirar la experiencia según devoluciones netas, no según clics. Si mejora relevancia y no aumenta incompatibilidad, ampliar gradualmente. Si los errores se concentran en fichas incompletas, exigir datos antes de generar recomendación. Si el problema persiste tras enriquecer catálogo, cambiar el objetivo del ranking o volver a resultados deterministas.
 
 ## El comprador que ya conoce la referencia
 
