@@ -4,7 +4,7 @@ seo_title: Equinor · ¿De quién son los 130 millones de dólares?
 description: Equinor atribuye valor a la IA en mantenimiento, pozos y sísmica. El caso de Johan Sverdrup permite separar el ahorro de los socios y la parte del operador.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -98,6 +98,24 @@ Para evaluar ese tiempo pediría cuatro marcas en cada incidencia. Cuándo apare
 {{ include_html("snippets/analisis-de-empresas/europa/equinor/coste.html", anim_shell="on") }}
 
 Con esos supuestos, el punto de equilibrio económico está en una reducción de ocho puntos porcentuales de probabilidad. El cálculo solo compara costes dentro de opciones que el equipo técnico ya considera admisibles. Las obligaciones de seguridad y las restricciones ambientales delimitan primero qué actuaciones se pueden contemplar. En una revisión histórica habría que distinguir además el volumen que se recupera más adelante de la producción que se pierde de forma definitiva.
+
+## De los días recuperados al coste evitado
+
+Equinor comunicó 130 M$ de valor y ahorros vinculados a IA en 2025, y atribuyó 120 M$ desde 2020 al monitoreo de más de 700 máquinas. [El comunicado corporativo](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million) no desglosa cuántos días de parada evitó cada intervención ni el coste incremental. Un día operativo recuperado y una factura evitada no son la misma medida.
+
+{{ include_html("snippets/analisis-de-empresas/europa/equinor/umbral-operativo.html", anim_shell="on") }}
+
+Una alerta temprana solo genera valor si cambia una decisión de mantenimiento. El equipo puede detener la máquina de forma planificada, solicitar repuesto y usar una ventana de menor impacto. Si el activo iba a seguir operando sin fallo, el trabajo anticipado puede convertirse en coste sin beneficio. Si la parada era inevitable, el calendario y la duración de reparación determinan cuánta producción se conserva.
+
+El ejemplo compara días de parada evitados con días de intervención planificada en tres casos hipotéticos. Primero se recuperan cuatro días y se consume uno en el trabajo, por lo que quedan tres días netos. Luego se recuperan tres y se consume uno, dejando dos. En el último se recupera uno y se consume dos, con saldo negativo de un día. No son observaciones de Equinor.
+
+Una evaluación por máquina guardaría condición pronosticada, fecha de alerta, recomendación, orden aprobada, repuesto utilizado y resultado real. Compararía la parada observada con una referencia basada en fallos semejantes, manteniendo explícito el contrafactual. Días de operación no bastan para calcular dinero: hace falta volumen producido, precio capturado, costes de mantenimiento y participación de socios.
+
+El denominador debería incluir todas las alertas que el equipo revisó, incluso las que no acabaron en trabajo preventivo. Así aparecen falsos positivos, alertas ignoradas y fallos sin aviso. También conviene separar intervenciones que solo adelantan una reparación de las que evitan una avería más larga. Un caso aislado puede servir para enseñar el mecanismo, pero no para extrapolar el resultado a cientos de activos.
+
+La factura evitada exige evidencia adicional. Registrar una orden de trabajo y horas de cuadrilla permite calcular coste directo, pero el ahorro capturado por Equinor puede diferir si hay acuerdos de operación conjunta. El valor comunicado por la empresa agrupa aplicaciones diversas y no se puede atribuir íntegramente a este sistema de mantenimiento ni convertir en beneficio neto auditado.
+
+Si las intervenciones planificadas consumen más tiempo y dinero que las paradas que realmente evitan, la alerta no crea valor neto. Si disminuye la duración de fallos confirmados y el beneficio supera sensores, modelos, personal y repuestos, la tesis mejora. La publicación no entrega esas series. La visualización aclara qué registros hacen falta para contrastar días liberados y coste evitado.
 
 ## Diez días a bordo del Scandi Arctic
 

@@ -4,7 +4,7 @@ seo_title: Accenture and AI · How much time does a faster bid save?
 description: What Accenture’s reported 50% productivity gain on first drafts means and how to check whether the time saving survives technical and legal review.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -95,6 +95,20 @@ The distinction grows more important when several teams handle a proposal. Imagi
 {{ include_html("snippets/analisis-de-empresas/europa/accenture/revision.html", anim_shell="on") }}
 
 Friday’s meeting introduces a second clock. Even if total effort falls to sixteen hours, a committee that meets weekly can produce the same signature date for a draft delivered on Tuesday or Wednesday. The gain is considerably larger if a certificate turns up on Thursday in time to make the agenda and avoids losing a week. I would measure staff hours separately from calendar days to approval. I would also ask how many proposals made a meeting they would otherwise have missed.
+
+## A draft only counts if it passes review
+
+In its [sales transformation case](https://www.accenture.com/en/case-studies/about/sales-transformation), Accenture attributes a 50% productivity improvement to generative AI for first drafts of RFP responses and also says proposals are generated in half the time. The page does not clarify whether those statements measure different tasks and clocks. It reports no acceptance, corrections or quality. The operating question is how long an answer takes to approve, not how quickly text appears.
+
+{{ include_html("snippets/analisis-de-empresas/europa/accenture/umbral-operativo.html", anim_shell="on") }}
+
+An RFP brings together requirements, commercial constraints and promises that must later be deliverable. A system can find approved material and propose a draft, but sales and subject-matter teams still own validation of figures, obligations and exceptions. If an answer copies a condition from another client, initial savings can turn into legal review, a late correction or an unworkable offer. Generation time should therefore end at an approved draft, and rejected answers must remain in the denominator.
+
+The chart is hypothetical. It compares total drafting and review hours per approved response across three complexity cases while keeping the approval standard fixed. A familiar RFP may allow approved content to be reused and reduce work. A technical question that needs engineering validation adds review even if the draft arrives quickly. A new commercial clause may require stopping and escalating to legal. In that state, faster generation does not mean fewer total hours. These are not Accenture observations and do not reproduce its reported percentage.
+
+Resolving the 50% ambiguity would require comparable tasks with time to approval, response counts, difficulty, first-pass acceptance, corrections by topic, and licensing and integration costs. Productivity could mean more approved answers per hour; “half the time” could refer to the clock from start to draft. Without a shared definition and denominator, the two should not be treated as one metric.
+
+Escalation should occur when a current source is missing or a contractual promise is unauthorized. The record should show the suggested passage, source, human edits and approver. If AI shortens the cycle to an approved answer without increasing corrections or contract exposure, the case improves. If it only accelerates the first draft and shifts work to specialists, net productivity remains unproven. A published comparison of equivalent RFPs with quality, full cost and measured time could change the conclusion.
 
 ## From answering a query to committing a site
 

@@ -5,7 +5,7 @@ description: DealSync · Finding counterparties for mid-sized businesses · Cheq
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -61,6 +61,20 @@ To assess the tool’s contribution, the path of the case would need to be recon
 Confidentiality shapes the process. A seller may prefer that certain competitors do not learn of an intention to sell. A buyer may want to limit the information that circulates before appropriate agreements are signed. The proposed list must be useful to the client and respect contact restrictions. If a recommendation violates a restriction, correcting it can consume more time than the initial saving. Quality measures should record rejections for incompatibility and lack of permission, together with the reasons for corrections.
 
 A useful service measure would separate speed from quality. Time to the first list is easy to record. It should be accompanied by the number of candidates accepted by the client, conversations initiated and agreements reached within a defined period. Transactions can take months and some fail because of price, financing or changes in strategy. A recent mandate still open needs different treatment from one closed without success. Comparing them as if they had the same time to mature would distort the evaluation.
+
+## An accepted list is not yet a transaction
+
+UniCredit describes DealSync as buyer and seller matching with recommendation models and banker support. Its [2025 annual report](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/2025/4q25/2025-Annual-Reports-and-Accounts-General-Meeting-Draft.pdf#page=56) reports more than 450 signed mandates, 3,000 leads and a first completed transaction in July 2025. Those figures show platform activity, but not how many leads were accepted, contacted or closed, or what part of the outcome matching caused.
+
+{{ include_html("snippets/analisis-de-empresas/europa/unicredit/umbral-operativo.html", anim_shell="on") }}
+
+A counterparty list creates value only when it respects the mandate and leads to a conversation the client authorizes. The flow starts with sector, size, geography, timing and confidentiality constraints. The system ranks candidates, the banker checks signals a profile may miss, and the client validates before contact. Each transition changes what the count means: identified lead, accepted candidate, contact with mutual interest and completed deal are different denominators.
+
+The chart is hypothetical and measures work hours per mandate reaching a client-accepted counterparty. The variation represents mandate constraints, not UniCredit rates. A broad mandate makes options easier to find, but mismatches still need removing. Price and country limits can add checks before a list is sent. If seller identity is sensitive, even a high-scoring proposal may remain uncontacted until the client authorizes disclosure. The hours include research and review. They do not equal return or a transaction.
+
+Cost should include banker time, external advice, secure data handling and integration. A comparison with conventional search needs eligible mandates, proposed and accepted candidates, contacts, mutual interest, closings and fees, each by cohort and maturation window. An accepted list can be an early relevance signal, never enough proof that AI originated a deal.
+
+Expansion depends on relevance and contact risk. If a proposal breaches a constraint, the workflow stops and records who corrected the profile. If accepted candidates per hour rise without more corrections, broader use may be justified. If review work grows or relevant contacts fall, 3,000 leads alone do not support an efficiency case. The evidence that could change the conclusion is a comparison of equivalent mandates with full cost and final commercial outcome.
 
 ## Cheques · Reducing the work in a repetitive process
 

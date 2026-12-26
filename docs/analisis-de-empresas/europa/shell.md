@@ -4,7 +4,7 @@ seo_title: "Shell · Qué decisión puede adelantar una alerta"
 description: "Cómo usa Shell los datos de equipos para anticipar intervenciones de mantenimiento y los datos sísmicos para interpretar el subsuelo."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: shell-video.mp4
@@ -73,6 +73,24 @@ Comparar los dos umbrales de cobertura no produce una tasa exacta de crecimiento
 Una comparación útil separa la frecuencia de avisos de su utilidad. Un sistema puede aumentar el número de avisos porque detecta más anomalías o porque se vuelve más sensible a variaciones inocuas. La proporción de avisos que cambian una decisión ayuda a entender el trabajo generado. La proporción de fallos relevantes precedidos por un aviso ofrece otra perspectiva. Ambas requieren criterios estables de clasificación y revisión independiente cuando exista desacuerdo. Una intervención útil también puede confirmar que el plan original era adecuado y evitar una actuación innecesaria.
 
 La prioridad económica depende de las consecuencias del fallo y del tiempo disponible para responder. Un aviso muy temprano puede tener poco valor si no permite una decisión diferente. Uno cercano a la parada puede ser útil si permite preparar recursos que de otro modo llegarían tarde. El mismo aviso puede generar resultados distintos en instalaciones con repuestos y personal disponibles o con restricciones de acceso. El análisis debe registrar estas condiciones para evitar atribuir al modelo diferencias procedentes de la organización del mantenimiento.
+
+## La alerta confirmada frente a la falsa
+
+C3 AI informó en marzo de 2022 que Shell había ampliado el mantenimiento predictivo a más de 10.000 equipos. [El comunicado del proveedor incluye una declaración de un ejecutivo de Shell](https://ir.c3.ai/news-releases/news-release-details/shell-achieves-major-milestone-scales-artificial-intelligence) y describe escala, no precisión ni paradas evitadas. Para decidir si una alerta merece una orden, el operador necesita conocer cuántas anticipan un fallo real.
+
+{{ include_html("snippets/analisis-de-empresas/europa/shell/umbral-operativo.html", anim_shell="on") }}
+
+El alcance de 10.000 equipos demuestra que el programa se extendió ampliamente en 2021. No dice que todos los dispositivos recibieran una alerta, ni que cada alerta estuviera confirmada. La unidad decisiva para mantenimiento es una alerta revisada y vinculada después con una inspección o un fallo dentro de una ventana definida. Sin fecha de evaluación, una alarma no puede clasificarse correctamente.
+
+El ejemplo asigna cien alertas hipotéticas a dos resultados: confirmadas por inspección y no confirmadas. En el escenario A, 70 llevan a evidencia de degradación y 30 no. En B, la mitad se confirma. En C, solo 30 se confirma y 70 termina sin hallazgo. El coste de inspeccionar cada aviso compite con el riesgo de pasar por alto una avería.
+
+Una orden de trabajo no equivale por sí misma a un fallo evitado. El equipo debe documentar inspección, diagnóstico, acción, coste y condición observada en la fecha posterior. Para estimar precisión se contarían alertas por tipo de activo y horizonte temporal, con un criterio técnico de confirmación definido antes de revisar los resultados. Sensores con datos ausentes o equipos fuera de servicio necesitan una categoría aparte.
+
+El operador puede fijar umbrales distintos según criticidad. Una válvula con consecuencias de seguridad severas justifica investigar señales más débiles que un componente redundante. El mismo modelo puede, por tanto, mostrar más falsos avisos en un activo de alto riesgo y aun ser útil. El indicador operativo debe conectar alertas con decisiones y consecuencias, no premiar solo una tasa agregada.
+
+La comparación económica incluiría coste de falsos positivos, mantenimiento preventivo, fallos no detectados y horas de parada. Se contrastaría con una cartera semejante sin la intervención y se conservaría el estado del equipo en ambos grupos. El anuncio del proveedor no publica ese desglose ni confirma cobertura actual. Los números de la visualización son un ejercicio de clasificación, no resultados de Shell.
+
+Si la proporción de alertas confirmadas es baja, el equipo podría elevar el umbral o mejorar variables de entrada antes de escalar más activos. Si una alerta confirmada evita una parada grave a un coste razonable, la precisión por sí sola puede infravalorarla. La decisión depende de criticidad y coste esperado. El alcance histórico no basta para decidir qué política de mantenimiento es rentable hoy.
 
 ## Una prueba económica por parada evitada
 

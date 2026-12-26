@@ -4,7 +4,7 @@ seo_title: UniCredit · Preparar una compraventa y automatizar parte del trámit
 description: DealSync · Encontrar contrapartes para empresas medianas · Cheques · Reducir el trabajo de un proceso repetitivo
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: unicredit-video.mp4
@@ -78,6 +78,20 @@ Para valorar la contribución de la herramienta habría que reconstruir la traye
 La confidencialidad condiciona el diseño del proceso. Un vendedor puede preferir que determinados competidores no conozcan su intención de vender. Un comprador puede querer limitar la información que circula antes de firmar acuerdos apropiados. La lista propuesta debe ser útil para el cliente y respetar las restricciones de contacto. Si una recomendación viola una restricción, el tiempo necesario para corregirla puede superar el ahorro inicial. Las métricas de calidad deberían registrar descartes por incompatibilidad y por falta de permiso, junto con las razones de las correcciones.
 
 Una buena medida de servicio separaría la rapidez de la calidad. El tiempo hasta la primera lista es fácil de registrar. Conviene acompañarlo con el número de candidatos que el cliente acepta, las conversaciones iniciadas y los acuerdos alcanzados dentro de un periodo definido. Las operaciones pueden tardar meses y algunas se frustran por precio, financiación o cambios de estrategia. Un mandato reciente todavía abierto necesita un tratamiento distinto de uno cerrado sin éxito. Comparar ambos como si hubieran tenido el mismo tiempo de maduración distorsionaría la evaluación.
+
+## Una lista aceptada aún no es una operación
+
+UniCredit describe DealSync como un matching de compradores y vendedores con modelos de recomendación y apoyo de banqueros. Su [informe anual de 2025](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/2025/4q25/2025-Annual-Reports-and-Accounts-General-Meeting-Draft.pdf#page=56) comunica más de 450 mandatos firmados, 3.000 leads y una primera transacción completada en julio de 2025. La cifra muestra actividad de plataforma, pero no cuántos leads fueron aceptados, contactados o cerrados, ni qué parte del resultado causó el matching.
+
+{{ include_html("snippets/analisis-de-empresas/europa/unicredit/umbral-operativo.html", anim_shell="on") }}
+
+Una lista de contrapartes solo crea valor cuando respeta el mandato y conduce a una conversación que el cliente autoriza. El flujo empieza con sector, tamaño, geografía, horizonte y restricciones de confidencialidad. El sistema ordena candidatos, el banquero comprueba señales que el perfil puede omitir y el cliente valida antes del contacto. Cada transición cambia el significado del conteo: lead identificado, candidato aceptado, contacto con interés mutuo y operación cerrada son denominadores distintos.
+
+El gráfico es hipotético y mide horas de trabajo por mandato que llega a una contraparte aceptada por el cliente. La variación representa restricciones del encargo, no tasas de UniCredit. Un mandato amplio facilita encontrar opciones, pero aún exige descartar incompatibilidades. Límites de precio y país pueden aumentar comprobaciones antes de enviar la lista. Si la identidad del vendedor es sensible, una propuesta de alta puntuación puede quedarse sin contacto hasta que el cliente autorice la exposición. Las horas incluyen investigación y revisión. No equivalen a retorno ni a una transacción.
+
+El coste debe incluir tiempo de banquero, asesoría externa, tratamiento seguro de datos e integración. Para comparar con búsqueda convencional hacen falta mandatos elegibles, candidatos propuestos y aceptados, contactos, interés mutuo, cierres y comisión, todos por cohorte y ventana de maduración. Una lista aceptada puede ser una señal temprana de pertinencia, nunca prueba suficiente de que la IA originó una operación.
+
+La decisión de ampliar depende de pertinencia y riesgo de contacto. Si una propuesta viola una restricción, se detiene y se registra quién corrigió el perfil. Si suben candidatos aceptados por hora sin aumentar correcciones, el proceso merece más cobertura. Si crece el trabajo de revisión o disminuyen contactos pertinentes, los 3.000 leads no sostienen por sí mismos una tesis de eficiencia. El dato que cambiaría la conclusión es una comparación de mandatos equivalentes con coste completo y resultado comercial final.
 
 ## Cheques · Reducir el trabajo de un proceso repetitivo
 

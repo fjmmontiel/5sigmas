@@ -4,7 +4,7 @@ seo_title: Equinor · Who gets the $130 million?
 description: Equinor uses AI in maintenance, well planning and seismic interpretation. Johan Sverdrup illustrates the gap between partner savings and the operator’s share.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -81,6 +81,24 @@ To assess that lead time I would request four timestamps for each incident. When
 {{ include_html("snippets/analisis-de-empresas/europa/equinor/coste.html", anim_shell="on") }}
 
 Under these assumptions the economic break-even point is a reduction of eight percentage points in probability. The calculation compares costs only among options the technical team already considers acceptable. Safety obligations and environmental constraints first determine which actions are available. A historical review would also have to distinguish output recovered later from production lost for good.
+
+## From recovered days to avoided cost
+
+Equinor reported USD 130 million in AI-related value and savings in 2025 and attributed USD 120 million since 2020 to monitoring more than 700 machines. [The corporate release](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million) does not break down downtime days avoided per intervention or incremental cost. A recovered operating day and an avoided invoice are different measures.
+
+{{ include_html("snippets/analisis-de-empresas/europa/equinor/umbral-operativo.html", anim_shell="on") }}
+
+An early warning creates value only if it changes a maintenance decision. The team may stop a machine in a planned window, request a part and limit disruption. If the asset would have kept running without failure, early work can become cost without benefit. If a shutdown was inevitable, timing and repair duration determine how much production is preserved.
+
+The example compares downtime days avoided with days spent on planned intervention in three hypothetical cases. First, four days are recovered and one is used for work, leaving three net days. Next, three are recovered and one used, leaving two. In the last, one day is recovered and two used, for a negative balance of one day. These are not Equinor observations.
+
+A machine-level review would retain predicted condition, alert date, recommendation, approved work order, parts used and actual outcome. It would compare observed downtime with a baseline from similar failures and make the counterfactual explicit. Operating days alone cannot establish money: production volume, realised price, maintenance costs and partner share are also needed.
+
+The denominator should include every alert the team reviewed, including those that did not lead to preventive work. This reveals false positives, ignored alerts and failures without warnings. It should also distinguish work that merely advances a repair from work that avoids a longer outage. One case can explain the mechanism but cannot be extrapolated across hundreds of assets.
+
+An avoided invoice needs further evidence. A work order and crew hours establish direct costs, but Equinor’s captured saving may differ under joint operating agreements. The company’s reported value aggregates different applications. It cannot all be assigned to this maintenance system or treated as audited net profit.
+
+If planned work consumes more time and money than the outages it actually prevents, the alert does not create net value. If confirmed failure duration falls and benefits exceed sensors, models, staff and parts, the case improves. The release provides no such series. This visual clarifies which records are needed to test days released against costs avoided.
 
 ## Ten days aboard the Scandi Arctic
 

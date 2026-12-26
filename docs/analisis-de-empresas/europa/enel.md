@@ -4,7 +4,7 @@ seo_title: Enel y la IA · Cuánto vale recuperar una hora de viento
 description: Cómo evaluar el asistente de Enel Green Power en España a partir del viento disponible, los límites de red y la energía que llega al contador.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -97,6 +97,11 @@ Supongamos que el parque podría producir nueve megavatios con las máquinas que
 
 El recorrido se entiende mejor al ordenar tres publicaciones de Enel Green Power. Una explica cuántas máquinas aportaban datos. Otra permite seguir una señal acústica hasta el diagnóstico de un defecto. La tercera describe qué información recibe quien tiene que atender varias paradas a la vez. Si se tomara la cifra de máquinas de la primera y se aplicara a la técnica de la segunda, se acabaría atribuyendo al prototipo una cobertura que la empresa no ha comunicado.
 
+<figure>
+  <img src="/assets/images/enel/contexto.jpg" width="4256" height="2832" loading="lazy" decoding="async" alt="Rotor y palas de un aerogenerador del parque eólico de Taltal, Chile">
+  <figcaption>Una turbina del parque de Taltal, en Chile. En el ensayo de Enel, los micrófonos permitieron localizar una anomalía en una pala. La foto muestra el tamaño del rotor. La empresa no identifica esta máquina como parte de aquel ensayo.<br><small><a href="https://commons.wikimedia.org/wiki/File:Parque_E%C3%B3lico_Taltal.jpg">Chris Hunkeler · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
+
 En junio de 2018, Enel Green Power detalló la iniciativa Wind Big Data Boost, que conectó más de cuatro mil aerogeneradores de su flota global, incluidas todas las máquinas de Italia y España, a programas de mantenimiento predictivo según [el proyecto eólico de Enel en Italia](https://www.enelgreenpower.com/stories/articles/2018/06/the-winds-of-innovation-are-blowing-in-italy). Al mismo tiempo, los ingenieros instrumentaron una sola turbina en Sicilia como banco de pruebas con sensores microelectromecánicos en la góndola para medir vibraciones y movimientos irregulares de la torre. Esa frontera separa la recogida masiva de datos del ensayo físico en una unidad.
 
 Un mes después, en julio de 2018, Enel Green Power y Enel X presentaron otro ensayo localizado bajo el proyecto Wind Blades Monitoring en [el premio de innovación de Elis](https://www.enelgreenpower.com/media/news/2018/7/egp-iot-project-wind-turbine-have-won-elis-innovation-day-2018). Micrófonos sensibles dentro de las turbinas captaron pistas acústicas mientras el radar pasivo de Eurotech, sensores microelectromecánicos de STMicroelectronics y modelos fluidodinámicos de la empresa emergente SED alimentaban una interfaz creada por estudiantes de Elis. Los prototipos de campo detectaron y localizaron una anomalía real solo mediante sonido, demostrando capacidad diagnóstica sin acreditar despliegue comercial ni ahorros económicos verificados.
@@ -140,6 +145,24 @@ Supongamos que adelantar una reparación cuesta 12.000 euros adicionales y permi
 La frontera pasa por 266,67 MWh entregados, redondeando a dos decimales. Se pueden perder unos 33,33 MWh antes de agotar el margen. Este cálculo usa energía perdida. Una restricción que se prolonga una quinta parte de las horas podría retirar una proporción muy distinta de la energía si coincide con los vientos más intensos. Tomaría cada intervalo de restricción y lo cruzaría con la producción estimada para esa misma ventana, incluso si al final la liquidación llega agrupada por mes.
 
 También puede cambiar el precio del MWh recuperado. Con una venta a precios horarios, una hora con mucha producción simultánea en parques cercanos podría valer poco para el vendedor. Si existe una compensación contractual, habría que verificar qué parte se habría cobrado igualmente de haber seguido parada la máquina. Solo la diferencia entre las dos liquidaciones entra en la decisión de pagar el desplazamiento urgente.
+
+## De la energía recuperada a la liquidación
+
+Enel describe un asistente virtual que apoya a operadores de parques eólicos cuando atienden situaciones complejas, como paradas. [Su informe de sostenibilidad de 2023, página 347](https://corporate.enel.it/content/dam/enel-corporate/sostenibilita/Enel_Sustainability_Report_2023.pdf#page=347) no publica cuántas órdenes cambiaron ni cuánta producción se recuperó. La diferencia entre energía disponible y energía liquidada requiere comprobar el parte y el contador.
+
+{{ include_html("snippets/analisis-de-empresas/europa/enel/umbral-operativo.html", anim_shell="on") }}
+
+Una turbina vuelve a producir solo después de que una persona revise el aviso, confirme la causa y autorice la maniobra. Aun así, la recuperación física no es automáticamente ingreso. La energía puede quedar limitada por el operador de red, por una orden de reducción o por condiciones del contrato. Por eso el siguiente control no es sumar la producción estimada al ahorro, sino reconciliarla con una medida comercial.
+
+El gráfico plantea 100 MWh que el operador considera recuperables tras una incidencia. En el primer caso, el contador registra 100 MWh entregados. En el segundo, entrega 80 y quedan 20 sin reconciliar. En el tercero solo se miden 50. La decisión cambia: investigar telemetría y orden de liquidación antes de asignar valor. Son cifras inventadas para explicar una conciliación, no resultados de Enel.
+
+El expediente de cada intervención debería unir alerta, diagnóstico, responsable, hora de aprobación, orden de trabajo, disponibilidad y lectura del contador. Si se aplica una reducción de red, también debe constar su duración. Un pronóstico de potencia no prueba energía producida. Una lectura de generación no prueba energía aceptada en liquidación. Ambas etapas usan MWh, pero representan momentos distintos del proceso.
+
+Para evaluar el asistente, compararía incidencias elegibles con casos históricos equivalentes y anotaría falsos avisos, acciones aceptadas, tiempo hasta recuperación y MWh medidos. La tasa de órdenes aceptadas necesita como denominador todas las recomendaciones revisadas, no solo aquellas que terminaron bien. El ingreso usaría la tarifa y reglas contractuales efectivas del intervalo, sin trasladar a Enel un precio mayorista que quizá no reciba.
+
+El error también tiene coste operativo. Reiniciar antes de descartar una avería puede dañar equipo o comprometer seguridad. Esperar demasiado puede perder una ventana de generación. La confirmación humana conserva valor cuando la recomendación identifica evidencia verificable y deja registro de la razón para actuar o no actuar. El sistema debe facilitar una decisión revisable, no borrar el criterio del operador.
+
+Si la energía recuperada no aparece en el contador o no se liquida, no debe presentarse como valor capturado. Si los MWh medidos coinciden con la orden y aumentan frente a una referencia comparable sin elevar incidentes, la tesis operativa gana apoyo. El informe de 2023 solo acredita la descripción del asistente. Esta cuenta hipotética precisa la evidencia que falta para conectar una intervención con energía e ingreso.
 
 ## El desplazamiento que compensa
 

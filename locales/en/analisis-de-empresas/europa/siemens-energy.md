@@ -4,7 +4,7 @@ seo_title: Omterra and Siemens Energy · AI during a power outage
 description: How to test the Orlando grid lab and when the order of repairs changes. Orders, revenue and margins at Siemens Energy in fiscal 2026.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -97,6 +97,24 @@ We can work out the break-even point without simulating the entire day. Putting 
 That changes how I would assess the forecast. Predicting thirty minutes for a job that takes forty preserves the preferred order in the example. Predicting forty-seven for a job that takes fifty misses by only three minutes and changes the decision. I would ask the team to identify cases close to the break-even point and show the operator a plausible range of durations. In those cases an extra check in the field could be worth more than another decimal place.
 
 The comparison makes sense only after applying actual safety constraints and service priorities. If an essential facility depends on one line, access remains closed or a job calls for specialist equipment, the set of feasible choices changes. A model that credits itself with savings from an option the operator could never have chosen overstates the result even if it predicts durations accurately.
+
+## An alert must leave an actionable window
+
+Siemens Energy said its Grid AI Lab would combine grid asset data with aerial and geospatial observations to prepare operators for extreme weather. The release reports no validated alerts or time gained in real events. [Siemens Energy, Grid AI Lab](https://www.omterra.com/content/omterra/global/en/home/press-releases/siemens-energy-opens-ai-lab-in-orlando-to-transform-grid-operations.html)
+
+{{ include_html("snippets/analisis-de-empresas/europa/siemens-energy/umbral-operativo.html", anim_shell="on") }}
+
+A weather alert can arrive early and still be operationally useless. An operator needs to know which asset is exposed, verify the observation, agree on an action and have a crew, switching move or reserve that can change service. Useful lead time is not the whole interval before the storm. It is the interval left after validation and preparation.
+
+The Orlando Grid AI Lab opening release says Siemens Energy will combine data from grid-connected assets with aerial and geospatial observations to develop and validate insights for planning, operations and resilience. It also refers to preparedness, response and recovery for extreme weather. That is the lab’s purpose and the data it intends to use. It does not publish tested forecasts, useful alerts, operator decisions or outages avoided. [Siemens Energy, Grid AI Lab opening](https://www.omterra.com/content/omterra/global/en/home/press-releases/siemens-energy-opens-ai-lab-in-orlando-to-transform-grid-operations.html).
+
+The chart separates the available window from a fixed hypothetical thirty minutes to confirm the asset and prepare an action. All three windows are illustrative. With twenty minutes, the alert arrives too late to complete that cycle. With forty, ten minutes remain after preparation. With sixty, thirty remain. The unit is minutes between alert and event, not lead time observed at the lab.
+
+The actual decision would depend on the infrastructure and local procedure. An operator might dispatch a crew, change an allowed setting or prioritize an inspection before rainfall. A recommendation that misses network topology, an active protection or a safety limit can increase exposure. The system should therefore show which sensor and observation support the alert, what uncertainty remains and which operator approved it. Switching authority would stay with the control room.
+
+To test the lab, I would record every forecast and the time it became available to the operator. I would then link it to the decision, preparation time, verified weather event and asset condition. Comparable events with and without an actionable recommendation would be evaluated. The denominator would include every alert, including false, late and unverified ones. One useful metric would be the share of confirmed alerts that leave more time than the chosen action requires.
+
+The thesis would advance if, by event and asset type, more confirmed alerts leave enough time to act and continuity improves without unnecessary switching. If the model produces more alerts but none arrives before the operational cutoff, the control room has more information and no demonstrated resilience gain. Opening the lab is evidence of research capacity. Its grid effect remains to be measured.
 
 ## The third alert comes from a meter
 

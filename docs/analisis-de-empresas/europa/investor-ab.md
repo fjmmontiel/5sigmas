@@ -4,7 +4,7 @@ seo_title: Investor AB · Cómo distinguir la gestión de la cartera del uso de 
 description: Matriz · Priorizar y supervisar · Participadas · Priorizar clientes en Piab y atender consultas en Sarnova
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: investor-ab-video.mp4
@@ -87,6 +87,20 @@ Sarnova presentó en noviembre de 2026 agentes activos en ventas, atención al c
 En atención al cliente, una llamada evitada puede significar que la consulta quedó resuelta por otro canal. También puede significar que el cliente abandonó el intento o volvió a escribir más tarde. Para conocer el resultado conviene vincular los contactos de una misma consulta durante una ventana definida. Una respuesta rápida puede requerir una revisión posterior. El tiempo del agente, la espera del cliente y el plazo hasta la resolución son medidas diferentes. La satisfacción declarada necesita una tasa de respuesta y una composición comparable de usuarios para interpretar cambios.
 
 La atención sanitaria puede involucrar información sensible. Una evaluación empresarial debe delimitar qué consultas administrativas son elegibles y cómo se trasladan las excepciones a personal autorizado. La revisión de costes puede utilizar datos agregados y conservar los controles aplicables de privacidad. El objetivo aquí es medir la atención y su coste, sin prescribir decisiones clínicas. Si un caso requiere intervención humana, el tiempo de esa intervención pertenece al coste completo del servicio. Una reducción de llamadas acompañada de más correos o derivaciones puede desplazar carga entre equipos.
+
+## La decisión vive en la participada
+
+La presentación de [Sarnova para su actualización de capital de 2026](https://www.investorab.com/sites/investorab/files/2026-11/sarnova--cmu-2026.pdf#page=11) sitúa agentes en ventas, atención al cliente, voz, correo y tesorería. También afirma menos llamadas, mayor rapidez y satisfacción, sin una línea base ni denominadores. Sarnova pertenece a Patricia Industries dentro de Investor AB. La matriz supervisa la cartera, mientras la decisión diaria y el coste del flujo se registran en cada participada.
+
+{{ include_html("snippets/analisis-de-empresas/europa/investor-ab/umbral-operativo.html", anim_shell="on") }}
+
+Un agente que prepara una respuesta comercial y otro que atiende una consulta de material médico pueden reducir trabajo en tareas distintas. No conviene sumar sus salidas como una única métrica de Investor AB. En Piab, ventas decide qué leads priorizar y si el contexto del cliente justifica una visita. En Sarnova, el servicio debe decidir si la información disponible basta o si hace falta una persona experta. La supervisión del holding debería pedir evidencia comparable, no asumir que una iniciativa entregada equivale a impacto.
+
+El gráfico es una hipótesis operativa para Sarnova, no un resultado observado. Mide minutos combinados de agente y persona por consulta resuelta correctamente cuando cambia el riesgo de la pregunta. Una consulta rutinaria con respuesta aprobada puede cerrarse con un coste menor. Una pregunta sobre uso o seguridad de un producto exige escalar a una persona aunque el agente encuentre un texto parecido. Si la respuesta automática es incorrecta, el coste incluye detectar, corregir y documentar el error. La decisión debe seguir el coste total por resolución correcta, no la cantidad de agentes ni el volumen bruto de consultas.
+
+Para validar la declaración corporativa hacen falta consultas elegibles, resolución en primer contacto, escalados, correcciones, tiempo humano, coste de plataforma y satisfacción, con denominador y periodo. Menos llamadas podría significar autoservicio eficaz o clientes que no consiguieron respuesta. En Piab se necesitarían leads puntuados, aceptados por ventas, contactados y convertidos, comparados con el método anterior. Ninguna de esas medidas debe trasladarse automáticamente al holding.
+
+La ampliación debe decidirse donde ocurre el flujo. Si Sarnova conserva exactitud y reduce el coste por resolución correcta sin empeorar escalados, puede ampliar respuestas rutinarias. Si una consulta sensible se responde sin revisión, el ahorro aparente no compensa el riesgo. Investor AB puede pedir trazabilidad mínima a cada participada y separar resultados operativos de la rentabilidad consolidada. El dato que cambiaría la conclusión sería una comparación de consultas equivalentes, con calidad, coste completo y periodo publicados.
 
 ## Una prueba económica para ordenar oportunidades
 

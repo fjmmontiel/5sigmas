@@ -4,7 +4,7 @@ seo_title: BP and PlantPulse · When a warning prevents downtime
 description: What BP’s AI looks for in equipment histories and how to distinguish upstream plant reliability from hours of downtime actually avoided.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -104,9 +104,32 @@ The list of warnings tells only part of the story. Examine unplanned interruptio
 
 {{ include_html("snippets/analisis-de-empresas/europa/bp/balance.html", anim_shell="on") }}
 
+## The alert must advance a work order
+
+BP describes PlantPulse as an assistant that reviews equipment histories and can flag repeated underperformance and maintenance gaps. The company presents less downtime as a possibility, without publishing advanced work orders or failures avoided. [BP, AI in the Gulf of America](https://www.bp.com/en-US/press-and-publications/us-featured-stories/how-ai-helps-unlock-value-in-the-gulf-of-america)
+
+{{ include_html("snippets/analisis-de-empresas/europa/bp/umbral-operativo.html", anim_shell="on") }}
+
+A low-performance alert can help prevent a failure only if it arrives in time to change a maintenance decision. The team must identify the right asset, review its history and check whether an order already exists for the same issue. If the order predates the alert, PlantPulse may have summarized information, but it did not discover the problem or advance the intervention.
+
+BP says PlantPulse analyzes years of maintenance records and equipment history. It can flag equipment that repeatedly underperforms and highlight gaps in maintenance plans. BP presents reduced downtime and costs as potential benefits. It publishes no covered assets, alerts issued, changed interventions, duplicate work orders or outages avoided. [BP, AI in the Gulf of America](https://www.bp.com/en-US/press-and-publications/us-featured-stories/how-ai-helps-unlock-value-in-the-gulf-of-america).
+
+The chart separates the time a warning appears from the time a person validates and approves a work order. It assumes a 24-hour reference delay and compares two teaching scenarios that reduce the delay to twelve or six hours. The hours are hypothetical. They are not BP results and do not claim that the assistant reduces delay. The point is to show when an alert can still change the planner’s window.
+
+The record should preserve two clocks: from system alert to technician review, and from review to approved work order. The first can reflect a notification queue. The second includes safety checks, parts, access and permits. Reporting only the time to generate an alert credits the model with speed that may not change offshore operations.
+
+For every alert, I would link the asset, the historical period that triggered it, the latest existing order, the specialist’s decision, the inspection and the finding. I would classify whether the alert advanced an action, confirmed work already planned, was dismissed or remained unverified. I would also review comparable equipment that failed without an alert. Confirmed alerts per hundred reviewed and hours to an order are separate measures, both needed to establish usefulness.
+
+The cost of being wrong includes dispatching a crew for an unconfirmed signal, consuming a crane window or displacing another critical task. Missing a genuine warning can cause downtime, but assigning it the full value of an avoided failure without knowing the probability would overstate the benefit. The thesis would strengthen if review and approval move earlier, inspection confirms the problem and the order changes from the original plan. If only time to read the alert falls, BP has improved search. Reliability remains unproven.
+
 ## Two work orders competing for one slot
 
 Assessing the profitability of advancing a task requires separating direct repair expenses from opportunity cost across scarce offshore resources. Suppose the platform crew holds a twelve-hour window with crane support and specialist technicians just before ending Wednesday's planned shutdown. Bringing forward a preventive component swap consumes that tight window and occupies limited offshore bed capacity. Whenever another fault emerges simultaneously, opportunity cost arises directly from deferred hydrocarbon output and extra marine vessel mobilization required after pushing the competing repair into a later campaign.
+
+<figure>
+  <img src="/assets/images/bp/contexto.jpg" width="1682" height="1260" loading="lazy" decoding="async" alt="Cranes on the deck of the Thunder Horse semi-submersible platform in the Gulf of Mexico">
+  <figcaption>Thunder Horse in the Gulf of Mexico. To make use of an offshore shutdown, the crew needs the part on deck before the maintenance window closes. The two work orders are a hypothetical example.<br><small><a href="https://commons.wikimedia.org/wiki/File:Thunder_Horse_Semisub.jpg">Andyminicooper · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Before putting a value on that choice I would establish which jobs actually allow discretion. The [UK HSE’s offshore guidance](https://www.hse.gov.uk/offshore/topics.htm) provides an external reference for questions about integrity and management of work. It helps test the assumptions in this comparison. BP’s examples from the Gulf of Mexico have their own operating context and require evidence from each facility.
 
