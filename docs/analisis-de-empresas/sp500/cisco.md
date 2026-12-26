@@ -4,7 +4,7 @@ seo_title: Cisco · Cómo aplica la IA
 description: "Cómo usa Cisco la IA para revisar oportunidades de venta y decidir qué incidencias puede resolver el equipo y cuáles debe escalar."
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: cisco-video.mp4
@@ -103,6 +103,20 @@ En el traspaso a ingeniería, una ficha breve puede ser más útil que una conve
 Un caso de soporte puede atravesar varios canales antes de cerrarse. Si el primer intento ocurre dentro del producto y el segundo por teléfono, ambos deben vincularse para medir el recorrido completo. La identificación puede ser difícil cuando cambia el usuario que contacta con soporte. Una muestra revisada manualmente ayudaría a estimar cuántos contactos se pierden al unir registros. El objetivo es que el cambio de canal no parezca una resolución adicional.
 
 La documentación contextual tiene valor propio. Puede indicar al usuario qué información reunir y qué pasos habituales comprobar antes de pedir ayuda. Un ensayo que retire simultáneamente la documentación y el modelo no identificaría la aportación del modelo. Una comparación más informativa mantendría la guía y el mecanismo de escalado en ambos grupos y variaría la asistencia generativa. Así se podría observar si mejora la comprensión o introduce trabajo adicional de comprobación.
+
+## El permiso marca el límite del agente
+
+Cisco presentó MyAgent como asistente interno proactivo y seguro para una población anunciada de 90.000 empleados. Su [descripción de MyAgent](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/an-ai-super-agent-for-90-000-employees-cisco-doing-it.html) cuenta una evolución desde Circuit, pero no publica uso activo, tareas terminadas ni errores. El alcance disponible no demuestra que el agente pueda ejecutar cada flujo. La decisión central es qué puede leer, qué puede preparar y qué acción requiere permiso explícito de una persona.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/cisco/umbral-operativo.html", anim_shell="on") }}
+
+Una petición puede pedir una política interna, un borrador de respuesta o una actualización en un sistema. En una consulta de solo lectura, MyAgent recupera una fuente aprobada y señala el documento. Para preparar una modificación, debe mostrar el cambio y el sistema objetivo. Antes de guardar, enviar o abrir un caso, verifica permisos y pide autorización según el flujo. Si se retira un permiso, el agente deja de actuar y conserva la solicitud para derivación. Una respuesta fluida no sustituye autorización ni control de acceso.
+
+El gráfico es hipotético y compara minutos por tarea para preparar una salida y completar el control humano. Los estados son permisos distintos, no tasas de Cisco. Una consulta informativa necesita recuperación y comprobación de fuente. Un borrador interno añade revisión del dueño del contenido. Una acción con efecto fuera del espacio personal requiere autorización adicional y puede ser rechazada si el permiso falta. El ejemplo muestra por qué sumar tareas disponibles no equivale a automatización segura: la revisión y el escalado forman parte del tiempo total.
+
+Para evaluar MyAgent, Cisco necesitaría población habilitada, usuarios activos, tareas solicitadas, completadas, rechazadas y escaladas, además de tiempo ahorrado neto y errores por tipo de permiso. Los 90.000 empleados no son un denominador de uso. BridgeIT, MyAgent y soporte deben medirse por separado, con revisiones humanas, correcciones, datos expuestos y coste de integración. Una tarea preparada pero nunca aprobada no debe contarse como acción completada.
+
+El criterio de avance debería limitar cada agente a permisos mínimos y registrar identidad, fuente, propuesta y aprobador. Si la persona revoca el permiso, el flujo se detiene inmediatamente. Si la acción produce un cambio externo, debe existir una confirmación humana rastreable. La tesis cambiaría con datos que mostraran más tareas resueltas dentro de esos controles, menos tiempo neto y sin aumento de errores o exposición. Hasta entonces, el despliegue anunciado demuestra alcance potencial, no productividad ni seguridad operativa medida.
 
 ## Cuándo empieza el trabajo de soporte
 

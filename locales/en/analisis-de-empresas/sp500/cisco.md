@@ -5,7 +5,7 @@ description: "How Cisco uses AI to review its sales pipeline and decide which su
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -86,6 +86,20 @@ For an engineering handoff, a short record may be more useful than a full conver
 A support case can cross several channels before closure. If the first attempt occurs in the product and the second by phone, both need linking to measure the whole journey. Identification can be difficult when the person contacting support changes. A manually reviewed sample could estimate how many contacts are lost when records are joined. The goal is to prevent a channel change from appearing as an additional resolution.
 
 Contextual documentation has value of its own. It can tell a user what information to collect and which routine checks to make before requesting help. A trial removing both documentation and the model would not identify the model’s contribution. A more informative comparison would retain guidance and escalation in both groups and vary generative assistance. It could show whether understanding improves or extra checking work appears.
+
+## Permission sets the agent’s boundary
+
+Cisco presented MyAgent as a proactive, secure internal agent for an announced population of 90,000 employees. Its [MyAgent account](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/an-ai-super-agent-for-90-000-employees-cisco-doing-it.html) describes an evolution from Circuit but reports no active use, completed tasks or errors. Available reach does not show that the agent can execute every workflow. The core decision is what it may read, what it may prepare and which action needs explicit human permission.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/cisco/umbral-operativo.html", anim_shell="on") }}
+
+A request may ask for an internal policy, a response draft or a system update. For a read-only query, MyAgent retrieves an approved source and identifies the document. To prepare a change, it should show the proposed edit and target system. Before saving, sending or opening a case, it checks permissions and asks for authorization under the workflow. If permission is withdrawn, the agent stops acting and keeps the request for handoff. A fluent response does not replace authorization or access control.
+
+The chart is hypothetical and compares minutes per task to prepare an output and complete human control. The states are different permissions, not Cisco rates. An information query needs retrieval and source checking. An internal draft adds review by the content owner. An action with effects outside a personal workspace needs extra authorization and may be rejected if permission is missing. The example shows why available tasks do not equal safe automation: review and escalation are part of total time.
+
+To evaluate MyAgent, Cisco would need enabled population, active users, requested, completed, rejected and escalated tasks, plus net time saved and errors by permission type. The 90,000 employees are not a usage denominator. BridgeIT, MyAgent and support should be measured separately, with human reviews, corrections, data exposure and integration cost. A prepared task that is never approved should not count as a completed action.
+
+Progress should require least-privilege access and a record of identity, source, proposal and approver. If a person revokes permission, the workflow stops immediately. If an action changes an external system, a traceable human confirmation must exist. Evidence that could change the thesis would show more tasks resolved within these controls, lower net time and no increase in errors or exposure. Until then, the announced rollout establishes potential reach, not measured productivity or operational safety.
 
 ## When support work begins
 

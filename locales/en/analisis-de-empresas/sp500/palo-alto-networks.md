@@ -5,7 +5,7 @@ description: Assisting a customer support agent · Giving the internal help desk
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -76,6 +76,24 @@ Tracking should distinguish duplicate alerts from separate incidents. Shared deg
 Coverage also changes during rollout. An office with managed devices may provide signals missing from a home connection or an uninstrumented application. An absence of alerts there does not establish an absence of problems. The share of observable devices and periods of missing data should be reported. If coverage expands during a test, detected incidents may rise even when experience stays constant. Comparing cohorts with stable coverage helps separate these effects.
 
 An expansion decision should consider the cost of investigating signals that are ultimately dismissed. If each alert takes five technician minutes, a hundred irrelevant alerts consume over eight hours. This illustrative calculation translates noise into support capacity. A stricter threshold may reduce the burden while missing relevant incidents. The choice depends on the harm from an omission and time available for investigation. Recording both error types allows the threshold to be reviewed when working conditions change.
+
+## The recommendation stops before the change
+
+Palo Alto Networks reported about 85% assistant use in NetSec cases and roughly 50% lower MTTR against baseline. The presentation does not detail cohorts, severity or reopenings. [Palo Alto Networks, Q2 FY2025 presentation](https://investors.paloaltonetworks.com/static-files/1aec3588-68f8-4ca3-b167-740453d1e11d#page=18)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/umbral-operativo.html", anim_shell="on") }}
+
+A security alert can suggest containment without justifying an immediate network change. The analyst must check the asset’s scope, confirm that the activity is still present and review whether the proposed rule could cut off legitimate traffic. The recommendation organizes the next step. The accountable person decides whether evidence is strong enough to open a change request. The chart stops before configuration is applied.
+
+In its fiscal second-quarter 2025 earnings presentation, Palo Alto Networks reported about 85% assistant usage in NetSec cases and an approximately 50% reduction in mean time to resolution against its baseline. The same slide separated this case from the coding copilot and employee support desk. It does not explain severity, sample size, duration or reopened cases. [Palo Alto Networks, Q2 FY2025 presentation, p. 18](https://investors.paloaltonetworks.com/static-files/1aec3588-68f8-4ca3-b167-740453d1e11d#page=18).
+
+To show what it means for a suggestion to reach a decision, the chart uses one hundred cases with a NetSec recommendation. In a straightforward flow, the specialist confirms six of eight suggestions. In a broader case, they confirm nine of fourteen. With ambiguous evidence, they confirm only ten of twenty. All counts are hypothetical. A recommendation is not execution, and confirmation does not show that a change was applied or the incident resolved.
+
+The record should retain the case ID, original signal, affected asset, rule version, evidence checked and human verification outcome. If the alert has disappeared before review, log it as not reproduced, not confirmed. If a proposed segmentation rule could disconnect users, the analyst checks dependencies and communicates risk to the change owner. The sequence pauses for approval. No network action is inferred from this example.
+
+To assess quality, I would measure confirmed recommendations per hundred eligible cases and false alerts as a share of all reviewed recommendations. To assess speed, I would separately measure time from case opening to confirmation and from approval to resolution. Incident severity, affected assets, reopenings and analyst hours should be comparable with the prior process. The 85% usage figure describes adoption coverage, not accuracy.
+
+A false positive can consume time and trigger an unnecessary change window. An ignored valid alert can prolong exposure. The thesis would strengthen if assistance increases useful confirmations per analyst hour without worsening reopenings or false declines. If it only speeds preparation of a proposal the specialist must rebuild, the aggregate MTTR improvement needs another explanation. An expansion decision requires the full route, including authorized execution and case closure.
 
 ## One outage, three users and two reports
 

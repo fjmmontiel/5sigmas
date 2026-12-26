@@ -4,7 +4,7 @@ seo_title: CrowdStrike · Priorizar avisos y revisar cambios internos
 description: Revisar los casos que requieren atención · Revisar cambios en aplicaciones propias
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: crowdstrike-video.mp4
@@ -79,6 +79,24 @@ La intervención del analista puede adoptar varias formas. Puede aceptar una pro
 Una segunda revisión de una muestra permite examinar errores que nunca llegaron a una reclamación del cliente. El responsable puede seleccionar casos por tipo y gravedad, mantener la selección estable entre periodos y comparar contra una revisión independiente del primer evaluador. Si la muestra sobrerrepresenta casos difíciles, los resultados deben publicarse por grupo o ponderarse según su presencia real. De lo contrario, la cifra agregada puede cambiar simplemente porque cambió la composición de la cola.
 
 La revisión necesita tiempo reservado. Si el turno está saturado, el analista puede dedicar menos atención a comprobar una propuesta que parece rutinaria. En ese caso aumenta la aceptación y quizá disminuye la duración registrada. Ninguna de las dos variaciones demuestra que la calidad se mantenga. Una muestra revisada después por otra persona permite comprobar si los cierres siguen cumpliendo el criterio acordado. El coste de esa muestra forma parte del programa de evaluación y debe aparecer en el presupuesto cuando se calcule el beneficio neto de la asistencia.
+
+## De la prioridad a la autorización
+
+CrowdStrike anunció Charlotte AI Agentic Response para investigar detecciones y orientar siguientes pasos dentro de guardrails definidos por especialistas. [El comunicado corporativo de abril de 2025](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unleashes-new-agentic-outcome-driven-ai-innovations/) describe la oferta, pero no publica cuántas acciones ejecuta cada cliente ni con qué autorización. Priorizar una detección no es lo mismo que iniciar una respuesta.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/crowdstrike/umbral-operativo.html", anim_shell="on") }}
+
+El analista recibe una cola ordenada por riesgo. La investigación puede reunir evidencia, enlazar activos y sugerir pasos, pero una acción sensible debe respetar permisos del cliente y requerir autorización cuando el flujo lo exige. Cerrar una alerta falsa, aislar un equipo y bloquear una cuenta tienen consecuencias diferentes. El sistema debe registrar qué propuso, quién aprobó y qué ocurrió.
+
+El ejemplo considera 100 detecciones priorizadas y cambia cuántas pasan a investigación autorizada. En el primer estado se aprueban 90 y se puede automatizar esa categoría de bajo riesgo con auditoría. En el segundo pasan 60, así que el equipo revisa el criterio de priorización. En el tercero solo 20 reciben autorización, por lo que no se debe automatizar la acción para el resto. Son supuestos, no datos de CrowdStrike.
+
+El paso de clasificación a investigación necesita un registro que incluya señal original, entidades asociadas, preguntas del agente, evidencia recuperada, nivel de confianza y persona que autoriza. Si la investigación encuentra una cuenta privilegiada o un host crítico, el flujo puede escalar aunque el puntaje sea bajo. Las reglas de autorización deben depender del impacto y los permisos configurados por cada organización.
+
+Para evaluar el producto, mediría detecciones elegibles, investigaciones iniciadas, aprobaciones, acciones completadas, reversiones y falsos negativos. El denominador no puede ser solo los casos que el sistema decidió investigar. Un cierre correcto se confirmaría con auditoría posterior y ventana estable, separando velocidad de investigación de contención y remediación.
+
+La economía compara horas de analista liberadas con coste de revisión, licencias y riesgo esperado de una respuesta incorrecta. Automatizar una investigación de bajo impacto puede ser rentable. Ejecutar una acción irreversible sin aprobación puede superar ese ahorro. Si el nivel de autorización cambia, el número de casos cerrados automáticamente también cambia y debe reportarse por política.
+
+CrowdStrike confirma las capacidades y guardrails que anuncia, no su resultado universal. Si más investigaciones autorizadas conservan calidad y reducen tiempos sin elevar reversión o daño, el cliente puede ampliar esa categoría. Si aumentan errores graves o falta evidencia auditable, debe exigir aprobación humana. Los números hipotéticos hacen visible en qué paso cambia la autonomía.
 
 ## Qué ocurre con los casos en que nadie discrepa
 

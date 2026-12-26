@@ -5,7 +5,7 @@ description: Review logistics decisions at General Mills · Classify food servic
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -86,6 +86,20 @@ The 400 items in the graphic are recommendations reviewed per day. The rate abov
 Model confidence in name matches needs separate interpretation. A high score can help select automation candidates, but its usefulness depends on calibration against correct matches. The case reports a confidence threshold and the initial share reaching it. Evaluating precision would require a labelled sample and the number of incorrect accepted matches. For similar products, pack size or purchasing unit may be decisive for financial analysis.
 
 The 99% automatic classification figure and 99% confidence do not share a denominator. The first describes elements classified automatically. The second is a score in the name-linking step, reached in 30% of initial matches. The source also mentions automating matches above the threshold. Follow records through each stage to establish how many finish with a verified category and link. Multiplying the percentages without that traceability would be unsupported.
+
+## A useful route must fit actual capacity
+
+Palantir’s General Mills study describes ELF as combining network constraints, capacity and cost to propose changes. The [impact presentation](https://www.palantir.com/assets/xrfr7uokpv1b/1aLBn65y83vdytjpXJKZcO/16989b788b34cb677f6d763d56a72349/Building_an_Intelligent_AI-Driven_Supply_Chain_at_General_Mills_-_AIPCon_March_-24_Impact_Study.pdf) reports more than 70% of recommendations accepted with human review and attributes about $40,000 per day in savings. It publishes no baseline, counterfactual or savings breakdown. Accepting a proposal is not enough if it breaches capacity.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palantir/umbral-operativo.html", anim_shell="on") }}
+
+An order proposes moving product between facilities and customers. ELF can recalculate a recommendation when capacity constraints change, but the proposal must show which demand it covers and which route is affected. The planner checks daily load, transport and commitments. They can accept the change, edit quantities or reject it if it displaces another priority delivery. The record needs to preserve capacity as it stood at decision time so a later comparison does not rely on a retroactively updated figure.
+
+The chart is hypothetical and compares pallets per day on a proposed route with available capacity in three states. It does not reproduce Palantir’s reported savings or a General Mills result. If the load fits with margin, the person can accept the recommendation. If it reaches the limit, they should check shifts, trucks and variability margin. If the proposal exceeds capacity, the planner reduces the order or rejects the route. The relevant outcome is a feasible decision and its service effect, not raw suggested volume.
+
+A value test needs eligible orders, proposals, acceptances, edits, rejections, complete deliveries and actual network cost. Savings should be compared with the previous plan over the same period while controlling price, mix and demand changes. The 70% acceptance rate does not say how many recommendations were unchanged, what “accept” meant or whether delivery succeeded. It also does not separate algorithm savings from negotiation and human review.
+
+Expansion should restrict recommendations to verified constraints and require an explanation for each material change. If transport capacity is missing, optimize again or route to planning. If a proposal is rejected, retain the reason for review without counting it as realized savings. Evidence that could change the case is a series comparing cost and service against the baseline plan, by order, after human edits and implementation costs. A reported daily saving merits validation, not automatic extrapolation.
 
 ## From cases to Palantir’s accounts
 

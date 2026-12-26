@@ -4,7 +4,7 @@ seo_title: Lam Research · Diagnóstico de flota y mantenimiento de precisión
 description: Diagnóstico predictivo con EI-DA easy · Intervención física con Dextro
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: lam-research-video.mp4
@@ -99,6 +99,22 @@ La calidad al primer intento es especialmente importante cuando una intervenció
 El dato de 23 % procede de una fase de aumento de producción. En ese periodo pueden cambiar simultáneamente carga, formación y estabilidad del proceso. La publicación presenta la mejora como resultado del despliegue combinado. Para trasladarla a una fábrica madura haría falta una referencia comparable y una definición estable de disponibilidad. La cifra ilustra un caso comunicado por Lam, con incertidumbre sobre su magnitud en otras condiciones.
 
 La aceptación de una cámara después del trabajo merece una medición independiente. El equipo puede completar una intervención rápidamente y requerir después una nueva revisión. Conviene seguir el equipo durante una ventana comparable de producción y registrar el motivo de cualquier repetición. Si el seguimiento termina al devolver la cámara, la medición favorecerá intervenciones que desplazan trabajo al siguiente turno. El criterio debe reflejar las prácticas de aceptación de la fábrica.
+
+## Diagnóstico y ejecución física por separado
+
+Lam separa dos herramientas que pueden apoyar momentos distintos: EI-DA easy visualiza salud de flota y se pilotó para probar si reduce diagnóstico y recambios innecesarios. [El informe de impacto 2025, página 19](https://www.lamresearch.com/content/dam/lamresearch/2026/05/Lam-Research-2025-Global-Impact-Report.pdf#page=19) no publica resultados. Dextro, descrito aparte por Lam, ejecuta tareas físicas de mantenimiento. No se afirma que EI-DA envíe órdenes al robot.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/lam-research/umbral-operativo.html", anim_shell="on") }}
+
+EI-DA entrega al ingeniero gráficos de salud y señales de cambio. El especialista interpreta la tendencia, decide si investigar y confirma si una pieza necesita reemplazo. El piloto no demuestra que esas señales activen una máquina. Dextro pertenece a otro paso: un técnico prepara una intervención y el cobot ejecuta tareas concretas de mantenimiento en colaboración con personas.
+
+La visualización toma un lote hipotético de 100 tareas físicas planificadas para Dextro. En el primer estado el cobot completa 90 y el técnico resuelve 10. En el segundo completa 70 y 30 requieren intervención humana. En el tercero solo completa 40, así que hay que limitarlo a tareas compatibles y revisar causas de detención. No son resultados publicados de Lam.
+
+Mantener los dos perímetros separados evita atribuir al análisis de flota una tarea que ejecutó un robot. Para EI-DA se medirían alertas revisadas, recambios confirmados como innecesarios y tiempo de diagnóstico. Para Dextro se registrarían tareas elegibles, completadas, fallidas, tiempo humano, repetibilidad y seguridad. Solo un estudio que conecte ambos sistemas con un identificador común podría probar una cadena integrada.
+
+Una comparación económica para Dextro incluiría duración del paro, coste de técnico, consumibles, instalación, formación y soporte. En EI-DA incluiría licencias, ingeniería de datos y tiempo de análisis. El piloto solo tenía objetivo de probar capacidades, por lo que ninguna cifra hipotética del gráfico debe leerse como ahorro o disponibilidad real.
+
+La puerta de decisión para ampliar Dextro sería que complete tareas aprobadas con precisión y seguridad equivalentes o superiores, sin aumentar retrabajo ni tiempo total de parada. Para EI-DA sería demostrar que una recomendación cambia una decisión de recambio con evidencia. Lam no publica esas pruebas cuantitativas. El ejemplo deja claro qué tarea llega al cobot y dónde conserva la decisión el ingeniero.
 
 ## De la fábrica a las cuentas de Lam
 

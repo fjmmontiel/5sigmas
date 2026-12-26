@@ -5,7 +5,7 @@ description: Identify possible test escapes · Forecast yield during manufacturi
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -44,6 +44,22 @@ To assess a model, the starting acceptance policy needs to be retained. If the p
 In practice, the cost of a failure depends on when it is discovered. A return may require replacing a component, investigating the cause and reviewing other units from the same lot. The cost of discarding a good part arises earlier and may affect line yield. Each product has a different mix of these costs. A financial assessment needs estimates from quality and operations owners over a defined period.
 
 The study addresses a quality question with few observed events. A category with two returns may look well covered if both are identified, yet uncertainty about the next lot can remain considerable. Historical frequency also cannot establish future frequency when the product mix changes. A commercial decision needs the plausible range of outcomes and the cost of reviewing flagged cases. A later pilot should retain results for all examined parts, including those still in service without a known return.
+
+## Before shipment or after return
+
+A TI and UT Dallas study analysed measurements from more than 24,000 devices, 19 wafers and two test insertions to separate parts later known as customer returns. [The original technical paper, pages 4 and 5](https://personal.utdallas.edu/~gxm112130/papers/techcon22.pdf#page=4) uses already identified returns and synthetic samples to evaluate clusters. A signal learned after a return cannot be treated as if it were available beforehand.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/umbral-operativo.html", anim_shell="on") }}
+
+The manufacturing decision happens before each device ships. If a measurement collected during production testing anticipates a failure mode, the team can add inspection or change an acceptance rule. A signal that appears only in return analysis can explain the cause, but cannot prevent that part from leaving the factory.
+
+The chart does not reproduce TI’s dataset. It illustrates 100 hypothetical records with signals available before shipment and evidence added after a return. In the first state, eight early signals justify reviewing the part. In the second, there are five. In the third, only two remain, so the model would need to identify an additional measurement available within the existing test.
+
+The paper analysed only three fault IDs with 6, 6 and 4 known returns. ADASYN adds synthetic points to test the method, not newly observed customers. Leave-one-out holds out each return once during evaluation, but it does not replace a future independent lot. These limits matter because a false reject loses yield while an escaped failure brings warranty cost and reputational risk.
+
+A prospective test would freeze the acceptance policy and separate training and evaluation lots by date. Each unit would record test result, alert, decision, reject, later return, failure mode and cost. It would measure false rejects and escaped failures across all eligible parts, with intervals by product and fault ID.
+
+The useful measure is not how many patterns the algorithm finds, but how many future returns it detects in time without raising total cost. If pre-shipment signals do not retain precision in another lot, the tool supports root-cause analysis rather than acceptance changes. If it detects real failures in later data and reduces escapes without harming yield, controlled adoption may be justified. The study publishes retrospective exploration, not that operating result.
 
 ## What the testing study found
 

@@ -5,7 +5,7 @@ description: "How Intel detects defects during wafer thinning and prepares a fai
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -62,6 +62,24 @@ The process owner should establish when an alarm requires review and when it may
 For FMEA, the useful result is an analysis the engineer can defend. A candidate may suggest a failure mode without establishing causality. Severity, frequency and detectability require data and equipment-owner judgement. Priorities should be revisited when configuration changes or a component is replaced. Recording sources behind each conclusion helps prevent a textual match from becoming an expensive action. The tool may reduce initial search while the technical team retains responsibility for confirming causes.
 
 Traceability makes two apparently similar decisions comparable. In the first, the model warns of an anomaly and review confirms a recoverable defect. In the second, a similar alert is dismissed because the image was degraded. If both are counted as handled alerts, the dashboard hides the difference. A useful classification separates confirmed, dismissed and pending alerts. Adding review time and piece outcome assigns a cost to each route. Pieces without alerts should also be studied so evaluation is not limited to what the system already found.
+
+## Zoom in and verify the signal
+
+Intel IT says IWVI analyzes wafer images during thinning and can alarm or stop the tool. In a PoC it detected up to 50% of issues before offline inspection, without publishing a false-alert matrix. [Intel IT, inline inspection](https://www.intel.com/content/www/us/en/it-management/intel-it-best-practices/smart-mfg-computer-vision-ai-inspection.html)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/intel/umbral-operativo.html", anim_shell="on") }}
+
+A mark on a newly thinned wafer may be a real defect, a speck visible in the image or a reflection caused by lighting. When a camera flags the area, the technician needs to enlarge the evidence and check it against the process before stopping a tool or sending the wafer for rework. The cost of waiting for offline inspection can also grow if damage reaches later stages.
+
+Intel IT describes IWVI as inline inspection during wafer thinning. High-resolution cameras take several images per second and an edge machine-learning model analyzes them. When it detects a defect, the solution can sound an alarm or stop the tool. The proof of concept detected up to 50% of wafer-thinning issues earlier than offline inspection. This describes earlier detection in a PoC, not a 50% reduction in defects, scrap or cost. [Intel IT, computer vision and AI for inline inspection](https://www.intel.com/content/www/us/en/it-management/intel-it-best-practices/smart-mfg-computer-vision-ai-inspection.html).
+
+The chart separates confirmed issues from false alarms across one hundred wafer intervals. Under a strict setting, review confirms four issues and dismisses one signal. A middle setting confirms eight and dismisses three. A more sensitive setting finds ten issues but generates eight signals the technician cannot confirm. These are hypothetical scenarios to show the trade-off between detection and review load. They are not Intel results or the PoC confusion matrix.
+
+The automated task is watching images during the process and highlighting a region that deserves attention. The model should not decide on its own whether a pattern is acceptable across every product family. A technician can compare the marked area with the rest of the wafer, check the lot and tool condition, and record why the signal is confirmed or dismissed. If the image is insufficient, an alternative inspection prevents uncertainty from becoming an unjustified stop.
+
+A factory validation would take consecutive lots, retain images and flags, and ask independent reviewers to classify the condition with access to the later physical result. The denominator would include every inspected wafer, not alerts alone. The team would count defects confirmed before offline metrology, false alarms per hundred wafers, stops, rework and escaped defects. Results should be separated by tool, defect type and model version.
+
+The cost of a false alarm includes tool downtime and engineering review. A missed defect can require lot segregation, repeated work or wafer loss later. The thesis would strengthen if earlier detection reduces downstream damage without increasing unproductive stops. If flags rise but final wafer disposition does not change, the alert improves observability while economic quality remains unproven.
 
 ## Where economic value appears
 

@@ -4,7 +4,7 @@ seo_title: Palo Alto Networks · Resolver un caso y detectar cuándo empieza el 
 description: Asistir al agente de soporte de clientes · Dar a la mesa interna una señal útil
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: palo-alto-networks-video.mp4
@@ -93,6 +93,24 @@ El diseño del seguimiento debería distinguir alertas duplicadas de incidentes 
 La cobertura también cambia con el despliegue. Una oficina con dispositivos gestionados puede aportar señales que faltan en una conexión doméstica o en una aplicación no instrumentada. La ausencia de alertas en ese entorno no demuestra ausencia de problemas. Conviene publicar la proporción de dispositivos observables y las ventanas en que faltaron datos. Si la cobertura crece durante el periodo de prueba, el número de incidencias detectadas puede aumentar aunque la experiencia permanezca igual. Una comparación por cohortes con cobertura estable ayuda a separar ambos efectos.
 
 Una decisión de ampliación debería considerar el coste de investigar señales que finalmente se descartan. Si cada alerta requiere cinco minutos de un técnico, cien alertas irrelevantes consumen más de ocho horas. El cálculo es ilustrativo y permite traducir ruido a capacidad de soporte. Un umbral más estricto puede reducir esa carga y dejar pasar incidentes relevantes. La elección depende del daño asociado a una omisión y del tiempo disponible para investigar. Registrar ambos tipos de error permite revisar el umbral cuando cambian las condiciones de trabajo.
+
+## La recomendación se detiene antes del cambio
+
+Palo Alto Networks comunicó cerca de 85 % de uso del asistente en casos NetSec y aproximadamente 50 % menos MTTR frente a baseline. La presentación no detalla cohortes, gravedad ni reaperturas. [Palo Alto Networks, presentación Q2 FY2025](https://investors.paloaltonetworks.com/static-files/1aec3588-68f8-4ca3-b167-740453d1e11d#page=18)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/umbral-operativo.html", anim_shell="on") }}
+
+Un aviso de seguridad puede sugerir una contención y aun así no justificar un cambio inmediato de red. El analista debe comprobar el alcance del activo, confirmar que la actividad sigue presente y revisar si la regla propuesta puede cortar tráfico legítimo. La recomendación organiza el siguiente paso. La persona responsable decide si la evidencia alcanza para abrir una solicitud de cambio. El gráfico termina antes de aplicar una configuración.
+
+En la diapositiva de resultados del segundo trimestre fiscal de 2025, Palo Alto Networks informó aproximadamente un 85 % de uso del asistente en casos NetSec y una reducción cercana al 50 % del tiempo medio de resolución frente a su línea base. En la misma página separó ese caso del copiloto de codificación y de la mesa de soporte a empleados. La lámina no explica gravedad, tamaño, duración ni reaperturas de los casos. [Palo Alto Networks, presentación Q2 FY2025, p. 18](https://investors.paloaltonetworks.com/static-files/1aec3588-68f8-4ca3-b167-740453d1e11d#page=18).
+
+Para entender qué significa que una sugerencia llega a decisión, el gráfico usa cien casos con una recomendación de NetSec. En un flujo sencillo, el especialista confirma seis de ocho sugerencias. En uno de mayor alcance confirma nueve de catorce. En un escenario con evidencia ambigua, solo confirma diez de veinte. Todos los conteos son hipotéticos. Una recomendación no es una ejecución y una confirmación tampoco demuestra que el cambio se haya aplicado ni que el incidente se resolviera.
+
+El registro debe conservar identificador del caso, señal original, activo afectado, versión de la regla, evidencia consultada y resultado de la comprobación humana. Si la alerta desapareció antes de revisar, se registra como no reproducida, no como confirmación. Si una regla de segmentación propuesta puede dejar usuarios sin servicio, el analista revisa dependencias y comunica el riesgo al responsable de cambios. La secuencia se pausa para aprobación. Ninguna acción de red se deduce de este ejemplo.
+
+Para evaluar la calidad, mediría recomendaciones confirmadas por cada cien casos elegibles y proporción de falsas alarmas sobre todas las recomendaciones revisadas. Para evaluar velocidad, mediría por separado el tiempo desde la apertura hasta la confirmación y desde la aprobación hasta la resolución. La gravedad del incidente, número de activos, reaperturas y horas del analista deben mantenerse comparables con el proceso anterior. El 85 % de uso es cobertura de adopción, no tasa de acierto.
+
+Un falso positivo puede consumir tiempo y provocar una ventana de cambio innecesaria. Una alerta válida ignorada puede prolongar la exposición. La tesis ganaría fuerza si la asistencia aumenta confirmaciones útiles por hora sin empeorar reaperturas ni falsos rechazos. Si solo acelera la preparación de una propuesta que el especialista debe rehacer, la mejora del MTTR agregado necesita otra explicación. La decisión de ampliar uso requiere ver la ruta completa, incluida la ejecución autorizada y el cierre del caso.
 
 ## Una caída, tres usuarios y dos avisos
 

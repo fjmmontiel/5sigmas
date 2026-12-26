@@ -4,7 +4,7 @@ seo_title: AMD · Cómo aplica la IA
 description: "Cómo gestiona AMD las consultas sobre fechas de pedidos y qué cambia al ampliar la memoria disponible para ingeniería."
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: amd-video.mp4
@@ -80,6 +80,20 @@ Una muestra de pedidos con incidencias puede servir para evaluar las excepciones
 Para reconstruir una estimación de horas, el equipo necesita saber cuántas consultas entran y qué proporción termina sin intervención adicional. Una consulta resuelta en dos minutos y otra remitida a un especialista tienen costes diferentes. La media debe incluir ambas. El informe de AMD ofrece una estimación anual de horas y un objetivo de tiempo, pero esas dos cifras por sí solas no permiten deducir el volumen efectivo de consultas.
 
 La supervisión puede empezar con una muestra semanal de respuestas. Una fecha correcta en el momento de consulta puede dejar de serlo después de un cambio de suministro. Separar errores de información de cambios posteriores ayuda a identificar qué parte del trabajo corresponde al asistente y cuál a la dinámica normal del pedido.
+
+## Una fecha depende de que el inventario siga vigente
+
+AMD describe un asistente generativo conectado a SAP para consultar asignación y disponibilidad de pedidos. Su [caso de programación](https://www.amd.com/en/blogs/2025/transforming-order-scheduling-with-generative-ai.html) contrasta un tiempo de respuesta de 20–30 minutos con un objetivo inferior a dos y estima 3.000 horas ahorradas al año. No publica número de tareas, uso medido, errores ni coste. Una respuesta rápida solo ayuda si el inventario no cambió mientras se preparaba la promesa.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amd/umbral-operativo.html", anim_shell="on") }}
+
+El proceso empieza cuando ventas pregunta por una fecha para un pedido. El asistente recupera número, asignación y disponibilidad del sistema conectado, y prepara una respuesta con la fuente. Antes de comprometerse, la persona responsable confirma que la cantidad reservada sigue libre y que la fecha incluye transporte y restricciones de planta. Si el inventario cambió desde la consulta, el borrador debe marcarse obsoleto y volver a consultarse. El sistema no convierte una señal anterior en garantía de despacho.
+
+El gráfico es hipotético y mide minutos por pedido hasta una respuesta segura. Las barras suman consulta inicial y comprobación final. Con inventario estable, la verificación añade poco tiempo y la fecha se puede confirmar. Si se consume una parte del lote, la persona debe recalcular la asignación y ofrecer otra fecha. Si dos sistemas discrepan, se detiene la promesa hasta resolver el registro. Las cifras no son observaciones de AMD ni reproducen su objetivo de menos de dos minutos.
+
+Para evaluar el caso real se necesitan pedidos elegibles, tiempo desde consulta hasta respuesta, fechas corregidas, promesas incumplidas, consultas repetidas, tasa de escalado y tiempo humano. La comparación debe usar pedidos equivalentes, no solo el promedio de respuesta. Las 3.000 horas son una estimación anual comunicada por AMD, sin población ni costes publicados. Para obtener ahorro neto hay que descontar implementación, soporte, revisiones y trabajo trasladado a ventas u operaciones.
+
+El criterio de despliegue debería exigir que la fecha confirmada sobreviva al control de inventario y que errores y recontactos no aumenten. Si la lectura está desactualizada, se vuelve a consultar antes de responder. Si falta una reserva fiable, el equipo ofrece una fecha provisional claramente identificada o escala. La tesis ganaría evidencia con una serie que compare tiempo total, exactitud de promesa y coste por pedido bajo el flujo anterior. Una respuesta más rápida no justifica una entrega que luego debe rectificarse.
 
 ## La alternativa es una consulta estructurada
 
