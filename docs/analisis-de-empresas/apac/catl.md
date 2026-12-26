@@ -4,7 +4,7 @@ seo_title: CATL · Siete candidatos entre más de 1.600 compuestos
 description: CATL eligió siete candidatos entre más de 1.600 compuestos. El coste de descartar materiales muestra cómo evaluar la IA en el laboratorio.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -160,6 +160,24 @@ Entregaría a otro equipo una parte del presupuesto de comprobación y los requi
 La [descripción de las fábricas de CATL](https://www.catl.com/en/manufacture/) distingue cinco ámbitos de datos que abarcan investigación, ensayos, fabricación, operación y posventa. El enlace más delicado puede ser el último. Una sustitución en garantía suele identificar el producto entregado. Para mejorar la búsqueda de materiales hace falta volver desde ese producto hasta el lote de celdas, el proceso que siguió y la versión de la receta que estaba vigente.
 
 Al revisar una incidencia exigiría saber cuántas unidades comparables siguen en servicio y desde cuándo. Que lleguen más reclamaciones sobre la receta antigua puede explicarse por sus años de exposición. Conservaría la fecha de entrada en servicio y los ciclos acumulados hasta la avería o la última observación. Esa precaución protege al equipo que decide si una receta nueva merece el siguiente contrato.
+
+## Cuántos candidatos pasan a ensayo
+
+CATL afirma que su sistema cribó más de 1.600 compuestos y señaló siete materiales prometedores usando datos de pruebas y ciclos virtuales y físicos. [La publicación corporativa](https://www.catl.com/en/news/7044.html) no detalla cuántos candidatos superaron ensayos posteriores. Reducir una lista de investigación no equivale a descubrir siete materiales útiles para producción.
+
+{{ include_html("snippets/analisis-de-empresas/apac/catl/umbral-operativo.html", anim_shell="on") }}
+
+Supón que un laboratorio solo puede ejecutar 20 ensayos físicos este mes. Cada candidato que llega a la mesa consume muestra, preparación, horas de instrumento y revisión de seguridad. El gráfico es un embudo hipotético: parte de una lista de 100 y muestra cuántos candidatos de esa lista pasarían al ensayo. No reproduce el sistema de CATL ni estima la probabilidad real de que un material funcione.
+
+Si pasan 12 candidatos, el laboratorio conserva variedad suficiente para cubrir familias químicas y reservar controles. La decisión es asignar primero los 12 cupos y no tratar el filtrado como una aprobación de ingeniería. El equipo anota los motivos de descarte y congela la versión del modelo para poder volver a incluir un candidato si aparece evidencia contraria.
+
+Con siete candidatos, se usa algo más de un tercio de los 20 cupos. Esto libera tiempo de ensayo para duplicados, controles y validación en condiciones cercanas al uso. La decisión de planificación es mantener la lista, pero financiar una ronda de repetición independiente. El valor proviene de llegar antes a una prueba física informativa, no de afirmar que los siete son buenos.
+
+Si solo dos pasan, la reducción de carga es grande pero la lista puede haberse vuelto demasiado estrecha. El laboratorio debe revisar falsos negativos en un subconjunto de descartados antes de comprometer el calendario. Una selección que ahorra ensayos pero excluye temprano una familia viable puede elevar el coste total y demorar el programa.
+
+En el trabajo real, el denominador debe ser todos los compuestos evaluados bajo una regla de entrada estable. Para cada candidato hay que registrar predicción, incertidumbre, motivo de selección, resultado de laboratorio, repetición y desempeño posterior. La tasa de validación necesita una cohorte cerrada y el mismo estándar de éxito. CATL publica escala de cribado, pero no esos resultados enlazados.
+
+La compra de capacidad de cómputo o de laboratorio depende de si el embudo predice resultados útiles, no del tamaño de la lista inicial. Si candidatos priorizados superan ensayos reproducibles y los descartados rara vez esconden éxitos, se puede automatizar el primer filtro. Si fallan las pruebas o aparecen falsos negativos, se ajustan umbrales y se conserva revisión científica.
 
 ## Del prototipo al contrato
 

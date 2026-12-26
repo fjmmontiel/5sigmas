@@ -4,7 +4,7 @@ seo_title: Tokyo Electron · When to stop a chamber for cleaning
 description: Tokyo Electron uses AI to study the gap between wet cleans. When does running a chamber for two extra hours pay off?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -115,6 +115,24 @@ In December 2024 [Lam Research introduced Dextro](https://newsroom.lamresearch.c
 That detail gives the buyer a better test than a race between two arms. I would request a defect map of the first wafers after each service and compare the outer ring with the centre. A ring of defects appearing immediately after consumable replacement would justify checking seating and assembly pressure. If it also appears after cleaning with the old part in place, I would look for another cause before changing the robot motion.
 
 Lam’s description of work on its own equipment helps specify what a buyer might request from TEL. Compatibility with a different chamber requires proof of access to the part, room to remove it and a known tool state when motion stops. A buyer with several brands might prefer two specialised implements if that shortens certification time for each change.
+
+## A digital twin does not know every configuration
+
+Tokyo Electron includes robotic maintenance and digital twins in its AI collaboration with NVIDIA. The company says twins can speed robot training when service must work across different tool configurations. [TEL’s announcement details the collaboration and its aims](https://www.tel.com/news/topics/2026/20260716_001.html), but does not quantify how many configurations have been validated or downtime avoided.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokyo-electron/umbral-operativo.html", anim_shell="on") }}
+
+When equipment is opened, a robot must reach the right part, avoid supports and hoses, and follow the intervention sequence. A twin reflecting the reference design can train a useful path and still fail to represent a variant installed in a fab. The risk is a route that looks safe in simulation but collides with real equipment or leaves a task incomplete.
+
+The chart is a hypothetical plan for ten configurations of one tool family. The first bar counts variants the service must cover. The second counts variants whose robotic path has been simulated, reviewed by a technician and confirmed on a representative tool. If seven of ten are validated, the other three should stay on manual service or need local review before deployment. These numbers do not describe TEL’s current coverage.
+
+Commissioning depends on the twin matching the hardware. The team should check support height and position, access to the service point, arm envelope, installed tool and permission sequence. A small physical change can alter the route. If a variant is absent from the catalogue, the system should detect it and request approval instead of silently extrapolating from the closest design.
+
+For each configuration, record whether simulation completed the route, whether the technician confirmed access and whether the real-tool cycle ended without collision, safety pause or missed step. Measure maintenance duration, preparation minutes, manual interventions and repeat incidents separately. The denominator should be machine variants in use, not simulations created. A successful digital test counts as coverage only when the hardware version and reference points match the customer’s tool.
+
+Epsira also includes mean time between wet-cleaning analysis and troubleshooting. These applications do not share one success unit: one may change the frequency of a scheduled stop, while another guides a diagnosis. Do not add their time changes as if they were the same saving or attribute them to robotic maintenance. TEL publishes no before-and-after comparison by use case.
+
+If the twin covers seven of ten variants, the owner can limit robotic service to those seven and retain manual review for the rest. With nine of ten, one configuration remains to approve before expansion. Only with ten of ten and no critical incidents in the pilot would full coverage of that family be worth considering. Evaluation should include route accuracy and availability, not only a simulation demonstration.
 
 ## Sharing the risk of a deferred clean
 

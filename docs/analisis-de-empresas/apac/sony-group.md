@@ -4,7 +4,7 @@ seo_title: Sony · Seis cámaras en una casa de cristal
 description: TVI y EMAV emitieron 48 horas de directo. Cuatro cámaras de Sony usaban IA para seguir a los participantes de una casa de cristal en Lisboa.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -105,6 +105,11 @@ Una prueba nocturna merece su propio presupuesto de ensayo. El responsable de la
 
 Haría que dos personas se cruzaran frente al objetivo. Una saldría por una puerta y la otra se sentaría. Repetiría la escena con asistencia y con control manual. En cada pasada anotaría a quién sigue la cámara, cuántas veces interviene el operador y cuántos segundos de imagen puede utilizar el realizador.
 
+<figure>
+  <img src="/assets/images/sony-group/contexto.jpg" width="4064" height="2704" loading="lazy" decoding="async" alt="Cámara de emisión sobre trípode con micrófono acoplado, fotografiada frente a un vehículo.">
+  <figcaption>En una cámara de emisión como esta, mantener el encuadre exige seguir al sujeto cuando cambia de posición. Las correcciones del operador ayudan a medir ese trabajo. La fotografía ilustra la tarea sin identificar el modelo del caso.<br><small><a href="https://commons.wikimedia.org/wiki/File:Broadcast_camera.jpg">Knelstrom · Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/sony-group/ensayo.html", anim_shell="on") }}
 
 Si el sistema necesita cinco segundos para recuperar el plano y la reacción dura dos, un promedio alto de aciertos servirá de poco. ¿En cuántos cruces estaba disponible el plano correcto en el instante en que había que emitirlo?
@@ -114,6 +119,20 @@ Si el sistema necesita cinco segundos para recuperar el plano y la reacción dur
 En los tres casos las cámaras producen seis segundos útiles si se cuentan por separado. Cuando coinciden al principio, dos segundos de cobertura duplicada dejan otros dos sin imagen aprovechable. Mover el plano B hasta que coincide con el hueco resuelve la escena. El beneficio se obtiene con exactamente el mismo tiempo de funcionamiento individual y con la misma cantidad de material grabado.
 
 Esta prueba concede a las dos señales el mismo valor narrativo. Repetiría el ejercicio con una condición más difícil. Durante el segundo tres solo interesa la cara de quien escucha. Si la cámara B enseña a quien habla, el segundo se pierde a efectos de esa edición aunque la imagen esté perfectamente enfocada. El equipo de realización debe especificar ese requisito antes de conocer qué equipo estuvo activo.
+
+## El seguimiento automático se evalúa por correcciones visibles
+
+Sony Pro relata que EMAV y TVI produjeron 48 horas de emisión continua con dos FR7, cuatro BRC-AM7 y dos HDC-3200, y describe tracking basado en IA. El [caso de producción](https://pro.sony/en_GB/live-production/live-production-insights/emav-sony-case-study) sugiere menos operación manual, pero no cuenta pérdidas de sujeto ni correcciones. Para decidir si una cámara puede seguir a una persona en directo, el equipo debe medir dónde el sistema pierde el encuadre y cuánto necesita intervenir el operador.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sony-group/umbral-operativo.html", anim_shell="on") }}
+
+Antes de emisión, producción define a quién debe seguir la cámara, zonas permitidas, velocidad de paneo y límites de movimiento. Durante el ensayo, el operador prueba entrada, cruce, salida y cambio de sujeto. El tracking propone el encuadre; la persona corrige si la cámara sigue al participante equivocado o se acerca demasiado al borde. En un programa en directo, una imagen correcta importa tanto como mantener una transición a tiempo. El director conserva el corte y puede elegir otra cámara cuando la automatización no está segura.
+
+El gráfico es hipotético y compara pérdidas de seguimiento y correcciones del operador por cada dos horas. En una presentadora que permanece sola, el sistema puede mantener el encuadre con pocas intervenciones. Cuando dos personas se cruzan, el operador corrige la selección para evitar seguir a la persona equivocada. Si el sujeto sale de la zona prevista, la cámara deja de intentar seguir y el operador cambia a un plano seguro. Los conteos no son mediciones de Sony ni de EMAV/TVI.
+
+Una validación requiere horas de emisión por configuración, sujetos, pérdidas, encuadres fallidos, intervenciones, planos descartados y cortes manuales. También debe registrar si la corrección ocurrió antes de que el espectador viera el error. La emisión continua durante 48 horas demuestra duración del programa, no estabilidad del tracking en cada cámara ni reducción neta del equipo. Las cámaras mezclan seguimiento y planos operados, así que los resultados deben separarse por rol y escena.
+
+El criterio de puesta en vivo debería fijar una tasa máxima de pérdidas y un operador disponible para recuperar el plano. Si la cámara sigue al sujeto correcto y no invade zonas prohibidas, se mantiene el modo automático. Si detecta cruces o salida de zona, el operador toma control o cambia cámara. La conclusión cambiaría con una prueba por escena que mostrara menos correcciones sin más encuadres fallidos ni pérdida de sujeto. El mecanismo promete apoyo de encuadre; el resultado es una señal limpia en directo.
 
 ## El plano que el espectador nunca ve
 

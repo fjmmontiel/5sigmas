@@ -4,7 +4,7 @@ seo_title: BHP · Cien kilos de cobre que pueden desaparecer en una hora
 description: Cómo usa BHP la IA en las concentradoras de Chile y por qué recuperar más cobre de cada tonelada puede dejar menos metal al final del turno.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -152,6 +152,24 @@ Metalurgia conservaría muestras emparejadas del material de entrada y salida. E
 Pediría al equipo que documente también los rechazos acertados. Alguien puede descartar una recomendación porque acaba de recibir una llamada de mantenimiento que todavía no figura en el sistema. Al revisar el turno, el supervisor debería poder incorporar ese aviso al expediente sin reescribir lo que conocía el modelo. Si el mismo motivo se repite, conectar el parte de mantenimiento puede ser una inversión mejor que entrenar otra versión con los mismos datos incompletos.
 
 Al entregar el mando al turno siguiente, dejaría en pantalla la última recomendación pendiente, la mezcla para la que se calculó y el instante en que dejará de ser válida. Un consejo útil a las cinco y cincuenta puede haberse quedado viejo a las seis y diez. Si a esa hora el siguiente operador lo descarta, el historial debe conservar que caducó el dato de entrada. Calificarlo como una mala predicción acabaría empujando al equipo a corregir el modelo por un problema de comunicación entre turnos.
+
+## La siguiente guardia necesita saber qué cambió
+
+BHP explica que en Escondida las señales operativas ayudan a generar recomendaciones sobre molienda y flotación, y que la concentradora reportó más throughput y recuperación junto con tecnología y cambios de procesamiento. [El análisis de BHP describe ese contexto](https://www.bhp.com/news/bhp-insights/2026/12/how-ai-is-transforming-copper-mining-in-chile), pero no separa el efecto de IA ni publica una serie por recomendación.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bhp/umbral-operativo.html", anim_shell="on") }}
+
+Una recomendación puede llegar al final de un turno y convertirse en un cambio que afecta al siguiente. Si no queda anotada la ley del mineral, la configuración, el momento de intervención y la muestra pendiente, el próximo operador puede interpretar una respuesta tardía como efecto de otra acción. También puede repetir un ajuste que ya no aplica cuando cambia la alimentación.
+
+El gráfico plantea un lote hipotético de recomendaciones operativas durante un relevo. La primera barra cuenta recomendaciones recibidas en la guardia. La segunda cuenta las que pasan al siguiente turno con causa, acción, propietario y comprobación definidos. En un conjunto de doce recomendaciones, ocho tienen un relevo completo y cuatro quedan sin verificación. En otro, siete de diez están completas. El conteo no mide rendimiento de BHP ni indica que las acciones hayan mejorado la recuperación.
+
+La decisión del supervisor es si autoriza una acción que puede alterar molienda o flotación, mantiene el ajuste actual mientras espera resultado o deja el caso para diagnóstico. Un registro completo reduce la pérdida de contexto, pero no sustituye aprobación técnica ni seguimiento del proceso. Un cambio debe asociarse a una variable operativa y a una señal que permita aceptar o revertir la intervención.
+
+El formato de relevo debería incluir estado previo, lote y ley de alimentación, tasa de tratamiento, recomendación recibida, ajuste aplicado, hora de inicio, muestra de laboratorio esperada y condición de parada. La siguiente guardia confirma si ejecutó la acción y qué resultado vio. Las recomendaciones no aplicadas también deben conservar el motivo, porque descartarlas puede ser una decisión correcta y no una falla del sistema.
+
+Para evaluar el flujo, comparar recomendaciones con relevo completo frente a las que pierden contexto. Medir tiempo hasta la decisión, reversiones, paradas, recuperación y throughput, con unidad de mineral y periodo equivalentes. Las muestras tardan en llegar al laboratorio, por lo que el análisis debe atribuir cada resultado a la ventana que realmente lo produjo. No se debe mezclar un valor de recuperación con el número de alertas ni contar una tarea documentada como mejora metalúrgica.
+
+Con ocho de doce casos completos, el supervisor puede mantener revisión manual para los cuatro pendientes y ensayar el formato antes de automatizar la distribución. Si solo cuatro de diez conservan evidencia, conviene detener la expansión y corregir el relevo. Si nueve de diez mantienen trazabilidad y el proceso confirma una mejora sin efectos adversos, BHP puede probar el flujo en más turnos. La escala de datos de Escondida no basta para justificar el cambio; se necesita una relación verificable entre señal, ajuste y resultado observado.
 
 ## Qué se puede compartir con Spence
 

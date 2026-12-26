@@ -4,7 +4,7 @@ seo_title: Sony · Six cameras in a glass house
 description: TVI and EMAV broadcast live for 48 hours. Four Sony cameras used AI to track participants inside a glass house near Lisbon.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -88,6 +88,11 @@ A night test deserves its own rehearsal allowance. EMAV’s mobile unit chief si
 
 I would have two people cross paths in front of the lens. One would leave through a door and the other sit down. I would repeat the scene with assistance and manual control. On each pass I would record whom the camera follows, how often the operator intervenes and how many seconds of footage the director can use.
 
+<figure>
+  <img src="/assets/images/sony-group/contexto.jpg" width="4064" height="2704" loading="lazy" decoding="async" alt="A broadcast camera on a tripod with an attached microphone, photographed in front of a vehicle.">
+  <figcaption>A broadcast camera such as this one has to keep the subject in frame as they move. Counting operator corrections helps measure that work. This photograph illustrates the task without identifying the model used in the case.<br><small><a href="https://commons.wikimedia.org/wiki/File:Broadcast_camera.jpg">Knelstrom · Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/sony-group/ensayo.html", anim_shell="on") }}
 
 If it takes five seconds to recover the shot and the reaction lasts two, a high average success rate means little. In how many crossings was the right shot ready at the instant it needed to go live?
@@ -97,6 +102,20 @@ If it takes five seconds to recover the shot and the reaction lasts two, a high 
 In all three cases the cameras produce six usable seconds when counted separately. When their coverage coincides at the start, two seconds of duplicate coverage leave two more without a usable image. Moving shot B into the gap covers the scene. The benefit comes with exactly the same individual operating time and the same amount of recorded footage.
 
 This test treats the two feeds as equally valuable for the story. I would repeat it under a harder condition. During the third second only the listener’s face matters. If camera B shows the speaker, that second is lost to this edit even with perfect focus. The production team should set that requirement before learning which equipment was active.
+
+## Automatic tracking is measured through visible corrections
+
+Sony Pro says EMAV and TVI produced 48 hours of continuous broadcast using two FR7s, four BRC-AM7s and two HDC-3200s, and describes AI-based tracking. The [production case study](https://pro.sony/en_GB/live-production/live-production-insights/emav-sony-case-study) suggests less manual operation but does not count lost subjects or corrections. To decide whether a camera can follow someone live, the crew should measure where it loses the frame and how much operator intervention is needed.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sony-group/umbral-operativo.html", anim_shell="on") }}
+
+Before broadcast, production sets whom a camera should follow, permitted zones, pan speed and movement limits. During rehearsal, the operator tests entry, crossing, exit and subject change. Tracking proposes a frame; a person corrects it if the camera follows the wrong participant or pushes too close to the edge. In a live show, a correct image matters as much as keeping a transition on time. The director retains the cut and can select another camera when automation is uncertain.
+
+The chart is hypothetical and compares tracking losses and operator corrections per two hours. With one presenter staying alone, the system may hold the frame with few interventions. When two people cross, the operator corrects selection to avoid following the wrong person. If the subject leaves the planned zone, the camera stops trying to track and the operator switches to a safe shot. These counts are not Sony or EMAV/TVI measurements.
+
+Validation needs broadcast hours by setup, subjects, losses, failed frames, interventions, discarded shots and manual cuts. It should also record whether correction happened before viewers saw the error. A continuous 48-hour program shows event duration, not tracking stability for every camera or net crew reduction. The camera mix includes tracking and operated shots, so results should be split by role and scene.
+
+The live gate should set a maximum loss rate and keep an operator available to recover the frame. If the camera follows the right person and stays out of restricted zones, retain automatic mode. If subjects cross or leave the zone, the operator takes control or switches cameras. Evidence that could change the conclusion is a scene-level test showing fewer corrections without more failed frames or lost subjects. The mechanism offers framing support; the result is a clean live shot.
 
 ## The shot viewers never see
 

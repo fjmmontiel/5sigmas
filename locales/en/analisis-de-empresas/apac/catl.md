@@ -4,7 +4,7 @@ seo_title: CATL · Seven candidates from over 1,600 compounds
 description: CATL identified seven candidates from over 1,600 compounds. The cost of discarding materials shows how to evaluate AI in the lab.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -143,6 +143,24 @@ I would give a second team part of the validation budget and product requirement
 [CATL’s manufacturing overview](https://www.catl.com/en/manufacture/) distinguishes five data domains spanning research, testing, production, operation and after-sales service. The last link may be the hardest. A warranty replacement usually identifies the product delivered. To improve materials discovery the team needs to trace that product back to the cell batch, the process it followed and the formulation in use at the time.
 
 When reviewing an incident I would ask how many comparable units are still in service and for how long. More claims on the old formulation may simply reflect its years of exposure. I would keep the in-service date and cumulative cycles through failure or last observation. This gives the team deciding whether a new formulation deserves the next contract a fair basis for comparison.
+
+## How many candidates reach testing
+
+CATL says its system screened more than 1,600 compounds and identified seven promising materials using test data and virtual and physical cycles. [The corporate report](https://www.catl.com/en/news/7044.html) does not say how many candidates passed later testing. Shortening a research list is not the same as discovering seven materials ready for production.
+
+{{ include_html("snippets/analisis-de-empresas/apac/catl/umbral-operativo.html", anim_shell="on") }}
+
+Assume a lab can run only 20 physical tests this month. Each candidate reaching the bench consumes a sample, preparation, instrument time and safety review. This is a hypothetical funnel: it starts with 100 compounds and shows how many would advance. It does not recreate CATL’s system or estimate a material’s real chance of working.
+
+If 12 candidates advance, the lab retains enough variety to cover chemical families and reserve controls. The decision is to allocate those 12 slots first and not treat screening as engineering approval. The team records why candidates were rejected and freezes the model version so a candidate can return if contrary evidence appears.
+
+At seven candidates, slightly more than a third of the 20 slots are used. That frees test time for duplicates, controls and validation under use-like conditions. The planning decision is to keep the list but fund an independent repeat round. The value comes from reaching an informative physical test sooner, not from claiming all seven work.
+
+If only two advance, the workload falls sharply but the list may have become too narrow. The lab should review false negatives in a subset of rejected compounds before committing the schedule. A filter that saves tests but prematurely excludes a viable family can raise total cost and delay the program.
+
+For live work, the denominator must include every compound assessed under a stable entry rule. Record each prediction, uncertainty, selection reason, lab outcome, repeat and later performance. Validation rate needs a closed cohort and the same success standard. CATL publishes screening scale but not these linked outcomes.
+
+Buying compute or lab capacity depends on whether the funnel predicts useful results, not on the size of the starting list. If prioritized candidates pass reproducible tests and rejected candidates rarely hide successes, automate the first screen. If tests fail or false negatives emerge, tune thresholds and retain scientific review.
 
 ## From prototype to contract
 
