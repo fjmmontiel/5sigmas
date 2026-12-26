@@ -4,7 +4,7 @@ seo_title: Tokio Marine · Two claims with the same photograph
 description: Tokio Marine & Nichido screens for reused or altered images in Japan. We examine what it costs to investigate a fire claim alert.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -41,6 +41,20 @@ The distinction comes through in the [Japanese fire insurance case study](https:
 An assessor needs to separate the prior condition from the cost of repairing fresh damage. If a storm dislodged tiles on an old roof, an estimate might cover both refitting them and replacing a decayed beam. The decisive evidence might sit in two invoice lines or an earlier inspection. The image detector offers a clue about where to look.
 
 The evolution since 2022 also changes the testing budget. For each claim I would retain which clues first emerged from weather data, which appeared on reading the invoice and which required comparing photographs. If the estimate had already triggered a review, the new feature will need to show that it speeds up diagnosis or adds information that changes the adjustment.
+
+## A visual signal needs another proof before settlement
+
+In 2022, Tokio Marine Nichido documented a system combining policy data, damage descriptions and weather information to help detect cases early and support adjusters. The [original release](https://www.tokiomarine-nichido.co.jp/company/release/pdf/220615_01.pdf) describes scoring logic, not autonomous decisions or the performance of a later visual workflow. A photo resembling damage may start a review, but it does not by itself establish date, ownership or cause.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/umbral-operativo.html", anim_shell="on") }}
+
+The file should link an image to a policy, address, date and incident description. A system may flag a match or repeated image. The adjuster checks history, seeks independent evidence and decides whether the claim needs inspection, more information or valuation. If a photo has no verifiable provenance, keep it as a lead rather than using it to close the case. Settlement remains a human decision under policy rules.
+
+The chart is hypothetical and counts independent sources corroborated and still pending per claim. A recent image with matching address and date may leave only one check outstanding. If a catalogue image or earlier damage appears, the team looks for repair and weather records before distinguishing the event. If sources conflict with the account, the file pauses for an interview or inspection. These are not Tokio Marine results or a fraud rate.
+
+A real test needs eligible claims, images analyzed, confirmed matches, false alerts, inspections, corrections and reviewed payments, with comparable periods and policy types. The 2022 system used reported information and external sources, but does not prove a 2026 image was checked against those same fields. The image’s history must remain separate from the earlier scoring system. A similarity flag does not determine whether damage is new or its value.
+
+A settlement threshold should require enough identity, date and cause evidence for the claim type. If an independent record is missing, request it or inspect the site. If evidence confirms earlier damage, adjust the claim under review and retain the rationale. Evidence that could change the thesis is an audited series comparing accuracy, time, corrections and settlements with and without visual assistance. Until then, historical scoring supports the adjuster but does not establish a measured reduction in fraud or cost.
 
 ## What image history can establish
 

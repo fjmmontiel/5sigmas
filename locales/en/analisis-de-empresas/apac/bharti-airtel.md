@@ -4,7 +4,7 @@ seo_title: Bharti Airtel · A pause before the bank code arrives
 description: Airtel uses AI to flag a risk when a bank code arrives during a call. How to distinguish warning counts from losses prevented.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -63,6 +63,20 @@ In [May 2025](https://www.airtel.in/press-release/05-2025/airtel-launches-fraud-
 In its [2025–26 management review](https://www.airtel.in/airtel-annual-report-2025-26/files/pdfs/Management-Discussion-And-Analysis.pdf#page=27), Airtel cites over 48.3 billion calls identified as spam and 320,000 fraudulent links blocked over a year. It also describes spam alerts in nine Indian languages. I would use that experience to choose languages for testing the new banking message. Each version needs its own comprehension check.
 
 A warning when a code arrives introduces a third unit of observation. One call can contain several messages and a transaction can require another attempt. Counting each warning separately and assigning the purchase amount to each one can make a single purchase of a hundred rupees look like several losses prevented. The impact calculation should settle once per transaction.
+
+## An OTP alert must confirm the call risk
+
+Airtel announced Fraud Alert to detect a bank OTP during an incoming call the system considers potentially risky and warn the customer. Its [launch release](https://www.airtel.in/press-release/02-2026/airtel-launches-new-ai-powered-protection-from-otp-leakages/) says the feature was live in Haryana and the company planned to roll it out to all customers within two weeks. It reports no fraud rate or false alerts. Detecting an OTP during a call does not prove the call is fraudulent; the alert should help a person verify before sharing a code.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/umbral-operativo.html", anim_shell="on") }}
+
+The network observes an incoming call and detects a bank OTP arriving while the connection remains active. The system displays a risk warning and the customer decides whether to approve delivery, end the call or check through a known bank channel. The intervention protects a sensitive moment, but the signal alone does not know why the call happened or who initiated it. A scammer may pressure the customer; a legitimate call may also coincide with a transaction.
+
+The chart is hypothetical and compares calls that trigger an alert with cases a review confirms as risky among 100 evaluated calls. These are not Airtel results. If many alerts are confirmed as risk, the team can retain the threshold and keep measuring harm avoided. If most are not confirmed, it should review the rule to prevent fatigue and distrust. If fraud occurs without an alert, coverage needs analysis by call type rather than a count of notices sent.
+
+Evaluation needs eligible calls, OTPs detected, alerts issued, alerts confirmed, customers reached, actions taken and later fraud, with denominator and period. It should also record false positives and missed fraud. The announcement gives none of those results and does not detail trial methods. A warning received is not money protected, and a customer abandoning a legitimate transaction is not a positive outcome.
+
+The product decision requires measuring harm and friction together. If a call is confirmed risky, the message should stop delivery and point to safe verification. If the call is legitimate, a clear verification route prevents the customer from abandoning a valid transaction. Evidence that could change the thesis is an independent series showing losses prevented against eligible calls, false alerts and subsequent behavior. The launch confirms a warning mechanism; it does not yet quantify fraud-prevention effectiveness.
 
 ## When saving a number changes the call
 

@@ -4,7 +4,7 @@ seo_title: SK hynix · La memoria que espera en la siguiente máquina
 description: Qué procesos mejoró SK hynix para responder a la demanda de memoria HBM y cómo medir la producción que supera las pruebas al final de la línea.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -146,6 +146,24 @@ Para un pedido que se entregará de todas formas, adelantar su salida recupera e
 {{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/contraste-economico.html", anim_shell="on") }}
 
 Con 3.400 unidades quedan ocho millones de wones. Si el transportista cobra por palé completo y solo se eliminan recargos equivalentes a 2.800 unidades, faltan cuatro millones. Conciliaría albaranes y factura logística antes de declarar ahorro.
+
+## Rendimiento antes de añadir capacidad
+
+SK hynix atribuyó a su sistema de fábrica inteligente un 31 % más de productividad en procesos cuello de botella y un 21 % de mejora de yield. [La entrevista corporativa](https://news.skhynix.com/en/sk-hynix-vp-seungyong-doh-awarded-bronze-tower-order-of-industrial-service-merit/) no da la tasa base de piezas buenas ni el volumen por línea. Para decidir si comprar una máquina, la fábrica necesita convertir rendimiento en unidades vendibles por turno.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/umbral-operativo.html", anim_shell="on") }}
+
+Supón que una línea procesa 1.000 unidades por turno y la tasa inicial de unidades aceptadas es 80 %. Eso da 800 unidades buenas. El gráfico prueba tres tasas hipotéticas, no estima el yield de SK hynix ni interpreta el 21 % comunicado como puntos porcentuales. La distinción importa: un aumento relativo del 21 % sobre 80 % daría 96,8 %, mientras que sumar 21 puntos llevaría a 101 %, imposible.
+
+En el caso conservador, el yield sube de 80 % a 84 %. La línea produce 840 unidades aceptadas, 40 más que antes. Si la demanda adicional es de 30, el responsable puede cubrirla sin reservar equipo, siempre que no crezcan los fallos tardíos ni el tiempo de ciclo. El cálculo convierte una tasa en capacidad útil y permite contrastar el lote con pedidos firmes.
+
+Con 90 %, salen 900 unidades buenas, un incremento de 100. Si el pedido requiere 150 unidades adicionales, todavía faltan 50. El plan puede justificar reasignar una máquina compartida o desplazar mantenimiento, pero no necesariamente comprar equipo nuevo. La decisión depende del cuello de botella real y de la tasa sostenida, no de un mejor turno aislado.
+
+En el escenario de 76 %, solo se aceptan 760 unidades, 40 menos que la referencia. La fábrica debe contener el lote, localizar defectos y revisar receta, transporte y condición del equipo antes de elevar producción. Producir más unidades brutas con peor aceptación puede aumentar coste y saturar inspección sin cumplir el envío.
+
+La medición debe definir yield como unidades que pasan un criterio de calidad concreto dividido por unidades procesadas en la misma etapa. Registrar línea, producto, turno, lote, equipo reutilizado, scrap, retrabajo y volumen permite comparar cohortes equivalentes. Separar yield de throughput evita atribuir al mismo cambio tanto velocidad como calidad. La entrevista de SK hynix conecta sus cifras con ventas HBM, pero no publica esta tabla operacional.
+
+Reservar capacidad requiere una señal sostenida por varios lotes y demanda comprometida. Si las unidades buenas adicionales cubren el pedido con estabilidad, se pospone la compra y se fija seguimiento. Si el yield cae o no alcanza el volumen requerido, se corrige proceso o se activa capacidad alternativa. El porcentaje aislado no autoriza la inversión sin base, periodo y definición compartidos.
 
 ## Cuándo reservar la siguiente máquina
 

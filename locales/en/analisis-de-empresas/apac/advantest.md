@@ -4,7 +4,7 @@ seo_title: Advantest · Is it the chip or the tester?
 description: Advantest sells chip testers and uses AI to spot unusual retest patterns. How much machine time can an early warning save?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -114,6 +114,11 @@ In this example removing three cleans frees six minutes. Twelve extra retests ex
 
 I would reserve a middle wafer for a return to the fixed rule. If errors cluster late in the run under both methods, I would examine card wear and product mix. If they occur only with variable intervals, test engineering would decide whether to revert. Quality would review a blinded sample of accepted components from both groups.
 
+<figure>
+  <img src="/assets/images/advantest/contexto.jpg" width="1500" height="1165" loading="lazy" decoding="async" alt="An opened Electroglas 4090μ+ wafer prober with a wafer on its testing platform.">
+  <figcaption>An Electroglas 4090μ+ wafer prober open for servicing. Contact between the probe and the wafer matters when interpreting an unusual reading. This machine illustrates the measurement task discussed in the Advantest case.<br><small><a href="https://commons.wikimedia.org/wiki/File:Wafer_prober_service_configuration.jpg">Ixnayonthetimmay · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 ### What Quality needs to reconstruct
 
 In its [risk disclosures](https://www.advantest.com/en/investors/management-policy/risk/), Advantest explains that it exchanges technical information with key customers to anticipate requirements for upcoming products. That contact offers a clear advantage to anyone developing a diagnostic tool. The customer knows about a design change before its effects appear in rejection rates. Alerting the supplier could save days spent looking for a tester fault.
@@ -121,6 +126,20 @@ In its [risk disclosures](https://www.advantest.com/en/investors/management-poli
 It also forces a buyer to decide which details may leave the plant. In negotiations I would distinguish the series of measurements needed for diagnosis, the identity of the design explaining the change and the operator’s decision history. For each item I would ask for an owner, a retention period and a reason to share it with another site. A vendor may need the signal values to correct its reader while having little reason to know the end customer’s identity.
 
 I would test traceability with a mock return. Starting with an accepted part’s identifier, an engineer from outside the shift would have to retrieve the first reading, the rule version, the recommendation shown on screen and the release authorisation. Rerunning the analysis with today’s version could help improve it. Explaining to a customer why the part shipped six months ago requires reconstructing the decision made then.
+
+## Measurement drift must cross the threshold before cleaning
+
+Advantest closed FY2025 with ¥1,128,610 million in sales, up 44.7% year over year, and ¥499,120 million in operating income. Its [consolidated results](https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2025_FN.pdf#page=1) describe group performance, not Adaptive Probe Cleaning’s effect. At a test station, one measurement deviation is not enough to decide on cleaning. The operator needs to compare the reference measurement with a control threshold and review the first wafer before intervening.
+
+{{ include_html("snippets/analisis-de-empresas/apac/advantest/umbral-operativo.html", anim_shell="on") }}
+
+Cleaning a probe can restore contact and stability, but it also stops a station and uses maintenance time. If an operator cleans after every fluctuation, lots may be interrupted unnecessarily. If they wait too long, measurements may drift and create false rejects or repeat tests. A useful control retains measurements by probe and lot, calculates deviation from reference and lets the operator review the wafer that triggered the alert. The owner decides whether to clean, sample again or continue monitoring.
+
+The chart is hypothetical and shows measurement deviation against an allowed threshold in sigma units. It does not reflect Advantest tolerances or customer data. Within the margin, the line continues and monitors the next point. Near the threshold, reserve a wafer for a repeat measurement before stopping. Above the limit, the operator holds the lot and cleans or inspects the probe. The decision changes with the margin, not an automatic “anomaly” label.
+
+A real evaluation should record deviations, cleanings, false alerts, repeated measurements, contact failures, stopped lots and later product quality. It also needs recovered station time, maintenance cost and a comparison with an equivalent fixed rule. Annual financial performance cannot replace that test because sales depend on demand, capacity and tester mix.
+
+Engineering should set the action threshold and validate it on a wafer reserved for comparison. If a repeat returns to range, the technician records the event without automatic cleaning. If deviation crosses the limit or persists, hold the lot and document the intervention. Evidence that could change the thesis is a series showing fewer unnecessary cleanings without more false rejects or escaped defects. Until then, group results and the cleaning mechanism remain separate evidence.
 
 ## The cost of stopping a line
 

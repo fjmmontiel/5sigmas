@@ -4,7 +4,7 @@ seo_title: CXMT · ¿Cuánta batería cuesta resumir una reunión en el móvil?
 description: CXMT comunicó un 20 % menos de potencia en pruebas de memoria LPDDR6. Un resumen de voz sirve para calcular cuánto podría ganar la batería del móvil.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -124,6 +124,22 @@ Mediría la energía de todo el dispositivo y comprobaría si cada resumen conse
 La memoria puede ahorrar tres unidades en cada intento y el usuario gastar más al final de la tarde. En veinte reuniones, el margen de sesenta unidades desaparece con una sola repetición completa. Una repetición cuesta 97 y deja un exceso de 37. Si la aplicación conserva el análisis del texto y puede rehacer solo la última frase por diez unidades, el resultado cambia otra vez. Pediría registros que distingan una petición completa de una corrección parcial.
 
 Para averiguar quién causó la repetición, entregaría al revisor una lista de acuerdos previamente comprobados. Un nombre mal transcrito al grabar la reunión puede reaparecer en el resumen aunque el modelo haya respetado perfectamente la fuente. Anotaría el error en la etapa de transcripción y mediría por separado el coste de repetirla. Así se conserva la experiencia completa del usuario sin convertir un problema de reconocimiento de voz en un defecto del chip.
+
+## El máximo debe sobrevivir a la carga sostenida
+
+CXMT anuncia LPDDR6 de 16 GB con 12.800 Mbps de tasa máxima y 10.667 Mbps al operar con SoC. La empresa advierte que sus cifras proceden de pruebas internas y que la ventaja de ancho de banda compara picos. [El comunicado técnico de CXMT describe el paquete y el límite de esas cifras](https://www.cxmt.com/en/news/info_21.html); no publica rendimiento sostenido dentro de un teléfono.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cxmt/umbral-operativo.html", anim_shell="on") }}
+
+Para decidir si un módulo sirve a un terminal, el equipo de diseño necesita comprobar más que la velocidad anunciada. El paquete tiene 1.295 bolas y una zona de soldadura mayor que la generación LPDDR5; CXMT dice que su encapsulado reduce aproximadamente un 40 % la resistencia térmica del dado. Eso es una característica de diseño declarada, no una curva de temperatura del teléfono ni una promesa de mantener el máximo durante cada tarea.
+
+El gráfico plantea un ensayo hipotético de cien ciclos de carga sostenida en prototipos. Cada ciclo usa el mismo SoC, placa, versión de firmware, patrón de acceso y temperatura de cámara. Una ejecución supera el criterio solo si conserva el umbral acordado de ancho de banda durante la ventana completa y no registra error o reinicio. Si 72 de cien ciclos lo cumplen, el equipo tiene veintiocho que requieren diagnóstico. En otro prototipo, ochenta y ocho pasan y doce no. Ningún valor es un resultado medido por CXMT.
+
+La decisión de compra cambia con la tasa de ciclos aprobados, pero también con la causa del fallo. Una caída de rendimiento por temperatura puede apuntar a disipación del terminal; una inestabilidad de señal puede exigir revisar el trazado o entrenamiento del enlace. Si el mismo módulo falla solo con una placa, no se puede atribuir la causa al chip sin aislar el diseño del sistema. El umbral debe corresponder al SoC y al caso de uso, no al máximo de laboratorio.
+
+El ensayo debe registrar ancho de banda sostenido, energía consumida, temperatura del paquete y del dispositivo, errores de memoria y tiempo de recuperación. Conviene comparar dos prototipos con la misma batería, refrigeración y carga, y repetir cada perfil con ambiente controlado. Una prueba de arranque rápido o una pasada breve no informa qué ocurre en juego prolongado, captura de vídeo o inferencia en el dispositivo.
+
+Si el módulo supera ciclos con rendimiento y estabilidad en el límite térmico del producto, el fabricante puede avanzar a homologación y coste. Si necesita bajar frecuencia o corregir errores con frecuencia, debe revisar el diseño antes de escalar. Las cifras públicas de CXMT justifican una muestra de evaluación, pero no sustituyen esa prueba. La autonomía y la experiencia dependen del sistema completo, así que no debe traducirse una reducción declarada de consumo del chip en horas adicionales de batería sin medir el terminal terminado.
 
 ## Dónde termina el contador
 

@@ -4,7 +4,7 @@ seo_title: Jio Platforms · The cell that fills up after the match
 description: Jio served 524.4 million customers in March 2026. Fans leaving a stadium illustrate the challenge of using AI to allocate network capacity.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -105,6 +105,24 @@ Back at the stadium, imagine two cells with room for a hundred units of load eac
 A useful trial would include a moving route. On foot two people might take several minutes to cross the square. On a bus an entire group reaches the next street in seconds. If the recommendation uses their location when they requested a ride, the network may reserve resources at the exit when the station already needs them.
 
 Using test phones I would measure time from sending a ride request to receiving confirmation. I would also keep a call going throughout the route. If the first measure improves while the second breaks up, I would check where the phone switched cells. I would also verify that the transport service responded normally throughout the trial.
+
+## An anomaly matters only if the cell recovers
+
+Reliance describes AI for optimising Jio’s network and operations, within a network that exceeded 524 million customers in March 2026. [Reliance’s digital-services report provides scale and usage](https://www.ril.com/ar2025-26/digital-services.html), but does not show how many JioBrain alerts lead to a useful change or what happens to neighbouring cells.
+
+{{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/umbral-operativo.html", anim_shell="on") }}
+
+An anomaly is a difference that needs explanation, not an automatic instruction to tilt an antenna or move traffic. A peak may come from an expected event, a fault, weather or a measurement device. The right response depends on the cause and available radio conditions. An adjustment that clears one cell can degrade a call at a boundary or shift congestion to another area.
+
+The chart is a hypothetical batch of network incidents in observed cells. The first bar counts alerts issued by the system. The second counts incidents that, after telemetry and configuration review, end in an executed technical action and a confirmed improvement in the affected cell. If twelve alerts are generated and eight are resolved, four still lack a verified outcome. In another state, seven of ten lead to an effective change. These figures are not Jio rates and do not prove the model caused an improvement.
+
+The operating decision is not how many signals the model produces, but whether it can close the loop without harming adjacent service. Each alert should retain the cell identifier, time, triggering metric, recommendation, human intervention and applied configuration. The post-action window should be compared with control cells under similar load and radio conditions. If tilt, power and load balancing all change at once, the effect cannot be assigned to a single action.
+
+The test needs cell-level outcomes: congestion, latency, call-drop rate, interruptions and failed handovers before and after, with equivalent demand and test devices. Alerts that require no change are still informative if the team records why they were dismissed. A “closed case” without an improvement signal does not count as a successful intervention. Neighbouring cells also need monitoring to detect shifted load.
+
+In the first state, eight of twelve alerts end in a confirmed action and four need further observation or diagnosis. That may justify assisted operation with human review, not full automation. If only three of ten turn into verified improvement, the operator should adjust the threshold, context or escalation policy before expanding. If nine of ten close successfully and neighbouring cells retain quality, it can study more areas under the same protocol.
+
+Reliance’s customer count and exabytes do not demonstrate this local performance. To attribute value to JioBrain, Jio would need to publish comparable cohorts of alerts, changes and network outcomes, including dismissed cases and neighbour effects. Production rollout should depend on recovered service and joint stability, not on how many signals the system emits.
 
 ## When another antenna is still needed
 

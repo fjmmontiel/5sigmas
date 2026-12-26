@@ -4,7 +4,7 @@ seo_title: MediaTek · The chip still waiting for review
 description: MediaTek reported a 30% productivity gain on two-nanometre designs. Which parts of the work change when GPUs speed up simulation?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -129,6 +129,24 @@ I would log design version at launch and review. A valid result for the previous
 [MediaTek’s 2025 annual report](https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Annual%20Reports/2025-English-Annual-Report.pdf#page=77) describes an intellectual property information management committee with representatives from several departments. Its work on trade secret protection gives context to a purchasing issue. An engineer requesting simulator support may need to share an example that reproduces a fault while also revealing part of an unannounced product.
 
 I would seek a support commitment covering a reduced example prepared by the design team and cleared for that use. If the problem can only be reproduced on the full block, I would record who authorises a review inside the customer environment and how long approval takes. That time is part of the cost of resolving difficult cases. Public information about the committee leaves the specific Cadence support procedure open.
+
+## When the team actually saves time
+
+MediaTek attributes 30% higher productivity in its 2 nm analog flow to Cadence tools. [The joint announcement](https://www.mediatek.com/tek-talk-blogs/mediatek-adopts-ai-driven-cadence-solutions-2nm-designs) does not say whether the denominator includes review, rework and validation. That distinction matters when a team schedules engineers to finish a deliverable, rather than merely run a simulation.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mediatek/umbral-operativo.html", anim_shell="on") }}
+
+Assume a team must close a design block before freezing the manufacturing version. A simulation finishes sooner, but that signal matters only if a reviewer can check the result and the designer can fix failures within the agreed window. The chart uses hypothetical hours per block, with a 40-hour baseline through accepted review. It does not reproduce an observed MediaTek result or turn the reported 30% into proven savings.
+
+The variable is simulation time. The fast case cuts that stage to 20 hours but leaves 16 hours of review and four of rework: 40 hours total, equal to baseline. The result supports keeping the workflow while measuring the full cycle. If the team counted only compute time as productivity, it could schedule a delivery that is not actually ready.
+
+In the middle case, 30 simulation hours plus 16 review hours and four rework hours total 50. A partial speed gain does not clear the review queue, so the decision would be to add review capacity or prioritize critical blocks before buying more compute. In the adverse case, 36 plus 20 plus eight totals 64 hours. That would justify pausing expansion and investigating convergence, false positives and rework.
+
+To evaluate the live workflow, the team should log the design revision, configuration, simulation start and finish, review time, iteration count and acceptance criterion. Compare equivalent blocks and define productivity as accepted blocks per engineering hour, with identical scope and period. Also separate circuits accepted first pass from those needing changes.
+
+The cost of being wrong includes reserving staff too early, delaying tape-out or carrying a defect into the next stage. A faster simulation output alone proves nothing about silicon quality, power or yield. The corporate announcement reports productivity but supplies neither baseline rates nor a reproducible protocol.
+
+Tool expansion should depend on the complete measure. If total hours and rework fall without reducing verification coverage, expand block by block. If compute time falls while review piles up, keep the tool but cap workload. The decisive measure is time to an accepted revision, not time to the first result.
 
 ## The delivery that sets the schedule
 
