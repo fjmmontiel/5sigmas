@@ -31,6 +31,8 @@ Before a shop visit, a planner needs to anticipate materials. A late part can ex
 
 {{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/recorrido.html", anim_shell="on") }}
 
+A blade finding can bring a repair forward only if the team secures the right part. The serial number links the inspection to the material reservation.
+
 These are two different clocks. Inspection minutes belong to technician work. Visit days also depend on parts, capacity, queues and acceptance. Adding both results would produce a measure without a useful unit. Return analysis should observe how each change affects its own bottleneck and what share of value reaches the airline or provider.
 
 Public figures come from GE and describe selected deployments. They support concrete hypotheses about productivity and predictability. Expansion decisions need comparable denominators, periods and costs. Quality and compliance with acceptance criteria remain prerequisites when valuing any recovered time.

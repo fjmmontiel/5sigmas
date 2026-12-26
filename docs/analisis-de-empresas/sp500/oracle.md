@@ -49,6 +49,8 @@ Oracle comercializa aplicaciones de gestión, servicios de nube e infraestructur
 
 {{ include_html("snippets/analisis-de-empresas/sp500/oracle/recorrido.html", anim_shell="on") }}
 
+El justificante ausente y la incidencia mal clasificada comparten un coste fácil de omitir. Otra persona tiene que recuperar la información antes de cerrar el caso.
+
 ## El proceso ya había cambiado
 
 Oracle describe un trabajo previo sobre categorías de gastos, campos solicitados y clasificación de cargos de tarjeta. Su marco de excelencia operativa reúne personas, procesos, datos y sistemas. La existencia de datos compartidos y responsables de procesos condiciona lo que una función posterior puede hacer. Si cada equipo utiliza categorías distintas, automatizar la entrada puede trasladar la conciliación a otra etapa.

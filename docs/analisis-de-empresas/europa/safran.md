@@ -66,6 +66,8 @@ Un directivo de GE Aerospace citado en el anuncio atribuyó a la combinación de
 
 La fuente tampoco facilita el número de sucesos, la antelación inicial o la definición detallada de detección. Un aumento del 45 % en una tasa puede partir de niveles muy diferentes. Una reducción a la mitad de alertas falsas podría significar menos trabajo de revisión, siempre que se mantengan la cobertura y el periodo de observación. Sin los recuentos correspondientes resulta imposible estimar cuántas visitas cambiaron de fecha o cuántos días de servicio se recuperaron.
 
+CFM distingue el [seguimiento del estado del motor LEAP](https://www.cfmaeroengines.com/press-articles/cfm-advances-leap-engine-health-monitoring) de sus [servicios de soporte a la flota](https://www.cfmaeroengines.com/services/asset-support). Cruzaría cada recomendación con la reserva de repuesto y la fecha de intervención. Un motor y un tren de aterrizaje pueden compartir la misma parada del avión. Atribuir a cada sistema por separado todo el tiempo en tierra recuperado duplicaría el beneficio.
+
 ## La antelación que permite actuar
 
 Supongamos que dos avisos se refieren a situaciones comparables. Uno llega antes de que el avión tenga una parada programada. El otro llega después de que esa ventana haya pasado. Incluso si ambos identifican correctamente una condición, su valor puede ser diferente. El primero permite estudiar un cambio de calendario con varias opciones. El segundo puede exigir una decisión con poco margen y mayor coste de coordinación.

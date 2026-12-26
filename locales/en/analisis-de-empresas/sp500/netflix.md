@@ -5,7 +5,7 @@ description: Discover what to watch on TV · Find clips suitable for promoting a
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -30,6 +30,8 @@ Someone turns on a television and wants something light without having a title i
 In another workflow, a team seeks clips to promote a film or episode. MediaFM combines synchronized video, audio and text representations to retrieve candidates. Netflix evaluated retrieval against clips rated by annotators. The technical test reports improvements over study baselines. Teams retain the editorial decision. [Netflix · MediaFM](https://netflixtechblog.com/mediafm-the-multimodal-ai-foundation-for-media-understanding-at-netflix-e8c28df82e2d)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/netflix/recorrido.html", anim_shell="on") }}
+
+Choosing a programme to watch and choosing a clip to promote it pose different questions. The viewer decides whether to keep watching and the editor whether the clip represents the work fairly.
 
 The cases work on the catalog for different audiences. On television, the member decides what to play. In promotion, the editor decides which clip serves an asset. A selected recommendation and a retrieved clip are intermediate outcomes. Value requires observing member satisfaction or editorial work through approval.
 

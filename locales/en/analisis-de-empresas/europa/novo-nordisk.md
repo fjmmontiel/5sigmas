@@ -22,6 +22,8 @@ Novo Nordisk offers two points of reference. Microsoft describes an assistant fo
 
 {{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/recorrido.html", anim_shell="on") }}
 
+A research question can have several useful answers. A discrepancy in a factory image count calls for going back to the sample and locating the error.
+
 ## A drugmaker that also has to manufacture at scale
 
 In 2025 Novo Nordisk reported sales of DKK 309.064 billion, operating profit of DKK 127.658 billion and research and development costs of DKK 52.039 billion. Sales of obesity care products reached DKK 82.347 billion. Capital expenditure on property, plant and equipment amounted to DKK 60.1 billion, compared with about DKK 47.2 billion in 2024. The company links this investment to greater capacity and flexibility in its supply chain. [2025 results][fy]

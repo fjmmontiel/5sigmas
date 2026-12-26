@@ -48,6 +48,8 @@ El responsable de cada servicio observa el trabajo desde una perspectiva diferen
 
 {{ include_html("snippets/analisis-de-empresas/sp500/ibm/recorrido.html", anim_shell="on") }}
 
+Una respuesta de personal puede cerrar la consulta del empleado. Un asiento preparado sigue pendiente hasta que queda autorizado y registrado en el periodo correcto.
+
 ## El punto de partida
 
 AskHR lleva años desarrollándose. IBM explica que en 2025 incorporó watsonx Orchestrate para ampliar sus capacidades de IA generativa y automatización. La compañía describe unos ochenta procesos automatizados y un modelo de atención en dos niveles. Las consultas habituales pueden resolverse mediante el agente y los asuntos complejos pasan a especialistas. El trabajo anterior de simplificación e integración importa porque una interfaz conversacional necesita acceso a servicios que funcionen por detrás.

@@ -52,6 +52,8 @@ La calidad de una preparación depende del uso que se dará al documento. Una le
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amgen/recorrido.html", anim_shell="on") }}
 
+Revisar el resumen de una reunión permite corregir una atribución. En la línea de envasado de Breda importa localizar las unidades afectadas antes de liberar el lote.
+
 ## La escala de acceso a Copilot
 
 [Microsoft publicó en mayo de 2024](https://www.microsoft.com/en/customers/story/1770157430043720426-amgen-inc-microsoft-copilot-for-microsoft-365-health-provider-en-united-states) que Amgen había pasado de 300 usuarios del programa de acceso temprano a 20.000 empleados con acceso mundial. La compañía organizó demostraciones para líderes y nombró patrocinadores regionales. La cifra da escala a la disponibilidad en aquel momento. No establece cuántas personas usaban el producto cada semana ni cuántas reuniones preparaban con él.

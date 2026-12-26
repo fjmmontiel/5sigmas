@@ -31,6 +31,8 @@ The two queues have different owners and closure criteria. An invoice is complet
 
 {{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/recorrido.html", anim_shell="on") }}
 
+An invoice can have every field legible and still be held up by a discrepancy with the order. The second check determines when payment can be authorised.
+
 ## The business behind the workflows
 
 The company sells products, instruments and services to organisations needing specialised equipment and supplies. That activity produces supplier invoices and customer requests with very different characteristics. Lower administrative costs may improve a contract’s margin or release team capacity. Establishing which effect occurred requires linking measured work to expenditure that changes.

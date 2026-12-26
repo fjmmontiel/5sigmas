@@ -22,6 +22,8 @@ UBS describes an assistant called Red for finding internal information and a sol
 
 {{ include_html("snippets/analisis-de-empresas/europa/ubs/recorrido.html", anim_shell="on") }}
 
+An adviser can reopen a document before replying. A dismissed alert drops out of the analyst’s queue, which makes a sample of dismissals worth checking.
+
 ## What it costs to serve clients and control risk
 
 In 2025 UBS reported revenue of $49.573 billion and net profit attributable to shareholders of $7.767 billion. Invested assets amounted to $7.005 trillion. Global Wealth Management reported revenue of $25.960 billion, the largest figure among the business divisions. Invested assets measure the assets serviced under the group's definition, which includes certain double counts. They are distinct from bank revenue. [2025 annual report, printed pp. 8 and 63][annual]

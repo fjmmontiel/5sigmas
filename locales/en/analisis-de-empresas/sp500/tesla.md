@@ -81,6 +81,8 @@ User experience includes understanding which task remains theirs. Marketing sugg
 
 A favourable result in a limited test needs interpretation within its conditions. Serious events are infrequent and require sufficient exposure to estimate rates precisely. No events in a small sample leaves uncertainty. A responsible decision should communicate observed outcomes alongside the extent of that uncertainty and conditions not covered by the study.
 
+[NHTSA’s classification of driver assistance technologies](https://www.nhtsa.gov/vehicle-safety/driver-assistance-technologies) helps interpret who is responsible for driving. To compare versions of FSD (Supervised), I would distinguish distance where the feature was available, distance where it was used and distance after the driver took over. Dropping that last portion can remove the very situation that prompted the intervention.
+
 ## Assistance requires room to take control
 
 Tesla Support defines FSD (Supervised) as driver assistance requiring active supervision and says it does not make the vehicle autonomous. The [official FSD page](https://www.tesla.com/support/fsd) assigns attention and intervention capability to the driver. That condition describes product use. It does not measure crashes, interventions per trip or safety against an alternative. The distinction matters when assessing a subscription: assistance may reduce some tasks without transferring responsibility for driving.
@@ -142,6 +144,8 @@ Suppose a cohort of 1,000 eligible vehicles and a hypothetical &#36;100 monthly 
 Break-even in that example is 500 active subscribers. Each contributes &#36;80 before assumed fixed monthly cost. The threshold is 50% of the eligible cohort. Assessing retention would require tracking cancellations and new sign-ups, and separating upfront payments. If the fee or service cost changes, the threshold changes too. Initial attachment alone does not determine investment recovery.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/tesla/coste.html", anim_shell="on") }}
+
+## The trip threshold per vehicle
 
 For the fleet, assume 300 monthly trips per vehicle, a &#36;15 average fare and &#36;5 variable cost per trip. Contribution is &#36;3,000. After &#36;2,500 in monthly depreciation, insurance and allocated support, &#36;500 remains. At 200 trips contribution falls to &#36;2,000 and the balance to −&#36;500. These are illustrative assumptions, with empty travel included in the &#36;5 average.
 

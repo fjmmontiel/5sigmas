@@ -49,6 +49,8 @@ A GE Aerospace executive quoted in the announcement attributed 60% earlier lead 
 
 The source does not give the number of events, initial lead time or detailed definition of detection. A 45% increase in a rate can start from very different levels. Halving false alerts could mean less review work, provided coverage and the observation period remain the same. Without the corresponding counts, it is impossible to estimate how many visits changed date or how many days of service were recovered.
 
+CFM distinguishes [LEAP engine health monitoring](https://www.cfmaeroengines.com/press-articles/cfm-advances-leap-engine-health-monitoring) from its [fleet support services](https://www.cfmaeroengines.com/services/asset-support). I would match each recommendation to the spare reservation and intervention date. An engine and landing gear can share the same aircraft maintenance window. Crediting both systems independently with all the ground time recovered would double the benefit.
+
 ## The lead time that allows action
 
 Suppose two warnings concern comparable situations. One arrives before the aircraft's scheduled stop. The other arrives after that window has passed. Even if both correctly identify a condition, their value may differ. The first allows a schedule change to be considered alongside several options. The second may require a decision with little notice and higher coordination costs.

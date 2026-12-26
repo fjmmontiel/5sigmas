@@ -48,6 +48,10 @@ Los términos del sitio describen el uso de la imagen para proporcionar el tono.
 
 {{ include_html("snippets/analisis-de-empresas/puig/tono-y-compra.html", anim_shell="on") }}
 
+Una persona que rechaza el tono en pantalla puede desaparecer de la evaluación posterior a la compra. Para leer la cifra de Charlotte Tilbury conviene reconstruir quién recibió la recomendación, quién compró ese producto y quién llegó a valorarlo dentro del plazo. La opinión de quien abandonó la cesta sigue siendo desconocida.
+
+{{ include_html("snippets/analisis-de-empresas/puig/contraste.html", anim_shell="on") }}
+
 ## El tono que falta en la cesta
 
 Hay un detalle de la nota que cambia el alcance del titular. El lector está en una página de correctores, mientras que la base descrita abarca herramientas para productos de rostro. Ni los millones de emparejamientos anunciados en la página ni los 66.896 de la nota nos dicen cuántas personas diferentes buscaron ese corrector. Una misma persona puede repetir la foto o buscar una base y después un corrector. La página que podemos consultar es la de Estados Unidos. La procedencia de la muestra queda abierta. [Nota metodológica de la marca][P1]

@@ -44,6 +44,8 @@ The FY25 results presentation put the German chatbot’s solution rate at 55% an
 
 **Illustrative workflow.** Someone asks about a charge on a mobile bill. The assistant captures the request and can provide information available for that customer after appropriate identification. If the explanation does not resolve the question or the customer asks for a person, the case goes to an advisor. Value depends on whether the advisor receives enough context and the customer avoids repeating the enquiry. This sequence illustrates a possible process, with hypothetical decisions and timing.
 
+## What a resolved enquiry means to the customer
+
 Resolution can mean several things. A conversation may close because an answer was given, because the customer abandoned it or because the issue was solved. If the same customer returns the next day, the initial closure may have shifted the cost. Evaluation should define a single issue and a follow-up window. The published solution rate alone does not provide enough detail to reconstruct that definition.
 
 Savings do not depend only on reducing human calls. An advisor may spend longer on complex cases when the assistant absorbs simple requests. Average human-call duration could rise while total cost falls. Measuring only the duration of calls handled by people would penalise this mix change. The comparison needs to include automated contacts, transfers, review time and queries left open.
@@ -56,7 +58,7 @@ An explanation should also be distinguished from a completed change. Giving a bi
 
 A commercial comparison should separate customers who chose the assistant from those offered assistance. People accepting an automated option may have different issues. Comparing eligible groups, with comparable assignment where feasible, reduces that bias. With observational data, differences in reason, tenure and channel should be shown. A lack of comparability limits any causal conclusion.
 
-### Measuring cost per resolved query
+## Measuring cost per resolved query
 
 A hypothetical example compares 1,000 equivalent initial queries over a seven-day window. Under the usual process, 800 are resolved without another contact and full cost is €5,000. Cost per resolved query is €6.25. With the assisted process, 880 are resolved and total cost is €4,400. Unit cost falls to €5. These are our assumptions and are not Telekom results.
 
@@ -119,13 +121,15 @@ Coverage of an event does not end when an action is executed. Demand can rise ag
 
 Comparing rules and agents requires a common expectation for each. A rule can perform well for a known event with a stable pattern. The agent’s incremental value may lie in incomplete signals or unusual combinations. Comparing easy incidents under the old method with complex ones under the new method would reflect selection. Results should be reported by category and complexity.
 
-### Measuring impact per comparable incident
+## Measuring impact per comparable incident
 
 Suppose there are ten comparable incidents, each with 1,000 potentially affected users. Under the usual process, average observed impact is 18 minutes per user and under the assisted process it is 12. The total falls from 180,000 to 120,000 user-minutes, a difference of 60,000. The example assumes equivalent groups and no overlap between users and incidents. It is not a Telekom result.
 
 If each avoided user-minute is hypothetically valued at €0.02, estimated benefit is €1,200. With €900 of incremental operation and supervision cost for those incidents, the balance is €300. The €0.02 is an evaluation assumption and is neither an observed price nor billed revenue. If actual value were below €0.015 per minute, the benefit would not cover €900. The threshold shows how much the decision depends on that valuation.
 
 {{ include_html("snippets/analisis-de-empresas/europa/deutsche-telekom/resultado.html", anim_shell="on") }}
+
+## The cost of a network outage
 
 Valuation needs to consider the type of impact. A minute of degraded service may cost less than a minute without service. Users may appear in several incidents and totals need to avoid duplication. An aggregate measure can hide areas with worse experience. Distribution by area, duration and severity should be shown alongside complaints and recurring incidents.
 

@@ -29,6 +29,8 @@ Applied Materials operates at two points in that chain. It manufactures semicond
 
 {{ include_html("snippets/analisis-de-empresas/sp500/applied-materials/recorrido.html", anim_shell="on") }}
 
+Checking a tool before it leaves Tampines creates a factory record. A later diagnosis needs to connect that record to the configuration the customer actually runs.
+
 For Applied, effective inspection may reduce rework and delivery delays. For the customer fab, useful diagnosis may reduce downtime and protect production. Value depends on a signal leading to a correct action. A dismissed alert also consumes technician time. Evaluation needs to follow each journey to an accepted piece or a chamber returned to service. Installed-base figures establish infrastructure reach while leaving open the net benefit of each intervention.
 
 The business decision is how far to expand inspection and connected service after an initial deployment. An owner needs to know defect coverage, the cost of reviewing alerts and availability outcomes. They also need to distinguish costs avoided by Applied from benefits captured by the customer. An improvement may strengthen a service relationship without generating an immediate additional sale. Budgeting expansion requires separating observed results, hypotheses about mechanisms and cost scenarios that remain to be tested.

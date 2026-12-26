@@ -35,6 +35,8 @@ Preparation quality depends on the document’s intended use. Reading to recall 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/amgen/recorrido.html", anim_shell="on") }}
 
+Reviewing meeting notes allows a mistaken attribution to be corrected. On the Breda packaging line the priority is locating affected units before batch release.
+
 ## The scale of Copilot access
 
 [Microsoft reported in May 2024](https://www.microsoft.com/en/customers/story/1770157430043720426-amgen-inc-microsoft-copilot-for-microsoft-365-health-provider-en-united-states) that Amgen had moved from 300 early-access users to 20,000 employees with access worldwide. The company organised demonstrations for leaders and appointed regional sponsors. The figure indicates the scale of availability at that time. It does not establish how many people used the product each week or how many meetings they prepared with it.

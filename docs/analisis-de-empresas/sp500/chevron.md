@@ -48,6 +48,8 @@ Chevron presenta dos aplicaciones con cometidos diferentes. APOLO ayuda a prepar
 
 {{ include_html("snippets/analisis-de-empresas/sp500/chevron/recorrido.html", anim_shell="on") }}
 
+Antes de asignar capital a un pozo conviene separar el tiempo que cuesta recuperar un informe del que exige contrastar la previsión con la producción observada.
+
 ## La referencia anterior
 
 Los equipos disponían de datos históricos y de la experiencia acumulada de especialistas. Preparar una previsión comparable exigía organizar información y aplicar criterios comunes. La búsqueda de antecedentes también dependía de localizar mapas, registros y estudios que podían estar repartidos entre sistemas. La tecnología nueva se incorpora a una organización que ya tenía métodos de trabajo y responsabilidades de revisión.

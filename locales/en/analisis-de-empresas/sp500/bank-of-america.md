@@ -31,6 +31,8 @@ In corporate banking, a specialist receives a treasury question. AskGPS retrieve
 
 {{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/recorrido.html", anim_shell="on") }}
 
+Guidance a representative can read during a call and a treasury proposal requiring approval face different review deadlines.
+
 The processes share access to guidance during work. A call requires an immediate response and continuity in conversation. A treasury query may require checking documents from several areas before responding. Times, risks and owners differ. A combined average would obscure these differences and make expansion decisions harder.
 
 The first hypothesis is that time saved per call exceeds assistance cost without increasing repeat contacts. In the second, document search should reduce specialist hours per validated answer. Both tests need closure outcomes compared with usual guidance and search. User volume alone leaves both questions open.

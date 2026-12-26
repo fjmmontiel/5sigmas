@@ -4,7 +4,7 @@ description: "Qué puede cerrar el asistente de voz y cómo medir la asistencia 
 lang: es
 seo_title: "Mapfre: el asistente de voz completa más del 60 % de las solicitudes que atiende sin pasar a un gestor"
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video_date: 2026-12-21
 video: 19_mapfre-video.mp4
 video_poster: 19_mapfre-video.jpg
@@ -120,6 +120,10 @@ Una supervisión eficaz también necesita saber qué ocurrió después de la der
 En los nueve meses hasta septiembre de 2026, el ratio combinado de Autos de Iberia fue 96,0 %, una mejora de 2,5 puntos porcentuales que Mapfre atribuyó a medidas técnicas. Mapfre suma los ratios de siniestralidad y de gastos, ambos con primas imputadas netas de reaseguro como denominador. El perímetro Iberia incluye España y Portugal. Autos de Brasil alcanzó el 105,0 %, un aumento de 3,6 puntos. Un ratio puede cambiar con tarifas, frecuencia, coste de reparar y composición de pólizas. La cifra de voz, publicada después, observa una parte de un flujo específico. [Mapfre, resultados 9M26, apartados Iberia y Brasil][M10] · [Mapfre, definiciones 9M26, p. 30][M11]
 
 Compararía averías, baterías y pinchazos equivalentes por canal y zona, conservando el acceso al gestor. Contaría cuántas solicitudes válidas llegan al sistema de despacho sin rehacer datos. Luego mediría grúas asignadas, tiempo hasta la asistencia efectiva, solicitudes repetidas y errores de ubicación resueltos, incluida la parte del trabajo que pasa al gestor. El coste útil es el coste total por asistencia correcta, desde que entra la petición hasta que se presta el servicio. Esa medida permite distinguir una llamada completada más rápido de una ayuda que llega antes. [Mapfre, asistente de voz][M1] · [Mapfre, asistencia desde la app][M2]
+
+Incluso con la orden correcta, el resultado dependerá de la flota disponible. Compararía llegadas y segundas llamadas dentro de la misma zona, franja y clase de asistencia. Mezclar una noche de temporal con una tarde tranquila cargaría al asistente con el efecto de la disponibilidad de grúas.
+
+{{ include_html("snippets/analisis-de-empresas/mapfre/contraste.html", anim_shell="on") }}
 
 ## Dónde espera el conductor a la grúa
 

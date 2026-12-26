@@ -2,7 +2,7 @@
 title: 'ArcelorMittal: medir el acero a tiempo para decidir en planta'
 description: La trazabilidad y la geometría de palanquillas en Gijón y los límites económicos de extender la optimización industrial.
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: es
 seo_title: "ArcelorMittal: medir el acero a tiempo para decidir en planta"
 video_date: 2026-12-21
@@ -34,11 +34,11 @@ video_chapters:
 
 Una palanquilla sale de la colada y se prepara para pasar al laminado. El equipo necesita saber qué pieza es y si su sección tiene la geometría prevista. Si la medida llega tarde, una desviación puede descubrirse después de consumir tiempo y recursos en la línea. Si la identidad es incorrecta, incluso una medida precisa puede llevar a una decisión sobre el bloque equivocado. El responsable de producción necesita relacionar la lectura con la pieza antes de decidir cómo continuar.
 
-La situación es ilustrativa. En Gijón, ArcelorMittal ha descrito cómo ATRACKSYST incorpora medidas geométricas al sistema de control de procesos y cómo un dispositivo portátil recupera la identidad de piezas en el parque de almacenamiento. Son funciones distintas. La primera lleva varios meses en producción según la compañía. La segunda alcanzó un 96 % de identificación correcta en una muestra de 144 palanquillas durante su validación industrial. [A5] [A6]
+La situación es ilustrativa. En Gijón, ArcelorMittal ha descrito cómo ATRACKSYST incorpora medidas geométricas al sistema de control de procesos y cómo un dispositivo portátil recupera la identidad de piezas en el parque de almacenamiento. Son funciones distintas. La primera lleva varios meses en producción según la compañía. La segunda alcanzó un 96 % de identificación correcta en una muestra de 144 palanquillas durante su validación industrial. [A5][A5], [A6][A6]
 
 **Interpretación propia.** La oportunidad económica está en intervenir sobre la pieza correcta cuando todavía hay margen para actuar. La evidencia pública permite seguir el dato hasta el control de laminación y conocer una validación de reidentificación. Falta medir cuántas decisiones cambiaron, quién las tomó y qué coste se evitó. Una lectura más rápida puede ayudar al operario, pero el retorno depende de la intervención efectiva y de los errores que introduzca el nuevo proceso.
 
-La tesis favorable es que unir identidad, geometría y decisión reduzca revisiones y reprocesos sin aumentar los emparejamientos erróneos. Otra explicación es que buena parte del beneficio proceda de mejorar la captura y la trazabilidad existentes, con una contribución adicional del modelo todavía abierta. La comparación debe conservar las condiciones de planta y medir el recorrido completo. [A4] [A5] [A6]
+La tesis favorable es que unir identidad, geometría y decisión reduzca revisiones y reprocesos sin aumentar los emparejamientos erróneos. Otra explicación es que buena parte del beneficio proceda de mejorar la captura y la trazabilidad existentes, con una contribución adicional del modelo todavía abierta. La comparación debe conservar las condiciones de planta y medir el recorrido completo. [A4][A4], [A5][A5], [A6][A6]
 
 ## La huella precede al modelo
 
@@ -53,7 +53,7 @@ En la memoria de 2012 aparece Billetrack, desarrollado en el centro de I+D de Av
 
 **Interpretación propia.** Una marca física puede servir como vínculo entre dos registros separados. Para que el vínculo sea útil, la captura debe ser suficientemente clara y el sistema debe distinguir piezas parecidas. Si la superficie cambia durante el trayecto, el identificador original puede seguir existiendo en la base de datos aunque la fotografía ya no permita recuperarlo. La consecuencia operativa es una pieza cuyo historial necesita revisión antes de continuar.
 
-El documento de 2012 no publica una tasa de acierto ni confirma que el plan argentino se ejecutara. La conexión con ATRACKSYST es el problema físico de identificación. La continuidad del código, de los modelos o de la infraestructura entre ambos proyectos queda por demostrar. [A2] [A4]
+El documento de 2012 no publica una tasa de acierto ni confirma que el plan argentino se ejecutara. La conexión con ATRACKSYST es el problema físico de identificación. La continuidad del código, de los modelos o de la infraestructura entre ambos proyectos queda por demostrar. [A2][A2], [A4][A4]
 
 Otro estudio de 2012 muestra una forma diferente de llevar datos a una decisión de planta. Molleda y colaboradores describieron un sistema de apoyo para evaluar soldaduras de bandas instalado en dos líneas de galvanizado y una de hojalata. Combinaba variables mecánicas y eléctricas con datos históricos de soldaduras comparables. Los técnicos conservaban la decisión final. Los resultados experimentales publicados se referían a dos años de uso en una línea de galvanizado. [A3]
 
@@ -67,7 +67,7 @@ En abril de 2026 la empresa describió la validación del análisis geométrico 
 
 {{ include_html("snippets/analisis-de-empresas/arcelormittal/avisos.html", anim_shell="on") }}
 
-En las campañas de validación, la compañía indicó que el personal pudo identificar desviaciones asociadas a condiciones inestables y tomar decisiones correctivas. En junio comunicó varios meses de operación de la medición geométrica en producción. Participaron los equipos de Producción, IT e I+D. Las fuentes permiten identificar al personal de planta como usuario de la información. No detallan qué umbral provoca una parada ni acreditan una orden automática de rechazo o liberación de cada pieza. [A5] [A6]
+En las campañas de validación, la compañía indicó que el personal pudo identificar desviaciones asociadas a condiciones inestables y tomar decisiones correctivas. En junio comunicó varios meses de operación de la medición geométrica en producción. Participaron los equipos de Producción, IT e I+D. Las fuentes permiten identificar al personal de planta como usuario de la información. No detallan qué umbral provoca una parada ni acreditan una orden automática de rechazo o liberación de cada pieza. [A5][A5], [A6][A6]
 
 **Interpretación propia.** Para el responsable del turno, el dato puede cambiar qué se revisa y cuándo. Si aparecen varias desviaciones asociadas a una condición de proceso, podría solicitar una comprobación antes de que más material avance. Esa intervención es una posibilidad ilustrativa. La nota corporativa confirma que hubo decisiones correctivas durante la validación, sin publicar la secuencia completa de cada caso ni el número de toneladas afectadas.
 
@@ -81,7 +81,7 @@ Una evaluación útil conservaría el identificador, la medida, el límite aplic
 
 El porcentaje corresponde a la muestra de validación. La nota no publica el número exacto de aciertos, la regla de redondeo, una matriz de errores ni resultados separados por condición superficial. Tampoco ofrece el volumen diario procesado con el dispositivo o la cobertura de todo el parque. La validación en condiciones reales aporta evidencia de viabilidad. Para estimar la fiabilidad cotidiana haría falta conocer la distribución de las piezas y las circunstancias en que el sistema no encuentra una identidad.
 
-En abril, ArcelorMittal describió EfficientNet para predecir la orientación de las palanquillas antes del procesamiento de imágenes. La segmentación filtra zonas irrelevantes y el equipo amplió el conjunto de entrenamiento con imágenes recientes de Gijón. Estas funciones pertenecen al trabajo de visión para trazabilidad. La descripción no identifica EfficientNet como el método que calcula la geometría ni permite atribuirle por sí solo el 96 % de la validación portátil. [A5] [A6]
+En abril, ArcelorMittal describió EfficientNet para predecir la orientación de las palanquillas antes del procesamiento de imágenes. La segmentación filtra zonas irrelevantes y el equipo amplió el conjunto de entrenamiento con imágenes recientes de Gijón. Estas funciones pertenecen al trabajo de visión para trazabilidad. La descripción no identifica EfficientNet como el método que calcula la geometría ni permite atribuirle por sí solo el 96 % de la validación portátil. [A5][A5], [A6][A6]
 
 **Interpretación propia.** Hay tres resultados que un registro operativo debería distinguir. Una pieza correctamente identificada puede continuar con su historial. Una pieza sin identificación puede requerir una revisión manual. Una asociación equivocada puede trasladar un historial incorrecto a las etapas siguientes. Las consecuencias dependen del grado de acero, de las verificaciones posteriores y de si el error se detecta antes de laminar. El coste de cada resultado puede diferir mucho.
 
@@ -97,13 +97,13 @@ El segmento reúne operaciones europeas de productos planos y largos. Su EBITDA 
 
 {{ include_html("snippets/analisis-de-empresas/arcelormittal/horno.html", anim_shell="on") }}
 
-La información de noviembre preveía la puesta en marcha del horno eléctrico de Gijón en el cuarto trimestre y una rampa posterior. El 10 de diciembre la compañía anunció que había obtenido la primera colada. El 18 comunicó que la primera se produjo el día 9 y que el Tren de Alambrón laminó por primera vez acero de la nueva ruta el día 11. Las expediciones comenzaron el 16. Las tres primeras coladas dieron lugar a 307 toneladas de alambrón en 123 rollos destinados a seis clientes españoles. [A10] [A11]
+La información de noviembre preveía la puesta en marcha del horno eléctrico de Gijón en el cuarto trimestre y una rampa posterior. El 10 de diciembre la compañía anunció que había obtenido la primera colada. El 18 comunicó que la primera se produjo el día 9 y que el Tren de Alambrón laminó por primera vez acero de la nueva ruta el día 11. Las expediciones comenzaron el 16. Las tres primeras coladas dieron lugar a 307 toneladas de alambrón en 123 rollos destinados a seis clientes españoles. [A10][A10], [A11][A11]
 
-La capacidad anunciada de la instalación es de 1,1 millones de toneladas anuales para abastecer los trenes de carril y alambrón. Las primeras entregas acreditan un inicio comercial declarado, con controles de calidad superados según la empresa. La curva de producción y la homologación de productos continuaban durante los meses siguientes. La capacidad nominal no representa el volumen producido en diciembre ni la utilización estabilizada. [A10] [A11]
+La capacidad anunciada de la instalación es de 1,1 millones de toneladas anuales para abastecer los trenes de carril y alambrón. Las primeras entregas acreditan un inicio comercial declarado, con controles de calidad superados según la empresa. La curva de producción y la homologación de productos continuaban durante los meses siguientes. La capacidad nominal no representa el volumen producido en diciembre ni la utilización estabilizada. [A10][A10], [A11][A11]
 
 El informe financiero de 2024 situaba la inversión del horno en 213 millones de euros y preveía la primera colada en el primer trimestre de 2026. La fecha real comunicada en diciembre permite ver por qué una previsión de inversión y un hito de operación necesitan seguimiento separado. Los 213 millones corresponden al proyecto industrial físico. No son un presupuesto de IA ni el coste de ATRACKSYST. [A12]
 
-**Interpretación propia.** La nueva ruta puede modificar la mezcla de material, el consumo energético y las condiciones de operación. Para medir el efecto de la trazabilidad habría que separar el periodo de arranque del funcionamiento estable y comparar piezas bajo condiciones equivalentes. Las reducciones de emisiones anunciadas para el horno dependen de la ruta y de su desarrollo previsto. La empresa señala una reducción superior al 80 % para los productos frente al proceso anterior al completar la curva y superior al 35 % para la huella del conjunto de Asturias. La disponibilidad de electricidad renovable condiciona la operación descrita. Esas cifras no miden el impacto ambiental del algoritmo. [A10] [A11]
+**Interpretación propia.** La nueva ruta puede modificar la mezcla de material, el consumo energético y las condiciones de operación. Para medir el efecto de la trazabilidad habría que separar el periodo de arranque del funcionamiento estable y comparar piezas bajo condiciones equivalentes. Las reducciones de emisiones anunciadas para el horno dependen de la ruta y de su desarrollo previsto. La empresa señala una reducción superior al 80 % para los productos frente al proceso anterior al completar la curva y superior al 35 % para la huella del conjunto de Asturias. La disponibilidad de electricidad renovable condiciona la operación descrita. Esas cifras no miden el impacto ambiental del algoritmo. [A10][A10], [A11][A11]
 
 ## Programar una acería exige elegir entre planes
 

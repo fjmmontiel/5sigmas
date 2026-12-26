@@ -52,6 +52,8 @@ Suppose the buyer is looking for a business operating in a particular region. Tw
 
 The 2025 report describes a platform using machine learning to assess the likelihood of successful transactions and automate part of the preparation of pitches, teasers and contracts. The bank presents the service for small and medium-sized businesses with EBITDA between €1 million and €20 million. It reports activity in seven countries and more than 450 signed mandates and over 3,000 leads since launch across Italy, Germany, Austria and Romania. The two geographical references have different scopes. [2025 annual report, p. 54][annual]
 
+## From a mandate to a completed deal
+
 A signed mandate records the engagement of the service. An identified opportunity may be a candidate worth examining, a potential match or a commercial lead, depending on the bank’s definition. The publication uses the word “leads” and provides no definition here that would allow a reader to reconstruct a complete funnel. It also does not specify whether each lead belongs to a single mandate. Dividing the two counts would produce a number with no basis for interpretation as a closing rate. That would require completed transactions and the population of mandates from which they arose.
 
 The Barone and Re Roberto case shows why the banking relationship matters. An acquisition can require financing, advice and decisions about the wealth received by the seller. According to the report, UniCredit participated in these roles in the first closing it disclosed. The prices of each service, loan terms and the cost of winning the transaction are not published there. Revenue from financing also depends on its duration, funding costs and the risk assumed. Adding the loan principal to advisory fees would give a misleading measure of revenue.
@@ -61,6 +63,8 @@ To assess the tool’s contribution, the path of the case would need to be recon
 Confidentiality shapes the process. A seller may prefer that certain competitors do not learn of an intention to sell. A buyer may want to limit the information that circulates before appropriate agreements are signed. The proposed list must be useful to the client and respect contact restrictions. If a recommendation violates a restriction, correcting it can consume more time than the initial saving. Quality measures should record rejections for incompatibility and lack of permission, together with the reasons for corrections.
 
 A useful service measure would separate speed from quality. Time to the first list is easy to record. It should be accompanied by the number of candidates accepted by the client, conversations initiated and agreements reached within a defined period. Transactions can take months and some fail because of price, financing or changes in strategy. A recent mandate still open needs different treatment from one closed without success. Comparing them as if they had the same time to mature would distort the evaluation.
+
+UniCredit describes advisory services within [Client Solutions](https://www.unicreditgroup.eu/en/strategy/business/client-solutions.html) and the customer relationship in its [corporate banking offering](https://www.unicreditgroup.eu/en/strategy/business/corporate.html). To attribute a lead to DealSync, I would check when both teams first contacted the counterparty. If discussions were already under way, the suggestion’s value might lie in reviving them before the mandate expired.
 
 ## An accepted list is not yet a transaction
 
@@ -99,6 +103,8 @@ A hypothetical example makes the threshold visible. Assume one hundred comparabl
 If assisted search reduced the cost to €10,000 per mandate and maintained twenty closings, the margin would rise to €1 million. The €200,000 improvement would depend on the lower cost including review, data and system operation. With eighteen closings, revenue would be €1.8 million and the margin would return to €800,000. In this example, losing two closings eliminates the saving. With seventeen closings the margin would fall to €700,000. The hypothesis that the tool creates value can fail even if it prepares lists faster.
 
 {{ include_html("snippets/analisis-de-empresas/europa/unicredit/avisos.html", anim_shell="on") }}
+
+## The value of an additional opportunity
 
 The calculation changes if the bank charges a fixed component, if fees depend on transaction value or if saved time allows more mandates to be accepted. To measure that last effect, it is worth checking whether the freed capacity is actually used. Fewer hours per case can improve service times without reducing the quarter’s payroll. The benefit might come through handling more transactions, provided demand exists and the team retains enough time to negotiate and execute them.
 

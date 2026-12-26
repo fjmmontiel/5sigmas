@@ -81,6 +81,8 @@ Para reconstruir una estimación de horas, el equipo necesita saber cuántas con
 
 La supervisión puede empezar con una muestra semanal de respuestas. Una fecha correcta en el momento de consulta puede dejar de serlo después de un cambio de suministro. Separar errores de información de cambios posteriores ayuda a identificar qué parte del trabajo corresponde al asistente y cuál a la dinámica normal del pedido.
 
+El [informe anual de AMD](https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm) sitúa la disponibilidad en el contexto de la cadena de suministro. La [documentación de Oracle sobre reservas](https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/25d/fascp/keep-availability-in-global-order-promising-and-inventory-management-synchronized.html) ilustra un problema que se puede probar con independencia del proveedor de software. Si dos clientes consultan el último lote y uno lo reserva, ¿cuándo deja el otro de ver la fecha anterior? Registraría ese intervalo antes de valorar el tiempo ahorrado por respuesta.
+
 ## Una fecha depende de que el inventario siga vigente
 
 AMD describe un asistente generativo conectado a SAP para consultar asignación y disponibilidad de pedidos. Su [caso de programación](https://www.amd.com/en/blogs/2025/transforming-order-scheduling-with-generative-ai.html) contrasta un tiempo de respuesta de 20–30 minutos con un objetivo inferior a dos y estima 3.000 horas ahorradas al año. No publica número de tareas, uso medido, errores ni coste. Una respuesta rápida solo ayuda si el inventario no cambió mientras se preparaba la promesa.

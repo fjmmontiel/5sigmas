@@ -46,6 +46,8 @@ El resultado que importa a la empresa cliente es que el servicio vuelva a funcio
 
 {{ include_html("snippets/analisis-de-empresas/sp500/palo-alto-networks/recorrido.html", anim_shell="on") }}
 
+La respuesta que recibe un cliente y el diagnóstico que recibe un técnico interno tienen destinatarios distintos. En ambos casos, una reapertura revela trabajo que el primer cierre dejó pendiente.
+
 Palo Alto Networks opera dos mesas que conviene separar. Una atiende a clientes de sus productos de seguridad y otra ayuda a los trabajadores de la propia compañía. En la primera, la dirección describió un asistente interno empleado en casos de seguridad de red. En la segunda, un caso publicado por la empresa explica cómo su mesa global utilizó experiencia digital para investigar problemas antes de recibir determinadas solicitudes. Los usuarios, los datos y los responsables de aceptar el resultado son distintos. La evaluación debe seguir ambas cadenas sin sumar sus resultados como si pertenecieran a una sola población.
 
 La distinción también evita una lectura comercial engañosa. La asistencia al personal puede mejorar la capacidad de servicio de un proveedor, aunque el cliente no compre un producto adicional de IA. La mesa interna puede ahorrar tiempo a trabajadores de otros departamentos sin producir ingresos directos. El negocio debe decidir cuánto invertir en cada flujo y qué evidencia pedir antes de ampliar el uso. Una reducción de minutos en un piloto ofrece una pista. El coste por caso aceptado y las incidencias evitadas permiten comprobar si esa pista se convierte en una mejora operativa.

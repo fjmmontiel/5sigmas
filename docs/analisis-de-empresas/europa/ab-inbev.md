@@ -41,6 +41,8 @@ En una cervecería, otra decisión afecta a la energía consumida para mantener 
 
 {{ include_html("snippets/analisis-de-empresas/europa/ab-inbev/recorrido.html", anim_shell="on") }}
 
+Una visita recomendada puede sustituir otra que el vendedor habría hecho igualmente. El resultado comercial se aprecia mejor al sumar el margen de todas las tiendas de la ruta.
+
 ## Lo que vende el grupo y lo que pasa por BEES
 
 AB InBev registró ingresos de 59.320 millones de dólares en 2025, frente a 59.768 millones en 2024. El EBITDA normalizado pasó de 20.958 a 21.223 millones. La empresa define el EBITDA normalizado como medida financiera ajena a las NIIF. Su conciliación parte del resultado atribuible a los accionistas y ajusta, entre otros elementos, impuestos, financiación, partidas no subyacentes y depreciación y amortización. La medida ayuda a seguir el desempeño operativo según la definición del grupo. Su importe no representa flujo de caja disponible. [AB InBev, Form 20-F 2025](https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm).

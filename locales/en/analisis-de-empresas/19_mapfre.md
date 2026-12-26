@@ -4,7 +4,7 @@ description: "What the voice assistant can complete and how to measure the roads
 lang: en
 seo_title: "Mapfre: over 60% of requests handled by voice completed without an agent"
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video_date: 2026-12-21
 video_takeaways:
   - "The direction of travel matters when dispatching a recovery vehicle."
@@ -100,6 +100,10 @@ Effective oversight also needs to follow what happens after a handoff. If an age
 In the nine months to September 2026, the Iberia motor combined ratio was 96.0%, an improvement of 2.5 percentage points that Mapfre attributed to technical measures. Mapfre adds the claims and expense ratios, both using earned premiums net of reinsurance as the denominator. Iberia includes Spain and Portugal. Brazil’s motor ratio reached 105.0%, up 3.6 points. Pricing, claim frequency, repair costs and policy mix can all move the ratio. The later voice figure measures a subset of a specific workflow. [Mapfre, 9M26 results, Iberia and Brazil sections][M10] · [Mapfre, 9M26 definitions, p. 30][M11]
 
 Compare equivalent breakdowns, battery problems and punctures by channel and area, retaining access to a human agent. Count valid requests reaching dispatch without re-entering data. Then measure tow trucks assigned, time to assistance, repeat requests and resolved location errors, including any work handed off to an agent. The meaningful cost is the total per successful assistance case, from receipt to service. That distinguishes a request completed sooner from help arriving sooner. [Mapfre, voice assistant][M1] · [Mapfre, app-based assistance][M2]
+
+Even a correct dispatch depends on fleet availability. I would compare arrivals and repeat calls within the same area, time slot and type of assistance. Pooling a stormy night with a quiet afternoon would charge the assistant for the effect of tow truck availability.
+
+{{ include_html("snippets/analisis-de-empresas/mapfre/contraste.html", anim_shell="on") }}
 
 ## Where is the driver waiting for the tow truck?
 

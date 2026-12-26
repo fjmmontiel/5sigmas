@@ -48,6 +48,8 @@ Antes de una visita al taller, el planificador necesita prever qué materiales h
 
 {{ include_html("snippets/analisis-de-empresas/sp500/ge-aerospace/recorrido.html", anim_shell="on") }}
 
+El hallazgo en un álabe solo puede adelantar una reparación si el equipo consigue la pieza adecuada. El número de serie enlaza la inspección con la reserva de material.
+
 Son dos relojes distintos. Los minutos de una inspección pertenecen al trabajo del técnico. Los días de una visita dependen también de piezas, capacidad, esperas y aceptación. Sumar ambos resultados produciría una medida sin unidad útil. Para estudiar el retorno conviene observar cómo cada cambio afecta su propio cuello de botella y qué parte del valor recibe la aerolínea o el proveedor.
 
 Las cifras públicas proceden de GE y describen despliegues seleccionados. Permiten formular hipótesis concretas sobre productividad y previsibilidad. Para convertirlas en una decisión de ampliación hacen falta denominadores, periodos y costes comparables. La calidad y el cumplimiento de los criterios de aceptación siguen siendo condiciones previas para valorar cualquier tiempo recuperado.

@@ -5,7 +5,7 @@ description: Claims · Reading, checking and escalating · Office work · From a
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -23,6 +23,8 @@ video_takeaways:
 Allianz publishes specific claims examples in Germany and Australia. It also describes the evolution of AllianzGPT from a search tool into a shared work platform. These are different uses. For claims, cost per correctly resolved file and customer experience matter. For office work, the measure is time to a reviewed document or task. Adoption figures help establish reach, while return requires measuring full costs and outcomes. [Allianz, claims examples](https://www.allianz.com/en/mediacenter/news/articles/260318-responsible-use-of-ai-at-allianz.html) · [Allianz, AllianzGPT development](https://www.allianz.com/en/mediacenter/news/articles/261130-how-allianzgpt-evolved-into-the-groups-standard-ai-platform.html)
 
 {{ include_html("snippets/analisis-de-empresas/europa/allianz/recorrido.html", anim_shell="on") }}
+
+One claim leaving the automated queue for specialist review may take more work than several settled claims combined. Specialist time puts a price on that selection.
 
 ## The economics of processing a claim
 

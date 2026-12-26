@@ -48,6 +48,8 @@ La compañía opera instalaciones de ensamblaje y prueba y dispone de equipos de
 
 {{ include_html("snippets/analisis-de-empresas/sp500/texas-instruments/recorrido.html", anim_shell="on") }}
 
+Las devoluciones permiten buscar defectos que pasaron el control. Un traslado de fabricación plantea la pregunta inversa. ¿Qué señales de la fábrica de origen siguen siendo fiables en la nueva línea?
+
 El registro de prueba y el de devolución corresponden a momentos distintos. Para relacionarlos, la empresa necesita conservar identificadores compatibles y una historia de cambios. Una devolución sin correspondencia verificable deja abierta la causa. Si solo se incluyen devoluciones fáciles de asociar, la muestra puede favorecer ciertos productos. El equipo debería contar los registros excluidos y explicar por qué faltan antes de extrapolar los resultados a toda la producción.
 
 ## La base de comparación ya existe

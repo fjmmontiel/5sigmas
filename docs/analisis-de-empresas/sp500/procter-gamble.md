@@ -4,7 +4,7 @@ seo_title: Procter & Gamble · Cómo aplica la IA
 description: Detectar anomalías de calidad durante la producción · Preparar conceptos y prototipos de campaña
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: procter-gamble-video.mp4
@@ -47,6 +47,8 @@ Una línea de fabricación produce unidades a ritmo continuo. Los modelos de P&G
 Para una campaña de Pantene Europe, el equipo partió de observaciones de consumidores y desarrolló conceptos, una maqueta de envase y anuncios prototipo. P&G comunicó cinco veces más piezas, trabajo cinco veces más rápido y una quinta parte del coste. Las cifras corresponden al caso Sunkiss Glow Spray. La publicación no facilita recuentos ni una base de costes comparable. [P&G · Pantene Europe](https://origprod-cus-us.pg.com/blogs/cannes-lions-international-festival-of-creativity/)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/procter-gamble/recorrido.html", anim_shell="on") }}
+
+Una variante de campaña descartada pronto puede ahorrar producción creativa. En fábrica, el coste de descartar una unidad depende de si realmente presentaba un defecto.
 
 Los dos casos requieren decisiones humanas diferentes. El personal de fábrica decide cómo investigar una desviación y qué actuación procede bajo las normas de calidad. El equipo de marca decide qué concepto representa el producto y merece pruebas adicionales. Una actualización rápida y una maqueta barata son resultados intermedios. El valor depende de lo que sucede después.
 

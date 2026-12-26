@@ -31,6 +31,8 @@ An employee wants to develop a skill and looks for an internal project. Unlocked
 
 {{ include_html("snippets/analisis-de-empresas/sp500/mastercard/recorrido.html", anim_shell="on") }}
 
+An implementation query can be traced through to the customer’s first successful transaction. An internal job recommendation has to wait for the employee and hiring team to assess fit.
+
 Both cases belong to internal operations. Mastercard also sells technology services, but these measures describe team work and employee mobility. Valuing the onboarding assistant calls for comparable projects and resolution costs. Valuing Unlocked calls for filled opportunities and the work required to fill them. Their outcomes have different units and different owners.
 
 The economic questions are whether a faster answer reduces total implementation effort and whether better internal search shortens vacancies without displacing critical work. Both hypotheses can fail even as tool activity rises. Testing requires outcomes through closure and comparisons with alternatives already in use.

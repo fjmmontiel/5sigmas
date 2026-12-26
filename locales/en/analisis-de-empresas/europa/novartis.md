@@ -45,6 +45,8 @@ The distinction between planning and monitoring changes the evaluation. Before a
 
 **Limits of comparison.** Studies differ in planned duration, site size and number, countries, administrative complexity and external circumstances. A raw comparison of studies with and without AI can reflect teams selecting the tool for simpler projects. It may also be reserved for harder projects and appear less effective. Comparable studies should be defined in advance, and scope changes recorded. Remaining differences need to accompany the interpretation of any savings.
 
+The [FDA guidance on trial participation](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enhancing-participation-clinical-trials-eligibility-criteria-enrollment-practices-and-trial-designs) addresses eligibility criteria, recruitment and design separately. That distinction matters when interpreting a Novartis forecast. If a team broadens eligibility while changing tools, it helps to reconstruct how many participants each method would have identified under the same protocol version.
+
 ## What human review requires
 
 Quality sets prior conditions. ICH E6(R3) places participant rights, safety and well-being and the reliability of results at the centre of risk management. Its principles and Annex 1 were adopted in January 2025. Specific application depends on the jurisdiction and study. Lower costs do not justify weakening safeguards or selecting sites solely for predicted speed. Business evaluation must check that decisions preserve quality, privacy and appropriate representation. [S06](https://ich.org/guidelines/e6/)
@@ -92,6 +94,8 @@ Select seven months of delay avoided, then eight. The eighth month takes the bal
 {{ include_html("snippets/analisis-de-empresas/europa/novartis/coste.html", anim_shell="on") }}
 
 The study-month unit avoids confusing ten studies with ten months. Two studies finishing a month earlier represent two study-months. A calendar month can carry very different costs depending on contracts in force. Some staff and infrastructure are paid for even if a study finishes earlier. Only redeployed capacity or eliminated expense constitutes verifiable economic savings. Supplier payments may depend on milestones instead of elapsed time. The financial model must use the contract terms and discount upfront outlays if investment covers several years.
+
+## How much of a delay can be avoided
 
 A real test would compare full administrative cost for similar studies with and without the tool, retaining review work in both groups. It should account for scope changes, external difficulties and site maturity. If the tool cannot be assigned comparably, the estimate remains exposed to selection differences. Recording useful, false and missed alerts helps explain the mechanism. Avoided delays need a prior definition and review without compromising safety or reliability. A time improvement without equivalent quality fails the test.
 

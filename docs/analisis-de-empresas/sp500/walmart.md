@@ -4,7 +4,7 @@ seo_title: Walmart · Del carrito a la estantería
 description: Pasar de buscar un producto a preparar una cesta · Preparar el turno nocturno de reposición
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: walmart-video.mp4
@@ -49,6 +49,8 @@ Walmart ofrece Sparky como ayuda para encontrar y comparar artículos. También 
 La escala de la cadena amplifica pequeñas diferencias por pedido o turno. También multiplica el coste de un error repetido. Una recomendación atractiva puede dirigir a un artículo que ya se agotó, mientras que un plan de tareas puede quedar desactualizado antes del inicio del turno. La decisión económica necesita contar esas excepciones y el tiempo empleado en resolverlas.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/walmart/recorrido.html", anim_shell="on") }}
+
+Una lista bien leída puede acabar en un pedido incompleto si el producto sigue en el almacén. La hora de reposición conecta la promesa del carrito con la preparación real.
 
 ## La infraestructura anterior
 

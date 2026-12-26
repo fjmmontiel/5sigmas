@@ -31,6 +31,8 @@ Elsewhere at PMI, an employee learns to use AI through AI Ready. People designed
 
 {{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/recorrido.html", anim_shell="on") }}
 
+An idea submitted during training may take months to reach a machine. Following it would require a line owner, a trial and an outcome recorded by shift.
+
 The decisions use different units. On the line, interruptions and availability during a shift matter. In training, the question is whether a person completes the pathway and later performs a task to the required quality. Fewer stops and more participants cannot be combined into a return measure without valuing each process separately.
 
 The industrial hypothesis is that coordination reduces avoidable losses after integration costs. The training hypothesis is that time saved to competence offsets pathway cost. Both can be tested against existing alternatives. Public evidence identifies the cases and leaves net return by workflow unresolved.

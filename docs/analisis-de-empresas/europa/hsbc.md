@@ -130,6 +130,8 @@ El acuerdo de 2026 sitúa el juicio humano en el centro del programa. HSBC esper
 
 La página corporativa sobre IA, actualizada el 30 de noviembre de 2026, habla de más de 600 casos de uso en despliegue. También informa de 585.000 horas de formación y 73.000 empleados participantes entre enero de 2025 y septiembre de 2026. La formación muestra esfuerzo de adopción. No acredita por sí sola el rendimiento de cada herramienta. La página menciona además una colaboración con Mistral. [HSBC y la IA][ai]
 
+Los [principios de HSBC para el uso de datos e IA](https://www.hsbc.com/who-we-are/hsbc-and-digital/hsbc-and-ai/hsbcs-principles-for-the-ethical-use-of-data-and-ai) dan un marco para examinar quién responde de la decisión. La [guía de arquitectura financiera de Google Cloud](https://docs.cloud.google.com/architecture/framework/perspectives/fsi/performance-optimization?hl=en) describe una opción para presentar la evidencia al analista y automatizar su preparación. Una forma de probar ese reparto en HSBC sería ocultar la puntuación durante una segunda revisión de casos descartados. Los desacuerdos revelarían qué información faltó al cerrar la alerta.
+
 ## La velocidad solo importa antes del daño
 
 La alianza con Google Cloud fija una ambición concreta para la gestión del riesgo financiero: HSBC espera intervenir el doble de rápido cuando detecta una señal, dentro de un flujo que vigila cerca de mil millones de transacciones al mes. El comunicado no define el reloj ni publica resultados posteriores. [HSBC, alianza de IA con Google Cloud](https://www.hsbc.com/news-and-views/news/media-releases/2026/hsbc-and-google-cloud-announce-transformative-ai-banking-partnership)

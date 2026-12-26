@@ -4,7 +4,7 @@ seo_title: Costco · Cómo aplica la IA
 description: Planificar la producción diaria de panadería · Ordenar los resultados del buscador del catálogo
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: costco-video.mp4
@@ -53,6 +53,8 @@ La estructura de Costco añade una particularidad a la evaluación. El socio pag
 Una tienda puede experimentar simultáneamente con surtido y planificación. Si el mismo periodo incorpora cambios de horario o promoción, el antes y después combina sus efectos. Un ensayo por grupos comparables puede mantener un registro de esas intervenciones. Cuando no sea posible separarlas, la conclusión económica debe referirse al conjunto de cambios y reconocer la incertidumbre.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/costco/recorrido.html", anim_shell="on") }}
+
+Una búsqueda sin compra puede deberse al orden de los resultados o a que ya se agotó la última hornada. El inventario por hora ayuda a distinguir ambas explicaciones.
 
 ## La referencia de panadería
 

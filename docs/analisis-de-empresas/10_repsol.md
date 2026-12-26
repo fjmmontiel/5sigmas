@@ -2,7 +2,7 @@
 title: 'Repsol y la IA: de prever la demanda a decidir un pedido'
 description: Cómo Repsol lleva previsión y optimización al pedido de tienda y qué evidencia hay de la intervención humana y del impacto económico.
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Repsol y la IA: de prever la demanda a decidir un pedido"
 video_date: 2026-12-21
@@ -42,7 +42,7 @@ La hipótesis favorable es que la previsión y la revisión humana reduzcan conj
 
 ## Antes del pedido hubo otras decisiones digitales
 
-**Declaración de la empresa.** Repsol y el Barcelona Supercomputing Center sitúan el inicio de su colaboración en 2007. Caleidoscopio aplicó computación a la formación de imágenes sísmicas para exploración. El informe de 2009 identifica a IBM, 3DGeo, Stanford y BSC entre los socios del proyecto. En su informe de 2017 Repsol recoge el lanzamiento de Waylet para pagar con el móvil en estaciones. Son procesos distintos, con usuarios y resultados distintos. [R10] [R12] [R13]
+**Declaración de la empresa.** Repsol y el Barcelona Supercomputing Center sitúan el inicio de su colaboración en 2007. Caleidoscopio aplicó computación a la formación de imágenes sísmicas para exploración. El informe de 2009 identifica a IBM, 3DGeo, Stanford y BSC entre los socios del proyecto. En su informe de 2017 Repsol recoge el lanzamiento de Waylet para pagar con el móvil en estaciones. Son procesos distintos, con usuarios y resultados distintos. [R10][R10], [R12][R12], [R13][R13]
 
 <figure>
   <img src="/assets/images/repsol/estacion.jpg" width="1280" height="960" style="width:100%;height:auto" loading="lazy" decoding="async" alt="Exterior de una estación de servicio de Repsol en España">
@@ -51,7 +51,7 @@ La hipótesis favorable es que la previsión y la revisión humana reduzcan conj
 
 Una imagen sísmica ayuda a interpretar el subsuelo. Una aplicación de pago registra una operación comercial. Ninguno de esos antecedentes demuestra que su código o sus datos alimenten el pedido sugerido. Su importancia para la estrategia es que muestran una relación prolongada con la tecnología y dos tipos de capacidad que el grupo ha desarrollado en negocios diferentes.
 
-**Declaración de la empresa.** El informe de gestión de 2025 fecha en 2017 el inicio del Programa Digital. La página ARiA, actualizada en agosto de 2026, sitúa la primera ola en 2018–2022 y la segunda en 2023–2027. En 2023 la nota del centro de competencias de IA generativa describía la segunda ola con horizonte 2023–2025. El inicio del programa y el lanzamiento de su primera ola son hitos diferentes. La ampliación del horizonte modifica el plazo de seguimiento. [R7] [R8] [R14]
+**Declaración de la empresa.** El informe de gestión de 2025 fecha en 2017 el inicio del Programa Digital. La página ARiA, actualizada en agosto de 2026, sitúa la primera ola en 2018–2022 y la segunda en 2023–2027. En 2023 la nota del centro de competencias de IA generativa describía la segunda ola con horizonte 2023–2025. El inicio del programa y el lanzamiento de su primera ola son hitos diferentes. La ampliación del horizonte modifica el plazo de seguimiento. [R7][R7], [R8][R8], [R14][R14]
 
 El programa abarca iniciativas que no comparten necesariamente tecnología, usuarios o medidas de resultado. Para evaluar el pedido sugerido conviene seguir la decisión comercial concreta. La escala del programa puede facilitar recursos y conocimiento, mientras el valor de cada aplicación depende de su uso y de los costes que introduce.
 
@@ -61,7 +61,7 @@ El programa abarca iniciativas que no comparten necesariamente tecnología, usua
 
 La distinción entre previsión y optimización ayuda a entender el trabajo. Una previsión estima demanda futura a partir de información disponible. Una propuesta de pedido debe considerar además existencias, condiciones de suministro y restricciones operativas. La página no detalla todas las variables ni la función de coste utilizada. Por ello, no se puede asumir qué peso asigna el sistema a disponibilidad, caducidad o tamaño de los lotes.
 
-**Declaración de la empresa.** Repsol indica unas 1.000 referencias por estación y pedidos dos o tres veces por semana. Describe unos 900 modelos de previsión y otros 900 de optimización ejecutados cada día y más de 100.000 sugerencias de producto al mes. El cuerpo sitúa el sistema en más de 800 estaciones adheridas. Las preguntas frecuentes hablan de más de 900 estaciones en julio de 2026. [R1] [R2]
+**Declaración de la empresa.** Repsol indica unas 1.000 referencias por estación y pedidos dos o tres veces por semana. Describe unos 900 modelos de previsión y otros 900 de optimización ejecutados cada día y más de 100.000 sugerencias de producto al mes. El cuerpo sitúa el sistema en más de 800 estaciones adheridas. Las preguntas frecuentes hablan de más de 900 estaciones en julio de 2026. [R1][R1], [R2][R2]
 
 Las cifras de cobertura son compatibles como umbrales, pero la página no ofrece un recuento único ni explica si corresponden al mismo momento. El número de modelos no equivale al número de estaciones. Las sugerencias de producto no equivalen a pedidos completos ni a ventas. Una estación puede revisar varias referencias en un mismo pedido y una referencia puede recibir propuestas en semanas sucesivas.
 
@@ -77,7 +77,7 @@ Una aceptación sin cambios puede ahorrar tiempo si el gerente comprueba rápida
 
 ## Qué arriesga el gerente al recortar un pedido de frescos
 
-Repsol describe un pedido sugerido que estima demanda y optimiza productos y cantidades. El gerente puede conservarlo o ajustarlo ante una circunstancia de la estación. La empresa informa de 85 % de propuestas aceptadas sin cambios y otro 14 % con ajustes de cantidad, pero no publica su denominador ni el periodo de medición. [La explicación de Repsol separa previsión, propuesta y decisión del gerente](https://www.repsol.com/en/energy-move-forward/innovation/artificial-intelligence-service-stations/index.cshtml).
+Repsol describe un pedido sugerido que estima demanda y optimiza productos y cantidades. El gerente puede conservarlo o ajustarlo ante una circunstancia de la estación. La empresa informa de 85 % de propuestas aceptadas sin cambios y otro 14 % con ajustes de cantidad, pero no publica su denominador ni el periodo de medición. [La explicación de Repsol separa previsión, propuesta y decisión del gerente](https://www.repsol.com/es/energia-avanzar/innovacion/inteligencia-artificial-estaciones-servicio/index.cshtml).
 
 {{ include_html("snippets/analisis-de-empresas/repsol/umbral-operativo.html", anim_shell="on") }}
 
@@ -107,7 +107,7 @@ El dato indica que el programa tiene una medida económica dentro de los incenti
 
 **Declaración de la empresa.** El informe de gestión de 2025 recoge más de 1.300 iniciativas digitales desde el inicio del programa en 2017 y más de 75 iniciativas generativas tras dos años del centro de competencias. Describe una plataforma multiagéntica desarrollada con Accenture que cuenta con 34 agentes organizados en tres flujos. Entre los ejemplos aparecen tareas de exploración, documentación industrial y apoyo comercial. [R7]
 
-Las iniciativas, los agentes y los flujos son unidades distintas. Su número informa del alcance declarado del trabajo, pero no demuestra adopción uniforme ni ahorro por caso. El acuerdo con Accenture de febrero de 2025 buscaba acelerar la adopción de IA generativa y agéntica. El informe posterior documenta la plataforma. Los datos públicos examinados no permiten repartir los 557 millones entre sus agentes ni calcular el coste del pedido sugerido. [R7] [R9]
+Las iniciativas, los agentes y los flujos son unidades distintas. Su número informa del alcance declarado del trabajo, pero no demuestra adopción uniforme ni ahorro por caso. El acuerdo con Accenture de febrero de 2025 buscaba acelerar la adopción de IA generativa y agéntica. El informe posterior documenta la plataforma. Los datos públicos examinados no permiten repartir los 557 millones entre sus agentes ni calcular el coste del pedido sugerido. [R7][R7], [R9][R9]
 
 **Interpretación propia.** Reutilizar infraestructura puede reducir el esfuerzo de introducir una herramienta. El coste sigue dependiendo de integrar catálogos, mantener datos, supervisar resultados y formar equipos. En una estación, el tiempo del gerente y las bajas de producto son relevantes. En una refinería, la continuidad de operación y los precios de insumo y producto dominan otra parte de la cuenta. Una cifra agregada no sustituye ambas evaluaciones.
 

@@ -69,6 +69,8 @@ Supongamos que el comprador busca una empresa con presencia en una región deter
 
 El informe de 2025 describe una plataforma que emplea aprendizaje automático para evaluar la probabilidad de éxito de operaciones y que automatiza parte de la generación de documentos para propuestas, resúmenes comerciales y contratos. La entidad presenta el servicio para pequeñas y medianas empresas con EBITDA entre uno y veinte millones de euros. Declara actividad en siete países y comunica 450 mandatos firmados y más de 3.000 oportunidades identificadas desde el lanzamiento en Italia, Alemania, Austria y Rumanía. Las dos referencias geográficas tienen alcances distintos. [Informe anual de 2025, p. 54][annual]
 
+## Del mandato a la operación cerrada
+
 Un mandato firmado registra la contratación del servicio. Una oportunidad identificada puede ser un candidato que merezca examen, una combinación potencial o una pista comercial según la definición que utilice el banco. La publicación emplea el término inglés leads y no aporta aquí una definición que permita reconstruir un embudo completo. Tampoco especifica si cada oportunidad pertenece a un único mandato. Dividir los dos recuentos daría un número, pero su interpretación como tasa de cierre carecería de base. Para obtenerla habría que conocer las operaciones completadas y la población de mandatos de la que proceden.
 
 El caso Barone y Re Roberto muestra por qué la relación bancaria importa. La adquisición puede requerir financiación, asesoramiento y decisiones sobre el patrimonio que recibe el vendedor. Según el informe, UniCredit participó en esas funciones en el primer cierre comunicado. No se publican allí los precios de cada servicio, las condiciones del préstamo ni el coste de conseguir la operación. Los ingresos derivados de una relación de financiación dependen además de su duración, del coste de los fondos y del riesgo asumido. Sumar el importe del préstamo a las comisiones produciría una medida engañosa del ingreso.
@@ -78,6 +80,8 @@ Para valorar la contribución de la herramienta habría que reconstruir la traye
 La confidencialidad condiciona el diseño del proceso. Un vendedor puede preferir que determinados competidores no conozcan su intención de vender. Un comprador puede querer limitar la información que circula antes de firmar acuerdos apropiados. La lista propuesta debe ser útil para el cliente y respetar las restricciones de contacto. Si una recomendación viola una restricción, el tiempo necesario para corregirla puede superar el ahorro inicial. Las métricas de calidad deberían registrar descartes por incompatibilidad y por falta de permiso, junto con las razones de las correcciones.
 
 Una buena medida de servicio separaría la rapidez de la calidad. El tiempo hasta la primera lista es fácil de registrar. Conviene acompañarlo con el número de candidatos que el cliente acepta, las conversaciones iniciadas y los acuerdos alcanzados dentro de un periodo definido. Las operaciones pueden tardar meses y algunas se frustran por precio, financiación o cambios de estrategia. Un mandato reciente todavía abierto necesita un tratamiento distinto de uno cerrado sin éxito. Comparar ambos como si hubieran tenido el mismo tiempo de maduración distorsionaría la evaluación.
+
+UniCredit describe el asesoramiento dentro de [Client Solutions](https://www.unicreditgroup.eu/en/strategy/business/client-solutions.html) y su relación con las empresas en la [oferta para clientes corporativos](https://www.unicreditgroup.eu/en/strategy/business/corporate.html). Para atribuir una oportunidad a DealSync buscaría la fecha del primer contacto de ambos equipos con la contraparte. Si la conversación ya estaba abierta, el valor de la sugerencia podría estar en reactivarla antes de que venza el mandato.
 
 ## Una lista aceptada aún no es una operación
 
@@ -116,6 +120,8 @@ Un ejemplo hipotético permite identificar el umbral. Supongamos cien mandatos c
 Si la búsqueda asistida redujera el coste a 10.000 euros por mandato y mantuviera veinte cierres, el margen subiría a un millón. La mejora de 200.000 euros dependería de que el coste reducido incluyera revisión, datos y operación del sistema. Con dieciocho cierres, los ingresos serían 1,8 millones y el margen volvería a 800.000 euros. En este ejemplo, perder dos cierres elimina el ahorro. Con diecisiete cierres el margen bajaría a 700.000 euros. La hipótesis de que la herramienta crea valor puede fallar aunque prepare listas más deprisa.
 
 {{ include_html("snippets/analisis-de-empresas/europa/unicredit/avisos.html", anim_shell="on") }}
+
+## Cuánto vale una oportunidad adicional
 
 El cálculo cambia si el banco cobra una parte fija, si los honorarios dependen del valor de la operación o si el tiempo ahorrado permite aceptar más mandatos. Para medir ese último efecto conviene comprobar que la capacidad liberada se utiliza de verdad. Una reducción de horas por expediente puede mejorar el plazo de servicio sin reducir la nómina del trimestre. El beneficio podría llegar a través de más operaciones atendidas, siempre que haya demanda y que el equipo conserve tiempo para negociar y ejecutar las transacciones.
 

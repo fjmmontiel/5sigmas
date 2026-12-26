@@ -63,6 +63,8 @@ La unidad comercial tiene además una dimensión temporal. Una plaza contratada 
 
 Para el comprador interesa conocer cuántas personas elegibles realizan cada tarea y con qué frecuencia. Una asignación amplia puede simplificar la administración y dejar capacidad sin utilizar. Una asignación más estrecha exige identificar a los usuarios que realmente necesitan la función y gestionar cambios de puesto. La decisión depende del coste de administrar ambas opciones y del valor que se perdería si alguien carece de acceso cuando lo necesita.
 
+Conviene leer juntos el [informe de uso de Copilot](https://learn.microsoft.com/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage) y el [análisis de impacto en Viva Insights](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/microsoft-365-copilot-impact). Una misma persona puede utilizar Copilot en varias aplicaciones para preparar una sola propuesta. Para decidir si renovar la licencia, seguiría el documento hasta la aprobación y contaría una sola entrega, conservando el tiempo de quienes tuvieron que revisarla.
+
 ## Del documento a una respuesta aceptada
 
 En el caso del contrato, el primer paso es establecer qué documentos son pertinentes y qué permisos tiene la persona. El asistente puede ayudar a localizar pasajes y proponer un resumen. La responsable debe comprobar la versión firmada y si el correo modifica de verdad el plazo contractual. Una fecha extraída correctamente de un borrador puede conducir a una respuesta equivocada. La calidad depende de la relación entre el dato y la decisión que se va a tomar.

@@ -54,7 +54,7 @@ Una señal útil debe llegar a quien puede interpretarla. El servicio Engine Hea
 
 En 2020 Rolls-Royce comunicó que más de 11.000 motores estaban conectados a sus sistemas de mantenimiento predictivo con IA y que monitorizaba unos 3.000 motores en vuelo en un momento dado. Son magnitudes de aquel momento. El primer número describe una población conectada y el segundo una concurrencia aproximada. No cabe sumar ambos ni usar la concurrencia como número anual de motores distintos. Tampoco es una medida de averías evitadas. La descripción de EHM ayuda a entender el servicio, pero no actualiza automáticamente aquellas cifras a 2026. [Rolls-Royce, explicación de 2020](https://www.rolls-royce.com/media/our-stories/insights/2020/ethical-ai-in-op-practice.aspx).
 
-### Medir el seguimiento
+## Medir el seguimiento
 
 Conviene distinguir la señal, su revisión y la actuación. Si una alerta se emite con mucha antelación pero resulta inespecífica, el especialista puede invertir tiempo sin cambiar el calendario. Si llega tarde, puede aportar información correcta y dejar escaso margen para reorganizar recursos. Medir solo el número de alertas premia ambos resultados por igual. Una revisión empresarial debería contar alertas examinadas, decisiones documentadas y horas consumidas, junto con la distribución del tiempo entre la primera señal útil y la decisión. Cada denominador debe conservarse por familia de motor y periodo.
 
@@ -62,7 +62,7 @@ Un ejemplo ayuda a entender el límite. Dos motores de una misma familia pueden 
 
 También importa registrar los casos en que no se actuó. Una lista compuesta solo por alertas que acabaron en una visita elimina del análisis el trabajo dedicado a señales descartadas. El coste de esa revisión existe aunque la decisión final sea mantener el seguimiento. A su vez, un caso sin alerta previa necesita una investigación separada antes de clasificarlo como fallo de detección. Puede haber causas fuera de los datos disponibles o una decisión operativa ajena al sistema. La evidencia pública no permite estimar tasas de falsos positivos o negativos para EHM.
 
-### Antelación y contexto
+## Antelación y contexto
 
 La distinción entre observación y decisión se vuelve especialmente importante cuando el cliente debe confirmar una ventana de disponibilidad. El responsable comercial puede necesitar comunicar una previsión antes de que exista información suficiente para cerrar una visita. En ese momento interesa expresar la incertidumbre con un intervalo y una fecha de revisión. Una fecha única, presentada como firme demasiado pronto, puede obligar después a renegociar compromisos. El valor de anticipar depende de que la información llegue dentro de un plazo en el que las opciones sigan abiertas.
 
@@ -82,7 +82,7 @@ El relato de Microsoft de octubre de 2026 sitúa MRO Optimiser dentro de una tra
 
 {{ include_html("snippets/analisis-de-empresas/europa/rolls-royce/avisos.html", anim_shell="on") }}
 
-### Qué se ha demostrado
+## Qué se ha demostrado
 
 Es importante conservar esa secuencia. El programa de planificación ya incluía optimización y cambios organizativos. Los agentes aparecen como una exploración para ampliar la capacidad de coordinación. El artículo habla de ejercicios que antes requerían cuatro o cinco personas durante aproximadamente una semana y que podrían reducirse considerablemente. No ofrece una duración posterior comparable ni una serie de horas efectivamente ahorradas. Tampoco identifica qué proporción de las visitas utilizó cada componente. Presentar una reducción concreta como resultado observado excedería lo publicado.
 
@@ -92,7 +92,7 @@ La información común puede aportar valor antes de incorporar agentes. Un calen
 
 Una revisión útil conserva el historial de decisiones. El equipo debería poder reconstruir qué alternativas estaban disponibles, qué restricciones descartaron una plaza y quién aprobó el cambio. Si una recomendación se modifica, registrar el motivo permite distinguir errores de datos, cambios comerciales y limitaciones del método. La calidad del registro importa también cuando el resultado es mantener el plan. Una herramienta que propone muchos cambios puede aparentar actividad mientras aumenta el trabajo de coordinación y la incertidumbre para las aerolíneas.
 
-### Una decisión de calendario
+## Una decisión de calendario
 
 Imaginemos dos plazas candidatas en una red civil. La primera permite un inicio temprano con una ventana ajustada de disponibilidad de materiales. La segunda comienza más tarde y tiene un compromiso de suministro más firme. El planificador debe valorar qué ocurre si la primera fecha cambia y qué otras visitas dependen de ella. El ejemplo no describe un caso real de Rolls-Royce. Muestra por qué ordenar las plazas únicamente por fecha de inicio puede conducir a un calendario frágil. La decisión necesita identificar las condiciones que harían preferible cada opción.
 
@@ -107,6 +107,8 @@ Una prueba del proceso de planificación debería conservar el plan de partida y
 Los ejercicios de planificación que el artículo describe como potencialmente reducibles ocupaban a cuatro o cinco personas durante cerca de una semana. Esa expresión no especifica dedicación a tiempo completo ni frecuencia anual. Para calcular horas habría que conocer ambas. Una semana de calendario puede incluir esperas y trabajo parcial. La propuesta razonable es medir horas efectivas por ejercicio comparable y registrar el número de ejercicios. Solo después se puede estimar una capacidad anual liberada, con una banda de incertidumbre para la adopción y la frecuencia.
 
 La empresa y sus socios también necesitan distinguir la utilidad de una recomendación de la capacidad de ejecutarla. Un calendario matemáticamente atractivo puede depender de una confirmación pendiente. El equipo puede mantener una opción condicionada y registrar la fecha límite para confirmarla. Si llega una noticia nueva, el cambio debe revisarse sobre el conjunto de compromisos. La frecuencia de actualización tiene un coste de coordinación propio. Una política que reabra todas las decisiones ante cada novedad puede provocar más trabajo que una revisión agrupada de cambios de importancia semejante.
+
+El contrato cambia la lectura de la agenda. [TotalCare](https://www.rolls-royce.com/products-and-services/civil-aerospace/services/totalcare) incluye planificación predictiva del mantenimiento y definición del trabajo. Rolls-Royce explica por separado el [coste de las visitas al taller](https://www.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/investors/capital-markets-day/shop-visit-cost.pdf#page=2). Adelantar una visita puede liberar un hueco crítico para la aerolínea y consumir antes piezas con vida útil restante. Una evaluación del planificador debería registrar ambas consecuencias por número de motor.
 
 ## Una fecha útil depende de todo el taller
 
@@ -136,7 +138,7 @@ En el primer semestre de 2026 hubo 712 visitas al taller bajo acuerdos de servic
 
 Estas cifras describen una actividad de gran escala y un cambio de rentabilidad, pero no permiten repartir el margen entre planificación, precios, mezcla de contratos, volumen y otros factores. El margen contable puede variar por reconocimiento de ingresos y revisiones de estimaciones en contratos de servicio a largo plazo. Una mejora de calendario puede beneficiar a la aerolínea, al fabricante o a ambos según el contrato. Para convertir días en dinero hay que identificar quién paga el coste y qué desembolso o ingreso cambia realmente. La cifra de margen divisional no proporciona ese precio unitario.
 
-### Una cuenta hipotética
+## Una cuenta hipotética
 
 Propongo una prueba hipotética centrada en una decisión de planificación. Se seleccionan 20 visitas comparables durante un periodo de evaluación. Bajo el procedimiento habitual, el tiempo medio de indisponibilidad atribuible al proceso considerado sería de 25 días por visita. Bajo la planificación asistida se plantea reducirlo a 24 días. La diferencia sería de 20 días-motor en total. Supongamos que cada día evitado reduce de forma demostrable un coste contractual de 1.000 libras para la parte evaluada. El beneficio bruto sería de 20.000 libras. Son supuestos de cálculo y no datos publicados por Rolls-Royce.
 
@@ -150,7 +152,7 @@ Para el mismo periodo se imputan 15.000 libras de coste incremental del sistema 
 
 El coste incremental debe incluir integración, mantenimiento de datos, supervisión y consumo del servicio cuando correspondan al periodo. Si parte de la inversión sirve a otros usos, se debe documentar el criterio de reparto y contrastar el resultado con y sin ese coste compartido. Las horas de planificación liberadas pueden tener valor de capacidad, aunque solo serán ahorro de caja si disminuye un gasto o se evita una contratación. Conviene registrar esas horas por separado para evitar contarlas de nuevo dentro del coste diario evitado. El coste de reprogramaciones y excepciones también debe quedar visible.
 
-### Diseño de la prueba
+## Diseño de la prueba
 
 La prueba sería falsable si se fijan antes del inicio la población elegible y la medida de indisponibilidad. El reloj puede empezar cuando el motor deja de estar disponible para el cliente y terminar cuando vuelve a estar disponible según una definición acordada. El tiempo dentro del taller es una medida distinta y se puede registrar por separado. Deben documentarse las esperas externas, los cambios solicitados por clientes y las visitas que siguen abiertas al cierre. Excluir las visitas largas aún pendientes sesgaría el promedio hacia resultados favorables.
 
@@ -166,7 +168,7 @@ La relación entre la actividad de servicio y la cuenta de resultados exige cuid
 
 Las 712 visitas LTSA del semestre incluyen categorías de trabajo distintas. La comparación de 294 revisiones mayores de motores grandes con 217 un año antes aporta información sobre la mezcla. No debe interpretarse como una tasa de utilización de todos los talleres. Para calcular utilización se necesitarían horas disponibles y horas consumidas por capacidad relevante. Un taller puede tener plazas nominales libres y carecer de disponibilidad de un recurso específico. Una medida agregada de ocupación escondería ese límite. La evaluación debe conservar la capacidad efectiva que estaba disponible cuando se tomó cada decisión.
 
-### Del día evitado al dinero
+## Del día evitado al dinero
 
 En el ejemplo económico la unidad monetaria es la libra y el supuesto se refiere al coste que efectivamente se evita por día-motor. Si un contrato paga una tarifa fija independiente de la duración, el coste marginal podría ser muy distinto del coste medio de la visita. También puede haber escalones contractuales. En ese caso conviene calcular el importe de cada caso con su regla aplicable y sumar los resultados. El producto de días por tarifa solo es válido bajo el supuesto lineal declarado.
 

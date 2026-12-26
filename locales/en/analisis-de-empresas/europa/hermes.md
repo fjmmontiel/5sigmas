@@ -65,6 +65,8 @@ A review may conclude that the transaction was legitimate and still provide usef
 
 Period comparisons should also consider changes in transaction volume. A higher number of incidents can reflect greater activity. Confirmed incidents per eligible transaction and hours per resolved case should be presented alongside counts. A stable confirmation rate per alert can coexist with different coverage. Interpreting that difference requires an independent estimate of incidents present in the population.
 
+Two methodological references help evaluate selection at Hermès. The [IIA standards](https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9.pdf#page=66) put risk into audit planning. The [PCAOB sampling standard](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315) helps specify the population a sample represents. I would use that second idea to reserve part of the review for unflagged transactions selected at random within each type of store. That would help estimate what the filter misses.
+
 ## A flag does not close an incident
 
 Hermès describes AI solutions to further automate the detection of transactions outside procedure and facilitate audit preparation. The document publishes no confirmation rates, false positives or closed cases. [Hermès, 2025 universal registration document, p. 191](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf#page=193)
@@ -110,6 +112,8 @@ The confirmation rate remains 20 percent in both groups. The assisted system inc
 
 The comparison needs a period long enough to observe later corrections. An alert confirmed late can have less value than one identified while the transaction can still be corrected. Time to resolution needs defined start and end points. If a review requires documentation from another unit, that work belongs in full cost. Repeat reviews should be linked to an incident to avoid counting the same outcome several times.
 
+## The cost of investigating a transaction
+
 The value of an avoided loss is counterfactual. The team can document action taken and estimate what would have happened under the usual process. The estimate should consider existing controls and the possibility of later recovery. A transaction amount does not automatically equal a loss. For uncertain cases, a range of benefit can show whether the expansion decision changes across that range.
 
 The team’s opportunity cost also counts. Reviewing more alerts may displace higher-priority audits and increase another risk. An evaluation holding review capacity fixed can compare which incidents are resolved with the same hours. Another can expand capacity and record its additional cost. These address different decisions and should report specialist time alongside amounts.
@@ -153,6 +157,8 @@ Twenty fewer delays contribute €1,600 in gross savings. After system cost, the
 A real comparison must consider on-time shipments that required additional work to arrive on time. If assistance reduces delays through more expensive expedited transport, those expenses change the account. Delivery quality also matters. An on-time shipment with incorrect information can require later correction. Follow-up should include that work and avoid counting the same incident as both a delay and correction without distinguishing costs.
 
 To isolate the system’s contribution, routes and periods with similar loads, products and conditions can be compared. A staged deployment offers a reference if differences in capacity and simultaneous organizational changes are documented. Seasonality can change both shipment counts and destination mix. Comparing averages without adjusting for those differences can attribute an improvement from a more favorable period to the tool.
+
+## Costs that remain after shipping
 
 The monetary benefit of an on-time delivery requires care. Some sales can be recovered later and a store may offer another item. An estimate of lost sales needs information on demand, substitution and availability. The example uses avoidable delay costs to retain an identifiable basis. If commercial margins are added, costs or benefits already included in the incident valuation should not be counted twice.
 

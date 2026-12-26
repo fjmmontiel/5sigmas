@@ -29,6 +29,8 @@ Intel describes two applications inside manufacturing. Intelligent Wafer Vision 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/intel/recorrido.html", anim_shell="on") }}
 
+Rejecting a wafer early saves downstream processing. Identifying a failure mode before production can change the checks planned for an entire run.
+
 The business decision is where additional observation, review and response capacity are worthwhile. An unnecessary stop consumes tool time. A miss can destroy accumulated wafer value and affect later operations. In log analysis, the main cost may be engineering time spent finding and validating clues. To value both applications, follow the chain from signal to action and record the work remaining after the model runs.
 
 ## What inline inspection observes

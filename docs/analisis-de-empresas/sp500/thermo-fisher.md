@@ -48,6 +48,8 @@ Las dos colas tienen propietarios y criterios de cierre diferentes. Una factura 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/recorrido.html", anim_shell="on") }}
 
+Una factura puede contener todos los campos legibles y seguir pendiente por una discrepancia con el pedido. La segunda comprobación determina cuándo puede autorizarse el pago.
+
 ## El negocio detrás de los flujos
 
 La compañía vende productos, instrumentos y servicios a organizaciones que necesitan equipamiento y suministros especializados. Esa actividad produce facturas de proveedores y solicitudes de clientes con características muy distintas. Un coste administrativo menor puede mejorar el margen de un contrato o liberar capacidad del equipo. Para saber cuál de esos efectos ocurrió, hay que vincular el trabajo medido con los gastos que cambian.

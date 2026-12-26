@@ -48,6 +48,8 @@ En otra parte de PMI, un empleado aprende a usar IA mediante AI Ready. El itiner
 
 {{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/recorrido.html", anim_shell="on") }}
 
+Una idea presentada durante la formación puede tardar meses en llegar a una máquina. Para seguirla harían falta un responsable de línea, una prueba y un resultado registrado por turno.
+
 Las decisiones tienen unidades diferentes. En la línea interesan interrupciones y disponibilidad durante un turno. En formación interesa si una persona completa el itinerario y realiza después una tarea con calidad suficiente. Una caída de paradas y un aumento de participantes no pueden agregarse en una medida de retorno sin valorar cada proceso por separado.
 
 La hipótesis industrial es que la coordinación reduce pérdidas evitables después de costes de integración. La hipótesis de formación es que el tiempo ahorrado para alcanzar competencia compensa el coste del itinerario. Ambas pueden contrastarse con alternativas existentes. La evidencia pública identifica los casos y deja pendiente una valoración neta por flujo.

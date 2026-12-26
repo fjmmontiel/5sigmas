@@ -31,6 +31,8 @@ At Aramark, a meal or location record can arrive with different categories depen
 
 {{ include_html("snippets/analisis-de-empresas/sp500/palantir/recorrido.html", anim_shell="on") }}
 
+A change to an order can be tested by following the goods. Testing an Aramark classification means returning to the original record and checking which category applied.
+
 Palantir supplies the platform and participates in integration. Customers operate the processes and public material reports outcomes from commercial case studies. Assessing the business requires following two paths. One runs from a recommendation to an avoided customer cost. The other runs from software use to the provider’s revenue and costs. The documents do not connect those accounts for these customers.
 
 A useful comparison starts with an alternative that already works. General Mills could use constraint-based planning and manual reviews. Aramark could maintain category dictionaries with an exception queue. A platform adds value when it improves verified outcomes against those alternatives after integration and operating costs. If source data are incomplete, the team must distinguish a poor recommendation from a constraint that was never available.

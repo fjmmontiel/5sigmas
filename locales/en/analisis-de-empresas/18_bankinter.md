@@ -2,7 +2,7 @@
 title: "Bankinter and the AI that prioritises business banking tasks"
 description: "What Bankinter's business banking agents demonstrate and how to measure their value for a pending signature."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Bankinter and the AI that prioritises business banking tasks"
 video_date: 2026-12-21
@@ -87,9 +87,9 @@ The economic result should also show which costs actually disappear. A reduction
 
 ## The bank's accounts cover a different population
 
-**Documented figures.** At the end of September 2026, Business Banking reported a loan book of 37 billion euros, up 7% year on year. The group presentation compared growth in its Spanish portfolio, 7.6% in September, with the Bank of Spain's sector figure of 4.1% in August. The months and populations differ. The comparison provides commercial context and those differences need to accompany it. [B5]
+**Documented figures.** At the end of September 2026, Business Banking reported a loan book of 37 billion euros, up 7% year on year. The group presentation compared growth in its Spanish portfolio, 7.6% in September, with the Bank of Spain's sector figure of 4.1% in August. The months and populations differ. The comparison provides commercial context and those differences need to accompany it. [B4][B4], [B5][B5]
 
-In August, before the agents were announced, Bankinter presented a reorganisation of Business Banking by customer size to strengthen specialisation and advice. More commercial attention could affect acquisition, engagement and lending. Interest rates, demand and portfolio composition can also matter. The digital feature could complement relationship managers in routine tasks. The available figures cannot separate the contribution of each initiative.
+In August, before the agents were announced, Bankinter presented a reorganisation of Business Banking by customer size to strengthen specialisation and advice. More commercial attention could affect acquisition, engagement and lending. Interest rates, demand and portfolio composition can also matter. The digital feature could complement relationship managers in routine tasks. The available figures cannot separate the contribution of each initiative. [B6]
 
 {{ include_html("snippets/analisis-de-empresas/bankinter/grupo.html", anim_shell="on") }}
 
@@ -103,13 +103,13 @@ Connecting the feature to the accounts would require identifying incremental cos
 
 ## The infrastructure behind the service
 
-In May 2025 Bankinter announced a collaboration with Google Cloud for a data platform based on BigQuery. In June 2026 it described FactorIA as its reference environment for developing and monitoring models. The bank identified challenges in tool integration, team coordination and migration of models already in production. Maintaining service during a migration is part of the cost of running a platform of this kind. [B11] [B8]
+In May 2025 Bankinter announced a collaboration with Google Cloud for a data platform based on BigQuery. In June 2026 it described FactorIA as its reference environment for developing and monitoring models. The bank identified challenges in tool integration, team coordination and migration of models already in production. Maintaining service during a migration is part of the cost of running a platform of this kind. [B11][B11], [B8][B8]
 
-The IA First programme, announced in January 2026, came under chief executive Gloria Ortiz. Its lines of work included selecting high-impact projects and spreading AI use across the organisation. In April, the bank reported the deployment of Microsoft 365 Copilot to central services in Spain and Copilot in Dynamics 365 Sales to commercial teams. It also announced GitHub Copilot deployment in more than 800 developer roles. [B9] [B10]
+The IA First programme, announced in January 2026, came under chief executive Gloria Ortiz. Its lines of work included selecting high-impact projects and spreading AI use across the organisation. In April, the bank reported the deployment of Microsoft 365 Copilot to central services in Spain and Copilot in Dynamics 365 Sales to commercial teams. It also announced GitHub Copilot deployment in more than 800 developer roles. [B9][B9], [B10][B10]
 
 These tools have different users and tasks. A developer receiving help with code, a relationship manager consulting commercial information and a treasury officer reviewing a signature generate different events. Internal agent executions that the bank may report cannot establish adoption of the Business Banking website. A platform partnership is also insufficient to identify the supplier behind each component of the customer service.
 
-A shared platform can facilitate monitoring and reuse. Its specific contribution depends on how channel data are integrated and who supervises the results. The November release does not publish unit costs, error rates or details of the model used for this feature. It also does not specify how quickly an alert updates when an operation changes state. These questions remain open for the case. [B3] [B8] [B11]
+A shared platform can facilitate monitoring and reuse. Its specific contribution depends on how channel data are integrated and who supervises the results. The November release does not publish unit costs, error rates or details of the model used for this feature. It also does not specify how quickly an alert updates when an operation changes state. These questions remain open for the case. [B3][B3], [B8][B8], [B11][B11]
 
 A practical check would observe what happens when a signature is authorised in another session while the summary remains open. The link should lead to the current state and prevent the user from attempting to repeat a completed action. This is a proposed condition for evaluating the product. The sources consulted do not establish how Bankinter implements it. Recording the time between the change and the update would help measure the reliability of the experience.
 

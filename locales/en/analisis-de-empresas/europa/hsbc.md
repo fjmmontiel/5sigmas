@@ -113,6 +113,8 @@ The 2026 agreement puts human judgement at the centre of the programme. HSBC exp
 
 The corporate AI page, updated on 30 November 2026, describes more than 600 use cases being deployed. It also reports 585,000 hours of training and 73,000 employees participating between January 2025 and September 2026. Training shows the effort devoted to adoption. By itself it establishes no return from each tool. The page also mentions a collaboration with Mistral. [HSBC and AI][ai]
 
+[HSBC’s principles for the use of data and AI](https://www.hsbc.com/who-we-are/hsbc-and-digital/hsbc-and-ai/hsbcs-principles-for-the-ethical-use-of-data-and-ai) provide a framework for examining accountability. [Google Cloud’s financial services architecture guidance](https://docs.cloud.google.com/architecture/framework/perspectives/fsi/performance-optimization?hl=en) describes an option for automating evidence preparation while presenting the decision to an analyst. One way to test that split at HSBC would be to hide the score during a second review of dismissed cases. Disagreements would reveal what information was missing when the alert was closed.
+
 ## Speed matters only before harm
 
 The Google Cloud partnership sets a specific ambition for financial crime risk management. HSBC expects to intervene twice as fast when a risk is detected, within a process that monitors nearly one billion transactions each month. The release does not define the clock or report later outcomes. [HSBC, AI partnership with Google Cloud](https://www.hsbc.com/news-and-views/news/media-releases/2026/hsbc-and-google-cloud-announce-transformative-ai-banking-partnership)

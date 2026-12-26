@@ -118,6 +118,8 @@ The difference is 1.8 minutes per report. Across 10,000 reports this equals 300 
 
 {{ include_html("snippets/analisis-de-empresas/europa/roche/coste.html", anim_shell="on") }}
 
+## The report volume needed to cover costs
+
 Break-even occurs at approximately 13,334 reports a year if times, hourly value and fixed incremental cost remain constant. Each report releases capacity valued at CHF 2.70. Dividing 36,000 by 2.7 gives 13,333.3 reports and requires rounding to the next whole report. At 10,000 reports, the maximum incremental cost compatible with break-even is CHF 27,000. A usage-based fee would increase costs with volume and change the threshold.
 
 Valuing hours describes available capacity. Cash savings require an actual reduction in spending or a demonstrable avoided cost. If the laboratory retains staff and uses the released time to handle more work, the benefit depends on demand and on other stages being able to accommodate it. If time is fragmented across shifts, reassignment may be difficult. Overtime, backlog and completed volume should be recorded alongside average minutes.

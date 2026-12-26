@@ -24,6 +24,8 @@ The company has reported numbers of monitored items of equipment, installed sens
 
 {{ include_html("snippets/analisis-de-empresas/europa/totalenergies/recorrido.html", anim_shell="on") }}
 
+Time to receive a warning and time to fix its cause reflect different decisions. The latter also depends on who can intervene at the site.
+
 ## The cost of keeping an asset available
 
 In 2025 TotalEnergies recorded $27.343 billion in cash flow from operating activities and $22.200 billion in gross investment. CFFO, its measure of cash flow from operations excluding working capital, reached $27.839 billion. The registration document explains the adjustments between the two cash flow measures. These are group figures covering many activities. They identify neither spending on predictive maintenance nor the revenue a particular alert might have protected. [2025 registration document, pp. 62 and 66 PDF][urd]

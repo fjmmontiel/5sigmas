@@ -48,6 +48,8 @@ Hay dos momentos en que el coste cambia de propietario. Antes de entregar una ve
 
 {{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/recorrido.html", anim_shell="on") }}
 
+Antes de publicar, la decisión es si el cambio supera las pruebas. Con la red en servicio, la misma anomalía puede exigir decidir qué versión restaurar y a qué clientes afecta.
+
 ## El punto de partida de ingeniería
 
 [En septiembre de 2026 Arista explicó](https://blogs.arista.com/blog/racing-against-machine-speed-threats) que ya utilizaba IA durante el desarrollo y las pruebas de su software. La compañía sitúa la revisión asistida dentro de un proceso que también incluye pruebas y trabajo humano. Destaca que sus plataformas comparten una base de código, lo que concentra parte del esfuerzo de revisión. La afirmación describe su arquitectura y sus prácticas. No publica una comparación entre versiones equivalentes con y sin asistencia.

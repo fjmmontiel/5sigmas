@@ -4,7 +4,7 @@ description: "Qué mide la cartera de centros de datos y cómo usa Turner IA par
 lang: es
 seo_title: "ACS: construir para la IA y usarla en obra"
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video_date: 2026-12-21
 video: 12_acs-video.mp4
 video_poster: 12_acs-video.jpg
@@ -39,6 +39,10 @@ video_chapters:
 **Tesis propia.** La misma operación permite a ACS participar en el margen de construcción a través de Turner y, como socio de Coravel, en la economía del activo arrendado. La prueba de una ventaja es entregar capacidad utilizable a tiempo, con margen y caja en la obra y rentas que justifiquen el capital del propietario. El auge del gasto de los hiperescaladores también puede explicar el crecimiento de cartera. Los dos efectos se distinguen siguiendo proyectos comparables desde el contrato hasta el servicio.
 
 **El hilo del informe.** En Texas seguimos una reserva de capacidad hasta el punto en que el cliente podría usarla. En un laboratorio universitario seguimos una consulta de seguridad hasta el punto en que una persona tendría que validar la decisión. En ambos casos el dato disponible acredita un paso intermedio. El valor depende de lo que sucede después. [A5] · [A6]
+
+Para valorar la posición de ACS en Coravel separaría el derecho a ampliar de la obligación de pagar por la capacidad. El mismo plano puede respaldar dos calendarios de cobro distintos. Hasta que el cliente ejerza la opción, sumar esos megavatios al contrato firme adelantaría ingresos que aún dependen de su decisión.
+
+{{ include_html("snippets/analisis-de-empresas/acs/contraste.html", anim_shell="on") }}
 
 ## Lo que ACS ya vende y lo que espera vender
 

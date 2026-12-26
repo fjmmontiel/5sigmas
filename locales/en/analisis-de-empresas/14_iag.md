@@ -4,7 +4,7 @@ description: "How British Airways uses onward itineraries to allocate stands and
 lang: en
 seo_title: "IAG: who decides where the aircraft parks when a connection is at risk?"
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 video_date: 2026-12-21
 ---
 
@@ -110,6 +110,10 @@ A practical test would start with inbound flights carrying connecting passengers
 {{ include_html("snippets/analisis-de-empresas/iag/puesto-conexion.html", anim_shell="on") }}
 
 The business case would deduct the costs of integration and operation from observed savings in rebooking and recovered operating time, counting each benefit once. Days with restrictions, excluded flights and uncertainty should be reported. That would show whether the improvement follows the stand-allocation decision or an overall improvement in the operation. [IATA, minimum connecting time][I5] · [EUROCONTROL, 2025 report, Figure 8][I8] · [British Airways, May 2025][I1]
+
+For every stand reassignment I would reconstruct the route from the original stand, including checks and waiting times. I would credit the move with a saved connection only if the passenger boarded and the alternative route would have left them behind. Estimates that hinge on a few seconds of queueing are the least certain.
+
+{{ include_html("snippets/analisis-de-empresas/iag/contraste.html", anim_shell="on") }}
 
 ## From a saved connection to an avoided cost
 

@@ -31,6 +31,8 @@ There are two points at which ownership of cost changes. Before a release, revie
 
 {{ include_html("snippets/analisis-de-empresas/sp500/arista-networks/recorrido.html", anim_shell="on") }}
 
+Before release, the decision is whether the change passes testing. On a live network, the same anomaly may require deciding which version to restore and which customers are affected.
+
 ## Engineering’s starting point
 
 [In September 2026 Arista said](https://blogs.arista.com/blog/racing-against-machine-speed-threats) it was already using AI during software development and testing. It places assisted review within a process that also includes tests and human work. The company highlights a common codebase across its platforms, which concentrates some of the review effort. The statement describes its architecture and practices. It does not publish a comparison between equivalent releases with and without assistance.

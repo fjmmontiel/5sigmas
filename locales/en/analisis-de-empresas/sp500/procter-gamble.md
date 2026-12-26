@@ -5,7 +5,7 @@ description: Detect quality anomalies during production · Prepare campaign conc
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -30,6 +30,8 @@ A manufacturing line produces units continuously. P&G models analyze equipment d
 For a Pantene Europe campaign, the team started with consumer observations and developed concepts, a packaging mock-up and prototype advertisements. P&G reported five times as many assets, five times faster work and one fifth of the cost. The figures concern Sunkiss Glow Spray. The publication provides neither counts nor a comparable cost base. [P&G · Pantene Europe](https://origprod-cus-us.pg.com/blogs/cannes-lions-international-festival-of-creativity/)
 
 {{ include_html("snippets/analisis-de-empresas/sp500/procter-gamble/recorrido.html", anim_shell="on") }}
+
+Dropping a campaign variant early can save creative production work. On the factory floor the cost of rejecting a unit depends on whether it was actually defective.
 
 The cases require different human decisions. Factory staff decide how to investigate a deviation and what action is appropriate under quality rules. The brand team decides which concept represents the product and merits further testing. A fast update and an inexpensive mock-up are intermediate results. Value depends on what happens afterwards.
 

@@ -39,6 +39,8 @@ Siemens vende herramientas para intervenir precisamente en ese tramo del trabajo
 
 {{ include_html("snippets/analisis-de-empresas/europa/siemens/recorrido.html", anim_shell="on") }}
 
+Un ingeniero puede aceptar una propuesta de código y rechazar la primera pieza fabricada con ese cambio. Entre ambas decisiones quedan las pruebas que determinan cuánto trabajo se ha ahorrado.
+
 ## El negocio que paga la transformación
 
 Siemens cerró su ejercicio 2026 el 30 de septiembre con ingresos de 83.400 millones de euros, frente a 78.900 millones en el ejercicio anterior. La empresa comunicó 10.900 millones de ingresos del negocio digital, un 16 % más. El software de Digital Industries alcanzó 7.211 millones, frente a 6.174 millones en 2025. El crecimiento nominal fue de aproximadamente el 17 % y el comparable del 13 %. La diferencia entre ambas tasas refleja los ajustes por divisa y cartera que aplica la compañía. [Resultados de 2026][resultados] · [Informe anual, sección 3.2][informe]

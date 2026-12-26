@@ -83,6 +83,8 @@ The baseline needs the same starting material as the candidate system. If the us
 
 The analysis unit can be a confirmed defect associated with a position. Multiple images of the same damage would be grouped so a long sequence does not multiply the number of hits. Alongside issued alerts, I would review a sample of sections without alerts. Otherwise the team would know what share of alerts is correct while leaving damage missed by both methods unmeasured.
 
+[Sacyr Agua’s digital strategy](https://sacyr.com/web/sacyr-agua/desarrollamos-valor-diferencial/digitalizacion) explains how analytics fits into network management. An [EPA field demonstration](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100C8E0.TXT) offers an independent reference for comparing inspection techniques. To test VIDIA I would set aside segments of different materials and diameters. In each group I would measure missed defects and technician minutes spent correcting the report per kilometre.
+
 ## A test that can show the system is not worthwhile
 
 Suppose a hypothetical test covers 20 km of footage from several sections. Before starting, the team sets categories, location tolerance and the definition of serious damage. Both methods receive the same recordings. An independent team reviews the material and adjudicates disagreements. The length actually visible is retained and unevaluable length is recorded separately. The following figures are calculation assumptions and are not Sacyr results.

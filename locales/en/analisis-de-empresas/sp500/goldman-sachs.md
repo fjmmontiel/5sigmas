@@ -29,6 +29,8 @@ Goldman Sachs describes assistants and agents in engineering and an internal mar
 
 {{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/recorrido.html", anim_shell="on") }}
 
+A software change can fail a reproducible test. A market summary can accurately reflect its source and still be out of date by the time the team uses it.
+
 The expansion decision depends on whether cost per accepted change falls without deteriorating quality and whether a market answer can be verified with less work. Management describes a shift in the engineer’s role from executing specifications toward directing and supervising. That account does not publish accepted changes or defects by repository. The economic test below uses independent assumptions. [Goldman Sachs interview](https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs)
 
 ## Engineering guides implementation

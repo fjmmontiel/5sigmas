@@ -31,6 +31,8 @@ Chevron describes two applications with different purposes. APOLO helps prepare 
 
 {{ include_html("snippets/analisis-de-empresas/sp500/chevron/recorrido.html", anim_shell="on") }}
 
+Before allocating capital to a well, it helps to separate the time needed to retrieve a report from the time required to check forecasts against actual production.
+
 ## The previous baseline
 
 Teams had historical data and accumulated specialist experience. Preparing a comparable forecast required organising information and applying common criteria. Finding background material also meant locating maps, records and studies that could be spread across systems. The technology enters an organisation with existing working methods and review responsibilities.

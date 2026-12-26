@@ -32,6 +32,8 @@ Oracle sells management applications, cloud services and infrastructure. It also
 
 {{ include_html("snippets/analisis-de-empresas/sp500/oracle/recorrido.html", anim_shell="on") }}
 
+A missing receipt and a misclassified support ticket share an easily overlooked cost. Someone else has to recover the information before closing the case.
+
 ## The process had already changed
 
 Oracle describes earlier work on expense categories, requested fields and the classification of card charges. Its operational excellence framework brings together people, processes, data and systems. Shared data and process owners shape what a later feature can do. If each team uses different categories, automating entry may move reconciliation to another stage.
