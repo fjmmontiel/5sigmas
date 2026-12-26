@@ -4,7 +4,7 @@ seo_title: Chubb y la IA · El coste de un error de cobertura
 description: Cómo recomienda coberturas ChubbLLM, por qué importa el ratio combinado y cuánto ahorro puede perder un suscriptor al pasar por alto una exclusión.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -124,6 +124,24 @@ Como referencia para ordenar esa comprobación, [Lloyd’s aborda la certeza con
 En Estados Unidos, la [descripción de usos de IA de la NAIC](https://content.naic.org/insurance-topics/artificial-intelligence) y su [boletín modelo para aseguradoras](https://content.naic.org/sites/default/files/cmte-h-big-data-artificial-intelligence-wg-ai-model-bulletin.pdf.pdf#page=5) aportan otra pregunta. ¿Cómo sabe la entidad que la aplicación se comporta como esperaba en las decisiones que afectan a sus clientes? Tomaría esas referencias como criterios de evaluación del sistema. Para interpretar los compromisos de cada póliza seguiría acudiendo al expediente y al marco que corresponde a su mercado.
 
 Pediría una segunda muestra formada por solicitudes que nunca produjeron una modificación. Algunas contendrán una petición rechazada expresamente. Otras se habrán sustituido por una propuesta diferente. Me interesan sobre todo las que no tienen respuesta identificable. En una revisión que empiece por los suplementos emitidos, cada uno de esos mensajes tendría probabilidad cero de ser elegido y la tasa aparente de omisiones podría quedar artificialmente baja.
+
+## Las recomendaciones que necesitan corrección
+
+Chubb describe ChubbLLM como apoyo que recomienda selección de riesgo, precio y cobertura, mientras la persona suscriptora decide. El anuncio no cuantifica cuántas recomendaciones requieren una corrección antes de emitir una oferta. [Chubb, presentación para inversores, diciembre de 2026](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=17)
+
+{{ include_html("snippets/analisis-de-empresas/europa/chubb/umbral-operativo.html", anim_shell="on") }}
+
+Una recomendación de cobertura parece útil cuando llega rápido y encaja con el riesgo presentado. En una solicitud comercial, sin embargo, aceptar una recomendación no prueba que la póliza emitida describa bien la exposición. El suscriptor puede tener que corregir un límite, una franquicia o una condición antes de cotizar. La pregunta operativa es cuántas recomendaciones llegan a la oferta sin una corrección material.
+
+La presentación de Chubb define ChubbLLM como un gemelo digital del trabajo experto y dice que la IA recomienda con rapidez mientras el suscriptor decide y actúa. En su esquema de suscripción, la herramienta enriquece datos y recomienda selección, precio y cobertura entre la recepción y la cotización. La diapositiva también sitúa la introducción en 2026 y una ampliación en 2027. Confirma la función comunicada y el papel humano, no su precisión ni resultados por póliza. [Presentación para inversores de Chubb, diciembre de 2026, diapositivas 15–16](https://s201.q4cdn.com/471466897/files/content_files/2026-Chubb-Limited-Investor-Presentation-12-7-26_ADA.pdf#page=17).
+
+El gráfico plantea un control didáctico para cien ofertas de una cartera homogénea. Supone que el proceso anterior requiere corregir materialmente dieciocho recomendaciones por cada cien. En dos escenarios ilustrativos, una revisión mejor alimentada reduce las correcciones a doce o seis. Son hipótesis, no datos de Chubb. El resultado depende del número de expedientes con divergencias entre la exposición del cliente y los términos sugeridos. No cuenta cambios cosméticos ni desacuerdos de estilo.
+
+El coste de una corrección omitida aparece en distintos momentos. Una condición ambigua puede originar una oferta que el corredor interpreta de forma distinta, una póliza que no refleja el riesgo o una disputa cuando llega un siniestro. Reducir correcciones antes de la oferta puede acelerar la respuesta, pero una tasa menor no garantiza que el contrato proteja correctamente. Por eso el denominador debe ser todas las ofertas revisadas y la definición de “material” debe quedar fijada antes de comparar versiones.
+
+Una evaluación sólida emparejaría expedientes por producto, tamaño, complejidad y canal. Un segundo suscriptor, sin conocer qué versión preparó la recomendación, clasificaría si el cambio era necesario y si la oferta final coincide con el riesgo documentado. Después se seguirían las correcciones posteriores y los siniestros cuando madure la cartera. La tasa por cien ofertas mostraría la calidad cercana a la decisión. El coste y la severidad de los siniestros requieren otra ventana.
+
+La tesis se fortalecería si las correcciones materiales bajan y la auditoría ciega no encuentra más condiciones ausentes, cambios tardíos ni reclamaciones controvertidas. Si la mejora procede de llamar “menor” a una corrección o de aceptar términos sin verificar el riesgo, la recomendación rápida no crea valor. La presentación describe una arquitectura con supervisión. El expediente y su resultado siguen siendo la prueba pendiente.
 
 ## Cómo descubrir los errores que reciben un visto bueno
 

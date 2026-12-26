@@ -4,7 +4,7 @@ seo_title: "AstraZeneca · Qué parte de un ensayo puede abaratar Evinova"
 description: "Cómo usa AstraZeneca Evinova para diseñar y ejecutar ensayos y qué muestran las comparaciones de visitas y costes."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: astrazeneca-video.mp4
@@ -134,6 +134,20 @@ El horizonte contractual también importa. Una cartera puede concentrar muchas d
 Desde el lado del proveedor, una evaluación de continuidad debe seguir las horas de soporte por cliente y los costes de mantener las integraciones. Una renovación aporta evidencia de continuidad comercial. Su interpretación mejora si se conoce el alcance contratado y si el cliente sigue utilizando los módulos. Un descuento de entrada o una ampliación de servicios puede cambiar el margen aunque el número de contratos aumente.
 
 Para un promotor externo, la comparación económica debe incluir sus propias reglas de aprobación y el trabajo de adaptación. El ahorro obtenido dentro de AstraZeneca puede depender de datos y procesos que otro grupo no comparte. Una implantación repetida con menos esfuerzo sería evidencia de que parte del aprendizaje interno se puede trasladar. Para comprobarlo habría que registrar el coste inicial por instalación y el coste recurrente por protocolo, con el mismo alcance de servicio.
+
+## Cuánto cuesta llegar al final con datos utilizables
+
+Evinova anunció una colaboración plurianual con Merck KGaA para explorar soluciones digitales en ensayos clínicos. El [anuncio de la alianza](https://evinova.com/press-releases/evinova-merck-kgaa-darmstadt-partnership) describe el alcance previsto, pero no aporta coste, adopción o resultados comparables por estudio. La decisión económica útil es si el apoyo digital reduce el coste por participante con datos completos y aceptables.
+
+{{ include_html("snippets/analisis-de-empresas/europa/astrazeneca/umbral-operativo.html", anim_shell="on") }}
+
+Un ensayo puede gastar menos en una tarea y más en integración, formación o soporte. Por eso el denominador debe ser el participante que completa el protocolo con datos evaluables, no el registro abierto ni una visita programada. Para cada ensayo, el patrocinador tendría que fijar antes del inicio la definición de completado y el periodo de seguimiento.
+
+El gráfico es hipotético y compara el coste total por participante completado con una base de 1.000 unidades monetarias. Una reducción del 5 % deja 950, del 10 % deja 900 y del 15 % deja 850. No son resultados de Evinova ni de Merck. Representa una sensibilidad para decidir qué evidencia exigir antes de ampliar una solución a otro protocolo.
+
+La comparación debe emparejar estudios por fase, país, complejidad, criterios de inclusión y duración. Registre costes de licencia, integración, personal, centros, consultas, datos faltantes y cambios al protocolo. Si la cohorte asistida retiene a pacientes más sanos o se ejecuta en centros experimentados, la diferencia bruta no identifica el efecto de la herramienta. Una comparación aleatorizada por centro o un despliegue escalonado con reglas previas ofrecería una base más sólida.
+
+También hay límites clínicos. Un flujo rápido que aumente datos incompletos o consultas de monitorización no ahorra capacidad. El análisis debe informar participantes que completan, desviaciones mayores, tiempo hasta cierre y coste neto, con denominadores consistentes. El anuncio no facilita esas mediciones, por lo que la colaboración prueba intención y oportunidad, no productividad. La tesis ganaría fuerza si varios ensayos comparables mostraran menor coste por participante evaluable sin deterioro de calidad y después de incluir soporte e integración.
 
 ## Qué puede capturar Evinova hasta 2028
 

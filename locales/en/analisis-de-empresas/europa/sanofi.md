@@ -5,7 +5,7 @@ description: Manufacturing · Comparing batch performance · Internal work · Fi
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -56,6 +56,20 @@ A financial evaluation of SimpLY would require comparing sites or periods with s
 The finance question also depends on the decision horizon. A short-term budget may include labor and facility costs that remain fixed even when fewer attempts are needed. Over a longer period, a plant may avoid a planned capacity investment if the improvement persists and demand is sufficiently predictable. Those are different benefits with different evidence. The first requires a spending change in the period; the second requires a credible capacity plan and a comparison with the investment otherwise needed.
 
 An estimate of annual savings should therefore state whether it represents observed spending, an annualized run rate or a forecast at a particular volume. A short observation period may contain an unusual mix of work. Scaling it to a year assumes the mix and operating conditions remain representative. A useful financial review would show the volume assumption and reconcile the estimate with the categories used in the plant budget.
+
+## Batch yield and the cost of verification
+
+Sanofi reports internal tools with distinct purposes. Concierge answers employee questions, while SimpLY aims to recommend adjustments that increase batch yield. Its [AI foundations article](https://www.sanofi.com/en/magazine/ai-in-healthcare/data-foundations-ai-at-scale) reports activity figures for Concierge, but does not demonstrate cash savings or SimpLY’s net productivity. This scenario keeps the question on batch output and does not add those separate workflows.
+
+{{ include_html("snippets/analisis-de-empresas/europa/sanofi/umbral-operativo.html", anim_shell="on") }}
+
+In manufacturing, more product per batch creates value only if it meets specifications and is released after quality control. A recommendation may suggest settings, but production and quality teams decide whether they are acceptable and record each change. If volume rises at the cost of rework, scrap or delayed release, the economics may worsen.
+
+The chart models 1,000 good units as the baseline and varies a hypothetical yield increase. At 2%, output is 1,020 units. At 5%, 1,050. At 8%, 1,080. These are not actual SimpLY results. Readers can compare the change with analysis cost and actual released quantity while holding input batch size constant.
+
+The test should match batches by product, equipment, recipe, raw material and operating conditions. Record first-pass conforming units, reworked units, scrap, cycle time, recommended and accepted settings, and extra engineering work. A different data window or recipe change may explain movement without any system intervention.
+
+To separate recommendation from execution, record model version, proposed change, approver and follow-up measurement. Compare with control batches or a phased rollout and keep release criteria fixed. Report good units per batch and incremental net cost, not an isolated yield figure. The corporate page publishes no distribution of results, sample or SimpLY integration cost. A repeatable rise in conforming units without added rejects and with validation costs included would support the case. Concierge activity does not establish it. The batch record should preserve the original and revised settings so an independent reviewer can reconstruct whether the recommendation, a manual adjustment or a process change preceded the output difference.
 
 ## An economic test at equal conforming volume
 

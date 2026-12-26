@@ -5,7 +5,7 @@ description: "How HSBC prioritizes banking alerts and what evidence analysts nee
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -112,6 +112,22 @@ Model governance also consumes resources. Teams must watch for changes in condit
 The 2026 agreement puts human judgement at the centre of the programme. HSBC expects to be able to intervene twice as quickly when risk is detected in its financial crime initiatives. This is a programme expectation. The announcement gives no observed measure across all markets or cost per intervention. To verify it, the bank would need to define when the clock starts and stops and how open cases are treated. [HSBC, June agreement][deal]
 
 The corporate AI page, updated on 30 November 2026, describes more than 600 use cases being deployed. It also reports 585,000 hours of training and 73,000 employees participating between January 2025 and September 2026. Training shows the effort devoted to adoption. By itself it establishes no return from each tool. The page also mentions a collaboration with Mistral. [HSBC and AI][ai]
+
+## Speed matters only before harm
+
+The Google Cloud partnership sets a specific ambition for financial crime risk management. HSBC expects to intervene twice as fast when a risk is detected, within a process that monitors nearly one billion transactions each month. The release does not define the clock or report later outcomes. [HSBC, AI partnership with Google Cloud](https://www.hsbc.com/news-and-views/news/media-releases/2026/hsbc-and-google-cloud-announce-transformative-ai-banking-partnership)
+
+{{ include_html("snippets/analisis-de-empresas/europa/hsbc/umbral-operativo.html", anim_shell="on") }}
+
+A fraud alert does not stop money moving by itself. A signal must reach a queue, someone must assess its context, and the bank must decide whether to contact a customer, block a transaction or escalate an investigation. Each minute between the signal and the first intervention can extend exposure, although the eventual loss depends on what happens next and whether the alert was correct.
+
+HSBC says it expects to intervene twice as fast when a risk is detected. It does not publish a definition of “intervene”, a median delay, percentiles, sample size or a complexity-matched comparison. The chart therefore uses three teaching delays for the same alert. They are not HSBC measurements. Moving from four minutes to two illustrates a 50% reduction in elapsed time. Moving from four to one minute reduces it by 75%. The formula is (initial delay − new delay) / initial delay × 100.
+
+A useful evaluation clock would start when a signal is generated and stop at the first recorded action capable of reducing risk. Later confirmation belongs in a separate metric. Combining those milestones can make a fast response look like an accurate detection. The bank would need to report how many alerts reach that intervention for every thousand reviewed, how many are later confirmed and how many false positives require additional investigation.
+
+The cost of accelerating a poorly calibrated queue is twofold. A legitimate customer may face friction or an improper block, while a genuine alert may be buried among low-value signals. The comparison should use equivalent groups by product, channel, time of day and complexity, with the previous process as comparator. It should also record analyst minutes per alert and confirmed losses, separately from amounts merely blocked.
+
+The claim would gain support if median and 90th-percentile time to action both fall without increasing confirmed errors or review minutes per case. If the clock improves only because its start point changes, or false alerts shift work to another team, the operational gain shrinks. HSBC’s expectation is a clear target. Public evidence does not yet show that the target has been achieved.
 
 ## The group accounts put the case in perspective
 

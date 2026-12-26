@@ -4,7 +4,7 @@ seo_title: Intesa Sanpaolo · Qué llamadas debería transferir la IA
 description: El banco quiere automatizar más del 80 % de las solicitudes de su oficina digital en 2029. Cómo medir si los clientes tienen que volver a llamar.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -68,6 +68,22 @@ El indicador que Intesa utiliza para su objetivo de automatización completa se 
 {{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/automatizacion.html", anim_shell="on") }}
 
 A medida que la oficina digital absorba llamadas dirigidas antes a las sucursales, puede cambiar la composición de las solicitudes. Si entran muchas consultas sencillas sobre el estado de un documento, la tasa de automatización agregada puede subir aunque la resolución de cada tipo de consulta permanezca igual. Si entran más operaciones que necesitan un especialista, puede ocurrir lo contrario.
+
+## Una respuesta no siempre cierra el caso
+
+La presentación del plan 2026–2029 informa de unos 18 millones de contactos de la oficina digital y 4–5 millones gestionados por el agente virtual, con exactitud superior al 90 %. [La diapositiva corporativa de cierre de 2025](https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/investor-relations/presentazioni-en/2026/Piano%20di%20Impresa%202026-2029_UK.pdf#page=31) no define si exactitud significa contestar correctamente, resolver el motivo o clasificarlo. El recontacto ayuda a distinguir una respuesta de una resolución.
+
+{{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/umbral-operativo.html", anim_shell="on") }}
+
+Una solicitud puede recibir una respuesta correcta y seguir abierta. El cliente quizá tenga que enviar un documento, confirmar una operación o repetir el contexto al pasar a un gestor. Contar cada mensaje como éxito exageraría el cierre del problema. Para estudiar el servicio, se necesita una unidad estable: una solicitud inicial con un motivo identificable y una ventana fijada para observar si vuelve.
+
+El escenario supone mil solicitudes comparables. En el primer estado, 900 se cierran sin repetición y 100 vuelven a contactar. En el segundo, 800 se cierran y 200 regresan. En el tercero, solo 650 se cierran en el primer paso y 350 requieren otra interacción. Cada par suma mil, de modo que la barra de recontacto muestra cuánta carga queda por resolver. Estos números son didácticos, no resultados del banco.
+
+Una medición real enlazaría los contactos por cliente y motivo, excluiría consultas independientes y fijaría, por ejemplo, siete días como ventana de repetición. También separaría transferencias, reaperturas, abandonos y fallos técnicos. Si el mismo caso pasa del agente a un humano, el primer canal no debería atribuirse resolución hasta que el motivo original esté cerrado. La definición debe ser igual para agente virtual, Copilot y atención humana.
+
+La decisión de producto cambia según el cuello de botella. Si hay muchas repeticiones por respuestas incompletas, conviene corregir contenido y permisos antes de ampliar automatización. Si el agente resuelve solicitudes simples y deriva correctamente las complejas, puede liberar capacidad sin fingir que cada derivación es un fallo. El coste por solicitud resuelta debe incluir tiempo del agente, gestor, repetición y correcciones.
+
+La presentación confirma volumen de contactos y una exactitud declarada, pero no publica estas tasas de cierre. Si la exactitud alta coexistiera con muchos recontactos por el mismo motivo, no sería una medida suficiente de servicio. Si bajaran las repeticiones y los errores sin aumentar el tiempo hasta resolver, la propuesta de automatización ganaría apoyo. El ejemplo solo señala qué denominador y resultado faltan para evaluar la afirmación.
 
 ## Quién sabe si la firma sigue en pie
 

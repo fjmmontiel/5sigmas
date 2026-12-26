@@ -5,7 +5,7 @@ description: "How AstraZeneca uses Evinova to design and run trials and what its
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -127,6 +127,20 @@ The contractual horizon matters too. A portfolio may concentrate many decisions 
 On the supplier side, continuity assessments should track support hours per customer and the cost of maintaining integrations. Renewal provides evidence of commercial continuity. Its interpretation improves when contracted scope and continued module use are known. An introductory discount or expanded services can change margin even when contract count rises.
 
 For an external sponsor, the economic comparison must include its own approval rules and adaptation work. Savings inside AstraZeneca may depend on data and processes another group does not share. Repeated implementation with less effort would be evidence that some internal learning transfers. Testing that requires initial cost per installation and recurring cost per protocol at the same service scope.
+
+## The cost of finishing with usable data
+
+Evinova announced a multi-year collaboration with Merck KGaA to explore digital solutions for clinical trials. The [partnership announcement](https://evinova.com/press-releases/evinova-merck-kgaa-darmstadt-partnership) describes the intended scope but gives no cost, adoption or comparable study outcomes. The useful economic decision is whether digital support lowers cost per participant who completes the protocol with evaluable data.
+
+{{ include_html("snippets/analisis-de-empresas/europa/astrazeneca/umbral-operativo.html", anim_shell="on") }}
+
+A trial may spend less on one task and more on integration, training or support. The denominator should therefore be a participant who completes the protocol with evaluable data, not an opened record or scheduled visit. For each study, the sponsor would need to define completion and follow-up period before the trial starts.
+
+The chart is hypothetical and compares total cost per completed participant against a baseline of 1,000 monetary units. A 5% reduction leaves 950, a 10% reduction leaves 900 and a 15% reduction leaves 850. These are not Evinova or Merck results. They show sensitivity for deciding what evidence to require before extending a solution to another protocol.
+
+The comparison should match studies by phase, country, complexity, inclusion criteria and duration. Record license, integration, staff, site, query, missing-data and protocol-change costs. If the assisted cohort retains healthier patients or runs at more experienced sites, the gross difference does not identify the tool’s effect. A site-level randomized comparison or phased rollout with prespecified rules would provide a stronger baseline.
+
+There are clinical limits too. A faster workflow that creates incomplete data or extra monitoring queries does not save capacity. Report completion, major deviations, time to close and net cost with consistent denominators. The announcement supplies none of these measures, so the partnership establishes intent and opportunity, not productivity. The thesis would strengthen if several comparable trials showed lower cost per evaluable participant without lower quality and after support and integration are counted. The evaluator should also report protocol deviations and missing data by arm, because a lower cost is not useful if completion quality deteriorates. Record these checks before the sponsor sees interim outcomes.
 
 ## What Evinova could capture through 2028
 

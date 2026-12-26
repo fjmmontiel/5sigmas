@@ -5,7 +5,7 @@ description: A drugmaker that also has to manufacture at scale · Research · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -74,6 +74,20 @@ The word prototype defines what we know. The project showed that the necessary c
 An image may be difficult to interpret for reasons unrelated to the actual number of items. The case itself mentions obstructions that the team can review. For a business assessment, the proportion of checks needing further attention matters. A tool that is correct most of the time may be uneconomic if exceptions take a long time or every result still requires a full review. Accuracy alone tells us little about the cost of errors and the frequency of use.
 
 The alternative need not be to retain the original manual process indefinitely. Better presentation, a digital record or a reorganisation of work may reduce some of the effort without introducing a model. The comparison should put available options against one another for the same volume and required quality. If a digital record captures almost all the benefit, the additional investment in vision needs its own justification.
+
+## A hand in the corner of the frame
+
+A hand enters the frame and obscures part of a carton of cartridges. Should someone open the carton, take another image or accept the count? [AWS describes this failure](https://aws.amazon.com/solutions/case-studies/novo-nordisk-case-study/) in its account of a six-week prototype with Novo Nordisk. The image can help explain why two counts differ. Estimating what it costs to settle the discrepancy requires following the carton until a reviewer clears it.
+
+{{ include_html("snippets/analisis-de-empresas/europa/novo-nordisk/umbral-operativo.html", anim_shell="on") }}
+
+Suppose the system and a human counter agree on 95 out of 100 cartons. The other five need a second check. In one, the frame cuts off the final row. A new picture settles the question. Another image shows every cartridge, yet the two counts still differ. The chart gives each exception the same weight even though they take very different amounts of time to resolve.
+
+The 95 matching counts carry another risk. If the person and the system look at the same image, the hand could hide a cartridge from both. An independent check of a sample of cartons, including some cleared on the first attempt, would reveal how many errors remain hidden. Record missed cartridges and double counts separately. They can cancel each other out in the total.
+
+To compare the original and assisted processes, I would follow similar carton formats across comparable shifts. I would count the staff minutes required to clear a hundred verified cartons, including new photographs and the work of resolving discrepancies. I would also measure how long the last group of cartons waits. A queue of exceptions at the end of a shift can delay dispatch even as average time per image falls.
+
+Expansion would depend on reducing the cost per verified carton without increasing errors passed on to the next step. If a second review absorbs the apparent saving, the image may still be useful as an incident record. That benefit needs a separate test, such as the time it takes the team to reconstruct what happened.
 
 ## A cost example that changes with exceptions
 
