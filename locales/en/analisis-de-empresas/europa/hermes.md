@@ -5,7 +5,7 @@ description: The business behind those workflows · Internal control · Flagging
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -64,6 +64,24 @@ An alert comparison can distinguish several stages. First a transaction is ident
 A review may conclude that the transaction was legitimate and still provide useful information for improving rules. That learning has a cost worth recording. If many alerts stem from incomplete records, improving data quality can benefit conventional and assisted controls alike. Incremental evaluation needs to distinguish that common work from the additional cost of running and maintaining the model.
 
 Period comparisons should also consider changes in transaction volume. A higher number of incidents can reflect greater activity. Confirmed incidents per eligible transaction and hours per resolved case should be presented alongside counts. A stable confirmation rate per alert can coexist with different coverage. Interpreting that difference requires an independent estimate of incidents present in the population.
+
+## A flag does not close an incident
+
+Hermès describes AI solutions to further automate the detection of transactions outside procedure and facilitate audit preparation. The document publishes no confirmation rates, false positives or closed cases. [Hermès, 2025 universal registration document, p. 191](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf#page=193)
+
+{{ include_html("snippets/analisis-de-empresas/europa/hermes/umbral-operativo.html", anim_shell="on") }}
+
+A transaction that deviates from a procedure is not automatically an irregularity. It may reflect an error, an authorized exception or a data difference. A system can reduce the work of finding candidate cases. The audit team still needs to check the documents, reconstruct the cause and decide whether to escalate an incident or recommend a control change.
+
+Hermès’ 2025 universal registration document describes AI initiatives launched since 2024 to support risk management. These include solutions developed to further automate detection of transactions that deviate from procedures and facilitate audit preparation. The section identifies a team of data and audit experts that develops analytical tools and dashboards. It publishes no transaction volume, detection rates, false positives, closed investigations or savings. [Hermès, 2025 universal registration document, risk and audit, p. 191](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf#page=193).
+
+The chart separates two parts of a hypothetical sample of one hundred transactions. The first figure is how many a configuration would flag for examination. The second is how many of those alerts the team later confirms after reviewing documentation. With twenty flagged and eight confirmed, twelve require dismissal or clarification. A broader criterion can surface more candidates, but it can also increase work that does not become a confirmed incident. These are not Hermès figures, and the page does not support inference about a real threshold.
+
+The task that can be automated is identifying and sorting potential deviations and preparing relevant information for an auditor. Human checking includes confirming the applicable rule, authorization, amount, entity and supporting evidence. Only after that review can the team decide whether to open a formal case, correct a record or log a legitimate exception. Alerts still pending should not be counted as confirmed hits or confirmed false positives.
+
+An evaluation per hundred reviewed transactions would report how many alerts are confirmed, dismissed or unresolved. It would also measure audit minutes per alert and corrections per hundred closed cases. Comparable processes would be tested, with a sample of transactions that received no alert kept for checking misses. The result should be recorded by transaction type and model version.
+
+The cost of a false alarm is unnecessary review and escalation. A missed case can leave a weak control unrepaired. The thesis would strengthen if the tool raises confirmed cases per audit hour without increasing material misses. If it only multiplies alerts and the team has to clear the queue, it automates search but does not demonstrate stronger internal control.
 
 ## An economic test per confirmed incident
 

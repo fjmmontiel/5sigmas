@@ -5,7 +5,7 @@ description: Measuring the business after the Ice Cream demerger · TRESemmé Th
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -80,6 +80,24 @@ Purchase intent requires a different test. Showing two versions to comparable au
 A brand prepares twenty images for one market and receives a new label after twelve have been approved. The three-dimensional file is updated once. The twelve exported assets still show the old packaging until someone regenerates, checks and replaces them in each channel.
 
 Unilever’s account of [image production](https://www.unilever.com/news/news-search/2025/unilever-reinvents-product-shoots-with-ai-for-faster-content-creation/) and its use of [consumer insights](https://hive-beta.unilever.com/news/news-search/2025/leveraging-social-insights-and-technology-to-meet-changing-consumer-behaviours/) suggest two different clocks. One measures how long a variant takes to prepare and the other when the correct version reaches the store. I would record both against the pack identifier and country.
+
+## A change reopens its affected assets
+
+Unilever describes digital twins that bring product variants, labels, packaging and languages into one reusable reference file. For TRESemmé Thailand it reported 87% lower creation cost and 5% higher purchase intent, without publishing a cost baseline or survey method. [Unilever, 2025 release](https://www.unilever.com/news/press-and-media/press-releases/2025/unilever-reinvents-product-shoots-with-digital-twins-and-ai/)
+
+{{ include_html("snippets/analisis-de-empresas/europa/unilever/umbral-operativo.html", anim_shell="on") }}
+
+A label can change after campaign materials have already been prepared. If an asset retains the previous language or presentation, publishing it without review may show an ingredient, volume or pack that no longer matches the market. A digital twin helps maintain one product source and reuse it. It does not remove the need to check each output before publication.
+
+Unilever describes a workflow in which 3D replicas bring product variants, labels, packaging and languages into one reference file and connect to content workflows. For TRESemmé in Thailand, the company reported 87% lower creation cost, content produced twice as fast and a 5% increase in purchase intent. The release does not publish the starting cost, sample or method used to measure intent. [Unilever, digital twins for product imagery](https://www.unilever.com/news/press-and-media/press-releases/2025/unilever-reinvents-product-shoots-with-digital-twins-and-ai/).
+
+The chart is a teaching simulation of a version change across twenty assets already prepared for different channels and formats. It compares all active assets with those requiring a new review, depending on which element changes. A background adjustment might affect four assets. A label change in one language might require eight to be checked. An update to the pack shape or proportions might affect twelve. These are assumptions, not Unilever’s actual workflow or TRESemmé figures.
+
+The automatable task is propagating the correct data from the product model and regenerating views that depend on it. The team retains review of labels, language, volume, closure, claims and framing. A background variation may not affect product information, while a new ingredient statement needs regulatory and brand validation in each language. The number of reopened assets depends on which field changes and where it appears.
+
+To measure this, I would record for each change every asset regenerated, every asset published, review hours and corrections after approval. I would compare twenty equivalent assets made through the usual workflow and with the model, separating cosmetic changes from regulated data. The quality denominator would be each published asset that retains accurate information, not every image exported. An audit could sample languages and formats to check whether the change propagated without altering required copy.
+
+The cost of too little review is publishing an incorrect label. Rechecking every asset from scratch can erase part of the reuse saving. The thesis would strengthen if the system reduces assets needing review without increasing published errors or later correction hours. If a copy change forces every format to be inspected again, the twin may speed production while leaving the approval bottleneck untouched.
 
 ## How many uses repay the model cost
 

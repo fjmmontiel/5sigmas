@@ -5,7 +5,7 @@ description: What the group sells and what goes through BEES · BEES Force · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -62,6 +62,24 @@ The comparison needs an explicit starting method. A conventional rule can order 
 Following a visit requires connecting the task to a verifiable outcome. A recommendation may ask the representative to check availability of a product. The record can show whether stock was present, whether the order changed and whether replenishment arrived. An order recorded after the visit can contain products the retailer would have bought anyway. Separating the change in recommended products from the change in the total order helps detect substitution between products. Aggregate margin shows whether a gain for one product displaces another.
 
 Data quality limits personalization. A retailer ordering outside the platform may have an incomplete history. If larger stores record more digital transactions, the method can appear more effective there because better data is available. Information coverage should be measured before forming groups, with results shown by coverage level. Expansion to stores with few records requires evaluating whether recommendations remain useful and how much additional work the representative needs.
+
+## The signal moves the next visit
+
+AB InBev attributes algorithm-driven tasks for personalized sales visits to BEES Force. The company reported 42% more retailer time devoted to priorities since 2023, without publishing starting minutes or incremental orders. [AB InBev, 2025 annual report](https://www.sec.gov/Archives/edgar/data/1668717/000119312526049841/d891969dex992.htm)
+
+{{ include_html("snippets/analisis-de-empresas/europa/ab-inbev/umbral-operativo.html", anim_shell="on") }}
+
+A sales visit can move up the queue without becoming a sale. A store close to running out of a product may need an inventory, display or delivery check sooner than another retailer already scheduled on the route. The representative can finish that task and still win no order. BEES Force activity and the commercial result should be tracked separately.
+
+At its 2023 investor day, AB InBev said BEES Force assigns algorithm-driven tasks to personalize visits and measure frontline effectiveness. In its 2025 annual report, the company said teams had spent an average of 42% more time with retailers on priorities since 2023. It did not publish the starting minutes, stores included, comparison group or incremental orders attributable to the system. [AB InBev, 2025 annual report, BEES section](https://www.sec.gov/Archives/edgar/data/1668717/000119312526049841/d891969dex992.htm).
+
+The chart starts with one signal a representative can understand: estimated days until a store runs out of a product. It assumes the regular route schedules the next visit within five days. If depletion is expected in seven days, the system keeps the route date. If it is expected in three days, it moves the visit to two days away. If the store may run out tomorrow, the visit moves to today. These are assumptions, not AB InBev rules or observed results.
+
+The suggested task might be to check stock, agree on replenishment or resolve a delivery issue. Those steps can be completed even if the retailer makes no purchase. To evaluate the visit work, the team would record the signal, recommendation, visit actually made and whether the task was resolved. To measure sales, it would then link the paid order, discounts, delivery cost and incremental margin. Counting a prioritized visit as a sale would confuse execution with demand.
+
+A test would compare similar routes in the same season and keep each group’s tasks visible. Assigning whole routes can reduce contamination when a seller applies the same learning to control stores. The priority denominator would be every store with an eligible signal. The operational measure would be the share of visits brought forward before potential depletion with the task completed. The representative would retain the decision to make contact, and the retailer could decline the recommendation.
+
+The cost of moving a visit earlier includes fuel, representative time and displacing another store with greater urgency. The thesis would strengthen if prioritization reduces confirmed stockouts without increasing unproductive visits and later margin grows after delivery and promotions. If the indicator rises because the system recommends more visits but orders do not change, AB InBev has changed the schedule, not demonstrated incremental sales.
 
 ## The store that had already ordered
 

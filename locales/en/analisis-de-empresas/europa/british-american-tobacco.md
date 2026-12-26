@@ -5,7 +5,7 @@ description: What affects business results · SAP testing · Preparing the first
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -50,6 +50,24 @@ For the person authorising a change, the unit of work changes throughout the pro
 Imagine that a system change alters an approval rule. The existing list may contain an instruction that assumes a particular record state. The draft can faithfully translate the instruction and still be insufficient to check the new rule. The specialist needs to identify the business outcome, check whether the environment contains suitable data and resolve differences between the script and the observed behaviour. The tool may reduce repetitive writing. Responsibility for accepting the test remains with the team that knows the process.
 
 A useful comparison starts with the resources the team already has. A library of reusable scripts may cover some scenarios with minor changes. A manual checklist may remain economical for an exceptional check. Generating a new script makes more sense where work is repetitive and the automation can be reused in later releases. If every change requires almost the entire script to be reviewed again, the initial cost will take longer to recover. Distinguishing these situations requires hours per accepted and executed test, with the type of scenario identified.
+
+## From a step to an executable test
+
+BAT reports that a Tricentis proof of concept covered 12 critical SAP scenarios and 423 manual steps, generating an initial script for every case. [The company release](https://www.bat.com/media/news-and-stories/_2026/october/bat-wins-tricentis-ai-trailblazer-award) also cites acceleration close to 70%, without defining the calculation or rework. Generating a script is the start of testing, not its approval.
+
+{{ include_html("snippets/analisis-de-empresas/europa/british-american-tobacco/umbral-operativo.html", anim_shell="on") }}
+
+The workflow has three separate checks. First, someone describes the manual step and expected result. The agent then proposes a sequence for a specialist to review. Finally, it runs in SAP with test data and results are compared. A script may exist for every case and still fail to log in, find a field or verify the expected state.
+
+The example uses a hypothetical set of test steps. Each state has 20 planned steps, while the second value shows how many finish with the expected result. The remaining gap helps decide whether to fix the script or return the case to a specialist. These are not BAT pilot results.
+
+The decision depends on what counts as a pass. A script can execute every click and still miss that the system saved the wrong date. Each step needs an expected condition, system output, execution evidence and expert review. The 100% initial-generation figure is not an execution-success rate.
+
+All three states show 20 planned steps. With 20 passing, the team can extend regression coverage to another SAP case. With 17, it should fix three steps and rerun before integrating the script. With 12, eight fail and automation is not ready to replace manual checks. These figures illustrate a decision, not BAT’s reported outcome.
+
+To measure acceleration, BAT would need to publish manual preparation hours, script-review time, execution, correction and test maintenance between releases. The comparison should use equivalent scenarios and count regressions found. If the script needs more review than the manual case, an initial acceleration percentage may hide shifted work.
+
+A pass should record the SAP environment, test data, permissions and interface version. Without these details, the same script may work in one system and fail in another. A specialist retains responsibility for critical criteria, especially in processes that update financial or master data.
 
 ## What might 70% mean?
 

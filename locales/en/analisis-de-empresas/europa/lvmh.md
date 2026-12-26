@@ -5,7 +5,7 @@ description: "How Tiffany and Sephora use customer and product data to prepare f
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -78,6 +78,20 @@ The announcement mentioned more than 80 million active loyalty programme members
 In October Google announced Universal Cart in the US for Search and Gemini. Sephora was among the merchants offering simplified checkout experiences. Google described both payment through Google Pay and the option of transferring products to the merchant’s cart to complete the purchase there. The seller retains responsibility for confirmation and customer support. This integration is separate from Sephora’s ChatGPT announcement. [Google, Universal Cart, 15 October][cart]
 
 At VivaTech, LVMH had presented Sephora experiences in ChatGPT and Gemini involving recommendations, selection and purchase. Its description does not date payment activation by integration or market. Google’s announcement gives a specific reference point for Universal Cart. The sources reviewed do not establish an equivalent date for in-app payment in ChatGPT. The distinction matters when measuring conversion, since a transfer to the merchant’s site adds a step and can complicate tracking. [LVMH, VivaTech 2026][viva]
+
+## A recommendation should account for every data point
+
+Sephora announced a US pilot of its app in ChatGPT to help people discover products through curated recommendations. The [pilot announcement](https://newsroom.sephora.com/sephora-app-in-chatgpt-brings-a-new-personalized-beauty-experience/) describes payments and direct checkout as possible future updates, not features already available. It reports no users, conversions or details about what data each system receives. Before measuring purchases, the workflow must decide whether a recommendation can be supported by current, authorized information.
+
+{{ include_html("snippets/analisis-de-empresas/europa/lvmh/umbral-operativo.html", anim_shell="on") }}
+
+A customer query may combine skin tone, preferences, ingredients and budget. The system should distinguish what the person said from what it inferred, then retrieve current product information. If an ingredient detail is missing or pages conflict, an adviser or official source should intervene. The output may be a recommendation, a clarifying question or an abstention. The human decision also covers which data are retained, for how long and whether they can be reused outside the query.
+
+The chart is hypothetical and compares product-data checks per recommendation before it is shown. The unit is checks, not sessions or purchases. A simple query needs category and availability checks. An ingredient question adds composition confirmation. A request involving an allergy and product may require an official source and human review; if evidence is insufficient, the app should abstain. More checks do not prove better conversion, but they make the cost of a safely supported answer visible.
+
+To evaluate the pilot, Sephora would need eligible queries, recommendations shown, follow-up questions, clicks, retained purchases and returns. Those stages need separate denominators. The retailer should also record fields used, sources retrieved, consent, retention and escalation reasons. The announcement gives no such detail and does not prove that personalization increases sales. Attributing a purchase to the conversation requires a comparable group and a window that accounts for returns and purchases that would have occurred through another channel.
+
+Expansion should depend on product evidence and data controls. If a source is outdated, the recommendation stops and a verifiable alternative is offered. If sensitive data are used without justification or clear consent, the case should not be released even if the commercial funnel improves. Evidence that could change the conclusion would be a cohort test reporting quality, retained purchases, channel cost and data actually shared. The pilot demonstrates a discovery route, not a measured commercial return.
 
 ## Tiffany · What earlier preparation is worth
 

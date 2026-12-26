@@ -4,7 +4,7 @@ seo_title: Hermès · Dónde entra la IA en una casa artesanal
 description: El negocio que organiza esos flujos · Control interno · Señalar operaciones que se desvían del procedimiento
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: hermes-video.mp4
@@ -75,6 +75,24 @@ El informe no publica cuántas transacciones se revisaron mediante IA, cuántas 
 El trabajo de control combina cobertura y profundidad. Revisar más operaciones puede aumentar la cantidad de incidencias identificadas, mientras que el tiempo por revisión puede mantenerse o crecer. Una herramienta puede ayudar a preparar documentación sin cambiar el número de casos confirmados. Para distinguir estos efectos conviene medir horas por revisión, tiempo hasta resolver la incidencia y trabajo posterior de corrección. El resultado debe conservar las excepciones pendientes y los avisos descartados.
 
 Un control basado en reglas existentes ofrece un comparador relevante. Si el mismo equipo cambia a la vez las reglas, las fuentes de datos y el procedimiento de revisión, la diferencia observada puede proceder de cualquiera de esos cambios. Una prueba de la aportación adicional de IA necesita mantener comparables las obligaciones de control y la información disponible. Una evaluación del programa completo puede incluir la reorganización, con sus costes de implantación y formación.
+
+## La señalización no cierra una incidencia
+
+Hermès describe soluciones de IA para automatizar más la detección de transacciones fuera de procedimiento y facilitar la preparación de auditorías. El documento no publica tasas de confirmación, falsos positivos ni casos cerrados. [Hermès, documento universal 2025, p. 191](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf#page=193)
+
+{{ include_html("snippets/analisis-de-empresas/europa/hermes/umbral-operativo.html", anim_shell="on") }}
+
+Una desviación de un procedimiento no equivale automáticamente a una irregularidad. Una transacción puede apartarse de una regla por un error, una excepción autorizada o una diferencia de datos. El sistema puede reducir el trabajo de localizar casos candidatos. El equipo de auditoría todavía debe comprobar el documento, reconstruir la causa y decidir si escala una incidencia o recomienda corregir un control.
+
+El documento universal de registro de Hermès de 2025 describe, desde 2024, iniciativas de inteligencia artificial para apoyar la gestión de riesgos. Entre ellas incluye soluciones desarrolladas para automatizar más la detección de transacciones que se desvían de los procedimientos y facilitar la preparación de auditorías. La sección identifica un equipo de expertos de datos y auditoría que desarrolla análisis y cuadros de mando. No publica volumen de transacciones, tasas de detección, falsos positivos, investigaciones cerradas ni ahorro. [Hermès, documento universal 2025, gestión de riesgos y auditoría, p. 191](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf#page=193).
+
+El gráfico separa dos partes de una muestra hipotética de cien transacciones. La primera cifra es la cantidad que una configuración señalaría para examen. La segunda es cuántas de esas alertas confirma después el equipo al revisar la documentación. Con veinte señaladas y ocho confirmadas, doce requieren descartar la alerta o aclarar el expediente. Con un criterio más amplio se pueden revisar más candidatos, pero también crece el trabajo que no termina en una incidencia confirmada. Las cifras no son de Hermès y la página no permite inferir un umbral real.
+
+La tarea que puede automatizarse es identificar y ordenar posibles desviaciones y preparar información relevante para el auditor. La comprobación humana incluye confirmar la regla aplicable, la autorización, el importe, la entidad y la evidencia documental. Solo después de esa revisión se decide si se abre un caso formal, se corrige un dato o se registra una excepción legítima. Las propuestas que sigan pendientes no deberían sumarse a los aciertos ni a los falsos positivos confirmados.
+
+Una evaluación por cada cien transacciones revisadas informaría cuántas alertas se confirman, se descartan o quedan sin resolución. También mediría minutos de auditoría por alerta y correcciones por cada cien casos cerrados. Compararía procesos equivalentes y preservaría una muestra de casos sin alerta para detectar desviaciones que el sistema no encontró. La prueba debe registrarse por tipo de transacción y versión del modelo.
+
+El coste de una falsa alarma es tiempo y escalado innecesario. Un caso pasado por alto puede dejar un control débil sin reparar. La tesis ganaría fuerza si la herramienta aumenta casos confirmados por hora de auditoría sin elevar omisiones relevantes. Si solo multiplica alertas y el equipo debe limpiar la cola, automatiza la búsqueda, pero no demuestra mejor control interno.
 
 ## Una prueba económica por incidencia confirmada
 

@@ -4,7 +4,7 @@ seo_title: Airbus · Detectar una avería antes de que interrumpa un vuelo
 description: Mantenimiento · Del aviso al taller · Inspección · Registrar daños en la línea final de montaje
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: airbus-video.mp4
@@ -102,6 +102,24 @@ La escala de la plataforma ofrece contexto comercial. Más aeronaves conectadas 
 La tasa de cancelación puede desglosarse por la razón definida en la evaluación. Una cancelación ajena al ámbito del servicio no debería convertirse en una pérdida atribuida a la herramienta. A la vez, excluir razones después de conocer el resultado puede sesgar la comparación. Conviene acordar una clasificación antes de medir y conservar las categorías excluidas para comprobar si el resultado cambia con una definición más amplia.
 
 La decisión comercial puede apoyarse en el coste esperado y en su variabilidad. Una aerolínea con pocas incidencias muy costosas puede obtener valor de reducir la exposición a esos eventos aunque la media anual sea inestable. Para evaluar ese valor habría que observar varios períodos y mostrar la distribución de pérdidas. La cifra de eventos evitados de una nota comercial no permite por sí sola calcular ese riesgo.
+
+## Del aviso a la intervención
+
+Airbus atribuye a easyJet casi 80 cancelaciones evitadas en dos meses después de anticipar fallos y activar mantenimiento proactivo. [El caso corporativo](https://www.aircraft.airbus.com/en/newsroom/news/2024-10-keeping-the-fleet-flying) no publica vuelos elegibles ni el coste de cada intervención. Una alerta, una acción de mantenimiento y una interrupción de vuelo son eventos distintos y deben contarse por separado.
+
+{{ include_html("snippets/analisis-de-empresas/europa/airbus/umbral-operativo.html", anim_shell="on") }}
+
+El operador recibe una alerta, compara la predicción con registros técnicos y decide si inspecciona el avión antes del siguiente servicio. Puede confirmar una pieza degradada, descartar el aviso o diferir una revisión si no hay evidencia suficiente. La interrupción evitada solo aparece después, al contrastar lo que ocurrió con el vuelo programado y el estado real de la aeronave.
+
+El ejemplo compara las interrupciones de dos grupos de cien vuelos elegibles. Cada vuelo cuenta una sola vez aunque se retrase por varios motivos. Una acción no equivale automáticamente a una cancelación evitada. El avión podría seguir volando o la intervención podría causar una demora. Los tres estados modifican la proporción de interrupciones observadas para mostrar qué evidencia cambia la decisión de ampliar el programa.
+
+Las interrupciones incluyen cancelaciones y retrasos que pueden desplazar el problema a otro vuelo. El registro necesita hora de alerta, componente señalado, decisión, trabajo realizado y estado del avión antes del siguiente servicio. Si una alerta se atiende pero la interrupción ocurre igualmente, la acción no debe contarse como una cancelación evitada. Una alerta diferida tampoco prueba que se haya producido un fallo.
+
+Con diez alertas atendidas por cien vuelos, dos interrupciones observadas sugieren una operación más estable que ocho, pero no prueban causalidad. En el primer estado, el responsable podría mantener el umbral y validar el contrafactual. En el segundo, revisaría los cinco casos. En el tercero, no ampliaría el sistema antes de analizar falsos negativos, fallos y demoras causadas por la intervención.
+
+El contraste debería emparejar vuelos por aeronave, ruta, edad del componente y calendario de mantenimiento. Contaría avisos confirmados, trabajos aprobados, fallos reales, cancelaciones y retrasos por separado. El denominador incluiría vuelos programados con la oportunidad real de recibir la alerta. La carga operativa de revisar avisos y el coste de repuestos forman parte del saldo.
+
+La cifra casi 80 comunicada por Airbus para easyJet no permite recalcular esta comparación porque no se publican cohortes, exposición, regla de cancelación ni grupo de referencia. Para sostenerla, la empresa tendría que enlazar cada fallo anticipado con el vuelo afectado y explicar qué habría ocurrido sin la intervención. Hasta entonces, el resultado es una atribución comercial específica de dos meses.
 
 ## Inspección · Registrar daños en la línea final de montaje
 

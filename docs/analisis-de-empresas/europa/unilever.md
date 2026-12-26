@@ -4,7 +4,7 @@ seo_title: Unilever · Qué ahorra un gemelo digital en un anuncio y en una fáb
 description: Cómo se mide el negocio tras separar Helados · TRESemmé Tailandia · Reutilizar la imagen del producto
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: unilever-video.mp4
@@ -97,6 +97,24 @@ La intención de compra requiere otra prueba. Mostrar dos versiones a audiencias
 Una marca prepara veinte imágenes para un mercado y recibe una etiqueta nueva cuando doce ya están aprobadas. El archivo tridimensional se actualiza una vez. Las doce piezas exportadas siguen mostrando el envase anterior hasta que alguien las vuelve a generar, revisa y sustituye en cada canal.
 
 La explicación de Unilever sobre [producción de imágenes](https://www.unilever.com/news/news-search/2025/unilever-reinvents-product-shoots-with-ai-for-faster-content-creation/) y su trabajo con [señales de consumo](https://hive-beta.unilever.com/news/news-search/2025/leveraging-social-insights-and-technology-to-meet-changing-consumer-behaviours/) sugieren dos relojes distintos. Uno mide cuánto se tarda en preparar una variante y el otro cuándo llega la versión correcta a la tienda. Registraría ambos con el identificador de envase y el país.
+
+## Un cambio obliga a revisar sus piezas
+
+Unilever describe gemelos digitales que reúnen variantes, etiquetas, envases e idiomas en un archivo de referencia reutilizable. Para TRESemmé Tailandia comunicó 87 % menos coste de creación y 5 % más intención de compra, sin publicar base de coste ni método de encuesta. [Unilever, comunicado de 2025](https://www.unilever.com/news/press-and-media/press-releases/2025/unilever-reinvents-product-shoots-with-digital-twins-and-ai/)
+
+{{ include_html("snippets/analisis-de-empresas/europa/unilever/umbral-operativo.html", anim_shell="on") }}
+
+Una etiqueta puede cambiar después de que ya se hayan preparado materiales de campaña. Si una pieza conserva el idioma o la presentación anterior, publicarla sin revisión puede mostrar un ingrediente, volumen o envase que ya no corresponde al mercado. El gemelo digital facilita mantener una fuente del producto y reutilizarla. No elimina la comprobación de cada salida antes de publicación.
+
+Unilever describe un flujo con réplicas 3D que reúnen variantes, etiquetas, envases e idiomas en un único archivo de referencia y se integran en los flujos de contenido. Para TRESemmé en Tailandia, la empresa comunicó un 87 % menos coste de creación, contenido producido el doble de rápido y un 5 % más de intención de compra. El anuncio no publica el coste base, muestra ni método de medición de intención. [Unilever, gemelos digitales para crear imágenes de producto](https://www.unilever.com/news/press-and-media/press-releases/2025/unilever-reinvents-product-shoots-with-digital-twins-and-ai/).
+
+El gráfico es una simulación de cambio de versión sobre veinte piezas ya preparadas para canales y formatos distintos. Compara el conjunto de piezas activas con las que necesitarían una nueva revisión según qué elemento cambie. Un ajuste de fondo podría afectar cuatro piezas. Un cambio de etiqueta en un idioma podría requerir revisar ocho. Una actualización de forma o proporción del envase podría afectar doce. Los números son supuestos didácticos, no el proceso real de Unilever ni una cifra de TRESemmé.
+
+La tarea automatizable consiste en propagar el dato correcto desde el modelo de producto y regenerar las vistas que dependen de él. El equipo conserva la revisión de etiqueta, idioma, volumen, cierre, alegaciones y encuadre. Una variación del fondo puede ser inocua para la información del producto, mientras que una nueva declaración de ingredientes necesita validación regulatoria y de marca en cada idioma. El número de activos reabiertos depende de qué campo cambia y de dónde aparece.
+
+Para medirlo, registraría por cambio cada pieza regenerada, cada pieza publicada, las horas de revisión y las correcciones después de aprobar. Compararía veinte piezas equivalentes creadas con el flujo habitual y con el modelo, separando cambios cosméticos de datos regulados. El denominador de calidad sería cada pieza publicada que conserva la información correcta, no cada imagen exportada. Una auditoría podría muestrear idiomas y formatos para comprobar que la variación se propagó sin alterar texto obligatorio.
+
+El coste de revisar poco es publicar una etiqueta equivocada. Revisar todas las piezas desde cero puede borrar parte del ahorro de reutilización. La tesis se fortalecería si el sistema reduce piezas que requieren revisión sin elevar errores publicados ni horas de corrección posterior. Si un cambio de texto obliga a inspeccionar de nuevo todos los formatos, el gemelo puede acelerar la producción y dejar intacto el cuello de botella de aprobación.
 
 ## Cuántos usos recuperan el coste del modelo
 
