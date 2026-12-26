@@ -2,6 +2,7 @@
 title: "Puig: qué compra el cliente después de una recomendación"
 description: "Qué mide el 98 % publicado por Charlotte Tilbury y dónde acaba una recomendación de fragancia."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Puig: qué compra el cliente después de una recomendación"
 video_date: 2026-12-21
@@ -93,6 +94,18 @@ Los 60 millones de recomendaciones divididos por 10,5 millones de usuarios únic
 Pediría a varias tiendas que reservaran el mismo número de muestras para cada alternativa. Frente a la selección del recomendador colocaría una lista breve de los más vendidos disponibles y, en un tercer grupo, el consejo habitual del personal. Igualaría el tamaño de las listas y rotaría el orden de presentación. Es fácil conseguir que se pruebe más un perfume si aparece siempre primero o si es el único cuyo probador queda lleno al final de la tarde.
 
 La primera medida sería la proporción de visitantes que encuentran al menos una muestra que quieren llevarse. Al día siguiente preguntaría cuál volverían a usar tras llevarla sobre la piel. Un seguimiento posterior permitiría recoger la compra y su canal. Si solo contesta quien quedó encantado, publicaría también el porcentaje de respuesta y los extremos compatibles con los silencios. Con cincuenta invitaciones, treinta respuestas y veinte preferencias favorables, el apoyo observado representa veinte de cincuenta. Podría llegar a cuarenta si todos los ausentes fueran favorables. Es un intervalo ilustrativo que enseña el coste de perder el contacto.
+
+## Quien compra el regalo no decide si se usa
+
+En una recomendación de fragancia para regalo participan dos personas. La compradora describe lo que recuerda y la persona que recibe el perfume decide si le gusta usarlo. [La herramienta de tono de Charlotte Tilbury](https://www.charlottetilbury.com/us/content/beauty-tools/concealer-shade-finder) anuncia un 98 % de precisión entre clientes que compran y no devuelven, pero esa señal de corrector no mide si una recomendación olfativa acierta para quien abre el regalo.
+
+{{ include_html("snippets/analisis-de-empresas/puig/umbral-operativo.html", anim_shell="on") }}
+
+Puig describe Profiler como un sistema que personaliza recomendaciones y ScentBot como una guía para escoger fragancias. En el caso de regalo, una descripción como «menos dulce» puede venir de una persona que no se pondrá el perfume. El sistema podría ordenar opciones según esa conversación, pero la respuesta comercial inicial de quien paga no demuestra aceptación del receptor. Tampoco una familia olfativa reconocida por el teléfono prueba que la fragancia resulte agradable al probarla en piel. La decisión real de producto es si la marca debe optimizar la lista para facilitar la compra o para aumentar la probabilidad de uso posterior.
+
+Una evaluación separaría compras para uso propio y regalos antes de calcular resultados. En cada cohorte registraría la recomendación mostrada, las alternativas disponibles, cuál probó el comprador y la respuesta del receptor dentro de una ventana común. La medida del gráfico sería receptores que, tras probar el perfume, declaran que lo usarían, divididos por regalos entregados. Un grupo comparable recibiría la selección habitual de la tienda. Deben publicarse invitaciones sin respuesta y devoluciones por separado. Sin seguir al receptor, los compradores satisfechos pueden dominar la muestra aunque el regalo quede sin usar.
+
+El gráfico fija una tasa hipotética de aceptación del 40 % para la selección habitual y varía el resultado del recomendador en 100 regalos entregados. No representa ventas de Puig ni reproduce el 98 % de Charlotte Tilbury. Una mejora de cinco puntos apoyaría una prueba de tienda, pero no un despliegue hasta confirmar respuestas y devoluciones. Si la tasa no cambia, la herramienta podría seguir ahorrando tiempo de elección, aunque esa ventaja exige medirla aparte. Si aumenta la aceptación del receptor sin elevar devoluciones, la tesis de utilidad gana fuerza. Si solo sube la compra inicial, todavía no sabemos si la recomendación añadió valor al perfume ni a la marca.
 
 ## Qué parte del negocio aparece en las cuentas
 

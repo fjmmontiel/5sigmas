@@ -2,6 +2,7 @@
 title: "ROVI: from digitising contracts to authorising AI use"
 description: "What ROVI’s disclosures establish about contract management and access to AI, and how to measure the economic value of assisted review."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "ROVI: from digitising contracts to authorising AI use"
 video_date: 2026-12-21
@@ -60,6 +61,20 @@ There is a useful precedent for understanding how training is organised. In its 
 Article 4 of the European AI Act addresses the AI literacy of people operating or using systems on behalf of providers and deployers, taking account of context. The training described by ROVI can be understood as an action related to that objective. Attending a course and signing rules do not in themselves constitute certification of full compliance. Assessing the governance of a specific application would still require its scope, responsible parties, controls and evidence of operation. [European AI Act, article 4][R5]
 
 In the first quarter of 2026, Spain’s INE put the proportion of Spanish businesses with ten or more employees using AI at 33.6%. This is a measure of business adoption. Its denominator is businesses, whereas ROVI’s statement defines a group of employees with corporate email. Neither figure measures contracts reviewed with assistance. [INE, new uses of ICT in businesses 2026][R6]
+
+## Who gets access after training?
+
+ROVI’s 2025 sustainability report says every employee with a corporate email received training on AI risks and good practice and signed usage rules. The company then describes controlled access to general-purpose AI and multidisciplinary review for specific cases. [ROVI’s report sets out the sequence from training to access and AI requests](https://rovi.es/sites/default/files/estado_de_informacion_no_financiera_consolidado_e_informacion_sobre_sostenibilidad_2025.pdf#page=162).
+
+{{ include_html("snippets/analisis-de-empresas/rovi/umbral-operativo.html", anim_shell="on") }}
+
+The reported universal training closes a basic access gap, but it does not show that every employee can assess an answer in their job. Someone may know the rules and still miss an invented reference, an outdated contract version or patient data that should not be pasted into a tool. The effect depends on the task, information safeguards and who checks the result before it is used.
+
+The chart turns the sequence into a hypothetical access check. In a cohort of one hundred eligible employees, if everyone completes training and the rules, all one hundred could receive access. If only eighty complete those steps, the control lets eighty in and keeps twenty blocked. If only sixty finish, access remains at sixty. These examples illustrate the gate, not ROVI counts. The report says everyone with a corporate email was trained but does not publish the size of that group or a learning assessment.
+
+A request for specific AI requires another decision. ROVI says each business case must pass a committee that considers business value, cybersecurity, intellectual property and compliance with the EU AI Act. That review can stop an unnecessary use or require controls. It also needs to identify the operational owner, permitted documents, tolerable error and human step that validates the result. General access approval does not replace a case-by-case assessment.
+
+To measure responsible adoption, track eligible staff, training completion, signed rules and access grants without mixing those denominators. Then observe qualified interactions, specific-use requests, incidents and review time per task. The company mentions indicators for demand and interaction quality but does not publish results or associated amounts because it considers those amounts immaterial. If trained use reduces work without raising incidents or review, there would be evidence of useful capability. If access alone grows, the conclusion is limited to deployment and governance.
 
 ## The cost of reviewing a proposal
 

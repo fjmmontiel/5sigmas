@@ -2,6 +2,7 @@
 title: "Puig: what shoppers buy after a suggestion"
 description: "What Charlotte Tilbury’s reported 98% measures and where a fragrance recommendation ends."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Puig: what shoppers buy after a suggestion"
 video_date: 2026-12-21
@@ -73,6 +74,18 @@ Dividing 60 million recommendations by 10.5 million unique users gives roughly 5
 I would ask several shops to set aside the same number of samples for each alternative. Against the recommender’s selection I would test a short list of available bestsellers and, in a third group, the staff’s usual advice. I would keep list sizes equal and rotate the order of presentation. It is easy to get more people to try a perfume if it always appears first or if it is the only one with a full tester left late in the afternoon.
 
 The first measure would be the proportion of visitors who find at least one sample they want to take home. The next day I would ask which they would wear again after trying it on their skin. A later follow-up could capture the purchase and the channel. If only those who loved it respond, I would also publish the response rate and the extremes compatible with the missing answers. With fifty invitations, thirty responses and twenty favourable preferences, observed support is twenty out of fifty. It could reach forty if all those who did not respond were favourable. This illustrative interval shows the cost of losing contact.
+
+## The buyer does not decide whether the gift is worn
+
+A fragrance recommendation for a gift involves two people. The buyer describes what they remember, while the person receiving it decides whether they like wearing it. [Charlotte Tilbury’s shade tool](https://www.charlottetilbury.com/us/content/beauty-tools/concealer-shade-finder) reports 98% accuracy among customers who buy and do not return, but that concealer signal does not measure whether a fragrance recommendation suits the gift recipient.
+
+{{ include_html("snippets/analisis-de-empresas/puig/umbral-operativo.html", anim_shell="on") }}
+
+Puig describes Profiler as a system for personalised recommendations and ScentBot as a fragrance selection guide. With a gift, a description such as “less sweet” may come from someone who will not wear the perfume. The system could rank options from that conversation, but the buyer’s initial purchase does not show acceptance by the recipient. Nor does a phone identifying an olfactory family prove that the fragrance is enjoyable on the skin. The actual product decision is whether to optimise the list for an easier purchase or a greater likelihood of later use.
+
+An evaluation would separate self-purchases from gifts before calculating results. For each cohort it would record the recommendation shown, available alternatives, what the buyer tried and the recipient’s response within a common window. The chart measure would be recipients who say they would wear the fragrance after testing, divided by gifts delivered. A comparable group would receive the store’s usual selection. Non-responses and returns should be reported separately. Without following the recipient, satisfied buyers may dominate the sample even when the gift goes unused.
+
+The chart fixes a hypothetical 40% acceptance rate for the usual selection and varies the recommender’s result across 100 delivered gifts. It does not represent Puig sales or reproduce Charlotte Tilbury’s 98%. A five-point gain could support a store trial, but not a rollout before response and returns are checked. If acceptance is unchanged, the tool may still save selection time, though that benefit needs separate measurement. If recipient acceptance rises without more returns, the usefulness thesis gains support. If only initial purchases rise, it remains unclear whether the recommendation added value for the fragrance or the brand.
 
 ## Which part of the business reaches the accounts
 

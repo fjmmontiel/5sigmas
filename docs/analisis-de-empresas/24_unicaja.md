@@ -2,6 +2,7 @@
 title: "Unicaja. De la consulta en NICA a la gestión resuelta"
 description: "Qué acredita el uso de NICA y cómo medir el coste de resolver una gestión bancaria con ayuda del asistente."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Unicaja. De la consulta en NICA a la gestión resuelta"
 video_date: 2026-12-21
@@ -119,6 +120,18 @@ Hay también clientes que no pueden utilizar biometría o que todavía no han vi
 Otro límite aparece cuando la respuesta es correcta y la operación falla después. La causa puede ser una indisponibilidad, un permiso insuficiente o una discrepancia en los datos. Si el cliente vuelve a preguntar, el segundo contacto merece registrarse junto al primero. La calidad de la explicación se puede evaluar por separado de la disponibilidad del sistema y del cumplimiento de las reglas bancarias. Así el equipo sabrá qué parte del recorrido corregir.
 
 Un seguimiento a siete días permitiría detectar recontactos próximos, aunque algunas gestiones duren más. Para remesas o firmas pendientes habría que ajustar la ventana al plazo real de la operación. También convendría observar si el gestor recibe contexto suficiente y si el cliente debe repetir la consulta. Escalar pronto un caso complejo puede mejorar el servicio. Penalizar toda intervención humana incentivaría a prolongar conversaciones que requieren autorización o criterio profesional.
+
+## La segunda llamada por la misma gestión
+
+Unicaja comunicó más de 33.000 sesiones mensuales de NICA y más de cien operaciones bancarias posibles. [El anuncio de premios y despliegue](https://www.unicajabanco.com/content/unicajacorporacion/es/es/home-corporacion/sala-de-comunicacion/buscador-noticias/2026/11/tres-premios-internacionales-por-la-transformacion-digital--nica) no dice cuántas gestiones quedaron resueltas ni cuántas personas tuvieron que volver a preguntar. Para evaluar atención, un recontacto por la misma tarea puede revelar que la conversación no cerró el caso.
+
+{{ include_html("snippets/analisis-de-empresas/unicaja/umbral-operativo.html", anim_shell="on") }}
+
+Una clienta consulta cómo descargar un justificante y luego necesita corregir un dato en una operación. La primera pregunta puede terminar en una respuesta útil. La segunda quizá requiera autenticación, permisos o una confirmación humana. Contar ambas como dos sesiones activas no muestra si la persona completó una gestión o tuvo que volver al canal. La nota del banco tampoco atribuye a NICA los cambios agregados de actividad en Banca de Empresas. El límite es claro: hay una cifra de uso, no una tasa de resolución por tarea.
+
+La medida que propondría es el porcentaje de gestiones con un nuevo contacto sobre la misma tarea en una ventana de siete días. El denominador serían todas las gestiones iniciadas con NICA, clasificadas por operación y nivel de riesgo. El comparador sería una cohorte similar que usa el canal habitual, con horario, autenticación y complejidad equivalentes. El registro uniría sesión, tarea, respuesta, derivación, operación confirmada y recontacto. Un sistema puede aumentar la derivación y aun así mejorar servicio si las consultas de riesgo llegan a una persona con contexto suficiente. Por eso publicaría escalados, abandonos y recontactos junto con la tasa.
+
+El gráfico modela recontactos por cada cien gestiones hipotéticas. Menos recontactos podría significar respuestas más completas, aunque también podría reflejar que el cliente desistió. Una subida después del asistente indicaría que la conversación no eliminó el problema o creó una explicación confusa. La decisión de ampliar NICA debería apoyarse en recontactos junto con gestiones terminadas correctamente y tiempo total por caso. Si los recontactos bajan y la verificación independiente mantiene calidad, la utilidad gana respaldo. Si caen los contactos porque más clientes abandonan, el indicador aislado llevaría a una conclusión equivocada.
 
 ## Rosetta trabaja sobre el conocimiento interno
 

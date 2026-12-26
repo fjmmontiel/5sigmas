@@ -2,6 +2,7 @@
 title: "ACCIONA Energía · ¿Cuánto viento puede aceptar una línea ya construida?"
 description: "Qué separa el ensayo sin actuación, la puesta en marcha y la energía entregada en la red chilena."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "ACCIONA Energía · ¿Cuánto viento puede aceptar una línea ya construida?"
 video_date: 2026-12-21
@@ -67,6 +68,18 @@ Los registros de marzo de 2026 sitúan a Tolpan Sur y San Gabriel en la primera 
 En agosto, la empresa atribuyó la validación mediante simulaciones a la Universidad de Santiago de Chile y al Coordinador. También señaló la participación de operadores de transmisión y de otras generadoras, entre ellas Enel Green Power y WPD. El Coordinador comunicó la aprobación de la implementación y puesta en servicio tras evaluaciones y pruebas. La operación de un corredor compartido exige coordinar responsabilidades entre quienes generan, quienes operan las instalaciones y quien coordina el sistema. [ACCIONA Energía, comunicado del ACT][A1] · [Coordinador, comunicación sobre la puesta en servicio][A13]
 
 {{ include_html("snippets/analisis-de-empresas/acciona-energia/ensayo-y-puesta-en-marcha.html", anim_shell="on") }}
+
+## La seguridad debe mantenerse en cada contingencia
+
+ACCIONA Energía comunicó la puesta en marcha del ACT en dos tramos de 220 kV y dijo que amplía un 60 % la capacidad de transmisión. [La explicación del automatismo](https://www.acciona.cl/actualidad/noticias/acciona-energia-ia-transmision-electrica) afirma que se validó con simulaciones de la Universidad de Santiago y del Coordinador Eléctrico Nacional. No publica cuántos escenarios se evaluaron ni qué proporción mantuvo la operación dentro de límites seguros.
+
+{{ include_html("snippets/analisis-de-empresas/acciona-energia/umbral-operativo.html", anim_shell="on") }}
+
+El centro de control debe decidir cómo responder cuando cambian temperatura, producción eólica o disponibilidad de líneas. El ACT monitorea condiciones y calcula acciones anticipadas para evitar sobrecargas. La aprobación por simulaciones aporta evidencia de que se ensayaron contingencias, pero no equivale a una serie operacional con viento real, fallos de sensor y restricciones simultáneas. En una situación límite, una respuesta que permita transportar más energía solo es útil si conserva los límites de seguridad y deja al operador una ruta clara para intervenir.
+
+Una evaluación debería enumerar contingencias, severidad, condiciones de entrada, acción calculada, límite térmico y decisión del operador. El denominador sería el total de escenarios de prueba predefinidos, separados por contingencia simple y combinada. La tasa principal sería casos dentro del límite sobre escenarios evaluados, comparando el sistema previo con el ACT en condiciones idénticas. También se registrarían acciones que requieren anulación, alarmas tardías y escenarios sin datos suficientes. La publicación menciona la validación, pero no facilita estas filas ni permite reproducir el resultado.
+
+El gráfico es una comprobación hipotética de seguridad para cien escenarios de contingencia. El punto de partida y los resultados del ACT son supuestos pedagógicos, no la prueba anunciada. Un punto adicional puede importar si los fallos no aumentan, aunque una mejora agregada podría ocultar una contingencia de baja frecuencia y alto impacto. Si el ACT mejora la transferencia media y algún caso crítico excede límites, la decisión tendría que priorizar ese caso y mantener salvaguardas. La tesis cambiaría con resultados por clase de contingencia, intervención humana, disponibilidad y energía efectivamente entregada. Esos datos distinguirían la validación del diseño de un beneficio en operación.
 
 ## Dónde está la inteligencia artificial
 

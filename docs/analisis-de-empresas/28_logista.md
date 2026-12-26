@@ -2,6 +2,7 @@
 title: "Logista: del código de barras a la ruta de reparto"
 description: "Cómo NACEX pasa del registro del paquete al reparto y qué mide la entrega al primer intento."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Logista: del código de barras a la ruta de reparto"
 video_date: 2026-12-21
@@ -149,6 +150,22 @@ Una prueba compararía jornadas equivalentes con planificación habitual y optim
 La evaluación incluiría licencias, soporte y tiempo dedicado a revisar propuestas. Si el sistema reduce kilómetros pero aumenta los retrasos, habrá que valorar ambas consecuencias. Si el 94 % de primera entrega mejora por una salida más puntual de la plataforma, la contribución corresponde al cambio observado aguas arriba. Si las rutas con planificación optimizada reducen reintentos bajo condiciones equivalentes, habría una base más sólida para atribuir parte del beneficio al planificador.
 
 La señal de Meliana y los horarios de A y B recuerdan que cada parada tiene condiciones propias. Una aplicación puede reunir datos y sugerir una secuencia. El mensajero necesita resolver los cambios que aparecen durante la jornada. El resultado que importa a Logista se observa cuando el paquete llega, se registra el intento y queda claro cuánto trabajo adicional hizo falta para completar la entrega.
+
+## La coordenada todavía tiene que llegar a la puerta
+
+El [anuncio de NACEX sobre Journey](https://www.logista.com/es/home/media/press-releases/20220510.html) dice que la aplicación geocodifica direcciones y agrupa recogidas y entregas. Esa función puede preparar una secuencia, pero una coordenada asociada a un portal o acceso equivocado todavía obliga al mensajero a resolver el destino. La prueba útil separa la coincidencia inicial, la corrección antes de salir y la localización confirmada durante la ruta.
+
+{{ include_html("snippets/analisis-de-empresas/logista/umbral-operativo.html", anim_shell="on") }}
+
+Una dirección llega como texto, a veces con abreviaturas, numeración repetida o una entrada por una calle lateral. El geocodificador propone una posición y la planificación la usa para estimar la secuencia. Si la persona que prepara el recorrido ve una discrepancia antes de cargar el vehículo, puede corregirla o pedir un dato adicional al remitente. Si nadie la detecta, el desvío aparece más tarde, cuando el mensajero ya perdió tiempo buscando el portal o debe llamar al destinatario.
+
+La gráfica plantea cien direcciones incluidas en una salida y distingue las verificadas en la ubicación correcta antes de planificar de las que requieren corrección previa. Los tres estados son supuestos y no describen NACEX ni Journey. El denominador no cuenta escaneos ni intentos de entrega. Una dirección puede recibir varias lecturas dentro de un mismo envío, por lo que la unidad adecuada es el destino único de una entrega elegible.
+
+Una evaluación real guardaría el texto recibido, la coordenada propuesta, el grado de revisión disponible, la corrección del operador y la ubicación confirmada al llegar. También indicaría si el mensajero aceptó la secuencia o la cambió, por qué lo hizo y cuánto tiempo o distancia añadió la búsqueda. La fecha importa: una corrección disponible antes de cargar puede evitar un rodeo, mientras que la misma corrección recibida después del primer intento quizá solo prepare una segunda visita.
+
+La métrica principal sería direcciones cuya posición se confirma correctamente antes de la salida por cada cien destinos elegibles. Como resultados separados se medirían minutos de búsqueda, kilómetros adicionales y entregas completadas en el primer intento. El comparador tendría que incluir rutas con igual densidad, centro, tipo de destino, franja de apertura y disponibilidad del paquete. Sin esa comparación, una tasa alta de direcciones correctas no demuestra que la aplicación haya mejorado la ruta.
+
+La función ganaría apoyo si baja la corrección en calle y el tiempo de búsqueda sin trasladar el trabajo a una preparación manual más costosa. Se debilitaría si el mapa parece preciso pero los mensajeros siguen corrigiendo entradas en ruta, o si las direcciones difíciles quedan fuera del denominador. La geocodificación anunciada es una capacidad. La prueba de servicio empieza cuando una persona puede encontrar el punto de entrega y registrar qué pasó allí.
 
 ## También en la colección
 

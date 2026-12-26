@@ -2,6 +2,7 @@
 title: "MERLIN Properties: what turns reserved capacity into rental income"
 description: "How available data centre capacity translates into rent and what AI in buildings can measure."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "MERLIN Properties: what turns reserved capacity into rental income"
 video_date: 2026-12-21
@@ -33,6 +34,18 @@ The owner earns rent by making the agreed space and capacity available to the cu
 Barcelona illustrates the differences. MERLIN's 2024 annual report records a 15 MW IT contract with an AI operator at Zona Franca. It delivered 9 MW fully equipped in the fourth quarter of 2024 and expected to deliver the remaining 6 MW in the first quarter of 2025. In May 2025 CoreWeave announced the inauguration of the centre in collaboration with MERLIN Edged. It described a 15 MW site intended for training and inference and announced a configuration of 10,224 NVIDIA H200 GPUs. [MERLIN, 2024 annual report, p. 63][M2] · [CoreWeave, centre inauguration, May 2025][M3]
 
 The customer's announcement confirms the purpose of the facility and the partnership. The GPU figure describes the announced configuration. The release gives no hours of use or computing revenue. Nor does it provide an operational reading of the centre's energy efficiency. CoreWeave gives a design ratio of 1.15 between total energy and energy used by IT equipment. To see how the building performs at different loads, one would need actual readings over comparable periods. [CoreWeave, centre specifications][M3]
+
+## How many GPUs run at once in Barcelona?
+
+CoreWeave announced 10,224 NVIDIA H200 GPUs at its 15 MW Barcelona data centre, in partnership with MERLIN Edged. [The inauguration announcement](https://investors.coreweave.com/news/news-details/2025/The-Mayor-of-Barcelona-Jaume-Collboni-Inaugurates-Data-Center-Hosting-CoreWeaves-Leading-AI-Cloud-Platform-in-Partnership-with-MERLIN-Edged/default.aspx) describes a configuration for training and inference. It does not publish hours in use, customer demand served or compute revenue. Property rent and the operator’s activity belong to different accounts.
+
+{{ include_html("snippets/analisis-de-empresas/merlin/umbral-operativo.html", anim_shell="on") }}
+
+The owner can earn rent by making contracted space and capacity available. The operator must assign machines to customers, keep them available and sell compute time. A room full of GPUs does not prove that they are busy, and a short period of activity is not sustained utilisation. The announcement establishes hardware scale. CoreWeave’s economic decision is how much capacity it can sell while meeting promised availability. MERLIN faces a different question about delivery and rent collection.
+
+An evaluation should record GPUs installed and accepted, available hours, hours assigned to customer work and downtime. The utilisation denominator would be GPU-hours available during the period, separated by model and workload. A comparator could use another cohort of racks or months with similar service conditions. To distinguish activity from billing, compute records would need reconciling with billed hours, customer credits, electricity consumption and availability commitments. An aggregate machine count cannot establish those outcomes.
+
+The chart converts three assumed utilisation levels into active GPUs out of the 10,224 announced. It does not indicate that the centre operated at those levels. A large gap between announced capacity and active machines could reflect demand, maintenance or testing. If billable hours rise while outages or customer credits increase, net economics may worsen. Sustained activity, reconciled revenue and service availability would strengthen the value case. An efficiency claim would require measured IT and total energy in comparable windows, not just the published design PUE. Provider billing should be reconciled against the hours that customers actually use.
 
 ## From installing equipment to collecting rent
 

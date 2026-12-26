@@ -2,6 +2,7 @@
 title: "Grifols. What does AI save when it controls a building's climate?"
 description: "The air-conditioning consumption reported in Parets and what remains to be verified after the extension to Clayton."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Grifols. What does AI save when it controls a building's climate?"
 video_date: 2026-12-21
@@ -77,6 +78,22 @@ A comparison with conventional building management would also be useful. A well-
 The service level must remain visible. A building may consume less because air-conditioning hours have been reduced or different environmental conditions are tolerated. To interpret the saving, one would need to check that the requirements applicable to use of the spaces were met. Records of incidents, reviews and manual changes would help explain periods when the system was inactive. The sources reviewed do not detail the operating limits or procedures for returning to manual control at each installation.
 
 Maintenance adds a time dimension. A reduction observed shortly after implementation may change if equipment deteriorates or usage patterns change. The cost of maintaining sensors and management systems belongs in the calculation. If predictive maintenance is claimed to prevent failures, records of alerts, reviews and confirmed incidents would be needed to assess that outcome separately. The 2025 report presents this capability as an expected development.
+
+## Savings should not come from leaving the operating range
+
+Grifols sets a 15% [energy-efficiency target per unit of production](https://www.grifols.com/en/the-environment) for 2030 and identifies AI as a tool for automating and controlling air conditioning. That corporate target has a different perimeter from the result reported for Parets production rooms. At a production site, energy use needs to be read alongside the conditions the facility must maintain during operations.
+
+{{ include_html("snippets/analisis-de-empresas/grifols/umbral-operativo.html", anim_shell="on") }}
+
+The facilities team’s decision does not end when the meter shows lower consumption. If control reduces cooling or heating while rooms remain within the site’s approved operating limits, the change may represent efficiency. If the saving coincides with hours outside the required range, the energy account alone would give an incomplete signal. Product, quality and maintenance teams need to reconstruct which variable changed, what the system did and who accepted or corrected the condition.
+
+The chart does not represent Grifols data. It uses one thousand hypothetical operating hours and divides each state into hours inside the range defined by the site and hours outside it. The range is not invented here because the public report does not specify temperature, humidity or tolerance values. The changing states show how the same facility can keep nearly all hours within its target or accumulate more excursions, regardless of the electricity saving percentage reported.
+
+A real evaluation would combine HVAC consumption, temperature and humidity, operating hours, production and configuration changes. It would also retain system alarms, manual interventions and periods when sensors or meters stopped recording. If production changes, the energy measure is normalised by a comparable output unit. If weather changes, thermal demand is adjusted. Neither adjustment replaces monitoring the building’s operating conditions.
+
+The denominator should include all planned production hours, not only those with complete telemetry or stable operation. An audit would review samples of alarms against building-management data and operating logs. The comparison would use the same room under its previous method and assisted control across comparable seasonal periods. Changes to equipment, shifts and occupancy would be recorded so their effects are not attributed to the model.
+
+The thesis would strengthen if energy per production unit fell while the share of hours within limits held steady, with fewer interventions or lower total cost. It would weaken if excursions appeared, manual adjustments increased, or savings disappeared after production and weather adjustments. The 2030 target states a corporate direction. Replicating a setup in Clayton requires measurement in that room under its own conditions.
 
 ## The building's economics
 
