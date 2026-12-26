@@ -43,6 +43,146 @@
       ]
     }
   ],
+  "series/agentes-voz-tiempo-real/01-arquitecturas-de-voz.md": [
+    {
+      "after": ["2-audio-native-con-salida-textual-tts-externo", "2-audio-native-input-with-text-output-external-tts"],
+      "question": ["«¿Ya está?» ¿Dónde puede perderse el tono de pregunta?", "“All done?” Where can the questioning tone get lost?"],
+      "views": [
+        {
+          "label": ["Cascada", "Cascade"],
+          "kind": "flow",
+          "items": [
+            ["wave", ["Voz ↗", "Speech ↗"], ["«¿Ya está?»", "“All done?”"]],
+            ["note", ["Transcripción", "Transcript"], ["«Ya está»", "“All done”"]],
+            ["ear", ["Salida", "Output"], ["Texto a voz", "Text to speech"]]
+          ],
+          "lesson": ["Si la transcripción omite la entonación y los signos de pregunta, el modelo solo recibe «ya está». El sintetizador lee su respuesta.", "If the transcript drops pitch and punctuation, the model only receives “all done”. A synthesiser reads its answer."]
+        },
+        {
+          "label": ["Audio + TTS", "Audio + TTS"],
+          "kind": "flow",
+          "items": [
+            ["wave", ["Voz ↗", "Speech ↗"], ["«¿Ya está?»", "“All done?”"]],
+            ["ear", ["Modelo", "Model"], ["Oye el tono", "Hears pitch"]],
+            ["note", ["Texto → voz", "Text → voice"], ["«Casi»", "“Almost”"]]
+          ],
+          "lesson": ["El modelo oye la subida de tono. La respuesta vuelve a cruzar una frontera de texto antes de que el sintetizador le dé voz.", "The model hears the rising pitch. Its reply crosses a text boundary before a synthesiser voices it."]
+        },
+        {
+          "label": ["Voz a voz", "Speech to speech"],
+          "kind": "flow",
+          "items": [
+            ["wave", ["Voz ↗", "Speech ↗"], ["«¿Ya está?»", "“All done?”"]],
+            ["ear", ["Modelo", "Model"], ["Oye el tono", "Hears pitch"]],
+            ["wave", ["Voz ↘", "Speech ↘"], ["«Casi»", "“Almost”"]]
+          ],
+          "lesson": ["La respuesta puede conservar matices acústicos sin una transcripción intermedia obligatoria. Esto por sí solo no garantiza que el agente sepa cuándo callar.", "The reply can preserve acoustic cues without a mandatory transcript. This alone does not guarantee that the agent knows when to yield."]
+        }
+      ]
+    },
+    {
+      "after": ["matriz-de-decision-del-runtime", "runtime-decision-matrix"],
+      "question": ["¿Dónde se coordina la misma llamada?", "Where is the same call coordinated?"],
+      "views": [
+        {
+          "label": ["LiveKit", "LiveKit"],
+          "kind": "flow",
+          "items": [
+            ["wave", ["Sala", "Room"], ["Entra audio", "Audio enters"]],
+            ["split", ["AgentSession", "AgentSession"], ["Gestiona turnos", "Handles turns"]],
+            ["ear", ["Participante", "Participant"], ["Oye la voz", "Hears speech"]]
+          ],
+          "lesson": ["La sesión coordina al agente y a los participantes. La aplicación sigue siendo responsable del estado duradero del pedido.", "The session coordinates the agent and participants. The application still owns durable order state."]
+        },
+        {
+          "label": ["Pipecat", "Pipecat"],
+          "kind": "flow",
+          "items": [
+            ["wave", ["Transporte", "Transport"], ["Audio de entrada", "Input audio"]],
+            ["stack", ["Procesadores", "Processors"], ["Flujo de frames", "Frame pipeline"]],
+            ["ear", ["Transporte", "Transport"], ["Audio de salida", "Output audio"]]
+          ],
+          "lesson": ["Cada procesador recibe y envía unidades de datos. El orden permite elegir dónde observar o transformar el audio.", "Each processor receives and sends frames. Their order determines where you can observe or transform audio."]
+        },
+        {
+          "label": ["Python", "Python"],
+          "kind": "flow",
+          "items": [
+            ["wave", ["Entrada", "Input"], ["Audio", "Audio"]],
+            ["split", ["Código propio", "Your code"], ["Coordina tareas", "Schedules tasks"]],
+            ["ear", ["Salida", "Output"], ["Audio", "Audio"]]
+          ],
+          "lesson": ["Sin un framework de agentes, el equipo controla la coordinación y debe resolver también cancelaciones, colas y recuperación.", "Without an agent framework, the team controls orchestration and must also handle cancellation, queues and recovery."]
+        }
+      ]
+    },
+    {
+      "after": {"paragraph": ["La matriz es deliberadamente compacta.", "The matrix is intentionally compact."]},
+      "question": ["El agente se reconecta. ¿Recuperó el pedido?", "The agent reconnects. Did the order survive?"],
+      "views": [
+        {
+          "label": ["Solo memoria local", "Local memory only"],
+          "kind": "flow",
+          "items": [
+            ["send", ["Pedido 42", "Order 42"], ["Enviado", "Sent"]],
+            ["alert", ["Reinicio", "Restart"], ["Se pierde el estado", "State lost"]],
+            ["split", ["Nueva sesión", "New session"], ["¿Se aceptó?", "Accepted?"]]
+          ],
+          "lesson": ["La llamada vuelve, pero el agente desconoce el resultado. Repetir el envío podría duplicar el pedido.", "The call resumes but the outcome is unknown. Resending could duplicate the order."]
+        },
+        {
+          "label": ["Con registro", "With a record"],
+          "kind": "flow",
+          "items": [
+            ["db", ["Pedido 42", "Order 42"], ["Guardar la clave", "Save the key"]],
+            ["search", ["Reinicio", "Restart"], ["Consultar 42", "Look up 42"]],
+            ["check", ["Recibo 42", "Receipt 42"], ["Confirmar una vez", "Confirm once"]]
+          ],
+          "lesson": ["La nueva sesión consulta el identificador guardado y recupera el recibo antes de hablar.", "The new session looks up the saved ID and retrieves the receipt before speaking."]
+        }
+      ]
+    },
+    {
+      "after": {"paragraph": ["El coste total tampoco es el precio del framework.", "Total cost is not the framework price."]},
+      "question": ["¿Cuál cuesta menos por minuto de conversación útil?", "Which setup costs less per useful conversation minute?"],
+      "views": [
+        {
+          "label": ["100 minutos útiles", "100 useful minutes"],
+          "kind": "plot",
+          "items": [
+            [["A · 8 € / 100", "A · €8 / 100"], 0, 8, ["8 c€/min", "8 c€/min"]],
+            [["B · 10 € / 100", "B · €10 / 100"], 0, 10, ["10 c€/min", "10 c€/min"]]
+          ],
+          "lesson": ["Ejemplo con 100 minutos útiles en ambos sistemas. Dividir 8 € y 10 € entre 100 da 8 y 10 céntimos por minuto.", "Both systems deliver 100 useful minutes. Dividing €8 and €10 by 100 gives 8 and 10 cents per minute."]
+        },
+        {
+          "label": ["A pierde la mitad", "A loses half"],
+          "kind": "plot",
+          "items": [
+            [["A · 8 € / 50", "A · €8 / 50"], 0, 16, ["16 c€/min", "16 c€/min"]],
+            [["B · 10 € / 100", "B · €10 / 100"], 0, 10, ["10 c€/min", "10 c€/min"]]
+          ],
+          "lesson": ["Con el mismo gasto, A solo entrega 50 minutos útiles. Su coste por minuto se duplica y B pasa a ser más barato.", "At the same cost, A delivers only 50 useful minutes. Its cost per minute doubles and B becomes cheaper."]
+        }
+      ]
+    },
+    {
+      "after": ["tres-decisiones-concretas", "three-concrete-choices"],
+      "question": ["¿Qué controla cada pieza en una solución híbrida?", "What does each part control in a hybrid setup?"],
+      "views": [
+        {
+          "label": ["", ""],
+          "kind": "fork",
+          "items": [
+            ["Una llamada de voz", "One voice call"],
+            [["LiveKitTransport", "LiveKitTransport"], ["Mover audio por la red", "Move audio over the network"]],
+            [["Pipecat", "Pipecat"], ["Procesar audio y turnos", "Process audio and turns"]]
+          ],
+          "lesson": ["El transporte y la lógica de conversación se pueden elegir por separado. Mide el recorrido completo hasta el primer audio reproducido.", "Transport and conversation logic can be chosen separately. Measure the full path to the first audio played."]
+        }
+      ]
+    }
+  ],
   "series/agentes-voz-tiempo-real/02-turn-taking.md": [
     {
       "after": ["barge-in-oir-al-usuario-no-basta-para-saber-si-debes-callarte", "barge-in-hearing-the-user-is-not-enough-to-know-whether-to-stop"],
@@ -729,6 +869,60 @@
             ["alert", ["Fuera de alcance", "Out of scope"], ["Bloquear", "Block"]]
           ],
           "lesson": ["Solo un control previo que el entorno haga cumplir puede impedir la escritura antes de que ocurra.", "Only an enforced pre-action check can stop a write before it happens."]
+        }
+      ]
+    }
+  ],
+  "series/datacenters-espacio/03-que-es-datacenter-espacio.md": [
+    {
+      "after": ["4-las-consecuencias-de-operar-en-orbita", "4-the-consequences-of-operating-in-orbit"],
+      "question": ["Si falla un chip, ¿quién puede sustituirlo?", "If a chip fails, who can replace it?"],
+      "views": [
+        {
+          "label": ["En tierra", "On Earth"],
+          "kind": "flow",
+          "items": [
+            ["alert", ["Avería", "Fault"], ["Nodo detenido", "Node offline"]],
+            ["chip", ["Intervención", "Service"], ["Cambiar la pieza", "Replace part"]],
+            ["check", ["Prueba", "Test"], ["Volver al servicio", "Resume service"]]
+          ],
+          "lesson": ["Con acceso físico, un técnico puede cambiar el componente y probarlo en el mismo lugar.", "With physical access, a technician can replace the component and test it on site."]
+        },
+        {
+          "label": ["En órbita", "In orbit"],
+          "kind": "flow",
+          "items": [
+            ["alert", ["Avería", "Fault"], ["Nodo detenido", "Node offline"]],
+            ["split", ["Aislamiento", "Isolation"], ["Apartar el nodo", "Isolate node"]],
+            ["copy", ["Respaldo", "Backup"], ["Usar otra unidad", "Use another unit"]]
+          ],
+          "lesson": ["En un satélite sin mantenimiento presencial, otra unidad debe poder asumir el trabajo. Eso exige diseñar la redundancia antes del lanzamiento.", "On an uncrewed satellite without on-site servicing, another unit must be able to take over. Plan for redundancy before launch."]
+        }
+      ]
+    },
+    {
+      "after": ["6-tiene-sentido-hoy", "6-does-it-make-sense-today"],
+      "question": ["¿Qué demuestra el proyecto de Starcloud?", "What does the Starcloud project demonstrate?"],
+      "views": [
+        {
+          "label": ["Prueba en vuelo", "Flight test"],
+          "kind": "flow",
+          "items": [
+            ["chip", ["Una H100", "One H100"], ["Hardware real", "Actual hardware"]],
+            ["send", ["Lanzamiento", "Launch"], ["2025", "2025"]],
+            ["check", ["Prueba a bordo", "Onboard test"], ["Modelo pequeño", "Small model"]]
+          ],
+          "lesson": ["El lanzamiento de 2025 demuestra que una GPU llegó a órbita. La prueba descrita en el capítulo acredita cómputo a pequeña escala.", "The 2025 launch put a GPU into orbit. The test described in this chapter shows small-scale computing in flight."]
+        },
+        {
+          "label": ["Propuesta de 5 GW", "5 GW proposal"],
+          "kind": "flow",
+          "items": [
+            ["note", ["Objetivo", "Target"], ["5 GW", "5 GW"]],
+            ["search", ["Por demostrar", "To demonstrate"], ["Disipar el calor", "Dissipate heat"]],
+            ["split", ["Decisión", "Decision"], ["¿Coste competitivo?", "Competitive cost?"]]
+          ],
+          "lesson": ["Los 5 GW son una escala propuesta en el plan citado. Para demostrar viabilidad faltan pruebas de potencia, refrigeración y coste a esa escala.", "The cited plan proposes 5 GW. Viability still requires evidence on power, cooling and cost at that scale."]
         }
       ]
     }

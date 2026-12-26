@@ -157,6 +157,35 @@ def gallery():
     chapter_count = sum(len(series['chapters']) for series in SERIES)
     return f'''<div class="s5-landing s5-series-hub sx-v2" data-sx-hub data-locale="{t('es','en')}"><div data-sx-overview><header class="sx-library-heading"><div><span class="sx-meta">{t(f'Aprender · {series_count} series · {chapter_count} capítulos',f'Learn · {series_count} series · {chapter_count} chapters')}</span><h1>{t('Explora las series de IA.','Explore the AI series.')}</h1><p>{t('Empieza desde cero o elige qué quieres entender. Vídeos, visuales y fuentes, en un recorrido claro.','Start from scratch or choose what to understand. Videos, visual explanations and sources along a clear path.')}</p></div><a class="sx-primary" href="#serie-{featured['slug']}">{t('Empieza desde cero','Start from scratch')} →</a></header><aside class="sx-resume" data-sx-resume hidden><span>{t('Última lectura en este navegador','Last reading in this browser')}</span><strong data-sx-resume-title></strong><a data-sx-resume-link>{t('Continuar','Continue')} →</a></aside><details class="sx-learning-map" id="mapa"><summary><span>{t('Encuentra tu recorrido','Find your path')}</span><small>{t('4 recorridos conectados · puedes entrar por cualquier serie','4 connected paths · start with any series')}</small><span aria-hidden="true">+</span></summary><div class="sx-map-grid">{''.join(paths)}</div></details><section class="sx-catalog" id="catalogo"><div class="sx-catalog-tools"><h2>{t('Todas las series','All series')} <span data-sx-count role="status">{series_count}</span></h2><label><span class="sx-visually-hidden">{t('Buscar serie o pregunta','Search a series or question')}</span><input type="search" data-sx-search placeholder="{t('Busca una idea, tema o pregunta…','Find an idea, topic or question…')}" autocomplete="off"></label></div><div class="sx-filters" role="group" aria-label="{t('Recorrido','Path')}">{filters}</div><div class="sx-catalog-grid">{''.join(cards)}</div><div data-sx-empty hidden><p>{t('No hay coincidencias para esta búsqueda.','No matches for this search.')}</p><button type="button" data-sx-clear>{t('Mostrar todas las series','Show all series')}</button></div></section></div><div class="sx-series-details">{''.join(details)}</div><noscript><p>{t('Sin JavaScript puedes desplegar las series y abrir todos sus capítulos.','Without JavaScript you can expand each series and open every chapter.')}</p></noscript></div>'''
 
+def chapter_roadmap(series):
+    """Group real chapter URLs into illustrated stages in the reader's language."""
+    chapters = series['chapters']
+    stages = series['curriculum']['roadmap']
+    if sum(len(stage['chapters']) for stage in stages) != len(chapters):
+        raise ValueError(f"Check roadmap against chapter list: {series['slug']}")
+    heading = t('La serie en tres pasos', 'The series in three steps')
+    rows = []
+    position = 0
+    for number, stage in enumerate(stages, 1):
+        links = []
+        for label in stage['chapters']:
+            chapter = chapters[position]
+            position += 1
+            links.append(
+                f'<a href="{esc(chapter["url"])}"><span>{position:02}</span>'
+                f'{esc(local(label))}<i aria-hidden="true">→</i></a>'
+            )
+        rows.append(
+            f'<div class="lp-step"><svg viewBox="0 0 200 96" aria-hidden="true">'
+            f'<use href="{PREFIX}/assets/learning-paths.svg#{esc(stage["art"])}"/></svg>'
+            f'<div class="lp-copy"><strong>{number}. {esc(local(stage["title"]))}</strong>'
+            f'<span>{esc(local(stage["example"]))}</span></div>'
+            f'<div class="lp-links">{"".join(links)}</div></div>'
+        )
+    return (f'<nav class="lp-map" aria-label="{heading}"><div class="lp-head">{heading}</div>'
+            f'<div class="lp-steps">{"".join(rows)}</div></nav>')
+
+
 def on_page_markdown(markdown, page, **kwargs):
     # The separator directly below this paragraph otherwise creates a Setext heading.
     if page.file.src_uri == 'series/multimodalidad-iag/01-el-problema.md':
@@ -188,6 +217,13 @@ def on_page_content(html,page,config,files,**kwargs):
     html = add_figures(html, src, EN, config.plugins['macros'].macros['include_html'])
     match=PAGE_MAP.get(src)
     if not match or src in PROTECTED: return html
+    series, entry = match
+    if src == entry['src'] and entry is series['intro'] and series['curriculum'].get('roadmap'):
+        # Keep the existing video and put the map before the introduction or its metadata.
+        opening = re.search(r'^<div class="sm-wrap"|^<p>(?!⏱)', html, re.M)
+        if not opening:
+            raise ValueError(f'Missing series introduction: {src}')
+        return html[:opening.start()] + chapter_roadmap(series) + html[opening.start():]
     # Article pages already have the canonical reader context, chapter rail and
     # continuation injected by reading_navigation/direct_reader_navigation.
     # Keep this lightweight Series context only on generated watch pages so we
