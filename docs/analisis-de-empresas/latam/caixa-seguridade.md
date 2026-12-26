@@ -4,7 +4,7 @@ seo_title: Caixa Seguridade · La cláusula que cambia en julio
 description: Caixa Vida e Previdência probó ChatCVP con sus empleados. Dos contratos separados por un día permiten comprobar si la IA consulta la versión correcta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -152,6 +152,24 @@ En el contrato variable harían falta 9.750 contactos menos al año para cubrir 
 La prueba comercial debería abarcar al menos un cambio de formulario posterior al que sirvió para entrenar al equipo. Cuando una correduría conserva una copia antigua, el asistente puede contestar bien en cada llamada y la oficina seguir distribuyendo el documento retirado. Le pediría al responsable del canal que localice qué sucursales enviaron todavía esa versión y cuándo dejaron de hacerlo.
 
 Con ese registro se puede comparar la inversión en el buscador con algo más sencillo, como sustituir los archivos adjuntos por una referencia a la guía vigente. Si la mayoría de incidencias desaparece al corregir la distribución, reservaría la ayuda conversacional para los expedientes en que una persona tiene que combinar instrucciones sobre beneficiarios, fechas y coberturas.
+
+## La respuesta útil evita una reapertura
+
+CAIXA Vida e Previdência describe ChatCVP como piloto interno basado en políticas y procedimientos. [El informe de sostenibilidad 2024, página 29](https://www.caixaseguridade.com.br/Documents/Relatorio_de_Sustentabilidade_CVP_2024.pdf#page=29) no publica precisión ni resultados de atención al asegurado. Una respuesta rápida solo aporta valor si el empleado resuelve el expediente correctamente y evita que el cliente tenga que volver a llamar.
+
+{{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/umbral-operativo.html", anim_shell="on") }}
+
+Imagina 100 consultas internas sobre documentación de una reclamación. El especialista sigue siendo responsable de interpretar cobertura y verificar el expediente; el asistente solo puede recuperar instrucciones y señalar la sección aplicable. El gráfico cuenta cuántas consultas quedan resueltas sin una segunda interacción con el cliente. Estos valores son supuestos y no resultados de ChatCVP.
+
+Con 80 resoluciones, la unidad puede mantener el piloto si una auditoría confirma que las respuestas siguen la versión vigente de la política y que las derivaciones sensibles se hicieron a tiempo. El equipo define resolución como una respuesta correcta que evita contacto posterior dentro de siete días, no como una conversación cerrada. Esa definición evita premiar rapidez cuando el cliente debe llamar de nuevo.
+
+Con 65, hay 35 expedientes que reabren o requieren aclaración. Antes de ampliar acceso, se revisan las preguntas fallidas por producto, fecha de póliza y documento faltante. Un error sobre cobertura puede generar una expectativa incorrecta, coste de reclamación y daño de confianza. La decisión es corregir recuperación documental y mantener revisión humana en casos ambiguos.
+
+Con 40, la mayoría necesita seguimiento. Conviene pausar el uso en esa categoría, mantener el canal humano y corregir el contenido antes de permitir nuevas respuestas. Se deben comparar grupos de agentes y tipos de consulta equivalentes. Si el canal asistido tiene más recontactos que la referencia, su menor tiempo inicial no compensa la carga total.
+
+El registro de prueba incluye pregunta, respuesta, citas recuperadas, versión documental, especialista que verificó, tiempo hasta cierre, reapertura y motivo de escalado. El denominador debe ser todas las consultas elegibles, no solo aquellas respondidas por el sistema. Las respuestas sobre excepciones, datos ausentes o cobertura dudosa deben escalarse y contarse como tales. El informe corporativo solo confirma el piloto y su base interna.
+
+La renovación debería depender de respuestas correctas verificadas y resolución en una ventana común, con seguimiento de errores críticos. Si mejora la resolución sin más reaperturas, ampliar gradualmente a procedimientos estables. Si el sistema acelera respuestas pero aumenta contactos, restringirlo a búsqueda documental. La decisión de indemnizar o rechazar sigue en manos del profesional autorizado.
 
 ## Qué autorizaría en la siguiente renovación
 

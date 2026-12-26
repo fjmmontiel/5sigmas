@@ -4,7 +4,7 @@ seo_title: Postal Savings Bank of China · Una deuda de 50 o de 50.000
 description: Postal Savings Bank of China revisa balances de pymes con IA. Ocho errores en cien campos pueden obligar al banco a reabrir entre uno y ocho expedientes.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -150,6 +150,22 @@ La inversión en tecnología de la información pasó de [11.278 millones de yua
 La serie mide inversión tecnológica amplia. Puede caer al terminar una renovación de sistemas y convivir con una expansión del uso de modelos. Las cifras citadas dejan sin desglosar cuánto se destinó a IA, qué parte se capitalizó para esta herramienta y qué coste anual corresponde a la revisión de balances. Un proyecto futuro de extensión tendría que presentar su propio presupuesto incremental.
 
 Al centro compartido le pediría dos precios. El primero es el de procesar otra página cuando hay capacidad libre. El segundo incorpora el siguiente tramo de infraestructura, los controles de acceso y la revisión de cada diseño nuevo. Una oficina pequeña puede salir muy bien en la primera cuenta y ser precisamente la que obliga a ampliar el servicio en la segunda.
+
+## Expedientes que llegan completos a la firma
+
+El [informe anual 2025 de Postal Savings Bank of China](https://www.psbc.com/en/investor_relations/finance/financial_reports/202604/P020260415322721338496.pdf#page=114) distingue una tasa cercana al 98 por ciento para clasificación de imágenes y otra de aproximadamente 92 por ciento para extracción de información clave en su centro de revisión inteligente, desplegado en más de veinte escenarios. No publica denominadores ni conecta esas cifras con aprobaciones de crédito. La prueba útil para un equipo sería comprobar cuántos expedientes llegan a la firma con todos los campos críticos y su imagen original enlazada, sin dar por buena una extracción parcial.
+
+{{ include_html("snippets/analisis-de-empresas/apac/postal-savings-bank-of-china/umbral-operativo.html", anim_shell="on") }}
+
+Tomaría cien expedientes ficticios de pequeñas empresas, con páginas escaneadas, cifras manuscritas y una mezcla de estados financieros y comprobantes. Antes de ejecutar la extracción, el analista definiría los campos que cambian la decisión: periodo, moneda, ingresos, deuda, entidad emisora y página de respaldo. Un expediente cuenta como completo solo si todos esos campos coinciden con la fuente y el revisor puede abrir el recorte original. Así se evita convertir un promedio de reconocimiento por campo en una precisión de crédito que el informe no declara.
+
+La gráfica enseña tres resultados hipotéticos de expedientes completos entre cien revisados. A 55, mantendría la herramienta como índice de búsqueda y exigiría cotejo manual integral. A 75, permitiría prellenar campos no decisivos y concentraría la revisión en discrepancias. A 90, probaría una cola priorizada por riesgo, pero seguiría reteniendo las páginas originales y una aprobación humana. Las barras no describen resultados del banco. Hacen visible qué umbral operativo justificaría cambiar el reparto del trabajo.
+
+El control importante no es solo la tasa global. Separaría balances legibles, capturas borrosas, anexos en otra moneda y estados con comparativos de varios periodos. Cada lote tendría un identificador y una etiqueta de referencia asignada por dos analistas antes de ver la salida del modelo. Los desacuerdos se resolverían con el documento original. Informaría errores por campo y por tipo de empresa, además de casos completos, incompletos y no evaluables. Un total alto puede esconder fallos concentrados en microempresas con formatos menos estandarizados.
+
+El coste de un campo equivocado depende de su uso. Una fecha mal leída puede enviar un expediente a la cola incorrecta; un pasivo omitido puede distorsionar el análisis de capacidad de pago. Por eso el sistema no debería marcar como listo un caso si falta la moneda, la entidad o la referencia a la página. El analista necesita ver el texto extraído junto al recorte y corregirlo sin perder el origen. Mediría minutos hasta una decisión revisable, no solo velocidad de lectura.
+
+El informe también menciona clasificación de más de cuarenta tipos de comprobantes por encima del 95 por ciento, pero no ofrece el denominador ni la matriz de errores. Solicitaría esas definiciones antes de comparar el centro con otra institución. La tesis de automatización ganaría fuerza si más expedientes completos reducen el tiempo de revisión sin elevar omisiones materiales. Se debilitaría si el trabajo ahorrado en captura reaparece como llamadas, devoluciones o correcciones tras la firma.
 
 ## Qué escala merece el modelo
 

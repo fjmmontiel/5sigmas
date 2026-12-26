@@ -4,7 +4,7 @@ seo_title: Postal Savings Bank of China · A debt of 50 or 50,000
 description: Postal Savings Bank of China reviews small business accounts with AI. Eight errors in a hundred fields can send between one and eight files back for review.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -133,6 +133,22 @@ Investment in information technology went from [11,278 million yuan in 2023](htt
 The series measures broad technology investment. It could fall as a systems upgrade ends while use of models expands. The cited figures leave open how much went to AI, how much was capitalised for this tool and what annual cost belongs to reviewing financial statements. A future rollout would need its own incremental budget.
 
 I would ask the shared centre for two prices. The first is for processing another page with spare capacity. The second includes the next block of infrastructure, access controls and review of each new layout. A small branch can look very attractive under the first calculation and be the one that triggers expansion under the second.
+
+## Files that reach sign-off complete
+
+Postal Savings Bank of China’s [2025 annual report](https://www.psbc.com/en/investor_relations/finance/financial_reports/202604/P020260415322721338496.pdf#page=114) separates an approximately 98 percent image-classification rate from about 92 percent accuracy for key information extraction in its intelligent review hub, deployed across more than 20 scenarios. It publishes no denominators and does not connect those figures to credit approvals. A useful operating test would ask how many files reach sign-off with every critical field and its source image linked, without treating partial extraction as a complete credit review.
+
+{{ include_html("snippets/analisis-de-empresas/apac/postal-savings-bank-of-china/umbral-operativo.html", anim_shell="on") }}
+
+I would take one hundred fictional small-business files containing scans, handwritten figures and a mix of statements and vouchers. Before extraction, an analyst would define the fields that change the decision: period, currency, revenue, debt, issuing entity and supporting page. A file counts as complete only when every field matches the source and the reviewer can open the original crop. This avoids turning a per-field recognition average into a credit accuracy rate the report does not claim.
+
+The chart shows three hypothetical outcomes for complete files out of one hundred reviewed. At 55, I would keep the tool as a search index and require a full manual check. At 75, I would allow prefill for non-decisive fields and focus review on mismatches. At 90, I would test a risk-prioritized queue while retaining source pages and human approval. The bars do not describe bank results. They show which operating threshold could justify changing the division of work.
+
+The key control is not only the overall rate. I would separate legible statements, blurred captures, attachments in another currency and statements with several comparative periods. Each batch would have an identifier and a reference label assigned by two analysts before they see the model output. They would resolve disagreements against the original. I would report errors by field and business type, alongside complete, incomplete and unevaluable files. A high total can hide failures concentrated in smaller firms with less standardized formats.
+
+The cost of a wrong field depends on its use. A misread date can send a file to the wrong queue; an omitted liability can distort repayment capacity. The system should not mark a case ready if currency, entity or page reference is missing. The analyst needs the extracted text beside the crop and a way to correct it without losing provenance. I would measure minutes to a reviewable decision, not reading speed alone.
+
+The report also mentions classification above 95 percent for more than 40 voucher types, but gives no denominator or error matrix. I would request those definitions before comparing the hub with another institution. The automation thesis would strengthen if more complete files reduce review time without increasing material omissions. It would weaken if capture work saved reappears as calls, returns or corrections after sign-off.
 
 ## How far to extend the model
 

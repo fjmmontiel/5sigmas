@@ -4,7 +4,7 @@ seo_title: BTG Pactual · Treasury and outstanding payments
 description: BTG Empresas lets businesses query bills through an AI assistant. Three bills illustrate the difference between amounts due and amounts still unpaid.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -137,6 +137,22 @@ I would keep a link between the contract, bank document and final posting. When 
 At the end of Friday I would give the finance director two lists. One contains obligations falling due that week. The other shows actual account outflows. Differences could include an advance for Monday, a reversed debit and a Friday bill paid the previous week. I would require an explanation of every difference even if the totals match.
 
 Procurement keeps a third list of orders received but not yet billed. A supplier might have delivered goods on Wednesday and issue the bill next week. Identifying that gap takes the company’s receiving records. An assistant with bank access alone should be able to tell the director which part of the question remains unanswered.
+
+## Due dates with a path back to the source
+
+BTG Empresas’ [MCP documentation](https://developers.empresas.btgpactual.com/docs/IA/MCP/Servidor%20MCP%20do%20BTG%20Empresas) uses a query about which bank slips are due this week as an example with real business-account data. The query can read information, but the page publishes no accuracy rate and does not establish payment reconciliation. Before using a summary for cash planning, I would require every due item to retain a verifiable path to its bank document and date.
+
+{{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/umbral-operativo.html", anim_shell="on") }}
+
+I would prepare a test with three fictional bank slips, distinct identifiers, due dates within the week and source copies available. The assistant would receive a natural-language question about what is due. For each answer item, the operator would check the company, identifier, date and amount against the original slip. The chart unit is reconciled records out of those three, not total value or money already settled by the bank.
+
+The example states show one, two or three reconciled due items. At one of three, I would not use the summary to reserve cash and would return to the documents. At two, I would keep the list as a draft and flag the missing row before sharing it. At three, I would allow it to support a weekly forecast with extraction date and evidence link. None is a BTG measurement. The test asks whether the read has enough traceability for a treasury decision.
+
+I would change the second slip’s date after the first query and ask again. The answer should show the updated field or make clear that it still holds an earlier version. If the change is missed, a list that looked complete can lead to an incorrect cash reserve. I would also test a replaced slip and another with the same amount but a different identifier. The system must distinguish them without double counting or hiding the missing source.
+
+BTG’s guide says the MCP server exposes read and write access authorized through OAuth 2.0 and an AI application asks the question. The server is not the model that interprets language. I would separate three checks: business account selection in the token, read response and human confirmation for any write action. Querying due dates is not payment. I would not turn the list into a payment instruction or treat a slip as reconciled from its due date alone.
+
+The error can mean a penalty, duplicate payment or false liquidity forecast. I would log each result with time, selected company, IDs and source consulted, without exposing sensitive data in the report. Before renewal, I would require three tested states, later changes and recovery from missing permission. A high rate of answers with evidence would move the decision toward recurring planning use. Without verifiable IDs or with stale dates, I would retain a full manual review.
 
 ## The renewal metric
 

@@ -4,7 +4,7 @@ seo_title: Caixa Seguridade · The clause that changes in July
 description: Caixa Vida e Previdência piloted ChatCVP with staff. Contracts signed a day apart show how to test whether AI retrieves the right version.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -135,6 +135,24 @@ The variable contract would require 9,750 fewer contacts a year to cover the ass
 The commercial test should span at least one form change after the one used to train staff. If an intermediary retains an old copy, the assistant can answer every call correctly while the branch continues distributing the withdrawn document. I would ask the channel owner to identify which branches still sent that version and when they stopped.
 
 That record allows a comparison between investment in search and a simple step such as replacing attachments with a reference to the current guide. If most incidents disappear when distribution is fixed, I would reserve conversational help for cases where a person must combine instructions on beneficiaries, dates and coverage.
+
+## A useful answer prevents a reopened case
+
+CAIXA Vida e Previdência describes ChatCVP as an internal pilot based on policies and procedures. [Its 2024 sustainability report, page 29](https://www.caixaseguridade.com.br/Documents/Relatorio_de_Sustentabilidade_CVP_2024.pdf#page=29) publishes no accuracy or customer-service outcomes. A fast answer adds value only if an employee resolves the case correctly and avoids making the customer call again.
+
+{{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/umbral-operativo.html", anim_shell="on") }}
+
+Imagine 100 internal questions about claim documents. The specialist remains responsible for interpreting coverage and checking the file; the assistant can only retrieve instructions and point to the relevant section. The chart counts questions resolved without a second customer interaction. These are assumptions, not ChatCVP results.
+
+At 80 resolutions, the unit can retain the pilot if an audit confirms answers follow the current policy version and sensitive cases were escalated on time. Define resolution as a correct answer that prevents follow-up within seven days, not as a closed chat. That avoids rewarding speed when the customer must call again.
+
+At 65, 35 files reopen or need clarification. Before expanding access, review failed questions by product, policy date and missing document. A coverage error can create a false expectation, claim cost and loss of trust. The decision is to fix document retrieval and keep human review for ambiguous cases.
+
+At 40, most cases need follow-up. Pause use in that category, keep the human channel and correct the content before allowing more answers. Compare equivalent agent groups and query types. If assisted cases have more recontacts than the reference, a faster first reply does not offset total workload.
+
+The test log should include question, answer, retrieved citations, document version, verifying specialist, time to close, reopening and escalation reason. The denominator must include all eligible questions, not just those the system answered. Questions about exceptions, missing data or uncertain coverage should be escalated and counted that way. The company report confirms only the pilot and its internal source base.
+
+Renewal should depend on verified correct answers and resolution within a common window, while tracking critical errors. If resolution improves without more reopenings, expand gradually to stable procedures. If replies speed up but contacts rise, restrict the tool to document search. The authorized professional retains the indemnity or denial decision.
 
 ## What I would approve at renewal
 

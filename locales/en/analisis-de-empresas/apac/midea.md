@@ -4,7 +4,7 @@ seo_title: Midea · A factory that uses less per unit
 description: Midea combined AI and automation in Jingzhou. How can utility use per unit fall by 20% while total consumption goes up?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -137,6 +137,20 @@ At its [Tianjin washing machine factory](https://imagegroup1.haier.com/global/cs
 At [Jiaonan](https://smart-home.haier.com/en/gpxx/esg/P020240430516919834335.pdf#page=41), Haier had already described a cooling tower running two 15 kW pumps around the clock. At that power for a full day the pair would use 720 kWh. Stopping the machines that need cooling for an hour would leave pump consumption unchanged if the tower kept running at the same flow rate. I would ask who has permission to adjust that shared circuit.
 
 Scale also requires comparisons between plants. [Haier’s carbon tracking system](https://imagegroup1.haier.com/global/csr/W020241008360459962808.pdf#page=50) was already receiving data from over fifty factories. Midea explains in its interim report that it used Italy’s Clivet project to develop a European manufacturing template. I would check whether both sets of records for a test wash include water heating, drying and time spent waiting at the bench.
+
+## Shifts with matched consumption and output
+
+The World Economic Forum attributes a 20% fall in utilities consumption per unit at Midea Jingzhou to a combined transformation involving automation, IoT and AI. [The Lighthouse Network release](https://www.weforum.org/media/factories-of-the-future-call-for-responsible-scaling-that-prioritizes-the-planet-and-people) also reports productivity and lead-time changes, but does not publish meter and output series by shift. To test a unit metric at another plant, first confirm that consumption and units produced belong to the same interval and product family.
+
+{{ include_html("snippets/analisis-de-empresas/apac/midea/umbral-operativo.html", anim_shell="on") }}
+
+A comparison can look favourable if the meter records a shutdown while the production counter includes the previous shift. It can also hide a product-mix change: one hundred small motors and one hundred refrigeration units are not the same energy denominator. The first quality gate is not attributing a change to technology. It is checking whether consumption can be divided by comparable, time-stamped output under a consistent rule.
+
+The hypothetical exercise uses one hundred plant shifts and counts how many have a utilities reading and output linked to the same period and product family. With the current monthly export, assume 62 shifts form a valid pair and 38 need reconstruction. If the line meter is synchronised with shift close, 83 align and 17 still differ. If output is also separated by product family and the counter version is retained, 94 shifts are comparable and 6 remain out until data is corrected. These values are not a Midea series and do not reproduce the reported 20%.
+
+If the committee needs at least ninety comparable shifts to decide on a rollout, the monthly export fails the gate: do not present consumption per unit as evidence. Synchronisation improves coverage but still leaves seven shifts below the minimum. The third policy clears the threshold and allows a family-level baseline, though it does not prove causality. Attribution to the technology package would still require comparable periods, the same product conditions and a counterfactual that separates volume changes.
+
+At the next plant I would request meter ID and time, SKU, good units, rejects and downtime minutes by shift. I would publish absolute consumption beside the ratio so higher output cannot turn a unit reduction into a false claim of lower total use. Electricity, gas and water should also be separated instead of combined under an ambiguous utilities label. If data cannot be linked, instrumentation and record quality come first. If they align but the ratio worsens, the rollout needs a different intervention, not an optimistic story based on another site’s percentage.
 
 ## Who answers for a rush order
 

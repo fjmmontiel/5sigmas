@@ -4,7 +4,7 @@ seo_title: Kweichow Moutai · How 51.53 million yuan became an asset
 description: How a machine learning project entered Kweichow Moutai’s intangible assets and what a comparison of production batches could establish.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -137,6 +137,20 @@ For another workshop I would start again with the incremental budget. Some softw
 In the trial I would distinguish a repeat measurement from product rework. Quality staff would retain a sample without seeing the tool’s ranking. If one batch triggers three alerts, the maximum saving still comes from one avoided intervention.
 
 The display comparing teams deserves its own review. If one shift records more deviations because it retains every manual intervention and another logs only those requiring help, the workshop manager will see a difference in behaviour that starts in record keeping. I would review logging rules with both shifts before using the results to evaluate their work.
+
+## A recommendation needs its source batch
+
+Moutai’s annual report records a machine-learning project for winemaking technology with an opening balance of RMB 45,357,946.43 and RMB 6,169,911.50 in development for the year. [The annual-report row](https://www.moutaichina.com/mtgf/articleFileDir/2026-04/17/2e947d5d376d41a980aa01ae581fe13b.pdf#page=158) reconciles to RMB 51,527,857.93 at year-end, but does not show that a recommendation was applied to a batch. Reviewing a blending decision requires a trace from suggestion to sample, recipe and approval.
+
+{{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/umbral-operativo.html", anim_shell="on") }}
+
+A blending specialist needs more than an isolated score. They need to know which input samples produced the recommendation, which recipe version it refers to, what production constraints were in force and who authorised a change. Without that chain, an apparently accurate recommendation may be compared with a sample from another period or applied after a process condition changed. Lineage makes investigation possible without confusing historical correlation with a safe production rule.
+
+The chart proposes one hundred hypothetical recommendations reviewed before a batch decision. In the first state, 58 retain sample, recipe and model version, while 42 are held because a verifiable link is missing. If the source batch code and recipe version are recorded automatically, 81 are traceable and 19 need manual lookup. If a quality owner also signs off on the sensory comparison and use limit before the system suggests a blend, 94 can enter evaluation and 6 are escalated. These are not Moutai results or a measure of the accounting project.
+
+The threshold for moving from research to an operational recommendation is verifiable origin and use constraints for every proposal. At 58, I would not start an application test; first reconstruct the data set and remove incomplete associations. At 81, I would allow a blind test with the blending specialist, but keep every recommendation out of production until quality signs the file. At 94, a limited cohort can be evaluated; the six records without lineage must stay blocked and remain in the denominator.
+
+This test does not prove that AI improves flavour or consistency. That would require comparing coded samples, retaining fermentation and maturation conditions, recording human intervention and using a panel that does not know the recommendation. The team must also document which recipe change came from the model and whether it repeats in later batches. The annual-report intangible balance explains how much project value remains on the books, not whether an operational effect exists. Without traceability and repetition, the investment cannot yet support a quality claim.
 
 ## What else could change the valuation
 

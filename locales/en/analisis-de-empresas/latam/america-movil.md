@@ -4,7 +4,7 @@ seo_title: América Móvil · The missing call during an outage
 description: América Móvil uses AI in digital customer service. How to tell whether an outage notice answered a customer’s question or delayed a call.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -135,6 +135,24 @@ Return to the household at nine. If service returns at ten and the final notice 
 I would ask a voluntary sample when customers remember the outage ending. I would compare that with the restoration time registered by the network and the delivery time of the last communication. A persistent gap after repairs may justify investment in confirming restoration before refining the first duration forecast.
 
 Suppose a final alert brings a quarter of two thousand households back to fixed service half an hour earlier. That recovers 250 hours of fixed network use across those households. This is a service metric. For a monetary estimate I would request the incremental costs avoided on the mobile network and check whether users would have consumed the same data later.
+
+## Digital service must close the request
+
+América Móvil reports online management rising from 47.98% in 2020 to 59.87% in 2024. [Its sustainability report, page 121](https://sostenibilidad.americamovil.com/portal/su/pdf/Relat%C3%B3rio-de-Sustentabilidade-2024.pdf#page=121) groups digital tasks and support by chatbot or adviser; it does not say how many requests are resolved without another contact. Staffing decisions need resolution measured by request type.
+
+{{ include_html("snippets/analisis-de-empresas/latam/america-movil/umbral-operativo.html", anim_shell="on") }}
+
+Imagine 100 bill, top-up or usage questions reaching web, app or chatbot. The first reply can arrive quickly while the customer still waits for confirmation or repeats the task. The chart compares how many of those 100 requests are resolved without another contact within 24 hours. These are hypothetical figures; the company’s online-management share is not this metric.
+
+At 72 resolutions, the operation avoids 72 follow-ups and keeps 28 cases for human support or later review. The supervisor can retain self-service if a sample confirms customers got the promised result and did not call through another channel. The decision changes if billing or outage recontacts cluster in one intent: fix that flow before expanding digital staffing.
+
+At 54 resolved, almost half the requests need another intervention. The company should route agents to high-recontact intents and revise forms or replies. High digital access does not prove savings if customers move from app to call center. Measure total contacts per case and staff minutes after the first attempt.
+
+At 30 resolved, self-service leaves 70 requests open or escalated. Keep a visible human channel and do not cut phone or in-person capacity. If the cause is a slow payment system, chatbot training will not solve the blockage. The operating metric must separate incorrect replies, technical failures, valid escalations and supplier waits.
+
+Measurement fixes one task, country, channel and time window. Record unique requests, verified resolution, 24-hour recontact, abandonment, escalation and total cost. Validate against a completed action—payment posted, package activated or fault restored—not conversation closure. Also report the share of customers with digital access to detect exclusion.
+
+The report proves online management grew, not that AI replaced calls or resolved more cases. If verified resolution rises and cost per task falls without more abandonment or complaints, expand that intent. If channel use grows while recontact stays high, retain human capacity and repair the underlying process.
 
 ## The household still offline
 

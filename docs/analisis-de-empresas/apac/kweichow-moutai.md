@@ -4,7 +4,7 @@ seo_title: Kweichow Moutai · Destilación y costes de desarrollo
 description: Cómo llegó un proyecto de aprendizaje automático a los activos intangibles de Kweichow Moutai y qué puede comprobar una prueba por lotes.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -154,6 +154,20 @@ Para abrir otro taller repetiría la cuenta desde el presupuesto incremental. Pa
 En el ensayo separaría el coste de repetir una medición del coste de rehacer producto. El personal de calidad conservaría una muestra sin conocer el orden sugerido por la herramienta. Si el mismo lote dispara tres alertas, el ahorro máximo sigue siendo el de una sola intervención evitada.
 
 La pantalla que compara equipos de trabajo merece una revisión propia. Si un turno registra más desviaciones porque conserva todas las intervenciones manuales y otro solo anota las que requieren ayuda, el responsable del taller verá una diferencia de comportamiento que empieza en el registro. Revisaría con ambos turnos las reglas de anotación antes de utilizar esos resultados para evaluar su trabajo.
+
+## La recomendación debe llevar su lote de origen
+
+La memoria anual de Moutai registra un proyecto de aprendizaje automático para tecnología de elaboración con RMB 45.357.946,43 de saldo inicial y RMB 6.169.911,50 de desarrollo del ejercicio. [La fila del informe anual](https://www.moutaichina.com/mtgf/articleFileDir/2026-04/17/2e947d5d376d41a980aa01ae581fe13b.pdf#page=158) reconcilia RMB 51.527.857,93 al cierre, pero no acredita que una recomendación se haya aplicado a un lote. Para revisar una decisión de mezcla, la trazabilidad debe unir sugerencia, muestra, receta y aprobación.
+
+{{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/umbral-operativo.html", anim_shell="on") }}
+
+El maestro de mezcla no necesita una puntuación aislada. Necesita saber qué muestras de entrada alimentaron la recomendación, a qué versión de receta corresponde, qué restricciones de producción estaban vigentes y quién autorizó el cambio. Si falta esa cadena, una recomendación que parece precisa puede compararse con una muestra tomada en otro momento o aplicarse después de que cambiara una condición del proceso. Un registro de linaje permite investigar sin confundir coincidencia histórica con una regla segura de producción.
+
+El gráfico propone cien recomendaciones hipotéticas revisadas antes de una decisión de lote. En el primer estado, 58 conservan muestra, receta y versión del modelo y 42 quedan en espera por falta de un vínculo verificable. Si se registra automáticamente el código de lote de origen y la versión de receta, 81 quedan trazables y 19 necesitan búsqueda manual. Si además un responsable de calidad firma la comparación sensorial y el límite de uso antes de que el sistema sugiera la mezcla, 94 pueden entrar a evaluación y 6 se escalan. No son resultados de Moutai ni una medida del proyecto contable.
+
+El umbral para pasar de investigación a recomendación operativa es que todas las propuestas tengan origen y restricción de uso verificables. Con 58, no abriría una evaluación de aplicación: primero reconstruiría el conjunto de datos y retiraría asociaciones incompletas. Con 81, permitiría una prueba ciega con el maestro, pero mantendría todas las recomendaciones fuera de producción hasta que calidad firme el expediente. Con 94, se puede evaluar una cohorte limitada; los seis casos sin linaje deben quedar bloqueados y no desaparecer del denominador.
+
+La prueba no demuestra que la IA mejore sabor o consistencia. Para demostrarlo, habría que comparar muestras codificadas, conservar condiciones de fermentación y maduración, registrar intervención humana y evaluar con un panel que no conozca la recomendación. También se necesita documentar qué cambio de receta se atribuye al modelo y si un resultado se repite en lotes posteriores. El saldo intangible de la memoria anual explica cuánto proyecto permanece en libros, no si existe un efecto operativo. Si faltan trazabilidad y repetición, la inversión no puede traducirse todavía en una promesa de calidad.
 
 ## Qué otra evidencia cambiaría la valoración
 

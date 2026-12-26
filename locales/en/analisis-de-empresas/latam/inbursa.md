@@ -4,7 +4,7 @@ seo_title: Inbursa · Who starts the clock on a new account?
 description: Apoint reports a 96% cut in Inbursa opening times. What the supplier measured and how long customers need before they can use their account.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -127,6 +127,24 @@ In [Grupo Financiero Inbursa’s note 24](https://www.inbursa.com/sites/gfi/docu
 Licence amortisation recognised in group earnings was 37 million in 2025 and 36 million in 2024. [Banco Inbursa’s accounts](https://www.inbursa.com/sites/gfi/document/banco_efd2524.pdf#page=95) show 13 million and 24 million respectively. These views overlap. Adding them would count part of the expense twice. Amortisation also spreads costs over time and cannot tell us how much money Apoint received that year.
 
 Separating AI from historical investment would require a bill with four items. The existing reader, new checks, integration into products and remaining human work. I would also ask for the cost of keeping a version unchanged for a year. That would be the economic alternative against which to assess the next update.
+
+## Time falls only when the file is complete
+
+Apoint México attributes a 96% reduction in Inbursa KYC opening and approval time to a broader automation journey. [The supplier’s case](https://apointmexico.mx/blog-inbursa/) places ICR and integration from 2005 and the addition of biometric and document-fraud AI between 2015 and 2020. The figure does not isolate that later component. Renewal should be based on the complete file, not faster document reading alone.
+
+{{ include_html("snippets/analisis-de-empresas/latam/inbursa/umbral-operativo.html", anim_shell="on") }}
+
+Imagine 100 applications with the same documents and the same clock from receipt to decision. The supplier’s figure cannot calculate causal AI savings because it combines several technology phases. This example sets three hypothetical cycle times to decide what evidence to request in the next contract. It does not represent Inbursa. The denominator must include applications approved, declined and returned for missing data.
+
+At 20 hours per file, the bank may see an improvement against a hypothetical 25-hour baseline, but must check that the clock includes capture, verification, watchlist checks and approval. If most time is spent waiting for the customer, OCR will not move the total. The decision is to measure stages and segment by product before expanding scope.
+
+At 10 hours, the cycle is less than half the hypothetical baseline. The owner can extend to similar products only after auditing identity, fraud and reopened files. An application processed quickly but corrected later counts as rework, not resolution. The supplier should explain period, cohorts and how it separated digital channel from automation.
+
+At four hours, the change looks dramatic, but verify whether the clock ends at “approval” or account activation and whether only simple cases are included. The bank must not reward speed with more fraud, false declines or unlogged manual steps. An independent sample by risk and customer type determines whether the figure supports renewal, renegotiation or suspension.
+
+The contract test records timestamps by stage, first-submission completeness, rework, confirmed fraud, false positives, overturned declines and cost per account. Keep product, channel and complexity mix comparable. Apoint also publishes a data-capture error figure but no protocol for the 96%. This is supplier evidence, not an independent evaluation or an AI-only attribution.
+
+The next contract can require an auditable cohort and before/after calculations with stable definitions. If total cycle time falls without more errors or fraud, extend. If OCR speeds up but approval does not, renegotiate scope and price. If no baseline is supplied, do not use 96% to approve savings. Base the decision on cost per correct, active account.
 
 ## What I would change in the next contract
 
