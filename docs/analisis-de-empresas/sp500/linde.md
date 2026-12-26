@@ -4,7 +4,7 @@ seo_title: Linde · Cómo aplica la IA
 description: Programar la producción de una unidad de separación de aire · Anticipar cuándo reponer depósitos de clientes
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: linde-video.mp4
@@ -55,6 +55,22 @@ Linde explica que la energía puede representar hasta el 80–90 % de los costes
 La publicación identifica un piloto en Roethenbach, Alemania, y extensión a otras plantas de Alemania, Suiza y Reino Unido. También menciona ampliación en otras regiones en curso al publicarse. Ese alcance no establece cuánta producción total utiliza el sistema. La flexibilidad depende de condiciones de cada instalación y del suministro comprometido. El caso no publica consumo por unidad ni ahorro comparable para todas las plantas. [Caso de Linde](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai)
 
 El texto distingue instalaciones con almacenamiento a granel de aquellas que suministran directamente por tubería a clientes. La posibilidad de desplazar producción depende de esa configuración y del consumo. Para valorar el sistema hace falta comparar planes que cumplan las mismas obligaciones. Un precio medio menor puede proceder del mercado o de contratos distintos. La comparación debe identificar el precio efectivamente evitable y los costes de operación adicionales.
+
+## El buffer limita cuánto consumo puede desplazarse
+
+Linde explica que [PowerOptimizer ajusta la producción por hora](https://www.linde-gas.com/en/whats-happening/how-linde-is-transforming-energy-management-with-ai) según precios, demanda y restricciones, y que la flexibilidad requiere almacenamiento a granel. Si la planta no puede guardar producto suficiente, una hora barata no basta para mover producción sin incumplir el suministro. La decisión depende del diferencial de precio y del volumen que el sistema puede desplazar de forma segura.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/linde/umbral-operativo.html", anim_shell="on") }}
+
+Una planta de separación de aire puede aumentar producción cuando la electricidad cuesta menos y reducirla cuando el precio sube. El almacenamiento intermedio debe cubrir la demanda durante esa reducción. El responsable necesita comprobar cuánto producto líquido hay disponible, qué pedidos vencen durante la hora y si el caudal comprometido permite modular la unidad. Las instalaciones que alimentan directamente por tubería tienen menos margen para desplazar carga, porque el flujo debe acompasarse con el consumo del cliente.
+
+La gráfica fija una demanda de 1 MWh equivalente y un precio hipotético de 150 euros en la hora actual frente a 80 euros en la hora posterior. Cambia solo el volumen que el buffer puede cubrir. Sin capacidad disponible, el coste sigue en 150 euros. Con 0,5 MWh de margen, solo esa mitad se produce en la hora barata y la otra se mantiene en la cara. Con un MWh libre, todo el bloque puede moverse. Es una cuenta didáctica ajena a resultados de Linde y no incluye cargos de red, pérdidas, coste de operar inventario o coste de producción adicional.
+
+La acción del sistema no debe romper el plan semanal ni la cantidad y pureza que requiere el cliente. Antes de ejecutar un desplazamiento, la persona de operaciones comprueba inventario, nivel mínimo, previsión de consumo, mantenimiento y límites de la unidad. Si la demanda real sube después de reducir producción, el buffer puede agotarse y obligar a rampas más caras o a una entrega urgente. Una aparente mejora en el precio horario puede perderse por el coste de restaurar el nivel de servicio.
+
+Una evaluación por planta seguiría horas elegibles, energía consumida, precio efectivamente evitado, cantidad producida y retirada del almacenamiento. El comparador mantendría producción útil y continuidad equivalentes con el plan habitual. También registrarían desviaciones, rampas, almacenamiento al cierre y penalizaciones de compra. El denominador puede ser euros por MWh entregado, pero solo si se incluyen los costes incrementales y el mismo perímetro de suministro.
+
+La tesis se fortalecería si la carga se desplazara dentro del buffer disponible, el coste marginal bajara y no aumentaran faltas ni compras urgentes. Se debilitaría si el precio barato llega cuando el depósito está lleno, si falta capacidad al precio alto o si la flexibilidad de la planta compromete un flujo por tubería. El algoritmo puede programar una hora. El inventario físico y el contrato de suministro definen si esa hora se puede mover.
 
 ## ForeSight y la reposición
 

@@ -4,7 +4,7 @@ seo_title: Schneider Electric · Cuándo intervenir en un centro de datos y cóm
 description: Equipos, software y servicio · Compass · Enviar al técnico cuando el equipo lo requiere
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: schneider-electric-video.mp4
@@ -80,6 +80,22 @@ Para probarlo en una instalación real habría que estimar el coste evitado marg
 Un diseño contrastable emparejaría activos por edad, carga, configuración y criticidad y compararía periodos equivalentes. En la medida posible, asignaría por anticipado los activos elegibles a mantenimiento por calendario o por estado, respetando las inspecciones obligatorias. Registraría horas de indisponibilidad, intervenciones, falsos avisos, fallos no detectados y coste total por activo. La disponibilidad debe medirse con la misma definición de interrupción y la misma ventana. Si los costes totales bajan y la disponibilidad se mantiene dentro del margen de seguridad acordado, habría evidencia favorable. Si solo disminuyen las visitas, la prueba económica seguiría abierta.
 
 Hay una segunda decisión comercial después de identificar una señal. El operador necesita saber si la actuación cabe en una ventana segura, qué repuesto estará disponible y quién responderá si el diagnóstico resulta incorrecto. La información de estado puede mejorar esa coordinación aunque la alerta se confirme mediante una revisión humana. Para medir ese mecanismo conviene registrar la proporción de alertas que llevan a acciones útiles y el tiempo desde la alerta hasta la intervención. También se deben contar los avisos descartados y los incidentes sin aviso previo. Una tasa alta de alertas atendidas podría esconder muchas falsas alarmas si el sistema genera un volumen excesivo de avisos.
+
+## La alarma que vuelve cambia la ruta de servicio
+
+En su [caso con Compass](https://www.se.com/uk/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Utilise-AI-to-Transform-Data-Centre-Maintenance-Maximizing-Uptime-and-Lowering-Cost--67d1721ca74226af9707e250/), Schneider Electric comunica menos intervenciones presenciales tras combinar sensores, analítica predictiva y atención del Connected Service Hub. Esa reducción no dice cuánto tarda una incidencia individual en resolverse ni qué pasa si la alarma regresa. La decisión concreta es cuándo seguir diagnosticando a distancia y cuándo enviar a alguien al equipo.
+
+{{ include_html("snippets/analisis-de-empresas/europa/schneider-electric/umbral-operativo.html", anim_shell="on") }}
+
+El proceso parte de una señal de condición que el sensor transmite junto con la identificación del activo. El hub revisa la tendencia y puede orientar al operador para comprobar una causa probable sin abrir una visita. Si la alarma desaparece y el equipo recupera su estado normal, la intervención remota puede cerrar el caso. Si vuelve bajo la misma carga, el registro debe reabrirse. Un reinicio que silencia una alerta no equivale a una reparación confirmada.
+
+La gráfica compara el tiempo total hasta restablecer y verificar el mismo incidente. En los tres estados el diagnóstico remoto empieza primero. Una visita incluye desplazamiento, revisión y confirmación local. Los tiempos son hipotéticos y no proceden de Compass. El control es cuántas veces reaparece la alerta antes del cierre. Una repetición moderada puede seguir resolviéndose antes a distancia. Varias repeticiones pueden consumir más tiempo que una visita planificada.
+
+El coste de elegir mal no es simétrico. Enviar a un técnico para una señal que desaparecía puede añadir desplazamiento y exponer al equipo a trabajos intrusivos innecesarios. Mantener el caso en remoto cuando persiste puede prolongar una degradación, generar otra alerta o acabar en una parada no planificada. Una política de servicio debe fijar de antemano qué condición exige escalar, quién autoriza la visita y qué dato acredita que el activo volvió a un estado aceptable.
+
+Para medirlo, Compass y Schneider podrían seguir cada incidente desde la primera señal hasta una verificación posterior estable. El denominador sería el número de incidencias elegibles, separadas por activo, gravedad y ventana de operación. La métrica principal sería horas hasta restablecimiento confirmado, junto con visitas, recaídas en un periodo fijado y tiempo fuera de servicio. El comparador enfrentaría incidentes equivalentes con diagnóstico remoto y visita inicial, conservando el mismo criterio de cierre. Las alarmas que vuelven no se contarían como incidentes nuevos hasta resolver si son la misma causa.
+
+La hipótesis favorable se sostendría si el remoto reduce tiempo y visitas sin elevar recaídas ni indisponibilidad. Se debilitaría si el ahorro de despachos se compra con repetición de avisos y restauraciones tardías. Las empresas publicaron reducciones agregadas de intervención y OPEX para su servicio conjunto. Sin trazas por incidente, no sabemos qué proporción corresponde a diagnósticos remotos concluyentes ni qué umbral de recurrencia hace preferible acudir a planta.
 
 ## Ingeniería · Preparar y probar cambios
 

@@ -5,7 +5,7 @@ description: ABB’s revenue and the value to the customer · Inspection · Dive
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -52,6 +52,22 @@ To interpret the reduction, reconstruct the previous work. An inspector might ch
 Quality requires another denominator. If the camera flags more units, it may detect more defects and also generate more false alarms. A diverted breaker that proves conforming consumes review time and can interrupt flow. A defect that moves on may cause rework, later rejection or a quality risk. Severity depends on the type of defect and the controls that remain. An aggregate rate can conceal important differences between surface and functional defects.
 
 The vision model cannot see every relevant property of the product. Lighting, part position and resolution determine what information enters the image. An internal electrical fault may require a different test. To decide which controls to retain, the quality owner needs an inventory of detectable defects and complementary tests. Evaluation should follow a unit through to its final disposition, with traceability of human reviews.
+
+## The signal must arrive before the next step
+
+In its [Frosinone inspection case](https://www.abb.com/global/en/company/innovation/news/solving-real-world-problems-fast), ABB describes cameras capturing circuit breakers during manufacture and a local model that can send a diversion signal through an API. The improvement depends on inference arriving before the unit moves beyond the point where it can still be removed. The publication gives neither latency nor the distance between inspection and the next operation.
+
+{{ include_html("snippets/analisis-de-empresas/europa/abb/umbral-operativo.html", anim_shell="on") }}
+
+The part passes a physical point where the camera captures its condition. An industrial computer analyses the image and an interface sends a decision to the mechanism that lets the unit continue or diverts it. The test is not only the number of defects detected. It must also confirm that the instruction arrives in time, that the correct unit changes path and that the equipment can continue to the next cycle without creating a new queue.
+
+The chart compares, in seconds per breaker, the hypothetical time from capture to signal with the time available before the next line step. If there is enough margin, the signal can trigger diversion. If the two times are equal, any variation in cycle or load may let the defect continue. If analysis finishes late, inspection only documents the unit after it has passed the useful point. The figures are illustrative and do not describe ABB’s line.
+
+An incorrect diversion can remove a conforming breaker, interrupt the sequence and occupy a person in review. A missed defect can let a faulty unit advance and move rework to a later station. Each unit should therefore retain its identifier, image, timestamp, classification, diversion result and final check. The test would include both flagged units and a sample of those that continued, with independent review of the defect and the actual line status.
+
+The primary measure would be confirmed defects diverted before the next process per thousand eligible units. Alongside it, the team would record false alerts, signal latency, line stops and review minutes. A comparator would use the previous quality control on equivalent units and shifts. The denominator cannot be limited to images the model accepted, because camera or lighting failures are part of the process too.
+
+The Frosinone case describes breaker inspection improvement. ABB’s sale of Robotics to SoftBank is a separate corporate transaction. In November 2026, [ABB said it remained in dialogue](https://resources.news.e.abb.com/attachments/published/140154/en-US/0A15DBC92198/20261105_Update_on_divestment_of_ABB_Robotics_EN.pdf#page=1) after a ban was reported on acquiring the Robotics business in China. That status neither proves nor changes latency or inspection quality at Frosinone. Supporting the industrial improvement requires line measures and an omission rate, not the closing of a different transaction.
 
 ## An economic test for 10,000 breakers
 

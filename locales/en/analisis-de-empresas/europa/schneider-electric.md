@@ -5,7 +5,7 @@ description: Equipment, software and services · Compass · Dispatching a techni
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -63,6 +63,22 @@ To test this at a real site, the marginal cost avoided matters. A salaried techn
 A testable design would match assets by age, load, configuration and criticality and compare equivalent periods. Where feasible, it would assign eligible assets in advance to calendar-based or condition-based maintenance while preserving mandatory inspections. It would record downtime hours, interventions, false alerts, missed failures and total cost per asset. Availability needs the same definition of interruption and the same observation window. Lower total costs with availability inside a pre-agreed safety margin would support the case. Fewer visits alone would leave the economic test open.
 
 A second commercial decision follows the identification of a signal. The operator needs to know whether the work fits a safe window, which spare part will be available and who responds if the diagnosis is wrong. Condition data can improve coordination even when a human review confirms the alert. To measure that mechanism, record the share of alerts leading to useful action and the time from alert to intervention. Count discarded alerts and incidents without advance warning as well. A high share of alerts acted on could conceal many false alarms if the system produces an excessive volume of notifications.
+
+## A recurring alarm changes the service path
+
+In its [Compass case](https://www.se.com/uk/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Utilise-AI-to-Transform-Data-Centre-Maintenance-Maximizing-Uptime-and-Lowering-Cost--67d1721ca74226af9707e250/), Schneider Electric reports fewer site interventions after combining sensors, predictive analytics and Connected Service Hub support. That reduction does not show how long an individual incident takes to resolve or what happens when an alert returns. The practical decision is when to continue remotely and when to send someone to the equipment.
+
+{{ include_html("snippets/analisis-de-empresas/europa/schneider-electric/umbral-operativo.html", anim_shell="on") }}
+
+The process starts with a condition signal transmitted with the asset’s identity. The hub reviews the trend and may guide the operator through a probable cause without opening a site visit. If the alarm clears and the equipment returns to normal, remote work may close the case. If it returns under the same load, the record should reopen. A reset that silences an alert is not a confirmed repair.
+
+The chart compares total time to restore and verify the same incident. In all three states, remote diagnosis starts first. A site visit includes travel, inspection and local confirmation. The times are hypothetical and do not come from Compass. The control is how often the alert returns before closure. One recurrence may still be resolved faster remotely. Several recurrences can take longer than a planned visit.
+
+The cost of choosing badly runs in both directions. Sending a technician for a signal that would have cleared can add travel and expose staff to unnecessary intrusive work. Keeping a persistent case remote can prolong degradation, trigger another alert or end in unplanned downtime. A service policy should set in advance which condition requires escalation, who authorises the visit and what evidence shows that the asset has returned to an acceptable state.
+
+To measure this, Compass and Schneider could follow each incident from the first signal through a later stable verification. The denominator would be eligible incidents, separated by asset, severity and operating window. The primary metric would be hours to confirmed restoration, with visits, recurrences within a defined window and downtime alongside it. The comparison would use equivalent incidents with remote diagnosis and an initial visit, retaining the same closure rule. Returning alerts should not be counted as new incidents until the team determines whether the underlying cause is the same.
+
+The favourable hypothesis would hold if remote work reduces time and visits without increasing recurrence or downtime. It would weaken if fewer dispatches come with repeated alerts and late restoration. The companies reported aggregate reductions in interventions and OPEX for their combined service. Without incident-level traces, we do not know what share came from conclusive remote diagnoses or which recurrence threshold makes a site visit preferable.
 
 ## Engineering · Preparing and testing changes
 

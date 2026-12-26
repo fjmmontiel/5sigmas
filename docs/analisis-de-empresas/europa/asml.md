@@ -4,7 +4,7 @@ seo_title: "Cómo usa ASML el aprendizaje automático para medir obleas"
 description: "Cómo se combinan la litografía computacional y YieldStar, qué hace el aprendizaje automático y qué sabemos de la inversión de ASML en Mistral."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: asml-video.mp4
@@ -156,6 +156,20 @@ El margen bruto del grupo pasó del 54,0 % al 57,5 % entre ambos trimestres. Las
 {{ include_html("snippets/analisis-de-empresas/europa/asml/parque.html", anim_shell="on") }}
 
 En octubre, ASML situó su previsión de ventas anuales de 2026 entre 44.000 y 45.000 millones de euros. Es una previsión de la dirección, sujeta al cierre del ejercicio. La demanda de capacidad para fabricar chips utilizados en IA puede impulsar ventas de equipos aunque un algoritmo interno aporte poco al rendimiento. Esta vía comercial debe seguirse por separado de las mejoras de metrología y de los ahorros de ingeniería.
+
+## Qué hipótesis merece una prueba de ingeniería
+
+ASML y Mistral AI anunciaron una alianza para explorar modelos en productos, investigación y operaciones, junto con una inversión de 1.300 millones de euros. El [comunicado de la asociación](https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership) documenta el compromiso y las áreas de exploración, pero no una mejora productiva atribuible al modelo. Para un equipo de ingeniería, la decisión útil es qué tarea puede pasar de una prueba acotada a un uso repetido.
+
+{{ include_html("snippets/analisis-de-empresas/europa/asml/umbral-operativo.html", anim_shell="on") }}
+
+Un asistente puede resumir registros, proponer hipótesis o ayudar a localizar un fallo. Estas tareas tienen costes de error distintos. Una señal para priorizar es cuántas investigaciones elegibles producen una hipótesis aceptada por un ingeniero, con la misma regla de aceptación y una línea base sin asistencia. El denominador debe contar investigaciones cerradas, no consultas al modelo: varias consultas pueden pertenecer a un incidente.
+
+El gráfico muestra una tasa hipotética de aceptación en 100 investigaciones elegibles. Con 20 %, se aceptan 20 hipótesis. Con 40 %, 40. Con 60 %, 60. No describe un piloto de ASML. Separa disponibilidad del sistema de utilidad técnica y ofrece una regla: continuar la prueba si ayuda a cerrar más investigaciones sin elevar revisión, retrabajo ni tiempo total.
+
+La comparación requiere tareas de dificultad similar y registros del tiempo desde apertura hasta cierre, horas de ingeniería, propuestas descartadas y errores que superaron la revisión. Si el grupo asistido recibe casos más sencillos, la tasa bruta engaña. Conviene estratificar por tipo de fallo y comparar con el proceso habitual durante ventanas equivalentes. El ingeniero conserva autoridad para aceptar una hipótesis y ordenar una intervención.
+
+Un falso positivo puede dirigir el diagnóstico hacia un subsistema sano. Una omisión puede prolongar la parada o repetir una reparación. Aceptación no significa causa raíz confirmada. La confirmación exige una prueba de máquina, historial de servicio o resolución reproducible. Una decisión de escalado también necesita costes de cómputo, integración, seguridad de datos y soporte. ASML no publica denominadores ni productividad del piloto en ese comunicado. Una evaluación con tasa de cierre, tiempo y coste por investigación podría cambiar la tesis. El importe invertido y el alcance anunciado no la resuelven.
 
 ## Qué comprobar hasta 2028
 

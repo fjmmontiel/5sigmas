@@ -5,7 +5,7 @@ description: "How computational lithography and YieldStar work together, what ma
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -144,6 +144,20 @@ Group gross margin moved from 54.0% to 57.5% between the quarters. New systems s
 In October, ASML placed its 2026 annual sales outlook at €44 billion to €45 billion. This is management guidance, subject to the year-end outcome. Demand for capacity to manufacture chips used in AI can drive equipment sales even if an internal algorithm contributes little to performance. This commercial route should be tracked separately from metrology improvements and engineering savings.
 
 The reporting boundaries matter when comparing quarters. Installed base management covers net service and field option sales across the installed fleet. It is not a count of customers or a measure of how frequently a model is used. Even an increase in that revenue can reflect the timing of upgrades to existing machines. A more specific disclosure would identify eligible systems, activated capabilities, the period of use and the portion of revenue tied to the capability. Until then, the financial series supplies context for the business model and cannot validate the economics of the hypothetical lot test.
+
+## Which hypothesis deserves an engineering test?
+
+ASML and Mistral AI announced a partnership to explore models in products, research and operations, alongside a €1.3 billion investment. The [partnership announcement](https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership) documents the commitment and areas under exploration, not a production improvement attributable to a model. For an engineering team, the useful decision is which task can move from a bounded trial to repeated use.
+
+{{ include_html("snippets/analisis-de-empresas/europa/asml/umbral-operativo.html", anim_shell="on") }}
+
+An assistant might summarize logs, suggest hypotheses or help locate a fault. These tasks do not carry the same error cost. One prioritization signal is how many eligible investigations produce a hypothesis accepted by an engineer, using the same acceptance rule and an unassisted baseline. The denominator should count closed investigations, not model queries: several queries can belong to one incident.
+
+The chart shows a hypothetical acceptance rate across 100 eligible investigations. At 20%, 20 hypotheses are accepted. At 40%, 40. At 60%, 60. It does not describe an ASML pilot. It separates system availability from technical usefulness and gives a decision rule: continue a trial if it helps close more investigations without increasing review, rework or total time.
+
+The comparison needs tasks of similar difficulty and records of time from opening to closure, engineering hours, rejected suggestions and errors that passed review. If the assisted group receives easier cases, the raw rate misleads. Stratify by fault type and compare with the usual process over equivalent windows. The engineer retains authority to accept a hypothesis and order an intervention.
+
+A false positive can send diagnosis toward a healthy subsystem. An omission can extend downtime or trigger a repeated repair. Acceptance therefore does not mean a confirmed root cause. Confirmation requires a machine test, service history or reproducible resolution. A scale decision also needs compute, integration, data-security and support costs. ASML’s announcement gives no denominators or pilot productivity results. An evaluation reporting closure rate, time and cost per investigation could change the thesis. The investment amount and announced scope cannot.
 
 ## What to check through 2028
 

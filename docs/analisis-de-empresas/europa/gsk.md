@@ -4,7 +4,7 @@ seo_title: GSK · La IA que busca con quién comparar a cada paciente
 description: GSK utilizó aprendizaje automático en Zoster 122. Qué significan 25 millones de años de observación y cómo influye la elección del grupo de referencia.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,11 @@ La posición de la empresa también importa al leer el estudio. GSK financió el
 
 Un inversor que encuentre la palabra demencia cerca de la cifra de ventas de Shingrix puede saltar directamente a la pregunta de cuántas personas más podrían recibir la vacuna. Entre una cosa y otra hay una decisión de investigación. Incluso si la asociación estadística se reprodujera en otra base de datos, habría que averiguar qué mecanismo la explica, en qué población aparece y si la formulación concreta que vende GSK guarda relación con el resultado.
 
+<figure>
+  <img src="/assets/images/gsk/contexto.jpg" width="1280" height="633" loading="lazy" decoding="async" alt="Envase de Shingrix de GSK con los dos viales delante de la caja">
+  <figcaption>En el envase de Shingrix se lee «herpes zoster vaccine». El estudio que analiza los diagnósticos de demencia plantea una pregunta distinta a la indicación que figura en la caja.<br><small><a href="https://commons.wikimedia.org/wiki/File:Shingrix.jpg">Whispyhistory · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
+
 La [ficha de la Agencia Europea de Medicamentos](https://www.ema.europa.eu/en/medicines/human/EPAR/shingrix) identifica el herpes zóster y la neuralgia posherpética entre los objetivos de prevención. La [información de prescripción estadounidense](https://www.fda.gov/media/108597/download#page=3) describe la indicación frente al herpes zóster. Las [recomendaciones de los CDC](https://www.cdc.gov/shingles/hcp/vaccine-considerations/) se ocupan de la vacunación frente a esa enfermedad y sus complicaciones. Ninguno de estos documentos presenta Shingrix como intervención aprobada para prevenir la demencia. Mantendría esa hipótesis fuera de una estimación de ventas por indicaciones actuales.
 
 El patrocinador sí puede obtener información útil para decidir dónde invertir en investigación. Imaginemos dos estudios candidatos con el mismo presupuesto. Uno permitiría volver a estimar la asociación en más historias clínicas del mismo sistema. El otro recogería información sobre función cognitiva previa que falta en esas historias. Si la principal incertidumbre es quién llega a vacunarse, la segunda opción puede ser más informativa aun con menos participantes. El tamaño de la base y el valor de la siguiente observación responden a preguntas distintas.
@@ -84,6 +89,22 @@ Para cada persona de un grupo se buscó en el otro una vecina cercana en puntuac
 {{ include_html("snippets/analisis-de-empresas/europa/gsk/margen.html", anim_shell="on") }}
 
 Un margen estrecho permite descartar parejas distantes, aunque también puede dejar fuera a personas con perfiles poco comunes. Para juzgar la comparación pediría dos tablas. La primera mostraría cuántas personas quedaron fuera y qué características tenían. La segunda recogería las diferencias entre los grupos antes y después de emparejar. Los autores publican gráficos de equilibrio y comprueban además qué sucede al dar pesos distintos a los registros como alternativa al emparejamiento. [Análisis de sensibilidad y datos ampliados](https://pmc.ncbi.nlm.nih.gov/articles/PMC12705433/).
+
+## Quién sigue en el denominador al final del estudio
+
+El estudio usa emparejamiento para construir grupos comparables a partir de características observadas. [La publicación original y sus métodos](https://pmc.ncbi.nlm.nih.gov/articles/PMC12705433/) describen propensity scores y una tolerancia de 0,005, pero esa técnica no recupera a quienes dejan de aparecer en los datos ni corrige variables que nunca se midieron. Un denominador de seguimiento distinto puede cambiar una tasa incluso cuando el número de casos registrados no cambia.
+
+{{ include_html("snippets/analisis-de-empresas/europa/gsk/umbral-operativo.html", anim_shell="on") }}
+
+Imaginemos una comparación completamente didáctica entre dos grupos seguidos durante un periodo fijo. En la cohorte completa, se registran 24 diagnósticos entre 2.000 personas expuestas y 30 entre 3.000 personas de comparación. Las tasas son 12 y 10 diagnósticos por cada 1.000 personas. La diferencia descriptiva es de dos por 1.000. Ninguna de estas cifras pertenece al artículo de GSK.
+
+Ahora supongamos que solo se dispone de seguimiento completo para 1.500 personas expuestas y 2.500 del grupo de comparación, con los mismos casos observados. Las tasas pasan a 16 y 12 por 1.000. No ha aparecido ningún diagnóstico adicional. Cambió el denominador. En la práctica, el análisis tendría que definir si el tiempo en riesgo, la censura, la muerte y la pérdida de cobertura se tratan de manera comparable. Contar personas sin describir cuánto tiempo se observó cada una puede ocultar diferencias importantes.
+
+El emparejamiento por puntuación de propensión aborda diferencias registradas entre grupos. No garantiza que la probabilidad de permanecer observable sea igual, ni que factores como fragilidad, conducta de búsqueda de atención o deterioro cognitivo previo estén medidos con suficiente detalle. Una asociación que sobreviva al ajuste sigue siendo observacional. No debe leerse como efecto preventivo individual ni como indicación clínica aprobada.
+
+Para valorar robustez, publicaría el número inicial y el número aún observado en cada periodo, tasas por persona-tiempo, motivos de censura y resultados bajo definiciones alternativas de seguimiento. También probaría el análisis en otra base sanitaria con reglas de inclusión independientes. Si la asociación se debilita al ponderar por probabilidad de permanecer en seguimiento, o cambia al usar un comparador más parecido, la interpretación necesitaría moderarse. El escenario enseña sensibilidad al denominador, no estima el riesgo real de demencia ni valida una decisión de vacunación.
+
+En el primer estado, la diferencia descriptiva es 12−10=2 casos por 1.000 personas. En el segundo es 16−12=4 y en el tercero 20−15=5. Con el mismo número hipotético de casos, el cambio de denominador agranda la brecha observada. Esa variación no prueba un efecto de la vacuna. Sirve para decidir si el análisis debe informar tasas por persona-tiempo y modelar la pérdida de seguimiento antes de interpretar una asociación.
 
 ## El día en que empiezan a contarse los diagnósticos
 

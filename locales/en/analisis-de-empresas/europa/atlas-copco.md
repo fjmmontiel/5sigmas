@@ -4,7 +4,7 @@ seo_title: Atlas Copco · What does air cost at the end of the line?
 description: Atlas Copco sells predictive control for compressors by subscription. How to measure savings per cubic metre while maintaining pressure at the last tool.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -49,6 +49,11 @@ I would also request support hours per room. Commissioning may involve identifyi
 ## What the controller decides and what prediction adds
 
 A room may have several machines capable of meeting the same peak. Total demand is only part of the problem. Someone has to decide which units to run and how to divide the work. Atlas Copco says the controller coordinates equipment to reduce the time fixed-speed machines run unloaded, keep variable-speed units close to an efficient operating point and prevent turbo compressors from having to release surplus air. [Technical description of Optimizer 4.0 (S)](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=53).
+
+<figure>
+  <img src="/assets/images/atlas-copco/contexto.jpg" width="3118" height="3282" loading="lazy" decoding="async" alt="Elevated view of machinery and pipes in the compressor room of the former Zolder mine in Belgium">
+  <figcaption>Pipes connect several machines in the compressor room of the former Zolder mine in Belgium. When compressors share a network, the order in which they start can affect peak demand. This historical example illustrates the layout. The equipment brand is unknown.<br><small><a href="https://commons.wikimedia.org/wiki/File:Compressor_room_Coal_Mine_Zolder_(Belgium).jpg">Eebie · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 The manufacturer credits the S package with anticipating both future demand and how the machines will respond. A subscription gives customers access to model improvements. The company also describes connectivity through Smartbox PRO, monitoring and recommendations from SMARTLINK, service visits and software updates. Each of these elements can change the room’s energy use. [Atlas Copco on predictive features and service](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=53).
 
@@ -123,6 +128,20 @@ A press drawing 250 kW at midday changes the outcome without touching the compre
 I would ask the buyer for the demand series from the factory’s incoming meter. A supplier with access only to the compressor room can know the start sequence perfectly and still have no way to tell which of the three amounts applies to its service. Early in the month, the highest demand in the remaining weeks is also unknown. I would keep the saving provisional until the bill closes and avoid multiplying it by the number of shifts.
 
 From the plant’s perspective, staggering starts uses an extra 100 kWh in all three versions of the night. With a constant positive emissions factor per purchased kWh, emissions associated with that electricity rise even in the version that saves €890. The [GHG Protocol value chain standard](https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613.pdf#page=111) distinguishes an emissions inventory from reductions calculated against an alternative and calls for separate disclosure of avoided emissions. That distinction matters when we return to the manufacturer’s figures.
+
+## The peak that can change the bill
+
+Atlas Copco estimates that Optimizer 4.0 (S) units sold in 2025 will enable about 1.04 million tonnes of CO₂ equivalent to be avoided over their lifetime. The [annual report, p. 53](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20260320-annual-report-2025-incl-sustainability-report-and-corporate-governance-report-copy-of-the-official-ESEF-format.pdf#page=53) assigns the estimate to the full solution and future use. It does not show how much a specific compressor room’s billed peak falls.
+
+{{ include_html("snippets/analisis-de-empresas/europa/atlas-copco/umbral-operativo.html", anim_shell="on") }}
+
+For a plant manager, control matters when it prevents simultaneous starts from coinciding with the interval that sets a power charge. The Optimizer coordinates compressors and prediction may anticipate demand, but the bill depends on the tariff and measured profile. Separate controller effects from production, pressure, leaks, manual sequencing and weather. A lower kW peak alone does not prove net savings if it requires backup rental or reduces useful pressure.
+
+The chart uses a hypothetical room with a 500 kW baseline peak in the billed interval. A 5% reduction leaves 475 kW. 10% leaves 450 kW. 15% leaves 425 kW. These are not Atlas Copco results and do not convert directly into euros. The renewal decision should depend on whether the reduction appears on the meter in comparable periods and is worth more than service fees and operational effects.
+
+The test needs interval meter demand, delivered pressure and flow, each compressor’s states and starts, alarms, energy use and production changes. Compare equivalent weeks and log manual interventions. A lower-production shift could reduce the peak without any contribution from the algorithm. Also calculate the power charge using the actual tariff, total energy and backup-air costs.
+
+The operational limit is protecting pressure and continuity. If delaying a start leaves a line short of flow, a lower peak does not offset the interruption. Define a pressure threshold, minimum reserve and human override rule before predictive control is enabled. Report both peak kW and episodes below the minimum. The corporate report provides an aggregate lifetime CO₂e estimate, not a demand curve, period or bill comparison. Matched peak, production and cost data could change the thesis. The aggregate figure does not establish local savings.
 
 ## A million tonnes and the missing timeline
 
