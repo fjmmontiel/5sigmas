@@ -4,7 +4,7 @@ seo_title: MUFG · The staple that has to go before AI can get to work
 description: MUFG needed to retrieve seal records from over 300 million pages. How to check whether a search leads to the right account.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -121,6 +121,24 @@ At the assumed cost the month needs two thousand avoided physical lookups to bre
 Suppose preparing a box again costs 90,000 yen and saves forty monthly lookups at 750 each. Stable demand would repay the outlay in three months. If half the accounts stop using seals the following month and requests also halve, the first two months together would contribute 45,000 yen. A further three months at the reduced rate would be needed.
 
 A branch with many urgent lookups deserves separate treatment. If locating paper means asking the customer to return another day, 750 yen captures only part of the cost. I would ask how many tasks staff complete on the first visit and check whether freed slots are used to serve other people.
+
+## A search result still needs the right record
+
+MUFG Innovation Partners describes a chain ending in search: Ripcord scans forms, extracts characters, classifies data and stores it for retrieval. The firm says the archive contains more than 300 million pages and that machines at Nagoya were operational in March 2024. [The corporate account explains the document workflow](https://www.ip.mufg.jp/en/insights/20240226/), but publishes no retrieval accuracy or count of files that require opening the original.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mufg/umbral-operativo.html", anim_shell="on") }}
+
+Digitising a page and locating the correct record are different outcomes. A query may return a form with a similar name or a document tied to another account. Correct OCR of a character string does not guarantee that the system interpreted the field, linked the account holder or identified which office should handle the request. The risk grows when legacy formats differ across merged banks.
+
+The hypothetical exercise compares one hundred archive queries. The first bar counts queries that return a candidate result and the second those an employee confirms as the right record for the client and request. If there are thirty candidates and twenty-four are confirmed, six results need another search or review. With twenty candidates and eighteen confirmed, two remain unresolved. These figures are not MUFG measurements and do not describe the digitised pages.
+
+The operational decision is whether the index can support an answer or the original must be opened and ownership checked before advising the client. An ambiguous form should remain pending, not become proof of identity. If the same document is associated with more than one account, the operator needs the request context and the control required for that account. The archive helps find evidence; it does not authorise a financial transaction.
+
+To measure index value, sample queries by form age and format. Record candidate results, correct match, duplicates, no-result searches, physical openings and minutes to an accepted record. The denominator must include all eligible queries, including those the index cannot resolve. Authorised reviewers compare the returned document with an account reference prepared under existing controls. Separate errors in OCR, field classification and holder matching.
+
+The number of stored pages measures volume, not success. A deployment may speed up the average search and still generate exceptions that take longer to resolve. Comparing only found results omits failed queries and extra checks. Expansion should depend on the share of queries with the correct record and net time reduction, without more ownership errors. A search improvement that leaves the same number of manual reviews may simply move the work.
+
+The corporate source confirms workflow automation and archive scale, not index accuracy. Before reducing paper access, MUFG would need audited match rates, no-result searches and corrections by form type. Pages that do not meet the threshold should stay on the manual route until the reference is reliable.
 
 ## The folder with two holders
 

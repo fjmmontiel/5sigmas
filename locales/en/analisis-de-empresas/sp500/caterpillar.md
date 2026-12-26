@@ -5,7 +5,7 @@ description: Validate operating data for reuse · Prepare factory forecasts and 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -40,6 +40,20 @@ In November 2025 Caterpillar described a move from isolated applications to modu
 A record may contain a valid identifier and an incorrect date. A check for invalid formats can pass it even when it is unsuitable for forecasting. Evaluation needs to test usefulness for the data consumer. An owner can define integrity rules, compare samples with original sources and record exceptions requiring review. Different consumers may need different levels of freshness and completeness.
 
 Correction has its own costs. A flag may be resolved by checking a source datum or requesting information from a dealer. An incorrect automatic correction may propagate to other services. The owner needs provenance, version history and a way to reverse changes. The source describes Caterpillar’s focus on quality and reuse, without publishing error rates by record type. A validation result should distinguish a confirmed error from a record that could not be checked.
+
+## A recommendation starts with the right machine identity
+
+Caterpillar describes Helios as a platform linking product, dealer and customer data to enable services and predictive maintenance. Its [digital data journey](https://www.caterpillar.com/en/news/caterpillarNews/2025/digital-data-journey.html) also explains data validation and a generative maintenance-recommendation engine launched in 2024. The company reports no count of corrected records or alerts that led to useful maintenance. A recommendation first depends on serial, dealer and customer matching the right asset.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/umbral-operativo.html", anim_shell="on") }}
+
+A machine signal is not enough if its service history belongs to another unit. Helios must associate the serial identifier with a dealer record, maintenance date and responsible customer. The system validates format, currency and provenance. When a link is missing, the data remain pending and are not reused to recommend an intervention. A technician or data steward checks the source and corrects the relationship. Only then can it reach the recommendation engine, where a person assesses whether an alert merits a visit.
+
+The chart is hypothetical and counts correctly linked records against pending records within 100 reviewed cases. It does not reuse the article’s cost-per-correction example. With a valid source, most records can support a recommendation while a small number are corrected. An inconsistent date requires checking dealer history before an alert is generated. If the customer link is missing, leave the case inactive and request identification. These are not Helios rates; they make visible the control that precedes a maintenance decision.
+
+To evaluate the real system, Caterpillar needs records received, confirmed matches, exceptions, corrections, alerts issued, alerts verified and work orders completed. Periods, units and acceptance rules should be reported. Millions of records show scale, not matching quality. A recommendation sent does not prove that the dealer accepted it, the machine needed service or a breakdown was avoided. Cost includes cleaning, integration, review and visits that turn out unnecessary.
+
+A recommendation should be blocked when a series conflicts or identity is ambiguous. If the link is confirmed, the technician checks the signal against inspection and schedule. Otherwise, the record stays quarantined for correction. Evidence that could change the thesis is a series connecting validated matches, confirmed alerts, completed maintenance and later outcomes against the previous process. Helios can enable a route; operational impact depends on that full chain.
 
 ## Missing hours at shift change
 

@@ -4,7 +4,7 @@ seo_title: SMBC · The footnote that can change a bank’s answer
 description: SMBC shows the original page beside its AI answers. What can branch staff verify when searching 1.3 million internal files?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,6 +55,24 @@ I would ask for two service commitments. One runs from issuing a circular until 
 The [2024 report](https://www.smfg.co.jp/english/gr2024/pdf/2408_ird_e00.pdf#page=70) already described a dedicated environment for SMBC-GAI and placed responsibility for judging answer accuracy on staff. Putting the source on screen changes the cost of meeting that responsibility. Employees can open the right document without leaving the case, provided the relevant part is readable and the right version available.
 
 I would measure the improvement when a new instruction goes out. On day one I would log questions reaching branches and the time the procedure owner takes to answer them. I would repeat the measurement a week and a month later. If most questions arrive in the first few hours, cutting publication time may be worth more than speeding up retrieval of older documents.
+
+## An answer needs a valid source
+
+SMBC-GAI added RAG search across about 1.3 million internal files the bank considered accessible to all employees. [SMFG’s technical interview](https://www.smfg.co.jp/english/dx_link/article/0226.html) explains that preparing documents and permissions was central to the work. The common corpus is not open access to department-restricted information.
+
+{{ include_html("snippets/analisis-de-empresas/apac/smbc-group/umbral-operativo.html", anim_shell="on") }}
+
+A question about a rule requires finding the current version and citing the passage that governs the case. The system retrieves relevant documents and drafts a summary, but the employee must verify the source and their access scope. An answer without a citation or based on a superseded circular cannot support a transaction decision.
+
+The example simulates one hundred enquiries and compares retrieved sources with those the employee validates as relevant and current. In the first option, 90 references are checked and 10 remain pending. In the second, 70 are validated and the enquiry needs further search. In the third, 40 are validated: the issue should not be closed with an automatic answer. These are not SMBC-GAI results.
+
+Useful accuracy requires an answer backed by the correct version, correct permissions and a citation leading to the exact text. Also measure no-result queries, obsolete documents, denied access, corrections and repeat searches. The file-count measures index coverage, not the share of correct answers.
+
+An economic test would record minutes before and after per resolved search, repeat enquiries and validation time. SMFG’s cited questionnaire, which estimated about eight hours a month of potential improvement in head-office departments, gives no sample size or method. That result should not be transferred to all staff or use cases.
+
+At 90 valid references per hundred enquiries, self-service can continue with sample audits. At 70, investigate index or rule-update failures. At 40, stop automatic closure and require specialist-assisted search. A missing citation or insufficient permission triggers handoff regardless of model score.
+
+The interview confirms the reported corpus and controls, not global accuracy or verified savings. Value requires less time to a correct answer without more unauthorised access, rule errors or later clarification. Measuring validated sources per enquiry, rather than files loaded, better connects preparation investment to a safe banking decision.
 
 ## Preparing the archive before anyone asks
 

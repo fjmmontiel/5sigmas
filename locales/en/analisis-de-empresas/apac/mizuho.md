@@ -4,7 +4,7 @@ seo_title: Mizuho · From faster minutes to a bank’s AI budget
 description: Mizuho plans 50 to 100 billion yen in AI investment over three years. How can a branch check the time saved on meeting minutes?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -91,6 +91,22 @@ There is an earlier version against which to compare cost. [Mizuho dates the lau
 [Morgan Stanley’s Debrief workflow](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) offers an external reference. With customer consent the tool takes notes, identifies tasks, generates an email the adviser may edit and send at their discretion and saves a note in Salesforce. The workflow distinguishes three destinations for the same conversation. Each changes who can spot an error and how it can be fixed.
 
 I would test what happens if the adviser corrects the draft email but leaves a task assigning a call to finalise the loan. The customer gets a cautious message and the next day another employee calls to close the deal. Reviewing only the email would mark a process as correct while it could still create an unjustified expectation.
+
+## Minutes save time when commitments stay intact
+
+Mizuho lists an AI tool for meeting records and minutes among its in-house solutions. Its 2026 integrated report attributes a 70% or greater reduction in minutes-preparation time and more than four hours freed per employee per month to its AI tools, without publishing the sample or correction cost. [The report describes the result and its scope](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53).
+
+{{ include_html("snippets/analisis-de-empresas/apac/mizuho/umbral-operativo.html", anim_shell="on") }}
+
+Saving minutes when drafting does not prove that the meeting left a correct operational record. A mis-transcribed date, owner or condition can turn a possibility into a promise and later require a correction with a client or another team. Generated text must preserve the difference between a decision, a pending proposal and a task someone accepted.
+
+The chart is a hypothetical exercise about commitments requiring follow-up. In each case, the first bar counts actions detected in a draft and the second those with an owner and deadline confirmed by a participant. Ten detected actions and seven confirmed leave three to clarify. If eight appear and seven are checked, one remains open. Six detected and six confirmed allow the minutes to circulate with fewer reservations. These are not Mizuho measurements.
+
+The circulation rule should depend on confirmation, not fluent prose. Minutes with an inferred owner can assign work to someone who did not accept it. An approximate date can become an overdue commitment. The system should label ownerless tasks, flag expressions of uncertainty and link each decision to its source passage in the conversation. When text confuses a proposal with an agreement, the organiser should correct it before sharing.
+
+A useful evaluation samples meetings by function, format and complexity, and compares drafts with a reference agreed by attendees. For each set of minutes, record preparation time, correction minutes, omitted commitments, wrong owners, altered dates and later changes. The denominator should be comparable meetings, and the outcome should count verifiable commitments, not just generated documents. A reduction in gross time can disappear if extra minutes are later spent repairing errors or reconstructing what was agreed.
+
+The quality gate can be simple: distribute confirmed decisions automatically and keep tasks without an owner, deadline or sufficient evidence marked as pending. Economic value includes net time recovered after corrections and follow-up. Mizuho publishes a favourable time result but none of these accuracy rates. The next investment stage should require a test showing less total work without more misattributed commitments. Until then, automated minutes are a draft for review, not a record that authorises execution on its own.
 
 ## From forty minutes to an available appointment
 

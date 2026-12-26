@@ -4,7 +4,7 @@ seo_title: State Bank of India · El pago que sigue pendiente
 description: El asistente de State Bank of India atiende a empresas a cualquier hora. ¿Cómo distinguir una consulta cerrada de un pago resuelto?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -72,6 +72,24 @@ El [manual de inicio de transferencias](https://yonobusiness.sbi.bank.in/ybdocs/
 Daría al equipo de pruebas copias ficticias con la misma referencia parcial y pediría reconstruir lo ocurrido sin ordenar los archivos por nombre. Una descarga tardía de una pantalla antigua puede tener una hora de creación posterior a la del rechazo. Por eso comprobaría la fecha del hecho en el registro del banco antes de utilizar el documento más reciente de la carpeta.
 
 El texto que enviaría al proveedor sería breve. En el caso pendiente indicaría que la empresa ha preparado el pago y tiene que completar la autorización. Ante un rechazo, el siguiente paso corresponde a la tesorería que debe revisar el motivo. Si la orden se procesó y falta constancia del abono, incluiría la referencia necesaria para localizarla y la hora a la que se comprobó.
+
+## Del comprobante a la conciliación
+
+El manual oficial de YONO Business permite al autorizador descargar el estado de una transacción después de actuar sobre ella. [La guía de SBI, página 12](https://yonobusiness.sbi.bank.in/ybdocs/3.7%20UM_Authorize_Transactons%20%28Authorier_Approver%29%20.pdf#page=12) muestra datos y estado del trámite. Una orden enviada o aprobada no equivale necesariamente a pago conciliado en la cuenta beneficiaria.
+
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/umbral-operativo.html", anim_shell="on") }}
+
+Un tesorero prepara una transferencia y otro usuario la autoriza según la configuración de la empresa. El comprobante registra la referencia, importe y estado en el portal. Después, una instrucción puede quedar pendiente, aprobarse, rechazarse o enviarse al banco. La conciliación final necesita un identificador de liquidación o movimiento bancario, no solo el PDF descargado.
+
+El escenario hipotético sigue cien órdenes. En el primer estado, 90 se autorizan y 70 aparecen liquidadas en conciliación; veinte siguen pendientes. En el segundo, 80 se autorizan y 76 se concilian. En el tercero, 60 se autorizan y 60 se concilian. Las diferencias deciden si tesorería espera, investiga o verifica con el banco. No son tasas de SBI.
+
+El documento descargable es evidencia del estado mostrado por YONO, útil para control interno y conversación con soporte. Debe conservar la referencia, fecha, cuenta de origen, beneficiario, importe y estado. Para pagos a otra entidad, tesorería coteja referencia bancaria, débito y crédito recibido, porque el estado de la interfaz puede preceder a la liquidación.
+
+Una conciliación de lote separaría órdenes creadas, enviadas al autorizador, aprobadas, procesadas, rechazadas y acreditadas. Cada paso tiene dueño y reloj. Para medir coste se incluirían aprobadores, correcciones de datos, seguimiento manual y pagos duplicados o vencidos. La tasa de aprobación no demuestra que proveedores recibieran fondos a tiempo.
+
+En el primer caso, 70 de 100 están conciliadas y 20 autorizadas aún no; tesorería investiga las pendientes antes de cerrar. En el segundo, solo cuatro órdenes autorizadas carecen de conciliación, así que revisa excepciones concretas. En el tercero, todas las autorizadas están conciliadas, aunque cuarenta no fueron autorizadas. Cierre del pago y autorización son denominadores distintos.
+
+El manual confirma un flujo de autorización y un PDF de estado, no liquidación final. Un control económico fiable enlazaría referencia del portal y movimiento bancario por importe y fecha, con tasa de conciliación y tiempo hasta crédito. Así se evita valorar como pago realizado una orden auténtica que todavía espera otra firma o procesamiento de red.
 
 ## Cada red deja una pista distinta
 

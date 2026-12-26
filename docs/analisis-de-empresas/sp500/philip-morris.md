@@ -4,7 +4,7 @@ seo_title: Philip Morris International · Cómo aplica la IA
 description: Coordinar máquinas en una línea de producción · Formar a empleados en el uso de IA
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: philip-morris-video.mp4
@@ -107,6 +107,20 @@ El aprendizaje aplicado depende también de oportunidades reales para utilizarlo
 Para una cohorte, el criterio práctico puede fijarse antes del curso y aplicarse de igual forma al comparador. La evaluación debe observar errores y necesidad de asistencia además del tiempo. Si la persona termina antes y necesita más apoyo en el puesto, parte del ahorro inicial desaparece. La ventana posterior debe ser suficiente para observar tareas comparables.
 
 El responsable puede definir una muestra de trabajo evaluada con criterios comunes y sin conocer el curso utilizado. El tiempo hasta alcanzar ese nivel ofrece una base económica junto con el coste de revisión.
+
+## Una idea registrada aún no es un piloto
+
+PMI informa que más de 3.500 empleados habían participado en AI Ready y que hasta diciembre de 2024 se reportaron 250 ideas potenciales de uso de IA. La [descripción de PMI](https://www.pmi.com/sustainability/case-studies-and-market-stories/the-state-of-ai-at-pmi) presenta un itinerario de formación y una cartera de propuestas, pero no dice cuántas ideas se convirtieron en pilotos o despliegues. Contar participantes, propuestas, pilotos y resultados requiere cuatro denominadores distintos. El paso que cambia la decisión es seleccionar una idea que tenga responsable, evidencia y criterio de éxito.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/umbral-operativo.html", anim_shell="on") }}
+
+La formación puede ayudar a que equipos reconozcan oportunidades, pero una idea útil empieza con un problema concreto y un usuario responsable. El equipo define qué proceso cambiaría, qué datos necesita, quién puede aprobarlos y qué riesgo debe controlarse. Un comité puede rechazar una idea que no tenga fuente fiable, dueño operativo o resultado medible. Si la idea supera el filtro, se prueba con una población acotada y se revisa antes de ampliar. El proceso protege el tiempo de quienes proponen y evita convertir una cifra de ideas en promesa de valor.
+
+El gráfico es hipotético y muestra cómo 250 propuestas potenciales podrían reducirse a pilotos autorizados bajo tres filtros. Las 250 ideas se atribuyen a PMI; los pilotos del ejemplo no son resultados publicados. Un filtro estricto selecciona 12 pruebas con dueño y fuente ya definidos. Un punto intermedio autoriza 30 cuando el beneficio y el control son observables. Un filtro amplio abre 60 pruebas, pero requiere capacidad adicional para supervisar y cerrar resultados. La decisión no es maximizar pilotos: es financiar los que pueden responder una pregunta y detenerlos si no cumplen su criterio.
+
+La evidencia pública no ofrece empleados elegibles, finalización del itinerario, ideas con responsable, pilotos iniciados, adopción o resultados. Para medir transferencia hacen falta cohortes comparables, fechas, casos de uso, decisiones de revisión, usuarios activos y resultados antes/después. Una propuesta puede ser valiosa y no implantarse; un piloto puede terminar sin escalar; un despliegue puede no producir ahorro. Cada etapa necesita su propio denominador y estado.
+
+El criterio de avance debe fijarse antes de iniciar la prueba: una tarea observada, un responsable, permisos, coste y umbral de éxito. Si la evidencia o la calidad de datos no alcanza el umbral, se corrige o se cierra el caso. Si pasa, medir adopción sostenida y efecto con comparador. La tesis cambiaría con una serie que conectara formación completada, ideas validadas, pilotos y resultados verificables. Las 250 propuestas demuestran actividad de ideación, no capacidad adquirida ni impacto económico.
 
 ## El primer cambio de formato sin ayuda
 

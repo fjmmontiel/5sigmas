@@ -5,7 +5,7 @@ description: Coordinating machines on a production line · Training employees to
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -90,6 +90,20 @@ Applied learning also depends on opportunities to use it. Someone may pass an as
 For a cohort, a practical criterion can be set before the course and applied equally to the comparator. Observe errors and need for help alongside time. If someone finishes earlier and needs more support at work, some initial savings disappear. Follow-up should be long enough to observe comparable tasks.
 
 A training owner can define a work sample and have reviewers score it without knowing which course the participant used. The exercise should cover the same practical objective for both cohorts. Reviewers need common criteria and a route to resolve disagreements. Time to reach that standard is a more useful economic input than the nominal length of the learning content.
+
+## A recorded idea is not yet a pilot
+
+PMI reports that more than 3,500 employees had participated in AI Ready and that 250 potential AI use ideas had been reported by December 2024. The [PMI account](https://www.pmi.com/sustainability/case-studies-and-market-stories/the-state-of-ai-at-pmi) describes a training pathway and an idea portfolio but does not say how many ideas became pilots or deployments. Participants, proposals, pilots and outcomes need four different denominators. The decision-changing step is selecting an idea with an owner, evidence and a success criterion.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/philip-morris/umbral-operativo.html", anim_shell="on") }}
+
+Training can help teams recognize opportunities, but a useful idea starts with a specific problem and an accountable user. The team defines which process would change, what data it needs, who may approve them and what risk must be controlled. A committee may reject an idea without a reliable source, operating owner or measurable result. If it passes, test it with a limited population and review before expansion. The process protects proposers’ time and avoids turning an idea count into a promise of value.
+
+The chart is hypothetical and shows how 250 potential proposals could narrow to authorized pilots under three filters. The 250 ideas are attributed to PMI; pilot counts in this example are not published results. A strict filter selects 12 tests with an owner and source already identified. A middle threshold authorizes 30 where benefit and control are observable. A broad filter opens 60 tests but requires more capacity to monitor and close outcomes. The goal is not to maximize pilots: fund those that can answer a question and stop them if they fail their criterion.
+
+Public evidence gives no eligible employee count, course completion, ideas with owners, pilots started, adoption or outcomes. Measuring transfer needs comparable cohorts, dates, use cases, review decisions, active users and before/after results. A proposal can be valuable and never deployed; a pilot can end without scale; a deployment may yield no savings. Each stage needs its own denominator and status.
+
+The advancement criterion should be set before a test begins: an observed task, an owner, permissions, cost and a success threshold. If evidence or data quality misses the threshold, fix or close the case. If it passes, measure sustained adoption and effect against a comparator. Evidence that could change the thesis is a series connecting completed training, validated ideas, pilots and verifiable outcomes. The 250 proposals show ideation activity, not acquired competence or economic impact.
 
 ## The first unassisted changeover
 

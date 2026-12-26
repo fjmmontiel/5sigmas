@@ -4,7 +4,7 @@ seo_title: SMBC · La nota al pie que puede cambiar la respuesta del banco
 description: SMBC muestra la página original junto a la respuesta de su IA. Qué puede comprobar una sucursal entre 1,3 millones de archivos.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -72,6 +72,24 @@ En el contrato de soporte pediría dos plazos distintos. Uno va desde publicar u
 El [informe de 2024](https://www.smfg.co.jp/english/gr2024/pdf/2408_ird_e00.pdf#page=70) ya describía un entorno dedicado para SMBC-GAI y atribuía a los empleados la tarea de juzgar la exactitud de las respuestas. Cuando se incorpora el original a la pantalla cambia el coste de cumplir esa responsabilidad. El empleado puede abrir el documento correcto sin abandonar el caso, siempre que la parte relevante sea legible y tenga a mano la versión adecuada.
 
 Mediría esa mejora al publicar una instrucción nueva. El primer día registraría las dudas que llegan a la oficina y el tiempo que tarda el dueño del procedimiento en resolverlas. Repetiría la medición después de una semana y de un mes. Si la mayoría de las consultas aparece durante las primeras horas, reducir el tiempo de publicación puede valer más que acelerar la recuperación de documentos de años anteriores.
+
+## Una respuesta necesita una fuente válida
+
+SMBC-GAI añadió búsqueda RAG sobre unos 1,3 millones de archivos internos que el banco consideró autorizados para toda la plantilla. [La entrevista técnica de SMFG](https://www.smfg.co.jp/english/dx_link/article/0226.html) explica que preparar documentos y permisos fue parte central del trabajo. El corpus común no equivale a acceso abierto a información departamental restringida.
+
+{{ include_html("snippets/analisis-de-empresas/apac/smbc-group/umbral-operativo.html", anim_shell="on") }}
+
+Una pregunta sobre una norma requiere encontrar la versión vigente y citar el pasaje que gobierna el caso. El sistema recupera documentos pertinentes y redacta una síntesis, pero la persona debe verificar la fuente y el alcance de su autorización. Un resultado sin cita o basado en una circular reemplazada no puede servir para decidir una transacción.
+
+El ejemplo simula cien consultas y compara fuentes recuperadas con las que el empleado valida como pertinentes y vigentes. En la primera opción, 90 referencias se comprueban y 10 quedan pendientes. En la segunda, 70 se validan y la consulta necesita una búsqueda adicional. En la tercera, 40 se validan: no se debería cerrar el asunto con una respuesta automática. No son resultados de SMBC-GAI.
+
+La exactitud útil requiere una respuesta respaldada por la versión correcta, permisos correctos y una cita que lleve al texto exacto. También se deben medir consultas sin resultado, documentos obsoletos, accesos denegados, correcciones y reconsultas. La cifra de archivos incorporados mide cobertura del índice, no proporción de respuestas correctas.
+
+Un ensayo económico registraría minutos antes y después por búsqueda resuelta, número de consultas repetidas y tiempo de validación. El cuestionario citado por SMFG, con mejora estimada de unas ocho horas al mes en departamentos centrales, no detalla tamaño ni método. No se debe trasladar ese resultado de prueba a todos los empleados o usos.
+
+Con 90 referencias válidas por cien consultas, se puede mantener autoservicio y auditar una muestra. Con 70, se investiga por qué falla el índice o la actualización de normas. Con 40, se detiene el cierre automático y se pide búsqueda asistida por especialista. Una cita no visible o un permiso insuficiente activa derivación independientemente de la puntuación del modelo.
+
+La entrevista confirma corpus y controles declarados, no precisión ni ahorro verificado global. El valor requiere menos tiempo hasta una respuesta correcta, sin aumentar accesos indebidos, errores de norma o aclaraciones posteriores. Medir fuentes validadas por consulta, y no archivos cargados, conecta mejor inversión de preparación con una decisión bancaria segura.
 
 ## Preparar el archivo antes de preguntar
 

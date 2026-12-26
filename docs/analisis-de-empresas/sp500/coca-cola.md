@@ -4,7 +4,7 @@ seo_title: The Coca-Cola Company · Cómo aplica la IA
 description: Sugerir qué productos pedir para un comercio · Preparar evidencia para el diseño de bebidas
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: coca-cola-video.mp4
@@ -81,6 +81,20 @@ El indicador de ventas puede calcularse en valor o en unidades. Cada medida resp
 El periodo de prueba de 2025 y la estimación interna referida a 2025 en la presentación posterior requieren una lectura separada. Una cifra de crecimiento mensual puede partir de una base diferente de otra medida de aumento. Sin detalles metodológicos no hay una serie homogénea que permita inferir aceleración o deterioro. El lector puede conservar ambas referencias con sus poblaciones y fechas.
 
 La aceptación de una propuesta puede medirse como proporción de mensajes enviados o de comercios que los reciben. Un comercio con muchos mensajes pesa más en la primera medida. Para estudiar adopción, conviene presentar ambos denominadores y distinguir aceptación parcial de pedido completo. El resultado comercial necesita además verificar entrega y venta posterior.
+
+## El comercio conserva la última palabra sobre las cajas
+
+En su llamada de resultados del segundo trimestre de 2024, Coca-Cola describió un piloto de mensajes con artículos sugeridos según pedidos anteriores y datos de mercado. La [transcripción corporativa](https://investors.coca-colacompany.com/_assets/_42da1516bdb1974f6a4a3253eaf91768/cocacolacompany/db/880/10240/webcast_transcript/CORRECTED_TRANSCRIPT_The_Coca-Cola_Co.%28KO-US%29%2C_Q2_2024_Earnings_Call%2C_23-July-2024_8_30_AM_ET.pdf#page=6) indica que los minoristas que recibieron mensajes tenían más de 30 % de probabilidad relativa de comprar los SKU sugeridos. No publica denominador ni diseño causal. Una sugerencia no es un pedido confirmado: el comercio puede reducir, aumentar o quitar unidades.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/umbral-operativo.html", anim_shell="on") }}
+
+La propuesta se prepara con historial de compra, señales de mercado y disponibilidad del embotellador. El minorista revisa productos, cantidades y calendario antes de confirmar. Una promoción local puede justificar más cajas, mientras una nevera llena o una fecha de caducidad próxima puede llevar a reducirlas. La persona responsable conoce restricciones que quizá no estén en el sistema. Por eso el pedido enviado debe conservar la cantidad sugerida, la cantidad final y quién hizo el cambio. El distribuidor prepara el suministro a partir de esa última versión.
+
+El gráfico es hipotético y compara cajas sugeridas y confirmadas en un pedido. No muestra la adopción real ni transforma el “30 % más probable” en una tasa de compra. Con demanda normal, el comercio puede confirmar la cantidad propuesta. Ante un evento local, aumenta unidades de un producto y elimina otra referencia. Si el espacio de frío es limitado, reduce el volumen total y conserva solo las prioridades. Las barras tienen la misma unidad y el resultado sigue la decisión del minorista, no la recomendación inicial.
+
+Para evaluar el piloto se necesitan tiendas elegibles, mensajes recibidos, pedidos realizados, SKU recomendados comprados, cantidades, devoluciones y margen incremental, por periodo y grupo comparable. La transcripción no facilita esos denominadores ni cómo se seleccionaron minoristas. El comunicado Q1 2024 de la compañía reporta capacidades de pedido sugerido que habían beneficiado a más de tres millones de puntos de venta en Latinoamérica; esa cifra describe alcance de capacidad, no la prueba específica de mensajes ni su conversión.
+
+La decisión de producto debería dejar claro que el comercio puede modificar la propuesta y debe confirmar el pedido. Si el inventario del embotellador está desactualizado, se valida la disponibilidad antes de enviar. Si se recomienda una cantidad incompatible con la tienda, se corrige y se registra el motivo. La tesis cambiaría con una prueba por tienda que compare cantidades y ventas incrementales con controles de temporada, promoción, reposición y devoluciones. El sistema puede ayudar a preparar el pedido; el valor se verifica en lo que el minorista acepta y el consumidor compra.
 
 ## Del comercio al embotellador
 

@@ -4,7 +4,7 @@ seo_title: Ping An · Which part of a claim takes one minute?
 description: Ping An settled 59% of life claims through its fast service in 2025. Which part of the process does the insurer’s one-minute claim cover?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -77,6 +77,24 @@ The share was again 59% in the [first quarter of 2026](https://group.pingan.com/
 With that track record I would change the growth question. In a hundred cases with 59 fast claims, ten simple files might leave that route while ten previously requiring multiple calls join it. The share would be identical. If the ten complex cases avoid requests for an extra report, the service would have changed substantially for the families involved.
 
 I would ask for four counts by benefit. How many cases qualified for the fast route, how many entered it, how many were settled there and how many reopened in the following thirty days? The first transition measures access to the option. The last tells us whether fast closure left work undone.
+
+## What the quick route establishes
+
+Ping An says 59% of life claims were settled through 111 Quick Claims in 2025 and describes a one-minute claim review. [The annual report, page 39](https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-report.pdf#page=39) does not publish total time from notice to payment. The one-minute review should not be read as the duration of the entire claim.
+
+{{ include_html("snippets/analisis-de-empresas/apac/ping-an/umbral-operativo.html", anim_shell="on") }}
+
+The process begins when a family reports a claim and supplies documents. The quick route allows a short statement, easy upload and assisted review. The case may still need identity, beneficiary and coverage checks or resolution of inconsistent documents. Payment is confirmed only when settlement and transfer are recorded; a quick review does not remove those steps.
+
+The chart normalises one hundred claims. The green bar represents those settled through 111 Quick Claims: 59, the share Ping An reported for 2025. The other 41 are settled through other routes in this illustration. The 70 and 80 states are teaching scenarios, not announced targets or results. The visual does not assign payment time to the route.
+
+To evaluate the service, measure median and percentile time from first notice to available funds, separating document wait, review, approval and transfer. Report eligible and excluded cases, discrepancies and returned payments. The one-minute denominator should clarify whether its clock starts when the file is complete or at first notice.
+
+Full cost per claim would include claims staff, assisted review, external data checks, fraud, transfers and corrections. A route receiving simpler cases can appear faster without accelerating any individual case. Compare claims of similar coverage and complexity rather than using the average of all routes as a counterfactual.
+
+With 59 of every 100 settled via the quick route, the decision is to retain the flow and request its end-to-end clock. If the share rose to 70 in this example, the company would need to check that errors and repeat contact did not rise. At 80, expand only if cost per correct settlement also falls. Those future states are hypothetical.
+
+The corporate data establish route use in 2025 and an announced one-minute review. They do not show that 59% were paid within that time. Economic value requires timely payment, correction rates and cost per correct claim. The gap between review and settlement changes which capacity can be saved.
 
 ## The wait that moves to the rest of the queue
 

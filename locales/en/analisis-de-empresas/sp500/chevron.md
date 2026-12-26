@@ -5,7 +5,7 @@ description: Forecast production for well planning · Gather evidence to evaluat
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -56,6 +56,20 @@ A useful comparison can reserve complete projects for later evaluation. This exp
 A retrospective comparison requires dates showing when each item of data became known. Including information that arrived after the decision can artificially improve apparent accuracy. The evaluation team can prepare a set of closed files and reconstruct what was available at each date. Later observations then serve to assess the outcome using a rule agreed in advance.
 
 The horizon matters as much as the error measure. A forecast may be accurate in the first period and diverge in later ones. For a decision about investment sequencing, errors in different years have different consequences. The committee can request results by horizon and an explanation of the assumptions used to value each alternative. This preserves the link between the indicator and the decision.
+
+## More scenarios help only if engineers can choose
+
+Chevron describes APOLO as a machine-learning platform for evaluating well performance and says engineers can review development scenarios in minutes rather than weeks. Its [planning account](https://www.chevron.com/newsroom/2026/q4/from-planning-to-production-decisions-that-shape-a-wells-journey) defines no comparable sample or timing. APOLO prepares forecasts. ApEX, covered separately, retrieves documents. Their time savings should not be added as one intervention. The question here is how many development options survive engineering review.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/chevron/umbral-operativo.html", anim_shell="on") }}
+
+Forecasting starts with reservoir data and assumptions about design, nearby wells and drilling conditions. APOLO analyzes signals and prepares options for engineers to compare. The team checks whether each alternative fits capital, equipment and risk constraints, then selects where and how to develop the well. An option the model presents but the team cannot execute is not decision capacity. Engineering retains approval and should record assumptions, version and reason for rejection.
+
+The chart is hypothetical and compares generated scenarios with those passing engineering review. It does not measure APOLO speed, use Chevron figures or include ApEX. If 12 scenarios yield three feasible plans, the team can choose from a manageable set. If 24 yield five, extra exploration may provide useful alternatives. If 36 yield only four, complexity grows without expanding approvable options; refine the set before taking it to the field.
+
+To validate the timing claim, Chevron would need to compare the same wells and criteria, define when preparation starts and ends, and report median and distribution including human review. It should also record approved forecasts, later changes, forecast-versus-actual production, compute cost and engineering hours. “Weeks to minutes” does not say whether it refers to scenario generation, preparing a file or completing a decision. It does not prove that the selected alternative performs better.
+
+Expansion depends on quality, feasibility and total engineering time. If incomplete inputs create many infeasible options, improve the data before increasing volume. If the team selects varied options that pass review and shortens the full cycle, the mechanism gains value. Evidence that could change the conclusion is a well-level test documenting timing, approved options and forecast error against the previous method. Faster document retrieval through ApEX should be evaluated separately.
 
 ## What the evidence supports
 

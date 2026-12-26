@@ -4,7 +4,7 @@ seo_title: Ping An · ¿Qué parte del siniestro dura un minuto?
 description: Ping An liquidó el 59 % de sus siniestros de vida por la vía rápida en 2025. Qué parte del proceso mide el minuto que anuncia la aseguradora.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -94,6 +94,24 @@ La proporción volvió a ser del 59 % en el [primer trimestre de 2026](https://g
 Con ese historial cambiaría la pregunta de crecimiento. En cien casos con 59 rápidos, diez expedientes sencillos pueden salir de esa vía mientras entran diez que antes exigían varias llamadas. La proporción se mantendría idéntica. Si en esos diez casos complejos se evita pedir un informe adicional, el servicio habría cambiado de manera importante para las familias afectadas.
 
 Pediría una tabla por prestación con cuatro recuentos. Cuántos casos podían optar a la vía rápida, cuántos la iniciaron, cuántos se liquidaron en ella y cuántos volvieron a abrirse en los siguientes treinta días. El primer salto mide el acceso a la opción. El último permite saber si el cierre rápido dejó trabajo por hacer.
+
+## Qué demuestra la vía rápida
+
+Ping An dice que el 59 % de los siniestros de vida se liquidó mediante 111 Quick Claims en 2025 y describe una revisión en un minuto. [El informe anual, página 39](https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-report.pdf#page=39) no publica el tiempo completo desde aviso hasta pago. La revisión de un minuto no debe leerse como duración de todo el expediente.
+
+{{ include_html("snippets/analisis-de-empresas/apac/ping-an/umbral-operativo.html", anim_shell="on") }}
+
+El proceso empieza cuando una familia informa el siniestro y aporta documentos. La ruta rápida permite una declaración breve, carga sencilla y revisión asistida. Después puede hacer falta validar identidad, beneficiario, cobertura y documentos que no coinciden. El pago solo se confirma cuando la liquidación y transferencia quedan registradas; una revisión rápida no elimina esos pasos.
+
+El gráfico normaliza cien siniestros. La barra verde representa los que se liquidan por 111 Quick Claims: 59, como proporción comunicada por Ping An en 2025. Los otros 41 se liquidan por otras vías en esta ilustración. Los estados de 70 y 80 son escenarios didácticos, no objetivos anunciados ni resultados. La visual no atribuye duración de pago a la ruta.
+
+Para evaluar el servicio se mediría la mediana y percentiles desde primer aviso hasta fondos disponibles, separando tiempo esperando documentos, revisión, aprobación y transferencia. También habría que reportar casos elegibles, excluidos, discrepancias y pagos devueltos. El denominador de un minuto debe aclarar si empieza cuando el expediente está completo o al recibir el primer aviso.
+
+El coste completo por expediente sumaría personal de reclamaciones, revisión asistida, consultas a fuentes externas, fraude, transferencias y correcciones. Una vía que recibe los casos sencillos puede parecer más rápida aun sin acelerar ninguno. Conviene comparar reclamaciones equivalentes por cobertura y complejidad, no usar la media de todas las rutas como contrafactual.
+
+Con 59 de cada 100 liquidados por la vía rápida, la decisión es conservar el flujo y pedir su reloj integral. Si la participación subiera a 70 en el ejemplo, la compañía tendría que comprobar que no crecen errores y recontactos. A 80, ampliaría solo si el coste por liquidación correcta también baja. Esos estados futuros son hipotéticos.
+
+El dato corporativo acredita uso de la ruta en 2025 y una revisión anunciada de un minuto. No permite afirmar que el 59 % se pagó dentro de ese tiempo. Para sostener valor económico se necesitan pago puntual, tasa de corrección y coste por siniestro correcto. La diferencia entre revisión y liquidación cambia qué capacidad se puede ahorrar.
 
 ## La espera que se traslada al resto de la cola
 

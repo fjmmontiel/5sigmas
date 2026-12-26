@@ -5,7 +5,7 @@ description: Suggest what a retailer should order · Prepare evidence for bevera
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -64,6 +64,20 @@ Sales can be measured in value or units. Each measure responds differently when 
 The 2025 test and the internal estimate for 2025 in the later presentation require separate reading. Monthly growth may use a different starting point from another uplift measure. Without methodological details there is no consistent series from which to infer acceleration or deterioration. Readers can retain both references with their populations and dates.
 
 Acceptance can be measured as a share of messages sent or of shops receiving them. A shop receiving many messages carries more weight in the first measure. For adoption, show both denominators and distinguish partial acceptance from a full order. Commercial results also require checking delivery and subsequent sales.
+
+## The retailer has the final say on cases
+
+On its second-quarter 2024 earnings call, Coca-Cola described a pilot sending personalized messages with suggested items based on previous orders and market data. The [corporate transcript](https://investors.coca-colacompany.com/_assets/_42da1516bdb1974f6a4a3253eaf91768/cocacolacompany/db/880/10240/webcast_transcript/CORRECTED_TRANSCRIPT_The_Coca-Cola_Co.%28KO-US%29%2C_Q2_2024_Earnings_Call%2C_23-July-2024_8_30_AM_ET.pdf#page=6) says retailers receiving messages were more than 30% relatively more likely to buy recommended SKUs. It gives no denominator or causal design. A suggestion is not a confirmed order: the retailer can reduce, add or remove units.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/umbral-operativo.html", anim_shell="on") }}
+
+The proposal uses purchase history, market signals and bottler availability. The retailer reviews products, quantities and timing before confirming. A local promotion may justify more cases, while a full cooler or near expiry date may lead to fewer. The owner knows constraints that may not be in the system. The order sent downstream should therefore retain suggested quantity, final quantity and who changed it. The bottler prepares supply from that latest version.
+
+The chart is hypothetical and compares suggested and confirmed cases in an order. It does not show real adoption or turn “30% more likely” into a purchase rate. With normal demand, the retailer may confirm the suggestion. For a local event, they add units of one product and remove another item. If cooler space is limited, they reduce total volume and keep only priorities. Both bars share one unit and the outcome follows the retailer’s decision, not the initial recommendation.
+
+Evaluating the pilot needs eligible stores, messages received, orders placed, recommended SKUs bought, quantities, returns and incremental margin, by period and comparable group. The transcript gives none of those denominators or the retailer selection method. Coca-Cola’s Q1 2024 release reports suggested-order capabilities benefiting more than three million outlets in Latin America; that is capability reach, not the specific message pilot or its conversion.
+
+The product decision should make clear that the retailer can change the proposal and must confirm the order. If bottler inventory is stale, validate availability before sending. If a suggested quantity conflicts with store constraints, correct it and retain the reason. Evidence that could change the thesis is a store-level test comparing quantities and incremental sales while controlling for season, promotion, replenishment and returns. The system can help prepare an order; value is verified in what the retailer accepts and consumers buy.
 
 ## From shop to bottler
 
