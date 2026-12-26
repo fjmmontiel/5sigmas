@@ -96,7 +96,7 @@ La media de tiempo puede ocultar esperas largas. Conviene presentar también la 
 
 La [documentación de búsqueda visual de Google Cloud](https://docs.cloud.google.com/vision/product-search/docs/searching-response) permite interpretar una lista de resultados candidatos. Para atender una consulta de posventa, el asesor tendría que consultar además las condiciones aplicables, como las que recoge la [guía de Cartier sobre garantía](https://www.cartier.com/on/demandware.static/-/Library-Sites-CartierSharedLibraryAESA-BGTJ/default/dw43dfc525/services/watches-care/tank-solarbeat-user-guide/CARTIER_USERGUIDE2_V2_241107_UK_250430F.pdf#page=7). Una fotografía puede ayudar a encontrar el modelo aunque falte la fecha de compra que determina la cobertura.
 
-## El detalle que separa dos referencias
+## Dos puntos de diferencia entre dos relojes casi idénticos
 
 Google Cloud describió una herramienta hecha con Cartier para que el personal de boutique busque relojes mediante una imagen. [El caso publicado en abril de 2021](https://cloud.google.com/blog/products/ai-machine-learning/ai-retail-google-cloud-transforms-cartiers-product-search-technology) no ofrece tasa de acierto ni tiempo por búsqueda. Cuando dos diseños se parecen, el asistente necesita revisar el atributo visible que separa referencias antes de orientar al cliente.
 

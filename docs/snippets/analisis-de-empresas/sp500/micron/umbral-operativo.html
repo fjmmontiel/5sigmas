@@ -44,24 +44,24 @@
 <p>Ejemplo hipotético de 100 unidades por lote. Confirmaciones manuales de marcas visuales, no cifras de Micron.</p>
 <ol class="flujo"><li>Sensor registra condición</li><li>Visión marca la anomalía</li><li>Revisor decide destino del lote</li></ol>
 <fieldset><legend>Unidades por lote</legend>
-<label><input type="radio" name="s5-micron-umbral" value="0" checked><span>20 confirmadas: seguir</span></label>
-<label><input type="radio" name="s5-micron-umbral" value="1"><span>50: priorizar revisión</span></label>
-<label><input type="radio" name="s5-micron-umbral" value="2"><span>80: retener lote</span></label>
+<label><input type="radio" name="s5-micron-umbral" value="0" checked><span>20 confirmadas</span></label>
+<label><input type="radio" name="s5-micron-umbral" value="1"><span>50 confirmadas</span></label>
+<label><input type="radio" name="s5-micron-umbral" value="2"><span>80 confirmadas</span></label>
 </fieldset>
 <div class="linea"><span>Marcadas</span>
-<b class="case case0" data-amount="100">100 Unidades</b>
-<b class="case case1" data-amount="100">100 Unidades</b>
-<b class="case case2" data-amount="100">100 Unidades</b>
+<b class="case case0" data-amount="100">100 marcas</b>
+<b class="case case1" data-amount="100">100 marcas</b>
+<b class="case case2" data-amount="100">100 marcas</b>
 </div><div class="via" aria-hidden="true"><i></i></div>
 <div class="linea"><span>Confirmadas</span>
-<b class="case case0" data-amount="20">20 Unidades</b>
-<b class="case case1" data-amount="50">50 Unidades</b>
-<b class="case case2" data-amount="80">80 Unidades</b>
+<b class="case case0" data-amount="20">20 marcas</b>
+<b class="case case1" data-amount="50">50 marcas</b>
+<b class="case case2" data-amount="80">80 marcas</b>
 </div><div class="via segunda" aria-hidden="true"><i></i></div>
-<div class="escala" aria-hidden="true"><span>0</span><span>100 Unidades</span></div>
+<div class="escala" aria-hidden="true"><span>0</span><span>100 marcas</span></div>
 <div aria-live="polite">
-<p class="resultado case case0">20/100: seguir inspección</p>
-<p class="resultado case case1">50/100: revisar umbral</p>
-<p class="resultado case case2">80/100: retener lote</p>
+<p class="resultado case case0">Se confirman 20 marcas. Revisar las otras 80 ayuda a entender qué activó el aviso.</p>
+<p class="resultado case case1">La mitad de las marcas queda sin confirmar. Conviene comprobar el umbral de detección.</p>
+<p class="resultado case case2">Se confirman 80 marcas. El equipo retiene el lote para revisar el alcance del problema.</p>
 </div>
 </div>

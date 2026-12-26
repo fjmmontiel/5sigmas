@@ -70,7 +70,7 @@ Imaginemos que un cambio en el sistema modifica una regla de aprobación. La lis
 
 La comparación útil parte de los recursos que el equipo ya tiene. Una biblioteca de guiones reutilizables puede cubrir parte de los escenarios con pocas modificaciones. Una lista manual puede seguir siendo económica para una comprobación excepcional. Generar un guion nuevo tiene más sentido cuando existe trabajo repetitivo y la automatización podrá reutilizarse en versiones posteriores. Si cada modificación exige volver a revisar casi todo el guion, el coste inicial se recuperará más despacio. Para distinguir esas situaciones hacen falta horas por prueba aceptada y ejecutada, con el tipo de escenario identificado.
 
-## De un paso a una prueba ejecutable
+## Los pasos de SAP que todavía tiene que comprobar una persona
 
 BAT informa que una prueba con Tricentis cubrió 12 escenarios SAP y 423 pasos manuales, y generó un guion inicial para cada caso. [El comunicado de la compañía](https://www.bat.com/media/news-and-stories/_2026/october/bat-wins-tricentis-ai-trailblazer-award) también cita una aceleración cercana al 70 %, sin definir la fórmula ni el retrabajo. Generar el guion es el comienzo de la prueba, no su aprobación.
 

@@ -43,7 +43,7 @@ A request may be ambiguous about expected behaviour. If an agent implements the 
 
 Review can identify integration problems that an isolated test misses. A small change in a shared function may affect several services. Evaluation needs to classify changes by scope and criticality before comparing routes. Test results provide partial evidence. The history after integration reveals defects and recovery work within a common observation window. Recent changes have less follow-up and should be counted separately until they reach that window.
 
-## Instructions, tests and review
+## What can block a change that passes the tests?
 
 Goldman Sachs describes engineers setting guidelines for coding agents and reviewing how they implement a request. [The interview transcript, page 7](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs/transcript.pdf#page=7) describes a role shift, not an acceptance rate. A useful prototype still needs technical tests and an owner’s decision.
 

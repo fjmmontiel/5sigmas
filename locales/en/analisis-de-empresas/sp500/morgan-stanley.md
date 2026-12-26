@@ -43,7 +43,7 @@ Consent determines whether the described capture can be used. Without it, the ad
 
 A note may capture the topic correctly while omitting an agreed date. The adviser should check commitments, owners and deadlines before finalising the follow-up. An evaluation can count omissions per meeting and corrections by type. Meetings with several participants may require more review. Comparing them with short conversations can change the average through meeting mix. A fair sample can group meetings by duration, number of participants and complexity of follow-up.
 
-## Consent determines what is retained
+## A meeting can produce a note without an email going out
 
 Morgan Stanley said Debrief generates notes and action items with client consent and prepares an email the adviser may edit and send. [The June 2024 announcement](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) also says it saves a note in Salesforce. Consent, draft and sending are three different decisions.
 

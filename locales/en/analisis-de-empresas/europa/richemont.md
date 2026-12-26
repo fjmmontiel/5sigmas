@@ -79,7 +79,7 @@ Average time can hide long waits. The median and a high percentile should also b
 
 [Google Cloud’s visual search documentation](https://docs.cloud.google.com/vision/product-search/docs/searching-response) helps interpret a list of candidate matches. To handle an after-sales enquiry, the adviser would also need the applicable terms, such as those in [Cartier’s warranty guide](https://www.cartier.com/on/demandware.static/-/Library-Sites-CartierSharedLibraryAESA-BGTJ/default/dw43dfc525/services/watches-care/tank-solarbeat-user-guide/CARTIER_USERGUIDE2_V2_241107_UK_250430F.pdf#page=7). A photograph can help find the model even when the purchase date needed to determine coverage is missing.
 
-## The feature that separates two references
+## Two points separate two nearly identical watches
 
 Google Cloud described a tool built with Cartier that lets boutique staff search for watches using an image. [The April 2021 case study](https://cloud.google.com/blog/products/ai-machine-learning/ai-retail-google-cloud-transforms-cartiers-product-search-technology) gives no accuracy rate or search time. When two designs look alike, the associate needs to check the visible feature that separates references before advising the customer.
 

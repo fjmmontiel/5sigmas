@@ -102,7 +102,7 @@ El dato de 23 % procede de una fase de aumento de producción. En ese periodo pu
 
 La aceptación de una cámara después del trabajo merece una medición independiente. El equipo puede completar una intervención rápidamente y requerir después una nueva revisión. Conviene seguir el equipo durante una ventana comparable de producción y registrar el motivo de cualquier repetición. Si el seguimiento termina al devolver la cámara, la medición favorecerá intervenciones que desplazan trabajo al siguiente turno. El criterio debe reflejar las prácticas de aceptación de la fábrica.
 
-## Diagnóstico y ejecución física por separado
+## Qué queda por hacer después de que Dextro termina su parte
 
 Lam separa dos herramientas que pueden apoyar momentos distintos: EI-DA easy visualiza salud de flota y se pilotó para probar si reduce diagnóstico y recambios innecesarios. [El informe de impacto 2025, página 19](https://www.lamresearch.com/content/dam/lamresearch/2026/05/Lam-Research-2025-Global-Impact-Report.pdf#page=19) no publica resultados. Dextro, descrito aparte por Lam, ejecuta tareas físicas de mantenimiento. No se afirma que EI-DA envíe órdenes al robot.
 

@@ -77,7 +77,7 @@ Reuse can create value without generating images through AI. A team can start fr
 
 [NVIDIA describes Nestlé’s use of digital assets](https://blogs.nvidia.com/blog/retail-agentic-physical-ai/). Assessing when a variant is ready calls for a delivery criterion such as the [GS1 product image specification](https://ref.gs1.org/standards/product-image-specification/). When a market changes its label, an image can preserve the shape of the pack yet become obsolete in that country. I would measure time until the last published copy was replaced.
 
-## An approved variant still has to arrive on time
+## The last day before an image goes live
 
 Nestlé announced an in-house service using digital twins to create product content at scale. Its [service announcement](https://www.nestle.com/media/news/brands-ai-digital-twins-content-service) reports a base of 4,000 3D master products and an ambition to reach 10,000 in two years. The 2025 Annual Review also confirms the service launch for e-commerce visuals. The catalogue target does not say how many assets were approved or published. The next market decision also depends on time from request to an approved localized asset.
 

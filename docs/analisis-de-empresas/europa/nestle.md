@@ -94,7 +94,7 @@ La reutilización puede producir valor incluso sin generar imágenes mediante IA
 
 [NVIDIA describe el uso de activos digitales en Nestlé](https://blogs.nvidia.com/blog/retail-agentic-physical-ai/). Para saber cuándo está lista una variante conviene añadir un criterio de entrega, como la [especificación de imágenes de producto de GS1](https://ref.gs1.org/standards/product-image-specification/). Si cambia la etiqueta de un mercado, una imagen puede conservar la geometría del envase y quedar obsoleta en ese país. Mediría el tiempo hasta sustituir la última copia que seguía publicada.
 
-## Una variante aprobada necesita llegar a tiempo
+## El último día antes de publicar una imagen
 
 Nestlé anunció un servicio interno que usa gemelos digitales para crear contenido de producto a escala. Su [anuncio del servicio](https://www.nestle.com/media/news/brands-ai-digital-twins-content-service) registra 4.000 másteres tridimensionales y una ambición de llegar a 10.000 en dos años. El Annual Review 2025 también confirma el lanzamiento para visuales de comercio electrónico. La meta de catálogo no dice cuántas piezas se aprobaron ni si llegaron a publicarse. Para decidir el siguiente mercado importa también el tiempo desde solicitud hasta activo localizado y aprobado.
 

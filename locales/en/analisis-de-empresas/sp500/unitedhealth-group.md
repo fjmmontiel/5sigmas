@@ -83,7 +83,7 @@ Of forty illustrative discrepancies the system locates 36 files. If twelve of th
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/decision.html", anim_shell="on") }}
 
-## Enquiry, coverage and confirmation
+## The gap between a reply and a resolution
 
 UnitedHealth Group’s current corporate page says 90% of Avery users get answers directly and that the system transfers context when live support is needed. [Its AI information page](https://www.unitedhealthgroup.com/uhg/commitment/ai-innovation.html) does not define the period or whether “direct answer” confirms coverage or a service. A coverage enquiry does not guarantee that care is authorised.
 

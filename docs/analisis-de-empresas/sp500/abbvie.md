@@ -72,7 +72,7 @@ Una diferencia visual puede ser una pieza ausente o un ángulo de cámara poco f
 
 Los falsos rechazos también tienen consecuencias. Una revisión puede liberar una unidad o requerir retrabajo. El tiempo de espera puede afectar al lote si la aceptación se hace por grupos. Conviene registrar avisos únicos, confirmaciones, revisiones y resultado final. Los criterios de calidad prevalecen sobre el coste medio. Una categoría de defecto grave puede exigir una revisión específica aunque sea poco frecuente. La comparación debe evaluar el coste por unidad aceptada bajo los controles aplicables.
 
-## Dos señales, dos revisiones
+## Una señal de mantenimiento y un defecto de montaje requieren respuestas distintas
 
 AbbVie describe dos señales de planta que terminan en decisiones distintas: registros de mantenimiento para advertir necesidad de equipo y visión que compara pasos de montaje con una imagen de referencia. [El artículo corporativo de junio de 2026](https://www.abbvie.com/who-we-are/our-stories/five-technologies-transforming-how-we-make-medicines.html) dice que la persona revisa discrepancias. No publica precisión ni resultados por línea.
 
