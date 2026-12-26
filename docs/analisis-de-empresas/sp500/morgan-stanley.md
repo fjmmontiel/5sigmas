@@ -4,7 +4,7 @@ seo_title: Morgan Stanley · Cómo aplica la IA
 description: Documentar una reunión con el cliente · Consultar y sintetizar investigación interna
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: morgan-stanley-video.mp4
@@ -57,6 +57,24 @@ El anuncio de junio de 2024 señala que, con consentimiento del cliente, Debrief
 El consentimiento determina si puede utilizarse la captura descrita. Si falta, el asesor necesita una ruta alternativa de notas manuales. Un cambio de opinión durante la reunión requiere aplicar el procedimiento establecido por el banco. El cálculo de cobertura debe incluir estas reuniones elegibles y no elegibles. Un porcentaje calculado solo sobre sesiones grabadas puede ocultar la proporción real del trabajo al que llega la herramienta.
 
 Una nota puede recoger correctamente el tema y omitir una fecha acordada. El asesor debe comprobar compromisos, responsables y plazos antes de finalizar el seguimiento. Una evaluación puede contar omisiones por reunión y correcciones por tipo. Las reuniones con varias personas pueden necesitar más revisión. Si se comparan con conversaciones breves, el tiempo medio puede cambiar por la mezcla de reuniones y no por la herramienta.
+
+## El consentimiento decide qué se conserva
+
+Morgan Stanley explicó que Debrief genera notas y acciones con consentimiento del cliente, y prepara un correo que el asesor puede editar y enviar. [El anuncio oficial de junio de 2024](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) también indica que guarda una nota en Salesforce. Consentimiento, borrador y envío son tres decisiones diferentes.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/umbral-operativo.html", anim_shell="on") }}
+
+El cliente puede aceptar o rechazar la captura de la reunión. El asesor debe comprobar que los compromisos y datos financieros quedaron bien resumidos antes de guardar una nota o preparar seguimiento. Aunque exista un borrador, el envío sigue a discreción del asesor. Un correo no enviado puede ser el resultado correcto si la reunión no acordó una acción externa.
+
+El gráfico usa cien reuniones hipotéticas. Sin consentimiento no se generan artefactos de Debrief en este ejemplo. Con consentimiento, el sistema prepara cien notas y 70 borradores para revisión. Si el cliente solo autoriza la nota interna, se guardan cien notas y no se prepara correo externo. Son escenarios de política, no tasas ni comportamiento actual de Morgan Stanley.
+
+La evaluación debe contar consentimiento registrado, notas generadas, correcciones por dato material, borradores aprobados y correos enviados. No se debe medir envío como éxito sin comprobar que el cliente autorizó la comunicación. Una tasa alta de borradores puede aumentar revisión si los asesores tienen que corregir nombres, importes, fechas o compromisos.
+
+Para comparar con el método previo, se emparejarían reuniones por tipo, duración y número de acciones. Se medirían minutos desde fin de reunión hasta nota correcta, modificaciones, omisiones y seguimientos necesarios. Los datos de la reunión requieren controles de acceso, retención y auditoría porque pueden incluir información patrimonial sensible.
+
+El escenario cambia la decisión de guardar y enviar según alcance del consentimiento. Si no hay autorización, la reunión sigue por el proceso manual aprobado. Si el sistema crea notas, el asesor valida el resumen antes de conservarlo. Si hay un correo, lo revisa y decide envío. Una equivocación puede exponer información o dejar una instrucción acordada sin seguimiento.
+
+La fuente confirma el flujo de producto, no su fidelidad o ahorro medido. Para justificar expansión, la firma tendría que demostrar menos tiempo hasta una nota correcta sin aumentar errores, correcciones o contactos posteriores, con consentimiento documentado. El ejemplo separa documentos internos y comunicación externa para que la métrica no premie automatizar un envío innecesario.
 
 ## Lo que el cliente dejó pendiente
 

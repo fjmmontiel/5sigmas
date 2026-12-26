@@ -4,7 +4,7 @@ seo_title: Wells Fargo · Cómo aplica la IA
 description: Atender consultas de cuenta en la aplicación · Apoyar la escritura de software
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: wells-fargo-video.mp4
@@ -57,6 +57,24 @@ El anuncio de 2022 vinculó Fargo con Google Cloud AI. El informe de 2025 lo sit
 Una búsqueda de actividad puede terminar cuando el cliente encuentra un movimiento. También puede abrir otra pregunta sobre una operación que no reconoce. La evaluación necesita identificar la intención inicial y el resultado posterior. Si una consulta cambia de categoría, el registro debe conservar esa transición. Contar cada respuesta como resolución puede inflar el beneficio de una sesión larga.
 
 La derivación es un resultado operativo que merece seguimiento. Una transferencia a un agente puede ser correcta si la consulta supera el alcance del asistente. El coste incluye el tiempo del agente y la posible repetición de información. Una derivación fallida puede generar un contacto nuevo por otro canal. Conviene comparar tiempos hasta resolución y contactos repetidos por tipo de consulta.
+
+## Dos consultas, tres resultados
+
+Wells Fargo declaró casi 600 millones de interacciones autónomas con Fargo en 2025. [La carta del CEO del informe anual, página vii](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf) cuenta actividad, no consultas resueltas. Dos clientes pueden preguntar por una transferencia pendiente y recibir resultados distintos: un estado claro o una derivación que después vuelve como contacto.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/umbral-operativo.html", anim_shell="on") }}
+
+La primera consulta busca confirmar si una transferencia sigue pendiente. Fargo puede leer el estado disponible, explicar que está en curso y cerrar la duda. La segunda pregunta por el mismo movimiento pero no encuentra una confirmación suficiente. Debe derivar al canal adecuado, conservar el contexto y evitar asegurar que el dinero llegará en una hora concreta sin respaldo.
+
+Este ejemplo hipotético sigue dos casos desde el inicio. En el caso A, dos interacciones generan una resolución y cero contactos posteriores. En el caso B, tres interacciones no cierran el asunto y aparece un contacto posterior. En el caso C, la conversación deriva a una persona, que resuelve el caso, pero se registra un seguimiento posterior para confirmar el resultado. No son datos de Fargo.
+
+El contador anual de interacciones no revela qué pasó después de una respuesta. Un registro por consulta debería enlazar intención inicial, mensajes, derivación, resolución confirmada y recontacto por el mismo motivo en una ventana constante. Si el cliente vuelve porque el estado cambió, ese contacto puede ser una actualización, no necesariamente un fallo. La etiqueta requiere reglas estables.
+
+Una auditoría por muestra revisaría estado de la transferencia, información mostrada, canal derivado y resultado final. Separaría consultas respondidas de problemas resueltos y llamadas repetidas. El banco podría comparar motivos semejantes por canal y medir coste total hasta resolución, incluyendo el tiempo que un agente dedica a volver a recopilar la información.
+
+En el primer caso, mantener autoservicio tiene sentido si el estado es verificable. En el segundo, mejorar cobertura de datos no basta si el sistema presenta certeza sin confirmación. En el tercero, la derivación es adecuada si llega con contexto y se confirma el resultado. Un contacto posterior importa porque interacción inicial, resolución y seguimiento son unidades distintas.
+
+Wells Fargo publica volumen anual, pero no la distribución de estos recorridos. El ejemplo no convierte casi 600 millones en clientes únicos ni en 600 millones de asuntos cerrados. Para valorar el servicio habría que contar consultas únicas, cierres verificados y contactos posteriores por motivo. Así se evita repetir el mecanismo visual anterior y se sigue una consulta de principio a fin.
 
 ## Ingeniería revisa cambios de software
 

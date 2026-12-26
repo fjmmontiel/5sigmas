@@ -5,7 +5,7 @@ description: "How Goldman Sachs uses AI to implement software changes and prepar
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -40,6 +40,24 @@ The corporate interview describes a move from autocomplete tools to agents carry
 A request may be ambiguous about expected behaviour. If an agent implements the wrong interpretation, faster writing can increase rework. The engineer needs to clarify acceptance criteria and check the result against them. The cost of specifying the task belongs to the process. Measurement should record elapsed time from request to acceptance and active hours for each participant. A change awaiting a reviewer can have a long duration with little active work.
 
 Review can identify integration problems that an isolated test misses. A small change in a shared function may affect several services. Evaluation needs to classify changes by scope and criticality before comparing routes. Test results provide partial evidence. The history after integration reveals defects and recovery work within a common observation window. Recent changes have less follow-up and should be counted separately until they reach that window.
+
+## Instructions, tests and review
+
+Goldman Sachs describes engineers setting guidelines for coding agents and reviewing how they implement a request. [The interview transcript, page 7](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs/transcript.pdf#page=7) describes a role shift, not an acceptance rate. A useful prototype still needs technical tests and an owner’s decision.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/umbral-operativo.html", anim_shell="on") }}
+
+An internal request arrives with a goal, permissions and constraints. The agent proposes changes. The engineer examines the diff, runs tests and checks effects on data and neighbouring systems. If a critical condition fails, they reject the proposal and record why. If it passes, the change owner decides whether to approve, deploy or request another review.
+
+The example compares one hundred proposed changes across three hypothetical outcomes. In A, 80 pass tests and 70 are approved. In B, 55 pass and 40 are approved. In C, 20 pass, but a security test fails and all are rejected until it is fixed. Code volume is not the outcome.
+
+Evaluation should follow each change from instruction to approval and production. Measure specification, generation, review, test execution, correction, later incidents and rollback hours. A green test does not prove a business rule is correct. Rejection is valuable when it prevents a production defect, but the work it creates belongs in the cost.
+
+Comparisons should use changes of similar risk and size, with acceptance rules set in advance. Record who writes guidance, who reviews output and who authorises deployment. Access and test data must be bounded. An agent editing financial reports needs different controls from one changing internal documentation.
+
+If 70 of 100 proposals pass and are accepted, the trial can expand with audit and follow-up. If only 40 are accepted, the team should locate rejections caused by instructions, architecture or quality. If a security test fails, reject even when the rest of the code works. That case shows why oversight cannot be reduced to a final formal sign-off.
+
+The interview confirms Goldman Sachs’ stated guidance and supervision, not measured productivity. An economic decision would measure cost per accepted change after review, rework and defects. If coding time falls but correction or production risk rises, there is no net capacity released. The timeline makes the rejection point and decision owner visible.
 
 ## Marquee AI prepares a verifiable synthesis
 

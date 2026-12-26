@@ -5,7 +5,7 @@ description: Handling policy questions and handing off to staff · Analyzing rai
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -56,6 +56,20 @@ A transfer may be appropriate when a question needs interpretation of the contra
 A self-service portal can answer common questions when the policyholder knows where to look. A conversation may help when they use words different from the contract’s. A test can retain the same information in both channels and compare time to a correct answer. Record requests requiring an agent and check whether users return with the same need. Higher assistant usage can coexist with a stable volume of human contacts.
 
 Questions can vary by state and policy type. To compare answers, the authorised team should retain documents applicable at the time of contact. An answer correct for another contract may be unsuitable for the current policyholder. Version control helps distinguish an outdated source from a mistaken interpretation. Aggregated results can show the frequency of each problem without revealing personal data. Choosing an improvement depends on which cause explains additional work and what it costs to correct.
+
+## An ambiguous question should leave self-service
+
+GEICO offers a virtual assistant for general insurance questions and allows a handoff to an agent. The [GEICO assistant page](https://www.geico.com/ai-assistant/) describes an available service option but does not report how many queries end correctly without repeat contact. The sensitive decision arises when someone asks whether a specific incident is covered. General information may help; interpreting a policy and its conditions requires case review and, where needed, an agent.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/umbral-operativo.html", anim_shell="on") }}
+
+A query arrives with a policy identifier and an account of the issue. The assistant retrieves general GEICO information and gives a clear answer when the question is routine. If facts, dates or endorsements are missing, it should clarify or stop its guidance. A specific coverage decision is not a keyword match: it depends on policy terms, state, circumstances and evidence. A human agent receives the question and context so the customer can continue without repeating everything.
+
+The chart is hypothetical and compares self-service minutes with human-agent minutes per query. A question about finding a digital card may need only general information. A deductible and effective-date question needs policy review. If the customer asks whether a specific claim is covered, the assistant stops and routes the case. The figures illustrate service workload, not GEICO measurements.
+
+An evaluation needs queries received, informational answers, transfers, agent-closed cases, repeat contacts and errors by question type and period. The page publishes none of those denominators or cost per resolution. Berkshire subsidiaries operate distinct businesses, so a GEICO result should not be attributed to the parent group. A shorter call also is not enough if the customer calls again or receives incorrect guidance.
+
+Controls should retain the policy consulted, source and reason for handoff. If the question depends on missing facts, ask for clarification before guiding. If it requires coverage interpretation, transfer to an agent and do not present automated text as a final decision. Evidence that could change the thesis is a series showing more correctly resolved queries without repeat contact, lower total cost and no quality decline against human service. For now, GEICO documents assistant availability and an agent handoff, not measured efficiency.
 
 ## Two dates for the same policy
 

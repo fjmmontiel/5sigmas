@@ -4,7 +4,7 @@ seo_title: Thermo Fisher Scientific · Tramitar facturas y derivar consultas de 
 description: El negocio que sostiene los dos flujos · Facturas · Extraer datos y llevar las excepciones a revisión
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: thermo-fisher-video.mp4
@@ -73,6 +73,20 @@ El 70 % comunicado compara tiempo de procesamiento. Para interpretar esa reducci
 Los formatos de factura pueden cambiar cuando un proveedor actualiza su sistema. Un flujo que funcionaba bien puede empezar a enviar más documentos a revisión. El responsable necesita una serie por proveedor y formato para detectar ese cambio. Una subida de excepciones puede ser una señal de datos nuevos y no de deterioro general. El presupuesto de mantenimiento debería incluir la incorporación de formatos y la revisión de las correspondencias existentes. Para calcular el coste unitario, se repartiría ese trabajo sobre el volumen al que sirve, conservando el gasto inicial por separado.
 
 Una prueba con documentos históricos puede comprobar si los campos extraídos coinciden con la fuente. Para evaluar el registro completo, también necesita la información del pedido disponible en aquel momento. Si se utiliza una versión posterior, la prueba puede atribuir a la herramienta una validación que todavía no era posible. Conviene conservar ambas fechas y registrar las diferencias. Los errores encontrados en la muestra pueden orientar mejoras de datos o de revisión, cada una con un coste propio.
+
+## Una cifra dudosa debe detener la contabilización
+
+UiPath cuenta que su herramienta Document Understanding apoya el procesamiento de facturas de Thermo Fisher Scientific. El [caso del proveedor](https://www.uipath.com/resources/automation-case-studies/document-understanding-reduces-thermo-fisher-scientific-invoice-process) describe extracción y validación, pero no publica una serie auditada de tiempos, errores o coste total. Una factura extraída sin intervención no es necesariamente una factura correcta. El paso decisivo ocurre cuando importe, cantidad y pedido coinciden, o cuando una persona resuelve la excepción antes de contabilizar.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/umbral-operativo.html", anim_shell="on") }}
+
+La factura contiene proveedor, número, línea, cantidad, precio y referencia de orden. El sistema lee esos campos y compara con pedido y recepción. Si el total no coincide, la excepción debe señalar el campo exacto, conservar la imagen y llevar al responsable la evidencia que falta. Una diferencia de precio puede requerir compras; una cantidad incorrecta puede requerir almacén; una factura sin orden puede volver al proveedor. La persona decide si corrige, rechaza o autoriza según política. El pago permanece detenido hasta que la discrepancia tenga dueño y resolución registrada.
+
+El gráfico es hipotético y mide minutos por factura hasta contabilización o bloqueo documentado. Las barras suman extracción y conciliación con revisión de excepción. Una factura alineada con orden puede avanzar tras un control breve. Un importe dudoso necesita comprobación y aprobación adicional. Si el proveedor factura dos entregas en líneas distintas, la persona debe separar las cantidades antes de autorizar. No son resultados de Thermo Fisher ni porcentajes del estudio de UiPath.
+
+Para validar la eficiencia hacen falta facturas recibidas, elegibles, extraídas sin toque, corregidas, rechazadas y contabilizadas, además de tiempo por fase y errores detectados después. UiPath no revela esa población completa ni coste de integración y revisión. La métrica correcta mantiene por separado el porcentaje de captura sin intervención y la proporción de facturas contabilizadas correctamente. Un proceso puede automatizar campos y conservar mucho trabajo en la cola de excepciones.
+
+La prueba debe comparar periodos y tipos de factura equivalentes, con revisión independiente de muestras y trazabilidad del campo corregido. Si el importe o la cantidad no coinciden, no se contabiliza hasta confirmar la fuente. Si los errores posteriores suben, una tasa alta de extracción sin toque no acredita mejor proceso. La conclusión cambiaría con tiempos base y asistidos, tasa de discrepancia, coste total y auditoría de exactitud. La automatización debe cerrar facturas correctas y dirigir las dudosas al responsable adecuado.
 
 ## Una factura para dos entregas
 

@@ -4,7 +4,7 @@ seo_title: Bank of America · Cómo aplica la IA
 description: Asistir durante una llamada de servicio · Preparar respuestas sobre tesorería corporativa
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: bank-of-america-video.mp4
@@ -81,6 +81,22 @@ La búsqueda habitual puede ser eficaz cuando el representante conoce el product
 La evaluación de calidad puede revisar una muestra de conversaciones bajo controles adecuados de privacidad. Los revisores necesitan criterios comunes para orientación correcta, claridad y cierre. Las diferencias entre revisores también merecen análisis cuando el criterio es ambiguo. Corregir una guía puede mejorar ambos procedimientos. Registrar esos cambios ayuda a separar el efecto de la herramienta del efecto de la documentación.
 
 El entrenamiento del representante puede influir en el resultado. Una comparación debe registrar experiencia, formación y cambios de supervisión. Si la asistencia se introduce junto con nuevas guías, ambos elementos pueden contribuir a la mejora. Una prueba con acceso equivalente a las guías permite valorar el beneficio adicional de la asistencia.
+
+## El contexto mostrado aún se comprueba
+
+Bank of America describe EricaAssist como apoyo durante la llamada: resume el motivo, reúne información pertinente y recomienda pasos siguientes según el rol del empleado y la relación bancaria del cliente. El agente sigue escuchando y explicando. [El anuncio de EricaAssist detalla esa secuencia](https://alumni.bankofamerica.com/home/articles/bofa_enhances_ericaassist), pero no mide qué proporción del contexto mostrado es correcta ni cuántas consultas quedan resueltas.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/umbral-operativo.html", anim_shell="on") }}
+
+La pantalla puede ayudar a localizar una respuesta sin sustituir la conversación. Si recupera un producto, una cuenta o una política que corresponde a otra situación, el agente debe detectar el desajuste antes de dar una instrucción. Un resumen incompleto también puede borrar la condición que cambia la respuesta. El coste operativo aparece en correcciones, transferencias y llamadas repetidas, mientras el cliente puede actuar basándose en una explicación errónea.
+
+El ejemplo visual es hipotético y sigue diez datos de contexto dentro de una llamada. Un dato puede ser el motivo expresado, un producto relevante, una condición de la cuenta o una regla aplicable. La primera barra cuenta datos que el sistema muestra y la segunda aquellos que el representante verifica contra la conversación o la fuente autorizada. En un estado se muestran ocho y se comprueban seis. En otro aparecen seis y se validan cinco. En el tercero se muestran cuatro y solo tres resisten la comprobación. Estos conteos no describen llamadas reales del banco.
+
+La decisión concreta es si el empleado puede usar la orientación para explicar el siguiente paso, si debe confirmar un dato con el cliente o si necesita consultar otra pantalla o derivar el caso. Una recomendación de acción no equivale a una acción ejecutada. Tampoco una respuesta proporcionada implica que la necesidad se resolviera al primer contacto. El sistema debe señalar de dónde sale el contexto y permitir corregirlo sin interrumpir la escucha.
+
+Para evaluar el flujo, seleccionar llamadas por intención y complejidad, no solo por promedio. Revisores autorizados comparan el resumen con el audio o registro permitido, verifican cada dato recuperado y registran errores críticos, omisiones, correcciones del agente y uso de orientación. El denominador debe ser llamadas elegibles dentro de cada intención. A continuación, el banco puede medir resolución al primer contacto, transferencias, repetición en siete días y minutos por caso frente a cohortes comparables sin asistencia.
+
+Más de 18.000 representantes con acceso o uso reportado informa escala organizativa, pero no dice cuántas llamadas contienen una sugerencia útil. La expansión debería depender de precisión contextual y servicio completo, con controles de privacidad y auditoría. Si los agentes validan más datos correctos y disminuyen repeticiones sin aumentar errores críticos, la función merece ampliar escenarios. Si la pantalla acelera la respuesta pero eleva correcciones o contactos repetidos, el banco debería limitarla a intenciones verificadas. La aprobación y la explicación al cliente permanecen bajo responsabilidad del empleado.
 
 ## Documentación de tesorería
 

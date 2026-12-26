@@ -5,7 +5,7 @@ description: "How Amgen prepares meetings with Copilot and checks packaging in B
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -48,6 +48,20 @@ The date of Microsoft’s publication matters when interpreting the number. It d
 Adoption includes training and support time. The demonstrations for leaders and regional sponsors described by Microsoft form part of the rollout context. A budget evaluation should identify the initial cost of those activities and recurring support effort. If new users need more help, cost per document may change during the first months. A series by cohort helps separate that learning period from stable operation.
 
 Availability can be a condition of use, but the budget depends on contracted commercial terms. If a licence has a fixed annual cost, the number of documents used changes cost per document. If the contract permits allocations to be adjusted at particular dates, budget review timing matters. The 2024 account does not detail those terms. A current calculation should start with existing contracts and observed activity, without assuming all access remains in place.
+
+## An enabled license is not sustained use
+
+Amgen told Microsoft that Copilot access grew from 300 early participants to 20,000 employees globally in May 2024. The [Microsoft customer story](https://www.microsoft.com/en/customers/story/1770157430043720426-amgen-inc-microsoft-copilot-for-microsoft-365-health-provider-en-united-states) documents access expansion, not frequent activity or productivity. The distinction matters: enabling the product creates an option, while sustained use and improved work require separate measures. Eligible employees must not be recast as active users.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amgen/umbral-operativo.html", anim_shell="on") }}
+
+The first cohort can test access, permissions and experience with a limited group. Expanding to 20,000 employees also requires support, training, security and data controls. The number of enabled accounts signals potential capacity; it does not say who opened Copilot, how often they used it or what work they completed. One employee may have access and never use it. Another may generate text, then need correction and save no time.
+
+The chart is hypothetical and compares enabled employees with weekly active users at three stages. Only 300 trial participants and 20,000 with global access come from the published story. Active-user counts are not Amgen data. In the initial cohort, 210 weekly actives would help test whether the group keeps using the tool. With 20,000 enabled, 8,000 active users could justify measuring tasks and quality. If that later fell to 4,000, the company should review usefulness, training or friction before further expansion. The count still does not prove productivity.
+
+Evaluation needs active users by period, frequency, task type, approved output, corrections, human time, license cost and controls. For documents, “finished” should mean reviewed and usable, not generated. Tests should preserve the initial cohort within the wider rollout and avoid mixing Copilot use with other process changes. A longitudinal series would show whether people return and for which tasks.
+
+Scaling depends on useful activity and net cost. If access grows without sustained use, buying more licenses will not solve the problem. If use rises but review or errors also increase, productivity is still unproven. Evidence that could change the conclusion is a cohort measure linking activity to approved tasks, quality and time saved against a baseline, with period and cost. The 20,000 employees describe enabled reach in 2024, not a current or measured outcome.
 
 ## What counts as a finished document
 

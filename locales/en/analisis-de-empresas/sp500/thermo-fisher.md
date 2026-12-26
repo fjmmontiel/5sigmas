@@ -5,7 +5,7 @@ description: The business behind the two workflows · Invoices · Extracting dat
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -56,6 +56,20 @@ The reported 70% compares processing time. Interpreting the reduction requires k
 Invoice formats can change when a supplier updates its system. A successful workflow may then begin sending more documents to review. The owner needs a series by supplier and format to detect the change. More exceptions may signal new data rather than general deterioration. Maintenance budgets should include onboarding formats and reviewing existing mappings. To calculate unit cost, allocate that work over the volume it serves, keeping initial expenditure separate.
 
 A test on historical documents can check whether extracted fields match the source. Evaluating the complete record also needs the order information available at the time. Using a later version may credit the tool with validation that was not yet possible. Retain both dates and record the differences. Errors found in the sample can guide data or review improvements, each with its own cost.
+
+## A doubtful amount must stop posting
+
+UiPath says its Document Understanding tool supports Thermo Fisher Scientific invoice processing. The [vendor case study](https://www.uipath.com/resources/automation-case-studies/document-understanding-reduces-thermo-fisher-scientific-invoice-process) describes extraction and validation but publishes no audited series of time, errors or total cost. An invoice extracted without intervention is not necessarily correct. The decisive step is whether amount, quantity and purchase order match, or whether a person resolves an exception before posting.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/thermo-fisher/umbral-operativo.html", anim_shell="on") }}
+
+An invoice contains supplier, number, line, quantity, price and order reference. The system reads these fields and compares them with purchase order and receipt. If the total differs, the exception should identify the exact field, retain the image and route the missing evidence to its owner. A price difference may need procurement; a wrong quantity may need receiving; an invoice without an order may go back to the supplier. The person decides to correct, reject or authorize under policy. Payment remains held until the discrepancy has an owner and recorded resolution.
+
+The chart is hypothetical and measures minutes per invoice to posting or a documented hold. The bars add extraction and matching to exception review. An invoice aligned with the order may advance after a short check. A doubtful amount needs an additional check and approval. If the supplier invoices two deliveries on separate lines, a person must separate quantities before authorization. These are not Thermo Fisher results or UiPath study percentages.
+
+Validating efficiency requires invoices received, eligible, touchless-extracted, corrected, rejected and posted, plus time by phase and errors found later. UiPath does not disclose the full population or integration and review cost. The right measure keeps the touchless-capture share separate from the share of invoices posted correctly. A process can automate fields and still leave substantial work in an exception queue.
+
+A test should compare equivalent periods and invoice types, with independent sample review and traceability for corrected fields. If amount or quantity does not match, do not post until the source is confirmed. If later errors rise, a high touchless-extraction rate does not prove a better process. Evidence that could change the conclusion is baseline and assisted time, discrepancy rate, total cost and an accuracy audit. Automation should close correct invoices and route doubtful ones to the right owner.
 
 ## One invoice for two deliveries
 

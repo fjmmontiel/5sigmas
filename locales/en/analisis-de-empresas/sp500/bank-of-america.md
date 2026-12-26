@@ -5,7 +5,7 @@ description: Assist during a service call · Prepare answers about corporate tre
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -64,6 +64,22 @@ Usual search can work well when a representative knows the product and finds the
 Quality evaluation can review a sample of conversations under appropriate privacy controls. Reviewers need common criteria for correct guidance, clarity and closure. Reviewer disagreement also merits analysis when criteria are ambiguous. Correcting a guide can improve both procedures. Recording those changes helps separate tool effects from documentation effects.
 
 Representative training can influence outcomes. Comparison should record experience, training and supervision changes. If assistance arrives with new guides, both may contribute to improvement. A trial with equivalent access to guides helps value the additional benefit of assistance.
+
+## Displayed context still needs checking
+
+Bank of America describes EricaAssist as support during a call: it summarises the reason, brings together relevant information and recommends next steps based on the employee’s role and the client relationship. The agent continues listening and explaining. [The EricaAssist announcement details this sequence](https://alumni.bankofamerica.com/home/articles/bofa_enhances_ericaassist), but does not measure what share of displayed context is correct or how many queries are resolved.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/bank-of-america/umbral-operativo.html", anim_shell="on") }}
+
+The screen can help locate an answer without replacing the conversation. If it retrieves a product, account or policy for a different situation, the agent needs to catch the mismatch before giving instructions. An incomplete summary can also omit a condition that changes the answer. Operational cost appears in corrections, transfers and repeat calls, while a client may act on an incorrect explanation.
+
+The visual example is hypothetical and follows ten pieces of context within one call. A detail could be the stated reason, a relevant product, an account condition or an applicable rule. The first bar counts details displayed by the system and the second those the representative verifies against the conversation or an authorised source. In one state, eight are displayed and six checked. In another, six appear and five are validated. In the third, four are displayed and only three withstand checking. These counts do not describe actual bank calls.
+
+The concrete decision is whether the employee can use the guidance to explain the next step, should confirm a detail with the client, or needs another screen or a referral. A recommended action is not the same as an executed action. Nor does an answer mean the need was resolved on first contact. The system should show where the context came from and let the agent correct it without interrupting the conversation.
+
+To evaluate the workflow, sample calls by intent and complexity, not just by average. Authorised reviewers compare the summary with permitted audio or records, verify each retrieved detail and record critical errors, omissions, agent corrections and use of guidance. The denominator should be eligible calls within each intent. The bank can then measure first-contact resolution, transfers, seven-day repeats and minutes per case against comparable cohorts without assistance.
+
+More than 18,000 representatives reported as users or having access indicates organisational scale, but not how many calls contain a useful suggestion. Expansion should depend on contextual accuracy and complete service outcomes, with privacy and audit controls. If agents verify more correct details and repeat contacts fall without more critical errors, the feature merits more scenarios. If the screen speeds the answer but raises corrections or repeat contacts, the bank should restrict it to validated intents. Approval and the explanation to the client remain the employee’s responsibility.
 
 ## Treasury documentation
 

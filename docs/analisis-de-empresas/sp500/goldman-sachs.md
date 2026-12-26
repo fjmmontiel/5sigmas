@@ -4,7 +4,7 @@ seo_title: Goldman Sachs · Cómo aplica la IA
 description: Implementar cambios de software · Preparar una síntesis interna de mercado
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: goldman-sachs-video.mp4
@@ -57,6 +57,24 @@ La entrevista corporativa describe una evolución desde herramientas de autocomp
 Una solicitud puede ser ambigua sobre el comportamiento esperado. Si el agente implementa una interpretación incorrecta, la rapidez de escritura puede aumentar el retrabajo. El ingeniero debe aclarar los criterios de aceptación y contrastar el resultado con ellos. El coste de especificar la tarea pertenece al proceso. Para medir el efecto conviene registrar tiempo desde la solicitud hasta la aceptación y horas activas de cada participante.
 
 La revisión puede detectar problemas de integración que una prueba aislada no cubre. Un cambio pequeño en una función compartida puede afectar a varios servicios. La evaluación necesita clasificar cambios por alcance y criticidad antes de comparar rutas. Los resultados de pruebas ofrecen evidencia parcial. El historial posterior a integrar el cambio permite observar defectos y trabajo de recuperación dentro de una ventana común.
+
+## Instrucciones, pruebas y revisión
+
+Goldman Sachs describe ingenieros que fijan pautas para agentes de código y revisan cómo ejecutan una solicitud. [La transcripción de la entrevista, página 7](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs/transcript.pdf#page=7) presenta un cambio de rol, no una tasa de aceptación. Un prototipo útil aún necesita pruebas técnicas y decisión de un responsable.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/goldman-sachs/umbral-operativo.html", anim_shell="on") }}
+
+Una solicitud interna llega con objetivo, permisos y restricciones. El agente propone cambios. El ingeniero examina el diff, ejecuta pruebas y verifica efectos en datos y sistemas vecinos. Si falla una condición crítica, rechaza la propuesta y registra la causa. Si pasa, el responsable de cambio decide si aprueba, despliega o pide otra revisión.
+
+El ejemplo compara cien cambios propuestos bajo tres resultados hipotéticos. En A, 80 pasan pruebas y 70 reciben aprobación. En B, 55 pasan y 40 se aprueban. En C, 20 pasan, pero una prueba de seguridad falla y se rechazan todos hasta corregirla. La cantidad de código producido no aparece como resultado.
+
+La evaluación debe seguir cada cambio desde instrucción hasta aprobación y operación. Mediría horas de especificación, generación, revisión, ejecución de pruebas, corrección, incidencias posteriores y rollback. Un test verde no demuestra que la regla de negocio sea correcta. El rechazo es un resultado valioso si evita un defecto antes de producción, pero genera trabajo que hay que incluir en el coste.
+
+Las comparaciones deben usar cambios del mismo riesgo y tamaño, con reglas de aceptación predefinidas. Se registra quien redacta las pautas, quien revisa el resultado y quien autoriza el despliegue. Los accesos y datos de prueba deben estar acotados. Un agente que edita informes financieros necesita controles distintos de uno que ajusta documentación interna.
+
+Si 70 de 100 propuestas pasan y se aceptan, puede ampliarse la prueba con auditoría y seguimiento. Si solo 40 se aceptan, el equipo debe localizar rechazos por instrucciones, arquitectura o calidad. Si una prueba de seguridad falla, la decisión es rechazar aunque el resto del código funcione. Ese caso muestra por qué la supervisión no puede reducirse a una aprobación formal al final.
+
+La entrevista confirma pautas y supervisión declaradas por Goldman Sachs, no productividad cuantificada. Una decisión económica mediría coste por cambio aceptado después de incluir revisión, retrabajo y defectos. Si cae el tiempo de programación pero aumenta la corrección o el riesgo de producción, no existe capacidad neta liberada. La línea temporal hace visible el punto de rechazo y el dueño de la decisión.
 
 ## Marquee AI prepara una síntesis verificable
 

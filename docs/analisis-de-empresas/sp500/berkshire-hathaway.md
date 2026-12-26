@@ -4,7 +4,7 @@ seo_title: Berkshire Hathaway · La IA se mide en las filiales
 description: Gestionar preguntas de póliza y pasar a una persona · Analizar inspecciones ferroviarias con datos de sensores
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: berkshire-hathaway-video.mp4
@@ -73,6 +73,20 @@ Una transferencia puede ser apropiada cuando la pregunta necesita una interpreta
 Un portal de autoservicio puede resolver preguntas frecuentes cuando el asegurado sabe dónde buscar. La conversación puede facilitar la búsqueda cuando utiliza palabras distintas de las del contrato. Una prueba puede mantener la misma información en ambos canales y comparar el tiempo hasta encontrar una respuesta correcta. Conviene registrar las solicitudes que requieren un agente y comprobar si el usuario vuelve por la misma necesidad. Una mayor tasa de uso del asistente puede coexistir con un volumen estable de contactos humanos.
 
 Las preguntas pueden variar por estado y por tipo de póliza. Para comparar respuestas, el equipo autorizado debería conservar los documentos aplicables en el momento del contacto. Una respuesta correcta para otro contrato puede resultar inadecuada para el asegurado actual. El control de versiones ayuda a distinguir una fuente desactualizada de una interpretación equivocada. Los resultados agregados pueden mostrar la frecuencia de cada problema sin revelar datos personales. La elección de una mejora depende de qué causa explique el trabajo adicional y de cuánto cueste corregirla.
+
+## Una duda ambigua debe salir del autoservicio
+
+GEICO ofrece un asistente virtual para preguntas generales de seguros y permite pasar a un agente. La [página del asistente de GEICO](https://www.geico.com/ai-assistant/) describe una opción de atención, pero no informa cuántas consultas terminan correctamente sin recontacto. La decisión delicada aparece cuando una persona pregunta si un incidente concreto está cubierto. Una explicación general puede orientar; interpretar una póliza y sus condiciones requiere revisar el caso y, cuando corresponda, derivar a un agente.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/berkshire-hathaway/umbral-operativo.html", anim_shell="on") }}
+
+La consulta entra con un identificador de póliza y una descripción del problema. El asistente recupera información general de GEICO y ofrece una respuesta clara cuando la pregunta es rutinaria. Si faltan hechos, fechas o endosos, debe pedir aclaración o detener la orientación. Una decisión de cobertura concreta no se resuelve con una coincidencia de palabras: depende de términos de póliza, estado, circunstancias y evidencia. El agente humano recibe la pregunta y el contexto para continuar, sin que la persona tenga que repetirlo todo.
+
+El gráfico es hipotético y compara minutos de autoservicio con minutos de atención humana por consulta. En una pregunta sobre cómo localizar la tarjeta digital, la información general puede bastar. Una duda sobre deducible y fecha de vigencia necesita revisar la póliza. Si se pregunta si un siniestro específico queda cubierto, el asistente detiene la respuesta y deriva al agente. Las cifras ilustran carga de atención, no mediciones de GEICO.
+
+Una evaluación necesita consultas recibidas, respuestas informativas, transferencias, casos cerrados por agente, recontactos y errores, por tipo de pregunta y periodo. La página no publica esos denominadores ni coste por resolución. Las filiales de Berkshire operan negocios distintos, por lo que un resultado de GEICO no se atribuye al grupo. Tampoco basta una reducción del tiempo de llamada si la persona vuelve a contactar o recibe orientación incorrecta.
+
+El control debe preservar la póliza consultada, la fuente y el motivo de derivación. Si la duda depende de hechos no proporcionados, pedir aclaración antes de orientar. Si requiere interpretar cobertura, transferir a un agente y no presentar una respuesta automatizada como decisión final. La tesis cambiaría con una serie que mostrara más consultas resueltas correctamente sin recontacto, coste total menor y ninguna caída de calidad frente a atención humana. Por ahora, GEICO acredita disponibilidad del asistente y salida a agente, no eficiencia medida.
 
 ## Dos fechas para una misma póliza
 

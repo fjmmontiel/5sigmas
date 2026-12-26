@@ -4,7 +4,7 @@ seo_title: Amgen · Preparación de reuniones y control de envasado
 description: "Dos aplicaciones de IA en Amgen. Cómo prepara el equipo sus reuniones con Copilot y qué comprueba la planta de Breda durante el envasado."
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: amgen-video.mp4
@@ -65,6 +65,20 @@ La fecha de la publicación de Microsoft importa para interpretar el número. De
 La adopción incluye tiempo de formación y apoyo. Las demostraciones a líderes y la participación de patrocinadores regionales descritas por Microsoft forman parte del contexto de despliegue. Una evaluación presupuestaria debería identificar el coste inicial de esas actividades y el esfuerzo recurrente de soporte. Si los usuarios nuevos necesitan más ayuda, el coste por documento puede cambiar durante los primeros meses. Mantener una serie por cohorte permite separar ese periodo de aprendizaje de la operación estable.
 
 La disponibilidad de una herramienta puede ser una condición para su uso, pero el presupuesto depende de las condiciones comerciales contratadas. Si una licencia tiene un coste anual fijo, el número de documentos utilizados modifica el coste por documento. Si el contrato permite ajustar asignaciones en determinadas fechas, el momento de la revisión presupuestaria importa. La publicación de 2024 no detalla esas condiciones. Una cuenta actual debería partir de los contratos vigentes y de la actividad observada, sin asumir que todos los accesos se mantienen.
+
+## Una licencia habilitada no es uso sostenido
+
+Amgen contó a Microsoft que el acceso a Copilot pasó de 300 participantes tempranos a 20.000 empleados a escala mundial en mayo de 2024. La [historia de cliente de Microsoft](https://www.microsoft.com/en/customers/story/1770157430043720426-amgen-inc-microsoft-copilot-for-microsoft-365-health-provider-en-united-states) documenta expansión de acceso, no actividad frecuente ni productividad. La diferencia es decisiva: abrir el producto habilita una posibilidad, mientras el uso sostenido y una tarea mejorada requieren medidas separadas. Los datos no deben convertir una población elegible en usuarios activos.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amgen/umbral-operativo.html", anim_shell="on") }}
+
+La primera cohorte permite probar acceso, permisos y experiencia con un grupo acotado. Al ampliar a 20.000 empleados, una organización también debe mantener soporte, formación, seguridad y controles de datos. El número de cuentas habilitadas indica capacidad potencial; no dice quién abrió Copilot, cuántas veces lo usó ni qué trabajo terminó. Una persona puede tener acceso y no usarlo. Otra puede generar texto, pero necesitar corrección y no ahorrar tiempo.
+
+El gráfico es hipotético y compara empleados habilitados con usuarios activos en una semana en tres etapas. Solo 300 participantes de prueba y 20.000 con acceso global proceden de la historia publicada. Los usuarios activos del ejemplo no son datos de Amgen. En la cohorte inicial, 210 activos semanales permiten comprobar si el grupo de prueba mantiene interés. Con 20.000 accesos, 8.000 activos podrían justificar instrumentar tareas y calidad. Si luego fueran 4.000, la empresa debería revisar utilidad, formación o fricción antes de seguir ampliando. El conteo aún no prueba productividad.
+
+La evaluación necesita usuarios activos por periodo, frecuencia, tipo de tarea, resultado aprobado, correcciones, tiempo humano, coste de licencias y controles. Para documentos, “terminado” debe significar revisado y utilizable, no generado. Las pruebas deben conservar la cohorte inicial dentro del despliegue más amplio y evitar mezclar uso de Copilot con otros cambios de proceso. Una serie longitudinal permitiría observar si los usuarios vuelven y en qué tareas.
+
+La decisión de escala depende de actividad útil y coste neto. Si el acceso crece sin uso sostenido, invertir en más licencias no resuelve el problema. Si aumenta el uso, pero también las revisiones o errores, tampoco demuestra productividad. La conclusión cambiaría con una medida por cohorte que conecte actividad, tarea aprobada, calidad y tiempo ahorrado frente a una línea base, con periodo y coste. Los 20.000 empleados describen alcance habilitado en 2024, no un resultado vigente ni medido.
 
 ## Qué cuenta como documento terminado
 

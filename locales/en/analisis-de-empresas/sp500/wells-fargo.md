@@ -5,7 +5,7 @@ description: "How Wells Fargo handles account inquiries in its mobile app and su
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -40,6 +40,24 @@ The 2022 announcement linked Fargo to Google Cloud AI. The 2025 report places it
 An activity search may end when the customer finds a transaction. It can also open another question about an unfamiliar payment. Evaluation needs to identify the initial intent and subsequent outcome. If an inquiry changes category, the record should retain that transition. Counting every answer as a resolution can inflate the benefit of a long session. A session-level measure can show whether the original need was met.
 
 Escalation is an operational outcome worth tracking. A transfer to an agent can be appropriate when the inquiry exceeds the assistant’s scope. Cost includes agent time and possible repetition of information. A failed transfer can generate a new contact through another channel. Teams should compare time to resolution and repeat contacts by inquiry type. A safe handoff can be valuable even when autonomous completion is impossible.
+
+## Two enquiries, three outcomes
+
+Wells Fargo reported nearly 600 million autonomous Fargo interactions in 2025. [The CEO letter in its annual report, page vii](https://www.wellsfargo.com/assets/pdf/about/investor-relations/annual-reports/2025-annual-report.pdf) counts activity, not resolved enquiries. Two customers may ask about a pending transfer and get different outcomes: a clear status or a handoff that later returns as another contact.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/umbral-operativo.html", anim_shell="on") }}
+
+The first enquiry asks whether a transfer is still pending. Fargo may read the available status, explain that it is in progress and close the question. The second asks about the same movement but finds no sufficient confirmation. It should hand off to the right channel, retain context and avoid promising the money will arrive within an hour without evidence.
+
+This hypothetical example follows two cases from the start. In case A, two interactions lead to a resolution and zero later contacts. In case B, three interactions do not close the issue and a later contact occurs. In case C, the conversation is handed to a person, who resolves the case, but a follow-up is recorded to confirm the outcome. These are not Fargo data.
+
+The annual interaction count does not reveal what happened after an answer. A per-enquiry record should link initial intent, messages, handoff, confirmed resolution and same-issue repeat contact in a fixed window. If the customer returns because the status changed, that contact may be an update, not necessarily a failure. Stable rules are needed for that label.
+
+A sample audit would check transfer status, information shown, handoff channel and final outcome. It would separate answered enquiries from resolved issues and repeat calls. The bank could compare similar reasons by channel and measure total cost to resolution, including agent time spent collecting the information again.
+
+In the first case, self-service makes sense if the status is verifiable. In the second, better data coverage is not enough if the system presents certainty without confirmation. In the third, handoff is appropriate if context arrives and the outcome is confirmed. A later contact matters because initial interaction, resolution and follow-up are different units.
+
+Wells Fargo publishes annual volume but not the distribution of these journeys. This example does not turn nearly 600 million interactions into unique customers or 600 million closed issues. Evaluating service requires unique enquiries, verified closures and later contacts by reason. That avoids repeating the earlier visual mechanism and follows an enquiry end to end.
 
 ## Engineering reviews software changes
 

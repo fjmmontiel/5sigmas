@@ -4,7 +4,7 @@ seo_title: JPMorgan Chase · Del asistente interno al proceso bancario
 description: Revisar transacciones con menos comprobaciones manuales · Pedir ayuda y actuar desde un entorno de trabajo interno
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: jpmorgan-video.mp4
@@ -103,6 +103,20 @@ El volumen revisado puede crecer por mayor actividad de clientes o por ampliaci�
 La revisión posterior aporta una señal importante. Una decisión corregida después del cierre puede generar trabajo y afectar al cliente. El periodo de seguimiento debe ser igual en ambos grupos. Los errores poco frecuentes requieren suficiente volumen para estimar incertidumbre. Una ausencia de errores en una muestra pequeña deja abierta la posibilidad de fallos relevantes en producción.
 
 Una prueba de capacidad debe distinguir controles duplicados y controles necesarios. Si la reducción se concentra en comprobaciones repetidas, la hipótesis económica es que se libera tiempo sin perder cobertura. Si cambia la cobertura, hay que medir los resultados de ese cambio. La carta pública no permite determinar cuál de esos mecanismos explica la reducción. Una revisión independiente de muestras comparables ayudaría a contrastarlos.
+
+## Más revisiones no garantizan una cola menor
+
+La carta de Commercial & Investment Bank de JPMorgan Chase dice que la IA permitió revisar más del doble del volumen de screening y reducir a la mitad las comprobaciones manuales. El [informe anual 2025](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf#page=64) no publica la ventana, los recuentos de partida ni la tasa de discrepancia. Las dos afirmaciones son medidas distintas. Para saber si la cola disminuye, hay que comparar entradas y expedientes realmente revisados durante el mismo periodo.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/umbral-operativo.html", anim_shell="on") }}
+
+El equipo recibe expedientes, aplica reglas y modelos, y revisa manualmente excepciones o señales que superan un umbral. Una reducción de comprobaciones por expediente puede aumentar capacidad, pero el volumen de entrada también puede crecer. Además, un expediente “revisado” puede requerir una segunda comprobación, volver a abrirse o esperar documentación. La decisión operativa es si se mantiene el estándar de control y se cierra más trabajo que el que entra.
+
+El gráfico es hipotético y compara expedientes entrantes y revisados por día. No reconstruye la cifra de JPMorgan ni relaciona porcentajes corporativos con una cola real. Si entran 120 y se revisan 100, el saldo crece en 20 expedientes. Si suben las entradas a 200 y la capacidad llega a 180, la cola sigue creciendo. Solo cuando se revisan 230 de 200 entradas, y los reabiertos no anulan la diferencia, el saldo baja. Una proporción de revisión manual menor puede ayudar, pero debe vigilarse junto con errores y reaperturas.
+
+La prueba necesita entradas, cierres, excepciones, falsas alertas, expedientes reabiertos y controles manuales por periodo. También debe registrar complejidad, calidad de documentación y resultados de auditoría. El doble de volumen y la mitad de comprobaciones no muestran por sí solos si ambas medidas usan la misma base, ni si se conservó la calidad. El coste total incluye personal, tecnología y la revisión añadida en los casos difíciles.
+
+La decisión de ampliar debe basarse en la cola neta y en fallos de control. Si los cierres crecen, pero las reaperturas o discrepancias también, la capacidad aparente puede esconder riesgo. Si la entrada supera revisión durante varias ventanas, hay que añadir recursos, ajustar criterios o priorizar casos sin rebajar salvaguardas. La conclusión cambiaría con series comparables de llegadas, cierres correctos y reabiertos junto a auditoría. El dato de actividad es una señal de escala, no prueba suficiente de menor cola ni ahorro.
 
 ## La asistencia hasta el cierre
 
