@@ -4,7 +4,7 @@ seo_title: Sabesp · Dos llamadas por la misma fuga
 description: Sabesp utiliza IA de IBM Watson en su centralita. Dos llamadas por una sola fuga muestran cómo medir la atención que recibe cada vecino.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -166,6 +166,24 @@ Si se evitan 365 visitas quedan 9.100 reales. Sesenta y cinco salidas que haya q
 A los 140 reales que cuesta cada desplazamiento del ejemplo les pediría un desglose. Si 90 corresponden a personal con jornada ya contratada y 50 a transporte y otros gastos variables, suprimir 365 salidas libera capacidad valorada en 32.850 reales y evita pagos por otros 18.250. Para una decisión de tesorería interesa cuánto de la primera cantidad permite cancelar horas extra o servicios de una contrata.
 
 Cuando las cuadrillas tienen una cola de trabajos pendientes, el valor de esas horas puede aparecer en otro barrio. Seguiría el siguiente expediente que se adelanta gracias al hueco libre. Si el mismo equipo consigue resolver dos fugas donde antes resolvía una, el beneficio puede justificar el servicio aun con el mismo gasto mensual de personal. Lo comprobaría con intervenciones terminadas y una muestra de las que volvieron a abrirse.
+
+## Un cierre necesita confirmación de campo
+
+Sabesp prestaba servicios de agua y alcantarillado en 375 municipios de São Paulo al cierre de 2025. [Su Form 20-F](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) documenta esa escala, pero no una IA que gestione fugas. El reto del ejemplo es verificar que una reparación realmente cerró el aviso antes de abrir otra vez la calle.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/umbral-operativo.html", anim_shell="on") }}
+
+Supón 100 avisos de pérdida de agua en un distrito durante un mes. Un aviso puede describir una fuga visible, baja presión o un medidor defectuoso. El gráfico mide cuántos casos se resuelven en 24 horas con evidencia de reparación o diagnóstico. Estos valores son hipótesis y no resultados de Sabesp. La prioridad es separar una respuesta enviada de una avería efectivamente cerrada.
+
+Con 80 resoluciones confirmadas, el equipo puede mantener el flujo y revisar los 20 restantes por gravedad y riesgo sanitario. La decisión de cerrar exige una lectura de presión, inspección o confirmación del vecino, no solo el parte del contratista. Una cuadrilla queda liberada para atender el siguiente aviso cuando el registro identifica ubicación y segmento de red.
+
+Con 55, casi la mitad de los avisos requiere más de un día. El jefe debe priorizar hospitales, escuelas, riesgo de inundación y barrios con cortes repetidos, y revisar si el sistema asignó mal la zona o duplicó reportes del mismo punto. Una respuesta automática que promete visita no reduce el tiempo hasta la restauración.
+
+Con 30, el canal deja 70 casos sin confirmación al día siguiente. No se debe cerrar la incidencia ni reasignar cuadrillas con base en una etiqueta de “probable reparación”. Se conserva una ruta de escalado humano, se valida la dirección y se comunica una hora de actualización realista. Un incidente sin resolver puede producir daño a vivienda, desperdicio de agua y reclamos regulatorios.
+
+El denominador incluye todos los avisos elegibles y deduplica reportes por tramo y ventana. Registrar hora de aviso, despacho, llegada, reparación, restablecimiento, causa, cliente afectado y recontacto. Separar reparación de agua potable y saneamiento, porque el riesgo y las pruebas de cierre cambian. El Form 20-F confirma cobertura municipal, no el volumen ni la mezcla de avisos.
+
+Una herramienta de priorización se amplía si acorta tiempo a reparación verificada sin dejar barrios con menos conectividad atrás. Si solo acelera la clasificación, el cuello puede seguir en permisos, cuadrillas o repuestos. Antes de hablar de IA desplegada, Sabesp tendría que publicar canales, cobertura, validación y resultados por tipo de avería. La decisión final de seguridad y reapertura sigue en manos del responsable operativo.
 
 ## El cierre que puede contradecir un vecino
 

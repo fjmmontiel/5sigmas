@@ -4,7 +4,7 @@ seo_title: Petrobras · A picture of the seabed that arrives on Monday
 description: The first phase of the Mero project covered 222 km². How to distinguish a faster image from an earlier decision by the team using it.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -145,6 +145,24 @@ Twenty-six days leave $360,000. If capacity commitments still require paying eig
 There is an alternative to cancellation. If the consortium has already paid for the eight-day reservation, it may be able to use those days for an acquisition it would otherwise have bought separately. At a hypothetical &#36;30,000 per alternative day and five usable days, the project recovers &#36;150,000 of capacity. Before recognising it I would look for the second purchase order that was withdrawn and check whether the contract permits redeploying the vessel.
 
 That alternative use may benefit another field with different partners. In that case I would ask who receives the credit, who pays for additional mobilisation and what cost stays with Mero. The saving visible on the operator’s global schedule can differ from what Libra participants see when they receive their settlement.
+
+## A repeat survey that justifies the next step
+
+Petrobras and its partners describe a permanent seismic network at Mero and planned investment near US$450 million. [The announcement](https://agencia.petrobras.com.br/w/negocio/petrobras-investir%C3%A1-us-450-milh%C3%B5es-no-maior-projeto-de-monitoramento-s%C3%ADsmico-mundial) confirms a first phase of 460 km over 222 km² and says the data will support better field management. Production gains remain an expectation, not a published result.
+
+{{ include_html("snippets/analisis-de-empresas/latam/petrobras/umbral-operativo.html", anim_shell="on") }}
+
+Assume seismic interpretation recommends repeating a survey in one area before changing a well location. Repetition costs platform and processing time, but a poor drilling decision may cost much more. The chart compares three hypothetical additional survey costs in millions of dollars. They are not Mero costs or returns attributed to PRM.
+
+At US$2m additional cost, a repeat may be justified if it reduces uncertainty in a structure affecting a high-value decision. Document the expected new data, how it changes the model and the threshold to proceed or stop. AI may help review signals, but a geophysicist validates interpretation and quality before a well is authorized.
+
+At US$8m, the survey must answer material uncertainty that continuous monitoring cannot resolve. Compare its cost with expected information value, production timing and dry-hole risk. If it does not change the alternatives map, do not repeat by inertia. A permanent system does not make compute, storage or subsea intervention free.
+
+At US$20m, a repeat may displace other field work or increase operating exposure. Require formal justification, independent review and comparison with prior data. If the model cannot distinguish fluid movement from noise or instrument change, do not scale. Error costs include tied-up investment, delay and subsea operating risk.
+
+The test should record available data, acquisition date, coverage, resolution, model parameters, alternative interpretations, final decision and observed outcome. Linking repeated signals to later wells and production requires time windows and cautious attribution. The announcement confirms infrastructure and planned investment but gives no production result from which to calculate financial return.
+
+Authorize the next step when seismic data reduces uncertainty that changes a production decision, with cost and risk compared. If the recommendation changes and independent validation agrees, proceed in stages. If the decision stays the same, keep monitoring and do not buy another survey. The announced US$450m is consortium investment, not AI-guaranteed savings.
 
 ## What changed on Monday
 

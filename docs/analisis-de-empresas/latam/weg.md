@@ -4,7 +4,7 @@ seo_title: WEG · ¿Qué hizo vibrar el motor?
 description: Qué cambió en la planta de Honda en Manaos con los sensores de WEG y cómo comprobar si un diagnóstico llega a tiempo para pedir repuestos.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -124,6 +124,22 @@ Buscaría también en los partes de reparación los fallos que nunca generaron u
 [ABB cuenta un episodio de enero de 2020 en una planta de Tarmac en el sur de Gales](https://new.abb.com/news/detail/87000/smart-sensors-proven-to-prevent-failures-at-south-wales-aggregate-works). Sus sensores identificaron deterioro de los rodamientos en un motor de 132 kilovatios que movía una bomba de una torre de refrigeración. El equipo pudo sustituirlos durante una parada programada. El relato reúne tres elementos que buscaría en la prueba de cualquier fabricante, una máquina identificable, un componente concreto y una intervención fechada respecto al calendario de producción.
 
 Para comparar la oferta de ABB con la de WEG pediría a ambos proveedores expedientes similares y una muestra de avisos que el taller acabó descartando. La publicación de ABB aclara qué hizo mantenimiento. Sigue siendo necesario estimar si una inspección ordinaria habría detectado el mismo desgaste a tiempo. Una orden preventiva ya abierta antes de la alerta cambiaría el valor que se puede atribuir al sensor.
+
+## Activos listos para confiar en la señal
+
+El [folleto WEGscan de WEG](https://static.weg.net/medias/downloadcenter/h5b/hc7/WEG-WEGscan-brochure-50135372-es.pdf#page=4) describe medición de temperatura, vibración triaxial y campo magnético, con análisis en nube y diagnóstico por IA. La capacidad del producto no prueba que cada señal instalada sea utilizable. Antes de comparar fallos detectados, mediría cuántos motores del piloto pasan una verificación de instalación y configuración que vincule la alarma con el activo correcto.
+
+{{ include_html("snippets/analisis-de-empresas/latam/weg/umbral-operativo.html", anim_shell="on") }}
+
+Prepararía cien motores del mismo rango de potencia y asignaría un identificador a sensor, motor y punto de montaje. El técnico registraría orientación, fijación, conectividad, umbral de vibración, temperatura de referencia y datos nominales. Un activo cuenta como listo cuando transmite una lectura estable que puede localizarse en la plataforma y el valor coincide con un instrumento de referencia dentro de tolerancia fijada previamente. Un sensor conectado no demuestra un diagnóstico correcto.
+
+La gráfica muestra 50, 75 u 90 instalaciones listas de cada cien. Son escenarios hipotéticos para decidir si la planta amplía el piloto o corrige primero el montaje. Con 50 listas, detendría expansión y corregiría cableado, fijación o registro de activo. Con 75, aislaría fallos por ubicación y repetiría puesta en marcha en equipos críticos. Con 90, podría iniciar evaluación diagnóstica, manteniendo las otras diez unidades fuera de cualquier conclusión sobre confiabilidad. No son tasas declaradas por WEG.
+
+El control separaría sensor defectuoso de instalación incompleta y lectura no interpretable por proceso. Compararía la lectura con un acelerómetro calibrado tras instalación y después de una semana de operación. Una bomba o un rodamiento pueden transmitir vibración externa que el motor no originó. Dejaría constancia del punto de medida, carga, velocidad y fecha para no atribuir una alerta al activo vecino.
+
+Un umbral mal configurado crea dos costos. Una alarma demasiado sensible manda técnicos a equipos sanos y satura la cola. Una alarma demasiado laxa oculta cambios que merecían inspección. Mediría falsos avisos, fallos confirmados, horas de parada y tiempo hasta diagnóstico por mil horas de motor observado. El reporte separaría módulos de diagnóstico del sensor, del especialista y de intervención humana. Sin exposición y resultado posterior no hay evidencia de mantenimiento predictivo efectivo.
+
+La compra cambia si una instalación que cumple el protocolo produce lecturas repetibles y diagnósticos comprobables frente al mantenimiento rutinario. Si la cobertura inicial se queda en 50 de cien, el coste adicional del sensor no gana por sí mismo disponibilidad. A 90 instalaciones verificadas, la planta estaría lista para estudiar predicción, no para afirmar que evitó paradas. WEG tendría que presentar fallos hallados, falsos positivos, duración de seguimiento y comparador antes de convertir la especificación del folleto en promesa de resultado.
 
 ## La lista de materiales que acompaña al sensor
 

@@ -4,7 +4,7 @@ seo_title: AXIA Energia · Cuatro mil obligaciones y una fecha que cambia
 description: AXIA Energia invirtió 1,8 millones de reales en Sigma para seguir unas 4.000 obligaciones ambientales. ¿Cómo detectaría una fecha nueva?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ Es una prueba hipotética para Sigma, la plataforma de gestión ambiental que AX
 ## Dos negocios al otro lado del interruptor
 
 AXIA genera electricidad y la transporta. Cuando presentó Sigma gestionaba 81 instalaciones de generación, 414 subestaciones y más de 74.000 kilómetros de líneas de transmisión. Sus activos se extendían por cinco biomas de Brasil. La [descripción de la red](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1) ayuda a entender por qué una misma empresa trata con distintas autoridades ambientales.
+
+<figure>
+  <img src="/assets/images/axia-energia/contexto.jpg" width="3488" height="2616" loading="lazy" decoding="async" alt="Subestación eléctrica de Eletrobras en Campos Novos, Santa Catarina, con transformadores y equipos de alta tensión">
+  <figcaption>Subestación de Eletrobras en Campos Novos, Brasil, en 2011. La imagen muestra un activo de red. Para seguir una obligación ambiental hay que identificar la licencia que corresponde a la instalación, el plazo y la evidencia de cumplimiento. Se desconoce si esta instalación utiliza Sigma.<br><small><a href="https://commons.wikimedia.org/wiki/File:Campos_Novos_Subesta%C3%A7%C3%A3o_Eletrobr%C3%A1s.JPG">Deyvid Setti and Eloy Olindo Setti · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/axia-energia/red.html", anim_shell="on") }}
 
@@ -162,6 +167,22 @@ El responsable ambiental conservaría el texto sustituido y la interpretación a
 Buscaría en qué informes mensuales se utilizó la primera tabla. Si ya se había compartido con dos oficinas, el expediente de rectificación incluiría la confirmación de ambas y la fecha en que actualizaron sus resultados. La mesa central puede ver el fichero corregido en segundos y mantener durante semanas una cifra antigua en el documento que recibe el responsable de generación.
 
 Para comprobar la calidad del análisis generativo pediría que la respuesta indique expresamente la versión consultada y enlace a la celda o página relevante. La probaría con dos preguntas formuladas de manera casi idéntica, qué se sabía cuando se firmó el informe y cuál es el resultado vigente. Una respuesta diferente a cada pregunta puede ser exactamente el comportamiento que se busca.
+
+## Obligaciones con evidencia lista antes del plazo
+
+AXIA informa en su [comunicado sobre Sigma](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1) que la plataforma integra documentos y bases para apoyar más de 4.000 condicionantes vinculadas a unas 400 licencias. La empresa enumera mayor trazabilidad y mitigación de riesgos entre beneficios esperados, sin publicar cumplimiento antes y después. La prueba de control sería verificar qué obligaciones tienen fuente, responsable, plazo y evidencia preparada antes del vencimiento.
+
+{{ include_html("snippets/analisis-de-empresas/latam/axia-energia/umbral-operativo.html", anim_shell="on") }}
+
+Seleccionaría cien condicionantes de instalaciones y biomas distintos, dejando claro que la muestra no representa todas las más de cuatro mil obligaciones. Para cada registro, un especialista identificaría licencia y autoridad, texto vigente, activo, responsable, fecha límite, evidencia exigida y estado de envío. Contaría como expediente preparado solo el que permita abrir el documento fuente y reconocer quién debe presentar qué y cuándo. Un resumen generado sin referencia documental no sería evidencia suficiente.
+
+Los tres estados de la gráfica son 40, 70 y 90 expedientes preparados de cien. Con 40, no reduciría revisión manual y atendería primero obligaciones cuyo incumplimiento pueda suspender una operación o requerir intervención urgente. Con 70, asignaría la cola por responsable y fecha y pediría segunda revisión en expedientes críticos. Con 90, probaría ampliar Sigma a otra región, pero mantendría auditoría de fuentes desactualizadas y obligaciones reabiertas. Son supuestos, no resultados reportados por AXIA.
+
+Una condicionante puede cambiar tras renovar una licencia, una resolución de autoridad o una modificación de activo. El control de versiones debe mostrar la fuente vigente y qué parte del calendario cambió. Antes de cerrar la obligación, otra persona revisaría el expediente de evidencia y comprobaría que corresponde al periodo y activo adecuados. Si un documento está asociado a dos plantas por error, una tasa alta de lectura no evitará el incumplimiento. La prueba conserva excepciones en lugar de esconderlas en un promedio.
+
+El error puede costar retraso de inversión, gasto correctivo, sanción o una autorización operativa limitada. AXIA dice que Sigma monitorea obligaciones y puede anticipar riesgos, pero el anuncio no indica alertas verdaderas, multas evitadas, horas ahorradas o auditoría de la herramienta. Mediría obligaciones vencidas sin evidencia, avisos confirmados, tiempo de revisión y reaperturas por cada cien expedientes. Compararía equipos y obligaciones de riesgo semejante, sin confundir cierre de tarea con cumplimiento aceptado por autoridad.
+
+La decisión de ampliar la inversión de R$1,8 millón depende de que Sigma reduzca trabajo repetido y haga más visible el riesgo sin rebajar la calidad de evidencia. Si automatiza búsqueda pero especialistas reconstruyen la fuente fuera del sistema, el ahorro esperado no se materializa. Si se acerca a 90 expedientes listos y bajan reaperturas críticas, la dirección podría extenderlo con control de cambio. La tesis exige un recibo auditable por obligación, no solo una pantalla consolidada.
 
 ## La evidencia de una visita
 

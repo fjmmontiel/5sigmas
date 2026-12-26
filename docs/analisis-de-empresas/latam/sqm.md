@@ -4,7 +4,7 @@ seo_title: SQM · La cola de camiones que desaparece de la báscula
 description: SQM y Migtra llevaron las previsiones de llegada a la zona de descarga. Cuatro camiones muestran cómo distinguir el tiempo que se gana de la cola que se desplaza.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -58,6 +58,11 @@ La mercancía que viaja hacia una instalación para continuar el proceso tiene o
 ## Dos problemas detrás de la voz
 
 El primer trabajo consiste en entender la consulta. Contar todos los vehículos que van a Coya Sur dará una respuesta equivocada si el supervisor solo quiere los que transportan silvinita. El segundo consiste en predecir la llegada. La aplicación puede entender la pregunta perfectamente y equivocarse porque la última posición registrada tiene media hora.
+
+<figure>
+  <img src="/assets/images/sqm/contexto.jpg" width="4256" height="2832" loading="lazy" decoding="async" alt="Tuberías de polietileno para conducir salmuera desde pozos de SQM hacia las pozas de evaporación del Salar de Atacama">
+  <figcaption>Tuberías de SQM en el salar de Atacama. Conducen salmuera desde los pozos hasta las pozas de evaporación. El caso de voz se refiere a otra parte de la operación, donde cada consulta debe vincularse a una carga concreta.<br><small><a href="https://commons.wikimedia.org/wiki/File:SQM_Brine_pipelines,_Salar_de_Atacama.jpg">Chris Hunkeler · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/sqm/carga.html", anim_shell="on") }}
 
@@ -136,6 +141,20 @@ Para atribuir un ahorro a la voz seguiría la consulta desde la primera pregunta
 Supongamos que antes había cien consultas de cuatro minutos al despacho. Después llegan cien al asistente y veinte de ellas vuelven al despacho. Las dudas que quedan son más complejas y duran diez minutos cada una. La caída en llamadas humanas es del 80 %, mientras que los minutos de atención pasan de 400 a 200. Si además hay que revisar diez conversaciones de cinco minutos, el tiempo recuperado queda en 150 minutos.
 
 Para una operación repartida entre turnos querría saber en qué momento se atienden las llamadas y cuándo se revisan. Si el despacho gana dos horas por la mañana y quien verifica las grabaciones tiene que quedarse después de su jornada, el ahorro de tiempo conjunto puede ir acompañado de un aumento del gasto en horas extra. Esa factura pertenece a la decisión de mantener el canal de voz.
+
+## La consulta no confirma la operación
+
+SQM y Migtra describieron ArmonIA como un asistente de voz para consultar datos de camiones en ruta, carga, distancia y hora estimada de llegada. [El comunicado de lanzamiento](https://www.sqm.com/en/press-center/news/chilean-startup-and-sqm-launch-first-mining-logistics-virtual-voice-assistant/) proyectó 28 supervisores iniciales frente a una operación de 400 camiones y 1.400 movimientos diarios, pero no publicó cuántas consultas terminaron en una carga confirmada. La prueba importante es si la respuesta de voz llega hasta el registro de operación que el supervisor puede usar.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sqm/umbral-operativo.html", anim_shell="on") }}
+
+Una pregunta bien interpretada puede seguir siendo insuficiente para cambiar un turno. El camión pudo llegar a otra faena, la carga pudo variar o el conductor pudo perder cobertura después de la respuesta. Si un supervisor reorganiza una cola con una ETA vieja, la información de voz aumenta confianza sin actualizar el despacho. Separaría el resultado de reconocimiento de intención del resultado físico: quién llegó, qué cargó y qué puerta registró el movimiento.
+
+El gráfico es hipotético y cubre cien consultas de despacho. Con respuesta de voz sin confirmación posterior, supongo que 68 se vinculan a una operación de carga o descarga confirmada y 32 requieren una llamada o búsqueda manual. Si cada consulta incluye identificador de camión y faena, 85 quedan enlazadas y 15 siguen sin cierre. Si además el operador confirma la operación en el punto de carga y anota hora y tipo de movimiento, 94 se concilian y 6 quedan pendientes. Son consultas simuladas, no datos de ArmonIA.
+
+El umbral para usar la voz en decisiones de secuencia sería como máximo diez consultas por cien sin confirmación de operación. La respuesta sin cierre queda muy por encima y debe servir solo como referencia. El identificador reduce el trabajo pendiente, pero quince casos todavía rebasan el límite. La confirmación en punto de carga lo cumple en el ejemplo y permite una prueba supervisada. No cambiaría la cola de camiones solo porque el sistema haya entendido la pregunta.
+
+En un piloto real registraría audio o transcripción según las reglas de privacidad, identidad del vehículo, faena, consulta, hora estimada que se mostró, hora real de llegada, carga, descarga y modificación de secuencia. Mediría errores de intención aparte de errores de llegada y de operación. También conservaría grupos de consultas en que el conductor recibe la respuesta habitual, para saber si la voz reduce tiempo de coordinación o solo agrega otro canal. La tesis cambiaría si las operaciones enlazadas aumentan y el tiempo de espera facturado cae sin más movimientos vacíos ni trabajo de despacho. El comunicado confirma el diseño y el uso de terreno descrito, no ese resultado.
 
 ## Lo que explica el precio del litio
 

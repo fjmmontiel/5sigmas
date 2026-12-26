@@ -4,7 +4,7 @@ seo_title: Ecopetrol · Por qué la cuenta de la IA da un 7 %
 description: Ecopetrol atribuye 3,5 millones de dólares a la IA en 2025. Una bomba de crudo explica por qué calcula el retorno a cinco años.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -158,6 +158,24 @@ Mantenimiento registraría qué avería esperaba, cuándo se habría intervenido
 Pediría la lista de órdenes tal como estaba antes del cambio y justo después. Si una bomba pasa del puesto once al primero y solo hay una cuadrilla, otra instalación puede quedar fuera de la jornada. Para reconocer el beneficio habría que revisar también el resultado de la orden desplazada. Un ahorro local de 30.000 dólares acompañado de un sobrecoste de 40.000 en otra estación deja al grupo con una pérdida de 10.000.
 
 La persona que autorizó el cambio debería poder explicar qué información adicional recibió y qué habría hecho de haber seguido el calendario anterior. Si la prioridad se corrige después, conservaría la primera clasificación para evaluar el modelo y la rectificación para reconstruir el resultado operativo. Sobrescribir el dato inicial dejaría al sistema un historial artificialmente limpio.
+
+## Convertir energía ahorrada en coste verificable
+
+Ecopetrol atribuyó a Cenit 0,21 PJ de ahorro de energía y 41.644 toneladas de CO₂e evitadas. [El comunicado corporativo](https://www.ecopetrol.com.co/wps/portal/Home/es/noticias/detalle/ecopetrol-ahorro-gas-y-energia-equivalente-al-consumo-anual-de-mas-de-1-millon-de-hogares) no identifica qué intervención produjo cada parte del ahorro. Para autorizar un proyecto, finanzas necesita una orden, un contador, una línea base y el precio de energía del periodo.
+
+{{ include_html("snippets/analisis-de-empresas/latam/ecopetrol/umbral-operativo.html", anim_shell="on") }}
+
+Imagina una intervención en una estación de bombeo que registra consumo de gas antes y después del mantenimiento. El ahorro útil se calcula con energía normalizada por caudal y horas de operación, no comparando dos facturas de meses con volúmenes distintos. El gráfico presenta gigajulios evitados por mes frente a un objetivo de ahorro hipotético de 100 GJ. No descompone los 0,21 PJ corporativos.
+
+Con 120 GJ evitados al mes, el equipo puede mantener el cambio si el contador calibrado confirma que la estación movió un caudal equivalente y la orden de trabajo identifica equipos ajustados. Multiplicar por la tarifa y restar costo de mantenimiento da el beneficio neto. Sin esas pruebas, la cifra no se debe cargar al proyecto de IA.
+
+Con 80 GJ, el ahorro queda por debajo de la base de 100. El responsable revisa caudal, presión, combustible y horas de parada antes de atribuir el resultado a un modelo. Puede que la operación cambie por demanda o estación. La decisión es repetir una ventana comparable y no usar el equivalente de hogares como cálculo financiero.
+
+Con 40 GJ, la mejora resulta pequeña y podría quedar consumida por coste de sensor, inspección o intervención. Si el activo tiene alta criticidad o emisiones, el caso puede seguir siendo prioritario, pero requiere razón operacional independiente del ahorro. La orden debe documentar hallazgo, predicción, acción, condición posterior y quién aprobó continuar.
+
+El control adecuado compara el mismo equipo y régimen, incluye energía de entrada y salida, caudal, presión, horas, paradas y clima cuando afecte. Se revisan duplicidades con otras iniciativas y se valida el factor de emisiones usado. El comunicado corporativo da un total de Cenit, no auditoría de cada intervención ni un reparto por mantenimiento predictivo.
+
+Extender analítica se justifica si la energía normalizada y el costo caen de forma repetible frente a control comparable, sin bajar servicio ni seguridad. Si el ahorro se explica por menor producción, no es eficiencia. Finanzas y operaciones aprueban con evidencia de contador, baseline y orden cerrada. La cifra publicada puede contextualizar escala, no probar retorno de un sistema específico.
 
 ## Cinco años de equipos distintos
 

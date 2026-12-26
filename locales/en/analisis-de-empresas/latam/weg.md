@@ -4,7 +4,7 @@ seo_title: WEG · What made the motor shake?
 description: What changed at Honda’s Manaus plant with WEG sensors and how to test whether a diagnosis arrives in time to order spare parts.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -107,6 +107,22 @@ I would also check repair logs for failures that never triggered an alert. If th
 [ABB describes a January 2020 incident at a Tarmac plant in South Wales](https://new.abb.com/news/detail/87000/smart-sensors-proven-to-prevent-failures-at-south-wales-aggregate-works). Its sensors identified bearing deterioration in a 132-kilowatt motor driving a cooling tower pump. The team was able to replace them during scheduled downtime. The account combines three elements I would seek in any supplier’s trial, an identifiable machine, a specific component and an intervention placed on the production calendar.
 
 To compare ABB’s offer with WEG’s I would request similar files from both suppliers and a sample of alerts eventually dismissed by the workshop. ABB’s account clarifies what maintenance did. We still need to estimate whether ordinary inspection would have caught the same wear in time. A preventive order already open before the alert would change the value attributable to the sensor.
+
+## Assets ready for a trusted signal
+
+WEG’s [WEGscan brochure](https://static.weg.net/medias/downloadcenter/h5b/hc7/WEG-WEGscan-brochure-50135372-es.pdf#page=4) describes temperature, three-axis vibration and magnetic-field measurement, with cloud analysis and AI diagnosis. Product capability does not prove that every installed signal is usable. Before comparing detected failures, I would measure how many pilot motors pass an installation and configuration check that links each alert to the correct asset.
+
+{{ include_html("snippets/analisis-de-empresas/latam/weg/umbral-operativo.html", anim_shell="on") }}
+
+I would prepare one hundred motors in the same power range and assign an identifier to each sensor, motor and mounting point. The technician would record orientation, fastening, connectivity, vibration threshold, reference temperature and nameplate data. An asset counts as ready when it sends a stable reading that can be located in the platform and matches a reference instrument within a tolerance set in advance. A connected sensor alone does not establish a correct diagnosis.
+
+The chart shows 50, 75 or 90 installations ready out of one hundred. These are hypothetical states for deciding whether the plant expands the pilot or fixes installation first. At 50 ready, I would stop expansion and correct wiring, mounting or asset records. At 75, I would isolate failures by location and recommission critical equipment. At 90, I would begin diagnostic evaluation while keeping the remaining ten units out of any reliability conclusion. These are not WEG rates.
+
+The control must separate sensor failure from incomplete installation and from a reading that process conditions make uninterpretable. I would compare readings with a calibrated accelerometer after installation and after one week of operation. A pump or bearing can transmit external vibration that the motor did not cause. I would preserve measurement point, load, speed and date so a misalignment alert is not assigned to a neighboring asset.
+
+A poorly configured threshold creates two costs. An overly sensitive alert sends technicians to healthy equipment and overloads the queue. An overly loose threshold can hide a change that deserved inspection. I would measure false alerts, confirmed failures, downtime and time to diagnosis per thousand motor-hours observed. The report would separate sensor diagnostics, specialist modules and human intervention. Without exposure and later outcomes, effective predictive maintenance remains unproven.
+
+The buying decision changes if an installation that meets the protocol produces repeatable readings and verifiable diagnoses compared with routine maintenance. If initial coverage is 50 of one hundred, extra sensors alone do not improve availability. At 90 verified installations, the plant is ready to study prediction, not claim avoided downtime. WEG would need confirmed failures, false positives, follow-up duration and a comparator before turning the brochure specification into a result promise.
 
 ## The parts list behind the sensor
 

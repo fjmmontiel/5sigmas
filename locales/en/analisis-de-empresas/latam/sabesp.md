@@ -4,7 +4,7 @@ seo_title: Sabesp · Two calls about the same leak
 description: Sabesp uses IBM Watson AI in its contact centre. Two calls about one leak illustrate how to measure the service each resident receives.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -149,6 +149,24 @@ Avoiding 365 visits leaves 9,100 reais. Sixty-five trips reinstated to check oth
 I would ask for a breakdown of the illustrative R&#36;140 per trip. If R&#36;90 covers staff already on a contracted shift and R&#36;50 covers transport and other variable costs, eliminating 365 trips frees capacity valued at R&#36;32,850 and avoids a further R&#36;18,250 in payments. For a cash decision the question is how much of the first amount lets the utility cancel overtime or outside services.
 
 When crews have a backlog, those hours may create value in another neighbourhood. I would follow the next job moved forward because of the free slot. If the same crew resolves two leaks where it used to resolve one, the benefit may justify the service even with unchanged monthly staffing costs. I would check completed interventions and a sample of those reopened.
+
+## A closure needs field confirmation
+
+Sabesp provided water and sewage services in 375 municipalities in São Paulo at the end of 2025. [Its Form 20-F](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) documents that scale, but not AI for leak handling. This example asks how to confirm a repair really closed a report before reopening the street.
+
+{{ include_html("snippets/analisis-de-empresas/latam/sabesp/umbral-operativo.html", anim_shell="on") }}
+
+Assume 100 water-loss reports arrive in one district during a month. A report might describe a visible leak, low pressure or a faulty meter. The chart measures how many cases are resolved within 24 hours with repair or diagnosis evidence. These are assumptions, not Sabesp results. The priority is to separate a sent reply from a fault actually closed.
+
+At 80 confirmed resolutions, the team can keep the workflow and triage the remaining 20 by severity and health risk. Closure requires a pressure reading, inspection or resident confirmation, not only a contractor’s work note. A crew is released for the next report when the record identifies location and network segment.
+
+At 55, almost half the reports take more than a day. The manager should prioritize hospitals, schools, flood risk and repeat outages, and check whether the system misassigned an area or duplicated reports at one location. An automated reply promising a visit does not shorten restoration time.
+
+At 30, the channel leaves 70 cases unconfirmed the next day. Do not close an incident or reassign a crew based on a “likely repaired” label. Keep a human escalation path, validate the address and communicate a realistic update time. An unresolved incident can damage homes, waste water and trigger regulatory complaints.
+
+The denominator includes every eligible report and deduplicates reports by segment and time window. Record report, dispatch, arrival, repair, restoration, cause, affected customer and recontact timestamps. Separate drinking-water repairs from sewage because risk and closure evidence differ. The Form 20-F confirms municipal coverage, not report volume or case mix.
+
+Expand a prioritization tool only if verified repairs happen sooner without leaving less-connected neighborhoods behind. If it only speeds classification, the bottleneck may remain permits, crews or parts. Before claiming deployed AI, Sabesp would need to publish channels, coverage, validation and results by fault type. The operations lead retains the safety and street-reopening decision.
 
 ## A closure residents can dispute
 

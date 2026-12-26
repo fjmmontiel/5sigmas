@@ -4,7 +4,7 @@ seo_title: Vale · Tres horas para el motor del molino 03
 description: En Vale Day 2026 un asistente relacionó el consumo eléctrico y la vibración de un motor en Tubarão. Qué ocurrió en la simulación y qué queda por medir.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -158,6 +158,22 @@ Taller identificaría la pieza intervenida y lo observado. Producción contrasta
 El técnico que abrió el equipo tendría tres respuestas útiles para la persona que entrena el modelo. Encontró el daño previsto, encontró un daño distinto o pudo comprobar la pieza y estaba bien. Mantendría una cuarta categoría para los casos en que el taller pospuso la apertura. Si estos últimos se archivan como falsas alarmas, el sistema aprenderá a restar importancia a las señales de máquinas que precisamente estaban demasiado ocupadas para detenerse.
 
 El informe de cierre conservaría también la primera semana completa tras el arranque. Un descenso de consumo inmediatamente después de la intervención puede coincidir con una carga ligera durante la puesta en marcha. Buscaría la primera jornada en que el molino vuelve a tratar un tonelaje y una granulometría comparables. Si la vibración mejora pero el consumo se mantiene alto, cerraría la incidencia mecánica y dejaría abierta la investigación de energía.
+
+## Inspección antes del plazo sugerido
+
+En la simulación pública de [Vale Day 2026](https://www.vale.com/en/w/vale-day-2026-artificial-intelligence-tubarao/-/categories), un molino de pellets mostraba 1,3 kWh/t sobre presupuesto junto a una alerta de vibración. El asistente propuso revisar el rodamiento dentro de tres días y reservar unas tres horas en la siguiente ventana de mantenimiento. El ejemplo no prueba un fallo evitado. La prueba operativa sería cuánto tarda una persona en revisar la alerta y dejar evidencia técnica antes del plazo sugerido.
+
+{{ include_html("snippets/analisis-de-empresas/latam/vale/umbral-operativo.html", anim_shell="on") }}
+
+Tomaría cien alertas de rodamientos generadas en un periodo, con el equipo, fecha, fuente de señal y estado de mantenimiento identificados. El reloj comienza cuando aparece la recomendación y se detiene cuando un técnico registra la inspección, una medida de vibración y la disposición del equipo. No contaría como cierre una notificación enviada al planificador ni una orden de trabajo creada sin inspección. La pantalla debe permitir reconstruir quién aceptó el riesgo y por qué.
+
+La gráfica compara horas hasta inspección con el límite de 72 horas citado en la demostración. Los estados de 24, 48 y 72 horas son hipótesis para probar la planificación, no tiempos observados en Tubarão. A 24 horas, mantenimiento podría aprovechar una parada breve ya prevista y solicitar una lectura de referencia. A 48 horas, confirmaría repuesto y ventana de línea. A 72 horas, escalaría la aprobación y revisaría si la señal empeoró. Un aviso que supera el límite requiere una nueva valoración.
+
+El técnico compararía vibración, temperatura, carga y consumo con la línea base de ese motor. La lubricación reciente puede reducir una lectura de vibración sin eliminar daño en el rodamiento, como advierte la simulación. También puede haber vibración externa o un sensor mal montado. El desmontaje, cuando se hace, deja evidencia diferente de la curva de sensores. Guardaría fotos, medida, componente extraído y diagnóstico final bajo el identificador del activo.
+
+Inspeccionar pronto consume tiempo de mantenimiento y puede causar una parada. Esperar demasiado puede convertir una revisión planificada en avería, aunque Vale no cuantifica un fallo evitado en el caso presentado. Separaría horas de inspección, horas de parada productiva, repuesto utilizado y costo realizado. También revisaría alertas que no encontraron desgaste y las que se cerraron sin revisar. Una recomendación acertada no determina por sí sola el valor del sistema.
+
+Vale mostró una secuencia entre consumo, vibración, costo estimado y aprobación humana. Para sostener la tesis de utilidad, un piloto tendría que demostrar que los avisos llevan a inspecciones documentadas dentro del plazo y que se encuentra una condición verificable. Si se alcanza 72 horas sin inspección o las falsas alarmas consumen ventanas, no ampliaría todavía. Cambiaría la decisión cuando la cadena de señal a intervención tenga evidencia auditable.
 
 ## El siguiente molino
 

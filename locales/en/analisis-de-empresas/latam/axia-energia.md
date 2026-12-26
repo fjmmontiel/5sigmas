@@ -4,7 +4,7 @@ seo_title: AXIA Energia · Four thousand obligations and one date change
 description: AXIA Energia invested R$1.8 million in Sigma to track about 4,000 environmental obligations. How would it spot a new deadline?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ This is a hypothetical test for Sigma, the environmental management platform tha
 ## Two businesses behind the light switch
 
 AXIA generates electricity and transmits it. When it introduced Sigma, it managed 81 generation facilities, 414 substations and over 74,000 kilometres of transmission lines. Its assets spanned five Brazilian biomes. The [description of the network](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1) helps explain why one company deals with several environmental authorities.
+
+<figure>
+  <img src="/assets/images/axia-energia/contexto.jpg" width="3488" height="2616" loading="lazy" decoding="async" alt="Eletrobras substation in Campos Novos, Santa Catarina, with transformers and high-voltage equipment">
+  <figcaption>An Eletrobras substation in Campos Novos, Brazil, in 2011. Tracking an environmental obligation means matching the site to its licence, deadline and evidence of compliance. Whether this particular installation uses Sigma is unknown.<br><small><a href="https://commons.wikimedia.org/wiki/File:Campos_Novos_Subesta%C3%A7%C3%A3o_Eletrobr%C3%A1s.JPG">Deyvid Setti and Eloy Olindo Setti · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/axia-energia/red.html", anim_shell="on") }}
 
@@ -145,6 +150,22 @@ The environmental lead would retain superseded text and approved interpretation.
 I would trace which monthly reports used the first table. If it had already gone to two offices, the correction file would include acknowledgement from both and the date they updated their figures. The central desk can see a corrected file in seconds while an old figure persists for weeks in the document received by the generation manager.
 
 To test the quality of generative analysis I would require the answer to identify the version consulted and link to the relevant cell or page. I would test two nearly identical questions, what was known when the report was signed and what the current result is. A different answer to each question can be exactly the behaviour required.
+
+## Obligations with evidence ready before the deadline
+
+AXIA says in its [Sigma announcement](https://axia.com.br/w/axia-energia-investe-r-1-8-milh%C3%A3o-em-ia-generativa-para-gerenciar-mais-de-4-mil-condicionantes-ambientais-1) that the platform integrates documents and data sources to support more than 4,000 environmental conditions linked to about 400 licenses. It lists greater traceability and risk mitigation as expected benefits, but publishes no before-and-after compliance result. A control test would check which obligations have a source, owner, due date and evidence ready before expiry.
+
+{{ include_html("snippets/analisis-de-empresas/latam/axia-energia/umbral-operativo.html", anim_shell="on") }}
+
+I would select one hundred conditions across different facilities and biomes, making clear the sample does not represent all four thousand-plus obligations. For each record, a specialist would identify the license and authority, current text, asset, owner, deadline, required evidence and submission state. A file counts as prepared only when the source document opens and the reviewer can tell who must submit what and when. A generated summary without a document reference is not sufficient evidence.
+
+The chart shows 40, 70 or 90 prepared files out of one hundred. At 40, I would not reduce manual review and would first address obligations whose breach could suspend operations or require urgent environmental action. At 70, I would assign the queue by owner and date and require a second review for critical cases. At 90, I would test expanding Sigma to another region while auditing stale sources and reopened obligations. These are assumptions, not AXIA results.
+
+A condition can change after a license renewal, authority decision or asset modification. Version control must show the current source and which part of the calendar changed. Before closing an obligation, another person would inspect the evidence file and confirm it belongs to the right period and asset. If a document is incorrectly linked to two plants, a high text-recognition rate will not prevent non-compliance. The test must preserve exceptions rather than hide them in an average.
+
+The error can cost an investment delay, corrective spend, a penalty or a restricted operating authorization. AXIA says Sigma monitors obligations and can anticipate risks, but the announcement gives no confirmed alerts, fines avoided, hours saved or tool audit. I would measure overdue obligations without evidence, alerts confirmed by owners, review time and reopened cases per hundred files. I would compare similar teams and risk classes without confusing task closure with acceptance by an authority.
+
+The decision to extend the R$1.8 million investment depends on Sigma reducing repeated work and making risk more visible without lowering evidence quality. If it only automates search while specialists rebuild the source elsewhere, expected savings do not materialize. If it approaches 90 ready files and critical reopenings fall, management could extend it with change control. The thesis requires an auditable receipt for each obligation, not just a consolidated screen.
 
 ## Evidence of a visit
 

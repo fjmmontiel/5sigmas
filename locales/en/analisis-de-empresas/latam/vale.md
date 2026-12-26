@@ -4,7 +4,7 @@ seo_title: Vale · Three hours for the motor on mill 03
 description: At Vale Day 2026 an assistant linked energy use and motor vibration in Tubarão. What the simulation showed and what still needs measuring.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -141,6 +141,22 @@ Workshop staff would identify the serviced part and findings. Production would c
 The technician opening the equipment has three useful answers for the person training the model. The expected damage was found, different damage was found or the part was checked and proved sound. I would keep a fourth category for cases where the workshop deferred opening. If these are filed as false alarms, the system will learn to downplay signals from machines that were too busy to stop in the first place.
 
 The closing report would also keep the first full week after startup. A dip in consumption immediately after service can coincide with a light load during restart. I would look for the first day the mill returned to comparable tonnage and particle size. If vibration improved but power consumption stayed high, I would close the mechanical issue and keep the energy investigation open.
+
+## Inspection before the suggested deadline
+
+In Vale’s [Vale Day 2026 simulation](https://www.vale.com/en/w/vale-day-2026-artificial-intelligence-tubarao/-/categories), a pellet mill was 1.3 kWh/t over budget alongside a vibration alert. The assistant proposed inspecting the bearing within three days and reserving about three hours in the next maintenance window. The example does not prove a failure was avoided. The operating test is how long a person takes to review the alert and document technical evidence before the suggested deadline.
+
+{{ include_html("snippets/analisis-de-empresas/latam/vale/umbral-operativo.html", anim_shell="on") }}
+
+I would take one hundred bearing alerts over a period, identifying the asset, date, signal source and maintenance state. The clock starts when the recommendation appears and stops when a technician records the inspection, a vibration reading and the asset disposition. A notification to a planner or a work order created without inspection would not count as closure. The screen must make it possible to reconstruct who accepted the risk and why.
+
+The chart compares hours to inspection with the 72-hour limit cited in the demonstration. The 24, 48 and 72-hour states are hypotheses for planning, not Tubarão observations. At 24 hours, maintenance could use a short scheduled stop and request a baseline reading. At 48 hours, I would confirm a spare and production window. At 72 hours, I would escalate approval and check whether the signal worsened. An alert that passes the limit requires reassessment.
+
+A technician would compare vibration, temperature, load and consumption with that motor’s baseline. Recent relubrication can lower vibration without removing bearing damage, as the simulation warns. External vibration or a poorly mounted sensor may also explain a signal. Disassembly, when performed, provides evidence distinct from the sensor curve. I would retain photos, measurements, the removed component and final diagnosis under the asset identifier.
+
+Early inspection costs maintenance time and may cause a stop. Waiting can turn a planned check into a failure, although Vale does not quantify an avoided failure here. I would separate inspection hours, production downtime, spare used and realized cost. I would also review alerts that found no wear and cases closed without inspection. One correct recommendation cannot establish the system’s value.
+
+Vale showed a sequence linking consumption, vibration, estimated cost and human approval. To support the utility claim, a pilot would need to show that alerts lead to documented inspections within the deadline and that the team finds a verifiable condition. If 72 hours pass without inspection or false alerts consume maintenance windows, I would not expand yet. I would change the decision when the signal-to-intervention chain is auditable.
 
 ## The next mill
 

@@ -4,7 +4,7 @@ seo_title: LATAM Airlines · El billete que añade el asistente de IA
 description: Más de 52.000 personas probaron el planificador de LATAM en un mes. El precio al pagar y los billetes adicionales permiten evaluar su valor para la aerolínea.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -154,6 +154,20 @@ El cuadro de movimientos de intangibles del 20-F recoge 124,9 millones de dólar
 La aerolínea menciona un equipo de analítica e IA que trabaja en ofertas personalizadas, planificación de red, combustible y mantenimiento predictivo. El importe de software en desarrollo abarca proyectos de la compañía y el registro de intangibles deja fuera los costes que se reconozcan directamente como gasto. Falta un desglose que permita reconstruir cuánto se invirtió en el planificador y cuánto cuesta mantener una conversación adicional.
 
 Para valorar el uso compartido de Cosmos calcularía dos precios. El primero cubriría el coste adicional de servir las consultas de viajes, incluidas las búsquedas repetidas de disponibilidad. El segundo repartiría entre los proyectos el coste de mantener la plataforma y revisar la calidad de las respuestas. El primero orienta si conviene atender más consultas mañana. El segundo ayuda a decidir si se renueva el presupuesto el año que viene.
+
+## Quién vuelve a planificar
+
+La Memoria Integrada de LATAM indica que más de 52.000 personas usaron el agente de planificación de viajes durante su primer mes en beta. [La memoria 2025 de LATAM](https://s205.q4cdn.com/986550758/files/doc_downloads/2026/Memoria-Integrada-2025-LATAM.pdf#page=109) confirma alcance inicial y adopción, pero no dice cuántas personas regresaron ni cuántas reservaron un vuelo. La siguiente decisión de producto necesita distinguir una consulta curiosa de una herramienta que acompaña un segundo paso del viaje.
+
+{{ include_html("snippets/analisis-de-empresas/latam/latam-airlines/umbral-operativo.html", anim_shell="on") }}
+
+Una primera sesión puede servir para descubrir un destino y terminar ahí. Otra persona quizá vuelve cuando cambia una fecha, pierde una conexión o necesita comparar una cotización con millas. Sumar sesiones mezcla esos motivos y puede hacer que una respuesta repetida parezca un viajero nuevo. Para medir continuidad, seguiría usuarios únicos con consentimiento durante treinta días y separaría una nueva planificación de una repetición causada por un error o una cotización vencida.
+
+El gráfico es hipotético y representa tres pruebas de experiencia con cien usuarios únicos cada una. Si el agente solo sugiere destinos, supongo que 34 usuarios regresan a planificar dentro de treinta días y 66 no vuelven durante la ventana. Si permite guardar un itinerario con fechas y actividades, vuelven 53 y 47 no regresan. Si además actualiza la cotización antes de mostrar una alternativa y conserva el plan, vuelven 71 y 29 no regresan. Son cohortes didácticas, no los 52.000 usuarios reportados por LATAM ni una medición de reservas.
+
+Con una puerta de producto de cincuenta usuarios recurrentes por cada cien, la sugerencia de destinos no justificaría ampliar el trabajo de personalización. El plan guardado cruza el umbral y amerita un ensayo por ruta, siempre que los usuarios puedan corregir los datos. El tercer estado logra más retorno, pero no se debería escalar solo por esa cifra: hay que comprobar que las cotizaciones siguen disponibles y que el usuario termina el viaje planeado, no que recibe más notificaciones.
+
+En la beta real, LATAM podría comparar grupos de rutas equivalentes con el mismo inventario y precio disponible. Registraría destino, fechas, cambios de plan, cotización vigente, apertura de compra, reserva emitida y cancelación posterior. No atribuiría una reserva al agente si el usuario ya había iniciado esa búsqueda por otro canal. La prueba cambiaría mi recomendación si la repetición conduce a itinerarios viables y reservas netas sin elevar reembolsos o contactos de servicio. La métrica de primer mes confirma que hubo uso; no establece todavía utilidad recurrente ni ventas incrementales.
 
 ## Cuándo cambiaría la oferta
 

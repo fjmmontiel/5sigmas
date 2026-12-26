@@ -4,7 +4,7 @@ seo_title: Industrias Peñoles · La avería y el zinc que faltó
 description: Peñoles incorporó IA a mantenimiento. La caída del zinc refinado en 2025 obliga a separar las averías, la parada anual y la falta de concentrado.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -146,6 +146,20 @@ El proveedor de software puede proponer cobrar un porcentaje de los 1.920 dólar
 Empezaría por el inventario de activos cubiertos y la fecha de activación en cada uno. Cruzaría las alertas con órdenes de trabajo y minutos reales de parada de la línea. Compararía equipos de edad, carga y mantenimiento similares y revisaría por separado los fallos sin aviso. Solo entonces se podrían relacionar los cambios con el coste por hora disponible y con las toneladas adicionales que la planta tenía material para producir.
 
 Aislar el gasto en IA exige otro cruce. Buscaría en los contratos la fecha en que la empresa empezó a pagar por la predicción y en los partes de trabajo las horas que dedicó a corregir falsas alarmas. Separaría los dispositivos que siguen siendo necesarios si se cancela la licencia. La cifra que interesa para renovar es cuánto dinero y trabajo libera la cancelación y qué capacidad de diagnóstico se pierde al día siguiente.
+
+## Una alerta solo vale con equipo y orden
+
+Peñoles informa que su Solución Integrada de Gestión de Activos incorpora IA para apoyar decisiones sobre seguridad y confiabilidad de equipos críticos. [El informe anual 2025](https://www3.penoles.com.mx/assets/files/reportes/Anuales/Pen_IA25-ESP.pdf#page=15) comunica el mecanismo y su objetivo, pero no cuántas alertas terminaron en una intervención útil o evitaron una parada. La prueba de mantenimiento empieza al vincular cada aviso con un activo identificado, una inspección y una orden de trabajo cerrada.
+
+{{ include_html("snippets/analisis-de-empresas/latam/penoles/umbral-operativo.html", anim_shell="on") }}
+
+Una alerta de temperatura no tiene el mismo significado en un motor que trabaja a carga alta que en un equipo detenido para mantenimiento. Si el activo no se identifica con su historial, una recomendación puede enviar al técnico a una máquina equivocada o repetir una revisión que ya se hizo. El sistema debe ayudar a priorizar y dejar trazabilidad, mientras el responsable de mantenimiento confirma el riesgo antes de comprometer una parada o una compra de repuestos.
+
+El gráfico es hipotético y sigue cien alertas de equipos críticos. Con solo la lista de activos, supongo que 54 alertas quedan vinculadas a una orden validada y 46 requieren reconstruir historial o asignación. Si se incorporan horas de operación y órdenes anteriores, 76 quedan preparadas para decisión y 24 siguen sin contexto suficiente. Si además un técnico confirma la anomalía en campo antes de cerrar la orden, 91 alertas terminan con decisión documentada y 9 se escalan. Son alertas, no fallos evitados ni resultados de Peñoles.
+
+El umbral operativo sería que no más de diez alertas por cada cien lleguen al cierre sin una decisión trazable. Con 54, no ampliaría licencias: primero corregiría identidad de activos y datos de mantenimiento. Con 76, probaría la herramienta en una familia de equipos durante un mes y mantendría la revisión manual. Con 91, se puede plantear otra unidad si las nueve excepciones se resuelven antes de afectar al equipo. Una alerta correcta no prueba por sí sola que el mantenimiento haya evitado un fallo.
+
+Para medir el valor real, compararía activos cubiertos con equipos equivalentes por edad, carga, turno y mantenimiento preventivo. Guardaría fecha de aviso, orden generada, inspección, repuesto utilizado, minutos de parada y causa confirmada. Contaría como evitada una parada solo si el modo de fallo aparece en la inspección y una orden anticipada permitió actuar antes de detener la producción. Separaría fallos sin alerta y avisos falsos para no premiar un sistema que solo genera trabajo adicional. La tesis cambiaría si caen paros imprevistos por mil horas de operación y el costo de inspección no supera la capacidad recuperada.
 
 ## Cómo distinguir tres recuperaciones distintas
 
