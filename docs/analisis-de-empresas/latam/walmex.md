@@ -4,7 +4,7 @@ seo_title: Walmex · Las seis botellas que solo existen en el ordenador
 description: Cómo Walmex probó Smart Receiving para elegir qué artículos contar y cómo estimar los errores que quedaron fuera de las alertas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -155,7 +155,30 @@ Agruparía las diferencias por semana de recepción y comprobaría cuánto se re
 
 Compras conservaría la equivalencia entre cajas y unidades que regía al emitir el pedido. Un auditor volvería a contar mercancía aceptada sin conocer la puntuación del sistema. Si los errores se concentran al cambiar el tamaño del envase, corregiría el catálogo antes de aumentar el número de revisores.
 
+<figure>
+  <img src="/assets/images/walmex/contexto.jpg" width="700" height="525" loading="lazy" decoding="async" alt="Sección de frutas y verduras de un Walmart Supercenter en Puerto Vallarta, México">
+  <figcaption>Sección de frutas y verduras de un Walmart Supercenter en Puerto Vallarta, México. En una tienda así, recibir una caja y contar las unidades que llegan al expositor son dos operaciones distintas. El ejemplo de las botellas ilustra qué ocurre cuando se confunden.<br><small><a href="https://commons.wikimedia.org/wiki/File:Walmartsupercenterproducesection.jpg">Coolcaesar · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 Pediría a un proveedor que preparase una caja de seis unidades y otra de doce con la misma referencia individual. Cuando cambia el envase de transporte, escanear correctamente una botella sigue siendo insuficiente para decidir cuánto entró. Conservaría la referencia logística de la caja y la equivalencia que figuraba en el aviso de expedición. La discrepancia entre ese aviso y el pedido es una razón para detener el ajuste automático.
+
+## Priorizar cajas sin ocultar diferencias
+
+Walmex describe Smart Receiving como piloto de IA en centros de distribución para identificar artículos de alto riesgo y reducir tiempo de conteo manual en tiendas. [El Reporte Anual 2025, páginas impresas 22–23](https://files.walmex.mx/upload/files/2025/ES/Anual/Walmex_Reporte_Anual_BMV_2025.pdf#page=23) no publica precisión ni ahorro observado. La decisión operativa es qué cajas contar primero cuando el albarán y la recepción física no coinciden.
+
+{{ include_html("snippets/analisis-de-empresas/latam/walmex/umbral-operativo.html", anim_shell="on") }}
+
+Imagina una entrega de 100 cajas con diez artículos de riesgo alto y una diferencia entre unidades pedidas y recibidas. El sistema puede ordenar qué contar, pero el supervisor compara escaneo, etiqueta, unidad de medida y estado del empaque antes de ajustar inventario. El gráfico modela cuántas discrepancias detecta el conteo dirigido sobre 20 diferencias hipotéticas. No representa centros ni resultados de Walmex.
+
+Con 18 discrepancias detectadas, la tienda recupera casi toda la señal y puede mantener el piloto en categorías donde el coste de faltante es mayor que contar manualmente. Antes de liberar el recibo, se registra foto o escaneo, cantidad pedida, unidad de caja y pieza y resolución firmada. Una alerta no equivale a pérdida confirmada; el recuento debe validar existencia física.
+
+Con 12, ocho diferencias quedan sin detectar. La decisión es aumentar auditoría manual en artículos de alto valor y revisar si el riesgo se asigna a la unidad correcta. Un albarán puede expresar cajas y el sistema leer unidades sueltas, generando una discrepancia falsa. Ajustar el modelo requiere registrar qué campo falló y validar con cada proveedor y empaque.
+
+Con seis, el piloto deja 14 discrepancias fuera del conteo priorizado. No se debe escalar solo porque bajó el tiempo de recuento. Mantener inventario protegido, revisar reglas de riesgo y tomar muestra aleatoria de artículos que el sistema clasificó como bajo riesgo. Esa muestra mide falsos negativos y revela si el sistema concentra atención de forma sesgada.
+
+Para evaluar el piloto, fijar DC, proveedor, tipo de artículo y periodo. Registrar alertas, diferencias verificadas, falsos positivos, falsos negativos, minutos por recuento, ajustes de inventario, faltantes y merma. Medir exactitud por unidad de medida y valor, no solo el total de artículos señalados. El informe de Walmex confirma objetivo y carácter piloto, pero no ofrece estas tasas ni un comparador.
+
+Expandir Smart Receiving exige más discrepancias útiles encontradas por hora de trabajo, sin subir falsos ajustes ni faltantes de bajo riesgo. Si detecta volumen pero confunde caja y pieza, corregir catálogo antes de confiarle el orden de conteo. La decisión de modificar existencias conserva validación humana y trazabilidad. Solo después de comparar tiendas o centros equivalentes se estima el ahorro neto y el efecto en disponibilidad.
 
 ## Del centro de distribución a la tienda
 
