@@ -5,7 +5,7 @@ description: Resolve product implementation questions · Find internal opportuni
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -64,6 +64,22 @@ The assistant may be most useful for questions crossing several sources. For fre
 Document review should distinguish accuracy, coverage and usefulness. An answer can be accurate while omitting an important condition. It can cover many sources and remain hard to apply. Specialists can review samples against agreed criteria and record disagreements. Unanswered-query rates add context about actual coverage.
 
 Sources need market-specific effective dates. Historical examples should include product changes and ambiguous questions. The tool should let owners investigate an answer and correct the material that originated it.
+
+## An answer needs a current source
+
+Mastercard says Product Onboarding Assistant retrieves product and implementation answers from verified documentation and stakeholder feedback. In the same corporate account, it links the assistant to an 11% year-over-year increase in closed projects, without publishing a comparison baseline or counts. [The company describes the tool and its reported outcome](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html); the figure does not establish causation by the assistant.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/umbral-operativo.html", anim_shell="on") }}
+
+A useful answer for an implementation team should resolve the question and leave a path to verify it. A plausible sentence without a document can lead to incorrect configuration, another session or a delayed launch. The system may summarise an existing guide, but authority remains with the approved document version and the product owner.
+
+The chart presents a hypothetical batch of integration questions. The bars count queries received and answers a reviewer can link to current documentation. In the state with sources available, fourteen of twenty answers have findable support. In the second, eight of twelve do. When the applicable document is removed, only two of eight can be supported. These values illustrate a response decision and are not Mastercard metrics.
+
+Removing a source is a dependency test, not a real performance comparison. The assistant should show the document title, version and passage supporting its answer, along with coverage limits. If documentation conflicts with stakeholder feedback, an opinion should not override an approved contractual or technical requirement. The safe output is to surface the discrepancy and route the query to its owner, not fill the gap with a convincing synthesis.
+
+To measure quality, the team can take a sample stratified by product, integration type and query age. Independent reviewers rate whether the source is correct, current and sufficient, and whether the answer reflects the text’s scope. Count answers with valid citations, unsupported answers, contradictions, appropriate abstentions and time to an accepted answer. The denominator is comparable queries, not closed projects. Projects can differ in size and complexity, so a year-over-year increase alone does not identify the assistant’s effect.
+
+The operating rule changes with the evidence: answer when a current source covers the case, ask for clarification when context is missing, and escalate when the document is absent or contradictory. The team should retain a queue of these exceptions and review causes to decide which documentation to update. If well-supported answers improve without more corrections or delays, the tool merits wider coverage. If support falls when a source is missing, invest first in document governance. Mastercard’s reported 11% does not resolve this quality control question.
 
 ## The test still missing before project closure
 

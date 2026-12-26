@@ -5,7 +5,7 @@ description: Assess risk before authorization · Execute previously approved B2B
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -60,6 +60,22 @@ The &#36;27 billion figure concerns fraud Visa estimates it helped prevent. A su
 Authorisation infrastructure has a bounded purpose. A signal can arrive on time and add little if another condition already determined the decision. Service availability and signal quality need separate measurements. A trial should record the share of decisions where information changes the outcome as well as latency. Marginal value depends on that difference and the costs of the changes. Public figures do not establish this contribution for each issuer.
 
 Net loss can differ across issuers with different portfolios. An aggregate comparison needs stable weights and a category breakdown. If the mix changes, the mean can improve even when each category stays unchanged. Retain group results and explain which population the average represents.
+
+## A signal does not approve the payment
+
+Visa estimates that Visa Advanced Authorization helped prevent $27 billion in fraud in 2022. The page also describes issuers’ role in authorising payments, but does not provide the decision-level detail connecting a risk signal to confirmed fraud. [Visa summarises its use of AI in payments](https://corporate.visa.com/en/sites/visa-perspectives/innovation/thirty-years-of-ai-and-counting.html); the amount is an aggregate corporate estimate, not demonstrated net savings for each participant.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/visa/umbral-operativo.html", anim_shell="on") }}
+
+For an individual purchase, the network may provide a signal while the issuer retains the decision to approve or decline based on its customer relationship and controls. The outcome must then be established. A decline can stop a fraudulent attempt, but it can also prevent a legitimate purchase. An approval does not by itself prove a transaction is legitimate. Risk-tool performance therefore needs later observation and an adjudication reference.
+
+The chart presents one hundred hypothetical issuer decisions. Each scenario counts declined transactions and, within the same cohort, declines that a later review confirmed as fraud. The unconfirmed difference should not automatically be labelled a false decline: some cases may not have been investigated. The unit is transactions in a sample with follow-up and consistent classification rules. None of these counts is a Visa-published rate.
+
+If ten payments are declined and seven are confirmed as fraud, the team has three decisions to review before assigning them an experience cost. In another scenario, five of six declines are confirmed. A smaller difference may look better, but only if follow-up coverage and transaction mix are comparable. The scenarios do not prove causation and exclude fraud that may have passed among approved transactions.
+
+The analyst should trace the signal, issuer decision, cardholder claim and final investigation outcome separately. Measuring false declines requires linking declines to a valid resolution source, such as verified retries or classified claims, without assuming that a complaint equals fraud. Measuring prevented fraud also requires an explicit counterfactual rule: what would have happened to the same transaction without the intervention.
+
+The economic comparison should add confirmed fraud avoided and subtract review, shifted losses, legitimate purchase abandonment and intervention cost. Segment by channel, merchant, amount and customer type, and compare with a population or period using equivalent rules. If confirmed fraud falls while legitimate declines and retries rise, the policy may destroy value. If detection holds and false declines fall against a comparable control, the issuer can consider broader use. Visa’s aggregate estimate does not answer that local decision.
 
 ## Paying an approved invoice
 

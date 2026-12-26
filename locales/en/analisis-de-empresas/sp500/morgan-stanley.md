@@ -5,7 +5,7 @@ description: "How Morgan Stanley uses AI to document client meetings and help ad
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -40,6 +40,24 @@ The June 2024 announcement says that, with client consent, Debrief generates not
 Consent determines whether the described capture can be used. Without it, the adviser needs a manual note-taking route. A change of mind during a meeting calls for the bank’s established procedure. Coverage calculations should include eligible and ineligible meetings. A percentage based only on recorded sessions can hide the actual share of work reached by the tool. A measured adoption rate should state whether it counts advisers, teams, meetings or completed notes.
 
 A note may capture the topic correctly while omitting an agreed date. The adviser should check commitments, owners and deadlines before finalising the follow-up. An evaluation can count omissions per meeting and corrections by type. Meetings with several participants may require more review. Comparing them with short conversations can change the average through meeting mix. A fair sample can group meetings by duration, number of participants and complexity of follow-up.
+
+## Consent determines what is retained
+
+Morgan Stanley said Debrief generates notes and action items with client consent and prepares an email the adviser may edit and send. [The June 2024 announcement](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) also says it saves a note in Salesforce. Consent, draft and sending are three different decisions.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/morgan-stanley/umbral-operativo.html", anim_shell="on") }}
+
+A client may accept or decline meeting capture. The adviser should check that commitments and financial details are summarised correctly before saving a note or preparing follow-up. Even when a draft exists, sending remains the adviser’s choice. An unsent email can be the right outcome if the meeting agreed no external action.
+
+The chart uses one hundred hypothetical meetings. Without consent, no Debrief artefacts are generated in this example. With consent, the system prepares 100 notes and 70 drafts for review. If the client authorises an internal note only, 100 notes are saved and no external email is prepared. These are policy scenarios, not Morgan Stanley rates or current behaviour.
+
+An evaluation should count recorded consent, notes generated, corrections to material facts, drafts approved and emails sent. Sending should not count as success unless the client authorised the communication. A high draft rate may increase review workload if advisers must correct names, amounts, dates or commitments.
+
+To compare with the prior method, match meetings by type, length and number of action items. Measure minutes from meeting end to a correct note, edits, omissions and follow-up needed. Meeting data require access, retention and audit controls because they may include sensitive financial information.
+
+The scenario changes the save and send decision based on consent scope. Without authorisation, the meeting follows the approved manual process. If the system creates notes, the adviser validates the summary before retaining it. If there is an email, the adviser reviews and decides whether to send. A mistake can expose information or leave an agreed instruction without follow-up.
+
+The source confirms the product flow, not measured fidelity or savings. To justify expansion, the firm would need to show less time to a correct note without more errors, edits or later contact, with documented consent. The example separates internal records and external communication so the metric does not reward an unnecessary automated send.
 
 ## What the client left open
 

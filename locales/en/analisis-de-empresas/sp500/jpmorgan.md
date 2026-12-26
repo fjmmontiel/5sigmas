@@ -5,7 +5,7 @@ description: Reviewing transactions with fewer manual checks · Getting help and
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -86,6 +86,20 @@ Reviewed volume can grow through customer activity or expanded coverage. Product
 Later review provides an important signal. A decision corrected after closure can generate work and affect the customer. Follow-up windows should match across groups. Rare errors require sufficient volume to estimate uncertainty. No errors in a small sample leaves open the possibility of relevant failures in production.
 
 A capacity test must distinguish duplicate checks from necessary controls. If the reduction is concentrated in repeated checks, the economic hypothesis is that time is released without losing coverage. If coverage changes, the outcomes of that change need measurement. The public letter does not establish which mechanism explains the reduction. Independent review of comparable samples would help distinguish them.
+
+## More reviews do not guarantee a shorter queue
+
+JPMorgan Chase’s Commercial & Investment Bank letter says AI enabled more than twice the screening volume and cut manual checks in half. The [2025 annual report](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf#page=64) does not publish the window, starting counts or discrepancy rate. The claims are separate measures. To know whether the queue shrinks, compare incoming files with files actually reviewed over the same period.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/umbral-operativo.html", anim_shell="on") }}
+
+The team receives files, applies rules and models, then manually reviews exceptions or signals above a threshold. Fewer checks per file may increase capacity, but incoming volume can also grow. A “reviewed” file may need a second check, be reopened or wait for documentation. The operating decision is whether the control standard holds while more work closes than arrives.
+
+The chart is hypothetical and compares incoming and reviewed files per day. It does not reconstruct JPMorgan’s claim or connect its corporate percentages to a real queue. If 120 arrive and 100 are reviewed, the balance grows by 20 files. If arrivals rise to 200 and capacity reaches 180, the queue still grows. Only when 230 of 200 arrivals are reviewed, and reopenings do not erase the difference, does the balance fall. A lower manual-check share may help, but errors and reopenings need monitoring too.
+
+A test needs arrivals, closures, exceptions, false alerts, reopened files and manual controls by period. It should also record complexity, documentation quality and audit results. Twice the volume and half the checks do not show whether both measures share a baseline or whether quality held. Total cost includes staff, technology and added review for difficult cases.
+
+Expansion should depend on net queue movement and control failures. If closures rise but reopenings or discrepancies rise too, apparent capacity may hide risk. If arrivals exceed review over repeated windows, add resources, adjust criteria or prioritize cases without weakening safeguards. Comparable series of arrivals, correct closures and reopenings with audit evidence could change the conclusion. Activity is a scale signal, not sufficient proof of a shorter queue or savings.
 
 ## Assistance through closure
 

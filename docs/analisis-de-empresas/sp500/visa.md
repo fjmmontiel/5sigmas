@@ -4,7 +4,7 @@ seo_title: Visa · Cómo aplica la IA
 description: Evaluar riesgo antes de autorizar · Ejecutar pagos de facturas B2B ya aprobados
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: visa-video.mp4
@@ -77,6 +77,22 @@ El dato de 27.000 millones se refiere a fraude que Visa estima haber ayudado a p
 La infraestructura de autorización tiene una finalidad acotada. Una señal puede llegar a tiempo y tener poca utilidad adicional si la decisión ya estaba determinada por otra condición. La disponibilidad del servicio y la calidad de la señal requieren mediciones separadas. Un ensayo debería registrar la proporción de decisiones en que la información cambia el resultado, además de la latencia. El valor marginal depende de esa diferencia y de los costes de los cambios.
 
 La pérdida neta puede diferir entre emisores con carteras distintas. Una comparación agregada necesita ponderaciones estables y un desglose por categoría. Si la mezcla cambia, el promedio puede mejorar aunque cada categoría permanezca igual. Conviene conservar los resultados de cada grupo y explicar qué población representa la media.
+
+## La señal no aprueba el pago
+
+Visa estima que Visa Advanced Authorization ayudó a prevenir 27.000 millones de USD de fraude en 2022. La página también describe el papel de los emisores en la autorización, pero no ofrece el detalle de decisiones que conecta una señal de riesgo con un fraude confirmado. [Visa resume su uso de IA en pagos](https://corporate.visa.com/en/sites/visa-perspectives/innovation/thirty-years-of-ai-and-counting.html); el importe es una estimación corporativa agregada, no ahorro neto demostrado para cada participante.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/visa/umbral-operativo.html", anim_shell="on") }}
+
+En una compra concreta, la red puede aportar una señal y el emisor mantiene la decisión de autorizar o rechazar según la relación con su cliente y sus controles. Después hace falta determinar qué ocurrió. Un rechazo puede detener un intento fraudulento, pero también impedir una compra legítima. Una autorización no prueba por sí sola que la transacción sea legítima. Por eso el desempeño de una herramienta de riesgo necesita observación posterior y una referencia de adjudicación.
+
+El gráfico plantea cien decisiones hipotéticas del emisor. Cada escenario cuenta transacciones rechazadas y, dentro de la misma cohorte, rechazos que una revisión posterior confirmó como fraude. La diferencia no confirmada no debe etiquetarse automáticamente como falso rechazo: puede incluir casos aún no investigados. La unidad son transacciones de una muestra con seguimiento y reglas de clasificación consistentes. Ninguno de estos conteos es una tasa publicada por Visa.
+
+Si diez pagos se rechazan y siete quedan confirmados como fraude, el equipo tiene tres decisiones que revisar antes de atribuirles un coste de experiencia. En otro escenario, cinco de seis rechazos se confirman. Una diferencia menor puede parecer mejor, pero solo si la cobertura del seguimiento y la mezcla de operaciones son comparables. Los escenarios no demuestran causalidad y no incluyen fraude que pudo pasar entre las autorizaciones.
+
+El analista debe rastrear por separado la señal, la decisión del emisor, el reclamo del titular y el resultado final de investigación. Para medir falsos rechazos necesita vincular transacciones rechazadas con una fuente válida de resolución, como reintentos verificados o reclamaciones clasificadas, sin asumir que una queja equivale a fraude. Para medir fraude prevenido también necesita una regla explícita del contrafactual: qué habría ocurrido con la misma operación sin la intervención.
+
+La comparación económica debe sumar fraude confirmado evitado y restar revisión, pérdidas trasladadas, abandono de compras legítimas y coste de intervención. Conviene segmentar por canal, comercio, importe y tipo de cliente, y comparar con una población o periodo que use reglas equivalentes. Si cae el fraude confirmado pero aumentan rechazos legítimos y reintentos, la política puede destruir valor. Si mantiene la detección y reduce falsos rechazos frente a un control comparable, el emisor puede considerar ampliar su uso. La cifra agregada de Visa no resuelve esa decisión local.
 
 ## El pago de una factura aprobada
 

@@ -4,7 +4,7 @@ seo_title: Mastercard · Cómo aplica la IA
 description: Resolver dudas en la implantación de productos · Identificar oportunidades internas
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: mastercard-video.mp4
@@ -81,6 +81,22 @@ El asistente puede ser más útil para preguntas que cruzan varias fuentes. En p
 La evaluación documental debe distinguir exactitud, cobertura y utilidad. Una respuesta puede ser exacta y omitir una condición importante. También puede cubrir muchas fuentes y resultar difícil de aplicar. Especialistas pueden revisar muestras con criterios acordados y registrar discrepancias. La tasa de consultas sin respuesta aporta contexto adicional sobre el alcance real.
 
 Las fuentes necesitan una fecha de vigencia por mercado. Una revisión de ejemplos históricos debería incluir cambios de producto y preguntas ambiguas. La herramienta debe permitir que el responsable investigue una respuesta y corrija el material que la originó.
+
+## Una respuesta necesita una fuente vigente
+
+Mastercard dice que Product Onboarding Assistant recupera respuestas de producto e implantación desde documentación verificada y comentarios de interesados. En el mismo relato corporativo, relaciona el asistente con un 11 % más de proyectos cerrados interanualmente, sin publicar base de comparación ni recuentos. [La empresa describe la herramienta y su afirmación de resultados](https://www.mastercard.com/global/en/news-and-trends/stories/2025/ai-culture-adoption-experimentation.html); el dato no permite atribuir causalidad al asistente.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/mastercard/umbral-operativo.html", anim_shell="on") }}
+
+Una respuesta útil para el equipo de implantación debe resolver la duda y dejar una ruta para comprobarla. Una frase plausible pero sin documento puede traducirse en una configuración incorrecta, una sesión adicional o una demora en la puesta en marcha. El sistema puede resumir una guía existente, pero la autoridad sigue en la versión aprobada del documento y en la persona responsable del producto.
+
+El gráfico plantea un lote hipotético de preguntas sobre integración. Las barras cuentan consultas recibidas y respuestas que un revisor puede vincular con documentación vigente. En el estado con fuentes disponibles, catorce de veinte respuestas tienen respaldo localizable. En el segundo, ocho de doce lo tienen. Cuando se retira el documento aplicable, solo dos de ocho pueden sostenerse. Estos valores enseñan una decisión de respuesta y no son métricas de Mastercard.
+
+Retirar una fuente es una prueba de dependencia, no una comparación de rendimiento real. El asistente debería mostrar el título, versión y fragmento que sostienen la respuesta, junto con el límite de cobertura. Si la documentación contradice los comentarios de interesados, una opinión no debe desplazar un requisito contractual o técnico aprobado. La salida segura es exponer la discrepancia y derivar la consulta al responsable, no rellenar el vacío con una síntesis convincente.
+
+Para medir calidad, el equipo puede tomar una muestra estratificada por producto, tipo de integración y antigüedad de consulta. Revisores independientes califican si la fuente es correcta, vigente y suficiente, y si la respuesta refleja el alcance del texto. Deben contar respuestas con cita válida, respuestas sin soporte, contradicciones, abstenciones correctas y tiempo hasta una respuesta aceptada. El denominador son consultas comparables, no proyectos cerrados. Los proyectos pueden variar de tamaño y complejidad, por lo que un alza interanual no identifica por sí sola el efecto del asistente.
+
+La regla operativa cambia con la evidencia: contestar cuando la fuente vigente cubre el caso, pedir aclaración cuando falta contexto y escalar cuando el documento no existe o se contradice. El equipo debe conservar una cola de esas excepciones y revisar sus causas para decidir qué documentación actualizar. Si la tasa de respuestas bien sustentadas mejora sin aumentar correcciones ni demoras, la herramienta merece ampliar cobertura. Si cae cuando falta una fuente, conviene invertir primero en gobierno documental. El 11 % comunicado por Mastercard no resuelve este control de calidad.
 
 ## La prueba que falta antes de cerrar el proyecto
 
