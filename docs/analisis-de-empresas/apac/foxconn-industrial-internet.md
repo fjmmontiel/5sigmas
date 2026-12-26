@@ -4,7 +4,7 @@ seo_title: Foxconn Industrial Internet · ¿Defecto o reflejo?
 description: FII describe la inspección óptica con AION. Calculamos cómo influyen los falsos avisos y los defectos omitidos en el coste de revisar una placa.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -110,6 +110,24 @@ Después reservaría una línea completa con su propia iluminación y un lote de
 En una línea de alto volumen dedicaría parte del presupuesto a encontrar defectos entre las piezas aprobadas. Supongamos que el inspector comprueba trescientas placas elegidas al azar y todas están bien. Si la tasa real de escapes fuera de una por mil placas aceptadas, la probabilidad de ver precisamente cero defectos en esa muestra sería de alrededor del 74 %. Basta elevar 0,999 a la potencia 300 bajo el supuesto de observaciones independientes.
 
 Con tres mil placas esa probabilidad baja a cerca del 5 %. Aun así, tres mil unidades consecutivas pueden compartir el mismo rollo de componentes y la misma temperatura del horno. Repartiría el esfuerzo entre días, hornos y lotes de suministro. Guardaría aparte las piezas defectuosas preparadas por el laboratorio. Sirven para comprobar si el sistema reconoce una grieta conocida y distorsionan la frecuencia natural de grietas si entran en la estimación de la línea.
+
+## Una referencia revisada vale más que muchas fotos
+
+El informe anual de Foxconn Industrial Internet incluye inspección óptica automática entre sus soluciones de automatización y señala como objetivo reducir omisiones y estabilizar la revisión. [La tabla de productos del informe 2024 recoge esa función](https://static.cninfo.com.cn/finalpage/2025-04-30/1223421561.PDF#page=59), pero no publica tasas de detección, falsos avisos ni resultados por línea. Para evaluar una inspección visual, primero hay que confiar en la referencia usada para medirla.
+
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/umbral-operativo.html", anim_shell="on") }}
+
+Una cámara puede generar miles de fotografías y seguir sin demostrar que el sistema reconoce el defecto correcto. Si el conjunto de prueba está mal etiquetado, la puntuación del modelo mide acuerdo con una referencia equivocada. En una placa electrónica, una marca de soldadura aceptable podría confundirse con un puente real; una imagen con reflejo puede ocultar un daño pequeño. Antes de probar umbrales, el equipo necesita una selección de ejemplos con resolución técnica independiente.
+
+El gráfico plantea un lote hipotético de cien fotografías de placas tomadas en una línea. La primera barra cuenta imágenes capturadas. La segunda cuenta imágenes con etiqueta revisada a ciegas por dos especialistas y con discrepancias resueltas mediante la pieza o una inspección de referencia. Cien capturas y ochenta y ocho referencias aprobadas dejan doce fuera del conjunto de evaluación. En el siguiente lote hay noventa y seis aprobadas y cuatro pendientes. Son cifras didácticas, no resultados de FII.
+
+La decisión cambia antes de ajustar el modelo. Si faltan etiquetas confiables, el equipo debe completar la referencia y mantener la inspección manual. Si una muestra diversa está validada, puede congelar un conjunto de prueba y comparar el modelo con el procedimiento existente. La revisión de datos no demuestra que la inspección automática detecte defectos, pero hace verificable el ensayo que lo determinará.
+
+La muestra debe incluir placas buenas y defectuosas, clases de defecto, variaciones de iluminación, cámaras, posiciones y revisiones de diseño. Separar entrenamiento y prueba por fotografía no basta si imágenes casi idénticas de la misma placa aparecen en ambos grupos. La unidad de separación debe ser la placa, el lote o la línea, según lo que se quiera generalizar. Dos revisores que discrepan no deben contarse como acuerdo hasta que una regla de adjudicación resuelva la diferencia.
+
+El plan debe registrar imágenes capturadas, referencias aceptadas, placas independientes, clases cubiertas y ejemplos apartados por ambigüedad. Solo después se calculan sensibilidad, falsos avisos por cada mil placas y defectos omitidos, con intervalo y mezcla de productos. La métrica debe acompañarse de tiempo de revisión y resultado de reinspección, porque reducir avisos puede reducir trabajo y a la vez dejar más defectos sin detectar.
+
+El informe público de FII confirma que ofrece AOI con un propósito de calidad, no su rendimiento cuantificado. Una prueba débil no justifica desplazar la inspección humana. Si la referencia y la muestra superan el control, la fábrica puede ensayar el sistema en paralelo y decidir por línea. Si no, el siguiente gasto debe ir a datos y criterio de calidad, no a ampliar una puntuación no verificable.
 
 ## El número de serie como frontera del ensayo
 

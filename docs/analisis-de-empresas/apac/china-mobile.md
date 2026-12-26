@@ -4,7 +4,7 @@ seo_title: China Mobile · El coste de contar dos veces la misma avería
 description: China Mobile conecta los datos de las tiendas, el teléfono y los técnicos. Cómo comprobar si la IA evita una segunda llamada por la misma avería.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -56,6 +56,20 @@ Una forma de entender la trayectoria del grupo es mirar el [primer trimestre de 
 En el trimestre comparable de 2025, la diferencia entre el total y la actividad principal era de 41.400 millones. Por tanto, los otros negocios añadieron unos 5.200 millones y la actividad principal perdió unos 2.500 millones. El saldo positivo de 2.700 millones oculta esa compensación. Para valorar un servicio que evita bajas de fibra buscaría primero los ingresos recurrentes de esas líneas dentro de la actividad principal.
 
 Volvamos a la familia de la primera escena. Si cambia un rúter de pago por uno incluido en la tarifa, el ingreso por equipo puede bajar y la permanencia subir. Si contrata una segunda línea de móvil mientras sigue esperando la reparación, las conexiones del hogar crecen pese a la avería. Para medir la calidad conservaría una historia por servicio y otra por domicilio.
+
+## Una base acumulada no es una cola activa
+
+China Mobile informa que su asistente Lingxi superó 100 millones de clientes acumulados y estaba disponible en pantallas, 5G Messaging y aplicación. El [informe de sostenibilidad 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301523.pdf#page=23) prueba alcance declarado, no cuántas personas lo usaron este mes ni cuántas consultas resolvió. Una persona contada en el acumulado puede haber interactuado una vez, en otro canal o hace años. La decisión de ampliar soporte requiere una ventana de uso actual y resultado por consulta.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-mobile/umbral-operativo.html", anim_shell="on") }}
+
+La métrica acumulada responde cuántos clientes han llegado alguna vez al servicio durante su periodo de vida. Para dimensionar una centralita o una función nueva, operaciones necesita saber cuántas personas están activas por semana, qué canal usaron y si pudieron cerrar la gestión. Las pantallas, mensajes y app pueden compartir identidad o duplicar una misma persona. Sin deduplicación, sumar canales infla alcance. Sin cierre de consulta, actividad no equivale a servicio resuelto.
+
+El gráfico es hipotético y contrasta clientes acumulados con clientes activos en periodos recientes. Solo la barra de 100 millones procede de la cifra corporativa. Los activos semanales, mensuales y trimestrales son ejemplos didácticos, no datos publicados por China Mobile. Si la actividad semanal es reducida frente al acumulado, soporte debe revisar exposición y necesidad de atención. Una cohorte mensual más amplia puede justificar refuerzo de canal, pero solo si se sabe si son usuarios únicos y qué problema resolvieron. El tamaño acumulado por sí solo no determina capacidad ni valor.
+
+Para validar el servicio hacen falta clientes únicos por canal, sesiones, consultas, resolución en primer contacto, recontactos, transferencias a agente y coste por resolución. Las ventanas deben definirse antes de comparar. También conviene conocer si una persona que abre la app y luego llama aparece dos veces. El reporte no publica actividad reciente ni tasa de cierre, por lo que no se puede inferir adopción sostenida a partir del acumulado.
+
+La decisión de inversión debería basarse en usuarios activos que completan tareas correctamente y en el coste total de atenderlos. Si el mismo cliente entra por varios canales, deduplicar antes de planificar capacidad. Si una consulta deriva a un técnico o vuelve a la centralita, registrar el trabajo restante. La conclusión cambiaría con cohortes mensuales y semanales enlazadas a resolución, recontacto y coste. Los 100 millones son una medida de alcance histórico; para operar hoy hacen falta actividad y resultados actuales.
 
 ## ¿Cuánto factura el asistente?
 

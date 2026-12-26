@@ -4,7 +4,7 @@ seo_title: Advantest · ¿Falla el chip o el equipo de prueba?
 description: Advantest vende equipos para probar chips y usa IA para detectar repeticiones anómalas. ¿Cuánto tiempo puede ahorrar una alerta?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -131,6 +131,11 @@ En este ejemplo, quitar tres limpiezas libera seis minutos. Doce repeticiones ad
 
 Reservaría una oblea intermedia para repetir la regla fija. Si los errores se concentran al final de la serie en ambos métodos, comprobaría la evolución física de la tarjeta y la mezcla de piezas. Si aparecen solo con el intervalo variable, ingeniería de prueba decidiría si vuelve a la pauta anterior. Calidad revisaría a ciegas una muestra de componentes aceptados en ambos grupos.
 
+<figure>
+  <img src="/assets/images/advantest/contexto.jpg" width="1500" height="1165" loading="lazy" decoding="async" alt="Estación de prueba de obleas Electroglas 4090μ+ abierta, con una oblea sobre la plataforma de ensayo.">
+  <figcaption>Un probador de obleas Electroglas 4090μ+ abierto para mantenimiento. El contacto entre la sonda y la oblea importa al interpretar una lectura anómala. Esta máquina ilustra la tarea de medición que se analiza en el caso de Advantest.<br><small><a href="https://commons.wikimedia.org/wiki/File:Wafer_prober_service_configuration.jpg">Ixnayonthetimmay · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 ### Qué debe poder reconstruir Calidad
 
 Entre sus [factores de riesgo](https://www.advantest.com/en/investors/management-policy/risk/), Advantest explica que intercambia información técnica con clientes clave para anticipar las exigencias de los próximos productos. Ese contacto tiene una ventaja evidente para quien desarrolla una herramienta de diagnóstico. El cliente conoce una modificación de diseño antes de que sus efectos aparezcan en las tasas de rechazo. Avisar al proveedor puede ahorrar varias jornadas buscando un fallo del equipo.
@@ -138,6 +143,20 @@ Entre sus [factores de riesgo](https://www.advantest.com/en/investors/management
 También obliga al comprador a decidir qué detalles salen de la planta. En la negociación distinguiría la serie de mediciones que requiere el diagnóstico, la identidad del diseño que explica el cambio y el historial de decisiones del operario. Para cada dato pediría un responsable, un plazo de conservación y una razón para compartirlo con otra instalación. Un proveedor puede necesitar los valores de una señal para corregir su lector y carecer de motivo para conocer la identidad del cliente final.
 
 Ensayaría la trazabilidad con una devolución simulada. A partir del identificador de una pieza aceptada, un ingeniero ajeno al turno tendría que recuperar la primera lectura, la versión de la regla, la recomendación que apareció en pantalla y la autorización de salida. Repetir el análisis con la versión instalada hoy serviría para investigar cómo mejorarlo. Para explicar al cliente por qué salió la pieza hace seis meses hace falta reproducir la decisión de entonces.
+
+## Una deriva de medida debe superar el umbral antes de limpiar
+
+Advantest cerró FY2025 con ventas de ¥1.128.610 millones, un 44,7 % más interanual, y un ingreso operativo de ¥499.120 millones. Sus [resultados consolidados](https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2025_FN.pdf#page=1) describen el desempeño del grupo, no el efecto de Adaptive Probe Cleaning. En una estación de prueba, una desviación puntual no basta para decidir una limpieza. El operador necesita comparar la medición de referencia con un umbral de control y revisar la primera oblea antes de intervenir.
+
+{{ include_html("snippets/analisis-de-empresas/apac/advantest/umbral-operativo.html", anim_shell="on") }}
+
+La limpieza de una sonda puede recuperar contacto y estabilidad, pero también detiene una estación y consume tiempo de mantenimiento. Si el operador limpia ante cada fluctuación, puede interrumpir lotes sin necesidad. Si espera demasiado, las mediciones pueden desviarse y generar falsos rechazos o repetir pruebas. Un control útil conserva mediciones por sonda y lote, calcula desviación frente a la referencia y permite revisar la oblea que activó el aviso. La persona responsable decide si limpia, toma otra muestra o continúa con monitorización.
+
+El gráfico es hipotético y representa desviación de medida y umbral permitido en unidades sigma. No refleja tolerancias de Advantest ni datos de un cliente. Dentro del margen, la línea continúa y observa el siguiente punto. Cerca del umbral, se reserva una oblea para repetición antes de parar. Por encima del límite, el operador detiene el lote y limpia o inspecciona la sonda. La decisión cambia según el margen, no por una etiqueta automática de “anomalía”.
+
+Una evaluación real debe registrar desviaciones, limpiezas, falsos avisos, medidas repetidas, fallos de contacto, lotes detenidos y calidad del producto posterior. También necesita tiempo de estación recuperado, coste del mantenimiento y comparación con una regla fija equivalente. Una cifra financiera anual no puede sustituir esa prueba, porque las ventas dependen de demanda, capacidad y mezcla de sistemas de prueba.
+
+El umbral de acción debe fijarse con ingeniería de proceso y validarse en una oblea reservada para contraste. Si la repetición vuelve al rango, el técnico registra el evento sin una limpieza automática. Si la desviación supera el límite o persiste, detiene el lote y documenta la intervención. La tesis cambiaría con una serie que mostrara menos limpiezas innecesarias sin aumento de falsos rechazos o defectos escapados. Hasta entonces, resultados de grupo y mecanismos de limpieza permanecen como evidencias distintas.
 
 ## El precio de interrumpir una línea
 

@@ -4,7 +4,7 @@ seo_title: CXMT · Mobile memory and energy use
 description: CXMT reported a 20% power reduction in LPDDR6 tests. A meeting summary illustrates how that could translate into longer phone battery life.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -107,6 +107,22 @@ I would measure the energy used by the entire device and check whether each summ
 Memory can save three units on each attempt and leave the user spending more by the afternoon. Over twenty meetings the sixty-unit cushion disappears with one complete retry. A retry costs 97, leaving an excess of 37. If the app retains its analysis of the text and can rewrite just the last sentence for ten units, the outcome changes again. I would request logs that distinguish a full request from a partial correction.
 
 To trace the retry I would give the reviewer a list of verified decisions. A name mistranscribed during recording may reappear in the summary even if the model followed its source perfectly. I would log the error at the transcription stage and measure the cost of repeating that stage separately. This preserves the complete user experience without turning a speech recognition issue into a chip defect.
+
+## The peak must survive sustained load
+
+CXMT announces 16 GB LPDDR6 with a maximum data rate of 12,800 Mbps and 10,667 Mbps when operating with a SoC. The company says its figures come from internal testing and the bandwidth uplift compares peak rates. [CXMT’s technical announcement describes the package and these limits](https://www.cxmt.com/en/news/info_21.html); it does not report sustained performance inside a phone.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cxmt/umbral-operativo.html", anim_shell="on") }}
+
+To decide whether a module works in a handset, the design team needs to test more than the advertised rate. The package has 1,295 balls and a larger solder-ball area than LPDDR5; CXMT says its encapsulation reduces die thermal resistance by roughly 40%. That is a stated design feature, not a phone temperature curve or a promise to maintain peak speed during every task.
+
+The chart is a hypothetical test of one hundred sustained-load cycles on prototypes. Each cycle uses the same SoC, board, firmware version, access pattern and chamber temperature. A run passes only if it maintains an agreed bandwidth threshold for the full window and records no error or reboot. If seventy-two of one hundred cycles pass, twenty-eight require diagnosis. On another prototype, eighty-eight pass and twelve do not. None of these values is measured by CXMT.
+
+The purchase decision changes with the share of passed cycles, but also with the failure cause. A temperature-related performance drop may point to handset cooling; link instability may require changes to routing or link training. If the same module fails only on one board, the cause cannot be assigned to the chip without isolating system design. The threshold should match the SoC and use case, not the laboratory peak.
+
+The test should record sustained bandwidth, energy use, package and device temperature, memory errors and recovery time. Compare two prototypes with the same battery, cooling and workload, and repeat each profile at controlled ambient conditions. A quick boot or short pass says little about extended gaming, video capture or on-device inference.
+
+If the module passes cycles at the product’s thermal limit with required speed and stability, the handset maker can move to qualification and cost review. If it often needs lower frequency or error correction, the design should be revisited before scaling. CXMT’s public figures justify an evaluation sample, but do not replace this test. Battery life and experience depend on the complete system, so a stated chip power reduction should not be converted into extra handset hours without testing the finished device.
 
 ## Where the meter stops
 

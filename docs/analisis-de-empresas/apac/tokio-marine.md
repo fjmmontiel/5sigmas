@@ -4,7 +4,7 @@ seo_title: Tokio Marine · Dos expedientes con la misma fotografía
 description: Tokio Marine & Nichido busca imágenes repetidas o manipuladas en Japón. Calculamos qué cuesta investigar una alerta en un seguro de incendios.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -58,6 +58,20 @@ La distinción se aprecia en el [caso japonés de seguros de incendios](https://
 El perito necesita separar el estado anterior del coste de reparar el daño nuevo. Si un temporal desplazó las tejas de un tejado antiguo, es posible que el presupuesto incluya tanto recolocarlas como renovar una viga deteriorada. La información decisiva podría estar en la descripción de dos renglones de la factura o en una inspección anterior. El detector de imágenes aporta una pista sobre dónde buscar.
 
 La evolución desde 2022 cambia también el presupuesto de prueba. En cada siniestro conservaría qué indicios encontró primero el equipo con los datos meteorológicos, cuáles aparecieron al leer la factura y cuáles exigieron comparar fotografías. Si el mismo presupuesto ya había provocado una revisión, la nueva función tendrá que demostrar que acelera el diagnóstico o aporta información que cambia el ajuste.
+
+## Una señal visual necesita otra prueba antes de indemnizar
+
+Tokio Marine Nichido documentó en 2022 un sistema que combinaba datos de póliza, relato del daño y meteorología para ayudar a detectar casos temprano y apoyar al ajustador. El [comunicado original](https://www.tokiomarine-nichido.co.jp/company/release/pdf/220615_01.pdf) describe esa lógica de scoring, no una decisión autónoma ni el rendimiento de un flujo visual posterior. Una fotografía que se parece a un daño puede iniciar la revisión, pero no acredita por sí sola fecha, propiedad ni causa.
+
+{{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/umbral-operativo.html", anim_shell="on") }}
+
+El expediente debe vincular la imagen con una póliza, dirección, fecha y descripción del incidente. El sistema puede señalar coincidencias o repetición de una imagen. El ajustador contrasta el historial, busca evidencia independiente y decide si la reclamación requiere inspección, información adicional o evaluación del importe. Si una foto no tiene procedencia verificable, se mantiene como indicio y no se usa para cerrar el caso. La decisión de indemnizar sigue a la comprobación humana y a las reglas de la póliza.
+
+El gráfico es hipotético y cuenta fuentes independientes corroboradas y aún pendientes por reclamación. Una foto reciente con dirección y fecha consistentes puede dejar una sola comprobación pendiente. Si aparece una imagen de catálogo o un daño anterior, el equipo busca registros de taller y meteorología antes de separar el episodio. Si las fuentes contradicen la declaración, el expediente se detiene para entrevista o inspección. No son resultados publicados por Tokio Marine ni una tasa de fraude.
+
+La prueba real necesita denuncias elegibles, imágenes analizadas, coincidencias confirmadas, falsos avisos, inspecciones, rectificaciones y pagos revisados, con periodo y política comparables. El sistema de 2022 usaba información declarada y fuentes externas, pero no prueba que una imagen de 2026 se verificara con esos mismos campos. El artículo debe mantener separada la historia de una imagen del scoring anterior. Un indicador que localiza similitud no determina si el daño es nuevo ni su importe.
+
+El umbral de indemnización debería exigir identidad, fecha y causa suficientes para el tipo de reclamo. Si falta un registro independiente, se solicita o se manda a inspección. Si la evidencia confirma daño previo, se ajusta la reclamación con revisión y se conserva la explicación. La tesis cambiaría con una serie auditada que comparara exactitud, tiempos, rectificaciones y pagos de expedientes con y sin asistencia visual. Hasta entonces, el scoring histórico acredita apoyo al ajustador, no una reducción medida de fraude o coste.
 
 ## Lo que certifica la historia de una imagen
 

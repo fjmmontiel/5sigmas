@@ -4,7 +4,7 @@ seo_title: Jio Platforms · La antena que se satura al terminar el partido
 description: Jio atendía a 524,4 millones de clientes en marzo de 2026. La salida de un estadio ilustra el problema de repartir capacidad con IA.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -122,6 +122,24 @@ Volvamos al estadio. Imagina dos celdas que admiten cien unidades de carga cada 
 El ensayo debería incluir una ruta en movimiento. A pie, dos personas pueden tardar varios minutos en cruzar la plaza. En el autobús, un grupo entero llega a la siguiente calle en segundos. Si la recomendación se basa en dónde estaban cuando solicitaron el viaje, la red puede reservar recursos en la salida cuando ya hacen falta junto a la estación.
 
 Seguiría con teléfonos de prueba el tiempo que transcurre desde que se envía la solicitud de viaje hasta que llega la confirmación. Al mismo tiempo haría una llamada continua por el recorrido. Si mejora la primera y se corta la segunda, buscaría en qué punto cambió de celda el teléfono. También comprobaría que el servicio de transporte contestó con normalidad durante todo el ensayo.
+
+## Una anomalía solo aporta valor si la celda se recupera
+
+Reliance describe IA para optimizar la red y las operaciones de Jio, dentro de una red que superó 524 millones de clientes en marzo de 2026. [El informe de servicios digitales de Reliance aporta escala y uso](https://www.ril.com/ar2025-26/digital-services.html), pero no muestra cuántas alertas de JioBrain llevan a un cambio útil ni qué ocurre con las celdas vecinas.
+
+{{ include_html("snippets/analisis-de-empresas/apac/jio-platforms/umbral-operativo.html", anim_shell="on") }}
+
+Una anomalía es una diferencia que merece explicación, no una instrucción automática para inclinar una antena o mover carga. El pico puede venir de un evento esperado, una avería, un cambio de clima o un equipo de medición. La respuesta correcta depende de la causa y de la radio disponible. Un ajuste que despeja una celda puede degradar la llamada en la frontera o desplazar congestión hacia otra zona.
+
+El gráfico plantea un lote hipotético de incidentes de red en celdas observadas. La primera barra cuenta alertas emitidas por el sistema. La segunda cuenta incidentes que, después de revisar telemetría y configuración, terminan con una acción técnica ejecutada y una mejora confirmada en la celda afectada. Si se generan doce alertas y ocho quedan resueltas, cuatro siguen sin una salida verificada. En otro escenario, siete de diez llegan a un cambio eficaz. Las cifras no son tasas de Jio ni prueban que el modelo causara la mejora.
+
+La decisión operativa no es cuántas señales produce el modelo, sino si puede cerrar el ciclo sin empeorar servicio contiguo. Para cada alerta debe conservarse el identificador de celda, la hora, la métrica que disparó la señal, la recomendación, la intervención humana y la configuración aplicada. La ventana posterior se compara con celdas de control con carga y condiciones de radio similares. Si cambia inclinación, potencia y balanceo a la vez, no se puede atribuir el efecto a una única acción.
+
+La prueba necesita resultados por celda: congestión, latencia, tasa de caída, cortes de llamada y traspasos fallidos antes y después, con demanda y dispositivo de prueba equivalentes. Las alertas que no requieren cambio siguen siendo informativas si el equipo registra por qué se descartaron. Un “caso cerrado” sin señal de mejora no cuenta como intervención exitosa. También hay que mirar celdas vecinas para identificar desplazamiento de carga.
+
+En el primer estado, ocho de doce alertas terminan en una acción confirmada y cuatro requieren observación o diagnóstico adicional. Eso puede justificar una operación asistida con revisión humana, no automatización plena. Si solo tres de diez se convierten en mejora verificada, el operador debe ajustar umbral, contexto o política de escalamiento antes de ampliar. Si nueve de diez se cierran y las celdas vecinas mantienen calidad, puede estudiar más zonas con el mismo protocolo.
+
+La cifra de clientes y los exabytes de Reliance no demuestran este desempeño local. Para atribuir valor a JioBrain, Jio tendría que publicar cohortes comparables de alertas, cambios y resultados de red, incluidos casos descartados y efectos en los vecinos. El paso a producción debe depender de servicio recuperado y estabilidad conjunta, no del número de señales que el sistema emite.
 
 ## Cuándo sigue haciendo falta otra antena
 

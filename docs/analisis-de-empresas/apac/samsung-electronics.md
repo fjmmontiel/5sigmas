@@ -4,7 +4,7 @@ seo_title: Samsung Electronics · El tren que sale de la mejor antena
 description: Samsung y KDDI ajustaron celdas 5G con IA en Japón. El recorrido de un tren ayuda a interpretar el 31 % de mejora en la velocidad media en hora punta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -140,6 +140,24 @@ Valoraría por separado las visitas que se sustituyen por ajustes remotos y las 
 Con 145 visitas hay 1,5 millones de yenes de margen. Si treinta se compartían con otros trabajos y solo ahorran 5.000 cada una, el ajuste resta 1,65 millones. La factura de las contratas puede cambiar el veredicto con la velocidad intacta.
 
 Aplazar una ampliación tiene otra cuenta. Si una obra de diez millones de yenes se puede pagar dentro de un año al mismo precio y el operador utiliza una tasa anual del 5 %, el desembolso futuro equivale hoy a unos 9,52 millones. El aplazamiento vale unos 476.000 yenes antes de licencias y mantenimiento. Una subida del 5 % en el precio de la obra consumiría toda esa ventaja. El ejemplo supone que el servicio sigue cumpliendo el contrato mientras se espera.
+
+## Cuándo el caudal paga la intervención
+
+Samsung y KDDI informaron un 31 % más de throughput downlink medio durante horas punta en su ensayo comercial, con un máximo del 52 % en áreas urbanas densas. [El comunicado conjunto](https://www.samsung.com/global/business/networks/insights/press-release/0629-samsung-and-kddi-successfully-complete-ai-powered-network-optimization-trial-on-commercial-5g-standalone-network-in-japan/) no publica latencia ni la dispersión de la mejora. Para un operador, la decisión económica empieza por saber qué celdas estaban realmente congestionadas.
+
+{{ include_html("snippets/analisis-de-empresas/apac/samsung-electronics/umbral-operativo.html", anim_shell="on") }}
+
+Imagina una cartera de diez celdas que comparten espectro y presupuesto de operación. La mejora de caudal puede evitar una ampliación si resuelve la congestión en hora punta, pero un promedio no indica cuántas celdas siguen por debajo del objetivo. El ejemplo usa Mbps agregados por celda como índice hipotético y compara el nivel base con tres resultados posibles. No reconstruye la prueba de KDDI ni convierte su promedio en garantía para otra red.
+
+En el escenario favorable, el índice pasa de 100 a 131 Mbps y todas las celdas críticas superan el umbral contractual. El operador puede aplazar una ampliación de radio y comprobar que la latencia p95 y las caídas de sesión no empeoren. El dato que autoriza la decisión no es solo el caudal medio: es la proporción de celdas que cumple el umbral en la franja contratada.
+
+Con 115 Mbps, el promedio sube, pero algunas celdas continúan saturadas. La decisión cambia a una intervención selectiva, con revisión de parámetros y medición por celda antes de renovar o extender la solución. Si el nivel queda en 92 Mbps, el agregado no alcanza la base. Se debe investigar interferencia, backhaul o configuración y no presentar la automatización como capacidad liberada.
+
+La comparación real debe fijar la misma banda, ancho de canal, franja horaria, tráfico y población de celdas antes y después. Conviene registrar cada intervalo, throughput por celda, latencia, pérdida de paquetes, utilización y número de usuarios activos. Comparar solo zonas urbanas densas con una mezcla rural distinta distorsionaría el resultado. Un control concurrente ayuda a separar cambios de tráfico o despliegues externos.
+
+El coste de error es doble: invertir donde no hace falta o posponer capacidad en la zona que sigue fallando. El comunicado describe cientos de celdas y 100 MHz en el ensayo, pero no ofrece los valores por celda ni percentiles de usuario. Por eso el 31 % es evidencia de prueba agregada, no una proyección directa de ahorro operativo ni una promesa de menor espera.
+
+Antes de comprar a escala, el operador puede pedir acceso al registro de parámetros y una prueba acotada con umbral de éxito acordado. Si la mayoría de celdas congestivas cumple caudal y latencia, se amplía por zona. Si mejora el promedio pero persisten colas o empeora la estabilidad, se corrige el plan. El contrato debe ligar pago a indicadores verificables en su propia red.
 
 ## La frontera de otra red
 

@@ -4,7 +4,7 @@ seo_title: Foxconn Industrial Internet · Defect or reflection?
 description: FII describes optical inspection with AION. We calculate how false alarms and missed defects affect the cost of checking a circuit board.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -93,6 +93,24 @@ I would then reserve an entire line with its own lighting and a batch from a dif
 On a high-volume line I would devote part of the budget to looking for defects among approved parts. Suppose an inspector checks three hundred boards at random and all are good. If the true escape rate were one per thousand accepted boards, the probability of seeing exactly zero faults in that sample would be about 74%. Raise 0.999 to the power of 300 under the assumption of independent observations.
 
 At three thousand boards the probability falls to about 5%. Even so, three thousand consecutive units might share one component reel and the same oven temperature. I would spread the work across days, ovens and supply lots. I would keep deliberately faulty lab parts separate. They help check whether the system recognises a known crack and distort the natural frequency of cracks if included in the line estimate.
+
+## A reviewed reference beats a pile of photos
+
+Foxconn Industrial Internet’s annual report lists automated optical inspection among its automation solutions and names fewer missed defects and more stable inspection as aims. [The 2024 report’s product table describes this function](https://static.cninfo.com.cn/finalpage/2025-04-30/1223421561.PDF#page=59), but publishes no detection or false-alert rates and no line-level results. Evaluating visual inspection first requires confidence in the reference used to score it.
+
+{{ include_html("snippets/analisis-de-empresas/apac/foxconn-industrial-internet/umbral-operativo.html", anim_shell="on") }}
+
+A camera can generate thousands of images and still fail to demonstrate that the system recognises the right defect. If the test set is mislabeled, the model score measures agreement with a wrong reference. On an electronic board, an acceptable solder mark could be mistaken for a bridge; glare may hide a small damage. Before testing thresholds, the team needs a sample whose labels have been independently reviewed.
+
+The chart is a hypothetical batch of one hundred board photographs from a line. The first bar counts captured images. The second counts images blindly reviewed by two specialists, with disagreements resolved using the physical unit or a reference inspection. One hundred captures and eighty-eight approved references leave twelve out of the evaluation set. In the next batch, ninety-six are approved and four remain pending. These are teaching figures, not FII results.
+
+The decision changes before model tuning. If reliable labels are missing, the team should complete the reference and keep manual inspection. If a diverse sample is validated, it can freeze a test set and compare the model with the existing process. Data review does not prove that automated inspection detects defects, but makes the experiment that will determine it verifiable.
+
+The sample should include good and defective boards, defect classes, lighting and camera variations, positions and design revisions. Splitting by photograph is insufficient if near-identical images from the same board appear in both groups. The split unit should be a board, lot or line, depending on the intended generalisation. Two reviewers who disagree should not count as agreement until an adjudication rule resolves the case.
+
+The plan should record captured images, accepted references, independent boards, covered classes and examples excluded for ambiguity. Only then should the team calculate sensitivity, false alerts per thousand boards and missed defects, with an interval and product mix. Pair these with review time and reinspection outcomes because fewer alerts can reduce workload while leaving more defects undetected.
+
+FII’s public report confirms an AOI offering with a quality objective, not quantified performance. A weak test does not justify replacing human inspection. If the reference and sample pass the gate, the factory can trial the system in parallel and decide by line. Otherwise, the next spend should go to data and quality criteria, not to expanding an unverifiable score.
 
 ## Using serial numbers to split the trial
 

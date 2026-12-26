@@ -4,7 +4,7 @@ seo_title: SK hynix · The memory waiting at the next machine
 description: How SK hynix changed its factories to meet demand for HBM and how to measure the number of finished units passing tests at the end of the line.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -129,6 +129,24 @@ For an order shipping anyway, earlier departure saves rush fees or penalties. Fu
 {{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/contraste-economico.html", anim_shell="on") }}
 
 At 3,400 units the surplus is eight million won. If the carrier bills full pallets and removed charges cover only 2,800 units, the shortfall is four million. I would reconcile shipping notes with freight invoices before claiming savings.
+
+## Yield before adding capacity
+
+SK hynix attributed 31% higher productivity in bottleneck processes and a 21% yield improvement to its smart-factory system. [The corporate interview](https://news.skhynix.com/en/sk-hynix-vp-seungyong-doh-awarded-bronze-tower-order-of-industrial-service-merit/) gives neither the baseline rate of good units nor output by line. To decide whether to buy another machine, a factory needs to convert yield into saleable units per shift.
+
+{{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/umbral-operativo.html", anim_shell="on") }}
+
+Assume a line processes 1,000 units per shift and its baseline accepted yield is 80%. That produces 800 good units. The chart tests three hypothetical yields. It does not estimate SK hynix yield or interpret its reported 21% as percentage points. The distinction matters: a 21% relative gain on 80% would be 96.8%, while adding 21 points would reach an impossible 101%.
+
+In the conservative case, yield rises from 80% to 84%. The line produces 840 accepted units, 40 more than before. If incremental demand is 30, the manager can cover it without reserving equipment, provided late failures and cycle time do not rise. The calculation turns a rate into usable capacity and can be checked against firm orders.
+
+At 90%, 900 good units emerge, an increase of 100. If the order needs 150 extra units, 50 are still missing. The plan may justify reallocating a shared machine or moving maintenance, but not necessarily buying equipment. The decision depends on the actual bottleneck and sustained rate, not one unusually good shift.
+
+At 76%, only 760 units pass, 40 fewer than baseline. The factory should contain the lot, locate defects and review recipe, transport and equipment condition before increasing output. Producing more gross units at lower acceptance can raise cost and overwhelm inspection without meeting the shipment.
+
+Measurement must define yield as units passing a specific quality criterion divided by units processed at the same stage. Log line, product, shift, lot, reused equipment, scrap, rework and volume to compare equivalent cohorts. Separating yield from throughput avoids crediting the same change with both speed and quality. SK hynix’s interview links its figures to HBM sales but publishes no operational table.
+
+Capacity reservation should require a sustained signal across several lots and committed demand. If additional good units cover the order reliably, defer the purchase and monitor. If yield falls or output misses requirements, correct the process or activate alternative capacity. A percentage alone cannot authorize investment without a shared baseline, period and definition.
 
 ## When to reserve the next machine
 

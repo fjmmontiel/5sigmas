@@ -4,7 +4,7 @@ seo_title: MediaTek · El chip que todavía espera una revisión
 description: MediaTek comunicó un 30 % más de productividad en diseños de dos nanómetros. Qué parte del trabajo cambia al acelerar la simulación con GPU.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -146,6 +146,24 @@ Registraría la versión del diseño al lanzar y al revisar cada prueba. Un resu
 La [memoria de MediaTek de 2025](https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Annual%20Reports/2025-English-Annual-Report.pdf#page=77) recoge la existencia de un comité de gestión de información de propiedad intelectual con representación de varios departamentos. Su función en la protección de secretos empresariales da contexto a una cuestión de compra. El ingeniero que pide ayuda al proveedor del simulador puede necesitar compartir un ejemplo que reproduce el fallo y que también revela una parte del producto aún sin anunciar.
 
 Para contratar el soporte pediría un compromiso de respuesta con un ejemplo reducido, preparado por el equipo de diseño y autorizado para ese uso. Si el problema solo se reproduce con el bloque completo, registraría quién autoriza la revisión en el entorno del cliente y cuánto tarda. Ese tiempo forma parte del coste de resolver los casos difíciles. La información pública sobre el comité deja abierta la operativa concreta del contrato con Cadence.
+
+## Cuándo gana tiempo el equipo
+
+MediaTek atribuye un 30 % más de productividad en su flujo analógico de 2 nm a herramientas de Cadence. [La nota conjunta](https://www.mediatek.com/tek-talk-blogs/mediatek-adopts-ai-driven-cadence-solutions-2nm-designs) no aclara si el denominador incluye revisión, correcciones y validación. La diferencia importa cuando el equipo reserva ingenieros para completar una entrega, no solo para ejecutar una simulación.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mediatek/umbral-operativo.html", anim_shell="on") }}
+
+Supón que el equipo debe cerrar un bloque de diseño antes de congelar la versión para fabricación. Una simulación termina antes, pero la señal solo es útil si el revisor puede comprobar resultados y el diseñador corregir los fallos dentro de la ventana acordada. El gráfico plantea horas hipotéticas por bloque, con una base de 40 horas hasta revisión aceptada. No reproduce un resultado observado en MediaTek ni convierte el 30 % comunicado en un ahorro probado.
+
+La variable es el tiempo de simulación. El escenario rápido reduce esa parte a 20 horas, pero deja intactas 16 horas de revisión y cuatro de corrección: 40 horas totales frente a 40 de referencia. El resultado orienta a mantener el flujo y medir el ciclo completo. Si el equipo atribuyera la productividad solo a las horas de cómputo, podría adelantar una entrega que aún no está lista.
+
+En el caso intermedio, 30 horas de simulación más 16 de revisión y cuatro de corrección suman 50. Una ganancia parcial de velocidad no compensa la cola de revisión, así que la decisión sería añadir capacidad de revisión o priorizar bloques críticos antes de comprar más cómputo. En el caso adverso, 36 más 20 y ocho llevan a 64 horas. Ese resultado justificaría detener la expansión y revisar convergencia, falsos positivos y retrabajo.
+
+Para evaluar el flujo real, el equipo debería registrar versión del diseño, configuración, inicio y fin de cada simulación, tiempo de revisión, número de iteraciones y criterio de aceptación. Compararía bloques equivalentes y expresaría productividad como bloques aceptados por hora de ingeniería, con el mismo alcance y periodo. También separaría circuitos que pasan a la primera de aquellos que requieren cambios.
+
+El coste de equivocarse incluye reservar personal con demasiada antelación, retrasar tape-out o propagar un defecto a la siguiente etapa. Una salida de simulación más rápida no demuestra por sí sola mejor calidad de silicio, consumo ni rendimiento. La propia nota corporativa habla de productividad, pero no aporta tasas base ni un protocolo reproducible.
+
+La compra o extensión del flujo debería depender de la medida completa. Si caen horas totales y retrabajo sin reducir cobertura de comprobaciones, se puede ampliar por bloque. Si solo baja el cómputo y se acumula revisión, se conserva la herramienta con límites de carga. El criterio decisivo es tiempo hasta una versión aceptada, no tiempo hasta el primer resultado.
 
 ## La entrega que fija el calendario
 

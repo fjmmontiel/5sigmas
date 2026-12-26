@@ -4,7 +4,7 @@ seo_title: China Mobile · Counting the same fault twice
 description: China Mobile links data from shops, call centres and field teams. How to test whether AI prevents a second call about the same broadband fault.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -39,6 +39,20 @@ One way to understand the group’s trajectory is to look at the [first quarter 
 In the comparable quarter of 2025 the gap between total and principal revenue was 41.4 billion. Other businesses therefore added roughly 5.2 billion while principal businesses lost about 2.5 billion. The net increase of 2.7 billion masks that offset. To value a service that prevents fibre cancellations I would first identify recurring revenue from those lines within the main business.
 
 Return to the household in the opening scene. If it switches from a paid router to one bundled into its tariff, device revenue can fall while retention rises. If it adds a second mobile line while awaiting repairs, household connections grow despite the fault. I would keep histories by service and by address to measure quality.
+
+## A cumulative base is not an active queue
+
+China Mobile reports that its Lingxi assistant exceeded 100 million cumulative customers and was available on screens, 5G Messaging and the app. Its [2025 sustainability report](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301523.pdf#page=23) supports reported reach, not how many people used it this month or how many queries it resolved. Someone in the cumulative count may have interacted once, on another channel or years ago. Expanding support needs a current usage window and outcomes per query.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-mobile/umbral-operativo.html", anim_shell="on") }}
+
+The cumulative metric answers how many customers have ever reached the service over its lifetime. To size a hotline or new feature, operations needs to know how many people are active each week, which channel they used and whether they completed the request. Screens, messaging and app may share identities or duplicate one person. Without deduplication, channel totals inflate reach. Without query closure, activity is not a resolved service.
+
+The chart is hypothetical and contrasts cumulative customers with customers active in recent windows. Only the 100 million bar comes from the corporate figure. Weekly, monthly and quarterly active counts are teaching examples, not China Mobile data. If weekly activity is small relative to cumulative reach, support should review exposure and service need. A larger monthly cohort may justify channel capacity only if users are unique and the problem they solved is known. Cumulative size alone does not determine capacity or value.
+
+To validate the service, China Mobile needs unique customers by channel, sessions, queries, first-contact resolution, repeat contacts, agent transfers and cost per resolution. Define windows before comparing. Also check whether someone who opens the app then calls appears twice. The report publishes no recent activity or closure rate, so sustained adoption cannot be inferred from its cumulative count.
+
+Investment should depend on active users who complete tasks correctly and the total cost to serve them. If a customer enters through several channels, deduplicate before planning capacity. If a query reaches a technician or returns to the hotline, record remaining work. Evidence that could change the conclusion is monthly and weekly cohorts linked to resolution, repeat contact and cost. The 100 million figure measures historical reach; current operations need current activity and outcomes.
 
 ## How much revenue does the assistant earn?
 

@@ -4,7 +4,7 @@ seo_title: Samsung Electronics · The train leaving the fastest cell
 description: Samsung and KDDI used AI to tune 5G cells in Japan. A train journey helps explain the reported 31% gain in average peak-hour download speed.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -123,6 +123,24 @@ I would separate visits replaced by remote adjustments from those postponed to a
 At 145 visits the cushion is 1.5 million yen. If thirty were shared with other jobs and save only 5,000 each, the adjustment removes 1.65 million. Contractor bills can reverse the verdict at unchanged speed.
 
 Deferring an upgrade has different economics. If a ten million yen project can be paid for in a year at the same price and the operator uses a 5% annual discount rate, the future payment is worth about 9.52 million today. Deferral is worth about 476,000 yen before licences and maintenance. A 5% rise in construction costs would consume the entire advantage. This illustration assumes service stays within contract during the wait.
+
+## When throughput pays for the change
+
+Samsung and KDDI reported a 31% average increase in peak-hour downlink throughput in their commercial trial, reaching 52% in dense urban areas. [The joint announcement](https://www.samsung.com/global/business/networks/insights/press-release/0629-samsung-and-kddi-successfully-complete-ai-powered-network-optimization-trial-on-commercial-5g-standalone-network-in-japan/) does not publish latency or the distribution of gains. An operator’s business decision starts with identifying which cells were actually congested.
+
+{{ include_html("snippets/analisis-de-empresas/apac/samsung-electronics/umbral-operativo.html", anim_shell="on") }}
+
+Imagine a portfolio of ten cells sharing spectrum and operating budget. Higher throughput may defer an upgrade if it relieves peak congestion, but an average does not show how many cells still miss the target. This hypothetical example uses aggregated Mbps per cell and compares a baseline with three outcomes. It does not recreate KDDI’s trial or turn its average into a guarantee for another network.
+
+In the favorable case, the index moves from 100 to 131 Mbps and every critical cell clears the service threshold. The operator can defer a radio upgrade while checking that p95 latency and session drops have not worsened. The evidence authorizing the decision is not throughput alone: it is the share of cells meeting the target during the contracted interval.
+
+At 115 Mbps, the average rises but some cells remain saturated. The decision shifts to a targeted intervention, with parameter review and per-cell measurement before renewing or extending the solution. If the level stays at 92 Mbps, the aggregate misses baseline. Investigate interference, backhaul or configuration rather than claiming that automation released capacity.
+
+A live comparison must fix the same band, channel width, time window, traffic and cell population before and after. Log each interval, per-cell throughput, latency, packet loss, utilization and active-user count. Comparing dense urban cells with a different rural mix would distort the result. A concurrent control helps separate traffic changes or outside deployments.
+
+The cost of error runs both ways: investing where it is unnecessary or delaying capacity where service still fails. The announcement describes hundreds of cells and 100 MHz in the trial, but gives no per-cell values or user percentiles. The reported 31% is therefore aggregate trial evidence, not a direct operating-savings forecast or a promise of shorter waits.
+
+Before a broad purchase, the operator can request parameter logs and a limited trial with an agreed pass threshold. If most congested cells meet throughput and latency targets, expand by zone. If the average improves while queues persist or stability worsens, revise the plan. Contract payments should depend on indicators that can be verified on the operator’s own network.
 
 ## Another network’s boundary
 

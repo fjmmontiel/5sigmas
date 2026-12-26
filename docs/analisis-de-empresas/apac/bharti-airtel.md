@@ -4,7 +4,7 @@ seo_title: Bharti Airtel · Una pausa antes de recibir el código del banco
 description: Airtel usa IA para advertir de un riesgo al recibir un código bancario en una llamada. Cómo distinguir los avisos de las pérdidas evitadas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -80,6 +80,20 @@ En [mayo de 2025](https://www.airtel.in/press-release/05-2025/airtel-launches-fr
 En la [revisión de gestión del ejercicio 2025-26](https://www.airtel.in/airtel-annual-report-2025-26/files/pdfs/Management-Discussion-And-Analysis.pdf#page=27), Airtel menciona más de 48.300 millones de llamadas identificadas como spam y 320.000 enlaces fraudulentos bloqueados a lo largo de un año. También describe avisos de spam en nueve idiomas indios. Usaría esa experiencia para elegir en qué idiomas probar el nuevo mensaje bancario. Cada variante necesita su propia comprobación de comprensión.
 
 Una advertencia al llegar un código introduce una tercera unidad de observación. En una sola llamada puede entrar más de un mensaje y una operación puede requerir otro intento. Si se cuentan por separado todos los avisos y se asigna a cada uno el mismo importe de compra, una sola decisión de cien rupias puede parecer varias pérdidas evitadas. La cuenta de impacto debe cerrar una vez por operación.
+
+## Una alerta de OTP necesita confirmar el riesgo de la llamada
+
+Airtel anunció Fraud Alert para detectar un OTP bancario durante una llamada entrante que el sistema considera potencialmente riesgosa y advertir al cliente. El [comunicado de lanzamiento](https://www.airtel.in/press-release/02-2026/airtel-launches-new-ai-powered-protection-from-otp-leakages/) dice que la función estaba activa en Haryana y que la compañía planeaba desplegarla a todos sus clientes en dos semanas. No publica tasa de fraude evitado ni falsos avisos. Detectar un OTP durante una llamada no prueba que la llamada sea fraudulenta; la alerta debe ayudar a la persona a verificar antes de compartir el código.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/umbral-operativo.html", anim_shell="on") }}
+
+La red observa una llamada entrante y detecta que llega un OTP bancario mientras la conexión sigue activa. El sistema presenta una advertencia de riesgo y el cliente decide si autoriza la entrega, corta la llamada o consulta con su banco por un canal conocido. La intervención protege un momento sensible, pero la señal no conoce por sí sola el motivo de la conversación ni quién la inició. Un estafador puede presionar al cliente; una llamada legítima también puede coincidir con una transacción.
+
+El gráfico es hipotético y compara llamadas que activan una alerta con casos que una revisión confirma como riesgosos entre cien llamadas evaluadas. No son resultados de Airtel. Si muchas alertas corresponden a riesgo confirmado, el equipo puede mantener el umbral y seguir midiendo daños evitados. Si la mayoría no se confirma, debe revisar la regla para evitar fatiga y desconfianza. Si aparece un fraude sin alerta, la cobertura debe analizarse por tipo de llamada y no limitarse a contar avisos enviados.
+
+Una evaluación necesita llamadas elegibles, OTP detectados, alertas emitidas, alertas confirmadas, clientes que las recibieron, decisiones tomadas y fraude posterior, con denominador y periodo. También debe registrar falsos positivos y casos de fraude no detectados. El anuncio no facilita esos resultados ni detalla la metodología de trials. Un aviso recibido no equivale a dinero protegido, y un cliente que cancela una operación legítima no es un resultado positivo.
+
+La decisión de producto requiere medir daño y fricción juntos. Si la llamada se confirma como riesgosa, el mensaje debe detener la entrega y dirigir a comprobación segura. Si se trata de una llamada legítima, una vía clara de verificación evita que el cliente abandone una transacción válida. La tesis cambiaría con una serie independiente que mostrara pérdidas evitadas frente a llamadas elegibles, falsos avisos y conducta posterior. El lanzamiento confirma un mecanismo de advertencia; todavía no cuantifica su eficacia contra el fraude.
 
 ## La llamada que cambia de categoría al guardarla
 
