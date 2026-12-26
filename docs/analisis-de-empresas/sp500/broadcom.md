@@ -4,7 +4,7 @@ seo_title: "Broadcom · Del silicio al coste por tarea"
 description: "Cómo influyen los aceleradores de Broadcom y la infraestructura de inferencia privada en el coste por tarea completada."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: broadcom-video.mp4
@@ -88,6 +88,22 @@ La evaluación debe identificar el cuello de botella. Si la red limita el servic
 En una prueba operativa conviene distinguir capacidad instalada, capacidad disponible y capacidad utilizada. La primera puede incluir equipos pendientes de aceptación o conexión. La segunda mide qué parte puede atender peticiones en ese momento. La tercera depende del volumen que realmente llega. Una diferencia grande entre estas cantidades puede explicar por qué un rendimiento técnico atractivo tarda en convertirse en un coste unitario competitivo.
 
 La demanda también puede estar concentrada en unas pocas horas. Un promedio mensual de utilización puede esconder colas durante los picos y equipos ociosos el resto del día. El operador debería medir solicitudes rechazadas o retrasadas y el coste de capacidad de reserva. Aumentar la utilización media puede perjudicar los tiempos de respuesta si elimina el margen necesario para absorber variaciones.
+
+## De muestra de ingeniería a tarea aceptada
+
+OpenAI y Broadcom anunciaron muestras de ingeniería de Jalapeño que ejecutan cargas ML en laboratorio a frecuencia y potencia objetivo. [El anuncio de OpenAI](https://openai.com/index/openai-broadcom-jalapeno-inference-chip/) dice también que el rendimiento final seguía en medición. La siguiente decisión no es desplegar por haber arrancado, sino comprobar cuántas solicitudes cumplen calidad y latencia bajo una carga representativa.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/broadcom/umbral-operativo.html", anim_shell="on") }}
+
+Una muestra de laboratorio demuestra que el silicio puede ejecutar una carga elegida. No establece todavía cuántas respuestas salen dentro del plazo cuando memoria, red, lotes y concurrencia se acercan al uso real. En inferencia, una respuesta rápida pero incompleta no cuenta como servicio exitoso. El criterio debe fijar el modelo, longitud de entrada, salida, límite de latencia y tasa de errores.
+
+El ejemplo compara cien solicitudes con cuántas terminan dentro del umbral acordado. En el primer estado pasan 96 y se puede ampliar la prueba. En el segundo pasan 82 y hay que localizar colas o errores antes de sumar capacidad. En el tercero pasan 60, por lo que desplegar para tráfico real pondría en riesgo el servicio. Son resultados ficticios, no benchmark de Jalapeño.
+
+La prueba debe enfrentar la muestra con una plataforma disponible usando exactamente la misma carga y medición. Informaría solicitudes completadas, tokens, latencia p95, energía de todo el rack, disponibilidad y respuestas que fallan la evaluación. La comparación de potencia de chip aislada puede ocultar red, memoria, refrigeración y CPU. También hay que repetirla con concurrencia y mezcla de solicitudes.
+
+El coste por tarea útil incluye depreciación, mantenimiento, software, energía, espacio y coste de oportunidad. Una capacidad rápida a baja ocupación puede ser cara por respuesta. Una plataforma con mayor consumo instantáneo puede ganar si sirve más solicitudes aceptadas con menor latencia y menos fallos. El informe técnico prometido y un entorno de producción serían evidencia necesaria para resolver esas alternativas.
+
+El equipo de plataforma debería definir una puerta de salida: no pasar a tráfico sensible hasta que una carga reproducible alcance el umbral de calidad, latencia y continuidad. Después mediría un piloto limitado y mantendría capacidad de reversión. El anuncio confirma ejecución temprana en laboratorio y deja abierta la eficiencia final; por eso los valores son solo un ejemplo de criterio operativo.
 
 ## Una redacción considera su nube privada
 

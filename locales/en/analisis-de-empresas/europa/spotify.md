@@ -4,7 +4,7 @@ seo_title: Spotify and AI · How much listening time does DJ add?
 description: What DJ’s 25% share of listening measures, how to separate the voice from the song choices and what usage can tell us about Premium renewals.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,20 @@ In October 2025 Spotify introduced text requests, requests in Spanish and person
 The November 2026 update adds voices and lets users mute commentary between tracks. In that announcement Spotify says 80% of listeners return to DJ week after week. [Spotify, introduction of the controls](https://newsroom.spotify.com/2026-11-10/dj-new-voices-controls/). Back in 2023 it said more than half of first-time listeners returned the following day. The time window, population and product have all changed. Subtracting the two figures and announcing a thirty-point improvement in loyalty would be misleading.
 
 {{ include_html("snippets/analisis-de-empresas/europa/spotify/retorno.html", anim_shell="on") }}
+
+## Muting comments does not remove every intervention
+
+Spotify said 80% of listeners return to DJ week after week and added a control to mute between-track comments. Its [voices and controls announcement](https://newsroom.spotify.com/2026-11-10/dj-new-voices-controls/) says brief responses at the start or when context changes may remain. The recurrence figure does not separate music selection, voice and habit, or attribute retention to the host. To understand the control, measure what listeners hear in each state instead of assuming “mute” removes every intervention.
+
+{{ include_html("snippets/analisis-de-empresas/europa/spotify/umbral-operativo.html", anim_shell="on") }}
+
+A session receives listening and context signals, selects music and may add spoken commentary. The user decides whether to hear comments between tracks. With the control on, voice may appear during the session. Muting those comments leaves the music playing and may preserve brief cues at transition points. If the person changes direction or stops listening, the next selection should respond to the new context; voice should not replace user control.
+
+The chart is hypothetical. It separates spoken minutes per listening hour into between-track comments and brief start or context-change cues. In the default state, both categories take audible time. When comments are muted, the first bar falls while brief cues remain. A session with many changes may accumulate those cues, and the listener may prefer to pause DJ entirely. These figures are not Spotify measurements and cannot be inferred from its reported 80%.
+
+A useful evaluation would separate eligible listeners, DJ use, control state, spoken minutes, track skips, completed sessions and return the following week. It should compare equivalent groups and record whether music selection stayed constant while voice changed. The announcement gives neither that denominator nor a control that can attribute recurrence. Accessibility, language and whether listeners understand what is muted also matter.
+
+The product decision is to offer a granular, predictable control. If a listener mutes comments, the app should reflect that state and not switch them back on without a clear action. A test could compare active comments, muted comments and paused DJ on listening duration, skips and satisfaction without treating correlation as retention caused. Evidence that could change the thesis is a cohort measure showing incremental value from voice and fewer interruptions for listeners who prefer them. Until then, 80% is reported recurrence, not a causal voice effect.
 
 ## When the listener asks for a change
 

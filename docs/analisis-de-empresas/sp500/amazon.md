@@ -4,7 +4,7 @@ seo_title: "Amazon · Resolver una compra y ejecutar una carga"
 description: "Qué ocurre cuando Alexa ayuda a comprar un producto y cómo cambia el coste de ejecutar una carga de IA en la infraestructura de AWS."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: amazon-video.mp4
@@ -87,6 +87,24 @@ Hay dos preguntas de evaluación. La primera es si el asistente ayuda a resolver
 Una respuesta sobre un producto puede usar información de distintas fuentes. Las opiniones reflejan experiencias y pueden contener contradicciones. El equipo debe comprobar que una afirmación sobre una característica se corresponde con la ficha adecuada. Si la información falta, pedir una aclaración puede ser preferible a dar una respuesta concluyente. El indicador de calidad debe incluir estos casos y las correcciones posteriores.
 
 Amazon también atribuyó a su asistente de compras casi 12.000 millones de USD de ventas incrementales en 2025 y afirmó que las sesiones conversacionales convertían a 3,5 veces la tasa de la búsqueda por palabras clave. Son declaraciones comerciales. La publicación no detalla el diseño de comparación ni el margen después de devoluciones y coste de servicio. Quienes abren una conversación pueden tener mayor intención de compra desde el principio. Para evaluar la contribución económica conviene pedir la metodología, el período de seguimiento y la diferencia entre grupos elegibles antes de la exposición. [Amazon · reported shopping impact](https://www.aboutamazon.com/news/aws/aws-agentic-shopping-assistant-retailers)
+
+## El pedido cuenta si permanece
+
+Amazon reúne Rufus y Alexa+ en Alexa for Shopping y afirma que Rufus ayudó a más de 300 millones de clientes durante 2025 a investigar, comparar y comprar. El alcance no indica cuántas compras fueron incrementales o se conservaron. [Amazon, Alexa for Shopping](https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amazon/umbral-operativo.html", anim_shell="on") }}
+
+Una recomendación puede terminar en un pedido que luego se cancela o se devuelve. La compra inicial muestra actividad, no que la respuesta ayudó a elegir bien. En una comparación de portátiles, una recomendación que omite memoria, tamaño o compatibilidad puede acelerar el clic y aumentar después la devolución. El resultado que le importa al comercio es una compra conservada con margen después de atender al cliente.
+
+Amazon describe Alexa for Shopping como la combinación de Rufus y Alexa+, con preguntas en búsqueda, comparaciones, historial de precios, carritos y compras programadas bajo instrucciones del cliente. La empresa informa que Rufus ayudó a más de 300 millones de clientes durante 2025 a investigar, comparar y comprar. Esa cifra mide alcance declarado, no incremento de conversión ni calidad neta de las compras. [Amazon, Alexa for Shopping](https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant).
+
+El gráfico propone seguir cien sesiones elegibles que recibieron una recomendación. Mantiene fijo en treinta el número de pedidos iniciados para aislar el efecto de cancelaciones o devoluciones dentro de una ventana de treinta días. Con una tasa hipotética de pérdida del 10 %, se conservarían veintisiete pedidos. Con 20 %, quedarían veinticuatro. Con 30 %, solo veintiuno. El ejemplo no refleja datos de Amazon ni la tasa de devolución de una categoría real.
+
+La prueba debe distinguir sesiones expuestas, recomendaciones vistas, artículos añadidos, pedidos pagados, cancelaciones y devoluciones. Un mismo cliente puede abrir varias conversaciones o volver a comprar; por eso el denominador debe definirse como sesión, comprador o pedido y mantenerse igual en ambos grupos. Para estimar efecto incremental, se asignarían clientes elegibles entre búsqueda habitual y búsqueda asistida, evitando que alternen de grupo durante el período.
+
+La decisión no termina al conservar el artículo. Se debe comparar margen después de descuentos, logística, soporte y coste de inferencia, además de consultas por especificaciones que resultaron incorrectas. Las categorías de talla, compatibilidad o uso específico merecen una revisión más larga porque la recomendación puede no capturar una preferencia decisiva. Los pedidos desplazados desde mañana hacia hoy tampoco son necesariamente ventas nuevas. Una ventana más amplia permite observar ese efecto de calendario.
+
+La tesis ganaría fuerza si el asistente aumenta pedidos conservados por cada cien sesiones elegibles y mantiene devoluciones, reclamaciones y coste por pedido dentro del límite. Si suben pedidos iniciados pero cae la proporción que permanece tras treinta días, el equipo debería optimizar la explicación y la calidad de comparación antes de ampliar automatización de compras. El alcance comunicado por Amazon no resuelve esa pregunta.
 
 ## En AWS, capacidad que debe producir trabajo
 

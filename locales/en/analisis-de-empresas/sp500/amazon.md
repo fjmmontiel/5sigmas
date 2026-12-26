@@ -5,7 +5,7 @@ description: "How Alexa supports shopping decisions and how the infrastructure b
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -70,6 +70,24 @@ There are two evaluation questions. The first is whether the assistant helps res
 An answer about a product can draw on different sources. Reviews reflect individual experiences and can contain contradictions. The team needs to check that a claim about a feature matches the correct product listing. When information is missing, asking for clarification may be more useful than giving a definitive answer. The quality indicator should include these cases and later corrections. A sample of conversations that ended without purchase can reveal whether the assistant helped rule out an unsuitable product or simply failed to answer.
 
 Amazon also attributed nearly &#36;12 billion in incremental sales to its shopping assistant in 2025 and said conversational sessions converted at 3.5 times the rate of keyword search. These are commercial claims. The publication does not detail the comparison design or the margin after returns and service costs. People who open a conversation may have greater purchase intent from the outset. To assess economic contribution, the team would need the methodology, follow-up period and differences between eligible groups before exposure. [Amazon · reported shopping impact](https://www.aboutamazon.com/news/aws/aws-agentic-shopping-assistant-retailers)
+
+## An order counts if it stays
+
+Amazon brings Rufus and Alexa+ together in Alexa for Shopping and says Rufus helped more than 300 million customers research, compare and buy in 2025. Reach does not show how many purchases were incremental or retained. [Amazon, Alexa for Shopping](https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/amazon/umbral-operativo.html", anim_shell="on") }}
+
+A recommendation can lead to an order that is later cancelled or returned. The initial purchase shows activity, not that the answer helped the customer choose well. In a laptop comparison, advice that omits memory, size or compatibility may speed up a click and increase later returns. The retailer’s useful outcome is a retained purchase with margin after serving the customer.
+
+Amazon describes Alexa for Shopping as combining Rufus and Alexa+, with search questions, comparisons, price history, carts and scheduled purchases under customer instructions. The company says Rufus helped more than 300 million customers in 2025 research, compare and buy. That is reported reach, not incremental conversion or the net quality of purchases. [Amazon, Alexa for Shopping](https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant).
+
+The chart proposes following one hundred eligible sessions that received a recommendation. It holds initiated orders at thirty to isolate cancellations or returns within a thirty-day window. At a hypothetical 10% loss rate, twenty-seven orders remain. At 20%, twenty-four remain. At 30%, only twenty-one do. This example does not reflect Amazon data or a real category’s return rate.
+
+A test should distinguish sessions exposed, recommendations viewed, items added, paid orders, cancellations and returns. One customer may open several conversations or buy again, so the denominator must be defined as a session, shopper or order and held constant in both groups. To estimate incremental impact, eligible customers would be assigned to regular or assistant-supported search, without switching groups during the period.
+
+The decision does not end when the item is kept. Compare margin after discounts, fulfilment, support and inference cost, as well as questions caused by incorrect specifications. Categories involving size, compatibility or a specific use deserve longer review because a recommendation may miss a decisive preference. Orders shifted from tomorrow to today are not necessarily new sales either. A longer window helps detect that calendar effect.
+
+The thesis would strengthen if the assistant increases retained orders per hundred eligible sessions while keeping returns, complaints and cost per order within the limit. If initiated orders rise but the share retained after thirty days falls, the team should improve explanation and comparison quality before expanding purchase automation. Amazon’s reported reach does not settle that question.
 
 ## On AWS, capacity that must produce work
 

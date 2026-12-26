@@ -5,7 +5,7 @@ description: "How Meta retrieves ad candidates and what it takes to resolve a cu
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -72,6 +72,22 @@ The engineering publication describes an integrated kernel that reduces data mov
 An eligible ad can belong to a campaign with a limited budget. Better selection may redistribute conversions between advertisers or bring spending forward. Analysis should therefore observe outcomes over a sufficient window and control for the available budget. The advertiser needs to know whether additional margin remains after spending and returns, even when attributed conversions rise.
 
 Interpreting a conversion improvement requires knowing the event counted. A visit, a purchase and a retained purchase are different outcomes. The advertiser can choose a window that matches its sales cycle. A gift purchase may take time while replenishment is immediate. One window for both categories can hide relevant differences in the timing of the response.
+
+## Eligible candidates and the ranking set
+
+Meta describes a pipeline that applies eligibility rules, scores ads and returns a top-K set. [Its October 2026 technical post](https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/) reports over one billion ads per second, a throughput measure. The ranking decision comes next: which candidates move to the next stage.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/meta/umbral-operativo.html", anim_shell="on") }}
+
+For one user and request, retrieval does not directly choose a conversion. It first applies campaign rules and finds eligible candidates. It then scores relevance and retains a bounded set for ranking and delivery. If that set is cut too early, a useful ad may be excluded. If it is too large, compute and delay rise.
+
+The chart assumes a list of one thousand eligible ads. It changes how many candidates move to ranking. Keeping 50 preserves more diversity and increases downstream work. Keeping 20 reduces load without emptying the selection. Keeping 10 saves more but may remove an opportunity for a relevant campaign. These are illustrative counts per request, not Meta settings.
+
+Throughput per second and candidates per request have different denominators. Meta’s billion-per-second figure describes the aggregate system. It does not by itself prove that an ad is more relevant or causes a purchase. Testing that effect would require random assignment at user or campaign level, with the same ad mix, rules and conversion window.
+
+The team should also record eligible requests, candidates sent to ranking, latency, ad coverage and filtering errors. It should check whether changing top-K systematically excludes smaller campaigns or reduces relevance for particular groups. Policy and targeting limits must be applied before comparing commercial outcomes.
+
+A useful decision weighs compute cost against incremental net conversions, not ads scored. If reducing candidates from 50 to 20 keeps conversions stable and lowers latency, that may be a technical improvement. If 10 reduces conversion or coverage, restore headroom. The article confirms Meta’s reported architecture and throughput but does not publish this per-request comparison.
 
 ## From an answer to a resolved query
 

@@ -4,7 +4,7 @@ seo_title: "Microsoft · De las plazas de Copilot al trabajo aceptado"
 description: "Cómo medir el uso de Copilot más allá de las licencias y qué papel tiene Foundry en la ejecución de aplicaciones de IA."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video: microsoft-video.mp4
@@ -70,6 +70,24 @@ En el caso del contrato, el primer paso es establecer qué documentos son pertin
 La revisión se puede organizar alrededor de una pregunta verificable. ¿Identifica la respuesta el plazo aplicable, la fecha desde la que cuenta y el documento que lo establece? Una respuesta incompleta vuelve a la cola de trabajo. Una respuesta aceptada conserva la referencia que permite comprobarla. El registro debería separar la primera propuesta de la versión final y recoger los minutos de revisión. Así se observa si el asistente reduce trabajo o lo desplaza hacia quien valida.
 
 Microsoft describe un modo Auto que elige entre modelos según calidad, velocidad y coste. Según la dirección, el 90 % de las consultas de Copilot utilizaba ese modo en el trimestre. La cifra describe la selección de modo entre consultas. Para medir el resultado hacen falta datos sobre la proporción de propuestas aceptadas, las correcciones y el tiempo total de cada tarea. Una ruta rápida puede requerir más revisión cuando hay cláusulas contradictorias.
+
+## La tarea cuenta cuando se acepta
+
+Microsoft dijo que las tareas automatizadas de Copilot casi se duplicaron desde julio y que los usuarios diarios crecieron casi 50 % QoQ. La llamada no detalla tareas aceptadas ni coste de revisión. [Microsoft, llamada Q1 FY2027](https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/microsoft/umbral-operativo.html", anim_shell="on") }}
+
+Una plaza asignada y una persona usuaria diaria no indican si Copilot terminó trabajo útil. Una petición puede producir un borrador que el empleado corrige, una respuesta que acepta o una salida descartada porque faltaba una fuente. Contar la tarea como automática antes de verificarla puede inflar productividad y ocultar el coste de supervisión.
+
+En la llamada de resultados de su primer trimestre fiscal de 2027, Microsoft comunicó que las tareas automatizadas casi se habían duplicado desde julio y que los usuarios diarios de Copilot crecieron casi un 50 % trimestre a trimestre. También dijo que clientes con más de 50.000 plazas aumentaron más de ocho veces interanualmente. La empresa no publicó conteos base, tareas aceptadas por cliente ni coste de corrección. [Microsoft, llamada de resultados Q1 FY2027, 28 de octubre de 2026](https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1).
+
+El gráfico separa cien tareas intentadas de las que una persona acepta como utilizables sin corrección sustancial. Las tres tasas de aceptación son supuestos. En el escenario alto se aceptan ochenta. En el medio, setenta. En el bajo, sesenta. Las otras tareas requieren edición importante, repetición o abandono. No son resultados de Microsoft. El ejemplo aclara por qué el volumen automatizado no equivale por sí solo a trabajo completado.
+
+Una evaluación debería definir qué se considera tarea elegible, cuándo empieza, qué evidencia debe aparecer y quién puede aceptar la salida. Un resumen de política puede requerir una fuente citada y vigente. Una fórmula en una hoja puede necesitar comprobación independiente. El asistente puede redactar o ejecutar una operación, pero la aceptación debe corresponder a criterios de calidad fijados antes de mirar el resultado. Si la persona invierte más tiempo en revisar que en hacer la tarea, la automatización no libera capacidad.
+
+El denominador debería incluir todas las tareas intentadas, también las abandonadas, transferidas y repetidas. Para cada caso mediría tiempo hasta aceptación, minutos de edición y errores descubiertos después de la primera revisión. Compararía grupos de tareas semejantes con y sin Copilot, manteniendo constantes permisos, herramientas y calidad de entrada. Una muestra ciega puede verificar si la respuesta resuelve el objetivo sin inventar datos ni omitir condiciones importantes.
+
+La empresa puede ampliar plazas si la tasa de trabajo aceptado aumenta y el tiempo total por tarea cae después de sumar revisión y corrección. Si suben las tareas automatizadas pero la proporción aceptada baja de ochenta a sesenta por cada cien, el responsable debería ajustar el flujo o limitarlo a tareas más claras. Las cifras de adopción muestran alcance creciente. La decisión económica todavía requiere evidencia del trabajo terminado por cohorte.
 
 ## Foundry y la elección del modelo
 

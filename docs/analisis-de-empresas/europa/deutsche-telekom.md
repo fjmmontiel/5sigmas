@@ -4,7 +4,7 @@ seo_title: Deutsche Telekom · Resolver la consulta y responder a la congestión
 description: Una operadora con ingresos de servicio e inversión continua · Atención · De escuchar la consulta a resolverla
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: deutsche-telekom-video.mp4
@@ -96,6 +96,24 @@ También importa separar los motivos de consulta. Una pregunta sobre el estado d
 Una comprobación adicional consiste en separar el tiempo del sistema del tiempo que espera el cliente. Si la respuesta se genera en segundos pero el cliente debe repetir sus datos al pasar a un agente, el recorrido completo puede alargarse. Un muestreo de sesiones permitiría medir ambas duraciones y registrar el número de transferencias. La mediana describe el caso habitual y un percentil alto muestra las esperas largas. Conviene conservar ambas medidas junto al coste porque una reducción del promedio puede coexistir con más casos difíciles.
 
 Para asignar costes compartidos se puede comenzar con horas de uso o con consultas procesadas y contrastar el resultado con una segunda regla. La comparación debe incluir mantenimiento, revisión humana y atención posterior. Si la conclusión cambia al pasar de una regla a otra, la inversión depende de una asignación contable todavía incierta. Un presupuesto de prueba puede fijar de antemano qué diferencia mínima justificaría ampliar el sistema y cuándo revisar los resultados. Así se evita interpretar cualquier variación pequeña como un beneficio económico duradero.
+
+## Dos rutas con distintos criterios de escalado
+
+Deutsche Telekom separa Frag Magenta en atención al cliente de RAN Guardian en operaciones de red. Comunicó 2,6 millones de llamadas en 1S26 y cerca de un minuto de respuesta a ciertas tensiones de red, sin datos comparables de resolución. [Deutsche Telekom, AI Investor Day 2026](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/deutsche-telekom-boosts-growth-efficiency-and-quality-through-t)
+
+{{ include_html("snippets/analisis-de-empresas/europa/deutsche-telekom/umbral-operativo.html", anim_shell="on") }}
+
+Una pregunta sobre una factura pertenece a la atención al cliente. Una señal de congestión pertenece a la operación de radio. Pueden coincidir para una persona que no logra usar datos móviles, pero no son la misma incidencia ni deberían compartir un denominador. Una ruta debe resolver la duda o pasarla a un profesional de servicio. La otra debe correlacionar el aviso con el estado de la red y dejar que un responsable de operación valore contramedidas.
+
+Deutsche Telekom comunicó que Frag Magenta gestionó unos 2,6 millones de llamadas en el primer semestre de 2026. En otro flujo, RAN Guardian detecta tensiones de red previstas y ayuda al equipo de gestión a aplicar medidas. La empresa dijo que el tiempo de respuesta a ciertos eventos bajó de varias horas a cerca de un minuto. No publicó tamaño de muestra, comienzo y fin del reloj, resolución por contacto ni coste por resultado. [Deutsche Telekom, AI Investor Day 2026](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/deutsche-telekom-boosts-growth-efficiency-and-quality-through-t).
+
+El gráfico separa entradas y casos escalados dentro de tres lotes hipotéticos de cien señales. Una consulta rutinaria puede resolverse dentro del canal digital y pasar a una persona solo si queda sin respuesta. Una serie de contactos sobre una misma incidencia puede requerir agruparlos y abrir una investigación de red. Una alarma de congestión puede ir directamente a la cola RAN aunque ningún cliente haya llamado. Las cantidades ilustran el criterio y no representan el desempeño de Telekom.
+
+En atención, el sistema tendría que registrar motivo, respuesta ofrecida, transferencia y resolución sin recontacto. El criterio de escalado puede ser una petición de cuenta individual, una incompatibilidad en los datos o una respuesta incierta. En red, la señal tendría que conservar celda, periodo, tráfico previsto y medida sugerida. El operador comprobaría que la contramedida respeta límites y no traslada congestión a otra zona. Cada ruta conserva una persona responsable de cerrar el caso.
+
+Una prueba de servicio contaría contactos elegibles por cien y cuántos se resuelven sin volver a llamar en siete días. Una prueba de red agruparía eventos de severidad comparable y seguiría desde detección hasta recuperación, con usuarios afectados y duración de congestión. Publicar ambas medidas juntas como “resolución de incidencias” ocultaría diferencias de mecanismo y resultado. Los costes también divergen: minutos de agente por contacto frente a capacidad técnica y usuarios afectados por evento.
+
+La tesis avanzaría si Frag Magenta aumenta resoluciones verificadas sin recontactos y RAN Guardian reduce el tiempo hasta recuperar la red en eventos comparables. Si solo se cuenta una llamada atendida o una orden enviada, no sabemos si el cliente quedó servido o si la congestión cedió. El volumen de canal y el minuto anunciado son puntos de partida, no una comparación causal entre dos sistemas.
 
 ## Red móvil · Reducir el tiempo de respuesta
 

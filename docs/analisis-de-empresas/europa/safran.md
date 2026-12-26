@@ -4,7 +4,7 @@ seo_title: Safran · Qué mantenimiento puede adelantarse
 description: CFM · De una señal del motor a una recomendación · Landing Systems · Coordinar una intervención de equipo
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: safran-video.mp4
@@ -75,6 +75,20 @@ Para medir ese margen hace falta registrar la hora del aviso, la revisión del e
 El comparador puede ser el seguimiento habitual de la flota con reglas y revisión humana. Una comparación frente a una situación sin monitorización exageraría la aportación incremental si la aerolínea ya disponía de avisos eficaces. También conviene distinguir los problemas detectados por ambos métodos de los que solo encuentra uno. Si se incluyen únicamente los casos en que hubo una intervención, quedan fuera tanto las alertas descartadas como los problemas que ningún sistema señaló.
 
 Una prueba empresarial seguiría equipos civiles de la misma familia y exposición semejante. Horas y ciclos permiten describir parte de la utilización, aunque también importan las condiciones de operación y la edad del equipo. Antes de comparar resultados, el equipo registraría cambios simultáneos de mantenimiento y disponibilidad de repuestos. Un grupo con más aviones nuevos puede presentar menos interrupciones por razones ajenas al modelo.
+
+## Una alerta útil deja tiempo para intervenir
+
+Safran presentó FleetLife como una combinación de datos de flota y especialistas. El [comunicado de lanzamiento](https://www.safran-group.com/download/press_release/file/2279987#page=1) dice que se monitorizaron más de 600.000 vuelos de diez aerolíneas durante dos años y anuncia un contrato para sistemas de aterrizaje de 13 A350. Esas cifras prueban escala de análisis y alcance contratado, no que una recomendación haya evitado un fallo. La decisión operativa depende de si la antelación estimada alcanza para organizar una intervención segura.
+
+{{ include_html("snippets/analisis-de-empresas/europa/safran/umbral-operativo.html", anim_shell="on") }}
+
+El sistema recibe señales del vuelo y del equipo, identifica una condición que merece atención y propone un horizonte de mantenimiento. El especialista contrasta la señal con historial, síntomas y restricciones de operación. La aerolínea decide si adelanta la inspección, reserva repuesto o mantiene seguimiento. Una alerta correcta pero demasiado tardía puede no cambiar el plan. Una alerta temprana sin confirmación puede provocar una intervención innecesaria. El responsable tiene que registrar ambas cosas para que el modelo no confunda actividad con utilidad.
+
+El gráfico es hipotético y compara días de aviso disponibles con días que la intervención requiere. En una alerta temprana, el margen permite coordinar hangar y piezas. Cuando la señal aparece cerca del límite, el planificador debe escalar y comprobar si hay una ventana segura. Si el especialista considera incierta la señal, puede continuar monitorizando en vez de retirar el equipo. Las barras no son cifras del comunicado ni una medición de FleetLife; ilustran la condición temporal que convierte una estimación en una decisión ejecutable.
+
+Una prueba debe contar equipos elegibles, alertas emitidas, confirmadas y descartadas, días de anticipación, recomendaciones aceptadas, trabajos adelantados y fallos no detectados. Para inferir disponibilidad, la comparación necesita vuelos y equipos de similar perfil, además de reglas para eventos que habrían ocurrido con mantenimiento normal. El contrato de 13 A350 confirma un alcance de servicio, no disponibilidad recuperada. El coste debe incluir análisis, revisión experta, piezas, visitas y cambios de programación.
+
+El criterio de actuación puede fijarse antes de observar resultados: intervenir cuando el aviso supera el plazo mínimo de preparación y la evidencia supera el umbral acordado. Si no alcanza el tiempo, se evalúa una respuesta de contingencia. Si la señal sigue incierta, se pide más evidencia. La tesis mejoraría con una serie que muestre anticipación efectiva, proporción de intervenciones útiles y fallos evitados contra una referencia. Si solo aumentan alertas o tareas adelantadas sin impacto demostrable, la escala no prueba valor.
 
 ## FleetLife · Coordinar una intervención de equipo
 

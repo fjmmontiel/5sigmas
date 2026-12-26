@@ -4,7 +4,7 @@ seo_title: Arm y la IA · Rendimiento por chip y por armario de servidores
 description: Qué mide la prueba de Arm AGI CPU frente a AMD EPYC 9755, cuánto depende de la memoria y qué debe ahorrar una empresa para recuperar la migración.
 lang: es
 date: '2026-12-22'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-22'
@@ -140,6 +140,20 @@ Supongamos que adaptar y probar el servicio cuesta 120.000 euros. Cada mes, el n
 {{ include_html("snippets/analisis-de-empresas/europa/arm/retorno.html", anim_shell="on") }}
 
 El responsable de compras puede verificar esa cuenta con una pregunta muy concreta. ¿Qué factura desaparece el mes que viene si se completa el traslado? Si el contrato del centro de datos exige seguir pagando el espacio hasta la siguiente renovación, el beneficio inmediato puede consistir en atender más demanda dentro del contrato actual. Para reconocer ese valor pediría el coste y la fecha de la ampliación que se evita. Contar también el ahorro de cancelar ese mismo espacio duplicaría el beneficio.
+
+## Una CPU rápida no elimina el trabajo de migración
+
+Signal65 estima 1,99 veces más rendimiento por rack para Arm AGI CPU frente a AMD EPYC 9755 en siete cargas, con densidad calculada bajo un límite de potencia. El [estudio de octubre de 2026](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=10) declara que se realizó en colaboración con Arm y que Arm lo encargó. La cifra es modelada, no una prueba independiente del servicio del comprador. Antes de decidir, el equipo debe saber cuánto trabajo de software y operación requiere mover cada carga a la nueva arquitectura.
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/umbral-operativo.html", anim_shell="on") }}
+
+La decisión de compra empieza con una carga que realmente ejecuta el servicio, no con el promedio de siete pruebas. Ingeniería revisa dependencias, bibliotecas, extensiones y herramientas de observabilidad. Luego adapta el contenedor o compila el código y ejecuta pruebas funcionales y de rendimiento. Operaciones valida despliegue, monitorización, recuperación y soporte. Si una biblioteca crítica no está disponible o el proveedor no cubre el componente, la migración puede quedar bloqueada aunque el procesador muestre una ventaja en laboratorio.
+
+El gráfico es hipotético y mide horas de ingeniería por carga migrada y validada. Cambia la compatibilidad de software, no el rendimiento del estudio de Signal65. Una carga con dependencias nativas puede pasar con compilación y prueba básicas. Un servicio con una extensión especializada exige cambios y validación adicional. Una dependencia sin soporte requiere encontrar reemplazo, volver a probar y decidir si la migración se pospone. No son horas publicadas por Arm ni una estimación de un comprador específico.
+
+La prueba comparativa debería ejecutar las cargas propias con igual calidad de servicio, datos, concurrencia y límites de potencia. Debe conservar consumo medido, rendimiento útil, errores, utilización, precio del sistema, licencias y horas de portado. El informe de rack no reemplaza estas medidas: modela densidad con supuestos y un conjunto limitado de cargas. El coste de migración también incluye convivencia temporal con dos arquitecturas y preparación del equipo operativo.
+
+El umbral de avance debe exigir que software crítico pase pruebas de corrección y que el ahorro o capacidad útil compense la ingeniería y el coste de operación. Si falla una dependencia, se mantiene la carga en el sistema actual o se cambia el plan de compra. La conclusión cambiaría con una prueba reproducible del comprador que muestre tareas útiles por coste total, consumo real y compatibilidad en producción. Hasta tenerla, 1,99 veces es una referencia modelada, no garantía económica.
 
 ## La prueba que haría antes de comprar
 

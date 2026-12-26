@@ -5,7 +5,7 @@ description: An operator with service revenue and ongoing investment · Customer
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -79,6 +79,24 @@ The reason for contact matters too. An order-status question and a billing compl
 A further check is to separate system response time from the time the customer waits. If an answer is generated in seconds but the customer must repeat their details after transfer to an advisor, the full journey can take longer. A sample of sessions could measure both durations and record the number of transfers. The median describes a typical case and a high percentile reveals long waits. Both measures belong alongside cost because a lower average can coexist with more difficult cases.
 
 Shared costs can initially be allocated by hours of use or by queries processed, then checked against a second rule. The comparison should include maintenance, human review and subsequent support. If the conclusion changes under the alternative rule, the investment depends on an uncertain accounting allocation. A trial budget can specify in advance the minimum difference that would justify expansion and when results should be reviewed. This makes it possible to distinguish a durable economic benefit from a small fluctuation.
+
+## Two routes need different escalation rules
+
+Deutsche Telekom separates Frag Magenta in customer service from RAN Guardian in network operations. It reported 2.6 million calls in H1 2026 and about one-minute response to certain network strains, without comparable resolution data. [Deutsche Telekom, AI Investor Day 2026](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/deutsche-telekom-boosts-growth-efficiency-and-quality-through-t)
+
+{{ include_html("snippets/analisis-de-empresas/europa/deutsche-telekom/umbral-operativo.html", anim_shell="on") }}
+
+A billing question belongs to customer service. A congestion signal belongs to radio network operations. They can coincide for someone unable to use mobile data, but they are not the same incident and should not share a denominator. One route should resolve the question or hand it to a service professional. The other should correlate the alert with network conditions and let an operations owner assess countermeasures.
+
+Deutsche Telekom said Frag Magenta handled about 2.6 million calls in the first half of 2026. In a separate workflow, RAN Guardian detects impending network strain and assists network management with countermeasures. The company said response time for certain events fell from several hours to about one minute. It did not publish sample size, clock start and stop, resolution per contact or cost per outcome. [Deutsche Telekom, AI Investor Day 2026](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/deutsche-telekom-boosts-growth-efficiency-and-quality-through-t).
+
+The chart separates inputs and escalated cases across three hypothetical batches of one hundred signals. A routine question may be resolved in the digital channel and reach a person only if it remains unanswered. A cluster of contacts about one incident may need to be grouped into a network investigation. A congestion alert may go straight to the RAN queue even when no customer has called. The counts illustrate routing criteria and are not Telekom performance.
+
+For customer service, the system should record reason, answer offered, handoff and resolution without a repeat contact. A handoff criterion could be an account-specific request, inconsistent data or an uncertain answer. For the network, the signal should retain cell, time period, expected traffic and proposed measure. The operator would check that a countermeasure respects limits and does not move congestion elsewhere. Each route keeps a person responsible for closure.
+
+A service test would count eligible contacts per hundred and how many resolve without another call within seven days. A network test would group events of comparable severity and track detection through recovery, with affected users and congestion duration. Publishing both as “incident resolution” would hide different mechanisms and outcomes. Costs also differ: agent minutes per contact versus technical capacity and affected users per event.
+
+The thesis would advance if Frag Magenta raises verified resolutions without repeat contacts and RAN Guardian shortens recovery time in comparable events. If the only count is a call answered or an instruction sent, we do not know whether the customer was served or congestion eased. Channel volume and the reported minute are starting points, not a causal comparison between two systems.
 
 ## Mobile network · Reducing response time
 

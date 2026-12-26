@@ -5,7 +5,7 @@ description: Detecting signals while an engine is in service · Scheduling a vis
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -90,6 +90,20 @@ A planning test should retain the starting plan and every accepted change. The r
 The planning exercises described as potentially reducible involved four or five people for roughly a week. That statement specifies neither full-time dedication nor annual frequency. Calculating hours requires both. A calendar week may include waiting and part-time work. The sound approach is to measure actual hours per comparable exercise and record the number of exercises. Only then can released annual capacity be estimated, with uncertainty around adoption and frequency.
 
 The company and its partners also need to distinguish the usefulness of a recommendation from the ability to execute it. A mathematically attractive schedule may depend on a pending confirmation. The team can retain a conditional option and record the deadline for confirming it. When new information arrives, the change must be reviewed against the whole set of commitments. Update frequency has its own coordination cost. A policy that reopens every decision after every update can create more work than a grouped review of changes with similar importance.
+
+## A useful date depends on the whole workshop
+
+Rolls-Royce and Microsoft describe an exploration of AI agents to support aftermarket planning alongside the SIOP optimizer. The [Microsoft account with Rolls-Royce leaders](https://ukstories.microsoft.com/features/rolls-royce-explores-how-ai-can-help-keep-more-aircraft-flying-for-longer/) keeps human responsibility explicit. It does not show that the system is deployed or has reduced waiting days. The practical decision is whether a shop visit can move earlier without displacing another critical repair or compromising parts and staff.
+
+{{ include_html("snippets/analisis-de-empresas/europa/rolls-royce/umbral-operativo.html", anim_shell="on") }}
+
+The planner starts with the expected engine removal date, technical work scope and shop capacity. A proposal must combine an actual slot, available specialists, required parts and commitments already made to other customers. A date change can restore availability for one airline and lengthen another customer’s queue. The system can rank alternatives, but a person must check constraints, explain the trade-off and approve the schedule.
+
+The chart is hypothetical and compares days needed to reschedule a visit after a forecast change. An open slot and available parts allow an early adjustment. If shop capacity is committed, coordination adds time. If a critical part is unconfirmed, moving the engine earlier may create idle waiting and displace a repair that is ready. The figures represent two additive phases: finding a slot and checking capacity and supply. They are not Rolls-Royce results and do not prove a SIOP improvement.
+
+A real evaluation needs the notice date, proposed date, accepted date, constraints found, manual changes and return to service. It should compare equivalent visits by engine type, scope and shop. The benefit is not fewer calendar days alone, but recovered availability the airline could use. It should also record cancellations, later changes, planner hours, urgent-part cost and effects on other customers. A fuller schedule can hide displaced work.
+
+Scaling should require feasible plans to be accepted faster without increasing late rescheduling or missed commitments. If a proposal breaches a capacity constraint, the planner rejects it and records why. Evidence that could change the conclusion is a before-and-after test reporting time from notice to confirmed date, executable-plan share and days to return to service, alongside cost shifted to other work. Until then, this is a planning-support exploration, not a demonstrated operational improvement.
 
 ## Economics and a test
 

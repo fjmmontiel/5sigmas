@@ -4,7 +4,7 @@ seo_title: Arm and AI · Performance per chip and per server rack
 description: What the Arm AGI CPU test against AMD EPYC 9755 measures, how memory affects the comparison and how much a customer must save to recover migration costs.
 lang: en
 date: '2026-12-22'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-22'
@@ -123,6 +123,20 @@ Suppose adapting and testing the service costs €120,000. Each month the deploy
 {{ include_html("snippets/analisis-de-empresas/europa/arm/retorno.html", anim_shell="on") }}
 
 The purchasing team can check this calculation with a specific question. Which bill disappears next month if the migration goes ahead? If a data centre contract keeps the company paying for the same space until renewal, the immediate benefit may be the ability to meet growing demand within the current agreement. I would ask for the price and date of the expansion it avoids. Also counting savings from cancelling that same space would count the benefit twice.
+
+## A faster CPU does not remove migration work
+
+Signal65 models 1.99 times more rack performance for Arm AGI CPU than AMD EPYC 9755 across seven workloads, with density calculated under a power limit. The [October 2026 study](https://signal65.com/wp-content/uploads/2026/10/Signal65-Lab-Insight_Scaling-Agentic-AI-with-Arm-AGI-CPU.pdf#page=10) says it was conducted “in partnership with Arm” and commissioned by Arm. The figure is modeled, not an independent test of a buyer’s service. Before deciding, a team needs to know how much software and operations work it takes to move each workload to the new architecture.
+
+{{ include_html("snippets/analisis-de-empresas/europa/arm/umbral-operativo.html", anim_shell="on") }}
+
+A purchase decision starts with a workload the service actually runs, not an average across seven tests. Engineering reviews dependencies, libraries, extensions and observability tools. It then adapts a container or compiles code and runs functional and performance tests. Operations validates deployment, monitoring, recovery and support. If a critical library is unavailable or the vendor does not cover a component, migration may be blocked even if the processor shows a lab advantage.
+
+The chart is hypothetical and measures engineering hours per workload migrated and validated. Software compatibility changes; the Signal65 study’s performance does not. A workload with native dependencies may pass with basic compile and testing. A service with a specialized extension requires extra changes and validation. An unsupported dependency requires a replacement, retesting and a decision whether to postpone migration. These are not Arm-published hours or an estimate for a particular buyer.
+
+A comparative test should run the buyer’s own workloads with the same service quality, data, concurrency and power limits. It should retain measured energy, useful throughput, errors, utilization, system price, licenses and porting hours. The rack report does not replace these measures: it models density under assumptions and a limited workload set. Migration cost also includes temporary operation across two architectures and preparation for the operations team.
+
+The go/no-go threshold should require critical software to pass correctness tests and useful capacity or savings to justify engineering and operating cost. If a dependency fails, the workload stays on the current system or the purchase plan changes. A reproducible buyer test showing useful work per total cost, actual energy and production compatibility could change the conclusion. Until then, 1.99 times is a modeled reference, not an economic guarantee.
 
 ## The test I would run before buying
 

@@ -5,7 +5,7 @@ description: CFM · From an engine signal to a recommendation · Landing Systems
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -58,6 +58,20 @@ Measuring that window requires the time of the alert, the specialist's review an
 The benchmark could be the usual fleet monitoring process with rules and human review. Comparing against a situation with no monitoring would overstate the incremental contribution if the airline already had effective warnings. It is also worth separating problems detected by both methods from those found by only one. Including only cases that led to intervention leaves out dismissed alerts and problems neither system flagged.
 
 A business test would follow civil equipment from the same family with similar exposure. Hours and cycles describe part of the utilisation, although operating conditions and equipment age also matter. Before comparing results, the team would record simultaneous changes in maintenance and parts availability. A group with more new aircraft may have fewer interruptions for reasons unrelated to the model.
+
+## A useful alert leaves time to intervene
+
+Safran introduced FleetLife as a combination of fleet data and specialists. Its [launch release](https://www.safran-group.com/download/press_release/file/2279987#page=1) reports more than 600,000 flights monitored across ten airlines over two years and announces a contract for landing systems on 13 A350s. Those figures show analysis scale and contracted scope, not that a recommendation prevented a failure. The operating decision depends on whether estimated lead time is enough to arrange a safe intervention.
+
+{{ include_html("snippets/analisis-de-empresas/europa/safran/umbral-operativo.html", anim_shell="on") }}
+
+The system receives flight and equipment signals, identifies a condition that merits attention and proposes a maintenance horizon. A specialist checks the signal against history, symptoms and operating constraints. The airline decides whether to advance an inspection, reserve a part or continue monitoring. A correct alert that arrives too late may not change the plan. An early alert without confirmation may trigger unnecessary work. The owner needs to record both so the model does not confuse activity with usefulness.
+
+The chart is hypothetical and compares available warning days with days required for an intervention. An early alert leaves time to coordinate a hangar and parts. When a signal appears near the limit, the planner should escalate and check whether a safe window exists. If the specialist considers the signal uncertain, monitoring can continue instead of removing the equipment. The bars are not release figures or a FleetLife measurement; they illustrate the timing condition that turns an estimate into an executable decision.
+
+A test should count eligible equipment, alerts issued, confirmed and dismissed, lead days, accepted recommendations, advanced work and undetected failures. Inferring availability requires a comparison of similar flights and equipment, plus rules for events that would have occurred under ordinary maintenance. The 13 A350 contract confirms service scope, not recovered availability. Cost should include analytics, expert review, parts, visits and schedule changes.
+
+The action threshold can be set before results are observed: intervene when warning exceeds minimum preparation time and evidence clears the agreed threshold. If there is not enough time, assess a contingency response. If the signal remains uncertain, gather more evidence. The case would strengthen with a series showing effective lead time, useful-intervention share and failures avoided against a reference. If only alerts or advanced tasks increase without demonstrated impact, scale does not establish value.
 
 ## FleetLife · Planning an equipment intervention
 

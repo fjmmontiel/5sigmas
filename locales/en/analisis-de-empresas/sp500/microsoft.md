@@ -5,7 +5,7 @@ description: "How to measure Copilot adoption beyond paid seats and where Foundr
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -53,6 +53,24 @@ In the contract example, the first step is to establish which documents are rele
 Review can be organised around a verifiable question. Does the response identify the applicable period, the date from which it runs and the document that establishes it? An incomplete response returns to the work queue. An accepted response retains the reference that enables checking. The record should distinguish the first proposal from the final version and capture review minutes. This shows whether the assistant reduces work or shifts it to the reviewer.
 
 Microsoft describes an Auto mode that chooses among models for quality, speed and cost. According to management, 90% of Copilot queries used that mode in the quarter. The figure describes mode selection among queries. Measuring the outcome requires the share of proposals accepted, corrections and total time per task. A fast route may require more review when clauses conflict.
+
+## A task counts when it is accepted
+
+Microsoft said Copilot automated tasks nearly doubled since July and daily users rose almost 50% quarter over quarter. The call does not detail accepted tasks or review cost. [Microsoft, Q1 FY2027 earnings call](https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/microsoft/umbral-operativo.html", anim_shell="on") }}
+
+An assigned seat and a daily user do not show whether Copilot finished useful work. A prompt may produce a draft the employee edits, an answer they accept or an output they discard because a source was missing. Counting a task as automated before verification can overstate productivity and hide supervision cost.
+
+On its fiscal 2027 first-quarter earnings call, Microsoft said automated tasks had nearly doubled since July and daily Copilot users were up nearly 50% quarter over quarter. It also said customers with more than 50,000 seats had increased more than eightfold year over year. The company published no starting counts, accepted tasks by customer or correction cost. [Microsoft, Q1 FY2027 earnings call, October 28, 2026](https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1).
+
+The chart separates one hundred attempted tasks from those an employee accepts as usable without substantial correction. The three acceptance rates are assumptions. In the high case, eighty are accepted. In the middle case, seventy. In the low case, sixty. The remaining tasks need major editing, another attempt or abandonment. These are not Microsoft results. The example shows why automated volume alone is not completed work.
+
+An evaluation should define an eligible task, when it starts, what evidence must appear and who may accept the output. A policy summary may need a current cited source. A spreadsheet formula may require independent checking. The assistant may draft or execute an operation, but acceptance should use quality criteria set before seeing the result. If the employee spends longer checking than doing the task, automation has not released capacity.
+
+The denominator should include every attempted task, including those abandoned, transferred and repeated. For each case, measure time to acceptance, editing minutes and errors found after first review. Compare similar task groups with and without Copilot while holding permissions, tools and input quality constant. A blind sample can check whether the answer meets the goal without inventing facts or omitting important conditions.
+
+The company can expand seats if accepted work rises and total time per task falls after review and correction are included. If automated tasks increase but the accepted share falls from eighty to sixty per hundred, the owner should change the workflow or limit it to clearer tasks. Adoption figures show growing reach. The economic decision still needs evidence of completed work by cohort.
 
 ## Foundry and model selection
 

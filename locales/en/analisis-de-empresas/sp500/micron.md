@@ -5,7 +5,7 @@ description: From classifying images to investigating the process · Preparing m
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -74,6 +74,24 @@ The reported 2% is described as a manufacturing yield improvement. Converting it
 An economic comparison can separate three effects. The first is material no longer lost. The second is a change in specialist time. The third is equipment capacity released. Only the portion that reduces payments or enables necessary work becomes a realisable economic benefit.
 
 A new version can be tested on a reserved sample before it is used for operational decisions. Disagreements between versions deserve review because they may concentrate in rare defects. If an apparent improvement comes from changing the reference label, reported performance can change without altering the number of saleable units. Keep the original review criteria available.
+
+## From sensor to lot decision
+
+Micron describes its Singapore Lighthouse fab as combining process data, sensors and optical inspection. [Its corporate article](https://www.micron.com/about/blog/company/partners/micron-joins-the-wef-global-lighthouse-network) lists distinct indicators: tool availability, scrap/downgrade and yield. The scrap figure is linked to IIoT and the yield figure to optical defect detection. They should not be added as one AI effect.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/micron/umbral-operativo.html", anim_shell="on") }}
+
+Inspection turns a wafer image into a signal that needs review. The model may locate an anomaly, but process staff decide whether it is a defect, image artefact or known variation. The lot is then reviewed and the team decides to continue, hold or divert it. Moving directly from detection to rejection could scrap recoverable units.
+
+The example uses 100 inspected units per lot and varies how many automated marks human review confirms. With 20 confirmed, the team can continue with focused inspection. With 50, it should prioritise lot review and check whether the threshold creates too many alerts. With 80, hold the lot until a process issue is ruled out. The numbers are hypothetical.
+
+This illustration does not reconstruct Micron’s cited 22% scrap reduction or 2% yield improvement. Those indicators have different bases and technologies. Each needs product, line, period, inspected units and an availability or yield denominator. The article does not show the baseline or isolate the effect from simultaneous changes.
+
+Useful traceability links lot ID, image, sensor and process point, specialist decision and final disposition. The team can then compare confirmed-defect rates with blind samples and measure actual scrap per lot. False positives cost review and hold time; false negatives let a defect reach later tests or a customer.
+
+The inspection threshold changes with the cost of each error and review capacity. If too many images are flagged, the queue slows production. If too few are flagged, a defect may leave the fab. The right decision is to increase inspection when escape risk exceeds review cost, and lower it when alerts do not predict confirmed defects.
+
+To support the industrial result, Micron would need to publish comparable cohorts before and after, product volumes and process changes. The Lighthouse recognition and Singapore indicators do not prove an HBM improvement or a gain repeatable at every fab. This visual only shows how to connect sensor, inspection and lot review to one metric.
 
 ## From sample to memory in volume
 
