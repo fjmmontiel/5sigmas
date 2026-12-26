@@ -4,7 +4,7 @@ seo_title: Richemont · Identificar un reloj y preparar una cita en tienda
 description: La tienda en las cuentas del grupo · Cartier · Encontrar el modelo a partir de una foto
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: richemont-video.mp4
@@ -91,6 +91,24 @@ La velocidad de respuesta del sistema puede tener poco efecto cuando el cliente 
 Una ampliación puede necesitar actualizar imágenes y fichas cuando cambia una colección. El coste de mantener el catálogo depende del ritmo de novedades y de la calidad de los materiales disponibles. Para evaluar el programa se puede registrar cuánto trabajo adicional generan las actualizaciones y qué proporción de las consultas cubre el catálogo actualizado. Las consultas sobre referencias antiguas también consumen recursos de mantenimiento.
 
 La media de tiempo puede ocultar esperas largas. Conviene presentar también la mediana y un percentil alto, con el número de consultas de cada tipo. Un método puede resolver rápidamente muchas consultas sencillas y requerir más tiempo en unas pocas complejas. Si estas últimas afectan a clientes que esperan en tienda, el equipo necesita conocer su frecuencia para planificar capacidad. Las cifras de tiempo deben conservar la misma definición de inicio y cierre en ambos métodos.
+
+## El detalle que separa dos referencias
+
+Google Cloud describió una herramienta hecha con Cartier para que el personal de boutique busque relojes mediante una imagen. [El caso publicado en abril de 2021](https://cloud.google.com/blog/products/ai-machine-learning/ai-retail-google-cloud-transforms-cartiers-product-search-technology) no ofrece tasa de acierto ni tiempo por búsqueda. Cuando dos diseños se parecen, el asistente necesita revisar el atributo visible que separa referencias antes de orientar al cliente.
+
+{{ include_html("snippets/analisis-de-empresas/europa/richemont/umbral-operativo.html", anim_shell="on") }}
+
+Una fotografía recortada puede ocultar una diferencia pequeña pero decisiva, como la forma de la caja, el material del brazalete o el color de la esfera. La búsqueda devuelve candidatos del catálogo, pero la venta sigue requiriendo que una persona confirme el modelo, la variante y la disponibilidad. Una coincidencia visual no demuestra que esa referencia esté en la boutique.
+
+El gráfico representa puntuaciones hipotéticas de similitud para dos candidatos de una búsqueda. En el primer estado, el modelo no distingue bien. En el segundo, un atributo de caja separa las opciones. En el tercero, la imagen aporta suficiente detalle para ordenar la revisión. Las puntuaciones no proceden del buscador de Cartier.
+
+La primera medida de calidad no es si aparece un reloj conocido, sino si la primera referencia corresponde a la imagen. Una respuesta errónea puede hacer perder tiempo al asesor y erosionar confianza cuando el cliente ya tiene un modelo concreto en mente. Si la foto no muestra un atributo que el catálogo use para distinguir variantes, la búsqueda debe pedir otra imagen o dejar la identificación abierta.
+
+En el primer supuesto la ventaja de A sobre B es de dos puntos, insuficiente para escoger sin revisar la caja o la esfera. En el segundo, A aventaja por 17 puntos, así que el asesor puede comprobar ese atributo y confirmar la variante. En el tercero la brecha es de 46, una señal más clara para priorizar A, aunque todavía debe verificar catálogo y stock. Las puntuaciones son ficticias, no precisión observada.
+
+Una evaluación útil tomaría consultas reales consentidas, definiría la referencia correcta antes de mirar resultados y reportaría acierto en primera posición y dentro de los cinco primeros. También mediría segundos hasta identificar el reloj, solicitudes de una nueva foto y proporción de consultas sin referencia disponible. El denominador debe ser todas las imágenes elegibles, incluidas las borrosas o incompletas.
+
+La venta no es un resultado atribuible a la búsqueda por sí sola. Disponibilidad, precio, preferencia del cliente y asesoría influyen. Para estimar efecto comercial habría que comparar consultas semejantes con y sin búsqueda visual, registrando la cita y la compra con plazo fijado. El caso público confirma la herramienta y el contexto de uso, no una conversión incremental.
 
 ## Una prueba económica por identificación de reloj
 

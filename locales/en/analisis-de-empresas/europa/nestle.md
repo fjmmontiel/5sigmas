@@ -5,7 +5,7 @@ description: "How Nestlé uses AI to prepare financial reports and digital twins
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
   - navigation
 video_takeaways:
@@ -72,6 +72,20 @@ The company attributed a reduction of more than 70 percent in the time and cost 
 A digital master can represent the shape, surface and appearance of a product. From it, teams can prepare angles and compositions for several channels. Each market needs to validate that the packaging matches the relevant commercial presentation. Text, languages, promotions and labelling requirements can vary. An asset using the wrong package version may require rework and delay publication. Local review cost is part of the service economics.
 
 Reuse can create value without generating images through AI. A team can start from a common representation and adapt the composition with conventional tools. To measure the additional contribution of a generative feature, both methods should be compared using the same master. To evaluate the full decision to create the master, a comparison with separate production by market is also relevant. These questions have different initial costs and horizons.
+
+## An approved variant still has to arrive on time
+
+Nestlé announced an in-house service using digital twins to create product content at scale. Its [service announcement](https://www.nestle.com/media/news/brands-ai-digital-twins-content-service) reports a base of 4,000 3D master products and an ambition to reach 10,000 in two years. The 2025 Annual Review also confirms the service launch for e-commerce visuals. The catalogue target does not say how many assets were approved or published. The next market decision also depends on time from request to an approved localized asset.
+
+{{ include_html("snippets/analisis-de-empresas/europa/nestle/umbral-operativo.html", anim_shell="on") }}
+
+The workflow begins when marketing requests an adaptation for a channel and country. The master preserves the package geometry and brand elements. A team prepares the format, applies local text and checks that the label, language and product claims are correct. A brand owner approves the asset for a specific use. If packaging or regulation changes, an inherited asset may be obsolete and must be stopped before distribution.
+
+The chart is hypothetical and measures business days from a complete request to an approved variant. Localization complexity changes, not any Nestlé-reported quality result. A format adaptation using current text may pass quickly. A label with ingredient changes requires checks on the master and final artwork. A multilingual regulatory update may need market and legal review before the image can be released. If an outdated version is published, cost includes withdrawal, reprinting or channel correction; speed alone does not determine the decision.
+
+The corporate claim that the service reduces time and cost by more than 70% does not provide a task definition, sample or comparator here. To test it, Nestlé would need time from request to approval, production and review costs, rejected versions, reused assets and pieces actually published. The same master should serve comparable requests with equivalent formats and markets. Rejected pieces must remain in workflow cost. A base of 4,000 masters and a target of 10,000 measure availability and ambition, not useful utilization.
+
+Expansion should separate routine adaptations from regulatory changes. If an asset is approved before the campaign deadline and reduces revision rounds without increasing label errors, the workflow is useful. If local or legal review becomes the bottleneck, generating more variants will not solve the deadline. Evidence that could change the conclusion is median business days per approved variant against conventional production, reported alongside later errors and full cost by market.
 
 ## An economic test per approved package
 

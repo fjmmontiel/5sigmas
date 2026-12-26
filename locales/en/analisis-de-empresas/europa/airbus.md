@@ -5,7 +5,7 @@ description: Maintenance · From alert to workshop · Inspection · Recording da
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -85,6 +85,24 @@ Platform scale provides commercial context. More connected aircraft can spread d
 Cancellation rates can be broken down by the reason defined in the evaluation. A cancellation outside the service’s scope should not become a loss attributed to the tool. At the same time, excluding reasons after seeing the result can bias the comparison. A classification should be agreed before measurement, with excluded categories retained to check whether the result changes under a broader definition.
 
 The commercial decision can draw on expected cost and its variability. An airline with few very costly incidents may value reduced exposure to those events even when the annual average is unstable. Assessing that value would require observing several periods and showing the distribution of losses. An avoided-event count in a commercial release cannot by itself quantify that risk.
+
+## From alert to intervention
+
+Airbus attributes nearly 80 avoided cancellations over two months to easyJet after failures were anticipated and proactive maintenance was triggered. [The corporate case](https://www.aircraft.airbus.com/en/newsroom/news/2024-10-keeping-the-fleet-flying) does not publish eligible flights or intervention cost. An alert, a maintenance action and a flight disruption are different events and should be counted separately.
+
+{{ include_html("snippets/analisis-de-empresas/europa/airbus/umbral-operativo.html", anim_shell="on") }}
+
+The operator receives an alert, checks the prediction against technical records and decides whether to inspect the aircraft before its next service. The team may confirm a degraded part, reject the alert or defer an inspection when evidence is insufficient. An avoided disruption can only be assessed later by comparing the event with the scheduled flight and the aircraft’s actual condition.
+
+The example compares disruptions across two groups of one hundred eligible flights. Each flight counts once even if several issues delayed it. An action does not automatically equal an avoided cancellation. The aircraft might have flown anyway, or the intervention might cause a delay. The three states change the share of observed disruptions to show what evidence would change the scale-up decision.
+
+Disruptions include cancellations and delays that can shift the problem to another flight. The record needs the alert time, flagged component, decision, work performed and aircraft condition before the next service. If an alert is acted on but a disruption still occurs, the action must not count as an avoided cancellation. A deferred alert does not prove a failure happened either.
+
+With ten alerts acted on per 100 flights, two observed disruptions suggest steadier operation than eight, but do not prove causation. In the first state, the owner could retain the threshold and test the counterfactual. In the second, they would review the five cases. In the third, the system should not expand before analysing false negatives, failures and delays caused by intervention.
+
+The comparison should match flights by aircraft, route, component age and maintenance schedule. It should count confirmed warnings, approved work, actual failures, cancellations and delays separately. The denominator would include scheduled flights with a real opportunity to receive an alert. The workload of reviewing warnings and parts cost belong in the balance.
+
+Airbus’s nearly 80 figure for easyJet cannot be recalculated from the public record because cohorts, exposure, cancellation rules and a comparator are absent. To support it, the company would need to link each anticipated failure to the affected flight and explain what would have happened without intervention. Until then, the result remains a specific two-month commercial attribution.
 
 ## Inspection · Recording damage on the final assembly line
 

@@ -5,7 +5,7 @@ description: Business scale and the cost of reaching a customer · Content · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -78,6 +78,20 @@ The video’s measure, approved assets per euro, expresses the inverse relations
 To test the result, a brand could assign comparable briefs to the usual and assisted processes during the same period. Before starting it would fix formats, markets, approval criteria and deadlines. Each brief would retain creation and review hours, external costs, tool spending and rejected versions. Rejected assets would remain in the cost of the group that produced them. Where feasible, a reviewer unaware of the production method would assess brand suitability and product accuracy.
 
 The primary outcome would be cost per asset approved for its intended use. Controls would include time to approval and corrections after publication. Lower cost accompanied by more product errors would shift risk to the channel. To assess commercial effectiveness, approved assets would need to be compared with equivalent audiences and exposure conditions. Internal approval is necessary for use, but it does not by itself establish better conversion.
+
+## Review decides which creative can go live
+
+L’Oréal presents CreAItech as an in-house platform integrating external models to create images, video, sound and 3D digital twins. Its [CreAItech description](https://www.loreal.com/en/articles/science-and-technology/loreals-creaitech/) confirms the company’s stated design and capabilities, but not how many outputs reach a campaign. A generated image is a work proposal. Brand, product and rights determine whether it is approved for a specific use.
+
+{{ include_html("snippets/analisis-de-empresas/europa/loreal/umbral-operativo.html", anim_shell="on") }}
+
+The request identifies product, market, format and audience. The system generates alternatives from the brief and authorized assets. A reviewer checks that the package and its attributes are accurate, that the message fits the brand, and that licenses cover people, music, models and source material. If an image looks convincing but changes a product feature, it must be revised or withdrawn. If the rights to a source cannot be traced, publication waits until the issue is resolved.
+
+The chart is hypothetical and counts review rounds per asset that is ultimately approved. It does not repeat the article’s cost-per-asset or commercial-conversion examples. A simple adaptation may pass after one round. An image with a product claim needs text correction and a representation check. A campaign using third-party material may need another rights round before release. The workflow decision depends on iterations needed for approval under the same standard, not on how many images the model generates.
+
+The corporate page reports no rejection rate, time per round, rights clearance or share of outputs published. A comparable test should retain the brief, model and assets, log every version, and separate product, brand and license errors. Reviewers unaware of the production method can reduce bias where feasible. The denominator should include abandoned requests and never-approved assets. Technical approval does not prove commercial effectiveness, and brand approval does not mean an asset was distributed.
+
+Expansion depends on whether fewer rounds hide risks. If a factual discrepancy appears, the product owner corrects it before publication. If rights are unclear, legal blocks use. Fewer rounds support the case only when accuracy remains stable and every output stays traceable. A published series of equivalent briefs showing rounds, rejections, time, resolved rights and final use by format could change the conclusion.
 
 ## Shopping · From browsing a catalogue to trying a product in conversation
 

@@ -4,7 +4,7 @@ seo_title: British American Tobacco · Probar cambios de software y vigilar equi
 description: Qué pesa en los resultados del negocio · Pruebas de SAP · Preparar el primer guion
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: british-american-tobacco-video.mp4
@@ -67,6 +67,24 @@ Para quien autoriza un cambio, la unidad de trabajo cambia a lo largo del proces
 Imaginemos que un cambio en el sistema modifica una regla de aprobación. La lista existente puede contener una instrucción que presupone el estado de un registro. El borrador puede traducir fielmente esa instrucción y seguir siendo insuficiente para comprobar la regla nueva. El especialista necesita identificar qué resultado espera el negocio, comprobar si el entorno contiene datos adecuados y resolver diferencias entre el guion y el comportamiento observado. La herramienta puede reducir la escritura repetitiva. La responsabilidad de aceptar la prueba permanece en el equipo que conoce el proceso.
 
 La comparación útil parte de los recursos que el equipo ya tiene. Una biblioteca de guiones reutilizables puede cubrir parte de los escenarios con pocas modificaciones. Una lista manual puede seguir siendo económica para una comprobación excepcional. Generar un guion nuevo tiene más sentido cuando existe trabajo repetitivo y la automatización podrá reutilizarse en versiones posteriores. Si cada modificación exige volver a revisar casi todo el guion, el coste inicial se recuperará más despacio. Para distinguir esas situaciones hacen falta horas por prueba aceptada y ejecutada, con el tipo de escenario identificado.
+
+## De un paso a una prueba ejecutable
+
+BAT informa que una prueba con Tricentis cubrió 12 escenarios SAP y 423 pasos manuales, y generó un guion inicial para cada caso. [El comunicado de la compañía](https://www.bat.com/media/news-and-stories/_2026/october/bat-wins-tricentis-ai-trailblazer-award) también cita una aceleración cercana al 70 %, sin definir la fórmula ni el retrabajo. Generar el guion es el comienzo de la prueba, no su aprobación.
+
+{{ include_html("snippets/analisis-de-empresas/europa/british-american-tobacco/umbral-operativo.html", anim_shell="on") }}
+
+El recorrido tiene tres comprobaciones distintas. Primero, alguien describe el paso manual y el resultado esperado. Después, el agente propone una secuencia que un especialista revisa. Finalmente se ejecuta en SAP con datos de prueba y se comparan los resultados. Un guion puede existir para todos los casos y aun fallar al iniciar sesión, encontrar un campo o verificar el estado esperado.
+
+El ejemplo usa un conjunto hipotético de pasos de prueba. En cada estado hay 20 pasos previstos y el segundo valor indica cuántos terminan con el resultado esperado. El saldo pendiente permite decidir si se corrige el guion o si el caso debe volver a un especialista. No son resultados del piloto de BAT.
+
+La decisión depende de qué se considera aprobado. Un guion puede ejecutar todos los clics y aun así no detectar que el sistema guardó una fecha equivocada. La prueba necesita una condición esperada por paso, salida del sistema, evidencia de ejecución y revisión de una persona experta. La cobertura del 100 % de generación inicial no es una tasa de éxito de ejecución.
+
+Los tres estados del gráfico muestran 20 pasos previstos. Con 20 aprobados, el equipo puede ampliar la regresión a otro caso SAP. Con 17, debe corregir tres pasos y volver a ejecutar antes de integrar el guion. Con 12, ocho fallan y la automatización no está lista para sustituir comprobaciones manuales. Las cifras son un ejemplo de decisión, no el resultado comunicado por BAT.
+
+Para medir aceleración de manera verificable, BAT tendría que publicar horas manuales de preparación, horas de revisión del guion, ejecución, corrección y mantenimiento de pruebas entre versiones. La comparación debe cubrir escenarios equivalentes y contar regresiones descubiertas. Si el guion necesita más revisión que el caso manual, el porcentaje de aceleración inicial puede ocultar trabajo desplazado.
+
+Una aprobación debe registrar ambiente SAP, datos de prueba, permisos y versión de interfaz. Sin esos detalles, el mismo guion puede funcionar en un sistema y fallar en otro. Un especialista conserva responsabilidad sobre los criterios críticos, especialmente en procesos que actualizan datos financieros o maestros.
 
 ## Qué puede significar el 70 %
 

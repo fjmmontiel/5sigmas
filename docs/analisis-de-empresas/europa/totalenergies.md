@@ -4,7 +4,7 @@ seo_title: TotalEnergies · Cada alerta vale lo que cambia en el activo
 description: El coste de mantener un activo disponible · Mantenimiento predictivo · De una señal a una orden de trabajo
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: totalenergies-video.mp4
@@ -137,6 +137,20 @@ La medida central sería la diferencia de horas de parada no planificada por mil
 Para metano, la comparación mantendría constante la cobertura de sensores y observaría cuánto tarda cada episodio confirmado en llegar a una corrección verificada. Se registrarían las fechas de detección, revisión, decisión y verificación, además de la masa estimada cuando exista una base suficiente. Una caída de la duración media puede deberse a que ahora se detectan casos diferentes. Por eso conviene separar episodios por tamaño y tipo de activo, y mostrar también las distribuciones y los casos abiertos.
 
 Una revisión de muestras de avisos descartados permitiría estimar parte del trabajo improductivo. Las campañas periódicas u otras observaciones independientes del flujo de alertas ayudarían a encontrar episodios omitidos. Ninguna de esas fuentes ofrece por sí sola una verdad completa sobre todas las emisiones. La incertidumbre de la medición debe acompañar las tasas de detección y las estimaciones de masa. Una mejora aparente que desaparece al igualar la cobertura debilitaría la tesis de que el modelo explica el resultado.
+
+## Una alerta termina cuando se verifica la reparación
+
+TotalEnergies informó que MethaneLive había detectado y permitido corregir 35 emisiones fugitivas desde principios de 2026, con más de 13.000 sensores instalados durante 2025 en activos Upstream operados. El [comunicado sobre MethaneLive](https://totalenergies.com/newsroom/vivatech-with-methanelive-totalenergies-uses-data-to-support-methane-emissions-reduction/?lang=eng) no indica horas hasta la reparación, masa evitada ni coste por episodio. La detección es una entrada del proceso; la reparación comprobada es otro resultado y necesita su propia evidencia.
+
+{{ include_html("snippets/analisis-de-empresas/europa/totalenergies/umbral-operativo.html", anim_shell="on") }}
+
+La secuencia operativa empieza con una señal continua que supera un límite. El sistema localiza el equipo y conserva la lectura y su hora. Una persona del sitio comprueba el punto, descarta una alarma falsa y decide si abre una orden. El técnico aísla o repara la fuga y registra qué cambió. Una segunda medición confirma si la señal bajó. Sin esta última comprobación, “detectada” no significa “corregida”, y “corregida” no cuantifica emisiones evitadas.
+
+El gráfico es hipotético y compara horas desde una alerta válida hasta una reparación confirmada, según la urgencia de acceso. Una fuga en una zona accesible puede verificarse el mismo turno. Un equipo que requiere parada coordinada tarda más porque la orden debe encajar con seguridad y operación. Si la lectura cae antes de intervenir, la persona debe comprobar si era una fluctuación o una fuga intermitente, no cerrar automáticamente el caso. Las cifras no son tiempos publicados por TotalEnergies ni se derivan de sus 35 eventos.
+
+La prueba real debe incluir alertas totales, inspecciones, confirmaciones, falsas alarmas, órdenes abiertas, reparaciones y lecturas posteriores, con periodo y activos. Para calcular metano evitado hace falta una estimación comparable de caudal y duración contrafactual, no solo el número de reparaciones. El coste debe sumar sensores, comunicaciones, inspección, intervención y horas de parada. Sin denominador de eventos, tampoco puede calcularse una tasa de detección.
+
+Una auditoría cambiaría la conclusión si mostrara que el tiempo de reparación cae frente a inspecciones comparables y que las emisiones estimadas se reducen, descontando casos no cuantificables. Si aumentan avisos sin confirmación o la reparación se demora por falta de repuesto, el modelo puede elevar carga sin mejorar el resultado ambiental. Los operadores necesitan conservar quién validó la alerta, quién autorizó la orden y qué medición cerró el episodio.
 
 ## Qué observar hasta 2028
 

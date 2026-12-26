@@ -4,7 +4,7 @@ seo_title: AB InBev · Qué cambia en la visita al comercio y en el consumo ener
 description: Lo que vende el grupo y lo que pasa por BEES · BEES Force · De tomar el pedido a preparar la visita
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: ab-inbev-video.mp4
@@ -79,6 +79,24 @@ La comparación necesita un método de partida explícito. Una regla convenciona
 El seguimiento de una visita necesita conectar la tarea con un resultado verificable. Una recomendación puede pedir comprobar disponibilidad de una referencia. El registro puede indicar si había existencias, si se modificó el pedido y si la reposición llegó. Un pedido registrado después de la visita puede contener productos que el comercio habría comprado de todas formas. Separar el cambio en las referencias recomendadas del cambio total del pedido ayuda a detectar sustituciones entre productos. El margen agregado permite ver si la mejora de una referencia desplaza la de otra.
 
 La calidad de datos limita la personalización. Un comercio con pedidos fuera de la plataforma puede tener una historia incompleta. Si los comercios de mayor tamaño registran más operaciones digitales, el método puede parecer más eficaz en ellos por disponer de mejores datos. Conviene medir la cobertura de información antes de formar grupos y mostrar resultados por nivel de cobertura. Ampliar a comercios con pocos registros exige evaluar si la recomendación sigue siendo útil y cuánto trabajo adicional necesita el vendedor.
+
+## La señal adelanta la próxima visita
+
+AB InBev atribuye a BEES Force tareas algorítmicas para personalizar visitas comerciales. La compañía comunicó un 42 % más de tiempo con comercios dedicado a prioridades desde 2023, sin publicar minutos de partida ni pedidos incrementales. [AB InBev, informe anual 2025](https://www.sec.gov/Archives/edgar/data/1668717/000119312526049841/d891969dex992.htm)
+
+{{ include_html("snippets/analisis-de-empresas/europa/ab-inbev/umbral-operativo.html", anim_shell="on") }}
+
+Una visita comercial puede ganar prioridad sin convertirse en una venta. Una tienda que está a punto de agotar una referencia puede necesitar revisar existencias, visibilidad o fecha de entrega antes que otro comercio cuya próxima visita ya estaba en ruta. El representante puede completar esa tarea y aun así no conseguir un pedido. La actividad de BEES Force y el resultado comercial deben seguirse por separado.
+
+AB InBev explicó en su jornada de inversores de 2023 que BEES Force asigna tareas guiadas por algoritmos para personalizar visitas y medir la eficacia del frente comercial. En su informe anual de 2025, la empresa dijo que desde 2023 sus equipos dedicaban en promedio un 42 % más de tiempo con los comercios a prioridades. No publicó minutos de partida, tiendas incluidas, grupo de comparación ni pedidos incrementales atribuibles al sistema. [AB InBev, informe anual 2025, sección BEES](https://www.sec.gov/Archives/edgar/data/1668717/000119312526049841/d891969dex992.htm).
+
+El gráfico parte de una señal única y comprensible para un representante: los días estimados hasta que la tienda se quede sin una referencia. Supone que la ruta habitual programa la siguiente visita dentro de cinco días. Si el agotamiento se prevé para dentro de siete, el sistema conserva la fecha de ruta. Si se prevé para dentro de tres días, adelanta la visita a dos. Si se espera mañana, la propone para hoy. Son supuestos, no reglas ni resultados observados de AB InBev.
+
+La tarea sugerida podría ser comprobar inventario, acordar reposición o resolver una incidencia de entrega. Esos pasos se pueden cerrar aunque el comerciante no compre. Para evaluar el trabajo de visita, el equipo registraría la señal, la recomendación, la visita realmente hecha y si la tarea quedó resuelta. Para medir ventas, vincularía después el pedido cobrado, descuentos, coste de entrega y margen incremental. Contar una visita priorizada como una venta confundiría ejecución con demanda.
+
+Una prueba compararía rutas similares durante la misma temporada y mantendría visibles las tareas de cada grupo. Asignar rutas completas puede reducir la contaminación cuando un vendedor usa el mismo aprendizaje en tiendas de control. El denominador de prioridad sería cada tienda con una señal elegible. El indicador operativo sería la proporción de visitas adelantadas antes del posible agotamiento y la tarea cerrada. El comercial conservaría la decisión de contactar y la tienda podría rechazar la recomendación.
+
+El coste de adelantar una visita incluye combustible, tiempo del representante y desplazar otro comercio con mayor urgencia. La tesis se fortalecería si la priorización reduce agotamientos confirmados sin aumentar visitas improductivas y si después crece el margen, descontando reparto y promociones. Si el indicador sube porque el sistema recomienda más visitas pero el pedido no cambia, AB InBev habrá alterado la agenda, no demostrado ventas incrementales.
 
 ## La tienda que ya había hecho su pedido
 

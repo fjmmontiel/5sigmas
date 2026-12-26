@@ -5,7 +5,7 @@ description: The cost of keeping an asset available · Predictive maintenance ·
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_takeaways:
@@ -120,6 +120,20 @@ The central measure would be the difference in unplanned downtime hours per thou
 For methane, the comparison would hold sensor coverage constant and track the time each confirmed event takes to reach verified correction. Records would include detection, review, decision and verification dates, as well as estimated mass where a sufficient basis exists. A fall in average duration may reflect a different mix of detected events. Separating events by size and asset type, while showing distributions and open cases, would help interpret the change.
 
 Reviewing samples of discarded alerts would help estimate some of the unproductive work. Periodic campaigns or other observations independent of the alert stream would help identify missed events. No single source provides a complete account of all emissions. Measurement uncertainty should accompany detection rates and mass estimates. An apparent improvement that disappears once coverage is matched would weaken the argument that the model explains the result.
+
+## An alert ends when the repair is verified
+
+TotalEnergies said MethaneLive had detected and enabled the correction of 35 fugitive emissions since early 2026, with more than 13,000 sensors installed during 2025 at operated Upstream assets. Its [MethaneLive announcement](https://totalenergies.com/newsroom/vivatech-with-methanelive-totalenergies-uses-data-to-support-methane-emissions-reduction/?lang=eng) gives no hours to repair, avoided methane mass or cost per event. Detection is an input to the workflow; verified repair is a different outcome and needs its own evidence.
+
+{{ include_html("snippets/analisis-de-empresas/europa/totalenergies/umbral-operativo.html", anim_shell="on") }}
+
+The operating sequence starts when a continuous reading crosses a threshold. The system locates the equipment and preserves the reading and timestamp. A site employee checks the point, rules out a false alarm and decides whether to open a work order. A technician isolates or repairs the leak and records what changed. A second reading confirms whether the signal fell. Without that final check, “detected” does not mean “corrected,” and “corrected” does not quantify emissions avoided.
+
+The chart is hypothetical and compares hours from a valid alert to a confirmed repair as access urgency changes. A leak in an accessible area may be verified in the same shift. Equipment requiring a coordinated shutdown takes longer because the work order must fit safety and operating constraints. If the reading falls before intervention, a person should determine whether it was a fluctuation or intermittent leak rather than automatically closing the case. These figures are not TotalEnergies repair times and cannot be inferred from its 35 events.
+
+A real test needs total alerts, inspections, confirmations, false alarms, work orders, repairs and post-repair readings, with period and asset scope. Estimating avoided methane requires comparable flow and counterfactual duration estimates, not just a repair count. Cost should include sensors, connectivity, inspection, intervention and downtime hours. Without an event denominator, a detection rate cannot be calculated either.
+
+An audit would change the conclusion if it showed shorter repair time against comparable inspections and lower estimated emissions after excluding unquantifiable cases. If alerts rise without confirmation or repairs wait for parts, the model may add workload without improving the environmental result. Operators need to retain who validated the alert, who authorized the work order and which reading closed the event.
 
 ## What to watch through 2028
 

@@ -4,7 +4,7 @@ seo_title: L’Oréal · De producir una imagen a ayudar a elegir un producto
 description: El tamaño del negocio y el coste de llegar al cliente · Contenido · Del taller de marca a un activo aprobado
 lang: es
 date: '2026-12-03'
-date_modified: 2026-12-21
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: loreal-video.mp4
@@ -95,6 +95,20 @@ El indicador del vídeo, piezas aprobadas por euro, expresa la relación inversa
 Para comprobar el resultado, una marca podría asignar encargos comparables al proceso habitual y al asistido durante el mismo período. Antes de empezar fijaría formatos, mercados, criterios de aprobación y plazos. Cada encargo conservaría horas de creación y revisión, coste externo, gasto de herramientas y número de versiones rechazadas. Las piezas rechazadas seguirían dentro del coste del grupo que las produjo. Un revisor que desconozca el método de producción evaluaría, cuando sea viable, la adecuación a la marca y la exactitud del producto.
 
 El resultado principal sería el coste por pieza aprobada para el uso previsto. Como controles se medirían el tiempo hasta aprobación y las correcciones después de publicar. Una bajada de coste con más errores de producto desplazaría riesgo hacia el canal. Si se quiere evaluar eficacia comercial, habría que comparar piezas aprobadas en audiencias y condiciones de exposición equivalentes. La aprobación interna es una condición necesaria para usar la pieza, pero por sí sola no demuestra que convierta mejor.
+
+## La revisión decide qué pieza puede salir
+
+L’Oréal presenta CreAItech como una plataforma interna que integra modelos externos para crear imágenes, vídeo, sonido y gemelos digitales 3D. Su [descripción de CreAItech](https://www.loreal.com/en/articles/science-and-technology/loreals-creaitech/) confirma el diseño corporativo y las capacidades que declara, pero no cuántas salidas llegan a una campaña. Una imagen generada es una propuesta de trabajo. Marca, producto y derechos determinan si se aprueba para un uso concreto.
+
+{{ include_html("snippets/analisis-de-empresas/europa/loreal/umbral-operativo.html", anim_shell="on") }}
+
+La solicitud identifica el producto, mercado, formato y audiencia. El sistema genera alternativas a partir del brief y de activos autorizados. Un revisor comprueba que el envase y sus atributos sean fieles, que el mensaje respete la marca y que la licencia cubra personas, música, modelos y material de origen. Si la imagen parece convincente pero cambia una característica del producto, debe corregirse o retirarse. Si el derecho de una fuente no puede trazarse, no se publica hasta aclararlo.
+
+El gráfico es hipotético y cuenta rondas de revisión por pieza que finalmente se aprueba. No repite el coste por pieza ni la conversión comercial del artículo. Una adaptación simple puede aprobarse tras una sola ronda. Una imagen con una afirmación de producto requiere corregir texto y revisar la representación. Una campaña con material de terceros puede necesitar una ronda adicional de derechos antes de liberar la pieza. El resultado que guía el flujo es cuántas iteraciones exige la aprobación bajo el mismo criterio, no cuántas imágenes produce el modelo.
+
+La página corporativa no publica tasa de rechazo, tiempo por ronda, derechos aclarados ni porcentaje de salidas publicadas. Una prueba comparable debería conservar brief, modelo y activos, registrar cada versión y separar errores de producto, marca y licencia. Revisores que no sepan qué método generó cada salida pueden reducir sesgo cuando sea viable. El denominador debe incluir encargos abandonados y piezas nunca aprobadas. Aprobación técnica no demuestra eficacia comercial, y aprobación de marca no significa que el activo se haya distribuido.
+
+La decisión de ampliar depende de que las rondas no oculten riesgos. Si aparece una discrepancia factual, el responsable de producto corrige antes de publicación. Si hay una duda de derechos, legal bloquea el uso. Una reducción de rondas solo apoya la tesis cuando se mantiene la exactitud y queda trazabilidad para cada salida. La conclusión cambiaría con una serie publicada de encargos equivalentes que mostrara rondas, rechazos, tiempo, derechos resueltos y uso final por formato.
 
 ## Compra · De consultar un catálogo a probar en conversación
 
