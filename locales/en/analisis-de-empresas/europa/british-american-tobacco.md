@@ -51,7 +51,7 @@ Imagine that a system change alters an approval rule. The existing list may cont
 
 A useful comparison starts with the resources the team already has. A library of reusable scripts may cover some scenarios with minor changes. A manual checklist may remain economical for an exceptional check. Generating a new script makes more sense where work is repetitive and the automation can be reused in later releases. If every change requires almost the entire script to be reviewed again, the initial cost will take longer to recover. Distinguishing these situations requires hours per accepted and executed test, with the type of scenario identified.
 
-## From a step to an executable test
+## Which SAP steps still need a human check?
 
 BAT reports that a Tricentis proof of concept covered 12 critical SAP scenarios and 423 manual steps, generating an initial script for every case. [The company release](https://www.bat.com/media/news-and-stories/_2026/october/bat-wins-tricentis-ai-trailblazer-award) also cites acceleration close to 70%, without defining the calculation or rework. Generating a script is the start of testing, not its approval.
 

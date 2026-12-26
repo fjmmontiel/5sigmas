@@ -75,7 +75,7 @@ An economic comparison can separate three effects. The first is material no long
 
 A new version can be tested on a reserved sample before it is used for operational decisions. Disagreements between versions deserve review because they may concentrate in rare defects. If an apparent improvement comes from changing the reference label, reported performance can change without altering the number of saleable units. Keep the original review criteria available.
 
-## From sensor to lot decision
+## What to do with flags an inspection rules out
 
 Micron describes its Singapore Lighthouse fab as combining process data, sensors and optical inspection. [Its corporate article](https://www.micron.com/about/blog/company/partners/micron-joins-the-wef-global-lighthouse-network) lists distinct indicators: tool availability, scrap/downgrade and yield. The scrap figure is linked to IIoT and the yield figure to optical defect detection. They should not be added as one AI effect.
 

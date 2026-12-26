@@ -56,7 +56,7 @@ I would give testers fictional copies with the same partial reference and ask th
 
 I would keep the supplier message brief. In the pending case it would say the company prepared the payment and still needs to complete authorisation. After a rejection the next step belongs to treasury, which must review the reason. If the order was processed but receipt remains unconfirmed, I would include the lookup reference and the time of the check.
 
-## From receipt to reconciliation
+## A signed payment can still await reconciliation
 
 SBI’s official YONO Business manual lets an authoriser download a transaction status after acting on it. [The SBI guide, page 12](https://yonobusiness.sbi.bank.in/ybdocs/3.7%20UM_Authorize_Transactons%20%28Authorier_Approver%29%20.pdf#page=12) shows transaction details and status. A submitted or approved instruction is not necessarily a payment reconciled to the beneficiary’s account.
 

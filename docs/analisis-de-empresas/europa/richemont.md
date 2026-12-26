@@ -92,7 +92,7 @@ Una ampliación puede necesitar actualizar imágenes y fichas cuando cambia una 
 
 La media de tiempo puede ocultar esperas largas. Conviene presentar también la mediana y un percentil alto, con el número de consultas de cada tipo. Un método puede resolver rápidamente muchas consultas sencillas y requerir más tiempo en unas pocas complejas. Si estas últimas afectan a clientes que esperan en tienda, el equipo necesita conocer su frecuencia para planificar capacidad. Las cifras de tiempo deben conservar la misma definición de inicio y cierre en ambos métodos.
 
-## El detalle que separa dos referencias
+## Dos puntos de diferencia entre dos relojes casi idénticos
 
 Google Cloud describió una herramienta hecha con Cartier para que el personal de boutique busque relojes mediante una imagen. [El caso publicado en abril de 2021](https://cloud.google.com/blog/products/ai-machine-learning/ai-retail-google-cloud-transforms-cartiers-product-search-technology) no ofrece tasa de acierto ni tiempo por búsqueda. Cuando dos diseños se parecen, el asistente necesita revisar el atributo visible que separa referencias antes de orientar al cliente.
 

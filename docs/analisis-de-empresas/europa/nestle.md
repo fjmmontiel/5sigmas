@@ -90,7 +90,7 @@ Un maestro digital puede representar la forma, la superficie y la apariencia del
 
 La reutilización puede producir valor incluso sin generar imágenes mediante IA. Un equipo puede partir de una representación común y adaptar la composición con herramientas convencionales. Para medir la aportación adicional de la función generativa, conviene comparar ambos métodos sobre el mismo maestro. Para evaluar la decisión completa de crear el maestro, interesa también una comparación con la producción separada por mercado. Estas dos preguntas tienen costes iniciales y horizontes diferentes.
 
-## Una variante aprobada necesita llegar a tiempo
+## El último día antes de publicar una imagen
 
 Nestlé anunció un servicio interno que usa gemelos digitales para crear contenido de producto a escala. Su [anuncio del servicio](https://www.nestle.com/media/news/brands-ai-digital-twins-content-service) registra 4.000 másteres tridimensionales y una ambición de llegar a 10.000 en dos años. El Annual Review 2025 también confirma el lanzamiento para visuales de comercio electrónico. La meta de catálogo no dice cuántas piezas se aprobaron ni si llegaron a publicarse. Para decidir el siguiente mercado importa también el tiempo desde solicitud hasta activo localizado y aprobado.
 

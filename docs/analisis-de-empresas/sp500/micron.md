@@ -92,7 +92,7 @@ La comparación económica puede separar tres efectos. El primero es el material
 
 La prueba de una nueva versión puede ejecutarse sobre una muestra reservada antes de utilizarla para decisiones operativas. Las discrepancias entre versiones merecen revisión porque pueden concentrarse en defectos poco frecuentes. Si la mejora aparente procede de cambiar la etiqueta de referencia, el rendimiento comunicado puede variar sin que cambie el número de unidades vendibles.
 
-## Del sensor a la decisión de lote
+## Qué hacer con las marcas que la inspección descarta
 
 Micron describe la fábrica Lighthouse de Singapur como una operación que combina datos de proceso, sensores e inspección óptica. [Su artículo corporativo](https://www.micron.com/about/blog/company/partners/micron-joins-the-wef-global-lighthouse-network) enumera indicadores distintos: disponibilidad de herramientas, scrap/downgrade y rendimiento. El dato de scrap se asocia a IIoT y el de rendimiento a detectar defectos ópticamente. No deben sumarse como un único efecto de IA.
 

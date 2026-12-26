@@ -83,7 +83,7 @@ The 23% figure comes from a production ramp. Workload, training and process stab
 
 Chamber acceptance after work deserves separate measurement. Staff may complete an intervention quickly and require another review later. Follow equipment through a comparable production window and record the reason for any repeat. If follow-up ends when the chamber is returned, the measure favours interventions that shift work to the next shift. Criteria should reflect the fab’s acceptance practices.
 
-## Diagnosis and physical work remain separate
+## What remains after Dextro finishes its share
 
 Lam describes two tools that can support different moments: EI-DA easy visualises fleet health and was piloted to test whether it reduces diagnosis time and unnecessary part replacement. [The 2025 impact report, page 19](https://www.lamresearch.com/content/dam/lamresearch/2026/05/Lam-Research-2025-Global-Impact-Report.pdf#page=19) reports no results. Dextro, described separately by Lam, performs physical maintenance tasks. No claim is made that EI-DA sends work orders to the robot.
 

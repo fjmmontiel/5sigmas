@@ -58,7 +58,7 @@ Una solicitud puede ser ambigua sobre el comportamiento esperado. Si el agente i
 
 La revisión puede detectar problemas de integración que una prueba aislada no cubre. Un cambio pequeño en una función compartida puede afectar a varios servicios. La evaluación necesita clasificar cambios por alcance y criticidad antes de comparar rutas. Los resultados de pruebas ofrecen evidencia parcial. El historial posterior a integrar el cambio permite observar defectos y trabajo de recuperación dentro de una ventana común.
 
-## Instrucciones, pruebas y revisión
+## Qué puede frenar un cambio que supera las pruebas
 
 Goldman Sachs describe ingenieros que fijan pautas para agentes de código y revisan cómo ejecutan una solicitud. [La transcripción de la entrevista, página 7](https://www.goldmansachs.com/pdfs/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs/transcript.pdf#page=7) presenta un cambio de rol, no una tasa de aceptación. Un prototipo útil aún necesita pruebas técnicas y decisión de un responsable.
 

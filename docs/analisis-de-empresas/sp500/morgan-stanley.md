@@ -58,7 +58,7 @@ El consentimiento determina si puede utilizarse la captura descrita. Si falta, e
 
 Una nota puede recoger correctamente el tema y omitir una fecha acordada. El asesor debe comprobar compromisos, responsables y plazos antes de finalizar el seguimiento. Una evaluación puede contar omisiones por reunión y correcciones por tipo. Las reuniones con varias personas pueden necesitar más revisión. Si se comparan con conversaciones breves, el tiempo medio puede cambiar por la mezcla de reuniones y no por la herramienta.
 
-## El consentimiento decide qué se conserva
+## Una reunión puede dejar una nota sin que salga un correo
 
 Morgan Stanley explicó que Debrief genera notas y acciones con consentimiento del cliente, y prepara un correo que el asesor puede editar y enviar. [El anuncio oficial de junio de 2024](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) también indica que guarda una nota en Salesforce. Consentimiento, borrador y envío son tres decisiones diferentes.
 

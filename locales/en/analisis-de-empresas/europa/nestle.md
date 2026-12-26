@@ -73,7 +73,7 @@ A digital master can represent the shape, surface and appearance of a product. F
 
 Reuse can create value without generating images through AI. A team can start from a common representation and adapt the composition with conventional tools. To measure the additional contribution of a generative feature, both methods should be compared using the same master. To evaluate the full decision to create the master, a comparison with separate production by market is also relevant. These questions have different initial costs and horizons.
 
-## An approved variant still has to arrive on time
+## The last day before an image goes live
 
 Nestlé announced an in-house service using digital twins to create product content at scale. Its [service announcement](https://www.nestle.com/media/news/brands-ai-digital-twins-content-service) reports a base of 4,000 3D master products and an ambition to reach 10,000 in two years. The 2025 Annual Review also confirms the service launch for e-commerce visuals. The catalogue target does not say how many assets were approved or published. The next market decision also depends on time from request to an approved localized asset.
 

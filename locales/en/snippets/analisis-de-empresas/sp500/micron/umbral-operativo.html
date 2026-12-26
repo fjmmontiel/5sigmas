@@ -44,24 +44,24 @@
 <p>Hypothetical example of 100 units per lot. Manual confirmations of visual marks, not Micron figures.</p>
 <ol class="flujo"><li>Sensor records condition</li><li>Vision flags anomaly</li><li>Reviewer sets lot disposition</li></ol>
 <fieldset><legend>Units per lot</legend>
-<label><input type="radio" name="s5-micron-umbral" value="0" checked><span>20 confirmed: proceed</span></label>
-<label><input type="radio" name="s5-micron-umbral" value="1"><span>50: prioritise review</span></label>
-<label><input type="radio" name="s5-micron-umbral" value="2"><span>80: hold lot</span></label>
+<label><input type="radio" name="s5-micron-umbral" value="0" checked><span>20 confirmed</span></label>
+<label><input type="radio" name="s5-micron-umbral" value="1"><span>50 confirmed</span></label>
+<label><input type="radio" name="s5-micron-umbral" value="2"><span>80 confirmed</span></label>
 </fieldset>
 <div class="linea"><span>Flagged</span>
-<b class="case case0" data-amount="100">100 Units</b>
-<b class="case case1" data-amount="100">100 Units</b>
-<b class="case case2" data-amount="100">100 Units</b>
+<b class="case case0" data-amount="100">100 flags</b>
+<b class="case case1" data-amount="100">100 flags</b>
+<b class="case case2" data-amount="100">100 flags</b>
 </div><div class="via" aria-hidden="true"><i></i></div>
 <div class="linea"><span>Confirmed</span>
-<b class="case case0" data-amount="20">20 Units</b>
-<b class="case case1" data-amount="50">50 Units</b>
-<b class="case case2" data-amount="80">80 Units</b>
+<b class="case case0" data-amount="20">20 flags</b>
+<b class="case case1" data-amount="50">50 flags</b>
+<b class="case case2" data-amount="80">80 flags</b>
 </div><div class="via segunda" aria-hidden="true"><i></i></div>
-<div class="escala" aria-hidden="true"><span>0</span><span>100 Units</span></div>
+<div class="escala" aria-hidden="true"><span>0</span><span>100 flags</span></div>
 <div aria-live="polite">
-<p class="resultado case case0">20/100: continue inspection</p>
-<p class="resultado case case1">50/100: review threshold</p>
-<p class="resultado case case2">80/100: hold the lot</p>
+<p class="resultado case case0">Twenty flags are confirmed. Reviewing the other 80 helps explain what triggered the alert.</p>
+<p class="resultado case case1">Half the flags remain unconfirmed. Check the detection threshold.</p>
+<p class="resultado case case2">Eighty flags are confirmed. The team holds the lot to assess how far the problem extends.</p>
 </div>
 </div>

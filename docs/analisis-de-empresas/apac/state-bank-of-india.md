@@ -73,7 +73,7 @@ Daría al equipo de pruebas copias ficticias con la misma referencia parcial y p
 
 El texto que enviaría al proveedor sería breve. En el caso pendiente indicaría que la empresa ha preparado el pago y tiene que completar la autorización. Ante un rechazo, el siguiente paso corresponde a la tesorería que debe revisar el motivo. Si la orden se procesó y falta constancia del abono, incluiría la referencia necesaria para localizarla y la hora a la que se comprobó.
 
-## Del comprobante a la conciliación
+## Una orden firmada puede seguir pendiente de conciliación
 
 El manual oficial de YONO Business permite al autorizador descargar el estado de una transacción después de actuar sobre ella. [La guía de SBI, página 12](https://yonobusiness.sbi.bank.in/ybdocs/3.7%20UM_Authorize_Transactons%20%28Authorier_Approver%29%20.pdf#page=12) muestra datos y estado del trámite. Una orden enviada o aprobada no equivale necesariamente a pago conciliado en la cuenta beneficiaria.
 

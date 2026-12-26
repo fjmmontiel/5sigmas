@@ -98,7 +98,7 @@ De cuarenta discrepancias ficticias, el sistema encuentra 36 expedientes. Si doc
 
 {{ include_html("snippets/analisis-de-empresas/sp500/unitedhealth-group/decision.html", anim_shell="on") }}
 
-## Consulta, cobertura y confirmación
+## La diferencia entre recibir una respuesta y resolver la consulta
 
 La página corporativa actual afirma que el 90 % de usuarios de Avery obtiene respuestas directamente y que el sistema transfiere contexto cuando necesita apoyo humano. [La información de IA de UnitedHealth Group](https://www.unitedhealthgroup.com/uhg/commitment/ai-innovation.html) no define el periodo ni si «respuesta directa» confirma cobertura o prestación. Una consulta sobre cobertura no garantiza que el servicio esté autorizado.
 

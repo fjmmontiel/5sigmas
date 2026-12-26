@@ -40,28 +40,28 @@
 [data-md-color-scheme="slate"] [data-demo="goldman-sachs-umbral"] {--ink:#f3f6fe;--a:#afccff;--b:#71e1cf;--rail:#354c6a;--paper:#17263d;color:var(--ink);background:var(--paper)}
 </style>
 <span class="tipo">EJEMPLO HIPOTÉTICO</span>
-<h3>¿Cuántos cambios llegan a aceptación?</h3>
+<h3>¿Cuántos cambios se aprueban tras las pruebas?</h3>
 <p>Ejemplo hipotético por 100 cambios propuestos. Las pruebas y aprobaciones no son datos de Goldman Sachs.</p>
 <ol class="flujo"><li>Ingeniero fija instrucciones</li><li>Agente propone el cambio</li><li>Pruebas y revisión autorizan</li></ol>
-<fieldset><legend>Cambios por 100</legend>
+<fieldset><legend>Revisión de 100 cambios</legend>
 <label><input type="radio" name="s5-goldman-sachs-umbral" value="0" checked><span>Calidad alta</span></label>
-<label><input type="radio" name="s5-goldman-sachs-umbral" value="1"><span>Revisión adicional</span></label>
-<label><input type="radio" name="s5-goldman-sachs-umbral" value="2"><span>Falla seguridad</span></label>
+<label><input type="radio" name="s5-goldman-sachs-umbral" value="1"><span>Segunda revisión</span></label>
+<label><input type="radio" name="s5-goldman-sachs-umbral" value="2"><span>Fallo de seguridad</span></label>
 </fieldset>
-<div class="linea"><span>Pruebas pasan</span>
-<b class="case case0" data-amount="80">80 Cambios</b>
-<b class="case case1" data-amount="55">55 Cambios</b>
-<b class="case case2" data-amount="20">20 Cambios</b>
+<div class="linea"><span>Superan las pruebas</span>
+<b class="case case0" data-amount="80">80 cambios</b>
+<b class="case case1" data-amount="55">55 cambios</b>
+<b class="case case2" data-amount="20">20 cambios</b>
 </div><div class="via" aria-hidden="true"><i></i></div>
 <div class="linea"><span>Aprobados</span>
-<b class="case case0" data-amount="70">70 Cambios</b>
-<b class="case case1" data-amount="40">40 Cambios</b>
-<b class="case case2" data-amount="0">0 Cambios</b>
+<b class="case case0" data-amount="70">70 cambios</b>
+<b class="case case1" data-amount="40">40 cambios</b>
+<b class="case case2" data-amount="0">0 cambios</b>
 </div><div class="via segunda" aria-hidden="true"><i></i></div>
-<div class="escala" aria-hidden="true"><span>0</span><span>80 Cambios</span></div>
+<div class="escala" aria-hidden="true"><span>0</span><span>80 cambios</span></div>
 <div aria-live="polite">
-<p class="resultado case case0">80 pasan, 70 aceptar</p>
-<p class="resultado case case1">55 pasan, 40 aceptar</p>
-<p class="resultado case case2">20 pasan, 0 aceptar</p>
+<p class="resultado case case0">De los 80 cambios que pasan las pruebas, 10 siguen pendientes y 70 reciben el visto bueno.</p>
+<p class="resultado case case1">De 100 propuestas, 45 fallan las pruebas. Otras 15 pasan y quedan pendientes de aprobación.</p>
+<p class="resultado case case2">El control de seguridad bloquea los 20 cambios que superaron las pruebas. Ninguno se aprueba.</p>
 </div>
 </div>

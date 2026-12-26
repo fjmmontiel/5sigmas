@@ -53,7 +53,7 @@ A visual difference may be a missing piece or an unfavourable camera angle. The 
 
 False rejects also have consequences. A review may release a unit or require rework. Waiting can affect the batch if acceptance occurs in groups. Record unique alerts, confirmations, reviews and final outcomes. Quality criteria take priority over average cost. A serious defect category may require specific review even when infrequent. Compare cost per accepted unit under applicable controls.
 
-## Two signals, two reviews
+## A maintenance warning and an assembly defect call for different responses
 
 AbbVie describes two plant-floor signals leading to different decisions: maintenance records flag equipment needs, while vision compares assembly steps with a reference image. [Its June 2026 corporate article](https://www.abbvie.com/who-we-are/our-stories/five-technologies-transforming-how-we-make-medicines.html) says a person reviews discrepancies. It reports no accuracy or line-level outcomes.
 

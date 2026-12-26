@@ -75,7 +75,7 @@ Expansion may require updated images and records when a collection changes. Cata
 
 Average time can hide long waits. The median and a high percentile should also be shown, with the number of queries of each type. A method can resolve many simple queries quickly while taking longer on a few complex ones. If those cases affect clients waiting in the store, the team needs their frequency to plan capacity. Timing figures should retain the same definition of start and finish under both methods.
 
-## The feature that separates two references
+## Two points separate two nearly identical watches
 
 Google Cloud described a tool built with Cartier that lets boutique staff search for watches using an image. [The April 2021 case study](https://cloud.google.com/blog/products/ai-machine-learning/ai-retail-google-cloud-transforms-cartiers-product-search-technology) gives no accuracy rate or search time. When two designs look alike, the associate needs to check the visible feature that separates references before advising the customer.
 
