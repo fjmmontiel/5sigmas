@@ -4,6 +4,7 @@ description: "How British Airways uses onward itineraries to allocate stands and
 lang: en
 seo_title: "IAG: who decides where the aircraft parks when a connection is at risk?"
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-21
 ---
 
@@ -23,6 +24,18 @@ British Airways credits an application that uses live onward travel plans to all
   <img src="/assets/images/iag/heathrow.jpg" width="1440" height="1080" loading="lazy" decoding="async" alt="Two British Airways Boeing 787-9s on stands at Heathrow beside a boarding bridge and ground vehicles">
   <figcaption><strong>Heathrow, Terminal 5.</strong> From the apron you can see how far apart the aircraft are. What you cannot see is the detail that might change the allocation. Where does each passenger need to go next?<br><small><a href="https://commons.wikimedia.org/wiki/File:Two_British_Airways_Boeing_787-9_on_stand_at_London_Heathrow.jpg">Tvcameraop</a> · 2020-03-16 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized</small></figcaption>
 </figure>
+
+## How an aircraft stand assignment affects a connection
+
+British Airways says an application uses live onward travel plans to allocate Heathrow stands and credits it with 160,000 minutes of delays avoided. [The airline’s punctuality announcement](https://mediacentre.britishairways.com/pressrelease/details/22785) explains the mechanism, but does not publish how often the stand decision changed or which connections were preserved. Without that information, the tool’s contribution cannot be reconstructed.
+
+{{ include_html("snippets/analisis-de-empresas/iag/umbral-operativo.html", anim_shell="on") }}
+
+The decision comes before the aircraft reaches the stand. The team may choose between feasible positions, considering connections, baggage, distance and expected occupancy. A recommendation may not be used because safety, availability or a local constraint takes priority. If it is applied, it might protect one connection while transferring waiting time to another aircraft. BA’s figure does not identify these changes or show that every suggested decision shortened a traveller’s journey.
+
+To test the mechanism, BA could count inbound flights with connecting passengers and at least two feasible stands. For every hundred eligible flights, it would record the recommended stand, the assigned stand, whether the recommendation was accepted and why it was rejected. The adoption denominator would be those hundred flights, not all Heathrow flights. The allocation would then be linked to passengers who boarded their onward flight and delays imposed on the rest of the apron. A comparison across similar time bands, keeping restrictions and congestion visible, could show whether the change improves connections without worsening the wider operation.
+
+The chart shows how many recommendation-linked stand changes might occur per hundred eligible arrivals, against a hypothetical reference of five manual changes. It does not estimate BA’s 160,000 minutes or identify a real adoption rate. More changes are useful only if connections improve and delay is not transferred to other flights. Thirty changes without more passengers boarding on time could add work without benefit. A cohort linking recommendation, decision, boarding and side effects would change the conclusion. A return claim would also need integration and staffing costs, plus the counterfactual delay per flight.
 
 ## Who has the last word at Terminal 5?
 

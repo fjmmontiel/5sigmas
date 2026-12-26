@@ -2,6 +2,7 @@
 title: "Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?"
 description: "Una reserva y un cambio de vuelo permiten seguir qué sistemas usa Amadeus y qué ingresos pueden atribuirse a cada capa."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?"
 video_date: 2026-12-21
@@ -116,6 +117,18 @@ La decisión de producto tiene costes. Integrar reglas y datos de cada aerolíne
 Los incentivos de los participantes también importan. La guía de Lufthansa Group establece cargos de distribución para determinados billetes y contempla excepciones según canal y acuerdos NDC. El cargo pertenece a la política comercial de la aerolínea. Puede modificar el coste de la ruta para un comprador, pero no equivale automáticamente a ingreso de Amadeus. La comparación debe considerar las condiciones vigentes del billete y del acuerdo. [A11]
 
 El patrón aparece también en hoteles. Amadeus anunció en junio una oferta de comercio para clientes de su sistema central de reservas, iHotelier o GDS. Google describió en agosto el inicio de reservas hoteleras en AI Mode en inglés en Estados Unidos con socios identificados. El hotel o la plataforma actúa como comerciante y atiende al cliente, mientras Google menciona Google Pay. La lista no identifica a Amadeus. La infraestructura de cada socio y la remuneración correspondiente siguen sin conocerse. [A12] [A13]
+
+## Del cambio solicitado al billete reemitido
+
+Amadeus presentó el cambio voluntario de fecha u hora como primer caso disponible de Max for Travelers para clientes Altéa y Nevio. [La explicación del producto](https://amadeus.com/en/blog/articles/amadeus-max-travelers-agentic-ai-airline-support) sitúa las reglas y la transacción en sistemas existentes de la aerolínea. No identifica una compañía que haya procesado un volumen concreto ni publica la proporción de cambios emitidos. La prueba empieza cuando la reserva queda modificada, no cuando el chat ofrece una alternativa.
+
+{{ include_html("snippets/analisis-de-empresas/amadeus/umbral-operativo.html", anim_shell="on") }}
+
+Una viajera pide mover el vuelo de mañana a una salida nocturna. El asistente debe interpretar la solicitud, obtener permiso para consultar la reserva, comprobar disponibilidad y condiciones de tarifa, presentar el importe y pedir aceptación. Después el sistema autorizado modifica el registro y confirma la emisión. Si una regla no se puede interpretar, el cambio debe pasar a un agente humano sin perder la reserva original ni cobrar dos veces. Amadeus describe esta ruta como diseño del producto, pero su nota no aporta resultados de uso en producción.
+
+Un piloto con aerolínea debería contar todas las solicitudes elegibles desde que empieza la conversación. La medida primaria sería cambios emitidos correctamente y sin corrección dentro de una ventana definida, divididos por solicitudes elegibles. El comparador sería el flujo habitual para los mismos tipos de tarifa, ruta y anticipación. También se registrarían cotizaciones caducadas, cambios duplicados, diferencias de precio, intervención humana, tiempo total y solicitudes abandonadas. Una tasa alta de respuestas automáticas no bastaría si muchas reservas quedan sin emitir o si una persona debe rehacer el trabajo.
+
+El gráfico utiliza cien solicitudes hipotéticas y mantiene fijo el resultado de referencia del flujo habitual. Los porcentajes asistidos son escenarios didácticos, no cifras de Amadeus. Una mejora de cinco puntos puede justificar una prueba adicional si no crecen errores y coste de soporte. Un resultado igual al habitual dejaría la comodidad como beneficio posible, pero sin mejora de finalización. Si el nivel alto se obtiene excluyendo tarifas complejas, la aparente ganancia puede desaparecer al incluir todas las solicitudes. La tesis de valor cambiaría con una cohorte real, reglas de elegibilidad públicas y conciliación entre reserva, billete emitido, pago y resolución de excepciones.
 
 ## Una prueba que pueda distinguir volumen y valor
 

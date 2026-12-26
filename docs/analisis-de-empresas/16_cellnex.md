@@ -2,6 +2,7 @@
 title: "Cellnex. Cuándo cabe otra antena en la misma torre"
 description: "Cómo los gemelos digitales preparan una decisión de ingeniería y qué habría que medir para atribuir un ahorro a la IA."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Cellnex. Cuándo cabe otra antena en la misma torre"
 video_date: 2026-12-21
@@ -143,6 +144,22 @@ Una hipótesis favorable perdería fuerza si las visitas evitadas reaparecen com
 Para medir nuevos ingresos habría que seguir contratos y presencias de clientes identificables. Una mejora en el tiempo de respuesta puede ser valiosa para el cliente aunque la colocación se hubiera realizado igualmente. El incremento atribuible a la herramienta sería la diferencia frente a lo que habría ocurrido sin ella. La inflación, las nuevas construcciones y el crecimiento de redes móviles pueden mover los ingresos por otras vías.
 
 La evidencia disponible muestra un despliegue considerable de gemelos en España y una intención explícita de extender la solución. También documenta trabajos de campo para construir modelos y capacidades de IA que pueden facilitar la gestión. Queda por medir el recorrido desde una captura asistida hasta una decisión aprobada, con sus visitas, correcciones y costes. Esa cuenta permitiría saber cuándo otra antena cabe mejor en la planificación y cuándo merece la pena repetir la inversión.
+
+## Qué pasa cuando el gemelo digital se queda atrás
+
+El [informe integrado de Cellnex](https://www.cellnex.com/app/uploads/2026/03/Informe-Anual-Integrado-2025_EN_Optimized.pdf#page=19) declara más de 8.000 emplazamientos modelados en España y cita reconocimiento de imágenes para agilizar la captura de datos de torres. La escala del inventario no informa de cuándo se verificó cada modelo ni de qué cambios físicos se incorporaron. Para decidir dónde volver a medir, la vigencia necesita un registro propio.
+
+{{ include_html("snippets/analisis-de-empresas/cellnex/umbral-operativo.html", anim_shell="on") }}
+
+Una solicitud sobre una torre empieza con una representación que puede reunir geometría, equipos y carga disponible. Si desde la captura se instaló o retiró una antena, cambió una guía de cable o se corrigió una ficha, una simulación podría partir de una condición que ya no existe. El reconocimiento de imágenes puede acelerar la recopilación de datos, pero el anuncio no permite saber si esa función detecta cambios posteriores ni si su resultado reemplaza una comprobación de ingeniería. Esa diferencia determina qué trabajo puede resolverse a distancia y qué requiere inspección.
+
+La gráfica propone auditar mil modelos del mismo perímetro. En cada estado compara registros con verificación documentada durante los últimos doce meses con registros sin esa verificación. El plazo es un supuesto didáctico para ordenar la muestra, no una política de Cellnex. Una ficha antigua no prueba que el emplazamiento sea incorrecto. La señal relevante sería una discrepancia observada entre el gemelo y un cambio físico confirmado en órdenes de trabajo, fotografías fechadas o visitas.
+
+El coste de dejar pasar una discrepancia depende del uso. Una dimensión equivocada puede llevar a repetir cálculos, solicitar equipos que no caben o aprobar una configuración que necesita una revisión adicional. El error podría aparecer tarde, después de que intervengan ingeniería, el operador o el proveedor. Cada caso debe enlazar el valor que originó la decisión, la versión del modelo, quién validó la propuesta y qué encontró la comprobación física. Las discrepancias que no alteran una decisión también importan, porque alimentan la tasa de corrección y su coste.
+
+Para medir vigencia, Cellnex podría seleccionar una muestra aleatoria por tipo de torre, país y antigüedad de captura. Una visita o una fuente independiente confirmaría si hubo cambios relevantes y si el modelo los recoge. La métrica sería discrepancias materiales por cien emplazamientos auditados, junto con el coste de las correcciones y las solicitudes retrasadas. Habría que compararla con el inventario actualizado por el flujo habitual y contar también los sitios sin cambios.
+
+La ventaja se sostendría si la imagen asistida detecta más cambios útiles por hora de revisión y reduce discrepancias frente al método habitual, sin elevar las visitas ni las correcciones posteriores. Se debilitaría si el supuesto de antigüedad apenas predice errores o si el modelo omite cambios críticos. Los más de 8.000 emplazamientos describen alcance de modelado, no vigencia ni calidad del dato.
 
 ## También en la colección
 

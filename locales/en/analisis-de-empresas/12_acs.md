@@ -4,6 +4,7 @@ description: "What the data centre backlog measures and how Turner uses AI to in
 lang: en
 seo_title: "ACS: building for AI and using it on the jobsite"
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-21
 ---
 
@@ -70,6 +71,18 @@ The table draws on September results and the Capital Markets Day presentation. E
 **4. Margin, cash and rent.** Turner can recognise construction revenue before the customer switches on the first server. Payments follow agreed milestones and rent follows the owner’s contract. Delays can tie up capital and raise costs. The terms that allocate those costs remain undisclosed. Track Turner’s certifications and payments, Coravel’s investment and rent, and the date the customer accepts each phase separately. [A2] · [A6]
 
 {{ include_html("snippets/analisis-de-empresas/acs/hitos-capacidad.html", anim_shell="on") }}
+
+## When can the contracted capacity in Texas enter service?
+
+Coravel announced a long-term agreement covering about 140 MW of critical IT load across three Dallas–Fort Worth facilities. Turner will build the campus in phases, with service dates staggered through 2028. [The agreement announcement](https://coravel.com/news/acs-group-global-infrastructure-partners-launch-coravel-secure-first-major-hyperscaler-customer-agreement) also gives the customer rights to about 100 MW of future capacity. Neither the contract nor the option shows how much load is connected today.
+
+{{ include_html("snippets/analisis-de-empresas/acs/umbral-operativo.html", anim_shell="on") }}
+
+For ACS, execution questions begin after the construction award. The customer needs a hall to be complete, powered, tested and accepted before using its capacity. Each phase can bring revenue and trigger different obligations. Coravel’s announcement describes the staggered schedule but does not identify each building’s load, acceptance milestone or first-rent date. The 140 MW should therefore not be divided evenly across the three facilities.
+
+A useful review would follow each phase from construction through energisation, testing, customer acceptance and billing. The denominator would be critical IT load contracted for that phase, separate from the 100 MW expansion rights. Measures would include MW accepted and available as a share of committed load, days late against the contractual date and attributable construction cost. A comparator of similarly complex projects could help establish whether integrated development, investment and construction reduce delays or merely coincide with strong market demand.
+
+The chart converts three assumed commissioning cases into MW available at the end of a phase. The 140 MW is the agreement size reported by Coravel. The energised fractions are teaching assumptions, not Turner forecasts or observed results. Contracted capacity that remains unconnected may support backlog, but it does not yet serve the customer or prove cash collected. If service milestones are met and acceptance reconciles with recognised revenue, the cash-conversion thesis gains support. If load is delayed, financing costs rise and the customer waits despite signed demand. The conclusion could change again if Coravel publishes load per facility, verified dates and acceptance terms.
 
 ## Who bears delay risk and what outsiders can verify
 

@@ -4,6 +4,7 @@ description: "What the voice assistant can complete and how to measure the roads
 lang: en
 seo_title: "Mapfre: over 60% of requests handled by voice completed without an agent"
 date: 2026-12-03
+date_modified: '2026-12-25'
 video_date: 2026-12-21
 video_takeaways:
   - "The direction of travel matters when dispatching a recovery vehicle."
@@ -99,6 +100,20 @@ Effective oversight also needs to follow what happens after a handoff. If an age
 In the nine months to September 2026, the Iberia motor combined ratio was 96.0%, an improvement of 2.5 percentage points that Mapfre attributed to technical measures. Mapfre adds the claims and expense ratios, both using earned premiums net of reinsurance as the denominator. Iberia includes Spain and Portugal. Brazil’s motor ratio reached 105.0%, up 3.6 points. Pricing, claim frequency, repair costs and policy mix can all move the ratio. The later voice figure measures a subset of a specific workflow. [Mapfre, 9M26 results, Iberia and Brazil sections][M10] · [Mapfre, 9M26 definitions, p. 30][M11]
 
 Compare equivalent breakdowns, battery problems and punctures by channel and area, retaining access to a human agent. Count valid requests reaching dispatch without re-entering data. Then measure tow trucks assigned, time to assistance, repeat requests and resolved location errors, including any work handed off to an agent. The meaningful cost is the total per successful assistance case, from receipt to service. That distinguishes a request completed sooner from help arriving sooner. [Mapfre, voice assistant][M1] · [Mapfre, app-based assistance][M2]
+
+## Where is the driver waiting for the tow truck?
+
+Mapfre says its assistant can collect a location reference by voice and offer a geolocation link by SMS. The company reports more than 90% accuracy for that geolocation, but it does not define an acceptable distance or publish whether assistance arrived. [Mapfre describes its location methods and reported rate](https://www.mapfre.com/comunicacion/negocio-espana-comunicacion/mapfre-gestiona-mas-del-60-por-ciento-de-las-solicitudes-atendidas-por-su-asistente-de-voz-en-carretera/).
+
+{{ include_html("snippets/analisis-de-empresas/mapfre/umbral-operativo.html", anim_shell="on") }}
+
+Location determines which provider receives a request and how long it takes to arrive. A spoken reference may identify an exit, a service station or the opposite direction of a motorway. An SMS link supplies coordinates, but a precise map point still needs to be matched to the correct carriageway and a usable access point. For a stranded driver, an error can mean another call, a provider change or a longer wait.
+
+The chart is a teaching pilot with one hundred requests in each type of place. It counts how many are correctly located before dispatch. The figures are assumptions, not Mapfre results. For an easy reference, it assumes 78 correct locations using conversation alone and 91 after adding the link. At an ambiguous exit, the comparison is 65 versus 91. On a stretch without a clear address, it is 52 versus 92. The important outcome is a location the provider can use, not the share of calls completed without an agent.
+
+The link should not become a mandatory step. It can fail because of coverage, battery, permissions or because the driver cannot safely use a phone. The assistant needs to retain spoken directions and let a person check the point before dispatch. A technically precise location can still be useless if the vehicle is on the other carriageway or behind a barrier that a tow truck cannot cross.
+
+To measure value, each request should be linked to the first point sent, later corrections, assigned provider, dispatch time and arrival time. The comparison can separate easy and ambiguous locations and record how many cases require a second call. Report correct locations per one hundred eligible requests and minutes from call to arrival using the same start rule. If corrections fall without increasing waits or safety incidents, the link adds operational value. If map accuracy improves but the provider still receives the wrong side of the road, the case does not hold.
 
 ## When a shorter call pays off
 

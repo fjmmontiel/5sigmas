@@ -2,6 +2,7 @@
 title: "Bankinter and the AI that prioritises business banking tasks"
 description: "What Bankinter's business banking agents demonstrate and how to measure their value for a pending signature."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Bankinter and the AI that prioritises business banking tasks"
 video_date: 2026-12-21
@@ -131,6 +132,22 @@ The next expansion should be evaluated in comparable companies and during period
 The bank could publish a short table with the eligible population, assignment, event coverage, timely resolution and contacts with the manager. It could add reviewed errors and cost per resolved task. Interpretation would require the period, uncertainty in the estimate and simultaneous product changes. In a before-and-after comparison, a commercial campaign or a change in the payment calendar could alter the result. Comparable assignment offers a stronger basis.
 
 The available evidence confirms that Bankinter has added a prioritisation feature to its Business Banking channel and reports frequent use among a portion of the companies using it. The public figures describe reach and activity, with an expansion planned. The economic question remains how much it costs to resolve one additional task and what improvement the customer obtains. A signature completed on time, with the right authorisation and fewer unnecessary contacts, would offer an answer that requests alone cannot provide.
+
+## When a digital signature arrives too late
+
+In its [AI agents announcement](https://www.bankinter.com/webcorporativa/sala-de-comunicacion/noticias/institucional/bankinter-incorpora-la-ia-agentica-para-facilitar-las-operaciones-a-las-empresas-clientes), Bankinter says 40% of companies using Business Banking use the feature frequently. The announcement does not define frequency or report how many tasks finished before a deadline. To decide whether event prioritisation improves service, each operation needs to be followed through to authorisation, valid rejection or expiry.
+
+{{ include_html("snippets/analisis-de-empresas/bankinter/umbral-operativo.html", anim_shell="on") }}
+
+The first observation should define when a signature enters the population. An eligible event could be an operation already available to authorised signatories with a known execution deadline. The clock starts then, not when someone opens the screen. If a company requires two signatures, the record keeps both steps and who has permission to act. A recommendation shown to someone unable to resolve the task can increase enquiries without moving it towards closure.
+
+The chart illustrates one hundred eligible operations per state. It compares signatures resolved before the deadline with operations late or still pending when the deadline expires. All three pairs are teaching assumptions, not Bankinter results. The useful comparison would assign similar companies to equivalent journeys, one using ordinary rules and the other assisted prioritisation, with permissions, signer availability and deadline definitions held constant. The share of companies using the feature cannot replace this per-operation measure.
+
+Traceability requires the initial event, the time and priority shown by the system, who opened the summary, the proposed action and whether the customer carried it out. Cancellations, valid rejections, permission changes and operations still open at the cutoff must also be recorded. Excluding open cases biases elapsed time towards signatures that finished quickly. Important missed alerts and recommendations sent to the wrong role need security review even if they do not cause a delay.
+
+The denominator would be all operations reaching the same eligibility state during a defined period. The comparison should assign similar companies to equivalent journeys and observe more than one payment cycle, since volume and complexity change with the calendar. Alongside the share completed on time, the bank could measure manager contacts per hundred operations, later corrections and median resolution time. Results should be separated for simple signatures and chains with multiple signatories.
+
+The proposal would gain support if timely resolution rose without improper access, errors or work shifted to relationship managers. It would weaken if adoption grew while open tasks and enquiries stayed level, or complex cases missed deadlines more often. The reported 40% suggests activity, but the result that changes the decision is correct and timely closure of an eligible task.
 
 ## Sources
 

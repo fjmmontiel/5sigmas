@@ -2,6 +2,7 @@
 title: "ACCIONA · ¿Qué puede hacer una desaladora con dos horas de aviso?"
 description: "Qué significa la antelación que ACCIONA atribuye al aviso de floraciones algales y cómo valorar el resultado económico del piloto."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "ACCIONA · ¿Qué puede hacer una desaladora con dos horas de aviso?"
 video_date: 2026-12-21
@@ -82,6 +83,22 @@ Supongamos que dos episodios generan avisos igualmente tempranos. En uno de ello
 ACCIONA había comunicado en noviembre de 2025 la modernización de Tampa Bay y la ampliación del contrato de operación y mantenimiento hasta 2029. Tampa Bay Water confirma la continuidad contractual hasta noviembre de ese año. Las mejoras físicas y de gestión preceden al anuncio del piloto de IA. Si aumenta la producción o mejora la fiabilidad, hay que considerar esas intervenciones y las condiciones del agua antes de atribuir el cambio al modelo. [ACCIONA, modernización y contrato][modern] · [Tampa Bay Water, asociación operativa][partner]
 
 El reparto de beneficios depende del contrato. Una interrupción evitada puede beneficiar al operador, al propietario público o a los usuarios de la red. El operador puede asumir costes de personal y soporte, mientras parte del valor de continuidad corresponde al sistema de abastecimiento. Sin conocer las condiciones de remuneración y las obligaciones aplicables, el valor de una hora de servicio no puede convertirse directamente en beneficio de ACCIONA.
+
+## Cuántas alertas de agua puede investigar un turno
+
+ACCIONA presenta el piloto de Tampa Bay como un sistema que combina señales de la bahía con datos meteorológicos para anticipar cambios de calidad. La empresa comunica al menos dos horas de antelación frente a los instrumentos de planta, pero no publica cuántas alertas fueron falsas ni cuántas cambiaron una decisión. [ACCIONA describe las fuentes de datos y el alcance anunciado del piloto](https://www.acciona.com/es/actualidad/noticias/acciona-desarrolla-sistema-predictivo-garantizar-calidad-agua-plantas-tratamiento).
+
+{{ include_html("snippets/analisis-de-empresas/acciona/umbral-operativo.html", anim_shell="on") }}
+
+El turno de una desaladora no puede tratar cada señal de turbidez, salinidad o marea roja como una orden de detener producción. Un aviso temprano ofrece tiempo para revisar el origen, contrastar sensores y decidir si se prepara una respuesta. Si las alertas son frecuentes y no se confirman, el equipo puede perder confianza o desviar trabajo de otras tareas. Si el umbral es demasiado exigente, un episodio relevante puede pasar inadvertido.
+
+El gráfico muestra una comparación didáctica sobre cien días de operación. Para cada umbral hipotético se cuentan episodios confirmados que generan aviso accionable y alertas que no corresponden a un episodio confirmado. Con un umbral bajo aparecen diez señales accionables y treinta alertas no confirmadas. El umbral medio da ocho y diez. El alto deja cinco señales accionables y dos alertas no confirmadas. No son observaciones de Tampa Bay ni representan el rendimiento del piloto.
+
+La diferencia entre estados hace visible el coste de elegir el umbral. El bajo detecta más episodios en el supuesto, pero exige revisar treinta señales que no se confirman. El alto reduce ese trabajo, aunque deja sin aviso cinco episodios que sí podían importar. El estado intermedio conserva ocho señales útiles y diez alertas por revisar. El valor depende del tipo de episodio, del margen que queda para actuar y del coste de preparar una respuesta que después no se necesita.
+
+Una prueba real partiría de episodios definidos antes de mirar los resultados. Para cada uno se guardaría la primera hora de aviso del piloto, la de los instrumentos, la decisión del turno y el desenlace del agua tratada. También se registrarían días sin episodio para medir falsas alarmas. La métrica sería episodios accionables detectados por cien episodios elegibles y alertas no confirmadas por cien días observados, junto con minutos de revisión. Esos indicadores no deben sumarse como si fueran una sola tasa.
+
+Una regla sencilla que use los mismos datos meteorológicos y de bahía ayudaría a separar el valor de esas nuevas señales del valor del modelo. Si el aprendizaje automático mantiene anticipación útil con menos alertas sin acción, la tesis de expansión mejora. Si solo adelanta el aviso y aumenta la carga de verificación, el beneficio operativo anunciado todavía no estaría demostrado.
 
 ## Una cuenta para decidir si ampliar
 

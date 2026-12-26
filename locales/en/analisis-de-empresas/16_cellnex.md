@@ -2,6 +2,7 @@
 title: "Cellnex. When can another antenna fit on the same tower?"
 description: "How digital twins inform an engineering decision and what would need to be measured to attribute a saving to AI."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: en
 seo_title: "Cellnex. When can another antenna fit on the same tower?"
 video_date: 2026-12-21
@@ -123,6 +124,22 @@ The favourable hypothesis would lose strength if avoided visits reappear as late
 Measuring new revenue would require following identifiable contracts and customer presences. A faster response may be valuable to a customer even if the co-location would have happened anyway. The increment attributable to the tool would be the difference from what would have happened without it. Inflation, new construction and mobile network growth can move revenue through other channels.
 
 The available evidence shows a substantial deployment of twins in Spain and an explicit intention to extend the solution. It also documents fieldwork to build models and AI capabilities that may facilitate management. The path from assisted capture to an approved decision remains to be measured, including visits, corrections and costs. That account would establish when another antenna fits more readily into the plan and when repeating the investment is worthwhile.
+
+## When the digital twin falls behind
+
+Cellnex’s [integrated report](https://www.cellnex.com/app/uploads/2026/03/Informe-Anual-Integrado-2025_EN_Optimized.pdf#page=19) reports more than 8,000 modelled sites in Spain and cites image recognition to speed up tower data capture. The size of the inventory does not show when each model was checked or which physical changes it includes. Deciding where to measure again requires its own freshness record.
+
+{{ include_html("snippets/analisis-de-empresas/cellnex/umbral-operativo.html", anim_shell="on") }}
+
+A tower request starts from a representation that may combine geometry, equipment and available load. If an antenna was installed or removed, a cable route changed or a record was corrected after capture, a simulation could start from a condition that no longer exists. Image recognition may speed up data collection, but the announcement does not show whether that function detects later changes or whether its output replaces an engineering check. That distinction determines which work can be handled remotely and which still needs an inspection.
+
+The chart proposes an audit of one thousand models within the same perimeter. In each state it compares records with documented verification during the last twelve months against records without it. The time limit is a teaching assumption for organising the sample, not a Cellnex policy. An old record does not prove that a site is wrong. The relevant signal would be a discrepancy between the digital twin and a confirmed physical change in work orders, dated photographs or site visits.
+
+The cost of missing a discrepancy depends on how the model is used. A wrong dimension can trigger repeated calculations, equipment requests that do not fit, or approval of a configuration needing another review. The error may surface late, after engineering, the operator or a supplier has acted. Each case should connect the input that drove the decision, the model version, the person who validated the proposal and what the physical check found. Discrepancies that do not change a decision still matter because they contribute to the correction rate and its cost.
+
+To measure freshness, Cellnex could select a random sample by tower type, country and capture age. A site visit or independent source would establish whether material changes occurred and whether the model reflects them. The metric would be material discrepancies per one hundred audited sites, alongside correction costs and delayed requests. It should be compared with the inventory updated through the usual process and include sites with no changes.
+
+The advantage would hold if assisted imagery finds more useful changes per review hour and reduces discrepancies against the usual method, without increasing visits or later corrections. It would weaken if age barely predicts errors or if the model misses critical changes. More than 8,000 modelled sites describes modelling reach, not data freshness or quality.
 
 ## Also in the collection
 

@@ -2,6 +2,7 @@
 title: "Bankinter y la IA que prioriza las gestiones de empresa"
 description: "Qué demuestra la función de agentes para empresas de Bankinter y cómo medir su valor en una firma pendiente."
 date: 2026-12-03
+date_modified: '2026-12-25'
 lang: es
 seo_title: "Bankinter y la IA que prioriza las gestiones de empresa"
 video_date: 2026-12-21
@@ -147,6 +148,22 @@ La siguiente ampliación debería evaluarse en empresas comparables y en periodo
 El banco podría publicar una tabla breve con población elegible, asignación, cobertura de eventos, resolución en plazo y contactos al gestor. Añadiría errores revisados y coste por gestión resuelta. Para interpretar el resultado harían falta el periodo, la incertidumbre de la estimación y los cambios simultáneos de producto. Si la comparación se hace antes y después, una campaña comercial o un cambio en el calendario de pagos puede alterar el resultado. Una asignación comparable ofrece una base más sólida.
 
 La evidencia disponible confirma que Bankinter ha incorporado una función de priorización a su canal de Empresas y comunica uso frecuente en una parte de sus sociedades usuarias. Las cifras públicas describen alcance y actividad, con una ampliación prevista. La pregunta económica sigue siendo cuánto cuesta resolver una gestión adicional y qué mejora obtiene el cliente. Una firma completada a tiempo, con la autorización correcta y menos contactos innecesarios, ofrecería una respuesta que las peticiones por sí solas no pueden dar.
+
+## Cuándo una firma digital llega demasiado tarde
+
+En su [nota sobre agentes de IA](https://www.bankinter.com/webcorporativa/sala-de-comunicacion/noticias/institucional/bankinter-incorpora-la-ia-agentica-para-facilitar-las-operaciones-a-las-empresas-clientes), Bankinter dice que el 40 % de las sociedades usuarias de Banca de Empresas utiliza con frecuencia la funcionalidad. La nota no define esa frecuencia ni informa cuántas gestiones terminaron dentro de plazo. Para decidir si priorizar eventos mejora el servicio, hace falta seguir cada operación hasta autorización, rechazo válido o vencimiento.
+
+{{ include_html("snippets/analisis-de-empresas/bankinter/umbral-operativo.html", anim_shell="on") }}
+
+La primera observación debe fijar cuándo una firma entra en la población. Un evento elegible puede ser una operación que ya está disponible para las personas autorizadas y tiene un plazo de ejecución conocido. El reloj comienza entonces, no cuando alguien abre la pantalla. Si la empresa requiere dos firmas, el registro conserva ambos pasos y quién tiene permiso para actuar. Una recomendación que aparece ante una persona sin capacidad de resolver el trámite puede aumentar consultas sin acercarlo al cierre.
+
+La gráfica ilustra cien operaciones elegibles por estado. Compara firmas resueltas antes del plazo con operaciones tardías o aún pendientes cuando el plazo vence. Las tres parejas son supuestos didácticos, no resultados de Bankinter. La comparación útil enfrentaría una cola con las reglas habituales y la misma cola con priorización asistida, manteniendo iguales permisos, disponibilidad de firmas y definición de plazo. El porcentaje de sociedades que usa la función no sustituye esta medida por operación.
+
+La trazabilidad requiere el evento inicial, la hora y prioridad que mostró el sistema, quién abrió el resumen, qué acción se propuso y si el cliente la ejecutó. Hay que registrar también cancelaciones, rechazos, cambios de autorización y operaciones todavía abiertas al cierre. Excluir estas últimas sesga el tiempo hacia las firmas que terminaron rápido. Las alertas importantes omitidas y las recomendaciones enviadas al rol incorrecto necesitan revisión de seguridad, aunque no se traduzcan en demora.
+
+El denominador sería el total de operaciones que alcanzaron el mismo estado de elegibilidad durante un periodo fijado. El comparador debería asignar empresas similares a flujos equivalentes y observar más de un ciclo de pagos, porque el volumen y la complejidad cambian por calendario. Además del porcentaje dentro de plazo, el banco podría medir contactos al gestor por cada cien operaciones, correcciones posteriores y tiempo de resolución mediano. Las cifras deben desglosarse por firmas simples y cadenas de varios autorizadores.
+
+La propuesta ganaría respaldo si aumentaran las resoluciones puntuales sin subir accesos impropios, errores o trabajo trasladado al gestor. Se debilitaría si la adopción crece pero las gestiones abiertas y los contactos no bajan, o si los casos complejos quedan fuera de plazo con más frecuencia. El 40 % comunicado sugiere actividad, pero el resultado que cambia la decisión es el cierre correcto y oportuno de una gestión elegible.
 
 ## Fuentes
 
