@@ -4,7 +4,7 @@ seo_title: Caterpillar · Cómo aplica la IA
 description: Validar datos operativos para reutilizarlos · Preparar previsiones y programación de planta
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: caterpillar-video.mp4
@@ -57,6 +57,20 @@ En noviembre de 2025 Caterpillar explicó su recorrido desde aplicaciones aislad
 Un registro puede contener un identificador válido y una fecha incorrecta. Un control que detecta formatos inválidos puede pasar ese registro aunque resulte inadecuado para una previsión. La evaluación necesita comprobar la utilidad para el consumidor del dato. Un propietario puede definir reglas de integridad, contrastar muestras con fuentes originales y registrar las excepciones que requieren revisión.
 
 La corrección tiene costes propios. Un aviso puede resolverse consultando un dato de origen o solicitando información al distribuidor. Una corrección automática errónea puede propagarse a otros servicios. El responsable necesita conservar procedencia y versión, además de un mecanismo para revertir cambios. La fuente describe la orientación de Caterpillar hacia calidad y reutilización, sin publicar tasas de error por tipo de registro.
+
+## Una recomendación empieza por una máquina bien identificada
+
+Caterpillar describe Helios como plataforma que conecta datos de productos, distribuidores y clientes para habilitar servicios y mantenimiento predictivo. En su [recorrido de datos digitales](https://www.caterpillar.com/en/news/caterpillarNews/2025/digital-data-journey.html), también explica validación de datos y un motor de recomendaciones generativas lanzado en 2024. La empresa no publica cuántos registros se corrigieron ni cuántas alertas acabaron en mantenimiento útil. Una recomendación depende primero de que serie, distribuidor y cliente correspondan al activo correcto.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/caterpillar/umbral-operativo.html", anim_shell="on") }}
+
+La señal de una máquina no basta si el historial de servicio pertenece a otra unidad. Helios debe asociar el identificador de serie con el registro del distribuidor, la fecha de mantenimiento y el cliente responsable. El sistema valida formato, vigencia y procedencia. Cuando falta un enlace, el dato queda pendiente y no se reutiliza para sugerir una intervención. Un técnico o administrador de datos comprueba el origen y corrige la relación. Solo después puede pasar al motor de recomendaciones, donde una persona evalúa si la alerta justifica una visita.
+
+El gráfico es hipotético y cuenta registros vinculados correctamente frente a registros pendientes dentro de 100 casos revisados. No reutiliza el ejemplo de costes por correcciones del artículo. Con una fuente válida, la mayoría puede alimentar una recomendación y los pocos pendientes se corrigen. Una fecha incoherente obliga a contrastar el historial con el distribuidor antes de generar la alerta. Si falta el vínculo con cliente, se deja sin acción y se solicita identificación. Las cifras no son tasas de Helios; hacen visible el control que precede a una decisión de mantenimiento.
+
+Para evaluar el sistema real hacen falta registros recibidos, coincidencias confirmadas, excepciones, correcciones, alertas emitidas, alertas verificadas y órdenes ejecutadas. Deben publicarse periodos, unidades y reglas de aceptación. Millones de registros describen escala, no calidad de correspondencia. Tampoco una recomendación enviada demuestra que el distribuidor la aceptó, que la máquina necesitaba servicio o que se evitó una avería. El coste incluye limpieza, integración, revisión y visitas que finalmente no se requieren.
+
+La decisión de recomendar debería bloquearse ante una serie incoherente o una identidad ambigua. Si se confirma el vínculo, el técnico contrasta la señal con inspección y programa. Si no, el registro permanece en cuarentena para corrección. La tesis cambiaría con una serie de eventos que conectara correspondencia validada, alerta confirmada, mantenimiento realizado y resultado posterior, comparada con el proceso anterior. Helios puede habilitar una ruta; el efecto operativo depende de esa cadena completa.
 
 ## Las horas que faltan al cambiar de turno
 

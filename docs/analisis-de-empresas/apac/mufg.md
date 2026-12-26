@@ -4,7 +4,7 @@ seo_title: MUFG · La grapa que hay que quitar antes de usar la IA
 description: MUFG necesitaba consultar fichas de sellos personales en un archivo de más de 300 millones de páginas. Cómo medir si cada consulta da con la cuenta correcta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -138,6 +138,24 @@ Con el coste del ejemplo hacen falta dos mil búsquedas físicas evitadas para c
 Supongamos que volver a preparar una caja cuesta 90.000 yenes y evita cuarenta búsquedas mensuales de 750. Si la demanda permanece estable, el desembolso se recuperaría en tres meses. Si al mes siguiente la mitad de las cuentas deja de utilizar sello y las consultas caen también a la mitad, los dos primeros meses aportarían juntos 45.000 yenes. Harían falta otros tres meses al ritmo reducido.
 
 Una sucursal con muchas consultas urgentes merece un tratamiento aparte. Si localizar el papel requiere que el cliente vuelva otro día, los 750 yenes solo reflejan una parte del coste. Preguntaría cuántas gestiones puede terminar el empleado en la primera visita y comprobaría si los huecos que quedan libres se utilizan para atender a otras personas.
+
+## Un resultado de búsqueda aún debe identificar la ficha correcta
+
+MUFG Innovation Partners describe una cadena que termina en búsqueda: Ripcord escanea formularios, extrae caracteres, clasifica datos y los almacena para recuperarlos. La entidad dice que el archivo reúne más de 300 millones de páginas y que las máquinas instaladas en Nagoya estaban operativas en marzo de 2024. [El relato corporativo explica el flujo documental](https://www.ip.mufg.jp/en/insights/20240226/), pero no publica precisión de recuperación ni cuántas fichas requieren abrir el original.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mufg/umbral-operativo.html", anim_shell="on") }}
+
+Digitalizar una página y localizar el expediente correcto son resultados diferentes. Una consulta puede devolver una ficha con un nombre parecido o un documento que pertenece a otra cuenta. Un acierto de OCR en una cadena de caracteres no garantiza que el sistema haya interpretado el campo, enlazado el titular o resuelto qué oficina debe atender la petición. El riesgo aumenta cuando formatos heredados difieren entre bancos fusionados.
+
+El ejercicio hipotético compara cien consultas de archivo. La primera barra cuenta consultas que devuelven un resultado candidato y la segunda las que un empleado confirma como la ficha correcta para el cliente y la solicitud. Si hay treinta candidatos y veinticuatro se confirman, seis resultados exigen búsqueda adicional o revisión. Con veinte candidatos y dieciocho confirmados, quedan dos por resolver. Estos números no son mediciones de MUFG y no describen las páginas digitalizadas.
+
+La decisión operativa es si se puede responder desde el índice o si debe abrirse el original y verificar la titularidad antes de orientar al cliente. Una ficha ambigua debe quedar pendiente, no convertirse en prueba de identidad. Si el mismo documento se asocia a más de una cuenta, el operador necesita el contexto de la solicitud y el control previsto para esa cuenta. El archivo ayuda a encontrar evidencia; no autoriza una operación financiera.
+
+Para medir el valor del índice, muestrear consultas por antigüedad y formato de formulario. Registrar resultados candidatos, coincidencia correcta, duplicados, búsquedas sin resultado, aperturas físicas y minutos hasta la ficha aceptada. El denominador debe incluir todas las consultas elegibles, también las que el índice no resuelve. Revisores autorizados comparan el documento devuelto con una referencia de cuenta preparada bajo controles existentes. Los errores deben separarse entre lectura OCR, clasificación del campo y vinculación de titular.
+
+El número de páginas almacenadas es una medida de volumen, no una tasa de éxito. Un despliegue puede acelerar la consulta media y aún generar excepciones que consumen más tiempo. Comparar solo resultados encontrados omite las consultas fallidas y las verificaciones adicionales. La ampliación debe depender de la proporción de consultas con ficha correcta y de la reducción neta de tiempo, sin elevar errores de titularidad. Una mejora de búsqueda que deja el mismo número de revisiones manuales quizá solo haya movido el trabajo de lugar.
+
+La fuente corporativa confirma automatización del flujo y escala del fondo, no exactitud del índice. Antes de reducir el acceso al papel, MUFG necesitaría datos de coincidencia auditada, búsquedas sin resultado y corrección por tipo de formulario. Las páginas que no alcancen el umbral deben mantenerse en la ruta manual hasta que la referencia sea fiable.
 
 ## La carpeta con dos titulares
 

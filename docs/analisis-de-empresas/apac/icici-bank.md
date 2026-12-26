@@ -4,7 +4,7 @@ seo_title: ICICI Bank · Dos cifras cambian el destino de una recarga
 description: ICICI Bank permite pedir recargas a iPal. ¿Cómo distinguir un chat que termina de un pago que llega una sola vez al móvil correcto?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -96,6 +96,24 @@ En [2018](https://www.icici.bank.in/about-us/news-room/2018/news-icici-bank-comp
 En [2020 ICICI anunció la integración de voz](https://www.icici.bank.in/about-us/news-room/2020/news-icici-bank-launches-voice-banking-services-on-amazon-alexa-and-google-assistant) con Alexa y Google Assistant. Entre los ejemplos del banco hay consultas cuya respuesta se envía por SMS al teléfono registrado. Esa separación entre el lugar en que se hace la pregunta y aquel en que se recibe el dato ofrece una buena prueba de diseño para las recargas. Se puede facilitar la entrada por voz y reservar la comprobación para una pantalla personal.
 
 Probaría esa división al comprar saldo en un lugar ruidoso. Leer en voz alta todos los dígitos puede exponer el teléfono de otra persona y exigir que el cliente retenga una secuencia larga. Mostrar dos contactos guardados con los últimos dígitos visibles puede ahorrar ese esfuerzo. Si ambos terminan igual, el sistema tendrá que pedir otro rasgo que el usuario pueda distinguir sin revelar el número a quienes le rodean.
+
+## El idioma también determina quién puede usar iPal
+
+La guía vigente de ICICI dice que iPal admite voz o texto y puede gestionar recargas, pero que actualmente entiende y habla solo inglés. [La página de iPal delimita las funciones y el idioma](https://www.icici.bank.in/Personal-Banking/ipalchatbot). Esa limitación cambia el alcance del servicio antes de medir si una conversación termina en una recarga correcta.
+
+{{ include_html("snippets/analisis-de-empresas/apac/icici-bank/umbral-operativo.html", anim_shell="on") }}
+
+Una persona que prefiere otra lengua no puede suponerse atendida porque el botón de voz esté disponible. La frase puede quedar fuera de la capacidad declarada, lo que obliga a cambiar de canal o buscar ayuda. En una operación bancaria, traducir a medias el nombre del servicio o el destino puede producir una orden que parece coherente y no refleja la intención. El diseño debe mostrar el idioma admitido y ofrecer una salida segura antes de pedir importe o confirmar.
+
+El ejemplo visual usa cien solicitudes hipotéticas de clientes de un mismo canal. Las dos barras cuentan todas las solicitudes y las que llegan en inglés, único idioma que la guía identifica como compatible. En una población, sesenta de cien pueden ser elegibles para iPal. En otra, ochenta. En una tercera, noventa y cinco. No son datos de la clientela de ICICI. Tampoco significan que las solicitudes elegibles se comprendieran, fueran autenticadas o completaran la operación.
+
+La decisión de producto es dónde presentar iPal como canal disponible y dónde conservar una ruta alternativa. Si solo sesenta de cien solicitudes están en el idioma compatible, publicitar una solución universal puede dejar sin apoyo a cuarenta. Si el canal tiene una población mayoritariamente anglófona, la elegibilidad mejora, pero el banco aún debe verificar tareas completadas y errores. La proporción de idioma no sustituye la tasa de recargas con destino correcto.
+
+Para una prueba, clasificar solicitudes por idioma preferido declarado y por idioma efectivamente empleado, sin inferirlo del nombre o la ubicación del cliente. Registrar si la persona pudo cambiar a texto, entrar a iMobile, contactar al banco o abandonar. Separar preguntas informativas de órdenes, porque un desvío es más costoso cuando se pierde la intención de una transacción. Medir idioma compatible por solicitud, recargas confirmadas por número e importe y solicitudes repetidas por falta de comprensión.
+
+El límite también afecta la comparación entre voz y formulario. Si solo se observa a quienes terminan la conversación, el análisis omite a quienes cambian de canal antes del primer mensaje. El denominador debe incluir a quienes iniciaron el flujo y mantener aparte las solicitudes no elegibles, los casos derivados y los abandonos. Una expansión lingüística tendría que probar comprensión de cifras, correcciones y nombres de operadores en cada idioma, con confirmación explícita de destino e importe antes de enviar.
+
+La página de ICICI confirma una capacidad y una restricción, no una tasa de éxito. La decisión de ampliar iPal debe depender de cobertura por idioma y resultado de la operación. Si el idioma admitido cubre poco del tráfico real, primero hace falta una alternativa accesible. Si cubre la mayoría pero la tasa de recarga correcta no mejora, el cuello está en el flujo o en la confirmación, no en la disponibilidad del idioma.
 
 ## El coste de la segunda conversación
 

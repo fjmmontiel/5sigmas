@@ -4,7 +4,7 @@ seo_title: State Bank of India · The payment that is still pending
 description: State Bank of India offers businesses an AI assistant at all hours. How can the bank tell a closed chat from a resolved payment?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,6 +55,24 @@ The [transfer initiation manual](https://yonobusiness.sbi.bank.in/ybdocs/3.6%20U
 I would give testers fictional copies with the same partial reference and ask them to reconstruct events without sorting files by name. A late download of an old screen may have a creation time after the rejection. I would therefore check the event time in the bank record before relying on the newest document in the folder.
 
 I would keep the supplier message brief. In the pending case it would say the company prepared the payment and still needs to complete authorisation. After a rejection the next step belongs to treasury, which must review the reason. If the order was processed but receipt remains unconfirmed, I would include the lookup reference and the time of the check.
+
+## From receipt to reconciliation
+
+SBI’s official YONO Business manual lets an authoriser download a transaction status after acting on it. [The SBI guide, page 12](https://yonobusiness.sbi.bank.in/ybdocs/3.7%20UM_Authorize_Transactons%20%28Authorier_Approver%29%20.pdf#page=12) shows transaction details and status. A submitted or approved instruction is not necessarily a payment reconciled to the beneficiary’s account.
+
+{{ include_html("snippets/analisis-de-empresas/apac/state-bank-of-india/umbral-operativo.html", anim_shell="on") }}
+
+A treasurer prepares a transfer and another user authorises it under the company’s configuration. The receipt records the reference, amount and portal status. The instruction may then remain pending, be approved or rejected, or be sent to the bank. Final reconciliation needs a settlement identifier or bank entry, not only the downloaded PDF.
+
+The hypothetical scenario follows one hundred orders. In the first state, 90 are authorised and 70 appear settled in reconciliation; 20 remain pending. In the second, 80 are authorised and 76 reconcile. In the third, 60 are authorised and 60 reconcile. The gaps determine whether treasury waits, investigates or checks with the bank. These are not SBI rates.
+
+The downloadable document is evidence of the status shown by YONO, useful for internal control and support discussions. Retain the reference, date, debit account, beneficiary, amount and status. For payments to another institution, treasury checks the bank reference, debit and received credit because the interface status can precede settlement.
+
+A batch reconciliation would separate orders created, sent for authorisation, approved, processed, rejected and credited. Each step has an owner and clock. Cost measurement would include approvers, data corrections, manual follow-up and duplicate or late payments. An approval rate does not prove suppliers received funds on time.
+
+In the first case, 70 of 100 are reconciled and 20 authorised orders are not, so treasury investigates before closing. In the second, only four authorised orders lack reconciliation, so it checks specific exceptions. In the third, all authorised orders reconcile, though forty were not authorised. Payment closure and authorisation have different denominators.
+
+The manual confirms an authorisation flow and a status PDF, not final settlement. A reliable economic control would link the portal reference and bank movement by amount and date, with reconciliation rate and time to credit. This avoids valuing an authentic instruction as a completed payment when it is still waiting for a second signature or network processing.
 
 ## Different payment networks leave different clues
 

@@ -4,7 +4,7 @@ seo_title: Chevron · Cómo aplica la IA
 description: Prever la producción para planificar pozos · Reunir evidencia para evaluar un prospecto
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-25'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video: chevron-video.mp4
@@ -73,6 +73,20 @@ La comparación útil puede reservar proyectos completos para una evaluación po
 Una comparación retrospectiva requiere conservar las fechas en que se conocía cada dato. Incorporar información posterior al momento de la decisión puede mejorar artificialmente la precisión aparente. El equipo evaluador puede preparar un conjunto de expedientes cerrados y reconstruir lo que estaba disponible en cada fecha. Las observaciones posteriores sirven entonces para valorar el resultado con una regla acordada de antemano.
 
 El horizonte importa tanto como la medida de error. Una previsión puede acertar en el primer periodo y desviarse durante los siguientes. Para una decisión sobre secuencias de inversión, los errores de distintos años tienen consecuencias diferentes. El comité puede solicitar resultados por horizonte y una explicación de los supuestos empleados para valorar cada alternativa. Así conserva la relación entre el indicador y la decisión.
+
+## Más escenarios solo ayudan si ingeniería puede elegir
+
+Chevron describe APOLO como una plataforma de aprendizaje automático para evaluar el rendimiento de pozos y afirma que los ingenieros pueden revisar escenarios en minutos en vez de semanas. La [descripción de planificación](https://www.chevron.com/newsroom/2026/q4/from-planning-to-production-decisions-that-shape-a-wells-journey) no define muestras ni tiempos comparables. APOLO prepara previsiones. ApEX, tratado aparte, recupera documentos. No se deben sumar sus tiempos como si fueran una misma intervención. Aquí la pregunta es cuántas opciones de desarrollo sobreviven la revisión de ingeniería.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/chevron/umbral-operativo.html", anim_shell="on") }}
+
+La previsión comienza con datos del yacimiento y supuestos sobre diseño, pozos vecinos y condiciones de perforación. APOLO analiza señales y prepara opciones para que ingeniería compare escenarios. El equipo comprueba si cada alternativa respeta restricciones de capital, equipos y riesgo, y selecciona dónde y cómo desarrollar el pozo. Una opción que el modelo presenta pero no puede ejecutarse no es capacidad de decisión. La aprobación sigue en manos de ingeniería y debe conservar supuestos, versión y motivo de descarte.
+
+El gráfico es hipotético y compara escenarios generados con escenarios que pasan revisión de ingeniería. No mide la velocidad de APOLO, no son cifras de Chevron y no incluye ApEX. Si 12 escenarios producen tres planes viables, el equipo puede escoger con una gama manejable. Si 24 producen cinco, la exploración adicional puede aportar alternativas útiles. Si 36 producen solo cuatro, la complejidad crece sin ampliar las opciones aprobables; conviene refinar el conjunto antes de llevarlo al campo.
+
+Para validar la afirmación temporal, Chevron tendría que comparar los mismos pozos y criterios, definir cuándo comienza y termina la preparación, e informar mediana y distribución, incluidas revisiones humanas. También debería registrar previsiones aprobadas, cambios posteriores, diferencia entre producción prevista y observada, coste de cómputo y horas de ingeniería. “Semanas a minutos” no acota si se refiere a generar escenarios, preparar un expediente o completar una decisión. Tampoco demuestra que la alternativa elegida produzca mejor resultado.
+
+La decisión de ampliar depende de calidad, factibilidad y tiempo total de ingeniería. Si escenarios con datos incompletos generan muchas opciones inviables, se corrige la entrada antes de aumentar volumen. Si el equipo selecciona opciones diversas que pasan la revisión y reducen el ciclo completo, el mecanismo gana valor. La conclusión cambiaría con una prueba por pozo que documentara tiempos, opciones aprobadas y error de previsión frente al método anterior. Una búsqueda documental más rápida de ApEX debe evaluarse aparte.
 
 ## Qué permite decir la evidencia
 

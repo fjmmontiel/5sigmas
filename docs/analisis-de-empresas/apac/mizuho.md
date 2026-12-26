@@ -4,7 +4,7 @@ seo_title: Mizuho · De un acta más rápida al presupuesto de IA del banco
 description: Mizuho prevé invertir entre 50.000 y 100.000 millones de yenes en IA en tres años. ¿Cómo comprobar el tiempo que libera un acta automática?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -108,6 +108,22 @@ Hay una versión anterior con la que comparar el coste. [Mizuho sitúa el lanzam
 El recorrido de [Debrief en Morgan Stanley](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch) da una referencia externa. Con consentimiento del cliente, la herramienta toma notas, identifica tareas, genera un correo que el asesor puede editar y enviar a su criterio y guarda una nota en Salesforce. El flujo permite separar tres destinos de la misma conversación. En cada uno cambia la persona que puede detectar el error y la forma de corregirlo.
 
 Probaría qué ocurre si el asesor corrige el borrador del correo pero deja intacta la tarea que asignaba una llamada para formalizar el préstamo. El cliente recibe un mensaje prudente y al día siguiente otro empleado le llama para cerrar la operación. Revisar únicamente el correo marcaría como correcta una gestión que todavía puede crear una expectativa injustificada.
+
+## Las actas ahorran tiempo cuando conservan los compromisos
+
+Mizuho incluye una herramienta de IA para registros y actas de reuniones entre sus soluciones internas. Su informe integrado de 2026 atribuye a sus herramientas una reducción de al menos el 70 % del tiempo de preparación de actas y más de cuatro horas liberadas por empleado al mes, sin publicar la muestra ni el coste de correcciones. [El informe describe el resultado y su alcance](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53).
+
+{{ include_html("snippets/analisis-de-empresas/apac/mizuho/umbral-operativo.html", anim_shell="on") }}
+
+Ahorrar minutos al redactar un acta no demuestra que la reunión haya dejado un registro operativo correcto. Una fecha, un responsable o una condición mal transcritos pueden convertir una posibilidad en promesa y exigir después una corrección con el cliente o con otro equipo. El texto generado debe conservar la diferencia entre decisión tomada, propuesta pendiente y tarea que alguien aceptó.
+
+El gráfico es un ejercicio hipotético sobre compromisos que requieren seguimiento. En cada caso, la primera barra cuenta acciones detectadas en un borrador de acta y la segunda las que tienen responsable y plazo confirmados por una persona que participó. Diez acciones detectadas y siete confirmadas dejan tres pendientes de aclaración. Si aparecen ocho y siete se verifican, una sigue abierta. Seis acciones detectadas y seis confirmadas permiten circular el acta con menos reservas. Los números no son mediciones de Mizuho.
+
+El criterio de circulación debe depender de la confirmación, no de la prosa fluida. Un acta con un responsable inferido puede asignar trabajo a quien no aceptó hacerlo. Una fecha aproximada puede transformarse en compromiso vencido. El sistema debería etiquetar las tareas sin dueño, marcar expresiones de duda y enlazar cada decisión con el fragmento correspondiente de la conversación. Cuando el texto confunde propuesta y acuerdo, el organizador debe corregirlo antes de compartirlo.
+
+Una evaluación útil selecciona reuniones por área, formato y complejidad, y compara borradores con una referencia consensuada por asistentes. Para cada acta registra duración de preparación, minutos de corrección, compromisos omitidos, propietarios equivocados, fechas alteradas y cambios posteriores. El denominador debe ser reuniones comparables y el resultado debe contar compromisos verificables, no solo documentos generados. Una reducción del tiempo bruto puede desaparecer si después se invierten minutos adicionales en reparar errores o reconstruir lo acordado.
+
+La puerta de calidad puede ser sencilla: distribuir automáticamente solo las decisiones confirmadas y mantener como pendientes las tareas sin responsable, fecha o evidencia suficiente. El valor económico incluye el tiempo neto recuperado menos correcciones y seguimiento. Mizuho publica un resultado de tiempo favorable, pero no ofrece estas tasas de exactitud. La siguiente etapa de inversión debería exigir una prueba que muestre menos trabajo total sin elevar compromisos mal atribuidos. Hasta entonces, el acta automática es un borrador para revisión y no un registro que autoriza por sí mismo la ejecución.
 
 ## De cuarenta minutos a una cita disponible
 
