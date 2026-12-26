@@ -4,7 +4,7 @@ seo_title: Fast Retailing · Hearing the request for a softer shirt
 description: UNIQLO received 39.21 million pieces of feedback in fiscal 2025. See how AI helps separate requests about the same thermal shirt.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -139,6 +139,24 @@ Design would retain original and proposed samples under distinct identifiers. A 
 [Fast Retailing’s quality policy](https://www.fastretailing.com/eng/sustainability/products/quality_and_safety.html) describes material testing by outside organisations and other entities at sampling and again before mass production. Colour fastness is one example. The company also describes checks before shipping. To implement sleeve review I would use those stages and distinguish in the record between tests proposed here and those the company already documents.
 
 The record for a new version would have three sign-offs. Customer service would confirm the request was interpreted correctly. Pattern makers would document the change and sizes affected. Quality would record the result of comparing the sample with the delivered batch. If the first industrial run behaves differently from the prototype, even flawless feedback classification leaves a problem in the store.
+
+## A preference becomes a specification
+
+Fast Retailing says HEATTECH Cashmere Blend responded to customer interest in natural materials and a soft feel. [The 2025 annual report, page 6](https://www.fastretailing.com/eng/ir/library/pdf/ar2025_en_06.pdf#page=6) describes that product decision without attributing it to AI or measuring its sales effect. Feedback analysis helps only when a person can turn it into a fabric and fit test.
+
+{{ include_html("snippets/analisis-de-empresas/apac/fast-retailing/umbral-operativo.html", anim_shell="on") }}
+
+Assume the product team receives 100 comments about a thermal shirt. Some request natural fibers, others softness, and others a thinner garment. Classifying comments can organize themes, but it does not decide which pattern to sew or which blend survives washing. The chart compares how many samples reach a prototype decision within capacity for ten reviews. These invented figures explain a queue.
+
+With eight samples reviewed, the team still has room for repeat wash and wear tests. The pattern maker can turn two frequent signals into separate hypotheses and test them independently, without treating comment count as market size. The decision is to reserve prototype time and request fabric evidence before changing the whole line.
+
+At ten samples, the weekly capacity is full. Before accepting more themes, prioritize by incidence, clarity of problem and whether a concrete change can address it. An AI label grouping “soft” and “natural” is not enough: it can blend incompatible requests or comments about different products. Human review must inspect original examples and feedback source.
+
+With twelve proposals, two exceed test capacity. Defer new samples and return low-confidence or low-volume groups for analysis. Without this limit, the team can expand collections based on social noise, accumulate samples and delay an improvement affecting more customers. The cost includes more than sewing: it includes inventory and lost seasonal opportunity.
+
+Operational measurement should track eligible comments, classification accuracy in a reviewed sample, accepted hypotheses, sewn prototypes, wash defects, wear tests and released changes. The quality denominator is the set of comments labelled under a common rule. Then observe returns and satisfaction by cohort, without claiming causality when price, season and promotion change too.
+
+The company’s HEATTECH example shows that feedback can inspire a product, but does not document automation or incremental return. Expand a tool if it cuts synthesis time without worsening topic selection and product tests confirm the need. If proposals fail prototypes or mix causes, retain human listening and fix the taxonomy before adding more data.
 
 ## The size nobody could buy
 

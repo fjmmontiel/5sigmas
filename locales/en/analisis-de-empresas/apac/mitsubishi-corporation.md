@@ -4,7 +4,7 @@ seo_title: Mitsubishi Corporation · Tyres before the first snowfall
 description: MCD3 forecasts winter tyre demand for Bridgestone. When does moving stock between two shops pay for the trip?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,6 +55,20 @@ The two comparisons with 2021 leave room for an explanation worth testing. If a 
 I would also reconstruct the first allocation from the factories. Savings on subsequent transfers may have required heavier initial loads or opening warehouses earlier than usual. I would add the cost of initial shipments that come back at season end and temporary storage rent. Good planning should still earn its keep after the last surplus tire comes back.
 
 The two hundred hours released equal twenty-five eight-hour days. Where they fall in the calendar matters. Freeing two people on a snowy morning can help them locate trucks and recover sales before the dock closes. Spreading the same time over short intervals in spring would give the team less room to maneuver. I would review the dates of the manual interventions avoided.
+
+## Orders a forecast can release
+
+Mitsubishi describes MCD3’s work with Bridgestone as forecasting winter tyre demand from weather signals and shipment history. [The project case](https://www.mitsubishicorp.com/jp/en/about/project/mcd3/) does not define the horizon or denominator for the accuracy figure mentioned for key products. Deployment also depends on whether inputs are still current when a replenishment decision is released.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/umbral-operativo.html", anim_shell="on") }}
+
+A forecast calculated with valid data at the start of the week can become stale when the weather report changes or a distributor records sales late. If the system releases replenishment based on that old snapshot, it may tie up stock in a region where demand has shifted. The proposed control separates orders that meet freshness and consistency rules from those that need human review. It does not assume MCD3 used this policy.
+
+The chart uses one hundred hypothetical replenishment orders in the same season, catalogue and delivery window. If the only check is that a forecast exists, 86 orders are released and 14 held. If both weather observations and shipment history must carry timestamps from the last 24 hours, 73 pass and 27 wait. Adding distributor inventory updated that same day results in 68 released and 32 held. These are counts of evaluated orders, not forecast accuracy or Bridgestone results.
+
+Assume the team can manually review at most twenty orders each day. The weak rule creates fourteen holds and fits capacity, but may release orders using stale information. The 24-hour rule exceeds capacity by seven and requires extra reviewer time or delaying part of the replenishment. The fuller check exceeds the limit by twelve. The owner must choose between delayed delivery and the risk of allocating stock from incomplete signals; the difference in counts cannot be presented as a sales improvement.
+
+A real test would record each source timestamp, the available forecast, the reason for a hold and the final decision by order. I would measure observed demand by product and region over a fixed horizon, alongside stockouts, excess inventory and transfer cost. A comparison cohort should retain the current rule, with no simultaneous change to the forecast threshold and stock policy. An accuracy claim becomes useful only when its definition is published and decisions based on it reduce shortages or excess without raising total cost. If held orders do not improve that decision, the new control adds friction without value.
 
 ## MCD3 inside the group
 

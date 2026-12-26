@@ -4,7 +4,7 @@ seo_title: Reliance Industries · What Jio can learn in month nineteen
 description: When Google and Reliance bundled Google AI Pro with Jio plans, they raised two questions about renewing a line and paying for the tool.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -135,6 +135,24 @@ I would ask partnerships to separate mobile plan retention from AI service reten
 A phone line and a Google account may belong to different family members. A parent might pay for the line while a daughter uses the storage to study. Reconciliation needs eligibility, start and end dates and the subscription status the partner can confirm. The contents of a school document have no place in that settlement.
 
 Before expiry I would test the notice with someone who wants to keep the phone service and drop the tool. They should understand which part ends, what happens to files under Google’s prevailing terms and where to take a disputed charge. I would measure contacts required to resolve the case when both companies are involved.
+
+## Month nineteen puts a price on the offer
+
+Google and Reliance announced 18 months of Google AI Pro at no extra charge for eligible Jio Unlimited 5G customers. [The announcement](https://blog.google/intl/en-in/company-news/partnering-with-reliance-to-bring-the-best-of-google-ai-to-more-people-across-india/) confirms access and activation through MyJio, not adoption or retention. The economic decision arrives when the benefit ends and the customer must choose whether to pay.
+
+{{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/umbral-operativo.html", anim_shell="on") }}
+
+Assume 1,000 eligible customers receive the offer. Activation does not mean frequent use, and use does not mean renewal. The chart counts paid renewals at month 19 under three hypothetical outcomes. It is not a forecast for Jio or Google. The useful partnership calculation is incremental net revenue versus promotion cost, excluding customers who already had a subscription.
+
+At 120 renewals, the rate is 12%. If each retained account leaves a hypothetical pre-promotion margin of ₹200 per month for six months, cohort gross margin is ₹144,000. The partnership may justify a targeted extension only if incremental margin covers subsidy, support and acquisition cost. Attribution requires separating new paid customers from those who would have stayed anyway.
+
+At 60 renewals, the same assumption yields ₹72,000. The team should not expand to the full base on free activations alone. It can test transition messages and measure feature use before expiry, but the next investment needs better conversion or margin. A cohort of young users activated first also does not automatically represent every age group.
+
+At 20 renewals, margin falls to ₹24,000. If benefit and operating costs exceed that amount, stop the broad promotion and examine whether value accrues to the operator, Google or the customer. Also measure Jio plan cancellations and displaced existing subscriptions, which can reverse apparent revenue.
+
+The measurement funnel should report eligible customers, activations, monthly users, active users in the final free month, paid renewals at 30 and 90 days, net margin and churn. Compare similar customers without the offer while holding plans and channels constant. The announcement gives a combined package value, but that is not revenue or evidence that customers will pay.
+
+Make the month-19 decision using truly incremental revenue and shared cost, not Gemini downloads or activations. If paid retention and margin exceed promotion cost without increasing churn, renegotiate or extend by segment. Otherwise close the offer at expiry and retain only elements with measured value for customers and each partner.
 
 ## Separating novelty from habit
 

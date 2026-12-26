@@ -4,7 +4,7 @@ seo_title: CNOOC · ¿De dónde viene la mancha que ve el satélite?
 description: CNOOC combina imágenes de satélite e IA para rastrear vertidos. Trece rondas de vigilancia en Tianjin muestran qué se puede medir.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -130,6 +130,22 @@ La comparación de fotografías que el proveedor de [Tokio Marine](https://www.s
 El aspecto que me interesa para CNOOC es la posibilidad de consultar cómo se veía ese mismo lugar bajo condiciones parecidas meses antes de que alguien señalara una mancha. Si una forma oscura aparece repetidamente junto a la misma desembocadura, querría saber qué análisis de campo se hicieron en las visitas anteriores. El antecedente orienta la investigación y deja abierta la posibilidad de que esta vez haya ocurrido algo distinto.
 
 Al valorar las dos estrategias distinguiría el coste de construir una referencia del litoral y el coste de consultar esa referencia durante una investigación concreta. El anuncio de Petrobras documenta el diseño y los usos previstos. El informe de Tianjin documenta una campaña realizada. Para comparar la calidad de atribución entre ambas empresas aún faltaría una colección de episodios comparables con una resolución externa.
+
+## La respuesta a tifones es otra cadena de decisión
+
+CNOOC describe dos usos distintos de su digitalización offshore: rastrear el origen de vertidos y mantener capacidad de producción durante tifones. En el informe semestral de 2025 dice que el modo de tifón recuperó acumulativamente más de 600.000 toneladas equivalentes de petróleo de pérdidas de producción. [El informe de CNOOC recoge esa cifra y la combinación tecnológica](https://www.cnoocltd.com/english/investorrelations/reports/interimreport/202509/P020250909591355146082.pdf#page=16), pero no permite asignar el volumen al algoritmo por separado.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cnooc/umbral-operativo.html", anim_shell="on") }}
+
+Una alerta de tifón no es una orden de mantener toda la producción. La respuesta depende de condiciones de seguridad, estado de plataforma, personal, pozos y transporte. Un sistema de control puede ayudar a anticipar cambios y mantener operaciones autorizadas, pero la decisión de reducir, detener o recuperar producción debe obedecer límites operativos y de seguridad. La continuidad se mide después de demostrar que la instalación pudo seguir operando en condiciones permitidas.
+
+El gráfico plantea un caso hipotético de una plataforma durante una tormenta. Ambas barras usan toneladas equivalentes de petróleo: volumen que el plan inicial esperaba perder y volumen efectivamente recuperado frente a esa previsión. Si se estiman mil toneladas de pérdida y se recuperan seiscientas cincuenta, quedan trescientas cincuenta no recuperadas. Con ochocientas cincuenta, la decisión puede ser revisar las restricciones que aún limitan la operación, siempre que sea seguro. Los números no son un evento publicado por CNOOC.
+
+El comparador debe registrar la previsión de pérdida antes del evento, la decisión de producción, horas de cierre, volumen realmente producido y las condiciones marinas y operativas. No se debe llamar “recuperada” a la producción que simplemente cambió de hora o que se obtuvo antes del aviso. También hay que comparar plataformas con exposición y equipos parecidos y tener en cuenta el plan de producción anterior al tifón.
+
+La métrica útil es volumen recuperado frente al contrafactual documentado, por evento, junto con horas de continuidad y paradas no planificadas. La recuperación de hidrocarburos por sí sola puede ocultar un incremento de riesgo. Cada decisión debe conservar quién autorizó el modo, qué límites de seguridad estuvieron activos y por qué se mantuvo o redujo la producción. Si el escenario supera la envolvente aprobada, el control debe pasar a un modo seguro aunque el coste de interrupción aumente.
+
+CNOOC comunica más de 600.000 toneladas equivalentes de petróleo recuperadas de forma acumulada, pero no detalla los eventos, periodo, base ni contribución específica de satélites, equipos no tripulados o IA. Esa cifra es una salida de modo operativo, no prueba de detección de vertidos ni un retorno unitario. Para ampliar el sistema, el equipo necesita auditar eventos comparables y demostrar que recupera producción sin relajar restricciones de seguridad. Con 650 de mil toneladas recuperadas en un caso didáctico, la decisión sería revisar la pérdida residual y no declarar el plan completo.
 
 ## Qué se ahorra al compartir una comprobación
 

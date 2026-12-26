@@ -4,7 +4,7 @@ seo_title: Toyota · ¿Cuánto cuesta instalar la IA en la cuarta línea?
 description: Dos compañeros de calidad instalaron tres modelos de IA en Miyoshi. Qué explica el presupuesto de Toyota y qué habría que repetir en otra fábrica.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -118,6 +118,20 @@ El [relato de los fundadores](https://toyotatimes.jp/en/spotlights/1091.html) pe
 Los ingenieros recuerdan que llegaron a plantearse si podrían resolver el problema por menos de diez mil yenes con una Raspberry Pi. Esa cantidad expresa una aspiración de coste en una fase exploratoria. Compararla con la oferta de cien millones equivale a valorar el encargo de poner en marcha tres instalaciones por el precio que se esperaba pagar por una parte del montaje.
 
 El primer chat abierto reunió a unas quinientas personas. La migración de Toyota a Teams en 2020 dio a D-ROOM canales propios. En 2022 el espacio pasó a formar parte de la división que impulsa la transformación digital. Con ese recorrido se entiende quién podría asumir un trabajo poco vistoso y decisivo para la cuarta línea, retirar de circulación las instrucciones que han quedado obsoletas.
+
+## El paquete de relevo antes de copiar un modelo
+
+Toyota Times cuenta que el equipo de Miyoshi alcanzó tres implantaciones de IA en planta en seis meses después de crear un entorno de prueba propio. [La entrevista de D-ROOM](https://toyotatimes.jp/en/spotlights/1091.html) también explica que integrar un modelo con equipos existentes exige conocimiento de producción y calidad. El número de instalaciones no demuestra que otra planta pueda repetir el montaje sin los autores; esa capacidad depende de un paquete de validación y relevo.
+
+{{ include_html("snippets/analisis-de-empresas/apac/toyota/umbral-operativo.html", anim_shell="on") }}
+
+El gráfico plantea una decisión concreta para la siguiente fábrica que pide copiar una inspección visual. Antes de conectar una cámara a una línea, el equipo receptor debería disponer de la versión del modelo, ejemplos de piezas aceptadas y rechazadas, tolerancias vigentes, instrucciones de calibración y una prueba de desconexión que deje el control manual disponible. Sin esas piezas, una instalación puede funcionar en la demostración y fallar con otra luz, proveedor o velocidad de cinta.
+
+El ejemplo supone diez paquetes de implantación comparables en plantas distintas. En el primer estado, cuatro contienen todos los elementos de validación y seis requieren reconstruirlos con ayuda de Miyoshi. En el segundo, siete están completos y tres siguen necesitando asistencia. En el tercero, nueve pasan una revisión cruzada y uno queda bloqueado porque cambió una condición de proceso. Los números son hipotéticos y describen paquetes listos para relevo, no despliegues reales de Toyota.
+
+El umbral operativo es que al menos ocho de cada diez paquetes superen revisión independiente antes de autorizar una copia. Con cuatro, no se debería comprar hardware para una expansión simultánea; primero hay que documentar fallos y decidir quién mantiene cada versión. Con siete, conviene una implantación supervisada en un único turno y una puerta de salida manual. Con nueve, la empresa puede planificar una segunda ola, manteniendo el paquete bloqueado fuera de producción hasta que calidad resuelva el cambio de proceso.
+
+Esta prueba evita convertir la cotización externa superior a ¥100 millones en un ahorro interno que la entrevista no cuantifica. Para comparar alternativas pediría coste total de cada implantación, horas de ingeniería, paradas, piezas revisadas y defectos escapados bajo el mismo criterio. También comprobaría que el dataset no contiene imágenes de otro proveedor ni una tolerancia ya sustituida. El resultado que cambiaría la tesis sería que una planta receptora lograra instalar, validar y revertir el modelo sin asistencia de sus creadores y con calidad equivalente. Si el equipo original tiene que intervenir en cada ajuste, el activo transferible sigue siendo sobre todo conocimiento personal.
 
 ## El útil que no aparece en la demostración
 

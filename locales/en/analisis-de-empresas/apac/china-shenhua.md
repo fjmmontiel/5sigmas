@@ -4,7 +4,7 @@ seo_title: China Shenhua · The right reading on the wrong shift
 description: China Shenhua automates gas board records at Shendong Coal. A correct value assigned to the wrong shift puts the archive to the test.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -119,6 +119,20 @@ I would retain the initial version, amendment, approver and reports using the ol
 In the opening example, a few minutes of transmission delay would be enough for a picture taken before handover to reach the archive afterwards. I would preserve both the device timestamp and the time of receipt. The review screen would also show the round to which the supervisor assigned the photograph. The gap between timestamps can reveal recurring delays in a particular area.
 
 To review a correction I would ask two people with different permissions to retrieve it. One has access to the master archive. The other sees only the report used on shift. If the first finds the corrected entry while the second still receives the original, version distribution has failed. A perfect reader would still leave the second team holding the wrong sheet.
+
+## A reading needs a place and a time
+
+China Shenhua’s 2025 ESG report says Shendong completed an AI system to recognise gas-monitoring board readings and automate the record flow. [Page 119 of the report](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003774.pdf#page=119) provides no reading-accuracy metric and does not confirm how the system checks that the time and equipment match each reading. A traceable chain must reconstruct those details when a value is corrected after a shift handover.
+
+{{ include_html("snippets/analisis-de-empresas/apac/china-shenhua/umbral-operativo.html", anim_shell="on") }}
+
+Imagine a technician questioning a transcription after comparing the sheet with a photograph of the board. Correcting the number is not enough if the record does not retain mine, area, instrument, capture time and validator. Without that link, a correct figure can be attached to the wrong equipment or shift and lead to an unsafe interpretation. This is a proposed failure mode to test, not an incident attributed to Shenhua.
+
+The hypothetical example considers one hundred records needing review because of a discrepancy or a failed automatic check. In the first state, 61 retain all five context fields and 39 must be reconstructed from auxiliary files. If the process requires the board ID and time to be captured with the image, 84 are traceable and 16 still need investigation. If the next shift also confirms the instrument identity before closing a correction, 96 are complete and 4 are escalated. The bars count records, not correct readings or accidents prevented.
+
+The safety threshold is that no record used for an operational response lacks a verifiable instrument and time. The initial state cannot support automatic correction: 39 of every hundred depend on later reconstruction. The second reduces the backlog, but the remaining 16 must stay out of the decision flow until reviewed. The third allows 96 records to close and four to be escalated, provided an audit confirms the original evidence and board identity. A high percentage cannot compensate for one critical record without context.
+
+For a field test, I would compare automatic captures with in-person readings in a sample stratified by board, lighting and shift. I would retain the original image, recognised value, device ID, synchronised time, correction, cause and reviewer sign-off. I would report complete-field rate, numeric discrepancy and resolution time separately. The company report confirms workflow automation but provides none of these measures. If errors cluster around glare or board changes, the remedy is better capture or identification, not more automation volume before the failure is understood.
 
 ## The limit of an administrative improvement
 

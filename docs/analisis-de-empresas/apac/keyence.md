@@ -4,7 +4,7 @@ seo_title: Keyence · Quién prepara el informe cuando falta su autor
 description: Cómo usa Phillips Tube Group el software de Keyence para programar tareas y qué errores pueden sobrevivir a un cierre automático.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -152,6 +152,20 @@ Reproduciría los últimos doce cierres con copias de los datos tal como estaban
 Dejaría la publicación en manos de una segunda persona hasta que pudiera explicar las diferencias entre el total del almacén y el del informe sin recurrir al autor. Si solo el técnico original sabe recuperar un cierre fallido, la dependencia que preocupaba a Phillips se habrá trasladado al mantenimiento del programa.
 
 Incluiría un viernes que cierre el mes y un festivo al principio del siguiente. Primero pediría a expediciones que escriba qué día debe salir el informe y a qué fecha pertenecen los movimientos de fin de semana. Solo después enseñaría la respuesta del programa. La persona que prepara el calendario sabe que el primer día laborable de la oficina puede coincidir con el tercer día de producción de una planta que trabaja por turnos.
+
+## Cien ejecuciones y una persona ausente
+
+El caso de Phillips Tube publicado por KEYENCE describe tareas programadas y procesos documentados para reducir la dependencia de empleados individuales. [La ficha del cliente](https://www.keyence.com/ss/products/software/rk/resources/case-studies/phillipstube.jsp) no ofrece una tasa comparativa de éxito, así que la pregunta operativa es si otra persona puede detectar una excepción y completar el ciclo cuando falta quien lo configuró. El gráfico modela cien ejecuciones mensuales, no resultados del cliente.
+
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/umbral-operativo.html", anim_shell="on") }}
+
+Una automatización recurrente suele parecer estable hasta que cambia un nombre de archivo, una cuenta pierde acceso o llega un dato fuera del formato esperado. Si el dueño original está ausente, el riesgo no consiste solo en que el programa se detenga. Puede continuar con una entrada incorrecta y producir un informe que parece válido. Por eso el relevo debe incluir el registro de ejecución, la condición de error y una ruta de recuperación conocida por alguien distinto del autor.
+
+En el ejemplo hipotético, cada estado cubre cien ejecuciones programadas comparables. Con instrucciones dispersas, supongo que 72 terminan correctamente sin intervención y 28 requieren que alguien investigue o vuelva a ejecutar. Con un registro central que conserva entrada, salida y motivo de error, 89 finalizan sin intervención y 11 necesitan revisión. Si además hay un suplente que ha ensayado la recuperación con una cuenta de prueba, el resultado supuesto es 94 completadas y 6 derivadas a revisión. Son ejecuciones, no horas ahorradas ni datos de Phillips Tube.
+
+El umbral de operación aquí es que no más de diez de cada cien ejecuciones queden sin resolución documentada al cierre del día. El primer escenario incumple y justifica detener el envío automático de resultados externos hasta identificar las causas. El segundo supera el umbral, pero una persona debe revisar las once excepciones. El tercero permite mantener el calendario si la auditoría confirma que las seis derivaciones incluyen todos los fallos relevantes y que ninguna salida parcial se publicó como completa.
+
+Para medir el sistema real, guardaría un identificador de ejecución, versión del flujo, archivo de entrada, salida, estado final y responsable de resolver cada excepción. Contaría como éxito solo una ejecución cuyo resultado pasó las comprobaciones definidas, no simplemente una tarea que terminó sin error técnico. El equipo debería probar una ausencia realista, rotar credenciales de ensayo y cambiar un formato de entrada. Si las instrucciones permiten restaurar el flujo sin el creador y las excepciones permanecen visibles, la documentación sí elimina un punto único de fallo. Si el suplente necesita instrucciones privadas o las fallas se cierran sin causa, el relato de continuidad aún no está probado.
 
 ## La prueba del relevo
 

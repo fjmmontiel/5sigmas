@@ -4,7 +4,7 @@ seo_title: PetroChina · Qué se gana al acelerar una imagen del subsuelo
 description: La IA acelera el cálculo sísmico de PetroChina. Un estudio de cuarenta horas ilustra el tiempo que se puede ganar antes de decidir dónde perforar.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-26'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -136,6 +136,22 @@ En una valoración conservaría una fila para la identificación del recurso y o
 Un segundo ejemplo muestra lo fácil que es confundir el efecto de la nueva imagen con el de la selección de los pozos. En diciembre de 2026 [SLB explicó su trabajo con GUPCO en el golfo de Suez](https://www.slb.com/newsroom/updates/2026/2026-1207-slb-gupco). El proveedor combina receptores en el fondo marino y procesamiento avanzado. Citando al ministerio egipcio, indica que cuatro de los cinco pozos exploratorios de GUPCO entre 2022 y 2026 tuvieron éxito, frente a una tasa próxima al 25 % durante los cinco años anteriores.
 
 Una sola clasificación distinta en el grupo reciente movería la tasa del 80 al 60 % o al 100 %. Para aprender de esa experiencia pediría la lista de objetivos que dejaron de perforarse después de ver las imágenes. Puede que la decisión más rentable fuera retirar del presupuesto una propuesta que parecía muy prometedora antes del estudio. Ese candidato nunca aparecería entre los cinco pozos ejecutados.
+
+## Candidatos sísmicos que sobreviven al pozo
+
+La rapidez de una inversión sísmica solo cambia la decisión si la interpretación resiste una comprobación independiente. El [informe ESG 2025 de PetroChina](https://www.petrochina.com.cn/ptr/xhtml/images/shyhj/2025esgen.pdf#page=151) afirma que la eficiencia de la inversión de onda completa aumentó diez veces y que la identificación de zonas favorables alcanzó un 86 por ciento. No define la base, el hardware, el denominador ni el proceso completo. Esta comparación propone una prueba posterior con registros de pozo, no reproduce una tasa publicada por PetroChina.
+
+{{ include_html("snippets/analisis-de-empresas/apac/petrochina/umbral-operativo.html", anim_shell="on") }}
+
+Imaginemos un bloque con diez estructuras que el equipo considera perforables tras revisar la imagen. Antes de aprobar capital, cada candidato se congela con profundidad, incertidumbre y criterio de éxito acordado. Cuando se perfora, el registro del pozo ofrece una observación distinta de la predicción sísmica. La métrica sería el número de candidatos cuya clasificación queda respaldada por el registro, entre los candidatos efectivamente perforados. No dividiría por todos los píxeles ni llamaría acertada a una zona que nunca se comprobó.
+
+La gráfica representa tres, seis u ocho confirmaciones entre diez pozos. Son resultados didácticos, no hallazgos de PetroChina ni una extrapolación del 86 por ciento del informe. Cambiarían cuánto confiar en la clasificación y qué parte del siguiente presupuesto reservar para adquisición, reprocesamiento o perforación. Si una tasa mayor depende de descartar casos inciertos antes de perforar, el denominador debe mostrar también los candidatos retirados.
+
+El registro de cada decisión conservaría la versión de imagen, el horizonte interpretado, el identificador de prospecto y la fecha en que el equipo fijó su pronóstico. Un geólogo ajeno a la interpretación compararía después ese pronóstico con el registro del pozo, sin saber qué configuración lo produjo. Separaría presencia de hidrocarburos, calidad de reservorio y productividad comercial. Un pozo seco puede refutar una predicción geológica, pero un hallazgo pequeño no demuestra por sí solo que la imagen estimó bien el volumen.
+
+El coste del error no es simétrico. Perforar una estructura sin apoyo suficiente consume capital y tiempo de plataforma. Descartar un objetivo válido puede cerrar una oportunidad que no vuelve a la cartera. Publicaría confirmaciones, falsos positivos y falsos negativos, con el número de candidatos de cada grupo y las exclusiones justificadas antes de conocer el resultado. La tesis se debilitaría si la mejora de velocidad no cambia el orden de objetivos o si las decisiones del comité se adelantan sin mejorar la selección.
+
+El informe junta la mejora de eficiencia de inversión sísmica, 86 por ciento para identificar zonas favorables y un aumento de 0,3 puntos porcentuales en rendimiento de etileno. Son resultados distintos y la página no demuestra que uno cause los otros. Mediría el tiempo hasta la decisión por separado de la validación geológica. Solo incorporaría el ahorro al caso económico cuando una sesión concreta del comité o un recurso de perforación se haya adelantado, cancelado o reasignado gracias a la entrega.
 
 ## La reserva de capacidad que se puede cancelar
 
