@@ -2,6 +2,7 @@
 title: "Fluidra: cuando la piscina avisa al socorrista"
 description: "Qué demuestra el uso de Lynxight en una piscina y qué falta para medir su aportación al negocio de Fluidra."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Fluidra: cuando la piscina avisa al socorrista"
 video_date: 2026-12-21
@@ -129,6 +130,22 @@ La planificación por ocupación tendría su propia prueba. Se compararían hora
 La hipótesis económica se debilitaría si el sistema añadiera trabajo de revisión sin decisiones útiles adicionales o si los cambios de planificación no superaran sus costes. Podría sostenerse si las mejoras observadas, con una referencia comparable, justificaran instalación, licencia, formación y soporte. Un resultado favorable en un centro no garantiza el mismo saldo en otro. La intensidad de uso, las herramientas existentes y el coste de integración pueden cambiar la cuenta.
 
 Para Fluidra la prueba termina en sus propios registros. Harían falta ingresos de distribución o servicios efectivamente reconocidos, costes comerciales y de soporte, o información suficiente sobre la participación para evaluar su retorno. Mildenhall aporta un caso de uso anterior a la inversión. Newport documenta una adjudicación futura al proveedor. La ronda de diciembre acredita financiación de Lynxight. Juntos muestran actividad alrededor de una tecnología conectada con el negocio de piscinas. La aportación concreta al resultado de Fluidra sigue pendiente de una medición que distinga esas tres historias.
+
+## La alerta no termina cuando vibra el reloj
+
+La [página de Lynxight de Fluidra](https://www.fluidra.com/commercial-solutions/technology-and-sustainability/lynxight/) anuncia vigilancia en tiempo real, alertas con prioridad y una efectividad validada del 95 %. No define qué cuenta como eficaz ni cuánto tarda una persona en responder. En una piscina, la señal solo puede apoyar la seguridad si llega a alguien disponible y se convierte en una comprobación o intervención registrable.
+
+{{ include_html("snippets/analisis-de-empresas/fluidra/umbral-operativo.html", anim_shell="on") }}
+
+La secuencia operativa tiene varios relojes. Primero empieza una conducta que el protocolo considera relevante. Después, el sistema la detecta y envía el aviso con zona y urgencia. El socorrista debe reconocerlo, localizar el punto y decidir si se acerca, pide apoyo o descarta la alerta tras comprobarla. El tiempo de detección no equivale al tiempo hasta la respuesta. Si la persona asignada vigila otra zona, una notificación rápida puede llegar a una pantalla sin resolver la necesidad inmediata.
+
+La gráfica ilustra cien avisos que una revisión independiente consideraría válidos. En cada estado compara los atendidos antes del límite operativo definido por la piscina con los que no reciben respuesta a tiempo. El umbral debe fijarse antes de examinar los resultados según el tipo de situación y el protocolo local. Las cifras son hipotéticas, no describen Mildenhall ni la eficacia de Lynxight. La comparación enseña por qué una tasa de detección no explica por sí sola el servicio humano posterior.
+
+El registro conservaría inicio estimado del evento, instante de alerta, zona, destinatario, confirmación de lectura, llegada del socorrista y resultado de la comprobación. También incluiría avisos duplicados, descartes, relevos de personal y llamadas de apoyo. Si una alerta se confirma después como falsa, puede haber consumido atención. Si un evento relevante no produjo alerta, debe aparecer mediante observación independiente, no desaparecer del denominador. La gravedad del episodio y la afluencia de la piscina ayudan a interpretar cada caso.
+
+Para comparar turnos, el operador mediría avisos atendidos a tiempo por cien avisos válidos y los minutos desde señal hasta llegada. Separaría zonas, niveles de afluencia, dotación y cambios de puesto. El comparador sería supervisión habitual en sesiones equivalentes, conservando el personal y sus obligaciones. La proporción de avisos atendidos a tiempo no se debe confundir con incidentes evitados, que requieren confirmar qué ocurrió y qué intervención cambió el resultado.
+
+La tesis ganaría respaldo si las alertas válidas llegan antes, se responden dentro del plazo y no aumentan falsas interrupciones ni dejan zonas sin cobertura. Se debilitaría si el beneficio anunciado no se refleja en respuestas humanas más oportunas o depende de que haya más personal del previsto. El 95 % comercial necesita una definición y un protocolo para interpretarse. La prueba decisiva termina en la acción observada junto al agua, no en la notificación enviada.
 
 ## También en la colección
 

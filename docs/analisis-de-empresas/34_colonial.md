@@ -2,6 +2,7 @@
 title: "Colonial SFL · El ahorro al cambiar motores de ventilación"
 description: "La sustitución de motores, el control y la evidencia del ahorro en dos edificios de oficinas."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Colonial SFL · El ahorro al cambiar motores de ventilación"
 video_date: 2026-12-21
@@ -117,6 +118,20 @@ Supongamos, como ejemplo hipotético, que en periodos equivalentes el equipo ant
 {{ include_html("snippets/analisis-de-empresas/colonial-sfl/consumo.html", anim_shell="on") }}
 
 El resultado solo sería favorable si se mantiene el servicio. Si el modo predictivo suministra menos aire del requerido o aumenta los minutos fuera de confort, la reducción de electricidad no demuestra una mejora aceptable. Si al ajustar por clima y ocupación desaparece la diferencia de 500 kWh, la hipótesis de ahorro adicional quedaría sin apoyo. Una muestra breve también puede dejar una incertidumbre demasiado grande para decidir. En ese caso ampliaría la observación antes de extender el control.
+
+## Cuánta energía se consume por hora de apertura
+
+Colonial comunicó un ahorro energético medio del 36 % después de sustituir motores de unidades de tratamiento de aire en Diagonal 682 y Miguel Ángel 11. El dato pertenece a esos edificios y al conjunto de la solución instalada. [La nota de Colonial identifica ambos activos y el ahorro medio comunicado](https://www.colonial-sfl.com/blog/colonial-alcanza-un-nuevo-nivel-de-eficiencia-energetica-de-la-mano-de-future-motors).
+
+{{ include_html("snippets/analisis-de-empresas/colonial/umbral-operativo.html", anim_shell="on") }}
+
+El porcentaje puede cambiar si varía la carga del edificio. Un motor consume menos cuando tiene menos horas de uso o atiende una zona más vacía. Para atribuir una diferencia a la solución instalada hace falta comparar periodos con servicio equivalente, no solo sumar facturas antes y después. También hay que conservar la temperatura, humedad y calidad de aire exigidas por los ocupantes. Reducir energía sacrificando confort no demostraría una mejora eficiente.
+
+El gráfico usa una normalización didáctica por cada mil horas de funcionamiento. Supone que el motor convencional consume 10.000 kWh en esa base común. Se comparan tres supuestos de consumo del motor instalado: 6.400, 7.500 y 9.000 kWh. Equivalen a una reducción de 36 %, 25 % y 10 %. Solo el primer supuesto coincide con el porcentaje medio comunicado por Colonial. Los otros dos muestran cuánto podría cambiar la decisión si el ahorro se degrada por horarios, filtros, carga o ajuste del control. No son lecturas de los dos edificios.
+
+La prueba debería registrar kWh de cada motor y horas de operación, además de demanda de refrigeración, ocupación y condiciones exteriores. Una comparación antes/después tendría que normalizar esas variables y conservar intervalos con datos completos. Si es posible, el mismo equipo debería alternar control convencional y predictivo bajo reglas de confort idénticas. Esa separación ayudaría a distinguir una mejora del motor de la aportación incremental del software.
+
+El cálculo económico requiere multiplicar el ahorro verificado por el precio marginal de electricidad y restar integración, mantenimiento, sensores y revisión. Una reducción media no equivale automáticamente a caja para Colonial. Puede haber contratos donde el ocupante pague directamente la energía, o donde el coste se repercuta de otra forma. Si el ahorro normalizado se mantiene por temporadas y cubre los costes que asume el propietario, la inversión gana respaldo. Si cae cuando se igualan las horas y la carga, el 36 % no basta para justificar una ampliación ni para atribuir el resultado a IA.
 
 ## Cómo comprobar que el resultado se sostiene
 

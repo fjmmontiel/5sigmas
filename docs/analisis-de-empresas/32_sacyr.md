@@ -2,6 +2,7 @@
 title: "Sacyr: del vídeo del colector a la decisión de intervenir"
 description: "Qué separa la cobertura de una cámara, la codificación de daños y un parte de trabajo usable."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Sacyr: del vídeo del colector a la decisión de intervenir"
 video_date: 2026-12-21
@@ -77,6 +78,20 @@ El resultado documenta una campaña concreta. Los 4.895 metros pertenecen al emi
 La diferencia es importante para entender dónde aparece el valor. Si antes no había imágenes de un tramo, poder capturarlas permite investigar una zona desconocida. Ese beneficio puede existir aunque una persona revise todo el vídeo. Si después se incorpora una herramienta que propone códigos de daño, su contribución se mide sobre las imágenes disponibles. La mejora de cobertura y la reducción del tiempo de revisión son cambios que requieren comparaciones distintas.
 
 La publicación de VIDIA no vincula el sistema con la campaña de Vitoria. No sabemos si esos 4.895 metros se procesaron después con la plataforma. Tampoco se publican en la fuente de la campaña recuentos de daños confirmados, reparaciones ejecutadas o costes evitados. Presentar los metros como cobertura de la IA mezclaría dos trabajos separados por su objetivo y su fecha. Para establecer la relación harían falta registros de procesamiento que identificaran los vídeos y sus resultados.
+
+## La distancia entre el aviso y el daño en la carretera
+
+Sacyr describe VIDIA como un flujo que pasa del vídeo de inspección a daños clasificados, informes y alertas georreferenciadas en GIS. Esa posición puede ayudar a encontrar una incidencia dentro del colector, pero la empresa no publica cuánto se desvía el marcador frente al punto confirmado por una cuadrilla. [Sacyr detalla el flujo de VIDIA y su integración GIS](https://sacyr.com/-/inteligencia-artificial-para-transformar-la-gestion-del-saneamiento).
+
+{{ include_html("snippets/analisis-de-empresas/sacyr/umbral-operativo.html", anim_shell="on") }}
+
+Una alerta solo ayuda a planificar si el equipo puede localizar el defecto cuando abre el tramo. En una galería, una diferencia de pocos metros puede cambiar la junta, el pozo de acceso o el equipo necesario. Un punto correcto en el mapa de la ciudad todavía puede ser insuficiente para decidir dónde detener el robot o empezar una reparación. La precisión útil depende del sistema de referencia del colector y de cómo se traduce el vídeo en distancia recorrida.
+
+El gráfico propone una medición hipotética del error entre el punto señalado en GIS y el lugar confirmado durante la inspección. Se comparan la primera coordenada de VIDIA con la posición corregida por una persona antes de ordenar el trabajo. En una imagen nítida, el error supuesto pasa de cinco a dos metros. Con poca luz, de quince a tres. Si el tramo tiene bifurcaciones o la señal de distancia se pierde, el marcador inicial queda a treinta metros y la revisión lo reduce a cinco. No son resultados publicados ni medidas de Sacyr.
+
+La corrección humana no debe borrar el primer resultado. Para cada tramo conviene guardar el fotograma, la cadena o referencia longitudinal, la clase propuesta, la posición original y la posición aceptada. Así se puede separar un error del modelo de una medición de distancia irregular o de un problema al empalmar vídeos. También se detecta si una clasificación correcta se asocia a la ubicación equivocada.
+
+Una prueba real elegiría tramos ya inspeccionados y fijaría antes la tolerancia con el responsable de mantenimiento. Compararía error absoluto en metros y porcentaje de daños dentro de esa tolerancia, separado por clase, cámara y condición de grabación. Después observaría si la visita encuentra el daño sin una segunda exploración y cuánto tarda desde apertura hasta decisión. Si las correcciones son pequeñas y la cuadrilla llega al punto en una sola intervención, la georreferenciación puede reducir búsqueda. Si la localización requiere reconstrucción manual repetida, clasificar vídeo no elimina el cuello de botella operativo.
 
 ## Codificar el mismo vídeo ofrece una referencia
 

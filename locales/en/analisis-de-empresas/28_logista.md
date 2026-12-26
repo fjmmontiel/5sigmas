@@ -2,6 +2,7 @@
 title: "Logista: from barcode to delivery route"
 description: "How NACEX moves from parcel registration to delivery and what first-attempt delivery measures."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Logista: from barcode to delivery route"
 video_date: 2026-12-21
@@ -129,6 +130,22 @@ A test would compare equivalent days using usual and optimised planning. It woul
 The evaluation would include licences, support and time spent reviewing proposals. If the system reduces kilometres but increases delays, both consequences need to be valued. If the 94% first-delivery rate improves because vehicles leave the depot more punctually, the contribution belongs to the change observed upstream. If routes using optimised planning reduce repeat attempts under equivalent conditions, there would be a firmer basis for attributing part of the benefit to the planner.
 
 The Meliana sign and the hours of A and B remind us that each stop has its own conditions. An app can bring together data and suggest a sequence. The courier needs to resolve changes that arise during the day. The outcome that matters to Logista becomes visible when the parcel arrives, the attempt is recorded and the additional work needed to complete delivery is clear.
+
+## The coordinate still has to get to the door
+
+NACEX’s [Journey announcement](https://www.logista.com/es/home/media/press-releases/20220510.html) says the app geocodes addresses and groups collections and deliveries. That function can prepare a sequence, but a coordinate linked to the wrong entrance still leaves the courier to find the destination. A useful test separates the initial match, correction before departure and confirmed location on the route.
+
+{{ include_html("snippets/analisis-de-empresas/logista/umbral-operativo.html", anim_shell="on") }}
+
+An address arrives as text, sometimes with abbreviations, repeated numbers or an entrance on a side street. The geocoder proposes a location and the plan uses it to estimate the sequence. If the person preparing the route sees a discrepancy before loading the vehicle, they can correct it or ask the sender for more information. If nobody catches it, the detour appears later, after the courier has spent time looking for the door or must call the recipient.
+
+The chart proposes one hundred addresses included in a dispatch, distinguishing those verified at the correct location before planning from those needing a correction first. The three states are assumptions and do not describe NACEX or Journey. The denominator does not count scans or delivery attempts. An address may receive several scans in one shipment, so the appropriate unit is the unique destination for an eligible delivery.
+
+A real evaluation would retain the submitted text, proposed coordinate, available review level, operator correction and confirmed location on arrival. It would also record whether the courier accepted the sequence or changed it, why, and how much time or distance the search added. Timing matters: a correction available before loading may prevent a detour, while the same correction received after a first attempt may only prepare a second visit.
+
+The main metric would be destinations correctly located before departure per one hundred eligible stops. Separate outcomes would include search minutes, extra kilometres and deliveries completed on the first attempt. The comparator would need similar route density, depot, destination type, opening window and parcel availability. Without that comparison, a high rate of correct addresses does not show that the app improved the route.
+
+The feature would gain support if it reduced on-route corrections and search time without shifting work to more costly manual preparation. It would weaken if the map looked precise while couriers still corrected entrances on the route, or if difficult addresses disappeared from the denominator. The announced geocoding is a capability. The service test begins when a person can find the delivery point and record what happened there.
 
 ## Also in the collection
 

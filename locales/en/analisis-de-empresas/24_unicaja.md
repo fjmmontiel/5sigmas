@@ -2,6 +2,7 @@
 title: "Unicaja. From a NICA enquiry to a resolved banking task"
 description: "What NICA usage tells us and how to measure the cost of resolving a banking task with the assistant."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Unicaja. From a NICA enquiry to a resolved banking task"
 video_date: 2026-12-21
@@ -101,6 +102,18 @@ Some customers cannot use biometrics or have yet to link their device. The Unica
 Another limit arises when the answer is correct and the operation subsequently fails. The cause may be unavailability, insufficient permission or a discrepancy in the data. If the customer asks again, the second contact deserves to be recorded alongside the first. The quality of the explanation can be evaluated separately from system availability and compliance with banking rules. The team can then see which part of the process to correct.
 
 Seven days of follow-up would detect relatively prompt repeat contacts, although some tasks take longer. For batch payments or pending signatures, the window would need to reflect the actual timetable of the operation. It would also be useful to observe whether the relationship manager receives enough context and whether the customer must repeat the enquiry. Early escalation of a complex case can improve service. Penalising every human intervention would encourage the prolonging of conversations that require authorisation or professional judgement.
+
+## The second contact about the same request
+
+Unicaja reported more than 33,000 monthly NICA sessions and over a hundred possible banking operations. [The announcement on awards and rollout](https://www.unicajabanco.com/content/unicajacorporacion/es/es/home-corporacion/sala-de-comunicacion/buscador-noticias/2026/11/tres-premios-internacionales-por-la-transformacion-digital--nica) does not say how many tasks were resolved or how many people had to ask again. A repeat contact about the same task can reveal that the conversation did not close the case.
+
+{{ include_html("snippets/analisis-de-empresas/unicaja/umbral-operativo.html", anim_shell="on") }}
+
+A customer asks how to download a statement and later needs to correct a transaction detail. The first question may end with a useful answer. The second may require authentication, permissions or human confirmation. Counting both as two active sessions does not show whether the person completed a task or had to return to the channel. The bank’s announcement also does not attribute aggregate changes in Business Banking activity to NICA. The boundary is clear: it gives a usage figure, not a task-level resolution or savings rate.
+
+The proposed measure is the share of tasks with a new contact about the same issue within seven days. The denominator would be all tasks started with NICA, classified by operation and risk. The comparator would be a similar cohort using the usual channel, with equivalent hours, authentication and complexity. A linked record would capture session, task, answer, referral, confirmed transaction and repeat contact. A system can increase referrals and still improve service if risky enquiries reach a person with enough context. The bank should therefore report escalations, abandonment and repeat contacts alongside the rate.
+
+The chart models repeat contacts per hundred hypothetical tasks. Fewer repeats could mean more complete answers, although it could also mean the customer gave up. An increase after assistance would suggest that the conversation did not remove the problem or caused confusion. A rollout decision should combine repeat contacts with correctly completed tasks and total time per case. If repeats fall and an independent review confirms quality, the usefulness case gains support. If contacts fall because more customers abandon, the isolated measure would lead to the wrong conclusion.
 
 ## Rosetta works on internal knowledge
 

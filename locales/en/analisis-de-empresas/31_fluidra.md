@@ -2,6 +2,7 @@
 title: "Fluidra: when the pool alerts the lifeguard"
 description: "What the use of Lynxight at a swimming pool demonstrates and what remains to be measured about its contribution to Fluidra’s business."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Fluidra: when the pool alerts the lifeguard"
 video_date: 2026-12-21
@@ -109,6 +110,22 @@ Occupancy-based planning would have its own test. Hours of use by area, schedule
 The economic hypothesis would weaken if the system added review work without additional useful decisions or if planning changes failed to outweigh their costs. It could be supported if observed improvements against a comparable baseline justified installation, licensing, training and support. A favourable result at one centre does not guarantee the same balance at another. Intensity of use, existing tools and integration costs can change the calculation.
 
 For Fluidra, the test ends in its own records. It would require distribution or service revenue actually recognised, commercial and support costs, or enough information about the stake to assess its return. Mildenhall provides a case of use before the investment. Newport documents a future contract awarded to the supplier. The December round establishes funding for Lynxight. Together they show activity around a technology connected to the pool business. Its specific contribution to Fluidra’s results still awaits measurement that distinguishes these three stories.
+
+## The alert does not end when the watch vibrates
+
+Fluidra’s [Lynxight page](https://www.fluidra.com/commercial-solutions/technology-and-sustainability/lynxight/) advertises real-time monitoring, prioritised alerts and 95% validated effectiveness. It does not define effectiveness or how long a person takes to respond. At a pool, a signal can support safety only if it reaches someone available and becomes a recorded check or intervention.
+
+{{ include_html("snippets/analisis-de-empresas/fluidra/umbral-operativo.html", anim_shell="on") }}
+
+The operating sequence has several clocks. First, a behaviour begins that the protocol considers relevant. The system then detects it and sends an alert with location and urgency. A lifeguard must acknowledge it, find the spot and decide whether to approach, request support or dismiss the alert after checking. Detection time is not response time. If the assigned person is watching another zone, a quick notification can reach a screen without resolving the immediate need.
+
+The chart illustrates one hundred alerts an independent review would consider valid. In each state it compares those handled before the pool’s defined operating deadline with those receiving no timely response. The threshold should be set before reviewing results based on the type of situation and local protocol. The figures are hypothetical and do not describe Mildenhall or Lynxight’s effectiveness. The comparison shows why a detection rate alone cannot explain the human service that follows.
+
+The record would retain estimated event start, alert time, zone, recipient, acknowledgement, lifeguard arrival and the result of the check. It would also include duplicate alerts, dismissals, staff handovers and requests for support. If an alert is later confirmed false, it may still have consumed attention. If a relevant event produced no alert, independent observation must find it rather than let it disappear from the denominator. Incident severity and pool attendance help interpret each case.
+
+To compare shifts, the operator would measure timely responses per one hundred valid alerts and minutes from signal to arrival. Results should be separated by zone, attendance, staffing and post changes. The comparator would be usual supervision during equivalent sessions, with staff and duties preserved. The share of alerts handled on time must not be confused with incidents prevented, which require confirmation of what happened and whether the intervention changed the outcome.
+
+The thesis would gain support if valid alerts arrive earlier, receive a timely response and do not increase false interruptions or leave zones without coverage. It would weaken if the advertised benefit does not appear in more timely human responses or depends on staffing above the planned level. The commercial 95% needs a definition and protocol before it can be interpreted. The decisive test ends with the observed action by the water, not the notification sent.
 
 ## Also in the collection
 

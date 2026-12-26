@@ -2,6 +2,7 @@
 title: "ACCIONA Energía · How much wind power can an existing line take?"
 description: "What separates a trial without intervention, commissioning and electricity delivered to the Chilean grid."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "ACCIONA Energía · How much wind power can an existing line take?"
 video_date: 2026-12-21
@@ -47,6 +48,18 @@ The March 2026 records place Tolpan Sur and San Gabriel in the first stage of te
 In August, the company attributed validation through simulations to the University of Santiago de Chile and the Coordinador. It also noted the participation of transmission operators and other generators, including Enel Green Power and WPD. The Coordinador announced approval of implementation and commissioning following assessments and tests. Operating a shared corridor requires coordination of responsibilities among generators, installation operators and the system coordinator. [ACCIONA Energía, ACT announcement][A1] · [Coordinador, commissioning communication][A13]
 
 {{ include_html("snippets/analisis-de-empresas/acciona-energia/ensayo-y-puesta-en-marcha.html", anim_shell="on") }}
+
+## Safety has to hold in every contingency
+
+ACCIONA Energía announced that the ACT had entered service on two 220 kV transmission sections and said it increases transmission capacity by 60%. [The system account](https://www.acciona.cl/actualidad/noticias/acciona-energia-ia-transmision-electrica) says it was validated through simulations with the University of Santiago and the National Electric Coordinator. It does not publish how many scenarios were tested or what share kept operation within safe limits.
+
+{{ include_html("snippets/analisis-de-empresas/acciona-energia/umbral-operativo.html", anim_shell="on") }}
+
+The control room must decide how to respond when temperature, wind generation or line availability changes. ACT monitors conditions and calculates actions in advance to prevent overloads. Simulation approval shows that contingencies were tested, but it is not an operating series with real wind, sensor failures and simultaneous constraints. In a critical situation, an action that permits more transmission is useful only if it preserves safety limits and gives the operator a clear route to intervene.
+
+An evaluation should list contingencies, severity, inputs, calculated action, thermal limit and operator decision. The denominator would be all predefined test scenarios, separated into single and combined contingencies. The primary rate would be cases within the limit divided by scenarios tested, comparing the prior system with ACT under identical conditions. The record should also include overrides, late alarms and cases with insufficient data. The announcement mentions validation but does not provide these rows or make the result reproducible.
+
+The chart is a hypothetical safety check across one hundred contingency scenarios. Its starting point and ACT outcomes are teaching assumptions, not the announced test results. One additional case can matter if failures do not rise, but an aggregate gain could hide a rare, high-impact contingency. If ACT improves average transfer while a critical case exceeds limits, the decision should prioritise that case and retain safeguards. Results by contingency class, human intervention, availability and electricity actually delivered would change the thesis. Those data would distinguish design validation from an operating benefit.
 
 ## Where artificial intelligence comes in
 

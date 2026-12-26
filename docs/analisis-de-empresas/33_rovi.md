@@ -2,6 +2,7 @@
 title: "ROVI: de digitalizar contratos a autorizar el uso de IA"
 description: "Qué acredita ROVI sobre su gestión contractual y el acceso a IA, y cómo medir el valor económico de una revisión asistida."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "ROVI: de digitalizar contratos a autorizar el uso de IA"
 video_date: 2026-12-21
@@ -80,6 +81,20 @@ Hay un antecedente útil para entender cómo se organiza la formación. En su in
 El artículo 4 del Reglamento europeo de IA aborda la alfabetización de las personas que operan o utilizan sistemas por cuenta de proveedores y responsables del despliegue, teniendo en cuenta el contexto. La formación descrita por ROVI puede leerse como una actuación relacionada con ese objetivo. La asistencia a un curso y la firma de normas no constituyen por sí solas una certificación de cumplimiento integral. Para evaluar el gobierno de una aplicación concreta seguirían siendo relevantes su alcance, responsables, controles y evidencias de funcionamiento. [Reglamento europeo de IA, artículo 4][R5]
 
 En el primer trimestre de 2026, el INE situó en el 33,6 % la proporción de empresas españolas de diez o más empleados que utilizaban IA. Es una referencia de adopción empresarial. Su denominador son empresas, mientras que la declaración de ROVI delimita empleados con correo corporativo. Ninguna de las dos cifras mide contratos revisados con asistencia. [INE, nuevos usos TIC en las empresas 2026][R6]
+
+## Quién obtiene acceso después de la formación
+
+ROVI informó en su memoria de sostenibilidad de 2025 que todos los empleados con correo corporativo recibieron formación sobre riesgos y buenas prácticas de IA y firmaron normas de uso. La empresa describe después acceso controlado a una solución generalista y revisión multidisciplinar para casos específicos. [El informe de ROVI presenta la secuencia de formación, acceso y solicitud de IA](https://rovi.es/sites/default/files/estado_de_informacion_no_financiera_consolidado_e_informacion_sobre_sostenibilidad_2025.pdf#page=162).
+
+{{ include_html("snippets/analisis-de-empresas/rovi/umbral-operativo.html", anim_shell="on") }}
+
+La formación universal declarada cierra una brecha de acceso básico, pero no demuestra que cada persona sepa evaluar una respuesta en su trabajo. Un empleado puede conocer las normas y aun así no detectar una referencia inventada, una versión contractual antigua o un dato de paciente que no debería pegar en una herramienta. El efecto depende de la tarea, de la protección de la información y de quién revisa el resultado antes de usarlo.
+
+El gráfico convierte la secuencia en una comprobación hipotética de acceso. En una cohorte de cien empleados elegibles, si todos completan formación y reglas, podrían recibir acceso los cien. Si solo ochenta completan esas etapas, el control deja acceder a ochenta y mantiene bloqueados a veinte. Si solo sesenta terminan, el acceso queda en sesenta. Son ejemplos para visualizar el gate, no recuentos de ROVI. La memoria afirma que la empresa formó a todos los empleados con correo corporativo, pero no publica el tamaño de ese grupo ni un resultado de evaluación.
+
+La solicitud de una IA específica exige otra decisión. Según ROVI, cada caso de negocio debe pasar por un comité que considera negocio, ciberseguridad, propiedad intelectual y cumplimiento del Reglamento europeo de IA. Esa revisión puede frenar un uso innecesario o exigir controles. También necesita identificar al responsable operativo, los documentos permitidos, el tipo de error tolerable y el paso humano que valida el resultado. Una aprobación de acceso general no sustituye esa evaluación por caso.
+
+Para medir adopción responsable, conviene seguir personas elegibles, formación completada, firmas de reglas y accesos concedidos, sin mezclar esos denominadores. Después se necesita observar interacciones cualificadas, solicitudes de casos específicos, incidencias y tiempo de revisión por tarea. La empresa menciona algunos indicadores de demanda y calidad de interacciones, pero no comunica resultados ni cuantías asociadas porque considera esos importes no materiales. Si el uso formado reduce trabajo sin elevar incidentes ni revisión, aparecería evidencia de capacidad útil. Si solo crece el acceso, la conclusión se limita a despliegue y gobernanza.
 
 ## El coste de revisar una propuesta
 

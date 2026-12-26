@@ -2,6 +2,7 @@
 title: "Grifols. Qué ahorra la IA cuando controla la climatización de una planta"
 description: "Qué consumo de climatización se midió en Parets y qué queda por comprobar tras la extensión a Clayton."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "Grifols. Qué ahorra la IA cuando controla la climatización de una planta"
 video_date: 2026-12-21
@@ -97,6 +98,22 @@ También sería útil disponer de una comparación con la gestión convencional 
 El nivel de servicio debe mantenerse visible. Un edificio puede consumir menos porque se han reducido las horas de climatización o porque se toleran condiciones ambientales distintas. Para interpretar el ahorro habría que comprobar que se respetaron los requisitos aplicables al uso de los espacios. Los registros de incidencias, revisiones y cambios manuales ayudarían a explicar periodos en que el sistema no estuvo activo. Las fuentes consultadas no detallan los límites operativos ni los procedimientos de retorno a control manual de cada instalación.
 
 El mantenimiento añade una dimensión temporal. Una reducción observada poco después de la implantación puede cambiar si los equipos se degradan o si se modifica el patrón de uso. El coste de mantener sensores y sistemas de gestión forma parte de la cuenta. Si se afirma que el mantenimiento predictivo evita averías, harían falta registros de avisos, revisiones e incidencias confirmadas para evaluar ese resultado por separado. El informe de 2025 presenta esa capacidad como una expectativa de desarrollo.
+
+## El ahorro no debe salir del rango operativo
+
+Grifols fija una [meta de eficiencia por unidad de producción](https://www.grifols.com/en/the-environment) del 15 % para 2030 y menciona la IA como apoyo para automatizar y controlar la climatización. Esa meta corporativa tiene otro perímetro que el resultado comunicado para las salas de Parets. En una planta productiva, la energía debe leerse junto con las condiciones que el propio centro necesita mantener durante el proceso.
+
+{{ include_html("snippets/analisis-de-empresas/grifols/umbral-operativo.html", anim_shell="on") }}
+
+La decisión del equipo de instalaciones no termina al bajar el consumo del contador. Si el control reduce frío o calefacción mientras las salas siguen dentro de los límites operativos aprobados, el cambio puede representar eficiencia. Si ese ahorro coincide con horas fuera del intervalo requerido, la cuenta energética por sí sola daría una señal incompleta. El fabricante del producto, los responsables de calidad y mantenimiento necesitan poder reconstruir qué variable cambió, qué actuó el sistema y quién aceptó o corrigió la condición.
+
+La gráfica no representa datos de Grifols. Usa mil horas hipotéticas de operación y reparte cada estado entre horas dentro del intervalo establecido por el centro y horas fuera de él. El intervalo no se inventa aquí porque el informe público no especifica valores de temperatura, humedad o tolerancia. El cambio entre estados enseña cómo una misma instalación puede mantener casi todas las horas dentro del objetivo o acumular más excursiones, con independencia del porcentaje de ahorro eléctrico que se publique.
+
+En una evaluación real, el registro combinaría consumo del sistema HVAC, temperatura y humedad, horas de operación, producción y cambios de configuración. También conservaría alarmas del sistema, intervenciones manuales y periodos en que sensores o contadores dejaron de registrar. Si cambia la producción, la métrica energética se normaliza por una unidad de salida comparable. Si cambia el clima, se ajusta la demanda térmica. Ninguno de esos ajustes sustituye el control de las condiciones del edificio.
+
+El denominador debería incluir todas las horas productivas planificadas, no solo aquellas con telemetría completa o funcionamiento estable. Una auditoría revisaría muestras de alarmas junto con los datos del sistema de gestión del edificio y las bitácoras de operación. La comparación sería la misma sala, con el método anterior y con el control asistido, durante periodos estacionales comparables. Los cambios en equipos, turnos y ocupación quedarían anotados para no asignar su efecto al modelo.
+
+La tesis se fortalecería si baja la energía por unidad producida y la proporción de horas dentro de los límites se mantiene, con menos intervenciones o un coste total menor. Perdería fuerza si aparecen excursiones, más ajustes manuales o un ahorro que desaparece al corregir producción y clima. El objetivo de 2030 expresa una dirección corporativa. La decisión de replicar una configuración en Clayton exige medirla en su propia sala y bajo sus propias condiciones.
 
 ## Una cuenta del edificio
 

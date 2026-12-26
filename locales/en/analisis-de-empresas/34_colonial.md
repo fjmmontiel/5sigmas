@@ -2,6 +2,7 @@
 title: "Colonial SFL · Measuring savings from fan motor upgrades"
 description: "Motor replacement, controls and evidence of savings in two office buildings."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Colonial SFL · Measuring savings from fan motor upgrades"
 video_date: 2026-12-21
@@ -97,6 +98,20 @@ Suppose, hypothetically, that during equivalent periods the old equipment uses 1
 {{ include_html("snippets/analisis-de-empresas/colonial-sfl/consumo.html", anim_shell="on") }}
 
 The outcome would be favourable only if service is maintained. If predictive mode supplies less air than required or increases minutes outside comfort limits, lower electricity use does not demonstrate an acceptable improvement. If the 500 kWh difference disappears after adjustment for weather and occupancy, the hypothesis of additional savings would remain unsupported. A short sample may also leave too much uncertainty for a decision. In that case I would extend observation before expanding the control.
+
+## Energy use per hour of building operation
+
+Colonial reported average energy savings of 36% after replacing motors in the air-handling units at Diagonal 682 and Miguel Ángel 11. The figure belongs to those buildings and to the installed solution as a whole. [Colonial’s announcement identifies both buildings and the reported average saving](https://www.colonial-sfl.com/blog/colonial-alcanza-un-nuevo-nivel-de-eficiencia-energetica-de-la-mano-de-future-motors).
+
+{{ include_html("snippets/analisis-de-empresas/colonial/umbral-operativo.html", anim_shell="on") }}
+
+The percentage can change when building load changes. A motor consumes less when it runs fewer hours or serves a less occupied area. Attributing a difference to the installed solution requires comparing periods with equivalent service, not just adding up bills before and after. Temperature, humidity and indoor-air quality requirements must also be maintained. Using less energy by sacrificing comfort would not show an efficiency improvement.
+
+The chart uses a teaching normalisation per thousand operating hours. It assumes the conventional motor consumes 10,000 kWh on that common basis. Three assumed consumption levels for the installed motor are compared: 6,400, 7,500 and 9,000 kWh. They imply reductions of 36%, 25% and 10%. Only the first matches Colonial’s reported average. The other two show how the decision could change if savings erode with schedules, filters, load or control tuning. These are not readings from the two buildings.
+
+A test should record each motor’s kWh and operating hours, alongside cooling demand, occupancy and outdoor conditions. A before-and-after comparison would need to normalise those variables and keep only intervals with complete data. If possible, the same equipment should alternate conventional and predictive control under identical comfort rules. That would help separate a motor improvement from the incremental contribution of software.
+
+The economic calculation needs verified savings multiplied by the marginal electricity price, less integration, maintenance, sensors and review. An average reduction is not automatically cash for Colonial. In some contracts the tenant pays for energy directly, or costs are passed through in another way. If normalised savings hold across seasons and cover costs borne by the owner, the investment gains support. If savings fall once hours and load are matched, the 36% figure is not enough to justify expansion or attribute the outcome to AI.
 
 ## Checking whether the result holds
 

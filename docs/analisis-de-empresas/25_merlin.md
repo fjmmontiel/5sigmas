@@ -2,6 +2,7 @@
 title: "MERLIN Properties: qué convierte la potencia reservada en renta"
 description: "Cómo la potencia disponible en centros de datos se convierte en renta y qué mide la IA aplicada a edificios."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: es
 seo_title: "MERLIN Properties: qué convierte la potencia reservada en renta"
 video_date: 2026-12-21
@@ -53,6 +54,18 @@ El propietario obtiene renta por poner a disposición del cliente el espacio y l
 Barcelona permite ver las diferencias. La memoria de MERLIN de 2024 recoge un contrato de 15 MW IT con un operador de IA en Zona Franca. Se entregaron 9 MW completamente equipados en el cuarto trimestre de 2024 y se preveía entregar los 6 MW restantes en el primero de 2025. En mayo de 2025 CoreWeave anunció la inauguración del centro en colaboración con MERLIN Edged. Describió un emplazamiento de 15 MW destinado a entrenamiento e inferencia y anunció una configuración de 10.224 GPU NVIDIA H200. [MERLIN, memoria 2024, p. 63][M2] · [CoreWeave, inauguración del centro, mayo de 2025][M3]
 
 La comunicación del cliente confirma el propósito de la instalación y la colaboración. La cifra de GPU describe la configuración anunciada. El comunicado no publica horas de uso ni ingresos de cómputo. Tampoco ofrece una lectura operativa de la eficiencia energética del centro. CoreWeave indica una relación de diseño de 1,15 entre la energía total y la energía utilizada por equipos IT. Para saber cómo se comporta el edificio a distintas cargas harían falta lecturas reales durante periodos comparables. [CoreWeave, características del centro][M3]
+
+## Cuántas GPU trabajan a la vez en Barcelona
+
+CoreWeave anunció 10.224 GPU NVIDIA H200 en su centro de Barcelona de 15 MW, operado en colaboración con MERLIN Edged. [El comunicado de inauguración](https://investors.coreweave.com/news/news-details/2025/The-Mayor-of-Barcelona-Jaume-Collboni-Inaugurates-Data-Center-Hosting-CoreWeaves-Leading-AI-Cloud-Platform-in-Partnership-with-MERLIN-Edged/default.aspx) describe una configuración destinada a entrenamiento e inferencia. No publica horas de uso, demanda atendida ni ingresos de cómputo. La renta inmobiliaria y la actividad del operador pertenecen a cuentas distintas.
+
+{{ include_html("snippets/analisis-de-empresas/merlin/umbral-operativo.html", anim_shell="on") }}
+
+El propietario puede cobrar por poner a disposición espacio y capacidad contratados. El operador necesita asignar máquinas a clientes, mantenerlas disponibles y vender horas de cálculo. Una sala llena de GPU no demuestra que estén ocupadas, y un lote de máquinas activo durante una ventana corta no equivale a utilización sostenida. El anuncio identifica escala de hardware. La decisión económica para CoreWeave es cuánta capacidad puede vender con una disponibilidad que cumpla lo prometido. Para MERLIN, la pregunta es distinta y se refiere al cumplimiento de la entrega y al cobro del contrato.
+
+Una evaluación debería registrar GPU instaladas y aceptadas, horas disponibles, horas asignadas a trabajo de cliente y tiempo fuera de servicio. El denominador de utilización sería horas-GPU efectivamente disponibles durante el periodo, separadas por modelo y tipo de carga. El comparador podría ser otra cohorte de racks o meses con condiciones de servicio semejantes. Para no confundir actividad con facturación, los registros de cómputo tendrían que conciliarse con horas facturadas, créditos concedidos, consumo eléctrico y compromisos de disponibilidad. Una cifra agregada de máquinas no permite derivar estos resultados.
+
+El gráfico convierte tres hipótesis de utilización en número de GPU activas de las 10.224 anunciadas. No indica que el centro funcionara a esos niveles. Una diferencia grande entre capacidad anunciada y activa podría reflejar demanda, mantenimiento o pruebas. Si las horas vendidas crecen pero aumentan interrupciones o créditos al cliente, la cuenta neta puede deteriorarse. La tesis de valor ganaría apoyo con actividad sostenida, ingresos conciliados y servicio disponible. Para afirmar eficiencia energética harían falta energía IT y total medidas en ventanas comparables, no solo el PUE de diseño publicado.
 
 ## De instalar equipos a cobrar rentas
 

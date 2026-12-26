@@ -2,6 +2,7 @@
 title: "Sacyr: from sewer footage to an intervention decision"
 description: "What separates camera coverage, damage coding and a usable work report."
 date: 2026-12-03
+date_modified: '2026-12-26'
 lang: en
 seo_title: "Sacyr: from sewer footage to an intervention decision"
 video_date: 2026-12-21
@@ -57,6 +58,20 @@ The result documents a specific campaign. The 4,895 metres refer to the inspecte
 The distinction matters for understanding where value arises. If images of a section were previously unavailable, capturing them makes it possible to investigate an unknown area. That benefit can exist even if a person reviews all the footage. If a tool later proposes damage codes, its contribution is measured on the available images. Improved coverage and reduced review time require different comparisons.
 
 The VIDIA publication does not link the system to the Vitoria campaign. We do not know whether those 4,895 metres were later processed with the platform. The campaign source also gives no counts of confirmed damage, completed repairs or avoided costs. Presenting the metres as AI coverage would combine two jobs with different objectives and dates. Establishing a link would require processing records identifying the videos and results.
+
+## The distance between the alert and the damage on the road
+
+Sacyr describes VIDIA as a workflow from inspection video to classified damage, reports and georeferenced GIS alerts. That position can help locate a fault inside a sewer, but the company does not publish the deviation between the marker and the point confirmed by a field crew. [Sacyr describes VIDIA’s workflow and GIS integration](https://sacyr.com/-/inteligencia-artificial-para-transformar-la-gestion-del-saneamiento).
+
+{{ include_html("snippets/analisis-de-empresas/sacyr/umbral-operativo.html", anim_shell="on") }}
+
+An alert helps planning only if a crew can find the defect when it opens the section. In a sewer, a difference of a few metres can change the joint, access shaft or equipment needed. A point that is correct on the city map may still be insufficient to decide where to stop the robot or start a repair. Useful precision depends on the sewer’s reference system and on how video is converted into distance along the pipe.
+
+The chart proposes a hypothetical measure of error between the GIS marker and the point confirmed during inspection. It compares VIDIA’s first coordinate with the position corrected by a person before work is ordered. In a clear image, the assumed error falls from five to two metres. In low light, it falls from fifteen to three. If the section has branches or the distance signal is lost, the initial marker is thirty metres away and review reduces the error to five. These are not published results or Sacyr measurements.
+
+Human correction should not erase the first result. For each section, retain the frame, chainage or distance reference, proposed class, original position and accepted position. This helps separate a model error from irregular distance measurement or a problem joining video segments. It also reveals when a correct damage classification is attached to the wrong location.
+
+A real test would select already inspected sections and set the tolerance with the maintenance lead in advance. It would compare absolute error in metres and the share of defects within tolerance, split by class, camera and recording condition. It would then record whether the crew finds the defect without a second search and how long it takes from opening the section to a decision. If corrections are small and the crew reaches the point in one intervention, geolocation may reduce search time. If repeated manual reconstruction is still needed, video classification has not removed the operational bottleneck.
 
 ## Coding the same video provides a baseline
 
