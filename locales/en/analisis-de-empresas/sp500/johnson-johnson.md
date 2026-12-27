@@ -5,7 +5,7 @@ description: Prioritize clinical trial sites · Inform inventory and distributio
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -154,6 +154,16 @@ Financial comparison can show cost per decision and decision volume. If the syst
 A continuation review can set criteria before the pilot. For sites, include relevant omissions and time to reviewed decision. For supply, require a minimum service level and total cost by family. If results breach a limit, the owner investigates before expansion. Criteria should remain stable during comparison. When a new obligation changes them, identify the new period and revisit interpretation of earlier series.
 
 Activation criteria can vary by protocol. A site useful for one study may not meet another’s conditions. Retain the definition applied and avoid comparing activation rates without adjusting for complexity. Differences between countries may reflect approval timing and resource availability. The operational indicator should identify which delays were controllable by the selection team. That distinction helps decide whether to improve search, strengthen review or address an external constraint.
+
+## Prioritizing sites without mistaking signal for enrollment
+
+J&J analyzes de-identified data to suggest trial sites that may have patients meeting study criteria. The company reports [2.6 times more enrollment at AI-recommended sites](https://www.jnj.com/our-company/artificial-intelligence-advancing-healthcare-from-new-jersey-to-the-world), but this selected-site metric is not a global enrollment improvement across every study. Its corporate document on [site selection and eligible populations](https://www.jnj.com/innovativemedicine/emea/download/6-ways-johnson-johnson-is-using-ai-to-help-advance-healthcare.pdf#page=3) explains that clinical teams assess whether a site can enroll those patients.
+
+The mechanism shifts part of the search from historical networks toward patient and location data. In its account of [data science and trials](https://www.jnj.com/innovativemedicine/data-science-digital-health/strength-in-numbers-how-data-science-is-unlocking-innovation-and-transforming-the-way-we-prevent-treat-and-cure-disease), J&J describes predictions during the pandemic that helped place trial sites in higher-exposure areas, while its [development and supply organization](https://www.jnj.com/innovativemedicine/discovery-product-development-supply) brings clinical specialists and AI tools together. Its [R&D data strategy](https://www.jnj.com/innovativemedicine/data-science-digital-health/our-vision) emphasizes dataset quality and regulatory-grade platforms.
+
+The [Innovative Health](https://www.jnj.com/innovativemedicine/clinical-trials/innovative-health) page frames analytics as support for identifying recruitment and retention barriers. FDA guidance on [trial participation](https://www.fda.gov/media/190162/download#page=12) recommends considering geography and underrepresented communities, an important limit on optimizing for volume alone. A site with many candidates will not necessarily produce a representative cohort.
+
+The alternative is choosing sites through existing relationships and manual review, with less dependence on incomplete data but possible delay and narrower reach. Value appears if a recommendation changes whom to contact first and the site has real capacity, diversity and staff. J&J does not publish a sample size or controlled comparison for the 2.6x figure here. The prioritization mechanism is documented, general causality and impact in each trial remain bounded.
 
 ## Governance and signals through 2028
 

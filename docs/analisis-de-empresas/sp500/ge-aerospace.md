@@ -4,7 +4,7 @@ seo_title: GE Aerospace · Cómo aplica la IA
 description: Revisar imágenes de álabes con el motor instalado · Anticipar piezas para visitas al taller
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: ge-aerospace-video.mp4
@@ -185,6 +185,16 @@ La sensibilidad a días recuperados es lineal en el ejemplo por construcción. E
 En la prueba de materiales, una reducción de plazo puede provenir de cambios en suministro simultáneos. Conviene registrar disponibilidad de proveedores y diferencias de carga por periodo. Si ambos grupos reciben piezas antes por una mejora general, atribuir todo el cambio al modelo exageraría su efecto. Una comparación escalonada puede ayudar cuando la asignación aleatoria de visitas resulta impracticable.
 
 Los resultados del ejemplo de materiales dependen de que los días recuperados tengan valor para el recurso limitado. Si una visita termina antes pero no entra otro trabajo, el valor de capacidad puede ser bajo. El ensayo debería registrar si se utilizó el espacio liberado o se redujo un coste concreto. El plazo medio por sí solo carece de esa información.
+
+## Separar inspección de previsión de materiales
+
+GE Aerospace aplica IA en dos decisiones distintas del mantenimiento. En inspección, el Blade Inspection Tool ayuda a un técnico entrenado a revisar imágenes de álabes y GE comunica reducción de tiempo de inspección a la mitad. La [carta anual del CEO](https://www.geaerospace.com/sites/default/files/geaerospace_2025ceoletter.pdf#page=9) sitúa además un asistente de materiales que pronostica trabajos de visita LEAP nueve meses antes y reporta reducciones de turnaround de cinco a siete días en Celma y Malasia.
+
+El caso de [Celma](https://www.geaerospace.com/news/articles/celma-accelerates-ai-faster-parts-and-turnaround-time) explica cómo el AI Materials Assistant combina configuración de motor, historial de visitas y datos de operación para anticipar piezas, con equipos de materiales ajustando la herramienta. Es una decisión de pedir partes antes y evitar cuellos de botella, no una orden automática de liberar motores. En la línea de flota, [ProDAPS](https://www.geaerospace.com/news/articles/fleet-support-using-ai-transform-engine-maintenance) usa telemetría y registros para recomendar una ventana de inspección y, según GE, detectó 45% más anomalías con la mitad de falsas alarmas en problemas complejos.
+
+Un caso de [ABM.ai con IndiGo](https://www.geaerospace.com/sites/default/files/2025-ge-aerospace-product-and-technology-update.pdf#page=26) reporta dos horas de revisión frente a uno o dos días, cerca de 80% de precisión y validación humana. La página corporativa de [IA de GE](https://www.geaerospace.com/artificial-intelligence) también insiste en supervisión, integridad de datos y transparencia. Son resultados de aplicaciones y contextos distintos, no una tasa transferible a todos los motores.
+
+La alternativa es programar mantenimiento con intervalos generales y compras reactivas. Los modelos pueden adelantar una señal y mejorar planificación, pero un falso negativo puede retrasar intervención y un pronóstico erróneo deja inventario inmovilizado. La decisión final necesita técnico, historial verificable y procedimientos aprobados. El valor real debe medirse por anomalías confirmadas, motores que permanecen seguros en servicio y días de taller ahorrados, manteniendo cada métrica en su población original.
 
 ## Gobierno y condiciones para ampliar
 

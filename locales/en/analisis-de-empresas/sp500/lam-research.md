@@ -5,7 +5,7 @@ description: Predictive troubleshooting with EI-DA easy · Physical maintenance 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -148,6 +148,16 @@ The economic test should retain unfavourable outcomes. If a tool reduces average
 The hourly rate in the example represents engineering capacity. If released hours are used for other work, that use needs observation to support the valuation. With fixed salaries and no additional demand, fewer minutes may generate no cash. For Dextro, rental and purchase with depreciation produce different cost profiles. Comparing options requires a common horizon and inclusion of idle periods.
 
 An assessment of recovered time needs to check whether the fab could use it. An available hour at the end of a shift may not allow completion of a lot. Compare recovered hours with accepted output and the load schedule. Benefit may appear as lower delay risk or additional capacity, depending on constraints. The distinction determines which value belongs in the economic calculation.
+
+## Catching process drift before a wafer is lost
+
+Lam sells equipment used in tightly controlled manufacturing processes, so an anomaly only matters if it helps correct a chamber before defects or idle time rise. EI-DA deploys predictive control charts, classification models and virtual metrology to monitor processes, according to the [Equipment Intelligence Sensors Award announcement](https://newsroom.lamresearch.com/equipment-intelligence-sensors-award?blog=true). The operating decision is to turn that signal into a testable recipe, maintenance action or stop.
+
+Lam places the next step in a [sensor-driven and automated fab](https://newsroom.lamresearch.com/sensor-driven-intelligence-autonomous-smart-fab?blog=true), where Equipment Intelligence draws signals from on-tool and off-tool systems. Its account of [manufacturing velocity in the AI era](https://newsroom.lamresearch.com/velocity-semiconductor-manufacturing-ai-era) describes thousands of data points per second and says technology centers can accelerate process development by two to two-and-a-half times. That concerns process development, not a guaranteed yield improvement at every fab.
+
+The [VECTOR TEOS 3D advanced-packaging tool](https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2025-09-09-Lam-Research-Introduces-VECTOR-R-TEOS-3D-to-Address-Critical-Advanced-Packaging-Challenges-in-Chipmaking.pdf#page=1) shows why repeatability matters as chiplet stacking raises the risk of wafer bow and film voids. Lam links intelligent monitoring to uniform deposition, but outcomes still depend on materials, wafer geometry and the customer’s recipe.
+
+Lam announced [more than $3 billion for expanded labs](https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2026-08-13-Lam-Research-Announces-Plans-to-Invest-More-than-3B-to-Expand-Global-Lab-Network-Increase-Innovation-Velocity-in-the-AI-Era.pdf#page=1) and expects experimental capacity to rise by over 50%. This is a capacity decision to shorten tests and work alongside customers, not evidence of savings already achieved in a fab. Its [Equipment Intelligence overview](https://newsroom.lamresearch.com/what-is-equipment-intelligence-semi-101?blog=true) separates sensing, analytics and automation from engineering judgment. The new [panel-level packaging center in Salzburg](https://newsroom.lamresearch.com/Lam-Research-Establishes-Panel-Level-Packaging-CoE) adds a customer-validation route. Without repeatable recipes and measures for uptime, variation and wafer yield, more telemetry alone does not prove higher output.
 
 ## Governance and conditions for expansion
 

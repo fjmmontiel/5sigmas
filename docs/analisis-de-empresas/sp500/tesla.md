@@ -4,7 +4,7 @@ seo_title: "Tesla · De asistir al conductor a operar un viaje"
 description: "Qué decisiones toma el conductor con asistencia supervisada y qué requisitos añade operar una flota de vehículos de Tesla."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: tesla-video.mp4
@@ -179,6 +179,14 @@ En la simulación de flota, los 10 USD de contribución por viaje deben cubrir 2
 La decisión de extender una flota puede evaluarse por ciudad y por cohorte de vehículos. Un periodo inicial puede tener baja utilización mientras se ajusta la oferta. Para evitar extrapolaciones conviene observar cómo cambian esperas, coste y demanda durante varios periodos. Si una ciudad alcanza equilibrio solo bajo una demanda que todavía no se ha observado, el resultado sigue siendo una hipótesis que necesita validación.
 
 Una revisión de resultados debería definir qué evidencia llevaría a limitar la expansión. Si la espera cae pero el coste por viaje aumenta por capacidad ociosa, conviene identificar las franjas responsables. Si una tasa de seguridad cambia, deben revisarse exposición y condiciones antes de interpretar el movimiento. Las decisiones requieren responsables capaces de contrastar el dato con el servicio observado.
+
+## Más datos y cómputo, todavía con supervisión
+
+Tesla conecta su apuesta de Robotaxi con kilómetros de flota y capacidad para entrenar redes neuronales. Su [panel FSD de evidencia](https://www.tesla.com/fsd-evidence-dashboard) reporta más de 10.500 millones de kilómetros acumulados con FSD Supervised. La actualización de [Q2 2025](https://ir.tesla.com/_flysystem/s3/sec/000162828025035738/tsla-20250723-gen.pdf#page=10) confirma que Robotaxi comenzó en Austin con safety rider y que Cortex llegó a 67.000 equivalentes H100 tras añadir 16.000 GPU H200. En [Q3 2025](https://ir.tesla.com/_flysystem/s3/sec/000162828025045861/tsla-20251022-gen.pdf#page=10) Tesla informó 81.000 equivalentes H100 y el despliegue de v14 desde octubre. Esos datos miden cómputo e iteración, no autonomía sin conductor.
+
+La secuencia pública muestra planes y cambios de alcance. En [Q1 2025](https://ir.tesla.com/_flysystem/s3/sec/000162828025018851/tsla-20250422-gen.pdf#page=10) la empresa aún describía un piloto previsto para junio, el informe de Q2 documentó el inicio limitado en Austin. El [resumen de Q4 2024](https://ir.tesla.com/_flysystem/s3/sec/000162828025002993/tsla-20250129-gen.pdf#page=5) había reportado más de tres mil millones de millas FSD Supervised y un aumento superior a 400% del cómputo de entrenamiento durante ese año. No deben sumarse cifras de distintos cortes sin respetar fechas y definiciones.
+
+Tesla sigue clasificando FSD Supervised como Nivel 2, con responsabilidad de atención humana. Su [reporte de seguridad](https://www.tesla.com/fsd/safety) compara tasas propias, pero no es una comparación independiente homogénea, y la página comercial de [Robotaxi](https://www.tesla.com/robotaxi) no ofrece una tasa de incidentes ajustada por exposición. La alternativa es expandir región por región y mantener supervisión mientras se verifican rutas y respuesta a incidentes. La escala de datos puede mejorar cobertura de casos, no prueba por sí sola desempeño equivalente en cualquier clima, ciudad o interacción vial.
 
 ## Gobierno y condiciones para ampliar
 

@@ -4,7 +4,7 @@ seo_title: AbbVie · Anticipar trabajo de mantenimiento y detectar errores de mo
 description: Mantenimiento · Dar al equipo información antes de un fallo · Montaje manual · Revisar un paso durante el trabajo
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: abbvie-video.mp4
@@ -187,6 +187,16 @@ La asignación de costes puede cambiar según la decisión sea instalar la herra
 Una decisión de ampliación puede reservar un grupo de estaciones para evaluación posterior. El seguimiento debe identificar las excepciones y el motivo de cualquier suspensión. Si cambia un producto o la línea, el equipo necesita revisar la validez de la referencia. La comparación periódica permite detectar una acumulación de falsas alertas o una caída de cobertura. El propietario conserva una vía de revisión manual aprobada mientras investiga. Es importante registrar el coste de esa vía porque puede convertirse en una parte recurrente del servicio.
 
 Los resultados deben comunicarse a los equipos que toman decisiones de calidad y mantenimiento. Una tabla por estación con denominadores ayuda a localizar diferencias sin clasificar a trabajadores. Los responsables pueden revisar alertas que no generaron acción y defectos descubiertos fuera del sistema. Si la carga cambia con el turno, la planificación de personal necesita ajustarse. La prueba económica ofrece un umbral de revisión. La decisión final requiere también resultados de calidad estables y un procedimiento claro para tratar excepciones.
+
+## Diseñar fábricas digitales con control de calidad
+
+AbbVie está ampliando capacidad manufacturera con infraestructura donde planea integrar datos y automatización. La [ficha de fabricación de Illinois](https://www.abbvie.com/content/dam/corporate/abbvie-com2/pdfs/manufacture/abbvie-illinois-impact-fact-sheet.pdf#page=1) describe nuevas instalaciones que incorporarán IA para apoyar producción de medicamentos, mientras el proyecto de [manufactura en Durham](https://www.abbvie.com/abbvie-north-carolina-manufacturing.html) también plantea tecnologías de laboratorio y fabricación avanzadas. Son inversiones de diseño y capacidad futura, no resultados medidos de calidad o rendimiento.
+
+La compañía distingue estas decisiones de planta de sus usos de IA en I+D. Su [página de convergencia entre IA y datos](https://www.abbvie.com/science/areas-of-innovation/ai-and-data-convergence.html) describe aplicaciones en diseño molecular y revisión automatizada de datos de ensayos y expedientes, su [visión de ciencia e innovación](https://www.abbvie.com/science.html) menciona robótica y herramientas que apoyan manufactura. El mecanismo es reunir datos de proceso y permitir que equipos detecten patrones antes de ajustar equipo o flujo.
+
+En producción farmacéutica, una señal predictiva no libera un lote. La guía FDA sobre [registros y firmas electrónicas](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/part-11-electronic-records-electronic-signatures-scope-and-application) define expectativas para sistemas y auditabilidad, mientras su orientación de [integridad de datos CGMP](https://www.fda.gov/media/119267/download#page=8) exige registros completos, consistentes y atribuibles. Esos controles restringen la automatización y obligan a preservar revisión de calidad.
+
+La alternativa a conectar sistemas es seguir con datos fragmentados y reconciliación manual, que puede demorar la detección de una tendencia. La integración podría hacer más visibles rechazos, paradas y cambios de receta, pero también amplía el costo de validación, permisos y trazabilidad. AbbVie no publica en estas páginas una reducción cuantificada de defectos ni un aumento de rendimiento atribuible a IA. La decisión debe evaluarse por consistencia de proceso, desviaciones confirmadas y tiempo de investigación, no por el número de sistemas conectados.
 
 ## Gobierno y señales hasta 2028
 

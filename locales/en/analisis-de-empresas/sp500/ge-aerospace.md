@@ -5,7 +5,7 @@ description: "How GE Aerospace reviews images of engine blades on the wing and a
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -168,6 +168,16 @@ Sensitivity to days recovered is linear by construction in the example. In pract
 In the materials test, shorter turnaround can come from simultaneous supply changes. Record supplier availability and workload differences by period. If both groups receive parts earlier through a general improvement, attributing the entire change to the model overstates its effect. A phased comparison can help when random assignment of visits is impractical.
 
 The materials example depends on recovered days having value for the constrained resource. If a visit ends earlier but no other work enters, capacity value may be low. The trial should record whether freed space was used or a specific cost fell. Average turnaround alone lacks that information.
+
+## Separating inspection from material forecasting
+
+GE Aerospace applies AI to two different maintenance decisions. For inspection, the Blade Inspection Tool helps a trained technician review blade images, and GE reports halving inspection time. The [CEO’s annual letter](https://www.geaerospace.com/sites/default/files/geaerospace_2025ceoletter.pdf#page=9) also describes a material assistant that forecasts LEAP shop-visit work nine months ahead and reports five-to-seven-day turnaround reductions at Celma and Malaysia.
+
+The [Celma case](https://www.geaerospace.com/news/articles/celma-accelerates-ai-faster-parts-and-turnaround-time) explains how the AI Materials Assistant combines engine configuration, visit history and operating data to forecast parts, with materials teams shaping the tool. The decision is to order earlier and avoid bottlenecks, not to automatically release engines. In fleet support, [ProDAPS](https://www.geaerospace.com/news/articles/fleet-support-using-ai-transform-engine-maintenance) uses telemetry and records to recommend an inspection window and, according to GE, detected 45% more anomalies with half as many false alarms on complex issues.
+
+An [ABM.ai case with IndiGo](https://www.geaerospace.com/sites/default/files/2025-ge-aerospace-product-and-technology-update.pdf#page=26) reports a two-hour review versus one or two days before, roughly 80% accuracy and human validation. GE’s [AI overview](https://www.geaerospace.com/artificial-intelligence) also emphasizes human oversight, data integrity and transparency. These are results from different applications and contexts, not a transferable rate for all engines.
+
+The alternative is to schedule maintenance using broad intervals and buy parts reactively. Models can surface a signal earlier and improve planning, but a false negative can delay intervention while a bad forecast can leave inventory idle. Final decisions still need technicians, traceable history and approved procedures. Value should be measured through confirmed anomalies, engines safely remaining in service and shop days saved, with each metric kept in its original population.
 
 ## Governance and conditions for expansion
 

@@ -5,7 +5,7 @@ description: "How Eli Lilly uses simulation to test manufacturing changes and wh
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -156,6 +156,16 @@ A staged test can begin with de-identified historical submissions and known deci
 A metric review should account for changing demand for work. If the marketplace makes tool creation easier, security may receive more requests. Lower time per first review can coexist with higher total spending. Capacity planning should estimate proposal volume and the share reaching each stage. An exception queue grows when arrivals exceed completed decisions. The budget should include staff resolving exceptions and maintenance of controls, alongside variable model cost.
 
 A continuation decision can set limits before results are observed. They may include serious review errors, maximum resolution time and cost per accepted proposal. If cost targets are met but an access control fails, expansion should stop until the issue is resolved. If quality holds and cost remains high, the team can limit use to higher-volume or more complex submissions. Reviewing these limits requires current data and an owner for exceptions. The criterion protects work quality and trust in the marketplace.
+
+## Preparing capacity before scaling a medicine
+
+Lilly is bringing physical capacity forward to meet expected demand for new medicines. In Houston it announced a $6.5 billion facility to make active pharmaceutical ingredients and expects more than 600 permanent jobs. That [project for Foundayo and other medicines](https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-houston-one-ten-us-manufacturing-sites) is an investment and future capacity, not a demonstrated improvement in operating performance.
+
+The company proposes using digital twins to test configurations before changing a plant. Its account of [virtual models for supply chains and operations](https://www.lilly.com/news/stories/new-supercomputer-could-change-future-medicine) describes a way to compare alternatives and find bottlenecks, but it does not publish batch outcomes produced with that method. In Indiana, Lilly announced another $4.5 billion and a dedicated genetic-medicine facility for clinical and commercial production. The [announcement of new facilities and process designs](https://investor.lilly.com/news-releases/news-release-details/lilly-commits-additional-45-billion-across-indiana-manufacturing) shows the concrete industrial challenge of developing processes for modalities with no established commercial precedent.
+
+AI infrastructure with NVIDIA may support discovery, development and manufacturing. The announcement of [LillyPod, TuneLab and AI applications](https://investor.lilly.com/news-releases/news-release-details/lilly-partners-nvidia-build-industrys-most-powerful-ai) lists digital twins and robotics as possible uses, not as measured factory savings. The [growth strategy outlined at Innovation Day 2026](https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline) links manufacturing expansion to delivering therapies at scale, but does not attribute that capacity to AI either.
+
+The decision is to build capacity and test digital tools in parallel. The risk is that construction, demand and regulatory validation move at different speeds. The alternative is to add conventional lines and learn from operations later. Simulation may prevent some physical configuration trials, but it does not replace process validation, batch quality or input availability. The evidence supports industrial investment and technology plans, not a causal number of extra units produced by AI.
 
 ## Governance and signals through 2028
 

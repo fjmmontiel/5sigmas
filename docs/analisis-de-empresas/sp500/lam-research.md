@@ -4,7 +4,7 @@ seo_title: Lam Research · Diagnóstico de flota y mantenimiento de precisión
 description: Diagnóstico predictivo con EI-DA easy · Intervención física con Dextro
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: lam-research-video.mp4
@@ -165,6 +165,16 @@ La prueba económica debe conservar los resultados desfavorables. Si la herramie
 La tarifa por hora del ejemplo representa capacidad de ingeniería. Si las horas liberadas se utilizan en otro trabajo, ese uso debe observarse para sostener la valoración. Si el salario permanece fijo y no existe demanda adicional, la reducción de minutos puede no generar caja. Para Dextro, un contrato de alquiler y una compra con amortización producen perfiles de coste distintos. Comparar opciones requiere usar un horizonte común y recoger también los periodos sin utilización.
 
 Una evaluación del tiempo recuperado necesita comprobar si la fábrica pudo utilizarlo. Una hora disponible al final de un turno puede no permitir completar un lote. Por ello conviene comparar horas recuperadas con producción aceptada y con el calendario de carga. El beneficio puede aparecer como menor retraso o como capacidad adicional, según las restricciones.
+
+## Medir deriva antes de perder una oblea
+
+Lam vende equipos que trabajan dentro de procesos de fabricación con ventanas estrechas, así que una anomalía solo aporta valor si permite corregir la cámara antes de que aumenten defectos o tiempo improductivo. Su EI-DA despliega gráficos predictivos de control, modelos de clasificación y metrología virtual para vigilar el proceso, según el [reconocimiento de Equipment Intelligence en los Sensors Awards](https://newsroom.lamresearch.com/equipment-intelligence-sensors-award?blog=true). La decisión operativa consiste en convertir ese aviso en una receta comprobable, una intervención de mantenimiento o una parada.
+
+La empresa sitúa el paso siguiente en una [fábrica guiada por sensores y automatización](https://newsroom.lamresearch.com/sensor-driven-intelligence-autonomous-smart-fab?blog=true), con Equipment Intelligence recogiendo señales dentro y fuera de herramienta. En su explicación sobre [velocidad de desarrollo en la era de IA](https://newsroom.lamresearch.com/velocity-semiconductor-manufacturing-ai-era), Lam destaca miles de puntos de datos por segundo y ciclos de experimentación que pueden acelerarse de dos a dos veces y media en centros tecnológicos. Ese dato trata desarrollo de proceso, no una mejora garantizada de rendimiento de cada fab.
+
+El caso de [VECTOR TEOS 3D para empaquetado avanzado](https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2025-09-09-Lam-Research-Introduces-VECTOR-R-TEOS-3D-to-Address-Critical-Advanced-Packaging-Challenges-in-Chipmaking.pdf#page=1) muestra por qué la repetibilidad importa cuando el apilado de chiplets eleva el riesgo de deformación y vacíos. Lam liga la monitorización inteligente a deposición uniforme, pero el resultado sigue dependiendo de materiales, geometría de oblea y receta del cliente.
+
+La compañía anunció [más de 3.000 millones de dólares para ampliar laboratorios](https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2026-08-13-Lam-Research-Announces-Plans-to-Invest-More-than-3B-to-Expand-Global-Lab-Network-Increase-Innovation-Velocity-in-the-AI-Era.pdf#page=1) y espera aumentar la capacidad experimental en más de 50%. Es una decisión de capacidad para acortar pruebas y colaborar junto a clientes, no evidencia de ahorro fabril ya realizado. Su [definición de Equipment Intelligence](https://newsroom.lamresearch.com/what-is-equipment-intelligence-semi-101?blog=true) ayuda a separar sensores, analítica y automatización de la decisión de ingeniería. El nuevo [centro de excelencia de empaquetado en Salzburgo](https://newsroom.lamresearch.com/Lam-Research-Establishes-Panel-Level-Packaging-CoE) añade una vía de validación con clientes. Sin una receta repetible y métricas de disponibilidad, variación y rendimiento de oblea, más telemetría por sí sola no prueba más producción.
 
 ## Gobierno y condiciones para ampliar
 

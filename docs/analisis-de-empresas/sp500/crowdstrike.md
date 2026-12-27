@@ -4,7 +4,7 @@ seo_title: CrowdStrike · Priorizar avisos y revisar cambios internos
 description: Revisar los casos que requieren atención · Revisar cambios en aplicaciones propias
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: crowdstrike-video.mp4
@@ -173,6 +173,16 @@ En el tercer trimestre del ejercicio 2027, cerrado el 31 de octubre de 2026, [Cr
 La presentación financiera no permite calcular cuánto de esas ventas corresponde a Charlotte AI ni cuánto ahorra su uso interno. La distinción importa para el lector que busca conectar una decisión de producto con las cuentas. El ingreso por suscripción puede reflejar la contratación de varios módulos. El tiempo de un analista liberado puede mejorar capacidad sin aparecer como reducción de costes. Ambas vías merecen seguimiento, con métricas y horizontes propios.
 
 La distinción entre suscripciones y servicios profesionales ayuda a interpretar el negocio. Las primeras representan contratos de acceso a la plataforma y los segundos corresponden a otra categoría de ingresos en las cuentas. Ninguna de las dos líneas equivale a una cuenta de resultados de Charlotte AI. Para estimar el efecto comercial de la asistencia harían falta datos de contratación, renovación y costes asociados, con una definición consistente del producto. El crecimiento agregado puede incorporar cambios de precio, ampliaciones de clientes existentes y nuevos contratos.
+
+## Automatizar el triaje con límites visibles
+
+En un SOC la cola de alertas consume tiempo de analistas, pero cerrar falsos positivos deprisa también puede ocultar señales débiles. CrowdStrike lanzó Charlotte AI Detection Triage con autonomía acotada y reporta más de 98% de precisión y más de 40 horas semanales de labor rutinaria evitada en promedio, según su [anuncio de disponibilidad general](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-delivers-next-breakthrough-ai-powered-agentic/). Son resultados del proveedor y no una tasa universal por cliente o categoría de amenaza.
+
+La propuesta se amplió con [AgentWorks para crear y probar agentes dentro de Falcon](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-launches-charlotte-ai-agentworks-ecosystem-building). Su [página de producto](https://www.crowdstrike.com/en-us/platform/charlotte-ai/charlotte-ai-agentworks/) enumera flujos de triaje, phishing, búsqueda de amenazas y respuesta apoyados por datos de plataforma y conectores. El mecanismo convierte conocimiento de playbooks en pasos ejecutables, pero el cliente debe fijar qué acciones pueden ocurrir sin aprobación.
+
+Los anuncios de [investigaciones coordinadas entre dominios](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unveils-next-evolution-agentic-soc/) y [detección de amenazas de agentes internos](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-extends-agentic-soc-detect-and-stop-agent-insider) muestran una dirección hacia investigación más amplia. Parte de las funciones descritas estaba anunciada para fases posteriores, por lo que no debe tratarse como despliegue general ya probado. CrowdStrike también presentó una [fuerza de trabajo de agentes de seguridad](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unleashes-agentic-security-workforce-transform) para automatizar flujos concretos.
+
+La alternativa es dejar que cada analista investigue cada alerta manualmente, con menor riesgo de acción automática pero una cola más lenta. Un agente puede resumir y priorizar primero, y reservar escalado para credenciales privilegiadas o señales ambiguas. El límite relevante es el denominador de precisión, el tipo de alertas y la calidad de datos del cliente. Por eso una reducción de trabajo solo demuestra valor si la revisión conserva trazabilidad, capacidad de reversión y un camino claro hacia una persona.
 
 ## Qué evidencia cambiaría la conclusión
 
