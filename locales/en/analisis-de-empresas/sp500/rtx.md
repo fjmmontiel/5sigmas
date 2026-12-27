@@ -5,7 +5,7 @@ description: "How RTX inspects civil aircraft engines with borescopes and checks
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -176,6 +176,16 @@ Volume sensitivity matters when teams share a system. If another team uses it du
 Opportunity cost changes with a bottleneck. If qualified staff constrain work, recovered minutes may allow more cases. If demand is low, value may be limited to scheduling flexibility. An economic test should state how time is valued and observe whether that use materialises. The capacity rate in the examples is an assumption for sensitivity analysis.
 
 In both examples, minutes and assumed rates establish a threshold. Results depend on quality being maintained and time having economic use. If the tool requires extra review, net time falls. Record that work before calculating the balance. Where initial investment is material, a multi-year assessment needs the outlay and recovery schedule.
+
+## Planning parts and inspecting engines with connected data
+
+RTX connects predictive analysis with physical maintenance work, although its examples support different decisions. Pratt & Whitney uses robotics at its Singapore MRO facility to assemble high-pressure compressor rotors, with 100% first-pass yield and 50% less assembly time according to the [Q1 2026 earnings transcript](https://investors.rtx.com/static-files/68431072-f008-489d-be7b-d69349615f0c#page=4). Separately, integrating [AI borescope software](https://investors.rtx.com/static-files/d1c5792f-6046-4c19-bbd8-5635b5bdfb1a#page=4) is intended to speed video review and assist inspectors. These mechanisms should not be presented as one precision metric.
+
+For aircraft components, Collins offers [FlightSense with Ascentia analytics](https://www.rtx.com/collinsaerospace/what-we-do/industries/commercial-aviation/service-solutions/flightsense) to turn data into maintenance actions. Its page reports 30% fewer potential delays or cancellations for monitored Boeing 787 components. That figure belongs to those components and that fleet, not every engine. Pratt & Whitney’s [FAST solution](https://www.rtx.com/prattwhitney/services/pwc-engine-services/digital-engine-health-management/fast-solution) processes hundreds of parameters and delivers intelligence within minutes after shutdown to guide condition-based maintenance.
+
+RTX’s Industry 4.0 leader explains how [centralized analytics can anticipate factory constraints](https://www.rtx.com/who-we-are/we-are-rtx/rtx-big-questions/how-can-ai-accelerate-operations-at-rtx). At Holt, the [robotic-scanning and andon case](https://www.rtx.com/news/2026/08/24/a-production-boost-powered-by-hard-data) links dimensional inspection to the ability to call for help from the production line. The business decision is to coordinate parts, people and capacity before a fault becomes a delay.
+
+Stockpiling spares can reduce waiting but ties up inventory, waiting for a fault avoids that cost until an aircraft is out of service. Models may improve the timing window, although forecasts do not replace inspectors or certified maintenance constraints. RTX needs to measure availability, confirmed defects, repair time and impact by component type to distinguish a local result from a platform promise.
 
 ## Governance and conditions for expansion
 

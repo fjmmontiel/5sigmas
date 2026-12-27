@@ -5,7 +5,7 @@ description: Reviewing cases that need attention · Reviewing changes to its own
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -156,6 +156,16 @@ In the third quarter of fiscal 2027, ended 31 October 2026, [CrowdStrike reporte
 The financial presentation does not establish how much of those sales relates to Charlotte AI or how much internal use saves. The distinction matters to readers seeking to connect a product decision to the accounts. Subscription revenue may reflect the purchase of several modules. Analyst time released may increase capacity without appearing as a cost reduction. Both routes merit tracking with their own measures and time horizons.
 
 The distinction between subscriptions and professional services helps interpret the business. The former represent contracts for access to the platform and the latter are a separate revenue category in the accounts. Neither line is an income statement for Charlotte AI. Estimating the commercial effect of assistance would require data on purchases, renewals and associated costs, with a consistent product definition. Aggregate growth can include price changes, expansion by existing customers and new contracts.
+
+## Automating triage with visible boundaries
+
+A SOC alert queue consumes analyst time, but closing false positives quickly can also hide weak signals. CrowdStrike launched Charlotte AI Detection Triage with bounded autonomy and reports accuracy above 98% plus an average of more than 40 hours of routine work avoided each week in its [general-availability announcement](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-delivers-next-breakthrough-ai-powered-agentic/). These are vendor results, not a universal rate for every customer or threat category.
+
+The offer expanded with [AgentWorks for building and testing agents in Falcon](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-launches-charlotte-ai-agentworks-ecosystem-building). Its [product page](https://www.crowdstrike.com/en-us/platform/charlotte-ai/charlotte-ai-agentworks/) lists triage, phishing, threat hunting and response workflows supported by platform data and connectors. The mechanism turns playbook knowledge into executable steps, but customers must define which actions can run without approval.
+
+Announcements of [coordinated cross-domain investigations](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unveils-next-evolution-agentic-soc/) and [detection of agent insider threats](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-extends-agentic-soc-detect-and-stop-agent-insider) show a direction toward broader investigations. Some functions were announced for later phases, so they should not be treated as generally deployed and proven. CrowdStrike also introduced an [agentic security workforce](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unleashes-agentic-security-workforce-transform) for automating specific workflows.
+
+The alternative is to have each analyst investigate every alert manually, reducing automated-action risk while leaving the queue slower. An agent can summarize and prioritize first, escalating privileged credentials or ambiguous signals. The key limit is the accuracy denominator, alert type and customer data quality. A claimed labor reduction shows value only when review remains traceable, reversible and able to reach a human.
 
 ## What evidence would change the conclusion
 

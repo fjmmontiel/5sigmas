@@ -4,7 +4,7 @@ seo_title: RTX · Cómo aplica la IA
 description: Revisar un motor civil con boroscopio · Comprobar kits para el cambio de motor
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: rtx-video.mp4
@@ -193,6 +193,16 @@ La sensibilidad a volumen importa cuando se comparte un sistema entre equipos. S
 El coste de oportunidad cambia cuando hay un cuello de botella. Si el personal cualificado limita el trabajo, recuperar minutos puede permitir atender más casos. Si la demanda es baja, el valor puede quedar en flexibilidad de programación. Una prueba económica debe declarar qué uso da al tiempo y observar si ese uso se materializa. La tarifa de capacidad de los ejemplos es un supuesto para examinar sensibilidad.
 
 En ambos ejemplos, los minutos y las tarifas supuestas permiten calcular un umbral. El resultado depende de que la calidad se mantenga y de que el tiempo tenga uso económico. Si la herramienta exige revisión adicional, el tiempo neto disminuye. Conviene registrar ese trabajo antes de calcular el saldo. Si la inversión inicial es importante, una evaluación de varios años necesita incorporar su desembolso y calendario de recuperación.
+
+## Planificar piezas y revisar motores con datos conectados
+
+RTX conecta análisis predictivo con trabajo físico de mantenimiento, aunque los casos sirven a decisiones distintas. Pratt & Whitney usa robots en su planta MRO de Singapur para ensamblar rotores de compresor de alta presión, con 100% de first-pass yield y 50% menos tiempo de ensamblaje según la [transcripción de resultados Q1 2026](https://investors.rtx.com/static-files/68431072-f008-489d-be7b-d69349615f0c#page=4). En paralelo, la integración de [software de borescope con IA](https://investors.rtx.com/static-files/d1c5792f-6046-4c19-bbd8-5635b5bdfb1a#page=4) busca acelerar la lectura de video y apoyar al inspector. No conviene presentar ambos mecanismos como una misma métrica de precisión.
+
+En componentes de aeronave, Collins ofrece [FlightSense con análisis Ascentia](https://www.rtx.com/collinsaerospace/what-we-do/industries/commercial-aviation/service-solutions/flightsense) para traducir datos en acciones de mantenimiento, su página reporta 30% menos demoras o cancelaciones potenciales en componentes monitorizados de Boeing 787. Esa cifra corresponde a esa flota y componentes, no a cualquier motor. La plataforma [FAST de Pratt & Whitney](https://www.rtx.com/prattwhitney/services/pwc-engine-services/digital-engine-health-management/fast-solution) procesa cientos de parámetros y entrega inteligencia pocos minutos después del apagado para orientar mantenimiento según condición.
+
+El responsable de Industry 4.0 de RTX explica que [analítica centralizada ayuda a anticipar restricciones de fábrica](https://www.rtx.com/who-we-are/we-are-rtx/rtx-big-questions/how-can-ai-accelerate-operations-at-rtx). En Holt, el [caso de escaneo robótico y tableros andon](https://www.rtx.com/news/2026/08/24/a-production-boost-powered-by-hard-data) conecta inspección dimensional con la capacidad de pedir apoyo desde la línea. La decisión empresarial es coordinar piezas, personas y capacidad antes de que una falla se convierta en retraso.
+
+La alternativa de acumular repuestos reduce esperas, pero inmoviliza inventario, esperar a la avería evita ese costo hasta que el avión quede fuera de servicio. Los modelos pueden mejorar esa ventana, aunque pronósticos no sustituyen al inspector ni a las restricciones certificadas de mantenimiento. RTX debe medir disponibilidad, defectos confirmados, tiempo de reparación e impacto por tipo de componente para separar un resultado localizado de una promesa de plataforma.
 
 ## Gobierno y condiciones para ampliar
 

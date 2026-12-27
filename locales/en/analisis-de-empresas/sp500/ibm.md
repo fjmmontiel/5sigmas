@@ -5,7 +5,7 @@ description: Handle employee questions and requests · Prepare and approve journ
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -160,6 +160,16 @@ Both initiatives have a measurable alternative. In HR, an up-to-date portal with
 A rules-based pilot and an assisted one may produce different results for reasons unrelated to technology. If teams work in different regions, calendars and policies can explain part of the difference. A stronger comparison uses similar request groups and retains the information available at decision time. When staff are shared, learning may carry across groups. The pilot report should record those conditions and show which conclusions survive comparison by type of work. A small, well-defined test can offer more information than a broad average without context.
 
 An owner seeking to track the budget effect can prepare a monthly reconciliation. Start with the former process costs at current volume and add the operating expenditure of the new workflow. Then identify overtime avoided and the cost of corrections. Explain volume differences separately. If the result depends on an internal rate that does not represent avoidable expenditure, present the amount as released capacity. The reconciliation lets Finance test the benefit without mixing it with the commercial value of selling the technology to third parties.
+
+## Containing requests while keeping a human path
+
+IBM turned internal HR support into a conversational channel connected to tasks, rather than only a policy search tool. The company reported that AskHR handled 11.5 million interactions in 2024, contained 94% of inquiries and let managers complete transactions 75% faster in its [HR transformation account](https://www.ibm.com/think/insights/embracing-future-of-hr-ai-first-enterprise). A separate company report cited 10.1 million interactions and 765,000 automated tasks, so dates and definitions matter when comparing [IBM Canada’s January 2025 update](https://canada.newsroom.ibm.com/articles-ai-driven-data-analytics-and-automation-ibm-as-client-zero).
+
+The mechanism combines intent classification, local rules, information retrieval and actions in enterprise systems. The announcement of [HR agents with watsonx Orchestrate](https://www.ibm.com/new/announcements/reshaping-hr-with-ai-agents) describes configuration for an organization’s policies and processes. IBM’s pages about [HR chatbots](https://www.ibm.com/think/topics/chatbots-for-hr) and [enterprise AI agents](https://www.ibm.com/think/topics/ai-agents) help distinguish an informational answer from a transaction that needs permissions and access to Workday, SAP or Concur.
+
+IBM emphasizes redesign before automation. Its [AI Ethics Board report](https://www.ibm.com/downloads/documents/us-en/1227c12efb38b2b3) uses AskHR as an agent example and discusses benefits alongside integration and oversight risks. That matters because an outdated policy can produce a convincing but incorrect answer.
+
+The alternative to automated containment is to keep routine requests in human queues, with more administrative load and a visible exception path. IBM retains advisor routing for complex cases. The 94% containment figure does not show that every answer was correct or that HR work disappeared. A useful evaluation would separate accuracy, completed requests, reopenings and escalations by country or topic before attributing efficiency to the model.
 
 ## What to check next
 

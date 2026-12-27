@@ -5,7 +5,7 @@ description: "How supervised driving at Tesla divides responsibility with the dr
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -162,6 +162,14 @@ In the fleet simulation, &#36;10 contribution per trip must cover &#36;2,500 in 
 Fleet expansion can be evaluated by city and vehicle cohort. An initial period may have low utilisation while supply is adjusted. To avoid extrapolation, observe changes in waits, cost and demand across several periods. If a city breaks even only at demand not yet observed, the result remains a hypothesis requiring validation.
 
 An outcome review should define what evidence would limit expansion. If waits fall while cost per trip rises through idle capacity, identify the periods responsible. If a safety rate changes, check exposure and conditions before interpreting the movement. Decisions need owners able to compare the data with the observed service.
+
+## More data and compute, still under supervision
+
+Tesla links its Robotaxi ambition to fleet miles and compute for training neural networks. Its [FSD evidence dashboard](https://www.tesla.com/fsd-evidence-dashboard) reports more than 10.5 billion kilometers (6.5 billion miles) accumulated with FSD Supervised. The [Q2 2025 update](https://ir.tesla.com/_flysystem/s3/sec/000162828025035738/tsla-20250723-gen.pdf#page=10) confirms that Robotaxi began in Austin with a safety rider and that Cortex reached 67,000 H100 equivalents after adding 16,000 H200 GPUs. In [Q3 2025](https://ir.tesla.com/_flysystem/s3/sec/000162828025045861/tsla-20251022-gen.pdf#page=10) Tesla reported 81,000 H100 equivalents and the v14 rollout from October. Those figures measure compute and iteration, not driverless autonomy.
+
+The public sequence shows plans and changes in scope. In [Q1 2025](https://ir.tesla.com/_flysystem/s3/sec/000162828025018851/tsla-20250422-gen.pdf#page=10) the company still described a pilot planned for June, the Q2 report documented the limited Austin start. The [Q4 2024 summary](https://ir.tesla.com/_flysystem/s3/sec/000162828025002993/tsla-20250129-gen.pdf#page=5) had reported more than three billion FSD Supervised miles and over 400% growth in training compute during that year. Figures from different cuts should not be added without preserving their dates and definitions.
+
+Tesla still classifies FSD Supervised as Level 2, with human-attention responsibility. Its [safety report](https://www.tesla.com/fsd/safety) compares company rates but is not a homogeneous independent comparison, and the [Robotaxi page](https://www.tesla.com/robotaxi) does not give an exposure-adjusted incident rate. The alternative is to expand region by region and keep supervision while routes and incident response are checked. More data may improve coverage of cases, it does not prove equivalent performance in every climate, city or road interaction.
 
 ## Governance and conditions for expansion
 

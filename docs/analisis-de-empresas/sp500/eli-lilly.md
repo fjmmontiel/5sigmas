@@ -4,7 +4,7 @@ seo_title: "Eli Lilly · De probar un cambio a incorporarlo a la planta"
 description: "Cómo prueba Eli Lilly cambios de fabricación mediante simulación y qué controles aplica antes de incorporar una herramienta a la planta."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: eli-lilly-video.mp4
@@ -173,6 +173,16 @@ Una prueba por etapas puede empezar con propuestas históricas desidentificadas 
 Una revisión de indicadores debe considerar cómo cambia la demanda de trabajo. Si el catálogo facilita crear herramientas, pueden llegar más solicitudes al equipo de seguridad. Una reducción del tiempo por primera revisión puede coexistir con un aumento del gasto total. Para decidir capacidad, conviene estimar el volumen de propuestas y la proporción que llega a cada etapa. Una cola de excepciones crece cuando las entradas superan las decisiones completadas. El presupuesto debe incluir el personal que resuelve esas excepciones y el mantenimiento de controles, además del coste variable del modelo.
 
 Una decisión de continuidad puede establecer límites antes de observar resultados. Entre ellos figuran errores graves de revisión, tiempo máximo de resolución y coste por propuesta aceptada. Si se cumple el objetivo de coste y falla un control de acceso, la ampliación debe detenerse hasta resolver el problema. Si la calidad se mantiene y el coste sigue alto, el equipo puede limitar el uso a propuestas de mayor volumen o complejidad. La revisión de esos límites requiere datos actuales y una persona responsable de decidir excepciones. El criterio protege la calidad del trabajo y la confianza en el catálogo.
+
+## Preparar capacidad antes de escalar un fármaco
+
+Lilly está adelantando capacidad física para responder a la demanda prevista de nuevos medicamentos. En Houston anunció una planta de 6.500 millones de dólares para fabricar principios activos y prevé más de 600 empleos permanentes. Ese [proyecto de producción de Foundayo y otros fármacos](https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-houston-one-ten-us-manufacturing-sites) es una inversión y una capacidad futura, no un aumento de rendimiento ya demostrado.
+
+La empresa propone usar gemelos digitales para ensayar configuraciones antes de cambiar una planta. Su explicación de [modelos virtuales de cadenas de suministro y operaciones](https://www.lilly.com/news/stories/new-supercomputer-could-change-future-medicine) describe una vía para comparar alternativas y detectar cuellos de botella, pero no publica resultados de lotes producidos con ese método. En Indiana, Lilly anunció otros 4.500 millones de dólares y una instalación dedicada a medicinas genéticas con producción clínica y comercial. El [anuncio de nuevas plantas y diseños de proceso](https://investor.lilly.com/news-releases/news-release-details/lilly-commits-additional-45-billion-across-indiana-manufacturing) muestra el reto industrial concreto consiste en desarrollar procesos para modalidades sin precedente comercial establecido.
+
+La infraestructura de IA con NVIDIA puede apoyar descubrimiento, desarrollo y fabricación. El comunicado de [LillyPod, TuneLab y aplicaciones de IA](https://investor.lilly.com/news-releases/news-release-details/lilly-partners-nvidia-build-industrys-most-powerful-ai) enumera gemelos digitales y robótica como usos posibles, no como un ahorro de planta medido. La [estrategia de crecimiento presentada en Innovation Day 2026](https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline) vincula expansión manufacturera con llevar terapias a escala, pero tampoco atribuye esa capacidad a la IA.
+
+La decisión es construir capacidad y probar herramientas digitales en paralelo. El riesgo es que construcción, demanda y validación regulatoria avancen a velocidades distintas. La alternativa es ampliar líneas convencionales y aprender de la operación después. La simulación puede evitar algunos ensayos físicos de configuración, pero no reemplaza validación del proceso, calidad del lote ni disponibilidad de insumos. La evidencia respalda inversión industrial y planes tecnológicos, no una cifra causal de unidades adicionales por IA.
 
 ## Gobierno y señales hasta 2028
 

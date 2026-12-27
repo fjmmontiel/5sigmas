@@ -4,7 +4,7 @@ seo_title: Arista Networks · Verificar una versión y entender una anomalía
 description: Ingeniería · Revisar antes de publicar · Operación de red · De un síntoma a una decisión
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: arista-networks-video.mp4
@@ -173,6 +173,16 @@ Una prueba con equipos diferentes puede reflejar la experiencia acumulada de sus
 Una evaluación de ingeniería puede comparar versiones a lo largo de varios ciclos de entrega. Una mejora inicial puede desaparecer cuando cambia el tipo de producto o cuando el equipo deja de dedicar tiempo a ajustar las herramientas. Conviene registrar las horas de mantenimiento y las excepciones que requieren revisión manual. Para operaciones, la prueba debe conservar también los incidentes sin recomendación disponible. Ambas decisiones protegen la comparación frente a una selección favorable de los casos observados y permiten calcular qué parte del trabajo sigue necesitando el proceso habitual.
 
 La decisión de inversión puede hacerse por etapas. Un equipo puede empezar midiendo el coste de revisar una clase concreta de versiones y ampliar la comparación cuando acumule suficiente información sobre correcciones posteriores. En operaciones, puede comenzar con incidencias para las que exista telemetría comparable. El presupuesto debe incluir el tiempo necesario para mantener ese registro. Si el coste de medición consume una parte importante del beneficio esperado, conviene reducir el alcance de la prueba antes de extenderla. Una conclusión útil identifica el volumen observado y las condiciones bajo las que el saldo sigue siendo favorable.
+
+## Telemetría histórica para investigar la anomalía
+
+En una red distribuida, una alerta aislada no explica si el origen está en un dispositivo, un enlace o una aplicación. CloudVision agrega estado de red en NetDL y permite comparar señales actuales con el historial. El [anuncio de CloudVision para redes enterprise](https://www.arista.com/en/company/news/press-release/20387-pr-20240924) describe correlación de eventos, telemetría state-streaming y contexto de aplicaciones, el artículo [CloudVision después de su primera década](https://blogs.arista.com/blog/cloudvision-the-first-decade-2025) explica por qué ese historial importa para modelos de AI for Networking.
+
+El white paper de [Arista AVA](https://www.arista.com/assets/data/pdf/Whitepapers/Arista-AVA-Whitepaper.pdf#page=4) ofrece ejemplos concretos como jitter inusual, ópticas defectuosas o falta de espacio. En diciembre de 2025 Arista amplió [AVA hacia casos agentic de operaciones de red](https://www.arista.com/jp/company/news/press-release/22998-20251210), junto con mejoras de movilidad campus. La empresa también describe [controles de identidad y zero trust sobre CloudVision](https://www.arista.com/company/news/press-release/18443-pr-20231109), donde señales de usuarios y dispositivos pueden alimentar una respuesta de seguridad.
+
+Un texto técnico anterior sobre el [plano cognitivo de CloudVision](https://blogs.arista.com/blog/cloudvision-cognitive-management-plane) muestra la lógica de consolidar estados y filtrar qué alertas importan. La alternativa es revisar herramientas separadas de campus, WAN y centros de datos, con más cambios de contexto pero menos dependencia de un plano común. Arista presenta la correlación y la ayuda conversacional como funciones de producto, no como una tasa auditada de incidentes evitados.
+
+El límite es la cobertura y calidad de telemetría. Una anomalía puede ser causa o síntoma y una sugerencia de configuración no debe aplicarse sin permisos, revisión de intención y validación posterior. El ahorro operativo tendría que medirse en tiempo de diagnóstico y resolución sobre redes comparables, no inferirse solo por la amplitud del dashboard.
 
 ## Qué evidencia justificaría ampliar
 

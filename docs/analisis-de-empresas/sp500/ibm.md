@@ -4,7 +4,7 @@ seo_title: IBM · Cómo aplica la IA
 description: Atender consultas y gestiones de personal · Preparar y aprobar asientos contables
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: ibm-video.mp4
@@ -177,6 +177,16 @@ Para ambas iniciativas existe una alternativa medible. En RR. HH., un portal act
 Un piloto con reglas y otro con asistencia pueden producir resultados distintos por razones ajenas a la tecnología. Si los equipos trabajan en regiones distintas, el calendario y las políticas pueden explicar parte de la diferencia. Una comparación más sólida utiliza grupos de solicitudes semejantes y conserva la información disponible al decidir. Cuando se comparte personal, el aprendizaje puede trasladarse entre grupos. El informe del piloto debería registrar esas condiciones y mostrar qué conclusiones sobreviven al comparar por tipo de trabajo. Una prueba pequeña y bien delimitada puede aportar más información que un promedio amplio sin contexto.
 
 Un responsable que quiera seguir el efecto presupuestario puede preparar una conciliación mensual. Empieza por los costes del proceso anterior para el volumen actual y añade el gasto de operación del nuevo flujo. Después identifica las horas extraordinarias evitadas y el coste de las correcciones. Las diferencias de volumen se explican aparte. Si el resultado depende de una tarifa interna que no corresponde a un gasto evitable, conviene presentar ese importe como capacidad liberada. La conciliación permite que el equipo de Finanzas contraste el beneficio sin mezclarlo con el valor comercial de vender la tecnología a terceros.
+
+## Contener consultas sin eliminar el canal humano
+
+IBM convirtió soporte interno de recursos humanos en un canal conversacional conectado a tareas, no solo en un buscador de políticas. La compañía informó que AskHR gestionó 11,5 millones de interacciones durante 2024, contuvo 94% de consultas y permitió a managers completar transacciones 75% más rápido en su [relato de transformación HR](https://www.ibm.com/think/insights/embracing-future-of-hr-ai-first-enterprise). Otro corte corporativo reportó 10,1 millones de interacciones y 765.000 tareas automatizadas, así que la fecha y definición deben mantenerse al comparar [la actualización IBM Canada de enero de 2025](https://canada.newsroom.ibm.com/articles-ai-driven-data-analytics-and-automation-ibm-as-client-zero).
+
+El mecanismo combina clasificación de intención, reglas locales, recuperación de información y acciones sobre sistemas empresariales. El anuncio de [agentes HR con watsonx Orchestrate](https://www.ibm.com/new/announcements/reshaping-hr-with-ai-agents) describe personalización por políticas y procesos de la organización. Las páginas de IBM sobre [chatbots de recursos humanos](https://www.ibm.com/think/topics/chatbots-for-hr) y [agentes de IA empresariales](https://www.ibm.com/think/topics/ai-agents) ayudan a distinguir una respuesta que informa de una transacción que necesita permisos y acceso a Workday, SAP o Concur.
+
+IBM enfatiza rediseñar antes de automatizar. Su [informe del AI Ethics Board](https://www.ibm.com/downloads/documents/us-en/1227c12efb38b2b3) plantea AskHR como ejemplo de agente y examina beneficios junto con riesgos de integración y supervisión. Esa condición importa porque una política desactualizada puede producir una respuesta convincente pero errónea.
+
+La alternativa a la contención automatizada es mantener consultas rutinarias en colas humanas, con más carga administrativa y una vía de excepción visible. IBM conserva derivación a asesores para casos complejos. El 94% contenido no demuestra que todas las respuestas fueran correctas ni que desapareciera trabajo HR. Una evaluación útil separaría exactitud, solicitudes completadas, reaperturas y casos escalados por país o tema antes de atribuir eficiencia al modelo.
 
 ## Qué comprobar después
 

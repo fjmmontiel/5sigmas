@@ -4,7 +4,7 @@ seo_title: Johnson & Johnson · Cómo aplica la IA
 description: Priorizar centros para ensayos · Preparar decisiones de inventario y distribución
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: johnson-johnson-video.mp4
@@ -171,6 +171,16 @@ La comparación financiera puede mostrar coste por decisión y volumen de decisi
 Una revisión de continuidad puede fijar criterios antes del piloto. Para centros, incluye omisiones relevantes y tiempo hasta decisión revisada. Para suministro, exige un nivel de servicio mínimo y coste total por familia. Si los resultados incumplen un límite, el propietario investiga la causa antes de ampliar. Los criterios deben permanecer estables durante la comparación. Cuando cambian por una nueva obligación, conviene identificar el nuevo periodo y revisar la interpretación de las series anteriores.
 
 El criterio de activación puede variar por protocolo. Un centro útil para un estudio puede no cumplir las condiciones de otro. Conviene conservar la definición aplicada y evitar comparar tasas de activación sin ajustar por complejidad. Las diferencias entre países pueden reflejar tiempos de aprobación y disponibilidad de recursos. El indicador operativo debe identificar qué demoras eran controlables por el equipo de selección. Esa separación ayuda a decidir si conviene mejorar la búsqueda, reforzar la revisión o resolver una restricción externa.
+
+## Priorizar centros sin confundir señal con reclutamiento
+
+J&J analiza datos desidentificados para sugerir centros donde podría haber pacientes que cumplen los criterios del ensayo. La compañía reporta [2,6 veces más inscripción en centros recomendados por IA](https://www.jnj.com/our-company/artificial-intelligence-advancing-healthcare-from-new-jersey-to-the-world), pero esa métrica de sitios seleccionados no equivale a una mejora global de reclutamiento en todos los estudios. El documento corporativo sobre [selección de centros y poblaciones elegibles](https://www.jnj.com/innovativemedicine/emea/download/6-ways-johnson-johnson-is-using-ai-to-help-advance-healthcare.pdf#page=3) explica que el equipo clínico evalúa si un centro puede incorporar esos pacientes.
+
+El mecanismo desplaza parte del trabajo de búsqueda desde redes históricas hacia datos de pacientes y ubicaciones. En su análisis de [ciencia de datos y ensayos](https://www.jnj.com/innovativemedicine/data-science-digital-health/strength-in-numbers-how-data-science-is-unlocking-innovation-and-transforming-the-way-we-prevent-treat-and-cure-disease), J&J describe cómo predicciones durante la pandemia ayudaron a ubicar centros en zonas con mayor exposición, mientras su unidad de [desarrollo y suministro](https://www.jnj.com/innovativemedicine/discovery-product-development-supply) reúne especialistas clínicos y herramientas de IA. La [estrategia de datos para I+D](https://www.jnj.com/innovativemedicine/data-science-digital-health/our-vision) pone énfasis en calidad de conjuntos y plataformas regulatorias.
+
+La página de [Innovative Health](https://www.jnj.com/innovativemedicine/clinical-trials/innovative-health) sitúa la analítica como apoyo para identificar barreras de reclutamiento y retención. La guía FDA sobre [participación en ensayos](https://www.fda.gov/media/190162/download#page=12) recomienda considerar ubicación y comunidades subrepresentadas, lo que aporta un límite importante a la optimización por volumen. Un centro con muchos candidatos no necesariamente produce una cohorte representativa.
+
+La alternativa es elegir sitios por relaciones previas y revisión manual, con menos dependencia de datos incompletos pero posible demora y menor alcance. El valor aparece si la sugerencia cambia dónde contactar primero y si el centro tiene capacidad real, diversidad y personal disponible. J&J no publica aquí tamaño de muestra ni comparación controlada para la cifra 2,6x. Por tanto, está documentado el mecanismo de priorización, la causalidad general y su efecto en cada ensayo siguen acotados.
 
 ## Gobierno y señales hasta 2028
 

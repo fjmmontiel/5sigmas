@@ -5,7 +5,7 @@ description: Engineering · Reviewing before release · Network operations · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -156,6 +156,16 @@ A test with different teams may reflect their members’ accumulated experience.
 An engineering evaluation can compare releases over several delivery cycles. An initial improvement may disappear as the product type changes or the team stops spending time tuning tools. Record maintenance hours and exceptions requiring manual review. For operations, the test should also retain incidents for which no recommendation was available. Both decisions protect the comparison against favourable selection of observed cases and help calculate how much work still needs the usual process.
 
 The investment decision can be staged. A team may begin by measuring the cost of reviewing one class of releases and widen the comparison once it has enough information about subsequent corrections. In operations, it can start with incidents for which comparable telemetry is available. The budget should include the time needed to maintain that record. If measurement costs consume a substantial share of the expected benefit, narrowing the test may be sensible before expanding it. A useful conclusion identifies the observed volume and the conditions under which the balance remains favourable.
+
+## Historical telemetry for investigating anomalies
+
+In a distributed network, an isolated alert does not show whether the cause sits in a device, link or application. CloudVision aggregates network state in NetDL and lets operators compare current signals with history. The [CloudVision enterprise-network announcement](https://www.arista.com/en/company/news/press-release/20387-pr-20240924) describes event correlation, state-streaming telemetry and application context. The [CloudVision first-decade account](https://blogs.arista.com/blog/cloudvision-the-first-decade-2025) explains why that history matters for AI-for-networking models.
+
+The [Arista AVA white paper](https://www.arista.com/assets/data/pdf/Whitepapers/Arista-AVA-Whitepaper.pdf#page=4) gives concrete examples such as unusual jitter, failing optics and low disk space. In December 2025 Arista expanded [AVA toward agentic network-operations cases](https://www.arista.com/jp/company/news/press-release/22998-20251210) alongside campus mobility improvements. The company also describes [identity and zero-trust controls on CloudVision](https://www.arista.com/company/news/press-release/18443-pr-20231109), where user and device signals can feed security responses.
+
+An older technical account of the [CloudVision cognitive management plane](https://blogs.arista.com/blog/cloudvision-cognitive-management-plane) shows the logic of consolidating state and filtering which alerts matter. The alternative is to inspect separate campus, WAN and data-center tools, with more context switching but less dependence on a shared plane. Arista presents correlation and conversational assistance as product features, not an audited rate of incidents avoided.
+
+The limit is telemetry coverage and quality. An anomaly may be a cause or a symptom, and a configuration suggestion should not be applied without permissions, intent review and later validation. Operational savings should be measured in diagnosis and resolution time across comparable networks, not inferred from dashboard breadth alone.
 
 ## What would justify expansion
 

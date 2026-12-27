@@ -5,7 +5,7 @@ description: Maintenance · Giving teams information before a failure · Manual 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -170,6 +170,16 @@ Cost allocation can differ between installing a tool and continuing to use it. A
 An expansion decision can reserve a group of stations for later evaluation. Follow-up should identify exceptions and reasons for any suspension. If a product or line changes, the team needs to review reference validity. Periodic comparison can detect accumulating false alerts or falling coverage. The owner retains an approved manual review route during investigation. Record its cost because it may become a recurring part of service.
 
 Results should reach the teams making quality and maintenance decisions. A station-level table with denominators helps locate differences without ranking workers. Owners can review alerts producing no action and defects found outside the system. If workload varies by shift, staffing needs adjustment. The economic test offers a review threshold. The final decision also requires stable quality outcomes and a clear exception procedure.
+
+## Designing digital factories around quality control
+
+AbbVie is expanding manufacturing capacity with infrastructure intended to integrate data and automation. Its [Illinois manufacturing fact sheet](https://www.abbvie.com/content/dam/corporate/abbvie-com2/pdfs/manufacture/abbvie-illinois-impact-fact-sheet.pdf#page=1) describes new facilities that will incorporate AI to support medicine production, while the [Durham manufacturing project](https://www.abbvie.com/abbvie-north-carolina-manufacturing.html) also plans advanced laboratory and manufacturing technologies. These are investments in design and future capacity, not measured quality or output results.
+
+The company distinguishes these plant decisions from AI in R&D. Its [AI and data convergence page](https://www.abbvie.com/science/areas-of-innovation/ai-and-data-convergence.html) describes molecular design and automated review of trial data and regulatory submissions, its [science and innovation overview](https://www.abbvie.com/science.html) mentions robotics and tools that support manufacturing. The mechanism is to bring process data together so teams can spot patterns before changing equipment or flow.
+
+In pharmaceutical production, a predictive signal does not release a batch. FDA guidance on [electronic records and signatures](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/part-11-electronic-records-electronic-signatures-scope-and-application) sets expectations for systems and auditability, while its [CGMP data-integrity guidance](https://www.fda.gov/media/119267/download#page=8) calls for complete, consistent and attributable records. Those controls constrain automation and require quality review to remain intact.
+
+The alternative to connected systems is fragmented data and manual reconciliation, which can delay trend detection. Integration could make rejects, downtime and recipe changes more visible, but also raises the cost of validation, permissions and traceability. AbbVie does not publish a quantified defect reduction or yield increase attributable to AI on these pages. The decision should be evaluated through process consistency, confirmed deviations and investigation time, not the number of connected systems.
 
 ## Governance and signals through 2028
 
