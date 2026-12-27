@@ -5,7 +5,7 @@ description: ABB’s revenue and the value to the customer · Inspection · Dive
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -158,6 +158,16 @@ For a customer considering wider deployment, the comparison should include insta
 A deployment can be evaluated in stages. Start with a defined group of comparable pumps and record all alerts alongside the existing maintenance decisions. Then compare confirmed findings, interventions and downtime over a sufficiently long period. Expand to another group only after checking whether the same thresholds and review process remain useful. If the second group operates under different loads, report its results separately. An average across both groups can conceal a deterioration in one operating environment.
 
 The financial calculation should also distinguish a reduction in spending from a gain in available capacity. Avoiding a planned intervention may save parts and labor. Avoiding an unplanned stop may allow production to continue, but the value depends on whether the plant can recover the output later. Both effects can matter, and each requires an explicit estimate. Counting the full value of recovered output and the same output again as a separate availability benefit would overstate the result.
+
+## Which clock stops when a fault is detected?
+
+If a motor starts vibrating on Monday and a technician arrives with a replacement part on Thursday, a factory has at least three times to record. When did the first signal appear? When did someone decide to intervene? How many hours was the line actually down? An earlier warning can lengthen the first interval while shortening the last.
+
+[ABB’s Intelleqt motor](https://resources.news.e.abb.com/attachments/published/140646/en-US/63C58FDBF6A7/241126_ABB_helps_scale_industrial_AI_with_worlds_first_motor_featuring_built-in_intelligence_EN.pdf#page=1) processes information on the equipment itself to flag faults. ABB cites a potential reduction of up to 50% in unplanned downtime. In a separate [account of predictive maintenance](https://www.abb.com/global/en/company/stories/ai-predictive-maintenance), it credits Genix APM 360 with a 70% reduction in downtime. That page leaves out the asset, observation period and baseline needed to apply the figure to this line. Adding the percentages would count twice any hour that both tools helped save.
+
+[ABB’s description of Genix](https://www.abb.com/global/en/news/139310/from-industrial-data-to-intelligent-action-how-abb-genix-advances-automation-to-autonomous-operations) explains how it combines industrial data and recommends actions. The next step requires tools suited to the equipment. For measurement instruments, for example, [My Measurement Assistant+](https://resources.news.e.abb.com/attachments/published/135066/en-US/103A1D19D915/Press_release_-_English.pdf#page=1) lets technicians check service history, review diagnostics and request remote support. If the part is already in stock, identifying it before the trip could save a second visit.
+
+The toughest test would start with motors that already have conventional monitoring. For each alert I would record the date of the next scheduled service and the physical evidence of a fault. If a technician finds wear during a planned stop, only the work that changed can be credited to the warning. Valuing an avoided interruption would require evidence that the component was likely to fail before that service date.
 
 ## What ABB could capture by 2028
 

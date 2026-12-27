@@ -2,7 +2,7 @@
 title: "Colonial SFL · El ahorro al cambiar motores de ventilación"
 description: "La sustitución de motores, el control y la evidencia del ahorro en dos edificios de oficinas."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Colonial SFL · El ahorro al cambiar motores de ventilación"
 video_date: 2026-12-21
@@ -142,6 +142,16 @@ También revisaría la calidad de la medición. La electricidad del motor debe m
 El confort exige observaciones en las zonas ocupadas. Un promedio de temperatura de todo el edificio puede ocultar una sala que recibe poco aire durante una reunión. Revisaría el tiempo fuera de los límites acordados por zona y las incidencias comunicadas por los usuarios. Si los técnicos cambian consignas para resolverlas, conservaría ese cambio en el registro. Una reducción media de energía acompañada de más incidencias puede requerir revisar el control antes de extenderlo.
 
 Finalmente distinguiría el efecto observado de su incertidumbre. Si los periodos comparables producen diferencias muy variables, presentaría el rango observado y ampliaría la muestra. Si la función predictiva solo mejora el resultado en una zona o estación del año, limitaría la conclusión a esas condiciones. Para proyectar un ahorro anual utilizaría las horas esperadas en cada régimen y declararía qué parte procede de observaciones y cuál de supuestos. La previsión anual seguiría necesitando una comprobación posterior con consumos reales.
+
+## El control del edificio decide si el motor ahorra
+
+El resultado de los motores eficientes depende de quién controla el equipo, quién paga la electricidad y qué servicio debe conservarse. Colonial reportó una media de ahorro energético del 36% tras sustituir motores convencionales de unidades de tratamiento de aire en dos edificios. Ese caso demuestra una mejora medida para aquellos equipos, pero no cuantifica por sí solo el efecto de un sistema predictivo ni establece un resultado para toda la cartera. La decisión física fue reemplazar motores para adaptar su funcionamiento a la necesidad del edificio. [La política energética de Colonial](https://www.colonial-sfl.com/sites/default/files/uploaded-files/2026-01/EN_Politica%20Energias%20Renovables%2016.12.2025.pdf) amplía ese mecanismo al pedir automatización, control y seguimiento del consumo, además de planes de mejora por activo.
+
+La escala importa porque una oficina no es una sola carga. [La página de responsabilidad corporativa](https://www.colonial-sfl.com/en/corporate-responsibility-esg) explica que Colonial gestiona activos con certificaciones ambientales, monitorización de energía y objetivos de eficiencia. El sistema operativo también incluye iluminación, climatización y mantenimiento. [La descripción corporativa de la oficina sostenible](https://www.colonial-sfl.com/en/blog/how-be-sustainable-office) presenta controles automáticos de luz y aire acondicionado, por lo que un motor es una parte del conjunto que determina confort y gasto. [El compromiso de reducción de intensidad energética](https://www.colonial-sfl.com/en/blog/reducing-energy-intensity-commitment-number-1-colonials-sustainability-decalogue) lista sustitución de equipos, controles automatizados, LED y autoconsumo solar. Esas alternativas pueden producir mejoras sin necesitar la función de predicción avanzada.
+
+El reparto de costes introduce un contrafactual importante. Si el propietario invierte y el inquilino paga directamente el consumo, parte del ahorro operativo puede beneficiar al ocupante, mientras Colonial soporta capital y mantenimiento. En un edificio con suministros comunes el incentivo puede ser distinto. Antes de atribuir valor al control digital, se debe fijar el perímetro del contador, la tarifa, el horario de ocupación y el coste de servicio. Un porcentaje de ahorro sin esos límites no equivale a retorno para el propietario.
+
+La prueba útil compara unidades semejantes durante periodos estacionales equivalentes. Debe conservar temperatura, caudal y horas de operación, y registrar energía por superficie ocupada, averías, confort y gasto de mantenimiento. Si el control adaptativo mejora el resultado frente al motor eficiente con programación convencional, existe una contribución incremental que medir. Si ambos llegan al mismo consumo y calidad, la alternativa sencilla puede bastar. El caso publicado por Colonial no ofrece esa comparación ni separa el coste entre arrendador y usuario.
 
 ## Qué coste debe recuperar la mejora
 

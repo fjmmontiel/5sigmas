@@ -5,7 +5,7 @@ description: Engineering · From draft to validated change · Inspection · Dist
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -130,6 +130,16 @@ For engineering, the test would be a sustained reduction in cost per accepted ch
 Through 2028, one possible explanation for commercial growth is that new functions increase the usefulness of Siemens’ installed base. Another is that software and automation benefit mainly from recovering demand and large industrial orders. Both forces can coexist. Estimating AI’s contribution would benefit from specific revenue figures, renewal and expansion rates among customers adopting the functions, and comparison with similar customers who do not yet use them.
 
 The engineer’s question at the outset remains the measure closest to the work itself. If the proposal arrives sooner and is accepted with fewer total hours, without transferring errors to later stages, there will be a verifiable improvement. If it requires more review, cost may remain unchanged or rise. On the P&G line, the answer requires observing conforming pieces and waste over time. Siemens’ opportunity is to offer tools that can sustain such improvements across many installations. The economic test remains with each process that uses them.
+
+## A digital twin can change warehouse design before equipment moves
+
+Siemens and KION place their collaboration in intralogistics, where cameras and sensors collect data to create digital twins of machines, systems and warehouses. The stated purpose is to simulate end-to-end processes and make them more predictable and flexible. [The partnership announcement](https://press.siemens.com/global/en/pressrelease/siemens-and-kion-partner-shape-supply-chains-future) puts AI alongside automation and simulation, rather than treating it as an isolated on-screen recommendation. The available evidence describes the architecture and deployment, but does not report a measured savings percentage or a safety outcome.
+
+The possible economic mechanism is identifying flow conflicts before changing the physical warehouse. A simulation can compare locations, routes and work sequences, allowing configuration changes to be assessed without stopping operations first. The alternative is redesign based on historical data, a limited-zone trial and operator experience. That option may cost less when the warehouse is stable and changes are small. A digital twin needs well-labelled, synchronised data. If cameras miss an obstruction or the model misstates cycle times, simulation may approve a layout that fails on the floor.
+
+The decision should preserve a controlled validation phase. Before expansion, estimated routes can be compared with actual travel, congestion, cycle time, avoided incidents and throughput per shift. The review should also count sensor integration, model maintenance and staff time spent resolving exceptions. A system can find a shorter route yet worsen service if it concentrates traffic in one aisle or raises worker risk.
+
+A useful trial would select one bounded flow and record its baseline before changing it. If the twin predicts accurately and reduces waiting without degrading safety or delivery rates, there is evidence to expand. If benefits disappear after calibration, human intervention and trial downtime are included, conventional redesign may be enough. The release gives no warehouse-level savings metrics, so the technical opportunity does not yet establish a repeatable return.
 
 ## From suggested code to a test that stops it
 

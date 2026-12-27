@@ -2,7 +2,7 @@
 title: "ROVI: de digitalizar contratos a autorizar el uso de IA"
 description: "Qué acredita ROVI sobre su gestión contractual y el acceso a IA, y cómo medir el valor económico de una revisión asistida."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "ROVI: de digitalizar contratos a autorizar el uso de IA"
 video_date: 2026-12-21
@@ -140,6 +140,16 @@ La unidad de análisis debe quedar clara. El porcentaje de alertas útiles se ca
 La alternativa sin IA también merece una comparación. Si una plantilla más clara elimina preguntas repetidas, puede reducir tiempos en ambos grupos. Si la minería de procesos identifica una espera entre equipos y se corrige la asignación, el plazo total puede mejorar aunque la revisión jurídica no cambie. Una evaluación que introduzca simultáneamente estas modificaciones y el modelo tendrá dificultades para separar sus aportaciones. Cuando sea viable, comparar primero el proceso mejorado y después la asistencia permitiría estimar el valor adicional de esta última.
 
 El criterio económico puede fijarse antes de comenzar. El ahorro realizable o la capacidad útil adicional deberían superar los costes incrementales de licencia, integración, formación y comprobación, con una calidad aceptable definida por los responsables. Si el tiempo se reduce a costa de más omisiones o de trabajo trasladado a otra unidad, la hipótesis de valor quedaría debilitada. Si la mejora persiste en expedientes comparables y los costes permanecen dentro del umbral previsto, existiría una razón para estudiar la ampliación. El resultado podría variar por tipo de contrato.
+
+## Gobernar la IA antes de medir su productividad
+
+ROVI ya presenta un contraste útil para el caso de uso. Su informe de 2025 describe formación y reglas de uso para el acceso generalista, mientras que las soluciones específicas deben entrar mediante un caso de negocio revisado por un comité multidisciplinar. La compañía también declara que su política corporativa de IA responsable seguía en preparación. Esto marca una secuencia de decisión concreta. Primero se habilita una herramienta general con límites comunes. Después se evalúa cada automatización de mayor alcance por beneficio, ciberseguridad, propiedad intelectual y cumplimiento. [El marco con Castilla-La Mancha](https://rovi.es/es/node/4327) aporta otro ejemplo de aplicación externa en diagnóstico digital, sujeto a identificar oportunidades y evaluarlas conjuntamente con el servicio sanitario.
+
+La actividad de Cells IA pertenece a un dominio diferente de la revisión contractual interna. ROVI la adquirió como una capacidad de diagnóstico de anatomía patológica, y sus resultados corporativos relacionan la iniciativa con algoritmos para imágenes médicas. [El informe anual de 2025](https://www.rovi.es/sites/default/files/03._informe_financiero_anual_2025.pdf) permite separar esa inversión sanitaria de herramientas internas de productividad. [Los resultados de nueve meses](https://rovi.es/es/content/nota-prensa-resultados-nueve-primeros-meses-2025) documentan la posición de Cells IA y la evolución comercial del grupo, pero no atribuyen ingresos ni margen a una función contractual automatizada. [La nota del primer trimestre](https://rovi.es/es/content/nota-prensa-resultados-tres-primeros-meses-2025) y [la del primer semestre](https://rovi.es/es/content/nota-prensa-resultados-del-primer-semestre-2025) sitúan la adquisición dentro de la estrategia de innovación y describen otras presiones operativas, entre ellas cierres y ajustes de capacidad de fabricación. Esos datos sirven de contexto empresarial, no como prueba de ahorro administrativo.
+
+La alternativa razonable es mantener revisión humana y usar búsqueda, plantillas y firma digital sin un modelo generativo. La decisión de ampliar una herramienta de IA solo tendría base si un piloto registra contratos comparables, tiempo de revisión, errores detectados y corregidos, escalados y coste total de operación. También conviene distinguir falsos positivos que consumen tiempo de omisiones que dejan riesgos sin revisar. Los materiales públicos de ROVI no desglosan esas medidas ni el número de contratos tratados.
+
+El último límite es de atribución. [Los resultados de 2024](https://rovi.es/es/content/nota-prensa-resultados-2024) documentan ingresos del negocio farmacéutico y de fabricación a terceros, no rendimiento de un flujo jurídico. Una subida de ventas o del EBITDA no puede asignarse a IA contractual. La decisión defendible con la evidencia pública es conservar el control humano, comparar el piloto contra un proceso equivalente y exigir trazabilidad antes de escalar. La señal posterior sería coste y tiempo por contrato aprobado, junto con tasa de corrección y excepciones.
 
 ## Lo que queda por demostrar
 

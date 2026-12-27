@@ -4,7 +4,7 @@ seo_title: ABB · Detectar defectos en la línea y desgaste antes de una parada
 description: Inspección · Separar un interruptor con un posible defecto · Mantenimiento · Decidir cuándo revisar una bomba
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: abb-video.mp4
@@ -161,6 +161,16 @@ También se necesitan alertas por activo y periodo, diagnósticos confirmados, i
 El coste de una parada depende de la capacidad de reserva y de si el proceso puede recuperar producción después. Una bomba redundante y una bomba única en una etapa crítica tienen consecuencias económicas distintas. Un cálculo real debe usar el margen de producción perdido, los costes de intervención y la duración efectiva, evitando valorar toda hora de parada al precio de venta del producto. Las consecuencias de seguridad y ambientales se evalúan con sus propios límites operativos.
 
 La comparación con alarmas por umbral y mantenimiento periódico permite identificar dónde aporta valor el modelo. Si el umbral convencional ya avisa con tiempo suficiente, el beneficio incremental puede ser pequeño. Si el modelo reduce intervenciones innecesarias sin aumentar fallos, el valor puede aparecer en las horas del equipo de mantenimiento. La hipótesis se debilita cuando las falsas alarmas consumen el ahorro o cuando la mejora desaparece al comparar activos con la misma carga.
+
+## Qué reloj se detiene cuando se detecta una avería
+
+Si un motor empieza a vibrar el lunes y el técnico llega con el repuesto el jueves, la fábrica tiene al menos tres tiempos que medir. ¿Cuándo apareció la primera señal? ¿Cuándo se decidió intervenir? ¿Durante cuántas horas estuvo realmente parada la línea? Una alerta más temprana puede alargar el primer intervalo y reducir el último.
+
+El [motor Intelleqt de ABB](https://resources.news.e.abb.com/attachments/published/140646/en-US/63C58FDBF6A7/241126_ABB_helps_scale_industrial_AI_with_worlds_first_motor_featuring_built-in_intelligence_EN.pdf#page=1) procesa información en el propio equipo para advertir de fallos. ABB anuncia una reducción potencial de hasta el 50 % en el tiempo de parada imprevista. Por otra parte, en su [explicación del mantenimiento predictivo](https://www.abb.com/global/en/company/stories/ai-predictive-maintenance) atribuye a Genix APM 360 una reducción del 70 % del tiempo de parada. Esa página no identifica el activo, el periodo y la referencia que permitirían trasladar la cifra a esta línea. Sumar ambos porcentajes contaría dos veces cualquier hora que las dos herramientas ayudaran a salvar.
+
+La [descripción de Genix](https://www.abb.com/global/en/news/139310/from-industrial-data-to-intelligent-action-how-abb-genix-advances-automation-to-autonomous-operations) explica cómo combina datos industriales y recomienda acciones. El siguiente paso requiere herramientas adecuadas para cada equipo. En el caso de los instrumentos de medida, por ejemplo, [My Measurement Assistant+](https://resources.news.e.abb.com/attachments/published/135066/en-US/103A1D19D915/Press_release_-_English.pdf#page=1) permite consultar el historial del dispositivo, revisar el diagnóstico y solicitar ayuda remota. Si el repuesto ya está en almacén, acertar con la pieza antes del desplazamiento puede evitar una segunda visita.
+
+La prueba más exigente empezaría por los motores que ya tienen monitorización convencional. Para cada aviso guardaría la fecha de la próxima revisión programada y la evidencia física del fallo. Si el técnico descubre desgaste durante una parada que ya estaba prevista, solo cabe atribuir al aviso el trabajo que cambió. Para valorar una interrupción evitada haría falta justificar por qué el componente probablemente habría fallado antes de esa revisión.
 
 ## Qué puede capturar ABB hasta 2028
 

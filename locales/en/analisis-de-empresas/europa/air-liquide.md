@@ -5,7 +5,7 @@ description: Production · Allocating the load across connected plants · Distri
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -144,6 +144,16 @@ In the third quarter of 2026 Air Liquide reported revenue of €7.259 billion, u
 The BEYOND plan combines growth, profitability and capital allocation objectives. The company aims for a recurring return on capital employed above 11% in 2030, as defined in the plan. To assess AI’s contribution, it would be useful to observe results by activity before linking them to a group target. Industrial investment, prices, demand and acquisitions can move the aggregate return. [BEYOND plan][beyond]
 
 In December 2026 Air Liquide announced a long-term supply agreement for Generation Steel’s future Collie steel mill in Western Australia. The agreement envisages an on-site production facility that the company will build, own and operate. The announcement mentions automated operation and predictive maintenance. The planned supply may avoid certain transport journeys, but the facility is future and the announcement gives no realised saving. The physical location of supply can change the economics before any model is considered. [Collie agreement, 18 December][collie]
+
+## The recommendation the operator turned down
+
+A scheduling system proposes shifting production to a plant with cheaper electricity. The shift supervisor knows that the road the tanker would take is closing that night and rejects the change. How would that decision show up in the savings calculation? Keeping only the chosen route loses the chance to identify the information the system lacked.
+
+[Air Liquide’s AI charter](https://www.airliquide.com/sites/airliquide.com/files/2026-05/group-artificial-intelligence-charter.pdf#page=1) calls for human oversight and accountability. In dispatch, one way to implement that principle would be to record the original plan, when it changed, the reason and the outcome of the delivery. Those records could help distinguish interventions that prevent a missed delivery from those that preserve a familiar route despite a cheaper alternative.
+
+The company describes another example of allocating attention. In its [innovation report](https://www.airliquide.com/stories/integrated-annual-report/innovating-and-our-customers-and-patients), it explains how it identifies patients with sleep apnoea at risk of giving up treatment from the first week of therapy. In both settings, a prediction changes where people spend their time. In gas distribution, the outcome to check is whether intervening early allowed the team to deliver on time without an emergency trip.
+
+In [the first half of 2026](https://www.airliquide.com/group/press-releases-news/2026-07-28/h1-2026-results-acceleration-second-quarter-air-liquide-combines-growth-continuous-performance), the group reported nearly €300 million in efficiencies and a year-on-year increase of 110 basis points in operating margin, excluding energy and PPA effects. To isolate the possible contribution of dispatch, I would compare similar routes subject to the same service requirements and add the cost of extra mileage and emergency deliveries to the electricity bill. A well-founded override can look like poor adoption and still be the most valuable decision of the shift.
 
 ## The test that would decide expansion
 

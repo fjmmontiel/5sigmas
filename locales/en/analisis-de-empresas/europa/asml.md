@@ -5,7 +5,7 @@ description: "How computational lithography and YieldStar work together, what ma
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -158,6 +158,16 @@ The chart shows a hypothetical acceptance rate across 100 eligible investigation
 The comparison needs tasks of similar difficulty and records of time from opening to closure, engineering hours, rejected suggestions and errors that passed review. If the assisted group receives easier cases, the raw rate misleads. Stratify by fault type and compare with the usual process over equivalent windows. The engineer retains authority to accept a hypothesis and order an intervention.
 
 A false positive can send diagnosis toward a healthy subsystem. An omission can extend downtime or trigger a repeated repair. Acceptance therefore does not mean a confirmed root cause. Confirmation requires a machine test, service history or reproducible resolution. A scale decision also needs compute, integration, data-security and support costs. ASML’s announcement gives no denominators or pilot productivity results. An evaluation reporting closure rate, time and cost per investigation could change the thesis. The investment amount and announced scope cannot.
+
+## Process correction is the useful signal
+
+ASML’s product disclosures help locate where machine learning could add value. Embedded software steers and calibrates lithography machines, and machine-learning tools can speed up simulation and manufacturing. [ASML’s software overview](https://www.asml.com/en/technology/software) also describes using high-volume data to improve process control. That is an engineering capability, not a profitability measure attributable to the Mistral agreement.
+
+The metrology chain offers an observable measure. [ASML’s accuracy explanation](https://www.asml.com/en/technology/lithography-principles/measuring-accuracy) says YieldStar measures overlay, feeds data back to the lithography system and enables real-time process corrections. ASML reports that a single lithography system can generate up to 31 terabytes of sensor data each week. That volume makes data quality and selection part of the challenge, since spurious correlations could prompt a correction to the wrong parameter. Off-line metrology remains an alternative, although it can take longer and provide less frequent adjustment.
+
+The product context adds an attribution limit. [EUV](https://www.asml.com/en/products/euv-lithography-systems) prints advanced layers while [DUV](https://www.asml.com/en/products/duv-lithography-systems) continues to cover many other layers and nodes. [The broader portfolio](https://www.asml.com/en/products) combines computational modelling, optical metrology and e-beam inspection. An improvement observed in one recipe cannot be assumed across every technology, customer or production step. [ASML’s software engineering description](https://www.asml.com/en/careers/technical-fields/computer-science-jobs-software-engineering) confirms work across calibration, monitoring and machine learning, but it does not publish a rate of failures avoided for the pilot discussed in the article.
+
+The sensible decision is to test one defined task against its current baseline. For YieldStar, useful measures include wafers measured, time to recipe, accepted corrections, false alarms, escaped defects and cost per wafer. For service assistance, measure diagnostic time and confirmed resolution, including engineer review. Faster technical output does not necessarily lower cost if it requires more compute, integration and validation. The thesis would strengthen with repeatable gains across comparable recipes and quality safeguards. It would weaken if the effect disappears after human review or conventional controls perform just as well. The material reviewed describes product capabilities and mechanisms, not the Mistral pilot’s itemised economics.
 
 ## What to check through 2028
 

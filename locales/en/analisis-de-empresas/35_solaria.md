@@ -2,7 +2,7 @@
 title: "Solaria: what do we know about a battery’s return?"
 description: "What the arbitrage figures for a Solaria plant show and how to measure the economic contribution of its optimiser."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Solaria: what do we know about a battery’s return?"
 video_date: 2026-12-21
@@ -118,6 +118,16 @@ The main indicator would be incremental net margin over the period, accompanied 
 The test could weaken the value hypothesis if a simple rule matched or exceeded the optimiser’s net margin using the same data. It could support the hypothesis if the advantage persisted out of sample and exceeded additional costs at an acceptable level of risk. The result would need to show how much of the difference came from forecasts, execution or human intervention. Without that separation, an operational improvement cannot be attributed entirely to AI.
 
 Solaria’s published data establish a plant with observed gross revenue and a corporate strategy of investing in storage. They also show infrastructure contracts and growth targets of a different scope. The missing figure for assessing the software is the margin difference against a comparable alternative. Publishing it alongside the costs and limits of the test would turn a technological expectation into an economic hypothesis readers could examine.
+
+## Five gigawatt-hours, with commissioning still ahead
+
+The new platform changes the scale of the case while preserving the distinction between an announced investment and an operating asset. Solaria announced a total investment of €440 million for 5 GWh of batteries hybridised with Spanish solar plants, with commercial operation expected by the end of 2028. At full deployment it estimates about €140 million in annual cash flow attributable to the company. [The Capital Markets Day announcement](https://solariaenergia.com/en/solaria-launches-spains-largest-hybrid-battery-platform-raises-2029-ebitda-target-to-560-million/) gives both the timetable and cash-flow figure, so each should be read as a plan and a forward estimate.
+
+The industrial logic is to reuse land and grid connections at existing plants. Solaria says hybridisation needs less capital than a standalone installation, avoids more than two years of permitting and reduces exposure to grid-charging restrictions. That comparison describes the alternative the company chose to avoid. It also shows why available generation, grid access and charging hours constrain the design. Nominal capacity in GWh does not show dispatch hours, achieved prices or the number of cycles each battery can complete.
+
+The release estimates a two-year payback for plants already operating in Castile and León. It does not disclose investment, arbitrage revenue, degradation, availability or balancing costs by site. The figure should not be extrapolated automatically to all 5 GWh. Nor is it realised cash flow, because the announced rollout is staged and depends on commissioning and actual use.
+
+A later assessment should separate each phase. It would need connected capacity, MWh actually charged and discharged, market revenue, degradation cost, downtime and financing. The counterfactual is selling solar electricity without a battery or building standalone storage. If existing grid connections avoid costs and batteries capture sufficient price spreads without curtailing generation, hybridisation may justify its capital. If useful hours, prices or availability fall short, permitting savings alone will not make up the cash-flow gap. The announcement does not yet resolve that sensitivity.
 
 ## From purchase to operating capacity
 

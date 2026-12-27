@@ -4,7 +4,7 @@ seo_title: Atlas Copco · What does air cost at the end of the line?
 description: Atlas Copco sells predictive control for compressors by subscription. How to measure savings per cubic metre while maintaining pressure at the last tool.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -142,6 +142,16 @@ The chart uses a hypothetical room with a 500 kW baseline peak in the billed int
 The test needs interval meter demand, delivered pressure and flow, each compressor’s states and starts, alarms, energy use and production changes. Compare equivalent weeks and log manual interventions. A lower-production shift could reduce the peak without any contribution from the algorithm. Also calculate the power charge using the actual tariff, total energy and backup-air costs.
 
 The operational limit is protecting pressure and continuity. If delaying a start leaves a line short of flow, a lower peak does not offset the interruption. Define a pressure threshold, minimum reserve and human override rule before predictive control is enabled. Report both peak kW and episodes below the minimum. The corporate report provides an aggregate lifetime CO₂e estimate, not a demand curve, period or bill comparison. Matched peak, production and cost data could change the thesis. The aggregate figure does not establish local savings.
+
+## Test the controller at the compressor-room level
+
+Central control has a clear industrial mechanism. At an automotive manufacturer with ten compressors spread across multiple rooms, Atlas Copco says Optimizer 4.0 connected the air networks and dryers, kept pressure within a narrow band and selected the machine mix. [The automotive case](https://www.atlascopco.com/en-us/compressors/news-and-stories/automotive-company) attributes annual savings of 290,000 kWh and €58,000 in cost to the installation. The decision unit is not an individual compressor, but the network that must deliver enough flow without leaving machines running unloaded.
+
+Other official cases show that outcomes depend on demand patterns. [The ceramic installation](https://www.atlascopco.com/en-ke/compressors/news-and-stories/technical-ceramic) had 800 kW of total compressor power and reduced specific energy requirement from 0.12 to 0.11 kWh per cubic metre, with stated annual savings of 132,000 kWh. [The fast-moving consumer goods producer](https://www.atlascopco.com/en-lv/compressors/news-and-stories/fmcg-producer) recorded 12.1 percent savings in a three-to-four-week trial, combining lower energy use with a pressure reduction. These are supplier-published customer cases, not a guarantee that every compressor room will achieve the same figure.
+
+The alternative is to sequence equipment with existing controls, fixed pressure and operator oversight. [The Optimizer product sheet](https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-arab-emirates/documents/Optimizer-4.0-Leaflet.pdf#page=1) describes pressure control, efficient-machine priority, scheduled shutdown and consumption tracking. The change can save energy by reducing unloaded hours, but lower pressure is valid only if the production line still receives its minimum flow. A lower-load shift could also explain part of the result, so production and pressure must be compared alongside kWh.
+
+A useful test should measure energy per cubic metre delivered, pressure at the end of the network, peak power, unloaded hours and maintenance cost. Production, schedule and electricity tariff should be held comparable. The risk is a false economy that lowers pressure and causes a downstream stoppage. Published cases support the view that system coordination can deliver substantial savings at specific installations. They do not isolate the predictive component from the controller’s other functions or disclose the distribution of results across customers. Renewal should depend on local net measurement after fees, service and support.
 
 ## A million tonnes and the missing timeline
 

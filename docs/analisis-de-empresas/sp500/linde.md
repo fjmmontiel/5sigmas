@@ -4,7 +4,7 @@ seo_title: Linde · Cómo aplica la IA
 description: Programar la producción de una unidad de separación de aire · Anticipar cuándo reponer depósitos de clientes
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: linde-video.mp4
@@ -179,6 +179,16 @@ Un plan alternativo puede cambiar el perfil de consumo sin cambiar el consumo to
 La precisión de previsión puede mejorar en promedio y empeorar para clientes con mayor coste de urgencia. Una evaluación puede ponderar errores por consecuencias observadas, manteniendo también una medida física sin ponderar. Las ponderaciones deben definirse antes de revisar resultados. Cuando una incidencia grave es poco frecuente, un promedio económico favorable requiere una evaluación adicional de servicio.
 
 Para escalar, el propietario puede presentar una cuenta por instalación con volumen elegible, diferencia de coste y coste de incorporación. Una suma global necesita excluir beneficios duplicados y considerar fechas de entrada. Las instalaciones sin datos suficientes pueden quedar fuera de la estimación central y figurar en un escenario separado. Esto permite distinguir lo medido de lo proyectado al tomar la siguiente decisión.
+
+## La predicción se justifica cuando estabiliza la planta
+
+Linde vincula su caso de IA con una limitación física del proceso. Las válvulas pueden derivar, atascarse o filtrar, creando control inestable, consumo extra y paradas. [Su reporte de sostenibilidad de 2025](https://assets.linde.com/-/media/global/corporate/corporate/documents/sustainable-development/2025-sustainable-development-report.pdf#page=41) describe ValveWatch como un sistema de aprendizaje automático que analiza señales en tiempo real, clasifica desviaciones y señala causas probables. La empresa informa despliegue en más de 40 instalaciones de separación de aire e hidrógeno. Esto demuestra extensión operativa, aunque el reporte no cifra kWh ahorrados, fallos evitados ni coste por planta.
+
+La alternativa a la detección continua es una inspección periódica o intervención después de una alarma. El valor depende de que la advertencia llegue antes de afectar pureza, presión o disponibilidad, y de que el técnico pueda confirmar una causa accionable. Una válvula señalada como defectuosa puede requerir calibración de instrumento o reflejar un cambio de condiciones, no desgaste. Por eso el mecanismo de clasificación importa tanto como la detección.
+
+El capital de Linde ilustra otro aspecto del modelo. [La inversión en Phoenix](https://www.linde.com/news-and-media/2026/linde-to-invest-%241-billion-to-support-major-u%2C-d-%2Cs%2C-d-%2C-semiconductor-facility-expansion) compromete $1.000 millones para dos unidades nuevas que complementarán tres existentes y suministrarán gases ultrapuros a fábricas de semiconductores. [El informe anual de 2025](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/full-year-financial-reports/2025-annual-report-to-shareholders.pdf#page=20) reporta ventas de $33.986 millones, beneficio operativo de $8.923 millones y gasto de capital de $5.261 millones. Son magnitudes agregadas del grupo, no una partida atribuible a mantenimiento predictivo. [El proyecto de Rourkela](https://www.linde.com/news-and-media/2024/linde-expands-agreement-with-steel-authority-of-india-limited) añadió una unidad de separación de 1.000 toneladas por día junto a dos unidades ya a plena capacidad. [El proyecto Blue Point](https://www.linde.com/news-and-media/2025/linde-signs-long-term-agreement-to-supply-industrial-gases-to-world-scale-low-carbon-ammonia-facility-in-louisiana) plantea más de $400 millones y puesta en marcha en 2029. [El plan climático de Linde](https://assets.linde.com/-/media/global/corporate/corporate/documents/sustainable-development/linde-climate-transition-plan.pdf#page=17) define metas de reducción de intensidad para 2028 y emisiones absolutas para 2035. Estas cifras reflejan inversiones, objetivos y servicio continuo, no ingresos atribuibles a ValveWatch.
+
+La prueba económica debe comparar disponibilidad, consumo por tonelada de producto, alarmas confirmadas, horas de intervención y coste de mantenimiento por sitio. Si la detección reduce inestabilidad sin elevar inspecciones falsas, puede proteger el rendimiento de plantas intensivas en capital. La fuente pública acredita uso y mecanismo, no el ahorro incremental por IA ni el contrafactual frente al mantenimiento convencional.
 
 ## Gobierno y señales hasta 2028
 

@@ -4,7 +4,7 @@ seo_title: Atlas Copco · ¿Cuánto cuesta el aire al final de la línea?
 description: Atlas Copco ofrece predicción por suscripción para coordinar compresores. Cómo medir el ahorro por metro cúbico sin perder presión en la última herramienta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -159,6 +159,16 @@ El gráfico usa una sala hipotética con una punta base de 500 kW en el interval
 La prueba necesita demanda por intervalo, presión y caudal entregado, estados y arranques de cada compresor, alarmas, consumo energético y cambios de producción. Compare semanas equivalentes y anote intervenciones manuales. Un turno con menos producción podría bajar la punta sin contribución del algoritmo. Calcule además el cargo con la tarifa real, la energía total y el coste de aire de respaldo.
 
 El límite operativo es proteger presión y continuidad. Si retrasar un arranque deja a una línea sin caudal, una punta menor no compensa la interrupción. Defina umbral de presión, reserva mínima y regla de anulación humana antes de activar control predictivo. Informe tanto máximos de kW como episodios bajo el mínimo. La memoria corporativa ofrece una estimación agregada de CO₂e a vida útil, pero no curva de demanda, periodo ni comparación de factura. Datos emparejados de punta, producción y coste podrían cambiar la tesis. La cifra agregada no acredita ahorro local.
+
+## El controlador se evalúa en la sala de compresores
+
+El control centralizado tiene un mecanismo industrial claro. En una instalación de un fabricante de automóviles con diez compresores distribuidos en varias salas, Atlas Copco dice que Optimizer 4.0 conectó las redes de aire y secadores, mantuvo la presión en una banda estrecha y seleccionó la combinación de máquinas. [El caso de automoción](https://www.atlascopco.com/en-us/compressors/news-and-stories/automotive-company) atribuye al cambio 290.000 kWh de ahorro anual y €58.000 menos de coste. La unidad de decisión no es el compresor individual, sino la red que debe entregar caudal suficiente sin dejar equipos funcionando descargados.
+
+Otros casos oficiales ilustran que el resultado depende del perfil de demanda. [La instalación cerámica](https://www.atlascopco.com/en-ke/compressors/news-and-stories/technical-ceramic) tenía 800 kW de potencia total y bajó su consumo específico de 0,12 a 0,11 kWh por metro cúbico, con un ahorro anual declarado de 132.000 kWh. [El fabricante de bienes de consumo](https://www.atlascopco.com/en-lv/compressors/news-and-stories/fmcg-producer) registró 12,1% de ahorro en una prueba de tres a cuatro semanas, combinando menor consumo y reducción de presión. Son casos de cliente publicados por el proveedor, no una garantía de que cualquier sala reproduzca la misma cifra.
+
+La alternativa es secuenciar equipos con controles existentes, presión fija y supervisión del operador. [La ficha técnica del Optimizer](https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-arab-emirates/documents/Optimizer-4.0-Leaflet.pdf#page=1) describe presión, prioridad de máquinas eficientes, parada programada y seguimiento del consumo. El cambio puede ahorrar energía al reducir horas descargadas, pero la presión más baja solo es válida si la línea de producción conserva su caudal mínimo. Un turno con carga menor también puede explicar parte del resultado, así que hay que comparar producción y presión junto a kWh.
+
+Una prueba útil debe medir energía por metro cúbico entregado, presión al final de la red, potencia máxima, horas descargadas y coste de mantenimiento. Debe conservar la producción, el horario y la tarifa de electricidad. El riesgo es una falsa economía que reduzca la presión y cause una parada downstream. Los casos publicados respaldan que la coordinación del sistema puede dar ahorros considerables en instalaciones concretas. No aíslan el componente predictivo de otras funciones del controlador ni publican distribución de resultados entre clientes. La renovación debería depender de medición local neta de cuota, servicio y soporte.
 
 ## Un millón de toneladas y el calendario que falta
 

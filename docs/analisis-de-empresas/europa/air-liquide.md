@@ -4,7 +4,7 @@ seo_title: Air Liquide · Decidir qué planta produce y cuándo sale el camión
 description: Producción · Repartir la carga entre plantas conectadas · Distribución · Priorizar entregas de gas líquido
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: air-liquide-video.mp4
@@ -161,6 +161,16 @@ En el tercer trimestre de 2026 Air Liquide comunicó ingresos de 7.259 millones 
 El plan BEYOND combina objetivos de crecimiento, rentabilidad y asignación de capital. La empresa aspira a un rendimiento recurrente del capital empleado superior al 11 % en 2030, según la definición del plan. Para evaluar la contribución de la IA convendría observar los resultados por actividad antes de vincularlos a una meta de grupo. La inversión industrial, los precios, la demanda y las adquisiciones pueden mover el retorno agregado. [Plan BEYOND][beyond]
 
 En diciembre de 2026 Air Liquide anunció un acuerdo de suministro a largo plazo para la futura acería Collie de Generation Steel, en Australia Occidental. El acuerdo contempla una instalación de producción in situ que la compañía construirá, poseerá y operará. El anuncio menciona operación automatizada y mantenimiento predictivo. El suministro previsto puede evitar ciertos desplazamientos de transporte, pero la instalación es futura y el comunicado no publica un ahorro realizado. La ubicación física del suministro puede cambiar la economía antes de considerar cualquier modelo. [Acuerdo de Collie, 18 de diciembre][collie]
+
+## La recomendación que el operador decidió rechazar
+
+El planificador propone desplazar la producción a una planta con electricidad más barata. El responsable del turno sabe que esa noche van a cerrar la carretera por la que saldría la cisterna. Rechaza el cambio. ¿Cómo quedaría registrada esa decisión al calcular el ahorro? Si se conserva solo la ruta elegida, se pierde la oportunidad de saber qué información le faltaba al sistema.
+
+La [carta de inteligencia artificial de Air Liquide](https://www.airliquide.com/sites/airliquide.com/files/2026-05/group-artificial-intelligence-charter.pdf#page=1) exige supervisión humana y rendición de cuentas. Una forma de llevar ese principio al despacho sería registrar el plan inicial, la hora del cambio, el motivo y el resultado de la entrega. Con esos datos se podrían separar las intervenciones que evitan un incumplimiento de las que perpetúan una ruta habitual aunque exista una alternativa más barata.
+
+La empresa describe otro ejemplo de cómo asignar una intervención. En [su informe de innovación](https://www.airliquide.com/stories/integrated-annual-report/innovating-and-our-customers-and-patients), explica que desde la primera semana de tratamiento identifica a pacientes con apnea del sueño en riesgo de abandonarlo. En ambos casos una predicción cambia a quién se dedica tiempo. En el reparto de gas, el resultado que habría que comprobar es si anticipar la intervención permitió entregar a tiempo sin recurrir a un viaje urgente.
+
+En [el primer semestre de 2026](https://www.airliquide.com/group/press-releases-news/2026-07-28/h1-2026-results-acceleration-second-quarter-air-liquide-combines-growth-continuous-performance), el grupo declaró cerca de 300 millones de euros en eficiencias y una mejora interanual de 110 puntos básicos en el margen operativo, excluidos los efectos de energía y PPA. Para acotar qué parte podría corresponder al despacho, compararía rutas equivalentes con el mismo nivel de servicio y sumaría a la electricidad el coste de los kilómetros adicionales y los envíos de emergencia. Una anulación bien fundada puede figurar como escaso uso del sistema y ser la decisión más rentable del turno.
 
 ## La prueba que decidiría la expansión
 
