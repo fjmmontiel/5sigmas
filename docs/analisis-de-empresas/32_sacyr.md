@@ -2,7 +2,7 @@
 title: "Sacyr: del vídeo del colector a la decisión de intervenir"
 description: "Qué separa la cobertura de una cámara, la codificación de daños y un parte de trabajo usable."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Sacyr: del vídeo del colector a la decisión de intervenir"
 video_date: 2026-12-21
@@ -150,6 +150,20 @@ El EBITDA de Agua fue de 54,558 millones de euros frente a 45,563 millones en 9M
 Esta distinción cambia la lectura del crecimiento. La cifra de negocios incluye actividad de construcción que no aparece en el denominador del margen publicado. El EBITDA corresponde a toda la línea Agua, con contratos de tratamiento, desalación y reutilización, entre otras actividades. El informe no desglosa cuánto aporta VIDIA ni cuánto cuesta operarla. La mejora del margen no permite deducir una reducción de horas de inspección. Para vincular ambas cosas harían falta costes y volúmenes del flujo en contratos comparables.
 
 Tampoco sería válido dividir el EBITDA de Agua por los metros inspeccionados en Vitoria. Se combinaría un resultado de división de nueve meses con una campaña de 2022. El dato de Vitoria describe alcance de captura y el EBITDA agrega negocios de distinto tipo. Una estimación del efecto económico de VIDIA debería partir de los contratos donde se usa, el trabajo que sustituye o añade y el coste de las decisiones que cambian.
+
+## La misma grieta, medida desde el otro extremo
+
+Un operario graba el colector de subida y otro lo recorre de bajada. El primero anota una grieta a 30 metros del pozo de entrada. El segundo la sitúa a 70 metros del suyo. Si el tramo mide 100 metros y ambos contadores están calibrados, las dos marcas podrían corresponder al mismo daño. Dos informes perfectamente legibles bastarían para mandar dos veces a la cuadrilla al mismo sitio.
+
+Por eso interesa una indicación pequeña de la [guía de inspección de la EPA](https://www.epa.gov/sites/default/files/2020-02/documents/cmom_guide_for_collection_systems.pdf#page=50). Al registrar defectos, la distancia debe quedar referida al pozo de partida. La guía también recomienda considerar la limpieza antes de inspeccionar. En una segunda pasada con la tubería despejada, el sistema podría identificar daños que antes quedaban ocultos. Atribuir esa mejora a una actualización del modelo confundiría las condiciones de captura con la capacidad de reconocer defectos.
+
+Una prueba barata consiste en invertir el sentido de una segunda inspección de control. El sistema tendría que vincular las imágenes a un tramo y una orientación, conservar ambos vídeos y proponer una única visita cuando coincidan posición y tipo de daño. Dos grietas próximas obligan a revisar la coincidencia antes de fusionar órdenes. El coste de cerrar la segunda por error puede superar el de repetir el viaje.
+
+¿Cuánto vale adelantar un parte? La [cartera de Agua](https://sacyr.com/-/sacyr-resultados-9m-2026/prensa) alcanzó los 8.089 millones de euros en los nueve primeros meses de 2026, un 16 % más que en diciembre de 2025. El [informe financiero](https://sacyr.com/documents/121856245/174261937/RESULTS%2BREPORT%2B9M-2026.pdf/2bfa2a79-961e-0a5e-9d1d-452d6b4a947c?download=true&t=1793725344909&version=1.0#page=4) sitúa el 90,5 % del EBITDA del grupo en activos concesionales. Para el gestor de un contrato importa una cláusula mucho más pequeña. Si cobra por kilómetro inspeccionado, ampliar la cobertura puede elevar la facturación. Si recibe una cantidad fija por mantener la red, el incentivo puede estar en evitar una segunda visita.
+
+La experiencia de Sacyr con predicción de carreteras ofrece comparación sobre mantenimiento, no evidencia directa sobre alcantarillado. Apromac tiene presupuesto de medio millón de euros y busca predecir degradación en carreteras de España, Chile, Colombia y México para planificar reinversiones [ficha de Apromac](https://sacyr.com/-/apromac-1). La memoria de innovación describe Carretera Inteligente, que combina cámaras, tráfico, meteorología y algoritmos predictivos para ordenar riesgos [memoria de innovación de Sacyr](https://sacyr.com/documents/d/sacyr-corp/memoria-innovacion-2024-es-1#page=8). InRoad Evo escaló el prototipo a 11 dispositivos con sensores de inclinación y temperatura [ficha InRoad Evo](https://sacyr.com/-/inroad-evo-inteligencia-artificial-al-servicio-de-la-seguridad-de-las-carreteras). El portal de innovación agrupa proyectos de datos de agua, edificios y carreteras [cartera de innovación de Sacyr](https://sacyr.com/es/innovacion). Son casos que muestran experiencia en sensores y priorización, pero no validan por transferencia la tasa de acierto de VIDIA.
+
+La aceptación debe ocurrir en el contrato que recibirá la orden, no en la pantalla del analista. Un informe generado automáticamente puede reducir el tiempo de captura y seguir esperando validación, presupuesto o acceso al colector. Por eso la línea temporal debería incluir revisión municipal, prioridad asignada, aprobación del parte y ejecución de la reparación. Un ahorro de horas solo es operativo si no crea una cola posterior más grande. La prueba debe conservar también los vídeos sin daños y los que el modelo no logra clasificar para que su tasa de éxito no excluya los casos difíciles.
 
 ## La decisión antes de ampliar
 

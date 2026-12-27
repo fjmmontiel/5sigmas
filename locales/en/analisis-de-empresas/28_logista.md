@@ -2,7 +2,7 @@
 title: "Logista: from barcode to delivery route"
 description: "How NACEX moves from parcel registration to delivery and what first-attempt delivery measures."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Logista: from barcode to delivery route"
 video_date: 2026-12-21
@@ -130,6 +130,16 @@ A test would compare equivalent days using usual and optimised planning. It woul
 The evaluation would include licences, support and time spent reviewing proposals. If the system reduces kilometres but increases delays, both consequences need to be valued. If the 94% first-delivery rate improves because vehicles leave the depot more punctually, the contribution belongs to the change observed upstream. If routes using optimised planning reduce repeat attempts under equivalent conditions, there would be a firmer basis for attributing part of the benefit to the planner.
 
 The Meliana sign and the hours of A and B remind us that each stop has its own conditions. An app can bring together data and suggest a sequence. The courier needs to resolve changes that arise during the day. The outcome that matters to Logista becomes visible when the parcel arrives, the attempt is recorded and the additional work needed to complete delivery is clear.
+
+## The coordinate has to reach the right door
+
+A geocoded address only helps if it takes the courier to the right entrance. Logista’s scale means that a small improvement per shipment can accumulate value, but it also multiplies the cost of a repeated error. In fiscal 2025 it recorded 1,809 million euros in economic sales, up 3%, and 13,536 million in total revenue, while adjusted EBIT fell 1.9% to 378 million [Logista annual results](https://www.logista.com/en/home/media/press-releases/20251106.html). Higher activity alone does not prove that route planning makes a delivery cheaper.
+
+The corporate structure matters when interpreting those figures. Logista Integral says the holding company does not operate directly and activity is carried out through its operating company and other group entities [Logista Integral accounts](https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/financial-reports/en/4.%20CCAA%20Logista%20Integral%20SA%20FY25%20ENG.pdf#page=45). A correct-address metric should preserve shipment unit, operating company, service type and location. If the model proposes a coordinate and an operator fixes it before loading, that cost differs from a wrong destination that makes the driver search or return.
+
+The declared network exceeds 200,000 delivery points across six European countries, spanning pharmacies, temperature-controlled transport and parcel businesses [distribution and sustainability profile](https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/en/7.%20Informe%20de%20Sostenibilidad%20Logista%202025%20-%20English.pdf#page=20). These routes should not be combined into one average without distinguishing constraints. A refrigerated pharmaceutical delivery has different windows and traceability from a convenience-goods drop. An average improvement could hide deterioration in the flow with the greatest operational risk.
+
+The alternative to more complex geocoding may be to confirm doubtful addresses with the sender before dispatch. To decide, Logista should compare correct destinations before departure, search minutes, extra kilometres, failed deliveries and contacts per hundred shipments. The denominator should be an eligible delivery and unique destination, not the number of scans. If prior corrections lower detours and failures without increasing customer calls, automation adds value. If exceptions or late confirmations erase the saving, a simple check for low-confidence addresses may cost less. Published financial results do not yet isolate the impact of Journey or geocoding.
 
 ## The coordinate still has to get to the door
 

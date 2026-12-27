@@ -2,7 +2,7 @@
 title: "Bankinter and the AI that prioritises business banking tasks"
 description: "What Bankinter's business banking agents demonstrate and how to measure their value for a pending signature."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Bankinter and the AI that prioritises business banking tasks"
 video_date: 2026-12-21
@@ -132,6 +132,16 @@ The next expansion should be evaluated in comparable companies and during period
 The bank could publish a short table with the eligible population, assignment, event coverage, timely resolution and contacts with the manager. It could add reviewed errors and cost per resolved task. Interpretation would require the period, uncertainty in the estimate and simultaneous product changes. In a before-and-after comparison, a commercial campaign or a change in the payment calendar could alter the result. Comparable assignment offers a stronger basis.
 
 The available evidence confirms that Bankinter has added a prioritisation feature to its Business Banking channel and reports frequent use among a portion of the companies using it. The public figures describe reach and activity, with an expansion planned. The economic question remains how much it costs to resolve one additional task and what improvement the customer obtains. A signature completed on time, with the right authorisation and fewer unnecessary contacts, would offer an answer that requests alone cannot provide.
+
+## From alert to authorised signature
+
+It is four in the afternoon and two transfers have yet to go through. One needs a second signature. The other exceeds an available limit. A reminder to the authorised signatory could get the first payment through before the cut-off. On the second, it would return a problem the signatory cannot solve by signing. Bankinter drew this distinction when it [launched its business app](https://www.bankinter.com/webcorporativa/sala-de-comunicacion/noticias/institucional/bankinter-lanza-una-nueva-aplicacion-movil-para-sus-clientes-empresas). The activity log already separated transactions awaiting funds or a change in limits from those awaiting a signature.
+
+Where could an agent help? The [Bankinter Empresas app](https://www.bankinter.com/empresas/app-bankinter-empresas) already brings together orders from several companies so that users can sign or cancel them. An agent could identify which orders can still meet the deadline, work out who can act next and explain what is missing. To measure time saved, compare two groups with the same permissions, deadlines and availability of signatories. Both would keep the ability to sign across companies. Only one would see the recommendation.
+
+Sequence matters too. In a separate document workflow, [Logalnet](https://www.bankinter.com/empresas/logalnet-firma-comunicacion-digital) lets users specify a signing order or allow everyone to sign independently. When a sequence is mandatory, the clock for the second signatory should start when the first one finishes. Assigning all the earlier waiting time to the second person would misdiagnose the delay and reward an agent for sending premature reminders.
+
+The bank still has to receive confirmation. [Bankinter and Telefónica](https://www.bankinter.com/webcorporativa/sala-de-comunicacion/noticias/negocio/bankinter-se-alia-con-telefonica-para-enviar-mensajes-mas-seguros-y-confiables-a-sus-clientes) describe how RCS messages deliver one-time codes to confirm payments and transfers. Telefónica’s figure of more than 270,000 messages a day covers its messaging service for the bank. Measuring the agent’s contribution requires a different count. Of every hundred orders that could still meet the deadline, how many had all the required signatures by the cut-off? Any gain accompanied by more subsequent cancellations or reminders sent to the wrong signatory would warrant revisiting the priority rule.
 
 ## When a digital signature arrives too late
 

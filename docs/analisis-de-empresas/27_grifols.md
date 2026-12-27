@@ -2,7 +2,7 @@
 title: "Grifols. Qué ahorra la IA cuando controla la climatización de una planta"
 description: "Qué consumo de climatización se midió en Parets y qué queda por comprobar tras la extensión a Clayton."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Grifols. Qué ahorra la IA cuando controla la climatización de una planta"
 video_date: 2026-12-21
@@ -138,6 +138,16 @@ El EBITDA ajustado es una medida del conjunto de la actividad. Para relacionar u
 La escala ayuda a poner límites a las inferencias. Los 485.000 MWh de 2025 representan toda la electricidad comunicada por el grupo. El porcentaje de Parets corresponde a una parte de los usos de un emplazamiento. Aplicar el 15 % al total equivaldría a suponer que toda la electricidad procede de la climatización cubierta y que todas las instalaciones obtienen el mismo resultado. Las fuentes no respaldan esos supuestos. Incluso dentro de Diagnostic, la cifra de 26.481 MWh incluye consumos que quedan fuera del perímetro del proyecto.
 
 Una cuenta defendible sumaría los ahorros medidos de cada edificio, mantendría separados los ajustes y evitaría duplicar efectos de otras inversiones. Después valoraría los kWh a sus tarifas y restaría los costes incrementales. Si el resultado se presentara como mejora del margen, tendría que reconciliarse con las partidas financieras correspondientes. Esta cadena permite distinguir una iniciativa útil para la operación de una aportación material a los resultados del grupo.
+
+## Por qué puede bajar la intensidad y subir el consumo
+
+En 2025 Grifols consumió 1.046.000 MWh, un 3,5 % más que el año anterior. Al dividir por ventas, el signo cambia. Cada millón de euros de ingresos requirió 139 MWh, un 0,8 % menos. El [balance energético del grupo](https://www.grifols.com/documents/6155530/6156338/informe%2Bejecutivo_2025_EN.pdf/2db0eef4-1b9e-de8b-e1a3-b7a29fa3d45c?t=1779879859614#page=24) recoge ambas cifras junto al despliegue de sistemas de IA para optimizar el consumo. Bastaría con vender a un precio más alto el mismo volumen de producto para mejorar la segunda cifra sin apagar una sola máquina.
+
+La primera comprobación sería reconstruir el perímetro año a año con la [serie de informes de sostenibilidad](https://www.grifols.com/en/sustainability-reports). Una ampliación puede mover el contador incluso antes de la primera venta. En [Lliçà de Vall](https://www.grifols.com/documents/6155538/7702668/np-20250716-en.pdf/5dc4bfa7-f781-b7d7-aedd-373da819f338?t=1752646828367#page=1), Grifols anunció una inversión de 160 millones de euros y prevé comenzar a operar en 2030 con electricidad de origen renovable. En [San Diego](https://www.grifols.com/documents/6155538/7907041/np-20251016-en.pdf/eb6c2527-bd85-0ffc-ca78-e314ebbd58d4?t=1760615702125#page=1), en cambio, ya había empezado la producción de reactivos de diagnóstico en una planta automatizada de 73.541 pies cuadrados tras las autorizaciones de la FDA. El origen de la electricidad, el arranque de una fábrica y el ajuste del aire acondicionado afectan a cuentas distintas.
+
+Incluso elegir el litro como denominador exige decidir dónde medirlo. La [red de Egipto](https://www.grifols.com/en/view-news/-/news/egypt-achieves-self-sufficiency-in-plasma-derived-medicines-thanks-to-grifols) abarca centros de donación, un laboratorio, una planta de fraccionamiento y un nodo logístico. El [plan de expansión](https://www.grifols.com/en/view-news/-/news/grifols-reorganizes-its-operating-model-to-accelerate-execution-of-its-strategic-roadmap) fijaba objetivos de recogida anual de un millón de litros en 2026 y tres millones en 2029. Si crece la recogida y se mantiene el caudal de la planta, dividir el consumo de la planta entre litros recogidos simulará una mejora que sus equipos nunca produjeron.
+
+El [informe semestral de 2025](https://www.grifols.com/documents/6155530/7706427/EEFF%2BIntermedios%2BGrifols%2B30.06.2025%2BING.pdf/7241a139-e7b4-a11f-881b-0be56edd03c1?t=1753802226704#page=53) atribuye parte del avance del margen bruto hasta el 39,1 % a un menor coste por litro de plasma. Para saber cuánto aportó el control térmico, aislaría en un mismo edificio dos periodos con clima, turnos y litros procesados comparables. Alternaría la regulación habitual y la asistida dentro del rango de operación aprobado. A la diferencia de energía por lote aceptado le descontaría el coste de sensores, mantenimiento y revisiones. Si al volver a los horarios convencionales ajustados se mantiene el ahorro, la planta habrá encontrado una mejora que puede conservar sin pagar por predicciones.
 
 ## La evidencia que permitiría decidir
 

@@ -2,7 +2,7 @@
 title: "MERLIN Properties: what turns reserved capacity into rental income"
 description: "How available data centre capacity translates into rent and what AI in buildings can measure."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "MERLIN Properties: what turns reserved capacity into rental income"
 video_date: 2026-12-21
@@ -130,6 +130,16 @@ For the shopping centre, one possible test would alternate periods of convention
 The comparator should include a well-configured conventional BMS. If adjusting schedules delivers almost all the savings, that finding changes the economic case for the model. If the additional control reduces consumption at equal comfort and availability, avoided kWh can be valued at the applicable energy cost. Licences, maintenance and implementation costs would then need to be deducted. Results should include days when the model consumes more.
 
 An asset-level report would distinguish a persistent improvement from a favourable week. Uncertainty matters when the observed difference is small relative to normal building variation. If an equivalent comparator cannot be maintained, the conclusion would need to describe the recorded consumption change and the interventions that coincided with it. The data would still be useful for operations, while attribution would remain open.
+
+## Leased capacity does not remove commissioning risk
+
+MERLIN closed 2025 with 565 million euros in revenue and 416 million euros in EBITDA. It also reported an additional 66 MW IT leased and full occupancy of phase one of its data-centre plan [2025 operating results](https://ir.merlinproperties.com/en/excellent-year-for-merlin-with-10-growth-in-noi-and-strong-operational-momentum-in-data-centers/). The combination matters because a contract signals demand, while stabilised rent depends on the building being delivered, connected and accepted against its specifications. Leased future capacity is not the same as rent already earned.
+
+The company is developing Zaragoza-WIND with 144 MW IT planned and an announced investment of 1.225 billion euros. The design states 87% renewable self-consumption and WUE 0.0, meaning water-free cooling for IT equipment [Zaragoza-WIND project details](https://www.merlinproperties.com/prensa/merlin-aragon-proyecto-autoconsumo-renovable-data-centers/). These are project specifications and targets, not observed consumption across a complete operating period. A valid comparison needs measurements from the finished building, actual occupancy, computing load and weather conditions.
+
+Bilbao-Arasur offers another concrete reference. MERLIN reports planned capacity above 162 MW, PUE of 1.15 and WUE of 0.00 [Bilbao-Arasur campus update](https://www.merlinproperties.com/dia-a-dia/seguimos-avanzando-en-el-desarrollo-de-nuestro-data-center-campus-en-bilbao-arasur/). PUE relates total data-centre energy to energy delivered to IT equipment. A low figure suggests less overhead, but does not state total cost, hourly emissions or water use across the whole campus. Those boundaries need to stay separate when comparing facilities.
+
+The decision to keep investing depends on delivery dates, power-connection costs, technical acceptance and effective contracts. The Getafe centre holds ENS High and ISO 9001, 14001, 50001 and 27001 certifications [Getafe centre certifications](https://www.merlinproperties.com/prensa/merlin-edged-recibe-cinco-certificaciones-de-aenor-en-un-acto-celebrado-en-su-data-center-de-getafe/). They add security, management and energy controls, but do not guarantee future availability or efficiency. Instead of accelerating every building, MERLIN can phase capacity to match demand and grid access. If milestones slip, financing costs arrive before rent. The evidence that would resolve this tension is occupied operational capacity by phase, with acceptance dates, measured consumption and rent collected.
 
 ## Back to Bilbao
 

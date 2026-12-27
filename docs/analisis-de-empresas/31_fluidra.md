@@ -2,7 +2,7 @@
 title: "Fluidra: cuando la piscina avisa al socorrista"
 description: "Qué demuestra el uso de Lynxight en una piscina y qué falta para medir su aportación al negocio de Fluidra."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Fluidra: cuando la piscina avisa al socorrista"
 video_date: 2026-12-21
@@ -130,6 +130,16 @@ La planificación por ocupación tendría su propia prueba. Se compararían hora
 La hipótesis económica se debilitaría si el sistema añadiera trabajo de revisión sin decisiones útiles adicionales o si los cambios de planificación no superaran sus costes. Podría sostenerse si las mejoras observadas, con una referencia comparable, justificaran instalación, licencia, formación y soporte. Un resultado favorable en un centro no garantiza el mismo saldo en otro. La intensidad de uso, las herramientas existentes y el coste de integración pueden cambiar la cuenta.
 
 Para Fluidra la prueba termina en sus propios registros. Harían falta ingresos de distribución o servicios efectivamente reconocidos, costes comerciales y de soporte, o información suficiente sobre la participación para evaluar su retorno. Mildenhall aporta un caso de uso anterior a la inversión. Newport documenta una adjudicación futura al proveedor. La ronda de diciembre acredita financiación de Lynxight. Juntos muestran actividad alrededor de una tecnología conectada con el negocio de piscinas. La aportación concreta al resultado de Fluidra sigue pendiente de una medición que distinga esas tres historias.
+
+## La alarma necesita una respuesta humana verificable
+
+Fluidra ha invertido en Lynxight para detección de situaciones de riesgo en piscinas, pero la tasa anunciada de detección no equivale a un rescate ni a una respuesta dentro del plazo. La cuenta de Fluidra indica que en 2025 facturó 2.184 millones de euros, logró 501 millones de EBITDA ajustado y completó un objetivo de 100 millones de euros de ahorros del plan de simplificación [resultados de Fluidra en 2025](https://www.fluidra.com/press-room/press-release/fluidra-delivers-strong-2025-results-advancing-its-strategic-priorities/). Esas cifras sitúan la capacidad financiera y operativa del grupo, pero no son el retorno de una instalación de Lynxight.
+
+La prueba debe seguir cada alerta desde el inicio observado del evento hasta la comprobación en el agua. El registro necesita zona, afluencia, dotación, hora de detección, destinatario, confirmación, llegada del socorrista y resultado. Una alerta falsa puede interrumpir una vigilancia; un evento no detectado puede no entrar en la métrica del proveedor. La revisión independiente debe buscar ambos tipos, no contar únicamente avisos recibidos. También hay que distinguir detección correcta de intervención y de desenlace seguro.
+
+El comparador práctico mantiene el protocolo de salvamento y el mismo personal, y alterna sesiones similares con y sin sistema. Mediría respuestas humanas oportunas por cien eventos elegibles y minutos desde inicio hasta comprobación, con la severidad y el área registradas. La alternativa de cámaras adicionales o mejor distribución del personal puede resolver un punto ciego sin añadir un modelo nuevo. Si Lynxight detecta antes pero el socorrista está ocupado en otra zona, el valor se limita a una señal que nadie puede atender.
+
+La decisión de ampliar debería requerir mejora sostenida en respuestas a tiempo y ausencia de pérdida de cobertura en otras zonas. El coste total debe incluir instalación, formación, falsos avisos, privacidad y mantenimiento. Las cuentas consolidadas muestran recursos del grupo para innovar, no evidencia de eficacia operacional de este sistema. Tampoco se debe atribuir a Fluidra una reducción de incidentes sin una base comparable y una definición pública de resultado. El siguiente dato decisivo sería un piloto por sesión que informe alertas válidas, eventos omitidos y tiempos de respuesta, con un protocolo aprobado de antemano.
 
 ## La alerta no termina cuando vibra el reloj
 

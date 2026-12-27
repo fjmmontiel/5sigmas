@@ -2,7 +2,7 @@
 title: "Acerinox · Inspección de superficie y calidad predictiva"
 description: "Cómo distinguir volumen de inspección de la calidad predictiva y el retrabajo en la planta."
 date: 2026-12-03
-date_modified: 2026-12-26
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Acerinox · Inspección de superficie y calidad predictiva"
 video_date: 2026-12-21
@@ -132,6 +132,20 @@ Los 17 millones pertenecen al pilar completo. El informe no ofrece una partida s
 En los nueve meses hasta septiembre de 2026, Acerinox comunicó un EBITDA consolidado de 470 millones de euros, un 46 % más que los 321 millones del mismo periodo de 2025. De ese total, 411 millones correspondieron a inoxidable y 59 millones a aleaciones. La compañía estimó en 24 millones el impacto directo del conflicto en Oriente Medio por mayores costes de energía y transporte. Son cifras del grupo y de sus divisiones para nueve meses. La comunicación no descompone el cambio de EBITDA por defectos evitados. [Acerinox, resultados 9M26 ante la CNMV][A10]
 
 El resultado depende también de precios, demanda, mezcla de productos, utilización y costes. Una mejora local puede quedar oculta por movimientos mayores del mercado. A la inversa, una subida de EBITDA puede coincidir con una iniciativa de calidad sin que esta explique la subida. Para vincular la decisión de planta con la cuenta económica hacen falta volúmenes recuperados, coste incremental y una referencia comparable. Las cuentas consolidadas aportan contexto sobre el negocio que financia la inversión.
+
+## Un defecto visto no equivale a una tonelada recuperada
+
+Una estación de inspección puede detectar una marca antes de que el acero salga de fábrica, pero la decisión económica empieza después. Acerinox produce acero inoxidable y aleaciones en varias plantas y procesos, desde fusión hasta laminación y acabado. Sus informes explican esas etapas y el uso de chatarra como entrada principal [archivo oficial de informes anuales](https://www.acerinox.com/en/shareholders-and-investors/economic-and-financial-information/annual-information/). Para evaluar una inspección superficial, el denominador útil es tonelada conforme entregada, con acabado, espesor y familia de producto comparables.
+
+El grupo comunicó para 2025 producción de acero inoxidable de 1.783.496 toneladas métricas y 82.835 toneladas de aleaciones de alto rendimiento [cifras consolidadas de Acerinox](https://www.acerinox.com/en/acerinox/our-company/acerinox-in-figures/). Esa escala no permite atribuir detecciones o ahorros a una cámara particular. El EBITDA ajustado del primer trimestre de 2026 alcanzó 119 millones de euros [resultados del primer trimestre de 2026](https://www.acerinox.com/en/press-room/news-and-press-releases/acerinox-reports-an-adjusted-ebitda-for-q1-of-119-million-euros/). En el primer semestre la producción de acería llegó a 1,03 millones de toneladas y el beneficio neto fue de 77 millones de euros [resultados semestrales](https://www.acerinox.com/en/press-room/news-and-press-releases/acerinox-earns-77-million-in-the-first-half-overcoming-the-18-million-losses-in-the-same-period-of-2025/). Los periodos muestran que una línea puede variar por recuperación, mezcla y demanda, factores que también afectan el número de defectos observados.
+
+Roldán consolidó dos trenes de laminación en un horno de recalentamiento y atribuye a esa inversión reducción de energía y emisiones [perfil de la planta Roldán](https://www.acerinox.com/en/acerinox/global-presence/roldan/). Es un ejemplo de mecanismo y resultado de proceso distinto a la visión artificial. La alternativa a un nuevo clasificador puede ser ajustar la línea, mejorar parámetros de acabado o aumentar muestreo humano. Una comparación debe registrar defecto confirmado, falso positivo, defecto omitido, velocidad de línea y toneladas apartadas, junto al coste de revisión y retrabajo.
+
+Acerinox Europa opera una planta integrada con capacidad de acería de un millón de toneladas métricas y abastece productos planos a Europa y material para plantas de largos del grupo [archivo oficial de informes anuales](https://www.acerinox.com/en/acerinox/global-presence/acerinox-europa/). Acerinox fija para 2030 una reducción del 44,76 % en emisiones de alcance 1 y 2 frente a 2021 y del 15 % en alcance 3 [política climática y objetivos del grupo](https://www.acerinox.com/en/sustainability/environment/climate-change-and-energy/). La empresa declara que alinea esos objetivos con los principios de SBTi y que cada unidad de negocio tiene metas específicas que consideran sus condiciones operativas [objetivos climáticos por unidad](https://www.acerinox.com/en/sustainability/environment/climate-change-and-energy/). Estos datos contextualizan la planta y las condiciones del material, pero no son una medida de defectos evitados.
+
+La decisión de ampliar visión artificial debería depender de coste por tonelada conforme y de defectos críticos omitidos. Si el sistema reduce retrabajo manteniendo la tasa de escapes, el despliegue tiene base. Si la línea ya produce pocos defectos y la revisión adicional cuesta más que el material recuperado, limitar la inspección a familias de acabado de mayor riesgo puede ser la opción racional. La evidencia pública examinada no aísla un retorno atribuible al modelo de calidad.
+
+La ventana de observación debe cruzar turnos, cambios de bobina y arranques, porque las superficies y la luz cambian con el ritmo de producción. Cada alerta necesita quedar unida al lote y a una disposición final, como liberar, reprocesar o desechar. De lo contrario, el sistema puede parecer preciso contando marcas que no alteran la calidad comercial. La revisión de falsos negativos también exige volver a inspeccionar muestras sin alerta. Mantener el método actual en un carril comparable ofrecería una referencia más defendible que contrastar con un mes de diferente mezcla.
 
 ## La decisión antes de ampliar
 
