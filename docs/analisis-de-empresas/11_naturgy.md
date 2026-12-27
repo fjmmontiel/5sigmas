@@ -2,7 +2,7 @@
 title: "Naturgy y la IA que orienta las inspecciones"
 description: "Cómo UFD usa mediciones de red para orientar inspecciones y qué evidencia permite valorar su efecto económico."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Naturgy y la IA que orienta las inspecciones"
 video_date: 2026-12-21
@@ -142,6 +142,18 @@ Electricidad España registró 733 millones de euros de EBITDA en ese periodo fr
 La tabla de inversiones de crecimiento asigna a Electricidad España 85 millones de euros frente a 92 millones en el periodo comparable. Esta cifra excluye otras categorías de inversión. En abril de 2026 UFD anunció un mínimo de 1.218 millones hasta 2029 para reforzar y digitalizar la red española. El plan abarca actuaciones diversas y depende del marco regulatorio. Mezclarlo con el CAPEX de nueve meses produciría una comparación entre un compromiso plurianual y un desembolso de distinto perímetro. [Informe 9M26, inversiones][cnmv] · [Naturgy, plan UFD 2026–2029][plan]
 
 El plan 2025–2027 había contemplado 6.400 millones de inversión de grupo, de los que 3.300 millones correspondían a redes de distribución. Es una previsión anterior y de alcance diferente al plan español de UFD. Ninguna publicación desglosa licencias, capturas, revisión humana y mantenimiento de modelos. Para valorar cada proyecto hace falta una cuenta propia que distinga inversión inicial de gasto recurrente. [Naturgy, informe 2024, plan de inversión, p. 131][plan24]
+
+## Una llamada, una inspección y una central de ciclo combinado
+
+El caso de fraude de UFD debe leerse como una parte de la operación digital de Naturgy y no como evidencia suficiente de que toda automatización ya produce ahorro. En la declaración de responsabilidad de 2025, la sección Redes describe una plataforma de atención con IA generativa para distribución eléctrica y de gas. Sus objetivos son pasar de una gestión reactiva a una proactiva, automatizar auditorías de calidad de llamadas y automatizar contactos entrantes. En otro párrafo, la empresa califica como proyecto la asistencia de IA al operador de ciclos combinados. La [declaración corporativa de 2025](https://stproportalcorporativo.blob.core.windows.net/uploads/2026/02/ANEXO-IPP-Naturgy-INDI-y-CONSO-2025.pdf#page=142) distingue así entre capacidad implementada y trabajo aún en desarrollo.
+
+Esa distinción es útil para priorizar. En fraude, la métrica central debe ser detección confirmada por inspección, con falsos positivos y coste de visita incluidos. En atención, importan resolución al primer contacto, espera, repetición y escalado a una persona. En generación, una lista de comprobación asistida solo tiene valor si mejora seguridad, consistencia o tiempo de respuesta durante arranques frecuentes. Esos denominadores no son intercambiables.
+
+La alternativa a automatizar cada etapa es conservar intervención humana donde la incertidumbre o el riesgo operativo sean altos y desplegar apoyo en tareas repetitivas. La siguiente decisión debería pedir una línea base por proceso, periodo y población, además de reglas claras para anular recomendaciones. El documento muestra varias aplicaciones y estados de avance, pero no cuantifica un retorno conjunto ni prueba que la IA de atención, fraude y generación comparta resultados. Mantener separados los casos evita atribuir a un piloto beneficios de una plataforma ya operativa.
+
+En cada caso conviene registrar la versión del sistema, el equipo responsable y las excepciones manuales. Sin esa trazabilidad, una mejora observada puede deberse a cambios de procedimiento o plantilla y no al modelo. El mismo cuidado aplica a sesgos de idioma y a llamadas que requieren explicación personalizada.
+
+También es necesario mantener una cohorte de referencia estable y documentar las llamadas excluidas para evitar que cambios de mix aparenten una mejora.
 
 ## La prueba que decidiría una ampliación
 

@@ -4,7 +4,7 @@ description: "Cómo British Airways usa itinerarios de conexión para asignar pu
 lang: es
 seo_title: "IAG: quién decide dónde aparca el avión cuando peligra una conexión"
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 video_date: 2026-12-21
 video: 14_iag-video.mp4
 video_poster: 14_iag-video.jpg
@@ -146,6 +146,18 @@ Para separar los dos efectos conservaríamos la primera reserva y la hora real d
 El gráfico reparte un coste hipotético de integración y operación entre diez mil viajeros. Los 200 € por enlace ya descuentan los costes adicionales de atender ese viaje. Si las esperas que se trasladan a otros vuelos cuestan otros 400 € en total, el umbral pasa de diez a doce conexiones. Si el ahorro por viajero cae a 100 € y se mantienen esos 400 €, harían falta veinticuatro. Lo decisivo es qué viajeros se benefician y a quién se traslada la espera.
 
 En las cuentas buscaríamos pagos a hoteles y proveedores, transporte, equipaje y costes incrementales de la nueva reserva. Un asiento vacío en un vuelo de BA y un billete comprado a otra compañía pueden resolver el mismo problema a precios muy distintos. Tampoco sumaríamos automáticamente el precio completo del billete original. El pasajero ya lo había pagado. Para valorar la fidelidad futura haría falta observar si vuelve a comprar y comparar su comportamiento con el de viajeros similares.
+
+## Los veinte minutos que cambian una conexión en Heathrow
+
+El análisis de conexiones no puede tratar cada minuto recuperado como un minuto de capacidad reutilizable. En Heathrow, British Airways opera desde las terminales 3 y 5, y el viajero debe llegar a la puerta al menos 20 minutos antes de la salida. Los tiempos mínimos dependen del itinerario y del aeropuerto. La [guía de conexiones de British Airways](https://www.britishairways.com/content/information/airport-information/flight-connections) muestra por qué la decisión de retener o proteger una conexión está limitada por recorrido entre terminales, seguridad, equipaje y cierre de embarque.
+
+Una evaluación de una herramienta de predicción debería empezar por la población de itinerarios que podían conectarse, no solo por quienes llegaron tarde. Para cada caso, se registrarían hora prevista de llegada, puerta asignada, tiempo de traslado, embarque, maleta y vuelo alternativo. El resultado debe separar conexiones salvadas, pasajeros retenidos que finalmente perdieron el vuelo y clientes perjudicados por una demora innecesaria. Si solo se cuenta el número de conexiones protegidas, se oculta el coste de retrasar el avión y el efecto sobre pasajeros ya a bordo.
+
+La alternativa es aplicar umbrales de conexión publicados y escalar excepciones a un equipo coordinador que conozca el estado del vuelo entrante, la ocupación y la siguiente salida. Un modelo aporta algo si anticipa con más precisión qué conexiones pueden alcanzarse y qué demora es proporcionada, con datos disponibles antes de cerrar puertas. La explicación pública de BA ofrece restricciones prácticas, no una medición del desempeño de IAG ni prueba de que una predicción concreta evite costes. La utilidad debe medirse por pasajero y operación, incluyendo equipaje y compensaciones, no solo por puntualidad del vuelo retenido.
+
+También hay que registrar cuándo se tomó la decisión. Una recomendación acertada que llega después de cerrar la puerta no puede salvar esa conexión, aunque el pronóstico haya clasificado bien el riesgo.
+
+El coste de oportunidad incluye conexiones de otros pasajeros que dependen del mismo avión y deben quedar en el balance.
 
 ## El resultado que cambiaría la tesis
 

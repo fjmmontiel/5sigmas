@@ -2,7 +2,7 @@
 title: 'ArcelorMittal: medir el acero a tiempo para decidir en planta'
 description: La trazabilidad y la geometría de palanquillas en Gijón y los límites económicos de extender la optimización industrial.
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "ArcelorMittal: medir el acero a tiempo para decidir en planta"
 video_date: 2026-12-21
@@ -158,6 +158,14 @@ La figura es una cuenta hipotética por cada mil palanquillas. En los tres estad
 Una evaluación debería incluir también los falsos positivos y las desviaciones que el sistema no detectó. Una falsa alarma puede provocar mediciones duplicadas o alterar la secuencia de producción. Una omisión puede dejar avanzar material con una condición que luego exige selección o reproceso. El denominador debe ser todas las palanquillas elegibles, no solo aquellas que recibieron una alerta. La métrica principal podría ser toneladas de reproceso por mil palanquillas, comparadas entre turnos o líneas equivalentes con y sin uso de la nueva señal.
 
 La tesis se fortalecería si la intervención redujera de forma repetible el reproceso por mil piezas sin elevar el coste total ni trasladarlo a una etapa posterior. Perdería fuerza si las piezas alertadas se corregían igualmente con inspección ordinaria o si la mejora dependía de una campaña excepcional. El identificador hace posible seguir esa cadena. La publicación corporativa todavía no entrega la serie que permitiría calcularla.
+
+## De la huella de corte al rechazo de una bobina
+
+ATRACKSYST identifica piezas mediante huellas de oxicorte, pero el siguiente escalón de valor industrial es conectar identidad, estado y decisión de producción. ArcelorMittal describe una colaboración con AWS para llevar sensores, visión por computador y aprendizaje automático al punto de producción en instalaciones de 14 países. El [anuncio de automatización industrial con AWS](https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-strategic-collaboration-with-aws-to-drive-industrial-automation-and-lower-carbon-construction-globally) presenta una cartera de capacidades, no un resultado ya alcanzado en cada planta. Conviene mantener esa diferencia al comparar con el sistema de trazabilidad de Gijón.
+
+Hay evidencia de dos mecanismos próximos. ArcelorMittal dice que su equipo global de I+D reúne alrededor de 100 especialistas en IA y que su plataforma Sentinel predice fallos de maquinaria con una precisión declarada del 100%. La [descripción de innovación y casos de IA](https://corporate.arcelormittal.com/innovation) incluye además algoritmos para optimizar líneas de producción. Son afirmaciones corporativas sobre capacidades concretas, pero la página no publica población evaluada, periodo ni tasa de falsas alarmas para Sentinel. Esa falta impide traducir la cifra promocional a disponibilidad de planta o ahorro comprobado.
+
+En Resende, Standard Coil ofrece una medición más concreta. Tras inspeccionar más de 43.000 bobinas, la empresa atribuye al sistema 89% de asertividad, 99,70% en su índice de calidad, 30% menos reproceso y 70% menos roturas de stock. El [caso de inspección de bobinas con IA](https://brasil.arcelormittal.com/sala-imprensa/noticias/brasil/arcelormittal-usa-inteligencia-artificial-para-aprimorar-inspecao-de-qualidade-de-bobinas-de-aco-na-unidade-de-resende-rj) es una referencia operativa, aunque corresponde a otra instalación y otro producto. Para Gijón, la prueba decisiva sería enlazar cada identificación con una corrección, un reproceso o una pieza liberada, frente al control anterior. Más sensores o más modelos no garantizan por sí solos menos defectos, y las cifras de Resende no deben trasladarse como si fueran resultados de ATRACKSYST.
 
 ## Qué observación cambiaría la conclusión
 

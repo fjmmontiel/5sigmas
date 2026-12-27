@@ -2,7 +2,7 @@
 title: "Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?"
 description: "Una reserva y un cambio de vuelo permiten seguir qué sistemas usa Amadeus y qué ingresos pueden atribuirse a cada capa."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Amadeus. ¿Quién ejecuta la reserva cuando el viaje empieza en un chat?"
 video_date: 2026-12-21
@@ -145,6 +145,14 @@ Cada ruta tendría su ingreso neto atribuible y sus costes. En distribución hab
 Un cálculo ilustrativo ayuda a fijar el umbral. Supongamos 10.000 solicitudes en cada grupo y 8.000 cambios resueltos correctamente en ambos. Si el canal habitual cuesta 40.000 € y el asistido 36.000 € antes de integración, el coste operativo por resolución sería 5 € y 4,50 €. Si la integración y su mantenimiento imputados al periodo suman 6.000 €, el coste asistido completo subiría a 5,25 €. Estas cantidades son supuestos propios y carecen de relación con costes publicados por Amadeus. El ahorro operativo de 4.000 € no cubriría los 6.000 € adicionales.
 
 El resultado cambiaría si el asistente resolviera más casos correctamente o si la integración se reutilizara con menor coste por cliente. También cambiaría si aumentaran los recontactos, las ofertas inválidas o los suplementos mal comunicados. Para evaluar retorno empresarial compararía el margen incremental retenido por Amadeus con el coste de desarrollo y despliegue durante un horizonte definido. El ahorro de la aerolínea y el ingreso de Amadeus son resultados distintos y pueden distribuirse de forma desigual.
+
+## El retraso que aún deja tiempo para cambiar de puerta
+
+El presupuesto de investigación ayuda a entender la capacidad de Amadeus, pero no demuestra que un sistema concreto haya reducido retrasos o costes. La empresa informa €1.400 millones de inversión bruta en I+D durante 2025 y más de cien patentes concedidas al año. Su página de investigación enumera búsqueda y reserva con IA, predicción de retrasos, gestión de disrupciones y asignación de puertas. La [investigación y los casos de uso de Amadeus](https://amadeus.com/en/innovation/research) conectan inversión tecnológica con decisiones reconocibles en el viaje.
+
+El siguiente paso analítico es seguir una decisión hasta su efecto. Para predicción de retrasos, se debe comparar el aviso con la hora real y medir cuánto antes permite actuar. Para gestión de disrupciones, la unidad de valor puede ser pasajeros recolocados con menos espera, equipaje correctamente encaminado o capacidad de puerta liberada. Cada indicador requiere una base comparable por ruta, aeropuerto y tipo de incidencia. Una mejora media puede esconder errores concentrados en itinerarios de conexión o temporadas de alta demanda.
+
+La alternativa es una regla operativa más simple, como priorizar conexiones amenazadas según tiempo restante y disponibilidad de plazas. Un modelo merece preferencia solo si mejora la decisión con los mismos datos, expone incertidumbre y no desplaza trabajo de revisión a aerolíneas o agentes. El gasto de I+D muestra escala y compromiso de investigación, no rentabilidad de cada aplicación ni una ventaja automática frente a otros proveedores. El criterio de expansión debe ser impacto medido en el flujo del pasajero y del operador, no el volumen de proyectos de laboratorio.
 
 ## Qué observar en 2027–2028
 

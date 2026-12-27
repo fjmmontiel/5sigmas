@@ -2,7 +2,7 @@
 title: "Telefónica: faster network design leaves the activation date open"
 description: "Fractal speeds up network project preparation at Vivo. What its figures measure and how to test the effect on cost and activation."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Telefónica: faster network design leaves the activation date open"
 video_date: 2026-12-21
@@ -151,6 +151,14 @@ I would add engineering and review hours, fiber, civil works, equipment and rewo
 If the allocated tool cost fell to €30,000, the assisted total would be €885,000 and cost per node about €9,833. The conclusion depends on equivalent volume, quality and capacity. If some nodes were activated earlier, I would estimate incremental margin during the time gained separately. If construction delayed both groups equally, I would assign no earlier revenue to design.
 
 The favorable hypothesis would lose support if cost per node did not fall, diversity proved worse or corrections consumed the hours freed. An intermediate result is also possible. Design arrives sooner and the team handles more requests, while activation time stays unchanged. That extra capacity can have value if there is a project backlog and additional hiring is avoided.
+
+## When can the network act without approval?
+
+Telefónica’s figures support a claim of portfolio progress, but they should not be blended as if they measured the same date or autonomy level. The company reported 12 Level 4 use cases at the end of 2025 and later described more than 500 AI use cases in production, 15 of them at Level 4. The [autonomous networks overview](https://www.telefonica.com/es/sala-comunicacion/blog/redes-autonomas-inteligencia-artificial-telefonica/) reflects a later state; the [end-2025 Level 4 update](https://www.telefonica.com/es/sala-comunicacion/prensa/telefonica-acelera-transformacion-hacia-redes-autonomas-alcanza-12-casos-nivel-4/) explains that assessment is split across network domains and processes.
+
+For a specific operation, autonomy means something different in planning, testing, deployment and repair. A useful comparison records which decision is automated, what authority the team retains, and how often an action needs intervention or rollback. A case that autonomously repairs a bounded fault does not prove autonomy across the whole network or better experience for every customer. A level label is not enough if service quality falls or risk moves to another layer.
+
+The alternative is automation with human approval for high-impact changes and deterministic rules for repetitive tasks. Scaling should depend on faults avoided, average recovery time, rolled-back changes and customer-perceived quality, separated by domain and market. Telefónica publishes a trajectory and a classification method, but the case counts do not report those outcomes for every use case. Growth in the portfolio shows more operational capability in use; it does not yet support attributing a uniform return to each AI case.
 
 ## What to watch in 2027–2028
 

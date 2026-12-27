@@ -2,7 +2,7 @@
 title: "Amadeus. Who executes the booking when the trip starts in a chat?"
 description: "A booking and a flight change reveal which Amadeus systems participate and which revenues can be attributed to each layer."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Amadeus. Who executes the booking when the trip starts in a chat?"
 video_date: 2026-12-21
@@ -125,6 +125,14 @@ Each route would have attributable net revenue and costs. Distribution would inc
 An illustrative calculation helps set the threshold. Suppose there are 10,000 requests in each group and 8,000 changes correctly resolved in both. If the usual channel costs €40,000 and the assisted channel €36,000 before integration, operating cost per resolution would be €5 and €4.50. If integration and maintenance allocated to the period total €6,000, the assisted channel's full cost would rise to €5.25. These are our assumptions and have no connection to costs published by Amadeus. The €4,000 operating saving would not cover the additional €6,000.
 
 The result would change if the assistant correctly resolved more cases or if the integration could be reused at lower cost per customer. It would also change if repeat contacts, invalid offers or incorrectly communicated charges increased. To assess business return I would compare the incremental margin retained by Amadeus with development and deployment costs over a defined horizon. The airline's saving and Amadeus revenue are different outcomes and may be distributed unevenly.
+
+## A delay forecast that leaves time to change gates
+
+Research spending helps explain Amadeus’s capabilities, but it does not show that a particular system has reduced delays or costs. The company reports €1.4 billion in gross R&D investment during 2025 and more than 100 patents granted each year. Its research page lists AI-supported search and booking, delay prediction, disruption management and optimal gate assignment. The [Amadeus research and use cases page](https://amadeus.com/en/innovation/research) connects technology investment to decisions that matter during a journey.
+
+The next analytical step is to follow a decision through to its effect. For delay prediction, compare the alert with the actual time and measure how much earlier it enables action. For disruption management, value might mean passengers rebooked with less waiting, baggage routed correctly or gate capacity freed. Each measure needs a comparable baseline by route, airport and disruption type. An average improvement can hide errors concentrated in connecting itineraries or peak periods.
+
+A simpler operating rule is the alternative, such as prioritising threatened connections by remaining time and seat availability. A model deserves preference only if it improves the decision using the same data, exposes uncertainty and does not shift review work to airlines or agents. R&D spending shows scale and research commitment, not the return on each application or an automatic advantage over other providers. Expansion should depend on measured effects on passenger and operator workflows, not the number of laboratory projects.
 
 ## What to watch in 2027–2028
 

@@ -2,7 +2,7 @@
 title: "Cellnex. When can another antenna fit on the same tower?"
 description: "How digital twins inform an engineering decision and what would need to be measured to attribute a saving to AI."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Cellnex. When can another antenna fit on the same tower?"
 video_date: 2026-12-21
@@ -124,6 +124,14 @@ The favourable hypothesis would lose strength if avoided visits reappear as late
 Measuring new revenue would require following identifiable contracts and customer presences. A faster response may be valuable to a customer even if the co-location would have happened anyway. The increment attributable to the tool would be the difference from what would have happened without it. Inflation, new construction and mobile network growth can move revenue through other channels.
 
 The available evidence shows a substantial deployment of twins in Spain and an explicit intention to extend the solution. It also documents fieldwork to build models and AI capabilities that may facilitate management. The path from assisted capture to an approved decision remains to be measured, including visits, corrections and costs. That account would establish when another antenna fits more readily into the plan and when repeating the investment is worthwhile.
+
+## The tower visit a digital twin might save
+
+Cellnex has modelled more than 8,000 sites in Spain with its digital twin and plans to invest over €30 million to expand it to France, Poland, Italy and the UK. The climate plan links the model to antenna and coverage simulation, fewer site visits, safety and a shared data source. The [digital twin description](https://www.cellnex.com/app/uploads/2026/10/Cellnex-Climate-Transition-Plan.pdf#page=21) sets out a testable industrial hypothesis: prepare an intervention or validate a configuration change before sending staff to a site.
+
+Measurement should start with the workflow. For each site, compare preparation hours, visits avoided, corrections due to inaccurate data, time to customer delivery and differences between the virtual and physical configuration. Fewer journeys count as an improvement only if the simulation preserves coverage, capacity and safety. Savings need to be net of image capture, plan updates and reconciliation with customer records.
+
+Cellnex places this initiative within an agenda of more than 50 transformation initiatives that also includes operating efficiency, digital processes and lease control, according to its [industrial platform presentation](https://www.cellnex.com/app/uploads/2026/04/Cellnex-Equity-Story-26.pdf#page=23). That number is not the digital twin’s return. CRETA is a separate case combining 5G, remote measurement and AI to study traffic and emissions in three Spanish areas, as summarised in the [CRETA use case](https://www.cellnex.com/es-es/casos-uso/creta/). It shows Cellnex participating in data projects with other partners, but it does not validate the tower twin. Field inspection remains necessary for physical changes and critical discrepancies. Geographic expansion should depend on quality and cost per site, not only the number of models created.
 
 ## When the digital twin falls behind
 

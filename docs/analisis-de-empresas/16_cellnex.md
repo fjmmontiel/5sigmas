@@ -2,7 +2,7 @@
 title: "Cellnex. Cuándo cabe otra antena en la misma torre"
 description: "Cómo los gemelos digitales preparan una decisión de ingeniería y qué habría que medir para atribuir un ahorro a la IA."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Cellnex. Cuándo cabe otra antena en la misma torre"
 video_date: 2026-12-21
@@ -144,6 +144,14 @@ Una hipótesis favorable perdería fuerza si las visitas evitadas reaparecen com
 Para medir nuevos ingresos habría que seguir contratos y presencias de clientes identificables. Una mejora en el tiempo de respuesta puede ser valiosa para el cliente aunque la colocación se hubiera realizado igualmente. El incremento atribuible a la herramienta sería la diferencia frente a lo que habría ocurrido sin ella. La inflación, las nuevas construcciones y el crecimiento de redes móviles pueden mover los ingresos por otras vías.
 
 La evidencia disponible muestra un despliegue considerable de gemelos en España y una intención explícita de extender la solución. También documenta trabajos de campo para construir modelos y capacidades de IA que pueden facilitar la gestión. Queda por medir el recorrido desde una captura asistida hasta una decisión aprobada, con sus visitas, correcciones y costes. Esa cuenta permitiría saber cuándo otra antena cabe mejor en la planificación y cuándo merece la pena repetir la inversión.
+
+## La visita a una torre que se podría evitar
+
+El gemelo digital de Cellnex modela más de 8.000 emplazamientos en España y la empresa prevé invertir más de 30 millones de euros para extenderlo a Francia, Polonia, Italia y Reino Unido. El plan climático vincula ese modelo con simulación de antenas y cobertura, menos visitas, seguridad y una fuente compartida de datos. La [descripción del gemelo digital](https://www.cellnex.com/app/uploads/2026/10/Cellnex-Climate-Transition-Plan.pdf#page=21) establece una hipótesis industrial verificable: preparar una intervención o validar un cambio de configuración antes de desplazar personal.
+
+La medición debe comenzar por el flujo de trabajo. Por cada emplazamiento se pueden comparar horas de preparación, visitas evitadas, correcciones por datos incorrectos, tiempo hasta la entrega al cliente y diferencias entre la configuración virtual y la real. Una reducción de desplazamientos solo cuenta como mejora si la simulación mantiene cobertura, capacidad y seguridad. Los ahorros deben netear el coste de capturar imágenes, actualizar planos y reconciliar fuentes de clientes.
+
+Cellnex sitúa esta iniciativa dentro de una agenda con más de 50 iniciativas de transformación, que también incluye eficiencia operativa, procesos digitales y control de arrendamientos, según su [presentación de plataforma industrial](https://www.cellnex.com/app/uploads/2026/04/Cellnex-Equity-Story-26.pdf#page=23). Esa cifra no es el retorno del gemelo. CRETA es otro caso, con 5G, medición remota e IA para analizar tráfico y emisiones en tres áreas españolas, como resume el [caso de uso CRETA](https://www.cellnex.com/es-es/casos-uso/creta/). Sirve para mostrar que Cellnex participa en proyectos de datos con otros socios, pero no valida el gemelo de torre. La alternativa de inspección en campo sigue siendo necesaria para cambios físicos y discrepancias críticas. La expansión geográfica debería depender de calidad y coste por sitio, no solo del número de modelos creados.
 
 ## Qué pasa cuando el gemelo digital se queda atrás
 

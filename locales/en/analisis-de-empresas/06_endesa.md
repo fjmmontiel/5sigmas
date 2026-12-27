@@ -2,7 +2,7 @@
 title: 'Endesa and AI: from anomaly to maintenance diagnosis'
 description: "What the Endesa and Comillas studies contribute to maintenance and how to measure their value separately from grid investment."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Endesa and AI: from anomaly to maintenance diagnosis"
 video_date: 2026-12-21
@@ -112,6 +112,16 @@ The comparison would need to separate the effects of new measurements, staffing 
 The economic hypothesis would weaken if additional reviews consumed more resources than they saved or if the relevant decisions were already being made in time by the usual method. It would gain support if the model produced additional timely, verifiable findings sufficient to cover integration, support and human work. A small sample could leave the conclusion open even with favourable results.
 
 Endesa’s documentation establishes a history of research, a management platform and retrospective cases with specific findings. It also makes investment and remuneration in the network business visible. The link between alerts, decisions and costs for a defined fleet remains to be measured. That is the evidence needed to move from the promise of better-informed maintenance to an attributable economic estimate.
+
+## The fault the crew was already going to find
+
+PASTORA should be assessed against the network’s actual inspection and maintenance work, not against an operation with no controls. Endesa reports more than 320,000 kilometres of lines serving 12.8 million customers. Its response already combines inspections, preventive maintenance, medium-voltage automation, remote control and reinforcement of critical components, according to the [official network plan description](https://www.endesa.com/es/prensa/sala-de-prensa/noticias/eficiencia-energetica/medioambiente/105-millones-euros-control-forestal-mantenimiento-inspeccion-red-verano). That context matters because an algorithmic alert adds value only when it changes a decision in time that the normal process would have made later or missed.
+
+A comparison could follow assets and line sections with similar risk. For each alert, the record should include a confirming inspection, the defect found, the intervention required, time to action and the duration or reach of any outage avoided. It must also count alerts with no defect and failures the model did not flag. Looking only at published hits would bias the denominator and hide the cost of extra site visits.
+
+A rule based on vegetation, weather or history may be enough when the signal is clear and cheap to apply. PASTORA would have an advantage if it prioritises work across hundreds of thousands of kilometres and increases useful findings per crew-hour while preserving safety and coverage. The announced €105 million for forest control, maintenance and inspection shows the scale of the operation, but it is neither a budget attributable to the model nor an AI return. Until its incremental effect over current practice is measured, the project supports network digitalisation but does not by itself prove profitable predictive maintenance.
+
+The comparison should also distinguish an outage avoided from work brought forward. If an asset was already due for inspection that week, an earlier alert may improve coordination without preventing a failure. Savings arise only when the change against the normal plan reduces a consequence or net cost.
 
 ## Which PASTORA alert warrants a work order?
 

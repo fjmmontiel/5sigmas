@@ -4,7 +4,7 @@ description: "Cómo se usa el modelo para seleccionar transferencias y cómo lee
 lang: es
 seo_title: "Banco Sabadell y la IA que ayuda a decidir qué transferencia revisar"
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 video_date: 2026-12-21
 video: 17_sabadell-video.mp4
 video_poster: 17_sabadell-video.jpg
@@ -149,6 +149,16 @@ La etiqueta final debe venir de una revisión independiente y permanecer abierta
 El denominador sería todas las transferencias que podían entrar en la comparación durante el periodo, no solo las seleccionadas por el modelo. Banco y equipo de fraude compararían el modelo y las reglas sobre la misma población, incluyendo avisos coincidentes y operaciones que ninguno señaló. Además de casos por mil, publicarían importes netos evitados y minutos de demora de pagos legítimos. La métrica por casos no debe sustituir la económica, porque un fraude pequeño y uno grande pesan distinto.
 
 El modelo ganaría apoyo si añade fraudes detenidos a tiempo sin producir demoras legítimas desproporcionadas y si el saldo neto mejora después de costes de revisión y recuperaciones. La tesis se debilitaría si las reglas ya encuentran los mismos casos o si el aumento de pagos retenidos desplaza el daño a clientes sin reducir pérdidas. Los 55 casos publicados dan un punto de partida para investigar, no la comparación incremental que resolvería esa decisión.
+
+## Una compra autorizada también puede ser sospechosa
+
+El caso de detección de fraude y el pago agéntico deben evaluarse como controles distintos. El primero intenta identificar operaciones sospechosas en una población de pagos y decidir qué revisar. El segundo prueba que un agente puede iniciar y ejecutar una compra dentro de límites autorizados. Sabadell informó en octubre de 2026 de una transacción real con tokenización, passkeys y autenticación biométrica. La [prueba de pago agéntico de Sabadell](https://comunicacion.grupbancsabadell.com/sala-de-prensa/banco-sabadell-completa-su-primer-pago-real-con-agent-pay-de-mastercard/) aporta evidencia sobre autorización y ejecución segura, no sobre cuántos fraudes detecta un modelo ni cuántos pagos legítimos bloquea.
+
+Para decidir si ampliar la detección, el banco necesita comparar el modelo y las reglas sobre las mismas operaciones. El denominador debe incluir transacciones sin alerta, señales coincidentes, fraude confirmado, falsos positivos y pérdidas finalmente recuperadas. Además de casos por mil pagos, conviene observar importe neto evitado, demora a clientes legítimos y minutos de revisión. Un sistema puede aumentar detecciones y aun así empeorar el resultado si deriva demasiadas operaciones inocuas o llega después de que el dinero salga.
+
+La alternativa a sustituir reglas es mantener controles deterministas para patrones conocidos y usar el modelo para priorizar combinaciones nuevas, con explicación y revisión humana en decisiones de alto impacto. El anuncio de pago muestra una arquitectura con límites y autenticación, que puede servir de referencia para separar identidad, autorización y detección. No prueba que esas salvaguardas estén conectadas al detector descrito en el artículo. La decisión de expansión necesita resultados por cohorte y un registro de daños evitados y fricción añadida, no una extrapolación entre dos capacidades de IA distintas.
+
+La información publicada sobre el pago agéntico aporta una pista de diseño útil: el cliente establece límites previos y la operación usa tokenización, passkeys y autenticación biométrica. En el control antifraude, cada capa debe dejar un registro auditable de qué señal activó la revisión, quién autorizó la liberación y si la decisión se corrigió después. Así se puede separar una operación legítima autenticada de una señal que el modelo clasificó mal. La adopción de un nuevo canal también puede cambiar el perfil de transacciones y exigir recalibración. Un piloto exitoso de compra segura demuestra que la transacción pudo completarse bajo ese esquema; no estima cómo se comportaría ante miles de casos adversos.
 
 ## Tres decisiones para la siguiente revisión
 
