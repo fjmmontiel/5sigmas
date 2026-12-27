@@ -4,7 +4,7 @@ seo_title: Foxconn Industrial Internet · ¿Defecto o reflejo?
 description: FII describe la inspección óptica con AION. Calculamos cómo influyen los falsos avisos y los defectos omitidos en el coste de revisar una placa.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -56,6 +56,11 @@ En [su informe anual de 2025](https://mirror.fii-foxconn.com/static/upload/2026/
 ## Dos maneras de equivocarse con una fotografía perfecta
 
 Un conector puede estar intacto y ocupar la posición que correspondía a otro. Una cámara centrada en arañazos y soldaduras defectuosas podría aceptar los dos. En ese caso hace falta comparar la disposición de la placa con la lista de materiales de la orden de fabricación. Si el cliente cambia de revisión a mitad del turno, el mismo conector puede pasar de correcto a incorrecto sin que cambie un solo píxel.
+
+<figure>
+  <img src="/assets/images/foxconn-industrial-internet/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="cámara de inspección usada para medir uniones de soldadura">
+  <figcaption>Cámara de inspección de una máquina que comprueba pasta de soldadura: el sistema mide el color, el área y el volumen de las uniones. Es un ejemplo documentado de inspección visual automatizada, no una línea de Foxconn.<br><small><a href="https://commons.wikimedia.org/wiki/File:Inspection_camera.jpg">Nelatan</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 [MVTec LOCO AD](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad) ofrece 3.644 imágenes de cinco categorías para estudiar, entre otros problemas, objetos permitidos en lugares indebidos y componentes ausentes. [MVTec AD 2](https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2) plantea otra dificultad con más de 8.000 imágenes y condiciones de iluminación que pueden faltar durante el entrenamiento. Son dos referencias externas para diseñar pruebas. Ninguna publica la puntuación de AION en la línea de FII.
 
@@ -170,6 +175,22 @@ Los 108 minutos del ejemplo pueden caber sin problemas en un turno de ocho horas
 Supongamos que en la mesa solo caben doce placas. Las otras ocho obligan a parar la línea o a utilizar un segundo puesto. Si ese puesto existe en la fábrica de demostración y falta en la planta que compra el sistema, repetir exactamente el mismo detector puede empeorar el plazo de entrega. Incluiría en la prueba de aceptación el máximo de piezas simultáneas en espera y el tiempo que tardó la última en recibir una respuesta.
 
 Una intervención de compras puede resolver parte del problema sin tocar el modelo. Pedir al fabricante del conector que avise de un cambio de resina permite preparar una muestra aprobada antes de que llegue el camión. Para medir ese ahorro compararía las horas de retención en cambios comunicados con antelación y en cambios descubiertos por la cámara, siempre dentro de la misma familia de componentes.
+
+## Una muestra revisada pesa más que muchas fotos
+
+En una línea de montaje, una cámara puede capturar cientos de imágenes correctas y aun así no detectar una pieza ausente. La referencia de inspección debe definir qué defecto se busca, cómo se ilumina el objeto y qué decisión sigue a una alerta. Foxconn ha descrito proyectos de manufactura inteligente que combinan planificación digital, robots y visión artificial para supervisar operaciones y calidad. Eso explica el mecanismo potencial, pero no acredita precisión de una línea concreta. [visión artificial y simulación de fábrica](https://www.honhai.com/en-us/press-center/events/csr-events/1867)
+
+Una fábrica puede usar gemelos digitales para probar recorridos de robots y cambios de layout antes de tocar la línea. En 2025 Foxconn presentó su trabajo con Omniverse y simulación de operaciones, con aplicaciones a plantas de servidores. El modelo virtual reduce la necesidad de ensayar cada alternativa físicamente, aunque debe contrastarse con el flujo real, las pausas de ciclo y el espacio disponible. [simulación digital de fábrica en GTC 2025](https://www.honhai.com/en-us/press-center/events/foxconn-events/1557)
+
+El número de serie debe ser la frontera del ensayo. La misma referencia de producto puede cruzar revisiones de diseño, proveedor, turno y calibración. Al registrar lote, serie, versión de receta y cámara, el equipo puede separar un cambio legítimo de una desviación. Foxconn también expuso iniciativas de IA en su plataforma de manufactura, incluido el uso de IA generativa para ajustar parámetros, gestión de equipos e inspección de calidad. [IA generativa para parámetros e inspección](https://image.honhai.com/law_talk/Hon_Hai_3Q24_Results_Transcript_English_1731600296.pdf#page=8)
+
+La iluminación puede cambiar lo que parece un defecto. Basler explica que contraluz, luz difusa y luz rasante resaltan geometrías o superficies distintas. En una comparación de modelos, usar iluminación distinta entre las imágenes de entrenamiento y las de producción puede crear falsos positivos. [técnicas de iluminación en visión artificial](https://www.baslerweb.com/en-us/learning/illumination/)
+
+Para distinguir una rareza de un defecto real, los conjuntos de evaluación deben incluir imágenes sin defecto y tipos de anomalía no vistos. MVTec AD ofrece imágenes normales y anómalas con anotaciones a nivel de píxel. Ese benchmark ayuda a comparar métodos, pero su licencia es no comercial y sus imágenes no demuestran el rendimiento de Foxconn. [benchmark de anomalías industriales MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad?trk=article-ssr-frontend-pulse-little-text-block)
+
+MVTec AD 2 añadió condiciones más exigentes para inspección industrial, como cambios de iluminación y variación normal. Esto sirve para diseñar una prueba que incluya turno, reflejos y cambio de lote, y que mantenga aparte la precisión de localización y la tasa de falsos rechazos. [escenarios avanzados de inspección en MVTec AD 2](https://www.mvtec.com/knowledge-base/news/article/advancing-anomaly-detection-vand-2025-challenge-at-cvpr-2025)
+
+La primera unidad de una serie nueva debería pasar un control manual y una inspección automatizada paralelos. Si coinciden, se puede ampliar el muestreo; si difieren, el operador conserva la pieza y la imagen para averiguar si cambió el producto, la cámara o la receta. El resultado que importa es defectos escapados y unidades buenas rechazadas, no la cantidad bruta de fotos procesadas.
 
 ## La primera unidad de una nueva serie
 

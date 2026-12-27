@@ -4,7 +4,7 @@ seo_title: CXMT · ¿Cuánta batería cuesta resumir una reunión en el móvil?
 description: CXMT comunicó un 20 % menos de potencia en pruebas de memoria LPDDR6. Un resumen de voz sirve para calcular cuánto podría ganar la batería del móvil.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -97,6 +97,11 @@ Esta reconstrucción ayuda a explicar por qué caben dos porcentajes en los foll
 
 El equipo de aprendizaje automático de Apple explica que el ancho de banda de memoria suele limitar modelos como Llama 3.1 de 8.000 millones de parámetros. Su ensayo utiliza un Mac con un M1 Max. Es una pista sobre qué medir en el teléfono. Para saber si sucede allí lo mismo habría que observar el procesador y el tráfico de memoria mientras genera el texto. [Experimento de Apple con Core ML](https://machinelearning.apple.com/research/core-ml-on-device-llama).
 
+<figure>
+  <img src="/assets/images/cxmt/contexto.jpg" width="1280" height="1293" loading="lazy" decoding="async" alt="Oblea circular de silicio con una cuadrícula de circuitos">
+  <figcaption>Oblea de silicio. Una oblea contiene muchos circuitos que después se separan. En el caso de CXMT, el tiempo que espera el procesador depende también de cómo se integra la memoria en el sistema final.<br><small><a href="https://commons.wikimedia.org/wiki/File:Silicon_wafer.jpg">Inductiveload</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
+
 Supongamos que la respuesta tarda diez segundos y que en cuatro de ellos el procesador solo espera datos. Si pudiéramos reducir esa espera a la mitad, ahorraríamos dos segundos. Si la espera inicial fuese de un segundo, la misma mejora apenas recortaría medio segundo. La diferencia entre ambas situaciones decidiría cuánto merece la pena pagar por una memoria más rápida.
 
 {{ include_html("snippets/analisis-de-empresas/apac/cxmt/espera.html", anim_shell="on") }}
@@ -164,6 +169,20 @@ La cuenta cambia si homologar otro componente permite mantener la producción du
 Supongamos que en un año tranquilo se vendieron 180.000 teléfonos con la pieza nueva. Faltarían 60.000 yuanes para recuperar la adaptación. Si cada venta adicional protegida durante una escasez deja 120 yuanes después de gastos extraordinarios, quinientas ventas realmente salvadas cerrarían la diferencia. Si la mitad de esos compradores habría esperado una semana por el mismo teléfono, solo se conservan 30.000 yuanes de contribución adicional. En los otros casos habría que valorar el coste de llegar tarde.
 
 La pregunta para el segundo proveedor es cuánto tardaría en ampliar las entregas. Una alternativa homologada puede compartir con el primero el mismo taller de encapsulado o la misma estación de prueba final. Si allí se origina el retraso, los dos plazos se alargan juntos. En el contrato pediría la capacidad que se reserva, la antelación necesaria para utilizarla y qué parte del pago se pierde si el comprador termina sin necesitarla.
+
+## El máximo de laboratorio debe aguantar la carga
+
+La memoria móvil puede anunciar una tasa máxima que rara vez se sostiene en un teléfono caliente. CXMT dice que su LPDDR5X ofrece hasta 10.667 Mbps y atribuye una reducción de consumo del 30% frente a LPDDR5 a pruebas internas. La cifra requiere contexto de carga, voltaje, temperatura y plataforma. La decisión de homologar un componente debe basarse en un perfil sostenido, no en el pico aislado. [especificaciones declaradas para LPDDR5X](https://www.cxmt.com/en/product.html)
+
+En octubre de 2026, CXMT anunció la plataforma G5 y dos productos LPDDR5X de 24 Gb que, según la compañía, ya estaban en producción masiva. También describió mayor densidad por oblea respecto a su generación anterior. El anuncio no publica una distribución de rendimiento por lote ni una tasa de fallos de campo, así que un fabricante de teléfono todavía debe medir sus propias unidades. [productos G5 y LPDDR5X de 24 Gb](https://www.cxmt.com/news/info_97.html)
+
+La compatibilidad del controlador es una frontera adicional. Qualcomm especifica LPDDR5X en su plataforma Snapdragon 8 Gen 3 con soporte de hasta 4.800 MHz y hasta 24 GB. Un chip de memoria que alcanza una velocidad superior no obliga al sistema a operar a ese máximo. [límites de memoria del Snapdragon 8 Gen 3](https://docs.qualcomm.com/doc/87-71408-1/87-71408-1_REV_G_Snapdragon_8_gen_3_Mobile_Platform_Product_Brief.pdf#page=2)
+
+MediaTek describe en Dimensity 9000 soporte LPDDR5X de hasta 7.500 Mbps. La diferencia entre las cifras de fichas de productos demuestra por qué el ensayo debe cubrir la combinación concreta de memoria, controlador, firmware y placa. Comparar solo el nombre del estándar puede ocultar límites distintos. [LPDDR5X en la plataforma Dimensity 9000](https://www.mediatek.com/products/smartphones/mediatek-dimensity-9000)
+
+La memoria también puede limitar cargas de IA local. Qualcomm explica que la generación de tokens depende del ancho de banda disponible y presenta 77 GB/s para una configuración LPDDR5X específica del Snapdragon 8 Gen 3. Es una arquitectura de referencia del fabricante, no una garantía de rendimiento de un dispositivo terminado. [ancho de banda de memoria para IA local](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Unlocking-on-device-generative-AI-with-an-NPU-and-heterogeneous-computing.pdf?quot=#page=8)
+
+La homologación debe pedir al fabricante del teléfono el perfil térmico, consumo durante carga sostenida, compatibilidad del controlador y criterios de throttling. Un pico alto puede mejorar una tarea breve y empeorar autonomía o temperatura después de varios minutos. La comparación útil registra rendimiento por intervalo, temperatura de carcasa y batería, errores de memoria y comportamiento de recuperación. [LPDDR5X en un sistema comercial de portátil con IA](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/images/company/news-media/media-center/press-kits/ces-2025/documents/ProductBriefSnapdragonX.pdf#page=2)
 
 ## Qué pedir al fabricante del teléfono
 

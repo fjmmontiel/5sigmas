@@ -4,7 +4,7 @@ seo_title: Bharti Airtel · Una pausa antes de recibir el código del banco
 description: Airtel usa IA para advertir de un riesgo al recibir un código bancario en una llamada. Cómo distinguir los avisos de las pérdidas evitadas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -84,6 +84,11 @@ Una advertencia al llegar un código introduce una tercera unidad de observació
 ## Una alerta de OTP necesita confirmar el riesgo de la llamada
 
 Airtel anunció Fraud Alert para detectar un OTP bancario durante una llamada entrante que el sistema considera potencialmente riesgosa y advertir al cliente. El [comunicado de lanzamiento](https://www.airtel.in/press-release/02-2026/airtel-launches-new-ai-powered-protection-from-otp-leakages/) dice que la función estaba activa en Haryana y que la compañía planeaba desplegarla a todos sus clientes en dos semanas. No publica tasa de fraude evitado ni falsos avisos. Detectar un OTP durante una llamada no prueba que la llamada sea fraudulenta; la alerta debe ayudar a la persona a verificar antes de compartir el código.
+
+<figure>
+  <img src="/assets/images/bharti-airtel/contexto.jpg" width="1280" height="841" loading="lazy" decoding="async" alt="Una persona cruza una calle de Bangalore mientras habla por teléfono">
+  <figcaption>Una llamada en Bangalore, en 2011. La escena cotidiana ayuda a entender el límite de una señal aislada. Para evaluar el aviso de Airtel importa la coincidencia entre la llamada y la llegada de un código bancario, además de lo que hace el usuario a continuación.<br><small><a href="https://commons.wikimedia.org/wiki/File:Bangalore_guy_on_phone_crossing_street_November_2011_-8-3.jpg">Victorgrigas</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/umbral-operativo.html", anim_shell="on") }}
 
@@ -168,6 +173,20 @@ Separaría el primer aviso del quinto. El equipo de producto vería, por grupos 
 A cada equipo le asignaría una revisión distinta. Producto comprobaría que las opciones se distinguen en la pantalla y que el mensaje se entiende en el idioma elegido. Atención registraría qué dudas se repiten y cuánto tardan en resolverse. El banco cerraría sus expedientes en su propio entorno. Para el análisis conjunto pediría resultados agregados por periodo y grupo con suficientes operaciones.
 
 Si después de varios avisos baja la proporción de personas que decide esperar, volvería a los casos de prueba. Quizá los usuarios ya reconocen el mensaje y resuelven antes una compra normal. También pueden haberse acostumbrado a cerrarlo sin leer. Haría que una muestra explicase con sus propias palabras qué decisión acaba de tomar, en lugar de inferir comprensión a partir de la velocidad.
+
+## La red puede avisar, pero no presentar la denuncia
+
+Una alerta de spam ocurre antes de que el cliente atienda la llamada; una reclamación aparece después de que ya hubo una experiencia dañina. Bharti Airtel presentó su sistema de detección de spam con inteligencia de red para avisar en tiempo real de llamadas y mensajes sospechosos. En el informe integrado de 2024–25 dice que procesaba más de un billón de registros diarios y que, en seis meses, marcó 26.2 mil millones de llamadas y 1.4 mil millones de SMS como spam. Son detecciones de la red, no fraudes confirmados ni reclamaciones evitadas. [detecciones de spam y volumen de análisis de red](https://www.airtel.in/airtel-annual-report-2024-25/pdf/Bharti%20Airtel%20IAR%202024-25.pdf#page=53)
+
+El mecanismo más concreto es que la clasificación aparece junto al identificador de llamada o mensaje antes de que la persona decida responder. La página de Airtel sobre su red antispam añade bloqueo de enlaces sospechosos en tiempo real y explica que la protección funciona en la red móvil y Wi-Fi sin descargar una aplicación. Esa integración evita pedir al cliente que instale otro producto, aunque la empresa debe evitar presentar la alerta como una verificación infalible de identidad. [avisos de spam y bloqueo de enlaces dentro de la red](https://www.airtel.in/spam-fighting-network/)
+
+Una evaluación de calidad debe separar cuatro eventos: llamada etiquetada, llamada bloqueada, reclamación del usuario y pérdida corroborada. Si se usa solo el recuento de avisos, un sistema puede parecer mejor por marcar más números, incluso cuando aumenta el número de llamadas legítimas señaladas. Airtel no publica una tasa de falsos positivos en el resumen de detecciones, por lo que la prueba de expansión debería revisar una muestra humana y seguir qué ocurrió tras cada etiqueta.
+
+El servicio adicional para fraude digital amplía la frontera desde la llamada a los enlaces. Airtel dice que su plataforma escanea sitios y compara señales con repositorios globales y datos propios, y que bloquea la navegación hacia un dominio marcado, mostrando el motivo. El uso de una advertencia visible importa: el cliente puede reconocer la intervención y decidir reportar el incidente por el canal oficial.
+
+La página de protección antispam explica que la red evalúa dominios en tiempo real antes de bloquearlos y que la advertencia aparece en distintas plataformas. La evaluación debe registrar cuándo el bloqueo evitó una visita riesgosa y cuándo una etiqueta fue errónea. Un recuento elevado de amenazas detectadas no sustituye una medida de precisión ni una ruta de apelación.
+
+Para un operador empresarial, el contrafactual útil es revisar casos en los que la alerta no apareció y llamadas legítimas que sí se etiquetaron. Un indicador responsable combina precisión de la etiqueta, reclamaciones por cada mil clientes, tiempo hasta retirar una clasificación errónea y pérdidas corroboradas. La decisión de ampliar cobertura debería apoyarse en esos cuatro resultados, con una ruta simple para disputar una etiqueta.
 
 ## El coste de llegar tarde
 

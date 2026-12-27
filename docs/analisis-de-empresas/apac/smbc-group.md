@@ -4,7 +4,7 @@ seo_title: SMBC · La nota al pie que puede cambiar la respuesta del banco
 description: SMBC muestra la página original junto a la respuesta de su IA. Qué puede comprobar una sucursal entre 1,3 millones de archivos.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -76,6 +76,11 @@ Mediría esa mejora al publicar una instrucción nueva. El primer día registrar
 ## Una respuesta necesita una fuente válida
 
 SMBC-GAI añadió búsqueda RAG sobre unos 1,3 millones de archivos internos que el banco consideró autorizados para toda la plantilla. [La entrevista técnica de SMFG](https://www.smfg.co.jp/english/dx_link/article/0226.html) explica que preparar documentos y permisos fue parte central del trabajo. El corpus común no equivale a acceso abierto a información departamental restringida.
+
+<figure>
+  <img src="/assets/images/smbc-group/contexto.jpg" width="1280" height="827" loading="lazy" decoding="async" alt="Pasillo de los Archivos Nacionales británicos con cajas numeradas en las estanterías">
+  <figcaption>Depósito de los Archivos Nacionales en Kew. La signatura permite volver a la caja y al expediente. Para comprobar un plazo en SMBC, el empleado necesita el equivalente digital de esa ruta hasta la página, la versión y la nota que introduce la excepción.<br><small><a href="https://commons.wikimedia.org/wiki/File:Documents_stacks_in_a_repository_at_The_National_Archives.jpg">The National Archives (Reino Unido)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/smbc-group/umbral-operativo.html", anim_shell="on") }}
 
@@ -168,6 +173,22 @@ Añadiría al ensayo una impresión a doble cara y una presentación convertida 
 El responsable de publicación recibiría una lista de documentos que causaron problemas en más de una oficina. Si la misma excepción se pierde con frecuencia incluso leyendo el original, reescribir la tabla puede ser la inversión con mayor alcance. La mejora llegará también a las personas que consultan el PDF directamente o que reciben una copia impresa durante la formación.
 
 Para conservar la trazabilidad guardaría el identificador de la edición consultada y de las páginas que vio el empleado. Si la oficina corrige una explicación dada al cliente, el equipo debe distinguir una modificación posterior de la norma de una lectura equivocada en su momento. Ambas pueden exigir volver a contactar con alguien. Solo la segunda demuestra un defecto en la respuesta original.
+
+## Una respuesta recuperada debe conservar su fecha
+
+Una política interna puede cambiar entre la fecha de una solicitud y la fecha en que alguien la revisa. Un buscador con generación de texto puede encontrar el apartado correcto y aun así dejar fuera su vigencia, una nota al pie o la excepción aplicable. SMBC explica que su RAG interno conectó alrededor de 1,3 millones de archivos de normativa, avisos y manuales a SMBC-GAI. En una encuesta interna tras la prueba, los equipos estimaron una mejora de unos ocho horas al mes. El resultado informado mide percepción de eficiencia, no exactitud normativa ni decisiones de clientes. [búsqueda cruzada en 1,3 millones de documentos](https://www.smfg.co.jp/english/dx_link/article/0117.html)
+
+En agosto de 2025, el grupo anunció AI-CEO como un asistente interno que recupera declaraciones del director ejecutivo y su contexto para apoyar a empleados. El ejemplo es útil porque hace visible una limitación: una respuesta puede representar la voz de una fuente sin convertirse en una instrucción vigente. El banco debe mostrar fecha y origen, y el usuario debe confirmar que la regla recuperada corresponde al producto y la jurisdicción del caso. [AI-CEO y los datos usados para construirlo](https://www.smbc.co.jp/news/pdf/j20250805_01.pdf#page=1)
+
+SMFG también incorporó un asesor de transformación con experiencia global y anunció una empresa de soluciones de IA en Singapur. El comunicado sitúa esta iniciativa en un presupuesto específico de inversión en IA generativa. No demuestra que todos los proyectos se hayan desplegado ni que produzcan el mismo valor. Para un sistema que consulta normas, el coste incluye curar el corpus, retirar versiones vencidas y probar si citas y respuestas siguen alineadas tras cada actualización. [asesoría y empresa de soluciones de IA anunciadas en julio de 2025](https://www.smbc.co.jp/news_e/pdf/e20250708_01.pdf#page=1)
+
+El problema de escala es organizativo además de técnico. En un artículo posterior, SMBC cuenta que el uso temprano se concentró en tareas individuales como traducción y correo. La dirección pasó a preguntar cómo integrar servicios y datos que estaban aislados por unidad. Para evitar una métrica engañosa, un piloto puede medir tiempo de búsqueda, proporción de citas que llevan al párrafo vigente y cantidad de aclaraciones que el personal todavía solicita. [del uso individual a integrar datos y servicios](https://www.smfg.co.jp/english/dx_link/article/0250.html)
+
+Una interfaz destinada al cliente requiere un límite distinto. En 2026 SMBC anunció un operador de IA generativa para preguntas generales de Olive, disponible todo el día, y reservó los procedimientos que exigen confirmar identidad a agentes humanos. Esta separación muestra cómo preservar una frontera de autorización mientras se amplía el autoservicio. [alcance y exclusiones del operador de IA para Olive](https://www.smbc.co.jp/news/pdf/j20260218_01.pdf#page=1)
+
+El grupo describe además una transformación en tres frentes: cambiar el trabajo interno, crear soluciones con clientes y trabajar con startups. El diseño no elimina la fragmentación de sistemas ni garantiza que una respuesta tenga autoridad jurídica. En la práctica, cada recomendación debe remitir al documento fuente, indicar fecha de vigencia y permitir escalar una contradicción. [tres vías de transformación con IA en SMBC](https://www.smfg.co.jp/english/dx_link/article/7000.html)
+
+El control más barato es conservar el documento y el fragmento exacto que justifican una respuesta. Si una nueva versión cambia una cláusula, el flujo debe invalidar el resumen anterior antes de que un empleado lo use para cerrar una solicitud. [la entrevista de AI-CEO sobre revisión y uso interno](https://www.smfg.co.jp/english/dx_link/article/0228.html)
 
 ## El coste de pedir una aclaración
 

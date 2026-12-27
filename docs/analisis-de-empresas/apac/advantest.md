@@ -4,7 +4,7 @@ seo_title: Advantest · ¿Falla el chip o el equipo de prueba?
 description: Advantest vende equipos para probar chips y usa IA para detectar repeticiones anómalas. ¿Cuánto tiempo puede ahorrar una alerta?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -165,6 +165,16 @@ Supongamos que repetir cada prueba ocupa 30 segundos. Las ocho repeticiones extr
 {{ include_html("snippets/analisis-de-empresas/apac/advantest/tiempo.html", anim_shell="on") }}
 
 Para evaluar ACS pediría el registro de avisos y de intervenciones, con la hora de cada uno. Compararía minutos de máquina por cada mil piezas buenas con la misma mezcla de productos, y comprobaría cuántos defectos escaparon al control. La [descripción de ACS](https://www.advantest.com/en/products/software-solutions/acs/ad/) explica qué puede detectar el sistema. Queda por medir si el equipo de planta llega a tiempo para ahorrar pruebas sin dejar pasar chips defectuosos.
+
+## Una oblea de referencia para separar deriva y fallo
+
+Una caída de rendimiento puede venir de un chip defectuoso, de una sonda descentrada o de una deriva de medida que cruza el umbral. Advantest anunció en octubre de 2025 la plataforma MTe para probar semiconductores de potencia desde la oblea hasta el módulo. La compañía describe control digital flexible y captura de alta velocidad para componentes SiC y GaN, con pruebas dinámicas y de cortocircuito de hasta 10 kA. Para investigar una deriva, reservaría una oblea de referencia medida con el mismo programa antes y después del mantenimiento. Si el patrón se mueve junto con el equipo, no conviene clasificar de inmediato las unidades como defectuosas. [pruebas MTe desde oblea hasta módulo de potencia](https://www.advantest.com/en/news/2025/20251030.html)
+
+El contraste tiene que fijar temperatura, contacto, versión de programa y límites eléctricos. Un cambio en cualquiera de ellos puede parecer una mejora de rendimiento o esconder un problema real. La referencia permite separar la variación normal del dispositivo de la variación introducida por el banco. También protege contra borrar resultados válidos al limpiar datos que parecen anomalías.
+
+La alternativa cuesta tiempo de línea. Mantener el equipo detenido mientras se repite una muestra reduce producción, pero aceptar una alarma sin verificación puede contaminar el lote completo. Una regla clara puede exigir dos pasadas reproducibles fuera del límite y una comprobación con el patrón conocido antes de invalidar la medición. El punto no es prolongar cada ensayo, sino limitar una parada a la evidencia que realmente resuelve la duda.
+
+La decisión de renovar un contrato de mantenimiento debería usar la misma frontera. El indicador útil combina tiempo de disponibilidad, repetibilidad del patrón, falsos rechazos y duración de diagnóstico. Una plataforma capaz de escalar desde wafer test a módulo amplía la cobertura del ensayo, pero la página de producto no promete que elimine deriva ni define el umbral apropiado para cada cliente. Ese límite debe fijarse con el fabricante del chip y documentarse en el plan de control.
 
 ## El contrato que renovaría
 

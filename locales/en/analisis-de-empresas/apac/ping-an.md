@@ -4,7 +4,7 @@ seo_title: Ping An · Which part of a claim takes one minute?
 description: Ping An settled 59% of life claims through its fast service in 2025. Which part of the process does the insurer’s one-minute claim cover?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -82,6 +82,11 @@ I would ask for four counts by benefit. How many cases qualified for the fast ro
 
 Ping An says 59% of life claims were settled through 111 Quick Claims in 2025 and describes a one-minute claim review. [The annual report, page 39](https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-report.pdf#page=39) does not publish total time from notice to payment. The one-minute review should not be read as the duration of the entire claim.
 
+<figure>
+  <img src="/assets/images/ping-an/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="driver examining damage to a car after an accident">
+  <figcaption>Dennis Gamad examines damage to his car after an accident. Visual damage inspection is one piece of evidence that can accompany a claim file.<br><small><a href="https://commons.wikimedia.org/wiki/File:How_to_properly_handle_an_automobile_accident_DVIDS468763.jpg">Lance Cpl. Matthew Manning</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/ping-an/umbral-operativo.html", anim_shell="on") }}
 
 The process begins when a family reports a claim and supplies documents. The quick route allows a short statement, easy upload and assisted review. The case may still need identity, beneficiary and coverage checks or resolution of inconsistent documents. Payment is confirmed only when settlement and transfer are recorded; a quick review does not remove those steps.
@@ -157,6 +162,20 @@ Suppose a thousand applications arrive in a month and 590 settle through the fas
 In practice some claims may go straight to a specialist while others open in one month and settle in the next. I would therefore reconstruct the flow using case identifiers. Applying the remaining 41% to new arrivals assumes that files opened and closed during the month are the same.
 
 Contract terms would matter. With 350 reuses and a twelve-yuan check, the maximum sustainable fixed cost in the example falls to 20,300. Negotiating a volume-sensitive fee would let staff welcome fewer referrals without having to justify maintaining a service used less and less.
+
+## Authorization is the final step, not the document
+
+A claim file may combine an incident notice, medical receipt, policy, and information the customer has already supplied. The challenge is not simply reading each file. The system must identify what can support payment and who retains the decision. Ping An says its 2026 Express Service connects more than 300 digital services and coordinates transactions, financing, claims, and urgent requests from a natural-language request. The announcement also describes privacy and algorithm-governance safeguards. It explains the orchestration mechanism, but does not publish an error rate by document type. [Express Service and its more than 300 services](https://group.pingan.com/media/news/2026/Ping-An-Launches--Service-Year-2026-.html)
+
+In July 2026, the company said Express Service covered insurance, banking, securities, and healthcare services, with average daily use approaching one million visits. That scale does not show that every case finishes without human input. A useful control remains a review screen that separates received documents, outstanding checks, and an approval recorded by an authorized person. [Ping An’s financial assistant at WAIC 2026](https://group.pingan.com/media/news/2026/pingan-unveils-innovative-ai-solutions-in-healthcare-insurance-and-payments-at-waic-2026.html)
+
+To measure the difference between speed and resolution, a trial should distinguish extraction time from the time to a valid decision. In its nine-month 2026 results, Ping An said Express Service covered 90% of business scenarios and resolved 91% of requests end to end with AI. Those are company-reported figures for a defined period, not a document-claims success rate. [nine-month results and Express Service resolution](https://group.pingan.com/media/news/2026/9m26-press-release.html)
+
+Human review also has a control role. In its 2026 Fortune Global 500 announcement, the company said AI service representatives handled more than 1.7 billion interactions in 2025, or 80% of service volume, and quick claims covered 58% of life claims in the first three quarters. These company-reported figures do not show that AI authorized payments on its own. A responsible workflow should route discrepancies in date, beneficiary, or amount to a person. [AI service representatives and quick claims](https://group.pingan.com/media/news/2026/pingan-ranks-48th-on-2026-fortune-global-500-list-marking-17th-consecutive-year-on-list.html)
+
+A model benchmark does not replace file-level validation. Ping An said its financial model supported 97 real-world scenarios, including auto claims, expense audits, and intelligent call operations. That range makes task-specific testing sensible, with false positives and later corrections tracked separately. [97 business scenarios for Ping An’s financial model](https://group.pingan.com/media/news/2026/pingans-financial-llm-ranks-first-in-cnfinbench-evaluation.html)
+
+A historical reference gives a baseline for the process. In a nine-month 2024 results presentation, the company reported an average 7.4 minutes to settle a life claim through Smart Quick Claim and payment within an hour for 93% of auto claims. A comparison with a new trial would only be meaningful if line of business, document completeness, and the definition of closure match. [2024 Smart Quick Claim figures](https://group.pingan.com/resource/pingan/IR-Docs/2024/pingan-3q24-presentation.pdf#page=14)
 
 ## The missing beneficiary
 

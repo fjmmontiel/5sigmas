@@ -4,7 +4,7 @@ seo_title: CXMT · Mobile memory and energy use
 description: CXMT reported a 20% power reduction in LPDDR6 tests. A meeting summary illustrates how that could translate into longer phone battery life.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -80,6 +80,11 @@ This reconstruction helps explain why brochures for the same generation can carr
 
 Apple’s machine learning team explains that memory bandwidth often constrains models such as the eight-billion-parameter Llama 3.1. Its experiment uses a Mac with an M1 Max. That suggests what to measure on a phone. To establish whether the same constraint applies there, we would have to observe processor activity and memory traffic while it generates text. [Apple’s Core ML experiment](https://machinelearning.apple.com/research/core-ml-on-device-llama).
 
+<figure>
+  <img src="/assets/images/cxmt/contexto.jpg" width="1280" height="1293" loading="lazy" decoding="async" alt="Round silicon wafer with a grid of circuits">
+  <figcaption>A silicon wafer contains many circuits that are later separated. In the CXMT case, the time the processor spends waiting also depends on how memory is integrated into the finished system.<br><small><a href="https://commons.wikimedia.org/wiki/File:Silicon_wafer.jpg">Inductiveload</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
+
 Suppose the answer takes ten seconds and the processor spends four of them just waiting for data. Halving that wait would save two seconds. If the original wait were one second, the same improvement would save just half a second. The difference between these situations would influence how much a handset maker should pay for faster memory.
 
 {{ include_html("snippets/analisis-de-empresas/apac/cxmt/espera.html", anim_shell="on") }}
@@ -147,6 +152,20 @@ The calculation changes if qualifying another component keeps production going t
 Suppose 180,000 phones using the new part sold in a quiet year. That leaves a 60,000 yuan shortfall on adaptation. If each additional sale protected during a shortage contributes 120 yuan after extraordinary expenses, five hundred genuinely rescued sales would close the gap. If half those buyers would have waited a week for the same phone, incremental contribution falls to 30,000 yuan. The remaining cases require an estimate of the cost of being late.
 
 The question for a second supplier is how quickly it can expand deliveries. A qualified alternative may share the first supplier’s packaging house or final test station. If that is where the delay originates, both lead times increase together. I would request contractual terms covering reserved capacity, notice needed to use it and the payment forfeited if the buyer never needs it.
+
+## A lab peak must survive sustained load
+
+Mobile memory can advertise a peak rate that a hot phone rarely sustains. CXMT says its LPDDR5X reaches 10,667 Mbps and attributes a 30% power reduction against LPDDR5 to internal testing. The number needs workload, voltage, temperature, and platform context. A component-qualification decision should use a sustained profile, not an isolated peak. [CXMT’s stated LPDDR5X specifications](https://www.cxmt.com/en/product.html)
+
+In October 2026, CXMT announced its G5 platform and two 24 Gb LPDDR5X products that it said had entered mass production. The company also described higher die density than its previous generation. The announcement does not publish lot-level performance distribution or field failure rates, so a phone maker still needs to test its own devices. [G5 products and 24 Gb LPDDR5X](https://www.cxmt.com/news/info_97.html)
+
+Controller compatibility is another boundary. Qualcomm specifies LPDDR5X support up to 4,800 MHz and up to 24 GB for Snapdragon 8 Gen 3. A memory chip with a higher rated speed does not force the system to run at that maximum. [Snapdragon 8 Gen 3 memory limits](https://docs.qualcomm.com/doc/87-71408-1/87-71408-1_REV_G_Snapdragon_8_gen_3_Mobile_Platform_Product_Brief.pdf#page=2)
+
+MediaTek lists LPDDR5X support up to 7,500 Mbps in Dimensity 9000. The difference between product specifications shows why testing must cover the actual memory, controller, firmware, and board combination. Comparing only the standard name can hide different limits. [LPDDR5X on the Dimensity 9000 platform](https://www.mediatek.com/products/smartphones/mediatek-dimensity-9000)
+
+Memory can also constrain local AI workloads. Qualcomm explains that token generation depends on available bandwidth and gives 77 GB/s for one LPDDR5X configuration in Snapdragon 8 Gen 3. This is a platform reference from the vendor, not a guarantee of finished-device performance. [memory bandwidth for on-device AI](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Unlocking-on-device-generative-AI-with-an-NPU-and-heterogeneous-computing.pdf?quot=#page=8)
+
+Qualification should ask the handset maker for a thermal profile, sustained-load power, controller compatibility, and throttling criteria. A high peak may help a brief task while worsening battery life or temperature after several minutes. A useful comparison records performance by interval, case and battery temperature, memory errors, and recovery behavior. [LPDDR5X in a commercial AI laptop platform](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/images/company/news-media/media-center/press-kits/ces-2025/documents/ProductBriefSnapdragonX.pdf#page=2)
 
 ## What to ask the handset maker
 

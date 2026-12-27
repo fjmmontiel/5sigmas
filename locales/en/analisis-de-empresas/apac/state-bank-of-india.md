@@ -4,7 +4,7 @@ seo_title: State Bank of India · The payment that is still pending
 description: State Bank of India offers businesses an AI assistant at all hours. How can the bank tell a closed chat from a resolved payment?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -118,6 +118,11 @@ A timely rejection can be an excellent outcome. If treasury discovers the suppli
 
 On handover I would save the enquiry identifier and the last verified status with its timestamp. The person opening the case the next day would refresh the record before replying. An overnight credit should close the correct investigation even if nobody returns to the chat.
 
+<figure>
+  <img src="/assets/images/state-bank-of-india/contexto.jpg" width="1280" height="958" loading="lazy" decoding="async" alt="Rows of workstations in a US call centre">
+  <figcaption>A US call centre in 2006. In the SBI example, the next shift needs the enquiry reference and the time of the last confirmed status. Without that information, one operator can repeat a search that a colleague already completed overnight.<br><small><a href="https://commons.wikimedia.org/wiki/File:Callcentre.jpg">Petiatil</a> · <a href="https://commons.wikimedia.org/wiki/File:Callcentre.jpg#Licensing">Public domain</a></small></figcaption>
+</figure>
+
 ### What remains of the overnight work
 
 For the handover I would place two easily confused times together. The first records when status was observed and the second when it last changed. A seven in the morning lookup may return an authorisation from eleven the night before. Copying seven as signing time would attribute eight hours of waiting to the wrong party.
@@ -149,6 +154,22 @@ The initial three hours need a qualification. Suppose resolving the ten cases la
 A per-conversation offer and an active-company offer react differently to payday. If all hundred companies ask twice and staff handling costs stay the same, a conversation tariff can absorb only 4.50 rupees per session before exhausting the margin. The company tariff retains a maximum of nine rupees in the example.
 
 There is a third option. If many second enquiries ask whether a signature has arrived, I would test an automatic status update inside the portal. I would let companies opt in and measure whether repeat visits fall without obscuring rejections. That comparison would help choose between funding another conversational answer and improving information already on screen.
+
+## The signature that closes a transfer
+
+A corporate transfer is not complete when someone presses “submit.” It may remain pending until an authorized user checks the amount, recipient account, and purpose. SBI says yono Business supports multi-user and multi-admin hierarchies, with rules that a company can set for single or joint authorization. For an overnight payroll run, that distinction determines whether the morning shift inherits a released payment or an incomplete instruction. [authorization hierarchy and rules for corporate accounts](https://corp.sbi.bank.in/ybbihelp/multi_user_multi_admin_enquiry_transactions.html)
+
+With a multi-user setup, a company can assign enquiry and transaction rights separately. The workflow should not treat the person who prepares a batch as the person who approves it. If the second signature is late, the dashboard should show the exact state and reason for waiting instead of counting the request as processed. [registration with enquiry and transaction rights](https://corp.sbi.bank.in/ybbihelp/multi_user_single_admin_enquiry_transactions.html)
+
+The [yono Business portal](https://yonobusiness.sbi.bank.in/) brings together accounts, payments, trade finance and treasury. A user can start with a balance enquiry and end up preparing a transfer. Along the way they need to distinguish the account on screen, the batch they are about to submit and the outcome returned by the bank. A summary that collapses the three moments into a statement that the money has already moved changes the meaning of the transaction.
+
+SBI lets companies define operating rules and limits, with roles that separate enquiry, preparation, and authorization. For a shift handoff, a “pending” count needs a timestamp, beneficiary, and responsible user. Copying a chat summary is not enough if the real state remains in the banking channel. [account summaries and approvals in SBI’s technology offering](https://corp.sbi.bank.in/corporate/sbi/corp_vistaar.html)
+
+The [IMPS FAQ](https://corp.sbi.bank.in/sbijava/imps_faq.html) describes a transfer that the customer confirms with a one-time password sent to the registered mobile phone. Requesting the code and receiving the bank’s response are separate events. If the screen closes between the two steps, an assistant needs to retrieve the transaction status before describing it as complete or proposing another attempt.
+
+Account registration requires a separate check. SBI’s onboarding guide says the branch verifies documents and approves the setup before the user receives an activation SMS. In a payroll automation, that step is distinct from approving the payment itself. [document verification before corporate-account activation](https://yonobusiness.sbi.bank.in/ybdocs/1.1_yonoB_UM_Onboard_Corporate_SingleUser.pdf#page=4)
+
+The [bank’s change log](https://corp.sbi.bank.in/sbijava/whts_new_sbi.html) illustrates the risk of retrieving an old instruction. An entry dated 15 July 2015 announced a daily cap of 5,000 rupees for Quick Transfer. That document establishes what the bank communicated at the time. Applying it to a corporate payroll today would confuse the date, channel and customer profile. The system would need to retrieve the current rule for the account before validating the batch.
 
 ## Valuing a payroll night
 

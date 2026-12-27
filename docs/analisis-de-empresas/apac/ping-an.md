@@ -4,7 +4,7 @@ seo_title: Ping An · ¿Qué parte del siniestro dura un minuto?
 description: Ping An liquidó el 59 % de sus siniestros de vida por la vía rápida en 2025. Qué parte del proceso mide el minuto que anuncia la aseguradora.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -99,6 +99,11 @@ Pediría una tabla por prestación con cuatro recuentos. Cuántos casos podían 
 
 Ping An dice que el 59 % de los siniestros de vida se liquidó mediante 111 Quick Claims en 2025 y describe una revisión en un minuto. [El informe anual, página 39](https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-report.pdf#page=39) no publica el tiempo completo desde aviso hasta pago. La revisión de un minuto no debe leerse como duración de todo el expediente.
 
+<figure>
+  <img src="/assets/images/ping-an/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="conductor examinando daños en un coche tras un accidente">
+  <figcaption>Dennis Gamad examina los daños de su coche tras un accidente. La inspección visual del daño es una de las pruebas que puede acompañar un expediente de siniestro.<br><small><a href="https://commons.wikimedia.org/wiki/File:How_to_properly_handle_an_automobile_accident_DVIDS468763.jpg">Lance Cpl. Matthew Manning</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/ping-an/umbral-operativo.html", anim_shell="on") }}
 
 El proceso empieza cuando una familia informa el siniestro y aporta documentos. La ruta rápida permite una declaración breve, carga sencilla y revisión asistida. Después puede hacer falta validar identidad, beneficiario, cobertura y documentos que no coinciden. El pago solo se confirma cuando la liquidación y transferencia quedan registradas; una revisión rápida no elimina esos pasos.
@@ -174,6 +179,20 @@ Supongamos que en un mes entran 1.000 solicitudes y se liquidan 590 por la vía 
 En la práctica puede haber solicitudes que lleguen directamente a un especialista y otras iniciadas en un mes y resueltas en el siguiente. Por eso reconstruiría el embudo con identificadores de expediente. Aplicar el 41 % restante a las nuevas entradas supone que los casos que entran y los que se cierran durante el mes son los mismos.
 
 El contrato sería una palanca importante. Con 350 reutilizaciones y doce yuanes de revisión, el máximo coste fijo que soporta el ejemplo baja a 20.300. Negociar una tarifa que se adapte al volumen permitiría al equipo celebrar una reducción de las derivaciones sin tener que justificar el mantenimiento de un servicio cada vez menos utilizado.
+
+## La autorización es el último paso, no el archivo
+
+Un expediente de siniestro puede reunir un parte, un recibo médico, una póliza y datos que el cliente ya entregó. El reto no consiste solo en leer cada archivo, sino en saber cuál permite iniciar el pago y quién conserva la decisión. Ping An explica que su servicio Express, anunciado para 2026, enlaza más de 300 servicios digitales y coordina operaciones, financiación y reclamaciones a partir de una petición en lenguaje natural. El comunicado también describe salvaguardas de privacidad y gobernanza de algoritmos. Eso ayuda a entender el mecanismo de orquestación, aunque la página no publica una tasa de error por tipo de documento. [Express Service y sus más de 300 servicios](https://group.pingan.com/media/news/2026/Ping-An-Launches--Service-Year-2026-.html)
+
+La empresa informó en julio de 2026 que Express Service atendía operaciones de seguros, banca, valores y salud, y que el uso diario medio se acercaba al millón de visitas. En una reclamación, ese volumen no prueba que cada caso se complete sin intervención. El control útil sigue siendo una pantalla de revisión que distinga documentos recibidos, comprobaciones pendientes y una aprobación registrada por la persona autorizada. [asistente financiero de Ping An en WAIC 2026](https://group.pingan.com/media/news/2026/pingan-unveils-innovative-ai-solutions-in-healthcare-insurance-and-payments-at-waic-2026.html)
+
+Para medir la diferencia entre rapidez y resolución, conviene separar el tiempo de extracción del tiempo hasta una decisión válida. En su informe de nueve meses de 2026, Ping An dijo que Express Service había cubierto el 90% de sus escenarios de negocio y resuelto con IA el 91% de las solicitudes de extremo a extremo. Son cifras comunicadas por la propia compañía para un periodo definido, no una tasa específica de reclamaciones documentales. [resultados de nueve meses y resolución de Express Service](https://group.pingan.com/media/news/2026/9m26-press-release.html)
+
+La asistencia humana también tiene una función de control. En su comunicación sobre Fortune Global 500 de 2026, la empresa afirmó que sus representantes de servicio con IA atendieron más de 1.700 millones de interacciones durante 2025, el 80% del volumen de servicio, y que la liquidación rápida cubrió el 58% de reclamaciones de vida en los tres primeros trimestres. Son cifras comunicadas por la compañía y no demuestran que la IA autorizara pagos por sí sola. Un flujo responsable debe reservar a un empleado los casos con discrepancia de fecha, beneficiario o importe. [representantes de servicio y reclamos rápidos](https://group.pingan.com/media/news/2026/pingan-ranks-48th-on-2026-fortune-global-500-list-marking-17th-consecutive-year-on-list.html)
+
+La evaluación del modelo general tampoco sustituye a la validación del expediente. Ping An señaló que su modelo financiero se usa en 97 escenarios, entre ellos reclamaciones de automóvil, auditoría de gastos y operaciones de llamadas. Esa diversidad hace razonable mantener pruebas por tarea, con falsos positivos y correcciones posteriores separados. [97 escenarios de uso del modelo financiero](https://group.pingan.com/media/news/2026/pingans-financial-llm-ranks-first-in-cnfinbench-evaluation.html)
+
+Una referencia histórica ofrece una línea de base sobre el proceso. En una presentación de resultados de nueve meses de 2024, la compañía informó que Smart Quick Claim tardaba 7,4 minutos de media en liquidar un reclamo de vida y que el 93% de reclamaciones de automóvil se pagaba en una hora. El contraste con una prueba nueva solo sería válido si coinciden ramo, documentación completa y definición de cierre. [medición de Smart Quick Claim en 2024](https://group.pingan.com/resource/pingan/IR-Docs/2024/pingan-3q24-presentation.pdf#page=14)
 
 ## El beneficiario que falta
 
