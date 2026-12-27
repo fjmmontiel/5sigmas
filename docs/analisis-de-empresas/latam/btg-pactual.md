@@ -4,7 +4,7 @@ seo_title: BTG Pactual · Tesorería y pagos pendientes
 description: BTG Empresas permite consultar recibos con un asistente de IA. Tres facturas ilustran la diferencia entre vencimientos y dinero pendiente de pago.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -86,6 +86,11 @@ Me fijaría especialmente en el encabezado del lote. Un abono de cien a un prove
 ## Una prueba con el mismo importe y tres estados
 
 Prepararía un registro ficticio con tres identificadores distintos. El primero figura como pagado, el segundo como pendiente y el tercero como programado para el viernes. Mantendría los tres vencimientos en la misma semana. Pediría primero los recibos que vencen, después los que siguen sin pagar y por último los que requieren que alguien programe una orden. El orden de esas preguntas cambiaría en cada prueba.
+
+<figure>
+  <img src="/assets/images/btg-pactual/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Detalle del cabezal de un lector de códigos de barras Honeywell 4600g">
+  <figcaption>Lector de códigos de barras Honeywell 4600g. Leer un código permite identificar un documento de cobro. Para contestar cuántos recibos quedan pendientes en el ejemplo de BTG, el banco necesita además vincular cada referencia con los pagos y las anulaciones posteriores.<br><small><a href="https://commons.wikimedia.org/wiki/File:Honeywell_4600g-8662.jpg">Raimond Spekking / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/estados.html", anim_shell="on") }}
 
@@ -170,6 +175,14 @@ Cambiaría una fecha en el segundo boleto después de la consulta inicial y volv
 La guía de BTG precisa que el servidor MCP expone acceso de lectura y escritura autorizado mediante OAuth 2.0 y que una aplicación de IA formula la pregunta. El servidor no es el modelo que interpreta el lenguaje. Por eso separaría tres verificaciones: selección de la cuenta empresarial en el token, respuesta de lectura y confirmación humana para cualquier acción de escritura. Consultar vencimientos no equivale a pagar. No convertiría la lista en instrucción de pago ni daría por conciliado un boleto a partir de una fecha de vencimiento.
 
 El error puede costar una penalidad, una duplicación o una previsión de liquidez falsa. Registraré cada resultado con hora, empresa seleccionada, IDs y fuente consultada, sin exponer datos sensibles en el informe. Para renovar la integración exigiría tres estados probados, cambios posteriores y recuperación ante falta de permiso. Una tasa alta de respuestas con evidencia movería la decisión hacia uso recurrente en planificación. Sin IDs verificables o con fecha desactualizada, mantendría revisión manual completa.
+
+## El agente bancario requiere permisos y una conciliación
+
+La integración MCP de BTG Pactual Empresas puede convertir una instrucción conversacional en acciones de tesorería, por lo que la unidad de análisis es una operación concreta y su control. [La documentación de webhooks de BTG para eventos de transacción](https://developers.empresas.btgpactual.com/docs/utilize-webhooks-para-receber-atualiza%C3%A7%C3%B5es-sobre-produtos-conectados) enumera consultas y operaciones bancarias disponibles mediante herramientas. Un equipo podría pedir al agente el estado de tres boletos, pero debería recibir primero una propuesta de conciliación, no una orden de pago irreversible. [La guía de integración inicial de BTG](https://developers.empresas.btgpactual.com/docs/intro) documenta cambios versionados en la superficie de API. Esa publicación técnica ayuda a rastrear comportamiento, pero no demuestra ahorro de tiempo o seguridad en producción.
+
+[La guía de conciliación de cuentas de BTG](https://developers.empresas.btgpactual.com/en/docs/tecspecs/Banking%20-%20Accounts-guia-concil-spec) describe referencias para comparar extractos, boleto y comprobantes. [La especificación PagFor de BTG](https://developers.empresas.btgpactual.com/en/docs/tecspecs/Banking%20-%20Payments-pagfor-spec) detalla el producto y los datos necesarios para ejecutar una transferencia. La alternativa de procesamiento por lote y doble aprobación es más lenta, pero permite que un operador confirme beneficiario, importe, vencimiento y referencia antes del envío. Una herramienta MCP no debería saltarse los controles que ya separan preparación y autorización.
+
+La comprobación debe medir horas de conciliación, coincidencias correctas, pagos duplicados, excepciones sin resolver y acciones bloqueadas por permisos, con un conjunto repetible de extractos sintéticos y después una muestra autorizada de operación. [La documentación de acceso a producción de BTG](https://developers.empresas.btgpactual.com/en/docs/starting-doc/Integrando/Ambientes/Produ%C3%A7%C3%A3o) establece requisitos para el ambiente productivo y credenciales. [La página de tarifas empresariales](https://empresas.btgpactual.com/tarifas) añade el coste de transacciones y planes al cálculo. Una interfaz más rápida puede dejar de ser económica si cada consulta genera cargo o si el agente produce excepciones que requieren revisión manual. El banco debe publicar un registro de la solicitud, datos recuperados, decisión humana y resultado. Sin ese rastro, no se puede distinguir una conciliación automatizada fiable de una respuesta convincente pero incompleta. En una prueba de conciliación de tres boletos, el agente debe devolver una tabla de coincidencias candidatas y explicar cada campo que no coincide. El responsable verifica número de referencia, importe, beneficiario y fecha, y aprueba el lote en la banca del banco. Los registros de webhook facilitan reconstruir si un cambio de estado llegó tarde o se reintentó; la prueba debe contar esos reintentos para no registrar el mismo débito dos veces. Una métrica de ahorro solo es válida si incluye mantenimiento de integración, revisión y cargos por uso. Si la conciliación requiere que cada excepción pase por finanzas, el tiempo de revisión puede superar el trabajo manual original. El piloto debe definir un umbral de coincidencia antes de avanzar y dejar en cola cualquier dato faltante.
 
 ## La cifra que renovaría el contrato
 

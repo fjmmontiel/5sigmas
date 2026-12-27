@@ -4,7 +4,7 @@ seo_title: Reliance Industries · What Jio can learn in month nineteen
 description: When Google and Reliance bundled Google AI Pro with Jio plans, they raised two questions about renewing a line and paying for the tool.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,11 @@ Adding the retail price of complimentary subscriptions to the estimated construc
 ## The storefront already on the phone
 
 In the quarter ended March 2026 Jio had more than 524 million subscribers. Reliance reported average monthly data usage of 42.3 GB per user. Annual revenue from operations in the digital business reached ₹149,965 crore, up 14.2% on the previous year. [Annual digital services review](https://www.ril.com/ar2025-26/digital-services.html).
+
+<figure>
+  <img src="/assets/images/reliance-industries/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="An online purchase made on a laptop with a bank card">
+  <figcaption>Context photograph. An online purchase made on a laptop with a bank card. It shows a digital payment comparable to the mobile journey discussed here.<br><small><a href="https://commons.wikimedia.org/wiki/File:Shopping%20online%20with%20bank%20card.jpg">Bogdan Hoyaux / European Commission</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/digital.html", anim_shell="on") }}
 
@@ -153,6 +158,18 @@ At 20 renewals, margin falls to ₹24,000. If benefit and operating costs exceed
 The measurement funnel should report eligible customers, activations, monthly users, active users in the final free month, paid renewals at 30 and 90 days, net margin and churn. Compare similar customers without the offer while holding plans and channels constant. The announcement gives a combined package value, but that is not revenue or evidence that customers will pay.
 
 Make the month-19 decision using truly incremental revenue and shared cost, not Gemini downloads or activations. If paid retention and margin exceed promotion cost without increasing churn, renegotiate or extend by segment. Otherwise close the offer at expiry and retain only elements with measured value for customers and each partner.
+
+## The offer’s end is now part of Jio’s case
+
+The Google AI Pro offer changed status before year-end. [Jio’s current help page](https://www.jio.com/help/faq/mobile/offers/google-gemini-offer/) says new recharges or plan upgrades can no longer claim it. Customers who already claimed it retain a period of up to 18 months, subject to keeping an eligible plan active. [Jio’s promotion terms](https://www.jio.com/en-in/jio-google-gemini-terms-and-conditions/) specify eligibility, including continued service on an unlimited 5G plan priced at ₹349 or above for the main plan tier. Month nineteen is no longer an open question for new sign-ups. The current decision is to measure retention among customers who activated the benefit and separate that from the volume of customers who never entered the offer.
+
+The bundle contained more than Gemini access. [Google One’s India AI plans](https://one.google.com/intl/en_in/about/google-ai-plans/) distinguish models, tools and storage by plan. [Google AI Pro help](https://support.google.com/googleone/answer/14534406?hl=en-IN) explains that advanced use can have limits and members may buy additional credits after using the base quota. The advertised list value therefore does not mean unlimited use or revenue for Jio. If a subscriber uses the model for routine tasks and storage for photos, the bundle may deliver recurring value. If the person only taps the activation button and never returns, distribution has produced an activation record, not a habit.
+
+Reliance has described a second enterprise objective. Its [June 2026 shareholder statement](https://www.ril.com/sites/default/files/2026-06/SE_Chairmans_Statement_signed.pdf#page=5) presents sovereign infrastructure with transparent, portable models and an ambition to serve consumers, businesses and governments. The [annual Reliance statement on AI and Jio services](https://www.jio.com/demos) mentions a MyJio base above 600 million and an agent designed to act with consent, log actions and require payment confirmation. These are strategy and reach statements, not measured service outcomes. A useful experience would resolve a customer task in fewer steps while leaving the customer able to reconstruct what they authorized.
+
+Network scale does not settle the economics. [Jio’s results-call transcript for the quarter ended September 2026](https://myjiostatic.cdn.jio.com/cms/assets/about/oct-26/Transcript%20of%20the%20discussion%20on%20the%20Unaudited%20Financial%20Results%20%28Consolidated%20and%20Standalone%29%20of%20the%20Company%20for%20the%20quarter%20and%20half%20year%20ended%20September%2030%2C%202026.pdf#page=18) records a direct question about what happens to free access when the period ends. The response frames the bundle as part of telecom-led AI distribution. It does not disclose cost per user, activations that became repeat use or conversion to paid subscriptions.
+
+The counterfactual should be a comparable subscriber without the benefit, matched on plan, region and channel. By activation cohort, Reliance should track return use in months three and twelve, recharge continuity, churn, support cost and use of each bundled benefit. [MyJio’s plan-check instructions](https://www.jio.com/help/faq/jio-apps/myjio/how-do-i-check-my-plan-details/) provide a verifiable step for distinguishing an active subscription from an old claim. If use falls but the line stays, connectivity may have retained value without persistent AI demand. If churn rises when the benefit expires, the campaign may have advanced a renewal without changing the relationship. The public limit is clear. Jio has closed new claims but has not disclosed retention outcomes for activated users.
 
 ## Separating novelty from habit
 

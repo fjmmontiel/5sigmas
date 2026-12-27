@@ -4,7 +4,7 @@ seo_title: Midea · A factory that uses less per unit
 description: Midea combined AI and automation in Jingzhou. How can utility use per unit fall by 20% while total consumption goes up?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,11 @@ To recommend a test time I would connect the work orders at both benches to the 
 ## What a new motor can do
 
 [Midea’s 2025 environmental report](https://www.midea.com/content/dam/midea-aem/id/2025-esg-report.pdf#page=26) describes three interventions that help interpret an energy dashboard. The group attributes annual savings of 100,000 kWh to upgrades on three fan systems at a dishwasher factory. It reports 600,000 kWh from replacing fifteen motors in Wuhu and another 140,000 kWh from moving to more efficient motors in Handan.
+
+<figure>
+  <img src="/assets/images/midea/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="NASA Armstrong’s instrumented stand tests an electric aircraft-propulsion motor">
+  <figcaption>NASA electric motor test stand. Repeating a test at the same load and speed helps isolate how much of the change in power consumption comes from the motor design.<br><small><a href="https://commons.wikimedia.org/wiki/File:Electric%20Motor%20Test%20Stand%20Will%20Help%20With%20Future%20X-planes%20(AFRC2016-0100-05).jpg">NASA Armstrong Flight Research Center / Lauren Hughes</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
 
 These are separate sites and projects. They matter because they offer a concrete alternative for the digital budget. At a candidate plant I would ask maintenance for power curves on existing motors and a replacement quote. I would ask software engineers how many hours they could leave them off without affecting orders. The price per avoided kWh would help rank the purchases.
 
@@ -151,6 +156,18 @@ The hypothetical exercise uses one hundred plant shifts and counts how many have
 If the committee needs at least ninety comparable shifts to decide on a rollout, the monthly export fails the gate: do not present consumption per unit as evidence. Synchronisation improves coverage but still leaves seven shifts below the minimum. The third policy clears the threshold and allows a family-level baseline, though it does not prove causality. Attribution to the technology package would still require comparable periods, the same product conditions and a counterfactual that separates volume changes.
 
 At the next plant I would request meter ID and time, SKU, good units, rejects and downtime minutes by shift. I would publish absolute consumption beside the ratio so higher output cannot turn a unit reduction into a false claim of lower total use. Electricity, gas and water should also be separated instead of combined under an ambiguous utilities label. If data cannot be linked, instrumentation and record quality come first. If they align but the ratio worsens, the rollout needs a different intervention, not an optimistic story based on another site’s percentage.
+
+## The 20 percent needs a product-level baseline
+
+Jingzhou’s case calls for separating energy intensity from absolute reduction. Midea reported 20 percent less energy per unit and a 25 percent shorter production period after combining sensors, flexible automation and digital systems. The figure needs comparable good units by shift. If output grows, total consumption may rise even when each appliance uses less energy. The operating decision is not to copy the percentage across plants but to verify which system components and product mix explain the change.
+
+[Midea’s official ECOMASTER release](https://www.midea.com/global/news/midea-ai-ecomaster-worldwide-debuts-in-ifa-2024) describes a different intervention, an algorithm that uses surroundings, history and weather forecasts to adjust a home appliance every 30 seconds. Midea reported an average 30 percent energy reduction for appliances. That does not prove factory savings. It is a useful contrast because it separates product optimization from manufacturing productivity. [Midea’s ECOMASTER launch overview](https://www.midea.com/global/news/friendly-Innovations-for-homes-midea-ifa-2024) says the stated goal is reducing consumption without sacrificing performance, but it also does not provide an independently based Jingzhou line comparison.
+
+A more comparable manufacturing reference appears in the international business. [Midea’s Asia-Pacific dealer conference release](https://www.midea.com/nz/news/midea-holds-its-first-ever-dealer-conference-in-the-asia-pacific-market) reported the Thailand factory cut energy per air conditioner by 40.2 percent and carbon emissions by 68.3 percent, while deploying AI-powered quality and workplace-safety controls. These are company-reported figures from another facility. They do not prove Jingzhou’s reduction came from the same mechanism. Product, climate, energy and starting point differ.
+
+The operating example is a line receiving an urgent order and shifting its starts into a lower-load period. Software can suggest a sequence, but the planner must see which order would be delayed, the penalty and the true recovery window. [Midea Energy describes its industrial footprint](https://energy.midea.com/about.html) as 73 manufacturing sites, including eight World Economic Forum Lighthouse factories. That scale makes reusable data and operating playbooks valuable, while a poorly normalized comparison can also multiply errors across sites.
+
+To verify improvement, measure electricity, gas and water in absolute units, good units, rework, downtime minutes, SKU mix and ambient temperature by line and shift. Compare weeks with similar loads and keep a control line without the new scheduling program. Publish total energy and energy per good unit, and audit whether scrap was merely pushed to the next shift. The smart product also has a comfort boundary. [Midea’s ECOMASTER product page](https://www.midea.com/global/test_wuyue/ai-ecomaster) describes continuous adjustment and temperature control near ±0.3 °C. A factory KPI and household comfort are different objectives. If per-unit savings depend on lower quality or more rework, the right decision is to correct the cause before replicating the automation.
 
 ## Who answers for a rush order
 

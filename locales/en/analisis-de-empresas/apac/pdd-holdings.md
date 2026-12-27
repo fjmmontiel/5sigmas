@@ -4,7 +4,7 @@ seo_title: PDD Holdings · What is a second strawberry harvest worth?
 description: Pinduoduo organised a growing trial with AI. We compare strawberry weight, fruit sold and the cost of repeating the harvest.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -61,6 +61,11 @@ A cooperative could offer a lower price for the first thousand guaranteed kilos 
 ## Between the camera and the valve
 
 The winning team, CyberFarmer.HortiGraph, organised grower expertise, historical cultivation records and image recognition in a knowledge graph. [The organisers](https://www.globenewswire.com/de/news-release/2020/12/16/2145844/0/en/technology-beats-humans-at-growing-strawberries-in-pinduoduo-smart-agriculture-competition.html) describe how the team combined that information with water, fertiliser and climate models. The technology teams also had automatic temperature and humidity controls. The growers made adjustments manually.
+
+<figure>
+  <img src="/assets/images/pdd-holdings/contexto.jpg" width="1280" height="850" loading="lazy" decoding="async" alt="Sprinkler irrigation in a Salinas Valley field in California">
+  <figcaption>Context photograph. Sprinkler irrigation in a Salinas Valley field in California. Flow and coverage are the conditions a camera-and-valve trial must connect.<br><small><a href="https://commons.wikimedia.org/wiki/File:USDA%20Irrigation%202011.jpg">USDA</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
 
 Suppose a sensor detects dry growing medium. A timer opens the valve on schedule. A threshold rule can bring watering forward. A model might advise waiting if it anticipates lower water demand. Both of the latter approaches depend on sensor placement and water reaching the plant.
 
@@ -157,6 +162,14 @@ The chart shows three hypothetical designs using beds of the same size. The expl
 With seven beds in total, only large signals are detectable and position can dominate the average. Eight pairs allow the team to check whether an advantage appears across blocks, but do not yet justify a claim about all farms. Twelve pairs repeated in another season provide a stronger basis for a farmer pilot, provided plant losses, quality, water, fertiliser and saleable harvest are reported. The larger design also costs more, so it should be chosen before seeing results and not expanded merely because the first average looks favourable.
 
 FAO refers to average weight and combined technologies. Pinduoduo’s 2020 release added a return-on-investment figure, but FAO’s summary does not validate that calculation. I would keep the claims separate. A new trial should record sensor, installation, support and seed costs, alongside cash received for accepted fruit. The hypothesis would strengthen if the effect repeats across blocks and seasons and leaves positive net margin. It would weaken if it depends on one bed, one variety or an unusual season.
+
+## The agronomy gain must survive another growing cycle
+
+Pinduoduo can turn marketplace scale into a tool for agricultural learning, but the useful result is not an exceptional harvest photograph. [PDD Holdings’ 2025 Form 20-F, page 76](https://investor.pddholdings.com/static-files/e15edea4-5e6d-4740-808a-63a3dd1b2ce4#page=76) describes farmer-support initiatives and a RMB 10 billion agricultural investment commitment. That is a corporate commitment, not proof that a variety or recommendation raised output on every farm. The practical decision is to fund repeatable trials and farmers’ access to knowledge and markets, whether or not the eventual sale happens on the platform.
+
+The greenhouse competition case in the underlying article compares strawberry yields and presents a jump from 2.32 to 6.86 kilograms per square metre. [FAO’s official private-sector news page lists its collaboration with Pinduoduo on agricultural digital transformation](https://www.fao.org/private-sector/news/en) as thematic research, workshops, training and industry analysis within a resilience and sustainability project. [FAO’s China precision-agriculture report](https://www.fao.org/china/news/detail/precision-farming-technology-and-best-practices-in-china-report-released/en) also covers locally conditioned practices and technologies. Neither source turns a competition result into a universal causal estimate. Climate, variety, growing medium, energy and operator experience could explain part of the gap.
+
+An operational test should assign comparable plots, record inputs, temperature, humidity, light hours, discarded fruit and marketable kilograms, then repeat the protocol across more than one cycle. [FAO’s digital-agriculture innovation bootcamp with Zhejiang University and Pinduoduo](https://www.fao.org/e-agriculture/news/fao-zhejiang-university-and-pinduoduo-hold-global-digital-agriculture-innovation-bootcamp) shows one route for sharing practices and training participants, though it does not replace a controlled trial in each region. [Wageningen’s fourth Autonomous Greenhouse Challenge methodology](https://www.wur.nl/en/research/plant/autonomous-greenhouse-challenge) provides a comparable evaluation frame. Report yield per area, energy, water and labour costs, plus the rejected-fruit rate. If the gain disappears after those costs or fails to repeat next season, PDD should treat it as a demonstration rather than a general growing recommendation. It should also disclose the trial’s starting conditions and who supplied the sensors, seedlings and agronomy advice. Farmers need to know whether a result depends on equipment they can actually obtain, a subsidy that will not recur, or a buyer contract that changes the economics. The strongest comparison would publish both successful and failed plots, so that climate and crop failures do not disappear from the story. A decision to expand would then rest on repeatable output and farmer net income after input costs, not the headline yield alone.
 
 ## The last decision before picking
 

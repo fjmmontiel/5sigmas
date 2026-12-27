@@ -4,7 +4,7 @@ seo_title: Alibaba · El otro extremo del cable
 description: Alibaba mejoró la relevancia de las búsquedas complejas. El cable que acaba de vuelta en el almacén explica qué falta medir después del clic.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,11 @@ El catálogo de dos mil millones de anuncios plantea una decisión sobre el cost
 ## Del buscador a una cesta preparada por Qwen
 
 En [una integración posterior con Taobao](https://home.alibabagroup.com/en-US/document-1991231293551017984), Alibaba abrió el catálogo a la aplicación Qwen y presentó un asistente dentro de Taobao. Según el anuncio, los usuarios en China pueden comparar productos, pedirlos y gestionar entregas durante la conversación. La cifra anterior de relevancia procede del trabajo de búsqueda. Un pedido completado por este nuevo recorrido exige medir también las decisiones que siguen a la lista de resultados.
+
+<figure>
+  <img src="/assets/images/alibaba/contexto.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Catálogo de una tienda en línea abierto en un portátil">
+  <figcaption>Fotografía de contexto. Catálogo de una tienda en línea abierto en un portátil. La cesta de compra es el paso entre encontrar un artículo y confirmar el pedido.<br><small><a href="https://commons.wikimedia.org/wiki/File:Online%20store%20on%20a%20screen%20(Unsplash).jpg">Jens Kreuter jenskreuter</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
 
 Probaría una conversación donde el comprador cambia el destino del cable del coche al portátil y conserva el teléfono. Guardaría los requisitos confirmados después de cada turno y pediría a una persona distinta que reconstruya el pedido solo con la cesta preparada. Una recomendación excelente en el primer turno puede convertirse en una mala compra si nadie elimina el requisito que dejó de aplicarse.
 
@@ -172,6 +177,18 @@ Con 25 devoluciones, una de cada cuatro compras vuelve por incompatibilidad. Se 
 La métrica debe incluir todos los pedidos elegibles, devoluciones confirmadas por incompatibilidad, reembolsos, coste de logística inversa, contactos de soporte y margen neto. Para cada tratamiento se mantiene precio, vendedor y disponibilidad comparables. CTR es un indicador intermedio y puede subir incluso cuando se recomiendan productos equivocados. El anuncio de Alibaba acota su mejora a escenarios específicos y no detalla esas consecuencias.
 
 La decisión del equipo de búsqueda es expandir, restringir o retirar la experiencia según devoluciones netas, no según clics. Si mejora relevancia y no aumenta incompatibilidad, ampliar gradualmente. Si los errores se concentran en fichas incompletas, exigir datos antes de generar recomendación. Si el problema persiste tras enriquecer catálogo, cambiar el objetivo del ranking o volver a resultados deterministas.
+
+## Qwen convierte la recomendación en una orden
+
+Alibaba está probando un cambio más profundo que una respuesta de chat. [El anuncio de enero de Qwen](https://home.alibabagroup.com/en-US/document-1948497434959151104) describe un asistente conectado con Taobao, Alipay, Fliggy y Amap que puede ordenar comida, reservar viajes y hacer pagos dentro de la conversación, después de confirmación explícita. El ejemplo de lanzamiento fue una orden de 40 tés con leche que aplicó descuentos y llegó poco después. La pregunta operativa es qué ocurre cuando la cesta no es tan sencilla, como un cable con una ficha de compatibilidad incompleta. La orden automática ahorra pasos, pero puede convertir una inferencia errónea en una devolución.
+
+La integración amplía mucho el contexto. [Alibaba explicó en su informe de junio de 2026](https://data.alibabagroup.com/ecms-files/1532295521/fa5d65fc-9b3e-4e82-a8fc-4ce1c3e2c407/Alibaba%20Group%20Announces%20June%20Quarter%202026%20Results.pdf#page=4) que 250 millones de usuarios habían tenido su primera experiencia de compra con IA desde el lanzamiento de Qwen. También describe inversiones en infraestructura para cubrir demanda creciente de agentes. La cifra mide alcance acumulado y no pedidos entregados correctamente. [La comunicación de Alibaba sobre el 11.11 de 2025](https://home.alibabagroup.com/en-US/document-1926184987447525376) dice que fue el mayor crecimiento de GMV neto de devoluciones de Tmall en cuatro años y que el soporte al cliente con IA vio aumentar la conversión interanual un 30 por ciento. El resultado combina canal, promociones, inventario y asistencia, por lo que no se puede atribuir a un único modelo.
+
+El contrafactual debe aislar el producto recomendado. Para una categoría de accesorios de coche, mantendría igual vendedor, precio y disponibilidad, y compararía búsqueda normal con cesta propuesta por Qwen. Antes de comprar, el asistente pediría marca, modelo y año cuando la compatibilidad sea decisiva. [La explicación de Qwen como negocio](https://home.alibabagroup.com/en-US/about-alibaba-businesses-1951035128754995200) resume que la aplicación integra servicios propios y de socios para compras, viajes y reservas. Eso hace posible completar una tarea entre aplicaciones, aunque también vuelve más importante mostrar quién vende, quién cobra y quién tramita la devolución.
+
+Alibaba reconoce ese límite en su propio reporte financiero. [La presentación regulatoria anual](https://data.alibabagroup.com/ir_filings/SEC/BABA/000119312526231755/baba-20260331.htm) describe que algunos negocios actúan como vendedor registrado y gestionan precio, pago, logística, servicio y devoluciones, mientras que otros productos conectan al comprador con el comerciante. La interfaz conversacional no borra esa diferencia jurídica ni operativa. Si la compra se devuelve, el coste incluye envío inverso, contacto de soporte, tiempo sin producto y posible sustitución. Un clic más rápido no compensa automáticamente esos costes.
+
+La medida de éxito debe ser margen neto por pedido elegible después de devoluciones por incompatibilidad y soporte, con una muestra de compras que un revisor pueda reconstruir desde la pregunta hasta la oferta aceptada. Las conversaciones ambiguas deben pasar a opciones comparables y una confirmación humana antes de pagar. Alibaba no publica una tasa de devolución ni un margen causal de compras realizadas por agente. Si aumenta conversión pero también la devolución de piezas que no encajan, la alternativa de búsqueda determinista y ficha enriquecida puede seguir siendo más eficaz. Ampliaría solo categorías donde la precisión del catálogo y la resolución posterior se sostengan juntas.
 
 ## El comprador que ya conoce la referencia
 

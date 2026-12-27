@@ -4,7 +4,7 @@ seo_title: Postal Savings Bank of China · A debt of 50 or 50,000
 description: Postal Savings Bank of China reviews small business accounts with AI. Eight errors in a hundred fields can send between one and eight files back for review.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -63,6 +63,11 @@ In both views I would keep a category for pages returned without a result. Ten w
 ## A statement can balance and still be wrong
 
 Imagine a company with 80,000 yuan in assets, 50,000 in debt and 30,000 in equity. Divide all three figures by a thousand and the statement still balances. Debt to assets remains 62.5%. The problem becomes visible when the statement is combined with a request for 10,000 yuan expressed in units. The application now appears to exceed the entire asset base many times over.
+
+<figure>
+  <img src="/assets/images/postal-savings-bank-of-china/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="A pen pointing at a column of figures in a financial statement beside a calculator">
+  <figcaption>A close view of a column can make the numbers legible while losing the unit in the heading. To check the balance sheet in the Postal Savings Bank of China example, the analyst needs to trace the extracted amount back to the column and its scale.<br><small><a href="https://commons.wikimedia.org/wiki/File:Analyzing_Financial_Data_%285099605109%29.jpg">Dave Dugdale</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/postal-savings-bank-of-china/contraste-economico.html", anim_shell="on") }}
 
@@ -149,6 +154,14 @@ The key control is not only the overall rate. I would separate legible statement
 The cost of a wrong field depends on its use. A misread date can send a file to the wrong queue; an omitted liability can distort repayment capacity. The system should not mark a case ready if currency, entity or page reference is missing. The analyst needs the extracted text beside the crop and a way to correct it without losing provenance. I would measure minutes to a reviewable decision, not reading speed alone.
 
 The report also mentions classification above 95 percent for more than 40 voucher types, but gives no denominator or error matrix. I would request those definitions before comparing the hub with another institution. The automation thesis would strengthen if more complete files reduce review time without increasing material omissions. It would weaken if capture work saved reappears as calls, returns or corrections after sign-off.
+
+## Digital approval needs a review path
+
+PSBC’s small-business credit product shows a concrete operational automation: combine company signals to estimate a limit before an applicant travels to a branch. [The Fujian Xiaowei Yidai product page](https://www.psbc.com/cn/fhpd/hddq/fjsfh/zdtj_1163/202301/t20230116_192128.html) says the calculation can use credit history, cash flow, tax, invoices, patents and trade information. Applications can be handled digitally, and the general product page sets a maximum of RMB 10 million, with smaller modes for unsecured credit. That does not mean every business is automatically approved or prove that the model uses AI. The product decision is to provide an estimate first and retain authorization and review before disbursement.
+
+[PSBC’s current Micro Enterprise Easy Loan page](https://www.psbc.com/cn/xqyjrfw/xqyxdcp/xwyd/) presents its process and credit categories. [The bank’s 2025 social responsibility report, page 42](https://www.psbc.com/en/investor_relations/announcement/202603/P020260327717790026655.pdf#page=42) describes a digital reconstruction of credit review and a reduction from two days to ten minutes in one inclusive-credit case. That is a corporate report and should not be generalized to every branch or application. A score built from available data can exclude a new business or cash-based operator despite repayment capacity. [PSBC’s Dalian branch said it visited 1,376 small businesses in 2024 and pre-approved 208 customers for RMB 824 million](https://www.psbc.com/cn/fhpd/jhdls/dlfh/fxdt_1279/202504/t20250427_324761.html), giving a reported scale for examining coverage and selection. [PSBC’s annual inclusive-credit report, page 79](https://www.psbc.com/cn/gyyc/tzzgx/gsgg/aggg/202603/P020260327777965568736.pdf#page=79) describes small-business loans and digital tools but does not attribute credit quality to one model.
+
+A measurable example would be a shop seeking seasonal working capital. The bank should compare similar applicants using digital assessment with a conventional-review group, recording response time, approval rate, defaults by crop or sector, complaints and false rejections. [PSBC’s Fujian product guide](https://www.psbc.com/cn/fhpd/hddq/fjsfh/zdtj_1163/202301/t20230116_192128.html) says customers first check an estimated amount and then authorize and apply. That separation helps show terms before creating an obligation. A human-review or supplemental-document route should remain available when data conflict. Success would mean shorter waits without higher losses, complaints or exclusion, rather than simply counting more online applications processed. The pilot dashboard should show median and percentile response times, data age and rejection reasons, so a slow tail of cases is not hidden by the average. It should also separate approved firms, applicants who abandon and businesses that fail pre-assessment. That last cohort is needed to detect whether the process merely shifts out firms with a thinner digital record. A quarterly review of overdue credit and complaints would provide a post-decision check on the model’s signals. [Heilongjiang’s small-business credit product page](https://www.psbc.com/cn/fhpd/dbdq/hljsfh/zxgg_1130/202301/t20230117_192185.html) names possible signals including tax, invoices, customs, orders and settlement flows. [Shandong’s fintech-regulatory notice](https://www.psbc.com/cn/fhpd/hddq/sdsfh/zxgg_1173/202504/t20250423_323192.html) describes a green-credit pilot based on machine learning registered for testing. That provincial and regulatory boundary matters because it does not establish that the Fujian product uses the same method.
 
 ## How far to extend the model
 

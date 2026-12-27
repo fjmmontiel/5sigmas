@@ -4,7 +4,7 @@ seo_title: BTG Pactual · Treasury and outstanding payments
 description: BTG Empresas lets businesses query bills through an AI assistant. Three bills illustrate the difference between amounts due and amounts still unpaid.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -69,6 +69,11 @@ I would watch the batch header closely. A credit of one hundred for one supplier
 ## A test with one amount and three statuses
 
 I would create a fictional record with three distinct identifiers. The first is marked paid, the second is outstanding and the third is scheduled for Friday. All fall due in the same week. I would ask which bills fall due, which remain unpaid and finally which still need someone to schedule a payment. I would vary the order of those questions across tests.
+
+<figure>
+  <img src="/assets/images/btg-pactual/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Detail of the reading head on a Honeywell 4600g barcode scanner">
+  <figcaption>A Honeywell 4600g barcode reader. Scanning the code identifies a payment document. To count the outstanding bills in the BTG example, the bank must also match each reference to subsequent payments and cancellations.<br><small><a href="https://commons.wikimedia.org/wiki/File:Honeywell_4600g-8662.jpg">Raimond Spekking / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/btg-pactual/estados.html", anim_shell="on") }}
 
@@ -153,6 +158,14 @@ I would change the second slip’s date after the first query and ask again. The
 BTG’s guide says the MCP server exposes read and write access authorized through OAuth 2.0 and an AI application asks the question. The server is not the model that interprets language. I would separate three checks: business account selection in the token, read response and human confirmation for any write action. Querying due dates is not payment. I would not turn the list into a payment instruction or treat a slip as reconciled from its due date alone.
 
 The error can mean a penalty, duplicate payment or false liquidity forecast. I would log each result with time, selected company, IDs and source consulted, without exposing sensitive data in the report. Before renewal, I would require three tested states, later changes and recovery from missing permission. A high rate of answers with evidence would move the decision toward recurring planning use. Without verifiable IDs or with stale dates, I would retain a full manual review.
+
+## A banking agent needs permissions and reconciliation
+
+BTG Pactual Empresas’ MCP integration can turn a conversational instruction into treasury actions, so the unit of analysis is a specific transaction and its control. [BTG’s webhook documentation for transaction events](https://developers.empresas.btgpactual.com/docs/utilize-webhooks-para-receber-atualiza%C3%A7%C3%B5es-sobre-produtos-conectados) lists banking queries and actions exposed through tools. A team might ask the agent for the status of three boletos, but it should first receive a reconciliation proposal rather than an irreversible payment order. [BTG’s integration getting-started guide](https://developers.empresas.btgpactual.com/docs/intro) records versioned API-surface changes. That technical record helps trace behavior but does not prove production time savings or safety.
+
+[BTG’s account-reconciliation guide](https://developers.empresas.btgpactual.com/en/docs/tecspecs/Banking%20-%20Accounts-guia-concil-spec) describes references for comparing statements, boletos and receipts. [Its PagFor specification](https://developers.empresas.btgpactual.com/en/docs/tecspecs/Banking%20-%20Payments-pagfor-spec) sets out the product and data needed to execute a transfer. Batch processing and dual approval are slower alternatives, but let an operator confirm beneficiary, amount, due date and reference before sending. An MCP tool should not bypass controls that already separate preparation from authorization.
+
+Verification should measure reconciliation hours, correct matches, duplicate payments, unresolved exceptions and actions blocked by permissions, first against a repeatable synthetic-statement set and then an authorized operational sample. [BTG’s production-access documentation](https://developers.empresas.btgpactual.com/en/docs/starting-doc/Integrando/Ambientes/Produ%C3%A7%C3%A3o) sets requirements for production access and credentials. [The corporate fees page](https://empresas.btgpactual.com/tarifas) adds transaction and plan costs to the calculation. A faster interface can stop being economical if every query incurs a charge or the agent creates exceptions for manual review. The bank should retain a record of the request, retrieved data, human decision and outcome. Without that trail, a reliable automated reconciliation cannot be distinguished from a persuasive but incomplete answer. In a three-boleto reconciliation test, the agent should return candidate matches and explain each field that does not agree. The responsible operator checks reference number, amount, beneficiary and date, then approves the batch in the bank’s own app. Webhook logs help reconstruct whether a status change arrived late or was retried, and the test must count those retries to avoid recording the same debit twice. A time-saving metric is valid only after integration maintenance, review and usage charges are included. Keep a second operator in the pilot who can challenge a match and record the reason, so the system does not silently turn a repeated reference into an accepted payment. If every exception still needs finance review, total review time can exceed the original manual work. The pilot should set a match threshold before advancing and leave any missing data in a queue for resolution.
 
 ## The renewal metric
 

@@ -4,7 +4,7 @@ seo_title: BCP · Finding an old purchase without knowing the bank’s menu
 description: BCP uses AI to suggest questions on its website. Following an old charge shows how to measure the gap between finding help and finishing a task.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -47,6 +47,11 @@ To approve the next version I would request the cost of maintaining a question f
 ## Two ways into search
 
 According to the [bank’s walkthrough](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-funciona-el-nuevo-buscador-inteligente-del-bcp), people with a question in mind can start typing and select a suggestion. Anyone drawing a blank can browse questions instead. In both paths, the user selects one, gets an answer that may include pictures and has the option to rate it.
+
+<figure>
+  <img src="/assets/images/bcp/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Two Banco de Crédito del Perú cash machines in Huaraz">
+  <figcaption>BCP cash machines in Huaraz. A menu starts by asking the customer to choose a transaction. The search tool in this case can start with a memory of the trip. The test is whether either route finds the right payment when the hotel name differs from the name on the charge.<br><small><a href="https://commons.wikimedia.org/wiki/File:Bank_BCP_ATM_Huaraz.jpg">AgainErick</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/bcp/entrada.html", anim_shell="on") }}
 
@@ -157,6 +162,16 @@ The experience team would test equal charges across statement periods. I would a
 I would split responsibility between two teams. Each product owner would confirm that the guide leads to the promised information. Customer service would use fictional examples to record expressions that end up on the wrong route. With each update I would first test the three misunderstandings responsible for the largest number of lengthy calls in the previous release.
 
 One error warrants immediate action. If a search for receipts ends by asking customers to type a passcode in a help box, I would withdraw that answer and offer the reviewed guide. To reproduce the fault I would retain the suggestion identifier and page version. Payment details and credentials have no place in that record.
+
+## BCP’s AI search answers product questions, not transaction questions
+
+The AI search described in the main article is aimed at questions about products and services. The page introducing it includes examples of everyday questions, answers and a WhatsApp route when the system cannot resolve a question. It does not document transaction search or support a claim that it retrieves a specific purchase by date or merchant. That distinction changes what should be measured. Resolving a general question is not the same as locating an account transaction or disputing a charge.
+
+[BCP’s Mobile Banking guide](https://www.viabcp.com/ayuda-bcp/banca-movil/como-usar-app-banca-movil-bcp) describes transfers and payments in the app and says the Digital Token confirms those operations. [The Token activation guide](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-activar-el-token-digital) documents activation with facial ID validation and association with a phone. Those are access and authorization controls, not evidence that the search tool can retrieve transactions. The boundary matters because an informational query should not authorize or initiate a transfer.
+
+To preserve that boundary, I would classify each request before answering. General questions could use public content, while account questions should be routed to the appropriate authenticated area. [BCP’s inquiry guide](https://www.viabcp.com/guia-para-ingresar-consultas) asks customers to describe the issue and identify the product, including amount, date, place or time when needed. [BCP’s transparency page](https://www.viabcp.com/transparencia/) describes complaint channels and a request number for follow-up. [The official channels page](https://www.viabcp.com/canalesoficiales) presents Clara BCP on WhatsApp and says an adviser can continue support. These routes can handle cases that an automated answer does not resolve.
+
+I would measure the share of questions answered correctly, reformulations, WhatsApp handoffs, answer ratings, subsequent complaints and time to confirmed resolution. The test should include questions like BCP’s published examples and a separate set of sensitive requests about transactions, payments or identity. Routing every question to an adviser is the alternative with lower risk of a wrong answer, although it adds manual work. I would expand search only if it improves product-question resolution without presenting private or unavailable information as fact. For transactions or charges, a customer should reach the authenticated screen or complaint process and see the source record before acting. A fast answer is not enough if it does not lead to the right channel.
 
 ## What Credicorp sees at group level
 

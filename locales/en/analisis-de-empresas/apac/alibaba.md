@@ -4,7 +4,7 @@ seo_title: Alibaba · The other end of the cable
 description: Alibaba improved relevance for complex searches. A cable that ends up back in the warehouse shows what to measure after the click.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,11 @@ A catalog of two billion listings raises a maintenance question. For slow seller
 ## From search to a basket prepared by Qwen
 
 In a [later integration with Taobao](https://home.alibabagroup.com/en-US/document-1991231293551017984), Alibaba opened the catalogue to the Qwen app and introduced an assistant inside Taobao. According to the announcement, users in China can compare products, order and manage deliveries in conversation. The earlier relevance figure comes from search. Completing an order on this newer path requires measuring choices after results appear too.
+
+<figure>
+  <img src="/assets/images/alibaba/contexto.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="An online shop catalogue open on a laptop">
+  <figcaption>Context photograph. An online shop catalogue open on a laptop. A shopping basket bridges product discovery and order confirmation.<br><small><a href="https://commons.wikimedia.org/wiki/File:Online%20store%20on%20a%20screen%20(Unsplash).jpg">Jens Kreuter jenskreuter</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
 
 I would test a conversation where the buyer switches from the car to a laptop while keeping the phone. I would retain confirmed requirements after each turn and have a second person reconstruct the order from the prepared basket alone. An excellent first recommendation can turn into a poor purchase if an obsolete constraint persists.
 
@@ -155,6 +160,18 @@ At 25 returns, one in four purchases comes back for incompatibility. Stop automa
 The metric should include all eligible orders, confirmed incompatibility returns, refunds, reverse-logistics cost, support contacts and net margin. Keep price, seller and availability comparable across treatments. CTR is an intermediate measure and can rise even when the wrong products are recommended. Alibaba’s announcement limits its improvement to selected scenarios and does not detail these consequences.
 
 The search team should expand, restrict or withdraw the experience based on net returns, not clicks. If relevance improves without more incompatibility, expand gradually. If errors cluster in incomplete listings, require data before generating recommendations. If the problem persists after catalog enrichment, change the ranking objective or return to deterministic results.
+
+## Qwen turns a recommendation into an order
+
+Alibaba is testing a deeper change than a chat answer. [Qwen’s January announcement](https://home.alibabagroup.com/en-US/document-1948497434959151104) describes an assistant connected to Taobao, Alipay, Fliggy and Amap that can order food, book travel and make in-chat payments after explicit confirmation. Its launch demonstration ordered 40 milk teas, applied discounts and delivered the order shortly afterward. The operating question is what happens when the basket is less straightforward, such as a cable with incomplete compatibility details. Automatic ordering removes steps but can turn a mistaken inference into a return.
+
+The integration greatly expands context. [Alibaba’s June 2026 results report](https://data.alibabagroup.com/ecms-files/1532295521/fa5d65fc-9b3e-4e82-a8fc-4ce1c3e2c407/Alibaba%20Group%20Announces%20June%20Quarter%202026%20Results.pdf#page=4) says 250 million users had their first AI shopping experience since Qwen’s launch. It also describes infrastructure investment to meet growing agent demand. That figure is accumulated reach, not correctly delivered orders. [Alibaba’s 2025 11.11 announcement](https://home.alibabagroup.com/en-US/document-1926184987447525376) says Tmall had its strongest year-over-year GMV growth net of refunds in four years and merchants using AI customer support saw conversion rise 30 percent year over year. The result combines channel, promotions, inventory and support, so it cannot be assigned to one model.
+
+The counterfactual should isolate the recommended product. For a car-accessory category, hold seller, price and availability constant, then compare ordinary search with a Qwen-proposed basket. Before purchase, the assistant should ask for make, model and year when compatibility is decisive. [Alibaba’s Qwen business overview](https://home.alibabagroup.com/en-US/about-alibaba-businesses-1951035128754995200) summarizes how the app combines Alibaba and partner services for shopping, travel and bookings. That enables a task to finish across apps, while making it more important to show who sells, who charges and who handles a return.
+
+Alibaba’s own regulatory filing describes that boundary. [Its annual filing](https://data.alibabagroup.com/ir_filings/SEC/BABA/000119312526231755/baba-20260331.htm) says some businesses act as seller of record and manage price, payment, logistics, service and returns, while other products connect shoppers with merchants. A conversational interface does not remove that legal or operational difference. When a purchase comes back, costs include reverse shipping, support contact, time without the product and possible replacement. A faster click does not automatically offset those costs.
+
+Success should be net margin per eligible order after incompatibility returns and support, with a sample of purchases that reviewers can reconstruct from the question to the accepted offer. Ambiguous conversations should become comparable options with human confirmation before payment. Alibaba does not publish an agent-purchase return rate or causal margin result. If conversion rises while returns for incompatible parts also rise, deterministic search and richer listings may remain more effective. Expansion should follow categories where catalog accuracy and post-purchase resolution both hold up.
 
 ## The buyer who already knows the part number
 
