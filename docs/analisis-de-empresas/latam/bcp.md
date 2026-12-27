@@ -4,7 +4,7 @@ seo_title: BCP · Cómo encontrar una compra sin conocer el menú del banco
 description: El BCP usa IA para sugerir preguntas en su web. Seguir un cargo antiguo permite medir dónde termina la ayuda y empieza la gestión.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -64,6 +64,11 @@ Para aprobar la siguiente versión pediría el coste de mantener una pregunta de
 ## Un buscador con dos puertas de entrada
 
 Según la [demostración del banco](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-funciona-el-nuevo-buscador-inteligente-del-bcp), quien ya sabe qué preguntar puede empezar a escribir y seleccionar una sugerencia. Quien se queda en blanco puede explorar preguntas. En ambos recorridos, el usuario elige una, recibe una respuesta que puede incluir imágenes y tiene la opción de valorarla.
+
+<figure>
+  <img src="/assets/images/bcp/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Dos cajeros del Banco de Crédito del Perú en Huaraz">
+  <figcaption>Cajeros de BCP en Huaraz. En un menú, el cliente empieza por elegir una operación. En el buscador del caso puede empezar por lo que recuerda del viaje. La prueba es si ambos caminos llevan al movimiento correcto aun cuando el nombre del hotel difiere del que aparece en el cargo.<br><small><a href="https://commons.wikimedia.org/wiki/File:Bank_BCP_ATM_Huaraz.jpg">AgainErick</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/bcp/entrada.html", anim_shell="on") }}
 
@@ -174,6 +179,16 @@ El equipo de experiencia probaría dos cargos iguales separados por un cierre. P
 Repartiría la responsabilidad entre dos equipos. El dueño de cada producto confirmaría que la guía lleva a la información que promete. Atención al cliente recogería, con ejemplos ficticios, las expresiones que terminan en la ruta equivocada. En cada actualización probaría primero las tres confusiones que más llamadas largas generaron en la versión anterior.
 
 Un error merece una salida inmediata. Si una búsqueda sobre comprobantes termina pidiendo que el cliente escriba una clave en la caja de ayuda, retiraría esa respuesta y ofrecería la guía revisada. Para reproducir el fallo guardaría el identificador de la sugerencia y la versión de la página. Los datos del pago y las credenciales sobran en ese registro.
+
+## El buscador con IA del BCP responde sobre productos, no sobre movimientos
+
+El buscador con IA descrito en el cuerpo principal está orientado a consultas de productos y servicios. La página que lo presenta incluye ejemplos de preguntas cotidianas, respuestas y una salida a WhatsApp cuando el sistema no resuelve la consulta. No documenta una búsqueda de transacciones ni permite afirmar que recupera una compra concreta por fecha o comercio. Esa diferencia cambia qué resultado se debe medir. Resolver una duda general no equivale a localizar un movimiento de cuenta ni a disputar un cargo.
+
+[La guía de Banca Móvil del BCP](https://www.viabcp.com/ayuda-bcp/banca-movil/como-usar-app-banca-movil-bcp) describe transferencias y pagos desde la aplicación y explica que el Token Digital confirma esas operaciones. [La guía de activación del Token](https://www.viabcp.com/ayuda-bcp/operaciones-digitales/como-activar-el-token-digital) documenta activación con validación facial del DNI y asociación con el teléfono. Son controles de acceso y autorización, no pruebas de que el buscador consulte transacciones. La frontera es importante porque una consulta informativa no debe autorizar ni iniciar una transferencia.
+
+Para mantener esa frontera, clasificaría cada solicitud antes de responderla. Las dudas generales podrían resolverse con contenido público y las dudas de cuenta deberían derivar al área autenticada adecuada. [La guía para ingresar consultas](https://www.viabcp.com/guia-para-ingresar-consultas) pide describir el motivo e identificar el producto, e incluso el monto, fecha, lugar u hora cuando sean necesarios. [La página de transparencia del BCP](https://www.viabcp.com/transparencia/) explica los canales de reclamo y el número de solicitud para dar seguimiento. [La página de canales oficiales](https://www.viabcp.com/canalesoficiales) presenta Clara BCP por WhatsApp y señala que un asesor puede continuar la atención. Estas rutas pueden atender casos que no se resuelven con una respuesta automática.
+
+Mediría porcentaje de preguntas respondidas correctamente, consultas reformuladas, derivaciones a WhatsApp, respuestas calificadas, reclamos posteriores y tiempo hasta una resolución confirmada. La prueba usaría preguntas equivalentes a las que BCP publica y un conjunto aparte de solicitudes sensibles sobre movimientos, pagos o identidad. La alternativa de enviar todas las preguntas al asesor reduce el riesgo de una respuesta incorrecta, aunque aumenta el trabajo manual. Ampliaría el buscador solo si mejora la resolución de consultas de producto sin presentar como hecho información privada o no disponible. Para movimientos o cargos, el cliente debe llegar a la pantalla autenticada o al proceso de reclamo y ver el dato fuente antes de actuar. Una respuesta rápida no basta si no conduce al canal correcto.
 
 ## Lo que ve Credicorp desde el grupo
 

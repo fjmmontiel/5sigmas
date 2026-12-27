@@ -4,7 +4,7 @@ seo_title: Reliance Industries · Lo que Jio descubrirá en el mes diecinueve
 description: Cuando Google y Reliance incluyeron Google AI Pro en planes de Jio, abrieron dos preguntas sobre la renovación de la línea y el pago por la herramienta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -68,6 +68,11 @@ Sumar el precio al público de las suscripciones regaladas al coste estimado de 
 ## La tienda que ya estaba en el teléfono
 
 En el trimestre que terminó en marzo de 2026, Jio superaba los 524 millones de abonados. Reliance comunicó un uso medio mensual de 42,3 GB de datos por usuario. El negocio digital alcanzó unos ingresos de explotación anuales de 149.965 *crore* de rupias, un 14,2 % más que el ejercicio anterior. [Revisión anual de servicios digitales](https://www.ril.com/ar2025-26/digital-services.html).
+
+<figure>
+  <img src="/assets/images/reliance-industries/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Compra en línea desde un portátil con una tarjeta bancaria">
+  <figcaption>Fotografía de contexto. Compra en línea desde un portátil con una tarjeta bancaria. La escena muestra una operación de pago digital comparable al recorrido móvil del artículo.<br><small><a href="https://commons.wikimedia.org/wiki/File:Shopping%20online%20with%20bank%20card.jpg">Bogdan Hoyaux / European Commission</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/digital.html", anim_shell="on") }}
 
@@ -170,6 +175,18 @@ Con 20 renovaciones, el margen baja a ₹24.000. Si el coste de beneficio y oper
 El embudo de medición debe informar elegibles, activados, usuarios mensuales, activos en el último mes gratuito, renovaciones pagadas a 30 y 90 días, margen neto y churn. El grupo de comparación debe ser clientes parecidos sin oferta, manteniendo iguales los planes y canales. El anuncio cifra el valor combinado del paquete, pero no es ingreso ni evidencia de que ese valor se convierta en pago.
 
 La decisión del mes 19 se toma con ingresos realmente incrementales y coste compartido, no con descargas de Gemini ni activaciones. Si la retención pagada y el margen superan el coste de promoción sin empeorar bajas, renegociar o extender por segmento. Si no, cerrar la oferta al vencimiento y mantener solo lo que tenga valor medido para el cliente y cada socio.
+
+## El fin de la oferta ya forma parte del caso Jio
+
+La oferta de Google AI Pro cambió de estado antes de que terminara el año. [La ayuda vigente de Jio](https://www.jio.com/help/faq/mobile/offers/google-gemini-offer/) indica que ya no se admite para nuevas recargas o cambios de plan. Quienes la reclamaron conservan el periodo de hasta 18 meses, con el requisito de mantener activa una tarifa elegible. El [reglamento de la promoción publicado por Jio](https://www.jio.com/en-in/jio-google-gemini-terms-and-conditions/) especifica el mecanismo de elegibilidad, incluida la continuidad de planes con 5G ilimitado de ₹349 o más en su tramo principal. El mes diecinueve ya no es una hipótesis abierta para nuevas altas. La decisión actual consiste en medir la retención del grupo que sí activó y separar esa medición del volumen de clientes que nunca pudieron entrar.
+
+La oferta reunía más que el acceso a Gemini. [Google One presenta sus planes de IA para India](https://one.google.com/intl/en_in/about/google-ai-plans/) y distingue modelos, herramientas y almacenamiento según el plan. [La ayuda de Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=en-IN) explica que el uso avanzado puede tener límites y que se pueden comprar créditos adicionales cuando se consume la cuota base. Por eso, el valor nominal anunciado no equivale a uso ilimitado ni a ingreso para Jio. Si un abonado usa el modelo para tareas diarias y el almacenamiento para fotos, puede percibir un beneficio recurrente. Si solo activa el botón y no vuelve, la distribución produjo un registro de alta, no hábito.
+
+Reliance ha descrito un segundo objetivo empresarial. En su [declaración a accionistas de junio de 2026](https://www.ril.com/sites/default/files/2026-06/SE_Chairmans_Statement_signed.pdf#page=5), presenta infraestructura soberana con modelos transparentes y portables, además del objetivo de atender consumidores, empresas y gobiernos. El [discurso anual de Reliance sobre IA y servicios Jio](https://www.jio.com/demos) menciona una base de más de 600 millones de usuarios de MyJio y una agente que actuaría con consentimiento, registraría acciones y pediría confirmación para pagos. Es una declaración de estrategia y alcance, no un resultado de servicio medido. La prueba de una experiencia útil sería que el cliente resuelva una tarea con menos pasos y aún pueda reconstruir qué autorizó.
+
+La escala de red no resuelve por sí sola el cálculo. [La transcripción de resultados de Jio para el trimestre terminado en septiembre de 2026](https://myjiostatic.cdn.jio.com/cms/assets/about/oct-26/Transcript%20of%20the%20discussion%20on%20the%20Unaudited%20Financial%20Results%20%28Consolidated%20and%20Standalone%29%20of%20the%20Company%20for%20the%20quarter%20and%20half%20year%20ended%20September%2030%2C%202026.pdf#page=18) registra una pregunta explícita sobre qué ocurrirá con el acceso gratuito al acabar el plazo y la respuesta lo sitúa dentro de la difusión de productos de IA mediante telecomunicaciones. No revela el coste por usuario, las activaciones que llegaron a uso repetido ni la conversión a una suscripción pagada.
+
+El contrafactual debe ser un abonado comparable sin el beneficio, con misma tarifa, región y canal. Por cohortes de activación, Reliance debería medir usuarios que vuelven en meses tres y doce, continuidad de recarga, bajas, costes de soporte y uso real de cada beneficio. [La guía de MyJio para consultar un plan activo](https://www.jio.com/help/faq/jio-apps/myjio/how-do-i-check-my-plan-details/) ofrece el paso verificable para distinguir una suscripción válida de una reclamación antigua. Si el uso cae pero la línea se conserva, puede haber retención de conectividad sin demanda por IA. Si la baja aumenta al terminar el beneficio, la promoción pudo adelantar una renovación sin cambiar el vínculo. El límite público es claro, Jio ha cerrado nuevas reclamaciones, pero no divulga resultados de retención del grupo activado.
 
 ## Cómo distinguir novedad y hábito
 

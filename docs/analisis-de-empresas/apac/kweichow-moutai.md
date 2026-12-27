@@ -4,7 +4,7 @@ seo_title: Kweichow Moutai · Destilación y costes de desarrollo
 description: Cómo llegó un proyecto de aprendizaje automático a los activos intangibles de Kweichow Moutai y qué puede comprobar una prueba por lotes.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -111,6 +111,11 @@ La empresa dice que formó a cinco personas para tareas técnicas de operación 
 
 ### El 83,2 % que comunica la empresa
 
+<figure>
+  <img src="/assets/images/kweichow-moutai/contexto.jpg" width="1280" height="1714" loading="lazy" decoding="async" alt="Espectrómetro usado para analizar vino en un laboratorio">
+  <figcaption>Fotografía de contexto. Espectrómetro usado para analizar vino en un laboratorio. La medición instrumental muestra cómo una muestra puede convertirse en datos comparables.<br><small><a href="https://commons.wikimedia.org/wiki/File:Spectrometer%20for%20wine%20testing.JPG">Agne27</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 En su descripción del sistema, Moutai habla de cinco modelos de evaluación y nueve indicadores que intenta predecir. Publica una exactitud global del 83,2 % y valores superiores al 96 % para dos indicadores concretos. Los indicadores que se recogen automáticamente son 34. Una cosa es poder observar una medida y otra anticipar su valor con el margen de error que pide el usuario.
 
 Para interpretar la cifra pediría el número de observaciones de cada indicador, la tolerancia con que se dio por buena una predicción y el modo de repartir el peso entre talleres. Un promedio puede estar dominado por las señales que se recogen más a menudo. La medida que solo se registra una vez por lote puede pesar poco en el cálculo y ser la que más tiempo ahorra a la persona responsable.
@@ -168,6 +173,18 @@ El gráfico propone cien recomendaciones hipotéticas revisadas antes de una dec
 El umbral para pasar de investigación a recomendación operativa es que todas las propuestas tengan origen y restricción de uso verificables. Con 58, no abriría una evaluación de aplicación: primero reconstruiría el conjunto de datos y retiraría asociaciones incompletas. Con 81, permitiría una prueba ciega con el maestro, pero mantendría todas las recomendaciones fuera de producción hasta que calidad firme el expediente. Con 94, se puede evaluar una cohorte limitada; los seis casos sin linaje deben quedar bloqueados y no desaparecer del denominador.
 
 La prueba no demuestra que la IA mejore sabor o consistencia. Para demostrarlo, habría que comparar muestras codificadas, conservar condiciones de fermentación y maduración, registrar intervención humana y evaluar con un panel que no conozca la recomendación. También se necesita documentar qué cambio de receta se atribuye al modelo y si un resultado se repite en lotes posteriores. El saldo intangible de la memoria anual explica cuánto proyecto permanece en libros, no si existe un efecto operativo. Si faltan trazabilidad y repetición, la inversión no puede traducirse todavía en una promesa de calidad.
+
+## El sistema debe conservar el contexto de cada lote
+
+La pregunta sobre los 51,53 millones de yuanes capitalizados cambia si el proyecto de aprendizaje automático deja de ser un saldo contable y se convierte en herramienta de decisión para el maestro de mezcla. La empresa describe una prueba de cuatro años en el taller de destilación 15, con 124 cámaras, 186 sensores y 34 indicadores recogidos automáticamente. [La crónica técnica de Moutai sobre el sistema de aprendizaje de la elaboración](https://www.moutaichina.com/mtjt/2025-10/10/article_2025101009063178449.html) informa 45,51 millones de registros recopilados en tres años y una tasa de pérdida de 0,39 por ciento. El ejemplo concreto son asociaciones entre tiempo de humectación, expansión del sorgo y duración del enfriamiento. Son relaciones cuantificadas, no prueba de que una receta recomendada mejore cada lote.
+
+La decisión razonable es usar el sistema para documentar variación y asistir al operario, no reemplazar su criterio. El dato de tiempo solo tiene sentido junto a la variedad de grano, humedad, temperatura, turno, zona de la sala y etapa de fermentación. La digitalización puede hacer visible una diferencia entre equipos, pero el dato correlacionado no establece causalidad. Si un grupo usa una variedad distinta de sorgo o madura en condiciones diferentes, copiar su parámetro puede empeorar el resultado.
+
+El límite también aparece en calidad. [La revisión de prácticas de calidad de Moutai para 2025](https://www.moutaichina.com/mtgf/2026-02/06/article_2026020622362467986.html) describe el modelo artesanal de tiempo, espacio y método y menciona sensores para seguir temperatura y humedad de pozos, datos para prever adecuación de grano y medidas de envase y trazabilidad. [La explicación de Moutai sobre su sistema de calidad de octubre de 2025](https://www.moutaichina.com/mtgf/2025-10/23/article_2025102319445070018.html) describe 16 procesos principales, 31 subprocesos, 51 módulos de gestión y 19 categorías de datos de calidad. Es una arquitectura de control de ciclo completo, no un resultado de reducción de defectos atribuible al modelo de aprendizaje. Ese contexto impide convertir un modelo de aprendizaje en control de liberación sin evidencia de auditoría.
+
+El contrafactual debe conservar lotes comparables sin recomendación del modelo y registrar la intervención del maestro. Para cada lote guardaría procedencia de datos, versión de algoritmo, parámetros sugeridos, ajuste realmente ejecutado, mediciones de calidad y decisión final. [La reunión comercial semestral de Moutai de julio de 2026](https://www.moutaichina.com/mtjt/2026-07/14/article_2026071416305341770.html) plantea conectar producción, ventas, almacén y distribución para responder mejor a la demanda, además de usar análisis de modelos de usuario. Esa integración puede evitar planificar contra datos atrasados, pero no debe mezclar objetivos de ventas con criterios de calidad del licor.
+
+Una prueba ciega con muestras codificadas mediría consistencia y perfil sensorial, con misma materia prima, calendario y fermentación. Después se comprobaría si el efecto se repite en lotes posteriores y si una intervención adicional reduce mermas o reproceso sin borrar diferencias tradicionales. [La historia de trazabilidad y cadena digital de Moutai](https://www.moutaichina.com/mtgf/2025-11/27/article_2025112719203226789.html) informa la implantación de RFID y un sistema de un código por producto a lo largo de envase, almacén, logística y punto de venta. Esa trazabilidad ayuda a reconstruir lote y circulación, pero no verifica por sí sola el sabor ni el ahorro. Moutai no publica un rendimiento causal del sistema ni un ahorro asociado al activo de 51,53 millones. Sin repetición independiente, la decisión sigue siendo ampliar la observación y mantener la aprobación humana.
 
 ## Qué otra evidencia cambiaría la valoración
 

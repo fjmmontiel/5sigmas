@@ -4,7 +4,7 @@ seo_title: Kweichow Moutai · How 51.53 million yuan became an asset
 description: How a machine learning project entered Kweichow Moutai’s intangible assets and what a comparison of production batches could establish.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -94,6 +94,11 @@ The company says it trained five people for technical operations and maintenance
 
 ### The company’s 83.2% figure
 
+<figure>
+  <img src="/assets/images/kweichow-moutai/contexto.jpg" width="1280" height="1714" loading="lazy" decoding="async" alt="Spectrometer used for wine analysis in a laboratory">
+  <figcaption>Context photograph. Spectrometer used for wine analysis in a laboratory. Instrument measurement shows how a sample can become comparable data.<br><small><a href="https://commons.wikimedia.org/wiki/File:Spectrometer%20for%20wine%20testing.JPG">Agne27</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 In its description of the system, Moutai refers to five evaluation models and nine indicators it seeks to predict. It reports overall accuracy of 83.2% and values above 96% for two particular indicators. There are 34 indicators collected automatically. Observing a measurement is one task and predicting its value within the user’s tolerance is another.
 
 To interpret the figure I would request the observation count for each indicator, the tolerance used to accept a prediction and how weight was distributed across workshops. Averages can be dominated by frequently collected signals. A measure recorded only once per batch may carry little weight in the calculation and save the person responsible the most time.
@@ -151,6 +156,18 @@ The chart proposes one hundred hypothetical recommendations reviewed before a ba
 The threshold for moving from research to an operational recommendation is verifiable origin and use constraints for every proposal. At 58, I would not start an application test; first reconstruct the data set and remove incomplete associations. At 81, I would allow a blind test with the blending specialist, but keep every recommendation out of production until quality signs the file. At 94, a limited cohort can be evaluated; the six records without lineage must stay blocked and remain in the denominator.
 
 This test does not prove that AI improves flavour or consistency. That would require comparing coded samples, retaining fermentation and maturation conditions, recording human intervention and using a panel that does not know the recommendation. The team must also document which recipe change came from the model and whether it repeats in later batches. The annual-report intangible balance explains how much project value remains on the books, not whether an operational effect exists. Without traceability and repetition, the investment cannot yet support a quality claim.
+
+## The system must preserve each batch’s context
+
+The question behind the ¥51.53 million capitalized amount changes if the machine-learning project moves from an accounting balance to a decision aid for a blending master. Moutai describes a four-year trial in distilling workshop 15, with 124 cameras, 186 sensors and 34 automatically collected indicators. [Moutai’s technical account of its brewing-skills learning system](https://www.moutaichina.com/mtjt/2025-10/10/article_2025101009063178449.html) reports 45.51 million records collected over three years and a 0.39 percent data-loss rate. Its examples link grain wetting time with sorghum expansion and cooling duration. These are quantified relationships, not proof that a recommended recipe improves every batch.
+
+The sensible decision is to use the system to document variation and assist operators, not replace their judgment. A timing value only makes sense alongside grain variety, moisture, temperature, shift, room location and fermentation stage. Digitization can expose differences between teams, but a correlated record does not establish cause. If one group uses a different sorghum variety or matures under different conditions, copying its parameter may worsen the result.
+
+The boundary also appears in quality. [Moutai’s 2025 quality review](https://www.moutaichina.com/mtgf/2026-02/06/article_2026020622362467986.html) describes its craft quality model of time, space and method and mentions sensors for pit temperature and humidity, data for grain-process fit, and packaging and traceability controls. [Moutai’s October 2025 account of its quality system](https://www.moutaichina.com/mtgf/2025-10/23/article_2025102319445070018.html) describes 16 main processes, 31 sub-processes, 51 management modules and 19 classes of quality data. That is a full-lifecycle control architecture, not a defect-reduction result attributable to the learning model. That context argues against turning a learning model into a release control without auditable evidence.
+
+The counterfactual should preserve comparable batches without model recommendations and record the master’s intervention. For each batch, retain source data, algorithm version, suggested parameters, actual adjustment, quality readings and final decision. [Moutai’s July 2026 commercial meeting](https://www.moutaichina.com/mtjt/2026-07/14/article_2026071416305341770.html) calls for connecting production, sales, warehousing and distribution so demand can be reflected more quickly, alongside customer-profile analysis. Such integration may prevent planning from using stale records, but sales targets should not be mixed with liquor-quality criteria.
+
+A blind test with coded samples would measure consistency and sensory profile under the same raw materials, schedule and fermentation. The next check is whether the effect repeats in later batches and whether an additional intervention reduces loss or rework without erasing traditional differences. [Moutai’s digital traceability story](https://www.moutaichina.com/mtgf/2025-11/27/article_2025112719203226789.html) reports RFID and a one-code-per-product system across packaging, warehousing, logistics and the point of sale. That traceability helps reconstruct a batch’s path, but it does not by itself verify taste or savings. Moutai does not publish a causal performance result for the system or savings tied to the ¥51.53 million asset. Without independent repetition, the decision remains to expand observation and keep approval with people.
 
 ## What else could change the valuation
 

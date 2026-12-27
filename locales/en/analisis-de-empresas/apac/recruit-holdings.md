@@ -4,7 +4,7 @@ seo_title: Recruit Holdings · The two clocks behind Indeed’s AI
 description: Indeed studied 225 openings and gathered estimates from 17 employers. Six fewer days to hire and seven hours saved measure different things.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,11 @@ Both categories mix group activities and omit costs that may run directly throug
 ## What happens before the application
 
 According to [Indeed’s product description](https://www.indeed.com/news/releases/indeeds-ai-powered-sourcing-assistant-helps-employers-hire-over-30-faster), recruiters describe what they need in ordinary language, set outreach volume and configure invitations. The assistant looks for profiles using related skills and recent activity and invites people to apply.
+
+<figure>
+  <img src="/assets/images/recruit-holdings/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Three people review an application in a job interview">
+  <figcaption>Context photograph. Three people review an application in a job interview. The conversation takes place before an application moves to the next stage.<br><small><a href="https://commons.wikimedia.org/wiki/File:Job%20interview.jpg">Alan Cleaver from Whitehaven, United Kingdom</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 In a US trial covering 225 jobs, hires per application for candidates sourced through the assistant were 2.9 times the rate for other sources. Among observed hires, those sourced by the assistant took six fewer days on average. The second figure leaves out people who never received an offer.
 
@@ -157,6 +162,14 @@ Thirty searches cover the fee. If nine of 38 favourable vacancies reopen and nee
 I would also agree who pays when an interview falls through. If the workshop drops a vacancy after losing an order, the provider has done the search. If an invited person arrives to find the listed hours were wrong, the listing needs fixing before another round goes out. Treating both as candidate absences would reward repeating the employer’s own mistake.
 
 The team approving renewal should see every job that entered the trial in a given month. For those awaiting a response I would record days open so far and keep following them. If the average covers completed cases alone, simply parking the hardest searches makes the service look faster.
+
+## Time saved does not decide who merits an interview
+
+Recruit can evaluate its candidate-sourcing assistant with a concrete task, filling a bilingual support role without confusing search speed with hiring quality. [Recruit’s FY2026 second-quarter AI opportunity update](https://recruit-holdings.com/en/blog/post_20261119_0001/) reports quarter-on-quarter growth in Career Scout and Talent Scout usage, but those changes measure adoption rather than better hires. [Indeed explains how Sourcing Assistant works](https://www.indeed.com/employers/solutions/smart-sourcing?cc=US&hl=en) through employer instructions that surface candidates and suggest outreach. The employer still defines the profile and must check whether résumé evidence meets actual requirements.
+
+The risk is optimizing reply rate before checking fit. [Indeed’s candidate-matching announcement](https://www.indeed.com/news/releases/indeed-futureworks-2026-recap?co=US) says its signals aim for relevance and fit instead of clicks or application volume. [Indeed’s 2026 hiring-tools product update](https://www.indeed.com/news/releases/indeed-2026-ai-hiring-tools-product-moments?co=US) places these functions in a workflow intended to free employer time for human stages. These are vendor claims, not an independent evaluation of Recruit or each hire’s later performance. If a job description leaves out shifts, language or location, a persuasive recommendation can still be wrong.
+
+A test should compare assisted sourcing with the usual workflow for the same vacancy, audit who saw each profile and document why each message was sent. [Indeed’s guidance for writing assistant instructions](https://recruit-holdings.com/en/newsroom/20260903_0001/) recommends defining precise search criteria. Recruit should measure hours to a reviewed shortlist, the share meeting mandatory requirements, accepted interviews, offer progression and 90-day retention. Check differences by language and group where lawful and feasible. A faster shortlist that creates more rejections or bias is not evidence of improvement. Keeping manual search as a fallback also makes it possible to investigate profiles the model missed. For the bilingual vacancy, the team could review twenty recommended profiles and twenty found through conventional search using the same rubric for language, availability and customer-facing experience. Each reviewer would record evidence before seeing the automated recommendation. Measure reviewer disagreement, false positives and valuable candidates recovered by manual search. Recruit could roll out the feature only for roles where that comparison improves time to fill without reducing diversity or hiring quality. The company’s usage figures do not answer that question yet.
 
 ## People who stop receiving invitations
 

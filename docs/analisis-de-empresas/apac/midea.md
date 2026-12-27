@@ -4,7 +4,7 @@ seo_title: Midea · La fábrica que consume menos por unidad
 description: En Jingzhou, Midea combinó IA y automatización. ¿Cómo puede bajar un 20 % el consumo por unidad y aumentar el gasto total de recursos?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -68,6 +68,11 @@ Para recomendar el momento de la prueba conectaría las órdenes de los dos banc
 ## Lo que puede lograr un motor nuevo
 
 En el [informe ambiental de Midea de 2025](https://www.midea.com/content/dam/midea-aem/id/2025-esg-report.pdf#page=26) aparecen tres intervenciones útiles para interpretar un tablero de consumo. El grupo atribuye a la renovación de tres sistemas de ventilación de una fábrica de lavavajillas un ahorro anual de 100.000 kWh. En Wuhu comunica 600.000 kWh por sustituir quince motores y en Handan otros 140.000 kWh tras cambiar la categoría de eficiencia de los motores.
+
+<figure>
+  <img src="/assets/images/midea/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Banco instrumentado de NASA Armstrong para ensayar un motor eléctrico de propulsión aeronáutica">
+  <figcaption>Banco de ensayos de motores eléctricos de la NASA. Al comparar dos motores, repetir la prueba con la misma carga y velocidad ayuda a aislar qué parte del consumo cambia con el diseño.<br><small><a href="https://commons.wikimedia.org/wiki/File:Electric%20Motor%20Test%20Stand%20Will%20Help%20With%20Future%20X-planes%20(AFRC2016-0100-05).jpg">NASA Armstrong Flight Research Center / Lauren Hughes</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
 
 Son otros centros y otros proyectos. Importan porque ofrecen una alternativa concreta al presupuesto digital. En una planta candidata pediría al equipo de mantenimiento la curva de consumo de los motores existentes y una oferta de sustitución. Al equipo de software le pediría estimar las horas que puede mantenerlos apagados sin afectar a los pedidos. El precio de cada kWh evitado permitiría ordenar esas dos compras.
 
@@ -168,6 +173,18 @@ El ejercicio hipotético usa cien turnos de una planta y cuenta cuántos tienen 
 Si el comité necesita al menos noventa turnos comparables para decidir sobre una expansión, la exportación mensual no supera la puerta: no se debe presentar consumo por unidad como evidencia. La sincronización mejora la cobertura, pero aún deja siete turnos por debajo del mínimo. La tercera política alcanza el umbral y permite estimar una línea base por familia, aunque no prueba causalidad. Una mejora solo sería atribuible al paquete tecnológico con periodos comparables, mismas condiciones de producto y un contrafactual que separe cambios de volumen.
 
 En la siguiente planta pediría identificador y hora del medidor, SKU, cantidad buena, rechazo y minutos de parada por turno. Publicaría unidades y consumo absoluto junto al cociente para que un aumento de producción no convierta una reducción unitaria en una falsa reducción total. También separaría electricidad, gas y agua en vez de agregarlos bajo una etiqueta ambigua de utilities. Si la planta no puede enlazar los datos, el primer trabajo es instrumentación y calidad del registro. Si los enlaza pero el cociente empeora, la expansión necesita una intervención distinta, no una historia optimista basada en el porcentaje de otra instalación.
+
+## El 20 por ciento necesita una línea base por producto
+
+El caso de Jingzhou invita a distinguir una mejora de intensidad energética de una reducción absoluta. Midea comunicó un 20 por ciento menos de energía por unidad y un plazo de producción 25 por ciento menor al combinar sensores, automatización flexible y sistemas digitales. La cifra requiere unidades buenas comparables por turno. Si el volumen crece, el consumo total puede subir aunque cada aparato use menos energía. La decisión operativa no es copiar el porcentaje a todas las plantas, sino comprobar qué componentes del sistema y del mix explican el cambio.
+
+[La página oficial de Midea sobre ECOMASTER](https://www.midea.com/global/news/midea-ai-ecomaster-worldwide-debuts-in-ifa-2024) describe otra intervención distinta, un algoritmo que analiza el entorno, el historial y la previsión meteorológica para ajustar un aparato doméstico cada 30 segundos. La compañía comunicó un ahorro medio del 30 por ciento en electrodomésticos. Esa cifra no demuestra el ahorro de una fábrica. Es útil como contraste porque separa optimización de producto y productividad de producción. [El lanzamiento de soluciones ECOMASTER](https://www.midea.com/global/news/friendly-Innovations-for-homes-midea-ifa-2024) explica que el objetivo declarado es reducir consumo sin sacrificar rendimiento, pero tampoco aporta un ensayo de Jingzhou con línea base independiente.
+
+Una referencia de fabricación más comparable aparece en el negocio internacional. [El encuentro de distribuidores de Midea Asia-Pacífico](https://www.midea.com/nz/news/midea-holds-its-first-ever-dealer-conference-in-the-asia-pacific-market) informó que la fábrica tailandesa redujo un 40,2 por ciento la energía por aire acondicionado y un 68,3 por ciento las emisiones de carbono, además de desplegar controles de calidad y seguridad basados en IA. Son cifras comunicadas por la compañía y de otra instalación. No prueban que la reducción de Jingzhou tenga el mismo mecanismo. Cambian producto, clima, energía y punto de partida.
+
+El ejemplo operativo es una línea que recibe un pedido urgente y desplaza sus arranques a una franja con menor carga. El sistema puede sugerir secuencia, pero el planificador debe conocer el pedido que se retrasaría, la penalización y el margen real de recuperación. [Midea Energy describe su escala industrial](https://energy.midea.com/about.html) con 73 centros de fabricación y ocho fábricas Lighthouse del Foro Económico Mundial. Esa escala hace valiosa la reutilización de datos y recetas, aunque una comparación mal normalizada también puede multiplicar errores entre sitios.
+
+Para comprobar la mejora, mediría por línea y turno kilovatios-hora, gas y agua absolutos, unidades buenas, reproceso, minutos parados, mix de SKU y temperatura ambiente. Compararía semanas de carga parecida y preservaría una línea control sin el nuevo programa. Publicaría tanto energía total como energía por unidad buena, y auditaría que la merma no se difiera al turno siguiente. El producto inteligente tiene además un límite de confort. [La página de ECOMASTER para productos](https://www.midea.com/global/test_wuyue/ai-ecomaster) describe ajuste continuo y control de temperatura cercano a ±0,3 °C. El KPI fabril y la comodidad del consumidor son objetivos distintos. Si el ahorro por unidad depende de menos calidad o más reproceso, la decisión correcta es corregir la causa antes de replicar la automatización.
 
 ## Quién responde al recibir un pedido urgente
 

@@ -4,7 +4,7 @@ seo_title: Fast Retailing · De la opinión al producto
 description: UNIQLO recibió 39,21 millones de comentarios en 2025. Cómo ayuda la IA a distinguir entre dos peticiones sobre la misma camiseta térmica.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -93,6 +93,11 @@ Por eso guardaría dos resultados al evaluar el trabajo del centro de atención.
 
 Tomoko Noguchi, directora del centro de atención al cliente de UNIQLO, cifró en 39,21 millones los comentarios recibidos durante el ejercicio 2025. En una [entrevista incluida en el informe](https://www.fastretailing.com/eng/ir/library/pdf/ar2025_en_06.pdf#page=4) explica que la IA y otras herramientas digitales agilizan la organización y el análisis de ese material. Los equipos de venta, comercio electrónico, desarrollo y producción trabajan juntos para responder a las peticiones.
 
+<figure>
+  <img src="/assets/images/fast-retailing/contexto.jpg" width="1280" height="910" loading="lazy" decoding="async" alt="Trabajadoras revisan camisetas en una fábrica de confección de Bangladesh">
+  <figcaption>Fotografía de contexto. Trabajadoras revisan camisetas en una fábrica de confección de Bangladesh. La inspección de la prenda convierte observaciones de ajuste y acabado en cambios concretos de producto.<br><small><a href="https://commons.wikimedia.org/wiki/File:T-Shirt%20Quality%20Checking%20in%20a%20RMG%20factory%20of%20Bangladesh.JPG">Fahad Faisal</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
+</figure>
+
 Noguchi cita el relanzamiento de los vaqueros EZY tras incorporar opiniones de clientes. El [recorrido de la información](https://www.fastretailing.com/eng/ir/library/pdf/ar2025_en_05_sp.pdf#page=5) que publica UNIQLO sitúa la IA en el análisis y la distribución de comentarios. Para atribuirle una decisión concreta de diseño habría que seguir una petición desde el mensaje original hasta la modificación aprobada.
 
 {{ include_html("snippets/analisis-de-empresas/apac/fast-retailing/decisiones.html", anim_shell="on") }}
@@ -174,6 +179,18 @@ Con doce propuestas, dos exceden la capacidad de prueba. Se aplaza el lanzamient
 La medición operativa debe seguir comentarios elegibles, proporción clasificada correctamente en una muestra revisada, hipótesis aceptadas, prototipos cosidos, defectos de lavado, pruebas de uso y cambios liberados. El denominador de calidad es el conjunto de comentarios etiquetados con criterio común. Después se observa devolución y satisfacción por cohorte, sin afirmar causalidad si cambian precio, temporada y promoción a la vez.
 
 El caso corporativo de HEATTECH prueba que feedback puede inspirar producto, pero no documenta automatización ni el retorno incremental. Una herramienta se amplía si reduce tiempo de síntesis sin empeorar la selección de temas, y si las pruebas del producto confirman la necesidad. Si las propuestas no pasan prototipo o mezclan causas, se conserva la escucha humana y se corrige la taxonomía antes de sumar más datos.
+
+## La devolución debe volver a la mesa de producto
+
+Fast Retailing ya recibe un volumen que puede ocultar la señal individual. UNIQLO reunió 1.192.740 respuestas en encuestas de satisfacción durante el ejercicio fiscal 2024, con un 89 por ciento de clientes satisfechos. [La política de satisfacción de clientes de Fast Retailing](https://www.fastretailing.com/eng/sustainability/products/customers.html) describe cómo recoge encuestas, comentarios de comercio electrónico y consultas a su centro de atención. El [informe de LifeWear de 2024, página 22](https://www.fastretailing.com/eng/ir/library/pdf/presen241113_LifeWear-aNewIndustryBriefingSession_eng.pdf#page=22) añade que Management Cockpit visualiza opiniones globales en tiempo real y que las reseñas de productos promediaron al menos 4,5 sobre 5. Son mecanismos para detectar patrones, no una prueba de qué cambio de tejido mejora una prenda. El mecanismo útil no consiste en convertir cada frase en una especificación. Consiste en agrupar relatos parecidos, conservar la situación concreta y probar si el problema se repite en un lote.
+
+El contrafactual es la revisión manual de los mismos comentarios, no un conjunto distinto de reseñas. Si una persona pide una camiseta térmica más suave y otra pide más abrigo, clasificar ambas como “mejorar HEATTECH” parece eficiente pero no indica si hay que cambiar hilo, estructura o gramaje. [La estrategia empresarial de UNIQLO](https://www.fastretailing.com/eng/group/strategy/tactics.html) plantea adaptar surtidos a necesidades regionales, coordinar producción flexible y ajustar inventarios según las tendencias de venta. Esa secuencia es una decisión de diseño: la síntesis puede preparar preguntas para los responsables de producto, mientras que la patronista y las pruebas de material retienen la autoridad de especificación.
+
+Una métrica justa seguiría comentarios elegibles, acuerdo de una muestra revisada por personas, temas aceptados, prototipos cosidos, defectos tras lavado, devoluciones y satisfacción por cohorte. La etiqueta “más suave” necesita una definición repetible de tejido y una prenda comparadora. Las respuestas de clientes sirven para localizar hipótesis, pero no sustituyen pruebas de desgaste, lavado ni ajuste. Fast Retailing publica el proceso de recepción y uso de comentarios, no una prueba causal de que IA haya cambiado una colección o reducido devoluciones.
+
+La decisión sobre prendas que vuelven debe tener una segunda vía. [Las iniciativas RE.UNIQLO](https://www.fastretailing.com/eng/sustainability/products/recycle.html) describen reparación, remake y extensión de la vida útil en tiendas, además de ventas de segunda mano en fase de prueba. Si una camiseta vuelve por tacto, puede repararse o no ser apta para reventa; esa clasificación ofrece evidencia distinta a una estrella baja. El equipo debe separar insatisfacción, defecto, talla, cuidado y cambio de preferencia antes de cambiar el diseño.
+
+Probaría una sola familia de camisetas con dos peticiones contradictorias, registrando la frase original, el tejido propuesto, quién aprobó el prototipo y el resultado del lavado. Una muestra ciega compararía suavidad percibida y abrigo con temperaturas equivalentes. En paralelo, seguiría devoluciones por motivo y ventas a precio completo para distinguir interés genuino de disponibilidad estacional. Si la taxonomía acierta pero el prototipo falla, corregiría materiales. Si los comentarios mezclan razones y la recomendación cambia de dirección según la temporada, conservaría síntesis asistida y decisión humana por separado. El límite es que Fast Retailing no publica los datos de resultado por comentario ni las métricas de precisión de su clasificación.
 
 ## La talla que nadie pudo comprar
 

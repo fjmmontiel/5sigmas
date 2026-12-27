@@ -4,7 +4,7 @@ seo_title: Postal Savings Bank of China · Una deuda de 50 o de 50.000
 description: Postal Savings Bank of China revisa balances de pymes con IA. Ocho errores en cien campos pueden obligar al banco a reabrir entre uno y ocho expedientes.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -80,6 +80,11 @@ En ambos casos dejaría una categoría abierta para las páginas que la herramie
 ## Un balance puede cuadrar y estar mal leído
 
 Imaginemos una empresa con 80.000 yuanes de activo, 50.000 de deuda y 30.000 de recursos propios. Si las tres partidas se dividen por mil, la suma sigue cuadrando y el cociente entre deuda y activo sigue siendo el 62,5 %. El fallo se vuelve visible al combinar el balance con una petición de crédito de 10.000 yuanes expresada en unidades. El importe solicitado parece superar con creces todo el activo leído.
+
+<figure>
+  <img src="/assets/images/postal-savings-bank-of-china/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Bolígrafo sobre una columna de cifras en un documento financiero junto a una calculadora">
+  <figcaption>Una columna de cifras se puede leer de cerca y perder la unidad que figura en la cabecera. Para revisar el balance del ejemplo de Postal Savings Bank of China, el analista necesita volver desde el importe extraído hasta la columna y su escala.<br><small><a href="https://commons.wikimedia.org/wiki/File:Analyzing_Financial_Data_%285099605109%29.jpg">Dave Dugdale</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/postal-savings-bank-of-china/contraste-economico.html", anim_shell="on") }}
 
@@ -166,6 +171,14 @@ El control importante no es solo la tasa global. Separaría balances legibles, c
 El coste de un campo equivocado depende de su uso. Una fecha mal leída puede enviar un expediente a la cola incorrecta; un pasivo omitido puede distorsionar el análisis de capacidad de pago. Por eso el sistema no debería marcar como listo un caso si falta la moneda, la entidad o la referencia a la página. El analista necesita ver el texto extraído junto al recorte y corregirlo sin perder el origen. Mediría minutos hasta una decisión revisable, no solo velocidad de lectura.
 
 El informe también menciona clasificación de más de cuarenta tipos de comprobantes por encima del 95 por ciento, pero no ofrece el denominador ni la matriz de errores. Solicitaría esas definiciones antes de comparar el centro con otra institución. La tesis de automatización ganaría fuerza si más expedientes completos reducen el tiempo de revisión sin elevar omisiones materiales. Se debilitaría si el trabajo ahorrado en captura reaparece como llamadas, devoluciones o correcciones tras la firma.
+
+## La concesión digital necesita una vía de revisión
+
+El pequeño crédito empresarial del PSBC muestra una automatización operativa concreta: combinar señales de empresa para calcular un límite antes de que el solicitante viaje a una sucursal. [La ficha provincial de Xiaowei Yidai](https://www.psbc.com/cn/fhpd/hddq/fjsfh/zdtj_1163/202301/t20230116_192128.html) explica que el cálculo usa historial crediticio, flujo de caja, impuestos, facturas, patentes y comercio. La solicitud puede tramitarse digitalmente y la ficha fija un máximo de 10 millones de yuanes para el producto general, con modalidades menores para crédito sin garantía. No equivale a aprobación automática para cualquier negocio ni demuestra que el modelo use IA. La decisión de producto es ofrecer una estimación previa y conservar autorización y revisión antes del desembolso.
+
+[La página vigente de Micro Enterprise Easy Loan del PSBC](https://www.psbc.com/cn/xqyjrfw/xqyxdcp/xwyd/) presenta su proceso y categorías de crédito. [El informe anual de responsabilidad social de 2025 del banco, página 42](https://www.psbc.com/en/investor_relations/announcement/202603/P020260327717790026655.pdf#page=42) describe una reconstrucción de revisión crediticia con tecnología digital y una reducción del plazo de dos días a diez minutos en un caso de crédito inclusivo. Ese dato es del informe corporativo y no debe generalizarse a todas las ramas o solicitudes. Una puntuación basada en datos disponibles puede excluir a una empresa nueva o a una que opera en efectivo, aunque tenga capacidad de pago. [La filial de Dalian informó que visitó 1.376 pequeñas empresas en 2024 y preautorizó 208 clientes por RMB 824 millones](https://www.psbc.com/cn/fhpd/jhdls/dlfh/fxdt_1279/202504/t20250427_324761.html), lo que da una escala observada para examinar cobertura y selección. [El informe anual del PSBC sobre crédito inclusivo, página 79](https://www.psbc.com/cn/gyyc/tzzgx/gsgg/aggg/202603/P020260327777965568736.pdf#page=79) describe préstamos a pequeñas empresas y herramientas digitales, pero no atribuye la calidad crediticia a un solo modelo.
+
+Un ejemplo medible sería una tienda que solicita capital estacional. El banco debería comparar una cohorte similar que usa la evaluación digital con otra que sigue revisión convencional, registrando tiempo de respuesta, tasa de autorización, impagos por cosecha o sector, reclamaciones y falsos rechazos. [La ficha de crédito rural del PSBC en Fujian](https://www.psbc.com/cn/fhpd/hddq/fjsfh/zdtj_1163/202301/t20230116_192128.html) detalla que el cliente primero consulta el importe estimado y después autoriza y solicita. Esa separación ayuda a presentar condiciones antes de generar una obligación. Una alternativa de revisión humana o documentación complementaria debe existir para discrepancias de datos. El éxito sería reducir espera sin aumentar pérdida, queja o exclusión, no solo registrar más solicitudes procesadas en línea. El tablero del piloto debería mostrar tiempos medianos y percentiles, con antigüedad de los datos y motivo de rechazo, para que una demora de pocos expedientes no quede escondida por el promedio. También separaría empresas aprobadas, solicitantes que abandonan y negocios que no superan la preevaluación. Esa última cohorte es necesaria para detectar si el nuevo proceso simplemente desplaza a quienes tienen menos huella digital. Una revisión trimestral de créditos vencidos y reclamaciones daría un control posterior sobre las señales del modelo. [La ficha de crédito de pequeñas empresas de Heilongjiang](https://www.psbc.com/cn/fhpd/dbdq/hljsfh/zxgg_1130/202301/t20230117_192185.html) identifica datos de impuestos, facturas, aduanas, pedidos y flujos de liquidación entre las señales posibles. [El aviso de innovación regulatoria de Shandong](https://www.psbc.com/cn/fhpd/hddq/sdsfh/zxgg_1173/202504/t20250423_323192.html) describe un piloto de crédito verde basado en aprendizaje automático que se registró para pruebas. Ese límite provincial y regulatorio importa, porque no acredita que el producto de Fujian emplee el mismo método.
 
 ## Qué escala merece el modelo
 

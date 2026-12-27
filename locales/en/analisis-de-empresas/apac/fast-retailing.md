@@ -4,7 +4,7 @@ seo_title: Fast Retailing · Hearing the request for a softer shirt
 description: UNIQLO received 39.21 million pieces of feedback in fiscal 2025. See how AI helps separate requests about the same thermal shirt.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -75,6 +75,11 @@ That is why I would keep two outcomes when evaluating the customer centre. The f
 ## From feedback to the product team
 
 Tomoko Noguchi, UNIQLO’s customer centre director, put the volume of feedback received in fiscal 2025 at 39.21 million items. In an [interview in the report](https://www.fastretailing.com/eng/ir/library/pdf/ar2025_en_06.pdf#page=4) she explains how AI and other digital tools speed up organisation and analysis. Sales, e-commerce, development and production teams work together to respond to requests.
+
+<figure>
+  <img src="/assets/images/fast-retailing/contexto.jpg" width="1280" height="910" loading="lazy" decoding="async" alt="Workers check T-shirts at a garment factory in Bangladesh">
+  <figcaption>Context photograph. Workers check T-shirts at a garment factory in Bangladesh. Inspecting the item turns fit and finish feedback into specific product changes.<br><small><a href="https://commons.wikimedia.org/wiki/File:T-Shirt%20Quality%20Checking%20in%20a%20RMG%20factory%20of%20Bangladesh.JPG">Fahad Faisal</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 Noguchi cites the relaunch of EZY Jeans after incorporating customer input. [UNIQLO’s account of the information flow](https://www.fastretailing.com/eng/ir/library/pdf/ar2025_en_05_sp.pdf#page=5) places AI in the analysis and distribution of feedback. To attribute a particular design decision to it, we would need to follow a request from the original message to an approved change.
 
@@ -157,6 +162,18 @@ With twelve proposals, two exceed test capacity. Defer new samples and return lo
 Operational measurement should track eligible comments, classification accuracy in a reviewed sample, accepted hypotheses, sewn prototypes, wash defects, wear tests and released changes. The quality denominator is the set of comments labelled under a common rule. Then observe returns and satisfaction by cohort, without claiming causality when price, season and promotion change too.
 
 The company’s HEATTECH example shows that feedback can inspire a product, but does not document automation or incremental return. Expand a tool if it cuts synthesis time without worsening topic selection and product tests confirm the need. If proposals fail prototypes or mix causes, retain human listening and fix the taxonomy before adding more data.
+
+## Returns should make it back to the product table
+
+Fast Retailing already receives a volume that can hide an individual signal. UNIQLO received 1,192,740 customer-satisfaction survey responses in fiscal 2024, with 89 percent reporting satisfaction. [Fast Retailing’s customer-satisfaction policy](https://www.fastretailing.com/eng/sustainability/products/customers.html) describes gathering surveys, e-commerce comments and customer-service-centre feedback. Its [2024 LifeWear briefing, page 22](https://www.fastretailing.com/eng/ir/library/pdf/presen241113_LifeWear-aNewIndustryBriefingSession_eng.pdf#page=22) says Management Cockpit visualizes global customer opinion in real time and product reviews averaged at least 4.5 out of 5. These are mechanisms for finding patterns, not proof that a particular fabric change improves a garment. The useful mechanism is not turning every sentence into a specification. It is grouping similar accounts, retaining the situation behind them and testing whether the problem recurs in a production lot.
+
+The counterfactual is human review of the same comments, not a different set of reviews. If one customer wants a thermal shirt to feel softer and another wants more warmth, classifying both as “improve HEATTECH” may be efficient but does not say whether to change yarn, construction or weight. [UNIQLO’s business strategy](https://www.fastretailing.com/eng/group/strategy/tactics.html) describes tailoring product lineups to regional needs, coordinating flexible production and adjusting inventory to sales trends. That is a design decision. Summaries can prepare questions for product teams, while the pattern maker and material tests retain authority over the specification.
+
+A fair measure would track eligible comments, agreement on a human-reviewed sample, accepted themes, sewn prototypes, wash defects, returns and satisfaction by cohort. “Softer” needs a repeatable fabric definition and a comparison garment. Customer replies help locate hypotheses but cannot replace wear, washing or fit tests. Fast Retailing publishes how comments are collected and used, but not a causal test showing AI changed a collection or reduced returns.
+
+The decision about returned garments needs a second route. [RE.UNIQLO initiatives](https://www.fastretailing.com/eng/sustainability/products/recycle.html) describe repair, remake and extending garment life in stores, alongside secondhand sales in a trial. If a thermal shirt comes back because of its feel, it may be repairable or unsuitable for resale. That classification provides different evidence from a low star rating. Teams should separate dissatisfaction, defect, size, care and changed preference before altering the design.
+
+I would test one thermal-shirt family against two conflicting requests, recording the original wording, proposed fabric, prototype approver and wash result. A blind sample would compare perceived softness and warmth at equivalent temperatures. In parallel, track returns by reason and full-price sales to distinguish genuine demand from seasonal availability. If the taxonomy is right but the prototype fails, change materials. If comments mix causes and recommendations swing with the season, keep assisted synthesis and human decisions separate. The public limit is that Fast Retailing does not disclose outcome data by comment or classification-accuracy metrics.
 
 ## The size nobody could buy
 

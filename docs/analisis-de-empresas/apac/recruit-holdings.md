@@ -4,7 +4,7 @@ seo_title: Recruit Holdings · Los dos relojes de la IA de Indeed
 description: Indeed estudió 225 vacantes y preguntó a 17 empleadores. Seis días menos para contratar y siete horas de ahorro miden cosas distintas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -76,6 +76,11 @@ Para una pequeña empresa, la [dirección de Recruit](https://file.recruit-holdi
 ## Qué hace el asistente antes de que llegue la solicitud
 
 Según la [descripción de Indeed](https://www.indeed.com/news/releases/indeeds-ai-powered-sourcing-assistant-helps-employers-hire-over-30-faster), el equipo de selección expresa lo que busca en lenguaje natural, fija el volumen de contactos y configura las invitaciones. El asistente localiza perfiles teniendo en cuenta competencias relacionadas y actividad reciente e invita a las personas a presentar su solicitud.
+
+<figure>
+  <img src="/assets/images/recruit-holdings/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Tres personas revisan una candidatura durante una entrevista de trabajo">
+  <figcaption>Fotografía de contexto. Tres personas revisan una candidatura durante una entrevista de trabajo. La conversación ocurre antes de que una solicitud pase a la siguiente etapa.<br><small><a href="https://commons.wikimedia.org/wiki/File:Job%20interview.jpg">Alan Cleaver from Whitehaven, United Kingdom</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 En una prueba estadounidense con 225 vacantes, la tasa de contratación por solicitud de quienes llegaron a través del asistente fue 2,9 veces la de otras fuentes. Entre las contrataciones observadas, las del asistente tardaron de media seis días menos. La segunda cifra deja fuera a quienes nunca recibieron una oferta.
 
@@ -174,6 +179,14 @@ Treinta búsquedas cubren la cuota. Si de 38 casos favorables nueve vacantes vue
 Acordaría también quién paga cuando una entrevista se cancela. Si el taller retira la vacante porque pierde un pedido, el proveedor habrá realizado la búsqueda. Si la persona invitada descubre al llegar que el horario publicado era incorrecto, hay que corregir el anuncio antes de enviar otra ronda. Clasificar ambas incidencias como ausencias del candidato premiaría repetir un error del propio empleador.
 
 El equipo que aprueba la renovación debería ver todas las vacantes que entraron en la prueba el mismo mes. A las que todavía esperan respuesta les asignaría los días que llevan abiertas y las mantendría en seguimiento. Si solo se calcula la media entre los casos terminados, basta con dejar aparcadas las búsquedas más difíciles para conseguir que el servicio parezca más rápido.
+
+## El tiempo ahorrado no decide quién merece una entrevista
+
+Recruit puede evaluar su asistente de búsqueda de candidatos con una tarea concreta, cubrir un puesto de soporte bilingüe sin confundir velocidad de búsqueda con calidad de contratación. [La actualización de Recruit sobre la oportunidad de IA en el segundo trimestre fiscal de 2026](https://recruit-holdings.com/en/blog/post_20261119_0001/) informa un crecimiento de uso de Career Scout y Talent Scout frente al trimestre anterior, pero esos cambios describen adopción y no contrataciones mejores. [Indeed explica cómo opera Sourcing Assistant](https://www.indeed.com/employers/solutions/smart-sourcing?cc=US&hl=en) con indicaciones del empleador para descubrir candidatos y proponer contactos. El empleador aún define el perfil y debe revisar si la evidencia del currículum satisface requisitos reales.
+
+El riesgo está en optimizar la tasa de respuesta antes de comprobar la adecuación. [La publicación de Indeed sobre matching de candidatos](https://www.indeed.com/news/releases/indeed-futureworks-2026-recap?co=US) dice que sus señales buscan relevancia y encaje en vez de contar clics o volumen de solicitudes. [El anuncio de herramientas de contratación de Indeed para 2026](https://www.indeed.com/news/releases/indeed-2026-ai-hiring-tools-product-moments?co=US) sitúa estas funciones dentro de un flujo que pretende liberar tiempo del empleador para etapas humanas. Son afirmaciones del proveedor y no una evaluación independiente de Recruit ni del desempeño posterior de cada persona. Si la descripción de puesto omite turnos, idioma o ubicación, una recomendación convincente puede seguir siendo inadecuada.
+
+La prueba debe comparar la búsqueda asistida con el flujo habitual para la misma vacante, mantener una auditoría de quién vio cada perfil y documentar por qué se envió cada mensaje. [Indeed detalla la guía para redactar instrucciones del asistente](https://recruit-holdings.com/en/newsroom/20260903_0001/) y recomienda definir criterios precisos para la búsqueda. Recruit debería medir horas hasta una lista revisada, proporción de candidatos que cumplen requisitos obligatorios, entrevistas aceptadas, progresión a oferta y permanencia a 90 días. Revisaría diferencias por idioma y grupo cuando sea legal y posible. Una lista más rápida que genera más rechazos o sesgo no demuestra mejora. Mantener la búsqueda manual como alternativa también permite investigar perfiles que el modelo dejó fuera. En la vacante bilingüe, el equipo podría revisar una muestra de veinte perfiles recomendados y veinte hallados por búsqueda convencional, usando la misma rúbrica de idioma, disponibilidad y experiencia con clientes. Cada evaluador anotaría la evidencia antes de ver la recomendación automática. Se medirían desacuerdos entre revisores, falsos positivos y candidatos valiosos recuperados por el método manual. Recruit podría desplegar la función solo en puestos donde esa comparación mejora el tiempo de cobertura sin reducir diversidad ni calidad de contratación. Los datos de uso que informa la compañía todavía no contestan esta pregunta.
 
 ## Las personas que dejan de recibir invitaciones
 

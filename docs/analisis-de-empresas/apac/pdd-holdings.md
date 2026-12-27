@@ -4,7 +4,7 @@ seo_title: PDD Holdings · ¿Cuánto vale la segunda cosecha de fresas?
 description: Pinduoduo organizó una prueba de cultivo con IA. Comparamos el peso de las fresas, la fruta vendida y el coste de repetir la cosecha.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -78,6 +78,11 @@ Una cooperativa podría ofrecer un precio menor por los primeros mil kilos firme
 ## Lo que había entre la cámara y la válvula
 
 El equipo ganador, CyberFarmer.HortiGraph, organizó la experiencia de cultivadores, los históricos de cultivo y el reconocimiento de imágenes en un grafo de conocimiento. Según [los organizadores](https://www.globenewswire.com/de/news-release/2020/12/16/2145844/0/en/technology-beats-humans-at-growing-strawberries-in-pinduoduo-smart-agriculture-competition.html), combinó esa información con modelos de agua, fertilización y clima. Los equipos tecnológicos también podían regular automáticamente temperatura y humedad. Los agricultores intervenían a mano.
+
+<figure>
+  <img src="/assets/images/pdd-holdings/contexto.jpg" width="1280" height="850" loading="lazy" decoding="async" alt="Riego por aspersión en un campo agrícola del valle de Salinas, California">
+  <figcaption>Fotografía de contexto. Riego por aspersión en un campo agrícola del valle de Salinas, California. El caudal y la cobertura del riego son condiciones que un ensayo con cámara y válvula debe conectar.<br><small><a href="https://commons.wikimedia.org/wiki/File:USDA%20Irrigation%202011.jpg">USDA</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
 
 Imaginemos que un sensor indica sequedad en el sustrato. Un temporizador abre la válvula a la hora prevista. Una regla puede adelantar el riego al cruzar un umbral. Un modelo puede recomendar esperar si anticipa menor demanda de agua. Para ejecutar cualquiera de las dos últimas decisiones hace falta que el sensor esté bien colocado y que el agua llegue a la planta.
 
@@ -174,6 +179,14 @@ El gráfico muestra tres diseños hipotéticos con camas del mismo tamaño. En e
 Con siete camas totales solo se detectan señales grandes y cualquier diferencia de posición puede dominar el promedio. Ocho pares permiten revisar si la ventaja aparece en varios bloques, pero no autorizan todavía una afirmación sobre todas las explotaciones. Doce pares repetidos en otra estación ofrecen una base más sólida para decidir una prueba con agricultores, siempre que se publiquen pérdidas de plantas, calidad, agua, fertilizante y cosecha vendible. El tamaño mayor también cuesta más, así que debe elegirse antes de ver los resultados y no ampliarse solo porque el primer promedio parezca favorable.
 
 La FAO habla de peso medio y de tecnologías combinadas. El comunicado de Pinduoduo de 2020 añadió una cifra de retorno sobre inversión, pero el resumen de la FAO no valida ese cálculo. Mantendría ambas afirmaciones separadas. En una nueva prueba registraría costes de sensores, instalación, asistencia y semillas, además de ingresos cobrados por fruta aceptada. La hipótesis se fortalecería si el efecto se repite en bloques y estaciones y deja margen neto positivo; se debilitaría si depende de una sola cama, una variedad o una temporada excepcional.
+
+## La mejora agronómica debe sobrevivir a otra campaña
+
+Pinduoduo puede convertir su escala comercial en una herramienta de aprendizaje agronómico, pero el resultado que importa no es una foto excepcional de cosecha. [El informe anual 20-F de PDD Holdings de 2025, página 76](https://investor.pddholdings.com/static-files/e15edea4-5e6d-4740-808a-63a3dd1b2ce4#page=76) describe iniciativas de apoyo a agricultores y el compromiso de 10.000 millones de yuanes anunciado para agricultura. La escala de la asignación permite sostener programas de largo plazo, pero una cifra presupuestada no mide por sí sola el dinero desembolsado, los agricultores que adoptaron una práctica ni los kilos vendibles que se obtuvieron. La empresa tendría que publicar criterios de elegibilidad, ejecución por región, datos de cosecha y costes de insumo para que el compromiso pueda convertirse en evidencia. Es una declaración corporativa, no prueba de que una variedad o una recomendación haya elevado el rendimiento de cada finca. La decisión útil sería financiar experimentos replicables y el acceso de agricultores a conocimiento y mercado, con independencia de que la venta final ocurra en la plataforma.
+
+El caso de competencia de invernadero presentado en el artículo base compara rendimientos de fresa y plantea un salto de 2,32 a 6,86 kg por metro cuadrado. [La página oficial de noticias del sector privado de la FAO registra su colaboración con Pinduoduo en transformación digital agrícola](https://www.fao.org/private-sector/news/en) como investigación temática, talleres, formación y análisis industrial, dentro de un proyecto de resiliencia y sostenibilidad. [La FAO también resume la investigación sobre agricultura de precisión en China](https://www.fao.org/china/news/detail/precision-farming-technology-and-best-practices-in-china-report-released/en), que incluye prácticas y tecnologías con condiciones locales. Ninguna de estas fuentes convierte el resultado de una competición en una estimación causal universal. Clima, variedad, sustrato, energía y experiencia del operador pueden explicar parte de la diferencia.
+
+Una prueba operativa debe asignar parcelas comparables, registrar insumos, temperatura, humedad, horas de luz, descarte y kilos comercializables, y repetir el protocolo en más de un ciclo. [El programa de innovación agrícola digital de FAO, Zhejiang University y Pinduoduo](https://www.fao.org/e-agriculture/news/fao-zhejiang-university-and-pinduoduo-hold-global-digital-agriculture-innovation-bootcamp) muestra una vía para compartir prácticas y formar participantes, aunque no sustituye un ensayo controlado en cada zona. [La metodología de la cuarta competencia de invernadero autónomo de Wageningen](https://www.wur.nl/en/research/plant/autonomous-greenhouse-challenge) ofrece un marco de evaluación comparable. Publicaría el rendimiento por superficie, coste de energía, agua y trabajo, además de la tasa de fruta descartada. Si el salto desaparece al incluir esos costes o no se repite en otra campaña, PDD debería tratarlo como una demostración y no como una recomendación de cultivo general.
 
 ## La última decisión antes de cortar
 
