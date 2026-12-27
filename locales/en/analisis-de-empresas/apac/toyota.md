@@ -4,7 +4,7 @@ seo_title: Toyota · What does it cost to put AI on the fourth line?
 description: Two quality colleagues installed three AI models in Miyoshi. What Toyota’s outside quote reveals and how much work another plant would need to repeat.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,11 @@ I would start with job records to reconstruct the investment at Miyoshi. How man
 ## The gap between the computer and the machine
 
 Furutani had more than ten years of production engineering experience before moving to quality control. Okuyama explains why that knowledge mattered. Once they had a visual inspection model, they still had to connect it to equipment already in operation. Between them they could work on wiring, the software connecting the components and the quality criteria. [Furutani and Okuyama’s account in Toyota Times](https://toyotatimes.jp/en/spotlights/1091.html).
+
+<figure>
+  <img src="/assets/images/toyota/contexto.jpg" width="1280" height="851" loading="lazy" decoding="async" alt="A metalworking lathe machines a part in a workshop">
+  <figcaption>Context photograph. A metalworking lathe machines a part in a workshop. The station shows the physical step where a software alert must be checked.<br><small><a href="https://commons.wikimedia.org/wiki/File:Metalworking%20lathe.jpg">Jakub Rychecký</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Imagine a camera checking a mark on metal parts. At the test bench someone can turn each part until the mark is easy to see. On the line, parts arrive at slightly different angles. A reflection from a lamp may obscure the engraving. Before deploying another model I would move the light source and repeat the inspection on the same parts.
 
@@ -155,6 +160,18 @@ Quality would retain acceptable and defective parts from each supplier. After re
 A disputed part offers a simple governance test. The operator records why it was set aside, the specialist decides whether it meets the current specification and the team training the camera receives the ruling along with the drawing revision. If dimensional tolerance is relaxed tomorrow, the image remains valid. The decision the system is expected to reproduce from that image changes.
 
 Before connecting the automatic diverter, I would simulate a communication failure. I would send through two tagged test parts, one good and one defective, and delay the response for the first. If the machine applies that response to the second, a correct classification releases the wrong part. I would give quality staff authority to restart the process once they have accounted for all parts in transit.
+
+## Keeping supply moving through Motomachi’s renewal
+
+The question for Toyota is whether a plant shutdown can fund a process change without making customers wait for vehicles. The plan to renovate Motomachi’s mass-production lines schedules a production stop in 2029 and a restart in 2033. [Toyota’s renovation announcement](https://global.toyota/en/newsroom/corporate/45103686.html) says supply will be maintained by using other domestic plants during that period. The operating decision accepts construction cost and risk now to change future capacity, while reallocating models and shifts to existing sites. It is not automation already deployed or a measured productivity result.
+
+Toyota proposes that Motomachi become a factory of the future through FA 3.0, combining AI and robotics with TPS and craftspeople’s skills. [The FY2027 second-quarter presentation](https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_2_en.pdf#page=26) describes robotics as digitizing the production system and says waste should be eliminated before automation. Adding a robot before stabilizing parts, sequence and defects can speed up an operation that already creates rework. The business case changes if automation removes repetitive movement without losing people’s ability to detect a new abnormality.
+
+Future supply also depends on the industrial footprint. [Toyota’s global operations page](https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/) lists the products made at each Japanese plant. [Its 2026 Form 20-F](https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202603_final.pdf#page=75) records more than 50 overseas manufacturing organizations in 27 countries and regions beyond Japan. The network allows supply to be reassigned, though it does not prove that every plant can absorb any model or volume. Toyota also announced a US$3.6 billion investment for a second line at San Antonio, with expected capacity of about 150,000 vehicles annually from 2030. [The investment release](https://global.toyota/en/newsroom/corporate/44599187.html) shows that an alternative source of capacity also takes years and capital. It is not an instant switch.
+
+The other decision condition is not reducing quality to gain cadence. [Toyota’s 2025 integrated report](https://global.toyota/pages/global_toyota/ir/library/annual/2025_001_integrated_en.pdf#page=153) treats quality as a responsibility across development, purchasing, production and service. An automation pilot should therefore measure production hours actually released, defects per vehicle, rework, model changes, safety stops and on-time delivery. I would compare the new cell with an equivalent station and keep the operator empowered to stop it.
+
+If the project gains productive hours without worsening defects or model mix, I would use the rollout to justify the next renewal phase. If gains appear only on a line with steady demand, I would not transfer the figure to a plant with different cycles. The alternative may be a low-cost TPS improvement, shifting capacity across plants or staging construction. Motomachi makes continuity during construction part of the future-efficiency decision. A plan that improves the robot but leaves orders without a receiving plant does not solve the choice Toyota announced.
 
 ## The accumulated value of D-ROOM
 

@@ -4,7 +4,7 @@ seo_title: CNOOC · Where did the patch on the satellite image come from?
 description: CNOOC uses satellite images and AI to trace spills. Thirteen monitoring rounds in Tianjin illustrate what the reported figures can measure.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -49,6 +49,11 @@ In August, [reporting the first half of 2026](https://www.cnoocltd.com/english/p
 ## Thirteen rounds and thousands of checks
 
 Between July and October 2025 the company stepped up monitoring. Its Tianjin branch completed thirteen rounds of satellite monitoring and produced 3,265 field inspection records. The [environmental report](https://www.cnoocltd.com/english/sustainability/environmentalsocialandgovernancereports/material/2025ESGen.pdf#page=87) says no anomalies were found in the covered areas. One round can cover many facilities and a record documents a local check. The report leaves the relationship between the two open.
+
+<figure>
+  <img src="/assets/images/cnooc/contexto.jpg" width="1280" height="1115" loading="lazy" decoding="async" alt="Offshore oil platform near Trinidad">
+  <figcaption>Context photograph. Offshore oil platform near Trinidad. Each offshore installation concentrates inspection points to check before a round can be closed.<br><small><a href="https://commons.wikimedia.org/wiki/File:Offshore%20oil%20rig%20Trinidad.jpg">Aneil Lutchman from [CestLaVibe.com CestLaVibe]</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/cnooc/tianjin.html", anim_shell="on") }}
 
@@ -163,6 +168,18 @@ The most sensitive product for CNOOC would be a list of possible sources ranked 
 One way to audit this is to remove the confirmed source of several closed cases from a test copy of the catalogue. I would observe how often the service expresses uncertainty and how often it assigns high confidence to the runner-up. I would ask the vendor for the catalogue version used each day. A new facility or a missing vessel can change the list without a single pixel in the photograph changing.
 
 In the final file I would distinguish the analyst’s hypothesis from the conclusion signed by the responsible official after reviewing the remaining evidence. If attribution is corrected months later, I would retain both findings and update the collections used to evaluate vendors. Otherwise the next tender could reward the model that reproduced a withdrawn conclusion.
+
+## An alert still needs an on-site check
+
+A dark satellite alert at sea does not identify a slick’s source or prove a leak from a platform. For CNOOC, the operational case is how to prioritize inspection when remote imagery overlaps production assets, vessel routes or an authorized discharge. An analyst needs to cross-check time, wind, currents, facility position and history, then record what evidence came from the site. The initial decision is to verify, not assign blame or automatically stop production.
+
+Offshore scale makes quick triage valuable, but also raises the cost of a wrong attribution. [CNOOC says it continues converting platforms to unmanned or minimally staffed operation](https://www.cnoocltd.com/english/aboutus/keyoperatingareas/) and building smart oil and gas fields. Fewer permanent personnel can reduce exposure, while making coordination among sensors, response shifts and vessels more important. A camera or satellite image does not replace produced-water records or inspection of the source.
+
+[CNOOC’s production-safety page](https://www.cnoocltd.com/english/sustainability/safetyandhealth/) describes HSE management, safety responsibilities and offshore operating controls. That governance helps assign who verifies an alert, although the page does not publish an oil-spill detection rate or a response-time measure. [Its ecological-protection page](https://www.cnoocltd.com/english/sustainability/environmentalprotection/ecologicalprotection/) describes digital environmental management for offshore produced water and volatile compounds. Those internal systems provide a source to compare with remote observation before dispatching an inspection.
+
+The economic outcome matters too. An immediate patrol can confirm a slick but costs fuel and diverts maintenance staff. Waiting for a second pass saves trips when an alert is false, but delays containment of a real leak. [CNOOC’s 2025 annual-results release](https://www.cnoocltd.com/english/presscenter/pressreleases/2026/202603/t20260326_120621.html) describes intelligent injection to sustain production and efficiency gains in digital scenarios, but publishes no satellite-spill detection result. [Its energy-supply page](https://www.cnoocltd.com/english/sustainability/energysupply/) covers field development, offshore equipment and onshore power supply. These are operating conditions for planning inspection routes and costs, not proof about a specific slick.
+
+I would test the workflow on historical alerts with follow-up checks and a sample of sea areas with no incident. I would measure prioritization precision, hours to visit, false dispatches, confirmed slicks, surface area and time to closure. I would compare satellite imagery with maritime patrol, local sensors and production records. If the first alert brings forward a useful visit and shortens response without multiplying false trips, I would strengthen remote watch. If weather prevents distinguishing hydrocarbons or the asset is far away, the alternative is a second observation and regular patrols. Attribution should remain with a team that checks local and environmental evidence.
 
 ## The next observation campaign
 

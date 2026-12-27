@@ -4,7 +4,7 @@ seo_title: China Shenhua · La lectura correcta en el turno equivocado
 description: China Shenhua automatiza la lectura de tableros de gas en Shendong Coal. Una cifra correcta en el turno equivocado pone a prueba el archivo.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -70,6 +70,11 @@ Para reconstruir el coste del reconocimiento empezaría por el inventario de cá
 ## Qué se puede comprobar en la mina
 
 En el mismo [balance de iniciativas de IA](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003774.pdf#page=119), China Shenhua presenta Qingyuan, un modelo de 100.000 millones de parámetros para generación eléctrica. El caso de Shendong permite una comprobación más directa. Hay un dato de origen que se puede cotejar con un informe. La empresa describe las dos iniciativas por separado y deja abierta la arquitectura del sistema de lectura.
+
+<figure>
+  <img src="/assets/images/china-shenhua/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Excavadora en la mina a cielo abierto de Welzow-Süd, Alemania">
+  <figcaption>Fotografía de contexto. Excavadora en la mina a cielo abierto de Welzow-Süd, Alemania. El frente de extracción permite contrastar una lectura con las condiciones observables del terreno.<br><small><a href="https://commons.wikimedia.org/wiki/File:Open%20pit%20coal%20mine%20in%20Germany%20(9260).jpg">Rene Schwietzke</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Para probar la calidad del archivo tomaría una muestra histórica revisada por dos personas. Mediría cuántos registros conservan juntos la cifra, la ubicación y el turno. Contaría aparte los casos que el sistema deja para revisión y los que acepta con un error. En ambos falta una lectura válida, pero solo el segundo puede pasar inadvertido.
 
@@ -172,6 +177,18 @@ Antes de trasladar el sistema comprobaría cuántos tableros usan otras abreviat
 Un robot sobre raíles que inspecciona una subestación puede observar pantallas de interruptores siguiendo un recorrido conocido. En los equipos que inspeccionan un frente de extracción en Daliuta aparecen escáneres láser, cámaras térmicas y captación de sonido. Compartir la identidad del equipo, el historial y la autorización de una rectificación parece razonable. La tarea de interpretar la señal cambia con cada instrumento.
 
 En el contrato separaría una entrega que el grupo puede reutilizar en cualquier centro, el archivo con su historial de cambios, de la aceptación de cada nuevo tipo de imagen. Una prueba práctica consistiría en exportar un mes de registros y pedir a otro equipo que los reconstruya con sus propias herramientas. Si necesita llamar al proveedor para leer las versiones, la empresa seguirá pagando por acceder a su propia historia.
+
+## A quién alerta una cámara que deja de responder
+
+Un registro de ronda sirve solo si permite saber qué cambió, en qué tablero y a quién le toca responder. En una mina con cientos de cámaras, una alarma de desconexión que llega a todo el mundo puede saturar al centro de control. Una que se envía al responsable equivocado deja una zona sin cobertura. Un artículo de la publicación de CHN Energy describe una plataforma de vigilancia de cámaras que clasifica más de mil equipos por zona y escala la alerta a un minuto, diez minutos y treinta minutos según siga sin resolverse. [El caso de alarma escalonada](https://epaper.ceic.com/pad/content/202607/31/content_23265.html) usa la infraestructura existente y no añade hardware. El mecanismo es gestión de incidencias, no una predicción de accidente.
+
+La decisión correcta depende del efecto de la cámara caída. Una cámara de un pasillo vacío no tiene la misma prioridad que la que observa una operación de alto riesgo. [El informe sobre la plataforma de Qipanjing](https://epaper.ceic.com/pad/content/202606/12/content_22340.html) describe integración de vídeo, acceso, comunicaciones, entorno, inspecciones y gestión de tareas en una sola plataforma. La integración evita buscar en sistemas dispersos, aunque exige identificar con precisión cada dato y responsable. Si se fusiona el mapa de cámara con un identificador de zona obsoleto, la pantalla única amplifica el error en vez de resolverlo.
+
+La confiabilidad también se juega en sensores y condiciones de terreno. [El artículo sobre Hedaigou](https://epaper.ceic.com/pad/content/202608/28/content_23807.html) explica que los formatos de radar de talud y GNSS diferían y que se normalizaron antes de calcular tendencias de desplazamiento interno. La superficie puede reaccionar tarde ante un movimiento en profundidad. Esa fuente no autoriza a decidir automáticamente una evacuación. Muestra por qué la alarma necesita una lectura geotécnica y una serie temporal comparable. [El recorrido del centro de control de Jiujiang](https://www.ceic.com/gjnyjtwwEn/xwzx/202512/e9839cd64ec54974833969b0dce2ab45.shtml) añade que robots, drones, vibración e imagen térmica apoyan mantenimiento predictivo, mientras el centro integra producción, operación y combustible. Publica cero cortes no planificados para ese periodo, pero no permite atribuir todo el resultado a un dispositivo.
+
+Una sala puede mostrar más datos y aun así dejar a operadores menos preparados. [El relato del centro de lavado de carbón](https://epaper.ceic.com/pad/content/202607/29/content_23212.html) vincula la actualización del control central con una curva de aprendizaje del personal que ajustó el sistema en paralelo con observación directa del equipo. [La nota sobre los nuevos escenarios de minería](https://epaper.ceic.com/pad/content/202606/26/content_22545.html) combina monitorización, identificación de objetos y digital twins en minas distintas del grupo. No conviene trasladar sus cifras de producción o captura a Qipanjing. Cada aplicación tiene una línea base propia. [El reporte sobre gemelos digitales y despacho](https://epaper.ceic.com/pad/content/202609/23/content_24335.html) describe escenas para ventilación, drenaje y producción y un tablero que reúne seis dominios. La escala de datos puede ayudar a encontrar dependencias, pero las medidas de seguridad siguen requiriendo confirmación en terreno.
+
+Yo desplegaría la alerta en una zona limitada y la compararía con el libro de guardia durante varios turnos. Mediría cámaras disponibles por área y hora, tiempo hasta acuse, tiempo hasta restablecimiento, alertas repetidas y fallos de escalamiento. Añadiría muestras presenciales para descubrir puntos ciegos que el sistema no puede detectar. Si se confirma que el ciclo 1/10/30 minutos restaura más rápido vigilancia crítica sin sobrecargar a jefes de turno, extendería la regla. Si solo produce más notificaciones, mantendría rondas manuales y reduciría el alcance hasta que el dueño y la prioridad de cada cámara estén claros. Una mejora administrativa no sustituye los procedimientos de seguridad ni demuestra por sí misma menos incidentes.
 
 ## La cifra que presentaría al consejo
 

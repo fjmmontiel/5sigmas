@@ -4,7 +4,7 @@ seo_title: ITOCHU · El último saco decide la fecha de entrega
 description: ITOCHU compara plásticos, existencias y plazos con IA. Un pedido de cien sacos muestra qué debe verificar el vendedor antes de prometer una fecha.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -60,6 +60,11 @@ La herramienta podría ahorrar más tiempo al recuperar una aprobación antigua 
 ## Dos caminos para una carcasa usada
 
 En [el acuerdo con Daikin de julio de 2026](https://www.itochu.co.jp/en/news/press/2026/260709.html), ITOCHU prevé conectar la recogida de equipos comerciales de aire acondicionado usados con el reciclaje y la reincorporación de materiales a los productos. Los socios incluyen las resinas interiores y exteriores entre las familias que aspiran a recuperar progresivamente. Es un plan industrial que ampliaría la información necesaria para vender esos materiales.
+
+<figure>
+  <img src="/assets/images/itochu/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Teléfonos móviles desmontados y clasificados para reciclaje">
+  <figcaption>Teléfonos móviles desmontados y clasificados para reciclaje. Separar componentes permite decidir qué carcasa se reutiliza y qué material se recupera, el paso que plantea el ejemplo de economía circular.<br><small><a href="https://commons.wikimedia.org/wiki/File:Cellphones%20being%20disassembled%20and%20sorted%20for%20recycling.jpg">victorgrigas</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 En [ARChemia](https://www.itochu.co.jp/en/csr/environment/pollution_prevention/index.html) aparece otra ruta. ITOCHU describe la colaboración para suministrar a Resonac una mezcla sólida de textiles y plásticos usados destinada a fabricar productos químicos, entre ellos amoniaco bajo en carbono. La expresión «plástico recuperado» podría devolver ambos proyectos en una búsqueda. Para quien necesita moldear una carcasa nueva son propuestas radicalmente distintas.
 
@@ -160,6 +165,16 @@ Con 4.000 yenes, el pedido deja poco colchón ante cambio de tipo de cambio, tra
 Para medir el resultado real, registrar consulta, productos elegibles, cotización final, margen previsto y realizado, plazo prometido, entrega efectiva y contrato ganado o perdido. Comparar ofertas con complejidad parecida y separar disponibilidad al buscar de inventario reservado al confirmar. La presentación de ITOCHU no entrega conversiones, por lo que reducción de tiempo de respuesta no demuestra más negocio.
 
 La renovación del producto se justifica si reduce el tiempo hasta una cotización correcta sin erosionar margen ni elevar fallos de entrega. Si acelera solo la primera propuesta y obliga a rehacerla, el ahorro desaparece. El vendedor mantiene responsabilidad sobre la recomendación y valida los campos críticos. La automatización prepara opciones; la firma comercial compromete precio, calidad y fecha.
+
+## Cerrar el recorrido del tejido recuperado
+
+Para ITOCHU, recoger ropa usada solo resuelve la primera parte del problema. La decisión operativa es si cada prenda vuelve a uso, se convierte en fibra reciclada o acaba en otra ruta, con clasificación que preserve valor y no prometa una circularidad que el material no soporta. En marzo de 2026 la empresa reportó cerca de 6.000 puntos de recogida y alrededor de 11.375 toneladas reunidas durante FY2025. [La revisión de cartera de 2026](https://www.itochu.co.jp/en/ir/download/__icsFiles/afieldfile/2026/06/12/FIR2026E.pdf#page=10) incluye RENU y sistemas de recogida y reciclaje textil entre las acciones de negocio sostenible. La medida relevante no es cuántas cajas hay, sino cuánto material sale de cada una con destino trazable.
+
+El sistema debe priorizar reutilización cuando el estado del producto lo permite. Solo el poliéster apto para reciclaje debe alimentar RENU, y una prenda mezclada o contaminada puede necesitar otra ruta. [El informe de sostenibilidad 2026](https://www.itochu.co.jp/en/csr/pdf/26fulle-all.pdf#page=76) describe ese flujo desde consumidores, empresas y municipios hasta clasificación y reutilización, reciclaje, suprareciclaje o recuperación térmica. El orden evita pagar tratamiento industrial para una prenda que todavía puede usarse. También explica por qué toneladas recogidas no equivalen a toneladas convertidas en fibra nueva.
+
+El resultado ambiental publicado para RENU es estimado, no una comparación experimental. ITOCHU calcula para FY2025 un volumen equivalente a 4,8 millones de camisetas, 1.491 toneladas de CO₂ evitadas y 5.018 kilolitros de agua ahorrados. [El plan de acción de cadena de valor](https://www.itochu.co.jp/en/csr/society/value_chain/actionplan/index.html) reporta encuestas de sostenibilidad a 77 proveedores de China y Asia durante FY2025, señal de que la trazabilidad debe extenderse más allá del centro de clasificación. Si el origen o la composición no se comprueban, el lote puede comprometer la alegación de sostenibilidad aunque la logística haya sido eficiente.
+
+La vía de reciclaje químico cambia la decisión cuando la mezcla textil no puede volver a hilo por reciclaje mecánico. [La página de cleantech de ITOCHU](https://www.itochu.co.jp/en/business/cleantech/index.html) sitúa RENU y otras alianzas dentro de una cartera de tecnologías de reciclaje, sin afirmar que todo flujo se convierta en producto equivalente. [El informe integrado de ITOCHU 2026](https://www.itochu.co.jp/en/ir/download/__icsFiles/afieldfile/2026/11/02/ar2026E.pdf#page=49) describe el modelo de recoger, clasificar, reutilizar y reciclar con empresas de indumentaria y distribución. Para decidir escala compararía proporción reutilizada, rendimiento de fibra, rechazo, coste por tonelada y ventas verificadas del material. Si sube la recogida pero cae el rendimiento o no hay comprador, limitaría la expansión a contratos con destino y especificación cerrados. Si calidad y demanda se mantienen, ampliar puntos puede asegurar materia prima secundaria sin desplazar la reutilización.
 
 ## La cuenta del comerciante
 

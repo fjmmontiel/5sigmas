@@ -4,7 +4,7 @@ seo_title: CATL · Seven candidates from over 1,600 compounds
 description: CATL identified seven candidates from over 1,600 compounds. The cost of discarding materials shows how to evaluate AI in the lab.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ Those candidates represent less than 0.44% of the starting set. The fraction tel
 ## The scale of a design decision
 
 CATL supplies batteries for electric vehicles and energy storage. In 2025 its [operating revenue](https://www.catl.com/en/news/6773.html) reached RMB423.7 billion, up 17% year on year. It sold lithium-ion batteries with a combined capacity of 661 GWh, an increase of 39%.
+
+<figure>
+  <img src="/assets/images/catl/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Laboratory bench with lithium-ion battery cells and test equipment">
+  <figcaption>Context photograph. Laboratory bench with lithium-ion battery cells and test equipment. Oak Ridge’s setup shows why testing a sample before locking in a design can prevent rework.<br><small><a href="https://commons.wikimedia.org/wiki/File:Prototype%20battery%20testing%20(5113771331).jpg">Oak Ridge National Laboratory</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Energy volumes growing faster than revenue raise a question about prices. Dividing total group revenue by gigawatt-hours sold would blend different applications and activities. To isolate a price change I would compare the same class of battery under similar contracts in the same market.
 
@@ -161,6 +166,16 @@ If only two advance, the workload falls sharply but the list may have become too
 For live work, the denominator must include every compound assessed under a stable entry rule. Record each prediction, uncertainty, selection reason, lab outcome, repeat and later performance. Validation rate needs a closed cohort and the same success standard. CATL publishes screening scale but not these linked outcomes.
 
 Buying compute or lab capacity depends on whether the funnel predicts useful results, not on the size of the starting list. If prioritized candidates pass reproducible tests and rejected candidates rarely hide successes, automate the first screen. If tests fail or false negatives emerge, tune thresholds and retain scientific review.
+
+## From a retired pack to a qualified material lot
+
+A retired battery does not automatically become usable feedstock. The operational case to follow at CATL is Brunp’s recovery loop and its return to manufacturing. CATL reported that Brunp processed 210,000 tonnes of end-of-life batteries in 2025, recovered 99.6% of nickel, cobalt and manganese, and returned 80% of those materials to CATL production. That return share is the operating result that matters to procurement and planning. It does not by itself prove that every recovered lot meets the same specification as virgin material. [The circularity announcement](https://www.catl.com/en/news/6949.html) places those figures in a lifecycle context spanning design, use and recovery, rather than a controlled trial attributing every gain to a newly introduced process.
+
+The route needs to separate intake, dismantling, chemical analysis, output lot and industrial destination. [CATL’s Indonesia integration project](https://www.catl.com/en/news/6481.html) covers nickel mining, materials, manufacturing and recycling at separate locations. That scale may reduce coordination friction, while making traceability and transport part of the decision about where to process material. The project is expected to process about 20,000 tonnes of recycled batteries annually once fully operational. That future capacity should not be confused with Brunp’s current volume.
+
+For the next lot, I would require a composition certificate, recovery yield by metal and quality acceptance from the receiving plant. [EnerD+ carbon-footprint certification](https://www.catl.com/en/news/6930.html) shows another market-access requirement for traceable lifecycle evidence covering manufacturing and recycling. If the material meets grade and environmental accounting requirements, virgin material may become less attractive. If composition varies or extra testing is needed, I would reserve the lot for less sensitive uses and keep primary feedstock for cells with narrow tolerances.
+
+Logistics changes the calculation too. [CATL’s agreement with Kuehne+Nagel](https://www.catl.com/en/news/7012.html) includes electrifying European transport flows and exploring battery swapping for heavy trucks. It reports no realized savings, so I would not treat it as proof of lower cost. It does show that return availability, routes and replacement supply belong to the same physical flow. [CATL’s agreement with SERES](https://www.catl.com/en/news/7014.html) plans to lift the joint plant above 20 GWh of annual capacity when its phases are complete. As product volume grows, a high recovery rate creates value only if material returns on time, retains quality and replaces an actual purchase. I would compare accepted tonnes, rejects by lot, cycle days, the share returned to cells and total logistics cost. If the 80% share holds without extra rework or production delay, I would expand the loop. If it does not, a traceable virgin-material contract remains the operating fallback.
 
 ## From prototype to contract
 

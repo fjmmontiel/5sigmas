@@ -4,7 +4,7 @@ seo_title: Hitachi · How a rolling mill learns to iron out a ripple
 description: Hitachi learns from rolling mill operators’ adjustments. JFE Steel put the system on its lines and joined Hitachi to offer it to other mills.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ In 2017 Hitachi [introduced a real-time control system](https://www.hitachi.com/
 ## From industrial equipment to digital services
 
 Hitachi works in power grids, rail and industrial systems. Its [consolidated revenue](https://www.hitachi.com/content/dam/hitachi/global/en/ir/media/smeet/157/invite/260527-3.pdf#page=7) rose from ¥9.78 trillion to ¥10.59 trillion in the year ended 31 March 2026. The company highlighted grid and railway performance in explaining that growth.
+
+<figure>
+  <img src="/assets/images/hitachi/contexto.jpg" width="1280" height="837" loading="lazy" decoding="async" alt="A Hitachi excavator places root wads in a stream channel during a restoration project">
+  <figcaption>Context photograph. A Hitachi excavator places root wads in a stream channel during a restoration project. The maneuver illustrates a repeatable heavy-equipment task.<br><small><a href="https://commons.wikimedia.org/wiki/File:Hitachi%20excavator.jpg">Wayne Daley/ John Sayre</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/hitachi/escala.html", anim_shell="on") }}
 
@@ -149,6 +154,18 @@ With six, a four-unit shortfall is larger than minor variation. Contain the lot,
 An industrial trial should compare coils of the same grade, width, thickness, shift and input condition. Record rejects, rework, utilization, breakage and adjustment time before and after to separate quality from speed. Keep defect samples and confirm criteria in the lab. The announcement cites results at JFE’s plant but gives no series from which to estimate a return.
 
 A contract can set a diagnostic phase and acceptance criteria with the customer before installation. If prime coils rise without more downstream defects, expand to equivalent lines. If manual work falls but acceptance does not change, the business case should rely on released labor hours rather than yield. Decide using conforming quality and cost per saleable coil.
+
+## When the signal still leaves time to correct the coil
+
+Flatness control is not only about spotting a wave. A quality decision has to distinguish a signal that allows an in-process correction from a mark detected later that requires part of the coil to be segregated. Hitachi and JFE Steel’s case combines automatic cold-rolling control with operating advice. That case aims to reduce operator-to-operator variation and transfer expert skills, but publishes no rejection rate or quantified yield improvement. A separate digital-factory example is [Hitachi’s Lighthouse site](https://www.hitachi.com/en/press/articles/2026/07/0715/), which reports demand forecasts about 19% more accurate and an 80% reduction in training time. Those are results from another industrial process, not a steel-flatness measure. I would use the mechanism as an industrial decision case, but would not assign Hitachi a savings figure the source does not report.
+
+The signal changes the decision only if it arrives before cutting, is located along the coil, and is tied to grade, width and order destination. If it arrives after the material is wound, the team can still mark and separate lengths, but loses the chance to correct settings during the pass. If the first sound length does not meet the order requirement, a coil with the same weight of usable steel may fulfil fewer orders. I would compare recovered length and complete orders, alongside downgraded tonnes and repeated adjustments. If the improvement is only more data and does not change control sequence, the alternative is to standardize the procedure and train the next shift.
+
+Hitachi extended this logic to manufacturing-line launch. [Its manufacturing process improvement solution](https://www.hitachi.com/en/press/articles/2025/01/0123/) combines a specialized knowledge base with patent information, measurement data and retrieval methods to propose processes. Hitachi describes a solution under development, not an industrial gain already proven for every customer. [Later research on process informatics](https://rd.hitachi.com/_ct/17773380?o=0&tg=Measurement_%26_Analyses) uses SEM images of electrode sheets as intermediate variables to predict final performance on a prototype line with limited data. The connection to steel is methodological and means identifying which variables explain the outcome sooner, not claim the same model controls steel coils.
+
+The choice changes when the cost of a wrong prediction is high. [The manufacturing supply-chain resilience collaboration](https://www.hitachi.com/content/dam/hitachi/global/en/press/articles/2025/03/0314/250314.pdf#page=1) shows another use of corporate and public data to infer supplier production locations, but that inference needs validation before redirecting a critical purchase. [Hitachi’s sustainability report](https://www.hitachi.com/content/dam/hitachi/europe/en/media/Sustainability%20Report%202026.pdf#page=100) states that AI complements human judgment in quality assurance. Automating without review would be defensible only for reversible deviations and validated acceptance thresholds.
+
+On a steel line, I would ask for a blind trial across coils and shifts, with the same defect standard before and after. I would record alarm, wave location, intervention, segregated length, conforming metres, adjustment time and the order actually completed. If the new control prevents cuts and keeps geometry in tolerance without increasing false alarms, it can justify expansion to another line. If errors cluster in one grade family or a sensor loses calibration, I would retain current control and limit the tool to recommendations. That guards against an average improvement that shifts losses onto more demanding orders.
 
 ## The specialist’s contribution
 
