@@ -4,7 +4,7 @@ seo_title: Petrobras · A picture of the seabed that arrives on Monday
 description: The first phase of the Mero project covered 222 km². How to distinguish a faster image from an earlier decision by the team using it.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -47,6 +47,11 @@ In a cost review I would request four identifiable contracts or line items. Firs
 ## What goes on the seabed
 
 A seismic record lets specialists study the structure of the subsurface. Comparing observations from different dates can reveal changes consistent with the movement of fluids such as water, gas or oil. The time dimension explains the term 4D seismic. In February 2023 Petrobras said it had contracted a consortium of Alcatel Submarine Networks and Maersk to build and install Mero’s permanent system. The design called for fibre to connect to the Sepetiba platform and facilitate remote access to the data. [Contract announcement on 14 February 2023](https://agencia.petrobras.com.br/w/petrobras-informa-sobre-o-sistema-de-monitoramento-sismico-permanente).
+
+<figure>
+  <img src="/assets/images/petrobras/contexto.jpg" width="1280" height="1092" loading="lazy" decoding="async" alt="A marine seismic streamer wound on a winch">
+  <figcaption>A seismic streamer ready to deploy from a vessel. At Mero, Petrobras contracted for a permanent system on the seabed. Measuring again from fixed positions makes it easier to compare changes between surveys.<br><small><a href="https://commons.wikimedia.org/wiki/File:Streamer_winch_hg.jpg">Hannes Grobe / Alfred Wegener Institute</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a></small></figcaption>
+</figure>
 
 In April 2026 the company reported that it had completed the first installation phase in March. More than 460 kilometres of cables with optical sensors covered 222 square kilometres in the areas served by the Guanabara and Sepetiba floating units. The second phase called for 316 kilometres of cables and another 140 square kilometres for the Duque de Caxias and Alexandre de Gusmão areas. The announcement put completion of that phase in 2027. [Petrobras on project phases](https://agencia.petrobras.com.br/w/negocio/petrobras-investir%C3%A1-us-450-milh%C3%B5es-no-maior-projeto-de-monitoramento-s%C3%ADsmico-mundial).
 
@@ -163,6 +168,20 @@ At US$20m, a repeat may displace other field work or increase operating exposure
 The test should record available data, acquisition date, coverage, resolution, model parameters, alternative interpretations, final decision and observed outcome. Linking repeated signals to later wells and production requires time windows and cautious attribution. The announcement confirms infrastructure and planned investment but gives no production result from which to calculate financial return.
 
 Authorize the next step when seismic data reduces uncertainty that changes a production decision, with cost and risk compared. If the recommendation changes and independent validation agrees, proceed in stages. If the decision stays the same, keep monitoring and do not buy another survey. The announced US$450m is consortium investment, not AI-guaranteed savings.
+
+## The subsea sensor tracks the reservoir, not a single failure
+
+In August 2024, Petrobras received authorization for a 4D seismic survey at Búzios. The plan covered 3,500 sensors across 780 km² to observe reservoir pressure and connectivity over time. That design supports repeated measurement, but it does not turn every seismic variation into an equipment alarm. [Búzios 4D monitoring plan](https://agencia.petrobras.com.br/pt/w/negocio/campo-de-buzios-inicia-novo-levantamento-sismico)
+
+Petrobras describes permanent monitoring as repeated records that help track fluid distribution. To decide whether to change a well or inspect an instrument, the team needs sensor location, capture date and production data, not a single reading. [purpose of permanent seismic monitoring](https://agencia.petrobras.com.br/pt/w/petrobras-informa-sobre-o-sistema-de-monitoramento-sismico-permanente)
+
+The Búzios 4D Nodes survey ended on 15 April 2025 after operating from September 2024, about 150 km offshore and more than 1,600 metres deep. That bounds a specific acquisition and distinguishes a temporary survey from a permanent array. [end of the Búzios 4D Nodes survey](https://comunicabaciadesantos.petrobras.com.br/w/termino-da-atividade-de-pesquisa-sismica-maritima-4d-nodes-no-campo-de-buzios-bacia-de-santos)
+
+Petrobras’ 2025 Form 20-F presents PRM as a phased program to track fluid distribution and reservoir behaviour at Mero. It is an investor disclosure, useful for scope and planning, while a field decision still requires confirmation of the latest technical status. [PRM description in Form 20-F](https://petrobras.com.br/documents/2677942/17808296/FORM%2B20F%2B2025%2BEN.pdf/3b6371b3-900d-ae05-294d-f9acd9d8b26e#page=83)
+
+In September 2025, Petrobras announced the start of Brazilian OD OBN node manufacturing. The prototype had already been tested at Búzios and the company expected to manufacture 660 units by February 2026. That figure is a production target, not proof that all nodes had been installed. [OD OBN manufacturing and field test](https://agencia.petrobras.com.br/w/com-produ%C3%A7%C3%A3o-na-bahia-petrobras-lidera-fabrica%C3%A7%C3%A3o-in%C3%A9dita-de-sensores-s%C3%ADsmicos-no-brasil)
+
+Petrobras’ pre-salt explainer says seabed sensors help monitor how oil, gas and water move through a reservoir over time. For this case, preserve coordinates, calibration and capture time before recommending an extraction change. [seabed sensors and reservoir fluid movement](https://petrobras.com.br/pre-sal)
 
 ## What changed on Monday
 

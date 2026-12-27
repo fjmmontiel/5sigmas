@@ -4,7 +4,7 @@ seo_title: YPF · ¿A qué hora se enteró el ingeniero?
 description: YPF y Corva conectan especialistas con equipos de campo. Un ejemplo calcula cuánto tiempo se gana al detectar una desviación antes.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -74,6 +74,11 @@ También interesa la velocidad del trabajo que viene después. La compañía sit
 ## Quién ve la desviación
 
 Corva, proveedor de YPF, describe un centro de integración en tiempo real que reúne a los equipos de campo y a los especialistas que siguen la perforación, la terminación de los pozos y las intervenciones posteriores. Según [Corva](https://www.corva.ai/blog/ypf-corva-real-time-well-construction), la colaboración combina datos operativos, análisis avanzado e IA. La empresa presenta una mayor autonomía como objetivo de la siguiente etapa.
+
+<figure>
+  <img src="/assets/images/ypf/contexto.jpg" width="1280" height="848" loading="lazy" decoding="async" alt="Torre de perforación iluminada de noche en Añelo, Neuquén">
+  <figcaption>Una torre en Añelo, Vaca Muerta, en 2016. Una desviación durante la noche solo puede cambiar el siguiente paso de la perforación si el equipo de campo recibe a tiempo la interpretación del especialista que trabaja a distancia.<br><small><a href="https://commons.wikimedia.org/wiki/File:Luces_Nocturnas_II.jpg">Juan Mariano</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 Para comprobar qué aporta el centro, seguiría una desviación desde el primer registro. Supongamos que aparece a las nueve, se revisa a las nueve y diez y el equipo comunica su decisión a las nueve y veinticinco. De los 25 minutos transcurridos, quince corresponden a lo que ocurre después de la revisión inicial.
 
@@ -172,6 +177,24 @@ Presentaría la espera en horas de baja demanda y durante coincidencias entre eq
 En una reconstrucción de la cola mantendría las horas reales de llegada y la especialidad que exigió cada caso. Un equipo con dos ingenieros disponibles puede comportarse como una mesa con una sola persona durante los cuarenta minutos en que ambas consultas necesitan al mismo geólogo. Simularía dos cambios con las mismas llegadas, reservar una segunda persona de esa especialidad y adelantar la preparación de la información que recibe la primera.
 
 Si el geólogo dedica treinta minutos a reunir antecedentes y diez a interpretarlos, un buen resumen de casos anteriores podría dejarlo disponible para la segunda consulta mucho antes. Si pasa los cuarenta contrastando interpretaciones con el equipo de campo, el valor de ese resumen sería escaso. Conservaría una muestra de los resúmenes descartados y el motivo. Es el material que permite decidir si el fallo estaba en la documentación o en la selección automática del pozo comparable.
+
+## El aviso se valida con el turno y el activo correcto
+
+El resumen de sustentabilidad de YPF sitúa sus operaciones dentro de un marco de gestión de riesgos y desempeño corporativo. Para evaluar un asistente en refinería, esa descripción general no basta para atribuir un resultado de seguridad: hacen falta activo, turno, fuente documental y respuesta registrada. [marco de gestión de riesgos de YPF](https://sustentabilidad.ypf.com/Sustainability-Abstract-2024.html)
+
+El resumen ejecutivo de 2024 presenta las operaciones seguras y el uso eficiente de recursos como prioridades del negocio. En una consulta técnica, la decisión sigue siendo si la instrucción corresponde al equipo y a la revisión vigente, o si debe escalarse a una persona responsable. [prioridades operativas del resumen ejecutivo](https://sustentabilidad.ypf.com/Resumen-ejecutivo-2024.html)
+
+El portal de sustentabilidad de YPF informa que en 2024 obtuvo 70 sobre 100 en la evaluación corporativa de sostenibilidad de S&P y quedó en el percentil 97 del sector Oil & Gas. Es un indicador de evaluación empresarial, no una medida de precisión del asistente ni de tiempo de respuesta en planta. [resultado ASG publicado para 2024](https://sustentabilidad.ypf.com/index_en.html)
+
+El portal de novedades registra el anuncio de la sala Real Time Operations Room en el Complejo Industrial La Plata, fechado el 23 de diciembre de 2025. Para comprobar qué aporta la herramienta, habría que medir si un aviso llega al responsable del turno con contexto de activo y hora y cuántas derivaciones manuales siguen siendo necesarias. [anuncio de la sala RTOR en La Plata](https://novedades.ypf.com/)
+
+¿Cuánto tarda un responsable de turno en verificar la instrucción aplicable a un equipo? La prueba podría empezar con tres consultas sobre el mismo activo. Una pide un procedimiento, otra busca la última intervención y la tercera pregunta qué hacer tras una alarma. Recuperar un documento y decidir cómo responder a una anomalía son tareas distintas.
+
+En cada respuesta, el evaluador anotaría el identificador de equipo, la fuente, la revisión del procedimiento, la hora de consulta y el estado de la orden de trabajo. Dos instrucciones casi iguales pueden referirse a instalaciones distintas. Si la orden se cerró en el turno anterior, volver a recomendar la intervención obliga a comprobar todo el expediente. También interesa saber si la herramienta reconoce que faltan datos y remite la consulta al responsable.
+
+La referencia de comparación sería una búsqueda en el repositorio autorizado con la misma revisión humana posterior. El tiempo ahorrado debería incluir la comprobación de la versión y la identificación de quien aprueba el siguiente paso. Un documento localizado en segundos puede resultar más caro si obliga al equipo a rehacer la búsqueda.
+
+La sala de La Plata documenta una inversión en coordinación en tiempo real. Su existencia deja abierta la cuestión de qué asistente se usa allí y qué resultado produce. La decisión de extender el piloto dependería de que acortara el tiempo hasta una instrucción verificada, manteniendo la autoridad del operador y el registro de lo decidido.
 
 ## La próxima campaña de YPF
 

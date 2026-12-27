@@ -4,7 +4,7 @@ seo_title: YPF · When did the engineer find out?
 description: YPF and Corva connect specialists with field crews. An example calculates how much time an earlier warning can save across a whole shift.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -57,6 +57,11 @@ The speed of the next task also matters. The company puts unconventional fractur
 ## Who sees the deviation?
 
 Corva, a supplier to YPF, describes a real-time integration centre connecting field crews with specialists following drilling, well completion and subsequent interventions. According to [Corva](https://www.corva.ai/blog/ypf-corva-real-time-well-construction), the collaboration combines operational data, advanced analytics and AI. The supplier describes greater autonomy as a goal for the next phase.
+
+<figure>
+  <img src="/assets/images/ypf/contexto.jpg" width="1280" height="848" loading="lazy" decoding="async" alt="A drilling rig lit up at night in Añelo, Neuquén">
+  <figcaption>A rig in Añelo, Vaca Muerta, in 2016. A deviation during the night can change the next drilling decision only if the field crew receives the remote specialist’s assessment in time.<br><small><a href="https://commons.wikimedia.org/wiki/File:Luces_Nocturnas_II.jpg">Juan Mariano</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 To check what the centre contributes, I would follow a deviation from the first record. Suppose it appears at nine, is reviewed at ten past and the team communicates its decision at twenty-five past. Of the 25 minutes elapsed, fifteen come after the initial review.
 
@@ -155,6 +160,24 @@ I would report waits during quiet hours and overlapping requests. If delays occu
 In a reconstruction of the queue I would keep actual arrival times and the specialty each case required. A team with two available engineers can behave like a one-person desk during the forty minutes when both queries need the same geologist. I would simulate two changes against the same arrivals, reserving a second person in that specialty and preparing information earlier for the first.
 
 If the geologist spends thirty minutes collecting background and ten interpreting it, a useful summary of earlier cases could make them available for the second question much sooner. If all forty go into discussing interpretations with the field crew, the summary would be worth little. I would retain a sample of rejected summaries and the reasons. That evidence helps determine whether the weakness lay in documentation or in automatic selection of a comparable well.
+
+## Validate the alert against the shift and the right asset
+
+YPF’s sustainability abstract places operations within a company-wide framework for risk management and performance. That high-level description cannot attribute a safety outcome to a refinery assistant. An evaluation still needs the asset, shift, source document and recorded operator response. [YPF risk-management framework](https://sustentabilidad.ypf.com/Sustainability-Abstract-2024.html)
+
+The 2024 executive summary presents safe operations and efficient resource use as business priorities. For a technical query, the decision remains whether an instruction matches the asset and current revision or should be escalated to a responsible person. [operating priorities in the executive summary](https://sustentabilidad.ypf.com/Resumen-ejecutivo-2024.html)
+
+YPF’s sustainability portal reports a 2024 score of 70 out of 100 in S&P’s corporate sustainability assessment and a 97th-percentile position in Oil & Gas. That is a company assessment, not an assistant accuracy or plant response-time measure. [2024 sustainability assessment result](https://sustentabilidad.ypf.com/index_en.html)
+
+YPF’s newsroom records the 23 December 2025 announcement of a Real Time Operations Room at the La Plata Industrial Complex. To test its operational contribution, measure whether an alert reaches the shift owner with asset and time context, and count manual handoffs that remain necessary. [La Plata RTOR announcement](https://novedades.ypf.com/)
+
+The relevant comparison is not the number of questions answered. It is the time between a verified deviation and a safe, documented action, with the employee and source responsible for approval still visible.
+
+A practical comparison should separate document lookup from operational diagnosis. Build a small review set from questions about procedures, equipment history and a current alert. For every answer, record the asset identifier, source document and revision, shift, timestamp, whether the cited instruction still applies, the human review required and the action ultimately taken. A fast answer that points to an old procedure should count as a failure even if its wording sounds plausible.
+
+The alternative is a controlled search of the approved repository followed by the same shift-owner review. Compare how often each path finds the right document, how long verification takes and whether the employee can identify who approved the next step. Include questions where the correct answer is to stop and escalate, because an assistant should not turn missing information into a confident instruction.
+
+The operating boundary matters. A report about the La Plata control room shows that YPF is investing in real-time coordination, but it does not establish that the newsroom-described room uses a particular assistant or that the tool caused a production result. Keep claims about the room, the sustainability indicators and the test outcome separate. The useful decision is whether the tool reduces time to a verified instruction while preserving the operator’s authority and an auditable record.
 
 ## YPF’s next campaign
 

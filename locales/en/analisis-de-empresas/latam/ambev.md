@@ -4,7 +4,7 @@ seo_title: Ambev · Two beers, one average and two energy bills
 description: Ambev’s supplier reports a 4% fall in energy use. A comparison per litre shows what else a brewery needs to know to assess the saving.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -47,6 +47,11 @@ To find Leaf expenditure I would start with the site name and system acceptance 
 ## From the thermometer to the equipment
 
 According to iSystems, its Leaf software uses AI to control process variables across 77 machines including boilers, evaporators and refrigeration compressors. It analyses hundreds of data points every second and sends commands to the equipment in real time under predefined rules. [Supplier description](https://isystems.ai/case/ambev/).
+
+<figure>
+  <img src="/assets/images/ambev/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Drinks chilled in a São Paulo supermarket refrigerator">
+  <figcaption>Context photograph. Drinks chilled in a São Paulo supermarket refrigerator. Display temperature and equipment performance determine whether products reach the point of sale cold.<br><small><a href="https://commons.wikimedia.org/wiki/File:Drinks%20in%20a%20supermarket%20fridge.jpg">Wilfredo Rodríguez (Wilfredor)</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
 
 Consider a line that suddenly receives more hot liquid. A controller that reacts late may overcool it just as the flow drops again. To check whether the system anticipates the change, we would want three traces on a shared clock. One for the incoming flow, one for the command sent to the equipment and one for the resulting temperature.
 
@@ -161,6 +166,28 @@ The chart is hypothetical and compares one hundred adjustments outside the expec
 The threshold for starting a replication without continuous support would be no more than fifteen escalations per hundred adjustments. The first state requires keeping the provider available and avoiding a rollout commitment to another factory. The second improves autonomy, but nine cases remain above the gate; check whether they cluster around one recipe or cleaning process. The third supports a supervised local trial, provided all eleven cases are classified and no quality correction is left without an owner.
 
 In the real operation, I would retain controller version, recipe, input condition, recommended adjustment, operator response, resulting product and support calls. Recipe changes should be separated from sensor faults because they need different responses. For each cohort I would measure energy per saleable hectolitre, held batches and provider hours. The control story matters only if beer quality holds and operators handle deviations without disproportionate recurring cost. The test would change direction if the system saves energy but needs outside support at every product transition.
+
+## Check the cold-chain temperature at the point of sale
+
+The operating question is whether a point-of-sale cooler keeps the product within its required range and whether the shopkeeper can act in time. Ambev’s FAQ lists main production facilities and the distribution of operations by country, but it does not provide store temperature readings. [Ambev production sites and operating footprint](https://ri.ambev.com.br/perguntas-frequentes/)
+
+The English FAQ describes a business that manufactures, distributes and sells beverages in several countries. That scale explains why a pilot should separate results by store and route instead of extrapolating one cooler alert to the whole network. [manufacturing and distribution across markets](https://ri.ambev.com.br/en/faqs/)
+
+Ambev’s annual and sustainability reports page is a catalogue of corporate publications. A cold-chain alert should be evaluated against sensor readings, calibration status, spoilage and service visits for the specific asset. [annual and sustainability report catalogue](https://ri.ambev.com.br/relatorios-publicacoes/relatorios-anuais-e-sustentabilidade/)
+
+Ambev’s corporate history summarizes how its manufacturing and distribution network developed across the Americas. It gives context on the range of operations, but cannot establish cold conditions at a specific shop. [the development of Ambev’s distribution network](https://ri.ambev.com.br/visao-geral/historico/)
+
+For 2025, Ambev reports net revenue of BRL 88.242 billion and capital expenditure of BRL 4.590 billion. Those are company-wide figures, not cold-chain measures; the pilot decision should use spoilage and service visits per cooler. [2025 financial indicators and units](https://ri.ambev.com.br/en/overview/financial-highlights/)
+
+Ambev’s filing index separates financial statements, results releases and presentations. That matters because cooler savings should be checked against operating costs and service data rather than inferred from consolidated sales. [CVM and SEC filings index](https://ri.ambev.com.br/relatorios-publicacoes/publicacoes-cvm-sec/)
+
+The English history page describes Ambev’s production, bottling and distribution across regions. At the point of sale the decision remains local: confirm the reading, identify an owner and record whether an intervention avoided spoilage without adding unnecessary visits. [Ambev manufacturing and distribution in the Americas](https://ri.ambev.com.br/en/overview/history/)
+
+A useful test begins with one route and a small set of participating shops. Record cooler identifier, product, setpoint, sensor calibration date, temperature readings, alert time, response owner and outcome. A temperature excursion should be counted only when the reading persists beyond the agreed operating window and the sensor is online. If a sensor has stopped reporting, the dashboard must show missing data rather than a normal temperature.
+
+Compare matched coolers on similar routes and weeks. One group can use the alert workflow while another follows the existing manual check. Track time from the first confirmed excursion to an inspection, repeat service visits, spoiled cases and days when product was unavailable. Keep promotions, delivery timing and ambient conditions visible because each can change stock turnover or equipment load.
+
+The decision is whether the alert helps a shopkeeper protect stock sooner without adding unnecessary technician visits or moving the cost to the retailer. A lower average temperature alone is not success if the product remains unavailable or the system generates false alarms. If a manual thermometer and a clear escalation path achieve the same result, that simpler process is the relevant alternative. Ambev’s public production and finance figures describe company scale, but they cannot substitute for these store-level observations.
 
 ## The first month without the supplier
 

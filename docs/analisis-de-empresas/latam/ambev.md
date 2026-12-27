@@ -4,7 +4,7 @@ seo_title: Ambev · Dos cervezas, una media y dos facturas de energía
 description: El proveedor de Ambev comunica una caída del 4 % en consumo energético. Una comparación por litro muestra qué datos hacen falta para valorar el ahorro.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -64,6 +64,11 @@ Para encontrar el gasto de Leaf empezaría por el nombre de la instalación y la
 ## Del termómetro al equipo
 
 Según iSystems, su software Leaf utiliza IA para controlar variables del proceso en 77 equipos, entre ellos calderas, evaporadores y compresores de refrigeración. Analiza cientos de datos por segundo y envía órdenes a los equipos en tiempo real siguiendo reglas fijadas de antemano. [Descripción del proveedor](https://isystems.ai/case/ambev/).
+
+<figure>
+  <img src="/assets/images/ambev/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Bebidas refrigeradas en una nevera de supermercado de São Paulo">
+  <figcaption>Fotografía de contexto. Bebidas refrigeradas en una nevera de supermercado de São Paulo. La temperatura del expositor y el funcionamiento del equipo determinan que el producto llegue frío al punto de venta.<br><small><a href="https://commons.wikimedia.org/wiki/File:Drinks%20in%20a%20supermarket%20fridge.jpg">Wilfredo Rodríguez (Wilfredor)</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
 
 Pensemos en una línea que recibe de pronto más líquido caliente. Un control que reaccione tarde puede enfriar de más justo cuando vuelve a bajar el caudal. Para comprobar si el sistema se anticipa, querríamos ver tres curvas con el mismo reloj. La primera mostraría la entrada de líquido, la segunda la orden enviada al equipo y la tercera la temperatura resultante.
 
@@ -178,6 +183,28 @@ El gráfico es hipotético y compara cien ajustes que se apartan del rango esper
 El umbral para iniciar una réplica sin asistencia continua sería como máximo quince escalaciones por cada cien ajustes. El primer escenario exige mantener al proveedor disponible y no comprometer una ampliación a otra fábrica. El segundo mejora autonomía, pero nueve casos todavía exceden la puerta; se debe revisar si se concentran en una receta o una limpieza. El tercero permite una prueba local supervisada, siempre que los once casos se clasifiquen y ninguna corrección de calidad quede sin responsable.
 
 En la operación real conservaría versión del controlador, receta, condición de entrada, ajuste recomendado, respuesta del operador, producto resultante y llamadas de soporte. Separaría cambios de receta de fallos de sensor, porque no requieren la misma respuesta. En cada cohorte mediría consumo por hectolitro vendible, lotes retenidos y horas de proveedor. La historia de control solo será útil si la cerveza mantiene calidad y los operadores resuelven desviaciones sin coste recurrente desproporcionado. La prueba cambiaría de sentido si el sistema ahorra energía pero necesita asistencia externa en cada transición de producto.
+
+## La temperatura del frío se confirma en el punto de venta
+
+La pregunta operativa es si un refrigerador de punto de venta mantiene el producto dentro del rango necesario y si el encargado puede actuar a tiempo. El FAQ de Ambev lista unidades principales de producción y la distribución de operaciones por país, pero no ofrece lecturas de temperatura en tiendas. [unidades productivas y alcance de Ambev](https://ri.ambev.com.br/perguntas-frequentes/)
+
+La versión inglesa del FAQ describe el negocio de fabricar, distribuir y comercializar bebidas en varios países. Esa escala explica por qué un piloto debe separar resultados por comercio y ruta en lugar de extrapolar una alerta de un refrigerador a toda la red. [fabricación y distribución por mercados](https://ri.ambev.com.br/en/faqs/)
+
+La página de informes y sostenibilidad funciona como catálogo de publicaciones corporativas. Para evaluar una alerta de frío, el equipo debe cruzar la documentación pública con lecturas del sensor, estado de calibración, merma y visita de servicio del activo concreto. [catálogo de informes anuales y de sostenibilidad](https://ri.ambev.com.br/relatorios-publicacoes/relatorios-anuais-e-sustentabilidade/)
+
+El historial corporativo de Ambev resume cómo se formó su red de fabricación y distribución en América. Esa historia aporta contexto sobre la variedad de operaciones, pero no permite inferir condiciones de frío para una tienda específica. [evolución de la red de distribución](https://ri.ambev.com.br/visao-geral/historico/)
+
+Los indicadores financieros de 2025 reportan ingresos netos de 88.242 millones de reales y gasto de capital de 4.590 millones de reales. Son cifras corporativas, no métricas de cadena de frío; la decisión del piloto debe basarse en merma y visitas de servicio por refrigerador. [indicadores financieros de 2025](https://ri.ambev.com.br/en/overview/financial-highlights/)
+
+El índice de publicaciones de Ambev separa estados financieros, releases de resultados y presentaciones. Esa distinción importa porque el ahorro por refrigeración debería contrastarse con el costo y la operación, y no deducirse de una cifra consolidada de ventas. [índice de publicaciones ante CVM y SEC](https://ri.ambev.com.br/relatorios-publicacoes/publicacoes-cvm-sec/)
+
+La página histórica en inglés describe la fabricación, el embotellado y la distribución de Ambev en distintas regiones. En el punto de venta, la decisión sigue siendo local: confirmar la lectura, identificar al responsable y registrar si la intervención evitó merma sin añadir visitas innecesarias. [fabricación y distribución de Ambev en América](https://ri.ambev.com.br/en/overview/history/)
+
+La prueba puede empezar en una ruta con unos pocos comercios. Conviene registrar el identificador del equipo, el producto, la temperatura objetivo, la fecha de calibración del sensor, las lecturas, la hora del aviso y quién se hizo cargo. Una desviación cuenta cuando persiste durante el intervalo acordado y el sensor sigue conectado. Si deja de transmitir, la pantalla debe mostrar que faltan datos. Dar por buena la última lectura ocultaría precisamente la avería que interesa detectar.
+
+Una parte de los comercios mantendría el control manual y otra recibiría las alertas. Habría que emparejar equipos y semanas comparables y medir el tiempo entre la primera desviación confirmada y la inspección, las visitas repetidas, las cajas deterioradas y los días sin producto disponible. Las promociones, la hora de entrega y la temperatura exterior cambian la rotación y la carga del equipo.
+
+Al comerciante le interesa proteger el inventario antes de perder una venta. Una temperatura media más baja sirve de poco si aumentan las falsas alarmas o si el coste de las visitas se traslada a la tienda. Un termómetro manual con un responsable al que llamar ofrece una referencia sencilla para calcular cuánto aporta la automatización.
 
 ## El primer mes sin asistencia del proveedor
 

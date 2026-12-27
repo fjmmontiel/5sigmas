@@ -4,7 +4,7 @@ seo_title: Falabella · ¿Quién desapareció de la fila?
 description: Falabella Retail utiliza cámaras con IA para avisar de las filas en caja. ¿Cómo contar a quienes abandonan la compra antes de pagar?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -86,6 +86,11 @@ Un cliente que recoge un pedido y decide cambiar de talla puede ponerse en dos f
 ## El aviso que sí está documentado
 
 En su [reporte de sostenibilidad de 2025, página 30](https://assets.falabella.com/v3/assets/bltf4ed0b9a176c126e/blt34271eaf0fb835a5/Reporte%20de%20Sostenibilidad%202025.pdf#page=30), Falabella Retail describe herramientas de IA conectadas a cámaras que alertan cuando se acumulan clientes en las cajas. También menciona la medición de entradas y salidas de camiones. En ambos casos la cámara aporta una hora que puede contrastarse con el registro del siguiente paso.
+
+<figure>
+  <img src="/assets/images/falabella/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Vista desde arriba de clientes esperando para pagar en un supermercado de Nueva York">
+  <figcaption>Cola de caja en un supermercado Whole Foods de Nueva York. Desde arriba se pueden contar personas, pero una pareja con una sola cesta puede generar un único pago. Esa diferencia importa al decidir cuántas cajas abrir en el ejemplo de Falabella.<br><small><a href="https://commons.wikimedia.org/wiki/File:Waiting_in_line_at_a_food_store.JPG">David Shankbone</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 En la tienda compararía la hora del aviso con la primera venta que procesa la nueva caja. En el muelle contrastaría la llegada del camión con el inicio de la descarga. Si se avisa antes, pero el turno sigue sin personal disponible, la espera puede quedarse exactamente igual.
 
@@ -174,6 +179,26 @@ Separaría detección, lectura del aviso, llegada del refuerzo y primera compra 
 Guardaría el horario anunciado de las pausas de cada sección. Si un supervisor ya tenía previsto abrir una caja a las seis y la alerta se emite a las cinco y cincuenta y nueve, el beneficio posible se concentra en un minuto. Atribuir al aviso todas las compras procesadas por esa caja hasta el cierre daría a la cámara crédito por una decisión que figuraba en el horario desde el lunes.
 
 Para probar un umbral nuevo calcularía cuántos avisos generaría en una semana anterior con los horarios que entonces estaban vigentes. Seleccionaría los momentos en los que la regla propuesta y la actual discrepan. Verlos con los encargados permite encontrar limitaciones que el número de clientes no muestra, como la necesidad de una persona autorizada para efectuar cambios o resolver un pago rechazado.
+
+## La cola del probador se resuelve en tienda, no en el dato agregado
+
+Falabella Retail describe la integración de tienda física y comercio digital como parte de su operación. En 2025 informó 5,6 millones de usuarios activos en su aplicación y señaló que 60% de las compras en línea se retiró en tiendas. Esa cifra da contexto al flujo entre canales, pero no mide la espera de un probador. [recogida en tienda y usuarios de la aplicación](https://falabellaretail.falabella.com/noticias/omnicanalidad-falabella-tomas-platovsky/)
+
+El reporte de sostenibilidad de 2024 explica que la empresa sigue la recomendación de clientes después de cada transacción y complementa el NPS con otras métricas del recorrido. Para una espera, esa medición debe combinarse con conteo manual, ocupación del probador y hora de atención. [medición de experiencia y seguimiento de reclamos](https://falabellaretail.falabella.com/wp-content/uploads/2025/05/OR_REPORTE_FALABELLA_2024_v3.pdf#page=26)
+
+El informe anual de Falabella de 2024 describe iniciativas para mejorar la experiencia en tienda, como autoservicio, capacidad de atención en días de alta demanda y probadores adicionales. La cifra agregada no muestra qué local tuvo un cuello de botella; el análisis necesita hora, ubicación y tarea del personal. [iniciativas de atención y autoservicio en tienda](https://assets.falabella.com/v3/assets/blt6a203fe6c6a9b6dd/blt38ffe9113c251db0/annual-report-2024.pdf#page=33)
+
+La ficha institucional de Falabella Retail resume sus canales físicos y digitales, categorías y alcance de atención. Ese contexto no permite deducir una dotación disponible por turno. Si la espera se debe a que nadie puede dejar otra tarea, la decisión relevante es de asignación de personal, no de predicción. [alcance de tiendas y canales de Falabella Retail](https://falabellaretail.falabella.com/conocenos/)
+
+La página institucional presenta la estrategia omnicanal de Falabella Retail como integración entre puntos de contacto digitales y presenciales. La decisión debe comprobarse en el local: una alerta de cola solo ayuda si el responsable puede verificarla y mover recursos sin perjudicar otra zona. [estrategia omnicanal de Falabella Retail](https://falabellaretail.falabella.com/)
+
+Falabella explica que su sistema RFID ayuda a contar inventario y permite explorar experiencias físico-digitales en cajas y probadores. El conteo de espera debe contrastarse con ocupación real y tareas pendientes; un total bajo puede ocultar un probador bloqueado. [RFID para conteo de inventario y probadores](https://falabellaretail.falabella.com/noticias/implementamos-sistema-de-radio-frecuencia-para-mejorar-el-control-de-inventario/)
+
+Para medir la cola del probador hay que decidir dónde empieza y dónde termina la espera. Una observación de quince minutos puede revelar un pico que desaparece en la media diaria. Durante ese intervalo se pueden registrar la hora de llegada, las personas que esperan, los puestos ocupados y las horas de entrada y salida. Las devoluciones, la ayuda en caja y las consultas de clientes compiten por parte del mismo personal, aunque cada una tiene su propia cola.
+
+La persona responsable de la planta debe saber quién está disponible. Si el único empleado libre está cerrando una devolución, un aviso preciso puede llegar a tiempo y aun así dejar al cliente esperando. El equipo podría comparar el tiempo previsto con un recuento manual y la rotación real de probadores durante turnos similares, tanto en días normales como en los de mayor afluencia.
+
+El criterio para ampliar la prueba sería reducir las esperas largas sin aumentar el abandono, las ventas perdidas ni las tareas pendientes en otra sección. Una mejora local que alarga la cola de caja traslada el problema. Los datos de canales y el uso de RFID para inventario ayudan a entender la tienda, pero el efecto de reasignar personal se mide allí, turno a turno.
 
 ## La devolución de la semana siguiente
 

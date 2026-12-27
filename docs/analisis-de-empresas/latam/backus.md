@@ -4,7 +4,7 @@ seo_title: Backus · El segundo que decide si una traducción sirve
 description: Pilsen Callao lanzó E-nterpreters para jugadores sordos en Perú. Qué revelan las palabras traducidas y cómo medir si el mensaje llega a tiempo para participar.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,11 @@ Un posible socio podría mantener la interfaz y seguir necesitando acceso al ser
 ## El vocabulario que faltaba
 
 [AB InBev explica](https://www.ab-inbev.com/news-media/news-stories/why-pilsen-callao-built-a-bot-to-help-perus-deaf-gamers-connect-with-more-friends) que miembros de la comunidad sorda participaron en el desarrollo de expresiones para acciones del juego que carecían de una traducción específica. Esa colaboración importa a la hora de evaluar el resultado. Una persona puede reconocer cada palabra y seguir sin saber a qué compañero se refiere el aviso.
+
+<figure>
+  <img src="/assets/images/backus/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Botellas avanzan por una línea de producción cervecera en Sierra Nevada Brewing">
+  <figcaption>Fotografía de contexto. Botellas avanzan por una línea de producción cervecera en Sierra Nevada Brewing. El trabajo en la línea depende de señales y términos que el personal pueda consultar.<br><small><a href="https://commons.wikimedia.org/wiki/File:Beer%20Bottle%20Line.jpg">Brinleyb</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 Separaría la prueba en conversaciones de una sola voz, intervenciones que se solapan y cambios rápidos de interlocutor. Pediría a jugadores sordos adultos que expliquen el aviso recibido y quién lo emitió. Mediría también el esfuerzo de alternar la vista entre la traducción y la zona donde se desarrolla la partida.
 
@@ -164,6 +169,22 @@ Hay una segunda elección dentro del grupo. En 2025 la administración añade 12
 Para localizar el dinero que llegó a E-nterpreters pediría las órdenes de trabajo de las dos temporadas, el reparto entre la agencia y el equipo técnico y las facturas posteriores por mantener el servicio. Una misma orden puede pagar el vídeo de presentación, la adaptación de vocabulario y la infraestructura de varios meses. La suma contable de dos ejercicios posteriores a la campaña deja ese reparto sin resolver.
 
 La competencia más inmediata por el presupuesto puede estar dentro de Pilsen. En [la memoria de 2025](https://www.backus.pe/sites/g/files/seuoyk181/files/2026-04/Memoria%20anual%202025_v30.03_16.pdf#page=16) la marca destaca conciertos y la integración del aniversario del Callao en su plataforma musical. Si el objetivo es reunir amigos, el patrocinio de un concierto y una herramienta para jugar en casa pueden aspirar a la misma partida. La comparación comercial exigiría una audiencia adulta común y el mismo periodo para comprobar el recuerdo de la marca.
+
+## La consulta de proceso debe devolver una instrucción vigente
+
+Backus describe BEES como una plataforma digital para que sus clientes gestionen pedidos. Su memoria de 2024 dice que más de la mitad de los clientes ya los gestionaba de forma autónoma. Eso puede reducir trabajo rutinario en una bodega, aunque no resuelve por sí solo una consulta de proceso industrial. [pedidos autónomos por BEES](https://www.backus.pe/sites/g/files/seuoyk181/files/2025-03/Memoria%20Anual%202024_0.pdf#page=19)
+
+La página de emprendedores presenta BEES como una plataforma B2B con más de 320.000 usuarios registrados y una experiencia de compra digital. La cifra corresponde a cuentas registradas, no a usuarios activos ni a pedidos completados. [BEES y usuarios registrados entre bodegueros](https://www.backus.pe/emprendedores)
+
+La memoria de 2025 describe una activación de Corona Cero con fruteros de Lima que incluyó equipos de frío con energía solar y herramientas de pago digital. Es un caso concreto de activos en el punto de venta, no una prueba de que todas las bodegas recibieran el mismo equipo. [equipos solares de frío en la activación Corona Cero](https://www.backus.pe/sites/g/files/seuoyk181/files/2026-08/Memoria%20anual%20-%20Backus%202025.pdf#page=30)
+
+La memoria de 2024 registra una campaña BEES con visitas a 2.400 puntos de venta y una dinámica para reforzar precios y exhibición. Es evidencia de una actividad promocional delimitada, no de un cambio sostenido en ventas. [visitas y mecánica de la campaña BEES](https://www.backus.pe/sites/g/files/seuoyk181/files/2025-03/Memoria%20Anual%202024_0.pdf#page=19)
+
+El informe de 2024 también describe una campaña con Yape y BEES. La interacción documentada une promoción y pago, aunque su resultado no demuestra por sí solo un aumento duradero del sell-through. [mecánica digital de la campaña con Yape](https://www.backus.pe/sites/g/files/seuoyk181/files/2025-08/Memoria%20Anual%202024_1.pdf#page=8)
+
+Backus informa que cuenta con cinco plantas cerveceras y distribuye sus marcas en más de 180.000 puntos de venta del país. Ese alcance da contexto a la demanda de soporte, pero no reemplaza los procedimientos controlados para consultas sobre seguridad o estado de equipos. [plantas y alcance de distribución de Backus](https://www.backus.pe/nosotros)
+
+Para un asistente de procesos, mediría el tiempo para encontrar la instrucción aprobada, si el trabajador siguió la revisión vigente y cuándo tuvo que consultar a un supervisor. Si cada respuesta exige revisión especialista, esa revisión también forma parte del costo del piloto. [gobierno y responsabilidades corporativas](https://www.backus.pe/gobierno-corporativo)
 
 ## Qué merece financiación después de la campaña
 

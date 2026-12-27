@@ -4,7 +4,7 @@ seo_title: Coca-Cola FEMSA · More sales or earlier sales?
 description: Coca-Cola FEMSA uses AI simulations in Brazil, Mexico and Colombia. How much extra volume remains once the promotion ends?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,6 +55,11 @@ Another 9.464 billion came in the fourth quarter of 2025, over a third of the fu
 ## How a recommendation reaches the shelf
 
 [Page 32 of the 2025 integrated report](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=32) gives a clue about who gets the information. After completing the rollout of Juntos+ Advisor in Mexico and Brazil, Coca-Cola FEMSA said it had reached 72% of its total sales force. A sales representative can use the tool to decide which customers to visit first and which products to check on the shelf.
+
+<figure>
+  <img src="/assets/images/coca-cola-femsa/contexto.jpg" width="1280" height="1707" loading="lazy" decoding="async" alt="A beverage shelf at a German retailer">
+  <figcaption>Context photograph. A beverage shelf at a German retailer. A replenishment recommendation becomes a sale only if the product reaches the shelf and a customer buys it.<br><small><a href="https://commons.wikimedia.org/wiki/File:Soda%20bottle%20shelf.jpg">Anselm Schüler</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 The company describes a combination of transaction and customer behaviour data, machine learning and generative AI. What matters to the representative is a manageable list of priorities. If a shop used to buy two cases a week and has gone fifteen days without ordering, that is worth knowing before walking in. A change of supplier, roadworks outside the shop or a case still in the stockroom could all explain it. A conversation with the shopkeeper can distinguish situations that look remarkably similar in an order history.
 
@@ -159,6 +164,16 @@ The calculation takes the bottler’s perspective. I would deduct retailer suppo
 If 15,000 extra cases arrive then the following week falls 4,000 short of control, 11,000 remain. The balance is a 4,000-peso loss. Closing the report the previous Sunday would have shown a 12,000 gain.
 
 At four pesos of contribution the fixed cost requires twelve thousand cases. Three thousand of the initial fifteen thousand can be lost on later orders before the gain disappears. The threshold is easier for a sales team to track as the share of the initial increase that must stick. Here it is four out of every five cases.
+
+## Measure a shelf suggestion against the next visit
+
+Coca-Cola FEMSA’s Integrated Report 2025 page says the report brings together financial and business results, environmental and social impact, and governance. That gives distribution context, but a store-level suggestion still needs validation against sales, delivery day and actual shelf or cooler space. [scope of the 2025 Integrated Report](https://coca-colafemsa.com/en/sustainability/integrated-report.html)
+
+The investor portal organizes 2025 quarterly results by period and document type. Aggregate indicators cannot prove that one retailer received the right number of cases; a pilot should compare the suggestion with the invoice, leftover stock and the next visit. [quarterly results published by period](https://investors.coca-colafemsa.com/en/financial-information/quarterly-reports/)
+
+The 2025 sustainability-related financial disclosure describes risks and potential effects related to climate and water. Those topics can affect production and distribution continuity, although the document does not measure a replenishment suggestion’s accuracy at a particular shop. [climate and water risks in the 2025 disclosure](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_en/2026/2025-KOF-IFRS.pdf#page=9)
+
+Track shelf availability, missed sales, returns, route kilometres and stock days across comparable shops. If deliveries rise but unsold inventory rises too, the system has shifted risk to the retailer. A simple reorder threshold based on recent sales and delivery lead time is the relevant control.
 
 ## The sales team’s incentive
 

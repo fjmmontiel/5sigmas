@@ -4,7 +4,7 @@ seo_title: Sabesp · Two calls about the same leak
 description: Sabesp uses IBM Watson AI in its contact centre. Two calls about one leak illustrate how to measure the service each resident receives.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,11 @@ I would check which contract information can help answer someone reporting water
 ## From minutes on the phone to cubic metres
 
 [Sabesp’s annual discussion of water losses](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) distinguishes water escaping from the network from water that reaches customers but is incorrectly recorded. Detecting and repairing leaks, controlling pressure and renewing pipes affect the first category. Metering and customer records affect the second. The URAE-1 concession agreement includes loss reduction targets for individual municipalities.
+
+<figure>
+  <img src="/assets/images/sabesp/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="A crew excavates a street to repair a broken water main">
+  <figcaption>A US Navy crew repairs a water main. In the Sabesp example, the report can arrive in minutes while excavation takes hours. Estimating water saved requires knowing when the leak stopped.<br><small><a href="https://commons.wikimedia.org/wiki/File:Repairing%20a%20broken%20water%20main%20090116-N-HA320-011.jpg">William Couch</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
 
 Faster phone handling could directly influence only part of that chain. Once the leak has been located, a crew, a spare part or access to the street may still be unavailable. If the utility already knows about the fault, the second call can reassure a resident while making no difference to repair time.
 
@@ -167,6 +172,20 @@ At 30, the channel leaves 70 cases unconfirmed the next day. Do not close an inc
 The denominator includes every eligible report and deduplicates reports by segment and time window. Record report, dispatch, arrival, repair, restoration, cause, affected customer and recontact timestamps. Separate drinking-water repairs from sewage because risk and closure evidence differ. The Form 20-F confirms municipal coverage, not report volume or case mix.
 
 Expand a prioritization tool only if verified repairs happen sooner without leaving less-connected neighborhoods behind. If it only speeds classification, the bottleneck may remain permits, crews or parts. Before claiming deployed AI, Sabesp would need to publish channels, coverage, validation and results by fault type. The operations lead retains the safety and street-reopening decision.
+
+## Confirm a street leak before opening another trench
+
+Sabesp distinguishes visible leaks, which appear at the pavement and can be reported by residents, from hidden leaks that require acoustic sweeps of mains and service lines. That distinction determines the first action: send a crew to a reported point or search underground before opening the street. [visible and hidden leak detection](https://www.sabesp.com.br/o-que-fazemos/fornecimento-agua/distribuicao-agua/gestao-demanda)
+
+The company explains that a change in consumption can also originate inside a customer’s property. Before assigning an unusual reading to the public network, a case should identify the meter and address and check whether flow continues when water points are closed. [checking a change in household consumption](https://www.sabesp.com.br/servicos/variacoes-de-consumo)
+
+Sabesp says it uses satellite imagery and AI to detect the spectral signature of chlorine in treated water and locate hidden losses. An alert can guide inspection, but closure needs a confirmed pipe section, a repair record and a post-repair flow check. [satellite and AI detection of hidden leaks](https://www.sabesp.com.br/a-sabesp/saneamento-de-fato)
+
+The 2024 sustainability report defines physical losses as water escaping through leaks and apparent losses as consumed water that is not billed. That split prevents a faulty meter reading from being treated as a broken pipe. [physical and apparent loss definitions](https://www.sabesp.com.br/site/toq/x/y/relatorio-sustentabilidade-2024.pdf#page=100)
+
+The customer manual includes checks that a resident can use to investigate a hidden leak inside a property. If those checks do not locate the source, the next option is acoustic inspection or network review, not automatically another excavation. [household leak checks using the meter](https://www.sabesp.com.br/assets/images/folhetos/sabesp-aprenda-controlar-consumo-agua.pdf#page=2)
+
+Sabesp’s planning page lists pipe inspection, network and meter renewal, and pressure management as loss-reduction measures. A repair decision should record the asset, work type and post-work pressure or flow, then check whether the report returns. [network inspection and renewal measures](https://www.sabesp.com.br/a-sabesp/acompanhe-o-futuro)
 
 ## A closure residents can dispute
 

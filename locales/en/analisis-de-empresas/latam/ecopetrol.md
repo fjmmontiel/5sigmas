@@ -4,7 +4,7 @@ seo_title: Ecopetrol · How AI returns came to 7%
 description: Ecopetrol reported US$3.5 million in AI benefits in 2025. An oil pump illustrates why it uses five years to measure returns.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ The first clue comes from [table 7.115 in the integrated report](https://files.e
 ## One pump, two ways to measure it
 
 Ecopetrol lists pump optimisation and predictive maintenance among its uses of AI. In 2025 it generated more than 35 initiatives and set up eight analytics hubs across its businesses. The [project review](https://files.ecopetrol.com.co/web/esp/aga2026/informe-integrado-gestion-informe-anual-gc.pdf#page=319) reports aggregate impact. To see how that might arise in the field, consider a hypothetical pump.
+
+<figure>
+  <img src="/assets/images/ecopetrol/contexto.jpg" width="1280" height="981" loading="lazy" decoding="async" alt="Oil-pipeline pumping station in northeast Colorado">
+  <figcaption>Context photograph. Oil-pipeline pumping station in northeast Colorado. The equipment lets operators track energy and flow to calculate transport cost.<br><small><a href="https://commons.wikimedia.org/wiki/File:Oil%20pipeline%20pumping%20station,%20northeast%20Colorado.jpg">Greg Goebel from Loveland CO, USA</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 If yesterday it used 1,000 kWh to move 10,000 barrels and today it needs 900 for the same volume, energy use per barrel has fallen 10%. If it moved only 9,000 barrels today, each barrel still takes the same energy. We would also need to check pressure and crude properties before crediting the algorithm.
 
@@ -159,6 +164,18 @@ At 40 GJ, the gain may be consumed by sensor, inspection or intervention cost. I
 A sound control compares the same equipment and operating regime, including input and output energy, flow, pressure, hours, downtime and weather where relevant. Check for overlap with other initiatives and validate the emissions factor. The corporate announcement gives Cenit’s total, not an audit of each intervention or a predictive-maintenance split.
 
 Expand analytics only if normalized energy and cost fall repeatedly against a comparable control without reducing service or safety. If savings come from lower production, it is not efficiency. Finance and operations approve using meter evidence, baseline and a closed work order. The published figure provides scale, not proof of a specific system’s return.
+
+## Cenit’s blend needs a batch, facility and time record
+
+In 2024, Ecopetrol’s AI-for-Oil-and-Gas training included 200 employees from different specialties. The company says a tool developed by its Measurement, Quality and Balance team reduced diluent use by 17% at one field. That is a concrete operating result, although the report does not name the field or attribute the saving to a specific shift intervention. [AI training and lower diluent use](https://www.ecopetrol.com.co/wps/wcm/connect/5c11d386-8780-4472-9efd-7d6c600810a9/Capitulo%2BESG%2B2024%2BCircular%2B031%2BESP.pdf?CVID=plNPMui&MOD=AJPERES#page=207)
+
+Ecopetrol’s AI policy includes industrial optimization and asset reliability among its intended uses. For a blending decision, the system should expose its input, affected unit and recommendation, then record who authorized execution. [operational uses in Ecopetrol’s AI policy](https://www.ecopetrol.com.co/wps/portal/Home/sostecnibilidad/innovacionytecnologia/estrategia-ge-digital/adopcion-inteligencia-artificial/%21ut/p/z1/lZLLcoJAEEW_xe1sppk3S54G5CEYVNikqIQYEqOWUn5_COVCMRLt3VTdM919b-MCL3GxKY_1qmzq7aZct--8EC-x8aQ0xSCOxVwH4TvhPCNES2yCF50gIsLSPKZNwaY6JI5rEVcqAhOCi3MePFdCkhrcCWdAQLA-r55Np-V9nQahDdOQ3cfDRRlgpsSkAOO41__W_HCjDLiPHxjwMV5NwYUkInMzmxgeCx_lrwXF8HoLXHSSoQR7ApHZrcBRSRoE2hj4STCUwX9T9Fr8cQWXPqjMYq1NqbL81JfpRFwJrn0cuiR7LHHeOilvJskBz37_ODTlvom2bxXOBetW3-2rY1AfGpwDkhJpjCICGiJCIEoBMVCISUCc6ojrFJ1R1kf1-oXz93J9qPDuO-tqCbVXe598d4z4yhiNfgDMMWrO/)
+
+In its April 2025 emerging-risk presentation, Ecopetrol warns that AI adoption can move faster than governance. Its listed controls include data governance, cybersecurity, assessment before deployment and human review. Those safeguards belong in the operating case and in the record of each recommendation. [AI governance risk and controls](https://www.ecopetrol.com.co/wps/wcm/connect/68f7b66b-6277-4370-a804-ba3c518788fa/29042025%2BPresentaci%C3%B3n%2BRiesgos%2BEmergentes%2Bversi%C3%B3n%2BWeb%2B-%2BIngl%C3%A9s.pdf?CVID=pq7p7t4&MOD=AJPERES#page=7)
+
+The second-quarter 2024 periodic report is a dated reference for the operational and financial information disclosed for that period. It does not show later planner performance or let us assign a saving to Cenit. [second-quarter 2024 periodic report](https://www.ecopetrol.com.co/wps/wcm/connect/e974b7b7-b1b2-4d81-b76c-edfb5b154935/Informe%2BPeri%C3%B3dico%2BTrimestral%2B2T24%2BCircular%2B012%2BVF%2B%281%29.pdf?CVID=p7CrPIS&MOD=AJPERES#page=6)
+
+The English version of the corporate policy also calls for explaining when AI is used, why and with what data, while assessing traceability and supplier accountability. A useful comparison would match the planned blend to the executed one by volume, quality, transfer time and the next constraint. If the bottleneck simply moves to storage, the operation has not improved overall. [AI transparency, review and traceability](https://www.ecopetrol.com.co/wps/portal/Home/tesg/innovation-and-technology/digital-technology/artificial-intelligence-policy/!ut/p/z1/pZJLU8IwFIV_C9tscvNOl30RW1tKwQrtxuloxSoCAx1-v0VdYJEK411kJpnz3Xvn5OACz3GxKvf1omzq7aZctve8kA-JfaOJ5pAYZXkgnfZM4hDApnj2KRhR6ZKAkzF4zILUH7p0qDSFW4qLYx6CoYJ0Ygs_ngIFybu8vnP8lg8tFsUejGN-GQ8_ygZnQh0GYJLO_HP7w5my4TK-Z8HreMONBgmRHAeukX4m_sdzci1_Iij67Znh4lPSl4COQGZeK_B1OokiYkB8C_r-8K8tOiN-SVHHh1ObewUHHztJtDIK6b2XCl-HYEKB89ZJdTYJAvD00GPXlNtmtH6qcK6JOrxsttU-qncNzgEphQhniAJBVErEGCAOEnGpkGAaCQuQ5Bwp0kolRUcd3Jfq8Q3nz-VyV-HNe_ZVc6iDOngVm_1ILAaDDzoXuTY%21/)
 
 ## Five years of changing equipment
 

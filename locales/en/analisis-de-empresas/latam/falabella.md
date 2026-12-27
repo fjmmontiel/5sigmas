@@ -4,7 +4,7 @@ seo_title: Falabella · Who disappeared from the queue?
 description: Falabella Retail uses AI cameras to flag long checkout queues. How do you count the shoppers who leave before reaching the till?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -69,6 +69,11 @@ A customer collecting an order and deciding to change size can join two queues i
 ## The alert the retailer describes
 
 In its [2025 sustainability report, page 30](https://assets.falabella.com/v3/assets/bltf4ed0b9a176c126e/blt34271eaf0fb835a5/Reporte%20de%20Sostenibilidad%202025.pdf#page=30), Falabella Retail describes AI tools connected to cameras that flag checkout queues building up. It also mentions recording truck arrivals and departures. In both cases the camera supplies a time that can be compared with the record of the next action.
+
+<figure>
+  <img src="/assets/images/falabella/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Overhead view of shoppers waiting to pay in a New York supermarket">
+  <figcaption>A checkout queue at a Whole Foods store in New York. An overhead view lets an observer count people, yet a couple sharing a basket may make a single payment. That distinction matters when deciding how many tills to open in the Falabella example.<br><small><a href="https://commons.wikimedia.org/wiki/File:Waiting_in_line_at_a_food_store.JPG">David Shankbone</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 In the store I would compare the alert time with the first sale at the newly opened checkout. At the loading bay I would compare truck arrival with unloading start time. An earlier alert can leave waiting time unchanged if no staff are available.
 
@@ -157,6 +162,26 @@ I would separate detection, alert reading, staff arrival and first checkout. If 
 I would keep each department’s scheduled breaks. If a supervisor already planned to open a till at six and the alert arrived at five fifty-nine, the potential benefit is concentrated in one minute. Crediting the alert with every purchase handled at that till through closing would give the camera credit for a decision on the roster since Monday.
 
 To test a new threshold I would calculate how many alerts it would have generated in an earlier week using the schedule then in force. I would select moments when the proposed and current rules disagree. Reviewing them with managers can uncover constraints hidden from a headcount, such as the need for someone authorised to handle exchanges or a rejected payment.
+
+## A fitting-room queue is solved in a store, not in an aggregate
+
+Falabella Retail describes the integration of physical stores and e-commerce as part of its operation. In 2025 it reported 5.6 million active app users and said 60% of online purchases were picked up in stores. That gives channel context, but it does not measure fitting-room waits. [store pickup and app users](https://falabellaretail.falabella.com/noticias/omnicanalidad-falabella-tomas-platovsky/)
+
+The 2024 sustainability report says the company follows customer recommendation after transactions and supplements NPS with other journey measures. A wait study should add manual counts, fitting-room occupancy and service time. [customer experience measures and complaint follow-up](https://falabellaretail.falabella.com/wp-content/uploads/2025/05/OR_REPORTE_FALABELLA_2024_v3.pdf#page=26)
+
+Falabella’s 2024 annual report describes store initiatives such as self-service checkout, more staffing on busy days and additional fitting rooms. Aggregate reporting cannot show which store had a bottleneck; analysis needs time, location and staff task. [store service and self-checkout initiatives](https://assets.falabella.com/v3/assets/blt6a203fe6c6a9b6dd/blt38ffe9113c251db0/annual-report-2024.pdf#page=33)
+
+The institutional company profile summarizes Falabella Retail’s physical and digital channels, product categories and customer reach. It cannot establish staffing available on a given shift. If waiting comes from staff being tied to other work, the decision is staffing allocation, not prediction. [Falabella Retail stores and channels](https://falabellaretail.falabella.com/conocenos/)
+
+Falabella’s institutional page describes its omnichannel strategy as an integration of digital and in-person customer touchpoints. An alert can help only if the floor lead can verify it and move staff without harming service elsewhere. [Falabella Retail omnichannel strategy](https://falabellaretail.falabella.com/)
+
+Falabella says RFID helps count store inventory and can support physical-digital experiences at checkout and fitting rooms. A wait estimate should be checked against actual occupancy and pending work; a low total can hide one blocked room. [RFID inventory counts and fitting-room use](https://falabellaretail.falabella.com/noticias/implementamos-sistema-de-radio-frecuencia-para-mejorar-el-control-de-inventario/)
+
+A queue study should define the event before it counts it. For a fitting room, record arrival time, number of people waiting, room occupancy, time to enter and time to leave. Keep returns, checkout help and customer questions separate because they draw on some of the same employees but do not represent the same queue. A fifteen-minute interval can reveal a short peak that a daily average would hide.
+
+The floor lead also needs a view of staff availability. An accurate warning cannot move an employee who is handling a return, serving another customer or covering a break. Record which task was paused, who made the reassignment and whether the wait fell without increasing service time elsewhere. Compare predicted waits with a manual count and actual room turnover in similar periods, including a busy day and a normal day.
+
+A useful outcome is fewer long waits without more abandoned visits, missed sales or unfinished work in another department. If the total count looks low while one fitting room is blocked, the system needs location detail. If the alert is right but staffing policy prevents action, changing the prediction will not solve the bottleneck. A simple occupancy board and an agreed escalation may be the better comparison. The company’s omnichannel figures and RFID inventory example establish store context, but neither proves that a queue model improves customer experience at a specific location.
 
 ## Next week’s return
 

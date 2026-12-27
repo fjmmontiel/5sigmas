@@ -4,7 +4,7 @@ seo_title: Petrobras · Una imagen del fondo marino que llega el lunes
 description: La primera fase del proyecto de Mero cubrió 222 km². Cómo distinguir el tiempo que gana una imagen del tiempo que gana el equipo que decide.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -64,6 +64,11 @@ En una revisión de costes pediría cuatro contratos o partidas identificables. 
 ## Qué se instala en el fondo del mar
 
 Un registro sísmico permite estudiar la estructura del subsuelo. Al comparar observaciones realizadas en fechas diferentes, los especialistas buscan cambios compatibles con el movimiento de fluidos como agua, gas o petróleo. La dimensión temporal explica el término sísmica 4D. En febrero de 2023 Petrobras comunicó que había contratado al consorcio de Alcatel Submarine Networks y Maersk para construir e instalar el sistema permanente de Mero. El diseño preveía conectar la fibra a la plataforma Sepetiba y facilitar el acceso remoto a los datos. [Anuncio del contrato del 14 de febrero de 2023](https://agencia.petrobras.com.br/w/petrobras-informa-sobre-o-sistema-de-monitoramento-sismico-permanente).
+
+<figure>
+  <img src="/assets/images/petrobras/contexto.jpg" width="1280" height="1092" loading="lazy" decoding="async" alt="Cable sísmico enrollado en un cabrestante de investigación marina">
+  <figcaption>Un cable de escucha sísmica enrollado para su despliegue desde un barco. En Mero, Petrobras contrató un sistema permanente en el fondo marino. Volver a medir desde posiciones fijas facilita comparar qué ha cambiado entre dos campañas.<br><small><a href="https://commons.wikimedia.org/wiki/File:Streamer_winch_hg.jpg">Hannes Grobe / Alfred Wegener Institute</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a></small></figcaption>
+</figure>
 
 En abril de 2026, la empresa informó de que en marzo había concluido la primera fase de instalación. Más de 460 kilómetros de cables con sensores ópticos cubrían 222 kilómetros cuadrados en las áreas de las unidades flotantes Guanabara y Sepetiba. En la segunda fase se preveían 316 kilómetros de cables y otros 140 kilómetros cuadrados para las zonas de Duque de Caxias y Alexandre de Gusmão. La nota situaba la conclusión de esa fase en 2027. [Petrobras, fases del proyecto](https://agencia.petrobras.com.br/w/negocio/petrobras-investir%C3%A1-us-450-milh%C3%B5es-no-maior-projeto-de-monitoramento-s%C3%ADsmico-mundial).
 
@@ -180,6 +185,20 @@ A US$20m, repetir puede desplazar otra actividad de campo o elevar exposición o
 La prueba debe registrar datos disponibles, fecha de adquisición, cobertura, resolución, parámetros del modelo, interpretación alternativa, decisión final y resultado observado. Comparar señal repetida con pozos y producción posteriores requiere ventanas temporales y atribución prudente. El anuncio confirma infraestructura e inversión planeada, pero no ofrece un resultado de producción que permita calcular un retorno financiero.
 
 El siguiente paso se autoriza cuando el dato sísmico reduce una incertidumbre que cambia una decisión de producción, con costo y riesgo comparados. Si la recomendación cambia y la validación independiente coincide, avanzar por etapas. Si permanece la misma decisión, mantener monitoreo y no comprar otra campaña. Los US$450m son inversión de consorcio anunciada, no ahorro garantizado por IA.
+
+## El sensor submarino mide cambios del reservorio, no una falla aislada
+
+En agosto de 2024 Petrobras obtuvo autorización para una campaña sísmica 4D en Búzios. El plan contemplaba 3.500 sensores en 780 km² para observar cambios de presión y conectividad del reservorio. Ese diseño permite comparar mediciones en el tiempo, pero no convierte por sí solo cada variación sísmica en una alarma de equipo. [plan de monitoreo 4D en Búzios](https://agencia.petrobras.com.br/pt/w/negocio/campo-de-buzios-inicia-novo-levantamento-sismico)
+
+La explicación corporativa del monitoreo permanente describe el uso de registros repetidos para observar cómo se distribuyen los fluidos. Para decidir si cambiar un pozo o revisar un instrumento, el equipo debe combinar la posición del sensor, la fecha de captura y los datos de producción, no apoyarse en una lectura aislada. [función del monitoreo sísmico permanente](https://agencia.petrobras.com.br/pt/w/petrobras-informa-sobre-o-sistema-de-monitoramento-sismico-permanente)
+
+La campaña 4D Nodes de Búzios terminó el 15 de abril de 2025 después de operar desde septiembre de 2024, a unos 150 km de la costa y a más de 1.600 metros de profundidad. Esta fecha delimita una adquisición concreta y evita confundir una campaña temporal con una red permanente. [cierre de la campaña 4D Nodes](https://comunicabaciadesantos.petrobras.com.br/w/termino-da-atividade-de-pesquisa-sismica-maritima-4d-nodes-no-campo-de-buzios-bacia-de-santos)
+
+El Form 20-F de 2025 presenta PRM como un programa por fases para seguir la distribución de fluidos y el comportamiento del reservorio en Mero. Al ser una divulgación para inversores, sirve para describir alcance y planificación, mientras que la decisión de campo exige confirmar el estado técnico más reciente. [descripción de PRM en el Form 20-F](https://petrobras.com.br/documents/2677942/17808296/FORM%2B20F%2B2025%2BEN.pdf/3b6371b3-900d-ae05-294d-f9acd9d8b26e#page=83)
+
+En septiembre de 2025 Petrobras comunicó el inicio de fabricación brasileña de nodos OD OBN. El prototipo ya se había probado en Búzios y la previsión era fabricar 660 unidades hasta febrero de 2026. La cifra anunciada es una meta de producción, no evidencia de que todos los nodos estuvieran instalados. [fabricación y prueba de sensores OD OBN](https://agencia.petrobras.com.br/w/com-produ%C3%A7%C3%A3o-na-bahia-petrobras-lidera-fabrica%C3%A7%C3%A3o-in%C3%A9dita-de-sensores-s%C3%ADsmicos-no-brasil)
+
+La página institucional sobre el presal explica que los sensores submarinos aportan mediciones para observar la evolución de fluidos y que el tiempo es una variable clave del monitoreo. En el caso analizado, conviene conservar coordenadas, calibración y hora de cada registro antes de proponer un cambio de extracción. [sensores submarinos y evolución de fluidos](https://petrobras.com.br/pre-sal)
 
 ## La decisión que se tomó el lunes
 
