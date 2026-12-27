@@ -4,7 +4,7 @@ seo_title: Texas Instruments · Cómo aplica la IA
 description: Detectar posibles fallos que escapan a las pruebas · Prever rendimiento al transferir fabricación
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: texas-instruments-video.mp4
@@ -193,6 +193,18 @@ En las previsiones de transferencia conviene conservar la distribución de error
 La comparación de inversiones requiere distinguir una prueba puntual de un servicio que debe mantenerse. El equipo puede presupuestar la revisión de datos, la actualización de criterios y la formación de responsables. Si el método requiere mucho trabajo para cada nueva familia, el coste de extenderlo puede superar el observado en la primera muestra. Registrar ese esfuerzo permite valorar la repetibilidad del resultado antes de comprometer una ampliación mayor.
 
 Para una decisión de inversión, los dos casos requieren responsables distintos. Calidad sigue las devoluciones y el coste de revisión. Ingeniería sigue los plazos de calificación y las horas dedicadas a investigar discrepancias. Finanzas puede conciliar los gastos evitables con los presupuestos correspondientes. Una presentación conjunta debe conservar esas diferencias y evitar sumar horas y devoluciones sin asignarles un valor explícito. El resultado más útil sería una serie que permita revisar cada supuesto cuando cambie el producto o la demanda.
+
+## TI sitúa el análisis de fallos dentro de su expansión fabril
+
+El trabajo de TI sobre falsos negativos en pruebas de semiconductores cobra relevancia en una red que incorpora nueva capacidad de obleas de 300 mm. La fábrica SM1 de Sherman inició producción y debe crecer según la demanda hasta decenas de millones de chips diarios. En ese contexto, una alerta de inspección tardía puede convertir un defecto local en una pérdida de lote más costosa. [El anuncio de SM1](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2025/texas-instruments-begins-production-at-its-newest-300mm-semiconductor-manufacturing-facility-in-sherman-texas) acredita la escala prevista, aunque no publica resultados de la técnica de análisis de fallos.
+
+La presentación de gestión de capital muestra que TI opera en varios frentes de capacidad: RFAB2 en Richardson, LFAB en Lehi y SM1 en Sherman. También menciona inversión de capital estimada entre 2.000 y 3.000 millones de dólares para 2026 y fases de fabricación que se rampan según demanda. Esa mezcla hace que comparar una prueba de calidad con una ampliación de capacidad exija separar mejora de rendimiento de inversión en equipo. [La presentación de capital](https://investor.ti.com/static-files/4e8d323e-83e6-4b70-88fd-b3e2b65969bd#page=6) enumera plantas, fases y unidades.
+
+Sherman representa una apuesta de escala: TI describe hasta cuatro fábricas conectadas, 1,3 millones de pies cuadrados de sala limpia y 40.000 millones de dólares de inversión potencial. La empresa informa además que SM1 ya está en producción. Para un equipo de análisis de fallos, el contrafactual es revisar muestras al final del proceso o encontrar patrones antes de que cientos de lotes avancen. La página mide infraestructura y capacidad futura, no un ahorro atribuido a IA. [La ficha de Sherman](https://www.ti.com/en-us/about-ti/worldwide-manufacturing/sherman) da los datos físicos y financieros.
+
+La red de TI comprende 15 sitios globales y la compañía dice que busca producir internamente más del 95 por ciento de su producción para 2030. Esa estrategia de control de suministro aumenta el valor de aprender de los fallos dentro de los procesos propios, pero también obliga a que un método sea reproducible entre plantas y familias de producto. Un resultado histórico en una familia no prueba la misma tasa de captura en otra tecnología. [La vista de manufactura mundial](https://www.ti.com/en-us/about-ti/worldwide-manufacturing) permite situar el caso dentro del footprint actual.
+
+Las guías de calidad de TI se aplican a materiales, procesos de manufactura, pruebas, controles, almacenamiento y entrega. La empresa asigna representantes de calidad para coordinar contención, acciones correctivas y mejora con fabricación y clientes. Por ello, un modelo que estima probabilidad de defecto debe desembocar en una decisión de contención y confirmación, no reemplazarla. Los estándares ayudan a ordenar responsabilidades, aunque no informan del rendimiento del clasificador descrito en la investigación. [Las guías generales de calidad](https://www.ti.com/en-us/quality-reliability/quality/guidelines) muestran la ruta de corrección.
 
 ## Qué observar hasta 2028
 

@@ -4,7 +4,7 @@ seo_title: Intel · Cómo aplica la IA
 description: Detectar defectos durante el adelgazamiento de obleas · Preparar el análisis de modos de fallo
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: intel-video.mp4
@@ -171,6 +171,20 @@ La reutilización de datos entre fábricas requiere comprobar que los códigos d
 En la revisión de resultados, la fábrica puede reservar una muestra de episodios para que dos especialistas los clasifiquen por separado. Sus desacuerdos muestran dónde la definición de defecto necesita precisión. Resolverlos antes de comparar rutas reduce el riesgo de adaptar el criterio al resultado deseado. La prueba puede informar tanto el acuerdo entre revisores como la diferencia entre rutas. Si los especialistas discrepan con frecuencia, una cifra de exactitud muy precisa puede transmitir seguridad injustificada. El siguiente paso sería mejorar la referencia y repetir la evaluación sobre episodios nuevos.
 
 En una expansión por etapas conviene fijar condiciones de continuidad antes de activar la línea siguiente. Entre ellas pueden figurar un límite de paradas innecesarias y una reducción mínima de pérdida neta por oblea. Los límites deben reflejar la operación y la calidad exigida. Una línea que cumple el criterio económico y falla el de calidad necesita revisión. Si el resultado cambia con el producto, puede justificarse mantener el uso en una familia concreta. El propietario conserva una opción de retorno al procedimiento aprobado y revisa la decisión cuando cambia la mezcla de fabricación.
+
+## Intel conecta la inspección con el ciclo de calidad fabril
+
+El análisis de rendimiento fabril de Intel puede apoyarse en la nueva Manufacturing AI Suite, cuya versión 2026.3 añade un Factory Defects Inspector Agent para investigar causas con guía del operador. El agente permite reunir señales y buscar patrones, pero la decisión de retirar una oblea o ajustar una herramienta debe seguir en manos de ingeniería hasta validar el resultado. La diferencia es entre clasificar una imagen y atribuir una causa de proceso. [La suite de IA para manufactura](https://builders.intel.com/intel-technologies/software/edge-ai-suites/manufacturing-ai-suite) describe el agente y sus aplicaciones industriales.
+
+Intel ofrece el Open Edge Platform como base modular que combina CPU, GPU y NPU y permite escalar aplicaciones desde un dispositivo a varios. En una fábrica, ese diseño puede reducir transferencias de imágenes a una nube y mantener respuesta cerca de la línea. También exige seleccionar cómputo, cámaras y pipelines para cada estación. La decisión empresarial puede ser desplegar por línea primero, medir latencia y tasa de falsos avisos y luego comparar con un sistema centralizado. [La plataforma abierta de borde](https://www.intel.com/content/www/us/en/developer/tools/tiber/edge-platform/overview.html) incluye herramientas de dimensionamiento.
+
+La página de manufactura de Intel vincula inspección temprana con menos scrap y mayor first-pass yield, y señala que el análisis en línea puede detectar defectos antes de que se propaguen. Para la aplicación existente de visión por computador, eso convierte el momento de detección en una variable de decisión. Una alerta temprana solo genera valor si el equipo puede detener o corregir el proceso con tiempo. La cifra de rendimiento debe medirse por producto y línea, no inferirse de la capacidad del modelo. [La estrategia de manufactura](https://www.intel.com/content/www/us/en/manufacturing/manufacturing-industrial-overview.html) plantea ese mecanismo y sus límites operativos.
+
+La política de Foundry describe calidad incorporada, mejora continua y aprendizaje de ciclo cerrado como principios de fabricación. Para un clasificador de defectos, el ciclo cierra cuando el ingeniero confirma una causa, se registra el patrón y se actualiza el método de inspección. Un modelo que solo produce una puntuación no cierra el flujo. La página no publica una reducción cuantificada de defectos por IA, así que cualquier expansión necesita comparar escapes, falsos positivos y tiempo de resolución contra la práctica anterior. [La política de calidad](https://www.intel.com/content/www/us/en/foundry/overview/quality.html) sitúa la inspección dentro de esa disciplina.
+
+La inversión de 5.000 millones de euros anunciada para Leixlip en julio de 2026 busca ampliar producción y modernizar equipos existentes para Xeon 6 y futuras generaciones Intel Xeon en el nodo Intel 3. Intel también describe automatizar el track que conecta módulos del campus. Esa decisión de capacidad pone de relieve el coste de oportunidad de una parada por inspección: una estación lenta puede limitar el uso de herramientas nuevas. El comunicado no mide el efecto de visión artificial sobre rendimiento. [La ampliación de Leixlip](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-invests-5-billion-euro-to-expand-manufacturing-in-europe.html) explica el programa industrial.
+
+El paquete Edge AI de Intel ofrece implementaciones de referencia y guías de benchmark para que los equipos evalúen una configuración antes de llevarla al piso de fábrica. Intel describe integración con sistemas existentes, seguimiento de tasas de defecto y alertas para corregir problemas. Para esta inversión, comparar el rendimiento del pipeline con el hardware disponible puede evitar comprar aceleradores que la tarea no necesita. Las especificaciones de referencia aún requieren validación con cámaras, iluminación y turnos reales. [Las suites Edge AI](https://www.intel.com/content/www/us/en/software/edge-platform-industry.html) muestran esa ruta de evaluación.
 
 ## Gobierno del dato y decisión hasta 2028
 

@@ -5,7 +5,7 @@ description: "How Intel detects defects during wafer thinning and prepares a fai
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -154,6 +154,20 @@ Reusing data across factories requires checking that codes describe comparable p
 During review, the factory can reserve a sample of episodes for two specialists to classify independently. Their disagreements reveal where the defect definition needs precision. Resolving them before comparing routes reduces the risk of adapting the criterion to the desired outcome. The test can report both reviewer agreement and differences between routes. If specialists often disagree, a highly precise accuracy figure may convey unwarranted confidence. The next step would be to improve the reference and repeat evaluation on new episodes.
 
 In a staged expansion, continuation conditions should be set before activating the next line. They could include a limit on unnecessary stops and a minimum reduction in net loss per wafer. Limits should reflect operations and required quality. A line meeting the economic criterion but failing the quality criterion needs review. If the result varies by product, retaining use for a specific family may be justified. The owner retains a route back to the approved procedure and revisits the decision when manufacturing mix changes.
+
+## Intel connects inspection with the factory quality loop
+
+Intel’s manufacturing-yield analysis can draw on the new Manufacturing AI Suite, whose 2026.3 release adds a Factory Defects Inspector Agent for operator-guided root-cause investigation. The agent can help gather signals and find patterns, but engineering should retain the decision to hold a wafer or adjust a tool until results are validated. That separates image classification from process-cause attribution. [The Manufacturing AI Suite](https://builders.intel.com/intel-technologies/software/edge-ai-suites/manufacturing-ai-suite) describes the agent and its industrial applications there.
+
+Intel offers Open Edge Platform as a modular base combining CPU, GPU and NPU and allowing applications to scale from one device to many. In a factory, that can reduce image transfers to a cloud and keep responses close to the line. It also requires choosing compute, cameras and pipelines for each station. A business decision could start with one line, measure latency and false alerts, then compare with a centralised system. [The open edge platform](https://www.intel.com/content/www/us/en/developer/tools/tiber/edge-platform/overview.html) includes sizing tools.
+
+Intel’s manufacturing page connects early inspection with less scrap and higher first-pass yield, and says inline analysis can catch defects before they spread. For the existing computer-vision application, this makes detection timing a decision variable. An early alert only creates value if the team can stop or correct the process in time. Yield should be measured by product and line, not inferred from model capability. [Intel’s manufacturing overview](https://www.intel.com/content/www/us/en/manufacturing/manufacturing-industrial-overview.html) describes the mechanism and operational limits.
+
+The Foundry quality policy describes built-in quality, continuous improvement and closed-loop learning as manufacturing principles. For a defect classifier, the loop closes when an engineer confirms a cause, records the pattern and updates the inspection method. A model that only produces a score does not close the workflow. The page publishes no quantified AI defect reduction, so expansion needs comparisons of escapes, false positives and resolution time against the previous practice. [The quality policy](https://www.intel.com/content/www/us/en/foundry/overview/quality.html) places inspection within that discipline.
+
+Intel’s €5 billion investment announced for Leixlip in July 2026 is intended to expand and modernise existing capacity for Xeon 6 and future Intel Xeon products on Intel 3. Intel also describes automating the track that connects campus modules. That capacity decision highlights the cost of inspection downtime: a slow station can constrain use of new tools. The release does not measure computer vision’s effect on output. [The Leixlip expansion](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-invests-5-billion-euro-to-expand-manufacturing-in-europe.html) explains the industrial programme.
+
+Intel’s Edge AI Suites provide reference implementations and benchmark guides so teams can evaluate a configuration before moving it to the factory floor. Intel describes integration with existing systems, defect-rate tracking and alerts for corrective action. For this investment, comparing pipeline performance with available hardware may avoid buying accelerators the task does not need. Reference specifications still require validation with real cameras, lighting and shifts. [The Edge AI Suites](https://www.intel.com/content/www/us/en/software/edge-platform-industry.html) show that evaluation path.
 
 ## Data governance and the decision through 2028
 
