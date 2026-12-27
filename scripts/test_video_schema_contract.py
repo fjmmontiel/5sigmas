@@ -409,7 +409,8 @@ def test_company_video_release_urls() -> None:
                 article = render_article_video("<h1>Example</h1>", page, config)
                 assert "Invoice matching" in entry["description"], locale
                 assert entry["description"] == schema["description"], locale
-                assert watch.index("data-s5-watch-player") < watch.index("s5-video-watch__description"), locale
+                assert watch.index("data-s5-watch-player") < watch.index("s5-video-watch__header") < watch.index("s5-video-watch__description"), locale
+                assert 'width="1280" height="720" aria-label="' in watch, locale
                 assert source_tag in article and source_tag in watch, locale
                 assert schema["contentUrl"] == expected_url, locale
                 assert (entry["topic"], entry["topic_label"], entry["collection"]) == (topic, label, label)
