@@ -5,7 +5,7 @@ description: Detecting signals while an engine is in service · Scheduling a vis
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -150,6 +150,16 @@ The assessment must preserve safety requirements and applicable approvals. A red
 The relationship between service activity and the income statement requires care. Rolls-Royce uses long-term service agreements in part of its civil business. Utilisation patterns, expected obligations and estimates of future costs influence the economics of those contracts. More flying hours can affect the business even when the visit schedule remains stable. A revision of contractual estimates can also change profit recognised in a period. Attributing improvement to planning would require connecting operational changes to specific costs and understanding how those costs are recognised.
 
 The 712 LTSA visits in the half year include different work categories. Comparing 294 large-engine major visits with 217 a year earlier provides information about mix. It is not a utilisation rate for all shops. Calculating utilisation would require available and consumed hours for the relevant capacity. A shop may have nominally free slots and lack availability of a particular resource. An aggregate occupancy measure would conceal that constraint. The evaluation should retain the effective capacity available when each decision was made.
+
+## What changes at the next engine service?
+
+The Trent 1000 XE case shows how Rolls-Royce turns telemetry into a maintenance decision. The company says its teams analyse five million data points a day across the Trent fleet and replace fixed inspection intervals with interventions driven by observed condition. Under TotalCare, the manufacturer takes on maintenance risk and charges a predictable cost per engine flying hour. The mechanism makes sense when an early signal lets the operator schedule work before a fault disrupts its timetable, although the commercial page does not separate availability gains from the effects of the spare-engine pool and repair network ([the Trent 1000 XE and TotalCare case](https://www.rolls-royce.com/media/our-stories/discover/2026/the-trent-1000-xe-with-totalcare-engineered-for-more.aspx)).
+
+The choice is not between algorithms and physical inspection. The Intelligent Borescope Method standardises turbine-blade images and uses AI to help classify observations. Rolls-Royce says inconsistent manual inspections can lead to repeat inspections or conservative engine removals, so the application aims to reduce uncertainty before deciding whether an engine can remain on wing. In business aviation, its Global 5500 and 6500 health service tracks up to 10,000 parameters and transmits real-time data to anticipate maintenance needs. These are separate cases and neither proves a rate of failures avoided. A sound decision compares false alerts, repeat inspections, time on wing and cost per hour with the previous schedule, while keeping human review for ambiguous signals ([the Intelligent Borescope Method](https://www.rolls-royce.com/media/our-stories/discover/2025/intelligent-borescope-method.aspx), [monitoring on Global 5500 and 6500 aircraft](https://www.mylearning.rolls-royce.com/media/press-releases/2026/25-06-2026-business-aviation-enhanced-aircraft-and-engine-health-monitoring-debuts-on-bombardiers-global-5500-and-6500-business-aircraft.aspx)).
+
+Industrial evidence also requires separating workshop savings from general productivity gains. Rolls-Royce attributes a 30 percent increase in factory machine utilisation to optimised scheduling and digital inventory management, and describes monitoring more than 10,000 engine parameters. A drone inspection can scan an engine interior in minutes, but the company presents deployment as an early stage. Manual inspection remains necessary to validate what a sensor cannot classify. In a trial, the customer should require records that connect each alert to a work order, an avoided intervention or a scheduled visit, then compare the results with a similar fleet. Without that counterfactual, data volume and inspection speed are capabilities rather than demonstrated returns ([digital design, factory and operations](https://www.rolls-royce.com/innovation/future-of-digital-and-ai.aspx), [drone engine inspections](https://www.rolls-royce.com/media/our-stories/discover/2026/we-are-transforming-how-we-inspect-our-engines.aspx), [the digital maintenance thread](https://www.rolls-royce.com/media/our-stories/discover/2025/investing-in-our-digital-services-capability)).
+
+The annual-results transcript also describes an agent planning maintenance work during operations, but does not quantify savings attributable to that function ([2025 annual-results transcript](https://www.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/investors/results/2025-full-year-results/rr-plc-holdings-fy-results-transcript-2025.pdf#page=24)).
 
 ## From avoided days to money
 

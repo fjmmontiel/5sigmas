@@ -5,7 +5,7 @@ description: "How search, referrals and Alphabet’s costs change as generative 
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-26
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -133,6 +133,14 @@ Average results can conceal tasks with very different costs. A navigational quer
 In a multilingual market, it helps to separate translated queries from those originally phrased in each language. Product names and local terms may vary. An improvement observed in English shopping searches may disappear if sources in another market have less coverage. The test should include current local documents and assess whether the answer identifies the country correctly. Aggregate results can help size the project, while market-level results determine where to expand its use.
 
 A company buying equipment may have a fixed budget and minimum warranty requirements. If the answer offers a model within budget but without local cover, the purchase remains open. The evaluator would need to count the attempt as incomplete even if the user asks no further question in that session. A sample of reviewed tasks can help estimate how many abandoned sessions represent resolved needs and how many reflect a search continuing outside the search engine.
+
+## Where the next click leads in AI Mode
+
+Alphabet is moving Search from a list of queries toward research sessions with follow-ups. Google says AI Mode passed one billion monthly users and average queries are three times longer than traditional Search queries. In the United States, more than one in six searches uses voice or images, while planning queries grew 80 percent faster than AI Mode overall in the six months observed. That pattern may increase the value of an answer that assembles options, but it also changes the route to websites that previously received visits from separate searches ([AI Mode usage in the U.S.](https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/)).
+
+Google’s product choice has been to retain links inside generated answers and make them easier to see. In October it announced more frequent inline links, source context and news carousels. In May it added article suggestions, direct links and previews intended to help people find original content. Expansion does not prove that every publisher gains traffic. A Search Console update gives sites controls and insights for evaluating their presence in generative search, although the company does not publish net traffic changes for each publisher on that page ([controls and insights for site owners](https://blog.google/products-and-platforms/products/search/new-controls-website-owners/)). Google I/O also describes the goal of directing users to original content, while Alphabet’s investor presentation says AI Mode and AI Overviews drive engagement and AI advertising tools improve advertiser returns. These are aggregate company claims, not causal measurements for each advertiser or site ([links to original content](https://blog.google/products-and-platforms/products/search/explore-web-generative-ai-search/), [Google I/O Search presentation](https://blog.google/products-and-platforms/products/search/search-io-2026/), [Alphabet investor presentation](https://blog.google/alphabet/investor-presentation-june-2026/)).
+
+For users, another mechanism is personalising responses with consented context. Google lets people opt in to Gmail and Photos, then expanded Personal Intelligence to Wallet, Drive and Gemini. The company says its model does not train directly on Gmail or Photos content and that connections can be turned off. This may improve personal planning answers, but creates a separate privacy boundary and should not be confused with public-search performance. Chrome also lets people open results beside AI Mode and search selected tabs, images or files, while Search Console gives site owners controls over appearing in generative experiences. Alphabet’s counterfactual is to retain classic Search and test changes by cohort, tracking queries, external clicks, satisfaction and inference cost. For a publisher, only its own Search Console and analytics data can establish whether the new interface sends relevant visits or captures the answer without a click ([Personal Intelligence in AI Mode](https://blog.google/products-and-platforms/products/search/personal-intelligence-ai-mode-search/), [contextual search in Chrome](https://blog.google/products-and-platforms/products/search/ai-mode-chrome/), [controls for website owners](https://blog.google/products-and-platforms/products/search/new-controls-website-owners/)).
 
 ## The decision that remains open
 

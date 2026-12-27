@@ -5,7 +5,7 @@ description: CFM · From an engine signal to a recommendation · Landing Systems
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -146,6 +146,16 @@ LEAP deliveries reached 1,030 engines in the half year, up 41%. Safran reported 
 Physical capacity also matters. In October 2024 Safran announced a plan worth more than €1 billion to develop its global LEAP maintenance, repair and overhaul network. The announcement describes planned industrial investment. It does not allocate that amount to AI. If the workshop network expands while monitoring improves, separating the two effects is essential to valuing each decision. [Safran, LEAP MRO network plan, 29 October 2024](https://www.safran-group.com/pressroom/safran-invests-over-eu1-billion-develop-global-mro-network-its-leap-engine-2024-10-29)
 
 A new contract may expand coverage without immediately reducing average cost. Bringing fleets on board requires data integration, team training and continued specialist review. If each operator's systems differ, adaptation can absorb some economies of scale. The budget must include the recurring cost of keeping data and recommendations useful. Wider deployment would have greater value if those costs rose more slowly than recovered days.
+
+## When to bring a landing gear inspection forward
+
+FleetLife makes a specific decision behind the label of predictive maintenance visible. Safran says it monitored more than 600,000 flights for ten airlines operating A380, A350 and A320neo aircraft over two years. French bee and Air Caraïbes selected the service for landing systems and landing gear across their joint fleet of 13 A350s. The operational logic is clear because an early signal can coordinate parts, technicians and a maintenance window before an aircraft is unavailable. The contract also includes recommendations from Safran Landing Systems specialists, so the algorithm does not replace the manufacturer’s judgement ([FleetLife launch and the 13-A350 contract](https://www.safran-group.com/pressroom/safran-launches-fleetlife-its-new-predictive-maintenance-service-aircraft-equipment-2026-11-10)).
+
+The published architecture clarifies the mechanism. Algorithms compare equipment behaviour with manufacturer knowledge, flag items requiring attention and let operators track each action through completion. The portal allows direct engagement with experts and states that its data environment is ISO 27001 certified. These security and traceability features matter for a shared fleet where a recommendation must become an executable work order. Safran does not, however, publish a rate of failures avoided or the reduction in ground time for the 13-aircraft contract. The monitored-flight figure demonstrates breadth of observation and trials, not each operator’s net savings ([FleetLife functions and security](https://www.safran-group.com/products-services/fleetlife)).
+
+What counts as a hit? Safran’s [landing gear predictive maintenance specification](https://www.safran-group.com/products-services/predictive-maintenance) lists more than 120 A350s under contract and says the shop confirms 90% of faults. The second figure helps assess alerts that make it to the shop. To estimate how many faults go undetected, an operator would also need to track aircraft that generated no alert. The scope of these contracts differs from that of the thirteen-aircraft agreement. Engine operators have another way to reduce maintenance. The [LEAP-1B durability kit](https://www.safran-group.com/pressroom/cfm-secures-certification-leap-1b-durability-kit-2026-07-18) changes the bleed system to reduce nozzle replacements on the wing. If hardware changes during a trial, the operator has to separate their effect from the contribution of the alerts.
+
+Safran’s [industrial strategy](https://www.safran-group.com/group/operational-excellence) includes data governance and the use of AI in its processes. As [predictive services spread to other equipment](https://www.safran-group.com/news/safran-s-customers-are-signing-its-predictive-maintenance-services-2025-06-18), each shop needs a plan for the time it gains. Safran identifies supply chain production capacity as the main risk in its [2025 integrated report](https://web.safran-group.com/ri2025/index-36.html). Early warning is worth little if the part arrives just as late. Before extending the contract, an airline could compare aircraft of similar age and utilisation, record the dates of the alert, part arrival and return to service, and deduct the cost of unnecessary inspections.
 
 ## What evidence would change the decision?
 

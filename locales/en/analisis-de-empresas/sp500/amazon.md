@@ -5,7 +5,7 @@ description: "How Alexa supports shopping decisions and how the infrastructure b
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -154,6 +154,16 @@ The retail example can be tested across categories. An expensive product may off
 For the AWS workload, payback can be extended to include an initial exit cost or commitments that remain after migration. If the previous platform cannot be cancelled for three months, effective savings begin later. A monthly schedule of inflows and outflows identifies when the outlay is recovered. Simple payback assumes earlier costs disappear on the expected schedule.
 
 Uncertainty can be represented with a range of utilisation levels and another for the cost of errors. A cautious scenario assumes fewer jobs and more human reviews. Another keeps volume steady and reduces retries. Applying the same rules to both scenarios reveals which variable drives the balance. If a small change reverses the result, expanding the sample may be more valuable than committing capacity immediately. The horizon matters when a contract continues after the project ends.
+
+## Who authorises the move from basket to order?
+
+Alexa for Shopping expands Rufus from answering catalogue questions to executing shopping tasks. Amazon says the assistant can compare options, check up to a year of price history, build a cart and buy when a target price is reached. In October it reported that more than 400 million customers had used it in the prior 12 months and customer interactions were up 570 percent year over year. Those figures show reported reach, not a conversion lift or usage frequency per shopper ([Q3 2026 company preview](https://www.aboutamazon.com/news/company-news/amazon-q3-2026-earnings-preview)).
+
+The product decision is to keep the assistant connected to Amazon inventory, customer history and checkout, then extend it to text. In the messaging experience, Alexa searches products, suggests alternatives, adds items and can complete a purchase with customer approval. It also remembers preferences such as vegan options. That continuity removes steps between intent and cart, but creates an attribution risk. An order increase could come from reminders, discounts, availability or the agent. Amazon says an interaction can continue across messages, the app, website and devices, which makes it important to record the channel that started each task ([shopping by text](https://www.aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop)). On Echo Show, a shopper can return to visual product details, reviews and photos and complete an order by voice or touch, an alternative that preserves explicit product review ([visual shopping on Echo Show](https://www.aboutamazon.com/news/devices/echo-show-alexa-plus-shopping)).
+
+In the [February 2024 Rufus beta](https://www.aboutamazon.com/news/retail/amazon-rufus), shoppers could ask what to look for when choosing a product. Control over the next step has since changed. [Amazon’s account of the architecture](https://www.aboutamazon.com/news/retail/amazon-rufus-ai-assistant-personalized-shopping-features) describes Bedrock and a mix of proprietary and third-party models drawing on catalogue information, reviews and questions. A sound recommendation can still lead to the wrong order if the variant changes on the way to the cart. In the [Instinct integration](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) shoppers discover items outside the store and return to Amazon to pay. That handoff gives the retailer a place to check where a size went missing or a seller changed.
+
+The commercial counterfactual is current search and recommendations without autonomous purchase. Amazon’s usage guide also describes price alerts and recurring tasks, capabilities that can change repeat purchases even without better answers ([assistant usage guide](https://www.aboutamazon.com/news/retail/how-to-use-amazon-shopping-ai-assistant)). A useful evaluation would compare equivalent cohorts with the assistant enabled and disabled, measuring incremental conversion, returns, cancellations, basket value, margin, unintended purchases and inference cost. Available usage figures do not reveal those net outcomes. If orders rise while margin or satisfaction falls, automating checkout would not be an economic improvement for Amazon or a better decision for the customer.
 
 ## Governance and limits of the thesis
 

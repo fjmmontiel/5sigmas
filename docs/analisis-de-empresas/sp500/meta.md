@@ -4,7 +4,7 @@ seo_title: "Meta · Qué mide un anuncio y una consulta resuelta"
 description: "Cómo selecciona Meta los anuncios candidatos y qué distingue una respuesta del asistente de una consulta comercial resuelta."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: meta-video.mp4
@@ -177,6 +177,16 @@ En atención, el coste por resolución depende de cómo se asignan las licencias
 Los dos ejemplos responden a preguntas diferentes. El anunciante compara contribución incremental con gasto publicitario. El negocio compara costes para una calidad de servicio determinada. Una reducción del coste por resolución puede tener valor aunque no genere ventas adicionales. Si libera horas que no se pueden reasignar ni evitar, el ahorro de caja puede ser menor que el ahorro contable.
 
 En un experimento de atención, una regla de cierre puede exigir que la cita siga válida después de un plazo. Para publicidad, una regla puede exigir una compra conservada tras la devolución. Ambas evitan contar resultados prematuros. El seguimiento tiene coste y puede perder casos, por lo que conviene registrar qué proporción dispone de datos completos y revisar si las pérdidas afectan más a un grupo.
+
+## Qué puede prometer un agente que consulta el catálogo
+
+El caso de Meta ya no se limita a ordenar anuncios. Muse for Small Business conecta perfiles profesionales, páginas, cuentas publicitarias y herramientas como Shopify o QuickBooks para ayudar a encontrar clientes y gestionar trabajo. Meta dice que el agente no publica, envía ni gasta sin aprobación del propietario. Esa frontera importa porque un agente conectado a campañas podría leer métricas y proponer cambios, pero el control de publicación evita que una recomendación se convierta en gasto irreversible sin revisión ([Muse para pequeñas empresas](https://about.fb.com/news/2026/09/introducing-muse-small-business/)).
+
+Meta presenta su plataforma empresarial como una forma de ofrecer modelos, agentes e infraestructura a compañías, y menciona Muse, Business Agent, Muse API y Muse Code como componentes iniciales. La afirmación describe una apuesta de producto, no adopción ni resultados. La arquitectura de Muse usa una máquina virtual separada, un agente de seguridad que aprueba accesos a internet y un registro de acciones. En el despliegue internacional, el usuario decide qué aplicaciones conecta y debe aprobar compras o correos sensibles. Esos controles reducen el radio de error, aunque aumentan pasos humanos y no prueban precisión de recomendaciones ni retorno publicitario ([plataforma empresarial de Meta](https://about.fb.com/news/2026/09/launching-meta-enterprise-platform/), [diseño de Muse y VM segura](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/), [controles de Muse durante la expansión](https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/)).
+
+La oportunidad comercial aparece cuando el contexto del negocio se conecta con las herramientas del equipo. Muse puede leer analíticas profesionales y cuentas publicitarias enlazadas, mientras la empresa presenta sus agentes como un camino para atender operaciones empresariales. Meta no publica una comparación controlada que aísle el efecto de esa conexión frente a atención humana o campañas existentes. Muse Network añade coordinación entre agentes y permite al usuario decidir con quién se conecta y qué datos comparte. Esa gobernanza será relevante si un negocio delega seguimiento de clientes a más de un agente ([coordinación entre agentes en Muse Network](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/)).
+
+Una encuesta encargada por Meta a casi 4.000 propietarios de pequeñas empresas en nueve mercados APAC encontró que 80 por ciento considera que IA les ayuda a competir. Es una encuesta de percepción, no una prueba del rendimiento de Meta Business Agent. El contrafactual debe ser el mismo catálogo, presupuesto y volumen de consultas con y sin automatización. Se deberían registrar conversión incremental, coste de adquisición, recontactos, respuestas erróneas, devoluciones y horas de equipo, y mantener aprobación humana en acciones comerciales sensibles. La expansión se justifica solo si el beneficio permanece al descontar incentivos, cambios de campaña y coste de cómputo ([encuesta de productividad y guía necesaria](https://about.fb.com/news/2026/10/more-than-three-quarters-of-small-business-owners-say-ai-makes-them-more-productive-but-most-need-more-guidance/), [resumen de productos y agentes de Meta en 2026](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/)).
 
 ## Gobierno y límites de la tesis
 

@@ -4,7 +4,7 @@ seo_title: Spotify y la IA · ¿Cuánto tiempo de escucha añade DJ?
 description: Qué mide el 25 % de escucha de DJ, cómo separar el efecto de la voz del de las canciones y qué relación tiene el uso con la renovación de Premium.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -76,6 +76,11 @@ El caso inverso es un hogar en el que varias personas utilizan DJ con frecuencia
 ## Qué hace DJ cuando decide hablar
 
 En la explicación original de Spotify hay tres trabajos diferentes. El sistema de recomendación utiliza el historial del oyente para elegir música. Los especialistas editoriales aportan conocimiento sobre artistas y canciones al proceso que genera los comentarios. La tecnología de voz convierte el texto en una intervención audible. Spotify identifica a Xavier Jernigan como modelo de la primera voz de DJ y explica el papel de la tecnología de Sonantic. [Spotify, conversación con quienes desarrollaron DJ](https://newsroom.spotify.com/2023-03-08/spotify-new-personalized-ai-dj-how-it-works/).
+
+<figure>
+  <img src="/assets/images/spotify/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Mujer escucha música con auriculares">
+  <figcaption>Una oyente con auriculares y teléfono. Una canción que llega al final puede ser una elección deliberada o formar parte de una lista que nadie ha tocado en una hora. Volver a buscarla deja una señal distinta.<br><small><a href="https://commons.wikimedia.org/wiki/File:Girl_in_headphones.jpg">Bruce Mars</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
 
 Cada capa puede acertar o equivocarse por motivos distintos. Una selección que intercala un artista nuevo entre favoritos conocidos puede funcionar de maravilla durante un viaje. Una introducción larga antes de esa misma canción puede interrumpir una cena. Incluso si el contexto es oportuno, un dato erróneo sobre la grabación puede quitar credibilidad al siguiente comentario. El botón de saltar una canción mezcla todas esas reacciones.
 
@@ -152,6 +157,14 @@ Para un abonado que ya paga una cuota fija, veinte minutos adicionales pueden me
 En la cuenta de costes distinguiría el trabajo de preparar el producto en un idioma del que se repite al atender una petición. Si una nueva voz exige una inversión inicial que luego se reparte entre muchas cuentas, el coste medio depende de la audiencia que vuelve. Si el gasto aumenta con cada consulta, los usuarios más entusiastas también pueden ser los más caros de atender. Pediría ambos componentes antes de convertir una cifra de participación en una estimación de margen.
 
 El dato que podría cambiar la decisión de ampliar el producto es la repetición fuera de la semana de estreno. Un episodio de mucha curiosidad puede concentrar los costes de uso y desaparecer antes del primer cobro. Una audiencia menor que vuelve con regularidad y mantiene una suscripción puede justificar una inversión mayor. Para observarla conservaría las cuentas que dejaron de escuchar en el denominador original y anotaría por separado las que cambiaron de plan.
+
+## La canción que el oyente habría elegido de todos modos
+
+Spotify Research ofrece una forma más exigente de valorar recomendaciones que contar impresiones o clics. Su modelo causal usa datos de grupos de control que ya recoge la infraestructura de experimentos y recomienda solo cuando estima que una escucha es probable por el tratamiento y poco probable de forma orgánica. En una prueba A/B de producción con millones de usuarios, la política redujo impresiones recomendadas un 7 por ciento sin una reducción estadísticamente significativa del consumo total recomendado. El mecanismo libera espacios para contenidos que sí cambian la conducta, en vez de ocuparlos con canciones que la persona habría encontrado de todos modos. El resultado informado es consumo total agregado, no una prueba de que cada usuario descubra mejor música ([experimento causal de impresiones incrementales](https://research.atspotify.com/publications/incremental-recommendation-via-causal-models)).
+
+La comparación con GLIDE muestra otro caso de uso y otro límite. Spotify añadió un generador de candidatos basado en LLM a la clasificación existente, en vez de reemplazar toda la pila. En una prueba de 21 días en Home, con unos 20 millones de impresiones por celda, la escucha de podcasts no habituales subió 5,4 por ciento y el descubrimiento de programas nuevos 14,3 por ciento, manteniendo controles de interacción y latencia. Esa arquitectura importa porque el modelo propone entidades del catálogo y la clasificación posterior conserva el control de posición. No demuestra el mismo efecto para música, DJ o renovaciones, ni garantiza que más descubrimiento se mantenga después del experimento ([LLM en recomendaciones a escala Spotify](https://research.atspotify.com/2026/8/from-models-to-products-llms-for-recommendation-at-spotify-scale)).
+
+Cuando un oyente pide música a [DJ por voz o por escrito](https://research.atspotify.com/2025/11/transforming-ai-research-into-personalized-listening-spotify-at-neurips-2025), el historial puede contradecir lo que acaba de pedir. En su [estudio sobre perfiles de gusto](https://research.atspotify.com/2026/12/textual-user-taste-building-and-evaluating-natural-language-user-context-at-spotify), Spotify comunicó mejoras en SessionNDCG, una medida del orden de las recomendaciones, del 0,9 % con el perfil textual, del 1,7 % con representaciones vectoriales y del 2,2 % al combinarlos. También observó errores ante preferencias negativas. Para quien pide una noche sin su artista favorito, basta una canción para que el resultado parezca absurdo. Una prueba de producto debería contar cuántas veces aparece el artista excluido y cuántos oyentes reformulan la petición o abandonan la sesión.
 
 ## El contrato que se renueva está en el hogar
 

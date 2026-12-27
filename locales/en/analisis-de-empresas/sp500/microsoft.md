@@ -5,7 +5,7 @@ description: "How to measure Copilot adoption beyond paid seats and where Foundr
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -153,6 +153,16 @@ Microsoft has described gradual rollouts of Copilot features by organisation and
 In procurement, it helps to distinguish seats covering the same task throughout the month from those shared across functions. The example assigns the full cost to contract review to make the threshold visible. If seats also support meetings and documents, the value of those uses would need to be measured and the cost allocated. Splitting it by session count may be simple, although a short session and an extensive review take different amounts of time.
 
 The buyer can reconcile the invoice with assignment records and contract terms. A seat deactivated during the month may still cost money under the commitment made. Active-user counts help identify unused capacity and plan the next allocation. To decide whether a seat merits renewal, the team needs to know what work would be lost and what it would cost to retain access for that person. This distinction separates an opportunity to reallocate from an immediate cash saving.
+
+## Who can delegate an administrative task to Copilot?
+
+Microsoft is redesigning Copilot as a persistent work surface rather than a chat response alone. In September 2026 it introduced Home, Code and Autopilot. Autopilot can continue tasks when a person is away from the computer and has an identity, memory and workspace inside the tenant. That persistence changes the unit of value. What matters is whether an approved task reaches a finished document, code change or process, not how many sessions open. Microsoft also announced FinOps capabilities for managing AI spend, a signal that model consumption and cost per workflow belong beside adoption ([new Copilot with Autopilot and FinOps](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)).
+
+The alternative for an organisation is to offer general chat and leave teams to build isolated automations. Copilot can bring together Office, business data and agents, but delegated work requires permissions and traceability. Microsoft’s admin guide lets organisations approve, publish, assign, remove or block agents by group, and recommends reviewing their data, actions and owners before deployment. The inventory can surface recent activity and agents without owners, helping contain proliferation and excessive access ([agent governance and lifecycle](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps), [agent inventory and review](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-365-overview)).
+
+Suppose an administrator requests a change affecting an entire business unit. The [admin agent](https://learn.microsoft.com/en-us/copilot/manage/copilot-ai-admin-agent) inherits the user’s permissions, requires explicit confirmation before writing or executing and leaves a record in the service logs. The person confirming still needs to check which users will be affected. The [agent registry](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-pinning-agents) lets administrators decide which groups have access and which agents they see pinned. Starting with one team limits the cost of correcting an ambiguous instruction.
+
+Microsoft presents [Home, Code and Autopilot](https://news.microsoft.com/source/emea/2026/09/new-microsoft-copilot-brings-home-code-and-autopilot-together/) as parts of a shared experience. A business can use [installation controls](https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-install) to phase access in. The first outcome worth measuring is how many comparable requests are resolved and accepted per staff hour, including time spent reviewing and correcting the changes. If the queue looks shorter because somebody else spends half an afternoon investigating permissions, the saving disappears before the licence fee comes due.
 
 ## A test that can change the decision
 

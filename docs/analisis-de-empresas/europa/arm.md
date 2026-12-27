@@ -4,7 +4,7 @@ seo_title: Arm y la IA · Rendimiento por chip y por armario de servidores
 description: Qué mide la prueba de Arm AGI CPU frente a AMD EPYC 9755, cuánto depende de la memoria y qué debe ahorrar una empresa para recuperar la migración.
 lang: es
 date: '2026-12-22'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-22'
@@ -76,6 +76,11 @@ En producción, las tareas suelen solaparse. Mientras una espera, otra puede ocu
 ## Quién aprovecha el tiempo libre del servidor
 
 El equipo de publicidad de Meta describe cómo [aprovecha capacidad de inferencia disponible](https://engineering.fb.com/2026/10/12/ml-applications/turning-opportunistic-ai-inference-capacity-into-better-ads-recommendations/) para mejorar las recomendaciones. Es un buen ejemplo de por qué merece la pena preguntar qué tarea se ejecutaría si el servicio principal terminara antes. El artículo de ingeniería describe el uso de capacidad ocasional. Queda por demostrar qué parte de ese trabajo podría asumir una AGI CPU en una instalación determinada.
+
+<figure>
+  <img src="/assets/images/arm/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Filas de bastidores de servidores en un centro de datos">
+  <figcaption>Bastidores de servidores en un centro de datos. Para calcular el ahorro por servidor en una comparación de procesadores, importa saber si el trabajo liberado cabe en otra máquina o si hay que mantener encendido todo el bastidor.<br><small><a href="https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg">Carl Lender</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Imaginemos que un servicio prepara cada madrugada un índice de búsqueda para cien tiendas. Las tiendas abren a las ocho. La máquina actual termina a las siete y la candidata acaba a las cinco. Si los precios se actualizan una sola vez, los clientes de las ocho verán el mismo catálogo. Las dos horas adicionales solo adquieren valor comercial si permiten servir a más tiendas, incorporar una nueva entrega de precios o retirar máquinas que de otro modo habría que mantener.
 
@@ -154,6 +159,14 @@ El gráfico es hipotético y mide horas de ingeniería por carga migrada y valid
 La prueba comparativa debería ejecutar las cargas propias con igual calidad de servicio, datos, concurrencia y límites de potencia. Debe conservar consumo medido, rendimiento útil, errores, utilización, precio del sistema, licencias y horas de portado. El informe de rack no reemplaza estas medidas: modela densidad con supuestos y un conjunto limitado de cargas. El coste de migración también incluye convivencia temporal con dos arquitecturas y preparación del equipo operativo.
 
 El umbral de avance debe exigir que software crítico pase pruebas de corrección y que el ahorro o capacidad útil compense la ingeniería y el coste de operación. Si falla una dependencia, se mantiene la carga en el sistema actual o se cambia el plan de compra. La conclusión cambiaría con una prueba reproducible del comprador que muestre tareas útiles por coste total, consumo real y compatibilidad en producción. Hasta tenerla, 1,99 veces es una referencia modelada, no garantía económica.
+
+## Cuánto trabajo adicional cabe en el mismo bastidor
+
+Arm AGI CPU se debe evaluar en la tarea que mantiene ocupado al agente entre una petición y su siguiente respuesta. El procesador ejecuta Python, coordina herramientas, consulta datos y sostiene servicios de ejecución mientras una GPU genera tokens. Arm identifica el producto como un SoC de centro de datos con hasta 136 núcleos Neoverse V3, doce canales DDR5 y TDP de 300 W. Esa combinación apunta a servidores con muchas tareas simultáneas y presión de memoria, aunque las especificaciones por sí solas no muestran cuántos trabajos aceptados produce el sistema real ([arquitectura presentada en Hot Chips 2026](https://newsroom.arm.com/blog/hot-chips-2026-arm-cpu-agentic-ai)).
+
+La comparación publicada usa scripts iguales en Arm AGI CPU y AMD EPYC Turin y modela resultados por rack a partir de mediciones de servidor. Arm resume resultados verificados por Signal65 como 1,99 veces más rendimiento modelado por rack que AMD EPYC 9755 en siete cargas representativas. El trabajo incluye coordinación, uso de herramientas y planificación, no solo cómputo de modelo. En una sesión de programación, CPU y memoria sostienen entornos de ejecución aislados mientras el agente inspecciona, modifica y prueba código. La cifra no equivale a rendimiento general de aplicaciones ni a resultado de cliente, y la extrapolación por rack depende de densidad y límites eléctricos. Arm presenta la lectura comercial de un ensayo patrocinado por la industria ([metodología y resultados de cargas de agentes](https://newsroom.arm.com/blog/key-takeaways-from-ocp-global-summit-2026)).
+
+La decisión para un operador es si sustituir servidores x86 o reservar Arm para la capa de coordinación junto a aceleradores. Oracle Cloud Infrastructure anunció que se incorpora al ecosistema y que explora usos del procesador para cargas de agentes. Eso es una exploración, no una confirmación de despliegue comercial, y no demuestra menor coste total tras portar código, validar bibliotecas y operar dos arquitecturas. Arm también plantea una pila empresarial con Red Hat para mantener agentes, aplicaciones nativas de la nube y servicios en centros de datos propios o nube. Ese camino reduce el riesgo de crear una distribución de software aislada, pero el anuncio no cuantifica migración ni disponibilidad por cliente. Una prueba útil mantendría igual memoria, acelerador, carga y potencia, registraría sandbox, tareas aceptadas, errores, latencia y consumo desde la toma del rack, y compararía coste completo con el servidor x86 existente. Si el agente queda esperando herramientas o revisión humana, la ventaja de CPU no se transforma en trabajo útil ([Oracle explora usos para agentes](https://newsroom.arm.com/news/arm-agi-cpu-oracle-cloud-infrastructure-agentic-ai), [integración de plataforma con Red Hat](https://newsroom.arm.com/blog/agentic-ai-infrastructure-arm-agi-cpu-red-hat)).
 
 ## La prueba que haría antes de comprar
 

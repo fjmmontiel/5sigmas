@@ -4,7 +4,7 @@ seo_title: "NVIDIA · Vender capacidad que el cliente pueda poner a trabajar"
 description: "Qué cambia al desplegar los sistemas de NVIDIA, cómo se miden y qué falta para demostrar el retorno por carga."
 lang: es
 date: 2026-12-03
-date_modified: 2026-12-26
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: nvidia-video.mp4
@@ -157,6 +157,16 @@ El cálculo puede extenderse a una decisión de capacidad. Si una instalación p
 El coste por tarea puede descomponerse para localizar la causa de una variación. Primero se separa el coste de capacidad reservada del coste que varía con el uso. Después se observa cuánta capacidad se ocupó y cuántos resultados pasaron la revisión. Si aumenta el uso sin mejorar la aceptación, el coste unitario puede permanecer alto. Si mejora la aceptación con igual uso, la diferencia puede aparecer sin añadir sistemas.
 
 Una prueba debería registrar también los trabajos rechazados y las razones de rechazo. Si el equipo cambia el criterio de aceptación después de migrar, pierde comparabilidad. Conviene conservar una muestra revisada con la misma regla en ambos sistemas y revisar casos donde sus resultados discrepan. Una mejora económica robusta debe mantenerse cuando se incluyen costes de integración y tareas que no llegaron a buen término.
+
+## Cuánto trabajo útil cabe en un megavatio
+
+La propuesta de NVIDIA para vender capacidad de IA tiene un mecanismo económico concreto. Una fábrica de IA convierte electricidad, aceleradores, red, memoria, almacenamiento y software en tokens de inferencia. NVIDIA sostiene que los operadores deben mirar coste por token, utilización, disponibilidad y producción por vatio, porque una GPU ociosa no genera el servicio que justifica la inversión. En su publicación de mayo de 2026 la compañía atribuye a sistemas GB300 NVL72 hasta cincuenta veces más tokens por megavatio y un coste por token que, en el mejor caso, equivale a dividir por 35 el coste de Hopper. Son comparaciones del proveedor y dependen de carga, software y objetivo de latencia, no una tarifa universal ([economía de las fábricas de IA](https://blogs.nvidia.com/blog/ai-factories-the-new-infrastructure-of-intelligence/)).
+
+La afirmación más atractiva sobre Vera Rubin requiere leer su condición de prueba. En agosto NVIDIA informó resultados de SemiAnalysis AgentX con trayectorias reales de programación, hasta treinta veces más rendimiento por megavatio y un coste por millón de tokens que en el mejor caso equivale a dividir por 45 el de GB300. La nota añade que los datos no incorporaban aún el rendimiento de Vera CPU para llamadas a herramientas. Otro análisis de diseño conjunto compara cuántas solicitudes puede atender el sistema por dólar fijando una velocidad de generación por usuario, lo que conecta memoria y concurrencia con coste de servicio. Estas cifras no demuestran que un cliente facture más o amortice un centro nuevo. Deben verificarse sobre la mezcla de modelos, contexto, latencia y tasa de utilización del comprador ([prueba Vera Rubin con AgentX](https://blogs.nvidia.com/blog/vera-rubin-nvl72-efficiency-ai-agents/), [memoria, rendimiento y coste por dólar](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)).
+
+La decisión de despliegue no se limita a comprar el rack anunciado. NVIDIA dice que los sistemas Vera Rubin están entrando en proveedores cloud y que su cadena incluye más de 350 centros de fabricación en 30 países. Esa expansión ofrece alternativas de alquiler frente a construir capacidad propia. Un artículo sobre infraestructura de cómputo de socios de capital describe una estructura multiinquilino y participación en ingresos, útil para financiar fábricas, aunque desplaza parte del control económico al contrato y a la utilización comprometida. Para datos sensibles, la propuesta de computación confidencial busca proteger modelos y datos en infraestructura de terceros, pero seguridad no sustituye la evaluación de disponibilidad ni del coste energético ([despliegues y ecosistema Vera Rubin](https://blogs.nvidia.com/blog/vera-rubin/), [financiación de fábricas y socios de capital](https://blogs.nvidia.com/blog/nvidia-unlocks-ai-compute-at-scale-capital-partners-to-power-ai-infrastructure-buildout/), [computación confidencial para infraestructura de IA](https://blogs.nvidia.com/blog/confidential-computing-model-builders-infrastructure/)).
+
+El contrafactual apropiado es alquilar capacidad existente o escalonar la compra hasta observar carga sostenida. Antes de comprometer capital, el operador debe medir tokens útiles por megavatio en un objetivo de respuesta fijado, coste total incluyendo energía, refrigeración y red, utilización fuera de picos y penalización por demanda retrasada. Las cifras publicadas describen configuraciones y pruebas del proveedor, pero no revelan condiciones de precio de cada cliente ni retornos realizados. Si la demanda real no llena la capacidad, una mejora espectacular por vatio aún puede dejar un activo con coste fijo ocioso.
 
 ## Gobierno y límites de la tesis
 

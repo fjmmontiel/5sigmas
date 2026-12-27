@@ -5,7 +5,7 @@ description: "How Meta retrieves ad candidates and what it takes to resolve a cu
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -160,6 +160,16 @@ In support, cost per resolution depends on how licences and staff time are alloc
 The examples answer different questions. The advertiser compares incremental contribution with ad spending. The business compares costs for a given service quality. A lower cost per resolution can have value without generating additional sales. If it releases hours that cannot be reassigned or avoided, cash savings may be smaller than accounting savings.
 
 In a support experiment, a closure rule might require that an appointment remain valid after a specified period. In advertising, a rule might require a purchase to be kept after the return window. Both avoid counting premature outcomes. Follow-up costs money and can lose cases, so the team should record the share with complete data and check whether missing observations affect one group more.
+
+## What can an agent promise from a product catalogue?
+
+Meta’s case now extends beyond ad ranking. Muse for Small Business connects professional profiles, Pages, ad accounts and tools such as Shopify or QuickBooks to help find customers and manage work. Meta says the agent will not publish, send or spend without the owner’s approval. That boundary matters because an agent connected to campaigns could read metrics and propose changes, while the publish control prevents a recommendation from becoming irreversible spend without review ([Muse for Small Business](https://about.fb.com/news/2026/09/introducing-muse-small-business/)).
+
+Meta presents its enterprise platform as a way to offer models, agents and infrastructure to companies, naming Muse, Business Agent, Muse API and Muse Code as initial components. That statement describes a product bet, not adoption or outcomes. Muse’s architecture uses a separate virtual machine, a security agent that approves internet access and an action log. In the international rollout, users decide which apps to connect and must approve purchases or sensitive emails. These controls reduce the impact of an error, although they add human steps and do not prove recommendation accuracy or advertising returns ([Meta Enterprise Platform](https://about.fb.com/news/2026/09/launching-meta-enterprise-platform/), [Muse design and secure VM](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/), [Muse controls during rollout](https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/)).
+
+The commercial opportunity appears when business context connects to the team’s tools. Muse can read connected professional analytics and ad accounts, while Meta presents its agents as a route to business operations. Meta has not published a controlled comparison isolating the effect of this connection from human support or existing campaigns. Muse Network adds agent-to-agent coordination while letting people choose who can connect and what data can be shared. That governance will matter if a business delegates customer follow-up to more than one agent ([Muse Network agent coordination](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/)).
+
+A Meta-commissioned survey of nearly 4,000 small business owners across nine APAC markets found that 80 percent felt AI helped them compete. That is a perception survey, not proof of Meta Business Agent performance. The counterfactual should use the same catalogue, budget and query volume with and without automation. Teams should record incremental conversion, acquisition cost, repeat contacts, wrong answers, returns and staff hours, while retaining human approval for sensitive commercial actions. Expansion is justified only if the benefit remains after accounting for incentives, campaign changes and compute costs ([productivity survey and need for guidance](https://about.fb.com/news/2026/10/more-than-three-quarters-of-small-business-owners-say-ai-makes-them-more-productive-but-most-need-more-guidance/), [Meta’s 2026 product and agent summary](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/)).
 
 ## Governance and limits of the thesis
 

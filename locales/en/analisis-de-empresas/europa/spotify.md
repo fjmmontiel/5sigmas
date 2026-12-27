@@ -4,7 +4,7 @@ seo_title: Spotify and AI · How much listening time does DJ add?
 description: What DJ’s 25% share of listening measures, how to separate the voice from the song choices and what usage can tell us about Premium renewals.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,11 @@ The reverse case is a household where several people use DJ frequently while the
 ## What happens when DJ speaks?
 
 Spotify’s original explanation describes three separate jobs. The recommendation system draws on listening history to select music. Editors bring their knowledge of artists and tracks to the process that generates commentary. Voice technology turns text into a spoken introduction. Spotify identifies Xavier Jernigan as the model for the first DJ voice and describes the role of Sonantic technology. [Spotify, conversation with the people who built DJ](https://newsroom.spotify.com/2023-03-08/spotify-new-personalized-ai-dj-how-it-works/).
+
+<figure>
+  <img src="/assets/images/spotify/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Woman listens to music through headphones">
+  <figcaption>A listener with headphones and a phone. A track that plays to the end may be a deliberate choice or part of a playlist left running for an hour. Looking it up again sends a different signal.<br><small><a href="https://commons.wikimedia.org/wiki/File:Girl_in_headphones.jpg">Bruce Mars</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
 
 Each layer can succeed or fail for a different reason. A selection that slips a new artist between familiar favourites can work beautifully on a road trip. A long introduction to the same song can interrupt a dinner party. Even when the timing is right, an inaccurate detail about a recording can undermine trust in the next comment. The skip button bundles all those reactions together.
 
@@ -135,6 +140,14 @@ For someone already paying a fixed subscription, twenty extra minutes could grea
 On the cost side I would distinguish preparing the product in a language from work repeated for each request. If a new voice requires an upfront investment shared among many accounts, average cost depends on the returning audience. If expenditure rises with every query, the most enthusiastic users may also be the most expensive to serve. I would ask for both components before translating engagement into a margin estimate.
 
 The figure most likely to change an expansion decision is repeat use beyond launch week. A burst of curiosity can concentrate usage costs and disappear before the first payment. A smaller audience that returns regularly and keeps a subscription could justify a larger investment. I would retain accounts that stopped listening in the original denominator and record plan changes separately.
+
+## The song the listener would have picked anyway
+
+Spotify Research offers a stricter way to value recommendations than counting impressions or clicks. Its causal model uses holdout data already collected by the experimentation system and recommends only when a stream is likely because of treatment and unlikely to happen organically. In a production A/B test with millions of users, the policy reduced recommendation impressions by 7 percent without a statistically significant drop in total recommended content consumption. The mechanism frees space for content that changes behaviour instead of using it on music a listener would have found anyway. The reported result is aggregate consumption, not proof that every user discovers better music ([the incremental-impression causal experiment](https://research.atspotify.com/publications/incremental-recommendation-via-causal-models)).
+
+The comparison with GLIDE shows a different use case and a different limit. Spotify added an LLM-based candidate generator to its existing ranking system rather than replacing the full stack. In a 21-day Home experiment with about 20 million impressions per cell, non-habitual podcast listening rose 5.4 percent and new-show discovery rose 14.3 percent, while meeting engagement and latency guardrails. The architecture matters because the model proposes real catalogue entities and downstream ranking retains control of placement. It does not establish the same effect for music, DJ or renewals, and it does not prove that greater discovery persists after the experiment ([LLMs in Spotify-scale recommendations](https://research.atspotify.com/2026/8/from-models-to-products-llms-for-recommendation-at-spotify-scale)).
+
+When listeners [ask DJ for music by voice or text](https://research.atspotify.com/2025/11/transforming-ai-research-into-personalized-listening-spotify-at-neurips-2025), their history can contradict what they just asked for. In its [study of taste profiles](https://research.atspotify.com/2026/12/textual-user-taste-building-and-evaluating-natural-language-user-context-at-spotify) Spotify reported gains in SessionNDCG, a ranking measure, of 0.9% with the text profile, 1.7% with embeddings and 2.2% when combined. It also observed failures on negative preferences. For a listener asking for a night off from a favourite artist, one track is enough to make the answer seem absurd. A product test should count how often the excluded artist turns up and how many listeners rephrase their request or leave the session.
 
 ## The household holds the subscription
 

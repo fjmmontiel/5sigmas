@@ -5,7 +5,7 @@ description: An operator with service revenue and ongoing investment · Customer
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -148,6 +148,14 @@ Cost per user-minute requires defining the exposed population before measurement
 To decide on a rollout, cash savings and freed time should be separated. In support, fewer advisor minutes can reduce overtime or allow pending cases to be handled. If staffing and demand stay the same, fixed cost can remain unchanged. Freed capacity has value when used for necessary work. The same principle applies to supervision and intervention review on the network.
 
 A small trial can identify the direction of an effect quickly, but expansion requires evidence of stability. Demand peaks and billing queries can concentrate on particular dates. Repeating the comparison in different periods shows whether improvement depends on an unusual mix. Onboarding and maintenance costs belong in the investment horizon.
+
+## What happens after a network fault is fixed?
+
+Deutsche Telekom already reports a concrete operating result from its RAN Guardian Agent. In Germany, the agent monitors radio behaviour during high-impact events, detects network strain and helps apply countermeasures. The company says management of a major event fell from hours to around one minute and that the agent autonomously triggered more than 100 remediation actions in its first month. The mechanism matters because it correlates signals before a customer has to report degraded service. This is a company-reported measure and does not state how many incidents were avoided or the cost per action ([MINDR and RAN Guardian results](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/mindr-ai-agents-in-telekom-network)).
+
+MINDR extends the principle beyond radio access. Telekom and Google Cloud describe coordinated agents collecting and correlating information across RAN, transport and core, building an end-to-end service view, and supporting root-cause analysis and controlled remediation. The company says the system was designed, tested and verified, with first production releases planned after the announcement. The RAN Guardian result therefore cannot be attributed automatically to MINDR. The former is described as live in Germany, while the multi-domain platform was still moving toward deployment. Telekom’s MWC presentation confirms the intent to detect anomalies and rising loads before they affect customers, but offers no separate quantified evaluation ([MINDR at MWC 2026](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/3/mwc-2026-world-premiere-of-ai-powered-call-assistant)). Telekom’s separate integration of the Magenta assistant into the core network broadens AI use in calls, but does not measure the effect of network operations agents ([Magenta assistant announcement](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls)).
+
+The alternative is alarm-based operations, domain-specific rules and manual escalation. Automation can save time on repeatable events, although a wrong action could extend an outage. Telekom presents T-AI Agentic Hub as a control centre for managing ownership, access and costs across multiple agents. An investor presentation places AI inside network operations and lists agent projects, but both are corporate statements. The Q1 interim report gives financial and regulatory context, not causal evidence of technical savings. Any move into a new domain should retain human approval for high-impact changes and compare duration, recurrence, rollback and affected customers with similar incidents handled by rules ([access and costs in T-AI Agentic Hub](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/09/many-ai-agents-one-command-center-telekom-gives-you-a-clear-ov), [Telekom investor presentation on network agents](https://corporate-media.telekom.com/adobe/assets/urn%3Aaaid%3Aaem%3A8222efe6-014b-49b4-8ddc-874453bbcbc8/original/as/20261110_DTAG_Unternehmenspraesentation_ENG.pdf?attachment=true#page=10), [Q1 2026 interim report](https://report.telekom.com/interim-report-q1-2026/_assets/downloads/entire-dtag-ir126.pdf#page=7)).
 
 ## What would need to change to support the thesis
 
