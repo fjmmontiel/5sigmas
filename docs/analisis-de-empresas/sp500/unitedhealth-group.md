@@ -4,7 +4,7 @@ seo_title: UnitedHealth Group · Cómo aplica la IA
 description: Atender consultas sobre prestaciones y trámites · Preparar el historial antes de una visita de HouseCalls
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: unitedhealth-group-video.mp4
@@ -181,6 +181,18 @@ El resultado operativo consolidado incorpora muchos factores ajenos a estos dos 
 El tamaño del grupo hace especialmente importante la atribución. Una variación pequeña del margen consolidado puede proceder de factores comerciales o de costes que no guardan relación con las herramientas descritas. Para estudiar una iniciativa concreta, el equipo financiero debería partir de los centros de coste afectados y conciliar el volumen con las unidades operativas. Las estimaciones de tiempo pueden informar decisiones de capacidad. Su conversión en ahorro de caja requiere identificar una reducción de gasto o un coste evitado verificable.
 
 Una publicación útil distinguiría el porcentaje de afiliados con acceso del porcentaje que utilizó el servicio al menos una vez. Para las personas que lo utilizaron, mostraría cuántas necesidades terminaron resueltas y durante qué periodo se buscaron contactos posteriores. En la preparación de expedientes, publicaría cuántos resúmenes se revisaron y cómo se seleccionaron. Estas bases permiten interpretar los resultados sin atribuir a toda la población una experiencia observada solo en una parte. El alcance del dato determina hasta dónde puede llegar la conclusión.
+
+## UnitedHealth separa el resumen de la decisión clínica
+
+El proceso HouseCalls de UnitedHealth es una prueba exigente para una herramienta de resumen porque empieza con la visita de un profesional, no con la respuesta de un chatbot. La empresa describe las visitas domiciliarias y virtuales como una forma de evaluar necesidades de salud y atención preventiva. [La descripción de HouseCalls](https://www.unitedhealthgroup.com/ns/housecalls.html) también destaca condiciones del hogar que pueden pasar inadvertidas en un registro remoto. Un resumen de una página o de audio puede reducir preparación, pero no sustituye lo que observa el profesional. La decisión es usarlo como orientación, manteniendo el encuentro y la valoración clínica como fuente del juicio médico.
+
+Una revisión independiente ofrece una referencia concreta de calidad. Una muestra aleatoria de 200 visitas HouseCalls de 2025 representó 494 diagnósticos HCC de miembros. El análisis encontró que el 99 por ciento de los diagnósticos muestreados estaba respaldado por historias clínicas o reclamaciones pagadas, y la primera revisión tuvo un 3,4 por ciento sin validar. [La página de revisión de UHG](https://www.unitedhealthgroup.com/investors/standards/reviews/risk.html) describe el trabajo posterior de validación. Son resultados de respaldo de codificación, no una prueba de resúmenes generados por IA. Sí muestran por qué conviene medir si un asistente presenta la evidencia clínica correcta y si el profesional corrige el resultado, sin atribuir al asistente la cifra de la revisión.
+
+Las reglas de IA responsable de la empresa mantienen explícitamente la autoridad humana. [Los principios de UHG](https://www.unitedhealthgroup.com/uhg/what-we-do/artificial-intelligence/ai-responsible-use.html) piden probar la fiabilidad, evaluar efectos desiguales, proteger la privacidad y vigilar el rendimiento. También afirman que la IA no reemplaza el juicio clínico. El contrafactual útil es revisar la historia como hasta ahora y sin resumen generado. Compare visitas equivalentes, registre el tiempo de preparación y los antecedentes omitidos, e incluya el tiempo dedicado a verificar cada afirmación generada. Si el resumen acorta la preparación pero aumenta las correcciones, el ahorro bruto de minutos distorsiona el resultado operativo.
+
+La gobernanza también determina dónde puede circular la información. [Las normas mínimas de IA responsable](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/About/responsible_ai_minimum_standards.pdf#page=2) exigen validar que los resultados sean exactos, completos y sin sesgo, someterlos a revisión humana y conservar registros de prueba y operación. [La declaración proxy](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2025/2025_proxy_statement_final.pdf#page=32) describe una junta multidisciplinar de revisión de IA y supervisión del comité de salud y práctica clínica. El flujo no puede evaluarse solo por velocidad. Debe preservar límites de acceso, dejar rastro de quién vio la fuente y el resumen, y ofrecer una vía para reportar resultados inexactos o sesgados.
+
+La regla de decisión debe distinguir las visitas elegibles del total y mostrar denominadores por entorno, edad y disponibilidad de registros. Un revisor puede muestrear tanto los casos aceptados por profesionales como los que parecían completos sin intervención. La alternativa manual sigue siendo adecuada cuando los registros son escasos, contradictorios o sensibles. La revisión publicada de HouseCalls no establece precisión de resúmenes, adopción ni ahorro, y no se publica el denominador de uso por visita. La ampliación exigiría una comparación prospectiva del tiempo hasta una visita preparada, omisiones materiales y correcciones posteriores bajo el mismo protocolo clínico.
 
 ## Qué prueba cambiaría la conclusión
 

@@ -4,7 +4,7 @@ seo_title: Amgen · Preparación de reuniones y control de envasado
 description: "Dos aplicaciones de IA en Amgen. Cómo prepara el equipo sus reuniones con Copilot y qué comprueba la planta de Breda durante el envasado."
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: amgen-video.mp4
@@ -179,6 +179,18 @@ Un ahorro de tiempo en la oficina puede liberar capacidad sin reducir el gasto a
 La comparación entre ingresos y gasto administrativo ofrece contexto, pero no identifica el efecto de una herramienta concreta. Los ingresos responden a decisiones comerciales y a la evolución del negocio. Los gastos incluyen numerosas actividades. Para estudiar una iniciativa, Finanzas puede conciliar las facturas de licencias, las horas de soporte y los gastos evitados con el centro de coste correspondiente. Si el beneficio consiste en capacidad adicional, conviene comunicarlo como tal y mantener su medida operativa.
 
 La cifra de gastos comerciales, generales y administrativos incluye muchas actividades. Un cambio pequeño en preparación de reuniones puede resultar invisible dentro de esa partida. Para estudiarlo conviene construir una cuenta del proyecto con sus costes directos y asignaciones compartidas. La suma debe reconciliarse con los registros de Finanzas y explicar cualquier diferencia de periodo. Una estimación de horas puede acompañar la cuenta como medida de capacidad. Su valor monetario depende del uso alternativo y de los costes realmente evitados.
+
+## Amgen prueba cámaras dentro del control GMP
+
+En Breda, Amgen usa cámaras inteligentes y análisis de datos para apoyar el control del envasado. La cámara puede señalar una anomalía visible con más rapidez, pero la decisión sobre un lote depende del registro, el procedimiento y los requisitos del mercado. [La función de calidad de planta en Breda](https://careers.amgen.com/en/job/breda/specialist-plant-qa-qualified-person/87/103771024656/) asigna liberación de lotes, revisión de desviaciones y evaluación de cambios a personal cualificado. La pregunta operativa no es si se elimina la inspección humana. Es si una señal llega a quien puede investigar y resolverla con contexto suficiente.
+
+La empresa describe una planta de mezcla alta y volumen bajo, por lo que formatos y presentaciones pueden cambiar. El mecanismo de visión puede detectar defectos del envase y dirigir el caso a revisión, pero una fuente pública no da una tasa controlada antes y después ni una tasa de falsos rechazos. La alternativa es la inspección del operador y la investigación manual. Un ensayo válido compararía turnos y formatos equivalentes. Contaría defectos confirmados, defectos omitidos, falsas alarmas, paradas y tiempo de revisión. La velocidad solo ayuda si no reduce la sensibilidad a un defecto importante.
+
+[La guía de validación de procesos de FDA](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/process-validation-general-principles-and-practices) pide evidencia desde el diseño y cualificación hasta la verificación continua. [La guía de integridad de datos](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers) recuerda que cada registro debe ser atribuible, legible, contemporáneo, original y exacto. Si cambia el modelo o se mueve la cámara, puede cambiar qué se considera una alarma. El registro necesita conservar imagen, línea, lote, versión y decisión humana para reconstruir una investigación.
+
+[El Anexo 1 GMP europeo](https://health.ec.europa.eu/system/files/2022-08/20220825_gmp-an1_en_0.pdf#page=1) fija controles para procesos estériles y revisión visual de envases parenterales. [La regla estadounidense sobre equipos automatizados](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/section-211.68) pide comprobar exactitud del equipo y proteger registros. [Los controles en proceso](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/section-211.110) requieren muestras representativas. [La revisión de registros de lote](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/section-211.192) exige investigar discrepancias no explicadas. Estas reglas no certifican la cámara de Amgen. Explican por qué debe validarse para producto, línea y defecto previsto.
+
+La decisión razonable es sumar visión artificial a detección y priorización, y mantener la liberación por personal cualificado. Un ensayo por fases debería estratificar omisiones según gravedad y formato, e incluir calibración, mantenimiento del modelo y reinspección. La preparación de reuniones con Copilot es otro flujo y no debe mezclarse en una cifra de productividad. Envasado requiere detección validada y disposición de lote. El material público confirma una aplicación, pero no una mejora cuantificada de calidad o coste atribuible a las cámaras. La expansión tendría que depender de resultados emparejados que sostengan ambos criterios.
 
 ## Qué prueba justificaría ampliar
 

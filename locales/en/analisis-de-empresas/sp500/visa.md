@@ -5,7 +5,7 @@ description: Assess risk before authorization · Execute previously approved B2B
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -160,6 +160,20 @@ Invoice capacity savings depend on how many requests finish without later work. 
 For the risk test, value avoided fraud, legitimate purchase margin and service cost separately. An avoided loss might otherwise have been partly recovered. Incremental value depends on what would have happened without the change. For invoices, measure time to closure and exception cost separately. Both examples change sign when an assumption crosses its threshold, making them testable against internal data. These are illustrative calculations and cannot be treated as Visa’s realised savings.
 
 The risk scenario assumes all 80 cases represent additional losses avoided. If some would have been stopped by another control, incremental value falls. With 70 cases at &#36;60, holding 100 declines and &#36;2,000 cost constant, the balance becomes −&#36;300. The test needs to identify this overlap before attributing the result.
+
+## Visa measures the signal before the payment
+
+Visa’s fraud tools and agentic-commerce pilots operate at different points in a payment. A card authorization system scores transactions in milliseconds, while an agentic invoice pilot initiates an already approved business payment through a supplier portal. [Visa’s fraud-detection description](https://www.visa.com/en-us/solutions/fraud-management/fraud-detection) explains real-time scoring. [The 2026 CEO letter](https://annualreport.visa.com/chairman-and-ceo-message/default.aspx) says nearly 50 AI partners are live with Visa Intelligent Commerce but also notes agent transactions remain small relative to Visa’s business. The decision is to separate established fraud scoring from early agent payment volume instead of blending them into one adoption claim.
+
+At token provisioning, [Visa Provisioning Intelligence](https://www.visa.com/en-us/products/visa-provisioning-intelligence) returns a two-digit risk score to an issuer, and Visa says it detects fourteen times more fraud than requestor scores. That is a company-reported comparison, not a universal loss-reduction result. The mechanism can help an issuer distinguish legitimate wallet setup from compromised credentials before a token is usable. The alternative is existing issuer rules or a more restrictive challenge. Test value by measuring confirmed fraud, false positives and customer abandonment by issuer and channel, with consistent definitions and observation windows.
+
+[Visa’s card risk-model page](https://www.visa.com/en-us/products/visa-risk-models-cards) describes a layered path through tokenization, authentication and authorization. [Visa Token Service](https://usa.visa.com/dam/VCOM/global/products/documents/visa-token-service-fact-sheet.pdf#page=2) replaces a primary account number with a digital credential that can be constrained by device or merchant. These controls explain why one risk score does not own the whole decision. If a score blocks a valid customer, downstream calls and disputes matter. If tokenization limits credential exposure, measure that risk reduction without treating an issued token as a prevented fraud event.
+
+Agent payments add identity and permission questions. [Visa’s third-party-agent registration program](https://partner.visa.com/site/programs/third-party-agent-registration.html) asks payment-service providers to clarify processing flows and register through a Visa client sponsor. [The Trusted Agent Protocol](https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-unveils-trusted-agent-protocol-for-ai-commerce.html) describes signals that help identify an authorized agent. These mechanisms support an auditable boundary but do not prove the purchase is in the buyer’s interest. Buyer approval, spending limit, merchant, amount and final receipt should remain visible. Manual portal payment is slower but already has a human confirmation point.
+
+The business decision is to let agents execute narrow, pre-approved payment tasks while retaining issuer authorization and exception handling. Compare cost per correctly completed invoice with a matched manual process. Include failed authentication, duplicate payment, supplier rejection, support and fraud review. Keep invoice initiation separate from network risk signals because they use different denominators. Visa’s public statements describe controls and partnerships but disclose no pilot transaction count or net savings. A wider claim should wait for a cohort with conversion, loss and error rates, not only partner count.
+
+A fair test should cover ordinary and adversarial behavior. Use a fixed period and include altered payee details, changed invoice amounts, replayed requests and legitimate corrections. Track whether the agent can be stopped, whether the issuer sees its identity and whether the business can reconstruct authorization. Risk scores are inputs, not proof a control worked in every segment. If false declines rise or suppliers repeat work, the manual route may remain cheaper and safer for that category. Expansion should follow results by payment type rather than extrapolate from token provisioning to all agentic commerce.
 
 ## Governance and conditions for expansion
 

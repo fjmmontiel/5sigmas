@@ -5,7 +5,7 @@ description: Assist during a service call · Prepare answers about corporate tre
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -182,6 +182,18 @@ For treasury, six minutes per query equals 200 monthly hours at 2,000 queries. A
 Under the call assumptions, recovering 22 seconds yields &#36;22,000 of capacity and a −&#36;2,000 balance. For treasury, seven minutes yields &#36;10,500 and a &#36;1,500 balance. These values make model sensitivity checkable before real internal data are introduced.
 
 For the call model, the unit conversion matters. Each net second across 100,000 calls creates about 27.8 hours of monthly capacity, worth &#36;1,000 at the assumed rate. The cost remains fixed in this example. In practice, service demand and staffing schedules determine whether those hours can be used. An operational test should compare hours recovered by shift with the hours actually redeployed.
+
+## Bank of America makes treasury answers traceable
+
+AskGPS addresses a specific global-payments support problem. A treasury specialist needs current internal guidance to explain it to a corporate client, often under time pressure. [Bank of America’s September 2026 AskGPS release](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/09/bank-of-america-expands-ask-global-payments-solutions-with-new-i) says its generative capabilities surface traceable information while employees retain judgment, decisions and client interaction. This is a human-assisted mechanism. The decision is whether retrieval and synthesis lower time to a verified answer without adding correction work. A fast draft is not a client-ready response.
+
+The bank’s broader technology controls define a real constraint. [Its 2026 sustainability report](https://about.bankofamerica.com/content/dam/about/report-center/esg/2026/2026_Sustainability-at-BankofAmerica.pdf#page=40) describes independent review, monitoring, data protection and human oversight to validate outputs that can sound credible while being wrong. [The 2026 Code of Conduct](https://investor.bankofamerica.com/corporate-governance/governance-library/code-of-conduct) clarifies responsible AI use and approved tools. The alternative is searching approved manuals and consulting subject experts. AI helps where it retrieves exact current material, but the account must include reviewer time, stale documents and unresolved queries.
+
+Payment decisions may involve external agents as well as internal assistants. [Bank of America’s shared principles for agentic commerce](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/09/global-banks-collaborate-on-principles-for-trusted-agentic-comme.html) were published with five other banks and emphasize customer choice, control and security. Those principles reinforce a boundary around delegated authority. An AskGPS answer can explain a process, while a payment agent may initiate a transaction. These workflows should not share one automation claim. Users need a source, a visible approval point and an accountable person when information conflicts.
+
+The bank’s 10-K warns that operational, technology and automation changes can introduce operational, security, reputational and regulatory risk. [The annual filing](https://investor.bankofamerica.com/regulatory-and-other-filings/annual-reports/content/0000070858-26-000157/bac-20251231.htm) describes governance and independent oversight for AI-related risk. A pilot should log source version, user role, answer, citation opened, edits, escalation and resolution. A manual answer remains safer for conflicting policy, unusual sanctions or client-specific exceptions. The model should stop and hand off when it cannot ground a claim in approved content.
+
+Measure cost per correct resolution, not minutes saved per answer. Include licensing, knowledge maintenance, specialist review, repeat contact and error correction. Publish eligible-query denominators and separate supported answers from escalations. If the assistant shortens discovery but specialists still perform the same review, the benefit is capacity rather than removed cost. Public sources document design and governance but disclose no query-level accuracy or causal change in treasury expense. Expansion should depend on a matched pilot showing stable quality and lower full cost for specific query categories.
 
 ## Governance and conditions for expansion
 

@@ -4,7 +4,7 @@ seo_title: JPMorgan Chase · Del asistente interno al proceso bancario
 description: Revisar transacciones con menos comprobaciones manuales · Pedir ayuda y actuar desde un entorno de trabajo interno
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: jpmorgan-video.mp4
@@ -195,6 +195,16 @@ Una comparación antes y después puede coincidir con formación del equipo o ca
 La decisión de ampliar necesita límites de calidad además de saldo. Si una reducción de tiempo coincide con más decisiones corregidas, el coste esperado puede superar el valor de capacidad. Deben incluirse correcciones tardías y escalados. Una muestra de control revisada independientemente ayuda a estimar ese riesgo. El ensayo puede detenerse si no se mantiene el criterio acordado.
 
 Para interpretar el trimestre hay que mantener la misma base contable. Los ingresos netos publicados incluyen negocios con dinámicas distintas, y los gastos pueden variar por remuneración, actividad y otros factores. Una mejora operativa pequeña puede quedar oculta en esa variación. El contraste útil sería una conciliación desde los procesos afectados hasta las partidas de gasto, con los costes compartidos identificados y sin asignar a IA todo cambio favorable.
+
+## JPMorgan convierte acceso a IA en una pregunta de flujo
+
+JPMorganChase informa más de 500 casos de IA en producción y acceso de 200.000 empleados a LLM Suite. [La edición Innovation Week 2025](https://www.jpmorganchase.com/about/technology/blog/innovation-week25) refleja ese alcance, pero no el valor por flujo de trabajo. [La Tech Week de 2026](https://www.jpmorganchase.com/about/technology/blog/jpmorganchase-2026-west-coast-tech-week-18th-annual-technology-innovation-symposium) describe fábricas de software gobernadas con pruebas, seguridad, observabilidad y aprobación humana para ingeniería con agentes. La siguiente decisión es conectar borradores y recuperación de información con tareas acotadas, datos validados y responsables claros. Los accesos no miden trabajo terminado.
+
+El presupuesto tecnológico previsto para 2026 ronda los 19.800 millones de dólares. [La carta del director de operaciones](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/chief-operating-officer-letter-2025.pdf#page=1) relaciona ese gasto con infraestructura de datos, IA operativa y gestión de riesgos. Una plataforma común puede evitar compras duplicadas y ofrecer una frontera compartida de control. La alternativa es que cada negocio despliegue herramientas locales. Puede avanzar más rápido, aunque con mayor coste de integración y supervisión. El entorno común solo compensa si reutiliza conectores y modelos y reduce el trabajo de soporte o revisión.
+
+La empresa describe aplicaciones de IA en fraude, crédito y personalización, áreas donde el resultado alimenta una decisión definida. [El marco Fence de JPMorgan](https://www.jpmorganchase.com/about/technology/blog/fence-framework) prueba alucinaciones, desviación temática e inyección de instrucciones para cada caso de uso. Un asistente de código o redacción puede ser útil sin decidir pagos, resultados de clientes o crédito. La comparación debe medir tareas terminadas, minutos de revisión y correcciones por función. Si el analista dedica el tiempo ahorrado a comprobar afirmaciones sin respaldo, desaparece la ganancia neta.
+
+Una etapa de ampliación puede comenzar con una tarea interna repetible, un periodo de referencia fijo y una muestra revisada por personas. Se deben registrar casos elegibles, resultados aceptados y rechazados, correcciones, versiones de modelo e instrucciones y tiempo de soporte. Cualquier afirmación de capacidad debe vincularse con trabajo realmente reasignado o gasto evitado. Las cifras públicas no revelan usuarios activos únicos ni uso por flujo de trabajo. La decisión debe depender de calidad y coste por tarea en una comparación equivalente, no del número de cuentas habilitadas.
 
 ## Gobierno y condiciones para ampliar
 

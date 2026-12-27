@@ -5,7 +5,7 @@ description: Reviewing transactions with fewer manual checks · Getting help and
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -178,6 +178,16 @@ Before-and-after comparison can coincide with training or rule changes. A phased
 Expansion needs quality limits as well as a balance. If faster processing coincides with more corrected decisions, expected cost may exceed capacity value. Include late corrections and escalations. An independently reviewed control sample helps estimate that risk. A trial can stop if the agreed criterion is not maintained.
 
 Interpreting the quarter requires a consistent accounting basis. Reported net revenue includes businesses with different dynamics, and expenses can vary with compensation, activity and other factors. A small operational improvement may be hidden in that variation. A useful test would reconcile affected processes to expense lines, identify shared costs and avoid assigning every favourable movement to AI. Public accounts do not provide that reconciliation.
+
+## JPMorgan turns AI access into a workflow question
+
+JPMorganChase reports more than 500 AI use cases in production and 200,000 employees with access to LLM Suite. [Its Innovation Week account](https://www.jpmorganchase.com/about/technology/blog/innovation-week25) describes enterprise reach, while [the 2026 Tech Week account](https://www.jpmorganchase.com/about/technology/blog/jpmorganchase-2026-west-coast-tech-week-18th-annual-technology-innovation-symposium) describes governed software factories with reusable testing, security, observability and human approval for agentic engineering. Reach does not establish value per workflow. The next decision is whether general drafting and retrieval can connect to bounded tasks with validated data and accountable owners. Logins would be the wrong proxy for completed work.
+
+The 2026 technology budget is approximately $19.8 billion. [The COO’s shareholder letter](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/chief-operating-officer-letter-2025.pdf#page=1) places that spend alongside data foundations, AI-enabled operations and risk management. A central platform can reduce duplicate tool procurement and give control teams a common boundary. The alternative is business-unit deployment with local tools, which may move faster but raise integration and oversight costs. A shared environment is economical only if teams reuse models and connectors and demonstrate lower support or review work.
+
+JPMorgan’s public account of AI use describes value in fraud, credit and personalization, where output feeds a defined decision. [JPMorgan’s Fence framework](https://www.jpmorganchase.com/about/technology/blog/fence-framework) also frames the gap between model capability and a reliable operating process. A coding or drafting assistant can help without taking authority over payments, customer outcomes or credit judgments. Compare task completion, reviewer time and error correction by role. If analysts spend saved minutes validating unsupported content, the efficiency claim disappears in net hours.
+
+A rollout gate can begin with one repeatable internal task, a fixed baseline period and a human-reviewed sample. Record eligible tasks, completed outputs, rejected outputs, corrections, model and prompt versions, and support time. Tie a capacity claim to work actually redeployed or expense actually avoided. This matters when the platform is available to 200,000 people because a large access count can coexist with uneven use. Public figures do not disclose unique active users, workflow usage or a bank-wide causal P&L effect. Scale only when task-level quality and cost survive a matched comparison.
 
 ## Governance and conditions for expansion
 

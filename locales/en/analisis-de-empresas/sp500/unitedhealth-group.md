@@ -5,7 +5,7 @@ description: Handle benefits and administrative inquiries · Prepare the history
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -164,6 +164,18 @@ Consolidated operating earnings reflect many factors outside these two workflows
 The group’s size makes attribution particularly important. A small change in consolidated margin may come from commercial or cost factors unrelated to the tools described. To study a particular initiative, Finance should start with the affected cost centres and reconcile volume with operational units. Time estimates can inform capacity decisions. Turning them into cash savings requires an identifiable reduction in expenditure or verifiable avoided cost.
 
 A useful disclosure would distinguish the share of members with access from the share who used the service at least once. For users, it would show how many needs were resolved and the period over which subsequent contacts were sought. For record preparation, it would publish how many summaries were reviewed and how they were selected. These bases allow results to be interpreted without attributing an experience observed in one part of the population to everyone. The scope of the data determines how far the conclusion can reach.
+
+## UnitedHealth separates a summary from a clinical decision
+
+HouseCalls is a useful stress test for a summary tool because it begins with a clinician visit rather than a chatbot answer. UnitedHealth describes home and virtual visits as a way to assess health needs and preventive care. [Its HouseCalls overview](https://www.unitedhealthgroup.com/ns/housecalls.html) also points to conditions in a home that a remote record can miss. A one-page or audio summary may reduce preparation work, but it cannot replace what the clinician observes. The decision is to use a summary as orientation, while the patient encounter and professional assessment remain the source of clinical judgment.
+
+An independent review provides a concrete quality reference. A random sample of 200 HouseCalls visits from 2025 represented 494 member-HCCs. The review found 99 percent of sampled diagnoses supported by medical records or paid claims, while its initial pass had a 3.4 percent unvalidated rate. [UHG’s review page](https://www.unitedhealthgroup.com/investors/standards/reviews/risk.html) describes subsequent validation work. These are coding-support results, not a test of AI-generated summaries. They show why evaluation should track whether an assistant surfaces the right chart evidence and whether clinicians correct it, without attributing the review result to the tool.
+
+The company’s responsible-AI rules retain human authority. [UHG’s principles](https://www.unitedhealthgroup.com/uhg/what-we-do/artificial-intelligence/ai-responsible-use.html) call for reliability testing, disparate-impact assessment, privacy protection and performance monitoring. They state that AI does not replace clinical judgment. The useful counterfactual is chart review without a generated summary. Compare equivalent visits, record preparation time and missed history, and include the time spent verifying generated statements. If the summary shortens preparation but increases corrections, gross minutes saved would misstate the operating result.
+
+Governance also determines where information may go. [UHG’s Responsible AI Minimum Standards](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/About/responsible_ai_minimum_standards.pdf#page=2) require outputs to be accurate, complete and unbiased, subject to human review, with validation and operating records retained. [The proxy statement](https://www.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2025/2025_proxy_statement_final.pdf#page=32) describes a multidisciplinary AI Review Board and board-level health and clinical practice oversight. A workflow therefore cannot be judged on speed alone. It must preserve access boundaries, audit who saw source and output, and provide a route to report inaccurate or biased summaries.
+
+A decision rule should distinguish eligible visits from all visits and show denominators by setting, age and record completeness. Reviewers can sample both cases clinicians accepted and cases that appeared complete without intervention. Manual review remains appropriate when records are sparse, conflicting or sensitive. HouseCalls’ public review does not establish summary accuracy, adoption or savings, and the denominator for summary use is not public. Expansion would require a prospective comparison of time to a prepared visit, material omissions and downstream corrections under the same clinical protocol.
 
 ## What evidence would change the conclusion
 

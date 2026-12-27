@@ -4,7 +4,7 @@ seo_title: Berkshire Hathaway · La IA se mide en las filiales
 description: Gestionar preguntas de póliza y pasar a una persona · Analizar inspecciones ferroviarias con datos de sensores
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: berkshire-hathaway-video.mp4
@@ -177,6 +177,18 @@ Una muestra de casos cerrados permite comprobar errores que nunca generaron una 
 Un responsable local debería conservar la versión del proceso y los criterios usados para cerrar un expediente. Si cambia la política de revisión, conviene identificar la ruptura de la serie. La matriz puede pedir informes agregados que mantengan las definiciones sin recibir datos personales o información operativa innecesaria. La trazabilidad detallada permanece dentro del entorno autorizado de cada filial. El coste de mantener esas comprobaciones debe incluirse en la propuesta de inversión, especialmente cuando una ampliación incorpora equipos con procesos diferentes.
 
 Una revisión periódica debe conservar la fecha en que se incorporó cada herramienta y los cambios simultáneos de proceso. Si se actualizan documentos de póliza y se introduce un asistente en el mismo periodo, ambas intervenciones pueden contribuir al resultado. En la filial ferroviaria, una ampliación de cobertura modifica la población observada. Registrar esas variaciones ayuda a explicar resultados y decidir qué inversión mantener. La trazabilidad detallada puede permanecer en la filial mientras la matriz recibe medidas agregadas con definiciones estables.
+
+## Berkshire mide dos flujos con excepciones diferentes
+
+La estructura de Berkshire Hathaway importa porque la atención de GEICO y las inspecciones de BNSF no son un único proyecto centralizado de IA. El informe anual presenta negocios operativos distintos, con clientes, controles y economías diferentes. [El informe trimestral de Berkshire](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf#page=5) separa las primas de seguro de los ingresos ferroviarios, que llegaron a 6.840 millones de dólares en el tercer trimestre de 2026. Esa escala no es un denominador para un asistente local. En GEICO, una consulta de póliza puede terminar con una persona. En BNSF, una señal de imagen puede activar la inspección de la vía. La decisión debe pertenecer a cada flujo operativo y no permite inferir que ninguno de los casos explique el rendimiento del holding.
+
+Los sistemas ODIN y THOR de BNSF recopilan geometría e imágenes de la vía mientras circulan trenes de ingresos y después envían la información al centro de seguimiento en minutos. [La explicación de los sistemas de inspección de BNSF](https://www.bnsf.com/news-media/railtalk/safety/odin-thor.html) dice que complementan las inspecciones visuales en campo. El mecanismo cambia cuándo y dónde recibe evidencia una persona. La alternativa es usar un tren de inspección separado o revisar visualmente más tarde, lo que consume tiempo y pierde la oportunidad de usar los recorridos normales. Transmitir antes no demuestra que la vía sea más segura. Una prueba debe comparar defectos confirmados, falsas alarmas, demoras de inspección y acciones de mantenimiento en rutas equivalentes.
+
+El asistente de GEICO cubre pagos, cambios de póliza y presentación de reclamos, y conecta al cliente con un agente autorizado cuando se necesita más revisión. [La experiencia de contacto de GEICO](https://www.geico.com/contact-us/) describe ese traspaso. [El centro de reclamos](https://www.geico.com/claims/) explica que ciertos daños materiales y acuerdos por lesiones requieren apoyo adicional del equipo de reclamos. Estos límites hacen de la escalada una parte del modelo operativo, no un fallo de automatización. La alternativa es llamar directamente o navegar el sitio. Mida la intención resuelta, la transferencia, el contacto repetido y el tiempo de resolución por tipo de tarea. Una conversación que se cierra rápido pero obliga a repetir datos solo ha trasladado el trabajo.
+
+El ferrocarril y el seguro necesitan denominadores de seguridad distintos. [Los sistemas de BNSF](https://www.bnsf.com/news-media/railtalk/safety/odin-thor.html) generan una señal para los equipos de inspección, mientras que [la circular de Nueva York sobre IA en seguros](https://www.dfs.ny.gov/industry-guidance/circular-letters/cl2024-07) exige evaluar datos externos, discriminación y cumplimiento en suscripción y fijación de precios. Un detector de imágenes puede ajustarse a la gravedad del defecto y las condiciones de la ruta. Un asistente de seguros debe evaluarse frente al texto de la póliza, las normas estatales y la posibilidad de hablar con una persona. Una métrica conjunta de adopción ocultaría qué control funcionó y qué categoría falló.
+
+Un informe disciplinado mostraría cohortes, volúmenes elegibles y resultados por separado. Para BNSF incluiría millas inspeccionadas, defectos confirmados de forma independiente, tiempo hasta mantenimiento y trabajo por falsos positivos. Para GEICO incluiría consultas de póliza resueltas correctamente, reclamos derivados, contactos repetidos y correcciones del cliente. El tiempo de revisión humana pertenece a ambas cuentas. Las fuentes públicas confirman sistemas y traspasos, pero no revelan costes unitarios comparables ni ahorros causales. La opción práctica es ampliar solo las categorías donde la calidad y el coste total de resolución se sostienen frente al proceso existente de inspección o atención.
 
 ## Qué evidencia justificaría ampliar
 

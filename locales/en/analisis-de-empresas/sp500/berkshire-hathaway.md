@@ -5,7 +5,7 @@ description: Handling policy questions and handing off to staff · Analyzing rai
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -160,6 +160,18 @@ A sample of closed cases can reveal errors that never generated a complaint. In 
 A local owner should retain the process version and criteria used to close a case. If review policy changes, mark the break in the series. The parent can request aggregate reports that preserve definitions without receiving personal data or unnecessary operational information. Detailed traceability remains within each subsidiary’s authorised environment. The cost of maintaining these checks belongs in the investment proposal, particularly when expansion includes teams with different processes.
 
 Periodic review should retain the date each tool was introduced and simultaneous process changes. If policy documents are updated as an assistant is introduced, both interventions may contribute to results. In the rail subsidiary, wider coverage changes the observed population. Recording those variations helps explain results and decide which investment to retain. Detailed traceability can remain within the subsidiary while the parent receives aggregate measures with stable definitions.
+
+## Berkshire measures two workflows with different exceptions
+
+Berkshire Hathaway’s structure matters because GEICO service and BNSF inspections are not one centralized AI project. The annual filing presents them as separate operating businesses with different customers, controls and economics. [Berkshire’s quarterly report](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf#page=5) separates insurance premiums from railroad revenue, which reached $6.84 billion in the third quarter of 2026. That scale is not a denominator for a local assistant. At GEICO, a policy question may end with a person. At BNSF, an image signal can trigger track inspection. Each decision should be owned and evaluated inside its workflow, without implying either case explains holding-company performance.
+
+BNSF’s ODIN and THOR systems collect geometry and track imagery while revenue trains operate, then send information to the track desk within minutes. [BNSF’s account of the inspection systems](https://www.bnsf.com/news-media/railtalk/safety/odin-thor.html) says they supplement visual field inspections. The mechanism changes when and where a human receives evidence. The alternative is a separate inspection train or later visual review, which can consume time and lose the chance to use normal service runs. Faster transmission alone does not prove safer track. A trial should compare confirmed defects, false alarms, inspection delays and maintenance actions on matched routes.
+
+GEICO’s assistant covers payments, policy changes and claim filing, then connects a customer to a licensed agent when more review is needed. [GEICO’s contact experience](https://www.geico.com/contact-us/) describes that handoff. [Its claims center](https://www.geico.com/claims/) says some property damage and injury settlements need added claims-team support. These limits make escalation part of the operating model, not an automation failure. The alternative is a direct call or ordinary web navigation. Measure resolved intent, transfer rate, repeat contact and resolution time by task. A quick conversation that makes a customer repeat details has shifted work rather than removed it.
+
+Rail and insurance need different safety denominators. [BNSF’s systems](https://www.bnsf.com/news-media/railtalk/safety/odin-thor.html) provide signals for inspection teams, while [New York’s insurance AI circular](https://www.dfs.ny.gov/industry-guidance/circular-letters/cl2024-07) calls for assessing external data, discrimination and compliance in underwriting and pricing. An image detector can be tuned against defect severity and route conditions. An insurance assistant must be assessed against policy wording, state rules and customer access to a person. One combined adoption metric would hide which control worked and which category failed.
+
+A disciplined report would show separate cohorts, eligible volumes and outcomes. For BNSF it would include inspected miles, independently confirmed defects, time to maintenance and false-positive work. For GEICO it would include policy questions answered correctly, claims routed, repeat contacts and customer corrections. Human review time belongs in both accounts. Public sources establish the systems and handoffs but do not disclose comparable unit costs or causal savings. Expand only within task categories where quality and total resolution cost hold against the existing inspection or service process.
 
 ## What would justify expansion
 
