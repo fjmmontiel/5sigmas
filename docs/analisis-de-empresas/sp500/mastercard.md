@@ -4,7 +4,7 @@ seo_title: Mastercard · Cómo aplica la IA
 description: Resolver dudas en la implantación de productos · Identificar oportunidades internas
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: mastercard-video.mp4
@@ -201,6 +201,20 @@ La prueba de talento puede comparar oportunidades publicadas con filtros y recom
 El escenario de incorporación utiliza 200 proyectos cerrados bajo condiciones equivalentes. Si solo 100 resultan elegibles, el umbral pasa a 60 minutos. En talento, 50 oportunidades con el mismo coste exigen 150 minutos cada una. La elegibilidad cambia la decisión aunque la herramienta mantenga su rendimiento.
 
 Una evaluación de movilidad debería registrar el esfuerzo de publicar la oportunidad, entrevistar candidatos y acordar la dedicación. Si una recomendación reduce el tiempo de búsqueda, ese ahorro puede convivir con una negociación más larga sobre disponibilidad. El responsable financiero puede comparar horas de coordinación por asignación completada y añadir el coste de cubrir tareas desplazadas. El umbral del ejemplo solo se cumple cuando el tiempo neto recuperado supera 75 minutos con el volumen y la tarifa supuestos.
+
+## Mastercard añade identidad antes de delegar el pago
+
+El diseño de pagos con agentes de Mastercard parte de un problema de confianza. El cliente quiere que el software actúe, mientras que el banco y el comercio necesitan saber quién autorizó la acción y qué puede hacer el agente. [El anuncio de servicios de confianza de Mastercard de septiembre de 2026](https://www.mastercard.com/us/en/news-and-trends/press/2026/september/new-trust-and-intelligence-services.html) añade señales de identidad, intención, comportamiento y fraude al contexto de la transacción. El mecanismo puede reducir la incertidumbre durante la autorización. No sustituye el permiso del comprador. La decisión operativa es limitar al agente a una tarea concreta y una facultad de gasto, y mostrar contexto suficiente para que el emisor revise la operación.
+
+El anuncio de junio de la empresa presenta un caso más automatizado. [Agent Pay for Machines](https://www.mastercard.com/us/en/news-and-trends/press/2026/june/mastercard-launches-agent-pay-for-machines.html) apunta a transacciones impulsadas por máquinas, de alta frecuencia y bajo importe, y describe credenciales, reglas programables y límites de gasto. Es distinto de pedir a un asistente de compras que adquiera un producto. La alternativa es la liquidación por lotes o una orden de compra permanente. Los micropagos quizá no justifiquen un paso humano cada vez, por lo que el control debe estar en límites predefinidos, identidad del agente y revocación. Una prueba adecuada examina también excesos de límite e intentos duplicados, además de la latencia de pagos exitosos.
+
+Hay una transacción en vivo concreta, pero sigue siendo un ejemplo acotado. [El anuncio de Mastercard en Hong Kong](https://newsroom.mastercard.com/news/ap/en-hk/newsroom/press-releases/en-hk/2026/mastercard-completes-its-first-live-agentic-transaction-in-hong-kong/) describe un agente autenticado que reservó un viaje mediante hoppa. [Agent Connect](https://www.mastercard.com/global/en/news-and-trends/press/2026/september/mastercard-gives-merchants-a-simpler-way-to-build--connect-and-s.html) separa el descubrimiento de productos, la confirmación del precio y la compra final. La unidad útil es una transacción completada con intención correcta y sin trabajo repetido, no el número de socios anunciados. La autorización del usuario y las condiciones finales deben mostrarse antes de confirmar.
+
+[La explicación de Mastercard sobre Verifiable Intent](https://www.mastercard.com/global/en/news-and-trends/stories/2026/mastercard-agentic-commerce-vision.html) presenta el permiso como un registro auditable de preferencias del cliente y acciones del agente. Ese registro ayuda a resolver después si una compra estaba permitida. No resuelve todas las dudas sobre la idoneidad del producto o el cumplimiento del comercio. La compra manual sigue siendo mejor alternativa si el precio, la sustitución o la entrega son ambiguos. Una prueba controlada debe conservar el producto solicitado, el rango permitido, las condiciones mostradas, la aprobación, el recibo del comercio y cualquier disputa posterior.
+
+La misma compañía utiliza un sistema de recomendación con un coste de error muy distinto. Según el [informe de impacto de 2025](https://preview.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-2025-impact-report.pdf#page=15), Unlocked ayudó a cubrir 3.000 puestos en proyectos y a formar 1.700 relaciones de mentoría. Una asignación inadecuada puede cerrar oportunidades a un empleado. Conviene comprobar quién recibe sugerencias, quién acepta y quién termina el proyecto. En pagos, una compra ajena al mandato del cliente exige otra respuesta. El control crítico consiste en poder detener el cargo antes de que salga el dinero y conservar la prueba de lo autorizado.
+
+La economía debe incluir rechazos de autorización, soporte al cliente, disputas de fraude, integración de comercios y supervisión. Un pago más rápido todavía puede generar fallos costosos si el agente malinterpreta un límite o elige una oferta inadecuada. Para transacciones de máquinas, compare reglas programables con órdenes permanentes y procesos por lotes. Para compras de consumidores, compare con el pago manual. Los anuncios públicos muestran un mecanismo y un ejemplo en vivo, pero no publican una tasa general de pérdidas ni el beneficio neto de coste por transacción. La expansión debe depender de resultados repetidos y medidos por clase de tarea, con una forma sencilla de suspender la credencial del agente.
 
 ## Gobierno y condiciones para ampliar
 

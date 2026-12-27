@@ -4,7 +4,7 @@ seo_title: Bank of America · Cómo aplica la IA
 description: Asistir durante una llamada de servicio · Preparar respuestas sobre tesorería corporativa
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: bank-of-america-video.mp4
@@ -199,6 +199,18 @@ En tesorería, seis minutos por consulta equivalen a 200 horas mensuales a 2.000
 Con los supuestos de llamadas, recuperar 22 segundos genera 22.000 USD de capacidad y un saldo de −2.000 USD. Para tesorería, siete minutos generan 10.500 USD y un saldo de 1.500 USD. Estos valores permiten comprobar la sensibilidad del modelo antes de incorporar datos internos reales.
 
 En el modelo de llamadas, cada segundo neto sobre 100.000 llamadas genera unas 27,8 horas de capacidad mensual, valoradas en 1.000 USD a la tarifa supuesta. El coste permanece fijo en el ejemplo. La demanda y los turnos determinan si esas horas pueden utilizarse. Un ensayo operativo debería comparar capacidad recuperada por turno con horas realmente reasignadas.
+
+## Bank of America hace trazable la respuesta de tesorería
+
+AskGPS aborda un problema concreto en el soporte de pagos globales. Un especialista de tesorería necesita encontrar orientación interna vigente y explicarla a un cliente empresarial, a menudo con poco tiempo. [El anuncio de AskGPS de septiembre de 2026 de Bank of America](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/09/bank-of-america-expands-ask-global-payments-solutions-with-new-i) dice que sus capacidades generativas muestran información trazable y dejan el criterio, las decisiones y la relación con el cliente en manos del personal. Es un mecanismo útil de asistencia humana. La decisión es si la búsqueda y síntesis reducen el tiempo hasta una respuesta verificada sin aumentar el trabajo de corrección. Un borrador rápido no equivale a una respuesta lista para el cliente.
+
+Los controles tecnológicos más amplios del banco fijan una restricción operativa real. [El informe de sostenibilidad de 2026](https://about.bankofamerica.com/content/dam/about/report-center/esg/2026/2026_Sustainability-at-BankofAmerica.pdf#page=40) describe revisión independiente, supervisión, protección de datos y vigilancia humana para validar resultados que parecen convincentes aunque sean incorrectos. [El Código de Conducta de 2026](https://investor.bankofamerica.com/corporate-governance/governance-library/code-of-conduct) aclara el uso responsable de IA y de herramientas aprobadas por la empresa. La alternativa es buscar en manuales autorizados y consultar directamente a especialistas. La IA ayuda cuando recupera material exacto y vigente, pero el cálculo debe incluir el tiempo del revisor, documentos obsoletos y consultas sin resolver.
+
+Las decisiones de pago pueden involucrar agentes externos además de asistentes internos. [Los principios compartidos de Bank of America para el comercio con agentes](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/09/global-banks-collaborate-on-principles-for-trusted-agentic-comme.html) fueron publicados con otros cinco bancos y destacan elección, control y seguridad del cliente. Refuerzan un límite en la autoridad delegada. Una respuesta de AskGPS puede explicar un proceso, mientras que un agente de pago iniciaría una transacción. No deben compartir una única afirmación de automatización. En ambos casos, el usuario necesita una fuente clara, un punto visible de aprobación y una persona responsable si la información entra en conflicto.
+
+El 10-K del banco advierte que los cambios en operaciones, tecnología y procesos automatizados pueden introducir riesgos operativos, de seguridad, reputación y regulación. [La presentación anual](https://investor.bankofamerica.com/regulatory-and-other-filings/annual-reports/content/0000070858-26-000157/bac-20251231.htm) describe gobernanza y supervisión independiente del riesgo vinculado con IA. Por ello, un piloto debe registrar versión de fuente, rol del usuario, respuesta, cita consultada, edición, escalada y resolución. Una respuesta manual sigue siendo más segura ante políticas contradictorias, sanciones inusuales o excepciones particulares de un cliente. El modelo debe detenerse y derivar cuando no pueda fundamentar una afirmación en contenido autorizado.
+
+Mida el coste por resolución correcta, no los minutos ahorrados por respuesta. Incluya licencias, mantenimiento del conocimiento, revisión especializada, contactos repetidos y correcciones de errores. Publique el denominador de consultas elegibles y separe respuestas respaldadas de las derivadas a especialistas. Si el asistente acorta la búsqueda pero el especialista realiza la misma revisión, el beneficio es capacidad y no coste eliminado. Las fuentes públicas documentan diseño y gobernanza, pero no publican precisión por consulta ni cambios causales en el gasto operativo de tesorería. La ampliación debe depender de un piloto comparable que mantenga calidad y reduzca coste completo en categorías de consulta específicas.
 
 ## Gobierno y condiciones para ampliar
 

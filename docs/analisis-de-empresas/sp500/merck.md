@@ -4,7 +4,7 @@ seo_title: Merck (MRK) · Revisar el impacto de un cambio y seguir el rendimient
 description: Quién vende y dónde incide la eficiencia · CAKE · Preparar una evaluación regulatoria
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: merck-video.mp4
@@ -169,6 +169,18 @@ En una ampliación de MANTIS, el equipo financiero puede pedir una cuenta por fu
 Un criterio de cierre para la prueba puede combinar tres observaciones. Primero, el coste por expediente aprobado incluye revisión y corrección. Segundo, las omisiones se cuentan por expediente y se clasifican según su importancia para el proceso. Tercero, se observa cuánto trabajo queda pendiente al final del periodo. Si el ahorro procede de trasladar trabajo a una cola posterior, el coste completo aparecerá cuando esos expedientes se cierren.
 
 El propietario del piloto puede fijar antes de empezar qué se considera una corrección. Un cambio de formato y una obligación omitida tienen consecuencias distintas. Si ambos cuentan como una corrección de 1.200 €, el modelo pierde sensibilidad a la gravedad. Una ampliación de la prueba debería separar categorías, asignar costes observados y aplicar un límite independiente a los errores importantes. Así se puede identificar un resultado económicamente favorable que aún requiera detener el despliegue.
+
+## Merck conecta IA con control de cambios
+
+Merck anunció en abril de 2026 una colaboración plurianual con Google Cloud cuyo valor puede alcanzar 1.000 millones de dólares. El alcance declarado incluye investigación, fabricación, área comercial y funciones corporativas. Para una evaluación regulatoria, esa escala explica la decisión de invertir en una plataforma común, aunque no demuestra que un agente pueda aprobar una variación de fabricación. [La alianza con Google Cloud](https://www.merck.com/news/merck-and-google-cloud-partner-to-accelerate-agentic-ai-enterprise-transformation/) amplía la digitalización para 75.000 empleados. El caso concreto sigue siendo más estrecho: reunir evidencia y preparar una evaluación de cambio para que la persona responsable decida.
+
+Merck afirma que más del 80 por ciento de su plantilla usa la plataforma propietaria de IA. También informa que las evaluaciones de riesgo de suministro ante interrupciones pueden generarse en menos de 30 minutos y que utiliza visión artificial para revisar viales y jeringas. [La descripción de sus aplicaciones de IA](https://www.merck.com/stories/5-ways-were-transforming-artificial-intelligence-into-impact/) muestra una cartera con usos distintos. Una adopción alta no valida la calidad de cada salida regulatoria. El indicador operativo útil sería el tiempo hasta una evaluación aprobada, junto con omisiones, correcciones y referencias vencidas por tipo de cambio.
+
+La vacante de ciencia de datos de Merck identifica las fuentes que una evaluación necesita integrar. Los registros de proceso y resultados analíticos contienen señales distintas sobre el lote y la planta. [El puesto de Data Science](https://jobs.merck.com/us/en/job/R417031) describe plataformas de análisis de procesos, vigilancia continua y optimización del rendimiento. La alternativa es reunir manualmente documentos y hojas de cada sistema. Puede ser suficiente para pocos casos, pero su coste crece con múltiples plantas, productos y mercados. La integración solo ayuda si conserva contexto, unidades y versión de cada registro.
+
+En su [recorrido por las nuevas instalaciones en Estados Unidos](https://www.merck.com/stories/the-new-manufacturing-facilities-powering-our-us-growth/), Merck describe cómo conviven robótica avanzada, automatización y gestión de datos en tiempo real. Una alerta de un sensor y una decisión sobre el proceso siguen ritmos distintos. Para la segunda hacen falta los registros correctos y alguien facultado para evaluarlos. Una prueba de la herramienta debería medir por separado cuánto tarda el equipo en recuperar la evidencia y cuánto tarda el responsable en revisar el expediente. Si los minutos ganados en la búsqueda se pierden comprobando referencias, el plazo de aprobación apenas cambiará.
+
+La calidad y la trazabilidad definen el límite de automatización. [La función de gobernanza de QMS](https://jobs.merck.com/us/en/job/R425541) incluye control de cambios, investigación de desviaciones, CAPA y validación de sistemas informatizados. [La guía de validación de procesos de FDA](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/process-validation-general-principles-and-practices) pide evidencia de que el proceso produce calidad consistente desde diseño hasta verificación continua. [La guía FDA sobre integridad de datos](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers) recuerda que un registro digital necesita controles cGMP. La decisión razonable es automatizar recuperación y borradores, mientras la aprobación, las excepciones y la vigencia documental siguen bajo responsabilidad humana.
 
 ## Gobierno y señales hasta 2028
 

@@ -4,7 +4,7 @@ seo_title: Visa · Cómo aplica la IA
 description: Evaluar riesgo antes de autorizar · Ejecutar pagos de facturas B2B ya aprobados
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: visa-video.mp4
@@ -177,6 +177,20 @@ En facturas, el ahorro de capacidad depende de cuántas solicitudes terminan sin
 Para la prueba de riesgo conviene valorar por separado el fraude evitado, el margen de las compras legítimas y el coste del servicio. Una pérdida evitada puede recuperarse parcialmente por otros medios. El valor incremental depende de lo que habría ocurrido sin el cambio. Para facturas, conviene medir tiempo hasta cierre y coste de excepciones por separado. Ambos ejemplos cambian de signo cuando una hipótesis cruza su umbral, lo que permite contrastarlos con datos internos.
 
 El escenario de riesgo supone que los 80 casos representan pérdidas adicionales evitadas. Si algunos habrían sido detenidos por otro control, su valor incremental disminuye. Con 70 casos de 60 USD, manteniendo 100 rechazos y 2.000 USD de coste, el saldo sería −300 USD. La prueba necesita identificar ese solapamiento antes de atribuir el resultado.
+
+## Visa mide primero la señal y después el pago
+
+Las herramientas antifraude de Visa y sus pruebas de comercio con agentes actúan en momentos distintos del pago. Un sistema de autorización de tarjetas puntúa una transacción en milisegundos, mientras que una prueba de pago de facturas con agentes inicia un pago empresarial ya aprobado por un portal de proveedores. [La descripción de detección de fraude de Visa](https://www.visa.com/en-us/solutions/fraud-management/fraud-detection) explica la puntuación en tiempo real. [La carta del director general de 2026](https://annualreport.visa.com/chairman-and-ceo-message/default.aspx) dice que casi 50 socios de IA están activos con Visa Intelligent Commerce, pero reconoce que las transacciones de agentes todavía son pequeñas frente al negocio total. La decisión es separar la puntuación antifraude consolidada del volumen temprano de pagos con agentes, sin mezclar ambos datos en una historia de adopción.
+
+Durante la provisión de un token, [Visa Provisioning Intelligence](https://www.visa.com/en-us/products/visa-provisioning-intelligence) devuelve al emisor una puntuación de riesgo de dos dígitos y Visa afirma que detecta catorce veces más fraude que las puntuaciones de los solicitantes. Es una comparación comunicada por la empresa, no un resultado universal de reducción de pérdidas. El mecanismo puede ayudar al emisor a distinguir una configuración legítima de cartera de credenciales comprometidas antes de que el token se use. La alternativa son las reglas existentes del emisor o un reto más estricto. Para medir el valor, registre fraude confirmado, falsos positivos y abandono del cliente por emisor y canal, con definiciones y ventanas de observación iguales.
+
+[La visión general de riesgo de Visa](https://www.visa.com/en-us/products/visa-risk-models-cards) describe una cadena de controles que incluye tokenización, autenticación y autorización. [Visa Token Service](https://usa.visa.com/dam/VCOM/global/products/documents/visa-token-service-fact-sheet.pdf#page=2) sustituye el número principal de cuenta por una credencial digital que puede restringirse por dispositivo o comercio. Los controles separados explican por qué una sola puntuación no gobierna toda la decisión. Si una puntuación bloquea a un cliente legítimo, también importan las llamadas y los costes de disputa. Si la tokenización limita la exposición de credenciales, su efecto debe medirse como reducción de riesgo, sin contar cada token emitido como fraude evitado.
+
+Los pagos con agentes agregan preguntas de identidad y permiso. [El programa de registro de agentes externos de Visa](https://partner.visa.com/site/programs/third-party-agent-registration.html) pide a los proveedores de servicios de pago que aclaren los flujos de procesamiento y se registren mediante un patrocinador cliente de Visa. [Trusted Agent Protocol](https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-unveils-trusted-agent-protocol-for-ai-commerce.html) describe señales que ayudan a reconocer un agente autorizado. Estos mecanismos crean un límite auditable, pero no demuestran que la compra beneficie al comprador. Deben seguir visibles la aprobación del cliente, el límite de gasto, el comercio, el importe y el recibo final. Pagar manualmente en el portal tarda más, pero ya incluye un punto de confirmación humana.
+
+La decisión empresarial es permitir que los agentes ejecuten tareas de pago acotadas y preaprobadas, conservando la autorización del emisor y la gestión de excepciones. Compare el coste por factura completada correctamente con un proceso manual equivalente. Incluya autenticación fallida, pagos duplicados, rechazo del proveedor, soporte al cliente y revisión antifraude. Mantenga el inicio de factura separado de la señal de riesgo de la red porque sus denominadores son distintos. Las declaraciones públicas de Visa describen controles técnicos y alianzas, pero no publican el volumen de transacciones de la prueba ni el ahorro neto.
+
+Una prueba justa cubriría tanto el uso ordinario como el adversarial. Use un periodo fijo e incluya datos alterados del beneficiario, cambios de importe, solicitudes repetidas y correcciones legítimas. Registre si se puede detener al agente, si el emisor puede ver su identidad y si la empresa puede reconstruir la autorización. Las puntuaciones de riesgo son insumos, no prueba de que el control funcionara en cada segmento. Si aumentan los rechazos falsos o el proveedor debe repetir trabajo, la vía manual puede seguir siendo más barata y segura en esa categoría. La ampliación debe seguir resultados observados por tipo de pago, sin extrapolar desde provisión de tokens a todo el comercio con agentes.
 
 ## Gobierno y condiciones para ampliar
 

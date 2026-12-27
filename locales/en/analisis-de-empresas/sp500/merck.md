@@ -5,7 +5,7 @@ description: What Merck sells and where efficiency matters · CAKE · Preparing 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -152,6 +152,18 @@ In a MANTIS expansion, finance can request one account per source added and anot
 A stopping rule for the test can combine three observations. First, cost per approved file includes review and correction. Second, omissions are counted per file and classified by their importance to the process. Third, the team observes how much work remains pending at period end. If savings come from moving work to a later queue, the full cost will appear when those files close.
 
 The pilot owner can define a correction before starting. A formatting change and an omitted obligation have different consequences. If both count as a €1,200 correction, the model loses sensitivity to severity. An expanded test should separate categories, use observed costs and apply an independent limit to significant errors. This can identify an economically favourable result that still requires deployment to stop.
+
+## Merck links AI to change control
+
+In April 2026, Merck announced a multiyear collaboration with Google Cloud that could be worth up to $1 billion. Its stated scope spans research, manufacturing, commercial work and corporate functions. That scale explains the decision to invest in a shared platform, but it does not show that an agent can approve a manufacturing change. [The Google Cloud partnership](https://www.merck.com/news/merck-and-google-cloud-partner-to-accelerate-agentic-ai-enterprise-transformation/) extends digitization across 75,000 employees. The specific case remains narrower: assemble evidence and prepare a change assessment so the accountable person can decide.
+
+Merck says more than 80 percent of its workforce uses its proprietary AI platform. It also reports that supply-risk assessments after disruptions can be produced in under 30 minutes and that computer vision helps inspect vaccine vials and syringes. [Merck’s account of AI applications](https://www.merck.com/stories/5-ways-were-transforming-artificial-intelligence-into-impact/) describes a portfolio with distinct jobs. High adoption does not validate every regulatory output. A useful operating measure would be time to an approved assessment, alongside omissions, corrections and outdated references by change type.
+
+Merck’s process-data enablement role identifies the sources a change assessment must connect. Historians, manufacturing execution, laboratory and ERP systems carry different signals about a batch and plant. [The Process Data Enablement role](https://jobs.merck.com/us/en/job/R417031) links these data with time-series analysis, batch investigations and predictive digital twins. The alternative is to gather documents and spreadsheets manually across systems. That can work for a small number of cases, but its cost rises across plants, products and markets. Integration helps only if it preserves context, units and each record’s version.
+
+In its [tour of new US facilities](https://www.merck.com/stories/the-new-manufacturing-facilities-powering-our-us-growth/), Merck describes a combination of advanced robotics, automation and real-time data management. A sensor alert and a decision about a process run on different clocks. The latter requires the right records and somebody authorised to assess them. A pilot should measure how long the team takes to retrieve the evidence separately from the time the reviewer spends checking the file. If the minutes saved in retrieval are spent checking references, the time to approval will barely change.
+
+Quality and traceability set the automation boundary. [Merck’s QMS governance role](https://jobs.merck.com/us/en/job/R425541) includes change control, deviation investigations, CAPA and computerized-system validation. [FDA process-validation guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/process-validation-general-principles-and-practices) calls for evidence that a process consistently produces quality from design through continued verification. [FDA data-integrity guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers) reminds teams that electronic records need cGMP controls. The sound decision is to automate retrieval and drafts while human owners retain approval, exceptions and document currency.
 
 ## Governance and signals through 2028
 

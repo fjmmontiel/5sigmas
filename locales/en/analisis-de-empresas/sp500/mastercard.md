@@ -5,7 +5,7 @@ description: Resolve product implementation questions · Find internal opportuni
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -184,6 +184,20 @@ The talent test can compare filtered postings with recommendations, holding requ
 The onboarding scenario uses 200 comparable completed projects. If only 100 are eligible, the threshold rises to 60 minutes. For talent, 50 opportunities at the same cost require 150 minutes each. Eligibility changes the decision even when tool performance stays constant.
 
 A mobility evaluation should record effort to publish the opportunity, interview candidates and agree time commitments. A recommendation may shorten search while negotiations over availability take longer. Finance can compare coordination hours per completed assignment and add the cost of covering displaced work. The example reaches its threshold only when net recovered time exceeds 75 minutes at the assumed volume and rate. That makes the calculation sensitive to actual allocation decisions as well as discovery speed.
+
+## Mastercard adds identity before delegating payment
+
+Mastercard’s agentic payment design begins with a trust problem. Customers want software to act, while banks and merchants need to know who authorized it and what it may do. [Mastercard’s September 2026 trust-services release](https://www.mastercard.com/us/en/news-and-trends/press/2026/september/new-trust-and-intelligence-services.html) adds identity, intent, behavior and fraud signals to transaction context. This can reduce uncertainty at authorization. It does not replace buyer permission. The operating decision is to bound an agent by a task and spending authority, then expose enough context for issuer review.
+
+The June release presents a more automated edge case. [Agent Pay for Machines](https://www.mastercard.com/us/en/news-and-trends/press/2026/june/mastercard-launches-agent-pay-for-machines.html) targets machine-driven, high-frequency, low-value transactions and describes credentialing, programmable rules and spending limits. This differs from a person asking a shopping assistant to buy one item. The alternative is batch settlement or a standing purchase order. Microtransactions may not justify a human step each time, so controls must move into preset limits, agent identity and revocation. A sound pilot tests limit breaches and duplicate retries as well as successful-payment latency.
+
+There is a concrete live transaction, but it remains bounded. [Mastercard’s Hong Kong announcement](https://newsroom.mastercard.com/news/ap/en-hk/newsroom/press-releases/en-hk/2026/mastercard-completes-its-first-live-agentic-transaction-in-hong-kong/) describes an authenticated agent booking a ride through hoppa. [Agent Connect](https://www.mastercard.com/global/en/news-and-trends/press/2026/september/mastercard-gives-merchants-a-simpler-way-to-build--connect-and-s.html) separates product discovery, price and fulfillment confirmation, and final purchase. The useful unit is a transaction completed with correct intent and no repeat work, not partner announcements. User authorization and final terms must be visible before commitment.
+
+[Mastercard’s account of Verifiable Intent](https://www.mastercard.com/global/en/news-and-trends/stories/2026/mastercard-agentic-commerce-vision.html) frames permission as an auditable record of customer preferences and an agent’s action. That record helps resolve disputes about whether a purchase was allowed. It does not settle every question about product suitability or merchant fulfillment. Manual checkout remains better when price, substitution or delivery terms are ambiguous. A controlled trial should retain requested item, allowed range, displayed terms, approval, merchant receipt and post-purchase dispute.
+
+The same company uses a recommendation system with a very different cost of error. According to the [2025 Impact Report](https://preview.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-2025-impact-report.pdf#page=15), Unlocked helped fill 3,000 project roles and form 1,700 mentoring relationships. A poor match may close off opportunities for an employee. It makes sense to check who receives suggestions, who accepts and who finishes the project. In payments, a purchase outside the customer’s mandate calls for a different response. The critical control is the ability to stop the charge before money moves and retain evidence of what the customer authorised.
+
+Economics should include authorization declines, support, fraud disputes, merchant integration and monitoring. A faster rail can still create expensive failures if an agent misunderstands a limit or selects an unsuitable offer. For machine transactions, compare programmable rules with standing orders and batch processing. For consumer shopping, compare manual checkout. Public announcements show a mechanism and one live instance but disclose no broad loss rate or net transaction-cost benefit. Scale should depend on repeated measured results within each task class and a simple way to suspend agent credentials.
 
 ## Governance and conditions for expansion
 

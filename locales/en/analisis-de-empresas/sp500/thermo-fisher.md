@@ -5,7 +5,7 @@ description: The business behind the two workflows · Invoices · Extracting dat
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -164,6 +164,18 @@ Released time may absorb more volume without expanding the team. If it avoids ex
 Revenue and margin provide context, but reconciling an initiative requires a narrower scope. Finance can identify the cost centre, integration expenditure and time spent maintaining the tool. It can then compare unit cost with a baseline adjusted for current volume. Pricing, business mix and acquisitions need separate treatment. Without that reconciliation, an improvement in consolidated margin cannot establish an amount attributable to the automation described.
 
 Adjusted measures may exclude certain costs under the company’s definition. To link an initiative to results, Finance should maintain a reconciliation identifying the accounting basis and adjustments applied. Lower spending in one centre may coexist with higher technology or shared-services expenditure. The net effect requires combining both changes over the same horizon. If the company expands service scope, show the cost of expansion alongside the cost of existing tasks.
+
+## Thermo Fisher automates the invoice and keeps the exception
+
+Thermo Fisher’s invoice workflow shows why document extraction and payment approval should be measured separately. Its SupplyConnect guide describes a supplier portal where an invoice can be created from a purchase order or contract. [The official portal introduction](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/supplier-resources/TFS-Supplier-Portal-Introduction.pdf#page=1) makes the purchase order the structured starting point. This creates a useful extraction control because vendor, amount and references can be compared with the ordered transaction. It does not establish that every invoice is payable. The system should flag mismatches and route them to accounts payable instead of inferring approval from a readable document.
+
+The company’s user guide defines Coupa as a shared interface for purchase orders and invoices, increasing visibility through ordering and invoicing. [The Supplier Portal guide](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/procurement/2024-files/Thermo%20Fisher%20CSP%20Supplier%20User%20Guide%20-%20English.pdf#page=6) implies a structured exchange across the supplier boundary, not just optical character recognition. A manual email inbox is the alternative, but it can split orders, invoices and follow-up across channels. A comparison should count duplicate submissions, missing references and time to resolve rejected invoices, not only time to read a PDF.
+
+Regional operating rules make exceptions part of the denominator. [The EMEA accounts-payable contact card](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/supplier-resources/Thermo%20Fisher_SupplyConnectCSP_Supplier%20Contact%20Card%20%282%29.pdf#page=1) identifies shared-service centers in Budapest and Paisley and warns that missing purchase-order references can delay payment. [Supplier onboarding guidance](https://corporate.thermofisher.com/us/en/index/about/supplier-hub/onboarding.html) says the process varies by legal entity and lists Coupa, SAP Ariba and Trust Your Supplier. One global model can fail on a local workflow or supplier identity check. Rollout should compare regions and entities separately, count exceptions and retain a contact route when portal access or bank validation fails.
+
+Thermo Fisher’s published lab analytics material illustrates a separate data discipline. [The SampleManager analytics brief](https://documents.thermofisher.com/TFS-Assets/DSD/brochures/Enhanced-Lab-Data-Analytics-Solution_EN.pdf#page=2) describes forecasting test outcomes, sample volumes and resources from LIMS data. That is not evidence invoice automation produces the same prediction. It shows why each workflow needs a defined source and outcome. For invoices, the decision is whether validated fields reduce end-to-end handling cost without raising duplicate or mispayment risk. For support requests, resolution without reopening is a better unit than ticket-classification speed.
+
+A sound counterfactual keeps the current supplier portal and human exception queue. Measure full cost per invoice paid correctly, including portal support, review, corrections and late-payment resolution. Separate invoices matched automatically from those routed for judgment. If automation removes repeated data entry but leaves supplier disputes unchanged, the gain is a narrower capacity improvement. Public portal materials document process design and controls but do not disclose current volume, error rate or internal cost for the later workflow. Those missing denominators prevent treating a plausible mechanism as a verified company-wide saving.
 
 ## A test through 2028
 

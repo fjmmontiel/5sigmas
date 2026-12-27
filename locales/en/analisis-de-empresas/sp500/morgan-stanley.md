@@ -5,7 +5,7 @@ description: "How Morgan Stanley uses AI to document client meetings and help ad
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -160,6 +160,20 @@ Owners can review integration costs separately for each product. Debrief depends
 An expansion decision can start with a small group of consented meetings and grow by conversation type. Each stage needs a review date and criteria defined before results are observed. The owner can compare cost per approved note and significant corrections. If the next group has a different mix of clients or tasks, the earlier estimate needs adjustment. The decision history explains why use expanded or stopped.
 
 An adviser can review a sample of meetings without Debrief and record the reasons. Missing consent, a technical incompatibility and a choice to work manually have different implications. A usage rate over all meetings describes actual reach. A second rate over eligible meetings helps explain adoption within that reach. Keeping both prevents a change in eligibility rules from appearing to be a productivity change by itself.
+
+## Morgan Stanley separates adoption from approved work
+
+Morgan Stanley’s Debrief and AskResearchGPT address separate knowledge tasks. Debrief prepares meeting notes and editable follow-up after consent. AskResearchGPT searches an internal research corpus and returns linked findings. The firm’s technology overview reports 23,000 technologists and 10 billion transactions supported annually. [Morgan Stanley’s technology page](https://www.morganstanley.com/about-us/technology/) provides scale context, not an adviser-productivity denominator. Measure each workflow by approved output. Meeting counts, approved notes and follow-up are one path. Verified research answers and source coverage are another.
+
+Research synthesis needs a citation trail. [Morgan Stanley’s machine-learning research page](https://www.morganstanley.com/about-us/technology/machine-learning-research-team) describes work spanning trading, investment, language processing, fairness and privacy. That breadth makes one accuracy score inadequate for every query. A synthesis can faithfully reflect an old report and still be stale for a current question. The manual alternative is keyword search followed by analyst review. Compare time to verified answer, relevant source coverage, corrections and unsupported claims against the same report set and question mix. Keep historical and current questions separate.
+
+Internal adoption data from another workflow illustrate the difference between scale and outcome. [Morgan Stanley’s Distinguished Engineers announcement](https://www.morganstanley.com/press-releases/morgan-stanley-announces-cohort-of-distinguished-engineers) reports more than 950 DevGen.AI use cases and over 1.4 million hours saved in coding, translation and mapping. Those figures concern software modernization, not Debrief or client advice. Do not carry them over as estimated meeting-preparation savings. For Debrief, count consented meetings, approved notes, material corrections and time to send edited follow-up. For research, count answers checked against linked documents.
+
+Privacy and human review constrain both workflows. [Morgan Stanley’s AI privacy statement](https://www.morganstanley.com/disclosures/privacy-ai-statement) says generative outputs are typically reviewed by people and notice or consent is provided where law requires. [The 2026 shareholder letter](https://www.morganstanley.com/content/dam/msdotcom/en/about-us-2026ams/2026_Shareholder_Letter.pdf#page=7) calls AI a strategic priority embedded across businesses. That is direction, not local-return evidence. Meetings can contain sensitive details, while research synthesis can combine dated or restricted material. Access controls, source dates and the human editor should remain visible in the record.
+
+An expansion test can start with one adviser cohort and fixed eligible meeting types. Preserve consent, manual notes, corrections and follow-up timing. For research, use an independent reviewer to score source fidelity and freshness. [A Morgan Stanley wealth-management disclosure](https://www.morganstanley.com/content/dam/msdotcom/en/wealth-investmentsolutions/pdfs/adv/northstar_adv.pdf#page=16) warns automated notes and CRM updates can be inaccurate or biased and can expose confidential information. The counterfactual is better templates plus manual review. Scale only where approved work improves after review cost and material errors are included.
+
+Public evidence establishes product design and broader investment, but not current Debrief utilization, error rates or time saved by task. A usage rate across all meetings would obscure consent and technical eligibility. Report eligible and actual denominators, then stratify by meeting type and adviser role. A quick draft that waits a day for approval may reduce active typing without shortening client response. Distinguish those outcomes and keep rollback available if corrections, privacy incidents or delays rise. That evidence is needed to connect a launch with operating value.
 
 ## Governance and signals through 2028
 
