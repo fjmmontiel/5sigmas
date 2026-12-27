@@ -4,7 +4,7 @@ seo_title: Sabesp · Dos llamadas por la misma fuga
 description: Sabesp utiliza IA de IBM Watson en su centralita. Dos llamadas por una sola fuga muestran cómo medir la atención que recibe cada vecino.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -84,6 +84,11 @@ Comprobaría qué información de la contrata se puede utilizar para responder a
 ## De los minutos de conversación a los metros cúbicos
 
 El [informe anual de Sabesp sobre pérdidas de agua](https://www.sec.gov/Archives/edgar/data/1170858/000129281426002681/sbsform20f_2025.htm) distingue el agua que se escapa de la red de la que llega al usuario y se registra mal. La primera depende, entre otras cosas, de localizar y reparar fugas, controlar la presión y renovar tuberías. En la segunda influyen los contadores y el registro de los usuarios. El contrato de concesión URAE-1 incluye objetivos de reducción de pérdidas por municipio.
+
+<figure>
+  <img src="/assets/images/sabesp/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Cuadrilla excava una calle para reparar una tubería principal rota">
+  <figcaption>Reparación de una tubería principal a cargo de la Marina de Estados Unidos. En el ejemplo de Sabesp, el aviso puede llegar en minutos y la excavación durar horas. Para estimar el agua recuperada hay que conocer cuándo se detuvo la fuga.<br><small><a href="https://commons.wikimedia.org/wiki/File:Repairing%20a%20broken%20water%20main%20090116-N-HA320-011.jpg">William Couch</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
 
 Una atención telefónica más ágil solo podría influir directamente en una parte de esa cadena. Una vez localizado el punto de la fuga, pueden faltar un equipo disponible, una pieza o acceso a la calle. Y si la incidencia ya se conocía, la segunda llamada puede ser útil para tranquilizar al vecino y tener un efecto nulo en el tiempo de reparación.
 
@@ -184,6 +189,20 @@ Con 30, el canal deja 70 casos sin confirmación al día siguiente. No se debe c
 El denominador incluye todos los avisos elegibles y deduplica reportes por tramo y ventana. Registrar hora de aviso, despacho, llegada, reparación, restablecimiento, causa, cliente afectado y recontacto. Separar reparación de agua potable y saneamiento, porque el riesgo y las pruebas de cierre cambian. El Form 20-F confirma cobertura municipal, no el volumen ni la mezcla de avisos.
 
 Una herramienta de priorización se amplía si acorta tiempo a reparación verificada sin dejar barrios con menos conectividad atrás. Si solo acelera la clasificación, el cuello puede seguir en permisos, cuadrillas o repuestos. Antes de hablar de IA desplegada, Sabesp tendría que publicar canales, cobertura, validación y resultados por tipo de avería. La decisión final de seguridad y reapertura sigue en manos del responsable operativo.
+
+## La fuga de la calle se confirma antes de abrir otra zanja
+
+Sabesp controla la presión de la red durante todo el día mediante válvulas reductoras y monitoreo. Cuando baja la demanda por la noche, reduce la presión para conservar el suministro y limitar fugas y roturas. La primera decisión operativa es ajustar esa presión sin dejar los inmuebles sin agua. [control nocturno de presión en la red](https://www.sabesp.com.br/o-que-fazemos/fornecimento-agua/distribuicao-agua/gestao-demanda)
+
+La compañía explica que las variaciones de consumo también pueden originarse en una instalación dentro del inmueble. Antes de atribuir una lectura anómala a la red pública, el caso debe identificar el medidor, la dirección y si el flujo persiste cuando se cierran los puntos de uso. [comprobación de una variación de consumo](https://www.sabesp.com.br/servicos/variacoes-de-consumo)
+
+Sabesp informa que utiliza imágenes satelitales e IA para detectar la firma espectral del cloro del agua tratada y localizar pérdidas ocultas. La alerta orienta una inspección, pero el cierre requiere confirmar el tramo, registrar la reparación y comprobar el caudal posterior. [detección de pérdidas ocultas con satélite e IA](https://www.sabesp.com.br/a-sabesp/saneamento-de-fato)
+
+El informe de sostenibilidad de 2024 define las pérdidas físicas como agua que escapa por fugas y las aparentes como agua consumida que no se factura. Esa separación evita tratar una lectura incorrecta del medidor como si fuera una rotura de tubería. [clasificación de pérdidas físicas y aparentes](https://www.sabesp.com.br/site/toq/x/y/relatorio-sustentabilidade-2024.pdf#page=100)
+
+El manual de atención incluye pruebas que el cliente puede realizar para investigar fugas ocultas en su instalación. Si esas pruebas no localizan el origen, la siguiente opción es inspección acústica o revisión de la red, no ordenar automáticamente otra excavación. [pruebas caseras con el medidor](https://www.sabesp.com.br/assets/images/folhetos/sabesp-aprenda-controlar-consumo-agua.pdf#page=2)
+
+La página de planificación de Sabesp enumera inspección de tuberías, renovación de redes e medidors y gestión de presión como medidas para reducir pérdidas. Para valorar una reparación, conviene registrar activo, tipo de trabajo y presión o caudal después de la intervención, y verificar si vuelve a aparecer el aviso. [medidas de renovación e inspección de redes](https://www.sabesp.com.br/a-sabesp/acompanhe-o-futuro)
 
 ## El cierre que puede contradecir un vecino
 

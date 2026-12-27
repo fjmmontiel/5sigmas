@@ -4,7 +4,7 @@ seo_title: Backus · The second that makes a translation useful
 description: Pilsen Callao launched E-nterpreters for deaf players in Peru. What word counts reveal and how to measure whether a message arrives in time to take part.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,11 @@ One potential partner might maintain the interface and still need access to the 
 ## The missing vocabulary
 
 [AB InBev explains](https://www.ab-inbev.com/news-media/news-stories/why-pilsen-callao-built-a-bot-to-help-perus-deaf-gamers-connect-with-more-friends) that members of the deaf community helped develop expressions for game actions that lacked a specific translation. That collaboration matters when assessing results. Someone can recognise each word and still be unsure which teammate the message refers to.
+
+<figure>
+  <img src="/assets/images/backus/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Bottles move along a beer production line at Sierra Nevada Brewing">
+  <figcaption>Context photograph. Bottles move along a beer production line at Sierra Nevada Brewing. Line work depends on signals and terminology staff can look up.<br><small><a href="https://commons.wikimedia.org/wiki/File:Beer%20Bottle%20Line.jpg">Brinleyb</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 I would test conversations with one voice, overlapping speech and rapid changes of speaker separately. I would ask adult deaf players to describe the message they received and who sent it. I would also measure the effort of shifting attention between the translation and the play area.
 
@@ -147,6 +152,22 @@ There is a second choice within the group. In 2025 administration adds 12.222 mi
 To locate money that went to E-nterpreters I would request work orders for both seasons, the split between agency and technical team and later service maintenance invoices. A single order might pay for the launch video, vocabulary work and several months of infrastructure. The accounting total for two years after the campaign leaves that split unresolved.
 
 The closest competitor for funding may sit inside Pilsen. In [the 2025 annual report](https://www.backus.pe/sites/g/files/seuoyk181/files/2026-04/Memoria%20anual%202025_v30.03_16.pdf#page=16) the brand highlights concerts and the incorporation of Callao’s anniversary into its music platform. If the goal is to bring friends together, sponsoring a concert and building a tool for playing at home may compete for the same funds. A commercial comparison would require a common adult audience and the same period for checking brand recall.
+
+## A process question must return a current instruction
+
+Backus describes BEES as a digital platform for customer orders. Its 2024 annual report says more than half of customers already managed orders autonomously. That can reduce routine work at a small shop, but it does not answer an industrial-process question by itself. [autonomous ordering through BEES](https://www.backus.pe/sites/g/files/seuoyk181/files/2025-03/Memoria%20Anual%202024_0.pdf#page=19)
+
+Backus’ entrepreneur page presents BEES as a B2B platform with more than 320,000 registered users and a digital buying experience. Registration does not mean active use or completed orders. [BEES registrations among shopkeepers](https://www.backus.pe/emprendedores)
+
+The 2025 annual report describes a Corona Cero activation with fruit sellers in Lima that included solar-powered coolers and digital payment tools. It is a specific point-of-sale example, not evidence that every shop received the same equipment. [solar-powered coolers in the Corona Cero activation](https://www.backus.pe/sites/g/files/seuoyk181/files/2026-08/Memoria%20anual%20-%20Backus%202025.pdf#page=30)
+
+The 2024 report records a BEES campaign with visits to 2,400 sales points and a separate promotion around price and display. That documents a bounded sales activity, not a sustained change in sell-through. [visits and mechanics of the BEES campaign](https://www.backus.pe/sites/g/files/seuoyk181/files/2025-03/Memoria%20Anual%202024_0.pdf#page=19)
+
+The 2024 report also describes a campaign with Yape and BEES. It documents a promotion and payment interaction, but a promotional result does not prove a lasting increase in sales. [digital campaign mechanics with Yape](https://www.backus.pe/sites/g/files/seuoyk181/files/2025-08/Memoria%20Anual%202024_1.pdf#page=8)
+
+Backus reports five beer plants and more than 180,000 points of sale across Peru. That footprint gives context to support demand, but it does not replace controlled documents for questions about safety or equipment condition. [plants and distribution reach](https://www.backus.pe/nosotros)
+
+For a process assistant, measure time to find the approved instruction, whether the employee followed the current revision and when a supervisor had to step in. If every answer still needs specialist verification, that review belongs in the pilot cost. [corporate governance and responsibilities](https://www.backus.pe/gobierno-corporativo)
 
 ## What deserves funding after the campaign
 

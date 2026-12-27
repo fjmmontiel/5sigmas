@@ -4,7 +4,7 @@ seo_title: FEMSA · ¿Quién pagó la botella que cambió de manos?
 description: Cómo funciona la tienda Grab & Go que OXXO abrió en Monterrey y por qué el inventario puede cuadrar aunque el recibo llegue al cliente equivocado.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -74,6 +74,11 @@ Para averiguar cuánto cuesta equipar un establecimiento existente buscaría dos
 ## La cola empieza antes de entrar
 
 OXXO detalló los pasos de la primera visita. El comprador debía descargar la aplicación, registrarse, añadir una tarjeta de crédito o débito y escanear al entrar el código QR generado por la aplicación. En visitas posteriores bastaba con escanear el código. A la salida recibiría el comprobante del cobro automático. [Instrucciones publicadas por OXXO](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-abre-la-primera-tienda-grab-go-con-un-sistema-totalmente-digital-y-sin-fricciones/).
+
+<figure>
+  <img src="/assets/images/femsa/contexto.jpg" width="1280" height="855" loading="lazy" decoding="async" alt="Entrada iluminada de una tienda OXXO por la noche">
+  <figcaption>Entrada de una tienda OXXO convencional, fotografiada en mayo de 2025. En una tienda con cobro automático, la puerta también marca el instante en que hay que cerrar la cesta y saber qué cliente se lleva cada artículo.<br><small><a href="https://commons.wikimedia.org/wiki/File:Entrada_de_un_oxxo2.jpg">Fosfatow</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/femsa/visita.html", anim_shell="on") }}
 
@@ -168,6 +173,20 @@ Un equipo de apoyo puede intervenir cuando dos personas intercambian artículos 
 Con 740 casos quedan 6.300 pesos. Si interrumpir a clientes sin error cuesta en promedio nueve pesos de asistencia, setecientas intervenciones innecesarias consumen todo el margen. La frecuencia con que se pide ayuda importa tanto como los errores que se corrigen.
 
 A los dos compradores les pediría que consultasen tanto el recibo de la aplicación como el movimiento final de la tarjeta. Una corrección que aparece al instante en el teléfono puede tardar en verse en el saldo disponible. Mediría por separado el tiempo que controla la tienda y el de la entidad que procesa el pago. Para el cliente la espera acaba cuando puede volver a disponer del dinero.
+
+## El acceso se cuenta por zona antes de atribuir la espera
+
+El informe operativo de 2025 sitúa a OXXO en más de 25.587 tiendas globales y reporta 1,3 millones de usuarios activos mensuales en Juntos+. La escala hace que accesos y recorridos varíen entre locales; una medición en una entrada no representa a toda la cadena. [tiendas OXXO y usuarios de Juntos+ en 2025](https://www.annualreport.femsa.com/operating-performance.html)
+
+La carta anual describe un modelo que combina plataformas digitales con ejecución física y soluciones de pago. Para analizar esperas, hay que distinguir una compra rápida de una operación que requiere efectivo, ayuda o atención en caja. [modelo comercial físico y digital de FEMSA](https://www.annualreport.femsa.com/letter.html)
+
+En su comunicado de marzo de 2026, FEMSA informa que OXXO México priorizó surtido y promociones ante una caída del tráfico en tiendas comparables, y reporta un NPS de 87,8 frente a 84,9 en 2024. Esa métrica mide recomendación del cliente, no tiempo de espera en la entrada. [decisiones de surtido y NPS de OXXO](https://www.femsa.com/es/sala-de-prensa/comunicado/femsa-presenta-su-informe-anual-integrado-2025-y-reafirma-su-enfoque-en-rentabilidad-disciplina-y-crecimiento-sostenible/)
+
+Retiro al Instante permite que una persona presente un código QR en caja y reciba efectivo sin cuenta bancaria, tarjeta ni aplicación. Es un flujo distinto de la compra habitual; por eso conviene registrar el servicio solicitado y dónde se forma la espera. [retiro en caja mediante referencia y QR](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-pay-lanza-retiro-al-instante-una-solucion-que-impulsa-a-los-negocios-a-llegar-mas-lejos/)
+
+El acuerdo con Banorte añade depósitos y pagos de tarjeta en efectivo en más de 24.000 tiendas OXXO. La variedad de operaciones puede explicar esperas aunque la zona de entrada esté despejada, así que el conteo debe separar tipo de servicio y resultado. [depósitos y pagos Banorte en tiendas OXXO](https://www.femsa.com/es/sala-de-prensa/comunicado/banorte-integra-a-oxxo-como-corresponsal-bancario-para-ofrecer-servicios-de-depositos-y-pagos-de-tarjeta-de-credito-en-efectivo/)
+
+El servicio de Mercado Pago permite retiros en más de 23.000 tiendas y requiere tarjeta física y NIP, con un máximo de 3.000 pesos por transacción según el comunicado. Ese paso puede tomar más tiempo que una compra simple y debe etiquetarse por separado al comparar filas. [retiros Mercado Pago con tarjeta y NIP](https://www.femsa.com/es/sala-de-prensa/comunicado/oxxo-y-mercado-pago-ofrecen-retiros-de-efectivo-en-mas-de-23000-tiendas-en-mexico/)
 
 ## La revisión de ambos recibos
 

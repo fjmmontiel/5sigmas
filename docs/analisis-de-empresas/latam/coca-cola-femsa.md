@@ -4,7 +4,7 @@ seo_title: Coca-Cola FEMSA · ¿Vendió más o vendió antes?
 description: Coca-Cola FEMSA usa simulaciones con IA en Brasil, México y Colombia. ¿Cuánto volumen adicional queda una vez que termina la promoción?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -72,6 +72,11 @@ En el cuarto trimestre de 2025 entraron otros 9.464 millones, más de un tercio 
 ## El recorrido de una recomendación hasta el estante
 
 La [página 32 del informe integrado de 2025](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_esp/2026/2025-KOF-II-ESP.pdf#page=32) da una pista sobre quién recibe la información. Al completar el despliegue de Juntos+ Advisor en México y Brasil, Coca-Cola FEMSA comunicó que había alcanzado al 72 % de su fuerza de ventas total. El vendedor puede usar la herramienta para decidir qué clientes visitar primero y qué productos revisar cuando está frente al estante.
+
+<figure>
+  <img src="/assets/images/coca-cola-femsa/contexto.jpg" width="1280" height="1707" loading="lazy" decoding="async" alt="Estante de bebidas en una tienda minorista de Alemania">
+  <figcaption>Fotografía de contexto. Estante de bebidas en una tienda minorista de Alemania. Una recomendación de reposición solo se vuelve venta si el producto llega al estante y el cliente lo compra.<br><small><a href="https://commons.wikimedia.org/wiki/File:Soda%20bottle%20shelf.jpg">Anselm Schüler</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 La empresa describe una combinación de datos de transacciones y comportamiento de clientes, aprendizaje automático e IA generativa. El resultado que le interesa al comercial es una lista manejable de prioridades. Si una tienda vendía dos cajas por semana y lleva quince días sin hacer un pedido, conviene saberlo antes de entrar. La explicación puede estar en un cambio de proveedor, unas obras en la acera o una caja que sigue en el almacén. La conversación con el tendero permite distinguir situaciones que en el historial de pedidos se parecen mucho.
 
@@ -176,6 +181,16 @@ La cuenta se hace desde la embotelladora. Descontaría el apoyo al comercio, el 
 Si entran 15.000 cajas adicionales y en la semana posterior faltan 4.000 frente al control, quedan 11.000. El saldo es una pérdida de 4.000 pesos. Cerrar el informe el domingo anterior habría mostrado una ganancia de 12.000.
 
 A cuatro pesos de contribución, el coste fijo requiere doce mil cajas. De las quince mil iniciales se pueden perder tres mil en los pedidos siguientes antes de consumir todo el beneficio. El umbral es más fácil de seguir para el equipo comercial si se expresa como la parte del primer aumento que hay que conservar. En este caso son cuatro de cada cinco cajas.
+
+## La sugerencia de estante se mide contra la visita siguiente
+
+La página del Informe Integrado 2025 de Coca-Cola FEMSA indica que el documento reúne resultados financieros y de negocio, ambiente, impacto social y gobernanza. Esa amplitud da contexto a la distribución, pero una sugerencia para una tienda debe validarse con ventas, día de entrega y espacio real en estante o refrigerador. [alcance del Informe Integrado 2025](https://coca-colafemsa.com/en/sustainability/integrated-report.html)
+
+El portal de inversionistas organiza los resultados trimestrales de 2025 por periodo y tipo de documento. Los indicadores agregados no demuestran que un comercio haya recibido la cantidad correcta de cajas; el piloto debe contrastar sugerencia, factura, existencias sobrantes y visita siguiente. [resultados trimestrales publicados por periodo](https://investors.coca-colafemsa.com/en/financial-information/quarterly-reports/)
+
+La divulgación financiera de sostenibilidad de 2025 describe riesgos y posibles efectos relacionados con clima y agua. Esos temas pueden afectar la continuidad de producción y distribución, aunque el documento no mide la precisión de una recomendación de reposición para una tienda concreta. [riesgos climáticos y de agua en la divulgación de 2025](https://investors.coca-colafemsa.com/assets/files/reportes_resultados_en/2026/2025-KOF-IFRS.pdf#page=9)
+
+Mediría disponibilidad en estante, ventas perdidas, devoluciones, kilómetros de ruta y días de inventario en tiendas comparables. Si aumentan las cajas entregadas pero también el sobrante, el sistema traslada el riesgo al minorista. La alternativa es un umbral de reposición sencillo basado en ventas recientes y plazo de entrega.
 
 ## El incentivo del equipo comercial
 

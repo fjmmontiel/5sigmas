@@ -4,7 +4,7 @@ seo_title: Arca Continental · What can a cooler camera see?
 description: Arca Continental invested in Sensify. When does a gap in a shop cooler justify changing a sales route, and what happens to other shops?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -82,6 +82,11 @@ The camera tests that promise. If the rep receives thirty images at the start of
 
 The Cooler Eye camera monitors the inside and outside of the cooler. According to [Arca Continental](https://www.arcacontal.com/en/noticia/financial/arca-continental-invests-startup-enhance-traditional-channel-ai-cooling-equipment), Sensify’s computer vision models analyse product placement and availability. The announcement describes a partnership to bring the technology into sales operations. It leaves open how many shops have been equipped and how much revenue the project has generated.
 
+<figure>
+  <img src="/assets/images/arca-continental/contexto.jpg" width="1280" height="1707" loading="lazy" decoding="async" alt="Soft drinks arranged on a hypermarket display">
+  <figcaption>Context photograph. Soft drinks arranged on a hypermarket display. Gaps on the shelf help determine what to replenish on the next visit.<br><small><a href="https://commons.wikimedia.org/wiki/File:Soft%20Drinks%20on%20Display.jpg">Nandukrishna_t_ajith</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
+
 Suppose moving one visit forward sells 18 extra bottles at shop A. Shop B sees the sales rep later and loses twelve sales. By the end of the day the team is six bottles ahead across the route. Taking credit for all 18 would triple the effect.
 
 {{ include_html("snippets/analisis-de-empresas/latam/arca-continental/ruta.html", anim_shell="on") }}
@@ -155,6 +160,24 @@ At each store I would record consent, current assortment and planogram, photo ti
 Each shop would agree which alerts arrive, who confirms replenishment and which images the distributor retains. I would measure managers responding over several weeks. A perfect photo stops helping the route when the manager stops checking the phone.
 
 I would examine exterior images separately. Counting bottles requires a view of the shelf. Studying what happens in front of the door can bring passers-by into view. I would ask for a demonstration with the exterior function off and another delivering only the count needed. The vendor would have to explain the additional decision each view makes possible.
+
+## A suggested refill needs a sale and shelf-space check
+
+Arca Continental presents TUALI as a digital platform for traditional-channel customers in Mexico and South America. At a small shop, a suggested order helps only when it reflects recent sales, inventory and the delivery day. [TUALI tools for traditional-channel customers](https://www.arcacontal.com/en/customers)
+
+The October 2024 announcement describes predictive ordering, personalized promotions and financial services in TUALI. It also reports US$2.4 billion in digital sales in 2023, equal to 60% of traditional-channel volume. These are company-level figures, not proof that one suggestion prevented an out-of-stock item. [TUALI functions and reported digital sales](https://www.arcacontal.com/en/node/912)
+
+Arca Continental says its Digital Nest brings together about 200 specialists in technology, data and commercial strategy and works with data from more than one million customers. Team size explains who develops the tool; quality should be measured by accurate orders and products sold on each visit. [Digital Nest and customer data](https://www.arcacontal.com/en/careers/digital-nest)
+
+The value proposition describes digitization and loyalty among one million customers as goals of its digital agenda. A useful alternative is to compare similar shops with and without suggested orders, measuring shelf availability and leftover stock after delivery. [digitalization and loyalty goals](https://www.arcacontal.com/en/investors/our-value-proposition)
+
+The decision is whether the recommendation improves availability without creating excess stock. A short trial should pair each suggestion with the next visit, returned product and shelf check, while leaving the shopkeeper able to correct local demand changes.
+
+A sound comparison starts with one delivery cycle and a defined set of shops. Preserve the suggested order, the shopkeeper’s edits, the invoice, products unavailable on arrival and stock remaining at the next visit. That sequence can show whether a recommendation improved availability or simply increased the number of cases delivered. The sales-volume figure in the company announcement cannot answer that store-level question.
+
+Match shops by delivery frequency, product mix and recent sales, then compare suggestions with the ordering process already in use. Record local events, promotion periods and equipment outages because they can change demand without a stable historical pattern. When the shopkeeper overrides a suggestion, retain the reason and the resulting sale or leftover stock. Frequent corrections may indicate missing context rather than resistance to digital ordering.
+
+The relevant decision is whether to use the suggestion for a particular category and delivery route, and what confidence or exception should trigger a manual review. A threshold based on recent sales is a credible alternative when data are sparse. TUALI’s reach and Digital Nest’s staffing describe the platform and team behind it, but neither proves that a specific recommendation improves the shelf. Only matched orders and the next visit can establish that.
 
 ## Space reserved for another brand
 

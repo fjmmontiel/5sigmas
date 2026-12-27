@@ -4,7 +4,7 @@ seo_title: Arca Continental · ¿Qué ve la cámara en la nevera?
 description: Arca Continental invirtió en Sensify. ¿Cuándo compensa cambiar la ruta comercial tras ver un hueco en la nevera de una tienda?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -99,6 +99,11 @@ La cámara pone a prueba esa promesa. Si el vendedor recibe treinta imágenes al
 
 La cámara Cooler Eye observa el interior y el exterior del equipo de refrigeración. Según [Arca Continental](https://www.arcacontal.com/en/noticia/financial/arca-continental-invests-startup-enhance-traditional-channel-ai-cooling-equipment), los modelos de visión artificial de Sensify analizan la colocación y disponibilidad del producto. El anuncio describe una colaboración para integrar esa tecnología en el trabajo comercial. Quedan por conocer el número de tiendas equipadas y las ventas atribuibles al proyecto.
 
+<figure>
+  <img src="/assets/images/arca-continental/contexto.jpg" width="1280" height="1707" loading="lazy" decoding="async" alt="Bebidas organizadas en un expositor de hipermercado">
+  <figcaption>Fotografía de contexto. Bebidas organizadas en un expositor de hipermercado. Los huecos en la estantería sirven para decidir qué reponer en la siguiente visita.<br><small><a href="https://commons.wikimedia.org/wiki/File:Soft%20Drinks%20on%20Display.jpg">Nandukrishna_t_ajith</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
+
 Imaginemos que adelantar una visita permite vender 18 botellas más en la tienda A. La tienda B recibe al comercial más tarde y pierde doce ventas. Al final del día el equipo ha ganado seis botellas en el conjunto de la ruta. Si se atribuyera las 18, triplicaría el efecto.
 
 {{ include_html("snippets/analisis-de-empresas/latam/arca-continental/ruta.html", anim_shell="on") }}
@@ -172,6 +177,22 @@ En cada tienda registraría consentimiento, surtido y planograma vigente, hora d
 Cada establecimiento acordaría qué avisos recibe, quién confirma la reposición y qué imágenes necesita conservar el distribuidor. Para evaluar adopción contaría encargados que respondieron durante varias semanas. Una foto impecable deja de ser útil para la ruta si el encargado dejó de mirar el teléfono.
 
 Revisaría por separado las imágenes del exterior. Para contar botellas basta con ver el estante. Estudiar qué ocurre delante de la puerta puede poner a personas que pasan por la tienda dentro del campo de visión. Pediría una demostración con la función exterior desactivada y otra que entregue únicamente el recuento necesario. El proveedor tendría que explicar qué decisión adicional se puede tomar con cada una de las vistas.
+
+## La reposición sugerida necesita una venta y un hueco de estante
+
+Arca Continental presenta TUALI como una plataforma digital para clientes del canal tradicional en México y Sudamérica. En un comercio pequeño, una sugerencia de pedido solo ayuda si refleja ventas recientes, inventario disponible y el día de entrega. [herramientas TUALI para clientes del canal tradicional](https://www.arcacontal.com/en/customers)
+
+El anuncio de octubre de 2024 describe pedidos predictivos, promociones personalizadas y servicios financieros en TUALI. También reporta que en 2023 las ventas digitales sumaron US$2.400 millones y representaron 60% del volumen del canal tradicional. Son cifras corporativas, no prueba de que una sugerencia individual evitara una rotura de stock. [ventas digitales y funciones de TUALI](https://www.arcacontal.com/en/node/912)
+
+Arca Continental dice que su Digital Nest reúne cerca de 200 especialistas en tecnología, datos y estrategia comercial y que trabaja con información de más de un millón de clientes. El tamaño del equipo explica quién desarrolla la solución, pero la calidad debe medirse por pedido correcto y producto vendido en cada visita. [equipo Digital Nest y datos del canal](https://www.arcacontal.com/en/careers/digital-nest)
+
+La propuesta de valor describe la digitalización y la lealtad de un millón de clientes como objetivos de su agenda digital. Para evaluar una recomendación, la alternativa es comparar tiendas similares con y sin pedido sugerido, midiendo disponibilidad en estante y sobrante después de la entrega. [objetivos de digitalización y lealtad](https://www.arcacontal.com/en/investors/our-value-proposition)
+
+Un pedido más grande puede parecer un éxito hasta que vuelve el repartidor. En la siguiente visita se ve cuántas cajas siguen en el comercio, qué productos faltaron y si hubo devoluciones. Para juzgar la recomendación de TUALI conviene seguir ese ciclo completo, desde la propuesta en pantalla hasta la siguiente reposición.
+
+El registro empezaría con las existencias, la cantidad sugerida y el pedido que aceptó el comerciante. Después habría que añadir las unidades entregadas y las ventas del periodo. Si el tendero reduce el pedido porque se ha averiado el refrigerador, conservar el motivo ayuda a distinguir una mala estimación de demanda de un problema de capacidad física. Una promoción o una fiesta local también pueden explicar un pico de ventas.
+
+La prueba compararía comercios con surtido, frecuencia de reparto y ventas recientes similares. En rutas con pocos datos, un umbral de reposición basado en ventas recientes serviría de referencia. Interesa saber cuándo conviene aceptar la sugerencia y qué excepciones merecen una llamada del vendedor. La adopción de TUALI y el tamaño de Digital Nest indican los recursos disponibles para hacerlo. Para saber si mejora la disponibilidad en el estante hacen falta las ventas, las roturas de existencias y el inventario que quedó sin vender.
 
 ## El hueco reservado a otra marca
 

@@ -4,7 +4,7 @@ seo_title: Ecopetrol · Por qué la cuenta de la IA da un 7 %
 description: Ecopetrol atribuye 3,5 millones de dólares a la IA en 2025. Una bomba de crudo explica por qué calcula el retorno a cinco años.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ La primera pista está en la [tabla 7.115 del informe integrado](https://files.e
 ## Una bomba y dos formas de medirla
 
 Ecopetrol incluye la optimización del bombeo y el mantenimiento predictivo entre sus usos de la IA. En 2025 generó más de 35 iniciativas y creó ocho equipos de analítica en sus líneas de negocio. El [balance de los proyectos](https://files.ecopetrol.com.co/web/esp/aga2026/informe-integrado-gestion-informe-anual-gc.pdf#page=319) informa del impacto agregado. Para entender cómo se obtendría en planta, sigamos una bomba hipotética.
+
+<figure>
+  <img src="/assets/images/ecopetrol/contexto.jpg" width="1280" height="981" loading="lazy" decoding="async" alt="Estación de bombeo de un oleoducto en el noreste de Colorado">
+  <figcaption>Fotografía de contexto. Estación de bombeo de un oleoducto en el noreste de Colorado. El equipo permite seguir energía y caudal para calcular el coste de transporte.<br><small><a href="https://commons.wikimedia.org/wiki/File:Oil%20pipeline%20pumping%20station,%20northeast%20Colorado.jpg">Greg Goebel from Loveland CO, USA</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 Si ayer consumió 1.000 kWh para mover 10.000 barriles y hoy necesita 900 para mover la misma cantidad, el consumo por barril ha bajado un 10 %. Si hoy solo ha movido 9.000 barriles, cada barril sigue costando la misma energía. Antes de atribuir el cambio al algoritmo habría que comprobar también la presión y las propiedades del crudo.
 
@@ -176,6 +181,18 @@ Con 40 GJ, la mejora resulta pequeña y podría quedar consumida por coste de se
 El control adecuado compara el mismo equipo y régimen, incluye energía de entrada y salida, caudal, presión, horas, paradas y clima cuando afecte. Se revisan duplicidades con otras iniciativas y se valida el factor de emisiones usado. El comunicado corporativo da un total de Cenit, no auditoría de cada intervención ni un reparto por mantenimiento predictivo.
 
 Extender analítica se justifica si la energía normalizada y el costo caen de forma repetible frente a control comparable, sin bajar servicio ni seguridad. Si el ahorro se explica por menor producción, no es eficiencia. Finanzas y operaciones aprueban con evidencia de contador, baseline y orden cerrada. La cifra publicada puede contextualizar escala, no probar retorno de un sistema específico.
+
+## La mezcla de Cenit se valida por lote, planta y hora
+
+En 2024, un programa de formación en inteligencia artificial aplicada a Oil & Gas reunió a 200 trabajadores de distintas especialidades. Ecopetrol afirma que una herramienta del equipo de Medición, Calidad y Balance redujo en 17% el uso de diluyente en un campo. Es un resultado operacional concreto, aunque la empresa no identifica aquí el campo ni atribuye el ahorro a una intervención específica de turno. [formación técnica y reducción del uso de diluyente](https://www.ecopetrol.com.co/wps/wcm/connect/5c11d386-8780-4472-9efd-7d6c600810a9/Capitulo%2BESG%2B2024%2BCircular%2B031%2BESP.pdf?CVID=plNPMui&MOD=AJPERES#page=207)
+
+La política de adopción de IA incluye la optimización industrial y la confiabilidad de activos entre sus usos. Para una decisión sobre mezcla, el sistema tendría que exponer el dato de entrada, la unidad afectada y el cambio recomendado, y dejar constancia de quién autorizó la ejecución. [usos operativos definidos por Ecopetrol](https://www.ecopetrol.com.co/wps/portal/Home/sostecnibilidad/innovacionytecnologia/estrategia-ge-digital/adopcion-inteligencia-artificial/%21ut/p/z1/lZLLcoJAEEW_xe1sppk3S54G5CEYVNikqIQYEqOWUn5_COVCMRLt3VTdM919b-MCL3GxKY_1qmzq7aZct--8EC-x8aQ0xSCOxVwH4TvhPCNES2yCF50gIsLSPKZNwaY6JI5rEVcqAhOCi3MePFdCkhrcCWdAQLA-r55Np-V9nQahDdOQ3cfDRRlgpsSkAOO41__W_HCjDLiPHxjwMV5NwYUkInMzmxgeCx_lrwXF8HoLXHSSoQR7ApHZrcBRSRoE2hj4STCUwX9T9Fr8cQWXPqjMYq1NqbL81JfpRFwJrn0cuiR7LHHeOilvJskBz37_ODTlvom2bxXOBetW3-2rY1AfGpwDkhJpjCICGiJCIEoBMVCISUCc6ojrFJ1R1kf1-oXz93J9qPDuO-tqCbVXe598d4z4yhiNfgDMMWrO/)
+
+En su presentación de riesgos emergentes de abril de 2025, Ecopetrol advierte que la adopción de IA puede avanzar más rápido que su gobernanza. Entre las medidas enumera gobierno de datos, ciberseguridad, evaluación antes del despliegue y revisión humana. Esas salvaguardas deben formar parte del caso operativo, no quedar fuera del registro de una recomendación. [riesgos de gobernanza y controles para la IA](https://www.ecopetrol.com.co/wps/wcm/connect/68f7b66b-6277-4370-a804-ba3c518788fa/29042025%2BPresentaci%C3%B3n%2BRiesgos%2BEmergentes%2Bversi%C3%B3n%2BWeb%2B-%2BIngl%C3%A9s.pdf?CVID=pq7p7t4&MOD=AJPERES#page=7)
+
+El informe periódico del segundo trimestre de 2024 sirve como referencia fechada para revisar la información operacional y financiera que se reportaba en ese periodo. No demuestra el desempeño posterior del planificador ni permite asignar un ahorro a Cenit. [informe periódico del segundo trimestre de 2024](https://www.ecopetrol.com.co/wps/wcm/connect/e974b7b7-b1b2-4d81-b76c-edfb5b154935/Informe%2BPeri%C3%B3dico%2BTrimestral%2B2T24%2BCircular%2B012%2BVF%2B%281%29.pdf?CVID=p7CrPIS&MOD=AJPERES#page=6)
+
+La versión inglesa de la política corporativa también exige explicar cuándo se usa IA, para qué y con qué datos, además de evaluar trazabilidad y responsabilidad de proveedores. La comparación útil sería entre la mezcla prevista y la ejecutada, con volumen, calidad, hora de transferencia y restricción siguiente; si el cuello de botella pasa a almacenamiento, no hubo mejora neta. [transparencia, revisión y trazabilidad de IA](https://www.ecopetrol.com.co/wps/portal/Home/tesg/innovation-and-technology/digital-technology/artificial-intelligence-policy/!ut/p/z1/pZJLU8IwFIV_C9tscvNOl30RW1tKwQrtxuloxSoCAx1-v0VdYJEK411kJpnz3Xvn5OACz3GxKvf1omzq7aZctve8kA-JfaOJ5pAYZXkgnfZM4hDApnj2KRhR6ZKAkzF4zILUH7p0qDSFW4qLYx6CoYJ0Ygs_ngIFybu8vnP8lg8tFsUejGN-GQ8_ygZnQh0GYJLO_HP7w5my4TK-Z8HreMONBgmRHAeukX4m_sdzci1_Iij67Znh4lPSl4COQGZeK_B1OokiYkB8C_r-8K8tOiN-SVHHh1ObewUHHztJtDIK6b2XCl-HYEKB89ZJdTYJAvD00GPXlNtmtH6qcK6JOrxsttU-qncNzgEphQhniAJBVErEGCAOEnGpkGAaCQuQ5Bwp0kolRUcd3Jfq8Q3nz-VyV-HNe_ZVc6iDOngVm_1ILAaDDzoXuTY%21/)
 
 ## Cinco años de equipos distintos
 
