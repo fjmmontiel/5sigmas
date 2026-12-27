@@ -2,7 +2,7 @@
 title: 'Repsol y la IA: de prever la demanda a decidir un pedido'
 description: Cómo Repsol lleva previsión y optimización al pedido de tienda y qué evidencia hay de la intervención humana y del impacto económico.
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Repsol y la IA: de prever la demanda a decidir un pedido"
 video_date: 2026-12-21
@@ -160,6 +160,14 @@ El coste incluiría captura, procesamiento, revisión y corrección, además de 
 El margen económico debe valorar los cambios físicos con precios comparables. Si durante el ensayo sube el diferencial del diésel, un mismo rendimiento puede producir un margen mayor. Una comparación con precios constantes ayudaría a separar el cambio de mezcla y rendimiento del movimiento de mercado. La cuenta comercial real seguiría necesitando los precios efectivamente obtenidos.
 
 Incluiría coste de cómputo, integración, mantenimiento y supervisión. Si una recomendación exige más trabajo del panelista o una parada adicional, ese coste formaría parte del resultado. Para extender la solución a otra refinería habría que comprobar qué restricciones y datos pueden reutilizarse. El potencial anunciado en 2018 quedaría debilitado si las mejoras desaparecieran al controlar precios y disponibilidad o si el coste completo absorbiera el beneficio.
+
+## ¿Qué parte del retorno se puede atribuir a un pedido?
+
+La cifra más tentadora para justificar el pedido sugerido procede de otra época y de un perímetro mucho mayor. En junio de 2021, al anunciar [la comercialización de su plataforma ARiA](https://www.repsol.com/content/dam/repsol-corporate/en_gb/sala-de-prensa/documentos-sala-de-prensa/2021/pr29062021-repsol-to-commercialize-aria.pdf#page=2), Repsol atribuyó a su programa digital retornos de hasta 300 millones de euros hasta 2020. De ese total vinculó 150 millones a datos, analítica e inteligencia artificial. Es una parte del total, y sumarla otra vez llevaría la cuenta a 450 millones.
+
+Incluso los 150 millones agrupan usos con economías distintas. En una estación, el gerente puede observar el pedido, la entrega, lo que sobra al cerrar y el margen perdido cuando falta producto. En una planta, un [gemelo digital del equipo](https://www.repsol.com/es/energia-avanzar/innovacion/gemelos-digitales-aplicacion-industria/index.cshtml) permite ensayar qué ocurriría si cambia la configuración. Si el operador aprovecha una parada prevista para sustituir una pieza, atribuir al modelo todas las horas de esa parada inflaría el ahorro. La comparación útil es con el trabajo que el equipo ya tenía programado.
+
+El responsable de tienda tiene una ventaja para comprobar el resultado. Puede comparar dos semanas con una demanda parecida y reconstruir qué habría pasado con el pedido habitual. También debe registrar cuándo se agotó el producto. Si la última unidad se vendió al mediodía, las ventas de la tarde dejan de revelar cuántas personas querían comprar. Una recomendación demasiado corta puede parecer perfecta precisamente porque la tienda dejó de observar lo que faltaba.
 
 ## Qué observar en 2027–2028
 

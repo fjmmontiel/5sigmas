@@ -2,7 +2,7 @@
 title: "Naturgy and the AI that guides inspections"
 description: "How UFD uses network measurements to guide inspections and what evidence can establish their economic impact."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Naturgy and the AI that guides inspections"
 video_date: 2026-12-21
@@ -122,6 +122,18 @@ Electricity Spain recorded EBITDA of €733 million in the period against €565
 The growth investment table assigns €85 million to Electricity Spain against €92 million in the comparable period. This figure excludes other investment categories. In April 2026 UFD announced at least €1,218 million through 2029 to reinforce and digitalise the Spanish network. The plan covers various activities and depends on the regulatory framework. Combining it with nine-month capex would compare a multi-year commitment with expenditure of a different scope. [9M26 report, investments][cnmv] · [Naturgy, UFD 2026–2029 plan][plan]
 
 The 2025–2027 plan had envisaged €6,400 million of group investment, of which €3,300 million was for distribution networks. It is an earlier forecast with a different scope from the Spanish UFD plan. No publication breaks down licences, capture, human review and model maintenance. Valuing each project requires its own account, distinguishing initial investment from recurring expenditure. [Naturgy, 2024 report, investment plan, p. 131][plan24]
+
+## A call, a field inspection and a combined-cycle plant
+
+UFD’s fraud case should be read as one part of Naturgy’s digital operations, not as sufficient evidence that every form of automation already saves money. In its 2025 responsibility statement, the Networks section describes a generative-AI contact platform for electricity and gas distribution. Its aims include moving from reactive to proactive service, automating call-quality audits and automating inbound contacts. A later paragraph calls AI assistance for combined-cycle control-room operators a project. The [2025 corporate statement](https://stproportalcorporativo.blob.core.windows.net/uploads/2026/02/ANEXO-IPP-Naturgy-INDI-y-CONSO-2025.pdf#page=142) therefore distinguishes an implemented capability from work still under development.
+
+That distinction helps set priorities. For fraud, the central measure should be confirmed detection through inspection, including false positives and visit costs. In customer service, the relevant outcomes include first-contact resolution, waiting time, repeat contacts and escalation to a person. In generation, an assisted checklist matters only if it improves safety, consistency or response time during frequent plant starts. These denominators cannot be combined.
+
+The alternative to automating every step is to keep human intervention where uncertainty or operational risk is high and use assistance for repetitive work. The next decision should require a baseline by process, period and population, plus clear rules for overriding recommendations. The document shows several applications at different stages, but it does not quantify a combined return or prove that AI in service, fraud and generation shares the same results. Keeping cases separate avoids assigning a pilot the benefits of a platform that is already operating.
+
+Each case should record the system version, the responsible team and manual exceptions. Without that trace, an observed improvement may come from process or staffing changes rather than the model. The same care applies to language bias and calls that require personalised explanation.
+
+A stable reference cohort and a record of excluded calls are also needed so that a changing case mix does not look like an improvement.
 
 ## The test that would decide an expansion
 

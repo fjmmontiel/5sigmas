@@ -4,7 +4,7 @@ description: "How British Airways uses onward itineraries to allocate stands and
 lang: en
 seo_title: "IAG: who decides where the aircraft parks when a connection is at risk?"
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 video_date: 2026-12-21
 ---
 
@@ -126,6 +126,18 @@ To separate the two effects we would keep the original booking and the actual ar
 The chart allocates a hypothetical integration and running cost across ten thousand travellers. The €200 saving per connection already deducts extra costs of handling that journey. If delays transferred to other flights cost a further €400 in total, the threshold rises from ten connections to twelve. If savings fall to €100 a traveller and that €400 remains, it takes twenty-four. The answer depends on who benefits and who absorbs the wait.
 
 In the accounts we would look for payments to hotels and suppliers, transport, baggage expenses and incremental rebooking costs. An empty seat on a BA flight and a ticket bought from another airline can solve the same problem at very different prices. We would also exclude the original fare from automatic savings. The passenger has already paid it. To value future loyalty we would need to observe repeat purchases and compare them with those of similar travellers.
+
+## The twenty minutes that change a Heathrow connection
+
+Connection analysis cannot treat every minute saved as a minute of reusable capacity. At Heathrow, British Airways operates from Terminals 3 and 5, and passengers must be at the gate at least 20 minutes before departure. Minimum connection times depend on the itinerary and airport. The [British Airways connections guide](https://www.britishairways.com/content/information/airport-information/flight-connections) shows why a decision to hold or protect a connection is constrained by terminal transfers, security, baggage and boarding closure.
+
+An evaluation of a prediction tool should start with the population of itineraries that could connect, not only travellers who arrived late. For each case, record the expected arrival time, assigned gate, transfer time, boarding, bag and alternative flight. Results should distinguish connections saved, passengers held who still missed the flight and customers harmed by an unnecessary delay. Counting only protected connections hides the cost of delaying the aircraft and the effect on passengers already on board.
+
+The alternative is to apply published connection thresholds and escalate exceptions to a coordinating team that knows the inbound flight status, occupancy and next departure. A model adds value if it predicts more accurately which connections remain feasible and what delay is proportionate using data available before doors close. BA’s public guidance gives practical constraints, not a measurement of IAG performance or proof that a particular prediction avoids costs. Value should be measured per passenger and operation, including baggage and compensation, not only the punctuality of the held flight.
+
+The decision time must also be recorded. A correct recommendation that arrives after the gate closes cannot save the connection, even if the forecast classified the risk correctly.
+
+Opportunity cost includes other passengers relying on the same aircraft and belongs in the same accounting.
 
 ## What would change our assessment?
 

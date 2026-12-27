@@ -2,7 +2,7 @@
 title: 'CaixaBank: from connected branches to assisted contracting'
 description: How CaixaBank brings AI into product selection and contracting, and what its workflows and data can establish.
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "CaixaBank: from connected branches to assisted contracting"
 video_date: 2026-12-21
@@ -130,6 +130,16 @@ The decision begins when someone has already started an application and does not
 The first service measure would be the share of eligible applications referred to a person, using all applications that opened the assisted flow as the denominator. That figure helps estimate potential workload, but does not measure success on its own. A referral may be the right response, while no referral could conceal a poorly handled question. The bank would also need to track time to a useful answer, repeat contacts, corrected terms, abandonment, formalisation and complaints. It should compare cases with the usual workflow during the same period, separated by product, channel and type of difficulty. Agent and specialist time belong in the cost.
 
 The chart shows how referral workload would change if a hypothetical share of cases still needed human help after assistance. It does not measure CaixaBank’s operation or recommend reducing referrals at any cost. If handoffs fell while errors, complaints or repeat contacts rose, the apparent relief would shift cost to the customer. If simple questions were resolved correctly and specialists received complete files for complex cases, the service could use human time better. A decision to expand should rely on correct resolution per application started, verified quality and full cost, with contracting measured separately from simulation.
+
+## Two sales gains with different evidence
+
+A customer compares two products in [CaixaBank’s ChatGPT app](https://www.caixabank.com/en/headlines/news/caixabank-app-chatgpt-conversational-banking) and buys one the following day in the bank’s own app. Which channel gets credit? The bank describes the first app as a place to look up and compare products. If both teams claim the outcome of the conversation they handled, one contract becomes two sales.
+
+Footnotes 4 and 5 on [page 22 of the bank’s results for the first nine months of 2026](https://www.caixabank.com/deployedfiles/caixabank_com/Estaticos/PDFs/Accionistasinversores/Informacion_economico_financiera/Fixed_Income_presentation.pdf#page=22) describe two different tests. In the third quarter, the bank split sales leads equally between its previous model and the new one. It reported an improvement of roughly 10% in conversion. Both groups experienced the same sales season. A reader still needs to know whether the split balanced the mix of products and customers’ likelihood of buying.
+
+The roughly 55% rise in chat sales comes from comparing the third quarter, after the agent went live, with the first quarter, before deployment. A campaign that brought more customers into chat could increase sales even if the chance of a purchase per visit stayed flat. The figure also tells us nothing about the effect of the ChatGPT app.
+
+To decide whether to expand the service, I would count each contract once, from the first enquiry to completion or cancellation. Compare customers with access to the agent against customers receiving the usual service during the same campaign. If chat takes sales from branches and staff spend the same number of hours on each file, the bank has shifted activity between channels. If repeat enquiries and staff hours per active contract both fall, the branch manager has capacity to put to use.
 
 ## What to watch next
 

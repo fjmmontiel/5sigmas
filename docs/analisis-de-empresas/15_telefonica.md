@@ -2,7 +2,7 @@
 title: "Telefónica: acelerar el diseño de red deja abierta la fecha de activación"
 description: "Fractal acelera la preparación de proyectos de red en Vivo. Qué miden sus cifras y cómo comprobar el efecto en el coste y la activación."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Telefónica: acelerar el diseño de red deja abierta la fecha de activación"
 video_date: 2026-12-21
@@ -171,6 +171,14 @@ Sumaría horas de ingeniería y revisión, fibra, obra civil, equipos y retrabaj
 Si el coste imputable de la herramienta bajara a 30.000 €, el total asistido sería 885.000 € y el coste por nodo unos 9.833 €. La conclusión dependería de que el volumen, la calidad y la capacidad fueran equivalentes. Si algunos nodos se activaran antes, estimaría por separado el margen incremental durante el adelanto. Si la obra retrasara ambos grupos por igual, no asignaría ingresos adelantados al diseño.
 
 La hipótesis favorable perdería apoyo si el coste por nodo no baja, la diversidad resulta peor o las correcciones consumen las horas liberadas. También podría aparecer un resultado intermedio. El diseño se entrega antes y el equipo procesa más solicitudes, aunque el plazo de alta permanezca igual. Esa capacidad adicional puede tener valor si existe cartera de proyectos y se evita contratar recursos adicionales.
+
+## ¿Cuándo puede la red actuar sin pedir permiso?
+
+Las cifras de Telefónica permiten hablar de avance de cartera, pero no deben mezclarse como si midieran la misma fecha o el mismo nivel de autonomía. La compañía comunicó 12 casos de uso de nivel 4 al cierre de 2025 y más tarde describió más de 500 casos de IA en producción, 15 de ellos en nivel 4. La [visión sobre redes autónomas](https://www.telefonica.com/es/sala-comunicacion/blog/redes-autonomas-inteligencia-artificial-telefonica/) refleja un estado posterior; el [balance de nivel 4 al cierre de 2025](https://www.telefonica.com/es/sala-comunicacion/prensa/telefonica-acelera-transformacion-hacia-redes-autonomas-alcanza-12-casos-nivel-4/) explica que la evaluación se reparte por dominios y procesos de red.
+
+Para una operación concreta, autonomía significa algo distinto en planificación, pruebas, despliegue y reparación. La comparación útil debe registrar qué decisión se automatiza, qué permisos conserva el equipo y cuántas veces una acción requiere intervención o reversión. Un caso que repara de forma autónoma una incidencia acotada no demuestra autonomía de toda la red ni mejora de experiencia para todos los clientes. Tampoco basta la etiqueta de nivel si el servicio degrada o si el cambio desplaza riesgo a otra capa.
+
+La alternativa es automatización con aprobación humana para cambios de alto impacto, y reglas deterministas para tareas repetibles. La decisión de escalar debería apoyarse en incidentes evitados, tiempo medio de recuperación, cambios revertidos y calidad percibida, separados por dominio y mercado. Telefónica publica una trayectoria y un método de clasificación, pero las cifras de casos no publican esos resultados por cada uso. Su crecimiento acredita más capacidad operativa en marcha; todavía no permite atribuir un retorno homogéneo a cada caso de IA.
 
 ## Qué observar en 2027–2028
 

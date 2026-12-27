@@ -2,7 +2,7 @@
 title: 'CaixaBank: de la oficina conectada a la contratación asistida'
 description: Cómo CaixaBank lleva la IA a la elección y contratación de productos y qué límites marcan sus flujos y sus datos.
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "CaixaBank: de la oficina conectada a la contratación asistida"
 video_date: 2026-12-21
@@ -150,6 +150,16 @@ La decisión empieza cuando una persona ya inició la solicitud y no entiende un
 La primera medida de servicio sería la proporción de solicitudes elegibles que se derivan a una persona, con denominador de todas las solicitudes que abrieron el flujo asistido. Esa cifra permite estimar carga potencial, pero no califica por sí sola el éxito: una derivación puede ser la respuesta correcta y una ausencia de derivación puede esconder una consulta mal resuelta. Habría que seguir también el tiempo hasta respuesta útil, contactos repetidos, correcciones de condiciones, abandono, formalización y reclamaciones. Los casos se compararían con el flujo habitual durante el mismo periodo, separados por producto, canal y tipo de dificultad. El tiempo del agente y del especialista debe entrar en el coste.
 
 El gráfico ilustra cómo cambiaría la carga de derivaciones si una proporción hipotética de casos necesitara atención humana después de recibir apoyo. No mide la operación de CaixaBank y no recomienda reducir derivaciones a cualquier precio. Si bajaran las transferencias y subieran errores, quejas o contactos repetidos, la aparente descarga sería un coste trasladado al cliente. Si las consultas simples se resolvieran correctamente y los especialistas recibieran expedientes completos para los casos complejos, el servicio podría usar mejor el tiempo humano. La decisión de expandirlo debería apoyarse en resolución correcta por solicitud iniciada, calidad comprobada y coste completo, con la contratación medida aparte de la simulación.
+
+## Dos mejoras comerciales con pruebas distintas
+
+Una persona compara dos productos en la [aplicación de CaixaBank para ChatGPT](https://www.caixabank.com/en/headlines/news/caixabank-app-chatgpt-conversational-banking) y al día siguiente contrata uno desde la aplicación del banco. ¿A qué canal se le apunta la venta? El banco describe la primera aplicación como vía para consultar y comparar. Si cada equipo reclama el resultado de la conversación que atendió, habrá dos éxitos comerciales para un solo contrato.
+
+Las notas 4 y 5 de la [página 22 de la presentación de los nueve primeros meses de 2026](https://www.caixabank.com/deployedfiles/caixabank_com/Estaticos/PDFs/Accionistasinversores/Informacion_economico_financiera/Fixed_Income_presentation.pdf#page=22) permiten distinguir dos pruebas. En el tercer trimestre se repartieron los contactos comerciales a partes iguales entre el modelo anterior y el nuevo. La conversión mejoró alrededor de un 10 % según el banco. Al trabajar en el mismo trimestre, ambos grupos soportan la misma temporada comercial. Queda por saber si el reparto también equilibró los productos y la propensión de cada cliente a comprar.
+
+El aumento cercano al 55 % en ventas por chat procede de comparar el tercer trimestre, con el agente desplegado, con el primero, antes del despliegue. Una campaña que llevara más clientes al chat podría elevar las ventas incluso si la probabilidad de contratar por visita siguiera igual. Y la cifra tampoco mide el efecto de la aplicación para ChatGPT.
+
+Para decidir si ampliar el servicio, seguiría cada contrato una sola vez, desde la primera consulta hasta el cierre o la cancelación. Compararía clientes con acceso al agente y clientes con la atención habitual durante la misma campaña. Si el canal gana ventas a costa de la oficina y el banco dedica las mismas horas a cada expediente, el resultado es un cambio de canal. Si disminuyen las segundas consultas y las horas por contrato vigente, ya hay una diferencia de capacidad que el responsable de la oficina puede utilizar.
 
 ## Qué observar después
 

@@ -2,7 +2,7 @@
 title: 'Endesa y la IA: de la anomalía al diagnóstico de mantenimiento'
 description: "Qué aportan los estudios de Endesa y Comillas al mantenimiento y cómo medir su valor sin confundirlo con la inversión en redes."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Endesa y la IA: de la anomalía al diagnóstico de mantenimiento"
 video_date: 2026-12-21
@@ -132,6 +132,16 @@ La comparación tendría que separar el efecto de nuevas mediciones, cambios de 
 La hipótesis económica perdería fuerza si las revisiones adicionales consumieran más recursos de los que permiten ahorrar o si las decisiones relevantes ya se tomaran a tiempo con el método habitual. Ganaría respaldo si el modelo produjera hallazgos adicionales oportunos, verificables y suficientes para cubrir integración, soporte y trabajo humano. Una muestra pequeña podría dejar la conclusión abierta incluso con resultados favorables.
 
 La documentación de Endesa permite reconocer una trayectoria de investigación, una plataforma de gestión y casos retrospectivos con resultados concretos. También permite observar inversión y retribución en el negocio de redes. Queda por medir el vínculo entre avisos, decisiones y costes para una flota definida. Esa sería la evidencia necesaria para pasar de una promesa de mantenimiento mejor informado a una estimación económica atribuible.
+
+## La avería que la cuadrilla ya iba a encontrar
+
+El caso de PASTORA debe evaluarse frente al trabajo real de inspección y mantenimiento de la red, no frente a una operación sin controles. Endesa informa de una infraestructura de más de 320.000 kilómetros de líneas que atiende a 12,8 millones de clientes. Su respuesta ya combina inspecciones, mantenimiento preventivo, automatización de media tensión, telecontrol y refuerzo de elementos críticos, según la [descripción oficial del plan de red](https://www.endesa.com/es/prensa/sala-de-prensa/noticias/eficiencia-energetica/medioambiente/105-millones-euros-control-forestal-mantenimiento-inspeccion-red-verano). Ese contexto importa porque una alerta algorítmica solo añade valor si cambia a tiempo una decisión que el procedimiento habitual habría tomado más tarde o habría omitido.
+
+La comparación podría seguir tramos y activos con riesgo parecido. Para cada aviso habría que registrar inspección confirmatoria, defecto encontrado, intervención necesaria, tiempo hasta actuar y duración o alcance de una interrupción evitada. También deben contarse las alertas sin defecto y los fallos que el modelo no señaló. Si se comparan solo los aciertos publicados, el denominador queda sesgado y el coste de las visitas adicionales desaparece.
+
+La alternativa de una regla basada en vegetación, clima o historial puede ser suficiente cuando la señal es clara y barata de aplicar. PASTORA tendría una ventaja si prioriza mejor cientos de miles de kilómetros y aumenta hallazgos útiles por hora de brigada, manteniendo seguridad y cobertura. Los 105 millones de euros anunciados para control forestal, mantenimiento e inspección muestran la escala de la operación, pero no son presupuesto atribuible al modelo ni retorno de IA. Hasta medir el efecto incremental sobre la práctica vigente, el proyecto respalda digitalización de red y no demuestra por sí solo mantenimiento predictivo rentable.
+
+La comparación también debe distinguir avería evitada de trabajo adelantado. Si el activo iba a revisarse esa semana, una alerta anterior puede mejorar coordinación sin evitar un fallo. El ahorro solo aparece cuando el cambio frente al plan habitual reduce una consecuencia o un coste neto.
 
 ## Qué aviso de PASTORA merece una orden de trabajo
 

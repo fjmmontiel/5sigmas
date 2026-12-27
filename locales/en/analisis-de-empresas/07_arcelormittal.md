@@ -2,7 +2,7 @@
 title: 'ArcelorMittal: measuring steel in time for plant decisions'
 description: Billet traceability and geometry in Gijón, and the economics of extending industrial optimisation.
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "ArcelorMittal: measuring steel in time for plant decisions"
 video_date: 2026-12-21
@@ -138,6 +138,14 @@ The figure is a hypothetical calculation for every thousand billets. Across all 
 An evaluation should include false positives and deviations the system missed. A false alert can trigger duplicate measurements or disrupt production sequencing. A missed deviation can let material advance with a condition that later requires sorting or rework. The denominator must include all eligible billets, not only those that generated alerts. A primary metric could be tonnes of rework per thousand billets, compared across equivalent shifts or lines with and without the new signal.
 
 The thesis would strengthen if intervention repeatedly reduced rework per thousand pieces without increasing total cost or shifting it downstream. It would weaken if alerted pieces would have been corrected by ordinary inspection anyway, or if improvement depended on an exceptional campaign. The identifier makes that chain traceable. The company announcement does not yet provide the series needed to calculate it.
+
+## From a cut mark to a rejected coil
+
+ATRACKSYST identifies pieces through marks left by oxygen cutting, but the next industrial value step is connecting identity, condition and production decisions. ArcelorMittal describes a collaboration with AWS to bring sensors, computer vision and machine learning to the point of production across operations in 14 countries. The [AWS industrial automation announcement](https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-strategic-collaboration-with-aws-to-drive-industrial-automation-and-lower-carbon-construction-globally) presents a portfolio of capabilities, not a result already achieved at every plant. That distinction matters when comparing it with the Gijón traceability system.
+
+There is evidence for two related mechanisms. ArcelorMittal says its global R&D team includes around 100 AI specialists and that its Sentinel platform predicts machinery failures with a stated 100% accuracy. The [innovation and AI cases page](https://corporate.arcelormittal.com/innovation) also describes algorithms used to optimise production lines. These are corporate claims about specific capabilities, but the page does not publish Sentinel’s evaluation population, period or false-alarm rate. That gap prevents translating the promotional figure into verified plant availability or savings.
+
+At Resende, Standard Coil provides a more concrete measurement. After inspecting more than 43,000 coils, the company attributes 89% accuracy, a 99.70% quality index, 30% less rework and 70% fewer stock breaks to the system. The [AI coil inspection case](https://brasil.arcelormittal.com/sala-imprensa/noticias/brasil/arcelormittal-usa-inteligencia-artificial-para-aprimorar-inspecao-de-qualidade-de-bobinas-de-aco-na-unidade-de-resende-rj) is an operational reference, although it concerns another site and product. For Gijón, the decisive test would link each identification to a correction, rework event or released piece and compare it with the earlier control process. More sensors or more models do not by themselves guarantee fewer defects, and Resende’s figures should not be transferred as if they were ATRACKSYST results.
 
 ## What observation would change the conclusion
 

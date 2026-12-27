@@ -4,7 +4,7 @@ description: "How the model selects transfers for review and what the two public
 lang: en
 seo_title: "Banco Sabadell and the AI that helps decide which transfers to review"
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 video_date: 2026-12-21
 video_takeaways:
   - "Risk scores help prioritise transfers for review."
@@ -129,6 +129,16 @@ The final label should come from an independent review and remain open long enou
 The denominator would be every transfer eligible for the comparison during the period, not just those selected by the model. The bank and fraud team would compare the model and rules on the same population, including overlapping alerts and transactions neither flagged. Alongside cases per thousand, they would report net amounts prevented and delay minutes for legitimate payments. The case rate cannot replace the financial measure because a small fraud and a large one have different consequences.
 
 The model would gain support if it adds fraud stopped in time without disproportionate delays to legitimate payments and if net outcomes improve after review costs and recoveries. The thesis would weaken if the rules already find the same cases or if more holds shift harm to customers without reducing losses. The published 55 cases provide a starting point for investigation, not the incremental comparison needed to settle the decision.
+
+## An authorised purchase can still look suspicious
+
+Fraud detection and agentic payments should be evaluated as separate controls. The first tries to identify suspicious transactions in a payment population and decide what to review. The second tests whether an agent can initiate and execute a purchase within authorised limits. In October 2026, Sabadell reported a real transaction using tokenisation, passkeys and biometric authentication. The [Sabadell agentic payment test](https://comunicacion.grupbancsabadell.com/sala-de-prensa/banco-sabadell-completa-su-primer-pago-real-con-agent-pay-de-mastercard/) provides evidence about authorisation and secure execution, not about how many fraud cases a model detects or how many legitimate payments it blocks.
+
+To decide whether to expand detection, the bank needs to compare the model and rules over the same transactions. The denominator should include transactions with no alert, overlapping signals, confirmed fraud, false positives and losses eventually recovered. Alongside cases per thousand payments, the bank should track net loss avoided, delay to legitimate customers and review minutes. A system can increase detections and still worsen outcomes if it routes too many harmless payments for review or acts after money has left.
+
+The alternative to replacing rules is to retain deterministic controls for known patterns and use the model to prioritise new combinations, with explanations and human review for high-impact decisions. The payment announcement shows an architecture with limits and authentication that can inform the separation of identity, authorisation and detection. It does not prove that these safeguards are connected to the detector described in the article. Expansion needs cohort-level outcomes and a record of harm prevented and friction added, not an extrapolation between two distinct AI capabilities.
+
+The published agentic-payment test offers a useful design cue: customers set limits in advance and the transaction uses tokenisation, passkeys and biometric authentication. In fraud controls, each layer should leave an auditable record of which signal triggered review, who authorised release and whether the decision was later corrected. That makes it possible to distinguish a legitimate authenticated transaction from one the model misclassified. A new channel can also change the transaction mix and require recalibration. A successful secure-purchase pilot shows that a transaction could be completed under that design. It does not estimate how the system would behave across thousands of adverse cases.
 
 ## Three decisions for the next review
 

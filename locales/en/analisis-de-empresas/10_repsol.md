@@ -2,7 +2,7 @@
 title: 'Repsol and AI: from demand forecasting to an order decision'
 description: How Repsol applies forecasting and optimisation to shop orders, and what the evidence says about human intervention and economic impact.
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Repsol and AI: from demand forecasting to an order decision"
 video_date: 2026-12-21
@@ -140,6 +140,14 @@ Cost would include capture, processing, review and correction, as well as invent
 The economic margin should value physical changes at comparable prices. If the diesel spread rises during the trial, the same yield can produce a higher margin. A constant-price comparison would help separate changes in mix and yield from market movements. The actual commercial account would still require realised prices.
 
 I would include computing, integration, maintenance and supervision costs. If a recommendation requires more operator work or an additional shutdown, that cost belongs in the result. Extending the solution to another refinery would require checking which constraints and data can be reused. The potential announced in 2018 would lose support if improvements disappeared after controlling for prices and availability or if complete cost absorbed the benefit.
+
+## How much of the return can one order explain?
+
+The most tempting figure to use in a business case for suggested orders covers a much wider operation and an earlier period. In June 2021, when it announced [plans to market its ARiA platform](https://www.repsol.com/content/dam/repsol-corporate/en_gb/sala-de-prensa/documentos-sala-de-prensa/2021/pr29062021-repsol-to-commercialize-aria.pdf#page=2), Repsol reported returns of up to €300 million from its digital programme through 2020. It linked €150 million of that total to data, analytics and artificial intelligence. Adding the two amounts would count the second one twice and produce a misleading €450 million.
+
+Even the €150 million covers businesses that save money in different ways. A station manager can follow the order, delivery, leftovers at closing time and lost margin when stock runs out. At a plant, a [digital twin of a machine](https://www.repsol.com/es/energia-avanzar/innovacion/gemelos-digitales-aplicacion-industria/index.cshtml) lets an operator test a change in configuration. If the crew replaces a part during a planned shutdown, crediting the model with every hour of that shutdown would inflate the saving. The relevant comparison is with the work the crew had already scheduled.
+
+A store manager has an advantage when testing the recommendation. Two weeks with similar demand can help reconstruct what the usual order would have delivered. The manager also needs the time at which stock ran out. If the last unit sold at noon, afternoon sales can no longer reveal how many people wanted to buy one. An order that was too small can look perfect precisely because the store stopped observing the shortfall.
 
 ## What to watch in 2027–2028
 
