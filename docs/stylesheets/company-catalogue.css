@@ -535,6 +535,26 @@
 .company-catalogue #impact-method { border-bottom: 1px solid var(--s5-line); }
 #impact-method p, #impact-method ol { margin: .5rem 1rem 1rem; line-height: 1.6; }
 .company-catalogue .impact + .company-markets { margin: 1rem 0; }
+/* Like the company reports, keep the privacy choices in flow above the charts. */
+@media (max-width: 880px), (pointer: coarse) and (max-height: 500px) {
+  body:has(.company-catalogue):has(> #s5-measurement-privacy:not([hidden])) > .md-container {
+    order: 1;
+  }
+  body:has(.company-catalogue) > #s5-measurement-privacy {
+    position: static;
+    z-index: auto;
+    width: calc(100% - 2rem);
+    max-height: none;
+    margin: .75rem auto 0;
+    border-color: var(--s5-line);
+    box-shadow: none;
+
+    & button {
+      padding-inline: .15rem;
+      scroll-margin-top: 70vh;
+    }
+  }
+}
 @media (max-width: 880px) {
   .impact-stage { grid-template-columns: minmax(0, 1fr); }
   .impact-lead { border-left: none; border-top: 1px solid var(--s5-line); }
