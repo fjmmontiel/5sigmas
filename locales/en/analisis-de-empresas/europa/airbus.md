@@ -5,7 +5,7 @@ description: Maintenance · From alert to workshop · Inspection · Recording da
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -150,6 +150,20 @@ If savings come from freed time, how they are captured must also be clear. Hours
 At a station, fewer reinspections can result from clearer records or a change in the review criterion. The first path can be measured by the time a reviewer takes to retrieve evidence. The second requires checking that the authorised criterion remains the same. Separating the causes helps determine whether better documentation is sufficient or whether there is a case for expanding the model.
 
 The economics can also be shown across utilisation scenarios. If a tool requires initial spending spread across few aircraft, unit cost can be high. At higher volume, fixed cost is distributed more widely, provided integration and maintenance do not grow at the same rate. A station-level analysis should distinguish shared spending from local cost and state the expected aircraft count. A delay in the production programme can change the decision.
+
+## From flight signals to maintenance action
+
+Airbus predictive maintenance turns telemetry and technical records into work priorities for airlines. In April 2026 JetBlue agreed to extend Skywise Fleet Performance+ to its A320 and A220 fleets. Airbus describes real-time monitoring, faster troubleshooting and reliability assessments to shape maintenance schedules. The mechanism aims to reduce disruption and improve availability, but the announcement documents the contract and its scope, not a later JetBlue outcome. [JetBlue agreement and service scope](https://mediaassets.airbus.com/pm_38_898_898161-6dg7yc6svv.pdf?fileName=enjetblue-signs-for-skywise-fleet-performance-solution.pdf#page=1)
+
+Airbus also reorganised ownership of its digital services. In April 2026 it announced a Skywise subsidiary combining Skywise and Navblue to support flight, technical and ground operations for Airbus and non-Airbus fleets. The entity starts with more than 12,000 connected aircraft and around 750 employees. The decision concentrates capabilities for digital support throughout a fleet’s lifecycle. It is an announced operating structure, not proof that every operator will realise equivalent savings. [Launch of the Skywise subsidiary](https://mediaassets.airbus.com/pm_38_890_890922-txdkoiuhbu.pdf#page=1)
+
+IndiGo shows the data layer beneath those applications. The airline, a Skywise user since 2020, signed for Skywise Core X3 in October 2026 to unify operational data and enable machine-learning models, applications and automated pipelines. Airbus presents the foundation as purpose-built for flight and maintenance contexts and says it avoids some customisation required by generic platforms. The potential advantage is faster deployment. The limitation is that the announcement does not measure integration savings. [IndiGo Core X3 agreement](https://mediaassets.airbus.com/pm_38_941_941571-35beiacvtt.pdf?fileName=pr-skywise-indigo-skywise-core.pdf#page=1)
+
+Philippine Airlines selected S.FP+ for predictive maintenance and health monitoring across its Airbus fleet, including A321, A330 and A350 aircraft. The solution anticipates wear or failure and prioritises technical issues by operational and economic impact. That prioritisation helps teams decide what to investigate first and which parts to prepare instead of treating every alert as equal. The source describes the contracted scope and solution design, not an observed reduction in PAL cancellations or costs. [Philippine Airlines selection](https://www.aircraft.airbus.com/en/newsroom/press-releases/2024-11-philippine-airlines-selects-airbus-for-predictive-maintenance)
+
+Visual inspection offers a physical precedent for turning data into an intervention. In 2018 Airbus presented an automated drone to inspect the upper fuselage inside a hangar. Its camera follows a predefined route, and software compares images with the aircraft’s digital model to locate damage and generate a report. Airbus described a three-hour inspection, including 30 minutes of image capture, versus a conventional process that could take up to a day. This is a historical launch announcement, not proof of universal deployment across current plants. [The indoor drone inspection system](https://www.airbus.com/sites/g/files/jlcbta136/files/47486f8e9506f5037381e4de90ade1ae_E-Airbus-launches-advanced-indoor-inspection-drone.pdf#page=1) shows how damage recording can be digitised.
+
+When structural damage appears in service, eTech 3DRepair provides a different workflow from component forecasting. Airbus’s tablet tool lets pilots and mechanics locate damage, view aircraft history, and record and track the case across participants. The registration-specific damage twin maintains traceability over the aircraft’s life and can help during lease transfers. This reduces the need to reconstruct history from scattered documents, although the source does not quantify repair-time savings or replace human engineering approval. [3DRepair workflow](https://www.aircraft.airbus.com/en/newsroom/web-story/2021-02-airbus-offers-more-flexibility-in-the-use-of-etech-3drepair-digital)
 
 ## What would need to change to support the thesis
 

@@ -4,7 +4,7 @@ seo_title: Richemont · Identificar un reloj y preparar una cita en tienda
 description: La tienda en las cuentas del grupo · Cartier · Encontrar el modelo a partir de una foto
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: richemont-video.mp4
@@ -190,6 +190,22 @@ La mezcla de productos puede cambiar el margen. Una compra de mayor precio puede
 Una prueba con resultados favorables necesita una comprobación de estabilidad. Si cuatro compras adicionales determinan el saldo, una sola devolución puede modificar la conclusión. El análisis puede presentar el margen después de devoluciones y mostrar escenarios para distintas mezclas de producto. La decisión puede aplazarse hasta completar una ventana suficiente cuando las compras tardan en materializarse.
 
 La atribución entre canales merece atención. Una cita puede preceder a una compra en línea que habría ocurrido sin la invitación. También puede sustituir una visita espontánea a otra boutique del grupo. Si la evaluación sigue únicamente ventas de la tienda invitante, puede contar como ganancia una transferencia interna. Un seguimiento agregado de los canales pertinentes ayuda a estimar el efecto neto para la Maison y para el grupo.
+
+## La operación detrás del servicio de lujo
+
+Richemont organiza su actividad alrededor de Maisons con identidad propia, pero necesita operaciones compartidas para que el producto correcto llegue a cada canal. En su página corporativa, el grupo describe la experiencia digital como un servicio omnicanal adaptado y sitúa la disponibilidad del producto en el centro de operaciones. Esa tensión define el trabajo práctico: armonizar datos y logística donde aporta continuidad, sin borrar diferencias de marca que sostienen diseño, artesanía y relación con el cliente. [Prioridades digitales y operativas del grupo](https://www.richemont.com/)
+
+Cartier Operations ofrece un caso específico de esa capa compartida. Una vacante de analista describe un equipo de 200 personas que planifica distribución de joyería, relojes, accesorios y repuestos. El rol conecta necesidades de negocio con paneles Looker, Python, aplicaciones, IA y datos de SAP en BigQuery. La decisión central consiste en mejorar visibilidad de demanda y flujo sin entregar la lógica operativa a una caja negra. Como es una descripción de puesto, demuestra el alcance del mandato, no un resultado ya alcanzado. [Funciones analíticas de Cartier Operations](https://careers.richemont.com/en/jobs/jr136530/supply-chain-analyst/)
+
+En Norteamérica, otra descripción de puesto para Cartier detalla el equilibrio entre disponibilidad y productividad del inventario. Incluye previsiones para lanzamientos, asignaciones iniciales, despliegue de surtido a boutiques y reequilibrio de existencias entre tiendas. El contrafactual es visible: maximizar unidades en cada punto puede inmovilizar producto, mientras recortar inventario sin atender la representatividad deja clientes sin la pieza que buscan. La tarea descrita combina análisis y coordinación con boutiques, equipos globales, merchandising y logística. [Planificación de relojería y joyería en Norteamérica](https://careers.richemont.com/en/jobs/jr133949/avp-watches-jewelry-supply-chain-planning/)
+
+El contacto después de la compra requiere una arquitectura distinta de la planificación de existencias. Richemont busca definir productos y herramientas digitales para sus centros de relaciones con clientes, donde sus agentes atienden consultas y transacciones principalmente por teléfono. La descripción incluye Salesforce Service Cloud, telefonía integrada, indicadores de desempeño, retroalimentación de usuarios y controles de privacidad. En vez de asumir que una interacción digital basta, el flujo mantiene agentes como responsables de resolver casos y medir si las herramientas mejoran el recorrido del cliente. [Diseño de herramientas para centros de atención](https://careers.richemont.com/en/jobs/jr128112/product-manager-customer-relations-centers-crcs/)
+
+En Shanghái, una vacante de Product Owner plantea integrar IA en el clienteling de WeChat y en productos digitales de retail. Sus responsabilidades incluyen elegir escenarios útiles, reducir trabajo manual de empleados de tienda, diseñar interacción personalizada y fijar métricas para calidad de salida, pruebas A/B y mejoras posteriores. Esa combinación propone una alternativa a la recomendación automática sin revisión: medir la utilidad en el flujo real del vendedor y mantener ciclos de control. La publicación presenta una agenda de producto, no métricas de implantación ni resultados comerciales. [Agenda de producto para WeChat y retail](https://careers.richemont.com/en/jobs/jr136733/product-owner/)
+
+La complejidad humana detrás de estas herramientas también tiene escala. Richemont declara más de 40.000 empleados en 40 países, con 133 nacionalidades y una media de 16 horas de formación por persona. Las cifras ayudan a entender por qué una solución de datos no se despliega solo instalando software. Los equipos necesitan vocabulario común, capacidad para operar herramientas y espacio para adaptar el servicio a cada Maison. El dato de formación es un promedio del grupo y no demuestra por sí solo cuántas horas se destinan a tecnología. [Escala y formación del personal](https://www.richemont.com/talent/)
+
+La confianza también forma parte de la operación. Richemont lanzó Enquirus en 2023 como un espacio digital para registrar, buscar y compartir de manera segura información sobre relojes y joyas robados. Participan fabricantes, autoridades, aseguradoras, el mercado de segunda mano y clientes, y la plataforma declara proteger la identidad de quienes aportan información. El mecanismo amplía la cooperación más allá de una sola Maison, aunque su fuente no cuantifica recuperaciones ni reducción del crimen. Es un ejemplo de infraestructura compartida con valor potencial para autenticidad y circulación de segunda mano. [Plataforma Enquirus y sus participantes](https://www.richemont.com/about-us/history/)
 
 ## Qué observar hasta 2028
 

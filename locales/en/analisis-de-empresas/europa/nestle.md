@@ -5,7 +5,7 @@ description: "How Nestlé uses AI to prepare financial reports and digital twins
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -142,6 +142,22 @@ A test with ambiguous results can be expanded to other closes before committing 
 In both examples, unit cost depends on the volume actually using the system. A master with few adaptations spreads its fixed cost across fewer assets. A finance team with infrequent closes spreads integration and support across fewer cycles. Forecast volume should be checked against actual volume. Expansion can reduce average cost while requiring more local review capacity.
 
 For an expansion decision, sunk costs, avoidable expenditure and new costs should be separated. An investment already made in the master does not change when an additional campaign is accepted. An update required for that campaign does change the calculation. A decision about the multi-year program also needs to consider initial investment and future replacements. Presenting both calculations allows the campaign owner and program owner to use consistent figures.
+
+## Two different decisions behind Nestlé’s digital core
+
+An ERP upgrade can reduce friction between finance, manufacturing and sales, but data availability alone does not produce better decisions. In its 2025 Annual Review, Nestlé describes automating data cleansing, report generation and statistical forecasting so finance can spend more time interpreting results. It also reports a transition in Asia, Oceania and Africa covering 50,000 employees in 112 countries without operational interruption. [The 2025 Annual Review](https://www.nestle.com/sites/default/files/2026-02/annual-review-2025-en.pdf#page=28) reports direction and scale, not forecast accuracy against a control.
+
+The company publishes audited financial statements separately from strategic messages. That separation helps formulate a verifiable measure. If assisted forecasting reduces error, it should be checked against outcomes that were not yet available when the forecast was made, while recording changes in promotions, prices and product mix. [The 2025 consolidated financial statements](https://www.nestle.com/sites/default/files/2026-02/financial-statements-2025-en.pdf#page=107) establish the accounting and audit framework. They do not show what share of a future movement the model anticipated.
+
+Nestlé’s Annual Report page explains that the package includes an annual review, financial statements, governance reporting and a non-financial statement. Each document answers a different question for a global AI programme. Financial results describe the group, while adoption, privacy and control require operational evidence. [Nestlé’s Annual Report portal](https://www.nestle.com/investors/annual-report) brings these pieces together and helps distinguish performance figures from transformation statements.
+
+SAP describes the S/4HANA upgrade as a foundation for automation and AI embedded in core processes. Its announcement identifies Nestlé’s unified system since 2000, its move to cloud in 2022 and the new upgrade. This explains how a copilot could sit within a workflow and use connected processes. It also points to a relevant alternative. Searching rules and reports on the existing ERP could solve part of the problem with less change. [SAP’s announcement of Nestlé’s upgrade](https://news.sap.com/2025/10/nestle-sweetens-digital-future-sap-s4hana-cloud-private-edition/) presents the vendor’s view and should be checked against Nestlé’s operating results.
+
+Microsoft describes a digital-content supply chain using 3D twins on Omniverse through Azure for Nestlé’s studios. The source places the baseline at 4,000 product masters and an ambition to reach 10,000 within two years, with 45 studios worldwide. For a decision to create a new image, the master can avoid repeated shoots while geometry, labels and language remain valid. [Microsoft’s explanation of digital twins for content](https://www.microsoft.com/en-us/microsoft-cloud/blog/retail-and-consumer-goods/2025/07/15/the-next-wave-of-ai-for-content-creation-includes-digital-twins/) gives that mechanism, though it does not report cost per approved asset.
+
+NVIDIA places the workflow in a broader trend toward personalised content generation for brands. Its 3D advertising case explains that product models and automation can accelerate variants for e-commerce and digital media. That is a design reference, not proof of Nestlé-specific savings. A useful comparison must count initial capture, packaging changes, rendering, approval and local adaptations. [The 3D content-generation advertising case](https://blogs.nvidia.com/blog/personalized-advertising-ai-3d-content-generation/) presents the vendor’s technology and cannot replace a Nestlé cost calculation.
+
+The same digital expansion makes employee and consumer data handling more important. Nestlé says its practices include privacy impact assessments and incident response with root-cause analysis. In 2025 it recorded 17 reported breaches, seven affecting consumers. That does not show a failure of its AI products, but it does make privacy an operational condition that can be measured. [The 2025 Non-Financial Statement](https://www.nestle.com/sites/default/files/2026-02/non-financial-statement-2025.pdf#page=139) allows controls and events to be included alongside time saved and decision quality.
 
 ## What to watch through 2028
 

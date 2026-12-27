@@ -5,7 +5,7 @@ description: What the group sells and what goes through BEES · BEES Force · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -169,6 +169,16 @@ An average across plants can conceal differences in size and performance. A simp
 At a facility, intensity comparisons can give different results depending on the period selected. Start-up and shutdown consume energy even when output is low. A plant concentrating production into fewer hours can improve its ratio without changing control. Understanding the change requires presenting total energy, volume and operating hours alongside intensity. Differences in product mix can also alter refrigeration needs.
 
 The test needs a sufficiently representative baseline. A short period with exceptional weather can produce an unstable estimate. Comparisons across plants require relevant differences in capacity and age to be known. Review can include separate periods to check whether savings persist after commissioning. The cost of maintaining measurement quality and reviewing deviations belongs to the program throughout its life.
+
+## A BEES recommendation must reach the right store
+
+A suggested order creates no value if it advances cases a retailer cannot sell. AB InBev’s 2025 annual-report page brings together corporate results and access to the report, helping separate group performance from platform activity. The operational decision happens earlier, when BEES helps a retailer order products and quantities for a specific shop. [The 2025 Annual Report publication](https://www.ab-inbev.com/news-media/news-stories/ab-in-bev-2025-annual-report) fixes the reporting period, but does not by itself measure the causal effect of a recommendation.
+
+BEES is not a single ordering screen. AB InBev describes its proprietary B2B platform as digitising relationships with millions of retailers and connecting steps in the route to consumer. That reach provides context for channel recommendations and in-store sales work. The stated scale is a measure of adoption, not incremental margin. A suitable test would compare shops with similar availability, promotions and delivery conditions, then measure inventory turns and profitability after purchase. [The BEES platform and its reach](https://www.ab-inbev.com/about-us/what-we-do/innovation)
+
+The reporting calendar provides a second reference for assessing BEES. AB InBev publishes separate annual and half-year reports, which let analysts hold the period constant when comparing orders, inventory turns and retailer profitability. Timing matters because sales, product mix, promotions and delivery costs change through the year. Digital adoption alone is not the right measure. Each order’s outcome and the stock left in the shop also matter. [The annual and half-year report archive](https://www.ab-inbev.com/investors/annual-and-half-year-reports) helps align the comparison with corporate reporting.
+
+Product innovation is a separate alternative to optimising orders. AB InBev describes brewing teams combining process expertise with consumer insight to develop options with and without alcohol. That research can change a shop’s product mix before an algorithm suggests quantities. [The company’s beer innovation story](https://www.ab-inbev.com/news-media/news-stories/shaping-the-future-of-beer-through-innovation) helps distinguish product development from assortment recommendations. To measure BEES, I would compare similar retailers with the same promotion and availability, while keeping the sales representative as the final check for unusual orders.
 
 ## What to watch through 2028
 

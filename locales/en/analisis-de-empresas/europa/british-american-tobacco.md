@@ -5,7 +5,7 @@ description: What affects business results · SAP testing · Preparing the first
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -132,6 +132,20 @@ In May 2026 BAT announced a new digital and technology capabilities centre in Be
 The September 2026 Capital Markets Day presented the Horizon 2030 priorities. Group objectives help explain why BAT seeks simpler processes and shared digital capabilities. The strategy presentations leave open how many test scenarios became reusable assets or how many industrial alerts prevented an interruption. A programme can extend its coverage while the incremental return on each application remains uncertain. [BAT, Capital Markets Day, 29–30 September 2026](https://www.bat.com/investors-and-reporting/investor-presentations/capital-markets-day-2026)
 
 Expansion adds responsibilities. A central team may maintain common tools while local specialists validate business rules and the conditions of each asset. Reuse reduces costs when differences between environments are small. If each installation requires data adaptation, alert review and a new support arrangement, the cost per additional deployment may remain high. In software, an update may invalidate previously accepted scripts. In a factory, an equipment change may alter the relationship between signals and failures. The budget must include that maintenance.
+
+## Data, controls and automation at BAT
+
+Any enterprise automation should be assessed through its process and controls, not the model’s label. BAT presents a digital control tower that structures Scope 3 data for climate, deforestation and other environmental metrics. An SAP test flow should show which step is automated, which cases it covers and where human approval remains necessary. The available announcements do not quantify error rates or independent validation for each data flow, so governance remains part of both the mechanism and its limit. [BAT’s environmental data automation programme](https://www.bat.com/media/news-and-stories/_2026/march/BAT-wins-digital-transformation-award-at-verdantix-transform-summit)
+
+Governance matters because BAT runs processes subject to commercial and product controls. Its March 2026 announcement presents a Digital Sustainability Control Tower that automates Scope 3 data for climate, deforestation and other environmental reporting. The mechanism joins scattered data sources and standardises their treatment so information reaches reporting more consistently. BAT highlights accuracy and transparency, but the announcement gives no before-and-after error rate and publishes no independent validation of each data flow. [Control Tower and Scope 3 automation](https://www.bat.com/media/news-and-stories/_2026/march/BAT-wins-digital-transformation-award-at-verdantix-transform-summit)
+
+Prepared remarks for CAGNY describe another use across the insights chain. BAT says it has scaled and integrated digital insights globally and is embedding AI across that chain to accelerate decisions and improve capital efficiency. This could shorten the path from consumer signals through segmentation to portfolio decisions, although the presentation names no model, market or numerical outcome that would establish causality. Distinguishing strategic ambition from operational effect keeps a capability statement from being mistaken for proof of incremental sales. [CAGNY remarks on insights and AI](https://www.bat.com/content/dam/batcom/global/main-nav/investors-and-reporting/investor-presentations/BAT_CAGNY_2026_Prepared_Remarks.pdf#page=9)
+
+In a regulated industry, digital execution also needs age safeguards. BAT’s chair said that during 2025 the company ran age-estimation pilots in seven markets and completed more than 38,000 checks. The case connects technology with a compliance decision at the point of contact. It does not establish that every check correctly rejected an underage person, because BAT publishes no sensitivity, false-positive, false-negative or audit results. The volume therefore demonstrates the scope of the pilot, not its complete effectiveness. [Age-estimation pilots](https://www.bat.com/media/press-releases/_2026/april/agm-2026-chairs-address)
+
+The manufacturing footprint explains why standardising data and automation is difficult. BAT says that at the end of 2024 it owned 67 factories, including six producing modern oral products and vapour liquids. The mix of products, capacities and requirements makes a combination of common standards and local configuration plausible. A data tower can support environmental comparison, while manufacturing systems must still fit a particular line and product. The facility count is a company-reported snapshot, not a permanent current inventory. [Reported manufacturing footprint](https://www.bat.com/brands-and-innovation/manufacturing)
+
+BAT’s Climate Transition Plan describes the intended role of the Control Tower: collecting, managing and using sustainability information across the business. This explains how the asset complements SAP test automation. One structures environmental reporting data, while the other turns repeatable system steps into tests that a person reviews. The alternative is continued manual collection and reconciliation, with more workload and greater exposure to inconsistencies. Without published hours saved or accuracy measures, that comparison explains the intended mechanism rather than a proven benefit. [Climate plan and data platform](https://www.bat.com/content/dam/batcom/global/main-nav/investors-and-reporting/reporting/climate-transition-plan/2025_Climate_Transition_Plan.pdf#page=34)
 
 ## Two measures for a decision in 2028
 
