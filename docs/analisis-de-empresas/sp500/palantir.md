@@ -4,7 +4,7 @@ seo_title: Palantir · Cómo aplica la IA
 description: Revisar decisiones logísticas en General Mills · Clasificar registros de alimentación en Aramark
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: palantir-video.mp4
@@ -169,6 +169,18 @@ Con [AIP Evals](https://www.palantir.com/docs/foundry/aip-evals/overview) se pue
 En un ejemplo ficticio, diez cambios de ruta prometen ahorrar 60 euros cada uno. Cada rectificación cuesta 150 euros adicionales. Con cuatro rectificaciones se consume todo el ahorro antes de pagar por la plataforma. Para relacionar el caso con el [informe anual](https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf#page=6) faltaría conocer cuánto paga el cliente y si renueva.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/palantir/decision.html", anim_shell="on") }}
+
+## Palantir convierte restricciones de suministro en decisiones trazables
+
+El trabajo de General Mills sobre logística puede compararse con una aplicación más reciente de Palantir en la cadena de suministro de NVIDIA. La colaboración anunciada en septiembre de 2026 combina modelos Nemotron con Foundry y la Ontología para identificar restricciones, anticipar riesgos y evaluar alternativas de asignación. NVIDIA opera una red de millones de partes y miles de proveedores, así que el problema es conectar disponibilidad con decisiones de producción. La colaboración describe objetivos de despliegue y no publica una tasa de mejora atribuible. [El anuncio conjunto de NVIDIA y Palantir](https://nvidianews.nvidia.com/news/nvidia-and-palantir-bring-sovereign-intelligence-to-critical-supply-chains) ofrece un caso operativo diferente.
+
+La presentación trimestral de Palantir describe la escala de esa red y la función del modelo. La cadena de NVIDIA incluye millones de partes y miles de proveedores y el proyecto busca convertir experiencia operativa en decisiones repetibles dentro de la Ontología. En el caso de General Mills, la misma lógica enlaza pedidos, capacidad y coste logístico. La comparación sugiere que la plataforma ayuda a organizar restricciones; no demuestra que un sistema idéntico funcione igual en alimentos y semiconductores. [La actualización del tercer trimestre](https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf#page=5) documenta el ejemplo de NVIDIA.
+
+La Ontología representa objetos reales como plantas, líneas, productos y pedidos junto con relaciones y acciones. En una cadena de suministro, eso permite unir registros dispersos de ERP, fabricación y clientes alrededor de los conceptos que el equipo utiliza para decidir. La capa común tiene valor si conserva la procedencia y sincroniza cambios con los sistemas de registro. Si el catálogo llega tarde, la recomendación hereda el retraso. [La explicación de Ontología y decisiones](https://www.palantir.com/docs/foundry/ontology/why-ontology) aclara que el modelo conecta datos, lógica y acciones.
+
+Una sugerencia de sustitución de materiales debería probarse antes de escribir en el sistema de pedidos. Foundry permite ejecutar un test run de una acción con parámetros de ejemplo y mostrar las modificaciones que produciría, sin cambiar datos. La persona puede revisar validaciones y permisos antes de aprobar el envío. Ese paso crea una alternativa concreta al agente con escritura automática y sirve para distinguir error de razonamiento de error de autorización. [La guía de test run](https://www.palantir.com/docs/foundry/action-types/test-run) describe la simulación sin efectos en los datos.
+
+El material de Palantir sobre supply chain presenta la Ontología como un gemelo digital que permite conectar proveedores, plantas, inventario y clientes y simular escenarios sobre restricciones. Para General Mills, la decisión relevante es asignar flujo y capacidad entre ubicaciones cuando cambia una orden o un límite logístico. Una simulación facilita comparar opciones, pero depende de que costes, capacidades y plazos estén actualizados. La publicación del proveedor no sustituye una validación de resultados del cliente. [El folleto de Foundry para cadena de suministro](https://www.palantir.com/assets/xrfr7uokpv1b/5xy4MTuhPryETxVhhuCOLZ/0149197af040b1e9ed9f110b28316e82/Foundry_for_Supply_Chain_.pdf#page=3) detalla ese uso.
 
 ## Gobierno y condiciones para ampliar
 

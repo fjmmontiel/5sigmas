@@ -5,7 +5,7 @@ description: Record and substantiate expenses · Classify and route support requ
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -175,6 +175,22 @@ The choice of a reasonable reference determines the size of the improvement. Com
 The measurement can assign similar cases to different routes and review a sample without knowing which produced the answer. Material errors and acceptable corrections should be defined beforehand. If the fastest route increases errors reaching accounting, the decision must include the cost of correcting them later.
 
 The thesis would strengthen if both processes maintained quality and reduced full cost against rules-based alternatives. It would weaken if review consumed the entry time saved or complex cases accumulated more transfers. Through 2028, series by expense and request type, with operating costs and stable criteria, would be useful.
+
+## Oracle automates expense reporting while retaining exception review
+
+Oracle describes Expenses Agent as a workflow that extracts receipt details, matches them to card charges and checks policy before submitting a report. In travel expenses, that sequence shifts repeated data entry towards exception review. The system can still ask employees for missing information and escalate anomalies for audit. The manual alternative keeps direct control over each field, but spends time on routine tasks. [The 26B readiness note](https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-t73588.htm) details extraction, matching and validation.
+
+The functional documentation clarifies the operating mechanism. An employee forwards a receipt to a company email address, the agent creates or completes the expense item and checks card transactions for a match. It then applies configured rules and asks for clarification when details are missing. That can shorten a routine claim cycle, although matching alone does not determine whether an expense was necessary for work. [The Expenses Agent overview](https://docs.oracle.com/en/cloud/saas/financials/faeac/overview-of-expenses-agent.html) separates automatic capture, employee follow-up and scheduled submission.
+
+Expense policy remains an input to automation and can be queried in natural language. Oracle says administrators can upload documents so employees can ask about limits and requirements before spending. For a hotel receipt, that answer may prevent a later claim dispute; if policy is stale, the agent can consistently repeat the wrong rule. The business decision is who maintains the document and reviews changes. [The policy inquiry update](https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f43236.htm) explains this dependency.
+
+The agent also supports allocating a purchase across cost centres, projects or tasks and applying monthly or annual limits to certain expense categories. That can improve accounting codes when an employee knows which unit should bear the cost. It does not settle allocation disputes, so the company needs a record of the selection and a way to correct it. The readiness note says some functions depend on setup and release cohorts. [The allocation update](https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49363.htm) states those conditions.
+
+A boundary case arises when an employee received a cash advance before travelling. Oracle lets the agent apply a default advance and offer email choices, including rejecting it with a justification. If the employee does not respond before the auto-submission date, the report may proceed with the default; if the reply cannot be resolved, the employee returns to Oracle Expenses. [The cash advance note](https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49974.htm) also says email can apply only one advance per report.
+
+Oracle allows the agent to be enabled by business unit instead of across the whole company at once. Its guide includes a readiness check and process settings before changing the intake channel. That lets an operator measure recognised receipts, correct matches, corrections and escalations within a bounded group. Expanding without that cut would mix adoption with changes in volume and policy. [The enablement guide](https://docs.oracle.com/en/cloud/saas/financials/faeac/how-do-i-enable-expenses-agent.html) documents phased deployment for customers in production.
+
+The company lists other optional functions such as splitting an expense, processing multiple attachments and sending card notifications. This modular approach lets an organisation fit the agent to real work rather than forcing uniform automation. Each option adds rules and states that auditors need to understand. If saved time comes from a process change or fewer incomplete receipts, measures should attribute it to the right intervention. [The additional capabilities guide](https://docs.oracle.com/en/cloud/saas/financials/faeac/configure-additional-expenses-agent-capabilities.html) separates configurable features from the agent’s base workflow.
 
 ## A decision that remains open
 

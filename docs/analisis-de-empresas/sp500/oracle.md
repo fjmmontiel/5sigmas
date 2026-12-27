@@ -4,7 +4,7 @@ seo_title: Oracle · Cómo aplica la IA
 description: Registrar y justificar gastos · Clasificar y derivar solicitudes de soporte
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: oracle-video.mp4
@@ -196,6 +196,22 @@ La tesis se fortalecería si ambos procesos mantuvieran calidad y redujeran el c
 El seguimiento hasta 2028 puede organizarse alrededor de series pequeñas y estables. Para gastos, líneas aceptadas por hora y devoluciones por tipo permiten reconocer cambios de carga. Para soporte, solicitudes resueltas sin reapertura y tiempo por categoría ayudan a detectar desplazamientos de trabajo. Los responsables pueden revisar los datos cuando cambien las políticas o los productos.
 
 Una ventaja observada en una primera muestra puede reducirse al extender la función. Los equipos nuevos tienen otras necesidades y requieren formación. La ampliación debe incluir ese coste y comprobar si la mejora se mantiene después del periodo inicial. El resultado más útil es una decisión que pueda revisarse con evidencia cuando cambien las condiciones de operación.
+
+## Oracle automatiza el reporte y conserva la revisión de excepciones
+
+Oracle describe Expenses Agent como un flujo que extrae datos de recibos, los empareja con cargos de tarjeta y revisa reglas antes de enviar el reporte. En el caso de gastos de viaje, esta secuencia desplaza trabajo de captura repetida hacia una revisión de excepciones. El sistema puede seguir preguntando al empleado por información que falta y escalar anomalías para auditoría. La alternativa manual mantiene control directo de cada campo, pero consume tiempo en tareas sencillas. [La nota de la versión 26B](https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-t73588.htm) detalla extracción, cotejo y validación.
+
+La documentación funcional aclara el mecanismo operativo. El empleado reenvía un recibo por correo corporativo, el agente crea o completa la partida y consulta transacciones de tarjeta para encontrar coincidencias. Después aplica las reglas configuradas y pide aclaraciones cuando faltan detalles. Esto puede acortar el ciclo de una factura ordinaria, aunque el emparejamiento no resuelve por sí solo si un gasto fue necesario para el trabajo. [La visión general de Expenses Agent](https://docs.oracle.com/en/cloud/saas/financials/faeac/overview-of-expenses-agent.html) separa captura automática, pregunta al usuario y envío programado.
+
+La política de gastos sigue siendo una entrada de la automatización y puede consultarse en lenguaje natural. Oracle dice que administradores pueden cargar documentos para que empleados pregunten por topes y requisitos antes de gastar. Para una factura de hotel, esa respuesta puede prevenir una reclamación posterior; si la política está desactualizada, el agente puede reproducir la regla equivocada con consistencia. La decisión empresarial es quién mantiene el documento y revisa cambios. [La mejora de consultas de política](https://docs.oracle.com/en/cloud/saas/readiness/erp/26b/fins26b/26B-fin-wn-f43236.htm) explica esta dependencia.
+
+El agente también admite asignar una compra a varios centros de coste, proyectos o tareas y aplicar límites mensuales o anuales en determinados tipos de gasto. El mecanismo mejora la codificación contable cuando la persona sabe qué unidad debe asumir el coste. No elimina las disputas sobre la atribución, por lo que la empresa necesita conservar un registro de la selección y permitir su corrección. La ficha señala que algunas funciones dependen de configuración y cohortes de disponibilidad. [La actualización de asignación](https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49363.htm) presenta esas condiciones.
+
+Un caso límite aparece cuando una persona recibió un anticipo antes del viaje. Oracle permite que el agente aplique un anticipo predeterminado y dé opciones al empleado por correo, incluido rechazarlo con justificación. Si no responde antes de la fecha de envío automático, el reporte puede seguir con el valor por defecto; si una respuesta no se entiende, vuelve a Oracle Expenses. [La nota sobre anticipos](https://docs.oracle.com/en/cloud/saas/readiness/erp/26c/fins26c/26C-fin-wn-f49974.htm) indica además que el correo solo puede aplicar un anticipo por reporte.
+
+Oracle permite habilitar el agente gradualmente por unidad de negocio en vez de activarlo para toda la empresa a la vez. La guía incluye una evaluación de preparación y ajustes de proceso antes de cambiar el canal de entrada. Esa decisión permite medir recibos reconocidos, coincidencias correctas, correcciones y casos enviados a una persona en un grupo acotado. Una expansión sin ese corte mezclaría adopción con cambios en volumen y política. [La guía de habilitación](https://docs.oracle.com/en/cloud/saas/financials/faeac/how-do-i-enable-expenses-agent.html) documenta el despliegue por fases.
+
+La compañía enumera otras capacidades opcionales como dividir una partida, procesar varios adjuntos o enviar avisos de tarjeta. Esta modularidad permite ajustar el agente al trabajo real en lugar de exigir automatización uniforme. Cada opción agrega reglas y estados que el equipo de auditoría debe entender. Si el ahorro de tiempo proviene de un cambio de proceso o de menos recibos incompletos, las métricas deben atribuirlo a la intervención correcta. [La guía de capacidades adicionales](https://docs.oracle.com/en/cloud/saas/financials/faeac/configure-additional-expenses-agent-capabilities.html) distingue funciones configurables de la base del agente.
 
 ## Una decisión que sigue abierta
 

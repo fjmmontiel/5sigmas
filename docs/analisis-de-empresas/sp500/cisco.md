@@ -4,7 +4,7 @@ seo_title: Cisco · Cómo aplica la IA
 description: "Cómo usa Cisco la IA para revisar oportunidades de venta y decidir qué incidencias puede resolver el equipo y cuáles debe escalar."
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: cisco-video.mp4
@@ -167,6 +167,18 @@ En el escenario de soporte, el ahorro bruto supuesto es 6.000 USD antes de tecno
 La asignación del ensayo importa tanto como la fórmula. En ventas, un mismo vendedor aprende de la herramienta y puede aplicar ese conocimiento a revisiones de control. Una asignación por equipo puede reducir esa contaminación, aunque requiere suficientes equipos comparables. En soporte, la gravedad puede determinar qué casos deben escalarse de inmediato. El ensayo debe respetar esa regla y limitar la comparación a casos elegibles. Los resultados se interpretarían dentro de esa población.
 
 Una decisión de ampliar el despliegue necesita costes marginales además de costes medios. El coste fijo de una integración puede repartirse entre más usuarios mientras el coste de consultas aumenta con el uso. Una expansión puede ser atractiva para un equipo y perder valor en otro con pocas revisiones. Conviene calcular el umbral por grupo y observar la demanda real. El ejemplo de seis minutos cambia si varían el volumen mensual o el coste incremental.
+
+## Cisco conserva contexto y control en el flujo de soporte
+
+Cisco presenta Dialog como una capa de agentes para mantener una relación continua con el cliente cuando una conversación se reparte entre canales. En una consulta de ventas sobre una renovación, el agente podría conservar el contexto y coordinar pasos que suelen quedar en manos de una persona. La empresa describe la capacidad como parte de su plataforma Webex, no publica una tasa de resolución para el caso de ventas del informe. La decisión es automatizar seguimiento y preparación mientras el responsable conserva aprobación de compromisos. [La presentación de experiencias agénticas](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m10/cisco-unveils-new-agentic-collaboration-experiences.html) define el alcance.
+
+Cloud Control plantea que operadores humanos y agentes compartan el contexto operativo de redes, seguridad, cómputo y observabilidad. Ese diseño permite llevar datos autorizados de infraestructura a una aplicación o flujo de soporte desde un mismo entorno. Para el vendedor, el mecanismo equivalente sería consultar la cuenta desde fuentes conectadas y preparar preguntas, no inventar el estado de una oportunidad. Cisco anuncia conectores y control humano, pero la integración de un CRM aún requiere permisos y calidad de registros. [El lanzamiento de Cloud Control](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m06/cisco-unveils-agentic-platform-for-operating-and-defending-critical-it-infrastructure.html) expone la arquitectura.
+
+El acceso a aplicaciones empresariales amplía la superficie de ataque. Cisco AI Defense dice descubrir activos de IA, escanear componentes y proteger solicitudes y respuestas en tiempo de ejecución con guardas de seguridad, privacidad y seguridad operacional. Si un agente resume una cuenta, la política debe impedir que exponga datos de otra empresa o ejecute una acción no autorizada. El producto no demuestra que todos los conectores de un cliente tengan controles correctos. La alternativa de limitar el piloto a lectura reduce el impacto de errores, aunque deja manuales las actualizaciones del CRM. [La ficha de AI Defense](https://www.cisco.com/c/en/us/products/collateral/security/ai-defense/ai-defense-ds.html) detalla esos controles.
+
+Cisco también anunció herramientas para evaluar agentes con trazas y retroalimentación experta. Su nota de noviembre dice que Eval-G1 convierte esos datos en modelos pequeños para ejecutar evaluaciones y barreras de protección, con un coste anunciado hasta 98 por ciento menor que usar un modelo comercial para esa función. Esa comparación no informa de una prueba independiente ni del coste total de operación del flujo. Para decidir si una sugerencia de cuenta sirve, el equipo debe medir respuestas aceptadas, errores de hechos y correcciones por cada reunión preparada. [La actualización de evaluación y observabilidad](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-unveils-frontier-ai-red-teaming-and-agent-observability-to-secure-the-agentic-enterprise.html) describe la función.
+
+Para tareas de red, Cisco ofrece Agentic Workflows como automatizaciones validadas que se seleccionan mediante conversación en lenguaje natural. El agente puede guiar al operador hacia un flujo determinista en dominios como Catalyst Center, SD-WAN o ISE, además de herramientas externas. La distinción importa para el caso de ventas porque una conversación flexible puede preparar contexto, mientras una acción sensible debe ejecutarse con pasos probados. La ficha no aporta métricas de reducción de escalaciones en ventas. [La ficha de Agentic Workflows](https://www.cisco.com/c/en/us/products/collateral/networking/software/workflows/agentic-workflows-ds.html) muestra el límite entre selección guiada y ejecución.
 
 ## Gobierno y condiciones para continuar
 

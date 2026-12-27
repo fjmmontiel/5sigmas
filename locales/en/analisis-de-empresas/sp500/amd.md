@@ -5,7 +5,7 @@ description: "How AMD handles questions about order schedules and expands memory
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -175,6 +175,22 @@ A team assessing the order tool can take a sample of queries resolved on the sam
 For memory, the capacity measure needs to sit alongside a workload measure. An expansion of 58 TB may be available and used unevenly across hosts. Applying the result to another installation requires knowing how many servers benefit and what it costs to maintain those needing a different configuration. The host count defines the scope of the published case and leaves its representativeness for the wider fleet open.
 
 A manager can review both cases at one budget meeting while keeping the decisions separate. For orders, the criterion would be incremental cost per correct answer against the form. For memory, it would be full cost per run meeting the deadline. The first comparison should be repeated when ERP data change. The second needs a new reference when DRAM prices or the application mix change. Retaining those starting points allows the decision to be revisited without losing its original rationale.
+
+## AMD allocates memory between capacity and speed
+
+AMD Helios provides a contrast between two internal investments that compete for capacity. Announced in July 2026, the platform integrates Instinct MI455X accelerators, sixth-generation EPYC CPUs, Pensando networking and ROCm software in a rack for large-scale training and inference. For an infrastructure owner, buying an integrated system can reduce component-integration work, but concentrates the bet on a new architecture. The launch release describes the product and is not an independent cost-per-response test. [The Helios launch](https://newsroom.amd.com/news/aai-2026-helios-update/)
+
+The MI455X product page puts the physical scale of that choice in view. AMD lists 432 GB of HBM4 per GPU, twelve stacks and peak bandwidth of 23.3 terabytes per second. Those figures may matter when a model does not fit comfortably in memory or must move many parameters, but they do not tell a buyer how many requests a server completes or the rack’s total energy use. A buyer should compare accepted tokens per watt and per dollar on its own model. [The MI455X specifications](https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html) list accelerator capabilities.
+
+There is a lower-capital alternative when the bottleneck does not require more GPU capacity. MEXT uses prediction to move memory pages between DRAM and NVMe drives, allowing software to extend capacity with flash. That mechanism may suit internal engineering workloads with less-active data, while Helios targets large-scale accelerated compute. The access pattern matters because flash and DRAM have different latency. [AMD’s MEXT description](https://www.amd.com/en/products/software/mext.html) presents the architecture, but it does not guarantee identical performance in every application.
+
+AMD says its IT team began deploying MEXT in September 2026 across production compute infrastructure used by engineers. The company describes this as an internal test and compares its cost with purchasing equivalent DRAM. That case is useful because the supplier operates the tool too, although the figures remain company estimates rather than an independent evaluation. A decision to tier memory still needs usable capacity, latency impact and NVMe storage cost in the calculation. [AMD IT’s case study](https://www.amd.com/en/resources/case-studies/amd-it-avoids-dram-expansion-costs-with-mext.html) gives the internal context.
+
+AMD’s annual report places Helios within a rack-scale systems strategy and customer collaboration, following the addition of system-design expertise through ZT Systems. That integration may shorten work to validate power, networking and cooling, while increasing migration and skills costs if a customer changes vendors. For an internal order workflow, a generative response may improve service without justifying a cluster for every task. [The annual report](https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-129106/0001193125-26-129106.pdf#page=5) describes the platform and product plan.
+
+AMD’s earlier MEXT example for content creation reported nearly the same rendering performance with 256 GB DRAM plus 256 GB flash as with 512 GB DRAM, in a company-described test. AMD calculated an almost 40 percent reduction in RAM cost and a 29 percent reduction in total cost of ownership. That outcome depends on one workload and cannot be carried over to model inference without new measurement. [The SIGGRAPH example](https://www.amd.com/en/blogs/2026/open-standards-real-solutions-amd-at-siggraph-2026.html) states that scope.
+
+AMD and HPE explain that MEXT moves less-active pages to NVMe flash and predicts which pages an application will need so they can return to DRAM. The companies say this approach keeps applications unchanged. More physical memory avoids the prediction layer, while tiering assumes access patterns can be anticipated. Highly random or latency-sensitive workloads are a practical limit. [The AMD and HPE collaboration](https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers) describes the mechanism and intended uses in production.
 
 ## What to watch next
 

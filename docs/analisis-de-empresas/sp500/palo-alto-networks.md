@@ -4,7 +4,7 @@ seo_title: Palo Alto Networks · Resolver un caso y detectar cuándo empieza el 
 description: Asistir al agente de soporte de clientes · Dar a la mesa interna una señal útil
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: palo-alto-networks-video.mp4
@@ -163,6 +163,18 @@ Hasta 2028, la evidencia decisiva sería una mejora sostenida en grupos comparab
 Una prueba con agentes debe considerar la experiencia previa. Quienes conocen un producto de memoria pueden aprovechar poco una búsqueda asistida, mientras un agente nuevo puede encontrar antecedentes útiles. Si se asigna la herramienta primero a un grupo experto, la comparación confundirá experiencia con efecto. Conviene registrar antigüedad y tipo de producto, y distribuir casos dentro de grupos equivalentes cuando sea posible. La revisión de calidad debería incluir una muestra de respuestas rechazadas por los agentes. Esos rechazos pueden revelar problemas de cobertura que permanecen invisibles si solo se examinan sugerencias aceptadas.
 
 La ventana de seguimiento importa cuando un cliente abre otro caso con un identificador distinto. Si el mismo problema reaparece, contarlo como una solicitud nueva puede mejorar artificialmente la tasa de cierre. Un criterio de vinculación debería combinar producto, entorno, síntomas y proximidad temporal, con revisión de casos ambiguos. La política necesita distinguir una recurrencia real de dos problemas independientes. El coste de mantener esa clasificación también forma parte de la prueba. Si vincular casos exige mucho trabajo manual, una muestra revisada puede ofrecer una estimación con incertidumbre explícita.
+
+## Palo Alto lleva el diagnóstico al ticket de soporte
+
+El caso de soporte de Palo Alto Networks comienza con un empleado cuyo equipo no accede bien a una aplicación. ADEM Universal Agent se puede desplegar en sedes con Prisma Access aunque usen hardware distinto, para obtener pruebas sintéticas desde la sucursal. La herramienta extiende visibilidad a lugares que antes dependían de otro SD-WAN. Así el ticket puede llegar con el punto de fallo más acotado y el analista compara dispositivo, red y aplicación. [El anuncio de Universal Agent](https://www.paloaltonetworks.com/blog/2026/04/announcing-adem-universal-agent/) indica que la disponibilidad general fue en abril de 2026.
+
+Para separar una caída de oficina de un fallo general de SaaS, ADEM permite filtrar experiencia por sede, subred, SSID y punto de acceso. El rol Tier 2 limita al personal de mesa de ayuda a funciones de ADEM y excluye otros servicios y registros amplios. El diseño mantiene la intervención dentro del permiso necesario, aunque requiere que la red y el directorio asocien bien cada usuario con su ubicación. [Las novedades de marzo](https://docs.paloaltonetworks.com/autonomous-dem/new-features/by-date/autonomous-dem/march-2026) especifican esos filtros y límites de acceso.
+
+En una videollamada degradada, las notas de agosto describen telemetría WebRTC correlacionada con señales del equipo como uso de CPU y presión de memoria. El tablero puede ayudar a distinguir dispositivo, red local o plataforma de comunicación y mostrar si el patrón afecta una oficina o toda la red. Esta información orienta la investigación, pero no confirma que la llamada se haya recuperado ni que el usuario quedara satisfecho. [Las funciones de agosto](https://docs.paloaltonetworks.com/autonomous-dem/new-features/by-date/autonomous-dem/august-2026) delimitan la observación disponible.
+
+La versión de diciembre agrega incidentes cuando una aplicación no responde o su puntuación de experiencia queda por debajo de un umbral durante el intervalo configurado. El incidente se limpia cuando la aplicación se recupera y puede incluir pasos de mitigación. Esto desplaza la detección antes de que cada empleado abra un ticket, pero puede generar alertas si el umbral no corresponde al uso real. [La nota de incidentes de diciembre](https://origin-docs.paloaltonetworks.com/autonomous-dem/new-features/by-date/autonomous-dem/december-2026) explica las condiciones de apertura y cierre.
+
+La documentación base confirma que ADEM observa la ruta desde el endpoint por Wi-Fi, LAN e ISP hasta Prisma Access y la aplicación. Combina pruebas sintéticas con monitorización real del navegador y no exige otra appliance cuando se usa la integración nativa. En el caso de helpdesk, el mecanismo ayuda a localizar la causa antes de asignar el ticket a red o aplicación. La visibilidad termina donde no hay instrumentación o permisos. [La guía general de ADEM](https://docs.paloaltonetworks.com/autonomous-dem/administration/autonomous-dem) enumera los segmentos y requisitos.
 
 ## Qué tendría que mostrar el siguiente informe
 

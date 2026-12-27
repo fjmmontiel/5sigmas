@@ -5,7 +5,7 @@ description: "How Cisco uses AI to review its sales pipeline and decide which su
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -150,6 +150,18 @@ In the support scenario, the assumed gross saving is &#36;6,000 before technolog
 Trial assignment matters as much as the formula. In sales, a seller learns from the tool and may apply that knowledge to control reviews. Team-level assignment can reduce contamination, although it requires enough comparable teams. In support, severity may determine which cases must escalate immediately. The trial should respect that rule and compare eligible cases only. Results would be interpreted within that population.
 
 A decision to expand deployment needs marginal as well as average costs. A fixed integration cost can be spread across more users while query cost increases with usage. Expansion may be attractive for one team and lose value for another with few reviews. Calculate the threshold by group and observe actual demand. The six-minute example changes if monthly volume or incremental cost changes.
+
+## Cisco keeps context and control in the support workflow
+
+Cisco presents Dialog as an agent layer for maintaining a continuous customer relationship when a conversation spans channels. In a renewal inquiry, it could preserve context and coordinate steps that otherwise remain with a person. The company describes the capability as part of its Webex platform, but publishes no resolution rate for the sales case in this report. The choice is to automate follow-up and preparation while keeping approval of commitments with the account owner. [The agentic collaboration announcement](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m10/cisco-unveils-new-agentic-collaboration-experiences.html) defines the scope.
+
+Cloud Control proposes that human operators and agents share operational context across networking, security, compute and observability. This design can bring authorised infrastructure data into an application or support workflow from one environment. For a seller, the analogous mechanism is to retrieve account details from connected sources and prepare questions, not invent an opportunity’s status. Cisco announces connectors and human control, but a CRM integration still depends on permissions and record quality. [The Cloud Control launch](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m06/cisco-unveils-agentic-platform-for-operating-and-defending-critical-it-infrastructure.html) outlines the architecture.
+
+Access to enterprise applications also expands the attack surface. Cisco AI Defense says it can discover AI assets, scan components and protect requests and responses at runtime with security, privacy and safety guardrails. If an agent summarises an account, policy must prevent it from exposing another company’s data or taking an unauthorised action. The product page does not show that every customer connector is configured correctly. Restricting a pilot to read access reduces the effect of mistakes, while leaving CRM updates to people. [The AI Defense data sheet](https://www.cisco.com/c/en/us/products/collateral/security/ai-defense/ai-defense-ds.html) details the controls.
+
+Cisco also announced tools to evaluate agents using traces and expert feedback. Its November release says Eval-G1 turns those inputs into small models for running evaluations and guardrails, at an advertised cost up to 98 percent lower than a commercial model for that function. The comparison is not an independent trial and does not state the workflow’s total operating cost. To decide whether an account suggestion is useful, the team needs accepted outputs, factual errors and corrections per prepared meeting. [The evaluation and observability update](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-unveils-frontier-ai-red-teaming-and-agent-observability-to-secure-the-agentic-enterprise.html) describes the feature.
+
+For network tasks, Cisco offers Agentic Workflows as validated automations selected through natural-language conversation. The agent can guide an operator to a deterministic workflow in areas such as Catalyst Center, SD-WAN or ISE, as well as external tools. That distinction matters for sales because a flexible conversation can prepare context while a sensitive action should use tested steps. The data sheet gives no measure of reduced sales escalations. [The Agentic Workflows data sheet](https://www.cisco.com/c/en/us/products/collateral/networking/software/workflows/agentic-workflows-ds.html) shows the boundary between guided selection and execution.
 
 ## Governance and conditions for continuation
 

@@ -4,7 +4,7 @@ seo_title: AMD · Cómo aplica la IA
 description: "Cómo gestiona AMD las consultas sobre fechas de pedidos y qué cambia al ampliar la memoria disponible para ingeniería."
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: amd-video.mp4
@@ -194,6 +194,22 @@ Un equipo que evalúa la herramienta de pedidos puede fijar una muestra de consu
 En memoria, el indicador de capacidad debe acompañarse de una medida de carga. Una ampliación de 58 TB puede estar disponible y utilizarse de forma desigual entre hosts. Para trasladar el resultado a otra instalación interesa conocer cuántos servidores se benefician y qué coste tiene mantener los que requieren una configuración distinta. El número de hosts identifica el perímetro del caso publicado y deja abierta su representatividad para el resto del parque.
 
 Un responsable puede revisar ambos casos en una misma reunión de presupuesto y mantener separadas las decisiones. Para pedidos, el criterio sería el coste incremental por respuesta correcta frente al formulario. Para memoria, sería el coste completo por ejecución que cumple el plazo. La primera comparación se repite cuando cambian los datos del ERP. La segunda necesita una nueva referencia cuando cambia el precio de DRAM o la mezcla de aplicaciones. Conservar esos puntos de partida permite revisar la decisión sin perder la explicación original.
+
+## AMD reparte la memoria entre capacidad y velocidad
+
+AMD Helios sirve como contraste entre dos inversiones internas que compiten por capacidad. La plataforma anunciada en julio de 2026 integra aceleradores Instinct MI455X, CPU EPYC de sexta generación, red Pensando y software ROCm en un rack para entrenamiento e inferencia a gran escala. Para el responsable de infraestructura, comprar un sistema integrado reduce la carga de integrar componentes, aunque concentra la apuesta en una arquitectura nueva. La nota de lanzamiento es una descripción del producto y no una prueba independiente de coste por respuesta. [El lanzamiento de Helios](https://newsroom.amd.com/news/aai-2026-helios-update/)
+
+La ficha de MI455X permite aterrizar la dimensión física de esa elección. AMD declara 432 GB de memoria HBM4 por GPU, doce pilas y ancho de banda máximo de 23,3 TB por segundo. Esas cifras pueden ser relevantes para un modelo que no cabe cómodamente en memoria o que exige mover muchos parámetros, pero no indican cuántas consultas resuelve un servidor ni la energía total del rack. Un comprador debería comparar tokens aceptados por vatio y por dólar con su modelo real. [La ficha del MI455X](https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html) enumera especificaciones del acelerador.
+
+La decisión tiene una alternativa de menor capital inicial cuando el cuello de botella no exige más GPU. MEXT usa predicción para mover páginas de memoria entre DRAM y unidades NVMe, de modo que el software ofrece capacidad adicional mediante flash. El mecanismo puede servir a tareas internas de ingeniería con datos menos activos, mientras Helios apunta a cómputo acelerado de gran escala. La mezcla de acceso importa porque flash y DRAM tienen latencias distintas. [La descripción de MEXT](https://www.amd.com/en/products/software/mext.html) presenta la arquitectura, pero no garantiza el mismo rendimiento en cada aplicación.
+
+AMD informó que su equipo de TI comenzó a desplegar MEXT en septiembre de 2026 sobre infraestructura de cómputo de producción para sus ingenieros. La empresa describe el despliegue como prueba interna y compara el coste con adquirir DRAM equivalente. Ese caso es útil porque el proveedor también opera la herramienta, aunque sus cifras siguen siendo estimaciones empresariales y no una evaluación externa. La decisión de usar memoria escalonada tiene que incluir capacidad realmente utilizable, penalización de latencia y coste del almacenamiento NVMe. [El caso de TI de AMD](https://www.amd.com/en/resources/case-studies/amd-it-avoids-dram-expansion-costs-with-mext.html) precisa el contexto interno.
+
+La comunicación anual de AMD sitúa Helios dentro de una estrategia de sistemas de rack y colaboración con clientes, después de incorporar experiencia de diseño de sistemas mediante ZT Systems. Esa integración puede acortar el trabajo de validar alimentación, red y refrigeración, pero eleva el coste de migrar aplicaciones y habilidades si cambia el proveedor. En un flujo de pedidos internos, la respuesta generativa puede mejorar el servicio sin que ello justifique construir un clúster para todo el trabajo. [El informe anual](https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-129106/0001193125-26-129106.pdf#page=5) describe la plataforma y el plan de producto.
+
+Una prueba previa de AMD sobre MEXT en creación de contenido mostró que un sistema con 256 GB de DRAM más 256 GB de flash tuvo un rendimiento de renderizado casi igual al de una configuración con 512 GB de DRAM, en un ensayo descrito por la compañía. AMD calculó reducción cercana al 40 por ciento en coste de RAM y 29 por ciento en TCO. El resultado depende de una carga específica y no debe trasladarse a inferencia de modelos sin volver a medirla. [El ejemplo de SIGGRAPH](https://www.amd.com/en/blogs/2026/open-standards-real-solutions-amd-at-siggraph-2026.html) explicita ese alcance.
+
+AMD y HPE explican cómo MEXT mueve páginas menos activas a flash NVMe y anticipa cuáles necesitará una aplicación para traerlas de vuelta a DRAM. El camino conserva el software y evita cambiar aplicaciones, según la descripción de ambas compañías. La opción de más memoria física evita esa capa de predicción, mientras la opción escalonada apuesta por que el patrón de accesos sea predecible. El límite práctico aparece con cargas muy aleatorias o sensibles a latencia. [La colaboración de AMD y HPE](https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers) describe ese mecanismo y sus usos previstos.
 
 ## Qué observar después
 

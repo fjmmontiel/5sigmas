@@ -5,7 +5,7 @@ description: Assisting a customer support agent · Giving the internal help desk
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -146,6 +146,18 @@ Through 2028, decisive evidence would be sustained improvement in comparable gro
 A test with agents should account for prior experience. People who know a product by heart may gain little from assisted search, while a new agent may find useful precedents. If the tool is first assigned to an expert group, the comparison will confound experience with effect. Record tenure and product type and distribute cases within comparable groups where possible. Quality review should include a sample of suggestions rejected by agents. Those rejections may reveal coverage problems invisible when only accepted suggestions are examined.
 
 The follow-up window matters when a customer opens another case under a different identifier. If the same issue recurs, counting it as a new request can artificially improve closure rates. A linking criterion should combine product, environment, symptoms and temporal proximity, with review for ambiguous cases. The policy must distinguish a real recurrence from two independent issues. Maintaining that classification also costs money and belongs in the test. If linking cases takes substantial manual work, a reviewed sample may provide an estimate with explicit uncertainty.
+
+## Palo Alto brings diagnosis into the support ticket
+
+Palo Alto Networks’ support case starts with an employee whose device has trouble reaching an application. ADEM Universal Agent can be deployed at Prisma Access branches using different hardware and run synthetic tests from the site. It extends visibility to locations that previously depended on another SD-WAN. A ticket can therefore arrive with a narrower fault area so an analyst can compare device, network and application. [The Universal Agent announcement](https://www.paloaltonetworks.com/blog/2026/04/announcing-adem-universal-agent/) says general availability began in April 2026.
+
+To distinguish an office outage from a general SaaS failure, ADEM can filter experience by office, subnet, SSID and access point. The Tier 2 role limits helpdesk personnel to ADEM functions and excludes other services and broader logs. That keeps intervention within the required access, although it depends on accurate network and directory mappings between users and locations. [The March feature notes](https://docs.paloaltonetworks.com/autonomous-dem/new-features/by-date/autonomous-dem/march-2026) specify the filters and access boundary in production.
+
+For a degraded video call, August notes describe WebRTC telemetry correlated with device signals such as CPU use and memory pressure. A dashboard can help distinguish endpoint, local network or communications platform and show whether a pattern affects one office or the wider network. That evidence guides investigation, but does not confirm the call recovered or that the user was satisfied. [The August features](https://docs.paloaltonetworks.com/autonomous-dem/new-features/by-date/autonomous-dem/august-2026) define the available observation for diagnosis.
+
+The December release adds incidents when an application is unavailable or its experience score stays below a configured threshold for the specified interval. An incident clears when the application recovers and can include remediation steps. This can surface an issue before every employee files a ticket, but may produce alerts when the threshold does not reflect real use. [The December incident note](https://origin-docs.paloaltonetworks.com/autonomous-dem/new-features/by-date/autonomous-dem/december-2026) explains the opening and clearing conditions for support.
+
+The base documentation confirms that ADEM observes the path from an endpoint through Wi-Fi, LAN and ISP to Prisma Access and the application. It combines synthetic tests with real browser monitoring and does not require another appliance when native integrations are used. In the helpdesk case, this can locate a cause before a ticket goes to networking or application teams. Visibility ends where instrumentation or permission is missing. [The ADEM guide](https://docs.paloaltonetworks.com/autonomous-dem/administration/autonomous-dem) lists the segments and requirements.
 
 ## What the next report would need to show
 

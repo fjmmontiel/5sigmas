@@ -5,7 +5,7 @@ description: Identify possible test escapes · Forecast yield during manufacturi
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -176,6 +176,18 @@ For transfer forecasts, it helps to retain the distribution of errors alongside 
 An investment comparison needs to distinguish a one-off test from a service that must be maintained. The team can budget for data review, updated criteria and training owners. If each new family requires substantial work, expansion may cost more than the first sample suggests. Recording that effort helps assess repeatability before committing to a larger rollout.
 
 An investment decision needs different owners for the two cases. Quality tracks returns and review cost. Engineering tracks qualification schedules and hours spent investigating discrepancies. Finance can reconcile avoidable spending with the relevant budgets. A joint presentation should preserve those differences and avoid adding hours and returns without assigning an explicit value. The most useful result would be a series that allows each assumption to be revisited when the product or demand changes.
+
+## TI places failure analysis within its factory expansion
+
+TI’s work on semiconductor-test underkill matters as the company brings new 300 mm wafer capacity online. Sherman’s SM1 fab began production and is expected to ramp with demand to tens of millions of chips per day. In that context, a late inspection alert can turn a local defect into a more costly lot loss. [The SM1 announcement](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2025/texas-instruments-begins-production-at-its-newest-300mm-semiconductor-manufacturing-facility-in-sherman-texas) documents the planned scale, but reports no results for the failure-analysis method itself.
+
+TI’s capital-management presentation shows capacity work across several sites, including RFAB2 in Richardson, LFAB in Lehi and SM1 in Sherman. It also discusses estimated 2026 capital spending of $2 billion to $3 billion and production phases ramping with demand. That mix means a quality-analysis test must be compared with capacity investment while keeping yield improvement separate from equipment additions. [The capital presentation](https://investor.ti.com/static-files/4e8d323e-83e6-4b70-88fd-b3e2b65969bd#page=6) lists fabs, phases and reported units for context.
+
+Sherman represents a scale investment. TI describes plans for up to four connected fabs, 1.3 million square feet of cleanroom space and a potential $40 billion investment. The company also reports that SM1 is in production. For a failure-analysis team, the counterfactual is inspecting samples at the end of the process or finding patterns before hundreds of lots move forward. The page measures infrastructure and planned capacity, not AI-attributed savings. [The Sherman fact sheet](https://www.ti.com/en-us/about-ti/worldwide-manufacturing/sherman) gives the physical and financial figures.
+
+TI’s network includes 15 global sites, and the company says it aims to manufacture more than 95 percent of its production internally by 2030. That supply strategy increases the value of learning from failures in its own processes, but it also requires a method to reproduce across plants and product families. A historical result in one family does not prove the same capture rate in another technology. [The worldwide manufacturing overview](https://www.ti.com/en-us/about-ti/worldwide-manufacturing) puts the case in the current footprint.
+
+TI’s quality guidelines apply to materials, manufacturing processes, tests, controls, storage and delivery. The company assigns quality representatives to coordinate containment, corrective action and improvement with manufacturing and customers. A model estimating defect likelihood therefore needs to lead to a containment and confirmation decision, not replace it. Standards clarify responsibilities, but do not report the classifier’s performance in the cited research. [The general quality guidelines](https://www.ti.com/en-us/quality-reliability/quality/guidelines) show the correction path for cases.
 
 ## What to watch through 2028
 

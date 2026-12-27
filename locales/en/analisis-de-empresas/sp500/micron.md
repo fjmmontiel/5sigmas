@@ -5,7 +5,7 @@ description: From classifying images to investigating the process · Preparing m
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -170,6 +170,22 @@ In packaging, final acceptance can depend on several tests. The team can record 
 Both examples are simple calculations without discounting or statistical uncertainty. A real decision needs ranges for volume, value and cost, plus a horizon that includes initial investment. Sensitivity shows which variable warrants further measurement before capital is committed.
 
 A line’s payback calculation should distinguish avoidable costs from fixed costs. If more units are recovered but the same equipment payments continue, cash savings can be smaller than the accounting benefit. If an expansion is avoided, value can appear later. Recording both consequences makes it possible to review the decision when demand changes.
+
+## Micron and the inspection that protects future capacity
+
+Wafer inspection and HBM supply are connected by AI demand, but they require separate measures. Micron announced $25 billion for an advanced-packaging site in Marcy, with HBM production planned from 2031. As a bridge, it will lease cleanroom space from 2028. For a capacity decision, this schedule separates future supply from immediate investment in the line. Capital spending is not a manufacturing yield and does not prove demand will remain unchanged through 2031. [The Marcy project](https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/) states the phases, scale and expected dates.
+
+The expansion is not a stand-alone factory. Micron’s sustainability report places US projects in a network that includes DRAM fabs in New York and Idaho, modernisation in Virginia and HBM packaging under construction in Singapore. Location affects lead times, suppliers and supply-chain redundancy. For a company that relies on visual inspection, distributing stages across sites makes consistent quality criteria and process-data transfer more important. The report describes projects and planned capacity, but does not compare yields among plants. [The 2026 sustainability report](https://www.micron.com/content/dam/micron/global/public/programs/sustainability/documents/micron-technology-2026-sustainability-report.pdf#page=44) describes that industrial footprint.
+
+In automotive, Micron announced sampling of automotive-grade LPDDR6 modules for ADAS and in-vehicle infotainment, emphasising bandwidth, efficiency and reliability. Memory in a vehicle operates under temperature, power and service-life constraints that differ from a data-centre accelerator. For the portfolio, that makes assigning all capacity to HBM less useful even when AI drives demand. The release concerns product sampling and does not guarantee production volumes or adoption in particular vehicles. [The automotive LPDDR6 announcement](https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx) explains the intelligent-edge requirements.
+
+Fiscal Q4 2026 results show the scale of reallocation. Micron recorded $54.229 billion in quarterly revenue, compared with $11.315 billion in the same quarter a year earlier, and raised annual net capital investment to $27.370 billion. The company attributed momentum to AI demand and operational execution. These figures do not measure one inspection line’s performance. They do show why adding capacity and improving yield can proceed together, with the risk of overbuilding if the cycle changes. [The FY2026 results](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx) separate the figures and units.
+
+Micron’s HBM4 product page provides a technical measure beyond revenue. It says its 36 GB, 12-high HBM4 is in high-volume production, with pin speeds above 11 gigabits per second and bandwidth above 2.8 terabytes per second per stack. It also reports more than 20 percent better power efficiency than HBM3E. That supports the case for greater density, but a manufacturer specification is not a test of a complete system. An operator must measure its own models, heat and power. [The HBM specification](https://www.micron.com/products/memory/hbm) documents the product figures.
+
+For PCs and workstations, Micron announced 64 GB DDR5 modules built on its 1-gamma node with transfer rates up to 9,200 MT/s. The company says the 8,000 MT/s module uses more than 20 percent less power than its predecessor. This illustrates why inspection choices need to cover products with different density and power requirements. A defect classifier optimised for server memory output per hour may not suit low-power modules. The release announces product samples, not a mass-production ramp. [The AI PC modules](https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio) describe the client product family.
+
+In fiscal Q3 2026, Micron said HBM4 was already shipping in high volume for its lead customer’s platform and that qualification samples had gone to other customers. It also expected HBM4E volume production in 2027. Separating a mature product from its successor avoids treating samples and shipments as the same commercial stage. The company describes demand and timing but does not name customers or disclose line-level yields. Checking whether investment becomes useful capacity requires output quality, customer acceptance and utilisation. [The third-quarter results](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-Third-Quarter-of-Fiscal-2026/default.aspx) specify that timing distinction.
 
 ## Governance and limits of the thesis
 

@@ -5,7 +5,7 @@ description: Review logistics decisions at General Mills · Classify food servic
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -152,6 +152,18 @@ Set the comparison criterion before observing results. If a proposal moves inven
 In this illustration, ten route changes promise savings of €60 each. Each correction costs an additional €150. Four corrections consume all the savings before platform fees. Connecting the example to the [annual filing](https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf#page=6) would require the price paid by the customer and a renewal decision.
 
 {{ include_html("snippets/analisis-de-empresas/sp500/palantir/decision.html", anim_shell="on") }}
+
+## Palantir turns supply constraints into traceable decisions
+
+General Mills’ logistics work can be compared with a more recent Palantir supply-chain deployment at NVIDIA. Announced in September 2026, the collaboration combines Nemotron models with Foundry and the Ontology to identify constraints, anticipate risks and assess allocation alternatives. NVIDIA operates a network with millions of parts and thousands of suppliers, so the operational problem is linking availability to production decisions. The collaboration describes deployment goals but publishes no attributable improvement rate. [The NVIDIA and Palantir announcement](https://nvidianews.nvidia.com/news/nvidia-and-palantir-bring-sovereign-intelligence-to-critical-supply-chains) offers a different operating case.
+
+Palantir’s quarterly presentation describes the scale of that network and the model’s role. NVIDIA’s supply chain includes millions of parts and thousands of suppliers, and the project aims to turn operating expertise into repeatable decisions inside the Ontology. In General Mills’ case, the same logic links orders, capacity and logistics cost. The comparison suggests the platform can organise constraints; it does not prove that the same system performs equally in food and semiconductors. [The third-quarter business update](https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf#page=5) documents the NVIDIA example.
+
+The Ontology represents real objects such as plants, lines, products and orders together with relationships and actions. In a supply chain, that can join fragmented ERP, manufacturing and customer records around concepts teams use to decide. The shared layer is useful only if it preserves provenance and synchronises changes with systems of record. If the catalogue is stale, a recommendation inherits the delay. [The Ontology and decision guide](https://www.palantir.com/docs/foundry/ontology/why-ontology) explains how the model connects data, logic and actions.
+
+A material substitution recommendation should be tested before writing to an order system. Foundry allows a user to run an action with sample parameters and inspect the edits it would make without changing data. A person can review criteria and permissions before approving a submission. That creates a concrete alternative to automatic agent writes and helps distinguish a reasoning error from an authorisation error. [The test-run guide](https://www.palantir.com/docs/foundry/action-types/test-run) describes a simulation without data effects.
+
+Palantir’s supply-chain material presents the Ontology as a digital twin for connecting suppliers, plants, inventory and customers and simulating scenarios against constraints. For General Mills, the decision is how to allocate flow and capacity across locations when an order or logistics limit changes. A simulation helps compare options, but it depends on current costs, capacities and lead times. The vendor publication does not replace customer validation of results. [The Foundry supply-chain brief](https://www.palantir.com/assets/xrfr7uokpv1b/5xy4MTuhPryETxVhhuCOLZ/0149197af040b1e9ed9f110b28316e82/Foundry_for_Supply_Chain_.pdf#page=3) details the use case.
 
 ## Governance and conditions for expansion
 
