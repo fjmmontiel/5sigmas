@@ -5,7 +5,7 @@ description: "How Novartis uses clinical trial data to plan studies, anticipate 
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -138,6 +138,22 @@ The example compares actionable alerts among 100 hypothetical signals. At 20% pr
 To validate, freeze the prediction date, define the risk event and horizon, and compare with an existing rule. Record alerts per site, independent confirmation, time to intervention, later enrollment and verification effort. Compare sites with similar phase, country and capacity. A retrospective review may identify missed signals but cannot prove that intervention would have changed the outcome.
 
 Quality also depends on calibration. If sites scored at 30% risk experience delay at a similar rate, the score may support prioritization. If performance shifts by region or phase, recalibration is needed before general use. The article provides no such validation or counterfactual. The value thesis would change if a prospective evaluation reduced delays or workload without raising false alerts or intervention costs. An alert should be counted as useful only when a named team member can take a documented action before the event becomes irreversible. Keep this operational definition fixed across study phases and regions.
+
+## How long an alert can still change a decision
+
+Novartis describes two distinct moments for analytics in trials. Before a study opens, a computational twin can test how calendars and workload might change if sites or eligibility criteria change [company perspectives on responsible AI](https://www.novartis.com/us-en/stories/where-ai-meets-trust-perspectives-from-novartis-leaders-shaping-responsible-ai-healthcare). During execution, recruitment, supply and monitoring signals can point to an intervention. A risk prediction should not be confused with a delay avoided. The mechanism creates value only if a team reviews the warning, changes the plan and reaches a milestone sooner.
+
+The company has placed the tools in concrete clinical decisions. Its investor response identifies Protocol.AI for drafting and reviewing protocols and Clinical Intelligence Platform for comparing sites, investigators and populations [clinical research and digital technology criteria](https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical). The relevant comparison is not the number of summaries generated. It is whether site selection improves representative recruitment or reduces amendments without making participation harder. A fast recommendation that reduces diversity could improve an internal metric while weakening clinical usefulness.
+
+Novartis has also published a predictive analytics case that estimates kidney survival after transplant and supports trial follow-up [clinical prediction and research-timeline case](https://www.novartis.com/stories/predictive-analytics-could-bring-medicines-patients-faster). An algorithm trained on first-year readings can rank patients by risk and help determine when to measure an outcome. The business difference could be avoiding redundant follow-up or finding a problem earlier. But the article says regulatory review of the algorithm’s use in the study was pending. It is not proof of broad authorisation or two years saved in every programme.
+
+Human infrastructure is part of the cost. A clinical AI strategy role says solutions must connect scientific questions, operational delivery, KPIs and return assessment [clinical AI strategy team responsibilities](https://www.novartis.com/careers/career-search/job/details/req-10077965-head-clinical-ai-strategy-translational-research). That requires scientific, operations, data and validation staff. If a warning is reviewed too late or filed without action, its price includes licences and specialist time but it buys no calendar days. The alternative is routine review using simple rules, reserving models for signals that can trigger specific resources.
+
+Novartis’s trial directory makes public studies visible, but does not show every internal protocol amendment or each site’s delay [company registry of active trials](https://www.novartis.com/clinicaltrials/study). A rollout test should compare studies at the same phase and complexity, record days from alert to action, recruitment variance and amendments, and count false warnings. The denominator should be every alert with a real chance to change the plan, not only alerts the team chooses to open.
+
+The company’s responsible-use policy calls for protecting information and routing adverse events or quality complaints when a system is used in products or manufacturing [responsible AI principles](https://www.novartis.com/sites/novartis_com/files/novartis-responsible-use-of-ai-systems.pdf#page=14). In clinical research, data errors can travel from a protocol into an eligibility decision. The cost of late detection and the cost of wrongful exclusion therefore belong alongside calendar time. Human oversight cannot mean a person merely clicks approve. They need to inspect provenance, uncertainty and omitted variables.
+
+Novartis has identified trial digitalisation as part of its development strategy while keeping medical and scientific judgement in the process [2025 group annual report](https://www.novartis.com/sites/novartis_com/files/novartis-annual-report-2025.pdf#page=26). Before scaling a warning system, the decision should follow an operating test with comparable cases, a no-warning group and a record of what action changed. If the same team would have acted in time without a model, attributable benefit is zero. If the signal enables an earlier correction without lowering quality, it may release clinical capacity.
 
 ## What to compare before scaling up
 

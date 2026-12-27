@@ -4,7 +4,7 @@ seo_title: "AstraZeneca · Qué parte de un ensayo puede abaratar Evinova"
 description: "Cómo usa AstraZeneca Evinova para diseñar y ejecutar ensayos y qué muestran las comparaciones de visitas y costes."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: astrazeneca-video.mp4
@@ -152,6 +152,22 @@ El gráfico es hipotético y compara el coste total por participante completado 
 La comparación debe emparejar estudios por fase, país, complejidad, criterios de inclusión y duración. Registre costes de licencia, integración, personal, centros, consultas, datos faltantes y cambios al protocolo. Si la cohorte asistida retiene a pacientes más sanos o se ejecuta en centros experimentados, la diferencia bruta no identifica el efecto de la herramienta. Una comparación aleatorizada por centro o un despliegue escalonado con reglas previas ofrecería una base más sólida.
 
 También hay límites clínicos. Un flujo rápido que aumente datos incompletos o consultas de monitorización no ahorra capacidad. El análisis debe informar participantes que completan, desviaciones mayores, tiempo hasta cierre y coste neto, con denominadores consistentes. El anuncio no facilita esas mediciones, por lo que la colaboración prueba intención y oportunidad, no productividad. La tesis ganaría fuerza si varios ensayos comparables mostraran menor coste por participante evaluable sin deterioro de calidad y después de incluir soporte e integración.
+
+## Qué tendría que ahorrar Evinova en un ensayo
+
+Evinova nació dentro de AstraZeneca para ofrecer a otros promotores herramientas que la farmacéutica ya había creado para diseñar y ejecutar ensayos. La oferta conecta datos del estudio, pacientes, centros y equipos de investigación, y permite capturar resultados en el centro o desde casa [lanzamiento de Evinova y alcance de Unified Trial](https://www.astrazeneca.com/media-centre/press-releases/2023/astrazeneca-launches-evinova-health-tech-business-to-accelerate-innovation-across-the-life-sciences-sector.html). El mecanismo comercial es vender una plataforma y servicios reutilizables, no cobrar por un medicamento. Su coste tiene que compararse con licencias anteriores, integración, entrenamiento de centros y soporte durante todo el ensayo.
+
+
+
+La expansión con Astellas, AstraZeneca y Bristol Myers Squibb incorpora datos operativos compartidos bajo adhesión voluntaria para alimentar referencias y recomendaciones de diseño [acuerdo de colaboración de Evinova con Astellas, AstraZeneca y BMS](https://evinova.com/press-releases/evinova-astellas-astrazeneca-bristol-myers-squibb-partnership). Esa red puede mejorar estimaciones de duración y carga de los centros cuando las variables están definidas de forma común. También puede introducir sesgo si solo se incorporan estudios comparables o si la definición de una visita difiere entre compañías. Para un patrocinador, la decisión relevante es si el escenario recomendado reduce cambios posteriores sin excluir pacientes ni trasladar trabajo a la clínica.
+
+
+
+El acuerdo de 2026 con Lothar Medical integra mediciones respiratorias con la solución de ensayos de Evinova y declara uso en más de 4.000 centros de 54 países [integración de dispositivos respiratorios de Lothar Medical](https://evinova.com/press-releases/evinova-lothar-medical-partnership). Una plataforma digital puede unir resultados de FeNO, espirometría y oscilometría, pero el volumen de centros no prueba que cada dispositivo esté disponible en todos los sitios ni que desaparezcan visitas. La comparación debe seguir completitud del dato, incidencias de sincronización, tiempo del centro y episodios adversos reportados. La alternativa es conservar captura local y transporte separado de datos. Esa opción puede costar más coordinación, pero evita desplegar tecnología en poblaciones donde la conectividad o la alfabetización digital reducirían participación.
+
+
+
+DAPA-MI y los ensayos digitales sirven como casos distintos. No son un experimento controlado de Evinova ni permiten sumar visitas evitadas como ingreso de la plataforma. Una decisión comercial defendible requiere medir contratos, renovaciones, margen de implementación y resultados por estudio, separando el ahorro de los patrocinadores del ingreso de Evinova. Si la mejora de calendario procede del cambio de protocolo y no del software, el valor atribuible al producto será menor. Si conserva calidad de datos y reduce enmiendas costosas, la reutilización puede producir una ventaja escalable. La evidencia pública no ofrece una cifra auditada de ahorro por estudio vendido.
 
 ## Qué puede capturar Evinova hasta 2028
 

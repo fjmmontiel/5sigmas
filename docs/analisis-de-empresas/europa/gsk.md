@@ -4,7 +4,7 @@ seo_title: GSK · La IA que busca con quién comparar a cada paciente
 description: GSK utilizó aprendizaje automático en Zoster 122. Qué significan 25 millones de años de observación y cómo influye la elección del grupo de referencia.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -163,6 +163,16 @@ Un [estudio con datos de Kaiser Permanente](https://www.nature.com/articles/s414
 La [discusión metodológica sobre el adyuvante AS01](https://www.nature.com/articles/s41541-025-01309-4) introduce otra cautela. Encontrar una asociación en personas que recibieron un producto con varios componentes no identifica qué componente explicaría el resultado. Para dirigir una inversión hacia un mecanismo biológico concreto pediría una comparación capaz de distinguirlo de los hábitos preventivos de los participantes y de los efectos que pudieran compartir formulaciones diferentes. Un modelo que predice muy bien quién se vacuna puede dejar esa cuestión completamente abierta.
 
 En una réplica independiente fijaría antes de analizar los resultados qué comparación se considera principal, qué diagnósticos cuentan y cómo se tratarán las pérdidas de seguimiento. Después pediría una tabla que siguiera a todas las personas elegibles hasta el último análisis, con un motivo para cada exclusión. Esa tabla permitiría averiguar si la precisión aparente se compró al precio de dejar fuera precisamente a quienes tenían más dificultades para acudir a consulta.
+
+## Lo que queda fuera de las 394 variables del estudio
+
+El estudio ZOSTER-122 comparó historiales de personas vacunadas con Shingrix, Zostavax o Pneumovax 23. GSK comunicó que usó un modelo de aprendizaje automático para emparejar participantes según 394 covariables, entre ellas presión arterial, tabaquismo y uso de servicios preventivos [resultados corporativos de ZOSTER-122 en AAIC 2024](https://www.gsk.com/en-gb/media/press-releases/gsk-presents-new-data-at-the-alzheimers-association-international-conference-2024/). El mecanismo sirve para hacer los grupos más comparables en factores registrados. No puede equilibrar una diferencia que nunca se midió en el historial, por lo que emparejar no convierte una asociación observacional en efecto causal.
+
+La comparación importa porque recibir una vacuna también puede señalar que alguien accede con regularidad a atención preventiva. En el anuncio, el grupo Shingrix frente a Pneumovax 23 incluyó 168.667 personas en cada brazo emparejado, y la empresa comunicó menor riesgo relativo de diagnóstico a tres y cinco años. La unidad que hay que seguir es un diagnóstico registrado por persona y tiempo de observación, no la enfermedad real sin detectar. Una persona con más contactos clínicos puede tener más probabilidades de recibir un código diagnóstico aun si su estado biológico fuera igual.
+
+GSK y dos institutos británicos anunciaron después EPI-ZOSTER-110, que aprovecha la ampliación por edad del programa nacional de vacunación en 2023 para comparar cohortes de 65 y 66 años [diseño del estudio británico con datos sanitarios enlazados](https://www.gsk.com/en-gb/media/press-releases/gsk-uk-dementia-research-institute-uk-dri-and-health-data-research-uk-hdr-uk-to-collaborate-on-first-of-its-kind-dementia-research-initiative/). La regla de elegibilidad genera una oportunidad cuasiexperimental, mientras que los historiales enlazados de atención primaria, hospital, recetas y mortalidad pueden mejorar el seguimiento. Aun así, la edad de elegibilidad no asigna aleatoriamente una dosis y puede coincidir con otras diferencias entre cohortes.
+
+La empresa también publicó resultados posteriores con otros grupos de datos, incluido un análisis de beneficiarios de Medicare [presentación de datos sobre demencia y enfermedad de Alzheimer en AAIC 2025](https://www.gsk.com/en-gb/media/press-releases/gsk-highlights-new-findings-on-dementia-and-alzheimer-s-disease-at-aaic-2025-building-on-leadership-in-immunology-and-inflammation/). La cifra de reducción cambia según población, comparador y ventana, así que no debe trasladarse sin ajuste a cada paciente ni a otro sistema sanitario. GSK reconoce que los estudios observacionales no prueban causalidad y que Shingrix no está autorizada para prevenir demencia. La decisión empresarial razonable es financiar la pregunta y diseñar estudios prospectivos, no vender una indicación que el ensayo todavía no ha demostrado. La lectura útil para el médico sigue siendo la etiqueta vigente y la evidencia aleatorizada que llegue después.
 
 ## Una fecha imposible como prueba
 

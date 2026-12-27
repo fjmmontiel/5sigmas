@@ -4,7 +4,7 @@ seo_title: Chubb and AI · The cost of getting cover wrong
 description: How ChubbLLM recommends coverage, what the combined ratio tells us and how a missed exclusion can absorb the savings from automated underwriting.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ This hypothetical case illustrates a decision Chubb wants to speed up. In Decemb
 ## Why one sentence matters to an insurer writing $65.946 billion in premiums
 
 Based in Zurich, Chubb sells insurance to businesses and households. It also takes on some of the risks that other insurers choose to share. In turn, it passes part of its own exposure to other carriers. Following the premium in both directions helps explain the distance between the headline measure of Chubb’s size and the figure used to assess the performance of its policies. [Chubb, group structure and business](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=50).
+
+<figure>
+  <img src="/assets/images/chubb/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Interior of a food distribution warehouse with refrigeration equipment">
+  <figcaption>A refrigerated warehouse. If power fails, the cost depends on how long the goods can last and who controls refrigeration. That second question can change which clause the Chubb underwriter needs to find.<br><small><a href="https://commons.wikimedia.org/wiki/File:Refrigeration_Warehouse.jpg">Walmart Corporate</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 In 2025 the group wrote $60.799 billion of direct premiums and assumed another $5.147 billion through reinsurance. Together those amounts brought gross premiums written to $65.946 billion. Chubb ceded $11.104 billion to reinsurers. Of every hundred dollars of gross premiums written, roughly $83.16 remained on a net basis. That gives us the division of premium dollars. Working out who pays the next dollar of a fire loss requires the limits and attachment points in the reinsurance agreement. [2025 annual report, reinsurance note, page F-36](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=183).
 
@@ -137,6 +142,20 @@ Group applications by product, complexity and type of renewal. Within each group
 Alongside corrected recommendations, include a random sample of untouched ones and quotes the buyer turned down. Looking only at policies sold could reward a tool that drives difficult business away by quoting an excessive price. For lost business, reviewers still have the documents. For policies in force they can eventually compare claims, coverage disputes and reserve development at the same age.
 
 {{ include_html("snippets/analisis-de-empresas/europa/chubb/coste.html", anim_shell="on") }}
+
+## The cover the underwriter had to correct
+
+Chubb describes ChubbLLM as a copilot that retrieves information and recommends risk selection, price and coverage while leaving the final decision to an underwriter. On an application with a machinery-damage exclusion, the system may find the clause, but cannot by itself decide whether a neighbourhood substation outage meets the wording. Chubb’s US privacy notice says AI may assist with underwriting, pricing and claims [AI uses Chubb communicates to customers](https://www.chubb.com/us-en/online-privacy-policy.html). The product should be understood as support in a regulated workflow, not an automatic policy.
+
+Coverage depends on the words that reach the contract. In Australia, Chubb says automated outputs will generally be reviewed by a team member and lists uses in claims, fraud and underwriting [automated decisions and human review](https://www.chubb.com/au-en/footer/privacy.html). This does not prove that every internal recommendation receives the same review or that review catches a wrongly suggested exclusion. A concrete control is to retain the form version, retrieved passage, recommendation and human changes through policy issuance. If the insured receives wording different from the cited clause, drafting faster can turn into a disputed-coverage cost.
+
+Chubb Studio’s distribution engine uses customer personas, product recommendations and performance data to adjust campaigns [Chubb Studio product recommendation engine](https://studio.chubb.com/connect/ai). That is a different mechanism from commercial underwriting. It may recommend phone, travel or hospital-cash protection by channel, but a converted campaign does not show whether coverage responds when a claim occurs. The comparison should include conversion, cancellation, covered claims and complaints about unsuitable products. A fixed offer table is the alternative. It personalises less, but makes it easier to explain why coverage was offered.
+
+Chubb announced an embedded-insurance engine using AI recommendations for customers of digital partners [embedded-insurance engine launch](https://news.chubb.com/2025-11-12-Chubb-Launches-AI-Powered-Embedded-Insurance-Engine). The commercial decision is whether personalisation generates policies customers would not otherwise buy and covers the costs of access, models and support. If the partner supplies the data, consent, quality and freshness must be checked. The mechanism can also increase the risk of selling protection customers do not need or understand. Click-through rate alone is not an adequate measure of insurance value.
+
+The company has also described analytical models for claims handling and pattern detection in fraud [Chubb 4D claims analytics brochure](https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/claims/claims-marketing-materials/documents/pdf/30010069-meet-chubb-4d-final.pdf#page=3). That experience shows how text, images and historical signals can widen an investigation, but the result depends on the data for each claim type. A common pattern does not replace evidence in a file. For ChubbLLM, evaluation should separate correct documents, stale passages and unsupported recommendations. If an old policy version appears relevant, faster retrieval can increase error risk.
+
+Chubb’s governance statement assigns the Risk and Finance Committee oversight of AI underwriting risks and the Audit Committee data, privacy and internal-control matters [AI oversight in the proxy statement](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/invitation-and-proxy-statement-for-the-2026-annual-general-meeting-of-shareholders.pdf#page=65). That split matters because a defective recommendation costs more than review time. It can affect price, selection and contractual duties. Scale makes sense only if recommendations retain accuracy by line and jurisdiction, underwriters can explain exceptions and audits find errors humans accepted unchanged. Public figures do not isolate ChubbLLM savings or show its error rate by coverage.
 
 ## What one missed condition can cost
 

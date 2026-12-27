@@ -4,7 +4,7 @@ seo_title: Sanofi · Mejorar el rendimiento de fabricación y recuperar tiempo d
 description: Fabricación · Comparar el rendimiento de los lotes · Trabajo interno · Consultar información y preparar una tarea
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: sanofi-video.mp4
@@ -189,6 +189,22 @@ En fabricación, la distribución de resultados merece atención similar. Una me
 En una prueba de oficina conservaría las mismas preguntas y los mismos criterios de aceptación. Sumaría el tiempo de quien solicita la tarea, de quien la revisa y del equipo de soporte si falta una fuente o un permiso. Cuando alguien acaba el trabajo por el procedimiento anterior, esas horas también forman parte del coste de la vía asistida.
 
 Publicaría juntos el coste por tarea aceptada y el porcentaje de tareas iniciadas que llega a aceptarse dentro del plazo. Así los casos fáciles no ocultan la cola de asuntos difíciles. Revisaría las correcciones posteriores y separaría las funciones que realizan trabajos distintos.
+
+## Qué queda del ahorro de SimpLY al liberar el lote
+
+La herramienta SimpLY aprende de lotes anteriores y actuales para proponer ajustes que aumenten el rendimiento y reduzcan materia prima. En Francia y Singapur Sanofi dice que analizó más de 13.000 lotes de Lovenox/Clexane y estima unos 10 millones de euros de ahorro anual por mejoras de proceso [declaración consolidada de sostenibilidad en el URD francés de 2025](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-sanofi-urd.pdf#page=50). La cifra procede de análisis interno de rendimiento, no de un cálculo independiente. Para comprender el mecanismo hay que conocer el denominador, los lotes incluidos y si el ahorro compara materias primas usadas o coste total.
+
+La empresa define su red industrial como una operación de 2.000 millones de dosis al año en 37 centros y declara que aplica analítica avanzada para utilizar mejor activos, rendimiento y suministro [red de fabricación y abastecimiento farmacéutico](https://www.sanofi.com/en/our-science/manufacturing-and-supply). Esa escala hace valiosa una mejora pequeña por lote, pero también amplifica las diferencias entre productos, plantas y procesos. Una optimización observada en un anticoagulante no se puede multiplicar por toda la red. La decisión apropiada es validar primero por sitio y familia de producto, con límites de calidad y liberación que no cambien durante la medición.
+
+En 2024, el informe regulatorio describió SimpLY como una solución que aprende del rendimiento histórico y actual y busca una producción de mayor rendimiento [informe anual de 2024 sobre IA y rendimiento industrial](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2024-01-01-form-20-f-2024-en.pdf#page=28). Un modelo puede identificar parámetros asociados a un lote que produjo más, pero una asociación no prueba que ese parámetro causara la mejora. La mezcla de materia prima, variación ambiental o duración de equipo pueden explicar parte del resultado. Por eso cada ajuste recomendado debería registrarse, probarse bajo protocolo y compararse con lotes semejantes que mantengan el proceso convencional.
+
+La reducción de material tiene un posible efecto ambiental, aunque debe contarse con una base física. Sanofi plantea medir energía, carbono, agua y residuos asociados a IA y habla de eficiencia de recursos de fabricación [criterios de impacto ambiental de la IA](https://www.sanofi.com/en/magazine/ai-in-healthcare/environmentally-responsible-ai). Si el sistema eleva el rendimiento, el indicador de interés es producto conforme por kilogramo de insumo, junto con energía y emisiones por dosis liberada. Un ahorro de materia prima puede quedar anulado por más ciclos de limpieza, análisis o retrabajo. El caso publicado no desglosa esas compensaciones, así que las mejoras de rendimiento no equivalen automáticamente a una reducción neta de huella.
+
+La calidad farmacéutica impone una alternativa clara. El manual global define auditoría y preparación regulatoria dentro del sistema de calidad y requiere que desviaciones se investiguen y documenten [manual global de calidad de Sanofi](https://www.sanofi.com/en/our-company/sustainability/responsible-business-values/environment-social-governance-index/product-quality-and-patient-safety). En un lote, la velocidad de recomendación no sustituye la aprobación de calidad. La intervención humana debe conservar la explicación de los datos, el cambio de parámetro y la revisión de impacto. Si el algoritmo no puede justificar por qué el lote se aparta de la tendencia, el especialista puede mantener el procedimiento actual aunque el rendimiento previsto sea mayor.
+
+Sanofi además tiene una estructura que conecta equipos globales de IA con aceleradores para problemas especializados, entre ellos rendimiento de fabricación [descripción de los equipos internos de IA y sus aplicaciones](https://jobs.sanofi.com/en/inside-sanofi-ai-engine). El trabajo especializado puede reducir el tiempo de construir un caso, pero también añade costes de datos, ingeniería, validación y mantenimiento. La alternativa es contratar análisis externo o definir reglas de proceso por expertos. Un equipo central puede reutilizar herramientas; los expertos de planta conocen mejor excepciones locales. El balance se comprueba midiendo cuántos cambios llegan a producción y cuánto tiempo de personal requiere cada uno.
+
+El puesto de digitalización de producción en Singapur muestra el trabajo necesario para crear datos estructurados de parámetros, rendimiento, desviaciones y tiempos de ciclo [funciones de digitalización de producción en la planta](https://jobs.sanofi.com/en/job/singapore/production-digitalization-intern/2649/47615701056). Sin registros completos, el modelo aprende de lotes seleccionados y puede ignorar las ejecuciones con fallos. La escala solo debería ampliarse si una comparación prospectiva mantiene potencia, calidad y cumplimiento mientras baja el coste total por lote conforme. El comunicado no publica esa serie ni un intervalo de incertidumbre. Por tanto, los 10 millones estimados sirven como hipótesis de valor para esos dos sitios, no como ahorro garantizado para futuras plantas.
 
 ## Qué comprobar hasta 2028
 

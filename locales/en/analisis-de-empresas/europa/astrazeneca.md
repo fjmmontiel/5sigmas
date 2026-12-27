@@ -5,7 +5,7 @@ description: "How AstraZeneca uses Evinova to design and run trials and what its
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -145,6 +145,22 @@ The chart is hypothetical and compares total cost per completed participant agai
 The comparison should match studies by phase, country, complexity, inclusion criteria and duration. Record license, integration, staff, site, query, missing-data and protocol-change costs. If the assisted cohort retains healthier patients or runs at more experienced sites, the gross difference does not identify the tool’s effect. A site-level randomized comparison or phased rollout with prespecified rules would provide a stronger baseline.
 
 There are clinical limits too. A faster workflow that creates incomplete data or extra monitoring queries does not save capacity. Report completion, major deviations, time to close and net cost with consistent denominators. The announcement supplies none of these measures, so the partnership establishes intent and opportunity, not productivity. The thesis would strengthen if several comparable trials showed lower cost per evaluable participant without lower quality and after support and integration are counted. The evaluator should also report protocol deviations and missing data by arm, because a lower cost is not useful if completion quality deteriorates. Record these checks before the sponsor sees interim outcomes.
+
+## Where Evinova would have to save time in a trial
+
+Evinova started inside AstraZeneca to offer other sponsors tools the drugmaker had developed for planning and running trials. The offering connects study data, patients, sites and research teams, and can collect outcomes at a clinic or at home [Evinova launch and Unified Trial scope](https://www.astrazeneca.com/media-centre/press-releases/2023/astrazeneca-launches-evinova-health-tech-business-to-accelerate-innovation-across-the-life-sciences-sector.html). The commercial mechanism is to sell reusable software and services rather than a medicine. Its cost has to be compared with previous licences, integration, site training and support throughout the trial.
+
+
+
+The collaboration with Astellas, AstraZeneca and Bristol Myers Squibb adds opt-in sharing of operational data to inform benchmarks and design recommendations [Evinova collaboration with Astellas, AstraZeneca and BMS](https://evinova.com/press-releases/evinova-astellas-astrazeneca-bristol-myers-squibb-partnership). That network may improve estimates of duration and site workload when variables have a common definition. It can also introduce bias if only comparable studies enter the pool or if companies count a visit differently. For a sponsor, the decision is whether a recommended design reduces later amendments without excluding patients or shifting work onto clinics.
+
+
+
+A 2026 agreement with Lothar Medical connects respiratory measurements to Evinova’s trial solution and reports use across more than 4,000 sites in 54 countries [Lothar Medical respiratory-device integration](https://evinova.com/press-releases/evinova-lothar-medical-partnership). A digital platform can link FeNO, spirometry and oscillometry results, but the site count does not prove that every device is available at every location or that visits disappear. The comparison should track data completeness, sync failures, site time and reported adverse events. The alternative is to keep local capture and move data separately. That can require more coordination, but avoids deploying technology where connectivity or digital literacy could reduce participation.
+
+
+
+DAPA-MI and digital trials are different cases. Neither is a controlled experiment of Evinova, and neither lets the company add avoided visits up as platform revenue. A defensible commercial decision needs contract wins, renewals, implementation margins and outcomes by study, separating sponsor savings from Evinova’s income. If the faster calendar comes from a protocol change rather than the software, the product’s attributable value is smaller. If it preserves data quality while reducing costly amendments, reuse could create a scalable advantage. Public evidence does not provide an audited saving per study sold.
 
 ## What Evinova could capture through 2028
 
