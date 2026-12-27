@@ -4,7 +4,7 @@ seo_title: Industrias Peñoles · A breakdown and the missing zinc
 description: Peñoles added AI to maintenance. Its 2025 refined zinc decline calls for separating breakdowns, the annual shutdown and lower concentrate receipts.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,11 @@ The word “usable” changes the calculation. A warehouse may be full of materi
 ## What changed in the third quarter of 2026
 
 The [quarterly management report](https://www3.penoles.com.mx/assets/files/reportes/BMV/informe/Informe_Director_3T26.pdf#page=10) lets us follow the story. Peñoles produced 51,158 tonnes of refined zinc between July and September 2026, against 45,517 in the same months of 2025. The additional 5,641 tonnes represent a 12.4% increase. Extending the window to the first nine months reverses the sign. Production falls from 141,219 to 134,816 tonnes.
+
+<figure>
+  <img src="/assets/images/penoles/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="The zinc smelting plant at Kamioka, Japan">
+  <figcaption>A zinc plant at Kamioka, Japan, in 2006. The scale of the facility illustrates the question in the Peñoles case. Translating downtime into lost metal requires identifying the equipment that limited throughput and checking which other stages could keep running.<br><small><a href="https://commons.wikimedia.org/wiki/File:Kamioka_Mine_zinc_smelting_plant.jpg">もんじゃ</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/penoles/contraste-economico.html", anim_shell="on") }}
 
@@ -143,6 +148,24 @@ The chart is hypothetical and follows one hundred alerts for critical equipment.
 The operating threshold would be no more than ten alerts per hundred reaching close without a traceable decision. At 54, I would not expand licences; first correct asset identity and maintenance data. At 76, I would trial the tool on one equipment family for a month and keep manual review. At 91, another unit can be considered if the nine exceptions are resolved before equipment is affected. A correct alert does not by itself prove maintenance prevented a failure.
 
 To measure real value, I would compare covered assets with similar equipment by age, load, shift and preventive-maintenance plan. I would retain alert time, work order, inspection, spare part, downtime minutes and confirmed cause. I would count downtime as avoided only if inspection finds the failure mode and an early work order allowed action before production stopped. False alarms and failures without alerts should be reported separately, so a system that only adds work is not rewarded. The thesis would change if unplanned stops per thousand operating hours fall and inspection cost does not exceed recovered capacity.
+
+## A zinc circuit needs separate measures for feed, downtime and recovery
+
+The zinc circuit cannot be assessed from final output alone. Peñoles reports that it received 548,975 tonnes of concentrates in 2025, 11.5% less than in 2024, while treated feed fell 14.4% because of lower raw-material availability and corrective shutdowns. That gap calls for observing feed, continuity at each stage and recovered metal over the same operating window. [the operations map and beneficiation chain](https://www.penoles.com.mx/en/our-operations/mining-units/)
+
+The company attributed part of the interruptions to failures in roasting, leaching, direct leaching and electrolysis. If a system warns that yield is falling, the supervisor needs to know whether the cause was concentrate quality, a stopped stage or a process adjustment. An alert without the equipment and linked work order cannot tell the team whether to change feed, inspect a reactor or schedule a repair. [the stages affected by corrective shutdowns](https://www.penoles.com.mx/en/our-operations/mining-units/)
+
+Peñoles’ official mining-division description says the chain includes extraction, milling and beneficiation, and that its units produce zinc, lead and copper concentrates. That is a minimum map for tagging samples and alarms by stage. A milling parameter should not be carried over to electrolysis just because both appear on one dashboard. [the mining chain from extraction to beneficiation](https://www.penoles.com.mx/nuestras-operaciones/unidades-mineras/)
+
+Tizapa is an underground mine with a beneficiation plant that produces polymetallic concentrates. Its 2025 profile reports 13,036 tonnes of contained zinc, down 51.6% from 2024, showing how much one unit’s conditions can change for local reasons. That figure does not describe the Torreón metallurgical circuit and should not replace its own baseline. [Tizapa facilities and 2025 production](https://www.penoles.com.mx/nuestras-operaciones/unidades-mineras/tizapa.html)
+
+At Velardeña, zinc recovery rose from 90.6% to 90.9% after reagent-dosing improvements and a flotation expert system. The report also says advanced process control stabilized milling. This shows that operational changes can affect separate stages and calls for comparing head grade, reagents, recovery and stability rather than crediting every change to an alert or model. [Velardeña capacity and zinc output](https://www.penoles.com.mx/nuestras-operaciones/unidades-mineras/velardena.html)
+
+The Torreón metals unit receives concentrates from Peñoles mines and third parties and turns material into refined metals. Feed origin should therefore remain attached to each process reading because its content and blend can vary. [the refining stages at the Met-Mex complex](https://www.penoles.com.mx/en/our-operations/metals.html)
+
+A digital-support test should link each sample to equipment, operating status, work order and laboratory result. If recovery falls while the plant is stable, I would review feed and dosing. If the decline coincides with a shutdown, I would check the work order before asking for more ore. More milling capacity will not fix an electrolysis failure and could increase inventory without increasing saleable metal. Before scaling, the metallurgical lead should validate cases where an alert changed an action and cases where the intervention would have happened anyway.
+
+The Torreón metals division turns complex concentrates into high-purity metals and concentrates several downstream stages of the chain. The article’s image and dashboard should help identify that activity, not imply that mine data describe the same process. [the metallurgical complex and refined products](https://www.penoles.com.mx/assets/files/reportes/Anuales/en/PEN_IA25-ENG.pdf#page=35)
 
 ## Telling three recoveries apart
 

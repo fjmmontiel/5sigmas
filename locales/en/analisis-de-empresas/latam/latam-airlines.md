@@ -4,7 +4,7 @@ seo_title: LATAM Airlines · The extra ticket an AI assistant sells
 description: Over 52,000 people tried LATAM’s planner in a month. Checkout prices and incremental ticket sales help test its value to the airline.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -41,6 +41,11 @@ In the first case I would calculate the margin on carrying an additional passeng
 ## A recommendation with an expiry time
 
 LATAM said it took three months to put the product into production using Gemini, Vertex AI and curated in-house content. [Google Cloud also describes Cosmos](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders), LATAM’s platform for applying common standards to AI deployments. That infrastructure allows projects to share work. For a passenger, the test comes at checkout.
+
+<figure>
+  <img src="/assets/images/latam-airlines/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="LATAM Airlines check-in desks at Bogotá airport">
+  <figcaption>LATAM Airlines desks in Bogotá in October 2023. Fares and availability can change between an itinerary recommendation and ticket issuance. To establish what the assistant contributed, preserve the offer the traveller saw and the booking they secured.<br><small><a href="https://commons.wikimedia.org/wiki/File:LATAM_check_in_desk.jpg">OhanaUnited</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 A description of the historic centre can remain useful for months. A quote depends on inventory at that instant. I would measure the delay between the enquiry and final validation of the offer. I would record price changes, vanished itineraries and baggage differences between similarly named fares separately.
 
@@ -151,6 +156,18 @@ The chart is hypothetical and represents three experience tests with one hundred
 With a product gate of fifty returning users per hundred, destination suggestions alone would not justify expanding personalisation work. A saved plan clears the threshold and merits a route-level trial, provided users can correct its details. The third state brings more return, but should not scale on that figure alone: the team must check that quotes remain available and travellers complete the planned trip, not merely receive more notifications.
 
 In the real beta, LATAM could compare equivalent route groups with the same inventory and available fares. I would record destination, dates, plan changes, current quote, purchase start, issued booking and later cancellation. I would not attribute a booking to the agent if the user had already started that search in another channel. The test would change my recommendation if return use leads to viable itineraries and net bookings without increasing refunds or service contacts. First-month usage confirms reach; it does not yet establish repeat value or incremental sales.
+
+## The fare changes the cost of rebooking
+
+This case describes a screen that lets a customer review fare rules and cost before confirming a change. LATAM says the final amount appears in My Trips after a new date is selected, and depends on both any change fee allowed by the fare and the price difference between the flights. The support experience therefore needs to show the conditions and price together. [how the change cost is calculated after choosing another date](https://www.latamairlines.com/es/es/help-center/faq/cambios/pasajes/costos-cambios)
+
+The ability to change a ticket is not uniform either. LATAM’s table varies by fare, route and whether the request comes before or after departure. On domestic flights, for example, Basic may allow a change with a fee before departure but no change after it, while Premium Economy may allow changes without a fee in both cases. An interface that says only “change allowed” hides the decisive condition. [fare and timing conditions for changes](https://www.latamairlines.com/es/es/centro-ayuda/preguntas/cambios/pasajes/tu-tarifa-permite-cambiar-el-vuelo)
+
+The airline says a change must be requested before departure. Once a flight has started, a change is possible only if the fare allows it. The travel date and ticket status therefore need to be checked alongside fare conditions rather than inferred from a general notice. [the deadline for requesting a change](https://www.latamairlines.com/mx/es/centro-ayuda/preguntas/cambios/pasajes/plazo-cambios) [the deadline for requesting a change](https://www.latamairlines.com/mx/es/centro-ayuda/preguntas/cambios/pasajes/plazo-cambios)
+
+To test the experience, I would compare an assistant’s answer with the result shown in My Trips for a sample of fares and routes. Each example should record the fee, fare difference, timing window and ticket-use status. The alternative is to direct the customer to self-service, but that does not justify an automatic answer that promises an amount before calculation.
+
+The important measure is the share of questions resolved correctly without prompting a purchase or change the fare does not allow. I would separately review special invitations for free changes because LATAM says they apply only to invited customers and do not alter the general policy. If a restricted offer is presented as a rule for everyone, the assistant creates a false expectation even when its ordinary fare information is correct.
 
 ## When I would change the offer
 

@@ -4,7 +4,7 @@ seo_title: SQM · The truck queue that vanishes from the weighbridge
 description: SQM and Migtra brought arrival forecasts to the unloading bay. Four trucks show how to tell time saved from a queue that has moved elsewhere.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -154,6 +154,18 @@ In [its 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/909037/000090903
 In [its September 2026 results](https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/a6-ksqmx3q2026earningsrele.htm), the company estimated about US&#36;3 billion for 2026 through 2028. Roughly 60% was for Novandino and 20% each for the other two divisions. The total already includes about US&#36;300 million a year of sustaining investment. Adding those roughly US&#36;900 million again over the three years would inflate the budget by almost a third.
 
 In the same update SQM reported nine-month revenue of US&#36;6,340.5 million against US&#36;3,252.4 million in the comparable period. A strong sales year can call for more trucks and longer waits even as forecasts improve. In comparing routes I would hold requests for entry per hour constant and separate days when a bay was closed.
+
+## A shift determines what a voice assistant changes
+
+SQM’s operating scene depends on where information is requested during a shift. A voice assistant would help only if it reduces interruption without hiding uncertainty in safety, maintenance or production. The company describes lithium operations at Salar de Atacama as an industrial chain where output and sales face material changes in volume and price. In 2025 it sold 257.9 thousand tonnes of lithium carbonate equivalent, 24% more than the prior year. [annual lithium sales volume](https://ir.sqm.com/system/files-encrypted/nasdaq_kms/assets/2026/06/08/11-37-39/2025%20Annual%20Report.pdf#page=110)
+
+The fourth-quarter result was more pronounced. SQM reported 66.2 thousand tonnes sold by Nova Andino Litio, 52% above the same quarter of 2024, while its international division reported 67.3 thousand attributable tonnes of spodumene concentrate. These are different flows, so a voice query should clarify which product and operation it concerns before returning a figure. [fourth-quarter volumes by division](https://ir.sqm.com/static-files/b30e61e9-840c-4413-910d-5dc432a12100#page=3)
+
+The same release says the average realized price rose almost 14% quarter over quarter to nearly US$10 per kilogram. That market movement does not show that an assistance system improved a crew’s work. To evaluate the case, I would measure time to find a current instruction, corrected answers by shift and escalations to supervisors rather than infer plant productivity from company revenue. [realized price and market commentary](https://ir.sqm.com/static-files/b30e61e9-840c-4413-910d-5dc432a12100#page=3)
+
+A useful test would preserve the original question, available operating context and source behind the answer. If an operator asks about equipment condition, the response should distinguish a manual, a current procedure and an asset reading. A quick search must not replace a physical inspection or authorize a restart. The responsible person retains the final decision.
+
+The counterfactual matters. If an operator can already reach a terminal quickly, removing voice may add maintenance and noise without reducing delay. If hands are occupied and the same question recurs across shifts, spoken lookup may save time, provided it identifies the asset correctly and returns a verifiable reference. Before expanding, I would compare equivalent tasks by shift and record errors, latency, ambient noise and safety steps that must stay outside automation.
 
 ## What I would request before expansion
 

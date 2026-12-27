@@ -4,7 +4,7 @@ seo_title: Grupo Carso · How many people used the assistant?
 description: Carso launched Coach de Salud in its workplace health programme. How do we distinguish people assessed from those who used the assistant?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -49,6 +49,11 @@ I would ask each site for two quarterly administrative figures. How many shifts 
 ## What the assistant uses
 
 According to [the programme description](https://www.carso.com.mx/wp-content/InformesAnuales/GC2024/actividades-de-sustentabilidad/), Carso uses its MIDO digital assessment system. The assistant takes the resulting profile into account when tailoring recommendations. The same document says that in 2024 the group followed up with more than 60% of people assessed in 2023. The year people entered the programme matters when interpreting that figure.
+
+<figure>
+  <img src="/assets/images/grupo-carso/contexto.jpg" width="1280" height="854" loading="lazy" decoding="async" alt="A pharmacist measuring blood pressure with an upper-arm cuff">
+  <figcaption>A blood pressure check at a pharmacy. An in-person assessment can appear in the records of a health programme even if the participant never opens a digital assistant. Measuring use of Carso’s assistant would require a separate record of that second action.<br><small><a href="https://commons.wikimedia.org/wiki/File:Multicare_Pharmacist_measuring_Blood_Pressure.jpg">Woonjiawei</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/cohorte.html", anim_shell="on") }}
 
@@ -147,6 +152,22 @@ At 250, three quarters do not complete the pathway. The program should not attri
 To evaluate an improvement, fix the assessment cohort, deadline, completed-contact definition and baseline risk. Segment by site, shift and need, publish denominators and compare prior cohorts using the same method. Then measure health indicators with consent and appropriate clinical follow-up. The report offers an aggregate return share, not the protocol or AI impact.
 
 Invest in reminders or Coach only if completed follow-up rises for priority groups without harming access or privacy. More clicks or chat replies do not prove more care. Responsible decisions require telling each person who reviews their data and when to speak with a professional, while the program retains health checks and referral controls.
+
+## A consolidated figure cannot explain each operation
+
+Grupo Carso spans commerce, industry, infrastructure, materials, energy and hydrocarbons. That breadth matters for any internal assistant answering operational questions. A store manual, a plant instruction and a construction contract do not describe the same process or necessarily have the same owner. The annual report lists six divisions and describes CIDEC as a cross-functional platform for engineering, testing, certification and innovation in products and processes. [the divisions and CIDEC’s technical role](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/en/divisiones.html)
+
+The financial scale provides context, but also limits what can be inferred about local results. Consolidated sales in 2025 were Ps. 191,627 million, down 3.2% from 2024, while operating income fell 22%. The same table shows different movements across segments, including industrial growth and a decline in infrastructure and construction. A group-level figure therefore cannot prove that an assistant reduced response time at one operating unit. [2025 sales and segment results](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/datos_financieros.html)
+
+The CEO’s report attributes the revenue change mainly to currency effects and the completion of significant projects, and records Ps. 8,163 million of capital investment during the year. An automation evaluation should separate those drivers from any operational benefit. Faster answers to recurring questions may still help a team when group sales fall, but the result needs to be shown in the process receiving the answer, not inferred from consolidated performance. [the CEO report and 2025 results](https://www.eng.carso.com.mx/wp-content/uploads/sites/3/2026/06/Informe-Anual-2025_GCarso_VF-ENG.pdf#page=16)
+
+The audited statements describe an entity operating across geographies and in commerce, industry, infrastructure and energy. That structure makes version and access control central. A fluent response that blends information from two subsidiaries can still lead to a bad operating decision. Review should preserve the exact source, responsible area and effective date of each instruction. [the entity’s consolidated scope and segments](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/en/estados_financieros.html)
+
+The fourth-quarter release says the commercial division invested in technology platforms, while the period also reflected foreign-exchange effects and the closure of Nacional de Cobre’s Vallejo plant. That detail supports a narrower test than “improve group productivity.” For a store question, I would measure a correct answer, escalation to a person, time to complete the task and differences across formats. [commercial technology platforms and the Vallejo plant closure](https://www.carso.com.mx/wp-content/uploads/2026/02/GCarso-4T25-ESP.pdf#page=1)
+
+I would not treat conversational search as a replacement for a manager’s authority or an approved procedure. A pilot should include repeated questions, a visible source reference and a short route to correct outdated instructions. If the system cannot identify the relevant division, the safe alternative is to ask for context or route the question to a person. Expansion makes sense only when the team can show less search time without more execution errors.
+
+The company profile in the same annual report says the portfolio spans commerce, industry, infrastructure, materials, energy and hydrocarbons. That breadth reinforces why an answer must identify the division before retrieving an instruction. A document useful for a store will not resolve a construction question. [the business portfolio](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/perfil.html)
 
 ## When to expand the pilot
 

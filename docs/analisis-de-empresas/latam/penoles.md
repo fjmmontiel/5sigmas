@@ -4,7 +4,7 @@ seo_title: Industrias Peñoles · La avería y el zinc que faltó
 description: Peñoles incorporó IA a mantenimiento. La caída del zinc refinado en 2025 obliga a separar las averías, la parada anual y la falta de concentrado.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,11 @@ El adjetivo «utilizables» cambia el cálculo. Puede haber un almacén lleno de
 ## Lo que cambió en el tercer trimestre de 2026
 
 El [informe trimestral de la dirección](https://www3.penoles.com.mx/assets/files/reportes/BMV/informe/Informe_Director_3T26.pdf#page=10) permite comprobar qué ocurrió después. Peñoles produjo 51.158 toneladas de zinc afinado entre julio y septiembre de 2026, frente a 45.517 en los mismos meses de 2025. El avance de 5.641 toneladas equivale al 12,4 %. Al ampliar el periodo a los nueve primeros meses cambia el signo. La producción baja de 141.219 a 134.816 toneladas.
+
+<figure>
+  <img src="/assets/images/penoles/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Planta de fundición de zinc de Kamioka, Japón">
+  <figcaption>Planta de zinc en Kamioka, Japón, en 2006. La escala de una instalación ayuda a plantear la pregunta del caso de Peñoles. Para pasar de las horas de avería al metal perdido hay que localizar el equipo que limitó el flujo y comprobar qué otras etapas pudieron seguir trabajando.<br><small><a href="https://commons.wikimedia.org/wiki/File:Kamioka_Mine_zinc_smelting_plant.jpg">もんじゃ</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/penoles/contraste-economico.html", anim_shell="on") }}
 
@@ -160,6 +165,24 @@ El gráfico es hipotético y sigue cien alertas de equipos críticos. Con solo l
 El umbral operativo sería que no más de diez alertas por cada cien lleguen al cierre sin una decisión trazable. Con 54, no ampliaría licencias: primero corregiría identidad de activos y datos de mantenimiento. Con 76, probaría la herramienta en una familia de equipos durante un mes y mantendría la revisión manual. Con 91, se puede plantear otra unidad si las nueve excepciones se resuelven antes de afectar al equipo. Una alerta correcta no prueba por sí sola que el mantenimiento haya evitado un fallo.
 
 Para medir el valor real, compararía activos cubiertos con equipos equivalentes por edad, carga, turno y mantenimiento preventivo. Guardaría fecha de aviso, orden generada, inspección, repuesto utilizado, minutos de parada y causa confirmada. Contaría como evitada una parada solo si el modo de fallo aparece en la inspección y una orden anticipada permitió actuar antes de detener la producción. Separaría fallos sin alerta y avisos falsos para no premiar un sistema que solo genera trabajo adicional. La tesis cambiaría si caen paros imprevistos por mil horas de operación y el costo de inspección no supera la capacidad recuperada.
+
+## El circuito del zinc necesita separar mineral, parada y recuperación
+
+El circuito de zinc no se puede evaluar mirando solo la producción final. El informe de Peñoles dice que en 2025 recibió 548,975 toneladas de concentrados, 11.5% menos que en 2024, y que la carga tratada cayó 14.4% por menor disponibilidad de materia prima y paros correctivos. Esa diferencia obliga a observar la alimentación, la continuidad de cada etapa y el metal recuperado en una misma ventana de operación. [el mapa de operaciones y la cadena de beneficio](https://www.penoles.com.mx/en/our-operations/mining-units/)
+
+La empresa atribuyó parte de las interrupciones a fallas en tostación, lixiviación, lixiviación directa y electrólisis. Si un sistema advierte que cae el rendimiento, el supervisor necesita saber si la causa fue calidad del concentrado, una etapa detenida o un ajuste de proceso. Una alerta sin el equipo ni la orden asociada no permite elegir entre cambiar la alimentación, inspeccionar un reactor o programar una reparación. [las etapas que sufrieron paros correctivos](https://www.penoles.com.mx/en/our-operations/mining-units/)
+
+La descripción oficial de la división minera explica que la cadena comprende extracción, molienda y beneficio, y que sus unidades producen concentrados de zinc, plomo y cobre. Esto ofrece el mapa mínimo para etiquetar muestras y alarmas por etapa. No conviene trasladar un parámetro de molienda a electrólisis solo porque ambos aparecen en el mismo tablero. [la cadena minera de extracción a beneficio](https://www.penoles.com.mx/nuestras-operaciones/unidades-mineras/)
+
+Tizapa es una mina subterránea con planta de beneficio que produce concentrados polimetálicos. Su ficha reporta para 2025 13,036 toneladas de zinc contenido y una reducción de 51.6% frente a 2024, lo que muestra cuánto pueden cambiar las condiciones de una unidad por razones locales. Ese valor no representa el circuito metalúrgico de Torreón y no debe usarse como sustituto de su referencia. [instalaciones y producción 2025 de Tizapa](https://www.penoles.com.mx/nuestras-operaciones/unidades-mineras/tizapa.html)
+
+En Velardeña, la recuperación de zinc pasó de 90.6% a 90.9% después de mejoras en dosificación de reactivos y del sistema experto de flotación. El informe también registra que el sistema de control avanzado estabilizó la molienda. Esta evidencia enseña que una modificación operativa puede afectar etapas diferentes y exige comparar ley de cabeza, reactivos, recuperación y estabilidad, no adjudicar todo el cambio a una alerta o modelo. [capacidad y producción de zinc de Velardeña](https://www.penoles.com.mx/nuestras-operaciones/unidades-mineras/velardena.html)
+
+La unidad de metales de Torreón recibe concentrados propios y de terceros y transforma el material en metales afinados. Por eso el lote de origen debe acompañar la lectura del proceso, ya que el contenido y la mezcla pueden variar. [las etapas de refinación del complejo Met-Mex](https://www.penoles.com.mx/en/our-operations/metals.html)
+
+La prueba de un apoyo digital debería enlazar muestra, equipo, estado de operación, orden de mantenimiento y resultado de laboratorio. Si baja la recuperación pero la planta estuvo estable, revisaría alimentación y dosificación. Si el descenso coincide con una parada, verificaría la orden antes de pedir más mineral. La alternativa de aumentar capacidad de molienda no resuelve una falla en electrólisis y podría elevar inventario sin mejorar el metal vendible. Antes de escalar, el responsable metalúrgico debe validar los casos donde la alerta cambió una acción y los casos donde una intervención habría ocurrido igualmente.
+
+La división metalúrgica de Torreón convierte concentrados complejos en metales de alta pureza y concentra varias etapas finales de la cadena. La foto y el tablero del artículo deben ayudar a reconocer esa actividad, no a sugerir que todos los datos de mina describen el mismo proceso. [complejo metalúrgico y productos afinados](https://www.penoles.com.mx/assets/files/reportes/Anuales/en/PEN_IA25-ENG.pdf#page=35)
 
 ## Cómo distinguir tres recuperaciones distintas
 

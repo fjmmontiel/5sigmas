@@ -4,7 +4,7 @@ seo_title: WEG · ¿Qué hizo vibrar el motor?
 description: Qué cambió en la planta de Honda en Manaos con los sensores de WEG y cómo comprobar si un diagnóstico llega a tiempo para pedir repuestos.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -91,6 +91,11 @@ El proveedor podría proponer conectar los últimos motores a través de una ron
 
 Imaginemos dos motores atornillados a una estructura común. Uno empieza a vibrar y el sensor del otro también registra una subida. Si mantenimiento recibe dos alertas independientes puede acabar inspeccionando dos equipos por una sola incidencia. Mirar qué máquina estaba funcionando cuando cambió la señal da una pista que el valor máximo oculta.
 
+<figure>
+  <img src="/assets/images/weg/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Motor de inducción fijado a una estructura metálica">
+  <figcaption>Un motor de inducción sobre su soporte. Una vibración medida en la carcasa puede transmitirse a través de la base. Antes de pedir un repuesto conviene comparar las señales en el motor y en los equipos vecinos durante el mismo ciclo de carga.<br><small><a href="https://commons.wikimedia.org/wiki/File:Induction_motor.JPG">ZngZng</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/latam/weg/origen.html", anim_shell="on") }}
 
 WEG dice que sus algoritmos de aprendizaje automático reconocen patrones y desviaciones. Entre los indicadores mecánicos enumera desequilibrio, desalineación, fallo avanzado de rodamiento y vibración externa. Otro componente evalúa el consumo energético. [Documentación de la plataforma, página 8](https://static.weg.net/medias/downloadcenter/h3d/he5/WEG-motion-fleet-management-50115180-es.pdf#page=8) y [funciones de IA](https://static.weg.net/medias/downloadcenter/h5b/hc7/WEG-WEGscan-brochure-50135372-es.pdf#page=12).
@@ -174,6 +179,22 @@ Conservaría las órdenes donde la vibración procedía de otro equipo y el moto
 En las discrepancias con el taller distinguiría una recomendación equivocada de una conclusión que aún no se puede comprobar. Si la reparación se pospone hasta la siguiente parada y el motor continúa funcionando, el caso sigue abierto. Si el taller inspecciona el conjunto y encuentra el origen en la máquina contigua, aparece una oportunidad de mejorar la atribución. Pediría el informe original incluso si el sistema produce una versión corregida al conocer el resultado.
 
 Un buen control consistiría en mostrar el mismo historial a una segunda persona con los nombres de los equipos ocultos. Primero vería la señal de un solo sensor. Después recibiría las señales simultáneas de las máquinas próximas y sus horarios de trabajo. El cambio entre ambos dictámenes ayuda a decidir si pagar por un algoritmo distinto o por conectar a la plataforma un equipo que aún se vigila por separado.
+
+## La lectura del motor solo sirve si el sensor queda bien asociado
+
+El caso de WEG vincula un sensor instalado en un motor con una lectura que debe orientar mantenimiento. El manual del WEGscan 100 indica que el sensor se asocia a una jerarquía que identifica instalación, planta y activo, por ejemplo un motor de prueba. Esa relación evita que una lectura correcta se atribuya al equipo equivocado. [registro de instalación, planta y activo](https://static.weg.net/medias/downloadcenter/h8c/h83/WEG_10013462457_QuickInstallationGuide.pdf#page=2)
+
+La hoja del sistema WEG Motion Fleet Management explica que los sensores pueden medir vibración, temperatura, rotación y consumo, y que el software organiza esos datos para apoyar decisiones de mantenimiento. El alcance real depende del sensor y de su instalación. Una recomendación de diagnóstico no debe convertirse en una orden sin revisar el activo y el estado de operación. [parámetros que el sistema asocia al equipo](https://materiais.wegdigital.weg.net/gestao-de-ativos-weg-mfm)
+
+El catálogo de WEG Motor Specialist precisa que su módulo analiza vibración y consumo de motores, y puede avisar sobre desalineación, desequilibrio, rodamientos y lubricación. También exige instalar el sensor conforme a las guías técnicas y registrar los datos del motor en MFM. Esas condiciones son parte del mecanismo, no detalles administrativos que puedan omitirse. [activación del sensor y garantía extendida](https://materiais.wegdigital.weg.net/wegscan100-garantia-estendida)
+
+La guía de instalación documenta límites de ambiente y comunicaciones del sensor, incluida su conectividad Bluetooth y la distancia aproximada hasta la pasarela. En una planta con barreras o interferencia, un hueco de señal puede parecer ausencia de medición saludable. Antes de concluir que un motor está estable, el equipo debe distinguir una lectura normal de un sensor que dejó de reportar. [especificaciones de comunicación y almacenamiento](https://static.weg.net/medias/downloadcenter/h8c/h83/WEG_10013462457_QuickInstallationGuide.pdf#page=2)
+
+WEG también explica que Motor Specialist compara espectro de vibración y curvas de carga para apoyar un diagnóstico, y que el análisis requiere datos adecuados del motor. El equipo de mantenimiento debe conservar la evidencia subyacente y decidir si inspecciona el rodamiento, corrige alineación o revisa lubricación. Una clasificación automática no identifica por sí sola cuál intervención corresponde. [diagnóstico predictivo con sensores WEGscan](https://materiais.wegdigital.weg.net/monitoramento-on-line-com-wegscan)
+
+La prueba económica debe comparar la intervención sugerida con la inspección posterior, el coste de parada y el resultado del activo. Si el sensor genera muchas alertas que no requieren trabajo, la carga de revisar falsos positivos puede superar el tiempo ahorrado. Si anticipa una falla confirmada y permite usar una parada planificada, el beneficio debería aparecer en órdenes de trabajo y disponibilidad, no solo en el panel del proveedor. Antes de instalar a escala, seleccionaría activos críticos y validaría cada alerta con el equipo técnico.
+
+WEGscan 400 se dirige a motores de baja tensión con variador y detecta descargas parciales mientras el motor opera. Es una medición distinta de vibración y temperatura, así que el sistema debe identificar qué sensor generó la alarma antes de sugerir una intervención. [detección de descargas parciales en WEGscan 400](https://digitalesistemas.weg.net/sensor-descargas-parciais-wegscan400)
 
 ## El contrato de la segunda planta
 

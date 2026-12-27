@@ -4,7 +4,7 @@ seo_title: Grupo Aeroportuario del Pacífico · The Tijuana queue
 description: GAP uses 3D sensors at Tijuana. How to test whether a wait forecast allows time to open a lane and which AI features are documented.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -75,6 +75,11 @@ On the public display I would show when the estimate was last updated. A five-mi
 ## A lane that takes ten minutes to open
 
 Suppose five people join every minute and three get through. Start with thirty and ten minutes later there are fifty. A second lane processing three more people per minute lifts capacity to six. With five arrivals a minute, the queue shrinks by one person per minute. It takes another twenty minutes to get back to thirty.
+
+<figure>
+  <img src="/assets/images/grupo-aeroportuario-del-pacifico/contexto.jpg" width="1280" height="1707" loading="lazy" decoding="async" alt="Check-in counters at Malaysia’s KLIA terminal">
+  <figcaption>Context photograph. Check-in counters at Malaysia’s KLIA terminal. Passenger flow moves through service positions that open and close with demand.<br><small><a href="https://commons.wikimedia.org/wiki/File:Check-In%20KLIA.jpg">Craig</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/fila.html", anim_shell="on") }}
 
@@ -151,6 +156,18 @@ At 35, an extra shift could sit idle and pull coverage from baggage or passenger
 A useful test compares forecasts with observed counts by side every 15 minutes. Record p50/p90 waits, opened positions, delays and staff moves between zones. Calculate error by interval and location, using comparable days as a control. GAP’s page confirms bridge geometry but contains no demand data or sensor detail.
 
 Expand forecasting only if it reduces waits without increasing idle hours and maintains coverage on both sides. If it improves the total but misses location, it does not change the staffing plan. The supervisor retains the decision around customs, security and delays. Before buying, request labelled history and test peak hours, weekends and disruption days.
+
+## A queue can move across terminals
+
+GAP’s case concerns where to place staff when two close arrivals push passengers into the same passage area. Tijuana’s Cross Border Xpress adds a distinct flow because passengers can cross directly from the airport to San Diego on a pedestrian bridge. GAP lists airline counters, ground transport and other services on the San Diego side, so one combined headcount cannot show which side is building a delay. [the CBX bridge and services in San Diego](https://www.aeropuertosgap.com.mx/en/tijuana-3/cross-border-xpress/2407-cross-border-xpresss-2.html)
+
+The bridge is 390 feet long and serves travellers seeking to avoid unexpected delays at the San Ysidro and Otay Mesa crossings, according to GAP. That difference between a direct route and nearby land crossings means a forecast should distinguish CBX passengers, other transport users and the control point handling each group. An alert that only says demand is rising does not tell a supervisor where to send agents. The operational decision needs counts by zone and interval, plus the stage of each passenger’s journey, before a post is opened or staff are sent to the other side. [GAP’s reported CBX crossing time and passenger volume](https://www.aeropuertosgap.com.mx/SlideArchivos/IA_GAP_espanol_300518_FINAL_paginas.pdf#page=24)
+
+GAP also records that its TIJ-CBX Passenger Processing Building began operating in 2023. The physical arrangement matters when comparing periods because a new building can change observation points and staff walking times even when total passenger numbers are similar. The source establishes the asset and its opening, but does not show that the building has queue sensors or an installed forecasting system. [the TIJ-CBX passenger building in operation since 2023](https://www.aeropuertosgap.com.mx/es/tijuana/servicios/184-grupo/equipo-directivo.html)
+
+Before expanding a forecasting tool, I would keep flight arrival time, CBX entry, each control point and the time a post actually opens as separate events. If a queue shifts, the comparison must preserve that sequence to distinguish a late alert from a poor staff assignment. Queues at two terminals should not be added as if they were one line, because available staff on one side may not be able to respond in time on the other.
+
+The sensible decision is to test a shift reassignment during a period with close arrivals and measure waiting by zone, open posts, idle staff minutes and passengers who miss planned transport. If the warning gets the time right but the side wrong, I would correct location logic before buying more sensors. If congestion forms between controls, a terminal team may not be the resource that fixes it. The supervisor’s record should show which queue changed, what intervention followed and whether flow returned to its normal range.
 
 ## What supervisors should record
 

@@ -4,7 +4,7 @@ seo_title: Grupo México · Rail and terminal dwell time
 description: How Grupo México uses AI to assemble trains and what the average 21.6 hours that wagons spent in terminals in 2025 can tell us.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -49,6 +49,11 @@ The cited statements leave out the bill for the AI that selects cars. I would re
 ## Three rail measures that changed together
 
 Grupo México reports that train speed increased 11% to 39.5 kilometres per hour in 2025. Train length rose from 1,816 to 1,843 metres. Terminal dwell time reached the 21.6 hours in the headline. These measures cover different parts of the journey. A train can move faster between cities and give back some of the advantage if it takes longer to get ready to leave the next yard. [Grupo México on rail productivity](https://bmv.com.mx/docs-pub/infoanua/infoanua_1554188_2025_1.pdf#page=63).
+
+<figure>
+  <img src="/assets/images/grupo-mexico/contexto.jpg" width="1280" height="977" loading="lazy" decoding="async" alt="A Ferromex locomotive crossing the railway yard in Tepic, Mexico">
+  <figcaption>A Ferromex locomotive crosses the yard at Tepic in 2013. A wagon’s time at the terminal includes what happens before the train departs. A route speed measure leaves out the wait for sorting wagons and assembling the train.<br><small><a href="https://commons.wikimedia.org/wiki/File:Ferromex_4036.JPG">House</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/red.html", anim_shell="on") }}
 
@@ -157,6 +162,24 @@ At 500, the increase is 50 litres per million, enough to investigate and stop au
 The dataset includes fuel issued, net tons, kilometres, route, grade, speed, weather, train and locomotive. Compare the same season, direction and consist, and reserve control trips. The corporate report confirms the system was on 275 locomotives but gives no locomotive baseline or result distribution. Internal measurement must establish return.
 
 Expand automated control only if fuel intensity falls without hurting punctuality, safety or availability. If one route improves and another worsens, restrict use by topographic profile and review assignments. Wagon purchase or return still depends on demand, maintenance and contracts. Logging fuel, ton-km and service delivered keeps the decision separate from group-wide sales.
+
+## Fuel savings need a comparable load
+
+On a railway, diesel use is hard to interpret without distance, hauled weight, route and elevation. Grupo México Transportes says its objective is to move more freight with less fuel and measure efficiency per tonne-kilometre. Its annual report explains that Trip Optimizer automatically adjusts locomotive power to route topography. [emissions comparison by transport mode](https://gmxt.mx/es/calculadora-de-emisiones/)
+
+That mechanism points to a concrete comparison. Before attributing an improvement to a system, I would match trips with similar loads and routes, then separate equipped locomotives from those running without the control. Fuel per tonne-kilometre can fall because a train carries more freight, because the route differs or because a driving intervention changed. Recording only litres per trip would mix these causes. The report counts 275 locomotives with Trip Optimizer in 2023. That is evidence of deployment, not proof of savings on every train. [the number of locomotives using Trip Optimizer](https://gmxt.mx/es/calculadora-de-emisiones/)
+
+The network covers more than 10,000 kilometres of track and connects industrial zones with ports and border crossings. That spread means one recommendation will not have the same value on every route. Track windows, grades, stops and traffic can require an engineer to change the plan. [GMXT’s rail network and terminals](https://gmxt.mx/es/empresas/)
+
+The company site also reports 66,931 million tonne-kilometres transported, an activity measure that helps frame the fleet’s workload. It does not show the fuel consumed by a particular train or the share of trips using the optimizer. That requires a record by locomotive, trip, load and fuel, along with the active software version. [rail activity measured in tonne-kilometres](https://gmxt.mx/es/inicio/)
+
+Safety sets another boundary. The company describes training, audits and operating observations to identify and reduce risk. An efficiency recommendation cannot override a safety instruction or encourage speeds that conflict with route conditions. [locomotive maintenance and inspection yards](https://gmxt.mx/wp-content/uploads/2026/04/reporteAnual_GMXT_2025_12_ENG.pdf#page=133)
+
+The test should compare fuel savings with a similar train while keeping delivery, safety and payload as constraints. If diesel per tonne-kilometre falls but waiting, locomotive hours or incidents rise, the operating result may be worse. If the difference disappears after controlling for route and weight, the answer lies in train composition or planning rather than wider optimizer deployment. Each metric should retain the trip and conditions under which it was calculated.
+
+GMXT reported 2.74 litres per thousand gross tonne-kilometres in Florida in 2025. That is a useful reference for asking what enters the calculation, although it should not be directly compared with net tonnes on another route. The metric and geography need to stay together. [GMXT port and terminal services](https://gmxt.mx/en/companies/)
+
+GMXT’s market-information portal lists the 2025 annual report and quarterly reports. For a results review, the document date and version should remain attached to the evidence used by each team because metrics in an earlier presentation may belong to another period. [the official market-report index](https://gmxt.mx/es/informacion-cnbv-y-bmv/)
 
 ## The half-empty departure
 

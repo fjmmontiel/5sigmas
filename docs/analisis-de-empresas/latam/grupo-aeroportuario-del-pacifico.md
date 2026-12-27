@@ -4,7 +4,7 @@ seo_title: Grupo Aeroportuario del Pacífico · La fila de Tijuana
 description: GAP utiliza sensores 3D en Tijuana. Cómo medir si una previsión de espera permite abrir otro puesto a tiempo y qué funciones de IA están documentadas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -93,6 +93,11 @@ En la pantalla pública mostraría cuándo se actualizó la última estimación.
 
 Supongamos que entran cinco personas por minuto y pasan tres. Si se empieza con treinta, a los diez minutos ya hay cincuenta. Un segundo puesto que atienda a otras tres personas por minuto eleva la capacidad a seis. Con cinco entradas por minuto, la fila se reduce a razón de una persona por minuto. Harán falta veinte minutos más para volver a treinta.
 
+<figure>
+  <img src="/assets/images/grupo-aeroportuario-del-pacifico/contexto.jpg" width="1280" height="1707" loading="lazy" decoding="async" alt="Mostradores de facturación en la terminal KLIA de Malasia">
+  <figcaption>Fotografía de contexto. Mostradores de facturación en la terminal KLIA de Malasia. El flujo de pasajeros pasa por puestos que abren y cierran según la demanda.<br><small><a href="https://commons.wikimedia.org/wiki/File:Check-In%20KLIA.jpg">Craig</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-aeroportuario-del-pacifico/fila.html", anim_shell="on") }}
 
 El mismo aviso puede tener resultados distintos según dónde esté el personal. Si hay un equipo disponible a dos minutos, la fila alcanza 34 personas. Si hay que trasladarlo desde otra zona, conviene medir qué espera se genera en el puesto que deja atrás. Contaría los minutos acumulados por los pasajeros de ambos espacios.
@@ -168,6 +173,18 @@ Con 35, un turno adicional podría quedar ocioso y desplazar cobertura de equipa
 La prueba útil compara pronóstico con conteos observados por lado y cada 15 minutos. También registra espera p50/p90, aperturas de puesto, retrasos y viajes de personal entre zonas. El error se calcula por intervalo y lugar, con un control de días parecidos. La página de GAP confirma la geometría del puente, pero no contiene datos de demanda ni detalle de sensores.
 
 Ampliar una herramienta de previsión tendría sentido si reduce esperas sin aumentar horas ociosas y mantiene cobertura a ambos lados. Si solo mejora el total pero falla la ubicación, no cambia el plan de turnos. El supervisor conserva la decisión ante aduanas, seguridad y retrasos. Antes de comprar, pedir histórico etiquetado y medir una prueba en hora punta, fin de semana y contingencia.
+
+## La espera se traslada entre terminales
+
+El caso de GAP trata la distribución de personal cuando dos vuelos próximos concentran viajeros en una zona de paso. En Tijuana, CBX añade un flujo distinto al de la terminal ordinaria porque permite a pasajeros del aeropuerto cruzar directamente hacia San Diego por un puente peatonal. La ficha de GAP sitúa los mostradores, transporte y servicios del lado de San Diego, así que un total agregado de personas no indica dónde se está formando la demora. [puente CBX y servicios en la terminal de San Diego](https://www.aeropuertosgap.com.mx/en/tijuana-3/cross-border-xpress/2407-cross-border-xpresss-2.html)
+
+El puente mide 390 pies y atiende a viajeros que quieren evitar demoras imprevistas en los cruces de San Ysidro y Otay Mesa, según GAP. Esa diferencia entre una ruta directa y los cruces terrestres vecinos hace que la previsión deba separar quién conecta con CBX, quién usa otro transporte y qué control está atendiendo a cada grupo. Una alerta que solo diga que “sube la demanda” no permite trasladar agentes al lugar correcto. El supervisor necesita conteos por zona, intervalos y etapa del recorrido antes de abrir un puesto o enviar personal al otro lado. [la conexión CBX y el tiempo de cruce reportados por GAP](https://www.aeropuertosgap.com.mx/SlideArchivos/IA_GAP_espanol_300518_FINAL_paginas.pdf#page=24)
+
+La empresa también registra como hito operativo el Edificio Procesador de Pasajeros TIJ-CBX, que comenzó a funcionar en 2023. Esto importa para comparar periodos porque una nueva distribución física puede cambiar los puntos de observación y los trayectos del personal aunque el volumen total sea parecido. La fuente describe el activo y su puesta en marcha, pero no prueba que ese edificio tenga sensores de cola o un pronosticador instalado. [edificio procesador TIJ-CBX en operación desde 2023](https://www.aeropuertosgap.com.mx/es/tijuana/servicios/184-grupo/equipo-directivo.html)
+
+Antes de ampliar una herramienta de previsión, mantendría separado el tiempo de llegada de cada vuelo, la entrada a CBX, el paso por cada control y la apertura efectiva de un puesto. Si la fila se desplaza, la comparación debe conservar esa secuencia para distinguir una predicción tardía de una asignación incorrecta. Las colas de dos terminales no se deben sumar como si fueran una sola fila, porque un equipo disponible en un lado puede no responder a tiempo en el otro.
+
+La decisión razonable es probar primero una reasignación de turnos en una franja con vuelos cercanos y medir espera por zona, puestos abiertos, minutos de personal ocioso y pasajeros que no alcanzan el transporte previsto. Si el aviso acierta el momento, pero falla el lado, corregiría la lógica de ubicación antes de comprar más sensores. Si el problema aparece entre controles, el personal de sala puede no ser el recurso que lo resuelve. El registro del supervisor debe dejar visible qué cola cambió, qué intervención se hizo y si el flujo volvió a su nivel habitual.
 
 ## Qué decisión debería dejar registrada el supervisor
 

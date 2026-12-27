@@ -4,7 +4,7 @@ seo_title: Suzano · Quién recupera quince horas de formación
 description: Suzano atribuye a Ana Maria quince horas menos de formación en cocción de celulosa. Cómo cambia el ahorro al contar alumnos, instructores y apoyo en planta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -173,6 +173,20 @@ El [formulario 20-F de Suzano](https://www.sec.gov/Archives/edgar/data/909327/00
 En el mismo documento el presupuesto aprobado para 2026 asciende a 10.947,4 millones de reales. Otra cifra que merece leerse por separado son los [411,4 millones de financiación aprobada por el BNDES](https://www.suzano.com.br/noticia/bndes-aprova-411-milhoes-para-suzano-ampliar-modernizacao-das-fabricas). El anuncio asigna 280 millones a maquinaria y equipos con conexión y supervisión remota y 131,4 millones a investigación y desarrollo tecnológico. La aprobación de financiación permite saber para qué se puede pedir dinero. El gasto ejecutado se comprobaría en los pagos de los proyectos correspondientes.
 
 Para calcular cuánto cuesta Ana Maria pediría a tecnología la factura incremental del servicio y al responsable de cocción las horas que dedica a validar respuestas y retirar documentos. Una parte del gasto puede reaparecer cada mes aunque nadie compre un activo nuevo. Las cifras de inversión y financiación anteriores dejan sin identificar cuánto corresponde al asistente.
+
+## La anomalía necesita una orden y un equipo identificados
+
+Suzano presenta su Sala Vision como un centro de prevención y respuesta que vigila cerca de 3,200 activos industriales en Limeira. El sistema reúne mantenimiento y operación, emite alertas ante anomalías y guarda un historial para priorizar acciones por criticidad y riesgo. Ese mecanismo encaja con un caso de fábrica donde una respuesta tiene que llevar al operario hasta una instrucción de proceso concreta y a la persona que puede actuar.
+
+La nota describe integración entre Operación, Mantenimiento, Inspección e Ingeniería, y señala que las alertas llegan por canales corporativos seguros. La formación técnica también importa cuando el sistema cambia la manera de consultar procedimientos. Suzano incluyó Limeira en sus plazas de prácticas y aprendizaje, con funciones ligadas a logística, sostenibilidad y suministros industriales. La tecnología puede ordenar una investigación, pero el historial solo sirve si identifica el equipo, el síntoma y el estado de la orden. El operador necesita distinguir una anomalía en el digestor de una desviación en otra línea y confirmar que la instrucción corresponde al turno actual. [formación técnica disponible en Limeira](https://www.suzano.com.br/noticia/suzano-abre-inscricoes-para-jovem-aprendiz-estagio-tecnico-e-estagio-superior)
+
+Limeira también figura entre las unidades incluidas en un proyecto de modernización industrial financiado por BNDES. Para el proceso descrito en el artículo, cualquier cambio de activos hace especialmente importante versionar procedimientos, porque una pregunta sobre una configuración previa no debe orientar al personal bajo una condición nueva. [modernización de activos industriales en Limeira](https://www.suzano.com.br/noticia/bndes-aprova-451-milhoes-para-suzano-modernizar-unidades-industriais)
+
+En otra unidad, Suzano informa el uso de robots autónomos para trasladar fardos de celulosa, con formación del personal y un despliegue que se evaluará gradualmente. Es un ejemplo de que automatización y capacitación operan juntas. No permite asumir que el mismo equipo o sistema está instalado en Limeira, pero sí señala qué debe acompañar una ampliación: responsable de operación, entrenamiento, seguridad y criterio para detener el flujo. [robots y capacitación en Ribas do Rio Pardo](https://www.suzano.com.br/noticia/suzano-adota-robos-autonomos-em-ribas-do-rio-pardo-ms)
+
+Para valorar una asistencia digital, mediría cuánto tarda el técnico en localizar la instrucción correcta, cuántas alertas requieren visita, cuántas órdenes se abren y si la intervención evita una parada no planificada. Una alternativa sin IA puede ser un catálogo de procedimientos actualizado con búsqueda simple. Si ofrece la misma rapidez y trazabilidad, esa opción costaría menos y sería más fácil de mantener.
+
+La decisión de extender el sistema debería descansar en eventos revisados por el equipo de planta, no en la cantidad de notificaciones. Una falsa alarma consume atención, mientras una alerta ignorada puede retrasar la intervención. Compararía la tasa de detección con la de eventos reales y dejaría constancia del cierre técnico. Solo así se puede separar el aporte del monitoreo de una mejora debida a mantenimiento rutinario o a un cambio de producción.
 
 ## El presupuesto para el siguiente curso
 

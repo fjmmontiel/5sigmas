@@ -4,7 +4,7 @@ seo_title: Vale · Three hours for the motor on mill 03
 description: At Vale Day 2026 an assistant linked energy use and motor vibration in Tubarão. What the simulation showed and what still needs measuring.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ That question emerged from a simulation Carlos Medeiros, Vale’s vice president
 ## One plant inside a mining group
 
 Vale sells iron ore and related products including pellets made by binding fine particles together. It also produces copper and nickel. Group net operating revenue rose 0.9% from US&#36;38.056 billion in 2024 to US&#36;38.403 billion in 2025. [2025 annual report, page 33](https://www.vale.com/documents/d/guest/relatorio-anual-2025_14042026#page=33).
+
+<figure>
+  <img src="/assets/images/vale/contexto.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="Inside a concentrator with milling equipment">
+  <figcaption>Inside a concentrator in Canada. The case of Vale’s mill 03 requires two records covering the same period. Motor consumption can be compared across shifts only when the tonnage that passed through the equipment is also known.<br><small><a href="https://commons.wikimedia.org/wiki/File:Concentrator_Mill_%283843148857%29.jpg">Phil Whitehouse</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 The small change in the total hides two large moves. Iron Ore Solutions lost US&#36;1.314 billion of revenue and Vale Base Metals gained US&#36;1.661 billion. Within the first division, pellet sales fell from US&#36;5.921 billion to US&#36;4.396 billion. Vale reports declines in both price and volume sold. [Form 20-F, revenue by product](https://vale.com/documents/d/guest/form-20-f-2025-en#page=118).
 
@@ -157,6 +162,24 @@ A technician would compare vibration, temperature, load and consumption with tha
 Early inspection costs maintenance time and may cause a stop. Waiting can turn a planned check into a failure, although Vale does not quantify an avoided failure here. I would separate inspection hours, production downtime, spare used and realized cost. I would also review alerts that found no wear and cases closed without inspection. One correct recommendation cannot establish the system’s value.
 
 Vale showed a sequence linking consumption, vibration, estimated cost and human approval. To support the utility claim, a pilot would need to show that alerts lead to documented inspections within the deadline and that the team finds a verifiable condition. If 72 hours pass without inspection or false alerts consume maintenance windows, I would not expand yet. I would change the decision when the signal-to-intervention chain is auditable.
+
+## A useful alert links energy, vibration and a maintenance window
+
+The Tubarão demonstration described in the original report links an energy deviation with mill-motor vibration and a proposed inspection. At its model plant, Vale documents an AI layer supervising hundreds of variables and adjusting the process, with cameras and thousands of automated instruments. That Itabira evidence shows industrial monitoring infrastructure, although it does not prove the same deployment at Tubarão. [the model plant and its automated instruments](https://www.vale.com/w/vale-opens-model-plant-in-itabira-with-ai-applied-to-operations?assetEntryId=12613667)
+
+Vale and ABB plan to replicate technology from the Itabira model plant at other ore-processing sites. The company describes sensors, automation and AI tracking more than 400 process variables in real time. That route to expansion leaves a clear condition for the mill case: validate the signal against asset data and maintenance history before opening a work order. [ABB and Vale’s digital integration across ore plants](https://www.vale.com/w/vale-and-abb-form-strategic-alliance-to-accelerate-digital-transformation/-/categories/1968800)
+
+Vale requires assets to have an established taxonomy, priority and maintenance strategy, with changes incorporated into multiyear resource planning. That control helps an alert point to an approved asset and intervention rather than a generic recommendation. [asset classification and maintenance strategy](https://vale.com/documents/d/guest/vps-manual#page=30)
+
+Vale’s agreement with ABB describes a broader digital transformation partnership and says Itabira productivity rose 25% after implementation began in 2024. That provides an organizational path for scaling, yet every site decision still needs asset-level validation. A company-wide programme cannot replace checking whether the indicated bearing caused the vibration. [Vale and ABB’s digital operations partnership](https://www.vale.com/pt/w/vale-e-abb-firmam-alianca-estrategica-para-acelerar-transformacao-digital)
+
+The operating alternative is to keep the current specialist-report and planner workflow. The assistant earns its place only if it shortens the time from deviation to a verified work order without causing unnecessary stops. I would compare matched alerts, inspection findings, downtime avoided and false positives, while retaining the original trend and human approval record.
+
+The decision should remain bounded by the demonstration’s status. Vale presented a simulation on stage and said it is working to scale the model. That is useful evidence of a mechanism and workflow, not proof of deployed performance across the company. Before extending the practice, a site team should test the proposed action against its maintenance history and confirm the result after inspection.
+
+Vale also presents its geotechnical monitoring centres as an application for observing risk conditions with radar, cameras, drones and alarms. This is another continuous-monitoring task, although it concerns geotechnical safety rather than diagnosis of the Tubarão mill. [geotechnical monitoring and unmanned equipment](https://vale.com/en/esg/technology)
+
+Vale’s innovation page says some technologies integrated into operating systems aim to reduce corrective maintenance and replace manual inspections in risk areas. That is separate from the mill simulation, but it helps define a scaling criterion: integration with real work and safety validation. [technologies integrated into operations](https://vale.com/innovation)
 
 ## The next mill
 

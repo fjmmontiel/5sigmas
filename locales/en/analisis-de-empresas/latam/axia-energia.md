@@ -4,7 +4,7 @@ seo_title: AXIA Energia · Four thousand obligations and one date change
 description: AXIA Energia invested R$1.8 million in Sigma to track about 4,000 environmental obligations. How would it spot a new deadline?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -166,6 +166,20 @@ A condition can change after a license renewal, authority decision or asset modi
 The error can cost an investment delay, corrective spend, a penalty or a restricted operating authorization. AXIA says Sigma monitors obligations and can anticipate risks, but the announcement gives no confirmed alerts, fines avoided, hours saved or tool audit. I would measure overdue obligations without evidence, alerts confirmed by owners, review time and reopened cases per hundred files. I would compare similar teams and risk classes without confusing task closure with acceptance by an authority.
 
 The decision to extend the R$1.8 million investment depends on Sigma reducing repeated work and making risk more visible without lowering evidence quality. If it only automates search while specialists rebuild the source elsewhere, expected savings do not materialize. If it approaches 90 ready files and critical reopenings fall, management could extend it with change control. The thesis requires an auditable receipt for each obligation, not just a consolidated screen.
+
+## An owner must verify the permit, asset and deadline
+
+AXIA describes Sigma as a tool for integrating environmental permits, conditions and contracts that were spread across systems. The launch note says the portfolio exceeds 400 operating licences, generates about 4,000 environmental conditions and represents more than R$300 million in environmental investment. Automation may help find obligations, but the decision depends on mapping each requirement to an asset, owner and deadline. [fire prevention near transmission lines](https://axia.com.br/w/axia-investe-alerta-risco-queimadas)
+
+The Sigma project brief specifies that the solution should extract, classify and analyse PDF information by geography, deadlines, renewals, contractors and environmental-agency conditions. It also calls for configurable dashboards and reports. Those fields give a team a concrete checklist before treating a result as a completed obligation. [ESG criteria and contractor oversight](https://axia.com.br/w/projeto-esg-fornecedores)
+
+AXIA’s corporate risk policy describes oversight of emerging technological, regulatory, climate and social-environmental risks, with reporting to governance based on impact and time horizon. In Sigma, a due date is not just a calendar alert when an asset may need a permit to keep operating. The owner must confirm the document, applicable condition and uploaded evidence before closing the task. [governance and emerging-risk monitoring](https://axia.com.br/documents/d/guest/politica-gestao-riscos-controles-internos#page=6)
+
+AXIA’s vegetation-management system is a different preventive-analysis case. The company says it combines AI, LiDAR, drones and satellite imagery to measure vegetation proximity to conductors, and that in 2025 monitoring 1,000 km avoided estimated costs of about R$5 million. The result depends on action at specific locations, not on the map alone. [vegetation-risk measurement and 2025 result](https://axia.com.br/en/w/axia-energia-usa-metodologia-inovadora-para-monitorar-vegeta%C3%A7%C3%A3o-em-sua-rede-de-transmiss%C3%A3o)
+
+AXIA also describes water-resource management with quality analysis under environmental standards and basin monitoring. A water condition and a right-of-way trimming action need different evidence and equipment, even if they appear in one environmental register. [water-quality monitoring and resource management](https://axia.com.br/esg/meio-ambiente/recursos-hidricos)
+
+The evaluation should follow selected obligations from source document to field closure. I would measure correctly extracted deadlines, current documents, assigned owners, timely responses and classification corrections. The alternative is a well-maintained calendar and document repository. If Sigma speeds up search without improving traceability or timeliness, the group has another platform to operate without proving the benefit that justifies it.
 
 ## Evidence of a visit
 
