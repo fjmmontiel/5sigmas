@@ -4,7 +4,7 @@ seo_title: LATAM Airlines · El billete que añade el asistente de IA
 description: Más de 52.000 personas probaron el planificador de LATAM en un mes. El precio al pagar y los billetes adicionales permiten evaluar su valor para la aerolínea.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -58,6 +58,11 @@ En el primer caso calcularía el margen de transportar a un pasajero adicional. 
 ## Una recomendación con hora de caducidad
 
 LATAM explicó que tardó tres meses en poner la solución en producción con Gemini, Vertex AI y contenido propio seleccionado. [Google Cloud describe además Cosmos](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders), la plataforma de LATAM que aplica criterios comunes al despliegue de IA. Esa infraestructura permite compartir trabajo entre proyectos. Para el pasajero la prueba llega cuando abre la pantalla de pago.
+
+<figure>
+  <img src="/assets/images/latam-airlines/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Mostradores de facturación de LATAM Airlines en el aeropuerto de Bogotá">
+  <figcaption>Mostradores de LATAM Airlines en Bogotá en octubre de 2023. Entre recomendar un itinerario y emitir el billete pueden cambiar el precio y la disponibilidad. Para comprobar qué añadió el asistente hay que conservar la oferta que vio el viajero y la reserva que consiguió.<br><small><a href="https://commons.wikimedia.org/wiki/File:LATAM_check_in_desk.jpg">OhanaUnited</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 Una descripción del centro histórico puede conservar su utilidad durante meses. Una cotización depende del inventario disponible en ese instante. Mediría el tiempo entre la consulta y la comprobación final de la oferta. Guardaría por separado los cambios de precio, los itinerarios que desaparecen y las diferencias de equipaje entre dos tarifas con nombres parecidos.
 
@@ -168,6 +173,18 @@ El gráfico es hipotético y representa tres pruebas de experiencia con cien usu
 Con una puerta de producto de cincuenta usuarios recurrentes por cada cien, la sugerencia de destinos no justificaría ampliar el trabajo de personalización. El plan guardado cruza el umbral y amerita un ensayo por ruta, siempre que los usuarios puedan corregir los datos. El tercer estado logra más retorno, pero no se debería escalar solo por esa cifra: hay que comprobar que las cotizaciones siguen disponibles y que el usuario termina el viaje planeado, no que recibe más notificaciones.
 
 En la beta real, LATAM podría comparar grupos de rutas equivalentes con el mismo inventario y precio disponible. Registraría destino, fechas, cambios de plan, cotización vigente, apertura de compra, reserva emitida y cancelación posterior. No atribuiría una reserva al agente si el usuario ya había iniciado esa búsqueda por otro canal. La prueba cambiaría mi recomendación si la repetición conduce a itinerarios viables y reservas netas sin elevar reembolsos o contactos de servicio. La métrica de primer mes confirma que hubo uso; no establece todavía utilidad recurrente ni ventas incrementales.
+
+## Una tarifa cambia el coste de la replanificación
+
+El artículo plantea una pantalla que permita revisar la tarifa y el coste antes de confirmar una modificación. LATAM indica que el precio final se consulta en Mis viajes después de seleccionar la nueva fecha, y que depende tanto del cargo de cambio que permita la tarifa como de la diferencia entre ambos vuelos. Esa regla hace que el sistema de atención tenga que mostrar condiciones y precio juntos. [cálculo del coste al seleccionar otra fecha](https://www.latamairlines.com/es/es/help-center/faq/cambios/pasajes/costos-cambios)
+
+La posibilidad de modificar un pasaje tampoco es uniforme. La tabla de LATAM diferencia la tarifa, la ruta y si la solicitud llega antes o después de la salida. En vuelos domésticos, por ejemplo, Basic puede admitir un cambio con cargo antes del vuelo pero no después, mientras que Premium Economy puede admitirlo sin cargo en ambas situaciones. Una interfaz que muestre solo “cambio permitido” oculta la condición decisiva. [condiciones por tarifa y momento de solicitud](https://www.latamairlines.com/es/es/centro-ayuda/preguntas/cambios/pasajes/tu-tarifa-permite-cambiar-el-vuelo)
+
+La compañía indica que el cambio debe pedirse antes de la salida. Una vez iniciado el vuelo, solo se puede solicitar si la tarifa lo permite. Por eso la fecha y el estado del viaje deben revisarse junto con la condición tarifaria, no inferirse de un aviso general. [plazo para pedir un cambio](https://www.latamairlines.com/mx/es/centro-ayuda/preguntas/cambios/pasajes/plazo-cambios) [plazo para pedir un cambio](https://www.latamairlines.com/mx/es/centro-ayuda/preguntas/cambios/pasajes/plazo-cambios)
+
+Para probar la experiencia, compararía la respuesta del asistente con el resultado que aparece en Mis viajes para una muestra de tarifas y rutas. Cada ejemplo debe registrar si se aplicó cargo, diferencia tarifaria, ventana temporal y estado de uso del boleto. La alternativa es enviar al cliente a la pantalla de autoservicio, pero eso no justifica una respuesta automática que prometa un importe sin calcularlo.
+
+La cifra que importa es la proporción de consultas resueltas correctamente sin inducir una compra o un cambio que la tarifa no permite. Revisaría aparte las invitaciones especiales a cambios sin costo, porque LATAM especifica que aplican solo a personas invitadas y no modifican la política general. Si una oferta condicionada se presenta como regla para todos, el asistente habrá creado una expectativa falsa aunque la información sobre tarifas ordinarias sea correcta.
 
 ## Cuándo cambiaría la oferta
 

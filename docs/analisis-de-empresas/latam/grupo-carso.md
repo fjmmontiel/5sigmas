@@ -4,7 +4,7 @@ seo_title: Grupo Carso · ¿Cuántas personas usaron el asistente?
 description: Carso lanzó Coach de Salud dentro de su programa de salud laboral. ¿Qué distingue a las personas evaluadas de quienes usaron la IA?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -66,6 +66,11 @@ A cada centro le pediría dos cifras administrativas por trimestre. Cuántos tur
 ## Qué información utiliza el asistente
 
 Según [la descripción del programa](https://www.carso.com.mx/wp-content/InformesAnuales/GC2024/actividades-de-sustentabilidad/), Carso emplea la estrategia digital MIDO para las valoraciones. El asistente tiene en cuenta ese perfil al personalizar sus recomendaciones. En el mismo documento, el grupo cuenta que en 2024 dio seguimiento a más del 60 % de las personas valoradas en 2023. El año de entrada en el programa importa al interpretar esa cifra.
+
+<figure>
+  <img src="/assets/images/grupo-carso/contexto.jpg" width="1280" height="854" loading="lazy" decoding="async" alt="Medición de presión arterial con un tensiómetro de brazo">
+  <figcaption>Medición de la presión arterial en una farmacia. Una valoración presencial puede quedar registrada en un programa de salud sin que la persona abra un asistente digital. Para medir el uso del de Carso habría que localizar esa segunda acción por separado.<br><small><a href="https://commons.wikimedia.org/wiki/File:Multicare_Pharmacist_measuring_Blood_Pressure.jpg">Woonjiawei</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-carso/cohorte.html", anim_shell="on") }}
 
@@ -164,6 +169,22 @@ Con 250, tres cuartas partes no completan la ruta. El programa no debería atrib
 Para evaluar una mejora, fijar cohorte de valoración, fecha límite, definición de contacto completado y riesgo basal. Segmentar resultados por lugar, turno y necesidad, publicar denominadores y comparar con cohortes anteriores bajo el mismo método. Después medir indicadores de salud con consentimiento y seguimiento clínico adecuado. El reporte ofrece un porcentaje agregado de retorno, no el protocolo ni el impacto de IA.
 
 La inversión en recordatorios o Coach se amplía si sube el seguimiento completado de grupos prioritarios sin empeorar acceso ni privacidad. Si solo aumentan clics o respuestas al chat, no se puede afirmar más atención. La decisión responsable exige que cada persona sepa quién revisa sus datos y cuándo debe hablar con un profesional, mientras el programa conserva controles de salud y derivación.
+
+## Una cifra consolidada no explica cada operación
+
+Grupo Carso agrupa comercio, industria, infraestructura, materiales, energía e hidrocarburos. Esa diversidad importa para cualquier asistente interno que responda consultas operativas: un manual de tienda, una instrucción de planta y un contrato de obra no describen el mismo proceso ni comparten necesariamente el mismo responsable. El informe corporativo enumera seis divisiones y ubica CIDEC como plataforma transversal de ingeniería, pruebas, certificación e innovación para nuevas soluciones y procesos. [las divisiones y el papel técnico de CIDEC](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/en/divisiones.html)
+
+La escala financiera ofrece contexto, pero también un límite para inferir resultados locales. En 2025 las ventas consolidadas fueron 191,627 millones de pesos, 3.2% menos que en 2024, mientras la utilidad operativa cayó 22%. La misma tabla muestra movimientos distintos entre segmentos, con crecimiento industrial y caída de infraestructura y construcción. Por eso un indicador general no puede probar que un asistente haya reducido tiempos en una unidad concreta. [ventas y resultados por segmento en el informe 2025](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/datos_financieros.html)
+
+La carta del director atribuye la variación de ingresos principalmente a tipo de cambio y conclusión de proyectos relevantes, y señala 8,163 millones de pesos de inversión en activo fijo durante el ejercicio. Para evaluar una automatización, separaría esos cambios de cualquier beneficio operativo. Una mejora de respuesta en una consulta recurrente puede ser útil aunque el grupo tenga menos ventas, pero debe demostrarse con el proceso que recibe la respuesta, no con el resultado consolidado. [la carta del director y los resultados de 2025](https://www.eng.carso.com.mx/wp-content/uploads/sites/3/2026/06/Informe-Anual-2025_GCarso_VF-ENG.pdf#page=16)
+
+Los estados financieros auditados describen una entidad que opera en varias geografías y mantiene actividades comerciales, industriales, de infraestructura y energía. Esa estructura vuelve central el control de versiones y permisos. Una respuesta que mezcle información de dos filiales puede parecer fluida y aun así inducir una decisión errónea. La revisión debe conservar la fuente exacta, el área propietaria y la fecha de vigencia de cada instrucción. [alcance consolidado y segmentos de la entidad](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/en/estados_financieros.html)
+
+La nota de resultados del cuarto trimestre reportó que la división comercial invirtió en plataformas tecnológicas, aunque el periodo también estuvo afectado por el tipo de cambio y por el cierre de una planta de Nacional de Cobre. Ese detalle permite formular una prueba más acotada que “mejorar la productividad del grupo”. En una consulta de tienda, mediría respuesta correcta, escalamiento a una persona, tiempo hasta cerrar la tarea y diferencias entre formatos. [plataformas tecnológicas comerciales y cierre de Planta Vallejo](https://www.carso.com.mx/wp-content/uploads/2026/02/GCarso-4T25-ESP.pdf#page=1)
+
+No trataría una búsqueda conversacional como sustituto de la autoridad del gerente o de un procedimiento aprobado. El piloto debe incluir una muestra de consultas repetidas, respuestas con referencia visible y un camino corto para corregir instrucciones obsoletas. Si la consulta no puede identificar su división, la alternativa segura es pedir contexto o derivar la pregunta. La expansión solo tiene sentido cuando el equipo puede demostrar menos tiempo de búsqueda sin más errores de ejecución.
+
+El perfil corporativo del mismo informe recuerda que la cartera abarca comercio, industria, infraestructura, materiales, energía e hidrocarburos. Esa lista refuerza por qué una respuesta debe identificar la división antes de recuperar una instrucción. Un documento útil para una tienda no resuelve una pregunta de construcción. [composición de la cartera de negocios](https://www.carso.com.mx/wp-content/InformesAnuales/GC2025/content/perfil.html)
 
 ## Cuándo extender el piloto
 

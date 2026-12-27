@@ -4,7 +4,7 @@ seo_title: AXIA Energia · Cuatro mil obligaciones y una fecha que cambia
 description: AXIA Energia invirtió 1,8 millones de reales en Sigma para seguir unas 4.000 obligaciones ambientales. ¿Cómo detectaría una fecha nueva?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -183,6 +183,20 @@ Una condicionante puede cambiar tras renovar una licencia, una resolución de au
 El error puede costar retraso de inversión, gasto correctivo, sanción o una autorización operativa limitada. AXIA dice que Sigma monitorea obligaciones y puede anticipar riesgos, pero el anuncio no indica alertas verdaderas, multas evitadas, horas ahorradas o auditoría de la herramienta. Mediría obligaciones vencidas sin evidencia, avisos confirmados, tiempo de revisión y reaperturas por cada cien expedientes. Compararía equipos y obligaciones de riesgo semejante, sin confundir cierre de tarea con cumplimiento aceptado por autoridad.
 
 La decisión de ampliar la inversión de R$1,8 millón depende de que Sigma reduzca trabajo repetido y haga más visible el riesgo sin rebajar la calidad de evidencia. Si automatiza búsqueda pero especialistas reconstruyen la fuente fuera del sistema, el ahorro esperado no se materializa. Si se acerca a 90 expedientes listos y bajan reaperturas críticas, la dirección podría extenderlo con control de cambio. La tesis exige un recibo auditable por obligación, no solo una pantalla consolidada.
+
+## El responsable debe verificar permiso, activo y plazo
+
+AXIA describe Sigma como una herramienta para integrar licencias, condicionantes y contratos ambientales que estaban repartidos entre sistemas. La nota de lanzamiento informa que el portafolio supera 400 licencias, produce alrededor de 4,000 condicionantes y representa más de R$300 millones de inversiones ambientales. La automatización puede ayudar a localizar obligaciones, pero la decisión depende de asociar cada requisito con el activo, el responsable y la fecha límite. [prevención y alerta ante incendios próximos a la red](https://axia.com.br/w/axia-investe-alerta-risco-queimadas)
+
+La ficha del proyecto Sigma especifica que la solución debe extraer, clasificar y analizar información de PDFs según ubicación geográfica, plazos, renovaciones, empresas contratadas y condiciones del organismo ambiental. También plantea tableros e informes configurables. Eso ofrece una lista concreta de campos que debe comprobar un equipo antes de tratar un resultado como obligación cumplida. [criterios ESG y control de contratistas](https://axia.com.br/w/projeto-esg-fornecedores)
+
+La política corporativa de riesgos describe la supervisión de riesgos emergentes tecnológicos, regulatorios, climáticos y socioambientales, con reporte a la gobernanza según impacto y horizonte temporal. En Sigma, una fecha de vencimiento no es solo una alerta de calendario si el activo depende de permisos para seguir operando. La persona responsable debe confirmar el documento, la condición aplicable y la evidencia cargada antes de cerrar la tarea. [gobernanza y seguimiento de riesgos emergentes](https://axia.com.br/documents/d/guest/politica-gestao-riscos-controles-internos#page=6)
+
+El sistema de gestión de vegetación de AXIA muestra un caso diferente de análisis preventivo. La empresa informa que combina IA, LiDAR, drones e imágenes satelitales para medir proximidad entre vegetación y conductores, y que en 2025 el monitoreo de 1,000 kilómetros evitó costes estimados en cerca de R$5 millones. El resultado depende de una intervención en puntos concretos, no del mapa como tal. [medición de riesgo de vegetación y resultado de 2025](https://axia.com.br/en/w/axia-energia-usa-metodologia-inovadora-para-monitorar-vegeta%C3%A7%C3%A3o-em-sua-rede-de-transmiss%C3%A3o)
+
+AXIA también mantiene una gestión de recursos hídricos con análisis de calidad según normas ambientales y seguimiento de cuencas. Una condición hídrica y una poda de servidumbre requieren evidencias y equipos distintos, aunque ambos aparezcan en un registro ambiental común. [monitoreo de calidad y recursos hídricos](https://axia.com.br/esg/meio-ambiente/recursos-hidricos)
+
+La evaluación debe revisar un conjunto de obligaciones desde su documento fuente hasta el cierre en campo. Mediría fechas encontradas correctamente, documentos vigentes, responsables asignados, avisos atendidos a tiempo y correcciones por clasificación errónea. La alternativa es un calendario y un repositorio documental bien mantenidos. Si Sigma solo acelera la búsqueda sin mejorar trazabilidad ni puntualidad, el grupo conserva una nueva plataforma sin demostrar el beneficio que justifica operarla.
 
 ## La evidencia de una visita
 

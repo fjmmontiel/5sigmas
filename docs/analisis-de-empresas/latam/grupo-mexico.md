@@ -4,7 +4,7 @@ seo_title: Grupo México · Las 21,6 horas que un vagón pasa en la terminal
 description: Cómo aplica Grupo México la IA a la formación de trenes y qué explican las 21,6 horas que los vagones pasaron de media en las terminales en 2025.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -66,6 +66,11 @@ En los estados citados falta la factura de la IA que selecciona los vagones. Par
 ## Tres medidas del ferrocarril que se movieron a la vez
 
 Grupo México informa de que en 2025 la velocidad de los trenes aumentó un 11 % hasta 39,5 kilómetros por hora. La longitud pasó de 1.816 a 1.843 metros. La estancia en terminales se situó en las 21,6 horas del titular. Son tres medidas de partes diferentes del recorrido. Un tren puede avanzar más deprisa entre dos ciudades y perder parte de la ventaja si tarda más en quedar listo para salir del siguiente patio. [Grupo México, productividad ferroviaria](https://bmv.com.mx/docs-pub/infoanua/infoanua_1554188_2025_1.pdf#page=63).
+
+<figure>
+  <img src="/assets/images/grupo-mexico/contexto.jpg" width="1280" height="977" loading="lazy" decoding="async" alt="Locomotora de Ferromex en el patio ferroviario de Tepic, México">
+  <figcaption>Una locomotora de Ferromex atraviesa el patio de Tepic en 2013. El tiempo de un vagón en la terminal incluye lo que sucede antes de que arranque el tren. Medir solo la velocidad en ruta deja fuera la espera para clasificar y formar la composición.<br><small><a href="https://commons.wikimedia.org/wiki/File:Ferromex_4036.JPG">House</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-mexico/red.html", anim_shell="on") }}
 
@@ -174,6 +179,24 @@ Con 500, el aumento es 50 litros por millón, suficiente para investigar y deten
 El conjunto de datos incluye litros de abastecimiento, toneladas netas, kilómetros, ruta, pendiente, velocidad, clima, tren y locomotora. Comparar misma temporada, dirección y composición, y reservar recorridos de control. El informe corporativo acredita la presencia del sistema en 275 máquinas, pero no aporta base por locomotora ni distribución de resultados. La medición interna decide si hay retorno.
 
 Extender el control automático se justifica si baja intensidad de combustible sin deteriorar puntualidad, seguridad o disponibilidad. Si mejora una ruta y empeora otra, restringir por perfil topográfico y revisar la asignación. La compra o devolución de vagones sigue condicionada por demanda, mantenimiento y contratos. Registrar combustible, t-km y servicio entregado permite que la decisión no dependa de ventas consolidadas del grupo.
+
+## El ahorro por tonelada exige una carga comparable
+
+En un ferrocarril, el gasto de diésel no se puede interpretar sin la distancia, el peso remolcado, la ruta y el perfil de elevación. Grupo México Transportes describe como objetivo llevar más carga con menos combustible y medir la eficiencia por tonelada-kilómetro. El informe anual explica que Trip Optimizer regula automáticamente la potencia de la locomotora de acuerdo con la topografía. [cálculo de emisiones por tipo de transporte](https://gmxt.mx/es/calculadora-de-emisiones/)
+
+Ese mecanismo sugiere una comparación concreta. Antes de atribuir una mejora a un sistema, emparejaría viajes con carga y trayecto semejantes y separaría locomotoras equipadas de las que operan sin el control. El dato de consumo por tonelada-kilómetro puede caer porque el tren transportó más carga, porque el recorrido fue distinto o por una intervención de conducción. Registrar solo litros por viaje confundiría esas causas. El informe contabiliza 275 locomotoras con Trip Optimizer en 2023, una señal de despliegue, no una prueba causal de ahorro en cada tren. [número de locomotoras con Trip Optimizer](https://gmxt.mx/es/calculadora-de-emisiones/)
+
+La red tiene más de 10,000 kilómetros de vías y conecta zonas industriales con puertos y cruces fronterizos. Esa dispersión hace que una recomendación idéntica no tenga el mismo valor en cada recorrido. Las ventanas de vía, pendientes, paradas y condiciones de tráfico pueden exigir que el maquinista cambie el plan. [cobertura ferroviaria y terminales de GMXT](https://gmxt.mx/es/empresas/)
+
+El sitio corporativo también informa 66,931 millones de toneladas-kilómetro transportadas, una medida de actividad que ayuda a contextualizar el trabajo de la flota. La cifra no dice cuánto combustible consumió un tren concreto ni demuestra qué proporción corresponde a viajes con el optimizador. Para eso se requiere un registro por locomotora, viaje, carga y combustible, además de la versión de software activa. [actividad ferroviaria expresada en toneladas-kilómetro](https://gmxt.mx/es/inicio/)
+
+La seguridad constituye otro límite de decisión. La empresa describe capacitación, auditorías y observaciones operativas para detectar y mitigar riesgos. Un algoritmo de conducción eficiente no debe invalidar una orden de seguridad ni incentivar velocidades que no respeten las condiciones del trayecto. [mantenimiento de locomotoras y patios de inspección](https://gmxt.mx/wp-content/uploads/2026/04/reporteAnual_GMXT_2025_12_ENG.pdf#page=133)
+
+La prueba debería revisar ahorro frente a un tren comparable y mantener entregas, seguridad y carga útil como restricciones. Si baja el diésel por tonelada-kilómetro pero aumentan esperas, horas de locomotora o incidentes, el balance operativo puede empeorar. Si la diferencia desaparece al controlar ruta y peso, la respuesta está en composición o planificación del tren, no en ampliar el optimizador. La decisión debe conservar el viaje y las condiciones bajo las que se calculó cada indicador.
+
+En sus resultados de 2025, GMXT registró 2.74 litros por miles de toneladas-kilómetro brutas en Florida. Es una referencia útil para preguntar qué entra en el cálculo, aunque no se debe comparar directamente con las toneladas netas de otra ruta. La métrica y su geografía tienen que permanecer juntas. [servicios portuarios y de terminal de GMXT](https://gmxt.mx/en/companies/)
+
+El portal de información de mercado mantiene disponible el reporte anual 2025 y los informes trimestrales. Para una revisión de resultados, la fecha y versión del archivo deben quedar en la evidencia que usa cada equipo, porque las métricas de una presentación anterior pueden pertenecer a otro periodo. [índice oficial de reportes de mercado](https://gmxt.mx/es/informacion-cnbv-y-bmv/)
 
 ## El tren que sale medio vacío
 

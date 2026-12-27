@@ -4,7 +4,7 @@ seo_title: WEG · What made the motor shake?
 description: What changed at Honda’s Manaus plant with WEG sensors and how to test whether a diagnosis arrives in time to order spare parts.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -73,6 +73,11 @@ A supplier might propose collecting data from the last motors on a smartphone ro
 ## A vibration can come from outside
 
 Imagine two motors bolted to a shared frame. One starts to vibrate and the other sensor also registers a rise. If maintenance receives two independent alerts it may end up inspecting two machines for a single incident. Knowing which motor was running when the signal changed provides a clue that peak vibration hides.
+
+<figure>
+  <img src="/assets/images/weg/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="An induction motor attached to a metal frame">
+  <figcaption>An induction motor on its support. Vibration measured on the casing can travel through the base. Before ordering a spare, compare readings on the motor and neighbouring equipment during the same load cycle.<br><small><a href="https://commons.wikimedia.org/wiki/File:Induction_motor.JPG">ZngZng</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/weg/origen.html", anim_shell="on") }}
 
@@ -157,6 +162,22 @@ I would retain orders where another machine caused vibration and the motor remai
 In disagreements with the workshop I would distinguish an incorrect recommendation from one that cannot yet be checked. If repair is deferred to the next shutdown and the motor continues running, the case stays open. If the workshop examines the assembly and finds the source in the adjacent machine, there is an opportunity to improve attribution. I would request the original report even if the system produces a corrected version after learning the outcome.
 
 A useful check would show the same history to a second reviewer with machine names withheld. First they would see the signal from a single sensor. Then they would receive simultaneous signals from nearby machines and their work schedules. The change between assessments helps determine whether to pay for a different algorithm or to connect a machine still monitored separately.
+
+## A motor reading matters only when the sensor maps to the right asset
+
+The WEG case connects a sensor on a motor to a reading intended to guide maintenance. WEGscan 100’s installation guide says the sensor is associated with a hierarchy identifying the facility, plant and asset, such as a test motor. That mapping helps prevent a correct reading from being assigned to the wrong machine. [facility, plant and asset registration](https://static.weg.net/medias/downloadcenter/h8c/h83/WEG_10013462457_QuickInstallationGuide.pdf#page=2)
+
+WEG Motion Fleet Management material says sensors can measure vibration, temperature, rotation and power consumption, while the software organizes these readings to support maintenance decisions. Actual coverage depends on the sensor and installation. A diagnostic recommendation should not become a work order without checking the asset and operating condition. [the parameters associated with an asset](https://materiais.wegdigital.weg.net/gestao-de-ativos-weg-mfm)
+
+The WEG Motor Specialist brochure says its module analyses motor vibration and power use and can warn about misalignment, imbalance, bearings and lubrication. It also requires installing the sensor according to technical guidance and registering motor data in MFM. Those are part of the mechanism, not administrative details to skip. [sensor activation and extended warranty](https://materiais.wegdigital.weg.net/wegscan100-garantia-estendida)
+
+The installation guide documents environmental and communication limits, including Bluetooth and approximate range to the gateway. In a plant with barriers or interference, a communication gap can look like a healthy asset with no new reading. Before concluding that a motor is stable, the team must distinguish a normal value from a sensor that stopped reporting. [communication and storage specifications](https://static.weg.net/medias/downloadcenter/h8c/h83/WEG_10013462457_QuickInstallationGuide.pdf#page=2)
+
+WEG also explains that Motor Specialist compares vibration spectra and load curves to support diagnosis, and that the analysis needs suitable motor data. Maintenance staff should retain the underlying evidence and decide whether to inspect the bearing, correct alignment or check lubrication. An automatic classification cannot identify the right intervention by itself. [predictive diagnosis with WEGscan sensors](https://materiais.wegdigital.weg.net/monitoramento-on-line-com-wegscan)
+
+The economic test should compare a suggested intervention with the later inspection, downtime cost and asset outcome. If the sensor produces many alerts that need no work, the review burden can exceed saved time. If it anticipates a confirmed failure and enables planned downtime, the benefit should appear in work orders and availability, not only in a vendor dashboard. Before broad installation, I would select critical assets and validate each alert with the technical team.
+
+WEGscan 400 targets low-voltage motors driven by inverters and detects partial discharges while the motor is running. This differs from vibration and temperature readings, so a system must identify which sensor produced an alarm before suggesting an intervention. [partial-discharge detection with WEGscan 400](https://digitalesistemas.weg.net/sensor-descargas-parciais-wegscan400)
 
 ## The second plant’s contract
 

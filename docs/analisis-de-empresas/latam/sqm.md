@@ -4,7 +4,7 @@ seo_title: SQM · La cola de camiones que desaparece de la báscula
 description: SQM y Migtra llevaron las previsiones de llegada a la zona de descarga. Cuatro camiones muestran cómo distinguir el tiempo que se gana de la cola que se desplaza.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -171,6 +171,18 @@ En [el formulario 20-F de 2025](https://www.sec.gov/Archives/edgar/data/909037/0
 En [los resultados de septiembre de 2026](https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/a6-ksqmx3q2026earningsrele.htm), la compañía estimó unos 3.000 millones de dólares para el periodo 2026 a 2028. De ellos, alrededor del 60 % correspondía a Novandino y un 20 % a cada una de las otras dos divisiones. El total ya incluye unos 300 millones anuales de inversión de sostenimiento. Añadir de nuevo esos 900 millones aproximados de los tres años inflaría el presupuesto casi un tercio.
 
 En la misma actualización SQM comunicó ingresos de 6.340,5 millones de dólares en nueve meses frente a 3.252,4 millones en el periodo comparable. Un año de ventas elevadas puede justificar más vehículos y empeorar las esperas aun cuando mejore cada previsión. Para comparar rutas mantendría fijo el número de camiones por hora que solicita acceso y separaría los días en que estuvo cerrado uno de los muelles.
+
+## El turno decide qué cambia en una conversación de voz
+
+La escena operativa de SQM depende del lugar donde se consulta información durante el turno. Un asistente de voz solo sería útil si reduce la interrupción sin esconder incertidumbre en seguridad, mantenimiento o producción. La compañía describe la operación de litio en el Salar de Atacama como una cadena industrial con producción y ventas sujetas a cambios importantes de volumen y precio. En 2025 vendió 257.9 mil toneladas equivalentes de carbonato de litio, 24% más que el año anterior. [volumen anual de ventas de litio](https://ir.sqm.com/system/files-encrypted/nasdaq_kms/assets/2026/06/08/11-37-39/2025%20Annual%20Report.pdf#page=110)
+
+El resultado del cuarto trimestre fue más abrupto. SQM reportó ventas de 66.2 mil toneladas para Nova Andino Litio, 52% más que en el mismo trimestre de 2024, mientras la unidad internacional reportó 67.3 mil toneladas de concentrado de espodumeno atribuible. Son flujos distintos y una consulta de voz debe aclarar a qué producto y operación se refiere antes de responder con una cifra. [volúmenes del cuarto trimestre por unidad](https://ir.sqm.com/static-files/b30e61e9-840c-4413-910d-5dc432a12100#page=3)
+
+La misma fuente informa que el precio medio realizado subió cerca de 14% trimestre contra trimestre hasta casi US$10 por kilogramo. Ese movimiento de mercado no demuestra que un sistema de asistencia haya mejorado el trabajo de una cuadrilla. Para evaluar el caso, mediría tiempo hasta hallar una instrucción vigente, respuestas corregidas por turno y derivaciones a supervisión, en lugar de extrapolar los ingresos corporativos a productividad de planta. [precio realizado y comentario de mercado](https://ir.sqm.com/static-files/b30e61e9-840c-4413-910d-5dc432a12100#page=3)
+
+Una prueba útil conservaría la pregunta original, el contexto operativo disponible y la fuente que sustentó la respuesta. Si el operador pregunta por una condición de equipo, la respuesta debe distinguir manual, procedimiento vigente y lectura del activo. Una búsqueda rápida no debe sustituir la inspección física ni autorizar el reinicio de un equipo. La decisión final sigue perteneciendo a la persona responsable del área.
+
+El contrafactual es importante. Si se elimina la voz y el operario ya consulta un terminal con rapidez, la inversión puede añadir mantenimiento y ruido sin reducir demora. Si las manos están ocupadas y la pregunta se repite en varios turnos, una consulta hablada puede ahorrar tiempo, siempre que identifique correctamente el equipo y devuelva una referencia verificable. Antes de extenderla, compararía tareas equivalentes por turno y registraría errores, latencia, ruido ambiental y pasos de seguridad que no deben automatizarse.
 
 ## Qué pediría antes de ampliar el servicio
 

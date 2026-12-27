@@ -4,7 +4,7 @@ seo_title: Vale · Tres horas para el motor del molino 03
 description: En Vale Day 2026 un asistente relacionó el consumo eléctrico y la vibración de un motor en Tubarão. Qué ocurrió en la simulación y qué queda por medir.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ La pregunta salió de una simulación que Carlos Medeiros, vicepresidente de Ope
 ## Una planta dentro de una minera
 
 Vale vende mineral de hierro y productos derivados, entre ellos los pellets que se fabrican aglomerando partículas finas. También produce cobre y níquel. Los ingresos operativos netos del grupo pasaron de 38.056 millones de dólares estadounidenses en 2024 a 38.403 millones en 2025, un crecimiento del 0,9 %. [Informe anual de 2025, página 33](https://www.vale.com/documents/d/guest/relatorio-anual-2025_14042026#page=33).
+
+<figure>
+  <img src="/assets/images/vale/contexto.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="Interior de una planta concentradora con equipos de molienda">
+  <figcaption>Interior de una concentradora en Canadá. El caso del molino 03 de Vale requiere mirar dos registros de la misma franja horaria. El consumo del motor solo permite comparar turnos si se conoce también cuántas toneladas pasaron por el equipo.<br><small><a href="https://commons.wikimedia.org/wiki/File:Concentrator_Mill_%283843148857%29.jpg">Phil Whitehouse</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 La pequeña variación del total oculta dos movimientos grandes. Iron Ore Solutions perdió 1.314 millones de dólares de ingresos y Vale Base Metals ganó 1.661 millones. Dentro de la primera división, las ventas de pellets bajaron de 5.921 a 4.396 millones de dólares. Vale explica que cayeron el precio y el volumen vendido. [Formulario 20-F, ingresos por producto](https://vale.com/documents/d/guest/form-20-f-2025-en#page=118).
 
@@ -174,6 +179,24 @@ El técnico compararía vibración, temperatura, carga y consumo con la línea b
 Inspeccionar pronto consume tiempo de mantenimiento y puede causar una parada. Esperar demasiado puede convertir una revisión planificada en avería, aunque Vale no cuantifica un fallo evitado en el caso presentado. Separaría horas de inspección, horas de parada productiva, repuesto utilizado y costo realizado. También revisaría alertas que no encontraron desgaste y las que se cerraron sin revisar. Una recomendación acertada no determina por sí sola el valor del sistema.
 
 Vale mostró una secuencia entre consumo, vibración, costo estimado y aprobación humana. Para sostener la tesis de utilidad, un piloto tendría que demostrar que los avisos llevan a inspecciones documentadas dentro del plazo y que se encuentra una condición verificable. Si se alcanza 72 horas sin inspección o las falsas alarmas consumen ventanas, no ampliaría todavía. Cambiaría la decisión cuando la cadena de señal a intervención tenga evidencia auditable.
+
+## La alerta útil enlaza energía, vibración y ventana de parada
+
+La prueba del molino de Tubarão, descrita en el informe original, conecta un desvío de consumo eléctrico con vibración del motor y una inspección propuesta. Vale documenta en Itabira una planta modelo donde una capa de IA supervisa cientos de variables y ajusta el proceso, apoyada por cámaras y miles de instrumentos automatizados. Esa evidencia muestra infraestructura industrial de monitoreo, aunque no prueba el mismo despliegue en Tubarão. [la planta modelo y sus instrumentos automatizados](https://www.vale.com/w/vale-opens-model-plant-in-itabira-with-ai-applied-to-operations?assetEntryId=12613667)
+
+La alianza de Vale y ABB plantea replicar gradualmente en otras plantas de mineral las soluciones tecnológicas aplicadas en Itabira. La empresa describe sensores, automatización e IA que siguen más de 400 variables del procesamiento en tiempo real. Esa ruta de expansión deja una condición clara para el caso del molino: validar la señal con los datos del activo y la historia de mantenimiento antes de abrir una orden. [la integración digital entre ABB y las plantas de mineral](https://www.vale.com/w/vale-and-abb-form-strategic-alliance-to-accelerate-digital-transformation/-/categories/1968800)
+
+Vale exige que los activos tengan taxonomía, prioridad y estrategia de mantenimiento definidas, además de incorporar cambios al plan plurianual de recursos. Ese control ayuda a que una alerta de molino apunte a un activo y una intervención aprobados, no a una recomendación genérica. [clasificación de activos y estrategia de mantenimiento](https://vale.com/documents/d/guest/vps-manual#page=30)
+
+El acuerdo de Vale con ABB describe un programa más amplio de transformación digital y señala que la productividad en Itabira subió un 25% después del inicio de la implementación en 2024. Puede orientar una expansión, pero cada decisión en planta exige confirmar la condición del equipo. Un programa de toda la compañía no sustituye la comprobación de que el rodamiento señalado causó la vibración. [la alianza digital de Vale y ABB](https://www.vale.com/pt/w/vale-e-abb-firmam-alianca-estrategica-para-acelerar-transformacao-digital)
+
+La alternativa operativa es conservar el flujo actual de informe técnico y aprobación del planificador. El asistente solo aporta valor si reduce el tiempo entre desvío y orden validada sin provocar paradas innecesarias. Compararía alertas equivalentes, hallazgos de inspección, horas de indisponibilidad evitadas y falsos positivos, guardando la tendencia original y la aprobación humana.
+
+La conclusión debe respetar el alcance de la demostración. Vale presentó una simulación en un evento y dijo que trabaja para escalar el modelo. Eso aporta evidencia del mecanismo y del flujo de trabajo, pero no demuestra rendimiento desplegado en toda la empresa. Antes de extenderlo, el equipo del sitio debe contrastar la acción propuesta con el historial de mantenimiento y comprobar el resultado tras la inspección.
+
+Vale también presenta sus centros de monitoreo geotécnico como una aplicación para observar condiciones de riesgo con radares, cámaras, drones y alarmas. Es otra tarea de vigilancia continua, aunque corresponde a seguridad geotécnica y no al diagnóstico del molino de Tubarão. [monitoreo geotécnico y equipos no tripulados](https://vale.com/en/esg/technology)
+
+La página de innovación de Vale señala que ciertas tecnologías integradas a los sistemas operativos buscan reducir mantenimiento correctivo y reemplazar inspecciones manuales en áreas de riesgo. Esa es una lógica distinta de la simulación del molino, pero ayuda a definir el criterio de escala: integración con el trabajo real y validación de seguridad. [tecnologías integradas en operaciones](https://vale.com/innovation)
 
 ## El siguiente molino
 
