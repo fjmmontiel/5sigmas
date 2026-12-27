@@ -4,7 +4,7 @@ seo_title: Enel and AI · What an hour of wind is worth
 description: How to assess Enel Green Power’s control room assistant in Spain using available wind, grid constraints and electricity measured at the delivery point.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -146,6 +146,14 @@ To evaluate the assistant, compare eligible incidents with equivalent historical
 The error also has an operational cost. Restarting before ruling out a fault can damage equipment or compromise safety. Waiting too long can miss a generation window. Human confirmation remains valuable when the recommendation identifies verifiable evidence and records why the operator acted or declined. The system should support a reviewable decision, not erase operator judgement.
 
 If recovered energy does not appear on the meter or settle, it should not be presented as captured value. If metered MWh match the instruction and improve against a comparable baseline without more incidents, the operational case is stronger. The 2023 report only establishes the assistant’s description. This hypothetical account specifies the evidence needed to connect an intervention with energy and revenue.
+
+## How much generation an earlier repair can recover
+
+Enel describes AI as decision support in renewable generation. Its investor presentation includes AI support for wind and solar control-room operators and weather forecasting to optimize production ([ESG Focus for Investors](https://www.enel.com/content/dam/enel-com/documenti/investitori/ESG-Focus-for-investors-2026.pdf#page=54)). The mechanism is more than an algorithm forecasting a fault. Value depends on joining sensor data with operator interpretation and access to technicians and spare parts when an alert arrives.
+
+In its 2026–2028 roadmap, Enel says it will accelerate AI tools for productivity and digitize core activities, while more than 75% of planned new capacity is expected to come from wind and dispatchable technologies such as batteries ([2026–2028 strategic plan](https://www.enel.com/media/explore/search-press-releases/press/2026/02/enel-2026-2028-strategic-plan)). That makes availability management relevant, although future capacity does not prove that a particular AI application increases delivered MWh. Enel SpA’s financial statements say predictive analysis can optimize energy flows and support decisions, and that the group is refining tools to oversee risks from AI systems ([2025 financial statements](https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2025/annuali/en/enel-spa-financial-statements_2025.pdf#page=40)).
+
+Compared with reactive maintenance, an early warning lets teams choose a work window before production is lost. Compared with a fixed schedule, it may avoid unnecessary work, but an inaccurate prediction can trigger wasted visits or miss real degradation. To measure this case, Enel would need to report faults identified early, turbine availability, interventions that prevented outages and MWh preserved, alongside false positives. The cited material describes capability and governance, not causal results attributed to a specific model or wind farm.
 
 ## When the trip pays for itself
 

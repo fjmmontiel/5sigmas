@@ -4,7 +4,7 @@ seo_title: Omterra and Siemens Energy · AI during a power outage
 description: How to test the Orlando grid lab and when the order of repairs changes. Orders, revenue and margins at Siemens Energy in fiscal 2026.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -76,6 +76,11 @@ Keeping both the time of observation and the time of availability would allow a 
 
 The [Orlando lab description](https://www.siemens-energy.com/global/en/home/stories/grid-ai-lab-orlando.html) places work on models before their integration into the Noedra digital environment. A buyer could ask for two different demonstrations. In the first, the team reconstructs a storm and highlights locations that could lose power. In the second, a utility shows which decisions it changed with that information and whose electricity came back sooner. The second requires a specific network, its equipment and its staff.
 
+<figure>
+  <img src="/assets/images/siemens-energy/contexto.jpg" width="1280" height="850" loading="lazy" decoding="async" alt="Utility workers repair power lines after Hurricane Dolly in Texas">
+  <figcaption>Power line repairs in South Padre Island, Texas, after Hurricane Dolly in 2008. Before dispatch, it helps to know which sections crews can restore from the ground and which require a lift like the one shown here.<br><small><a href="https://commons.wikimedia.org/wiki/File:FEMA_-_37334_-_Utility_workers_working_on_power_lines_in_Texas.jpg">Barry Bahler / FEMA</a> · <a href="https://www.fema.gov/photo-video-audio-use-guidelines">Public domain (US)</a></small></figcaption>
+</figure>
+
 Some work was already automated before the laboratory opened. [Siemens markets distribution automation equipment](https://www.siemens.com/en-us/products/distribution-automation/) capable of locating a fault, isolating it and restoring supplies to sections that remain healthy. Siemens and Siemens Energy are distinct companies. The former’s catalogue helps describe the alternative facing a forecasting provider. It does not establish that its equipment is part of the Orlando project.
 
 The [SICAM FASE manual](https://cache.industry.siemens.com/dl/files/562/109752562/att_935037/v1/SICAM_FASE_EN_MANUAL_2_50.pdf#page=16) describes a limit that is easy to miss in a demonstration. An alternative source can take only as much load as its capacity allows. On a map, two streets may appear equally close to a backup line. Once the load already carried by that line is taken into account, one of the proposed transfers may prove infeasible. The map shows a possible path. The load reading helps determine whether the utility can rely on it.
@@ -139,6 +144,14 @@ The last variation retains both interruptions and delays the permanent repair un
 Alongside the average I would request the distribution of outage durations by service point. A gain of several thousand minutes concentrated in a large neighbourhood can leave the wait at the far end of a rural branch unchanged. I would record how many customers remain without power at each shift change and how often the same premises appear on that list across storms. That evidence changes the discussion between the utility and the team setting dispatch priorities.
 
 To audit an electric utility credibly after a severe storm, an analyst must demand granular timestamped logs rather than broad annual system averages. Regulators and buyers should request feeder records separating automated switching minutes, street-level visual patrol duration, safety clearance waiting intervals, and actual customer re-energization timestamps. Analysts should also request exact counts of brief re-interruptions excluded from annual reliability indices and compare matched feeders under comparable wind speeds to isolate how much restoration time automation genuinely saves versus faster field crew deployment.
+
+## What Orlando can test before the next storm
+
+The Orlando Grid AI Lab addresses a physical challenge in the electricity system. Utilities need to combine telemetry from connected assets with aerial imagery and geospatial data to plan, operate and recover the grid when faults occur. At the lab’s April 2026 opening, Siemens Energy said the space adds 6,000 square feet and will work with customers to train and validate models before operational deployment ([Grid AI Lab story](https://www.omterra.com/global/en/home/stories/grid-ai-lab-orlando.html?sitc=wwsei10002)). The decision invests in data and applied testing. It does not promise that a model will manage a live grid by itself.
+
+The company places the lab within a broader offering. Its technical story on AI in generation explains how market and weather forecasts can be combined with generation models to inform plant decisions ([AI in generation](https://www.omterra.com/global/en/home/stories/ai-power-generation.html?sitc=wwsei10002)). Its industrial AI page describes context-aware agents analyzing information from plants, grids and machines ([industrial AI](https://www.omterra.com/global/en/home/use-cases/industrial-ai.html?sitc=wwsei10002)). Separately, the Camlin acquisition adds sensor, analytics and fault-detection capability for electricity networks ([Camlin acquisition](https://www.omterra.com/content/omterra/global/en/home/press-releases/siemens-energy-expands-capabilities-with-camlin-group-acquisition.html)). Siemens Energy’s grid-modernization page describes digital twins as a way to anticipate wear and test scenarios, though its page now redirects to Omterra during the brand transition ([grid modernization](https://www.omterra.com/global/en/home/energy-transition/strategies/grid-modernization-expansion.html?sitc=wwsei10002)).
+
+The alternative is to rely only on protection rules and scheduled maintenance. Those systems are interpretable and dependable under expected conditions, while renewables and variable loads create new combinations. A lab can test scenarios in a controlled environment and help determine which signals justify action. The company introduced the AI Lab in its Q2 shareholder materials ([Q2 FY26 letter](https://assets.siemens-energy.com/dam/352bf02e-bbc1-4061-b00d-b45200cd6b3b/2026-05-22-Shareholder-Letter-Q2-FY2026_EN-pdf_Original%20file.pdf#page=3)). Its later update places Noedra and the Grid AI Lab within a wider digital-grid services push ([Q4 FY26 presentation](https://assets.siemens-energy.com/dam/991522b0-f8bd-4c08-bc2a-b4ff00538589/2026-11-11_Q4_Analyst_presentation_final_-pdf_Original%20file.pdf#page=13)). The company has not published accuracy or outage-reduction metrics attributable to the lab, so 6,000 square feet describes installed capacity, not validated grid impact.
 
 ## How I would put the laboratory to the test
 

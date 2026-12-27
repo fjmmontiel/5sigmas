@@ -4,7 +4,7 @@ seo_title: Equinor · ¿De quién son los 130 millones de dólares?
 description: Equinor atribuye valor a la IA en mantenimiento, pozos y sísmica. El caso de Johan Sverdrup permite separar el ahorro de los socios y la parte del operador.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -87,6 +87,11 @@ Una desviación de cien barriles diarios tiene una interpretación distinta si l
 
 Equinor comunicó que vigila más de 700 máquinas rotativas con 24.000 sensores repartidos entre sus instalaciones. Atribuyó al mantenimiento predictivo 120 millones de dólares de valor desde 2020. El periodo es decisivo. Dividir esos 120 millones acumulados entre los 130 millones de un solo ejercicio daría una supuesta cuota anual del mantenimiento que la fuente no publica. [Equinor, alcance y valor del seguimiento de equipos](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million).
 
+<figure>
+  <img src="/assets/images/equinor/contexto.jpg" width="1280" height="1024" loading="lazy" decoding="async" alt="Plataforma P2 de Johan Sverdrup, identificada con Equinor, vista en Haugesund">
+  <figcaption>Plataforma P2 de Johan Sverdrup en Haugesund, Noruega, en 2021. En alta mar, un aviso de desgaste puede cambiar el siguiente envío de repuestos. Su valor depende de si llega antes de que se cierre la carga.<br><small><a href="https://commons.wikimedia.org/wiki/File:Johan_Sverdrup_P2_16-2_Equinor_-_Haugesund,_Norway_2021-08-06.jpg">Ryan Hodnett</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
+
 Hege Skryseth, vicepresidenta ejecutiva de Tecnología, Digital e Innovación en el momento del anuncio, explicó que el trabajo industrial utiliza principalmente aprendizaje automático aplicado a datos operativos. En una máquina, la parte interesante del aviso es el tiempo que deja para actuar. Un modelo puede identificar la misma anomalía dos días antes de una parada programada o dos minutos antes de que el equipo deje de funcionar. Los aciertos contarían igual en un registro de detección. Las opciones del equipo de mantenimiento serían muy diferentes. [Descripción de la tecnología por Equinor](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million).
 
 {{ include_html("snippets/analisis-de-empresas/europa/equinor/aviso.html", anim_shell="on") }}
@@ -162,6 +167,14 @@ Supongamos que un consorcio podía comprometer 40 millones de dólares para perf
 Para comprobar la importancia de esa renuncia, supongamos que el valor actualizado de los ingresos menos los costes posteriores al descubrimiento era de 200 millones en caso de éxito y cero en caso de fracaso. Una probabilidad de éxito del 20 % igualaría los 40 millones que costaba perforar. Una vez pagado el estudio, los tres millones están gastados en ambas alternativas. Influirían al decidir si comprar el estudio antes de recibirlo y desaparecerían al comparar las opciones de perforar o abandonar después de leerlo.
 
 El caso incómodo es el de los descartes. Los pozos perforados acaban ofreciendo información física. Muchos de los descartados nunca la ofrecerán. Revisaría por separado los bloques que volvieron a estudiarse, las áreas colindantes que aportaron nueva información y los proyectos que quedaron pendientes por un recorte general de capital. Un aumento del porcentaje de aciertos entre los pozos elegidos puede convivir con una cartera más pequeña y con oportunidades valiosas que se quedaron fuera.
+
+## Cómo seguir el ahorro desde el sensor hasta el cierre del año
+
+Equinor ha desarrollado Omnia.Prevent para monitorear máquinas rotativas con datos IoT y aprendizaje automático. En 2022 la herramienta ayudó a detectar más de 200 fallos en equipos rotativos pesados, mientras ingenieros interpretan las alertas y deciden si investigar ([Machine learning against the machine](https://www.equinor.com/energy/machine-learning)). El caso reconoce que los incidentes que no ocurren son difíciles de medir. La decisión empresarial es priorizar aplicaciones industriales y no perseguir solo asistentes generativos. El mecanismo tiene una ruta concreta. Sensores o históricos alimentan modelos de condición, las señales guían el trabajo de mantenimiento y el equipo puede evitar una parada o reducir exposición.
+
+El informe anual detalla usos en operaciones y mantenimiento, logística y planificación. También dice que la IA interpreta datos sísmicos en horas en vez de meses y que en 2025 se interpretaron dos millones de kilómetros cuadrados con una herramienta de IA ([informe anual 2025](https://cdn.equinor.com/files/h61q9gi9/global/9b3eac2a01f1ce70efa5c751106472c1a59a0ee3.pdf?2025-annual-report-equinor.pdf=#page=80)). La página de digital twins explica que Echo ofrece modelos digitales para 53 instalaciones y acceso a información de equipos ([gemelos digitales Echo](https://www.equinor.com/energy/digital-twin)). Estas herramientas complementan la experiencia del operador en vez de demostrar una autonomía total.
+
+La alternativa sería inspección periódica y reglas fijas. Estas son más fáciles de auditar, pero pueden llegar tarde entre visitas o causar trabajo preventivo sin condición anómala. Equinor organiza Tecnología, Digital e Innovación como una función que apoya impacto de negocio ([áreas de negocio](https://www.equinor.com/about-us/our-business-areas)) y presenta expertos en IA, pozos y mantenimiento en sus charlas técnicas ([TechTALKS](https://www.equinor.com/about-us/ons-equinor-techtalks)). Aun así, el agregado de 130 millones no permite saber qué parte corresponde a producción, mantenimiento, energía o socios, ni cuánto se habría perdido sin cada intervención. Para sostener la cifra hace falta enlazar modelo, alerta, decisión humana, parada evitada y método contable de atribución.
 
 ## Cuando la unidad son kilómetros cuadrados
 

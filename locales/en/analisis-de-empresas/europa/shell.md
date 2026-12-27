@@ -5,7 +5,7 @@ description: "How Shell uses equipment data to plan maintenance and seismic inte
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -142,6 +142,14 @@ The subsurface test needs to control for complexity and the state of the data. A
 For interpretation work, defining what it means to accept a project is important. Two teams can close the same task with different levels of review. If one finishes sooner because it leaves questions pending that the other resolves during analysis, initial hours do not represent an equivalent result. Independent review of scope and documented uncertainties can help identify these differences. Projects requiring a second review should remain in the evaluated group.
 
 It is also useful to separate migration cost from the cost of operating an assisted feature. Migration can benefit several teams for years. To value the whole program, its cost is distributed over a horizon consistent with the platform’s expected life. To decide whether to activate an additional feature on an existing foundation, the relevant costs are those changed by the decision. Both accounts can be presented together if the investment included in each is explained.
+
+## The shutdowns that left a chemical clue at Perdido
+
+Shell describes a maintenance case with a clear unit of analysis. At the Perdido platform, a team combined pump data such as temperature, pressure and chemical signatures to investigate recurring disruptions. Shell reports finding a chemical signature before 70% of the pump disruptions studied ([AI at Perdido](https://www.shell.com/what-we-do/digitalisation/artificial-intelligence.html)). That does not mean every failure can be predicted or that the system prevents them. The mechanism was iterative. Analysts refined the code with an operator who understood the equipment’s behavior.
+
+At Pearl GTL, Shell says computer vision identifies unsafe behavior and hazardous conditions in near real time, while AI gives teams insight into critical equipment health and reduces manual inspections ([Pearl safety story](https://www.shell.com/news-and-insights/our-stories/putting-safety-first.html)). Its 2025 integrated report describes a systematic technology-maturation process to reduce technical and commercial risk before scaling ([integrated report, page 72](https://www.shell.com/investors/results-and-reporting/annual-report/_jcr_content/root/main/section/promo.multi.stream/1779352356739/36306d968747b6079d3f800b2b1552a033856b5d/shell-integrated-annual-and-sustainability-report.pdf#page=72)). Shell’s digital strategy also emphasizes common data and global deployment so pilots do not remain isolated ([catalyst and digital technologies](https://www.shell.com/business-customers/catalysts-technologies/whats-next.html)).
+
+The alternative to including operator knowledge is to train only on historical records and issue automatic alerts. That can be repeated across many assets, but data may not distinguish normal variation from a hazardous condition. Shell says its digital and AI work spans research, operations and safety, and reports USD 1.17 billion invested in R&D in 2025 ([technology and innovation](https://www.shell.com/what-we-do/technology-and-innovation.html)). It also recognizes that digital dependence increases disruption, privacy and cybersecurity risks ([2026 integrated annual and sustainability report](https://www.shell.com/investors/results-and-reporting/annual-report/_jcr_content/root/main/section/promo.multi.stream/1779352356739/36306d968747b6079d3f800b2b1552a033856b5d/shell-integrated-annual-and-sustainability-report.pdf#page=72)). Shell’s public discussion also places AI within a wider conversation about energy demand and resilience ([corporate podcast](https://www.shell.com/news-and-insights/the-energy-podcast.html?linkId=886410718&postid=18982279947)). The publication does not give full precision, false-positive rates or failures avoided. The 70% is a signal found in one specific problem, not a universal predictive-maintenance rate.
 
 ## What to watch through 2028
 

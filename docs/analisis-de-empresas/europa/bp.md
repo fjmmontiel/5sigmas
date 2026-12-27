@@ -4,7 +4,7 @@ seo_title: BP y PlantPulse · Cuándo una alerta evita una parada
 description: Qué detecta la IA de BP al leer historiales de equipos y cómo distinguir la fiabilidad de las instalaciones de las horas de parada realmente evitadas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -165,6 +165,14 @@ La frontera son 45.000 dólares de coste adicional para la segunda orden. Pedir�
 Comprobaría después qué parte del coste evitado se había estimado por probabilidad. Una avería que cuesta 300.000 dólares cuando llega a producirse y cuya probabilidad se reduce en veinte puntos porcentuales da los 60.000 dólares esperados del ejemplo. Una caída de solo diez puntos los reduce a 30.000. En el caso de la segunda orden de 20.000 dólares, esa revisión basta para que la ventaja inicial se convierta en una pérdida de 5.000.
 
 Para evaluar esa probabilidad agruparía equipos con un historial de carga y mantenimiento comparable. Guardaría los casos en que el plan original siguió adelante porque la inspección descartó la anomalía, junto con aquellos en los que la cuadrilla decidió cambiarlo. Una comparación directa entre los dos grupos favorecería a las máquinas que ya estaban en mejor estado. La fecha y el resultado de la inspección ayudan a entender por qué el equipo eligió una opción en cada caso.
+
+## Cuánto margen deja una alerta para intervenir
+
+¿Con cuánto margen puede BP intervenir antes de una avería? La respuesta depende de lo que el equipo de operaciones sea capaz de hacer entre el aviso y el fallo previsto. La decisión técnica consiste en relacionar presiones, temperaturas y datos de equipos con patrones que permitan priorizar una inspección o mantenimiento. En un entorno de producción, una alerta no equivale por sí sola a una orden de intervención.
+
+La compañía describe una plataforma de datos compartida con Databricks y Palantir para que equipos distribuidos consulten datos estadísticos de operaciones y tomen decisiones con señales actualizadas ([entrevista del responsable de tecnología](https://www.bp.com/en-US/press-and-publications/energy-in-focus-magazine/how-ai-is-shaping-bp-operations)). BP también explica que sus tecnologías digitales incluyen gemelos digitales, analítica e IA para seguridad, rendimiento de activos y velocidad de decisión ([área de tecnología](https://www.bp.com/about-us/what-we-do/technology)). En una descripción de herramientas de producción, la compañía cita Optimization Genie y modelos para reiniciar pozos con más seguridad y menor tiempo parado ([tecnología en producción](https://www.bp.com/press-and-publications/energy-in-focus-magazine/production-tech)).
+
+La alternativa al mantenimiento predictivo sería un calendario fijo o respuesta posterior al fallo. El calendario evita esperar a que el equipo se rompa, pero puede gastar recursos antes de que haya riesgo. Esperar al fallo suele aumentar exposición y parada. BP informa que desde 2022 a 2024 protegió alrededor de 10% más de producción frente a indisponibilidad mediante vigilancia y análisis en tiempo real ([cinco formas de mejorar fiabilidad](https://www.bp.com/press-and-publications/energy-in-focus-magazine/5-ways-technology-is-making-bp-safer-stronger-and-smarter)). En seguridad, su informe 2025 detalla LENS con un asistente IA y un piloto de observación de riesgos en Whiting ([informe de sostenibilidad](https://www.bp.com/api/files/6cqieuqhq4no/master/6ISrW0tRFKSHbaBT7yeVNf/18b0bc82f1dcf6b0b4d1df187477f8c8/bp-sustainability-report-2025.pdf#page=6)). El informe estadounidense documenta inspecciones con drones y apoyo a mantenimiento ([US Impact Report](https://www.bp.com/api/files/6cqieuqhq4no/master/2FZSmaVJfTVU907XaaxyaA/f34a716ed7e1fe555bb8025f8fdd6117/bp-US-Impact-Report-Investing-in-America.pdf#page=6)). Los sensores no demuestran causalidad. Harían falta alarmas anticipadas, intervenciones realizadas, falsos avisos y producción efectivamente preservada por activo.
 
 ## Cuánto puede costar mirar de más
 

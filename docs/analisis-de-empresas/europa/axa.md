@@ -4,7 +4,7 @@ seo_title: AXA · El correo que cuesta más revisar que escribir
 description: AXA lleva la IA a Outlook, Word y Teams. Una póliza de viaje muestra cómo cambia el ahorro de tiempo al comprobar qué documento estaba vigente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -115,6 +115,11 @@ Tampoco tomaría la falta de modificaciones como una señal suficiente de calida
 
 Para evaluar el caso separaría tres documentos con sus respectivas fechas. En la oferta familiar aparecen tres personas. En la póliza emitida figuran dos. Un suplemento posterior incorpora a la hija desde el día 15. El cliente pregunta por un viaje que empieza el día 12. Citar correctamente el suplemento puede seguir dando una respuesta equivocada sobre la fecha de salida.
 
+<figure>
+  <img src="/assets/images/axa/contexto.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Sobre de una póliza de Mingtai Insurance con matasellos de Taoyuan y ventanilla sin datos visibles">
+  <figcaption>El matasellos del sobre de Mingtai Insurance permite fechar el envío. Para averiguar desde cuándo está cubierta una persona hay que consultar la fecha de efecto en la póliza y en sus modificaciones. La misma distinción rige entre la fecha de un correo y la del documento adjunto en el ejemplo de AXA.<br><small><a href="https://commons.wikimedia.org/wiki/File:Insurance_policy_envelope_of_Mingtai_Insurance_from_Taoyuan_Post_Office_20220208.jpg">Solomon203</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/europa/axa/fechas.html", anim_shell="on") }}
 
 Pediría al asistente que señalara el nombre incluido, la fecha de efecto y el documento en que se apoya. Si solo tiene acceso a la cadena de correos, la salida útil podría ser una pregunta para que el empleado recupere el contrato. Ese resultado añade una acción a la conversación y puede evitar una confirmación sin respaldo. El ejemplo utiliza documentos ficticios y se limita a comprobar qué texto estaba vigente. Una respuesta real depende de todas las condiciones aplicables.
@@ -150,6 +155,14 @@ Una prueba creíble elegiría una tarea acotada y aplicaría la misma lista de c
 La calidad requiere una medida separada. Contaría errores factuales, condiciones de póliza omitidas, afirmaciones sin respaldo y devoluciones por cada resumen revisado. Un error que cambia una decisión de cobertura cuesta más que una frase torpe. Informaría la proporción de tareas terminadas sin corrección y gravedad de errores, usando todos los casos asignados, incluidos borradores abandonados.
 
 El piloto incluiría licencias, integración, formación y revisión de seguridad. Acceso no equivale a uso, por lo que la comparación no debería limitarse a empleados entusiastas. Si baja el tiempo revisado y no suben errores serios, habría evidencia de valor neto para esa tarea. Si la revisión consume el ahorro bruto, la tesis de productividad se debilita. El comunicado acredita el plan, no esos resultados.
+
+## Qué comparten dos agentes que leen pólizas distintas
+
+La decisión de AXA de desplegar Microsoft 365 Copilot a escala gana contexto con el siguiente paso de arquitectura. En septiembre de 2026 la aseguradora anunció un Global AI Hub con una primera versión ya utilizada en cinco entidades. El planteamiento consiste en compartir infraestructura, controles y herramientas reutilizables para que cada unidad no reconstruya por separado la capa común. AXA dice que el hub incorpora gobernanza, seguridad, cumplimiento, FinOps, SafetyOps y supervisión humana, y que las entidades preparan casos para siniestros de automóvil, correos de clientes y conocimiento interno ([comunicado del Global AI Hub](https://www.axa.com/en/press/press-releases/axa-and-publicis-sapient-collaborate-to-deploy-global-ai-hub-at-scale)). La arquitectura es agnóstica respecto al proveedor y permite elegir capacidades y modelos según el uso ([plan Growing Forward](https://www.axa.com/news/growing-forward-news)).
+
+La alternativa sería que cada país comprara o construyera asistentes autónomos por separado. Eso podría acelerar un piloto local, pero multiplica integraciones, controles y mantenimiento cuando el mismo patrón aparece en varias entidades. La plataforma compartida intenta amortizar ese trabajo sin imponer un único proceso comercial. AXA describe SmartInAXA como una herramienta que responde en segundos a equipos de ventas en Francia, a la vez que insiste en validar casos, datos y modelos durante todo el ciclo ([entrevista sobre IA responsable](https://www.axa.com/en/news/leaders-voice-ai-turning-uncertainty-into-responsible-opportunity)). La adopción interna ayuda a explicar la decisión, con 48% de empleados que ya usan IA regularmente según su página de desarrollo ([datos de desarrollo de empleados](https://www.axa.com/about-us/personalized-development)).
+
+La cifra de cinco entidades mide despliegue de la plataforma, no automatización efectiva de reclamaciones ni ahorro demostrado. La empresa no publica tasas de resolución correcta, errores evitados, coste por expediente ni cuántas decisiones críticas siguen en manos humanas. Por eso el mecanismo verificable hoy es la estandarización y el gobierno compartido. El resultado operativo todavía depende de cada caso, de la calidad documental y de la revisión que mantenga el personal.
 
 ## El coste de la segunda lectura
 
