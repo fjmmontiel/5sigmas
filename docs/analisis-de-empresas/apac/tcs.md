@@ -4,7 +4,7 @@ seo_title: TCS · Qué miden los ingresos anualizados de IA
 description: TCS comunicó 3.100 millones de dólares en ingresos anualizados de IA en septiembre de 2026. Cómo leer esa cifra y comprobar el valor para el cliente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -117,6 +117,11 @@ Exigiría una condición adicional. Si el proveedor gana lo mismo por cuenta, ta
 
 En [noviembre de 2021](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-agl-new-ai-powered-operating-model-transform-customer-experience), TCS explicó su trabajo con AGL en Australia. La transformación incluía la atención al público, las operaciones internas y la infraestructura informática. Cognix combinaba aprendizaje automático, análisis de datos, procesamiento del lenguaje y automatización. La compañía describió mejoras en la calidad del servicio y en el indicador de recomendación de clientes, sin publicar en esa nota la magnitud de la mejora ni una comparación controlada.
 
+<figure>
+  <img src="/assets/images/tcs/contexto.jpg" width="960" height="1603" loading="lazy" decoding="async" alt="Contador eléctrico inteligente instalado en una vivienda del estado australiano de Victoria">
+  <figcaption>Un contador inteligente de SP AusNet en una vivienda de Victoria, Australia. Es un ejemplo del punto donde nace la lectura. En el trabajo que describe TCS con AGL, la comprobación continúa hasta conciliar el consumo, emitir la factura y resolver una posible reclamación.<br><small><a href="https://commons.wikimedia.org/wiki/File:Victorian_%28Australia%29_Smart_Meter.jpg">Christopher Corneschi</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 TCS citó más de 45 millones de interacciones digitales anuales y 50 millones de lecturas diarias de contadores inteligentes. Una lectura refleja un estado medido y una interacción registra actividad de un cliente. Una sola vivienda puede producir lecturas durante meses sin que su ocupante haga una consulta. El volumen de lecturas explica una necesidad de procesamiento, pero no cuántas gestiones puede resolver un asistente.
 
 {{ include_html("snippets/analisis-de-empresas/apac/tcs/datos.html", anim_shell="on") }}
@@ -166,6 +171,18 @@ Para renovar el contrato pediría el coste por consulta resuelta después del si
 Podemos localizar el punto en que el proyecto empieza a perder dinero. Si la licencia y la supervisión cuestan en conjunto 250 dólares al mes, hacen falta 500 minutos para pagarlas al precio de la hora del ejemplo. De los 3.200 minutos iniciales quedan 2.700 para las llamadas repetidas. A doce minutos por llamada caben exactamente 225 antes de que el ahorro desaparezca.
 
 Con doscientas repeticiones quedan 150 dólares. Con 250 se pierden otros tantos. Es un margen estrecho si una actualización de tarifas obliga a explicar el mismo cambio a miles de hogares. Mantendría una reserva de personal durante la primera factura con precios nuevos y compararíamos después el coste real de esa reserva con la penalización que evita.
+
+## Reducir llamadas sin confundir desvío con resolución
+
+En el centro de atención, desviar una llamada solo crea valor si el cliente obtiene respuesta correcta y no vuelve a llamar para terminar el mismo trámite. TCS presenta un caso de seguro sudafricano donde el autoservicio cubrió más de doce procesos, desvió entre 10% y 15% de llamadas y resolvió 1,8 millones de conversaciones el último año. El [caso de Momentum Metropolitan Life](https://www.tcs.com/what-we-do/industries/insurance/case-study/reimagining-client-experience-conversational-ai) explica que el piloto pasó a producción en cuatro meses y que la empresa atendía solicitudes como certificados fiscales por WhatsApp. Son resultados del cliente descrito por TCS, no una tasa universal para cualquier centro.
+
+La empresa también describe un modelo de trabajo híbrido con [Foxtel y asistencia de agente con IA](https://www.tcs.com/what-we-do/services/cognitive-business-operations/case-study/foxtel-accelerate-ai-led-customer-experience). El resumen automático, el acceso a la base de conocimiento y la asistencia remota por realidad aumentada ayudan al agente a resolver problemas técnicos sin enviar siempre un camión. La decisión económica depende de cuántas visitas se evitan y si la primera llamada queda resuelta. No conviene contar una sugerencia mostrada por el sistema como una resolución completada.
+
+Una [oferta de TCS Contact Center AI para Google Cloud](https://www.tcs.com/what-we-do/services/cloud/google/solution/contact-center-ai-google-cloud) integra voz y canales digitales para reconocer intención y reservar a las personas las consultas que requieren juicio. La página del servicio propone medir eficiencia, pero no aporta una promesa de resultados específica para un cliente. Un [caso técnico de Kelly Services](https://www.tcs.com/what-we-do/industries/high-tech/case-study/reimagining-kelly-services-it-service-desk-with-tcs) añade transcripción, búsqueda de conocimiento y contacto proactivo. Su valor operativo aparece cuando se atiende antes de que el usuario repita la llamada.
+
+El [caso de IHCL en el informe de experiencia del cliente](https://www.tcs.com/content/dam/global-tcs/en/pdfs/who-we-are/news/analyst-reports/transforming-customer-experience-operations.pdf#page=16) combina ventas con menor costo de atención y reporta hasta 40% de conversiones en llamadas comerciales. Es un resultado de un caso y no puede transferirse a otro contrato sin su línea base. Antes de desplegar en más colas, compararía contactos repetidos, abandono, tiempo hasta solución, escalados y visitas evitadas por tipo de problema. Si se reduce el costo por caso resuelto sin deteriorar satisfacción, ampliaría el alcance. Si el desvío eleva reincidencia o manda a un agente casos que el bot no entiende, conservaría el canal humano y limitaría la automatización a consultas con documentos vigentes. La alternativa es mejorar guiones y enrutamiento sin añadir un modelo generativo, con menos riesgo de respuestas no sustentadas.
+
+Un caso de hoteles añade una decisión sobre ventas, no solo atención. El estudio de TCS con IHCL describe IVR con procesamiento de lenguaje para rediseñar venta entrante y saliente, y reporta hasta 40% de conversión en llamadas comerciales junto con menos tiempo medio de gestión en salientes. El [caso de transformación de experiencia hotelera](https://www.tcs.com/content/dam/global-tcs/en/pdfs/who-we-are/news/analyst-reports/transforming-customer-experience-operations.pdf#page=16) también indica ingresos reservados y oportunidades potenciales, métricas que no deben sumarse como caja cobrada. Para desplegar una ruta de ventas separaría solicitudes de reserva de consultas de servicio. Si el guion eleva conversión sin aumentar cancelaciones ni reclamaciones, ampliaría. Si la tasa sube solo porque el sistema insistió más, mantendría revisión humana y mediría ingreso neto por contacto.
 
 ## Qué buscaría en el siguiente trimestre
 

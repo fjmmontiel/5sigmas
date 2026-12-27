@@ -4,7 +4,7 @@ seo_title: BHP · A hundred kilograms of copper that can vanish in an hour
 description: How BHP uses AI at its Chilean concentrators and why recovering more copper from each tonne can leave less metal at the end of a shift.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ The numbers are illustrative. The decision resembles one faced by operators at B
 ## An Australian miner and a Chilean operation
 
 BHP produces copper, iron ore and coal among other commodities. In the year ended 30 June 2026 it generated US&#36;58.76 billion in revenue, up from US&#36;51.262 billion a year earlier. The company attributed much of the growth to higher realised prices for copper, iron ore and steelmaking coal. [2026 annual report, financial results](https://www.bhp.com/-/media/documents/investors/annual-reports/2026/260818_bhpannualreport2026.pdf#page=19).
+
+<figure>
+  <img src="/assets/images/bhp/contexto.jpg" width="2048" height="1360" loading="lazy" decoding="async" alt="Los Colorados concentrator among ore stockpiles at Escondida">
+  <figcaption>Los Colorados, one of Escondida’s concentrators, in March 2005. The plant weighs incoming rock in tonnes. To work out how much copper it recovers, operators also need the ore grade and an assay of the material leaving the circuit.<br><small><a href="https://commons.wikimedia.org/wiki/File:Mina_La_Escondida_02_(Chili).jpg">Bpierreb</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Escondida, in Chile’s Antofagasta region, accounted for US&#36;17.054 billion of group revenue, up from US&#36;13.177 billion a year earlier. That puts a single operation at roughly 29% of consolidated revenue. [Annual report, revenue by asset](https://www.bhp.com/-/media/documents/investors/annual-reports/2026/260818_bhpannualreport2026.pdf#page=138).
 
@@ -153,6 +158,18 @@ A handover format should include prior state, ore lot and feed grade, throughput
 To evaluate the workflow, compare recommendations with complete handovers against those that lose context. Measure time to decision, reversals, downtime, recovery and throughput with equivalent ore units and periods. Samples take time to reach the lab, so analysis must attribute each result to the window that actually produced it. Do not mix a recovery value with alert counts or count a documented task as a metallurgical improvement.
 
 With eight of twelve cases complete, the supervisor can keep manual review for the four pending cases and trial the format before automating distribution. If only four of ten preserve evidence, pause expansion and fix the handover. If nine of ten remain traceable and the process confirms improvement without adverse effects, BHP can test the workflow on more shifts. Escondida’s data scale alone does not justify the change; the link between signal, adjustment and observed outcome must be verifiable.
+
+## Separating process savings from recovered metal
+
+At Escondida, a control recommendation can affect ore hardness, grinding, recovery and water consumption at the same time. An improvement should therefore be judged in payable tonnes and concentrate quality, not by a faster alert. BHP describes a [digital twin and AI models for blasting and blending decisions](https://www.bhp.com/news/bhp-insights/2025/02/the-role-of-digital-twins-and-ai-in-enhancing-decision-making-in-the-mining-industry). The system combines tens of millions of data points to look for factors associated with good performance. The source describes scenario capability, not proof that each recommendation produces extra copper.
+
+In a distinct application, the collaborative team developed [FROTH to recommend flotation setpoints](https://www.bhp.com/news/articles/2022/07/diversity-collaboration-and-thinking-big--welcome-to-bhps-digital-ways-of-working). BHP attributes higher recovery, lower reagent consumption and more standardized practices to the workflow, though that article does not publish a comparison period. Before calling the effect causal, I would link recommendation, authorized change, feed grade, recovery and laboratory assay. A concentrator can gain stability and still lose value if ore grade falls or penalty prices change.
+
+Ore variability has an observable cost. In [BHP’s AI discovery and decision analysis](https://www.bhp.com/news/bhp-insights/2026/03/from-discovery-to-decisions-data-ai-and-the-future-of-mining), the company says targeted SAG-mill applications reduced some production losses linked to granulometry by around 70%. That is not 70% more total copper and cannot be replicated across another ore body without testing. Copying the adjustment depends on the ore distribution, mill capacity and whether the team can change the blend.
+
+In [BHP’s digital operations and AI Hub announcement](https://www.bhp.com/news/media-centre/releases/2025/05/bhp-launches-its-first-industry-ai-hub-in-singapore-to-accelerate-ai-adoption-in-the-mining-and-reso), the company reported more than 3 gigalitres of water and 118 GWh saved in Escondida plant control since FY22. That historical total is an operating reference, not the value of a new model. The [operational review for the quarter ended September 2026](https://www.bhp.com/news/media-centre/releases/2026/10/bhp-operational-review-for-the-quarter-ended-30-september-2026) places production within copper growth and funding for the new concentrator. The [Trident case](https://www.bhp.com/es/news/bhp-insights/2021/09/maximising-value-four-technologies-that-return-dollars-time-and-tonnes) cut monthly shipping-schedule preparation from half a day and reported an additional US$1 million in monthly recovered value. It is a different commercial case, but shows that freeing tonnes matters only if logistics and customers can absorb them.
+
+I would keep the model if a comparable shift improves net recovery and water per tonne without increasing queues, safety risk or penalties. If ore changes or laboratory turnaround is slow, keep recommendations advisory and spend on sampling. The alternative is blend optimization with transparent metallurgical rules and operator review. I would measure impact by ore domain, shift and payable product before authorizing autonomous control.
 
 ## What Spence could reuse
 

@@ -4,7 +4,7 @@ seo_title: SoftBank Group · ¿Quién volvió a usar los agentes del verano?
 description: SoftBank Corp. creó más de 2,5 millones de agentes en diez semanas. La encuesta posterior explica qué aprendió la plantilla y qué queda por medir.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -72,6 +72,11 @@ Ahora imaginemos que un agente de SoftBank Corp. reduce en un tercio el tiempo d
 ## Qué consiguió la repetición
 
 Según [Aina Ota, integrante del equipo del proyecto](https://www.softbank.jp/en/sbnews/entry/20251217_01), al principio había dudas sobre cómo recibiría la plantilla el objetivo de cien agentes. SoftBank ofreció cursos, seminarios y apoyo por departamento. Los empleados compartían sus creaciones en los canales internos. Ver qué había preparado un compañero daba a otros un punto de partida.
+
+<figure>
+  <img src="/assets/images/softbank-group/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Una programadora trabaja con pruebas unitarias de Java en un ordenador">
+  <figcaption>Una programadora escribe código en Java con pruebas JUnit. En el ejercicio de SoftBank la pregunta comparable es qué comprobación se puede repetir cuando cambian los datos. Construir un agente una vez y confiarle el trabajo diario exigen pruebas distintas.<br><small><a href="https://commons.wikimedia.org/wiki/File:Programmer_writing_code_with_Unit_Tests.jpg">Joonspoon</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 La encuesta de septiembre de 2025 reunió 9.207 respuestas. Casi el 90 % consideraba que entendía mejor la IA generativa. Alrededor del 80 % veía una aplicación clara en su trabajo futuro. Ambas preguntas miden la percepción de las personas. Ninguna permite calcular qué porcentaje de los agentes creados siguió activo.
 
@@ -168,6 +173,18 @@ Cuando el creador cambia de equipo, comprobaría quién recibe las alertas y qui
 El día del traslado retiraría el acceso del creador a la carpeta del departamento anterior y observaría una ejecución supervisada. Un fallo revelaría una dependencia hasta entonces invisible. Un resultado aparentemente perfecto también merece revisión si el agente sigue leyendo documentos que su nuevo responsable jamás podría consultar. Revisaría el origen de cada cifra y el destinatario antes de restaurar la programación diaria.
 
 Ante una devolución separaría las facultades de consultar el pedido, preparar una propuesta y liberar el dinero. El agente puede ayudar en las dos primeras aun cuando la empresa reserve la tercera a una persona. Para probar el relevo enviaría dos veces el mismo expediente ficticio y comprobaría que el sistema conserva una sola autorización y un único abono en el registro de prueba.
+
+## De crear agentes a reducir trabajo verificable
+
+SoftBank Group ha descrito la creación masiva de agentes como una forma de enseñar a la plantilla a probar IA, pero contar agentes no demuestra que una tarea haya terminado antes ni con menos errores. El caso operativo concreto es el de los equipos que documentan procedimientos, administran reglas internas y reciben solicitudes repetidas. La nota de [SoftBank sobre AGENTIC STAR para trabajo de ingeniería](https://www.softbank.jp/sbnews/entry/2026/03/16/000000_1) informa que una tarea de corrección de errores bajó de diez días a medio día en el caso presentado. Ese es un resultado de un flujo específico y una fuente corporativa, no una media para toda la empresa.
+
+En un proceso de consulta de reglamentos, SoftBank indica que el [RAG estructurado permite encontrar reglas relacionadas desde ChatGPT Enterprise](https://www.softbank.jp/business/case/202602/softbank). El mecanismo útil no es contestar más rápido por sí mismo. Es recuperar las normas aplicables y exponer el contexto para que la persona compruebe excepciones antes de actuar. Si el asistente cita una versión caducada o no muestra el documento fuente, el costo de verificar puede superar el de buscar manualmente.
+
+El caso de [Atre y Gemini con acompañamiento práctico](https://www.softbank.jp/biz/news/other/20251002/) alcanzó una tasa interna de uso de 95% tres meses después de la introducción, después de talleres e ideación con los equipos. Uso no equivale a ahorro. Para medir valor, el responsable de proceso tendría que cronometrar el ciclo completo, anotar correcciones y verificar que el resultado llegó al sistema correcto. El [programa de agentes de SoftBank](https://www.softbank.jp/business/content/blog/202610/copilot-ai-agent-use-cases) muestra por qué la cuenta de prototipos no equivale a automatización activa o autorizada.
+
+La decisión cambia según el costo de error y repetición. Para una tarea frecuente, reversible y basada en documentos vigentes, probaría un agente que prepara una propuesta y deja registro de fuentes. Para liberar dinero, cambiar un contrato o cerrar una incidencia, mantendría la aprobación humana y verificaría permisos por separado. Si el piloto recorta diez días a medio día en varios casos comparables sin más retrabajo, financiaría soporte compartido. Si solo sube el uso pero persiste la revisión completa, la alternativa es una guía mejor y un buscador simple. Mediría horas netas ahorradas, errores, excepciones elevadas y adopción sostenida tras la novedad.
+
+En la construcción de red, un ingeniero de SoftBank explica que su equipo cartografía las tareas y busca reducir en 10% las horas operativas del departamento durante el ejercicio fiscal. Su [método de visualización del flujo contractual](https://www.softbank.jp/en/sbnews/entry/20260206_01) comienza por contratos nuevos, renovaciones y cancelaciones, y deja la IA y otras tecnologías para después de priorizar mejoras. Esto evita automatizar un fragmento mientras el costo se desplaza a otro equipo. El caso no informa un ahorro ya logrado, así que el 10% es una meta y no un resultado confirmado. El responsable del proceso tendría que registrar quién aprobó la salida y qué versión del documento recibió el agente. Si las excepciones vuelven a una persona con el contexto ya adjunto, puede haber ahorro real incluso sin autonomía completa. Si la persona tiene que reconstruir la consulta, se duplicó el trabajo. Compararía la proporción de casos cerrados de extremo a extremo, el tiempo de verificación y el porcentaje que vuelve a abrirse durante las semanas posteriores.
 
 ## El aprendizaje que queda al borrar una copia
 

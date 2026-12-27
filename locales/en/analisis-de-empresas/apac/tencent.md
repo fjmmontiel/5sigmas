@@ -4,7 +4,7 @@ seo_title: Tencent · The ad that interrupts the best minute
 description: How Tencent uses AI to place ads and why the economics of an episode also depend on how many viewers come back to watch the next one.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,11 @@ Capital expenditure payments for the same quarter were 65.1 billion yuan. The [a
 ## Two ways to earn more from the same viewers
 
 A publisher can show more ads or earn more money for every thousand times it shows them. Both can happen at once. Tencent attributed annual growth in Marketing Services in 2025 to higher impressions and prices. Among the factors supporting prices it cited AI for targeting ads, advertisers using AI to create more ads and a higher share of campaigns taking users to destinations within its own ecosystem. [Tencent’s explanation of growth in 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800388.pdf#page=7).
+
+<figure>
+  <img src="/assets/images/tencent/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Tencent Video booth at FILMART in Hong Kong in March 2025">
+  <figcaption>Tencent Video at FILMART in Hong Kong in March 2025. In an episode, two parties value the same minute. The advertiser wants to reach viewers when attention peaks and the distributor needs them to stay until the break ends.<br><small><a href="https://commons.wikimedia.org/wiki/File:HKCEC_WCN_HKTDC_FILMART_booth_Tencent_Video_March_2025_R12S.jpg">Anb yhGo LoBsie</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
 
 In a campaign of this kind someone can move from an ad to an integrated shop or a Mini Program. The advertiser can observe what happens after the click. It still needs to know how many of those purchases would have happened anyway. Someone who already had an item in the basket might be very likely to buy after seeing an ad and have needed very little persuasion.
 
@@ -155,6 +160,20 @@ I would test reserving the closing minutes for the story. The policy would surre
 If 14,000 additional viewers return, 20,000 yuan remain. At half the margin per viewer the result becomes a 15,000 loss. I would check inventory actually sold on later episodes before extrapolating return rates.
 
 I would agree on a horizon with whoever funds rights to the show. If the contract expires in a month, the publisher may earn nothing from sessions recovered in month two. The platform may retain the user and offer another series. Pricing a renewal requires separating people who follow the story from those who stay on the platform after the ending.
+
+## An ad campaign that must earn its conversion
+
+For Tencent, filling more ad inventory is not the same as selling ads that return value for a merchant while preserving a tolerable experience for Weixin users. The operating case is selecting audience, creative and timing across Mini Programs, Video Accounts and integrated shops. In June 2026 Tencent introduced [MAGIC AI as a platform linking insights, decisions, execution and review](https://marketingcloud.tencent.com/blog/news/12/). The announcement describes an agent architecture but publishes no independent accuracy assessment or cost per conversion. The decision therefore cannot rest on the word autonomous.
+
+A customer case offers a measure closer to the business. [NO YEYE NO TEA connects data from more than 60 million members](https://marketingcloud.tencent.com/blog/news/14/) through a CDP and marketing automation, and attributes incremental growth in a launch to more precise segmentation. The post provides no controlled counterfactual or comparable margin percentage, so it helps identify the campaign workflow and evidence an operator should audit. A valid test would separate existing customers, new customers and people who would have bought without a message.
+
+In [the Juewei membership-agent case](https://marketingcloud.tencent.com/blog/news/9/), Tencent says the agent-directed group performed 3.1 times better than the manual group. That is a strong difference, but it should be read as the company’s published comparison and checked for sample size, period, audience composition and performance definition before transfer. The [Purcotton case involving 61 million members](https://marketingcloud.tencent.com/blog/news/8/) documents membership operations and data-based segmentation. It also shows why adding many records does not prove that offers were incremental.
+
+Business scale adds another condition. Tencent’s [audited 2025 annual report](https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf#page=9) says Marketing Services grew 19% and attributes part of the improvement to AI targeting, ad creation and closed-loop transaction formats. That is a segment result, not causal proof for one agent or campaign. The [2026 interim report](https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=73) records RMB81.736 billion in Marketing Services revenue, up 21% year over year, and identifies recommendations, AIM+ and integrated marketing as drivers. Tencent’s [AI and core-business update](https://static.www.tencent.com/uploads/2026/03/18/2804dbdae364ca25b82d21bc8304f1d3.pdf#page=8) attributes 19% advertising growth in 2025 to a bundle of improvements.
+
+I would follow each campaign through net purchase, returns, margin and repeat use. If incremental margin covers discount, media and model cost for several cycles, increase budget. If clicks rise without new purchases or irrelevant messages increase, limit targeting and use a holdout. The alternative is media buying with simpler rules and cohorts. The decision changes when incremental lift clears costs without increasing complaints or excessive frequency.
+
+Agent-led marketing needs to separate two decisions that are often blended. The first is who sees an offer and the second is which discount or product they receive. Tencent Marketing Cloud’s [growth case for Laoxiangji](https://marketingcloud.tencent.com/blog/news/10/) says the brand attributed an approximately tenfold increase in monthly GMV from repeat-purchase channels to segmented marketing after adopting the platform. This is a provider-published customer story and may include other changes, so I would ask for comparable cohorts and periods before calling it incremental. For a chain with thousands of stores, a coupon can lift transactions in one area while merely pulling a purchase forward from Saturday. The investment-changing signal is new contribution margin against a control group, not gross GMV.
 
 ## A short series and a live broadcast
 

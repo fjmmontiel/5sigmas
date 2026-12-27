@@ -4,7 +4,7 @@ seo_title: Samsung Electronics · The train leaving the fastest cell
 description: Samsung and KDDI used AI to tune 5G cells in Japan. A train journey helps explain the reported 31% gain in average peak-hour download speed.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -49,6 +49,11 @@ To estimate what Samsung might earn from optimisation, we would need the number 
 ## From clusters of antennas to individual cells
 
 A cell is a service area in a mobile network. Two adjacent cells may serve very different usage patterns. One covers a platform that fills up for a few minutes every hour. Another serves a building where people spend the entire morning. A common configuration makes the operator’s job easier, though it may leave room to fine-tune each case.
+
+<figure>
+  <img src="/assets/images/samsung-electronics/contexto.jpg" width="1280" height="849" loading="lazy" decoding="async" alt="A KTX high-speed train at Seoul Station">
+  <figcaption>A KTX at Seoul Station in 2008. In the mobility example, the position that provides good reception on the platform changes as the train pulls away. The useful life of a prediction depends on how quickly the network can change its antenna selection.<br><small><a href="https://commons.wikimedia.org/wiki/File:KTX_high_speed_rail.jpg">LWYang</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Samsung calls the system tested with KDDI the RAN Speed Optimizer, or RSO. According to the company, the model analyses information about the surroundings of each site and recommends settings specific to each cell. The practice it describes as the baseline applies the same parameters to a cluster of cells. The public description goes as far as the recommendation. Reconstructing implementation would require knowing which settings the operator accepted and which it changed or rejected. [Samsung’s description of RSO](https://www.samsung.com/global/business/networks/insights/press-release/0629-samsung-and-kddi-successfully-complete-ai-powered-network-optimization-trial-on-commercial-5g-standalone-network-in-japan/).
 
@@ -141,6 +146,18 @@ A live comparison must fix the same band, channel width, time window, traffic an
 The cost of error runs both ways: investing where it is unnecessary or delaying capacity where service still fails. The announcement describes hundreds of cells and 100 MHz in the trial, but gives no per-cell values or user percentiles. The reported 31% is therefore aggregate trial evidence, not a direct operating-savings forecast or a promise of shorter waits.
 
 Before a broad purchase, the operator can request parameter logs and a limited trial with an agreed pass threshold. If most congested cells meet throughput and latency targets, expand by zone. If the average improves while queues persist or stability worsens, revise the plan. Contract payments should depend on indicators that can be verified on the operator’s own network.
+
+## Tune each cell before scaling the network
+
+Samsung cannot decide a network improvement from one peak figure alone. The operator weighs user experience, energy and the risk of changing hundreds of cells that already work. The KDDI trial in the base article reports up to 52% in dense urban areas, but that maximum should not be projected onto every site. Samsung’s AI RAN validation with KT on a commercial network uses adjustment by connected user, a mechanism worth distinguishing from a cell speed optimizer.
+
+The [Samsung and TELUS collaboration on a RAN Intelligent Controller](https://news.samsung.com/global/samsung-and-telus-collaborate-on-canadas-first-ai-powered-ran-intelligent-controller-to-optimize-network-performance-and-energy-efficiency) proposes energy efficiency and automation across vRAN and O-RAN networks. Its release establishes deployment scope but gives no measured savings. In Korea, [Samsung and KT describe commercial-network validation](https://news.samsung.com/global/samsung-electronics-and-kt-corporation-successfully-validate-ai-ran-on-commercial-networks-accelerating-6g-development) as a bridge from simulation to field conditions, not proof of profitable nationwide deployment.
+
+Samsung also participates in [AI RAN projects with KT and SK Telecom for industrial settings](https://news.samsung.com/global/samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom), from shipyards to petrochemical facilities. Those pilots extend the problem from speed to service for robots and sensors, but still need comparisons of reliability, latency and failure recovery before commercial expansion. KDDI has made the need for a prior control explicit. Its [RAN digital twin project with Samsung Research and other partners](https://newsroom.kddi.com/english/news/detail/kddi_nr-1068_4588.html) is intended to test algorithms and operations on a virtual replica before changes reach the live network. The [distributed optimization plan for time-of-day congestion](https://newsroom.kddi.com/english/news/detail/kddi_nr-1206_4773.html) says commercial rollout will begin incrementally from November 2026, with full operation during the fiscal year. These sources show that the decision depends on traffic patterns. A cell congested only at day’s end needs different treatment from one saturated all day.
+
+A prudent step is to group sites with similar bands, traffic and topology, retain control cells and measure peak-hour throughput, latency, drops and power. If the average benefit covers licenses and change risk, expand the group. If only the urban core improves while edge performance worsens, limit optimization or restore prior settings. The alternative is adding spectrum or radios, which requires physical investment but avoids an adaptive model that is difficult to audit. Samsung needs to show KDDI cost per useful session completed, not only peak speed.
+
+The trial also needs a rollback rule. An optimizer may relieve one busy cell and move interference to its neighbor, so I would measure cell groups rather than only the point where speed rises. Before the next step, KDDI would need a multi-week baseline, controls for software changes and a record of the parameters the model recommended. If gains appear only with one traffic pattern, the business case may be a license limited to those hours. If they persist across districts and time windows without more support calls, the operator can consider wider coverage. Engineer-set rules remain reasonable when changes are rare and each site has a unique cause. The scale gate is a sustained fall in cost per delivered gigabyte under an agreed service level, with an operational rollback when performance worsens.
 
 ## Another network’s boundary
 

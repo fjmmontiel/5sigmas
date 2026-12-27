@@ -4,7 +4,7 @@ seo_title: SK hynix · The memory waiting at the next machine
 description: How SK hynix changed its factories to meet demand for HBM and how to measure the number of finished units passing tests at the end of the line.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -90,6 +90,11 @@ That is why I would keep the measurement histogram alongside the limits and actu
 
 On 30 October 2025 NVIDIA announced a project with SK Group to build infrastructure featuring more than 50,000 GPUs. It put planned completion of the first phase in late 2027. Within the announcement it described an initial deployment of more than 2,000 RTX PRO 6000 Blackwell GPUs for work including factory simulations, SK hynix semiconductor manufacturing and internal assistants. [NVIDIA on the scope and timing of the partnership](https://nvidianews.nvidia.com/news/sk-group-ai-factory).
 
+<figure>
+  <img src="/assets/images/sk-hynix/contexto.jpg" width="1280" height="992" loading="lazy" decoding="async" alt="staff working in a semiconductor manufacturing cleanroom">
+  <figcaption>Context photograph. Semiconductor manufacturing cleanroom catalogued by NASA Glenn Research Center. Staff work in a microfabrication environment.<br><small><a href="https://commons.wikimedia.org/wiki/File:Clean_room.jpg">Uploaded by Duk 08:45, 16 Feb 2005 (UTC)</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/gpu.html", anim_shell="on") }}
 
 The group project includes other activities. Assigning all 50,000 GPUs to one memory fab would overstate its scope. Timing matters too. The interview about the advances in the hybrid system appeared almost six months before the NVIDIA announcement. Presenting the infrastructure announced in October as the proven cause of the improvements described in May would get the sequence wrong.
@@ -147,6 +152,18 @@ At 76%, only 760 units pass, 40 fewer than baseline. The factory should contain 
 Measurement must define yield as units passing a specific quality criterion divided by units processed at the same stage. Log line, product, shift, lot, reused equipment, scrap, rework and volume to compare equivalent cohorts. Separating yield from throughput avoids crediting the same change with both speed and quality. SK hynix’s interview links its figures to HBM sales but publishes no operational table.
 
 Capacity reservation should require a sustained signal across several lots and committed demand. If additional good units cover the order reliably, defer the purchase and monitor. If yield falls or output misses requirements, correct the process or activate alternative capacity. A percentage alone cannot authorize investment without a shared baseline, period and definition.
+
+## Virtual metrology before expanding HBM capacity
+
+The memory-production queue does not end when a die leaves front-end processing. In HBM, each stack must survive electrical test, packaging, thermal validation and certification in the accelerator that will use it. In its [technical vision presented at IEDM 2026](https://news.skhynix.com/en/keynote-speech-in-iedm-2026/), SK hynix says AI must verify its own results and that SOPs and relationships among process data need definition before use on the production floor. That matters more than replacing one measurement with another if an engineer cannot reconstruct the output.
+
+The company [shipped 12-layer HBM4E samples to customers in June 2026](https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/) on schedule, with a maximum speed of 16 Gbps per pin and a stated 17% improvement in heat resistance versus HBM4. These remain samples. The scale decision depends on customer certification and behavior in a GPU system, not an isolated component spec. Application testing can take time because the product must validate multiple load and temperature conditions.
+
+In its [second-quarter 2026 results](https://news.skhynix.com/en/q2-2026-business-results/), SK hynix reported record sales and profit and said HBM4E sample shipments were completed in the first half, while capacity would expand in phases with demand. A capital decision should not confuse one strong quarter with permanent orders. The [16-layer, 48 GB HBM3E proposal](https://news.skhynix.com/en/sk-hynix-announces-16-layer-hbm3e-at-sk-ai-summit-2024/) had to solve stacking and warpage control and remained in development when announced. Later, [CES 2026 showed 16-layer, 48 GB HBM4 also under development](https://news.skhynix.com/en/sk-hynix-showcases-next-generation-ai-memory-innovations-at-ces-2026/), keeping schedule and validation risk visible.
+
+The alternative to building capacity before certification is reserving shared shifts and prioritizing the product that first reaches specification. Expansion makes sense if accepted orders exceed stable tool output for several cycles and samples pass system tests without rework. If certification is the queue, another tool will not speed it up. I would measure time from sample shipment to acceptance, package yield, thermal rework and conforming deliveries. Only when those measures improve together would I justify more capacity or repeat the recipe on another line.
+
+Customer qualification can remain a long queue even when initial performance meets specification. An accelerator system may impose power, cooling and error-rate limits unlike the supplier’s bench test. I would keep reference lots to separate variation in the stack, memory and customer board. If failures cluster as temperature rises, fix the stack before assigning more capacity. That is an alternative to accelerating the next generation while the prior one still creates returns. A clear measure would be the share of samples converted to volume orders without a design change, together with failure rates under sustained load.
 
 ## When to reserve the next machine
 

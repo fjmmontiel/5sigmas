@@ -4,7 +4,7 @@ seo_title: MediaTek · The chip still waiting for review
 description: MediaTek reported a 30% productivity gain on two-nanometre designs. Which parts of the work change when GPUs speed up simulation?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,11 @@ I would also ask how much of the investment teams can share. A server may run si
 ## What actually ran faster
 
 An analogue circuit can behave differently as temperature or supply voltage changes. Before the chip reaches the foundry, engineers simulate combinations of conditions to see whether it still behaves as expected. If a version fails, they adjust the design and test again. A result returned in time can allow a second attempt on the same shift.
+
+<figure>
+  <img src="/assets/images/mediatek/contexto.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="A MediaTek MT6582V chip on the main board of a Wiko Rainbow 4G phone">
+  <figcaption>A MediaTek MT6582V on the main board of a Wiko Rainbow 4G. The decision in the case study comes before fabrication. A faster simulation shortens the schedule only when it leaves time to review the result and change the design.<br><small><a href="https://commons.wikimedia.org/wiki/File:Wiko_Rainbow_4G_-_main_printed_circuit_board_-_Mediatek_MT6582V-8620.jpg">Raimond Spekking / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 MediaTek says its analogue design and layout teams adopted Cadence Virtuoso Studio and the Spectre X simulator. They combined AI-assisted automation, a customised workflow and simulation on NVIDIA H100 GPUs. Ching San Wu, corporate vice president at MediaTek, highlighted tight turnaround times and the need for accuracy. [Deployment account](https://www.mediatek.com/tek-talk-blogs/mediatek-adopts-ai-driven-cadence-solutions-2nm-designs).
 
@@ -147,6 +152,18 @@ To evaluate the live workflow, the team should log the design revision, configur
 The cost of being wrong includes reserving staff too early, delaying tape-out or carrying a defect into the next stage. A faster simulation output alone proves nothing about silicon quality, power or yield. The corporate announcement reports productivity but supplies neither baseline rates nor a reproducible protocol.
 
 Tool expansion should depend on the complete measure. If total hours and rework fall without reducing verification coverage, expand block by block. If compute time falls while review piles up, keep the tool but cap workload. The decisive measure is time to an accepted revision, not time to the first result.
+
+## From simulation to the first approved device
+
+MediaTek can win a design slot in one chip generation and lose the value if product integration slips or power draw forces a device maker to limit features. The concrete case is the sequence from design through characterization to a commercial device. The company describes the [Dimensity 9500 and its NPU 990](https://www.mediatek.com/press-room/mediatek-dimensity-9500-unleashes-best-in-class-performance-ai-experiences-and-power-efficiency-for-the-next-generation-of-mobile-devices) with performance and efficiency gains that remain vendor claims. Before treating them as a phone advantage, the manufacturer needs to measure temperature, battery life and sustained speed in its own chassis.
+
+The [Dimensity 9500 product page](https://www.mediatek.com/products/smartphones/mediatek-dimensity-9500) identifies TSMC N3P, the cache and the All Big Core design. The announcement of [9500s and 8500 for more price segments](https://www.mediatek.com/press-room/mediatek-unveils-dimensity-9500s-and-dimensity-8500-to-propel-performance-gaming-and-efficiency-in-flagship-and-premium-smartphones) illustrates another manufacturing choice. A premium variant can carry higher margins and features, while a lower-cost platform may broaden unit volume and lower entry barriers. The choice depends on performance-per-watt testing and what partners will pay at each tier.
+
+The difference between a silicon plan and real use appears when a partner launches a device. The [Galaxy Tab S12 with Dimensity 9500](https://www.mediatek.com/press-room/mediatek-dimensity-9500-powers-samsung-galaxy-tab-s12-series-advancing-ai-driven-tablets) demonstrates tablet integration and on-device AI features, but does not publish sales attributable to the chip or an independent thermal comparison. The [second-quarter 2026 results presentation](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q2/Presentation.pdf) helps check how the business mix shifts among phones, connectivity and smart platforms. It cannot assign all sales to a single product launch.
+
+For a 2 nm design, paying more for accelerated compute makes sense only if it shortens useful iteration. If the same block needs fewer runs and samples pass sooner, the team could repeat the workflow on another design. If saved days turn into waiting for approval, the cheaper alternative is to fund verification and coordination with the foundry before buying more capacity. The operational measure would be elapsed time from first simulation to the customer’s first accepted lot, alongside later defects and sustained power use.
+
+Validation time is not measured by simulation hours alone. It depends on how often an architecture team receives a result it can use without correcting model constraints. If one more iteration catches an incompatibility before the design goes to the foundry, the avoided cost may include a mask set and several weeks. If the incompatibility appears in the first device, the claimed acceleration only moved cost into the integration lab. I would separate compute hours, engineering hours, firmware rework and days to partner approval. A shorter schedule with more regressions is not a net improvement.
 
 ## The delivery that sets the schedule
 

@@ -4,7 +4,7 @@ seo_title: Samsung Electronics · El tren que sale de la mejor antena
 description: Samsung y KDDI ajustaron celdas 5G con IA en Japón. El recorrido de un tren ayuda a interpretar el 31 % de mejora en la velocidad media en hora punta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -66,6 +66,11 @@ Para estimar lo que Samsung puede cobrar por optimizar la red habría que conoce
 ## El salto de un conjunto de antenas a cada celda
 
 Una celda es una zona de servicio de la red móvil. Dos celdas próximas pueden atender patrones de uso muy diferentes. Una cubre un andén que se llena durante pocos minutos cada hora. Otra da servicio a un edificio donde las personas permanecen toda la mañana. Aplicar una configuración común facilita el trabajo del operador, aunque puede dejar margen para afinar cada caso.
+
+<figure>
+  <img src="/assets/images/samsung-electronics/contexto.jpg" width="1280" height="849" loading="lazy" decoding="async" alt="Tren de alta velocidad KTX detenido en la estación de Seúl">
+  <figcaption>Un KTX en la estación de Seúl en 2008. En el ejemplo de movilidad, la posición que da buena cobertura en el andén cambia al salir el tren. El tiempo útil de una predicción depende de cuánto tarda la red en modificar la selección de antenas.<br><small><a href="https://commons.wikimedia.org/wiki/File:KTX_high_speed_rail.jpg">LWYang</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Samsung llama RAN Speed Optimizer, o RSO, al sistema probado con KDDI. Según la compañía, el modelo analiza datos del entorno de cada emplazamiento y recomienda parámetros específicos para cada celda. La práctica que utiliza como referencia consiste en aplicar los mismos ajustes a varias celdas agrupadas. La descripción pública llega hasta la recomendación de parámetros. Para reconstruir la ejecución haría falta saber qué ajustes aceptó el operador y cuáles modificó o descartó. [Samsung, descripción de RSO](https://www.samsung.com/global/business/networks/insights/press-release/0629-samsung-and-kddi-successfully-complete-ai-powered-network-optimization-trial-on-commercial-5g-standalone-network-in-japan/).
 
@@ -158,6 +163,18 @@ La comparación real debe fijar la misma banda, ancho de canal, franja horaria, 
 El coste de error es doble: invertir donde no hace falta o posponer capacidad en la zona que sigue fallando. El comunicado describe cientos de celdas y 100 MHz en el ensayo, pero no ofrece los valores por celda ni percentiles de usuario. Por eso el 31 % es evidencia de prueba agregada, no una proyección directa de ahorro operativo ni una promesa de menor espera.
 
 Antes de comprar a escala, el operador puede pedir acceso al registro de parámetros y una prueba acotada con umbral de éxito acordado. Si la mayoría de celdas congestivas cumple caudal y latencia, se amplía por zona. Si mejora el promedio pero persisten colas o empeora la estabilidad, se corrige el plan. El contrato debe ligar pago a indicadores verificables en su propia red.
+
+## Ajustar cada celda antes de ampliar la red
+
+Para Samsung, la mejora de una red no se decide por una cifra máxima aislada. El cliente compara experiencia de usuario, energía y riesgo de cambiar cientos de celdas que hoy funcionan. La prueba de KDDI que recoge el artículo de base informa hasta 52% en zona urbana densa, pero el despliegue no debe trasladar ese máximo a todas las estaciones. La arquitectura de AI RAN que Samsung validó con KT en una red comercial usa ajuste por usuario conectado, lo que apunta a otro mecanismo que conviene separar del optimizador de velocidad por celda.
+
+La [colaboración de Samsung y TELUS para un RAN Intelligent Controller](https://news.samsung.com/global/samsung-and-telus-collaborate-on-canadas-first-ai-powered-ran-intelligent-controller-to-optimize-network-performance-and-energy-efficiency) plantea automatización y eficiencia energética en redes vRAN y O-RAN. Su anuncio establece el alcance de una implantación y no cuantifica un ahorro real. En Corea, [Samsung y KT describen la validación en red comercial](https://news.samsung.com/global/samsung-electronics-and-kt-corporation-successfully-validate-ai-ran-on-commercial-networks-accelerating-6g-development) como continuidad entre simulación y campo, no como prueba de despliegue rentable a escala nacional.
+
+Samsung también participa en [proyectos AI RAN con KT y SK Telecom para entornos industriales](https://news.samsung.com/global/samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom), desde astilleros hasta plantas petroquímicas. Esos pilotos amplían el problema desde la velocidad al servicio de robots y sensores, pero aún necesitan comparar fiabilidad, latencia y recuperación ante fallos antes de una extensión comercial. KDDI ha hecho explícita la necesidad de un control previo. En su [proyecto de gemelo digital RAN con Samsung Research y otros socios](https://newsroom.kddi.com/english/news/detail/kddi_nr-1068_4588.html), la réplica virtual se destina a probar algoritmos y operaciones antes de actuar sobre la red real. El [plan de optimización distribuida por congestión horaria](https://newsroom.kddi.com/english/news/detail/kddi_nr-1206_4773.html) contempla introducción progresiva desde noviembre de 2026 y operación plena durante el ejercicio fiscal. Ambas fuentes muestran que la decisión cambia con el patrón horario. Una zona que solo se congestiona al final de la jornada necesita ajustes distintos de una celda saturada todo el día.
+
+El paso prudente es segmentar sitios con la misma banda, tráfico y topología, mantener celdas de control y verificar throughput, latencia, cortes y consumo eléctrico en hora pico. Si el beneficio medio cubre licencias y riesgo de cambios, ampliaría el grupo. Si solo gana el núcleo urbano y empeora el borde, limitaría la optimización o volvería a parámetros anteriores. El alternativa es añadir espectro o radios, que exige inversión física pero no introduce un modelo adaptativo difícil de auditar. El resultado que Samsung necesita mostrar a KDDI es coste por sesión útil completada, no solo velocidad punta.
+
+El ensayo también necesita una regla de reversión. Un optimizador puede aliviar una celda ocupada y trasladar interferencia a la vecina, así que mediría grupos de celdas y no solo el punto donde aumenta la velocidad. Para dar el siguiente paso, KDDI tendría que congelar una línea base de varias semanas, controlar cambios de software y registrar qué parámetros recomendó el modelo. Si la ganancia aparece solo con tráfico de un tipo, el caso económico podría ser una licencia limitada a esos horarios. Si persiste en barrios y franjas distintas sin elevar llamadas de soporte, el operador puede valorar una cobertura más amplia. La alternativa de ajustar reglas por ingenieros sigue siendo razonable cuando los cambios son poco frecuentes y cada sitio tiene una causa singular. El resultado que desbloquea escala es una caída sostenida del costo por gigabyte entregado bajo un nivel de servicio acordado, con una reversión operable cuando la señal empeora.
 
 ## La frontera de otra red
 

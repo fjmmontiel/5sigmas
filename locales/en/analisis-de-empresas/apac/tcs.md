@@ -4,7 +4,7 @@ seo_title: TCS · What annualised AI revenue measures
 description: TCS reported 3.1 billion dollars in annualised AI revenue in September 2026. How to read that figure and test what the customer gains.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -100,6 +100,11 @@ I would add one condition. At a fixed fee per account the provider could also ma
 
 In [November 2021](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-agl-new-ai-powered-operating-model-transform-customer-experience), TCS described its work with AGL in Australia. The transformation covered customer contact, back-office operations and IT infrastructure. Cognix combined machine learning, analytics, language processing and automation. TCS reported better service quality and an improvement in the customer recommendation score without quantifying the change or providing a controlled comparison in that release.
 
+<figure>
+  <img src="/assets/images/tcs/contexto.jpg" width="960" height="1603" loading="lazy" decoding="async" alt="Smart electricity meter installed at a home in Victoria, Australia">
+  <figcaption>An SP AusNet smart meter at a home in Victoria, Australia, illustrates where a reading originates. In the work TCS describes with AGL, the relevant checks extend to reconciling consumption, issuing the bill and resolving any dispute.<br><small><a href="https://commons.wikimedia.org/wiki/File:Victorian_%28Australia%29_Smart_Meter.jpg">Christopher Corneschi</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 TCS cited over 45 million digital interactions a year and 50 million smart meter readings a day. A reading captures a measured state while an interaction records customer activity. One home can generate readings for months without its occupant asking a question. The reading volume illustrates processing requirements but says little about how many requests an assistant could resolve.
 
 {{ include_html("snippets/analisis-de-empresas/apac/tcs/datos.html", anim_shell="on") }}
@@ -149,6 +154,20 @@ For renewal I would ask for cost per resolved enquiry after the next billing cyc
 We can locate the point at which the project starts losing money. If the licence and supervision together cost &#36;250 a month, covering them requires 500 minutes at the example hourly rate. From the original 3,200 minutes that leaves 2,700 for repeat calls. At twelve minutes each, exactly 225 fit before savings disappear.
 
 At two hundred repeat calls the surplus is &#36;150. At 250 the loss is the same amount. That is little room when a tariff update requires explaining the same change to thousands of households. I would keep staff in reserve during the first bill under new prices and compare the actual cost of cover with the penalty it avoids.
+
+## Reducing calls without confusing deflection with resolution
+
+In a contact center, deflecting a call creates value only if the customer gets the right answer and does not call back to finish the same task. TCS presents a South African insurer case where self-service covered more than twelve business processes, deflected 10% to 15% of calls and handled 1.8 million conversations in the prior year. The [Momentum Metropolitan Life case study](https://www.tcs.com/what-we-do/industries/insurance/case-study/reimagining-client-experience-conversational-ai) says the pilot moved to production in four months and supported requests such as tax certificates through WhatsApp. These are results for the customer described by TCS, not a universal contact-center rate.
+
+The company also describes a hybrid delivery model with [Foxtel and AI agent assistance](https://www.tcs.com/what-we-do/services/cognitive-business-operations/case-study/foxtel-accelerate-ai-led-customer-experience). Conversation summaries, knowledge-base access and remote augmented-reality support help agents resolve technical problems without always dispatching a truck. The economic decision depends on visits avoided and whether the first call is resolved. A suggestion shown by a system should not count as a completed resolution.
+
+A [TCS Contact Center AI offer for Google Cloud](https://www.tcs.com/what-we-do/services/cloud/google/solution/contact-center-ai-google-cloud) integrates voice and digital channels to recognize intent and reserve people for inquiries needing judgment. Its service page proposes measuring efficiency but gives no customer-specific outcome guarantee. A [Kelly Services service-desk case](https://www.tcs.com/what-we-do/industries/high-tech/case-study/reimagining-kelly-services-it-service-desk-with-tcs) adds transcription, knowledge search and proactive outreach. Its operating value appears when support reaches a user before repeated calls begin.
+
+The [IHCL case in TCS’ customer-experience report](https://www.tcs.com/content/dam/global-tcs/en/pdfs/who-we-are/news/analyst-reports/transforming-customer-experience-operations.pdf#page=16) combines sales with lower service cost and reports up to 40% conversion on commercial calls. This is one case result and cannot be transferred to another contract without its baseline. Before expanding across queues, I would compare repeat contacts, abandonment, time to resolution, escalations and truck rolls avoided by issue type. If cost per resolved case falls without worse satisfaction, expand. If deflection raises repeat calls or sends misunderstood cases to agents, retain the human channel and limit automation to inquiries backed by current documents. The alternative is improving scripts and routing without adding a generative model, with less risk of unsupported answers.
+
+A hotel case adds a sales decision, not just customer support. TCS’s IHCL study describes language-processing IVR for inbound and outbound sales redesign, reporting up to 40% conversion on commercial calls and lower average handling time on outbound calls. The hotel customer-experience transformation case also lists booked revenue and potential opportunities, which should not be added together as collected cash. For rollout, I would separate booking inquiries from service calls. If the script raises conversion without more cancellations or complaints, expand. If the rate rises only because the system pushed harder, keep human review and measure net revenue per contact.
+
+A pilot should also include a handoff test. If the automated channel cannot understand a tax document or a service exception, the agent needs the prior context rather than a new request to repeat the story. I would sample the transfers and time how long staff need to resume the case. A lower average handling time is misleading if the second contact begins from zero.
 
 ## What I would look for next quarter
 

@@ -4,7 +4,7 @@ seo_title: TSMC · The AI at work away from the chips
 description: How TSMC applied a neural network to chilled water at its fabs and how to test the estimate of 180 GWh in annual electricity savings.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -53,6 +53,11 @@ To isolate the cost of the cooling decision I would start with a different docum
 ## What a neural network does in the water circuit
 
 In a cooling loop, water picks up heat and is cooled again to repeat the journey. Knowing how much electricity the system uses solves only half the problem. The other half involves measuring how much heat it removes. In our example we would record water flow and the temperature difference between supply and return, alongside the electricity used by chillers and pumps.
+
+<figure>
+  <img src="/assets/images/tsmc/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="SCADA panel at a central chilled-water plant">
+  <figcaption>Control panel at an Arizona State University chilled water plant. Energy use can fall because the building needs less cooling. A comparison of control strategies should match periods with similar thermal loads.<br><small><a href="https://commons.wikimedia.org/wiki/File:SCADA_system_at_a_central_chilled_water_plant.jpg">Rsparks3</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
 
 TSMC’s account has two stages. In 2017 the company developed a control programme to improve how the chilled water system worked. In 2019 it introduced AI. The company says it used a neural network to model consumption and select operating parameters. It credited the system with an average efficiency improvement of 10% to 19%. [TSMC on the timing and operation of the controls](https://esg.tsmc.com/en-US/articles/136).
 
@@ -145,6 +150,18 @@ Eight GWh leave a six-million surplus. If the contract saves only two dollars pe
 An investment decision would also need the cost of securing those eight hypothetical GWh. If connection and validation cost NT&#36;12 million up front and the NT&#36;6 million annual margin holds, simple payback is two years before tax. Suppose the first six months are spent validating the installation while the company already pays the NT&#36;18 million annual maintenance fee. It saves only NT&#36;12 million on electricity in year one. The first year would run at a loss of NT&#36;6 million even before the initial investment.
 
 That schedule leaves NT&#36;18 million to recover at the start of year two. It would take three further full years at the expected rate. The start of billing moves payback from year two to year four without changing a single neural network parameter. At renewal I would propose starting part of the fee when the fab accepts the system under verifiable load conditions.
+
+## Reclaimed water with process controls
+
+In an advanced fab, reclaimed water is not an environmental decision separate from process performance. The operator must prove stable quality, reduce chemicals and avoid an excursion that could put wafers at risk. TSMC says reclaimed water reached an 18% substitution rate at Taiwan fabs in 2025, according to its [sustainability report and water measures](https://esg.tsmc.com/en-US/file/public/e-APractitionerofGreenPower_2.pdf#page=5). That shows supply diversification, not that every fab can use the same mix or that impact is identical across nodes.
+
+The plant itself is another alternative. The [STSP reclaimed-water plant project](https://esg.tsmc.com/en-US/articles/10) was developed to meet advanced-process requirements and supply southern fabs. For a fab far from a plant, the [2025 water-exchange and supply arrangement](https://esg.tsmc.com/en-US/articles/401) allows collaboration with industrial users and reduces geographic constraints. TSMC’s report records cumulative use of 23.53 million cubic meters and planned daily supply to Fab 22, but those figures describe infrastructure and supply, not product performance.
+
+TSMC is also testing [nanobubble cleaning for pipes and equipment](https://esg.tsmc.com/en-US/articles/418), with thresholds for cleanliness and bubble quality and projected annual savings across Taiwan 12-inch fabs. The [reuse of residual etchant in wastewater treatment](https://esg.tsmc.com/en-US/articles/425) has reached three backend fabs and reports annual benefits, but that result concerns waste treatment and chemicals, not wafer yield. TSMC’s [Q2 2026 results](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-07/887682617ea280c69ee0bbec7665804756464837/2Q26%20EarningsRelease_WoG.pdf) say 2 nm accounted for 3% of wafer revenue that quarter. During an early ramp, stability and specification matter more than extrapolating savings from a mature line.
+
+I would increase use if water quality, defects, chemical consumption and cost per cubic meter improve together through seasonal variation. If parameters hold only in mild weeks, cap flow and retain conventional water for critical recipes. The alternative is added storage or on-site treatment. The decision should follow accepted lots and total water cost, not one environmental metric in isolation.
+
+The counterfactual must include the price and reliability of municipal water, not only reclaimed volume. Treatment plants have their own energy, chemical and maintenance costs, while external supply can be constrained by drought, distance or permits. A reclaimed-water plant may reduce exposure to a local restriction, but it does not remove the cost of polishing water to process specifications. I would compare total cost per qualified cubic meter and continuity during a supply interruption. I would expand a recipe only after quality control confirms that conductivity, TOC and residues do not affect wafer cleanliness. If treated water requires extra chemicals, savings in one system may disappear in the fab’s total account.
 
 ## The peak demand week
 

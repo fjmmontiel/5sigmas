@@ -4,7 +4,7 @@ seo_title: Sony · Six cameras in a glass house
 description: TVI and EMAV broadcast live for 48 hours. Four Sony cameras used AI to track participants inside a glass house near Lisbon.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -160,6 +160,18 @@ Directors would mark when they needed a particular feed and the framing availabl
 I would agree with the operator what should happen when someone leaves the planned area and another person takes their place. In rehearsal the director should be able to ask for an empty shot, a return to a known position or a wait for instructions. I would store the choice alongside the room plan so the overnight crew can distinguish intended behavior from a problem that needs intervention.
 
 To review an incident the production team would need the authorized clip, camera identifier and operator commands for the interval. If the director chose another shot for editorial reasons, the record should say so. Counting every unused feed as a failure would push crews to correct moves that worked as intended.
+
+## Automated tracking without losing editorial control
+
+In a live production, automated camera movement creates value only if framing stays usable and directors retain control when someone crosses or leaves the shot. At a Sony Europe corporate webcast, the crew combined BRC-AM7 and FR7 cameras with a tracking system to present data in a virtual environment. The [Sony webcast case study](https://pro.sony/en_GB/live-production/live-production-insights/sony-europe-webcast) says Auto Framing reduced the need for a dedicated operator to move each camera. It does not publish exact hours saved or an error comparison, so the claim should remain within the described workflow.
+
+In Madrid, [Live Events España used four BRC-AM7 and two FR7 cameras](https://pro.sony/en_MV/live-production/live-production-insights/live-events-espana-live-ptz-brc-am7-fr7) in a venue with low light, architectural constraints and a limited crew. Sony reports accurate tracking even as subjects crossed paths, but does not publish a log of missed or rejected shots. The [Lucerne Festival case with OnstageAI](https://pro.sony/en_HU/live-production/live-production-insights/lucerne-festival-onstage-ai-sony-case-study) applies the integration to classical music, where a camera can sustain tracking without an operator controlling every move. A smooth shot can still be an editorial mistake if it follows the wrong soloist.
+
+The [HXC-FZ90 and BRC-AM7 technical note](https://pro.sony/s3/2026/03/17152709/Why-Sonys-HXC-FZ90-studio-camera-and-BRC-AM7-PTZ-camera-are-a-great-match-for-modern-broadcast-production_final.pdf#page=3) describes auto framing and remote control as workflow capabilities. The purchase decision depends on how many cameras can cover predictable scenes without adding rehearsals or risking an unrecoverable moment. Sony’s [2026 corporate strategy](https://www.sony.com/en/SonyInfo/News/Press/202605/26-012E/) frames image businesses as differentiated technology investment and recognizes price and product-cycle pressure. That does not prove demand for one camera, but explains why customers want lower operating cost alongside image quality.
+
+I would first test repeatable shots with two participants swapping places and one person entering the tracking path. I would measure accepted framing, manual corrections and setup time per scene. If tracking holds and frees the operator for coordination, extend the configuration. If failures happen at critical moments, keep a fixed shot or a human operator. A rehearsed fixed camera may be the cheaper alternative. The renewal result should be more useful hours per production day without additional missed cuts or editing rework.
+
+Integration with conventional cameras matters as much as tracking. Sony’s [HXC-FZ90 and BRC-AM7 technical note](https://pro.sony/s3/2026/03/17152709/Why-Sonys-HXC-FZ90-studio-camera-and-BRC-AM7-PTZ-camera-are-a-great-match-for-modern-broadcast-production_final.pdf#page=3) says one person can manage several PTZ cameras and that color profiles need to match studio cameras. This combination may remove repetitive manual movement, but it does not replace a director when the script calls for a deliberate shot. In the trial I would count operator hours reassigned, not positions eliminated, and confirm the new workflow works with existing camera return, tally and switching.
 
 ## What to repeat before the next broadcast
 

@@ -4,7 +4,7 @@ seo_title: Tencent · El anuncio que interrumpe el mejor minuto
 description: Cómo usa Tencent la IA para colocar anuncios y por qué el margen de un episodio depende también de cuántas personas vuelven a ver el siguiente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -76,6 +76,11 @@ El mismo trimestre registró pagos por inversiones de capital de 65.100 millones
 ## Hay dos maneras de ganar más con los mismos espectadores
 
 Un editor puede mostrar más anuncios o conseguir más dinero por cada mil veces que los muestra. Ambas cosas pueden ocurrir a la vez. Tencent atribuyó el crecimiento anual de los servicios de marketing en 2025 al aumento de las impresiones y de los precios. Entre los factores que apoyaron los precios mencionó el uso de IA para elegir a qué público dirigir la publicidad, la creación de más anuncios por los anunciantes mediante IA y el mayor peso de campañas que llevan al usuario a destinos dentro de su propio ecosistema. [Tencent, explicación del crecimiento de 2025](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800388.pdf#page=7).
+
+<figure>
+  <img src="/assets/images/tencent/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Stand de Tencent Video en FILMART, Hong Kong, en marzo de 2025">
+  <figcaption>Tencent Video en FILMART, Hong Kong, en marzo de 2025. En una serie, el mismo minuto interesa a dos partes. El anunciante quiere entrar cuando hay más atención y el distribuidor necesita que el espectador siga ahí al terminar la pausa.<br><small><a href="https://commons.wikimedia.org/wiki/File:HKCEC_WCN_HKTDC_FILMART_booth_Tencent_Video_March_2025_R12S.jpg">Anb yhGo LoBsie</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
 
 En una campaña de ese tipo, una persona puede pasar de un anuncio a una tienda integrada o un miniprograma. El anunciante puede observar qué sucede tras el clic. Todavía necesita saber cuántas de esas compras se habrían realizado igualmente. Una persona que ya tenía un producto en la cesta puede ser muy propensa a comprar después de ver un anuncio y haber necesitado muy poca persuasión.
 
@@ -172,6 +177,20 @@ Probaría una política que reserva los últimos minutos para la narración. Sac
 Si vuelven 14.000 personas más, quedan 20.000 yuanes. Con la mitad del margen por espectador, el resultado sería una pérdida de 15.000. Comprobaría qué inventario publicitario se vendió en los episodios siguientes antes de extrapolar una tasa de retorno.
 
 Acordaría el horizonte con quien financia los derechos de la obra. Si el contrato vence dentro de un mes, el editor quizá deje de cobrar por las sesiones que se recuperan en el segundo. La plataforma puede conservar al usuario y mostrarle otra serie. Para decidir cuánto ofrecer por una renovación conviene separar las personas que siguen la historia de las que permanecen en la plataforma después del desenlace.
+
+## Un anuncio que debe pagar su propia conversión
+
+Para Tencent, llenar más inventario publicitario no es lo mismo que vender anuncios con retorno para el comerciante y experiencia aceptable para quien usa Weixin. El caso operativo es la selección de audiencia, contenido y momento de campaña en Mini Programs, Video Accounts y tiendas integradas. En junio de 2026, Tencent presentó [MAGIC AI como plataforma que conecta insight, decisión, ejecución y revisión](https://marketingcloud.tencent.com/blog/news/12/). El anuncio describe una arquitectura de agentes, pero no publica una evaluación independiente de precisión ni un costo por conversión. Por eso la decisión no puede basarse en la palabra autónomo.
+
+Un caso de cliente aporta una unidad de medida más cercana al negocio. [NO YEYE NO TEA conecta datos de más de 60 millones de miembros](https://marketingcloud.tencent.com/blog/news/14/) mediante CDP y automatización, y atribuye crecimiento incremental a precisión de segmentación en un lanzamiento. La publicación no ofrece un contrafactual controlado ni un porcentaje comparable de margen, así que sirve para identificar el flujo de campaña y los datos que tendría que auditar un operador. Para una prueba válida se separarían clientes existentes, nuevos y personas que habrían comprado sin mensaje.
+
+En [el caso Juewei de agente de membresía](https://marketingcloud.tencent.com/blog/news/9/), Tencent dice que el grupo dirigido por agente logró 3,1 veces el desempeño del grupo manual. Esa diferencia es fuerte, pero hay que leerla como resultado de la comparación empresarial publicada y verificar tamaño, periodo, composición de audiencia y definición de desempeño antes de trasladarla. El [caso de Purcotton con 61 millones de miembros](https://marketingcloud.tencent.com/blog/news/8/) documenta operaciones de membresía y uso de datos para segmentar, también recuerda que incorporar muchos registros no demuestra que las ofertas hayan sido incrementales.
+
+La escala del negocio pone una condición adicional. En el [informe anual auditado de Tencent para 2025](https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf#page=9), Marketing Services creció 19% y la empresa atribuyó parte de la mejora a targeting con IA, creación de anuncios y formatos de transacción cerrada. Es un resultado de segmento, no prueba causal de un agente o campaña individual. El [informe semestral de 2026](https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=73) da revenue de Marketing Services de RMB81.736 mil millones, 21% más año contra año, e identifica recomendación, AIM+ y marketing integrado como impulsores. El [resumen de Tencent sobre IA y negocios principales](https://static.www.tencent.com/uploads/2026/03/18/2804dbdae364ca25b82d21bc8304f1d3.pdf#page=8) atribuye crecimiento publicitario de 19% en 2025, pero lo combina con varias mejoras.
+
+Seguiría cada campaña hasta compra neta, devolución, margen y repetición. Si el margen incremental cubre descuento, medios y costo de modelo durante varios ciclos, elevaría el presupuesto. Si suben clics pero no compras nuevas o aparecen mensajes irrelevantes, limitaría la segmentación y haría holdout. La alternativa es compra de medios con reglas y cohortes sencillas. La decisión cambia cuando el uplift incremental supera los costos sin aumentar quejas o frecuencia excesiva.
+
+Una campaña con agentes necesita distinguir dos decisiones que suelen mezclarse. La primera es a quién mostrar una oferta y la segunda es qué descuento o producto presentar. El [caso de crecimiento de Tencent Marketing Cloud](https://marketingcloud.tencent.com/blog/news/10/) explica que Laoxiangji atribuyó un aumento aproximado de diez veces en GMV mensual de su canal de recompra a marketing segmentado después de introducir la plataforma. La cifra viene de un caso comercial publicado por el proveedor y puede reflejar otros cambios, así que pediría cohortes y periodo comparables antes de llamarla incremental. Para una cadena de tres mil tiendas, un cupón puede aumentar transacciones en una zona y solo adelantar una compra que iba a ocurrir el sábado. El dato que cambia la inversión es margen de contribución nuevo por grupo de control, no GMV bruto.
 
 ## La serie corta y el directo
 

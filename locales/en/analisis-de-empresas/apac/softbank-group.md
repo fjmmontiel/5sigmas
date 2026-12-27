@@ -4,7 +4,7 @@ seo_title: SoftBank Group · Who used the summer’s AI agents again?
 description: SoftBank Corp. created over 2.5 million agents in ten weeks. Its survey shows what staff learned and leaves open the question of repeat use.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,6 +55,11 @@ Now imagine a SoftBank Corp. agent cuts the time to handle a return by a third. 
 ## What repetition achieved
 
 According to [project team member Aina Ota](https://www.softbank.jp/en/sbnews/entry/20251217_01), the organisers were unsure how staff would react to the target of a hundred agents. SoftBank provided courses, seminars and department support. Employees shared their creations on internal channels. Seeing what a colleague had made gave others a starting point.
+
+<figure>
+  <img src="/assets/images/softbank-group/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="A programmer working on Java code with unit tests at a desktop computer">
+  <figcaption>A programmer writes Java code with JUnit tests. The parallel question in SoftBank’s exercise is which check can be repeated after the input changes. Building an agent once and relying on it every day call for different tests.<br><small><a href="https://commons.wikimedia.org/wiki/File:Programmer_writing_code_with_Unit_Tests.jpg">Joonspoon</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 The September 2025 survey drew 9,207 responses. Nearly 90% reported a better understanding of generative AI. About 80% could see a clear use in their future work. Both questions measure people’s perceptions. Neither gives the percentage of agents that remained active.
 
@@ -151,6 +156,18 @@ When creators transfer, I would check who receives alerts and can correct the so
 On transfer day I would remove the creator’s access to the former department’s folder and observe a supervised run. Failure would reveal a dependency previously hidden. A seemingly perfect result also deserves review if the agent still reads documents its new owner could never consult. I would check the origin of each figure and its recipient before resuming the daily schedule.
 
 For a return I would separate permission to look up an order, prepare a proposal and release the money. An agent can help with the first two while the company reserves the third for a person. To test handover I would submit the same fictional case twice and check for a single authorisation and one refund in the test ledger.
+
+## From creating agents to reducing measurable work
+
+SoftBank Group has described large-scale agent creation as a way to teach employees to experiment with AI, but counting agents does not prove a task finished sooner or with fewer errors. The concrete operating case involves teams that document procedures, manage internal rules and receive repeated requests. SoftBank’s [AGENTIC STAR account for engineering work](https://www.softbank.jp/sbnews/entry/2026/03/16/000000_1) reports that one error-fixing task fell from ten days to half a day. That is a result for a specific workflow in a corporate case study, not a company-wide average.
+
+For policy lookup, SoftBank says its [structured RAG service lets employees find connected rules from ChatGPT Enterprise](https://www.softbank.jp/business/case/202602/softbank). The useful mechanism is not simply answering faster. It is retrieving applicable rules and exposing context so a person can check exceptions before acting. If the assistant cites an outdated version or hides the source document, verification can cost more than a manual search.
+
+The [Atre and Gemini adoption program](https://www.softbank.jp/biz/news/other/20251002/) reached 95% internal usage three months after introduction, following workshops and ideation with teams. Usage is not savings. To measure value, a process owner would need to time the full cycle, record corrections and confirm that the result reached the right system. SoftBank’s [internal Copilot and agent use cases](https://www.softbank.jp/business/content/blog/202610/copilot-ai-agent-use-cases) emphasize understanding the workflow and defining human and AI roles before expanding an agent. That is a more useful readiness signal than prototype counts, which do not establish active use or authorized automation.
+
+The decision changes with the cost of error and repetition. For a frequent, reversible task based on current documents, I would test an agent that drafts a proposal and records its sources. For releasing funds, changing a contract or closing an incident, I would retain human approval and check permissions separately. If the pilot cuts ten days to half a day across comparable cases without extra rework, I would fund shared support. That still leaves a named owner responsible for access changes, incident review and retiring stale agents. I would verify those controls in the usage logs before counting the time reduction as repeatable. If usage rises but full review remains, a better guide and simple search are the cheaper alternative. I would measure net hours saved, errors, escalated exceptions and sustained use after the novelty wears off.
+
+SoftBank Corp.’s integrated report treats employee training as an adoption condition and describes a goal of helping each employee reshape their work with AI. This [workflow mapping method for contract operations](https://www.softbank.jp/en/sbnews/entry/20260206_01) does not by itself answer whether an agent should write to a payment system or only prepare a draft. The process owner would need to record who approved the output and which document version the agent received. If exceptions return to a person with context attached, there may be real savings without full autonomy. If the person must reconstruct the request, work has been duplicated. I would compare end-to-end case closure, verification time and reopen rates in the weeks that follow.
 
 ## What survives deleting a copy
 
