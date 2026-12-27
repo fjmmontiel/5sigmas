@@ -779,6 +779,14 @@ def _render_watch_page(
 
     return _yaml_frontmatter(meta) + f"""
 <div class="s5-video-watch" data-s5-video-watch data-video-id="{html_escape(entry['id'], quote=True)}">
+  <div class="s5-video-watch__player">
+    <video controls crossorigin="anonymous" preload="metadata" poster="{illustrated_cover(entry['thumb_playback_url'])}" playsinline width="1280" height="720" aria-label="{html_escape(entry['title'], quote=True)}" data-s5-watch-player>
+      <source src="{entry['video_playback_url']}" type="video/mp4">
+      {track}
+      Tu navegador no soporta el elemento de vídeo.
+    </video>
+    <p>Los enlaces con <code>?t=</code> abren el vídeo en un segundo concreto.</p>
+  </div>
   <header class="s5-video-watch__header">
     <div class="s5-video-watch__crumbs">
       <a href="/videos/">Todos los vídeos</a>
@@ -787,15 +795,6 @@ def _render_watch_page(
     </div>
     <h1>{html_escape(entry['title'])}</h1>
   </header>
-
-  <div class="s5-video-watch__player">
-    <video controls crossorigin="anonymous" preload="metadata" poster="{illustrated_cover(entry['thumb_playback_url'])}" playsinline data-s5-watch-player>
-      <source src="{entry['video_playback_url']}" type="video/mp4">
-      {track}
-      Tu navegador no soporta el elemento de vídeo.
-    </video>
-    <p>Los enlaces con <code>?t=</code> abren el vídeo en un segundo concreto.</p>
-  </div>
 
   <p class="s5-video-watch__description">{html_escape(entry['description'])}</p>
   <section class="s5-video-watch__summary" aria-labelledby="video-summary-title">

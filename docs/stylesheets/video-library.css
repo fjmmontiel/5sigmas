@@ -292,11 +292,16 @@
   text-align: center;
 }
 
-/* Dedicated watch page */
+/* Put the player directly below the site navigation, before any variable-length copy. */
+.md-content__inner:has(.s5-video-watch) {
+  padding-top: 0;
+  margin-top: 0;
+}
+
 
 .s5-video-watch {
   width: min(1280px, calc(100vw - 48px));
-  padding: 1rem 0 5rem;
+  padding: .5rem 0 5rem;
 }
 
 .s5-video-watch__header {
@@ -343,12 +348,13 @@
 }
 
 .s5-video-watch__player {
-  width: min(100%, 100svh);
+  width: min(100%, max(58vw, calc((100svh - 220px) * 16 / 9)));
   margin: 0 auto 1rem;
 }
 
 .s5-video-watch__player video {
   display: block;
+  height: auto;
   width: 100%;
   aspect-ratio: 16 / 9;
   border: 1px solid var(--s5-line-strong);
@@ -700,7 +706,7 @@ section.s5-video-watch__transcript h3 {
   }
 
   .s5-video-watch {
-    padding-top: 1.4rem;
+    padding-top: .5rem;
   }
 
   .s5-video-watch__header h1 {

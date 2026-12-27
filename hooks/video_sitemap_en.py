@@ -633,14 +633,14 @@ def _render_watch_page(entry: dict[str, Any], related: list[dict[str, Any]], sit
                      if company else "The chapter develops the mechanism, primary sources, limitations and connections to the rest of the series.")
     return _yaml_frontmatter(meta) + f"""
 <div class="s5-video-watch" data-s5-video-watch data-video-id="{html_escape(entry['id'], quote=True)}">
+  <div class="s5-video-watch__player">
+    <video controls crossorigin="anonymous" preload="metadata" poster="{illustrated_cover(entry['thumb_playback_url'])}" playsinline width="1280" height="720" aria-label="{html_escape(entry['title'], quote=True)}" data-s5-watch-player><source src="{entry['video_playback_url']}" type="video/mp4">{track}Your browser does not support the video element.</video>
+    <p>Links containing <code>?t=</code> open the video at a specific second.</p>
+  </div>
   <header class="s5-video-watch__header">
     <div class="s5-video-watch__crumbs"><a href="{site_url}/videos/">All videos</a><span>{html_escape(entry['topic_label'])}</span><span>{html_escape(entry['duration_label'])}</span></div>
     <h1>{html_escape(entry['title'])}</h1>
   </header>
-  <div class="s5-video-watch__player">
-    <video controls crossorigin="anonymous" preload="metadata" poster="{illustrated_cover(entry['thumb_playback_url'])}" playsinline data-s5-watch-player><source src="{entry['video_playback_url']}" type="video/mp4">{track}Your browser does not support the video element.</video>
-    <p>Links containing <code>?t=</code> open the video at a specific second.</p>
-  </div>
   <p class="s5-video-watch__description">{html_escape(entry['description'])}</p>
   <section class="s5-video-watch__summary" aria-labelledby="video-summary-title">
     <div class="s5-video-watch__section-head"><span class="s5-eyebrow">Video summary</span><h2 id="video-summary-title">The ideas to retain</h2></div>
