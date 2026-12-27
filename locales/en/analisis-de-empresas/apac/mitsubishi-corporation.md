@@ -4,7 +4,7 @@ seo_title: Mitsubishi Corporation · Tyres before the first snowfall
 description: MCD3 forecasts winter tyre demand for Bridgestone. When does moving stock between two shops pay for the trip?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,11 @@ The two hundred hours released equal twenty-five eight-hour days. Where they fal
 ## Orders a forecast can release
 
 Mitsubishi describes MCD3’s work with Bridgestone as forecasting winter tyre demand from weather signals and shipment history. [The project case](https://www.mitsubishicorp.com/jp/en/about/project/mcd3/) does not define the horizon or denominator for the accuracy figure mentioned for key products. Deployment also depends on whether inputs are still current when a replenishment decision is released.
+
+<figure>
+  <img src="/assets/images/mitsubishi-corporation/contexto.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="Tyres stacked at a retail shop">
+  <figcaption>Context photograph. Tyres stacked at a retail shop. Physical stock is what a demand forecast must turn into timely orders.<br><small><a href="https://commons.wikimedia.org/wiki/File:Car%20tires.jpg">Angie from Sawara, Chiba-ken, Japan</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/umbral-operativo.html", anim_shell="on") }}
 
@@ -145,6 +150,18 @@ That calculation covers a single trip. Across a network I would reserve some inv
 The last option describes snow reaching both stores. The truck goes to the right destination and leaves the sending area short. With eight sales lost at origin the network gains only four and loses €200. To guard against that outcome I would ask for a joint forecast for both areas and the time needed to replace the stock shipped out.
 
 A cautious policy might cover confirmed appointments first and make only the excess available for transfer. If the sending store has fifty sets and thirty-eight appointments, twelve sets remain free. A truck that costs as much half empty calls for another compatible load. The charge allocated to each customer depends on whose goods would have justified dispatching the truck alone.
+
+## The store still makes the final call
+
+Demand forecasting at a convenience store does not end with estimating how many rice balls to order. The person in charge must also decide what assortment to display and when to discount what may remain unsold, within space, delivery and shelf-life constraints. Mitsubishi Corporation has a stake in Lawson and describes AI.CO as a tool recommending assortment, quantities and discounts from sales, inventory and weather. [The account from the team that developed AI.CO](https://www.mitsubishicorp.com/jp/en/shared-value-creation/250314/) explains that the store keeps the final decision and can enter its preferences. Local authority matters because a rain alert or nearby event can make an average recommendation unsuitable.
+
+The economic measure should not be gross sales alone. [Mitsubishi Corporation’s November 2026 interim presentation](https://www.mitsubishicorp.com/jp/en/ir/library/meetings/pdf/261104/20261104e.pdf#page=19) attributes part of Lawson’s record first-half profit to demand forecasting and promotional collaboration with KDDI, while citing other initiatives too. It does not attribute the full result to AI.CO. [The 2026 integrated report](https://www.mitsubishicorp.com/jp/en/ir/library/ar/assets_r24/pdf/areport/2026/all.pdf#page=22) reports Lawson FY2025 average daily sales at 104.5% of the prior-year level in the context of data and promotion actions. That is a combined outcome, not a single-feature experiment.
+
+The mechanism helps decide before closing. The system proposes units and a discount for surplus stock, the store lead checks actual inventory and decides whether to apply the suggestion. [Mitsubishi’s waste-management page](https://www.mitsubishicorp.com/jp/en/sustainability/environmental/prevention-of-pollution/004.html) says Lawson rolled AI.CO out nationwide from May 2024 using store-specific sales and weather data, and that it also recommends discounts. If leftover stock cannot sell before expiry, discounting may recover margin that would otherwise be lost. If the recommendation increases orders without reducing waste or stockouts, the fallback is manual adjustment by product family.
+
+The next-generation store initiative shows why operations involve more than an algorithm. [The Mitsubishi, KDDI and Lawson agreement](https://www.mitsubishicorp.com/jp/en/news/release/2024/0000054507.html) describes test stores for retail technology, membership data and AI cameras in signage. Those systems add signals, but also increase the need to check which data justifies each change. The decision changes when inventory is unavailable, refrigeration fails, a local event starts or traffic shifts. At that moment, the store employee must be able to override the recommendation.
+
+To measure value I would request sales per unit, waste, discount, stockouts, ordering hours and differences between suggestions and final decisions by store and product. I would compare normal weeks with rain, holidays and supplier closures. If margin and waste improve together without higher stockouts, I would expand use. If sales rise but excess discounting cuts margin, I would adjust thresholds or keep fresh products under manual control. The mechanism justifies support for a repetitive routine. It does not justify an unreviewed order when shelf life, availability and local context can change during the day.
 
 ## Deciding on a second season
 

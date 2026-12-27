@@ -4,7 +4,7 @@ seo_title: Keyence · Quién prepara el informe cuando falta su autor
 description: Cómo usa Phillips Tube Group el software de Keyence para programar tareas y qué errores pueden sobrevivir a un cierre automático.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -78,6 +78,11 @@ Hay una referencia útil para comparar ofertas. [Microsoft explica que una licen
 ## Qué parte del trabajo hace la IA
 
 La [descripción de RK](https://www.keyence.com/ss/products/software/rk/platform/) distingue la grabación de pasos de la generación de un borrador mediante una instrucción escrita. Keyence también ofrece asistencia para localizar pasos frágiles y diagnosticar errores. En sus [preguntas frecuentes](https://www.keyence.com/ss/products/software/rk/faq/) describe la automatización robótica de procesos como software que ejecuta tareas basadas en reglas, por ejemplo copiar datos de una aplicación a otra.
+
+<figure>
+  <img src="/assets/images/keyence/contexto.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="Cámara industrial de inspección lineal">
+  <figcaption>Fotografía de contexto. Cámara industrial de inspección lineal. En una línea, el sensor captura una franja del producto para que el sistema señale defectos.<br><small><a href="https://commons.wikimedia.org/wiki/File:Industrial%20Line%20Scan%20Camera.jpg">Laserlicht</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 Programar la ejecución, generar las reglas y revisar el resultado son tres trabajos distintos. El testimonio de Phillips acredita el primero y explica cómo el equipo recibió apoyo. No detalla qué procesos se crearon mediante instrucciones en lenguaje natural ni cuántas horas se ahorraron gracias a esa función.
 
@@ -166,6 +171,18 @@ En el ejemplo hipotético, cada estado cubre cien ejecuciones programadas compar
 El umbral de operación aquí es que no más de diez de cada cien ejecuciones queden sin resolución documentada al cierre del día. El primer escenario incumple y justifica detener el envío automático de resultados externos hasta identificar las causas. El segundo supera el umbral, pero una persona debe revisar las once excepciones. El tercero permite mantener el calendario si la auditoría confirma que las seis derivaciones incluyen todos los fallos relevantes y que ninguna salida parcial se publicó como completa.
 
 Para medir el sistema real, guardaría un identificador de ejecución, versión del flujo, archivo de entrada, salida, estado final y responsable de resolver cada excepción. Contaría como éxito solo una ejecución cuyo resultado pasó las comprobaciones definidas, no simplemente una tarea que terminó sin error técnico. El equipo debería probar una ausencia realista, rotar credenciales de ensayo y cambiar un formato de entrada. Si las instrucciones permiten restaurar el flujo sin el creador y las excepciones permanecen visibles, la documentación sí elimina un punto único de fallo. Si el suplente necesita instrucciones privadas o las fallas se cierran sin causa, el relato de continuidad aún no está probado.
+
+## Inspeccionar cada pieza sin dejar huecos
+
+La pregunta para KEYENCE no es cuántos defectos puede reconocer una cámara, sino qué control de calidad gana tiempo sin dejar un lote sin inspección. En la planta Shiga Higashiomi de KYOCERA, las piezas cerámicas se revisaban con microscopios por unos diez operadores que se turnaban. La solución 3D de KEYENCE mide altura, grosor y ancho y evalúa cada pieza con un programa predefinido. [El caso de KYOCERA](https://www.keyence.com/solutions/case-studies/jp_kyocera_lj-s8000.jsp) reporta una eficiencia de inspección aproximadamente 1,5 veces mayor y unos dos segundos por palé transportado. La medida concreta no es precisión abstracta, sino minutos liberados y variación reducida entre personas.
+
+La compra cambiaría si la línea produce poco volumen o si un microscopio detecta con más claridad una característica que el sensor no ve. El caso respalda el resultado de esa planta, no todas las cerámicas ni una tasa universal de falsos rechazos. [Huayan Robotics](https://www.keyence.com/solutions/case-studies/cn_huayan-robot_lj-s8000.jsp) usa inspección 3D de varias caras en piezas de automóvil y envía resultados al MES en tiempo real. El objetivo es sustituir muestreo manual y reducir lotes con inspecciones omitidas. Eso sugiere que la integración con la estación y el registro del lote importan tanto como el sensor.
+
+En fabricación de alta mezcla, el cuello de botella puede ser otra cosa. [Anson Industries](https://www.keyence.com/solutions/case-studies/sg_anson-industries-technologies_im-x.jsp) necesitaba comprobar piezas torneadas y fresadas con dibujos distintos, y buscaba consistencia entre inspectores y reportes automáticos. [BG Automation](https://www.keyence.com/solutions/case-studies/us_bg-automation_im-8000.jsp) informa que inspecciones manuales de diez a quince minutos pasaron a segundos en su flujo. Ese caso ofrece una métrica de ciclo, pero el comprador debe verificar que el conjunto de dimensiones medido coincide con los límites de su propio cliente.
+
+El umbral para automatizar también depende del costo de un defecto que escapa. [iNVENTiT](https://www.keyence.com/solutions/case-studies/sg_inventit_xg-x.jsp) describe un paquete IC de un milímetro que la visión 2D no podía juzgar por altura. El sistema con iluminación estructurada alcanzó el 95% de detección solicitado por el cliente y liberó a dos operadores de vigilancia continua. El 95% es un objetivo de ese proyecto, no garantía para otra aplicación. Antes de retirar muestreo, probaría defectos conocidos, piezas buenas, cambios de acabado y variación de luz en producción real.
+
+Mediría falsos positivos, escapes confirmados, segundos por palé, tiempo detenido y lotes retenidos. Si el sensor mantiene cobertura completa y baja la cola sin aumentar escapes, invertiría en integración y calibración. Si la inspección solo es rápida pero no explica cada rechazo al auditor, conservaría una verificación independiente y usaría el equipo para priorizar revisión. La alternativa de muestreo manual puede ser suficiente con pocas unidades, mientras que la automatización cobra sentido cuando el volumen hace que revisar todas las piezas sea imposible o inconsistente.
 
 ## La prueba del relevo
 

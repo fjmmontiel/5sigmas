@@ -4,7 +4,7 @@ seo_title: China Yangtze Power · The robot that went down at Xiluodu
 description: At Xiluodu a robot took under twenty days to complete a forty-day inspection. How much can be attributed to AI?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,11 @@ In [the consolidated cash flow statement](https://www.cypc.com.cn/cypc/attachDir
 ## From a workboat to a shared fleet
 
 In [an account of the maintenance workshop](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2024081107373736858/index.html), the parent company traces the history of its first multipurpose workboat. Work began in 2013 and took five years across design, selection, testing and commissioning. The aim was to serve different installations at Gezhouba and Three Gorges. Sharing machinery across stations predates this generation of robots.
+
+<figure>
+  <img src="/assets/images/china-yangtze-power/contexto.jpg" width="1280" height="1193" loading="lazy" decoding="async" alt="Construction barge on the Mississippi River">
+  <figcaption>Context photograph. Construction barge on the Mississippi River. It illustrates how a work vessel fits into a shared route and service schedule.<br><small><a href="https://commons.wikimedia.org/wiki/File:Construction%20barge,%20Mississippi.jpg">Heather Greene from Minneapolis, US</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 The [2025 description of the network](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2025121219323831831/index.html) covers more than 1,800 kilometres. The group also reports inspections of three Xiluodu tailrace tunnels, the longest measuring 1.8 kilometres. Reach inside a tunnel and time spent in the basin answer different needs. In valuing the fleet I would separate attachments that travel between sites from those that have to fit a particular geometry.
 
@@ -153,6 +158,18 @@ To evaluate operator assistance I would give the same survey runs to two groups 
 For the next campaign I would track surface area with a verifiable assessment per labour hour, alongside missed serious defects and underwater exposure time. If the robot improves access but automatic mapping worsens detection in turbid water, I would retain remote imaging and remove that filter from review. The two purchases can be evaluated separately.
 
 I would add a measure of the work the map causes crews to repeat. A hundred-square-metre wall can be covered in one pass and then require four further visits to particular points to clear up questions. The operator’s log should make it possible to count how many visits arose from a poor image and how many from reviewers disagreeing over a perfectly legible one.
+
+## Return to the same mark before deciding to repair
+
+A wall image is useful only if a team can return to the same point and compare measurements with known uncertainty. For China Yangtze Power, the relevant decision is when a mark seen in two surveys represents a real change that merits inspection, repair or closer monitoring. The tracking system should preserve position, scale, capture distance and instrument resolution. Without a stable reference, a two-millimetre difference may reflect camera angle rather than concrete movement.
+
+The Three Gorges dam safety system offers a concrete example of repeated capture. [The dam monitoring upgrade](https://www.cypc.com.cn/sxjt/xwzx55/zhxw23/xaq_xfz/2026011210323324814/index.html) brought more than 8,000 monitoring points into automated operation and cut data collection from hours to about two minutes. That improves review timeliness, but does not mean every signal needs intervention or that an algorithm diagnoses a crack. Engineers retain judgment over thresholds, context and response.
+
+Internal defects also require calibrated sensors and a follow-up mechanism. [The shaft-seal monitoring system](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2026060323195263103/index.html) adds pressure, displacement and temperature sensors, builds a 3D seal model and warns about its condition. It concerns a turbine component rather than concrete inspection, but shows how measurements and a model can support a wear assessment before deciding on a shutdown. [The Three Gorges annual-overhaul account](https://www.cypc.com.cn/sxjt/xwzx55/zhxw23/2025122214330221732/index.html) describes 3D scanning of an actuator cylinder to 0.02 mm precision and a lifting device giving 0.001 mm feedback. Those figures apply to the documented tools and jobs, not every dam image.
+
+The inspection or repair decision also needs system-level information. [The lower Jinsha reservoir digital-twin project](https://www.cypc.com.cn/encypc/news/2025040910224347432/index.html) plans monitoring of water levels, flows and water quality to support management decisions. The source describes a programme and its goals, not a validated alert. [The Gezhouba pressure-vessel renewal](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2026062509214673994/index.html) reports that 110 units were upgraded in an eight-year effort and received sensors for real-time monitoring. That case makes another alternative visible by instrumenting an asset and follow trends rather than buy an isolated image classification.
+
+For the defect map, I would ask for a blind reinspection of known marks and no-damage controls by a second operator. I would compare relocation rate, coordinate distance, area change, review time and false alerts. If measurements reproduce the same outline within uncertainty, I would reserve specialist inspection for persistent changes. If tracking fails when the operator or angle changes, I would retain original photographs and physical marks and would not use the map to decide on repair. Capture speed pays only if it supports a comparable series that enables earlier decisions with fewer unnecessary visits and without hiding uncertainty.
 
 ## What I would buy for the next outage
 

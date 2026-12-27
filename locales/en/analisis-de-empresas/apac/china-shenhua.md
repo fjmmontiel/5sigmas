@@ -4,7 +4,7 @@ seo_title: China Shenhua · The right reading on the wrong shift
 description: China Shenhua automates gas board records at Shendong Coal. A correct value assigned to the wrong shift puts the archive to the test.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -53,6 +53,11 @@ To reconstruct the cost of recognition I would start with the camera inventory p
 ## What can be checked at the mine
 
 In the same [review of AI initiatives](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003774.pdf#page=119), China Shenhua presents Qingyuan, a 100-billion-parameter model for power generation. Shendong offers a more direct test. There is a source record to compare with a report. The company describes the initiatives separately and leaves the architecture of the board reader open.
+
+<figure>
+  <img src="/assets/images/china-shenhua/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="An excavator at Germany’s Welzow-Süd open-pit mine">
+  <figcaption>Context photograph. An excavator at Germany’s Welzow-Süd open-pit mine. The active face provides observable site conditions against which a reading can be checked.<br><small><a href="https://commons.wikimedia.org/wiki/File:Open%20pit%20coal%20mine%20in%20Germany%20(9260).jpg">Rene Schwietzke</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 To test archive quality I would take a historical sample checked by two reviewers. I would measure how often the value, location and shift all survive together. I would count records referred for review separately from errors that the system accepts. Both lack a valid reading, but only the latter can slip through unnoticed.
 
@@ -155,6 +160,18 @@ Before transferring the system I would check how many boards use different abbre
 A rail-mounted robot inspecting a substation can observe switch displays along a known route. Equipment inspecting a mining face at Daliuta includes laser scanners, thermal cameras and sound recording. Sharing equipment identifiers, histories and the process for authorising corrections looks reasonable. The task of interpreting the signal changes with each instrument.
 
 In the contract I would separate a deliverable the group can reuse anywhere, the archive and its change history, from acceptance testing of each new image type. A practical trial would export a month of records and ask another team to reconstruct them with its own tools. If it has to call the vendor to read the versions, the company will keep paying for access to its own history.
+
+## Who gets the alert when a camera stops responding
+
+A shift record is useful only if it shows what changed, at which panel and who must respond. At a mine with hundreds of cameras, a disconnection alert sent to everyone can swamp the control room. One sent to the wrong owner leaves an area uncovered. A CHN Energy publication describes a camera-monitoring platform that assigns more than a thousand cameras by area and escalates after one, ten and thirty minutes if the fault remains unresolved. [The stepped-alert case](https://epaper.ceic.com/pad/content/202607/31/content_23265.html) uses existing infrastructure and adds no hardware. The mechanism is incident management, not accident prediction.
+
+The right decision depends on the consequence of a camera failure. A camera in an empty corridor does not have the same priority as one covering a high-risk job. [The Qipanjing platform report](https://epaper.ceic.com/pad/content/202606/12/content_22340.html) describes integrating video, access, communications, environmental monitoring, inspections and work management in one platform. Integration avoids hunting through disconnected systems, but requires precise identification of each data point and owner. If a camera map is joined to an outdated area ID, a single screen amplifies the error instead of solving it.
+
+Reliability also depends on sensors and terrain. [The Hedaigou slope article](https://epaper.ceic.com/pad/content/202608/28/content_23807.html) explains that slope-radar and GNSS formats differed and were normalized before calculating internal displacement trends. The surface may react late to movement below. That source does not authorize an automatic evacuation decision. It shows why an alert needs geotechnical interpretation and a comparable time series. [The Jiujiang control-room account](https://www.ceic.com/gjnyjtwwEn/xwzx/202512/e9839cd64ec54974833969b0dce2ab45.shtml) adds that robots, drones, vibration and thermal imaging support predictive maintenance while a central platform integrates production, operations and fuel. It reports no unplanned outages in the described period, but does not attribute the full result to one device.
+
+A room can display more data and still leave operators less prepared. [The coal-washing control-room report](https://epaper.ceic.com/pad/content/202607/29/content_23212.html) connects the control upgrade with staff learning the new system while also observing equipment directly. [The report on new mining scenarios](https://epaper.ceic.com/pad/content/202606/26/content_22545.html) combines monitoring, object detection and digital twins at other group mines. Their production or detection figures should not be transferred to Qipanjing. Each use needs its own baseline. [The digital-twin and dispatch report](https://epaper.ceic.com/pad/content/202609/23/content_24335.html) describes ventilation, drainage and production scenes plus a dashboard spanning six business domains. The wider data view may reveal dependencies, but safety measures still require field confirmation.
+
+I would deploy the alert in one limited area and compare it with shift logs over several rotations. I would measure cameras available by area and hour, time to acknowledgement, time to restoration, repeat alerts and escalation failures. I would add in-person samples to find blind spots the system cannot see. If the one/ten/thirty-minute cycle restores critical coverage faster without overloading shift leads, I would expand the rule. If it only creates more notifications, I would retain manual rounds and narrow the scope until each camera has a clear owner and priority. An administrative improvement does not replace safety procedures or prove fewer incidents by itself.
 
 ## The figure I would take to the board
 

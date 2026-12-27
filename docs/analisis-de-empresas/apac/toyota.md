@@ -4,7 +4,7 @@ seo_title: Toyota · ¿Cuánto cuesta instalar la IA en la cuarta línea?
 description: Dos compañeros de calidad instalaron tres modelos de IA en Miyoshi. Qué explica el presupuesto de Toyota y qué habría que repetir en otra fábrica.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -68,6 +68,11 @@ Para reconstruir la inversión en Miyoshi empezaría por los partes de trabajo. 
 ## Qué ocurre entre el ordenador y la máquina
 
 Furutani llevaba más de diez años de experiencia en ingeniería de producción antes de pasar a calidad. Okuyama explica por qué ese conocimiento importaba. Una vez preparado un modelo de inspección visual, había que conectarlo a equipos que ya estaban funcionando. Entre ambos podían trabajar con el cableado, el programa que conectaba los componentes y los criterios de calidad. [Relato de Furutani y Okuyama en Toyota Times](https://toyotatimes.jp/en/spotlights/1091.html).
+
+<figure>
+  <img src="/assets/images/toyota/contexto.jpg" width="1280" height="851" loading="lazy" decoding="async" alt="Un torno de metal mecaniza una pieza en un taller">
+  <figcaption>Fotografía de contexto. Un torno de metal mecaniza una pieza en un taller. La estación muestra la etapa física que debe confirmar una anomalía detectada por software.<br><small><a href="https://commons.wikimedia.org/wiki/File:Metalworking%20lathe.jpg">Jakub Rychecký</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Imaginemos una cámara que revisa una marca en piezas metálicas. En la mesa de pruebas alguien puede girar cada pieza hasta que la marca se vea bien. En la cadena, las piezas llegan con pequeñas diferencias de orientación. El reflejo de una lámpara puede tapar el grabado. Antes de instalar otro modelo, probaría a mover la fuente de luz y repetir la inspección sobre las mismas piezas.
 
@@ -172,6 +177,18 @@ El equipo de calidad conservaría piezas aceptables y defectuosas de cada provee
 Una pieza discutida ofrece una prueba sencilla de gobierno. El operario anota por qué la apartó, el especialista decide si cumple la especificación vigente y el equipo que entrena la cámara recibe la resolución junto con la versión del plano. Si mañana se relaja la tolerancia dimensional, la imagen sigue siendo válida. Lo que cambia es la decisión que se espera reproducir al observarla.
 
 Antes de conectar el desvío automático ensayaría un fallo de comunicación. Haría pasar dos piezas de prueba identificadas, una buena y otra defectuosa, retrasando la respuesta correspondiente a la primera. Si la máquina aplica esa respuesta a la segunda, una clasificación acertada acaba liberando la pieza equivocada. Dejaría en manos de calidad la autorización para reanudar el proceso una vez reconciliadas las piezas en tránsito.
+
+## Mantener suministro mientras se renueva Motomachi
+
+La pregunta para Toyota es si una parada de fábrica puede financiar un cambio de proceso sin hacer que el cliente espere por el coche. El plan de renovar las líneas de producción en masa de Motomachi prevé parar la producción en 2029 y reanudarla en 2033. [El anuncio de renovación de Toyota](https://global.toyota/en/newsroom/corporate/45103686.html) dice que mantendrá el suministro usando otras plantas nacionales durante el periodo. La decisión operativa acepta coste y riesgo de obra ahora para cambiar la capacidad futura, mientras se reasignan modelos y turnos a instalaciones existentes. No es una automatización ya implantada ni un resultado de productividad medido.
+
+Toyota propone que Motomachi funcione como fábrica de futuro mediante FA 3.0, que combinaría IA, robots, TPS y habilidad de artesanos. [La presentación financiera del segundo trimestre FY2027](https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_2_en.pdf#page=26) describe la robótica como digitalización del sistema de producción y señala que reducir desperdicio antes de automatizar es condición de integración. Si un robot se añade antes de estabilizar piezas, secuencia y defectos, puede acelerar una operación que ya produce retrabajo. El caso económico cambia si la automatización elimina movimientos repetidos sin perder la capacidad humana de detectar una anomalía nueva.
+
+La oferta futura también depende del mapa industrial. [La página de operaciones globales de Toyota](https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/) enumera los productos de cada planta japonesa. [El formulario 20-F de 2026](https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202603_final.pdf#page=75) registra más de 50 organizaciones de fabricación en 27 países y regiones fuera de Japón. La red permite reasignar suministro, aunque no prueba que cada planta pueda absorber cualquier modelo o volumen. Toyota anunció además 3.600 millones de dólares para añadir una segunda línea en San Antonio, con capacidad esperada de unos 150.000 vehículos anuales desde 2030. [El comunicado de la inversión](https://global.toyota/en/newsroom/corporate/44599187.html) ilustra que una alternativa de capacidad también requiere años y capital, no es un interruptor instantáneo.
+
+La otra condición de la decisión es no reducir calidad para ganar cadencia. [El informe integrado Toyota 2025](https://global.toyota/pages/global_toyota/ir/library/annual/2025_001_integrated_en.pdf#page=153) trata la calidad como responsabilidad de todos los procesos, desde desarrollo y compras hasta producción y servicio. Por eso el piloto de automatización debe medir horas de línea realmente liberadas, defectos por vehículo, retrabajo, cambios de modelo, paradas por seguridad y entregas dentro de plazo. Compararía la nueva célula con una estación equivalente y mantendría al operador facultado para detenerla.
+
+Si el proyecto obtiene más horas productivas y no empeora defectos ni mezcla de modelos, usaría el despliegue para justificar la siguiente fase de renovación. Si las ganancias solo aparecen en una línea con demanda estable, no trasladaría la cifra a una planta con ciclos distintos. En esa situación la alternativa puede ser una mejora TPS de bajo coste, reasignar capacidad entre fábricas o escalonar la obra. El ejemplo de Motomachi obliga a contar la continuidad durante la obra junto con la futura eficiencia. Un plan que mejora el robot pero deja pedidos sin planta receptora no resuelve la decisión que Toyota anunció.
 
 ## El valor acumulado de D-ROOM
 

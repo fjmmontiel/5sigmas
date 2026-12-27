@@ -4,7 +4,7 @@ seo_title: Hitachi · Cómo aprende un laminador a corregir una onda
 description: Hitachi aprende de los ajustes de los operarios de laminación. JFE Steel llevó el sistema a sus líneas y hoy ofrece asesoría con Hitachi.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ En 2017, Hitachi [presentó un sistema de control en tiempo real](https://www.hi
 ## Del equipo industrial al servicio digital
 
 Hitachi trabaja en redes eléctricas, ferrocarriles y sistemas para la industria. Sus [ingresos consolidados](https://www.hitachi.com/content/dam/hitachi/global/en/ir/media/smeet/157/invite/260527-3.pdf#page=7) pasaron de 9,78 a 10,59 billones de yenes en el ejercicio que terminó el 31 de marzo de 2026. La empresa destacó el desempeño de las redes y del negocio ferroviario al explicar el crecimiento.
+
+<figure>
+  <img src="/assets/images/hitachi/contexto.jpg" width="1280" height="837" loading="lazy" decoding="async" alt="Una excavadora Hitachi coloca troncos en el cauce durante un proyecto de restauración fluvial">
+  <figcaption>Fotografía de contexto. Una excavadora Hitachi coloca troncos en el cauce durante un proyecto de restauración fluvial. La maniobra ilustra una tarea de equipo pesado que un operador puede repetir y evaluar.<br><small><a href="https://commons.wikimedia.org/wiki/File:Hitachi%20excavator.jpg">Wayne Daley/ John Sayre</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/hitachi/escala.html", anim_shell="on") }}
 
@@ -166,6 +171,18 @@ Con seis, el déficit de cuatro unidades supera una variación menor. Se debe co
 La prueba industrial debería comparar bobinas del mismo grado, ancho, espesor, turno y condición de entrada. Registrar rechazo, retrabajo, utilización, rotura y tiempo de ajuste antes y después permite distinguir calidad de velocidad. También hay que conservar muestras de los defectos y confirmar el criterio en laboratorio. El comunicado cita resultados en la planta de JFE, pero no facilita las series que permitirían estimar un retorno.
 
 Un contrato puede fijar una fase de diagnóstico y criterios de aceptación con el cliente antes de instalar. Si suben bobinas de primera sin más defectos posteriores, se amplía a líneas equivalentes. Si solo baja el trabajo manual pero la aceptación no cambia, el caso económico debe apoyarse en horas liberadas, no en yield. La decisión se toma por calidad conforme y coste por bobina vendible.
+
+## Cuando la señal aún permite corregir la bobina
+
+El problema del control de planitud no es solo detectar una onda. La decisión de calidad debe distinguir una señal que permite corregir el proceso en marcha de una marca que aparece después y exige segregar una parte de la bobina. En el caso de Hitachi y JFE Steel, la solución combina control automático de laminación en frío y asesoría operativa. Ese caso busca reducir diferencias entre operadores y transferir conocimiento experto, pero no ofrece una tasa de rechazo ni una mejora de rendimiento cuantificada. Un ejemplo distinto de fábrica digital es [el sitio de Hitachi seleccionado como Lighthouse](https://www.hitachi.com/en/press/articles/2026/07/0715/), que reporta previsiones de demanda cerca de 19% más precisas y 80% menos tiempo de formación. Son resultados de otro proceso industrial, no una medición de planitud de acero. Por eso usaría el mecanismo como caso de decisión industrial, pero no asignaría a Hitachi una cifra de ahorro que el documento no publica.
+
+La señal solo cambia la decisión si llega antes del corte, se ubica respecto a la longitud de bobina y se vincula con el grado, ancho y destino del pedido. Si llega después de que el material se enrolló, el equipo todavía puede marcar y separar tramos, aunque pierde la opción de corregir el ajuste durante la pasada. Si el primer tramo apto no satisface la longitud pedida, una bobina que suma el mismo peso de metal sano puede completar menos órdenes. Compararía longitud recuperada y pedidos servidos enteros, además de tonelaje degradado y repeticiones de ajuste. Si la mejora consiste únicamente en más datos y no cambia la secuencia de control, la alternativa es estandarizar el procedimiento y entrenar al siguiente turno.
+
+Hitachi amplió esa lógica a la etapa de puesta en marcha de líneas. [Su solución de mejora de procesos de fabricación](https://www.hitachi.com/en/press/articles/2025/01/0123/) combina una base de conocimiento especializada con información de patentes, mediciones y tecnologías de recuperación de conocimiento para proponer procesos. La empresa describe una herramienta en desarrollo y no una mejora industrial ya demostrada en todos los clientes. [La investigación posterior sobre process informatics](https://rd.hitachi.com/_ct/17773380?o=0&tg=Measurement_%26_Analyses) usa imágenes SEM de láminas de electrodo como variables intermedias para predecir desempeño final en un prototipo de línea con datos limitados. El vínculo con una acería es metodológico y consiste en encontrar antes qué variables explican el resultado, no afirmar que el mismo modelo controla bobinas de acero.
+
+Esa elección cambia cuando el costo de fallar una predicción es alto. [La colaboración sobre resiliencia de cadenas manufactureras](https://www.hitachi.com/content/dam/hitachi/global/en/press/articles/2025/03/0314/250314.pdf#page=1) muestra otro uso de datos corporativos y públicos para inferir la ubicación productiva de proveedores, pero la inferencia necesita validación antes de redirigir una compra crítica. [El informe de sostenibilidad de Hitachi](https://www.hitachi.com/content/dam/hitachi/europe/en/media/Sustainability%20Report%202026.pdf#page=100) deja explícito que la IA complementa el juicio humano en control de calidad. La alternativa de automatizar sin revisión solo sería defendible para desvíos reversibles y con umbrales de aceptación validados.
+
+En una línea de acero pediría una prueba ciega con bobinas y turnos distintos, usando el mismo estándar de defectos antes y después. Registraría alarma, posición de onda, intervención, longitud segregada, metros conformes, tiempo de ajuste y orden que realmente se completó. Si el nuevo control evita recortes y mantiene la geometría dentro de tolerancia sin aumentar falsas alarmas, se puede justificar una extensión a otra línea. Si el error se concentra en una familia de grados o un sensor pierde calibración, mantendría el control actual y limitaría la herramienta a recomendación. Eso protege contra una mejora aparente en promedio que trasladaría las pérdidas a un grupo de pedidos más exigente.
 
 ## La mano del especialista
 

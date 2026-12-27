@@ -4,7 +4,7 @@ seo_title: Keyence · Who runs the report when its author is away?
 description: How Phillips Tube Group uses Keyence software to schedule work and which errors can slip through an automated close.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -61,6 +61,11 @@ There is a useful benchmark for competing offers. [Microsoft explains that a Pow
 ## Where AI enters the job
 
 The [RK product description](https://www.keyence.com/ss/products/software/rk/platform/) distinguishes recording steps from generating a draft from a written instruction. Keyence also offers assistance with fragile steps and error diagnosis. Its [FAQ](https://www.keyence.com/ss/products/software/rk/faq/) describes robotic process automation as software carrying out rule-based tasks such as copying data from one application to another.
+
+<figure>
+  <img src="/assets/images/keyence/contexto.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="Industrial line-scan inspection camera">
+  <figcaption>Context photograph. Industrial line-scan inspection camera. On a production line, the sensor captures a strip of a product so software can flag defects.<br><small><a href="https://commons.wikimedia.org/wiki/File:Industrial%20Line%20Scan%20Camera.jpg">Laserlicht</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 Scheduling a run, drafting the rules and checking the output are three different jobs. The Phillips account establishes the first and describes the support its team received. It does not identify which workflows were authored with natural language or how many hours that feature saved.
 
@@ -149,6 +154,18 @@ In this hypothetical exercise, each state covers one hundred comparable schedule
 The operating threshold is no more than ten of every hundred runs left without documented resolution by day’s end. The first state misses it and justifies pausing automatic delivery of external results until causes are classified. The second clears the threshold, but a person still needs to review eleven exceptions. The third supports keeping the schedule if an audit confirms the six escalations include every material failure and no partial output was published as complete.
 
 For a real workflow, I would retain a run ID, workflow version, input file, output, final status and the owner who resolved each exception. Count a run as successful only after its output passes defined checks, not merely because the task ended without a technical error. The team should simulate an absence, rotate test credentials and change an input format. If a backup can restore the workflow without its creator and exceptions stay visible, documentation has removed a single point of failure. If the backup needs private instructions or failures close without a cause, continuity remains unproven.
+
+## Inspect every part without leaving gaps
+
+The question for KEYENCE is not how many defects a camera can recognize, but which quality control saves time without leaving a lot uninspected. At KYOCERA’s Shiga Higashiomi plant, ceramic packages were checked under microscopes by about ten operators working in rotation. KEYENCE’s 3D solution measures height, thickness and width, then evaluates each part against a preset program. [The KYOCERA case](https://www.keyence.com/solutions/case-studies/jp_kyocera_lj-s8000.jsp) reports roughly 1.5 times higher inspection efficiency and about two seconds per conveyed pallet. The concrete measure is not abstract precision, but minutes released and lower variation between people.
+
+The purchase decision would change if the line has low volume or a microscope can see a feature the sensor cannot. The case supports the result at that plant, not every ceramic product or a universal false-reject rate. [Huayan Robotics](https://www.keyence.com/solutions/case-studies/cn_huayan-robot_lj-s8000.jsp) uses multi-angle 3D inspection on automotive parts and sends results to the MES in real time. Its stated goal is replacing manual sampling and reducing batch risk from missed inspections. That suggests station integration and lot records matter as much as the sensor.
+
+In high-mix manufacturing, the bottleneck may be different. [Anson Industries](https://www.keyence.com/solutions/case-studies/sg_anson-industries-technologies_im-x.jsp) needed to check turned and milled parts with different drawings, seeking consistency between inspectors and automatic reports. [BG Automation](https://www.keyence.com/solutions/case-studies/us_bg-automation_im-8000.jsp) reports that manual inspections taking ten to fifteen minutes fell to seconds in its workflow. That case supplies a cycle-time measure, but a buyer must verify that the dimensions checked match its own customer limits.
+
+The threshold for automation also depends on the cost of a missed defect. [iNVENTiT](https://www.keyence.com/solutions/case-studies/sg_inventit_xg-x.jsp) describes a one-millimetre IC package whose seating height 2D vision could not judge. Structured-light imaging reached the customer’s requested 95% detection level and freed two operators from continuous monitoring. That 95% was a project target, not a guarantee for another application. Before removing sampling, I would test known defects, good parts, finish changes and lighting variation in real production.
+
+I would measure false positives, confirmed escapes, seconds per pallet, downtime and held lots. If the sensor maintains full coverage and cuts the queue without increasing escapes, I would invest in integration and calibration. If inspection is only faster but cannot explain each rejection to an auditor, I would retain independent verification and use the equipment to prioritize review. Manual sampling may be sufficient at low volumes, while automation makes sense when throughput makes checking every part impossible or inconsistent.
 
 ## The handover test
 

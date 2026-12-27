@@ -4,7 +4,7 @@ seo_title: Mitsubishi Corporation · Neumáticos antes de la primera nevada
 description: MCD3 anticipa la demanda de neumáticos de invierno para Bridgestone. ¿Cuándo compensa trasladar existencias entre dos tiendas?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -76,6 +76,11 @@ Las doscientas horas liberadas equivalen a veinticinco jornadas de ocho horas. S
 ## Pedidos que la previsión puede liberar
 
 Mitsubishi describe el trabajo de MCD3 con Bridgestone como predicción de demanda de neumáticos de invierno mediante señales meteorológicas e historial de envíos. [La ficha del proyecto](https://www.mitsubishicorp.com/jp/en/about/project/mcd3/) no define el horizonte ni el denominador de la precisión que menciona para productos clave. Para desplegar una previsión, además de su acierto importa si las entradas están actualizadas cuando se libera una reposición.
+
+<figure>
+  <img src="/assets/images/mitsubishi-corporation/contexto.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="Neumáticos apilados en una tienda de recambios">
+  <figcaption>Fotografía de contexto. Neumáticos apilados en una tienda de recambios. El inventario físico es el que una previsión de demanda debe convertir en pedidos oportunos.<br><small><a href="https://commons.wikimedia.org/wiki/File:Car%20tires.jpg">Angie from Sawara, Chiba-ken, Japan</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/umbral-operativo.html", anim_shell="on") }}
 
@@ -162,6 +167,18 @@ Es una cuenta de un viaje. En una red reservaría parte del inventario para pedi
 La última opción describe una nevada que alcanza las dos tiendas. El camión acierta en el destino y deja desatendida la zona de salida. Con ocho ventas perdidas en origen, solo se recuperan cuatro para la red y se pierden 200 euros. Para protegerse contra ese resultado pediría una previsión conjunta de las dos zonas y el tiempo que tardaría en reponerse la mercancía enviada.
 
 Una política prudente podría reservar primero las citas confirmadas y ofrecer al traslado solo lo que exceda esa cantidad. Si la tienda que envía tiene cincuenta juegos y treinta y ocho citas, quedarían doce libres. Un camión que cuesta lo mismo medio vacío obliga a buscar otra carga compatible. El precio que se debería imputar a cada cliente depende de quién habría hecho salir el camión por su cuenta.
+
+## La última palabra sigue en la tienda
+
+La previsión en una tienda de conveniencia no termina al calcular cuántos onigiri pedir. La persona responsable debe decidir también qué surtido mostrar y cuándo rebajar lo que quedará sin vender, con restricciones de espacio, entrega y caducidad. Mitsubishi Corporation participa en Lawson y describe AI.CO como una ayuda que recomienda surtido, cantidad y descuento a partir de ventas, inventario y clima. [El relato del equipo que desarrolló AI.CO](https://www.mitsubishicorp.com/jp/en/shared-value-creation/250314/) explica que la tienda conserva la decisión final y puede introducir sus propias preferencias. La autonomía local importa porque una alerta de lluvia o un evento cercano puede hacer que una recomendación promedio deje de ser adecuada.
+
+La medida económica no debería ser únicamente ventas brutas. [La presentación semestral de Mitsubishi Corporation de noviembre de 2026](https://www.mitsubishicorp.com/jp/en/ir/library/meetings/pdf/261104/20261104e.pdf#page=19) atribuye a la combinación de previsión de demanda y colaboración promocional con KDDI una contribución al récord de beneficios semestrales de Lawson, pero también cita otras iniciativas. No permite atribuir el resultado completo a AI.CO. [El informe integrado 2026](https://www.mitsubishicorp.com/jp/en/ir/library/ar/assets_r24/pdf/areport/2026/all.pdf#page=22) reporta que las ventas diarias de Lawson durante FY2025 alcanzaron el 104,5% del nivel del año anterior en el contexto de acciones de datos y promoción. Es un resultado de conjunto, no un experimento de una sola función.
+
+El mecanismo ayuda a decidir antes del cierre. El sistema propone unidades y una rebaja de producto sobrante, el responsable contrasta el inventario real y decide si aplica la sugerencia. [La página de gestión de residuos de Mitsubishi](https://www.mitsubishicorp.com/jp/en/sustainability/environmental/prevention-of-pollution/004.html) precisa que Lawson desplegó AI.CO a escala nacional desde mayo de 2024 usando datos específicos por tienda, ventas y clima, y que también recomienda descuento. Si la tienda no puede vender el sobrante antes de caducar, el descuento puede rescatar margen que de otro modo se pierde. Si la recomendación aumenta pedidos sin reducir desperdicio ni agotados, la alternativa es volver al ajuste manual por familia de producto.
+
+La iniciativa de tiendas de próxima generación muestra por qué la operación incluye más que el algoritmo. [El acuerdo de Mitsubishi, KDDI y Lawson](https://www.mitsubishicorp.com/jp/en/news/release/2024/0000054507.html) describe tiendas de prueba para tecnologías minoristas, datos de membresía y cámaras de IA en señalización. Esos sistemas amplían señales disponibles, pero también elevan la necesidad de revisar qué dato justifica cada cambio. La decisión cambia si hay ruptura de inventario, error de temperatura, evento local o cambio fuerte de tránsito. En ese momento, la persona en tienda debe poder descartar la recomendación.
+
+Para medir el valor pediría ventas por unidad, merma, descuento, faltantes, horas de pedido y diferencias entre sugerencia y decisión final, por tienda y tipo de producto. Compararía semanas de demanda normal con lluvia, festivos y cierres de proveedor. Si mejoran simultáneamente margen y desperdicio sin elevar faltantes, ampliaría el uso. Si suben ventas pero cae margen por descuentos excesivos, ajustaría los umbrales o mantendría decisiones manuales para frescos. El mecanismo justifica apoyo a una rutina repetitiva, aunque no justifica una orden automática sin revisión cuando caducidad, disponibilidad y contexto local pueden cambiar durante el día.
 
 ## Cómo decidir una segunda temporada
 

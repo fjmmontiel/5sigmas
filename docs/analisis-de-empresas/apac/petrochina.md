@@ -4,7 +4,7 @@ seo_title: PetroChina · Qué se gana al acelerar una imagen del subsuelo
 description: La IA acelera el cálculo sísmico de PetroChina. Un estudio de cuarenta horas ilustra el tiempo que se puede ganar antes de decidir dónde perforar.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -66,6 +66,11 @@ El responsable de geofísica necesita una cuenta mucho más pequeña. Si utiliza
 ## Cómo se contrasta una imagen que nadie puede ver directamente
 
 Un equipo registra ondas sísmicas que viajan por el terreno. Después propone un modelo del subsuelo y calcula qué señal debería llegar a los receptores si esa representación fuese correcta. Al comparar la señal simulada con la medida aparecen diferencias. La inversión de onda completa utiliza esas diferencias para ir ajustando el modelo. [Explicación técnica de SLB sobre el ajuste entre señales](https://www.slb.com/products-and-services/innovating-in-oil-and-gas/reservoir-characterization/seismic/subsurface-imaging/full-waveform-inversion).
+
+<figure>
+  <img src="/assets/images/petrochina/contexto.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="Línea de geófonos en un campo cerca de Timaru, Nueva Zelanda">
+  <figcaption>Geófonos separados cinco metros en un ejercicio de la Universidad de Otago, Nueva Zelanda. La posición de los receptores condiciona qué señal llega al cálculo. Para comparar la velocidad de dos métodos de PetroChina habría que darles los mismos registros de entrada.<br><small><a href="https://commons.wikimedia.org/wiki/File:Seismic_Method_Geophones_2026_%283%29.jpg">ChristchurchHistorian</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 Pensemos en dos interpretaciones de los mismos datos. La primera reproduce muy bien los registros que se utilizaron para construirla. La segunda encaja algo peor con esos registros, pero anticipa mejor lo que captaron otros receptores reservados para comprobar el resultado. Si la tarea es decidir dónde investigar después, incluiría esa segunda prueba antes de escoger una imagen.
 
@@ -174,6 +179,18 @@ Compararía cómo ordenan los equipos los mismos candidatos antes de conocer el 
 Para evitar que el presupuesto premie la interpretación más vistosa, pediría a cada equipo dos entregas firmadas. La primera sería una lista ordenada de candidatos y el coste máximo que estaría dispuesto a asumir para reducir la incertidumbre de cada uno. La segunda identificaría qué nueva observación le haría cambiar ese orden. Al revelar los resultados históricos se puede comprobar si el equipo acertó por el motivo que había señalado.
 
 En una revisión posterior conservaría también la imagen rechazada y la versión exacta de los registros de entrada. Si al actualizar el programa cambia el primer candidato de una zona en la que nadie ha adquirido datos nuevos, pediría al responsable de interpretación que explicase la diferencia antes de presentarla como una oportunidad recién descubierta.
+
+## La mejora solo cuenta si cambia el objetivo perforado
+
+La inversión sísmica solo cambia una decisión cuando el resultado llega a tiempo para alterar el orden de objetivos o el diseño de un pozo. Un aumento de actividad o una imagen más rápida no demuestra por sí solo que se eligió mejor el lugar de perforación. [La crónica de adquisición en la zona de Mahu 11](https://news.cnpc.com.cn/system/2026/12/10/030209748.shtml) documenta cómo el equipo controló interferencias de trenes, tráfico y agua durante un proyecto sísmico 3D. Aplicó disparos dobles ante el paso del tren, sustituyó trazas afectadas y añadió 167 disparos para cubrir huecos en una zona húmeda. Son medidas de calidad de adquisición y no demuestran por sí mismas que el objetivo geológico elegido fuera rentable. No los sumaría como una sola mejora causal.
+
+La aplicación útil es decidir dónde reunir más datos y dónde perforar. [La crónica de geofísica de diciembre de 2026](https://news.cnpc.com.cn/system/2026/12/24/030210917.shtml) señala que proyectos de adquisición, procesamiento e interpretación se coordinaron durante el año y que la interpretación recomendó más de 3.000 pozos de desarrollo, todos adoptados por los campos. El mismo artículo reporta 135 pozos de evaluación con descubrimientos. Es una cuenta de actividad y aceptación de recomendaciones, no el porcentaje de acierto de la inversión sísmica. Para la siguiente decisión exigiría separar objetivo propuesto, pozo perforado, resultado y costo de adquisición.
+
+En Changqing, un equipo llevó la interpretación hasta el diseño de fractura. [El reporte del área de demostración de Longdong](https://trxf.cnpc.com.cn/content/h/content_46063.shtml) informa que 21 pozos terminados tuvieron una tasa media de intersección de zonas con petróleo de 92,6%, casi diez puntos por encima del apoyo sísmico integrado anterior. Ese es un resultado local que puede justificar ampliar el equipo en condiciones geológicas comparables. No prueba la misma tasa en otra cuenca ni el rendimiento comercial de cada pozo. Si la geología cambia, conservaría una evaluación independiente y usaría la sísmica como una entrada adicional.
+
+Una imagen más rápida puede seguir siendo incompleta si su adquisición no captura contrastes suficientes. [La prueba de adquisición sísmica y electromagnética integrada](https://trxf.cnpc.com.cn/content/subject_edu/content_47106.shtml) en Tarim logró recoger ambas clases de datos al mismo tiempo, pero la nota describe una prueba de campo, no producción sostenida. [La coordinación de proyectos de adquisición de diciembre](https://news.cnpc.com.cn/system/2026/12/24/030210921.shtml) reporta que un esquema de relevo interregional comprimió 30% el tiempo de traslado de equipos entre dos áreas de trabajo. Ese ahorro operativo no prueba mejor interpretación geológica, pero puede ser la alternativa de menor costo si el retraso viene del movimiento de cuadrillas y no de la calidad sísmica.
+
+[El reporte de interpretación de fallas de Shenyapu](https://news.cnpc.com.cn/system/2026/12/24/030210915.shtml) describe identificación de fallas de diez metros y esquemas de evaluación de reservas. Junto con el [resultado financiero del tercer trimestre](https://www.petrochina.com.cn/ptr/lytj/202610/a9a315ce49c64deba771e16e28652685/files/b319dac737954803afde9b4e64f4cb3a.pdf#page=15), que presenta inversión en I+D y proyectos tecnológicos, ayuda a distinguir capacidad de investigación y resultado de campo. Mediría costo por objetivo confirmado, proporción de recomendaciones perforadas, tiempo hasta decisión, fallos y pozos que no habrían sido priorizados con interpretación convencional. Solo ampliaría la capacidad si el orden de pozos mejora y la ventaja persiste frente a revisar o reprocesar la imagen con métodos existentes. Si la velocidad no cambia el calendario de comité ni evita una perforación, la ganancia de cómputo no paga por sí sola el siguiente tramo de datos.
 
 ## El presupuesto del siguiente bloque
 

@@ -4,7 +4,7 @@ seo_title: China Yangtze Power · El robot que bajó a Xiluodu
 description: En Xiluodu un robot tardó menos de veinte días en una inspección que llevaba cuarenta. ¿Qué se puede atribuir a la IA?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,11 @@ En [el estado de flujos de efectivo consolidado](https://www.cypc.com.cn/cypc/at
 ## De un barco de obra a una flota compartida
 
 En [una crónica sobre el taller de mantenimiento](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2024081107373736858/index.html), la matriz reconstruye la historia del primer barco multifunción de la compañía. La construcción arrancó en 2013 y el proyecto llevó cinco años entre diseño, selección, pruebas y puesta a punto. Se buscaba prestar servicio a instalaciones distintas de Gezhouba y Tres Gargantas. La economía de compartir maquinaria entre centrales precede a esta generación de robots.
+
+<figure>
+  <img src="/assets/images/china-yangtze-power/contexto.jpg" width="1280" height="1193" loading="lazy" decoding="async" alt="Barcaza de construcción en el río Misisipi">
+  <figcaption>Fotografía de contexto. Barcaza de construcción en el río Misisipi. La embarcación ilustra cómo una unidad de trabajo se integra en una ruta y un calendario de servicio compartidos.<br><small><a href="https://commons.wikimedia.org/wiki/File:Construction%20barge,%20Mississippi.jpg">Heather Greene from Minneapolis, US</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 La [descripción de la red en 2025](https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/2025121219323831831/index.html) abarca más de 1.800 kilómetros. El grupo también relata inspecciones de tres túneles de descarga de Xiluodu, el más largo de 1,8 kilómetros. El alcance del equipo en un túnel y el tiempo empleado en el cuenco responden a necesidades diferentes. Al valorar la flota distinguiría los accesorios que sí viajan entre instalaciones de los que hay que adaptar a cada geometría.
 
@@ -170,6 +175,18 @@ Para evaluar la ayuda al operador entregaría los mismos recorridos a dos grupos
 El indicador que llevaría a la siguiente campaña sería la superficie con dictamen verificable por hora de trabajo, junto a los defectos graves omitidos y el tiempo de exposición bajo el agua. Si el robot mejora el acceso y el mapa automático empeora la detección en agua turbia, conservaría la captura remota y retiraría ese filtro de la revisión. Son decisiones de compra separables.
 
 Añadiría al ensayo una medida del trabajo que el mapa obliga a repetir. Una pared de cien metros cuadrados puede quedar cubierta en una pasada y exigir después otras cuatro visitas a puntos concretos para resolver dudas. El registro del operador debería permitir calcular cuántas de esas visitas se originaron en una imagen deficiente y cuántas en un desacuerdo entre revisores sobre una imagen perfectamente legible.
+
+## Volver a la misma marca antes de reparar
+
+Una imagen del muro solo ayuda si el equipo puede regresar al mismo punto y comparar medidas con incertidumbre conocida. En el caso de China Yangtze Power, la decisión relevante es cuándo una marca observada en dos campañas representa un cambio real que merece inspección, reparación o vigilancia adicional. El sistema de seguimiento debe conservar posición, escala, distancia de captura y resolución del instrumento. Sin esa referencia estable, una diferencia de dos milímetros puede reflejar el ángulo de la cámara en vez de un movimiento del hormigón.
+
+La operación del sistema de seguridad de la presa de las Tres Gargantas ofrece un ejemplo concreto de captura repetida. [La actualización de monitorización del dique](https://www.cypc.com.cn/sxjt/xwzx55/zhxw23/xaq_xfz/2026011210323324814/index.html) llevó a operación automática más de 8.000 puntos de medición y redujo la obtención de datos de escala horaria a cerca de dos minutos. Eso mejora oportunidad de revisión, pero no significa que cada señal requiera intervención o que un algoritmo diagnostique una grieta. El equipo de ingeniería conserva el juicio sobre umbral, contexto y respuesta.
+
+Los defectos internos también necesitan sensores calibrados y un mecanismo de seguimiento. [El sistema de vigilancia del sello del eje](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2026060323195263103/index.html) incorpora presión, desplazamiento y temperatura, crea un modelo 3D del sello y alerta sobre su estado. Es una pieza de turbina, no un sistema para inspeccionar hormigón, pero muestra cómo combinar medidas y modelo para evaluar desgaste antes de decidir una parada. [La crónica de revisión anual de Tres Gargantas](https://www.cypc.com.cn/sxjt/xwzx55/zhxw23/2025122214330221732/index.html) describe escaneo 3D de un cilindro de actuador con precisión de 0,02 mm y un equipo de izado que entrega retroalimentación de 0,001 mm. La precisión es local a la herramienta y al trabajo documentado. No debe asumirse para cualquier imagen de presa.
+
+La decisión de revisar o reparar también se apoya en información de conjunto. [El proyecto de gemelo digital de los embalses del bajo Jinsha](https://www.cypc.com.cn/encypc/news/2025040910224347432/index.html) prevé monitoreo de niveles, caudales y calidad del agua para apoyar decisiones de gestión. La fuente describe el programa y sus objetivos, no una alarma ya validada. [La renovación de recipientes a presión de Gezhouba](https://www.cypc.com.cn/cypc/zxgg99/xwzx29/ssxw/2026062509214673994/index.html) reporta que 110 equipos se actualizaron en una iniciativa de ocho años y recibieron sensores para control en tiempo real. Ese caso hace visible otra alternativa, que consiste en instrumentar el activo y seguir tendencias, en vez de comprar una clasificación de imagen aislada.
+
+Para desplegar el mapa de defectos pediría una reinspección ciega de marcas conocidas y controles sin daño, realizada por un segundo operador. Compararía tasa de localización, distancia entre coordenadas, cambio de área, tiempo de revisión y falsos avisos. Si las medidas reproducen el mismo contorno dentro de la incertidumbre, reservaría inspección especializada para los cambios persistentes. Si el seguimiento falla al cambiar el operador o el ángulo, mantendría registro fotográfico original y marcas físicas, y no usaría el mapa para decidir reparación. La velocidad de captura solo paga si sostiene una serie comparable que permita decidir antes, con menos visitas innecesarias y sin ocultar dudas.
 
 ## Qué compraría para la próxima parada
 

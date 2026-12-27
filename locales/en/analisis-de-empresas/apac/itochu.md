@@ -4,7 +4,7 @@ seo_title: ITOCHU · The last bag sets the delivery date
 description: ITOCHU uses AI to compare plastics, stock and lead times. A hundred-bag order shows what the seller needs to check before promising a date.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -43,6 +43,11 @@ The tool could save more time by retrieving an old approval than by finding anot
 ## Two routes for a used housing
 
 Under [its July 2026 agreement with Daikin](https://www.itochu.co.jp/en/news/press/2026/260709.html), ITOCHU plans to link collection of used commercial air conditioners with recycling and reuse of materials in products. The partners include interior and exterior resins among the families they aim to recover over time. That industrial plan would expand the information required to sell those materials.
+
+<figure>
+  <img src="/assets/images/itochu/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Mobile phones disassembled and sorted for recycling">
+  <figcaption>Mobile phones disassembled and sorted for recycling. Separating components helps determine which housings can be reused and which materials recovered, the circular-economy decision in the example.<br><small><a href="https://commons.wikimedia.org/wiki/File:Cellphones%20being%20disassembled%20and%20sorted%20for%20recycling.jpg">victorgrigas</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 [ARChemia](https://www.itochu.co.jp/en/csr/environment/pollution_prevention/index.html) offers another route. ITOCHU describes work to supply Resonac with a solid mixture of used textiles and plastics for chemical production, including low-carbon ammonia. A search for recovered plastic could return both projects. To someone moulding a new housing these are fundamentally different propositions.
 
@@ -143,6 +148,16 @@ At ¥4,000, the order has little room for exchange-rate, freight or return chang
 To measure live results, record inquiry, eligible products, final quote, planned and realized margin, promised lead time, actual delivery and won or lost contract. Compare offers of similar complexity and distinguish stock shown during search from stock reserved at confirmation. ITOCHU’s presentation gives no conversion data, so faster response does not prove more business.
 
 Renewal makes sense if it shortens time to a correct quote without eroding margin or increasing delivery failures. If it speeds only the first proposal and forces rework, the saving disappears. Sales remains accountable for the recommendation and verifies critical fields. Automation prepares options; the commercial signature commits to price, quality and date.
+
+## Closing the loop for recovered textiles
+
+For ITOCHU, collecting used clothing solves only the first part of the problem. The operating decision is whether each item can be reused, converted into recycled fibre or routed elsewhere, with classification that preserves value without claiming circularity the material cannot support. In March 2026, the company reported about 6,000 collection points and roughly 11,375 tonnes of clothing collected during FY2025. [Its 2026 business review](https://www.itochu.co.jp/en/ir/download/__icsFiles/afieldfile/2026/06/12/FIR2026E.pdf#page=10) includes RENU and textile collection and recycling schemes among sustainability business actions. The useful measure is not the number of boxes, but how much material leaves each one with a traceable destination.
+
+The system should prioritize reuse when the product condition allows it. Only polyester suitable for recycling should feed RENU, while blended or contaminated garments may need another route. [ITOCHU’s 2026 sustainability report](https://www.itochu.co.jp/en/csr/pdf/26fulle-all.pdf#page=76) describes the flow from consumers, businesses and local governments through sorting to reuse, recycling, upcycling or thermal recovery. That order avoids paying for industrial treatment of a garment that can still be worn. It also explains why tonnes collected do not equal tonnes converted into new fibre.
+
+The environmental result published for RENU is an estimate, not a controlled comparison. ITOCHU estimates for FY2025 a volume equivalent to 4.8 million T-shirts, 1,491 tonnes of avoided CO2 and 5,018 kilolitres of water saved. [The value-chain action plan](https://www.itochu.co.jp/en/csr/society/value_chain/actionplan/index.html) also reports sustainability surveys of 77 suppliers in China and Asia during FY2025, a sign that traceability has to extend beyond the sorting centre. If origin or composition is not checked, a lot can undermine a sustainability claim even when logistics are efficient.
+
+Chemical recycling changes the decision when a textile blend cannot return to yarn through mechanical recycling. [ITOCHU’s cleantech page](https://www.itochu.co.jp/en/business/cleantech/index.html) places RENU and other alliances in a portfolio of recycling technologies, without claiming every stream becomes an equivalent product. [ITOCHU’s 2026 integrated report](https://www.itochu.co.jp/en/ir/download/__icsFiles/afieldfile/2026/11/02/ar2026E.pdf#page=49) describes collection, sorting, reuse and recycling with apparel and distribution companies. For a scale decision I would compare reuse share, fibre yield, rejects, cost per tonne and verified sales of the material. If collection rises while yield falls or buyers are absent, I would limit expansion to contracts with a fixed destination and specification. If quality and demand hold, more collection points can secure secondary feedstock without displacing reuse.
 
 ## The trading company’s economics
 

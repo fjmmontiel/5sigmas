@@ -4,7 +4,7 @@ seo_title: CNOOC · ¿De dónde viene la mancha que ve el satélite?
 description: CNOOC combina imágenes de satélite e IA para rastrear vertidos. Trece rondas de vigilancia en Tianjin muestran qué se puede medir.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -66,6 +66,11 @@ En agosto, [al presentar el primer semestre de 2026](https://www.cnoocltd.com/en
 ## Trece rondas y miles de comprobaciones
 
 Entre julio y octubre de 2025 la empresa reforzó la vigilancia. La división de Tianjin realizó trece rondas de observación por satélite y generó 3.265 registros de inspección sobre el terreno. El [informe ambiental](https://www.cnoocltd.com/english/sustainability/environmentalsocialandgovernancereports/material/2025ESGen.pdf#page=87) señala que en las zonas cubiertas no se detectaron anomalías. Una ronda puede cubrir muchas instalaciones y un registro documenta una actuación local. El informe deja abierta la correspondencia entre ambos.
+
+<figure>
+  <img src="/assets/images/cnooc/contexto.jpg" width="1280" height="1115" loading="lazy" decoding="async" alt="Plataforma petrolera mar adentro frente a Trinidad">
+  <figcaption>Fotografía de contexto. Plataforma petrolera mar adentro frente a Trinidad. Cada instalación offshore concentra puntos de inspección que deben revisarse antes de cerrar una ronda.<br><small><a href="https://commons.wikimedia.org/wiki/File:Offshore%20oil%20rig%20Trinidad.jpg">Aneil Lutchman from [CestLaVibe.com CestLaVibe]</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/cnooc/tianjin.html", anim_shell="on") }}
 
@@ -180,6 +185,18 @@ El producto más delicado para CNOOC sería una lista de posibles orígenes orde
 Una forma de auditarlo es retirar del catálogo, en una copia de prueba, el origen confirmado de varios expedientes cerrados. Observaría con qué frecuencia el servicio expresa incertidumbre y con qué frecuencia asigna una confianza elevada al segundo candidato. Pediría al proveedor la versión del catálogo que utilizó cada día. Una instalación nueva o una embarcación ausente pueden cambiar la lista sin que cambie un solo píxel de la fotografía.
 
 En el expediente final mantendría separadas la hipótesis del analista y la conclusión firmada por la persona competente tras revisar las demás pruebas. Si meses después se corrige la atribución, conservaría ambos dictámenes y actualizaría los conjuntos usados para evaluar a los proveedores. De otro modo la siguiente licitación podría premiar al modelo que reprodujo una conclusión ya retirada.
+
+## Una alerta requiere comprobación local
+
+Una alerta satelital oscura en el mar no identifica por sí sola el origen de una mancha ni demuestra una fuga de una plataforma. Para CNOOC, el caso operativo es cómo priorizar la inspección cuando una imagen remota coincide con activos de producción, rutas de buques o una descarga autorizada. El analista debe cruzar hora, viento, corrientes, posición de instalaciones y antecedentes, y registrar qué evidencia llegó desde el lugar. La decisión inicial es enviar una comprobación, no atribuir responsabilidad ni detener automáticamente una operación.
+
+La escala offshore hace valiosa una triage rápida, pero también eleva el costo de una atribución equivocada. [CNOOC informa que continúa transformando plataformas a operación no tripulada o con personal reducido](https://www.cnoocltd.com/english/aboutus/keyoperatingareas/) y construye campos inteligentes. Menos presencia permanente puede bajar exposición humana, aunque hace más importante coordinar sensores, turnos de respuesta y embarcaciones. La cámara o la imagen satelital no reemplaza los registros de agua producida ni la inspección de la fuente.
+
+[La página de seguridad de producción de CNOOC](https://www.cnoocltd.com/english/sustainability/safetyandhealth/) describe la gestión HSE, responsabilidades de seguridad y controles de operación offshore. Esa gobernanza ayuda a asignar quién verifica la alerta, aunque la página no publica una tasa de detección de derrames ni una medición de respuesta a manchas. [Su página de protección ecológica](https://www.cnoocltd.com/english/sustainability/environmentalprotection/ecologicalprotection/) describe gestión ambiental digital para agua de producción offshore y compuestos volátiles. Esos sistemas internos aportan una fuente que debe compararse con observación remota antes de decidir una movilización.
+
+El resultado económico también importa. Una patrulla inmediata puede confirmar una mancha, pero cuesta combustible y desvía personal de mantenimiento. Esperar una segunda pasada ahorra viajes si el primer aviso es falso, pero aumenta el tiempo antes de contener una fuga real. [El reporte anual 2025 de CNOOC](https://www.cnoocltd.com/english/presscenter/pressreleases/2026/202603/t20260326_120621.html) describe uso de inyección inteligente para mantener producción y una mejora en escenarios digitales, pero no publica resultados de detección satelital de derrames. [Su informe de energía](https://www.cnoocltd.com/english/sustainability/energysupply/) refleja el desarrollo de campos, equipamiento marino y suministro eléctrico desde tierra. Son condiciones operativas para definir rutas de inspección y sus costos, no prueba de una mancha concreta.
+
+Probaría el flujo con alertas históricas que tengan comprobación posterior y una muestra de mar sin incidente. Mediría precisión de la priorización, horas hasta visita, falsos despachos, mancha confirmada, superficie y tiempo hasta cierre. Compararía la imagen satelital con patrulla marítima, sensores locales y registros de producción. Si el primer aviso adelanta una visita útil y reduce el tiempo de respuesta sin multiplicar falsos viajes, reforzaría la guardia remota. Si el clima impide distinguir hidrocarburos o el activo está lejos, la alternativa es pedir una segunda observación y mantener patrullas regulares. La decisión de atribución debe seguir en manos de un equipo que consulte evidencia local y ambiental.
 
 ## La próxima campaña de observación
 

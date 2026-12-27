@@ -4,7 +4,7 @@ seo_title: PetroChina · What faster imaging can tell us about the subsurface
 description: AI speeds up a seismic calculation at PetroChina. A forty-hour study illustrates how much sooner the team could decide where to drill.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -49,6 +49,11 @@ The head of geophysics needs a much smaller account. For a shared computing cent
 ## Testing an image nobody can see directly
 
 A team records seismic waves travelling through the ground. It then proposes a model of the subsurface and calculates which signal should reach the receivers if the representation were correct. Comparing the simulated signal with the measured one reveals differences. Full-waveform inversion uses those differences to refine the model. [SLB’s technical explanation of matching signals](https://www.slb.com/products-and-services/innovating-in-oil-and-gas/reservoir-characterization/seismic/subsurface-imaging/full-waveform-inversion).
+
+<figure>
+  <img src="/assets/images/petrochina/contexto.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="A line of geophones in a field near Timaru, New Zealand">
+  <figcaption>Geophones placed five metres apart during a University of Otago exercise in New Zealand. Receiver positions shape the signal available for processing. A speed comparison between two methods at PetroChina would require the same input recordings.<br><small><a href="https://commons.wikimedia.org/wiki/File:Seismic_Method_Geophones_2026_%283%29.jpg">ChristchurchHistorian</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 Consider two interpretations of the same data. The first reproduces the records used to build it very closely. The second fits those records a little less closely but does a better job predicting what other receivers recorded in a separate test. If the task is to decide where to investigate next, I would include that second test before picking an image.
 
@@ -157,6 +162,18 @@ I would compare team rankings of identical prospects before disclosing historica
 To keep the budget from rewarding the most striking image I would ask each team for two signed submissions. The first would rank prospects and state the maximum cost it would incur to reduce uncertainty for each. The second would identify which new observation would change that order. Revealing the historical results then shows whether the team was right for the reason it had given.
 
 For later review I would also preserve the rejected image and the exact version of the input records. If a software update changes the leading prospect in an area where nobody has acquired fresh data, I would ask the interpretation lead to explain the difference before presenting it as a new discovery.
+
+## The gain matters only if it changes the well target
+
+Seismic investment changes a decision only when its result arrives in time to change target ranking or well design. More activity or a faster image alone does not demonstrate that a better drilling location was chosen. [The Mahu 11 acquisition account](https://news.cnpc.com.cn/system/2026/12/10/030209748.shtml) documents how the crew managed train, road-traffic and water interference during a 3D seismic project. It used double shots around train passage, replaced affected traces and added 167 shots to fill gaps in a wetland area. These are acquisition-quality measures and do not by themselves prove the selected geological target was commercially successful.
+
+The useful application is deciding where to gather more data and where to drill. [A December 2026 geophysical operations account](https://news.cnpc.com.cn/system/2026/12/24/030210917.shtml) says acquisition, processing and interpretation projects were coordinated during the year and that interpretation recommended more than 3,000 development wells, all adopted by oilfields. The same article reports 135 appraisal wells with discoveries. Those are activity and recommendation-acceptance counts, not seismic inversion accuracy. For the next decision I would separate the proposed target, well drilled, result and acquisition cost.
+
+At Changqing, a team carried interpretation through to fracturing design. [The Longdong demonstration-area report](https://trxf.cnpc.com.cn/content/h/content_46063.shtml) reports an average oil-bearing-zone encounter rate of 92.6% across 21 completed wells, nearly ten points above earlier integrated seismic support. That local outcome may justify expanding the team under comparable geology. It does not prove the same rate in another basin or the commercial performance of every well. If geology changes, I would retain independent review and use seismic interpretation as one additional input.
+
+A faster image can still be incomplete if acquisition misses useful contrasts. [The integrated seismic-electromagnetic field test](https://trxf.cnpc.com.cn/content/subject_edu/content_47106.shtml) in Tarim collected both data types at once, but the article describes a field test, not sustained production. [The December project-coordination report](https://news.cnpc.com.cn/system/2026/12/24/030210921.shtml) says a cross-region relay schedule reduced equipment-move time by 30% between two work areas. This operating saving does not prove better geological interpretation, but it may be a lower-cost alternative when the delay comes from moving crews rather than seismic quality.
+
+[The Shenyapu fault-interpretation report](https://news.cnpc.com.cn/system/2026/12/24/030210915.shtml) describes identifying ten-metre faults and reserve-evaluation plans. Alongside [the third-quarter results presentation](https://www.petrochina.com.cn/ptr/lytj/202610/a9a315ce49c64deba771e16e28652685/files/b319dac737954803afde9b4e64f4cb3a.pdf#page=15), which presents R&D investment and technology projects, it helps distinguish research capacity from field outcomes. I would measure cost per confirmed target, the share of recommendations drilled, time to decision, failures and wells that conventional interpretation would not have prioritized. I would expand only if well ranking improves and the advantage persists against reviewing or reprocessing existing images. If speed changes neither committee timing nor a drilling decision, compute gains alone do not pay for the next data tranche.
 
 ## Budgeting for the next block
 

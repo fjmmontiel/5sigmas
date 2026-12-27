@@ -4,7 +4,7 @@ seo_title: CATL · Siete candidatos entre más de 1.600 compuestos
 description: CATL eligió siete candidatos entre más de 1.600 compuestos. El coste de descartar materiales muestra cómo evaluar la IA en el laboratorio.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ Los seleccionados representan menos del 0,44 % del conjunto inicial. Esa proporc
 ## El tamaño de una decisión de diseño
 
 CATL suministra baterías para vehículos eléctricos y almacenamiento de energía. En 2025 sus [ingresos operativos](https://www.catl.com/en/news/6773.html) alcanzaron 423.700 millones de yuanes, un 17 % más que el año anterior. Vendió baterías de ion de litio con una capacidad total de 661 GWh, un aumento del 39 %.
+
+<figure>
+  <img src="/assets/images/catl/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Banco de laboratorio con celdas y equipos de ensayo para desarrollar baterías de ion-litio">
+  <figcaption>Fotografía de contexto. Banco de laboratorio con celdas y equipos de ensayo para desarrollar baterías de ion-litio. El ejemplo de Oak Ridge muestra por qué probar una muestra antes de decidir el diseño puede evitar rediseños.<br><small><a href="https://commons.wikimedia.org/wiki/File:Prototype%20battery%20testing%20(5113771331).jpg">Oak Ridge National Laboratory</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Que el volumen medido en energía crezca más que la facturación invita a preguntar por los precios. Dividir los ingresos de todo el grupo por los gigavatios hora vendidos mezclaría distintas aplicaciones y actividades. Para aislar un cambio de precio compararía la misma clase de batería, bajo contratos similares y en el mismo mercado.
 
@@ -178,6 +183,16 @@ Si solo dos pasan, la reducción de carga es grande pero la lista puede haberse 
 En el trabajo real, el denominador debe ser todos los compuestos evaluados bajo una regla de entrada estable. Para cada candidato hay que registrar predicción, incertidumbre, motivo de selección, resultado de laboratorio, repetición y desempeño posterior. La tasa de validación necesita una cohorte cerrada y el mismo estándar de éxito. CATL publica escala de cribado, pero no esos resultados enlazados.
 
 La compra de capacidad de cómputo o de laboratorio depende de si el embudo predice resultados útiles, no del tamaño de la lista inicial. Si candidatos priorizados superan ensayos reproducibles y los descartados rara vez esconden éxitos, se puede automatizar el primer filtro. Si fallan las pruebas o aparecen falsos negativos, se ajustan umbrales y se conserva revisión científica.
+
+## De la batería usada al lote recuperado
+
+Una batería retirada no se convierte automáticamente en materia prima útil. En CATL, el caso concreto que conviene seguir es el circuito de recuperación de Brunp y su retorno a fabricación. La compañía informó que Brunp procesó 210.000 toneladas de baterías al final de vida en 2025, recuperó el 99,6% de níquel, cobalto y manganeso, y devolvió el 80% de esos materiales a la producción de CATL. Ese porcentaje de retorno es el resultado operativo que importa para compras y planificación. No prueba por sí mismo que cada lote recuperado cumpla la misma especificación que el material virgen. [El anuncio de la iniciativa circular](https://www.catl.com/en/news/6949.html) coloca esos números en el contexto de diseño, uso y recuperación, no en un ensayo controlado que atribuya toda la mejora al proceso nuevo.
+
+La ruta debe separar recepción, desmontaje, análisis químico, lote de salida y destino industrial. [El proyecto de integración de baterías en Indonesia](https://www.catl.com/en/news/6481.html) contempla minería de níquel, materiales, fabricación y reciclaje en ubicaciones distintas. Esa escala puede reducir fricciones de coordinación, pero también hace que trazabilidad y transporte formen parte de la decisión sobre dónde reprocesar. El plan prevé procesar unas 20.000 toneladas de baterías recicladas al año una vez plenamente operativo, una capacidad futura que no debe confundirse con el volumen actual de Brunp.
+
+En la selección del siguiente lote exigiría certificado de composición, rendimiento de recuperación por metal y aceptación de calidad por la planta receptora. [La certificación de huella de EnerD+](https://www.catl.com/en/news/6930.html) muestra otro requisito de acceso al mercado mediante evidencia trazable de la huella de ciclo de vida, incluida fabricación y reciclaje. Si el material cumple grado y balance ambiental, la alternativa de comprar material virgen puede perder atractivo. Si la composición fluctúa o requiere pruebas adicionales, reservaría el lote para usos con menor sensibilidad y mantendría materia prima primaria para celdas que exigen tolerancias estrictas.
+
+La logística también cambia el cálculo. [El acuerdo de CATL con Kuehne+Nagel](https://www.catl.com/en/news/7012.html) incluye electrificar flujos de transporte en Europa y estudiar intercambio de baterías para camiones pesados. No publica ahorros realizados, así que no lo trataría como prueba de menor coste. Sí muestra que disponibilidad de retornos, rutas y recambio forman parte del mismo flujo físico. [El acuerdo de CATL con SERES](https://www.catl.com/en/news/7014.html) prevé elevar la planta conjunta a más de 20 GWh anuales cuando completen sus fases. Cuando crece el volumen de producto, una tasa alta de recuperación solo crea valor si el material vuelve a tiempo, conserva calidad y sustituye una compra real. Compararía toneladas aceptadas, rechazo por lote, días de ciclo, porcentaje que vuelve a celdas y coste logístico total. Si el 80% se sostiene sin más reproceso ni retraso de producción, ampliaría el circuito. Si no, un contrato de suministro virgen con trazabilidad clara sigue siendo el respaldo operativo.
 
 ## Del prototipo al contrato
 
