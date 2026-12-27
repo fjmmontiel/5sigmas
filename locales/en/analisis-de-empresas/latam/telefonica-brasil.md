@@ -4,7 +4,7 @@ seo_title: Telefônica Brasil · Which month is the bill for?
 description: Aura delivers Vivo bills on WhatsApp. A test with two months billed at the same amount checks what the customer actually receives.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -73,6 +73,11 @@ If someone requests both months together I would also change the reply format. T
 ## One bill and two delivery channels
 
 At [Banorte](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=147) message volume can be separated from statement requests. Vivo bills add an identity problem. A customer may hold both home fibre and a mobile line. If both fall due the same day, repeating amount and date can leave the question unresolved. I would check which contract the customer means before delivering the document.
+
+<figure>
+  <img src="/assets/images/telefonica-brasil/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="A Vivo shop in Botafogo Praia Shopping, Rio de Janeiro">
+  <figcaption>A Vivo shop in Botafogo, Rio de Janeiro, in 2012. If a customer asks about a bill by messaging and then visits a shop about the same bill, counting the two enquiries separately hides the fact that the first channel left the issue open.<br><small><a href="https://commons.wikimedia.org/wiki/File:Loja_da_Vivo%2C_no_Botafogo_Praia_Shopping.jpg">Eduardo P</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Brazil already has a multi-channel alternative. [Claro offers mobile customers](https://www.claro.com.br/atendimento/2-via-de-conta) a barcode or a detailed copy through its service channels, including text messaging. Its [payments guide](https://www.claro.com.br/atendimento/pagamento) also explains how to obtain a Pix code and check the direct debit amount. Those options make it possible to compare equivalent tasks at the two operators.
 
@@ -149,6 +154,16 @@ Before displaying a full address I would offer previous and current service opti
 The economics of this trial span two departments. Billing may save time investigating a charge the user attributed to the wrong home. Customer service may save a call retrieving the previous contract. If a single call contained both tasks, I would allocate time to each while retaining one contact on the vendor’s bill.
 
 One reason to retain this case in every release is that nearly everyone in a random sample may still live at the same address. If moves represent one in a hundred requests and every one fails, a 99% overall success rate remains possible. A small set of fictional contracts can reveal the regression before a complaint does.
+
+## Aura must recognize when the account holder changes
+
+An Aura test for a move must start with the correct identifier. A customer changing address may face different coverage and installation availability, and a fixed number can change between cities. [Vivo’s move guidance](https://vivo.com.br/para-voce/ajuda/autoatendimento/mudanca-de-endereco) says customers can request the move in the app or by phone and that the installation date depends on technician availability. This is not a simple balance question. If Aura mixes the old account with the new address, it may answer about a line that no longer receives service.
+
+[Vivo App help](https://vivo.com.br/para-voce/ajuda/duvidas/meu-vivo) describes the app as a digital service channel and provides access to Aura, while [the app feature page](https://vivo.com.br/para-voce/app-vivo) lists bills, usage and service management. The mechanism to test is continuity between conversation and case file. Aura should confirm which line is in scope, show any pending step and let the customer correct details before submitting the order. The alternative is transfer to an agent, which adds time and cost but can resolve conflicts across account holder, installation address and fixed line.
+
+For a move cohort I would measure first-pass accepted orders, rescheduled visits, account-holder errors, seven-day recontacts and days to active service. Separate moves within the same local area from moves across cities because the number may change. [Vivo’s support contacts page](https://vivo.com.br/para-voce/ajuda/mais-ajuda/telefones-de-atendimento?q=atendimento) says requests that cannot be handled immediately receive an estimated resolution period, allowing measurement of total time rather than bot response speed alone.
+
+I would expand Aura for status checks and simple account details, then route changes of account holder or coverage disputes with context and a case number. If correct activations rise and failed visits fall, integrating more steps makes sense. If the first response gets faster but installation is still delayed, inspect network availability and technician scheduling before assigning value to the assistant.
 
 ## The renewal test for Aura
 

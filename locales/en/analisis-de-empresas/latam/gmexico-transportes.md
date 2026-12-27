@@ -4,7 +4,7 @@ seo_title: GMéxico Transportes · The diesel needed to haul a load
 description: GMXT installed Trip Optimizer on 361 locomotives in two years. How to separate power control from the effect of loading more freight per wagon.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -152,6 +152,16 @@ The [operating cost note](https://gmxt.mx/wp-content/uploads/2026/10/3TRIM2026_G
 The intermediate step holds combined 2025 spending per net tonne-kilometer constant and multiplies it by 2026 volume. That gives around 7.99 billion pesos. Under this convention 411.6 million of the increase is associated with volume. The remaining 427.3 million captures everything that changed in spending per unit of transport, from fuel prices to the distance traveled without cargo.
 
 Next I would look for the monthly fuel reconciliation by terminal. I would separate liters issued to locomotives from those used by other vehicles and adjust for opening and closing tank inventories. Buying ahead of a price increase can raise September cash outflows and reduce the cost of October consumption. Invoice dates can fall well away from trip dates.
+
+## Autopilot should save fuel on a comparable route
+
+GMXT says Trip Optimizer is installed on lead locomotives and regulates power using route topography. [The 2023 annual report](https://gmxt.mx/wp-content/uploads/2024/05/Reporte_Anual_2023_GMXT-ENG.pdf#page=113) reports 275 locomotives with Trip Optimizer and fuel performance improving from 6.12 to 3.76 litres per thousand gross tonne-kilometres between 1999 and 2023. Coverage alone does not establish savings. Fuel use must be compared for loaded and empty-return trips on equivalent corridors, grades and weights.
+
+[GMXT’s emissions calculator](https://gmxt.mx/es/calculadora-de-emisiones/) compares a rail shipment and route with truck transport, but does not measure Trip Optimizer’s effect. If fuel per net tonne-kilometre improves, the change could reflect assisted driving, more freight per locomotive, less idling or a fuel mix shift. An alternative to installing more equipment is improving dispatch and freight consolidation to reduce empty returns.
+
+A lead locomotive on a hilly corridor is the operating example. Autopilot modulates power, but a valid comparison must record tonnage, train length, stops, weather, schedule, empty return and delivery time. The alternative is dispatch and freight consolidation improvements that can reduce waits or empty returns without installing another onboard system.
+
+I would track litres per thousand net tonne-kilometres, punctuality, speed, idle time, payload and empty-return litres. Match locomotives and normalize by route. If fuel use falls without harming punctuality or safety, expand to comparable routes. If the improvement disappears after waiting and returns are included, fix train planning before equipping more units. The calculator frames a transport counterfactual, not a measured saving from the pilot. The final route, railcar type and payload must match the shipment record. To verify fuel, use litres issued by locomotive and reconcile tank balances at the start and end of the period. If savings per tonne-kilometre disappear once empty returns are included, the next investment should go to freight consolidation and scheduling. If fuel use falls but punctuality worsens, test a different grade profile before deploying across the network. A route-level baseline should also preserve weather, stops and train length so that traffic or operating changes are not credited to the control system.
 
 ## Where I would put the next unit
 

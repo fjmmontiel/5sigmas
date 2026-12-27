@@ -4,7 +4,7 @@ seo_title: América Móvil · The missing call during an outage
 description: América Móvil uses AI in digital customer service. How to tell whether an outage notice answered a customer’s question or delayed a call.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,11 @@ During a large outage many neighbours may switch to mobile at once. I would ask 
 ## Waiting and getting a resolution
 
 Imagine a hundred households receive an alert when service goes down. Twenty call in the first hour. Another ten households call later. After the first count, eighty appeared to have avoided calling. By the end of the second period seventy have made no phone contact. We still do not know how many got service back or how many sought help through another channel.
+
+<figure>
+  <img src="/assets/images/america-movil/contexto.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="Technicians inspecting an open optical fibre junction box">
+  <figcaption>An inspection of an optical fibre junction box. When several homes share a damaged section, one repair can resolve many complaints. Measuring América Móvil’s response requires matching each notification to the restoration of that particular connection.<br><small><a href="https://commons.wikimedia.org/wiki/File:Technicians_investigating_a_fault_in_an_optical_fiber_cable_junction_box.jpg">Hyderabaduser</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/america-movil/contacto.html", anim_shell="on") }}
 
@@ -153,6 +158,16 @@ At 30 resolved, self-service leaves 70 requests open or escalated. Keep a visibl
 Measurement fixes one task, country, channel and time window. Record unique requests, verified resolution, 24-hour recontact, abandonment, escalation and total cost. Validate against a completed action—payment posted, package activated or fault restored—not conversation closure. Also report the share of customers with digital access to detect exclusion.
 
 The report proves online management grew, not that AI replaced calls or resolved more cases. If verified resolution rises and cost per task falls without more abandonment or complaints, expand that intent. If channel use grows while recontact stays high, retain human capacity and repair the underlying process.
+
+## A digital interaction is not the same as a restored service
+
+América Móvil reports that nearly six in ten self-service interactions used digital channels in December 2024. That metric shows channel adoption, not a restored fault or fewer calls. For a fibre outage, the useful task is to determine whether the issue sits in the contract, home equipment or local network and preserve the request when service is unavailable and the customer cannot open the app.
+
+[The Minha Claro guide](https://www.claro.com.br/faq/atendimento/como-falar-com-atendente-da-claro-pela-internet) lists invoice, usage, plan and technical-support tasks. [The chatbot access page](https://www.claro.com.br/faq/atendimento/como-faco-pra-acessar-o-chatbot-da-claro) asks customers to select a product first, helping route residential and mobile flows. That supports a concrete design choice. The assistant should capture the account, address and symptom, then return a case number and next step. A generic connectivity answer is not enough.
+
+The alternative is a human agent at first contact, with higher cost per interaction and more ability to resolve exceptions. [Claro’s online support page](https://www.claro.com.br/faq/minha-claro-movel/o-que-e-a-minha-claro) offers invoice lookup, billing disputes, plan changes and technical support, while preserving access to a specialist. [The complaint guide](https://www.claro.com.br/faq/atendimento/como-fazer-uma-reclamacao) provides a formal path when self-service fails. That route matters when the customer has already restarted the router or the interruption has an external cause. [Claro’s human-support explanation](https://www.claro.com.br/blog/atendimento/como-falar-com-humano) says cases with special circumstances or unresolved earlier attempts may need a person.
+
+I would track each unique incident, time to confirmed restoration, repeat contacts within 24 hours, technician visits, abandonment and total service cost. A closure should be checked against restored signal or an actually scheduled visit, not the end of a chat. If digital use rises alongside recontacts or avoidable visits, improve diagnosis and handoff to the technician before scaling automation. If the flow speeds up payments and simple account questions but not outages, keep those scopes separate and direct investment to the step that changes the household’s outcome. A second check would review conversations that ended in a technician visit. If the same symptom appeared across several homes in one area, the right response may be a shared outage notice rather than asking every customer to repeat troubleshooting. For each incident, the case number should connect the message, network work order and later restoration confirmation. If the customer is offline, a call or SMS route keeps the design accessible to the person who needs help. Success means fewer contacts before service returns, not more sessions inside the chatbot. The company should also identify cases where a customer stopped responding because the channel itself was unavailable. Excluding those cases would make the digital result look better than the service experienced by households. Outage messages need the same discipline. The system should state the affected area, last update and next expected check, then avoid promising a restoration time that network operations have not confirmed. If the fault is not localized, the assistant should say so and keep the case open for follow-up. I would audit whether the customer received another message after restoration and whether the same number contacted support again. This separates service recovery from channel engagement and makes it possible to spot a digital journey that ends while the customer is still offline.
 
 ## The household still offline
 

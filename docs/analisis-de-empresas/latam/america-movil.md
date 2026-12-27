@@ -4,7 +4,7 @@ seo_title: América Móvil · La llamada que desaparece durante una avería
 description: América Móvil usa IA en canales de atención digital. Cómo comprobar si un aviso de avería resolvió la duda del cliente o aplazó la llamada.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -84,6 +84,11 @@ En una avería extensa muchos vecinos pueden empezar a usar la red móvil a la v
 ## La diferencia entre esperar y resolver
 
 Imaginemos cien hogares que reciben un aviso al comenzar la interrupción. En la primera hora llaman veinte. En las siguientes horas se suman otros diez hogares. Al cerrar el primer recuento parecía que ochenta habían evitado llamar. Al finalizar el segundo periodo quedan setenta sin contacto telefónico. Todavía no sabemos cuántos recuperaron el servicio ni cuántos buscaron ayuda por otro canal.
+
+<figure>
+  <img src="/assets/images/america-movil/contexto.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="Técnicos revisan una caja de empalmes de fibra óptica abierta">
+  <figcaption>Inspección de una caja de empalmes de fibra óptica. Cuando varios hogares comparten el tramo dañado, un solo trabajo de campo puede resolver muchas incidencias. Para medir la atención de América Móvil hay que emparejar los avisos con la recuperación de cada conexión.<br><small><a href="https://commons.wikimedia.org/wiki/File:Technicians_investigating_a_fault_in_an_optical_fiber_cable_junction_box.jpg">Hyderabaduser</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/america-movil/contacto.html", anim_shell="on") }}
 
@@ -170,6 +175,16 @@ Con 30 resueltas, el autoservicio deja 70 consultas abiertas o derivadas. En esa
 El diseño de medición fija un trámite, país, canal y ventana temporal. Registra solicitudes únicas, resolución verificada, recontacto dentro de 24 horas, abandono, escalado y coste total. La respuesta se valida contra una acción completada —pago aplicado, paquete activado o incidencia restablecida— y no contra el cierre de conversación. También se reporta el porcentaje de clientes con acceso digital para detectar exclusión.
 
 El informe demuestra que creció la gestión en línea, no que la IA sustituyera llamadas ni que solucionara más casos. Si la resolución confirmada aumenta y cae el coste por trámite sin elevar abandono o quejas, se amplía esa intención. Si solo crece el uso de canal y el recontacto sigue alto, se conserva capacidad humana y se repara el proceso subyacente.
+
+## Una gestión digital no equivale a una avería resuelta
+
+América Móvil informa que casi seis de cada diez interacciones de autogestión se hacían por medios digitales en diciembre de 2024. Ese indicador muestra adopción del canal, no reparación de una avería ni ahorro de llamadas. En una caída de fibra, por ejemplo, la tarea útil es identificar si el problema está en el contrato, el equipo del hogar o la red de la zona y conservar la solicitud cuando todavía no hay servicio para abrir la app.
+
+[La guía de Minha Claro](https://www.claro.com.br/faq/atendimento/como-falar-com-atendente-da-claro-pela-internet) enumera consultas de factura, consumo, plan y soporte técnico. [La página para acceder al chatbot](https://www.claro.com.br/faq/atendimento/como-faco-pra-acessar-o-chatbot-da-claro) pide que el usuario seleccione primero el producto, lo que ayuda a dirigir el flujo residencial o móvil. Esto explica una decisión de diseño concreta. El asistente debe recoger número de cliente, dirección y síntoma y luego devolver protocolo y siguiente paso. No basta con mostrar una respuesta genérica de conectividad.
+
+La alternativa es un agente humano desde el primer contacto, con mayor coste por interacción y más oportunidad de resolver excepciones. [La página de atención por internet de Claro](https://www.claro.com.br/faq/minha-claro-movel/o-que-e-a-minha-claro) permite consultar facturas, disputar importes, cambiar plan y solicitar soporte, y conserva la posibilidad de hablar con especialista. [La guía para presentar una reclamación](https://www.claro.com.br/faq/atendimento/como-fazer-uma-reclamacao) muestra la salida formal si el autoservicio no resuelve el caso. Mantener esa ruta es esencial cuando el cliente ya intentó reiniciar el equipo o la interrupción tiene una causa externa. [La explicación de atención humana](https://www.claro.com.br/blog/atendimento/como-falar-com-humano) señala que los casos con particularidades o intentos previos fallidos pueden requerir una persona.
+
+Mediría cada episodio único, el tiempo hasta restauración confirmada, contactos repetidos en 24 horas, visita técnica, abandono y coste total de atención. El cierre se valida con señal restaurada o una cita efectivamente agendada, no con el final del chat. Si sube el canal digital pero también suben recontactos o visitas evitables, mejoraría diagnóstico y transferencia entre bot y técnico antes de ampliar automatización. Si la solución acelera pagos y consultas sencillas pero no averías, mantendría ambos alcances separados y dirigiría presupuesto a la parte que cambia el resultado para el hogar. Un segundo control sería revisar las conversaciones que terminaron en visita técnica. Si el mismo síntoma ya aparecía en varios domicilios de una zona, la respuesta correcta podría ser informar de una incidencia colectiva y no pedir a cada cliente que repita pruebas. Para cada caso, el protocolo debe enlazar el mensaje, la orden de red y la confirmación posterior. Si el cliente queda fuera de línea, ofrecer una vía accesible por llamada o SMS evita que el diseño digital excluya a quien necesita ayuda. La señal de éxito es menos contactos hasta la recuperación, no más sesiones dentro del chat.
 
 ## El hogar que sigue desconectado
 

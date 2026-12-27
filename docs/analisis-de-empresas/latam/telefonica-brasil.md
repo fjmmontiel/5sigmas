@@ -4,7 +4,7 @@ seo_title: Telefônica Brasil · ¿De qué mes es la factura?
 description: Aura entrega facturas de Vivo por WhatsApp. Una prueba con dos meses del mismo importe permite comprobar qué recibe el cliente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -91,6 +91,11 @@ Si la persona solicita los dos meses juntos, cambiaría también el formato de l
 
 En la atención de [Banorte](https://investors.banorte.com/~/media/Files/B/Banorte-IR/financial-information/annual-reports/es/2026/InformeAnual2025_ESP.pdf#page=147) se puede separar el número de mensajes de las solicitudes de extracto. En Vivo la factura añade un problema de identidad. Un cliente puede tener la fibra de casa y una línea móvil a su nombre. Si ambas vencen el mismo día, repetir importe y fecha puede dejar sin resolver por cuál está preguntando. Antes de entregar el documento comprobaría qué contrato identifica el cliente.
 
+<figure>
+  <img src="/assets/images/telefonica-brasil/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Tienda Vivo en Botafogo Praia Shopping, Río de Janeiro">
+  <figcaption>Tienda Vivo en Botafogo, Río de Janeiro, en 2012. Si el cliente consulta una factura por mensajería y acaba preguntando por ella en una tienda, contar las dos consultas por separado oculta que el primer canal dejó la gestión abierta.<br><small><a href="https://commons.wikimedia.org/wiki/File:Loja_da_Vivo%2C_no_Botafogo_Praia_Shopping.jpg">Eduardo P</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 En Brasil ya existe una alternativa con varias puertas de entrada. [Claro ofrece a sus clientes móviles](https://www.claro.com.br/atendimento/2-via-de-conta) obtener el código de barras o una copia detallada mediante sus canales de atención, incluido el SMS. Su [guía de pagos](https://www.claro.com.br/atendimento/pagamento) explica además cómo obtener el código Pix y revisar el valor del débito automático. Estas opciones permiten diseñar una comparación entre tareas equivalentes en las dos operadoras.
 
 Para quien solo necesita un código compararía el número de pasos hasta verlo. Para quien está preparando un reclamo comprobaría si obtiene la factura detallada y reconoce el periodo del cargo discutido. Un canal puede ganar la primera prueba por mostrar menos información y perder la segunda por el mismo motivo. A la dirección le pediría la mezcla real de solicitudes antes de elegir una respuesta predeterminada.
@@ -166,6 +171,16 @@ Antes de exponer la dirección completa ofrecería las opciones de servicio ante
 El resultado económico de esta prueba pertenece a dos departamentos. Facturación puede evitar tiempo de investigación de un cobro que el usuario atribuía a la vivienda equivocada. Atención puede ahorrar una llamada para recuperar el contrato antiguo. Si la misma llamada contenía las dos tareas, asignaría a cada una su duración y conservaría un único contacto en la factura del proveedor.
 
 Una razón para conservar ese caso en cada lanzamiento es que casi todos los clientes de una muestra tomada al azar pueden seguir en el mismo domicilio. Si las mudanzas representan una de cada cien solicitudes y todas fallan, una tasa global de acierto del 99 % todavía sería posible. Un pequeño conjunto de contratos ficticios permite detectar la regresión antes de que la revele una reclamación.
+
+## Aura debe reconocer cuándo cambia el titular de la línea
+
+La prueba de Aura en una mudanza debe partir del identificador correcto. Cuando el cliente cambia de domicilio puede cambiar cobertura, instalación y, entre ciudades, el prefijo del teléfono fijo. [La guía de Vivo sobre mudanza](https://vivo.com.br/para-voce/ajuda/autoatendimento/mudanca-de-endereco) indica que la solicitud se inicia en el app o por teléfono y que la fecha depende de disponibilidad técnica. No es una simple pregunta de saldo. Si Aura mezcla la cuenta antigua con el domicilio nuevo, puede contestar sobre una línea que ya no recibe servicio.
+
+[La ayuda del App Vivo](https://vivo.com.br/para-voce/ajuda/duvidas/meu-vivo) describe ese producto como canal digital y da acceso a Aura, mientras que [la página de funciones del app](https://vivo.com.br/para-voce/app-vivo) enumera facturas, consumos y gestión de servicios. El mecanismo que conviene probar es continuidad entre conversación y expediente. Aura debe confirmar la línea consultada, mostrar qué trámite está pendiente y permitir corregir datos antes de enviar la orden. La alternativa es transferir a un asesor, lo que añade tiempo y coste, pero puede resolver diferencias entre titular, dirección de instalación y línea fija.
+
+En una cohorte de mudanzas mediría el porcentaje de órdenes aceptadas a la primera, visitas reprogramadas, errores de titularidad, recontactos durante siete días y días hasta servicio activo. Separaría mudanzas dentro de la misma área local de las que cruzan ciudad porque el número puede cambiar. [Los canales de atención de Vivo](https://vivo.com.br/para-voce/ajuda/mais-ajuda/telefones-de-atendimento?q=atendimento) indican que solicitudes no resueltas inmediatamente tienen plazo informado al cliente, lo que permite contar tiempo total y no solo velocidad del bot.
+
+La decisión sería ampliar Aura en consultas de estado y datos sencillos, y derivar cambios de titular o conflictos de cobertura con contexto y protocolo. Si la tasa de alta correcta sube y las visitas fallidas bajan, integrar más pasos tiene sentido. Si solo disminuye el tiempo de primera respuesta y la instalación se sigue aplazando, revisaría disponibilidad de red y agenda técnica antes de atribuir valor al asistente.
 
 ## El criterio para renovar Aura
 

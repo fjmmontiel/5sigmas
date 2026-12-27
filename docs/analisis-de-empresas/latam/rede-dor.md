@@ -4,7 +4,7 @@ seo_title: Rede D’Or · La cita que se adelanta deja otro hueco
 description: Rede D’Or usa IA para gestionar ausencias en consultas y pruebas. Dos semanas de agenda muestran cuándo adelantar una cita permite atender a más personas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ Mi apuesta es que el tiempo de aviso explica más del valor de esta aplicación 
 ## Lo que ya puede hacer el paciente
 
 Rede D’Or ofrece en su [servicio de gestión de citas](https://www.rededorsaoluiz.com.br/gerenciar-agenda) tres salidas para una reserva. Confirmarla conserva la hora, cancelarla la libera y reprogramarla permite elegir otra. Una unidad que facilita el acceso a esas opciones puede reducir las ausencias registradas aunque no cambie el número de consultas realizadas. Parte de las personas que antes no acudían pasa a avisar.
+
+<figure>
+  <img src="/assets/images/rede-dor/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Sala de espera vacía en una consulta médica">
+  <figcaption>Fotografía de contexto. Sala de espera vacía en una consulta médica. La reserva y el recordatorio deben ayudar a que el paciente llegue a la atención con menos fricción.<br><small><a href="https://commons.wikimedia.org/wiki/File:Doctor%20office%20waiting%20room.jpg">Kurt Kaiser</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
 
 Por eso empezaría por comparar el coste de mejorar el enlace de cancelación con el de ordenar las llamadas mediante IA. La primera alternativa beneficia también a quienes nunca aparecen en una lista de alto riesgo. La segunda puede ayudar cuando hay tantas reservas próximas que el equipo necesita elegir a quién llamar. Se pueden usar juntas. Antes de contratar ambas mediría qué problema queda por resolver después de facilitar la cancelación.
 
@@ -164,6 +169,16 @@ Para el ejercicio completo de 2025, [la inversión con esa exclusión](https://w
 Estas cifras dejan sin identificar el gasto específico en predicción de ausencias. Para estimarlo pediría por separado la adaptación de la agenda, el coste de uso del modelo, los contratos de mensajería y las horas adicionales de coordinación. La capacidad del edificio entraría en la decisión solo si abrir una consulta más obliga a contratar espacio o a desplazar otra actividad.
 
 Al comparar hospitales distinguiría los que acaban de abrir una planta de aquellos que trabajan con salas estables. Una nueva consulta puede generar por sí sola muchas primeras visitas y reducir la espera. Empezaría por las unidades estables para estimar la aportación del cambio de agenda y evaluaría en otro grupo cuánto ayuda la herramienta a ocupar nuevas instalaciones.
+
+## La cita se libera solo cuando el paciente confirma el cambio
+
+Rede D’Or ya ofrece una jornada concreta alrededor de la cita, con Dora, agenda y preparación previa. [El check-in digital](https://www.rededorsaoluiz.com.br/check-in-digital) permite confirmar datos y convenio y firmar documentos desde el app antes de llegar. Eso puede reducir trabajo en recepción, aunque la página no afirma cuánto bajan esperas ni ausencias. El resultado depende de que el paciente vea el recordatorio, pueda responder y encuentre una cita que le sirva.
+
+[La página de agenda](https://www.rededorsaoluiz.com.br/marcar-consulta) deja buscar por especialidad o médico y seleccionar unidad, día y hora. [El área del paciente](https://www.rededorsaoluiz.com.br/paciente/paciente/home/) reúne citas, exámenes, especialistas y resultados. [La ruta para agendar exámenes](https://www.rededorsaoluiz.com.br/paciente/marcar-exame/exame) separa ese trámite del turno médico. [La explicación oficial de Dora](https://www.rededorsaoluiz.com.br/categoria/artigo/voce-ja-conhece-a-dora-agende-consultas-exames-e-muito-mais) describe agendamiento, recordatorios, reagenda y cancelación por WhatsApp. En conjunto, el mecanismo útil no es una conversación más amable sino cerrar el ciclo entre intención del paciente y espacio disponible. Una cancelación confirmada debe devolver el cupo a la agenda y una reprogramación debe cancelar la cita anterior.
+
+Una prueba operativa compararía clínicas y especialidades con demanda parecida. Mediría cancelaciones completadas, no-show, horas hasta ofrecer de nuevo el cupo, tiempo de check-in, citas duplicadas y pacientes que necesitaron llamar. Un turno liberado con horas de anticipación puede aprovecharse; uno que vuelve a la agenda después de la hora inicial ya no recupera esa capacidad. La alternativa es gestionar por teléfono, útil para excepciones o barreras digitales pero costosa y limitada por horario.
+
+Ampliaría el flujo automatizado si cae el no-show y aumenta la reutilización real de cupos sin empeorar errores de convenio, accesibilidad ni llamadas repetidas. Mantendría atención humana cuando la cita requiera prioridad clínica, autorización compleja o apoyo de movilidad. Si las métricas mejoran solo en check-in y no en asistencia, ajustaría recordatorios y reglas de liberación antes de comprar más automatización. La medición debe respetar diferencias de especialidad y ubicación. Una consulta de cardiología con preparación específica no tiene el mismo margen de sustitución que una visita de rutina, y una plaza que requiere convenio puede tardar más en reasignarse. Por eso reportaría cupos recuperados por tipo de servicio y horas entre cancelación y nueva reserva. El servicio debería ofrecer teléfono o apoyo presencial cuando el paciente no puede validar datos desde la aplicación. Si el sistema libera una cita pero el paciente nuevo no cumple condiciones de cobertura, el cupo no se convirtió en capacidad utilizada. También separaría la mejora para el paciente de la mejora para la clínica. Una cancelación puede liberar una silla, equipo y personal, pero una cita nueva que exige otra sala no necesariamente encaja en el mismo hueco. El registro debería conservar especialidad, sede, duración y requisitos de preparación antes de volver a ofrecer el turno. Para casos con urgencia clínica, la asignación debe seguir el protocolo médico y no el orden en que llegaron respuestas automatizadas. La automatización puede despejar trabajo administrativo y, aun así, no debe decidir prioridad clínica ni desplazar una cita protegida.
 
 ## Qué servicio probaría después
 

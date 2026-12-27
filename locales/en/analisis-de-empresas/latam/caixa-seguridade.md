@@ -4,7 +4,7 @@ seo_title: Caixa Seguridade · The clause that changes in July
 description: Caixa Vida e Previdência piloted ChatCVP with staff. Contracts signed a day apart show how to test whether AI retrieves the right version.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,11 @@ Another test would change speakers halfway through the call. A relative might he
 ## Two dates in the file
 
 Return to the May contract. If the document says the change covers requests received from July onwards, staff need the receipt date. If the change is limited to contracts signed from July, they need the signature date. The same question and dates yield different answers when one line in the procedure changes.
+
+<figure>
+  <img src="/assets/images/caixa-seguridade/contexto.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="A Fubon Insurance policy envelope with an empty address window">
+  <figcaption>A Fubon Insurance policy envelope. A request for paperwork can require two dates. In the Caixa Seguridade example, the purchase date points to the relevant terms and the date of the request helps identify the procedure to follow.<br><small><a href="https://commons.wikimedia.org/wiki/File:Insurance_policy_envelope_of_Fubon_Insurance_20190816.jpg">Solomon203</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/version.html", anim_shell="on") }}
 
@@ -153,6 +158,16 @@ At 40, most cases need follow-up. Pause use in that category, keep the human cha
 The test log should include question, answer, retrieved citations, document version, verifying specialist, time to close, reopening and escalation reason. The denominator must include all eligible questions, not just those the system answered. Questions about exceptions, missing data or uncertain coverage should be escalated and counted that way. The company report confirms only the pilot and its internal source base.
 
 Renewal should depend on verified correct answers and resolution within a common window, while tracking critical errors. If resolution improves without more reopenings, expand gradually to stable procedures. If replies speed up but contacts rise, restrict the tool to document search. The authorized professional retains the indemnity or denial decision.
+
+## A claim reply must retain the policy context
+
+Caixa Vida e Previdência’s public evidence describes a specific service workflow that should not be reduced to “automating claims.” [CVP’s 2024 sustainability report, page 35](https://www.caixaseguridade.com.br/Paginas/default.aspx) says customer service and the ombudsman worked with Marketing on SAC 2.0 to answer social-media questions and route people to the appropriate channel. It also documents revised explanatory materials covering product details, payments, rules and deadlines. The corporate home page highlights online life-insurance contracting and access to the customer area. The mechanism is current information and routing, not automated coverage adjudication.
+
+In a hypothetical life-insurance file, a family member reports a death and asks which documents are missing. A quick reply only helps if it distinguishes the policy, insured person, beneficiary and contract terms. [Caixa Seguridade’s service-channel page](https://www.caixaseguridade.com.br/Paginas/CanaisDeAtendimento.aspx) separates routes by product line and lists channels to open or track a claim and escalate a complaint. That separation reduces the chance of sending a life claim through a home-insurance script. The alternative is to retain specialists and phone channels, whose cost buys review when the record is incomplete.
+
+[The customer area](https://www.caixaseguridade.com.br/Paginas/AreaDoCliente.aspx) lists policy details, payment history, claims, boleto checks and address changes by product family. [The privacy notice](https://www.caixaseguridade.com.br/Paginas/AvisodePrivacidade.aspx) says identity checks help prevent fraud. I would therefore measure more than chats answered. The record should retain the policy consulted, document version, whether the beneficiary submitted the evidence, time to a complete file and reopenings within seven days. A bot closure that returns because a document was omitted is not a resolved case.
+
+The sensible decision is to expand document guidance for stable questions while keeping human review for exclusions, mismatched beneficiary data or disputed coverage. Compare equivalent product and channel cohorts. If incomplete submissions and recontacts fall without higher complaints, the flow earns a wider rollout. If the first reply gets faster but payment time does not, the constraint is validation or missing paperwork, and investment should address that stage. A quality indicator should include a file sample reviewed by a second analyst, with the effective policy date visible. This separates an answer that happens to be right from one that follows the current contract rule. I would also report cases routed to the right channel separately from claims accepted or paid because those are different stages with different owners. The pilot should preserve which missing item caused a file to be returned. If returns fall while later corrections rise, the automated flow has only moved the error to a less visible step. I would also follow each file from its first message to benefit credit or a reasoned denial. A routing tool that moves the question quickly but leaves documents in another queue does not shorten the family’s wait. Record calendar days, not only staff minutes, and stratify by whether the beneficiary has digital access. A small sample of complex or disputed files should be read independently every month. If the reviewer finds that an answer relied on an expired policy guide, pause that product flow until the source is refreshed. This gives the operating owner a clear stop condition as well as an expansion condition.
 
 ## What I would approve at renewal
 

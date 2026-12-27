@@ -4,7 +4,7 @@ seo_title: Embraer · Qué pieza merece un envío urgente
 description: Smart Planning ayuda a Embraer a prever faltas y excesos de piezas. Qué pedido conviene adelantar cuando dos proveedores condicionan la fecha de montaje.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -58,6 +58,11 @@ El [informe de 2024 depositado en la SEC](https://www.sec.gov/Archives/edgar/dat
 ## La fecha importa tanto como la cantidad
 
 La lista de materiales indica qué hace falta para un modelo y una configuración. El calendario de montaje añade para cuándo se necesita. Dos piezas idénticas en el inventario pueden estar reservadas para pedidos de clientes distintos. Una tercera puede estar en el muelle a la espera de que se compruebe su documentación.
+
+<figure>
+  <img src="/assets/images/embraer/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Embraer EMB-120ER Brasilia junto al hangar de mantenimiento pesado de Wagga Wagga">
+  <figcaption>Un Embraer EMB-120ER Brasilia junto al hangar de mantenimiento de Wagga Wagga, Australia, en abril de 2014. Al decidir si enviar un repuesto por vía urgente importa cuál es el siguiente trabajo pendiente. Adelantar una pieza apenas cambia la salida si el avión espera otra intervención más larga.<br><small><a href="https://commons.wikimedia.org/wiki/File:Embraer_EMB-120ER_Brasilia_%28N510KT%29_parked_at_the_REX_heavy_maintenance_hangar_at_Wagga_Wagga_Airport.jpg">Bidgee</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/au/">CC BY-SA 3.0 AU</a></small></figcaption>
+</figure>
 
 En el ejemplo, las dos B llegan el jueves. Si el primer turno que las necesita empieza el miércoles, el pedido llegará tarde aunque el balance de fin de semana muestre existencias suficientes. Pediría al panel una fecha de disponibilidad para montaje junto a la fecha estimada de llegada.
 
@@ -164,6 +169,16 @@ Embraer declara en el 20-F de 2025 inversiones de capital por 167,9 millones de 
 En los [resultados del tercer trimestre de 2026](https://embraer.com/media-center/en/?detail=33864&mediatype=Not%C3%ADcias) la empresa comunicó 627,7 millones de dólares de flujo de caja libre ajustado sin Eve. Entre las razones mencionó los anticipos de clientes previos a la entrega. Para atribuir una mejora de tesorería al panel habría que separar esos cobros de los pagos a proveedores y medir qué plazos cambiaron tras una recomendación aceptada.
 
 Al contrato de desarrollo añadiría las horas de los compradores que validan las alertas y el coste de mantener actualizadas las conexiones. Una vez en marcha, mediría cuánto cuesta incorporar un nuevo proveedor con formatos distintos. Si la segunda familia de aviones puede utilizar los datos sin volver a conciliarlos a mano, el mismo ahorro por expedición financiará una parte mayor de la siguiente implantación.
+
+## Smart Planning debe anticipar piezas críticas sin inflar inventario
+
+Smart Planning aborda compras y existencias de piezas de producción, así que su unidad de éxito debe ser una pieza disponible cuando la línea la necesita, no una alerta emitida. [La estrategia de inventario de Embraer](https://embraer.com/media/pmepft3m/annual-sustainability-report-2025-_-embraer-2505.pdf?rmode=pad&v=1dcec580e506820#page=132) dice que comparte planes de largo plazo con proveedores para anticipar necesidades de materiales críticos y reducir interrupciones. El contrapunto es capital inmovilizado y riesgo de exceso. Adelantar una compra resuelve un faltante potencial, pero aumenta stock si el pronóstico no se materializa.
+
+El ejemplo operativo es una pieza con entrega larga que bloquea un puesto de montaje. El panel puede advertir que el saldo disponible cae antes de la fecha de necesidad, pero el comprador debe verificar pedido del proveedor, inventario de seguridad, piezas en reparación y consumo por programa. [ONEChain](https://www.embraer.com/corporate-suppliers-supplier-relationship-management/en) integra operaciones de suministro y estandariza procesos. [Los requisitos de calidad para proveedores](https://www.embraer.com/suppliers/quality-requirements/en/) piden un sistema de gestión que sostenga mejoras de producto y proceso. Una recomendación del panel todavía debe conectarse con una acción documentada y una recepción a tiempo.
+
+La decisión sería intervenir primero en materiales con plazo largo, historial de interrupción y sustitutos limitados. [El consejo de proveedores de 2025](https://www.embraer.com/media-center/pt?detail=22512&mediatype=NEWS) trató digitalización y resiliencia, mientras que [el acuerdo con Bharat Forge](https://www.embraer.com/media-center/en/?detail=26116&mediatype=NEWS) ejemplifica la diversificación de origen para material forjado. Una fuente adicional no elimina el riesgo de calificación, transporte o calidad.
+
+Mediría horas de puesto de montaje perdidas por faltante, entregas urgentes, días de inventario, exceso obsoleto, cobertura de pieza crítica, aceptación de alertas y fecha real de recepción. Mantendría un programa comparable sin recomendación y comprobaría si las mejoras empezaron antes del despliegue. Si bajan faltantes y expediciones urgentes sin subir inventario obsoleto, expandiría. Si solo aumenta stock, limitaría la compra a piezas con proveedor confirmado y riesgo de parada documentado. Para evitar que el indicador premie compras adelantadas, calcularía inventario en días de consumo por familia y el valor que queda sin uso al cierre del programa. La predicción se compara con la fecha de necesidad real y con la cantidad que se recibió, no con la fecha que el proveedor prometió. Una alerta rechazada también es evidencia útil si el comprador registra la razón, por ejemplo una sustitución aprobada o una revisión de diseño. Mantener el historial permite aprender sin convertir cada recomendación en una orden automática.
 
 ## La decisión de compras al cierre del trimestre
 

@@ -4,7 +4,7 @@ seo_title: Inbursa · Quién pone el reloj al abrir una cuenta
 description: Apoint cifra en un 96 % la reducción de los plazos de apertura en Inbursa. Qué midió el proveedor y cuánto tiempo necesita el cliente para usar su cuenta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -64,6 +64,11 @@ Hay otra comparación que puede hacer la propia entidad. El lector al que se atr
 ## Qué puede leer una máquina
 
 Pensemos en el comprobante de domicilio. En los [requisitos de Cuenta efe](https://apps.inbursa.com/PrInMo/PrInMoCuEf1.html), Inbursa pide que tenga una antigüedad máxima de tres meses. La lectura automática puede recuperar una dirección y una fecha. Antes de dar por buena esa fecha hay que determinar si corresponde a la emisión del recibo, al periodo facturado o al vencimiento del pago.
+
+<figure>
+  <img src="/assets/images/inbursa/contexto.jpg" width="1280" height="1526" loading="lazy" decoding="async" alt="Escáner personal Fujitsu con bandeja de entrada para documentos">
+  <figcaption>Un escáner personal Fujitsu, fotografiado en 2005. El paso de la hoja por el equipo tiene un principio y un final fáciles de medir. En la apertura de cuenta de Inbursa, la espera del cliente también incluye corregir datos y habilitar la cuenta.<br><small><a href="https://commons.wikimedia.org/wiki/File:Dokumentenscanner.jpg">Clemens Pfeiffer, Wien</a> · <a href="https://creativecommons.org/licenses/by/1.0/">CC BY 1.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/fechas.html", anim_shell="on") }}
 
@@ -162,6 +167,16 @@ Con 4 horas, el cambio parece drástico, pero conviene verificar si el conteo te
 La prueba contractual registra marcas de tiempo por etapa, tasa de expedientes completos a primer envío, reproceso, fraude confirmado, falsos positivos, rechazo revertido y coste por alta. Cada comparación conserva el mix de producto, canal y complejidad. Apoint también publica cifras de errores de captura, pero no ofrece el protocolo del 96 %. El caso es evidencia del proveedor, no una evaluación independiente ni una atribución exclusiva de IA.
 
 La próxima contratación puede poner como condición acceso a una cohorte auditable y cálculo anterior/posterior con definiciones estables. Si cae el ciclo total sin elevar errores ni fraude, extender. Si solo OCR acelera y la aprobación queda igual, renegociar alcance y precio. Si no se entrega línea base, no usar el 96 % para aprobar ahorro. La decisión se apoya en coste por cuenta correcta y activa.
+
+## La apertura rápida todavía debe producir una cuenta correcta
+
+El caso de Apoint sobre Inbursa plantea una reducción del ciclo documental, pero el dato del proveedor no demuestra por sí solo cuántas solicitudes terminan en una cuenta activa. La decisión debe separar lectura de documentos, validación de identidad, controles de fraude, aprobación y activación. [La ficha oficial de InburCuenta](https://www.inbursa.com/sites/gfi/seguridad) indica que la cuenta de nómina puede administrarse desde app y portal, mientras que [el contrato global de Inbursa](https://www.inbursa.com/sites/gfi/mtu) establece que las instrucciones digitales siguen sujetas a la voluntad expresa del cliente. El trabajo no acaba al extraer campos de una identificación.
+
+Una prueba realista tomaría expedientes completos y expedientes con errores deliberados de CURP, nombre o domicilio. Se medirían minutos desde el primer envío hasta alta activa, correcciones por expediente, falsos rechazos y fraude confirmado. La comparación debe mantener igual mezcla de productos, clientes y canales. Si el proveedor solo cronometra la lectura del documento, la mejora del 96 por ciento puede coexistir con la misma espera de revisión y firma.
+
+El control de riesgo también puede interrumpir una ruta que parece fluida. [La página de MTU de Inbursa](https://www.inbursa.com/sites/gfi/transferencias) explica que el cliente define límites para transferencias digitales y ciertos pagos de servicios. [La guía de transferencias](https://www.inbursa.com/sites/gfi/document/folleto-inburcuenta.pdf#page=1) describe referencias rastreables y una espera de seguridad después de registrar un beneficiario nuevo. Estas barreras pueden añadir tiempo deliberadamente. Quitarlas para mejorar una mediana trasladaría riesgo al titular.
+
+[La guía de seguridad del banco](https://www.inbursa.com/sites/gfi/document/clausulado-global-pf.pdf#page=1) recomienda comprobar que mensajes y sitios sean oficiales y no entregar información sensible. Para renovar el piloto, pediría expedientes auditables y una medida de coste por cuenta correcta, activa y sin rectificación posterior. Si baja el tiempo total y no empeoran fraude, rechazos revertidos ni contactos repetidos, se puede extender al siguiente producto. Si la mejora está en OCR y la aprobación no cambia, renegociaría el alcance para financiar la mesa de validación. No usaría el porcentaje comercial como ahorro hasta conocer la cohorte y el punto exacto donde empieza y termina el reloj. También exigiría una muestra independiente antes de ampliar el proceso. La cohorte de prueba también debería incluir personas que abandonaron el formulario y clientes con documentos válidos pero de formato distinto. Excluir esos casos inflaría la velocidad media y dejaría fuera justo la población que más soporte necesita. El equipo de riesgo puede comparar el resultado extraído con el documento original antes de activar la cuenta. Esta doble comprobación consume trabajo, pero ofrece una base medible para reducirla después. La comparación útil debe publicar mediana y percentil 90, porque un buen promedio puede ocultar la cola de expedientes con aclaración o posible suplantación. Además, el flujo debería conservar una explicación legible para el solicitante cuando rechaza un dato o pide corregirlo. Un campo vacío puede significar mala lectura, documento ilegible, cliente sin ese dato o un formato distinto. Cada causa exige una acción diferente. Revisaría las fallas por tipo documental y proveedor, y comprobaría que el cliente tenga una forma sencilla de recuperar el trámite sin volver a cargar todo. Si la reanudación no funciona, el tiempo ganado al principio puede perderse en una segunda captura. La decisión de escalar depende de resolver el expediente completo con control de fraude, no de procesar más páginas por hora.
 
 ## Qué cambiaría en la siguiente contratación
 
