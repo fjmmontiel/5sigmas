@@ -4,7 +4,7 @@ seo_title: AB InBev · Qué cambia en la visita al comercio y en el consumo ener
 description: Lo que vende el grupo y lo que pasa por BEES · BEES Force · De tomar el pedido a preparar la visita
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: ab-inbev-video.mp4
@@ -186,6 +186,16 @@ Una media entre plantas puede ocultar diferencias de tamaño y de rendimiento. U
 En una instalación, la comparación de intensidad puede producir resultados diferentes según el periodo elegido. El arranque y la parada consumen energía aun cuando el volumen producido sea bajo. Una planta que concentra producción en menos horas puede mejorar su ratio sin modificar el control. Para entender el cambio conviene presentar energía total, volumen y horas de funcionamiento junto con la intensidad. Las diferencias de mezcla entre productos también pueden alterar las necesidades de refrigeración.
 
 La prueba necesita una línea base suficientemente representativa. Un periodo corto con clima excepcional puede producir una estimación inestable. Una comparación entre plantas requiere conocer diferencias relevantes de capacidad y antigüedad. La revisión de los resultados puede incluir periodos separados para comprobar si el ahorro persiste después de la puesta en marcha. El coste de mantener la calidad de medición y revisar desviaciones pertenece al programa durante toda su vida.
+
+## La recomendación de BEES tiene que llegar a la tienda correcta
+
+Una recomendación de pedido no crea valor si adelanta cajas que el comercio no puede vender. En su página anual de 2025, AB InBev reúne los resultados corporativos y el acceso al informe, lo que permite separar el rendimiento del grupo de la actividad de la plataforma. La decisión operativa ocurre antes, cuando BEES ayuda al minorista a ordenar productos y cantidades para su establecimiento. [La publicación del informe anual de 2025](https://www.ab-inbev.com/news-media/news-stories/ab-in-bev-2025-annual-report) fija el periodo de rendición, pero no mide por sí sola el efecto causal de una sugerencia.
+
+BEES no es una única pantalla de pedidos. AB InBev describe su plataforma B2B como una herramienta propietaria que digitaliza la relación con millones de minoristas y conecta etapas de la ruta hacia el consumidor. Esa distribución da contexto a las sugerencias del canal y al trabajo de ventas en tienda. El alcance declarado es una medida de adopción, no de margen incremental. Una prueba adecuada compararía comercios con disponibilidad, promoción y condiciones de reparto semejantes, y mediría rotación y rentabilidad después de la compra. [La plataforma BEES y su alcance](https://www.ab-inbev.com/about-us/what-we-do/innovation)
+
+El calendario de resultados ofrece una segunda referencia para probar el caso de BEES. AB InBev publica informes anuales y semestrales separados, que permiten fijar el mismo periodo al comparar pedidos, rotación y rentabilidad de comercios. La periodicidad importa porque ventas, mezcla de productos, promociones y costes de reparto cambian con el calendario. La plataforma digital no debería medirse solo por adopción, sino por el resultado de cada pedido y el inventario que queda en tienda. [El archivo de informes anuales y semestrales](https://www.ab-inbev.com/investors/annual-and-half-year-reports) permite alinear esa comparación con el reporte corporativo.
+
+La innovación del producto es una alternativa distinta a optimizar el pedido. AB InBev presenta trabajo de equipos cerveceros que combinan conocimiento del proceso con información del consumidor para desarrollar opciones con y sin alcohol. Esa investigación puede modificar la mezcla de la tienda antes de que un algoritmo sugiera cantidades. [El caso corporativo sobre innovación cervecera](https://www.ab-inbev.com/news-media/news-stories/shaping-the-future-of-beer-through-innovation) permite distinguir el desarrollo de producto de la recomendación de surtido. Para medir BEES, compararía establecimientos semejantes con la misma promoción y disponibilidad, y mantendría al vendedor como revisión final de pedidos atípicos.
 
 ## Qué observar hasta 2028
 

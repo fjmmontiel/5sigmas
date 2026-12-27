@@ -5,7 +5,7 @@ description: The business behind those workflows · Internal control · Flagging
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -171,6 +171,22 @@ In a high-demand period, routes can carry a different product mix from usual. A 
 Resolution time can be measured from receipt of an exception to closure. An average can hide a small number of cases that remain open for a long time. It is useful to show the distribution of times and distinguish cases still pending at period end. If the assisted method resolves simple cases earlier and leaves complex ones open, measuring only closed cases can exaggerate improvement.
 
 In a distribution network, cost per shipment can be supplemented by cost per item and per route. A change in average shipment size alters interpretation. Consolidating deliveries can reduce transport cost while increasing the time a store waits for an item. The decision criterion should reflect agreed service conditions and retain justified commercial exceptions.
+
+## After-sales service is also a capacity decision
+
+At Hermès, a sale does not necessarily end when an item leaves the store. The company says objects can return to workshops for maintenance and repair. The later decision is how to allocate specialists, parts and delivery time without confusing repair with an initial alteration. [The Hermès Finance circular-economy page](https://finance.hermes.com/en/circular-economy/) describes after-sales service as part of an object’s lifetime and places repair goals alongside sourcing and end-of-life management.
+
+The UK maintenance page lists different work for leather, watches, jewellery and ready-to-wear. A zipper, a seam and a boot adjustment require different skills and time. One “repairs” metric would hide that mix and could reward higher volume even if complex cases waited longer. [The UK maintenance and repair guide](https://www.hermes.com/uk/en/content/278343-maintenance-repair/) helps identify assessment, craft and workshop referral steps.
+
+The service FAQ explains that some products need to be examined in a store and that repair depends on the item and its condition. An alternative to automatic routing may be a sales adviser confirming damage and collecting missing information. That check reduces the risk of promising an unworkable repair, although it adds time. [The maintenance questions page](https://www.hermes.com/uk/en/faq/products/care-and-repair/) shows the limits of a flow that only classifies requests without inspecting the object.
+
+The 2024 Universal Registration Document describes the after-sales structure. Hermès says the service mobilises about 90 craftspeople in five French workshops and that expatriate craftspeople receive seven months of specialist training before working on leather repairs. This capacity includes training and local knowledge, not just a digital queue. [The 2024 Universal Registration Document](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2025-05/1746455904/250328_hermes_urd2024_en.pdf#page=128) documents that operation and its aim of extending the life of sold objects.
+
+Hermès’ craftsmanship page places production across 63 French sites and says each leather-goods workshop has 250 craftspeople. That design supports learning and craft control, but limits how far a service flow can grow without additional training, workshop space or parts. [The craftsmanship and training description](https://talents.hermes.com/en/sites/CX/pages/38005/?id=75863&lastSelectedFacet=CATEGORIES&selectedCategoriesFacet=300000004539059) helps distinguish better case classification from a real increase in production capacity.
+
+The sustainable-development page links repairability with circularity and training. The company says owners can request maintenance worldwide, while material and quality shape an object’s useful life. A useful test would follow each request from intake to delivery and separate assessment time, parts waiting time, craft work and accepted outcome. [Hermès’ sustainable-development commitments](https://www.hermes.com/fr/fr/content/129521-developpement-durable/) provide a durability framework, not a repair success rate.
+
+A previous 2023 document counted more than 120,000 local repairs or services that year, 26% involving leather goods. That is an operating baseline from the past, not current volume. It can inform a historical comparison only if definitions, coverage and regions remain comparable. [The 2023 Universal Registration Document](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2024-06/1719224389/240326_hermes_2023urd_en_01.pdf#page=122) also documents teams and training. Automation would add value only if it reduces waiting or repeated work without displacing necessary craft controls.
 
 ## What to watch through 2028
 

@@ -5,7 +5,7 @@ description: "How Tiffany and Sephora use customer and product data to prepare f
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -142,6 +142,22 @@ For Sephora, the comparison should follow comparable people or groups from enqui
 Higher conversion within the channel could coexist with unchanged total sales if purchases move from the brand’s own website. In that case the result would depend on differences in cost and service. If the test shows new purchases and positive margin even after returns, the case for incremental growth strengthens. If the difference disappears when other channels are included, redistribution becomes the more plausible explanation.
 
 A test should also define in advance when an appointment or purchase is considered complete. If an adviser reviews the selection again the following day, that time belongs to service preparation. If a purchase is cancelled after it has been attributed to the channel, the observed margin must be corrected. Keeping the same criteria throughout the period prevents a change in recording from appearing as a commercial improvement. The company could publish aggregate results without disclosing individual histories, provided it identified exclusions and the uncertainty of the comparison.
+
+## Who keeps the context between a recommendation and a sale
+
+A luxury recommendation can save search time and also narrow a conversation to what the system already knows. LVMH describes Client Development as giving advisers and store managers information about preferences, alongside analytics, AI and clienteling tools. The commercial decision remains what to use during an appointment and what to leave to the adviser’s judgement. [LVMH’s overview of Data and Client Development](https://www.lvmh.com/en/join-us/discover-our-metiers/digital/) presents this capability as support for the relationship, not as a replacement for store teams.
+
+Shared infrastructure also has to coexist with separate brands. LVMH Tech says its Atom platform adapts to each Maison and that Omni-Retail shares processes, code and implementation tools. That may reduce duplicated work, but it does not make catalogues, service rules or permissions interchangeable. [LVMH’s information-systems technology page](https://www.lvmh.com/en/join-us/discover-our-metiers/information-systems-technologies) identifies these components and its focus on data privacy. A personalisation test should preserve separate consent and data availability for each Maison.
+
+The AI for ALL initiative places deployment across many businesses within a commitment to keep people at the centre. That describes corporate direction, not uniform adoption. Before attributing a sale to a recommendation, a team would need to know which clients were eligible, how many received the suggestion and whether an adviser reviewed it. [The AI for ALL update](https://www.lvmh.com/en/news-lvmh/ai-for-all-lvmh-accelerates-its-transformation-through-artificial-intelligence) is a transformation framework, but it does not publish a commercial effect per recommendation.
+
+At VivaTech 2026, LVMH presented projects from several Maisons. CELIA at CELINE is described as an assistant for product knowledge, client services, performance analysis and internal procedures. Louis Vuitton announced a conversational experience in its app. Sephora presented a discovery-to-purchase journey in conversational environments. These are separate cases with their own users, goals and controls. [The 2026 Maisons x Tech Partners portfolio](https://www.lvmh.com/en/news-lvmh/for-vivatechs-10th-anniversary-lvmh-showcases-how-innovation-drives-every-stage-of-its-value-chain) helps avoid treating every announcement as the same pilot.
+
+The 2025 technology showcase also covers a value chain from digitising an object to deploying product assets and supporting logistics. Some initiatives use scanning, computer vision and item data to guide specific tasks. The mechanism matters because a digital representation is useful only when it remains connected to the physical product and inventory data. [The 2025 project selection](https://www.lvmh.com/en/lvmh-x-vivatech-2025/maisons-x-tech-partners) gives product and operational examples, not an economic comparison between brands.
+
+In 2024, the group described AI tools for in-store advisers and immersive experiences built from 3D models. The date makes this an earlier capability reference, not proof that a current function retains the same design or reach. [The Dream Garden at VivaTech 2024](https://www.lvmh.com/en/news-lvmh/lvmh-takes-viva-technology-2024-visitors-into-its-dream-garden) documents that earlier phase and its stated people-centred approach.
+
+A recent Louis Vuitton Head of Data job description assigns functional teams work on segmentation, scoring, high-potential client identification and activation, while leaving campaign execution and commercial decisions with business teams. That distinction is useful when designing a test. A platform can prioritise while a person retains the decision to make contact. [The Head of Data job description](https://www.lvmh.com/join-us/our-job-offers/TP04045) is a statement of responsibilities, not evidence of results or proof that the role has already deployed every capability.
 
 ## What to watch through 2028
 

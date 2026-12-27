@@ -5,7 +5,7 @@ description: The boutique in the group accounts · Cartier · Finding a model fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -173,6 +173,22 @@ Product mix can change margin. A higher-priced purchase can require different va
 A favorable test needs a stability check. If four additional purchases determine the balance, a single return can change the conclusion. Analysis can present margin after returns and show scenarios for different product mixes. The decision can wait until a sufficient window has elapsed when purchases take time to materialize.
 
 Cross-channel attribution deserves attention. An appointment may precede an online purchase that would have happened without the invitation. It may also replace a spontaneous visit to another group boutique. Following only sales at the inviting store can count an internal transfer as a gain. Aggregate tracking across relevant channels helps estimate the net effect for the Maison and the group.
+
+## The operating system behind luxury service
+
+Richemont organises its business around Maisons with distinct identities, while shared operations help the right product reach each channel. Its corporate page describes digital experience as tailored omnichannel service and places product availability at the heart of operations. That tension defines the practical work: harmonising data and logistics where continuity helps, without erasing the brand differences that support design, craftsmanship and client relationships. [Group digital and operational priorities](https://www.richemont.com/)
+
+Cartier Operations offers a specific example of that shared layer. A supply-chain analyst role describes a 200-person team planning the distribution of jewellery, watches, accessories and spare parts. The role links business needs with Looker dashboards, Python, apps, AI and SAP data in BigQuery. The core decision is to improve visibility into demand and flows without handing operational logic to a black box. Because this is a job description, it shows the scope of the mandate rather than a result already achieved. [Cartier Operations analytics remit](https://careers.richemont.com/en/jobs/jr136530/supply-chain-analyst/)
+
+A separate Cartier North America role details the trade-off between availability and inventory productivity. It includes forecasts for launches, initial allocations, assortment deployment to boutiques and stock rebalancing between stores. The counterfactual is clear: maximising units at every location can tie up product, while cutting inventory without regard to representation leaves clients unable to find the piece they want. The described work combines analysis with coordination across boutiques, global teams, merchandising and logistics. [North American watch and jewellery planning](https://careers.richemont.com/en/jobs/jr133949/avp-watches-jewelry-supply-chain-planning/)
+
+After-sales contact needs a different architecture from inventory planning. Richemont is hiring to define digital products and tools for its Customer Relations Centres, where agents handle client enquiries and transactions primarily by phone. The role names Salesforce Service Cloud, integrated telephony, performance indicators, user feedback and privacy controls. Rather than assuming a digital interaction alone is sufficient, the workflow keeps agents responsible for resolving cases and measuring whether tools improve the client journey. [Tools for Customer Relations Centres](https://careers.richemont.com/en/jobs/jr128112/product-manager-customer-relations-centers-crcs/)
+
+In Shanghai, a Product Owner role proposes bringing AI into WeChat clienteling and retail digital products. Responsibilities include selecting valuable scenarios, reducing store staff’s manual workload, designing personalised engagement and setting measures for output quality, A/B tests and later iteration. This offers an alternative to unreviewed automated recommendations: assess usefulness in the associate’s real workflow and keep a control loop. The posting describes a product agenda, not deployment metrics or commercial results. [WeChat and retail product agenda](https://careers.richemont.com/en/jobs/jr136733/product-owner/)
+
+The human scale behind these tools is substantial. Richemont reports more than 40,000 employees across 40 countries, with 133 nationalities and an average of 16 training hours per employee. Those figures help explain why a data solution cannot be deployed by installing software alone. Teams need shared vocabulary, the ability to operate tools and room to adapt service to each Maison. The training figure is a group average and does not show how many hours cover technology. [Workforce scale and training](https://www.richemont.com/talent/)
+
+Trust is also part of operations. Richemont launched Enquirus in 2023 as a digital space to record, search and securely share information about stolen watches and jewellery. Manufacturers, law enforcement, insurers, the second-hand market and clients participate, and the platform says it protects contributors’ identities. The mechanism extends cooperation beyond one Maison, although the source gives no measure of recoveries or crime reduction. It is an example of shared infrastructure with potential value for authenticity and second-hand circulation. [Enquirus platform and participants](https://www.richemont.com/about-us/history/)
 
 ## What to watch through 2028
 

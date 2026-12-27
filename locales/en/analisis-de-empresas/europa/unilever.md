@@ -5,7 +5,7 @@ description: Measuring the business after the Ice Cream demerger · TRESemmé Th
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -158,6 +158,20 @@ On a deodorant line, faster filling can leave more units waiting for packing. I 
 The [rollout with Accenture](https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-scales-digital-twins-across-global-manufacturing-network-with-accenture/) raises the question of which parts of the model transfer between plants. [Unilever’s industrial experience](https://www.unilever.com/news/news-search/2025/five-ways-unilevers-new-lighthouse-site-applies-ai-for-impact/) and the [World Economic Forum factory network](https://www.weforum.org/media/new-global-lighthouse-sites-demonstrate-how-ai-is-rewiring-manufacturing-and-supply-chains) provide reference points for selecting comparable sites. I would choose two lines handling similar formats and record sensor adaptation, staff learning and scheduled stops separately.
 
 If the second plant installs the tool faster but takes just as long to stabilise production, reuse has saved installation time. In budgeting a third plant I would apply the saving only to that line item.
+
+## From forecasting to the factory line
+
+Unilever’s supply chain is not an administrative layer detached from the product. In 2026 the company describes a tool that produces a 104-week forecast every week for more than 5 million product and customer combinations across 40 markets. That scale lets teams compare demand signals and scenarios before deciding on purchasing, production and transport. Unilever says its people still make the final decisions. That boundary matters because the account describes decision support, not an autonomous supply chain. [Forecast engine and operating model](https://www.unilever.com/news/news-search/2026/building-resilience-driving-growth-inside-unilevers-aipowered-supply-chain/)
+
+Hefei shows what happens when forecasting connects to execution. The Chinese site handles 31,000 orders a day across more than 400 products and serves digital commerce orders directly from the factory. Unilever attributes delivery that is 75% faster and logistics costs nearly 25% lower to the model. These are company-reported figures, not an independent comparison with a control plant, so they describe this case rather than promise the same result at every factory. [Hefei operating figures](https://www.unilever.com/news/news-search/2026/building-resilience-driving-growth-inside-unilevers-aipowered-supply-chain/)
+
+The World Economic Forum recognised three additional Unilever locations, taking the company to eleven Lighthouse designations across ten sites. At Hefei, the company lists 31 digitally enabled use cases, 65% of them GenAI-driven, nearly 120 robots and 90% automation in the logistics centre. Inventory capacity rose 50% without expanding the physical footprint. This clarifies the mechanism: robotics and software change the flow and storage density while automation coordinates orders. The designation recognises a notable practice, but it is not a controlled productivity audit. [The recognised Hefei transformation](https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/)
+
+The Raeford plant twin in North Carolina links manufacturing with a model that helps anticipate constraints and simulate adjustments. Unilever says its factory twins reduce energy use and optimise ingredients, and that production capacity at Raeford rose 10%. This offers an alternative to physically expanding a site to increase output. The page does not specify investment, baseline period or how much of the added capacity was used, so the increase cannot be translated directly into unit savings. [Unilever’s AI-first enterprise programme](https://www.unilever.com/news/news-search/2026/how-unilever-is-building-an-ai-first-enterprise-at-scale/)
+
+Hefei’s factory and distribution centre also serve a direct commerce channel that ships Dove shower gel from the manufacturing site to households. That integration removes steps between production and delivery and responds to purchases driven by digital platforms. The source does not isolate how much progress comes from AI, robotics, warehouse redesign or channel demand. The case therefore helps explain the process design, but it does not support attributing the entire commercial outcome to an algorithm. [Factory-to-consumer flow in Hefei](https://hive-beta.unilever.com/news/news-search/2026/how-unilevers-d-commerce-model-is-driving-growth/)
+
+The Personal Care example adds production performance to the distribution metrics. Unilever says AI and digital twins in Hefei contributed to an 8% increase in overall equipment effectiveness, a 15% shorter batch cycle and up to 20% less waste. In Aguaí, Brazil, a computer-vision system identifies potentially unsafe behaviour, and the company reports a 12% improvement in identifying potential risks. These are different measures and should not be combined into a single return metric. [Hefei and Aguaí indicators](https://www.unilever.com/news/news-search/2025/how-ai-is-transforming-unilevers-personal-care-business/)
 
 ## What would need to change to support the thesis
 

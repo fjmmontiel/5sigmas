@@ -4,7 +4,7 @@ seo_title: Hermès · Dónde entra la IA en una casa artesanal
 description: El negocio que organiza esos flujos · Control interno · Señalar operaciones que se desvían del procedimiento
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: hermes-video.mp4
@@ -188,6 +188,22 @@ En un periodo de alta demanda, las rutas pueden tener una mezcla de productos di
 El plazo de resolución puede medirse desde la recepción de una excepción hasta su cierre. Una media puede ocultar un pequeño número de casos que permanecen abiertos durante mucho tiempo. Conviene mostrar la distribución de plazos y distinguir los casos pendientes al final del periodo. Si el método asistido resuelve antes los casos sencillos y deja los complejos abiertos, medir solo casos cerrados puede exagerar la mejora.
 
 En una red de distribución, la comparación de coste por envío puede complementarse con coste por pieza y por ruta. Un cambio en el tamaño medio del envío altera la lectura. Si se consolidan varias entregas, pueden bajar los costes de transporte mientras aumenta el tiempo que una tienda espera una pieza. El criterio de decisión debe reflejar las condiciones de servicio acordadas y conservar las excepciones comerciales justificadas.
+
+## El servicio posventa también es una decisión de capacidad
+
+En Hermès, una venta no necesariamente termina cuando sale de la tienda. La compañía explica que sus objetos pueden volver a los talleres para mantenimiento y reparación. La decisión que importa después es cómo asignar especialistas, piezas y tiempo de entrega sin confundir reparación con retoque inicial. [La página de economía circular de Hermès Finance](https://finance.hermes.com/en/circular-economy/) describe el servicio posventa como una parte de la vida útil del objeto y sitúa los objetivos de reparación junto a abastecimiento y fin de vida.
+
+La página de mantenimiento en Reino Unido enumera trabajos distintos para cuero, relojes, joyería y prendas. Una cremallera, una costura o el ajuste de una bota requieren habilidades y tiempos diferentes. Un único indicador de “reparaciones” perdería esa mezcla y podría premiar más volumen aunque se retrasaran los casos difíciles. [La guía británica de mantenimiento y reparación](https://www.hermes.com/uk/en/content/278343-maintenance-repair/) permite identificar etapas de evaluación, oficio y remisión a taller.
+
+El FAQ del servicio explica que algunos productos deben examinarse en tienda y que la reparación depende del objeto y de sus condiciones. La alternativa a una recomendación automática puede ser dirigir el caso a un asesor que confirme el daño y recopile información faltante. Esa revisión reduce el riesgo de prometer una reparación inviable, aunque añade tiempo. [La sección de preguntas sobre mantenimiento](https://www.hermes.com/uk/en/faq/products/care-and-repair/) señala los límites de un flujo que solo clasifica solicitudes sin inspeccionar el objeto.
+
+El informe universal de 2024 describe la estructura del servicio posventa. Hermès dice que moviliza alrededor de 90 artesanos en cinco talleres franceses y que artesanos expatriados reciben siete meses de formación específica antes de atender reparaciones de cuero. La escala muestra que la decisión de capacidad incluye formación y conocimiento local, no solo una cola digital. [El informe universal de 2024](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2025-05/1746455904/250328_hermes_urd2024_en.pdf#page=128) documenta esa operación y su propósito de prolongar la vida de objetos vendidos.
+
+La página de artesanía de Hermès sitúa la producción en 63 centros franceses y señala 250 artesanos por taller de marroquinería. Ese diseño de capacidad favorece aprendizaje y control del oficio, pero limita cuánto puede crecer un flujo sin ampliar formación, taller o componentes disponibles. [La descripción de la artesanía y sus escuelas](https://talents.hermes.com/en/sites/CX/pages/38005/?id=75863&lastSelectedFacet=CATEGORIES&selectedCategoriesFacet=300000004539059) ayuda a distinguir una mejora de clasificación de una ampliación real de capacidad productiva.
+
+La página de desarrollo sostenible vincula reparabilidad con circularidad y formación. La marca declara que los propietarios pueden solicitar mantenimiento en todo el mundo, mientras que la calidad y la materia condicionan la vida del objeto. Una prueba útil seguiría cada solicitud desde la entrada hasta la entrega y separaría duración de evaluación, espera por pieza, trabajo artesanal y resultado aceptado. [El compromiso de desarrollo sostenible de Hermès](https://www.hermes.com/fr/fr/content/129521-developpement-durable/) aporta el marco de durabilidad, no una tasa de éxito de reparación.
+
+Un documento previo de 2023 cuantificó más de 120.000 reparaciones o servicios locales durante ese año, de los que 26 % correspondió a artículos de cuero. Esa base es un antecedente operativo y no debe presentarse como volumen actual. Sirve para diseñar una línea de comparación histórica si se mantienen definiciones, cobertura y regiones. [El informe universal de 2023](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2024-06/1719224389/240326_hermes_2023urd_en_01.pdf#page=122) documenta también equipos y entrenamiento. Una automatización solo aportaría valor si reduce espera o trabajo repetido sin desplazar controles artesanales necesarios.
 
 ## Qué observar hasta 2028
 

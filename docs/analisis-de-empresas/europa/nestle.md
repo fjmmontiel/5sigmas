@@ -4,7 +4,7 @@ seo_title: "Nestlé · Preparar informes y reutilizar el envase"
 description: "Cómo usa Nestlé la IA en la preparación de informes financieros y cómo reutiliza imágenes de envases mediante gemelos digitales."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: nestle-video.mp4
@@ -159,6 +159,22 @@ Una prueba con resultados ambiguos puede ampliarse a otros cierres antes de comp
 En los dos ejemplos, el coste por unidad depende del volumen que realmente utiliza el sistema. Un maestro con pocas adaptaciones distribuye su coste fijo entre menos piezas. Un equipo financiero con cierres poco frecuentes distribuye integración y soporte entre menos ciclos. El volumen previsto debe contrastarse con el volumen realizado. Una expansión puede reducir el coste medio y exigir a la vez más capacidad de revisión local.
 
 Para decidir sobre una ampliación, conviene separar costes hundidos, gastos evitables y costes nuevos. Una inversión ya realizada en el maestro no cambia por aceptar una campaña adicional. La actualización necesaria para esa campaña sí cambia la cuenta. Una decisión sobre el programa de varios años necesita considerar también la inversión inicial y las sustituciones futuras. Presentar ambos cálculos permite que el responsable de una campaña y el responsable del programa utilicen cifras coherentes.
+
+## Dos decisiones distintas detrás del núcleo digital de Nestlé
+
+La modernización del ERP puede reducir fricción entre finanzas, fabricación y ventas, pero no convierte por sí sola la disponibilidad de datos en mejores decisiones. En su Annual Review 2025, Nestlé describe automatización de limpieza de datos, generación de informes y previsión estadística para que finanzas dedique más tiempo a interpretar resultados. El documento también comunica una transición en Asia, Oceanía y África para 50.000 empleados de 112 países sin interrupciones. [La revisión anual de 2025](https://www.nestle.com/sites/default/files/2026-02/annual-review-2025-en.pdf#page=28) informa de dirección y escala, no de la precisión del pronóstico frente a un control.
+
+La empresa publica estados financieros auditados por separado de sus mensajes estratégicos. Esa separación ayuda a formular una medida verificable. Si una previsión asistida reduce el error, debe comprobarse con resultados que todavía no estaban disponibles cuando se generó, además de registrar cambios en promociones, precios y mezcla de producto. [Los estados financieros consolidados de 2025](https://www.nestle.com/sites/default/files/2026-02/financial-statements-2025-en.pdf#page=107) fijan el marco contable y el informe de auditoría. No muestran qué parte de una variación futura pudo anticipar el modelo.
+
+La página del Annual Report explica que el paquete incluye revisión anual, estados financieros, gobierno corporativo y declaración no financiera. Para un programa global de IA, cada documento responde una pregunta distinta. Los resultados financieros describen el grupo, mientras que los indicadores de adopción, privacidad y control requieren fuentes operativas. [El portal del informe anual de Nestlé](https://www.nestle.com/investors/annual-report) reúne esas piezas y permite distinguir cifras de desempeño de declaraciones sobre transformación.
+
+SAP describe la actualización S/4HANA como una base para automatización e IA integrada en procesos centrales. Su anuncio identifica continuidad del sistema unificado de Nestlé desde 2000, migración a la nube en 2022 y una nueva actualización. Esto explica por qué el copiloto puede aparecer dentro del flujo de trabajo y usar procesos conectados. También marca una alternativa relevante. Una búsqueda de reglas y reportes sobre el ERP existente puede resolver parte del problema con menos cambio. [La nota de SAP sobre la actualización de Nestlé](https://news.sap.com/2025/10/nestle-sweetens-digital-future-sap-s4hana-cloud-private-edition/) informa la perspectiva del proveedor y debe contrastarse con el resultado operativo de Nestlé.
+
+Microsoft describe una cadena de contenido digital que usa gemelos 3D sobre Omniverse en Azure para los estudios de Nestlé. La fuente sitúa la base en 4.000 productos maestros y una ambición de llegar a 10.000 en dos años, con 45 estudios repartidos globalmente. Para la decisión de producir una nueva imagen, el maestro puede ahorrar sesiones repetidas si geometría, etiquetas e idioma siguen vigentes. [La explicación de Microsoft sobre gemelos digitales para contenido](https://www.microsoft.com/en-us/microsoft-cloud/blog/retail-and-consumer-goods/2025/07/15/the-next-wave-of-ai-for-content-creation-includes-digital-twins/) aporta ese mecanismo, aunque no publica coste por pieza aprobada.
+
+NVIDIA sitúa el flujo en una tendencia más amplia de generación de contenido personalizado para marcas. Su caso sobre publicidad 3D explica que modelos de producto y automatización pueden acelerar variantes para comercio electrónico y medios digitales. Esa observación sirve como contraste de diseño, no como prueba de ahorro específica para Nestlé. La comparación útil debe contabilizar captura inicial, cambios de envase, renderizado, aprobación y adaptaciones locales. [El caso de generación de publicidad con contenido 3D](https://blogs.nvidia.com/blog/personalized-advertising-ai-3d-content-generation/) presenta la tecnología del proveedor y no sustituye un cálculo de coste de Nestlé.
+
+La misma expansión digital hace más importante el tratamiento de datos de empleados y consumidores. Nestlé dice que sus prácticas incluyen evaluaciones de impacto de privacidad y respuesta a incidentes con análisis de causa raíz. En 2025 registró 17 brechas notificadas, siete de ellas con impacto en consumidores. Esto no demuestra una falla de los productos de IA, pero sí que la privacidad es una condición operativa medible. [La declaración no financiera de 2025](https://www.nestle.com/sites/default/files/2026-02/non-financial-statement-2025.pdf#page=139) permite incluir controles y eventos en la evaluación, además del tiempo ahorrado y la calidad de la decisión.
 
 ## Qué observar hasta 2028
 

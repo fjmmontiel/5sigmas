@@ -4,7 +4,7 @@ seo_title: Unilever · Qué ahorra un gemelo digital en un anuncio y en una fáb
 description: Cómo se mide el negocio tras separar Helados · TRESemmé Tailandia · Reutilizar la imagen del producto
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: unilever-video.mp4
@@ -175,6 +175,20 @@ En una línea de desodorantes, una mejora en el llenado puede dejar más unidade
 El [despliegue con Accenture](https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-scales-digital-twins-across-global-manufacturing-network-with-accenture/) permite preguntar qué parte del modelo viaja de una planta a otra. Las [experiencias industriales de Unilever](https://www.unilever.com/news/news-search/2025/five-ways-unilevers-new-lighthouse-site-applies-ai-for-impact/) y la [red de fábricas del Foro Económico Mundial](https://www.weforum.org/media/new-global-lighthouse-sites-demonstrate-how-ai-is-rewiring-manufacturing-and-supply-chains) ofrecen referencias para elegir centros comparables. Seleccionaría dos líneas con formatos similares y registraría por separado la adaptación de sensores, el aprendizaje del equipo y las paradas programadas.
 
 Si la segunda planta tarda menos en instalar la herramienta pero necesita el mismo tiempo para estabilizar la producción, la ventaja de reutilización está en la instalación. Para presupuestar una tercera planta aplicaría el ahorro solo a esa partida.
+
+## Del pronóstico a la línea de fábrica
+
+La cadena de suministro de Unilever no es una capa administrativa separada del producto. En 2026 la empresa describe una herramienta que genera cada semana un pronóstico de 104 semanas para más de 5 millones de combinaciones entre producto y cliente, repartidas en 40 mercados. La escala permite comparar señales de demanda y escenarios antes de decidir compras, producción y transporte. Unilever afirma que la decisión final sigue dependiendo del juicio de sus equipos, un límite importante frente a la idea de automatización autónoma. [Detalle del motor de previsión y del modelo operativo](https://www.unilever.com/news/news-search/2026/building-resilience-driving-growth-inside-unilevers-aipowered-supply-chain/)
+
+El centro de Hefei muestra qué ocurre cuando la previsión se conecta con la ejecución. El sitio chino procesa 31.000 pedidos diarios de más de 400 productos y sirve directamente pedidos de comercio digital desde la fábrica. Unilever atribuye al modelo una entrega 75% más rápida y costes logísticos casi 25% menores. Son cifras comunicadas por la propia compañía, no una comparación independiente con una planta de control, así que describen un resultado del caso y no una garantía de que cualquier fábrica obtenga lo mismo. [Cifras del centro de Hefei](https://www.unilever.com/news/news-search/2026/building-resilience-driving-growth-inside-unilevers-aipowered-supply-chain/)
+
+El Foro Económico Mundial reconoció tres emplazamientos adicionales y elevó a once las designaciones Lighthouse de Unilever en diez sitios. En Hefei, la empresa enumera 31 usos digitales, con 65% basados en GenAI, casi 120 robots y 90% de automatización en el centro logístico. El inventario pudo crecer 50% sin ampliar la superficie. Esta combinación aclara el mecanismo: robots y software cambian el flujo y la densidad de almacenamiento, mientras la automatización coordina pedidos. El sello identifica una práctica operativa destacada, pero no sustituye una auditoría comparativa de productividad. [Descripción de la transformación reconocida](https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/)
+
+El gemelo digital de la planta Raeford en Carolina del Norte conecta el proceso de fabricación con un modelo que ayuda a anticipar restricciones y simular ajustes. Unilever dice que sus gemelos de fábrica reducen consumo energético y optimizan ingredientes, y que en Raeford la capacidad de producción aumentó 10%. Esa mejora ofrece una alternativa a expandir físicamente la instalación para aumentar salida. La página no detalla inversión, periodo de referencia ni cuánto de la capacidad adicional se utilizó, así que el aumento no puede traducirse directamente en ahorro unitario. [La transformación empresarial impulsada por IA](https://www.unilever.com/news/news-search/2026/how-unilever-is-building-an-ai-first-enterprise-at-scale/)
+
+La fábrica y el centro de distribución de Hefei también sostienen un canal de comercio directo que envía geles de ducha Dove desde el lugar de fabricación a los hogares. Esa integración reduce pasos entre producción y entrega y responde a una compra impulsada por plataformas digitales. Sin embargo, la fuente no separa cuánto del avance procede de inteligencia artificial, de robótica, de la reorganización del almacén o de la demanda del canal. Por ello, el caso sirve para explicar el diseño del proceso, pero no permite atribuir todo el resultado comercial a un algoritmo. [Flujo de fábrica a consumidor en Hefei](https://hive-beta.unilever.com/news/news-search/2026/how-unilevers-d-commerce-model-is-driving-growth/)
+
+El ejemplo de cuidado personal complementa los indicadores de distribución con el desempeño de la producción. Unilever declara que en Hefei los gemelos y la IA contribuyeron a elevar 8% la eficacia global de equipos, acortar 15% el tiempo de ciclo de un lote y reducir hasta 20% los residuos. En Aguaí, Brasil, un sistema de visión artificial detecta conductas potencialmente inseguras y la firma reporta una mejora de 12% en identificación de riesgos. Son métricas distintas y no deben mezclarse en una única medida de retorno. [Indicadores de Hefei y Aguaí](https://www.unilever.com/news/news-search/2025/how-ai-is-transforming-unilevers-personal-care-business/)
 
 ## Qué tendría que cambiar para sostener la tesis
 

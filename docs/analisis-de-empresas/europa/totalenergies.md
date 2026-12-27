@@ -4,7 +4,7 @@ seo_title: TotalEnergies · Cada alerta vale lo que cambia en el activo
 description: El coste de mantener un activo disponible · Mantenimiento predictivo · De una señal a una orden de trabajo
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: totalenergies-video.mp4
@@ -153,6 +153,20 @@ El gráfico es hipotético y compara horas desde una alerta válida hasta una re
 La prueba real debe incluir alertas totales, inspecciones, confirmaciones, falsas alarmas, órdenes abiertas, reparaciones y lecturas posteriores, con periodo y activos. Para calcular metano evitado hace falta una estimación comparable de caudal y duración contrafactual, no solo el número de reparaciones. El coste debe sumar sensores, comunicaciones, inspección, intervención y horas de parada. Sin denominador de eventos, tampoco puede calcularse una tasa de detección.
 
 Una auditoría cambiaría la conclusión si mostrara que el tiempo de reparación cae frente a inspecciones comparables y que las emisiones estimadas se reducen, descontando casos no cuantificables. Si aumentan avisos sin confirmación o la reparación se demora por falta de repuesto, el modelo puede elevar carga sin mejorar el resultado ambiental. Los operadores necesitan conservar quién validó la alerta, quién autorizó la orden y qué medición cerró el episodio.
+
+## Cuando una alerta industrial llega al equipo que puede actuar
+
+Una señal de metano no se convierte en reducción de emisiones al cruzar el umbral. La tecnología de detección necesita probarse bajo condiciones cercanas a una instalación real para saber si identifica el episodio y si el operador puede actuar con seguridad. TotalEnergies utiliza TADI, una plataforma experimental en Lacq, para evaluar sensores y métodos de detección antes de ampliar su despliegue. La prueba reduce la incertidumbre técnica, pero no demuestra por sí sola el rendimiento de cada herramienta en toda instalación. [La plataforma TADI para validar detección de metano](https://totalenergies.com/news/news/methane-emissions-detection-tadi) conecta laboratorio y operación.
+
+El flujo STORM resuelve un problema distinto de la mera captura de datos. En Tempa Rossa, TotalEnergies explica que la plataforma agrega en tiempo real señales de sensores IoT, vídeo y meteorología. Primero una persona en la sala de control evalúa la alerta. Después, una cámara infrarroja OGI ayuda a verificarla antes de que el equipo de campo localice la fuente y aplique una corrección. La secuencia distingue una anomalía automática de una fuga confirmada y evita movilizar personal con base en una señal sin validar. [El caso operativo de STORM en Tempa Rossa](https://totalenergies.com/news/news/energy-horizon-season-1-episode-5-closing-gap) describe esos pasos.
+
+La infraestructura debe combinar datos de campo con observación remota. El informe de 2026 describe STORM como un sistema que integra sensores IoT, cámaras infrarrojas, datos acústicos y meteorología con imágenes de dron o satélite. Esa variedad ayuda a ubicar un evento y orientar la respuesta, pero una detección remota también requiere inspección y confirmación de su origen. La fuente describe la arquitectura y el despliegue iniciado en 2025, no el número de fugas adicionales atribuible a cada modalidad. [La descripción de STORM en el informe climático](https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_transcript-sustainability-climate-2026-progress-report_2026_en.pdf#page=14) aclara cómo convergen las señales.
+
+La compañía anunció en COP29 que instalaría equipos de detección continua y en tiempo real en todos sus activos Upstream operados para el cierre de 2025. El plan combina sensores IoT, cámaras infrarrojas, caudalímetros y PEMS en fuentes de combustión. Es una arquitectura de medición con señales distintas, por lo que un conteo de dispositivos no equivale a fugas detectadas ni a emisiones evitadas. [El anuncio de despliegue continuo](https://totalenergies.com/newsroom/cop29-totalenergies-deploys-continuous-real-time-methane-emissions-detection/?lang=eng) describe el compromiso técnico y su horizonte.
+
+La presentación climática de 2026 detalla tecnologías de monitorización permanente de metano y emisiones de combustión. Sus cifras de cámaras, pirómetros y PEMS muestran que el programa combina equipos con distintas variables y funciones. Para evaluar el resultado harían falta una definición de episodio, una reparación confirmada y una medida consistente de masa de metano evitada. Una reducción anual puede reflejar sensores nuevos, cambios operativos, menor actividad o mantenimiento convencional. [El informe de progreso climático de 2026](https://totalenergies.com/system/files/documents/totalenergies_sustainability-climate-2026-progress-report-presentation_2026_en.pdf#page=39) documenta la implantación, no el contrafactual de cada activo.
+
+La dirección describió la plataforma industrial como una base para actuar sobre datos más numerosos y oportunos. En la transcripción de resultados de 2025, explicó el plan de multiplicar por diez los puntos de datos de activos y conectarlos en tiempo real mediante AspenTech, junto con la preparación y contextualización de esos datos. La alternativa a ampliar modelos puede ser mejorar primero instrumentación, reglas de alarma y órdenes de trabajo. El umbral para escalar debería ser una reducción reproducible de horas de parada o emisiones verificadas, neta de falsos positivos y coste de intervención. [La transcripción de resultados y objetivos de 2025](https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_2025-results-2026-objectives-transcript_2026_en.pdf#page=10) respalda la dirección tecnológica, no una cifra causal de ahorro.
 
 ## Qué observar hasta 2028
 

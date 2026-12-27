@@ -5,7 +5,7 @@ description: Business scale and the cost of reaching a customer · Content · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -130,6 +130,18 @@ How the value is shared depends on the retailer agreement. An additional unit do
 It is also worth measuring enquiries that fail to find a useful answer. A recommendation for an out-of-stock shade can generate interaction without a purchase. A retailer that does not share data may appear as unknown conversion. The experiment report should distinguish these cases from a verified absence of purchase and show what share of sales remains unobserved. That prevents the channel from being rewarded for selecting only enquiries that are easy to track.
 
 **Scope of the figures.** The 2025 registration document mentions one million Beauty Genius conversations in the United States. The web annual report refers to more than 1.1 million. Both are group figures for a service separate from Maybelline’s try-on in ChatGPT. The cited publications do not provide enough timing detail to reconcile the two counts as a single number. Neither measures retained purchases. The web report associates these innovations with higher conversion and basket value, but that section gives no quantified effect for the Maybelline experience, which had yet to launch in 2025. The web report also states more than 120 million uses of Beauty Tech services across 66 countries and 31 brands. That aggregate has a different scope and should not be added to conversations. [Registration document](https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf#page=126) · [Web annual report](https://www.loreal-finance.com/en/annual-report-2025/beauty-tech-acceleration-with-ai/).
+
+## From a beauty recommendation to a verified purchase
+
+A beauty recommendation should reduce uncertainty without turning a conversation into a clinical promise. L’Oréal describes Beauty Tech as a combination of digital services that diagnose, guide and recommend, backed by science and data. The company reports more than 120 million uses of its Beauty Tech services across 66 countries and 31 brands, but that aggregate does not say how many people received a correct recommendation or bought. [The corporate Beauty Tech overview](https://www.loreal.com/en/beauty-science-and-technology/beauty-tech/) gives the channel’s scale while leaving task-level quality unmeasured.
+
+Beauty Genius makes the journey more specific. L’Oréal Paris says the assistant combines selfie diagnostics, generative conversations, recommendations and augmented-reality try-ons. Its described base includes more than 750 L’Oréal Paris products and a skin atlas with 150,000 dermatologist annotations. The company also reported more than 1.2 million conversations in the United States. These are company-reported reach and design figures, not a clinical trial or evidence that every answer improves skin. [The Beauty Genius product page](https://www.loreal.com/en/articles/science-and-technology/loreal-paris-beauty-genius/) helps separate the catalogue, diagnosis, recommendation and purchase steps.
+
+AI in research changes what is being optimised. In March 2026 L’Oréal said it would integrate NVIDIA ALCHEMI into its Research and Innovation ecosystem to predict how molecules interact and simulate ingredient performance and texture. Scientists can test thousands of variables in a virtual environment before taking candidates into the lab. The alternative is to assess more combinations experimentally. The company describes a route to faster discovery, but has not yet published development time saved or the rate of formulations that pass validation. [L’Oréal and NVIDIA’s predictive science collaboration](https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/press-releases/group/2026/nvidia-to-accelerate-beauty-discovery--powered-by-predictive-ai-science/prloreal-and-nvidia-to-accelerate-beauty-discovery.pdf?rev=3c97b3c14f734190b36b6d56e46fb2d9#page=1)
+
+The VivaTech 2026 release adds a structured knowledge layer. L’Oréal says its Beauty Knowledge Graph brings together 116 years of expertise and supports Beauty Genius, care agents and recommendation services. The same release says CreAItech includes a CO₂ estimator so teams can consider the energy associated with content generation. That matters because a faster asset can shift cost into review, repeated generation or computing infrastructure. [The Beauty Odyssey presentation at VivaTech](https://www.loreal.com/en/press-release/research-and-innovation/l-oreal-unveils-the-future-of-beauty-at-its-vivatech-2026-beauty-odyssey) describes those components from the company’s perspective, not as an independent accuracy evaluation.
+
+The practical decision is where to place assistance. For a routine enquiry, the system can suggest products that fit the stated goal and explain why. For signals that require professional diagnosis, it should recognise its limits and direct the person to a qualified human. The simpler alternative is a search filtered by need, price and ingredients. A test should compare equivalent enquiries and measure time to an accepted option, rejected suggestions, returns and escalation to human care. Conversation counts alone are insufficient, since a longer conversation may also mean the person did not find a useful answer.
 
 ## What would need to change to support the thesis
 

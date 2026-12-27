@@ -5,7 +5,7 @@ description: The cost of keeping an asset available · Predictive maintenance ·
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -136,6 +136,20 @@ The chart is hypothetical and compares hours from a valid alert to a confirmed r
 A real test needs total alerts, inspections, confirmations, false alarms, work orders, repairs and post-repair readings, with period and asset scope. Estimating avoided methane requires comparable flow and counterfactual duration estimates, not just a repair count. Cost should include sensors, connectivity, inspection, intervention and downtime hours. Without an event denominator, a detection rate cannot be calculated either.
 
 An audit would change the conclusion if it showed shorter repair time against comparable inspections and lower estimated emissions after excluding unquantifiable cases. If alerts rise without confirmation or repairs wait for parts, the model may add workload without improving the environmental result. Operators need to retain who validated the alert, who authorized the work order and which reading closed the event.
+
+## When an industrial alert reaches the team able to act
+
+A methane signal does not become an emissions reduction when it crosses a threshold. Detection technology needs to be tested under conditions close to a real facility to establish whether it identifies an event and whether an operator can act safely. TotalEnergies uses TADI, an experimental platform in Lacq, to assess sensors and detection methods before wider deployment. Testing reduces technical uncertainty, but does not by itself prove how every tool performs at every site. [TADI’s methane detection validation platform](https://totalenergies.com/news/news/methane-emissions-detection-tadi) connects laboratory work with operations.
+
+The STORM workflow solves a different problem from data capture alone. At Tempa Rossa, TotalEnergies says the platform aggregates IoT sensor, video and weather signals in real time. A person in the control room first assesses the alert. An OGI infrared camera then helps verify it before field teams locate the source and correct it. The sequence distinguishes an automated anomaly from a confirmed leak and avoids dispatching staff based on an unvalidated signal. [The STORM case at Tempa Rossa](https://totalenergies.com/news/news/energy-horizon-season-1-episode-5-closing-gap) describes those steps.
+
+The infrastructure also combines field data with remote observation. The 2026 report describes STORM as integrating IoT sensors, infrared cameras, acoustic data and weather with drone or satellite imagery. That variety helps locate an event and guide a response, but remote detection still requires inspection and confirmation of its source. The source describes the architecture and rollout initiated in 2025, not the number of additional leaks attributable to each modality. [The STORM description in the climate report](https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_transcript-sustainability-climate-2026-progress-report_2026_en.pdf#page=14) explains how the signals converge.
+
+At COP29, the company announced that it would install continuous, real-time detection equipment across all operated Upstream assets by the end of 2025. The plan combines IoT sensors, infrared cameras, flow meters and PEMS at combustion sources. It is a measurement architecture with different signals, so a device count does not equal leaks detected or emissions avoided. Evaluating outcomes requires a defined event, confirmed repair and a consistent measure of methane mass avoided. [The continuous deployment announcement](https://totalenergies.com/newsroom/cop29-totalenergies-deploys-continuous-real-time-methane-emissions-detection/?lang=eng) sets out the technical commitment and timeline.
+
+The 2026 climate progress presentation details permanent methane monitoring and technologies for combustion emissions. Its figures for cameras, pyrometers and PEMS show a programme combining equipment with different variables and purposes. Measuring outcomes would require a definition of an event, a verified repair and a consistent measure of methane mass avoided. An annual reduction may reflect new sensors, operational changes, lower activity or routine maintenance. [The 2026 Climate and Sustainability Progress Report presentation](https://totalenergies.com/system/files/documents/totalenergies_sustainability-climate-2026-progress-report-presentation_2026_en.pdf#page=39) documents deployment, not the counterfactual for each asset.
+
+Management described the industrial platform as a basis for acting on more timely and numerous data points. In the 2025 results transcript, it explained a plan to multiply asset data points tenfold and connect them in real time through AspenTech, alongside preparing and contextualising those data. The alternative to expanding models may be to improve instrumentation, alarm rules and work orders first. The threshold for scaling should be a reproducible decline in downtime hours or verified emissions, net of false positives and intervention cost. [The 2025 results and objectives transcript](https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_2025-results-2026-objectives-transcript_2026_en.pdf#page=10) supports the technology direction, not a causal saving figure.
 
 ## What to watch through 2028
 
