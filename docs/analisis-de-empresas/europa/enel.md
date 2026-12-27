@@ -4,7 +4,7 @@ seo_title: Enel y la IA · Cuánto vale recuperar una hora de viento
 description: Cómo evaluar el asistente de Enel Green Power en España a partir del viento disponible, los límites de red y la energía que llega al contador.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -163,6 +163,14 @@ Para evaluar el asistente, compararía incidencias elegibles con casos históric
 El error también tiene coste operativo. Reiniciar antes de descartar una avería puede dañar equipo o comprometer seguridad. Esperar demasiado puede perder una ventana de generación. La confirmación humana conserva valor cuando la recomendación identifica evidencia verificable y deja registro de la razón para actuar o no actuar. El sistema debe facilitar una decisión revisable, no borrar el criterio del operador.
 
 Si la energía recuperada no aparece en el contador o no se liquida, no debe presentarse como valor capturado. Si los MWh medidos coinciden con la orden y aumentan frente a una referencia comparable sin elevar incidentes, la tesis operativa gana apoyo. El informe de 2023 solo acredita la descripción del asistente. Esta cuenta hipotética precisa la evidencia que falta para conectar una intervención con energía e ingreso.
+
+## Qué producción se recupera al adelantar una reparación
+
+Enel describe la IA como apoyo a decisiones operativas en generación renovable. Su presentación para inversores incluye soporte con IA a operadores de salas de control eólico y solar, además de previsiones meteorológicas para optimizar la producción ([ESG Focus for Investors](https://www.enel.com/content/dam/enel-com/documenti/investitori/ESG-Focus-for-investors-2026.pdf#page=54)). El mecanismo no es simplemente un algoritmo que pronostica. El valor depende de unir datos de sensores, interpretación del operador y acceso a técnicos y repuestos cuando la alerta llega.
+
+En la hoja de ruta 2026–2028, Enel dice que acelerará el uso de herramientas de IA para productividad y digitalizará actividades centrales, mientras más del 75% de nueva capacidad prevista se compondrá de viento y tecnologías gestionables como baterías ([plan estratégico 2026–2028](https://www.enel.com/media/explore/search-press-releases/press/2026/02/enel-2026-2028-strategic-plan)). Esto hace relevante el control de disponibilidad, aunque la capacidad futura no prueba que una aplicación concreta de IA aumente MWh entregados. Sus estados financieros de Enel SpA señalan que el análisis predictivo puede optimizar flujos energéticos y apoyar decisiones, y que el grupo refina instrumentos para vigilar riesgos de sistemas de IA ([estados financieros 2025](https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2025/annuali/en/enel-spa-financial-statements_2025.pdf#page=40)).
+
+Frente al mantenimiento reactivo, una alerta temprana permite elegir ventana y equipo antes de perder producción. Frente a un programa fijo, puede evitar trabajos innecesarios, pero una predicción imprecisa puede generar visitas inútiles o pasar por alto degradación real. Para medir el caso, Enel tendría que mostrar fallos detectados con antelación, disponibilidad de turbinas, intervenciones que evitaron paradas y MWh preservados, junto con falsos positivos. Las fuentes describen capacidad y gobierno, no resultados causalmente atribuidos a un modelo o parque específico.
 
 ## El desplazamiento que compensa
 

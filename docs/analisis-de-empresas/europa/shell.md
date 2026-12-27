@@ -4,7 +4,7 @@ seo_title: "Shell · Qué decisión puede adelantar una alerta"
 description: "Cómo usa Shell los datos de equipos para anticipar intervenciones de mantenimiento y los datos sísmicos para interpretar el subsuelo."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: shell-video.mp4
@@ -159,6 +159,14 @@ La prueba del subsuelo requiere controlar la complejidad y el estado de los dato
 Para comparar el trabajo de interpretación, es importante definir qué significa aceptar un proyecto. Dos equipos pueden cerrar la misma tarea con niveles de revisión diferentes. Si uno entrega antes porque deja pendientes preguntas que otro resuelve durante el análisis, las horas iniciales no representan un resultado equivalente. Una revisión independiente del alcance y de las incertidumbres documentadas puede ayudar a identificar esas diferencias. Los proyectos que requieran una segunda revisión deben permanecer en el conjunto evaluado.
 
 También conviene separar el coste de migración del coste de operar una función asistida. Una migración puede beneficiar a varios equipos durante años. Para valorar el programa completo se distribuye su coste sobre un horizonte coherente con la vida prevista de la plataforma. Para decidir si activar una función adicional sobre una base ya disponible interesan los costes que esa decisión cambia. Ambas cuentas pueden presentarse juntas si se explica qué inversión incluye cada una.
+
+## Las paradas que dejaron una pista química en Perdido
+
+Shell describe un caso de mantenimiento con una unidad clara. En la plataforma Perdido, un equipo combinó datos de bombas como temperatura, presión y firmas químicas para investigar interrupciones repetidas. La empresa informa que halló una firma química previa en 70% de las disrupciones de bomba estudiadas ([caso de IA en Perdido](https://www.shell.com/what-we-do/digitalisation/artificial-intelligence.html)). El dato no afirma que todas las fallas se puedan predecir ni que el sistema las evite. El mecanismo fue iterativo. Los analistas ajustaron el código con un operador que conocía el comportamiento del equipo.
+
+En Pearl GTL, Shell dice que la visión artificial detecta conductas inseguras y condiciones de riesgo casi en tiempo real y que IA ofrece señales sobre el estado de equipos críticos, reduciendo inspecciones manuales ([seguridad en Pearl](https://www.shell.com/news-and-insights/our-stories/putting-safety-first.html)). Su informe integrado de 2025 describe una maduración sistemática de tecnología para reducir riesgo técnico y comercial antes de escalar ([informe integrado, página 72](https://www.shell.com/investors/results-and-reporting/annual-report/_jcr_content/root/main/section/promo.multi.stream/1779352356739/36306d968747b6079d3f800b2b1552a033856b5d/shell-integrated-annual-and-sustainability-report.pdf#page=72)). La estrategia digital también subraya datos comunes y despliegue global para evitar que cada piloto quede aislado ([tecnologías catalíticas y digitales](https://www.shell.com/business-customers/catalysts-technologies/whats-next.html)).
+
+La alternativa a incorporar conocimiento de operadores es entrenar el modelo solo con históricos y alertas automáticas. Eso puede repetirse en muchos activos, pero los datos no siempre distinguen una variación normal de una condición peligrosa. Shell indica que su trabajo de IA y digitalización abarca investigación, operaciones y seguridad, y reporta inversión de 1.170 millones de dólares en I+D durante 2025 ([tecnología e innovación](https://www.shell.com/what-we-do/technology-and-innovation.html)). También reconoce que la dependencia digital aumenta riesgos de interrupción, privacidad y ciberseguridad ([informe anual y sostenibilidad 2026](https://www.shell.com/investors/results-and-reporting/annual-report/_jcr_content/root/main/section/promo.multi.stream/1779352356739/36306d968747b6079d3f800b2b1552a033856b5d/shell-integrated-annual-and-sustainability-report.pdf#page=72)). La conversación pública de Shell también sitúa la IA dentro de un debate sobre demanda energética y resiliencia ([podcast corporativo](https://www.shell.com/news-and-insights/the-energy-podcast.html?linkId=886410718&postid=18982279947)). La publicación no ofrece precisión completa, falsos positivos ni averías evitadas. El 70% es una señal detectada en un problema concreto, no una tasa universal de mantenimiento predictivo.
 
 ## Qué observar hasta 2028
 

@@ -4,7 +4,7 @@ seo_title: Equinor · Who gets the $130 million?
 description: Equinor uses AI in maintenance, well planning and seismic interpretation. Johan Sverdrup illustrates the gap between partner savings and the operator’s share.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -69,6 +69,11 @@ An error of one hundred barrels a day means different things when reserving capa
 ## The value of an early warning
 
 Equinor reported monitoring more than 700 rotating machines with 24,000 sensors across its facilities. It attributed $120 million in value since 2020 to predictive maintenance. The period matters. Dividing that cumulative $120 million by the $130 million for a single year would give a supposed annual share for maintenance that the source never reports. [Equinor on the reach and value of equipment monitoring](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million).
+
+<figure>
+  <img src="/assets/images/equinor/contexto.jpg" width="1280" height="1024" loading="lazy" decoding="async" alt="Johan Sverdrup P2 platform, identified with Equinor, seen at Haugesund">
+  <figcaption>The Johan Sverdrup P2 platform in Haugesund, Norway, in 2021. Offshore, a wear alert can change which spares go on the next supply run. Its value depends on whether it arrives before the cargo list closes.<br><small><a href="https://commons.wikimedia.org/wiki/File:Johan_Sverdrup_P2_16-2_Equinor_-_Haugesund,_Norway_2021-08-06.jpg">Ryan Hodnett</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 Hege Skryseth, executive vice president for Technology, Digital and Innovation at the time of the announcement, explained that the industrial work relies mainly on machine learning applied to operating data. For a machine, the interesting part of a warning is the time it leaves to act. A model might identify the same anomaly two days before a scheduled shutdown or two minutes before the machine stops working. A detection log could count both as successes. The maintenance crew would have very different options. [Equinor’s description of the technology](https://www.equinor.com/news/20260107-artificial-intelligence-saved-equinor-usd-130-million).
 
@@ -145,6 +150,14 @@ Suppose a partnership was ready to commit &#36;40 million to drilling and decide
 To see why that matters, suppose the present value of revenue less costs after discovery was &#36;200 million on success and zero on failure. A 20% chance of success would just cover the &#36;40 million drilling cost. Once the partnership has paid for the study, the &#36;3 million has gone under either alternative. It matters when deciding whether to buy the study in advance and drops out of the comparison between drilling and walking away once the report arrives.
 
 Rejected prospects pose a particular problem. Wells that get drilled eventually yield physical evidence. Many rejected ones never will. I would separately review blocks that came up for reconsideration, neighbouring areas that provided new information and projects deferred in a general capital cut. A higher success rate among selected wells can coexist with a smaller portfolio that missed valuable opportunities.
+
+## Tracing savings from the sensor to the year-end accounts
+
+Equinor developed Omnia.Prevent to monitor rotating machinery with IoT data and machine learning. In 2022 the tool helped detect more than 200 failures in heavy rotating equipment, while engineers interpret alerts and decide whether to investigate ([Machine learning against the machine](https://www.equinor.com/energy/machine-learning)). The case acknowledges that incidents that do not occur are difficult to measure. The business choice is to prioritize industrial applications rather than focus only on generative assistants. The mechanism has a concrete path. Sensors or historical data feed condition models, signals guide maintenance work, and teams may prevent a shutdown or reduce exposure.
+
+The annual report describes uses in operations and maintenance, logistics and planning. It also says AI can interpret seismic data in hours instead of months and that two million square kilometers were interpreted with an AI tool in 2025 ([2025 annual report](https://cdn.equinor.com/files/h61q9gi9/global/9b3eac2a01f1ce70efa5c751106472c1a59a0ee3.pdf?2025-annual-report-equinor.pdf=#page=80)). The digital-twin page says Echo provides digital models for 53 facilities and makes equipment information available to workers ([Echo digital twins](https://www.equinor.com/energy/digital-twin)). These tools complement operator expertise rather than prove full autonomy.
+
+The alternative is periodic inspection and fixed rules. Those are easier to audit but may miss a change between visits or trigger preventive work when no anomaly exists. Equinor organizes Technology, Digital and Innovation as a business-impact function ([business areas](https://www.equinor.com/about-us/our-business-areas)) and features experts in AI, wells and maintenance in its technical talks ([TechTALKS](https://www.equinor.com/about-us/ons-equinor-techtalks)). Still, the USD 130 million aggregate does not reveal what came from production, maintenance, energy or partners, or what would have been lost without each intervention. Supporting the figure requires linking model, alert, human decision, avoided shutdown and the accounting method used for attribution.
 
 ## When the unit is square kilometres
 

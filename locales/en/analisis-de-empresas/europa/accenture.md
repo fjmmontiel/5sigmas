@@ -4,7 +4,7 @@ seo_title: Accenture and AI · How much time does a faster bid save?
 description: What Accenture’s reported 50% productivity gain on first drafts means and how to check whether the time saving survives technical and legal review.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -100,6 +100,11 @@ Friday’s meeting introduces a second clock. Even if total effort falls to sixt
 
 In its [sales transformation case](https://www.accenture.com/en/case-studies/about/sales-transformation), Accenture attributes a 50% productivity improvement to generative AI for first drafts of RFP responses and also says proposals are generated in half the time. The page does not clarify whether those statements measure different tasks and clocks. It reports no acceptance, corrections or quality. The operating question is how long an answer takes to approve, not how quickly text appears.
 
+<figure>
+  <img src="/assets/images/accenture/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Paper contract and pen beside the signature lines">
+  <figcaption>A contract ready for signature. To value the time Accenture saves in preparing a bid, compare the first draft with the version the client receives. A change in scope can send the proposal back to the team that priced it.<br><small><a href="https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg">Blogtrepreneur</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/europa/accenture/umbral-operativo.html", anim_shell="on") }}
 
 An RFP brings together requirements, commercial constraints and promises that must later be deliverable. A system can find approved material and propose a draft, but sales and subject-matter teams still own validation of figures, obligations and exceptions. If an answer copies a condition from another client, initial savings can turn into legal review, a late correction or an unworkable offer. Generation time should therefore end at an approved draft, and rejected answers must remain in the denominator.
@@ -137,6 +142,14 @@ Now assume that delivering each project beyond available capacity requires anoth
 Delaying the start deserves a separate calculation. I would ask how long the client can wait and which milestones must stay put. If internal staff start the following month, some contribution may be recovered at the expense of later cash receipts. If the buyer shortens transition to keep the final delivery date, two teams may need to work side by side for weeks. The signing date cannot distinguish those paths.
 
 To complete the test I would link the bid, contract and first time record. I would compare the staffing and rates estimated on Tuesday with those committed on Friday and those that actually reached the project. An isolated discrepancy could reflect illness or a client request. A series of bids consistently underestimating external help would point to a sales assumption worth revisiting before increasing bid volume.
+
+## What still needs to happen after the first draft
+
+Accenture’s sales case combines process redesign, agents and measurement of the proposal workflow. In an internal digital-core case, Accenture describes an architecture with 95% of systems in the cloud and data integrated from SAP, Workday and Salesforce. The company says Copilot users report saving up to three hours a day and that productivity in sales drafts increased 35% ([Accenture digital core](https://www.accenture.com/en/case-studies/about/transforming-it)). That result concerns an internal workflow enabled by connected data and does not show that AI decides which proposal should be submitted. A speed measure still needs to distinguish an accepted draft, a correct answer and an actual commercial outcome.
+
+The broader mechanism connects internal sources, account context and generative tools to produce drafts and analysis faster. Accenture also says its marketing agents could reduce manual campaign steps from 135 to 85, an expected 25% to 35% reduction, after it found that separate apps did not cover the full workflow ([marketing reinvention](https://www.accenture.com/en/case-studies/technology/ai-refinery-smarter-faster-marketing)). Its investment in AlphaSense explores bringing market intelligence into agentic workflows that use internal and external information ([AlphaSense partnership](https://newsroom.accenture.com/news/2026/accenture-and-alphasense-announce-strategic-investment-and-partnership-to-bring-agentic-workflows-for-market-intelligence-to-enterprises)).
+
+The alternative would be automating document drafting alone. That saves writing time but can move the workload to checking figures, permissions and claims. Accenture is expanding an AI Factory with orchestration, governance and security for agents connected to enterprise systems ([AI Foundation and AI Factory](https://newsroom.accenture.com/blogs/2026/accenture-expands-enterprise-agentic-ai-capabilities-with-ai-foundation-and-ai-factory)). Its personalized-agent case uses Maya at reception and a hotel concierge for common queries, showing why lower cost should be weighed against customer experience ([AI personalities](https://www.accenture.com/en/case-studies/technology/ai-personalities-spark-real-connection)). A Mondelēz order-to-cash project connects service, finance and supply chain, but still describes its outcomes as expected ([order-to-cash project](https://newsroom.accenture.com/news/2026/mondelez-international-and-accenture-transform-order-to-cash-with-ai)). Accenture’s FY26 annual report says it had nearly 110,000 AI and data professionals, a delivery capacity measure rather than proof of client returns ([FY26 annual report](https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/home/accenture-annual-report-2026.pdf#page=5)).
 
 ## The test at project handover
 

@@ -4,7 +4,7 @@ seo_title: AXA · The email that takes longer to check than to write
 description: AXA is bringing AI into Outlook, Word and Teams. A travel policy shows how much time a draft can save once the reviewer checks which terms applied.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -98,6 +98,11 @@ I would also be wary of counting unedited text as sufficient evidence of quality
 
 To test the case, I would separate three documents and their respective dates. The family quote lists three people. The issued policy names two. A later endorsement adds the daughter from the 15th. The customer is asking about a trip that starts on the 12th. Even a perfectly accurate reference to the endorsement can lead to the wrong conclusion about the date of departure.
 
+<figure>
+  <img src="/assets/images/axa/contexto.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Mingtai Insurance policy envelope with a Taoyuan postmark and an empty address window">
+  <figcaption>The postmark on this Mingtai Insurance envelope dates the mailing. Establishing when cover begins for an individual requires the effective dates in the policy and any amendments. The same distinction applies to the date of an email and the terms in its attachment in the AXA example.<br><small><a href="https://commons.wikimedia.org/wiki/File:Insurance_policy_envelope_of_Mingtai_Insurance_from_Taoyuan_Post_Office_20220208.jpg">Solomon203</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/europa/axa/fechas.html", anim_shell="on") }}
 
 I would ask the assistant to show the name on the document, the effective date and the source of each detail. If the date of departure is missing, asking the customer to supply it adds a step to the exchange and may prevent an unsupported confirmation. This example uses fictional documents to check which text applied at a particular point in time. A real answer depends on all the relevant terms.
@@ -133,6 +138,14 @@ A credible test would select a narrow task and use the same checklist in both gr
 Quality needs a separate measure. Count factual errors, omitted policy conditions, unsupported claims and returns for correction per reviewed summary. An error that changes a coverage decision costs more than awkward wording. Report the share of tasks completed without correction and error severity, using every assigned task as the denominator, including abandoned drafts.
 
 The pilot should include licensing, integration, training and security review. Access is not use, so the comparison should not focus only on enthusiastic employees. If reviewed time falls without more serious errors, there is evidence of net value for that task. If review consumes the gross saving, the productivity case weakens. The release confirms the plan, not those results.
+
+## What two agents reading different policies have in common
+
+AXA’s decision to roll out Microsoft 365 Copilot at scale makes more sense when viewed alongside its next architectural step. In September 2026 the insurer announced a Global AI Hub whose first version was already being used by five entities. The design shares infrastructure, controls and reusable tools so each business unit does not rebuild the common layer independently. AXA says the hub includes governance, security, compliance, FinOps, SafetyOps and human oversight, while local entities are developing use cases for motor claims, customer emails and enterprise knowledge ([Global AI Hub announcement](https://www.axa.com/en/press/press-releases/axa-and-publicis-sapient-collaborate-to-deploy-global-ai-hub-at-scale)). The platform is vendor agnostic and lets teams select capabilities and models for each use ([Growing Forward plan](https://www.axa.com/news/growing-forward-news)).
+
+The alternative would be for each country to buy or build separate autonomous assistants. That could speed a local pilot, but it multiplies integrations, controls and maintenance when the same pattern appears in several entities. The shared platform is meant to amortize that work without forcing one commercial workflow on every market. AXA describes SmartInAXA as a tool that gives French sales teams reasoned answers in seconds, while saying use cases, data and models must be validated throughout the lifecycle ([interview on responsible AI](https://www.axa.com/en/news/leaders-voice-ai-turning-uncertainty-into-responsible-opportunity)). Employee adoption helps explain the decision, with 48% already regularly using AI tools according to AXA’s people page ([employee development data](https://www.axa.com/about-us/personalized-development)).
+
+The five-entity figure measures platform deployment, not successful claims automation or proven savings. AXA does not publish correct-resolution rates, avoided errors, cost per file or how many critical decisions remain with people. The verifiable mechanism today is shared standardization and governance. Operational results still depend on each use case, document quality and the human review retained by staff.
 
 ## The cost of a second reading
 

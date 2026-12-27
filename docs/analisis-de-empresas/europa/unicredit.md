@@ -4,7 +4,7 @@ seo_title: UniCredit · Preparar una compraventa y automatizar parte del trámit
 description: DealSync · Encontrar contrapartes para empresas medianas · Cheques · Reducir el trabajo de un proceso repetitivo
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: unicredit-video.mp4
@@ -152,6 +152,14 @@ La cifra diaria permite explorar escenarios de capacidad sin convertirlos en aho
 Con esos supuestos, el umbral de equilibrio está en un 12 % de excepciones. Cada minuto por entrada representa 5.000 euros de trabajo en el lote. Para cubrir los 2.000 euros adicionales hacen falta 0,4 minutos de ahorro medio, por lo que las excepciones pueden consumir como máximo otros 0,6 minutos por entrada. Si cada una exige cinco minutos, el límite es el 12 %. El umbral cambiaría con el coste horario, la duración de las excepciones o el coste del sistema.
 
 El ahorro de trabajo y la reducción de gasto requieren comprobaciones diferentes. Una hora liberada puede permitir absorber un pico sin horas extraordinarias, acortar una cola o dedicar personal a controles pendientes. Para reflejarla como reducción de gasto tendría que observarse un cambio en el coste efectivamente soportado. Para valorar capacidad adicional habría que comprobar cuántos casos más se resolvieron correctamente con los mismos recursos. Esa distinción resulta especialmente útil cuando la demanda diaria varía.
+
+## ¿Dónde se ahorra el 37 % del tiempo?
+
+UniCredit presenta una apuesta concreta por llevar la IA a procesos bancarios y no dejarla en una capa de chat. En su informe del primer trimestre de 2026 la entidad describe una sola plataforma de IA y una reducción del 37% en tiempo de entrega. También identifica KYC, vigilancia de transacciones y crédito corporativo como procesos que acelera ([presentación 1T26](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/group-results/2026/1q26/1Q26_Results.pdf#page=6)). Es una elección de infraestructura común para facilitar ciclos de desarrollo más cortos, con el riesgo de que la cifra agregada no refleje el tiempo de cada flujo ni su precisión.
+
+La empresa ha combinado esa base con una colaboración de diez años con Google Cloud para modernizar aplicaciones en sus trece mercados y trabajar sobre nube, datos e IA ([acuerdo con Google Cloud](https://www.unicreditgroup.eu/en/press-media/press-releases/2025/may/unicredit-partners-with-google-cloud-to-accelerate-digital-trans.html)). En julio de 2026 también anunció con Accenture e IBM una nueva plataforma tecnológica que pretende dar control sobre su evolución y escalar capacidades de IA ([colaboración con IBM y Accenture](https://www.unicreditgroup.eu/en/press-media/press-releases/2026/july/unicredit--accenture-and-ibm-collaborate-to-build-europe-s-next-.html)). Su perfil institucional menciona plataforma unificada, equipos globales de datos y soluciones de bajo código con supervisión humana ([perfil corporativo](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/banking-group/at-a-glance/UniCreditGroupCompanyProfile.pdf?ucid=LEC-EXL-LINK-AT0002#page=12)).
+
+El cambio también implica una decisión de propiedad. UniCredit dice que busca controlar internamente tecnología y procesos centrales para elevar calidad de servicio y reducir incidentes de seguridad ([estrategia Digital & Data](https://www.unicreditgroup.eu/en/strategy/business/digital-and-data.html)). En paralelo, lanzó Prime en nueve países de Europa central y oriental combinando aplicación y asesoría humana ([modelo Prime](https://www.unicreditgroup.eu/en/press-media/news/2026/may/unicredit-launches-a-new-service-model-for-affluent-clients-acro.html)). El 37% no prueba que una solicitud de crédito se resuelva mejor ni que bajen las pérdidas. La alternativa de automatizar cada mercado por separado daría más autonomía, pero aumentaría divergencias de controles. Para evaluar el caso harían falta tiempos por proceso, falsos positivos de monitoreo y resultados revisados por personas.
 
 ## Qué medir antes de ampliar el servicio
 

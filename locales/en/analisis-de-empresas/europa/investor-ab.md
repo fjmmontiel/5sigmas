@@ -5,7 +5,7 @@ description: Portfolio value and the size of the parent company · Parent · Set
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -131,6 +131,14 @@ Full cost includes staff, supervision, infrastructure, integration and maintenan
 The effect on Investor’s holding requires another step. An improvement in Piab’s margin can become cash flow after taxes, investment and working capital requirements. Company value depends on how long those flows are expected to persist and on risk. Reaching equity value requires considering debt and other relevant obligations. The economic stake determines what portion belongs to Investor. A hypothetical SEK 6,000 improvement in one campaign cannot establish a change in the parent’s adjusted net asset value. Scale, recurrence and a valuation consistent with the published method would be needed.
 
 For listed companies, market prices can incorporate expectations about many factors. In Patricia Industries, estimates can change with earnings, multiples and currencies, as the third-quarter update illustrates. A higher multiple can raise estimated value without an equivalent operating improvement. A currency movement can change the figure expressed in kronor. An AI evaluation should separate these movements from incremental cash flows attributable to the initiative. NAV helps track the group’s asset position and requires reconciliation before it can be connected to a specific project.
+
+## Who decides which projects travel between portfolio companies?
+
+Investor AB frames AI as a portfolio-management priority, not as one central application to impose on every company. Patricia Industries’ 2026 update lists ten digital and AI cases across portfolio companies, including clinical decision support using data, a Sarnova voice agent and AI-supported quotations at Piab ([Digital & AI use cases](https://www.investorab.com/sites/investorab/files/2026-11/patricia-industries--cmu-2026.pdf#page=15)). The economic mechanism differs by workflow. At Piab, shortening a request-for-quotation cycle could release commercial staff time. At Sarnova, an interaction agent could handle inbound or outbound contacts. The slide presents these as cases with potential, not as proven outcomes. Investor’s company portfolio places Piab among the industrial businesses developed under Patricia Industries ([company portfolio](https://www.investorab.com/our-companies)). The Piab acquisition announcement described long-term ownership and organic and inorganic growth, clarifying why Investor can keep the initiative inside the company rather than centralize it at the holding level ([Piab acquisition completion](https://www.investorab.com/press/acquisition-piab-completed-1587260)).
+
+The ownership structure explains the choice. Patricia Industries invests in and develops wholly owned companies with long-term growth potential ([Patricia Industries portfolio](https://www.investorab.com/our-companies?area=patricia-industries)), while Investor describes its listed holdings as significant minority stakes supported by board engagement and long-term value creation ([business areas](https://www.investorab.com/about-investor/business-areas)). Its capital-markets update brought Investor leadership and subsidiary CEOs together to discuss strategy and priorities ([Capital Markets Update agenda](https://www.investorab.com/press/investor-capital-markets-update-2026-2479405)). This lets companies test solutions close to their customers and retain local accountability, though it makes returns across different sectors difficult to compare.
+
+The interim report gives operating context, reporting 7% organic sales growth at Patricia Industries’ major subsidiaries in the second quarter and 16% growth in adjusted EBITA ([January–June 2026 interim report](https://www.investorab.com/sites/investorab/files/pr/202607169373-1.pdf#page=12)). Those financial measures do not isolate AI’s contribution. A common centralized vendor could speed repeated deployments but overlook differences among healthcare, distribution and machinery. Investor has not published a comparable baseline for cost, accuracy or hours saved across the ten cases. The observable decision is to build a portfolio of initiatives inside each company’s operating model. The limitation is that described potential is not the same as attributable net impact.
 
 ## What to watch through 2028
 

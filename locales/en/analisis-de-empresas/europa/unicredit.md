@@ -5,7 +5,7 @@ description: DealSync · Finding counterparties for mid-sized businesses · Cheq
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -135,6 +135,14 @@ The daily figure allows capacity scenarios to be explored. With 250 operating da
 Under these assumptions, the break-even point is a 12% exception rate. Each minute per entry represents €5,000 of labour for the batch. Covering the additional €2,000 requires a saving of 0.4 minutes on average, leaving at most 0.6 minutes per entry for exceptions. At five minutes each, that gives a 12% limit. The threshold would change with hourly cost, exception duration or system cost.
 
 Saving work and reducing expenditure require different checks. An hour freed up might absorb a peak without overtime, shorten a queue or allow staff to work on outstanding controls. Reporting a reduction in expenditure would require a change in the cost actually incurred. Valuing extra capacity would require checking how many additional cases were resolved correctly with the same resources. The distinction is especially useful when daily demand varies.
+
+## Where does the 37% time saving occur?
+
+UniCredit is making a concrete move to put AI into banking processes instead of leaving it as a chat layer. Its first-quarter 2026 presentation describes one AI platform and a 37% reduction in delivery time. It names KYC, transaction monitoring and corporate lending as processes being accelerated ([1Q26 presentation](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/group-results/2026/1q26/1Q26_Results.pdf#page=6)). This is a shared infrastructure choice intended to shorten development cycles, though an aggregate figure may not reflect the time or accuracy of any specific workflow.
+
+The bank paired that foundation with a ten-year Google Cloud collaboration to modernize applications across its 13 markets and work on cloud, data and AI ([Google Cloud agreement](https://www.unicreditgroup.eu/en/press-media/press-releases/2025/may/unicredit-partners-with-google-cloud-to-accelerate-digital-trans.html)). In July 2026 it also announced a new technology platform with Accenture and IBM, intended to give the bank control over its evolution and scale AI capabilities ([IBM and Accenture collaboration](https://www.unicreditgroup.eu/en/press-media/press-releases/2026/july/unicredit--accenture-and-ibm-collaborate-to-build-europe-s-next-.html)). Its corporate profile describes a unified platform, global data teams and low-code solutions with human oversight ([company profile](https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/banking-group/at-a-glance/UniCreditGroupCompanyProfile.pdf?ucid=LEC-EXL-LINK-AT0002#page=12)).
+
+The choice also concerns ownership. UniCredit says it wants to bring core technology and processes in-house to improve service quality and reduce security incidents ([Digital & Data strategy](https://www.unicreditgroup.eu/en/strategy/business/digital-and-data.html)). In parallel it launched Prime in nine Central and Eastern European countries, combining an app with human advice ([Prime service model](https://www.unicreditgroup.eu/en/press-media/news/2026/may/unicredit-launches-a-new-service-model-for-affluent-clients-acro.html)). The 37% figure does not show that a credit request is decided better or that losses fall. Automating each market separately would offer more local freedom but risk diverging controls. A stronger case would require process-level timing, monitoring false positives and outcomes reviewed by people.
 
 ## What to measure before expanding the service
 

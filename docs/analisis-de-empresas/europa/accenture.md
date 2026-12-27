@@ -4,7 +4,7 @@ seo_title: Accenture y la IA · Cuánto tiempo ahorra preparar una oferta
 description: Qué significa el 50 % más de productividad que comunica Accenture al redactar borradores y cómo comprobar si el ahorro llega a la firma del contrato.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -117,6 +117,11 @@ El viernes del ejemplo añade otro reloj. Aunque el esfuerzo total baje a diecis
 
 En su caso de [transformación comercial](https://www.accenture.com/en/case-studies/about/sales-transformation), Accenture atribuye a la IA generativa una mejora de productividad del 50 % al preparar el primer borrador de respuestas RFP y también dice que las propuestas se generan en la mitad del tiempo. La página no aclara si ambas frases miden tareas y tiempos distintos. Tampoco publica aceptación, correcciones o calidad. La pregunta operativa es cuánto tarda una respuesta que el equipo puede aprobar, no cuánto tarda en aparecer texto.
 
+<figure>
+  <img src="/assets/images/accenture/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Contrato en papel y bolígrafo junto a los espacios para firmar">
+  <figcaption>Un contrato listo para firmar. Para valorar el tiempo que ahorra Accenture al preparar una oferta, interesa comparar la primera versión con la que finalmente recibe el cliente. Un cambio en el alcance puede devolver el expediente al equipo que calculó el precio.<br><small><a href="https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg">Blogtrepreneur</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/europa/accenture/umbral-operativo.html", anim_shell="on") }}
 
 Una RFP reúne requisitos, restricciones comerciales y promesas que después deben poder cumplirse. El sistema puede buscar material autorizado y proponer un borrador, pero el equipo comercial y los especialistas siguen siendo responsables de validar cifras, obligaciones y excepciones. Si una respuesta copia una condición de otro cliente, el ahorro inicial puede convertirse en una revisión legal, una corrección tardía o una oferta inviable. El tiempo de generación debe terminar en un borrador aprobado, y las respuestas rechazadas deben quedar en el denominador.
@@ -154,6 +159,14 @@ Supongamos ahora que cubrir cada proyecto fuera de la capacidad disponible exige
 La alternativa de aplazar el arranque merece una cuenta propia. Preguntaría al cliente cuánto puede esperar y qué hitos deben mantenerse. Si el equipo inicia el trabajo el mes siguiente con personal propio, parte del margen puede recuperarse a costa de retrasar cobros. Si el comprador acorta el periodo de transición para conservar la entrega final, quizá sean necesarias semanas de trabajo simultáneo de dos equipos. La fecha de firma no distingue esos recorridos.
 
 Para cerrar la prueba enlazaría propuesta, contrato y primer parte de trabajo. Tomaría el equipo y las tarifas estimadas el martes, las comprometidas el viernes y las que realmente llegaron al proyecto. Una desviación puntual puede explicarse por una baja o un cambio solicitado por el comprador. Una serie de propuestas que subestima sistemáticamente la necesidad de apoyo externo apuntaría a una regla comercial que convendría revisar antes de aumentar el volumen de ofertas.
+
+## El trabajo que queda después de redactar la propuesta
+
+El caso comercial de Accenture combina rediseño de ventas, agentes y medición del flujo de propuestas. En un caso interno de digitalización, Accenture describe una arquitectura con 95% de sistemas en la nube y datos integrados de SAP, Workday y Salesforce. La empresa informa que las personas usuarias de Copilot declaran ahorrar hasta tres horas diarias y que la productividad en borradores de ventas creció 35% ([núcleo digital de Accenture](https://www.accenture.com/en/case-studies/about/transforming-it)). Esa cifra se refiere a un flujo interno habilitado por datos conectados y no demuestra que la IA decida qué propuesta conviene presentar. Una métrica de velocidad también obliga a separar borrador aceptado, respuesta correcta y cambio comercial efectivo.
+
+El mecanismo más amplio es unir fuentes internas, contexto de cuenta y herramientas de generación para producir borradores y análisis más rápido. Accenture describe además agentes de marketing que podrían reducir pasos manuales de una campaña de 135 a 85, una expectativa de 25% a 35%, tras descubrir que aplicaciones sueltas no resolvían el flujo completo ([reinversión de marketing](https://www.accenture.com/en/case-studies/technology/ai-refinery-smarter-faster-marketing)). La inversión con AlphaSense explora integrar inteligencia de mercado a flujos agénticos para decisiones con datos internos y externos ([acuerdo con AlphaSense](https://newsroom.accenture.com/news/2026/accenture-and-alphasense-announce-strategic-investment-and-partnership-to-bring-agentic-workflows-for-market-intelligence-to-enterprises)).
+
+El camino alternativo sería automatizar solo la redacción de documentos. Eso reduce tiempo de escritura pero puede trasladar el esfuerzo a comprobación de cifras, permisos y afirmaciones. La compañía está ampliando una AI Factory con orquestación, gobernanza y seguridad para operar agentes conectados a sistemas empresariales ([AI Foundation y AI Factory](https://newsroom.accenture.com/blogs/2026/accenture-expands-enterprise-agentic-ai-capabilities-with-ai-foundation-and-ai-factory)). Su caso de agentes personalizados usa Maya en recepción y un concierge de hotel para consultas comunes, mostrando que el coste menor debe contrastarse con experiencia del cliente ([agentes con personalidad](https://www.accenture.com/en/case-studies/technology/ai-personalities-spark-real-connection)). Un proyecto de orden a cobro con Mondelēz destaca conexión entre servicio, finanzas y cadena de suministro, pero aún presenta resultados como objetivos esperados ([proyecto de order-to-cash](https://newsroom.accenture.com/news/2026/mondelez-international-and-accenture-transform-order-to-cash-with-ai)). El informe anual dice que Accenture ya tenía casi 110.000 profesionales de IA y datos, una capacidad de entrega, no evidencia de retorno por cliente ([informe anual FY26](https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/home/accenture-annual-report-2026.pdf#page=5)).
 
 ## La prueba al entregar el proyecto
 

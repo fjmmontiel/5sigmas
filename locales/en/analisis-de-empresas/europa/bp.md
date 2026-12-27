@@ -4,7 +4,7 @@ seo_title: BP and PlantPulse · When a warning prevents downtime
 description: What BP’s AI looks for in equipment histories and how to distinguish upstream plant reliability from hours of downtime actually avoided.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -148,6 +148,14 @@ The break-even point is &#36;45,000 in extra costs for the second order. I would
 I would then check the probability behind the avoided cost. A failure costing &#36;300,000 when it occurs and a twenty percentage point reduction in its probability produce the expected &#36;60,000 in the example. A reduction of just ten points brings that down to &#36;30,000. With the second order costing an extra &#36;20,000, that revision alone turns the original advantage into a &#36;5,000 loss.
 
 To assess that probability I would group equipment with similar load and maintenance histories. I would retain cases where inspection ruled out the fault and the original plan stood, alongside those where the crew changed course. A direct comparison between the groups would favour machines already in better condition. The date and result of the inspection help explain why the team chose a particular course in each case.
+
+## How much time a warning leaves for action
+
+BP connects its AI story to predictive analysis and operational data to identify when intervention may be needed before equipment fails. The technical choice is to relate pressures, temperatures and equipment data to patterns that can prioritize inspection or maintenance. In a production setting, an alert alone is not an intervention order.
+
+BP describes a shared data platform with Databricks and Palantir so distributed teams can access operational data and make decisions using current signals ([technology leader interview](https://www.bp.com/en-US/press-and-publications/energy-in-focus-magazine/how-ai-is-shaping-bp-operations)). The company says its digital technologies include digital twins, analytics and AI for safety, asset performance and faster decisions ([technology overview](https://www.bp.com/about-us/what-we-do/technology)). In a story about production tools, BP names Optimization Genie and models to restart wells more safely and reduce idle time ([production technology](https://www.bp.com/press-and-publications/energy-in-focus-magazine/production-tech)).
+
+The alternative to predictive maintenance is a fixed schedule or a response after failure. Scheduling avoids waiting for a breakdown but can consume resources before risk is present. Waiting for failure can increase exposure and downtime. BP reports that between 2022 and 2024 it protected around 10% more production from going offline through surveillance and real-time analysis ([five ways to improve reliability](https://www.bp.com/press-and-publications/energy-in-focus-magazine/5-ways-technology-is-making-bp-safer-stronger-and-smarter)). On safety, its 2025 report describes LENS with an AI assistant and a risk-observation pilot at Whiting ([sustainability report](https://www.bp.com/api/files/6cqieuqhq4no/master/6ISrW0tRFKSHbaBT7yeVNf/18b0bc82f1dcf6b0b4d1df187477f8c8/bp-sustainability-report-2025.pdf#page=6)). Its US report describes drone inspections and maintenance support ([US Impact Report](https://www.bp.com/api/files/6cqieuqhq4no/master/2FZSmaVJfTVU907XaaxyaA/f34a716ed7e1fe555bb8025f8fdd6117/bp-US-Impact-Report-Investing-in-America.pdf#page=6)). Sensors do not prove causation. Evidence would need to show early warnings, interventions, false alerts and production actually preserved by asset.
 
 ## The price of looking too often
 
