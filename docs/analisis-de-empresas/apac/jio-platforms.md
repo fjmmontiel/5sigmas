@@ -4,7 +4,7 @@ seo_title: Jio Platforms · La antena que se satura al terminar el partido
 description: Jio atendía a 524,4 millones de clientes en marzo de 2026. La salida de un estadio ilustra el problema de repartir capacidad con IA.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -161,6 +161,11 @@ La hipótesis crítica es que se pueda esperar todo el año. Si en el tercer mes
 
 La prueba de [Samsung Electronics](https://www.samsung.com/global/business/networks/insights/press-release/0629-samsung-and-kddi-successfully-complete-ai-powered-network-optimization-trial-on-commercial-5g-standalone-network-in-japan/) con KDDI ofrece otro contexto para interpretar los promedios de red. Al salir del estadio, una parte de los espectadores se dirige al metro y otra al aparcamiento. Un cambio que mejora las descargas en las gradas podría llegar tarde al andén. Seguiría el recorrido por zonas y minutos con datos agregados.
 
+<figure>
+  <img src="/assets/images/jio-platforms/contexto.jpg" width="1280" height="910" loading="lazy" decoding="async" alt="multitud de espectadores en el Estadio Olímpico de Berlín">
+  <figcaption>Fotografía de contexto. Aficionados llenan el Estadio Olímpico de Berlín. Una concentración de espectadores como esta hace visible por qué la demanda móvil puede desplazarse con un evento.<br><small><a href="https://commons.wikimedia.org/wiki/File:Crowd_at_Olympiastadion.JPG">Fidelio</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></small></figcaption>
+</figure>
+
 En la prueba de Suzuka también había terminales de pago y cámaras de retransmisión. El primero necesita que una transacción pequeña llegue a tiempo. La segunda necesita sostener un caudal de subida elevado. Para trasladar la comparación a la India elegiría una medida por servicio. Contaría pagos confirmados antes de que el vendedor pulse de nuevo y segundos de vídeo que llegan tarde al control de realización.
 
 Si el recinto está dispuesto a pagar por esa garantía, conservaría por separado el coste de reservar recursos que quizá no use. En los accesos donde hay puestos de venta, la capacidad libre durante la primera mitad puede ser la misma que se necesita justo al descanso. Vender toda esa capacidad como sobrante hasta que llegue el primer pedido puede dejar al operador sin margen de maniobra.
@@ -176,6 +181,20 @@ Con quince partidos se necesitan ocho horas evitadas por encuentro. Si solo cinc
 Para comprobar las horas evitadas, dividiría el parte de cada turno entre preparativos, vigilancia, intervención y vuelta a la configuración ordinaria. Un ajuste automático puede ahorrar dos horas de intervención y obligar a revisar tres alertas de cuarenta minutos cada una. Si todos siguen de guardia durante el partido, el beneficio inmediato puede consistir en gestionar dos estadios desde la misma sala.
 
 Evitaría pagar dos veces por la misma mejora. Si el contrato de refuerzo temporal ya incluye la cuadrilla de operación, eliminar ese contrato permite contar la factura ahorrada. Las horas de la cuadrilla solo generarían un segundo ahorro para Jio si se tratara de empleados propios con un coste adicional que también desaparece. La conciliación empieza por saber a quién pertenece cada turno.
+
+## La cobertura dibujada termina en el borde de la celda
+
+Un partido puede llenar de tráfico una zona que normalmente funciona bien. Antes de decidir que hace falta otra antena, el operador debe distinguir una brecha de cobertura de una congestión temporal y de un problema dentro del edificio. Jio publica un mapa de cobertura basado en predicción RSRP de al menos −110 dBm y advierte que representa disponibilidad exterior aproximada. La propia compañía reconoce variación por terreno, edificios, carga y compatibilidad del dispositivo. [límites y método del mapa de cobertura](https://www.jio.com/5g/?requestOriginatingfrom=home)
+
+Jio Platforms describe la [asignación de recursos y la activación automática de servicios](https://www.jio.com/platforms/offerings/automation-ai-ml-platforms/). Si el problema es que el tráfico se concentra durante el partido, el operador puede probar un reparto diferente de la capacidad disponible y comprobar qué ocurre en las zonas contiguas. Cambiar ese reparto ayuda poco dentro de un edificio al que apenas llega la señal.
+
+La página de gestión de red explica que su sistema puede monitorizar métricas y ajustar parámetros, además de integrar tickets para que el equipo de resolución actúe en tiempo real. Eso conecta la observación con una tarea operativa: el sistema puede abrir el incidente, pero el cierre requiere comprobar el resultado en el sitio y en las mediciones. [gestión de alarmas y tickets de red](https://www.jio.com/platforms/offerings/next-generation-cloud-native-oss-solutions/nms-platform/)
+
+Las reglas de elegibilidad también importan. Jio especifica que True 5G requiere un dispositivo compatible, plan elegible y presencia en un área cubierta. Un mapa puede orientar una comprobación, pero no demuestra que todos los dispositivos o interiores tengan la misma experiencia. [requisitos de acceso al servicio True 5G](https://www.jio.com/articles/can-we-use-a-4g-sim-in-a-5g-phone-everything-you-need-to-know-about-jio-true-5g/)
+
+La escala del problema se ve en los datos públicos del grupo. Reliance informó que Jio tenía cerca de 191 millones de usuarios 5G en marzo de 2025 y que esos clientes generaban alrededor del 45% del tráfico inalámbrico. En un evento multitudinario, el promedio nacional no describe el distrito que soporta el pico. [usuarios 5G y proporción de tráfico en marzo de 2025](https://www.ril.com/sites/default/files/2025-08/RIL-Integrated-Annual-Report-2024-25.pdf#page=8)
+
+Para decidir si se despliega otra celda, la alternativa es comparar un día de partido con la misma zona en condiciones normales, mirar congestión por sector, usuarios simultáneos, tasa de caída y servicio en calles y viviendas próximas. La plataforma puede recomendar una reasignación; el equipo valida si el cuello de botella era capacidad, backhaul o cobertura. La persona que nunca compró entrada debe seguir viendo servicio estable, y esa experiencia debe medirse por separado de la del estadio.
 
 ## El vecino que nunca compró entrada
 

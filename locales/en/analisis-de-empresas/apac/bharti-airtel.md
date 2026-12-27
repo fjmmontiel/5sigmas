@@ -4,7 +4,7 @@ seo_title: Bharti Airtel · A pause before the bank code arrives
 description: Airtel uses AI to flag a risk when a bank code arrives during a call. How to distinguish warning counts from losses prevented.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -67,6 +67,11 @@ A warning when a code arrives introduces a third unit of observation. One call c
 ## An OTP alert must confirm the call risk
 
 Airtel announced Fraud Alert to detect a bank OTP during an incoming call the system considers potentially risky and warn the customer. Its [launch release](https://www.airtel.in/press-release/02-2026/airtel-launches-new-ai-powered-protection-from-otp-leakages/) says the feature was live in Haryana and the company planned to roll it out to all customers within two weeks. It reports no fraud rate or false alerts. Detecting an OTP during a call does not prove the call is fraudulent; the alert should help a person verify before sharing a code.
+
+<figure>
+  <img src="/assets/images/bharti-airtel/contexto.jpg" width="1280" height="841" loading="lazy" decoding="async" alt="A person crossing a street in Bangalore while talking on a phone">
+  <figcaption>A phone call in Bangalore in 2011. The everyday scene illustrates the limits of a single signal. Evaluating the Airtel warning requires knowing when a bank code arrives during a call and what the user does next.<br><small><a href="https://commons.wikimedia.org/wiki/File:Bangalore_guy_on_phone_crossing_street_November_2011_-8-3.jpg">Victorgrigas</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/bharti-airtel/umbral-operativo.html", anim_shell="on") }}
 
@@ -151,6 +156,22 @@ I would separate the first alert from the fifth. Product staff would see by coho
 I would give each team a distinct review. Product would check that options are easy to tell apart on screen and that the message makes sense in the selected language. Support would track recurring questions and time to resolution. The bank would settle cases in its own environment. For joint analysis I would request period and group results aggregated over enough transactions.
 
 If fewer people choose to wait after several warnings, I would return to test cases. Users may recognise the message and complete ordinary purchases sooner. They may also have grown used to dismissing it unread. I would ask a sample to explain the decision in their own words instead of inferring understanding from speed.
+
+## The network can warn, but it cannot file the complaint
+
+A spam warning appears before a customer answers; a complaint comes after a harmful experience. Bharti Airtel describes its network-intelligence spam system as warning customers about suspicious calls and messages in real time. Its 2024–25 integrated report says the system processed more than one trillion records daily and flagged 26.2 billion spam calls and 1.4 billion spam messages in six months. Those are network detections, not confirmed fraud cases or complaints prevented. [spam detections and network-analysis volume](https://www.airtel.in/airtel-annual-report-2024-25/pdf/Bharti%20Airtel%20IAR%202024-25.pdf#page=53)
+
+The most concrete mechanism is a label shown with the caller or message before a person decides to respond. Airtel’s Spam Fighting Network page also describes real-time blocking of suspicious links and says protection works on mobile and Wi-Fi without an app download. Integration avoids asking customers to install another product, though the company should not present a warning as infallible proof of identity. [spam warnings and network-level link blocking](https://www.airtel.in/spam-fighting-network/)
+
+A quality evaluation should separate four events: a call labelled, a link blocked, a customer complaint, and a corroborated loss. If it counts warnings alone, a system can look better by labelling more numbers even when legitimate calls are flagged more often. Airtel does not publish a false-positive rate in its detection summary, so an expansion trial should use a human-reviewed sample and follow what happened after each label.
+
+The additional digital-fraud service extends the boundary from calls to links. Airtel says its platform scans websites and compares signals with global repositories and its own data. It blocks navigation to a flagged domain and displays the reason. A visible warning matters because customers can understand the intervention and report an incident through an official channel.
+
+Airtel’s protection page says the network assesses domains in real time before blocking them and shows a warning across platforms. Evaluation should record when blocking prevented a risky visit and when a label was wrong. A large threat count is not a substitute for precision or an appeal path.
+
+For an enterprise operator, a useful counterfactual is to review calls that received no warning and legitimate calls that were labelled. A responsible measure combines label precision, complaints per thousand customers, time to remove an incorrect label, and corroborated losses. A decision to expand coverage should use all four, with a clear way to dispute a label. The operator should also report results by language, region, and device type. A customer who cannot understand the warning may ignore it, while a weak handset or shared Wi-Fi connection can change what the network observes. These groups should not be hidden inside a single national average.
+
+A customer must be able to understand the warning and report a false label without installing a separate app. That feedback can help operators update detection rules while preserving evidence for an investigation.
 
 ## The cost of arriving late
 

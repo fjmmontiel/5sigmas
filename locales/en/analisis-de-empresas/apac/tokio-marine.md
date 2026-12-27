@@ -4,7 +4,7 @@ seo_title: Tokio Marine · Two claims with the same photograph
 description: Tokio Marine & Nichido screens for reused or altered images in Japan. We examine what it costs to investigate a fire claim alert.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,11 @@ The evolution since 2022 also changes the testing budget. For each claim I would
 ## A visual signal needs another proof before settlement
 
 In 2022, Tokio Marine Nichido documented a system combining policy data, damage descriptions and weather information to help detect cases early and support adjusters. The [original release](https://www.tokiomarine-nichido.co.jp/company/release/pdf/220615_01.pdf) describes scoring logic, not autonomous decisions or the performance of a later visual workflow. A photo resembling damage may start a review, but it does not by itself establish date, ownership or cause.
+
+<figure>
+  <img src="/assets/images/tokio-marine/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Adjoining houses with part of a roof covered after a fire in Newport">
+  <figcaption>The Royal Exchange fire in Newport damaged five houses in April 2011. One view of the street can document damage affecting several neighbours. In the Tokio Marine example, a match between photographs warrants checking addresses before merging claims.<br><small><a href="https://commons.wikimedia.org/wiki/File:Newport_Royal_Exchange_houses_after_fire.JPG">Editor5807</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/umbral-operativo.html", anim_shell="on") }}
 
@@ -149,6 +154,22 @@ In the favourable scenario of 200 euros and three hours, the remaining 80 works 
 During storm season the number of pictures of the same damage can rise sharply while additional adjustments grow much more slowly. I would request a simulated supplier invoice for such a month and compare it with the cost of first identifying exact duplicates within each claim. The original copy would always remain available for examination.
 
 If savings come from organising evidence for the assessor, I would also change the evaluation terms. I would measure time to the first useful document and how many estimates can be resolved without calling the shop again. I would add only released minutes available for another review and avoid counting the same work again in the financial adjustment.
+
+## The alert decides who reviews first
+
+A claims process must distinguish a suspicious image from a false claim. A useful alert prioritizes review and preserves its rationale; it should not deny payment by itself. Tokio Marine documents that several group companies score fraud possibility from policy details, damage, and incident reports. For Tokio Marine Indonesia, the company attributes detection of false claims to nearly 50 times the previous manual process. That is a result from one operation, not evidence of the same increase in every line or country. [scoring and reviewing suspicious claims](https://www.tokiomarinehd.com/en/ir/download/f5hrqd0000005pb7-att/sustainability_web_2025.pdf#page=114)
+
+Tokio Marine & Nichido says its fraud systems cover auto, accident, and fire insurance, but they do not use one model. They combine outside technology with internal development. This matters when one repair shop appears in many alerts. A repeated pattern could indicate a fraud network, legitimate repair practice, or a normal concentration of claims in one area. An investigator needs to compare reports, dates, vehicles, and shops before opening a formal inquiry.
+
+The group has also described a remote workflow for dividing work after a disaster. Its permanent support center digitizes documents, schedules inspections, verifies reports, and performs pre-payment screening to relieve field teams. That structure shows why claim sequence matters: a model can prioritize cases while an adjuster retains judgment over incomplete or conflicting evidence. [support center tasks for inspections and checks](https://www.tokiomarinehd.com/en/news_insights/ni60.html)
+
+In its 2025 integrated report, the group says it is redesigning insurance processes end to end and applying AI to inquiries, pricing, and operations. Its strategy treats AI as support for process change, not proof that a whole process should be replaced. A sound evaluation should record referrals, cases confirmed after inspection, and time to pay a legitimate claim. Lower fraud losses are not enough if innocent customers wait longer. [AI in insurance-process redesign](https://www.tokiomarinehd.com/en/ir/download/o1ckc9000001zive-att/Part3_E.pdf#page=8)
+
+The company also gives examples of results tied to particular operations. In its FY2026 conference presentation, Tokio Marine reports generative-AI draft responses for agent inquiries and risk analysis in different units. These are distinct examples and measures. A fraud trial should not use a customer-service metric as a proxy for correct claim payments. [AI examples by unit and process](https://www.tokiomarinehd.com/en/ir/download/f5hrqd0000006poq-att/IR_conference_FY2026_e.pdf#page=17)
+
+The practical counterfactual is straightforward: run the same claims through the previous and new criteria, keep reviewers blind to the outcome, and compare both findings and legitimate claims delayed. If a correction changes the original report, preserve both versions, the author, and the time. A correction should not erase the trail that explains why the first alert appeared. [digital support and faster claims handling](https://www.tokiomarinehd.com/en/ir/ceoletter/)
+
+A correction should also be treated as a new event in the file, not as a silent replacement. The audit trail needs the initial image, the later image, the reason for the change, and the staff member who approved the correction. That makes it possible to test whether a model responds to evidence of damage or merely to editing artifacts. The same discipline helps claims teams distinguish a workshop that appears often because it handles legitimate volume from a shop whose cases share a suspicious pattern. If a later reviewer reverses the alert, the reversal should count as a model outcome and as a service outcome. A faster queue is not an improvement if it shifts the work into appeals or delays payment to honest policyholders. The review must include correction reversals in the same scorecard. Reviewers should document the reason for reversal.
 
 ## What happens after a correction
 

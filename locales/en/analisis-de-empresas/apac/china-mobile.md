@@ -4,7 +4,7 @@ seo_title: China Mobile · Counting the same fault twice
 description: China Mobile links data from shops, call centres and field teams. How to test whether AI prevents a second call about the same broadband fault.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -132,6 +132,11 @@ On the route I would also distinguish repairs from visits. A technician carrying
 
 I would distinguish three diary states. Cancelling before routing frees a useful slot. Cancelling while the engineer is travelling saves only work at the home. A return trip consumes two journeys. The budget counts only full visits genuinely avoided.
 
+<figure>
+  <img src="/assets/images/china-mobile/contexto.jpg" width="3472" height="4624" loading="lazy" decoding="async" alt="technician installing fibre-optic equipment on a utility pole">
+  <figcaption>A technician installs and maintains fibre-optic equipment on a utility pole. The field work shown is the kind that can be repeated when a connectivity fault requires another visit.<br><small><a href="https://commons.wikimedia.org/wiki/File:Fiber_optic_network_installation_technician_on_pole.jpg">Domalchuk</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/china-mobile/contraste-economico.html", anim_shell="on") }}
 
 Avoiding 340 visits leaves 3,200 yuan. Forty additional trips at the same cost exhaust the gain. I would follow addresses through a billing cycle to find returns even if customers changed channel.
@@ -147,6 +152,24 @@ The area lead would keep both original identifiers and the reason for merging th
 I would add a weekly review of both possible errors. Merging unrelated faults can leave a home without service. Splitting two reports of the same fault can send two people across town for one cable. The district manager needs the cost of each mistake to decide which cases pass automatically and which need a supervisor.
 
 Where a fault affects a whole building, each resident would see the status of their service and the expected time of the shared repair. Neighbours’ other details would stay out of their record. Correcting a bad association would require identifying the common job, recording why the link changed and returning the case to the responsible team.
+
+## A mapped address is not a service guarantee
+
+When two services fail in one home, the operator needs to separate radio coverage, fiber, and customer equipment before dispatching another crew. China Mobile’s network reports distinguish expected coverage from actual capacity in buildings and rural areas. In 2024 the company said it built stations in remote villages and completed broadband construction in 3,240 villages through the universal telecom service program. A case should retain address, technology, time, and symptoms so a technician does not inspect the same cause again under a different form. [stations and broadband in remote villages](https://www.chinamobileltd.com/en/esg/sd/2024/05.pdf#page=9)
+
+Aggregate coverage does not describe one person’s experience inside a building. The 2025 interim report describes infrastructure combining 5G-A networks and computing capacity, including sensing initiatives for airport safety. Those investments broaden possible services, but do not guarantee a signal inside every home. An escalation should use a test at the address, not only the color of a map. [fiber network and 700 MHz sharing](https://www.chinamobileltd.com/sc/ir/reports/ir2025_ashare.pdf#page=11)
+
+China Mobile reported 599 million 5G customers and 284 million home broadband customers in the first half of 2025. It also reported growth in FTTR and gigabit broadband. Volume can help locate areas with high demand, but it does not replace a line diagnosis. [5G and home customers in 1H 2025](https://www.chinamobileltd.com/en/media/press/p250807.pdf#page=3)
+
+In August 2024 the company had described development of its Aijia home ecosystem with fiber and FTTR. That context shows why an “internet failure” can involve several services and devices. To avoid a second visit, the first ticket should include synchronization tests, affected equipment, and restart results. [home services and FTTR in the 1H 2024 report](https://www.chinamobileltd.com/en/media/press/p240808.pdf#page=2)
+
+The operation also includes enterprise services and industrial use. China Mobile’s 2023 annual results recorded 28.37 million corporate customers and strong growth in IoT connections. At that scale, separating a household incident from a shared network fault matters. [corporate customers and IoT connections](https://www.chinamobileltd.com/en/media/press/p240321.pdf#page=1)
+
+The 2025 interim report broadens the case to AI+: it describes an engine combining models and agents, more than 50 industrial models, and a digital service system spanning processes. Those systems may help classify tickets, but they do not prove that two reports share one root cause. [industrial models and digital service in the 1H 2025 report](https://www.chinamobileltd.com/sc/media/press/p250807.pdf#page=3)
+
+The 2025 interim report also places network optimization within its AI program and records coverage and compute initiatives. An operator can compare a ticket with coverage information and network alarms before sending another technician. The useful measure is repeat visits by cause, not just the number of cases closed. [AI+ program and network capacity](https://www.chinamobileltd.com/tc/ir/reports/ir2025.pdf#page=11)
+
+A dispatcher should treat the map as a planning signal rather than the outcome of a field test. The customer’s report can identify which service failed, but the technician needs a reproducible measurement at the premises and a record of the equipment checked. If two tickets share a street but differ in access technology, they may need separate owners. If both point to the same cabinet or cell, a network team can group them and avoid sending two crews. Reporting repeat visits by cause gives the operator a better view of whether triage is reducing customer effort.
 
 ## The coverage decision
 

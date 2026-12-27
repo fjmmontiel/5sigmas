@@ -4,7 +4,7 @@ seo_title: Tokio Marine · Dos expedientes con la misma fotografía
 description: Tokio Marine & Nichido busca imágenes repetidas o manipuladas en Japón. Calculamos qué cuesta investigar una alerta en un seguro de incendios.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,11 @@ La evolución desde 2022 cambia también el presupuesto de prueba. En cada sinie
 ## Una señal visual necesita otra prueba antes de indemnizar
 
 Tokio Marine Nichido documentó en 2022 un sistema que combinaba datos de póliza, relato del daño y meteorología para ayudar a detectar casos temprano y apoyar al ajustador. El [comunicado original](https://www.tokiomarine-nichido.co.jp/company/release/pdf/220615_01.pdf) describe esa lógica de scoring, no una decisión autónoma ni el rendimiento de un flujo visual posterior. Una fotografía que se parece a un daño puede iniciar la revisión, pero no acredita por sí sola fecha, propiedad ni causa.
+
+<figure>
+  <img src="/assets/images/tokio-marine/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Viviendas contiguas con parte del tejado cubierta tras un incendio en Newport">
+  <figcaption>El incendio de Royal Exchange, en Newport, dañó cinco viviendas en abril de 2011. Una sola vista de la hilera puede documentar daños de varios vecinos. En el ejemplo de Tokio Marine, la coincidencia entre fotografías justifica contrastar las direcciones antes de unir los expedientes.<br><small><a href="https://commons.wikimedia.org/wiki/File:Newport_Royal_Exchange_houses_after_fire.JPG">Editor5807</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/tokio-marine/umbral-operativo.html", anim_shell="on") }}
 
@@ -166,6 +171,20 @@ En el escenario favorable de 200 euros y tres horas, los 80 restantes equivalen 
 En una temporada de tormentas puede aumentar mucho el número de fotos del mismo daño sin que crezca en la misma medida el importe de los ajustes adicionales. Pediría al proveedor la factura simulada de un mes de ese tipo y la compararía con el coste de identificar primero los duplicados exactos dentro de cada parte. La copia original quedaría siempre disponible para el examen.
 
 Si el ahorro procede de ordenar las pruebas para el perito, cambiaría también el contrato de evaluación. Mediría el tiempo hasta que obtiene el primer documento útil y cuántos presupuestos consigue resolver sin volver a llamar al taller. Sumaría únicamente los minutos liberados que se pueden dedicar a otra revisión, evitando volver a contar el mismo trabajo en el ajuste económico.
+
+## La alerta decide quién revisa primero
+
+La tramitación de un siniestro debe distinguir entre una imagen sospechosa y una reclamación falsa. Una alerta útil ordena la revisión y conserva sus razones; no debería cancelar la indemnización por sí sola. Tokio Marine documenta que varias filiales usan modelos para puntuar la posibilidad de fraude a partir de pólizas, daños y partes. En el caso de Tokio Marine Indonesia, la empresa atribuye al sistema una detección de reclamaciones falsas cerca de 50 veces mayor que el proceso manual previo. El dato procede de una operación concreta y no permite inferir el mismo aumento en cada ramo o país. [puntuación y revisión de reclamaciones sospechosas](https://www.tokiomarinehd.com/en/ir/download/f5hrqd0000005pb7-att/sustainability_web_2025.pdf#page=114)
+
+Tokio Marine & Nichido explica que sus sistemas de fraude abarcan autos, accidentes y seguros de incendio, pero no usan un único modelo: combinan tecnología externa con desarrollo interno. Esa variedad importa cuando un taller aparece en muchos avisos. Un patrón repetido puede señalar una red de fraude, una práctica legítima de reparación o una concentración normal de siniestros en la zona. La alerta necesita una persona que compare partes, fecha, vehículo y taller antes de abrir una investigación formal.
+
+La empresa ha descrito también un proceso remoto para repartir tareas después de un desastre. Su centro permanente digitaliza documentos, programa inspecciones, verifica informes y hace una revisión previa al pago para descargar trabajo de los equipos en el lugar. Esa estructura ayuda a explicar por qué la secuencia del expediente importa: el modelo puede priorizar, mientras el perito conserva el juicio sobre evidencia incompleta o contradictoria. [el centro de apoyo coordina inspecciones y comprobaciones](https://www.tokiomarinehd.com/en/news_insights/ni60.html)
+
+En el informe integrado de 2025, el grupo explica que está rediseñando los procesos de seguro de extremo a extremo y utilizando IA en consultas, tarificación y operaciones. La propia estrategia distingue el uso como apoyo de la idea de sustituir un proceso entero. Para evaluar el sistema, conviene registrar cuántos casos se derivan, cuántos se confirman después de la inspección y cuánto tarda el pago de una reclamación legítima. Un descenso de pérdidas por fraude no basta si aumenta la demora de clientes inocentes. [IA dentro del rediseño de procesos aseguradores](https://www.tokiomarinehd.com/en/ir/download/o1ckc9000001zive-att/Part3_E.pdf#page=8)
+
+La compañía muestra ejemplos de resultados que sí se pueden relacionar con una operación concreta. En su presentación del año fiscal 2026, Tokio Marine informa de respuestas de IA generativa para consultas de agentes y de análisis de riesgo en distintas unidades. Son medidas y casos diferentes. Una prueba de fraude no debe adoptar una métrica de atención como si midiera indemnizaciones correctas. [casos de IA por unidad y proceso](https://www.tokiomarinehd.com/en/ir/download/f5hrqd0000006poq-att/IR_conference_FY2026_e.pdf#page=17)
+
+El contrafactual práctico es sencillo: ejecutar el mismo conjunto de expedientes con el criterio anterior y con el nuevo, cegar al revisor respecto al resultado y comparar tanto hallazgos como reclamaciones legítimas demoradas. Si una corrección cambia el parte original, el expediente debe guardar ambas versiones, el autor y el momento. Así una rectificación no borra el rastro que permitió entender por qué la primera alerta apareció. El expediente conserva una secuencia auditable para cada revisor. [respuestas rápidas y apoyo digital en la gestión de reclamaciones](https://www.tokiomarinehd.com/en/ir/ceoletter/)
 
 ## Qué ocurre después de una rectificación
 

@@ -4,7 +4,7 @@ seo_title: State Bank of India · El pago que sigue pendiente
 description: El asistente de State Bank of India atiende a empresas a cualquier hora. ¿Cómo distinguir una consulta cerrada de un pago resuelto?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -135,6 +135,11 @@ Un pago rechazado a tiempo puede ser un resultado excelente. Si la tesorería de
 
 En una derivación guardaría el identificador de la consulta y el último estado comprobado, con su hora. Quien abre el caso al día siguiente consultaría de nuevo el registro antes de responder. El objetivo es que un abono recibido de madrugada cierre la investigación correcta, incluso si nadie volvió a escribir en el chat.
 
+<figure>
+  <img src="/assets/images/state-bank-of-india/contexto.jpg" width="1280" height="958" loading="lazy" decoding="async" alt="Filas de puestos de atención telefónica en un centro de Estados Unidos">
+  <figcaption>Centro de atención estadounidense en 2006. En el caso de SBI, lo que necesita el siguiente turno es el identificador de la consulta y la hora del último estado confirmado. Sin esa referencia, un operador puede repetir una búsqueda que otro ya cerró durante la noche.<br><small><a href="https://commons.wikimedia.org/wiki/File:Callcentre.jpg">Petiatil</a> · <a href="https://commons.wikimedia.org/wiki/File:Callcentre.jpg#Licensing">Dominio público</a></small></figcaption>
+</figure>
+
 ### Qué queda del trabajo de madrugada
 
 Al organizar el relevo pondría próximas dos horas que suelen confundirse. La primera indica cuándo se observó el estado y la segunda cuándo se produjo el último cambio. Una consulta a las siete de la mañana puede devolver una autorización de las once de la noche. Copiar las siete como hora de la firma desplazaría ocho horas de espera a la empresa equivocada.
@@ -166,6 +171,22 @@ A las tres horas iniciales les falta una condición. Imaginemos que resolver los
 Una oferta por conversación y otra por empresa activa reaccionan de manera distinta al día de nóminas. Si las cien empresas preguntan dos veces y el coste de tratar los casos humanos permanece igual, una tarifa por conversación solo puede consumir 4,50 rupias por mensaje inicial de cada sesión antes de agotar el margen. La tarifa por empresa conserva un máximo de nueve rupias en el ejercicio.
 
 Hay una tercera opción. Si buena parte de las segundas consultas pregunta si ya llegó una firma, probaría una actualización automática del estado dentro del portal. Daría a la empresa la opción de recibirla y mediría si disminuyen las visitas repetidas sin ocultar los rechazos. La comparación permitiría decidir si financiar otra respuesta conversacional o mejorar la información que ya aparece en pantalla.
+
+## La firma que cierra una transferencia
+
+Una transferencia corporativa no termina cuando alguien pulsa «enviar». Puede quedar pendiente hasta que el usuario con facultad de aprobación revise el importe, la cuenta receptora y el propósito. SBI explica que yono Business ofrece jerarquías con varios usuarios y administradores, con reglas que la empresa define para la autorización simple o conjunta. Para una nómina nocturna, esa diferencia decide si el turno de mañana recibe un pago liberado o una instrucción incompleta. [jerarquía y reglas de autorización en cuentas corporativas](https://corp.sbi.bank.in/ybbihelp/multi_user_multi_admin_enquiry_transactions.html)
+
+En una configuración de usuario múltiple, la empresa puede asignar permisos de consulta y operación de forma discrecional. El flujo no debería tratar a quien prepara el lote como la misma persona que lo aprueba. Si la segunda firma tarda, el tablero tiene que mostrar el estado exacto y el motivo de espera en vez de contar la solicitud como procesada. [registro de usuarios con derechos de consulta y transacción](https://corp.sbi.bank.in/ybbihelp/multi_user_single_admin_enquiry_transactions.html)
+
+El [portal de yono Business](https://yonobusiness.sbi.bank.in/) reúne cuentas, pagos, financiación comercial y tesorería. Un usuario puede empezar en una consulta de saldo y acabar preparando una transferencia. En ese recorrido necesita distinguir qué cuenta está viendo, qué lote se dispone a enviar y qué resultado ha devuelto el banco. Un texto que resume los tres momentos como si el dinero ya hubiera salido cambia el sentido de la operación.
+
+SBI permite a las empresas definir reglas de operación y límites propios, con roles que separan consulta, preparación y autorización. Para el relevo de turno, una cifra de «pendiente» necesita acompañarse de hora, beneficiario y usuario responsable. No basta con copiar un resumen del chat si el estado real vive en el canal bancario. [resumen de cuentas y aprobaciones en la oferta tecnológica](https://corp.sbi.bank.in/corporate/sbi/corp_vistaar.html)
+
+Las [preguntas frecuentes sobre IMPS](https://corp.sbi.bank.in/sbijava/imps_faq.html) describen una transferencia que el cliente confirma con una clave de un solo uso recibida en el móvil registrado. Hay una diferencia práctica entre solicitar esa clave y recibir la respuesta del banco. Si la pantalla se cierra entre ambos pasos, el asistente necesita recuperar el estado de la operación antes de presentarla como completada o proponer un segundo intento.
+
+El registro de una cuenta requiere una comprobación separada. La guía oficial de incorporación explica que la sucursal valida los documentos y autoriza el alta antes de que el usuario reciba el SMS de activación. En una automatización de nómina, ese paso es distinto de aprobar el pago. [validación de documentos antes de activar la cuenta corporativa](https://yonobusiness.sbi.bank.in/ybdocs/1.1_yonoB_UM_Onboard_Corporate_SingleUser.pdf#page=4)
+
+El [historial de cambios del banco](https://corp.sbi.bank.in/sbijava/whts_new_sbi.html) ilustra el peligro de recuperar una instrucción antigua. Una entrada del 15 de julio de 2015 anunciaba un máximo diario de 5.000 rupias para Quick Transfer. Ese documento demuestra qué se comunicó entonces. Aplicarlo hoy a la nómina de una empresa confundiría la fecha, el canal y el perfil del cliente. El sistema tendría que consultar la regla vigente de la cuenta antes de validar el lote.
 
 ## Cómo valorar una noche de nóminas
 

@@ -4,7 +4,7 @@ seo_title: Advantest · Is it the chip or the tester?
 description: Advantest sells chip testers and uses AI to spot unusual retest patterns. How much machine time can an early warning save?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -148,6 +148,16 @@ Suppose each repeat test takes 30 seconds. Eight extra tests add up to four minu
 {{ include_html("snippets/analisis-de-empresas/apac/advantest/tiempo.html", anim_shell="on") }}
 
 To assess ACS, I would ask for a time-stamped log of alerts and interventions. I would compare machine minutes per thousand good parts for the same product mix and check how many defects escaped inspection. The [ACS description](https://www.advantest.com/en/products/software-solutions/acs/ad/) explains what the system can detect. The open question is whether the crew gets there soon enough to save tests while still catching defective chips.
+
+## A reference wafer to separate drift from failure
+
+A yield drop may come from a bad die, a misaligned probe, or measurement drift that crosses a threshold. In October 2025, Advantest announced the MTe platform for testing power semiconductors from wafer to module. The company describes flexible digital control and high-speed capture for SiC and GaN devices, with dynamic and short-circuit testing up to 10 kA. To investigate drift, I would reserve a reference wafer measured with the same program before and after maintenance. If the pattern moves with the equipment, units should not immediately be classified as defective. [MTe testing from wafer to power module](https://www.advantest.com/en/news/2025/20251030.html)
+
+The comparison needs fixed temperature, contact, program version, and electrical limits. A change in any one can look like a yield improvement or hide a real problem. The reference separates normal device variation from variation introduced by the test cell. It also guards against deleting valid results while cleaning records that look anomalous.
+
+The alternative costs line time. Keeping equipment stopped while repeating a sample reduces production, but accepting an alarm without verification can contaminate an entire lot. A clear rule might require two reproducible out-of-limit passes and a check against the known pattern before invalidating a measurement. The point is not to extend every test. It is to limit a stop to the evidence that resolves the question.
+
+A maintenance renewal should use the same boundary. A useful measure combines uptime, reference-pattern repeatability, false rejects, and diagnosis time. A platform that scales from wafer test to module broadens test coverage, but the product release does not promise to eliminate drift or define the right threshold for every customer. The chip maker and test supplier must set that limit together and record it in the control plan.
 
 ## The contract I would renew
 

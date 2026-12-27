@@ -4,7 +4,7 @@ seo_title: SMBC · The footnote that can change a bank’s answer
 description: SMBC shows the original page beside its AI answers. What can branch staff verify when searching 1.3 million internal files?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -59,6 +59,11 @@ I would measure the improvement when a new instruction goes out. On day one I wo
 ## An answer needs a valid source
 
 SMBC-GAI added RAG search across about 1.3 million internal files the bank considered accessible to all employees. [SMFG’s technical interview](https://www.smfg.co.jp/english/dx_link/article/0226.html) explains that preparing documents and permissions was central to the work. The common corpus is not open access to department-restricted information.
+
+<figure>
+  <img src="/assets/images/smbc-group/contexto.jpg" width="1280" height="827" loading="lazy" decoding="async" alt="A repository aisle with numbered boxes at the UK National Archives">
+  <figcaption>The National Archives at Kew. A reference lets a reader trace a file back to its box. To check a deadline at SMBC, a bank employee needs the digital equivalent of that route down to the page, the version and the footnote that sets out the exception.<br><small><a href="https://commons.wikimedia.org/wiki/File:Documents_stacks_in_a_repository_at_The_National_Archives.jpg">The National Archives (Reino Unido)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/apac/smbc-group/umbral-operativo.html", anim_shell="on") }}
 
@@ -151,6 +156,22 @@ I would add a double-sided printout and a presentation converted to portrait lay
 The publication owner would receive a list of documents causing problems in more than one branch. If the same exception is often missed even in the original, rewriting the table could have the widest impact. The benefit would extend to people consulting the PDF directly or receiving a printed training copy.
 
 For traceability I would retain the edition identifier and pages shown to the employee. If a branch corrects an explanation given to a customer, staff must distinguish a subsequent rule change from an earlier misreading. Both may require getting back in touch. Only the latter establishes a defect in the original answer.
+
+## A retrieved answer still needs its effective date
+
+An internal policy can change between the date of a request and the date someone reviews it. A generative search tool may find the right section yet miss its effective date, a footnote, or an applicable exception. SMBC says its internal RAG connected about 1.3 million files of regulations, notices, and manuals to SMBC-GAI. In a staff survey after the trial, teams estimated an efficiency gain of around eight hours per month. That reported result measures perceived efficiency, not policy accuracy or customer decisions. [cross-search across 1.3 million documents](https://www.smfg.co.jp/english/dx_link/article/0117.html)
+
+In August 2025, the group announced AI-CEO, an internal assistant that retrieves the chief executive’s statements and context to support employees. The example makes one limit clear: a response can represent a source without becoming a current instruction. The bank needs to show the date and source, and the user must confirm that the retrieved rule applies to the product and jurisdiction in the case. [AI-CEO and the data used to build it](https://www.smbc.co.jp/news/pdf/j20250805_01.pdf#page=1)
+
+SMFG also appointed a transformation adviser with global experience and announced an AI solutions venture in Singapore. The release places the initiative within a dedicated generative-AI investment budget. It does not show that every project has launched or produces equal value. For a tool that searches policies, the cost includes curating the corpus, removing expired versions, and retesting whether citations and answers remain aligned after each update. [AI adviser and solutions venture announced in July 2025](https://www.smbc.co.jp/news_e/pdf/e20250708_01.pdf#page=1)
+
+The scale problem is organizational as well as technical. In a later article, SMBC says early use focused on individual tasks such as translation and email. Leaders then asked how to connect services and data isolated by business unit. A pilot can avoid a misleading productivity score by measuring search time, the share of citations that reach the current paragraph, and how many clarifications staff still request. [from personal use to connecting data and services](https://www.smfg.co.jp/english/dx_link/article/0250.html)
+
+A customer-facing interface needs a different boundary. In 2026, SMBC announced a generative-AI operator for general Olive questions, available around the clock, while procedures requiring identity checks remained with human agents. That separation shows how to keep an authorization boundary while expanding self-service. [scope and exclusions of the Olive AI operator](https://www.smbc.co.jp/news/pdf/j20260218_01.pdf#page=1)
+
+The group also describes three routes for transformation: changing internal work, creating solutions with clients, and working with startups. The design does not remove fragmented systems or guarantee legal authority for an answer. Each recommendation should point to its source document, state the effective date, and let staff escalate a contradiction. [SMBC’s three routes for AI transformation](https://www.smfg.co.jp/english/dx_link/article/7000.html)
+
+The least expensive control is to retain the document and exact passage that support an answer. If a new version changes a clause, the workflow should invalidate the old summary before an employee uses it to close a request. [the AI-CEO development interview on internal review](https://www.smfg.co.jp/english/dx_link/article/0228.html)
 
 ## The cost of seeking clarification
 

@@ -4,7 +4,7 @@ seo_title: China Mobile · El coste de contar dos veces la misma avería
 description: China Mobile conecta los datos de las tiendas, el teléfono y los técnicos. Cómo comprobar si la IA evita una segunda llamada por la misma avería.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -149,6 +149,11 @@ En la ruta también distinguiría el número de reparaciones del número de visi
 
 Distinguiría tres estados en la agenda. Una reserva anulada antes de preparar la ruta deja un hueco aprovechable. Una cancelación con el técnico en camino ahorra únicamente el trabajo en domicilio. Si al final tiene que volver, se consumen dos desplazamientos. El presupuesto compara visitas completas realmente evitadas.
 
+<figure>
+  <img src="/assets/images/china-mobile/contexto.jpg" width="3472" height="4624" loading="lazy" decoding="async" alt="técnico instalando equipo de fibra óptica en un poste">
+  <figcaption>Un técnico instala y mantiene equipos de fibra óptica en un poste. La intervención muestra el trabajo de campo que se repite cuando una avería de conectividad requiere otra visita.<br><small><a href="https://commons.wikimedia.org/wiki/File:Fiber_optic_network_installation_technician_on_pole.jpg">Domalchuk</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/china-mobile/contraste-economico.html", anim_shell="on") }}
 
 Con 340 visitas evitadas quedan 3.200 yuanes. Cuarenta desplazamientos adicionales al mismo coste agotan la ventaja. Revisaría el historial de domicilios durante un ciclo de facturación para encontrar esos regresos aunque el cliente haya usado otro canal.
@@ -164,6 +169,22 @@ El responsable de zona conservaría los dos identificadores originales y la raz�
 Añadiría una revisión semanal de los dos errores posibles. Unir dos averías distintas puede dejar sin servicio a un hogar. Separar dos avisos de la misma avería puede hacer que dos personas crucen la ciudad por el mismo cable. El jefe de zona necesita conocer el coste de ambos errores para decidir qué casos deja pasar automáticamente y cuáles envía a un supervisor.
 
 Cuando una incidencia afecte a un edificio entero, mostraría a cada residente el estado de su servicio y el plazo estimado de la reparación común. El resto de los datos de sus vecinos quedaría fuera de su expediente. Para corregir una asociación errónea bastaría con identificar la orden colectiva, conservar el motivo del cambio y devolver el caso al equipo responsable.
+
+## El domicilio en el mapa no es una garantía
+
+Cuando dos servicios fallan en la misma vivienda, el operador debe separar cobertura radio, fibra y equipos antes de enviar otra cuadrilla. El mapa de red de China Mobile describe dónde espera ofrecer señal, pero sus reportes de sostenibilidad también distinguen cobertura de capacidad real en edificios y áreas rurales. En 2024 la compañía dijo haber ampliado estaciones en pueblos remotos y terminado conectividad de banda ancha en 3.240 aldeas mediante el programa universal. Una incidencia debe conservar la dirección, tecnología, hora y síntomas para que un técnico no vuelva a inspeccionar la misma causa con un formulario distinto. [estaciones y banda ancha en aldeas remotas](https://www.chinamobileltd.com/en/esg/sd/2024/05.pdf#page=9)
+
+La cobertura agregada no describe la experiencia de una persona en un edificio. El informe intermedio de 2025 describe una infraestructura que integra redes 5G-A y capacidad de computación, con iniciativas de sensado para seguridad aeroportuaria. Esas inversiones amplían servicios posibles, pero no garantizan la señal de cada vivienda. La decisión de escalar debe usar pruebas en el domicilio y no solo el color de un mapa. [red de fibra y colaboración de 700 MHz](https://www.chinamobileltd.com/sc/ir/reports/ir2025_ashare.pdf#page=11)
+
+China Mobile informó en 2025 de 599 millones de clientes 5G y 284 millones de hogares con banda ancha en la primera mitad del año. También comunicó crecimiento de FTTR y banda ancha gigabit. Un indicador de volumen puede ayudar a localizar zonas con demanda alta, aunque no sustituye un diagnóstico de línea. [clientes 5G y hogar conectado en 1H 2025](https://www.chinamobileltd.com/en/media/press/p250807.pdf#page=3)
+
+La empresa ya había presentado en agosto de 2024 el desarrollo de su ecosistema doméstico Aijia con fibra al hogar y FTTR. El contexto muestra que un “fallo de internet” puede cruzar servicios y dispositivos. Para evitar una segunda visita, el ticket inicial debería incluir pruebas de sincronización, equipo afectado y resultado de reinicio. [servicios domésticos y FTTR en el informe de 1H 2024](https://www.chinamobileltd.com/en/media/press/p240808.pdf#page=2)
+
+La operación también incluye servicios de empresa y uso industrial. En el balance anual de 2023, China Mobile registró 28,37 millones de clientes corporativos y un fuerte crecimiento de conexiones IoT. Esa escala hace valiosa la separación entre incidencia doméstica y un fallo compartido de red. [clientes corporativos y conexiones IoT](https://www.chinamobileltd.com/en/media/press/p240321.pdf#page=1)
+
+El reporte de medio año de 2025 amplía el caso a AI+: describe un motor que combina varios modelos y agentes, más de 50 modelos industriales y una base de servicio digital orientada a procesos. Esos sistemas pueden ayudar a clasificar tickets, pero no prueban por sí mismos que dos reportes correspondan a una única avería. [modelos industriales y servicio digital en el reporte 1H 2025](https://www.chinamobileltd.com/sc/media/press/p250807.pdf#page=3)
+
+El informe intermedio de 2025 también sitúa la optimización de red en el programa de IA y registra iniciativas de cobertura y computación. El responsable puede comparar el ticket con el mapa de cobertura y las alarmas de red antes de asignar de nuevo a un técnico. La medida relevante es la tasa de visita repetida por causa, no solo el número de casos cerrados. [programa AI+ y capacidad de red](https://www.chinamobileltd.com/tc/ir/reports/ir2025.pdf#page=11)
 
 ## La decisión de ampliar la cobertura
 

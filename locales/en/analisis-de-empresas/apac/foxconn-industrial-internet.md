@@ -4,7 +4,7 @@ seo_title: Foxconn Industrial Internet · Defect or reflection?
 description: FII describes optical inspection with AION. We calculate how false alarms and missed defects affect the cost of checking a circuit board.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -39,6 +39,11 @@ In [its 2025 annual report](https://mirror.fii-foxconn.com/static/upload/2026/03
 ## Two ways to misread a perfect photograph
 
 A connector can be intact and occupy another part’s position. A camera looking for scratches and bad solder joints could accept both. Checking that board requires comparing the layout with the work order’s bill of materials. If the customer switches revision mid-shift, the same connector can go from correct to incorrect without a single pixel changing.
+
+<figure>
+  <img src="/assets/images/foxconn-industrial-internet/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="inspection camera used to measure solder joints">
+  <figcaption>Inspection camera from a solder-paste inspection machine: its system measures joint colour, area and volume. It is a documented example of automated visual inspection, not a Foxconn production line.<br><small><a href="https://commons.wikimedia.org/wiki/File:Inspection_camera.jpg">Nelatan</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 [MVTec LOCO AD](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad) offers 3,644 images in five categories to study problems including permissible objects in the wrong place and missing components. [MVTec AD 2](https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2) poses a different challenge with over 8,000 images and lighting conditions that may be absent from training. Both are external references for designing tests. Neither reports an AION score on FII’s line.
 
@@ -153,6 +158,22 @@ The 108 minutes in the example may fit comfortably into an eight-hour shift and 
 Suppose the desk holds only twelve boards. The other eight force a line stop or require a second station. If the demonstration site has that station and the purchasing plant lacks it, deploying exactly the same detector could worsen delivery time. I would include peak simultaneous holds and the wait for the last decision in acceptance testing.
 
 Purchasing can solve part of the problem without touching the model. Asking the connector supplier for notice of a resin change gives the plant time to approve a sample before the truck arrives. To measure that saving I would compare hold hours for changes announced in advance and changes discovered by the camera within the same component family.
+
+## A reviewed sample beats a pile of photos
+
+On an assembly line, a camera can capture hundreds of good images and still miss a missing component. An inspection reference must define the defect, the lighting, and the action that follows an alert. Foxconn has described smart-manufacturing projects that combine digital planning, robots, and computer vision to monitor operations and quality. That explains a possible mechanism, but does not establish accuracy on any particular line. [computer vision and factory simulation](https://www.honhai.com/en-us/press-center/events/csr-events/1867)
+
+A factory can use digital twins to test robot paths and layout changes before touching the line. In 2025, Foxconn presented work with Omniverse and operational simulation for server factories. A virtual model reduces the need to try every option physically, but still needs comparison with real flow, cycle pauses, and available space. [factory simulation at GTC 2025](https://www.honhai.com/en-us/press-center/events/foxconn-events/1557)
+
+A serial number should define the trial boundary. The same product reference can span design revisions, suppliers, shifts, and calibration states. Recording lot, serial, recipe version, and camera lets the team separate a legitimate change from a deviation. Foxconn also described AI initiatives in its manufacturing platform, including generative AI for production parameters, equipment management, and quality inspection. [generative AI for parameters and inspection](https://image.honhai.com/law_talk/Hon_Hai_3Q24_Results_Transcript_English_1731600296.pdf#page=8)
+
+Lighting can change what looks like a defect. Basler explains that backlighting, diffuse lighting, and grazing light reveal different shapes and surfaces. In a model comparison, using different lighting between training and production images can create false positives. [lighting techniques for machine vision](https://www.baslerweb.com/en-us/learning/illumination/)
+
+To separate an unusual image from a real defect, evaluation sets should include defect-free images and unseen anomaly types. MVTec AD provides normal and anomalous images with pixel-level labels. The benchmark can compare methods, but it is non-commercially licensed and does not demonstrate Foxconn’s production performance. [MVTec AD industrial anomaly benchmark](https://www.mvtec.com/research-teaching/datasets/mvtec-ad?trk=article-ssr-frontend-pulse-little-text-block)
+
+MVTec AD 2 adds more challenging industrial-inspection conditions, including lighting changes and normal variation. That supports a trial with shift, reflections, and lot changes, tracking localization accuracy separately from false rejects. [advanced inspection scenarios in MVTec AD 2](https://www.mvtec.com/knowledge-base/news/article/advancing-anomaly-detection-vand-2025-challenge-at-cvpr-2025)
+
+The first unit of a new run should receive a manual check and an automated inspection in parallel. If they agree, sampling can expand. If they differ, the operator keeps the part and image to determine whether the product, camera, or recipe changed. The useful outcomes are escaped defects and good units rejected, not the raw number of photos processed.
 
 ## The first unit of a new run
 
