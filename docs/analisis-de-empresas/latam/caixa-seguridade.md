@@ -4,7 +4,7 @@ seo_title: Caixa Seguridade · La cláusula que cambia en julio
 description: Caixa Vida e Previdência probó ChatCVP con sus empleados. Dos contratos separados por un día permiten comprobar si la IA consulta la versión correcta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,11 @@ Una prueba adicional cambiaría a la persona que llama a mitad de conversación.
 ## Las dos fechas del expediente
 
 Volvamos al contrato de mayo. Si el documento dice que el cambio afecta a solicitudes recibidas desde julio, el empleado tiene que mirar la fecha de recepción. Si restringe el cambio a contratos firmados desde julio, tiene que mirar la fecha de firma. La misma pregunta y las mismas dos fechas producen respuestas distintas al cambiar una línea del procedimiento.
+
+<figure>
+  <img src="/assets/images/caixa-seguridade/contexto.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Sobre de una póliza de Fubon Insurance con la ventanilla vacía">
+  <figcaption>Sobre de una póliza de Fubon Insurance. Una consulta sobre documentación puede requerir dos fechas distintas. En el ejemplo de Caixa Seguridade, la contratación fija qué condiciones consultar y la fecha de la gestión permite localizar el procedimiento aplicable.<br><small><a href="https://commons.wikimedia.org/wiki/File:Insurance_policy_envelope_of_Fubon_Insurance_20190816.jpg">Solomon203</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/caixa-seguridade/version.html", anim_shell="on") }}
 
@@ -170,6 +175,16 @@ Con 40, la mayoría necesita seguimiento. Conviene pausar el uso en esa categor�
 El registro de prueba incluye pregunta, respuesta, citas recuperadas, versión documental, especialista que verificó, tiempo hasta cierre, reapertura y motivo de escalado. El denominador debe ser todas las consultas elegibles, no solo aquellas respondidas por el sistema. Las respuestas sobre excepciones, datos ausentes o cobertura dudosa deben escalarse y contarse como tales. El informe corporativo solo confirma el piloto y su base interna.
 
 La renovación debería depender de respuestas correctas verificadas y resolución en una ventana común, con seguimiento de errores críticos. Si mejora la resolución sin más reaperturas, ampliar gradualmente a procedimientos estables. Si el sistema acelera respuestas pero aumenta contactos, restringirlo a búsqueda documental. La decisión de indemnizar o rechazar sigue en manos del profesional autorizado.
+
+## La respuesta de un siniestro debe conservar el contexto de la póliza
+
+La evidencia pública de Caixa Vida e Previdência describe un trabajo concreto de atención que no conviene resumir como “automatizar siniestros”. [El informe de sostenibilidad de CVP de 2024, página 35](https://www.caixaseguridade.com.br/Paginas/default.aspx) dice que atención al cliente y ouvidoria operaban con Marketing un SAC 2.0 para contestar dudas en redes y orientar a cada persona hacia el canal adecuado. También documenta que revisaron materiales con particularidades de producto, pagos, reglas y plazos. La portada corporativa destaca la contratación de seguro de vida en línea y el acceso al área de cliente. El mecanismo es información vigente y derivación, no una resolución automática de cobertura.
+
+En un expediente ficticio de seguro de vida, la persona comunica un fallecimiento y pregunta qué documentos faltan. Una respuesta rápida solo ayuda si distingue póliza, asegurado, beneficiario y condición del contrato. [La página de canales de atención de Caixa Seguridade](https://www.caixaseguridade.com.br/Paginas/CanaisDeAtendimento.aspx) separa las vías por ramo y ofrece rutas para abrir o seguir un siniestro y para elevar una queja. Esa separación reduce el riesgo de que un caso de vida termine en el guion residencial. El coste alternativo es mantener especialistas y canales telefónicos, pero ese coste compra revisión cuando los datos no bastan.
+
+[El área de cliente](https://www.caixaseguridade.com.br/Paginas/AreaDoCliente.aspx) muestra que el autoservicio cubre consulta de póliza, pagos, siniestro, validación de boleto y cambios de domicilio según el producto. [El aviso de privacidad](https://www.caixaseguridade.com.br/Paginas/AvisodePrivacidade.aspx) explica que verificar identidad sirve para prevenir fraude. Por eso no mediría solo cuántas respuestas salen por chat. Registraría la póliza consultada, la versión del documento, si el beneficiario pudo subir el soporte, el tiempo hasta expediente completo y las reaperturas a siete días. Un caso cerrado por el bot que vuelve por un documento omitido cuenta como fallo de resolución.
+
+La decisión razonable es ampliar orientación documental en preguntas estables y mantener revisión humana para exclusiones, beneficiarios con datos discordantes o coberturas disputadas. Compararía cohortes equivalentes por producto y canal. Si bajan las solicitudes incompletas sin subir reclamaciones ni recontactos, el flujo merece escala. Si cae el tiempo de primera respuesta pero no el tiempo total de pago, el cuello está en validación o documentación y la inversión debería ir ahí. El indicador de calidad debería tener una muestra de expediente revisada por un segundo analista, con fecha de vigencia visible. Así se distingue una respuesta correcta por casualidad de una respuesta que sigue la regla contractual actual. También separaría el número de casos orientados al canal correcto del número de siniestros aceptados o pagados, porque son etapas y responsables diferentes. El piloto tendría que conservar un registro de qué dato faltaba cuando se devolvió un expediente. Si las devoluciones bajan pero suben correcciones posteriores, el flujo automatizado solo trasladó el error a una etapa menos visible.
 
 ## Qué autorizaría en la siguiente renovación
 

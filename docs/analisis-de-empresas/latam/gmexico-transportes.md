@@ -4,7 +4,7 @@ seo_title: GMéxico Transportes · El diésel que cuesta mover una carga
 description: GMXT instaló Trip Optimizer en 361 locomotoras en dos años. Cómo separar el efecto de ajustar la potencia del de llenar mejor los vagones.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -169,6 +169,16 @@ La [nota de costes de operación](https://gmxt.mx/wp-content/uploads/2026/10/3TR
 El cálculo intermedio mantiene el gasto conjunto de 2025 por tonelada-kilómetro neta y lo multiplica por el volumen de 2026. El resultado ronda los 7.990 millones de pesos. Con esa convención, 411,6 millones del incremento se asocian al volumen. Los 427,3 millones restantes recogen todo lo que haya cambiado en el gasto por unidad de transporte, desde la tarifa de combustible hasta la distancia que se recorre sin carga.
 
 El siguiente documento que buscaría es la liquidación mensual del combustible por terminal. Separaría los litros suministrados a locomotoras de los que se destinan a otros vehículos y ajustaría por existencias en depósitos al principio y al final del mes. Comprar antes de una subida puede incrementar el efectivo pagado en septiembre y reducir el coste del consumo de octubre. La fecha de la factura puede alejarse de la del viaje.
+
+## El piloto automático debe ahorrar combustible en una ruta comparable
+
+GMXT declara Trip Optimizer en locomotoras guía y lo presenta como una herramienta para regular potencia según topografía. [El informe anual de 2023](https://gmxt.mx/wp-content/uploads/2024/05/Reporte_Anual_2023_GMXT-ENG.pdf#page=113) documenta 275 locomotoras con Trip Optimizer y una mejora del rendimiento de combustible de 6,12 a 3,76 litros por mil toneladas-kilómetro brutas entre 1999 y 2023. El ahorro no puede inferirse de esa cobertura. Debe compararse el consumo de viajes con carga y retorno vacío, en corredores, pendientes y pesos equivalentes.
+
+[La calculadora de emisiones de GMXT](https://gmxt.mx/es/calculadora-de-emisiones/) permite contrastar una carga y una ruta ferroviaria con el transporte por camión, pero no mide el efecto de Trip Optimizer. Si el consumo por tonelada-kilómetro neta mejora, el efecto puede venir de conducción asistida, más carga por locomotora, menos marcha en vacío o cambio en combustible. La alternativa a instalar más equipos puede ser mejorar despacho y consolidación de carga para evitar retornos vacíos.
+
+El ejemplo operativo es una locomotora asignada a un corredor con pendientes. El piloto automático modula potencia, pero una comparación válida debe registrar tonelaje, longitud del tren, detenciones, clima, horario, retorno sin carga y tiempo de entrega. El cambio debe competir con mejoras de despacho y consolidación de carga, que pueden reducir esperas o retornos vacíos sin instalar otro equipo.
+
+Mediría litros por mil toneladas-kilómetro netas, puntualidad, velocidad, tiempo en ralentí, peso transportado y litros del retorno vacío. Compararía locomotoras emparejadas y normalizaría por ruta. Si baja combustible sin deteriorar puntualidad ni seguridad, ampliaría a rutas comparables. Si la mejora desaparece al incluir espera y retorno, atacaría la programación del tren antes de equipar más unidades. La calculadora sirve para plantear un contrafactual de transporte, no para medir el ahorro del piloto. La ruta final, el tipo de carro y el peso deben coincidir con el manifiesto real. Para verificar combustible, usaría litros abastecidos por locomotora y cerraría depósitos al inicio y final del período. Si el ahorro por tonelada-kilómetro desaparece al incluir retornos vacíos, la siguiente inversión debería ir a consolidación de carga y programación. Si el consumo baja pero puntualidad cae, probaría otro perfil de pendiente antes de desplegar en toda la red.
 
 ## La ruta a la que destinaría el próximo equipo
 

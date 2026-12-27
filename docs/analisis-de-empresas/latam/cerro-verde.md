@@ -4,7 +4,7 @@ seo_title: Cerro Verde · Más mineral y cien kilos menos de cobre
 description: Cerro Verde modeló el equilibrio entre mineral procesado y cobre recuperado. Cómo interpretar el aumento de hasta el 6,5 % que comunicó el equipo.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ Ahora aceleramos la planta. Entran 1.100 toneladas de la misma ley, pero la recu
 ## Cuánto pesa el concentrado en el negocio
 
 La minera peruana Cerro Verde registró ingresos de 4.728,3 millones de dólares en 2025 y un beneficio bruto de 2.166 millones. En 2024 había facturado 4.238,3 millones. [Estados financieros, página 10 del PDF](https://www.cerroverde.pe/pdf/Estados-Financieros-2025.pdf#page=10).
+
+<figure>
+  <img src="/assets/images/cerro-verde/contexto.jpg" width="720" height="480" loading="lazy" decoding="async" alt="Vista satelital de los dos tajos de Cerro Verde y el depósito de relaves al norte">
+  <figcaption>Cerro Verde desde Landsat 8, el 19 de noviembre de 2016. Al norte de los dos tajos se distingue el depósito de relaves. Una parte del cobre acaba allí. Para medir esa pérdida, el operador necesita la masa y la ley de los relaves.<br><small><a href="https://commons.wikimedia.org/wiki/File:Cerro_Verde_mine_Peru.jpg">NASA · Landsat 8, Operational Land Imager</a> · <a href="https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA">Dominio público (EE. UU.)</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/cuentas.html", anim_shell="on") }}
 
@@ -164,6 +169,16 @@ Reservaría una campaña de dureza diferente para comprobar la estabilidad de la
 La [alianza de Cerro Verde y Sedapar](https://www.cerroverde.pe/cerro-verde-y-sedapar-formalizan-alianza-estrategica-para-el-desarrollo-sostenible-de-arequipa-291) contempla una ampliación condicionada a que se supere la capacidad de tratamiento de La Enlozada. Se plantea tratar 1.200 litros por segundo adicionales con una inversión aproximada de 419 millones de dólares bajo la modalidad de Obras por Impuestos. Es un proyecto de saneamiento condicionado a la demanda. Ni la capacidad anunciada está automáticamente a disposición del molino ni esa inversión mide el coste de decidir su ritmo.
 
 En la prueba de planta fijaría para cada turno el agua nueva que podía utilizar y el volumen que volvió del proceso anterior. Dos turnos pueden llegar al mismo consumo total combinando fuentes muy distintas. Una recomendación que dependa de recuperar más agua de la disponible quedaría registrada como inviable, aunque el cálculo metalúrgico fuese correcto. La decisión de ampliar la prueba correspondería a operaciones con el visto bueno de los responsables de agua y relaves.
+
+## La recuperación debe compararse con mineral y agua equivalentes
+
+El caso de optimización de concentrado necesita separar el efecto de control de proceso del efecto del mineral que entra al circuito. La página de [la modificación ambiental propuesta por Cerro Verde](https://www.cerroverde.pe/pdf/Material-informativo-segunda-MEIA-D-2025.pdf#page=3) plantea elevar capacidad de concentradoras de 408.000 a 420.000 toneladas diarias y sumar 500 litros por segundo de agua residual tratada sin aumentar agua fresca. La alternativa de ajustar molienda o reactivos puede elevar recuperación, pero también aumentar energía, relaves o consumo de agua.
+
+[La memoria anual de 2024](https://www.cerroverde.pe/pdf/Memoria-Anual-2024-y-anexos.pdf#page=49) informa un promedio de 1 metro cúbico por segundo reutilizado desde La Enlozada y un caudal de ingreso promedio de 1,81 metros cúbicos por segundo en esa planta. [El reporte de sostenibilidad](https://www.cerroverde.pe/assets/img/publicaciones/reporte%20de%20sostenibilidad%202024-FINAL.pdf#page=132) diferencia permisos de agua superficial, subterránea y tratada. Esa distinción importa porque una campaña con mayor tonelaje no es equivalente si cambia la proporción de agua recirculada, la dureza del mineral o la ley de cabeza. El punto de comparación debe incluir mineralogía y condiciones hídricas, no solo toneladas molidas.
+
+Una prueba operativa puede seguir lotes de mineral parecidos por dureza, cobre y molibdeno, con horas de operación asignadas a control y referencia. [La sección de gestión del agua](https://www.cerroverde.pe/ministro-de-energia-y-minas-realiza-visita-a-cerro-verde-en-arequipa-311) sitúa La Enlozada dentro de un sistema de represas, plantas de tratamiento y conducción. [El ejemplo de innovación de Cerro Verde](https://www.cerroverde.pe/cerro-verde-recibe-su-onceava-patente-de-indecopi-por-innovacion-en-su-proceso-productivo-244) muestra que cambios mecánicos de mantenimiento también pueden acortar una intervención, antes de tocar el modelo de proceso.
+
+Publicaría recuperación de cobre y molibdeno, ley de concentrado, toneladas por hora, kWh por tonelada, metros cúbicos de agua fresca y tratada, y metal perdido en relaves. Si la recuperación mejora sin mover esos costes ni degradar seguridad, ampliar la estrategia a otra campaña comparable. Si solo sube al procesar mineral más favorable, no atribuiría la diferencia al control. Si el límite real es capacidad o agua, priorizaría desatascos y reciclaje antes de comprar otra capa de optimización. Para que la comparación sea repetible, cada turno debe conservar muestras de cabeza y relave con hora, frente de mina y dureza estimada. El laboratorio puede verificar la ley y la recuperación metalúrgica antes de cerrar el cálculo. También compararía disponibilidad de bombas y celdas, porque una detención parcial modifica el tonelaje por hora sin que el algoritmo haya cambiado. Si la mejora requiere más reactivo, incluiría precio y residuo generado. Un resultado que sube recuperación a costa de un gasto energético o de agua mayor puede ser una elección válida, pero debe presentarse como intercambio explícito y no como eficiencia sin coste.
 
 ## El límite de la extrapolación anual
 

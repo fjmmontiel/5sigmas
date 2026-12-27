@@ -4,7 +4,7 @@ seo_title: Cerro Verde · More ore and a hundred kilos less copper
 description: Cerro Verde modelled the trade-off between ore throughput and copper recovery. How should we read the team's reported gain of up to 6.5%?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ Now we speed up the plant. It takes in 1,100 tonnes of the same grade, but recov
 ## How much concentrate contributes
 
 Peruvian miner Cerro Verde reported revenue of $4,728.3 million in 2025 and gross profit of $2,166 million. Revenue in 2024 had been $4,238.3 million. [Financial statements, PDF page 10](https://www.cerroverde.pe/pdf/Estados-Financieros-2025.pdf#page=10).
+
+<figure>
+  <img src="/assets/images/cerro-verde/contexto.jpg" width="720" height="480" loading="lazy" decoding="async" alt="Satellite view of the two Cerro Verde pits and the tailings pond to the north">
+  <figcaption>Cerro Verde seen from Landsat 8 on 19 November 2016. The tailings pond lies north of the two pits. Some of the copper ends up there. Operators need both the mass and the copper grade of the tailings to measure that loss.<br><small><a href="https://commons.wikimedia.org/wiki/File:Cerro_Verde_mine_Peru.jpg">NASA · Landsat 8, Operational Land Imager</a> · <a href="https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA">Public domain (US)</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/cerro-verde/cuentas.html", anim_shell="on") }}
 
@@ -147,6 +152,16 @@ I would reserve a campaign of different hardness to check recommendation stabili
 The [Cerro Verde and Sedapar partnership](https://www.cerroverde.pe/cerro-verde-y-sedapar-formalizan-alianza-estrategica-para-el-desarrollo-sostenible-de-arequipa-291) includes expansion conditional on exceeding treatment capacity at La Enlozada. It contemplates an extra 1,200 litres a second at an estimated US&#36;419 million under the Works for Taxes scheme. This is a sanitation project contingent on demand. The announced capacity is not automatically available to the mill and the investment does not measure the cost of setting its pace.
 
 In plant trials I would fix each shift’s available fresh supply and the volume returned from previous processing. Two shifts can reach identical total consumption from very different sources. I would record a recommendation requiring more recovered water than available as infeasible even if the metallurgical calculation was right. Operations would decide on extending the trial with approval from water and tailings managers.
+
+## Recovery must be compared with equivalent ore and water conditions
+
+The concentrate-optimization case must separate process-control effects from changes in ore entering the circuit. [Cerro Verde’s proposed environmental modification](https://www.cerroverde.pe/pdf/Material-informativo-segunda-MEIA-D-2025.pdf#page=3) calls for increasing concentrator capacity from 408,000 to 420,000 tonnes per day and adding 500 litres per second of treated wastewater without increasing freshwater requirements. A grinding or reagent change may raise recovery but also increase energy, tailings or water use.
+
+[The 2024 annual report](https://www.cerroverde.pe/pdf/Memoria-Anual-2024-y-anexos.pdf#page=49) reports an average reuse of 1 cubic metre per second from La Enlozada and average inflow of 1.81 cubic metres per second at that plant. [The sustainability report](https://www.cerroverde.pe/assets/img/publicaciones/reporte%20de%20sostenibilidad%202024-FINAL.pdf#page=132) distinguishes permitted surface, groundwater and treated-water supplies. That matters because a higher-tonnage campaign is not comparable if recycled-water share, ore hardness or head grade changes. The baseline must include mineralogy and water conditions, not just tonnes milled.
+
+An operating trial could follow comparable ore lots by hardness, copper and molybdenum, assigning operating hours to the adjusted control and reference. [The water-management section](https://www.cerroverde.pe/ministro-de-energia-y-minas-realiza-visita-a-cerro-verde-en-arequipa-311) places La Enlozada within a system of reservoirs, treatment plants and conveyance infrastructure. [Cerro Verde’s innovation example](https://www.cerroverde.pe/cerro-verde-recibe-su-onceava-patente-de-indecopi-por-innovacion-en-su-proceso-productivo-244) shows that mechanical maintenance changes can also shorten an intervention before changing the process model.
+
+I would publish copper and molybdenum recovery, concentrate grade, tons per hour, kWh per ton, freshwater and treated-water cubic metres, and metal lost to tailings. If recovery improves without shifting those costs or weakening safety, expand to another comparable campaign. If it rises only on more favourable ore, do not attribute the difference to control. If capacity or water is the real limit, prioritize debottlenecking and recycling before buying another optimization layer. To make the comparison repeatable, each shift should retain head and tailings samples with timestamps, mine face and estimated hardness. The lab can verify grade and metallurgical recovery before the calculation is closed. I would also compare pump and cell availability because a partial outage changes hourly throughput without any model change. If the gain requires more reagent, include its price and resulting residue. Higher recovery at the cost of more energy or water may be a valid choice, but it should be shown as an explicit trade-off rather than cost-free efficiency. The operator should keep the reference circuit and the adjusted setting under the same ore campaign when possible. Otherwise the attribution remains a directional signal, not proof of the control change.
 
 ## The limit of annual extrapolation
 

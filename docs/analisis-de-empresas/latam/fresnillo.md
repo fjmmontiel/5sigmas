@@ -4,7 +4,7 @@ seo_title: Fresnillo · ¿Quién responde al aviso en la cabina?
 description: Fresnillo usa IA para detectar microsueños en las minas de México. El tiempo entre la alerta y la respuesta permite evaluar su utilidad.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -68,6 +68,11 @@ En [el parte de producción de octubre de 2026](https://www2.fresnilloplc.com/me
 ## Qué aporta la cámara
 
 El sistema SAFTE con ReadiWatch estima el riesgo a partir de los patrones de sueño y los ritmos circadianos. El sistema de cabina, DSS, aplica visión artificial e IA para buscar señales de fatiga, microsueños y distracción durante la conducción. Fresnillo también comunica que los turnos más cortos presentaron menor riesgo según su análisis. [Estudio de la compañía, página 83](https://www.fresnilloplc.com/media/jwggz1pk/fresnillo-annual-report-2025-web.pdf#page=83).
+
+<figure>
+  <img src="/assets/images/fresnillo/contexto.jpg" width="1280" height="862" loading="lazy" decoding="async" alt="Camión de transporte minero cargado en Bingham Canyon, Utah">
+  <figcaption>Camión de acarreo en Bingham Canyon, Utah, en 2008. En el caso de Fresnillo, el tiempo entre la alerta en cabina y la respuesta incluye encontrar un punto seguro para detener un vehículo cargado. La cámara por sí sola no determina cuándo se puede parar.<br><small><a href="https://commons.wikimedia.org/wiki/File:Haul_truck%2C_Bingham_Canyon_mine.jpg">Greg Goebel</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 Si cambian a la vez los turnos y la tecnología, ¿qué parte de la mejora se le puede atribuir a la cámara? Empezaría por las horas al volante. Diez incidentes en diez mil horas y seis en cinco mil parecen una mejora si uno cuenta sucesos. Por cada mil horas, la tasa pasa de uno a 1,2.
 
@@ -168,6 +173,16 @@ Compararía dos formas de prestar la misma cobertura aprobada por el equipo de s
 Con 315 viajes evitados quedan 15.000 dólares para cambios de coordinación. Si cada zona necesita mantener equipos duplicados por encima de esa cantidad, la distribución cuesta más aunque reduzca trayectos. El resultado económico no decide qué cobertura es aceptable.
 
 Excluiría de esa comparación cualquier organización de guardias que el equipo de seguridad no considere equivalente. En las que queden, un viaje compartido entre dos áreas se asignaría una sola vez. Si el mismo vehículo transporta una pieza y un relevo, el ahorro imputable al segundo destino es la distancia y el tiempo que se pueden eliminar sin alterar el primero. Para comprobarlo usaría los recorridos y facturas del proveedor de transporte junto a los partes de trabajo.
+
+## La señal de fatiga debe activar una respuesta humana segura
+
+Fresnillo informó que durante el primer semestre de 2023 inició un piloto de gestión de fatiga en Herradura y Juanicipio. [El informe intermedio de 2023, página 19](https://www.fresnilloplc.com/media/04npuv5h/010823-fres-1h23-interim-report-final.pdf#page=19) dice que la tecnología monitorizaba la calidad del sueño de los trabajadores con el objetivo de reducir accidentes, aumentar productividad y promover un estilo de vida saludable. El informe no presenta una tasa de mejora atribuible al piloto ni describe una alerta en cabina. También reporta dos accidentes mortales de contratistas en el semestre. Esa cifra hace más importante el control preventivo, pero no demuestra que la fatiga causara esos accidentes.
+
+La decisión razonable es evaluar el piloto como un control de salud y seguridad, no convertir el objetivo declarado en un resultado ya alcanzado. [La página de salud de Fresnillo](https://www.fresnilloplc.com/sustainability/health/) define una estrategia multidisciplinaria para proteger la salud física, mental y social de la plantilla y prevenir riesgos laborales. [La página de Our People](https://www2.fresnilloplc.com/sustainability/our-people/) describe su foco estratégico en atraer, desarrollar y retener talento, con participación, colaboración y responsabilidad. Esas páginas hablan de marcos de gestión y personas, no de los resultados del piloto de fatiga.
+
+[La página de seguridad](https://www.fresnilloplc.com/sustainability/safety/) presenta una cultura preventiva basada en liderazgo, rendición de cuentas, gestión de riesgos y aprendizaje entre funciones. [La política de sostenibilidad](https://www.fresnilloplc.com/sustainability/our-approach/sustainability-policy/) compromete a Fresnillo a involucrar a sus trabajadores en identificar, medir y controlar riesgos y peligros. Aplicaría esos principios al piloto con revisión conjunta de salud ocupacional, responsables de operación y representantes de trabajadores. La alternativa de limitar jornadas puede reducir exposición horaria, aunque no aborda por sí sola trastornos del sueño ni sustituye atención clínica.
+
+Para decidir si ampliar el sistema, registraría cobertura de trabajadores, horas monitorizadas, recomendaciones recibidas, evaluaciones realizadas y cambios operativos acordados, junto con horas de trabajo, incidentes y ausencias. Compararía periodos y centros con exposición semejante y documentaría otros cambios concurrentes, sin atribuir causalidad a una tecnología de monitoreo. Una mejora sería verificable si baja la exposición a turnos con fatiga, se realizan intervenciones de salud a tiempo y no aumentan incidentes ni carga para otros equipos. Si el seguimiento identifica riesgo pero la operación no puede cambiar turnos ni ofrecer atención, primero habría que resolver esa capacidad. La información de sueño requiere acceso limitado, finalidad explícita y revisión de errores antes de cualquier uso laboral individual. Un buen indicador de actividad del sistema no basta si no produce una acción segura y confidencial.
 
 ## El turno que termina sin registro
 

@@ -4,7 +4,7 @@ seo_title: Fresnillo · Who responds to the alert in the cab?
 description: Fresnillo uses AI to detect microsleeps at its mines in Mexico. The time from alert to response offers a way to assess how useful the system is.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -51,6 +51,11 @@ In [its October 2026 production report](https://www2.fresnilloplc.com/media/lb1o
 ## What the camera adds
 
 The SAFTE system with ReadiWatch estimates risk from sleep patterns and circadian rhythms. The in-cab system, DSS, uses computer vision and AI to look for fatigue, microsleeps and distraction while driving. Fresnillo also reports that its analysis found lower fatigue risk on shorter shifts. [Company case study, page 83](https://www.fresnilloplc.com/media/jwggz1pk/fresnillo-annual-report-2025-web.pdf#page=83).
+
+<figure>
+  <img src="/assets/images/fresnillo/contexto.jpg" width="1280" height="862" loading="lazy" decoding="async" alt="Loaded haul truck at the Bingham Canyon mine in Utah">
+  <figcaption>A haul truck at Bingham Canyon, Utah, in 2008. In the Fresnillo case, the time from an in-cab alert to a response includes finding a safe place to stop a loaded vehicle. The camera alone cannot determine when that stop is possible.<br><small><a href="https://commons.wikimedia.org/wiki/File:Haul_truck%2C_Bingham_Canyon_mine.jpg">Greg Goebel</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption>
+</figure>
 
 If both shift lengths and technology change, how much improvement can be attributed to the camera? I would start with hours behind the wheel. Ten incidents in ten thousand hours followed by six in five thousand look like an improvement when counting events. Per thousand hours, the rate goes from one to 1.2.
 
@@ -151,6 +156,16 @@ I would compare two ways to provide identical coverage approved by the safety te
 At 315 trips avoided, $15,000 remain for coordination changes. If duplicate equipment across zones costs more, distribution costs more despite fewer journeys. Financial results do not determine acceptable coverage.
 
 I would exclude any roster the safety team does not consider equivalent. For the remaining options a trip shared across two areas would count once. If a vehicle carries both a part and a relief driver, the saving attributable to the second destination is the distance and time removable without affecting the first. I would reconcile the transport supplier’s trip records and invoices with the work logs.
+
+## A fatigue signal must trigger a safe human response
+
+Fresnillo reported starting a fatigue-management pilot at Herradura and Juanicipio in the first half of 2023. [The 2023 interim report, page 19](https://www.fresnilloplc.com/media/04npuv5h/010823-fres-1h23-interim-report-final.pdf#page=19) says the technology monitored workers’ sleep quality with the aim of reducing accidents, increasing productivity and promoting a healthier lifestyle. The report gives no improvement rate attributable to the pilot and does not describe an in-cab alert. It also reports two fatal contractor accidents during the half year. That figure makes preventive controls especially relevant, but it does not show that fatigue caused those accidents.
+
+The sound decision is to assess the pilot as a health and safety control, not present its stated aim as an achieved result. [Fresnillo’s Health page](https://www.fresnilloplc.com/sustainability/health/) defines a multidisciplinary approach to protecting workers’ physical, mental and social health and preventing workplace risks. [The Our People page](https://www2.fresnilloplc.com/sustainability/our-people/) describes a strategic focus on attracting, developing and retaining talent, with participation, collaboration and accountability. Those pages discuss management frameworks and people, not outcomes from the fatigue pilot.
+
+[The Safety page](https://www.fresnilloplc.com/sustainability/safety/) presents a preventive culture based on leadership, accountability, risk management and cross-functional learning. [The Sustainability Policy](https://www.fresnilloplc.com/sustainability/our-approach/sustainability-policy/) commits Fresnillo to involving workers in identifying, measuring and controlling risks and hazards. I would apply those principles to the pilot through joint review by occupational health, operations managers and worker representatives. Shorter shifts are an alternative that can reduce exposure time, though they do not address sleep disorders on their own or replace clinical care.
+
+To decide whether to expand the system, I would record worker coverage, monitored hours, recommendations received, assessments completed and agreed operating changes, alongside work hours, incidents and absences. Compare periods and sites with similar exposure and document concurrent changes without attributing causality to monitoring technology. Improvement would be verifiable if exposure to fatigued shifts falls, health interventions happen on time and incidents or workload for other crews do not increase. If monitoring identifies risk but operations cannot change shifts or provide care, that capacity must be addressed first. Sleep data requires restricted access, a clear purpose and correction of errors before any individual employment use. System activity alone is not enough if it does not lead to a safe and confidential action.
 
 ## The shift ending without a record
 

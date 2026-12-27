@@ -4,7 +4,7 @@ seo_title: Inbursa · Who starts the clock on a new account?
 description: Apoint reports a 96% cut in Inbursa opening times. What the supplier measured and how long customers need before they can use their account.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -47,6 +47,11 @@ The bank can make another comparison internally. The reader credited with the sa
 ## What a machine can read
 
 Consider proof of address. In its [Cuenta efe requirements](https://apps.inbursa.com/PrInMo/PrInMoCuEf1.html), Inbursa asks for a document no more than three months old. Automated reading can extract an address and a date. Before accepting that date, the process must establish whether it refers to issue, billing period or payment deadline.
+
+<figure>
+  <img src="/assets/images/inbursa/contexto.jpg" width="1280" height="1526" loading="lazy" decoding="async" alt="A Fujitsu desktop document scanner with an input tray">
+  <figcaption>A Fujitsu desktop scanner photographed in 2005. The time it takes a sheet to travel through the device has a clear start and finish. An Inbursa customer opening an account also waits for corrections and activation.<br><small><a href="https://commons.wikimedia.org/wiki/File:Dokumentenscanner.jpg">Clemens Pfeiffer, Wien</a> · <a href="https://creativecommons.org/licenses/by/1.0/">CC BY 1.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/inbursa/fechas.html", anim_shell="on") }}
 
@@ -145,6 +150,16 @@ At four hours, the change looks dramatic, but verify whether the clock ends at �
 The contract test records timestamps by stage, first-submission completeness, rework, confirmed fraud, false positives, overturned declines and cost per account. Keep product, channel and complexity mix comparable. Apoint also publishes a data-capture error figure but no protocol for the 96%. This is supplier evidence, not an independent evaluation or an AI-only attribution.
 
 The next contract can require an auditable cohort and before/after calculations with stable definitions. If total cycle time falls without more errors or fraud, extend. If OCR speeds up but approval does not, renegotiate scope and price. If no baseline is supplied, do not use 96% to approve savings. Base the decision on cost per correct, active account.
+
+## A faster application still has to produce a correct account
+
+Apoint’s Inbursa case describes a shorter document cycle, but the vendor figure alone does not show how many applications become active accounts. The decision must separate document reading, identity checks, fraud controls, approval and activation. [InburCuenta’s official brochure](https://www.inbursa.com/sites/gfi/seguridad) says the payroll account can be managed through the app and portal, while [Inbursa’s global contract](https://www.inbursa.com/sites/gfi/mtu) says digital banking instructions remain subject to the customer’s express instruction. Extracting fields from an ID does not finish the job.
+
+A practical test would include complete files and deliberately mismatched CURP, name or address records. Measure minutes from first submission to an active account, corrections per file, false declines and confirmed fraud. Keep product, customer and channel mix comparable. If the vendor times only document reading, the 96 percent improvement can coexist with the same review and signature wait.
+
+Risk controls can also interrupt a route that looks smooth. [Inbursa’s MTU guidance](https://www.inbursa.com/sites/gfi/transferencias) explains that customers set limits for digital transfers and certain service payments. [Its transfer guide](https://www.inbursa.com/sites/gfi/document/folleto-inburcuenta.pdf#page=1) describes traceable references and a security wait after registering a new beneficiary. Those controls can add time by design. Removing them to improve a median would transfer risk to the account holder.
+
+[The bank’s security page](https://www.inbursa.com/sites/gfi/document/clausulado-global-pf.pdf#page=1) tells customers to verify that messages and sites are official and not to share sensitive information. For pilot renewal I would require auditable files and a cost measure per correct, active account with no later correction. If total time falls without worsening fraud, reversed declines or repeat contacts, the next product could be added. If OCR improves but approval does not, renegotiate scope to fund the validation desk. I would not treat the vendor percentage as savings until the cohort and exact start and end of the clock are known. I would also require an independent sample before expanding the process across products, branches, service channels and customer groups nationwide, with documented exception handling. The test cohort should include applicants who abandoned the form and customers with valid documents in a different format. Excluding them would inflate average speed and omit the people most likely to need support. A risk reviewer can compare extracted fields with the original document before activation. That double check costs time but creates a measurable baseline for reducing it later. The useful comparison should publish both median and 90th-percentile cycle time because a good average can conceal a long tail of clarification or impersonation cases. It should also report how many applicants switched to a branch or phone channel before their account became active. That is part of the end-to-end customer cost. The flow should also preserve a clear explanation for an applicant when it rejects a field or asks for a correction. A blank field can mean a reading error, an unreadable document, data the customer does not have or a different format. Each cause needs a different action. Review failures by document type and vendor, and make sure the customer can resume without uploading everything again. If recovery does not work, time saved at the start can be lost in a second capture. Scaling depends on resolving the complete file with fraud controls, not processing more pages per hour. A supervisor should retain the original image, extracted value and correction event for a sampled audit.
 
 ## What I would change in the next contract
 

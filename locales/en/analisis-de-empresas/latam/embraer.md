@@ -4,7 +4,7 @@ seo_title: Embraer · Which part is worth expediting?
 description: Smart Planning helps Embraer forecast shortages and excess parts. Which order to expedite when two suppliers determine the assembly date.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -41,6 +41,11 @@ The [2024 filing with the SEC](https://www.sec.gov/Archives/edgar/data/1355444/0
 ## Timing matters as much as quantity
 
 The bill of materials says what a particular model and configuration require. The assembly schedule adds when it is needed. Two identical items in stock may be reserved for different customers’ orders. A third may be at the receiving dock awaiting document checks.
+
+<figure>
+  <img src="/assets/images/embraer/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Embraer EMB-120ER Brasilia beside the heavy maintenance hangar at Wagga Wagga">
+  <figcaption>An Embraer EMB-120ER Brasilia beside the maintenance hangar at Wagga Wagga, Australia, in April 2014. The next outstanding job matters when deciding whether to expedite a part. An early delivery changes little if another task keeps the aircraft on the ground longer.<br><small><a href="https://commons.wikimedia.org/wiki/File:Embraer_EMB-120ER_Brasilia_%28N510KT%29_parked_at_the_REX_heavy_maintenance_hangar_at_Wagga_Wagga_Airport.jpg">Bidgee</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/au/">CC BY-SA 3.0 AU</a></small></figcaption>
+</figure>
 
 In our example, the two B parts arrive on Thursday. If the first shift that needs them starts on Wednesday, the order arrives late even though the weekend inventory report shows enough stock. I would ask the dashboard to display a ready-for-assembly date alongside the estimated arrival date.
 
@@ -147,6 +152,16 @@ Embraer reports &#36;167.9 million in 2025 capital expenditure across commercial
 In its [third-quarter 2026 results](https://embraer.com/media-center/en/?detail=33864&mediatype=Not%C3%ADcias) the company reported &#36;627.7 million of adjusted free cash flow excluding Eve. Among the reasons it cited customer payments before delivery. Linking any improvement in cash management to the dashboard would require separating those receipts from payments to suppliers and tracking which payment dates changed after an accepted recommendation.
 
 I would add buyer time spent validating alerts and the cost of keeping connections current to the development contract. Once the system is running I would measure the expense of adding a supplier with different formats. If a second aircraft family can use the data without another manual reconciliation, the same saving per shipment will cover more of the next rollout.
+
+## Smart Planning should anticipate critical parts without bloating inventory
+
+Smart Planning covers purchases and production-part inventory, so success should mean a part is available when the line needs it, not that an alert was issued. [Embraer’s inventory strategy](https://embraer.com/media/pmepft3m/annual-sustainability-report-2025-_-embraer-2505.pdf?rmode=pad&v=1dcec580e506820#page=132) says it shares long-term plans with suppliers for critical materials to anticipate needs and reduce line-disruption risk. The trade-off is tied-up capital and excess stock. Bringing a purchase forward can prevent a shortage while increasing inventory if the forecast does not materialize.
+
+A long-lead part that blocks an assembly station is the operating example. The dashboard can warn that available stock will fall below need, but the buyer must check supplier orders, safety stock, repair returns and programme consumption. [ONEChain](https://www.embraer.com/corporate-suppliers-supplier-relationship-management/en) integrates supplier operations and standardizes processes. [Supplier quality requirements](https://www.embraer.com/suppliers/quality-requirements/en/) call for a quality-management system that sustains product and process improvement. A dashboard recommendation still needs to connect to a documented action and timely receipt.
+
+The decision is to start with materials that have long lead times, a history of interruptions and few substitutes. [The 2025 supplier council](https://www.embraer.com/media-center/pt?detail=22512&mediatype=NEWS) addressed digitalization and resilience, while [the Bharat Forge agreement](https://www.embraer.com/media-center/en/?detail=26116&mediatype=NEWS) illustrates sourcing diversification for forged materials. A second source does not remove qualification, transit or quality risks.
+
+I would track assembly-station hours lost to shortages, expedite shipments, inventory days, obsolete excess, critical-part coverage, alert acceptance and actual receipt date. Keep a comparable programme without the recommendation and check whether improvements began before rollout. If shortages and urgent freight fall without obsolete stock rising, expand. If only stock rises, restrict purchases to parts with a confirmed supplier and a documented line-stop risk. To prevent the measure from rewarding early buying, calculate inventory days of supply by family and the value left unused at programme close. Compare each forecast with the actual need date and quantity received, not the supplier’s promise date. A rejected alert is useful evidence when the buyer records why, such as an approved substitute or design revision. Keeping that history supports learning without turning every recommendation into an automatic order.
 
 ## The quarter-end buying decision
 

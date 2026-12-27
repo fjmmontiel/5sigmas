@@ -4,7 +4,7 @@ seo_title: Cemex · What happened in the Balcones mills
 description: Cemex credits AI with about 93,000 additional tons at Balcones. How to reconcile pilot productivity with electricity per ton and sales.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -158,6 +158,16 @@ I would deduct sensor maintenance, tuning for each product, training time and in
 The last third of that example comes with a specific bill. If each of those 31,000 tonnes ties up &#36;40 of cost, the plant has committed &#36;1.24 million. At a 9% annual funding cost and a wait of sixty days, carrying that balance costs about &#36;18,345. The principal would be recovered when the customer pays. The financing expense has already been incurred.
 
 There is a second consequence if the cement occupies the only silo suitable for the next order. The plant manager may have to slow grinding just as a customer needs an urgent shipment. To decide whether producing ahead of sales is worthwhile, I would also value the margin on orders left waiting for the silo to empty.
+
+## A plant pilot needs energy, quality and safety on the same scorecard
+
+Cemex reported a 6 percent productivity improvement in its Smart Operations pilot, but that figure only supports a scaling decision if process control and savings are measured together. [Cemex’s results summary](https://www.cemex.com/documents/44331/9507144/cemex-integrated-report-2025-eng.pdf/1d772d6d-a90f-1cc3-7e94-e8d55277899f?download=true&t=1777266425397&version=1.0#page=13) gives the percentage. [The operations data-science role](https://jobs.cemex.com/job/San-Pedro-Garza-Garc%C3%ADa-%28CEN%29-OPERATIONS-AI-DATA-SCIENTIST-NLE-66215/1461961533/) distinguishes Smart Operations from the OPTIMITIVE investment and states aims to improve energy use and production efficiency. The initiatives should not be combined as if they were one experiment, and the result should not be attributed entirely to a model.
+
+The concrete decision is to start with process stages where the pilot has clear levers, such as raw mill, kiln and finish mill, and record quality and energy limits before enabling adjustments. [The industrial transformation role](https://jobs.cemex.com/job/San-Pedro-Garza-Garc%C3%ADa-%28CEN%29-CONSULTANT-INDUSTRIAL-TECHNOLOGIES-NLE-66215/1462364733) for production optimization, predictive maintenance, asset health, safety computer vision and quality optimizers. Operators need the ability to recognize when a recommendation is infeasible because of a raw-material change or equipment maintenance.
+
+A production recipe change that increases tons per hour is an operating example. The gain may be real while specific energy use, chemical variation or operating risk worsens. [Cemex’s process specialist role](https://jobs.cemex.com/job/Monterrey-%28CEN%29-SR-PROCESS-SPECIALIST-NLE-64000/1457306833) calls for validating models with data, confirming plant readiness and checking yield, heat and power use, quality stability and safety against a baseline.
+
+I would track good tons per hour, kWh per ton, thermal fuel, deviation from the chemical target, downtime, operator overrides and safety events. Compare shifts with the same fuel and feed mix, and distinguish saleable output from held or reprocessed material. If productivity rises without an energy or quality penalty, expand to another plant and repeat the trial. If the 6 percent depends on one feed mix or a different loading profile, keep the pilot bounded and first adjust the models and operating procedures.
 
 ## Three destinations for the next investment
 

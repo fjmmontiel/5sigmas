@@ -4,7 +4,7 @@ seo_title: Rede D’Or · Moving an appointment opens another slot
 description: Rede D’Or uses AI to manage missed visits and tests. Two weeks of appointments show when moving a booking forward means more people can be seen.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ My working hypothesis is that notice explains more of the value here than accura
 ## What patients can already do
 
 Rede D’Or’s [appointment management service](https://www.rededorsaoluiz.com.br/gerenciar-agenda) offers three paths. Confirmation retains the slot, cancellation frees it and rescheduling lets the patient choose another. Easier access to those options can reduce recorded absences with no change in completed visits. Some people who previously stayed away now give notice.
+
+<figure>
+  <img src="/assets/images/rede-dor/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="An empty medical-office waiting room">
+  <figcaption>Context photograph. An empty medical-office waiting room. Booking and reminders should help patients reach care with less friction.<br><small><a href="https://commons.wikimedia.org/wiki/File:Doctor%20office%20waiting%20room.jpg">Kurt Kaiser</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
 
 I would start by comparing the cost of improving the cancellation link with the cost of using AI to prioritise calls. The first helps people who never make a high-risk list. The second can help when bookings exceed the team’s calling capacity. The two can work together. Before paying for both I would measure what remains unresolved after making cancellation easier.
 
@@ -147,6 +152,16 @@ For full-year 2025, [investment on that basis](https://wp.rededorsaoluiz.com.br/
 These figures leave spending on missed-visit prediction unidentified. To estimate it I would request scheduling changes, model usage costs, messaging contracts and additional coordination hours separately. Building capacity would enter the decision only where another consultation requires extra space or displaces another activity.
 
 Across hospitals I would distinguish newly opened floors from stable room capacity. A new clinic can generate many first visits on its own and reduce waiting. I would start with stable units to estimate the scheduling change and assess separately how much the tool helps fill new facilities.
+
+## An appointment slot is freed only when the patient confirms the change
+
+Rede D’Or already offers a concrete appointment journey involving Dora, scheduling and advance preparation. [Digital check-in](https://www.rededorsaoluiz.com.br/check-in-digital) lets a patient confirm registration and insurance details and sign documents in the app before arriving. That may reduce reception work, although the page does not claim a measured reduction in waits or missed visits. The result depends on the patient seeing a reminder, being able to respond and finding a suitable appointment.
+
+[The appointment page](https://www.rededorsaoluiz.com.br/marcar-consulta) lets patients search by specialty or doctor and choose a unit, date and time. [The patient area](https://www.rededorsaoluiz.com.br/paciente/paciente/home/) brings together bookings, exams, specialists and results. [The exam-booking path](https://www.rededorsaoluiz.com.br/paciente/marcar-exame/exame) separates that task from a clinician appointment. [Rede D’Or’s Dora explanation](https://www.rededorsaoluiz.com.br/categoria/artigo/voce-ja-conhece-a-dora-agende-consultas-exames-e-muito-mais) describes booking, reminders, rescheduling and cancellations through WhatsApp. The useful mechanism is not a friendlier conversation but a closed loop between patient intent and available capacity. A confirmed cancellation should return the slot to the schedule, and a rescheduled visit should cancel the old appointment.
+
+A practical test would compare clinics and specialties with similar demand. Measure completed cancellations, no-shows, hours until a slot is offered again, check-in time, duplicate bookings and patients who still needed to call. A slot released hours ahead can be reused. One returned after the original time cannot recover that capacity. The alternative is phone handling, useful for exceptions or digital-access barriers but costly and limited by opening hours.
+
+I would expand the automated flow if no-shows fall and actual slot reuse rises without worsening insurance errors, accessibility or repeat calls. Keep human support for clinical priority, complex authorizations or mobility assistance. If metrics improve only at check-in and not attendance, adjust reminders and release rules before buying more automation. The measurement should respect differences in specialty and location. A cardiology visit with specific preparation does not have the same substitution window as a routine appointment, and an insurance-dependent slot may take longer to reassign. I would therefore report recovered slots by service type and hours between cancellation and a new booking. Keep phone or in-person help available when a patient cannot verify details in the app. If a slot is released but the next patient does not meet coverage requirements, the schedule has not converted it into used capacity. Review the result with reception teams as well as product owners because front-desk changes can alter where waiting time appears. A shorter digital step is useful only if it improves the patient’s full visit. I would also separate patient benefit from clinic benefit. A cancellation can free a chair, equipment and staff, but a new appointment requiring another room may not fit the same slot. The record should retain specialty, site, duration and preparation requirements before offering the time again. Urgent cases must follow clinical protocols rather than the order in which automated replies arrive. Automation can clear administrative work while leaving clinical priority and protected appointments to authorized staff. A weekly review can compare released capacity with slots actually reused and check whether any patient was moved into an unsuitable service window.
 
 ## Which service to try next
 

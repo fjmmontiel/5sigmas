@@ -4,7 +4,7 @@ seo_title: Cemex · Qué pasó en los molinos de Balcones
 description: Cemex atribuye unas 93.000 toneladas adicionales a la IA en Balcones. Cómo conciliar la productividad del piloto con la electricidad por tonelada y las ventas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -175,6 +175,16 @@ Restaría el coste de mantener los sensores, la puesta a punto de cada producto,
 Al último tercio de ese ejemplo le corresponde una factura muy concreta. Si cada una de las 31.000 toneladas inmoviliza 40 dólares de coste, la fábrica ha comprometido 1,24 millones de dólares. Con un coste financiero anual del 9 % y una espera de sesenta días, mantener ese saldo cuesta unos 18.345 dólares. El principal se recuperaría al cobrar la venta. El gasto financiero ya se ha consumido.
 
 Hay una segunda consecuencia si el cemento ocupa el único silo que admite el producto del pedido siguiente. El jefe de planta puede verse obligado a frenar la molienda justo cuando aparece un comprador con prisa. Para decidir si merece la pena fabricar antes de vender, valoraría también el margen de los pedidos que se quedan esperando a que se vacíe el silo.
+
+## Un piloto de planta necesita energía, calidad y seguridad en el mismo tablero
+
+La empresa reportó un 6 por ciento de mejora de productividad en el piloto de Smart Operations, pero la cifra solo sirve para decidir si se conserva el control del proceso junto con el ahorro. [El resumen de resultados de Cemex](https://www.cemex.com/documents/44331/9507144/cemex-integrated-report-2025-eng.pdf/1d772d6d-a90f-1cc3-7e94-e8d55277899f?download=true&t=1777266425397&version=1.0#page=13) da ese porcentaje. [El perfil de ciencia de datos de operaciones](https://jobs.cemex.com/job/San-Pedro-Garza-Garc%C3%ADa-%28CEN%29-OPERATIONS-AI-DATA-SCIENTIST-NLE-66215/1461961533/) distingue Smart Operations de la inversión en OPTIMITIVE y plantea mejorar consumo energético y producción. No conviene sumar ambas iniciativas como si fueran un solo experimento ni atribuir todo el resultado a un modelo.
+
+La decisión concreta es empezar por las etapas donde el piloto tiene palancas claras, como molino de crudo, horno y molino de acabado, y registrar límites de calidad y energía antes de activar ajustes. [El perfil de transformación industrial](https://jobs.cemex.com/job/San-Pedro-Garza-Garc%C3%ADa-%28CEN%29-CONSULTANT-INDUSTRIAL-TECHNOLOGIES-NLE-66215/1462364733) para optimización de producción, mantenimiento predictivo, estado de activos, visión de seguridad y optimizadores de calidad. La intervención necesita operadores capaces de reconocer cuándo el sistema recomienda una condición inviable, por ejemplo por cambio de materia prima o equipo en mantenimiento.
+
+El ejemplo operativo es una modificación de receta que aumenta toneladas por hora. La mejora puede ser real y aun así elevar consumo específico, variación química o riesgos de operación. [El perfil de especialista de proceso de Cemex](https://jobs.cemex.com/job/Monterrey-%28CEN%29-SR-PROCESS-SPECIALIST-NLE-64000/1457306833) exige validar modelos con datos, confirmar que la planta esté lista y comprobar contra una línea base las variaciones de rendimiento, consumo de calor y electricidad, estabilidad de calidad y seguridad.
+
+Mediría toneladas buenas por hora, kilovatios-hora por tonelada, combustible térmico, desviación del objetivo químico, paradas, anulaciones del operador y eventos de seguridad. Compararía turnos con el mismo combustible y mezcla de insumos y separaría producción vendible de material retenido o reprocesado. Si la productividad sube sin deterioro energético ni de calidad, expandiría a otra planta y repetiría la prueba. Si el 6 por ciento depende de una sola mezcla o de una carga distinta, mantendría el piloto acotado y ajustaría primero los modelos y los procedimientos de operación.
 
 ## Tres destinos para la siguiente inversión
 
