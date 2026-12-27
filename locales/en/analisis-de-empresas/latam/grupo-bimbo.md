@@ -4,7 +4,7 @@ seo_title: Grupo Bimbo · The rule that changed yesterday
 description: Grupo Bimbo describes an AI agent for policy searches in GB On. A delivery problem tests whether it retrieves the rule currently in force.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ This return is fictional. I would use it to test a project Grupo Bimbo describes
 ## A network of more than 54,000 routes
 
 The Mexican baking group reported net sales of 426,952 million pesos in 2025, up 4.6% year on year. Sales had been 331,051 million in 2020 and 219,186 million in 2015. The amounts are in nominal Mexican pesos. [Integrated report, pages 20 and 21](https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/IA25_GB_Celebramos_ESP_101226.pdf?VersionId=1n0VZWbzVR3vfVSTfmL2185QUXLLdcnt#page=20).
+
+<figure>
+  <img src="/assets/images/grupo-bimbo/contexto.jpg" width="1280" height="850" loading="lazy" decoding="async" alt="Labelled loaves in bags on a supermarket shelf in São Paulo">
+  <figcaption>Bagged bread in a São Paulo supermarket. To resolve the return in the Bimbo example, the driver has to identify the product, check the packaging damage and find the rule in force that day for that sales channel.<br><small><a href="https://commons.wikimedia.org/wiki/File:Bagged_loaves_of_bread_on_a_supermarket_shelf%2C_S%C3%A3o_Paulo.jpg">Wilfredo Rodríguez (Wilfredor)</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/ventas.html", anim_shell="on") }}
 
@@ -159,6 +164,14 @@ At 45 correct, more than half carry a risk of wrong instruction. Pause that cate
 Define accuracy as alignment with current policy, with a retrievable citation, in a specialist-reviewed sample. Record topic, country, document version, answer, time, escalation and operating result. Keep satisfaction separate from correctness. The corporate report gives initiative scale, not proof of impact on delivery staff, avoided errors or route savings.
 
 Expand the assistant only with sustained accuracy by policy type and a clear exception path. If access improves without skipped controls, add documents. If supervisor workload falls but product errors rise, narrow scope and refresh sources. Operations retains decisions about removing product, accepting a return or continuing the route.
+
+## The current instruction before an audit is planned
+
+Across a business with many routes, plants, and markets, a manual only helps when people can find the version that governs their task. Grupo Bimbo documented that problem in internal audit. Teams searched SharePoint repositories for procedures and templates, yet sometimes discovered late that they had written a report with an older template. The company created Audit Assist to answer questions about methodology, steps, and formats, and Comatrix to prepare risk and control matrices. Microsoft reports that Audit Assist cut audit planning time by 20%. Its [customer case study](https://www.microsoft.com/en/customers/story/26762-grupo-bimbo-microsoft-365-copilot) says the agents connect directly to approved SharePoint documentation. It also says a matrix that previously took about two full workdays can now be generated in seconds and refined in less than half a day.
+
+The operational choice was not simply to put a chat interface in front of documents. The agent uses SharePoint as its sole knowledge source and picks up updates when the quality team changes a procedure or template. That avoids maintaining a second library that could fall out of date. It also limits answers to approved internal material. For a routine question about the format for opening an audit, an immediate answer can avoid waiting for a quality specialist. For a complex finding, the answer is a starting point and the auditor still exercises judgment.
+
+The 20% result applies to audit planning time, according to the provider, and does not show the same improvement in every Bimbo process. It does not measure delivery questions, food safety, or access while a route is offline. I would therefore not transfer the figure to a driver’s manual. If the problem is an outdated instruction during a delivery, the simpler alternative may be a controlled copy with a recorded receipt date. If repeated searches and after-hours questions really delay work, an agent connected to the current repository may merit a trial. The adoption test should compare resolution time, use of the correct version, and later errors against the usual lookup process, with audit and delivery measured separately.
 
 ## The next policy to add
 

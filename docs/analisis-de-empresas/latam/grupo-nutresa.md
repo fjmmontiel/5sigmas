@@ -4,7 +4,7 @@ seo_title: Grupo Nutresa · Lo que ven las cámaras de 90 vehículos de reparto
 description: Grupo Nutresa instaló cámaras con IA en 90 vehículos. Por qué el tiempo al volante cambia la lectura de los avisos que recibe cada conductor.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -91,6 +91,11 @@ Entregaría al jefe de tráfico los dos cálculos. Con la distribución inicial 
 
 En otra sección del informe de 2024, Nutresa señala que exploró más de veinte usos de la IA. Entre ellos cita la creación de contenidos con IA generativa y la visión artificial para detectar somnolencia en conductores. El apartado de seguridad vial confirma el despliegue de cámaras y describe su finalidad general. Los dos textos dejan abierta la cuestión de qué funciones concretas estaban activadas en cada vehículo. [Casos explorados, página impresa 209](https://www.tmluc.com/wp-content/uploads/2025/06/informe-de-sostenibilidad-2024-grupo-nutresa.pdf#page=215) y [despliegue en cabina, página impresa 113](https://www.tmluc.com/wp-content/uploads/2025/06/informe-de-sostenibilidad-2024-grupo-nutresa.pdf#page=119).
 
+<figure>
+  <img src="/assets/images/grupo-nutresa/contexto.jpg" width="1280" height="964" loading="lazy" decoding="async" alt="Cámara junto al parabrisas de un turismo con una pantalla que muestra la carretera">
+  <figcaption>Cámara de carretera instalada en un Toyota Wish. La orientación del objetivo delimita qué se puede comprobar en la grabación. Para evaluar somnolencia en la flota de Nutresa habría que saber también qué señales del conductor recoge cada equipo.<br><small><a href="https://commons.wikimedia.org/wiki/File:Car_Dashcam.jpg">Danielrayyan09</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption>
+</figure>
+
 Para evaluar una función empezaría por saber en qué viajes estaba disponible. Si una cámara solo pudo observar 75 de las cien horas de un trayecto, distribuir las alertas entre todas las horas rebaja la frecuencia aparente. Si además faltan imágenes en determinadas condiciones de luz, comparar el día con la noche puede llevar a conclusiones equivocadas.
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-nutresa/cobertura.html", anim_shell="on") }}
@@ -174,6 +179,16 @@ Con 25, la carga de revisión puede exceder al centro de cuidado y diluir alerta
 El denominador es horas efectivas con cámara activa, segmentadas por conductor, ruta, turno y condición. Registrar alertas emitidas, confirmadas, descartadas, respuesta del conductor, evento posterior y calibración del equipo. Revisar incidentes por millón de km como métrica de resultado, sin atribuir cambios a cámara si cambian rutas, formación o volumen. El informe de Nutresa confirma 90 unidades y propósito preventivo, no el rendimiento.
 
 La flota amplía el sistema si caen incidentes o riesgo validado sin multiplicar falsas alarmas ni medidas disciplinarias injustas. Si las alertas aumentan y no anticipan eventos, corregir clasificación y sensores. Seguridad y representantes del personal deben acordar uso de vídeo y revisión. El objetivo es que un aviso convierta riesgo en intervención comprobable, no contabilizar notificaciones.
+
+## La ruta cambia cuando el dato llega a tiempo
+
+En Opperar, preparar una carga según una secuencia fija puede dejar kilómetros evitables cuando cambian los pedidos, las ventanas de entrega o las condiciones del trayecto. Grupo Nutresa informa que aplicó ruteo dinámico con datos en tiempo real y atribuye a esa medida 154.892 kilómetros menos recorridos y 128 toneladas de CO₂ equivalente evitadas. La [ficha de emisiones y cambio climático](https://data.gruponutresa.com/informes/2024/Ingles/Emissions-and-climate-change.pdf#page=2) describe el resultado como una optimización de rutas de transporte en la cadena de suministro. La escala importa para una decisión de distribución, pero el informe no publica el periodo exacto de comparación, el número de rutas participantes ni el coste de implantación. Por tanto, la cifra no basta para calcular un retorno por tienda o por camión.
+
+La lógica se entiende mejor al separar dos capas. La [memoria integrada de 2019](https://gruponutresa.com/wp-content/uploads/2020/04/informeintegrado2019gruponutresa.pdf#page=33) ya describía una torre de control que monitorizaba vehículos para apoyar la entrega dentro de los tiempos estipulados. En 2024, el [informe sobre transformación digital](https://data.gruponutresa.com/informes/2024/Ingles/Digital-transformation-and-cybersecurity.pdf#page=4) registra la fase inicial de un modelo de torre de control de transporte para mejorar visibilidad y control. El ruteo dinámico añade una decisión sobre el orden o recorrido usando datos recientes, mientras que la torre permite seguir la operación y detectar desviaciones. No son el mismo mecanismo ni la publicación confirma que toda la flota use ambas capacidades.
+
+La alternativa es conservar una secuencia estable y que despacho ajuste a mano cuando surge una excepción. Eso puede funcionar si las rutas son cortas, los pedidos previsibles o la señal de datos es incompleta. Si una nueva entrega obliga a cruzar la ciudad, el despachador puede preferir moverla a una ruta cercana en vez de mandar un vehículo de vuelta. La decisión debe incluir ventanas de cliente, capacidad y restricciones de alimentos, no solo distancia. El [manual sectorial de transporte limpio](https://data.gruponutresa.com/planeta/manual_transporte_limpio_vol3.pdf#page=240) documenta una opción complementaria en Opperar con 12 camiones refrigerados eléctricos, dos puntos de carga y recarga estimada de una hora y media por camión. Cambiar a esa flota puede tener sentido cuando la ruta y la recarga encajan, aunque no sustituye la secuenciación.
+
+Para validar el mecanismo, compararía kilómetros por entrega y puntualidad en rutas parecidas, registrando cambios manuales y carga real. La [información financiera de marzo de 2025](https://gruponutresa.com/wp-content/uploads/2025/05/Grupo-Nutresa_EF-Marzo-2025_Consolidados.pdf#page=8) identifica a Opperar como filial que presta servicios de transporte y logística, pero no ofrece resultados del algoritmo. Sin ese desglose, las cifras ambientales son evidencia de un resultado agregado, no prueba de que cada reordenamiento ahorre distancia ni de que el mismo ahorro se repita en otra zona.
 
 ## Qué se puede compartir entre rutas
 

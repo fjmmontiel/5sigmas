@@ -4,7 +4,7 @@ seo_title: Mercado Libre · La compradora que habría llegado sin el anuncio
 description: Engage+ ayuda a repartir el presupuesto de publicidad de Mercado Libre. Qué revela una prueba con compradores que habrían llegado sin ver el anuncio.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ La escena es ficticia, pero ilustra una decisión real de Mercado Ads. Su produc
 ## Un negocio que cobra por vender, financiar y dar visibilidad
 
 Mercado Libre reúne un mercado de productos, una red logística y servicios de pagos y crédito. En 2025 registró 28.893 millones de dólares estadounidenses en ingresos netos e ingresos financieros. En 2024 fueron 20.777 millones y en 2023, 15.107 millones. La cifra de 2025 creció un 39,1 % y recoge lo que la empresa reconoce como ingreso por sus actividades. El precio íntegro de cada artículo que vende un tercero sigue otra cuenta. [Formulario 10-K de 2025, actividad y resultados consolidados](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm).
+
+<figure>
+  <img src="/assets/images/mercado-libre/contexto.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="Furgoneta de reparto de Mercado Libre en una calle de Xalapa">
+  <figcaption>Vehículo de Mercado Libre en Xalapa, México, en febrero de 2023. El reparto deja una señal de que hubo un pedido. Para atribuirlo a la publicidad aún hay que estimar cuántos compradores habrían hecho el mismo pedido sin ver el anuncio.<br><small><a href="https://commons.wikimedia.org/wiki/File:Camioneta_de_mercadolibre_en_xalapa.jpg">Koffermejia</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
 
 La división de comercio aportó 16.294 millones de dólares en 2025 y la financiera, 12.599 millones. Entre las dos sumaron 8.116 millones más que en 2024. De ese incremento, 4.135 millones procedieron de comercio y 3.981 millones de servicios financieros. Aunque el primer negocio sigue siendo mayor, sus aportaciones al crecimiento estuvieron separadas por solo 154 millones. [Desglose de ingresos por actividad en el 10-K](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm).
 
@@ -172,6 +177,16 @@ Con 28 frente a 30, el control supera al expuesto en dos compradores por mil. Pa
 El protocolo fija unidad de aleatorización, ventanas de exposición y compra, compradores nuevos, exclusiones de compras recientes y presupuesto por grupo. Se reportan tamaño de muestra, conversiones, diferencia absoluta, intervalo de confianza y costo incremental. Un control que comparte anuncios por otros canales o cambia composición deja de ser contrafactual fiable. La guía explica control e incrementalidad, pero no publica condiciones específicas por campaña.
 
 La inversión se amplía cuando ventas incrementales verificadas generan margen después de medios, descuentos y devoluciones. Si el lift es pequeño o incierto, mantener una prueba acotada y mejorar diseño. Si el grupo control no está equilibrado, corregir medición antes de decidir. La IA cambia entrega y frecuencia; la evidencia económica sigue dependiendo del contrafactual y del valor real de cada compra nueva.
+
+## De la audiencia de compra a una venta atribuible
+
+Una marca que compra un anuncio cerca de una búsqueda de producto necesita distinguir interés de demanda incremental. Mercado Ads está ampliando la decisión desde el espacio publicitario dentro del marketplace hacia campañas que empiezan en otras plataformas y vuelven a medirse en la tienda. En su [lanzamiento de soluciones con TikTok y creadores](https://news.mercadolibre.com/creadores-de-contenido-mercado-libre-tiktok), Mercado Libre describe audiencias basadas en perfil de compra y seguimiento desde impresión hasta búsqueda de marca, visita a tienda oficial, carrito y conversión. La compañía ofrece más de siete millones de creadores conectados y dice que la primera etapa mide campañas de reconocimiento frente a consideración y conversión dentro del marketplace. Ese recorrido permite observar más que el clic, aunque la atribución por sí sola no prueba que la exposición causó la compra.
+
+El canal de autoservicio tiene otro problema operativo. Un vendedor pequeño puede no saber cuánto presupuestar para competir por visibilidad en su categoría. En los [resultados del segundo trimestre de 2026](https://news.mercadolibre.com/resultados-financieros-segundo-trimestre-2026), Mercado Libre dice que su asesor de IA llega por WhatsApp con recomendaciones automatizadas en tiempo real de presupuesto y ROAS, alcanzando decenas de miles de vendedores al mes. El mismo comunicado informa que los vendedores que adoptaron el orquestador de presupuesto para varias campañas aumentaron 63% frente al trimestre anterior y que los ingresos publicitarios crecieron 73% interanual en dólares. La [presentación de la era del commerce media](https://news.mercadolibre.com/era-del-commerce-media-mexico-2026) amplía esa lógica a streaming, redes sociales y web abierta, con medición que conecta exposición y compra. El crecimiento agregado sigue sin demostrar retorno para cada anunciante.
+
+Para una marca con presupuesto limitado, el consejo automático puede reducir la fricción de configurar campañas. La alternativa es mantener una campaña de búsqueda con puja y límite diarios definidos por el vendedor, o usar una campaña de alcance fuera de la tienda si la tarea es descubrimiento. El [anuncio de Mercado Ads en Cannes](https://news.mercadolibre.com/en/node/731) explica cómo la compañía conecta TikTok, creadores y el marketplace, mientras que el [reporte del tercer trimestre](https://news.mercadolibre.com/en/financial-results-3erd-quarter-2026) confirma que la oferta de medios de comercio se extendió a redes sociales y plataformas de streaming con datos de marketplace y medición. Son capas distintas, no una prueba de que una ubicación de anuncio en resultados siempre sea superior.
+
+La decisión cambiaría si la tienda ve búsquedas de marca y ventas crecer después de la campaña, pero no sabe cuántas habrían ocurrido sin ella. En ese caso reservaría un grupo elegible sin exposición y compararía compras por persona asignada, además del ROAS atribuido. El [comunicado sobre Engage+ en México](https://news.mercadolibre.com/resultados-financieros-primer-trimestre-2026) explica que el producto usa señales de compra para seleccionar audiencias. Esa selección vuelve especialmente importante el grupo de control, porque las personas con mayor afinidad podrían comprar de todas formas. Si el incremento no cubre el coste y el margen perdido, conservaría el límite original aunque suba el ROAS reportado. Los datos públicos describen herramientas y crecimiento de la plataforma, no un experimento causal de una campaña específica.
 
 ## El inventario que se agota el sábado
 

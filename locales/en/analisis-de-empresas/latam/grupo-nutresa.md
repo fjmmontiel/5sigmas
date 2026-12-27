@@ -4,7 +4,7 @@ seo_title: Grupo Nutresa · What cameras see in 90 delivery vehicles
 description: Grupo Nutresa installed AI cameras in 90 vehicles. Why time behind the wheel changes the interpretation of alerts received by each driver.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -73,6 +73,11 @@ I would give the dispatcher both calculations. Under the original distribution o
 ## What was installed and what was explored
 
 Elsewhere in the 2024 report, Nutresa says it explored over twenty uses of AI. They included generative AI for content and computer vision to detect driver drowsiness. The road safety section confirms the camera installations and describes their general purpose. The two accounts leave open which specific functions were active in each vehicle. [Uses explored, printed page 209](https://www.tmluc.com/wp-content/uploads/2025/06/informe-de-sostenibilidad-2024-grupo-nutresa.pdf#page=215) and [cab installations, printed page 113](https://www.tmluc.com/wp-content/uploads/2025/06/informe-de-sostenibilidad-2024-grupo-nutresa.pdf#page=119).
+
+<figure>
+  <img src="/assets/images/grupo-nutresa/contexto.jpg" width="1280" height="964" loading="lazy" decoding="async" alt="Dashboard camera in a car showing the road on its screen">
+  <figcaption>A road camera installed in a Toyota Wish. The lens orientation determines what the recording can establish. Assessing drowsiness in Nutresa’s fleet would also require knowing which driver signals each unit captures.<br><small><a href="https://commons.wikimedia.org/wiki/File:Car_Dashcam.jpg">Danielrayyan09</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption>
+</figure>
 
 To evaluate a feature I would first establish which journeys it covered. If a camera could observe only 75 of a hundred hours on a route, spreading alerts across all hours understates the observed rate. If footage is missing in certain lighting conditions, comparing day and night can also lead to the wrong conclusion.
 
@@ -157,6 +162,16 @@ At 25, review workload may overwhelm the care center and dilute serious alerts. 
 The denominator is active-camera driving hours, segmented by driver, route, shift and conditions. Record alerts issued, confirmed, dismissed, driver response, later event and calibration. Review incidents per million km as an outcome without attributing changes to cameras if routes, training or volume also changed. Nutresa’s report confirms 90 vehicles and preventive intent, not performance.
 
 Expand only if validated risk or incidents fall without multiplying false alerts or unfair discipline. If alerts rise without anticipating events, fix classification and sensors. Safety teams and worker representatives should agree on video use and review. The goal is for an alert to trigger a verifiable intervention, not simply count notifications.
+
+## When a route decision can use live operating data
+
+At Opperar, preparing a load in a fixed sequence can leave avoidable kilometres when orders, delivery windows, or road conditions change. Grupo Nutresa says it applied dynamic routing with real-time data and attributes 154,892 fewer kilometres travelled and 128 tonnes of CO₂ equivalent avoided to the measure. The [emissions and climate change brief](https://data.gruponutresa.com/informes/2024/Ingles/Emissions-and-climate-change.pdf#page=2) describes the result as optimising transport routes in the supply chain. The scale matters for a distribution decision, but the report does not publish the exact comparison period, participating route count, or implementation cost. The headline therefore cannot establish a return per store or truck.
+
+The operating logic is clearer when two layers are kept distinct. The [2019 integrated report](https://gruponutresa.com/wp-content/uploads/2020/04/informeintegrado2019gruponutresa.pdf#page=33) already described a control tower monitoring vehicles to support deliveries within scheduled times. In 2024, the [digital transformation report](https://data.gruponutresa.com/informes/2024/Ingles/Digital-transformation-and-cybersecurity.pdf#page=4) recorded the first phase of a transport control-tower model intended to improve visibility and control. Dynamic routing adds a decision about sequence or path using recent data, while the tower helps follow execution and spot deviations. They are different mechanisms, and the disclosure does not say that the whole fleet uses both capabilities.
+
+The alternative is to keep a stable sequence and let dispatchers adjust manually when an exception appears. That can work when routes are short, orders predictable, or data coverage incomplete. If a new delivery would send a truck across town, dispatch may move it to a nearby route instead of sending a vehicle back. The choice should account for customer windows, capacity, and food-handling constraints, not distance alone. The [clean freight transport manual](https://data.gruponutresa.com/planeta/manual_transporte_limpio_vol3.pdf#page=240) documents a complementary Opperar option with 12 electric refrigerated trucks, two charging points, and an estimated charge time of one and a half hours per truck. That fleet can fit when routes and charging windows align, though it does not replace route sequencing.
+
+To validate the mechanism, I would compare kilometres per delivery and on-time performance across similar routes, recording manual changes and actual load. The [March 2025 financial filing](https://gruponutresa.com/wp-content/uploads/2025/05/Grupo-Nutresa_EF-Marzo-2025_Consolidados.pdf#page=8) identifies Opperar as a transport and logistics subsidiary but provides no algorithm results. Without that breakdown, the environmental figures are evidence of an aggregate outcome, not proof that every reordering saves distance or that the same saving will recur in another region.
 
 ## What travels across routes
 

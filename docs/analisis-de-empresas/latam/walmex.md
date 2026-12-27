@@ -4,7 +4,7 @@ seo_title: Walmex · Las seis botellas que solo existen en el ordenador
 description: Cómo Walmex probó Smart Receiving para elegir qué artículos contar y cómo estimar los errores que quedaron fuera de las alertas.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -179,6 +179,16 @@ Con seis, el piloto deja 14 discrepancias fuera del conteo priorizado. No se deb
 Para evaluar el piloto, fijar DC, proveedor, tipo de artículo y periodo. Registrar alertas, diferencias verificadas, falsos positivos, falsos negativos, minutos por recuento, ajustes de inventario, faltantes y merma. Medir exactitud por unidad de medida y valor, no solo el total de artículos señalados. El informe de Walmex confirma objetivo y carácter piloto, pero no ofrece estas tasas ni un comparador.
 
 Expandir Smart Receiving exige más discrepancias útiles encontradas por hora de trabajo, sin subir falsos ajustes ni faltantes de bajo riesgo. Si detecta volumen pero confunde caja y pieza, corregir catálogo antes de confiarle el orden de conteo. La decisión de modificar existencias conserva validación humana y trazabilidad. Solo después de comparar tiendas o centros equivalentes se estima el ahorro neto y el efecto en disponibilidad.
+
+## La botella cuenta solo cuando está en el estante
+
+En una tienda, que una caja haya llegado al edificio no significa que la botella esté disponible para quien la busca. Walmex separa la visibilidad de inventario de la disponibilidad total, que define como el producto físicamente en el anaquel y no simplemente en la tienda o en la trastienda. En el [reporte del cuarto trimestre de 2025](https://files.walmex.mx/upload/files/2025/ES/Trimestral/4T25/WALMEX_4T25_BMV.pdf#page=3), la empresa vincula la disponibilidad con tres elementos conectados: mapa de tienda, inventario en tiempo real y gestión de inventario. También comunicó una mejora de 130 puntos base en disponibilidad total frente al trimestre anterior. Ese es el resultado observable, mientras que la publicación atribuye la mejora a varias palancas, entre ellas mejor ejecución y coordinación de equipos. No permite asignar los 130 puntos a una sola herramienta.
+
+La decisión de recuento debe seguir la ubicación y el estado de la mercancía. Si el sistema marca seis botellas en el backroom pero el anaquel está vacío, el recuento de recibo no resuelve el quiebre. Hay que comprobar si la caja se recibió, si fue ubicada y si el producto se repuso. Con el mapa de tienda y la visibilidad de inventario, el equipo puede escoger la siguiente acción con una secuencia más precisa. La alternativa es recorrer pasillos y revisar ubicaciones manualmente. Ese método sigue siendo necesario cuando el registro no coincide con la observación física o cuando el escaneo no identifica la caja correcta.
+
+La dirección de Walmex ya había dicho en el [reporte del cuarto trimestre de 2024](https://files.walmex.mx/upload/files/2024/ES/Trimestral/4T24/WALMEX_4T24_BMV.pdf#page=3) que el comercio electrónico creció 20% ese año y que la compañía seguía invirtiendo en plataformas para sostenerlo. Ese antecedente explica por qué la disponibilidad en tienda también importa para surtir pedidos digitales desde sucursales, pero no prueba que la mejora de anaquel haya provocado crecimiento de ventas digitales. La secuencia de decisión es más modesta: localizar la unidad, confirmar el recuento, reponer cuando exista producto y corregir el registro si el físico y el sistema difieren.
+
+El dato de 130 puntos básicos ayuda a decidir si merece escalarse la coordinación entre mapa, inventario y gestión, pero no reemplaza un diagnóstico por tienda. Una tienda con anaqueles vacíos por retraso de proveedor no se arregla moviendo una unidad desde la trastienda. Mediría disponibilidad total junto con faltantes por causa, tiempo de reposición y diferencia entre inventario registrado y recuento físico. Si la mejora solo aparece al agregar categorías o tiendas distintas, mantendría la revisión local antes de ampliar el proceso. Así se conserva el conteo manual como control para discrepancias y se utiliza la visibilidad de datos para priorizar dónde mirar primero.
 
 ## Del centro de distribución a la tienda
 

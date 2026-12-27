@@ -4,7 +4,7 @@ seo_title: Mercado Libre · The shopper who would have arrived without the ad
 description: Engage+ helps allocate advertising budgets on Mercado Libre. What a test can reveal about people who would have bought without seeing the ad.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -27,6 +27,11 @@ The scene is fictional, but it illustrates a real decision at Mercado Ads. Its E
 ## A business that earns from selling, financing and visibility
 
 Mercado Libre brings together a marketplace, a logistics network, payments and lending. Net revenues and financial income reached US&#36;28.893 billion in 2025, up from US&#36;20.777 billion in 2024 and US&#36;15.107 billion in 2023. The 2025 figure rose 39.1% and measures what the company recognises as income from its activities. The full value of products sold by third parties is a separate measure. [2025 Form 10-K, business and consolidated results](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm).
+
+<figure>
+  <img src="/assets/images/mercado-libre/contexto.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="A Mercado Libre delivery van on a street in Xalapa">
+  <figcaption>A Mercado Libre vehicle in Xalapa, Mexico, in February 2023. A delivery provides evidence of an order. Crediting it to advertising still requires an estimate of how many shoppers would have placed the same order without seeing the ad.<br><small><a href="https://commons.wikimedia.org/wiki/File:Camioneta_de_mercadolibre_en_xalapa.jpg">Koffermejia</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
 
 Commerce contributed US&#36;16.294 billion in 2025 and fintech US&#36;12.599 billion. Together they added US&#36;8.116 billion compared with 2024. Commerce accounted for US&#36;4.135 billion of that increase and fintech for US&#36;3.981 billion. Although commerce remains the larger business, the two contributions to growth were only US&#36;154 million apart. [Revenue breakdown by activity in the 10-K](https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm).
 
@@ -155,6 +160,16 @@ At 28 versus 30, control leads by two buyers per thousand. Pause expansion and c
 Set randomization unit, exposure and purchase windows, new-buyer definition, recent-purchase exclusions and budget by group. Report sample size, conversions, absolute difference, confidence interval and incremental cost. A control exposed through other channels or with a different mix is not a reliable counterfactual. The guide explains control and incrementality but publishes no campaign-specific conditions.
 
 Increase spend when verified incremental sales generate margin after media, discounts and returns. If lift is small or uncertain, keep a bounded test and improve design. If groups are unbalanced, fix measurement before deciding. AI changes delivery and frequency; the economics still depend on a counterfactual and the actual value of each new purchase.
+
+## From purchase-intent audiences to attributable sales
+
+A brand buying an ad near a product search needs to separate interest from incremental demand. Mercado Ads is extending the decision from ad inventory inside the marketplace to campaigns that start on other platforms and are measured back in the store. In its [TikTok and creator solutions launch](https://news.mercadolibre.com/creadores-de-contenido-mercado-libre-tiktok), Mercado Libre describes audiences based on purchase profiles and tracking from impression to branded search, official-store visit, cart, and conversion. The company says it has more than seven million connected creators and that the first phase measures awareness campaigns against consideration and conversion inside the marketplace. That journey observes more than a click, but attribution alone does not prove that exposure caused a purchase.
+
+Self-service advertisers face a different operating problem. A small seller may not know how much budget to set to compete for visibility in a category. In its [second-quarter 2026 results](https://news.mercadolibre.com/resultados-financieros-segundo-trimestre-2026), Mercado Libre says its AI Advisor reaches sellers on WhatsApp with automated, real-time budget and ROAS recommendations, at tens of thousands of sellers per month. The release also says sellers adopting the multi-campaign budget orchestrator grew 63% quarter over quarter and advertising revenue rose 73% year over year in US dollars. The [commerce media strategy announcement](https://news.mercadolibre.com/era-del-commerce-media-mexico-2026) extends that logic to streaming, social networks, and the open web, with measurement connecting exposure and purchase. Aggregate growth still does not establish a return for each advertiser.
+
+For a brand with a limited budget, automated advice can reduce the friction of setting up campaigns. The alternative is to keep a search campaign with a seller-defined bid and daily cap, or run an off-site reach campaign when the goal is discovery. The [Mercado Ads Cannes announcement](https://news.mercadolibre.com/en/node/731) explains how the company connects TikTok, creators, and the marketplace, while the [third-quarter report](https://news.mercadolibre.com/en/financial-results-3erd-quarter-2026) confirms that its commerce-media offer extended to social and streaming platforms using marketplace data and measurement. These are separate layers, not evidence that a search-result ad placement is always better.
+
+The decision should change if branded searches and sales rise after a campaign but the seller cannot tell how many would have happened anyway. In that case I would reserve an eligible group without exposure and compare purchases per assigned person as well as attributed ROAS. The [Engage+ Mexico announcement](https://news.mercadolibre.com/resultados-financieros-primer-trimestre-2026) explains that the product uses purchase signals to select audiences. That makes a control group especially important because people with stronger affinity may have bought anyway. If incremental sales do not cover the cost and lost margin, I would keep the original cap even when reported ROAS rises. Public disclosures describe tools and platform growth, not a causal test of a particular campaign.
 
 ## The Saturday stockout
 

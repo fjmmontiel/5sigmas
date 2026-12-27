@@ -4,7 +4,7 @@ seo_title: Grupo Bimbo · La norma que cambió ayer
 description: Grupo Bimbo describe un agente de IA para consultar políticas en GB On. Una devolución permite probar si el sistema encuentra la versión vigente.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ Esta devolución es ficticia. La usaría para evaluar un proyecto que Grupo Bimb
 ## Una red de más de 54.000 rutas
 
 El grupo panificador mexicano declaró ventas netas de 426.952 millones de pesos en 2025, un 4,6 % más que un año antes. En 2020 había facturado 331.051 millones y en 2015, 219.186 millones. Son cifras nominales en pesos mexicanos. [Informe integrado, páginas 20 y 21](https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/IA25_GB_Celebramos_ESP_101226.pdf?VersionId=1n0VZWbzVR3vfVSTfmL2185QUXLLdcnt#page=20).
+
+<figure>
+  <img src="/assets/images/grupo-bimbo/contexto.jpg" width="1280" height="850" loading="lazy" decoding="async" alt="Panes embolsados y etiquetados en un supermercado de São Paulo">
+  <figcaption>Pan embolsado en un supermercado de São Paulo. Para resolver la devolución del ejemplo de Bimbo, la persona que reparte debe identificar el producto, comprobar el daño en el envase y encontrar la regla vigente ese día para ese canal de venta.<br><small><a href="https://commons.wikimedia.org/wiki/File:Bagged_loaves_of_bread_on_a_supermarket_shelf%2C_S%C3%A3o_Paulo.jpg">Wilfredo Rodríguez (Wilfredor)</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/latam/grupo-bimbo/ventas.html", anim_shell="on") }}
 
@@ -176,6 +181,14 @@ Con 45 correctas, más de la mitad deja riesgo de instrucción errónea. Pausar 
 La medición define exactitud como respuesta alineada con política vigente, con cita recuperable, en una muestra revisada por especialistas. Registrar tema, país, versión documental, respuesta, tiempo, escalado y resultado operativo. La métrica de satisfacción se mantiene separada de corrección. El reporte corporativo da escala de iniciativas, no prueba de impacto en repartidores, errores evitados ni ahorro de ruta.
 
 Extender el asistente requiere precisión sostenida en cada tipo de política y una ruta clara para excepciones. Si mejora el acceso sin omitir controles, añadir más documentos. Si baja la carga de preguntas pero suben errores de producto, restringir alcance y actualizar fuentes. El responsable de operaciones conserva la decisión de retirar mercancía, aceptar devolución o seguir ruta.
+
+## La instrucción vigente antes de cerrar una auditoría
+
+En una operación con muchas rutas, plantas y mercados, el manual solo ayuda si la persona encuentra la versión que rige para su tarea. Grupo Bimbo documentó ese problema en auditoría interna. Sus equipos consultaban procedimientos y plantillas en repositorios de SharePoint, pero podían descubrir tarde que habían redactado un informe con una plantilla antigua. La compañía creó Audit Assist para resolver dudas sobre metodología, pasos y formatos, y Comatrix para preparar matrices de riesgo y control. Microsoft publicó que Audit Assist redujo en 20% el tiempo de planificación de auditorías. La [descripción del caso de Microsoft](https://www.microsoft.com/en/customers/story/26762-grupo-bimbo-microsoft-365-copilot) precisa que el equipo conectó los agentes directamente con la documentación aprobada en SharePoint y que una matriz que antes tardaba cerca de dos días ahora aparece en segundos para que el auditor la refine en menos de medio día.
+
+La decisión operativa importante no fue simplemente poner un chat frente a documentos. El agente usa SharePoint como única fuente de conocimiento y recibe la actualización cuando el equipo de calidad cambia una plantilla o procedimiento. Esa elección evita mantener otra biblioteca que pueda quedarse desfasada. También limita el alcance de la respuesta a material interno aprobado. Para una consulta rutinaria sobre el formato de apertura de una auditoría, contestar de inmediato evita esperar a un especialista de calidad. Para una conclusión sobre un hallazgo complejo, la respuesta sirve como punto de partida y el criterio sigue en manos del auditor.
+
+El resultado del 20% corresponde a la fase de planificación de auditorías, según el proveedor, y no demuestra una mejora equivalente en cada proceso de Bimbo. Tampoco mide consultas de reparto, seguridad alimentaria ni acceso sin conexión en una ruta. Por eso no trasladaría la cifra al manual que lleva un conductor. Si el problema es una instrucción desactualizada durante una entrega, la alternativa más sencilla puede ser distribuir una copia controlada y registrar su fecha de recepción. Si las búsquedas repetidas y las dudas fuera de horario sí retrasan la ejecución, un agente conectado al repositorio vigente puede merecer la prueba. El criterio de adopción sería comparar tiempo de resolución, uso de la versión correcta y errores posteriores con el proceso de consulta habitual, separando auditoría de reparto.
 
 ## La siguiente política que incorporaría
 

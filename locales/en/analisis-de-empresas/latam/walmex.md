@@ -4,7 +4,7 @@ seo_title: Walmex · The six bottles that exist only on screen
 description: How Walmex piloted Smart Receiving to prioritise stock counts and how to estimate discrepancies that went undetected.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -162,6 +162,16 @@ At six, the pilot leaves 14 discrepancies outside prioritized counting. Do not s
 To evaluate the pilot, fix distribution center, supplier, item type and period. Record alerts, verified differences, false positives, false negatives, count minutes, stock adjustments, shortages and shrink. Measure accuracy by unit and value, not just total flagged items. Walmex’s report confirms objective and pilot status but gives no rates or comparator.
 
 Expand Smart Receiving only if useful discrepancies found per labor hour rise without more false adjustments or low-risk stockouts. If it finds volume but confuses cases and pieces, fix the catalog before relying on its count ranking. Stock changes retain human validation and traceability. Estimate net savings and availability only after comparing equivalent stores or centers.
+
+## A bottle counts as available only on the shelf
+
+In a store, a case arriving at the building does not mean a shopper can find a bottle. Walmex distinguishes inventory visibility from total availability, which it defines as the product physically on the shelf rather than merely somewhere in the store or backroom. In its [fourth-quarter 2025 report](https://files.walmex.mx/upload/files/2025/ES/Trimestral/4T25/WALMEX_4T25_BMV.pdf#page=3), the company connects availability to three elements: the store map, real-time inventory visibility, and inventory management. It also reported a 130-basis-point improvement in total availability versus the prior quarter. That is the observable result, while the disclosure attributes it to several levers, including better execution and team coordination. It does not assign all 130 basis points to one tool.
+
+A counting decision has to follow both the location and state of the goods. If the system shows six bottles in the backroom while the shelf is empty, a receiving count does not fix the stockout. Someone must confirm that the case was received, placed, and replenished. With the store map and inventory visibility, a team can choose the next action with a more precise sequence. The alternative is to walk the aisles and check locations by hand. That method remains necessary when the record disagrees with physical observation or a scan does not identify the right case.
+
+Walmex management had already said in its [fourth-quarter 2024 report](https://files.walmex.mx/upload/files/2024/ES/Trimestral/4T24/WALMEX_4T24_BMV.pdf#page=3) that e-commerce grew 20% that year and that the company was continuing to invest in platforms to support it. That context explains why store availability also matters when branches fulfil digital orders, but it does not prove that better shelf availability caused digital sales growth. The operating sequence is more modest: locate the unit, confirm the count, replenish when stock exists, and correct the record if physical stock and the system disagree.
+
+The 130-basis-point figure can help decide whether coordination among store maps, inventory, and management merits scaling, but it cannot replace a store-level diagnosis. A shelf empty because a supplier delivery is late will not be fixed by moving a unit from the backroom. I would measure total availability alongside cause-coded stockouts, replenishment time, and the gap between recorded inventory and physical counts. If the improvement appears only after aggregating different categories or stores, I would retain local review before expanding the process. That keeps manual counting as a control for discrepancies and uses data visibility to decide where to look first.
 
 ## From distribution centre to store
 
