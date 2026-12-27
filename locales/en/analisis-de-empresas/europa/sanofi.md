@@ -5,7 +5,7 @@ description: Manufacturing · Comparing batch performance · Internal work · Fi
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -172,6 +172,22 @@ In manufacturing, the distribution of results deserves similar attention. An ave
 A useful office comparison can retain the same set of questions and ask reviewers to assess whether the delivered work met the same acceptance criteria. The organization should include time spent by the requester and reviewer, plus support time when a source or permission is missing. Where the work is eventually completed through the old procedure, that effort remains part of the assisted path's cost.
 
 The result can be reported as cost per accepted task and the fraction of started tasks that reach acceptance within the observation period. Reporting both prevents a low cost on easy completed cases from obscuring a backlog of difficult cases. A follow-up period can capture corrections after acceptance. The business decision then rests on the full workload and quality of the result, with separate figures for functions whose tasks differ materially.
+
+## How much time SimpLY saves by the time a batch is released
+
+SimpLY learns from past and current batches to recommend adjustments intended to raise yield and reduce raw-material use. In France and Singapore, Sanofi says it analysed more than 13,000 Lovenox/Clexane batches and estimates about €10 million in annual savings from process improvements [2025 French universal registration document on consolidated sustainability](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-sanofi-urd.pdf#page=50). The figure comes from the company’s internal batch-performance analysis, not an independent calculation. To understand the mechanism, a reader needs the denominator, included batches and whether savings compare input material or total cost.
+
+The company describes a manufacturing network producing 2 billion medicine and vaccine doses each year across 37 sites, with advanced analytics used to improve assets, yields and supply reliability [pharmaceutical manufacturing and supply network](https://www.sanofi.com/en/our-science/manufacturing-and-supply). That scale makes a small per-batch improvement valuable, but also magnifies differences between products, sites and processes. A result from one anticoagulant cannot be multiplied across the network. The right decision is to validate by site and product family first, keeping quality and release limits unchanged during measurement.
+
+In 2024, Sanofi’s regulatory report described SimpLY as a solution that learns from historical and current batch performance and aims for higher yields [2024 annual report on AI and industrial yields](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2024-01-01-form-20-f-2024-en.pdf#page=28). A model can identify parameters associated with a higher-yield batch, but association does not establish that a parameter caused the improvement. Input mix, environment or equipment time may explain part of the result. Each recommended change should therefore be logged, tested under a protocol and compared with similar batches that retain conventional control.
+
+Lower material use could affect environmental performance, but the physical baseline matters. Sanofi says it aims to assess AI’s energy, carbon, water and waste impacts and describes manufacturing resource efficiency [environmental impact criteria for AI](https://www.sanofi.com/en/magazine/ai-in-healthcare/environmentally-responsible-ai). If the system improves yield, the useful measure is compliant product per kilogram of input, alongside energy and emissions per released dose. Material savings may be offset by extra cleaning cycles, testing or rework. The published case does not break down those trade-offs, so higher yield does not automatically mean a net footprint reduction.
+
+Pharmaceutical quality creates a clear alternative. Sanofi’s global manual defines audits and regulatory readiness within its quality system and requires deviations to be investigated and documented [Sanofi quality management and patient safety index](https://www.sanofi.com/en/our-company/sustainability/responsible-business-values/environment-social-governance-index/product-quality-and-patient-safety). In a batch process, a fast recommendation cannot replace quality approval. Human review must preserve the data rationale, parameter change and impact check. If the algorithm cannot explain why a batch departs from its pattern, a specialist may keep the existing process even when predicted yield is higher.
+
+Sanofi also describes a structure connecting global AI teams with specialist accelerators for problems such as manufacturing yield [internal AI teams and their applications](https://jobs.sanofi.com/en/inside-sanofi-ai-engine). Specialist teams can shorten case development, but they add data, engineering, validation and maintenance costs. Alternatives include external analysis or process rules set by experts. A central team can reuse tools; plant specialists understand local exceptions better. The balance can be checked by counting how many recommendations reach production and the staff time each one requires.
+
+A production digitalisation role in Singapore describes the work of building structured data on parameters, yield, deviations and cycle times [production digitalisation responsibilities at the site](https://jobs.sanofi.com/en/job/singapore/production-digitalization-intern/2649/47615701056). Without complete records, a model learns from selected batches and may miss runs with failures. Scale-up should depend on a prospective comparison that preserves potency, quality and compliance while lowering total cost per compliant batch. The release does not publish that series or an uncertainty interval. Its estimated €10 million is therefore a value hypothesis for those two sites, not guaranteed savings for future plants.
 
 ## What to check through 2028
 

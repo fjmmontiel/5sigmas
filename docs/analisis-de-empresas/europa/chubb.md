@@ -4,7 +4,7 @@ seo_title: Chubb y la IA · El coste de un error de cobertura
 description: Cómo recomienda coberturas ChubbLLM, por qué importa el ratio combinado y cuánto ahorro puede perder un suscriptor al pasar por alto una exclusión.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ Es un supuesto para examinar una decisión que Chubb quiere acelerar. En diciemb
 ## Por qué una aseguradora de 65.946 millones se fija en una frase
 
 Chubb tiene su sede en Zúrich. Vende seguros a empresas y particulares y acepta parte de los riesgos que otras aseguradoras deciden compartir. También cede parte de su propia exposición a terceros. Estas dos direcciones del reaseguro explican por qué la cifra que describe el tamaño de su actividad es mucho mayor que la que sirve para evaluar el resultado de sus pólizas. [Chubb, actividad y organización del grupo](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=50).
+
+<figure>
+  <img src="/assets/images/chubb/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Interior de un almacén de distribución de alimentos con equipos de refrigeración">
+  <figcaption>Almacén frigorífico. Si falla el suministro, el coste depende de cuánto tiempo aguanta la mercancía y de quién controla la refrigeración. Esa segunda pregunta puede cambiar qué cláusula debe buscar el suscriptor de Chubb.<br><small><a href="https://commons.wikimedia.org/wiki/File:Refrigeration_Warehouse.jpg">Walmart Corporate</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 En 2025, el grupo emitió 60.799 millones de dólares en primas directas y asumió otros 5.147 millones en reaseguro. Así llegó a 65.946 millones de primas brutas emitidas. De esa cantidad cedió 11.104 millones. Por cada cien dólares de prima bruta emitida quedaron unos 83,16 de prima neta emitida. Esa proporción describe el reparto de la prima. Para saber quién paga el siguiente dólar de un incendio habría que leer los límites y prioridades del contrato de reaseguro. [Informe anual de 2025, nota de reaseguro, página F-36](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-limited-annual-report-2025.pdf#page=183).
 
@@ -154,6 +159,20 @@ Formaría dos grupos de solicitudes comparables por producto, complejidad y tipo
 Además de las propuestas corregidas, incluiría una muestra aleatoria de las aceptadas sin tocar y las que el cliente rechazó. Revisar únicamente pólizas emitidas puede premiar un sistema que expulsa las operaciones difíciles ofreciendo precios demasiado altos. Para las solicitudes perdidas queda la evaluación documental. Para los contratos en vigor se podrán seguir las reclamaciones, las disputas de cobertura y la evolución de las reservas a igualdad de antigüedad.
 
 {{ include_html("snippets/analisis-de-empresas/europa/chubb/coste.html", anim_shell="on") }}
+
+## La cobertura que el suscriptor tuvo que corregir
+
+Chubb describe ChubbLLM como un copiloto que recupera información, sugiere selección de riesgo, precio y cobertura, y deja la decisión final al suscriptor. Para una solicitud con una exclusión por daño de maquinaria, el sistema puede rescatar la cláusula, pero no sabe por sí solo si un corte en una subestación satisface el texto contractual. La política de privacidad estadounidense reconoce que IA puede asistir en suscripción, precio y gestión de siniestros [usos de IA que Chubb comunica a clientes](https://www.chubb.com/us-en/online-privacy-policy.html). El producto debe leerse como asistencia en un flujo regulado, no como póliza automática.
+
+La cobertura depende de las palabras que quedan en el contrato. En Australia, Chubb explica que las salidas automatizadas suelen pasar por revisión de una persona y enumera usos en reclamos, fraude y suscripción [descripción de decisiones automatizadas y revisión humana](https://www.chubb.com/au-en/footer/privacy.html). Esto no prueba que cada recomendación interna tenga revisión igual, ni que una revisión detecte una exclusión mal sugerida. El control concreto consiste en guardar la versión del formulario, el fragmento recuperado, la recomendación y cualquier cambio humano hasta la póliza emitida. Si el asegurado recibe una cláusula distinta a la citada, el ahorro de redactar rápido puede convertirse en costo de cobertura disputada.
+
+El sistema de Chubb Studio para distribución usa perfiles de cliente, recomendaciones de producto y datos de desempeño para ajustar campañas [motor de recomendación de productos de Chubb Studio](https://studio.chubb.com/connect/ai). Es otro mecanismo distinto a suscripción comercial. Puede recomendar protección de teléfono, viaje o efectivo hospitalario según el canal, pero una campaña convertida no demuestra que la cobertura responda cuando hay siniestro. La comparación debe incluir conversión, cancelación, reclamos cubiertos y quejas por producto inadecuado. La alternativa es una tabla fija de ofertas, que personaliza menos, pero hace más sencillo explicar por qué se ofreció una cobertura.
+
+Chubb anunció un motor de seguros integrados con recomendaciones de IA para clientes de socios digitales [lanzamiento del motor de seguros integrados](https://news.chubb.com/2025-11-12-Chubb-Launches-AI-Powered-Embedded-Insurance-Engine). La decisión comercial es si la personalización genera pólizas que no se habrían comprado de otro modo y cubre el coste de acceso, modelos y soporte. Si el socio aporta los datos, hay que comprobar consentimiento, calidad y vigencia. El mecanismo también puede elevar el riesgo de vender una cobertura que el cliente no necesita o no entiende. Un índice de clics no es unidad suficiente para medir valor asegurador.
+
+La compañía ya ha descrito modelos analíticos para apoyar tramitación de reclamos y detectar patrones de fraude [folleto de Chubb 4D para análisis de siniestros](https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/claims/claims-marketing-materials/documents/pdf/30010069-meet-chubb-4d-final.pdf#page=3). Esa experiencia muestra que el texto, imágenes y señales históricas pueden ampliar la investigación, pero el resultado depende de datos de cada tipo de siniestro. Un patrón frecuente no reemplaza evidencia del expediente. Para ChubbLLM, la evaluación debería separar documentos correctos, fragmentos obsoletos y recomendaciones sin respaldo. Si las versiones antiguas de póliza aparecen como relevantes, la velocidad de recuperación aumenta el riesgo de error.
+
+La declaración de gobierno corporativo asigna al comité de riesgos supervisión de riesgos de IA en suscripción y a auditoría asuntos de datos, privacidad y control interno [supervisión de riesgos de IA en la declaración de apoderamiento](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/invitation-and-proxy-statement-for-the-2026-annual-general-meeting-of-shareholders.pdf#page=65). Este reparto importa porque el coste de una recomendación defectuosa no es solo tiempo de revisión. Puede afectar precio, selección y obligaciones contractuales. La escala solo se justifica si la recomendación conserva precisión por línea y jurisdicción, el suscriptor puede explicar una excepción y una auditoría detecta errores que el humano aceptó sin cambios. Las cifras públicas no aíslan el ahorro de ChubbLLM ni muestran su tasa de error por cobertura.
 
 ## Cuánto vale evitar una sola omisión
 

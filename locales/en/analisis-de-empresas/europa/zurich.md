@@ -4,7 +4,7 @@ seo_title: Zurich and AI · How much sooner does the quote arrive?
 description: Zurich reports a 78% processing time reduction in UK commercial underwriting. How to check what the broker and customer actually gain.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -63,6 +63,11 @@ Selection matters too. If the new system allows immediate declines for risks the
 ## What the underwriter sees on opening a file
 
 At its investor day on 17 November 2026, Zurich presented commercial underwriting as a sequence covering submission intake, risk triage, assessment and the underwriter’s decision. Lisa Williams, introduced as Chief Underwriting Officer for International Commercial, took part in the discussion of how the work is changing. [Session participants](https://www.zurich.com/-/media-assets/project/zurich/dotcom/investor-relations/docs/events/investor-day-presentation-2026.pdf#page=34) and [commercial underwriting process](https://www.zurich.com/-/media-assets/project/zurich/dotcom/investor-relations/docs/events/investor-day-presentation-2026.pdf#page=35).
+
+<figure>
+  <img src="/assets/images/zurich/contexto.jpg" width="1295" height="656" loading="lazy" decoding="async" alt="Car after a collision with airbags deployed">
+  <figcaption>A vehicle after a collision. Assessing a fleet’s claims history starts with establishing which cars are still on the application. An accident photograph could belong to a vehicle the broker has already removed from the list.<br><small><a href="https://commons.wikimedia.org/wiki/File:Car_crash_nobody_hurt_airbags_deployed.jpg">Tomwsulcer</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
 
 For the fleet, taking in the documents means identifying registration numbers, dates and duplicate vehicles. Triage requires deciding whether there is enough information to pass the case to someone who can price it. Assessment means finding out whether the new vans do the same work as the old ones. Long-distance deliveries at night can introduce a different exposure from daytime trips around town. The final decision includes which terms to offer and whether to bring in a specialist.
 
@@ -137,6 +142,20 @@ In the twenty-building example the customer may already hold a quote by Tuesday.
 To assess underwriting capacity I would record the two tasks the specialist put aside while reconstructing the change. One could wait until tomorrow. The other was due at noon. Pricing the lost opportunity would be difficult because the customer might have declined the offer. It is possible, though, to count requests that expired unanswered and see whether the number falls after integration.
 
 The comparison should preserve the mix of risks. A renewal retaining all twenty buildings and one replacing ten may contain the same number of rows yet require very different hours of work. I would match transactions by material changes, initial data quality and deadline. Time between the last valid data item and the first usable quote then offers a service measure that both parties can understand.
+
+## How much time an unanswered email can cost
+
+Zurich says its UK commercial underwriting workbench reduced processing time by 78% in less than two years. The figure does not show how long a broker waited for missing documents or when a quote was issued. A file can be processed faster and remain stuck in an inbox. Business impact depends on end-to-end time, risk mix and the cost of cases sent back. The useful measure is hours from complete submission to quote, separated from internal review time.
+
+The company has shown other insurance AI workflows. In its innovation challenge, it described Sixfold as a platform that moves document review from hours to minutes so underwriters can focus on higher-value decisions [AI solutions highlighted in the Zurich Innovation Championship](https://www.zurich.com/media/news-releases/2025/2025-1017-01). That clarifies one part of the mechanism: extracting and organising submission data. It does not show that a quote arrives sooner or risk classification improves. A value test needs referral rates, corrected quotes, pricing accuracy and broker acceptance alongside reading time.
+
+A later employee programme moved ten proposals toward production, including a signal-intelligence tool that scans internal and public data for businesses aligned with risk appetite [from employee prototypes to production candidates](https://www.zurich.com/about-us/ai-at-zurich/from-prototype-to-production-zurich-employees-put-ai-ideas-to-work). A prospect is not premium or profit. The team still needs to assess exposure, capacity and customer data. The alternative is for brokers and sales teams to identify accounts using defined criteria. It may be slower, but avoids treating an agent’s ranking as an underwriting decision and allows the team to explain why an account was screened out.
+
+Unstructured email can feed submission and pricing systems while internal chatbots provide immediate access to guidance [AI in commercial insurance workflows](https://www.zurich.com/commercial-insurance/sustainability-and-insights/commercial-insurance-risk-insights/the-power-of-artificial-intelligence). Improvement depends on keeping data accurate as it moves from email to form to policy system. If a broker changes two vehicles in a fleet and the tool captures only one version, a fast answer can still be incomplete. Validation should count field-extraction errors, clarification requests and later corrections. Manual control remains useful for out-of-appetite risks or conflicting documents.
+
+Zurich also says AI systems can fail in correlated ways when they share data or assumptions [Zurich research on shared AI failures](https://www.zurich.com/media/news-releases/2026/2026-1123-01). That matters when scaling a tool across markets because a classification bias could repeat across thousands of renewals. Total files processed would not reveal that dependency. Line- and country-level tests, exception reviews and monitoring for data changes are control alternatives. If a system improves neither end-to-end time nor risk selection, keeping it as a reading assistant may be the better economic choice.
+
+For multinational insurance programmes, Zurich describes AI checks for consistency between local policy wordings and master terms [multinational programmes and AI risk](https://www.zurich.com/commercial-insurance/sustainability-and-insights/commercial-insurance-risk-insights/multinational-programs-managing-fragmented-ai-risks-and-related-regulation). The case shows why contractual accuracy differs from speed. A word or currency mismatch can create a coverage gap even when a summary arrives quickly. The economic test should include exceptions found, inconsistencies resolved before issuance and corrections discovered by clients. The 78% may free underwriter time, but the business captures value only if that time improves a decision or cuts total waiting without raising errors.
 
 ## The clock the broker watches
 

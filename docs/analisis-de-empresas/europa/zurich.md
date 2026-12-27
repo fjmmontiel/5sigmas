@@ -4,7 +4,7 @@ seo_title: Zurich y la IA · Cuánto antes recibe el cliente la oferta
 description: Zurich comunica un 78 % menos de tiempo en suscripción comercial en Reino Unido. Qué mide el procesado y cómo comprobar el plazo que ve el corredor.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -81,6 +81,11 @@ Hay además una decisión de selección. Si el nuevo sistema permite devolver en
 
 En la jornada de inversores del 17 de noviembre de 2026, Zurich presentó la suscripción comercial en una secuencia que comprende la recepción de la solicitud, la clasificación inicial del riesgo, su evaluación y la decisión del suscriptor. Lisa Williams, responsable de suscripción de International Commercial en aquella presentación, participó en la sesión sobre cómo cambia este trabajo. [Participantes en la sesión](https://www.zurich.com/-/media-assets/project/zurich/dotcom/investor-relations/docs/events/investor-day-presentation-2026.pdf#page=34) y [proceso de suscripción comercial](https://www.zurich.com/-/media-assets/project/zurich/dotcom/investor-relations/docs/events/investor-day-presentation-2026.pdf#page=35).
 
+<figure>
+  <img src="/assets/images/zurich/contexto.jpg" width="1295" height="656" loading="lazy" decoding="async" alt="Automóvil después de una colisión con los airbags desplegados">
+  <figcaption>Un vehículo tras una colisión. Antes de estudiar el historial de daños de una flota hay que saber qué coches siguen en la solicitud. Una fotografía de un accidente puede acompañar al expediente de un vehículo que la correduría ya retiró del listado.<br><small><a href="https://commons.wikimedia.org/wiki/File:Car_crash_nobody_hurt_airbags_deployed.jpg">Tomwsulcer</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></figcaption>
+</figure>
+
 En el caso de la flota, recibir los documentos permite identificar matrículas, fechas y vehículos repetidos. Clasificar la solicitud exige decidir si hay información suficiente para pasarla a quien estudia el precio. Valorarla implica averiguar si las furgonetas nuevas tienen el mismo uso que las antiguas. Un reparto nocturno de larga distancia puede introducir una exposición distinta a la de un trayecto urbano de día. La decisión final incluye qué condiciones ofrecer y si hace falta una consulta especializada.
 
 El ejemplo permite distinguir tres salidas que, en un informe de velocidad, podrían parecer idénticas. La primera pide al corredor que reenvíe toda la documentación. La segunda identifica dos matrículas sin historial y pregunta por su fecha de incorporación. La tercera da por hecho que esos dos vehículos no tuvieron accidentes. Las tres se pueden generar en once minutos. Solo la segunda acota la duda sin convertir una ausencia de datos en una afirmación.
@@ -154,6 +159,20 @@ En el ejemplo de los veinte edificios, el martes ya podría haber una oferta en 
 Para conocer el impacto en la capacidad de suscripción anotaría las dos tareas que el especialista dejó de atender mientras reconstruía el cambio. Una podía esperar hasta el día siguiente. La otra vencía a mediodía. La pérdida de esa oportunidad comercial sería difícil de convertir en euros porque se desconoce si el cliente habría aceptado. Sí se puede contar cuántas solicitudes vencieron sin respuesta y comprobar si ese número disminuye después de integrar el intercambio.
 
 La comparación debería mantener la mezcla de riesgos. Una renovación que conserva los veinte edificios y una que sustituye diez pueden aportar el mismo número de filas y requerir horas de trabajo distintas. Emparejaría operaciones por número de cambios materiales, calidad inicial de los datos y plazo de respuesta. Una vez hecho eso, el tiempo que transcurre entre el último dato válido y la primera oferta que el corredor puede utilizar ofrece una medida de servicio inteligible para las dos partes.
+
+## Cuánto pesa el correo que sigue sin respuesta
+
+Zurich comunica que su mesa de suscripción comercial en Reino Unido redujo 78 % el tiempo de proceso en menos de dos años. La cifra no dice cuánto esperó el corredor por documentos faltantes ni cuándo se emitió la oferta. Un expediente puede procesarse más rápido y seguir parado en una bandeja de entrada. El efecto empresarial depende del tiempo de punta a punta, de la mezcla de riesgos y del coste de los casos que vuelven. La métrica que importa es horas desde solicitud completa hasta cotización, separada del tiempo interno de revisión.
+
+La empresa ha mostrado otros flujos de IA en seguros. En su reto de innovación, describió Sixfold como una plataforma que pasa de horas revisando documentos a minutos para que suscriptores atiendan decisiones de mayor valor [soluciones de IA premiadas en el Zurich Innovation Championship](https://www.zurich.com/media/news-releases/2025/2025-1017-01). Eso aclara una parte del mecanismo: extraer y ordenar datos de una solicitud. No demuestra que una cotización se emita antes ni que el riesgo esté mejor clasificado. Para comprobar valor hay que medir tasas de remisión, cotizaciones corregidas, precisión de precio y aceptación por corredor, además del tiempo de lectura.
+
+Un programa posterior de empleados convirtió diez propuestas en candidatas a producción, incluida una señal de inteligencia que analiza fuentes internas y públicas para encontrar empresas compatibles con el apetito de riesgo [del prototipo interno a soluciones candidatas para producción](https://www.zurich.com/about-us/ai-at-zurich/from-prototype-to-production-zurich-employees-put-ai-ideas-to-work). Un prospecto detectado no es prima ni beneficio. El equipo aún debe investigar exposición, capacidad y datos del cliente. La alternativa es que corredores y equipos de ventas busquen cuentas con criterios definidos. Puede ser más lento, pero evita tratar el ranking del agente como una decisión de suscripción y permite explicar por qué una empresa quedó fuera.
+
+El correo desestructurado puede alimentar sistemas de envío y precios, mientras chatbots internos dan acceso inmediato a guías [IA en los flujos de seguro comercial](https://www.zurich.com/commercial-insurance/sustainability-and-insights/commercial-insurance-risk-insights/the-power-of-artificial-intelligence). La mejora depende de que el dato se conserve correcto cuando pasa entre correo, formulario y sistema de pólizas. Si el corredor cambia dos unidades de una flota y la herramienta toma solo una versión, la respuesta rápida puede salir incompleta. La validación debe contar errores de extracción por campo, solicitudes de aclaración y correcciones posteriores. El control manual sigue siendo útil para riesgos fuera de apetito o documentos contradictorios.
+
+Zurich también indica que su trabajo de IA puede fallar de forma correlacionada cuando sistemas comparten datos o supuestos [investigación de Zurich sobre fallos compartidos de IA](https://www.zurich.com/media/news-releases/2026/2026-1123-01). Esa observación es relevante al escalar una misma herramienta entre mercados: un sesgo de clasificación puede repetirse en miles de renovaciones. El número total de expedientes procesados no detecta esa dependencia. Pruebas por línea y país, revisión de excepciones y monitorización de cambios en datos son alternativas de control. Si un sistema no muestra mejora de punta a punta sin deteriorar selección de riesgo, mantenerlo solo como asistente de lectura puede ser la decisión más rentable.
+
+En seguros multinacionales, Zurich describe el uso de IA para comprobar consistencia entre condiciones locales y términos maestros [programas multinacionales y riesgo de IA](https://www.zurich.com/commercial-insurance/sustainability-and-insights/commercial-insurance-risk-insights/multinational-programs-managing-fragmented-ai-risks-and-related-regulation). El caso ilustra por qué la exactitud contractual es distinta de la velocidad. Una diferencia de palabra o moneda puede crear una brecha de cobertura, aunque el resumen llegue rápido. La prueba económica debería incluir excepciones detectadas, discrepancias resueltas antes de emitir y correcciones descubiertas por clientes. El 78 % puede liberar tiempo de suscriptor, pero el negocio solo captura valor si ese tiempo mejora una decisión o acorta la espera total sin elevar errores.
 
 ## El reloj que mira la correduría
 

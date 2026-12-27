@@ -4,7 +4,7 @@ seo_title: "Novartis · Anticipar qué puede retrasar un ensayo"
 description: "Cómo usa Novartis los datos de ensayos clínicos para preparar un estudio, anticipar retrasos y decidir qué alertas investigar."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: novartis-video.mp4
@@ -155,6 +155,22 @@ El ejemplo compara alertas accionables entre 100 señales hipotéticas. Con 20 %
 Para validar, el protocolo de evaluación debe congelar la fecha de predicción, definir el horizonte y el evento de riesgo, y comparar con una regla existente. Registre alertas por centro, confirmación independiente, tiempo hasta intervención, enrolamiento posterior y trabajo de verificación. Compare centros de fase, país y capacidad semejantes. Una revisión retrospectiva puede identificar señales perdidas, pero no prueba que intervenir hubiera cambiado el desenlace.
 
 La calidad también depende de la calibración. Si entre centros puntuados como 30 % de riesgo solo una fracción parecida acaba con retraso, el número puede apoyar la priorización. Si el rendimiento cambia entre regiones o fases, se requiere ajuste antes de generalizar. El artículo no presenta esta validación ni un contrafactual. La tesis de valor cambiaría con una evaluación prospectiva que reduzca retrasos o trabajo sin elevar falsas alarmas ni costes de intervención.
+
+## El plazo en que una alerta todavía cambia una decisión
+
+Novartis describe dos momentos distintos para usar analítica en ensayos. Antes de abrir un estudio, la simulación de un gemelo computacional permite probar cómo cambiarían calendario y carga si varían centros o criterios de selección [perspectivas corporativas sobre IA responsable](https://www.novartis.com/us-en/stories/where-ai-meets-trust-perspectives-from-novartis-leaders-shaping-responsible-ai-healthcare). Durante la ejecución, señales de reclutamiento, suministro y monitorización pueden sugerir una intervención. No se debe mezclar una predicción de riesgo con un retraso evitado. El mecanismo crea valor solo si el equipo revisa el aviso, cambia el plan y llega a un hito antes.
+
+La empresa ha situado el uso en decisiones clínicas concretas. Su respuesta a inversores identifica Protocol.AI para redactar y revisar protocolos y Clinical Intelligence Platform para comparar centros, investigadores y poblaciones [criterios de investigación clínica y uso de tecnologías digitales](https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical). La comparación pertinente no es el número de resúmenes generados. Es si la selección de centros mejora reclutamiento representativo o reduce enmiendas sin volver más difícil participar. Una recomendación rápida que reduce diversidad puede acelerar una métrica interna y empeorar la utilidad clínica.
+
+Novartis también publicó un caso de analítica predictiva para anticipar la supervivencia de un riñón trasplantado y apoyar el seguimiento de un ensayo [caso de predicción clínica y calendario de investigación](https://www.novartis.com/stories/predictive-analytics-could-bring-medicines-patients-faster). Un algoritmo entrenado con datos del primer año puede ordenar pacientes por riesgo y ayudar a definir cuándo medir un resultado. La diferencia empresarial estaría en evitar seguimiento redundante o identificar antes un problema. Pero el artículo dice que el uso del algoritmo en el estudio estaba bajo revisión regulatoria. No es evidencia de una autorización general ni de dos años ahorrados en cada programa.
+
+La infraestructura humana también forma parte del coste. Una vacante de estrategia clínica de IA señala que las soluciones deben unir preguntas científicas, ejecución operativa, KPIs y evaluación de retorno [responsabilidades del equipo de estrategia de IA clínica](https://www.novartis.com/careers/career-search/job/details/req-10077965-head-clinical-ai-strategy-translational-research). Eso exige científicos, operaciones, datos y validación. Si una alerta se revisa tarde o se archiva sin intervención, su precio incluye licencias y horas de especialistas pero no compra días al calendario. La alternativa es revisión rutinaria con reglas simples, reservando modelos para señales que puedan activar recursos específicos.
+
+El catálogo de ensayos de Novartis ayuda a observar el flujo público de estudios activos, pero no revela todos los cambios internos del protocolo ni los retrasos de cada sitio [registro corporativo de ensayos activos](https://www.novartis.com/clinicaltrials/study). Una prueba de despliegue debería comparar estudios de misma fase y complejidad, medir días desde alerta hasta acción, desviación del reclutamiento y enmiendas, y registrar falsos avisos. El denominador debe ser cada alerta con posibilidad real de intervención, no solo las alertas que el equipo decide abrir.
+
+Las normas de uso responsable de la empresa piden salvaguardar información y canalizar eventos adversos o quejas de calidad cuando un sistema se usa en productos o fabricación [principios de uso responsable de IA](https://www.novartis.com/sites/novartis_com/files/novartis-responsible-use-of-ai-systems.pdf#page=14). En investigación clínica, errores de datos pueden propagarse de un protocolo a una decisión de elegibilidad. Por eso el coste de una detección tardía y el de una exclusión equivocada deben medirse junto al calendario. Supervisión humana no significa que la persona solo pulse aprobar. Debe poder revisar procedencia, incertidumbre y variables omitidas.
+
+La empresa ha identificado digitalización de ensayos como parte de su estrategia de desarrollo, mientras mantiene el juicio médico y científico en el proceso [informe anual del grupo de 2025](https://www.novartis.com/sites/novartis_com/files/novartis-annual-report-2025.pdf#page=26). Antes de ampliar un sistema de avisos, la decisión tendría que pasar por un ensayo de operación con casos comparables, un grupo sin alerta y un registro de qué acción cambió. Si el mismo equipo habría actuado a tiempo sin modelo, el beneficio atribuible es cero. Si la señal hace posible una corrección temprana sin degradar calidad, entonces puede liberar capacidad clínica.
 
 ## Qué comparar antes de ampliar
 

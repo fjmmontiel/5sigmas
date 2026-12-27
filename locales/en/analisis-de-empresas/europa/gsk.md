@@ -4,7 +4,7 @@ seo_title: GSK · How AI helps researchers choose whom to compare
 description: GSK used machine learning in Zoster 122. What 25 million years of observation mean and how the choice of a comparison group shapes the result.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -146,6 +146,16 @@ A [study using Kaiser Permanente data](https://www.nature.com/articles/s41467-02
 The [methodological discussion about the AS01 adjuvant](https://www.nature.com/articles/s41541-025-01309-4) adds another caution. Finding an association in people who received a product with several components cannot identify which component might account for it. To direct investment towards a specific biological mechanism I would want a comparison able to distinguish that mechanism from preventive behaviour and effects shared by different formulations. A model that predicts vaccine uptake exceptionally well can leave that question entirely open.
 
 For an independent replication I would specify the primary comparison, qualifying diagnoses and handling of loss to follow-up before examining the results. I would then request a table following everyone eligible through the final analysis, with a reason for each exclusion. That table would show whether apparent precision came at the price of leaving out the very people who had most difficulty attending appointments.
+
+## What the study’s 394 variables leave out
+
+ZOSTER-122 compared health records for people vaccinated with Shingrix, Zostavax or Pneumovax 23. GSK said a machine-learning model matched participants across 394 covariates, including blood pressure, smoking and use of preventive services [company results for ZOSTER-122 at AAIC 2024](https://www.gsk.com/en-gb/media/press-releases/gsk-presents-new-data-at-the-alzheimers-association-international-conference-2024/). The mechanism can make groups more comparable on recorded factors. It cannot balance a difference that never entered the record, so matching does not turn an observational association into a causal effect.
+
+The comparison matters because vaccination can also signal regular access to preventive care. In the announcement, the matched Shingrix versus Pneumovax 23 cohort contained 168,667 people in each arm, and the company reported lower relative risk of a diagnosis at three and five years. The unit to follow is a recorded diagnosis per person over observed time, not undetected disease itself. Someone with more clinical contacts may be more likely to receive a diagnostic code even if their underlying biology is the same.
+
+GSK and two UK research bodies later announced EPI-ZOSTER-110, which uses the 2023 age expansion of the national vaccination programme to compare cohorts aged 65 and 66 [British study design using linked health data](https://www.gsk.com/en-gb/media/press-releases/gsk-uk-dementia-research-institute-uk-dri-and-health-data-research-uk-hdr-uk-to-collaborate-on-first-of-its-kind-dementia-research-initiative/). The eligibility rule creates a quasi-experimental opportunity, while linked primary-care, hospital, prescription and mortality records can improve follow-up. Still, age eligibility does not randomly assign a dose and may coincide with other differences between cohorts.
+
+The company has also published later results using other populations, including a Medicare analysis [dementia and Alzheimer’s findings presented at AAIC 2025](https://www.gsk.com/en-gb/media/press-releases/gsk-highlights-new-findings-on-dementia-and-alzheimer-s-disease-at-aaic-2025-building-on-leadership-in-immunology-and-inflammation/). The reported reduction changes with the population, comparator and time window, so it cannot be transferred unchanged to every patient or health system. GSK acknowledges that observational studies cannot establish causality and that Shingrix is not authorised to prevent dementia. The sound business decision is to fund the question and design prospective studies, not market an indication the trials have yet to demonstrate. Clinicians still need to follow the current label and any later randomised evidence.
 
 ## Putting an impossible date to work
 

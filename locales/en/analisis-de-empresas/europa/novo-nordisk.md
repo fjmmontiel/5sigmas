@@ -5,7 +5,7 @@ description: A drugmaker that also has to manufacture at scale · Research · Fr
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -142,6 +142,22 @@ An initial test can show that a tool works in bounded conditions. A decision to 
 Management can set a review after a period long enough to observe ordinary exceptions. The report should show volume, total cost, quality and time to acceptance. It should also record system changes and their cost. If the result improves only at first, changes in volume, task mix or support effort may explain the difference. A test that excludes the cost of maintaining the service provides only a partial answer to an investment decision.
 
 The period through 2028 offers a way to frame a question without making a forecast. If Novo expanded these tools, would the share of accepted work per unit of cost rise? The answer would depend on data the company has yet to publish for these cases. A consistent record would allow comparisons across periods and help distinguish the tool's effect from that of a different portfolio. Without that information, expansion and return remain hypotheses worth following.
+
+## Who checks an answer before it is used?
+
+Novo Nordisk has brought research, manufacturing and data analysis into the same discussion about AI. In research, its agreement with Valo expands the use of large human datasets and computational tools to pursue up to 20 cardiometabolic drug programmes [expanded collaboration with Valo Health](https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=915085). The mechanism combines candidate-target discovery with preclinical validation. The business decision is whether to fund more hypotheses before opening a clinical programme. The alternative is to prioritise with conventional evidence, which may miss useful signals but avoids paying for the model’s false positives.
+
+The scale of the business imposes another limit. The 2024 annual report describes investment in AI, technology platforms and trial optimisation [Novo Nordisk 2024 annual report](https://www.novonordisk.com/content/dam/nncorp/global/en/investors/irmaterial/annual_report/2025/novo-nordisk-annual-report-2024.pdf). A manufacturing test must separate an analyst’s time from quality approval time. If a tool summarises a trend in minutes and a specialist then spends an hour checking its sources, generation time is not recovered capacity. The useful unit is total time to a validated answer that changes a batch or protocol decision.
+
+The 2026 internal code allows generative AI for productivity but says it must never be treated as a quality guarantee and leaves accountability with the employee [GxP quality and AI-use rules](https://www.novonordisk.com/content/dam/nncorp/global/en/contact/pdfs/external-support/one-code-principles-for-working-at-novo-nordisk-2026.pdf#page=14). In a regulated setting, an answer without traceable sources can contaminate an operating instruction. Review should check source, date, batch and units. The counterfactual is a manual search through approved procedures. It may take longer, but preserves a known evidence chain and lowers the chance of accepting a plausible but incorrect response.
+
+The company also recruits data scientists to work on production, quality and predictive maintenance [Novo Nordisk data-science rotations](https://www.novonordisk.com/careers/early-career-programmes/graduate/global-data-science.html). That description confirms that factory use cases need experts close to the process. A visual inspection or failure-forecast pilot should include product families, speed, lighting and exceptions. A system can learn marks on a box yet fail when a corner is obscured. Alert precision alone is therefore insufficient. False negatives, rework and held batches also matter.
+
+Supply-chain data architecture requires investment and discipline too. A data-engineering role describes data products for forecasting, inventory and self-service analytics across manufacturing and supply [supply-chain data team and systems](https://www.novonordisk.com/content/nncorp/global/en/careers/find-a-job/job-ad.350253.en_GB.html). An inventory model cannot repair inconsistent coding between sites. Before scaling a recommendation, the team should measure shortages and excess by unit, include supplier lead times and test whether the signal changes a purchasing or production decision. The alternative is material-level planning rules and human review. They may adapt less, but constrain dependence on incomplete data.
+
+The prior annual report presents investment in discovery, trials and technology as a long-term commitment rather than immediate revenue [innovation and therapeutic focus in the annual report](https://annualreport.novonordisk.com/2024/strategic-aspirations/innovation-and-therapeutic-focus.html). A concrete economic case must subtract licences, integration, validation and review from saved labour or material. It must also allocate error ownership. At a factory, a release delay can outweigh inspection savings. If AI reduces queries but not time to product release, its financial effect may be small even when employees find it useful.
+
+The scale decision should compare generated answers, accepted answers and later outcomes under controlled conditions. If human review corrects most outputs, the system is a drafting aid and should be budgeted as one. If it stays accurate on exceptions and shortens decisions without harming compliance, the capacity gain may justify its cost. Corporate publications describe projects and goals, but do not disclose an audited net saving per batch. Without that denominator, productivity stories cannot be added into one company-wide figure.
 
 ## What the figures tell us and what remains open
 

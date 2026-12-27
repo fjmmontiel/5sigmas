@@ -4,7 +4,7 @@ seo_title: Intesa Sanpaolo · Which calls should AI transfer?
 description: The bank aims to automate over 80% of Digital Branch requests by 2029. How to check whether customers have to call again about the same issue.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -55,6 +55,11 @@ As the Digital Branch absorbs calls formerly directed to local offices, the mix 
 ## An answer does not always close the case
 
 The 2026–2029 plan presentation reports about 18 million Digital Branch contacts and 4–5 million handled by the virtual agent, with accuracy above 90%. [The corporate slide on the 2025 year-end position](https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/investor-relations/presentazioni-en/2026/Piano%20di%20Impresa%202026-2029_UK.pdf#page=31) does not define whether accuracy means answering correctly, resolving the issue or classifying it. Repeat contact helps distinguish an answer from a resolution.
+
+<figure>
+  <img src="/assets/images/intesa-sanpaolo/contexto.jpg" width="2452" height="1744" loading="lazy" decoding="async" alt="Technician wearing a headset answers a call while working at a computer">
+  <figcaption>Telephone support at the US National Cancer Institute. In Intesa’s banking example, a handover between channels saves work if the person taking the call can see what the assistant has already checked and which decision remains open.<br><small><a href="https://commons.wikimedia.org/wiki/File:Man_responds_to_telephone_call.jpg">Diane A. Reid (Photographer)</a> · <a href="https://commons.wikimedia.org/wiki/File:Man_responds_to_telephone_call.jpg#Licensing">Public domain</a></small></figcaption>
+</figure>
 
 {{ include_html("snippets/analisis-de-empresas/europa/intesa-sanpaolo/umbral-operativo.html", anim_shell="on") }}
 
@@ -135,6 +140,20 @@ The gap of twenty conversations is small. If each takes eight minutes under the 
 Telephone follow-up can mislead too. If forty customers visit a branch instead of calling again, the telephone measure improves while the branch takes on extra work. I would match appointments about the same issue within a predetermined window and ask a sample of customers who never returned whether their issue was resolved. Someone who lost the property or switched banks might leave a very short contact history.
 
 A fair comparison would retain busy weeks. A system that works when specialists are available can build a queue as soon as demand rises. I would record the promised callback window, the first attempt and the actual conversation. When the bank calls on time and the customer is unavailable, the next step and its cost differ from a commitment the bank itself missed.
+
+## Who handles the follow-up enquiry?
+
+Intesa Sanpaolo’s published Digital Branch target suggests a concrete operational test. Its 2026–2029 plan starts from about 30% of customer requests resolved through automation at year-end 2025 and sets a target above 80% for 2029. The bank also plans productivity growth above 20% in middle and back office. These are ambitions and scope, not an outcome already achieved or an independent measure of customer satisfaction. For a mortgage call, the case is resolved when the issue is closed, not when the assistant gives a correct sentence. [The official business-plan release](https://group.intesasanpaolo.com/en/investor-relations/press-releases/2026/02/20260202-business-plan-uk) states the targets and timetable.
+
+Ellis’s design shows why transfer is part of an automated journey. In a release about the Digital Branch assistant, Intesa Sanpaolo says Ellis understands more than 1,000 topics, performs more than 20 tasks and offers round-the-clock natural-language support. It can search documents, check activity, manage cards and payments or help customers navigate the app. For more complex requests, such as securities advice or suspicious activity, it connects the customer with a manager and supports that person during the call. In the valuation example, a system that confirms receipt but cannot assess a discrepancy should route the case to a specialist. Transfer can lower the automation share and avoid a second call. [The Ellis release](https://group.intesasanpaolo.com/en/newsroom/press-releases/2023/12/intesa-sanpaolo-only-italian-bank-selected--at-the-qorus-accentu) describes this hybrid model.
+
+That boundary requires controls over who validates an output and when. For high-risk systems, Intesa Sanpaolo describes a Responsible AI by Design process with lifecycle safeguards, prior committee assessment and human oversight. Its page also says risks are monitored and corrective action is taken if new risks emerge. For a banking conversation, the practical rule is clear: an assistant may locate a fact and summarise a status, while a mismatch or credit decision should enter an authorised review process. The public disclosure sets out the framework but does not detail Ellis-specific controls or publish its error rate by product. [The corporate integrity and AI-governance page](https://group.intesasanpaolo.com/en/sustainability/sustainability-governance/integrity-in-corporate-conduct) describes the safeguards the group reports.
+
+The handling of internal rules offers another example of automation with an identifiable owner. In 2023 the bank announced use of Aptus.AI to find new national and international regulations, analyse their impact on business, relate them to internal policies and prepare document collections for specific roles. It also described Lisa, a machine-learning tool that reads thousands of banking-supervision publications. The mechanism speeds up discovery and classification, but does not remove judgement about which rule applies to a particular file. The same distinction matters in a digital branch: automating the search for an answer is not proof that the request has been resolved. [The regulatory-analysis release](https://group.intesasanpaolo.com/en/newsroom/all-news/news/2023/ai-supports-regulatory-analysis) specifies the tasks and the expected human contribution.
+
+Experience from the insurance division shows that transfer decisions can also depend on the kind of case. In 2024 Intesa Sanpaolo described experiments with analytical models that inform claims and fraud management by identifying cases of overtreatment. The article describes analytical support, not automated decisions on compensation. The same caution matters in banking when a query shifts from document status to a risk assessment: a system can flag evidence for an adviser while a person interprets it and chooses the next step. This source illustrates an analytical use elsewhere in the group, though it does not prove Digital Branch performance. [The insurance innovation article](https://group.intesasanpaolo.com/en/newsroom/all-news/news/2024/insurtech-innovation-in-the-insurance-sector) describes that experiment.
+
+An interview published by Intesa Sanpaolo in December 2026 reports more than 150 AI solutions developed across customer relations, corporate banking, anti-money-laundering controls, back office and financial-indicator analysis. Examples include Marco, which helps Banca dei Territori managers access information for customer service, and Atlas, which examines transaction data and internal and external information to support AML risk assessment. The figure confirms broad adoption, not that all 150 solutions are deployed at the same scale or that mortgage service has reached its automation target. To monitor service, the bank would need to separate requests handled, transfers, repeat contacts and errors by reason. [The Marco Ditta interview](https://group.intesasanpaolo.com/it/newsroom/tutte-le-news/news/2026/marco-ditta-ai-cambia-organizzazione-banca) identifies those systems and areas.
 
 ## What I would follow through to completion
 
