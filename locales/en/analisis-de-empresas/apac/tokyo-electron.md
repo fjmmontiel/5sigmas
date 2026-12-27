@@ -4,7 +4,7 @@ seo_title: Tokyo Electron · When to stop a chamber for cleaning
 description: Tokyo Electron uses AI to study the gap between wet cleans. When does running a chamber for two extra hours pay off?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -90,6 +90,11 @@ To explore that margin I would start with shift changes that left certain chambe
 
 An hour recovered in a chamber can be worth very little if wafers then queue at a saturated metrology station. I would examine queues upstream and downstream at fifteen-minute intervals. When an hour opens up, does the line ship more accepted output or does more stock await inspection?
 
+<figure>
+  <img src="/assets/images/tokyo-electron/contexto.jpg" width="1280" height="860" loading="lazy" decoding="async" alt="photolithography lab at the London Centre for Nanotechnology">
+  <figcaption>Context photograph. Photolithography lab at the London Centre for Nanotechnology, photographed by O. Usher. The lab shows the process environment where a wafer can wait for equipment availability.<br><small><a href="https://commons.wikimedia.org/wiki/File:Cleanroom_-_photolithography_lab_(9148362579).jpg">UCL Mathematical and Physical Sciences from London, UK</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
+
 Assume there is room for 40 additional wafers and each contributes $100 if shipped. The immediate ceiling is $4,000. If the fab can measure and ship just twelve by the commercial deadline, the contribution brought forward is $1,200. For the other 28 I would separate the financing value of earlier payment from the margin on a sale that would otherwise have been lost altogether.
 
 ### An hour that costs more to recover than to sell
@@ -149,6 +154,20 @@ Payment per machine hour can create an awkward incentive at quarter end. If the 
 To settle the bill I would use an interval covering at least the following clean. If the chamber runs one extra day this month but needs two extra days for residue removal next month, the first bill rewards a loss. A provisional payment with a subsequent adjustment would let the supplier collect for work completed and the buyer recover payment for availability that lasted less than expected.
 
 Finally, I would separate chambers nearing contract expiry. Paying today for an avoided clean makes little sense if the buyer must return freshly serviced equipment in two weeks. A service worth a great deal early in an asset’s life may lose its value on the final cycle. The date of the next mandatory intervention, including handover to another owner, would settle that disagreement.
+
+## Recovered downtime must produce accepted wafers
+
+In a semiconductor fab, maintenance time matters only if it becomes available tools and conforming product. Tokyo Electron is researching robots for cleaning and maintenance, where each chamber has different configurations and movement is constrained by pipes, cables and sensitive surfaces. The engineer interview on [Smart Fab and robotic maintenance](https://www.tel.com/blog/all/20260908_001.html) acknowledges that this work is hard to quantify because effectiveness depends on how each tool is actually used. That limitation rules out assigning a yield percentage the company has not published.
+
+[TEL’s collaboration with NVIDIA on agents, robotics and digital twins](https://www.tel.com/corporatesummary/) uses simulation to train robots across tool configurations before they enter the chamber. TEL links its Epsira concept to extending mean time between wet cleans, robotic maintenance and failure analysis. The plausible mechanism is fewer scheduled or unscheduled stops, though the announcement does not yet measure recovered minutes or defects by process. A twin helps train for variety, but still needs validation on installed equipment.
+
+In [TEL engineering services](https://www.tel.com/sustainability/management-foundation/environment/), predictive maintenance and remote connections complement on-site support and service plans. The commercial choice may be a flat fee or pay-per-service, depending on whether a customer has its own technicians and enough variability to justify preventive visits. TEL’s [2026 integrated report](https://www.tel.com/ir/library/ar/g4alje00000000pq-att/ir2026_chapter3_en.pdf#page=17) describes monitoring equipment data to anticipate parts replacement and protect utilization, while retaining on-site service and contracted support.
+
+The company has set a more measurable operating objective. In the [Q1 FY2027 earnings Q&A](https://www.tel.com/ir/library/report/i242su0000000goz-att/FY27Q1_EarningCall_QA_E.pdf#page=3), TEL says it ships 4,000 to 6,000 tools each year and aims to halve setup time from delivery to customer acceptance for next-generation equipment. That startup constraint may matter more than a maintenance robot if a tool sits idle before entering production. The [quality and value-chain page](https://www.tel.com/sustainability/productivity/value-chain/) also describes AI for early defect detection, virtual metrology and process control.
+
+Before expanding, I would measure downtime avoided, time to acceptance, good lots after intervention, manual actions and cost per chamber. If a window is recovered and the lot passes inspection, expand to comparable tools. If delayed cleaning produces residue or rework, keep the original interval. The alternative is adding field technicians or critical spares, less autonomous but easier to control.
+
+Measurement must recognize that time from delivery to customer acceptance is a different queue from preventive maintenance. TEL’s goal of halving setup is more verifiable than an abstract availability promise because the customer can timestamp installation, calibration, process testing and acceptance sign-off. For tools running a critical recipe, faster startup must also preserve chamber-to-chamber uniformity. If acceptance comes sooner but the first good wafer arrives late, saleable capacity has not been recovered. I would track days to acceptance, first conforming lot, follow-up intervention minutes and failures in the first thirty days. That sequence helps decide whether to fund more maintenance automation, improve installation documentation or add an engineer during ramp-up.
 
 ## Inspection gets the final word
 

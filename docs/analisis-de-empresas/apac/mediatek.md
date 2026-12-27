@@ -4,7 +4,7 @@ seo_title: MediaTek · El chip que todavía espera una revisión
 description: MediaTek comunicó un 30 % más de productividad en diseños de dos nanómetros. Qué parte del trabajo cambia al acelerar la simulación con GPU.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,11 @@ También preguntaría qué parte de la inversión se puede compartir entre equip
 ## Qué se aceleró exactamente
 
 Un circuito analógico puede comportarse de forma distinta al cambiar la temperatura o la alimentación. Antes de fabricar el chip, los ingenieros simulan combinaciones de condiciones y comprueban si el circuito sigue respondiendo como esperan. Si una versión falla, modifican el diseño y vuelven a probarlo. Un resultado a tiempo puede permitir un segundo intento durante el mismo turno.
+
+<figure>
+  <img src="/assets/images/mediatek/contexto.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="Chip MediaTek MT6582V en la placa de un teléfono Wiko Rainbow 4G">
+  <figcaption>Un MediaTek MT6582V montado en la placa de un Wiko Rainbow 4G. El caso del informe se sitúa antes de fabricar el chip. Una simulación que termina antes solo acorta el calendario si permite revisar el resultado y cambiar el diseño a tiempo.<br><small><a href="https://commons.wikimedia.org/wiki/File:Wiko_Rainbow_4G_-_main_printed_circuit_board_-_Mediatek_MT6582V-8620.jpg">Raimond Spekking / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
 
 MediaTek explica que sus equipos de diseño analógico y disposición física de los circuitos adoptaron Virtuoso Studio y el simulador Spectre X de Cadence. Combinaban automatización asistida por IA, un proceso de trabajo adaptado a la empresa y la ejecución de simulaciones en GPU NVIDIA H100. Ching San Wu, vicepresidente corporativo de MediaTek, destacó la presión de los plazos y la necesidad de preservar la precisión. [Descripción de la implantación](https://www.mediatek.com/tek-talk-blogs/mediatek-adopts-ai-driven-cadence-solutions-2nm-designs).
 
@@ -164,6 +169,18 @@ Para evaluar el flujo real, el equipo debería registrar versión del diseño, c
 El coste de equivocarse incluye reservar personal con demasiada antelación, retrasar tape-out o propagar un defecto a la siguiente etapa. Una salida de simulación más rápida no demuestra por sí sola mejor calidad de silicio, consumo ni rendimiento. La propia nota corporativa habla de productividad, pero no aporta tasas base ni un protocolo reproducible.
 
 La compra o extensión del flujo debería depender de la medida completa. Si caen horas totales y retrabajo sin reducir cobertura de comprobaciones, se puede ampliar por bloque. Si solo baja el cómputo y se acumula revisión, se conserva la herramienta con límites de carga. El criterio decisivo es tiempo hasta una versión aceptada, no tiempo hasta el primer resultado.
+
+## Del simulador al primer dispositivo aprobado
+
+MediaTek puede conseguir que un fabricante elija su chip y perder parte del valor de ese contrato si la integración del producto se retrasa o el consumo obliga al fabricante a limitar sus funciones. El caso concreto es la secuencia entre diseñar, caracterizar y colocar un SoC en un dispositivo comercial. La empresa describe la plataforma [Dimensity 9500 y su NPU 990](https://www.mediatek.com/press-room/mediatek-dimensity-9500-unleashes-best-in-class-performance-ai-experiences-and-power-efficiency-for-the-next-generation-of-mobile-devices) con mejoras de rendimiento y eficiencia que son cifras declaradas por el proveedor. Antes de tratarlas como ventaja del teléfono, el fabricante necesita medir temperatura, autonomía y velocidad sostenida en su propio chasis.
+
+La ficha del [Dimensity 9500 como producto](https://www.mediatek.com/products/smartphones/mediatek-dimensity-9500) identifica el proceso TSMC N3P, la caché y el diseño All Big Core. El anuncio de [9500s y 8500 para más segmentos de precio](https://www.mediatek.com/press-room/mediatek-unveils-dimensity-9500s-and-dimensity-8500-to-propel-performance-gaming-and-efficiency-in-flagship-and-premium-smartphones) muestra otra decisión industrial. Una variante premium lleva margen y prestaciones más altas, mientras una plataforma menos costosa puede ampliar unidades y reducir la barrera de entrada. La elección depende de pruebas de rendimiento por vatio y de cuánto pagan los socios por cada nivel.
+
+La diferencia entre plan de silicio y uso real aparece cuando un socio lanza un equipo. El [Galaxy Tab S12 con Dimensity 9500](https://www.mediatek.com/press-room/mediatek-dimensity-9500-powers-samsung-galaxy-tab-s12-series-advancing-ai-driven-tablets) demuestra integración en tabletas y funciones de IA en el dispositivo, pero no publica ventas atribuibles al chip ni una comparación térmica independiente. El [balance del segundo trimestre de 2026](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q2/Presentation.pdf) sirve para comprobar que la mezcla de negocio cambia entre teléfonos, conectividad y plataformas inteligentes, no para asignar todas las ventas al lanzamiento de un producto.
+
+En un diseño de 2 nm, pagar más por acelerar las simulaciones compensa si permite validar antes el siguiente cambio. Si un mismo bloque requiere menos pruebas y las muestras se aprueban antes, merece la pena repetir el proceso en otro diseño. Si los días ahorrados se convierten en espera por aprobación, la alternativa más barata es financiar verificación y coordinación con el fabricante antes de comprar capacidad adicional. El indicador operativo sería el tiempo desde la primera simulación hasta el primer lote aceptado por el cliente, junto con defectos posteriores y consumo sostenido.
+
+La ventana de validación tampoco se mide por horas de simulación, sino por cuántas veces un equipo de arquitectura recibe un resultado que puede usar sin corregir restricciones del modelo. Si una iteración adicional elimina una incompatibilidad antes de enviar el diseño al foundry, el ahorro incluye una cinta de máscara y varias semanas. Si la incompatibilidad aparece en el primer dispositivo, la supuesta aceleración solo movió el costo al laboratorio de integración. Separaría horas de cómputo, horas de ingeniería, retrabajo de firmware y días hasta aprobación del socio. Una reducción de calendario con más regresiones no constituye mejora neta.
 
 ## La entrega que fija el calendario
 

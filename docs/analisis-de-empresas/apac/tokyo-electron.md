@@ -4,7 +4,7 @@ seo_title: Tokyo Electron · Cuándo detener una cámara para limpiarla
 description: Tokyo Electron usa IA para estudiar los intervalos entre limpiezas. ¿Cuándo compensa mantener una cámara en marcha dos horas más?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -107,6 +107,11 @@ Para investigar ese margen empezaría por los cambios de turno que dejaron unas 
 
 Una hora recuperada en una cámara puede valer muy poco si las obleas esperan después ante una estación de metrología saturada. Examinaría las colas antes y después del equipo en intervalos de quince minutos. Al liberar una hora, ¿aumentan las salidas aceptadas de la línea o crece el inventario que aguarda inspección?
 
+<figure>
+  <img src="/assets/images/tokyo-electron/contexto.jpg" width="1280" height="860" loading="lazy" decoding="async" alt="sala de fotolitografía del London Centre for Nanotechnology">
+  <figcaption>Fotografía de contexto. Sala de fotolitografía del London Centre for Nanotechnology, fotografiada por O. Usher. El laboratorio muestra el entorno de proceso en el que una oblea puede esperar a que el equipo esté disponible.<br><small><a href="https://commons.wikimedia.org/wiki/File:Cleanroom_-_photolithography_lab_(9148362579).jpg">UCL Mathematical and Physical Sciences from London, UK</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></small></figcaption>
+</figure>
+
 Supongamos que caben 40 obleas adicionales y que cada una aporta 100 dólares si llega a expedición. El techo inmediato sería de 4.000 dólares. Si la planta solo consigue medir y expedir doce antes del cierre comercial, el margen adelantado es de 1.200. Para las otras 28 distinguiría el valor financiero de cobrar antes del margen de una venta que se habría perdido por completo.
 
 ### La hora que cuesta menos vender que recuperar
@@ -166,6 +171,20 @@ Una compensación por hora de máquina puede crear un incentivo extraño al acab
 Para liquidar la factura tomaría un intervalo que incluya al menos la limpieza siguiente. Si la cámara produce un día más este mes y obliga a emplear dos días adicionales para retirar residuos el mes próximo, la primera factura premia una pérdida. Un acuerdo con una cantidad provisional y un ajuste posterior permitiría que el proveedor cobre por el trabajo ya terminado y el comprador recupere lo que pagó por una disponibilidad que duró menos de lo previsto.
 
 Por último, separaría las cámaras con un contrato próximo a vencer. Pagar hoy por una limpieza evitada tiene poco sentido si el comprador debe devolver el equipo recién revisado dentro de dos semanas. Un servicio que vale mucho al principio de la vida del activo puede perder su utilidad en el último ciclo. El dato que resolvería el desacuerdo es la fecha de la próxima intervención obligatoria, incluida la de entrega a otro propietario.
+
+## La parada recuperada debe llegar a obleas aceptadas
+
+En una planta de semiconductores, el tiempo de mantenimiento importa solo si se transforma en equipos disponibles y producto conforme. Tokyo Electron investiga robots para limpieza y mantenimiento, donde cada cámara tiene configuraciones distintas y movimientos limitados por tuberías, cables y superficies sensibles. La conversación con el ingeniero de [Smart Fab y mantenimiento robotizado](https://www.tel.com/blog/all/20260908_001.html) reconoce que este trabajo aún es difícil de cuantificar porque la eficacia depende del uso real de cada herramienta. Ese límite impide asignar un porcentaje de rendimiento que la empresa no ha publicado.
+
+La colaboración de [TEL con NVIDIA en agentes, robótica y gemelos digitales](https://www.tel.com/corporatesummary/) usa simulación para entrenar robots sobre varias configuraciones antes de llevarlos a la cámara. TEL vincula su concepto Epsira con extender el tiempo medio entre limpiezas húmedas, mantenimiento robótico y análisis de fallos. El mecanismo plausible es reducir paradas programadas o no programadas, aunque el comunicado no mide todavía minutos recuperados ni defectos por proceso. El gemelo ayuda a entrenar en variedad, pero necesita validación en el equipo instalado.
+
+En [servicios técnicos de TEL](https://www.tel.com/sustainability/management-foundation/environment/), mantenimiento predictivo y conexión remota se combinan con soporte en planta y planes de tarifa. La elección comercial puede ser una cuota fija o pago por servicio, y depende de si el cliente tiene técnicos propios y variabilidad suficiente para justificar visitas preventivas. El [Integrated Report 2026 de TEL](https://www.tel.com/ir/library/ar/g4alje00000000pq-att/ir2026_chapter3_en.pdf#page=17) describe monitoreo de datos para anticipar reemplazo de piezas y proteger capacidad de uso; también conserva servicio presencial y soporte contratado.
+
+La empresa ha fijado un objetivo operacional más comprobable. En la [sesión de preguntas de resultados Q1 FY2027](https://www.tel.com/ir/library/report/i242su0000000goz-att/FY27Q1_EarningCall_QA_E.pdf#page=3), TEL dice enviar entre 4.000 y 6.000 equipos al año y busca reducir a la mitad el tiempo de setup entre entrega y aceptación en equipos de nueva generación. Ese cuello de arranque puede valer más que un robot de mantenimiento si la herramienta permanece parada antes de entrar a producción. La página de [calidad y flujo de valor](https://www.tel.com/sustainability/productivity/value-chain/) además describe el uso de IA para detección temprana, metrología virtual y control de proceso.
+
+Antes de ampliar, mediría horas de paro evitadas, tiempo hasta aceptación, lotes buenos tras la intervención, intervenciones manuales y costo por cámara. Si se recupera una ventana y el lote pasa inspección, extendería a herramientas comparables. Si la limpieza se aplaza pero aparecen residuos o reprocesos, mantendría el intervalo original. La alternativa es aumentar técnicos de campo o repuestos críticos, solución menos autónoma pero más fácil de controlar.
+
+La medición debe reconocer que el tiempo desde entrega hasta aceptación es una cola distinta del mantenimiento preventivo. El objetivo de TEL de recortar setup a la mitad es más verificable que prometer disponibilidad abstracta, porque el cliente puede fechar instalación, calibración, prueba de proceso y firma de aceptación. En equipos que fabrican una receta crítica, un inicio rápido también debe mantener uniformidad entre cámaras. Si la aceptación se adelanta pero la primera oblea buena llega tarde, no se recuperó capacidad vendible. Haría seguimiento de días hasta aceptación, primer lote conforme, minutos de intervención posterior y fallos en los primeros treinta días. Esa secuencia ayuda a decidir si financiar más automatización de mantenimiento, mejorar documentación de instalación o añadir un ingeniero durante el arranque.
 
 ## La última palabra la tiene la inspección
 

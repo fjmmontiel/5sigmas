@@ -4,7 +4,7 @@ seo_title: SK hynix · La memoria que espera en la siguiente máquina
 description: Qué procesos mejoró SK hynix para responder a la demanda de memoria HBM y cómo medir la producción que supera las pruebas al final de la línea.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -107,6 +107,11 @@ Por eso conservaría el histograma de mediciones junto a los límites y los rech
 
 El 30 de octubre de 2025 NVIDIA anunció un proyecto con SK Group para construir infraestructura con más de 50.000 GPU. Situó el final previsto de la primera fase a finales de 2027. Dentro del anuncio describió un despliegue inicial de más de 2.000 GPU RTX PRO 6000 Blackwell destinado a tareas como simulaciones de fábricas, fabricación de semiconductores de SK hynix y asistentes internos. [NVIDIA, alcance y calendario de la colaboración](https://nvidianews.nvidia.com/news/sk-group-ai-factory).
 
+<figure>
+  <img src="/assets/images/sk-hynix/contexto.jpg" width="1280" height="992" loading="lazy" decoding="async" alt="personal trabajando en una sala limpia de fabricación de semiconductores">
+  <figcaption>Fotografía de contexto. Sala limpia de fabricación de semiconductores registrada por el NASA Glenn Research Center. El equipo trabaja dentro de un entorno de microfabricación.<br><small><a href="https://commons.wikimedia.org/wiki/File:Clean_room.jpg">Uploaded by Duk 08:45, 16 Feb 2005 (UTC)</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/sk-hynix/gpu.html", anim_shell="on") }}
 
 El proyecto del grupo incluye otras actividades. Asignar las 50.000 GPU a una sola fábrica de memoria exageraría su alcance. También hay una cuestión de fechas. La entrevista sobre los avances del sistema híbrido se publicó casi seis meses antes del anuncio de NVIDIA. Sería incorrecto presentar la nueva infraestructura anunciada en octubre como causa probada de las mejoras ya relatadas en mayo.
@@ -164,6 +169,18 @@ En el escenario de 76 %, solo se aceptan 760 unidades, 40 menos que la referenci
 La medición debe definir yield como unidades que pasan un criterio de calidad concreto dividido por unidades procesadas en la misma etapa. Registrar línea, producto, turno, lote, equipo reutilizado, scrap, retrabajo y volumen permite comparar cohortes equivalentes. Separar yield de throughput evita atribuir al mismo cambio tanto velocidad como calidad. La entrevista de SK hynix conecta sus cifras con ventas HBM, pero no publica esta tabla operacional.
 
 Reservar capacidad requiere una señal sostenida por varios lotes y demanda comprometida. Si las unidades buenas adicionales cubren el pedido con estabilidad, se pospone la compra y se fija seguimiento. Si el yield cae o no alcanza el volumen requerido, se corrige proceso o se activa capacidad alternativa. El porcentaje aislado no autoriza la inversión sin base, periodo y definición compartidos.
+
+## La metrología virtual antes de ampliar HBM
+
+La cola de producción de memoria no termina cuando el chip sale del proceso frontal. En HBM, cada pila tiene que sobrevivir prueba eléctrica, empaquetado, térmica y certificación del acelerador que la recibirá. En su [visión técnica presentada en IEDM 2026](https://news.skhynix.com/en/keynote-speech-in-iedm-2026/), SK hynix insiste en que la IA debe verificar sus propios resultados y que los SOP y relaciones entre datos de proceso deben estar definidos antes de usarla en planta. Esa condición importa más que reemplazar una medición por otra si el ingeniero no puede reconstruir el resultado.
+
+La empresa [envió muestras de HBM4E de 12 capas a clientes en junio de 2026](https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/) a tiempo, con velocidad máxima de 16 Gbps por pin y una mejora de resistencia térmica declarada de 17% frente a HBM4. Aún son muestras. La decisión de escalar depende de la certificación de cliente y del comportamiento en un sistema con GPU, no de la ficha del componente aislado. La prueba de aplicación puede tardar porque el producto debe validar varias condiciones de carga y temperatura.
+
+En los [resultados del segundo trimestre de 2026](https://news.skhynix.com/en/q2-2026-business-results/), SK hynix reportó ventas y beneficio récord, y señaló que HBM4E había completado envíos de muestras en la primera mitad, mientras expandía capacidad por etapas según demanda. Una decisión de capital no debería confundir un trimestre fuerte con pedidos permanentes. La [propuesta de HBM3E de 16 capas y 48 GB](https://news.skhynix.com/en/sk-hynix-announces-16-layer-hbm3e-at-sk-ai-summit-2024/) necesitaba resolver apilado y control de deformación y seguía en desarrollo al anunciarse. Más tarde, [CES 2026 mostró HBM4 de 16 capas y 48 GB también en desarrollo](https://news.skhynix.com/en/sk-hynix-showcases-next-generation-ai-memory-innovations-at-ces-2026/), lo que mantiene el riesgo de calendario y validación visible.
+
+La alternativa a construir capacidad antes de certificar es reservar turnos compartidos y priorizar el producto que primero alcanza especificación. La ampliación gana si los pedidos aceptados exceden la salida estable de los equipos durante varios ciclos y las muestras pasan pruebas de sistema sin retrabajo. Si la cola está en certificación, otra herramienta no acelera el proceso. Mediría el tiempo desde envío de muestra hasta aceptación, yield del paquete, retrabajo térmico y volumen de entregas conformes. Solo cuando esas medidas mejoren juntas justificaría comprar más capacidad o repetir la receta en otra línea.
+
+La calificación de cliente puede ser una cola larga incluso cuando el rendimiento inicial cumple especificación. Un conjunto de aceleradores puede imponer límites de potencia, refrigeración y tasa de errores distintos del banco de pruebas del fabricante. Mantendría lotes de referencia para separar variación de encapsulado, memoria y placa del cliente. Si las fallas se concentran al subir temperatura, corregiría el stack antes de asignar más capacidad. Esa es una alternativa a acelerar la siguiente generación mientras la anterior aún produce devoluciones. Un indicador claro sería el porcentaje de muestras que se convierte en pedidos de volumen sin cambios de diseño, junto con tasa de fallas en carga continua.
 
 ## Cuándo reservar la siguiente máquina
 

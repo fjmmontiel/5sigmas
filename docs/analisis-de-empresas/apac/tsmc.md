@@ -4,7 +4,7 @@ seo_title: TSMC · La IA que trabaja lejos de los chips
 description: Cómo aplicó TSMC una red neuronal al agua fría de sus fábricas y qué habría que comparar para comprobar los 180 GWh de ahorro anual estimado.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -70,6 +70,11 @@ Para aislar el coste de la refrigeración empezaría en otro documento, la orden
 ## Qué hace una red neuronal en el circuito de agua
 
 En un circuito de refrigeración, el agua recoge calor y vuelve a enfriarse para repetir el recorrido. Conocer la energía eléctrica que consume el sistema solo resuelve la mitad del problema. La otra mitad consiste en medir cuánto calor retira. En nuestro ejemplo registraríamos el caudal de agua y la diferencia de temperatura entre la ida y el retorno, junto con la electricidad utilizada por las enfriadoras y las bombas.
+
+<figure>
+  <img src="/assets/images/tsmc/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="panel SCADA de una planta central de agua helada">
+  <figcaption>Panel de control de una central de agua fría de Arizona State University. Una reducción de consumo puede deberse a que el edificio necesita menos frío. Para contrastar dos estrategias de control conviene comparar periodos con cargas térmicas equivalentes.<br><small><a href="https://commons.wikimedia.org/wiki/File:SCADA_system_at_a_central_chilled_water_plant.jpg">Rsparks3</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption>
+</figure>
 
 La historia que cuenta TSMC tiene dos etapas. En 2017 desarrolló un programa de control para mejorar el funcionamiento del sistema de agua fría. En 2019 introdujo IA. La compañía explica que utilizó una red neuronal para modelar el consumo y elegir parámetros de operación. Atribuyó al sistema una mejora media de eficiencia de entre el 10 % y el 19 %. [TSMC, cronología y funcionamiento del control](https://esg.tsmc.com/en-US/articles/136).
 
@@ -162,6 +167,18 @@ Ocho GWh dejan seis millones de margen. Si el contrato solo permite evitar dos d
 A la hora de invertir añadiría el coste de conseguir los ocho GWh del supuesto. Si la conexión y validación cuestan doce millones de dólares taiwaneses al inicio y el margen anual de seis millones se mantiene, el desembolso se recuperaría en dos años antes de impuestos y sin descuento. Si la empresa necesita dedicar los primeros seis meses a validar la instalación mientras ya paga los dieciocho millones de mantenimiento anual, durante el primer año solo evitaría doce millones en electricidad. El saldo del primer año sería negativo en seis millones incluso antes de la inversión inicial.
 
 En ese calendario quedan dieciocho millones por recuperar al empezar el segundo año. Harían falta otros tres ejercicios completos al ritmo previsto. La fecha en que empieza a correr la cuota mueve la recuperación del segundo al cuarto año sin cambiar un solo parámetro de la red neuronal. En la renovación propondría que una parte del pago arrancase cuando la fábrica acepte el sistema en condiciones de carga verificables.
+
+## Agua recuperada con parámetros de proceso
+
+En una fábrica avanzada, introducir agua recuperada no es una decisión ambiental separada del rendimiento del proceso. Hay que demostrar calidad estable, reducir químicos y evitar una excursión que ponga en riesgo obleas. TSMC informa que en 2025 el agua recuperada representó 18% de sustitución en sus fábricas taiwanesas, según su [informe de sostenibilidad y medidas de agua](https://esg.tsmc.com/en-US/file/public/e-APractitionerofGreenPower_2.pdf#page=5). La cifra muestra diversificación de suministro, no que cada fábrica pueda usar la misma mezcla ni que el impacto sea idéntico en nodos distintos.
+
+La instalación industrial tiene otra alternativa. El [proyecto de planta de agua recuperada STSP](https://esg.tsmc.com/en-US/articles/10) se desarrolló para cumplir requisitos de proceso avanzado y suministrar a fabs del sur. Para una fábrica lejos de una planta, el [acuerdo de intercambio de agua y suministro en 2025](https://esg.tsmc.com/en-US/articles/401) permite colaborar con usuarios industriales y reducir restricciones geográficas. El reporte de 2025 registra consumo acumulado de 23,53 millones de metros cúbicos y prevé suministro diario a Fab 22, pero esas cantidades describen infraestructura y abastecimiento, no rendimiento de producto.
+
+TSMC también prueba [limpieza con nanoburbujas en tuberías y equipos](https://esg.tsmc.com/en-US/articles/418), con umbrales de limpieza y calidad de burbuja y un ahorro anual proyectado para fabs de 12 pulgadas de Taiwán. La [reutilización de etchant residual en tratamiento de aguas](https://esg.tsmc.com/en-US/articles/425) se extendió a tres fabs de backend y reportó beneficios anuales, pero el resultado es de tratamiento de residuos y químicos, no de yield de obleas. Los [resultados Q2 2026 de TSMC](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-07/887682617ea280c69ee0bbec7665804756464837/2Q26%20EarningsRelease_WoG.pdf) indican que 2 nm representó 3% de ingresos de obleas en ese trimestre. En una rampa temprana, estabilidad y especificación pesan más que extrapolar el ahorro de una línea madura.
+
+Aumentaría el uso si calidad del agua, defectos, consumo químico y costo por metro cúbico mejoran juntos durante variaciones estacionales. Si los parámetros se sostienen solo en semanas templadas, limitaría el caudal y mantendría agua convencional para recetas críticas. La alternativa es ampliar almacenamiento o tratamiento propio. La decisión debe seguir lotes aceptados y costo total de agua, no una métrica ambiental aislada.
+
+El contrafactual debe incluir el precio y la confiabilidad de agua municipal, no solo el volumen recuperado. Las plantas de tratamiento tienen energía, químicos y mantenimiento propios, mientras que el suministro externo puede quedar limitado por sequía, distancia o permisos. Una planta con agua recuperada puede reducir exposición a una restricción local, pero no elimina el costo de pulir agua hasta la especificación de proceso. Compararía costo total por metro cúbico calificado y continuidad durante una interrupción de suministro. Solo ampliaría la receta cuando control de calidad confirme que los cambios en conductividad, TOC y residuos no alteran la limpieza del wafer. Si el agua tratada exige químicos adicionales, el ahorro observado en un sistema puede desaparecer en la cuenta total de la fábrica.
 
 ## La semana de mayor demanda
 

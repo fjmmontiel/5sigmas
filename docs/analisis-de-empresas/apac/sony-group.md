@@ -4,7 +4,7 @@ seo_title: Sony · Seis cámaras en una casa de cristal
 description: TVI y EMAV emitieron 48 horas de directo. Cuatro cámaras de Sony usaban IA para seguir a los participantes de una casa de cristal en Lisboa.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -177,6 +177,18 @@ Realización marcaría los segundos donde necesitó una señal concreta y el enc
 Acordaría con el operador qué ocurre si una persona abandona la zona prevista y otra ocupa su lugar. Durante el ensayo, realización debería poder pedir que la cámara conserve el plano vacío, pase a una posición conocida o espere instrucciones. Guardaría la elección junto al plano de la estancia para que el relevo de madrugada pueda reconocer qué conducta es intencionada y cuál exige intervenir.
 
 Para revisar un incidente bastaría con conservar en el entorno de producción el fragmento autorizado, el identificador de la cámara y las órdenes del operador durante ese intervalo. Si la realización decidió mantener otro plano por motivos editoriales, el registro debería decirlo. Clasificar todas las señales descartadas como fallos empujaría al equipo a corregir movimientos que en realidad funcionaron como se esperaba.
+
+## Seguimiento automático sin perder el corte editorial
+
+En una retransmisión, automatizar el movimiento de cámara solo aporta valor si el plano conserva el encuadre y la realización mantiene control cuando alguien cruza o sale de cuadro. En una producción corporativa de Sony Europe, el equipo combinó BRC-AM7 con FR7 y un sistema de tracking para presentar datos en un entorno virtual. El [caso del webcast de Sony](https://pro.sony/en_GB/live-production/live-production-insights/sony-europe-webcast) destaca que Auto Framing redujo la necesidad de un operador dedicado a mover cada cámara. No informa horas exactas ahorradas ni una comparación de errores, por lo que la afirmación debe quedarse en el flujo descrito.
+
+En Madrid, [Live Events España empleó cuatro cámaras BRC-AM7 y dos FR7](https://pro.sony/en_MV/live-production/live-production-insights/live-events-espana-live-ptz-brc-am7-fr7) en un recinto con poca luz, restricciones arquitectónicas y personal limitado. El proveedor reporta seguimiento preciso incluso cuando los sujetos se cruzaban, pero no publica el registro de fallos o de encuadres descartados. En el caso del [festival de Lucerna con OnstageAI](https://pro.sony/en_HU/live-production/live-production-insights/lucerne-festival-onstage-ai-sony-case-study), la integración sirve a música clásica donde una cámara puede sostener el seguimiento sin operador manipulando cada movimiento. Un plano suave puede seguir siendo una mala decisión editorial si tapa al solista equivocado.
+
+La [nota técnica sobre HXC-FZ90 y BRC-AM7](https://pro.sony/s3/2026/03/17152709/Why-Sonys-HXC-FZ90-studio-camera-and-BRC-AM7-PTZ-camera-are-a-great-match-for-modern-broadcast-production_final.pdf#page=3) describe auto framing y control remoto como capacidades del flujo. La decisión de comprar no depende de la lista de funciones, sino del número de cámaras que pueden cubrir escenas previsibles sin aumentar ensayos o riesgo de perder un momento irrepetible. La [estrategia corporativa Sony 2026](https://www.sony.com/en/SonyInfo/News/Press/202605/26-012E/) trata sus negocios de imagen como una inversión en tecnología diferenciada y reconoce presión competitiva de precio y velocidad de producto. Eso no prueba demanda para una cámara concreta, pero explica por qué un cliente exige menos costo de operación junto con calidad de imagen.
+
+Probaría primero planos repetibles, con dos participantes intercambiando lugar y una persona entrando en la trayectoria. Mediría encuadres aceptados, correcciones manuales y tiempo de montaje por escena. Si la cámara sigue bien y libera al operador para coordinación, extendería la configuración. Si los fallos caen justo en momentos críticos, mantendría un plano fijo o un operador. La alternativa más barata puede ser una cámara fija ensayada. El resultado que justificará renovación es cubrir más horas útiles por jornada sin más cortes perdidos ni retrabajo de edición.
+
+La integración con cámaras convencionales importa tanto como el tracking. Sony describe en su [nota técnica sobre HXC-FZ90 y BRC-AM7](https://pro.sony/s3/2026/03/17152709/Why-Sonys-HXC-FZ90-studio-camera-and-BRC-AM7-PTZ-camera-are-a-great-match-for-modern-broadcast-production_final.pdf#page=3) que una sola persona puede manejar varias PTZ y que los perfiles de color deben coincidir con las cámaras de estudio. Esa combinación puede eliminar un movimiento manual repetitivo, pero no reemplaza a realización cuando el guion exige un plano deliberado. En el ensayo contabilizaría horas de operador reasignadas, no puestos eliminados, y confirmaría que el nuevo flujo funciona con retorno de cámara, tally y mezcla existentes.
 
 ## Qué repetiría antes del siguiente directo
 

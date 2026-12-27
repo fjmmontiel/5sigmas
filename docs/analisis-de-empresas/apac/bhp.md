@@ -4,7 +4,7 @@ seo_title: BHP · Cien kilos de cobre que pueden desaparecer en una hora
 description: Cómo usa BHP la IA en las concentradoras de Chile y por qué recuperar más cobre de cada tonelada puede dejar menos metal al final del turno.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -44,6 +44,11 @@ Las cifras son un ejemplo. La decisión se parece a la que toman los operadores 
 ## Una minera australiana y una operación chilena
 
 BHP produce cobre, mineral de hierro y carbón, entre otras materias primas. En el ejercicio que terminó el 30 de junio de 2026 ingresó 58.760 millones de dólares estadounidenses, frente a 51.262 millones el año anterior. La empresa atribuyó buena parte del crecimiento a los mayores precios obtenidos por el cobre, el mineral de hierro y el carbón siderúrgico. [Informe anual de 2026, resultados financieros](https://www.bhp.com/-/media/documents/investors/annual-reports/2026/260818_bhpannualreport2026.pdf#page=19).
+
+<figure>
+  <img src="/assets/images/bhp/contexto.jpg" width="2048" height="1360" loading="lazy" decoding="async" alt="Vista de la concentradora Los Colorados entre pilas de mineral en Escondida">
+  <figcaption>Los Colorados, una de las concentradoras de Escondida, en marzo de 2005. La roca que llega a la planta se mide en toneladas. Para saber cuánto cobre se recupera hay que conocer también la ley del mineral y analizar lo que sale del circuito.<br><small><a href="https://commons.wikimedia.org/wiki/File:Mina_La_Escondida_02_(Chili).jpg">Bpierreb</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Escondida, en la región chilena de Antofagasta, aportó 17.054 millones de dólares a los ingresos del grupo. El ejercicio anterior habían sido 13.177 millones. Eso sitúa a una sola operación en el entorno del 29 % de la cifra consolidada. [Informe anual, ingresos por activo](https://www.bhp.com/-/media/documents/investors/annual-reports/2026/260818_bhpannualreport2026.pdf#page=138).
 
@@ -170,6 +175,18 @@ El formato de relevo debería incluir estado previo, lote y ley de alimentación
 Para evaluar el flujo, comparar recomendaciones con relevo completo frente a las que pierden contexto. Medir tiempo hasta la decisión, reversiones, paradas, recuperación y throughput, con unidad de mineral y periodo equivalentes. Las muestras tardan en llegar al laboratorio, por lo que el análisis debe atribuir cada resultado a la ventana que realmente lo produjo. No se debe mezclar un valor de recuperación con el número de alertas ni contar una tarea documentada como mejora metalúrgica.
 
 Con ocho de doce casos completos, el supervisor puede mantener revisión manual para los cuatro pendientes y ensayar el formato antes de automatizar la distribución. Si solo cuatro de diez conservan evidencia, conviene detener la expansión y corregir el relevo. Si nueve de diez mantienen trazabilidad y el proceso confirma una mejora sin efectos adversos, BHP puede probar el flujo en más turnos. La escala de datos de Escondida no basta para justificar el cambio; se necesita una relación verificable entre señal, ajuste y resultado observado.
+
+## Separar el ahorro de proceso del metal recuperado
+
+En Escondida, una recomendación de control puede afectar mineral de distinta dureza, molienda, recuperación y consumo de agua al mismo tiempo. Por eso una mejora debe juzgarse en toneladas pagables y calidad de concentrado, no por una alerta más rápida. BHP describe un [gemelo digital y modelos de IA para decidir tronadura y mezcla](https://www.bhp.com/news/bhp-insights/2025/02/the-role-of-digital-twins-and-ai-in-enhancing-decision-making-in-the-mining-industry). El sistema combina decenas de millones de puntos para buscar factores asociados a buen rendimiento. La fuente habla de capacidad de escenario, no de que cada recomendación produzca cobre adicional.
+
+En una aplicación distinta, el equipo colaborativo desarrolló [FROTH para recomendar setpoints de flotación](https://www.bhp.com/news/articles/2022/07/diversity-collaboration-and-thinking-big--welcome-to-bhps-digital-ways-of-working). BHP atribuye al flujo mayor recuperación, menor consumo de reactivo y prácticas más estandarizadas, aunque no publica en esa nota una base temporal de comparación. Antes de llamarlo causal, enlazaría recomendación, cambio autorizado, ley de alimentación, recuperación y assay de laboratorio. Un concentrador puede ganar estabilidad y aun así perder valor si baja el grado de mineral o cambia el precio de penalización.
+
+La variabilidad del mineral tiene un costo observable. En [el análisis BHP de descubrimiento y decisiones con IA](https://www.bhp.com/news/bhp-insights/2026/03/from-discovery-to-decisions-data-ai-and-the-future-of-mining), la compañía dice que aplicaciones dirigidas en molienda SAG redujeron alrededor de 70% algunas pérdidas de producción ligadas a granulometría. No es 70% más cobre total ni una ganancia replicable en otra mena. La decisión de copiar el ajuste depende de la distribución mineral, la capacidad del molino y el equipo que puede cambiar la mezcla.
+
+En [operaciones digitales y AI Hub de BHP](https://www.bhp.com/news/media-centre/releases/2025/05/bhp-launches-its-first-industry-ai-hub-in-singapore-to-accelerate-ai-adoption-in-the-mining-and-reso), la empresa reportó desde FY22 más de 3 gigalitros de agua y 118 GWh ahorrados en control de planta Escondida. Esa suma histórica sirve como referencia operativa, pero no debe confundirse con el valor de un modelo nuevo. El [reporte operacional del trimestre cerrado en septiembre de 2026](https://www.bhp.com/news/media-centre/releases/2026/10/bhp-operational-review-for-the-quarter-ended-30-september-2026) ubica la producción dentro de crecimiento de cobre y financiación del nuevo concentrador. La [iniciativa histórica Trident](https://www.bhp.com/es/news/bhp-insights/2021/09/maximising-value-four-technologies-that-return-dollars-time-and-tonnes) redujo la preparación mensual de programa de envíos de medio día a menos y reportó recuperación adicional de US$1 millón mensual. Es un caso comercial diferente, útil para recordar que liberar toneladas solo crea valor cuando logística y cliente pueden absorberlas.
+
+Mantendría el modelo si un turno comparable mejora recuperación neta y agua por tonelada sin aumentar colas, riesgos de seguridad o penalizaciones. Si el mineral cambia o el laboratorio tarda, conservaría la recomendación en modo consulta y dedicaría presupuesto a muestreo. El camino alternativo es optimizar mezcla con reglas metalúrgicas transparentes y revisión del operador. Mediría el efecto por dominio mineral, turno y producto pagable antes de autorizar control autónomo.
 
 ## Qué se puede compartir con Spence
 
