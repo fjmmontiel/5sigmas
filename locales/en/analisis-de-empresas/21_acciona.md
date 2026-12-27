@@ -2,7 +2,7 @@
 title: "ACCIONA · What can a desalination plant do with two hours’ warning?"
 description: "What the lead time ACCIONA reports for algal bloom warnings means and how to assess the pilot’s economic outcome."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "ACCIONA · What can a desalination plant do with two hours’ warning?"
 video_date: 2026-12-21
@@ -126,6 +126,16 @@ An initial evaluation could record three outputs in parallel. The first would co
 The test would need to define a confirmed event and what lead time counts as useful. It would then record correct, missed and false warnings over comparable periods. Results should be broken down by event type and demand conditions. A system may anticipate one kind of change well and contribute less to another. An overall average can conceal that difference. For an expansion decision, the cost of obtaining an additional valid warning in each situation would be useful.
 
 The next stage would link warnings to decisions. The shift record would establish whether an alert changed a decision, whether the decision would have been made through another route and what outcome followed. Economic assessment would measure differences in interruption hours, compliant volume and supply cost under similar conditions. Where direct comparison of two decisions is impossible, the uncertainty of the estimate would need to be stated.
+
+## When the model and the plant disagree
+
+An algae warning can be accurate and still reach a plant that has changed the way it responds. Over time, the same operating instruction may produce a different flow. A shift supervisor estimating lost production from the behaviour of brand-new equipment could choose an unnecessarily expensive intervention.
+
+Another desalination plant offers a way to separate those two problems. In its [2025 integrated report](https://www.acciona.com/content/dam/acciona-global/documentos/informes/2025-acciona-integrated-report.pdf#page=50), ACCIONA describes the digital twin at Tseung Kwan O in Hong Kong, a plant with capacity of 130,000 cubic metres a day. The system replicates the plant’s hydraulic and thermodynamic behaviour, predicts flows and compares its forecasts with actual readings. The company explains that it can retrain the algorithms when ageing components erode accuracy.
+
+What should the shift log preserve? Alongside the time of the warning, it should record the flow forecast available at that moment, the model version and the subsequent reading. Recalculating the forecast weeks later with a model that has seen the outcome would give the operator an advantage they never had. A persistent discrepancy could also warrant inspecting the equipment before adapting the algorithm and accepting a loss of performance as normal.
+
+The Hong Kong case documents the ability to make that comparison. How it would work alongside a bloom warning remains an open question. To decide whether connecting the two is worthwhile, I would measure the volume of water delivered within specification and the cost of each intervention against the usual procedure, including shifts when a bloom never materialised.
 
 ## What would change the investment decision?
 

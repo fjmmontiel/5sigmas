@@ -2,7 +2,7 @@
 title: "Acerinox · Surface inspection and predictive quality"
 description: "How to distinguish inspection volume from predictive quality and rework in the plant."
 date: 2026-12-03
-date_modified: 2026-12-26
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Acerinox · Surface inspection and predictive quality"
 video_date: 2026-12-21
@@ -112,6 +112,22 @@ The €17 million belongs to the whole pillar. The report provides no separate c
 For the nine months to September 2026, Acerinox reported consolidated EBITDA of €470 million, 46% above the €321 million in the same period of 2025. Of the total, €411 million came from stainless steel and €59 million from alloys. The company estimated the direct impact of the Middle East conflict at €24 million through higher energy and transport costs. These figures cover the group and its divisions over nine months. The communication does not break down the EBITDA change by defects avoided. [Acerinox, 9M26 results filed with the CNMV][A10]
 
 Results also depend on prices, demand, product mix, utilisation and costs. A local improvement can be obscured by larger market movements. Conversely, EBITDA can rise alongside a quality initiative without the initiative explaining the increase. Connecting a plant decision to the financial result requires recovered volumes, incremental costs and a comparable baseline. Consolidated accounts provide context for the business funding the investment.
+
+## A detected defect is not a recovered tonne
+
+An inspection station can detect a mark before steel leaves the mill, but the economic decision begins afterwards. Acerinox produces stainless steel and high-performance alloys across multiple plants and process stages, from melting through rolling and finishing. Its reports explain those stages and the use of scrap as a major input [official annual-report portal](https://www.acerinox.com/en/shareholders-and-investors/economic-and-financial-information/annual-information/). For surface inspection, the useful denominator is a compliant tonne delivered, with comparable finish, thickness and product family.
+
+The group reported 1,783,496 metric tonnes of stainless-steel production and 82,835 tonnes of high-performance alloys for 2025 [Acerinox consolidated figures](https://www.acerinox.com/en/acerinox/our-company/acerinox-in-figures/). That scale cannot attribute detections or savings to a particular camera. Adjusted EBITDA for the first quarter of 2026 reached €119 million [first-quarter 2026 results](https://www.acerinox.com/en/press-room/news-and-press-releases/acerinox-reports-an-adjusted-ebitda-for-q1-of-119-million-euros/). First-half production reached 1.03 million tonnes and net profit was 77 million euros [half-year results](https://www.acerinox.com/en/press-room/news-and-press-releases/acerinox-earns-77-million-in-the-first-half-overcoming-the-18-million-losses-in-the-same-period-of-2025/). These periods show how a line can vary with recovery, product mix and demand, factors that also change the number of defects observed.
+
+Roldán consolidated two rolling trains into one reheating furnace and attributes lower energy use and emissions to that investment [Roldán plant profile](https://www.acerinox.com/en/acerinox/global-presence/roldan/). This is an example of a process mechanism and a result different from computer vision. Alternatives to a new classifier include adjusting the line, improving finishing parameters or increasing human sampling. A comparison should record confirmed defects, false positives, missed defects, line speed and tonnes set aside, alongside review and rework cost.
+
+Acerinox Europa operates an integrated plant with melting-shop capacity of one million metric tonnes and supplies flat products to Europe and material to the group’s long-product plants [official annual-report archive](https://www.acerinox.com/en/acerinox/global-presence/acerinox-europa/). Acerinox has set a 2030 reduction target of 44.76% for Scope 1 and 2 emissions against 2021 and 15% for Scope 3 [Group climate policy and targets](https://www.acerinox.com/en/sustainability/environment/climate-change-and-energy/). The company says those targets follow SBTi principles and that each business unit has specific targets reflecting its operating characteristics [climate targets by business unit](https://www.acerinox.com/en/sustainability/environment/climate-change-and-energy/). These figures contextualise plant operations and material conditions, but they do not measure defects prevented.
+
+Expansion of computer vision should depend on cost per compliant tonne and critical defects missed. If the system cuts rework while maintaining escape rates, rollout has support. If a line already produces few defects and extra review costs more than the recovered material, limiting inspection to higher-risk finishes may be rational. The public evidence reviewed does not isolate a return attributable to the quality model.
+
+The observation window should cover shifts, coil changes and start-ups because surface and lighting conditions change with production pace. Each alert needs to link to a batch and final disposition, such as release, rework or scrap. Otherwise, the system may look accurate by counting marks that do not change commercial quality. False-negative review also requires reinspecting samples with no alert. Keeping the current method on a comparable line would provide a stronger reference than comparing with a month with a different product mix.
+
+A paid deployment should also account for cameras, lighting, calibration and retraining after line changes. If those costs fall on a quality team while lower scrap benefits a separate plant account, the internal decision may be distorted. Report the cost and benefit in the same operating boundary and keep a sample of manual inspections to detect drift. That makes a negative result useful because it can show that a model belongs only on certain product families.
 
 ## The decision before expansion
 

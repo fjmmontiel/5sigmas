@@ -2,7 +2,7 @@
 title: "Fluidra: when the pool alerts the lifeguard"
 description: "What the use of Lynxight at a swimming pool demonstrates and what remains to be measured about its contribution to Fluidra’s business."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Fluidra: when the pool alerts the lifeguard"
 video_date: 2026-12-21
@@ -110,6 +110,16 @@ Occupancy-based planning would have its own test. Hours of use by area, schedule
 The economic hypothesis would weaken if the system added review work without additional useful decisions or if planning changes failed to outweigh their costs. It could be supported if observed improvements against a comparable baseline justified installation, licensing, training and support. A favourable result at one centre does not guarantee the same balance at another. Intensity of use, existing tools and integration costs can change the calculation.
 
 For Fluidra, the test ends in its own records. It would require distribution or service revenue actually recognised, commercial and support costs, or enough information about the stake to assess its return. Mildenhall provides a case of use before the investment. Newport documents a future contract awarded to the supplier. The December round establishes funding for Lynxight. Together they show activity around a technology connected to the pool business. Its specific contribution to Fluidra’s results still awaits measurement that distinguishes these three stories.
+
+## An alert needs a verifiable human response
+
+Fluidra has invested in Lynxight for detecting pool risks, but an announced detection rate is not a rescue or a response within the required time. Fluidra reported 2,184 million euros in 2025 sales, 501 million euros of adjusted EBITDA and completion of the 100-million-euro savings target in its Simplification Plan [Fluidra 2025 results](https://www.fluidra.com/press-room/press-release/fluidra-delivers-strong-2025-results-advancing-its-strategic-priorities/). These figures indicate the group’s financial and operating capacity, but they are not the return from a Lynxight installation.
+
+A trial should follow each alert from independently observed event onset to the check at the water. The record needs zone, attendance, staffing, detection time, recipient, acknowledgement, lifeguard arrival and outcome. A false alert can interrupt surveillance. An undetected event may never enter the vendor’s metric. Independent review needs to search for both cases instead of counting only alerts received. Correct detection must also be separated from intervention and safe outcome.
+
+A practical comparator keeps the rescue protocol and staffing constant, alternating similar sessions with and without the system. I would measure timely human responses per hundred eligible events and minutes from onset to check, with severity and pool area recorded. Additional cameras or better staff allocation may address a blind spot without adding another model. If Lynxight detects sooner but the lifeguard is occupied in another zone, its value is limited to a signal nobody can act on.
+
+Expansion should require a sustained increase in timely responses and no loss of coverage elsewhere. Total cost needs to include installation, training, false alerts, privacy and maintenance. Group accounts show resources available for innovation, not evidence of this system’s operational effectiveness. Nor should Fluidra be credited with fewer incidents without a comparable baseline and a public outcome definition. The next decisive evidence would be a session-level pilot reporting valid alerts, missed events and response times under a protocol agreed in advance.
 
 ## The alert does not end when the watch vibrates
 

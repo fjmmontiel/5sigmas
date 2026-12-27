@@ -2,7 +2,7 @@
 title: "Indra. How does a vehicle get from the road to the bill?"
 description: "Tolling on I-485 follows a passage from detection to charge and shows which part of the outcome can be attributed to Indra."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Indra. How does a vehicle get from the road to the bill?"
 video_date: 2026-12-21
@@ -138,6 +138,16 @@ If the allocated tool cost were €2,000, the assisted total would be €17,680 
 The operator should also measure recovered and corrected amounts because errors have different monetary consequences. An excessive charge can generate a reversal and support work. An unbilled valid passage can reduce collections. The comparison should use equivalent rates and avoid treating improper charges as sustainable revenue.
 
 Assessing Indra's return would require knowing what share of revenue depends on implementation, operations or service levels. The operator's saving may remain with the authority or be shared under the contract. A technical improvement can require additional supplier investment. Segment reporting lacks the data needed to calculate that distribution.
+
+## Connected tolling still has to settle the charge
+
+Indra’s C-V2X pilot proposes that a vehicle receive toll notices on its screen and participate in payment through a shared standard [C-V2X pilot announcement](https://www.indracompany.com/sites/default/files/250602_np_indra_tecnologia_c-v2x_coche_conectado_.pdf#page=1). The mechanism aims to remove steps across different apps and devices, as well as reduce stops or lane changes at toll gantries. A better interface has economic value only if it also leaves a correct charge that can be tied to the trip and reconciled with the driver’s account.
+
+The trial should follow each crossing from detection to final charge. Recording vehicle identity, class, displayed rate, authorisation, billed amount, corrections and complaints separates reading speed from billing accuracy. A system can read sooner and still assign the wrong class or create a later dispute. Cost per correct charge is therefore more informative than the number of transactions processed.
+
+A valid comparison would match similar road sections and traffic periods between the current and new flows. It would keep pricing policy constant, count failed operations and follow later adjustments. If the new route reduces time and contacts per charge without increasing omissions or reversals, Indra and the operator could extend it to more lanes. If the same outcome comes from improving the current identifier, that simpler option would cost less to integrate and support.
+
+The announcement describes a method based on SAE J3217 and a potentially less fragmented experience, but it publishes no reading, error, cost or congestion-reduction rate. It does not establish staffing savings or revenue either. Investment needs trip-level results and clarity about who bears billing errors. Until then, the pilot demonstrates a possible architecture, not measured production-service performance. Date and direction should be joined to each system record so that cases can be compared and audited.
 
 ## What to watch in 2027–2028
 

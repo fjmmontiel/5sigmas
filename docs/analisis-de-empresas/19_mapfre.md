@@ -4,7 +4,7 @@ description: "Qué puede cerrar el asistente de voz y cómo medir la asistencia 
 lang: es
 seo_title: "Mapfre: el asistente de voz completa más del 60 % de las solicitudes que atiende sin pasar a un gestor"
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 video_date: 2026-12-21
 video: 19_mapfre-video.mp4
 video_poster: 19_mapfre-video.jpg
@@ -152,6 +152,18 @@ Para valorar la inversión faltaría conocer el consumo por conversación, la in
 Partiríamos de una semana de peticiones y conservaríamos el identificador original del incidente en cada llamada posterior. Para cada corrección de ubicación registraríamos quién la detectó primero, si fue el cliente, el gestor o el proveedor. Así distinguiríamos una pregunta que consumió un minuto adicional en la primera llamada de un desvío que costó media hora a un vehículo. Pediríamos también los encargos rechazados por proveedores. Observar solo los aceptados ocultaría cuánto se tardó en encontrar a alguien disponible para atender el aviso.
 
 Después repetiríamos el contraste en temporada alta. Una ganancia que desaparece durante los picos merece una decisión de inversión distinta de otra que libera personal para las llamadas más exigentes. Publicaríamos el resultado de quienes terminaron con el asistente y el del conjunto de casos elegibles. De lo contrario, pasar los casos difíciles a una persona podría mejorar el indicador del asistente justo cuando empeora la atención al cliente.
+
+## La llamada acaba en una solicitud, no en la asistencia
+
+Mapfre Car añade una interfaz en la pantalla del coche para pedir asistencia, localizar talleres y consultar recursos del conductor. Mapfre explica que una baliza Help Flash IoT vinculada a su app puede iniciar automáticamente una solicitud de asistencia y compartir la ubicación exacta del incidente con la DGT [datos de uso y satisfacción de Mapfre Car](https://www.mapfre.com/comunicacion/negocio-espana-comunicacion/mapfre-ofrece-app-conexion-help-flash-iot/). Son métricas útiles para decidir dónde colocar el servicio. No miden el tiempo desde avería hasta llegada de la grúa ni comprueban que la ubicación enviada sea la correcta.
+
+Ese límite importa porque la asistencia combina dos sistemas. El primero recoge la información del conductor y abre una orden. El segundo encuentra un proveedor, transmite el destino y moviliza una grúa. Una pantalla integrada puede reducir cambios de aplicación y errores al volver a escribir la matrícula o la ubicación, pero no crea disponibilidad de vehículos ni elimina problemas de cobertura. Para una avería junto a una salida de carretera, una solicitud completada sin conversación adicional todavía puede dejar al conductor esperando en el lado incorrecto.
+
+La siguiente decisión debería comparar casos similares atendidos por voz, móvil y pantalla del vehículo. El reloj comienza cuando se confirma la incidencia y termina cuando el proveedor acepta el servicio y llega al punto validado. Hay que registrar ubicación inicial, correcciones, rechazos, reasignaciones y contactos posteriores, además de separar avería, batería y pinchazo. En el resultado público, Mapfre debería distinguir el porcentaje que completa una petición del porcentaje que recibe asistencia dentro de un plazo definido.
+
+Si la experiencia integrada reduce errores de ubicación y minutos hasta la aceptación del proveedor sin aumentar las llamadas repetidas, el canal merece expansión. Si solo cambia la interfaz y la espera física permanece igual, la alternativa de optimización está en la disponibilidad y asignación de grúas. El 97 % de satisfacción no permite resolver esa comparación por sí solo. Es un resultado de percepción en un servicio digital, no una medida causal de rapidez ni una garantía para cada trayecto. La prueba también debe comprobar que una persona pueda retomar el caso cuando el sistema no entiende el punto de referencia o el tipo de avería.
+
+La comprobación debe preservar el punto exacto antes de enviar la orden, no aceptar una geolocalización que solo identifica una carretera cercana. Se registrarían la ubicación emitida por la baliza, la posición recibida por el proveedor, cualquier cambio manual y la hora de cada actualización. Si la geolocalización falla en túneles, vías paralelas o accesos divididos, el flujo necesita una pregunta aclaratoria o un traspaso inmediato. Ese límite se puede medir por zona y condición, sin convertir un promedio nacional en garantía para una situación concreta.
 
 ## La evidencia que cambiaría nuestra lectura
 

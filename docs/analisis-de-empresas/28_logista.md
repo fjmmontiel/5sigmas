@@ -2,7 +2,7 @@
 title: "Logista: del código de barras a la ruta de reparto"
 description: "Cómo NACEX pasa del registro del paquete al reparto y qué mide la entrega al primer intento."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Logista: del código de barras a la ruta de reparto"
 video_date: 2026-12-21
@@ -150,6 +150,16 @@ Una prueba compararía jornadas equivalentes con planificación habitual y optim
 La evaluación incluiría licencias, soporte y tiempo dedicado a revisar propuestas. Si el sistema reduce kilómetros pero aumenta los retrasos, habrá que valorar ambas consecuencias. Si el 94 % de primera entrega mejora por una salida más puntual de la plataforma, la contribución corresponde al cambio observado aguas arriba. Si las rutas con planificación optimizada reducen reintentos bajo condiciones equivalentes, habría una base más sólida para atribuir parte del beneficio al planificador.
 
 La señal de Meliana y los horarios de A y B recuerdan que cada parada tiene condiciones propias. Una aplicación puede reunir datos y sugerir una secuencia. El mensajero necesita resolver los cambios que aparecen durante la jornada. El resultado que importa a Logista se observa cuando el paquete llega, se registra el intento y queda claro cuánto trabajo adicional hizo falta para completar la entrega.
+
+## La coordenada debe llegar a la puerta correcta
+
+Una dirección geocodificada solo ayuda si lleva al mensajero al acceso correcto. La escala de Logista hace que una mejora pequeña por envío pueda acumular valor, pero también multiplica el coste de un error repetido. En el ejercicio fiscal 2025 registró 1.809 millones de euros en ventas económicas, un 3 % más, y 13.536 millones de ingresos totales, mientras el EBIT ajustado bajó 1,9 % a 378 millones [resultados anuales de Logista](https://www.logista.com/en/home/media/press-releases/20251106.html). El crecimiento de actividad no demuestra por sí mismo que la planificación de rutas abarate una entrega.
+
+La estructura importa al interpretar esas cifras. Logista Integral declara que la sociedad holding no opera directamente y que la actividad se desarrolla mediante su operadora y otras empresas del grupo [cuentas de Logista Integral](https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/financial-reports/en/4.%20CCAA%20Logista%20Integral%20SA%20FY25%20ENG.pdf#page=45). Una métrica de dirección correcta debería conservar la unidad de envío, empresa operadora, tipo de servicio y zona. Si el modelo sugiere una coordenada y el operador la corrige antes de cargar, ese coste es distinto de un destino mal resuelto que obliga al conductor a buscar o volver.
+
+La red declarada supera los 200.000 puntos de entrega y cubre seis países europeos, con negocios que incluyen farmacias, transporte de temperatura controlada y paquetería [estructura de distribución y sostenibilidad](https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/en/7.%20Informe%20de%20Sostenibilidad%20Logista%202025%20-%20English.pdf#page=20). No se deben combinar estas rutas en un solo promedio sin distinguir restricciones. Un envío farmacéutico refrigerado tiene ventanas y trazabilidad distintas de una entrega de conveniencia. Una mejora media podría ocultar deterioro en el flujo con mayor riesgo operativo.
+
+La alternativa a una geocodificación más compleja puede ser confirmar direcciones dudosas con el remitente antes del despacho. Para decidir, Logista debería comparar el porcentaje de destinos correctos antes de salida, minutos de búsqueda, kilómetros añadidos, entregas fallidas y contactos por cien envíos. El denominador debe ser entrega elegible y destino único, no número de escaneos. Si las correcciones previas bajan desvíos y fallos sin aumentar llamadas al cliente, la automatización aporta utilidad. Si el ahorro desaparece por excepciones o por confirmaciones tardías, una verificación simple en las direcciones de baja confianza puede ser más barata. Los resultados financieros publicados no aíslan todavía el impacto de Journey o de la geocodificación.
 
 ## La coordenada todavía tiene que llegar a la puerta
 

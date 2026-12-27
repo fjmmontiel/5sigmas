@@ -2,7 +2,7 @@
 title: "Indra. Cómo pasa un vehículo de la carretera a la factura"
 description: "El peaje de la I-485 permite seguir un paso desde la detección hasta el cargo y entender qué parte del resultado puede atribuirse a Indra."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Indra. Cómo pasa un vehículo de la carretera a la factura"
 video_date: 2026-12-21
@@ -158,6 +158,16 @@ Si el coste imputable de la herramienta fuera 2.000 €, el coste asistido total
 El operador también debería medir el importe recuperado y el corregido, porque los errores tienen consecuencias monetarias distintas. Un cargo excesivo puede generar un reverso y trabajo de atención. Un paso válido sin cobrar puede reducir la recaudación. La comparación debe usar tarifas equivalentes y evitar tratar cobros indebidos como ingresos sostenibles.
 
 Para evaluar el retorno de Indra habría que conocer qué parte de sus ingresos depende de la implantación, de la operación o de los niveles de servicio. El ahorro del operador puede quedar en la autoridad o repartirse según el contrato. Una mejora técnica puede exigir inversión adicional del proveedor. La publicación segmentada carece de datos suficientes para calcular esa distribución.
+
+## El peaje conectado necesita cerrar el cargo
+
+El piloto C-V2X de Indra propone que el coche reciba avisos de peaje en la pantalla y que el vehículo pueda participar en el pago con una norma común [comunicado del piloto C-V2X](https://www.indracompany.com/sites/default/files/250602_np_indra_tecnologia_c-v2x_coche_conectado_.pdf#page=1). El mecanismo intenta retirar pasos de aplicaciones y dispositivos distintos, además de reducir detenciones o cambios de carril en los pórticos. La mejora de interfaz solo tiene valor económico si también deja un cargo correcto, atribuible al viaje y conciliado con la cuenta del conductor.
+
+La prueba debe seguir el recorrido de cada cruce desde la detección hasta el cargo final. Registrar identidad del vehículo, clase, tarifa mostrada, autorización, importe facturado, correcciones y reclamaciones permite separar velocidad de lectura y precisión de facturación. Un sistema puede leer antes y aun así enviar una categoría errónea o generar una disputa posterior. Por eso el coste por cargo correcto es más informativo que el número de transacciones procesadas.
+
+Una comparación válida emparejaría tramos y horas de tráfico parecidos entre el flujo actual y el nuevo. Mantendría constante la política tarifaria, contaría operaciones fallidas y seguiría los ajustes posteriores. Si la nueva ruta reduce tiempo y contactos por cargo sin subir omisiones ni reversos, Indra y el operador podrían extenderla a más carriles. Si el mismo resultado se obtiene con una mejora del identificador actual, la opción simple tendría menor coste de integración y soporte.
+
+El comunicado describe un método basado en SAE J3217 y una experiencia potencialmente menos fragmentada, pero no publica una tasa de lectura, error, coste o reducción de congestión. Tampoco permite inferir ahorros de plantilla o ingresos. La inversión se justificaría con resultados por viaje y una explicación de quién absorbe los errores de cobro. Hasta entonces, el piloto demuestra arquitectura posible, no rendimiento medido del servicio en producción. La fecha y el sentido de cada viaje deberían quedar unidos a los datos del sistema para poder comparar los casos de forma auditable.
 
 ## Qué observar en 2027–2028
 

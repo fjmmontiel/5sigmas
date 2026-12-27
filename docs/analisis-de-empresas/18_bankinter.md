@@ -2,7 +2,7 @@
 title: "Bankinter y la IA que prioriza las gestiones de empresa"
 description: "Qué demuestra la función de agentes para empresas de Bankinter y cómo medir su valor en una firma pendiente."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "Bankinter y la IA que prioriza las gestiones de empresa"
 video_date: 2026-12-21
@@ -148,6 +148,16 @@ La siguiente ampliación debería evaluarse en empresas comparables y en periodo
 El banco podría publicar una tabla breve con población elegible, asignación, cobertura de eventos, resolución en plazo y contactos al gestor. Añadiría errores revisados y coste por gestión resuelta. Para interpretar el resultado harían falta el periodo, la incertidumbre de la estimación y los cambios simultáneos de producto. Si la comparación se hace antes y después, una campaña comercial o un cambio en el calendario de pagos puede alterar el resultado. Una asignación comparable ofrece una base más sólida.
 
 La evidencia disponible confirma que Bankinter ha incorporado una función de priorización a su canal de Empresas y comunica uso frecuente en una parte de sus sociedades usuarias. Las cifras públicas describen alcance y actividad, con una ampliación prevista. La pregunta económica sigue siendo cuánto cuesta resolver una gestión adicional y qué mejora obtiene el cliente. Una firma completada a tiempo, con la autorización correcta y menos contactos innecesarios, ofrecería una respuesta que las peticiones por sí solas no pueden dar.
+
+## De la alerta a la firma autorizada
+
+Son las cuatro y quedan dos transferencias sin ejecutar. Una espera la segunda firma. La otra supera el límite disponible. Avisar al apoderado puede salvar la primera antes del cierre del día. En la segunda, el mismo aviso le devuelve un problema que su firma no resuelve. La distinción existe desde el [lanzamiento de la aplicación de empresas](https://www.bankinter.com/webcorporativa/sala-de-comunicacion/noticias/institucional/bankinter-lanza-una-nueva-aplicacion-movil-para-sus-clientes-empresas). Bankinter ya separaba las operaciones pendientes de saldo o límite de las pendientes de firma.
+
+¿Qué aporta entonces un agente? La [aplicación de Bankinter Empresas](https://www.bankinter.com/empresas/app-bankinter-empresas) ya reúne órdenes de varias sociedades y permite firmarlas o anularlas. Un agente podría reconocer qué operación sigue siendo viable antes del vencimiento, identificar a quién le toca intervenir y explicar qué falta. Para saber cuánto tiempo ahorra habría que comparar dos grupos con los mismos permisos, plazos y disponibilidad de apoderados. Ambos conservarían la firma multiempresa. Solo uno recibiría la recomendación.
+
+El orden también importa. En un flujo documental distinto, [Logalnet](https://www.bankinter.com/empresas/logalnet-firma-comunicacion-digital) permite exigir una secuencia entre firmantes o dejar que firmen en cualquier orden. Si rige una secuencia, el reloj del segundo firmante debería arrancar al terminar el primero. Contarle toda la espera anterior falsearía el diagnóstico y premiaría a un agente por enviar recordatorios prematuros.
+
+Por último hay que comprobar que la entidad recibe la confirmación. [Bankinter y Telefónica](https://www.bankinter.com/webcorporativa/sala-de-comunicacion/noticias/negocio/bankinter-se-alia-con-telefonica-para-enviar-mensajes-mas-seguros-y-confiables-a-sus-clientes) describen el uso de mensajes RCS para confirmar pagos y transferencias con claves de un solo uso. Los más de 270.000 mensajes diarios que cita Telefónica corresponden a su servicio de mensajería para el banco. Para medir el efecto del agente haría falta otro dato. De cada cien órdenes que aún podían completarse a tiempo, ¿cuántas llegaron al cierre con todas las firmas válidas? Una mejora que eleve las anulaciones posteriores o los avisos al apoderado equivocado exigiría revisar la regla de prioridad.
 
 ## Cuándo una firma digital llega demasiado tarde
 

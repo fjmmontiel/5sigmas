@@ -2,7 +2,7 @@
 title: "Grifols. What does AI save when it controls a building's climate?"
 description: "The air-conditioning consumption reported in Parets and what remains to be verified after the extension to Clayton."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Grifols. What does AI save when it controls a building's climate?"
 video_date: 2026-12-21
@@ -118,6 +118,16 @@ Adjusted EBITDA measures the business as a whole. To link a reduction in kWh to 
 Scale helps set limits on the inferences. The 485,000 MWh in 2025 represent all electricity reported by the group. The Parets percentage concerns part of the uses at one site. Applying 15% to the total would assume that all electricity came from the air conditioning covered and that every facility achieved the same result. The sources do not support those assumptions. Even within Diagnostic, the 26,481 MWh figure includes consumption outside the project's scope.
 
 A defensible calculation would add up measured savings for each building, keep adjustments separate and avoid double counting the effects of other investments. It would then value the kWh at their respective tariffs and deduct incremental costs. If the result were presented as a margin improvement, it would need to be reconciled with the relevant financial items. This chain distinguishes an initiative useful to operations from a material contribution to the group's results.
+
+## Why energy intensity can fall while consumption rises
+
+Grifols consumed 1,046,000 MWh in 2025, up 3.5% on the previous year. Divide by sales and the sign changes. Each million euros of revenue required 139 MWh, down 0.8%. The group’s [energy figures](https://www.grifols.com/documents/6155530/6156338/informe%2Bejecutivo_2025_EN.pdf/2db0eef4-1b9e-de8b-e1a3-b7a29fa3d45c?t=1779879859614#page=24) appear alongside its rollout of AI systems to optimise consumption. Selling the same volume of product at a higher price would improve the second figure without switching off a single machine.
+
+The first check would be to trace which sites were included each year through the [sustainability reports](https://www.grifols.com/en/sustainability-reports). An expansion can move the meter before the first sale. In [Lliçà de Vall](https://www.grifols.com/documents/6155538/7702668/np-20250716-en.pdf/5dc4bfa7-f781-b7d7-aedd-373da819f338?t=1752646828367#page=1), Grifols announced a €160 million investment and expects operations to start in 2030 using renewable electricity. In [San Diego](https://www.grifols.com/documents/6155538/7907041/np-20251016-en.pdf/eb6c2527-bd85-0ffc-ca78-e314ebbd58d4?t=1760615702125#page=1), production of diagnostic reagents had already begun at a 73,541-square-foot automated facility following FDA approvals. Where electricity comes from, when a plant starts up and how it controls air conditioning affect different parts of the calculation.
+
+Even choosing litres as the denominator requires a decision about where to measure them. The [Egyptian network](https://www.grifols.com/en/view-news/-/news/egypt-achieves-self-sufficiency-in-plasma-derived-medicines-thanks-to-grifols) spans donation centres, a laboratory, a fractionation plant and a logistics hub. The [expansion plan](https://www.grifols.com/en/view-news/-/news/grifols-reorganizes-its-operating-model-to-accelerate-execution-of-its-strategic-roadmap) set annual collection targets of one million litres in 2026 and three million in 2029. If collections grow while plant throughput holds steady, dividing the plant’s consumption by litres collected will manufacture an efficiency gain that never occurred on the factory floor.
+
+The [first-half report for 2025](https://www.grifols.com/documents/6155530/7706427/EEFF%2BIntermedios%2BGrifols%2B30.06.2025%2BING.pdf/7241a139-e7b4-a11f-881b-0be56edd03c1?t=1753802226704#page=53) attributes part of the improvement in gross margin to 39.1% to lower plasma cost per litre. To isolate the contribution of temperature control, I would select two periods in the same building with comparable weather, shifts and volumes processed. I would alternate conventional and assisted controls within the approved operating range. The value of energy saved per accepted batch would have to cover sensors, maintenance and inspections. If the savings persist after switching back to a revised conventional schedule, the plant has found an improvement it can keep without paying for predictions.
 
 ## The evidence that would inform the decision
 

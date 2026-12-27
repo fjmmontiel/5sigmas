@@ -2,7 +2,7 @@
 title: "MERLIN Properties: qué convierte la potencia reservada en renta"
 description: "Cómo la potencia disponible en centros de datos se convierte en renta y qué mide la IA aplicada a edificios."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "MERLIN Properties: qué convierte la potencia reservada en renta"
 video_date: 2026-12-21
@@ -150,6 +150,16 @@ Para el centro comercial, una prueba posible alternaría periodos de control con
 El comparador debería incluir un BMS convencional bien configurado. Si basta con ajustar horarios para conseguir casi todo el ahorro, ese resultado modifica la justificación económica del modelo. Si el control adicional reduce consumo a igualdad de confort y disponibilidad, los kWh evitados pueden valorarse al coste energético aplicable. Del importe habría que restar licencias, mantenimiento y costes de implantación. Los resultados deberían incluir los días en que el modelo consume más.
 
 Un informe por activo permitiría distinguir una mejora persistente de una semana favorable. La incertidumbre importa cuando la diferencia observada es pequeña frente a las variaciones normales del edificio. Si no puede mantenerse un comparador equivalente, la conclusión tendría que limitarse a describir el cambio de consumo registrado y las intervenciones que coincidieron con él. El dato seguiría siendo útil para operar, aunque dejaría abierta la atribución.
+
+## El alquiler contratado no elimina el riesgo de puesta en marcha
+
+MERLIN cerró 2025 con 565 millones de euros de ingresos y 416 millones de EBITDA. También comunicó 66 MW IT adicionales alquilados y la ocupación completa de la fase I de su plan de centros de datos [resultados operativos de 2025](https://ir.merlinproperties.com/en/excellent-year-for-merlin-with-10-growth-in-noi-and-strong-operational-momentum-in-data-centers/). La combinación importa porque el contrato anticipa demanda, mientras la renta estabilizada depende de que el edificio se entregue, conecte y alcance las especificaciones aceptadas. Alquilar capacidad futura no equivale a facturarla ya.
+
+La empresa está desarrollando Zaragoza-WIND con 144 MW IT previstos y una inversión anunciada de 1.225 millones de euros. El diseño declara 87 % de autoconsumo renovable y WUE 0,0, es decir, refrigeración sin consumo de agua para el sistema IT [ficha de Zaragoza-WIND](https://www.merlinproperties.com/prensa/merlin-aragon-proyecto-autoconsumo-renovable-data-centers/). Son especificaciones y objetivos de proyecto, no consumo observado durante una operación completa. La comparación correcta necesitará mediciones del edificio terminado, ocupación efectiva, carga de cómputo y condiciones climáticas.
+
+Bilbao-Arasur ofrece otra referencia concreta. MERLIN informa una capacidad prevista superior a 162 MW, un PUE de 1,15 y WUE de 0,00 [avance del campus de Bilbao-Arasur](https://www.merlinproperties.com/dia-a-dia/seguimos-avanzando-en-el-desarrollo-de-nuestro-data-center-campus-en-bilbao-arasur/). El PUE relaciona energía total del centro con la energía entregada al equipo TI. Una cifra baja sugiere menor sobrecarga, aunque por sí sola no indica el coste total, las emisiones horarias ni el uso de agua de todo el campus. Esas fronteras deben mantenerse separadas al comparar instalaciones.
+
+La decisión de seguir invirtiendo depende de las fechas de entrega, costes de conexión eléctrica, aceptación técnica y contratos efectivos. El centro de Getafe cuenta con certificaciones ENS Alto e ISO 9001, 14001, 50001 y 27001 [certificaciones del centro de Getafe](https://www.merlinproperties.com/prensa/merlin-edged-recibe-cinco-certificaciones-de-aenor-en-un-acto-celebrado-en-su-data-center-de-getafe/). Aportan controles de seguridad, gestión y energía, pero no garantizan disponibilidad ni eficiencia futura. Frente a acelerar la construcción, MERLIN puede escalonar capacidad según demanda y red disponible. Si los hitos se retrasan, el coste financiero precede a la renta. El dato que resolvería esta tensión es la capacidad operativa ocupada por fase, junto a fecha de aceptación, consumo medido y renta cobrada.
 
 ## Volver a Bilbao
 

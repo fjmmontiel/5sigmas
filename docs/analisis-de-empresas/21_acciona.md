@@ -2,7 +2,7 @@
 title: "ACCIONA · ¿Qué puede hacer una desaladora con dos horas de aviso?"
 description: "Qué significa la antelación que ACCIONA atribuye al aviso de floraciones algales y cómo valorar el resultado económico del piloto."
 date: 2026-12-03
-date_modified: '2026-12-25'
+date_modified: '2026-12-27'
 lang: es
 seo_title: "ACCIONA · ¿Qué puede hacer una desaladora con dos horas de aviso?"
 video_date: 2026-12-21
@@ -146,6 +146,16 @@ Una evaluación inicial podría registrar en paralelo tres resultados. El primer
 La prueba tendría que definir qué constituye un episodio confirmado y qué margen se considera útil. Después registraría avisos correctos, omitidos y falsos durante periodos comparables. Los resultados deberían desglosarse por tipo de episodio y condiciones de demanda. Un sistema puede anticipar bien un tipo de cambio y aportar menos en otro. La media global puede ocultar esa diferencia. Para decidir dónde ampliar sería útil conocer el coste de obtener un aviso adicional válido en cada situación.
 
 La siguiente etapa conectaría los avisos con las decisiones. El registro del turno permitiría identificar si una alerta cambió una decisión, si la decisión se habría tomado por otra vía y qué resultado tuvo. La evaluación económica mediría diferencias de horas de interrupción, volumen conforme y coste de abastecimiento bajo condiciones semejantes. Cuando no fuera posible comparar directamente dos decisiones, habría que declarar la incertidumbre de la estimación.
+
+## Qué hacer cuando el modelo y la planta discrepan
+
+Un aviso de algas puede acertar y aun así llegar a una planta que ya responde de otra manera. Con el paso del tiempo, una misma orden de operación puede dar un caudal distinto. Si el responsable del turno calcula la producción que va a perder usando la respuesta de equipos nuevos, corre el riesgo de elegir una intervención demasiado costosa.
+
+Hay una pista sobre cómo separar esos dos problemas en otra desaladora. En su [informe integrado de 2025](https://www.acciona.com/content/dam/acciona-global/documentos/informes/2025-acciona-integrated-report.pdf#page=50), ACCIONA describe el gemelo digital de Tseung Kwan O, en Hong Kong, con capacidad de 130.000 m³ diarios. El sistema reproduce el comportamiento hidráulico y termodinámico de la planta, predice caudales y compara las previsiones con las lecturas reales. La empresa explica que puede volver a entrenar los algoritmos cuando el envejecimiento de los componentes deteriora la precisión.
+
+¿Qué convendría guardar en el registro del turno? Junto a la hora del aviso, la previsión de caudal disponible en ese instante, la versión del modelo y la lectura posterior. Recalcular la previsión semanas después con un modelo que ya ha visto el resultado daría al operador una ventaja que nunca tuvo. Además, una desviación sostenida podría justificar revisar el equipo antes de adaptar el algoritmo y dar por normal una pérdida de rendimiento.
+
+El caso de Hong Kong documenta esa capacidad de comparación. Queda por probar cómo funcionaría junto al aviso de floraciones. Para decidir si merece la pena conectarlos mediría los metros cúbicos entregados dentro de especificación y el coste de cada intervención frente al procedimiento habitual, incluidos los turnos en que finalmente no hubo floración.
 
 ## Qué haría cambiar la decisión de inversión
 

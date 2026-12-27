@@ -4,7 +4,7 @@ description: "What the voice assistant can complete and how to measure the roads
 lang: en
 seo_title: "Mapfre: over 60% of requests handled by voice completed without an agent"
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 video_date: 2026-12-21
 video_takeaways:
   - "The direction of travel matters when dispatching a recovery vehicle."
@@ -132,6 +132,18 @@ Valuing the investment also requires the cost of each conversation, integration 
 We would start with a week of requests and keep the original incident identifier through every callback. For a location correction, record whether the customer, the agent or the supplier first noticed it. That would distinguish a question that consumed an extra minute on the initial call from a wrong turn that cost a vehicle half an hour. We would also ask suppliers to record jobs they declined. Looking only at accepted jobs could hide the time it took to find someone willing and able to attend.
 
 Then repeat the comparison in peak season. A gain that disappears at peak load deserves a different investment decision from one that releases people to deal with the most demanding calls. We would publish results both for customers who stayed with the assistant and for the entire eligible group. Otherwise sending difficult cases to a person could improve the assistant’s score precisely when customer service deteriorates.
+
+## A call ends in a request, not in roadside help
+
+Mapfre Car adds an interface on the vehicle screen to request assistance, locate workshops and access driver resources. Mapfre says a Help Flash IoT beacon linked to its app can automatically start an assistance request and share the incident location with Spain’s traffic authority [Mapfre usage and satisfaction figures](https://www.mapfre.com/comunicacion/negocio-espana-comunicacion/mapfre-ofrece-app-conexion-help-flash-iot/). These measures help decide where to place the service. They do not measure time from breakdown to tow-truck arrival or confirm that the transmitted location is correct.
+
+That limit matters because roadside assistance combines two systems. The first captures driver information and opens a case. The second finds a provider, transmits the destination and dispatches a truck. An integrated screen can reduce app switching and errors when re-entering a registration or location, but it cannot create vehicle availability or remove coverage gaps. For a breakdown near a motorway exit, a completed request without another conversation can still leave the driver waiting on the wrong side of the road.
+
+The next decision should compare similar cases handled by voice, mobile and the vehicle screen. The clock starts when the incident is confirmed and ends when the provider accepts the job and arrives at the verified point. The record should include the first location, corrections, rejections, reassignment and follow-up contacts, while separating breakdowns, batteries and punctures. Public reporting should distinguish the share of requests completed from the share receiving assistance within a defined period.
+
+If the integrated experience reduces location errors and minutes to provider acceptance without increasing repeat calls, the channel merits expansion. If it only changes the interface while physical waiting remains unchanged, the alternative lies in truck availability and dispatch. The 97% satisfaction figure cannot settle that comparison on its own. It measures reported experience of a digital service, not causal speed or a guarantee for every journey. A trial should also check that a person can resume the case when the system fails to understand a landmark or type of breakdown.
+
+The check should preserve the exact point before dispatch instead of accepting a geolocation that only identifies a nearby road. The record should keep the beacon location, the point received by the provider, any manual change and the time of each update. If location fails in tunnels, parallel carriageways or split exits, the flow needs a clarifying question or immediate handoff. That limit can be measured by area and condition without turning a national average into a guarantee for a particular incident.
 
 ## What would change our assessment?
 

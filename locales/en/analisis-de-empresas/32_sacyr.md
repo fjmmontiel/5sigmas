@@ -2,7 +2,7 @@
 title: "Sacyr: from sewer footage to an intervention decision"
 description: "What separates camera coverage, damage coding and a usable work report."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Sacyr: from sewer footage to an intervention decision"
 video_date: 2026-12-21
@@ -130,6 +130,20 @@ Water EBITDA was €54.558 million against €45.563 million in 9M25, an increas
 The distinction changes the reading of growth. Revenue includes construction activity absent from the published margin denominator. EBITDA covers the whole Water business, including treatment, desalination and reuse contracts, among other activities. The report does not break out VIDIA's contribution or cost. The margin improvement cannot establish a reduction in inspection hours. Linking the two would require workflow costs and volumes in comparable contracts.
 
 Dividing Water EBITDA by the metres inspected in Vitoria would also be invalid. It would combine a nine-month divisional result with a 2022 campaign. The Vitoria figure describes capture reach and EBITDA aggregates different businesses. An estimate of VIDIA's economic effect should start with the contracts using it, the work it replaces or adds and the cost of decisions that change.
+
+## The same crack measured from the other end
+
+One operator films a sewer upstream and another works downstream. The first records a crack 30 metres from the starting manhole. The second places it 70 metres from the other end. If the section is 100 metres long and both counters are calibrated, the marks could describe the same defect. Two perfectly legible reports could send a crew to the same spot twice.
+
+That is why one small detail in the [EPA inspection guide](https://www.epa.gov/sites/default/files/2020-02/documents/cmom_guide_for_collection_systems.pdf#page=50) matters. A defect’s distance should be recorded relative to the starting manhole. The guide also suggests considering cleaning before inspection. On a second pass through a clear pipe, the system might identify previously hidden damage. Crediting a model update for that improvement would confuse recording conditions with the ability to recognise defects.
+
+An inexpensive test is to reverse direction on a second inspection. The system should attach both videos to a section and an orientation, preserve both recordings and propose a single visit when defect type and location agree. Two nearby cracks would warrant reviewing the match before merging work orders. The cost of wrongly closing the second order could exceed that of a repeat visit.
+
+What is an earlier report worth? The [Water division’s backlog](https://sacyr.com/-/sacyr-resultados-9m-2026/prensa) reached €8,089 million in the first nine months of 2026, up 16% from December 2025. The [financial report](https://sacyr.com/documents/121856245/174261937/RESULTS%2BREPORT%2B9M-2026.pdf/2bfa2a79-961e-0a5e-9d1d-452d6b4a947c?download=true&t=1793725344909&version=1.0#page=4) attributes 90.5% of group EBITDA to concession assets. A much smaller clause matters to the contract manager. Payment per kilometre inspected could turn greater coverage into additional revenue. Under a fixed fee for maintaining the network, the incentive might lie in avoiding a second visit.
+
+Sacyr’s road-prediction work offers a maintenance comparison, not direct evidence about sewers. Apromac has a half-million-euro budget and aims to predict road degradation in Spain, Chile, Colombia and Mexico to plan reinvestment [Apromac project profile](https://sacyr.com/-/apromac-1). Its innovation report describes Smart Road, combining cameras, traffic, weather and predictive algorithms to prioritise risks [Sacyr innovation report](https://sacyr.com/documents/d/sacyr-corp/memoria-innovacion-2024-es-1#page=8). InRoad Evo scaled a prototype to 11 devices with inclination and temperature sensors [InRoad Evo project profile](https://sacyr.com/-/inroad-evo-inteligencia-artificial-al-servicio-de-la-seguridad-de-las-carreteras). Sacyr’s innovation portal also lists data projects in water, buildings and roads [Sacyr innovation portfolio](https://sacyr.com/es/innovacion). These cases show sensor and prioritisation experience, but cannot validate VIDIA’s accuracy by analogy.
+
+The contract can also set who signs off the classification and whether the client accepts an automated report as evidence for maintenance. Those conditions may differ even when footage quality looks similar. An evaluation should therefore publish a result for each participating contract instead of averaging across operators with different review rules. A failed transfer between contracts would be a reason to keep the tool local, not to assume its model has a universal operating advantage.
 
 ## The decision before expansion
 
