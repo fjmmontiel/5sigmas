@@ -4,7 +4,7 @@ seo_title: "Roche · De digitalizar la lámina a cambiar la lectura"
 description: "Cómo usa Roche los datos y la IA en investigación farmacéutica y patología digital con evidencias y límites de cada proceso."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: roche-video.mp4
@@ -154,6 +154,16 @@ La capacidad de compartir imágenes tiene un valor especialmente dependiente del
 La prueba debería distinguir el volumen contratado del realmente procesado. Si un laboratorio compra capacidad para 15.000 informes y procesa 10.000, repartir los costes fijos sobre el volumen contratado reduce artificialmente el coste unitario observado. El cálculo de inversión puede mostrar ambos escenarios como previsión y resultado. Para una decisión de continuidad importa el volumen que pueda sostenerse con demanda real, junto con el coste de ampliar o reducir la capacidad.
 
 También conviene conservar la distribución de tiempos. Un promedio puede mejorar mientras algunos informes acumulan esperas largas por incidencias de imagen o por la necesidad de otra revisión. El coste operativo y el plazo de servicio describen aspectos diferentes del resultado. Registrar ambos permite comprobar si una reducción de minutos de trabajo se traduce en una entrega más rápida o si el retraso permanece en otra etapa.
+
+## Cuándo se ahorra tiempo antes de abrir la imagen
+
+Un laboratorio escanea una lámina a primera hora. El patólogo que debe revisarla está en otro centro y recibe la imagen en cuanto queda disponible. El transporte físico habría tenido que esperar hasta la tarde. Si el informe sale antes, ¿qué parte del adelanto pertenece al algoritmo que señala regiones de interés?
+
+La [descripción de Roche en el Reino Unido](https://diagnostics.roche.com/gb/en/diagnostics-insights/digital-pathology-solution.html) permite separar los pasos. El escáner convierte la lámina en una imagen. El software organiza su distribución. Después pueden intervenir los algoritmos de análisis. En la [presentación de Diagnostics Day de 2026](https://assets.roche.com/f/176343/x/d7d2be3148/diagnositcs-day-2026.pdf#page=126), Roche situaba AISight Dx en la gestión de imágenes y advertía entonces que la operación con PathAI seguía pendiente de cierre. Un gestor que elimine horas de espera puede justificar una inversión aunque el tiempo de lectura del especialista apenas cambie.
+
+Roche anuncia en su [entorno abierto](https://diagnostics.roche.com/us/en/products/product-category/lab-type/pathology-lab/digital-pathology/open-environment.html) la integración de más de 20 algoritmos de 12 nuevos colaboradores. En la misma página señala que varias herramientas siguen en desarrollo y etiqueta algunas para uso exclusivo en investigación. Para el responsable de compras importa cuántas puede utilizar para los tipos de muestra y los usos autorizados en su centro.
+
+Separaría la evaluación en dos comparaciones. Primero, mediría cuánto tarda en llegar una lámina física o su imagen digital a la bandeja del especialista. Después, mantendría fijo el circuito digital y compararía lecturas equivalentes con y sin asistencia, registrando revisiones, discrepancias y repeticiones de escaneo. Así se podría decidir si el siguiente euro debe financiar otro escáner, mejor distribución del trabajo o una licencia de análisis.
 
 ## Qué comprobar hasta 2028
 

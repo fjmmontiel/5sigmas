@@ -5,7 +5,7 @@ description: Schedule air separation unit production · Anticipate customer tank
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -162,6 +162,16 @@ An alternative plan can change the consumption profile while leaving total consu
 Forecast accuracy may improve on average while worsening for customers with costly urgent needs. Evaluation can weight errors by observed consequences while retaining an unweighted physical measure. Weights should be defined before results are reviewed. When a serious incident is rare, a favourable economic average needs an additional service assessment. The decision should identify which customer categories remain uncertain.
 
 For expansion, the owner can present a site account with eligible volume, cost difference and onboarding cost. A global sum needs to exclude duplicate benefits and consider start dates. Sites with insufficient data can remain outside the central estimate and appear in a separate scenario. This distinguishes measured results from projections for the next decision. The owner can specify when each estimate will be reviewed.
+
+## Prediction matters when it stabilises the plant
+
+Linde ties its AI case to a physical process constraint. Valves can drift, stick or leak, creating unstable control, extra energy use and downtime. [Its 2025 sustainability report](https://assets.linde.com/-/media/global/corporate/corporate/documents/sustainable-development/2025-sustainable-development-report.pdf#page=41) describes ValveWatch as a machine-learning system that analyses real-time signals, classifies deviations and points to likely causes. The company reports deployment at more than 40 air separation and hydrogen facilities. That shows operational reach, although the report does not quantify kWh saved, failures avoided or cost per site.
+
+The alternative to continuous detection is periodic inspection or action after an alarm. Value depends on whether a warning arrives before purity, pressure or availability is affected, and whether a technician can confirm an actionable cause. A valve flagged as faulty may need instrument tuning or may reflect changing process conditions rather than wear. That makes classification as important as detection.
+
+Linde’s capital commitments illustrate another part of the model. [The Phoenix investment](https://www.linde.com/news-and-media/2026/linde-to-invest-%241-billion-to-support-major-u%2C-d-%2Cs%2C-d-%2C-semiconductor-facility-expansion) commits $1 billion to two new units that will complement three existing units and supply ultra-high-purity gases to semiconductor fabs. [The 2025 annual report](https://assets.linde.com/-/media/global/corporate/corporate/documents/investors/full-year-financial-reports/2025-annual-report-to-shareholders.pdf#page=20) reports $33.986 billion in sales, $8.923 billion in operating profit and $5.261 billion in capital expenditure. These are group-wide figures, not a line item attributable to predictive maintenance. [The Rourkela project](https://www.linde.com/news-and-media/2024/linde-expands-agreement-with-steel-authority-of-india-limited) added a 1,000-tonne-per-day air separation unit alongside two units already at full capacity. [The Blue Point project](https://www.linde.com/news-and-media/2025/linde-signs-long-term-agreement-to-supply-industrial-gases-to-world-scale-low-carbon-ammonia-facility-in-louisiana) involves more than $400 million and a planned 2029 start-up. [Linde’s climate plan](https://assets.linde.com/-/media/global/corporate/corporate/documents/sustainable-development/linde-climate-transition-plan.pdf#page=17) sets intensity-reduction milestones for 2028 and absolute-emissions targets for 2035. These figures describe investment, targets and continuous service, not revenue attributable to ValveWatch.
+
+An economic test should compare availability, energy per tonne of product, confirmed alarms, intervention hours and maintenance cost by site. If detection reduces instability without increasing false inspections, it may protect performance at capital-intensive plants. Public evidence establishes use and mechanism, but not AI’s incremental savings or the counterfactual against conventional maintenance.
 
 ## Governance and signals through 2028
 

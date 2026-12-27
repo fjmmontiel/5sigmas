@@ -5,7 +5,7 @@ description: "How Roche uses data and AI in pharmaceutical research and digital 
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -149,6 +149,16 @@ The distribution of times also matters. An average can improve while some report
 A practical comparison should distinguish stable workloads from periods of peak demand. If the laboratory's limiting resource changes by shift, the same time saving may have a different effect on completed work. Capacity freed during a quiet period can remain unused, while capacity freed during a peak can reduce a queue. The analysis can report the distribution of workload and compare the change in completed reports with the change in hours. This helps establish whether the estimated value is realizable.
 
 For the contract decision, the laboratory can also test the consequences of lower adoption. At a fixed annual cost, the break-even calculation depends on the number of eligible reports that actually use the capability. Reports outside that scope cannot be counted as generating the time saving. A partial rollout may therefore have different economics from a full rollout even if the average time per assisted report is unchanged. Record the eligible, assisted and completed counts separately.
+
+## Time saved before anyone opens the image
+
+A laboratory scans a slide first thing in the morning. The pathologist assigned to review it works at another site and receives the image as soon as it is available. The physical slide would have waited until the afternoon courier run. If the report goes out earlier, how much of that gain belongs to the algorithm that highlights regions of interest?
+
+[Roche’s UK description](https://diagnostics.roche.com/gb/en/diagnostics-insights/digital-pathology-solution.html) helps separate the steps. A scanner turns the slide into an image. Software manages distribution. Image analysis algorithms can then come into play. In its [2026 Diagnostics Day presentation](https://assets.roche.com/f/176343/x/d7d2be3148/diagnositcs-day-2026.pdf#page=126), Roche placed AISight Dx in image management and flagged the PathAI transaction as pending at the time. A system that removes hours of waiting could justify investment even if the specialist’s reading time barely changes.
+
+Roche reports integrating more than 20 algorithms from 12 new collaborators into its [open environment](https://diagnostics.roche.com/us/en/products/product-category/lab-type/pathology-lab/digital-pathology/open-environment.html). On the same page it notes that several tools are still in development and labels some for research use only. A purchasing team needs to establish how many apply to its sample types and are authorised for the intended uses at its site.
+
+I would split the evaluation into two comparisons. First, measure how long it takes a physical slide or a digital image to reach the specialist’s queue. Then keep the digital workflow fixed and compare matched readings with and without assistance, recording reviews, disagreements and repeat scans. That separates the case for buying another scanner from the case for improving work allocation or licensing an analysis tool.
 
 ## What to check through 2028
 

@@ -4,7 +4,7 @@ seo_title: "Cómo usa ASML el aprendizaje automático para medir obleas"
 description: "Cómo se combinan la litografía computacional y YieldStar, qué hace el aprendizaje automático y qué sabemos de la inversión de ASML en Mistral."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: asml-video.mp4
@@ -170,6 +170,16 @@ El gráfico muestra una tasa hipotética de aceptación en 100 investigaciones e
 La comparación requiere tareas de dificultad similar y registros del tiempo desde apertura hasta cierre, horas de ingeniería, propuestas descartadas y errores que superaron la revisión. Si el grupo asistido recibe casos más sencillos, la tasa bruta engaña. Conviene estratificar por tipo de fallo y comparar con el proceso habitual durante ventanas equivalentes. El ingeniero conserva autoridad para aceptar una hipótesis y ordenar una intervención.
 
 Un falso positivo puede dirigir el diagnóstico hacia un subsistema sano. Una omisión puede prolongar la parada o repetir una reparación. Aceptación no significa causa raíz confirmada. La confirmación exige una prueba de máquina, historial de servicio o resolución reproducible. Una decisión de escalado también necesita costes de cómputo, integración, seguridad de datos y soporte. ASML no publica denominadores ni productividad del piloto en ese comunicado. Una evaluación con tasa de cierre, tiempo y coste por investigación podría cambiar la tesis. El importe invertido y el alcance anunciado no la resuelven.
+
+## La señal útil está en la corrección del proceso
+
+La oferta técnica de ASML ayuda a precisar dónde podría aparecer valor incremental del aprendizaje automático. El software integrado gobierna y calibra las máquinas, y los modelos de aprendizaje automático pueden acelerar simulación y proceso de fabricación. [La explicación de software de ASML](https://www.asml.com/en/technology/software) describe también el uso de datos de alto volumen para mejorar control de proceso. Es una capacidad de ingeniería, no una métrica de rentabilidad atribuible al acuerdo con Mistral.
+
+La cadena metrológica ofrece una medida observable. [La descripción de medición de precisión](https://www.asml.com/en/technology/lithography-principles/measuring-accuracy) explica que YieldStar mide overlay, devuelve datos al sistema de litografía y permite correcciones en tiempo real. ASML indica hasta 31 terabytes por semana generados por sensores en una máquina. Ese volumen convierte la calidad y selección de datos en parte del problema, porque correlaciones espurias pueden llevar a corregir el parámetro equivocado. La alternativa de metrología fuera de línea también existe, aunque puede tardar más y ofrecer menor frecuencia de ajuste.
+
+El contexto de producto añade un límite de atribución. [EUV](https://www.asml.com/en/products/euv-lithography-systems) imprime capas avanzadas y [DUV](https://www.asml.com/en/products/duv-lithography-systems) sigue cubriendo muchas otras capas y nodos. [La cartera completa](https://www.asml.com/en/products) integra modelado computacional, metrología óptica e inspección electrónica. Una mejora observada en una receta no puede trasladarse sin prueba a todas las tecnologías, clientes o etapas. [La descripción de ingeniería de software](https://www.asml.com/en/careers/technical-fields/computer-science-jobs-software-engineering) confirma que el trabajo abarca calibración, monitorización y aprendizaje automático, pero no publica una tasa de fallos evitados para el piloto mencionado en el artículo.
+
+La decisión razonable es evaluar una tarea concreta contra su línea base actual. Para YieldStar interesan lotes medidos, tiempo hasta receta, correcciones aceptadas, falsas alarmas, defectos escapados y coste por oblea. Para asistencia de servicio interesa tiempo de diagnóstico y resolución confirmada, incluyendo revisión del ingeniero. Un resultado técnico más rápido no necesariamente reduce coste si exige más cómputo, integración y validación. La tesis se reforzaría con mejoras repetidas bajo recetas comparables y salvaguardas de calidad. Se debilitaría si el efecto desaparece al incluir revisiones humanas o si el proceso convencional obtiene el mismo control. Los materiales consultados describen capacidades de producto y mecanismos, no la economía desglosada del piloto de Mistral.
 
 ## Qué comprobar hasta 2028
 

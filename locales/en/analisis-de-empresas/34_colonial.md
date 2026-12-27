@@ -2,7 +2,7 @@
 title: "Colonial SFL · Measuring savings from fan motor upgrades"
 description: "Motor replacement, controls and evidence of savings in two office buildings."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "Colonial SFL · Measuring savings from fan motor upgrades"
 video_date: 2026-12-21
@@ -122,6 +122,16 @@ I would also check measurement quality. Motor electricity must be measured at th
 Comfort requires observations in occupied zones. An average building temperature can hide a meeting room receiving too little air. I would review time outside agreed limits by zone and incidents reported by users. If technicians change setpoints to resolve them, I would retain that change in the record. An average energy reduction accompanied by more incidents may require control revisions before expansion.
 
 Finally I would distinguish the observed effect from its uncertainty. If comparable periods produce highly variable differences, I would report the observed range and expand the sample. If prediction improves results only in one zone or season, I would limit the conclusion to those conditions. To project annual savings I would use expected hours in each operating mode and state which inputs come from observations and which from assumptions. The annual forecast would still need subsequent verification against actual consumption.
+
+## Who controls the building determines who captures the saving
+
+The value of an efficient motor depends on who controls the equipment, who pays for electricity and what service must be maintained. Colonial reported average energy savings of 36% after replacing conventional motors in air-handling units at two buildings. That case shows a measured improvement for those units, but it does not isolate the effect of predictive control or establish a portfolio-wide result. The physical decision was to replace motors so their output could adapt to each building’s needs. [Colonial’s energy policy](https://www.colonial-sfl.com/sites/default/files/uploaded-files/2026-01/EN_Politica%20Energias%20Renovables%2016.12.2025.pdf) extends that mechanism by calling for automation, control and consumption monitoring, alongside phased improvements at asset level.
+
+Scale matters because an office is not one load. [The corporate responsibility page](https://www.colonial-sfl.com/en/corporate-responsibility-esg) describes Colonial’s certified properties, energy monitoring and efficiency objectives. Operating systems also include lighting, climate control and maintenance. [The company’s sustainable office description](https://www.colonial-sfl.com/en/blog/how-be-sustainable-office) presents automatic lighting and air-conditioning controls, so a motor is one part of the system that determines comfort and cost. [Its energy-intensity commitment](https://www.colonial-sfl.com/en/blog/reducing-energy-intensity-commitment-number-1-colonials-sustainability-decalogue) lists equipment replacement, automated controls, LED lighting and on-site solar as measures. Those alternatives can improve performance without an advanced predictive feature.
+
+Cost allocation creates an important counterfactual. If the landlord funds the equipment while a tenant pays its own electricity bill, part of the operating saving may accrue to the occupier while Colonial bears capital and maintenance costs. Shared building supplies can create a different incentive. Before assigning value to digital control, the measurement boundary, tariff, occupancy schedule and service cost must be fixed. A percentage saving without those limits is not the owner’s return.
+
+A useful test compares similar units over equivalent seasonal periods. It should hold temperature, airflow and operating hours constant while tracking energy per occupied area, failures, comfort and maintenance expense. If adaptive control improves on an efficient motor with conventional scheduling, the incremental contribution can be measured. If both produce the same consumption and service quality, the simpler alternative may be sufficient. Colonial’s published case does not provide that comparison or split costs between landlord and occupier.
 
 ## What cost must the improvement recover?
 

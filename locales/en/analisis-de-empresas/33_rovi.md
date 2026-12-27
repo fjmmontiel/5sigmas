@@ -2,7 +2,7 @@
 title: "ROVI: from digitising contracts to authorising AI use"
 description: "What ROVI’s disclosures establish about contract management and access to AI, and how to measure the economic value of assisted review."
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 lang: en
 seo_title: "ROVI: from digitising contracts to authorising AI use"
 video_date: 2026-12-21
@@ -120,6 +120,16 @@ The unit of analysis must be clear. The percentage of useful alerts would be cal
 The alternative without AI also merits comparison. A clearer template may remove repeated questions and reduce times in both groups. If process mining identifies a delay between teams and the assignment is corrected, the overall timetable may improve while legal review stays the same. An assessment introducing these changes and the model simultaneously would struggle to separate their contributions. Where feasible, comparing the improved process first and then adding assistance would help estimate the latter’s additional value.
 
 The economic criterion can be set before starting. Realisable savings or additional useful capacity should exceed incremental licensing, integration, training and checking costs, with acceptable quality defined by the responsible people. If time falls at the expense of more omissions or work transferred to another unit, the value hypothesis would weaken. If the improvement persists across comparable files and costs remain within the expected threshold, there would be a reason to consider expansion. The result could vary by contract type.
+
+## Governance comes before a productivity claim
+
+ROVI now provides a useful contrast for this use case. Its 2025 reporting describes training and rules for general-purpose access, while specific solutions must enter through a business case reviewed by a multidisciplinary committee. The company also says its corporate policy on responsible AI was still being prepared. That sets out a concrete decision sequence. First, a general tool is made available under common limits. Then each higher-impact automation is assessed for business value, cybersecurity, intellectual property and regulatory compliance. [The framework with Castilla-La Mancha](https://rovi.es/es/node/4327) offers a separate example of external digital diagnostics, with opportunities to be identified and assessed jointly with the regional health service.
+
+Cells IA operates in a different domain from internal contract review. ROVI acquired it as a digital pathology capability, and the company’s filings connect the initiative with algorithms for medical images. [The 2025 annual report](https://www.rovi.es/sites/default/files/03._informe_financiero_anual_2025.pdf) helps distinguish that healthcare investment from internal productivity tools. [The nine-month results](https://rovi.es/es/content/nota-prensa-resultados-nueve-primeros-meses-2025) document Cells IA’s position and group trading, but they do not assign revenue or margin to automated contract work. [The first-quarter note](https://rovi.es/es/content/nota-prensa-resultados-tres-primeros-meses-2025) and [the half-year note](https://rovi.es/es/content/nota-prensa-resultados-del-primer-semestre-2025) place the acquisition in the company’s innovation strategy and describe other operational pressures, including manufacturing capacity adjustments. Those figures are business context, not evidence of administrative savings.
+
+A reasonable alternative is to retain human review and use search, templates and e-signature without a generative model. Expanding an AI tool would be justified only if a pilot records comparable contracts, review time, errors found and corrected, escalations, and total operating cost. False positives that waste reviewer time should be separated from omissions that leave risks unexamined. ROVI’s public materials do not disclose those measures or the number of contracts processed.
+
+Attribution is the final constraint. [The 2024 results](https://rovi.es/es/content/nota-prensa-resultados-2024) document pharmaceutical and contract-manufacturing revenue, not the performance of a legal workflow. A rise in sales or EBITDA cannot be assigned to contract AI. The defensible decision from public evidence is to retain human control, compare a pilot with an equivalent process, and require traceability before expanding it. The next useful signal would be cost and elapsed time per approved contract, alongside correction and exception rates.
 
 ## What remains to be demonstrated
 
