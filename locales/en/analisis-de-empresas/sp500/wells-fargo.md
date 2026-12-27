@@ -5,7 +5,7 @@ description: "How Wells Fargo handles account inquiries in its mobile app and su
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -160,6 +160,20 @@ The owner can close the test with a sensitivity account. First, volume and cost 
 An incident review can link a failure to the change that introduced it where evidence permits. Some failures have several causes and others lack a confirmed link. The team should retain those categories to avoid automatic attribution. Comparing assisted and manual changes requires the same investigation method and observation period. This identifies recovery work accompanying deliveries. The result can then be checked alongside time to acceptance and the number of accepted changes.
 
 In engineering I would take the same care when matching [Copilot usage fields](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields) to [code review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review). I would follow the change through merge and check whether the team later had to revert it.
+
+## A copilot needs a task and a boundary
+
+A service call can begin with a simple question and end in a credit decision, a transfer, or a follow-up promise. Wells Fargo’s 2025 annual report says its AI agents are being deployed for routine tasks in contact centers and help desks, and to prepare parts of commercial underwriting analysis. The bank says employees review the material before making decisions. It reports a 35% increase in code written where GenAI was deployed, but also says that capacity is being used to do more work rather than reduce resources. That distinction makes workflow outcomes more useful than output volume alone. [investment priorities for AI automation](https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/fourth-quarter-2025-financial-results.pdf#page=19)
+
+Scale did not arrive all at once. In August 2025, Wells Fargo and Google Cloud announced use of Agentspace to help teams automate routine tasks and improve customer service. The release gives no resolution rate or hours saved. A call pilot should therefore compare equivalent inquiries and record whether the answer resolves the issue, whether an employee corrects it, and whether the customer contacts the bank again. A faster summary can still help without closing the case, provided it is not counted as a resolution. [Google Agentspace for customer-service tools](https://newsroom.wf.com/news-releases/news-details/2025/Wells-Fargo-announces-expansion-of-strategic-relationship-with-Google-Cloud/)
+
+In July 2026 the bank introduced AI Teammate inside Advisor Gateway. The conversational tool lets advisors and support staff retrieve information and complete everyday work. This is a different setting from retail customer service. It does offer an operational clue: the assistant sits inside a workspace that already brings together data, tools, and workflows. The release says future capabilities may prepare client conversations, but that does not show that the tool already recommends investments or that such suggestions have been validated. [AI Teammate in Advisor Gateway](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-introduces-AI-Teammate-bringing--AI-powered-support-to-the-advisor-experience/default.aspx)
+
+Advisor Gateway launched in May 2026 with one-click access to more than 200 tools and applications. Wells Fargo said Wealth and Investment Management had invested $1 billion in technology over several years. That foundation helps explain why an assistant integrated into a common desktop might reduce searches across systems. To attribute savings to the assistant, the team would need to record time per task, source consulted, and corrections while keeping permissions and case complexity comparable. [more than 200 Advisor Gateway applications](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-launches-Advisor-Gateway-for-financial-advisors/default.aspx)
+
+In January 2026, Wells Fargo named Faraz Shafiq head of AI Products and Solutions. The bank said his role would include scaling enterprise platforms and working across business lines. The appointment is an organizational choice, not evidence that service improved. A next measure should track how long teams take to turn an approved use case into a used workflow, how many corrections it needs, and which incidents require a pause. [enterprise artificial-intelligence leadership](https://newsroom.wf.com/news-releases/news-details/2025/Wells-Fargo-Names-Saul-Van-Beurden-to-Lead-Artificial-Intelligence-Kleber-Santos-to-Expand-Responsibilities-and-Serve-as-Co-CEO-of-Consumer-Banking-and-Lending-with-Van-Beurden/)
+
+The bank also expanded executive ownership of AI. In November 2025 it named Saul Van Beurden to lead AI across the company and said business leaders would need to rethink operations alongside technical teams. That supports assigning a process owner and risk owner to each use case. A useful trial would keep human review for credit decisions and payments, then measure classification errors and waiting time. If an agent only advances an answer that later has to be redone, a speed metric hides a cost passed on to the customer. [Faraz Shafiq to lead AI products](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Names-Faraz-Shafiq-as-Head-of-AI-Products-and-Solutions/default.aspx)
 
 ## Governance and signals through 2028
 

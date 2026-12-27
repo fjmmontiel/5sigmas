@@ -4,7 +4,7 @@ seo_title: Caterpillar · Cómo aplica la IA
 description: Validar datos operativos para reutilizarlos · Preparar previsiones y programación de planta
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: caterpillar-video.mp4
@@ -181,6 +181,20 @@ En una planta, el cumplimiento puede depender de materiales que llegan de provee
 Para valorar datos reutilizados, un propietario puede identificar decisiones que habrían utilizado el registro sin corregir. Algunas correcciones evitan trabajo inmediato y otras reducen riesgo de errores futuros. La segunda categoría necesita seguimiento suficiente para estimar frecuencia y consecuencias. Una cuenta prudente puede presentar los beneficios observados y los potenciales en líneas separadas. La decisión de ampliar debe explicar qué beneficios sostienen el caso económico.
 
 La relación con distribuidores añade un límite de información. Un registro incompleto puede requerir una consulta a quien conoce la máquina. El tiempo de respuesta afecta a la vigencia del dato y al coste de resolver la excepción. Conviene distinguir errores que pueden resolverse con fuentes internas de los que necesitan intervención externa. Una mejora de detección puede aumentar temporalmente las consultas mientras se corrige un atraso acumulado.
+
+## La respuesta útil termina en una máquina correcta
+
+Caterpillar presentó en 2026 el Cat AI Assistant como un punto de conexión entre máquinas, datos y decisiones de servicio. La herramienta toma información de 1,5 millones de activos conectados, manuales de operación y mantenimiento, catálogos de piezas e historial de compra. Puede contestar sobre estado de activos, repuestos o mantenimiento y guiar a un usuario hacia un distribuidor. Es una superficie prometedora para reducir búsquedas dispersas, pero el dato que importa al taller sigue siendo si la pieza y el procedimiento corresponden al número de serie y al fallo real. [asistente Cat AI y datos de activos conectados](https://www.cat.com/en_US/support/technology/cat-ai-assistant.html)
+
+La presentación de CONEXPO diferencia la asistencia digital ya disponible de un prototipo dentro de la cabina. El comunicado describe el asistente en cabina como apoyo al operador durante el turno, con voz y modelos de IA, pero confirma que se mostró un prototipo. Por ello, no se debe contar una interacción con la versión web como una intervención autónoma en la máquina. En cada entorno deben medirse por separado el consejo consultado, la acción realizada y el resultado revisado por una persona. [VisionLink para flotas conectadas](https://www.cat.com/en_AU/news/machine-press-releases/caterpillar-brings-intelligent-solutions-to-life.html)
+
+Cat Central reúne detalles de equipo, niveles de combustible, avisos de avería, manuales, recomendaciones y pedidos de piezas. Algunas vistas de combustible, ubicación y salud requieren una suscripción VisionLink, que el usuario haya iniciado sesión y que el equipo esté transmitiendo. Ese requisito delimita el alcance de una respuesta. Si no llegan datos recientes, el asistente debe mostrar la fecha del último reporte y pedir una revisión, no convertir una ausencia de señal en una máquina sin problema. [manuales, fallos y mantenimiento en Cat Central](https://www.cat.com/en_US/support/technology/cat-central.html)
+
+Un programa de mantenimiento con cobertura de dos días ofrece otro límite práctico. Caterpillar dice que en ciertos contratos de valor para el cliente, si la reparación cubierta demora más de dos días hábiles, el cliente recibe un pago. La métrica operativa es el tiempo de reparación cubierto, no la cantidad de alertas generadas. Un asistente podría ayudar a preparar el expediente y localizar piezas, aunque la reparación aún depende de disponibilidad, diagnóstico y trabajo del distribuidor. [reparación en dos días bajo CVA](https://www.cat.com/en_US/news/machine-press-releases/new-cat-cva-services-commitment-features-two-day-repairs-or-the-customer-gets-paid.html)
+
+La nota técnica de Remote Troubleshoot describe cómo expertos de distribuidor y clientes intercambian datos de códigos de avería para resolver ciertos problemas antes de que el técnico viaje. Si una visita sigue siendo necesaria, la meta es que el profesional llegue con la información y las piezas apropiadas. Esta es una alternativa de bajo riesgo para probar la calidad del resumen. Compararía llamadas con acceso a datos de máquina contra llamadas habituales y contaría viajes evitados, retornos por pieza incorrecta y averías que reaparecen. [diagnóstico remoto con códigos de fallo](https://www.cat.com/content/dam/catDotCom/documents/trade-press-releases/en_us/2025/march/47PR25.pdf#page=2)
+
+VisionLink añade una vista de flota conectada y funciones de seguridad como indicadores de exceso de velocidad y uso del cinturón, junto con reproducción de vídeo de eventos. El comunicado de 2026 cifra en cerca de 1,6 millones los activos conectados que alimentan su plataforma. Esa escala no garantiza que una alerta sea una causa raíz. Para autorizar una recomendación de mantenimiento, el operador debe poder abrir el dato de origen, confirmar la máquina y corregir el contexto antes de crear una orden de trabajo. [alertas de seguridad para flotas conectadas](https://www.cat.com/content/dam/catDotCom/documents/trade-press-releases/en_us/2026/march/40PR26.pdf#page=1) [criterios de monitorización del estado](https://digital.cat.com/node/810)
 
 ## Gobierno y señales hasta 2028
 

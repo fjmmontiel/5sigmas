@@ -4,7 +4,7 @@ seo_title: Bank of China · The code still in use a month later
 description: Bank of China measures how much suggested code developers accept. Review and subsequent fixes change how much time the team actually saves.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -104,6 +104,11 @@ Among banks, [DBS reported in 2025](https://www.dbs.com/annualreports/2025/lette
 
 In the transfer example, suppose writing the change takes twenty minutes less and the team needs fifteen extra minutes to review the result. That leaves five minutes saved. If fixing the rounding issue later takes half an hour, the change will have required twenty-five more minutes of work than the previous method.
 
+<figure>
+  <img src="/assets/images/bank-of-china/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="HTML and JavaScript code displayed on a screen">
+  <figcaption>Source code on screen. A reviewer can accept a suggestion in seconds and spend the rest of the morning checking its effect on tests. Measuring time saved requires following the change through integration.<br><small><a href="https://commons.wikimedia.org/wiki/File:Programming_code.jpg">Martin Vorel</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/tiempo.html", anim_shell="on") }}
 
 I would compare similarly difficult tasks within the same teams, randomly assigning access to the assistant where feasible. I would specify acceptance tests in advance and measure combined coding, review and correction time per change passing those tests. I would then follow changes for thirty days and distinguish a fix from a new requirement requested by the business.
@@ -145,6 +150,20 @@ I would exclude artificial splits and group fixes to the same defect. I would al
 I would compare two contracts with the same budget. One gives every developer access and leaves each team to arrange reviews. The other buys fewer licences and reserves currency specialists around close. The first favours frequent small improvements. The second may cost less when much of the waiting time concentrates at the final check.
 
 I would measure time to correct delivery of the full set of changes a branch needs. If a quick screen update depends on a receipt change, value arrives when both are available. Paying for partial releases can reward splitting a feature across teams while leaving the customer waiting just as long.
+
+## Coverage does not prove a task was resolved
+
+In its 2025 work report, Bank of China described a BOCAI platform, large language models, and more than 400 assistants for credit, marketing, operations, customer service, and technology. The bank says the assistants rely on computing, data, and technology platforms alongside governance mechanisms. For a branch, that turns a broad claim into a concrete task: find the current rule, gather customer information, and prepare the next step. An available assistant is not yet a resolved case. [AI+ plan and more than 400 intelligent assistants](https://pic.bankofchina.com/bocappd/report/202606/P020260605618726057386.pdf#page=13)
+
+At its March 2026 annual results conference, the bank said remote customer-service assistants covered 90% of scenarios, AI supported recognition of more than 270 document types, and daily calls exceeded 1.5 million. It also reported automation in more than 3,600 scenarios and nearly 300,000 monthly executions. Those are reach and activity measures. They do not say how many documents were corrected, cases had to be re-entered, or customers received an adequate answer. [1.5 million daily document calls](https://www.bankofchina.com/aboutboc/bi1/202603/t20260331_25657771.html)
+
+The sustainability report gives a more specific form of customer-service oversight: quality inspection, coaching, and ticket summaries, with accuracy above 90% in typical scenarios. The phrase “typical scenarios” limits what the result means. An unusual case, blurred document, or cross-border transaction may need different checks. Evaluation should be split by service type and compare false positives, rejected documents, and escalations. [more than 100 million active mobile users](https://www.bankofchina.com/aboutboc/bi1/202603/t20260330_25657386.html)
+
+For the first half of 2026, Bank of China announced more than 2,200 assistants and an expanded AI Plus Finance plan. The rise from more than 400 in 2025 reflects the bank’s reported rollout, but does not prove equal use or control in every branch. Before expansion, each workflow should name an owner, allowed inputs, model version, and rule for returning a case to a specialist. [2,200 AI financial assistants](https://www.bankofchina.com/english/whatsnew/news/202608/t20260828_25696378.html)
+
+The board’s 2025 work report recorded more than 105 million monthly active mobile-banking users. That base helps explain why an automated suggestion could reach many people. It also makes it more important to identify the product, currency, and country before answering. The bank also describes a real-time anti-fraud control system for transactions. The bank’s mobile-banking page lists queries, transfers, payments, and self-service, and says availability varies by region. A response in an app does not replace checking a cross-border transfer or the account holder’s identity. [mobile balance queries and transfers](https://wap.bankofchina.com/mbs/201009/t20100921_1151946.html)
+
+A month-end trial should compare similar branches and transactions. For each case, the team would record whether AI prepared a correct detail, whether a person checked it, and whether the operation finished without a later correction. Efficiency can be measured in net minutes per accepted file, including review time. If only generation time is counted, a quick but incomplete answer shifts work to the next shift and looks productive without reducing total cost. [AI support for customer needs](https://www.bankofchina.com/aboutboc/bi1/202604/t20260428_25663623.html)
 
 ## The month-end test
 

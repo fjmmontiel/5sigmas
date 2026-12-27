@@ -4,7 +4,7 @@ seo_title: Mizuho · De un acta más rápida al presupuesto de IA del banco
 description: Mizuho prevé invertir entre 50.000 y 100.000 millones de yenes en IA en tres años. ¿Cómo comprobar el tiempo que libera un acta automática?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -113,6 +113,11 @@ Probaría qué ocurre si el asesor corrige el borrador del correo pero deja inta
 
 Mizuho incluye una herramienta de IA para registros y actas de reuniones entre sus soluciones internas. Su informe integrado de 2026 atribuye a sus herramientas una reducción de al menos el 70 % del tiempo de preparación de actas y más de cuatro horas liberadas por empleado al mes, sin publicar la muestra ni el coste de correcciones. [El informe describe el resultado y su alcance](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53).
 
+<figure>
+  <img src="/assets/images/mizuho/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="toma de notas durante una reunión de profesionales tecnológicos">
+  <figcaption>Toma de notas durante una reunión de profesionales de tecnología. En el ejemplo de Mizuho, una prueba del acta consiste en comprobar que conserva quién se comprometió a hacer cada tarea y en qué fecha.<br><small><a href="https://commons.wikimedia.org/wiki/File:Taking_Notes.JPG">Unclefeet</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/mizuho/umbral-operativo.html", anim_shell="on") }}
 
 Ahorrar minutos al redactar un acta no demuestra que la reunión haya dejado un registro operativo correcto. Una fecha, un responsable o una condición mal transcritos pueden convertir una posibilidad en promesa y exigir después una corrección con el cliente o con otro equipo. El texto generado debe conservar la diferencia entre decisión tomada, propuesta pendiente y tarea que alguien aceptó.
@@ -166,6 +171,22 @@ Liberar tiempo en tareas sencillas justificaría mantener el asistente en ellas.
 Incluiría una muestra de reuniones en las que el cliente prefiera prescindir de la grabación. La oficina debería ofrecer una alternativa que permita terminar la gestión en condiciones comparables. Al calcular el volumen que puede atender el producto utilizaría el número de sesiones en las que realmente está disponible y se acepta su uso. Esa decisión puede variar entre una presentación general y una negociación delicada.
 
 Haría otra revisión cuando cambie la persona responsable de la cuenta. Un gestor nuevo tendría que poder localizar la solicitud, la condición que faltaba y el acuerdo posterior sin preguntar al compañero anterior. Daría más peso a esa prueba en las oficinas con mucha rotación. Allí una ficha precisa puede ahorrar meses de malentendidos, aunque el día de la visita se tarde algo más en completarla.
+
+## Una minuta más rápida debe conservar su autoría
+
+Mizuho divide su trabajo con IA en dos objetivos: mejorar procesos y crear experiencias para clientes. En 2025 amplió herramientas para personal y marcó cinco dominios de aplicación, entre ellos pequeñas empresas, firmas medianas, banca minorista y recursos humanos. La dirección reconoce que la transformación sigue en etapa temprana y que algunos procesos necesitan rediseño de extremo a extremo. Esa cautela permite empezar por una tarea repetida como redactar una minuta, donde el resultado puede compararse con notas y decisiones de la reunión. [prioridades de IA para clientes y productividad](https://www.mizuhogroup.com/investors/financial-information/annual/ceo)
+
+La iniciativa de documentación de Mizuho deja que el trabajador aporte ideas, notas o preguntas iniciales y que la IA las convierta en un borrador estructurado. La empresa empezó Work with AI@MIZUHO en junio de 2025 para que empleados incorporaran estas herramientas al trabajo diario. El mecanismo no elimina la edición. El autor debe verificar nombres, acuerdos, responsables y fechas antes de distribuir el texto. Una reducción del tiempo de redacción solo representa capacidad liberada si no aumenta correcciones ni aclaraciones posteriores. [documentos estructurados a partir de notas](https://www.mizuho-fg.co.jp/dx/articles/vibe-documenting/index.html)
+
+Mizuho ha descrito Wiz Chat como herramienta interna para distintos empleados y ha organizado ejercicios de creación de plantillas de instrucciones con equipos corporativos, sucursales, áreas de venta y operaciones. Unas 3.000 personas participaron en una sesión de actualización de la herramienta, según el artículo institucional. Esa participación refleja interés y formación, no uso sostenido. Una prueba debería separar asistencia a formación, usuarios que vuelven cada semana y documentos aceptados sin reescritura importante. [3.000 empleados en sesiones de Wiz Chat Lab](https://www.mizuho-fg.co.jp/dx/articles/wiz-chat-lab/index.html)
+
+Para contenido financiero, Mizuho desarrolla un modelo especializado con manuales, materiales de formación y procedimientos internos. La empresa dice que sus pruebas prácticas incluyeron depósitos, préstamos, divisas y análisis financiero, y que un modelo alcanzó el umbral interno establecido. Es una validación de laboratorio de la entidad, no evidencia de aprobación de crédito ni de recomendación apropiada para un cliente. El uso comercial necesita pruebas con casos reales anonimizados y comparación con el flujo de revisión vigente. [pruebas de un modelo de lenguaje financiero](https://www.mizuho-fg.co.jp/dx/articles/ai-finance-specialized-llm/index.html)
+
+En la conferencia AWS Summit Japan de 2025, Mizuho describió Wiz Base como una plataforma que ofrece infraestructura, identidad, conexión a datos y agentes para aplicaciones internas. La empresa explica que así no necesita reconstruir autenticación y enlace de modelos para cada proyecto. Esa reutilización puede reducir coste de puesta en marcha, pero también concentra un riesgo: un fallo compartido alcanza más flujos. El acceso debe seguir separado por rol y cada aplicación debe conservar fuentes y permisos propios. [infraestructura compartida Wiz Base en AWS Summit](https://www.mizuho-fg.co.jp/dx/articles/aws-summit-japan-2025/index.html)
+
+La política del grupo fija cuatro principios, entre ellos fiabilidad, equidad, innovación y responsabilidad. Reconoce que los sistemas pueden producir información incorrecta y plantea intervención humana y seguridad. Por eso la minuta generada no debe convertirse automáticamente en acta aprobada. El flujo puede registrar versión, fuentes, ediciones del usuario y aprobación explícita. Si una persona no puede corregir una atribución o retirar un dato confidencial, el borrador no está listo para circular. [principios de IA responsable de Mizuho](https://www.mizuho-fg.co.jp/dx/articles/ai-policy/index.html)
+
+Una experiencia práctica con agentes en Mizuho muestra que una petición amplia puede dividirse en búsqueda, análisis y preparación de un informe. La empresa presenta el ejemplo como una exploración para demostrar capacidades, no como una decisión bancaria autónoma ya desplegada. En un piloto de actas, convendría mantener el mismo límite: que el agente organice material y proponga una estructura, mientras el responsable confirma acuerdos y decide qué se distribuye. El tiempo total incluirá revisión, rectificación y seguimiento. [prueba práctica de un agente de investigación](https://www.mizuho-fg.co.jp/dx/articles/ai-hands-on/index.html)
 
 ## Una mañana sin generador de actas
 

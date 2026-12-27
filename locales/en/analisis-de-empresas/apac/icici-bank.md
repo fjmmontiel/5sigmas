@@ -4,7 +4,7 @@ seo_title: ICICI Bank · Two digits change who gets a top-up
 description: ICICI Bank offers top-ups through iPal. How can we tell a completed chat from a payment that reaches the right phone exactly once?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -65,6 +65,11 @@ One cost can fall between departments. When credit goes to the wrong number the 
 ## What conversation adds to a form
 
 There is already a useful comparison. To [top up an Airtel phone with ICICI Bank](https://www.icici.bank.in/personal-banking/payments/bill-payments-and-recharges/list-of-billers/airtel-online-recharge), an iMobile user can select the prepaid service, enter the number and amount and approve the payment. When it goes through, a receipt is available to download. That journey provides a benchmark even for customers who would never have asked an employee for help.
+
+<figure>
+  <img src="/assets/images/icici-bank/contexto.jpg" width="1280" height="954" loading="lazy" decoding="async" alt="Customer shows a mobile payment app barcode to a checkout scanner">
+  <figcaption>A checkout scanner reads a code from the VeroPay app. The ICICI example involves a mobile top-up. In both cases the moment a user requests an action is distinct from the moment they receive confirmation.<br><small><a href="https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg">Richard Tanzer Fotografie / VeroPay</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 I would run three sets of tasks. In the first, the customer knows the number and the plan. In the second, the customer needs to explore the options. In the third, the customer changes their mind after seeing the summary. A voice prompt could save several steps in finding a menu while increasing the effort of checking a long string of digits. A single average would obscure which of the three tasks benefits.
 
@@ -161,6 +166,20 @@ Suppose the 380 avoided investigations comprise 320 changes of contact and sixty
 In that scenario I would test a view highlighting changes while retaining a final amount and destination check in every case. One group would see the previous number alongside the new one. Another would see only the new one with a notice that it changed. The first option may aid comparison and also increase the chance of accidentally reading the number just discarded.
 
 I would look separately at screen reader users. Two columns easily distinguished at a glance can become a long string of numbers if labels are read last. A practical test is to ask each participant what will happen before touching the final button and compare their description with the prepared order.
+
+## A payment needs a proof of completion
+
+ICICI Bank provides several digital banking channels, including iMobile, internet banking, WhatsApp, and voice banking. Its digital-banking page lists payments, loans, deposits, cards, and insurance. Automation can help find the right flow, but an open screen should not be treated as a completed transaction. A payment record needs the amount, recipient, authorization, and final receipt. If one is missing, the task remains pending. [digital channels for payments and banking](https://www.icici.bank.in/personal-banking/ways-to-bank/retail-digital-banking)
+
+In its first-quarter FY2025 review, ICICI described SmartLock, an iMobile feature that lets a customer lock or unlock UPI, debit cards, and credit cards with one tap. This is a direct customer control over the state of payment channels. If an assistant helps with the task, it should confirm the selected service and show the new state without requesting a PIN or executing an ambiguous unlock. [SmartLock for UPI and card controls](https://www.icici.bank.in/about-us/article/performance-review-quarter-ended-june-30-2024)
+
+In April 2026, the bank enabled biometric authentication for UPI payments up to ₹5,000 in iMobile. Customers can use fingerprint or face recognition, while higher payments continue to require a UPI PIN. This does not remove all authentication. It changes the method within a limited threshold and retains a manual option. A trial should measure declines, retries, and fraud by amount as well as time. [UPI biometrics up to ₹5,000](https://www.icici.bank.in/about-us/news-room/2026/icici-bank-enables-biometric-authentication)
+
+The iMobile download guide lists more than 300 banking and information services, including balances, transfers, bill payments, and recharges. That is a capability list, not proof of a success rate. For a balance request on a shared family device, the system must check who is asking and avoid exposing someone else’s history. The final screen needs to confirm the account holder and update time before returning a figure. [more than 300 iMobile services](https://www.icici.bank.in/personal-banking/ways-to-bank/mobile-banking/download)
+
+The FY2025 annual report provides corporate context for comparing digital flows. A useful measure would record how many customers complete each type of transaction, abandon before authorization, or contact the bank again. Informational queries should not be mixed with money transfers. Mobile and assisted channels should also be separated because authentication and connectivity differences may explain results better than the assistant itself. [ICICI Bank FY2025 annual report](https://www.icici.bank.in/about-us/annual/2025)
+
+A suitable test would let the system prepare an answer while keeping the supporting account evidence visible. An employee can review conflicting cases before confirmation. Instead of rewarding a chat that closes quickly, the bank can count valid receipts and transactions without later correction. Security policy and the UPI PIN remain part of the control. An assistant should not cross the authorization point on its own.
 
 ## When a family shares the phone
 

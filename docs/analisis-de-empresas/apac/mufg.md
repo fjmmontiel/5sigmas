@@ -4,7 +4,7 @@ seo_title: MUFG · La grapa que hay que quitar antes de usar la IA
 description: MUFG necesitaba consultar fichas de sellos personales en un archivo de más de 300 millones de páginas. Cómo medir si cada consulta da con la cuenta correcta.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -62,6 +62,11 @@ Las cifras publicadas no permiten asignar a la IA del archivo un importe de las 
 ## La máquina que llegó a Nagoya
 
 MUFG Bank anunció en julio de 2020 la decisión de utilizar tecnología de Ripcord. Instaló los equipos en un recinto dedicado dentro de su centro de Shikatsu, en Nagoya. Con las restricciones de viaje de aquel año, hasta conseguir que los ingenieros del proveedor llegaran a Japón para ajustar las máquinas se convirtió en parte del problema. [Relato de la implantación](https://www.ip.mufg.jp/en/insights/20240226/).
+
+<figure>
+  <img src="/assets/images/mufg/contexto.jpg" width="1280" height="1190" loading="lazy" decoding="async" alt="Escáner de documentos Fujitsu abierto, con los rodillos y el recorrido del papel a la vista">
+  <figcaption>En este escáner de sobremesa Fujitsu se ve por dónde pasa cada hoja. Al quitar una grapa se pierde una pista física de qué páginas iban juntas. En la automatización de MUFG, con equipos de Ripcord, esa relación debe sobrevivir a la digitalización.<br><small><a href="https://commons.wikimedia.org/wiki/File:Fujitsu_ScanSnap_fi-5100C_duplex_scanner_open.jpeg">Zuzu</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Ripcord combina alimentación automática del papel, extracción de grapas, escaneo y reconocimiento óptico de caracteres. El software clasifica la información que lee para poder buscarla después. Imaginemos dos impresos. En uno, el número de la sucursal figura en el extremo superior derecho. En el otro, ese mismo espacio lo ocupa la fecha. Leer bien los dígitos solo resuelve la mitad del problema. Hay que saber qué representan.
 
@@ -164,6 +169,22 @@ Prepararía una muestra de carpetas con varias cuentas y anexos rectificados. El
 El mayor riesgo aparece al corregir en masa un fallo que se cree uniforme. Si un impreso antiguo coloca dos números de cuenta en la misma cara, una regla diseñada para la primera familia puede alterar la segunda. Antes de volver a publicar el lote, compararía las consultas que cambiaron y una muestra de las que permanecieron iguales con la documentación de origen.
 
 La firma de aceptación la pediría a una oficina que tenga que resolver los casos habituales y a otra que apenas conozca ese formato. La primera sabe cuándo el resultado parece raro. La segunda revela cuánto depende el procedimiento de la memoria de quien trabajaba allí antes de la integración de los bancos. Es una dependencia que aumenta de importancia cuando se jubila ese personal.
+
+## Buscar en un archivo no equivale a identificarlo
+
+MUFG comunicó en su informe integrado de 2025 que la herramienta de búsqueda de procedimientos, liberada parcialmente en julio, respondía con alrededor de 90% de precisión. Cerca del 70% de los empleados que la probaron consideró que podía reducir a la mitad una búsqueda que antes duraba 65 minutos diarios. La cifra describe percepción de usuarios en una prueba, no ahorro observado por expediente. Además, una respuesta correcta sobre una norma no demuestra que corresponda a la versión vigente o a la entidad legal del cliente. [búsqueda interna de procedimientos con 90 % de precisión](https://www.mufg.jp/dam/ir/report/annual_report/pdf/ir2025_all_en.pdf#page=57)
+
+MUFG también adoptó Ai Workforce de LayerX para apoyar el manejo de documentos extensos, como propuestas de venta e informes financieros de cientos de páginas. Esa búsqueda hace más accesible la información guardada, pero una extracción correcta todavía requiere comprobar qué versión y qué apartado gobiernan el caso. Al diseñar un flujo, hay que conservar el documento original y abrir el pasaje antes de trasladar cifras a un formulario. [Ai Workforce para propuestas e informes extensos](https://www.ip.mufg.jp/en/insights/3fo8buuym/)
+
+El informe MUFG 2025 describe más de 200 implementaciones de negocio apoyadas por su función interna de consultoría, incluidas 73 aplicaciones de IA durante FY2024. También marca una meta acumulada superior a 250 casos para FY2024–26. Estos datos muestran que la organización mide despliegue, no que todos los casos hayan generado el mismo beneficio. Cada aplicación necesita un criterio de aceptación propio y un responsable que pueda retirar la herramienta si aumenta errores o trabajo duplicado. [73 aplicaciones de IA en FY2024](https://www.mufg.jp/dam/ir/report/disclosure/pdf/ir2025_all_ja.pdf#page=57)
+
+MUFG ha publicado una entrevista sobre su objetivo de ser una organización nativa de IA. La herramienta interna AI-bow permite redactar, resumir, traducir, generar código y automatizar macros. La entrevista también describe los controles y revisiones que una institución financiera exige antes de liberar servicios. La amplitud de tareas aumenta la necesidad de separar usos de bajo riesgo, como formato de texto, de acciones que puedan afectar cuentas o instrucciones de clientes. [AI-bow para resumir, traducir y redactar](https://www.mufg.jp/profile/strategy/dx/articles/0130/index.html)
+
+En una presentación de estrategia, MUFG enumera búsqueda de procedimientos, preparación de documentos de aprobación y transcripción de entrevistas entre los usos que quiere apoyar con IA. Son tareas relacionadas, pero sus errores no cuestan lo mismo. Una transcripción puede corregirse escuchando el audio original; un documento de aprobación debe mantener origen de cifras y ruta de autorización. El piloto debe conservar el artefacto original para comparar, especialmente cuando hay dos titulares o nombres parecidos. [transcripción y búsqueda de procedimientos con IA](https://www.mufg.jp/dam/ir/presentation/2025/pdf/slides250715_en.pdf#page=18)
+
+MUFG también publicó una reestructuración que agrupó sus funciones de transformación digital y datos en una nueva División de Estrategia Digital. La entidad explicó que quería acelerar IA generativa, creación digital y desarrollo de funciones. Esa reorganización concentra capacidad técnica, pero el control sigue perteneciendo a cada proceso. Antes de pasar de búsqueda a acción, conviene identificar qué sistema es fuente autorizada y quién confirma que el resultado corresponde al expediente correcto. [nueva División de Estrategia Digital](https://www.mufg.jp/dam/pressrelease/2024/pdf/news-20240307-003_en.pdf#page=1)
+
+Una prueba de archivo puede medir minutos hasta encontrar el documento, porcentaje de coincidencias correctas y reaperturas por registro incorrecto. Se debe comparar con búsqueda manual en los mismos depósitos y conservar casos negativos. El agente puede localizar candidatos y preparar una referencia, pero la operación debe detenerse ante discrepancias de titular, versión o firma. Un índice más rápido solo mejora el servicio si reduce búsquedas repetidas sin ocultar el error de identidad.
 
 ## El último almacén abierto
 
