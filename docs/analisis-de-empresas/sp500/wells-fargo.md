@@ -4,7 +4,7 @@ seo_title: Wells Fargo · Cómo aplica la IA
 description: Atender consultas de cuenta en la aplicación · Apoyar la escritura de software
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: wells-fargo-video.mp4
@@ -177,6 +177,20 @@ El propietario puede cerrar la prueba con una cuenta de sensibilidad. Primero ma
 Una revisión de incidencias puede relacionar cada fallo con el cambio que lo introdujo cuando la evidencia lo permita. Algunos fallos tienen varias causas y otros carecen de vínculo confirmado. El equipo debe conservar esas categorías para evitar una atribución automática. La comparación entre cambios asistidos y manuales requiere el mismo método de investigación y el mismo periodo de observación. Así se identifica el trabajo de recuperación que acompaña a las entregas.
 
 En ingeniería aplicaría la misma cautela al cruzar los [campos de uso de Copilot](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields) con la [revisión de código](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review). Seguiría el cambio hasta su incorporación y comprobaría si hubo que retirarlo después.
+
+## El copiloto necesita una tarea y un límite
+
+Una llamada de servicio empieza con una pregunta sencilla y puede terminar en una decisión de crédito, una transferencia o una promesa de seguimiento. El informe de 2025 de Wells Fargo explica que sus agentes de IA ya se prueban para automatizar tareas rutinarias en centros de atención y mesas de ayuda, y para preparar partes del análisis de crédito comercial. La entidad dice que el personal revisa el material antes de decidir. La productividad de código aumentó un 35% donde desplegó GenAI, pero el banco también dice que esa capacidad se usa para hacer más trabajo, no para reducir recursos. Esa diferencia obliga a medir los resultados de cada flujo, no solo el volumen producido. [prioridades de inversión y automatización con IA](https://www.wellsfargo.com/assets/pdf/about/investor-relations/earnings/fourth-quarter-2025-financial-results.pdf#page=19)
+
+La escala no aparece de golpe. En agosto de 2025 Wells Fargo anunció con Google Cloud el uso de Agentspace para ayudar a los equipos a automatizar tareas rutinarias y mejorar la atención. El comunicado no publica una tasa de resolución ni un ahorro de horas. Por eso un piloto de llamadas debe comparar consultas equivalentes y registrar si la respuesta resuelve el motivo, si el agente humano corrige la información y si el cliente vuelve a contactar. Un resumen más rápido puede ser útil aunque no cierre el caso, siempre que no se contabilice como resolución. [Google Agentspace para herramientas de atención](https://newsroom.wf.com/news-releases/news-details/2025/Wells-Fargo-announces-expansion-of-strategic-relationship-with-Google-Cloud/)
+
+En julio de 2026 la entidad presentó AI Teammate dentro de Advisor Gateway. La herramienta conversacional permite buscar información y completar trabajo cotidiano de asesores y personal de apoyo. Es un caso distinto de atención al consumidor. Sí ofrece una pista operativa: el asistente vive dentro del espacio que ya reúne datos, herramientas y flujos de trabajo. El comunicado dice que futuras versiones podrían preparar conversaciones con clientes, pero eso no demuestra que ya recomiende inversiones ni que sus sugerencias se hayan validado. [AI Teammate dentro de Advisor Gateway](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-introduces-AI-Teammate-bringing--AI-powered-support-to-the-advisor-experience/default.aspx)
+
+La nueva plataforma Advisor Gateway fue lanzada en mayo de 2026 con acceso de un clic a más de 200 herramientas y aplicaciones. Wells Fargo comunicó una inversión de mil millones de dólares en tecnología para Wealth and Investment Management durante varios años. Esa base explica por qué integrar un asistente en un escritorio común puede reducir búsquedas entre sistemas. Para atribuirle el ahorro, el equipo tendría que registrar tiempo por tarea, fuente consultada y correcciones, manteniendo iguales los permisos y la complejidad de los casos. [más de 200 aplicaciones en Advisor Gateway](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-launches-Advisor-Gateway-for-financial-advisors/default.aspx)
+
+En enero de 2026, Wells Fargo nombró a Faraz Shafiq responsable de productos y soluciones de IA. La entidad dijo que su trabajo incluiría escalar plataformas empresariales y colaborar con distintas líneas de negocio. La contratación refleja una decisión de organización, no evidencia de mejora del servicio. El siguiente indicador debería ser cuánto tarda cada equipo en convertir un caso aprobado en un flujo usado, cuántas correcciones exige y qué incidente obliga a detenerlo. [liderazgo empresarial de inteligencia artificial](https://newsroom.wf.com/news-releases/news-details/2025/Wells-Fargo-Names-Saul-Van-Beurden-to-Lead-Artificial-Intelligence-Kleber-Santos-to-Expand-Responsibilities-and-Serve-as-Co-CEO-of-Consumer-Banking-and-Lending-with-Van-Beurden/)
+
+La entidad también amplió la gobernanza ejecutiva de IA. En noviembre de 2025 anunció que Saul Van Beurden lideraría la IA de la compañía, y que los responsables de negocio debían replantear sus operaciones junto con los equipos técnicos. Esto hace viable asignar un propietario de proceso y un responsable de riesgo a cada caso. Una prueba útil mantendría revisión humana en decisiones crediticias y pagos, y mediría errores de clasificación y tiempos de espera. Si el agente solo adelanta una respuesta que después se rehace, el indicador de rapidez ocultaría un coste trasladado al cliente. [Faraz Shafiq al frente de productos de IA](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Names-Faraz-Shafiq-as-Head-of-AI-Products-and-Solutions/default.aspx)
 
 ## Gobierno y señales hasta 2028
 

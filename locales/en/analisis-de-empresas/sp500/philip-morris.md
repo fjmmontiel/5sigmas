@@ -5,7 +5,7 @@ description: Coordinating machines on a production line · Training employees to
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -192,6 +192,20 @@ The training example assumes 200 people and a uniform rate. In practice, trainer
 In the line example, &#36;75 per minute is assumed contribution after variable costs. At &#36;60, about 2.08 minutes per shift would be required. A different training rate would change its threshold too. Test plausible values and establish which represents the observed process.
 
 At the assumed industrial rate, each usable minute per shift across forty shifts contributes &#36;3,000 monthly. One additional minute therefore changes the balance materially. The assumed rate needs verification against actual demand and variable costs. Training uses a different rate and unit. Combining the two without a shared period would obscure the decision.
+
+## Human review needs a measure too
+
+PMI describes AI adoption as a transformation of people, processes, and technology, and summarizes its workforce initiatives in a dedicated report. The company says it has expanded Copilot access alongside AI literacy training and central governance. Access, active use, and completed tasks are different measures. A license should not be presented as frequent use, or an activity as a saving. [AI governance and literacy](https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/2025-value-creation-highlights.pdf#page=58)
+
+PMI’s AI Factory is intended to provide reusable components with security and governance built in. Its report cites more than 450 use cases and says the model contributed to 40% faster time to value and 30% lower development effort, attributing those estimates to Forrester. These are company-reported figures about the enterprise model, not results from an individual factory process. A specific use case needs its own record of cost, frequency, and effect on a quality or supply decision. [survey on human judgment and AI at work](https://www.pmi.com/human-cognition/human-advantage-ai-workplace)
+
+PMI’s account of smoke-free product development presents quality control as part of the development and manufacturing process. Testing examines product design, aerosol consistency, and constituents, with quality checks for incoming materials, semi-finished components, and finished goods. A model that helps review records could prioritize an anomaly, but it cannot turn a laboratory result into clinical evidence or release a batch without a defined approval. [scientific assessment of smoke-free products](https://www.pmi.com/our-progress/the-science-behind-smoke-free-transformation)
+
+PMI’s 2025 results put smoke-free products in 106 markets and estimated more than 43 million adult consumers. That gives the business scale, but it does not prove an AI effect at a plant or on a product. Analysis should not attribute sales, adoption, or quality changes to an internal tool without a comparison that controls for market and product mix. [smoke-free products in 106 markets](https://www.pmi.com/investor-relations/press-releases-and-events/press-releases-overview/press-release-details?newsId=29566)
+
+PMI says its AI policy covers sourcing, development, use, monitoring, and governance, with human oversight and requirements for privacy, security, fairness, and explainability. In practice, those rules need to become fields a reviewer can complete rather than a general statement. A pilot file could retain the source, date, model version, uncertainty, reviewer decision, and reason for rejection. [reskilling as technology changes work](https://www.pmi.com/sustainability/workforce)
+
+PMI’s survey on human judgment at work adds a limit the company itself highlights: only one quarter of respondents strongly agreed their organization had a clear and effective process for checking AI outputs. That survey does not directly measure PMI’s performance, but it reinforces the need to track corrections and reversed decisions. Expansion would make sense only if total time improves without weakening traceability, employee judgment, or regulatory controls. [product quality and technology roles](https://www.pmi.com/careers/areas-of-work/product)
 
 ## Governance and conditions for expansion
 

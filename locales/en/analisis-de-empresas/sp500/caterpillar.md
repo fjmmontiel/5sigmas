@@ -5,7 +5,7 @@ description: Validate operating data for reuse · Prepare factory forecasts and 
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -164,6 +164,20 @@ At a plant, fulfilment can depend on materials arriving from suppliers. An exter
 To value reused data, an owner can identify decisions that would have used the uncorrected record. Some corrections avoid immediate work and others reduce the risk of future errors. The second category needs sufficient follow-up to estimate frequency and consequences. A prudent account can show observed and potential benefits separately. Expansion decisions should explain which benefits support the business case.
 
 The dealer relationship adds an information boundary. An incomplete record may require a query to someone familiar with the machine. Response time affects data currency and exception cost. Distinguish errors resolvable from internal sources from those requiring external input. Better detection may temporarily increase queries while a backlog is corrected. A steady-state estimate should identify that transition period.
+
+## A useful answer ends at the right machine
+
+In 2026 Caterpillar presented the Cat AI Assistant as a connection between machines, data, and service decisions. The tool draws on information from 1.5 million connected assets, operation and maintenance manuals, parts catalogs, and purchase history. It can answer questions about asset status, parts, or maintenance and guide users toward a dealer. This may reduce searches across disconnected systems, but the workshop still needs to know whether a part and procedure match the serial number and the actual fault. [Cat AI Assistant and connected-asset data](https://www.cat.com/en_US/support/technology/cat-ai-assistant.html)
+
+Caterpillar’s CONEXPO release distinguishes digital assistance that is already available from a prototype inside the cab. The release describes in-cab support during an operator’s shift, using voice and AI models, but confirms that a prototype was on display. A web interaction should therefore not be counted as autonomous work on a machine. Each setting should separately measure the advice consulted, the action taken, and the result reviewed by a person. [VisionLink for connected fleets](https://www.cat.com/en_AU/news/machine-press-releases/caterpillar-brings-intelligent-solutions-to-life.html)
+
+Cat Central brings equipment details, fuel levels, fault-code lookup, manuals, recommendations, and parts ordering together. Some fuel, location, and health views require a VisionLink subscription, a signed-in user, and a reporting machine. That condition limits what an answer can claim. When fresh data is missing, an assistant should show the last report time and request a check instead of turning a missing signal into an assertion that the machine is healthy. [manuals, faults, and maintenance in Cat Central](https://www.cat.com/en_US/support/technology/cat-central.html)
+
+A two-day repair commitment offers another practical boundary. Caterpillar says that for certain Customer Value Agreements, if a covered repair takes more than two business days, the customer receives a payment. The operational measure is covered repair time, not the number of alerts. An assistant could help assemble the file and find parts, while the repair still depends on availability, diagnosis, and dealer work. [two-day repair commitment under CVA](https://www.cat.com/en_US/news/machine-press-releases/new-cat-cva-services-commitment-features-two-day-repairs-or-the-customer-gets-paid.html)
+
+Caterpillar’s Remote Troubleshoot description explains how dealer experts and customers exchange fault-code information to solve some problems before a technician travels. If a visit remains necessary, the aim is for the professional to arrive with relevant information and parts. That is a lower-risk place to test summary quality. Compare calls with machine data to usual calls and count avoided trips, returns caused by a wrong part, and recurring faults. [remote troubleshooting with fault codes](https://www.cat.com/content/dam/catDotCom/documents/trade-press-releases/en_us/2025/march/47PR25.pdf#page=2)
+
+VisionLink adds a connected-fleet view and safety features such as overspeed and seat-belt indicators, plus event-video playback. Caterpillar’s 2026 release puts the connected-asset base at about 1.6 million. That scale does not make an alert a root cause. Before approving a maintenance recommendation, a worker should be able to open the source record, confirm the machine, and correct its context before a work order is created. [connected-fleet safety alerts](https://www.cat.com/content/dam/catDotCom/documents/trade-press-releases/en_us/2026/march/40PR26.pdf#page=1) [condition-monitoring guidance](https://digital.cat.com/node/810)
 
 ## Governance and signals through 2028
 

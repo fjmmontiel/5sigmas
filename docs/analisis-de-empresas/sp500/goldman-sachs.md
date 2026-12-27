@@ -4,7 +4,7 @@ seo_title: Goldman Sachs · Cómo aplica la IA
 description: Implementar cambios de software · Preparar una síntesis interna de mercado
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: goldman-sachs-video.mp4
@@ -181,6 +181,20 @@ La dirección describe cambios de responsabilidad en ingeniería. Esa descripci�
 La lectura de una mejora debe identificar quién recibe el beneficio. Un autor puede terminar antes mientras el revisor dedica más horas a comprobar el resultado. Una cuenta por función permite observar esa transferencia. Si el total disminuye y la calidad se mantiene, hay evidencia de capacidad liberada. Para convertirla en ahorro de caja se necesita comprobar qué gasto puede evitarse. Si el equipo utiliza el tiempo para entregar más cambios, conviene medir el valor y la demanda de esas entregas.
 
 Una revisión de la respuesta de mercado puede distinguir el cálculo reproducible de la interpretación del resultado. Dos analistas pueden aceptar el mismo cálculo y discrepar sobre su significado. El registro de revisión debe conservar esa diferencia. Un indicador de exactitud que mezcle hechos con juicios dificulta localizar errores. Para la prueba, conviene identificar afirmaciones comprobables y documentar por separado las interpretaciones sujetas a criterio profesional.
+
+## El control empieza antes del primer agente
+
+La presentación de resultados de 2025 identifica seis procesos para One Goldman Sachs 3.0: incorporación de clientes y KYC, proveedores, informes regulatorios, préstamos, riesgo empresarial y habilitación comercial. También fija objetivos de automatizar flujos propensos a error, mejorar la trazabilidad y simplificar procesos. Esos compromisos ofrecen un mapa de tareas donde los errores tienen consecuencias distintas. Esa lista ofrece un mapa de tareas donde los errores tienen consecuencias distintas. Un resumen de un informe comercial se puede corregir antes de enviarlo; una omisión en KYC o un dato de riesgo mal atribuido puede bloquear una relación o distorsionar un control. La prueba debe asignar responsables según el tipo de error, no medir todos los procesos con una sola cifra de productividad. [seis flujos de trabajo de One GS 3.0](https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2025-q4-earnings-results-presentation.pdf#page=14)
+
+La presentación de resultados de 2025 describe objetivos del modelo, entre ellos simplificar procesos, automatizar flujos propensos a error, acelerar la adopción de IA y mejorar la trazabilidad de datos. Son objetivos de diseño, no resultados ya alcanzados. Para verificar avance, conviene registrar cada cambio que propone una herramienta, el registro original que lo respalda y la persona que acepta o rechaza la recomendación. Si una corrección desaparece al pasar por el agente, la auditoría debe poder reconstruir qué cambió y por qué. [codificación y atención al cliente con IA](https://www.goldmansachs.com/insights/articles/what-will-it-take-for-companies-to-capitalize-on-the-rise-of-ai)
+
+Goldman Research sostiene que las empresas empiezan a usar agentes para reunir datos en tiempo real y facilitar la relación con clientes, además de buscar productividad. La misma investigación identifica retos de ciberseguridad y confianza. Esto amplía el objetivo del flujo y también la carga de control: una herramienta que prepara una interacción debe mostrar de dónde sale cada dato y no enviar mensajes o instrucciones antes de la revisión humana. [agentes que ejecutan secuencias de tareas](https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market)
+
+En una entrevista sobre IA y trabajo, el CIO de Goldman Sachs describió la programación y la atención al cliente como áreas donde los resultados pueden verificarse con mayor claridad. Eso no autoriza a extrapolar el mismo rendimiento a juicio crediticio o relaciones con clientes. Cada proceso necesita una condición de aceptación que exista antes de la prueba, como compilación correcta, expediente completo o dato de mercado identificado. La unidad de evaluación debe ser una tarea terminada y aceptada, no una sugerencia emitida. [responsabilidad ejecutiva en la adopción de IA](https://www.goldmansachs.com/insights/goldman-sachs-exchanges/goldman-sachs-chairman-and-ceo-david-solomon-on-ai-implementation-accountability-and-jobs)
+
+Goldman Research distingue agentes, capaces de ejecutar secuencias de acciones con menos intervención, de asistentes que redactan respuestas a partir de datos. Su estudio sobre software indica que el efecto depende de plataforma estable, memoria de contexto y capacidad de adaptarse al entorno. En el banco, esas propiedades amplían la superficie de control. Empezaría con una búsqueda de información acotada y lectura humana, y solo permitiría acciones posteriores cuando permisos, evidencias y reversión sean explícitos. [agentes para sintetizar interacciones con clientes](https://www.goldmansachs.com/insights/articles/ai-agents-go-beyond-productivity-to-drive-client-engagement)
+
+La conversación de David Solomon sobre responsabilidad añade una condición organizativa: el banco lleva cerca de dos décadas usando modelos en plataformas de negociación y mantiene responsabilidad humana asociada a ellas. Es una referencia para el gobierno del nuevo trabajo, aunque no prueba que cada agente tenga ya ese mismo control. Para una expansión, el comité debería exigir un registro de decisiones, una ruta de escalado y una comparación con la operación manual. Sin esos tres datos, la promesa de automatización no demuestra una mejora del resultado para el cliente.
 
 ## Gobierno y señales hasta 2028
 

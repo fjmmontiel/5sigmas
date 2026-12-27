@@ -5,7 +5,7 @@ description: Forecast production for well planning · Gather evidence to evaluat
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -178,6 +178,20 @@ Cost per resolved file needs to include abandoned cases and those sent for manua
 Results need to hold over a period long enough to observe changes in demand. A trial conducted in a quiet week may underestimate waits when several teams request work at once. The owner can review peak load and response time on those days. If the service saturates, maintaining an alternative route becomes part of the budget.
 
 Reviewers can assess answers without knowing which method produced them. This requires common criteria and a reference set of sources prepared before the comparison. Disagreements between reviewers also provide information about question difficulty. A small sample may guide a second trial when the observed difference is too uncertain to justify expansion.
+
+## A signal does not replace an engineer’s judgment
+
+In the Permian, each well has different geology, depletion, and design. Chevron says advanced technology is used to manage more than 1,500 basin wells and that regional output reached one million barrels of oil equivalent per day in 2025. That scale gives context to models that help spot trends, but it does not make all wells comparable. A decision still needs local geology, depletion, and design. [automation across more than 1,500 Permian wells](https://www.chevron.com/newsroom/2026/q1/talent-and-technology-strengthening-chevrons-position-in-the-permian-basin)
+
+Chevron and Halliburton announced a closed-loop fracturing workflow in Colorado. It combines automated stage execution with subsurface feedback and adjusts operations to local conditions. Chevron says the automation is intended to improve performance and consistency, while Halliburton contributes the platform and Chevron the subsurface knowledge in the algorithm. Measuring that mechanism requires records of adjustments, pressure and flow by stage, and safety review. A comparison with the previous workflow should hold site geology reasonably comparable. [closed-loop hydraulic fracturing in Colorado](https://www.chevron.com/newsroom/2025/q2/chevron-and-halliburton-enable-intelligent-hydraulic-fracturing)
+
+In Bangkok, Chevron said its Integrated Operations Center brings offshore and onshore control rooms together in one location. There, AI monitors abnormal events in critical equipment in real time and predicts failures to support condition-based maintenance. Generative AI adds an inquiry layer so crews can find troubleshooting guidance. Value depends on whether an alert leads to timely inspection, not on how many notifications the system emits. [Bangkok integrated operations center](https://thailand.chevron.com/en/news/latest-news/2025/chevron-shares-vision-for-ai-driven-energy-transformation)
+
+Chevron’s Australia operations describe AI-enabled digital twins for predicting and diagnosing process and equipment issues, as well as predictive maintenance in work planning. This is a different task from deciding where to drill. Combining these examples into one productivity measure would hide differences in risk and scale. For maintenance, suitable units may be downtime hours and recurring faults; for drilling, forecast accuracy and decision quality. [digital twins for equipment diagnosis](https://australia.chevron.com/news/2025/the-vital-role-of-natural-gas-in-our-energy-future)
+
+Chevron says AI can analyze thousands of manuals to help engineers diagnose issues and plan maintenance. The company also says technology can reduce worker exposure to hazardous tasks, but safety cannot be established by counting automated steps. Incidents, near misses, and manual overrides should be tracked separately. A closed-loop system needs to stop or request help when a signal leaves its authorized range. The business case holds only if faster execution does not increase consumption, well risk, or corrective work. [manual search for engineering support](https://australia.chevron.com/news/2026/ai-presents-opportunity-and-onus-to-harness-it-responsibly)
+
+An evaluation should freeze a set of comparable wells before expanding the method and define who may change its parameters. Each forecast should retain inputs and explanations so subsurface staff can judge whether unusual geology invalidates the comparison. The decisive question is not whether a model ranks locations faster, but whether it helps select a design that respects operating limits and performs better in the field.
 
 ## The next decision
 

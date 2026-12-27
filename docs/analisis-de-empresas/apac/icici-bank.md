@@ -4,7 +4,7 @@ seo_title: ICICI Bank · Dos cifras cambian el destino de una recarga
 description: ICICI Bank permite pedir recargas a iPal. ¿Cómo distinguir un chat que termina de un pago que llega una sola vez al móvil correcto?
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -82,6 +82,11 @@ Hay un coste que se puede perder entre departamentos. Si una recarga termina en 
 ## Qué añade la conversación al formulario
 
 El control de la prueba ya existe. Para [recargar un móvil de Airtel con ICICI Bank](https://www.icici.bank.in/personal-banking/payments/bill-payments-and-recharges/list-of-billers/airtel-online-recharge), el usuario de iMobile puede elegir el servicio de prepago, introducir el número y el importe y autorizar el pago. Si se completa, puede descargar el recibo. Es una ruta contra la que cabe medir la conversación, incluso cuando la persona nunca habría pedido ayuda a un empleado.
+
+<figure>
+  <img src="/assets/images/icici-bank/contexto.jpg" width="1280" height="954" loading="lazy" decoding="async" alt="Cliente muestra el código de pago de una app móvil al escáner de caja">
+  <figcaption>Un lector de caja escanea el código de la aplicación VeroPay. El ejemplo de ICICI plantea otra operación, una recarga. En ambos casos conviene separar el instante en que el usuario indica lo que quiere del momento en que recibe confirmación.<br><small><a href="https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg">Richard Tanzer Fotografie / VeroPay</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Tomaría tres grupos de tareas. En el primero, el cliente sabe qué número y qué plan quiere. En el segundo, necesita consultar las opciones. En el tercero, cambia de opinión cuando ya ha visto el resumen. Una indicación de voz puede ahorrar pasos para encontrar el menú y, al mismo tiempo, aumentar el esfuerzo de comprobar una secuencia larga de dígitos. Una media general escondería en cuál de las tres tareas aporta valor.
 
@@ -178,6 +183,20 @@ Imaginemos que las 380 investigaciones evitadas se reparten entre 320 cambios de
 En ese escenario probaría una vista que destaca los cambios y conserva en todos los casos una última comprobación del importe y el destino. Un grupo vería el número anterior y el nuevo. Otro vería solo el nuevo con una indicación de que ha cambiado. La primera alternativa puede facilitar la comparación y también aumentar la probabilidad de leer por error el número que se acaba de descartar.
 
 Separaría a quienes utilizan un lector de pantalla. Dos columnas que una persona distingue de un vistazo pueden convertirse en una secuencia larga de números si las etiquetas se leen al final. Una prueba práctica consiste en pedir que cada participante diga qué va a ocurrir antes de tocar el último botón y comprobar si su descripción coincide con la orden preparada.
+
+## El resultado del pago debe cerrar con una prueba
+
+ICICI Bank ha creado varios canales para operaciones bancarias digitales, entre ellos iMobile, banca por internet, WhatsApp y voz. La página de banca digital enumera pagos, préstamos, depósitos, tarjetas y seguros. Una automatización puede ayudar a encontrar el flujo correcto, pero no debe tratar una pantalla abierta como una operación completada. Para un pago hay que registrar el importe, destinatario, autorización y recibo final. Si uno falta, la tarea debe continuar como pendiente. [canales digitales para pagos y consultas](https://www.icici.bank.in/personal-banking/ways-to-bank/retail-digital-banking)
+
+En su revisión del primer trimestre de FY2025, ICICI describió SmartLock, una función de iMobile que permite bloquear o desbloquear con un toque UPI, tarjetas de débito y tarjetas de crédito. Es un control directo del cliente que cambia el estado de canales de pago. Si un asistente ayuda con esta tarea, debe confirmar el servicio elegido y mostrar el nuevo estado, sin pedir el PIN ni ejecutar un desbloqueo ambiguo. [SmartLock para bloquear tarjetas y UPI](https://www.icici.bank.in/about-us/article/performance-review-quarter-ended-june-30-2024)
+
+En abril de 2026, el banco habilitó autenticación biométrica para pagos UPI de hasta ₹5.000 en iMobile. Los clientes pueden usar huella o reconocimiento facial, mientras los pagos superiores mantienen el PIN UPI. La alternativa no elimina toda autenticación; cambia el método en un umbral acotado y deja una opción manual. Una prueba debe medir rechazos, reintentos y fraude por importe, además del tiempo. [autenticación biométrica UPI hasta ₹5.000](https://www.icici.bank.in/about-us/news-room/2026/icici-bank-enables-biometric-authentication)
+
+La guía de descarga de iMobile describe más de 300 servicios informativos y bancarios, incluido saldo, transferencias, pagos de servicios y recargas. Es una lista de capacidad, no prueba de una tasa de éxito. Para una solicitud de saldo compartida en un dispositivo familiar, el sistema debe verificar quién consulta y evitar que el historial de otra persona quede visible. La pantalla final necesita confirmar titular y fecha de actualización antes de devolver una cifra. [más de 300 servicios en iMobile](https://www.icici.bank.in/personal-banking/ways-to-bank/mobile-banking/download)
+
+El informe anual FY2025 ofrece el contexto corporativo para comparar flujos digitales. Una medición útil registraría cuántos clientes completan cada tipo de operación, cuántos abandonan antes de autorizar y cuántos vuelven a contactar. No conviene mezclar consultas informativas con transferencias de dinero. También se deben separar móviles y canales asistidos, porque diferencias de autenticación o conectividad pueden explicar el resultado mejor que el asistente. [informe anual de ICICI Bank FY2025](https://www.icici.bank.in/about-us/annual/2025)
+
+El mecanismo adecuado para una prueba es hacer que el sistema prepare la respuesta y conserve a la vista la evidencia de cuenta que la respalda. Un empleado puede revisar los casos de conflicto antes de confirmar. En vez de premiar el cierre rápido del chat, la entidad puede medir recibos válidos y gestiones sin rectificación. La política de seguridad y el PIN siguen siendo partes del control; el asistente no debe cruzar el punto de autorización por su cuenta.
 
 ## Cuando la familia comparte el móvil
 

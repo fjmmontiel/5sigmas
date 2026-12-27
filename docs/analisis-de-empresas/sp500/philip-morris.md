@@ -4,7 +4,7 @@ seo_title: Philip Morris International · Cómo aplica la IA
 description: Coordinar máquinas en una línea de producción · Formar a empleados en el uso de IA
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: philip-morris-video.mp4
@@ -209,6 +209,20 @@ El ejemplo de formación supone 200 personas y una tarifa uniforme. En una evalu
 En el ejemplo de línea, los 75 USD por minuto representan contribución después de costes variables, como supuesto. Si la contribución fuese de 60 USD, harían falta unos 2,08 minutos por turno. En formación, una tarifa distinta cambiaría el umbral. La decisión debe ensayar valores plausibles y verificar cuál representa el proceso observado.
 
 A la tarifa supuesta, cada minuto útil por turno en cuarenta turnos aporta 3.000 USD al mes. La tarifa debe contrastarse con demanda y costes variables. Formación utiliza otra unidad y tarifa.
+
+## La revisión humana también necesita un indicador
+
+PMI describe su adopción de IA como una transformación de personas, procesos y tecnología, y resume su despliegue en un informe de iniciativas de plantilla. La empresa comunica que ha ampliado el acceso a Copilot junto con formación de alfabetización en IA y gobierno central. Acceso, usuarios activos y tareas terminadas son medidas distintas; no conviene presentar una licencia como uso frecuente ni una actividad como ahorro. [gobernanza y alfabetización en IA](https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/2025-value-creation-highlights.pdf#page=58)
+
+La AI Factory de PMI busca ofrecer componentes reutilizables con seguridad y gobierno incorporados. El informe menciona más de 450 casos de uso y afirma que el modelo reduce en 40% el tiempo hasta valor y 30% el esfuerzo de desarrollo, atribuyendo esas estimaciones a Forrester. Son cifras citadas por la compañía sobre su modelo empresarial, no resultados aislados de un proceso fabril. Para un caso concreto hay que registrar su coste, frecuencia y efecto sobre la decisión de calidad o suministro. [encuesta sobre juicio humano y transformación laboral](https://www.pmi.com/human-cognition/human-advantage-ai-workplace)
+
+La investigación de PMI sobre transformación sin humo presenta el control de calidad como un proceso que acompaña el desarrollo y la fabricación. Las pruebas estudian diseño, consistencia de aerosol y constituyentes, con controles de calidad para materiales entrantes, componentes y producto terminado. Un modelo que ayude a revisar registros podría priorizar una desviación, pero no puede convertir un análisis de laboratorio en evidencia clínica ni liberar un lote sin aprobación definida. [evaluación científica de productos sin humo](https://www.pmi.com/our-progress/the-science-behind-smoke-free-transformation)
+
+El informe de resultados de 2025 sitúa los productos sin humo en 106 mercados y estima más de 43 millones de consumidores adultos. El dato da contexto a la escala del negocio, pero no prueba el efecto de IA en una planta o producto. El análisis debe evitar atribuir cambios de ventas, adopción o calidad a una herramienta interna sin una comparación que controle mercado y mezcla de productos. [106 mercados con productos sin humo](https://www.pmi.com/investor-relations/press-releases-and-events/press-releases-overview/press-release-details?newsId=29566)
+
+PMI afirma que su política de IA cubre obtención, desarrollo, uso, seguimiento y gobierno, y exige supervisión humana, controles de privacidad, seguridad, equidad y explicabilidad. En la práctica, estas reglas deben traducirse en campos que un revisor pueda completar, no solo en una declaración general. Un expediente piloto puede conservar fuente, fecha, versión del modelo, incertidumbre, decisión del responsable y motivo de cualquier rechazo. [reciclaje profesional ante el cambio tecnológico](https://www.pmi.com/sustainability/workforce)
+
+La encuesta sobre juicio humano en el trabajo aporta un límite que la propia compañía reconoce: solo una cuarta parte de encuestados estaba muy de acuerdo con que su organización tuviera un proceso claro y eficaz para verificar resultados de IA. Esa encuesta no mide directamente el rendimiento de PMI, pero refuerza por qué hay que medir correcciones y decisiones revertidas. Una expansión solo tendría sentido si el tiempo total mejora sin debilitar trazabilidad, criterio del personal ni controles regulatorios. [funciones de calidad y tecnología de producto](https://www.pmi.com/careers/areas-of-work/product)
 
 ## Gobierno y condiciones para ampliar
 

@@ -4,7 +4,7 @@ seo_title: Chevron · Cómo aplica la IA
 description: Prever la producción para planificar pozos · Reunir evidencia para evaluar un prospecto
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: chevron-video.mp4
@@ -195,6 +195,20 @@ El coste por expediente resuelto necesita incluir los abandonos y los casos envi
 Los resultados deben mantenerse durante un periodo suficiente para observar cambios de demanda. Una prueba realizada durante una semana tranquila puede infraestimar las esperas que aparecen cuando varios equipos solicitan trabajo a la vez. El propietario puede revisar la carga máxima y el tiempo de respuesta en esos días. Si el servicio se satura, el coste de mantener una vía alternativa forma parte del presupuesto.
 
 Los revisores pueden valorar respuestas sin conocer qué método las produjo. Para ello se necesitan criterios comunes y un conjunto de fuentes de referencia preparado antes de la comparación. Los desacuerdos entre revisores también aportan información sobre la dificultad de las preguntas. Una muestra pequeña puede orientar una segunda prueba cuando la diferencia observada es demasiado incierta para justificar una extensión.
+
+## La señal no sustituye al juicio del ingeniero
+
+En el Permian, cada pozo tiene geología, agotamiento y diseño distintos. Chevron explica que más de 1.500 pozos de la cuenca se gestionan con tecnología avanzada y que en 2025 la región produjo un millón de barriles de petróleo equivalente al día. Esa escala da contexto a los modelos que ayudan a observar tendencias, pero no vuelve comparables todos los pozos. La decisión debe seguir incorporando geología local, agotamiento y diseño. [automatización en más de 1.500 pozos del Permian](https://www.chevron.com/newsroom/2026/q1/talent-and-technology-strengthening-chevrons-position-in-the-permian-basin)
+
+La compañía anunció junto con Halliburton un flujo de fractura con retroalimentación cerrada en Colorado. El proceso combina ejecución automática de etapas con señales del subsuelo y ajusta la operación según las condiciones locales. Chevron afirma que la automatización busca mejorar desempeño y consistencia, mientras Halliburton aporta la plataforma y Chevron el conocimiento geológico incorporado al algoritmo. Para medir ese mecanismo hacen falta registros del ajuste, presión y caudal por etapa, y revisión de seguridad. Una comparación con el flujo anterior debe mantener comparable la geología del sitio. [fractura hidráulica de ciclo cerrado en Colorado](https://www.chevron.com/newsroom/2025/q2/chevron-and-halliburton-enable-intelligent-hydraulic-fracturing)
+
+En Bangkok, Chevron explicó que su Centro de Operaciones Integradas reúne salas de control offshore y onshore en un mismo lugar. Allí, modelos de IA observan anomalías de equipos críticos en tiempo real y anticipan fallos para apoyar mantenimiento por condición. La IA generativa añade una capa de consulta para que el equipo encuentre indicaciones de diagnóstico. El valor depende de que una alerta conduzca a una inspección oportuna y no de la cantidad de notificaciones. [centro integrado de operaciones de Bangkok](https://thailand.chevron.com/en/news/latest-news/2025/chevron-shares-vision-for-ai-driven-energy-transformation)
+
+La experiencia de operaciones en Australia describe gemelos digitales con IA para predecir y diagnosticar problemas de procesos y equipos, además de incorporar análisis predictivo al plan de trabajo. Es un tipo de soporte distinto de decidir dónde perforar. Combinar esos ejemplos en una única medida de productividad ocultaría diferencias de riesgo y de escala. En mantenimiento, las unidades apropiadas pueden ser horas de indisponibilidad y fallos repetidos; en perforación, exactitud de previsiones y calidad de decisiones. [gemelos digitales para diagnosticar equipos](https://australia.chevron.com/news/2025/the-vital-role-of-natural-gas-in-our-energy-future)
+
+Chevron describe cómo IA puede analizar miles de manuales para ayudar a ingenieros a diagnosticar fallos y planificar mantenimiento. La empresa también afirma que la tecnología puede reducir la exposición del personal a tareas peligrosas, pero la seguridad no se prueba contando automatizaciones. Se requieren incidentes, cuasi accidentes y anulaciones manuales por separado. Un sistema de ciclo cerrado debe detenerse o pedir intervención si la señal sale del rango autorizado. El caso económico solo se sostiene si el menor tiempo de ejecución no eleva consumo, riesgo del pozo o trabajo de corrección. [búsqueda de manuales para diagnóstico técnico](https://australia.chevron.com/news/2026/ai-presents-opportunity-and-onus-to-harness-it-responsibly)
+
+La evaluación debería congelar un conjunto de pozos comparables antes de ampliar el método y definir quién puede cambiar los parámetros. Cada pronóstico conservaría sus datos de entrada y explicaciones para que el equipo de subsuelo revise si la geología excepcional invalida la comparación. La pregunta decisiva no es si el algoritmo produce una clasificación más rápida, sino si ayuda a escoger un diseño que mantiene los límites operativos y se comporta mejor al ejecutarse.
 
 ## La decisión siguiente
 

@@ -5,7 +5,7 @@ description: Suggest what a retailer should order · Prepare evidence for bevera
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -190,6 +190,20 @@ A small trial can estimate review time and the frequency of exceptions. The owne
 Subsequent review can separate shops with high and low data availability. If recommendations improve outcomes only in the first group, the budget for the second must include the cost of improving records. The evaluation can keep the decision limited until that additional investment is shown to be viable.
 
 The committee can set a closing date allowing returns and turnover to be observed. An early result may guide monitoring, with uncertainty explicit. If final data show incremental margin disappearing after costs, the agreed criterion should allow the project to stop or be redesigned.
+
+## A store order needs its local context
+
+A beverage order is not an isolated number. Pack, price, channel, and timing change what a shop needs to replenish. In its second-quarter 2025 results, Coca-Cola explained that revenue growth management combines those factors and uses data with bottling partners to find opportunities at the point of sale. In juice drinks, the company said it added more than 130 million transactions year to date by focusing on lower-cost single-serve offers in Latin America and India. That commercial decision was attributed to price, occasion, and market together, not to an AI tool on its own. [revenue growth management and 130 million consumers](https://investors.coca-colacompany.com/news-events/press-releases/detail/1138/coca-cola-reports-second-quarter-2025-results-and-updates-full-year-guidance?embed=true)
+
+On its February 2025 earnings call, Coca-Cola put the system at about 33 million outlets and roughly 14 million pieces of cold-drink equipment. A replenishment recommender would need to distinguish stores by cooler, customer type, shelf space, demand, and bottler capacity. If it misses a pending delivery or an available package size, it can increase out-of-stocks even when an aggregate forecast looks correct. [distribution across 33 million outlets](https://investors.coca-colacompany.com/_assets/_2f82c261593c090acbb4202057cb7f65/cocacolacompany/db/880/10242/webcast_transcript/CORRECTED_TRANSCRIPT_The_Coca-Cola_Co.%28KO-US%29%2C_Q4_2024_Earnings_Call%2C_11-February-2025_8_30_AM_ET.pdf#page=6)
+
+Coca-Cola introduced Fizzion in May 2025 to address a different but related problem: adapting creative material for local markets without losing brand rules. The system learns from designers’ decisions in Illustrator and Photoshop and encodes reusable styles for campaign variations. The company said the tool was still in a pilot phase. Its announced capacity to produce assets up to ten times faster is therefore not a result measured across the whole system and does not prove higher sales. [Fizzion pilot and StyleID](https://www.coca-colacompany.com/media-center/the-coca-cola-company-introduces-fizzion)
+
+Coca-Cola’s 2025 annual report describes consumers using apps, e-commerce, and delivery platforms and notes investment in package sizes suited to digital sales. It also says the business depends on independent bottlers, distributors, and retailers. An ordering system must coordinate data across organizations with different catalogs and delivery schedules. A pilot should first test whether it assigns the right product to each store and whether a suggestion arrives before the distributor’s route cutoff. [bottlers and global distribution network](https://investors.coca-colacompany.com/filings-reports/annual-filings-10-k/content/0001628280-26-010047/ko-20251231.htm)
+
+The company’s innovation page shows that AI can be part of campaigns while people retain decisions about flavor, brand, and experience. Fizzion offers a narrower alternative to an agent that would issue inventory orders: prepare a draft point-of-sale asset for local review. The cost of rejections, edits, and legal approval should be compared with saved production time. [AI-powered campaigns and activations](https://www.coca-colacompany.com/media-center/the-coca-cola-company-is-always-innovating-and-exploring-the-future-of-best-in-class-brands-and-experiences)
+
+A commercial test must separate availability, transactions, and incremental sales. Coca-Cola itself attributes transaction growth for some packages to price and packaging changes in specific markets. A fair comparison would therefore hold those factors steady and compare similar stores with and without an assisted suggestion. If the result improves in only one category, expansion should not be assumed across all brands or regions. A bottler needs to be able to ignore a proposal when its inventory or route data is fresher.
 
 ## The next decision
 

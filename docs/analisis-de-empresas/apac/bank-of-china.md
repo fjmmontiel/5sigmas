@@ -4,7 +4,7 @@ seo_title: Bank of China · El código que sigue en pie un mes después
 description: Bank of China mide cuántas sugerencias de código se aceptan. La revisión y las correcciones posteriores cambian el tiempo que recupera el equipo.
 lang: es
 date: '2026-12-23'
-date_modified: '2026-12-24'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -121,6 +121,11 @@ Entre bancos, [DBS comunicó en 2025](https://www.dbs.com/annualreports/2025/let
 
 En el ejemplo de la transferencia, supongamos que redactar el cambio lleva veinte minutos menos y que el equipo necesita quince minutos adicionales para revisar el resultado. Quedan cinco minutos de ahorro. Si después hay que dedicar media hora a corregir el redondeo, la operación habrá exigido veinticinco minutos más de trabajo que el método anterior.
 
+<figure>
+  <img src="/assets/images/bank-of-china/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Fragmento de código HTML y JavaScript en una pantalla">
+  <figcaption>Código en pantalla. El revisor puede aceptar una sugerencia en segundos y dedicar el resto de la mañana a comprobar qué cambia en las pruebas. Para medir el tiempo liberado hay que seguir la modificación hasta que se integra.<br><small><a href="https://commons.wikimedia.org/wiki/File:Programming_code.jpg">Martin Vorel</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/bank-of-china/tiempo.html", anim_shell="on") }}
 
 Compararía tareas de dificultad similar dentro de los mismos equipos, asignando al azar el acceso al asistente cuando fuese posible. Fijaría las pruebas de aceptación antes de empezar. Mediría el tiempo conjunto de programación, revisión y corrección por cambio que supera esas pruebas. Seguiría además los cambios durante treinta días y distinguiría una corrección de un ajuste solicitado después por el negocio.
@@ -162,6 +167,20 @@ Excluiría cambios divididos artificialmente en varias entregas y agruparía las
 Compararía dos contratos con el mismo presupuesto. En uno todos los desarrolladores pueden utilizar la herramienta y cada equipo organiza sus revisiones. En el otro hay menos licencias y horas reservadas de especialistas en divisas durante el cierre. El primero favorece mejoras frecuentes y pequeñas. El segundo puede ser más barato cuando gran parte del tiempo de espera se concentra en la última comprobación.
 
 Mediría el tiempo hasta la entrega correcta del conjunto de cambios que necesita una oficina. Si una modificación rápida de la pantalla depende de otra del justificante, el valor llega cuando las dos están disponibles. Usar entregas parciales como unidad de pago puede premiar que una función se reparta entre varios equipos y dejar al cliente esperando exactamente lo mismo.
+
+## La cobertura de una ayuda no demuestra que resuelva el caso
+
+El Banco de China describió en su informe de trabajo de 2025 una plataforma BOCAI, modelos de lenguaje y más de 400 asistentes aplicados a crédito, marketing, operaciones, atención y tecnología. El banco dice que esos asistentes se apoyan en plataformas de cómputo, datos y tecnología, junto con mecanismos de gobernanza. Para una oficina, esto convierte una pregunta general en una tarea concreta: localizar la regla vigente, reunir datos de cliente y preparar el siguiente paso. Un asistente disponible no es todavía una gestión resuelta. [plan AI+ y más de 400 asistentes inteligentes](https://pic.bankofchina.com/bocappd/report/202606/P020260605618726057386.pdf#page=13)
+
+En la conferencia de resultados anuales de marzo de 2026, la entidad dijo que sus asistentes de atención remota cubrían el 90% de escenarios, que su IA apoyaba el reconocimiento de más de 270 tipos de documentos y que las llamadas diarias superaban 1,5 millones. También comunicó automatización en más de 3.600 escenarios y casi 300.000 ejecuciones mensuales. Son medidas de alcance y actividad. No informan cuántos documentos fueron corregidos, cuántos casos necesitaron reingreso ni si el cliente recibió una respuesta adecuada. [más de 1,5 millones de llamadas documentales al día](https://www.bankofchina.com/aboutboc/bi1/202603/t20260331_25657771.html)
+
+El informe de sostenibilidad concreta una forma de supervisión en atención al cliente: inspección de calidad, coaching y resumen de tickets, con precisión superior al 90% en escenarios típicos. La referencia a escenarios típicos limita la interpretación. Un caso atípico, un documento borroso o una operación internacional podría requerir controles distintos. La evaluación debería estratificar por tipo de servicio y comparar falsos positivos, documentos rechazados y escalaciones. [más de 100 millones de usuarios móviles activos](https://www.bankofchina.com/aboutboc/bi1/202603/t20260330_25657386.html)
+
+En el primer semestre de 2026, el Banco de China anunció más de 2.200 asistentes y amplió su plan AI Plus Finance. El salto desde los más de 400 de 2025 refleja expansión reportada por la entidad, pero no prueba que cada unidad tenga el mismo uso ni control. Para ampliar, convendría pedir dueño de proceso, datos de entrada permitidos, versión del modelo y regla para devolver el caso a un especialista. [2.200 asistentes financieros con IA](https://www.bankofchina.com/english/whatsnew/news/202608/t20260828_25696378.html)
+
+El banco registró en 2025 más de 105 millones de usuarios activos mensuales en banca móvil según el informe de la junta. Esa base explica por qué una recomendación automatizada puede alcanzar a muchas personas. También aumenta la importancia de identificar el producto, la moneda y el país antes de responder. El banco también describe un sistema de control antifraude en tiempo real para proteger transacciones. La ficha de banca móvil del banco enumera consultas, transferencias, pagos y autoservicio, y advierte que las funciones varían según la región. Una respuesta en una app no sustituye la verificación de una transferencia transfronteriza ni de la identidad del titular. [consultas de saldo y transferencias móviles](https://wap.bankofchina.com/mbs/201009/t20100921_1151946.html)
+
+La prueba de cierre mensual debe comparar oficinas y trámites semejantes. Para cada caso, el equipo anotaría si la IA preparó un dato correcto, si una persona lo verificó y si la operación terminó sin una rectificación posterior. La eficiencia puede medirse en minutos netos por expediente aceptado, incluyendo el tiempo de revisión. Si solo se mide el tiempo de generación, una respuesta rápida pero incompleta desplaza trabajo al siguiente turno y aparenta productividad sin reducir el coste total. [asistencia de IA para necesidades de clientes](https://www.bankofchina.com/aboutboc/bi1/202604/t20260428_25663623.html)
 
 ## La prueba del cierre mensual
 

@@ -4,7 +4,7 @@ seo_title: MUFG · The staple that has to go before AI can get to work
 description: MUFG needed to retrieve seal records from over 300 million pages. How to check whether a search leads to the right account.
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -45,6 +45,11 @@ The published figures leave the archive AI’s share of general accounts unident
 ## The machine that arrived in Nagoya
 
 MUFG Bank announced its decision to use Ripcord technology in July 2020. It installed equipment in a dedicated facility at its Shikatsu centre in Nagoya. Travel restrictions that year turned the simple matter of getting the supplier’s engineers into Japan to adjust the machines into a project of its own. [Deployment account](https://www.ip.mufg.jp/en/insights/20240226/).
+
+<figure>
+  <img src="/assets/images/mufg/contexto.jpg" width="1280" height="1190" loading="lazy" decoding="async" alt="An open Fujitsu document scanner showing the rollers and paper path">
+  <figcaption>The open Fujitsu desktop scanner shows the path each sheet takes. Removing a staple also removes a physical clue about which pages belong together. MUFG’s automated process using Ripcord equipment has to preserve that link in the digital record.<br><small><a href="https://commons.wikimedia.org/wiki/File:Fujitsu_ScanSnap_fi-5100C_duplex_scanner_open.jpeg">Zuzu</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption>
+</figure>
 
 Ripcord combines automated paper feeding, staple removal, scanning and optical character recognition. Software classifies the information for later retrieval. Imagine two forms. On one, the branch number sits in the top right corner. On the other, the date occupies the same spot. Reading the digits correctly solves only half the problem. The system also needs to know what they mean.
 
@@ -147,6 +152,22 @@ I would sample folders with multiple accounts and amended attachments. Custodian
 The greatest risk arises when correcting what appears to be a uniform fault across a batch. If an old form puts two account numbers on one side, a rule designed for the first family can alter the second. Before republishing the batch I would check changed lookups and a sample of unchanged ones against the source documents.
 
 I would seek acceptance from one branch handling the usual cases and another barely familiar with the format. The first knows when a result looks strange. The second reveals how much the process depends on the memory of employees from before the banks were integrated. That dependency becomes more important as those staff retire.
+
+## Finding a file is not the same as identifying it
+
+In its 2025 integrated report, MUFG said its procedure-search tool, partially released in July, returned answers at about 90% accuracy. Roughly 70% of employees in its trial felt it could halve a search that had taken an average of 65 minutes per day. That is user-reported potential, not observed time saved per file. A correct answer about a rule also does not show that it matches the current version or the customer’s legal entity. [procedure search with reported 90 percent accuracy](https://www.mufg.jp/dam/ir/report/annual_report/pdf/ir2025_all_en.pdf#page=57)
+
+MUFG also adopted LayerX’s Ai Workforce to support work with long documents such as sales proposals and financial reports hundreds of pages long. This makes stored information more accessible, but a correct extraction still needs a check of which version and section governs the case. A workflow should preserve the original document and open the passage before moving figures into a form. [Ai Workforce for long sales proposals and reports](https://www.ip.mufg.jp/en/insights/3fo8buuym/)
+
+MUFG’s 2025 report describes more than 200 business implementations supported by its internal consulting function, including 73 AI use cases during FY2024. It also sets a cumulative target of more than 250 cases across FY2024–26. These numbers show that the group measures rollout, not that every case produced the same benefit. Each application needs its own acceptance rule and an owner who can withdraw it if errors or duplicate work increase. [73 AI implementations in FY2024](https://www.mufg.jp/dam/ir/report/disclosure/pdf/ir2025_all_ja.pdf#page=57)
+
+MUFG published an interview about becoming an AI-native organization. Its in-house AI-bow tool can draft, summarize, translate, generate code, and create macros. The interview also describes the controls and reviews a financial institution requires before releasing services. This range of tasks makes it important to separate low-risk uses such as formatting from actions that can affect accounts or customer instructions. [AI-bow for summaries, translation, and drafting](https://www.mufg.jp/profile/strategy/dx/articles/0130/index.html)
+
+A MUFG strategy presentation lists procedure search, preparation of internal approval documents, and interview transcription among planned AI uses. These tasks are related, but their errors have different costs. A transcript can be checked against the original audio; an approval document needs its figures and authorization path. A trial should preserve the original artifact for comparison, especially where there are two account holders or similar names. [AI transcription and procedure search](https://www.mufg.jp/dam/ir/presentation/2025/pdf/slides250715_en.pdf#page=18)
+
+MUFG also announced a reorganization that brought group digital transformation and data functions into a new Digital Strategy Division. The release says the aim was to accelerate generative AI, digital business creation, and functional development. That may concentrate technical capacity, but control still belongs to each workflow. Before moving from search to action, teams need to identify the authoritative system and who confirms that a result matches the correct file. [new Digital Strategy Division](https://www.mufg.jp/dam/pressrelease/2024/pdf/news-20240307-003_en.pdf#page=1)
+
+An archive trial can measure minutes to find a record, the share of correct matches, and reopened cases caused by the wrong document. It should compare manual searches across the same repositories and retain negative cases. An agent can locate candidates and prepare a reference, but operations should stop when holder, version, or signature details conflict. A faster index improves service only if it reduces repeat searches without hiding identity errors.
 
 ## The last warehouse still open
 

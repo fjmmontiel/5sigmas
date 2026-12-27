@@ -4,7 +4,7 @@ seo_title: Mizuho · From faster minutes to a bank’s AI budget
 description: Mizuho plans 50 to 100 billion yen in AI investment over three years. How can a branch check the time saved on meeting minutes?
 lang: en
 date: '2026-12-23'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-23'
@@ -96,6 +96,11 @@ I would test what happens if the adviser corrects the draft email but leaves a t
 
 Mizuho lists an AI tool for meeting records and minutes among its in-house solutions. Its 2026 integrated report attributes a 70% or greater reduction in minutes-preparation time and more than four hours freed per employee per month to its AI tools, without publishing the sample or correction cost. [The report describes the result and its scope](https://library.mizuhogroup.com/asset/7610ffdf-9f7c-4eef-b7a7-ee6d53478648/fg-investors-financial-information-annual_data2603_all.pdf#page=53).
 
+<figure>
+  <img src="/assets/images/mizuho/contexto.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="note-taking during a meeting of technology professionals">
+  <figcaption>Taking notes at a meeting of technology professionals. In the Mizuho example, one test of the minutes is whether they preserve who agreed to each task and when it is due.<br><small><a href="https://commons.wikimedia.org/wiki/File:Taking_Notes.JPG">Unclefeet</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></small></figcaption>
+</figure>
+
 {{ include_html("snippets/analisis-de-empresas/apac/mizuho/umbral-operativo.html", anim_shell="on") }}
 
 Saving minutes when drafting does not prove that the meeting left a correct operational record. A mis-transcribed date, owner or condition can turn a possibility into a promise and later require a correction with a client or another team. Generated text must preserve the difference between a decision, a pending proposal and a task someone accepted.
@@ -149,6 +154,22 @@ Time released on simple tasks could justify retaining the assistant there. Befor
 I would include meetings where a client prefers to do without recording. The branch should offer an alternative that lets them complete the task under comparable conditions. Product capacity estimates should use the number of sessions where the tool is actually available and accepted. That choice may vary between a general introduction and a sensitive negotiation.
 
 I would run another review when account ownership changes. A new manager should be able to locate the request, outstanding condition and subsequent decision without asking the former colleague. I would give this test more weight at branches with high turnover. There a precise record may save months of misunderstandings even if it takes a little longer on the day of the meeting.
+
+## A faster set of minutes must keep its author
+
+Mizuho frames its AI work around two aims: improving processes and creating customer experiences. In fiscal 2025 it expanded employee tools and identified five domains, including small businesses, middle-market firms, retail banking, and human resources. Management acknowledges that transformation is still at an early stage and that some processes need end-to-end redesign. That caution supports starting with a repeated task such as drafting meeting minutes, where the output can be compared with notes and decisions. [AI priorities for customers and productivity](https://www.mizuhogroup.com/investors/financial-information/annual/ceo)
+
+Mizuho’s document initiative lets an employee provide fragments of thought, notes, or rough questions and asks AI to turn them into a structured draft. The group launched Work with AI@MIZUHO in June 2025 to bring these tools into everyday work. Drafting does not remove editing. The author still needs to check names, decisions, owners, and dates before sharing the document. Less time spent drafting counts as capacity released only if later corrections and clarification requests do not rise. [structured documents from thought fragments](https://www.mizuho-fg.co.jp/dx/articles/vibe-documenting/index.html)
+
+Mizuho has described Wiz Chat as an internal tool for employees and organized prompt-template exercises involving corporate teams, branches, sales, and operations. Its institutional account says about 3,000 people joined an online session after a substantial tool update. Attendance shows interest and training, not sustained use. A trial should separate training attendance, people who return weekly, and documents accepted without major rewriting. [3,000 employees in Wiz Chat Lab sessions](https://www.mizuho-fg.co.jp/dx/articles/wiz-chat-lab/index.html)
+
+For financial content, Mizuho is developing a specialized model using internal manuals, training materials, and procedures. The group says practical tests included deposits, loans, foreign exchange, and financial analysis, and that a model reached its internal pass threshold. That is an internal test result, not evidence of a credit approval or a suitable customer recommendation. Commercial use needs trials on anonymized real cases and comparison with the current review workflow. [testing a finance-specialized language model](https://www.mizuho-fg.co.jp/dx/articles/ai-finance-specialized-llm/index.html)
+
+At AWS Summit Japan in 2025, Mizuho described Wiz Base as an internal platform that supplies infrastructure, identity, data connections, and agents for applications. The group says this avoids rebuilding authentication and model connections for each project. Reuse may lower setup cost, but it can also concentrate risk: a shared failure can affect many workflows. Access still needs role boundaries and each application must retain its own sources and permissions. [shared Wiz Base infrastructure at AWS Summit](https://www.mizuho-fg.co.jp/dx/articles/aws-summit-japan-2025/index.html)
+
+The group’s AI policy sets principles for responsibility, reliability, fairness, and innovation. It recognizes that systems can produce inaccurate information and calls for human judgment and security controls. Generated minutes should therefore not become approved minutes automatically. A workflow can retain model version, sources, user edits, and explicit approval. If a person cannot correct an attribution or remove confidential information, the draft is not ready to circulate. [Mizuho responsible-AI principles](https://www.mizuho-fg.co.jp/dx/articles/ai-policy/index.html)
+
+A Mizuho agent demonstration shows a broad instruction being divided into research, analysis, and report preparation. The company presents this as an exploration of capabilities, not a deployed autonomous banking decision. A minutes pilot should keep the same boundary: let the agent organize material and propose a structure, while the owner confirms decisions and chooses what to distribute. Total time should include review, correction, and follow-up. [hands-on test of a research agent](https://www.mizuho-fg.co.jp/dx/articles/ai-hands-on/index.html)
 
 ## A morning without generated minutes
 

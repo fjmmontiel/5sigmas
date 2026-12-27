@@ -5,7 +5,7 @@ description: "How Goldman Sachs uses AI to implement software changes and prepar
 lang: en
 date: '2026-12-03'
 video_date: 2026-12-04
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_takeaways:
@@ -164,6 +164,20 @@ Management describes changing responsibilities in engineering. That account rais
 Reading an improvement requires identifying who receives the benefit. An author may finish sooner while a reviewer spends more hours checking the result. An account by role exposes that transfer. If total work falls and quality holds, there is evidence of released capacity. Turning it into cash savings requires identifying spending that can be avoided. If the team uses the time to deliver more changes, the value and demand for those deliveries should be measured.
 
 A market-answer review can distinguish a reproducible calculation from interpretation of the result. Two analysts can accept the same calculation and disagree on its meaning. The review record should retain that difference. An accuracy measure mixing facts with judgement makes errors harder to locate. For the test, identify checkable claims and document interpretations subject to professional judgement separately.
+
+## Control starts before the first agent
+
+Goldman Sachs’ 2025 earnings presentation identifies six One Goldman Sachs 3.0 workstreams: client onboarding and KYC, vendor management, regulatory reporting, lending, enterprise risk management, and sales enablement. It also sets aims to automate error-prone workflows, improve data lineage, and simplify processes. These priorities map tasks whose errors have different consequences. This list maps work whose errors have different consequences. A business report summary can be corrected before it is sent; a KYC omission or misattributed risk figure can block a relationship or distort a control. A trial should assign owners by error type instead of judging every workflow with one productivity figure. [six One GS 3.0 workstreams](https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2025-q4-earnings-results-presentation.pdf#page=14)
+
+The 2025 earnings presentation describes aims that include simplifying processes, automating error-prone workflows, accelerating AI adoption, and improving data lineage. These are design goals, not outcomes already achieved. To verify progress, record every change a tool proposes, the source record behind it, and the person who accepts or rejects the recommendation. If a correction disappears as it passes through an agent, an audit should reconstruct what changed and why. [AI for coding and customer service](https://www.goldmansachs.com/insights/articles/what-will-it-take-for-companies-to-capitalize-on-the-rise-of-ai)
+
+Goldman Research says companies are starting to use agents to synthesize real-time data and support client engagement as well as productivity. The same analysis identifies cybersecurity and trust challenges. This broader purpose also adds control work: a tool that prepares an interaction should show where each detail came from and should not send messages or instructions before human review. [agents executing task sequences](https://www.goldmansachs.com/insights/articles/ai-agents-to-boost-productivity-and-size-of-software-market)
+
+In an interview about AI and work, Goldman’s CIO described coding and customer service as areas where outcomes can be checked more clearly. That does not justify extending the same result to credit judgment or client relationships. Each process needs an acceptance condition defined before the trial, such as a successful build, a complete file, or an identified market datum. The evaluation unit should be a completed and accepted task, not a suggestion generated. [executive accountability for AI adoption](https://www.goldmansachs.com/insights/goldman-sachs-exchanges/goldman-sachs-chairman-and-ceo-david-solomon-on-ai-implementation-accountability-and-jobs)
+
+Goldman Research distinguishes agents that can perform sequences of actions with less intervention from assistants that produce responses from data. Its software study says effects depend on a stable platform, contextual memory, and the ability to respond to an environment. Inside a bank, those capabilities widen the control surface. I would start with bounded information retrieval and human review, then allow follow-on actions only when permissions, evidence, and reversal are explicit. [agents synthesizing client interactions](https://www.goldmansachs.com/insights/articles/ai-agents-go-beyond-productivity-to-drive-client-engagement)
+
+David Solomon’s discussion of accountability adds an organizational condition. Goldman has used models on trading platforms for nearly two decades and maintains human accountability around them. That is a governance reference for newer work, although it does not show that every agent already has the same control. Before expansion, a committee should require a decision log, an escalation route, and a comparison with manual work. Without those three facts, the automation claim does not establish a better customer outcome.
 
 ## Governance and signals through 2028
 

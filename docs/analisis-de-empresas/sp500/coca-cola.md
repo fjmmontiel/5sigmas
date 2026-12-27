@@ -4,7 +4,7 @@ seo_title: The Coca-Cola Company · Cómo aplica la IA
 description: Sugerir qué productos pedir para un comercio · Preparar evidencia para el diseño de bebidas
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: coca-cola-video.mp4
@@ -207,6 +207,20 @@ Un ensayo pequeño puede estimar el tiempo de revisión y la frecuencia de excep
 La revisión posterior puede separar tiendas con disponibilidad de datos alta y baja. Si la recomendación solo mejora resultados en el primer grupo, el presupuesto para el segundo debe contemplar el coste de mejorar registros. La evaluación puede mantener la decisión limitada hasta comprobar si esa inversión adicional resulta viable.
 
 El comité puede fijar una fecha de cierre que permita observar devoluciones y rotación. Un resultado temprano puede orientar el seguimiento, con incertidumbre explícita. Si los datos finales muestran que el margen adicional desaparece después de costes, el criterio pactado debe permitir detener o rediseñar el proyecto.
+
+## El pedido debe conservar el contexto de la tienda
+
+Un pedido de bebidas no es una cifra aislada. El paquete, el precio, el canal y el momento cambian lo que una tienda necesita reponer. En el segundo trimestre de 2025, Coca-Cola explicó que su estrategia de gestión de ingresos combina esos factores y usa datos compartidos con embotelladores para detectar oportunidades en el punto de venta. En la categoría de zumos, dijo haber añadido más de 130 millones de transacciones en lo que iba de año al ofrecer formatos individuales de menor precio en América Latina e India. La decisión comercial se atribuyó a la combinación de precio, ocasión y mercado, no a una herramienta de IA por sí sola. [gestión de ingresos con 130 millones de consumidores](https://investors.coca-colacompany.com/news-events/press-releases/detail/1138/coca-cola-reports-second-quarter-2025-results-and-updates-full-year-guidance?embed=true)
+
+En la llamada de resultados de febrero de 2025, Coca-Cola situó el sistema en unos 33 millones de puntos de venta y alrededor de 14 millones de equipos de bebidas frías. Un recomendador de reposición tendría que diferenciar tiendas con nevera, tipo de cliente, espacio, demanda y capacidad del embotellador. Si la recomendación omite una entrega pendiente o el tamaño de envase disponible, puede aumentar la rotura de existencias aun cuando el pronóstico agregado parezca correcto. [distribución en 33 millones de puntos de venta](https://investors.coca-colacompany.com/_assets/_2f82c261593c090acbb4202057cb7f65/cocacolacompany/db/880/10242/webcast_transcript/CORRECTED_TRANSCRIPT_The_Coca-Cola_Co.%28KO-US%29%2C_Q4_2024_Earnings_Call%2C_11-February-2025_8_30_AM_ET.pdf#page=6)
+
+Coca-Cola presentó Fizzion en mayo de 2025 para resolver un problema distinto pero relacionado: adaptar material creativo a mercados locales sin perder las reglas de marca. El sistema aprende de decisiones de diseñadores en Illustrator y Photoshop y codifica estilos reutilizables para generar variaciones. La compañía informó que estaba en fase piloto. Ese estado importa. La capacidad anunciada de producir piezas hasta diez veces más rápido no es un resultado medido en toda la red ni prueba de incremento de ventas. [piloto de Fizzion y StyleID](https://www.coca-colacompany.com/media-center/the-coca-cola-company-introduces-fizzion)
+
+En el informe anual de 2025, Coca-Cola describe cómo los consumidores usan aplicaciones, comercio electrónico y plataformas de entrega, y señala inversiones para crear tamaños de envase adecuados al canal digital. También explica que su negocio depende de embotelladores, distribuidores y minoristas independientes. Un sistema de pedidos requiere coordinar datos de varias organizaciones con catálogos y calendarios distintos. Un piloto debería probar primero si asigna bien el producto a cada tienda y si la sugerencia llega antes del corte de reparto. [red de embotelladores y distribución global](https://investors.coca-colacompany.com/filings-reports/annual-filings-10-k/content/0001628280-26-010047/ko-20251231.htm)
+
+La página de innovación de la compañía muestra que la creatividad puede incorporar IA en campañas, mientras equipos humanos conservan decisiones de sabor, marca y experiencia. El caso Fizzion ofrece una alternativa más acotada al agente que emitiría órdenes de inventario: preparar un borrador de material de punto de venta para revisión local. El coste de los rechazos, las ediciones y la aprobación legal debería compararse con el tiempo de producción que se ahorra. [campañas y activaciones con IA](https://www.coca-colacompany.com/media-center/the-coca-cola-company-is-always-innovating-and-exploring-the-future-of-best-in-class-brands-and-experiences)
+
+La prueba comercial debe separar disponibilidad, transacciones y ventas incrementales. La propia Coca-Cola atribuye el crecimiento de transacciones de algunos formatos a cambios de precio y empaque en mercados específicos. Por tanto, una comparación justa mantendría constantes esos factores y contrastaría tiendas similares con y sin sugerencia asistida. Si el resultado mejora solo en una categoría, la expansión no debería asumirse para todas las marcas o regiones. El embotellador necesita poder ignorar una propuesta cuando sus datos de inventario o de ruta estén más actualizados.
 
 ## La decisión siguiente
 
