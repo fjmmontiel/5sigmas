@@ -5,7 +5,7 @@ description: "What changes when NVIDIA systems are deployed, how they are measur
 lang: en
 date: 2026-12-03
 video_date: 2026-12-04
-date_modified: 2026-12-26
+date_modified: '2026-12-27'
 hide:
   - navigation
 video_takeaways:
@@ -140,6 +140,16 @@ The calculation can extend to a capacity decision. If an installation produces r
 Cost per task can be broken down to locate the cause of a change. First separate the cost of reserved capacity from costs that vary with usage. Then examine how much capacity was occupied and how many results passed review. If usage increases without better acceptance, unit cost can remain high. If acceptance improves at the same usage, the difference can emerge without adding systems.
 
 A trial should also record rejected jobs and the reasons for rejection. If the team changes the acceptance criterion after migration, comparability is lost. A sample reviewed under the same rule on both systems can help, alongside examination of cases where their results disagree. An economic improvement should survive the inclusion of integration costs and work that did not finish successfully.
+
+## How much useful work can one megawatt support?
+
+NVIDIA’s AI capacity pitch has a concrete economic mechanism. An AI factory turns electricity, accelerators, networking, memory, storage and software into inference tokens. NVIDIA argues that operators should track cost per token, utilisation, uptime and output per watt because an idle GPU does not produce the service that justifies the investment. In a May 2026 post, the company attributes up to 50 times more tokens per megawatt and 35 times lower cost per token to GB300 NVL72 systems than Hopper. These are vendor comparisons that depend on workload, software and latency target, not a universal price ([AI factory economics](https://blogs.nvidia.com/blog/ai-factories-the-new-infrastructure-of-intelligence/)).
+
+The strongest Vera Rubin claim needs its test condition. In August, NVIDIA reported SemiAnalysis AgentX results on real coding trajectories, with up to 30 times more throughput per megawatt and up to 45 times lower cost per million tokens than GB300. The post adds that the data did not yet include Vera CPU performance for tool calls. A separate full-stack codesign post compares throughput per dollar at fixed tokens-per-second-per-user targets, connecting memory and concurrency with service cost. These figures do not prove a customer will bill more or recover the cost of a new data centre. They need validation against the buyer’s model mix, context length, latency target and utilisation ([Vera Rubin AgentX results](https://blogs.nvidia.com/blog/vera-rubin-nvl72-efficiency-ai-agents/), [memory, throughput and cost per dollar](https://blogs.nvidia.com/blog/memory-full-stack-codesign/)).
+
+The deployment decision is not limited to buying the announced rack. NVIDIA says Vera Rubin systems are ramping across cloud providers and its supply chain spans more than 350 factory sites in 30 countries. That offers rental alternatives to building owned capacity. A post on capital partners describes a multi-tenant infrastructure and revenue-sharing model that can finance AI factories, while shifting some economics into contract terms and committed utilisation. For sensitive workloads, NVIDIA’s confidential computing proposal aims to protect models and data on third-party infrastructure, but security does not replace evaluation of availability or energy cost ([Vera Rubin deployments and ecosystem](https://blogs.nvidia.com/blog/vera-rubin/), [factory financing with capital partners](https://blogs.nvidia.com/blog/nvidia-unlocks-ai-compute-at-scale-capital-partners-to-power-ai-infrastructure-buildout/), [confidential computing for AI infrastructure](https://blogs.nvidia.com/blog/confidential-computing-model-builders-infrastructure/)).
+
+The relevant counterfactual is renting existing capacity or staging purchases until demand is sustained. Before committing capital, an operator should measure useful tokens per megawatt at a fixed response target, total cost including power, cooling and networking, utilisation outside peaks, and the penalty if demand arrives late. Published figures describe vendor configurations and tests, but do not disclose each customer’s price terms or realised returns. If actual demand does not fill the capacity, even a dramatic per-watt improvement can leave a fixed-cost asset idle.
 
 ## Governance and limits of the thesis
 

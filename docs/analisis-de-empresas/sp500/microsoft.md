@@ -4,7 +4,7 @@ seo_title: "Microsoft · De las plazas de Copilot al trabajo aceptado"
 description: "Cómo medir el uso de Copilot más allá de las licencias y qué papel tiene Foundry en la ejecución de aplicaciones de IA."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: microsoft-video.mp4
@@ -170,6 +170,16 @@ Una decisión de ampliar plazas debería separar los beneficios demostrados en l
 En la contratación conviene distinguir las plazas que cubren la misma tarea durante todo el mes de aquellas que se comparten entre funciones. El ejemplo atribuye el coste completo a la revisión de contratos para hacer visible el umbral. Si las plazas se usan también para reuniones y documentos, habría que medir el valor de esos usos y decidir cómo repartir el coste. Distribuirlo por número de sesiones puede ser sencillo, aunque una sesión breve y una revisión extensa consuman tiempos distintos.
 
 El comprador puede contrastar la factura con el registro de asignaciones y las condiciones del contrato. Una plaza desactivada durante el mes puede seguir teniendo coste según el compromiso adquirido. El número de usuarios activos ayuda a localizar capacidad sin utilizar y a planificar la siguiente asignación. Para decidir si una plaza merece renovarse, el equipo necesita saber qué trabajo se perdería y cuánto costaría mantener el acceso para esa persona. Esta distinción evita confundir una oportunidad de reasignación con un ahorro de caja inmediato.
+
+## Quién puede delegar una tarea de administración en Copilot
+
+Microsoft está rediseñando Copilot como superficie de trabajo persistente en lugar de limitarlo a una respuesta de chat. En septiembre de 2026 presentó Home, Code y Autopilot. Autopilot puede continuar tareas cuando la persona no está frente al equipo y mantiene identidad, memoria y espacio dentro del tenant. Esa persistencia cambia la unidad de valor importa si una tarea aprobada llega a un documento, código o proceso terminado, no cuántas sesiones se abren. La empresa también anunció FinOps para gestionar gasto de IA, señal de que consumo de modelos y coste por flujo deben observarse junto a adopción ([nuevo Copilot con Autopilot y FinOps](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)).
+
+La alternativa para una organización es ofrecer chat general y dejar que los equipos construyan automatizaciones aisladas. Copilot puede reunir Office, datos de negocio y agentes, pero delegar trabajo requiere permisos y trazabilidad. La guía de administración permite aprobar, publicar, asignar, retirar o bloquear agentes por grupos y recomienda revisar sus datos, acciones y propietarios antes del despliegue. El inventario puede mostrar actividad reciente y agentes sin owner, de modo que la organización puede contener proliferación y acceso excesivo ([gobernanza y ciclo de vida de agentes](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps), [inventario y revisión del agente](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-365-overview)).
+
+Supongamos que un administrador pide un cambio que afecta a toda una unidad. El [agente de administración](https://learn.microsoft.com/en-us/copilot/manage/copilot-ai-admin-agent) hereda los permisos del usuario, exige confirmación explícita antes de escribir o ejecutar y deja constancia de las acciones en los registros del servicio. Quien confirma sigue necesitando comprobar a qué usuarios afecta el cambio. El [registro de agentes](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-pinning-agents) permite decidir qué grupos tienen acceso y qué agentes ven destacados. Limitar el despliegue a un equipo acota el coste de corregir una instrucción ambigua.
+
+Microsoft presenta [Home, Code y Autopilot](https://news.microsoft.com/source/emea/2026/09/new-microsoft-copilot-brings-home-code-and-autopilot-together/) como partes de una experiencia común. Una empresa puede aprovechar los [controles de instalación](https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-install) para introducirlos por fases. El primer resultado que interesa es cuántas solicitudes del mismo tipo quedan resueltas y aceptadas por hora de trabajo, contando los minutos de revisión y las correcciones posteriores. Si la cola parece más corta porque otra persona dedica media tarde a investigar permisos, el ahorro desaparece antes de pagar la licencia.
 
 ## Una prueba que puede cambiar la decisión
 

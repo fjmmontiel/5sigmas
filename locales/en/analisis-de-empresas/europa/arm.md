@@ -4,7 +4,7 @@ seo_title: Arm and AI · Performance per chip and per server rack
 description: What the Arm AGI CPU test against AMD EPYC 9755 measures, how memory affects the comparison and how much a customer must save to recover migration costs.
 lang: en
 date: '2026-12-22'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video_date: '2026-12-22'
@@ -59,6 +59,11 @@ In production, tasks often overlap. While one waits, another can use the same pr
 ## Who gets to use spare server time
 
 Meta’s advertising team explains how it [uses spare inference capacity](https://engineering.fb.com/2026/10/12/ml-applications/turning-opportunistic-ai-inference-capacity-into-better-ads-recommendations/) to improve recommendations. Its experience illustrates why a buyer should ask what job would run if the main service finished earlier. The engineering article describes an application of opportunistic capacity. How much of that work an AGI CPU could handle in a particular deployment remains an open question.
+
+<figure>
+  <img src="/assets/images/arm/contexto.jpg" width="1280" height="853" loading="lazy" decoding="async" alt="Rows of server racks in a data centre">
+  <figcaption>Server racks in a data centre. A per-server saving in a processor comparison depends on whether the remaining work fits on another machine or requires keeping the entire rack powered up.<br><small><a href="https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg">Carl Lender</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption>
+</figure>
 
 Imagine a service that prepares a search index for a hundred stores every night. Stores open at eight. The existing machine finishes at seven and the candidate finishes at five. If prices change once a day, customers arriving at eight will see the same catalogue. Those two extra hours only acquire commercial value if the operator can serve more stores, include a fresh price update or retire machines it would otherwise need to keep.
 
@@ -137,6 +142,14 @@ The chart is hypothetical and measures engineering hours per workload migrated a
 A comparative test should run the buyer’s own workloads with the same service quality, data, concurrency and power limits. It should retain measured energy, useful throughput, errors, utilization, system price, licenses and porting hours. The rack report does not replace these measures: it models density under assumptions and a limited workload set. Migration cost also includes temporary operation across two architectures and preparation for the operations team.
 
 The go/no-go threshold should require critical software to pass correctness tests and useful capacity or savings to justify engineering and operating cost. If a dependency fails, the workload stays on the current system or the purchase plan changes. A reproducible buyer test showing useful work per total cost, actual energy and production compatibility could change the conclusion. Until then, 1.99 times is a modeled reference, not an economic guarantee.
+
+## How much more work fits in the same rack?
+
+Arm AGI CPU should be assessed against the work that keeps an agent busy between a request and its next response. The processor runs Python, coordinates tools, retrieves data and sustains runtime services while a GPU generates tokens. Arm identifies the product as a data-centre SoC with up to 136 Neoverse V3 cores, twelve DDR5 channels and a 300W TDP. That combination targets servers with many concurrent tasks and memory pressure, although specifications alone do not show how many accepted jobs the system completes in practice ([the Hot Chips 2026 architecture overview](https://newsroom.arm.com/blog/hot-chips-2026-arm-cpu-agentic-ai)).
+
+The published comparison uses the same scripts on Arm AGI CPU and AMD EPYC Turin, then models rack results from server measurements. Arm summarises Signal65-verified results as 1.99 times higher modelled rack performance than AMD EPYC 9755 across seven representative workloads. The work includes orchestration, tool use and planning, not only model computation. In a coding session, CPU and memory sustain isolated execution environments while an agent inspects, edits and tests code. The figure is not general application performance or a customer outcome, and rack extrapolation depends on density and electrical limits. Arm supplies the commercial interpretation of an industry-sponsored test ([agentic workload methodology and results](https://newsroom.arm.com/blog/key-takeaways-from-ocp-global-summit-2026)).
+
+An operator must decide whether to replace x86 servers or reserve Arm for orchestration beside accelerators. Oracle Cloud Infrastructure announced it is joining the ecosystem and exploring uses of the processor for agentic workloads. That is exploration rather than confirmation of a commercial deployment, and it does not establish lower total cost after code ports, library validation and operation of two architectures. Arm also presents an enterprise stack with Red Hat for agents, cloud-native applications and services across on-premises data centres and cloud. That route reduces the risk of creating an isolated software distribution, but the announcement does not quantify migration cost or customer availability. A useful trial would hold memory, accelerators, workload and power constant, record sandbox creation, accepted tasks, errors, latency and power at the rack feed, then compare full cost with the existing x86 server. If agents wait on tools or human review, a CPU advantage does not become useful work ([Oracle explores agent workloads](https://newsroom.arm.com/news/arm-agi-cpu-oracle-cloud-infrastructure-agentic-ai), [Red Hat platform integration](https://newsroom.arm.com/blog/agentic-ai-infrastructure-arm-agi-cpu-red-hat)).
 
 ## The test I would run before buying
 

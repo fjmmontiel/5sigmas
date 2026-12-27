@@ -4,7 +4,7 @@ seo_title: Safran · Qué mantenimiento puede adelantarse
 description: CFM · De una señal del motor a una recomendación · Landing Systems · Coordinar una intervención de equipo
 lang: es
 date: '2026-12-03'
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
 - navigation
 video: safran-video.mp4
@@ -165,6 +165,16 @@ Las entregas LEAP alcanzaron 1.030 motores en el semestre, un 41 % más. Safran 
 La capacidad física también pesa. En octubre de 2024 Safran anunció un plan superior a 1.000 millones de euros para desarrollar su red mundial de mantenimiento, reparación y revisión de LEAP. El anuncio expresa inversión industrial prevista. No asigna esa cantidad a IA. Si la red de talleres se amplía al mismo tiempo que mejora la monitorización, separar ambos efectos resulta esencial para valorar el retorno de cada decisión. [Safran, plan de red MRO LEAP, 29 de octubre de 2024](https://www.safran-group.com/pressroom/safran-invests-over-eu1-billion-develop-global-mro-network-its-leap-engine-2024-10-29)
 
 Un contrato nuevo puede ampliar cobertura sin que el coste medio baje de inmediato. Incorporar flotas requiere integrar datos, formar equipos y mantener la revisión especializada. Si los sistemas de cada operador difieren, la adaptación puede absorber parte de las economías de escala. El presupuesto debe incluir el coste recurrente de mantener datos y recomendaciones útiles. Un despliegue amplio tendría mayor valor si esos costes crecen más despacio que los días recuperados.
+
+## Cuándo merece la pena adelantar la revisión del tren de aterrizaje
+
+FleetLife permite observar una decisión concreta detrás de la etiqueta de mantenimiento predictivo. Safran dice que durante dos años monitorizó más de 600.000 vuelos de diez aerolíneas con A380, A350 y A320neo. French bee y Air Caraïbes contrataron el servicio para los sistemas de aterrizaje y trenes de su flota conjunta de 13 A350. La elección tiene lógica operativa porque una señal anticipada puede coordinar repuestos, técnicos y ventana de parada antes de que el avión quede fuera de servicio. El contrato también incorpora recomendaciones de especialistas de Safran Landing Systems, por lo que el algoritmo no reemplaza el juicio del fabricante ([lanzamiento de FleetLife y contrato para 13 A350](https://www.safran-group.com/pressroom/safran-launches-fleetlife-its-new-predictive-maintenance-service-aircraft-equipment-2026-11-10)).
+
+La arquitectura publicada ayuda a precisar el mecanismo. Los algoritmos comparan el comportamiento del equipo con conocimiento del fabricante, señalan elementos que requieren atención y permiten seguir cada acción hasta cerrarla. El portal ofrece interacción con expertos y declara certificación ISO 27001 para el tratamiento de datos. Esa seguridad y trazabilidad son relevantes en una flota compartida donde una recomendación debe traducirse a una orden ejecutable. Sin embargo, Safran no publica una tasa de averías evitadas ni cuánto se redujo el tiempo en tierra en el contrato de 13 aviones. La cifra de vuelos monitorizados acredita amplitud de observación y pilotos, no el ahorro neto de cada operador ([descripción de funciones y seguridad de FleetLife](https://www.safran-group.com/products-services/fleetlife)).
+
+¿Qué significa acertar? En su [ficha de mantenimiento predictivo del tren de aterrizaje](https://www.safran-group.com/products-services/predictive-maintenance), Safran habla de más de 120 A350 contratados y de un 90 % de fallos confirmados en taller. La segunda cifra ayuda a juzgar las alertas que llegan al taller. Para saber cuántas averías se escapan haría falta seguir también a los aviones que no generaron una alerta. Y ese conjunto de contratos tiene un alcance distinto al acuerdo para los trece aviones. En el motor existe otra vía para reducir las visitas. El [kit de durabilidad LEAP-1B](https://www.safran-group.com/pressroom/cfm-secures-certification-leap-1b-durability-kit-2026-07-18) modifica el sistema de purga para reducir las sustituciones de boquillas con el motor instalado. Si se introduce una modificación física durante una prueba, hay que separar su efecto del de las alertas.
+
+La [estrategia industrial de Safran](https://www.safran-group.com/group/operational-excellence) incluye la gestión de datos y el uso de IA en sus procesos. Al trasladar [servicios predictivos a otros equipos](https://www.safran-group.com/news/safran-s-customers-are-signing-its-predictive-maintenance-services-2025-06-18), cada taller necesita saber qué hacer con el tiempo ganado. En el [informe integrado de 2025](https://web.safran-group.com/ri2025/index-36.html) Safran identifica la capacidad de producción de la cadena de suministro como principal riesgo. Una alerta temprana tiene poco valor si el repuesto llega igual de tarde. Para decidir si amplía el contrato, una aerolínea podría comparar aviones de edad y utilización similares, registrar la fecha del aviso, la llegada de la pieza y la vuelta al servicio y descontar el coste de las inspecciones en falso.
 
 ## Qué evidencia cambiaría la decisión
 

@@ -4,7 +4,7 @@ seo_title: "Amazon · Resolver una compra y ejecutar una carga"
 description: "Qué ocurre cuando Alexa ayuda a comprar un producto y cómo cambia el coste de ejecutar una carga de IA en la infraestructura de AWS."
 lang: es
 date: 2026-12-03
-date_modified: '2026-12-26'
+date_modified: '2026-12-27'
 hide:
   - navigation
 video: amazon-video.mp4
@@ -171,6 +171,16 @@ El ejemplo de comercio puede probarse con varias categorías. Un producto de pre
 Para la carga de AWS, el cálculo de recuperación puede ampliarse con un coste inicial de salida o con compromisos que siguen vigentes tras migrar. Si la plataforma anterior no puede cancelarse durante tres meses, el ahorro efectivo empieza más tarde. Una hoja mensual de entradas y salidas permite identificar cuándo se recupera el desembolso. El plazo simple presupone que los costes anteriores desaparecen según el calendario previsto.
 
 La incertidumbre puede representarse con un rango de utilización y otro de coste por error. Un escenario prudente supone menos trabajos y más revisiones humanas. Otro mantiene el volumen y reduce los reintentos. Aplicar las mismas reglas a ambos escenarios permite encontrar qué variable domina el saldo. Si el resultado cambia con una pequeña variación, ampliar la muestra puede tener más valor que comprometer capacidad de inmediato.
+
+## Quién autoriza el paso de la cesta al pedido
+
+Alexa for Shopping amplía el papel de Rufus desde responder preguntas de catálogo hasta ejecutar tareas de compra. Amazon dice que el asistente puede comparar opciones, consultar hasta un año de historial de precios, crear una cesta y comprar cuando se alcanza el precio objetivo. En su avance de resultados del tercer trimestre, Amazon informó más de 400 millones de usuarios en doce meses y un aumento interanual de 570 por ciento en interacciones. Esas cifras prueban alcance declarado, no una mejora de conversión ni una frecuencia de uso por comprador ([avance corporativo de Q3 2026](https://www.aboutamazon.com/news/company-news/amazon-q3-2026-earnings-preview)).
+
+La decisión de producto es mantener al asistente conectado a inventario, historial de cliente y flujo de pago de Amazon, y extenderlo al texto. En la experiencia de mensajes, Alexa busca productos, propone alternativas, agrega artículos y puede completar una compra tras la aprobación del cliente. También recuerda preferencias como opciones veganas. Esa continuidad reduce pasos entre intención y cesta, pero crea un riesgo de atribución. Una subida de pedidos puede venir de recordatorios, descuentos, disponibilidad o del agente. Amazon dice que la experiencia puede continuar entre mensajes, app, sitio y dispositivos, lo que vuelve importante registrar qué canal inició cada tarea ([compra conversacional por texto](https://www.aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop)). En Echo Show, el comprador puede volver a la ficha visual, reseñas y fotos y completar el pedido por voz o pantalla, una alternativa que conserva revisión explícita del producto ([compra visual en Echo Show](https://www.aboutamazon.com/news/devices/echo-show-alexa-plus-shopping)).
+
+En la [prueba inicial de Rufus de febrero de 2024](https://www.aboutamazon.com/news/retail/amazon-rufus), el comprador podía pedir consejo sobre qué mirar al elegir un producto. Desde entonces ha cambiado quién controla el siguiente paso. La [arquitectura descrita por Amazon](https://www.aboutamazon.com/news/retail/amazon-rufus-ai-assistant-personalized-shopping-features) combina Bedrock y modelos propios y de terceros con información del catálogo, reseñas y preguntas. Una recomendación acertada puede acabar en un pedido erróneo si la variante de producto cambia al pasar a la cesta. En la [integración con Instinct](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) el cliente descubre artículos fuera de la tienda y vuelve a Amazon para pagar. Ese traspaso permite comprobar en qué punto se perdió una talla o se sustituyó un vendedor.
+
+El contrafactual comercial es búsqueda y recomendaciones actuales sin compra autónoma. La compañía también ofrece una guía de uso que describe alertas de precio y tareas recurrentes, capacidades que pueden modificar la tasa de recompra incluso sin respuestas superiores ([guía de uso del asistente](https://www.aboutamazon.com/news/retail/how-to-use-amazon-shopping-ai-assistant)). Una evaluación útil compararía cohortes equivalentes con el asistente activado y desactivado, midiendo conversión incremental, devoluciones, cancelaciones, cesta media, margen, compras no intencionales y coste de inferencia. Las cifras de uso disponibles no revelan esos resultados netos. Si crecen las órdenes pero caen margen o satisfacción, automatizar el checkout no sería una mejora económica para Amazon ni una mejor decisión para el cliente.
 
 ## Gobierno y límites de la tesis
 
