@@ -33,6 +33,8 @@ video_takeaways:
 
 # The Coca-Cola Company · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/laboratorio.html", anim_shell="on") }}
+
 ## Un pedido para una tienda
 
 Un comerciante recibe una propuesta para completar su nevera. En otra mesa, un equipo de investigación revisa qué evidencia tiene para decidir entre dos ideas de producto. Las escenas son hipotéticas. En la primera, el valor depende de lo que acaba vendiéndose en la tienda. En la segunda, depende de si la información ayuda a tomar una mejor decisión.
@@ -169,6 +171,8 @@ Los seiscientos de dólares restantes en el escenario representan capacidad valo
 En el trimestre cerrado el 2 de octubre de 2026, la empresa registró 13.380 millones de dólares de ingresos operativos netos y un margen operativo del 33,4 %. Los resultados incluyen efectos de volumen, precio, mezcla y otros factores. El comunicado no atribuye una parte del margen a Suggested Order ni al análisis de consumidores.
 
 En 2024 Coca-Cola y Microsoft anunciaron una alianza de cinco años con un compromiso de 1.100 millones de dólares para nube y capacidades de IA generativa. Ese compromiso cubre una plataforma amplia. El coste incremental de un caso concreto requiere identificar servicios, integración y soporte propios del proyecto. [Resultados 3T 2026](https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-067403/a2026q3earningsreleaseex-9.htm) · [Acuerdo Microsoft](https://www.coca-colacompany.com/media-center/the-coca-cola-company-and-microsoft-announce-five-year-strategic-partnership-to-accelerate-cloud-and-generative-ai-initiatives)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/coca-cola/capital-publicado.html", anim_shell="on") }}
 
 El compromiso tecnológico anunciado en 2024 se extiende durante cinco años. La cifra incluye nube y capacidades de IA generativa. No identifica pagos anuales ni el coste de Suggested Order. Dividir el compromiso entre años produciría una media aritmética que puede diferir del calendario de desembolsos. Para una decisión sobre un caso, el equipo necesita sus costes incrementales y las dependencias comunes.
 

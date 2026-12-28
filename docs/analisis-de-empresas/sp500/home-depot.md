@@ -33,6 +33,8 @@ video_takeaways:
 
 # The Home Depot · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/home-depot/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una estantería y una visita
@@ -169,6 +171,8 @@ Un puente financiero puede identificar margen de compras recuperadas, restar cos
 Supongamos 1.000 tareas mensuales de reposición y tres minutos netos recuperados por tarea a 30 USD por hora. La capacidad vale 1.500 USD. Con 1.200 USD de coste incremental, el saldo es 300 USD. A dos minutos, vale 1.000 USD y el saldo −200 USD. El equilibrio es 2,4 minutos por tarea.
 
 Para asistencia, supongamos 5.000 sesiones locales al mes, un minuto neto recuperado y 24 USD por hora de personal. La capacidad vale 2.000 USD. Con 1.500 USD de coste incremental, el saldo es 500 USD. A medio minuto, vale 1.000 USD y el saldo −500 USD. El equilibrio es 0,75 minutos por sesión.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/home-depot/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/home-depot/coste.html", anim_shell="on") }}
 

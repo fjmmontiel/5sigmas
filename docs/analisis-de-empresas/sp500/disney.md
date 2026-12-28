@@ -33,6 +33,8 @@ video_takeaways:
 
 # The Walt Disney Company · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/disney/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una propuesta y una búsqueda
@@ -151,6 +153,8 @@ La muestra de evaluación puede incluir preguntas frecuentes, ambiguas y sin res
 ## De los casos a las cuentas
 
 Disney declaró 102.344 millones de USD de ingresos consolidados en FY2026, cerrado el 3 de octubre. El último trimestre aportó 25.947 millones. El ejercicio anterior registró 94.425 millones. Son cifras del conjunto del grupo. No se publica una conciliación financiera para planificación o búsqueda. [Disney · FY2026](https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-earnings.pdf#page=22)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/disney/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/sp500/disney/escala.html", anim_shell="on") }}
 

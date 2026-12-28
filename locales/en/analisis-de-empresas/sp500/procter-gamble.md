@@ -16,6 +16,8 @@ video_takeaways:
 
 # Procter & Gamble · How it uses AI
 
+{{ include_html("snippets/analisis-de-empresas/sp500/procter-gamble/laboratorio.html", anim_shell="on") }}
+
 **Research cutoff:** December 21, 2026.
 
 ## A line and a campaign
@@ -154,6 +156,8 @@ To explain financial impact, track external spend per campaign and internal hour
 ## Two economic tests
 
 Assume 20 model updates monthly. Each releases 5 net hours at &#36;60 per hour. Capacity is worth &#36;6,000. With &#36;4,800 incremental cost, the balance is &#36;1,200. At 3 hours per update, value is &#36;3,600 and the balance −&#36;1,200. Break-even is 4 hours.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/procter-gamble/capital-publicado.html", anim_shell="on") }}
 
 For brand work, assume 100 approved prototypes monthly. At 90 net minutes recovered and &#36;40 per hour, capacity is worth &#36;6,000. With &#36;5,000 incremental cost the balance is &#36;1,000. At 60 minutes, value is &#36;4,000 and the balance −&#36;1,000. Break-even is 75 minutes.
 

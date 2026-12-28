@@ -33,6 +33,8 @@ video_takeaways:
 
 # JPMorgan Chase · Del asistente interno al proceso bancario
 
+{{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación:** 21 de diciembre de 2026.
 
 ## Una revisión de operaciones
@@ -73,6 +75,8 @@ En 2024 LLM Suite se ofreció a más de 200.000 empleados en un entorno controla
 La carta de 2025 de Operaciones anuncia Employee Assistant como recurso personalizado para pedir ayuda y realizar acciones. El paso desde redactar un texto hasta ejecutar una acción cambia los requisitos de autorización. Una respuesta informativa puede comprobarse antes de actuar. Una modificación de un registro necesita identidad, permiso y evidencia de aprobación adecuados. La publicación no detalla los controles de cada acción del asistente. [JPMorgan Chase · Operations 2025](https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letter-jennifer-piepszak)
 
 El presupuesto tecnológico anunciado para 2026 fue de unos 19.800 millones de USD. Comprende infraestructura y actividades tecnológicas más amplias que la IA. La dirección lo situó aproximadamente un 10 % por encima del año anterior en su actualización. No publica aquí una asignación a LLM Suite, Employee Assistant o revisión de transacciones. El presupuesto aporta contexto de escala y no permite calcular un coste unitario de los casos. [JPMorgan Chase · Company update](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2026-company-updates/company-update-firm-overview-transcript.pdf#page=5)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/jpmorgan/capital-publicado.html", anim_shell="on") }}
 
 La arquitectura común reduce potencialmente duplicación cuando un equipo añade un nuevo caso. El coste fijo de una integración puede repartirse entre varios procesos. Esa reutilización exige interfaces estables y un responsable de mantenerlas. Si cada equipo necesita adaptar fuentes y permisos muy distintos, la parte local puede dominar el coste. Una evaluación de plataforma debe separar las capacidades compartidas del trabajo específico de incorporación.
 

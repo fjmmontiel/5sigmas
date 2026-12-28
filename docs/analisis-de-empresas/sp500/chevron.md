@@ -33,6 +33,8 @@ video_takeaways:
 
 # Chevron · Cómo aplica la IA
 
+{{ include_html("snippets/analisis-de-empresas/sp500/chevron/laboratorio.html", anim_shell="on") }}
+
 ## Dos expedientes sobre una mesa
 
 Una directora revisa dos expedientes antes de una reunión de capital. El primero contiene previsiones para varios diseños de un activo. El segundo reúne documentos históricos de una zona donde el equipo estudia una oportunidad. La escena es hipotética. Ambos expedientes pueden llegar antes gracias a herramientas digitales, aunque la decisión depende de qué información contienen y de la confianza que merecen sus estimaciones.
@@ -155,6 +157,8 @@ La revisión adicional puede surgir porque el equipo encuentra diferencias entre
 ## Las cuentas de Chevron
 
 En el tercer trimestre de 2026 Chevron declaró 9.924 millones de dólares de beneficio y 10.361 millones de beneficio ajustado. El comunicado explica partidas que afectan a la conciliación. El gasto de capital se presentó redondeado a 4.000 millones. Son cifras del grupo y no ofrecen un desglose del coste ni de los beneficios de APOLO y ApEX.
+
+{{ include_html("snippets/analisis-de-empresas/sp500/chevron/capital-publicado.html", anim_shell="on") }}
 
 Los precios de realización, los márgenes de refino y otros factores influyen en el resultado trimestral. Una mejora del beneficio agregado puede coincidir con una herramienta cuyo rendimiento no haya cambiado. Para atribuir valor habría que conectar una decisión concreta con su alternativa y con el coste incremental. La conciliación contable y la evaluación de un proyecto responden a preguntas diferentes. [Resultados 3T 2026](https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm)
 

@@ -33,6 +33,8 @@ video_takeaways:
 
 # Wells Fargo · Una consulta de cuenta empieza en la aplicación
 
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/laboratorio.html", anim_shell="on") }}
+
 ## Una consulta de cuenta empieza en la aplicación
 
 Una persona quiere saber si una transferencia sigue pendiente. Abre la aplicación y pregunta por su actividad. Si Fargo encuentra la información disponible, puede ayudarle a consultar el estado. Si la cuestión exige intervención adicional, debe existir una vía de atención. Esta escena hipotética permite distinguir una respuesta mostrada de una consulta resuelta. La segunda requiere saber si la persona entendió el resultado y si volvió a contactar.
@@ -187,6 +189,8 @@ La escala no aparece de golpe. En agosto de 2025 Wells Fargo anunció con Google
 En julio de 2026 la entidad presentó AI Teammate dentro de Advisor Gateway. La herramienta conversacional permite buscar información y completar trabajo cotidiano de asesores y personal de apoyo. Es un caso distinto de atención al consumidor. Sí ofrece una pista operativa: el asistente vive dentro del espacio que ya reúne datos, herramientas y flujos de trabajo. El comunicado dice que futuras versiones podrían preparar conversaciones con clientes, pero eso no demuestra que ya recomiende inversiones ni que sus sugerencias se hayan validado. [AI Teammate dentro de Advisor Gateway](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-introduces-AI-Teammate-bringing--AI-powered-support-to-the-advisor-experience/default.aspx)
 
 La nueva plataforma Advisor Gateway fue lanzada en mayo de 2026 con acceso de un clic a más de 200 herramientas y aplicaciones. Wells Fargo comunicó una inversión de mil millones de dólares en tecnología para Wealth and Investment Management durante varios años. Esa base explica por qué integrar un asistente en un escritorio común puede reducir búsquedas entre sistemas. Para atribuirle el ahorro, el equipo tendría que registrar tiempo por tarea, fuente consultada y correcciones, manteniendo iguales los permisos y la complejidad de los casos. [más de 200 aplicaciones en Advisor Gateway](https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-launches-Advisor-Gateway-for-financial-advisors/default.aspx)
+
+{{ include_html("snippets/analisis-de-empresas/sp500/wells-fargo/capital-publicado.html", anim_shell="on") }}
 
 En enero de 2026, Wells Fargo nombró a Faraz Shafiq responsable de productos y soluciones de IA. La entidad dijo que su trabajo incluiría escalar plataformas empresariales y colaborar con distintas líneas de negocio. La contratación refleja una decisión de organización, no evidencia de mejora del servicio. El siguiente indicador debería ser cuánto tarda cada equipo en convertir un caso aprobado en un flujo usado, cuántas correcciones exige y qué incidente obliga a detenerlo. [liderazgo empresarial de inteligencia artificial](https://newsroom.wf.com/news-releases/news-details/2025/Wells-Fargo-Names-Saul-Van-Beurden-to-Lead-Artificial-Intelligence-Kleber-Santos-to-Expand-Responsibilities-and-Serve-as-Co-CEO-of-Consumer-Banking-and-Lending-with-Van-Beurden/)
 
