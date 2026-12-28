@@ -15,9 +15,9 @@ hide:
   <h1>Build intuition without leaving the page.</h1>
   <p>Start with a short explanation, manipulate the mechanism, then open the chapter when you need the evidence and full technical context. Every piece makes the next step explicit.</p>
   <nav class="s5-visual-hub__jump" aria-label="Contents of this page">
-    <a href="#videos">Playable videos</a>
+    <a href="#videos">Videos</a>
     <a href="#routes">Guided paths</a>
-    <a href="#animations">Interactive visuals</a>
+    <a href="#animations">Animations</a>
   </nav>
 </section>
 

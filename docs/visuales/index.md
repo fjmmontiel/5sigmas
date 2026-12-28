@@ -15,7 +15,7 @@ hide:
   <h1>Aprende sin salir de la página.</h1>
   <p>Empieza por una explicación breve, manipula el mecanismo y abre el capítulo cuando necesites evidencia y profundidad. Cada pieza indica con claridad cuál es el siguiente paso.</p>
   <nav class="s5-visual-hub__jump" aria-label="Contenido de esta página">
-    <a href="#videos">Vídeos reproducibles</a>
+    <a href="#videos">Vídeos</a>
     <a href="#rutas">Rutas guiadas</a>
     <a href="#animaciones">Animaciones</a>
   </nav>

@@ -388,6 +388,7 @@
     const copy = COPY[locale()];
     const choice = consent();
     ui.panel.lang = locale();
+    ui.panel.dataset.initial = String(choice === 'unknown');
     for (const key of ['title', 'description', 'fullDescription', 'retention', 'allow', 'deny']) ui[key].textContent = copy[key];
     ui.summary.textContent = copy.details;
     const available = Boolean(endpoint());
@@ -554,6 +555,18 @@
         content:"";display:block;width:22px;height:22px;margin:auto;background:currentColor;
         mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='black' stroke-width='2' fill='none'%3E%3Cpath d='M12 2 3.5 5.5V11c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5.5Z'/%3E%3Cpath d='m8 11 3 3 5-6'/%3E%3C/svg%3E") center/contain no-repeat;
       }
+      #s5-measurement-privacy[data-initial="true"]{
+        position:relative;inset:auto;z-index:auto;box-sizing:border-box;width:min(100% - 2rem,var(--s5-width,58rem));
+        max-width:none;margin:.6rem auto 0;padding:.65rem .8rem;font-size:.7rem;
+        border-color:var(--s5-line,#777);box-shadow:none;background:var(--md-code-bg-color)
+      }
+      #s5-measurement-privacy[data-initial="true"] h2{font-size:.8rem;margin:0}
+      #s5-measurement-privacy[data-initial="true"] p{margin:.25rem 0;line-height:1.35}
+      #s5-measurement-privacy[data-initial="true"] .s5-measurement-choices{margin-top:.4rem}
+      @media(min-width:960px){
+        #s5-measurement-privacy[data-initial="true"]:not([hidden]){display:grid;grid-template-columns:1fr 18rem;column-gap:1rem}
+        #s5-measurement-privacy[data-initial="true"] .s5-measurement-choices{grid-area:1/2/5/3;align-self:center;margin:0}
+      }
       @media(forced-colors:active){.md-header__inner #s5-measurement-preferences::before{forced-color-adjust:none;background:ButtonText}}
       @media (max-width:600px){
         #s5-measurement-privacy{inset:auto .6rem .6rem;padding:.7rem;font-size:.7rem}
@@ -564,6 +577,8 @@
     `;
     const panel = create('section', document.body);
     panel.id = 's5-measurement-privacy';
+    // Reserve space on first visit. Preferences reopened later stay by the viewport.
+    document.querySelector('.md-header')?.after(panel);
     panel.setAttribute('role', 'region');
     panel.setAttribute('aria-labelledby', 's5-measurement-privacy-title');
     const title = create('h2', panel);

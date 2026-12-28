@@ -47,22 +47,16 @@
 
   .s5-visual-hub__intro > h1 {
     margin-bottom: .45rem !important;
-    font-size: 2.18rem !important;
-    line-height: .91 !important;
   }
 
   .s5-visual-hub__intro > p {
-    font-size: .7rem !important;
+    font-size: .8rem !important;
     line-height: 1.4 !important;
   }
 
   .s5-visual-hub__jump {
     margin-top: .52rem;
-  }
-
-  .s5-visual-hub__jump a {
-    min-height: 36px;
-    font-size: .47rem;
+    grid-template-columns: 1fr 1fr minmax(max-content, 1fr);
   }
 
   .s5-watch {
@@ -79,7 +73,7 @@
   }
 
   .s5-watch > .s5-section-head--with-copy > p {
-    font-size: .57rem;
+    font-size: .7rem;
     line-height: 1.35;
   }
 
@@ -116,7 +110,7 @@
   }
 
   .s5-resume span {
-    font-size: .44rem;
+    font-size: .6rem;
   }
 
   .s5-resume strong {
@@ -128,7 +122,7 @@
   }
 
   .s5-resume small {
-    font-size: .48rem;
+    font-size: .6rem;
   }
 
   .s5-resume__actions {
@@ -136,9 +130,7 @@
   }
 
   .s5-resume__actions button {
-    min-height: 34px;
     padding: .32rem .46rem;
-    font-size: .48rem;
   }
 
   .s5-resume__actions [data-s5-resume-chapter] {

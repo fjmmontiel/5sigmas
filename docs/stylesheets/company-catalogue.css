@@ -29,8 +29,8 @@
 .company-catalogue .company-intro h1 {
   margin: 0;
   max-width: 13ch;
-  font-size: clamp(2.35rem, 5.35vw, 3.8rem);
-  line-height: .98;
+  font-size: var(--s5-page-title);
+  line-height: 1.06;
   letter-spacing: -.065em;
 }
 
@@ -320,8 +320,8 @@
 .company-catalogue .impact-title { margin: 1.15rem 0 .85rem; }
 .company-catalogue .impact-title h1 {
   margin: 0;
-  font-size: clamp(1.6rem, 3.5vw, 2.45rem);
-  line-height: 1.1;
+  font-size: var(--s5-page-title);
+  line-height: 1.06;
   letter-spacing: -.055em;
 }
 .impact-title a, .impact-heading a, .impact-links a {

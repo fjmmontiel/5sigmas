@@ -69,7 +69,27 @@
       }
     }
     if (mainLinks.size !== primary.length) return;
-    nav.append(...primary.map(route => mainLinks.get(route)), more);
+    const ordered = primary.map(route => mainLinks.get(route));
+    nav.append(...ordered, more);
+
+    // Reuse Material's real items, including their nested chapter toggles.
+    const drawer = document.querySelector('.md-nav--primary > .md-nav__list');
+    if (drawer) {
+      const items = new Map([...drawer.querySelectorAll(':scope > li > a, :scope > li > .md-nav__container > a')]
+        .map(anchor => [anchor.href, anchor]));
+      const primaryItems = document.createDocumentFragment();
+      for (const link of ordered) {
+        const anchor = items.get(link.href);
+        if (!anchor) continue;
+        const item = anchor.closest('li');
+        const label = anchor.querySelector('.md-ellipsis');
+        if (label) label.textContent = link.textContent;
+        const heading = item.querySelector(':scope > nav > .md-nav__title');
+        if (heading?.lastChild?.nodeType === Node.TEXT_NODE) heading.lastChild.textContent = link.textContent;
+        primaryItems.append(item);
+      }
+      drawer.firstElementChild?.after(primaryItems);
+    }
     more.addEventListener('keydown', event => {
       if (event.key === 'Escape' && more.open) {
         more.open = false;

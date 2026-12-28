@@ -9,14 +9,41 @@
 @media (min-width: 961px) {
   .s5-home-cover {
     grid-template-columns: minmax(0, .93fr) minmax(470px, 1.07fr) !important;
-    gap: clamp(2.25rem, 4vw, 3.75rem) !important;
+    gap: 1rem clamp(2.25rem, 4vw, 3.75rem) !important;
     align-items: center !important;
     padding-top: 1.35rem !important;
     padding-bottom: 2.15rem !important;
   }
 
+  .s5-home-cover .s5-start-card {
+    grid-area: 1 / 2 / 3 / 3;
+  }
+
+  .s5-home-cover__guide {
+    align-self: start;
+  }
+
   .s5-home-cover__intro {
+    align-self: end;
     padding-top: 0 !important;
+  }
+}
+
+@media (max-width: 960px) {
+  .s5-home-cover {
+    gap: .85rem;
+    padding-top: 1rem;
+    justify-items: start;
+  }
+
+  .s5-home-cover__intro h1 {
+    max-width: 100%;
+    text-wrap: balance;
+  }
+
+  .s5-home-cover__guide {
+    width: 100%;
+    min-width: 0;
   }
 }
 
