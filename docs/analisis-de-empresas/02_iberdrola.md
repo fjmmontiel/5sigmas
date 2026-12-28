@@ -10,19 +10,46 @@ video_date: 2026-12-04
 video_poster: 02_iberdrola-video.jpg
 video_title: Cómo usa Iberdrola la IA en la red eléctrica
 video_summary: Cómo usa Iberdrola la IA en inspecciones de red, mantenimiento y previsión renovable, y qué resultados se pueden atribuir a esos usos.
-video_duration: PT54S
+video_duration: PT131.966667S
 video_captions: 02_iberdrola-video-visual-text.vtt
 video_transcript: 02_iberdrola-video-transcript.html
 video_chapters:
-- name: La red empezó a verse a distancia
+- name: "La línea bajo el dron"
   start: 0
-  end: 18
-- name: Prever la producción renovable
-  start: 18
-  end: 36
-- name: Cuánto tarda una inspección
-  start: 36
-  end: 54
+  end: 10.666667
+- name: "La red que se hizo visible"
+  start: 10.666667
+  end: 21.7
+- name: "Dos historias que se cruzan"
+  start: 21.7
+  end: 32.733333
+- name: "Brasil responde antes"
+  start: 32.733333
+  end: 43.766667
+- name: "Ocho horas hasta la evaluación"
+  start: 43.766667
+  end: 54.8
+- name: "El coste de volver"
+  start: 54.8
+  end: 65.833333
+- name: "Un caso puede usar varios agentes"
+  start: 65.833333
+  end: 76.866667
+- name: "El destino de la inversión"
+  start: 76.866667
+  end: 87.9
+- name: "La partida de investigación"
+  start: 87.9
+  end: 98.9
+- name: "La base y el flujo de inversión"
+  start: 98.9
+  end: 109.933333
+- name: "Una cuadrilla para dos avisos"
+  start: 109.933333
+  end: 120.966667
+- name: "La prueba termina en la línea"
+  start: 120.966667
+  end: 131.966667
 video_takeaways:
   - "Al cierre de STAR en 2018, Iberdrola comunicó 10,7 millones de contadores digitales en España."
   - "MeteoFlow adapta la previsión a cada parque renovable."

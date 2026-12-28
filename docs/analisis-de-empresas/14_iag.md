@@ -10,22 +10,46 @@ video: 14_iag-video.mp4
 video_poster: 14_iag-video.jpg
 video_title: "IAG: quién decide dónde aparca el avión cuando peligra una conexión"
 video_summary: "Cómo British Airways usa itinerarios de conexión para asignar puestos y qué habría que medir para comprobar el resultado."
-video_duration: PT1M12S
+video_duration: PT132.333333S
 video_captions: 14_iag-video-visual-text.vtt
 video_transcript: 14_iag-video-transcript.html
 video_chapters:
-- name: "IAG · Una conexión en juego"
+- name: "Nueve minutos deciden el enlace"
   start: 0
-  end: 18
-- name: "¿Quién llega a tiempo?"
-  start: 18
-  end: 36
-- name: "¿Quién decide en la T5?"
-  start: 36
-  end: 54
-- name: "¿Qué mide el ahorro?"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "La espera cambia de avión"
+  start: 11.033333
+  end: 22.066667
+- name: "Cien vuelos con conexiones"
+  start: 22.066667
+  end: 33.1
+- name: "El dato de British Airways"
+  start: 33.1
+  end: 44.133333
+- name: "Dos relojes que pueden solaparse"
+  start: 44.133333
+  end: 55.166667
+- name: "La inversión en resiliencia"
+  start: 55.166667
+  end: 66.2
+- name: "El tamaño de la red"
+  start: 66.2
+  end: 77.2
+- name: "Tres medidas de puntualidad"
+  start: 77.2
+  end: 88.233333
+- name: "La prueba entre vuelos comparables"
+  start: 88.233333
+  end: 99.233333
+- name: "Un último control en el camino"
+  start: 99.233333
+  end: 110.266667
+- name: "Diez conexiones para cubrir costes"
+  start: 110.266667
+  end: 121.3
+- name: "El pasajero y el siguiente avión"
+  start: 121.3
+  end: 132.333333
 ---
 
 # IAG: quién decide dónde aparca el avión cuando peligra una conexión

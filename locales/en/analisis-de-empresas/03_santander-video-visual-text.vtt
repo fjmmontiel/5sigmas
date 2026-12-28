@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Speech Analytics analyzes calls and fills in CRM fields.
+00:00:00.000 --> 00:00:10.833
+An unfamiliar charge
+In Brazil the bank uses AI in card disputes. Following a charge through to closure also captures reopened cases.
 
-00:00:06.250 --> 00:00:12.050
-In 2025, Santander reported ten million calls analyzed per year in Spain.
+00:00:10.833 --> 00:00:21.867
+Three measures with different bases
+Santander describes faster processing. The original duration, the unit of automation and the definition of error remain unspecified.
 
-00:00:12.050 --> 00:00:18.000
-It gave no figures for logging errors or first-contact resolution.
+00:00:21.867 --> 00:00:32.900
+One thousand claims per group
+With eight errors in the assisted group, the gap to the standard process ranges from twelve to zero depending on the baseline.
 
-00:00:18.650 --> 00:00:24.250
-Santander uses AI in card-fraud claims in Brazil.
+00:00:32.900 --> 00:00:43.400
+Gravity tests two routes
+The migration allows parallel testing. As of September 2026, the bank listed Spain, Mexico and Chile for its Retail back end.
 
-00:00:24.250 --> 00:00:30.050
-In June 2026 it described processing as around 95% faster.
+00:00:43.400 --> 00:00:54.433
+From call to record
+In Spain the bank credits Speech Analytics with over 100,000 hours freed per year. It fills in records using call data.
 
-00:00:30.050 --> 00:00:36.000
-The source gives no baseline time or actions reserved for staff.
+00:00:54.433 --> 00:01:05.267
+An alert at Openbank
+The group cites about 100,000 annual anti-money-laundering alerts and shorter investigations in some cases. The time distribution is missing.
 
-00:00:36.650 --> 00:00:42.250
-Santander reported €46.807 billion in ordinary revenue in 9M26.
+00:01:05.267 --> 00:01:16.300
+Income changes the ratio
+Ordinary income is the denominator of the efficiency ratio. Net interest income and net fees rose over the nine months.
 
-00:00:42.250 --> 00:00:48.050
-In customer service, compare logging corrections and first-contact resolution.
+00:01:16.300 --> 00:01:27.333
+The bank’s attribution to AI
+The ratio fell 2.7 points. Management attributes 0.2 points of that decline to AI. The published components are rounded.
 
-00:00:48.050 --> 00:00:54.000
-For claims, compare time and errors per equivalent case.
+00:01:27.333 --> 00:01:37.833
+The transformation budget
+The 2025 digital allocation covers different initiatives. Dividing AI value from another period by this figure would mix scopes.
+
+00:01:37.833 --> 00:01:48.867
+The 2028 target
+Nine-month value includes income, savings and lower provisions. The target is an annual run rate against a 2025 baseline.
+
+00:01:48.867 --> 00:01:59.900
+Cost per correctly resolved case
+With 9,800 correct cases and €73,500 of operating costs, another €24,500 in integration and oversight matches the usual €10 per case.
+
+00:01:59.900 --> 00:02:10.567
+Getting closure right first time
+Compare similar cases from the charge to a valid decision. Each reopening adds time and another review.

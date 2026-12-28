@@ -10,22 +10,46 @@ video: 16_cellnex-video.mp4
 video_poster: 16_cellnex-video.jpg
 video_title: "Cellnex. Cuándo cabe otra antena en la misma torre"
 video_summary: "Cómo los gemelos digitales preparan una decisión de ingeniería y qué habría que medir para atribuir un ahorro a la IA."
-video_duration: PT1M12S
+video_duration: PT130.633333S
 video_captions: 16_cellnex-video-visual-text.vtt
 video_transcript: 16_cellnex-video-transcript.html
 video_chapters:
-- name: "Cellnex · Una antena más"
+- name: "¿Cabe otra antena?"
   start: 0
-  end: 18
-- name: "La cobertura en España"
-  start: 18
-  end: 36
-- name: "Antes de aprobar"
-  start: 36
-  end: 54
-- name: "El coste de comprobar"
-  start: 54
-  end: 72
+  end: 9.833333
+- name: "El cambio de perímetro"
+  start: 9.833333
+  end: 20.866667
+- name: "La inversión para extender el gemelo"
+  start: 20.866667
+  end: 31.9
+- name: "Antes de enviar a un técnico"
+  start: 31.9
+  end: 42.933333
+- name: "Mil modelos y una fecha límite"
+  start: 42.933333
+  end: 53.966667
+- name: "El trabajo en cien solicitudes"
+  start: 53.966667
+  end: 65
+- name: "El límite del ahorro"
+  start: 65
+  end: 76.033333
+- name: "El movimiento de la cartera"
+  start: 76.033333
+  end: 87.066667
+- name: "El peso de las torres"
+  start: 87.066667
+  end: 98.1
+- name: "El flujo de caja libre"
+  start: 98.1
+  end: 109.133333
+- name: "El préstamo para la red móvil"
+  start: 109.133333
+  end: 120.133333
+- name: "La antena en servicio"
+  start: 120.133333
+  end: 130.633333
 video_takeaways:
   - "El gemelo permite ensayar dónde colocar otra antena."
   - "Una discrepancia con la imagen puede obligar a visitar la torre."

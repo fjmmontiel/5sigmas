@@ -10,22 +10,46 @@ video: 07_arcelormittal-video.mp4
 video_poster: 07_arcelormittal-video.jpg
 video_title: 'ArcelorMittal: medir el acero a tiempo para decidir en planta'
 video_summary: La trazabilidad y la geometría de palanquillas en Gijón y los límites económicos de extender la optimización industrial.
-video_duration: PT1M12S
+video_duration: PT131.133333S
 video_captions: 07_arcelormittal-video-visual-text.vtt
 video_transcript: 07_arcelormittal-video-transcript.html
 video_chapters:
-- name: "ArcelorMittal · La forma"
+- name: "La huella de una palanquilla"
   start: 0
-  end: 18
-- name: "¿Qué pieza es?"
-  start: 18
-  end: 36
-- name: "Dos errores distintos"
-  start: 36
-  end: 54
-- name: "Qué habría que comparar"
-  start: 54
-  end: 72
+  end: 10.5
+- name: "La medición que recibe el operario"
+  start: 10.5
+  end: 21.533333
+- name: "La prueba de 144 piezas"
+  start: 21.533333
+  end: 32.2
+- name: "Un error consume cinco sextos del ahorro"
+  start: 32.2
+  end: 43.2
+- name: "Antes de los rodillos"
+  start: 43.2
+  end: 54.233333
+- name: "La inversión en el horno eléctrico"
+  start: 54.233333
+  end: 65.266667
+- name: "Siete días hasta la expedición"
+  start: 65.266667
+  end: 76.266667
+- name: "Las primeras entregas"
+  start: 76.266667
+  end: 87.266667
+- name: "Las entregas de productos largos"
+  start: 87.266667
+  end: 98.266667
+- name: "El EBITDA en Europa"
+  start: 98.266667
+  end: 109.3
+- name: "Otra aplicación en las acerías"
+  start: 109.3
+  end: 120.3
+- name: "¿Qué cambió en el turno?"
+  start: 120.3
+  end: 131.133333
 ---
 
 # ArcelorMittal: medir el acero a tiempo para decidir en planta

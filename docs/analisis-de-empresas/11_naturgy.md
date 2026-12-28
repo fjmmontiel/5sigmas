@@ -10,22 +10,46 @@ video: 11_naturgy-video.mp4
 video_poster: 11_naturgy-video.jpg
 video_title: "Naturgy y la IA que orienta las inspecciones"
 video_summary: "Cómo UFD usa mediciones de red para orientar inspecciones y qué evidencia permite valorar su efecto económico."
-video_duration: PT1M12S
+video_duration: PT132.333333S
 video_captions: 11_naturgy-video-visual-text.vtt
 video_transcript: 11_naturgy-video-transcript.html
 video_chapters:
-- name: "Naturgy · Una visita"
+- name: "La ruta de la cuadrilla"
   start: 0
-  end: 18
-- name: "Qué cuenta UFD"
-  start: 18
-  end: 36
-- name: "Otra tarea en la red"
-  start: 36
-  end: 54
-- name: "El valor de priorizar"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "La red y sus clientes"
+  start: 11.033333
+  end: 22.066667
+- name: "La misma lectura, tres estimaciones"
+  start: 22.066667
+  end: 33.1
+- name: "La incógnita del 95 %"
+  start: 33.1
+  end: 44.133333
+- name: "Todo el plan antifraude"
+  start: 44.133333
+  end: 55.166667
+- name: "El umbral de las 22 confirmaciones"
+  start: 55.166667
+  end: 66.2
+- name: "Imágenes frente a kilómetros"
+  start: 66.2
+  end: 77.233333
+- name: "La inversión de grupo"
+  start: 77.233333
+  end: 88.266667
+- name: "El presupuesto de redes"
+  start: 88.266667
+  end: 99.3
+- name: "La digitalización hasta 2029"
+  start: 99.3
+  end: 110.3
+- name: "Desde Sagunto a las centrales"
+  start: 110.3
+  end: 121.333333
+- name: "Volver a las calles sin alertas"
+  start: 121.333333
+  end: 132.333333
 ---
 
 # Naturgy y la IA que orienta las inspecciones

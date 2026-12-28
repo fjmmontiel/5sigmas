@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Un conductor compara el peaje con el tiempo que ahorra.
+00:00:00.000 --> 00:00:11.033
+Dos rutas sobre el mismo asfalto
+En los carriles TEXpress el precio de referencia ya responde al tráfico. RTPF puede modificarlo durante un intervalo concreto.
 
-00:00:06.250 --> 00:00:12.050
-El precio ya variaba con el tráfico.
+00:00:11.033 --> 00:00:21.533
+El ajuste es temporal
+El algoritmo de referencia sigue funcionando. La diferencia relevante es el precio que habría fijado en el mismo intervalo.
 
-00:00:12.050 --> 00:00:18.000
-¿Qué añade el modelo?
+00:00:21.533 --> 00:00:32.567
+Mil conductores elegibles
+La referencia capta trescientos viajes. Con el ajuste, la respuesta puede caer a 260 o subir a 340. Hay que comprobar la velocidad del carril.
 
-00:00:18.650 --> 00:00:24.250
-RTPF busca cambios en la elección del carril de pago.
+00:00:32.567 --> 00:00:43.600
+Menos viajes y más ingreso unitario
+En NTE y NTE 35W disminuyen las transacciones mientras crece el ingreso por transacción. LBJ crece en ambas medidas.
 
-00:00:24.250 --> 00:00:30.050
-Cintra describe ajustes al alza o a la baja.
+00:00:43.600 --> 00:00:54.633
+La escala de LBJ
+Los ingresos del activo pasan de 181 a 211 millones de dólares. Las cifras cubren toda la concesión y muchos factores de tráfico y precio.
 
-00:00:30.050 --> 00:00:36.000
-Después recupera el control el algoritmo habitual.
+00:00:54.633 --> 00:01:05.667
+Lo que publica la ficha de RTPF
+Ferrovial sitúa la inversión en 1,5 millones de dólares y la recuperación entre dos y cuatro años. Faltan los flujos para reproducirla.
 
-00:00:36.650 --> 00:00:42.250
-LBJ registró 36,1 millones de transacciones en nueve meses.
+00:01:05.667 --> 00:01:16.667
+El flujo anual necesario
+Dividir el desembolso entre el plazo da una referencia anual. Suponemos flujos constantes y omitimos descuento e impuestos.
 
-00:00:42.250 --> 00:00:48.050
-El ingreso medio alcanzó 5,8 dólares por transacción.
+00:01:16.667 --> 00:01:27.700
+El efecto de unos centavos
+Con un millón de viajes expuestos y 150.000 dólares de coste anual, el saldo cambia según el ingreso añadido por viaje.
 
-00:00:48.050 --> 00:00:54.000
-También cambiaron el tráfico pesado y su clasificación.
+00:01:27.700 --> 00:01:38.733
+Cuándo se recupera la inversión
+Con veinte centavos adicionales hacen falta treinta años. Con sesenta, unos 3,3. Ambos cálculos suponen el mismo volumen de viajes.
 
-00:00:54.650 --> 00:01:00.250
-Comparemos periodos de demanda similar.
+00:01:38.733 --> 00:01:49.767
+La parte del tráfico expuesta
+Si solo la mitad de los viajes recibe el ajuste, mantener sesenta centavos por viaje reduce el ingreso adicional a la mitad.
 
-00:01:00.250 --> 00:01:06.050
-Identifiquemos las intervenciones de RTPF.
+00:01:49.767 --> 00:02:00.767
+Una comparación por intervalo
+Para evaluar el sistema registraríamos el tráfico, las restricciones de capacidad y el precio de referencia junto al precio aplicado.
 
-00:01:06.050 --> 00:01:12.000
-Midamos el ingreso adicional y el servicio al conductor.
+00:02:00.767 --> 00:02:11.800
+Regresar a los carriles
+La prueba final es si mejora el ingreso neto de los intervalos afectados mientras se conserva la velocidad exigida en el contrato.

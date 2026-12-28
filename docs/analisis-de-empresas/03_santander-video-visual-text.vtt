@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Speech Analytics analiza llamadas y rellena campos del CRM.
+00:00:00.000 --> 00:00:11.033
+El cargo que nadie reconoce
+En Brasil el banco usa IA en reclamaciones de tarjeta. Seguir un cargo hasta el cierre permite contar también los expedientes reabiertos.
 
-00:00:06.250 --> 00:00:12.050
-En 2025, Santander declaró diez millones de llamadas anuales analizadas en España.
+00:00:11.033 --> 00:00:22.067
+Tres medidas con bases distintas
+Santander describe un proceso más rápido. Faltan la duración inicial, la unidad de automatización y la definición de error.
 
-00:00:12.050 --> 00:00:18.000
-Faltan datos de errores de registro y resolución en el primer contacto.
+00:00:22.067 --> 00:00:33.100
+Mil reclamaciones en cada grupo
+Con ocho errores en el grupo asistido, la diferencia respecto al habitual cambia de doce a cero según el punto de partida.
 
-00:00:18.650 --> 00:00:24.250
-Santander usa IA en reclamaciones por fraude de tarjeta en Brasil.
+00:00:33.100 --> 00:00:43.933
+Gravity prueba dos rutas
+La migración permite probar cargas en paralelo. A septiembre de 2026 el banco citaba España, México y Chile para su plataforma de Retail.
 
-00:00:24.250 --> 00:00:30.050
-En junio de 2026 describió un trámite alrededor de un 95 % más rápido.
+00:00:43.933 --> 00:00:54.967
+De la llamada al registro
+En España el banco atribuye a Speech Analytics más de cien mil horas liberadas al año. El sistema completa campos a partir de llamadas.
 
-00:00:30.050 --> 00:00:36.000
-La fuente no publica el punto de partida ni qué acciones se reservan al personal.
+00:00:54.967 --> 00:01:06.000
+Una alerta en Openbank
+El grupo cita unas cien mil alertas anuales de prevención del blanqueo y algunas investigaciones más cortas. Falta la distribución de tiempos.
 
-00:00:36.650 --> 00:00:42.250
-Santander registró 46.807 millones de euros de ingresos ordinarios en 9M26.
+00:01:06.000 --> 00:01:17.033
+Ingresos que mueven la ratio
+Los ingresos ordinarios son el denominador de la ratio de eficiencia. El margen de intereses y las comisiones netas crecieron en nueve meses.
 
-00:00:42.250 --> 00:00:48.050
-En atención, compara correcciones del registro y resolución en el primer contacto.
+00:01:17.033 --> 00:01:28.067
+Lo que el banco atribuye a la IA
+La ratio cayó 2,7 puntos. La dirección asigna 0,2 puntos de la bajada a IA. Los componentes publicados están redondeados.
 
-00:00:48.050 --> 00:00:54.000
-En reclamaciones, compara tiempo y errores por expediente equivalente.
+00:01:28.067 --> 00:01:39.100
+El presupuesto de transformación
+La asignación digital de 2025 incluye iniciativas de distintos tipos. Dividir el valor de IA de otro periodo entre esa cifra mezclaría perímetros.
+
+00:01:39.100 --> 00:01:50.133
+El objetivo de 2028
+El valor acumulado en nueve meses incluye ingresos, ahorros y menores provisiones. La meta se expresa como ritmo anual frente a 2025.
+
+00:01:50.133 --> 00:02:01.167
+Coste por expediente correcto
+Con 9.800 aciertos y 73.500 euros de coste operativo, otros 24.500 en integración y control igualan los diez euros habituales por caso.
+
+00:02:01.167 --> 00:02:12.000
+Cerrar bien a la primera
+Compararíamos expedientes equivalentes desde el cargo hasta la decisión válida. Cada reapertura añade tiempo y una nueva revisión.

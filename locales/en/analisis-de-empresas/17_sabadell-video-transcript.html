@@ -1,17 +1,49 @@
-<p>Visual text transcript. Video without narration.</p>
-<h3>00:00 — Sabadell · Which payment comes first?</h3>
-<p>A model scores the risk of an international transfer.</p>
-<p>The fraud team receives information about the case.</p>
-<p>The source does not identify who can block the payment.</p>
-<h3>00:18 — The reviewed sample</h3>
-<p>In the last quarter of 2022 the team reviewed 160 transfers.</p>
-<p>The bank says 34% turned out to be fraudulent.</p>
-<p>It does not explain how the sample was selected.</p>
-<h3>00:36 — A second count for the quarter</h3>
-<p>The bank reported detecting 365 fraudulent transfers.</p>
-<p>It credited the model with 55 detections.</p>
-<p>How many were among the 160 reviewed remains unknown.</p>
-<h3>00:54 — What does the model add?</h3>
-<p>We would test the rules and model on the same payments.</p>
-<p>We would separate cases flagged by both systems.</p>
-<p>For the same review hours, how much loss is prevented?</p>
+<p>On-screen text transcript. Video without narration.</p>
+<h3>00:00 — Two transfer counts</h3>
+<p>The bank reports fraud in 34% of 160 transfers reviewed. It credits the model with 55 of 365 frauds. The overlap is unknown.</p>
+<p>160 reviewed · 365 frauds · 34 % · Fraudulent · 55 · model</p>
+<p>Banco Sabadell · Q4 2022</p>
+<h3>00:11 — The rounding trap</h3>
+<p>Across 160 reviews, both 54 and 55 confirmations round to 34%. A whole percentage hides the difference.</p>
+<p>33.75% · 54 / 160 · 34.375% · 55 / 160</p>
+<p>5sigmas · Hypothetical example</p>
+<h3>00:21 — Ten minutes to review</h3>
+<p>Payment A leaves twenty minutes to act before the deadline. The same check finishes five minutes late for B.</p>
+<p>Deadline A · 30 min · Review · 10 min · Deadline B · 5 min</p>
+<p>5sigmas · Hypothetical example</p>
+<h3>00:32 — Separating rules and model</h3>
+<p>Classifying each payment by both signals would reveal overlap and missed fraud. The bank does not publish this matrix.</p>
+<p>Rules · Model · ? · Some payments have no alert</p>
+<p>5sigmas · Audit design</p>
+<h3>00:43 — Additional signals</h3>
+<p>If rules already catch 18 of 20 cases, two are unique to the model. With four overlaps, sixteen would be unique.</p>
+<p>90 % · 18 / 20 · 20 % · 4 / 20</p>
+<p>5sigmas · Hypothetical example</p>
+<h3>00:54 — A shift of a hundred reviews</h3>
+<p>At fixed review capacity, model prioritisation moves confirmations from twelve to fifteen. Missed payments also need measuring.</p>
+<p>Confirmed frauds out of 100 · 12 · Rules · 15 · Model</p>
+<p>5sigmas · Hypothetical example</p>
+<h3>01:05 — The cost of widening the filter</h3>
+<p>A more sensitive review catches more fraud in time. In the most sensitive scenario, seventy legitimate payments are delayed.</p>
+<p>Frauds stopped · Delayed payments · Per 1,000 · Strict · 4 · 3 · Medium · 8 · 22 · Sensitive · 12 · 70</p>
+<p>5sigmas · Hypothetical example</p>
+<h3>01:16 — The TSB sale</h3>
+<p>The sale to Santander UK excluded the Sabadell Digital platform serving TSB. The technology transition had its own timetable.</p>
+<p>100 % · TSB · GBP 2,863m · Price · UK · Santander</p>
+<p>Sabadell · 30/04/2026</p>
+<h3>01:27 — The cost of a migration</h3>
+<p>The 2022 UK fine concerned governance and resilience failings in TSB’s 2018 IT migration. It is separate from the fraud model.</p>
+<p>2018 · Migration · 2022 · Fine · GBP 48.65m · TSB</p>
+<p>FCA · PRA · TSB</p>
+<h3>01:38 — Four months of earnings</h3>
+<p>Profit excluding TSB’s net operating contribution was €1,297 million. Four months of TSB operations added another €79 million.</p>
+<p>Excluding TSB · 1,297 €m · TSB contribution · 79 €m</p>
+<p>Sabadell · 9M 2026</p>
+<h3>01:49 — Net interest income</h3>
+<p>Net interest income fell 0.6% year on year. The bank’s figures cover many activities beyond payment reviews.</p>
+<p>9M 2025 · Baseline · −0.6% · Year on year · €2,694m · 9M 2026</p>
+<p>Sabadell · 9M 2026</p>
+<h3>02:00 — Follow each transfer</h3>
+<p>Link the alert time, block and final loss. This distinguishes a correct alert from a fraud that could still be stopped.</p>
+<p>01 · Alert · 02 · Review · 03 · Block · 04 · Loss</p>
+<p>5sigmas · Proposed evaluation</p>

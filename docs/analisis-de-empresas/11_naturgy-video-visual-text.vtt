@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-UFD combina lecturas de la red y de los contadores.
+00:00:00.000 --> 00:00:11.033
+La ruta de la cuadrilla
+El modelo estima consumo y lo compara con el contador. Una diferencia orienta la visita. El equipo investiga la causa en el terreno.
 
-00:00:06.250 --> 00:00:12.050
-Una diferencia puede justificar una visita.
+00:00:11.033 --> 00:00:22.067
+La red y sus clientes
+Las zonas cubiertas concentran una proporción mayor de clientes. Ambas cifras describen cobertura de sensores, cada una con su propia base.
 
-00:00:12.050 --> 00:00:18.000
-La señal por sí sola no confirma fraude.
+00:00:22.067 --> 00:00:33.100
+La misma lectura, tres estimaciones
+El contador registra cuatro kWh en una hora. Con una estimación de seis, la razón entre ambas magnitudes llega a 1,5.
 
-00:00:18.650 --> 00:00:24.250
-En 2025 UFD comunicó más de 46.800 actuaciones.
+00:00:33.100 --> 00:00:44.133
+La incógnita del 95 %
+El caso comunica un 95 % de exactitud. Faltan la muestra, el periodo y la fórmula para saber cuántas alertas se confirman.
 
-00:00:24.250 --> 00:00:30.050
-Se abrieron cerca de 13.300 expedientes.
+00:00:44.133 --> 00:00:55.167
+Todo el plan antifraude
+La energía recuperada creció un 12 %. Las cifras incluyen todos los canales de selección de UFD. Solo una parte podría proceder del modelo.
 
-00:00:30.050 --> 00:00:36.000
-Las cifras abarcan varias vías de detección.
+00:00:55.167 --> 00:01:06.200
+El umbral de las 22 confirmaciones
+Con 11.000 euros de gasto y 80 visitas, confirmar 22 casos iguala el coste habitual por hallazgo. Quedan por medir las omisiones.
 
-00:00:36.650 --> 00:00:42.250
-En las líneas aéreas se revisan imágenes.
+00:01:06.200 --> 00:01:17.233
+Imágenes frente a kilómetros
+DALI fijó un volumen previsto de imágenes. El dato de Fuvex se refiere al recorrido inspeccionado desde 2022. Son medidas diferentes.
 
-00:00:42.250 --> 00:00:48.050
-El anuncio de 2021 contemplaba 2,5 millones de imágenes.
+00:01:17.233 --> 00:01:28.267
+La inversión de grupo
+En nueve meses el grupo destinó unos 1.300 millones de euros principalmente a redes y renovables. Los resultados abarcan todos los negocios.
 
-00:00:48.050 --> 00:00:54.000
-El volumen previsto no mide los defectos encontrados.
+00:01:28.267 --> 00:01:39.300
+El presupuesto de redes
+El plan de grupo para 2025–2027 reservaba 3.300 millones de euros a redes de distribución. El programa de UFD tiene otro horizonte.
 
-00:00:54.650 --> 00:01:00.250
-Comparemos visitas con el mismo presupuesto.
+00:01:39.300 --> 00:01:50.300
+La digitalización hasta 2029
+El mínimo anunciado por UFD incluye refuerzo y digitalización de la red española. Sumarlo al plan anterior podría duplicar inversiones.
 
-00:01:00.250 --> 00:01:06.050
-Contemos hallazgos confirmados por jornada.
+00:01:50.300 --> 00:02:01.333
+Desde Sagunto a las centrales
+El centro de control opera las 17 centrales de ciclo combinado del grupo en España. Para evaluar la asistencia habría que aislar los arranques asistidos.
 
-00:01:06.050 --> 00:01:12.000
-Incluyamos los costes de revisar avisos.
+00:02:01.333 --> 00:02:12.333
+Volver a las calles sin alertas
+Una muestra independiente de contadores sin alerta revelaría casos omitidos. Medir ambas rutas permite contrastar el coste con la cobertura.

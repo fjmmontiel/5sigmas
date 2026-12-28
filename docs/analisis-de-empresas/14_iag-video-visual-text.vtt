@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Un avión llega a Heathrow con viajeros en tránsito.
+00:00:00.000 --> 00:00:11.033
+Nueve minutos deciden el enlace
+Con el puesto cercano el pasajero llega a las 10:14. Desde el remoto alcanzaría la puerta tres minutos después del cierre.
 
-00:00:06.250 --> 00:00:12.050
-British Airways consulta sus próximos vuelos al asignar el puesto.
+00:00:11.033 --> 00:00:22.067
+La espera cambia de avión
+El primer avión ocupa el puesto de 10:02 a 10:22. El siguiente llega a las 10:08 y espera catorce minutos antes de entrar.
 
-00:00:12.050 --> 00:00:18.000
-Dos puestos libres pueden dejar tiempos de traslado muy distintos.
+00:00:22.067 --> 00:00:33.100
+Cien vuelos con conexiones
+La referencia cambia cinco puestos manualmente. Aceptar más propuestas solo ayuda si llegan más pasajeros sin trasladar retrasos.
 
-00:00:18.650 --> 00:00:24.250
-Ejemplo hipotético. La puerta cierra a las 10:20.
+00:00:33.100 --> 00:00:44.133
+El dato de British Airways
+BA atribuye 160.000 minutos de retrasos evitados a la asignación de puestos. La publicación deja abierta la cifra de conexiones recuperadas.
 
-00:00:24.250 --> 00:00:30.050
-Desde el puesto cercano, la pasajera llega a las 10:14.
+00:00:44.133 --> 00:00:55.167
+Dos relojes que pueden solaparse
+El programa meteorológico tiene otra estimación. Una tormenta puede afectar a los mismos vuelos que después necesitan cambiar de puesto.
 
-00:00:30.050 --> 00:00:36.000
-Desde el remoto, llega a las 10:23 y pierde el vuelo.
+00:00:55.167 --> 00:01:06.200
+La inversión en resiliencia
+British Airways enmarca estas herramientas en un programa más amplio. También cita cambios de prácticas y 600 nuevos puestos operativos.
 
-00:00:36.650 --> 00:00:42.250
-British Airways asigna los puestos en el día a día.
+00:01:06.200 --> 00:01:17.200
+El tamaño de la red
+En 2025 el grupo obtuvo 5.024 millones de euros de resultado de explotación antes de excepcionales. Las cifras cubren todas sus operaciones.
 
-00:00:42.250 --> 00:00:48.050
-La unidad de operaciones del aeropuerto valida la asignación.
+00:01:17.200 --> 00:01:28.233
+Tres medidas de puntualidad
+La red principal y la cifra publicada para BA tienen alcances distintos. El indicador de Heathrow incluye otras compañías y también vuelos de BA.
 
-00:00:48.050 --> 00:00:54.000
-Heathrow puede cambiarla antes de que el avión aparque.
+00:01:28.233 --> 00:01:39.233
+La prueba entre vuelos comparables
+Elegiríamos llegadas con al menos dos puestos posibles. Mediríamos conexiones perdidas por pasajero, equipaje y espera del vuelo siguiente.
 
-00:00:54.650 --> 00:01:00.250
-BA atribuye a la aplicación 160.000 minutos de retraso evitados.
+00:01:39.233 --> 00:01:50.267
+Un último control en el camino
+En diez enlaces que ganan tiempo, ocho viajeros llegan a embarcar con paso directo. Un control adicional reduce la cifra a tres.
 
-00:01:00.250 --> 00:01:06.050
-No especifica el periodo ni cómo calcula el ahorro.
+00:01:50.267 --> 00:02:01.300
+Diez conexiones para cubrir costes
+En diez mil pasajeros, cada enlace recuperado ahorra 200 euros netos. Diez recuperaciones cubren los 2.000 euros de coste supuesto.
 
-00:01:06.050 --> 00:01:12.000
-Contaríamos enlaces perdidos y esperas de otros aviones.
+00:02:01.300 --> 00:02:12.333
+El pasajero y el siguiente avión
+Cerraríamos la medición cuando el viajero haya embarcado y sepamos qué vuelo esperó. Esa comparación capta el coste para la red.

@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-A traveller asks for a different flight in chat.
+00:00:00.000 --> 00:00:10.333
+A ticket after cancellation
+A proposed alternative solves only part of the change. The traveller needs a valid booking, an updated ticket and the correct charge.
 
-00:00:06.250 --> 00:00:12.050
-The assistant looks for another option.
+00:00:10.333 --> 00:00:21.367
+Two ways to count a trip
+Distribution counts agency bookings. Air IT counts passengers boarded. Revenue averages cover different services.
 
-00:00:12.050 --> 00:00:18.000
-Who confirms the booking change?
+00:00:21.367 --> 00:00:32.400
+The volume shift
+Bookings fell over nine months while revenue per booking rose at constant exchange rates. Both affect distribution performance.
 
-00:00:18.650 --> 00:00:24.250
-SkyLink reports over 30,000 bookings in the McKinsey case.
+00:00:32.400 --> 00:00:43.233
+What SkyLink measured
+The provider reports average booking time at McKinsey. The number of survey responses and abandoned bookings remains unknown.
 
-00:00:24.250 --> 00:00:30.050
-The provider cites Sabre agency content.
+00:00:43.233 --> 00:00:53.733
+Who answers in chat
+SkyLink takes the request. Sabre supplies content and Amex GBT provides support. Amadeus content was being added for Europe.
 
-00:00:30.050 --> 00:00:36.000
-Bookings by system remain undisclosed.
+00:00:53.733 --> 00:01:04.067
+Acquisition cash flows
+Acquisition cash flows mainly relate to SkyLink. The total covers multiple transactions and leaves the individual price open.
 
-00:00:36.650 --> 00:00:42.250
-Amadeus recorded 359.2 million distribution bookings.
+00:01:04.067 --> 00:01:15.067
+The missing confirmation
+After fare acceptance, reconcile the charge with the ticket. Keep the reference in case of a mismatch to avoid charging twice.
 
-00:00:42.250 --> 00:00:48.050
-Air IT counted 1,708.8 million passengers boarded.
+00:01:15.067 --> 00:01:26.100
+A hundred change requests
+The usual process completes ninety changes correctly. Assistance can worsen or improve that outcome depending on exception handling.
 
-00:00:48.050 --> 00:00:54.000
-These are different measures of activity.
+00:01:26.100 --> 00:01:37.133
+Cost per correct change
+At 8,000 correct changes and €36,000 in assisted costs, another €4,000 in integration brings the cost to the €5 baseline.
 
-00:00:54.650 --> 00:01:00.250
-Follow the booking through to resolution.
+00:01:37.133 --> 00:01:47.633
+The scope of R&amp;D
+Gross investment in 2025 covers product development, implementations, cloud and internal systems. The budget spans multiple activities.
 
-00:01:00.250 --> 00:01:06.050
-Include changes requiring human assistance.
+00:01:47.633 --> 00:01:58.667
+A separate Finnair use case
+An executive reported a 3% average revenue increase in a continuous pricing trial on about seventy routes. Costs remain unknown.
 
-00:01:06.050 --> 00:01:12.000
-What extra margin does Amadeus retain?
+00:01:58.667 --> 00:02:09.000
+A flight the traveller can take
+The comparison ends with ticket, payment and itinerary checks. A quick response can leave the agency with work to do.

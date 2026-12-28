@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-A business requests more capacity.
+00:00:00.000 --> 00:00:10.000
+Fibre before construction
+In Brazil, Vivo combines inventory, demand and constraints to generate routes with Fractal. A feasible route still needs validation.
 
-00:00:06.250 --> 00:00:12.050
-In Brazil, Vivo uses Fractal for network planning.
+00:00:10.000 --> 00:00:21.033
+From sixty days to one week
+The comparison ends when the technical design is ready. Engineering hours and customer activation time remain open questions.
 
-00:00:12.050 --> 00:00:18.000
-When can the customer use it?
+00:00:21.033 --> 00:00:32.067
+Each task has its own clock
+Qualification and solution design for new sites fall from two hours to fifteen minutes. The task may overlap with project design.
 
-00:00:18.650 --> 00:00:24.250
-Vivo compares technical design lead times.
+00:00:32.067 --> 00:00:42.733
+What going online means
+Project preparation is listed first as ten days, then as online. The digital channel leaves the comparable duration unspecified.
 
-00:00:24.250 --> 00:00:30.050
-Its table shows a drop from 60 days to one week.
+00:00:42.733 --> 00:00:53.400
+From design to connection
+After route validation come permits, equipment and tests. The customer clock stops once traffic flows and redundancy works.
 
-00:00:30.050 --> 00:00:36.000
-The service activation date is missing.
+00:00:53.400 --> 00:01:04.433
+First field review
+In groups of a hundred designs, the baseline accepts eighty. An increase to ninety would avoid ten returns for route correction.
 
-00:00:36.650 --> 00:00:42.250
-Telefónica reported twelve level-four cases in 2025.
+00:01:04.433 --> 00:01:15.267
+Selecting an area in Spain
+Smart CapEx FTTH combines rules and historical costs. Compare planned and actual resources across equivalent areas to test estimates.
 
-00:00:42.250 --> 00:00:48.050
-Fractal II is among them.
+00:01:15.267 --> 00:01:26.100
+Revenue by customer type
+Reported quarterly revenue was €8,433 million. Rounding the segments accounts for the €1 million difference in their sum.
 
-00:00:48.050 --> 00:00:54.000
-Each assessment covers a specific task.
+00:01:26.100 --> 00:01:36.100
+Capital intensity
+Group capital expenditure amounts to twelve euros per hundred of revenue. It spans multiple businesses and markets beyond design in Brazil.
 
-00:00:54.650 --> 00:01:00.250
-Compare orders of similar complexity.
+00:01:36.100 --> 00:01:46.767
+Costs for ninety nodes
+Activating 90 nodes at €10,000 each sets a €900,000 baseline. Assisted work starts at €855,000 before the tool.
 
-00:01:00.250 --> 00:01:06.050
-Measure time to the first stable connection.
+00:01:46.767 --> 00:01:57.800
+Cost per active node
+Allocating €45,000 to the tool matches the usual cost per active node. A larger allocation takes unit costs above the threshold.
 
-00:01:06.050 --> 00:01:12.000
-What does each activation cost after rework?
+00:01:57.800 --> 00:02:07.967
+The first day with traffic
+Track time from request to activation along with corrections and cost per node. This shows where time was saved.

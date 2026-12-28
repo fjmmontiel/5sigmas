@@ -3668,19 +3668,46 @@ analisis-de-empresas/03_santander.md:
   video_poster: 03_santander-video.jpg
   video_title: How Santander uses AI in banking
   video_summary: How Santander uses AI in banking, where Gravity fits in, and what the bank includes in the value reported for Data & AI.
-  video_duration: PT54S
+  video_duration: PT130.566667S
   video_captions: 03_santander-video-visual-text.vtt
   video_transcript: 03_santander-video-transcript.html
   video_chapters:
-  - name: Customer service · Record a call
+  - name: "An unfamiliar charge"
     start: 0
-    end: 18
-  - name: Brazil · Handle card claims
-    start: 18
-    end: 36
-  - name: What to measure · Logging and resolution
-    start: 36
-    end: 54
+    end: 10.833333
+  - name: "Three measures with different bases"
+    start: 10.833333
+    end: 21.866667
+  - name: "One thousand claims per group"
+    start: 21.866667
+    end: 32.9
+  - name: "Gravity tests two routes"
+    start: 32.9
+    end: 43.4
+  - name: "From call to record"
+    start: 43.4
+    end: 54.433333
+  - name: "An alert at Openbank"
+    start: 54.433333
+    end: 65.266667
+  - name: "Income changes the ratio"
+    start: 65.266667
+    end: 76.3
+  - name: "The bank’s attribution to AI"
+    start: 76.3
+    end: 87.333333
+  - name: "The transformation budget"
+    start: 87.333333
+    end: 97.833333
+  - name: "The 2028 target"
+    start: 97.833333
+    end: 108.866667
+  - name: "Cost per correctly resolved case"
+    start: 108.866667
+    end: 119.9
+  - name: "Getting closure right first time"
+    start: 119.9
+    end: 130.566667
 
 analisis-de-empresas/europa/schneider-electric.md:
   video: schneider-electric-video.mp4
@@ -3763,19 +3790,46 @@ analisis-de-empresas/04_bbva.md:
   video_poster: 04_bbva-video.jpg
   video_title: 'BBVA: from digitising channels to organising work around AI'
   video_summary: BBVA’s AI strategy, from digital channels and a shared data platform to changes in processes and the rollout of agents.
-  video_duration: PT54S
+  video_duration: PT130S
   video_captions: 04_bbva-video-visual-text.vtt
   video_transcript: 04_bbva-video-transcript.html
   video_chapters:
-  - name: A sequence of screens
+  - name: "A sequence of screens"
     start: 0
-    end: 18
-  - name: Four ways to predict
-    start: 18
-    end: 36
-  - name: From AUC to real impact
-    start: 36
-    end: 54
+    end: 10.5
+  - name: "Four ways to score"
+    start: 10.5
+    end: 21.533333
+  - name: "Processing at scale"
+    start: 21.533333
+    end: 32.533333
+  - name: "The 250-contract threshold"
+    start: 32.533333
+    end: 43.566667
+  - name: "Group profitability"
+    start: 43.566667
+    end: 54.233333
+  - name: "Investment before assistants"
+    start: 54.233333
+    end: 65.066667
+  - name: "Two definitions of usage"
+    start: 65.066667
+    end: 76.1
+  - name: "Registration and resolution"
+    start: 76.1
+    end: 86.933333
+  - name: "Half an hour to register"
+    start: 86.933333
+    end: 97.966667
+  - name: "Two assistants, two decisions"
+    start: 97.966667
+    end: 108.8
+  - name: "The next Blue rollout"
+    start: 108.8
+    end: 119.833333
+  - name: "What happens after an offer"
+    start: 119.833333
+    end: 130
 
 analisis-de-empresas/sp500/caterpillar.md:
   video: caterpillar-video.mp4
@@ -3896,19 +3950,46 @@ analisis-de-empresas/02_iberdrola.md:
   video_poster: 02_iberdrola-video.jpg
   video_title: How Iberdrola uses AI on the electricity grid
   video_summary: How Iberdrola uses AI for grid inspections, maintenance and renewable generation forecasts, and what the evidence says about the results.
-  video_duration: PT54S
+  video_duration: PT130.233333S
   video_captions: 02_iberdrola-video-visual-text.vtt
   video_transcript: 02_iberdrola-video-transcript.html
   video_chapters:
-  - name: The grid became visible remotely
+  - name: "A drone above the line"
     start: 0
-    end: 18
-  - name: Forecasting renewable generation
-    start: 18
-    end: 36
-  - name: How long inspection takes
-    start: 36
-    end: 54
+    end: 10.5
+  - name: "A grid that became visible"
+    start: 10.5
+    end: 21.166667
+  - name: "Two overlapping histories"
+    start: 21.166667
+    end: 32.2
+  - name: "Faster responses in Brazil"
+    start: 32.2
+    end: 43.233333
+  - name: "Eight hours to assessment"
+    start: 43.233333
+    end: 54.266667
+  - name: "The cost of a return visit"
+    start: 54.266667
+    end: 65.3
+  - name: "One use case can use several agents"
+    start: 65.3
+    end: 76.333333
+  - name: "Where the investment goes"
+    start: 76.333333
+    end: 87.166667
+  - name: "The research budget"
+    start: 87.166667
+    end: 97.333333
+  - name: "The asset base and investment flow"
+    start: 97.333333
+    end: 108.366667
+  - name: "One crew for two alerts"
+    start: 108.366667
+    end: 119.4
+  - name: "The test ends at the power line"
+    start: 119.4
+    end: 130.233333
 
 analisis-de-empresas/sp500/intel.md:
   video: intel-video.mp4
@@ -4143,66 +4224,138 @@ analisis-de-empresas/12_acs.md:
   video_poster: 12_acs-video.jpg
   video_title: "ACS: building for AI and using it on the jobsite"
   video_summary: "What the data centre backlog measures and how Turner uses AI to inform a jobsite decision."
-  video_duration: PT1M12S
+  video_duration: PT127.466667S
   video_captions: 12_acs-video-visual-text.vtt
   video_transcript: 12_acs-video-transcript.html
   video_chapters:
-  - name: "ACS · What did the customer sign?"
+  - name: "Five buildings, two commitments"
     start: 0
-    end: 18
-  - name: "From construction to rent"
-    start: 18
-    end: 36
-  - name: "Does the work need a permit?"
-    start: 36
-    end: 54
-  - name: "What changed on site?"
-    start: 54
-    end: 72
+    end: 10.666667
+  - name: "Exercising expansion rights"
+    start: 10.666667
+    end: 21.7
+  - name: "How many MW have power?"
+    start: 21.7
+    end: 32.733333
+  - name: "Financial investment"
+    start: 32.733333
+    end: 43.233333
+  - name: "From sales to forecasts"
+    start: 43.233333
+    end: 54.266667
+  - name: "Work still to come"
+    start: 54.266667
+    end: 65.3
+  - name: "New orders"
+    start: 65.3
+    end: 74.8
+  - name: "The 2030 goal"
+    start: 74.8
+    end: 84.8
+  - name: "Capacity at Meta’s campus"
+    start: 84.8
+    end: 95.466667
+  - name: "A question on site"
+    start: 95.466667
+    end: 106.133333
+  - name: "Where the evidence ends"
+    start: 106.133333
+    end: 116.966667
+  - name: "From contract to service"
+    start: 116.966667
+    end: 127.466667
 
 analisis-de-empresas/14_iag.md:
   video: 14_iag-video.mp4
   video_poster: 14_iag-video.jpg
   video_title: "IAG: who decides where the aircraft parks when a connection is at risk?"
   video_summary: "How British Airways uses onward itineraries to allocate stands and what would measure the outcome."
-  video_duration: PT1M12S
+  video_duration: PT131.833333S
   video_captions: 14_iag-video-visual-text.vtt
   video_transcript: 14_iag-video-transcript.html
   video_chapters:
-  - name: "IAG · A tight connection"
+  - name: "Nine minutes decide the connection"
     start: 0
-    end: 18
-  - name: "Who makes the flight?"
-    start: 18
-    end: 36
-  - name: "Who decides at T5?"
-    start: 36
-    end: 54
-  - name: "What do the savings measure?"
-    start: 54
-    end: 72
+    end: 11.033333
+  - name: "The wait shifts to another aircraft"
+    start: 11.033333
+    end: 22.066667
+  - name: "One hundred connecting flights"
+    start: 22.066667
+    end: 33.1
+  - name: "The British Airways figure"
+    start: 33.1
+    end: 44.133333
+  - name: "Two clocks can overlap"
+    start: 44.133333
+    end: 54.966667
+  - name: "Investment in resilience"
+    start: 54.966667
+    end: 66
+  - name: "The scale of the network"
+    start: 66
+    end: 76.666667
+  - name: "Three punctuality measures"
+    start: 76.666667
+    end: 87.7
+  - name: "A test across comparable flights"
+    start: 87.7
+    end: 98.733333
+  - name: "One more checkpoint"
+    start: 98.733333
+    end: 109.766667
+  - name: "Ten connections to cover costs"
+    start: 109.766667
+    end: 120.8
+  - name: "The passenger and the next plane"
+    start: 120.8
+    end: 131.833333
 
 analisis-de-empresas/17_sabadell.md:
   video: 17_sabadell-video.mp4
   video_poster: 17_sabadell-video.jpg
   video_title: "Banco Sabadell and the AI that helps decide which transfers to review"
   video_summary: "How the model selects transfers for review and what the two public counts measure."
-  video_duration: PT1M12S
+  video_duration: PT131.066667S
   video_captions: 17_sabadell-video-visual-text.vtt
   video_transcript: 17_sabadell-video-transcript.html
   video_chapters:
-  - name: "Sabadell · Which payment comes first?"
+  - name: "Two transfer counts"
     start: 0
-    end: 18
-  - name: "The reviewed sample"
-    start: 18
-    end: 36
-  - name: "A second count for the quarter"
-    start: 36
-    end: 54
-  - name: "What does the model add?"
-    start: 54
-    end: 72
+    end: 11.033333
+  - name: "The rounding trap"
+    start: 11.033333
+    end: 21.533333
+  - name: "Ten minutes to review"
+    start: 21.533333
+    end: 32.566667
+  - name: "Separating rules and model"
+    start: 32.566667
+    end: 43.566667
+  - name: "Additional signals"
+    start: 43.566667
+    end: 54.6
+  - name: "A shift of a hundred reviews"
+    start: 54.6
+    end: 65.633333
+  - name: "The cost of widening the filter"
+    start: 65.633333
+    end: 76.666667
+  - name: "The TSB sale"
+    start: 76.666667
+    end: 87.333333
+  - name: "The cost of a migration"
+    start: 87.333333
+    end: 98.366667
+  - name: "Four months of earnings"
+    start: 98.366667
+    end: 109.2
+  - name: "Net interest income"
+    start: 109.2
+    end: 120.033333
+  - name: "Follow each transfer"
+    start: 120.033333
+    end: 131.066667
 
 analisis-de-empresas/19_mapfre.md:
   video: 19_mapfre-video.mp4
@@ -4539,66 +4692,138 @@ analisis-de-empresas/05_caixabank.md:
   video_poster: 05_caixabank-video.jpg
   video_title: 'CaixaBank: from connected branches to assisted contracting'
   video_summary: How CaixaBank brings AI into product selection and contracting, and what its workflows and data can establish.
-  video_duration: PT1M12S
+  video_duration: PT126.766667S
   video_captions: 05_caixabank-video-visual-text.vtt
   video_transcript: 05_caixabank-video-transcript.html
   video_chapters:
-  - name: "CaixaBank · Choosing a card"
+  - name: "Where each conversation ends"
     start: 0
-    end: 18
-  - name: "A question in the app"
-    start: 18
-    end: 36
-  - name: "Who completes the process"
-    start: 36
-    end: 54
-  - name: "The missing evidence"
-    start: 54
-    end: 72
+    end: 10.5
+  - name: "From branches to the internet"
+    start: 10.5
+    end: 21.166667
+  - name: "The first rollout"
+    start: 21.166667
+    end: 31.666667
+  - name: "Three tasks and three outcomes"
+    start: 31.666667
+    end: 42.166667
+  - name: "Specialist workload"
+    start: 42.166667
+    end: 53.2
+  - name: "Work still to be paid for"
+    start: 53.2
+    end: 64.233333
+  - name: "Technology spending"
+    start: 64.233333
+    end: 74.733333
+  - name: "The Cosmos timeline"
+    start: 74.733333
+    end: 84.566667
+  - name: "Operating performance"
+    start: 84.566667
+    end: 95.233333
+  - name: "Costs relative to income"
+    start: 95.233333
+    end: 105.566667
+  - name: "Sales through chat"
+    start: 105.566667
+    end: 116.6
+  - name: "The customer’s final step"
+    start: 116.6
+    end: 126.766667
 
 analisis-de-empresas/06_endesa.md:
   video: 06_endesa-video.mp4
   video_poster: 06_endesa-video.jpg
   video_title: 'Endesa and AI: from anomaly to maintenance diagnosis'
   video_summary: "What the Endesa and Comillas studies contribute to maintenance and how to measure their value separately from grid investment."
-  video_duration: PT1M12S
+  video_duration: PT130.266667S
   video_captions: 06_endesa-video-visual-text.vtt
   video_transcript: 06_endesa-video-transcript.html
   video_chapters:
-  - name: "Endesa · An unusual reading"
+  - name: "Injector fault or sensor fault?"
     start: 0
-    end: 18
-  - name: "Another study, one pump"
-    start: 18
-    end: 36
-  - name: "A cost estimate"
-    start: 36
-    end: 54
-  - name: "What remains to be tested"
-    start: 54
-    end: 72
+    end: 11.033333
+  - name: "Two different samples"
+    start: 11.033333
+    end: 22.033333
+  - name: "Lead time in hindsight"
+    start: 22.033333
+    end: 33.066667
+  - name: "The cost of an intervention"
+    start: 33.066667
+    end: 44.1
+  - name: "From alert to a changed decision"
+    start: 44.1
+    end: 55.133333
+  - name: "One year of maintenance"
+    start: 55.133333
+    end: 65.966667
+  - name: "Two decisions cover the cost"
+    start: 65.966667
+    end: 77
+  - name: "Distribution’s share"
+    start: 77
+    end: 87.166667
+  - name: "Nine months of investment"
+    start: 87.166667
+    end: 97.166667
+  - name: "The distribution business"
+    start: 97.166667
+    end: 108.2
+  - name: "Damage that would need to be avoided"
+    start: 108.2
+    end: 119.233333
+  - name: "The work order in Málaga"
+    start: 119.233333
+    end: 130.266667
 
 analisis-de-empresas/07_arcelormittal.md:
   video: 07_arcelormittal-video.mp4
   video_poster: 07_arcelormittal-video.jpg
   video_title: 'ArcelorMittal: measuring steel in time for plant decisions'
   video_summary: Billet traceability and geometry in Gijón, and the economics of extending industrial optimisation.
-  video_duration: PT1M12S
+  video_duration: PT125.933333S
   video_captions: 07_arcelormittal-video-visual-text.vtt
   video_transcript: 07_arcelormittal-video-transcript.html
   video_chapters:
-  - name: "ArcelorMittal · The shape"
+  - name: "A steel billet’s fingerprint"
     start: 0
-    end: 18
-  - name: "Which billet is it?"
-    start: 18
-    end: 36
-  - name: "Two different errors"
-    start: 36
-    end: 54
-  - name: "What to compare"
-    start: 54
-    end: 72
+    end: 9.833333
+  - name: "What reaches the operator"
+    start: 9.833333
+    end: 19.833333
+  - name: "A test of 144 billets"
+    start: 19.833333
+    end: 29.833333
+  - name: "One error eats up five sixths of savings"
+    start: 29.833333
+    end: 40.833333
+  - name: "Before the rolls"
+    start: 40.833333
+    end: 51.866667
+  - name: "Investment in the electric furnace"
+    start: 51.866667
+    end: 62.9
+  - name: "Seven days to shipment"
+    start: 62.9
+    end: 73.9
+  - name: "The first deliveries"
+    start: 73.9
+    end: 84.566667
+  - name: "Long product shipments"
+    start: 84.566667
+    end: 94.733333
+  - name: "EBITDA in Europe"
+    start: 94.733333
+    end: 105.766667
+  - name: "Another application in steelmaking"
+    start: 105.766667
+    end: 115.6
+  - name: "What changed on shift?"
+    start: 115.6
+    end: 125.933333
 
 analisis-de-empresas/08_aena.md:
   video: 08_aena-video.mp4
@@ -4651,132 +4876,276 @@ analisis-de-empresas/09_ferrovial.md:
   video_poster: 09_ferrovial-video.jpg
   video_title: "Ferrovial N.V. and the AI that adjusts a toll"
   video_summary: "How Cintra adds a temporary toll adjustment to dynamic pricing and what can be attributed to the models."
-  video_duration: PT1M12S
+  video_duration: PT130S
   video_captions: 09_ferrovial-video-visual-text.vtt
   video_transcript: 09_ferrovial-video-transcript.html
   video_chapters:
-  - name: "Ferrovial · Choosing a lane"
+  - name: "Two routes along one highway"
     start: 0
-    end: 18
+    end: 10.666667
   - name: "A temporary adjustment"
-    start: 18
-    end: 36
-  - name: "What LBJ measures"
-    start: 36
-    end: 54
-  - name: "Isolating the effect"
-    start: 54
-    end: 72
+    start: 10.666667
+    end: 21
+  - name: "A thousand eligible drivers"
+    start: 21
+    end: 32.033333
+  - name: "Fewer trips and higher unit revenue"
+    start: 32.033333
+    end: 43.066667
+  - name: "The scale of LBJ"
+    start: 43.066667
+    end: 54.1
+  - name: "What the RTPF brief reports"
+    start: 54.1
+    end: 65.1
+  - name: "Annual cash flow required"
+    start: 65.1
+    end: 76.133333
+  - name: "A few cents make a difference"
+    start: 76.133333
+    end: 87.166667
+  - name: "When investment pays back"
+    start: 87.166667
+    end: 98.166667
+  - name: "The share of traffic exposed"
+    start: 98.166667
+    end: 109.166667
+  - name: "Comparing each interval"
+    start: 109.166667
+    end: 119.333333
+  - name: "Back to the lanes"
+    start: 119.333333
+    end: 130
 
 analisis-de-empresas/10_repsol.md:
   video: 10_repsol-video.mp4
   video_poster: 10_repsol-video.jpg
   video_title: 'Repsol and AI: from demand forecasting to an order decision'
   video_summary: How Repsol applies forecasting and optimisation to shop orders, and what the evidence says about human intervention and economic impact.
-  video_duration: PT1M12S
+  video_duration: PT128.666667S
   video_captions: 10_repsol-video-visual-text.vtt
   video_transcript: 10_repsol-video-transcript.html
   video_chapters:
-  - name: "Repsol · The shop order"
+  - name: "The manager edits the order"
     start: 0
-    end: 18
-  - name: "What 85% means"
-    start: 18
-    end: 36
-  - name: "After the order"
-    start: 36
-    end: 54
-  - name: "The value of half an hour"
-    start: 54
-    end: 72
+    end: 10.333333
+  - name: "Accepting an order suggestion"
+    start: 10.333333
+    end: 20.833333
+  - name: "What stays on the shelf"
+    start: 20.833333
+    end: 31.866667
+  - name: "Following a single product"
+    start: 31.866667
+    end: 42.366667
+  - name: "A photo of the delivery note"
+    start: 42.366667
+    end: 53.033333
+  - name: "What half an hour is worth"
+    start: 53.033333
+    end: 64.066667
+  - name: "The digital programme metric"
+    start: 64.066667
+    end: 74.9
+  - name: "The part inside the total"
+    start: 74.9
+    end: 85.933333
+  - name: "Three measures of scale"
+    start: 85.933333
+    end: 96.6
+  - name: "Tarragona’s potential"
+    start: 96.6
+    end: 107.633333
+  - name: "Margins change"
+    start: 107.633333
+    end: 118.666667
+  - name: "At closing time"
+    start: 118.666667
+    end: 128.666667
 
 analisis-de-empresas/11_naturgy.md:
   video: 11_naturgy-video.mp4
   video_poster: 11_naturgy-video.jpg
   video_title: "Naturgy and the AI that guides inspections"
   video_summary: "How UFD uses network measurements to guide inspections and what evidence can establish their economic impact."
-  video_duration: PT1M12S
+  video_duration: PT129.7S
   video_captions: 11_naturgy-video-visual-text.vtt
   video_transcript: 11_naturgy-video-transcript.html
   video_chapters:
-  - name: "Naturgy · A site visit"
+  - name: "The inspection route"
     start: 0
-    end: 18
-  - name: "What UFD counts"
-    start: 18
-    end: 36
-  - name: "Another network task"
-    start: 36
-    end: 54
-  - name: "The value of prioritising"
-    start: 54
-    end: 72
+    end: 11.033333
+  - name: "The grid and its customers"
+    start: 11.033333
+    end: 22.066667
+  - name: "One reading, three estimates"
+    start: 22.066667
+    end: 33.1
+  - name: "What does 95% measure?"
+    start: 33.1
+    end: 44.1
+  - name: "The whole anti-fraud plan"
+    start: 44.1
+    end: 55.133333
+  - name: "Breaking even at 22 findings"
+    start: 55.133333
+    end: 66.166667
+  - name: "Images versus kilometres"
+    start: 66.166667
+    end: 77.2
+  - name: "Group investment"
+    start: 77.2
+    end: 87.866667
+  - name: "The network budget"
+    start: 87.866667
+    end: 98.2
+  - name: "Digitalisation through 2029"
+    start: 98.2
+    end: 108.7
+  - name: "From Sagunto to the plants"
+    start: 108.7
+    end: 118.866667
+  - name: "Return to streets with no alerts"
+    start: 118.866667
+    end: 129.7
 
 analisis-de-empresas/13_amadeus.md:
   video: 13_amadeus-video.mp4
   video_poster: 13_amadeus-video.jpg
   video_title: "Amadeus. Who executes the booking when the trip starts in a chat?"
   video_summary: "A booking and a flight change reveal which Amadeus systems participate and which revenues can be attributed to each layer."
-  video_duration: PT1M12S
+  video_duration: PT129S
   video_captions: 13_amadeus-video-visual-text.vtt
   video_transcript: 13_amadeus-video-transcript.html
   video_chapters:
-  - name: "Amadeus · Changing a trip"
+  - name: "A ticket after cancellation"
     start: 0
-    end: 18
-  - name: "The SkyLink case"
-    start: 18
-    end: 36
-  - name: "Two business units"
-    start: 36
-    end: 54
-  - name: "Who captures the value"
-    start: 54
-    end: 72
+    end: 10.333333
+  - name: "Two ways to count a trip"
+    start: 10.333333
+    end: 21.366667
+  - name: "The volume shift"
+    start: 21.366667
+    end: 32.4
+  - name: "What SkyLink measured"
+    start: 32.4
+    end: 43.233333
+  - name: "Who answers in chat"
+    start: 43.233333
+    end: 53.733333
+  - name: "Acquisition cash flows"
+    start: 53.733333
+    end: 64.066667
+  - name: "The missing confirmation"
+    start: 64.066667
+    end: 75.066667
+  - name: "A hundred change requests"
+    start: 75.066667
+    end: 86.1
+  - name: "Cost per correct change"
+    start: 86.1
+    end: 97.133333
+  - name: "The scope of R&D"
+    start: 97.133333
+    end: 107.633333
+  - name: "A separate Finnair use case"
+    start: 107.633333
+    end: 118.666667
+  - name: "A flight the traveller can take"
+    start: 118.666667
+    end: 129
 
 analisis-de-empresas/15_telefonica.md:
   video: 15_telefonica-video.mp4
   video_poster: 15_telefonica-video.jpg
   video_title: "Telefónica: faster network design leaves the activation date open"
   video_summary: "Fractal speeds up network project preparation at Vivo. What its figures measure and how to test the effect on cost and activation."
-  video_duration: PT1M12S
+  video_duration: PT127.966667S
   video_captions: 15_telefonica-video-visual-text.vtt
   video_transcript: 15_telefonica-video-transcript.html
   video_chapters:
-  - name: "Telefónica · A new connection"
+  - name: "Fibre before construction"
     start: 0
-    end: 18
-  - name: "The design clock"
-    start: 18
-    end: 36
-  - name: "Autonomy by task"
-    start: 36
-    end: 54
-  - name: "The customer test"
-    start: 54
-    end: 72
+    end: 10
+  - name: "From sixty days to one week"
+    start: 10
+    end: 21.033333
+  - name: "Each task has its own clock"
+    start: 21.033333
+    end: 32.066667
+  - name: "What going online means"
+    start: 32.066667
+    end: 42.733333
+  - name: "From design to connection"
+    start: 42.733333
+    end: 53.4
+  - name: "First field review"
+    start: 53.4
+    end: 64.433333
+  - name: "Selecting an area in Spain"
+    start: 64.433333
+    end: 75.266667
+  - name: "Revenue by customer type"
+    start: 75.266667
+    end: 86.1
+  - name: "Capital intensity"
+    start: 86.1
+    end: 96.1
+  - name: "Costs for ninety nodes"
+    start: 96.1
+    end: 106.766667
+  - name: "Cost per active node"
+    start: 106.766667
+    end: 117.8
+  - name: "The first day with traffic"
+    start: 117.8
+    end: 127.966667
 
 analisis-de-empresas/16_cellnex.md:
   video: 16_cellnex-video.mp4
   video_poster: 16_cellnex-video.jpg
   video_title: "Cellnex. When can another antenna fit on the same tower?"
   video_summary: "How digital twins inform an engineering decision and what would need to be measured to attribute a saving to AI."
-  video_duration: PT1M12S
+  video_duration: PT126.966667S
   video_captions: 16_cellnex-video-visual-text.vtt
   video_transcript: 16_cellnex-video-transcript.html
   video_chapters:
-  - name: "Cellnex · One more antenna"
+  - name: "Is there room for an antenna?"
     start: 0
-    end: 18
-  - name: "Coverage in Spain"
-    start: 18
-    end: 36
-  - name: "Before approval"
-    start: 36
-    end: 54
-  - name: "The cost of checking"
-    start: 54
-    end: 72
+    end: 10.166667
+  - name: "Changes in scope"
+    start: 10.166667
+    end: 21.2
+  - name: "Investment to extend the twin"
+    start: 21.2
+    end: 31.2
+  - name: "Before sending a technician"
+    start: 31.2
+    end: 42.2
+  - name: "A thousand models and one cut-off"
+    start: 42.2
+    end: 53.233333
+  - name: "Work across a hundred requests"
+    start: 53.233333
+    end: 64.266667
+  - name: "Where savings run out"
+    start: 64.266667
+    end: 75.3
+  - name: "Portfolio movement"
+    start: 75.3
+    end: 85.966667
+  - name: "The tower share"
+    start: 85.966667
+    end: 95.633333
+  - name: "Free cash flow"
+    start: 95.633333
+    end: 106.466667
+  - name: "The mobile network loan"
+    start: 106.466667
+    end: 116.966667
+  - name: "The antenna in service"
+    start: 116.966667
+    end: 126.966667
 
 analisis-de-empresas/18_bankinter.md:
   video: 18_bankinter-video.mp4

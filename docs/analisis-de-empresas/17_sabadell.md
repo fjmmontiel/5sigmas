@@ -10,22 +10,46 @@ video: 17_sabadell-video.mp4
 video_poster: 17_sabadell-video.jpg
 video_title: "Banco Sabadell y la IA que ayuda a decidir qué transferencia revisar"
 video_summary: "Cómo se usa el modelo para seleccionar transferencias y cómo leer los dos recuentos públicos."
-video_duration: PT1M12S
+video_duration: PT132.4S
 video_captions: 17_sabadell-video-visual-text.vtt
 video_transcript: 17_sabadell-video-transcript.html
 video_chapters:
-- name: "Sabadell · ¿Qué pago revisar?"
+- name: "Dos recuentos de transferencias"
   start: 0
-  end: 18
-- name: "El grupo que se revisó"
-  start: 18
-  end: 36
-- name: "Otro recuento del trimestre"
-  start: 36
-  end: 54
-- name: "¿Cuánto añade el modelo?"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "La trampa del redondeo"
+  start: 11.033333
+  end: 22.066667
+- name: "Diez minutos para revisar"
+  start: 22.066667
+  end: 33.1
+- name: "Separar reglas y modelo"
+  start: 33.1
+  end: 44.133333
+- name: "Las señales adicionales"
+  start: 44.133333
+  end: 55.166667
+- name: "Un turno con cien revisiones"
+  start: 55.166667
+  end: 66.2
+- name: "El precio de abrir el filtro"
+  start: 66.2
+  end: 77.233333
+- name: "La venta de TSB"
+  start: 77.233333
+  end: 88.266667
+- name: "El coste de una migración"
+  start: 88.266667
+  end: 99.3
+- name: "Cuatro meses de contribución"
+  start: 99.3
+  end: 110.333333
+- name: "El margen de intereses"
+  start: 110.333333
+  end: 121.366667
+- name: "Seguir cada transferencia"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "La puntuación de riesgo orienta qué pagos revisar."
   - "Las 160 transferencias revisadas y las 365 detecciones tienen bases distintas."

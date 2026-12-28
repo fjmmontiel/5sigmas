@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:06.250
-Una transferencia internacional recibe una puntuación de riesgo.
+00:00:00.000 --> 00:00:11.033
+Dos recuentos de transferencias
+El banco comunica fraude en el 34 % de 160 transferencias revisadas. Atribuye al modelo 55 de los 365 fraudes. Falta conocer el cruce.
 
-00:00:06.250 --> 00:00:12.050
-El equipo de fraude recibe información sobre el caso.
+00:00:11.033 --> 00:00:22.067
+La trampa del redondeo
+En 160 revisiones, tanto 54 como 55 confirmaciones darían un 34 % redondeado. Un porcentaje entero borra la diferencia.
 
-00:00:12.050 --> 00:00:18.000
-La fuente no indica quién autoriza un bloqueo.
+00:00:22.067 --> 00:00:33.100
+Diez minutos para revisar
+El pago A permite actuar veinte minutos antes del límite. En B la misma comprobación termina cinco minutos tarde.
 
-00:00:18.650 --> 00:00:24.250
-A finales de 2022 el equipo revisó 160 transferencias.
+00:00:33.100 --> 00:00:44.133
+Separar reglas y modelo
+Clasificar cada pago por las dos señales revelaría qué alertas coinciden y qué fraudes quedaron fuera. El banco no publica esta matriz.
 
-00:00:24.250 --> 00:00:30.050
-Según el banco, el 34 % resultó fraudulento.
+00:00:44.133 --> 00:00:55.167
+Las señales adicionales
+Si las reglas ya capturan 18 de 20 casos, quedan dos exclusivos del modelo. Con cuatro coincidencias quedarían dieciséis.
 
-00:00:30.050 --> 00:00:36.000
-Desconocemos cómo se eligieron esas operaciones.
+00:00:55.167 --> 00:01:06.200
+Un turno con cien revisiones
+A igual capacidad de revisión, priorizar con el modelo pasa de doce a quince confirmaciones. Hay que medir también los pagos omitidos.
 
-00:00:36.650 --> 00:00:42.250
-El banco informó de 365 transferencias fraudulentas detectadas.
+00:01:06.200 --> 00:01:17.233
+El precio de abrir el filtro
+Al elevar la sensibilidad de la revisión se detienen más fraudes a tiempo. En el escenario más sensible se demoran setenta pagos legítimos.
 
-00:00:42.250 --> 00:00:48.050
-Atribuyó 55 detecciones al modelo.
+00:01:17.233 --> 00:01:28.267
+La venta de TSB
+La venta a Santander UK excluyó la plataforma de Sabadell Digital que daba servicio a TSB. La transición tecnológica tenía su propio calendario.
 
-00:00:48.050 --> 00:00:54.000
-No sabemos cuántas estaban entre las 160 revisadas.
+00:01:28.267 --> 00:01:39.300
+El coste de una migración
+La multa británica de 2022 se refiere a fallos de gobierno y resiliencia en la migración informática de TSB de 2018. Es otro caso distinto.
 
-00:00:54.650 --> 00:01:00.250
-Proponemos aplicar reglas y modelo a los mismos pagos.
+00:01:39.300 --> 00:01:50.333
+Cuatro meses de contribución
+El beneficio sin la aportación operativa neta de TSB fue de 1.297 millones de euros. Cuatro meses de TSB añadieron otros 79 millones.
 
-00:01:00.250 --> 00:01:06.050
-Separaríamos los casos que detectan ambos sistemas.
+00:01:50.333 --> 00:02:01.367
+El margen de intereses
+El margen de intereses descendió un 0,6 % interanual. Las cifras del banco agrupan muchas actividades diferentes de la revisión de pagos.
 
-00:01:06.050 --> 00:01:12.000
-Con las mismas horas de revisión, ¿qué pérdida se evita?
+00:02:01.367 --> 00:02:12.400
+Seguir cada transferencia
+Cruzaríamos la hora del aviso, el bloqueo y la pérdida final. Así se distingue una alerta acertada de un fraude que aún se podía frenar.
