@@ -16,6 +16,8 @@ video_takeaways:
 
 # Midea · A factory that uses less per unit
 
+{{ include_html("snippets/analisis-de-empresas/apac/midea/laboratorio.html", anim_shell="on") }}
+
 Can a factory cut utility consumption per unit by 20% and end the month with a higher meter reading? Yes, if output rises by more than 25% with everything else unchanged. That threshold helps interpret a published figure for Midea’s Jingzhou factory.
 
 {{ include_html("snippets/analisis-de-empresas/apac/midea/contador.html", anim_shell="on") }}
@@ -108,6 +110,8 @@ Applying 20% to a group expense line would require knowing which sites adopted t
 The closest figure to the AI question appears in the [annual report’s discussion of digital operations](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400678.pdf#page=73). In 2025 Midea allocated over three billion yuan to digitalization and artificial intelligence together. It also identifies a team of over four hundred AI professionals working in fields as different as appliances, offices and manufacturing. Jingzhou competes for resources with all of them.
 
 The [R&D section](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400678.pdf#page=71) reports spending of over 17.8 billion yuan in 2025, up 9.6% year on year. For the next three years Midea outlined plans for over 60 billion across energy, healthcare, robotics and AI. The report leaves open how much of the digital specialists’ work also counted as research. I would keep the two 2025 figures separate.
+
+{{ include_html("snippets/analisis-de-empresas/apac/midea/capital-publicado.html", anim_shell="on") }}
 
 The third budget appears in energy conservation projects. In 2024 Midea reported 1,741 initiatives and investment above 107 million yuan. [In 2025](https://www.midea.com/content/dam/midea-aem/id/2025-esg-report.pdf#page=22), eight divisions reported 1,390 projects, investment above 91 million and annual savings of 156 million yuan. We can count the difference of 351 projects. Both investment figures are lower bounds, so subtracting them would create false precision.
 

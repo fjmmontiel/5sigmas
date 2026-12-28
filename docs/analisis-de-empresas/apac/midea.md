@@ -33,6 +33,8 @@ video_chapters:
 
 # Midea · La fábrica que consume menos por unidad
 
+{{ include_html("snippets/analisis-de-empresas/apac/midea/laboratorio.html", anim_shell="on") }}
+
 ¿Puede una fábrica reducir un 20 % el consumo por unidad y terminar el mes con un contador más alto? Sí, si la producción crece más del 25 % y el resto de las condiciones se mantiene. Esa frontera ayuda a interpretar una de las cifras que se publicaron sobre la fábrica de Midea en Jingzhou.
 
 {{ include_html("snippets/analisis-de-empresas/apac/midea/contador.html", anim_shell="on") }}
@@ -125,6 +127,8 @@ Aplicar el 20 % a una partida de gasto de todo el grupo exigiría conocer qué c
 La cifra más próxima a la pregunta sobre IA figura en la [página dedicada a la digitalización del negocio](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400678.pdf#page=73) del informe anual. En 2025 Midea asignó más de 3.000 millones de yuanes conjuntamente a digitalización e inteligencia artificial. También identifica un equipo de más de cuatrocientos profesionales de IA que trabaja en ámbitos tan distintos como electrodomésticos, oficinas y producción industrial. Jingzhou compite por recursos con todos ellos.
 
 En el [capítulo de I+D](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400678.pdf#page=71) aparecen más de 17.800 millones de yuanes de gasto en 2025, un 9,6 % de crecimiento anual. Para los tres años siguientes Midea adelantó un plan de más de 60.000 millones que abarca energía, salud, robótica e IA. La memoria deja sin cuantificar cuánto trabajo de los especialistas digitales se contabilizó también como investigación. Mantendría las dos cifras de 2025 separadas.
+
+{{ include_html("snippets/analisis-de-empresas/apac/midea/capital-publicado.html", anim_shell="on") }}
 
 El tercer presupuesto aparece en los proyectos de ahorro de energía. En 2024 Midea registró 1.741 iniciativas y una inversión superior a 107 millones de yuanes. [En 2025](https://www.midea.com/content/dam/midea-aem/id/2025-esg-report.pdf#page=22), ocho divisiones comunicaron 1.390 proyectos, una inversión superior a 91 millones y ahorros anuales de 156 millones de yuanes. Se puede contar la diferencia de 351 proyectos. Los dos importes de inversión son límites inferiores, de modo que restarlos daría una falsa precisión.
 

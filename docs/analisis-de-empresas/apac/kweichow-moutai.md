@@ -33,6 +33,8 @@ video_chapters:
 
 # Kweichow Moutai · Los 51,53 millones de yuanes que pasaron a ser un activo
 
+{{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 En la página 158 de las cuentas de una destilería, entre un proyecto de compras y un estudio de materiales para las salas de secado, aparece un sistema de aprendizaje automático. Al empezar el año acumulaba 45,36 millones de yuanes de desarrollo. Al terminarlo, la última columna de la fila está vacía. ¿Qué pasó con ese dinero?
@@ -42,6 +44,8 @@ Kweichow Moutai añadió 6,17 millones de yuanes de desarrollo interno durante 2
 {{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/activo.html", anim_shell="on") }}
 
 Si alguien tomara los 51,53 millones como inversión nueva del ejercicio, contaría de nuevo los costes que ya figuraban al principio. Cerca del 88 % del importe reconocido procedía del saldo inicial. La tabla tampoco indica cuántas horas ahorró el sistema ni cómo cambió la calidad de la producción. Son preguntas que requieren datos de la destilería.
+
+{{ include_html("snippets/analisis-de-empresas/apac/kweichow-moutai/capital-publicado.html", anim_shell="on") }}
 
 ## Una empresa con dos grandes canales de venta
 

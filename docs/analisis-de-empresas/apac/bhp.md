@@ -33,6 +33,8 @@ video_chapters:
 
 # BHP · Cien kilos de cobre que pueden desaparecer en una hora
 
+{{ include_html("snippets/analisis-de-empresas/apac/bhp/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Un molino recibe mil toneladas de roca por hora. Cada tonelada contiene diez kilos de cobre. Si la planta consigue recuperar el 85 % de ese metal, obtiene 8.500 kilos por hora. Al subir al 86 % ganaría cien kilos. Hay una condición escondida en la última frase. El molino tiene que mantener el ritmo.
@@ -87,6 +89,8 @@ Si una solución empieza a aportar un millón mensual en abril y el ejercicio te
 ### El presupuesto de reemplazar Los Colorados
 
 En el [anexo de los resultados de junio](https://www.bhp.com/-/media/documents/media/reports-and-presentations/2026/260818_bhpresultsfortheyearended30june2026_exchangerelease.pdf#page=21) aparecen 2.121 millones de dólares de inversión de capital en Escondida. [Un año antes](https://www.bhp.com/-/media/documents/media/reports-and-presentations/2026/260818_bhpresultsfortheyearended30june2026_exchangerelease.pdf#page=22) eran 2.390 millones. El conjunto de BHP declaró 10.257 millones de inversión de capital y exploración en el último ejercicio. Las dos series tienen un alcance distinto y ninguna separa el coste de las predicciones, el de los analizadores de planta y el de conectar ambos al puesto de control.
+
+{{ include_html("snippets/analisis-de-empresas/apac/bhp/capital-publicado.html", anim_shell="on") }}
 
 En marzo de 2026 [BHP presentó a evaluación ambiental una nueva concentradora](https://www.bhp.com/news/articles/03/escondida--bhp-submits-environmental-permit-to-build-a-new-concentrator-plant) con una inversión prevista de entre 4.400 y 5.900 millones de dólares. Su capacidad de producción prevista, entre 220.000 y 260.000 toneladas de cobre al año, sustituiría la de Los Colorados, que se acerca al final de su vida útil. El proyecto permitiría mantener en Escondida una capacidad total de tratamiento de 460.000 toneladas diarias de mineral.
 

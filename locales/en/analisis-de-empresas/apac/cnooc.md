@@ -16,6 +16,8 @@ video_takeaways:
 
 # CNOOC · Where did the patch on the satellite image come from?
 
+{{ include_html("snippets/analisis-de-empresas/apac/cnooc/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 A satellite image shows a patch on the sea. Spotting it is only the first question. Is it oil? If so, which facility needs checking? The answer may be some distance from where the image was taken.
@@ -39,6 +41,8 @@ Natural gas revenue increased by RMB8.063 billion. Crude and liquids revenue fel
 ### Why the company publishes two investment figures
 
 In [its 2025 results presentation](https://www.cnoocltd.com/english/investorrelations/resultspresentations/material/2025AnnualResultsEN.pdf#page=23), CNOOC adds up RMB120.5 billion of investment in oil and gas. The [cash flow discussion](https://www.cnoocltd.com/english/investorrelations/reports/annualreport/material/e00883-2025AnnualResults-en.pdf#page=73) reports RMB111.555 billion of capital expenditure payments. The gap of nearly nine billion invites a search for a missing item. A preliminary check changes the question. One table classifies investment by activity and the other records cash that has gone out the door.
+
+{{ include_html("snippets/analisis-de-empresas/apac/cnooc/capital-publicado.html", anim_shell="on") }}
 
 Imagine observation equipment delivered in December and paid for in February. It can enter the asset register in one year and the schedule of payments in the next. To reconcile the actual figures I would request unpaid additions at the beginning and end of the year and the activities covered by each table. Attributing the entire difference to unpaid invoices would amount to guessing the reconciliation.
 

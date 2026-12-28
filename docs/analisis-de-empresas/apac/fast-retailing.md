@@ -33,6 +33,8 @@ video_chapters:
 
 # Fast Retailing · Cómo escuchar a quien pide una camiseta más suave
 
+{{ include_html("snippets/analisis-de-empresas/apac/fast-retailing/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Dos clientes quieren cambiar la misma camiseta térmica. Uno pide más abrigo. El otro quiere que resulte más suave y tenga fibras naturales. Si los dos mensajes acaban en una carpeta llamada «mejorar el tejido», el equipo de diseño acaba de perder un dato importante.
@@ -56,6 +58,8 @@ La misma serie registra 3.510 tiendas al cierre de 2026, sesenta menos que al te
 Al cierre de agosto de 2026 [Fast Retailing comunicó una inversión de capital de 112.700 millones de yenes](https://www.fastretailing.com/eng/ir/library/pdf/tanshin202608_4q_eng.pdf#page=5). UNIQLO Internacional concentró 68.800 millones y el negocio japonés de la marca, 11.300 millones. En el apartado de sistemas y otros conceptos figuran 26.700 millones, cerca de 24 de cada cien yenes del total. Esa categoría da una primera idea del peso que puede tener la infraestructura compartida en una empresa que crece en varios continentes.
 
 En [el plan para el ejercicio que termina en agosto de 2027](https://www.fastretailing.com/eng/ir/library/pdf/yearendreport202608_eng.pdf#page=53), el grupo prevé 133.450 millones de yenes de inversión. El apartado de otros, que incluye informática, asciende a 28.200 millones. UNIQLO Internacional cuenta con 87.437 millones para unas 105 aperturas y la construcción de un almacén automatizado. La tabla excluye las inversiones en derechos de uso asociadas a pagos de arrendamientos.
+
+{{ include_html("snippets/analisis-de-empresas/apac/fast-retailing/capital-publicado.html", anim_shell="on") }}
 
 Si se compara la partida que incluye informática con la de sistemas y otros del cierre anterior, el aumento previsto es de unos 1.500 millones de yenes. El de UNIQLO Internacional supera los 18.600 millones. Antes de interpretar el crecimiento del presupuesto como una apuesta por el análisis de comentarios comprobaría cuánto de la capacidad nueva se necesita solo para operar los almacenes y atender las tiendas que se incorporan.
 

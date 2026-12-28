@@ -33,6 +33,8 @@ video_chapters:
 
 # Alibaba · El otro extremo del cable
 
+{{ include_html("snippets/analisis-de-empresas/apac/alibaba/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 Necesitas un cable para cargar el móvil en el coche. Escribes el modelo del teléfono, eliges el que tiene mejores opiniones y lo recibes al día siguiente. Un extremo encaja perfectamente. El otro es demasiado pequeño para la toma del salpicadero.
@@ -95,6 +97,8 @@ Cloud Intelligence Group registró ingresos de 158.132 millones de yuanes, un 34
 ### Cuánto dinero ha pasado del anuncio a las cuentas
 
 El 24 de febrero de 2025 Alibaba [anunció un mínimo de 380.000 millones de yuanes en tres años](https://home.alibabagroup.com/en-US/document-1830678592242057216) para infraestructura de nube e IA. En [Apsara 2025](https://www.alibabagroup.com/en-US/document-1911884625546838016) adelantó que pretendía superar esa cantidad. La segunda declaración modifica el alcance previsto del programa inicial. Sumar dos veces los 380.000 millones crearía una inversión que la empresa nunca planteó en esos términos.
+
+{{ include_html("snippets/analisis-de-empresas/apac/alibaba/capital-publicado.html", anim_shell="on") }}
 
 El [trimestre terminado en septiembre de 2026](https://data.alibabagroup.com/ecms-files/1532295521/22e35d48-9b82-49fa-8c85-3c2bf7b3914c/Alibaba%20Group%20Announces%20September%20Quarter%202026%20Results%20and%20Interim%20Results%20for%20the%20Six%20Months%20Ended%20September%2030%2C%202026.pdf#page=6) aporta un dato de ejecución. La inversión de capital alcanzó 50.477 millones de yuanes, frente a los 31.501 millones del mismo trimestre anterior. Alibaba relaciona el aumento con la expansión de la infraestructura de IA. Entre los factores menciona el encarecimiento de componentes, las necesidades de procesadores que anticipa para los agentes y los ciclos de compra.
 

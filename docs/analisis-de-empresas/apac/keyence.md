@@ -33,6 +33,8 @@ video_chapters:
 
 # Keyence · Quién prepara el informe cuando falta su autor
 
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/laboratorio.html", anim_shell="on") }}
+
 Una tarea que se hace el primer día de cada mes tiene una peculiaridad para quien intenta automatizarla. En un año solo hay doce oportunidades de observarla en condiciones reales. Y el día en que falta la persona que sabe hacerla puede ser justamente el día en que cambia el formato del fichero.
 
 En [una entrevista publicada por Keyence](https://www.keyence.com/ss/products/software/rk/resources/case-studies/phillipstube.jsp), Marty Beyer y Paden Baumer, responsables de informática en Phillips Tube Group, cuentan cómo este fabricante estadounidense de tubos de acero programó trabajos periódicos con el software RK. Algunas tareas debían hacerse el primer día y otras durante la primera semana. Trasladar el calendario y los pasos a un programa redujo la dependencia de empleados concretos, según el cliente.
@@ -56,6 +58,8 @@ Compartir acceso tiene una consecuencia práctica. Antes de calcular el coste po
 En el semestre del 21 de marzo al 20 de septiembre de 2026, [Keyence declaró ventas de 735.399 millones de yenes](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=6) y un resultado operativo de 408.262 millones. Crecieron un 34,9 % y un 50 % respectivamente sobre el mismo semestre del año anterior. La dirección menciona el esfuerzo en desarrollo de productos y el refuerzo comercial. Para entender cuánto cuesta vender automatización a una fábrica pequeña, empezaría por contar las horas de esas visitas.
 
 En las [notas del semestre](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=17) figuran 17.466 millones de yenes de I+D, frente a 16.582 millones un año antes. Los [pagos por inmovilizado material](https://www.keyence.co.jp/pdf/HalfReport_202610_ja.pdf#page=16) bajaron de 11.599 a 9.977 millones. La inversión en equipos puede reducirse al tiempo que aumenta la dedicación a desarrollar programas. Para saber lo que se ha invertido en el asistente de RK falta identificar a sus desarrolladores, el coste del servicio de cálculo y las partes que se comparten con otros productos.
+
+{{ include_html("snippets/analisis-de-empresas/apac/keyence/capital-publicado.html", anim_shell="on") }}
 
 Desde el lado comercial, un especialista que pasa una tarde junto al cliente aprende qué reglas hacen falta para convertir el ejemplo de pantalla en un informe utilizable. Si resuelve el mismo problema de fechas en treinta fábricas, Keyence puede incorporar esa solución al producto. Si cada fábrica necesita una interpretación distinta del cierre, las horas de consulta crecerán con la cartera. Compararía la asistencia que requiere el primer flujo de cada comprador con la que exige el quinto. Ahí buscaría la ventaja económica de vender una herramienta repetible.
 

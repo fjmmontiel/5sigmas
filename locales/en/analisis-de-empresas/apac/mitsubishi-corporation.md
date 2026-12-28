@@ -16,6 +16,8 @@ video_takeaways:
 
 # Mitsubishi Corporation · Tyres before the first snowfall
 
+{{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/laboratorio.html", anim_shell="on") }}
+
 A distributor has a hundred sets of winter tyres when a hundred orders arrive. By closing time it still has twenty sets in stock and has lost twenty sales. All it takes is an even split of inventory between two shops and customers asking for seventy sets at one and thirty at the other.
 
 This 5Sigmas example assumes a single tyre size, customers unwilling to wait and shops that can no longer exchange stock. It separates two jobs for the Mitsubishi Corporation subsidiary working with Bridgestone. One is forecasting how many tyres customers will want. The other is deciding where to put them while there is still time to move them.
@@ -78,6 +80,8 @@ A real test would record each source timestamp, the available forecast, the reas
 ## MCD3 inside the group
 
 In its [consolidated results to March 2026](https://www.mitsubishicorp.com/jp/en/ir/library/earnings/pdf/202605e.pdf#page=5), Mitsubishi Corporation reported revenue of 18,916 billion yen, up from 18,617.6 billion a year earlier. Profit attributable to owners of the parent fell from 950.7 billion to 800.5 billion yen. The group cites market prices and a change in the accounting treatment of Lawson among the factors moving revenue.
+
+{{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/mitsubishi-corporation/grupo.html", anim_shell="on") }}
 

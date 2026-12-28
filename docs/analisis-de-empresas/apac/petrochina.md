@@ -33,6 +33,8 @@ video_chapters:
 
 # PetroChina · Qué se gana al acelerar una imagen del subsuelo
 
+{{ include_html("snippets/analisis-de-empresas/apac/petrochina/laboratorio.html", anim_shell="on") }}
+
 **Corte de investigación · 22 de diciembre de 2026**
 
 El equipo tiene hasta el viernes para decidir si merece la pena estudiar una zona con más detalle. El cálculo que antes ocupaba diez horas termina en una. Puede entregar el informe antes o aprovechar las nueve horas para probar otra explicación de lo que hay bajo tierra. ¿Qué decisión mejoraría más el resultado?
@@ -58,6 +60,8 @@ En 2025 el grupo invirtió 269.089 millones de yuanes en activos. El segmento qu
 [La misma tabla de PetroChina](https://www.petrochina.com.cn/ptr/ndbg/202605/c734755cc9764eb5ba8628aac4e3230c/files/c7e4f2a5e9aa4c9eacafb02ff2367d78.pdf#page=37) permite seguir tres años si se conserva el carácter de cada columna. En 2024 la inversión del grupo alcanzó 275.849 millones de yuanes y la de petróleo, gas y nuevas energías, 227.633 millones. En 2025 la primera cayó en 6.760 millones y la segunda en 22.539. La diferencia obliga a mirar fuera del negocio que utiliza la imagen sísmica.
 
 Al restar la división del total, los demás negocios pasan de 48.216 a 63.995 millones de yuanes. Para 2026 la empresa estimaba una inversión conjunta de 279.400 millones y reservaba 220.800 para petróleo, gas y nuevas energías. En ese escenario, la división recuperaría 15.706 millones mientras los demás negocios bajarían a 58.600. La suma del grupo describe solo una parte del cambio de prioridades.
+
+{{ include_html("snippets/analisis-de-empresas/apac/petrochina/capital-publicado.html", anim_shell="on") }}
 
 En [las cuentas de junio de 2026](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0918/2026091800441.pdf#page=179), la nota de segmentos recoge 75.015 millones de yuanes de inversión durante el primer semestre, de los que 54.410 millones corresponden a petróleo, gas y nuevas energías. Esa última cifra equivale a poco menos de la cuarta parte de la estimación anual publicada anteriormente. Para extrapolarla pediría el calendario de entregas de los proyectos grandes. Una factura por una instalación terminada puede concentrar en un mes el trabajo de muchos trimestres.
 

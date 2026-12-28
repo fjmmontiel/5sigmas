@@ -16,6 +16,8 @@ video_takeaways:
 
 # CATL · Seven candidates from over 1,600 compounds
 
+{{ include_html("snippets/analisis-de-empresas/apac/catl/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 If a laboratory has time to test only seven materials this week, how does it decide which deserve a slot? On 31 October 2026 CATL chairman Robin Zeng described a search in Shanghai that gives a sense of the scale of the problem. According to [the company’s account](https://www.catl.com/en/news/7044.html), its system screened more than 1,600 compounds and identified seven promising materials.
@@ -38,6 +40,8 @@ Energy volumes growing faster than revenue raise a question about prices. Dividi
 {{ include_html("snippets/analisis-de-empresas/apac/catl/escala.html", anim_shell="on") }}
 
 The company spent RMB22.1 billion on research and development, about 5.2 yuan per hundred in revenue. Its [annual review](https://www.catl.com/en/news/6773.html) describes six R&D centres and around 23,000 people working in research. The budget covers research across the group.
+
+{{ include_html("snippets/analisis-de-empresas/apac/catl/capital-publicado.html", anim_shell="on") }}
 
 {{ include_html("snippets/analisis-de-empresas/apac/catl/investigacion.html", anim_shell="on") }}
 

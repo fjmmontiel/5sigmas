@@ -16,6 +16,8 @@ video_takeaways:
 
 # Reliance Industries · What Jio can learn in month nineteen
 
+{{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/laboratorio.html", anim_shell="on") }}
+
 **Research cut-off · 22 December 2026**
 
 The most revealing test of an eighteen-month promotion starts the day it ends. Someone who has used an AI assistant throughout must decide whether to pay for it. The mobile operator that arranged the offer has another question. Did it change the decision to renew the phone plan?
@@ -35,6 +37,8 @@ Deducting ₹100,244 crore in goods and services tax recovered leaves ₹1,075,6
 ### The investment behind the offer
 
 In the [quarter to September 2026](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=3), Reliance reported capital expenditure of 38,153 crore rupees, or 381.53 billion rupees. The group cites oil-to-chemicals, new energy projects and infrastructure and distribution for consumer businesses among the main uses. This is spending by a company capable of expanding a refinery and internet coverage at the same time.
+
+{{ include_html("snippets/analisis-de-empresas/apac/reliance-industries/capital-publicado.html", anim_shell="on") }}
 
 [Reliance’s capital expenditure table](https://www.ril.com/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf#page=1) excludes spectrum and shows 144,271 crore rupees for the year to March. The [annual cash flow statement](https://www.ril.com/ar2025-26/pdf/07_RIL_IAR_2025-26_Consolidated_22-05-26.pdf#page=19) groups equipment, spectrum and other intangibles in an outflow of 122,916 crore, against 139,967 the previous year. To understand cash paid I would follow the second series and check payment schedules. To track the investment measure used by management I would retain the first.
 

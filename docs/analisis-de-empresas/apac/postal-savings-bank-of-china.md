@@ -33,6 +33,8 @@ video_chapters:
 
 # Postal Savings Bank of China · Una deuda de 50 o de 50.000
 
+{{ include_html("snippets/analisis-de-empresas/apac/postal-savings-bank-of-china/laboratorio.html", anim_shell="on") }}
+
 En la foto de un balance se lee perfectamente un 50. El problema está tres centímetros por encima. La cabecera indica que todas las cifras vienen en miles de yuanes. Un recorte impecable de la casilla de deuda puede convertir 50.000 yuanes en 50 sin equivocarse en un solo dígito.
 
 {{ include_html("snippets/analisis-de-empresas/apac/postal-savings-bank-of-china/unidad.html", anim_shell="on") }}
@@ -151,6 +153,8 @@ Pediría una prueba a ciegas con expedientes completos, incluidas las fotos torc
 ### El presupuesto que sí publica PSBC
 
 La inversión en tecnología de la información pasó de [11.278 millones de yuanes en 2023](https://www.psbc.com/en/investor_relations/social_responsibility/202403/P020240328798315923644.pdf#page=28) a [12.296 millones en 2024](https://www.psbc.com/en/investor_relations/announcement/202503/P020250327808268513782.pdf#page=102) y [11.791 millones en 2025](https://www.psbc.com/en/investor_relations/announcement/202603/P020260327762086818300.pdf#page=109). El último importe equivale al 3,31 % de los ingresos operativos según el informe del banco. Entre los dos últimos ejercicios se redujo en 505 millones, cerca del 4,1 %, y terminó aún por encima de 2023.
+
+{{ include_html("snippets/analisis-de-empresas/apac/postal-savings-bank-of-china/capital-publicado.html", anim_shell="on") }}
 
 La serie mide inversión tecnológica amplia. Puede caer al terminar una renovación de sistemas y convivir con una expansión del uso de modelos. Las cifras citadas dejan sin desglosar cuánto se destinó a IA, qué parte se capitalizó para esta herramienta y qué coste anual corresponde a la revisión de balances. Un proyecto futuro de extensión tendría que presentar su propio presupuesto incremental.
 
