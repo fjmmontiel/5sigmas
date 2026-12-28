@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: nvidia-video.jpg
 video_title: NVIDIA y el despliegue de cómputo
 video_summary: Qué cambia al desplegar los sistemas de NVIDIA, cómo se miden y qué falta para demostrar el retorno por carga.
-video_duration: PT51S
+video_duration: PT132.4S
 video_captions: nvidia-video-visual-text.vtt
 video_transcript: nvidia-video-transcript.html
 video_chapters:
-- name: Un sistema se vuelve utilizable
+- name: "¿Qué hace el rack mientras espera?"
   start: 0
-  end: 17
-- name: Comparar generaciones con SWE-2
-  start: 17
-  end: 34
-- name: Importa la tarea aceptada
-  start: 34
-  end: 51
+  end: 11.033333
+- name: "La escala de Data Center"
+  start: 11.033333
+  end: 22.066667
+- name: "El margen y el gasto de investigación"
+  start: 22.066667
+  end: 33.1
+- name: "Capacidad comprometida"
+  start: 33.1
+  end: 44.133333
+- name: "La prueba de Cognition"
+  start: 44.133333
+  end: 55.166667
+- name: "Dos medidas diferentes"
+  start: 55.166667
+  end: 66.2
+- name: "La infraestructura de Roche"
+  start: 66.2
+  end: 77.233333
+- name: "La misma hora de servicio"
+  start: 77.233333
+  end: 88.266667
+- name: "El coste por tarea aceptada"
+  start: 88.266667
+  end: 99.3
+- name: "Más gasto, menor coste unitario"
+  start: 99.3
+  end: 110.333333
+- name: "Del envío a la puesta en marcha"
+  start: 110.333333
+  end: 121.366667
+- name: "La comprobación del cliente"
+  start: 121.366667
+  end: 132.4
 video_takeaways:
   - "Una carga de trabajo combina aceleradores y red."
   - "Cognition comunicó hasta 4,8 veces más flujo agregado de tokens frente a su referencia."

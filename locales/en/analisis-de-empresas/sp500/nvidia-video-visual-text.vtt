@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:05.900
-A workload needs accelerators and networking.
+00:00:00.000 --> 00:00:10.833
+What happens when a rack waits?
+Installed capacity sets a limit. To assess a system, track the workload arriving, time in use and work the customer accepts.
 
-00:00:05.900 --> 00:00:11.100
-The team builds and operates the system.
+00:00:10.833 --> 00:00:21.867
+The scale of Data Center
+In the third quarter of fiscal 2027, Data Center represented 92.9% of NVIDIA revenue. The segment is already included in the group total.
 
-00:00:11.100 --> 00:00:17.000
-The user cares what work can be completed.
+00:00:21.867 --> 00:00:32.867
+Margins and research spending
+GAAP gross margin rose from 73.4% to 74.8%. Quarterly R&amp;D spending of $7.454 billion is a separate operating expense.
 
-00:00:17.650 --> 00:00:22.900
-GB200 NVL72 is Cognition’s baseline.
+00:00:32.867 --> 00:00:43.700
+Committed capacity
+Supply and capacity commitments cover future periods. Supplier prepayments are a separate item. Neither represents guaranteed sales.
 
-00:00:22.900 --> 00:00:28.100
-Cognition reported up to 4.8 times the aggregate token throughput.
+00:00:43.700 --> 00:00:54.733
+The Cognition test
+For SWE-2, Cognition reported up to 4.8 times aggregate token throughput. The comparison identifies both workload and baseline.
 
-00:00:28.100 --> 00:00:34.000
-This measurement does not give cost per task.
+00:00:54.733 --> 00:01:05.767
+Two different measurements
+The same announcement reports 3.8 times output throughput in reinforcement learning. The workload and metric differ. The two factors cannot be added.
 
-00:00:34.650 --> 00:00:39.900
-Measure the same workload and latency target.
+00:01:05.767 --> 00:01:16.433
+Roche infrastructure
+Roche announced 2,176 Blackwell GPUs on site and over 3,500 including cloud capacity. The announcement leaves actual utilisation open.
 
-00:00:39.900 --> 00:00:45.100
-Include queues, failures and integration.
+00:01:16.433 --> 00:01:27.467
+The same hour of service
+With 72 GPU hours available, steady demand uses sixty and bursty demand uses thirty-six. The fixed cost remains.
 
-00:00:45.100 --> 00:00:51.000
-Compare cost per accepted job.
+00:01:27.467 --> 00:01:38.500
+Cost per accepted task
+A system costing $120,000 per month matches the ten-dollar reference when it reaches twelve thousand accepted tasks.
+
+00:01:38.500 --> 00:01:49.533
+Higher spending, lower unit cost
+Total spend rises 20% while accepted tasks increase 50%. With quality and latency held constant, unit cost falls 20%.
+
+00:01:49.533 --> 00:02:00.567
+From shipment to service
+NVIDIA reported initial production shipments of Rubin systems during the quarter. Customers still have to install, connect and validate each system.
+
+00:02:00.567 --> 00:02:10.567
+The customer’s test
+To compare generations, hold the task, quality threshold and latency constant. Then measure total cost for each valid result.

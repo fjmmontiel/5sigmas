@@ -16,19 +16,46 @@ video: sk-hynix-video.mp4
 video_poster: sk-hynix-video.jpg
 video_title: SK hynix · La memoria que espera en la siguiente máquina
 video_summary: Qué procesos mejoró SK hynix para responder a la demanda de memoria HBM y cómo medir la producción que supera las pruebas al final de la línea.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: sk-hynix-video-visual-text.vtt
 video_transcript: sk-hynix-video-transcript.html
 video_chapters:
-- name: Memoria para los sistemas de IA
+- name: "La máquina que pone el límite"
   start: 0
-  end: 18
-- name: La línea de encapsulado
-  start: 18
-  end: 36
-- name: La siguiente máquina
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Un resultado local en HBM"
+  start: 11.033333
+  end: 22.066667
+- name: "Las cuentas del fabricante"
+  start: 22.066667
+  end: 33.1
+- name: "Dos fábricas, dos inversiones"
+  start: 33.1
+  end: 44.133333
+- name: "El calendario de Indiana"
+  start: 44.133333
+  end: 55.166667
+- name: "El proyecto de GPU del grupo"
+  start: 55.166667
+  end: 66.2
+- name: "Veintiséis unidades más cada hora"
+  start: 66.2
+  end: 77.233333
+- name: "¿Porcentaje o puntos porcentuales?"
+  start: 77.233333
+  end: 88.266667
+- name: "La alerta en la novena oblea"
+  start: 88.266667
+  end: 99.3
+- name: "Las piezas que cubren el pedido"
+  start: 99.3
+  end: 110.333333
+- name: "Cuándo compensa reprogramar"
+  start: 110.333333
+  end: 121.366667
+- name: "La salida de la última máquina"
+  start: 121.366667
+  end: 132.4
 ---
 
 # SK hynix · La memoria que espera en la siguiente máquina

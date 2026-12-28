@@ -16,19 +16,46 @@ video: banco-do-brasil-video.mp4
 video_poster: banco-do-brasil-video.jpg
 video_title: Banco do Brasil · De 40 a 4 minutos para contratar divisas
 video_summary: Banco do Brasil comunica que ha pasado de 40 a 4 minutos para contratar divisas. Qué hace el agente de IA y qué validan los especialistas.
-video_duration: PT54S
+video_duration: PT132.4S
 video_captions: banco-do-brasil-video-visual-text.vtt
 video_transcript: banco-do-brasil-video-transcript.html
 video_chapters:
-- name: Treinta y seis minutos
+- name: "Treinta y seis minutos de diferencia"
   start: 0
-  end: 18
-- name: La mesa de documentos
-  start: 18
-  end: 36
-- name: Lo que aún falta medir
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "La escala de la mesa de divisas"
+  start: 11.033333
+  end: 22.066667
+- name: "La inversión tecnológica del banco"
+  start: 22.066667
+  end: 33.1
+- name: "Del documento a la validación"
+  start: 33.1
+  end: 44.133333
+- name: "Diez casos consecutivos"
+  start: 44.133333
+  end: 55.166667
+- name: "Cuatro minutos y una cola"
+  start: 55.166667
+  end: 66.2
+- name: "Una frontera a las cuatro"
+  start: 66.2
+  end: 77.233333
+- name: "La hora de entrada importa"
+  start: 77.233333
+  end: 88.266667
+- name: "¿Cuándo se recupera el gasto?"
+  start: 88.266667
+  end: 99.3
+- name: "La cuenta de una operación"
+  start: 99.3
+  end: 110.333333
+- name: "Un ahorro con otro origen"
+  start: 110.333333
+  end: 121.366667
+- name: "¿Llegó el dinero a tiempo?"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Banco do Brasil · De 40 a 4 minutos para contratar divisas

@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.550 --> 00:00:05.000
-El diseño pide un contorno concreto.
+00:00:00.000 --> 00:00:11.033
+Un patrón fuera de lugar
+En la fabricación de chips, el patrón impreso puede desviarse del objetivo. Para corregirlo hay que medir primero dónde quedó cada capa.
 
-00:00:05.000 --> 00:00:09.500
-La luz y el proceso cambian lo que se imprime.
+00:00:11.033 --> 00:00:21.533
+De la luz al modelo
+YieldStar 1390 combina cambios en la fuente de luz y en el modelo. Comparar máquinas completas mezcla las dos contribuciones.
 
-00:00:09.500 --> 00:00:15.000
-Superponer ambos contornos hace visible la desviación.
+00:00:21.533 --> 00:00:32.567
+Servicios que crecen y pierden peso
+Las ventas de servicios y opciones de campo crecieron en euros. Las ventas totales crecieron más deprisa y redujeron su peso relativo.
 
-00:00:15.550 --> 00:00:20.000
-ASML calibra modelos con datos de máquina y obleas de prueba.
+00:00:32.567 --> 00:00:43.600
+La mezcla de equipos cambia
+El margen bruto pasó del 54 % al 57,5 %. Entre ambos trimestres cambiaron el volumen y la mezcla de máquinas vendidas.
 
-00:00:20.000 --> 00:00:24.500
-El modelo predice qué forma imprimirá la máscara.
+00:00:43.600 --> 00:00:54.633
+La previsión para el cierre
+En octubre, la dirección situó las ventas anuales de 2026 entre 44.000 y 45.000 millones de euros. Es un intervalo previsto por la empresa.
 
-00:00:24.500 --> 00:00:30.000
-La máscara se deforma a propósito para acercar la impresión al diseño.
+00:00:54.633 --> 00:01:05.667
+Una participación en Mistral
+ASML lideró la serie C de Mistral con una inversión de 1.300 millones de euros. El acuerdo abre proyectos en ingeniería y operaciones.
 
-00:00:30.550 --> 00:00:35.000
-En YieldStar 1390, una luz más intensa ayuda a medir con rapidez y precisión.
+00:01:05.667 --> 00:01:16.700
+Diagnosticar antes
+ASML comunicó diagnósticos más de un 70 % más rápidos en ciertos errores de subsistemas, con precisión comparable a la de sus ingenieros.
 
-00:00:35.000 --> 00:00:39.500
-El aprendizaje automático y el procesamiento de señal amplían lo que se mide.
+00:01:16.700 --> 00:01:27.733
+De cien ideas a una prueba
+Si el asistente propone una hipótesis por investigación, el equipo decide cuáles probar. Las tres tasas ilustran decisiones de ingeniería.
 
-00:00:39.500 --> 00:00:45.000
-Dos ejemplos tras el grabado: inclinación y dimensión crítica.
+00:01:27.733 --> 00:01:38.767
+Más aciertos y más falsas alarmas
+En cien lotes hay cinco desviaciones. El método asistido encuentra una más, pero envía también tres lotes correctos adicionales a revisión.
 
-00:00:45.550 --> 00:00:50.000
-ASML anunció una inversión de 1.300 millones de euros en Mistral.
+00:01:38.767 --> 00:01:49.800
+Cuatro revisiones adicionales
+El equipo pasa de revisar ocho lotes a revisar doce. Conviene comparar el coste de esas revisiones con la pérdida que evita el hallazgo adicional.
 
-00:00:50.000 --> 00:00:54.500
-La alianza busca explorar usos en producto, I+D y operaciones.
+00:01:49.800 --> 00:02:00.833
+El precio del error evitado
+La pérdida evitada cubre hasta 2.300 euros adicionales por cada cien lotes. Más allá de ese punto, el método asistido cuesta más.
 
-00:00:54.500 --> 00:01:00.000
-Para atribuir una mejora en fabricación hace falta medirla.
+00:02:00.833 --> 00:02:11.833
+Volver a medir la siguiente capa
+La comprobación decisiva es seguir el ajuste hasta la siguiente medición y contar cuántos errores se evitan sin retrasar la producción.

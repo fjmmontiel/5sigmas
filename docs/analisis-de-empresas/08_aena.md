@@ -10,22 +10,46 @@ video: 08_aena-video.mp4
 video_poster: 08_aena-video.jpg
 video_title: 'Aena: observar la escala para decidir antes'
 video_summary: "Qué puede aportar la analítica de vídeo a la coordinación de escalas y cómo medir su valor económico para Aena."
-video_duration: PT1M12S
+video_duration: PT132.4S
 video_captions: 08_aena-video-visual-text.vtt
 video_transcript: 08_aena-video-transcript.html
 video_chapters:
-- name: "Aena · Durante la escala"
+- name: "La cámara ve una escala"
   start: 0
-  end: 18
-- name: "Tres aeropuertos"
-  start: 18
-  end: 36
-- name: "El contrato de Indra"
-  start: 36
-  end: 54
-- name: "Qué minutos cuentan"
-  start: 54
-  end: 72
+  end: 11.033333
+- name: "La última tarea manda"
+  start: 11.033333
+  end: 22.066667
+- name: "Tres aeropuertos, una incógnita"
+  start: 22.066667
+  end: 33.1
+- name: "El tamaño del grupo"
+  start: 33.1
+  end: 44.133333
+- name: "El contrato que sí conocemos"
+  start: 44.133333
+  end: 55.166667
+- name: "El programa de la red española"
+  start: 55.166667
+  end: 66.2
+- name: "De la señal a la salida"
+  start: 66.2
+  end: 77.233333
+- name: "¿Cuántas escalas se pueden usar?"
+  start: 77.233333
+  end: 88.266667
+- name: "El valor de medio minuto"
+  start: 88.266667
+  end: 99.3
+- name: "El segundo que cambia el saldo"
+  start: 99.3
+  end: 110.333333
+- name: "Dieciocho consultas en cien escalas"
+  start: 110.333333
+  end: 121.366667
+- name: "¿Despegó antes el avión?"
+  start: 121.366667
+  end: 132.4
 ---
 
 # Aena: observar la escala para decidir antes

@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.550 --> 00:00:05.000
-The design specifies a precise outline.
+00:00:00.000 --> 00:00:11.000
+A pattern out of place
+In chip manufacturing, the printed pattern can drift away from its target. Correcting it starts with measuring where each layer landed.
 
-00:00:05.000 --> 00:00:09.500
-Light and processing change what gets printed.
+00:00:11.000 --> 00:00:20.500
+From light to model
+YieldStar 1390 changes the light source and the model. Comparing complete machines combines both contributions.
 
-00:00:09.500 --> 00:00:15.000
-Overlaying the two outlines makes the deviation visible.
+00:00:20.500 --> 00:00:31.533
+Services grow but lose share
+Service and field option sales grew in euros. Total sales grew faster, reducing the share of services.
 
-00:00:15.550 --> 00:00:20.000
-ASML calibrates models using machine data and test wafers.
+00:00:31.533 --> 00:00:42.567
+The equipment mix shifts
+Gross margin rose from 54% to 57.5%. Both volume and the mix of machines sold changed between quarters.
 
-00:00:20.000 --> 00:00:24.500
-The model predicts what shape the mask will print.
+00:00:42.567 --> 00:00:53.600
+The outlook for year-end
+In October, management put annual 2026 sales between 44 and 45 billion euros. This range represents the company’s outlook.
 
-00:00:24.500 --> 00:00:30.000
-The mask is deliberately reshaped so the print comes closer to the design.
+00:00:53.600 --> 00:01:04.633
+A stake in Mistral
+ASML led Mistral’s Series C round with an investment of 1.3 billion euros. The partnership opens projects in engineering and operations.
 
-00:00:30.550 --> 00:00:35.000
-In YieldStar 1390, brighter illumination helps measure faster and more accurately.
+00:01:04.633 --> 00:01:15.300
+An earlier diagnosis
+ASML reported over 70% faster diagnosis for selected subsystem errors, with accuracy comparable to that of its engineers.
 
-00:00:35.000 --> 00:00:39.500
-Machine learning and signal processing extend what can be measured.
+00:01:15.300 --> 00:01:26.333
+From a hundred ideas to testing
+If the assistant proposes one hypothesis per investigation, the team decides which to test. These three rates illustrate engineering choices.
 
-00:00:39.500 --> 00:00:45.000
-Two examples after etching are tilt and critical dimension.
+00:01:26.333 --> 00:01:37.367
+More hits and more false alerts
+Five out of a hundred lots have deviations. The assisted method finds one more, but also sends three more good lots for review.
 
-00:00:45.550 --> 00:00:50.000
-ASML announced a €1.3 billion investment in Mistral.
+00:01:37.367 --> 00:01:48.400
+Four extra reviews
+The team now reviews twelve lots instead of eight. Compare the cost of extra reviews with the loss avoided by the additional finding.
 
-00:00:50.000 --> 00:00:54.500
-The partnership aims to explore uses in products, R&D and operations.
+00:01:48.400 --> 00:01:59.433
+The price of an avoided error
+The avoided loss covers up to 2,300 extra euros per hundred lots. Beyond that point, the assisted method costs more.
 
-00:00:54.500 --> 00:01:00.000
-Attributing a manufacturing gain requires a measured comparison.
+00:01:59.433 --> 00:02:09.600
+Measure the next layer again
+The decisive test is to follow the adjustment to the next measurement and count errors avoided without delaying production.

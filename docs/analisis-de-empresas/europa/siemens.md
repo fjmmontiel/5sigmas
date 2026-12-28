@@ -12,19 +12,46 @@ video_date: 2026-12-04
 video_poster: siemens-video.jpg
 video_title: Siemens y la revisión de ingeniería e inspección
 video_summary: Ingeniería · Del borrador a un cambio validado · Inspección · Distinguir un defecto de una variación normal
-video_duration: PT54S
+video_duration: PT131.7S
 video_captions: siemens-video-visual-text.vtt
 video_transcript: siemens-video-transcript.html
 video_chapters:
-- name: Ingeniería · Revisar el borrador
+- name: "El cambio que la máquina rechaza"
   start: 0
-  end: 18
-- name: Inspección · Distinguir variaciones
-  start: 18
-  end: 36
-- name: Qué medir · Cambios y descartes
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Qué parte del negocio crece"
+  start: 11.033333
+  end: 22.066667
+- name: "El software de Digital Industries"
+  start: 22.066667
+  end: 33.1
+- name: "Desde el borrador a la aprobación"
+  start: 33.1
+  end: 44.133333
+- name: "El filtro del simulador"
+  start: 44.133333
+  end: 55.166667
+- name: "Cada corrección añade dos horas"
+  start: 55.166667
+  end: 66.2
+- name: "La cámara de la línea de P&G"
+  start: 66.2
+  end: 77.233333
+- name: "Qué significa reducir descartes"
+  start: 77.233333
+  end: 88.266667
+- name: "El defecto que logra pasar"
+  start: 88.266667
+  end: 99.3
+- name: "La apuesta por Erlangen"
+  start: 99.3
+  end: 110.333333
+- name: "Probar el plan antes del turno"
+  start: 110.333333
+  end: 121.366667
+- name: "La unidad que vale la pena medir"
+  start: 121.366667
+  end: 131.7
 video_takeaways:
   - "Un ingeniero prueba el cambio que propone Copilot."
   - "Siemens atribuye a la inspección visual entre un 10 % y un 20 % menos de descartes según el producto."

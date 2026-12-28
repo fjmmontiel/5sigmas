@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.650 --> 00:00:05.900
-Una carga precisa aceleradores y red.
+00:00:00.000 --> 00:00:11.033
+¿Qué hace el rack mientras espera?
+La capacidad instalada pone un límite. Para valorar el sistema hay que seguir la carga que llega, el tiempo ocupado y el trabajo que el cliente acepta.
 
-00:00:05.900 --> 00:00:11.100
-El equipo monta y opera el sistema.
+00:00:11.033 --> 00:00:22.067
+La escala de Data Center
+En el tercer trimestre fiscal de 2027, Data Center representó el 92,9 % de los ingresos de NVIDIA. Esa partida ya está dentro del total.
 
-00:00:11.100 --> 00:00:17.000
-Lo importante para el usuario es qué trabajo puede completar.
+00:00:22.067 --> 00:00:33.100
+El margen y el gasto de investigación
+El margen bruto GAAP subió del 73,4 % al 74,8 %. Los 7.454 millones de dólares de I+D del trimestre son un gasto operativo separado.
 
-00:00:17.650 --> 00:00:22.900
-GB200 NVL72 es la referencia de Cognition.
+00:00:33.100 --> 00:00:44.133
+Capacidad comprometida
+Los compromisos de suministro y capacidad abarcan periodos futuros. Los anticipos a proveedores son otra partida. Ninguna representa ventas garantizadas.
 
-00:00:22.900 --> 00:00:28.100
-Cognition comunicó hasta 4,8 veces más flujo agregado de tokens.
+00:00:44.133 --> 00:00:55.167
+La prueba de Cognition
+En la carga SWE-2, Cognition comunicó hasta 4,8 veces el flujo agregado de tokens. La comparación mantiene el nombre de la carga y la referencia.
 
-00:00:28.100 --> 00:00:34.000
-La medición no indica coste por tarea.
+00:00:55.167 --> 00:01:06.200
+Dos medidas diferentes
+La misma comunicación menciona 3,8 veces el flujo de salida en aprendizaje por refuerzo. Cambian la carga y la métrica. No se pueden sumar ambos factores.
 
-00:00:34.650 --> 00:00:39.900
-Mide la misma carga y el mismo compromiso de latencia.
+00:01:06.200 --> 00:01:17.233
+La infraestructura de Roche
+Roche anunció 2.176 GPU Blackwell en instalaciones propias y más de 3.500 contando la nube. La capacidad anunciada deja abierta la utilización real.
 
-00:00:39.900 --> 00:00:45.100
-Incluye colas, fallos e integración.
+00:01:17.233 --> 00:01:28.267
+La misma hora de servicio
+Con 72 horas de GPU disponibles, una demanda continua ocupa sesenta y una demanda a ráfagas ocupa treinta y seis. El coste fijo sigue ahí.
 
-00:00:45.100 --> 00:00:51.000
-Compara el coste por trabajo aceptado.
+00:01:28.267 --> 00:01:39.300
+El coste por tarea aceptada
+Una instalación de 120.000 dólares al mes iguala la referencia de diez dólares por tarea al alcanzar doce mil tareas aceptadas.
+
+00:01:39.300 --> 00:01:50.333
+Más gasto, menor coste unitario
+El gasto total sube un 20 % mientras las tareas aceptadas aumentan un 50 %. Con calidad y latencia iguales, el coste por tarea cae un 20 %.
+
+00:01:50.333 --> 00:02:01.367
+Del envío a la puesta en marcha
+NVIDIA comunicó los primeros envíos de producción de sistemas Rubin en el trimestre. El cliente todavía debe instalar, conectar y validar cada sistema.
+
+00:02:01.367 --> 00:02:12.400
+La comprobación del cliente
+Para comparar generaciones, fijaríamos la misma tarea, el mismo umbral de calidad y la misma latencia. Después mediríamos el coste total por resultado válido.

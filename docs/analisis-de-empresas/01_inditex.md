@@ -10,19 +10,46 @@ video_date: 2026-12-04
 video_poster: 01_inditex-video.jpg
 video_title: 'Inditex y la IA: coordinar el negocio, transformar la experiencia'
 video_summary: 'Dossier de estrategia de IA de Inditex: decisiones, capacidades, aplicaciones, riesgos y escenarios, con fuentes públicas y análisis propio identificado.'
-video_duration: PT54S
+video_duration: PT131.866667S
 video_captions: 01_inditex-video-visual-text.vtt
 video_transcript: 01_inditex-video-transcript.html
 video_chapters:
-- name: Zara Try-on · Ver la prenda
+- name: "Probarse una prenda desde el móvil"
   start: 0
-  end: 18
-- name: Distribución · Rotar tareas
-  start: 18
-  end: 36
-- name: Qué medir · Compra y ergonomía
-  start: 36
-  end: 54
+  end: 11.033333
+- name: "Del avatar a la compra"
+  start: 11.033333
+  end: 22.066667
+- name: "El canal online dentro del grupo"
+  start: 22.066667
+  end: 33.1
+- name: "Las ventas de nueve meses"
+  start: 33.1
+  end: 44.133333
+- name: "La inversión detrás de la red"
+  start: 44.133333
+  end: 55.166667
+- name: "La frontera del margen"
+  start: 55.166667
+  end: 66.2
+- name: "Qué se conserva en Irlanda"
+  start: 66.2
+  end: 77.233333
+- name: "Del almacén al comité"
+  start: 77.233333
+  end: 88.266667
+- name: "Qué se puede demostrar"
+  start: 88.266667
+  end: 99.3
+- name: "¿Una estrategia compartida?"
+  start: 99.3
+  end: 109.8
+- name: "Una prueba en la tienda"
+  start: 109.8
+  end: 120.833333
+- name: "La compra que se conserva"
+  start: 120.833333
+  end: 131.866667
 video_takeaways:
   - "El avatar enseña la prenda. Al probártela compruebas cómo te queda."
   - "En 2021 Inditex describió cómo rotaba tareas con Orquest e IA."

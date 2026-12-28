@@ -1,28 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
-SK hynix stacks memory chips to move data at high speed.
+00:00:00.000 --> 00:00:11.033
+The machine that sets the limit
+The first stage rises from one hundred to 131 units per hour. The next can take only 105. Output in this example rises just 5%.
 
-00:00:06.000 --> 00:00:12.000
-Its 2025 revenue reached KRW 97.15 trillion.
+00:00:11.033 --> 00:00:22.067
+A local result in HBM
+SK hynix reported 31% higher productivity in bottleneck operations and a 21% improvement in manufacturing yield.
 
-00:00:12.000 --> 00:00:18.000
-Its HBM sales more than doubled.
+00:00:22.067 --> 00:00:33.100
+The manufacturer’s financials
+Operating profit roughly doubled in 2025. Business growth also reflects changes in pricing, demand and memory mix.
 
-00:00:18.000 --> 00:00:24.000
-The team adapted existing equipment to meet demand.
+00:00:33.100 --> 00:00:44.133
+Two plants, two investments
+In August 2026 the board approved 54.3 trillion won for Y2 and M17. The budgets cover entire facilities, including support services.
 
-00:00:24.000 --> 00:00:30.000
-The factory combined scheduling, AI automation and transport controls.
+00:00:44.133 --> 00:00:55.167
+The Indiana timetable
+The advanced packaging plan exceeds $4 billion. SK hynix expected a cleanroom opening in 2028 and volume production in 2029.
 
-00:00:30.000 --> 00:00:36.000
-Seungyong Doh reported 31% higher productivity in former bottleneck processes.
+00:00:55.167 --> 00:01:06.200
+The group’s GPU project
+The SK Group announcement spans several activities. Initial deployment includes factory simulations. The first phase was scheduled for late 2027.
 
-00:00:36.000 --> 00:00:42.000
-Speeding up one stage can move the queue to the next.
+00:01:06.200 --> 00:01:17.233
+Twenty-six more units every hour
+If preparation stays at 131 units per hour and testing processes 105, the queue builds to 104 units in four hours. Those units cannot ship yet.
 
-00:00:42.000 --> 00:00:48.000
-I would also measure the wait before quality testing.
+00:01:17.233 --> 00:01:28.267
+Percent or percentage points?
+Starting with seven hundred good units per thousand, a 21% relative gain adds 147. A gain of 21 points adds 210. The baseline is illustrative.
 
-00:00:48.000 --> 00:00:54.000
-How many more orders leave on time with the same equipment?
+00:01:28.267 --> 00:01:39.300
+The alert on wafer nine
+The machine is adjusted after wafer six. Waiting for the lot to finish leaves eighteen wafers to check, compared with three at the alert.
+
+00:01:39.300 --> 00:01:50.333
+Units that fill the order
+A shift processing a thousand units starts with eight hundred accepted. Changing the yield produces different results from the same volume.
+
+00:01:50.333 --> 00:02:01.367
+When rescheduling pays off
+Rescheduling costs sixty million won per quarter. At twenty thousand won saved per avoided rush shipment, break-even is three thousand units.
+
+00:02:01.367 --> 00:02:12.400
+Output from the final machine
+To test the gain, track good units delivered on time, queues and rush costs. A faster machine can leave more work waiting.
